@@ -3292,6 +3292,7 @@
     }
     if (msg.type === 'question') {
       if (window.SBQuestionStats) SBQuestionStats.flush(); // the last question's play is final
+      SBPlay.releaseQuestionSelection();
       hideSettingsOnPhone();
       game.index = msg.index; game.total = msg.total; game.question = msg.question;
       if (msg.question && msg.question.id != null && !game.asked.includes(msg.question.id)) game.asked.push(msg.question.id);

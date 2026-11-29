@@ -270,6 +270,18 @@
     };
   }
 
+  // A new question is drawn where the last one was, so a selection the
+  // player left in the question (to copy it) would run on into the new
+  // question's words as they appear: it's let go when the next one starts.
+  // A selection elsewhere on the page (the history, chat) is left alone.
+  function releaseQuestionSelection() {
+    const sel = window.getSelection && window.getSelection();
+    if (!sel || sel.isCollapsed || !sel.rangeCount) return;
+    const live = [...document.querySelectorAll('.question-panel, .reveal-box, #questionInfo, #mpQuestionInfo')];
+    const range = sel.getRangeAt(0);
+    if (live.some((el) => range.intersectsNode(el))) sel.removeAllRanges();
+  }
+
   // "Report" floated to the right of a revealed answer line. Needs reports.js.
   function answerReportLink(q) {
     const a = SBReports.link(q);
@@ -278,7 +290,7 @@
   }
 
   window.SBPlay = {
-    subjectButtons, packetSelect, historyCard, linkQuestionInfo, toggleLatest, starLatest, repaintStars, headerStar, answerReportLink,
+    subjectButtons, packetSelect, historyCard, linkQuestionInfo, toggleLatest, starLatest, repaintStars, headerStar, answerReportLink, releaseQuestionSelection,
     packetsOf, parsePacketNumbers,
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = window.SBPlay;

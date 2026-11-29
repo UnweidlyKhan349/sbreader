@@ -551,6 +551,9 @@ select:disabled { cursor: default; }
    and padding above and below an inline link doesn't change the line. */
 .star-question { padding: 4px; margin: -4px; }
 .stats-link, .report-link, [id^="download-questions-"] { padding-block: 4px; }
+/* The links beside a question and its answer aren't part of it: a selection
+   dragged across the question and answer copies the question, not "Report". */
+.report-link, .stats-link, .q-card-links, .card-footer-links, .answer-report { user-select: none; -webkit-user-select: none; }
 /* A finished question's star, at the right of its "TOSS-UP Physics …" line. */
 .q-display .header-star { float: right; margin-left: .5rem; white-space: normal; }
 .history-card .q-text { margin-bottom: .25rem; }

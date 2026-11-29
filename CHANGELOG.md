@@ -406,3 +406,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - `0` passes for NONE on a question that numbers its items ("Which of the following … 1) … 2) … 3)"), where it means none of the numbers; elsewhere it is still Close.
 - **Set lists hold every question** (November 29, 2026): a set's packets now show the questions that aren't played too, in their place, dimmed, with why (wrong or broken, not science, dated, an explanation for an answer, or a repeat played elsewhere), and the set table counts them in a Not played column. They are never played, searched or counted. 4,419 removed questions were brought back from the history for this.
 - `BIF` and `BIFs` pass for banded iron formation(s), and the reverse.
+- Selecting a question and its answer to copy it no longer picks up "Report" (or "Stats"), and a selection left in the question is let go when the next question starts, instead of running on into its words.

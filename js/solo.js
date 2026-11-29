@@ -348,6 +348,7 @@
     }
     clearRuntimeTimer();
     if (runtime.revealCtl) runtime.revealCtl.stop();
+    SBPlay.releaseQuestionSelection();
     setPaused(false);
     cardPending();
     parkOverride();
