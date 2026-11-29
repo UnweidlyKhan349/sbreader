@@ -955,8 +955,12 @@
       if (amBuzzed) {
         answerRow.classList.remove('d-none');
         if (!answerWasOpen) {
-          document.getElementById('mpAnswerInput').value = '';
-          document.getElementById('mpAnswerInput').focus();
+          const input = document.getElementById('mpAnswerInput');
+          // (anything already typed into the keyboard's stand-in box comes along)
+          const px = document.getElementById('mpKeyboardProxy');
+          input.value = px && document.activeElement === px ? px.value : '';
+          input.focus();
+          clearTimeout(keyboardProxyTimer);
         }
       }
     } else if (game.phase === 'reveal') {
@@ -1001,7 +1005,9 @@
     link.title = 'Shortcut: q';
     link.textContent = label;
     link.addEventListener('click', (e) => { e.preventDefault(); link.blur(); doOverride(); });
-    myLine.appendChild(link);
+    // First in the line, so it floats at the right of the line's first row;
+    // after the text it would drop below a line that wraps on a phone.
+    myLine.prepend(link);
   }
 
   // Your answers on earlier questions keep a link too (see hostOverridePast).
@@ -1024,7 +1030,7 @@
         if (myState.role === 'host') hostOverridePast(myState.myId, entry.idx);
         else if (client) client.send({ type: 'overridePast', idx: entry.idx });
       });
-      line.appendChild(link);
+      line.prepend(link);
     });
   }
 
@@ -2916,6 +2922,12 @@
   function roomKey() { return myState.publicLobby ? SBRooms.key('', myState.publicLobby.key) : myState.roomName; }
 
   function enterRoomAs(roomId, name, lobby) {
+    // A link straight into a room leaves the question bank (tens of MB on a
+    // first visit) until the room is reached, so its download doesn't
+    // compete with connecting. Now it starts: at low priority for a player
+    // who joined someone else's game (needed only to take the game over),
+    // at once for whoever runs it.
+    SBData.load({ lowPriority: myState.role !== 'host' }).catch(() => {});
     myState.myId = mesh.id;
     myState.myName = name;
     myState.publicLobby = lobby || null;
@@ -3053,6 +3065,10 @@
     hostPlayers.set(mesh.id, me);
     admitted = true;
     enterRoomAs(roomId, name, lobby);
+    // A room this player opens (nobody else in it) starts with its settings
+    // showing on a phone, as on QB Reader, so the subjects and the rest are
+    // there to set before the first question folds them away.
+    if (!WIDE.matches) document.getElementById('settings').classList.add('show');
     showSettingsFromState();
     broadcastLobby();
     // The room's first line, as for everyone who comes in after.
@@ -3165,6 +3181,7 @@
       .map((p) => p.peer));
     const name = myName();
     let lastErr = null;
+    let askedPlayers = false;
     openMesh().catch(() => {});
     for (let attempt = 0; attempt < ROOM_ATTEMPTS; attempt++) {
       if (attempt) showConnecting(`Still connecting to ${label}…`);
@@ -3175,6 +3192,24 @@
         mesh = null;
         lastErr = self.reason;
         break;
+      }
+      if (door.status === 'fulfilled' && !askedPlayers && (await hint).length) {
+        // The door is free, but the room list saw players in the room a
+        // moment ago: whoever runs the game now is most likely still taking
+        // the door over from someone who left (it can take a while to free
+        // up). Opening a fresh room here would end their question for
+        // everyone, so join them through the players instead, and open the
+        // room only if none of them answers.
+        askedPlayers = true;
+        mesh.releaseDoor();
+        try {
+          await joinExisting(peerId, name, lobby, await hint);
+          joining = false;
+          return;
+        } catch (err) {
+          lastErr = err;
+          continue;
+        }
       }
       if (door.status === 'fulfilled') {
         // Nobody's here: this player opens the room.
@@ -3456,6 +3491,36 @@
   }
 
   /* ================= SHARED ACTIONS ================= */
+  function canBuzzNow() {
+    return !game.paused && (game.phase === 'reading' || game.phase === 'buzzwindow') && !game.lockedOut.has(myState.myId);
+  }
+  // A phone opens its keyboard only for a box focused during the tap
+  // itself, but the answer box shows only once the game says this buzz was
+  // first, a moment later. So the tap focuses a hidden box at once (the
+  // keyboard comes up), and the answer box takes the focus over when it
+  // opens; the keyboard stays. If the buzz doesn't win, the hidden box lets
+  // go after a few seconds. (Touch screens only; whoever runs the game is
+  // answered at once and needs none of this.)
+  let keyboardProxyTimer = null;
+  function primeKeyboard() {
+    if (!window.matchMedia || !matchMedia('(pointer: coarse)').matches) return;
+    let px = document.getElementById('mpKeyboardProxy');
+    if (!px) {
+      px = document.createElement('input');
+      px.type = 'text';
+      px.id = 'mpKeyboardProxy';
+      px.setAttribute('aria-hidden', 'true');
+      px.tabIndex = -1;
+      px.autocomplete = 'off';
+      // 16px, so iOS doesn't zoom in on it; off to the side, invisible.
+      px.style.cssText = 'position:fixed;left:0;bottom:0;width:1px;height:1px;opacity:0;font-size:16px;border:0;padding:0;';
+      document.body.appendChild(px);
+    }
+    px.value = '';
+    px.focus({ preventScroll: true });
+    clearTimeout(keyboardProxyTimer);
+    keyboardProxyTimer = setTimeout(() => { if (document.activeElement === px) px.blur(); }, 4000);
+  }
   function doBuzz() {
     if (game.paused) return;
     if (game.phase !== 'reading' && game.phase !== 'buzzwindow') return;
@@ -3953,7 +4018,7 @@
   function wireGameControls() {
     document.getElementById('mpUsername').addEventListener('change', (e) => submitRename(e.target.value));
     document.getElementById('mpUsername').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); e.target.blur(); } });
-    document.getElementById('mpBuzzBtn').addEventListener('click', function () { this.blur(); doBuzz(); });
+    document.getElementById('mpBuzzBtn').addEventListener('click', function () { this.blur(); if (canBuzzNow() && myState.role !== 'host') primeKeyboard(); doBuzz(); });
     document.getElementById('mpNextBtn').addEventListener('click', function () { this.blur(); handleNextBtn(); });
     document.getElementById('mpOverrideBtn').addEventListener('click', (e) => { e.preventDefault(); doOverride(); });
     document.getElementById('mpPauseBtn').addEventListener('click', function () { this.blur(); doTogglePause(); });
@@ -4032,8 +4097,9 @@
   window.addEventListener('pageshow', (e) => { if (e.persisted && myState.role && leftRoomList) startHeartbeat(); });
 
   // The lobby needs only meta.json, so it shows at once; the question bank
-  // (SBData.load, started from <head>) keeps downloading and is waited for
-  // only on entering a room.
+  // (SBData.load, started from <head> on the lobby, on reaching the room
+  // from a link) keeps downloading and is waited for only by whoever runs
+  // the game.
   let lobbyRendered = false;
   SBData.loadMeta().then(() => {
     myState.pid = myPid();
