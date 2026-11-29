@@ -19,7 +19,7 @@ pg = sum(1 for q in qs if 'pg' in q)
 meta = json.load(open('data/meta.json'))
 s = open('README.md').read()
 s, k = re.subn(r'\*\*Current question bank: [\d,]+ questions from (\d+) sets\*\* \([\d,]+ tossups / [\d,]+ bonuses; [\d,]+ short answer / [\d,]+ multiple choice\)',
-               lambda m: f'**Current question bank: {fmt(n)} questions from {m.group(1)} sets** ({fmt(tu)} tossups / {fmt(n - tu)} bonuses; {fmt(sa)} short answer / {fmt(n - sa)} multiple choice)', s)
+               lambda m: f'**Current question bank: {fmt(n)} questions from {len(meta["tournaments"])} sets** ({fmt(tu)} tossups / {fmt(n - tu)} bonuses; {fmt(sa)} short answer / {fmt(n - sa)} multiple choice)', s)
 assert k == 1
 s, k = re.subn(r'and [\d,]+ of those links open the packet', f'and {fmt(pg)} of those links open the packet', s); assert k == 1
 for name, key in (('Biology', 'bio'), ('Earth & Space', 'ess'), ('Physics', 'phys'), ('Math', 'math'), ('Chemistry', 'chem'), ('Energy', 'energy')):
@@ -34,5 +34,5 @@ t = re.sub(r'^\| ([^|]+?) \| ([\d,]+) \|', row, t, flags=re.M)
 open('docs/tournaments.md', 'w').write(t)
 print(n, dict(c))
 t = open('docs/tournaments.md').read()
-t, k = re.subn(r'^\| \*\*Total \((\d+)\)\*\* \| \*\*[\d,]+\*\* \|', lambda m: f'| **Total ({m.group(1)})** | **{fmt(n)}** |', t, flags=re.M); assert k == 1
+t, k = re.subn(r'^\| \*\*Total \((\d+)\)\*\* \| \*\*[\d,]+\*\* \|', lambda m: f'| **Total ({len(meta["tournaments"])})** | **{fmt(n)}** |', t, flags=re.M); assert k == 1
 open('docs/tournaments.md', 'w').write(t)

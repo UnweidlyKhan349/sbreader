@@ -329,6 +329,14 @@ const cmds = {
     }
     run('node', ['tools/meta-counts.js']);
     console.log(run('python3', ['tools/doc-counts.py']).trim());
+    // The rebuild-from-sources record (tools/ingest/) follows the bank: its
+    // packet list and each question's differences from its parsed source.
+    // (Only with the sources downloaded, tools/ingest/fetch.js and extract.js:
+    // without them every question would be recorded as kept whole.)
+    if (fs.existsSync(path.join(ROOT, '.ingest', 'text'))) {
+      run('node', ['tools/ingest/sources.js']);
+      console.log(run('node', ['tools/ingest/build.js', '--write-corrections']).trim().split('\n').pop());
+    } else console.log('tools/ingest corrections not refreshed: run fetch.js and extract.js, then build.js --write-corrections');
     run('node', ['tools/stamp-assets.js']);
     try { run('npm', ['test', '--silent']); console.log('npm test: pass'); }
     catch (e) { console.log('npm test: FAILED - run `npm test` and fix before committing'); process.exitCode = 1; }

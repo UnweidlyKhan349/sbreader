@@ -1,0 +1,12 @@
+[
+{"rl": "Round 7", "r": 7, "u": "https://drive.google.com/file/d/1cDJZkrNafnU_scic9OyzKvAUMqaOil7e/view","q":[
+{"i":122638,"s":"ess","f":"MC","qt":"tossup","n":14,"q":"Which of the following best characterizes the pressure regimes of a surface-level cyclonic system?","c":{"W":"High pressure at the surface, high pressure aloft","X":"High pressure at the surface, low pressure aloft","Y":"Low pressure at the surface, high pressure aloft","Z":"Low pressure at the surface, low pressure aloft"},"a":{"t":"Low pressure at the surface, high pressure aloft","l":"Y"},"x":"The key is arguable: a mid-latitude surface cyclone usually sits under a trough (low pressure) aloft; low over high fits only warm-core lows"}
+]},
+{"rl": "Round 9", "r": 9, "u": "https://drive.google.com/file/d/1rBeksmfBpJJnWawcotMhCLQ3BBg_mSyz/view","q":[
+{"i":122729,"s":"bio","f":"MC","qt":"bonus","n":9,"q":"Which of the following would NOT be seen in a patient with excessively high levels of muscarine?","c":{"W":"Constricted pupils","X":"Skeletal muscle contraction","Y":"Enteric muscle relaxation","Z":"Vasodilation"},"a":{"t":"Skeletal muscle contraction","l":"X"},"x":"Two choices are right: muscarinic stimulation contracts enteric smooth muscle, so enteric relaxation would not be seen either, besides skeletal muscle contraction"}
+]},
+{"rl": "Round 12", "r": 12, "u": "https://drive.google.com/file/d/1glOljzxuu3XuwiMG_QW5IcpwZfoUPXMZ/view","q":[
+{"i":122886,"s":"ess","f":"MC","qt":"tossup","n":13,"q":"In which of the following regions of the H-R diagram would a star’s core metallicity change the least over time?","c":{"W":"Main sequence","X":"Red giant branch","Y":"Horizontal branch","Z":"Asymptotic giant branch"},"a":{"t":"Main sequence","l":"W"},"x":"Two choices are right: a red giant's inert helium core gains no metals either, so its metallicity barely changes, as on the main sequence"},
+{"i":122909,"s":"energy","f":"SA","qt":"bonus","n":24,"q":"Researchers in MIT’s Improbable AI lab are developing novel programming languages to study the generalizability of the ability of LLMs to solve basic coding tasks. Identify all of the following three features that all Turing-complete programming languages must support: 1) Variables 2) Functions 3) Memory access","a":{"t":"3 ONLY"},"x":"The key is arguable: lambda calculus is Turing complete with no explicit memory access, and Brainfuck without variables or functions"}
+]}
+]

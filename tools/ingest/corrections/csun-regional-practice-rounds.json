@@ -23,7 +23,7 @@
 {"i":118078,"m":2,"set":{"q":"The physical appearance and properties of an organism, also known as the expression of the genetic makeup, is called the:","c":true,"c.W":"phenotype","c.X":"pangenesis","c.Y":"parental trait","c.Z":"genotype","a.t":"phenotype","a.l":"W"}},
 {"i":118079,"m":18,"set":{"q":"Three capacitors with different capacitances are connected in series. Which of the following statements is TRUE?","c":true,"c.W":"All three of the capacitors have the same potential difference between their plates.","c.X":"The magnitude of the charge is the same on all of the capacitor plates.","c.Y":"The capacitance of the system depends on the voltage applied across the three capacitors.","c.Z":"the equivalent capacitance of the system is larger than the largest individual capacitance.","a.t":"The magnitude of the charge is the same on all of the capacitor plates.","a.l":"X"}},
 {"i":118080,"m":26,"set":{"q":"What type of star has a relatively low effective temperature (3,000 to 4,000 kelvins), and has a large radius, about 100 times that of the Sun?"}},
-{"i":118081,"m":30},
-{"i":118082,"m":45,"set":{"q":"Express the decimal number 27 in Base 16."}},
+{"i":118081,"m":30,"set":{"a.ac":["4 electrons"]}},
+{"i":118082,"m":45,"set":{"q":"Express the decimal number 27 in Base 16.","a.ac":["0x1B"]}},
 {"i":118083,"m":47}]
 ]

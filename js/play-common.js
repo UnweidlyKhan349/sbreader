@@ -270,6 +270,19 @@
     };
   }
 
+  // Is a key pressed here meant for a field the player is typing in (so the
+  // shortcuts leave it alone)? A text box, a text area, a drop-down or an
+  // editable area is; a slider, a checkbox or a toggle someone just clicked
+  // isn't, so n, s, p and Space still work after setting the rounds or the
+  // reading speed.
+  const TEXT_INPUTS = new Set(['text', 'search', 'email', 'password', 'number', 'url', 'tel', 'date', 'time', '']);
+  function typingIn(el) {
+    if (!el || !el.tagName) return false;
+    if (el.isContentEditable) return true;
+    if (el.tagName === 'TEXTAREA' || el.tagName === 'SELECT') return true;
+    return el.tagName === 'INPUT' && TEXT_INPUTS.has((el.getAttribute('type') || '').toLowerCase());
+  }
+
   // A new question is drawn where the last one was, so a selection the
   // player left in the question (to copy it) would run on into the new
   // question's words as they appear: it's let go when the next one starts.
@@ -290,7 +303,7 @@
   }
 
   window.SBPlay = {
-    subjectButtons, packetSelect, historyCard, linkQuestionInfo, toggleLatest, starLatest, repaintStars, headerStar, answerReportLink, releaseQuestionSelection,
+    subjectButtons, packetSelect, historyCard, linkQuestionInfo, toggleLatest, starLatest, repaintStars, headerStar, answerReportLink, releaseQuestionSelection, typingIn,
     packetsOf, parsePacketNumbers,
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = window.SBPlay;

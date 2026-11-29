@@ -92,7 +92,7 @@
 [
 {"i":89070,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
-{"i":89071,"m":0,"set":{"n":24,"a.ac":["DOUBLES","DOUBLED"]}}],
+{"i":89071,"m":0,"set":{"n":24,"a.t":"DOUBLED","a.ac":["DOUBLES","IT IS DOUBLED","IT DOUBLES","2 TIMES"]}}],
 [
 {"i":89072,"m":0,"set":{"n":25}}],
 [

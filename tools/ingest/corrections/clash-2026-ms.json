@@ -17,7 +17,7 @@
 {"i":46396,"m":14,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46397,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46398,"m":17},
-{"i":46399,"m":18},
+{"i":46399,"m":18,"set":{"a.ac":["hydrogen nuclei"]}},
 {"i":46400,"m":19,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46401,"m":20},
 {"i":46402,"m":22}],
@@ -39,7 +39,7 @@
 {"i":46416,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":21,"q":"Nihar notes that the delta oxygen-18 proxy of an ice core shows increasing concentration of oxygen-18 as the age of the ice increases. If a hypertime chemical reaction has been occurring throughout the creation of this ice core, with a positive delta H and a positive delta S, how does the favorability of this reaction likely change as ice ages?","c":true,"c.W":"Increases","c.X":"Decreases","c.Y":"Stays the same","c.Z":"Indeterminate","a":true,"a.t":"Increases","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":46417,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":21,"q":"Echinoderms have symmetry similar to which of the following point groups?","c":true,"c.W":"C1","c.X":"Td","c.Y":"C5","c.Z":"Oh","a":true,"a.t":"C5","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":46418,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":21,"q":"Let (3x+1)/(x^2) represent Praneel's cortisol where x is measured in hours from his AP Government test. Which of the following best explains what symptoms may occur as time continues to infinity?","c":true,"c.W":"Higher calcium levels","c.X":"Lower cytokine concentrations","c.Y":"Higher T-cell counts","c.Z":"Low blood sugar levels","a":true,"a.t":"Lower cytokine concentrations","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
+{"i":46418,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":21,"q":"Let (3x+1)/(x^2) represent Praneel's cortisol where x is measured in hours from his AP Government test. Which of the following best explains what symptoms may occur as time continues to infinity?","c":true,"c.W":"Higher calcium levels","c.X":"Lower cytokine concentrations","c.Y":"Higher T-cell counts","c.Z":"Low blood sugar levels","a":true,"a.t":"Low blood sugar levels","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":46419,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46420,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -58,7 +58,7 @@
 [
 {"i":46432,"m":13},
 {"i":46433,"m":14},
-{"i":46434,"m":15},
+{"i":46434,"m":15,"set":{"a.ac":["calvin-benson cycle","calvin benson cycle"]}},
 {"i":46435,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46436,"m":17,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46437,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -79,7 +79,7 @@
 {"i":46452,"m":33},
 {"i":46453,"m":34},
 {"i":46454,"m":35,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46455,"m":36},
+{"i":46455,"m":36,"set":{"a.ac":["H^+","hydrogen ions"]}},
 {"i":46456,"m":37,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46457,"m":38},
 {"i":46458,"m":39},
@@ -104,9 +104,9 @@
 {"i":46476,"m":14,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46477,"m":15,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46478,"m":16},
-{"i":46479,"m":17},
+{"i":46479,"m":17,"set":{"a.ac":["e-"]}},
 {"i":46480,"m":18},
-{"i":46481,"m":19},
+{"i":46481,"m":19,"set":{"a.ac":["M31"]}},
 {"i":46482,"m":20},
 {"i":46483,"m":21}],
 [
@@ -116,7 +116,7 @@
 {"i":46486,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46487,"m":25},
 {"i":46488,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46489,"m":27},
+{"i":46489,"m":27,"set":{"a.ac":["limiting reagent"]}},
 {"i":46490,"m":28},
 {"i":46491,"m":29},
 {"i":46492,"m":30},
@@ -150,7 +150,7 @@
 {"i":46519,"m":14,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46520,"m":15,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46521,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46522,"m":17},
+{"i":46522,"m":17,"set":{"a.ac":["To the reactants","left","toward the reactants","reverse direction"]}},
 {"i":46523,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46524,"m":19},
 {"i":46525,"m":20,"set":{"a.t":"10√2"}},
@@ -161,7 +161,7 @@
 {"i":46530,"m":25},
 {"i":46531,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46532,"m":27},
-{"i":46533,"m":28},
+{"i":46533,"m":28,"set":{"a.ac":["cb"]}},
 {"i":46534,"m":29},
 {"i":46535,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46536,"m":31,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -203,7 +203,7 @@
 {"i":46570,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":12,"q":"Let f(x) = (x-2)^2 + 5 and g(x) = √x. What is f(g(4)) - g(f(4))?","a":true,"a.t":"2"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":46571,"m":24},
-{"i":46572,"m":25},
+{"i":46572,"m":25,"set":{"a.ac":["central dogma of molecular biology"]}},
 {"i":46573,"m":26},
 {"i":46574,"m":27,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46575,"m":28},
@@ -221,7 +221,7 @@
 {"i":46585,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46586,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46587,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":21,"q":"A plant located at the summit of a mountain is receiving light from the rising sun. In which of the following cardinal directions will most auxin accumulate on the plant?","c":true,"c.W":"North","c.X":"West","c.Y":"South","c.Z":"East","a":true,"a.t":"West","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
-{"i":46588,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":21,"q":"Chelicates are named for what type of structure, commonly seen in the subphylum Chelicerata?","a":true,"a.t":"Fang","a.ac":["Chelicerae"]},"order":["s","f","qt","n","q","a"]},
+{"i":46588,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":21,"q":"Chelicates are named for what type of structure, commonly seen in the subphylum Chelicerata?","a":true,"a.t":"Fang","a.ac":["Chelicerae","chelicera"]},"order":["s","f","qt","n","q","a"]},
 {"i":46589,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":21,"q":"At the compensation depth, the pressure beneath mountain and normal crust are the same because of isostasy. Isostasy is an application of what physical principle?","a":true,"a.t":"Archimedes"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":46590,"m":0},
@@ -230,7 +230,7 @@
 {"i":46592,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":2,"q":"At what x-coordinate does the function f(x) = 2x^2 - 8x + 6 reach a minimum?","a":true,"a.t":"2"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":46593,"m":3,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46594,"m":4},
+{"i":46594,"m":4,"set":{"a.ac":["Oxygen","molecular oxygen"]}},
 {"i":46595,"m":5},
 {"i":46596,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46597,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -256,7 +256,7 @@
 {"i":46615,"m":25,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46616,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46617,"m":27},
-{"i":46618,"m":28},
+{"i":46618,"m":28,"set":{"a.ac":["glacial till"]}},
 {"i":46619,"m":29,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46620,"m":30},
 {"i":46621,"m":31},
@@ -264,11 +264,11 @@
 [
 {"i":46623,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":17,"q":"Which of the following is equivalent to e^(i*π/6)?","c":true,"c.W":"1/2 + i*√3/2","c.X":"1/2 - i*√3/2","c.Y":"√3/2 + i/2","c.Z":"√3/2 - i/2","a":true,"a.t":"√3/2 + i/2","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":46624,"m":34},
-{"i":46625,"m":35},
+{"i":46624,"m":34,"set":{"a.ac":["termination codons"]}},
+{"i":46625,"m":35,"set":{"a.ac":["phalanx"]}},
 {"i":46626,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46627,"m":37,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46628,"m":38},
+{"i":46628,"m":38,"set":{"a.ac":["escarpment","escarpments"]},"sub":{"a":["t","ac","rj"]}},
 {"i":46629,"m":39},
 {"i":46630,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":21,"q":"Through which of the following pathways do echinoderms operate their tube feet?","c":true,"c.W":"Electrochemical signals","c.X":"Suction","c.Y":"Hydraulic pressure","c.Z":"Rotary muscles","a":true,"a.t":"Hydraulic pressure","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":46631,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":21,"q":"What line on a binary phase diagram indicates the temperature below which the mixture is entirely solid?","a":true,"a.t":"Solidus"},"order":["s","f","qt","n","q","a"]},
@@ -278,7 +278,7 @@
 {"i":46634,"m":1},
 {"i":46635,"m":2,"set":{"q":"Find all solutions of x that satisfy |x - 6| = 22."}},
 {"i":46636,"m":3,"set":{"q":"What is the units digit of 2^20 + 3^20 + 5^20?"}},
-{"i":46637,"m":4},
+{"i":46637,"m":4,"set":{"a.ac":["wernicke"]}},
 {"i":46638,"m":5,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46639,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46640,"m":7,"set":{"q":"Aragonite, a polymorph of calcite, has chemical formula CaCO3. Given that the Ksp of aragonite in pure water is approximately 5 × 10^-9 at 25 degrees Celsius, which of the following is the molar solubility of aragonite at this temperature, to two significant figures and in scientific notation?","c.W":"2.2 × 10^-4","c.X":"9.8 × 10^-4","c.Y":"3.6 × 10^-5","c.Z":"7.1 × 10^-5","a.t":"7.1 × 10^-5"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -295,7 +295,7 @@
 {"i":46650,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":9,"q":"Given that the Ka of acetic acid is 1.8 × 10^-5, what is the pH of 0.1 molar acetic acid to one significant figure?","c":true,"c.W":"2","c.X":"3","c.Y":"4","c.Z":"5","a":true,"a.t":"3","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":46651,"m":18},
-{"i":46652,"m":19},
+{"i":46652,"m":19,"set":{"a.ac":["b horizon"]}},
 {"i":46653,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46654,"m":21},
 {"i":46655,"m":22},
@@ -305,7 +305,7 @@
 {"i":46659,"m":26,"set":{"q":"By name or number, order the following 3 cations by increasing atomic radius: 1) K+ 2) Mg^(2+) 3) Ca^(2+)"}},
 {"i":46660,"m":27},
 {"i":46661,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46662,"m":29},
+{"i":46662,"m":29,"set":{"a.ac":["24h50m"]}},
 {"i":46663,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46664,"m":31},
 {"i":46665,"m":32,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -316,8 +316,8 @@
 {"i":46670,"m":37,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46671,"m":38},
 {"i":46672,"m":39},
-{"i":46673,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":21,"q":"Naveen is tracing infection cases of hantavirus. He wants to explore all possible infection pathways at one level at a time before going deeper. What broad search strategy would be most appropriate?","a":true,"a.t":"Breadth-first search"},"order":["s","f","qt","n","q","a"]},
-{"i":46674,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":21,"q":"What symmetry operation occurs when a structure is inverted about a point and then rotated?","a":true,"a.t":"Improper rotation"},"order":["s","f","qt","n","q","a"]},
+{"i":46673,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":21,"q":"Naveen is tracing infection cases of hantavirus. He wants to explore all possible infection pathways at one level at a time before going deeper. What broad search strategy would be most appropriate?","a":true,"a.t":"Breadth-first search","a.ac":["BFS"]},"order":["s","f","qt","n","q","a"]},
+{"i":46674,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":21,"q":"What symmetry operation occurs when a structure is inverted about a point and then rotated?","a":true,"a.t":"Improper rotation","a.ac":["rotoreflection"]},"order":["s","f","qt","n","q","a"]},
 {"i":46675,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":21,"q":"Order the following 3 types of plant cells by increasing bulk modulus: 1) Collenchyma 2) Sclerenchyma 3) Parenchyma","a":true,"a.t":"3, 1, 2"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":46676,"m":0},
@@ -325,7 +325,7 @@
 {"i":46678,"m":2,"set":{"q":"What is the slope of the line with equation 4x - 9y = 24?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46679,"m":3},
 {"i":46680,"m":4},
-{"i":46681,"m":5},
+{"i":46681,"m":5,"set":{"a.ac":["ACTH","corticotropin"]}},
 {"i":46682,"m":6},
 {"i":46683,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46684,"m":8},
@@ -346,7 +346,7 @@
 {"i":46699,"m":23},
 {"i":46700,"m":24},
 {"i":46701,"m":25,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46702,"m":26,"set":{"a.ac":["hydrogen bonding"]}},
+{"i":46702,"m":26,"set":{"a.ac":["hydrogen bonding","high specific heat","specific heat capacity","specific heat"]}},
 {"i":46703,"m":27,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46704,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46705,"m":29},
@@ -355,8 +355,8 @@
 {"i":46708,"m":32},
 {"i":46709,"m":33},
 {"i":46710,"m":34},
-{"i":46711,"m":35},
-{"i":46712,"m":36},
+{"i":46711,"m":35,"set":{"a.ac":["casparian band"]}},
+{"i":46712,"m":36,"set":{"a.ac":["F"]}},
 {"i":46713,"m":37,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46714,"m":38},
 {"i":46715,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -382,13 +382,13 @@
 [
 {"i":46732,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":7,"q":"What is the set of solutions to the inequality √(x - 6) < 3?","c":true,"c.W":"[6, 15]","c.X":"(6, 15]","c.Y":"[6, 15)","c.Z":"(6, 15)","a":true,"a.t":"[6, 15)","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":46733,"m":14}],
+{"i":46733,"m":14,"set":{"a.ac":["triploid endosperm"]}}],
 [
-{"i":46734,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":8,"q":"In contrast to Osteichthyes that have bony skeletons, what class of fishes includes sharks and rays and possesses skeletons made of cartilage?","a":true,"a.t":"Chondrichthyes"},"order":["s","f","qt","n","q","a"]}],
+{"i":46734,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":8,"q":"In contrast to Osteichthyes that have bony skeletons, what class of fishes includes sharks and rays and possesses skeletons made of cartilage?","a":true,"a.t":"Chondrichthyes","a.ac":["cartilaginous fishes","chondrichthyans"]},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":46735,"m":16},
+{"i":46735,"m":16,"set":{"a.ac":["azeotropic mixture","minimum boiling azeotrope"]}},
 {"i":46736,"m":17},
-{"i":46737,"m":18},
+{"i":46737,"m":18,"set":{"a.ac":["snowball"]}},
 {"i":46738,"m":19,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46739,"m":20},
 {"i":46740,"m":21},
@@ -396,7 +396,7 @@
 {"i":46742,"m":23,"set":{"q":"Which of the following expressions is equivalent to sin(π/3)*cos(π/4)+cos(π/3)*sin(π/4).","c.W":"sin(π/7)","c.X":"cos(π/7)","c.Y":"sin(7π/12)","c.Z":"cos(7π/12)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46743,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46744,"m":25,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46745,"m":26},
+{"i":46745,"m":26,"set":{"a.ac":["dipolar ion"]}},
 {"i":46746,"m":27},
 {"i":46747,"m":28},
 {"i":46748,"m":29},
@@ -405,12 +405,12 @@
 {"i":46751,"m":32,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46752,"m":33},
 {"i":46753,"m":34},
-{"i":46754,"m":35},
-{"i":46755,"m":36},
+{"i":46754,"m":35,"set":{"a.ac":["qc","quiescent centre"]}},
+{"i":46755,"m":36,"set":{"a.ac":["buffer solution"]}},
 {"i":46756,"m":37,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46757,"m":38},
-{"i":46758,"m":39},
-{"i":46759,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":21,"q":"If the shepherd moons of Saturn did not exist, dust particles composing some of Saturn's rings would fall in towards Saturn due to the Poynting-Robertson effect which is based on what force arising from the sun's light rays providing mechanical force on a surface?","a":true,"a.t":"Radiation pressure"},"order":["s","f","qt","n","q","a"]},
+{"i":46757,"m":38,"set":{"a.ac":["fizzing"]}},
+{"i":46758,"m":39,"set":{"a.ac":["free-floating planet","orphan planet"]}},
+{"i":46759,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":21,"q":"If the shepherd moons of Saturn did not exist, dust particles composing some of Saturn's rings would fall in towards Saturn due to the Poynting-Robertson effect which is based on what force arising from the sun's light rays providing mechanical force on a surface?","a":true,"a.t":"Radiation pressure","a.ac":["radiation pressure force"]},"order":["s","f","qt","n","q","a"]},
 {"i":46760,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":21,"q":"Varyan recently learned that gypsum is sometimes used in bread to improve bread quality. Which of the following three options is likely a use for the gypsum: 1) Acting as a buffer for dough acidity 2) Providing food for yeast for leavening 3) Encouraging powder agglomeration","a":true,"a.t":"1 and 2"},"order":["s","f","qt","n","q","a"]},
 {"i":46761,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":21,"q":"Which of the following describes how planetary differentiation affects a planet's center of mass and its chemical distribution?","c":true,"c.W":"Shifts inward, siderophiles rise over lithophiles","c.X":"Shifts inward, lithophiles rise over siderophiles","c.Y":"Stays the same, siderophiles rise over lithophiles","c.Z":"Stays the same, lithophiles rise over siderophiles","a":true,"a.t":"Stays the same, lithophiles rise over siderophiles","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
 [
@@ -418,11 +418,11 @@
 [
 {"i":71199,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":1,"q":"A flame test was performed to confirm the identity of a metal ion in solution. The result was a green flame. Which of the following metal ions is indicated?","c":true,"c.W":"copper","c.X":"Sodium","c.Y":"Strontium","c.Z":"Zinc","a":true,"a.t":"copper","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":71204,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":1,"q":"What is the name for a large ice platform floating on the ocean and extending out from a glacier?","a":true,"a.t":"Ice shelf"},"order":["s","f","qt","n","q","a"]}],
+{"i":71204,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":1,"q":"What is the name for a large ice platform floating on the ocean and extending out from a glacier?","a":true,"a.t":"Ice shelf","a.ac":["ice shelves"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":71157,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":1,"q":"While cells typically contain a large mass of DNA in either the nucleus or nucleoid, what small circular DNA molecules freely float in the cytoplasm?","a":true,"a.t":"Plasmids"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":71201,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":1,"q":"The Rutherford Gold Foil experiment disproved J.J. Thomson’s plum pudding model of the atom, as some alpha particles deflected off of the gold foil. Which model of the atom was then proposed based on this observation?","a":true,"a.t":"Nuclear model"},"order":["s","f","qt","n","q","a"]}],
+{"i":71201,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":1,"q":"The Rutherford Gold Foil experiment disproved J.J. Thomson’s plum pudding model of the atom, as some alpha particles deflected off of the gold foil. Which model of the atom was then proposed based on this observation?","a":true,"a.t":"Nuclear model","a.ac":["nuclear atom","Rutherford model","Rutherford nuclear model"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":71205,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":1,"q":"What fossils are formed when volcanic ash rapidly buries trees, which then come into contact with mineral-rich groundwater, allowing for the precipitation of chalcedony?","a":true,"a.t":"Petrified wood"},"order":["s","f","qt","n","q","a"]}],
 [
@@ -436,7 +436,7 @@
 [
 {"i":71158,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":2,"q":"In which of the following animals would you expect pulmocutaneous circulation?","c":true,"c.W":"Bald eagle","c.X":"Atlantic cod","c.Y":"African elephant","c.Z":"Tree frog","a":true,"a.t":"Tree frog","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":71207,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":2,"q":"What sulfide mineral is the most common ore of lead?","a":true,"a.t":"Galena"},"order":["s","f","qt","n","q","a"]}],
+{"i":71207,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":2,"q":"What sulfide mineral is the most common ore of lead?","a":true,"a.t":"Galena","a.ac":["pbs"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":71249,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":2,"q":"Varyan draws 3 circles of radius 2, with one centered at the point (0,0), another centered at the point (2,0), and the third centered at the point (1, √3). What is the area of the region overlapped by all 3 circles?","a":true,"a.t":"2π - 2√3","a.ac":["2pi - 2√3"]},"order":["s","f","qt","n","q","a"]}],
 [
@@ -460,9 +460,9 @@
 [
 {"i":71211,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":4,"q":"What type of water is formed when freshwater discharged begins mixing with saltwater?","a":true,"a.t":"Brackish"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":71163,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":5,"q":"What is the name for the genetic condition in which the body is not able to coagulate its own blood, leading to continuous and dangerous bleeding?","a":true,"a.t":"Hemophilia"},"order":["s","f","qt","n","q","a"]}],
+{"i":71163,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":5,"q":"What is the name for the genetic condition in which the body is not able to coagulate its own blood, leading to continuous and dangerous bleeding?","a":true,"a.t":"Hemophilia","a.ac":["haemophilia"]},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":71212,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":5,"q":"What glacial landform refers to a lake that fills a bowl-shaped depression or valley, also known as a cirque?","a":true,"a.t":"Tarn"},"order":["s","f","qt","n","q","a"]}],
+{"i":71212,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":5,"q":"What glacial landform refers to a lake that fills a bowl-shaped depression or valley, also known as a cirque?","a":true,"a.t":"Tarn","a.ac":["cirque lake"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":71164,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":5,"q":"What is the scientific name, including genus and species, for the coyote?","a":true,"a.t":"Canis latrans"},"order":["s","f","qt","n","q","a"]}],
 [
@@ -484,11 +484,11 @@
 [
 {"i":71217,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":7,"q":"Binary black hole systems are detected using sensors such as LIGO because of what disturbances in spacetime?","a":true,"a.t":"Gravitational waves"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":71169,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":8,"q":"What pigment contributes the most to granting rhodophytes, or red algae, their characteristic red color?","a":true,"a.t":"Phycoerythrin"},"order":["s","f","qt","n","q","a"]}],
+{"i":71169,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":8,"q":"What pigment contributes the most to granting rhodophytes, or red algae, their characteristic red color?","a":true,"a.t":"Phycoerythrin","a.ac":["PE"]},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":71218,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":8,"q":"Because the Sun is a main-sequence star, what stellar remnant will it leave after its life cycle ends?","a":true,"a.t":"Planetary nebula"},"order":["s","f","qt","n","q","a"]}],
+{"i":71218,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":8,"q":"Because the Sun is a main-sequence star, what stellar remnant will it leave after its life cycle ends?","a":true,"a.t":"White dwarf","a.ac":["white dwarf star","a white dwarf"]},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":71170,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":8,"q":"What is the name for the overhanging ends of DNA left when restriction enzymes digest a DNA sample at a restriction site?","a":true,"a.t":"Sticky ends"},"order":["s","f","qt","n","q","a"]}],
+{"i":71170,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":8,"q":"What is the name for the overhanging ends of DNA left when restriction enzymes digest a DNA sample at a restriction site?","a":true,"a.t":"Sticky ends","a.ac":["cohesive ends"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":71219,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":8,"q":"Which of the following correctly describes the sorting of sediment in a levee:","c":true,"c.W":"Largest sediments closer to the river","c.X":"Largest sediments further from the river","c.Y":"Largest sediments distributed throughout the levee","c.Z":"No distinguishable pattern in sorting","a":true,"a.t":"Largest sediments closer to the river","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":71220,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":9,"q":"What karst topography structures are tall, made of soluble rock such as limestone, and left behind after surrounding rock is dissolved?","a":true,"a.t":"Towers"},"order":["s","f","qt","n","q","a"]}],

@@ -781,8 +781,7 @@
     document.addEventListener('keydown', (e) => {
       if (e.ctrlKey || e.metaKey || e.altKey) return;
       if (window.SBSite && SBSite.modalOpen()) return;
-      const tag = (e.target && e.target.tagName) || '';
-      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (SBPlay.typingIn(e.target)) return;
       const log = document.getElementById('questionLog');
       switch ((e.key || '').toLowerCase()) {
         case ' ':

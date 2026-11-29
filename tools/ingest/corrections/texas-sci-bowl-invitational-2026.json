@@ -1,6 +1,6 @@
 [
 [
-{"i":67915,"m":0}],
+{"i":67915,"m":0,"set":{"a.ac":["K"]}}],
 [
 {"i":67916,"m":241,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
@@ -15,7 +15,7 @@
 {"i":67924,"m":249}],
 [
 {"i":67925,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":67926,"m":11,"set":{"q":"If the membrane potential is equal to the equilibrium potential for K^(+), what is the net movement of K^(+) across the membrane"}},
+{"i":67926,"m":11,"set":{"q":"If the membrane potential is equal to the equilibrium potential for K^(+), what is the net movement of K^(+) across the membrane","a.ac":["no net movement"]}},
 {"i":67927,"m":12,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":67928,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":67929,"m":14},
@@ -26,12 +26,12 @@
 {"i":67933,"m":258,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":67934,"m":19},
-{"i":67935,"m":20}],
+{"i":67935,"m":20,"set":{"a.ac":["autoimmunity"]}}],
 [
 {"i":67936,"m":261,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":67937,"m":22},
-{"i":67938,"m":23},
+{"i":67938,"m":23,"set":{"a.ac":["327 c"]}},
 {"i":67939,"m":24},
 {"i":67940,"m":25,"set":{"c.W":"1/2","c.X":"1/3","c.Y":"1/4","c.Z":"1/5","a.t":"1/4"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":67941,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -73,16 +73,16 @@
 [
 {"i":67965,"m":10,"set":{"q":"In bacteria, which region of DNA does RNA polymerase initially recognize and bind?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":67966,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":67967,"m":12,"set":{"q":"Which equation states that absorptivity is proportional to the product of concentration and optical path length?"}},
+{"i":67967,"m":12,"set":{"q":"Which equation states that absorptivity is proportional to the product of concentration and optical path length?","a.ac":["Beer's law"]}},
 {"i":67968,"m":13,"set":{"q":"Identify all of the following statements that correctly pairs a molecular geometry with all of its bond angles. 1) Tetrahedral, 109.5° only 2) Trigonal Bipyramidal, 90° and 180° 3) Octahedral, 90° and 180°"}},
 {"i":67969,"m":14},
 {"i":67970,"m":15},
 {"i":67971,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":67972,"m":17},
 {"i":67973,"m":18},
-{"i":67974,"m":19},
+{"i":67974,"m":19,"set":{"a.ac":["125 yr"]}},
 {"i":67975,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":67976,"m":21}],
+{"i":67976,"m":21,"set":{"a.ac":["ten percent"]}}],
 [
 {"i":67977,"m":402},
 {"i":67978,"m":403,"set":{"q":"Which of the following is an example of a substitutional alloy?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -91,7 +91,7 @@
 {"i":67980,"m":25,"set":{"c.W":"4/11","c.X":"2/3","c.Y":"9/11","c.Z":"19/20","a.t":"9/11"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":67981,"m":26},
 {"i":67982,"m":27},
-{"i":67983,"m":28},
+{"i":67983,"m":28,"set":{"a.ac":["baseline and wavelength"]}},
 {"i":67984,"m":29,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":67985,"m":30},
 {"i":67986,"m":31},
@@ -119,11 +119,11 @@
 {"i":68001,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68002,"m":7,"set":{"a.t":"8 × 10^-6"}}],
 [
-{"i":68003,"m":208}],
+{"i":68003,"m":208,"set":{"a.t":"CARBONATE COMPENSATION DEPTH","a.ac":["calcite compensation depth","calcium carbonate compensation depth"]}}],
 [
 {"i":68004,"m":9},
 {"i":68005,"m":10,"set":{"q":"Loss of negative feedback by thyroid hormone on the pituitary and hypothalamus would most likely cause which of the following conditions?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68006,"m":11},
+{"i":68006,"m":11,"set":{"a.ac":["18 cM"]}},
 {"i":68007,"m":12,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68008,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68009,"m":14,"set":{"q":"Michael is playing Zetamac, where he can solve 68 questions in a 120-second round. If he maintains from this rate, how many questions could he solve in a 5 minute round?"}},
@@ -131,7 +131,7 @@
 {"i":68011,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68012,"m":17},
 {"i":68013,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68014,"m":19,"set":{"q":"RR Lyrae stars pulsate due to their radiative opacity varying with their temperature. What is the name for this interaction?"}},
+{"i":68014,"m":19,"set":{"q":"RR Lyrae stars pulsate due to their radiative opacity varying with their temperature. What is the name for this interaction?","a.ac":["Eddington Valve","k-mechanism"]}},
 {"i":68015,"m":20},
 {"i":68016,"m":21},
 {"i":68017,"m":22,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
@@ -157,7 +157,7 @@
 {"i":68031,"m":36},
 {"i":68032,"m":37},
 {"i":68033,"m":38,"set":{"q":"Order the following stages of intermediate-mass stellar evolution in increasing chronological order. 1) Red giant branch 2) Asymptotic giant branch 3) Blue loop"}},
-{"i":68034,"m":39}],
+{"i":68034,"m":39,"set":{"a.ac":["1 yr"]}}],
 [
 {"i":68035,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
@@ -176,13 +176,13 @@
 {"i":68045,"m":10},
 {"i":68046,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68047,"m":12},
-{"i":68048,"m":13,"set":{"a.t":"s^-1 · M^-4","a.ac":["liters to the fourth whole over second times moles to the fourth"]}},
+{"i":68048,"m":13,"set":{"a.t":"s^-1 · M^-4","a.ac":["liters to the fourth whole over second times moles to the fourth","L^4 mol^-4 s^-1"]}},
 {"i":68049,"m":14},
 {"i":68051,"m":16,"set":{"a.t":"2/3"}},
 {"i":68052,"m":17},
-{"i":68053,"m":18}],
+{"i":68053,"m":18,"set":{"a.ac":["hydrogen"]}}],
 [
-{"i":68054,"m":439},
+{"i":68054,"m":439,"set":{"a.ac":["zeeman splitting"]}},
 {"i":68055,"m":440}],
 [
 {"i":68056,"m":21}],
@@ -196,7 +196,7 @@
 {"i":68062,"m":27},
 {"i":68063,"m":28},
 {"i":68064,"m":29,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68065,"m":30},
+{"i":68065,"m":30,"set":{"a.ac":["lysogeny"]}},
 {"i":68066,"m":31,"set":{"a.ac":["mate copying","non-independent mate choice"]}},
 {"i":68067,"m":32},
 {"i":68068,"m":33},
@@ -209,7 +209,7 @@
 [
 {"i":68073,"m":458,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":68074,"m":39}],
+{"i":68074,"m":39,"set":{"a.ac":["Mw"]},"sub":{"a":["t","ac","rj"]}}],
 [
 {"i":68075,"m":0},
 {"i":68076,"m":1},
@@ -225,7 +225,7 @@
 {"i":68085,"m":470}],
 [
 {"i":68086,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68087,"m":12},
+{"i":68087,"m":12,"set":{"a.ac":["azeotropic mixture"]}},
 {"i":68088,"m":13,"set":{"q":"When 64 grams of methane are completely combusted, to the nearest integer, how many grams of carbon dioxide are produced?"}}],
 [
 {"i":68089,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":8,"q":"What is 7^15 (mod 50)?","a":true,"a.t":"43"},"order":["s","f","qt","n","q","a"]}],
@@ -240,7 +240,7 @@
 [
 {"i":68095,"m":480,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":68096,"m":21},
+{"i":68096,"m":21,"set":{"a.ac":["NMDAR"]}},
 {"i":68097,"m":22,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68098,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68099,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -259,7 +259,7 @@
 {"i":68110,"m":35},
 {"i":68111,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68112,"m":37},
-{"i":68113,"m":38},
+{"i":68113,"m":38,"set":{"a.ac":["syncline fold"]}},
 {"i":68114,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":68115,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
@@ -275,7 +275,7 @@
 {"i":68121,"m":6,"set":{"q":"The angular position of a point 50 centimeters away from the center of a rotating disc is given by θ(t) = t^4, where t is time in seconds. What is the translational velocity, in meters per second, of the point at t = 2 seconds?"}},
 {"i":68122,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68123,"m":8,"set":{"q":"What type of waves are formed when polar air moves towards the equator while tropical air moves toward the poles, typically associated with the jetstream?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68124,"m":9},
+{"i":68124,"m":9,"set":{"a.ac":["42 hdd"]}},
 {"i":68125,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":68126,"m":161,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
@@ -286,7 +286,7 @@
 {"i":68130,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68131,"m":17},
 {"i":68132,"m":18},
-{"i":68133,"m":19}],
+{"i":68133,"m":19,"set":{"a.ac":["Ophiolite","ophiolite complex"]}}],
 [
 {"i":68134,"m":170,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68135,"m":171}],
@@ -328,7 +328,7 @@
 [
 {"i":68164,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68165,"m":1},
-{"i":68166,"m":2}],
+{"i":68166,"m":2,"set":{"a.ac":["LJ potential"]}}],
 [
 {"i":68167,"m":103,"set":{"q":"Which of the following is true about meso compounds? 1) A compound with one chiral center can be a meso compound 2) meso compounds are not optically active 3) Meso compounds must have an internal plane of symmetry"}}],
 [
@@ -355,7 +355,7 @@
 {"i":68184,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68185,"m":21},
 {"i":68186,"m":22},
-{"i":68187,"m":23}],
+{"i":68187,"m":23,"set":{"a.ac":["equipartition of energy"]}}],
 [
 {"i":68188,"m":124,"set":{"q":"If f(x) = x^6 − 3x^5 − 4x^4 − 3x^3 + 2x, which of the following is a valid possible number of real negative zeroes by Descarte’s rule of signs?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
@@ -376,9 +376,9 @@
 {"i":68201,"m":137}],
 [
 {"i":68202,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68203,"m":39},
+{"i":68203,"m":39,"set":{"a.ac":["C3","characteristic energy C3"]},"sub":{"a":["t","ac","rj"]}},
 {"i":68204,"m":40,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68205,"m":41,"set":{"q":"An increase in end-diastolic volume stretches cardiac muscle fibers, increasing stroke volume. What law best describes this phenomenon?"}},
+{"i":68205,"m":41,"set":{"q":"An increase in end-diastolic volume stretches cardiac muscle fibers, increasing stroke volume. What law best describes this phenomenon?","a.ac":["Starling law","Frank Starling mechanism","Starling's law of the heart"]}},
 {"i":68206,"m":42}],
 [
 {"i":68207,"m":143,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
@@ -387,7 +387,7 @@
 {"i":68209,"m":45},
 {"i":68210,"m":46,"set":{"q":"A substance has both its enthalpy and entropy doubled. By what factor does the exergy of the substance change?"}},
 {"i":68211,"m":47,"set":{"q":"A coil has inductance 0.2 henry and internal resistance 4 ohms. The coil is connected directly across a 12 volt ideal battery. After 0.05 seconds, which is closest to the current in amps?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68212,"m":48,"set":{"a.t":"K-Pg Mass Extinction","a.rj":["End-Cretaceous"]}},
+{"i":68212,"m":48,"set":{"a.t":"K-Pg Mass Extinction","a.ac":["K-T","Cretaceous-Paleogene","K-Pg","cretaceous-paleogene extinction"],"a.rj":["End-Cretaceous"]}},
 {"i":68213,"m":49}],
 [
 {"i":68214,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -407,7 +407,7 @@
 {"i":68224,"m":10,"set":{"c.W":"Strigolactones – attraction of mycorrhizal fungi to the roots","c.X":"Brassinosteroids – promote leaf abscission","c.Y":"Ethylene – induces the triple response","c.Z":"Methylsalicylic acid – induces immune response in the un-infected parts of the plant","a.t":"Brassinosteroids – promote leaf abscission"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68225,"m":11},
 {"i":68226,"m":12},
-{"i":68227,"m":13},
+{"i":68227,"m":13,"set":{"a.t":"2"}},
 {"i":68228,"m":14,"set":{"c.W":"6,500,000","c.X":"7,000,000","c.Y":"7,500,000","c.Z":"8,000,000","a.t":"7,500,000"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68229,"m":15,"set":{"a.t":"5/27"}},
 {"i":68230,"m":16,"set":{"c.W":"√(2/5)","c.X":"√(4/5)","c.Y":"√(5/4)","c.Z":"√(5/2)","a.t":"√(4/5)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -430,7 +430,7 @@
 {"i":68243,"m":29},
 {"i":68244,"m":30},
 {"i":68245,"m":31,"set":{"a.t":"1 and 3"}},
-{"i":68246,"m":32},
+{"i":68246,"m":32,"set":{"a.t":"2,1,3","a.rj":["3,1,2"]}},
 {"i":68247,"m":33}],
 [
 {"i":68248,"m":534,"set":{"q":"Let f(x) = 3x^3 − 8x^2 + 4x − 1. Which of the following best describes the graph y = f(x) at x = 1?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
@@ -439,7 +439,6 @@
 {"i":68250,"m":36,"set":{"q":"A string fixed at both ends has fundamental frequency f . If the tension is quadrupled and the length is doubled with unchanged linear density, in units of f, what is the new fundamental frequency?","c.W":"f/2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68251,"m":37},
 {"i":68252,"m":38,"set":{"q":"Identify all of the following three phenomena that occur on the Sun’s photosphere: 1) Granulation 2) Sunspots 3) Faculae"}},
-{"i":68253,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68254,"m":40,"set":{"q":"What triskelion protein coats vesicles during receptor-mediated endocytosis and promotes membrane curvature for vesicle formation?"}}],
 [
 {"i":68255,"m":541,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
@@ -454,11 +453,11 @@
 [
 {"i":68261,"m":547}],
 [
-{"i":68262,"m":48},
+{"i":68262,"m":48,"set":{"a.ac":["braided river"]}},
 {"i":68263,"m":49,"set":{"q":"Identify all of the following three properties that one would expect to observe at a passive continental margin: 1) Shallow continental slope 2) Thick sediment beds 3) Trench"}}],
 [
 {"i":68264,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68265,"m":1}],
+{"i":68265,"m":1,"set":{"a.ac":["kinetoplast DNA"]}}],
 [
 {"i":68266,"m":282,"set":{"q":"Order the following 3 molecules by increasing number of hydrogen donors. 1) Ammonia 2) Water 3) Hydrogen fluoride"}}],
 [
@@ -466,7 +465,7 @@
 {"i":68268,"m":5},
 {"i":68269,"m":6,"set":{"c.W":"0°","c.X":"60°","c.Y":"90°","c.Z":"180°","a.t":"90°"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68270,"m":7,"set":{"q":"A flywheel with moment of inertia I = 0.50 kg · m^2 rotates at 2.0 rev/s. A constant opposing torque of magnitude 1.0 N · m is applied until it stops. To two significant figures, how many revolutions does it make before stopping?"}},
-{"i":68271,"m":8,"set":{"q":"The sinking of cold, moist air in thunderstorms tends to form what kind of clouds?"}}],
+{"i":68271,"m":8,"set":{"q":"The sinking of cold, moist air in thunderstorms tends to form what kind of clouds?","a.ac":["mamma"]}}],
 [
 {"i":68272,"m":289,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68273,"m":290,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -477,11 +476,11 @@
 {"i":68277,"m":14},
 {"i":68278,"m":16,"set":{"q":"A long solid wire of radius R carries a steady current I uniformly distributed across its cross-section. What is the ratio between the magnitude of the magnetic field at a radius R/2 to that at a radius R at the surface of the wire?","c.W":"1/4","c.X":"1/2","a.t":"1/2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68279,"m":17,"set":{"q":"A parallel-plate capacitor with area A and separation d has half its area filled side-by-side with a dielectric of κ = 5 and the other half with air. Neglect fringing, what is the new capacitance in terms of the original capacitance C_0?","a.t":"3C_0"}},
-{"i":68280,"m":18,"set":{"a.ac":["TYPE 1B AND TYPE 1C"]}},
+{"i":68280,"m":18,"set":{"a.ac":["TYPE 1B AND TYPE 1C","ib and ic"]}},
 {"i":68281,"m":19},
 {"i":68282,"m":20},
 {"i":68283,"m":21,"set":{"q":"Identify all of the following three types of phospholipids that are found in the cell membrane of humans: 1) Phosphatidylethanolamine 2) Phosphatidylcholine 3) Phosphatidylserine"}},
-{"i":68284,"m":22}],
+{"i":68284,"m":22,"set":{"a.ac":["desiccant","drying reagent"]}}],
 [
 {"i":68285,"m":303,"set":{"a.t":"Michael Addition","a.ac":["conjugate addition"]}}],
 [
@@ -520,7 +519,7 @@
 [
 {"i":68310,"m":328}],
 [
-{"i":68311,"m":49}],
+{"i":68311,"m":49,"set":{"a.ac":["langmuir circulation cells","langmuir cells"]}}],
 [
 {"i":68312,"m":0,"set":{"q":"There are two regulatory mechanisms for the trp operon: one involving the trp repressor and the other involving the trpL sequence. Which of the following combinations of trp regulation occur when tryptophan levels are high?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68313,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -590,7 +589,7 @@
 {"i":68358,"m":96,"set":{"q":"A particle in a 1D infinite square well of width L has energies E_n = (nπℏ)^2/(2mL^2). The state at t = 0 is (|1⟩ + |2⟩)/√2. What is the smallest positive time t for which the probability density |ψ(x, t)|^2 is identical to |ψ(x, 0)|^2 for all x?","c.W":"2mL^2/(πℏ)","c.X":"4mL^2/(3πℏ)","c.Y":"4mL^2/(πℏ)","c.Z":"8mL^2/(3πℏ)","a.t":"4mL^2/(3πℏ)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":68359,"m":47,"set":{"q":"A particle of mass m and energy E encounters a step potential where V = V_0 for x > 0 and V = 0 for x < 0. If E = 2V_0, what is the ratio between the reflected current and the total incident probability current?","a.t":"17 − 12√2"}},
-{"i":68360,"m":48}],
+{"i":68360,"m":48,"set":{"a.ac":["low-angle normal faults","low angle normal faults"]}}],
 [
 {"i":68361,"m":99}],
 [
@@ -604,8 +603,8 @@
 {"i":68369,"m":8,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68370,"m":9},
 {"i":68371,"m":10},
-{"i":68372,"m":11},
-{"i":68373,"m":12,"set":{"q":"What name is given to the ratio of radiative relaxation events over the total of all relaxation processes for a fluorophore?"}},
+{"i":68372,"m":11,"set":{"a.ac":["pulmonary surfactant"]}},
+{"i":68373,"m":12,"set":{"q":"What name is given to the ratio of radiative relaxation events over the total of all relaxation processes for a fluorophore?","a.ac":["fluorescence quantum yield"]}},
 {"i":68374,"m":13,"set":{"q":"Order the following 3 symmetry elements by increasing number of axes in methane. 1) C_2 2) C_3 3) C_4"}},
 {"i":68375,"m":14},
 {"i":68376,"m":15,"set":{"q":"Consider all points that satisfy x + 2y + 3z = 18. What is the maximum value of xy^2z^3?"}},
@@ -636,7 +635,7 @@
 {"i":68396,"m":36,"set":{"q":"A 3D nonrelativistic ideal Fermi gas at T = 0 has total energy U and volume V. In terms of the energy density u = U/V, what is its pressure?","c.W":"u/3","c.X":"2u/3","c.Y":"2u/5","c.Z":"5u/2","a.t":"2u/3"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68397,"m":37,"set":{"q":"For a spin-1/2 3D ideal Fermi gas of number density n = N/V at T = 0, the filled Fermi sphere satisfies n = k_F^3/(3π^2). In terms of n, m, and ℏ, what is the Fermi energy E_F?","a.t":"E_F = (ℏ^2/2m)(3π^2n)^(2/3)","a.ac":["(ℏ^2(3π^2)^(2/3)/2m) n^(2/3)"]}}],
 [
-{"i":68398,"m":38,"set":{"a.ac":["ENCLEADUS, TITAN, MIMAS"]}},
+{"i":68398,"m":38,"set":{"q":"Crater saturation equilibrium is the state in which a surface is so heavily cratered that new impacts tend to erase older craters at roughly the same rate they form. Order the following three moons from least close to most close to crater saturation equilibrium: 1) Titan 2) Enceladus 3) Mimas","a.ac":["ENCLEADUS, TITAN, MIMAS"]}},
 {"i":68399,"m":39,"set":{"a.ac":["1","2","3"]}},
 {"i":68400,"m":40,"set":{"q":"During plant development and in response to wounding or pathogen attack, plants deposit a β-1,3-linked glucose polymer at plasmodesmata and phloem sieve plates to regulate intercellular transport. What is the name of this carbohydrate?"}}],
 [
@@ -660,7 +659,7 @@
 [
 {"i":68412,"m":602,"set":{"q":"In the Suzuki coupling, what functional group is coupled to aryl halides, forming a sp^2-sp^2 carbon-carbon bond?"}}],
 [
-{"i":68413,"m":3,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":68413,"m":3,"set":{"q":"Nathan prepares a cobalt hexacyanide complex that is determined to be a tripotassium salt. Which of these descriptors apply?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":68414,"m":604,"set":{"q":"Given that 100! ≈ 9.3 × 10^157, which is closest to the number of derangements of the integers from 1 to 100 inclusive?","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
 [
@@ -710,7 +709,7 @@
 {"i":68447,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68448,"m":39},
 {"i":68449,"m":40,"set":{"q":"Multiple Sequence Alignment is a process that aligns three or more biological sequences, typically either protein, RNA, or DNA in order to infer evolutionary relationships. Which of the following algorithms is NOT typically used in Multiple Sequence Alignment?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68450,"m":41,"set":{"a.ac":["FSC"],"a.rj":["Side-Scatter","SSC"]}},
+{"i":68450,"m":41,"set":{"a.ac":["FSC","forward scattered light"],"a.rj":["Side-Scatter","SSC"]}},
 {"i":68451,"m":42,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":68452,"m":643,"set":{"q":"A thermal electrocyclic ring opening of cyclobutene is:","a.t":"4 e-, conrotatory","a.l":"W"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -747,7 +746,6 @@
 {"i":68476,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68477,"m":19,"set":{"q":"A planet orbits two identical stars. At a particular instant, the stars are 2 AU apart and the planet is located a distance √3 AU from the binary’s barycenter along a line perpendicular to the line joining the stars. Assuming the stars are point sources, to the nearest percent, what is the maximum fraction of the planet’s surface area that can receive light from at least one of the stars at that instant?"}},
 {"i":68478,"m":20},
-{"i":68479,"m":21},
 {"i":68480,"m":22,"set":{"q":"In square planar transition metal complexes, the rate at which a ligand is substituted in a ligand replacement reaction is highly dependent on the group trans to the ligand. Order the following ligands in increasing effect of accelerating removal of a group trans to itself. 1) nitrite 2) hydroxide 3) cyanide"}},
 {"i":68481,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68482,"m":24}],
@@ -759,7 +757,7 @@
 {"i":68485,"m":357,"set":{"a.t":"(15/2)ρv^2"}}],
 [
 {"i":68486,"m":28,"set":{"q":"As the universe expands, the temperature of the cosmic microwave background scales by the scale factor raised to what power?"}},
-{"i":68487,"m":29},
+{"i":68487,"m":29,"set":{"a.ac":["one twelfth"]}},
 {"i":68488,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68489,"m":31,"set":{"q":"Vishal buys unbloomed poinsettias, a short-day plant, for his significant other on Christmas. When he presents them to her, he wants the poinsettias to be fully bloomed in beautiful red colors. If he buys them at 1:00 AM and his date is at 10:00 PM, what combinations of light and darkness would be appropriate for his goal? 1) Keep in the darkness until 10:00 AM, then keep in white light until his date 2) Keep in the darkness until 2:00 PM, then keep in white light until his date 3) Keep in the darkness until 10:00 AM, 680 nanometer light flash, keep in darkness again until 2:00 PM, then keep in white light until his date","a.t":"2"}},
 {"i":68490,"m":32},
@@ -835,7 +833,7 @@
 [
 {"i":68545,"m":590,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":68546,"m":41,"set":{"q":"Emma is curious about the production of sex hormones in the human body. From watching the MIT Science Bowl finals, she knows that the enzyme aromatase is responsible for converting androstenedione into estrone and testosterone into estradiol. However, she does not remember the enzyme that converts androstenedione into testosterone and estrone into estradiol. What is the name of this enzyme?"}},
+{"i":68546,"m":41,"set":{"q":"Emma is curious about the production of sex hormones in the human body. From watching the MIT Science Bowl finals, she knows that the enzyme aromatase is responsible for converting androstenedione into estrone and testosterone into estradiol. However, she does not remember the enzyme that converts androstenedione into testosterone and estrone into estradiol. What is the name of this enzyme?","a.ac":["17 beta HSD","17-beta-HSD"]}},
 {"i":68547,"m":42,"set":{"q":"What polymerization mechanism produces polynorbornene from its bicyclic monomer?","a.t":"Ring-opening metathesis polymerization","a.ac":["ROMP"]}}],
 [
 {"i":68548,"m":593,"set":{"q":"How many 1H NMR signals with integration 3 are expected for DMF?"}}],

@@ -351,7 +351,28 @@
   function clientTickElapsed(ct) {
     return ct.paused ? ct.pausedElapsed : ct.pausedElapsed + (Date.now() - ct.runStart);
   }
+  // The buzz countdown starts on each player's screen the moment their own
+  // reading finishes, instead of when the game's "buzzing is open" message
+  // reaches them (a busy or far-away coordinator could leave a second or two
+  // with nothing counting). When the coordinator's ticks arrive they are
+  // shifted by however far ahead this player's countdown already is, so it
+  // carries on down and never jumps back up. The coordinator still decides
+  // when buzzing closes. (buzzLead resets with each new countdown.)
+  let buzzLead = null;
+  function clientStartBuzzCountdown(q) {
+    if (myState.role !== 'client' || game.phase !== 'reading' || game.paused || !roomSetting('timer', true)) return;
+    let ms = q && q.qtype === 'bonus' ? BONUS_BUZZ_MS : TOSSUP_BUZZ_MS;
+    if (game.attempts && game.attempts.length) ms = Math.max(ms, AFTER_BUZZ_MS);
+    onClientTick(ms, ms, 'buzz');
+    if (clientTick) clientTick.provisional = true;
+  }
   function onClientTick(remainingMs, totalMs, kind) {
+    if (kind !== 'buzz') buzzLead = null;
+    else if (clientTick && clientTick.provisional && clientTick.kind === 'buzz') {
+      const ahead = Math.max(0, clientTick.remainingAtAnchor - clientTickElapsed(clientTick));
+      buzzLead = Math.max(0, remainingMs - ahead);
+    }
+    if (kind === 'buzz' && buzzLead) remainingMs = Math.max(0, remainingMs - buzzLead);
     stopClientTickLoop();
     clientTick = {
       totalMs, remainingAtAnchor: remainingMs, kind,
@@ -611,7 +632,7 @@
     playerPopover.querySelector('.popover-header').textContent = p.name;
     playerPopover.querySelector('.popover-body').innerHTML = '<ul class="list-group list-group-flush">' + [
       ['Points', pill(p.score)], ['Correct', pill(p.correct || 0)], ['Incorrect', pill(p.incorrect || 0)], ['Negs', pill(p.negs || 0)], ['Accuracy', plain(heard ? Math.round((100 * (p.correct || 0)) / heard) + '%' : '-')], ['Celerity', plain((p.celN ? 1 - p.celSum / p.celN : 0).toFixed(3))],
-    ].concat(isOwner(p) ? [['Room owner', plain('Yes')]] : []).map(([k, v]) => `<li class="list-group-item"><span>${k}</span>${v}</li>`).join('') + '</ul>';
+    ].concat(p.offline ? [] : [['Ping', plain(pingText(p))]]).map(([k, v]) => `<li class="list-group-item"><span>${k}</span>${v}</li>`).join('') + '</ul>';
     clearTimeout(popoverHideTimer);
     const appearing = playerPopover.hidden || !playerPopover.classList.contains('show');
     playerPopover.hidden = false;
@@ -620,6 +641,19 @@
       void playerPopover.offsetWidth; // start from transparent, then fade in
       playerPopover.classList.add('show');
     }
+  }
+  // The round trip between this player's browser and that player's, as the
+  // connection measures it (SBPeer's pings); on your own row, the round trip
+  // to whoever runs the game, which every buzz and answer goes through.
+  function pingText(p) {
+    if (!mesh || !p.id) return '-';
+    if (p.id === myState.myId) {
+      if (myState.role === 'host') return 'you run the game';
+      const v = coordinatorId ? mesh.rtt(coordinatorId) : null;
+      return v == null ? '-' : Math.round(v) + ' ms to the game';
+    }
+    const v = mesh.rtt(p.id);
+    return v == null ? '-' : Math.round(v) + ' ms';
   }
   // Where the popover goes, as Bootstrap's Popper places QB Reader's: to the
   // left of the player (below it when there's no room on the left, as on a
@@ -885,8 +919,9 @@
     // redraw the last known tick in a timer-bearing phase rather than
     // zeroing the timer. Nothing counts down while the question is read, so
     // the timer is at 0 there (also when reading picks up again after a
-    // wrong interrupt).
-    if (game.lastTick && (game.phase === 'buzzwindow' || game.phase === 'answering')) {
+    // wrong interrupt), unless this player's reading has finished and their
+    // own countdown has started ahead of the coordinator's word.
+    if (game.lastTick && (game.phase === 'buzzwindow' || game.phase === 'answering' || (game.phase === 'reading' && clientTick && clientTick.provisional))) {
       renderTick(game.lastTick.remainingMs);
     } else {
       hideTimer();
@@ -3296,7 +3331,7 @@
       hideSettingsOnPhone();
       game.index = msg.index; game.total = msg.total; game.question = msg.question;
       if (msg.question && msg.question.id != null && !game.asked.includes(msg.question.id)) game.asked.push(msg.question.id);
-      game.phase = 'reading'; game.buzzedPlayerId = null; game.lockedOut = new Set();
+      game.phase = 'reading'; game.buzzedPlayerId = null; game.lockedOut = new Set(); buzzLead = null;
       game.liveTypingText = ''; game.liveTypingFrom = null;
       game.lastGrade = null; game.attempts = [];
       game.overrideLocked = false;
@@ -3304,7 +3339,7 @@
       fullRenderFromState();
       // Whoever runs the game opens buzzing when their reading finishes;
       // that can become this player at any moment.
-      startLocalReveal(msg.question, false, () => hostStartBuzzWindow());
+      startLocalReveal(msg.question, false, () => { hostStartBuzzWindow(); clientStartBuzzCountdown(msg.question); });
       return;
     }
     if (msg.type === 'phase') {
@@ -3954,8 +3989,7 @@
       if (document.getElementById('mpGameScreen').style.display === 'none') return;
       if (e.ctrlKey || e.metaKey || e.altKey) return;
       if (window.SBSite && SBSite.modalOpen()) return;
-      const tag = (e.target && e.target.tagName) || '';
-      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable)) return;
+      if (SBPlay.typingIn(e.target)) return;
       switch ((e.key || '').toLowerCase()) {
         case ' ':
           // Nothing focused (a history card, its star) acts on this Space too.
