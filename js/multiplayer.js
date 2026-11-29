@@ -1005,9 +1005,10 @@
     link.title = 'Shortcut: q';
     link.textContent = label;
     link.addEventListener('click', (e) => { e.preventDefault(); link.blur(); doOverride(); });
-    // First in the line, so it floats at the right of the line's first row;
-    // after the text it would drop below a line that wraps on a phone.
-    myLine.prepend(link);
+    // (Its line contains it, display: flow-root, so on a phone where the
+    // line wraps it stays at the right of the line's last row instead of
+    // spilling beside the card below.)
+    myLine.appendChild(link);
   }
 
   // Your answers on earlier questions keep a link too (see hostOverridePast).
@@ -1030,7 +1031,7 @@
         if (myState.role === 'host') hostOverridePast(myState.myId, entry.idx);
         else if (client) client.send({ type: 'overridePast', idx: entry.idx });
       });
-      line.prepend(link);
+      line.appendChild(link);
     });
   }
 
