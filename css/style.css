@@ -38,21 +38,26 @@
   --timer-bg: linear-gradient(#ddd, #eee);
 }
 
-/* Night: qbreader's palette on top of Bootstrap's dark theme. */
+/* Night: qbreader's palette on top of Bootstrap's dark theme. Borders,
+   slider tracks, menu hovers and links take QB Reader's night colours
+   (November 29, 2026: borders were #444, links #6ea8fe turning lighter on
+   hover, the slider track #2d2d2d); headings stay white. */
 [data-bs-theme=dark] {
   color-scheme: dark;
   --bs-body-bg: #222;
   --bs-body-bg-rgb: 34, 34, 34;
   --bs-body-color: #e0e0e0;
   --bs-body-color-rgb: 224, 224, 224;
-  --bs-secondary-bg: #2d2d2d;
-  --bs-tertiary-bg: #2a2a2a;
-  --bs-border-color: #444;
+  --bs-secondary-bg: #6c757d;
+  --bs-tertiary-bg: #2b3035;
+  --bs-border-color: #6c757d;
   --bs-primary: #375a7f;
   --bs-primary-rgb: 55, 90, 127;
-  --bs-link-color: #6ea8fe;
-  --bs-link-color-rgb: 110, 168, 254;
-  --bs-link-hover-color: #9ec5fe;
+  --bs-link-color: #6699ff;
+  --bs-link-color-rgb: 102, 153, 255;
+  --bs-link-hover-color: #527acc;
+  --bs-link-hover-color-rgb: 82, 122, 204;
+  --bs-code-color: #d63384;
   --warn: #e8b445;
   --math: #8c68cd;
   --phys: #d7559a;
@@ -80,6 +85,10 @@
 [data-bs-theme=dark] .list-group { --bs-list-group-bg: transparent; --bs-list-group-active-bg: #375a7f; --bs-list-group-active-border-color: #375a7f; }
 [data-bs-theme=dark] .pagination { --bs-pagination-active-bg: #375a7f; --bs-pagination-active-border-color: #375a7f; }
 [data-bs-theme=dark] .form-check-input:checked { background-color: #375a7f; border-color: #375a7f; }
+/* A switch that's off has QB Reader's grey knob; one that's on keeps the
+   white knob on blue. Menus have QB Reader's border. */
+[data-bs-theme=dark] .form-switch .form-check-input:not(:checked), [data-bs-theme=dark] .form-switch .form-check-input:not(:checked):not(:focus) { --bs-form-switch-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%236c757d'/%3e%3c/svg%3e"); }
+[data-bs-theme=dark] .dropdown-menu { --bs-dropdown-border-color: rgba(0, 0, 0, .175); --bs-dropdown-link-hover-bg: var(--bs-tertiary-bg); }
 
 /* Links aren't underlined, and hovering doesn't underline them either, as on
    QB Reader: only the colour changes. (Underline on hover removed on
