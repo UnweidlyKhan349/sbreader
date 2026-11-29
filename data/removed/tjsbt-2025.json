@@ -1,0 +1,11 @@
+[
+{"rl": "round robin 3", "r": 3, "u": "https://lebot.djiang.xyz/packets/tjsbt-2025/round%20robin%203.pdf","q":[
+{"i":45323,"s":"bio","f":"MC","qt":"bonus","n":19,"q":"Which of the following neurotransmitters can induce an inhibitory postsynaptic potential?","a":{"t":"GABA","l":"Y"},"c":{"W":"Glutamate","X":"Glycine","Y":"GABA","Z":"Dopamine"},"pg":20,"x":"Both glycine and GABA (choices X and Y) induce IPSPs so two choices are correct"}
+]},
+{"rl": "round robin 5", "r": 5, "u": "https://lebot.djiang.xyz/packets/tjsbt-2025/round%20robin%205.pdf","q":[
+{"i":45392,"s":"chem","f":"SA","qt":"bonus","n":8,"q":"By name or number, rank the following 3 compounds in order of increasing electrophilicity. 1. AlF3 2. AlCl3 3. AlBr3","a":{"t":"3, 2, 1"},"pg":9,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "double elimination 4", "r": 9, "u": "https://lebot.djiang.xyz/packets/tjsbt-2025/double%20elimination%204.pdf","q":[
+{"i":45570,"s":"ess","f":"MC","qt":"tossup","n":9,"q":"Which of the following best explains the difference between superior and inferior mirages?","a":{"t":"Superior mirages occur when light bends upward due to cooler air above warmer air, while inferior mirages occur when light bends downward due to warmer air above cooler air","l":"Z"},"c":{"W":"Superior mirages occur when light bends downward due to warmer air below cooler air, while inferior mirages occur when light bends upward due to warmer air above cooler air","X":"Superior mirages occur when light bends upward due to cooler air below warmer air, while inferior mirages occur when light bends downward due to cooler air above warmer air","Y":"Superior mirages occur when light bends downward due to cooler air above warmer air, while inferior mirages occur when light bends upward due to warmer air above cooler air","Z":"Superior mirages occur when light bends upward due to cooler air above warmer air, while inferior mirages occur when light bends downward due to warmer air above cooler air"},"pg":10,"x":"Superior mirages bend light downward (warm air over cool) and inferior bend it upward, so no choice is right"}
+]}
+]

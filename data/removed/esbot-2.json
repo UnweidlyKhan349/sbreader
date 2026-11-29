@@ -1,0 +1,16 @@
+[
+{"rl": "DE6", "r": 6,"q":[
+{"i":70930,"s":"math","f":"SA","qt":"bonus","n":11,"q":"If 𝑥 + 𝑥 = 3, what is 𝑥 + 4? 𝑥","a":{"t":"47"},"x":"A repeat of a question kept elsewhere in the bank"}
+]},
+{"rl": "DE9", "r": 9, "u": "https://lebot.djiang.xyz/packets/ESBOT%202/DE9.pdf","q":[
+{"i":8285,"s":"math","f":"MC","qt":"bonus","n":21,"q":"Using complex analysis, it can be shown that the radius of convergence of a function’s Maclaurin series is the distance from the zero point to the first nonremovable discontinuity in the complex plane. Which of the following functions would have the smallest radius of convergence?","a":{"t":"","l":"X"},"c":{"W":"","X":"","Y":"","Z":""},"x":"Unreadable after conversion (the formatting pass)"}
+]},
+{"rl": "DE11", "r": 11, "u": "https://lebot.djiang.xyz/packets/ESBOT%202/DE11.pdf","q":[
+{"i":8003,"s":"bio","f":"MC","qt":"bonus","n":15,"q":"Scientists at Brookhaven National Lab are studying the extent to which cancer cell ATP production uses the citric acid cycle. Which of the following anaplerotic reactions is not one that occurs in the citric acid cycle?","a":{"t":"Pyruvate to oxaloacetate","l":"Y"},"c":{"W":"Aspartate to malate","X":"Adenyl Succinate to fumarate","Y":"Pyruvate to oxaloacetate","Z":"Glutamate to alpha ketoglutarate"},"pg":14,"x":"Pyruvate to oxaloacetate is the classic anaplerotic reaction, so keyed answer Y is wrong and no choice is clearly the exception"},
+{"i":8015,"s":"phys","f":"SA","qt":"bonus","n":21,"q":"Scientists at SLAC National Accelerator Facility are using the LINAC coherent light source to study the physics of photon interaction. Two of the most common methods of high energy photon production are undulators and free electron lasers. Using the given image and assuming [N e] is number of electrons and [N p] is the number of poles, provide the letters of the formula and the emission spectra for both undulators and free electron lasers","a":{"t":"Undulator is C and W, free electron laser is D and X"},"im":[{"f":"esbot-2/8015.webp","w":926,"h":521}],"pg":20,"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "DE13", "r": 13, "u": "https://lebot.djiang.xyz/packets/ESBOT%202/DE13.pdf","q":[
+{"i":8070,"s":"ess","f":"MC","qt":"tossup","n":5,"q":"Along which of the following planes does fluorite display cleavage?","a":{"t":"110","l":"X"},"c":{"W":"100","X":"110","Y":"210","Z":"211"},"pg":4,"x":"fluorite cleaves on {111}, which is not among the choices"},
+{"i":8107,"s":"math","f":"SA","qt":"bonus","n":23,"q":"The given image shows three odd functions with a period of 2 and the first 8 coefficients of their sine Fourier series. Which sets of Fourier coefficients match with functions 1, 2, and 3, respectively?","a":{"t":"1 is Y, 2 is W, 3 is X"},"im":[{"f":"esbot-2/8107.webp","w":1012,"h":570}],"pg":19,"x":"The answer is an explanation, not a short answer"}
+]}
+]

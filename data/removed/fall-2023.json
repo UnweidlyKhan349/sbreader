@@ -1,0 +1,8 @@
+[
+{"rl": "Fall Round 4", "r": 4, "u": "https://drive.google.com/file/d/1dDicpFtbLo-gLJFrT3_23J7Ft43FuaM3/view","q":[
+{"i":40107,"s":"chem","f":"SA","qt":"bonus","n":13,"q":"Identify all of the following three statements that are true about the exothermic decomposition of dinitrogen tetroxide into nitrogen dioxide: 1) Increasing temperature shifts the reaction right; 2) Increasing pressure shifts the reaction right 3) The reaction is spontaneous at room temperature.","a":{"t":"3 ONLY"},"x":"Decomposition of N2O4 into NO2 is endothermic, so the premise is false"}
+]},
+{"rl": "Fall Round 11", "r": 11, "u": "https://drive.google.com/file/d/18jNZbFgkqJnr_y2XchQp2GEIQRM1i4WZ/view","q":[
+{"i":39933,"s":"chem","f":"MC","qt":"bonus","n":19,"q":"Which of the following statements about brass is true?","a":{"t":"Brass does not have a fixed melting point","l":"Y"},"c":{"W":"Brass is a heterogeneous alloy","X":"Brass is denser than zinc","Y":"Brass does not have a fixed melting point","Z":"Brass has a lower melting point than zinc"},"x":"Brass is denser than zinc and also has no fixed melting point, so two choices are true"}
+]}
+]

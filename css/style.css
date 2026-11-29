@@ -581,6 +581,10 @@ select:disabled { cursor: default; }
 /* Set and packet pages (set.html, packet.html), as QB Reader's. */
 #setPage .float-row { overflow: auto; }
 .packet-question .q-text { margin: 0; }
+/* A question the packet has that isn't played (data/removed/): kept in the
+   set list, dimmed, with why under it. */
+.packet-question-removed { opacity: .6; }
+.packet-question-removed .removed-note { font-style: italic; font-size: .875em; margin-top: .25rem; }
 
 /* ---------------- Multiplayer: owners, controlled rooms, direct links ---------------- */
 /* A link straight into a room: the lobby stays hidden while it connects. */

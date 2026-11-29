@@ -1,0 +1,11 @@
+[
+{"rl": "Blair_C_Packet_1_CCWTWO", "r": 1, "u": "https://lebot.djiang.xyz/packets/CCWTWO/Blair_C_Packet_1_CCWTWO.pdf","q":[
+{"i":2835,"s":"math","f":"MC","qt":"bonus","n":8,"q":"Where do the lines with the equations y = 5x + 2 and 6x + 4y = 3 intersect","a":{"t":"The lines containing two intersecting chords","l":"Z"},"c":{"W":"Two tangents","X":"Two secants that intersect outside the circle","Y":"A tangent and a secant that intersect outside the circle","Z":"The lines containing two intersecting chords"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Scibowl_Blair_B_Set_1", "r": 1, "u": "https://lebot.djiang.xyz/packets/CCWTWO/Scibowl_Blair_B_Set_1.pdf","q":[
+{"i":3006,"s":"energy","f":"MC","qt":"tossup","n":6,"q":"Which of the following is the closest to the percentage of energy produced in the United States that is derived from nuclear energy?","a":{"t":"20%","l":"Z"},"c":{"W":"5%","X":"10%","Y":"15%","Z":"20%"},"pg":3,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Copy of Van Nuys Science Bowl_ CCTWO Questions", "r": null, "u": "https://lebot.djiang.xyz/packets/CCWTWO/Copy%20of%20Van%20Nuys%20Science%20Bowl_%20CCTWO%20Questions.pdf","q":[
+{"i":2981,"s":"chem","f":"MC","qt":"tossup","n":15,"q":"The equilibrium reaction, 2NO2 ⇌ N2O4, is occurring in a sealed container with a piston lid. If the piston is compressed to decrease pressure, which side of the reaction will be favored?","a":{"t":"Left","l":"W"},"c":{"W":"Left","X":"Right","Y":"Neither","Z":"It is impossible to predict"},"pg":7,"x":"Compressing a piston raises pressure, contradicting decrease pressure, so the key is not determinable"}
+]}
+]

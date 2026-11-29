@@ -1,0 +1,8 @@
+[
+{"rl": "DE 6", "r": 6, "u": "https://lebot.djiang.xyz/packets/ESBOT%201/DE%206.pdf","q":[
+{"i":51076,"s":"ess","f":"MC","qt":"tossup","n":8,"q":"Which of the following statements is NOT true about Pluto?","a":{"t":"It undergoes prograde rotation","l":"X"},"c":{"W":"It is in a 3 to 2 orbital resonance with Neptune","X":"It undergoes prograde rotation","Y":"Its ice is made up of primarily methane","Z":"It rotates over 10,000 times in one orbit around the sun"},"pg":4,"x":"Both prograde rotation (Pluto is retrograde) and methane-dominated ice (it is nitrogen ice) are false, so two choices are not true."}
+]},
+{"rl": "DE 10", "r": 10, "u": "https://lebot.djiang.xyz/packets/ESBOT%201/DE%2010.pdf","q":[
+{"i":51281,"s":"ess","f":"MC","qt":"bonus","n":22,"q":"The galaxy EGSY8p7 has a redshift of 8.7. Which of the following is closest to its velocity in kilometers per second with respect to the Earth?","a":{"t":"2.6 × 10^6 km/s","l":"W"},"c":{"W":"2.6 × 10^6 km/s","X":"6.1 × 10^6 km/s","Y":"2.6 × 10^9 km/s","Z":"6.1 × 10^9 km/s"},"pg":11,"x":"Redshift 8.7 gives 0.98c (about 2.9e5 km/s) relativistically; the keyed 2.6e6 km/s exceeds c."}
+]}
+]

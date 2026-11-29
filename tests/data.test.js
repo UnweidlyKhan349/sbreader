@@ -390,3 +390,38 @@ test("a frequency list's counts are what its Database links find", () => {
     });
   }
 });
+
+// data/removed/<slug>.json: questions the packets have that aren't played,
+// shown only in the set list (tools/removed-restore.py, tools/keycheck.js).
+test('removed questions: their own tournament, an id the bank does not use, a reason, and counted in meta.json', () => {
+  const fs = require('fs');
+  const path = require('path');
+  const { fileStamp } = require('../tools/meta-counts.js');
+  const dir = path.join(ROOT, 'data/removed');
+  const tournaments = new Map(meta.tournaments.map((t) => [t.slug, t]));
+  const bankIds = new Set(raw.map((q) => q.i));
+  const seen = new Set();
+  const found = {};
+  const bad = (name, id) => (found[name] = found[name] || []).length < 10 && found[name].push(id);
+  for (const f of fs.readdirSync(dir)) {
+    const slug = f.replace(/\.json$/, '');
+    const t = tournaments.get(slug);
+    if (!t) { bad('file for a tournament not in meta.json', f); continue; }
+    let n = 0;
+    for (const p of JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))) {
+      for (const q of p.q) {
+        n++;
+        if (bankIds.has(q.i)) bad('id also in the bank', q.i);
+        if (seen.has(q.i)) bad('id twice', q.i);
+        seen.add(q.i);
+        if (typeof q.x !== 'string' || !q.x.trim()) bad('no reason (x)', q.i);
+        if (!['tossup', 'bonus'].includes(q.qt)) bad('unknown question type', q.i);
+        if (typeof q.q !== 'string' || !q.a || typeof q.a.t !== 'string') bad('no question or answer text', q.i);
+      }
+    }
+    if (t.removed !== n) bad('meta.json removed count (node tools/meta-counts.js)', slug);
+    if (t.rv !== fileStamp(`data/removed/${f}`)) bad('meta.json rv stamp (node tools/meta-counts.js)', slug);
+  }
+  for (const t of meta.tournaments) if (t.removed && !fs.existsSync(path.join(dir, t.slug + '.json'))) bad('meta.json counts removed questions with no file', t.slug);
+  assert.deepStrictEqual(found, {});
+});

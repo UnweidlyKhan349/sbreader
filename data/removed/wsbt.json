@@ -1,0 +1,11 @@
+[
+{"rl": "Playoff Round 2 WSBT", "r": 2, "u": "https://drive.google.com/file/d/1A_SglN6EL1jMqfrqXNl4ffcGidasJ4KY/view","q":[
+{"i":69661,"s":"chem","f":"SA","qt":"tossup","n":23,"q":"The preparation of 1-bromobutane from 1-bromocyclopentene can be catalyzed by what reagent, containing both copper and lithium?","a":{"t":"Gilman’s Reagent"},"x":"1-bromobutane cannot be prepared from 1-bromocyclopentene so the question is garbled"}
+]},
+{"rl": "Playoff Round 4 WSBT", "r": 4, "u": "https://lebot.djiang.xyz/packets/WSBT/Playoff%20Round%204%20WSBT.pdf","q":[
+{"i":30935,"s":"phys","f":"SA","qt":"bonus","n":16,"q":"For an ideal gas, the probability density of the gas particles at energy E is g(E). In terms of g(E), what is the new probability density when the energy is doubled?","a":{"t":"√2/e^2"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Playoff Round 5 WSBT", "r": 5,"q":[
+{"i":69679,"s":"math","f":"SA","qt":"tossup","n":3,"q":"If y=sin ( x ), find when x= dy 4","a":{"t":"√ ❑"},"x":"A repeat of a question kept elsewhere in the bank"}
+]}
+]

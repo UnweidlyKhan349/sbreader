@@ -99,7 +99,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | SBST (Spring) | 611 |  | hs |
 | SCB 2025 | 478 | 1 | hs |
 | scibowl.com Submissions | 3,704 |  | hs |
-| ScibowlDB HW | 2,055 |  | hs |
+| ScibowlDB HW | 2,054 |  | hs |
 | Science Bowl Subject Sets 1991–93 | 3,281 |  | hs |
 | SMH 2025 | 508 | 11 | hs |
 | SMH 2026 | 618 | 17 | hs |
@@ -118,4 +118,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 370 | 5 | hs |
 | WSBT | 456 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (114)** | **106,101** | **567** | |
+| **Total (114)** | **106,100** | **567** | |

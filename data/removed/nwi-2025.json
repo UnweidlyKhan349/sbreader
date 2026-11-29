@@ -1,0 +1,12 @@
+[
+{"rl": "NWI2 DE3", "r": 6, "u": "https://lebot.djiang.xyz/packets/NWI-2025/NWI2%20DE3.pdf","q":[
+{"i":52342,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"What was the approximate percentage of total energy consumption from renewable energy sources in the US in 2023?","a":{"t":"10%","l":"W"},"c":{"W":"10%","X":"20%","Y":"30%","Z":"40%"},"pg":4,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "NWI2 DE4", "r": 7, "u": "https://lebot.djiang.xyz/packets/NWI-2025/NWI2%20DE4.pdf","q":[
+{"i":52389,"s":"math","f":"SA","qt":"bonus","n":10,"q":"Evaluate 𝑙𝑖𝑚 1","a":{"t":"𝑒"},"x":"A repeat of a question kept elsewhere in the bank"}
+]},
+{"rl": "NWI2 DE6", "r": 9, "u": "https://lebot.djiang.xyz/packets/NWI-2025/NWI2%20DE6.pdf","q":[
+{"i":52466,"s":"ess","f":"MC","qt":"bonus","n":9,"q":"Which of the following minerals does NOT commonly form a dodecahedral habit?","a":{"t":"Halite","l":"Y"},"c":{"W":"Almandine garnet","X":"Galena","Y":"Halite","Z":"Pyrite"},"pg":5,"x":"Galena and halite are both cubic, so two choices (X and Y) are correct"},
+{"i":52476,"s":"energy","f":"MC","qt":"bonus","n":14,"q":"Which of the following countries is the largest producer of nuclear power?","a":{"t":"The United States of America","l":"W"},"c":{"W":"The United States of America","X":"Russia","Y":"France","Z":"North Korea"},"pg":7,"x":"Dated: the answer has changed or may change"}
+]}
+]

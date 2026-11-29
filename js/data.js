@@ -1048,6 +1048,25 @@
     return SBData._frequencyPromise;
   };
 
+  // The questions a tournament's packets have that aren't played
+  // (data/removed/<slug>.json: wrong or broken, not science, dated, an
+  // explanation for an answer, or a repeat of a question played elsewhere),
+  // each with the reason as `removed`. Only the set and packet pages show
+  // them, so Play, Multiplayer and the Database never download them. [] for
+  // a tournament with none.
+  SBData.loadRemoved = function (t) {
+    if (!t || !t.removed) return Promise.resolve([]);
+    // (offline and not saved: the set list shows what is played)
+    return fetchJson('data/removed/' + t.slug + '.json' + (t.rv ? '?v=' + t.rv : ''))
+      .then((packets) => expandRemoved(t, packets), () => []);
+  };
+  function expandRemoved(t, packets) {
+    const reasons = new Map();
+    packets.forEach((p) => p.q.forEach((q) => reasons.set(q.i, q.x)));
+    return expandTournament(t, packets).map((q) => Object.assign(q, { removed: reasons.get(q.id) || 'Not played' }));
+  }
+  SBData.expandRemoved = expandRemoved;
+
   SBData.loadSet = function (slug) {
     return SBData.loadMeta().then((meta) => {
       const t = meta.tournaments.find((x) => x.slug === slug);

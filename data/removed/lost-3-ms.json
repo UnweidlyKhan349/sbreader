@@ -1,0 +1,10 @@
+[
+{"rl": "DE 6", "r": 11, "u": "https://isobowl.com/premier/tournaments/lexington-online-scibowl-tournament-3-ms-division?round=11","q":[
+{"i":97462,"s":"chem","qt":"tossup","n":14,"f":"SA","q":"State all of the following 3 statements which are true about phosphorous acid or H3PO3: 1) It is triprotic; 2) It is a weak acid; 3) It is a stronger acid than phosphoric acid","a":{"t":"2, 3"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":97471,"s":"bio","qt":"bonus","n":18,"f":"SA","q":"A wild type fruit fly homozygous for both gray body and normal wings mates with a mutant homozygous recessive for black body and vestigial wings. The resulting offspring all have gray body and normal wings. When the F1 generation is crossed with another homozygous recessive fruit fly, it results in 698 fruit flies with gray bodies and normal wings, 322 with gray bodies and vestigial wings, 278 with black bodies and normal wings, and 702 with black bodies and vestigial wings. In map units, how far apart are the genes for body color and wing type on the chromosome?","a":{"t":"30"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":97472,"s":"chem","qt":"tossup","n":19,"f":"MC","q":"Graphite is an allotrope of carbon containing graphene sheets on top of each other. How many different bond lengths does graphite have between adjacent carbon atoms?","c":{"W":"1","X":"2","Y":"3","Z":"4"},"a":{"t":"1","l":"W"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Finals 1", "r": 11, "u": "https://drive.google.com/file/d/1Q5mLpfz5RKjX9YaTsGKcppl2JXZxjO7s/view","q":[
+{"i":97452,"s":"chem","qt":"tossup","n":9,"f":"SA","q":"Name all of the following 3 options that MUST be true of a molecule with a square planar molecular geometry: 1) It has an octahedral electron pair geometry; 2) It must have an atom with d electrons as its central atom; 3) It must have t_2g d orbitals as a part of its hybridized orbitals","a":{"t":"2"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]}
+]

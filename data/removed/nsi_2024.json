@@ -1,0 +1,18 @@
+[
+{"rl": "NSI2_SE1", "r": 1,"q":[
+{"i":71073,"s":"chem","f":"SA","qt":"bonus","n":8,"q":"If the standard reduction potential of 2Hg^(2+) to Hg2^(2+) is 0.90 V and Hg2^(2+) to Hg is 0.80 V, what is the standard reduction potential of Hg^(2+) to Hg?","a":{"t":"0.85 VOLTS"},"x":"Also asked in this set, where it is played (question 22320)"},
+{"i":71074,"s":"ess","f":"MC","qt":"tossup","n":9,"q":"Firn has what percentage of its composition made up of air?","a":{"t":"25%","l":"X"},"c":{"W":"49%","X":"25%","Y":"20%","Z":"5%"},"x":"Also asked in this set, where it is played (question 22321)"}
+]},
+{"rl": "NSI2_SE1", "r": 1, "u": "https://lebot.djiang.xyz/packets/NSI_2024/NSI2_SE1.pdf","q":[
+{"i":22326,"s":"math","f":"SA","qt":"bonus","n":11,"q":"What is the value of ( + ) 3? 2 i 2","a":{"t":"4 + 2 4 2 i"},"x":"A repeat of a question kept elsewhere in the bank"}
+]},
+{"rl": "NSI2_Finals", "r": 2, "u": "https://lebot.djiang.xyz/packets/NSI_2024/NSI2_Finals.pdf","q":[
+{"i":22137,"s":"math","f":"SA","qt":"tossup","n":5,"q":"If a multivariate function is defined as f(x, y) = 4sin^2(x)cos(y), evaluate ∇f(x, y)","a":{"t":"8sin(x)cos(x)cos(y)i - 4sin^2(x)sin(y)j"},"x":"Also asked in this set, where it is played (question 71060)"}
+]},
+{"rl": "NSI2_Finals", "r": 2,"q":[
+{"i":71061,"s":"math","f":"MC","qt":"bonus","n":11,"q":"If 70x^2 has 70 factors, how many factors does 99x^3 have?","a":{"t":"420","l":"Y"},"c":{"W":"195","X":"365","Y":"420","Z":"693"},"x":"Also asked in this set, where it is played (question 22149)"}
+]},
+{"rl": "NSI2_Semis", "r": 6, "u": "https://lebot.djiang.xyz/packets/NSI_2024/NSI2_Semis.pdf","q":[
+{"i":22346,"s":"ess","f":"SA","qt":"bonus","n":3,"q":"What is the incident stellar flux, to the nearest hundredth, of a star of 5 solar luminosities at a distance of 9.8 × 10^5 meters?","a":{"t":"0.31 W/m^2 (3.8 × 10^26/(4π(9.8 × 10^10)^2))"},"pg":2,"x":"Distance 9.8e5 m does not match the key working (9.8e10 m, 1 solar luminosity) and 0.31 does not follow from either"}
+]}
+]

@@ -6,6 +6,10 @@
    each subject's most frequent answers (SBData.frequencyList), so the
    Frequency List doesn't need the whole bank.
 
+   A tournament with questions that aren't played (data/removed/<slug>.json:
+   shown in its set list only) also gets `removed`, how many, and `rv`, the
+   file's stamp; one with none has neither.
+
      node tools/meta-counts.js            rewrite data/meta.json
      node tools/meta-counts.js --check    exit 1 if anything is out of date */
 const fs = require('fs');
@@ -43,9 +47,22 @@ function fileStamp(rel) {
   return fs.existsSync(file) ? crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex').slice(0, 10) : '';
 }
 
+// How many questions a tournament's removed file holds (0 if it has none).
+function removedCount(slug) {
+  const file = path.join(ROOT, 'data', 'removed', slug + '.json');
+  if (!fs.existsSync(file)) return 0;
+  return JSON.parse(fs.readFileSync(file, 'utf8')).reduce((n, p) => n + p.q.length, 0);
+}
+
 function expectedMeta(meta) {
   const bank = new Map(readBank(meta).map((b) => [b.slug, b.packets]));
-  const tournaments = meta.tournaments.map((t) => ({ ...t, ...countsFor(bank.get(t.slug) || []), v: fileStamp(`data/bank/${t.slug}.json`) }));
+  const tournaments = meta.tournaments.map((t) => {
+    const out = { ...t, ...countsFor(bank.get(t.slug) || []), v: fileStamp(`data/bank/${t.slug}.json`) };
+    delete out.removed; delete out.rv;
+    const removed = removedCount(t.slug);
+    if (removed) { out.removed = removed; out.rv = fileStamp(`data/removed/${t.slug}.json`); }
+    return out;
+  });
   return {
     ...meta,
     totalQuestions: tournaments.reduce((n, t) => n + t.count, 0),
@@ -87,13 +104,13 @@ function pyJson(v) {
   return JSON.stringify(v);
 }
 
-module.exports = { countsFor, expectedMeta, expectedHome, expectedFrequency, fileStamp, pyJson };
+module.exports = { removedCount, countsFor, expectedMeta, expectedHome, expectedFrequency, fileStamp, pyJson };
 
 if (require.main === module) {
   const text = fs.readFileSync(META, 'utf8');
   const meta = JSON.parse(text);
   const next = expectedMeta(meta);
-  const stale = meta.tournaments.filter((t, i) => ['count', 'tossups', 'bonuses', 'packets', 'v'].some((k) => t[k] !== next.tournaments[i][k]));
+  const stale = meta.tournaments.filter((t, i) => ['count', 'tossups', 'bonuses', 'packets', 'v', 'removed', 'rv'].some((k) => t[k] !== next.tournaments[i][k]));
   if (meta.bankIndex !== next.bankIndex) stale.push({ slug: 'index.json' });
   if (meta.bankAliases !== next.bankAliases) stale.push({ slug: 'aliases.json' });
   if (meta.totalQuestions !== next.totalQuestions) stale.push({ slug: 'totalQuestions' });

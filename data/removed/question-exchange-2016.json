@@ -1,0 +1,125 @@
+[
+{"rl": "Aug 11 · Princeton", "r": null, "u": "https://scibowldb.com/tossup/4627","q":[
+{"i":96119,"s":"bio","f":"SA","qt":"tossup","n":7,"q":"What is the common name for the 27-carbon lipid whose synthesis is in part regulated by HMG CoA reductase and is the basic starting point for estrogen synthesis?","a":{"t":"CHOLESTEROL"},"x":"Also asked in NSB Regs, where it is played (question 56580)"}
+]},
+{"rl": "Aug 11 · Princeton", "r": null, "u": "https://scibowldb.com/bonus/4627","q":[
+{"i":96120,"s":"bio","f":"SA","qt":"bonus","n":8,"q":"From what vitamin is the electron carrier FAD derived?","a":{"t":"RIBOFLAVIN","ac":["VITAMIN B2"]},"x":"Also asked in NSB Regs, where it is played (question 56621)"}
+]},
+{"rl": "Aug 11 · Proof", "r": null, "u": "https://scibowldb.com/bonus/4634","q":[
+{"i":95114,"s":"math","f":"MC","qt":"bonus","n":10,"q":"Which of the following digits cannot be the last digit of a power of 4?","c":{"W":"4","X":"1","Y":"2","Z":"6"},"a":{"t":"2","l":"Y"},"x":"Powers of 4 end only in 4 or 6, so both 1 and 2 cannot be the last digit"}
+]},
+{"rl": "Aug 11 · WWP South", "r": null, "u": "https://scibowldb.com/bonus/4647","q":[
+{"i":95138,"s":"energy","f":"SA","qt":"bonus","n":11,"q":"What is the difference between the reactor vessels of pressurized water reactor and a boiling water reactor?","a":{"t":"The water boils in the reactor vessel of a boiling water reactor while it doesn’t boil in the pressurized water reactor (the hot water generates steam in a steam vessel).","ac":["IN A BOILING WATER REACTOR THE WATER BOILS IN THE REACTOR VESSEL"]},"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Aug 25 · Palo Alto", "r": null, "u": "https://scibowldb.com/tossup/4687","q":[
+{"i":96125,"s":"phys","f":"SA","qt":"tossup","n":5,"q":"What is the SI unit for luminous intensity?","a":{"t":"CANDELA"},"x":"Also asked in NSB MS Regs, where it is played (question 87750)"}
+]},
+{"rl": "Jul 28 · WWP South", "r": null, "u": "https://scibowldb.com/bonus/4752","q":[
+{"i":95310,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"Why is it that no black dwarfs are expected to exist in the universe yet?","a":{"t":"The universe is too young for any to have cooled that far","ac":["WHITE DWARFS TAKE LONGER THAN THE AGE OF THE UNIVERSE TO COOL"]},"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Sep 1 · Granada Hills", "r": null, "u": "https://scibowldb.com/tossup/4814","q":[
+{"i":95414,"s":"energy","f":"MC","qt":"tossup","n":11,"q":"Which country currently generates the most electricity through nuclear reactors?","c":{"W":"United States","X":"France","Y":"Ukraine","Z":"Finland"},"a":{"t":"United States","l":"W"},"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Sep 1 · Palo Alto", "r": null, "u": "https://scibowldb.com/tossup/4824","q":[
+{"i":95429,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"As of 2016, approximately how many gallons of water does an average family of four in the US use per day?","c":{"W":"400 gallons","X":"250 gallons","Y":"100 gallons","Z":"50 gallons"},"a":{"t":"400 gallons","l":"W"},"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Sep 15 · Blair", "r": null, "u": "https://scibowldb.com/tossup/4849","q":[
+{"i":95466,"s":"ess","f":"SA","qt":"tossup","n":10,"q":"What is the current (As of late September 2016) concentration of CO2 in the atmosphere in parts per million?","a":{"t":"400 PPM","ac":["400","401 PPM","402 PPM"]},"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Sep 15 · Princeton", "r": null, "u": "https://scibowldb.com/bonus/4856","q":[
+{"i":96154,"s":"energy","f":"SA","qt":"bonus","n":2,"q":"As of 2016, what country had the largest nuclear energy producing capacity?","a":{"t":"United States"},"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Sep 8 · Palo Alto", "r": null, "u": "https://scibowldb.com/bonus/4886","q":[
+{"i":95521,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"What is the difference between strains and sprains?","a":{"t":"Strains are stretching/tearing of muscles; sprains are stretching/tearing of ligaments"},"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Stuy Biology", "r": null, "u": "https://scibowldb.com/tossup/4932","q":[
+{"i":96176,"s":"bio","f":"SA","qt":"tossup","n":41,"q":"Which structural component of the cell cytoskeleton has alpha and beta subunits and is involved with intracellular transport?","a":{"t":"MICROTUBULES"},"x":"Also asked in NSB MS Regs, where it is played (question 76679)"}
+]},
+{"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/bonus/4996","q":[
+{"i":96196,"s":"chem","f":"SA","qt":"bonus","n":63,"q":"What is the name for the straight-chain alkane containing 5 carbons?","a":{"t":"PENTANE"},"x":"Also asked in NSB Regs, where it is played (question 56234)"}
+]},
+{"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/bonus/5014","q":[
+{"i":96206,"s":"chem","f":"SA","qt":"bonus","n":97,"q":"In the electrolysis of a copper chloride solution, what forms at the cathode and anode, respectively?","a":{"t":"COPPER; CHLORINE","ac":["CHLORINE GAS","Cl2"]},"x":"Also asked in NSB Regs, where it is played (question 56372)"}
+]},
+{"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/bonus/5015","q":[
+{"i":96208,"s":"chem","f":"SA","qt":"bonus","n":99,"q":"Why are oxygenates used as gasoline additives?","a":{"t":"they allow for more complete combustion"},"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/bonus/5016","q":[
+{"i":95717,"s":"chem","f":"SA","qt":"bonus","n":101,"q":"What are the 2 alkenes with the shortest carbon chains and lowest molecular weights?","a":{"t":"ETHYLENE; PROPYLENE","ac":["ETHENE","PROPENE"]},"x":"Also asked in NSB Regs, where it is played (question 56424)"}
+]},
+{"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/tossup/5017","q":[
+{"i":96209,"s":"chem","f":"SA","qt":"tossup","n":102,"q":"You need to prepare 500 milliliters of a 0.100 molar NaOH solution from a 0.250 molar solution. What volume, in milliliters, of the 0.250 molar solution must be diluted to 500 milliliters?","a":{"t":"200"},"x":"Also asked in NSB Regs, where it is played (question 56429)"}
+]},
+{"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/tossup/5018","q":[
+{"i":96210,"s":"chem","f":"SA","qt":"tossup","n":103,"q":"What is the general name for a hypothetical gas that obeys Boyles’s law at all temperatures and pressures?","a":{"t":"IDEAL GAS","ac":["IDEAL"]},"x":"Also asked in NSB Regs, where it is played (question 56278)"}
+]},
+{"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/bonus/5018","q":[
+{"i":96211,"s":"chem","f":"SA","qt":"bonus","n":104,"q":"Knowing that the chemical name for gypsum is calcium sulfate dihydrate, gypsum is what percent water by weight? Assume the atomic masses of calcium = 40; sulfur = 32 and oxygen = 16.","a":{"t":"21"},"x":"Also asked in NSB Regs, where it is played (question 56275)"}
+]},
+{"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/bonus/5019","q":[
+{"i":96212,"s":"chem","f":"SA","qt":"bonus","n":106,"q":"According to VSEPR bonding theory, what type of geometry does a molecule have when the central atom is surrounded by 4 bonded groups, such as in methane?","a":{"t":"TETRAHEDRAL"},"x":"Also asked in NSB Regs, where it is played (question 56310)"}
+]},
+{"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/tossup/5020","q":[
+{"i":96213,"s":"chem","f":"MC","qt":"tossup","n":107,"q":"The ideal fuel for fuel cell use is:","c":{"W":"compressed natural gas","X":"reformulated gasoline","Y":"hydrogen","Z":"methanol"},"a":{"t":"hydrogen","l":"Y"},"x":"Also asked in NSB Nationals 2005, where it is played (question 89237)"}
+]},
+{"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/tossup/5021","q":[
+{"i":96215,"s":"chem","f":"MC","qt":"tossup","n":109,"q":"Which one of the following has the greatest tendency to lose an electron?","c":{"W":"Zn","X":"Cl^-","Y":"Br2","Z":"a mixture of PbSO4 and H2O"},"a":{"t":"Zn","l":"W"},"x":"Also asked in NSB Nationals 2005, where it is played (question 89317)"}
+]},
+{"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/tossup/5041","q":[
+{"i":96221,"s":"chem","f":"MC","qt":"tossup","n":145,"q":"Polystyrene is produced by which of the following reactions:","c":{"W":"free radical vinyl polymerization from the monomer styrene","X":"metalocene catalysis polymerization","Y":"graft copolymerization","Z":"butadiene polymerization"},"a":{"t":"free radical vinyl polymerization from the monomer styrene","l":"W"},"x":"Also asked in NSB Regionals 2002 Set B, where it is played (question 88702)"}
+]},
+{"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/bonus/5041","q":[
+{"i":96222,"s":"chem","f":"SA","qt":"bonus","n":146,"q":"What general term describes a substance whose electrons are all spin-paired and that are weakly repelled by magnetic fields?","a":{"t":"DIAMAGNETIC"},"x":"Also asked in NSB Regionals 2002 Set B, where it is played (question 88571)"}
+]},
+{"rl": "Stuy EarthSpace", "r": null, "u": "https://scibowldb.com/tossup/5055","q":[
+{"i":96223,"s":"ess","f":"SA","qt":"tossup","n":13,"q":"Thousands of rivers drain the continental United States. These rivers primarily drain into which three bodies of water?","a":{"t":"GULF OF MEXICO, ATLANTIC OCEAN, PACIFIC OCEAN","ac":["GULF OF MEXICO, GULF OF ST. LAWRENCE, PACIFIC OCEAN","GULF OF MEXICO, ATLANTIC OCEAN, SEA OF CORTEZ","GULF OF MEXICO, ATLANTIC OCEAN, GULF OF CALIFORNIA"]},"x":"Also asked in NSB MS Regs, where it is played (question 76683)"}
+]},
+{"rl": "Stuy EarthSpace", "r": null, "u": "https://scibowldb.com/bonus/5057","q":[
+{"i":96224,"s":"ess","f":"MC","qt":"bonus","n":16,"q":"Which of the following describes how sea ice is different from continental ice?","c":{"W":"Continental ice is denser than sea ice","X":"Sea ice is saline while continental ice is fresh","Y":"Sea ice floats on the water while continental ice sits on land","Z":"Sea ice is constantly changing while continental ice remains the same"},"a":{"t":"Sea ice floats on the water while continental ice sits on land","l":"Y"},"x":"Also asked in NSB MS Regs, where it is played (question 76684)"}
+]},
+{"rl": "Stuy EarthSpace", "r": null, "u": "https://scibowldb.com/bonus/5063","q":[
+{"i":96234,"s":"ess","f":"SA","qt":"bonus","n":27,"q":"What are the scientific names for the two regions of a sunspot?","a":{"t":"UMBRA AND PENUMBRA"},"x":"Also asked in NSB Nationals 2005, where it is played (question 89081)"}
+]},
+{"rl": "Stuy EarthSpace", "r": null, "u": "https://scibowldb.com/tossup/5064","q":[
+{"i":96235,"s":"ess","f":"SA","qt":"tossup","n":28,"q":"The Kappa Cygnids and the Northern Delta Aquarids are names for what phenomena?","a":{"t":"METEOR SHOWERS"},"x":"Also asked in NSB Nationals 2005, where it is played (question 89112)"}
+]},
+{"rl": "Stuy EarthSpace", "r": null, "u": "https://scibowldb.com/bonus/5064","q":[
+{"i":96236,"s":"ess","f":"SA","qt":"bonus","n":29,"q":"What substance is responsible for Neptune’s blue-green color?","a":{"t":"METHANE GAS","ac":["METHANE","CH4"]},"x":"Also asked in NSB Nationals 2005, where it is played (question 89128)"}
+]},
+{"rl": "Stuy EarthSpace", "r": null, "u": "https://scibowldb.com/tossup/5078","q":[
+{"i":96239,"s":"ess","f":"SA","qt":"tossup","n":54,"q":"What star has the greatest apparent magnitude?","a":{"t":"SUN"},"x":"Also asked in NSB Regs, where it is played (question 56010)"}
+]},
+{"rl": "Stuy EarthSpace", "r": null, "u": "https://scibowldb.com/bonus/5088","q":[
+{"i":95815,"s":"ess","f":"SA","qt":"bonus","n":75,"q":"What does the Schwarzschild radius of a body represent?","a":{"t":"THE RADIUS WITHIN WHICH THE BODY'S MASS WOULD HAVE TO BE COMPRESSED TO FORM A BLACK HOLE","ac":["EVENT HORIZON RADIUS","RADIUS AT WHICH ESCAPE VELOCITY EQUALS THE SPEED OF LIGHT"]},"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Stuy Energy", "r": null, "u": "https://scibowldb.com/tossup/5118","q":[
+{"i":96244,"s":"phys","f":"MC","qt":"tossup","n":8,"q":"A metal coin and a plastic coin are heated to the same temperature. The two coins have the same size and shape, are dropped into the same tub of cold water at the same time, and are left for 30 seconds. Which coin will have the lower temperature?","c":{"W":"Metal coin","X":"Plastic coin","Y":"Both coins will have the same temperature","Z":"Cannot be determined"},"a":{"t":"Metal coin","l":"W"},"x":"Also asked in NSB MS Regs, where it is played (question 76673)"}
+]},
+{"rl": "Stuy Energy", "r": null, "u": "https://scibowldb.com/bonus/5118","q":[
+{"i":96245,"s":"phys","f":"SA","qt":"bonus","n":9,"q":"What is the general name for material that is used to block the flow of heat?","a":{"t":"INSULATOR"},"x":"Also asked in NSB MS Regs, where it is played (question 76672)"}
+]},
+{"rl": "Stuy Energy", "r": null, "u": "https://scibowldb.com/tossup/5125","q":[
+{"i":95874,"s":"energy","f":"MC","qt":"tossup","n":20,"q":"Which of the following is closest to the percentage of US electricity generated from natural gas in 2014?","c":{"W":"5%","X":"15%","Y":"25%","Z":"40%"},"a":{"t":"25%","l":"Y"},"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Stuy Math", "r": null, "u": "https://scibowldb.com/tossup/5145","q":[
+{"i":96250,"s":"math","f":"MC","qt":"tossup","n":34,"q":"Which of the following distances is longest?","c":{"W":"Half a kilometer","X":"Half a decimeter","Y":"600 meters","Z":"40 decameters"},"a":{"t":"600 meters","l":"Y"},"x":"Also asked in NSB MS Regs, where it is played (question 76676)"}
+]},
+{"rl": "Stuy Math", "r": null, "u": "https://scibowldb.com/bonus/5145","q":[
+{"i":96251,"s":"math","f":"SA","qt":"bonus","n":35,"q":"What is the name of a line that intersects two or more coplanar lines in different points?","a":{"t":"TRANSVERSAL"},"x":"Also asked in NSB MS Regs, where it is played (question 76677)"}
+]},
+{"rl": "Stuy Math", "r": null, "u": "https://scibowldb.com/tossup/5161","q":[
+{"i":96253,"s":"math","f":"SA","qt":"tossup","n":62,"q":"What is the volume of a sphere of radius \"R\"?","a":{"t":"(4/3)πR^3","ac":["4/3 π R^3"]},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 92126)"}
+]},
+{"rl": "Stuy Math", "r": null, "u": "https://scibowldb.com/tossup/5177","q":[
+{"i":95958,"s":"math","f":"SA","qt":"tossup","n":90,"q":"In Triangle ABC the angle bisector of A intersects BC at D. Given AB=9, AC=21, and DB=15, compute DC.","a":{"t":"35"},"x":"Sides 9 and 21 cannot meet BC = 15+35 = 50 so the triangle does not exist"}
+]},
+{"rl": "Stuy Physics", "r": null, "u": "https://scibowldb.com/bonus/5189","q":[
+{"i":96257,"s":"chem","f":"MC","qt":"bonus","n":18,"q":"According to Beer’s law:","c":{"W":"the energy of a photon of light is inversely proportional to its wavelength","X":"the concentration of a species that absorbs light can be measured by the amount of light absorbed","Y":"the energy of characteristic X-rays increases with increasing atomic number of the emitting element","Z":"excitation of the electrons in a molecule takes place on a shorter time scale than motion of the nuclei"},"a":{"t":"the concentration of a species that absorbs light can be measured by the amount of light absorbed","l":"X"},"x":"Also asked in NSB Regionals 2002 Set B, where it is played (question 88927)"}
+]},
+{"rl": "Stuy Physics", "r": null, "u": "https://scibowldb.com/bonus/5196","q":[
+{"i":96260,"s":"phys","f":"SA","qt":"bonus","n":32,"q":"What is the SI unit of force?","a":{"t":"NEWTON"},"x":"Also asked in NSB MS Regs, where it is played (question 76675)"}
+]},
+{"rl": "Stuy Physics", "r": null, "u": "https://scibowldb.com/tossup/5212","q":[
+{"i":96263,"s":"phys","f":"MC","qt":"tossup","n":58,"q":"A constant force acting on a body experiencing no change in its environment will give the body:","c":{"W":"constant acceleration","X":"constant speed","Y":"constant velocity","Z":"zero acceleration"},"a":{"t":"constant acceleration","l":"W"},"x":"Also asked in NSB Regs, where it is played (question 56003)"}
+]}
+]

@@ -1,0 +1,17 @@
+[
+{"rl": "David Round 1", "r": 1, "u": "https://lebot.djiang.xyz/packets/David%20Rounds/David%20Round%201.pdf","q":[
+{"i":6705,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"The function is the function for a particle's position in m at a given time in seconds. What would the units have to be for a and b respectively?","a":{"t":"and"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":6712,"s":"math","f":"SA","qt":"tossup","n":5,"q":"Completely factor the following polynomial:","a":{"t":"(Do not accept: 2","ac":["x+2"]},"x":"Unreadable after conversion (the formatting pass)"},
+{"i":6720,"s":"phys","f":"SA","qt":"tossup","n":9,"q":"A ball is thrown off a cliff that’s 40 meters tall. Assuming gravity is 10, and the ball has a velocity of 40 m/s when the ball is half way down, what is the drop velocity of the ball?","a":{"t":"40"},"pg":5,"x":"Ambiguous \"drop velocity\"; the given data imply a landing speed of about 44.7 m/s, not 40"}
+]},
+{"rl": "MHS_Round_5_4_10_20 (1)", "r": 1, "u": "https://lebot.djiang.xyz/packets/David%20Rounds/MHS_Round_5_4_10_20%20%281%29.pdf","q":[
+{"i":6923,"s":"phys","f":"MC","qt":"tossup","n":1,"q":"Approximately how many times greater is the electric field due to a Helium atom with charge +1 than a Hydrogen atom with charge +1?","a":{"t":"8","l":"Y"},"c":{"W":"2","X":"4","Y":"8","Z":"16"},"pg":1,"x":"Equal +1 charges give equal fields; no choice is justified"},
+{"i":6951,"s":"phys","f":"MC","qt":"bonus","n":16,"q":"How much torque is experienced by an electric dipole with a positive charge and negative charge of magnitude 10 coulombs each, separated by 1 meter, given that the uniform electric field of 10 newtons per coulomb is pointing 30 degrees counterclockwise from the dipole?","a":{"t":"5","l":"Y"},"c":{"W":"−5√3","X":"-5","Y":"5","Z":"5√3"},"pg":8,"x":"p = 10 C*1 m and E = 10 N/C give torque 50, not among the choices"}
+]},
+{"rl": "Middleton 2", "r": 2, "u": "https://lebot.djiang.xyz/packets/David%20Rounds/Middleton%202.pdf","q":[
+{"i":7003,"s":"chem","f":"MC","qt":"tossup","n":23,"q":"In lab, you use a 5.00 mL volumetric pipet, a 25.00 mL volumetric flask, and a 250 mL beaker to measure out solutions to make a series of dilutions. The number of significant figures you need in the concentration of the final solution is:","a":{"t":"3","l":"Y"},"c":{"W":"1","X":"2","Y":"3","Z":"4"},"pg":12,"x":"Also asked in this set, where it is played (question 6976)"}
+]},
+{"rl": "MHS Round 3pdf", "r": 3, "u": "https://lebot.djiang.xyz/packets/David%20Rounds/MHS%20Round%203pdf.pdf","q":[
+{"i":6785,"s":"ess","f":"SA","qt":"bonus","n":19,"q":"What is the term used to measure the intensity of solar radiation and is equal to one gram calorie per square centimeter per minute?","a":{"t":"LANGLEY"},"pg":10,"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 91579)"}
+]}
+]

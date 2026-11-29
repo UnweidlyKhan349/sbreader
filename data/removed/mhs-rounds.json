@@ -1,0 +1,17 @@
+[
+{"rl": "Copy of MHS Set 2 Round 4", "r": 4, "u": "https://lebot.djiang.xyz/packets/MHS%20Rounds/Copy%20of%20MHS%20Set%202%20Round%204.pdf","q":[
+{"i":13541,"s":"bio","f":"MC","qt":"bonus","n":4,"q":"Which of the following statements about muscle tissue is NOT true?","a":{"t":"Acetylcholinesterase is an enzyme used to excite neuromuscular junctions.","l":"W"},"c":{"W":"Acetylcholinesterase is an enzyme used to excite neuromuscular junctions.","X":"Tropomyosin wraps around actin and prevents myosin from grabbing it, and causes skeletal muscle contraction.","Y":"Muscle tissue is formed from embryonic development through a process called myogenesis.","Z":"Cardiac and skeletal muscles are striated because they contain sarcomeres."},"pg":2,"x":"choice W is false and choice X is also false since tropomyosin blocks rather than causes contraction"}
+]},
+{"rl": "Copy of MHS Set 2 Round 7", "r": 7,"q":[
+{"i":69301,"s":"bio","f":"MC","qt":"tossup","n":9,"q":"Two true-breeding pea plants for pea color are crossed. Given that 100% of the offspring are yellow, which of the following must be true?","a":{"t":"NEITHER PARENTS WERE HOMOZYGOUS","l":"Y"},"c":{"W":"One of the parents had the recessive gene.","X":"One of the parents had both the dominant and recessive gene.","Y":"Neither parents were homozygous","Z":"Gene linkage must have occurred."},"x":"A repeat of a question kept elsewhere in the bank"}
+]},
+{"rl": "Copy of MHS Set 2 Round 8", "r": 8, "u": "https://lebot.djiang.xyz/packets/MHS%20Rounds/Copy%20of%20MHS%20Set%202%20Round%208.pdf","q":[
+{"i":13721,"s":"chem","f":"SA","qt":"tossup","n":3,"q":"According to VSEPR theory, what two molecular geometries is shared between the two electron pair geometries: Trigonal Bipyramidal and Octahedral?","a":{"t":"T-SHAPED AND LINEAR"},"pg":2,"x":"octahedral electron geometry shares no molecular geometry with trigonal bipyramidal, the question is wrong"}
+]},
+{"rl": "Copy of MHS Set 2 Round 10 (CB done)", "r": 10, "u": "https://lebot.djiang.xyz/packets/MHS%20Rounds/Copy%20of%20MHS%20Set%202%20Round%2010%20%28CB%20done%29.pdf","q":[
+{"i":13094,"s":"ess","f":"SA","qt":"bonus","n":7,"q":"Rank the following three minerals in order of increasing oxygen content: 1) Olivine; 2) Quartz; 3) Muscovite.","a":{"t":"2,3,1"},"pg":4,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Copy of MHS Set 2 Round 14", "r": 14, "u": "https://lebot.djiang.xyz/packets/MHS%20Rounds/Copy%20of%20MHS%20Set%202%20Round%2014.pdf","q":[
+{"i":13288,"s":"chem","f":"SA","qt":"bonus","n":14,"q":"I’m too lazy to think of another question, so uh, tell the person next to you that you love them and then pass go for 10 points.","a":{"t":"NEG 5"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]}
+]

@@ -208,16 +208,26 @@
 
   /* ---------------- Sets and packets ---------------- */
   // A tournament's packets in reading order: [{ label, questions }].
-  function packetsOf(slugOrName) {
+  // removed: the set's questions that aren't played (SBData.loadRemoved), for
+  // the set and packet pages. They join their own packet in packet order; a
+  // packet that has only removed questions comes after the others, so a
+  // packet keeps the number Play's "Select by Set Name" gives it.
+  function packetsOf(slugOrName, removed) {
     const qs = SBData.questions.filter((q) => q.tSlug === slugOrName || q.tournament === slugOrName);
     const ordered = SBData.sortByPacketOrder(qs, { recent: false });
     const packets = [];
     const byLabel = new Map();
-    ordered.forEach((q) => {
+    const add = (q) => {
       const label = SBData.roundLabelFor(q) || 'Unlabeled';
       if (!byLabel.has(label)) { byLabel.set(label, { label, questions: [] }); packets.push(byLabel.get(label)); }
       byLabel.get(label).questions.push(q);
-    });
+    };
+    ordered.forEach(add);
+    if (removed && removed.length) {
+      const pool = qs.concat(removed);
+      SBData.sortByPacketOrder(removed, { recent: false, pool }).forEach(add);
+      packets.forEach((p) => { if (p.questions.some((q) => q.removed)) p.questions = SBData.sortByPacketOrder(p.questions, { recent: false, pool }); });
+    }
     return packets;
   }
   // "1-3, 5" -> [1, 2, 3, 5] (1-based, within 1..max). Empty -> every packet.

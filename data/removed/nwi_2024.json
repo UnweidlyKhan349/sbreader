@@ -1,0 +1,14 @@
+[
+{"rl": "Round 2", "r": 2, "u": "https://lebot.djiang.xyz/packets/NWI_2024/Round%202.pdf","q":[
+{"i":22812,"s":"chem","f":"MC","qt":"bonus","n":8,"q":"Which of the following values is closest to the pH of a solution containing 1 mol acetic acid, given that the pKa of acetic acid is 4.8?","a":{"t":"2.4","l":"X"},"c":{"W":"2","X":"2.4","Y":"2.8","Z":"3.2"},"pg":6,"x":"No volume or concentration given, so the pH cannot be found"}
+]},
+{"rl": "Round 5", "r": 5,"q":[
+{"i":71032,"s":"math","f":"SA","qt":"tossup","n":19,"q":"Evaluate..","a":{"t":"0"},"x":"Unreadable after conversion (the formatting pass)"}
+]},
+{"rl": "Round 7", "r": 7,"q":[
+{"i":71039,"s":"math","f":"SA","qt":"bonus","n":11,"q":"Solve the equation (𝑥 + 3) = 1 −5 𝑖 3 −7 𝑖 3","a":{"t":"-4, -2, 2 ± 2, 2 ± 2"},"x":"A repeat of a question kept elsewhere in the bank"}
+]},
+{"rl": "Round 7", "r": 7, "u": "https://lebot.djiang.xyz/packets/NWI_2024/Round%207.pdf","q":[
+{"i":23028,"s":"math","f":"SA","qt":"bonus","n":20,"q":"Evaluate.","a":{"t":"35"},"x":"Unreadable after conversion (the formatting pass)"}
+]}
+]

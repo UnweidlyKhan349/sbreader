@@ -1,0 +1,15 @@
+[
+{"rl": "NNHS 2020-21 Round 2 (done)", "r": 2, "u": "https://lebot.djiang.xyz/packets/NNHS%20Rounds/NNHS%20Rounds%201-4%20%28Regionals%20RR%29/NNHS%202020-21%20Round%202%20%28done%29.pdf","q":[
+{"i":20456,"s":"phys","f":"MC","qt":"bonus","n":1,"q":"Which of the following quantities has the same units as energy?","a":{"t":"Torque","l":"Z"},"c":{"W":"Entropy","X":"Power","Y":"Impulse","Z":"Torque"},"x":"Also asked in MIT 2025, where it is played (question 17388)"},
+{"i":20499,"s":"chem","f":"MC","qt":"tossup","n":23,"q":"Which of the following acids is the strongest?","a":{"t":"Perchloric acid","l":"X"},"c":{"W":"Hydrofluoric acid","X":"Perchloric acid","Y":"Formic acid","Z":"Oxalic acid"},"x":"Also asked in MOSFET 2, where it is played (question 18637)"}
+]},
+{"rl": "NNHS 2020-21 Round 3 (done)", "r": 3, "u": "https://lebot.djiang.xyz/packets/NNHS%20Rounds/NNHS%20Rounds%201-4%20%28Regionals%20RR%29/NNHS%202020-21%20Round%203%20%28done%29.pdf","q":[
+{"i":20510,"s":"chem","f":"MC","qt":"bonus","n":5,"q":"The SI definition of Kelvin is defined by setting which of the following properties of water equal to a fixed value?","a":{"t":"Triple point","l":"W"},"c":{"W":"Triple point","X":"Freezing point","Y":"Boiling point","Z":"Critical point"},"pg":3,"x":"Since 2019 the kelvin is defined by the Boltzmann constant, not the triple point of water"}
+]},
+{"rl": "NNHS 2020-21 Round 7 (done)", "r": 7, "u": "https://lebot.djiang.xyz/packets/NNHS%20Rounds/NNHS%20Rounds%205-13%20%28Regionals%20DE%29/NNHS%202020-21%20Round%207%20%28done%29.pdf","q":[
+{"i":21053,"s":"ess","f":"SA","qt":"bonus","n":3,"q":"During the summer, the sun moves through what constellation?","a":{"t":"ORION"},"pg":2,"x":"The sun is not in Orion in summer; it passes through Taurus Gemini Cancer Leo so no single answer"}
+]},
+{"rl": "NNHS 2020-21 Round 9 (done)", "r": 9, "u": "https://lebot.djiang.xyz/packets/NNHS%20Rounds/NNHS%20Rounds%205-13%20%28Regionals%20DE%29/NNHS%202020-21%20Round%209%20%28done%29.pdf","q":[
+{"i":21156,"s":"ess","f":"MC","qt":"tossup","n":9,"q":"Which of the following planets undergoes retrograde motion?","a":{"t":"Venus","l":"W"},"c":{"W":"Venus","X":"Jupiter","Y":"Saturn","Z":"Neptune"},"pg":5,"x":"All four listed planets show retrograde motion so no single right answer"}
+]}
+]

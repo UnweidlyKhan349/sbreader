@@ -1,0 +1,5 @@
+[
+{"rl": "DE6", "r": 11, "u": "https://lebot.djiang.xyz/packets/bash-2025/DE6.pdf","q":[
+{"i":47561,"s":"chem","f":"MC","qt":"tossup","n":19,"q":"Which of the following compounds will have a constant pressure specific heat capacity of 10R, assuming sufficiently high temperatures for all vibrational modes to be excited?","a":{"t":"Ethylene","l":"X"},"c":{"W":"Methane","X":"Ethylene","Y":"Carbon dioxide","Z":"Benzene"},"pg":20,"x":"No choice has Cp = 10R: methane 13R, ethylene 16R, CO2 7.5R, benzene 34R with all vibrations excited"}
+]}
+]

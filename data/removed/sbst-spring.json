@@ -1,0 +1,21 @@
+[
+{"rl": "Spring Tournament Round 1", "r": 1, "u": "https://lebot.djiang.xyz/packets/SBST%20%28Spring%29/Spring%20Tournament%20Round%201.pdf","q":[
+{"i":27260,"s":"bio","f":"MC","qt":"tossup","n":8,"q":"Which of the following is NOT characteristic of eudicots?","a":{"t":"Reticular leaf venation","l":"Y"},"c":{"W":"Vascular bundles arranged in a circle","X":"Taproots","Y":"Reticular leaf venation","Z":"Two cotyledons"},"pg":4,"x":"Reticulate venation is characteristic of eudicots so all four choices are characteristic"}
+]},
+{"rl": "Spring Tournament Round 3", "r": 3,"q":[
+{"i":70295,"s":"phys","f":"MC","qt":"bonus","n":23,"q":"Which of the following describes the relationship between electric field and radius from the center of a uniformly charged, insulating sphere?","a":{"t":"LINEAR","l":"W"},"c":{"W":"Linear","X":"Cubic","Y":"Exponential"},"x":"Unreadable after conversion (the formatting pass)"}
+]},
+{"rl": "Spring Tournament Round 5", "r": 5, "u": "https://lebot.djiang.xyz/packets/SBST%20%28Spring%29/Spring%20Tournament%20Round%205.pdf","q":[
+{"i":27698,"s":"ess","f":"SA","qt":"bonus","n":23,"q":"A star with radius R, luminosity L, and flux density F, suddenly shrinks to one-half R. Assuming temperature stays constant, what is the new luminosity and flux density of the star in terms of L and F, respectively?","a":{"t":"NEW LUMINOSITY IS L/4, FLUX DENSITY STAYS AS F"},"pg":12,"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Spring Tournament Round 12 EDITED", "r": 12, "u": "https://lebot.djiang.xyz/packets/SBST%20%28Spring%29/Spring%20Tournament%20Round%2012%20EDITED.pdf","q":[
+{"i":27412,"s":"ess","f":"SA","qt":"bonus","n":16,"q":"Shown is a recently released image of 3C 279, a blazar in the constellation of Virgo. Answer the following two questions about the image: 1. What type of interferometry was used to generate this image? 2. What type of structure is labelled A?","a":{"t":"1 – VERY LONG BASELINE INTERFEROMETRY; 2 – RELATIVISTIC JETS","ac":["VLBI"]},"pg":8,"x":"Refers to an image that is not provided"}
+]},
+{"rl": "Spring Tournament Round 13 EDITED", "r": 13, "u": "https://lebot.djiang.xyz/packets/SBST%20%28Spring%29/Spring%20Tournament%20Round%2013%20EDITED.pdf","q":[
+{"i":27449,"s":"bio","f":"MC","qt":"bonus","n":12,"q":"Researchers at the Lawrence Livermore National Lab have developed novel methods of antibody design to target SARS-CoV-2. Which of the following is most likely representative of the blue region of the pictured biological model?","a":{"t":"Spike glycoprotein","l":"W"},"c":{"W":"Spike glycoprotein","X":"Hemagglutinin esterase","Y":"Nucleocapsid protein","Z":"Class 1 Fusion Protein"},"x":"Needs a figure the packet does not have, or a joke question"},
+{"i":27457,"s":"ess","f":"SA","qt":"bonus","n":16,"q":"Shown is a block of sandstone representative of a small section of porous strata. In meters per second and in scientific notation to two significant figures, calculate the flow rate of water through the block from point A to point B with the parameters given.","a":{"t":"5.0 x 10^-3"},"x":"Needs a figure the packet does not have, or a joke question"}
+]},
+{"rl": "Spring Tournament Round 14 FINAL", "r": 14, "u": "https://drive.google.com/file/d/1Z-Mwv8C_F_KOFh2vp8kK4wDXo63OvUQ8/view","q":[
+{"i":70287,"s":"chem","f":"SA","qt":"tossup","n":16,"q":"What effect causes the O-O bond in dioxygen difluoride to be longer than most O-O single bonds?","a":{"t":"HYPERCONJUGATION","ac":["ANOMERIC EFFECT"]},"x":"O-O in O2F2 is about 1.22 A, shorter than a normal O-O single bond, so the premise is false"}
+]}
+]

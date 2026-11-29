@@ -30,16 +30,22 @@ function heading(html) {
   return `<div class="float-row mb-3"><span class="float-start">${html}</span><a class="float-end" href="set-list">Back to all sets</a></div>`;
 }
 
+// (As js/set-pages.js draws them: the questions that aren't played are in
+// the list too, counted in their own column and marked with why.)
 function setBody(t, packets) {
+  const anyRemoved = packets.some((p) => p.questions.some((q) => q.removed));
   const rows = packets.map((p, i) => {
-    const tu = p.questions.filter((q) => q.qtype === 'tossup').length;
-    const b = p.questions.length - tu;
-    return `<tr><td>${i + 1}</td><td><a href="sets/${encodeURIComponent(t.slug)}/${i + 1}">${escapeHtml(p.label)}</a></td><td>${tu}</td><td>${b}</td></tr>`;
+    const played = p.questions.filter((q) => !q.removed);
+    const tu = played.filter((q) => q.qtype === 'tossup').length;
+    const b = played.length - tu;
+    const gone = p.questions.length - played.length;
+    return `<tr><td>${i + 1}</td><td><a href="sets/${encodeURIComponent(t.slug)}/${i + 1}">${escapeHtml(p.label)}</a></td><td>${tu}</td><td>${b}</td>${anyRemoved ? `<td>${gone || ''}</td>` : ''}</tr>`;
   }).join('');
   return heading(`View ${escapeHtml(t.name)} here:`)
     + SBData.tournamentSourceHTML(t, packets)
-    + '<div class="table-responsive"><table class="table table-hover"><thead><tr><th scope="col">#</th><th scope="col">Packet Name</th><th scope="col"># of Toss-ups</th><th scope="col"># of Bonuses</th></tr></thead>'
-    + `<tbody class="table-group-divider">${rows}</tbody></table></div>`;
+    + '<div class="table-responsive"><table class="table table-hover"><thead><tr><th scope="col">#</th><th scope="col">Packet Name</th><th scope="col"># of Toss-ups</th><th scope="col"># of Bonuses</th>'
+    + (anyRemoved ? '<th scope="col" title="Questions in the packet that are not played: wrong or broken, not science, dated, or a repeat of one played elsewhere">Not played</th>' : '')
+    + `</tr></thead><tbody class="table-group-divider">${rows}</tbody></table></div>`;
 }
 
 function figures(q) {
@@ -52,11 +58,12 @@ function packetBody(t, p, n) {
     + SBData.packetSourceHTML(p);
   html += p.questions.map((q, i) => {
     const a = q.answer || {};
-    return '<div class="packet-question">'
+    return `<div class="packet-question${q.removed ? ' packet-question-removed' : ''}">`
       + `<div class="q-text">${escapeHtml(String(q.num || i + 1))}. ${SBData.readoutHTML(q)}</div>`
       + (q.visual ? figures(q) : '')
       + (q.choices ? `<div>${['W', 'X', 'Y', 'Z'].filter((L) => q.choices[L]).map((L) => `${L}) ${SBData.renderMathHTML(q.choices[L])}`).join('<br>')}</div>` : '')
       + `<div>ANSWER: ${SBData.answerLineHTML(SBData.answerDisplayText(q), a.letter, a.accept, a.reject).replace(/^Answer: /, '')}</div>`
+      + (q.removed ? `<div class="removed-note">Not played: ${escapeHtml(q.removed)}</div>` : '')
       + '</div>';
   }).join('<hr>');
   return html;
@@ -90,7 +97,9 @@ function build(outDir) {
     const raw = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'bank', t.slug + '.json'), 'utf8'));
     SBData.questions = SBData.expandQuestions({ tournaments: [t] }, [{ slug: t.slug, packets: raw }]);
     SBData.byId = new Map(SBData.questions.map((q) => [q.id, q]));
-    const packets = SBPlay.packetsOf(t.slug);
+    const removedFile = path.join(ROOT, 'data', 'removed', t.slug + '.json');
+    const removed = fs.existsSync(removedFile) ? SBData.expandRemoved(t, JSON.parse(fs.readFileSync(removedFile, 'utf8'))) : [];
+    const packets = SBPlay.packetsOf(t.slug, removed);
     const dir = path.join(outDir, 'sets', t.slug);
     fs.mkdirSync(dir, { recursive: true });
     const level = t.level === 'ms' ? 'middle school' : 'high school';

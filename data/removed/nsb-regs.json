@@ -1,0 +1,69 @@
+[
+{"rl": "Set 13 · Round 2", "r": 2, "u": "https://isobowl.com/premier/tournaments/nsb-high-school-sample-set-3-2026-04-29-2?round=2","q":[
+{"i":85601,"s":"ess","f":"SA","qt":"bonus","n":11,"q":"Neutron stars are generally created as remnants of what type of supernovae?","a":{"t":"TYPE TWO","ac":["TWO","ONE B","ONE C","II","Ib","Ic","Type 1b","Type 1c"]},"x":"Also asked in this set, where it is played (question 65519)"}
+]},
+{"rl": "Set 5 · Round 2", "r": 2, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-5/Round2.pdf","q":[
+{"i":59332,"s":"math","f":"MC","qt":"bonus","n":23,"q":"Which of the following 2 by 2 matrices is equivalent to a clockwise rotation of 90 degrees? 0 −1","a":{"t":"−1 0 0 −1","l":"X"},"c":{"W":"1 0 0 1","X":"−1 0 0 −1","Y":"−1 0 0 1","Z":"1 0 0 1"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Set 8 · Round 2", "r": 2, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-8/Round-2-A.pdf","q":[
+{"i":61619,"s":"energy","f":"SA","qt":"bonus","n":12,"q":"Order the following four sources of energy from least to greatest in terms of the percentage share of total electricity generation in the United States: 1) coal; 2) nuclear; 3) petroleum; 4) hydropower.","a":{"t":"3, 4, 2, 1","ac":["PETROLEUM, HYDROPOWER, NUCLEAR, COAL"]},"pg":6,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 5 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-5/Round3.pdf","q":[
+{"i":59373,"s":"energy","f":"SA","qt":"tossup","n":19,"q":"Tidal energy is difficult to practically harness because the difference between high tide and low tide needs to be at least 16 feet. What country is the largest producer of electricity from tidal energy?","a":{"t":"FRANCE"},"pg":10,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Set 7 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-3.pdf","q":[
+{"i":60862,"s":"energy","f":"MC","qt":"bonus","n":24,"q":"A DOE geothermal research project has established the effectiveness of enhanced geothermal systems (EGS) for utilizing geothermal energy for the generation of electricity. Using this approach, which of the following percentages of total U.S. current generating capacity could be generated with EGS?","a":{"t":"50%","l":"Z"},"c":{"W":"5%","X":"15%","Y":"25%","Z":"50%"},"pg":12,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Set 10 · Round 6", "r": 6, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-10/6A_HS_Reg_2016.pdf","q":[
+{"i":63358,"s":"energy","f":"MC","qt":"tossup","n":12,"q":"Which of the following percentages is closest to the percent of U.S. electricity generated from fossil fuels in 2014?","a":{"t":"70","l":"Y"},"c":{"W":"30","X":"50","Y":"70","Z":"90"},"pg":6,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 5 · Round 6", "r": 6, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-5/Round6.pdf","q":[
+{"i":59503,"s":"energy","f":"MC","qt":"tossup","n":9,"q":"Which of the following BEST represents the percentage of global oil reserves located in North America?","a":{"t":"5","l":"W"},"c":{"W":"5","X":"10","Y":"15","Z":"20"},"pg":5,"x":"Dated: the answer has changed or may change"},
+{"i":59519,"s":"energy","f":"SA","qt":"tossup","n":18,"q":"Which country supplies the U.S. with 95% of its needed rare earth elements, key components in electronics, solar panels, and hybrid cars?","a":{"t":"CHINA"},"pg":9,"x":"Not science (place-name geography or minor history)"}
+]},
+{"rl": "Set 7 · Round 6", "r": 6, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-6.pdf","q":[
+{"i":60970,"s":"energy","f":"MC","qt":"tossup","n":4,"q":"What percentage of the world’s geothermally produced electricity is produced in the United States?","a":{"t":"30%","l":"Z"},"c":{"W":"11%","X":"17%","Y":"24%","Z":"30%"},"pg":2,"x":"Not science (trivia)"}
+]},
+{"rl": "Set 4 · Round 7", "r": 7, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-4/Round7.pdf","q":[
+{"i":58735,"s":"energy","f":"MC","qt":"bonus","n":19,"q":"The Organization of the Petroleum Exporting Countries (OPEC) produces about what percentage of the world’s crude oil?","a":{"t":"40%","l":"X"},"c":{"W":"20%","X":"40%","Y":"60%","Z":"80%"},"pg":10,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 7 · Round 7", "r": 7, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-7.pdf","q":[
+{"i":61017,"s":"energy","f":"MC","qt":"bonus","n":2,"q":"Rare earth magnets are often used in the production of electrical energy. What percentage of world production of the rare earth materials used to produce these magnets was mined in the United States in 2011?","a":{"t":"0%","l":"W"},"c":{"W":"0%","X":"5%","Y":"7%","Z":"12%"},"pg":1,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 14 · Round 8", "r": 8, "u": "https://isobowl.com/premier/tournaments/nsb-high-school-sample-set-3-2026-04-29-3?round=8","q":[
+{"i":85811,"s":"bio","f":"SA","qt":"tossup","n":11,"q":"How many different human codons code for methionine?","a":{"t":"ONE"},"x":"Also asked in this set, where it is played (question 65794)"}
+]},
+{"rl": "Set 7 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-8.pdf","q":[
+{"i":61109,"s":"energy","f":"SA","qt":"bonus","n":24,"q":"Rank the following four sources of U.S. primary energy production in 2011 from greatest to least: 1) coal, 2) solar, 3) natural gas, 4) crude oil.","a":{"t":"3, 1, 4, 2","ac":["NATURAL GAS, COAL, CRUDE OIL, SOLAR"]},"pg":12,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 7 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-9.pdf","q":[
+{"i":61118,"s":"energy","f":"MC","qt":"tossup","n":4,"q":"What percentage of the world’s production of rare earth metals is produced by China?","a":{"t":"95%","l":"Z"},"c":{"W":"57%","X":"68%","Y":"83%","Z":"95%"},"pg":2,"x":"Not science (trivia)"}
+]},
+{"rl": "Set 10 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-10/10A_HS_Reg_2016.pdf","q":[
+{"i":63541,"s":"energy","f":"MC","qt":"bonus","n":11,"q":"According to the Energy Information Administration, which of the following is closest to the net number of barrels of oil per day imported by the United States in 2012?","a":{"t":"10 million","l":"X"},"c":{"W":"1 million","X":"10 million","Y":"100 million","Z":"1 billion"},"pg":6,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 10 · Round 11", "r": 11, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-10/11A_HS_Reg_2016.pdf","q":[
+{"i":63582,"s":"energy","f":"MC","qt":"tossup","n":9,"q":"Which of the following percentages is closest to the percent of energy used in Texas in 2014 that was generated by wind?","a":{"t":"10","l":"W"},"c":{"W":"10","X":"20","Y":"30","Z":"40"},"pg":5,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 8 · Round 11", "r": 11, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-8/Round-11-A.pdf","q":[
+{"i":62037,"s":"energy","f":"MC","qt":"tossup","n":17,"q":"According to the U.S. Energy Information Administration, energy consumption per capita in the U.S. is expected to change at what annual percentage from now until 2035?","a":{"t":"-0.5","l":"X"},"c":{"W":"-0.12","X":"-0.5","Y":"+0.5","Z":"+0.12"},"pg":9,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 10 · Round 13", "r": 13, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-10/13A_HS_Reg_2016.pdf","q":[
+{"i":63682,"s":"energy","f":"MC","qt":"tossup","n":13,"q":"According to the US Energy Information Administration, which of the following is closest to the percentage of worldwide electricity produced using renewable sources in 2011?","a":{"t":"20","l":"X"},"c":{"W":"5","X":"20","Y":"30","Z":"50"},"pg":7,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 6 · Round 13", "r": 13, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-6/Sample6_ROUND13.pdf","q":[
+{"i":60588,"s":"ess","f":"SA","qt":"bonus","n":10,"q":"With regard to Earth’s axis, what are the two principal reasons that the Sun’s position in the sky traces an analemma from a fixed position at the same time each day?","a":{"t":"EARTH IS TILTED AND EARTH HAS A ELLIPTICAL ORBIT"},"pg":5,"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Set 10 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-10/14A_HS_Reg_2016.pdf","q":[
+{"i":63727,"s":"energy","f":"MC","qt":"bonus","n":12,"q":"Which of the following countries currently has a full ban on incandescent light bulbs?","a":{"t":"Argentina","l":"Y"},"c":{"W":"United States","X":"Australia","Y":"Argentina","Z":"Italy"},"pg":6,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Set 11 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-11/HS_14A.pdf","q":[
+{"i":64498,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"Why is solar power underutilized in American households?","a":{"t":"It increases the price of a home by about 5-10%","l":"W"},"c":{"W":"It increases the price of a home by about 5-10%","X":"North America is mostly cloudy","Y":"Solar technology is currently not very effective","Z":"Solar cells are not effective in cold climates"},"pg":4,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Set 2 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-2/round15.pdf","q":[
+{"i":57539,"s":"phys","f":"SA","qt":"tossup","n":17,"q":"Besides length, what is the primary characteristic that determines line losses in electricity transmission?","a":{"t":"FREQUENCY"},"pg":9,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Set 3 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-3/Round-15C.pdf","q":[
+{"i":58294,"s":"ess","f":"SA","qt":"tossup","n":21,"q":"In what region of the electromagnetic spectrum is a supernova most commonly detected?","a":{"t":"ULTRAVIOLET","ac":["UV"]},"pg":11,"x":"Dated: the answer has changed or may change"}
+]}
+]

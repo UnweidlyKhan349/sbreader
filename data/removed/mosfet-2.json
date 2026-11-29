@@ -1,0 +1,5 @@
+[
+{"rl": "Round 9", "r": 9, "u": "https://lebot.djiang.xyz/packets/MOSFET-2/Round%209.pdf","q":[
+{"i":18956,"s":"chem","f":"SA","qt":"bonus","n":21,"q":"Order the following three thermodynamic quantities from lowest to highest: 1) Enthalpy of dissolution of CaCl2 2) Enthalpy of formation of graphite at 25 degrees Celsius 3) Enthalpy of formation of graphite at 50 degrees Celsius","a":{"t":"1,2,3"},"pg":18,"x":"Enthalpy of formation of an element in its standard state is zero at any temperature, so items 2 and 3 tie"}
+]}
+]

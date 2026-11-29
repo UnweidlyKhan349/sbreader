@@ -1,0 +1,5 @@
+[
+{"rl": "Round 13", "r": 13, "u": "https://scibowldb.com/bonus/3444","q":[
+{"i":89604,"s":"phys","f":"SA","qt":"bonus","n":19,"q":"Assume a gravitational acceleration of 10 meters per second squared and negligible air resistance: If a worker drops a tool off a high rise building and the tool strikes the ground in 5 seconds, what is the height of the building and what is the tool’s speed when it hits the ground?","a":{"t":"BUILDING HEIGHT IS 125 METERS AND THE SPEED OF THE TOOL IS 50 METERS PER SECOND"},"x":"The answer is an explanation, not a short answer"}
+]}
+]

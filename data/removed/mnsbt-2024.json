@@ -1,0 +1,5 @@
+[
+{"rl": "DE7", "r": 12, "u": "https://lebot.djiang.xyz/packets/MNSBT-2024/DE7.pdf","q":[
+{"i":48386,"s":"chem","f":"MC","qt":"tossup","n":1,"q":"The Laporte selection rule forbids centrosymmetric d-d transitions. However, some octahedral complexes are able to get around this by undergoing Jahn-Teller distortion. Which of the following octahedral complexes would NOT be expected to distort to enable d-d transitions?","a":{"t":"Fe(CN)6^(4-)","l":"Z"},"c":{"W":"CoCl6^(3-)","X":"NiCl6^(4-)","Y":"FeCl6^(3-)","Z":"Fe(CN)6^(4-)"},"pg":1,"x":"Ni2+ d8, high-spin Fe3+ d5 and low-spin Fe(CN)6 4- are all not Jahn-Teller active, so more than one choice fits"}
+]}
+]

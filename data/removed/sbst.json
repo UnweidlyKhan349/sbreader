@@ -1,0 +1,11 @@
+[
+{"rl": "SBST Round 1", "r": 1, "u": "https://lebot.djiang.xyz/packets/SBST/SBSTWO/SBST%20Round%201.pdf","q":[
+{"i":26858,"s":"ess","f":"SA","qt":"tossup","n":23,"q":"Kowalski’s and Halley’s comets are both objects that originate from what region of the solar system?","a":{"t":"KUIPER BELT"},"pg":12,"x":"Halley's comet is thought to come from the Oort cloud and Kowalski's comet is not a known object"}
+]},
+{"rl": "SBST Round 3", "r": 3, "u": "https://lebot.djiang.xyz/packets/SBST/SBSTWO/SBST%20Round%203.pdf","q":[
+{"i":26980,"s":"bio","f":"MC","qt":"tossup","n":17,"q":"Which of the following phyla does NOT belong to the clade lophotrochozoa?","a":{"t":"Arthropoda","l":"W"},"c":{"W":"Arthropoda","X":"Mollusca","Y":"Nematoda","Z":"Platyhelminthes"},"pg":9,"x":"Both Arthropoda and Nematoda are not lophotrochozoans (both are ecdysozoans)"}
+]},
+{"rl": "SBST Round 9", "r": 9,"q":[
+{"i":69633,"s":"chem","f":"MC","qt":"tossup","n":4,"q":"Which of the following temperature and reagent choices best favor elimination over substitution when using 2-chloropropane as a substrate?","a":{"t":"HIGH TEMPERATURE, STRONG BASE","l":"Z"},"c":{"W":"Low temperature, weak base","X":"High temperature, weak base","Z":"High temperature, strong base"},"x":"Unreadable after conversion (the formatting pass)"}
+]}
+]

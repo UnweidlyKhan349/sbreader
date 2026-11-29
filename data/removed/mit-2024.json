@@ -1,0 +1,5 @@
+[
+{"rl": "2024_MIT_Science_Bowl_Round_11", "r": 11, "u": "https://lebot.djiang.xyz/packets/MIT-2024/2024_MIT_Science_Bowl_Round_11.pdf","q":[
+{"i":16328,"s":"ess","f":"MC","qt":"tossup","n":1,"q":"The volume of a white dwarf is proportional to mass raised to which of the following powers?","a":{"t":"−1 / 3","l":"X"},"c":{"W":"−1 / 2","X":"−1 / 3","Y":"1 / 3","Z":"1 / 2"},"pg":1,"x":"White dwarf volume scales as M^-1 (radius as M^-1/3), and -1 is not among the choices"}
+]}
+]

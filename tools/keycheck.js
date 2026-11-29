@@ -200,7 +200,7 @@ const cmds = {
       const F = new Map(), typed = new Map();
       for (const l of fs.readFileSync(vin, 'utf8').split('\n')) {
         const p = l.split(' | ');
-        if (p[0] === 'F') { const m = l.match(/ \| FINDING: (.*?) \| WHY: /); F.set(+p[1], { want: m ? m[1] : '', line: l, seen: false }); }
+        if (p[0] === 'F') { const m = l.match(/ \| FINDING: (.*?) \| WHY: (.*)$/); F.set(+p[1], { want: m ? m[1] : '', why: m ? m[2].replace(/\|/g, '/').trim() : '', line: l, seen: false }); }
         if (p[0] === 'A' || p[0] === 'N') {
           const t = l.slice(l.lastIndexOf(' | TYPED: ') + 10).split(';;').map((x) => x.trim()).filter(Boolean);
           const key = p[0] + p[1]; typed.set(key, (typed.get(key) || []).concat(t));
@@ -249,10 +249,10 @@ const cmds = {
             let x, y; try { x = JSON.parse(val); y = JSON.parse(wantVal); } catch (e) { agree = false; }
             agree = agree && Array.isArray(x) && Array.isArray(y) && x.length === 2 && x[0] === y[0] && norm(x[1]) === norm(y[1]) && q.question.includes(x[0]);
             if (agree) fix = `${id}|q|${JSON.stringify(y)}`;
-          } else if (agree) fix = `${id}|rm|`;
+          } else if (agree) fix = `${id}|rm|${f.why}`;
           // both readers say the question is wrong but not how to fix it: it goes
           if (!agree && (act === 'a' || act === 'rm') && (wantAct === 'a' || wantAct === 'rm')) {
-            fix = `${id}|rm|`; c.removedOnDisagreement = (c.removedOnDisagreement || 0) + 1;
+            fix = `${id}|rm|${f.why || 'The readers agree the key is wrong but not on the right answer'}`; c.removedOnDisagreement = (c.removedOnDisagreement || 0) + 1;
             disp.push(`chunk ${n} REMOVED (readers disagree) ${l.trim()} || ${f.line}`);
             if (!have.has(fix)) { out.push(fix); have.add(fix); }
             continue;
@@ -270,7 +270,9 @@ const cmds = {
     console.log(JSON.stringify(c), `queued ${out.length} -> ${fixes}; disputed -> ${disputed}`);
   },
 
-  // fixes.txt lines: id|rm|   id|a|<new key or MC letter>   id|q|["old","new"]   id|ac|<extra accepted answer>
+  // fixes.txt lines: id|rm|<why>   id|a|<new key or MC letter>   id|q|["old","new"]   id|ac|<extra accepted answer>
+  // A removed question isn't deleted: it moves to its tournament's
+  // data/removed/<slug>.json with the reason (`x`), so the set list keeps it.
   apply(dir) {
     const fixes = path.join(dir, 'fixes.txt'), doneFile = path.join(dir, 'fixes.done'), flat = path.join(dir, 'flat.json');
     const run = (cmd, args) => execFileSync(cmd, args, { cwd: ROOT, stdio: ['ignore', 'pipe', 'inherit'] }).toString();
@@ -278,14 +280,14 @@ const cmds = {
     let a = JSON.parse(fs.readFileSync(flat, 'utf8'));
     const done = new Set(fs.existsSync(doneFile) ? fs.readFileSync(doneFile, 'utf8').split('\n') : []);
     const by = new Map(a.map((r) => [r.i, r]));
-    const rm = new Set(); let n = 0, bad = 0;
+    const rm = new Map(); let n = 0, bad = 0;
     for (const l of fs.readFileSync(fixes, 'utf8').split('\n')) {
       if (!l || l[0] === '#' || done.has(l)) continue;
       const i = l.indexOf('|'), j = l.indexOf('|', i + 1);
       const id = +l.slice(0, i), act = l.slice(i + 1, j), val = l.slice(j + 1), r = by.get(id);
       const fail = (why) => { bad++; console.log(why, l.slice(0, 140)); };
       if (!r) { fail('MISSING'); continue; }
-      if (act === 'rm') rm.add(id);
+      if (act === 'rm') rm.set(id, val.trim() || 'Wrong or unusable: a wrong key, broken text or no single right answer');
       else if (act === 'a') {
         if (r.f === 'MC') { if (!/^[WXYZ]$/.test(val) || !r.c[val]) { fail('BAD MC KEY'); continue; } r.a = { t: r.c[val], l: val }; }
         else { const o = { t: val }; if (r.a.rj) o.rj = r.a.rj; r.a = o; }   // old alternates went with the old key
@@ -304,6 +306,7 @@ const cmds = {
       } else { fail('UNKNOWN ACTION'); continue; }
       done.add(l); n++;
     }
+    moveToRemoved(a.filter((r) => rm.has(r.i)).map((r) => ({ ...r, x: rm.get(r.i) })));
     a = a.filter((r) => !rm.has(r.i));
     fs.writeFileSync(flat, JSON.stringify(a));
     fs.writeFileSync(doneFile, [...done].join('\n'));
@@ -317,6 +320,7 @@ const cmds = {
       fs.appendFileSync(fixes, pairs.map((p) => p.split('=')[0] + '|rm|').join('\n') + '\n');
       let b = JSON.parse(fs.readFileSync(flat, 'utf8'));
       const gone = new Set(pairs.map((p) => +p.split('=')[0]));
+      moveToRemoved(b.filter((r) => gone.has(r.i)).map((r) => ({ ...r, x: `Also asked in ${by.get(+pairs.find((p) => +p.split('=')[0] === r.i).split('=')[1]).t}, where it is played` })));
       b = b.filter((r) => !gone.has(r.i));
       fs.writeFileSync(flat, JSON.stringify(b));
       fs.appendFileSync(doneFile, '\n' + pairs.map((p) => p.split('=')[0] + '|rm|').join('\n'));
@@ -339,6 +343,17 @@ const cmds = {
     console.log(`${ids.size} ids marked checked`);
   },
 };
+
+// Adds flat records (with `x`, why they aren't played) to their tournaments'
+// data/removed/<slug>.json, through tools/removed-restore.py's writer so the
+// files keep one layout.
+function moveToRemoved(recs) {
+  if (!recs.length) return;
+  const tmp = path.join(ROOT, '.removed-add.json');
+  fs.writeFileSync(tmp, JSON.stringify(recs));
+  try { execFileSync('python3', [path.join(ROOT, 'tools', 'removed-restore.py'), '--add', tmp], { cwd: ROOT, stdio: 'inherit' }); }
+  finally { fs.unlinkSync(tmp); }
+}
 
 // Same test as tests/data.test.js: a practice-set question word for word the
 // same as a tournament question or an earlier practice-set question.

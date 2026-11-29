@@ -1,0 +1,7 @@
+[
+{"rl": "Physical Science", "r": null, "u": "https://drive.google.com/file/d/1A17ep2gb_rhWRiuqkCyzKqBwhN_14k3n/view","q":[
+{"i":96103,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"Which of the following is NOT an example of a physical change?","c":{"W":"Water vapor condensing","X":"Magnetizing an iron nail","Y":"Filing a piece of iron","Z":"Iron rusting"},"a":{"t":"Iron rusting","l":"Z"},"x":"Also asked in NSB MS Regs, where it is played (question 83924)"},
+{"i":96106,"s":"chem","f":"MC","qt":"tossup","n":5,"q":"Which of the following reactions is endothermic?","c":{"W":"Chlorine gas reacts with hydrogen gas to form hydrogen chloride gas","X":"Liquid water vaporizes to yield steam","Y":"Sodium metal reacts with water to yield sodium hydroxide and hydrogen gas","Z":"Liquid water freezes to yield solid ice"},"a":{"t":"Liquid water vaporizes to yield steam","l":"X"},"x":"Also asked in NSB MS Regs, where it is played (question 85318)"},
+{"i":96107,"s":"chem","f":"SA","qt":"tossup","n":6,"q":"What is the oxidation state of hydrogen atoms in ammonia?","a":{"t":"+1","ac":["1"]},"x":"Also asked in NSB MS Regs, where it is played (question 83701)"}
+]}
+]

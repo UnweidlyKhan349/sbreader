@@ -1,0 +1,89 @@
+[
+{"rl": "Set 5 · Round 1", "r": 1, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round1.pdf","q":[
+{"i":77479,"s":"energy","f":"SA","qt":"bonus","n":14,"q":"Which U.S. state will have the first wave-power farm?","a":{"t":"OREGON"},"pg":7,"x":"Not science (place-name geography or minor history)"}
+]},
+{"rl": "Set 9 · Round 1", "r": 1, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-9/RegionalMS_1.pdf","q":[
+{"i":80568,"s":"energy","f":"SA","qt":"tossup","n":18,"q":"To the nearest ten percent, what portion of the electricity produced in the United States is generated through nuclear power?","a":{"t":"20"},"pg":9,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 10 · Round 2", "r": 2, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-10/2A_MS_Reg_2016.pdf","q":[
+{"i":81360,"s":"energy","f":"MC","qt":"tossup","n":18,"q":"How many states in the US mined coal in 2013?","a":{"t":"25","l":"X"},"c":{"W":"10","X":"25","Y":"48","Z":"50"},"pg":9,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 11 · Round 2", "r": 2, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-set-11/MS_2.pdf","q":[
+{"i":82115,"s":"energy","f":"MC","qt":"tossup","n":11,"q":"Which of the following is closest to the percentage of the electricity in the United States that is generated from wind?","a":{"t":"4","l":"W"},"c":{"W":"4","X":"10","Y":"16","Z":"22"},"pg":6,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 1 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round03.pdf","q":[
+{"i":74804,"s":"energy","f":"SA","qt":"bonus","n":13,"q":"What state in the U.S. has the largest continuous system of mangroves in the world?","a":{"t":"FLORIDA"},"pg":7,"x":"Not science (place-name geography or minor history)"}
+]},
+{"rl": "Set 5 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round3.pdf","q":[
+{"i":77582,"s":"energy","f":"MC","qt":"bonus","n":19,"q":"According to the Energy Information Administration, as of 2009, approximately what percentage of U.S. crude oil production took place in the Gulf of Mexico?","a":{"t":"30%","l":"X"},"c":{"W":"15%","X":"30%","Y":"45%","Z":"60%"},"pg":10,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 9 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-9/RegionalMS_3A.pdf","q":[
+{"i":80627,"s":"energy","f":"MC","qt":"bonus","n":3,"q":"Which of the following is closest to the percentage of electricity produced in the US using renewable energy sources?","a":{"t":"10%","l":"Z"},"c":{"W":"80%","X":"50%","Y":"30%","Z":"10%"},"pg":2,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 8 · Round 4", "r": 4, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-4-A.pdf","q":[
+{"i":79920,"s":"energy","f":"SA","qt":"bonus","n":8,"q":"Of the approximately 12% of U.S. electricity production that comes from renewable resources, which source makes up 50-60% of this production?","a":{"t":"HYDROPOWER"},"pg":4,"x":"Not science (trivia)"}
+]},
+{"rl": "Set 5 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round5.pdf","q":[
+{"i":77683,"s":"math","f":"SA","qt":"bonus","n":20,"q":"Consider the line y = 2x + 1. For what values of x will x and y have the same sign?","a":{"t":"x IS LESS THAN -½ OR x IS GREATER THAN 0"},"pg":10,"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Set 7 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-7/MS_Round-5.pdf","q":[
+{"i":79266,"s":"energy","f":"SA","qt":"tossup","n":16,"q":"What state leads the U.S. in crude oil production and accounts for about one quarter of total U.S. production?","a":{"t":"TEXAS"},"pg":8,"x":"Not science (trivia)"}
+]},
+{"rl": "Set 9 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-9/RegionalMS_5A.pdf","q":[
+{"i":80720,"s":"energy","f":"MC","qt":"tossup","n":8,"q":"Approximately what percent of global energy production currently comes from renewable sources?","a":{"t":"16%","l":"Y"},"c":{"W":"1%","X":"5%","Y":"16%","Z":"20%"},"pg":4,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Set 8 · Round 6", "r": 6, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-6-A.pdf","q":[
+{"i":80025,"s":"energy","f":"SA","qt":"bonus","n":17,"q":"To date, most of the shale gas production has taken place in which U.S. state?","a":{"t":"TEXAS"},"pg":9,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Set 4 · Round 7", "r": 7, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round7.pdf","q":[
+{"i":76964,"s":"bio","f":"MC","qt":"tossup","n":21,"q":"Transgenic animals carry the genes from other species in their DNA through a deliberate modification of their genome. Which of the following phrases does NOT reflect why transgenic animals are currently being produced in the United States?","a":{"t":"For the production of human food","l":"Y"},"c":{"W":"To have animal models for human diseases","X":"To test the purity of human proteins (such as human insulin) used as drugs","Y":"For the production of human food","Z":"Improving animal health or productivity"},"pg":11,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 5 · Round 7", "r": 7, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round7.pdf","q":[
+{"i":77755,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"Why are there no human vaccines against bacteriophages?","a":{"t":"BACTERIOPHAGES DO NOT INFECT HUMANS","ac":["BACTERIOPHAGES ONLY INFECT PROKARYOTES"]},"pg":4,"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Set 2 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-2/sample_questions_r8.pdf","q":[
+{"i":75826,"s":"energy","f":"MC","qt":"tossup","n":10,"q":"Which of the following is the most common cause of deaths in American women between the ages of 20 and 40?","a":{"t":"breast cancer","l":"X"},"c":{"W":"AIDS","X":"breast cancer","Y":"colon cancer","Z":"heart attacks"},"pg":5,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Set 5 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round8.pdf","q":[
+{"i":77821,"s":"phys","f":"SA","qt":"bonus","n":16,"q":"In a second-class lever, where is the fulcrum located: 1) between the input and the output forces; 2) closer to the output force than the input force; or 3) closer to the input force than the output force?","a":{"t":"CLOSER TO THE OUTPUT FORCE THAN THE INPUT FORCE","ac":["2"]},"pg":8,"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Set 11 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-set-11/MS_9A.pdf","q":[
+{"i":82426,"s":"energy","f":"MC","qt":"bonus","n":7,"q":"According to the US Energy Information Administration, in cents per kilowatt-hour, which of the following is closest to the average cost of electricity for an American household in 2014?","a":{"t":"12","l":"Y"},"c":{"W":"2","X":"6","Y":"12","Z":"16"},"pg":4,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 4 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round9.pdf","q":[
+{"i":77031,"s":"phys","f":"SA","qt":"tossup","n":5,"q":"Why do most rocks sink in water?","a":{"t":"THEY ARE DENSER THAN THE WATER","ac":["THEY WEIGH MORE THAN THE WATER THEY DISPLACE"]},"pg":3,"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Set 7 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-7/MS_Round-9.pdf","q":[
+{"i":79441,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"How will the rate of movement of wind-driven sea ice with an uneven surface compare to the rate of movement of wind-driven sea ice with an even surface?","a":{"t":"SEA ICE WITH AN UNEVEN SURFACE WILL MOVE FASTER"},"pg":3,"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Set 9 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-9/RegionalMS_10A.pdf","q":[
+{"i":80963,"s":"energy","f":"SA","qt":"tossup","n":19,"q":"As of 2020, what state generated the most solar power in the United States?","a":{"t":"CALIFORNIA"},"pg":10,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 10 · Round 11", "r": 11, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-10/11A_MS_Reg_2016.pdf","q":[
+{"i":81757,"s":"energy","f":"SA","qt":"bonus","n":14,"q":"The Vermont Yankee Nuclear Power Plant closed in 2014. After that closure, according to the Nuclear Energy Institute, what U.S. state has the largest percentage of the electricity generated within its borders from nuclear power?","a":{"t":"SOUTH CAROLINA"},"pg":7,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 11 · Round 11", "r": 11, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-set-11/MS_11A.pdf","q":[
+{"i":82522,"s":"energy","f":"MC","qt":"bonus","n":9,"q":"According to the American Wind Energy Association, wind energy is currently on pace to meet which of the following percentages of U.S. electricity production by 2020?","a":{"t":"10","l":"X"},"c":{"W":"5","X":"10","Y":"15","Z":"20"},"pg":5,"x":"Not science (trivia)"}
+]},
+{"rl": "Set 1 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round12.pdf","q":[
+{"i":75234,"s":"bio","f":"SA","qt":"bonus","n":19,"q":"Name all of the following 4 diseases for which effective vaccines are currently available: chicken pox; malaria; diphtheria; HIV","a":{"t":"CHICKEN POX; DIPHTHERIA"},"pg":10,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 5 · Round 13", "r": 13, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round13.pdf","q":[
+{"i":78052,"s":"bio","f":"SA","qt":"bonus","n":10,"q":"By name or number, identify all of the following five seafood choices that are currently being overfished or caught or farmed in ways that harm other marine life or the environment: 1) Atlantic cod, 2) squid, 3) red snapper, 4) farmed mussels, 5) wild oysters.","a":{"t":"ATLANTIC COD AND RED SNAPPER","ac":["1 AND 3"]},"pg":5,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 10 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-10/14A_MS_Reg_2016.pdf","q":[
+{"i":81901,"s":"energy","f":"MC","qt":"bonus","n":18,"q":"According to the EPA, which of the following is closest to the percentage of U.S. greenhouse gas emissions in 2009 that resulted from the provision of food?","a":{"t":"13","l":"Y"},"c":{"W":"1","X":"7","Y":"13","Z":"19"},"pg":9,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 5 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round14.pdf","q":[
+{"i":78114,"s":"energy","f":"SA","qt":"bonus","n":18,"q":"By name or number, rank the following five renewable energy sources in order from least to greatest according to their contribution to U.S. energy production in 2009: 1) geothermal, 2) biofuels, 3) wind, 4) hydropower, 5) solar.","a":{"t":"SOLAR, GEOTHERMAL, WIND, BIOFUELS, HYDROPOWER","ac":["5, 1, 3, 2, 4"]},"pg":9,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 3 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-15C-MS.pdf","q":[
+{"i":76597,"s":"ess","f":"MC","qt":"bonus","n":4,"q":"Which of the following is currently the MOST popular method of making very large telescopes with immense abilities to detect very faint light sources in deep outer space:","a":{"t":"linking multiple telescopes on Earth by computers","l":"X"},"c":{"W":"launching large parts of telescopes and assembling them in outer space","X":"linking multiple telescopes on Earth by computers","Y":"using a new form of ceramic glass to pour mirrors with diameters greater than 15 meters","Z":"using ultra-light carbon-fiber reinforced mirrors"},"pg":2,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 5 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round15.pdf","q":[
+{"i":78136,"s":"energy","f":"SA","qt":"bonus","n":4,"q":"In which state is the world's largest onshore wind farm?","a":{"t":"TEXAS"},"pg":2,"x":"Not science (place-name geography or minor history)"}
+]},
+{"rl": "Set 5 · Round 16", "r": 16, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round16.pdf","q":[
+{"i":78220,"s":"energy","f":"SA","qt":"bonus","n":24,"q":"As of 2009, name the two countries that have the highest oil production in barrels of oil per day.","a":{"t":"RUSSIA AND SAUDI ARABIA"},"pg":12,"x":"Dated: the answer has changed or may change"}
+]}
+]

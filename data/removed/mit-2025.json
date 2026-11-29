@@ -1,0 +1,6 @@
+[
+{"rl": "Round 8", "r": 8, "u": "https://lebot.djiang.xyz/packets/MIT-2025/Round%208.pdf","q":[
+{"i":17599,"s":"ess","f":"MC","qt":"bonus","n":12,"q":"The Weiss Group studied samples from Ryugu, a C-type asteroid. Which of the following statements about Ryugu is true?","a":{"t":"Ryugu lies in the outer edge of the asteroid belt","l":"W"},"c":{"W":"Ryugu lies in the outer edge of the asteroid belt","X":"Ryugu reflects the majority of incident sunlight","Y":"Ryugu is less dense than ice","Z":"Ryugu crystals exhibit Widmanstatten patterns"},"pg":7,"x":"Ryugu is a near-Earth asteroid, not in the outer asteroid belt, and no other choice is true"},
+{"i":17617,"s":"bio","f":"SA","qt":"bonus","n":21,"q":"Identify all of the following three places where one could find portal systems in the human body: 1) Median eminence of infundibulum; 2) Hepatic vein; 3) Circle of willis in the brain.","a":{"t":"1 AND 2"},"pg":11,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]}
+]

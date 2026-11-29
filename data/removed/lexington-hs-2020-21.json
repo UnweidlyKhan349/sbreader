@@ -1,0 +1,35 @@
+[
+{"rl": "Round 1", "r": 1, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%201.pdf","q":[
+{"i":55456,"s":"chem","f":"MC","qt":"tossup","n":4,"q":"Which of the following substances has an activity factor of 1?","a":{"t":"Aqueous sodium chloride","l":"Z"},"c":{"W":"Liquid water","X":"Solid aluminum","Y":"Liquid benzene","Z":"Aqueous sodium chloride"},"pg":2,"x":"Pure liquid water, solid aluminum and liquid benzene all have activity 1, so more than one choice is right"}
+]},
+{"rl": "Round 4", "r": 4, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%204.pdf","q":[
+{"i":55600,"s":"phys","f":"SA","qt":"bonus","n":11,"q":"Question Type Your bonus question goes here.","a":{"t":"The correct answer"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Round 5", "r": 5, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%205.pdf","q":[
+{"i":55636,"s":"chem","f":"MC","qt":"bonus","n":22,"q":"Which of the following reactions would occer in the ocean if the ocean is too acidic?","a":{"t":"HCO3^- + H^+ → H2CO3","l":"W"},"c":{"W":"HCO3^- + H^+ → H2CO3","X":"H2CO3 → HCO3^- + H^+","Y":"H3O^+ + HCO3^- → H2CO3 + H2O","Z":"H2CO3 + H2O → H3O^+ + HCO3^-"},"pg":11,"x":"W and Y are the same reaction (H+ and H3O+), so two choices are correct"}
+]},
+{"rl": "Round 7", "r": 7, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%207.pdf","q":[
+{"i":55703,"s":"math","f":"SA","qt":"tossup","n":9,"q":"What is the ∫ dx","a":{"t":"(lnx)2/2 + C 2/2)","rj":["(lnx"]},"x":"A repeat of a question kept elsewhere in the bank"}
+]},
+{"rl": "Round 8", "r": 8, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%208.pdf","q":[
+{"i":55752,"s":"math","f":"SA","qt":"tossup","n":11,"q":"friends are solving the following problem where each person will give an","a":{"t":"to this question and they are the only individuals answering this question"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Round 10", "r": 10, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2010.pdf","q":[
+{"i":55793,"s":"math","f":"SA","qt":"bonus","n":5,"q":"By name or number, indicate which of the following three x-coordinates give a vertical asymptote for the function (x^3 + 4x^2 + x - 6) / (x^3 + 2x^2 - x - 2). I. -3 II. -2 III. 1","a":{"t":"I and II"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Round 10", "r": 10, "u": "https://drive.google.com/file/d/1gI8HzaAD_N9Aul_9PeWdzMu7oVdoKAJG/view","q":[
+{"i":71313,"s":"bio","f":"MC","qt":"tossup","n":23,"q":"Name the nucleotide sequence that enzyme CPSF most commonly binds too, commonly known as the polyadenylation signal","a":{"t":"AATAAA","l":"W"},"c":{"W":"AATAAA","X":"AAUAAA","Y":"ATAAAA","Z":"AAAAAA"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Round 11", "r": 11, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2011.pdf","q":[
+{"i":55822,"s":"chem","f":"SA","qt":"bonus","n":14,"q":"A gas phase carbon atom with atomic mass 12 amu at its average speed at a temperature T elastically collides rightwards with a gas phase oxygen atom of mass 16 amu moving towards it, also at its average speed. In terms of the gas constant R and the temperature T, what is the speed of the center of mass of the system after the collision?","a":{"t":"(3√(RT/12)+4√(RT/16))/7"},"pg":6,"x":"Key uses the wrong sign for the oncoming atom and sqrt(RT/M) as the average speed, which is not correct"}
+]},
+{"rl": "Round 14", "r": 14, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2014.pdf","q":[
+{"i":55901,"s":"ess","f":"MC","qt":"bonus","n":18,"q":"It’s Tim’s week with the kids. To entertain them, he gives them a form of amphibole to play with. Which of the following forms of amphibole should Tim NOT give his kids to avoid giving them lung cancer with fibrous needles and losing custody?","a":{"t":"Actinolite","l":"W"},"c":{"W":"Actinolite","X":"Glaucophane","Y":"Anthophyllite","Z":"Hornblende"},"pg":9,"x":"Actinolite and anthophyllite are both asbestiform amphiboles, so two choices fit"}
+]},
+{"rl": "Round 15", "r": 15, "u": "https://drive.google.com/file/d/1ib-Drw7GSTAQoaFlqJIfqx2op7lyEwpX/view","q":[
+{"i":71388,"s":"chem","f":"MC","qt":"tossup","n":17,"q":"Which of the following could cause copper to spontaneously reduce?","a":{"t":"Ag^+","l":"W"},"c":{"W":"Ag^+","X":"Al^(3+)","Y":"Fe^(3+)","Z":"Fe^(2+) and Al^(3+)"},"x":"Both Ag+ and Fe3+ spontaneously react with copper metal, and the wording is unclear"}
+]},
+{"rl": "Round 16", "r": 16, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2016.pdf","q":[
+{"i":55944,"s":"chem","f":"MC","qt":"bonus","n":11,"q":"Which of the following molecules displays chirality?","a":{"t":"2-methylbutane","l":"X"},"c":{"W":"1-methylbutane","X":"2-methylbutane","Y":"1-butene","Z":"2-butene"},"pg":6,"x":"None of the choices has a stereocenter; 2-methylbutane is achiral"}
+]}
+]

@@ -1,0 +1,9 @@
+[
+{"rl": "Clements RR 1", "r": 1, "u": "https://drive.google.com/drive/folders/1dnii3a8XzUXNGRi03W-uiIsr9IxfoelF","q":[
+{"i":38606,"s":"chem","f":"MC","qt":"bonus","n":20,"q":"A radioactive isotope of Francium-223 undergoes an alpha decay, a beta minus decay, another alpha decay, and another beta decay. What is the final daughter nucleus produced after this decay chain?","a":{"t":"Bismuth-211","l":"Y"},"c":{"W":"Radon-211","X":"Actinium-219","Y":"Bismuth-211","Z":"Astatine-219"},"x":"alpha beta alpha beta from Fr-223 gives At-215 which is not a choice"}
+]},
+{"rl": "Clements DE 1", "r": 6, "u": "https://drive.google.com/file/d/1flS6xTeJ0ydPftyVpvy6WrfEsq7jsCnx/view","q":[
+{"i":38292,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Which of the following human diseases is caused by flavivirus?","a":{"t":"Yellow fever","l":"Z"},"c":{"W":"West Nile","X":"Severe Acute Respiratory Syndrome","Y":"Mumps","Z":"Yellow fever"},"x":"West Nile virus and yellow fever virus are both flaviviruses, so two choices are correct"},
+{"i":38303,"s":"bio","f":"SA","qt":"tossup","n":7,"q":"What are the two main types of cells involved in CAM photosynthesis?","a":{"t":"MESOPHYLL AND VACUOLAR"},"x":"CAM separates CO2 fixation and the Calvin cycle in time within one cell type, so there is no mesophyll-and-vacuolar cell pair"}
+]}
+]

@@ -1,0 +1,8 @@
+[
+{"rl": "BSB Round 2", "r": 2, "u": "https://lebot.djiang.xyz/packets/Berkeley-2023/BSB%20Round%202.pdf","q":[
+{"i":50499,"s":"ess","f":"MC","qt":"tossup","n":18,"q":"Which of the following astronomers proposed the idea of retrograde motion, the apparent westward drift of planets in the night sky?","a":{"t":"Tycho Brahe","l":"Y"},"c":{"W":"Nicolaus Copernicus","X":"Johannes Kepler","Y":"Tycho Brahe","Z":"Galileo Galilei"},"pg":9,"x":"Retrograde motion was known since antiquity; none of the choices proposed it (Tycho did not)"}
+]},
+{"rl": "BSB Round 4", "r": 4, "u": "https://lebot.djiang.xyz/packets/Berkeley-2023/BSB%20Round%204.pdf","q":[
+{"i":50560,"s":"bio","f":"MC","qt":"bonus","n":2,"q":"Which of the following is not a necessary component for the CRISPR-Cas9 system to function effectively for gene editing?","a":{"t":"sgRNA","l":"W"},"c":{"W":"sgRNA","X":"PAM sequence","Y":"Double-stranded DNA break repair machinery","Z":"Nuclear localization sequence on Cas9 protein"},"pg":1,"x":"sgRNA is essential for Cas9 targeting so keyed answer is wrong and no clear alternative"}
+]}
+]

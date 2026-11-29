@@ -1,0 +1,23 @@
+[
+{"rl": "LOST Round 1-unlocked", "r": 1, "u": "https://lebot.djiang.xyz/packets/LOST%201/LOST%20Round%201-unlocked.pdf","q":[
+{"i":11257,"s":"chem","f":"MC","qt":"tossup","n":19,"q":"Which of the following molecular geometries does not have a steric number of 4?","a":{"t":"Trigonal pyramidal","l":"Y"},"c":{"W":"Square planar","X":"Tetrahedral","Y":"Trigonal pyramidal","Z":"See-saw"},"pg":9,"x":"Both square planar (6) and see-saw (5) lack steric number 4, so two choices are correct"}
+]},
+{"rl": "LOST Round 2-unlocked", "r": 2, "u": "https://lebot.djiang.xyz/packets/LOST%201/LOST%20Round%202-unlocked.pdf","q":[
+{"i":11488,"s":"chem","f":"SA","qt":"tossup","n":21,"q":"Three isomers A, B, and C isomerize through the cyclic mechanism A to B to C to A. If the enthalpies of formation of A and B are -6 and +8 kilojoules per mole, what is the enthalpy of formation of C in kilojoules per mole?","a":{"t":"2"},"pg":9,"x":"Enthalpies around a cycle always sum to zero, so the enthalpy of formation of C cannot be determined from A and B"}
+]},
+{"rl": "LOST Round 6-unlocked", "r": 6, "u": "https://lebot.djiang.xyz/packets/LOST%201/LOST%20Round%206-unlocked.pdf","q":[
+{"i":11645,"s":"bio","f":"MC","qt":"bonus","n":6,"q":"Scientists at the Joint Genome Institute are attempting to manipulate bacterial colonies to change nitrogen concentrations in ecosystems. Which of the following genera of bacteria do NOT engage in nitrogen fixation?","a":{"t":"Campylobacter","l":"Z"},"c":{"W":"Anabaena","X":"Nitrosomona","Y":"Rhizobium","Z":"Campylobacter"},"pg":3,"x":"Both Nitrosomonas (a nitrifier) and Campylobacter are non-fixers, so two choices are correct"}
+]},
+{"rl": "LOST Round 7-unlocked", "r": 7, "u": "https://lebot.djiang.xyz/packets/LOST%201/LOST%20Round%207-unlocked.pdf","q":[
+{"i":11689,"s":"chem","f":"MC","qt":"tossup","n":5,"q":"Scientists at Oak Ridge National Laboratory showed that using a thin-film cathode with a solid electrolyte for lithium ion batteries helps determine the source of charge loss. Which of the following describes the role of separators in lithium polymer batteries?","a":{"t":"Prevent irreversible intercalation of electrodes","l":"W"},"c":{"W":"Prevent irreversible intercalation of electrodes","X":"Prevent reaction of lithium with the electrolyte","Y":"Increase bubble overpotential on the electrodes","Z":"Increase binding selectivity of lithium on the electrodes"},"pg":2,"x":"separators prevent electrode short circuits; none of the choices says so"}
+]},
+{"rl": "LOST Round 9-unlocked", "r": 9, "u": "https://lebot.djiang.xyz/packets/LOST%201/LOST%20Round%209-unlocked.pdf","q":[
+{"i":11800,"s":"chem","f":"SA","qt":"tossup","n":16,"q":"Scientists at Ames National Laboratory have discovered a lanthanum based catalyst for carbon oxygen sigma bond cleavage. Identify all of the following three reactions that this catalyst could be used for: 1) Ozonolysis; 2) Epoxide ring opening; 3) Glycol cleavage.","a":{"t":"1 AND 2"},"pg":8,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "LOST Round 11-unlocked", "r": 11, "u": "https://lebot.djiang.xyz/packets/LOST%201/LOST%20Round%2011-unlocked.pdf","q":[
+{"i":11320,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Alex’s father had Huntington’s disease but his mother does not. His father’s genotype was determined to be heterozygous after his death. His mother’s family has no history of the disease. If the penetrance of Huntington’s is 75%, what is the probability that Alex has the gene for Hungtinton’s though he does not exhibit the phenotype?","a":{"t":"2/7","l":"Z"},"c":{"W":"1/2","X":"3/8","Y":"5/9","Z":"2/7"},"pg":1,"x":"Working gives (1/2*1/4)/(1/2+1/8)=1/5, which is not among the choices"}
+]},
+{"rl": "LOST Round 13-unlocked", "r": 13, "u": "https://lebot.djiang.xyz/packets/LOST%201/LOST%20Round%2013-unlocked.pdf","q":[
+{"i":11446,"s":"chem","f":"SA","qt":"bonus","n":21,"q":"By number, identify all of the following three statements that are true regarding carbenes: 1) Alpha-elimination produces singlet carbenes; 2) Carbenes undergo pericyclic reactions with alkenes; 3) Triplet carbenes have a smaller bond angle than singlet carbenes.","a":{"t":"ALL"},"pg":11,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]}
+]

@@ -1,0 +1,8 @@
+[
+{"rl": "BASED - Double Elimination 3", "r": 8, "u": "https://lebot.djiang.xyz/packets/BASED-2025/BASED%20-%20Double%20Elimination%203.pdf","q":[
+{"i":51768,"s":"chem","f":"SA","qt":"bonus","n":14,"q":"Benzene is added to a solution of concentrated nitric and sulfuric acids. By name or number, order the following three dinitro products that are produced by this scheme: 1. Ortho-dinitrobenzene 2. Meta-dinitrobenzene 3. Para-dinitrobenzene","a":{"t":"2, 3, 1"},"pg":16,"x":"Question gives no ordering criterion and the key does not match either direction of the real isomer yields"}
+]},
+{"rl": "BASED - Double Elimination 6", "r": 11, "u": "https://lebot.djiang.xyz/packets/BASED-2025/BASED%20-%20Double%20Elimination%206.pdf","q":[
+{"i":51892,"s":"math","f":"SA","qt":"bonus","n":6,"q":"A parametric curve is defined by the equations y = 2cos(t) and x = sin(t). What is the slope of the tangent line to this curve at x = 1/2?","a":{"t":"-2√3"},"pg":8,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]}
+]

@@ -1,0 +1,23 @@
+[
+{"rl": "Copy of Copy of NATS—1", "r": 1, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20NATS%E2%80%941.pdf","q":[
+{"i":1533,"s":"ess","f":"MC","qt":"tossup","n":11,"q":"About how massive, in solar masses, is the smallest known black hole to date?","a":{"t":"5","l":"Y"},"c":{"W":"0.08","X":"1.4","Y":"5","Z":"4 million"},"pg":6,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Copy of Copy of RR—3", "r": 3, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20RR%E2%80%943.pdf","q":[
+{"i":1807,"s":"chem","f":"MC","qt":"tossup","n":20,"q":"Which of the following has the highest metallic character?","a":{"t":"Barium","l":"Z"},"c":{"W":"Calcium","X":"Rubidium","Y":"Strontium","Z":"Barium"},"pg":8,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Copy of Copy of RR—4", "r": 4, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20RR%E2%80%944.pdf","q":[
+{"i":1830,"s":"chem","f":"MC","qt":"bonus","n":8,"q":"Which of the following is not an electron configuration of one of the elements in the periodic table?","a":{"t":"[Xe] 5s^2 4d^5","l":"W"},"c":{"W":"[Xe] 5s^2 4d^5","X":"[Ar] 4s^2 3d^10 4p^4","Y":"[Ra] 7s^1","Z":"[He] 2s^2 2p^5"},"pg":5,"x":"Both [Xe] 5s^2 4d^5 and [Ra] 7s^1 are invalid configurations, so two choices are correct"}
+]},
+{"rl": "Copy of Copy of DE—4", "r": 8, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%944.pdf","q":[
+{"i":1270,"s":"ess","f":"SA","qt":"tossup","n":11,"q":"What is the term for hard, densely compacted sand that has built up over time?","a":{"t":"LOESS"},"pg":6,"x":"Loess is wind-blown silt, not hard compacted sand; no clear answer"}
+]},
+{"rl": "Copy of Copy of DE—8", "r": 8, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%948.pdf","q":[
+{"i":1432,"s":"math","f":"SA","qt":"bonus","n":4,"q":"Use Bayes Theorem to","a":{"t":"50%"},"x":"A repeat of a question kept elsewhere in the bank"}
+]},
+{"rl": "Copy of Copy of DE—5", "r": 9, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%945.pdf","q":[
+{"i":1306,"s":"chem","f":"MC","qt":"tossup","n":6,"q":"Which of the following is an emission of E10 fuel?","a":{"t":"Ozone","l":"Y"},"c":{"W":"Carbon Dioxide","X":"Ethane","Y":"Ozone","Z":"Methane"},"pg":3,"x":"CO2 is clearly an emission of E10 too, and ozone is formed rather than emitted"}
+]},
+{"rl": "Copy of Copy of DE—8", "r": 12, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%948.pdf","q":[
+{"i":1445,"s":"ess","f":"SA","qt":"tossup","n":11,"q":"What are the two main types of local metamorphism caused by an igneous intrusion?","a":{"t":"CONTACT AND THERMAL"},"pg":5,"x":"Contact and thermal metamorphism are the same thing so the key is not two distinct types"}
+]}
+]
