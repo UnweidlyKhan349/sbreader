@@ -719,7 +719,7 @@
 {"i":71178,"s":"bio","f":"MC","qt":"bonus","n":13,"q":"Kevin wants to study RNA. Which of the following blotting techniques should he use?","a":{"t":"Northern","l":"W"},"c":{"W":"Northern","X":"Southern","Y":"Eastern","Z":"Western"}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/14aNXpO2cRT0P5j7Cz6b7PKvN0IfmSosYWliVtbDl8dU/edit","q":[
 {"i":71228,"s":"ess","f":"SA","qt":"bonus","n":13,"q":"What type of twinning is formed by having multiple contact twins with surfaces parallel to each other that causes the labradorescence seen in labradorite?","a":{"t":"Polysynthetic"}},
-{"i":71229,"s":"ess","f":"SA","qt":"tossup","n":14,"q":"High mass stars are usually unstable due to what limit that sets the maximum luminosity for a star at hydrostatic equilibrium?","a":{"t":"Eddington limit"}}]},
+{"i":71229,"s":"ess","f":"SA","qt":"tossup","n":14,"q":"High mass stars are usually unstable due to what limit that sets the maximum luminosity for a star at hydrostatic equilibrium?","a":{"t":"Eddington limit","ac":["eddington luminosity"]}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1GTYMQiz4NEZUfC5IERLAQWhNQZsxAFq-s60xf3-TxSQ/edit","q":[
 {"i":71179,"s":"bio","f":"SA","qt":"bonus","n":14,"q":"What is the name for a gene that has been rendered nonfunctional due to duplication mutations?","a":{"t":"Pseudogene"}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/14aNXpO2cRT0P5j7Cz6b7PKvN0IfmSosYWliVtbDl8dU/edit","q":[
@@ -735,7 +735,7 @@
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1GTYMQiz4NEZUfC5IERLAQWhNQZsxAFq-s60xf3-TxSQ/edit","q":[
 {"i":71182,"s":"bio","f":"SA","qt":"tossup","n":16,"q":"What small, porous openings in the bark of woody plants allow for the direct exchange of gases in suberized trunks?","a":{"t":"Lenticels"}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/14aNXpO2cRT0P5j7Cz6b7PKvN0IfmSosYWliVtbDl8dU/edit","q":[
-{"i":71233,"s":"ess","f":"SA","qt":"tossup","n":16,"q":"What horizontal oceanic layer has the minimum speed of sound within a water column, allowing for the propagation of low-frequency sound waves for long distances?","a":{"t":"SOFAR channel","ac":["Deep sound channel"]}}]},
+{"i":71233,"s":"ess","f":"SA","qt":"tossup","n":16,"q":"What horizontal oceanic layer has the minimum speed of sound within a water column, allowing for the propagation of low-frequency sound waves for long distances?","a":{"t":"SOFAR channel","ac":["Deep sound channel","sofar","sound fixing and ranging channel"]}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1GTYMQiz4NEZUfC5IERLAQWhNQZsxAFq-s60xf3-TxSQ/edit","q":[
 {"i":71183,"s":"bio","f":"SA","qt":"bonus","n":16,"q":"What is the name for the carboyhydrate-rich layer surrounding all animal cells and many bacteria cells, in which it is divided into capsules and slime layers?","a":{"t":"Glycocalyx","ac":["glycocalyces"]}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/14aNXpO2cRT0P5j7Cz6b7PKvN0IfmSosYWliVtbDl8dU/edit","q":[
@@ -756,7 +756,7 @@
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1GTYMQiz4NEZUfC5IERLAQWhNQZsxAFq-s60xf3-TxSQ/edit","q":[
 {"i":71188,"s":"bio","f":"SA","qt":"tossup","n":19,"q":"Order the following 3 stages of prophase I by chronological order: 1) Diakinesis 2) Leptotene 3) Zygotene","a":{"t":"2, 3, 1"}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/14aNXpO2cRT0P5j7Cz6b7PKvN0IfmSosYWliVtbDl8dU/edit","q":[
-{"i":71240,"s":"ess","f":"SA","qt":"tossup","n":19,"q":"If the Earth existed under high-pressure conditions of crystals forming in the silicate liquidus, what process may be the dominant mechanism of planetary differentiation, where iron droplets flow through gaps within the silica crystals?","a":{"t":"Percloration"}}]},
+{"i":71240,"s":"ess","f":"SA","qt":"tossup","n":19,"q":"If the Earth existed under high-pressure conditions of crystals forming in the silicate liquidus, what process may be the dominant mechanism of planetary differentiation, where iron droplets flow through gaps within the silica crystals?","a":{"t":"Percolation"}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1GTYMQiz4NEZUfC5IERLAQWhNQZsxAFq-s60xf3-TxSQ/edit","q":[
 {"i":71190,"s":"bio","f":"SA","qt":"bonus","n":19,"q":"What protein, secreted from L cells in the lining of the small intestine, acts as an incretin and experiences upregulated production under the effects of semaglutide medication?","a":{"t":"Glucagon-like peptide-1","ac":["GLP-1","glp1"]}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/14aNXpO2cRT0P5j7Cz6b7PKvN0IfmSosYWliVtbDl8dU/edit","q":[

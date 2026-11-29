@@ -9,6 +9,9 @@
 {"i":7176,"s":"bio","f":"SA","qt":"tossup","n":18,"q":"What is the name of the gland that is responsible for producing human tears?","a":{"t":"LACHRYMAL GLAND","ac":["lacrimal gland"]},"x":"Also asked in CSBL, where it is played (question 3583)"},
 {"i":7179,"s":"ess","f":"MC","qt":"bonus","n":19,"q":"Which of the following statements regarding binary star systems is true?","a":{"t":"More than half of all stars are members of binary star systems","l":"W"},"c":{"W":"More than half of all stars are members of binary star systems","X":"Kepler’s third law of orbital motion can be used to determine the mass of extrasolar binaries","Y":"Binary stars that orbit so close to each other that they are not visible individually are called visual binary systems","Z":"A light curve graph is often used by astronomers to predict the age of an eclipsing binary system"},"pg":10,"x":"both W and X are true statements (Kepler's third law gives binary masses), so no single answer"}
 ]},
+{"rl": "DBHSST round 5", "r": 5, "u": "https://lebot.djiang.xyz/packets/Deadbird%20Invitational/DBHSST%20round%205.pdf","q":[
+{"i":7190,"s":"math","f":"MC","qt":"tossup","n":2,"q":"Which of the following triplets does NOT form an acute triangle?","a":{"t":"8, 11, 15","l":"X"},"c":{"W":"7, 8, 11","X":"8, 11, 15","Y":"10, 15, 17","Z":"11, 12, 16"},"pg":1,"x":"Both 7,8,11 (49+64<121) and 8,11,15 (64+121<225) are obtuse so two choices fit"}
+]},
 {"rl": "DBHSST tiebreaks_replacement questions", "r": null, "u": "https://lebot.djiang.xyz/packets/Deadbird%20Invitational/DBHSST%20tiebreaks_replacement%20questions.pdf","q":[
 {"i":7387,"s":"math","f":"SA","qt":"tossup","n":10,"q":"What is the polar form of the point with rectangular coordinates (2, 2 root 3)?","a":{"t":"(ACCEPT","ac":["4, 30 degrees","4, pi/6"]},"x":"Unreadable after conversion (the formatting pass)"}
 ]}

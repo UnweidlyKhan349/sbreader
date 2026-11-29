@@ -583,7 +583,7 @@
 {"rl":"Round 11","r":11,"u":"https://drive.google.com/file/d/1-KMrEzAqzSI_7KrFtucO5a3XY-kbHccw/view","q":[
 {"i":69576,"s":"phys","f":"SA","qt":"bonus","n":9,"q":"Scientists at Argonne national lab have synthesized perovskite materials with the ability to have a spontaneous electric polarization that can be changed by an applied electric field. What is the name given to materials with this property?","a":{"t":"FERROELECTRIC"}},
 {"i":69577,"s":"math","f":"SA","qt":"bonus","n":18,"q":"What is the smallest value of x greater than 2 such that x^2 + 20x + 4 is divisible by 24?","a":{"t":"14"}},
-{"i":73682,"s":"ess","f":"SA","qt":"bonus","n":1,"q":"What is the lowest temperature spectral class that is capable of ionizing gas to emit visual wavelengths;","a":{"t":"B"}}]},
+{"i":73682,"s":"ess","f":"SA","qt":"bonus","n":1,"q":"What is the lowest temperature spectral class that is capable of ionizing gas to emit visual wavelengths;","a":{"t":"B","ac":["class b","b-type"]}}]},
 {"rl":"Round 13","r":13,"u":"https://drive.google.com/file/d/1H9GyIn7l7gFDQ9eor-hfDG6qXczqyaGZ/view","q":[
 {"i":69579,"s":"phys","f":"SA","qt":"bonus","n":20,"q":"The electric potential is given by V=xyz^3, where V is in volts and x, y, and z are in meters. What is the magnitude of the force on a particle of charge 3 coulombs at the position, (1,1,1)?","a":{"t":"3√11"}}]},
 {"rl":"Round 13","r":13,"u":"https://speriphery.com/query","q":[
@@ -603,7 +603,7 @@
 {"rl":"Round 14","r":14,"u":"https://speriphery.com/query","q":[
 {"i":73691,"s":"phys","f":"SA","qt":"bonus","n":3,"q":"Liouville's Theorem is analogous to what concept which states that microstates are equally accessible over long periods of time?","a":{"t":"ERGODIC HYPOTHESIS"}}]},
 {"rl":"SBST Round 2","r":2,"u":"https://drive.google.com/file/d/1Z_30IQbN5k31g1kVhX5iSfGzJ_e4xabY/view","q":[
-{"i":69584,"s":"ess","f":"SA","qt":"tossup","n":11,"q":"In one step of the proton-proton chain, a proton and a deuterium nucleus combine to form helium-3 and what two leptons?","a":{"t":"POSITRON AND ELECTRON NEUTRINO","ac":["POSITRON AND NEUTRINO"]}},
+{"i":69584,"s":"ess","f":"SA","qt":"tossup","n":11,"q":"In one step of the proton-proton chain, two protons combine to form deuterium and what two leptons?","a":{"t":"POSITRON AND ELECTRON NEUTRINO","ac":["POSITRON AND NEUTRINO","e+ and neutrino"]}},
 {"i":69585,"s":"chem","f":"SA","qt":"tossup","n":18,"q":"Researchers at Argonne National Lab are studying the spin-orbit coupling in single-walled carbon nanotubes. Identify all of the following three statements that are true of carbon nanotubes: 1) The carbon atoms are sp^2 hybridized; 2) They can be highly electrically conductive; 3) They can be highly thermally conductive.","a":{"t":"ALL"}},
 {"i":69586,"s":"chem","f":"SA","qt":"bonus","n":18,"q":"Scientists at SLAC national laboratory are using circular dichroism spectroscopy to study chiral molecules. Identify all of the following three statements that are true of chirality. 1) All molecules with at least 1 chiral center are chiral; 2) A racemic mixture consists of molecules without chirality; 3) A molecule with 3 chiral centers has 8 isomers.","a":{"t":"NONE"}},
 {"i":69587,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"A particle has a time-dependent displacement given by x(t) = t^3 + 2t^2 + t + 4, where x is in meters and t is in seconds. What is the magnitude of the particle’s acceleration at t = 3?","a":{"t":"22"}}]},
@@ -634,7 +634,7 @@
 {"i":69609,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"Researchers at Argonne National Lab are studying the stability of various minerals under conditions mimicking Earth’s tectonic activity. What particular mineral are they studying, which can be found in metamorphic rocks at subduction zones?","a":{"t":"Glaucophane","l":"X"},"c":{"W":"Chlorite","X":"Glaucophane","Y":"Vaterite","Z":"Olivine"}},
 {"i":69610,"s":"chem","f":"MC","qt":"bonus","n":15,"q":"YBCO is a high-temperature superconductor that can be classified as which of the following materials?","a":{"t":"Ceramic","l":"X"},"c":{"W":"Glass","X":"Ceramic","Y":"Alloy","Z":"Composite"}},
 {"i":69613,"s":"chem","f":"MC","qt":"tossup","n":20,"q":"Which of the following elements is most likely to form diatomic molecules in its elemental state?","a":{"t":"Oxygen","l":"Z"},"c":{"W":"Carbon","X":"Sulfur","Y":"Silicon","Z":"Oxygen"}},
-{"i":69614,"s":"ess","f":"SA","qt":"bonus","n":21,"q":"Identify all of the following three organisms that can lead to the formation of siliceous ooze: 1) Radiolarians; 2) Coccolithophores; 3) Foraminifera","a":{"t":"1 ONLY"}},
+{"i":69614,"s":"ess","f":"SA","qt":"bonus","n":21,"q":"Identify all of the following three organisms that can lead to the formation of siliceous ooze: 1) Radiolarians; 2) Coccolithophores; 3) Foraminifera","a":{"t":"1 ONLY","ac":["radiolaria"]}},
 {"i":69615,"s":"math","f":"SA","qt":"bonus","n":22,"q":"A geometric series has first term 4 and a common ratio of –3. What is the minimum number of terms required for the sum of the series to exceed 2021?","a":{"t":"9"}}]},
 {"rl":"SBST Round 7","r":7,"u":"https://drive.google.com/file/d/1k0GXAfVLV8LnOL3cdFZVg2LtYFSPHtDJ/view","q":[
 {"i":69616,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"What is the maximum number of spin-up electrons that can be found in a single atomic orbital?","a":{"t":"ONE"}},
@@ -665,7 +665,7 @@
 {"i":69639,"s":"chem","f":"SA","qt":"tossup","n":18,"q":"Argonne National Lab scientists are studying the residual stress evolution of silicon carbide ceramics upon heat treatment. Silicon carbide adopts what 8-atom crystal structure?","a":{"t":"ZINC BLENDE"}},
 {"i":69640,"s":"chem","f":"MC","qt":"bonus","n":19,"q":"A scientist seeks to convert cis-butene to trans-butene using a photochemical process. Which of the following electronic transitions are they most likely to observe as a first step?","a":{"t":"Pi to pi star","l":"Y"},"c":{"W":"Sigma to sigma star","X":"Sigma to pi star","Y":"Pi to pi star","Z":"Pi to sigma star"}},
 {"i":69641,"s":"bio","f":"SA","qt":"bonus","n":20,"q":"Identify all of the following three clades of organisms that display meroblastic cleavage: 1) Aves; 2) Insecta; 3) Annelida.","a":{"t":"1 AND 2"}},
-{"i":69642,"s":"ess","f":"SA","qt":"tossup","n":21,"q":"What is the name of the circular-shaped bulges on Venus caused by upwellings of magma below the surface?","a":{"t":"CORONAE"}},
+{"i":69642,"s":"ess","f":"SA","qt":"tossup","n":21,"q":"What is the name of the circular-shaped bulges on Venus caused by upwellings of magma below the surface?","a":{"t":"CORONAE","ac":["corona"]}},
 {"i":71543,"s":"chem","f":"SA","qt":"tossup","n":15,"q":"Rank the following three bonds in terms of increasing IR stretching frequency: 1) C—H single bond; 2) C—C triple bond; 3) O—H single bond.","a":{"t":"2, 1, 3","ac":["C triple bond C, C-H, O-H"]}}]},
 {"rl":"SBST Round 1","r":1,"u":"https://speriphery.com/query","q":[
 {"i":85494,"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is ∫_(-30)^(30)|x|dx?","a":{"t":"900"}}]},
@@ -681,7 +681,7 @@
 {"i":85503,"s":"ess","f":"SA","qt":"tossup","n":null,"q":"Order the following three events in Mars' history from MOST to LEAST recent to occur: 1) Formation of the Hellas basin; 2) Slow heat loss; 3) Rapid cooling due to axial tilt.","a":{"t":"1, 3, 2"}}]},
 {"rl":"Round 13","r":13,"u":"https://speriphery.com/query","q":[
 {"i":85504,"s":"math","f":"SA","qt":"tossup","n":null,"q":"What is 5^(14) mod 7?","a":{"t":"4"}},
-{"i":85505,"s":"ess","f":"SA","qt":"bonus","n":null,"q":"In the Friedmann acceleration equation, a(t) (sometimes just simply a) stands for what dimensionless factor that parametrizes the relative expansion of the universe","a":{"t":"Scale factor"}}]},
+{"i":85505,"s":"ess","f":"SA","qt":"bonus","n":null,"q":"In the Friedmann acceleration equation, a(t) (sometimes just simply a) stands for what dimensionless factor that parametrizes the relative expansion of the universe","a":{"t":"Scale factor","ac":["cosmic scale factor"]}}]},
 {"rl":"SBST Round 9","r":9,"u":"https://lebot.djiang.xyz/packets/SBST/SBSTWO/SBST%20Round%209.pdf","q":[
 {"i":85990,"s":"phys","f":"SA","qt":"tossup","n":9,"q":"Identify all of the following three quantities that, when doubled, would increase the energy of a particle in a box. 1) Length of the box; 2) Mass of the particle; 3) Principal quantum number.","a":{"t":"3 ONLY"},"pg":5},
 {"i":27234,"s":"bio","f":"SA","qt":"tossup","n":16,"q":"Nematocysts are possessed by members of what phylum?","a":{"t":"CNIDARIA"},"pg":8}]}

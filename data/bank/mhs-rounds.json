@@ -794,7 +794,7 @@
 {"i":13807,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"Researchers at Lawrence Livermore national lab are studying the magnetic fields generated in the aftermath of a supernova. The strong magnetic fields from a supernova lead to the emission of what type of radiation, caused by electrons spiraling through a magnetic field?","a":{"t":"SYNCHROTRON RADIATION"},"pg":12}]},
 {"rl":"Copy of MHS Set 2 Round 1","r":1,"u":"https://drive.google.com/file/d/1TCxhT4CG3SFJOJqdJLqWCiBIdaGx_cWQ/view","q":[
 {"i":69218,"s":"math","f":"SA","qt":"bonus","n":5,"q":"What is the largest positive integer k, where k^2 is a factor of 8! (factorial)?","a":{"t":"24"}},
-{"i":69220,"s":"ess","f":"SA","qt":"bonus","n":19,"q":"A partially collapsed, submerged, and flat-topped seamount is known as what?","a":{"t":"GUYOT"}},
+{"i":69220,"s":"ess","f":"SA","qt":"bonus","n":19,"q":"A partially collapsed, submerged, and flat-topped seamount is known as what?","a":{"t":"GUYOT","ac":["tablemount"]}},
 {"i":69221,"s":"math","f":"SA","qt":"tossup","n":20,"q":"What is the distance between the points, (1,2) and (6, -10)?","a":{"t":"13"}},
 {"i":69222,"s":"phys","f":"SA","qt":"tossup","n":21,"q":"Order the following 3 elements in increasing mean-free path assuming constant number densities: 1) Carbon; 2) Nitrogen; 3) Oxygen","a":{"t":"1, 2, 3"}}]},
 {"rl":"Copy of MHS Set 2 Round 1","r":1,"u":"https://drive.google.com/file/d/1cfWxl-jIYL_560c8hKbgcWCs5IKDW0lR/view","q":[

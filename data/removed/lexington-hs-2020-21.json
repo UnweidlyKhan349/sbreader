@@ -2,6 +2,9 @@
 {"rl": "Round 1", "r": 1, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%201.pdf","q":[
 {"i":55456,"s":"chem","f":"MC","qt":"tossup","n":4,"q":"Which of the following substances has an activity factor of 1?","a":{"t":"Aqueous sodium chloride","l":"Z"},"c":{"W":"Liquid water","X":"Solid aluminum","Y":"Liquid benzene","Z":"Aqueous sodium chloride"},"pg":2,"x":"Pure liquid water, solid aluminum and liquid benzene all have activity 1, so more than one choice is right"}
 ]},
+{"rl": "Round 3", "r": 3, "u": "https://drive.google.com/file/d/1qQxVdkMGTSOEarZDAHEer2H6vFN-ALis/view","q":[
+{"i":71439,"s":"ess","f":"MC","qt":"bonus","n":5,"q":"Which way do isotherms generally trend?","a":{"t":"East to West","l":"X"},"c":{"W":"West to East","X":"East to West","Y":"North to South","Z":"South to North"},"x":"West to East and East to West describe the same line, so two choices are correct"}
+]},
 {"rl": "Round 4", "r": 4, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%204.pdf","q":[
 {"i":55600,"s":"phys","f":"SA","qt":"bonus","n":11,"q":"Question Type Your bonus question goes here.","a":{"t":"The correct answer"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},

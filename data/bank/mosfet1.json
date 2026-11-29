@@ -567,7 +567,7 @@
 {"rl":"MOSFET Round 12 (done)","r":12,"u":"https://speriphery.com/query","q":[
 {"i":73622,"s":"math","f":"SA","qt":"bonus","n":1,"q":"What is the limit as x approaches π/4 of (tan(x)-1)/(x - π/4)?","a":{"t":"2"}}]},
 {"rl":"MOSFET Round 2 (done)","r":2,"u":"https://drive.google.com/file/d/1ifIVEInud1-gvinDAmYbcONLTlRYpus5/view","q":[
-{"i":69810,"s":"ess","f":"SA","qt":"tossup","n":15,"q":"The Mid-Atlantic Ridge, the East Pacific Rise, and the East African Rift are all examples of what type of plate boundary?","a":{"t":"DIVERGENT"}},
+{"i":69810,"s":"ess","f":"SA","qt":"tossup","n":15,"q":"The Mid-Atlantic Ridge, the East Pacific Rise, and the East African Rift are all examples of what type of plate boundary?","a":{"t":"DIVERGENT","ac":["divergent boundaries","constructive boundary"]}},
 {"i":69811,"s":"math","f":"MC","qt":"tossup","n":16,"q":"Which of the following points is exactly 5 units away from the line x = 3?","a":{"t":"(–2, –8)","l":"W"},"c":{"W":"(–2, –8)","X":"(1, 8)","Y":"(0, 4)","Z":"(3, 4)"}},
 {"i":69814,"s":"chem","f":"MC","qt":"tossup","n":23,"q":"Which of the following atomic subshells fits 2 electrons?","a":{"t":"4s","l":"W"},"c":{"W":"4s","X":"2p","Y":"3d","Z":"5f"}}]},
 {"rl":"MOSFET Round 3 (done)","r":3,"u":"https://drive.google.com/file/d/1N1PXdMdR6jXCKQhbE241NvLfzTDSOsWt/view","q":[

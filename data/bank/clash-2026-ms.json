@@ -418,7 +418,7 @@
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1SYySG3ORxC7R9vP4DOoIBo4gWQy4EQ5-E_jaZiCHtN0/edit","q":[
 {"i":71199,"s":"chem","f":"MC","qt":"tossup","n":1,"q":"A flame test was performed to confirm the identity of a metal ion in solution. The result was a green flame. Which of the following metal ions is indicated?","a":{"t":"copper","l":"W"},"c":{"W":"copper","X":"Sodium","Y":"Strontium","Z":"Zinc"}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/14aNXpO2cRT0P5j7Cz6b7PKvN0IfmSosYWliVtbDl8dU/edit","q":[
-{"i":71204,"s":"ess","f":"SA","qt":"tossup","n":1,"q":"What is the name for a large ice platform floating on the ocean and extending out from a glacier?","a":{"t":"Ice shelf"}}]},
+{"i":71204,"s":"ess","f":"SA","qt":"tossup","n":1,"q":"What is the name for a large ice platform floating on the ocean and extending out from a glacier?","a":{"t":"Ice shelf","ac":["ice shelves"]}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1GTYMQiz4NEZUfC5IERLAQWhNQZsxAFq-s60xf3-TxSQ/edit","q":[
 {"i":71157,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"While cells typically contain a large mass of DNA in either the nucleus or nucleoid, what small circular DNA molecules freely float in the cytoplasm?","a":{"t":"Plasmids"}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1SYySG3ORxC7R9vP4DOoIBo4gWQy4EQ5-E_jaZiCHtN0/edit","q":[
@@ -436,7 +436,7 @@
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1GTYMQiz4NEZUfC5IERLAQWhNQZsxAFq-s60xf3-TxSQ/edit","q":[
 {"i":71158,"s":"bio","f":"MC","qt":"bonus","n":2,"q":"In which of the following animals would you expect pulmocutaneous circulation?","a":{"t":"Tree frog","l":"Z"},"c":{"W":"Bald eagle","X":"Atlantic cod","Y":"African elephant","Z":"Tree frog"}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/14aNXpO2cRT0P5j7Cz6b7PKvN0IfmSosYWliVtbDl8dU/edit","q":[
-{"i":71207,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"What sulfide mineral is the most common ore of lead?","a":{"t":"Galena"}}]},
+{"i":71207,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"What sulfide mineral is the most common ore of lead?","a":{"t":"Galena","ac":["pbs"]}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1M5GTvNAzCWq4ebOkRMxFUHf70cJu5otQn3ji8T96nWw/edit","q":[
 {"i":71249,"s":"math","f":"SA","qt":"bonus","n":2,"q":"Varyan draws 3 circles of radius 2, with one centered at the point (0,0), another centered at the point (2,0), and the third centered at the point (1, √3). What is the area of the region overlapped by all 3 circles?","a":{"t":"2π - 2√3","ac":["2pi - 2√3"]}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1GTYMQiz4NEZUfC5IERLAQWhNQZsxAFq-s60xf3-TxSQ/edit","q":[
@@ -462,7 +462,7 @@
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1GTYMQiz4NEZUfC5IERLAQWhNQZsxAFq-s60xf3-TxSQ/edit","q":[
 {"i":71163,"s":"bio","f":"SA","qt":"tossup","n":5,"q":"What is the name for the genetic condition in which the body is not able to coagulate its own blood, leading to continuous and dangerous bleeding?","a":{"t":"Hemophilia","ac":["haemophilia"]}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/14aNXpO2cRT0P5j7Cz6b7PKvN0IfmSosYWliVtbDl8dU/edit","q":[
-{"i":71212,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"What glacial landform refers to a lake that fills a bowl-shaped depression or valley, also known as a cirque?","a":{"t":"Tarn"}}]},
+{"i":71212,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"What glacial landform refers to a lake that fills a bowl-shaped depression or valley, also known as a cirque?","a":{"t":"Tarn","ac":["cirque lake"]}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1GTYMQiz4NEZUfC5IERLAQWhNQZsxAFq-s60xf3-TxSQ/edit","q":[
 {"i":71164,"s":"bio","f":"SA","qt":"bonus","n":5,"q":"What is the scientific name, including genus and species, for the coyote?","a":{"t":"Canis latrans"}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/14aNXpO2cRT0P5j7Cz6b7PKvN0IfmSosYWliVtbDl8dU/edit","q":[
@@ -486,7 +486,7 @@
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1GTYMQiz4NEZUfC5IERLAQWhNQZsxAFq-s60xf3-TxSQ/edit","q":[
 {"i":71169,"s":"bio","f":"SA","qt":"tossup","n":8,"q":"What pigment contributes the most to granting rhodophytes, or red algae, their characteristic red color?","a":{"t":"Phycoerythrin","ac":["PE"]}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/14aNXpO2cRT0P5j7Cz6b7PKvN0IfmSosYWliVtbDl8dU/edit","q":[
-{"i":71218,"s":"ess","f":"SA","qt":"tossup","n":8,"q":"Because the Sun is a main-sequence star, what stellar remnant will it leave after its life cycle ends?","a":{"t":"Planetary nebula"}}]},
+{"i":71218,"s":"ess","f":"SA","qt":"tossup","n":8,"q":"Because the Sun is a main-sequence star, what stellar remnant will it leave after its life cycle ends?","a":{"t":"White dwarf","ac":["white dwarf star","a white dwarf"]}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1GTYMQiz4NEZUfC5IERLAQWhNQZsxAFq-s60xf3-TxSQ/edit","q":[
 {"i":71170,"s":"bio","f":"SA","qt":"bonus","n":8,"q":"What is the name for the overhanging ends of DNA left when restriction enzymes digest a DNA sample at a restriction site?","a":{"t":"Sticky ends","ac":["cohesive ends"]}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/14aNXpO2cRT0P5j7Cz6b7PKvN0IfmSosYWliVtbDl8dU/edit","q":[

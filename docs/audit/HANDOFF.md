@@ -60,7 +60,7 @@ node tools/keycheck.js apply <dir>
 node tools/keycheck.js done <dir> 59 60 61
 ```
 
-`collect` appends the agreed lines to `<dir>/fixes.txt` and writes disagreements to `<dir>/disputed.txt`; read the `VERIFIER` and `NEW` lines there (few) and add a line to `fixes.txt` by hand where one is clearly right. `apply` changes the bank, syncs the subject files and `data/bank/aliases.json` (`tools/keycheck_sync.py`), rebuilds `meta.json` (`tools/meta-counts.js`), the README and `docs/tournaments.md` counts (`tools/doc-counts.py`) and the asset stamps, and runs `npm test`.
+`collect` appends the agreed lines to `<dir>/fixes.txt` and writes disagreements to `<dir>/disputed.txt`; read the `VERIFIER` and `NEW` lines there (few) and add a line to `fixes.txt` by hand where one is clearly right. `apply` changes the bank (a removed question isn't deleted: it moves to `data/removed/<slug>.json` with the readers' reason, so the set list keeps it), syncs the subject files and `data/bank/aliases.json` (`tools/keycheck_sync.py`), rebuilds `meta.json` (`tools/meta-counts.js`), the README and `docs/tournaments.md` counts (`tools/doc-counts.py`) and the asset stamps, and runs `npm test`.
 
 After `apply`, two tests often need attention:
 

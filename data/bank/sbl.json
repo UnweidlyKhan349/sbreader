@@ -1115,14 +1115,14 @@
 {"rl":"Round 12","r":12,"u":"https://drive.google.com/file/d/1iDd3i0n20ub-8CxTVyQN2RZV7kRXXEF1/view","q":[
 {"i":70144,"s":"math","f":"SA","qt":"tossup","n":14,"q":"Simplify the expression i^123.","a":{"t":"–i"}},
 {"i":70145,"s":"math","f":"SA","qt":"bonus","n":14,"q":"Jeffrey rolls a fair six-sided die three times. What is the probability that he rolled a 1 at least once?","a":{"t":"91/216"}},
-{"i":70146,"s":"ess","f":"SA","qt":"bonus","n":15,"q":"21 centimeter radiation is produced from a spin-flip transition of an electron between hyperfine levels of which element?","a":{"t":"HYDROGEN"}},
+{"i":70146,"s":"ess","f":"SA","qt":"bonus","n":15,"q":"21 centimeter radiation is produced from a spin-flip transition of an electron between hyperfine levels of which element?","a":{"t":"HYDROGEN","ac":["neutral hydrogen","hi"]}},
 {"i":70147,"s":"bio","f":"SA","qt":"bonus","n":20,"q":"What is the term for the gill-like lungs that spiders use for respiration?","a":{"t":"BOOK LUNGS"}}]},
 {"rl":"Round14","r":14,"u":"https://drive.google.com/file/d/1_mmiMA_3MHnAbMGVgIqaqmm4M_IoDVas/view","q":[
 {"i":70150,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"What term is given to the junction between the infundibulum and the hypothalamus, containing the hypothalamo–hypophyseal portal vessels?","a":{"t":"MEDIAN EMINENCE","ac":["median eminence of the hypothalamus"]}},
 {"i":70151,"s":"phys","f":"SA","qt":"bonus","n":12,"q":"What function is defined as the difference between kinetic and potential energies for a system?","a":{"t":"LAGRANGIAN"}}]},
 {"rl":"Round15","r":15,"u":"https://drive.google.com/file/d/1GK9ofhfGbNB16bA1zz1EeyxL36EMWH6U/view","q":[
 {"i":70153,"s":"math","f":"SA","qt":"bonus","n":1,"q":"What is the minimum value of 2^n mod 2020 for any positive integer n?","a":{"t":"2"}},
-{"i":70154,"s":"ess","f":"SA","qt":"tossup","n":2,"q":"In a mid-latitude cyclone, what type of front is formed when the cold front overtakes a warm front?","a":{"t":"OCCLUDED FRONT"}},
+{"i":70154,"s":"ess","f":"SA","qt":"tossup","n":2,"q":"In a mid-latitude cyclone, what type of front is formed when the cold front overtakes a warm front?","a":{"t":"OCCLUDED FRONT","ac":["occlusion"]}},
 {"i":70155,"s":"ess","f":"MC","qt":"bonus","n":8,"q":"Which of the following most closely approximates the time of the last geomagnetic reversal, in years?","a":{"t":"1,000,000","l":"Z"},"c":{"W":"1,000","X":"10,000","Y":"100,000","Z":"1,000,000"}},
 {"i":70156,"s":"math","f":"SA","qt":"bonus","n":10,"q":"How many positive three-digit integers have a bigger units digit than tens digit?","a":{"t":"405"}},
 {"i":70158,"s":"math","f":"MC","qt":"tossup","n":15,"q":"A group on the integers mod 256 is abelian. Which of the following operations could NOT be the operation associated with this group?","a":{"t":"Subtraction","l":"X"},"c":{"W":"Addition","X":"Subtraction","Y":"Multiplication","Z":"Binary XOR"}},
@@ -1131,7 +1131,7 @@
 {"i":70162,"s":"math","f":"SA","qt":"tossup","n":3,"q":"What is the distance between the points (8, –4) and (3, 8)?","a":{"t":"13"}},
 {"i":70164,"s":"bio","f":"MC","qt":"tossup","n":7,"q":"Which of the following is NOT needed to perform Sanger sequencing?","a":{"t":"Thermocycler","l":"W"},"c":{"W":"Thermocycler","X":"dNTPs","Y":"ddNTPs","Z":"Primers"}},
 {"i":70165,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"At what two amino acid residues is O-linked glycosylation most likely to occur?","a":{"t":"SERINE AND THREONINE"}},
-{"i":70166,"s":"ess","f":"SA","qt":"tossup","n":9,"q":"X-ray bursters are commonly thought to be composed of a star and what other object?","a":{"t":"PULSARS"}},
+{"i":70166,"s":"ess","f":"SA","qt":"tossup","n":9,"q":"X-ray bursters are commonly thought to be composed of a star and what other object?","a":{"t":"NEUTRON STAR","ac":["a neutron star","neutron stars"]}},
 {"i":70167,"s":"phys","f":"SA","qt":"tossup","n":19,"q":"An 8-millifarad capacitor and 200-millihenry inductor are connected in series. In radians per second, what is the angular frequency of the resulting LC oscillations?","a":{"t":"25"}},
 {"i":70168,"s":"ess","f":"MC","qt":"bonus","n":20,"q":"Which of the following semi-permanent pressure systems would experience clockwise flow?","a":{"t":"Azores high","l":"Z"},"c":{"W":"South Pacific high","X":"Aleutian low","Y":"Icelandic low","Z":"Azores high"}},
 {"i":70169,"s":"chem","f":"SA","qt":"bonus","n":23,"q":"Hydrogen bromide is added to a solution of 1-butene and then irradiated with ultraviolet light. Identify all of the following three statements that are correct regarding this reaction: 1) The reaction proceeds in an anti-Markovnikov fashion; 2) The major product is an alkyl bromide; 3) The major product is chiral.","a":{"t":"1 AND 2"}}]},

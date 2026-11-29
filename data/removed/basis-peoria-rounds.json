@@ -19,5 +19,8 @@
 ]},
 {"rl": "Copy of Copy of DE—8", "r": 12, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%948.pdf","q":[
 {"i":1445,"s":"ess","f":"SA","qt":"tossup","n":11,"q":"What are the two main types of local metamorphism caused by an igneous intrusion?","a":{"t":"CONTACT AND THERMAL"},"pg":5,"x":"Contact and thermal metamorphism are the same thing so the key is not two distinct types"}
+]},
+{"rl": "Copy of Copy of DE—9", "r": 13, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%949.pdf","q":[
+{"i":1476,"s":"math","f":"MC","qt":"tossup","n":4,"q":"Which of the following functions is NOT monotonic for all real values of x from 0 to infinity.","a":{"t":"x^3","l":"Z"},"c":{"W":"x^2","X":"1/x","Y":"e^x","Z":"x^3"},"pg":3,"x":"x^2, e^x and x^3 are all increasing on [0, infinity] and 1/x is only undefined at 0, so x^3 is certainly monotonic and the key is wrong."}
 ]}
 ]

@@ -44,6 +44,9 @@
 {"rl": "Round 12", "r": 12, "u": "https://drive.google.com/drive/folders/1pbjCAO25spaXxLma6yZDt5tWcXVRtzgT","q":[
 {"i":53613,"s":"phys","f":"SA","qt":"tossup","n":2,"q":"A deep-water wave has angular frequency described by ω = √k, where ω is the angular frequency and k is the wavenumber. What is the ratio of group velocity to phase velocity for this wave?","a":{"t":"1/2"},"x":"Also asked in this set, where it is played (question 8809)"}
 ]},
+{"rl": "DE8", "r": 13, "u": "https://lebot.djiang.xyz/packets/FE%21M-2025/DE8.pdf","q":[
+{"i":8900,"s":"math","f":"MC","qt":"bonus","n":24,"q":"The Hairy Ball Theorem states that any continuous tangent vector field on a 2-sphere must vanish at one or more points. For which of the following manifolds is it possible for there to exist a nonvanishing continuous tangent vector field?","a":{"t":"Torus","l":"Z"},"c":{"W":"4-sphere","X":"Real projective plane","Y":"Klein bottle","Z":"Torus"},"pg":21,"x":"Both the Klein bottle and the torus have Euler characteristic 0 and admit nonvanishing vector fields"}
+]},
 {"rl": "Round 13", "r": 13, "u": "https://drive.google.com/drive/folders/1pbjCAO25spaXxLma6yZDt5tWcXVRtzgT","q":[
 {"i":53620,"s":"chem","f":"SA","qt":"bonus","n":11,"q":"Molecule A with chemical formula C13H17NO has the following NMR spectrum: H (ppm) 1.27 (6H, s), 1.70 (4H, m), 2.88 (2H, m), 5.4-6.1 (2H, broad s, exchanges with D2O) and 7.0-7.5 (3H, m). Identify all of the following 3 statements that are likely true of molecule A: 1) It has 3 aromatic hydrogens 2) It has 2 hydrogens bound to the nitrogen 3) It has an amine functional group, but not an amide functional group","a":{"t":"1 and 2"},"x":"Also asked in this set, where it is played (question 8876)"}
 ]}

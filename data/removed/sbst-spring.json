@@ -8,6 +8,9 @@
 {"rl": "Spring Tournament Round 5", "r": 5, "u": "https://lebot.djiang.xyz/packets/SBST%20%28Spring%29/Spring%20Tournament%20Round%205.pdf","q":[
 {"i":27698,"s":"ess","f":"SA","qt":"bonus","n":23,"q":"A star with radius R, luminosity L, and flux density F, suddenly shrinks to one-half R. Assuming temperature stays constant, what is the new luminosity and flux density of the star in terms of L and F, respectively?","a":{"t":"NEW LUMINOSITY IS L/4, FLUX DENSITY STAYS AS F"},"pg":12,"x":"The answer is an explanation, not a short answer"}
 ]},
+{"rl": "Spring Tournament Round 11 EDITED", "r": 11, "u": "https://drive.google.com/file/d/1SLlMcvSREP3hH0hro3y-CMz0vx3You4a/view","q":[
+{"i":70273,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"Answer the following two questions about the image: 1. Letter A points to what layer of the solar atmosphere? 2. What phenomenon can be seen at letter B, caused by rugged topography of the lunar surface?","a":{"t":"1 – CORONA; 2 – BAILY’S BEADS","ac":["DIAMOND RING EFFECT"]},"x":"Refers to an image that is not present"}
+]},
 {"rl": "Spring Tournament Round 12 EDITED", "r": 12, "u": "https://lebot.djiang.xyz/packets/SBST%20%28Spring%29/Spring%20Tournament%20Round%2012%20EDITED.pdf","q":[
 {"i":27412,"s":"ess","f":"SA","qt":"bonus","n":16,"q":"Shown is a recently released image of 3C 279, a blazar in the constellation of Virgo. Answer the following two questions about the image: 1. What type of interferometry was used to generate this image? 2. What type of structure is labelled A?","a":{"t":"1 – VERY LONG BASELINE INTERFEROMETRY; 2 – RELATIVISTIC JETS","ac":["VLBI"]},"pg":8,"x":"Refers to an image that is not provided"}
 ]},

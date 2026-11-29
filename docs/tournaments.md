@@ -5,17 +5,17 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Tournament | Questions | Visual | Level |
 |---|---|---|---|
 | 2016 Question Exchange | 1,142 |  | hs |
-| 2026 Texas Science Bowl Invitational | 644 |  | hs |
+| 2026 Texas Science Bowl Invitational | 643 |  | hs |
 | AVES 2 | 577 | 17 | hs |
-| AVES 2025 | 520 |  | hs |
+| AVES 2025 | 519 |  | hs |
 | BASED 2025 | 609 | 5 | hs |
 | Bash 2025 | 652 | 25 | hs |
-| BASIS Peoria Rounds | 778 |  | hs |
+| BASIS Peoria Rounds | 777 |  | hs |
 | Bay Ultimate MS Scibowl | 518 | 4 | ms |
 | Berkeley 2023 | 642 |  | hs |
 | Brooklyn Tech Invitational | 367 |  | hs |
 | BTHS 2025 | 252 |  | hs |
-| Cast 2021 | 400 | 1 | hs |
+| Cast 2021 | 399 | 1 | hs |
 | CCWT | 276 |  | hs |
 | CCWTWO | 304 |  | hs |
 | CLASH 2026 HS | 713 | 30 | hs |
@@ -32,15 +32,15 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Dast 2025 | 474 | 2 | hs |
 | DAST1 | 442 | 7 | hs |
 | David Rounds 2019 | 307 |  | hs |
-| Deadbird Invitational | 393 |  | ms |
+| Deadbird Invitational | 392 |  | ms |
 | Dvhs 2025 | 183 |  | hs |
 | Earth and Space Scrimmage 2024 | 248 |  | hs |
 | Earth and Space Scrimmage 2025 | 337 |  | hs |
-| ESBOT 1 | 560 |  | hs |
+| ESBOT 1 | 559 |  | hs |
 | ESBOT 2 | 589 | 30 | hs |
 | Evan Zhong Study Sets | 155 |  | hs |
 | Fall 2023 | 640 | 22 | hs |
-| FE!M 2025 | 596 | 5 | hs |
+| FE!M 2025 | 595 | 5 | hs |
 | GWHS Rounds | 768 |  | hs |
 | HSBT 2026 | 639 | 27 | hs |
 | ICSBT 2 | 545 | 5 | hs |
@@ -51,7 +51,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | ISBL 2024 | 290 |  | hs |
 | LADWP 2023 | 37 |  | hs |
 | Lexington Biology Bowl 2026 | 440 |  | hs |
-| Lexington HS 2020-21 | 776 |  | hs |
+| Lexington HS 2020-21 | 775 |  | hs |
 | Lexscibowl 2021 | 17 |  | hs |
 | LOST 1 | 643 | 34 | hs |
 | LOST 2 | 605 | 46 | hs |
@@ -62,7 +62,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Mira Loma Question Database | 15,404 |  | hs |
 | MIT 2020 | 597 |  | hs |
 | MIT 2021 | 596 |  | hs |
-| MIT 2022 | 648 |  | hs |
+| MIT 2022 | 647 |  | hs |
 | MIT 2023 | 595 |  | hs |
 | MIT 2024 | 645 | 25 | hs |
 | MIT 2025 | 948 | 36 | hs |
@@ -96,7 +96,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Random Stuff | 345 |  | hs |
 | SBL | 1,242 | 44 | hs |
 | SBST | 641 |  | hs |
-| SBST (Spring) | 611 |  | hs |
+| SBST (Spring) | 610 |  | hs |
 | SCB 2025 | 478 | 1 | hs |
 | scibowl.com Submissions | 3,704 |  | hs |
 | ScibowlDB HW | 2,054 |  | hs |
@@ -118,4 +118,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 370 | 5 | hs |
 | WSBT | 456 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (114)** | **106,100** | **567** | |
+| **Total (114)** | **106,090** | **567** | |

@@ -432,10 +432,10 @@
 {"rl":"Playoff Round 1 WSBT","r":1,"u":"https://drive.google.com/file/d/1duVMFqxGCG1Leb_S8IlvwqPa1f_nBZB-/view","q":[
 {"i":69646,"s":"phys","f":"SA","qt":"tossup","n":4,"q":"How much current flows through a circuit composed of 2-ohm, 6-ohm, and another 6-ohm resistor connected in parallel with a 12V battery?","a":{"t":"10 A"}},
 {"i":69650,"s":"phys","f":"SA","qt":"bonus","n":10,"q":"An object traveling under a constant acceleration of 8m/s^2 with an initial velocity of 8m/s. The object travels 60 meters after a certain amount of time. How long, in seconds, is the object in motion?","a":{"t":"3"}},
-{"i":69652,"s":"ess","f":"SA","qt":"tossup","n":14,"q":"What highest-quality grade of coal is hard and shiny due to undergoing the most metamorphism?","a":{"t":"ANTHRACITE Eric"}}]},
+{"i":69652,"s":"ess","f":"SA","qt":"tossup","n":14,"q":"What highest-quality grade of coal is hard and shiny due to undergoing the most metamorphism?","a":{"t":"ANTHRACITE","ac":["anthracite coal"]}}]},
 {"rl":"Playoff Round 3 WSBT","r":3,"u":"https://drive.google.com/file/d/1WtZsisz7f1sBdrGXNcESGdFrHUAKugGP/view","q":[
 {"i":69662,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"What is the inbreeding coefficient of Individual IV-1 in the pedigree below?","a":{"t":"1/32","ac":["3.125%",".03125"]},"im":[{"f":"wsbt/69662.webp","w":646,"h":610}]},
-{"i":69663,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"What term describes a tidal pattern in which two equal-magnitude high tides occur each day?","a":{"t":"SEMIDIURNAL","rj":["MIXED SEMIDIURNAL"]}},
+{"i":69663,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"What term describes a tidal pattern in which two equal-magnitude high tides occur each day?","a":{"t":"SEMIDIURNAL","ac":["semidiurnal tide","semidiurnal tides"],"rj":["MIXED SEMIDIURNAL"]}},
 {"i":69667,"s":"ess","f":"MC","qt":"bonus","n":20,"q":"What term refers to sources of gravitational waves whose waveforms allow their precise distance to be determined?","a":{"t":"standard sirens","l":"X"},"c":{"W":"standard candles","X":"standard sirens","Y":"standard rulers","Z":"standard repeaters"}}]},
 {"rl":"Playoff Round 4 WSBT","r":4,"u":"https://drive.google.com/file/d/19ioBoSOilG6C3Dbiiphf0IOuWMBbRQjA/view","q":[
 {"i":69671,"s":"ess","f":"MC","qt":"bonus","n":8,"q":"Which of the following most accurately describes horst-graben topography?","a":{"t":"Horsts bounded by two normal faults","l":"W"},"c":{"W":"Horsts bounded by two normal faults","X":"Horsts bounded by two reverse faults","Y":"Horsts bounded by two strike-slip faults","Z":"Horsts bounded by one normal and one reverse fault"}},
@@ -445,7 +445,7 @@
 {"i":69684,"s":"phys","f":"SA","qt":"bonus","n":16,"q":"How much does work is done by the force 3i + 4j - 2k newtons through a displacement of -1i + 2j + 5k meters?","a":{"t":"-5"}},
 {"i":69686,"s":"chem","f":"SA","qt":"tossup","n":23,"q":"Identify the following metals that are substitution-inert. 1) Chromium^(3+) 2) Vanadium^(2+) 3) Mercury^(2+)","a":{"t":"1 AND 2"}}]},
 {"rl":"Playoff Round 6 WSBT","r":6,"u":"https://drive.google.com/file/d/1fRm2V-hOHQfqlj3V3fijElzmM8BmjalX/view","q":[
-{"i":69690,"s":"ess","f":"SA","qt":"tossup","n":20,"q":"How many times greater is the lifetime of a main-sequence star of 4 solar masses than one of 16 solar masses?","a":{"t":"32"}}]},
+{"i":69690,"s":"ess","f":"SA","qt":"tossup","n":20,"q":"How many times greater is the lifetime of a main-sequence star of 4 solar masses than one of 16 solar masses?","a":{"t":"32","ac":["32x"]}}]},
 {"rl":"Playoff Round 7 WSBT","r":7,"u":"https://drive.google.com/file/d/1AaU6OrO3-iJgkJDr9uVDmexz2FzoxkjJ/view","q":[
 {"i":69695,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"Answer the following two questions about the picture: 1) What is the name for this volcanic formation commonly found in Hawaii? 2) Which of the three classifications of magma most likely produces these formations?","a":{"t":"1) PELE’S HAIR; 2) BASALTIC"},"im":[{"f":"wsbt/69695.webp","w":968,"h":547}]},
 {"i":69696,"s":"math","f":"SA","qt":"tossup","n":21,"q":"If x ≡1 (mod 25) and x ≡ 3 (mod 4), what is the remainder when x is divided by 100?","a":{"t":"51"}}]},

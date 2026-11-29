@@ -9210,3 +9210,590 @@
 # by hand: 42805 choice Z += " appearance of metal lines"
 # by hand: 42946 choice W: "proto-" + "planetary disk" -> "protoplanetary disk"
 # by hand: 47982 choice X Tritan -> Triton
+68253|rm|Any impulse that raises speed raises orbital energy and so changes the period; no choice keeps the period unchanged
+68731|a|W
+69025|a|LENTICULAR
+69652|a|ANTHRACITE
+70166|a|NEUTRON STAR
+70358|a|X
+70870|a|2
+71218|a|White dwarf
+70273|rm|Refers to an image that is not present
+68398|q|["Encleadus","Enceladus"]
+69584|q|["a proton and a deuterium nucleus combine to form helium-3 and what two leptons","two protons combine to form deuterium and what two leptons"]
+70681|q|["long-source comets","long-period comets"]
+68053|ac|hydrogen
+68054|ac|zeeman splitting
+68074|ac|Mw
+68113|ac|syncline fold
+68124|ac|42 hdd
+68133|ac|ophiolite complex
+68203|ac|C3
+68203|ac|characteristic energy C3
+68212|ac|K-Pg
+68212|ac|cretaceous-paleogene extinction
+68262|ac|braided river
+68271|ac|mamma
+68280|ac|ib and ic
+68311|ac|langmuir circulation cells
+68311|ac|langmuir cells
+68360|ac|low-angle normal faults
+68360|ac|low angle normal faults
+68487|ac|one twelfth
+68841|ac|snow pellets
+68891|ac|gulf stream current
+68901|ac|chandrasekhar mass
+68904|ac|k-pg boundary
+68904|ac|k-pg
+68904|ac|cretaceous-paleogene boundary
+68990|ac|stellar birthline
+68990|ac|stellar birth line
+69220|ac|tablemount
+69321|ac|phreatic explosions
+69349|ac|cmb anisotropy
+69413|ac|1, 2, 3
+69467|ac|galactic cluster
+69476|ac|0.063 arcsec
+69523|ac|chinook wind
+69523|ac|chinook winds
+69584|ac|e+ and neutrino
+69614|ac|radiolaria
+69642|ac|corona
+69652|ac|anthracite coal
+69663|ac|semidiurnal tide
+69663|ac|semidiurnal tides
+69690|ac|32x
+69810|ac|divergent boundaries
+69810|ac|constructive boundary
+69972|ac|comet nucleus
+69972|ac|nucleus of the comet
+70064|ac|turbidity flows
+70073|ac|barometric pressure
+70082|ac|144x
+70091|ac|sulphates
+70126|ac|positron, electron neutrino, deuteron
+70126|ac|deuterium, positron, electron neutrino
+70146|ac|neutral hydrogen
+70146|ac|hi
+70154|ac|occlusion
+70166|ac|a neutron star
+70166|ac|neutron stars
+70405|ac|liquefaction
+70707|ac|3e2
+70710|ac|128 times L
+70729|ac|rotation velocity
+70729|ac|rotational speed
+70729|ac|rotation speed
+70738|ac|spin
+70738|ac|angular momentum J
+70806|ac|glacial moraine
+70968|ac|surface albedo
+71080|ac|blue straggler stars
+71204|ac|ice shelves
+71207|ac|pbs
+71212|ac|cirque lake
+71218|ac|white dwarf star
+71218|ac|a white dwarf
+71240|a|Percolation
+71439|rm|West to East and East to West describe the same line, so two choices are correct
+72376|a|3 only
+73768|q|["of 52 solar masses","of 62 solar masses"]
+73872|a|ANNULAR ECLIPSE
+73949|a|Heterogeneous nucleation
+74034|a|ATOLL
+71229|ac|eddington luminosity
+71233|ac|sofar
+71233|ac|sound fixing and ranging channel
+71312|ac|kuroshio and oyashio
+71330|ac|aeolian
+71338|ac|statement 2 only
+71407|ac|polarity chrons
+71415|ac|glaze ice
+71440|ac|20 g/kg
+71440|ac|20 grams per kilogram
+71446|ac|wind fetch
+71466|ac|barycentre
+71489|ac|draco
+71491|ac|braided rivers
+71499|ac|no planets
+71518|ac|4e-2
+71518|ac|4 x 10^-2 m
+72047|ac|relativistic beaming
+72047|ac|doppler boosting
+72130|ac|serpentinisation
+72137|ac|stream capture
+72137|ac|river capture
+72137|ac|river piracy
+72175|ac|cloud albedo effect
+72247|ac|tully fisher relation
+72247|ac|tully-fisher relation
+72315|ac|kelvin helmholtz contraction
+72315|ac|kelvin-helmholtz contraction
+72316|ac|hill radius
+72358|ac|magmatic stoping
+72367|ac|planetary waves
+73661|ac|starburst galaxies
+73661|ac|starburst galaxy
+73682|ac|class b
+73682|ac|b-type
+73693|ac|troposphere and mesosphere
+73733|ac|oxbow
+73751|ac|liquid outer core
+73761|ac|effective temperature
+73797|ac|lightning strikes
+73801|ac|WR stars
+73825|ac|aurorae
+73829|ac|al2o3
+73835|ac|hydraulic fracturing
+73835|ac|hydrofracking
+73872|ac|annular
+73872|ac|annular solar eclipse
+73892|ac|coriolis force
+73894|ac|gravitational lens
+73910|ac|10 arcseconds
+73910|ac|10 arcsec
+73940|ac|accretion disc
+73941|ac|magnetic field reconnection
+73973|ac|volcanic mudflows
+74005|ac|coastal upwelling
+74006|ac|turbidity flow
+74011|ac|terminator line
+74031|ac|imbh
+74031|ac|intermediate black hole
+74034|ac|atoll reef
+74068|ac|shepherding moon
+74539|ac|4 times
+85027|a|MILES-PHILLIPS MECHANISM
+85074|q|["leucine","leucite"]
+85152|q|["following five statements","following four statements"]
+74600|ac|tunneling
+74600|ac|quantum tunnelling
+74600|ac|tunnelling
+84612|ac|400x
+84612|ac|400 times
+84623|ac|atmosphere, groundwater, glaciers and ice sheets
+84679|ac|helium core flash
+84679|ac|core helium flash
+84836|ac|c, b, a, o
+84860|ac|lenticularis
+84871|ac|no statements
+84939|ac|thalweg line
+84972|ac|hill sphere
+85063|ac|2nd power
+85082|ac|second indirect effect
+85082|ac|cloud lifetime effect
+85357|ac|gravitational singularity
+85362|ac|brown dwarf star
+85364|ac|dE
+85392|ac|200x magnification
+85418|ac|alpha bootis
+85488|ac|lunar libration
+85505|ac|cosmic scale factor
+85754|ac|cassini gap
+85756|ac|eddington luminosity
+85821|ac|h2so4, two
+85862|ac|degassing
+85862|ac|volcanic outgassing
+86001|ac|pillow basalt
+86019|ac|law of ellipses
+86024|ac|brine exclusion
+86039|ac|magnetic dynamo
+86051|ac|limb darkening effect
+86063|ac|emissivity factor
+86065|ac|cabbeling effect
+86111|ac|33 light years
+86176|ac|west wind drift
+86185|ac|widmanstatten structure
+86239|ac|interstellar extinction
+86272|ac|no events
+86284|ac|water ice
+86294|ac|land breeze, foehn, santa ana
+86315|ac|chinook wind
+86315|ac|foehn wind
+86346|ac|free-floating planet
+86389|ac|balmer series
+86398|ac|metasomatic metamorphism
+86432|ac|5.50
+86463|ac|4 to 2 to 1
+86486|ac|3 x 10^0
+86486|ac|3 m
+86486|ac|3 meters
+86518|ac|cordilleran orogeny
+86518|ac|cordilleran type
+86518|ac|cordilleran-type
+86549|ac|solvus line
+86549|ac|solvus curve
+86559|ac|epeirogenesis
+86559|ac|epeirogenic movement
+86576|ac|deuterium bottleneck
+86576|ac|hydrogen-2
+86583|ac|cloud-top entrainment
+86594|ac|hypsographic curve
+86594|ac|hypsographic
+86611|ac|isw
+86619|ac|blandford-znajek mechanism
+86619|ac|bz process
+86674|ac|induced earthquakes
+86463|rj|1:2:4
+96055|a|1
+96855|q|["intrusive volcaniclastic","extrusive volcaniclastic"]
+96825|rmac|KNOB AND KETTLE
+87008|ac|ephemeral stream
+87119|ac|bergeron-findeisen process
+87119|ac|bergeron findeisen
+87138|ac|benioff zone
+87149|ac|neve
+87259|ac|walther's law of facies
+87298|ac|refracted wave
+87329|ac|sofar
+87329|ac|deep sound channel
+87348|ac|blocking temperature
+87348|ac|closure temp
+87359|ac|kordylewski dust clouds
+87408|ac|gunn-peterson
+87418|ac|sar interferometry
+87468|ac|polytropic models
+96528|ac|van allen radiation belts
+96539|ac|cirque lake
+96612|ac|molecular nitrogen
+96613|ac|sun-earth l2
+96613|ac|second lagrange point
+96685|ac|sprite
+96715|ac|sofar channel
+96715|ac|sofar
+96715|ac|deep sound channel
+96754|ac|light travel time
+96865|ac|pyrocb
+96894|ac|cloud lifetime effect
+96904|ac|ulirg
+96904|ac|ultraluminous infrared galaxy
+96914|ac|p-p dot diagram
+96915|ac|pratt isostasy
+96915|ac|pratt hypothesis
+97024|ac|storage coefficient
+97024|ac|coefficient of storage
+97105|ac|ocean gyres
+97115|ac|kepler's law of ellipses
+97115|ac|law of ellipses
+97175|ac|van allen belts
+97205|ac|doppler shift
+97235|ac|type 1a supernova
+97235|ac|sn ia
+97324|ac|pgf
+97435|ac|ice volcano
+97464|ac|gravitational assist
+97464|ac|slingshot effect
+97464|ac|gravity assist maneuver
+100|rm|No choice is correct: the smallest ratio can be any value in [1, golden ratio), so it cannot be any number up to 2.
+260|a|11/16
+298|a|-1 + √2/2
+1476|rm|x^2, e^x and x^3 are all increasing on [0, infinity] and 1/x is only undefined at 0, so x^3 is certainly monotonic and the key is wrong.
+2617|a|1, 2 AND 3
+2818|a|8
+1543|q|["Which of the following is of the planes","Which of the following is true of the planes"]
+97495|ac|Langmuir cells
+97504|ac|solar wind termination shock
+118019|ac|C, S, M
+0|ac|36 mph
+0|ac|36 miles per hour
+10|ac|sqrt(108)
+151|ac|2 1/4
+230|ac|differentiation under the integral sign
+269|ac|V4
+279|ac|orthocenter, Brokard's theorem
+279|ac|orthocenter and Brokard theorem
+307|ac|Fermat-Torricelli point
+307|ac|Torricelli point
+395|ac|3:1
+395|ac|3/1
+496|ac|45 degrees
+1124|ac|y' = -3x^2
+1135|ac|1 and 2
+1146|ac|26/7
+1156|ac|x^2 + (y-1/2)^2 = 1/4
+1157|ac|r sin^2(θ) = cos(θ)
+1157|ac|r = cos(θ)/sin^2(θ)
+1178|ac|x≤-4 or x≥10
+1178|ac|(-inf,-4] U [10,inf)
+1179|ac|x=0 and x=1/2
+1191|ac|diverges
+1191|ac|infinite
+1246|ac|MVT
+1246|ac|Lagrange's mean value theorem
+1247|ac|3(sin x)^2 cos x
+1268|ac|n-simplex
+1280|ac|contradiction
+1280|ac|reductio ad absurdum
+1302|ac|modulo
+1302|ac|mod
+1337|ac|tetrahedron, hexahedron, octahedron, dodecahedron, icosahedron
+1346|ac|72pi
+1346|ac|72π
+1346|ac|72*pi cm^3/s
+1377|ac|complete the square
+1377|ac|completion of the square
+1421|ac|triangular pyramid
+1431|ac|Bayes rule
+1431|ac|Bayes' rule
+1443|ac|Banach-Tarski theorem
+1444|ac|FLT
+1466|ac|IVT
+1467|ac|sandwich theorem
+1467|ac|pinching theorem
+1488|ac|x^5/5!
+1488|ac|(1/120)x^5
+1489|ac|x-(1/18)x^3+(1/600)x^5
+1499|ac|-(1/216)x^2
+1510|ac|Augustin-Louis Cauchy
+1510|ac|Augustin Cauchy
+1519|ac|period 2 phase shift 1/pi
+1532|ac|Gauss's divergence theorem
+1532|ac|Gauss's theorem
+1532|ac|Ostrogradsky theorem
+1593|ac|grad
+1594|ac|<yz cos(xyz), xz cos(xyz), xy cos(xyz)>
+1594|ac|(yz cos(xyz), xz cos(xyz), xy cos(xyz))
+1594|ac|cos(xyz)<yz, xz, xy>
+1603|ac|<1, 18, 7>
+1603|ac|(1, 18, 7)
+1615|ac|y = -(1/(2sqrt(3)))x + 7/2
+1670|ac|Stokes' theorem
+1670|ac|Stokes theorem
+1682|ac|non-invertible
+1682|ac|singular matrix
+1683|ac|the zero vector
+1703|ac|(A-3B)(A-3B)
+1703|ac|(3B-A)^2
+1713|ac|2*3*3*3*5
+1725|ac|sqrt(80)
+1756|ac|supplementary angles
+1787|ac|parallelopiped
+1787|ac|parallelepipedon
+1833|ac|1/x^(1/6)
+1833|ac|1/(x^(1/6))
+2585|ac|(16/9, -4/9, -4/9)
+2585|ac|(4, -1, -1)
+2585|ac|(-4, 1, 1)
+2710|ac|14641
+2710|ac|1,4,6,4,1
+2729|ac|no statements
+2739|ac|0 + i
+2764|ac|5x+6y-7z=-13
+2764|ac|5x + 6y - 7z + 13 = 0
+2764|ac|5(x+1)+6(y-1)-7(z-2)=0
+2792|ac|<3/5, -4/5>
+2792|ac|(3/5, -4/5)
+2792|ac|3/5, -4/5
+2825|ac|x=1, x=2
+298|rj|1+√2/2
+1225|rj|ln(cos(x))
+1554|rj|1 diverges 2 converges
+1821|rj|AC, BC, AB
+2739|rj|-i
+3069|q|["How many quadrilaterals have three sides of lengths 3, 4, and 5?","How many integer lengths are possible for the fourth side of a quadrilateral whose other three sides are 3, 4, and 5?"]
+3070|a|-LN(ABS(CSC X + COT X)) + C
+3176|a|-2
+3330|a|50/9
+5370|rm|integral of 4*pi*r^4/(1-r)^2 from 0 to 1/2 is pi(67/6 - 16 ln 2), which is not the key
+5550|a|24
+5839|a|SECANT OF X PLUS C
+5921|a|3e ln 3
+5943|a|-12
+6047|a|2^(-1/3)
+6184|a|80
+2954|ac|4.5*pi
+3015|ac|x = e
+3015|ac|euler's number
+3026|ac|cauchy-bunyakovsky-schwarz inequality
+3107|ac|136/512
+3246|ac|four
+3300|ac|46 mi
+3453|ac|sqrt(148)
+3462|ac|20/sqrt(23)
+3481|ac|(-6+13i)/41
+5061|ac|13/3
+5187|ac|statement 2
+5209|ac|lorenz equations
+5250|ac|cantor ternary set
+5273|ac|variational calculus
+5351|ac|sqrt(112)
+5408|ac|1/2^10
+5526|ac|98th
+5898|ac|5 1/3
+7008|ac|x=0, x=1
+3014|rj|-sin(x)
+7190|rm|Both 7,8,11 (49+64<121) and 8,11,15 (64+121<225) are obtuse so two choices fit
+7281|q|["ga me","game"]
+7327|q|["secant of x","secant of theta"]
+8069|a|-1/2
+8268|a|-32
+8680|a|9
+8784|a|√10
+8872|a|-2 AND 4
+8861|a|GIBBS PHENOMENON
+8862|a|57
+8599|a|3
+8900|rm|Both the Klein bottle and the torus have Euler characteristic 0 and admit nonvanishing vector fields
+9251|a|DOES NOT EXIST
+7034|ac|y-7=4(x-1)
+7059|ac|4!
+7070|ac|4 4/9
+7070|ac|4 and 4/9
+7105|ac|FTA
+7106|ac|quadrant 4
+7106|ac|fourth quadrant
+7191|ac|7 1/2
+7191|ac|7 and 1/2
+7236|ac|1 2/5
+7236|ac|1 and 2/5
+7241|ac|FLT
+7242|ac|x=9/2
+7242|ac|4 1/2
+7261|ac|the x-axis and y-axis
+7281|ac|infinite
+7281|ac|it is infinite
+7287|ac|1 1/3
+7287|ac|1 and 1/3
+7390|ac|fri
+8032|ac|6%
+8205|ac|base 3
+8269|ac|9/21
+8318|ac|2^10
+8343|ac|5 1/2
+8422|ac|[[5,-7],[-2,3]]
+8477|ac|2, 3, and 4
+8572|ac|1 1/3
+8572|ac|1 and 1/3
+8754|ac|8 1/8
+8804|ac|pi/2
+8851|ac|principle of excluded middle
+8861|ac|gibbs effect
+8881|ac|1 2/3
+8881|ac|1 and 2/3
+8920|ac|12^3
+9037|ac|pi/3
+9055|ac|2^10 - 1
+9104|ac|180 degrees
+9105|ac|sin x, x, tan x
+9130|ac|monotone
+9130|ac|monotonic function
+9175|ac|2 by 3
+9176|ac|7 1/2
+9195|ac|lemniscate of bernoulli
+9195|ac|bernoulli lemniscate
+9250|ac|totient function
+9250|ac|euler's phi function
+9280|ac|3 3/4
+9281|ac|2 10/13
+9292|ac|27/(4sqrt(2))
+9349|ac|conic section
+9349|ac|conic sections
+9389|ac|1 19/21
+9420|ac|torricelli point
+9420|ac|fermat-torricelli point
+8215|rj|1
+8784|rj|sqrt(10)/2
+8930|rj|-i
+9175|rj|3x2
+9271|rj|-i
+9495|a|-5/12
+9872|a|2
+9907|a|-1
+9924|a|1/2
+10409|a|7
+10422|a|4/15
+10626|a|331
+11312|a|360
+11479|a|-15
+11522|a|28
+9529|ac|sqrt(12)
+9537|ac|e
+9547|ac|7 1/5
+9581|ac|zero
+9581|ac|0
+9581|ac|no solutions
+9607|ac|sqrt(48)
+9651|ac|sqrt(3)/2 + i/2
+9651|ac|(sqrt(3)+i)/2
+9669|ac|phi
+9669|ac|golden ratio
+9693|ac|mon
+9723|ac|3 9/37
+9833|ac|fifth postulate
+9833|ac|5th postulate
+9892|ac|Laplacian matrix
+9892|ac|graph Laplacian matrix
+9900|ac|1-5
+9975|ac|harmonic function
+9983|ac|Gram-Schmidt orthogonalization
+10018|ac|Cantor's theorem
+10112|ac|(1+sqrt(5))/2
+10114|ac|Markov process
+10129|ac|bijective
+10136|ac|48 mph
+10136|ac|48 miles per hour
+10168|ac|Monte Carlo simulation
+10504|ac|LP
+10529|ac|sqrt(72)
+10576|ac|LLN
+10650|ac|<2,2,-5>
+10650|ac|(2,2,-5)
+10909|ac|CLT
+11232|ac|positive infinity
+11267|ac|(1/3)sqrt(15)
+11370|ac|1 1/3
+9872|rj|2 and 4
+14109|rmac|agonic
+15611|rm|Reciprocal of (3i+1)/50 is 5 - 15i, and no choice equals it (Z is its negative)
+15424|q|["Over all positive real values of x and y","Over all real values of x and y greater than 1"]
+15705|q|["tangent line at x = 0","tangent line at x = 1"]
+13876|ac|130 degrees
+13877|ac|pi/2 radians
+13961|ac|linearly independent set
+14008|ac|80000000000
+14079|ac|12/2652
+14080|ac|sqrt(180)
+14138|ac|e^(i*pi/3)
+14207|ac|30/100
+14223|ac|sqrt(48)
+14234|ac|sqrt(500)
+14285|ac|(0, 1.5]
+14285|ac|0 < f(x) <= 3/2
+14352|ac|x=-2
+14352|ac|x = -2
+14436|ac|sqrt(24)/5
+14473|ac|4 3/8
+14476|ac|x^3 - 1
+14566|ac|1 8/17
+14625|ac|CH
+14653|ac|3/9
+14839|ac|Gottfried Leibniz
+14879|ac|1/4
+14912|ac|lobachevskian geometry
+14912|ac|bolyai-lobachevsky geometry
+14926|ac|8 1/3
+14947|ac|kelvin-stokes theorem
+14984|ac|sqrt(1200)
+15000|ac|third quadrant
+15053|ac|3/(4sqrt(pi))
+15053|ac|3/(4 sqrt pi)
+15062|ac|2-2i, -2+2i
+15062|ac|2-2i and -2+2i
+15062|ac|+/-(2-2i)
+15263|ac|32/sqrt(3)
+15317|ac|sqrt(243)
+15358|ac|121 base 11
+15413|ac|cos 75
+15413|ac|cos(75)
+15471|ac|5+sqrt(24)
+15557|ac|24/56
+15573|ac|512/(3sqrt(3))
+15619|ac|+/-2
+15643|ac|x=-9/2
+15643|ac|-4 1/2
+15802|ac|10pi+4sqrt(13)pi
+15819|ac|1 over 4pi
+15858|ac|sqrt(98)
+# 69794: both readers said ocean-continent subduction, but Tarbuck & Lutgens define Cordilleran-type mountain building as terrane accretion (the key); kept
+# 70831: argon and nitrogen are within a few tenths of a percent on Mars and sources differ on which is more abundant
+70831|rm|Sources differ on whether argon or nitrogen is more abundant on Mars, so no single order is right

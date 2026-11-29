@@ -5,6 +5,9 @@
 {"rl": "Double Elimination 2", "r": 7,"q":[
 {"i":68198,"s":"math","f":"SA","qt":"tossup","n":18,"q":"The polar graph r = sin(2θ) touches the unit circle how many times between θ = 0 and θ = 12, exclusive?","a":{"t":"1"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
+{"rl": "Double Elimination 3", "r": 8, "u": "https://drive.google.com/file/d/1igm6byGRUvoyXvgF4H5US3OIdDFVGoAT/view","q":[
+{"i":68253,"s":"ess","f":"MC","qt":"bonus","n":20,"q":"A spacecraft is in a bound elliptical orbit around the Sun and is currently at perihelion. To increase its speed while keeping its orbital period unchanged, in which direction should it apply an instantaneous impulse?","a":{"t":"Tangentially in the prograde direction","l":"Y"},"c":{"W":"Radially outward, away from the Sun","X":"Radially inward, toward the Sun","Y":"Tangentially in the prograde direction","Z":"Tangentially in the retrograde direction"},"x":"Any impulse that raises speed raises orbital energy and so changes the period; no choice keeps the period unchanged"}
+]},
 {"rl": "Double Elimination 7", "r": 12,"q":[
 {"i":68416,"s":"phys","f":"MC","qt":"tossup","n":4,"q":"A yo-yo consists of two solid disks of radius R connected by an axle of radius r = R/3. A string is wrapped around the axle. If the yo-yo is released from rest with the string vertical, what is its downward acceleration?","a":{"t":"10 g","l":"W"},"c":{"W":"10 g","X":"5 g","Y":"19 g","Z":"2 g"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},

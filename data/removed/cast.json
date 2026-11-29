@@ -8,5 +8,8 @@
 {"rl": "Round 8", "r": 8, "u": "https://lebot.djiang.xyz/packets/Cast/Round%208.pdf","q":[
 {"i":5313,"s":"ess","f":"SA","qt":"tossup","n":11,"q":"Researchers at Argonne National Laboratory are researching continental drift and plate tectonics. What hypothesis was the first key scientific test of the seafloor spreading theory?","a":{"t":"VINE-MATTHEWS-MORLEY HYPOTHESIS","ac":["MORLEY-VINE-MATTHEWS HYPOTHESIS","vine-matthews hypothesis"]},"x":"Also asked in Lexscibowl 2021, where it is played (question 12151)"},
 {"i":5318,"s":"chem","f":"SA","qt":"bonus","n":13,"q":"Compound A from the previous question reacts with potassium permanganate to form a single organic product. What is the chemical formula of this product?","a":{"t":"C5H4O5"},"pg":7,"x":"Refers to compound A from the previous question"}
+]},
+{"rl": "Round 9", "r": 9, "u": "https://lebot.djiang.xyz/packets/Cast/Round%209.pdf","q":[
+{"i":5370,"s":"math","f":"SA","qt":"bonus","n":20,"q":"Anurag has finally made it to the taffy Tootsie Roll center, a sphere with radius 1/2 cm, and now he wants to eat it too! When Anurag eats, he always eats in a very weird manner, which continually decreases the radius of the sphere. Unfortunately, eating all that taffy slows him down, such that when the radius of the sphere is r, he eats (r - 1)^2/r^2 cubic centimeters of taffy per second. How long, in seconds, will it take for Anurag to eat the entire center?","a":{"t":"7/(96π)"},"pg":10,"x":"integral of 4*pi*r^4/(1-r)^2 from 0 to 1/2 is pi(67/6 - 16 ln 2), which is not the key"}
 ]}
 ]
