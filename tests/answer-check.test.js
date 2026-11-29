@@ -1249,6 +1249,9 @@ test('second look: names, formulas, abbreviations and words the question supplie
   assert.ok(isCorrect('Radio Frequency Identification Device (RFID)', 'RFID', { question: 'What tag-like chip is used?' }));
   assert.ok(isCorrect('ACETYLCHOLINE', 'ACh', { question: 'What neurotransmitter is released?' }));
   assert.ok(isCorrect('INFRARED', 'IR', { question: 'What type of radiation?' }));
+  assert.ok(isCorrect('BANDED IRON FORMATIONS', 'BIFs', { question: 'What rocks record the Great Oxidation Event?' }));
+  assert.ok(isCorrect('BIF', 'banded iron formation', { question: 'What rock is this?' }));
+  assert.ok(isCorrect('BANDED IRON FORMATION', 'bif', { question: 'What rock is this?' }));
   assert.ok(isCorrect('COUNTERCURRENT EXCHANGE', 'counter-current exchange', { question: 'What mechanism?' }));
   assert.ok(isCorrect('Antoine Lavoisier', 'Lavoisier', { question: 'What scientist discovered the law of conservation of mass?' }));
   assert.ok(!isCorrect('SMALL INTESTINE', 'intestine', { question: 'In man, what organ absorbs most nutrients?' }));
