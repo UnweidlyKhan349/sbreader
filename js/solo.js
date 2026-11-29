@@ -685,7 +685,8 @@
     const paint = () => { link.textContent = o.correct ? 'I was wrong' : 'I was right'; paintAnswerLine(line, o.correct, o.close); };
     link.addEventListener('click', (e) => { e.preventDefault(); link.blur(); flipOutcome(o); paint(); });
     paint();
-    line.appendChild(link);
+    // (first in the line, so it floats at the right of its first row)
+    line.prepend(link);
   }
 
   // The button skips while a question is being read, goes on once it's
