@@ -8589,3 +8589,675 @@
 41927|ac|2.512
 41927|ac|10^0.4
 41590|rj|2 only
+41959|rm|
+42043|rmac|RADIAL VELOCITY
+42074|a|EQUATORIAL
+42226|a|Y
+42326|a|3, 2, 1
+42374|rm|
+42391|a|Y
+42408|a|2
+42494|q|[" sis consume phytoplankton",""]
+42693|a|FRONTOGENESIS
+42805|q|[" appreance of metal lines",""]
+42946|q|[" planetary disk",""]
+43719|a|3
+44253|rm|
+44284|a|Y
+44184|a|Z
+42043|ac|galactic rotation curve
+42064|ac|upslope wind
+42074|ac|equatorial mount
+42078|ac|inner lagrangian point
+42078|ac|lagrange point 1
+42089|ac|4:1
+42089|ac|4 to 1
+42103|ac|scree slope
+42245|ac|cepheid instability strip
+42272|ac|MCB
+42279|ac|stellar nucleosynthesis
+42299|ac|coccolithophorids
+42316|ac|planetary transit
+42337|ac|carbonate ooze
+42337|ac|calcium carbonate ooze
+42343|ac|gravitational slingshot
+42343|ac|gravity assist maneuver
+42345|ac|methylium
+42373|ac|weakly interacting massive particles
+42401|ac|p waves, love waves, rayleigh waves
+42418|ac|accreted terranes
+42429|ac|helium core flash
+42429|ac|core helium flash
+42430|ac|6.25 solar luminosities
+42493|ac|Ib and II
+42532|ac|reflection nebulae
+42546|ac|linear dune
+42626|ac|langmuir cells
+42634|ac|prominences
+42678|ac|braided river
+42678|ac|braided channels
+42768|ac|PISN
+42768|ac|pair-instability supernovae
+42816|ac|ocean floor spreading
+42852|ac|ice calving
+42909|ac|dyke
+42909|ac|dykes
+43026|ac|cosmic inflation
+43026|ac|inflationary epoch
+43026|ac|inflationary period
+43558|ac|it increases
+43558|ac|goes up
+43566|ac|uniformitarian principle
+43672|ac|aberration of light
+43691|ac|a and b rings
+43691|ac|the A and B rings
+43691|ac|a ring and b ring
+43736|ac|cataclastic metamorphism
+43755|ac|convective energy transport
+43756|ac|astrometric binary system
+44086|ac|circumstellar habitable zone
+44086|ac|HZ
+44107|ac|C, S, M
+44156|ac|baryons
+44156|ac|ordinary matter
+44156|ac|normal matter
+44233|ac|1:7
+44233|ac|1/7
+44234|ac|BDC
+44244|ac|mass, charge, angular momentum
+44283|ac|SiO2
+44307|ac|cryovolcanic activity
+44309|ac|heavy hydrogen
+44319|ac|slab pull force
+44344|drop|
+44510|rm|
+44528|rm|
+44536|a|2 and 3
+44538|a|173.2
+44611|rm|
+44320|ac|b horizon
+44320|ac|horizon b
+44321|ac|64:1
+44321|ac|64 to 1
+44339|ac|graywacke
+44352|ac|30 and 90 degrees
+44360|ac|shepherding moons
+44362|ac|talus
+44362|ac|scree slopes
+44365|ac|liquid methane
+44370|ac|darcy's equation
+44373|ac|0.5
+44390|ac|100
+44391|ac|electron degeneracy pressure
+44392|ac|effluent stream
+44407|ac|cepheids, type ia, hubbles law
+44418|ac|93.75%
+44432|ac|solvus curve
+44439|ac|kelvin helmholtz contraction
+44439|ac|kelvin-helmholtz contraction
+44445|ac|nitrogen ice
+44458|ac|kordylewski dust clouds
+44459|ac|cloud albedo effect
+44459|ac|first indirect effect
+44464|ac|a horizon
+44464|ac|horizon a
+44464|ac|the a horizon
+44475|ac|dolerite
+44489|ac|rapid process
+44493|ac|zeeman splitting
+44496|ac|aitken particles
+44505|ac|d region
+44508|ac|24 and 8 solar masses
+44509|ac|klippen
+44527|ac|glens law
+44527|ac|glen's law
+44539|ac|inertia-gravity waves
+44539|ac|inertia gravity waves
+44568|ac|geostrophic wind
+44568|ac|geostrophic flow
+44570|ac|magnetic dynamo
+44570|ac|dynamo mechanism
+44588|ac|capillary zone
+44597|ac|interstellar extinction
+44597|ac|dust extinction
+44603|ac|salt diapir
+44616|ac|cosmic inflation
+44616|ac|inflationary epoch
+44616|ac|inflationary period
+44373|rj|2:1
+44729|rm|
+44797|rm|
+44829|a|W
+44841|a|NONE
+44856|a|2, 1, 3
+44856|q|["Order the following four bedforms","Order the following three bedforms"]
+44858|q|["Order the following 4 minerals","Order the following 3 minerals"]
+44958|a|X
+44823|q|["\"Which of the following best describes the electron orbitals","Which of the following best describes the electron orbitals"]
+44830|q|["\"Under which of the following conditions is one most likely to find cristobalite","Under which of the following conditions is one most likely to find cristobalite"]
+44628|ac|Ib and II
+44631|ac|GRBs
+44631|ac|GRB
+44635|ac|deuterium
+44642|ac|radio waves
+44666|ac|glacier tongue
+44666|ac|floating ice tongue
+44673|ac|rapid neutron capture process
+44682|ac|elliptical galaxies
+44689|ac|stick-slip
+44698|ac|Tycho
+44708|ac|Schwarzschild, Reissner-Nordstrom, Kerr-Newman
+44722|ac|blind fault
+44727|ac|PBL
+44727|ac|atmospheric boundary layer
+44749|ac|Jupiter's moon Europa
+44757|ac|Fraunhofer absorption lines
+44758|ac|LBVs
+44758|ac|LBV
+44770|ac|cosmological event horizon
+44782|ac|BDC
+44783|ac|lambda
+44787|ac|alpha particle decay
+44787|ac|radioactive alpha decay
+44806|ac|gravitational focussing
+44806|ac|gravitational focus
+44811|ac|cosmic censorship conjecture
+44831|ac|stationary wave
+44836|ac|KH instability
+44839|ac|no statements
+44844|ac|blocking temperature
+44844|ac|Tc
+44847|ac|massive compact halo objects
+44847|ac|massive astrophysical compact halo objects
+44852|ac|Exner equation of sediment continuity
+44863|ac|C star
+44876|ac|CaSiO3
+44881|ac|ZOA
+44890|ac|zombie
+44983|ac|silica ooze
+45050|ac|atomic hydrogen
+45570|rm|
+45918|a|Kelvin-Helmholtz mechanism
+46037|a|Strömgren sphere
+45593|a|Jeans mass
+45929|q|["Kevin-Helmholtz","Kelvin-Helmholtz"]
+46255|q|["Order the following 4 options","Order the following 3 options"]
+45225|ac|D, C, E
+45251|ac|lensing
+45281|ac|M
+45281|ac|M dwarf
+45290|ac|chandrasekhar mass
+45326|ac|no rocks
+45472|ac|lambda
+45472|ac|cosmological constant lambda
+45528|ac|cloud condensation nuclei
+45637|ac|moho, repetti, gutenberg, lehmann
+45712|ac|PH3
+45754|ac|god rays
+45799|ac|LHB
+45886|ac|ergoregion
+45918|ac|kelvin-helmholtz contraction
+45918|ac|kelvin helmholtz
+45929|ac|pileus, lenticular, kelvin-helmholtz
+45961|ac|double refraction
+45972|ac|atmospheric seeing
+45981|ac|spiral density wave theory
+45981|ac|lin-shu density wave theory
+45982|ac|streckeisen diagram
+45985|ac|sulphur
+45994|ac|ptygmatic folding
+46037|ac|stromgren sphere
+46101|ac|6000 mpc, 0.5
+46101|ac|6000, z=0.5
+46113|ac|frazil crystals
+46128|ac|pair instability supernova, low metallicity
+46128|ac|pair-instability, low metallicity
+46146|ac|HD limit
+46161|ac|LRL vector
+46161|ac|runge-lenz vector
+46190|ac|no change
+46211|ac|7 m/s
+46222|ac|capillary zone
+46223|ac|pop iii
+46285|ac|PGF
+46308|ac|RA
+46309|ac|doubles
+46309|ac|2x
+46319|ac|hydrostatic balance
+46328|ac|core helium flash
+46328|ac|he flash
+46371|ac|lagrangian points
+46399|ac|hydrogen nuclei
+46481|ac|M31
+46533|ac|cb
+47893|a|2, 3, 1
+47982|q|["Tritan","Triton"]
+48052|q|["Grand E rg Oriental","Grand Erg Oriental"]
+46618|ac|glacial till
+46628|ac|escarpment
+46628|ac|escarpments
+46652|ac|b horizon
+46662|ac|24h50m
+46737|ac|snowball
+46757|ac|fizzing
+46758|ac|free-floating planet
+46758|ac|orphan planet
+46759|ac|radiation pressure force
+46767|ac|composite volcano
+46824|ac|proxima
+46894|ac|m31
+46941|ac|lagrangian points
+46941|ac|l points
+46950|ac|organic horizon
+46975|ac|dyke
+46986|ac|binary star
+46986|ac|binary system
+46986|ac|binary stars
+47003|ac|drawdown cone
+47032|ac|stellar parallax
+47032|ac|trigonometric parallax
+47043|ac|thermal metamorphism
+47058|ac|barycentre
+47066|ac|double refraction
+47078|ac|sagittarius a star
+47078|ac|sgr a*
+47097|ac|retrograde
+47097|ac|apparent retrograde motion
+47117|ac|chandrasekhar mass
+47118|ac|-2 power
+47130|ac|frictional force
+47140|ac|dry ice
+47162|ac|proton-proton
+47197|ac|oxbow
+47208|ac|-1 power
+47219|ac|sulphuric acid
+47230|ac|hydrogen atom
+47230|ac|neutral hydrogen
+47296|ac|cme
+47309|ac|soil liquefaction
+47320|ac|l1 point
+47320|ac|first lagrange point
+47320|ac|lagrange point 1
+47363|ac|helium droplets
+47374|ac|van allen radiation belts
+47406|ac|faber jackson relation
+47406|ac|faber-jackson relation
+47451|ac|metastable state
+47451|ac|metastable level
+47461|ac|columnar joints
+47516|ac|15/17
+47549|ac|arkosic sandstone
+47591|ac|planetary wave
+47674|ac|inverse primakoff effect
+47674|ac|primakoff conversion
+47691|ac|coriolis
+47691|ac|coriolis effect
+47720|ac|luna
+47801|ac|free neutrons
+47806|ac|0 magnitudes
+47863|ac|hubble-lemaitre law
+47912|ac|liquid metallic hydrogen
+47962|ac|jupiter trojans
+47962|ac|trojan asteroids
+47972|ac|shepherding moon
+47972|ac|shepherd satellite
+47983|ac|h2o ice
+48053|ac|lagrangian points
+48053|ac|l points
+48052|ac|barchan dune
+48213|a|4
+48567|a|JUPITER, SATURN
+49262|a|COSMOLOGICAL PRINCIPLE
+48223|ac|w
+48262|ac|foraminifera
+48282|ac|dyke swarm
+48282|ac|dyke swarms
+48283|ac|doppler boosting
+48410|ac|moreton-ramsey wave
+48420|ac|langmuir cells
+48420|ac|langmuir cell
+48511|ac|yarkovsky-o'keefe-radzievskii-paddack effect
+48567|rj|mars and jupiter
+48618|ac|benioff zone
+48618|ac|wadati-benioff
+48627|ac|cepheid instability strip
+48728|ac|24 yr
+48748|ac|k, b, a
+48816|ac|jan
+48883|ac|temperature and spectral class
+48883|ac|surface temperature and spectral type
+48883|ac|spectral type and temperature
+48887|ac|epicentre
+48899|ac|seven sisters
+48899|ac|m45
+48937|ac|water vapour
+48948|ac|first law
+48997|ac|23.5 degrees north
+48998|ac|precession of the equinoxes
+48998|ac|axial precession
+49013|ac|farthest from earth
+49018|ac|100x
+49018|ac|one hundred
+49080|ac|g2
+49080|ac|g type
+49080|ac|g2v
+49085|ac|atoll reef
+49096|ac|plow
+49131|ac|6th magnitude
+49131|ac|magnitude 6
+49135|ac|basalt, andesite, rhyolite
+49161|ac|gravitation
+49161|ac|gravitational force
+49246|ac|l2
+49246|ac|sun-earth l2
+49296|ac|may 6
+49296|ac|6 may
+49328|ac|half
+49328|ac|1/2
+49328|ac|50%
+49344|ac|huygenian
+49344|ac|huygens eyepiece
+49344|ac|huygenian eyepiece
+49345|ac|16x
+49361|ac|orion's sword
+49612|rmac|PRECESSION
+50000|a|OVERBURDEN
+50258|a|PALEOMAGNETISM
+50266|a|ROCKY MOUNTAINS
+50390|a|ROCKY MOUNTAINS
+49780|rm|
+50499|rm|
+49528|ac|perchloroethylene
+49528|ac|PCE
+49632|ac|gondwana
+49710|ac|saturated zone
+49710|ac|phreatic zone
+49823|ac|tropical cyclone
+49836|ac|ozonosphere
+49847|ac|pc
+49919|ac|pahoehoe lava
+49968|ac|fjord
+50011|ac|vapor trails
+50065|ac|pangea
+50079|ac|guide fossils
+50115|ac|halide minerals
+50167|ac|between mars and jupiter
+50246|ac|p wave
+50246|ac|p-wave
+50265|ac|jan
+50303|ac|dyke
+50421|ac|sulphuric acid
+50528|ac|distance from earth
+50550|ac|dec
+50569|ac|cloud condensation nuclei
+50569|ac|CCN
+50586|ac|orogenesis
+50627|ac|solar corona
+50644|ac|LMC
+50654|ac|widmanstatten
+50654|ac|widmanstatten structure
+50676|ac|dolomite rock
+50690|ac|toughness
+50705|ac|coriolis force
+50718|ac|no change
+50784|q|["Mesozoic Era","Paleozoic Era"]
+51076|rm|
+51145|q|["Order the following 4 layers","Order the following 3 layers"]
+51281|rm|
+51382|a|3
+51424|a|Tolman-Oppenheimer-Volkoff limit
+51433|q|["lowest to highest boiling point","lowest to highest melting point"]
+51626|a|2 and 3
+52027|a|3, 1, 2
+50721|ac|temperature and rainfall
+50734|ac|degenerate gas
+50734|ac|electron degenerate matter
+50767|ac|planetary albedo
+50802|ac|soil creep
+50811|ac|epicentre
+50827|ac|zeeman splitting
+50916|ac|kirchhoff's law
+50916|ac|kirchhoffs law
+51008|ac|k-t
+51008|ac|k-pg
+51040|ac|uv ceti star
+51043|ac|karst landscape
+51101|ac|e+ and electron neutrino
+51180|ac|forbes bands
+51187|ac|162 solar luminosities
+51187|ac|162 L
+51205|ac|amphidrome
+51338|ac|2x10^2 m/s
+51470|ac|galileo galilei
+51506|ac|sept 2022
+51506|ac|9/2022
+51573|ac|twin
+51573|ac|crystal twinning
+51573|ac|twins
+51677|ac|hb
+51704|ac|listric normal fault
+51785|ac|soil formation
+51795|ac|sublimation of ice
+51798|ac|density wave theory
+51798|ac|density wave
+51819|ac|seeding
+51820|ac|ERC
+51820|ac|concentric eyewall cycle
+51825|ac|distance ladder
+51834|ac|neptune's triton
+51849|ac|table mountains
+51863|ac|langmuir circulation cells
+51863|ac|langmuir cells
+51910|ac|pre-frontal squall line
+51932|ac|pressure release melting
+51997|ac|mjo
+52040|ac|1 au
+52107|ac|organic horizon
+52161|ac|atmospheric seeing
+52161|ac|scintillation
+52193|ac|radioactive decay
+52238|ac|overcontact binary
+52290|ac|star dune
+52290|ac|star dunes
+52302|ac|to the right
+52341|ac|graywacke
+52352|ac|barycentre
+52352|ac|barycenter of the system
+52365|ac|1.5 power
+52424|ac|lenticular clouds
+52424|ac|altocumulus lenticularis
+52425|ac|magnetic field reconnection
+52466|rm|
+52635|rmac|89
+52657|rm|
+52777|a|W
+52884|a|Synchrotron radiation
+52960|rm|
+53189|drop|
+53988|a|2 AND 3
+53999|a|1 AND 3
+52573|ac|upper right
+52597|ac|Great Bear
+52656|ac|compressional wave
+52687|ac|superposition
+52687|ac|principle of superposition
+52746|ac|Rayleigh
+52746|ac|Rayleigh scatter
+52803|ac|B
+52894|ac|acidification
+52949|ac|Heisenberg uncertainty principle
+52950|ac|no-hair conjecture
+52975|ac|tuning fork diagram
+52975|ac|Hubble sequence
+53049|ac|Hubble-Lemaitre law
+53059|ac|drainage divide
+53079|ac|Coriolis force
+53128|ac|orogenesis
+53169|ac|accretion disc
+53259|ac|lensing
+53259|ac|gravitational lens
+53269|ac|kappa opacity mechanism
+53278|ac|pahoehoe and a'a
+53278|ac|aa and pahoehoe
+53297|ac|LCDM
+53307|ac|Humboldt current
+53307|ac|Peruvian current
+53307|ac|Peru-Chile current
+53325|ac|Lichtenberg figure
+53325|ac|Lichtenberg figures
+53384|ac|Olympus
+53385|ac|Oort
+53444|ac|nitrogen gas
+53525|ac|water vapor
+53525|ac|water vapour
+53665|ac|creep
+53751|ac|Babcock dynamo model
+53790|ac|solar and lunar eclipses
+53909|ac|Cassini gap
+53979|ac|calcrete
+54057|ac|Eddington luminosity
+54069|rm|
+54728|a|S0
+54750|a|ZONAL
+54946|rmac|DRUMLIN AND HORN
+54957|q|["four weather systems","three weather systems"]
+54981|a|W
+55314|a|El Nino Southern Oscillation
+55314|q|["El nifio and la nina","El nino and la nina"]
+55517|a|2 AND 3
+55637|a|FUNNEL CLOUD
+55689|a|2, 1, 3
+55782|a|3 ONLY
+55836|a|NONE
+55881|a|172 meters
+55891|a|II, I, III
+55901|rm|
+68003|a|CARBONATE COMPENSATION DEPTH
+55498|q|["27,000","12,900"]
+54183|ac|europium; cobalt and nickel
+54691|ac|karst landscape
+54728|ac|s zero
+54728|ac|s-0
+54749|ac|double refraction
+54750|ac|zonal flow
+54755|ac|exfoliation weathering
+54770|ac|2.5 billion
+54770|ac|2.5 gyr
+54770|ac|2.5 billion years old
+54780|ac|tharsis
+54780|ac|tharsis plateau
+54780|ac|tharsis rise
+54791|ac|type 1a supernova
+54791|ac|ia
+54837|ac|counterclockwise in the southern hemisphere and a high pressure system
+54858|ac|cepheids and rr lyrae
+54902|ac|talus slope
+54902|ac|talus pile
+55025|ac|lagrange 5
+55080|ac|cno
+55080|ac|carbon-nitrogen-oxygen cycle
+55092|ac|northwest
+55092|ac|45 degrees west of north
+55092|ac|315 degrees
+55111|ac|30 degrees latitude
+55139|ac|silica
+55175|ac|p, s, surface
+55188|ac|wr stars
+55221|ac|retrograde
+55221|ac|apparent retrograde motion
+55222|ac|m g f b
+55234|ac|zinc blende
+55258|ac|eros, vesta, ceres
+55267|ac|bowen series
+55268|ac|4 1 2 3
+55314|ac|enso
+55314|ac|el nino southern oscillation
+55314|ac|el niño southern oscillation
+55326|ac|frbs
+55326|ac|frb
+55337|ac|snow pellets
+55337|ac|soft hail
+55349|ac|center of mass
+55349|ac|barycentre
+55349|ac|centre of mass
+55350|ac|chandrasekhar mass
+55350|ac|chandrasekar limit
+55376|ac|4x
+55384|ac|ophiolite complex
+55385|ac|centaur objects
+55392|ac|ia
+55393|ac|hypabyssal rocks
+55443|ac|total absorption
+55443|ac|complete absorption
+55488|ac|dendritic pattern
+55488|ac|dendritic drainage
+55489|ac|proxima centauri, vela pulsar, sagittarius a*
+55506|ac|white dwarf star
+55517|ac|2, 3
+55582|ac|11 yr
+55678|ac|neutral hydrogen
+55678|ac|h i
+55688|ac|neutron degeneracy
+55689|ac|rock avalanche, mudflow, slump
+55689|ac|2 1 3
+55701|ac|emission nebula, dark nebula, reflection nebula
+55730|ac|coccolithophores and foraminifera
+55782|ac|3
+55782|ac|continental crust is isostatically adjusted higher than oceanic crust
+55836|ac|none of them
+55852|ac|t tauri
+55859|ac|inflation, recombination, reionization
+55881|ac|172
+55881|ac|172 m
+55891|ac|bytownite, labradorite, albite
+55891|ac|2 1 3
+55943|ac|cyanite
+55958|ac|nakaya snow crystal morphology diagram
+55970|ac|metasomatic metamorphism
+67974|ac|125 yr
+67983|ac|baseline and wavelength
+68003|ac|calcite compensation depth
+68003|ac|calcium carbonate compensation depth
+68014|ac|k-mechanism
+68034|ac|1 yr
+55891|rj|iii i ii
+12293|a|12/5
+12338|a|-17
+12409|a|85.5
+12429|a|-54x/y^5
+12520|a|8
+12602|a|6π(3-√5)
+12656|a|23
+12657|a|39
+12667|a|1/5
+12875|a|-4/5
+12930|a|17
+12931|a|-1/3
+12940|a|9
+13436|q|["regular icosidodecahedron","truncated icosahedron"]
+13499|drop|
+12374|rm|
+12393|rm|
+12473|rm|
+12484|rm|
+12592|rm|
+12601|rm|
+11662|ac|0+i/8
+11662|ac|(1/8)i
+12246|ac|sin x
+12246|ac|sin(x)
+12246|ac|sin
+12428|ac|-sin x
+12428|ac|-sin(x)
+12428|ac|negative sin x
+12474|ac|(1/2)sqrt(2-sqrt(2))
+12510|ac|sin x - x cos x + C
+12530|ac|8%
+12576|ac|e^(x^2+2x+3)+C
+13099|ac|(0,0,6)
+13236|ac|(2pi+6)/pi
+13325|ac|0x79
+13453|ac|x^2 - 10x + 24 = 0
+13619|ac|sqrt(780)
+13681|ac|<0,0>
+13681|ac|the zero vector
