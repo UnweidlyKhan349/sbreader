@@ -47,7 +47,7 @@ test('tossup stats: questions heard, 4s, 0s, -4s, celerity over right answers, p
   assert.strictEqual(core.totalStats([]).ppq, 0);
 });
 
-test('stats filters: type, mode, set, level and dates', () => {
+test('stats filters: type, mode, set, tournaments, rounds, level and dates', () => {
   const n = (f) => core.filterAnswers(ROWS, f).length;
   assert.strictEqual(n({ qtype: 'bonus' }), 1);
   assert.strictEqual(n({ tossups: false }), 1);
@@ -60,6 +60,14 @@ test('stats filters: type, mode, set, level and dates', () => {
   assert.strictEqual(n({ levels: ['ms'] }), 6);
   assert.strictEqual(n({ levels: [] }), 8);
   assert.strictEqual(n({ start: '2026-11-02' }), 6);
+  // Several tournaments by name, and a range of rounds (an answer with no
+  // known round counts only while the range is every round).
+  assert.strictEqual(n({ tournaments: ['MIT 2023'] }), 2);
+  assert.strictEqual(n({ tournaments: [] }), 8);
+  const withRounds = ROWS.map((r, i) => ({ ...r, round: i < 4 ? 1 : undefined }));
+  assert.strictEqual(core.filterAnswers(withRounds, { rounds: [1, 1] }).length, 4);
+  assert.strictEqual(core.filterAnswers(withRounds, { rounds: [1, 20], roundsAll: true }).length, 8);
+  assert.strictEqual(core.filterAnswers(withRounds, { rounds: [2, 5] }).length, 0);
   assert.strictEqual(n({ start: '2026-11-02', end: '2026-11-02' }), 2);
 });
 

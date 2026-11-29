@@ -184,12 +184,22 @@ test('stats: a line per subject and a Total for tossups and bonuses together, fi
   await page.uncheck('#include-multiplayer');
   assert.deepStrictEqual(await cells(page, '#subject-stats tfoot th'), ['Total', '5', '3', '1', '0', '0.633', '12', '2.40']);
   await page.check('#include-multiplayer');
-  // One set, by name.
-  await page.fill('#set-name', 'MIT 2023');
-  await page.click('#form button[type=submit]');
+  // One tournament, from the picker (which lists the tournaments answered in).
+  assert.deepStrictEqual(await page.$$eval('#tournaments option', (o) => o.map((x) => x.value)), ['LOST 3 MS', 'MIT 2023']);
+  const pick = (names) => page.evaluate((v) => { const s = document.getElementById('tournaments'); s.setMultiValues(v); s.dispatchEvent(new Event('change')); }, names);
+  await pick(['MIT 2023']);
   assert.deepStrictEqual(await cells(page, '#subject-stats tfoot th'), ['Total', '2', '1', '0', '1', '0.800', '0', '0.00']);
-  await page.fill('#set-name', '');
-  await page.click('#form button[type=submit]');
+  await pick([]);
+  assert.deepStrictEqual(await cells(page, '#subject-stats tfoot th'), ['Total', '6', '3', '1', '1', '0.633', '8', '1.33']);
+  // The round slider spans the rounds there are; narrowing it to round 1
+  // keeps only answers on round-1 questions.
+  await page.waitForFunction(() => SBData.byId && SBData.byId.size > 0, null, { timeout: 30000 });
+  const firstRound = await page.evaluate(() => SBUserStats.all().filter((r) => r.round === 1).length);
+  await page.evaluate(() => { const hi = document.getElementById('roundMax'); hi.value = 1; hi.dispatchEvent(new Event('input')); hi.dispatchEvent(new Event('change')); });
+  assert.strictEqual(await page.locator('#roundRangeLabel').innerText(), 'Round 1');
+  const shown = Number((await cells(page, '#subject-stats tfoot th'))[1] || 0);
+  assert.strictEqual(shown, firstRound);
+  await page.evaluate(() => { const hi = document.getElementById('roundMax'); hi.value = hi.max; hi.dispatchEvent(new Event('input')); hi.dispatchEvent(new Event('change')); });
   // The Set tab, sorted by name when its heading is clicked.
   await page.click('#set-tab');
   assert.strictEqual(await page.isVisible('#set-stats'), true);

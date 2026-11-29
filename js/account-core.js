@@ -60,15 +60,25 @@
     return { ...r, qtype: r.qtype === 'bonus' ? 'bonus' : 'tossup', points, outcome, celerity, day: dayKey(r.created_at) };
   }
 
-  // f: { qtype, tossups, bonuses, solo, mp, set, levels, start, end }: one
-  // question type, or tossups / bonuses switched off; which modes count
-  // (both unless switched off), one tournament by name, the
-  // levels (none means all), and the first and last day (YYYY-MM-DD).
+  // f: { qtype, tossups, bonuses, solo, mp, set, tournaments, rounds,
+  // levels, start, end }: one question type, or tossups / bonuses switched
+  // off; which modes count (both unless switched off), one tournament by
+  // name, or several (none means all), a range of rounds [lo, hi] (an
+  // answer whose round isn't known counts only when the range is
+  // `roundsAll`, every round), the levels (none means all), and the first
+  // and last day (YYYY-MM-DD).
   function filterAnswers(rows, f) {
     f = f || {};
     const set = (f.set || '').trim().toLowerCase();
     const levels = f.levels && f.levels.length ? new Set(f.levels) : null;
+    const tournaments = f.tournaments && f.tournaments.length ? new Set(f.tournaments.map((x) => String(x).toLowerCase())) : null;
+    const rounds = Array.isArray(f.rounds) && f.rounds.length === 2 ? f.rounds : null;
     return rows.filter((r) => {
+      if (tournaments && !tournaments.has(String(r.tournament || '').toLowerCase())) return false;
+      if (rounds) {
+        if (typeof r.round !== 'number') { if (!f.roundsAll) return false; }
+        else if (r.round < rounds[0] || r.round > rounds[1]) return false;
+      }
       if (f.qtype && r.qtype !== f.qtype) return false;
       if (f.tossups === false && r.qtype !== 'bonus') return false;
       if (f.bonuses === false && r.qtype === 'bonus') return false;
