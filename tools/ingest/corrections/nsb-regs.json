@@ -12409,5 +12409,13 @@
 [
 {"i":96466,"m":35,"set":{"a.t":"(√2 + √6)/4","a.ac":["(√6 + √2)/4"]}}],
 [
-{"i":96467,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":9,"q":"Evaluate the following definite integral: ∫_-3^0 √(9 − x^2) dx.","a":true,"a.t":"9π/4","a.ac":["2.25π"],"pg":5},"order":["s","f","qt","n","q","a","pg"]}]
+{"i":96467,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":9,"q":"Evaluate the following definite integral: ∫_-3^0 √(9 − x^2) dx.","a":true,"a.t":"9π/4","a.ac":["2.25π"],"pg":5},"order":["s","f","qt","n","q","a","pg"]}],
+[
+{"i":126641,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":24,"q":"If f(x) = 3x^2 – x + 2, what is f'(3)?","a":true,"a.t":"17"},"order":["qt","n","s","f","q","a"]}],
+[
+{"i":126642,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":24,"q":"If f(x) = 4x^2 – x + 3, what is f(–2)?","a":true,"a.t":"21"},"order":["qt","n","s","f","q","a"]}],
+[
+{"i":126643,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":26,"q":"If y = 2cos^2 x, what is dy/dx at x = π/4?","c":true,"c.W":"-2","c.X":"-1","c.Y":"1","c.Z":"2","a":true,"a.t":"-2","a.l":"W"},"order":["qt","n","s","f","q","c","a"]}],
+[
+{"i":126644,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":24,"q":"If ∫_2^5 f(x) dx = 18, then ∫_2^5 (f(x) + 4) dx equals what?","c":true,"c.W":"18","c.X":"22","c.Y":"25","c.Z":"30","a":true,"a.t":"30","a.l":"Z"},"order":["qt","n","s","f","q","c","a"]}]
 ]

@@ -12409,5 +12409,13 @@
 {"rl":"Set 4 · Round 17","r":17,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-4/Round17.pdf","q":[
 {"i":96466,"s":"math","f":"SA","qt":"bonus","n":18,"q":"What is cosine of 15° in simplified radical form?","a":{"t":"(√2 + √6)/4","ac":["(√6 + √2)/4"]},"pg":9}]},
 {"rl":"Set 8 · Round 15","r":15,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-8/Round-15-A.pdf","q":[
-{"i":96467,"s":"math","f":"SA","qt":"bonus","n":9,"q":"Evaluate the following definite integral: ∫_-3^0 √(9 − x^2) dx.","a":{"t":"9π/4","ac":["2.25π"]},"pg":5}]}
+{"i":96467,"s":"math","f":"SA","qt":"bonus","n":9,"q":"Evaluate the following definite integral: ∫_-3^0 √(9 − x^2) dx.","a":{"t":"9π/4","ac":["2.25π"]},"pg":5}]},
+{"rl":"Set 13-14 · Round 2","r":2,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-13/2019-NSB-HSR-Round-2A.pdf","q":[
+{"i":126641,"qt":"tossup","n":24,"s":"math","f":"SA","q":"If f(x) = 3x^2 – x + 2, what is f'(3)?","a":{"t":"17"}}]},
+{"rl":"Set 13-14 · Round 5","r":5,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-13/2019-NSB-HSR-Round-5A.pdf","q":[
+{"i":126642,"qt":"tossup","n":24,"s":"math","f":"SA","q":"If f(x) = 4x^2 – x + 3, what is f(–2)?","a":{"t":"21"}}]},
+{"rl":"Set 7 · Round 6","r":6,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-6.pdf","q":[
+{"i":126643,"qt":"bonus","n":26,"s":"math","f":"MC","q":"If y = 2cos^2 x, what is dy/dx at x = π/4?","c":{"W":"-2","X":"-1","Y":"1","Z":"2"},"a":{"t":"-2","l":"W"}}]},
+{"rl":"Set 8 · Round 6","r":6,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-8/Round-6-A.pdf","q":[
+{"i":126644,"qt":"tossup","n":24,"s":"math","f":"MC","q":"If ∫_2^5 f(x) dx = 18, then ∫_2^5 (f(x) + 4) dx equals what?","c":{"W":"18","X":"22","Y":"25","Z":"30"},"a":{"t":"30","l":"Z"}}]}
 ]

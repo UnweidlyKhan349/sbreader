@@ -265,5 +265,7 @@
 {"rl":"NSI2_SE1","r":4,"u":"https://drive.google.com/drive/folders/1KAH631IbDu9Nwo6EhMdSzDPDAj3hTN6B","q":[
 {"i":71072,"s":"math","f":"SA","qt":"bonus","n":5,"q":"What is the equation of the slant asymptote of f(x) = (x^3 − x^2 + x + 1)/(x^2 + 3x − 1)?","a":{"t":"y = x-4"}}]},
 {"rl":"NSI2_SE1","r":4,"u":"https://drive.google.com/file/d/1HVkTy3tK96e5RzZj9j2dYkbQdl5KJrJN/view","q":[
-{"i":71075,"s":"math","f":"SA","qt":"bonus","n":11,"q":"What is the value of (√2 + i√2)^3?","a":{"t":"−4√2 + 4√2 i","ac":["-4√2 + 4i√2"]}}]}
+{"i":71075,"s":"math","f":"SA","qt":"bonus","n":11,"q":"What is the value of (√2 + i√2)^3?","a":{"t":"−4√2 + 4√2 i","ac":["-4√2 + 4i√2"]}}]},
+{"rl":"NSI2_RR3","r":3,"u":"https://lebot.djiang.xyz/packets/NSI_2024/NSI2_RR3.pdf","q":[
+{"i":126640,"qt":"bonus","n":19,"s":"math","f":"SA","q":"What is the sum from n = 0 to infinity of 3(1/4)^n?","a":{"t":"4"}}]}
 ]

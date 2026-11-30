@@ -8,7 +8,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | 2026 Texas Science Bowl Invitational | 643 |  | hs |
 | AVES 2 | 577 | 17 | hs |
 | AVES 2025 | 519 |  | hs |
-| BASED 2025 | 608 | 5 | hs |
+| BASED 2025 | 609 | 5 | hs |
 | Bash 2025 | 652 | 25 | hs |
 | BASIS Peoria Rounds | 778 |  | hs |
 | Bay Ultimate MS Scibowl | 518 | 4 | ms |
@@ -37,7 +37,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Earth and Space Scrimmage 2024 | 248 |  | hs |
 | Earth and Space Scrimmage 2025 | 337 |  | hs |
 | ESBOT 1 | 559 |  | hs |
-| ESBOT 2 | 589 | 30 | hs |
+| ESBOT 2 | 590 | 30 | hs |
 | Evan Zhong Study Sets | 156 |  | hs |
 | Fall 2023 | 639 | 22 | hs |
 | FE!M 2025 | 595 | 5 | hs |
@@ -51,7 +51,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | ISBL 2024 | 289 |  | hs |
 | LADWP 2023 | 37 |  | hs |
 | Lexington Biology Bowl 2026 | 440 |  | hs |
-| Lexington HS 2020-21 | 779 |  | hs |
+| Lexington HS 2020-21 | 781 |  | hs |
 | Lexscibowl 2021 | 17 |  | hs |
 | LOST 1 | 644 | 34 | hs |
 | LOST 2 | 601 | 46 | hs |
@@ -81,13 +81,13 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | NSB MS Regs | 11,480 |  | ms |
 | NSB Nationals 2005 | 788 |  | hs |
 | NSB Regionals 2002 Set B | 835 |  | hs |
-| NSB Regs | 12,018 |  | hs |
+| NSB Regs | 12,022 |  | hs |
 | NSBA1 | 719 | 31 | hs |
 | NSBA2 | 314 |  | hs |
 | NSBA4 | 480 |  | hs |
 | NSFBL | 551 | 8 | hs |
 | NSI 2023 | 266 |  | hs |
-| NSI 2024 | 249 |  | hs |
+| NSI 2024 | 250 |  | hs |
 | NWI 2024 | 276 |  | hs |
 | NWI 2025 | 391 |  | hs |
 | Olympus 2022 | 620 |  | hs |
@@ -119,4 +119,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 370 | 5 | hs |
 | WSBT | 455 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (115)** | **107,726** | **601** | |
+| **Total (115)** | **107,735** | **601** | |

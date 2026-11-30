@@ -1195,5 +1195,9 @@
 {"rl":"Round 17","r":17,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2017.pdf","q":[
 {"i":55982,"s":"phys","f":"MC","qt":"bonus","n":24,"q":"Two events A and B occur at the spacetime coordinates (x, ct) = (4, 5) for event a and (9, 8) for event B. These events are:","a":{"t":"Spacelike","l":"X"},"c":{"W":"Timelike","X":"Spacelike","Y":"Lightlike","Z":"Pointlike"},"pg":12},
 {"i":125074,"qt":"tossup","n":25,"s":"chem","f":"SA","q":"Rank the following three diatomic molecules in increasing ionization energy: N2, O2, F2.","a":{"t":"O2, N2, F2"}},
-{"i":55983,"s":"chem","f":"SA","qt":"bonus","n":25,"q":"There exists a curious electron-rich compound C where the standard reduction potential from the +n oxidation state to the 0 oxidation state is n volts. What is the standard reduction potential of the reduction of C^(2020+) to C^(2019+)?","a":{"t":"4039 V"},"pg":12}]}
+{"i":55983,"s":"chem","f":"SA","qt":"bonus","n":25,"q":"There exists a curious electron-rich compound C where the standard reduction potential from the +n oxidation state to the 0 oxidation state is n volts. What is the standard reduction potential of the reduction of C^(2020+) to C^(2019+)?","a":{"t":"4039 V"},"pg":12}]},
+{"rl":"Round 3","r":3,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%203.pdf","q":[
+{"i":126638,"qt":"tossup","n":25,"s":"math","f":"MC","q":"Which of the following is not a deficient number?","c":{"W":"27","X":"223","Y":"224","Z":"259"},"a":{"t":"224","l":"Y"}}]},
+{"rl":"Round 5","r":5,"u":"https://drive.google.com/file/d/1W6_-JxsUG7jejohPsowUwM1By8P4xXxI/view","q":[
+{"i":126639,"qt":"tossup","n":9,"s":"math","f":"SA","q":"Evaluate ∫_(-π)^π x^3 sin(x^2) dx.","a":{"t":"0"}}]}
 ]

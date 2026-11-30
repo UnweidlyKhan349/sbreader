@@ -631,5 +631,7 @@
 {"rl":"DE8","r":8,"u":"https://lebot.djiang.xyz/packets/ESBOT%202/DE8.pdf","q":[
 {"i":8227,"s":"bio","f":"SA","qt":"bonus","n":15,"q":"Identify all of the following 3 statements that are true about the role of hormones in the male reproductive cycle: I) Follicle-stimulating hormone is released by the hypothalamus II) Follicle-stimulating hormone stimulates Sertoli cells to secrete luteinizing hormone III) Luteinizing hormone stimulates Leydig cells to secrete testosterone","a":{"t":"III only"},"pg":4}]},
 {"rl":"DE9","r":9,"u":"https://lebot.djiang.xyz/packets/ESBOT%202/DE9.pdf","q":[
-{"i":8275,"s":"chem","f":"MC","qt":"bonus","n":16,"q":"When analyzing crystals, their structure is usually described using the type of lattice that their atoms form. Crystals that form a diamond structure can be described as having two FCC lattices superimposed on one another, with one lattice shifted along the space diagonal of the other by what fractional part?","a":{"t":"1/4","l":"X"},"c":{"W":"1/8","X":"1/4","Y":"1/3","Z":"1/2"},"pg":10}]}
+{"i":8275,"s":"chem","f":"MC","qt":"bonus","n":16,"q":"When analyzing crystals, their structure is usually described using the type of lattice that their atoms form. Crystals that form a diamond structure can be described as having two FCC lattices superimposed on one another, with one lattice shifted along the space diagonal of the other by what fractional part?","a":{"t":"1/4","l":"X"},"c":{"W":"1/8","X":"1/4","Y":"1/3","Z":"1/2"},"pg":10}]},
+{"rl":"DE6","r":6,"q":[
+{"i":70930,"s":"math","f":"SA","qt":"bonus","n":11,"q":"If x + 1/x = 3, what is x^4 + 1/x^4?","a":{"t":"47"}}]}
 ]

@@ -633,5 +633,7 @@
 {"i":52247,"m":37,"set":{"s":"energy","f":"SA","a.ac":["ANTARCTIC DESERT and equivalents"]}},
 {"i":52248,"m":38},
 {"i":52249,"m":39,"set":{"q":"For how many different whole number values of n is n^2-3n+2 a prime number?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":52250,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":24,"q":"An anonymous SHS student, for some reason, has a 2 Terabyte “homework” folder on his laptop, and wants to use fiber optics cables to download this folder onto another computer. Estimate the order of magnitude, in bytes per second, of the commercial average fiber optic data download speed.","a":true,"a.t":"10","pg":26},"order":["s","f","qt","n","q","a","pg"]}]
+{"i":52250,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":24,"q":"An anonymous SHS student, for some reason, has a 2 Terabyte “homework” folder on his laptop, and wants to use fiber optics cables to download this folder onto another computer. Estimate the order of magnitude, in bytes per second, of the commercial average fiber optic data download speed.","a":true,"a.t":"10","pg":26},"order":["s","f","qt","n","q","a","pg"]}],
+[
+{"i":126637,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":25,"q":"What is the value of ∫_(-π/2)^(π/2) x^3 cos(x) dx?","a":true,"a.t":"0"},"order":["qt","n","s","f","q","a"]}]
 ]

@@ -1,7 +1,4 @@
 [
-{"rl": "DE6", "r": 6,"q":[
-{"i":70930,"s":"math","f":"SA","qt":"bonus","n":11,"q":"If 𝑥 + 𝑥 = 3, what is 𝑥 + 4? 𝑥","a":{"t":"47"},"x":"A repeat of a question kept elsewhere in the bank"}
-]},
 {"rl": "DE9", "r": 9, "u": "https://lebot.djiang.xyz/packets/ESBOT%202/DE9.pdf","q":[
 {"i":8285,"s":"math","f":"MC","qt":"bonus","n":21,"q":"Using complex analysis, it can be shown that the radius of convergence of a function’s Maclaurin series is the distance from the zero point to the first nonremovable discontinuity in the complex plane. Which of the following functions would have the smallest radius of convergence?","a":{"t":"","l":"X"},"c":{"W":"","X":"","Y":"","Z":""},"x":"Unreadable after conversion (the formatting pass)"}
 ]},

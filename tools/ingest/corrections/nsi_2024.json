@@ -265,5 +265,7 @@
 [
 {"i":71072,"m":44,"set":{"q":"What is the equation of the slant asymptote of f(x) = (x^3 − x^2 + x + 1)/(x^2 + 3x − 1)?"}}],
 [
-{"i":71075,"m":21,"set":{"q":"What is the value of (√2 + i√2)^3?","a.t":"−4√2 + 4√2 i","a.ac":["-4√2 + 4i√2"]}}]
+{"i":71075,"m":21,"set":{"q":"What is the value of (√2 + i√2)^3?","a.t":"−4√2 + 4√2 i","a.ac":["-4√2 + 4i√2"]}}],
+[
+{"i":126640,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":19,"q":"What is the sum from n = 0 to infinity of 3(1/4)^n?","a":true,"a.t":"4"},"order":["qt","n","s","f","q","a"]}]
 ]

@@ -1195,5 +1195,9 @@
 [
 {"i":55982,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":24,"q":"Two events A and B occur at the spacetime coordinates (x, ct) = (4, 5) for event a and (9, 8) for event B. These events are:","c":true,"c.W":"Timelike","c.X":"Spacelike","c.Y":"Lightlike","c.Z":"Pointlike","a":true,"a.t":"Spacelike","a.l":"X","pg":12},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":125074,"m":46,"set":{"a.t":"O2, N2, F2"},"del":["pg"],"order":["qt","n","s","f","q","a"]},
-{"i":55983,"m":47,"set":{"q":"There exists a curious electron-rich compound C where the standard reduction potential from the +n oxidation state to the 0 oxidation state is n volts. What is the standard reduction potential of the reduction of C^(2020+) to C^(2019+)?"}}]
+{"i":55983,"m":47,"set":{"q":"There exists a curious electron-rich compound C where the standard reduction potential from the +n oxidation state to the 0 oxidation state is n volts. What is the standard reduction potential of the reduction of C^(2020+) to C^(2019+)?"}}],
+[
+{"i":126638,"m":47,"set":{"c.X":"223"},"del":["pg"],"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}}],
+[
+{"i":126639,"m":14,"set":{"q":"Evaluate ∫_(-π)^π x^3 sin(x^2) dx.","a.t":"0"},"order":["qt","n","s","f","q","a"]}]
 ]

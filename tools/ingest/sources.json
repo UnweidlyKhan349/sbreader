@@ -1465,7 +1465,8 @@
     {"rl":"BASED - Round Robin 4","r":4,"u":"https://lebot.djiang.xyz/packets/BASED-2025/BASED%20-%20Round%20Robin%204.pdf","n":33},
     {"rl":"BASED - Round Robin 5","r":5,"u":"https://lebot.djiang.xyz/packets/BASED-2025/BASED%20-%20Round%20Robin%205.pdf","n":1},
     {"rl":"BASED - Round Robin 5","r":5,"u":"https://drive.google.com/drive/folders/1bYeVvloGyqFsAz3TZ5cAlTehkEzkGQf7","n":1},
-    {"rl":"BASED - Round Robin 5","r":5,"u":"https://lebot.djiang.xyz/packets/BASED-2025/BASED%20-%20Round%20Robin%205.pdf","n":45}]},
+    {"rl":"BASED - Round Robin 5","r":5,"u":"https://lebot.djiang.xyz/packets/BASED-2025/BASED%20-%20Round%20Robin%205.pdf","n":45},
+    {"rl":"BASED - Round Robin 4","r":4,"u":"https://lebot.djiang.xyz/packets/BASED-2025/BASED%20-%20Round%20Robin%204.pdf","n":1}]},
   {"slug":"bash-2025","name":"Bash 2025","packets":[
     {"rl":"RR1","r":1,"u":"https://lebot.djiang.xyz/packets/bash-2025/RR1.pdf","n":44},
     {"rl":"RR1","r":1,"u":"https://docs.google.com/document/d/1RbNHUVqr42EBnbxU_vFPcuY5rYaJA6WAzKgm3cQXZ_I/edit","n":1},
@@ -2437,7 +2438,8 @@
     {"rl":"DE13","r":13,"u":"https://lebot.djiang.xyz/packets/ESBOT%202/DE13.pdf","n":4},
     {"rl":"DE12","r":12,"u":"https://lebot.djiang.xyz/packets/ESBOT%202/DE12.pdf","n":1},
     {"rl":"DE8","r":8,"u":"https://lebot.djiang.xyz/packets/ESBOT%202/DE8.pdf","n":1},
-    {"rl":"DE9","r":9,"u":"https://lebot.djiang.xyz/packets/ESBOT%202/DE9.pdf","n":1}]},
+    {"rl":"DE9","r":9,"u":"https://lebot.djiang.xyz/packets/ESBOT%202/DE9.pdf","n":1},
+    {"rl":"DE6","r":6,"n":1}]},
   {"slug":"evan-zhong-study-sets","name":"Evan Zhong Study Sets","packets":[
     {"rl":"Acid-Base Equilibria (Evan Zhong J8)","r":null,"u":"https://github.com/evanzhong/sciencebowl/blob/master/scripts/ParseByFolder/source/Evan%20Zhong%20J8_%20Acid-Base%20Equilibria%20%5B35%5D.txt","n":28},
     {"rl":"The Nucleus (Evan Zhong J3)","r":null,"u":"https://github.com/evanzhong/sciencebowl/blob/master/scripts/ParseByFolder/source/Evan%20Zhong%20J3_%20The%20Nucleus%20%5B35%5D.txt","n":32},
@@ -3390,7 +3392,9 @@
     {"rl":"Round 17","r":17,"u":"https://drive.google.com/file/d/1yyp4k5Al9A0D5vntJr1ypm08dPdE6WJ4/view","n":1},
     {"rl":"Round 17","r":17,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2017.pdf","n":1},
     {"rl":"Round 17","r":17,"u":"https://drive.google.com/file/d/1yyp4k5Al9A0D5vntJr1ypm08dPdE6WJ4/view","n":1},
-    {"rl":"Round 17","r":17,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2017.pdf","n":3}]},
+    {"rl":"Round 17","r":17,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2017.pdf","n":3},
+    {"rl":"Round 3","r":3,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%203.pdf","n":1},
+    {"rl":"Round 5","r":5,"u":"https://drive.google.com/file/d/1W6_-JxsUG7jejohPsowUwM1By8P4xXxI/view","n":1}]},
   {"slug":"lexscibowl","name":"Lexscibowl 2021","packets":[
     {"rl":"Round 2","r":2,"u":"https://lebot.djiang.xyz/packets/LexSciBowl/Round%202.pdf","n":1},
     {"rl":"Round 3","r":3,"u":"https://lebot.djiang.xyz/packets/LexSciBowl/Round%203.pdf","n":2},
@@ -6203,7 +6207,11 @@
     {"rl":"Set 17 · Round 6","r":6,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-17/2022-HS-6.pdf","n":1},
     {"rl":"Set 15 · Round 3","r":3,"u":"https://speriphery.com/query","n":1},
     {"rl":"Set 4 · Round 17","r":17,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-4/Round17.pdf","n":1},
-    {"rl":"Set 8 · Round 15","r":15,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-8/Round-15-A.pdf","n":1}]},
+    {"rl":"Set 8 · Round 15","r":15,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-8/Round-15-A.pdf","n":1},
+    {"rl":"Set 13-14 · Round 2","r":2,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-13/2019-NSB-HSR-Round-2A.pdf","n":1},
+    {"rl":"Set 13-14 · Round 5","r":5,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-13/2019-NSB-HSR-Round-5A.pdf","n":1},
+    {"rl":"Set 7 · Round 6","r":6,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-6.pdf","n":1},
+    {"rl":"Set 8 · Round 6","r":6,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-8/Round-6-A.pdf","n":1}]},
   {"slug":"nsba1","name":"NSBA1","packets":[
     {"rl":"Finals 1","r":15,"u":"https://lebot.djiang.xyz/packets/NSBA1/Finals%201.pdf","n":15},
     {"rl":"Finals 2","r":16,"u":"https://lebot.djiang.xyz/packets/NSBA1/Finals%202.pdf","n":15},
@@ -6398,7 +6406,8 @@
     {"rl":"NSI2_RR2","r":2,"u":"https://drive.google.com/file/d/1sI1yaT9TL24uQh933JRmhFaz6MTt1bi5/view","n":1},
     {"rl":"NSI2_RR3","r":3,"u":"https://drive.google.com/drive/folders/1KAH631IbDu9Nwo6EhMdSzDPDAj3hTN6B","n":1},
     {"rl":"NSI2_SE1","r":4,"u":"https://drive.google.com/drive/folders/1KAH631IbDu9Nwo6EhMdSzDPDAj3hTN6B","n":1},
-    {"rl":"NSI2_SE1","r":4,"u":"https://drive.google.com/file/d/1HVkTy3tK96e5RzZj9j2dYkbQdl5KJrJN/view","n":1}]},
+    {"rl":"NSI2_SE1","r":4,"u":"https://drive.google.com/file/d/1HVkTy3tK96e5RzZj9j2dYkbQdl5KJrJN/view","n":1},
+    {"rl":"NSI2_RR3","r":3,"u":"https://lebot.djiang.xyz/packets/NSI_2024/NSI2_RR3.pdf","n":1}]},
   {"slug":"nwi_2024","name":"NWI 2024","packets":[
     {"rl":"Round 1","r":1,"u":"https://lebot.djiang.xyz/packets/NWI_2024/Round%201.pdf","n":9},
     {"rl":"Round 1","r":1,"u":"https://drive.google.com/drive/folders/1hlogtMY7ofWwT90llG0ICDCswBjsPsLl","n":1},

@@ -8,6 +8,9 @@
 {"rl": "Round 3", "r": 3, "u": "https://drive.google.com/file/d/1qQxVdkMGTSOEarZDAHEer2H6vFN-ALis/view","q":[
 {"i":71439,"s":"ess","f":"MC","qt":"bonus","n":5,"q":"Which way do isotherms generally trend?","a":{"t":"East to West","l":"X"},"c":{"W":"West to East","X":"East to West","Y":"North to South","Z":"South to North"},"x":"West to East and East to West describe the same line, so two choices are correct"}
 ]},
+{"rl": "Round 4", "r": 4, "u": "https://drive.google.com/file/d/1AY9YnvxNv27fK1XSFNymLcXe3ZtEWfy1/view","q":[
+{"i":126649,"qt":"tossup","n":7,"s":"chem","f":"MC","q":"Which of these elements has the highest electronegativity?","c":{"W":"nitrogen","X":"oxygen","Y":"sulfur","Z":"chlorine"},"a":{"t":"oxygen","l":"X"},"x":"Also asked in scibowl.com Submissions, where it is played (question 119183)"}
+]},
 {"rl": "Round 4", "r": 4, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%204.pdf","q":[
 {"i":55600,"s":"phys","f":"SA","qt":"bonus","n":11,"q":"Question Type Your bonus question goes here.","a":{"t":"The correct answer"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
