@@ -72,7 +72,7 @@ for (const t of sources) {
       if (haveKeys.has(k)) continue;
       const w = words(p.q);
       if (haveWords.some((h) => similarity(w, h.w) >= 0.6 || covers(h.w, w) || similarity(w, h.wc) >= 0.6)) continue;
-      left.push({ u, qt: p.qt, n: p.n, q: p.q, a: p.a && p.a.t, c: p.c });
+      left.push({ u, qt: p.qt, n: p.n, s: p.s, f: p.f, q: p.q, a: p.a && p.a.t, l: p.a && p.a.l, c: p.c });
     }
   }
   if (left.length) {
