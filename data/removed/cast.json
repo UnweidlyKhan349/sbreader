@@ -12,6 +12,7 @@
 {"i":123265,"qt":"bonus","n":17,"s":"chem","f":"SA","q":"A rigid cylinder fitted with a piston is filled with 0.1 moles of carbon dioxide and 0.1 moles of dry ice with negligible volume at 1 atmosphere. The piston is then lifted such that the volume inside the cylinder is quadrupled. What is the new pressure inside of the cylinder, in atmospheres?","a":{"t":"0.5"},"x":"Also asked in Lexscibowl 2021, where it is played (question 11985)"}
 ]},
 {"rl": "Round 5", "r": 5, "u": "https://lebot.djiang.xyz/packets/Cast/Round%205.pdf","q":[
+{"i":124953,"qt":"tossup","n":4,"s":"chem","f":"MC","q":"Which of the following solutions will show a positive deviation from Raoult's Law?","c":{"W":"Chloroform and acetone","X":"Water and acetone","Y":"Ethanol and acetone","Z":"Benzene and acetone"},"a":{"t":"Benzene and acetone","l":"Z"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":123266,"qt":"bonus","n":9,"s":"bio","f":"SA","q":"What term is used to describe the structures formed by sedimentary rocks and the evolutionary ancestor of chloroplasts?","a":{"t":"STROMATOLITES"},"x":"Also asked in Lexscibowl 2021, where it is played (question 12012)"},
 {"i":123267,"qt":"tossup","n":21,"s":"bio","f":"SA","q":"What class of mollusks have a modified muscular foot so that it is on the same side as their stomach?","a":{"t":"GASTROPODA","ac":["SNAILS","gastropods","gastropod"]},"x":"Also asked in Lexscibowl 2021, where it is played (question 12034)"}
 ]},

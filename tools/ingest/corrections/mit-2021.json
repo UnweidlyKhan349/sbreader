@@ -9,7 +9,10 @@
 {"i":14410,"m":6},
 {"i":14411,"m":7,"set":{"a.ac":["ethanal"]}},
 {"i":14412,"m":8},
-{"i":14413,"m":9},
+{"i":14413,"m":9}],
+[
+{"i":70871,"m":10,"set":{"s":"bio","q":"The Tannenbaum group at MIT studies nitrogencontaining small molecules such as nitric oxide and their effects on biological systems. Which of the following effects can be caused by nitric oxide?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":14415,"m":11,"set":{"s":"bio"}},
 {"i":14416,"m":12},
 {"i":14417,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -44,6 +47,8 @@
 {"i":14446,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14447,"m":43},
 {"i":14448,"m":44}],
+[
+{"i":70873,"m":45}],
 [
 {"i":14450,"m":0},
 {"i":14451,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -104,7 +109,10 @@
 {"i":14505,"m":9,"set":{"s":"phys","q":"The Van Voorhis group at MIT is currently studying methods to harness solar energy using semiconductors. By name or number, identify all of the following three statements which are true about semiconductors: 1) The valence band and conduction band do not intersect on an undoped semiconductor. 2) Elemental silicon is a semiconductor. 3) Doping a semiconductor will result in a change in the Fermi energy"}},
 {"i":14506,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14507,"m":11},
-{"i":14508,"m":12},
+{"i":14508,"m":12}],
+[
+{"i":70878,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":14510,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":8,"q":"What is the name of the most general process for evaluating the mutagenic potential of certain chemicals through the use of a histidine medium?","a":true,"a.t":"Ames Test","a.ac":["Ames","Ames assay"],"pg":5},"order":["s","f","qt","n","q","a","pg"]},
 {"i":14511,"m":15,"set":{"a.ac":["3' addition and 3' removal"]}},
 {"i":14512,"m":16,"set":{"a.ac":["Reissner-Nordstrom","reissner nordstrom","RN metric"]}},
@@ -119,6 +127,7 @@
 {"i":14521,"m":25},
 {"i":14522,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14523,"m":27,"set":{"q":"What is the karyotyping technique for visualizing chromosomes called in which heterochromatin appears darker and euchromatin appears lighter?"}},
+{"i":51626,"m":28,"set":{"f":"SA","a.t":"2 and 3"}},
 {"i":14524,"m":29,"set":{"a.ac":["21-centimeter","hydrogen 21-centimeter line","H1 line","21 cm line","21 cm","HI line"]}},
 {"i":14525,"m":30,"set":{"q":"N-heterocyclic carbenes can be formed by deproto-nating a derivative of what 5-membered heterocycle?"}},
 {"i":14526,"m":31,"set":{"q":"By name or number, identify all of the following three statements which are true of N-heterocyclic carbenes: 1) The carbon is formally sp^2 hybridized 2) The carbene is a singlet carbene 3) Lone pairs from the nitrogen donate into the empty p orbital of the carbon atom"}},
@@ -132,16 +141,25 @@
 {"i":14534,"m":39,"set":{"c.X":"SUMOylation"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14535,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14536,"m":41,"set":{"q":"Singlet oxygen can undergo cycloaddition with dienes to create what new functional group?"}},
-{"i":14537,"m":42},
+{"i":14537,"m":42}],
+[
+{"i":70881,"m":43,"set":{"q":"What is the derivative in x of the function x^(1/lnx), for positive real x?"}}],
+[
 {"i":14539,"m":44},
 {"i":14540,"m":45}],
 [
 {"i":14541,"m":0},
 {"i":14542,"m":1},
-{"i":14543,"m":2,"set":{"s":"ess","q":"Researchers in the Kavli Institute at MIT are studying metal-poor halo stars in ultra faint dwarf galaxies. In particular, they are approximating the amount of metal-poor halo stars formed from what type of high energy neutron capture responsible for roughly fifty percent of heavy element formation?","a.t":"r -process"}},
+{"i":14543,"m":2,"set":{"s":"ess","q":"Researchers in the Kavli Institute at MIT are studying metal-poor halo stars in ultra faint dwarf galaxies. In particular, they are approximating the amount of metal-poor halo stars formed from what type of high energy neutron capture responsible for roughly fifty percent of heavy element formation?","a.t":"r -process"}}],
+[
+{"i":70882,"m":3,"set":{"s":"ess"}}],
+[
 {"i":14545,"m":4,"set":{"a.ac":["Intestinal Crypts","intestinal glands"]}},
 {"i":14546,"m":5},
-{"i":14547,"m":6,"set":{"q":"Suppose that the eccentricity of a conic section with equation y^2 = ax^2 + bx + c is 0.75. Which of the following inequalities must be true?","c.Y":"c > √a/b","c.Z":"a^2 > 2bc"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":14547,"m":6,"set":{"q":"Suppose that the eccentricity of a conic section with equation y^2 = ax^2 + bx + c is 0.75. Which of the following inequalities must be true?","c.Y":"c > √a/b","c.Z":"a^2 > 2bc"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70883,"m":7,"set":{"q":"The solutions to the equation x^4 + x^3 + x + 1 = 0 are graphed on the complex plane. What is the area of the convex polygon bounded by those points?","c.W":"√3/4","c.X":"√3/2","c.Y":"3√3/4","c.Z":"√3","a.t":"3√3/4"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":14549,"m":8,"set":{"c.X":"The carbon-silicon sigma bonding orbital can interact with the empty carbo-cation p orbital in a hyperconjugation interaction","a.t":"The carbon-silicon sigma bonding orbital can interact with the empty carbo-cation p orbital in a hyperconjugation interaction"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14550,"m":9},
 {"i":14551,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -173,7 +191,10 @@
 {"i":14577,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14578,"m":37},
 {"i":14579,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":14580,"m":39,"set":{"q":"By name or number, rank the following three chemicals from least to greatest oxygen-oxygen bond length: 1) Sodium peroxide 2) Hydrogen peroxide 3) Dioxygen difluoride","a.t":"3,2,1"}},
+{"i":14580,"m":39,"set":{"q":"By name or number, rank the following three chemicals from least to greatest oxygen-oxygen bond length: 1) Sodium peroxide 2) Hydrogen peroxide 3) Dioxygen difluoride","a.t":"3,2,1"}}],
+[
+{"i":70884,"m":40,"set":{"q":"What is the transpose of the following matrix product: AT B T C","a.t":"C T BA","a.ac":["C transpose B A"]}}],
+[
 {"i":14582,"m":41,"set":{"q":"What is the definite integral of the fraction with numerator sin(x) dx and denominator 1 + cos(x) from 0 to π/2?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14583,"m":42,"set":{"a.ac":["azidothymidine","zidovudine","ZDV"]}},
 {"i":14584,"m":43,"set":{"a.t":"1,2,3"}},
@@ -197,6 +218,7 @@
 {"i":14601,"m":14,"set":{"q":"The mutations D10A and H840A affect which two domains in Streptococcus pyogenes Cas9, respectively?"}},
 {"i":14602,"m":15,"set":{"q":"By name or number, identify all of the following three statements about KRAB domains that are true: 1) Transcription factors with a KRAB domain generally repress RNA polymerase activity 2) Transcription factors with a KRAB domain generally promote RNA polymerase activity 3) KRAB is often used alongside CRISPR technology to further modulate transcription"}},
 {"i":14603,"m":16},
+{"i":96049,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":9,"q":"Evaluate the integral from negative infinity to infinity of e^(−(x^2 + 8x + 9)) dx.","a":true,"a.t":"e^7 √π","a.ac":["√π e^7","e^7 · √π"],"pg":18},"order":["s","f","qt","n","q","a","pg"]},
 {"i":14605,"m":18},
 {"i":14606,"m":19,"set":{"q":"Which of the following types of volcanic eruptions occurs when seawater enters the magma chamber and causes a steam explosion?","c.W":"Plinian","c.X":"Phreatic","c.Y":"Surtseyan","c.Z":"Strombolian"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14607,"m":20,"set":{"q":"Because of Jahn-Teller distortion, hexaaquacopper (II) exhibits tetragonal elongation. In such a complex, what is the highest energy d orbital?","a.t":"d_(x^2 − y^2)","a.ac":["d(x2-y2)"]}},
@@ -216,7 +238,10 @@
 {"i":14622,"m":35},
 {"i":14623,"m":36,"set":{"q":"What is the name given to the type of scattering which produces the Sunyaev-Zeldovich effect?"}},
 {"i":14624,"m":37,"set":{"a.ac":["Appleton-Barnett Layer","F region"]}},
-{"i":14625,"m":38,"set":{"a.ac":["CH"]}},
+{"i":14625,"m":38,"set":{"a.ac":["CH"]}}],
+[
+{"i":70888,"m":39}],
+[
 {"i":14627,"m":40,"set":{"a.t":"The p orbital sigma bonding set interacts with the s orbital sigma bonding set which causes further mixing"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14628,"m":41},
 {"i":14629,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -241,9 +266,17 @@
 {"i":14647,"m":14,"set":{"q":"Which of the following statements is true of endothermic reactions?","a.t":"The energy released by the bonds forming is less than the energy consumed by the bonds breaking."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14648,"m":15},
 {"i":14649,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":14650,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":14653,"m":20,"set":{"a.ac":["3/9"]}},
+{"i":14650,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70890,"m":18,"set":{"s":"bio","q":"The Lauffenburger group at MIT is studying receptormediated cell signaling. Which of the following molecules is NOT a ligand for a cell surface receptor?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70891,"m":19,"set":{"s":"bio","q":"The Grodzinsky group at MIT is studying cytokineinduced inflammation. Which of the following cytokines does NOT upregulate the inflammatory pathway?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
+{"i":14653,"m":20,"set":{"a.ac":["3/9"]}}],
+[
+{"i":70892,"m":21,"set":{"q":"What are all the horizontal and vertical asymptotes of the following function over the real numbers: f(x) = (x^3 − 5x^2 + 4)/(x^2 − 1)"}}],
+[
 {"i":14655,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":96427,"m":23},
 {"i":14657,"m":24},
 {"i":14658,"m":25},
 {"i":14659,"m":26},
@@ -266,6 +299,10 @@
 {"i":14676,"m":43},
 {"i":14677,"m":44,"set":{"q":"If log_2 x = 17, then what is log_x 4?"}}],
 [
+{"i":70895,"m":45,"set":{"q":"What is the shortest distance between the circle x^2 +y^2 = 4 and the line 3x + 4y = 13?"}}],
+[
+{"i":125551,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":24,"q":"If log_2 x = 17, then what is log_x 4?","a":true,"a.t":"2/17"},"order":["qt","n","s","f","q","a"]}],
+[
 {"i":14679,"m":0},
 {"i":14680,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14681,"m":2},
@@ -273,7 +310,10 @@
 {"i":14683,"m":4,"set":{"s":"bio","q":"The Lamason group at MIT studies the life cycle of Listeria monocytogenes, which causes listeriosis after consumption of contaminated foods. This bacterium, though capable of surviving in the absence or presence of oxygen, prefers aerobic respiration, and is termed what kind of anaerobe?"}},
 {"i":14684,"m":5,"set":{"s":"bio","q":"The Lamason group at MIT studies the intracellular life cycle of Rickettsia parkeri, a small bacterium whose genus causes many human diseases. Which of the following diseases is NOT caused by rickettsias?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14685,"m":6},
-{"i":14686,"m":7},
+{"i":14686,"m":7}],
+[
+{"i":70896,"m":8,"set":{"q":"Magnetite has chemical formula Fe3O4. In one formula unit of magnetite, how many iron II ions are there?"}}],
+[
 {"i":14688,"m":9,"set":{"q":"By name or number, identify all of the following statements which are true of the anion [FeO4]^(2-): 1) It is a strong oxidizing agent. 2) It is only stable in acidic conditions 3) The oxidation state of iron in this compound is +6."}},
 {"i":14689,"m":10},
 {"i":14690,"m":11,"set":{"a.t":"6 and 6√2"}},
@@ -317,16 +357,23 @@
 {"i":14727,"m":2,"set":{"a.ac":["statement 3"]}},
 {"i":14728,"m":3,"set":{"a.t":"3,2,1"}},
 {"i":14729,"m":4,"set":{"s":"ess"}},
+{"i":51623,"m":5,"set":{"s":"ess","f":"SA","a.ac":["ITCZ","doldrums"]}},
 {"i":14730,"m":6,"set":{"q":"Express the following quantity as a single logarithm in base 10: 2 + log_10 3 + 3 log_10 5.","a.t":"log_10(37500)"}},
 {"i":14731,"m":7},
 {"i":14732,"m":8,"set":{"a.ac":["atria and ventricles oxygen-poor"]}},
 {"i":14733,"m":9,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":14734,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":14734,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70900,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":14736,"m":12},
 {"i":14737,"m":13},
 {"i":14738,"m":14},
 {"i":14739,"m":15,"set":{"a.t":"3,2,1"}},
-{"i":14740,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":14740,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70901,"m":431,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":14742,"m":18,"set":{"s":"bio","q":"The Li group at MIT takes a quantitative approach to studying cell biology. In order to determine the position of a specific complex on mRNA, they use the antibotic Puromycin to halt translation. What intracellular complex does Puromycin inhibit?"}},
 {"i":14743,"m":19,"set":{"s":"bio","a.ac":["transcriptional initiation","transcription initiation","initiation of transcription"]}},
 {"i":14744,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -368,7 +415,10 @@
 {"i":14779,"m":9,"set":{"s":"phys"}},
 {"i":14780,"m":10},
 {"i":14781,"m":11,"set":{"c.W":"10^-7 m","c.X":"10^-5 m","c.Y":"10^-3 m","c.Z":"10^-1 m","a.t":"10^-3 m"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":14782,"m":12},
+{"i":14782,"m":12}],
+[
+{"i":70902,"m":13,"set":{"q":"In the expansion the polynomial (x + 2y)^4, what is the sum of all the coefficients?"}}],
+[
 {"i":14784,"m":14,"set":{"q":"An observer is listening to a sound coming from a car at a fixed frequency. By name or number, rank the following three scenarios in order of smallest to largest frequency heard by the observer: 1) Stationary observer with a car moving away from observer at velocity v. 2) Stationary car with an observer moving towards car at velocity v. 3) Observer moving away from car at velocity v with a car moving away from observer at velocity v ′.","a.t":"3,1,2"}},
 {"i":14785,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14786,"m":16,"set":{"s":"phys","q":"The Bawendi group has previously investigated fluorescent imaging with the dye indocyanine green. The dye emits light at 950 nm. Where does the emitted light lie on the electromagnetic spectrum?"}},
@@ -377,7 +427,10 @@
 {"i":14789,"m":19,"set":{"q":"Hubble’s Law relates which of the following two factors?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14790,"m":20,"set":{"q":"Emily mixes together a solution of copper (II) nitrate and potassium iodide, and notices a solid forming. What is the chemical formula of this solid?"}},
 {"i":14791,"m":21,"set":{"q":"Emily now mixes together a solution of copper (II) nitrate and potassium iodide. She notices a solid forming along with the solution turning brown. What is the stoichiometric ratio between the solid and the species responsible for the brown color?"}},
-{"i":14792,"m":22,"set":{"c.W":"CD4+ T cell","c.X":"CD8+ T cell","c.Y":"CD19+ B cell","c.Z":"CD15+ neutrophils","a.t":"CD15+ neutrophils"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":14792,"m":22,"set":{"c.W":"CD4+ T cell","c.X":"CD8+ T cell","c.Y":"CD19+ B cell","c.Z":"CD15+ neutrophils","a.t":"CD15+ neutrophils"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70904,"m":23,"set":{"q":"How many heavy chains does the most common multimeric form of an IgM antibody possess?"}}],
+[
 {"i":14794,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14795,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14796,"m":26},
@@ -398,13 +451,21 @@
 {"i":14811,"m":41,"set":{"a.t":"(√5/3)c","a.ac":["√5/3"]}},
 {"i":14812,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14813,"m":43},
+{"i":51624,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14814,"m":45}],
 [
 {"i":14815,"m":0},
 {"i":14816,"m":1,"set":{"q":"By name or number, identify all of the following four compounds that would result in increased rates of glycolysis at concentrations higher than normal: 1) AMP 2) Fructose-2,6-bisphosphate 3) Glucagon 4) Glucose-6-phosphate","a.ac":["AMP and fructose-2,6-bisphosphate"]}},
-{"i":14817,"m":2,"set":{"s":"bio","a.ac":["small interfering RNAs","si RNA"]}},
+{"i":14817,"m":2,"set":{"s":"bio","a.ac":["small interfering RNAs","si RNA"]}}],
+[
+{"i":70906,"m":3,"set":{"s":"bio","q":"The Bartel group produced a model for how microRNAs can act cooperatively to enhance gene silencing. Cooperative binding between proteins is often quantified using a Hill Coefficient. What values for a Hill coefficient indicate cooperative binding?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":14819,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":14820,"m":5,"set":{"q":"Fuming sulfuric acid consists of a concentrated solution of sulfur trioxide gas in sulfuric acid. What is the chemical formula of the predominant sulfur containing species in fuming sulfuric acid?","a.ac":["pyrosulfuric acid","disulfuric acid"]}},
+{"i":14820,"m":5,"set":{"q":"Fuming sulfuric acid consists of a concentrated solution of sulfur trioxide gas in sulfuric acid. What is the chemical formula of the predominant sulfur containing species in fuming sulfuric acid?","a.ac":["pyrosulfuric acid","disulfuric acid"]}}],
+[
+{"i":70907,"m":6,"set":{"q":"How many real roots does the polynomial x^3 + 7x + 2 have?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70908,"m":7,"set":{"q":"What is the average value of the function f(x) = sin^2(x) cos^2(x) on the interval between x = 0 and x = π?"}}],
+[
 {"i":14823,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14824,"m":9},
 {"i":14825,"m":10},
@@ -460,7 +521,10 @@
 {"i":14874,"m":13},
 {"i":14875,"m":14,"set":{"s":"bio"}},
 {"i":14876,"m":15,"set":{"s":"chem","a.t":"Porphyrin","a.ac":["POR-ferr-in"]}},
-{"i":14877,"m":16},
+{"i":14877,"m":16}],
+[
+{"i":70909,"m":17}],
+[
 {"i":14879,"m":18,"set":{"a.t":"1 / 4 degree","a.ac":["1/4"]}},
 {"i":14880,"m":19},
 {"i":14881,"m":20,"set":{"q":"Untranslated regions, or UTRs, of mRNAs are important in which of the following processes?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -468,7 +532,10 @@
 {"i":14883,"m":22},
 {"i":14884,"m":23,"set":{"a.t":"2√5 meters per seccond"}},
 {"i":14885,"m":24,"set":{"s":"phys"}},
-{"i":14886,"m":25,"set":{"s":"ess","q":"Scientists at MIT used the Wallace Observatory to observe the transit of Mercury. Mercury has the unique property that it is in a spin-orbit resonance with the sun. Which of the following equals the ratio of Mercury’s rotational period to its period of revolution?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":14886,"m":25,"set":{"s":"ess","q":"Scientists at MIT used the Wallace Observatory to observe the transit of Mercury. Mercury has the unique property that it is in a spin-orbit resonance with the sun. Which of the following equals the ratio of Mercury’s rotational period to its period of revolution?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70910,"m":26,"set":{"q":"Which of the following numbers does not divide 3^12 −2^12?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":14888,"m":27},
 {"i":14889,"m":28,"set":{"a.ac":["tropic hormone"]}},
 {"i":14890,"m":29},
@@ -477,7 +544,10 @@
 {"i":14893,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14894,"m":33},
 {"i":14895,"m":34,"set":{"a.t":"5/2"}},
-{"i":14896,"m":35,"set":{"q":"What is the molecular geometry of the central iodine atom in I3^-?"}},
+{"i":14896,"m":35,"set":{"q":"What is the molecular geometry of the central iodine atom in I3^-?"}}],
+[
+{"i":70911,"m":36,"set":{"c.W":"8ĵ","c.X":"−5ĵ","c.Y":"4î","c.Z":"−9î","a.t":"8ĵ"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":14898,"m":37,"set":{"q":"A mass on a spring undergoing simple harmonic oscillation has a maximum displacement of 1.6 meters from equilibrium and a period of 4 seconds. To the nearest meter per second squared, what is the maximum magnitude of the acceleration experienced by the mass?"}},
 {"i":14899,"m":38,"set":{"c.W":"Parenchyma","c.X":"Collenchyma","c.Z":"Sclerenchyma"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14900,"m":39,"set":{"a.ac":["960 individuals"]}},
@@ -528,7 +598,10 @@
 {"i":14944,"m":37,"set":{"a.ac":["Forbes bands"]}},
 {"i":14945,"m":38,"set":{"a.rj":["osteocytes or osteoclasts"]}},
 {"i":14946,"m":39,"set":{"c.X":"Progesterone","c.Z":"Androsterone"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":14947,"m":40,"set":{"a.ac":["kelvin-stokes theorem"]}},
+{"i":14947,"m":40,"set":{"a.ac":["kelvin-stokes theorem"]}}],
+[
+{"i":70913,"m":41,"set":{"q":"What is the integral of the flux of the vector field xî+y ĵ+z k̂ out of a sphere centered at the origin of radius 2?"}}],
+[
 {"i":14949,"m":42,"set":{"a.t":"The standard reduction potential at pH 7 is higher than the standard reduction potential at pH 14"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14950,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14951,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -558,6 +631,7 @@
 {"i":14974,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14975,"m":22,"set":{"q":"In an interrupted mating experiment, conjugation between an Hfr bacterial cell and an F-bacterial cell is allowed to occur for a limited time. What are the most probable resulting strains of the two cells, respectively?","c.X":"Hfr and F+","c.Z":"F+ and F-"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14976,"m":23},
+{"i":51625,"m":24,"set":{"f":"SA","q":"By name or number, order the following three steps in a Western blot in order of occurrence: 1) Blocking with milk 2) Incubation with secondary antibody 3) Ponceau stain"}},
 {"i":14977,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14978,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14979,"m":27},
@@ -574,57 +648,10 @@
 {"i":14991,"m":39,"set":{"q":"According to the Eddington Approximation, which of the following is closest to the optical depth of the photosphere?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14992,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14993,"m":41,"set":{"c.Z":"Octahedral complexes with three bidentate ligands will display optical isomerism","a.t":"Octahedral complexes with three bidentate ligands will display optical isomerism"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":14994,"m":42,"set":{"q":"Which of the following probability distributions is positively skewed?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":14996,"m":44,"set":{"a.t":"6,000 pascals"}},
-{"i":14997,"m":45}],
-[
-{"i":51623,"m":5,"set":{"s":"ess","f":"SA","a.ac":["ITCZ","doldrums"]}}],
-[
-{"i":51624,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":51625,"m":24,"set":{"f":"SA","q":"By name or number, order the following three steps in a Western blot in order of occurrence: 1) Blocking with milk 2) Incubation with secondary antibody 3) Ponceau stain"}}],
-[
-{"i":51626,"m":28,"set":{"f":"SA","a.t":"2 and 3"}}],
-[
-{"i":70871,"m":10,"set":{"s":"bio","q":"The Tannenbaum group at MIT studies nitrogencontaining small molecules such as nitric oxide and their effects on biological systems. Which of the following effects can be caused by nitric oxide?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70873,"m":45}],
-[
-{"i":70878,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70881,"m":43,"set":{"q":"What is the derivative in x of the function x^(1/lnx), for positive real x?"}}],
-[
-{"i":70882,"m":3,"set":{"s":"ess"}},
-{"i":70883,"m":7,"set":{"q":"The solutions to the equation x^4 + x^3 + x + 1 = 0 are graphed on the complex plane. What is the area of the convex polygon bounded by those points?","c.W":"√3/4","c.X":"√3/2","c.Y":"3√3/4","c.Z":"√3","a.t":"3√3/4"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70884,"m":40,"set":{"q":"What is the transpose of the following matrix product: AT B T C","a.t":"C T BA","a.ac":["C transpose B A"]}}],
-[
-{"i":70888,"m":39}],
-[
-{"i":70890,"m":18,"set":{"s":"bio","q":"The Lauffenburger group at MIT is studying receptormediated cell signaling. Which of the following molecules is NOT a ligand for a cell surface receptor?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70891,"m":19,"set":{"s":"bio","q":"The Grodzinsky group at MIT is studying cytokineinduced inflammation. Which of the following cytokines does NOT upregulate the inflammatory pathway?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70892,"m":21,"set":{"q":"What are all the horizontal and vertical asymptotes of the following function over the real numbers: f(x) = (x^3 − 5x^2 + 4)/(x^2 − 1)"}},
-{"i":70895,"m":45,"set":{"q":"What is the shortest distance between the circle x^2 +y^2 = 4 and the line 3x + 4y = 13?"}}],
-[
-{"i":70896,"m":8,"set":{"q":"Magnetite has chemical formula Fe3O4. In one formula unit of magnetite, how many iron II ions are there?"}}],
-[
-{"i":70900,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":70901,"m":431,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":70902,"m":13,"set":{"q":"In the expansion the polynomial (x + 2y)^4, what is the sum of all the coefficients?"}},
-{"i":70904,"m":23,"set":{"q":"How many heavy chains does the most common multimeric form of an IgM antibody possess?"}}],
-[
-{"i":70906,"m":3,"set":{"s":"bio","q":"The Bartel group produced a model for how microRNAs can act cooperatively to enhance gene silencing. Cooperative binding between proteins is often quantified using a Hill Coefficient. What values for a Hill coefficient indicate cooperative binding?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70907,"m":6,"set":{"q":"How many real roots does the polynomial x^3 + 7x + 2 have?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70908,"m":7,"set":{"q":"What is the average value of the function f(x) = sin^2(x) cos^2(x) on the interval between x = 0 and x = π?"}}],
-[
-{"i":70909,"m":17},
-{"i":70910,"m":26,"set":{"q":"Which of the following numbers does not divide 3^12 −2^12?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70911,"m":36,"set":{"c.W":"8ĵ","c.X":"−5ĵ","c.Y":"4î","c.Z":"−9î","a.t":"8ĵ"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":70913,"m":41,"set":{"q":"What is the integral of the flux of the vector field xî+y ĵ+z k̂ out of a sphere centered at the origin of radius 2?"}}],
+{"i":14994,"m":42,"set":{"q":"Which of the following probability distributions is positively skewed?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":70917,"m":43}],
 [
-{"i":96049,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":9,"q":"Evaluate the integral from negative infinity to infinity of e^(−(x^2 + 8x + 9)) dx.","a":true,"a.t":"e^7 √π","a.ac":["√π e^7","e^7 · √π"],"pg":18},"order":["s","f","qt","n","q","a","pg"]}],
-[
-{"i":96427,"m":23}]
+{"i":14996,"m":44,"set":{"a.t":"6,000 pascals"}},
+{"i":14997,"m":45}]
 ]

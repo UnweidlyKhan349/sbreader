@@ -24,7 +24,8 @@
 {"i":96092,"s":"bio","f":"MC","qt":"tossup","n":8,"q":"What enzyme is responsible for adding new bases to DNA in the 5’ to 3’ direction?","c":{"W":"RNA polymerase","X":"DNA helicase","Y":"DNA polymerase","Z":"DNA ligase"},"a":{"t":"DNA polymerase","l":"Y"}},
 {"i":96093,"s":"bio","f":"MC","qt":"tossup","n":9,"q":"Which of the following taxonomic groupings is most specific?","c":{"W":"Domain","X":"Class","Y":"Order","Z":"Phylum"},"a":{"t":"Order","l":"Y"}},
 {"i":96094,"s":"bio","f":"MC","qt":"tossup","n":10,"q":"Which of the following would not be classified under Eukarya?","c":{"W":"Green algae","X":"Diatoms","Y":"Plants","Z":"Chlamydia"},"a":{"t":"Chlamydia","l":"Z"}},
-{"i":96095,"s":"bio","f":"SA","qt":"tossup","n":11,"q":"What is the name of the response plants have to the relative lengths of light and darkness?","a":{"t":"PHOTOPERIODISM"}}]},
+{"i":96095,"s":"bio","f":"SA","qt":"tossup","n":11,"q":"What is the name of the response plants have to the relative lengths of light and darkness?","a":{"t":"PHOTOPERIODISM"}},
+{"i":125552,"qt":"tossup","n":12,"s":"bio","f":"MC","q":"What plant hormone is responsible for the inhibition of plant growth and leaf senescence?","c":{"W":"Auxin","X":"Ethylene","Y":"abscisic acid","Z":"cytokinins"},"a":{"t":"abscisic acid","l":"Y"}}]},
 {"rl":"Earth and Space Science","r":null,"u":"https://drive.google.com/file/d/1X7joXlVyFXDZav9p-0eU8uqOf9bY7nsK/view","q":[
 {"i":96096,"s":"ess","f":"SA","qt":"tossup","n":1,"q":"By name or number, order the following 4 minerals from first to last to crystallize in magma: 1) Amphibole; 2) Biotite; 3) Olivine; 4) Quartz","a":{"t":"3, 1, 2, 4","ac":["OLIVINE, AMPHIBOLE, BIOTITE, QUARTZ"]}},
 {"i":96097,"s":"ess","f":"SA","qt":"tossup","n":2,"q":"What is the minimum number of seismometers needed to locate the epicenter of an earthquake?","a":{"t":"3","ac":["THREE"]}},

@@ -14,7 +14,8 @@
 {"rl": "NWI2 DE6", "r": 9, "u": "https://lebot.djiang.xyz/packets/NWI-2025/NWI2%20DE6.pdf","q":[
 {"i":52453,"s":"math","f":"SA","qt":"tossup","n":3,"q":"If 68x^2 has 90 factors, how many factors does 136x^3 have?","a":{"t":"224"},"pg":2,"x":"Not enough information: x could be 3^7 giving 176 or 75 giving 224, so the answer is not unique"},
 {"i":52466,"s":"ess","f":"MC","qt":"bonus","n":9,"q":"Which of the following minerals does NOT commonly form a dodecahedral habit?","a":{"t":"Halite","l":"Y"},"c":{"W":"Almandine garnet","X":"Galena","Y":"Halite","Z":"Pyrite"},"pg":5,"x":"Galena and halite are both cubic, so two choices (X and Y) are correct"},
-{"i":52476,"s":"energy","f":"MC","qt":"bonus","n":14,"q":"Which of the following countries is the largest producer of nuclear power?","a":{"t":"The United States of America","l":"W"},"c":{"W":"The United States of America","X":"Russia","Y":"France","Z":"North Korea"},"pg":7,"x":"Dated: the answer has changed or may change"}
+{"i":52476,"s":"energy","f":"MC","qt":"bonus","n":14,"q":"Which of the following countries is the largest producer of nuclear power?","a":{"t":"The United States of America","l":"W"},"c":{"W":"The United States of America","X":"Russia","Y":"France","Z":"North Korea"},"pg":7,"x":"Dated: the answer has changed or may change"},
+{"i":125650,"qt":"tossup","n":18,"s":"math","f":"SA","q":"∫ (4x^2 + 3)/x dx","a":{"t":"2x^2 + 3 ln|x| + C"},"x":"Unreadable after conversion"}
 ]},
 {"rl": "NWI2 DE7", "r": 10, "u": "https://lebot.djiang.xyz/packets/NWI-2025/NWI2%20DE7.pdf","q":[
 {"i":52504,"s":"math","f":"SA","qt":"bonus","n":9,"q":"Solve the following equation for all values between 0 and 2π: 3cos(2x) + 9sin(x/2) − 3 = 0","a":{"t":"x= 0, 2π, π/3, 5π/3"},"pg":5,"x":"Equation factors to sin(x/2)(2s-1)(4s^2+2s-3)=0, which gives two more solutions near 1.419 and 4.865"}

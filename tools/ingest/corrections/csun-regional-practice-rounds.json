@@ -12,7 +12,8 @@
 {"i":118070,"m":47,"set":{"q":"Which of the following terms refers to a material that slows the speed of neutrons?","c":true,"c.W":"retarder","c.X":"moderator","c.Y":"buffer","c.Z":"bottleneck","a.t":"moderator","a.l":"X"}}],
 [
 {"i":118071,"m":6,"set":{"q":"In cell division, the phase following the metaphase is:","c":true,"c.W":"prophase","c.X":"anaphase","c.Y":"telophase","c.Z":"extophase","a.t":"anaphase","a.l":"X"}},
-{"i":118072,"m":34,"set":{"q":"In geological studies, arkose gets its reddish color from which of the following minerals?","c":true,"c.W":"orthoclase","c.X":"calcite","c.Y":"aragonite","c.Z":"quartz","a.t":"orthoclase","a.l":"W"}}],
+{"i":118072,"m":34,"set":{"q":"In geological studies, arkose gets its reddish color from which of the following minerals?","c":true,"c.W":"orthoclase","c.X":"calcite","c.Y":"aragonite","c.Z":"quartz","a.t":"orthoclase","a.l":"W"}},
+{"i":124999,"m":42,"set":{"q":"In which of the following is the \"octet rule\" violated?","c":true,"c.W":"carbon dioxide","c.X":"ammonium ion","c.Y":"sulfate ion","c.Z":"nitrogen dioxide","a.t":"nitrogen dioxide","a.l":"Z"},"order":["qt","n","s","f","q","c","a"]}],
 [
 {"i":118073,"m":16,"set":{"q":"How is the atmospheric pressure of Mars as compared to the atmospheric pressure of the earth?","c":true,"c.W":"about the same as the earth's","c.X":"about 1/10th that of the earth's","c.Y":"about 1/200th that of the earth's","c.Z":"half as much as that of the earth's","a.t":"about 1/200th that of the earth's","a.l":"Y"}},
 {"i":118074,"m":21,"set":{"a.t":"C10H8"}},

@@ -64,7 +64,8 @@
 ]},
 {"rl": "Constantine Round", "r": null, "u": "https://lebot.djiang.xyz/packets/random/Constantine%20Round.pdf","q":[
 {"i":34211,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"Calcium carbide reacts with water to form calcium hydroxide and what gas?","a":{"t":"Ethyne","ac":["acetylene"]},"pg":1,"x":"Also asked in NCB 2026, where it is played (question 44070)"},
-{"i":85922,"s":"ess","f":"MC","qt":"tossup","n":5,"q":"Which of the following locations could be a site of intraplate volcanism?","a":{"t":"Yellowstone","l":"W"},"c":{"W":"Yellowstone","X":"Hawaii","Y":"East African rift","Z":"Andes Mountains"},"pg":3,"x":"Yellowstone, Hawaii and the East African rift are all intraplate settings, so more than one choice is correct"}
+{"i":85922,"s":"ess","f":"MC","qt":"tossup","n":5,"q":"Which of the following locations could be a site of intraplate volcanism?","a":{"t":"Yellowstone","l":"W"},"c":{"W":"Yellowstone","X":"Hawaii","Y":"East African rift","Z":"Andes Mountains"},"pg":3,"x":"Yellowstone, Hawaii and the East African rift are all intraplate settings, so more than one choice is correct"},
+{"i":125657,"qt":"bonus","n":5,"s":"ess","f":"SA","q":"What is the name for the region on the HR diagram where Cepheid and RR Lyrae variable stars lie?","a":{"t":"INSTABILITY STRIP","ac":["cepheid instability strip"]},"x":"Also asked in ISBL 2024, where it is played (question 48627)"}
 ]},
 {"rl": "NoHo Packet", "r": null, "u": "https://lebot.djiang.xyz/packets/random/NoHo%20Packet.pdf","q":[
 {"i":34592,"s":"ess","f":"SA","qt":"tossup","n":17,"q":"What emission line in the radio wavelength is used to observe clouds of interstellar gas of neutral hydrogen?","a":{"t":"21 cm","ac":["hydrogen line"]},"pg":5,"x":"Also asked in ICSBT 2025, where it is played (question 9912)"},

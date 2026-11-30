@@ -1,6 +1,7 @@
 [
 [
 {"i":41651,"m":0},
+{"i":96053,"m":1,"set":{"q":"A newly discovered planet has a mass that is 5 times that of the Earth, but with a radius that is 20 times larger. Giving your answer in terms of v_e, the escape velocity of Earth, what would be the escape velocity of that planet?","a.t":"v_e/2","a.ac":["1/2 v_e","HALF OF v_e"]}},
 {"i":41653,"m":2,"set":{"a.t":"1, 3, 2"}},
 {"i":41654,"m":3,"set":{"a.t":"I AND III"}},
 {"i":41655,"m":4,"set":{"s":"chem","q":"Researchers at Ames National Labs are developing platinum catalysts to help break down plastics. The substrate plastics bind to what location on the catalyst to help initiate the reaction?"}},
@@ -12,7 +13,9 @@
 {"i":41661,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41662,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41663,"m":12,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":71132,"m":13,"set":{"q":"Evaluate the following expression: (5^2022 + 5^2021 + 5^2020)/(5^2022 − 5^2021 − 5^2020)"}},
 {"i":41664,"m":14},
+{"i":45113,"m":15,"set":{"a.t":"Alternative splicing occurs when additional exons are removed"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41665,"m":16,"set":{"s":"phys","c.W":"U-233","c.X":"U-235","c.Y":"U-238","c.Z":"Pu-239"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41666,"m":17,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41667,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -29,7 +32,10 @@
 {"i":41678,"m":29,"set":{"q":"Find all complex roots of the equation x^4 − 256 = 0.","a.ac":["PLUS AND MINUS FOUR I","+-4, +-4i","±4, ±4i","plus or minus 4 and plus or minus 4i"]}},
 {"i":41679,"m":30,"set":{"q":"What phenomenon causes the aurora borealis when it interacts with Earth’s magnetic field?"}},
 {"i":41680,"m":31,"set":{"a.ac":["red sprites"]}},
-{"i":41681,"m":32,"set":{"s":"bio","a.ac":["NUCLEAR MEMBRANE"],"a.rj":["NUCLEAR LAMINA"]}},
+{"i":41681,"m":32,"set":{"s":"bio","a.ac":["NUCLEAR MEMBRANE"],"a.rj":["NUCLEAR LAMINA"]}}],
+[
+{"i":71134,"m":32,"set":{"a.t":"36/π","a.rj":["36pi"]}}],
+[
 {"i":41682,"m":33,"set":{"s":"phys"}},
 {"i":41683,"m":34,"set":{"q":"The position of a particle is given by the equation t^2 + 3t + 1. What is the average velocity of the particle from 0 to 2 seconds?"}},
 {"i":41684,"m":35,"set":{"q":"Three different objects are rolled down a ramp. Order the following three objects in order of FASTEST to SLOWEST time to roll down the ramp: I. Hollow sphere II. Solid sphere III. Thin rod about center"}},
@@ -41,7 +47,10 @@
 {"i":41690,"m":41},
 {"i":41691,"m":42},
 {"i":41692,"m":43},
-{"i":41693,"m":44,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":41693,"m":44,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
+{"i":71133,"m":548,"set":{"q":"Let x(t) = cos(t) and y(t) = sin(t). What is dy/dx?","a.ac":["-cos(t)/sin(t)"]}}],
+[
 {"i":41694,"m":45,"set":{"a.ac":["core helium flash"]}}],
 [
 {"i":41695,"m":0},
@@ -76,6 +85,10 @@
 {"i":41724,"m":29},
 {"i":41725,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41726,"m":31,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":45114,"m":32}],
+[
+{"i":45115,"m":124,"set":{"q":"Observe the square inscribed in the semicircle. If the area of the square is 20, then what is the area of the semicircle?","a.t":"25π/2","im":[{"f":"nsfbl/45115.webp","w":1292,"h":630}]}}],
+[
 {"i":41727,"m":34,"set":{"s":"phys","a.ac":["QDs"]}},
 {"i":41728,"m":35,"set":{"s":"phys"}},
 {"i":41729,"m":36},
@@ -92,6 +105,8 @@
 {"i":41739,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41740,"m":2,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41741,"m":3,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":45116,"m":4},
+{"i":86764,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":3,"q":"Observe the following Wheatstone Bridge: Answer the following 2 questions about this setup. 1) When the setup is balanced, what is the current through G. 2) Given that R1 = 3 ohms, R2 = 6 ohms, and R3 = 2 ohms, what is the resistance of R4 when balanced?","a":true,"a.t":"1) 0; 2) 4","im":[{"f":"nsfbl/86764.webp","w":590,"h":470}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":41742,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41743,"m":7,"set":{"a.ac":["red clay and calcareous ooze"]}},
 {"i":41744,"m":8},
@@ -117,11 +132,13 @@
 {"i":41764,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41765,"m":29},
 {"i":41766,"m":30,"set":{"q":"Identify all of the following four particles which are considered primary cosmic rays: I. Proton II. Alpha particle III. Electron IV. Pion"}},
+{"i":45118,"m":31,"set":{"a.t":"All black holes that solve the Einstein field equations can be characterized by their charge, mass, and spin"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41767,"m":32,"set":{"a.t":"36/π"}},
 {"i":41768,"m":33,"set":{"q":"What is the arc length from 0 to 1 of a function whose derivative is √(x^2 − 1)?"}},
 {"i":41769,"m":34,"set":{"s":"bio"}},
 {"i":41770,"m":35,"set":{"s":"ess"}},
 {"i":41771,"m":36,"set":{"a.t":"37/64"}},
+{"i":45119,"m":37,"set":{"a.t":"PS1 does not carry out the photolysis of water, whereas PS2 does"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41772,"m":38,"set":{"a.ac":["rf","rf value","retardation factor"]}},
 {"i":41773,"m":39,"set":{"q":"What is the bond order of carbon monoxide?","a.ac":["triple"]}},
 {"i":41774,"m":40,"set":{"q":"If the angular velocity of a wave is given by the dispersion relation 3k^2 + 7k – 4, in meters per second, what is the group velocity of the wave’s envelope for an angular wave number of k = 3 radians per meter?"}},
@@ -151,6 +168,8 @@
 {"i":41797,"m":17},
 {"i":41798,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41799,"m":19},
+{"i":45120,"m":20},
+{"i":45121,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":11,"q":"Seven circles of radius 2 are cut from a circle as shown. Neighboring cookies are tangent, and all except the center cookie are tangent to the edge of the dough. The leftover scrap is reshaped to form another cookie of the same thickness. What is the radius in inches of the scrap cookie?","a":true,"a.t":"2√2","im":[{"f":"nsfbl/45121.webp","w":668,"h":668}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":41800,"m":22,"set":{"s":"phys"}},
 {"i":41801,"m":23,"set":{"s":"bio"}},
 {"i":41802,"m":24},
@@ -160,6 +179,7 @@
 {"i":41806,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41807,"m":29},
 {"i":41808,"m":30,"set":{"q":"Rank the following four components of the interstellar medium in terms of temperature from lowest to highest: I. H-I region II. H-II region III. Coronal gas IV. Molecular clouds","a.ac":["molecular clouds, H-I, H-II, coronal gas"]}},
+{"i":45122,"m":31,"set":{"a.t":"AGB stars will move onto the horizontal branch after the leaving the AGB"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41809,"m":32,"set":{"c.W":"dP/dt = kt","c.X":"dP/dt = kP","c.Y":"dP/dt = kP(1 − P)","c.Z":"dP/dt = kP(1 − t)","a.t":"dP/dt = kP(1 − P)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41810,"m":33,"set":{"q":"What is the integral from 1 to infinity of the quantity x * e^(−x^2) dx?","c.W":"1/(2e)","c.X":"1/e","a.t":"1/(2e)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41811,"m":34,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -171,6 +191,7 @@
 {"i":41817,"m":40,"set":{"q":"A supercurrent i_0 flows through a Josephson junction. If a phase difference of 60 degrees is introduced between the wave functions in the superconducting layers, in terms of i_0, what is the new supercurrent across the junction?","a.t":"(√3/2)*i_0"}},
 {"i":41818,"m":41,"set":{"c.X":"Acceleration of the universe overcomes the fundamental forces"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41819,"m":42},
+{"i":45123,"m":43,"set":{"a.t":"Astronomers can study the magnetic fields associated with sunspots using the Stark effect"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41820,"m":44,"set":{"q":"What is the partial derivative with respect to x of 2x^2 y^3?","a.t":"4xy^3"}},
 {"i":41821,"m":45,"set":{"a.t":"1 and 5"}}],
 [
@@ -180,6 +201,7 @@
 {"i":41825,"m":3},
 {"i":41826,"m":4,"set":{"q":"Given two point charges a distance d apart, if you double the charge of one of those charges, what factor must the distance be changed by to increase the force by a factor of 32?"}},
 {"i":41827,"m":5},
+{"i":45124,"m":6,"set":{"a.t":"Limestone comes into contact with acidic rainwater in a cave"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41828,"m":7},
 {"i":41829,"m":8,"set":{"q":"What is the area under the curve y = √(49 − x^2) from x = 0 to x = 7?","a.t":"49π/4"}},
 {"i":41830,"m":9},
@@ -217,6 +239,7 @@
 {"i":41862,"m":41},
 {"i":41863,"m":42},
 {"i":41864,"m":43,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":45125,"m":44,"set":{"a.t":"The null hypothesis should not be rejected and the prep book does not increase test scores"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41865,"m":45}],
 [
 {"i":41866,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -234,6 +257,7 @@
 {"i":41878,"m":12,"set":{"a.ac":["k selection","k-selection"]}},
 {"i":41879,"m":13,"set":{"q":"Identify all of the following three neurotransmitters that are excitatory: I. Glutamate II. GABA III. Norepinephrine"}},
 {"i":41880,"m":14,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":45126,"m":15,"set":{"a.t":"CCl4"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41881,"m":16},
 {"i":41882,"m":17,"set":{"a.t":"120 K"}},
 {"i":41883,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -244,6 +268,7 @@
 {"i":41888,"m":23,"set":{"s":"phys","f":"SA"}},
 {"i":41889,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41890,"m":25},
+{"i":45127,"m":26,"set":{"a.t":"A graph of the reciprocal of concentration vs time, which is linear"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41891,"m":27,"set":{"q":"Consider the following three sets of reactions: X(NO3) + Y → No reaction X(NO3) + Z → Z(NO3) + X Y(NO3) + Z → Z(NO3) + Y Rank the following three elements in terms of increasing activity: I. X II. Y III. Z","a.t":"II, I, III"}},
 {"i":41892,"m":28,"set":{"a.t":"145"}},
 {"i":41893,"m":29,"set":{"a.t":"I, III, IV"}},
@@ -253,6 +278,7 @@
 {"i":41897,"m":33},
 {"i":41898,"m":34,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41899,"m":35,"set":{"s":"phys","q":"Scientists at Fermilab are trying to better understand the properties of muons with the Muon g-2 experiment. Identify all of the following three statements that are TRUE regarding muons: I. They have a charge of -1 II. They have a spin of ½ III. They are leptons"}},
+{"i":45128,"m":36,"set":{"c.Z":"A cell with surface area of 10 and volume of 10","a.t":"A cell with surface area of 10 and volume of 5"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41900,"m":37,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41901,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41902,"m":39,"set":{"a.t":"II ONLY"}},
@@ -267,6 +293,7 @@
 {"i":41910,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41911,"m":2,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41912,"m":3,"set":{"a.ac":["HYDROXYL","oh","hydroxy"],"a.rj":["HYDROXIDE"]}},
+{"i":45129,"m":4,"set":{"a.t":"3"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41913,"m":5},
 {"i":41914,"m":6},
 {"i":41915,"m":7,"set":{"c.X":"Ross","a.t":"Ross"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -299,6 +326,7 @@
 {"i":41940,"m":32},
 {"i":41941,"m":33,"set":{"q":"A circle is inscribed in a square whose diagonal length is 7. What is the area that is inside the square but outside the circle?","a.t":"49/2 − 49π/8"}},
 {"i":41942,"m":34,"set":{"s":"chem","q":"Scientists at Ames Lab studied the solvation properties of chloride-based solvents using gas chromatography. These solvents had what property, which means that the solvents would have a lower melting point than those of the constituent?"}},
+{"i":45130,"m":35,"set":{"s":"chem","a.t":"The Catalyst exhibits higher hydrogenolysis activity and selects towards high-value alkanes"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41943,"m":36,"set":{"a.ac":["dna topoisomerase"]}},
 {"i":41944,"m":37},
 {"i":41945,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -323,9 +351,11 @@
 {"i":41964,"m":11,"set":{"s":"phys","q":"Researchers at Ames National Lab are studying the properties of rare earth materials and their role in making permanent magnets. An important part of their research involves what property of the materials they are studying, which describes how an object’s magnetic properties can be different in different directions?"}},
 {"i":41965,"m":12,"set":{"a.ac":["pancreatic islets"]}},
 {"i":41966,"m":13,"set":{"a.t":"1/16"}},
+{"i":125646,"m":14,"set":{"q":"Which of the following sets of quantum numbers could represent an electron in a 4d orbital?","c":true,"c.W":"l = 1, m_l = 2","c.X":"l = 2, m_l = 2","c.Y":"l = 2, m_l = 3","c.Z":"l = 4, m_l = 3","a.t":"l = 2, m_l = 2","a.l":"X"},"order":["qt","n","s","f","q","c","a"]},
 {"i":41967,"m":15,"set":{"q":"Identify ALL of the following three factors that will increase the rate constant when increased: I. Arrhenius Prefactor II. Temperature III. Activation Energy"}},
 {"i":41968,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41969,"m":17},
+{"i":45131,"m":18,"set":{"a.t":"The oldest crust on Venus is estimated to be about 500 million years old"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41970,"m":19,"set":{"c.X":"Pan; Jupiter","a.t":"Pan; Jupiter"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41971,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41972,"m":21},
@@ -336,7 +366,6 @@
 {"i":41977,"m":26},
 {"i":41978,"m":27,"set":{"f":"MC","q":"Dan is conducting an experiment using NO2, a reddish-brown gas, and N2O4, which is a colorless gas. He sets up a reaction vessel with NO2 as a reactant, forming N2O4 in equilibrium, observing that the reaction is exothermic. He then decreases the temperature in the reaction vessel. Which of the following statements is correct regarding this experiment?","c":true,"c.W":"The reaction shifts to the left, turning darker brown","c.X":"The reaction shifts to the right, turning darker brown","c.Y":"The reaction shifts to the left, turning colorless","c.Z":"The reaction shifts to the right, turning colorless","a.t":"The reaction shifts to the right, turning colorless","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":41979,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":41980,"m":29},
 {"i":41981,"m":30},
 {"i":41982,"m":31},
 {"i":41983,"m":32},
@@ -348,12 +377,19 @@
 {"i":41989,"m":38},
 {"i":41990,"m":39,"set":{"q":"Identify all of the following 4 elements that will NOT be able to displace hydrogen gas. I. Lithium II. Gold III. Copper IV. Platinum"}},
 {"i":41991,"m":40},
+{"i":45132,"m":41,"set":{"a.t":"Increases outside the sphere and remains constant within the sphere"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41992,"m":42},
 {"i":41993,"m":43},
-{"i":41994,"m":44}],
+{"i":41994,"m":44},
+{"i":71135,"m":45,"set":{"q":"Solve the following improper integral: ∫_1^∞ 1/x^2 dx"}},
+{"i":41980,"m":29}],
 [
 {"i":41995,"m":0},
+{"i":45133,"m":1,"set":{"a.t":"They begin in axon hillocks and propagate towards axon terminals"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41996,"m":2,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":45134,"m":3,"set":{"q":"In the redox reaction between silver and copper, where silver is reduced and copper is oxidized to the 2+ Oxidation state, which of the following statements is correct?","a.t":"Increasing the copper ion concentration four-fold has the same effect on the cell voltage as decreasing the silver ion concentration two-fold."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":45135,"m":4},
+{"i":86765,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":3,"q":"Observe the following circuit diagram: The switch is closed at time t=0. After a long time, what is the current through the ammeter in amperes?","a":true,"a.t":"2 A","im":[{"f":"nsfbl/86765.webp","w":1360,"h":479}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":41997,"m":5,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41998,"m":6},
 {"i":41999,"m":7,"set":{"q":"What is the remainder when 2019^2022 is divided by 5?"}},
@@ -387,6 +423,7 @@
 {"i":42027,"m":35},
 {"i":42028,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42029,"m":37,"set":{"a.ac":["V2O5","vanadium(v) oxide"]}},
+{"i":45136,"m":38,"set":{"a.t":"Natural Log of Rate Constant Versus Reciprocal of Temperature"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42030,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42031,"m":40,"set":{"q":"A pulley with a mass of 2 kg and a radius of 1 meter has a 2 kg mass and 5 kg mass connected to each other by a string. Assuming gravity to be 10 meters per second-squared, what is the acceleration of the masses?"}},
 {"i":42032,"m":41,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -410,9 +447,12 @@
 {"i":42049,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42050,"m":14,"set":{"c.Y":"Colloid"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42051,"m":15,"set":{"q":"How many stereoisomers does the compound [Co(NH3)2(H2O)2Cl2]^+ have?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":45137,"m":16,"set":{"c.X":"ε0/2","c.Y":"1/ε0","c.Z":"2/ε0","a.t":"2/ε0","a.l":"Z"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42052,"m":17,"set":{"a.t":"1.1 × 10^6 V/m","a.ac":["1.1 × 10^6 N/C"]}},
 {"i":42053,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42054,"m":19},
+{"i":45138,"m":20},
+{"i":86766,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":11,"q":"Observe the given image of triangle ABC. D is a point on line AC such that BD = DC. If the measure of angle BCD is 48 degrees, then what is the measure of angle ADB?","a":true,"a.t":"96","im":[{"f":"nsfbl/86766.webp","w":1360,"h":518}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":42055,"m":22,"set":{"s":"phys"}},
 {"i":42056,"m":23,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42057,"m":24},
@@ -428,6 +468,8 @@
 {"i":42068,"m":35,"set":{"s":"phys"}},
 {"i":42069,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42070,"m":37,"set":{"a.ac":["genomic imprinting","imprinting"]}},
+{"i":45139,"m":38,"set":{"q":"Rank the following four ligands from weakest to strongest: I. CN^(-) II. H2O III. NH3 IV. I^-"}},
+{"i":45140,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":20,"q":"Observe the chemical structure of aspirin: Identify ALL of the following four functional groups that Aspirin contains: I. Acid II. Alcohol III. Ether IV. Ester","a":true,"a.t":"I and IV (ACID and ESTER)","im":[{"f":"nsfbl/45140.webp","w":811,"h":547}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":42071,"m":40,"set":{"f":"MC","q":"Which of the following types of scattering involves the inelastic scattering of photons by matter?","c":true,"c.W":"Raman scattering","c.X":"Thompson scattering","c.Y":"Rayleigh scattering","c.Z":"Compton scattering","a.t":"Raman scattering","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":42072,"m":41},
 {"i":42073,"m":42,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -452,11 +494,13 @@
 {"i":42087,"m":10,"set":{"s":"chem","c.Z":"Fuel cells typically have a working temperature above 1500 °C"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42088,"m":11,"set":{"s":"phys"}},
 {"i":42089,"m":12,"set":{"a.ac":["4:1","4 to 1"]},"sub":{"a":["t","ac","rj"]}},
+{"i":45141,"m":13,"set":{"a.t":"Titanium dioxide lines are strongest at lower temperatures than ionized calcium are"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42090,"m":14}],
 [
 {"i":42091,"m":382}],
 [
 {"i":42092,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":71136,"m":17},
 {"i":42094,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42095,"m":19,"set":{"a.ac":["Purkinje fibres"]}},
 {"i":42096,"m":20,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -464,6 +508,7 @@
 {"i":42098,"m":22,"set":{"a.ac":["antiaromatic","anti-aromatic"]}},
 {"i":42099,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42100,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":45142,"m":25,"set":{"a.t":"Protostomes have spiral cleavage, whereas deuterostomes have radial cleavage"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42101,"m":26},
 {"i":42102,"m":27},
 {"i":42103,"m":28,"set":{"a.ac":["SCREE","scree slope"]}},
@@ -473,7 +518,10 @@
 {"i":42107,"m":32},
 {"i":42108,"m":33,"set":{"q":"Light of wavelength 500 pm is scattered by atoms in a crystalline solid, undergoing constructive interference. If planes of atoms in the solid have an interplanar distance of 250 pm, in degrees, what is the angle of incidence for a diffraction order of 1?"}},
 {"i":42109,"m":34,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42110,"m":35,"set":{"a.t":"1,2,3","a.ac":["ALL"]}},
+{"i":42110,"m":35,"set":{"a.t":"1,2,3","a.ac":["ALL"]}}],
+[
+{"i":71137,"m":403,"set":{"q":"What is the exact derivative of 7^(e^x)?","a.t":"ln(7) · e^x · 7^(e^x)"}}],
+[
 {"i":42111,"m":37,"set":{"q":"How many perfect cubes divide the expression 3! * 5!","a.t":"2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42112,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42113,"m":39,"set":{"a.ac":["OSKM"]}},
@@ -491,7 +539,10 @@
 {"i":42124,"m":4},
 {"i":42125,"m":5,"set":{"q":"Which of the following quasiparticles does not result from spin-charge separation?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42126,"m":6,"del":["a.ac"]},
-{"i":42127,"m":7},
+{"i":42127,"m":7}],
+[
+{"i":71138,"m":8,"set":{"q":"Evaluate the limit as x goes to infinity of x^2/e^x"}}],
+[
 {"i":42128,"m":9,"set":{"a.t":"1/35"}},
 {"i":42129,"m":10,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42130,"m":11,"set":{"s":"phys","q":"Researchers at Argonne National Laboratories are using nitrogen-vacancy centers and its spin properties to increase the sensitivity of various techniques. Which of the following techniques would not utilize NV centers?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -508,6 +559,7 @@
 {"i":42141,"m":22,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42142,"m":23,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42143,"m":24},
+{"i":45143,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":13,"q":"Observe the following pedigree: Which of the following types of inheritance best describes this inheritance pattern?","c":true,"c.W":"Autosomal Dominant","c.X":"X-Linked Dominant","c.Y":"Autosomal Recessive","c.Z":"X-Linked Recessive","a":true,"a.t":"X-Linked Recessive","a.l":"Z","im":[{"f":"nsfbl/45143.webp","w":746,"h":525}]},"order":["s","f","qt","n","q","a","c","im"]},
 {"i":42144,"m":26,"set":{"q":"Identify all of the following four reactions where Kp = Kc: I. C(s) + O2(g) → CO2(g) II. H2CO3(aq) → H2O(l) + CO2(g) III. 2 SO2(g) + O2(g) → 2 SO3(g) IV. H2SO3(aq) → SO2(g) + H2O(l)"}},
 {"i":42145,"m":27,"set":{"a.t":"CHLORIDE AND HYPOCHLORITE"},"del":["a.ac"]},
 {"i":42146,"m":28},
@@ -526,74 +578,10 @@
 {"i":42157,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":20,"q":"A 5 Amp current is used to electrolyze the following four molten chlorides: BeCl2, MgCl2, GaCl3, FeCl3. Deposition of 100 grams of which of the following metals will require the longest time?","c":true,"c.W":"Be","c.X":"Mg","c.Y":"Ga","c.Z":"Fe","a":true,"a.t":"Be","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":42158,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42159,"m":40,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42160,"m":43},
-{"i":42161,"m":44,"set":{"q":"A square and circle have the same area. What is the ratio of the side length of the square to the radius of the circle?","c.W":"2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":45113,"m":15,"set":{"a.t":"Alternative splicing occurs when additional exons are removed"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":45114,"m":32}],
-[
-{"i":45115,"m":124,"set":{"q":"Observe the square inscribed in the semicircle. If the area of the square is 20, then what is the area of the semicircle?","a.t":"25π/2","im":[{"f":"nsfbl/45115.webp","w":1292,"h":630}]}}],
-[
-{"i":45116,"m":4},
-{"i":45118,"m":31,"set":{"a.t":"All black holes that solve the Einstein field equations can be characterized by their charge, mass, and spin"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":45119,"m":37,"set":{"a.t":"PS1 does not carry out the photolysis of water, whereas PS2 does"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":45120,"m":20},
-{"i":45121,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":11,"q":"Seven circles of radius 2 are cut from a circle as shown. Neighboring cookies are tangent, and all except the center cookie are tangent to the edge of the dough. The leftover scrap is reshaped to form another cookie of the same thickness. What is the radius in inches of the scrap cookie?","a":true,"a.t":"2√2","im":[{"f":"nsfbl/45121.webp","w":668,"h":668}]},"order":["s","f","qt","n","q","a","im"]},
-{"i":45122,"m":31,"set":{"a.t":"AGB stars will move onto the horizontal branch after the leaving the AGB"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":45123,"m":43,"set":{"a.t":"Astronomers can study the magnetic fields associated with sunspots using the Stark effect"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":45124,"m":6,"set":{"a.t":"Limestone comes into contact with acidic rainwater in a cave"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":45125,"m":44,"set":{"a.t":"The null hypothesis should not be rejected and the prep book does not increase test scores"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":45126,"m":15,"set":{"a.t":"CCl4"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":45127,"m":26,"set":{"a.t":"A graph of the reciprocal of concentration vs time, which is linear"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":45128,"m":36,"set":{"c.Z":"A cell with surface area of 10 and volume of 10","a.t":"A cell with surface area of 10 and volume of 5"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":45129,"m":4,"set":{"a.t":"3"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":45130,"m":35,"set":{"s":"chem","a.t":"The Catalyst exhibits higher hydrogenolysis activity and selects towards high-value alkanes"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":45131,"m":18,"set":{"a.t":"The oldest crust on Venus is estimated to be about 500 million years old"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":45132,"m":41,"set":{"a.t":"Increases outside the sphere and remains constant within the sphere"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":45133,"m":1,"set":{"a.t":"They begin in axon hillocks and propagate towards axon terminals"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":45134,"m":3,"set":{"q":"In the redox reaction between silver and copper, where silver is reduced and copper is oxidized to the 2+ Oxidation state, which of the following statements is correct?","a.t":"Increasing the copper ion concentration four-fold has the same effect on the cell voltage as decreasing the silver ion concentration two-fold."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":45135,"m":4},
-{"i":45136,"m":38,"set":{"a.t":"Natural Log of Rate Constant Versus Reciprocal of Temperature"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":45137,"m":16,"set":{"c.X":"ε0/2","c.Y":"1/ε0","c.Z":"2/ε0","a.t":"2/ε0","a.l":"Z"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":45138,"m":20},
-{"i":45139,"m":38,"set":{"q":"Rank the following four ligands from weakest to strongest: I. CN^(-) II. H2O III. NH3 IV. I^-"}},
-{"i":45140,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":20,"q":"Observe the chemical structure of aspirin: Identify ALL of the following four functional groups that Aspirin contains: I. Acid II. Alcohol III. Ether IV. Ester","a":true,"a.t":"I and IV (ACID and ESTER)","im":[{"f":"nsfbl/45140.webp","w":811,"h":547}]},"order":["s","f","qt","n","q","a","im"]}],
-[
-{"i":45141,"m":13,"set":{"a.t":"Titanium dioxide lines are strongest at lower temperatures than ionized calcium are"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":45142,"m":25,"set":{"a.t":"Protostomes have spiral cleavage, whereas deuterostomes have radial cleavage"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":45143,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":13,"q":"Observe the following pedigree: Which of the following types of inheritance best describes this inheritance pattern?","c":true,"c.W":"Autosomal Dominant","c.X":"X-Linked Dominant","c.Y":"Autosomal Recessive","c.Z":"X-Linked Recessive","a":true,"a.t":"X-Linked Recessive","a.l":"Z","im":[{"f":"nsfbl/45143.webp","w":746,"h":525}]},"order":["s","f","qt","n","q","a","c","im"]},
 {"i":45144,"m":41}],
 [
 {"i":45145,"m":88,"set":{"q":"Observe the following light curve: This is the light curve of which of the following?","c.W":"RR Lyrae variable star","c.X":"Cepheid variable star","c.Y":"Mira variable star","c.Z":"Eclipsing binary star system","a.t":"Mira variable star","a.l":"Y","im":[{"f":"nsfbl/45145.webp","w":1361,"h":888}]},"order":["s","f","qt","n","q","a","c","im"],"sub":{"a":["t","l"]}}],
 [
-{"i":71132,"m":13,"set":{"q":"Evaluate the following expression: (5^2022 + 5^2021 + 5^2020)/(5^2022 − 5^2021 − 5^2020)"}}],
-[
-{"i":71133,"m":548,"set":{"q":"Let x(t) = cos(t) and y(t) = sin(t). What is dy/dx?","a.ac":["-cos(t)/sin(t)"]}}],
-[
-{"i":71134,"m":32,"set":{"a.t":"36/π","a.rj":["36pi"]}}],
-[
-{"i":71135,"m":45,"set":{"q":"Solve the following improper integral: ∫_1^∞ 1/x^2 dx"}}],
-[
-{"i":71136,"m":17}],
-[
-{"i":71137,"m":403,"set":{"q":"What is the exact derivative of 7^(e^x)?","a.t":"ln(7) · e^x · 7^(e^x)"}}],
-[
-{"i":71138,"m":8,"set":{"q":"Evaluate the limit as x goes to infinity of x^2/e^x"}}],
-[
-{"i":86764,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":3,"q":"Observe the following Wheatstone Bridge: Answer the following 2 questions about this setup. 1) When the setup is balanced, what is the current through G. 2) Given that R1 = 3 ohms, R2 = 6 ohms, and R3 = 2 ohms, what is the resistance of R4 when balanced?","a":true,"a.t":"1) 0; 2) 4","im":[{"f":"nsfbl/86764.webp","w":590,"h":470}]},"order":["s","f","qt","n","q","a","im"]}],
-[
-{"i":86765,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":3,"q":"Observe the following circuit diagram: The switch is closed at time t=0. After a long time, what is the current through the ammeter in amperes?","a":true,"a.t":"2 A","im":[{"f":"nsfbl/86765.webp","w":1360,"h":479}]},"order":["s","f","qt","n","q","a","im"]}],
-[
-{"i":86766,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":11,"q":"Observe the given image of triangle ABC. D is a point on line AC such that BD = DC. If the measure of angle BCD is 48 degrees, then what is the measure of angle ADB?","a":true,"a.t":"96","im":[{"f":"nsfbl/86766.webp","w":1360,"h":518}]},"order":["s","f","qt","n","q","a","im"]}],
-[
-{"i":96053,"m":1,"set":{"q":"A newly discovered planet has a mass that is 5 times that of the Earth, but with a radius that is 20 times larger. Giving your answer in terms of v_e, the escape velocity of Earth, what would be the escape velocity of that planet?","a.t":"v_e/2","a.ac":["1/2 v_e","HALF OF v_e"]}}]
+{"i":42160,"m":43},
+{"i":42161,"m":44,"set":{"q":"A square and circle have the same area. What is the ratio of the side length of the square to the radius of the circle?","c.W":"2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}]
 ]

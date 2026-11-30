@@ -8,7 +8,10 @@
 {"i":22762,"m":5,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22763,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22764,"m":7},
-{"i":22765,"m":8,"set":{"q":"Vincent goes to the store and buys 72 watermelons. He gives 1/6 of the watermelons to his friend Aryeh and then gives 20% of the remaining watermelons to his other friend James. How many watermelons does he have left for himself?"}},
+{"i":22765,"m":8,"set":{"q":"Vincent goes to the store and buys 72 watermelons. He gives 1/6 of the watermelons to his friend Aryeh and then gives 20% of the remaining watermelons to his other friend James. How many watermelons does he have left for himself?"}}],
+[
+{"i":71019,"m":49,"set":{"q":"Find the equation of the slant asymptote of (x^2 + 4x + 7)/(x + 3)."}}],
+[
 {"i":22767,"m":10},
 {"i":22768,"m":11},
 {"i":22769,"m":12},
@@ -40,7 +43,10 @@
 {"i":22795,"m":38},
 {"i":22796,"m":39}],
 [
-{"i":22797,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":22797,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":71021,"m":1}],
+[
 {"i":22799,"m":2},
 {"i":22800,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22801,"m":4,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -62,6 +68,7 @@
 {"i":22818,"m":21,"set":{"q":"What is the 50th term in the sequence where a_1 = 1, a_2 = -3, and a_n = a_(n-1) - a_(n-2)?"}},
 {"i":22819,"m":22,"set":{"a.ac":["0"]}},
 {"i":22820,"m":23,"set":{"c.W":"1/2","c.X":"3/4","c.Y":"5/6","c.Z":"7/8","a.t":"3/4"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":45184,"m":24,"set":{"f":"SA"}},
 {"i":22821,"m":25},
 {"i":22822,"m":26},
 {"i":22823,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -94,15 +101,22 @@
 {"i":22849,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22850,"m":14},
 {"i":22851,"m":15},
-{"i":22852,"m":16,"set":{"s":"bio","a.ac":["zoonotic disease"]}},
+{"i":22852,"m":16,"set":{"s":"bio","a.ac":["zoonotic disease"]}}],
+[
+{"i":71024,"m":257,"set":{"s":"bio","a.t":"The number of individuals that are infected by contact with an infected person."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":22854,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22855,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22856,"m":20,"set":{"a.ac":["2:30","14:30"]}},
-{"i":22857,"m":21,"set":{"q":"If x^(x^2) = 216, what is x^4?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":22857,"m":21,"set":{"q":"If x^(x^2) = 216, what is x^4?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":71026,"m":22,"set":{"q":"Which of the following is not a difference between monocots and dicots?","a.t":"Monocots usually have net-like veins while dicots usually have parallel veins"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":22858,"m":23,"set":{"a.t":"4,2,3,1"}},
 {"i":22859,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22860,"m":25},
 {"i":22861,"m":26,"set":{"c.W":"I3^-"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":86998,"m":27,"set":{"q":"Rank the following 3 ions by increasing degree of deflection in a mass spectrometer: 1) Carbon-12 1+; 2) Carbon-12 2+; 3) Carbon-13 1+.","a.t":"3, 1, 2"}},
 {"i":22862,"m":28,"set":{"s":"chem"}},
 {"i":22863,"m":29,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22864,"m":30,"set":{"a.t":"suturing; the edges of the oceanic plate begins to subduct under continental plate"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -127,6 +141,7 @@
 {"i":22882,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22883,"m":9},
 {"i":22884,"m":10,"set":{"a.t":"1, 2 AND 3","a.ac":["1,2,3","oxytocin, GRH, and vasopressin"]}},
+{"i":45185,"m":11,"set":{"f":"SA"}},
 {"i":22885,"m":12},
 {"i":22886,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22887,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -134,7 +149,10 @@
 {"i":22889,"m":16,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22890,"m":17,"set":{"s":"bio"}},
 {"i":22891,"m":18},
-{"i":22892,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":22892,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":71027,"m":20,"set":{"q":"How many factors does 202^4 have?","a.t":"25"}}],
+[
 {"i":22894,"m":21,"set":{"q":"Josh is driving his Ferrari F8 a distance of 1200 miles. At first, he travels at a speed of 200 mph. After traveling 1/3 of the total distance, the windshield breaks, so he travels at 150 mph. After another 1/4 of the total distance, a wheel falls off, reducing his speed to 100 mph. How much time would Josh have saved, in hours, if he had taken his helicopter, which would have traveled at 200 mph the entire distance?"}},
 {"i":22895,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22896,"m":23,"set":{"a.ac":["B gene","gene B","B function"]}},
@@ -146,7 +164,10 @@
 {"i":22902,"m":29,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22903,"m":30,"set":{"a.t":"The first minerals in the continuous branch are sodium rich while the later minerals are calcium rich"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22904,"m":31,"set":{"a.t":"4,3,1,2"}},
-{"i":22905,"m":32},
+{"i":22905,"m":32}],
+[
+{"i":71028,"m":153,"set":{"f":"SA","q":"If log_5(2) = 0.43 and log_5(3) = 0.68, find log_12(25), as a fraction in simplest form?"}}],
+[
 {"i":22906,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22907,"m":35,"set":{"a.ac":["G6PD","G6PDH"]}},
 {"i":22908,"m":36,"set":{"s":"phys"}},
@@ -163,6 +184,7 @@
 {"i":22918,"m":6},
 {"i":22919,"m":7,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22920,"m":8},
+{"i":96064,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"Find the sum from n = 1 to infinity of n/2^n.","a":true,"a.t":"2","pg":9},"order":["s","f","qt","n","q","a","pg"]},
 {"i":22922,"m":10,"set":{"a.ac":["EPO"]}},
 {"i":22923,"m":11,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22924,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -173,6 +195,7 @@
 {"i":22929,"m":17,"set":{"s":"phys","a.ac":["synchrotron","synchrotron radiation"]}},
 {"i":22930,"m":18,"set":{"a.t":"2,1,3","a.ac":["aabw nadw aaiw"]}},
 {"i":22931,"m":19,"set":{"a.t":"In both winter and summer, a warmer layer forms in the upper portions of the lake while the lower layers remain colder"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":45186,"m":20,"set":{"f":"SA","q":"What is the sum of the coefficients of the trinomial expansion of (3a+b+2c)^4?"}},
 {"i":22932,"m":21,"set":{"q":"What is an equation of the line tangent to y = (x^2 + 5x + 6)/(x − 3) at x = 1?","a.t":"y + 6 = −13/2 (x − 1)","a.ac":["y = −13x/2 + 1/2"]}},
 {"i":22933,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22934,"m":23,"set":{"a.ac":["type III","type 3","3"]}},
@@ -181,9 +204,13 @@
 {"i":22937,"m":26,"set":{"q":"If in the reaction A+B -> C, the plot of ln[A]t versus t is a straight line, what would be the rate law for this reaction, assuming the rate constant is k?","a.t":"k[A]","a.ac":["rate = k[A]"]}},
 {"i":22938,"m":27},
 {"i":22939,"m":28,"set":{"s":"chem","a.t":"1,2,3"}},
+{"i":45187,"m":29,"set":{"s":"ess","q":"In hydrocarbon traps, caprocks are responsible for ensuring that hydrocarbons do not migrate to the surface. Which of the following characteristics of a rock would make for the best possible caprock?","c":true,"c.W":"Low permeability, low porosity","c.X":"Low permeability, high porosity","c.Y":"High permeability, low porosity","c.Z":"High permeability, high porosity","a.t":"Low permeability, low porosity","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":22940,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22941,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":22942,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":22942,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":71031,"m":193,"set":{"q":"If y ≥ x/2 + 7 and x ≥ y/2 + 7, find the minimum value of x + y."}}],
+[
 {"i":22944,"m":34},
 {"i":22945,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22947,"m":37},
@@ -200,7 +227,10 @@
 {"i":22957,"m":7},
 {"i":22958,"m":8,"set":{"q":"In celebration of December, Arnold is writing the lyrics to his new Christmas song. If the amount of lyrics he writes on any given day is modeled by x^3/3 − 16x^2 + 192x + 25, with December 1st being x=1, on which day of December will Arnold write the most lyrics?","a.ac":["THE EIGHTH","december 8","dec 8","8th"]}},
 {"i":22959,"m":9,"set":{"q":"What is the area of the ellipse with equation 4x^2 − 16x + 3 + 6y^2 + 12y − 2 = 3?","a.t":"2√6 π","a.ac":["2π√6"]}},
-{"i":22960,"m":10,"set":{"a.ac":["GROWTH FACTOR","EGF"]}},
+{"i":22960,"m":10,"set":{"a.ac":["GROWTH FACTOR","EGF"]}}],
+[
+{"i":71035,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":22962,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22963,"m":13},
 {"i":22964,"m":14,"set":{"a.t":"COMPROPORTIONATION"}},
@@ -208,7 +238,10 @@
 {"i":22966,"m":16,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22967,"m":17,"set":{"s":"bio","q":"One of the many applications of technetium-99m is its usage in imaging conditions of the thyroid gland because uptake of technetium-99m is correlated with uptake of radioactive iodine. By name or number, identify all of the following three conditions in which uptake of radioactive iodine would increase: 1) Hashimoto’s thyroiditis, 2) Grave’s disease, 3) Jod-Basedow hyperthyroidism"}},
 {"i":22968,"m":18,"set":{"q":"A Type Iax supernova would have a progenitor and remnant of, respectively, which of the following?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":22969,"m":19},
+{"i":22969,"m":19}],
+[
+{"i":71036,"m":220,"set":{"q":"If the roots of the quadratic 2x^2 − 9x + 5 are all increased by 3, what is the sum of the coefficients of the old and new quadratic?"}}],
+[
 {"i":22971,"m":21,"set":{"q":"How many trailing zeroes are in C(400, 130)?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22972,"m":22},
 {"i":22973,"m":23,"set":{"c.Z":"Getting your water privileges taken away when you can’t","a.t":"Wearing earplugs so as to not hear your Science Bowl team’s criticisms"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -236,7 +269,10 @@
 {"i":22994,"m":4,"set":{"s":"bio"}},
 {"i":22995,"m":5,"set":{"s":"bio","a.ac":["cryo-EM","cryoEM","cryo electron microscopy"]}},
 {"i":22996,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":22997,"m":7,"set":{"a.ac":["3 solar masses"]}},
+{"i":22997,"m":7,"set":{"a.ac":["3 solar masses"]}}],
+[
+{"i":71038,"m":8,"set":{"q":"If a circle with equation x^2 + y^2 = 64 has the part in the third quadrant removed, and turned into a cone, which of the following would be its volume?","c.W":"12√7 π","c.X":"24√7 π","c.Y":"36√7 π","c.Z":"72√7 π","a.t":"24√7 π"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":22999,"m":9,"set":{"a.ac":["<-1,19,-26>","(-1,19,-26)"]}},
 {"i":23000,"m":10},
 {"i":23001,"m":11,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -259,41 +295,11 @@
 {"i":23019,"m":29,"set":{"s":"bio"}},
 {"i":23020,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23021,"m":31},
+{"i":125648,"m":32,"set":{"q":"What is the inverse of the 2x2 matrix with first row 8, 3 and second row 4, 7?","a.t":"first row 7/44, -3/44; second row -1/11, 2/11"},"del":["a.ac","pg"],"order":["qt","n","s","f","q","a"]},
 {"i":23022,"m":33,"set":{"q":"Solve the first-order differential equation dy/dx = −2xy^2, where y(1) = 0.25.","a.t":"y = 1/(x^2 + 3)"}},
 {"i":23023,"m":34,"set":{"c.X":"α-ketoglutarate to succinyl-CoA"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23024,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23025,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23026,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":23027,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":45184,"m":24,"set":{"f":"SA"}}],
-[
-{"i":45185,"m":11,"set":{"f":"SA"}}],
-[
-{"i":45186,"m":20,"set":{"f":"SA","q":"What is the sum of the coefficients of the trinomial expansion of (3a+b+2c)^4?"}},
-{"i":45187,"m":29,"set":{"s":"ess","q":"In hydrocarbon traps, caprocks are responsible for ensuring that hydrocarbons do not migrate to the surface. Which of the following characteristics of a rock would make for the best possible caprock?","c":true,"c.W":"Low permeability, low porosity","c.X":"Low permeability, high porosity","c.Y":"High permeability, low porosity","c.Z":"High permeability, high porosity","a.t":"Low permeability, low porosity","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"]}],
-[
-{"i":71019,"m":49,"set":{"q":"Find the equation of the slant asymptote of (x^2 + 4x + 7)/(x + 3)."}}],
-[
-{"i":71021,"m":1}],
-[
-{"i":71024,"m":257,"set":{"s":"bio","a.t":"The number of individuals that are infected by contact with an infected person."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":71026,"m":22,"set":{"q":"Which of the following is not a difference between monocots and dicots?","a.t":"Monocots usually have net-like veins while dicots usually have parallel veins"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":71027,"m":20,"set":{"q":"How many factors does 202^4 have?","a.t":"25"}}],
-[
-{"i":71028,"m":153,"set":{"f":"SA","q":"If log_5(2) = 0.43 and log_5(3) = 0.68, find log_12(25), as a fraction in simplest form?"}}],
-[
-{"i":71031,"m":193,"set":{"q":"If y ≥ x/2 + 7 and x ≥ y/2 + 7, find the minimum value of x + y."}}],
-[
-{"i":71035,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":71036,"m":220,"set":{"q":"If the roots of the quadratic 2x^2 − 9x + 5 are all increased by 3, what is the sum of the coefficients of the old and new quadratic?"}}],
-[
-{"i":71038,"m":8,"set":{"q":"If a circle with equation x^2 + y^2 = 64 has the part in the third quadrant removed, and turned into a cone, which of the following would be its volume?","c.W":"12√7 π","c.X":"24√7 π","c.Y":"36√7 π","c.Z":"72√7 π","a.t":"24√7 π"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":86998,"m":27,"set":{"q":"Rank the following 3 ions by increasing degree of deflection in a mass spectrometer: 1) Carbon-12 1+; 2) Carbon-12 2+; 3) Carbon-13 1+.","a.t":"3, 1, 2"}}],
-[
-{"i":96064,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"Find the sum from n = 1 to infinity of n/2^n.","a":true,"a.t":"2","pg":9},"order":["s","f","qt","n","q","a","pg"]}]
+{"i":23027,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}]
 ]

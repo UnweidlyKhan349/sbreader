@@ -144,7 +144,10 @@
 {"i":51787,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":24,"q":"Warren tries contacting aliens by blasting “Beam me up, Scotty” from his computer at full volume. If there were, theoretically, an alien civilization on a planet orbiting Alpha Centauri with advanced enough tools to pick up this particular signal, estimate the order of magnitude of the absolute value of the decibel level it would hear “Beam me up, Scotty” at.","a":true,"a.t":"3","pg":26},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":51788,"m":0,"set":{"q":"What is the value of (6^7 + 8! + 8^7) mod 7?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":51789,"m":1,"set":{"a.t":"e^3"}},
+{"i":51789,"m":1,"set":{"a.t":"e^3"}}],
+[
+{"i":74522,"m":3,"set":{"n":1,"c.W":"Diptera","c.X":"Hemiptera","c.Y":"Hymenoptera","c.Z":"Coleoptera","a.t":"Hemiptera","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
+[
 {"i":51790,"m":2},
 {"i":51791,"m":4,"set":{"q":"A spectrochemical series lists ligands based on ligand field strength. By name or number, order the following four ligands from weakest to strongest ligand field strength: 1. NO2^- 2. H2O 3. CO 4. Cl^-"}},
 {"i":51792,"m":5,"set":{"a.t":"d_(x^2-y^2) AND d_(z^2)"}},
@@ -190,8 +193,6 @@
 {"i":51832,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51833,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":24,"q":"Sagittarius B2 is a giant molecular cloud of dust quite close to the center of the Milky Way, containing an abundance of ethyl alcohol. Estimate, to the nearest order of magnitude, the amount of martinis you could make if you could extract all the ethyl alcohol from Sagittarius B2.","a":true,"a.t":"11","pg":26},"order":["s","f","qt","n","q","a","pg"]}],
 [
-{"i":74522,"m":3,"set":{"n":1,"c.W":"Diptera","c.X":"Hemiptera","c.Y":"Hymenoptera","c.Z":"Coleoptera","a.t":"Hemiptera","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
-[
 {"i":51834,"m":0,"set":{"a.ac":["neptune's triton"]}},
 {"i":51835,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51836,"m":2},
@@ -205,7 +206,10 @@
 {"i":51844,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":6,"q":"In chemical formulae, which two gases compose syngas, a starting point for the industrial production of many organic compounds?","c":true,"c.W":"CH4 and H2O","c.X":"CO2 and H2O","c.Y":"CO and H2","c.Z":"CH4 and O2","a":true,"a.t":"CO and H2","a.l":"Y","pg":8},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":51845,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":6,"q":"One limitation of a queue is that objects can only be added to the back and removed from the front. What other, more flexible data structure allows the removal and addition of objects at both ends?","a":true,"a.t":"DEQUE","a.ac":["DOUBLE-ENDED QUEUE"],"pg":8},"order":["s","f","qt","n","q","a","pg"]},
 {"i":51846,"m":10},
-{"i":51847,"m":11,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":51847,"m":11,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":71077,"m":12,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":51849,"m":13,"set":{"a.ac":["TUYA VOLCANO","table mountains"]}},
 {"i":51850,"m":14,"set":{"f":"SA"}},
 {"i":51851,"m":15},
@@ -239,14 +243,21 @@
 {"i":51879,"m":39},
 {"i":51880,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":24,"q":"Neutrinos from cosmic rays are known for being pretty fast. If such a neutrino raced against a photon in a one year drag race, estimate the order of magnitude of the distance this neutrino would lose to the photon by in meters.","a":true,"a.t":"-2","pg":26},"order":["s","f","qt","n","q","a","pg"]}],
 [
-{"i":51881,"m":0},
+{"i":51881,"m":0}],
+[
+{"i":74523,"m":-1,"set":{"s":"energy","f":"MC","qt":"tossup","n":1,"q":"What deep model architecture, created in 2017, is used by LLMs like ChatGPT?","c":true,"c.W":"Recurrent neural networks","c.X":"Transformers","c.Y":"Memory operation networks","c.Z":"Highway networks","a":true,"a.t":"Transformers","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
+{"i":71079,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":51883,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51884,"m":3,"set":{"q":"By name or number, list the following three molecules by increasing N-O bond length: 1. NO2^+ 2. NO2^- 3. NO"}},
 {"i":51885,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51886,"m":5,"set":{"a.t":"Type III, R-Selection"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51887,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":4,"q":"What type of electromagnetic radiation is released when an electron is deflected by the magnetic field of an atom, releasing significant energy in the conversion?","a":true,"a.t":"BREMSSTRAHLUNG RADIATION","a.ac":["BREMSSTRAHLUNG"],"pg":6},"order":["s","f","qt","n","q","a","pg"]},
 {"i":51888,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":4,"q":"Which of the following best explains why heavy water is used in favor of light water in nuclear reactors?","c":true,"c.W":"Heavy water has a larger neutron cross section than light water","c.X":"Heavy water evaporates at a lower rate than light water, allowing more reactor resilience","c.Y":"Heavy water slows neutrons down without absorbing them, leading to greater efficiency","c.Z":"Heavy water can react with neutrons, forming tritium which will decay for extra energy","a":true,"a.t":"Heavy water slows neutrons down without absorbing them, leading to greater efficiency","a.l":"Y","pg":6},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":51889,"m":6},
+{"i":51889,"m":6}],
+[
+{"i":71080,"m":7,"set":{"a.ac":["blue straggler stars"]}}],
+[
 {"i":51891,"m":8,"set":{"a.t":"The midpoints between the triangle's vertices and its circumcenter"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51893,"m":10,"set":{"a.t":"WNT/BETA-CATENIN SIGNALING PATHWAY","a.ac":["WNT SIGNALING PATHWAY","canonical wnt pathway"],"a.rj":["BETA-CATENIN SIGNALING only"]}},
 {"i":51894,"m":11},
@@ -297,6 +308,7 @@
 {"i":51939,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":7,"q":"Max and Warren are experimenting with quantum communication protocols. They begin an experiment each possessing one of two entangled qubits, which are in a Bell state. Then, using quantum gates, Max is able to transmit two classical bits of information to Warren by sending one qubit. What is the name of this protocol?","a":true,"a.t":"SUPERDENSE CODING","a.ac":["DENSE CODING"],"a.rj":["QUANTUM TELEPORATION"],"pg":9},"order":["s","f","qt","n","q","a","pg"]},
 {"i":51940,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":7,"q":"Students at SHS have managed to get their hands on a quantum computer. They decide to use it to crack a 6-digit iPhone passcode by using Grover's algorithm, where each possible code is considered as one option in the solution space. If they run the algorithm for 666 iterations, which of the following is closest to the probability that the quantum computer returns the correct code?","c":true,"c.W":"1/2","c.X":"3/4","c.Y":"7/8","c.Z":"15/16","a":true,"a.t":"15/16","a.l":"Z","pg":9},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":51941,"m":10,"set":{"f":"MC","q":"Which of the following types of silicates does epidote belong to?","c":true,"c.W":"Tectosilicate","c.X":"Nesosilicate","c.Y":"Inosilicate","c.Z":"Sorosilicate","a.t":"Sorosilicate","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":86697,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":8,"q":"The image below shows an analemma, the superimposed position of the Sun at a set location and time on different days of the year. Answer the following two questions about analemmas: 1. What orbital property of the Earth is chiefly responsible for the north-south, or vertical, size of the analemma? 2. What orbital property of the Earth is chiefly responsible for the east-west, or horizontal, size of the analemma?","a":true,"a.t":"1) Obliquity; 2) Eccentricity","a.ac":["Axial tilt"],"pg":10,"im":[{"f":"based-2025/86697.webp","w":384,"h":512}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":51942,"m":12,"set":{"c.W":"y = +/- √(2x)","c.Y":"y = +/- 2/√x","c.Z":"y = +/- 2√(ln|x|)","a.t":"y = +/- 2√(ln|x|)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51943,"m":13,"set":{"a.t":"1/2 e^x (sin(x)-cos(x)) + C"}},
 {"i":51944,"m":14},
@@ -306,6 +318,7 @@
 {"i":51948,"m":18},
 {"i":51949,"m":19,"set":{"a.ac":["jahn teller effect","jahn-teller"]}},
 {"i":51950,"m":20,"set":{"q":"Name all of the following four operations which represent an inner product. 1. x.y = xy for real numbers x and y 2. x.y = xy for complex numbers x and y 3. x.y = x^T y for vectors x and y in R^n 4. f(x).g(x) = the integral from 0 to 1 of f(x)g(x)dx for continuous, real valued functions f and g of x on the interval [0,1]"}},
+{"i":86698,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":13,"q":"Shown in the GIF is the formation of a Koch snowflake, the fractal formed iteratively by starting with an equilateral triangle and subdividing each segment into thirds and constructing a smaller equilateral triangle from the center third segment. Given an initial equilateral triangle with area A, in terms of A, what is the area of the resulting Koch snowflake formed around the equilateral triangle?","c":true,"c.W":"10A/7","c.X":"3A/2","c.Y":"8A/5","c.Z":"5A/3","a":true,"a.t":"8A/5","a.l":"Y","pg":15,"im":[{"f":"based-2025/86698.gif","w":300,"h":312}]},"order":["s","f","qt","n","q","a","c","im","pg"]},
 {"i":51951,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51952,"m":23},
 {"i":51953,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -357,11 +370,13 @@
 {"i":51998,"m":22},
 {"i":51999,"m":23,"set":{"a.ac":["mechanism-based inhibition","suicide inactivation"]}},
 {"i":52000,"m":24},
+{"i":86699,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":15,"q":"Pinene is a monoterpene found in pine trees and other conifers. The structure of pinene is provided below. Answer the following two questions about pinene. 1. Calculate the degree of unsaturation of pinene. 2. Calculate the molecular formula of pinene","a":true,"a.t":"1) 3; 2) C10H16","pg":18,"im":[{"f":"based-2025/86699.webp","w":1198,"h":1400}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":52001,"m":26,"set":{"q":"A and B are similar n by n matrices. If the eigenvalues of A are 2, 6, and 9, then what are the eigenvalues of ((2B)^T)^-1?","a.t":"1/4, 1/12, AND 1/18","a.rj":["1, 1/3, 2/9"]}},
 {"i":52002,"m":27},
 {"i":52003,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":17,"q":"In an effort to be more environmentally sustainable, green chemists have developed a new metric to rate chemical reactions, where 100% is perfectly efficient conversion and 0% is zero desired product generation. The percentage is calculated by considering the molecular weight of the products relative to that of the reactants: thus wasted catalysts negatively impact this metric. What is the name of this concept?","a":true,"a.t":"ATOM ECONOMY","a.ac":["atom efficiency"],"pg":20},"order":["s","f","qt","n","q","a","pg"]},
 {"i":52004,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":17,"q":"By name or number, rank the following three reactions in increasing atom economy. 1. Isomerizations 2. Wittig reaction 3. Diels-Alder reactions","a":true,"a.t":"2, 3, 1","pg":20},"order":["s","f","qt","n","q","a","pg"]},
 {"i":52005,"m":28},
+{"i":86700,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":18,"q":"Depicted in the GIF is the Death Star firing. Some theories behind the physics of the Death Star treat the beams as streams of plasma, which allows the individual beams to be more easily redirected into one central beam, as occurs in the GIF. What technique is often used to redirect beams of plasma, typically employed in fusion reactors such as tokamaks and stellarators, and, so, is possibly used to focus the Death Star beam?","a":true,"a.t":"MAGNETIC CONFINEMENT","pg":21,"im":[{"f":"based-2025/86700.gif","w":500,"h":213}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":52006,"m":30},
 {"i":52007,"m":31,"set":{"a.t":"Oh"},"del":["a.ac"]},
 {"i":52008,"m":32,"set":{"q":"Carmichael numbers are composite numbers n which satisfy the relation b^n is congruent to b mod n for all integers b. Name all of the following four statements that are true about the Carmichael numbers. 1. There are infinitely many 2. They must have at least 4 prime factors 3. They must be odd 4. They are strong pseudoprimes to all relatively prime bases."}},
@@ -369,6 +384,7 @@
 {"i":52010,"m":34,"set":{"a.t":"Shorter tumbles and Longer runs with net movement towards the attractant"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52011,"m":35},
 {"i":52012,"m":36},
+{"i":85815,"m":37,"set":{"q":"For a bound system in which an object's potential is proportional to inverse distance cubed, answer the following two questions: 1. In an electric analog of this system, how many point charges of alternating charge sign would be needed to construct such a system? 2. What is the ratio of the time-averaged kinetic energy to time-averaged potential energy of the system?","a.t":"1) 4; 2) −3/2"}},
 {"i":52013,"m":38},
 {"i":52014,"m":39},
 {"i":52015,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":24,"q":"If Max gently throws a tennis ball directly upwards at an initial velocity of 3 m/s, there are 3 models he could use to calculate the time it takes for the tennis ball to return to its starting height: 1) no drag; 2) linear drag; 3) quadratic drag. Let the times for these three models be t_1, t_2, and t_3 respectively. Estimate the order of magnitude of (t_1 − t_2)(t_2 − t_3) in seconds squared, in other words, the product of the time difference between no drag and linear drag and the difference between linear drag and quadratic drag.","a":true,"a.t":"-8","pg":27},"order":["s","f","qt","n","q","a","pg"]}],
@@ -511,10 +527,14 @@
 {"i":52149,"m":33},
 {"i":52150,"m":34},
 {"i":52151,"m":35},
-{"i":52152,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":52152,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":71087,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":22,"q":"A solution has a hydroxide ion concentration of 2 × 10^-4. To one significant figure, what is the pH of this solution?","c":true,"c.W":"3","c.X":"4","c.Y":"10","c.Z":"11","a":true,"a.t":"10","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
+[
 {"i":52154,"m":38},
 {"i":52155,"m":39},
-{"i":52156,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":24,"q":"Let Avocado's number be the average number of atoms in a single Hass avocado. Estimate the order of magnitude of Avocado's number.","a":true,"a.t":"25","pg":26},"order":["s","f","qt","n","q","a","pg"]}],
+{"i":52156,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":24,"q":"Let Avocado's number be the average number of atoms in a single Hass avocado. Estimate the order of magnitude of Avocado's number.","a":true,"a.t":"25","pg":26},"order":["s","f","qt","n","q","a","pg"]},
+{"i":124947,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":25,"q":"If f(x) = sin^2 x + cos x and g(x) = 15x^2 + 2x - 30, what is the value of g(f(π/2))?","a":true,"a.t":"-13"},"order":["qt","n","s","f","q","a"]}],
 [
 {"i":52157,"m":0,"set":{"a.ac":["mycorrhiza","mycorrhizal symbiosis"]}},
 {"i":52158,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -528,7 +548,10 @@
 {"i":52166,"m":9},
 {"i":52167,"m":10,"set":{"a.ac":["s. aureus","staph aureus"]}},
 {"i":52168,"m":11,"set":{"a.ac":["murein"]}},
-{"i":52169,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":52169,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":71088,"m":13}],
+[
 {"i":52171,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":8,"q":"Saratoga High School students continue their tour of Europe by learning about the Paris Climate Agreement, which aims to limit the extent of human CO2 emission. In addition to causing global warming, CO2 contributes to what environmental issue that arises when it dissolves in ocean water?","a":true,"a.t":"OCEAN ACIDIFICATION","pg":10},"order":["s","f","qt","n","q","a","pg"]},
 {"i":52172,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":8,"q":"Warren is observing a theoretical post-actinide element. What is its lowest principal energy level that can include a theoretical g orbital?","a":true,"a.t":"5","a.ac":["n = 5"],"pg":10},"order":["s","f","qt","n","q","a","pg"]},
 {"i":52173,"m":14,"set":{"a.ac":["NEUTRINO, ELECTRON, PROTON, NEUTRON"]}},
@@ -563,7 +586,10 @@
 {"i":52202,"m":39},
 {"i":52203,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":24,"q":"Arjun has some bubblegum made of teflon. If he stretches his bubblegum to be a single polymeric strand, then wraps it twice around the Earth's equator, estimate the mass of this strand to the nearest order of magnitude in grams.","a":true,"a.t":"-8","pg":26},"order":["s","f","qt","n","q","a","pg"]}],
 [
-{"i":52204,"m":0},
+{"i":52204,"m":0}],
+[
+{"i":71090,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":1,"q":"If a particle with a mass to charge ratio of 4 × 10^-6 kilograms per coulomb is tracing out a circular path of radius 6 meters in a uniform magnetic field of 12 microteslas, what is its speed in meters per second?","a":true,"a.t":"18"},"order":["s","f","qt","n","q","a"]}],
+[
 {"i":52206,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52207,"m":3},
 {"i":52208,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":3,"q":"Alex is hydrating blackberries, also known as washing them. If he has 25 moles of blackberries and 1000 moles of water, what is the hydrate number per mole of blackberry?","a":true,"a.t":"40","pg":5},"order":["s","f","qt","n","q","a","pg"]},
@@ -608,25 +634,5 @@
 {"i":52247,"m":37,"set":{"s":"energy","f":"SA","a.ac":["ANTARCTIC DESERT and equivalents"]}},
 {"i":52248,"m":38},
 {"i":52249,"m":39,"set":{"q":"For how many different whole number values of n is n^2-3n+2 a prime number?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":52250,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":24,"q":"An anonymous SHS student, for some reason, has a 2 Terabyte “homework” folder on his laptop, and wants to use fiber optics cables to download this folder onto another computer. Estimate the order of magnitude, in bytes per second, of the commercial average fiber optic data download speed.","a":true,"a.t":"10","pg":26},"order":["s","f","qt","n","q","a","pg"]}],
-[
-{"i":71077,"m":12,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":71079,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":71080,"m":7,"set":{"a.ac":["blue straggler stars"]}},
-{"i":74523,"m":-1,"set":{"s":"energy","f":"MC","qt":"tossup","n":1,"q":"What deep model architecture, created in 2017, is used by LLMs like ChatGPT?","c":true,"c.W":"Recurrent neural networks","c.X":"Transformers","c.Y":"Memory operation networks","c.Z":"Highway networks","a":true,"a.t":"Transformers","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":71087,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":22,"q":"A solution has a hydroxide ion concentration of 2 × 10^-4. To one significant figure, what is the pH of this solution?","c":true,"c.W":"3","c.X":"4","c.Y":"10","c.Z":"11","a":true,"a.t":"10","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":71088,"m":13}],
-[
-{"i":71090,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":1,"q":"If a particle with a mass to charge ratio of 4 × 10^-6 kilograms per coulomb is tracing out a circular path of radius 6 meters in a uniform magnetic field of 12 microteslas, what is its speed in meters per second?","a":true,"a.t":"18"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":85815,"m":37,"set":{"q":"For a bound system in which an object's potential is proportional to inverse distance cubed, answer the following two questions: 1. In an electric analog of this system, how many point charges of alternating charge sign would be needed to construct such a system? 2. What is the ratio of the time-averaged kinetic energy to time-averaged potential energy of the system?","a.t":"1) 4; 2) −3/2"}}],
-[
-{"i":86697,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":8,"q":"The image below shows an analemma, the superimposed position of the Sun at a set location and time on different days of the year. Answer the following two questions about analemmas: 1. What orbital property of the Earth is chiefly responsible for the north-south, or vertical, size of the analemma? 2. What orbital property of the Earth is chiefly responsible for the east-west, or horizontal, size of the analemma?","a":true,"a.t":"1) Obliquity; 2) Eccentricity","a.ac":["Axial tilt"],"pg":10,"im":[{"f":"based-2025/86697.webp","w":384,"h":512}]},"order":["s","f","qt","n","q","a","im","pg"]},
-{"i":86698,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":13,"q":"Shown in the GIF is the formation of a Koch snowflake, the fractal formed iteratively by starting with an equilateral triangle and subdividing each segment into thirds and constructing a smaller equilateral triangle from the center third segment. Given an initial equilateral triangle with area A, in terms of A, what is the area of the resulting Koch snowflake formed around the equilateral triangle?","c":true,"c.W":"10A/7","c.X":"3A/2","c.Y":"8A/5","c.Z":"5A/3","a":true,"a.t":"8A/5","a.l":"Y","pg":15,"im":[{"f":"based-2025/86698.gif","w":300,"h":312}]},"order":["s","f","qt","n","q","a","c","im","pg"]}],
-[
-{"i":86699,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":15,"q":"Pinene is a monoterpene found in pine trees and other conifers. The structure of pinene is provided below. Answer the following two questions about pinene. 1. Calculate the degree of unsaturation of pinene. 2. Calculate the molecular formula of pinene","a":true,"a.t":"1) 3; 2) C10H16","pg":18,"im":[{"f":"based-2025/86699.webp","w":1198,"h":1400}]},"order":["s","f","qt","n","q","a","im","pg"]},
-{"i":86700,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":18,"q":"Depicted in the GIF is the Death Star firing. Some theories behind the physics of the Death Star treat the beams as streams of plasma, which allows the individual beams to be more easily redirected into one central beam, as occurs in the GIF. What technique is often used to redirect beams of plasma, typically employed in fusion reactors such as tokamaks and stellarators, and, so, is possibly used to focus the Death Star beam?","a":true,"a.t":"MAGNETIC CONFINEMENT","pg":21,"im":[{"f":"based-2025/86700.gif","w":500,"h":213}]},"order":["s","f","qt","n","q","a","im","pg"]}]
+{"i":52250,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":24,"q":"An anonymous SHS student, for some reason, has a 2 Terabyte “homework” folder on his laptop, and wants to use fiber optics cables to download this folder onto another computer. Estimate the order of magnitude, in bytes per second, of the commercial average fiber optic data download speed.","a":true,"a.t":"10","pg":26},"order":["s","f","qt","n","q","a","pg"]}]
 ]

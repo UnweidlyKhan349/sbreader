@@ -142,6 +142,7 @@
 {"i":12357,"m":1},
 {"i":12358,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12359,"m":3,"set":{"a.t":"3,1,2"}},
+{"i":125085,"m":4,"set":{"s":"bio","f":"SA","q":"Scientists at Brookhaven National Lab are using lanthanide-binding tags to image proteins at the level of a cell membrane. What is the general name of proteins that utilize enzymes to assist in the moving of another molecule across a cell membrane?"},"del":["pg"],"order":["qt","n","s","f","q","a"]},
 {"i":12360,"m":5,"set":{"s":"bio"}},
 {"i":12361,"m":6,"set":{"a.ac":["PREPLANETARY NEBULA","PPN"]}},
 {"i":12362,"m":7},
@@ -243,6 +244,7 @@
 {"i":12462,"m":16,"set":{"a.ac":["isostatic equilibrium"]}},
 {"i":12463,"m":17},
 {"i":12464,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":87524,"m":19,"set":{"a.t":"(−1.2√3, 1.2)"}},
 {"i":12465,"m":20,"set":{"a.t":"2.3"}},
 {"i":12466,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12467,"m":22,"set":{"s":"phys","a.t":"Ions/protons in the Booster are travelling at speeds where their frequency isn’t constant"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -398,6 +400,7 @@
 {"i":12618,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12619,"m":36},
 {"i":12620,"m":37,"set":{"q":"Cataclysmic variables are stars that irregularly increase in brightness. Identify all of the following 3 statements regarding cataclysmic variable stars that are true: 1) Cataclysmic variables are composed of neutron star binaries; 2) Cataclysmic variables irregularly increase in brightness by a large factor and then fall to a dormant state; 3) Cataclysmic variables emit in the x - ray and gamma-ray ranges."}},
+{"i":125086,"m":38,"del":["pg"],"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":12621,"m":39},
 {"i":12622,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12623,"m":41},
@@ -594,6 +597,7 @@
 {"i":12810,"m":44,"set":{"q":"What kind of cell is activated by MHC - 1 antigen complexes and kills infected cells by releasing proteins called granzymes and perforin?","a.ac":["cytotoxic T lymphocyte","CTL","killer T cell"]}},
 {"i":12811,"m":45}],
 [
+{"i":85887,"m":0},
 {"i":12813,"m":1},
 {"i":12814,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12815,"m":3,"set":{"a.ac":["Amontons's law"]}},
@@ -648,11 +652,13 @@
 {"i":12864,"m":6},
 {"i":12865,"m":7},
 {"i":12866,"m":8,"set":{"c.W":"-10 plus 12i"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":85888,"m":9,"set":{"q":"Quadrilateral ABCD is rotated 90° counterclockwise around the origin and dilated by a factor of 3 with the center of dilation located at the origin. If the coordinates of quadrilateral ABCD are A(–2, 2), B(0, 2), C(0, –1), and D(–2, 0), what are the coordinates of A’ after rotation and dilation?"}},
 {"i":12867,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12868,"m":11},
 {"i":12869,"m":12},
 {"i":12870,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12871,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":85889,"m":15,"set":{"f":"SA"}},
 {"i":12872,"m":16,"set":{"q":"What is the name of the large, threadlike formations of gravitationally bound galaxies that form the boundaries between large voids in the universe?","a.ac":["filaments","cosmic filaments"]}},
 {"i":12873,"m":17},
 {"i":12874,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -774,12 +780,5 @@
 {"i":12989,"m":42,"set":{"c.W":"CrO4 2 minus","c.X":"Cr2O7 2 minus"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12990,"m":43},
 {"i":12991,"m":44},
-{"i":12992,"m":45,"set":{"q":"The synthesis of which substance occurs via the enzymatic transfer of a phosphocholine from phosphatidylcholine to a ceramide?"}}],
-[
-{"i":85887,"m":0}],
-[
-{"i":85888,"m":9,"set":{"q":"Quadrilateral ABCD is rotated 90° counterclockwise around the origin and dilated by a factor of 3 with the center of dilation located at the origin. If the coordinates of quadrilateral ABCD are A(–2, 2), B(0, 2), C(0, –1), and D(–2, 0), what are the coordinates of A’ after rotation and dilation?"}},
-{"i":85889,"m":15,"set":{"f":"SA"}}],
-[
-{"i":87524,"m":19,"set":{"a.t":"(−1.2√3, 1.2)"}}]
+{"i":12992,"m":45,"set":{"q":"The synthesis of which substance occurs via the enzymatic transfer of a phosphocholine from phosphatidylcholine to a ceramide?"}}]
 ]

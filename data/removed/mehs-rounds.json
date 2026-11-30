@@ -6,6 +6,7 @@
 {"i":12912,"s":"chem","f":"MC","qt":"tossup","n":6,"q":"Which of the following best describes the enthalpy of reaction when work is done on either the system or surroundings?","a":{"t":"POSITIVE ON THE SYSTEM","l":"X"},"c":{"W":"Positive on the system, positive on the surroundings","X":"Negative on the system, positive on the surroundings","Y":"Positive on the system, negative on the surroundings","Z":"Negative on the system, negative on the surroundings"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "ME HS Round 10", "r": 10, "u": "https://lebot.djiang.xyz/packets/MEHS%20Rounds/ME%20HS%20Round%2010.pdf","q":[
+{"i":125084,"qt":"tossup","n":7,"s":"phys","f":"SA","q":"Giving your answer in pi kilogram meters per second squared, and in scientific notation rounded to the nearest tenth, along with assuming that Planck’s constant is 6.6 × 10^-34, what is the angular momentum of an electron with a principal quantum number of 2?","a":{"t":"2.1 × 10^-34"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":12306,"s":"chem","f":"MC","qt":"tossup","n":22,"q":"Which of the following is an example of an aromatic compound?","a":{"t":"Propene","l":"Y"},"c":{"W":"2-Methyl tetrahydrofuran","X":"Aniline","Y":"Propene","Z":"Toluene"},"pg":11,"x":"aniline and toluene are both aromatic, propene is not"}
 ]},
 {"rl": "ME HS Round 11", "r": 11, "u": "https://lebot.djiang.xyz/packets/MEHS%20Rounds/ME%20HS%20Round%2011.pdf","q":[

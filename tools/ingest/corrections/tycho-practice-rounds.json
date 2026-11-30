@@ -94,7 +94,8 @@
 {"i":97627,"m":36,"set":{"s":"chem","n":42},"sub":{"a":["t","l"]}},
 {"i":97628,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":43,"q":"What criterion in nuclear fusion research is an important general measure of a system that defines the conditions needed for a fusion reactor to reach ignition, or self-sustaining fusion?","a":true,"a.t":"Lawson criterion"},"order":["s","f","qt","n","q","a"]},
 {"i":97629,"m":38,"set":{"n":44}},
-{"i":97630,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":45,"q":"Sort the following sugars into a series of increasing numbers of carbon atoms present: Xylose, Glyceraldehyde, Erythrose, Talose","a":true,"a.t":"Glyceraldehyde, Erythrose, Xylose, Talose"},"order":["s","f","qt","n","q","a"]}],
+{"i":97630,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":45,"q":"Sort the following sugars into a series of increasing numbers of carbon atoms present: Xylose, Glyceraldehyde, Erythrose, Talose","a":true,"a.t":"Glyceraldehyde, Erythrose, Xylose, Talose"},"order":["s","f","qt","n","q","a"]},
+{"i":126628,"m":15,"set":{"n":47},"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}}],
 [
 {"i":97632,"m":2,"set":{"n":3},"sub":{"a":["t","l"]}},
 {"i":97633,"m":3,"set":{"n":3},"sub":{"a":["t","l"]}},
@@ -146,6 +147,7 @@
 {"i":97682,"m":7,"sub":{"a":["t","l"]}},
 {"i":97683,"m":9,"set":{"q":"The Henderson-Hasselbalch equation can provide the percent dissociation of a weak acid. When the pH is equal to *pK_a*, the weak acid is which of the following?"},"sub":{"a":["t","l"]}},
 {"i":97684,"m":10,"sub":{"a":["t","l"]}},
+{"i":126631,"m":13,"set":{"q":"Solve the following equation for x: (x - 9)^(2/3) = 16","c.W":"73","c.X":"± 73","c.Y":"73 and -55","c.Z":"-649","a.t":"73 and -55"},"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":97685,"m":19,"set":{"q":"Give, by name or number, all of the following statements that are TRUE of Ampere's law: 1) The magnetic field a distance r from a straight current-carrying wire falls as the first power of r, 2) The number of turns in a solenoid is independent of magnetic field strength, 3) Two wires carrying currents in opposite directions attract."}},
 {"i":97686,"m":20,"set":{"s":"chem"},"sub":{"a":["t","l"]}},
 {"i":97687,"m":21,"set":{"q":"What is the determinant of the 2 by 2 matrix whose first row is 2 and -3 and whose second row is -8 and -4?"}}],

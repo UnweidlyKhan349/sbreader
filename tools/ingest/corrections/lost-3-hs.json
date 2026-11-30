@@ -564,6 +564,7 @@
 {"i":97014,"m":15,"set":{"q":"Order the following three weather phenomena by increasing CAPE: 1) Hurricanes; 2) Tornadoes; 3) Dust Devils"},"order":["s","qt","n","f","q","a"]},
 {"i":97015,"m":16,"set":{"q":"Identify all of the following three quantities which, if increased, would increase the size of Europa's subsurface ocean: 1) Concentration of core Iron-56; 2) Concentration of subsurface ammonia; 3) Eccentricity of Europa's orbit","a.t":"2, 3"},"order":["s","qt","n","f","q","a"]},
 {"i":97016,"m":17,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
+{"i":125081,"m":18,"set":{"q":"A large glob of cookie dough is on a conveyor belt traveling in the positive x direction at a relativistic velocity v. A rectangular cookie cutter of dimensions 6 cm by 7 cm in the x and y directions, respectively, cuts out a cookie. After the conveyor belt stops, the cut cookie is observed to be square. What is the value of v^2/c^2?"},"order":["qt","n","s","f","q","a"]},
 {"i":97018,"m":19,"order":["s","qt","n","f","q","a"]},
 {"i":97019,"m":20,"set":{"q":"If f(x)+f(1-x)=x^2 for all real x, find the integral from 0 to 1 of f(x)."},"order":["s","qt","n","f","q","a"]},
 {"i":97020,"m":21,"set":{"q":"Identify all of the following 4 amino acids that are classified as both glucogenic and ketogenic: 1) Leucine; 2) Isoleucine; 3) Asparagine; 4) Threonine","a.t":"2, 4"},"order":["s","qt","n","f","q","a"]},

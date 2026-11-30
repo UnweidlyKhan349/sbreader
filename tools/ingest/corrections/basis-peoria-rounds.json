@@ -1,8 +1,17 @@
 [
 [
-{"i":1117,"m":0},
-{"i":1118,"m":1,"set":{"q":"Unlike Cartilaginous Fish such as sharks, Bony fish do not rely on their pectoral fins to stay afloat. Instead, they possess a structure theorized to have an evolutionary relationship with the lung and allows the fish to maintain buoyancy. What is the na me of this structure?","a.ac":["gas bladder","air bladder"]}},
-{"i":1119,"m":2},
+{"i":1117,"m":0}],
+[
+{"i":74087,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":1,"q":"A stack of thylakoids in a chloroplast is known as what?","a":true,"a.t":"Granum"},"order":["s","f","qt","n","q","a"]}],
+[
+{"i":1118,"m":1,"set":{"q":"Unlike Cartilaginous Fish such as sharks, Bony fish do not rely on their pectoral fins to stay afloat. Instead, they possess a structure theorized to have an evolutionary relationship with the lung and allows the fish to maintain buoyancy. What is the na me of this structure?","a.ac":["gas bladder","air bladder"]}}],
+[
+{"i":74085,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":1,"q":"Calculate the freezing point of a 3 molal solution of calcium chloride. Assume Kf is 1.9. Give your answer in Celsius.","a":true,"a.t":"-17.1","a.ac":["-17.1 c","-17.1 degrees"]},"order":["s","f","qt","n","q","a"]}],
+[
+{"i":1119,"m":2}],
+[
+{"i":74086,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":2,"q":"Sound waves in the ear cause the tympanic membrane to vibrate which then causes movement in the ossicles. The movement of the ossicles then causes this structure to vibrate, which leads to movement of fluid in the cochlea. What structure is this?","a":true,"a.t":"OVAL WINDOW"},"order":["s","f","qt","n","q","a"]}],
+[
 {"i":1121,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1122,"m":5},
 {"i":1123,"m":6,"set":{"q":"Find the second derivative of the following function: y=x^4 +x^2","a.t":"12x^2 + 2"}},
@@ -43,9 +52,7 @@
 {"i":1158,"m":43},
 {"i":1159,"m":44}],
 [
-{"i":74087,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":1,"q":"A stack of thylakoids in a chloroplast is known as what?","a":true,"a.t":"Granum"},"order":["s","f","qt","n","q","a"]},
-{"i":74085,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":1,"q":"Calculate the freezing point of a 3 molal solution of calcium chloride. Assume Kf is 1.9. Give your answer in Celsius.","a":true,"a.t":"-17.1","a.ac":["-17.1 c","-17.1 degrees"]},"order":["s","f","qt","n","q","a"]},
-{"i":74086,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":2,"q":"Sound waves in the ear cause the tympanic membrane to vibrate which then causes movement in the ossicles. The movement of the ossicles then causes this structure to vibrate, which leads to movement of fluid in the cochlea. What structure is this?","a":true,"a.t":"OVAL WINDOW"},"order":["s","f","qt","n","q","a"]}],
+{"i":85424,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"Compute lim_(x→1)(x-1)/(√x-1)","a":true,"a.t":"2"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":1160,"m":0},
 {"i":1161,"m":1},
@@ -95,7 +102,10 @@
 {"i":1205,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":1206,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What is the longest muscle in the human body?","a":true,"a.t":"Sartorius","pg":2},"order":["s","f","qt","n","q","a","pg"]},
-{"i":1207,"m":0,"set":{"q":"What is the main muscle that allows us to sit cross-legged? This muscle also acts as a synergist for many other movements in the thigh and hips."}},
+{"i":1207,"m":0,"set":{"q":"What is the main muscle that allows us to sit cross-legged? This muscle also acts as a synergist for many other movements in the thigh and hips."}}],
+[
+{"i":74088,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":1,"q":"Electricity is passed through the gas-filled tube in a CFL bulb, which produces UV light. A coating absorbs this UV light and produces visible light. What is this coating made from?","a":true,"a.t":"Phosphors"},"order":["s","f","qt","n","q","a"]}],
+[
 {"i":1208,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1209,"m":2},
 {"i":1210,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -119,6 +129,7 @@
 {"i":1228,"m":19,"set":{"s":"phys"}},
 {"i":1229,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":12,"q":"Which of the following scientists did NOT contribute to the discovery and testing of Thermoelectricity?","c":true,"c.W":"Thomas Johann Seebeck","c.X":"Alexandre Edmond Becquerel","c.Y":"Jean Charles Athanase Peltier","c.Z":"Lord Kelvin","a":true,"a.t":"Alexandre Edmond Becquerel","a.l":"X","pg":7},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":1230,"m":20,"set":{"a.ac":["sars-cov-2","sars cov 2","severe acute respiratory syndrome coronavirus 2"]}},
+{"i":85816,"m":21,"set":{"q":"Identify all of the following that are direct symptoms of COVID-19. (1) Muscle fatigue. (2) Back pain. (3) Diarrhea. (4) Shortness of breath. (5) Blurred vision."}},
 {"i":1231,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1232,"m":23,"set":{"a.ac":["law of constant heat summation"]}},
 {"i":1233,"m":24,"set":{"c.Y":"If the speed of a fluid particle increases as it travels along a horizontal streamline, the pressure of the fluid must decrease, and conversely","c.Z":"In laminar flow the velocity of the moving fluid at any fixed point does not change with time, either in magnitude or in direction","a.t":"A change in the pressure applied to an enclosed incompressible fluid is transmitted undiminished to every portion of the fluid and to the walls of the containing vessel"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -138,8 +149,6 @@
 {"i":1247,"m":37,"set":{"q":"Find the derivative of the function f(x) = sin^3(x).","a.t":"3sin^2(x)cos(x)","a.ac":["3(sin x)^2 cos x"]}},
 {"i":1248,"m":38},
 {"i":1249,"m":39}],
-[
-{"i":74088,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":1,"q":"Electricity is passed through the gas-filled tube in a CFL bulb, which produces UV light. A coating absorbs this UV light and produces visible light. What is this coating made from?","a":true,"a.t":"Phosphors"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":1250,"m":0,"set":{"c.Y":"Acid-fast stain","a.t":"Acid-fast stain"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1251,"m":1,"set":{"q":"The acid-fast stain is most commonly used on organisms of the genus Mycobacterium. Name the 2 most important pathogens from this genus.","a.ac":["m. tuberculosis, m. leprae","m tuberculosis and m leprae"]}},
@@ -225,6 +234,7 @@
 {"i":1331,"m":35,"set":{"q":"HIV is a sexually-transmitted disease that attacks the cells of the body’s immune system. What type of immune cells does HIV target?"}},
 {"i":1332,"m":36,"set":{"q":"HIV specifically targets CD4 cells within the body, which are also known as helper T cells. Acquired Immunodeficiency Syndrome (AIDS) is diagnosed when the CD4 cell count drops below how many cells per cubic millimeter."}},
 {"i":1333,"m":37,"set":{"a.ac":["carboxyl","carboxyl group","COOH"]}},
+{"i":85942,"m":38,"set":{"q":"Answer the following about ethers. A) What functional group is represented by an oxygen connected to two alkyl or aryl groups? B) What common solvent and anaesthetic contains the functional group identified in part A?","a.t":"A) ETHER; B) DIETHYL ETHER","a.ac":["ether and diethyl ether"]}},
 {"i":1334,"m":39},
 {"i":1335,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":21,"q":"In Gauss’s Law, the electric flux in a Gaussian surface is equal to the enclosed charge divided by what constant?","a":true,"a.t":"VACUUM PERMITTIVITY","a.ac":["PERMITTIVITY OF FREE SPACE","ELECTRIC CONSTANT"],"pg":10},"order":["s","f","qt","n","q","a","pg"]},
 {"i":1336,"m":40},
@@ -238,6 +248,7 @@
 {"i":1343,"m":3,"set":{"a.ac":["C -1, O +1","carbon -1 and oxygen +1"]}},
 {"i":1344,"m":4},
 {"i":1345,"m":5},
+{"i":85817,"m":6,"set":{"f":"SA"}},
 {"i":1346,"m":7,"set":{"a.t":"72π cm^3/sec","a.ac":["72pi","72π","72*pi cm^3/s"]}},
 {"i":1347,"m":8,"set":{"a.ac":["CARBON STARS","c-type star","c star"]}},
 {"i":1348,"m":9,"set":{"a.ac":["wr stars"]}},
@@ -246,8 +257,11 @@
 {"i":1351,"m":12},
 {"i":1352,"m":13},
 {"i":1353,"m":14},
+{"i":85943,"m":15,"set":{"q":"A) How many pi electrons are in benzene? B) What is the bond order of the C-C bonds in benzene?","a.t":"A) 6; B) 1.5","a.ac":["6 and 1.5"]}},
 {"i":1354,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":86000,"m":17,"set":{"f":"SA","a.t":"A) WEBER; B) HENRY; C) DEBYE"}},
 {"i":1355,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":85818,"m":19,"set":{"f":"SA","q":"Assuming that sin(37°) = 3/5 and cos(37°) = 4/5, convert the cylindrical coordinate (5, 37°, 6) to Cartesian coordinates."}},
 {"i":1356,"m":20,"set":{"a.ac":["z=0.4"]}},
 {"i":1357,"m":21,"set":{"q":"A certain galaxy cluster has a redshift z = 0.01. Assuming Hubble’s constant to be 70 km/s/Mpc, what is the distance to the cluster in megaparsecs?"}},
 {"i":1358,"m":22,"set":{"s":"phys","q":"Which of the following would decrease the resistance of a wire?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -267,6 +281,7 @@
 {"i":1372,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1373,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":19,"q":"The epithalamus is part of what larger structure deep in the brain, which includes the subthalamus, thalamus, epithalamus, and hypothalamus? This structure is one of the main secondary vesicles during early brain development.","a":true,"a.t":"Diencephalon","pg":9},"order":["s","f","qt","n","q","a","pg"]},
 {"i":1374,"m":37},
+{"i":85944,"m":36,"set":{"q":"A) In diborane, what special type of bond is found in the center of the molecule? B) What compound of aluminum and chlorine commonly dimerizes? C) What pericyclic organic reaction is the mechanism for dimerization of cyclopentadiene?","a.t":"A) BENT BOND; B) Al2Cl6; C) DIELS-ALDER REACTION","a.ac":["3c2e BOND, BANANA BOND","banana bond, Al2Cl6, Diels-Alder","three-center two-electron bond, Al2Cl6, Diels-Alder"]}},
 {"i":1375,"m":38},
 {"i":1376,"m":39},
 {"i":1377,"m":40,"set":{"q":"What is the term for the algebraic technique used to convert a quadratic equation of the form ax^2 + bx + c to the form a(x - h)^2 + k for some values of h and k?","a.ac":["complete the square","completion of the square"]}},
@@ -276,6 +291,7 @@
 [
 {"i":1381,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1382,"m":1,"set":{"c.Y":"Gram-negative"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":1383,"m":2},
 {"i":1384,"m":3,"set":{"a.ac":["ClO-"]}},
 {"i":1385,"m":4},
 {"i":1386,"m":5},
@@ -301,6 +317,7 @@
 {"i":1405,"m":21,"set":{"a.ac":["fertilized egg"]}},
 {"i":1406,"m":22,"set":{"a.ac":["superfluid"]}},
 {"i":1407,"m":23,"set":{"s":"phys"}},
+{"i":87519,"m":24,"set":{"a.t":"(1/6, 0)"}},
 {"i":1408,"m":25},
 {"i":1409,"m":26},
 {"i":1410,"m":27,"set":{"q":"What is the integral of x^7 + 3x^2 from 0 to 2 with respect to x?"}},
@@ -326,6 +343,7 @@
 {"i":1429,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1430,"m":5},
 {"i":1431,"m":6,"set":{"a.ac":["Bayes rule","Bayes' rule"]}},
+{"i":85819,"m":7},
 {"i":1433,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":5,"q":"What is the chemical formula of the tetrahedral silicate anions in olivine?","a":true,"a.t":"SiO4^(4-)","a.ac":["orthosilicate"],"pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":1434,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":5,"q":"What class of silicates that includes Benitoite arranges silicate tetrahedra in a ring structure?","a":true,"a.t":"CYCLOSILICATES","a.ac":["ring silicates"],"pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":1435,"m":8,"set":{"s":"phys","a.ac":["ultracapacitor"]}},
@@ -351,6 +369,7 @@
 {"i":1456,"m":26,"set":{"f":"MC","q":"Which of the following sets obeys the axiom of completeness?","c":true,"c.W":"The Natural Numbers","c.X":"The Real Numbers","c.Y":"The Rational Numbers","c.Z":"The Integers","a.t":"The Real Numbers","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":1457,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":17,"q":"What is the name for the type of sand, found in Venezuela and Alberta, containing high concentrations of bitumen?","a":true,"a.t":"TAR SAND","a.ac":["oil sands","oil sand"],"pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":1458,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":17,"q":"What two compounds make up gas hydrate?","a":true,"a.t":"METHANE AND WATER","a.ac":["CH4 AND H2O"],"pg":8},"order":["s","f","qt","n","q","a","pg"]},
+{"i":85820,"m":27,"set":{"s":"chem","f":"SA","a.ac":["Glycerin","propane-1,2,3-triol","1,2,3-propanetriol"]}},
 {"i":1459,"m":28,"set":{"s":"chem"}},
 {"i":1460,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1461,"m":30},
@@ -382,6 +401,8 @@
 {"i":1487,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1488,"m":16,"set":{"a.t":"x^5/120","a.ac":["x^5/5!","(1/120)x^5"]}},
 {"i":1489,"m":17,"set":{"a.t":"x - x^3/18+x^5/600","a.ac":["x-(1/18)x^3+(1/600)x^5"]}},
+{"i":1490,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":11,"q":"What was the first spacecraft to land on Venus?","a":true,"a.t":"VENERA 7","pg":6},"order":["s","f","qt","n","q","a","pg"]},
+{"i":85821,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":11,"q":"Answer the following questions about Venus. A) What acidic compound is found in the clouds of Venus? B) In antiquity how many planets was Venus believed to be?","a":true,"a.t":"A) SULFURIC ACID; B) 2","a.ac":["h2so4, two"],"pg":6},"order":["s","f","qt","n","q","a","pg"]},
 {"i":87686,"m":18,"set":{"s":"phys","f":"SA","q":"In liquid metal-cooled fast reactors, which metal is most commonly used to cool the fuel?"}},
 {"i":1491,"m":19,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1492,"m":20},
@@ -399,12 +420,14 @@
 {"i":1504,"m":28,"set":{"a.ac":["aars"]}},
 {"i":1505,"m":29,"set":{"a.ac":["glutamate and valine"]}},
 {"i":1506,"m":30,"set":{"a.ac":["colloidal suspensions"]}},
+{"i":87522,"m":31,"set":{"q":"Answer these questions about the types of colloids. 1) An emulsion is a mixture of two substances in what state of matter? 2) A sol is a dispersion of what state of matter in a liquid?","a.t":"1) LIQUID; 2) SOLID"}},
 {"i":1507,"m":32},
 {"i":1508,"m":33},
 {"i":1509,"m":34},
 {"i":1510,"m":35,"set":{"a.ac":["Augustin-Louis Cauchy","Augustin Cauchy"]}},
 {"i":1511,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":23,"q":"What is the term for a compact region at the center of a galaxy that has a much-higher-than-normal luminosity over at least some portion of the electromagnetic spectrum with characteristics indicating that the luminosity is not produced by stars?","a":true,"a.t":"ACTIVE GALACTIC NUCLEUS","pg":10},"order":["s","f","qt","n","q","a","pg"]},
-{"i":1512,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":23,"q":"What is the term for the apparent faster-than-light motion observed in some radio galaxies, quasars, and blazars? Bursts of energy moving out along the relativistic jets emitted from these objects can have a proper motion that appears greater than the speed of light.","a":true,"a.t":"SUPERLUMINAL MOTION","a.ac":["apparent superluminal motion"],"pg":10},"order":["s","f","qt","n","q","a","pg"]}],
+{"i":1512,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":23,"q":"What is the term for the apparent faster-than-light motion observed in some radio galaxies, quasars, and blazars? Bursts of energy moving out along the relativistic jets emitted from these objects can have a proper motion that appears greater than the speed of light.","a":true,"a.t":"SUPERLUMINAL MOTION","a.ac":["apparent superluminal motion"],"pg":10},"order":["s","f","qt","n","q","a","pg"]},
+{"i":124949,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":24,"q":"What is ∫_1^∞ 1/x^2 dx?","a":true,"a.t":"1"},"order":["qt","n","s","f","q","a"]}],
 [
 {"i":1513,"m":0,"set":{"c.W":"20 - 30 micrometers","c.X":"20 - 30 nanometers","c.Y":".5 micrometers - 20 nanometers","c.Z":"Less than .5 Micrometers","a.t":"Less than .5 Micrometers"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1514,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -435,12 +458,14 @@
 {"i":1540,"m":23},
 {"i":1541,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1542,"m":25,"set":{"a.t":"v(t) = Ct^(n+1)/(n+1) + v0"}},
+{"i":85822,"m":26},
 {"i":1543,"m":27,"set":{"q":"Which of the following is true of the planes 4x - 9y - z = 2 and x + 2y - 14z = -6?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1544,"m":28,"set":{"a.ac":["dyke"]}},
 {"i":1545,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1546,"m":30,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1547,"m":31,"set":{"s":"phys"}},
 {"i":1548,"m":32,"set":{"a.ac":["eosinophil","eosinophils"]}},
+{"i":85823,"m":33},
 {"i":1549,"m":34},
 {"i":1550,"m":35},
 {"i":1551,"m":36},
@@ -453,9 +478,11 @@
 {"i":1557,"m":0,"set":{"a.t":"During supination, the radius and ulna are parallel. During pronation, the radius and ulna form an X-shape."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":87687,"m":1,"set":{"q":"Answer the following questions. 1) What is the largest joint in the human body? 2) What bones articulate at this joint?","a.t":"1) Knee joint; 2) Femur, tibia and patella"}},
 {"i":1558,"m":2,"set":{"a.ac":["sulfur(VI) oxide"]}},
+{"i":85824,"m":3,"set":{"a.ac":["brownian movement"]}},
 {"i":1559,"m":4},
 {"i":1560,"m":5},
 {"i":1561,"m":6},
+{"i":85825,"m":7},
 {"i":1562,"m":8,"set":{"a.ac":["pp chain","p-p chain"]}},
 {"i":1563,"m":9,"set":{"a.ac":["he flash"]}},
 {"i":1564,"m":10,"set":{"s":"phys"}},
@@ -467,6 +494,7 @@
 {"i":1568,"m":15,"set":{"a.t":"Lagrangian","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":1569,"m":16,"set":{"a.t":"A: 1/2mv^2 + 1/2mr^2 ω^2 B: YES"}},
 {"i":1570,"m":17},
+{"i":85945,"m":18,"set":{"q":"The following equation in cylindrical coordinates: r = z defines which of the following surfaces?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1571,"m":19},
 {"i":1572,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":11,"q":"Which of the following rocks could be found in an accretionary wedge?","c":true,"c.W":"Sandstone","c.X":"Slate","c.Y":"Granite","c.Z":"Gabbro","a":true,"a.t":"Sandstone","a.l":"W","pg":6},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":1573,"m":20,"set":{"s":"phys","a.t":"Microreactors","a.ac":["Mini Nuclear Reactors","nuclear microreactors"]}},
@@ -491,7 +519,8 @@
 {"i":1592,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1593,"m":39,"set":{"a.ac":["grad"]}},
 {"i":1594,"m":40,"set":{"a.t":"yz cos(xyz) i + xz cos(xyz) j + xy cos(xyz) k","a.ac":["<yz cos(xyz), xz cos(xyz), xy cos(xyz)>","(yz cos(xyz), xz cos(xyz), xy cos(xyz))","cos(xyz)<yz, xz, xy>"]}},
-{"i":1595,"m":41,"set":{"a.ac":["pyroclastic density current","nuee ardente"]}}],
+{"i":1595,"m":41,"set":{"a.ac":["pyroclastic density current","nuee ardente"]}},
+{"i":1596,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":23,"q":"Mount Kilauea in Hawaii erupted continuously from what year until 2018?","c":true,"c.W":"1924","c.X":"1955","c.Y":"1983","c.Z":"2018","a":true,"a.t":"1983","a.l":"Y","pg":11},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
 {"i":1597,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Which of the following types of epithelium lines the upper respiratory tract?","c":true,"c.W":"Simple squamous epithelium","c.X":"Simple columnar epithelium","c.Y":"Pseudostratified columnar epithelium","c.Z":"Stratified cuboidal epithelium","a":true,"a.t":"Pseudostratified columnar epithelium","a.l":"Y","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":1598,"m":0,"set":{"a.t":"1) Hyaline cartilage; 2) Fibrocartilage","a.ac":["hyaline and fibrocartilage","hyaline, fibrocartilage"]}},
@@ -567,6 +596,7 @@
 {"i":1665,"m":20},
 {"i":1666,"m":21,"set":{"f":"MC","q":"Interosseous membranes fill the wide gap between two bones. For example, there is an interosseous membrane that connects the radius and ulna in the forearm. Interosseous membranes are an example of what broader type of joint?","c":true,"c.W":"Gomphosis","c.X":"Synchondrosis","c.Y":"Syndesmosis","c.Z":"Symphysis","a.t":"Syndesmosis","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":1667,"m":22,"set":{"a.t":"CYCLOADDITION REACTIONS, ELECTROCYCLIC REACTIONS, AND SIGMATROPIC REARRANGEMENTS","a.ac":["CYCLOADDITION, ELECTROCYCLIC, AND SIGMATROPIC","cycloaddition, electrocyclic reactions, sigmatropic rearrangements"]}},
+{"i":85946,"m":23,"set":{"q":"A) What type of cycloaddition is a Diels-Alder reaction? B) How many pi bonds are formed in a sigmatropic rearrangement? C) What is the name of the [3,3] sigmatropic rearrangement often found in aryl, allylic ethers?","a.t":"A) [4+2]; B) 0; C) CLAISEN REARRANGEMENT","a.ac":["[4+2], 0, claisen rearrangement","A) [4+2]; B) 0; C) CLAISEN"]}},
 {"i":1668,"m":24,"set":{"q":"The K α x - rays arising from a cobalt target have a wavelength of about 179 pm. Is the wavelength of the K α x - rays arising from a nickel target greater or less than 179 pm?"}},
 {"i":1669,"m":25,"set":{"q":"An electron is in a quantum state for which the magnitude of the electron’s orbital angular momentum L is (2√3) * ħ. How many projections of the electron’s orbital magnetic dipole moment on a z axis are allowed?"}},
 {"i":1670,"m":26,"set":{"a.ac":["CURL THEOREM","Stokes' theorem","Stokes theorem"]}},
@@ -587,7 +617,10 @@
 {"i":1685,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":23,"q":"Which class of T Tauri star is experiencing high levels of accretion?","c":true,"c.W":"FU Orionis","c.X":"RR Lyrae","c.Y":"UV Ceti","c.Z":"P Cygni","a":true,"a.t":"FU Orionis","a.l":"W","pg":11},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
 {"i":1686,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":1687,"m":1},
+{"i":1687,"m":1}],
+[
+{"i":73844,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":1,"q":"Assuming R = 8, what is the molar mass, in grams per mole, of a gas with a density of 1 g/L, a temperature of 27 C, and a pressure of 16 atm?","a":true,"a.t":"150"},"order":["s","f","qt","n","q","a"]}],
+[
 {"i":1688,"m":2},
 {"i":1689,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1690,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -630,14 +663,27 @@
 {"i":1727,"m":44,"set":{"a.ac":["an exoplanet","exoplanet"]}},
 {"i":1728,"m":45}],
 [
-{"i":73844,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":1,"q":"Assuming R = 8, what is the molar mass, in grams per mole, of a gas with a density of 1 g/L, a temperature of 27 C, and a pressure of 16 atm?","a":true,"a.t":"150"},"order":["s","f","qt","n","q","a"]}],
+{"i":85371,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":null,"q":"Which of the following has the highest bond dissociation energy?","c":true,"c.W":"H2","c.X":"F2","c.Y":"Br2","c.Z":"N2","a":true,"a.t":"N2","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
+{"i":85372,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"Simplify the fraction with numerator 3X^2+4XY+Y^2 and denominator X^2+2XY+Y^2","a":true,"a.t":"(3X+Y)/(X+Y)"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":1729,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":1730,"m":1},
+{"i":1729,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":73848,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":1,"q":"Convert 300 degrees to radians. Give your answer in terms of pi.","a":true,"a.t":"5π/3"},"order":["s","f","qt","n","q","a"]}],
+[
+{"i":1730,"m":1}],
+[
+{"i":73845,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":1,"q":"Name all of the following elements that are more electronegative than chlorine. 1) Oxygen 2) Nitrogen 3) Sulfur 4) Phosphorus","a":true,"a.t":"1 only"},"order":["s","f","qt","n","q","a"]}],
+[
 {"i":1731,"m":2},
-{"i":1732,"m":3,"set":{"a.ac":["group 5A","15"]}},
+{"i":1732,"m":3,"set":{"a.ac":["group 5A","15"]}}],
+[
+{"i":73846,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":2,"q":"What is the probability of drawing a jack or king from a standard 52 card deck?","a":true,"a.t":"2/13"},"order":["s","f","qt","n","q","a"]}],
+[
 {"i":1733,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":1734,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":3,"q":"Which of the following is not a unit of electrical power?","c":true,"c.W":"Volt-Coulomb per second","c.X":"Kilojoule per hour","c.Y":"Ampere-volt","c.Z":"Watt-hour","a":true,"a.t":"Watt-hour","a.l":"Z","pg":3},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":1734,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":3,"q":"Which of the following is not a unit of electrical power?","c":true,"c.W":"Volt-Coulomb per second","c.X":"Kilojoule per hour","c.Y":"Ampere-volt","c.Z":"Watt-hour","a":true,"a.t":"Watt-hour","a.l":"Z","pg":3},"order":["s","f","qt","n","q","a","c","pg"]}],
+[
+{"i":73847,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":3,"q":"What thermodynamic potential represents the maximum amount of reversible work a system can do at constant temperature and pressure?","a":true,"a.t":"GIBBS FREE ENERGY","a.ac":["gibbs energy"]},"order":["s","f","qt","n","q","a"]}],
+[
 {"i":1735,"m":5},
 {"i":1736,"m":6},
 {"i":1737,"m":7},
@@ -676,15 +722,18 @@
 {"i":1769,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1770,"m":42,"set":{"a.ac":["blue straggler star"]}}],
 [
-{"i":73848,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":1,"q":"Convert 300 degrees to radians. Give your answer in terms of pi.","a":true,"a.t":"5π/3"},"order":["s","f","qt","n","q","a"]},
-{"i":73845,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":1,"q":"Name all of the following elements that are more electronegative than chlorine. 1) Oxygen 2) Nitrogen 3) Sulfur 4) Phosphorus","a":true,"a.t":"1 only"},"order":["s","f","qt","n","q","a"]},
-{"i":73846,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":2,"q":"What is the probability of drawing a jack or king from a standard 52 card deck?","a":true,"a.t":"2/13"},"order":["s","f","qt","n","q","a"]},
-{"i":73847,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":3,"q":"What thermodynamic potential represents the maximum amount of reversible work a system can do at constant temperature and pressure?","a":true,"a.t":"GIBBS FREE ENERGY","a.ac":["gibbs energy"]},"order":["s","f","qt","n","q","a"]}],
+{"i":85373,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":null,"q":"What law states that the total pressure in a reaction chamber is equal to the sum of the partial pressures of the components?","a":true,"a.t":"DALTON'S LAW OF PARTIAL PRESSURES","a.ac":["DALTON'S LAW"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":1771,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":1772,"m":1},
+{"i":1772,"m":1}],
+[
+{"i":74082,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":1,"q":"Solubility of ionic solids in water is based on the formation of what type of intermolecular force?","a":true,"a.t":"ION DIPOLE INTERACTION","a.ac":["ion-dipole","ion dipole forces","ion-dipole force"]},"order":["s","f","qt","n","q","a"]}],
+[
 {"i":1773,"m":2},
-{"i":1774,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":1774,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":74083,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":2,"q":"A bullet is fired from a gun with an initial velocity of 9.8 meters per second on Earth. Assuming no air resistance. Find the maximum range in meters to one decimal place.","a":true,"a.t":"9.8"},"order":["s","f","qt","n","q","a"]}],
+[
 {"i":1775,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1776,"m":5},
 {"i":1777,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -725,11 +774,11 @@
 {"i":1813,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1814,"m":44,"set":{"f":"MC","q":"Which of the following rocks is darkest in color?","c":true,"c.W":"Basalt","c.X":"Rhyolite","c.Y":"Granite","c.Z":"Limestone","a.t":"Basalt","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
-{"i":74082,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":1,"q":"Solubility of ionic solids in water is based on the formation of what type of intermolecular force?","a":true,"a.t":"ION DIPOLE INTERACTION","a.ac":["ion-dipole","ion dipole forces","ion-dipole force"]},"order":["s","f","qt","n","q","a"]},
-{"i":74083,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":2,"q":"A bullet is fired from a gun with an initial velocity of 9.8 meters per second on Earth. Assuming no air resistance. Find the maximum range in meters to one decimal place.","a":true,"a.t":"9.8"},"order":["s","f","qt","n","q","a"]}],
-[
 {"i":1815,"m":0},
-{"i":1816,"m":1},
+{"i":1816,"m":1}],
+[
+{"i":74084,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Find the center of mass of a cone with a circular base of radius 3, centered at the origin, and an apex at (0, 12, 0). Give your answer in the form (x, y, z).","a":true,"a.t":"(0, 3, 0)"},"order":["s","f","qt","n","q","a"]}],
+[
 {"i":1817,"m":2},
 {"i":1818,"m":3},
 {"i":1819,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -760,6 +809,7 @@
 {"i":1845,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1846,"m":31},
 {"i":1847,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":1848,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1849,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":18,"q":"Rank the following states from most greenhouse gas emissions to least greenhouse gas emissions: 1) Michigan, 2) Ohio, 3) Texas, 4) Indiana, 5) California","a":true,"a.t":"3, 5, 2, 4, 1","a.ac":["Texas, California, Ohio, Indiana, Michigan"],"pg":9},"order":["s","f","qt","n","q","a","pg"]},
 {"i":1850,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1851,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -770,53 +820,5 @@
 {"i":1856,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1857,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1858,"m":41,"set":{"a.ac":["glacial horn","pyramidal peak","horn peak"]}},
-{"i":1859,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":23,"q":"What type of moraine was deposited at the terminus of a glacier?","a":true,"a.t":"END MORAINE","a.ac":["terminal moraine"],"pg":11},"order":["s","f","qt","n","q","a","pg"]}],
-[
-{"i":74084,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Find the center of mass of a cone with a circular base of radius 3, centered at the origin, and an apex at (0, 12, 0). Give your answer in the form (x, y, z).","a":true,"a.t":"(0, 3, 0)"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":85371,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":null,"q":"Which of the following has the highest bond dissociation energy?","c":true,"c.W":"H2","c.X":"F2","c.Y":"Br2","c.Z":"N2","a":true,"a.t":"N2","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
-{"i":85372,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"Simplify the fraction with numerator 3X^2+4XY+Y^2 and denominator X^2+2XY+Y^2","a":true,"a.t":"(3X+Y)/(X+Y)"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":85373,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":null,"q":"What law states that the total pressure in a reaction chamber is equal to the sum of the partial pressures of the components?","a":true,"a.t":"DALTON'S LAW OF PARTIAL PRESSURES","a.ac":["DALTON'S LAW"]},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":85424,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"Compute lim_(x→1)(x-1)/(√x-1)","a":true,"a.t":"2"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":85816,"m":21,"set":{"q":"Identify all of the following that are direct symptoms of COVID-19. (1) Muscle fatigue. (2) Back pain. (3) Diarrhea. (4) Shortness of breath. (5) Blurred vision."}}],
-[
-{"i":85817,"m":6,"set":{"f":"SA"}},
-{"i":85818,"m":19,"set":{"f":"SA","q":"Assuming that sin(37°) = 3/5 and cos(37°) = 4/5, convert the cylindrical coordinate (5, 37°, 6) to Cartesian coordinates."}}],
-[
-{"i":85819,"m":7},
-{"i":85820,"m":27,"set":{"s":"chem","f":"SA","a.ac":["Glycerin","propane-1,2,3-triol","1,2,3-propanetriol"]}}],
-[
-{"i":85821,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":11,"q":"Answer the following questions about Venus. A) What acidic compound is found in the clouds of Venus? B) In antiquity how many planets was Venus believed to be?","a":true,"a.t":"A) SULFURIC ACID; B) 2","a.ac":["h2so4, two"],"pg":6},"order":["s","f","qt","n","q","a","pg"]}],
-[
-{"i":85822,"m":26},
-{"i":85823,"m":33}],
-[
-{"i":85824,"m":3,"set":{"a.ac":["brownian movement"]}},
-{"i":85825,"m":7}],
-[
-{"i":85942,"m":38,"set":{"q":"Answer the following about ethers. A) What functional group is represented by an oxygen connected to two alkyl or aryl groups? B) What common solvent and anaesthetic contains the functional group identified in part A?","a.t":"A) ETHER; B) DIETHYL ETHER","a.ac":["ether and diethyl ether"]}}],
-[
-{"i":85943,"m":15,"set":{"q":"A) How many pi electrons are in benzene? B) What is the bond order of the C-C bonds in benzene?","a.t":"A) 6; B) 1.5","a.ac":["6 and 1.5"]}},
-{"i":85944,"m":36,"set":{"q":"A) In diborane, what special type of bond is found in the center of the molecule? B) What compound of aluminum and chlorine commonly dimerizes? C) What pericyclic organic reaction is the mechanism for dimerization of cyclopentadiene?","a.t":"A) BENT BOND; B) Al2Cl6; C) DIELS-ALDER REACTION","a.ac":["3c2e BOND, BANANA BOND","banana bond, Al2Cl6, Diels-Alder","three-center two-electron bond, Al2Cl6, Diels-Alder"]}}],
-[
-{"i":85945,"m":18,"set":{"q":"The following equation in cylindrical coordinates: r = z defines which of the following surfaces?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":85946,"m":23,"set":{"q":"A) What type of cycloaddition is a Diels-Alder reaction? B) How many pi bonds are formed in a sigmatropic rearrangement? C) What is the name of the [3,3] sigmatropic rearrangement often found in aryl, allylic ethers?","a.t":"A) [4+2]; B) 0; C) CLAISEN REARRANGEMENT","a.ac":["[4+2], 0, claisen rearrangement","A) [4+2]; B) 0; C) CLAISEN"]}}],
-[
-{"i":86000,"m":17,"set":{"f":"SA","a.t":"A) WEBER; B) HENRY; C) DEBYE"}}],
-[
-{"i":87519,"m":24,"set":{"a.t":"(1/6, 0)"}}],
-[
-{"i":87522,"m":31,"set":{"q":"Answer these questions about the types of colloids. 1) An emulsion is a mixture of two substances in what state of matter? 2) A sol is a dispersion of what state of matter in a liquid?","a.t":"1) LIQUID; 2) SOLID"}}],
-[
-{"i":1383,"m":2}],
-[
-{"i":1490,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":11,"q":"What was the first spacecraft to land on Venus?","a":true,"a.t":"VENERA 7","pg":6},"order":["s","f","qt","n","q","a","pg"]}],
-[
-{"i":1596,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":23,"q":"Mount Kilauea in Hawaii erupted continuously from what year until 2018?","c":true,"c.W":"1924","c.X":"1955","c.Y":"1983","c.Z":"2018","a":true,"a.t":"1983","a.l":"Y","pg":11},"order":["s","f","qt","n","q","a","c","pg"]}],
-[
-{"i":1848,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}]
+{"i":1859,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":23,"q":"What type of moraine was deposited at the terminus of a glacier?","a":true,"a.t":"END MORAINE","a.ac":["terminal moraine"],"pg":11},"order":["s","f","qt","n","q","a","pg"]}]
 ]

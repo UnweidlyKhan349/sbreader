@@ -1,9 +1,16 @@
 [
 [
-{"i":29425,"m":0,"set":{"a.ac":["Alpha","helium nucleus","helium-4 nucleus"]}},
+{"i":29425,"m":0,"set":{"a.ac":["Alpha","helium nucleus","helium-4 nucleus"]}}],
+[
+{"i":70050,"m":277,"set":{"q":"A reaction with positive values for both ΔH and ΔS best fits which of the following descriptions?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70051,"m":278}],
+[
 {"i":29428,"m":3,"set":{"q":"Compute the sum of the infinite geometric series with first term 1 and second term − 1/3.","a.t":"3/4","a.ac":["0.75"]}},
 {"i":29429,"m":4},
-{"i":29430,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":29430,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70052,"m":6,"set":{"q":"A student is sitting in a boat floating in Lake Lagunita with a rock in hand. She throws the rock overboard, where it sinks to the floor of the lake. To an outside observer, what happens to the water level of Lake Lagunita as a result?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":29432,"m":7},
 {"i":29433,"m":8},
 {"i":29434,"m":9,"set":{"q":"Identify all of the following three intermolecular interactions that are present in an aqueous solution of HF: 1) Ion-dipole interactions; 2) Hydrogen bonding; 3) London dispersion forces."}},
@@ -23,7 +30,10 @@
 {"i":29448,"m":23,"set":{"q":"Rank the following four atoms from smallest to largest by atomic or ionic radius: 1) Mg^(2+); 2) Na^(+); 3) F^(–); 4) O^(2–).","a.t":"1,2,3,4"}},
 {"i":29449,"m":24},
 {"i":29450,"m":25,"set":{"s":"chem","q":"Scientists at the Stanford Nanofabrication Facility are using xenon difluoride to create silicon wafers. Which of the following describes both the molecular geometry and electron pair geometry, respectively, of xenon difluoride?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29451,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":29451,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70053,"m":27,"set":{"q":"The Lucas sequence is defined similarly to the Fibonacci sequence but with different initial numbers. Specifically, the first Lucas number is 2, the second Lucas number is 1, and each successive Lucas number is the sum of the previous two Lucas numbers. What is the ninth Lucas number?"}}],
+[
 {"i":29453,"m":28,"set":{"a.ac":["Gause’s law","gause's principle"]}},
 {"i":29454,"m":29,"set":{"q":"The smooth endoplasmic reticulum detoxifies drugs and other harmful compounds primarily through the addition of what functional group?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29455,"m":30},
@@ -105,10 +115,16 @@
 {"i":29529,"m":12,"set":{"q":"The azimuthal quantum number most directly dictates which of the following properties of an electron orbital in an atom?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29530,"m":13,"set":{"q":"At equilibrium, which of the following statements is true about the relationship between delta G and the equilibrium constant?","c.W":"Delta G of the system is at its maximum, and Δ G = RT ln k","c.X":"Delta G of the system is at its minimum, and Δ G = − RT ln k","c.Y":"Delta G of the system is zero, and ΔG° = − RT ln K","a.t":"Delta G of the system is zero, and ΔG° = − RT ln K"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29531,"m":14,"set":{"s":"chem","q":"Researchers at the SLAC-Stanford Battery Center are testing sodium-ion batteries because they may be more reliable than lithium-ion batteries for energy storage. Identify all of the following three statements that are true comparing lithium and sodium: 1) Lithium is more reactive than sodium; 2) Lithium has a higher electronegativity than sodium; 3) Lithium has a higher metallic character than sodium."}},
-{"i":29532,"m":15,"set":{"s":"chem","q":"Researchers at SLAC are using the Stanford Synchrotron Radiation Lightsource to study how mercury accumulated in fish becomes toxic. This toxicity is primarily due to the synthesis of what biologically-derived mercury compound by microbes in fish?"}},
+{"i":29532,"m":15,"set":{"s":"chem","q":"Researchers at SLAC are using the Stanford Synchrotron Radiation Lightsource to study how mercury accumulated in fish becomes toxic. This toxicity is primarily due to the synthesis of what biologically-derived mercury compound by microbes in fish?"}}],
+[
+{"i":70000,"m":16,"set":{"q":"Which of the following best explains how microRNA acts to block protein synthesis?","a.t":"Facilitates mRNA recognition in protein complexes that cleaves mRNA"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":29534,"m":17,"set":{"q":"Caspases initiate apoptosis by acting via which of the following enzymatic mechanisms?","pg":9},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29535,"m":18},
-{"i":29536,"m":19},
+{"i":29536,"m":19}],
+[
+{"i":70002,"m":342,"set":{"q":"Wadati-Benioff zones are located at which of the following types of plate boundaries?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":29538,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29539,"m":22,"set":{"c.W":"sin (π nx)","c.X":"sin(2π nx)","c.Y":"sin (π x / n)","c.Z":"sin(2π x / n)","a.t":"sin (π nx)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29540,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -141,14 +157,21 @@
 {"i":29567,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29568,"m":5,"set":{"q":"Which of the following statements about solubility is correct?","c.W":"Al(OH)3 is soluble in strong base solution"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29569,"m":6,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29570,"m":7,"set":{"q":"Researchers in Stanford’s Natural Language Processing Lab are studying the architecture of large language models. Most current LLMs are based on what deep learning architecture, which converts tokens into vectors and passes them through alternating attention and feedforward layers before turning them back into tokens?","a.ac":["transformer model"]}},
+{"i":29570,"m":7,"set":{"q":"Researchers in Stanford’s Natural Language Processing Lab are studying the architecture of large language models. Most current LLMs are based on what deep learning architecture, which converts tokens into vectors and passes them through alternating attention and feedforward layers before turning them back into tokens?","a.ac":["transformer model"]}}],
+[
+{"i":70003,"m":8,"set":{"q":"Let p(x) be a degree m polynomial, q(x) be a degree n polynomial, and r(x) = p(q(x)). In terms of m and n, what is the degree of r′ (x)?","a.t":"mn − 1"}}],
+[
 {"i":29572,"m":9,"set":{"q":"The following rotations are performed, in order, on an object: rotation about x by 90°, rotation about y by 90°, rotation about z by 90°, rotation about x by −90°, rotation about y by −90°, and rotation about z by −90°. Which of the following is equivalent to this sequence of operations?","c.X":"Rotation about x by 180°","c.Y":"Rotation about y by 180°","c.Z":"Rotation about z by 180°","a.t":"Rotation about z by 180°"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29573,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29574,"m":11,"set":{"c.Y":"Thinner than average due to compression from pressure exerted by the overlying mountain","a.t":"Thicker than average due to the additional weight causing the crust to sink toward the mantle"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29575,"m":12,"set":{"q":"The primary of a 1-to-3 step-up transformer is connected to a source, and the secondary is connected to a resistor. If the resistor dissipates power P, which of the following best describes the power that would be dissipated by the resistor if it was connected directly to the source?","c.W":"P / 9","c.X":"P / 3","c.Y":"3 P","c.Z":"9 P","a.t":"P / 9"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29576,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29577,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29578,"m":15},
+{"i":29578,"m":15}],
+[
+{"i":70004,"m":246,"set":{"q":"Find the remainder when the polynomial 4x^2 − 9x + 5 is divided by x − 3."}},
+{"i":70005,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":9,"q":"Evaluate lim_(x→0+) x log x.","a":true,"a.t":"0"},"order":["s","f","qt","n","q","a"]}],
+[
 {"i":29581,"m":18,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29582,"m":19,"set":{"s":"bio","q":"Scientists in the Ricci Lab at Stanford are studying the fluidity of the phospholipid bilayer. Identify all of the following three statements that are true regarding membrane fluidity: 1) Cod living in the Arctic Ocean have membranes with more unsaturated hydrocarbon tails; 2) Saturated lipids increase membrane viscosity; 3) Cholesterol acts as a fluidity buffer in the cell membrane of plants."}},
 {"i":29583,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -162,7 +185,10 @@
 {"i":29591,"m":28,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29592,"m":29,"set":{"q":"Two charges are placed on the x-axis. A charge with magnitude 2 e is placed at x = 0, and a charge with magnitude − e is placed at x = 1. At which of the following locations on the x-axis is the total electric field equal to zero?","c.W":"x = 2 − √2","c.X":"x = 2 − √2 and x = 2 + √2","c.Y":"x = 2 + √2","a.t":"x = 2 + √2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29593,"m":30,"set":{"q":"What is the dot product of the two vectors ⟨3, −8, 1⟩ and ⟨4, 5, −4⟩?"}},
-{"i":29594,"m":31},
+{"i":29594,"m":31}],
+[
+{"i":70008,"m":32,"set":{"q":"Which of the following correctly describes how an El Niño event affects the thermocline in the western and eastern Pacific Ocean, respectively?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":29596,"m":33,"set":{"c.W":"Roughly perpendicular to isobars because the pressure gradient force dominates","c.X":"Roughly angled 30° to isobars because the direction of the pressure gradient force is affected by friction","c.Y":"Roughly angled 30° to isobars because the direction of the Coriolis force is affected by friction","a.t":"Roughly angled 30° to isobars because the direction of the Coriolis force is affected by friction"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29597,"m":34},
 {"i":29598,"m":35,"set":{"q":"Which of the following is closest to the momentum, in kilogram meters per second, of a photon with wavelength 660 nanometers?","c.W":"10^-18","c.X":"10^-21","c.Y":"10^-24","c.Z":"10^-27","a.t":"10^-27"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -185,13 +211,19 @@
 {"i":29614,"m":5,"set":{"q":"A thin, uniform string is fixed at both ends and oscillates in a standing wave pattern with one antinode. By what factor must the tension on the string be multiplied to create a standing wave with two antinodes?","a.t":"1/4"}},
 {"i":29615,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29616,"m":7,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29617,"m":8,"set":{"s":"ess","q":"Researchers in the Micheli group at Stanford are working with fishing collectives in Baja California to minimize the impact of heat waves. Identify all of the following three measurements that would be associated with anomalously warm waters near Baja California: 1) Low rainfall in Australia; 2) High air pressure over the eastern Pacific; 3) Strong Pacific Countercurrent."}},
+{"i":29617,"m":8,"set":{"s":"ess","q":"Researchers in the Micheli group at Stanford are working with fishing collectives in Baja California to minimize the impact of heat waves. Identify all of the following three measurements that would be associated with anomalously warm waters near Baja California: 1) Low rainfall in Australia; 2) High air pressure over the eastern Pacific; 3) Strong Pacific Countercurrent."}}],
+[
+{"i":70010,"m":9,"set":{"s":"phys","q":"Researchers in the Goldhaber-Gordon group at Stanford recently discovered magnetism in twisted bilayer graphene by observing a potential difference created by the Hall effect. For the Hall effect to occur in a superconductor sample, both a magnetic field and what other phenomenon must be present in the sample?"}}],
+[
 {"i":29619,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29620,"m":11,"set":{"a.t":"2,1,3"}},
 {"i":29621,"m":12,"set":{"a.ac":["Polyadeny-lation","AAUAAA","polyA signal","poly-A signal"]}},
 {"i":29622,"m":13,"set":{"a.t":"Cytochrome a3 remains reduced while cytochrome b remains oxidized"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29623,"m":14},
-{"i":29624,"m":15},
+{"i":29624,"m":15}],
+[
+{"i":70011,"m":476,"set":{"q":"Given a weak polyprotic acid H2A with pKa1 and pKa2 equal to 3 and 7, respectively, what is the pH of a buffer system with equal parts HA^(–) and A^(2–)?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":29626,"m":17},
 {"i":29627,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29628,"m":19,"set":{"q":"Let X_k be drawn independently from a normal distribution with mean k and standard deviation k. What are the mean and standard deviation, respectively, of X_2 + X_3 − X_6?"}},
@@ -216,13 +248,19 @@
 {"i":29647,"m":38,"set":{"c.W":"1/R^2","c.Z":"R^2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29648,"m":39,"set":{"q":"Anurag is flying through space in his ellipsoid-shaped spaceship. The semi-major axis of the ship in the direction of travel has length 50 meters, and the semi-minor axes perpendicular to the direction of travel have equal lengths of 40 meters. Meanwhile, an inertial observer observes that Anurag’s spaceship is shaped like a perfect sphere. In terms of c, at what speed is Anurag observed to be moving?","a.t":"(3/5)c"}},
 {"i":29649,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29650,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":29650,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70014,"m":502,"set":{"q":"Let a sequence be defined by d_1 = 1 and d_(n+1) = 2d_n + n^2 for n greater than or equal to 1. Which of the following is the value of d_4?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":29652,"m":43,"set":{"q":"Evaluate the integral from 0 to √π of x sin(x^2) dx.","pg":22}},
 {"i":29653,"m":44,"set":{"q":"The decomposition of nitrous acid is an example of what type of redox reaction, in which one chemical is both oxidized and reduced?","a.ac":["dismutation"]}},
 {"i":29654,"m":45,"set":{"q":"Which of the following statements is true regarding the geometry of nitric acid?","c.W":"The oxygen in the oxygen-hydrogen bond is sp^3 hybridized","c.Z":"One resonance structure includes the central nitrogen being sp^3 hybridized","a.t":"The whole molecule is planar within a few degrees"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":29655,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29656,"m":1,"set":{"q":"Order the following four 0.1 molar solutions in water from lowest to highest pH: 1) Acetic acid; 2) Trichloroacetic acid; 3) Butanoic acid; 4) Trifluoroacetic acid.","a.t":"4,2,1,3"}},
+{"i":29656,"m":1,"set":{"q":"Order the following four 0.1 molar solutions in water from lowest to highest pH: 1) Acetic acid; 2) Trichloroacetic acid; 3) Butanoic acid; 4) Trifluoroacetic acid.","a.t":"4,2,1,3"}}],
+[
+{"i":70016,"m":94,"set":{"q":"What is the sum of i^(5k) for all positive integers k less than or equal to 2025, where i = √(−1)?"}}],
+[
 {"i":29658,"m":3,"set":{"a.t":"4/25","a.ac":["0.16","16%"]}},
 {"i":29659,"m":4,"set":{"a.t":"− K"}},
 {"i":29660,"m":5,"set":{"q":"An ideal superconducting ring of area A, initially in the non-superconducting phase, is placed in the xy -plane. A magnetic field of magnitude B is turned on in the + z direction. The temperature is then lowered so that the ring becomes a superconductor before the magnetic field is turned off. Which of the following is the resulting current and magnetic flux through the loop?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -238,7 +276,12 @@
 {"i":29670,"m":15,"set":{"q":"Identify all of the following three molecular compounds that are predicted to be paramagnetic by molecular orbital theory: 1) B2; 2) O2^+; 3) F2^-."}},
 {"i":29671,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29672,"m":17,"set":{"q":"Order the following three stages of cosmological history from first to last to occur: 1) Recombination; 2) Inflation; 3) Planck epoch.","a.t":"3,2,1"}},
-{"i":29673,"m":18,"set":{"s":"ess","q":"Scientists in the Kavli Institute at Stanford are studying the early life cycle of galaxies. When the fast-moving jets of matter produced by galatic nuclei are seen from Earth, they often appear to be moving faster than the speed of light. What term is given to this specific type of motion?","a.ac":["apparent superluminal motion"]}},
+{"i":29673,"m":18,"set":{"s":"ess","q":"Scientists in the Kavli Institute at Stanford are studying the early life cycle of galaxies. When the fast-moving jets of matter produced by galatic nuclei are seen from Earth, they often appear to be moving faster than the speed of light. What term is given to this specific type of motion?","a.ac":["apparent superluminal motion"]}}],
+[
+{"i":70017,"m":19,"set":{"s":"ess","q":"Researchers in the Radio Glaciology group at Stanford are using techniques developed on Earth to study water-ice crusts above subsurface oceans on different moons. Identify all of the following three moons that these researchers could be studying: 1) Europa; 2) Ganymede; 3) Titan."}},
+{"i":70018,"m":20},
+{"i":70019,"m":21,"set":{"q":"Sheldon is drawing rectangles on a 4 × 4 grid in the xyplane. He will not draw rectangles that are squares and will only draw rectangles with sides parallel to the coordinate axes. How many possible rectangles can Sheldon draw?"}}],
+[
 {"i":29677,"m":22,"set":{"q":"Thyroid tissue is destroyed by autoimmune attacks in Hashimoto’s disease, yet enlargement of the thyroid is a characteristic sign of the disease. Which of the following best explains this phenomenon?","c.Z":"A fall in metabolism from thyroid nonfunction leads to a rise in growth hormone secretion","a.t":"Decreased T3 and T4 secretion leads to an increase in circulating TSH"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29678,"m":23,"set":{"q":"Identify all of the following three statements regarding sickle cell anemia that are true: 1) At the molecular level, the trait exhibits codominance; 2) At the organism level, the trait exhibits incomplete dominance; 3) At the population level, the trait exhibits an autosomal recessive inheritance pattern."}},
 {"i":29679,"m":24,"set":{"q":"Which of the following reaction types can convert chloromethane to bromomethane in one step?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -269,7 +312,10 @@
 {"i":29703,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29704,"m":3},
 {"i":29705,"m":4,"set":{"s":"phys","q":"Researchers in the Gratta group at Stanford are using Mossbauer spectroscopy to search for new fundamental interactions in physics. Mossbauer spectroscopy is typically used to precisely measure the absorption of light in which of the following regions of the electromagnetic spectrum?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29706,"m":5,"set":{"s":"bio","q":"Scientists in Stanford’s Organismal Biology Lab are studying the bioenergetics of nitrogenous waste excretion. Identify all of the following three statements regarding nitrogenous waste excretion that are true: 1) Certain animals can excrete multiple types of nitrogenous waste; 2) Aquatic animals are more likely to excrete ammonia than terrestrial animals; 3) Uric acid is the most energetically favorable form of nitrogenous waste to produce."}},
+{"i":29706,"m":5,"set":{"s":"bio","q":"Scientists in Stanford’s Organismal Biology Lab are studying the bioenergetics of nitrogenous waste excretion. Identify all of the following three statements regarding nitrogenous waste excretion that are true: 1) Certain animals can excrete multiple types of nitrogenous waste; 2) Aquatic animals are more likely to excrete ammonia than terrestrial animals; 3) Uric acid is the most energetically favorable form of nitrogenous waste to produce."}}],
+[
+{"i":70021,"m":6,"set":{"q":"Suppose a container of volume 2V is partitioned into two equal sections of volume V . One of the partitions is filled with n moles of gas A, and the other partition contains a vacuum. The partition is then removed so that the gas expands irreversibly into the entire container. Which of the following best describes the entropy increase of the system?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":29708,"m":7,"set":{"q":"Two parallel square conducting plates with area A and separation d, where A ≫ d^2, are placed in a vacuum such that its capacitance is C_0. The two plates have fixed voltages with potential difference ΔV. An insulating slab with area A, thickness d, and relative permittivity ε is slowly inserted in between the plates. Which of the following best describes the force on the slab as a function of x, the distance inserted?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29709,"m":8},
 {"i":29710,"m":9,"set":{"q":"Patricia inflates a perfectly spherical balloon at a constant rate of 6 meters cubed per second. When the radius of the balloon is 2 meters, what is the instantaneous rate of surface area increase, in meters squared per second?"}},
@@ -298,7 +344,10 @@
 {"i":29733,"m":32,"set":{"a.ac":["TMS","Si(CH3)4"]}},
 {"i":29734,"m":33,"set":{"q":"Order all of the following four benzoic acids by increasing pKa values: 1) p-nitrobenzoic acid; 2) p-bromobenzoic acid; 3) p-methoxybenzoic acid 4) p-methylbenzoic acid.","a.t":"1,2,4,3"}},
 {"i":29735,"m":34,"set":{"a.t":"3,1,2"}},
-{"i":29736,"m":35},
+{"i":29736,"m":35}],
+[
+{"i":70023,"m":36,"set":{"q":"When a material is heated beyond its Néel temperature, which of the following best describes the magnetic phase transition that occurs?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":29738,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29739,"m":38,"set":{"s":"ess","a.ac":["dark halo"]},"sub":{"a":["t","ac","rj"]}},
 {"i":29740,"m":39,"set":{"s":"chem","q":"Scientists at the SLAC-Stanford Battery Center are researching the properties of lithium-sulfur batteries, which have anodes made of lithium and cathodes made of the most common allotrope of sulfur, which typically takes on which of the following structures?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -313,7 +362,10 @@
 {"i":29748,"m":1},
 {"i":29749,"m":2,"set":{"q":"When the frequency of a wave in an enclosed basin is equal to its resonant frequency, a standing wave can form with an amplitude as large as a few meters. What term is given to these standing waves?"}},
 {"i":29750,"m":3,"set":{"q":"The distance between the 500 and 1000 millibar pressure surfaces is an important value in meteorology. This is because larger distances between these surfaces correspond to which of the following atmospheric conditions?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29751,"m":4},
+{"i":29751,"m":4}],
+[
+{"i":70025,"m":557,"set":{"q":"How many (possibly empty) subsets of {1, 2, 3, 4, 5} have no two consecutive numbers?"}}],
+[
 {"i":29753,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29754,"m":7,"set":{"q":"Identify all of the following four statements that must be true of an inductor in a circuit if its voltage V(t) and current I(t) are to remain finite: 1) V must be continuous; 2) V must be differentiable; 3) I must be continuous; 4) I must be differentiable."}},
 {"i":29755,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -321,7 +373,10 @@
 {"i":29757,"m":10,"set":{"s":"phys","q":"Researchers in the Gratta group at Stanford are working on detecting neutrinoless double beta decay. This theoretical phenomenon is important because it would prove that neutrinos are what type of fermion, which are defined to be their own antiparticles?"}},
 {"i":29758,"m":11,"set":{"s":"bio","q":"Scientists in the Walbot Lab at Stanford are investigating how homeotic genes create genetic diversity in plants. According to the ABC model of flower development, which of the following sequences shows the arrangement of floral organs, from innermost to outermost, in a mutant where the C gene is suppressed?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29759,"m":12,"set":{"q":"In eicosanoid synthesis, phospholipase A2 cleaves what polyunsaturated fatty acid from the plasma membrane to be metabolized by cyclooxygenase or lipooxygenase?","a.ac":["arachidonate"]}},
-{"i":29760,"m":13},
+{"i":29760,"m":13}],
+[
+{"i":70026,"m":14,"set":{"q":"Let A be a 25x25 matrix such that A^(2)x = 25x for any 25-vector x. What is the smallest possible rank of A?"}}],
+[
 {"i":29762,"m":15,"set":{"q":"Evaluate the derivative of sin(x^2) cos(x^2) at x = √π.","a.t":"2√π","a.ac":["2 root pi"]}},
 {"i":29763,"m":16,"set":{"a.ac":["slow neutron capture"]}},
 {"i":29764,"m":17,"set":{"a.t":"Light bridges in the sunspot have exceptionally strong magnetic field lines"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -376,18 +431,31 @@
 {"i":29812,"m":19,"set":{"a.ac":["0"]}},
 {"i":29813,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29814,"m":21,"set":{"q":"Ignoring Hund’s rule, what is the number of possible microstates for the first excited state of Be, with electron configuration 1s^2 2s^1 2p^1?"}},
-{"i":29815,"m":22,"set":{"q":"What term is given to a significant relationship between geographically distant weather events?"}},
+{"i":29815,"m":22,"set":{"q":"What term is given to a significant relationship between geographically distant weather events?"}}],
+[
+{"i":70029,"m":23,"set":{"q":"Assume that the dry adiabatic lapse rate is 10° C/km, the dew point lapse rate is 2° C/km, and the temperature of an unsaturated air parcel is 3.5° C above the dew point at ground level. In meters and to two significant figures, how high must the parcel rise for cloud formation to begin?"}},
+{"i":70030,"m":24,"set":{"q":"A prism with an n-sided regular polygon base is placed on a 30° incline on one of its n sides. What is the minimum value of n at which the prism will definitely tip over and begin rolling in the presence of gravity?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":29818,"m":25,"set":{"q":"The rotational motion of a rigid body can be described by a symmetric 3-dimensional rank-2 moment of inertia tensor. What theorem in linear algebra guarantees that 3 perpendicular principal axes can always be found for any arbitrarily shaped rigid body?"}},
 {"i":29819,"m":26,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29820,"m":27,"set":{"q":"Researchers in the Dror Lab at Stanford are using machine learning to understand the spatial organization and dynamics of biomolecules. Geometric reasoning is usually best achieved using what type of neural network?"}},
-{"i":29821,"m":28,"set":{"q":"Which of the following best describes the mechanism of the Wittig reaction?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":29821,"m":28,"set":{"q":"Which of the following best describes the mechanism of the Wittig reaction?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70031,"m":29,"set":{"q":"When an aryl diazonium salt is treated with fluoroboric acid, fluorobenzene forms. What is the name of this specific reaction?","a.ac":["Balz-Schiemann reaction","Balz-Schiemann"]}}],
+[
 {"i":29823,"m":30,"set":{"q":"Order the following three components of a desmosome junction by increasing distance from the center of the cell: 1) Keratin filaments; 2) Cadherin proteins; 3) Dense plaques.","a.t":"1,3,2","a.ac":["keratin filaments, dense plaques, cadherins"]}},
 {"i":29824,"m":31},
 {"i":29825,"m":32},
 {"i":29826,"m":33,"set":{"q":"A particle is fired from the corner of a 1 by 2 rectangle into the rectangle, reflects perfectly upon hitting any of the four sides, and finally reaches a corner and stops. Identify all of the following three numbers that are possible values for the distance traveled by the particle: 1) √13; 2) √22; 3) √31."}},
 {"i":29827,"m":34,"set":{"a.t":"White dwarves","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29828,"m":35},
-{"i":29830,"m":37,"set":{"q":"Some examples of transport phenomena in thermodynamics are thermal conduction, which transports heat, and diffusion, which transports mass. What mechanical quantity is transported in viscosity?"}},
+{"i":29828,"m":35}],
+[
+{"i":70032,"m":36,"set":{"q":"The Schrödinger equation of the hydrogen atom is the only one for the elements which is exactly solvable in quantum mechanics. Disregarding effects from fine structure, what is the degeneracy of the first excited energy level of hydrogen?"}}],
+[
+{"i":29830,"m":37,"set":{"q":"Some examples of transport phenomena in thermodynamics are thermal conduction, which transports heat, and diffusion, which transports mass. What mechanical quantity is transported in viscosity?"}}],
+[
+{"i":70033,"m":38,"set":{"q":"In a redox titration of Fe^(2+) with MnO4^(-) in acidic solution, why is no external indicator required?","c.W":"Fe^(2+) changes color as it is oxidized","c.X":"MnO4^- acts as its own indicator","a.t":"MnO4^- acts as its own indicator"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":29832,"m":39,"set":{"a.t":"2,3,1"}},
 {"i":29833,"m":40,"set":{"q":"The Sec residue is formed during protein synthesis rather than post-translational modification. Which of the following best explains how this amino acid is added to the polypeptide chain during translation?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29834,"m":41,"set":{"a.t":"2,1,3,4"}},
@@ -396,25 +464,40 @@
 {"i":29837,"m":44,"set":{"a.t":"2√3"}},
 {"i":29838,"m":45,"set":{"q":"Identify all of the following three statements that are true of the roots of the polynomial x^4 + 4 x^3 + 6 x^2 + 4 x − 1: 1) There are exactly 2 real roots; 2) All roots have absolute value at most 2; 3) Exactly one root has a positive real part."}}],
 [
-{"i":29839,"m":0,"set":{"q":"What is the expected sum of a randomly chosen nonempty subset of { 1, 2, 3, 4 }?","a.t":"16/3"}},
+{"i":29839,"m":0,"set":{"q":"What is the expected sum of a randomly chosen nonempty subset of { 1, 2, 3, 4 }?","a.t":"16/3"}}],
+[
+{"i":70034,"m":415,"set":{"q":"A function F(x, y) = (x^(3)y, 2x − 3y) has gradient function g(x, y) = (P(x, y), Q(x, y)). What is the value of ∂P/∂y − ∂Q/∂x?"}}],
+[
 {"i":29841,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29842,"m":3},
 {"i":29843,"m":4,"set":{"q":"In order to synthesize polymers of 1-alkenes like LDPE or HDPE, a special catalyst needs to be used in order to control the stereochemical outcome of the monomer sidechains. What is the name of this class of catalysts?"}},
 {"i":29844,"m":5},
 {"i":29845,"m":6,"set":{"q":"Edwin is investigating the glyoxylate cycle by radioactively labeling the carbons of certain citric acid intermediates. To ensure he can track the transformation of all intermediates within the glyoxylate cycle, which of the following compounds should he most likely avoid labeling?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29846,"m":7,"set":{"q":"In a male fruit fly, nondisjunction of the sex chromosomes occurs during meiosis II, leading to the production of an abnormal gamete. When the abnormal gamete undergoes fertilization with a regular female gamete, the result is a male offspring. Identify all of the following four genotypes that this offspring can possess: 1) X0; 2) Y0; 3) XYY; 4) XXY."}},
+{"i":29846,"m":7,"set":{"q":"In a male fruit fly, nondisjunction of the sex chromosomes occurs during meiosis II, leading to the production of an abnormal gamete. When the abnormal gamete undergoes fertilization with a regular female gamete, the result is a male offspring. Identify all of the following four genotypes that this offspring can possess: 1) X0; 2) Y0; 3) XYY; 4) XXY."}}],
+[
+{"i":70035,"m":8,"set":{"s":"ess","q":"Researchers in the Surface Processes Lab at Stanford recently analyzed a sand grain sample containing markers of erosion from both sand dunes and glacial activity during the same time period. Which of the following geologic periods is this sample most likely from?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":29848,"m":9,"set":{"s":"bio"}},
-{"i":29849,"m":10,"set":{"q":"Identify all of the following three statements that must be true of an invertible n × n matrix: 1) It has rank less than n; 2) Its columns are linearly independent; 3) All its eigenvalues are nonzero."}},
+{"i":29849,"m":10,"set":{"q":"Identify all of the following three statements that must be true of an invertible n × n matrix: 1) It has rank less than n; 2) Its columns are linearly independent; 3) All its eigenvalues are nonzero."}}],
+[
+{"i":70036,"m":425,"set":{"q":"Let A be the 2 × 2 matrix [[2, 0], [2, 5]]. Which of the following best describes the shape of the set Ax where x varies over the square [0, 1] × [0, 1]?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":29851,"m":12,"set":{"c.W":"π/√(gR)","c.X":"π√(g/R)","c.Y":"π√(R/g)","c.Z":"π√(gR)","a.t":"π√(R/g)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29852,"m":13,"set":{"q":"A sinusoidal standing wave defined by sin(kx) cos(ωt) is excited on a string, which is fixed on both ends. Which of the following sets of functions correctly describes the oscillation of potential and kinetic energy, respectively?","c.X":"cos^2(ωt), cos^2(ωt)","c.Z":"cos^2(ωt), sin^2(ωt)","a.t":"cos^2(ωt), sin^2(ωt)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29853,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29854,"m":15,"set":{"a.t":"1,2,3"}},
 {"i":29855,"m":16,"set":{"s":"phys","q":"Scientists in the Fisher group at Stanford are studying quantum magnetism in spin dimer compounds. Consider a spin dimer which consists of a pair of spin-1 particles. Which of the following is NOT possible for the total spin state of the system, in terms of total spin s with z – component m?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29856,"m":17,"set":{"s":"ess","q":"Researchers in the Kavli Institute at Stanford are using the Sunyaev-Zeldovich effect to search for new galaxies. Identify all of the following three quantities that, when increased, would make the Sunyaev-Zeldovich effect more detectable: 1) Mean galaxy rotation rate; 2) Mean galaxy temperature; 3) Mean photon energy."}},
-{"i":29857,"m":18,"set":{"q":"Fractures on the surface of Europa are colored slightly red in contrast to its bright icy crust. What group of organic compounds is thought to be responsible for this reddish color, which is seen on many outer solar system bodies?"}},
+{"i":29857,"m":18,"set":{"q":"Fractures on the surface of Europa are colored slightly red in contrast to its bright icy crust. What group of organic compounds is thought to be responsible for this reddish color, which is seen on many outer solar system bodies?"}}],
+[
+{"i":70038,"m":19}],
+[
 {"i":29859,"m":20,"set":{"q":"At the current point in the cardiac cycle, the ventricular pressure is greater than atrial pressure, and aortic pressure is greater than ventricular pressure. If pressure is increasing in the ventricles, what stage of the cardiac cycle is being represented?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29860,"m":21,"set":{"q":"Phosphoenolpyruvate to pyruvate is an irreversible step, so in gluconeogenesis, oxaloacetate is required as an intermediate in the eventual conversion of pyruvate to PEP. What cofactor is required for oxaloacetate formation?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29861,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":29861,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70039,"m":23,"set":{"q":"Above the Curie temperature T_C, the magnetic susceptibility of a ferromagnet is governed by the Curie-Weiss law, which has critical exponent γ = 1. What is the ratio of the susceptibility at temperature 2T_C to the susceptibility at temperature 3T_C?"}}],
+[
 {"i":29863,"m":24,"set":{"q":"To determine the composition of a metal’s surface, a scientist analyzes the energy of electrons emitted due to the transfer of energy from relaxation events within the metal. Which of the following techniques is the scientist using?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29864,"m":25,"set":{"q":"2-methyl-2-butene undergoes allylic bromination. How many possible monobrominated products can be formed, including stereoisomers?"}},
 {"i":29865,"m":26,"set":{"c.X":"π i","c.Y":"−π i","c.Z":"ln π i","a.t":"π i"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -437,10 +520,15 @@
 {"i":29882,"m":43,"set":{"s":"ess","q":"Researchers in the Vanorio group at Stanford are determining when carbon dioxide can be sequestered through natural methane-producing reactions, which require a metal catalyst such as nickel. Which of the following rock types would be most useful for these researchers’ purposes?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29883,"m":44,"set":{"q":"Which of the following correctly gives the Lagrangian for an ideal pendulum with length ℓ, mass m, and oscillating in a gravitational field with strength g, where θ is the angle away from the vertical?","c.W":"(1/2)mℓ^2 θ̇^2 + mgℓ cos θ","c.X":"(1/2)mℓ^2 θ̇^2 − mgℓ cos θ","c.Y":"−(1/2)mℓ^2 θ̇^2 + mgℓ cos θ","c.Z":"−(1/2)mℓ^2 θ̇^2 − mgℓ cos θ","a.t":"(1/2)mℓ^2 θ̇^2 + mgℓ cos θ"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
+{"i":70043,"m":45,"set":{"c.W":"(1, 0)","c.X":"(0, 1)","c.Y":"(1/2, 1/2)","c.Z":"(√2/2, √2/2)","a.t":"(√2/2, √2/2)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":29884,"m":0,"set":{"q":"A rusty spring with equilibrium length 10 centimeters is stretched to a length of 12 centimeters and released. During the resulting motion, the spring never shortens to less than 10 centimeters, instead decaying straight back to equilibrium. Identify all of the following three properties that could describe the spring’s damping: 1) Underdamped; 2) Critically damped; 3) Overdamped."}},
 {"i":29885,"m":1,"set":{"q":"A general Lorentz transformation can be represented by a 4 × 4 matrix. How many degrees of freedom do these transformations have?"}},
 {"i":29886,"m":2,"set":{"s":"bio","q":"Scientists at Stanford’s Arrillaga Center for Sports and Recreation are studying skeletal muscle metabolism during high-intensity exercise. Which of the following myosin subtypes would be dominant in the legs of elite sprinters?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29887,"m":3,"set":{"s":"ess","q":"Researchers at the Woods Institute at Stanford recently predicted that climate change would reduce the amount of Saharan dust that travels over the Atlantic Ocean. What effect would this change have on average sea surface temperature and hurricane formation in the Atlantic, respectively?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":29887,"m":3,"set":{"s":"ess","q":"Researchers at the Woods Institute at Stanford recently predicted that climate change would reduce the amount of Saharan dust that travels over the Atlantic Ocean. What effect would this change have on average sea surface temperature and hurricane formation in the Atlantic, respectively?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70044,"m":4,"set":{"q":"The complex ion [Co(CN)6 ]^(4–) is a low-spin octahedral complex with a central cobalt ion in a d^7 electron configuration. Despite being a low-spin complex, it is labile and undergoes rapid ligand substitution. What effect commonly associated with axial bond distortion best explains this phenomenon?","a.ac":["Jahn-Teller distortion"]}}],
+[
 {"i":29889,"m":5,"set":{"a.ac":["epoxide group"]}},
 {"i":29890,"m":6,"set":{"a.ac":["PIN","PIN-FORMED","PINFORMED"]}},
 {"i":29891,"m":7,"set":{"q":"A hypothetical virus has RNA-dependent RNA polymerases in its capsid prior to infection. According to the Baltimore classification scheme, identify all of the following three groups in which this virus might belong to: 1) Group IV; 2) Group V; 3) Group VI."}},
@@ -451,15 +539,24 @@
 {"i":29896,"m":12,"set":{"s":"chem","q":"Researchers at Stanford’s TomKat Center for Sustainable Energy are manufacturing thin films for use as battery electrolytes. What type of crystal growth involves the formation of crystalline thin film layers from a specific substrate?"}},
 {"i":29897,"m":13,"set":{"q":"Scientists at the Geballe Laboratory for Advanced Materials at Stanford University are studying cellular-automaton methods for quantum error correction in the noisy toric code. On a 2 × 2 toric lattice, there are 8 physical qubits that encode 2 logical qubits. What is the ratio of the dimensions of the physical to the logical Hilbert space?"}},
 {"i":29898,"m":14},
-{"i":29899,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29901,"m":17,"set":{"a.t":"The Z isomer enolate results in syn addition and the E isomer enolate results in anti addition"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":29899,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70045,"m":16,"set":{"q":"In a redox titration with Fe^(2+) to Fe^(3+) and Ce^(4+) to Ce^(3+) in acidic solution, which of the following statements is true at the equivalence point?","c.W":"The concentration of Fe^(2+) and Ce^(4+) will be equal","a.t":"The cell potential at the equivalence point is the average of the two standard reduction potentials of the half reactions"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
+{"i":29901,"m":17,"set":{"a.t":"The Z isomer enolate results in syn addition and the E isomer enolate results in anti addition"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70046,"m":18,"set":{"q":"Let f(n) = (n+1)/4 . What is the smallest integer value of n for which f(f(n)) is a positive integer?"}}],
+[
 {"i":29903,"m":19,"set":{"q":"Which of the following describes the locus of points in the complex plane satisfying | z − 3 − 3 i | = | z + 3 + 3 i |?","c.Y":"The line passing through the origin and 1 + i","c.Z":"The line passing through the origin and 1 − i","a.t":"The line passing through the origin and 1 − i"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29904,"m":20},
 {"i":29905,"m":21,"set":{"q":"An accumulation of misfolded proteins in the ER leads to mass retrotranslocation and subsequent protein degradation. Order the following three enzymes that the misfolded protein comes in contact with from first to last leading up to proteasome degradation: 1) E3 ligase; 2) Disulfide isomerase; 3) Ubiquitin.","a.t":"2,1,3"}},
 {"i":29906,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29907,"m":23,"set":{"q":"Which of the following statements regarding Seyfert galaxies is false?","a.t":"Type II Seyferts contain large radio lobes that extend beyond the galaxy"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29909,"m":25,"set":{"q":"Most SN1 reactions do not produce a purely racemic mixture because the inversion product is slightly favored. This is due to the fact that the leaving group anion is temporarily and loosely electrostatically associated with carbocation, which shields that side of the carbocation from nucleophilic attack. What concept explains this phenomenon?","a.ac":["ion pair","contact ion pair","tight ion pair"]}},
-{"i":29910,"m":26},
+{"i":29910,"m":26}],
+[
+{"i":70048,"m":27,"set":{"q":"Let z be a complex number that satisfies the equation z^2 + z + 1 = 0. Identify all of the following three values that are possible values of z^10: 1) 1; 2) e^(2πi/3); 3) e^(4πi/3)."}}],
+[
 {"i":29912,"m":28,"set":{"q":"Which of the following best describes the functional form of the current-voltage characteristic of an ideal diode?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29913,"m":29},
 {"i":29914,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -490,7 +587,10 @@
 {"i":29938,"m":8,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29939,"m":9,"set":{"s":"bio","q":"Scientists at Stanford’s Doerr School of Sustainability are studying the evolution of Jurassic ichthyosaurs and modern-day sharks, focusing on how their streamlined bodies allow for efficient swimming. This similarity in body shape despite their distant evolutionary relationship is an example of which type of evolution?"}},
 {"i":29940,"m":10},
-{"i":29941,"m":11},
+{"i":29941,"m":11}],
+[
+{"i":70057,"m":518,"set":{"q":"Pāhoehoe and ‘a‘ā lava flows are most commonly formed by lavas with which of the following compositions?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":29943,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29944,"m":14},
 {"i":29945,"m":15,"set":{"q":"Suppose there are two thermal reservoirs with temperatures 300 and 400 kelvin. Identify all of the following three situations that would violate the second law of thermodynamics: 1) A 100% efficient heat engine operating between the reservoirs; 2) An engine transferring heat from the hot reservoir to the cold reservoir with zero work done; 3) An engine transferring heat from the cold reservoir to the hot reservoir with zero work done."}},
@@ -531,7 +631,10 @@
 {"i":29979,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29980,"m":4},
 {"i":29981,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29982,"m":6,"set":{"q":"A block is at rest on a plane and the plane is tilted until just before the block begins to slip. The block is then pushed slightly such that it begins moving. Neglecting air resistance, which of the following best describes the motion of the block after it is pushed?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":29982,"m":6,"set":{"q":"A block is at rest on a plane and the plane is tilted until just before the block begins to slip. The block is then pushed slightly such that it begins moving. Neglecting air resistance, which of the following best describes the motion of the block after it is pushed?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70060,"m":375,"set":{"q":"Let ΔS denote the change in entropy of a sample for an irreversible process from state A to state B. A different reversible process then causes a change from state A to state B. Which of the following best describes how the change in entropy of this second process compares to ΔS?","c.W":"Greater than ΔS","c.X":"Less than ΔS","c.Y":"The same as ΔS","a.t":"Less than ΔS"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":29984,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29985,"m":9,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29986,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -545,7 +648,10 @@
 {"i":29994,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29995,"m":19,"set":{"q":"Identify all of the following three organisms that are significant sources of siliceous ooze: 1) Forams; 2) Diatoms; 3) Radiolarians."}},
 {"i":29996,"m":20},
-{"i":29997,"m":21,"set":{"a.t":"4/5","a.ac":["80%","0.8"]}},
+{"i":29997,"m":21,"set":{"a.t":"4/5","a.ac":["80%","0.8"]}}],
+[
+{"i":70061,"m":22,"set":{"q":"A hollow metal sphere is charged to a potential V . In terms of V, what is the potential at the center of this sphere?"}}],
+[
 {"i":29999,"m":23},
 {"i":30000,"m":24,"set":{"q":"Calorimetry is most directly useful for measuring which of the following quantities of a chemical reaction?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30001,"m":25},
@@ -555,18 +661,32 @@
 {"i":30005,"m":29,"set":{"q":"Sonny is standing atop a building. He throws ball A downwards with speed v, ball B to the side with speed 2 v, and ball C upwards with speed 3 v. Given that v is nonzero, which ball will have the highest kinetic energy when it hits the ground?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30006,"m":30,"set":{"a.t":"The distance at which light can no longer escape the black hole’s gravity"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30007,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":30008,"m":32},
+{"i":30008,"m":32}],
+[
+{"i":70063,"m":33,"set":{"q":"Two tangent unit circles are centered at (−1, 0) and (1, 0). A circle C of radius 2 is tangent to both unit circles. How many different points could be the center of circle C?"}}],
+[
 {"i":30010,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30011,"m":35,"set":{"q":"Order the following three groups by increasing number of organisms it contains: 1) Mammalia; 2) Arthropoda; 3) Eukarya.","a.t":"1,2,3"}},
 {"i":30012,"m":36,"set":{"s":"math"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":30013,"m":37,"set":{"s":"phys"}},
+{"i":30013,"m":37,"set":{"s":"phys"}}],
+[
+{"i":70064,"m":38,"set":{"q":"What name is given to the fast, sedimentrich flows of water that travel along the seafloor through submarine canyons?","a.ac":["turbidity flows"]}}],
+[
 {"i":30015,"m":39,"set":{"a.t":"The Richter scale cannot effectively distinguish between large earthquakes"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":30016,"m":40,"set":{"q":"Dr. Doofenshmirtz has three strains of bacteria labeled W, X, and Y. Strain W doubles every 2 hours, strain X triples every 3 hours, and strain Y quadruples every 4 hours. Which strain will grow the fastest?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":30016,"m":40,"set":{"q":"Dr. Doofenshmirtz has three strains of bacteria labeled W, X, and Y. Strain W doubles every 2 hours, strain X triples every 3 hours, and strain Y quadruples every 4 hours. Which strain will grow the fastest?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70065,"m":41,"set":{"q":"If the roots of the quadratic equation x^2 − px + 12 = 0 are positive integers, find the sum of all possible values of p."}}],
+[
 {"i":30018,"m":42,"set":{"q":"Which of the following is not one of the assumptions of kinetic molecular theory?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30019,"m":43,"set":{"q":"Order the following three types of solids by increasing average boiling point: 1) Ionic; 2) Molecular; 3) Covalent network.","a.t":"2,1,3"}},
 {"i":30020,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":30022,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70066,"m":45,"set":{"a.t":"A√3"}}],
+[
+{"i":30022,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70067,"m":1,"set":{"q":"Solid CaCO3 decomposes to solid CaO and gaseous CO2 at 800 kelvin. In a rigid, closed container containing excess CaCO3 but no CaO, how does the equilibrium shift if there is a CO2 pressure greater than the value of K_p?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":30024,"m":2},
 {"i":30025,"m":3,"set":{"q":"Identify all of the following three statements that are true of cyclic quadrilaterals: 1) Opposite angles must sum to 180°; 2) Any diagonal divides the quadrilateral into two similar triangles; 3) The circumradius must be smaller than all four sides."}},
 {"i":30026,"m":4,"set":{"q":"Which of the following quantities describing a river does not typically increase as one moves farther downstream?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -610,73 +730,6 @@
 {"i":30064,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30065,"m":43,"set":{"a.t":"1,2,3"}},
 {"i":30066,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":30067,"m":45,"set":{"a.ac":["4 to 1","4:1"]}}],
-[
-{"i":70000,"m":16,"set":{"q":"Which of the following best explains how microRNA acts to block protein synthesis?","a.t":"Facilitates mRNA recognition in protein complexes that cleaves mRNA"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":70002,"m":342,"set":{"q":"Wadati-Benioff zones are located at which of the following types of plate boundaries?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":70003,"m":8,"set":{"q":"Let p(x) be a degree m polynomial, q(x) be a degree n polynomial, and r(x) = p(q(x)). In terms of m and n, what is the degree of r′ (x)?","a.t":"mn − 1"}}],
-[
-{"i":70004,"m":246,"set":{"q":"Find the remainder when the polynomial 4x^2 − 9x + 5 is divided by x − 3."}},
-{"i":70005,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":9,"q":"Evaluate lim_(x→0+) x log x.","a":true,"a.t":"0"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":70008,"m":32,"set":{"q":"Which of the following correctly describes how an El Niño event affects the thermocline in the western and eastern Pacific Ocean, respectively?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":70010,"m":9,"set":{"s":"phys","q":"Researchers in the Goldhaber-Gordon group at Stanford recently discovered magnetism in twisted bilayer graphene by observing a potential difference created by the Hall effect. For the Hall effect to occur in a superconductor sample, both a magnetic field and what other phenomenon must be present in the sample?"}}],
-[
-{"i":70011,"m":476,"set":{"q":"Given a weak polyprotic acid H2A with pKa1 and pKa2 equal to 3 and 7, respectively, what is the pH of a buffer system with equal parts HA^(–) and A^(2–)?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70014,"m":502,"set":{"q":"Let a sequence be defined by d_1 = 1 and d_(n+1) = 2d_n + n^2 for n greater than or equal to 1. Which of the following is the value of d_4?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":70016,"m":94,"set":{"q":"What is the sum of i^(5k) for all positive integers k less than or equal to 2025, where i = √(−1)?"}}],
-[
-{"i":70017,"m":19,"set":{"s":"ess","q":"Researchers in the Radio Glaciology group at Stanford are using techniques developed on Earth to study water-ice crusts above subsurface oceans on different moons. Identify all of the following three moons that these researchers could be studying: 1) Europa; 2) Ganymede; 3) Titan."}},
-{"i":70018,"m":20},
-{"i":70019,"m":21,"set":{"q":"Sheldon is drawing rectangles on a 4 × 4 grid in the xyplane. He will not draw rectangles that are squares and will only draw rectangles with sides parallel to the coordinate axes. How many possible rectangles can Sheldon draw?"}}],
-[
-{"i":70021,"m":6,"set":{"q":"Suppose a container of volume 2V is partitioned into two equal sections of volume V . One of the partitions is filled with n moles of gas A, and the other partition contains a vacuum. The partition is then removed so that the gas expands irreversibly into the entire container. Which of the following best describes the entropy increase of the system?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70023,"m":36,"set":{"q":"When a material is heated beyond its Néel temperature, which of the following best describes the magnetic phase transition that occurs?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":70025,"m":557,"set":{"q":"How many (possibly empty) subsets of {1, 2, 3, 4, 5} have no two consecutive numbers?"}}],
-[
-{"i":70026,"m":14,"set":{"q":"Let A be a 25x25 matrix such that A^(2)x = 25x for any 25-vector x. What is the smallest possible rank of A?"}}],
-[
-{"i":70029,"m":23,"set":{"q":"Assume that the dry adiabatic lapse rate is 10° C/km, the dew point lapse rate is 2° C/km, and the temperature of an unsaturated air parcel is 3.5° C above the dew point at ground level. In meters and to two significant figures, how high must the parcel rise for cloud formation to begin?"}},
-{"i":70030,"m":24,"set":{"q":"A prism with an n-sided regular polygon base is placed on a 30° incline on one of its n sides. What is the minimum value of n at which the prism will definitely tip over and begin rolling in the presence of gravity?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70031,"m":29,"set":{"q":"When an aryl diazonium salt is treated with fluoroboric acid, fluorobenzene forms. What is the name of this specific reaction?","a.ac":["Balz-Schiemann reaction","Balz-Schiemann"]}},
-{"i":70032,"m":36,"set":{"q":"The Schrödinger equation of the hydrogen atom is the only one for the elements which is exactly solvable in quantum mechanics. Disregarding effects from fine structure, what is the degeneracy of the first excited energy level of hydrogen?"}},
-{"i":70033,"m":38,"set":{"q":"In a redox titration of Fe^(2+) with MnO4^(-) in acidic solution, why is no external indicator required?","c.W":"Fe^(2+) changes color as it is oxidized","c.X":"MnO4^- acts as its own indicator","a.t":"MnO4^- acts as its own indicator"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":70034,"m":415,"set":{"q":"A function F(x, y) = (x^(3)y, 2x − 3y) has gradient function g(x, y) = (P(x, y), Q(x, y)). What is the value of ∂P/∂y − ∂Q/∂x?"}}],
-[
-{"i":70035,"m":8,"set":{"s":"ess","q":"Researchers in the Surface Processes Lab at Stanford recently analyzed a sand grain sample containing markers of erosion from both sand dunes and glacial activity during the same time period. Which of the following geologic periods is this sample most likely from?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":70036,"m":425,"set":{"q":"Let A be the 2 × 2 matrix [[2, 0], [2, 5]]. Which of the following best describes the shape of the set Ax where x varies over the square [0, 1] × [0, 1]?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":70038,"m":19},
-{"i":70039,"m":23,"set":{"q":"Above the Curie temperature T_C, the magnetic susceptibility of a ferromagnet is governed by the Curie-Weiss law, which has critical exponent γ = 1. What is the ratio of the susceptibility at temperature 2T_C to the susceptibility at temperature 3T_C?"}},
-{"i":70043,"m":45,"set":{"c.W":"(1, 0)","c.X":"(0, 1)","c.Y":"(1/2, 1/2)","c.Z":"(√2/2, √2/2)","a.t":"(√2/2, √2/2)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":70044,"m":4,"set":{"q":"The complex ion [Co(CN)6 ]^(4–) is a low-spin octahedral complex with a central cobalt ion in a d^7 electron configuration. Despite being a low-spin complex, it is labile and undergoes rapid ligand substitution. What effect commonly associated with axial bond distortion best explains this phenomenon?","a.ac":["Jahn-Teller distortion"]}},
-{"i":70045,"m":16,"set":{"q":"In a redox titration with Fe^(2+) to Fe^(3+) and Ce^(4+) to Ce^(3+) in acidic solution, which of the following statements is true at the equivalence point?","c.W":"The concentration of Fe^(2+) and Ce^(4+) will be equal","a.t":"The cell potential at the equivalence point is the average of the two standard reduction potentials of the half reactions"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70046,"m":18,"set":{"q":"Let f(n) = (n+1)/4 . What is the smallest integer value of n for which f(f(n)) is a positive integer?"}},
-{"i":70048,"m":27,"set":{"q":"Let z be a complex number that satisfies the equation z^2 + z + 1 = 0. Identify all of the following three values that are possible values of z^10: 1) 1; 2) e^(2πi/3); 3) e^(4πi/3)."}}],
-[
-{"i":70050,"m":277,"set":{"q":"A reaction with positive values for both ΔH and ΔS best fits which of the following descriptions?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70051,"m":278}],
-[
-{"i":70052,"m":6,"set":{"q":"A student is sitting in a boat floating in Lake Lagunita with a rock in hand. She throws the rock overboard, where it sinks to the floor of the lake. To an outside observer, what happens to the water level of Lake Lagunita as a result?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70053,"m":27,"set":{"q":"The Lucas sequence is defined similarly to the Fibonacci sequence but with different initial numbers. Specifically, the first Lucas number is 2, the second Lucas number is 1, and each successive Lucas number is the sum of the previous two Lucas numbers. What is the ninth Lucas number?"}}],
-[
-{"i":70057,"m":518,"set":{"q":"Pāhoehoe and ‘a‘ā lava flows are most commonly formed by lavas with which of the following compositions?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":70060,"m":375,"set":{"q":"Let ΔS denote the change in entropy of a sample for an irreversible process from state A to state B. A different reversible process then causes a change from state A to state B. Which of the following best describes how the change in entropy of this second process compares to ΔS?","c.W":"Greater than ΔS","c.X":"Less than ΔS","c.Y":"The same as ΔS","a.t":"Less than ΔS"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":70061,"m":22,"set":{"q":"A hollow metal sphere is charged to a potential V . In terms of V, what is the potential at the center of this sphere?"}},
-{"i":70063,"m":33,"set":{"q":"Two tangent unit circles are centered at (−1, 0) and (1, 0). A circle C of radius 2 is tangent to both unit circles. How many different points could be the center of circle C?"}},
-{"i":70064,"m":38,"set":{"q":"What name is given to the fast, sedimentrich flows of water that travel along the seafloor through submarine canyons?","a.ac":["turbidity flows"]}},
-{"i":70065,"m":41,"set":{"q":"If the roots of the quadratic equation x^2 − px + 12 = 0 are positive integers, find the sum of all possible values of p."}},
-{"i":70066,"m":45,"set":{"a.t":"A√3"}}],
-[
-{"i":70067,"m":1,"set":{"q":"Solid CaCO3 decomposes to solid CaO and gaseous CO2 at 800 kelvin. In a rigid, closed container containing excess CaCO3 but no CaO, how does the equilibrium shift if there is a CO2 pressure greater than the value of K_p?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}]
+{"i":30067,"m":45,"set":{"a.ac":["4 to 1","4:1"]}},
+{"i":126618,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":24,"q":"Compute 4! · 3! · 2! · 1!.","a":true,"a.t":"288"},"order":["qt","n","s","f","q","a"]}]
 ]

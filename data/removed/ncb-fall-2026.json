@@ -1,0 +1,13 @@
+[
+{"rl": "DE 1", "r": 6, "u": "https://isobowl.com/premier/tournaments/national-chemistry-bowl?round=6","q":[
+{"i":125555,"qt":"bonus","n":10,"s":"chem","f":"MC","q":"Which of the following describes the conformation of the ethyl and chloride groups respectively in 1-ethyl-3-chlorocyclohexane?","c":{"W":"Axial, Axial","X":"Axial, Equatorial","Y":"Equatorial, Axial","Z":"Equatorial, Equatorial"},"a":{"t":"Equatorial, Axial","l":"Y"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "DE 3", "r": 8, "u": "https://isobowl.com/premier/tournaments/national-chemistry-bowl?round=8","q":[
+{"i":125556,"qt":"bonus","n":9,"s":"chem","f":"MC","q":"Which of the following reactions would shift to the reactants or to the products with a change in volume of the reaction apparatus?","c":{"W":"The reaction between hydrogen gas and iodine gas to form gaseous hydrogen iodide","X":"The reaction between carbon monoxide and water to form carbon dioxide and hydrogen","Y":"The reaction between hydrogen gas and oxygen gas to form gaseous hydrogen peroxide","Z":"The reaction between nitrogen gas and oxygen gas to form nitrogen dioxide"},"a":{"t":"The reaction between nitrogen gas and oxygen gas to form nitrogen dioxide","l":"Z"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":125557,"qt":"bonus","n":12,"s":"chem","f":"SA","q":"By name or number, identify all of the following three quantities which will increase when going down the halogens: 1) oxidation potential; 2) tendency to disproportionate; 3) solubility of silver halide","a":{"t":"0"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "DE 5", "r": 10, "u": "https://isobowl.com/premier/tournaments/national-chemistry-bowl?round=10","q":[
+{"i":125558,"qt":"bonus","n":1,"s":"chem","f":"MC","q":"The dipole-dipole force between two molecules is proportional to the distance between the molecules raised to what power?","c":{"W":"-3","X":"-2","Y":"-1","Z":"1"},"a":{"t":"-3","l":"W"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":125559,"qt":"bonus","n":8,"s":"chem","f":"MC","q":"Consider the esterification reaction between benzoic acid and phenol to form an ester. How does the ring activation of benzoic acid and phenol change respectively after the reaction?","c":{"W":"increase, increase","X":"increase, decrease","Y":"decrease, increase","Z":"decrease, decrease"},"a":{"t":"decrease, increase","l":"Y"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]}
+]

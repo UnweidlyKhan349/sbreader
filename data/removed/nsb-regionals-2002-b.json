@@ -1,5 +1,32 @@
 [
+{"rl": "Round 3", "r": 3, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round3a.pdf","q":[
+{"i":125629,"qt":"bonus","n":11,"s":"chem","f":"SA","q":"Which 3 Noble gases undergo no chemical reactions and form no known compounds?","a":{"t":"HELIUM, NEON, ARGON"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":125630,"qt":"bonus","n":16,"s":"energy","f":"MC","q":"What is the minimum amount of RAM required for the proper execution of Windows 2000 Professional:","c":{"W":"80 MB","X":"64 MB","Y":"40 MB","Z":"32 MB"},"a":{"t":"64 MB","l":"X"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Round 4", "r": 4, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round4a1.pdf","q":[
+{"i":125631,"qt":"bonus","n":16,"s":"phys","f":"MC","q":"A logic chip that is just 20 nanometers wide would be about how many times wider than a single silicon atom?","c":{"W":"5","X":"50","Y":"200","Z":"500"},"a":{"t":"200","l":"Y"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
 {"rl": "Round 8", "r": 8, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round8a.pdf","q":[
 {"i":123517,"qt":"tossup","n":7,"s":"phys","f":"MC","q":"Electric appliances and tools are grounded in order to","c":{"W":"complete the electrical circuit","X":"prevent the overloading of circuits","Y":"balance the voltage in both lines","Z":"prevent surface static charge buildup"},"a":{"t":"prevent surface static charge buildup","l":"Z"},"x":"Also asked in Mira Loma Question Database, where it is played (question 101187)"}
+]},
+{"rl": "Round 10", "r": 10, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round10a.pdf","q":[
+{"i":125635,"qt":"bonus","n":8,"s":"energy","f":"MC","q":"Which of the following best represents the data transmission speed of a USB port:","c":{"W":"128 kilobits per second","X":"480 megabits per second","Y":"650 megabits per second","Z":"12 megabits per second"},"a":{"t":"480 megabits per second","l":"X"},"x":"Dated: the answer has changed or may change"},
+{"i":125636,"qt":"bonus","n":16,"s":"energy","f":"MC","q":"When working optimally, which broadband connection to the internet provides the fastest download speeds:","c":{"W":"cable","X":"DSL","Y":"wireless satellite","Z":"MMDS"},"a":{"t":"MMDS","l":"Z"},"x":"Dated: the answer has changed or may change"},
+{"i":125637,"qt":"tossup","n":17,"s":"phys","f":"MC","q":"Which of the following colors of light has the SMALLEST angle of refraction in normal glass:","c":{"W":"violet","X":"green","Y":"orange","Z":"red"},"a":{"t":"red","l":"Z"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Round 13", "r": 13, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round13a.pdf","q":[
+{"i":125638,"qt":"bonus","n":2,"s":"chem","f":"SA","q":"Calculate the density, in grams per liter, of diatomic helium gas at 100 K and at a pressure of 2 atmospheres:","a":{"t":"2"},"x":"Built on a false premise: helium is monatomic, so the key holds only for a made-up diatomic helium gas."}
+]},
+{"rl": "Round 15", "r": 15, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round15a.pdf","q":[
+{"i":125639,"qt":"bonus","n":15,"s":"bio","f":"MC","q":"A termite is best classified in which trophic level:","c":{"W":"herbivore","X":"omnivore","Y":"primary detritivore","Z":"secondary detritivore"},"a":{"t":"herbivore","l":"W"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":125640,"qt":"bonus","n":22,"s":"energy","f":"SA","q":"What are the five countries that currently produce the greatest amount of nuclear electric energy?","a":{"t":"USA, FRANCE, JAPAN, GERMANY AND RUSSIA"},"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Round 16", "r": 16, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round16a.pdf","q":[
+{"i":125641,"qt":"tossup","n":5,"s":"math","f":"MC","q":"Which of the following is the expression that defines the hyperbolic sine function:","c":{"W":"(e^x - e^(-x)) / 2","X":"(e^x + e^(-x)) / 2","Y":"2 / (e^x + e^(-x))","Z":"2 / (e^x - e^(-x))"},"a":{"t":"(e^x - e^(-x)) / 2","l":"W"},"x":"Also asked in ScibowlDB HW, where it is played (question 93236)"},
+{"i":125642,"qt":"bonus","n":10,"s":"chem","f":"SA","q":"A tank contains the following mixture of gases: 14 grams diatomic H2, 56 grams diatomic N2, and 8 grams diatomic He2. To the first decimal place, what is the mole fraction of each gas in the mixture?","a":{"t":"H2 = 0.7; N2 = 0.2; He2 = 0.1"},"x":"Built on a false premise: helium is monatomic, so the key holds only for a made-up diatomic helium gas."}
+]},
+{"rl": "Round 17", "r": 17, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round17a.pdf","q":[
+{"i":125643,"qt":"tossup","n":1,"s":"phys","f":"MC","q":"Which of the following particles has not yet been detected but is generally theorized to exist:","c":{"W":"fermionic hadrons","X":"gluons","Y":"Higgs boson","Z":"mesons"},"a":{"t":"Higgs boson","l":"Y"},"x":"Dated: the answer has changed or may change"},
+{"i":125644,"qt":"bonus","n":15,"s":"energy","f":"SA","q":"Order the following 4 countries from the lowest to the highest in energy consumption per capita in 1999: Russia, China, Japan, Germany","a":{"t":"CHINA, GERMANY, JAPAN, RUSSIA"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]}
 ]

@@ -11,6 +11,7 @@
 {"i":123509,"qt":"tossup","n":9,"s":"chem","f":"SA","q":"Rank the following three substances in terms of increasing total mass: 1) Twelve moles of hydrogen atoms; 2) One mole of iron atoms; 3) Three moles of carbon atoms.","a":{"t":"1, 3, 2"},"x":"Also asked in NSB MS Regs, where it is played (question 84091)"},
 {"i":123510,"qt":"tossup","n":10,"s":"chem","f":"SA","q":"Given that the chemical formula of glucose is C6H12O6, what is its empirical formula?","a":{"t":"CH2O"},"x":"Also asked in NSB MS Regs, where it is played (question 83765)"},
 {"i":123511,"qt":"tossup","n":11,"s":"chem","f":"SA","q":"In the balanced equation for the complete combustion of methane, what is the coefficient in front of methane?","a":{"t":"1"},"x":"Also asked in NSB MS Regs, where it is played (question 83627)"},
-{"i":123512,"qt":"tossup","n":12,"s":"chem","f":"SA","q":"A cup of black coffee has a pH of 5, and a solution of ammonia has a pH of 11. How many times as acidic is the coffee compared to the ammonia?","a":{"t":"1,000,000"},"x":"Also asked in NSB MS Regs, where it is played (question 84109)"}
+{"i":123512,"qt":"tossup","n":12,"s":"chem","f":"SA","q":"A cup of black coffee has a pH of 5, and a solution of ammonia has a pH of 11. How many times as acidic is the coffee compared to the ammonia?","a":{"t":"1,000,000"},"x":"Also asked in NSB MS Regs, where it is played (question 84109)"},
+{"i":125553,"qt":"tossup","n":13,"s":"chem","f":"SA","q":"Identify all of the following three bonds in which the carbon atom will typically be the positive dipole: 1) C-H; 2) C-N; 3) C-O.","a":{"t":"2, 3"},"x":"Also asked in NSB MS Regs, where it is played (question 84110)"}
 ]}
 ]

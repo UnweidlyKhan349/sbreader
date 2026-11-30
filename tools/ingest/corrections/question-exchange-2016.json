@@ -824,6 +824,8 @@
 [
 {"i":95404,"m":0,"set":{"s":"phys","n":10,"a.t":"A fan"},"sub":{"a":["t","l"]}}],
 [
+{"i":124933,"m":0,"set":{"s":"math","qt":"bonus","n":11,"q":"What is (1 + √3i)^15?","a.t":"-32768"},"order":["qt","n","s","f","q","a"]}],
+[
 {"i":95405,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
 {"i":95406,"m":0,"set":{"n":2}}],
@@ -1021,6 +1023,8 @@
 {"i":95493,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
 {"i":96157,"m":0,"set":{"n":10}}],
+[
+{"i":96158,"m":0,"set":{"n":11,"a.ac":["CANADA, JAPAN, CHINA"]}}],
 [
 {"i":96159,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
@@ -1652,6 +1656,9 @@
 [
 {"i":95758,"m":0,"set":{"n":156},"sub":{"a":["t","l"]}}],
 [
+{"i":124935,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":157,"q":"What is the value of K_w, the ion product of water, at 25 °C?","a":true,"a.t":"1.0 × 10^-14"},"order":["qt","n","s","f","q","a"]},
+{"i":124936,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":158,"q":"What does naphthalene smell like?","a":true,"a.t":"MOTHBALLS","a.ac":["Mothball","insect killer","mold killer"]},"order":["qt","n","s","f","q","a"]}],
+[
 {"i":95759,"m":0,"set":{"n":1,"a.ac":["Cassini","cassini orbiter"]}}],
 [
 {"i":95760,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
@@ -1888,6 +1895,8 @@
 [
 {"i":95863,"m":0,"set":{"n":3,"q":"The arctic is estimated to hold what percent of the world’s undiscovered oil and natural gas reserves?"},"sub":{"a":["t","l"]}}],
 [
+{"i":96243,"m":0,"set":{"n":4,"a.t":"France","a.l":"W"}}],
+[
 {"i":95864,"m":0,"set":{"s":"chem","n":5,"q":"List the operating temperatures from lowest to highest of these types of fuel cells: 1) PEMFC, 2) PAFC, 3) MCFC, 4) SOFC","a.t":"1, 2, 3, 4","a.ac":["PEMFC, PAFC, MCFC, SOFC"],"a.rj":["4, 3, 2, 1"]}}],
 [
 {"i":95865,"m":0,"set":{"s":"chem","n":6,"q":"Which uranium oxide is most commonly used in light water reactors?","a.t":"uranium(IV) oxide","a.l":"W"}}],
@@ -2092,6 +2101,9 @@
 [
 {"i":95959,"m":0,"set":{"n":91,"q":"In triangle ABC, AB=14, AC=13, and BC=15. Let the incenter be I. Compute CI in simplest radical form.","a.t":"√65"}}],
 [
+{"i":124937,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":93,"q":"Simplify (sin 15 cos 75 - cos 15 sin 75)/(cos 15 cos 75 + sin 15 sin 75).","c":true,"c.W":"-√3","c.X":"1/2","c.Y":"-1/2","c.Z":"(√6 - √2)/2","a":true,"a.t":"-√3","a.l":"W"},"order":["qt","n","s","f","q","c","a"]},
+{"i":124938,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":94,"q":"Compute (2 + 2√3i)^6.","a":true,"a.t":"4096"},"order":["qt","n","s","f","q","a"]}],
+[
 {"i":95960,"m":0,"set":{"n":1,"a.t":"SCHRÖDINGER EQUATION","a.ac":["SCHRODINGER'S","SCHRODINGER EQUATION"]}}],
 [
 {"i":95961,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
@@ -2278,9 +2290,5 @@
 [
 {"i":96047,"m":0,"set":{"n":96,"q":"It is known that 28 g of a certain ideal gas occupy 22.4 liters at standard conditions. What volume, in liters, does 42 g of this gas occupy at standard conditions?","a.t":"33.6","a.ac":["33.6 LITERS"]}}],
 [
-{"i":96048,"m":0,"set":{"n":97,"q":"If the force of a non-linear spring is defined as F(x) = 3x^2+2x+5, what is the work done on the spring if it's stretched to 3 meters from equilibrium?"}}],
-[
-{"i":96158,"m":0,"set":{"n":11,"a.ac":["CANADA, JAPAN, CHINA"]}}],
-[
-{"i":96243,"m":0,"set":{"n":4,"a.t":"France","a.l":"W"}}]
+{"i":96048,"m":0,"set":{"n":97,"q":"If the force of a non-linear spring is defined as F(x) = 3x^2+2x+5, what is the work done on the spring if it's stretched to 3 meters from equilibrium?"}}]
 ]

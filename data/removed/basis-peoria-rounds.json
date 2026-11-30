@@ -8,6 +8,9 @@
 {"rl": "Copy of Copy of RR—4", "r": 4, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20RR%E2%80%944.pdf","q":[
 {"i":1830,"s":"chem","f":"MC","qt":"bonus","n":8,"q":"Which of the following is not an electron configuration of one of the elements in the periodic table?","a":{"t":"[Xe] 5s^2 4d^5","l":"W"},"c":{"W":"[Xe] 5s^2 4d^5","X":"[Ar] 4s^2 3d^10 4p^4","Y":"[Ra] 7s^1","Z":"[He] 2s^2 2p^5"},"pg":5,"x":"Both [Xe] 5s^2 4d^5 and [Ra] 7s^1 are invalid configurations, so two choices are correct"}
 ]},
+{"rl": "Copy of Copy of DE—1", "r": 5, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%941.pdf","q":[
+{"i":124948,"qt":"bonus","n":24,"s":"chem","f":"MC","q":"For which of the following titrations will phenolphthalein be an appropriate choice of indicator?","c":{"W":"HCl and NaOH","X":"NaOH and acetic acid","Y":"HCl and sodium acetate","Z":"NaOH and H2SO4"},"a":{"t":"NaOH and acetic acid","l":"X"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
 {"rl": "Copy of Copy of DE—4", "r": 8, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%944.pdf","q":[
 {"i":1270,"s":"ess","f":"SA","qt":"tossup","n":11,"q":"What is the term for hard, densely compacted sand that has built up over time?","a":{"t":"LOESS"},"pg":6,"x":"Loess is wind-blown silt, not hard compacted sand; no clear answer"}
 ]},

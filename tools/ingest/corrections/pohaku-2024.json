@@ -139,7 +139,8 @@
 {"i":46896,"m":42,"set":{"a.t":"It is an alkali metal that needs to donate one valence electron"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":46897,"m":43,"set":{"a.ac":["activation barrier","Ea"]}},
 {"i":46898,"m":44,"set":{"a.t":"REFRACTION"}},
-{"i":46899,"m":45,"set":{"a.t":"An electron and an alpha particle"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":46899,"m":45,"set":{"a.t":"An electron and an alpha particle"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":125651,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":24,"q":"If f(x) = 2x + 1, what is f(f(2))?","a":true,"a.t":"11"},"order":["qt","n","s","f","q","a"]}],
 [
 {"i":46900,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":46901,"m":1},
@@ -327,5 +328,6 @@
 {"i":47080,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":47081,"m":42,"set":{"a.ac":["kB"]}},
 {"i":47082,"m":43,"set":{"q":"A magnetic field of magnitude 10 teslas points in the positive x-direction. If an electron with velocity 100 m/s moves in the positive x-direction, in newtons, what is the magnitude of the resulting force on the electron?"}},
-{"i":47083,"m":44,"set":{"a.t":"−0.5","a.ac":["negative 0.5"]}}]
+{"i":47083,"m":44,"set":{"a.t":"−0.5","a.ac":["negative 0.5"]}},
+{"i":125652,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":24,"q":"If f(x) = 2x + 3 and g(x) = 2x + 4, find f(g(x)).","a":true,"a.t":"4x + 11"},"order":["qt","n","s","f","q","a"]}]
 ]

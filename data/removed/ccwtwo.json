@@ -9,6 +9,7 @@
 {"i":2981,"s":"chem","f":"MC","qt":"tossup","n":15,"q":"The equilibrium reaction, 2NO2 ⇌ N2O4, is occurring in a sealed container with a piston lid. If the piston is compressed to decrease pressure, which side of the reaction will be favored?","a":{"t":"Left","l":"W"},"c":{"W":"Left","X":"Right","Y":"Neither","Z":"It is impossible to predict"},"pg":7,"x":"Compressing a piston raises pressure, contradicting decrease pressure, so the key is not determinable"}
 ]},
 {"rl": "FoothillCCWTWO (first draft)", "r": null, "u": "https://oly.mehvix.com/pdfs/scibowl/Winter%20%2B%20Summer%20Tournament/CCWTWO/First%20Drafts/FoothillCCWTWO.pdf","q":[
+{"i":124957,"qt":"tossup","n":5,"s":"phys","f":"MC","q":"A white dwarf grows from 1 to 1.4 solar masses, causing its radius to increase by a factor of about 1.1. If its original angular velocity is ω, which of the following is closest to its new angular velocity?","c":{"W":"0.9ω","X":"0.8ω","Y":"0.6ω","Z":"0.5ω"},"a":{"t":"0.6ω","l":"Y"},"x":"The premise is false: a white dwarf shrinks as it gains mass, and accreted mass brings angular momentum, so the key rests on wrong physics."},
 {"i":123276,"qt":"tossup","n":12,"s":"math","f":"SA","q":"What function is the inverse of y = 3x + 4?","a":{"t":"y = (x − 4)/3"},"x":"Also asked in NSB Regs, where it is played (question 58139)"}
 ]}
 ]

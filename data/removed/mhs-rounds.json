@@ -13,5 +13,8 @@
 ]},
 {"rl": "Copy of MHS Set 2 Round 14", "r": 14, "u": "https://lebot.djiang.xyz/packets/MHS%20Rounds/Copy%20of%20MHS%20Set%202%20Round%2014.pdf","q":[
 {"i":13288,"s":"chem","f":"SA","qt":"bonus","n":14,"q":"I’m too lazy to think of another question, so uh, tell the person next to you that you love them and then pass go for 10 points.","a":{"t":"NEG 5"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Copy of Extra Questions", "r": null, "u": "https://lebot.djiang.xyz/packets/MHS%20Rounds/Copy%20of%20Extra%20Questions.pdf","q":[
+{"i":125087,"qt":"tossup","n":14,"s":"chem","f":"MC","q":"The forward and reverse rate constants of a chemical reaction are k and r, respectively. In terms of k and r, what is the equilibrium constant of the reaction?","c":{"W":"k / r","X":"r / k","Y":"√(k/r)","Z":"√(r/k)"},"a":{"t":"k / r","l":"W"},"x":"Also asked in MIT 2025, where it is played (question 17814)"}
 ]}
 ]

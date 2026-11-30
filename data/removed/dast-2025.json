@@ -3,6 +3,7 @@
 {"i":32781,"s":"chem","f":"SA","qt":"bonus","n":14,"q":"How many sigma and pi bonds, respectively, are there in the chemical compound C6H10?","a":{"t":"14 Sigma bonds, 2 pi bonds"},"pg":7,"x":"formula C6H10 does not fix the bonding (15 sigma 2 pi acyclic or 16 sigma 1 pi cyclic); key of 14 is wrong either way"}
 ]},
 {"rl": "DAST Round 3", "r": 3, "u": "https://lebot.djiang.xyz/packets/dast-2025/DAST%20Round%203.pdf","q":[
+{"i":125033,"qt":"bonus","n":7,"s":"bio","f":"MC","q":"Which of the following excretory structures is mismatched to the organism within which they are present?","c":{"W":"Flame cells - freshwater flatworm","X":"Malpighian Tubules - black widow","Y":"Nephridia - earthworms","Z":"Antennal gland - grass shrimp"},"a":{"t":"Malpighian Tubules - black widow","l":"X"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":32806,"s":"math","f":"MC","qt":"tossup","n":8,"q":"A continuous function f passes through points 2 comma 8 and 6 comma 10. Which of the following points can f pass through, by the Intermediate Value Theorem:","a":{"t":"3 comma 9","l":"Z"},"c":{"W":"3 comma 6","X":"6 comma 7","Y":"7 comma 9","Z":"3 comma 9"},"pg":4,"x":"The IVT guarantees only some x with f(x) between 8 and 10; points (3,6), (3,9) and (7,9) are all possible and none is forced"}
 ]},
 {"rl": "DAST Round 6", "r": 6, "u": "https://lebot.djiang.xyz/packets/dast-2025/DAST%20Round%206.pdf","q":[

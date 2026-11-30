@@ -823,6 +823,8 @@
 {"i":95403,"s":"ess","f":"SA","qt":"bonus","n":9,"q":"What term describes the striations, found on the faces of a fault, caused by the movement of the fault?","a":{"t":"Slickensides"}}]},
 {"rl":"Sep 1 · Centennial","r":null,"u":"https://scibowldb.com/bonus/4808","q":[
 {"i":95404,"s":"phys","f":"MC","qt":"bonus","n":10,"q":"Which of the following appliances would be most likely to use a time-delay fuse?","c":{"W":"A fan","X":"An LED lamp","Y":"An incandescent lamp","Z":"A phone charger"},"a":{"t":"A fan","l":"W"}}]},
+{"rl":"Sep 1 · Centennial","r":null,"u":"https://scibowldb.com/tossup/4803","q":[
+{"i":124933,"qt":"bonus","n":11,"s":"math","f":"SA","q":"What is (1 + √3i)^15?","a":{"t":"-32768"}}]},
 {"rl":"Sep 1 · Granada Hills","r":null,"u":"https://scibowldb.com/tossup/4809","q":[
 {"i":95405,"s":"chem","f":"MC","qt":"tossup","n":1,"q":"Vitamin B12, an essential nutrient for humans, contains which of the following elements?","c":{"W":"Cobalt","X":"Chromium","Y":"Copper","Z":"Zinc"},"a":{"t":"Cobalt","l":"W"}}]},
 {"rl":"Sep 1 · Granada Hills","r":null,"u":"https://scibowldb.com/bonus/4809","q":[
@@ -1021,6 +1023,8 @@
 {"i":95493,"s":"math","f":"MC","qt":"tossup","n":9,"q":"Which of the following 2 dimensional shapes on a coordinate plane cannot be completely described with 3 parameters?","c":{"W":"Upwards facing parabola","X":"Circle","Y":"Rotated parabola","Z":"Vector in standard position"},"a":{"t":"Rotated parabola","l":"Y"}}]},
 {"rl":"Sep 22 · Blair","r":null,"u":"https://scibowldb.com/bonus/4866","q":[
 {"i":96157,"s":"math","f":"SA","qt":"bonus","n":10,"q":"Compute the sum from n = 1 to infinity of [1/n - 1/(n+1)]","a":{"t":"1"}}]},
+{"rl":"Sep 22 · Blair","r":null,"u":"https://scibowldb.com/tossup/4867","q":[
+{"i":96158,"s":"energy","f":"SA","qt":"tossup","n":11,"q":"By name or number, order the following three countries in increasing order of oil imports in 2014: China, Canada, Japan.","a":{"t":"2, 3, 1","ac":["CANADA, JAPAN, CHINA"]}}]},
 {"rl":"Sep 22 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4868","q":[
 {"i":96159,"s":"ess","f":"MC","qt":"tossup","n":1,"q":"The Coriolis Effect deflects winds in the Northern Hemisphere:","c":{"W":"To the west","X":"To the east","Y":"To the left","Z":"To the right"},"a":{"t":"To the right","l":"Z"}}]},
 {"rl":"Sep 22 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4868","q":[
@@ -1651,6 +1655,9 @@
 {"i":95757,"s":"chem","f":"SA","qt":"bonus","n":155,"q":"What is the name for the effect that describes why under certain conditions, hot water will freeze faster than cold water?","a":{"t":"The Mpemba effect"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5047","q":[
 {"i":95758,"s":"chem","f":"MC","qt":"bonus","n":156,"q":"Which of the following is closest to the percentage of the isotope Uranium-235 in nature?","c":{"W":"20%","X":"5%","Y":"1%","Z":"0.10%"},"a":{"t":"1%","l":"Y"}}]},
+{"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/4961","q":[
+{"i":124935,"qt":"tossup","n":157,"s":"chem","f":"SA","q":"What is the value of K_w, the ion product of water, at 25 °C?","a":{"t":"1.0 × 10^-14"}},
+{"i":124936,"qt":"bonus","n":158,"s":"chem","f":"SA","q":"What does naphthalene smell like?","a":{"t":"MOTHBALLS","ac":["Mothball","insect killer","mold killer"]}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5048","q":[
 {"i":95759,"s":"ess","f":"SA","qt":"bonus","n":1,"q":"What is the name of the space probe that first orbited Saturn?","a":{"t":"Cassini-Huygens","ac":["Cassini","cassini orbiter"]}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5049","q":[
@@ -1887,6 +1894,8 @@
 {"i":95862,"s":"phys","f":"MC","qt":"tossup","n":2,"q":"In a conventional light bulb, what is the ratio of light energy to the heat energy produced?","c":{"W":"1:9","X":"3:2","Y":"1:1","Z":"7:3"},"a":{"t":"1:9","l":"W"}}]},
 {"rl":"Stuy Energy","r":null,"u":"https://scibowldb.com/bonus/5115","q":[
 {"i":95863,"s":"energy","f":"MC","qt":"bonus","n":3,"q":"The arctic is estimated to hold what percent of the world’s undiscovered oil and natural gas reserves?","c":{"W":"7%","X":"13%","Y":"22%","Z":"35%"},"a":{"t":"22%","l":"Y"}}]},
+{"rl":"Stuy Energy","r":null,"u":"https://scibowldb.com/tossup/5116","q":[
+{"i":96243,"s":"energy","f":"MC","qt":"tossup","n":4,"q":"Which country generates the highest percentage of its energy from nuclear power?","c":{"W":"France","X":"China","Y":"Britain","Z":"Denmark"},"a":{"t":"France","l":"W"}}]},
 {"rl":"Stuy Energy","r":null,"u":"https://scibowldb.com/bonus/5116","q":[
 {"i":95864,"s":"chem","f":"SA","qt":"bonus","n":5,"q":"List the operating temperatures from lowest to highest of these types of fuel cells: 1) PEMFC, 2) PAFC, 3) MCFC, 4) SOFC","a":{"t":"1, 2, 3, 4","ac":["PEMFC, PAFC, MCFC, SOFC"],"rj":["4, 3, 2, 1"]}}]},
 {"rl":"Stuy Energy","r":null,"u":"https://scibowldb.com/tossup/5117","q":[
@@ -2091,6 +2100,9 @@
 {"i":95957,"s":"math","f":"SA","qt":"tossup","n":89,"q":"What is the value of the quantity (sin^4 x + 2cos^2 x sin^2 x + cos^4 x)^2?","a":{"t":"1"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5177","q":[
 {"i":95959,"s":"math","f":"SA","qt":"bonus","n":91,"q":"In triangle ABC, AB=14, AC=13, and BC=15. Let the incenter be I. Compute CI in simplest radical form.","a":{"t":"√65"}}]},
+{"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5127","q":[
+{"i":124937,"qt":"tossup","n":93,"s":"math","f":"MC","q":"Simplify (sin 15 cos 75 - cos 15 sin 75)/(cos 15 cos 75 + sin 15 sin 75).","c":{"W":"-√3","X":"1/2","Y":"-1/2","Z":"(√6 - √2)/2"},"a":{"t":"-√3","l":"W"}},
+{"i":124938,"qt":"bonus","n":94,"s":"math","f":"SA","q":"Compute (2 + 2√3i)^6.","a":{"t":"4096"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5178","q":[
 {"i":95960,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Maxwell’s equations are to electric and magnetic fields as [ ] equation is to the wave function for a particle.","a":{"t":"SCHRÖDINGER EQUATION","ac":["SCHRODINGER'S","SCHRODINGER EQUATION"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5179","q":[
@@ -2278,9 +2290,5 @@
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5233","q":[
 {"i":96047,"s":"phys","f":"SA","qt":"tossup","n":96,"q":"It is known that 28 g of a certain ideal gas occupy 22.4 liters at standard conditions. What volume, in liters, does 42 g of this gas occupy at standard conditions?","a":{"t":"33.6","ac":["33.6 LITERS"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5233","q":[
-{"i":96048,"s":"phys","f":"SA","qt":"bonus","n":97,"q":"If the force of a non-linear spring is defined as F(x) = 3x^2+2x+5, what is the work done on the spring if it's stretched to 3 meters from equilibrium?","a":{"t":"51 J"}}]},
-{"rl":"Sep 22 · Blair","r":null,"u":"https://scibowldb.com/tossup/4867","q":[
-{"i":96158,"s":"energy","f":"SA","qt":"tossup","n":11,"q":"By name or number, order the following three countries in increasing order of oil imports in 2014: China, Canada, Japan.","a":{"t":"2, 3, 1","ac":["CANADA, JAPAN, CHINA"]}}]},
-{"rl":"Stuy Energy","r":null,"u":"https://scibowldb.com/tossup/5116","q":[
-{"i":96243,"s":"energy","f":"MC","qt":"tossup","n":4,"q":"Which country generates the highest percentage of its energy from nuclear power?","c":{"W":"France","X":"China","Y":"Britain","Z":"Denmark"},"a":{"t":"France","l":"W"}}]}
+{"i":96048,"s":"phys","f":"SA","qt":"bonus","n":97,"q":"If the force of a non-linear spring is defined as F(x) = 3x^2+2x+5, what is the work done on the spring if it's stretched to 3 meters from equilibrium?","a":{"t":"51 J"}}]}
 ]

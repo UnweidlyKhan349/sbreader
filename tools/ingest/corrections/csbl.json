@@ -29,6 +29,7 @@
 {"i":3112,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3113,"m":22},
 {"i":3114,"m":23},
+{"i":86741,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":15,"q":"Kyle is playing with his new Christmas gift. Answer the following two questions about his gift. 1) Shown below is a photo of his gift. What is the name for this setup? 2) Given the two values for R1 and R2 shown above, if R3 is 3 kiloohms, what is the resistance of R4, in kiloohms?","a":true,"a.t":"1) Wheatstone bridge; 2) 15","pg":8,"im":[{"f":"csbl/86741.webp","w":1019,"h":790}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":3116,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":16,"q":"Clouds of neutral atomic hydrogen in the interstellar medium are also known as which of the following?","c":true,"c.W":"Molecular Clouds","c.X":"Bok Globules","c.Y":"H One region","c.Z":"H Two region","a":true,"a.t":"H One region","a.l":"Y","pg":9},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":3117,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":16,"q":"Identify ALL of the following stars that are present in the Winter Triangle I. Sirius II. Betelguese III. Rigel","a":true,"a.t":"I and II","pg":10},"order":["s","f","qt","n","q","a","pg"]},
 {"i":3118,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -61,6 +62,7 @@
 {"i":3144,"m":11},
 {"i":3145,"m":12,"set":{"a.t":"I ONLY"}},
 {"i":3146,"m":13,"set":{"f":"MC","q":"For an endothermic reaction to be spontaneous under standard conditions at constant pressure at some pressure T, which of the following statements must be true.","c":true,"c.W":"The entropy change must be NEGATIVE and GREATER than-Delta H/T","c.X":"The entropy change must be NEGATIVE and LESS than-Delta H/T","c.Y":"The entropy change must be POSITIVE and GREATER than Delta H/T","c.Z":"The entropy change must be POSITIVE and LESS than Delta H/T","a.t":"The entropy change must be POSITIVE and GREATER than Delta H/T","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":86742,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":8,"q":"Shown below is a graph of forwards and reverse rates of a reaction as a function of time. At time t, a catalyst is added to the system, and the forward reaction rate proceeds as indicated by the solid curve. Which of the following curves best indicates how the reverse reaction rate changes over time?","c":true,"c.W":"Curve A","c.X":"Curve B","c.Y":"Curve C","c.Z":"Curve D","a":true,"a.t":"Curve A","a.l":"W","pg":5,"im":[{"f":"csbl/86742.webp","w":1092,"h":468}]},"order":["s","f","qt","n","q","a","c","im","pg"]},
 {"i":3148,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3149,"m":16,"set":{"q":"What is the rotational inertia of a thin rod about a pivot 1/3 of the distance from the end, with uniform mass density?","a.t":"ML^2/9"}},
 {"i":3150,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -85,6 +87,7 @@
 {"i":3170,"m":37},
 {"i":3171,"m":38,"set":{"c.Y":"4 HCl(g) + O2 (g) ⇔ 2 H2O(l) + 2 Cl2 (g)","c.Z":"2 C2H4 (g) + 2 H2O(g) ⇔ 2 C2H6 (g) + O2 (g)","a.t":"N2 (g) + O2 (g) ⇔ 2 NO(g)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3172,"m":39},
+{"i":86743,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":21,"q":"Shown below is a new circuit that Kyle formed based on his earlier parts. Given the resistance for each of the resistors shown above, what is the voltage passing through each of the resistors respectively?","a":true,"a.t":"V1 = 2V; V2 = 4V; V3 = 8V; V4 = 4V","pg":12,"im":[{"f":"csbl/86743.webp","w":1301,"h":845}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":3174,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3175,"m":42},
 {"i":3176,"m":43,"set":{"q":"What is the determinant of the 2-by-2 matrix with first row -2,-4 and second row 4, 9?"}},
@@ -92,6 +95,8 @@
 [
 {"i":3178,"m":0,"set":{"a.t":"MEDULLA OBLONGATA AND PONS","a.ac":["medulla and pons","pons and medulla"]}},
 {"i":3179,"m":1},
+{"i":3226,"m":43},
+{"i":3227,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":1,"q":"A coin of mass m is dropped straight down from the top of a tall building. As the coin approaches terminal speed, which of the following statements is true of the net force on the coin","c":true,"c.W":"The Net force on the Coin is Upward","c.X":"The net force on the coin is 0","c.Y":"The net force on the coin is downard, with a magnitude less than mg","c.Z":"The net force on the coin is downward, with a magnitude equal to mg","a":true,"a.t":"The net force on the coin is downard, with a magnitude less than mg","a.l":"Y","pg":14},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":3180,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3182,"m":3},
 {"i":3183,"m":4,"set":{"q":"A 7.2-kilogram box is sliding along a frictionless surface at 3 meters per second when it runs into a spring of spring constant 8,000 newtons per meter. In meters, how much will the spring be compressed?"}},
@@ -105,6 +110,7 @@
 {"i":3191,"m":11},
 {"i":3192,"m":12},
 {"i":3193,"m":13,"set":{"c.W":"50 g ethylene glycol, HOCH2CH2OH","c.X":"50 g hydroxyacetic acid, HOCH2COOH","c.Y":"50 g glycerol, HOCH2CHOHCH2OH"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":3225,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":8,"q":"Amy has forgotten her phone password, which consists of four digits, each from 0-9. If she knows that it includes two 1’s, one 6, and one other distinct digit, what is the maximum number of passwords she would need to check to unlock her phone?","a":true,"a.t":"96","pg":14},"order":["s","f","qt","n","q","a","pg"]},
 {"i":3194,"m":14,"set":{"q":"An engineer designs a step-down transformer to convert 800 volts-RMS down to 20 volts-RMS. If the primary winding has 600 turns, how many turns are required on the secondary winding?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3195,"m":15},
 {"i":3196,"m":16,"set":{"s":"phys"}},
@@ -113,7 +119,10 @@
 {"i":3199,"m":19,"set":{"q":"What is the cross product of the vectors i + j + k and j?","a.t":"−i + k","a.ac":["-1i + 0j + 1k","-1i + 1k"]}},
 {"i":3200,"m":20,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3201,"m":21,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":3223,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":12,"q":"MicroRNAs are short noncoding RNAs used to regulate gene expression. What type of gene regulation are microRNAs an example of?","c":true,"c.W":"Pre-Transcriptional","c.X":"Post-Transcriptional","c.Y":"Pre-Translational","c.Z":"Post-Translational","a":true,"a.t":"Post-Transcriptional","a.l":"X","pg":14},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":85951,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":13,"q":"Which of the following immunoglobulins is the key source of allergies?","c":true,"c.W":"IgA","c.X":"IgE","c.Y":"IgG","c.Z":"IgM","a":true,"a.t":"IgE","a.l":"X","pg":8},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":3202,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"Consider the following structure of an antibody. What letter represents the site where an antibody bound to a pathogen would be recognized by a macrophage?","a":true,"a.t":"SITE D","pg":8,"im":[{"f":"csbl/3202.webp","w":606,"h":492}]},"order":["s","f","qt","n","q","a","im","pg"]},
+{"i":3224,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3203,"m":23,"set":{"c.Z":"The Rate will Decrease"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3204,"m":24,"set":{"q":"An irreversible reaction, A + B → products, is studied under conditions where the concentration of B is much greater than the concentration of A. When [B] = 0.10 M, a plot of 1/[A] vs. time is linear. When [B] = 0.30 M, the plot of 1/[A] vs. time is indistinguishable from the first plot within experimental error. Given that the rate constant for this reaction is k, what is the rate law for this reaction?","a.t":"k[A]^2"}},
 {"i":3205,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -133,15 +142,14 @@
 {"i":3219,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3220,"m":38},
 {"i":3221,"m":39},
-{"i":3223,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":12,"q":"MicroRNAs are short noncoding RNAs used to regulate gene expression. What type of gene regulation are microRNAs an example of?","c":true,"c.W":"Pre-Transcriptional","c.X":"Post-Transcriptional","c.Y":"Pre-Translational","c.Z":"Post-Translational","a":true,"a.t":"Post-Transcriptional","a.l":"X","pg":14},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":3224,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3225,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":8,"q":"Amy has forgotten her phone password, which consists of four digits, each from 0-9. If she knows that it includes two 1’s, one 6, and one other distinct digit, what is the maximum number of passwords she would need to check to unlock her phone?","a":true,"a.t":"96","pg":14},"order":["s","f","qt","n","q","a","pg"]},
-{"i":3226,"m":43},
-{"i":3227,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":1,"q":"A coin of mass m is dropped straight down from the top of a tall building. As the coin approaches terminal speed, which of the following statements is true of the net force on the coin","c":true,"c.W":"The Net force on the Coin is Upward","c.X":"The net force on the coin is 0","c.Y":"The net force on the coin is downard, with a magnitude less than mg","c.Z":"The net force on the coin is downward, with a magnitude equal to mg","a":true,"a.t":"The net force on the coin is downard, with a magnitude less than mg","a.l":"Y","pg":14},"order":["s","f","qt","n","q","a","c","pg"]}],
+{"i":86744,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":23,"q":"Your parting gift for your participation in the CSBL is shown below. Answer the following 2 questions about this gift: 1) What is the name for this Platonic Solid? 2) Given that this Platonic Solid has 20 faces and 12 vertices, how many edges must it have?","a":true,"a.t":"1) Icosahedron; 2) 30","pg":13,"im":[{"f":"csbl/86744.webp","w":550,"h":528}]},"order":["s","f","qt","n","q","a","im","pg"]}],
 [
 {"i":3228,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3229,"m":1},
-{"i":3230,"m":3},
+{"i":3230,"m":3}],
+[
+{"i":69479,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":3231,"m":5,"set":{"a.t":"4 m/s^2"}},
 {"i":3232,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3233,"m":7},
@@ -175,14 +183,24 @@
 {"i":3262,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3263,"m":36,"set":{"a.ac":["0.48"]}},
 {"i":3264,"m":37,"set":{"a.t":"That most of the mass of an atom is concentrated in its center"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3265,"m":38},
+{"i":3265,"m":38}],
+[
+{"i":69481,"m":39,"set":{"q":"A box of mass 20 kg is being pulled on the ground with coefficient of kinetic friction μ = 0.5. Assuming the angle of the applied force is 0° and g = 10 m/s^2, what is the force of friction acting on the box?","c":true,"c.W":"50 N","c.X":"100 N","c.Y":"200 N","c.Z":"400 N","a.t":"100 N","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
+[
 {"i":3266,"m":40,"set":{"a.t":"F = 40t"}},
 {"i":3267,"m":41},
-{"i":3268,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":3268,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":69482,"m":43,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":3269,"m":44}],
 [
 {"i":3270,"m":0,"set":{"q":"A typical precursor messenger RNA that is spliced contains regions of exons and introns. Which portion of spliced pre-mRNAs is excised out?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3271,"m":1,"set":{"q":"Identify all of the following that the spliceosome contains: I-RNA II – Proteins III-DNA IV – Carbohydrates","a.ac":["rna and proteins"]}},
+{"i":3271,"m":1,"set":{"q":"Identify all of the following that the spliceosome contains: I-RNA II – Proteins III-DNA IV – Carbohydrates","a.ac":["rna and proteins"]}}],
+[
+{"i":69483,"m":2}],
+[
+{"i":85987,"m":3,"set":{"c.X":"6"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3273,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3274,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3275,"m":6,"set":{"a.t":"III AND IV"}},
@@ -196,8 +214,16 @@
 {"i":3284,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3285,"m":16,"set":{"q":"What is the acceleration in the x-direction of a projectile launched at an angle of 30° with initial velocity 20 m/s?"}},
 {"i":3286,"m":17,"set":{"q":"A projectile is launched off the ground at a 45 degree angle with initial velocity 15 m/s. Assuming g = 10 m/s^2, how far does it travel horizontally?"}},
-{"i":3287,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":10,"q":"The Chandrasekhar Limit is the Upper Limit for the mass of which of the following?","c":true,"c.W":"Neutron Star","c.X":"Main Sequence Star","c.Y":"Brown Dwarf","c.Z":"White Dwarf","a":true,"a.t":"White Dwarf","a.l":"Z","pg":5},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":3288,"m":20,"set":{"q":"Which of the following is NOT true of the parabola y = x^2 - 5x + 6?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":3287,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":10,"q":"The Chandrasekhar Limit is the Upper Limit for the mass of which of the following?","c":true,"c.W":"Neutron Star","c.X":"Main Sequence Star","c.Y":"Brown Dwarf","c.Z":"White Dwarf","a":true,"a.t":"White Dwarf","a.l":"Z","pg":5},"order":["s","f","qt","n","q","a","c","pg"]}],
+[
+{"i":69486,"m":18,"set":{"c.X":"Top Right to Bottom Left"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
+{"i":69487,"m":237,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
+{"i":3288,"m":20,"set":{"q":"Which of the following is NOT true of the parabola y = x^2 - 5x + 6?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":69489,"m":239,"set":{"q":"Identify all of the following limits that go to 0. I. lim_(x→∞) (x/e^x) II. lim_(x→0) (x) III. lim_(x→0) (ln(x))"}}],
+[
 {"i":3289,"m":22,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3290,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3291,"m":24},
@@ -219,18 +245,35 @@
 {"i":3307,"m":39,"set":{"q":"A car is travelling in the positive x-direction at a constant speed of 20 m/s, while a train accelerates in the positive x-direction uniformly from rest at 5 m/s^2. Assuming the car and train start at the same location, how long will it take for the train to pass the car?"}},
 {"i":3308,"m":40,"set":{"a.ac":["1,600,000,000 J","1.6 × 10^9 J"]}},
 {"i":3309,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3310,"m":42},
+{"i":3310,"m":42}],
+[
+{"i":69490,"m":43,"set":{"q":"What are the real roots of the function f(x) = x^4 - 16?","a.ac":["±2"]}}],
+[
 {"i":3312,"m":44,"set":{"q":"What are the vertical asymptote(s) of the function f(x) = x/(x^2 − 9)?"}}],
 [
 {"i":3313,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3314,"m":1,"set":{"a.t":"II - 3’ Cap and IV – PolyU Tail","a.ac":["ii and iv","3' cap and polyu tail","2, 4"]}},
-{"i":3315,"m":2,"set":{"a.ac":["0.6, 0.6 M"],"a.rj":["0.6 MOLE"]}},
+{"i":3315,"m":2,"set":{"a.ac":["0.6, 0.6 M"],"a.rj":["0.6 MOLE"]}}],
+[
+{"i":69492,"m":3,"set":{"q":"Rank the following acid-base indicators from most acidic to most basic: I. Methyl Orange II. Methyl Red III. Phenolphthalein"}}],
+[
 {"i":3316,"m":4,"set":{"q":"Cars are able to move due to static friction with the road. A toy car with a mass of 2 kg is travelling on a straight road with a coefficient of static friction of 0.1. Which of the following is the maximum acceleration in m/s^2 that the car can reach without skidding?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3317,"m":5},
-{"i":3318,"m":7},
+{"i":3317,"m":5}],
+[
+{"i":69493,"m":6,"set":{"c.Y":"Supercooled cloud or fog droplets that freeze upon contact"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
+{"i":3318,"m":7}],
+[
+{"i":69494,"m":8,"set":{"q":"What is the ordered pair of the point of intersection of the functions f(x) = (x − 1)^2 and g(x) = 2x − 3?","a.ac":["x=2, y=1"],"a.rj":["(1, 2)"]}}],
+[
+{"i":69495,"m":315,"set":{"q":"What is the area of the region enclosed by the line y = 3x + 1, the line x = 3, and the x- and y-axes?"}}],
+[
 {"i":3320,"m":10,"set":{"s":"bio"}},
 {"i":3321,"m":11,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3322,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":3322,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":69496,"m":13,"set":{"c.Z":"Oseltamivir"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":3323,"m":14,"set":{"a.t":"IV, II, III, I","a.ac":["ALPHA, BETA, X-RAY, GAMMA"]}},
 {"i":3324,"m":15},
 {"i":3325,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -246,39 +289,89 @@
 {"i":3335,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3336,"m":25,"set":{"a.ac":["104/5, 20 4/5","20.8 amu"],"a.rj":["20 8/10"]}},
 {"i":3337,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3338,"m":27,"set":{"a.t":"2"}},
-{"i":3339,"m":29},
+{"i":3338,"m":27,"set":{"a.t":"2"}}],
+[
+{"i":69497,"m":28,"set":{"c.Z":"When the moon is near one of the nodes of the sun’s orbit"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
+{"i":3339,"m":29}],
+[
+{"i":69498,"m":30,"set":{"q":"What is the exact value of tan(15°)?","a.t":"2 − √3"}}],
+[
+{"i":69499,"m":337,"set":{"q":"Expressing the answer as (√a + √b)/c, what is the exact value of sin(75°)?","a.t":"(√2 + √6)/4","a.ac":["(√6 + √2)/4"]}}],
+[
 {"i":3342,"m":32,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3343,"m":33,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3344,"m":35,"set":{"a.t":"3","a.ac":["NEGATIVE CONTROL, POSITIVE CONTROL, AND EXPERIMENTAL"]}},
+{"i":3343,"m":33,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":69500,"m":34,"set":{"f":"SA","a.t":"I and II"}}],
+[
+{"i":3344,"m":35,"set":{"a.t":"3","a.ac":["NEGATIVE CONTROL, POSITIVE CONTROL, AND EXPERIMENTAL"]}}],
+[
+{"i":69501,"m":36,"set":{"q":"Which of the following periodic table trends is true?","a.t":"Atomic radius DECREASES across periods and INCREASES down groups"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":3345,"m":37,"set":{"a.t":"An EXOTHERMIC reaction with SOLID reactants and GAS products"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3346,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":3346,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":69502,"m":39,"set":{"q":"What is the maximum velocity of a spring in simple harmonic motion with an angular frequency of 1 rad/s and an amplitude of 5 meters?"}}],
+[
 {"i":3347,"m":40,"set":{"a.ac":["P-P CHAIN"],"a.rj":["FUSION"]}},
 {"i":3348,"m":41,"set":{"a.t":"16","a.ac":["16 solar masses"]}},
 {"i":3349,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
+{"i":69503,"m":43,"set":{"q":"Order the following central tendencies from least to greatest for the set {2,8,2,0,6,7}: I. Mean II. Median III. Mode"}}],
+[
 {"i":3350,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3351,"m":1,"set":{"a.ac":["H +","HYDROGEN ION"],"a.rj":["HYDROGEN"]}},
-{"i":3352,"m":2},
+{"i":3352,"m":2}],
+[
+{"i":69504,"m":3,"set":{"q":"What are the products of the reduction half-reaction of concentrated nitric acid?"}}],
+[
 {"i":3353,"m":4},
 {"i":3354,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3355,"m":6,"set":{"a.t":"II, III, I","a.ac":["PROTON-PROTON CHAIN, CNO CYCLE, TRIPLE-ALPHA PROCESS"]}},
+{"i":3355,"m":6,"set":{"a.t":"II, III, I","a.ac":["PROTON-PROTON CHAIN, CNO CYCLE, TRIPLE-ALPHA PROCESS"]}}],
+[
+{"i":69505,"m":7,"set":{"q":"What isotope is the product of the triple-alpha process?"}}],
+[
 {"i":3356,"m":8,"set":{"q":"What is the value of tan^2(15°) − sec^2(15°)?","pg":2}},
 {"i":3357,"m":9,"set":{"a.t":"√3/2"}},
-{"i":3358,"m":10,"set":{"s":"phys","a.t":"Nuclei with CLOSED nuclear shells, resulting in INCREASED stability"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":3358,"m":10,"set":{"s":"phys","a.t":"Nuclei with CLOSED nuclear shells, resulting in INCREASED stability"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":71260,"m":11,"set":{"s":"phys","q":"Scientists at Oak Ridge National Laboratory are studying the stability of nuclei. Less stable nuclei generate smaller potential energy wells, such that particles are more likely to escape the nuclei. What process, which involves quantum particles seemingly ‘teleporting’ through barriers, explains this phenomenon?"}}],
+[
 {"i":3359,"m":12,"set":{"a.t":"I, IV","a.ac":["ATP, GTP"]}},
-{"i":3360,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3361,"m":16,"set":{"s":"ess","a.ac":["COSMIC MICROWAVE BACKGROUND","CMBR","CMB","BACKGROUND MICROWAVE RADIATION"],"a.rj":["MICROWAVE RADIATION"]}},
+{"i":3360,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":69507,"m":14,"set":{"c.W":"L^2 · mol^-2 · s^-1","c.X":"L · mol^-1 · s^-1","c.Y":"s^-1","c.Z":"mol · L^-1 · s^-1","a.t":"L · mol^-1 · s^-1"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69508,"m":15,"set":{"a.t":"Rate = k[NO]^2[H2] (Rate equals k times the concentration of NO squared times the concentration of H2)"}}],
+[
+{"i":3361,"m":16,"set":{"s":"ess","a.ac":["COSMIC MICROWAVE BACKGROUND","CMBR","CMB","BACKGROUND MICROWAVE RADIATION"],"a.rj":["MICROWAVE RADIATION"]}}],
+[
+{"i":69509,"m":17,"set":{"c.Y":"Weak Nuclear Force and Electromagnetic Force","a.t":"Weak Nuclear Force and Electromagnetic Force"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":3362,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3363,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":3363,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":69510,"m":20,"set":{"q":"Arin is playing a game where he flips a coin until it lands on tails. He wins the game if he flips the coin no more than three times. What is the probability that Arin wins the game?","a.ac":["0.875","87.5%"]}}],
+[
 {"i":3364,"m":21},
 {"i":3365,"m":22,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3366,"m":23,"set":{"s":"phys"}},
+{"i":3366,"m":23,"set":{"s":"phys"}}],
+[
+{"i":69511,"m":24,"set":{"q":"BRCA1 is a tumor suppressor gene found in humans. Which of the following types of cancers results from the mutation of this gene?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":3367,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3368,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":3368,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":69512,"m":27,"set":{"q":"John is back again! This time, he is observing the reaction between Calcium 2+ ions and Fluoride ions, forming Calcium Fluoride. He also observes that this reaction is in equilibrium. The experimentally determined solubility-product constant was 3.9 × 10^-11, and his initial concentration of calcium was 3.9 × 10^-3, what was the initial concentration of fluoride ions?","a.ac":["1 × 10^-4"]}},
+{"i":69513,"m":28,"set":{"q":"If a nut requires a torque of 14 N·m to be tightened, and John can apply a force of 35 N, what is the minimum length of a wrench necessary for John to tighten the nut?"}}],
+[
 {"i":3370,"m":29,"set":{"a.t":"8 kg · m^2","a.ac":["8"]}},
 {"i":3371,"m":30,"set":{"a.t":"I, III, II","a.ac":["O HORIZON, E HORIZON, B HORIZON"]}},
-{"i":3372,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":16,"q":"A yazoo tributary forms when a tributary stream cannot enter a river because levees block the way, forcing the tributary to flow parallel to the river. The yazoo tributary is often found with what type of landform, which is formed when water cannot flow up the levee into the river?","a":true,"a.t":"BACK SWAMP","a.ac":["backswamps"],"pg":10},"order":["s","f","qt","n","q","a","pg"]},
+{"i":3372,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":16,"q":"A yazoo tributary forms when a tributary stream cannot enter a river because levees block the way, forcing the tributary to flow parallel to the river. The yazoo tributary is often found with what type of landform, which is formed when water cannot flow up the levee into the river?","a":true,"a.t":"BACK SWAMP","a.ac":["backswamps"],"pg":10},"order":["s","f","qt","n","q","a","pg"]}],
+[
+{"i":69514,"m":31,"set":{"q":"What is the maximum value of the function f(x) = -(x-4)^2 + 5?"}}],
+[
+{"i":69515,"m":510,"set":{"q":"The function g(x) = ⅕ (x^5) + ½ (x^4) - x^3 + 27 has how many local maxima and minima?"}}],
+[
 {"i":3375,"m":33,"set":{"s":"chem","a.ac":["nimh","ni-mh"]}},
 {"i":3376,"m":34,"set":{"s":"ess"}},
 {"i":3377,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -286,39 +379,66 @@
 {"i":3379,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3380,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3381,"m":39},
-{"i":3382,"m":40},
+{"i":3382,"m":40}],
+[
+{"i":69516,"m":41,"set":{"c.W":"-2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":3383,"m":42,"set":{"a.ac":["200","200 TIMES"]}},
 {"i":3384,"m":43},
 {"i":3385,"m":44}],
 [
 {"i":3386,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3387,"m":1,"set":{"a.t":"ACB","a.ac":["BCA","a, c, b","b, c, a"]}},
-{"i":3388,"m":2,"set":{"a.ac":["Q","reaction quotient"]}},
+{"i":3388,"m":2,"set":{"a.ac":["Q","reaction quotient"]}}],
+[
+{"i":69517,"m":3,"set":{"q":"Joy is trying to synthesize ammonia for her farm using the Haber Process: N2(g) + 3H2(g) −−> 2NH3(g) Given that the enthalpy change in this reaction is -92 kJ/mol, identify ALL of the following THREE changes that will result in an INCREASE in the formation of ammonia: I. Addition of Inert Helium II. Increasing Pressure III. Increasing Temperature"}}],
+[
 {"i":3389,"m":4},
 {"i":3390,"m":5,"set":{"q":"A particle travels through a one-dimensional conservative force field, from x = 0 to x = 2 meters. If the force F is defined by the equation F(x) = x^3 − 1, what is the change in potential energy of the particle?","a.t":"2 J"}},
-{"i":3391,"m":6,"set":{"a.ac":["ccd"]}},
+{"i":3391,"m":6,"set":{"a.ac":["ccd"]}}],
+[
+{"i":69518,"m":7,"set":{"c.W":"Volcanic islands form over MOVING mantle plumes, causing the lithosphere to be lifted, moving these islands AWAY from hot-spot volcanism","a.t":"Volcanic islands form over STATIONARY mantle plumes, causing the lithosphere to be lifted, moving these islands AWAY from hot-spot volcanism"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":3392,"m":8,"set":{"q":"What is log_3(7) × log_7(81)?"}},
 {"i":3393,"m":9,"set":{"q":"If log_4(32) = log_x(3125), what is x?"}},
-{"i":3394,"m":10,"set":{"s":"phys"}},
+{"i":3394,"m":10,"set":{"s":"phys"}}],
+[
+{"i":69521,"m":11,"set":{"s":"chem","f":"MC","q":"Scientists at LANL are also studying how radioisotopes can be used to combat drug-resistant microorganisms. They are testing this by using siderophores, which are also known as iron carriers, to convey a treatment particle to a pathogen. What radioisotope often replaces iron in the siderophore?","c":true,"c.W":"Uranium-238","c.X":"Technetium-99","c.Y":"Plutonium-240","c.Z":"Thorium-232","a.t":"Thorium-232","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
+[
 {"i":3395,"m":12,"set":{"a.ac":["WOBBLE BASE PAIRING","wobble hypothesis"]}},
-{"i":3396,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":3396,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":69522,"m":14,"set":{"q":"Kyle is working in the lab and sees that another student is pouring a beaker of warm tap water into an aqueous solution of concentrated sulfuric acid. Which of the following BEST describes why this is a bad decision?","a.t":"Adding water to acid is an exothermic process."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":3397,"m":15,"set":{"a.ac":["0.001"],"a.rj":["1000:1"]}},
 {"i":3398,"m":16},
-{"i":3399,"m":17},
+{"i":3399,"m":17}],
+[
+{"i":69523,"m":18,"set":{"q":"In the Rockies, a strong pressure gradient develops. As winds move down the Eastern slopes, they become heated adiabatically, which causes the descending air to be warmer and dryer. What is the term for this kind of wind?","a.ac":["chinook wind","chinook winds"],"a.rj":["SANTA ANA"]},"sub":{"a":["t","ac","rj"]}}],
+[
 {"i":3400,"m":19,"set":{"f":"MC","q":"Now that the pandemic is hopefully getting better, Amy wants to take a trip overseas. She hates tropical areas (A) and areas where the temperature can drop below -3 degrees Celsius (D,E). She’s also obstinate about NOT visiting an arid region (B). Based on this climate data, which of the following cities would be the best destination for Amy?","c":true,"c.W":"Singapore (A)","c.X":"Moscow, Russia (D)","c.Y":"Lahore, Pakistan (B)","c.Z":"Cape Town, South Africa (C)","a.t":"Cape Town, South Africa (C)","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":3401,"m":20,"set":{"q":"An ant wants to walk from the bottom corner of a cube to the corner farthest away. Given that the volume of the cube is √125 cm^3, in centimeters, what is the shortest distance that he can walk?"}},
 {"i":3402,"m":21},
 {"i":3403,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":12,"q":"Scientists at Argonne National Lab are studying the structure of proteins. They do so by using what technique, which uses the diffraction of low wavelength EMR to resolve structures?","a":true,"a.t":"X-RAY CRYSTALLOGRAPHY","pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":3404,"m":22,"set":{"s":"chem","a.ac":["ZN catalyst"]}},
-{"i":3405,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":3405,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":69524,"m":24,"set":{"f":"SA","q":"Bacterial conjugation also requires the use of cytoplasmic connectors called sex pili. The gene necessary for the production of sex pilus is found on the F-Plasmid. Identify ALL of the following THREE central dogma processes that are NOT needed for bacterial conjugation and the transfer of DNA: I. DNA Replication II. Transcription III. Translation"}}],
+[
 {"i":3407,"m":26},
 {"i":3408,"m":27,"set":{"q":"If a 5 kg object is falling through a fluid, with its drag force modeled linearly as F = −bv, where b is a positive constant, and reaches a terminal velocity of 10 m/s, what is the value b?"}},
 {"i":3409,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":15,"q":"The Navier-Stokes equations, which describe the dynamics of fluids, are directly derived from which of the following laws?","c":true,"c.W":"Hooke’s Law","c.X":"Newton’s Laws of Motion","c.Y":"Pascal’s Law","c.Z":"Bernoulli’s Law","a":true,"a.t":"Newton’s Laws of Motion","a.l":"X","pg":9},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":3410,"m":28},
-{"i":3411,"m":29,"set":{"a.t":"2,4,3,1","a.ac":["G, F, A, O"]}},
+{"i":3411,"m":29,"set":{"a.t":"2,4,3,1","a.ac":["G, F, A, O"]}}],
+[
+{"i":69526,"m":30,"set":{"c.Y":"4R"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":3412,"m":31},
 {"i":3413,"m":32},
-{"i":3414,"m":33,"set":{"s":"phys"}},
+{"i":3414,"m":33,"set":{"s":"phys"}}],
+[
+{"i":69527,"m":34,"set":{"c.Z":"Sodium Chloride","a.t":"Sodium Chloride"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":3415,"m":35,"set":{"a.t":"II, III, and IV","a.ac":["LIZARDS, GEESE, LAND SNAILS"]}},
 {"i":3416,"m":36},
 {"i":3417,"m":37,"set":{"a.t":"e^1000","a.ac":["exp(1000)"]}},
@@ -327,20 +447,30 @@
 {"i":3420,"m":39,"set":{"s":"phys"}},
 {"i":3421,"m":40,"set":{"q":"Joy the astronomer is back again! She is trying to determine the luminosity of a star that she just discovered. She determined that the radius is 700,000,000 m, and the temperature is 6,000 K. Assuming that the Stefan Boltzmann Constant is 5.67 × 10^-8 Watts per meter squared per Kelvin^4, which of the following is the best estimation of the star’s luminosity, in watts?","c.W":"4 × 10^13","c.X":"4 × 10^26","c.Y":"4 × 10^39","c.Z":"4 × 10^52","a.t":"4 × 10^26"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3422,"m":41,"set":{"pg":12}},
-{"i":3423,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":3423,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":124970,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":24,"q":"What is log_3 7 × log_7 81?","a":true,"a.t":"4"},"order":["qt","n","s","f","q","a"]}],
 [
 {"i":3424,"m":0,"set":{"a.ac":["interstitial cells","interstitial cells of leydig"]}},
 {"i":3425,"m":1},
-{"i":3426,"m":2,"set":{"a.ac":["0"]}},
+{"i":3426,"m":2,"set":{"a.ac":["0"]}}],
+[
+{"i":69530,"m":3,"set":{"c.Z":"It can never form a supercritical fluid"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":3427,"m":4,"set":{"c.W":"1/2","c.Y":"-1/2","a.t":"1/2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3428,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3429,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":4,"q":"What type of cooling, characterized by the conservation of heat, primarily causes cloud formation?","a":true,"a.t":"ADIABATIC","pg":2},"order":["s","f","qt","n","q","a","pg"]},
-{"i":3430,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":4,"q":"Identify all of the following storm scales that use damage as a way to categorize storms: I. Saffir-Simpson II. Enhanced Fujita III. Modified Mercalli","a":true,"a.t":"II ONLY","pg":3},"order":["s","f","qt","n","q","a","pg"]},
+{"i":3430,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":4,"q":"Identify all of the following storm scales that use damage as a way to categorize storms: I. Saffir-Simpson II. Enhanced Fujita III. Modified Mercalli","a":true,"a.t":"II ONLY","pg":3},"order":["s","f","qt","n","q","a","pg"]}],
+[
+{"i":69531,"m":7,"set":{"q":"How many points with integer coordinates are in the interior of the circle whose equation is given by x^2 + y^2 = 13?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":3433,"m":8,"set":{"s":"phys"}},
 {"i":3434,"m":9,"set":{"s":"bio"}},
 {"i":3435,"m":10},
 {"i":3436,"m":11},
-{"i":3437,"m":12,"set":{"a.ac":["COORDINATE COVALENT BOND","coordinate bond","dative covalent bond"]}},
+{"i":3437,"m":12,"set":{"a.ac":["COORDINATE COVALENT BOND","coordinate bond","dative covalent bond"]}}],
+[
+{"i":69532,"m":13,"set":{"q":"On a cubic unit cell, there are atoms on ALL of the corners, 4 of the faces, and in the center. How many atoms are contained within this unit cell?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":3438,"m":14},
 {"i":3439,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3440,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":10,"q":"Rank the following 3 components of the Sun’s atmosphere in terms of INCREASING temperature: I. Chromosphere II. Corona III. Photosphere","a":true,"a.t":"III, I, II","pg":5},"order":["s","f","qt","n","q","a","pg"]},
@@ -350,22 +480,38 @@
 {"i":3444,"m":18,"set":{"s":"bio"}},
 {"i":3445,"m":19,"set":{"s":"chem","f":"MC","q":"Scientists at SLAC National Lab are studying the electronic structure of a metalloporphyrin ion through L-edge spectroscopy. The metal center in a metalloporphyrin is coordinated to 4 atoms of what element?","c":true,"c.W":"Nitrogen","c.X":"Oxygen","c.Y":"Hydrogen","c.Z":"Iron","a.t":"Nitrogen","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":3446,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3447,"m":21},
+{"i":3447,"m":21}],
+[
+{"i":69533,"m":22,"set":{"c.X":"Low Pressure and Low Temperature"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":3448,"m":23,"set":{"a.t":"IMFS AND VOLUME OF GAS","a.ac":["intermolecular forces and volume","attraction between molecules and molecular volume"]}},
 {"i":3449,"m":24},
-{"i":3450,"m":25},
+{"i":3450,"m":25}],
+[
+{"i":69534,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":16,"q":"What element is characterized by a doublet in its spectrum at 588 and 589 nanometers?","a":true,"a.t":"SODIUM"},"order":["s","f","qt","n","q","a"]}],
+[
 {"i":3451,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":16,"q":"Which of the following is characteristic of a Type Ia supernova?","c":true,"c.W":"Strong silicon line at 615 nm, no hydrogen lines","c.X":"Strong silicon line at 615 nm and additional hydrogen lines","c.Y":"Strong iron line at 810 nm, no hydrogen lines","c.Z":"Strong hydrogen lines","a":true,"a.t":"Strong silicon line at 615 nm, no hydrogen lines","a.l":"W","pg":9},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":3452,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3453,"m":27,"set":{"a.t":"2√37","a.ac":["sqrt(148)"]}},
+{"i":3453,"m":27,"set":{"a.t":"2√37","a.ac":["sqrt(148)"]}}],
+[
+{"i":69535,"m":28,"set":{"s":"chem","q":"Scientists at Berkeley Analytical, a part of Berkeley Lab, have recently begun emission testing for VOCS, or volatile organic compounds. Which of the following compounds is a VOC?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":3454,"m":29,"set":{"s":"chem","a.ac":["OCS","carbonyl sulphide"]}},
 {"i":3455,"m":30},
-{"i":3456,"m":31,"set":{"a.ac":["cyt c"]}},
+{"i":3456,"m":31,"set":{"a.ac":["cyt c"]}}],
+[
+{"i":69536,"m":32,"set":{"c.X":"A graph of concentration of products vs concentration of reactants, which is linear"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":3457,"m":33},
 {"i":3458,"m":34},
-{"i":3459,"m":35},
+{"i":3459,"m":35}],
+[
+{"i":69537,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":22,"q":"Identify ALL of the following cycles that are Milankovitch cycles: I. Eccentricity II. Obliquity III. Precession","a":true,"a.t":"ALL"},"order":["s","f","qt","n","q","a"]}],
+[
 {"i":3460,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":22,"q":"Which of the following is closest to a lunar synodic day?","c":true,"c.W":"12 hours","c.X":"12 hours and 25 minutes","c.Y":"24 hours","c.Z":"24 hours and 50 minutes","a":true,"a.t":"24 hours and 50 minutes","a.l":"Z","pg":12},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":3461,"m":36,"set":{"q":"What is the derivative with respect to x of f(x) = sin(x)/tan(x)","a.t":"−sin(x)"}},
-{"i":3462,"m":37,"set":{"q":"What is the radius of a circle inscribed in a triangle with side lengths of 13, 15, and 18?","a.t":"20√23/23","a.ac":["20/sqrt(23)"]}}],
+{"i":3462,"m":37,"set":{"q":"What is the radius of a circle inscribed in a triangle with side lengths of 13, 15, and 18?","a.t":"20√23/23","a.ac":["20/sqrt(23)"]}},
+{"i":124971,"m":6,"set":{"n":24,"q":"Giving your answer in standard form, what is the equation of the line tangent to x^2 + y^2 = 169 at the point (5, 12)?"},"del":["a.ac","pg"],"order":["qt","n","s","f","q","a"]}],
 [
 {"i":3463,"m":0,"set":{"c.X":"1/2","c.Y":"2/3"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3464,"m":1},
@@ -376,7 +522,11 @@
 {"i":3469,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":4,"q":"Which of the following descriptions is NOT CORRECT about aa and pahoehoe.","c":true,"c.W":"Aa’s surface is rough, whereas pahoehoe’s is smooth","c.X":"Pahoehoe CANNOT turn into aa, whereas aa CAN become pahoehoe","c.Y":"Pahoehoe is hotter than aa","c.Z":"Pahoehoe and aa can both come from the same volcano","a":true,"a.t":"Pahoehoe CANNOT turn into aa, whereas aa CAN become pahoehoe","a.l":"X","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":3470,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":4,"q":"Some types of igneous formations can intrude into sedimentary strata, causing arching of the beds above while leaving the beds below flat. What is the term for this igneous formation?","a":true,"a.t":"LACCOLITH","pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":3471,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3472,"m":6,"set":{"q":"The Suns and Bucks are back in the NBA Finals, a 7-game series. Each team has a 1/2 probability of winning each game, and the games are independent of each other. What is the probability that the series finishes in EXACTLY 5 games.","a.t":"1/4"}},
+{"i":3472,"m":6,"set":{"q":"The Suns and Bucks are back in the NBA Finals, a 7-game series. Each team has a 1/2 probability of winning each game, and the games are independent of each other. What is the probability that the series finishes in EXACTLY 5 games.","a.t":"1/4"}}],
+[
+{"i":69539,"m":7,"set":{"s":"bio","c.W":"Surface Protein Complexes"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69540,"m":8,"set":{"s":"bio","f":"SA"}}],
+[
 {"i":3473,"m":9},
 {"i":3474,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3475,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":8,"q":"Rank the following three acids in terms of increasing pKa: I. Sulfuric Acid II. Hydrobromic Acid III. Acetic Acid","a":true,"a.t":"2,1,3","a.ac":["HBr, H2SO4, acetic acid"],"pg":5},"order":["s","f","qt","n","q","a","pg"]},
@@ -385,6 +535,7 @@
 {"i":3478,"m":13,"set":{"q":"Adrian is performing an experiment. He increased the temperature of an ideal gas from -73 degrees CELSIUS to 177 degrees CELSIUS. By what factor does the root mean square speed of the molecules in the gas change?"}},
 {"i":3479,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":10,"q":"Which of the following methods of determining distances to celestial objects is useful for large distances?","c":true,"c.W":"Parallax","c.X":"Hubble’s law","c.Y":"Cepheid Variables","c.Z":"Radar ranging","a":true,"a.t":"Hubble’s law","a.l":"X","pg":6},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":3480,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":10,"q":"Which of the following is NOT true of stellar evolution and the HR diagram?","c":true,"c.W":"White dwarfs can be found in the lower left region of the HR diagram","c.X":"The sun falls on the main sequence track","c.Y":"The instability strip lies below the main sequence","c.Z":"The Hayashi track is a pre-main-sequence phase of stellar evolution","a":true,"a.t":"The instability strip lies below the main sequence","a.l":"Y","pg":6},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":124972,"m":14,"set":{"q":"According to the Rational Root Theorem, which of the following polynomials could have x = 4 as a root?","c.W":"x^2 + 6x + 25","c.X":"3x^2 + 4x + 6","c.Y":"4x^2 + 4x + 28","c.Z":"5x^2 + 15x + 30","a.t":"4x^2 + 4x + 28"},"del":["pg"],"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":3481,"m":15,"set":{"q":"Simplify the following fraction, giving your answer in a+bi form: (3+6i)/(12−15i)","a.t":"−6/41 + (13/41)i","a.ac":["(-6+13i)/41"]}},
 {"i":3482,"m":16,"set":{"s":"chem"}},
 {"i":3483,"m":17,"set":{"s":"phys"}},
@@ -396,14 +547,23 @@
 {"i":3489,"m":22},
 {"i":3490,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":16,"q":"Who’s research led to the formation of the principle of superposition?","c":true,"c.W":"Steno","c.X":"Cuvier","c.Y":"Hutton","c.Z":"Ussher","a":true,"a.t":"Steno","a.l":"W","pg":9},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":3491,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":16,"q":"By name or number, identify all of the following statements that are TRUE about unconformities I. They represent extra time II. They represent missing time III. They represent periods of increased deposition IV. They represent periods of non-deposition","a":true,"a.t":"II and IV","pg":9},"order":["s","f","qt","n","q","a","pg"]},
-{"i":3492,"m":23,"set":{"q":"What is the partial derivative with respect to y of 6x^5 y^3?","a.t":"18x^5 y^2"}},
-{"i":3494,"m":25,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":3492,"m":23,"set":{"q":"What is the partial derivative with respect to y of 6x^5 y^3?","a.t":"18x^5 y^2"}}],
+[
+{"i":69543,"m":547,"set":{"q":"Simplify the following expression: sin(21)cos(21)tan(21) + sin(69)cos(69)tan(69)"}}],
+[
+{"i":3494,"m":25,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":69544,"m":26,"set":{"s":"bio","c.W":"RNA-Seq"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":3495,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3496,"m":28,"set":{"a.ac":["calcium","ca2+","calcium ions"]},"sub":{"a":["t","ac","rj"]}},
 {"i":3497,"m":29,"set":{"a.ac":["statement 2"]}},
 {"i":3498,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":20,"q":"Given that the pKa of hydrofluoric acid is 3.1, what is the pH of a solution where 1 L of 3 M sodium hydroxide is titrated with 11 L of 3 M hydrofluoric acid.","a":true,"a.t":"2.1","pg":12},"order":["s","f","qt","n","q","a","pg"]},
 {"i":3499,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3500,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":3500,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":69545,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":22,"q":"At high latitudes, which of the following correctly describes the change in TEMPERATURE and DENSITY as you approach the surface from underwater?","c":true,"c.W":"Temperature Increases, Density Remains Constant","c.X":"Temperature Decreases, Density Remains Constant","c.Y":"Temperature Remains Constant, Density Decreases","c.Z":"Temperature remains Constant, Density Remains Constant","a":true,"a.t":"Temperature remains Constant, Density Remains Constant","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
+[
 {"i":3501,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":22,"q":"Along the coast of California, when a strong wind blows in from Mexico, Ekman transport causes the movement of water towards which of the following?","c":true,"c.W":"Offshore","c.X":"Onshore","c.Y":"Alongside the shore, southwards","c.Z":"Along the shore, northwards","a":true,"a.t":"Onshore","a.l":"X","pg":13},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":3502,"m":32,"set":{"f":"MC","q":"If the surface area of a cube is 72, what is the length of its longest diagonal?","c":true,"c.W":"2","c.X":"4","c.Y":"6","c.Z":"8","a.t":"6","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":3503,"m":33}],
@@ -415,10 +575,17 @@
 [
 {"i":3550,"m":0,"set":{"s":"chem","a.ac":["GIBBS FREE ENERGY","G","Gibbs energy","delta G"]}},
 {"i":3551,"m":1},
-{"i":3562,"m":12,"set":{"s":"bio"}},
+{"i":3562,"m":12,"set":{"s":"bio"}}],
+[
+{"i":69546,"m":29}],
+[
 {"i":3583,"m":34,"set":{"a.ac":["lacrimal gland"]}}],
 [
 {"i":3751,"m":18,"set":{"q":"Evaluate 11^2 - 8^2."}}],
+[
+{"i":69559,"m":31,"set":{"q":"What is the magnitude of (1 + 2i)^8?"}}],
+[
+{"i":124973,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":24,"q":"What is the magnitude of (1 + 2i)^8?","a":true,"a.t":"625"},"order":["qt","n","s","f","q","a"]}],
 [
 {"i":55167,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":1,"q":"C4 plants perform the Calvin cycle in what specialized cells, which are far from stomata?","a":true,"a.t":"Bundle Sheath Cells"},"order":["s","f","qt","n","q","a"]},
 {"i":55168,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":1,"q":"In a hypothetical environment, the trait for yellow stems is recessive, and the trait for green stems is dominant. If 81 percent of the population has yellow stems, what percentage of the population is heterozygous?","a":true,"a.t":"18%","a.ac":["0.18"]},"order":["s","f","qt","n","q","a"]},
@@ -606,92 +773,5 @@
 {"i":55347,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":22,"q":"What is the magnitude of 1i+2j+10k?","a":true,"a.t":"√105"},"order":["s","f","qt","n","q","a"]},
 {"i":55348,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":22,"q":"What is the cross product of 3i with i+j?","a":true,"a.t":"3k"},"order":["s","f","qt","n","q","a"]},
 {"i":55349,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":23,"q":"Binary star systems exist because two stars are mutually orbiting around what center, a property of their system?","a":true,"a.t":"BARYCENTER","a.ac":["center of mass","barycentre","centre of mass"]},"order":["s","f","qt","n","q","a"]},
-{"i":55350,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":23,"q":"The Type 1a “Champagne Supernova” was exceptional because it resulted from a binary system including a massive white dwarf that exceeded what limit?","a":true,"a.t":"CHANDRASEKHAR LIMIT","a.ac":["chandrasekhar mass","chandrasekar limit"]},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":69479,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69481,"m":39,"set":{"q":"A box of mass 20 kg is being pulled on the ground with coefficient of kinetic friction μ = 0.5. Assuming the angle of the applied force is 0° and g = 10 m/s^2, what is the force of friction acting on the box?","c":true,"c.W":"50 N","c.X":"100 N","c.Y":"200 N","c.Z":"400 N","a.t":"100 N","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
-{"i":69482,"m":43,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":69483,"m":2},
-{"i":69486,"m":18,"set":{"c.X":"Top Right to Bottom Left"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":69489,"m":239,"set":{"q":"Identify all of the following limits that go to 0. I. lim_(x→∞) (x/e^x) II. lim_(x→0) (x) III. lim_(x→0) (ln(x))"}}],
-[
-{"i":69490,"m":43,"set":{"q":"What are the real roots of the function f(x) = x^4 - 16?","a.ac":["±2"]}}],
-[
-{"i":69492,"m":3,"set":{"q":"Rank the following acid-base indicators from most acidic to most basic: I. Methyl Orange II. Methyl Red III. Phenolphthalein"}},
-{"i":69493,"m":6,"set":{"c.Y":"Supercooled cloud or fog droplets that freeze upon contact"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69494,"m":8,"set":{"q":"What is the ordered pair of the point of intersection of the functions f(x) = (x − 1)^2 and g(x) = 2x − 3?","a.ac":["x=2, y=1"],"a.rj":["(1, 2)"]}}],
-[
-{"i":69495,"m":315,"set":{"q":"What is the area of the region enclosed by the line y = 3x + 1, the line x = 3, and the x- and y-axes?"}}],
-[
-{"i":69496,"m":13,"set":{"c.Z":"Oseltamivir"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69497,"m":28,"set":{"c.Z":"When the moon is near one of the nodes of the sun’s orbit"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69498,"m":30,"set":{"q":"What is the exact value of tan(15°)?","a.t":"2 − √3"}}],
-[
-{"i":69499,"m":337,"set":{"q":"Expressing the answer as (√a + √b)/c, what is the exact value of sin(75°)?","a.t":"(√2 + √6)/4","a.ac":["(√6 + √2)/4"]}}],
-[
-{"i":69500,"m":34,"set":{"f":"SA","a.t":"I and II"}},
-{"i":69501,"m":36,"set":{"q":"Which of the following periodic table trends is true?","a.t":"Atomic radius DECREASES across periods and INCREASES down groups"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69502,"m":39,"set":{"q":"What is the maximum velocity of a spring in simple harmonic motion with an angular frequency of 1 rad/s and an amplitude of 5 meters?"}},
-{"i":69503,"m":43,"set":{"q":"Order the following central tendencies from least to greatest for the set {2,8,2,0,6,7}: I. Mean II. Median III. Mode"}}],
-[
-{"i":69504,"m":3,"set":{"q":"What are the products of the reduction half-reaction of concentrated nitric acid?"}},
-{"i":69505,"m":7,"set":{"q":"What isotope is the product of the triple-alpha process?"}},
-{"i":69507,"m":14,"set":{"c.W":"L^2 · mol^-2 · s^-1","c.X":"L · mol^-1 · s^-1","c.Y":"s^-1","c.Z":"mol · L^-1 · s^-1","a.t":"L · mol^-1 · s^-1"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69508,"m":15,"set":{"a.t":"Rate = k[NO]^2[H2] (Rate equals k times the concentration of NO squared times the concentration of H2)"}},
-{"i":69509,"m":17,"set":{"c.Y":"Weak Nuclear Force and Electromagnetic Force","a.t":"Weak Nuclear Force and Electromagnetic Force"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69510,"m":20,"set":{"q":"Arin is playing a game where he flips a coin until it lands on tails. He wins the game if he flips the coin no more than three times. What is the probability that Arin wins the game?","a.ac":["0.875","87.5%"]}},
-{"i":69511,"m":24,"set":{"q":"BRCA1 is a tumor suppressor gene found in humans. Which of the following types of cancers results from the mutation of this gene?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69512,"m":27,"set":{"q":"John is back again! This time, he is observing the reaction between Calcium 2+ ions and Fluoride ions, forming Calcium Fluoride. He also observes that this reaction is in equilibrium. The experimentally determined solubility-product constant was 3.9 × 10^-11, and his initial concentration of calcium was 3.9 × 10^-3, what was the initial concentration of fluoride ions?","a.ac":["1 × 10^-4"]}},
-{"i":69513,"m":28,"set":{"q":"If a nut requires a torque of 14 N·m to be tightened, and John can apply a force of 35 N, what is the minimum length of a wrench necessary for John to tighten the nut?"}},
-{"i":69514,"m":31,"set":{"q":"What is the maximum value of the function f(x) = -(x-4)^2 + 5?"}}],
-[
-{"i":69515,"m":510,"set":{"q":"The function g(x) = ⅕ (x^5) + ½ (x^4) - x^3 + 27 has how many local maxima and minima?"}}],
-[
-{"i":69516,"m":41,"set":{"c.W":"-2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":71260,"m":11,"set":{"s":"phys","q":"Scientists at Oak Ridge National Laboratory are studying the stability of nuclei. Less stable nuclei generate smaller potential energy wells, such that particles are more likely to escape the nuclei. What process, which involves quantum particles seemingly ‘teleporting’ through barriers, explains this phenomenon?"}}],
-[
-{"i":69517,"m":3,"set":{"q":"Joy is trying to synthesize ammonia for her farm using the Haber Process: N2(g) + 3H2(g) −−> 2NH3(g) Given that the enthalpy change in this reaction is -92 kJ/mol, identify ALL of the following THREE changes that will result in an INCREASE in the formation of ammonia: I. Addition of Inert Helium II. Increasing Pressure III. Increasing Temperature"}},
-{"i":69518,"m":7,"set":{"c.W":"Volcanic islands form over MOVING mantle plumes, causing the lithosphere to be lifted, moving these islands AWAY from hot-spot volcanism","a.t":"Volcanic islands form over STATIONARY mantle plumes, causing the lithosphere to be lifted, moving these islands AWAY from hot-spot volcanism"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69521,"m":11,"set":{"s":"chem","f":"MC","q":"Scientists at LANL are also studying how radioisotopes can be used to combat drug-resistant microorganisms. They are testing this by using siderophores, which are also known as iron carriers, to convey a treatment particle to a pathogen. What radioisotope often replaces iron in the siderophore?","c":true,"c.W":"Uranium-238","c.X":"Technetium-99","c.Y":"Plutonium-240","c.Z":"Thorium-232","a.t":"Thorium-232","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
-{"i":69522,"m":14,"set":{"q":"Kyle is working in the lab and sees that another student is pouring a beaker of warm tap water into an aqueous solution of concentrated sulfuric acid. Which of the following BEST describes why this is a bad decision?","a.t":"Adding water to acid is an exothermic process."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69523,"m":18,"set":{"q":"In the Rockies, a strong pressure gradient develops. As winds move down the Eastern slopes, they become heated adiabatically, which causes the descending air to be warmer and dryer. What is the term for this kind of wind?","a.ac":["chinook wind","chinook winds"],"a.rj":["SANTA ANA"]},"sub":{"a":["t","ac","rj"]}},
-{"i":69524,"m":24,"set":{"f":"SA","q":"Bacterial conjugation also requires the use of cytoplasmic connectors called sex pili. The gene necessary for the production of sex pilus is found on the F-Plasmid. Identify ALL of the following THREE central dogma processes that are NOT needed for bacterial conjugation and the transfer of DNA: I. DNA Replication II. Transcription III. Translation"}},
-{"i":69526,"m":30,"set":{"c.Y":"4R"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69527,"m":34,"set":{"c.Z":"Sodium Chloride","a.t":"Sodium Chloride"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":69530,"m":3,"set":{"c.Z":"It can never form a supercritical fluid"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69531,"m":7,"set":{"q":"How many points with integer coordinates are in the interior of the circle whose equation is given by x^2 + y^2 = 13?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69532,"m":13,"set":{"q":"On a cubic unit cell, there are atoms on ALL of the corners, 4 of the faces, and in the center. How many atoms are contained within this unit cell?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69533,"m":22,"set":{"c.X":"Low Pressure and Low Temperature"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69534,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":16,"q":"What element is characterized by a doublet in its spectrum at 588 and 589 nanometers?","a":true,"a.t":"SODIUM"},"order":["s","f","qt","n","q","a"]},
-{"i":69535,"m":28,"set":{"s":"chem","q":"Scientists at Berkeley Analytical, a part of Berkeley Lab, have recently begun emission testing for VOCS, or volatile organic compounds. Which of the following compounds is a VOC?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69536,"m":32,"set":{"c.X":"A graph of concentration of products vs concentration of reactants, which is linear"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69537,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":22,"q":"Identify ALL of the following cycles that are Milankovitch cycles: I. Eccentricity II. Obliquity III. Precession","a":true,"a.t":"ALL"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":69539,"m":7,"set":{"s":"bio","c.W":"Surface Protein Complexes"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69540,"m":8,"set":{"s":"bio","f":"SA"}}],
-[
-{"i":69543,"m":547,"set":{"q":"Simplify the following expression: sin(21)cos(21)tan(21) + sin(69)cos(69)tan(69)"}}],
-[
-{"i":69544,"m":26,"set":{"s":"bio","c.W":"RNA-Seq"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69545,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":22,"q":"At high latitudes, which of the following correctly describes the change in TEMPERATURE and DENSITY as you approach the surface from underwater?","c":true,"c.W":"Temperature Increases, Density Remains Constant","c.X":"Temperature Decreases, Density Remains Constant","c.Y":"Temperature Remains Constant, Density Decreases","c.Z":"Temperature remains Constant, Density Remains Constant","a":true,"a.t":"Temperature remains Constant, Density Remains Constant","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":69546,"m":29}],
-[
-{"i":69559,"m":31,"set":{"q":"What is the magnitude of (1 + 2i)^8?"}}],
-[
-{"i":85951,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":13,"q":"Which of the following immunoglobulins is the key source of allergies?","c":true,"c.W":"IgA","c.X":"IgE","c.Y":"IgG","c.Z":"IgM","a":true,"a.t":"IgE","a.l":"X","pg":8},"order":["s","f","qt","n","q","a","c","pg"]}],
-[
-{"i":85987,"m":3,"set":{"c.X":"6"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":86741,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":15,"q":"Kyle is playing with his new Christmas gift. Answer the following two questions about his gift. 1) Shown below is a photo of his gift. What is the name for this setup? 2) Given the two values for R1 and R2 shown above, if R3 is 3 kiloohms, what is the resistance of R4, in kiloohms?","a":true,"a.t":"1) Wheatstone bridge; 2) 15","pg":8,"im":[{"f":"csbl/86741.webp","w":1019,"h":790}]},"order":["s","f","qt","n","q","a","im","pg"]}],
-[
-{"i":86742,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":8,"q":"Shown below is a graph of forwards and reverse rates of a reaction as a function of time. At time t, a catalyst is added to the system, and the forward reaction rate proceeds as indicated by the solid curve. Which of the following curves best indicates how the reverse reaction rate changes over time?","c":true,"c.W":"Curve A","c.X":"Curve B","c.Y":"Curve C","c.Z":"Curve D","a":true,"a.t":"Curve A","a.l":"W","pg":5,"im":[{"f":"csbl/86742.webp","w":1092,"h":468}]},"order":["s","f","qt","n","q","a","c","im","pg"]},
-{"i":86743,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":21,"q":"Shown below is a new circuit that Kyle formed based on his earlier parts. Given the resistance for each of the resistors shown above, what is the voltage passing through each of the resistors respectively?","a":true,"a.t":"V1 = 2V; V2 = 4V; V3 = 8V; V4 = 4V","pg":12,"im":[{"f":"csbl/86743.webp","w":1301,"h":845}]},"order":["s","f","qt","n","q","a","im","pg"]}],
-[
-{"i":86744,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":23,"q":"Your parting gift for your participation in the CSBL is shown below. Answer the following 2 questions about this gift: 1) What is the name for this Platonic Solid? 2) Given that this Platonic Solid has 20 faces and 12 vertices, how many edges must it have?","a":true,"a.t":"1) Icosahedron; 2) 30","pg":13,"im":[{"f":"csbl/86744.webp","w":550,"h":528}]},"order":["s","f","qt","n","q","a","im","pg"]}],
-[
-{"i":69487,"m":237,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}]
+{"i":55350,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":23,"q":"The Type 1a “Champagne Supernova” was exceptional because it resulted from a binary system including a massive white dwarf that exceeded what limit?","a":true,"a.t":"CHANDRASEKHAR LIMIT","a.ac":["chandrasekhar mass","chandrasekar limit"]},"order":["s","f","qt","n","q","a"]}]
 ]

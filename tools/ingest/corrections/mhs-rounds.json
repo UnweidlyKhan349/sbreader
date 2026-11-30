@@ -1,7 +1,8 @@
 [
 [
 {"i":12993,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":null,"q":"Researchers at UW Madison in the Stovall group are currently investigating the connections between the SARS - COV2 pandemic with previous illness Influenza. Which of the following best describes both?","c":true,"c.W":"Virus","c.X":"Bacteria","c.Y":"Fungus","c.Z":"Archaea","a":true,"a.t":"Virus","a.l":"W","pg":1},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":12994,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":null,"q":"Researchers at UW Madison in the Stovall group are currently investigating new methods for the screening of newborns in order to decrease the infant mortality rate. What diagnosis is used when the death of a baby under 1 year of age is used when the cause of death is usually unknown.","a":true,"a.t":"SUDDEN INFANT DEATH SYNDROME","a.ac":["SIDS"],"pg":2},"order":["s","f","qt","n","q","a","pg"]}],
+{"i":12994,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":null,"q":"Researchers at UW Madison in the Stovall group are currently investigating new methods for the screening of newborns in order to decrease the infant mortality rate. What diagnosis is used when the death of a baby under 1 year of age is used when the cause of death is usually unknown.","a":true,"a.t":"SUDDEN INFANT DEATH SYNDROME","a.ac":["SIDS"],"pg":2},"order":["s","f","qt","n","q","a","pg"]},
+{"i":85961,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":null,"q":"Researchers at UW Madison in the Stahl group are currently working on understanding molecular cobalt based catalyst for the reaction of O2 to H2O2. Which of the following best describes this reaction?","c":true,"c.W":"Oxidation","c.X":"Disproportionation","c.Y":"Reduction","c.Z":"Transamination","a":true,"a.t":"Reduction","a.l":"Y","pg":2},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
 {"i":12995,"m":0,"set":{"c.Y":"There is a net transfer of 1 mol of electrons per reaction","c.Z":"Zinc and Copper II sulfate are used in the solution","a.t":"There is a net transfer of 1 mol of electrons per reaction"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12996,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":8,"q":"Order the following 3 steps of the Williamson Ether Synthesis in the correct order: 1) Sodium attaches to the alkoxide ion; 2) The alcohol is deprotonated; 3) Alkoxide attacks the alpha carbon of the alkyl halide.","a":true,"a.t":"2,1,3","pg":1},"order":["s","f","qt","n","q","a","pg"]},
@@ -9,39 +10,39 @@
 {"i":12998,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":8,"q":"Order the following 3 elements by increasing electron affinity: 1) Carbon; 2) Nitrogen; 3) Oxygen.","a":true,"a.t":"2,1,3","a.ac":["NITROGEN, CARBON, OXYGEN"],"pg":1},"order":["s","f","qt","n","q","a","pg"]},
 {"i":12999,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":8,"q":"Which of the following elements is most stable at a +1 oxidation state?","c":true,"c.W":"Indium","c.X":"Thorium","c.Y":"Germanium","c.Z":"Thallium","a":true,"a.t":"Thallium","a.l":"Z","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":13000,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":8,"q":"Which of the following most accurately describes the catalyst of a hydrogenation reaction?","c":true,"c.W":"Aliphatic","c.X":"Amorphous","c.Y":"Homogenous","c.Z":"Heterogenous","a":true,"a.t":"Heterogenous","a.l":"Z","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":13001,"m":5,"set":{"c.W":"They promote dormancy breaking","c.X":"It is also known as indoleacetic acid","c.Y":"It mediates apical dominance","a.t":"They promote dormancy breaking"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13002,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":13,"q":"During a karyotype, you find that chromosome 5 is missing a portion and chromosome 2 has extra DNA. Given that only one transformation occurred, what type of transformation occurred?","c":true,"c.W":"Insertion","c.X":"Deletion","c.Y":"Inversion","c.Z":"Duplication","a":true,"a.t":"Insertion","a.l":"W","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":13003,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":8,"q":"Which of the following is NOT an addition reaction on an Alkene?","c":true,"c.W":"Hydroboration Oxidation","c.X":"Hydrohalogenation","c.Y":"Ozonolysis","c.Z":"Oxymercuration Demercuration","a":true,"a.t":"Ozonolysis","a.l":"Y","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":13004,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":8,"q":"Rank the following 3 molecules from least to greatest in oxidation state of the oxygen atom: 1) Peroxide; 2) Superoxide; 3) Ozonide.","a":true,"a.t":"1,2,3","pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":13005,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":8,"q":"What is the bond order for the molecule: B2?","a":true,"a.t":"1","pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":13006,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":8,"q":"A system suffers an increase in internal energy of 80 J and at the same time has 50 J of work done on it. What is the heat change of the system in Joules?","a":true,"a.t":"30","pg":3},"order":["s","f","qt","n","q","a","pg"]},
-{"i":13007,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":13,"q":"Which of the following cell types would not be in a sample of epidermis tissue?","c":true,"c.W":"Langerhan Cells","c.X":"Merkel Cells","c.Y":"Chondrocytes","c.Z":"Keratinocytes","a":true,"a.t":"Chondrocytes","a.l":"Y","pg":3},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":13008,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"Identify all of the following 3 statements that are examples of human ontogeny: 1) Body hair grows; 2) Vestigial organs evolve out; 3) Baby teeth fall out.","a":true,"a.t":"1 AND 3","pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":13010,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":8,"q":"Identify all of the following 3 species that are considered polar and protic: 1) H2S; 2) DMSO; 3) THF.","a":true,"a.t":"1 ONLY","pg":3},"order":["s","f","qt","n","q","a","pg"]},
-{"i":13011,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":13,"q":"Which of the following most accurately describes the role of tropomyosin?","c":true,"c.W":"To release troponin from tropomyosin, allowing myosin to bind to the actin filament","c.X":"To release calcium from the sarcoplasmic reticulum","c.Y":"To prevent myosin from continuing to slide up the actin filament","c.Z":"To aid in myosin 'cocking' on the actin filament","a":true,"a.t":"To prevent myosin from continuing to slide up the actin filament","a.l":"Y","pg":3},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":13012,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"The glyoxylate cycle centers on the conversion of Acetyl-COA into what other biomolecule?","a":true,"a.t":"SUCCINATE","pg":4},"order":["s","f","qt","n","q","a","pg"]},
 {"i":13013,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":8,"q":"Order the following 3 groups in order of increasing electron-donating ability on a benzene ring: 1) O^(-); 2) OH; 3) NO2","a":true,"a.t":"3,2,1","pg":4},"order":["s","f","qt","n","q","a","pg"]},
-{"i":13014,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"Proteins that are covalently marked by ubiquitin are further degraded by what other protein structures?","a":true,"a.t":"PROTEASOMES","a.ac":["26S proteasome"],"pg":4},"order":["s","f","qt","n","q","a","pg"]},
-{"i":13015,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"What part of the kidney tubule forms a long loop in the medulla of the kidney where water and other salts can be reabsorbed into the blood?","a":true,"a.t":"LOOP OF HENLE","a.ac":["nephron loop"],"pg":4},"order":["s","f","qt","n","q","a","pg"]},
 {"i":13016,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":8,"q":"Identify all of the following 3 reactions that have an intermediate: 1) E1; 2) E2; 3) E1CB.","a":true,"a.t":"1 AND 3","pg":4},"order":["s","f","qt","n","q","a","pg"]},
 {"i":13017,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":8,"q":"Hydrogen peroxide goes through what type of reaction where oxygen is both oxidized and reduced?","a":true,"a.t":"DISPROPORTIONATION","pg":4},"order":["s","f","qt","n","q","a","pg"]},
-{"i":13018,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"What factor in bacterial conjugation comes in both + and - variants, and forms 2 + factors afterward?","a":true,"a.t":"FERTILITY","a.ac":["F","F factor","F plasmid"],"pg":4},"order":["s","f","qt","n","q","a","pg"]},
-{"i":13019,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"What disease is caused by a defective or missing clotting factor named VWF?","a":true,"a.t":"VON WILLEBRAND DISEASE","a.ac":["VWD"],"pg":4},"order":["s","f","qt","n","q","a","pg"]},
 {"i":13020,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":8,"q":"What law states that the relationship between the temperature of a blackbody and the max wavelength at which it emits the most light is always equal to a constant?","a":true,"a.t":"WIEN’S LAW","pg":5},"order":["s","f","qt","n","q","a","pg"]},
 {"i":13021,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":8,"q":"A carbonyl compound can be changed into an alkene via what reaction using a phosphorus ylide?","a":true,"a.t":"WITTIG REACTION","a.ac":["Wittig olefination"],"pg":5},"order":["s","f","qt","n","q","a","pg"]},
+{"i":13026,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":8,"q":"Which of the following reagents would be most effective for converting N,N - dimethylpropanamide into N,N - dimethylpropanamine?","c":true,"c.W":"NaBH4 and ether","c.X":"NaBH4, and water","c.Y":"LiAlH4 and ether","c.Z":"LiAlH4, and water","a":true,"a.t":"LiAlH4 and ether","a.l":"Y","pg":5},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":13027,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":8,"q":"Consider the coordination compound, K2[Cu(CN)4]. A coordinate covalent bond exists between which two species?","a":true,"a.t":"Cu^(2+) AND CN^-","a.ac":["COPPER AND CYANIDE","copper(II) and cyanide"],"pg":6},"order":["s","f","qt","n","q","a","pg"]},
+{"i":13030,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":8,"q":"The reaction of benzaldehyde in basic condition into benzyl alcohol and benzoic acid is an example of what disproportionation reaction where aldehydes are converted into an alcohol and a carboxylic acid.","a":true,"a.t":"CANNIZZARO REACTION","pg":6},"order":["s","f","qt","n","q","a","pg"]},
+{"i":13031,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":8,"q":"After enolization with a lithium based base, an enolate is highly reactive. Which of the following groups would be the best to allow an enolate to exist at room temperature rather than extreme conditions?","c":true,"c.W":"Tert-butoxycarbonyl","c.X":"Aziridine","c.Y":"Trimethyl silane","c.Z":"Formyl","a":true,"a.t":"Trimethyl silane","a.l":"Y","pg":6},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":13034,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":8,"q":"Which of the following would be reduced the fastest in the presence of BH3 THF?","c":true,"c.W":"Aldehyde","c.X":"Ketone","c.Y":"Ester","c.Z":"Carboxylic Acid","a":true,"a.t":"Carboxylic Acid","a.l":"Z","pg":7},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":13001,"m":5,"set":{"c.W":"They promote dormancy breaking","c.X":"It is also known as indoleacetic acid","c.Y":"It mediates apical dominance","a.t":"They promote dormancy breaking"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":13002,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":13,"q":"During a karyotype, you find that chromosome 5 is missing a portion and chromosome 2 has extra DNA. Given that only one transformation occurred, what type of transformation occurred?","c":true,"c.W":"Insertion","c.X":"Deletion","c.Y":"Inversion","c.Z":"Duplication","a":true,"a.t":"Insertion","a.l":"W","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":13007,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":13,"q":"Which of the following cell types would not be in a sample of epidermis tissue?","c":true,"c.W":"Langerhan Cells","c.X":"Merkel Cells","c.Y":"Chondrocytes","c.Z":"Keratinocytes","a":true,"a.t":"Chondrocytes","a.l":"Y","pg":3},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":13008,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"Identify all of the following 3 statements that are examples of human ontogeny: 1) Body hair grows; 2) Vestigial organs evolve out; 3) Baby teeth fall out.","a":true,"a.t":"1 AND 3","pg":3},"order":["s","f","qt","n","q","a","pg"]},
+{"i":13011,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":13,"q":"Which of the following most accurately describes the role of tropomyosin?","c":true,"c.W":"To release troponin from tropomyosin, allowing myosin to bind to the actin filament","c.X":"To release calcium from the sarcoplasmic reticulum","c.Y":"To prevent myosin from continuing to slide up the actin filament","c.Z":"To aid in myosin 'cocking' on the actin filament","a":true,"a.t":"To prevent myosin from continuing to slide up the actin filament","a.l":"Y","pg":3},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":13012,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"The glyoxylate cycle centers on the conversion of Acetyl-COA into what other biomolecule?","a":true,"a.t":"SUCCINATE","pg":4},"order":["s","f","qt","n","q","a","pg"]},
+{"i":13014,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"Proteins that are covalently marked by ubiquitin are further degraded by what other protein structures?","a":true,"a.t":"PROTEASOMES","a.ac":["26S proteasome"],"pg":4},"order":["s","f","qt","n","q","a","pg"]},
+{"i":13015,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"What part of the kidney tubule forms a long loop in the medulla of the kidney where water and other salts can be reabsorbed into the blood?","a":true,"a.t":"LOOP OF HENLE","a.ac":["nephron loop"],"pg":4},"order":["s","f","qt","n","q","a","pg"]},
+{"i":13018,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"What factor in bacterial conjugation comes in both + and - variants, and forms 2 + factors afterward?","a":true,"a.t":"FERTILITY","a.ac":["F","F factor","F plasmid"],"pg":4},"order":["s","f","qt","n","q","a","pg"]},
+{"i":13019,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"What disease is caused by a defective or missing clotting factor named VWF?","a":true,"a.t":"VON WILLEBRAND DISEASE","a.ac":["VWD"],"pg":4},"order":["s","f","qt","n","q","a","pg"]},
 {"i":13022,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"What type of vesicle can be used for drug delivery, and are formed when a surfactant is added to a mixture or by sonication?","a":true,"a.t":"LIPOSOME","pg":5},"order":["s","f","qt","n","q","a","pg"]},
 {"i":13023,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"Identify all of the following three species that are considered alveolates: 1) Brown Algae; 2) Apicomplexans; 3) Dinoflagellates.","a":true,"a.t":"2 AND 3","pg":5},"order":["s","f","qt","n","q","a","pg"]},
 {"i":13024,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":13,"q":"Which of the following pH values is closest to that of the skin?","c":true,"c.W":"2","c.X":"5","c.Y":"7","c.Z":"11","a":true,"a.t":"5","a.l":"X","pg":5},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":13025,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"Order the following 3 choices in order from first to last to occur for the inflammatory response of an animal cell: 1) Antimicrobial peptides enter the affected tissues; 2) Neutrophils digest pathogens; 3) Mast cells release histamine.","a":true,"a.t":"3,1,2","pg":5},"order":["s","f","qt","n","q","a","pg"]},
-{"i":13026,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":8,"q":"Which of the following reagents would be most effective for converting N,N - dimethylpropanamide into N,N - dimethylpropanamine?","c":true,"c.W":"NaBH4 and ether","c.X":"NaBH4, and water","c.Y":"LiAlH4 and ether","c.Z":"LiAlH4, and water","a":true,"a.t":"LiAlH4 and ether","a.l":"Y","pg":5},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":13027,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":8,"q":"Consider the coordination compound, K2[Cu(CN)4]. A coordinate covalent bond exists between which two species?","a":true,"a.t":"Cu^(2+) AND CN^-","a.ac":["COPPER AND CYANIDE","copper(II) and cyanide"],"pg":6},"order":["s","f","qt","n","q","a","pg"]},
 {"i":13028,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":13,"q":"In the process of urea formation, ATP breakdown is required to drive which of the following reactions?","c":true,"c.W":"Transamination of oxaloacetate to aspartate","c.X":"Transamination of glutamate to alpha-ketoglutarate","c.Y":"Hydrolysis of urea from arginine","c.Z":"Conversion of bicarbonate to ammonium acceptor","a":true,"a.t":"Conversion of bicarbonate to ammonium acceptor","a.l":"Z","pg":6},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":13029,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"Identify all of the following 4 statements that are true according to the modern synthesis model, but not according to Darwin’s model of natural selection: 1) Recombination can be favorable to the organism’s reproductive success; 2) Few offspring survive to reproductive age; 3) Some variation within a population is heritable; 4) Adaptive or neutral mutations can become pervasive in the gene pool","a":true,"a.t":"1 AND 4","pg":6},"order":["s","f","qt","n","q","a","pg"]},
-{"i":13030,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":8,"q":"The reaction of benzaldehyde in basic condition into benzyl alcohol and benzoic acid is an example of what disproportionation reaction where aldehydes are converted into an alcohol and a carboxylic acid.","a":true,"a.t":"CANNIZZARO REACTION","pg":6},"order":["s","f","qt","n","q","a","pg"]},
-{"i":13031,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":8,"q":"After enolization with a lithium based base, an enolate is highly reactive. Which of the following groups would be the best to allow an enolate to exist at room temperature rather than extreme conditions?","c":true,"c.W":"Tert-butoxycarbonyl","c.X":"Aziridine","c.Y":"Trimethyl silane","c.Z":"Formyl","a":true,"a.t":"Trimethyl silane","a.l":"Y","pg":6},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":13032,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"Even though some reactants are not chiral because they have 2 hydrogens attached to the same carbon, they can still be thought of as “psuedo” chiral by enzymes because the hydrogens are distinct in their functions. What system in nomenclature allows for the distinction between these hydrogens?","a":true,"a.t":"PRO CHIRALITY","pg":6},"order":["s","f","qt","n","q","a","pg"]},
-{"i":13033,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"What is the co-transduction frequency for the A and B genes, from the following dataset? (Assume that there has been selection for the A+ form of the A gene.) A+B+C+ = 10; A+B+C- = 30; A+B-C+ = 20; A+B-C- = 40","a":true,"a.t":"0.4","pg":7},"order":["s","f","qt","n","q","a","pg"]},
-{"i":13034,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":8,"q":"Which of the following would be reduced the fastest in the presence of BH3 THF?","c":true,"c.W":"Aldehyde","c.X":"Ketone","c.Y":"Ester","c.Z":"Carboxylic Acid","a":true,"a.t":"Carboxylic Acid","a.l":"Z","pg":7},"order":["s","f","qt","n","q","a","c","pg"]}],
+{"i":13033,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"What is the co-transduction frequency for the A and B genes, from the following dataset? (Assume that there has been selection for the A+ form of the A gene.) A+B+C+ = 10; A+B+C- = 30; A+B-C+ = 20; A+B-C- = 40","a":true,"a.t":"0.4","pg":7},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":13035,"m":0},
 {"i":13036,"m":1},
@@ -51,7 +52,12 @@
 {"i":13040,"m":5,"set":{"q":"Identify all of the following 3 molecules that have a tetrahedral molecular geometry: 1) NH4^(+); 2) NH3; 3) H2O.","a.ac":["ammonium"]}},
 {"i":13041,"m":6},
 {"i":13042,"m":7,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13043,"m":8},
+{"i":13043,"m":8}],
+[
+{"i":69218,"m":9,"set":{"q":"What is the largest positive integer k, where k^2 is a factor of 8! (factorial)?"}}],
+[
+{"i":69248,"m":9,"set":{"a.t":"(1 - 3√3/2, √3 + 3/2)","a.rj":["(1-3√3/2, √3/2+3/2)"]}}],
+[
 {"i":13045,"m":10},
 {"i":13046,"m":11,"set":{"f":"MC","q":"A skater pushes off a railing to increase her speed on a horizontal frictionless surface. Treating the skater as a system, it is clear that the 3 external forces, gravity, normal, and force due to the railing, do no work to the skater. Yet, she somehow increases her kinetic energy, which seems to be a violation of the conservation of mechanical energy. Which of the following explains this phenomenon?","c":true,"c.W":"We must account for all external forces in a system","c.X":"The skater is expanding her internal energy to increase her kinetic energy","c.Y":"The normal force and force due to gravity are non-conservative","c.Z":"Although parts of her body move, her center of mass doesn’t move","a.t":"The skater is expanding her internal energy to increase her kinetic energy","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":13047,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -60,8 +66,16 @@
 {"i":13050,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13051,"m":16,"set":{"a.ac":["roundworms"]}},
 {"i":13052,"m":17},
-{"i":13053,"m":18},
-{"i":13054,"m":19,"set":{"q":"If a + b = 1 and a^2 + b^2 = 2, find a^4 + b^4."}},
+{"i":13053,"m":18}],
+[
+{"i":69235,"m":18,"set":{"q":"What is the coefficient of the x^2y^3 term in the binomial expansion of (3x - 2y)^5?","a.t":"−720","a.ac":["-720"]}}],
+[
+{"i":13054,"m":19,"set":{"q":"If a + b = 1 and a^2 + b^2 = 2, find a^4 + b^4."}}],
+[
+{"i":69230,"m":19,"set":{"f":"SA"}}],
+[
+{"i":69243,"m":19,"set":{"a.t":"2 + 6/π","a.ac":["(2pi+6)/pi"]}}],
+[
 {"i":13055,"m":20},
 {"i":13056,"m":21},
 {"i":13057,"m":22,"set":{"q":"What relatively common type of star is usually used to easily gauge stellar distances due to regular cycles of brightness with a frequency related to its luminosity,?","a.ac":["cepheid","cepheids"]}},
@@ -71,15 +85,32 @@
 {"i":13061,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13062,"m":27,"set":{"a.t":"0.24 ATMOSPHERE"}},
 {"i":13063,"m":28},
-{"i":13064,"m":29},
+{"i":13064,"m":29}],
+[
+{"i":69244,"m":29}],
+[
+{"i":69225,"m":29,"set":{"q":"For the implicitly defined function y^3 + 2x^2 = 16, what is the value of dy/dx at the point (2,2)?","a.t":"−2/3","a.ac":["-2/3"]}}],
+[
 {"i":13065,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13066,"m":31},
+{"i":13066,"m":31}],
+[
+{"i":69264,"m":31}],
+[
 {"i":13067,"m":32},
 {"i":13068,"m":33,"set":{"a.t":"1) sp^3d; 2) sp^3d^2; 3) sp^3"}},
 {"i":13069,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13070,"m":35},
-{"i":13071,"m":36,"set":{"a.ac":["SALT","salt content"]}},
-{"i":13074,"m":39},
+{"i":13071,"m":36,"set":{"a.ac":["SALT","salt content"]}}],
+[
+{"i":69220,"m":37,"set":{"a.ac":["tablemount"]}},
+{"i":69221,"m":38}],
+[
+{"i":69246,"m":38}],
+[
+{"i":13074,"m":39}],
+[
+{"i":69222,"m":40,"set":{"a.t":"1, 2, 3"}}],
+[
 {"i":13076,"m":41},
 {"i":13077,"m":42},
 {"i":13078,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -103,11 +134,13 @@
 {"i":13096,"m":15,"set":{"s":"phys"}},
 {"i":13097,"m":16,"set":{"q":"Which of the following most accurately describes the role of acetylcholine in calcium release?","c.W":"Stimulates cellular contractions by opening voltage-gated ion channels","c.Z":"Binds to the T-tubules, causing calcium release","a.t":"Stimulates cellular contractions by opening voltage-gated ion channels"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13098,"m":17},
+{"i":13099,"m":18,"set":{"a.ac":["(0,0,6)"]}},
 {"i":13100,"m":19},
 {"i":13101,"m":20},
 {"i":13102,"m":21,"set":{"q":"Given that the drag force at low velocities is equivalent to - bv, where b is a constant and v is velocity. What are the units of constant b?"}},
 {"i":13103,"m":22},
 {"i":13104,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":86997,"m":24,"set":{"s":"ess","q":"Researchers at Lawrence Livermore National Lab are investigating the retreat of glaciers in Africa and South America as an indicator of climate change. Glaciers retreat when the rate of accumulation is less than the rate of what process?","a.t":"Ablation"}},
 {"i":13105,"m":25,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13106,"m":26},
 {"i":13107,"m":27,"set":{"a.ac":["Hammett acidity function","Hammett function"]}},
@@ -171,10 +204,10 @@
 {"i":13164,"m":39,"set":{"q":"What is the standard deviation of the set {3, 3, 5, 13}?"}},
 {"i":13165,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13166,"m":41},
-{"i":13167,"m":42,"set":{"s":"phys","q":"A certain metal ejects an electron from a photon that has higher energy than the work function. Which of the following will equal to the y - intercept of a graph with the y - axis being the kinetic energy of the electron, and the x - axis being the frequency of the photon."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13168,"m":43,"set":{"a.ac":["Grignard reagent","alkylmagnesium bromide"]}},
 {"i":13169,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":21,"q":"Researchers at the Joint Genome Institute have found that for some bacteria, the stop codon encodes for amino acids instead. Which of the following is a stop codon?","c":true,"c.W":"AUG","c.X":"UAU","c.Y":"UGA","c.Z":"UUA","a":true,"a.t":"UGA","a.l":"Y","pg":12},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":13170,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":21,"q":"Researchers at the Joint Genome Institute have found a class of cellulases that are able to perform well in ionic liquids, allowing for more efficient biofuel treatment. Which of the following class of organisms are these cellulases derived from?","c":true,"c.W":"Red Algae","c.X":"Methanogens","c.Y":"Thermophiles","c.Z":"Halophiles","a":true,"a.t":"Halophiles","a.l":"Z","pg":12},"order":["s","f","qt","n","q","a","c","pg"]}],
+{"i":13170,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":21,"q":"Researchers at the Joint Genome Institute have found a class of cellulases that are able to perform well in ionic liquids, allowing for more efficient biofuel treatment. Which of the following class of organisms are these cellulases derived from?","c":true,"c.W":"Red Algae","c.X":"Methanogens","c.Y":"Thermophiles","c.Z":"Halophiles","a":true,"a.t":"Halophiles","a.l":"Z","pg":12},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":13167,"m":42,"set":{"s":"phys","q":"A certain metal ejects an electron from a photon that has higher energy than the work function. Which of the following will equal to the y - intercept of a graph with the y - axis being the kinetic energy of the electron, and the x - axis being the frequency of the photon."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":13168,"m":43,"set":{"a.ac":["Grignard reagent","alkylmagnesium bromide"]}}],
 [
 {"i":13171,"m":0},
 {"i":13172,"m":1,"set":{"q":"A particle with a mass of 3 moves with a position function x(t) = 4 t^3 - 8 t^2 + 42 t. What is the force acting on the particle at time t = 4?"}},
@@ -295,6 +328,7 @@
 {"i":13285,"m":24},
 {"i":13286,"m":25,"set":{"a.ac":["double reciprocal plot"]}},
 {"i":13287,"m":26,"set":{"a.t":"1,3"}},
+{"i":13289,"m":28,"set":{"q":"What is the divergence of the vector field (x^2 + y^2)i + (2yz)j + (4x^2)k?"}},
 {"i":13290,"m":29,"set":{"q":"What is the maximum area of a triangle that can be inscribed in an ellipse with equation x^2/9 + y^2/16 = 1?"}},
 {"i":13291,"m":30},
 {"i":13292,"m":31,"set":{"c.W":"A 1 s electron is ejected from an atom by an X-ray, followed by another 1 s Auger electron","c.X":"A 2 s electron is ejected from an atom by an X-ray, followed by a 1 s Auger electron","c.Y":"A 1 s electron is ejected from an atom by an X-ray, followed by a 3 s Auger electron","c.Z":"A 2 s electron is ejected from an atom by an X-ray, followed by a 2 s Auger electron","a.t":"A 1 s electron is ejected from an atom by an X-ray, followed by a 3 s Auger electron"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -306,6 +340,8 @@
 {"i":13298,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13299,"m":38},
 {"i":13300,"m":39,"set":{"q":"Which of the following is a valid integrating factor for the differential equation sine of x times y prime + cosine of x times y equals 4 x?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":13301,"m":40,"set":{"c.W":"Transamination of oxaloacetate to aspartate"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":13302,"m":41},
 {"i":13303,"m":42,"set":{"a.t":"1,3,2"}},
 {"i":13304,"m":43,"set":{"q":"Which of the following hydrogens would be most commonly expected to be furthest downstream on a 1 - H NMR spectrum?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13305,"m":44},
@@ -358,6 +394,7 @@
 {"i":13351,"m":44,"set":{"s":"ess"}},
 {"i":13352,"m":45,"set":{"s":"phys"}}],
 [
+{"i":13353,"m":0,"set":{"a.t":"√2/4"}},
 {"i":13354,"m":1},
 {"i":13355,"m":2,"set":{"a.ac":["oddo-harkins effect"]}},
 {"i":13356,"m":3,"set":{"a.rj":["7:2"]}},
@@ -437,6 +474,7 @@
 {"i":13429,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13430,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13431,"m":33,"set":{"c.W":"6 - Endo-Tet","c.X":"6 - Exo-Tet","c.Y":"5 - Endo-Dig","c.Z":"3 - Exo-tet","a.t":"6 - Endo-Tet"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":13432,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13433,"m":35,"set":{"f":"MC","q":"A particular drug has no effect on the amount of the mature mRNA produced by a gene, but the protein levels are decreased. Which of the following best describes what this drug indicates?","c":true,"c.W":"Enhances transcription","c.X":"Inhibits polyA polymerase","c.Y":"Induces the expression of a miRNA that results in mRNA deadenylation","c.Z":"Induces the expression of a miRNA that inhibits translation","a.t":"Induces the expression of a miRNA that inhibits translation","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":13434,"m":36},
 {"i":13435,"m":37,"set":{"a.ac":["hayashi"]}},
@@ -451,7 +489,10 @@
 [
 {"i":13444,"m":0},
 {"i":13445,"m":1},
-{"i":13446,"m":2,"set":{"a.ac":["molecular hydrogen"]}},
+{"i":13446,"m":2,"set":{"a.ac":["molecular hydrogen"]}}],
+[
+{"i":69269,"m":645,"set":{"q":"Evaporating Gaseous Globules, also known as, EGGs are protrusions on nebulae that can form which of the following:"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":13448,"m":4,"set":{"a.t":"+1, −1"}},
 {"i":13449,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13450,"m":6},
@@ -476,12 +517,21 @@
 {"i":13469,"m":25,"set":{"s":"chem"}},
 {"i":13470,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13471,"m":27,"set":{"a.t":"3,2,1"}},
-{"i":13472,"m":28},
+{"i":13472,"m":28}],
+[
+{"i":69270,"m":29,"set":{"q":"A theater has n^3 seats in the nth row. If the number of rows is 10, what is the total number of seats in the theater?"}}],
+[
 {"i":13474,"m":30},
 {"i":13475,"m":31},
 {"i":13476,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13477,"m":33},
-{"i":13479,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":13477,"m":33}],
+[
+{"i":69271,"m":34}],
+[
+{"i":13479,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":69272,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":13481,"m":37},
 {"i":13482,"m":38},
 {"i":13483,"m":39,"set":{"q":"What is the definite integral from 0 to 10 of the quantity 3x^2 - 10x+3, dx?"}},
@@ -497,17 +547,27 @@
 {"i":13492,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13493,"m":3,"set":{"a.ac":["cliffs of dover"]}},
 {"i":13494,"m":4},
-{"i":13495,"m":5},
+{"i":13495,"m":5}],
+[
+{"i":69273,"m":6,"set":{"a.ac":["Svedberg units","Svedberg unit"]}},
+{"i":69274,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":13498,"m":8},
 {"i":13499,"m":9,"set":{"a.ac":["1","2","3"]}},
 {"i":13500,"m":10},
 {"i":13501,"m":11},
-{"i":13502,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":13502,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":69275,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":13504,"m":14,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13505,"m":15,"set":{"s":"phys"}},
 {"i":13506,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13507,"m":17},
-{"i":13508,"m":18},
+{"i":13508,"m":18}],
+[
+{"i":69277,"m":19,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":13510,"m":20,"set":{"c.X":"3 × 10^2 V/m","c.Y":"3 × 10^4 V/m","c.Z":"3 × 10^6 V/m","a.t":"3 × 10^6 V/m"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13511,"m":21},
 {"i":13512,"m":22,"set":{"a.ac":["newtonian reflector"]}},
@@ -517,20 +577,31 @@
 {"i":13516,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13517,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13518,"m":28,"set":{"q":"What is the value of (8+15i)(8 - 15i)?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13519,"m":29,"set":{"q":"What is the sum of all complex roots of the equation x^3 + x^2 - 14 x - 24 = 0?"}},
+{"i":13519,"m":29,"set":{"q":"What is the sum of all complex roots of the equation x^3 + x^2 - 14 x - 24 = 0?"}}],
+[
+{"i":69280,"m":30,"set":{"f":"SA"}}],
+[
 {"i":13520,"m":31},
 {"i":13521,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13522,"m":33,"set":{"a.ac":["DELTA S","change in entropy"]}},
 {"i":13523,"m":34},
 {"i":13524,"m":35,"set":{"a.t":"3,1,2"}},
 {"i":13525,"m":36},
-{"i":13526,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":13526,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":69281,"m":38,"set":{"q":"What is the value of the second derivative of y(x) = 4x^3 - 6x + 9 at x=3?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":13528,"m":39,"set":{"f":"MC","q":"Which of the following is a root of the equation log_9(3x^2 – 4x) = log_3 x?","c":true,"c.W":"0","c.X":"1","c.Y":"2","c.Z":"3","a.t":"2","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":13529,"m":40},
 {"i":13530,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13531,"m":42,"set":{"a.t":"2,4,3,1","a.ac":["sigma, pi, pi star, sigma star"]}},
+{"i":13531,"m":42,"set":{"a.t":"2,4,3,1","a.ac":["sigma, pi, pi star, sigma star"]}}],
+[
+{"i":69283,"m":43,"set":{"q":"Identify all of the following 3 compounds that have a non-zero bond order: 1) H2^(+); 2) He2^(2+); 3) B2"}}],
+[
 {"i":13533,"m":44,"set":{"s":"bio"}},
 {"i":13534,"m":45,"set":{"s":"bio","a.ac":["blue-green algae"]}}],
+[
+{"i":69284,"m":0,"set":{"f":"SA"}}],
 [
 {"i":13535,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13536,"m":2},
@@ -554,12 +625,21 @@
 {"i":13555,"m":21},
 {"i":13556,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13557,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13558,"m":24,"set":{"s":"chem"}},
+{"i":13558,"m":24,"set":{"s":"chem"}}],
+[
+{"i":69286,"m":25,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":13560,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13561,"m":27,"set":{"a.t":"NONE","a.ac":["none of them"]}},
-{"i":13562,"m":28,"set":{"q":"What is the y - intercept of the line that passes through the points (2,8) and (3, 17)?","a.ac":["(0, -10)"]}},
+{"i":13562,"m":28,"set":{"q":"What is the y - intercept of the line that passes through the points (2,8) and (3, 17)?","a.ac":["(0, -10)"]}}],
+[
+{"i":69288,"m":29,"set":{"q":"What is the remainder when 4x^4 - 3x^3 + 17x - 16 is divided by x - 2?"}}],
+[
 {"i":13564,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13565,"m":31},
+{"i":13565,"m":31}],
+[
+{"i":69289,"m":32,"set":{"q":"Order the following 3 atoms from shortest to longest half-life: 1) Tritium; 2) Carbon-14; 3) Uranium-238"}}],
+[
 {"i":13567,"m":33},
 {"i":13568,"m":34},
 {"i":13569,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -568,7 +648,10 @@
 {"i":13572,"m":38},
 {"i":13573,"m":39},
 {"i":13574,"m":40},
-{"i":13575,"m":41},
+{"i":13575,"m":41}],
+[
+{"i":69290,"m":42}],
+[
 {"i":13577,"m":43},
 {"i":13578,"m":44,"set":{"s":"ess","a.ac":["dynamo theory"]}},
 {"i":13579,"m":45,"set":{"s":"phys"}}],
@@ -577,7 +660,11 @@
 {"i":13581,"m":1},
 {"i":13582,"m":2,"set":{"a.ac":["orogenesis"]}},
 {"i":13583,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13584,"m":4,"set":{"a.t":"VALENCE BAND","a.ac":["valence","VB"]}},
+{"i":13584,"m":4,"set":{"a.t":"VALENCE BAND","a.ac":["valence","VB"]}}],
+[
+{"i":69291,"m":5},
+{"i":69292,"m":6,"set":{"a.ac":["PFK","PFK-1","phosphofructokinase-1"]}}],
+[
 {"i":13587,"m":7,"set":{"f":"MC","q":"Which of the following best explains the difference between a nucleotide and a nucleoside:","c":true,"c.W":"Nucleotides have a nitrogenous base on carbon 1, while nucleosides do not","c.X":"Nucleotides have a phosphate group on carbon 5, while nucleosides do not","c.Y":"Nucleotides have a purine base on carbon 1, while nucleosides have pyrimidine base","c.Z":"Nucleotides have either purine or pyrimidine base on carbon 1, while nucleosides have neither","a.t":"Nucleotides have a phosphate group on carbon 5, while nucleosides do not","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":13588,"m":8},
 {"i":13589,"m":9},
@@ -603,11 +690,17 @@
 {"i":13609,"m":29},
 {"i":13610,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13611,"m":31,"set":{"a.t":"1,2,3"}},
-{"i":13612,"m":32},
+{"i":13612,"m":32}],
+[
+{"i":69293,"m":33,"set":{"q":"For the reaction: CuCl(s) + I^-(aq) is in equilibrium with CuI(s) + Cl^-(aq), what is the equilibrium constant? Given that the solubility constant for CuCl and CuI is 1.9 × 10^-7, and 5.1 × 10^-12 respectively.","c.W":"8.4 × 10^-2","c.X":"2.3 × 10^-6","c.Y":"3.7 × 10^4","c.Z":"4.4 × 10^14","a.t":"3.7 × 10^4"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":13614,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13615,"m":35},
 {"i":13616,"m":36},
-{"i":13617,"m":37},
+{"i":13617,"m":37}],
+[
+{"i":69294,"m":38}],
+[
 {"i":13619,"m":39,"set":{"a.ac":["sqrt(780)"]}},
 {"i":13620,"m":40},
 {"i":13621,"m":41,"set":{"q":"When ATP loses both phosphates to produce AMP, what other molecule is created with formula P2O7^4-","a.ac":["PPi","diphosphate","inorganic pyrophosphate"]}},
@@ -638,11 +731,17 @@
 {"i":13645,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13646,"m":20},
 {"i":13647,"m":21},
-{"i":13648,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":13648,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":69295,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":13650,"m":24,"set":{"s":"chem"}},
 {"i":13651,"m":25,"set":{"s":"chem"}},
 {"i":13652,"m":26,"set":{"c.X":"One chiral species dominates","c.Y":"Geometric isomers are in equal amounts","a.t":"One chiral species dominates"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13653,"m":27},
+{"i":13653,"m":27}],
+[
+{"i":69296,"m":28,"set":{"q":"What is the remainder when the polynomial 4x^4 - 3x^2 + 12x + 16 is divided by x + 1?"}}],
+[
 {"i":13655,"m":29},
 {"i":13656,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13657,"m":31,"set":{"q":"In terms of the permittivity of free space, ε_0, what is the electric flux through a sphere with radius 100 meters entirely encompassing an insulating sphere of radius 3, with uniform charge density 3 coulumbs per cubic meter?","a.t":"108π/ε_0"}},
@@ -651,7 +750,12 @@
 {"i":13660,"m":34},
 {"i":13661,"m":35},
 {"i":13662,"m":36},
-{"i":13663,"m":37,"set":{"a.t":"1,2,4"}},
+{"i":13663,"m":37,"set":{"a.t":"1,2,4"}}],
+[
+{"i":69298,"m":38,"set":{"q":"What is the maximum value of the function f(x) = -3x^2 + 12x +17 over its entire domain?"}},
+{"i":69299,"m":39,"set":{"q":"What is the area enclosed by the graphs y = -x^2 + 3x + 2 and y = x + 2?","a.ac":["1 1/3"]}},
+{"i":69300,"m":40}],
+[
 {"i":13667,"m":41,"set":{"a.ac":["OLFACTORY","cranial nerve I","CN I"]}},
 {"i":13668,"m":42,"set":{"a.t":"3,2,1"}},
 {"i":13669,"m":43,"set":{"a.t":"1,2,3"}},
@@ -689,6 +793,7 @@
 {"i":13701,"m":29},
 {"i":13702,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13703,"m":31},
+{"i":85962,"m":32,"set":{"q":"Which of the following best describes the solvent for an SN2 type reaction?","c":true,"c.W":"Nonpolar aprotic","c.X":"Polar aprotic","c.Y":"Nonpolar protic","c.Z":"Polar protic","a.t":"Polar aprotic","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":13704,"m":33,"set":{"f":"MC","q":"Which of the following choices is closest to the boiling point of Br2 liquid, given that delta H = 31kJ and delta S = 93 J/K for boiling.","c":true,"c.W":"288 Kelvin","c.X":"332 Kelvin","c.Y":"359 Kelvin","c.Z":"401 Kelvin","a.t":"332 Kelvin","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":13705,"m":34},
 {"i":13706,"m":35,"set":{"q":"Identify all of the following 3 bacteria that are considered gram-positive: 1) Shigella; 2) Anthracis; 3) Salmonella."}},
@@ -755,8 +860,14 @@
 {"i":13766,"m":3},
 {"i":13767,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13768,"m":5,"set":{"a.ac":["NH3","liquid ammonia"]}},
-{"i":13769,"m":6},
-{"i":13771,"m":8,"set":{"q":"Out of fear for his security, Sanjay is looking to purchase NordVPN. The amount of money he has to pay can be measured by the function f(t) = sin(2 t) + 10. How many times from time t = 0 to t = 10 does Sanjay have the opportunity to pay the smallest amount possible?"}},
+{"i":13769,"m":6}],
+[
+{"i":69303,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
+{"i":13771,"m":8,"set":{"q":"Out of fear for his security, Sanjay is looking to purchase NordVPN. The amount of money he has to pay can be measured by the function f(t) = sin(2 t) + 10. How many times from time t = 0 to t = 10 does Sanjay have the opportunity to pay the smallest amount possible?"}}],
+[
+{"i":69304,"m":9,"set":{"q":"What is the area between the curves y = x^4 and y = 2 - 2x - x^2 from x=0 to x=1?"}}],
+[
 {"i":13773,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13774,"m":11},
 {"i":13775,"m":12,"set":{"a.ac":["6.5 light years"]}},
@@ -773,7 +884,10 @@
 {"i":13786,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13787,"m":24,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13788,"m":25,"set":{"s":"bio","a.t":"NADP+","a.ac":["NADP plus"]}},
-{"i":13789,"m":26,"set":{"a.t":"3,1,2"}},
+{"i":13789,"m":26,"set":{"a.t":"3,1,2"}}],
+[
+{"i":69305,"m":27,"set":{"a.t":"1) LDF; 2) -6","a.ac":["LONDON DISPERSION FORCES","VAN DER WAALS","INDUCED DIPOLES","INVERSE 6"]}}],
+[
 {"i":13790,"m":28},
 {"i":13791,"m":29},
 {"i":13792,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -791,76 +905,6 @@
 {"i":13804,"m":42},
 {"i":13805,"m":43,"set":{"q":"One H atom orbital has three planar or conical nodes, no radial nodes, and is cylindrically symmetric about the z axis. What are the values for the n, l, and m_l quantum numbers respectively?","a.t":"4,3,0","a.ac":["n=4, l=3, m=0"]}},
 {"i":13806,"m":44,"set":{"s":"bio"}},
-{"i":13807,"m":45,"set":{"s":"phys"}}],
-[
-{"i":69218,"m":9,"set":{"q":"What is the largest positive integer k, where k^2 is a factor of 8! (factorial)?"}},
-{"i":69220,"m":37,"set":{"a.ac":["tablemount"]}},
-{"i":69221,"m":38},
-{"i":69222,"m":40,"set":{"a.t":"1, 2, 3"}}],
-[
-{"i":69230,"m":19,"set":{"f":"SA"}}],
-[
-{"i":69244,"m":29}],
-[
-{"i":69248,"m":9,"set":{"a.t":"(1 - 3√3/2, √3 + 3/2)","a.rj":["(1-3√3/2, √3/2+3/2)"]}}],
-[
-{"i":69264,"m":31}],
-[
-{"i":69269,"m":645,"set":{"q":"Evaporating Gaseous Globules, also known as, EGGs are protrusions on nebulae that can form which of the following:"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":69270,"m":29,"set":{"q":"A theater has n^3 seats in the nth row. If the number of rows is 10, what is the total number of seats in the theater?"}},
-{"i":69271,"m":34},
-{"i":69272,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":69273,"m":6,"set":{"a.ac":["Svedberg units","Svedberg unit"]}},
-{"i":69274,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69275,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69277,"m":19,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69280,"m":30,"set":{"f":"SA"}},
-{"i":69283,"m":43,"set":{"q":"Identify all of the following 3 compounds that have a non-zero bond order: 1) H2^(+); 2) He2^(2+); 3) B2"}}],
-[
-{"i":69284,"m":0,"set":{"f":"SA"}},
-{"i":69286,"m":25,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69288,"m":29,"set":{"q":"What is the remainder when 4x^4 - 3x^3 + 17x - 16 is divided by x - 2?"}},
-{"i":69289,"m":32,"set":{"q":"Order the following 3 atoms from shortest to longest half-life: 1) Tritium; 2) Carbon-14; 3) Uranium-238"}},
-{"i":69290,"m":42}],
-[
-{"i":69291,"m":5},
-{"i":69292,"m":6,"set":{"a.ac":["PFK","PFK-1","phosphofructokinase-1"]}},
-{"i":69293,"m":33,"set":{"q":"For the reaction: CuCl(s) + I^-(aq) is in equilibrium with CuI(s) + Cl^-(aq), what is the equilibrium constant? Given that the solubility constant for CuCl and CuI is 1.9 × 10^-7, and 5.1 × 10^-12 respectively.","c.W":"8.4 × 10^-2","c.X":"2.3 × 10^-6","c.Y":"3.7 × 10^4","c.Z":"4.4 × 10^14","a.t":"3.7 × 10^4"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69294,"m":38}],
-[
-{"i":69295,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69296,"m":28,"set":{"q":"What is the remainder when the polynomial 4x^4 - 3x^2 + 12x + 16 is divided by x + 1?"}},
-{"i":69298,"m":38,"set":{"q":"What is the maximum value of the function f(x) = -3x^2 + 12x +17 over its entire domain?"}},
-{"i":69299,"m":39,"set":{"q":"What is the area enclosed by the graphs y = -x^2 + 3x + 2 and y = x + 2?","a.ac":["1 1/3"]}},
-{"i":69300,"m":40}],
-[
-{"i":69303,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69304,"m":9,"set":{"q":"What is the area between the curves y = x^4 and y = 2 - 2x - x^2 from x=0 to x=1?"}},
-{"i":69305,"m":27,"set":{"a.t":"1) LDF; 2) -6","a.ac":["LONDON DISPERSION FORCES","VAN DER WAALS","INDUCED DIPOLES","INVERSE 6"]}}],
-[
-{"i":85961,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":null,"q":"Researchers at UW Madison in the Stahl group are currently working on understanding molecular cobalt based catalyst for the reaction of O2 to H2O2. Which of the following best describes this reaction?","c":true,"c.W":"Oxidation","c.X":"Disproportionation","c.Y":"Reduction","c.Z":"Transamination","a":true,"a.t":"Reduction","a.l":"Y","pg":2},"order":["s","f","qt","n","q","a","c","pg"]}],
-[
-{"i":85962,"m":32,"set":{"q":"Which of the following best describes the solvent for an SN2 type reaction?","c":true,"c.W":"Nonpolar aprotic","c.X":"Polar aprotic","c.Y":"Nonpolar protic","c.Z":"Polar protic","a.t":"Polar aprotic","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]}],
-[
-{"i":86997,"m":24,"set":{"s":"ess","q":"Researchers at Lawrence Livermore National Lab are investigating the retreat of glaciers in Africa and South America as an indicator of climate change. Glaciers retreat when the rate of accumulation is less than the rate of what process?","a.t":"Ablation"}},
-{"i":13099,"m":18,"set":{"a.ac":["(0,0,6)"]}}],
-[
-{"i":13289,"m":28,"set":{"q":"What is the divergence of the vector field (x^2 + y^2)i + (2yz)j + (4x^2)k?"}},
-{"i":13301,"m":40,"set":{"c.W":"Transamination of oxaloacetate to aspartate"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13302,"m":41}],
-[
-{"i":13353,"m":0,"set":{"a.t":"√2/4"}}],
-[
-{"i":13432,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69225,"m":29,"set":{"q":"For the implicitly defined function y^3 + 2x^2 = 16, what is the value of dy/dx at the point (2,2)?","a.t":"−2/3","a.ac":["-2/3"]}}],
-[
-{"i":69235,"m":18,"set":{"q":"What is the coefficient of the x^2y^3 term in the binomial expansion of (3x - 2y)^5?","a.t":"−720","a.ac":["-720"]}}],
-[
-{"i":69243,"m":19,"set":{"a.t":"2 + 6/π","a.ac":["(2pi+6)/pi"]}},
-{"i":69246,"m":38}],
-[
-{"i":69281,"m":38,"set":{"q":"What is the value of the second derivative of y(x) = 4x^3 - 6x + 9 at x=3?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}]
+{"i":13807,"m":45,"set":{"s":"phys"}},
+{"i":125088,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":24,"q":"What is i^37?","a":true,"a.t":"i"},"order":["qt","n","s","f","q","a"]}]
 ]

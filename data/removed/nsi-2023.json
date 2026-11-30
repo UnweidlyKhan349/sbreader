@@ -2,6 +2,9 @@
 {"rl": "NSI RR 1", "r": 1,"q":[
 {"i":71125,"s":"energy","f":"SA","qt":"tossup","n":20,"q":"Not including this question, to the nearest ten, how many times did the character ‘a’ appear in this packet?","a":{"t":"520"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
+{"rl": "NSI RR 3", "r": 3, "u": "https://drive.google.com/file/d/1dPRlWI08J2zNs5tzi9RVQFGGX9uL8sp2/view","q":[
+{"i":125647,"qt":"bonus","n":21,"s":"phys","f":"SA","q":"In December 2022, Lawrence Livermore National Lab became the first lab on Earth to produce a net energy gain from a fusion reaction. What is the name given to the torus-shaped plasma confinement device that was used for this fusion reaction?","a":{"t":"TOKAMAK"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
 {"rl": "NSI SE 2", "r": 5, "u": "https://drive.google.com/file/d/1XMn69DVtroy-bH1FB2SG6F2k8hT5M74X/view","q":[
 {"i":42311,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"ANdrey has a juicy balloon where the balloon itself is in the shape of a rigid hollow cylinder with mass m and radius r. His balloon is filled to the brim with juice of total mass 8kg. Assume that the outer surface of the balloon has friction while the inner surface is frictionless. If ANdrey releases the balloon from rest at the top of a slope with height 4m, in meters per second, what will be the speed of the balloon at the bottom of the slope? Express your answer as a fraction in simplest form and assume gravity to be 9.8 meters per second squared.","a":{"t":"42/5"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":71129,"s":"energy","f":"SA","qt":"tossup","n":20,"q":"To 2 significant figures, how long, in seconds, is the length of Taylor Swift’s full discography, or compilation of every song she’s ever written?","a":{"t":"75000"},"x":"Not science (trivia)"}

@@ -17,6 +17,9 @@
 {"rl": "LOST Round 11-unlocked", "r": 11, "u": "https://lebot.djiang.xyz/packets/LOST%201/LOST%20Round%2011-unlocked.pdf","q":[
 {"i":11320,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Alex’s father had Huntington’s disease but his mother does not. His father’s genotype was determined to be heterozygous after his death. His mother’s family has no history of the disease. If the penetrance of Huntington’s is 75%, what is the probability that Alex has the gene for Hungtinton’s though he does not exhibit the phenotype?","a":{"t":"2/7","l":"Z"},"c":{"W":"1/2","X":"3/8","Y":"5/9","Z":"2/7"},"pg":1,"x":"Working gives (1/2*1/4)/(1/2+1/8)=1/5, which is not among the choices"}
 ]},
+{"rl": "LOST Round 12-unlocked", "r": 12, "u": "https://lebot.djiang.xyz/packets/LOST%201/LOST%20Round%2012-unlocked.pdf","q":[
+{"i":125080,"qt":"tossup","n":26,"s":"math","f":"SA","q":"If f(1 + 1/x) = x - 1 (garbled), compute f^-1 of the stated value.","a":{"t":"4/3"},"x":"Unreadable after conversion"}
+]},
 {"rl": "LOST Round 13-unlocked", "r": 13, "u": "https://lebot.djiang.xyz/packets/LOST%201/LOST%20Round%2013-unlocked.pdf","q":[
 {"i":11446,"s":"chem","f":"SA","qt":"bonus","n":21,"q":"By number, identify all of the following three statements that are true regarding carbenes: 1) Alpha-elimination produces singlet carbenes; 2) Carbenes undergo pericyclic reactions with alkenes; 3) Triplet carbenes have a smaller bond angle than singlet carbenes.","a":{"t":"ALL"},"pg":11,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]}

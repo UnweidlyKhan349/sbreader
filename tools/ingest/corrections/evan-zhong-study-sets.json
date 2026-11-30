@@ -48,6 +48,7 @@
 {"i":117331,"m":19,"sub":{"a":["t","l"]}},
 {"i":117332,"m":20},
 {"i":117333,"m":21,"sub":{"a":["t","l"]}},
+{"i":125040,"m":22,"del":["pg"],"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":117334,"m":23,"set":{"q":"An electron and a positron collision is known an annihilation. What, and in what quantity, are produced as a result of annihilation.","a.t":"2 gamma rays"}},
 {"i":117335,"m":24,"sub":{"a":["t","l"]}},
 {"i":117336,"m":25,"set":{"q":"What are always produced alongside the process of electron capture and why?","a.t":"gamma rays, to release excess energy from captured electron"}},

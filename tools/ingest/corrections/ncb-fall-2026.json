@@ -20,6 +20,7 @@
 {"i":87786,"m":17},
 {"i":87787,"m":18,"set":{"q":"The basic building block of many silicate minerals is a pyramid-like structure called the silicon-oxygen tetrahedron, with formula SiO4^(4-). In this structure, what is oxidation state of silicon?"}},
 {"i":87788,"m":19},
+{"i":125554,"m":20,"set":{"q":"Lindlar's catalyst is an example of what general type of catalyst that has lowered chemical activity due to the presence of another substance?","a.ac":["poisoned catalyst","catalyst poison"]},"order":["qt","n","s","f","q","a"]},
 {"i":87789,"m":21},
 {"i":87790,"m":22},
 {"i":87791,"m":23},

@@ -2,6 +2,9 @@
 {"rl": "RR2", "r": 2, "u": "https://lebot.djiang.xyz/packets/NSBA1/RR2.pdf","q":[
 {"i":21513,"s":"bio","f":"MC","qt":"bonus","n":2,"q":"Which of the following organisms has the most stable internal osmolarity?","a":{"t":"Atlantic lobster","l":"Y"},"c":{"W":"Striped bass","X":"Camel","Y":"Atlantic lobster","Z":"Salmon"},"pg":1,"x":"Atlantic lobster is an osmoconformer with the least stable osmolarity; the other options are regulators with no single answer."}
 ]},
+{"rl": "RR9 (1)", "r": 9, "u": "https://lebot.djiang.xyz/packets/NSBA1/RR9%20%281%29.pdf","q":[
+{"i":125645,"qt":"bonus","n":4,"s":"ess","f":"SA","q":"Identify all of the following statements that are true of pegmatites: 1) They form from the solidification of anhydrous melt; 2) They are fine-grained igneous rocks; 3) They contain high amounts of corundum","a":{"t":"None"},"x":"Also asked in ICSBT 2025, where it is played (question 9950)"}
+]},
 {"rl": "RR10", "r": 10, "u": "https://lebot.djiang.xyz/packets/NSBA1/RR10.pdf","q":[
 {"i":21459,"s":"math","f":"SA","qt":"bonus","n":21,"q":"Congratulations! You successfully dealt with David’s bullshit. For 10 points, what is 17 + 44?","a":{"t":"61"},"pg":9,"x":"profanity in a joke filler line, not a real question"}
 ]},
