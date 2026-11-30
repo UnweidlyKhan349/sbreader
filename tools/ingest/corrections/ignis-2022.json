@@ -53,8 +53,7 @@
 {"i":10224,"m":36,"set":{"a.ac":["nematodes","roundworms"]}},
 {"i":10225,"m":37},
 {"i":10226,"m":38,"set":{"a.t":"1/24","a.ac":["1 to 24"]}},
-{"i":10227,"m":39},
-{"i":125059,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":25,"q":"Evaluate ∫_0^1 e^x dx.","a":true,"a.t":"e - 1","a.ac":["e-1"]},"order":["qt","n","s","f","q","a"]}],
+{"i":10227,"m":39}],
 [
 {"i":10228,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Which of the following traits of a disease presents the most significant obstacle to eradication?","c":true,"c.W":"Inaccurate vaccination records","c.X":"Asymptomatic transmission","c.Y":"Animal vectors","c.Z":"Animal reservoirs","a":true,"a.t":"Animal reservoirs","a.l":"Z","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":10229,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":1,"q":"Data augmentation is sometimes used to artificially increase the size of data sets for a machine learning model. Which technique is not commonly used as data augmentation for an image recognition model?","c":true,"c.W":"Adding noise to images","c.X":"Rotating images","c.Y":"Cropping images","c.Z":"Downscaling images","a":true,"a.t":"Downscaling images","a.l":"Z","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},

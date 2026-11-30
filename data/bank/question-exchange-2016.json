@@ -823,8 +823,6 @@
 {"i":95403,"s":"ess","f":"SA","qt":"bonus","n":9,"q":"What term describes the striations, found on the faces of a fault, caused by the movement of the fault?","a":{"t":"Slickensides"}}]},
 {"rl":"Sep 1 · Centennial","r":null,"u":"https://scibowldb.com/bonus/4808","q":[
 {"i":95404,"s":"phys","f":"MC","qt":"bonus","n":10,"q":"Which of the following appliances would be most likely to use a time-delay fuse?","c":{"W":"A fan","X":"An LED lamp","Y":"An incandescent lamp","Z":"A phone charger"},"a":{"t":"A fan","l":"W"}}]},
-{"rl":"Sep 1 · Centennial","r":null,"u":"https://scibowldb.com/tossup/4803","q":[
-{"i":124933,"qt":"bonus","n":11,"s":"math","f":"SA","q":"What is (1 + √3i)^15?","a":{"t":"-32768"}}]},
 {"rl":"Sep 1 · Granada Hills","r":null,"u":"https://scibowldb.com/tossup/4809","q":[
 {"i":95405,"s":"chem","f":"MC","qt":"tossup","n":1,"q":"Vitamin B12, an essential nutrient for humans, contains which of the following elements?","c":{"W":"Cobalt","X":"Chromium","Y":"Copper","Z":"Zinc"},"a":{"t":"Cobalt","l":"W"}}]},
 {"rl":"Sep 1 · Granada Hills","r":null,"u":"https://scibowldb.com/bonus/4809","q":[
@@ -1656,7 +1654,6 @@
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5047","q":[
 {"i":95758,"s":"chem","f":"MC","qt":"bonus","n":156,"q":"Which of the following is closest to the percentage of the isotope Uranium-235 in nature?","c":{"W":"20%","X":"5%","Y":"1%","Z":"0.10%"},"a":{"t":"1%","l":"Y"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/4961","q":[
-{"i":124935,"qt":"tossup","n":157,"s":"chem","f":"SA","q":"What is the value of K_w, the ion product of water, at 25 °C?","a":{"t":"1.0 × 10^-14"}},
 {"i":124936,"qt":"bonus","n":158,"s":"chem","f":"SA","q":"What does naphthalene smell like?","a":{"t":"MOTHBALLS","ac":["Mothball","insect killer","mold killer"]}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5048","q":[
 {"i":95759,"s":"ess","f":"SA","qt":"bonus","n":1,"q":"What is the name of the space probe that first orbited Saturn?","a":{"t":"Cassini-Huygens","ac":["Cassini","cassini orbiter"]}}]},
@@ -2101,8 +2098,7 @@
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5177","q":[
 {"i":95959,"s":"math","f":"SA","qt":"bonus","n":91,"q":"In triangle ABC, AB=14, AC=13, and BC=15. Let the incenter be I. Compute CI in simplest radical form.","a":{"t":"√65"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5127","q":[
-{"i":124937,"qt":"tossup","n":93,"s":"math","f":"MC","q":"Simplify (sin 15 cos 75 - cos 15 sin 75)/(cos 15 cos 75 + sin 15 sin 75).","c":{"W":"-√3","X":"1/2","Y":"-1/2","Z":"(√6 - √2)/2"},"a":{"t":"-√3","l":"W"}},
-{"i":124938,"qt":"bonus","n":94,"s":"math","f":"SA","q":"Compute (2 + 2√3i)^6.","a":{"t":"4096"}}]},
+{"i":124937,"qt":"tossup","n":93,"s":"math","f":"MC","q":"Simplify (sin 15 cos 75 - cos 15 sin 75)/(cos 15 cos 75 + sin 15 sin 75).","c":{"W":"-√3","X":"1/2","Y":"-1/2","Z":"(√6 - √2)/2"},"a":{"t":"-√3","l":"W"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5178","q":[
 {"i":95960,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Maxwell’s equations are to electric and magnetic fields as [ ] equation is to the wave function for a particle.","a":{"t":"SCHRÖDINGER EQUATION","ac":["SCHRODINGER'S","SCHRODINGER EQUATION"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5179","q":[

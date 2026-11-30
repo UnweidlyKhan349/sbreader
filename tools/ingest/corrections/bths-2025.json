@@ -86,8 +86,7 @@
 {"i":43630,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43631,"m":39,"set":{"f":"MC","q":"If the reaction quotient is greater than the equilibrium constant, which of the following is true?","c":true,"c.W":"The system shifts to the left","c.X":"The system shifts to the right","c.Y":"The ratio of initial concentration of reactants to initial concentration of products is too large","c.Z":"None of the above","a.t":"The system shifts to the left","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":43632,"m":40,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":43633,"m":41,"set":{"q":"What is the derivative of e^(x^2)?","a.ac":["2xe^(x^2)"]}},
-{"i":124952,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":22,"q":"What is the derivative of e^(x^2)?","a":true,"a.t":"2x*e^(x^2)"},"order":["qt","n","s","f","q","a"]}],
+{"i":43633,"m":41,"set":{"q":"What is the derivative of e^(x^2)?","a.ac":["2xe^(x^2)"]}}],
 [
 {"i":43634,"m":0},
 {"i":43635,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],

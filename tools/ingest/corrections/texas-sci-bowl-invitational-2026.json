@@ -108,8 +108,6 @@
 [
 {"i":67994,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":20,"q":"Identify all of the following statements that are true about the silicate group. 1) They are the most abundant group of minerals on Earth 2) A silicate can have up to 4 bridging oxygens 3) The fundamental building block of a silicate is SiO2","a":true,"a.t":"1, 2"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":124944,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":21,"q":"What is 12^12 (mod 11)?","a":true,"a.t":"1"},"order":["qt","n","s","f","q","a"]}],
-[
 {"i":67995,"m":0}],
 [
 {"i":67996,"m":201}],
@@ -262,8 +260,7 @@
 {"i":68111,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68112,"m":37},
 {"i":68113,"m":38,"set":{"a.ac":["syncline fold"]}},
-{"i":68114,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":124945,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":21,"q":"What is 7^15 (mod 50)?","a":true,"a.t":"43"},"order":["qt","n","s","f","q","a"]}],
+{"i":68114,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":68115,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
@@ -531,8 +528,7 @@
 [
 {"i":68310,"m":328}],
 [
-{"i":68311,"m":49,"set":{"a.ac":["langmuir circulation cells","langmuir cells"]}},
-{"i":124940,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":26,"q":"If 25!/(23! + x!) = 24, what is the value of x?","a":true,"a.t":"24"},"order":["qt","n","s","f","q","a"]}],
+{"i":68311,"m":49,"set":{"a.ac":["langmuir circulation cells","langmuir cells"]}}],
 [
 {"i":68312,"m":0,"set":{"q":"There are two regulatory mechanisms for the trp operon: one involving the trp repressor and the other involving the trpL sequence. Which of the following combinations of trp regulation occur when tryptophan levels are high?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68313,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -671,8 +667,7 @@
 [
 {"i":68408,"m":48}],
 [
-{"i":68409,"m":49},
-{"i":124939,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":26,"q":"What is ∫_0^(π/2) 1/(1 + tan x) dx?","a":true,"a.t":"π/4"},"order":["qt","n","s","f","q","a"]}],
+{"i":68409,"m":49}],
 [
 {"i":68410,"m":0},
 {"i":68411,"m":1,"set":{"q":"A patient presents to your emergency department with diabetic ketoacidosis (DKA). They have fruity smelling breath with every exhale. In order, what causes the fruit smelling breath, and what causes the acidosis?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
@@ -804,9 +799,7 @@
 {"i":68501,"m":45,"set":{"a.t":"√5"}},
 {"i":68502,"m":46,"set":{"q":"A photon of energy E collides head-on with an electron at rest. After the collision, the electron moves in the original photon direction. What is the minimum photon energy E for this to be kinematically possible?","c.W":"(1/2)m_ec^2","c.X":"m_ec^2","c.Y":"2m_ec^2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68503,"m":47,"set":{"q":"Two photons each have energy E and their directions of travel make a 60° angle with each other. What is the invariant mass M of the two-photon system in terms of E and c?","a.t":"M = E/c^2"}},
-{"i":68504,"m":48,"set":{"c.X":"ENSO is generally considered to occur due to air-sea coupling relationships, while MJO is mainly an atmospheric phenomenon","c.Y":"The effects of MJO propogate across the Pacfic, making regional changes easier to predict than ENSO changes","c.Z":"MJO generally has smaller scale impacts than ENSO","a.t":"The effects of MJO propogate across the Pacfic, making regional changes easier to predict than ENSO changes"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":124941,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":26,"q":"Compute Γ(7/2).","a":true,"a.t":"15√π/8"},"order":["qt","n","s","f","q","a"]},
-{"i":124942,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":27,"q":"Let x = e^(2iπ/9). What is ∏_(k=0)^8 (2 - x^k)?","a":true,"a.t":"511"},"order":["qt","n","s","f","q","a"]}],
+{"i":68504,"m":48,"set":{"c.X":"ENSO is generally considered to occur due to air-sea coupling relationships, while MJO is mainly an atmospheric phenomenon","c.Y":"The effects of MJO propogate across the Pacfic, making regional changes easier to predict than ENSO changes","c.Z":"MJO generally has smaller scale impacts than ENSO","a.t":"The effects of MJO propogate across the Pacfic, making regional changes easier to predict than ENSO changes"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":68505,"m":0,"set":{"q":"Jerry’s local pest control company is advertising that they have developed a new pesticide called Arizonotoxin that works on insects by degrading the excitatory neurotransmitter released at insect neuromuscular junctions. What neurotransmitter is most likely to be effected by Arizonotoxin?"}},
 {"i":68506,"m":1,"set":{"q":"In Saccharomyces Cerevisiae, two genes A and B each have two alleles, capital A, lowercase a, capital B, and lowercase b. A diploid is constructed by mating haploids dominant in each gene to haploids recessive in each gene, and then the diploid is induced to undergo meiosis. You dissect 200 unordered tetrads and score them. 120 of the tetrads are parental ditypes, 70 are tetratypes, and 10 are nonparental ditypes. What is the map distance between genes A and B in centimorgans to the nearest tenth?"}},

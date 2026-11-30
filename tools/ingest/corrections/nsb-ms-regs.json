@@ -5266,8 +5266,7 @@
 {"i":78360,"m":45,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":78361,"m":46,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":78362,"m":47},
-{"i":78363,"m":48},
-{"i":125608,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":26,"q":"Solve the inequality -5 + |p + 2| ≥ 0.","a":true,"a.t":"p ≤ -7 OR p ≥ 3"},"order":["qt","n","s","f","q","a"]}],
+{"i":78363,"m":48}],
 [
 {"i":78364,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":78365,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -5416,8 +5415,7 @@
 {"i":78502,"m":46,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":78503,"m":47,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":78504,"m":48,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":78505,"m":49,"set":{"a.t":"Pulmonary rehabilitation can reverse the damage from emphysema"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":125610,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":26,"q":"Solve: -x^(3/2) = -27.","a":true,"a.t":"9"},"order":["qt","n","s","f","q","a"]}],
+{"i":78505,"m":49,"set":{"a.t":"Pulmonary rehabilitation can reverse the damage from emphysema"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":78506,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":78507,"m":2,"set":{"s":"chem","q":"Which of the following equations represents Dalton's law?","c.X":"P_1V_1 = P_2V_2","c.Y":"P_T = P_A + P_B + P_C…","c.Z":"V_1/n_1 = V_2/n_2","a.t":"P_T = P_A + P_B + P_C…"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -5518,8 +5516,7 @@
 {"i":78599,"m":46},
 {"i":78600,"m":47,"set":{"q":"What are the largest possible domain and range, respectively, of y = 5 + √(x−2)?"}},
 {"i":78601,"m":48,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":78602,"m":49,"set":{"a.ac":["PLANTS, DETRITUS"]}},
-{"i":125612,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":26,"q":"Evaluate f(x) = -x^3 + 6x + 7 at x = 6.","a":true,"a.t":"-173"},"order":["qt","n","s","f","q","a"]}],
+{"i":78602,"m":49,"set":{"a.ac":["PLANTS, DETRITUS"]}}],
 [
 {"i":78603,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":78604,"m":1,"set":{"a.t":"It can leap more than 19 feet horizontally and more than 9 feet vertically"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -5569,8 +5566,7 @@
 {"i":78647,"m":46,"set":{"q":"Which of the following types of electromagnetic energy is least likely to make it through Earth's atmosphere?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":78648,"m":47,"set":{"a.t":"Similar bathymetry of the sea floor on opposite sides of the Mid-Atlantic Ridge"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":78649,"m":48,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":78650,"m":49,"set":{"s":"phys","a.t":"The coefficient of static friction is greater than the coefficient of kinetic friction, resulting in a greater frictional force before the object has begun to move"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":125613,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":26,"q":"Find g(1) when g(a) = 3^(3a - 2).","a":true,"a.t":"3"},"order":["qt","n","s","f","q","a"]}],
+{"i":78650,"m":49,"set":{"s":"phys","a.t":"The coefficient of static friction is greater than the coefficient of kinetic friction, resulting in a greater frictional force before the object has begun to move"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":78651,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":78652,"m":1},
@@ -6915,7 +6911,6 @@
 {"i":79947,"m":43},
 {"i":79948,"m":44,"set":{"s":"ess"}},
 {"i":79949,"m":45,"set":{"s":"phys","a.t":"The shirt reflects the green wavelengths of the visible light spectrum and absorbs all others"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":125622,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":24,"q":"Simplify the expression: -3x + 12x^3 – 17x^2 + 5x^3 – 7x + 11x^2.","a":true,"a.t":"17x^3 - 6x^2 - 10x"},"order":["qt","n","s","f","q","a"]},
 {"i":125623,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":25,"q":"Solve for x: √(x - 4) = -7.","c":true,"c.W":"-45","c.X":"-3","c.Y":"53","c.Z":"∅","a":true,"a.t":"∅","a.l":"Z"},"order":["qt","n","s","f","q","c","a"]}],
 [
 {"i":79950,"m":0,"set":{"c.W":"45°","c.X":"90°","c.Y":"180°","c.Z":"360°","a.t":"90°"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -7102,8 +7097,7 @@
 {"i":80126,"m":42,"set":{"s":"phys"}},
 {"i":80127,"m":43,"set":{"s":"phys"}},
 {"i":80128,"m":44},
-{"i":80129,"m":45,"set":{"a.t":"Atoms of free nitrogen are triply bound to other nitrogen atoms"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":125625,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":24,"q":"Evaluate the following: log_216 6.","a":true,"a.t":"1/3"},"order":["qt","n","s","f","q","a"]}],
+{"i":80129,"m":45,"set":{"a.t":"Atoms of free nitrogen are triply bound to other nitrogen atoms"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":80130,"m":0,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":80131,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

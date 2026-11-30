@@ -301,8 +301,6 @@
 [
 {"i":70895,"m":45,"set":{"q":"What is the shortest distance between the circle x^2 +y^2 = 4 and the line 3x + 4y = 13?"}}],
 [
-{"i":125551,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":24,"q":"If log_2 x = 17, then what is log_x 4?","a":true,"a.t":"2/17"},"order":["qt","n","s","f","q","a"]}],
-[
 {"i":14679,"m":0},
 {"i":14680,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14681,"m":2},

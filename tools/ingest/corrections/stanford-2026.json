@@ -53,8 +53,7 @@
 {"i":42461,"m":42,"set":{"c.W":"√3/3","c.X":"2√3/3","c.Y":"√3","c.Z":"4√3/3","a.t":"2√3/3"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45153,"m":43,"set":{"q":"Which of the following best describes what happens to an object that continuously accelerates while traveling at a relativistic speed?","a.t":"Its kinetic energy continues to increase while its velocity approaches a constant"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68824,"m":44,"set":{"q":"The gravitational influence of Jupiter results in the formation of what features within the asteroid belt, where few asteroids are found?"}},
-{"i":42463,"m":45},
-{"i":126619,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":24,"q":"If 3x - 4y = 5, what is the value of 2^(3x) / 2^(4y)?","a":true,"a.t":"32"},"order":["qt","n","s","f","q","a"]}],
+{"i":42463,"m":45}],
 [
 {"i":42464,"m":0},
 {"i":42465,"m":1},
@@ -270,8 +269,7 @@
 {"i":42640,"m":42},
 {"i":42641,"m":43},
 {"i":42642,"m":44},
-{"i":42643,"m":45},
-{"i":126620,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":24,"q":"What is lim_(x→2) (x^6 - 64)/(x^2 - 4)?","a":true,"a.t":"48"},"order":["qt","n","s","f","q","a"]}],
+{"i":42643,"m":45}],
 [
 {"i":42644,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42645,"m":1},

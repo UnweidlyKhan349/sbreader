@@ -244,8 +244,7 @@
 {"i":71736,"m":36,"set":{"a.ac":["circumcircle radius"]}},
 {"i":71737,"m":37,"set":{"a.t":"1 and 3"}},
 {"i":71738,"m":38,"order":["s","f","qt","n","q","a","c"]},
-{"i":71739,"m":39,"set":{"q":"Identify all of the following functions that have an elementary antiderivative: 1) arctan(√x); 2) sin(√x); 3) arcsin(√x)","a.t":"1 and 2 and 3"}},
-{"i":126624,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":21,"q":"What is the value of √(5 + √(5 + √(5 + ...)))?","a":true,"a.t":"(1 + √21)/2"},"order":["qt","n","s","f","q","a"]}],
+{"i":71739,"m":39,"set":{"q":"Identify all of the following functions that have an elementary antiderivative: 1) arctan(√x); 2) sin(√x); 3) arcsin(√x)","a.t":"1 and 2 and 3"}}],
 [
 {"i":71740,"m":0},
 {"i":71741,"m":1},
@@ -491,9 +490,7 @@
 {"i":71949,"m":36},
 {"i":71950,"m":37},
 {"i":71951,"m":38},
-{"i":71952,"m":39,"order":["s","f","qt","n","q","a","c"]},
-{"i":126625,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":21,"q":"What is the value of (2^8 + 1)(2^4 + 1)(2^2 + 1)(2 + 1)?","a":true,"a.t":"65535"},"order":["qt","n","s","f","q","a"]},
-{"i":126626,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":22,"q":"What is v_2(21^86 - 19^86)?","c":true,"c.W":"3","c.X":"4","c.Y":"5","c.Z":"6","a":true,"a.t":"4","a.l":"X"},"order":["qt","n","s","f","q","c","a"]}],
+{"i":71952,"m":39,"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":71953,"m":0,"order":["s","f","qt","n","q","a","c"]},
 {"i":71954,"m":1,"order":["s","f","qt","n","q","a","c"]},

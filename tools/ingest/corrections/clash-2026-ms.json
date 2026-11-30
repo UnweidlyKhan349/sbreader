@@ -51,8 +51,6 @@
 [
 {"i":46418,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":21,"q":"Let (3x+1)/(x^2) represent Praneel's cortisol where x is measured in hours from his AP Government test. Which of the following best explains what symptoms may occur as time continues to infinity?","c":true,"c.W":"Higher calcium levels","c.X":"Lower cytokine concentrations","c.Y":"Higher T-cell counts","c.Z":"Low blood sugar levels","a":true,"a.t":"Low blood sugar levels","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":124967,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":22,"q":"What is (2 + i)(3 - 2i)?","a":true,"a.t":"8 - i"},"order":["qt","n","s","f","q","a"]}],
-[
 {"i":46419,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46420,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46421,"m":2},
@@ -234,8 +232,7 @@
 {"i":46586,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46587,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":21,"q":"A plant located at the summit of a mountain is receiving light from the rising sun. In which of the following cardinal directions will most auxin accumulate on the plant?","c":true,"c.W":"North","c.X":"West","c.Y":"South","c.Z":"East","a":true,"a.t":"West","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":46588,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":21,"q":"Chelicates are named for what type of structure, commonly seen in the subphylum Chelicerata?","a":true,"a.t":"Fang","a.ac":["Chelicerae","chelicera"]},"order":["s","f","qt","n","q","a"]},
-{"i":46589,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":21,"q":"At the compensation depth, the pressure beneath mountain and normal crust are the same because of isostasy. Isostasy is an application of what physical principle?","a":true,"a.t":"Archimedes"},"order":["s","f","qt","n","q","a"]},
-{"i":124969,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":22,"q":"Let f(x) = (x - 2)^2 + 5 and g(x) = √x. What is f(g(4)) - g(f(4))?","a":true,"a.t":"2"},"order":["qt","n","s","f","q","a"]}],
+{"i":46589,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":21,"q":"At the compensation depth, the pressure beneath mountain and normal crust are the same because of isostasy. Isostasy is an application of what physical principle?","a":true,"a.t":"Archimedes"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":46590,"m":0},
 {"i":46591,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],

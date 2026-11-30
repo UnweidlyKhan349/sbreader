@@ -49,8 +49,7 @@
 {"i":23073,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23074,"m":37,"set":{"q":"Identify all of the following four statements that are true regarding human chorionic gonadotropin, abbreviated as hCG: 1) hCG is produced by the trophoblast, which eventually forms the placenta; 2) hCG stimulates the production of progesterone by supporting the corpus luteum; 3) A primary method of testing for pregnancy is by measuring hCG in the blood or urine."}},
 {"i":23075,"m":38,"set":{"a.t":"25/7 sec"}},
-{"i":23076,"m":39,"set":{"q":"A system of gas molecules is in equilibrium with its surroundings such that the root mean square speed of the molecules was found to be 2√6 meters per second. In meters per second, what speed are the majority of the gas molecules within the system moving with?"}},
-{"i":125653,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":25,"q":"Compute ∫_(π/4)^(9π/4) (sin^2 x + cos^2 x) dx.","a":true,"a.t":"2π"},"order":["qt","n","s","f","q","a"]}],
+{"i":23076,"m":39,"set":{"q":"A system of gas molecules is in equilibrium with its surroundings such that the root mean square speed of the molecules was found to be 2√6 meters per second. In meters per second, what speed are the majority of the gas molecules within the system moving with?"}}],
 [
 {"i":85482,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"Compute ∫_(π/4)^(9π/4) (sin^2 x + cos^2 x) dx","a":true,"a.t":"2π"},"order":["s","f","qt","n","q","a"]}],
 [
@@ -272,8 +271,7 @@
 {"i":23264,"m":36,"set":{"q":"What term is given to chromosomes that can undergo Robertsonian translocations because their centromere is positioned nearly at the end of the chromosome?","a.ac":["acrocentric chromosomes"]},"sub":{"a":["t","ac","rj"]}},
 {"i":23265,"m":37,"set":{"q":"Identify all of the following three biochemical pathways which transketolase participates in: 1) Calvin cycle; 2) Pentose phosphate pathway; 3) Cori cycle."}},
 {"i":23266,"m":38,"set":{"q":"A ball is attached to a rope and twirled around a vertical rod with non-negligible diameter. Ignoring gravity and air resistance, which of the following is true about the ball’s kinetic energy and angular momentum about the center of the rod?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":23267,"m":39},
-{"i":125655,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":25,"q":"Calculate (1 + i√3)^3.","a":true,"a.t":"-8"},"order":["qt","n","s","f","q","a"]}],
+{"i":23267,"m":39}],
 [
 {"i":23268,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":1,"q":"Which field of engineering studies the use of feedback loops to maintain stability in dynamical systems, and was an early field of artificial intelligence?","a":true,"a.t":"Control theory","pg":1},"order":["s","f","qt","n","q","a","pg"]},
 {"i":23269,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":1,"q":"Which of the following values are NOT included in determining the correction applied by a proportional-integral-derivative control system?","c":true,"c.W":"Current value of the error term","c.X":"Average value of error term over time","c.Y":"Rate of change of error term","c.Z":"Initial value of error term","a":true,"a.t":"Initial value of error term","a.l":"Z","pg":1},"order":["s","f","qt","n","q","a","c","pg"]},
@@ -558,8 +556,7 @@
 {"i":23504,"m":36,"set":{"q":"One postzygotic reproductive barrier is hybrid sterility. What rule states that, when only one sex displays hybrid sterility, that sex is most likely the heterogametic sex?","a.t":"Haldane’s rule"}},
 {"i":23505,"m":37,"set":{"q":"Which of the following best describes the mechanism of action of Strychnine, a toxin which results in convulsions and asphyxia?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23506,"m":38,"set":{"q":"If the phase velocity of a wave in terms of the dispersion relation k is 3 k, what is the group velocity in terms of k?"}},
-{"i":23507,"m":39,"set":{"q":"A solenoid has a magnetic field given by B = 4μ_0(x^2 + y^2) and a volume magnetic susceptibility, X where X = 10. At the point (2, 3), what is the magnetization inside of the solenoid?","a.t":"520/11"}},
-{"i":125656,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":25,"q":"Evaluate Γ(15)/Γ(12).","a":true,"a.t":"2184"},"order":["qt","n","s","f","q","a"]}],
+{"i":23507,"m":39,"set":{"q":"A solenoid has a magnetic field given by B = 4μ_0(x^2 + y^2) and a volume magnetic susceptibility, X where X = 10. At the point (2, 3), what is the magnetization inside of the solenoid?","a.t":"520/11"}}],
 [
 {"i":23508,"m":-1,"set":{"s":"energy","f":"MC","qt":"tossup","n":1,"q":"Which of the following existential risks is commonly considered to pose the greatest threat to the global food supply chain?","c":true,"c.W":"Asteroid impacts","c.X":"Supervolcano eruptions","c.Y":"Nuclear wars","c.Z":"Natural pandemics","a":true,"a.t":"Nuclear wars","a.l":"Y","pg":1},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":23509,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":1,"q":"“Nuclear winter” is a major contributor to the existential risk from nuclear war. What is hypothesized to be the primary cause of crop failures due to a “nuclear winter?”","c":true,"c.W":"Obstruction of sunlight by stratospheric smoke","c.X":"Radiation damage to seeds and seedlings","c.Y":"Disruption of prevailing winds by plumes of heat","c.Z":"Damage to root systems by shockwaves","a":true,"a.t":"Obstruction of sunlight by stratospheric smoke","a.l":"W","pg":1},"order":["s","f","qt","n","q","a","c","pg"]}],

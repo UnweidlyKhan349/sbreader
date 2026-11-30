@@ -533,8 +533,7 @@
 [
 {"i":52154,"m":38},
 {"i":52155,"m":39},
-{"i":52156,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":24,"q":"Let Avocado's number be the average number of atoms in a single Hass avocado. Estimate the order of magnitude of Avocado's number.","a":true,"a.t":"25","pg":26},"order":["s","f","qt","n","q","a","pg"]},
-{"i":124947,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":25,"q":"If f(x) = sin^2 x + cos x and g(x) = 15x^2 + 2x - 30, what is the value of g(f(π/2))?","a":true,"a.t":"-13"},"order":["qt","n","s","f","q","a"]}],
+{"i":52156,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":24,"q":"Let Avocado's number be the average number of atoms in a single Hass avocado. Estimate the order of magnitude of Avocado's number.","a":true,"a.t":"25","pg":26},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":52157,"m":0,"set":{"a.ac":["mycorrhiza","mycorrhizal symbiosis"]}},
 {"i":52158,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

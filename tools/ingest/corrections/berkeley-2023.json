@@ -184,8 +184,7 @@
 {"i":50599,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50600,"m":43},
 {"i":50601,"m":44},
-{"i":50602,"m":45},
-{"i":124950,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":24,"q":"If f(x) = 6x^2 - 3x + 17, what is f(4)?","a":true,"a.t":"101"},"order":["qt","n","s","f","q","a"]}],
+{"i":50602,"m":45}],
 [
 {"i":50603,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50604,"m":1},
@@ -607,8 +606,7 @@
 {"i":51013,"m":42,"set":{"a.t":"Better at nucleophilic but worse at electrophilic aromatic substitution"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51014,"m":43,"set":{"a.ac":["square pyramid"]}},
 {"i":51015,"m":44},
-{"i":51016,"m":45,"set":{"a.t":"375π AND 75π√10","a.ac":["375π AND 75π ROOT 10"]}},
-{"i":124951,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":24,"q":"If f(x) = 4x^2 - 5x + 14 and g(x) = 2x^2, what is g(f(2))?","a":true,"a.t":"800"},"order":["qt","n","s","f","q","a"]}],
+{"i":51016,"m":45,"set":{"a.t":"375π AND 75π√10","a.ac":["375π AND 75π ROOT 10"]}}],
 [
 {"i":51017,"m":0,"set":{"q":"1-propanol is treated with PBr3 to form phosphorous acid and what other compound?"}},
 {"i":51018,"m":1,"set":{"a.ac":["flory huggins theory"]}},

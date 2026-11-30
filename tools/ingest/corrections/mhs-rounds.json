@@ -905,6 +905,5 @@
 {"i":13804,"m":42},
 {"i":13805,"m":43,"set":{"q":"One H atom orbital has three planar or conical nodes, no radial nodes, and is cylindrically symmetric about the z axis. What are the values for the n, l, and m_l quantum numbers respectively?","a.t":"4,3,0","a.ac":["n=4, l=3, m=0"]}},
 {"i":13806,"m":44,"set":{"s":"bio"}},
-{"i":13807,"m":45,"set":{"s":"phys"}},
-{"i":125088,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":24,"q":"What is i^37?","a":true,"a.t":"i"},"order":["qt","n","s","f","q","a"]}]
+{"i":13807,"m":45,"set":{"s":"phys"}}]
 ]

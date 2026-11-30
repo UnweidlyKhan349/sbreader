@@ -686,8 +686,7 @@
 {"i":35480,"m":46,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35481,"m":47,"set":{"a.t":"9√3","a.ac":["sqrt(243)"]}},
 {"i":35482,"m":48,"set":{"q":"The use of botulinum toxin is a common cosmetic treatment for wrinkles. Botulinum toxin relaxes muscles in the face by degrading what family of proteins, required for the release of neurotransmitters in the neuromuscular junction?","a.t":"SNARE"}},
-{"i":35483,"m":49,"set":{"q":"According to the nearly neutral theory of evolution, what is the primary factor in determining the fate of slightly deleterious mutations?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":126622,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":26,"q":"If log_3(4) × log_16(x) = 3, what is x?","a":true,"a.t":"729"},"order":["qt","n","s","f","q","a"]}],
+{"i":35483,"m":49,"set":{"q":"According to the nearly neutral theory of evolution, what is the primary factor in determining the fate of slightly deleterious mutations?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":35484,"m":0},
 {"i":35485,"m":1},

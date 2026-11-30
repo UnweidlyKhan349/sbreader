@@ -300,8 +300,6 @@
 {"i":14677,"s":"math","f":"SA","qt":"tossup","n":23,"q":"If log_2 x = 17, then what is log_x 4?","a":{"t":"2/17"},"pg":15}]},
 {"rl":"round2","r":2,"u":"https://drive.google.com/file/d/1-qpvSLXHX-z69VD7n0lR5YOAN1KbPdMu/view","q":[
 {"i":70895,"s":"math","f":"SA","qt":"bonus","n":23,"q":"What is the shortest distance between the circle x^2 +y^2 = 4 and the line 3x + 4y = 13?","a":{"t":"3/5"}}]},
-{"rl":"round2","r":2,"u":"https://lebot.djiang.xyz/packets/MIT-2021/round2.pdf","q":[
-{"i":125551,"qt":"tossup","n":24,"s":"math","f":"SA","q":"If log_2 x = 17, then what is log_x 4?","a":{"t":"2/17"}}]},
 {"rl":"round3","r":3,"u":"https://lebot.djiang.xyz/packets/MIT-2021/round3.pdf","q":[
 {"i":14679,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"Which reproductive plant organ contains the stigma, style, and ovary?","a":{"t":"Carpel","ac":["pistil"]},"pg":1},
 {"i":14680,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"In plants, which ion is released in the cytoplasm immediately after gamete fusion?","a":{"t":"Calcium","l":"X"},"c":{"W":"Potassium","X":"Calcium","Y":"Magnesium","Z":"Sodium"},"pg":1},

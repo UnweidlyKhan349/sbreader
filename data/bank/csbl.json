@@ -447,8 +447,7 @@
 {"i":3420,"s":"phys","f":"SA","qt":"tossup","n":22,"q":"In some cases, charged particles can travel faster than the speed of light in air. These types of particles emit what type of radiation, which is characterized by an eerie blue color?","a":{"t":"CHERENKOV RADIATION"},"pg":12},
 {"i":3421,"s":"ess","f":"MC","qt":"bonus","n":22,"q":"Joy the astronomer is back again! She is trying to determine the luminosity of a star that she just discovered. She determined that the radius is 700,000,000 m, and the temperature is 6,000 K. Assuming that the Stefan Boltzmann Constant is 5.67 × 10^-8 Watts per meter squared per Kelvin^4, which of the following is the best estimation of the star’s luminosity, in watts?","a":{"t":"4 × 10^26","l":"X"},"c":{"W":"4 × 10^13","X":"4 × 10^26","Y":"4 × 10^39","Z":"4 × 10^52"},"pg":12},
 {"i":3422,"s":"math","f":"SA","qt":"tossup","n":23,"q":"Convert the number 111 base 8 into base 2.","a":{"t":"1001001"},"pg":12},
-{"i":3423,"s":"math","f":"MC","qt":"bonus","n":23,"q":"The fraction 33/48 can be expressed as 0.45454545… in some base k. Which of the following is k?","a":{"t":"7","l":"W"},"c":{"W":"7","X":"11","Y":"13","Z":"17"},"pg":13},
-{"i":124970,"qt":"tossup","n":24,"s":"math","f":"SA","q":"What is log_3 7 × log_7 81?","a":{"t":"4"}}]},
+{"i":3423,"s":"math","f":"MC","qt":"bonus","n":23,"q":"The fraction 33/48 can be expressed as 0.45454545… in some base k. Which of the following is k?","a":{"t":"7","l":"W"},"c":{"W":"7","X":"11","Y":"13","Z":"17"},"pg":13}]},
 {"rl":"CSBL_Round_6","r":6,"u":"https://lebot.djiang.xyz/packets/CSBL/CSBL_Round_6.pdf","q":[
 {"i":3424,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What cells produce testosterone in response to stimulation from luteinizing hormone?","a":{"t":"LEYDIG CELLS","ac":["interstitial cells","interstitial cells of leydig"]},"pg":1},
 {"i":3425,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"Identify ALL of the following that are formed from tryptophan: I. Auxin II. Melatonin III. Serotonin IV. Melanin","a":{"t":"I, II, III","ac":["ALL BUT IV"]},"pg":1},
@@ -584,8 +583,6 @@
 {"i":3751,"s":"math","f":"SA","qt":"tossup","n":10,"q":"Evaluate 11^2 - 8^2.","a":{"t":"57"},"pg":5}]},
 {"rl":"Round_6 (1)","r":1,"u":"https://drive.google.com/file/d/1uzQqQPRyDm4TUg4NBMUk_M8ObqLcjNVD/view","q":[
 {"i":69559,"s":"math","f":"SA","qt":"bonus","n":16,"q":"What is the magnitude of (1 + 2i)^8?","a":{"t":"625"}}]},
-{"rl":"Round_6 (1)","r":1,"u":"https://lebot.djiang.xyz/packets/CSBL/Round_6%20%281%29.pdf","q":[
-{"i":124973,"qt":"bonus","n":24,"s":"math","f":"SA","q":"What is the magnitude of (1 + 2i)^8?","a":{"t":"625"}}]},
 {"rl":"Round_7 (1)","r":7,"u":"https://oly.mehvix.com/pdfs/scibowl/CSBL/Round_7%20%281%29.pdf","q":[
 {"i":55167,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"C4 plants perform the Calvin cycle in what specialized cells, which are far from stomata?","a":{"t":"Bundle Sheath Cells"}},
 {"i":55168,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"In a hypothetical environment, the trait for yellow stems is recessive, and the trait for green stems is dominant. If 81 percent of the population has yellow stems, what percentage of the population is heterozygous?","a":{"t":"18%","ac":["0.18"]}},

@@ -4,29 +4,29 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 
 | Tournament | Questions | Visual | Level |
 |---|---|---|---|
-| 2016 Question Exchange | 1,147 |  | hs |
-| 2026 Texas Science Bowl Invitational | 649 |  | hs |
+| 2016 Question Exchange | 1,144 |  | hs |
+| 2026 Texas Science Bowl Invitational | 643 |  | hs |
 | AVES 2 | 577 | 17 | hs |
 | AVES 2025 | 519 |  | hs |
-| BASED 2025 | 609 | 5 | hs |
+| BASED 2025 | 608 | 5 | hs |
 | Bash 2025 | 652 | 25 | hs |
 | BASIS Peoria Rounds | 778 |  | hs |
 | Bay Ultimate MS Scibowl | 518 | 4 | ms |
-| Berkeley 2023 | 643 |  | hs |
+| Berkeley 2023 | 641 |  | hs |
 | Brooklyn Tech Invitational | 367 |  | hs |
-| BTHS 2025 | 252 |  | hs |
+| BTHS 2025 | 251 |  | hs |
 | Cast 2021 | 399 | 1 | hs |
 | CCWT | 276 |  | hs |
 | CCWTWO | 315 |  | hs |
-| CLASH 2026 HS | 714 | 30 | hs |
-| CLASH 2026 MS | 431 | 10 | ms |
+| CLASH 2026 HS | 713 | 30 | hs |
+| CLASH 2026 MS | 429 | 10 | ms |
 | Clements 2025 | 501 |  | hs |
-| CSBL | 657 | 6 | hs |
+| CSBL | 655 | 6 | hs |
 | CSUB | 1,642 |  | hs |
 | CSUN Regional Practice Rounds | 24 |  | hs |
 | CUT 2026 | 625 |  | hs |
 | DASONI 2 | 644 | 27 | hs |
-| Dasoni Comp1 | 420 |  | hs |
+| Dasoni Comp1 | 419 |  | hs |
 | Dasoni Standard1 | 509 |  | ms |
 | DAST 2 | 13 |  | hs |
 | Dast 2025 | 472 | 2 | hs |
@@ -46,7 +46,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | ICSBT 2 | 545 | 5 | hs |
 | ICSBT 2025 | 452 |  | hs |
 | ICSBT 3 | 518 | 10 | hs |
-| IGNIS 2022 | 721 |  | hs |
+| IGNIS 2022 | 720 |  | hs |
 | ISBI 2025 | 331 |  | hs |
 | ISBL 2024 | 289 |  | hs |
 | LADWP 2023 | 37 |  | hs |
@@ -58,10 +58,10 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | LOST 3 HS | 570 | 18 | hs |
 | LOST 3 MS | 487 | 18 | ms |
 | MEHS Rounds | 765 |  | hs |
-| MHS Rounds | 824 |  | hs |
+| MHS Rounds | 823 |  | hs |
 | Mira Loma Question Database | 15,656 |  | hs |
 | MIT 2020 | 597 |  | hs |
-| MIT 2021 | 597 |  | hs |
+| MIT 2021 | 596 |  | hs |
 | MIT 2022 | 647 |  | hs |
 | MIT 2023 | 595 |  | hs |
 | MIT 2024 | 642 | 25 | hs |
@@ -77,8 +77,8 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | National Ocean Sciences Bowl | 519 |  | hs |
 | NCB 2026 | 284 |  | hs |
 | NESB | 992 |  | hs |
-| NNHS Rounds 2020-21 | 777 |  | hs |
-| NSB MS Regs | 11,486 |  | ms |
+| NNHS Rounds 2020-21 | 776 |  | hs |
+| NSB MS Regs | 11,480 |  | ms |
 | NSB Nationals 2005 | 788 |  | hs |
 | NSB Regionals 2002 Set B | 835 |  | hs |
 | NSB Regs | 12,018 |  | hs |
@@ -91,8 +91,8 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | NWI 2024 | 276 |  | hs |
 | NWI 2025 | 391 |  | hs |
 | Olympus 2022 | 620 |  | hs |
-| Pohaku 2024 | 324 |  | hs |
-| Prometheus 2021 | 820 |  | hs |
+| Pohaku 2024 | 322 |  | hs |
+| Prometheus 2021 | 817 |  | hs |
 | Random | 765 |  | hs |
 | Random Stuff | 345 |  | hs |
 | SBL | 1,241 | 44 | hs |
@@ -101,22 +101,22 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | SCB 2025 | 478 | 1 | hs |
 | scibowl.com Submissions | 4,065 |  | hs |
 | ScibowlDB HW | 2,054 |  | hs |
-| Science Bowl Subject Sets 1991–93 | 3,292 |  | hs |
+| Science Bowl Subject Sets 1991–93 | 3,290 |  | hs |
 | SMH 2025 | 508 | 11 | hs |
 | SMH 2026 | 618 | 17 | hs |
 | SSBT 2023 | 551 | 9 | hs |
-| Stanford 2025 | 643 |  | hs |
-| Stanford 2026 | 645 |  | hs |
+| Stanford 2025 | 642 |  | hs |
+| Stanford 2026 | 643 |  | hs |
 | Stuyvesant Question Bank | 2,158 |  | hs |
 | Summer 2019 | 117 |  | hs |
-| Texas Sci Bowl 2025 | 650 |  | hs |
+| Texas Sci Bowl 2025 | 649 |  | hs |
 | THUMB 2025 | 205 |  | hs |
-| TJSBT 2025 | 593 |  | hs |
-| Trio Online Math Bowl 2026 | 563 | 12 | hs |
+| TJSBT 2025 | 592 |  | hs |
+| Trio Online Math Bowl 2026 | 560 | 12 | hs |
 | Tycho Practice Rounds | 503 |  | hs |
 | University Prep | 49 |  | hs |
 | Walton Rounds | 773 |  | hs |
-| WISC 2021 | 371 | 5 | hs |
+| WISC 2021 | 370 | 5 | hs |
 | WSBT | 455 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (115)** | **107,771** | **601** | |
+| **Total (115)** | **107,726** | **601** | |

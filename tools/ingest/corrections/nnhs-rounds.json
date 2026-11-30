@@ -183,8 +183,7 @@
 {"i":20589,"m":42,"set":{"q":"Which of the following statements is true about the graph of the equation y = x^2?","c.X":"Intersects the x - axis at exactly one point","c.Y":"Intersects the y - axis at exactly two points","a.t":"Intersects the x - axis at exactly one point"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":20590,"m":43},
 {"i":20591,"m":44,"set":{"q":"Which of the following sets of quantum numbers n, l, m_l, m_s, is NOT possible?","c.W":"2, 1, −1, 1/2","c.X":"3, 2, 1, −1/2","c.Z":"5, 3, −3, −1/2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":20592,"m":45},
-{"i":125562,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":24,"q":"What is the magnitude of (1 + 2i)^8?","a":true,"a.t":"625"},"order":["qt","n","s","f","q","a"]}],
+{"i":20592,"m":45}],
 [
 {"i":20593,"m":0},
 {"i":20594,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

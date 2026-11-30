@@ -51,8 +51,7 @@
 {"i":5875,"s":"math","f":"SA","qt":"tossup","n":22,"q":"What is the slope of the line tangent to a circle centered at the origin at point (8,3)?","a":{"t":"-8/3"},"pg":11},
 {"i":5876,"s":"math","f":"SA","qt":"bonus","n":22,"q":"A target is made of 10 concentric circles of radius 1 through 10. The innermost circle’s area is painted red, and subsequent rings alternate between white and red. What percentage of the target is painted red, to the nearest percent?","a":{"t":"45%"},"pg":11},
 {"i":5877,"s":"phys","f":"SA","qt":"tossup","n":23,"q":"Name all of the following forces that conserve strangeness. 1) Electromagnetic 2) Strong 3) Weak","a":{"t":"1 and 2","ac":["ELECTROMAGNETIC AND STRONG"]},"pg":11},
-{"i":5878,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"A hydrogen maser uses what spectral line as a frequency standard?","a":{"t":"21 cm"},"pg":11},
-{"i":125032,"qt":"bonus","n":24,"s":"math","f":"SA","q":"What is (1 + i√3)^8?","a":{"t":"-128 + 128√3 i","ac":["-128 + 128*sqrt(3)*i"]}}]},
+{"i":5878,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"A hydrogen maser uses what spectral line as a frequency standard?","a":{"t":"21 cm"},"pg":11}]},
 {"rl":"DASONI Competitive DE2","r":5,"u":"https://lebot.djiang.xyz/packets/Dasoni%20Comp1/DASONI%20Competitive%20DE2.pdf","q":[
 {"i":5879,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What enzyme generates the hydrogen ions secreted by parietal cells in gastric pits, producing bicarbonate as a waste product?","a":{"t":"CARBONIC ANHYDRASE"},"pg":1},
 {"i":5880,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"In which of the following locations would you find the cell bodies of lower motor neurons?","a":{"t":"Ventral horn","l":"Z"},"c":{"W":"Dorsal root ganglia","X":"Ventral root ganglia","Y":"Dorsal horn","Z":"Ventral horn"},"pg":1}]},

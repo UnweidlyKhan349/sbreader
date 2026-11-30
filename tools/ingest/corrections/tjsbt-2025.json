@@ -323,8 +323,7 @@
 {"i":45508,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":45509,"m":43},
 {"i":86988,"m":44,"set":{"c.X":"r^2, 1/r","c.Y":"r, 1/r^2","c.Z":"r^2, 1/r^2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":45510,"m":45},
-{"i":126623,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":24,"q":"If f(x) = sin^2(x) cos^2(x), what is f(x) when x = π/8?","c":true,"c.W":"1/2","c.X":"1/4","c.Y":"1/8","c.Z":"1/16","a":true,"a.t":"1/8","a.l":"Y"},"order":["qt","n","s","f","q","c","a"]}],
+{"i":45510,"m":45}],
 [
 {"i":45511,"m":0},
 {"i":45512,"m":1,"set":{"q":"Avnith has started running every morning, except he gets tired by the time he is done with his route. By name or number, rank the following 3 fibers in Avnith’s muscles in order of increasing time passed to experience fatigue: 1. Slow-oxidative 2. Fast-oxidative glycolytic 3. Fast glycolytic"}},

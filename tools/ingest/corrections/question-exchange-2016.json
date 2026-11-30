@@ -824,8 +824,6 @@
 [
 {"i":95404,"m":0,"set":{"s":"phys","n":10,"a.t":"A fan"},"sub":{"a":["t","l"]}}],
 [
-{"i":124933,"m":0,"set":{"s":"math","qt":"bonus","n":11,"q":"What is (1 + √3i)^15?","a.t":"-32768"},"order":["qt","n","s","f","q","a"]}],
-[
 {"i":95405,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
 {"i":95406,"m":0,"set":{"n":2}}],
@@ -1656,8 +1654,7 @@
 [
 {"i":95758,"m":0,"set":{"n":156},"sub":{"a":["t","l"]}}],
 [
-{"i":124935,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":157,"q":"What is the value of K_w, the ion product of water, at 25 °C?","a":true,"a.t":"1.0 × 10^-14"},"order":["qt","n","s","f","q","a"]},
-{"i":124936,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":158,"q":"What does naphthalene smell like?","a":true,"a.t":"MOTHBALLS","a.ac":["Mothball","insect killer","mold killer"]},"order":["qt","n","s","f","q","a"]}],
+{"i":124936,"m":0,"set":{"f":"SA","qt":"bonus","n":158,"q":"What does naphthalene smell like?","a.t":"MOTHBALLS","a.ac":["Mothball","insect killer","mold killer"]},"del":["c","c.W","c.X","c.Y","c.Z","a.l"],"order":["qt","n","s","f","q","a"]}],
 [
 {"i":95759,"m":0,"set":{"n":1,"a.ac":["Cassini","cassini orbiter"]}}],
 [
@@ -2101,8 +2098,7 @@
 [
 {"i":95959,"m":0,"set":{"n":91,"q":"In triangle ABC, AB=14, AC=13, and BC=15. Let the incenter be I. Compute CI in simplest radical form.","a.t":"√65"}}],
 [
-{"i":124937,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":93,"q":"Simplify (sin 15 cos 75 - cos 15 sin 75)/(cos 15 cos 75 + sin 15 sin 75).","c":true,"c.W":"-√3","c.X":"1/2","c.Y":"-1/2","c.Z":"(√6 - √2)/2","a":true,"a.t":"-√3","a.l":"W"},"order":["qt","n","s","f","q","c","a"]},
-{"i":124938,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":94,"q":"Compute (2 + 2√3i)^6.","a":true,"a.t":"4096"},"order":["qt","n","s","f","q","a"]}],
+{"i":124937,"m":0,"set":{"f":"MC","qt":"tossup","n":93,"q":"Simplify (sin 15 cos 75 - cos 15 sin 75)/(cos 15 cos 75 + sin 15 sin 75).","c":true,"c.W":"-√3","c.X":"1/2","c.Y":"-1/2","c.Z":"(√6 - √2)/2","a.t":"-√3","a.l":"W"},"order":["qt","n","s","f","q","c","a"]}],
 [
 {"i":95960,"m":0,"set":{"n":1,"a.t":"SCHRÖDINGER EQUATION","a.ac":["SCHRODINGER'S","SCHRODINGER EQUATION"]}}],
 [

@@ -285,8 +285,7 @@
 {"i":30629,"m":42},
 {"i":30630,"m":43},
 {"i":30631,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":30632,"m":45,"set":{"a.t":"1 – OXIDIZED, 2 – REDUCED, 3 – UNCHANGED","a.ac":["copper oxidized, silver reduced, nitrogen unchanged"],"a.rj":["1 reduced, 2 oxidized, 3 unchanged"]}},
-{"i":126636,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":24,"q":"What is the value of (√3 + i)^7?","a":true,"a.t":"-64√3 - 64i"},"order":["qt","n","s","f","q","a"]}],
+{"i":30632,"m":45,"set":{"a.t":"1 – OXIDIZED, 2 – REDUCED, 3 – UNCHANGED","a.ac":["copper oxidized, silver reduced, nitrogen unchanged"],"a.rj":["1 reduced, 2 oxidized, 3 unchanged"]}}],
 [
 {"i":30633,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30634,"m":1,"set":{"a.t":"3 2 1.","a.ac":["ADIABATIC EXPANSION, ISOTHERMAL COMPRESSION, ADIABATIC COMPRESSION"]}},

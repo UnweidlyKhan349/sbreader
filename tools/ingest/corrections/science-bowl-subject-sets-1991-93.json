@@ -2467,9 +2467,7 @@
 {"i":92234,"m":109,"sub":{"a":["t","l"]}},
 {"i":92235,"m":110,"sub":{"a":["t","l"]}},
 {"i":92236,"m":111,"sub":{"a":["t","l"]}},
-{"i":92237,"m":112,"set":{"q":"The equation of an ellipse is x^2/49 + y^2/64 = 1. What is the area of this ellipse?","a.t":"56π","a.ac":["56 PI","176","175.9"]}},
-{"i":126600,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":114,"q":"If θ = 30°, what is csc^2 θ - cot^2 θ equal to?","a":true,"a.t":"1"},"order":["qt","n","s","f","q","a"]},
-{"i":126601,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":115,"q":"What is 81^(1/4)?","a":true,"a.t":"3"},"order":["qt","n","s","f","q","a"]}],
+{"i":92237,"m":112,"set":{"q":"The equation of an ellipse is x^2/49 + y^2/64 = 1. What is the area of this ellipse?","a.t":"56π","a.ac":["56 PI","176","175.9"]}}],
 [
 {"i":92238,"m":113,"set":{"n":1,"a.t":"(x - 4)^2 + (y + 4)^2 = 25","a.ac":["(x - 4)^2 + (y + 4)^2 = 5^2"]}},
 {"i":92239,"m":114,"set":{"n":2,"q":"In a rectangular x-y coordinate system, the equation x^2/16 + y^2/25 = 1 represents which of the following?"},"sub":{"a":["t","l"]}},

@@ -447,8 +447,7 @@
 {"i":3420,"m":39,"set":{"s":"phys"}},
 {"i":3421,"m":40,"set":{"q":"Joy the astronomer is back again! She is trying to determine the luminosity of a star that she just discovered. She determined that the radius is 700,000,000 m, and the temperature is 6,000 K. Assuming that the Stefan Boltzmann Constant is 5.67 × 10^-8 Watts per meter squared per Kelvin^4, which of the following is the best estimation of the star’s luminosity, in watts?","c.W":"4 × 10^13","c.X":"4 × 10^26","c.Y":"4 × 10^39","c.Z":"4 × 10^52","a.t":"4 × 10^26"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3422,"m":41,"set":{"pg":12}},
-{"i":3423,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":124970,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":24,"q":"What is log_3 7 × log_7 81?","a":true,"a.t":"4"},"order":["qt","n","s","f","q","a"]}],
+{"i":3423,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":3424,"m":0,"set":{"a.ac":["interstitial cells","interstitial cells of leydig"]}},
 {"i":3425,"m":1},
@@ -584,8 +583,6 @@
 {"i":3751,"m":18,"set":{"q":"Evaluate 11^2 - 8^2."}}],
 [
 {"i":69559,"m":31,"set":{"q":"What is the magnitude of (1 + 2i)^8?"}}],
-[
-{"i":124973,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":24,"q":"What is the magnitude of (1 + 2i)^8?","a":true,"a.t":"625"},"order":["qt","n","s","f","q","a"]}],
 [
 {"i":55167,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":1,"q":"C4 plants perform the Calvin cycle in what specialized cells, which are far from stomata?","a":true,"a.t":"Bundle Sheath Cells"},"order":["s","f","qt","n","q","a"]},
 {"i":55168,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":1,"q":"In a hypothetical environment, the trait for yellow stems is recessive, and the trait for green stems is dominant. If 81 percent of the population has yellow stems, what percentage of the population is heterozygous?","a":true,"a.t":"18%","a.ac":["0.18"]},"order":["s","f","qt","n","q","a"]},
