@@ -330,8 +330,12 @@
 {"rl": "CSBL_Round_6", "r": 6, "u": "https://lebot.djiang.xyz/packets/CSBL/CSBL_Round_6.pdf","q":[
 {"i":3431,"s":"math","f":"SA","qt":"tossup","n":5,"q":"Giving your","a":{"t":"5x + 12y = 169","ac":["5,12"],"rj":["ACCEPT 12y + 5x = 169, do not accept any other form"]},"x":"Unreadable after conversion (the formatting pass)"}
 ]},
+{"rl": "CSBL_Playoff_1", "r": 11, "u": "https://lebot.djiang.xyz/packets/CSBL/CSBL_Playoff_1.pdf","q":[
+{"i":3090,"s":"phys","f":"SA","qt":"tossup","n":3,"q":"Amy is playing a pipe-organ! When SHE closes one end of the organ, she observes that the wavelength of her fundamental harmonic is 0.6 m. What are the NEXT two harmonic frequencies?","a":{"t":"0.45 and 0.75 Hz"},"pg":2,"x":"Speed of sound is not given and the key is not a valid frequency list"}
+]},
 {"rl": "CSBL_Playoff_2", "r": 12, "u": "https://lebot.djiang.xyz/packets/CSBL/CSBL_Playoff_2.pdf","q":[
-{"i":3156,"s":"bio","f":"MC","qt":"tossup","n":13,"q":"Which of the following plant hormones play a role in fruit ripening?","a":{"t":"Gibberellins","l":"Z"},"c":{"W":"Abscisic Acid","X":"Cytokinins","Y":"Brassinosteroids","Z":"Gibberellins"},"pg":8,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"i":3156,"s":"bio","f":"MC","qt":"tossup","n":13,"q":"Which of the following plant hormones play a role in fruit ripening?","a":{"t":"Gibberellins","l":"Z"},"c":{"W":"Abscisic Acid","X":"Cytokinins","Y":"Brassinosteroids","Z":"Gibberellins"},"pg":8,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":3161,"s":"phys","f":"SA","qt":"bonus","n":15,"q":"Adrian is playing with his new train set! He wants to make the train go faster and faster, and his dream is to get it near the speed of light. If he can make the train go 50% of the speed of light, by what percent is time slowed down?","a":{"t":"√3/2","ac":["87%"]},"pg":9,"x":"Time slows by 1 - sqrt(3)/2, about 13.4 percent"}
 ]},
 {"rl": "CSBL_Playoff_3", "r": 13, "u": "https://lebot.djiang.xyz/packets/CSBL/CSBL_Playoff_3.pdf","q":[
 {"i":3181,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"The following three curves represent the curves of Krypton at -50 C, Krypton at 0 C, and Argon at 0 C, though not necessarily in that order. Given that the solid curve is Curve I, the dotted curve is Curve II, and the dashed curve is Curve III, identify what gas and temp pair represents each curve.","a":{"t":"CURVE I is KRYPTON AT -50 C, CURVE II IS KRYPTON AT 0 C, CURVE III is ARGON AT 0 C"},"im":[{"f":"csbl/3181.webp","w":1301,"h":786}],"pg":2,"x":"The answer is an explanation, not a short answer"}

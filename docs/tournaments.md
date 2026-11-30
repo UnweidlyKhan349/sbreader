@@ -10,43 +10,43 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | AVES 2025 | 519 |  | hs |
 | BASED 2025 | 609 | 5 | hs |
 | Bash 2025 | 652 | 25 | hs |
-| BASIS Peoria Rounds | 778 |  | hs |
+| BASIS Peoria Rounds | 773 |  | hs |
 | Bay Ultimate MS Scibowl | 518 | 4 | ms |
 | Berkeley 2023 | 641 |  | hs |
 | Brooklyn Tech Invitational | 367 |  | hs |
 | BTHS 2025 | 251 |  | hs |
-| Cast 2021 | 399 | 1 | hs |
+| Cast 2021 | 397 | 1 | hs |
 | CCWT | 276 |  | hs |
-| CCWTWO | 315 |  | hs |
+| CCWTWO | 313 |  | hs |
 | CLASH 2026 HS | 713 | 30 | hs |
 | CLASH 2026 MS | 429 | 10 | ms |
 | Clements 2025 | 501 |  | hs |
-| CSBL | 655 | 6 | hs |
+| CSBL | 653 | 6 | hs |
 | CSUB | 1,642 |  | hs |
 | CSUN Regional Practice Rounds | 24 |  | hs |
 | CUT 2026 | 625 |  | hs |
 | DASONI 2 | 644 | 27 | hs |
-| Dasoni Comp1 | 419 |  | hs |
+| Dasoni Comp1 | 418 |  | hs |
 | Dasoni Standard1 | 509 |  | ms |
 | DAST 2 | 13 |  | hs |
 | Dast 2025 | 472 | 2 | hs |
-| DAST1 | 442 | 7 | hs |
+| DAST1 | 441 | 7 | hs |
 | David Rounds 2019 | 308 |  | hs |
-| Deadbird Invitational | 392 |  | ms |
+| Deadbird Invitational | 391 |  | ms |
 | Dvhs 2025 | 183 |  | hs |
 | Earth and Space Scrimmage 2024 | 248 |  | hs |
 | Earth and Space Scrimmage 2025 | 337 |  | hs |
 | ESBOT 1 | 559 |  | hs |
-| ESBOT 2 | 590 | 30 | hs |
+| ESBOT 2 | 589 | 30 | hs |
 | Evan Zhong Study Sets | 156 |  | hs |
 | Fall 2023 | 639 | 22 | hs |
 | FE!M 2025 | 595 | 5 | hs |
-| GWHS Rounds | 775 |  | hs |
+| GWHS Rounds | 772 |  | hs |
 | HSBT 2026 | 639 | 27 | hs |
 | ICSBT 2 | 545 | 5 | hs |
 | ICSBT 2025 | 452 |  | hs |
 | ICSBT 3 | 518 | 10 | hs |
-| IGNIS 2022 | 720 |  | hs |
+| IGNIS 2022 | 717 |  | hs |
 | ISBI 2025 | 331 |  | hs |
 | ISBL 2024 | 289 |  | hs |
 | LADWP 2023 | 37 |  | hs |
@@ -55,12 +55,12 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Lexscibowl 2021 | 17 |  | hs |
 | LOST 1 | 644 | 34 | hs |
 | LOST 2 | 601 | 46 | hs |
-| LOST 3 HS | 570 | 18 | hs |
+| LOST 3 HS | 569 | 18 | hs |
 | LOST 3 MS | 487 | 18 | ms |
-| MEHS Rounds | 765 |  | hs |
+| MEHS Rounds | 759 |  | hs |
 | MHS Rounds | 823 |  | hs |
 | Mira Loma Question Database | 15,656 |  | hs |
-| MIT 2020 | 597 |  | hs |
+| MIT 2020 | 596 |  | hs |
 | MIT 2021 | 596 |  | hs |
 | MIT 2022 | 647 |  | hs |
 | MIT 2023 | 595 |  | hs |
@@ -119,4 +119,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 370 | 5 | hs |
 | WSBT | 455 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (115)** | **107,735** | **601** | |
+| **Total (115)** | **107,706** | **601** | |

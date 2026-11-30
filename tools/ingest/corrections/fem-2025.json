@@ -16,8 +16,8 @@
 [
 {"i":53562,"m":353,"set":{"f":"SA","a.t":"3, 1, 2"}}],
 [
-{"i":8529,"m":10,"set":{"a.t":"0"}},
-{"i":8530,"m":11,"set":{"a.t":"Centrifugal force"}},
+{"i":8529,"m":10,"set":{"a.t":"0","a.ac":["none"]}},
+{"i":8530,"m":11,"set":{"a.t":"Centrifugal force","a.ac":["fictitious centrifugal force"]}},
 {"i":8531,"m":12,"set":{"q":"Advaith is conducting a study about molecular orbitals of the hydrogen molecule using computational chemistry. Which of the following is true about the molecular orbitals of the hydrogen molecule?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8532,"m":13,"set":{"a.t":"2,3,1"}},
 {"i":8533,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":9,"q":"The maximum value of the function f(x) = sin(x) + sin(2x) between x = 0 and x = pi occurs at x = a. Compute cos(a).","a":true,"a.t":"(−1 + √33)/8","pg":8},"order":["s","f","qt","n","q","a","pg"]}],
@@ -43,7 +43,7 @@
 {"i":8546,"m":24},
 {"i":8547,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8548,"m":26,"set":{"a.t":"2/3"}},
-{"i":8549,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":17,"q":"What statement defines 2 images as resolved if the center of one Airy disk is at or beyond the first minimum of the other Airy disk?","a":true,"a.t":"Rayleigh’s criterion","pg":14},"order":["s","f","qt","n","q","a","pg"]},
+{"i":8549,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":17,"q":"What statement defines 2 images as resolved if the center of one Airy disk is at or beyond the first minimum of the other Airy disk?","a":true,"a.t":"Rayleigh’s criterion","a.ac":["Rayleigh resolution criterion"],"pg":14},"order":["s","f","qt","n","q","a","pg"]},
 {"i":8550,"m":28},
 {"i":8551,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
@@ -104,7 +104,7 @@
 {"i":8592,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8593,"m":24,"set":{"a.ac":["methyl alcohol and ethanoic acid","methanol and ethanoic acid","CH3OH and CH3COOH"]}},
 {"i":8594,"m":25,"set":{"q":"A non-electrolyte solute with molar mass of 180 g/mol is dissolved to make 1.0 L of aqueous solution with osmotic pressure equal to 2.46 atm at −27° C. Assuming that the ideal gas constant is 0.08 L·atm/(mol·K), and rounding your answer to the nearest whole gram, what is the approximate mass of the solute?","a.t":"23 g"}},
-{"i":8595,"m":26},
+{"i":8595,"m":26,"set":{"a.ac":["Tennis racket theorem","Dzhanibekov effect","intermediate axis effect","Janibekov effect","tennis racket effect"]}},
 {"i":8596,"m":27},
 {"i":8598,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":18,"q":"The fission model of the Moon’s formation proposes that the Moon was spun off from a rapidly rotating Protoearth. Which of the following observations most strongly contradicts this model?","c":true,"c.W":"The Moon’s orbital plane is tilted only 5.1° relative to the ecliptic rather than aligning with the Earth’s equator","c.X":"The Moon’s average density is lower than Earth’s","c.Y":"The Moon has maria on its near side","c.Z":"The Moon lacks a global magnetic field today","a":true,"a.t":"The Moon’s orbital plane is tilted only 5.1° relative to the ecliptic rather than aligning with the Earth’s equator","a.l":"W","pg":15},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8599,"m":28,"set":{"a.t":"3"}},
@@ -115,7 +115,7 @@
 {"i":53578,"m":108,"set":{"q":"Rank the following three solutions by increasing osmotic pressure. 1) 1 mol CaCl2 dissolved in 1 kg water 2) 2 mol AlCl3 dissolved in 5 kg water 3) 5 mol C12H22O11 dissolved in 10 kg water","a.t":"3, 2, 1"}}],
 [
 {"i":8604,"m":33,"set":{"a.t":"1,2,3","a.ac":["1 2 3","1, 2, 3"]}},
-{"i":8605,"m":34},
+{"i":8605,"m":34,"set":{"a.ac":["Babinet's theorem"]}},
 {"i":8606,"m":35,"set":{"a.t":"2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8607,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":23,"q":"Order the following three island chains by increasing mafic character of their average composition: 1) Hawaiian-Emperor Seamount Chain 2) Aleutian Islands 3) Canary Islands","a":true,"a.t":"3, 2, 1","pg":18},"order":["s","f","qt","n","q","a","pg"]},
 {"i":8608,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":23,"q":"Which of the following three types of precipitation require a thermal inversion in order to occur: 1) Freezing rain 2) Glaze ice 3) Snow","a":true,"a.t":"1 and 2","pg":19},"order":["s","f","qt","n","q","a","pg"]},
@@ -154,7 +154,7 @@
 {"i":8632,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8633,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8634,"m":16,"set":{"q":"Inside of a container, Rutvik adds acetone to iodine (I2) and sodium hydroxide (NaOH). Identify all of the following three statements that are true regarding the reaction: 1) It leads to the formation of a yellow precipitate 2) It creates a carboxylic acid 3) In the end, it creates a triiodomethyl ketone","a.t":"1, 2"}},
-{"i":8635,"m":17,"set":{"q":"Two identical point charges with equal and opposite charges are fixed a certain distance apart. The positive charge is at the origin and the negative charge is at x = 2. Identify all of the following three regions that contain a point that experiences zero electric field: 1) x < 0 2) 0 < x ≤ 2 3) x > 2","a.t":"None"}}],
+{"i":8635,"m":17,"set":{"q":"Two identical point charges with equal and opposite charges are fixed a certain distance apart. The positive charge is at the origin and the negative charge is at x = 2. Identify all of the following three regions that contain a point that experiences zero electric field: 1) x < 0 2) 0 < x ≤ 2 3) x > 2","a.t":"None","a.ac":["no regions"]}}],
 [
 {"i":53584,"m":58,"set":{"a.t":"2.5"}}],
 [
@@ -169,7 +169,7 @@
 {"i":8643,"m":21,"set":{"q":"Which of the following compounds can exist as a pair of enantiomers?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8644,"m":22,"set":{"q":"The K_sp of lead sulfate is 1.5 × 10^-6 and the K_sp of lead carbonate is 3.0 × 10^-5. In a given solution with a specified concentration of lead, the concentration of sulfate in solution is 1.0 × 10^-10 M, what is the concentration of carbonate in solution?","a.t":"2.0 × 10^-9 M"}},
 {"i":8645,"m":23,"set":{"q":"The force binding protons and neutrons together in atomic nuclei is mediated by the exchange of which of the following virtual particles?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":8646,"m":24,"set":{"q":"Rutvik is accelerating particles in his homemade cyclotron. Using the cyclotron, he can accelerate protons from the ion source to energies of up to 12 KeV. If he instead used alpha particles, then to the nearest KeV, what is the maximum energy he could accelerate them to?"}},
+{"i":8646,"m":24,"set":{"q":"Rutvik is accelerating particles in his homemade cyclotron. Using the cyclotron, he can accelerate protons from the ion source to energies of up to 12 KeV. If he instead used alpha particles, then to the nearest KeV, what is the maximum energy he could accelerate them to?","a.t":"12"}},
 {"i":8647,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":18,"q":"Order the following ocean currents by increasing average Chlorophyll-a concentration, from lowest to highest: 1) Gulf stream 2) California current 3) Kuroshio current","a":true,"a.t":"1, 3, 2","pg":15},"order":["s","f","qt","n","q","a","pg"]},
 {"i":8648,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":18,"q":"Only considering radiative forcing from Milankovitch cycles, which of the following best describes the predicted temperatures of seasons in the Northern Hemisphere in 13,000 years?","c":true,"c.W":"Warmer summers, warmer winters","c.X":"Warmer summers, colder winters","c.Y":"Colder summers, warmer winters","c.Z":"Colder summers, colder winters","a":true,"a.t":"Warmer summers, colder winters","a.l":"X","pg":16},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
@@ -207,7 +207,7 @@
 {"i":8673,"m":8,"set":{"a.t":"Madelung Constant","a.ac":["Madelung"]}},
 {"i":8674,"m":9,"set":{"q":"Identify all of the following statements that are true regarding conformation locking groups on a cyclohexane ring. 1) Trans-decalin analogues can undergo ring flips while cis-decalin analogues cannot 2) The t-butyl group generally prefers the equatorial position 3) Most decalin junctions in steroids are trans","a.t":"2, 3"}},
 {"i":8675,"m":10,"set":{"a.t":"Admittance"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":8676,"m":11,"set":{"q":"The modulus of resilience is a measure of the energy per unit volume a material can absorb without permanent deformation and can be calculated as the area under the stress-strain curve. What is the modulus of resilience of a rubberband with a yield strength of 40 Mpa and a Young’s modulus of 80 Mpa?","a.t":"10"}},
+{"i":8676,"m":11,"set":{"q":"The modulus of resilience is a measure of the energy per unit volume a material can absorb without permanent deformation and can be calculated as the area under the stress-strain curve. What is the modulus of resilience of a rubberband with a yield strength of 40 Mpa and a Young’s modulus of 80 Mpa?","a.t":"10","a.ac":["10 MPa","10 MJ/m^3","10 MJ per cubic meter"]}},
 {"i":8677,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":8,"q":"Which of the following best describes how ocean waves interact with coastal headlands and bays?","c":true,"c.W":"Waves diverge at headlands and diverge at bays","c.X":"Waves diverge at headlands and converge at bays","c.Y":"Waves converge at headlands and diverge at bays","c.Z":"Waves converge at headlands and converge at bays","a":true,"a.t":"Waves converge at headlands and diverge at bays","a.l":"Y","pg":8},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8678,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":8,"q":"Which of the following best explains the concentration of rare-earth elements found on the surface of the moon?","c":true,"c.W":"Rich in rare-earth elements due to early stage crystallization","c.X":"Rich in rare-earth elements due to late stage crystallization","c.Y":"Poor in rare-earth elements due to early stage crystallization","c.Z":"Poor in rare-earth elements due to late stage crystallization","a":true,"a.t":"Rich in rare-earth elements due to late stage crystallization","a.l":"X","pg":9},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8679,"m":12,"set":{"q":"Which of the following four sets of logical operations are functionally complete? 1) AND, OR 2) IMPLIES, NOT 3) NAND 4) AND, NOT","a.t":"2, 3, 4"}},
@@ -219,7 +219,7 @@
 [
 {"i":8684,"m":16,"set":{"q":"A Fischer de-esterification reaction can be utilized in the ring-opening of cyclohexanone. However, which of the following reactions must be performed first before Fischer esterification can be used?","a.t":"Baeyer-Villiger Oxidation"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8685,"m":17,"set":{"q":"The linear coefficient of thermal expansion of a particular substance is 2.1 × 10^-6 per degree Celsius. What is the volumetric coefficient of thermal expansion for this substance?","a.t":"6.3 × 10^-6"}},
-{"i":8686,"m":18,"set":{"q":"The charge passing through an inductor with inductance 10 H can be modeled by the function Q(t) = 8t^3 + 6t^2 + 2. In volts, what is the voltage across the inductor at time t = 0.25 seconds?","a.t":"45"}},
+{"i":8686,"m":18,"set":{"q":"The charge passing through an inductor with inductance 10 H can be modeled by the function Q(t) = 8t^3 + 6t^2 + 2. In volts, what is the voltage across the inductor at time t = 0.25 seconds?","a.t":"240"}},
 {"i":8687,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":13,"q":"While observing the Sun, Advai notices a slight Doppler shift in the light from solar granules. Which of the following best describes the Doppler effect at the center and the edges of a granule, respectively?","c":true,"c.W":"Blueshift, blueshift","c.X":"Blueshift, redshift","c.Y":"Redshift, blueshift","c.Z":"Redshift, redshift","a":true,"a.t":"Blueshift, redshift","a.l":"X","pg":12},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8688,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":13,"q":"Identify all of the following three changes that would increase the severity of a tidal bore: 1) Increasing beach slope 2) Increasing tidal range 3) Increasing estuary width","a":true,"a.t":"2","pg":13},"order":["s","f","qt","n","q","a","pg"]}],
 [
@@ -231,7 +231,7 @@
 {"i":8692,"m":23,"set":{"q":"In the mechanism of hydroboration-oxidation, identify all of the following three compounds that nucleophilically attack boron: 1) Water 2) Hydroxide 3) Hydroperoxide anion","a.t":"2, 3"}},
 {"i":8693,"m":24,"set":{"q":"When phenyl chloride is exposed to sodium amide, an unstable diradical species forms with chemical formula C6H4. What is the name of this intermediate?","a.ac":["dehydrobenzene","1,2-didehydrobenzene"]}},
 {"i":8694,"m":25,"set":{"a.t":"1, 3"}},
-{"i":8695,"m":26,"set":{"a.t":"von Klitzing constant"}},
+{"i":8695,"m":26,"set":{"a.t":"von Klitzing constant","a.ac":["Klitzing constant"]}},
 {"i":8696,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":18,"q":"Advai performs a hardness test on a mineral by scratching it with a piece of orthoclase. He finds that the mineral is scratched when he applies the orthoclase in one direction, but it resists scratching when he tries in the perpendicular direction. What is the identity of this mineral?","a":true,"a.t":"Kyanite","a.ac":["cyanite"],"pg":15},"order":["s","f","qt","n","q","a","pg"]},
 {"i":8697,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":18,"q":"During the day, the F layer of the ionosphere splits into two sublayers called F1 and F2. At night, these layers merge back into one. Which of the following best explains this difference between day and night?","c":true,"c.W":"Daytime solar radiation increases ionization, producing separate regions of electron density","c.X":"Nighttime heating of the atmosphere causes the layers to expand and combine","c.Y":"The magnetic field weakens at night, allowing recombination of charged particles","c.Z":"The ozone layer absorbs more ultraviolet radiation at night, reducing ionization","a":true,"a.t":"Daytime solar radiation increases ionization, producing separate regions of electron density","a.l":"W","pg":16},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8698,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -240,7 +240,7 @@
 {"i":8701,"m":30},
 {"i":8702,"m":31},
 {"i":8703,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":8704,"m":33,"set":{"q":"Roshan shines a beam of light through a linear polarizer and notices that the outgoing light has an intensity of I. He then rotates the polarizer and observes that the intensity of outgoing light remains constant. Which of the following could the incoming light be? 1) Linearly polarized light 2) Circularly polarized light 3) Unpolarized light","a.t":"2, 3"}}],
+{"i":8704,"m":33,"set":{"q":"Roshan shines a beam of light through a linear polarizer and notices that the outgoing light has an intensity of I. He then rotates the polarizer and observes that the intensity of outgoing light remains constant. Which of the following could the incoming light be? 1) Linearly polarized light 2) Circularly polarized light 3) Unpolarized light","a.t":"2, 3","a.ac":["circular and unpolarized"]}}],
 [
 {"i":71097,"m":34}],
 [
@@ -253,8 +253,8 @@
 [
 {"i":8712,"m":0,"set":{"a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8713,"m":1,"set":{"q":"Scientists at Savannah River National Labs are studying gas-phase reaction kinetics. Although the Arrhenius equation can be used to describe such phenomena empirically, what other equation based on transition-state theory is used to improve precision and reproducibility of kinetic models?","a.ac":["Eyring-Polanyi equation"]}},
-{"i":8714,"m":2,"set":{"a.t":"3"}},
-{"i":8715,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":2,"q":"When gamma rays are absorbed or emitted by nuclei in a crystal, lattice energy can be lost as recoil energy through phonon emission. What effect describes the absorption or emission of gamma rays in nuclei with no phonon emission, often termed recoil-free events?","a":true,"a.t":"Mossbauer Effect","pg":3},"order":["s","f","qt","n","q","a","pg"]},
+{"i":8714,"m":2,"set":{"a.t":"3","a.ac":["three image charges"]}},
+{"i":8715,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":2,"q":"When gamma rays are absorbed or emitted by nuclei in a crystal, lattice energy can be lost as recoil energy through phonon emission. What effect describes the absorption or emission of gamma rays in nuclei with no phonon emission, often termed recoil-free events?","a":true,"a.t":"Mossbauer Effect","a.ac":["Moessbauer effect"],"pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":8716,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":3,"q":"Order the following three crystal classes by increasing degree of symmetry: 1) Monoclinic 2) Tetragonal 3) Orthorhombic","a":true,"a.t":"1,3,2","pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":8717,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":3,"q":"According to the mass-luminosity relation, which of the following times in years is closest to the lifetime of a 4 solar mass star?","c":true,"c.W":"9 × 10^7","c.X":"3 × 10^8","c.Y":"9 × 10^8","c.Z":"3 × 10^9","a":true,"a.t":"3 × 10^8","a.l":"X","pg":4},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8718,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -328,7 +328,7 @@
 {"i":8768,"m":8,"set":{"a.t":"1, 3, 2"}},
 {"i":8769,"m":9,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8770,"m":10,"set":{"a.t":"Neutrino, Neutralino"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":8771,"m":11,"set":{"q":"The Navier-Stokes equations describe the behavior of any fluid. What simpler equations are similar to the Navier-Stokes equations but only apply to nonviscous and nonconductive fluids?","a.t":"Euler equations"}},
+{"i":8771,"m":11,"set":{"q":"The Navier-Stokes equations describe the behavior of any fluid. What simpler equations are similar to the Navier-Stokes equations but only apply to nonviscous and nonconductive fluids?","a.t":"Euler equations","a.ac":["Euler fluid equations"]}},
 {"i":8772,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":8,"q":"Wollastonite is classified as a pyroxenoid rather than a pyroxene because of an abundance of what large ion that distorts the pyroxene crystal structure?","a":true,"a.t":"Ca^(2+)","a.ac":["calcium ion"],"pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":8773,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":8,"q":"Identify all of the following four atmospheric lapse rates that can be negative: 1) Dry adiabatic lapse rate 2) Moist adiabatic lapse rate 3) Environmental lapse rate 4) Dew point lapse rate","a":true,"a.t":"3, 4","pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":8774,"m":12,"set":{"q":"What is the derivative with respect to x of the integral from x to x^2 of ln t dt at x = e?","a.t":"4e − 1"}}],
@@ -349,7 +349,7 @@
 {"i":8787,"m":24},
 {"i":8788,"m":25},
 {"i":8789,"m":26,"set":{"a.t":"|000⟩ + |010⟩"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":8790,"m":27,"set":{"q":"Select ALL of the following statements that are true about the vector potential: 1) It is invariant under gauge transformations 2) The vector potential cannot affect particles in regions where the magnetic field is 0 3) The line integral of vector potential around a closed loop equals the magnetic flux through the loop","a.t":"3 only"}},
+{"i":8790,"m":27,"set":{"q":"Select ALL of the following statements that are true about the vector potential: 1) It is invariant under gauge transformations 2) The vector potential cannot affect particles in regions where the magnetic field is 0 3) The line integral of vector potential around a closed loop equals the magnetic flux through the loop","a.t":"3 only","a.ac":["statement 3"]}},
 {"i":8791,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":18,"q":"Order the following three varieties of shale by increasing average oxidation state of iron: 1) Black shale 2) Red shale 3) Yellow shale","a":true,"a.t":"1, 3, 2","pg":15},"order":["s","f","qt","n","q","a","pg"]},
 {"i":8792,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":18,"q":"Advai is measuring the B−V and U−B color indices of a star. The star is moving rapidly away from Earth. If he does not correct for the star’s motion, how will the observed color indices compare to the star’s intrinsic color indices?","c":true,"c.W":"Both B−V and U−B will be higher than intrinsic","c.X":"B−V will be higher, but U−B will be lower than intrinsic","c.Y":"B−V will be lower, but U−B will be higher than intrinsic","c.Z":"Both B−V and U−B will be lower than intrinsic","a":true,"a.t":"Both B−V and U−B will be higher than intrinsic","a.l":"W","pg":16},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
@@ -360,7 +360,7 @@
 {"i":8796,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8797,"m":32,"set":{"a.ac":["4.5x"]}},
 {"i":8798,"m":33,"set":{"q":"Identify all of the following statements that are true regarding Baldwin’s rules for ring closure. 1) The classification 5-exo-trig describes a favored ring closure involving an sp^2 attacked carbon 2) The dig classification is applied when the atom undergoing attack is sp-hybridized, as found in an alkyne 3) The 5-endo-trig closure is typically disfavored due to required strain in the transition state 4) Exo cyclizations are generally favored over endo closures due to a more accessible bond-forming trajectory"}},
-{"i":8799,"m":34,"set":{"a.t":"Dirac delta function"}},
+{"i":8799,"m":34,"set":{"a.t":"Dirac delta function","a.ac":["delta function","delta distribution"]}},
 {"i":8800,"m":35,"set":{"a.t":"2 meters"}},
 {"i":8801,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":23,"q":"As magma is injected into a sill, the sill can transition into a laccolith after reaching a critical radius. Identify all of the following three changes that would increase the critical radius for laccolith formation: 1) Increasing lithostatic pressure 2) Increasing viscosity of magma 3) Increasing strength of host rock","a":true,"a.t":"1, 3","pg":19},"order":["s","f","qt","n","q","a","pg"]},
 {"i":8802,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":23,"q":"Which of the following best describes how the relative vorticity and of an air parcel in the Northern hemisphere changes as it moves south?","c":true,"c.W":"Relative vorticity remains constant, absolute vorticity increases","c.X":"Relative vorticity remains constant, absolute vorticity decreases","c.Y":"Relative vorticity increases, absolute vorticity remains constant","c.Z":"Relative vorticity decreases, absolute vorticity remains constant","a":true,"a.t":"Relative vorticity increases, absolute vorticity remains constant","a.l":"Y","pg":20},"order":["s","f","qt","n","q","a","c","pg"]},
@@ -393,8 +393,8 @@
 {"i":8825,"m":15,"set":{"q":"Samples of body fluids are isolated and treated with equal amounts of 15-crown-5 and 18-crown-6. Which of the following fluids would have the highest ratio of bound 18-crown-6 to 15-crown-5?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8826,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8827,"m":17,"set":{"q":"Identify all of the following three functional groups present in the reaction of 1,3-dicarbonyl group with an electrophilic carbonyl compound in the presence of an amine and acetic acid: 1) Alkene 2) Carbonyl 3) Ester"}},
-{"i":8828,"m":18,"set":{"a.t":"None"}},
-{"i":8829,"m":19,"set":{"a.t":"WKB approximation"}},
+{"i":8828,"m":18,"set":{"a.t":"None","a.ac":["nothing","no quantities"]}},
+{"i":8829,"m":19,"set":{"a.t":"WKB approximation","a.ac":["Wentzel-Kramers-Brillouin approximation","WKBJ approximation"]}},
 {"i":8830,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":13,"q":"Pandanus candelabrum is a tropical plant whose presence can indicate underground diamond deposits. Which of the following best describes the type of soil that this plant is commonly found in?","c":true,"c.W":"Pale, sandy soil with high silica content","c.X":"Dark, heavy soil with high magnesium and iron content","c.Y":"Moist, calcium-rich soil with high organic matter content","c.Z":"Fine, clay-rich soil with high aluminum content","a":true,"a.t":"Dark, heavy soil with high magnesium and iron content","a.l":"X","pg":11},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8831,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":13,"q":"Identify all of the following four paleocurrent indicators that indicate stream flow direction: 1) Clast imbrication 2) Groove casts 3) Flute casts 4) Primary lineations","a":true,"a.t":"1 and 3","pg":12},"order":["s","f","qt","n","q","a","pg"]}],
 [
@@ -405,7 +405,7 @@
 {"i":8835,"m":23,"set":{"q":"Brianna is a dedicated worker bee with one sister and three brothers. Assuming each individual has equal reproductive potential, what is the minimum probability that Brianna’s death would be justified from an evolutionary perspective if she sacrifices herself to save her family?","a.t":"2/3"}},
 {"i":8836,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":16,"q":"What principle explains how the product ratio from a reaction with fast, reversible equilibrium between reactants is determined by the difference in free energy of the transition states, not the starting material’s equilibrium?","a":true,"a.t":"Curtin-Hammett principle","pg":13},"order":["s","f","qt","n","q","a","pg"]},
 {"i":8837,"m":24,"set":{"q":"The standard Born equation allows one to find the enthalpy of solvation. The radius of the Ca^(2+) ion is A nanometers and the radius of the Al^(3+) ion is B nanometers. Expressing your answer in terms of A and B, what is the ratio of the solvation enthalpy of Ca^(2+) to that of Al^(3+)?","a.t":"4B/(9A)"}},
-{"i":8838,"m":25,"set":{"a.t":"Geodetic effect"}},
+{"i":8838,"m":25,"set":{"a.t":"Geodetic effect","a.ac":["geodetic precession","de Sitter precession"]}},
 {"i":8839,"m":26,"set":{"a.t":"90"}},
 {"i":8840,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":18,"q":"Which of the following best explains the difference between classical novae and dwarf novae?","c":true,"c.W":"Classical novae occur due to hydrogen detonation whereas dwarf novae occur due to helium detonation","c.X":"Classical novae occur in binary star systems whereas dwarf novae occur in isolated white dwarves","c.Y":"Classical novae exhibit periodic variability whereas dwarf novae exhibit irregular variability","c.Z":"Classical novae occur due to runaway fusion whereas dwarf novae occur due to instabilities in the accretion disk","a":true,"a.t":"Classical novae occur due to runaway fusion whereas dwarf novae occur due to instabilities in the accretion disk","a.l":"Z","pg":15},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8841,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":18,"q":"Which of the following best describes the feedback effect of isostasy on the erosion rates of mountain ranges?","c":true,"c.W":"Positive feedback because erosion causes uplift","c.X":"Positive feedback because erosion causes subsidence","c.Y":"Negative feedback because erosion causes uplift","c.Z":"Negative feedback because erosion causes subsidence","a":true,"a.t":"Positive feedback because erosion causes uplift","a.l":"W","pg":15},"order":["s","f","qt","n","q","a","c","pg"]},
@@ -429,7 +429,7 @@
 {"i":8855,"m":0,"set":{"q":"Which stereochemical model is used to predict the diastereoselectivity of nucleophilic addition to an α -chiral carbonyl compound, based on the transition state that places the nucleophile’s approach opposite the largest substituent on the α -carbon?","a.t":"Felkin-Anh Model","a.ac":["Felkin-Anh","Felkin Anh"]}},
 {"i":86909,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":1,"q":"Shown in the image is an intermediate step in the production of basketene, a polycyclic system that can be used as a molecular cage. Answer the following three questions about this reaction: 1) When 1 mole of compound 5 is burned, to two significant figures and at STP, how many liters of water vapor are produced? 2) Under what conditions does the reaction shown take place? 3) How many carbon-13 NMR peaks would compound 4 display?","a":true,"a.t":"1) 90; 2) Photochemically; 3) 6","a.ac":["UV light","Radiation"],"pg":2,"im":[{"f":"fem-2025/86909.webp","w":1136,"h":442}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":8857,"m":2,"set":{"q":"Order the following four interactions between a photon and an atom by increasing energy of the incident photon: 1) Photoelectric effect 2) Compton scattering 3) Pair production 4) Photodisintegration","a.t":"1, 2, 3, 4"}},
-{"i":8858,"m":3,"set":{"q":"What theorem, in vector calculus, states that a vector field is uniquely determined if its divergence, curl, and boundary conditions are known?","a.t":"Helmholtz’s theorem"}},
+{"i":8858,"m":3,"set":{"q":"What theorem, in vector calculus, states that a vector field is uniquely determined if its divergence, curl, and boundary conditions are known?","a.t":"Helmholtz’s theorem","a.ac":["Helmholtz decomposition","fundamental theorem of vector calculus"]}},
 {"i":8859,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":3,"q":"After the retreat of glaciers at the end of the Pleistocene, soils began forming on freshly deposited parent material in Massachussetts. Which of the following soils orders is most dominant in Massachussetts?","c":true,"c.W":"Gelisols","c.X":"Oxisols","c.Y":"Inceptisols","c.Z":"Ultisols","a":true,"a.t":"Inceptisols","a.l":"Y","pg":3},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8860,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":3,"q":"Which of the following best describes the feedback effect of wildfires on atmospheric oxygen concentrations during the Late Carboniferous and Early Permian periods?","c":true,"c.W":"Positive feedback due to increased wildfires","c.X":"Positive feedback due to decreased wildfires","c.Y":"Negative feedback due to increased wildfires","c.Z":"Negative feedback due to decreased wildfires","a":true,"a.t":"Negative feedback due to increased wildfires","a.l":"Y","pg":4},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8861,"m":4,"set":{"a.t":"GIBBS PHENOMENON","a.ac":["gibbs effect"]}},
@@ -449,8 +449,8 @@
 {"i":8874,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8875,"m":16},
 {"i":8876,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":11,"q":"Molecule A with chemical formula C13H17NO has the following NMR spectrum: H (ppm) 1.27 (6H, s), 1.70 (4H, m), 2.88 (2H, m), 5.4-6.1 (2H, broad s, exchanges with D2O) and 7.0-7.5 (3H, m). Identify all of the following 3 statements that are likely true of molecule A: 1) It has 3 aromatic hydrogens 2) It has 2 hydrogens bound to the nitrogen 3) It has an amine functional group, but not an amide functional group","a":true,"a.t":"1 and 2","pg":10},"order":["s","f","qt","n","q","a","pg"]},
-{"i":8877,"m":17,"set":{"a.t":"1"}},
-{"i":8878,"m":18,"set":{"q":"What electromagnetic force results from the interaction between a nonrelativistic accelerating particle and its own emitted radiation?","a.t":"Abraham-Lorentz force"}},
+{"i":8877,"m":17,"set":{"a.t":"-1"}},
+{"i":8878,"m":18,"set":{"q":"What electromagnetic force results from the interaction between a nonrelativistic accelerating particle and its own emitted radiation?","a.t":"Abraham-Lorentz force","a.ac":["radiation reaction force"]}},
 {"i":8879,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":13,"q":"Bolometric correction is the correction required to convert the absolute visible magnitude of an object to its bolometric magnitude. Stars belonging to which spectral classes generally have the smallest bolometric correction?","c":true,"c.W":"O","c.X":"B","c.Y":"G","c.Z":"M","a":true,"a.t":"G","a.l":"Y","pg":11},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8880,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":13,"q":"Sideromelane is variety of tachylite that lacks iron oxide crystals dispersed throughout its matrix. Identify all of the following three statements that are true about sideromelane compared to tachylite: 1) It forms at higher temperatures 2) It has a higher refractive index 3) It forms under a higher cooling rate","a":true,"a.t":"1 and 3","pg":11},"order":["s","f","qt","n","q","a","pg"]},
 {"i":8881,"m":19,"set":{"a.t":"5/3","a.ac":["1 2/3","1 and 2/3"]}},
@@ -462,7 +462,7 @@
 [
 {"i":53622,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":16,"q":"Shown on the left is the ^(1)H NMR spectrum of 5-chloro-1,3-dimethoxybenzene. Shown on the right is the structure of 5-chloro-1,3-dimethoxybenzene. Answer the following 2 questions about the images: 1) What type of coupling exists between hydrogen atoms (A) and (B)? 2) Match each of the hydrogen environments on the right image (A, B, or C) to the corresponding signal of the ^(1)H NMR spectrum (1, 2, or 3).","a":true,"a.t":"1) ^(4)J_HH coupling; 2) A-1, B-2, C-3","a.ac":["Allylic coupling","W-coupling","4J coupling"],"im":[{"f":"fem-2025/53622.webp","w":1325,"h":629}]},"order":["s","f","qt","n","q","a","im"]}],
 [
-{"i":8887,"m":25,"set":{"a.t":"Unruh effect"}},
+{"i":8887,"m":25,"set":{"a.t":"Unruh effect","a.ac":["Fulling-Davies-Unruh effect","Unruh radiation","Davies-Unruh effect"]}},
 {"i":8888,"m":26,"set":{"a.t":"35 N"}},
 {"i":8889,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":18,"q":"Which of the following best explains how galaxy collisions can trigger massive starburst events within molecular clouds?","c":true,"c.W":"Collisions heat the gas, preventing fragmentation and leading to massive star formation","c.X":"Gravitational torques from the collision remove angular momentum from clouds, allowing them to collapse","c.Y":"Shocks from colliding gas streams compress clouds enough to overcome internal pressure","c.Z":"Tidal forces from the collision increase cloud densities uniformly, promoting collapse","a":true,"a.t":"Gravitational torques from the collision remove angular momentum from clouds, allowing them to collapse","a.l":"X","pg":15},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
@@ -523,7 +523,7 @@
 {"i":8933,"m":23,"set":{"a.t":"Fixed action pattern","a.ac":["FAP"]}},
 {"i":8934,"m":24,"set":{"a.t":"Tight junction"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8935,"m":25,"set":{"a.t":"2, 3, 1"}},
-{"i":8936,"m":26,"set":{"q":"Planet Berth has twice the radius of Earth and three times the density. Assuming surface gravitational acceleration on Earth is 10 m/s^2, what is the surface gravitational acceleration on Berth?","a.t":"60"}},
+{"i":8936,"m":26,"set":{"q":"Planet Berth has twice the radius of Earth and three times the density. Assuming surface gravitational acceleration on Earth is 10 m/s^2, what is the surface gravitational acceleration on Berth?","a.t":"60","a.ac":["60 m/s^2","60 m/s2","60 meters per second squared"]}},
 {"i":8937,"m":27,"set":{"c.W":"CO2","c.X":"O2","c.Y":"SO3","c.Z":"SO2","a.t":"SO2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8938,"m":28,"set":{"q":"Which of the following carbon containing compounds contains carbon in the highest oxidation state?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
@@ -567,7 +567,7 @@
 {"i":8972,"m":23},
 {"i":8973,"m":24,"set":{"q":"The drug levodopa is often prescribed to patients with Parkinson’s disease to temporarily restore dopaminergic neuronal activity. Which of the following options correctly identifies why dopamine cannot be used directly?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8974,"m":25,"set":{"a.t":"0"}},
-{"i":8975,"m":26,"set":{"a.t":"None"}},
+{"i":8975,"m":26,"set":{"a.t":"None","a.ac":["no statements"]}},
 {"i":8976,"m":27,"set":{"q":"While working on a chemistry homework, Daniel was asked to determine how many water molecules are there in 4 moles of H2O. What is the name of the fundamental constant which can be used to calculate this?","a.t":"Avogadro’s Constant"}},
 {"i":8977,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":18,"q":"What is the approximate bond order of the S-O bond in sulfite ion?","c":true,"c.W":"1","c.X":"1/2","c.Y":"4/3","c.Z":"2/3","a":true,"a.t":"4/3","a.l":"Y","pg":15},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
@@ -579,7 +579,7 @@
 [
 {"i":8982,"m":0},
 {"i":8983,"m":1,"set":{"q":"Which of the following types of bacterial appendages functions in horizontal gene transfer?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":8984,"m":2,"set":{"a.t":"0 W"}},
+{"i":8984,"m":2,"set":{"a.t":"0 W","a.ac":["zero watts","zero"]}},
 {"i":8985,"m":3,"set":{"a.t":"9.8 N"}},
 {"i":8986,"m":4},
 {"i":8987,"m":5}],
@@ -592,8 +592,8 @@
 {"i":8991,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":5,"q":"Which of the following minerals has the most similar internal crystal structure to hematite, which has chemical formula Fe2O3?","c":true,"c.W":"Pyrite","c.X":"Corundum","c.Y":"Magnetite","c.Z":"Quartz","a":true,"a.t":"Corundum","a.l":"X","pg":5},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8992,"m":8,"set":{"q":"A hexaploid wheat cultivar hybridizes with a diploid species to form a new tetraploid species of wheat. This is an example of what general process in which multiple genomes contribute to the formation of a new species?","a.ac":["allopolyploidization"]},"sub":{"a":["t","ac","rj"]}},
 {"i":8993,"m":9,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":8994,"m":10,"set":{"a.t":"Fermat’s principle"}},
-{"i":8995,"m":11,"set":{"a.t":"2"}},
+{"i":8994,"m":10,"set":{"a.t":"Fermat’s principle","a.ac":["Fermat's principle of least time","principle of least time"]}},
+{"i":8995,"m":11,"set":{"a.t":"-2"}},
 {"i":8996,"m":12,"set":{"q":"What is the hybridization of the Xe atom in XeF4?","c.W":"sp^3","c.X":"dsp^3","c.Y":"d^2sp^3","c.Z":"d^2sp^2","a.t":"d^2sp^3","pg":6},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8997,"m":13,"set":{"a.t":"1, 3, 2"}},
 {"i":8998,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":9,"q":"In base 10, how many trailing zeroes are there in the product of 24! and 25!?","a":true,"a.t":"10","pg":7},"order":["s","f","qt","n","q","a","pg"]},
@@ -603,7 +603,7 @@
 {"i":9002,"m":15,"set":{"a.t":"Accumulation of LDLs in arterial walls"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9003,"m":16},
 {"i":9004,"m":17,"set":{"q":"An Atwood machine consists of two masses with mass 1 kg and 13 kg. Expressing your answer in terms of g, what is the acceleration of the system?","a.t":"6g/7"}},
-{"i":9005,"m":18,"set":{"a.t":"1"}},
+{"i":9005,"m":18,"set":{"a.t":"1","a.ac":["1:1","1 to 1"]}},
 {"i":9006,"m":19,"set":{"a.ac":["inert s-pair effect"]}},
 {"i":9007,"m":20}],
 [
@@ -627,8 +627,8 @@
 [
 {"i":9020,"m":0,"set":{"q":"Lateral branches in eudicots grow from discrete axillary buds nestled between the petiole and main branch. In contrast, lateral roots arise from what continuous ring of tissue surrounding the stele?"}},
 {"i":9021,"m":1,"set":{"a.t":"Pi-stacking","a.ac":["Van Der Waals","pi-pi stacking"]}},
-{"i":9022,"m":2,"set":{"q":"According to the BGV theorem, a universe that undergoes expansion on average over its lifetime must have originated from what infinitely dense point in space time?"}},
-{"i":9023,"m":3,"set":{"a.t":"0"}},
+{"i":9022,"m":2,"set":{"q":"According to the BGV theorem, a universe that undergoes expansion on average over its lifetime must have originated from what infinitely dense point in space time?","a.ac":["initial singularity","gravitational singularity"]}},
+{"i":9023,"m":3,"set":{"a.t":"0","a.ac":["r^0","0th power"]}},
 {"i":9024,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9025,"m":5},
 {"i":9026,"m":6,"set":{"a.t":"1, 2, 3, 4"}},
@@ -637,8 +637,8 @@
 {"i":9029,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":5,"q":"A melt that exhibits crystal settling would be most depleted in which of the following elements?","c":true,"c.W":"Sodium","c.X":"Silicon","c.Y":"Magnesium","c.Z":"Potassium","a":true,"a.t":"Magnesium","a.l":"Y","pg":5},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":9030,"m":8,"set":{"a.ac":["genetic imprinting"]}},
 {"i":9031,"m":9},
-{"i":9032,"m":10,"set":{"q":"Advaith is zooming about on his new car. He wants to go navigate a vertical circular loop of radius 4 m. Assuming that the car and Advaith are point masses, at what minimum speed, in m/s, must he enter the loop in order to complete it without falling off?","a.t":"14"}},
-{"i":9033,"m":11,"set":{"a.t":"5"}},
+{"i":9032,"m":10,"set":{"q":"Advaith is zooming about on his new car. He wants to go navigate a vertical circular loop of radius 4 m. Assuming that the car and Advaith are point masses, at what minimum speed, in m/s, must he enter the loop in order to complete it without falling off?","a.t":"14","a.ac":["14 m/s","14 meters per second"]}},
+{"i":9033,"m":11,"set":{"a.t":"5","a.ac":["5 m/s^2","5 m/s2","5 meters per second squared"]}},
 {"i":9034,"m":12,"set":{"c.W":"NaCl","c.X":"NaOH","c.Y":"HCl","c.Z":"H2CO3"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9035,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9036,"m":14,"set":{"q":"What is the 5th derivative of ln x?","a.t":"24/x^5"}},
@@ -662,7 +662,7 @@
 [
 {"i":53548,"m":215,"set":{"f":"SA","q":"A mass-spring system has a mass of 3kg and a spring constant of 300 N/m. If it is pulled back at an amplitude of 2 meters, what is its velocity when it reaches its equilibrium position?","a.t":"20"}}],
 [
-{"i":9052,"m":26,"set":{"a.t":"500/ε_0"}}],
+{"i":9052,"m":26,"set":{"a.t":"500/ε_0","a.ac":["500 / epsilon_0 N/C"]}}],
 [
 {"i":53549,"m":217,"set":{"q":"How many vibrational modes are present in the linear molecule carbon suboxide, with formula C3O2?"}}],
 [
@@ -701,7 +701,7 @@
 [
 {"i":53555,"m":330,"set":{"q":"An object has an associated potential function given by U(x) = x^3 − 3x^2 . Which of the following types of equilibrium is this object in at x = 2?","a.t":"Stable"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":9080,"m":18,"set":{"a.t":"15"}},
+{"i":9080,"m":18,"set":{"a.t":"15","a.ac":["15 in","15 inches"]}},
 {"i":9081,"m":19,"set":{"c.X":"K^+","c.Y":"S^(2−)","c.Z":"Ca^(2+)","a.t":"S^(2−)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9082,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9083,"m":21,"set":{"q":"An unfair coin has a 2/3 chance of coming up heads, a 1/6 chance of landing on its side, and a 1/6 chance of coming up tails. Theenash flips the coin. He wins if it lands heads, loses if it lands tails, and reflips the coin if it lands on its side. What is the probability that Theenash wins?","a.t":"4/5"}},
@@ -710,8 +710,8 @@
 {"i":9086,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":15,"q":"Advai stumbles upon an exposed dike that formed from the intrusion of felsic magma into a limestone bed. If Advai starts at the center of the dike and walks outward, order the following three rocks in the order he would observe them: 1) Limestone; 2) Rhyolite; 3) Marble","a":true,"a.t":"2, 3, 1","pg":13},"order":["s","f","qt","n","q","a","pg"]},
 {"i":9087,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9088,"m":24,"set":{"a.ac":["wernicke's"]}},
-{"i":9089,"m":25,"set":{"a.t":"3"}},
-{"i":9090,"m":26,"set":{"a.t":"None"}},
+{"i":9089,"m":25,"set":{"a.t":"3","a.ac":["three terminals"]}},
+{"i":9090,"m":26,"set":{"a.t":"None","a.ac":["nothing"]}},
 {"i":9091,"m":27},
 {"i":9092,"m":28,"set":{"a.t":"1, 2, 3"}}],
 [

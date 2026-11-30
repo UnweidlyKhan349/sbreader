@@ -1,0 +1,5 @@
+[
+{"rl": "Finals 2", "r": 14, "u": "https://drive.google.com/file/d/1LTKPynFrJKq6wGnFL0yOVUbEssxr_Yf0/view","q":[
+{"i":97019,"s":"math","qt":"bonus","n":12,"f":"SA","q":"If f(x)+f(1-x)=x^2 for all real x, find the integral from 0 to 1 of f(x).","a":{"t":"1/6"},"x":"Setting x=0 and x=1 gives f(0)+f(1)=0 and =1, so no such function exists"}
+]}
+]

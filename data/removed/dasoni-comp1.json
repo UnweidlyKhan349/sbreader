@@ -7,5 +7,8 @@
 ]},
 {"rl": "DASONI Competitive DE1", "r": 4, "u": "https://lebot.djiang.xyz/packets/Dasoni%20Comp1/DASONI%20Competitive%20DE1.pdf","q":[
 {"i":5872,"s":"chem","f":"SA","qt":"bonus","n":20,"q":"Under isobaric conditions, and to the nearest 2 significant figures, calculate the amount of energy in Joules required to heat 1 mole of carbon tetrachloride gas initially at 600 K to 800 K.","a":{"t":"5,800 JOULES"},"pg":10,"x":"CCl4 gas Cp is about 100 J/mol K so heat is about 2 x 10^4 J, not 5,800 J"}
+]},
+{"rl": "DASONI Competitive DE2", "r": 5, "u": "https://lebot.djiang.xyz/packets/Dasoni%20Comp1/DASONI%20Competitive%20DE2.pdf","q":[
+{"i":5923,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"Name all of the following three isotopes that could form a Bose-Einstein condensate. 1) Rubidium-87 2) Helium-3 3) Sodium-23","a":{"t":"ALL"},"pg":13,"x":"He-3 atoms are fermions, so only Rb-87 and Na-23 can form a Bose-Einstein condensate"}
 ]}
 ]

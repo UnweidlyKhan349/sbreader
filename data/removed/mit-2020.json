@@ -5,6 +5,9 @@
 {"rl": "round6", "r": 6, "u": "https://lebot.djiang.xyz/packets/MIT-2020/round6.pdf","q":[
 {"i":14230,"s":"bio","f":"MC","qt":"bonus","n":5,"q":"An increase in which of the following parameters will decrease the maximum rate of an enzymatic reaction?","a":{"t":"K M","l":"X"},"c":{"W":"k cat","X":"K M","Y":"Substrate concentration","Z":"Enzyme concentration"},"pg":5,"x":"Km does not change Vmax and no choice decreases the maximum rate"}
 ]},
+{"rl": "round12", "r": 12, "u": "https://lebot.djiang.xyz/packets/MIT-2020/round12.pdf","q":[
+{"i":13981,"s":"phys","f":"MC","qt":"tossup","n":19,"q":"Tony stands on a train with rest length 30 meters moving at 1/2 c with respect to Joe and synchronizes two clocks at the front and back of the train. In Joe’s frame, which of the following statements is true of the readings on the clocks?","a":{"t":"The rear clock is 5 microseconds ahead of the front clock","l":"W"},"c":{"W":"The rear clock is 5 microseconds ahead of the front clock","X":"The rear clock is 5 microseconds behind the front clock","Y":"The rear clock is 5 nanoseconds ahead of the front clock","Z":"The rear clock is 5 nanoseconds behind the front clock"},"pg":16,"x":"Shift is gamma v L/c^2 = about 58 ns, so neither 5 microseconds nor 5 nanoseconds is correct"}
+]},
 {"rl": "round13", "r": 13, "u": "https://lebot.djiang.xyz/packets/MIT-2020/round13.pdf","q":[
 {"i":14028,"s":"chem","f":"SA","qt":"bonus","n":19,"q":"By name or number, identify all of the following three statements that are true about hyperconjugation in the tertbutyl radical: 1) An increase in carbon-carbon bond order is observed 2) The unpaired electron is slightly delocalized across the other three carbon atoms 3) The unpaired electron is stabilized by hyperconjugation","a":{"t":"1 and 2"},"pg":17,"x":"Statement 3 (hyperconjugation stabilizes the radical) is plainly true yet the key excludes it, so the key is unreliable"}
 ]}

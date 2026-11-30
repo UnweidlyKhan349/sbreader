@@ -136,7 +136,7 @@
 {"i":45326,"m":40,"set":{"q":"Avnith and Aaryan are trying to locate extrusive rocks around them for their last Geosystems project. By name or number, identify all of the following 3 rocks that are extrusive: 1. Granite 2. Diorite 3. Gabbro","a.ac":["no rocks"]}},
 {"i":45327,"m":41,"set":{"q":"Rishabh the deep-sea diver is lost and has now swam himself into an ice shelf off the coast of Antarctica. By name or number, identify all of the following 3 locations Rishabh could swim to where the surface salinity of the ocean would be higher: 1. Tropic of Capricorn 2. Intertropical Convergence Zone 3. Tropic of Cancer"}},
 {"i":45328,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":86996,"m":43,"set":{"a.t":"(√2/6)π"}},
+{"i":86996,"m":43,"set":{"a.t":"(√2/6)π","a.ac":["pi/(3sqrt(2))"]}},
 {"i":45329,"m":44},
 {"i":45330,"m":45,"set":{"q":"Given identical and standard conditions, rank the following 3 thermodynamic processes in order of increasing work done by the gas: 1. Adiabatic expansion 2. Isobaric expansion 3. Isochoric expansion"}}],
 [
@@ -377,7 +377,7 @@
 {"i":45558,"m":3,"set":{"a.t":"2-bromobutane because the proton from HBr attacks the C-1 carbon, forming a more stable secondary carbocation at C-2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":45559,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":45560,"m":5,"set":{"q":"By name or number, arrange the following 3 thunderstorm-associated luminous events in order of increasing altitude: 1. Blue jets 2. Red sprites 3. ELVES"}},
-{"i":86971,"m":6,"set":{"q":"If f(x) = x cos(x), what is the value of f'(π/2)?","a.t":"−π/2"}},
+{"i":86971,"m":6,"set":{"q":"If f(x) = x cos(x), what is the value of f'(π/2)?","a.t":"−π/2","a.rj":["pi/2"]}},
 {"i":45561,"m":7,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":45562,"m":8},
 {"i":45563,"m":9},

@@ -12,6 +12,9 @@
 {"rl": "DBHSST round 5", "r": 5, "u": "https://lebot.djiang.xyz/packets/Deadbird%20Invitational/DBHSST%20round%205.pdf","q":[
 {"i":7190,"s":"math","f":"MC","qt":"tossup","n":2,"q":"Which of the following triplets does NOT form an acute triangle?","a":{"t":"8, 11, 15","l":"X"},"c":{"W":"7, 8, 11","X":"8, 11, 15","Y":"10, 15, 17","Z":"11, 12, 16"},"pg":1,"x":"Both 7,8,11 (49+64<121) and 8,11,15 (64+121<225) are obtuse so two choices fit"}
 ]},
+{"rl": "DBHSST round 8", "r": 8, "u": "https://lebot.djiang.xyz/packets/Deadbird%20Invitational/DBHSST%20round%208.pdf","q":[
+{"i":7345,"s":"phys","f":"SA","qt":"tossup","n":12,"q":"Scientists at Idaho National Laboratory are studying the origins of the universe. Which two fundamental forces are thought to have split from each other last during the grand unification epoch?","a":{"t":"ELECTROMAGNETISM AND WEAK FORCE","ac":["ELECTROMAGNETISM AND WEAK NUCLEAR FORCE"]},"pg":6,"x":"The grand unification epoch ends when the strong force splits from the electroweak force; electromagnetism and weak split later"}
+]},
 {"rl": "DBHSST tiebreaks_replacement questions", "r": null, "u": "https://lebot.djiang.xyz/packets/Deadbird%20Invitational/DBHSST%20tiebreaks_replacement%20questions.pdf","q":[
 {"i":7387,"s":"math","f":"SA","qt":"tossup","n":10,"q":"What is the polar form of the point with rectangular coordinates (2, 2 root 3)?","a":{"t":"(ACCEPT","ac":["4, 30 degrees","4, pi/6"]},"x":"Unreadable after conversion (the formatting pass)"}
 ]}

@@ -297,7 +297,7 @@
 {"i":20699,"m":16,"set":{"a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":20700,"m":17,"set":{"a.ac":["forbes bands"]}},
 {"i":20701,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":85891,"m":19,"set":{"q":"What is the curl of the function f(x, y, z) = (xy, yz, z^2)?"}},
+{"i":85891,"m":19,"set":{"q":"What is the curl of the function f(x, y, z) = (xy, yz, z^2)?","a.ac":["-y i - x k"]}},
 {"i":20702,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":20703,"m":21},
 {"i":20704,"m":22,"set":{"s":"chem"}},

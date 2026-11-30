@@ -527,7 +527,7 @@
 {"i":71017,"s":"phys","f":"SA","qt":"tossup","n":11,"q":"A lubricated cantaloupe starts at rest and slides across a floor, experiencing an acceleration, in meters per second squared, of 2t at time t. How far, in meters, does the cantaloupe travel between time t equals 0 and t equals 3?","a":{"t":"9"}},
 {"i":71018,"s":"ess","f":"MC","qt":"bonus","n":18,"q":"Davidson HS B Team members are studying the object ESO 577-24. In the center of this object lies a white dwarf, the only remnant after a red giant ejects its outer layers. ESO 577-24 is an example of what type of object?","a":{"t":"Planetary nebula","l":"W"},"c":{"W":"Planetary nebula","X":"Herbig Haro Object","Y":"Supernova remnant","Z":"Absorption nebula"}}]},
 {"rl":"DASONI Standard RR2","r":2,"u":"https://speriphery.com/query","q":[
-{"i":85481,"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is (1+i)^6?","a":{"t":"-8i"}}]},
+{"i":85481,"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is (1+i)^6?","a":{"t":"-8i","ac":["0-8i"]}}]},
 {"rl":"DASONI Standard DE1","r":4,"u":"https://speriphery.com/query","q":[
 {"i":85490,"s":"math","f":"SA","qt":"tossup","n":null,"q":"What is ∫ sec x tan x?","a":{"t":"sec x + C","rj":["SECANT OF X"]}}]},
 {"rl":"DASONI Standard DE2","r":5,"u":"https://speriphery.com/query","q":[

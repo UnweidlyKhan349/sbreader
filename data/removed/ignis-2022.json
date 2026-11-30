@@ -40,5 +40,14 @@
 ]},
 {"rl": "Ignis_DE8", "r": 8,"q":[
 {"i":70648,"s":"math","f":"SA","qt":"bonus","n":20,"q":"What is the remainder when 2^2023 is divided by 17?","a":{"t":"9"},"x":"Also asked in this set, where it is played (question 10602)"}
+]},
+{"rl": "Ignis_DE6", "r": 11, "u": "https://lebot.djiang.xyz/packets/IGNIS%202022/Ignis_DE6.pdf","q":[
+{"i":10514,"s":"phys","f":"SA","qt":"bonus","n":24,"q":"What is the intensity of a light beam with a Poynting vector given by 4 cos^2(x) sin^2(x) x̂?","a":{"t":"1"},"pg":25,"x":"Intensity is the average of sin^2(2x), which is 1/2"}
+]},
+{"rl": "Ignis_DE8", "r": 13, "u": "https://lebot.djiang.xyz/packets/IGNIS%202022/Ignis_DE8.pdf","q":[
+{"i":10574,"s":"phys","f":"MC","qt":"bonus","n":6,"q":"A particle moving at 0.5c has its kinetic energy measured by a student. However, the student forgets to factor in relativistic effects. How many times greater would the kinetic energy have been if the student had not forgotten relativistic effects?","a":{"t":"16√3/3","l":"W"},"c":{"W":"16√3/3","X":"32√3/3","Y":"16√5/5","Z":"32√5/5"},"pg":7,"x":"Key 16sqrt(3)/3 is total energy over classical KE; the true kinetic energy ratio is about 1.24, which is not a choice"}
+]},
+{"rl": "Ignis_DE9", "r": 14, "u": "https://lebot.djiang.xyz/packets/IGNIS%202022/Ignis_DE9.pdf","q":[
+{"i":10646,"s":"phys","f":"SA","qt":"bonus","n":18,"q":"A four kilogram ball of radius 0.25 meters is attached to one end of a string, while the other end of the string is connected to the top of a five meter pole. What is the moment of inertia of the ball about the pole, in kilogram meters squared?","a":{"t":"1.1"},"pg":19,"x":"The string length (distance of the ball from the pole) is not given, so the moment of inertia cannot be found"}
 ]}
 ]

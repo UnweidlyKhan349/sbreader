@@ -1,15 +1,22 @@
 [
 {"rl": "Copy of Copy of NATS—1", "r": 1, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20NATS%E2%80%941.pdf","q":[
+{"i":1530,"s":"phys","f":"SA","qt":"bonus","n":9,"q":"A capacitor with a voltage of - sin(n) and a capacitor with a voltage of sin(- n)/(n - 1) are connected in series. What is the limit of the capacitance of the circuit as n approaches 0?","a":{"t":"1"},"pg":5,"x":"Voltages are given but capacitance is asked, so the question cannot be answered"},
 {"i":1533,"s":"ess","f":"MC","qt":"tossup","n":11,"q":"About how massive, in solar masses, is the smallest known black hole to date?","a":{"t":"5","l":"Y"},"c":{"W":"0.08","X":"1.4","Y":"5","Z":"4 million"},"pg":6,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "Copy of Copy of RR—3", "r": 3, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20RR%E2%80%943.pdf","q":[
 {"i":1807,"s":"chem","f":"MC","qt":"tossup","n":20,"q":"Which of the following has the highest metallic character?","a":{"t":"Barium","l":"Z"},"c":{"W":"Calcium","X":"Rubidium","Y":"Strontium","Z":"Barium"},"pg":8,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Copy of Copy of NATS—4", "r": 4, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20NATS%E2%80%944.pdf","q":[
+{"i":1647,"s":"phys","f":"MC","qt":"bonus","n":3,"q":"Which of the following are always conserved in particle physics 1) intrinsic spin; 2) lepton number; 3) baryon number; 4) charge; 5) strangeness?","a":{"t":"All","l":"Z"},"c":{"W":"2, 3, 4, 5","X":"1, 3, 5","Y":"1, 2, 3, 4","Z":"All"},"pg":3,"x":"Spin and strangeness are not always conserved, so no choice is right"}
 ]},
 {"rl": "Copy of Copy of RR—4", "r": 4, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20RR%E2%80%944.pdf","q":[
 {"i":1830,"s":"chem","f":"MC","qt":"bonus","n":8,"q":"Which of the following is not an electron configuration of one of the elements in the periodic table?","a":{"t":"[Xe] 5s^2 4d^5","l":"W"},"c":{"W":"[Xe] 5s^2 4d^5","X":"[Ar] 4s^2 3d^10 4p^4","Y":"[Ra] 7s^1","Z":"[He] 2s^2 2p^5"},"pg":5,"x":"Both [Xe] 5s^2 4d^5 and [Ra] 7s^1 are invalid configurations, so two choices are correct"}
 ]},
 {"rl": "Copy of Copy of DE—1", "r": 5, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%941.pdf","q":[
 {"i":124948,"qt":"bonus","n":24,"s":"chem","f":"MC","q":"For which of the following titrations will phenolphthalein be an appropriate choice of indicator?","c":{"W":"HCl and NaOH","X":"NaOH and acetic acid","Y":"HCl and sodium acetate","Z":"NaOH and H2SO4"},"a":{"t":"NaOH and acetic acid","l":"X"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Copy of Copy of DE—3", "r": 7, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%943.pdf","q":[
+{"i":1234,"s":"phys","f":"MC","qt":"bonus","n":15,"q":"A block of wood floats at a certain level in a pail of water in a stationary elevator. Which of the following is not true about the block?","a":{"t":"It would float higher in the water if the elevator began to move at a constant speed upward","l":"Z"},"c":{"W":"It would sink lower in the water if the elevator accelerated upward","X":"It would float higher in the water if the elevator accelerated downward","Y":"It is acted on by a force equal and opposite to the weight of the displaced water","Z":"It would float higher in the water if the elevator began to move at a constant speed upward"},"pg":8,"x":"Floating depth is independent of g so W, X and Z are all untrue"}
 ]},
 {"rl": "Copy of Copy of DE—4", "r": 8, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%944.pdf","q":[
 {"i":1270,"s":"ess","f":"SA","qt":"tossup","n":11,"q":"What is the term for hard, densely compacted sand that has built up over time?","a":{"t":"LOESS"},"pg":6,"x":"Loess is wind-blown silt, not hard compacted sand; no clear answer"}
@@ -19,6 +26,12 @@
 ]},
 {"rl": "Copy of Copy of DE—5", "r": 9, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%945.pdf","q":[
 {"i":1306,"s":"chem","f":"MC","qt":"tossup","n":6,"q":"Which of the following is an emission of E10 fuel?","a":{"t":"Ozone","l":"Y"},"c":{"W":"Carbon Dioxide","X":"Ethane","Y":"Ozone","Z":"Methane"},"pg":3,"x":"CO2 is clearly an emission of E10 too, and ozone is formed rather than emitted"}
+]},
+{"rl": "Copy of Copy of DE—6", "r": 10, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%946.pdf","q":[
+{"i":1365,"s":"phys","f":"SA","qt":"bonus","n":15,"q":"What is the magnetic force on a point charge of 3 C moving at an angle of 30 degrees to a magnetic field of 60 Teslas?","a":{"t":"90"},"pg":7,"x":"Speed of the charge is not given so the force cannot be found"}
+]},
+{"rl": "Copy of Copy of DE—7", "r": 11, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%947.pdf","q":[
+{"i":1408,"s":"phys","f":"SA","qt":"bonus","n":15,"q":"Find the rotational kinetic energy of a rod with uniform mass density with mass 12 kg and radius 2 m spinning with an angular velocity of 5 Hz.","a":{"t":"50"},"pg":7,"x":"Question gives radius and Hz but key 50 only fits a 2 m rod at 5 rad/s"}
 ]},
 {"rl": "Copy of Copy of DE—8", "r": 12, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%948.pdf","q":[
 {"i":1445,"s":"ess","f":"SA","qt":"tossup","n":11,"q":"What are the two main types of local metamorphism caused by an igneous intrusion?","a":{"t":"CONTACT AND THERMAL"},"pg":5,"x":"Contact and thermal metamorphism are the same thing so the key is not two distinct types"}

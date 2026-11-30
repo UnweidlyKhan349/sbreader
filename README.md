@@ -12,14 +12,14 @@ Created by **Henry Lu** ([UnweidlyKhan349](https://github.com/UnweidlyKhan349) o
 
 Under the hood it's a static site (a searchable question database, a solo buzzer trainer, a peer-to-peer multiplayer mode, and starred questions kept per device) written in plain HTML/CSS/JS, with no build step, JavaScript framework or server of its own to run, so it can be deployed straight to GitHub Pages or any static host. The optional extras use a [Supabase](https://supabase.com) project: accounts, the Multiplayer room list and relay, and question reports, through the database schema in `supabase/schema.sql`, plus one small Edge Function that hands out TURN logins for Multiplayer (`supabase/functions/turn-credentials`). Without a project everything else still works. Its look follows [QB Reader](https://www.qbreader.org/), the quizbowl reader: Bootstrap 5.3's stylesheet (a copy of 5.3.8 served by the site itself, `css/bootstrap.min.css`) with Light, Night and Auto themes.
 
-**Current question bank: 107,735 questions from 115 sets** (58,318 tossups / 49,417 bonuses; 66,251 short answer / 41,484 multiple choice), including **601 visual questions** whose figures (607 images) are shown with the question. Every question links to where it's published, and 63,115 of those links open the packet at the question's page or line.
+**Current question bank: 107,706 questions from 115 sets** (58,308 tossups / 49,398 bonuses; 66,235 short answer / 41,471 multiple choice), including **601 visual questions** whose figures (607 images) are shown with the question. Every question links to where it's published, and 63,087 of those links open the packet at the question's page or line.
 
 | Subject | Questions |
 |---|---|
 | Biology | 23,583 |
 | Earth & Space | 22,567 |
-| Physics | 21,146 |
-| Math | 17,205 |
+| Physics | 21,118 |
+| Math | 17,204 |
 | Chemistry | 20,279 |
 | Energy | 2,955 |
 

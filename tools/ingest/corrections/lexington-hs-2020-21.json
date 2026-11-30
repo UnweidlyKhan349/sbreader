@@ -395,7 +395,7 @@
 {"i":55700,"m":13,"set":{"f":"SA"}},
 {"i":55701,"m":14,"set":{"a.ac":["emission nebula, dark nebula, reflection nebula"]}},
 {"i":55702,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":96056,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":9,"q":"Evaluate the definite integral from 0 to π/3 of sec x dx.","a":true,"a.t":"ln(2 + √3)","pg":8},"order":["s","f","qt","n","q","a","pg"]},
+{"i":96056,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":9,"q":"Evaluate the definite integral from 0 to π/3 of sec x dx.","a":true,"a.t":"ln(2 + √3)","a.ac":["ln(2+root 3)"],"pg":8},"order":["s","f","qt","n","q","a","pg"]},
 {"i":55705,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55706,"m":19,"set":{"a.ac":["ginkgo"]},"sub":{"a":["t","ac","rj"]}},
 {"i":55707,"m":20},

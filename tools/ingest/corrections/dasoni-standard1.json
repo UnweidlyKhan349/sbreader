@@ -527,7 +527,7 @@
 {"i":71017,"m":20},
 {"i":71018,"m":35,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":85481,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is (1+i)^6?","a":true,"a.t":"-8i"},"order":["s","f","qt","n","q","a"]}],
+{"i":85481,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is (1+i)^6?","a":true,"a.t":"-8i","a.ac":["0-8i"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":85490,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":null,"q":"What is ∫ sec x tan x?","a":true,"a.t":"sec x + C","a.rj":["SECANT OF X"]},"order":["s","f","qt","n","q","a"]}],
 [

@@ -739,7 +739,7 @@
 {"i":69026,"s":"bio","f":"MC","qt":"bonus","n":20,"q":"Which of the following is closest to the ratio of glucose consumed of a glucose-fed yeast in an anaerobic environment to a glucose-fed yeast in an aerobic environment in order for it to produce the same amount of ATP?","a":{"t":"16","l":"W"},"c":{"W":"16","X":"10","Y":"6","Z":"4"}},
 {"i":71539,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"In alcohol fermentation in cells, what molecule is reduced by NADH to form ethanol?","a":{"t":"ACETALDEHYDE"}}]},
 {"rl":"RR9 (1)","r":9,"u":"https://lebot.djiang.xyz/packets/NSBA1/RR9%20%281%29.pdf","q":[
-{"i":85892,"s":"math","f":"SA","qt":"bonus","n":21,"q":"The graph of x^2 − 3xy + y^2 = 0 consists of two intersecting lines. What is the slope of the steeper line?","a":{"t":"(3 + √5)/2","ac":["3 PLUS ROOT 5 ALL OVER 2"]},"pg":9}]},
+{"i":85892,"s":"math","f":"SA","qt":"bonus","n":21,"q":"The graph of x^2 − 3xy + y^2 = 0 consists of two intersecting lines. What is the slope of the steeper line?","a":{"t":"(3 + √5)/2","ac":["3 PLUS ROOT 5 ALL OVER 2","(3+root 5)/2"]},"pg":9}]},
 {"rl":"RR5 (1)","r":5,"u":"https://lebot.djiang.xyz/packets/NSBA1/RR5%20%281%29.pdf","q":[
 {"i":85970,"s":"bio","f":"SA","qt":"tossup","n":6,"q":"Researchers at Los Alamos National Lab are studying biphasic sleep models and the effects on abnormal circadian rhythms. In the hypothalamus, what part of the brain is responsible for the regulation of our circadian rhythms?","a":{"t":"SUPRACHIASMATIC NUCLEUS","ac":["SCN","suprachiasmatic nucleus of the hypothalamus"]},"pg":3}]},
 {"rl":"RR8","r":8,"u":"https://lebot.djiang.xyz/packets/NSBA1/RR8.pdf","q":[

@@ -4,8 +4,7 @@
 {"i":3087,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3088,"m":2},
 {"i":3089,"m":3,"set":{"q":"According to VSEPR Theory, Identify ALL of the following that have at least 1 d-orbital in its hybridization: I. Sulfur Tetrafluoride II. Chlorine Trifluoride III. Phosphorus Pentachloride"}},
-{"i":3090,"m":4},
-{"i":3091,"m":5},
+{"i":3091,"m":5,"set":{"a.ac":["140 km/s"]}},
 {"i":3092,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":4,"q":"Rank the following 3 metamorphic rocks in terms of INCREASING Grade of Metamorphism: I. Slate II. Gneiss III. Marble","a":true,"a.t":"I, III, II","pg":2},"order":["s","f","qt","n","q","a","pg"]},
 {"i":3093,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":4,"q":"Which of the following metamorphic facies is MOST likely associated with subduction zones?","c":true,"c.W":"Greenschist","c.X":"Egolite","c.Y":"Zeolite","c.Z":"Blueschist","a":true,"a.t":"Blueschist","a.l":"Z","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":3094,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -58,13 +57,13 @@
 {"i":3140,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3141,"m":9},
 {"i":3142,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":6,"q":"Researchers at Ames Laboratory are studying the applications of high entropy alloys. Which of the following is NOT a property high entropy alloys usually possess that would make them desirable?","c":true,"c.W":"They are usually made up of only two elements","c.X":"They are usually oxidation resistant","c.Y":"They are usually highly ductile","c.Z":"They have high fracture resistance","a":true,"a.t":"They are usually made up of only two elements","a.l":"W","pg":4},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":3143,"m":10,"set":{"s":"phys"}},
+{"i":3143,"m":10,"set":{"s":"phys","a.ac":["graviton, spin 2"]}},
 {"i":3144,"m":11},
 {"i":3145,"m":12,"set":{"a.t":"I ONLY"}},
 {"i":3146,"m":13,"set":{"f":"MC","q":"For an endothermic reaction to be spontaneous under standard conditions at constant pressure at some pressure T, which of the following statements must be true.","c":true,"c.W":"The entropy change must be NEGATIVE and GREATER than-Delta H/T","c.X":"The entropy change must be NEGATIVE and LESS than-Delta H/T","c.Y":"The entropy change must be POSITIVE and GREATER than Delta H/T","c.Z":"The entropy change must be POSITIVE and LESS than Delta H/T","a.t":"The entropy change must be POSITIVE and GREATER than Delta H/T","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":86742,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":8,"q":"Shown below is a graph of forwards and reverse rates of a reaction as a function of time. At time t, a catalyst is added to the system, and the forward reaction rate proceeds as indicated by the solid curve. Which of the following curves best indicates how the reverse reaction rate changes over time?","c":true,"c.W":"Curve A","c.X":"Curve B","c.Y":"Curve C","c.Z":"Curve D","a":true,"a.t":"Curve A","a.l":"W","pg":5,"im":[{"f":"csbl/86742.webp","w":1092,"h":468}]},"order":["s","f","qt","n","q","a","c","im","pg"]},
 {"i":3148,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3149,"m":16,"set":{"q":"What is the rotational inertia of a thin rod about a pivot 1/3 of the distance from the end, with uniform mass density?","a.t":"ML^2/9"}},
+{"i":3149,"m":16,"set":{"q":"What is the rotational inertia of a thin rod about a pivot 1/3 of the distance from the end, with uniform mass density?","a.t":"ML^2/9","a.ac":["1/9 ML^2","(1/9)ML^2"]}},
 {"i":3150,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3151,"m":18,"set":{"q":"What is the name for patterns found in the cross section of iron meteorites when they are opened up?"}},
 {"i":3152,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -75,7 +74,6 @@
 {"i":3158,"m":25,"set":{"c.Z":"2-Methyl-2-Propanol"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3159,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3160,"m":27},
-{"i":3161,"m":28,"set":{"a.t":"√3/2"}},
 {"i":3162,"m":29,"set":{"a.ac":["stellar occultation"]}},
 {"i":3163,"m":30},
 {"i":3164,"m":31,"set":{"q":"If the integral from 1 to 4 of f(x) dx = 29, then what is the definite integral from 1 to 4 of (f(x) - 5) dx"}},
@@ -112,8 +110,8 @@
 {"i":3193,"m":13,"set":{"c.W":"50 g ethylene glycol, HOCH2CH2OH","c.X":"50 g hydroxyacetic acid, HOCH2COOH","c.Y":"50 g glycerol, HOCH2CHOHCH2OH"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3225,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":8,"q":"Amy has forgotten her phone password, which consists of four digits, each from 0-9. If she knows that it includes two 1’s, one 6, and one other distinct digit, what is the maximum number of passwords she would need to check to unlock her phone?","a":true,"a.t":"96","pg":14},"order":["s","f","qt","n","q","a","pg"]},
 {"i":3194,"m":14,"set":{"q":"An engineer designs a step-down transformer to convert 800 volts-RMS down to 20 volts-RMS. If the primary winding has 600 turns, how many turns are required on the secondary winding?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3195,"m":15},
-{"i":3196,"m":16,"set":{"s":"phys"}},
+{"i":3195,"m":15,"set":{"a.ac":["forbidden gap","energy gap"]}},
+{"i":3196,"m":16,"set":{"s":"phys","a.ac":["Einstein's equivalence principle"]}},
 {"i":3197,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3198,"m":18,"set":{"q":"Arin has taken his science bowl team to a restaurant, which has 5 members including himself. What is the number of meals that the restaurant must serve so that if a coach came along, the number of combinations of meals that the table could order, with the caveat that each person orders a different meal, would NOT change?"}},
 {"i":3199,"m":19,"set":{"q":"What is the cross product of the vectors i + j + k and j?","a.t":"−i + k","a.ac":["-1i + 0j + 1k","-1i + 1k"]}},
@@ -138,7 +136,7 @@
 {"i":3215,"m":33,"set":{"c.Y":"Potassium Nitrate","a.t":"Potassium Nitrate"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3216,"m":34,"set":{"q":"How many sigma and pi bonds, respectively are present in the allene H2CCCH2?","a.ac":["6, 2"],"a.rj":["2, 6"]}},
 {"i":3217,"m":35},
-{"i":3218,"m":36},
+{"i":3218,"m":36,"set":{"a.ac":["majorana particle"]}},
 {"i":3219,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3220,"m":38},
 {"i":3221,"m":39},
@@ -174,7 +172,7 @@
 {"i":3252,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3253,"m":26},
 {"i":3254,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3255,"m":28},
+{"i":3255,"m":28,"set":{"a.ac":["uncertainty principle"]}},
 {"i":3256,"m":29},
 {"i":3257,"m":30},
 {"i":3258,"m":31},
@@ -187,7 +185,7 @@
 [
 {"i":69481,"m":39,"set":{"q":"A box of mass 20 kg is being pulled on the ground with coefficient of kinetic friction μ = 0.5. Assuming the angle of the applied force is 0° and g = 10 m/s^2, what is the force of friction acting on the box?","c":true,"c.W":"50 N","c.X":"100 N","c.Y":"200 N","c.Z":"400 N","a.t":"100 N","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":3266,"m":40,"set":{"a.t":"F = 40t"}},
+{"i":3266,"m":40,"set":{"a.t":"F = 40t","a.ac":["f(t) = 40t","40t newtons"]}},
 {"i":3267,"m":41},
 {"i":3268,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
@@ -212,7 +210,7 @@
 {"i":3282,"m":13},
 {"i":3283,"m":14},
 {"i":3284,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3285,"m":16,"set":{"q":"What is the acceleration in the x-direction of a projectile launched at an angle of 30° with initial velocity 20 m/s?"}},
+{"i":3285,"m":16,"set":{"q":"What is the acceleration in the x-direction of a projectile launched at an angle of 30° with initial velocity 20 m/s?","a.ac":["0 m/s^2"]}},
 {"i":3286,"m":17,"set":{"q":"A projectile is launched off the ground at a 45 degree angle with initial velocity 15 m/s. Assuming g = 10 m/s^2, how far does it travel horizontally?"}},
 {"i":3287,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":10,"q":"The Chandrasekhar Limit is the Upper Limit for the mass of which of the following?","c":true,"c.W":"Neutron Star","c.X":"Main Sequence Star","c.Y":"Brown Dwarf","c.Z":"White Dwarf","a":true,"a.t":"White Dwarf","a.l":"Z","pg":5},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
@@ -231,7 +229,7 @@
 {"i":3293,"m":26},
 {"i":3294,"m":27},
 {"i":3295,"m":28},
-{"i":3296,"m":29},
+{"i":3296,"m":29,"set":{"a.ac":["0 m"]}},
 {"i":3297,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3298,"m":31,"set":{"a.ac":["EX: LATERAL, MEDIAL"],"a.rj":["OUTWASH PLAIN"]}},
 {"i":3299,"m":32},
@@ -283,13 +281,13 @@
 {"i":3329,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":11,"q":"Kyle rolls two fair 6-sided dice. What is the probability that the sum of the two upward faces is divisible by three?","a":true,"a.t":"1/3","pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":3330,"m":19,"set":{"a.t":"50/9"},"del":["a.ac"]},
 {"i":3331,"m":20,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3332,"m":21,"set":{"s":"phys"}},
+{"i":3332,"m":21,"set":{"s":"phys","a.ac":["HELIUM-4 NUCLEI","he-4"]}},
 {"i":3333,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3334,"m":23,"set":{"q":"The three proteins translated from the polycistronic lac operon mRNA are Thiogalactoside transacetylase, Lactose permease, and Beta-Galactosidase. Answer the following 2 questions about these 3 proteins: 1) Which of these three proteins is responsible for splitting lactose into monosaccharides? 2) What are the identities of the monosaccharides produced by the lactose metabolism?","a.t":"1) BETA-GALACTOSIDASE; 2) GALACTOSE AND GLUCOSE"}},
 {"i":3335,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3336,"m":25,"set":{"a.ac":["104/5, 20 4/5","20.8 amu"],"a.rj":["20 8/10"]}},
 {"i":3337,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3338,"m":27,"set":{"a.t":"2"}}],
+{"i":3338,"m":27}],
 [
 {"i":69497,"m":28,"set":{"c.Z":"When the moon is near one of the nodes of the sun’s orbit"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
@@ -393,15 +391,15 @@
 [
 {"i":69517,"m":3,"set":{"q":"Joy is trying to synthesize ammonia for her farm using the Haber Process: N2(g) + 3H2(g) −−> 2NH3(g) Given that the enthalpy change in this reaction is -92 kJ/mol, identify ALL of the following THREE changes that will result in an INCREASE in the formation of ammonia: I. Addition of Inert Helium II. Increasing Pressure III. Increasing Temperature"}}],
 [
-{"i":3389,"m":4},
-{"i":3390,"m":5,"set":{"q":"A particle travels through a one-dimensional conservative force field, from x = 0 to x = 2 meters. If the force F is defined by the equation F(x) = x^3 − 1, what is the change in potential energy of the particle?","a.t":"2 J"}},
+{"i":3389,"m":4,"set":{"a.ac":["zero"]}},
+{"i":3390,"m":5,"set":{"q":"A particle travels through a one-dimensional conservative force field, from x = 0 to x = 2 meters. If the force F is defined by the equation F(x) = x^3 − 1, what is the change in potential energy of the particle?"}},
 {"i":3391,"m":6,"set":{"a.ac":["ccd"]}}],
 [
 {"i":69518,"m":7,"set":{"c.W":"Volcanic islands form over MOVING mantle plumes, causing the lithosphere to be lifted, moving these islands AWAY from hot-spot volcanism","a.t":"Volcanic islands form over STATIONARY mantle plumes, causing the lithosphere to be lifted, moving these islands AWAY from hot-spot volcanism"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":3392,"m":8,"set":{"q":"What is log_3(7) × log_7(81)?"}},
 {"i":3393,"m":9,"set":{"q":"If log_4(32) = log_x(3125), what is x?"}},
-{"i":3394,"m":10,"set":{"s":"phys"}}],
+{"i":3394,"m":10,"set":{"s":"phys","a.ac":["hydrogen nuclei"]}}],
 [
 {"i":69521,"m":11,"set":{"s":"chem","f":"MC","q":"Scientists at LANL are also studying how radioisotopes can be used to combat drug-resistant microorganisms. They are testing this by using siderophores, which are also known as iron carriers, to convey a treatment particle to a pathogen. What radioisotope often replaces iron in the siderophore?","c":true,"c.W":"Uranium-238","c.X":"Technetium-99","c.Y":"Plutonium-240","c.Z":"Thorium-232","a.t":"Thorium-232","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
 [
@@ -444,7 +442,7 @@
 {"i":3417,"m":37,"set":{"a.t":"e^1000","a.ac":["exp(1000)"]}},
 {"i":3418,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":21,"q":"Identify ALL of the THREE following media with GREATER indices of refraction than water: I. Aqueous Sugar Solution II. Helium III. Glass","a":true,"a.t":"I and III","a.ac":["AQUEOUS SUGAR SOLUTION AND GLASS"],"pg":12},"order":["s","f","qt","n","q","a","pg"]},
 {"i":3419,"m":38,"set":{"q":"If a ray of light travels from air into water at an angle of incidence such that its sin is 2/3, to the nearest degree, what is the angle of refraction?"}},
-{"i":3420,"m":39,"set":{"s":"phys"}},
+{"i":3420,"m":39,"set":{"s":"phys","a.ac":["cerenkov radiation","cherenkov effect"]}},
 {"i":3421,"m":40,"set":{"q":"Joy the astronomer is back again! She is trying to determine the luminosity of a star that she just discovered. She determined that the radius is 700,000,000 m, and the temperature is 6,000 K. Assuming that the Stefan Boltzmann Constant is 5.67 × 10^-8 Watts per meter squared per Kelvin^4, which of the following is the best estimation of the star’s luminosity, in watts?","c.W":"4 × 10^13","c.X":"4 × 10^26","c.Y":"4 × 10^39","c.Z":"4 × 10^52","a.t":"4 × 10^26"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3422,"m":41,"set":{"pg":12}},
 {"i":3423,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
@@ -470,7 +468,7 @@
 [
 {"i":69532,"m":13,"set":{"q":"On a cubic unit cell, there are atoms on ALL of the corners, 4 of the faces, and in the center. How many atoms are contained within this unit cell?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":3438,"m":14},
+{"i":3438,"m":14,"set":{"a.ac":["net work","work done","work done by the engine"]}},
 {"i":3439,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3440,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":10,"q":"Rank the following 3 components of the Sun’s atmosphere in terms of INCREASING temperature: I. Chromosphere II. Corona III. Photosphere","a":true,"a.t":"III, I, II","pg":5},"order":["s","f","qt","n","q","a","pg"]},
 {"i":3441,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":10,"q":"Joy has just discovered 2 new planets: Thanksgivin and Christma. She observes that the period of Thanksgivin is X years and it’s semimajor axis is Y AU. She’s also determined that the period of Christma is 8X years, but she’s having trouble locating Christma. Based on this data, in terms of Y, what is the semimajor axis of Christma?","a":true,"a.t":"4Y","pg":6},"order":["s","f","qt","n","q","a","pg"]},
@@ -484,7 +482,7 @@
 {"i":69533,"m":22,"set":{"c.X":"Low Pressure and Low Temperature"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":3448,"m":23,"set":{"a.t":"IMFS AND VOLUME OF GAS","a.ac":["intermolecular forces and volume","attraction between molecules and molecular volume"]}},
-{"i":3449,"m":24},
+{"i":3449,"m":24,"set":{"a.ac":["nothing"]}},
 {"i":3450,"m":25}],
 [
 {"i":69534,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":16,"q":"What element is characterized by a doublet in its spectrum at 588 and 589 nanometers?","a":true,"a.t":"SODIUM"},"order":["s","f","qt","n","q","a"]}],
@@ -503,7 +501,7 @@
 [
 {"i":3457,"m":33},
 {"i":3458,"m":34},
-{"i":3459,"m":35}],
+{"i":3459,"m":35,"set":{"a.ac":["r^4","4th","fourth"]}}],
 [
 {"i":69537,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":22,"q":"Identify ALL of the following cycles that are Milankovitch cycles: I. Eccentricity II. Obliquity III. Precession","a":true,"a.t":"ALL"},"order":["s","f","qt","n","q","a"]}],
 [
@@ -530,8 +528,8 @@
 {"i":3474,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3475,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":8,"q":"Rank the following three acids in terms of increasing pKa: I. Sulfuric Acid II. Hydrobromic Acid III. Acetic Acid","a":true,"a.t":"2,1,3","a.ac":["HBr, H2SO4, acetic acid"],"pg":5},"order":["s","f","qt","n","q","a","pg"]},
 {"i":3476,"m":11,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3477,"m":12},
-{"i":3478,"m":13,"set":{"q":"Adrian is performing an experiment. He increased the temperature of an ideal gas from -73 degrees CELSIUS to 177 degrees CELSIUS. By what factor does the root mean square speed of the molecules in the gas change?"}},
+{"i":3477,"m":12,"set":{"a.ac":["re"]}},
+{"i":3478,"m":13,"set":{"q":"Adrian is performing an experiment. He increased the temperature of an ideal gas from -73 degrees CELSIUS to 177 degrees CELSIUS. By what factor does the root mean square speed of the molecules in the gas change?","a.ac":["3/2","1.5 times","1.5x"]}},
 {"i":3479,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":10,"q":"Which of the following methods of determining distances to celestial objects is useful for large distances?","c":true,"c.W":"Parallax","c.X":"Hubble’s law","c.Y":"Cepheid Variables","c.Z":"Radar ranging","a":true,"a.t":"Hubble’s law","a.l":"X","pg":6},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":3480,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":10,"q":"Which of the following is NOT true of stellar evolution and the HR diagram?","c":true,"c.W":"White dwarfs can be found in the lower left region of the HR diagram","c.X":"The sun falls on the main sequence track","c.Y":"The instability strip lies below the main sequence","c.Z":"The Hayashi track is a pre-main-sequence phase of stellar evolution","a":true,"a.t":"The instability strip lies below the main sequence","a.l":"Y","pg":6},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":124972,"m":14,"set":{"q":"According to the Rational Root Theorem, which of the following polynomials could have x = 4 as a root?","c.W":"x^2 + 6x + 25","c.X":"3x^2 + 4x + 6","c.Y":"4x^2 + 4x + 28","c.Z":"5x^2 + 15x + 30","a.t":"4x^2 + 4x + 28"},"del":["pg"],"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}},
@@ -542,7 +540,7 @@
 {"i":3485,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3486,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3487,"m":21,"set":{"a.ac":["NaCl, XeF6, CaCl2"]}},
-{"i":3488,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":15,"q":"What angle is the angle of incidence where a 90 degree angle is created between the reflected and refracted ray?","a":true,"a.t":"BREWSTER’S ANGLE","pg":9},"order":["s","f","qt","n","q","a","pg"]},
+{"i":3488,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":15,"q":"What angle is the angle of incidence where a 90 degree angle is created between the reflected and refracted ray?","a":true,"a.t":"BREWSTER’S ANGLE","a.ac":["polarizing angle"],"pg":9},"order":["s","f","qt","n","q","a","pg"]},
 {"i":3489,"m":22},
 {"i":3490,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":16,"q":"Who’s research led to the formation of the principle of superposition?","c":true,"c.W":"Steno","c.X":"Cuvier","c.Y":"Hutton","c.Z":"Ussher","a":true,"a.t":"Steno","a.l":"W","pg":9},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":3491,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":16,"q":"By name or number, identify all of the following statements that are TRUE about unconformities I. They represent extra time II. They represent missing time III. They represent periods of increased deposition IV. They represent periods of non-deposition","a":true,"a.t":"II and IV","pg":9},"order":["s","f","qt","n","q","a","pg"]},
