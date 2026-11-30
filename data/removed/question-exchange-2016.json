@@ -113,6 +113,9 @@
 {"rl": "Stuy Math", "r": null, "u": "https://scibowldb.com/tossup/5177","q":[
 {"i":95958,"s":"math","f":"SA","qt":"tossup","n":90,"q":"In Triangle ABC the angle bisector of A intersects BC at D. Given AB=9, AC=21, and DB=15, compute DC.","a":{"t":"35"},"x":"Sides 9 and 21 cannot meet BC = 15+35 = 50 so the triangle does not exist"}
 ]},
+{"rl": "Stuy Math", "r": null, "u": "https://scibowldb.com/bonus/5127","q":[
+{"i":123262,"qt":"tossup","n":92,"s":"math","f":"MC","q":"Given two attempts, what is the probability in a ratio of getting a multiple choice question correct, if there are 5 choices?","c":{"W":"1:3","X":"1:4","Y":"2:3","Z":"2:4"},"a":{"t":"2:3","l":"Y"},"x":"Also asked in Stuyvesant Question Bank, where it is played (question 99682)"}
+]},
 {"rl": "Stuy Physics", "r": null, "u": "https://scibowldb.com/bonus/5189","q":[
 {"i":96257,"s":"chem","f":"MC","qt":"bonus","n":18,"q":"According to Beer’s law:","c":{"W":"the energy of a photon of light is inversely proportional to its wavelength","X":"the concentration of a species that absorbs light can be measured by the amount of light absorbed","Y":"the energy of characteristic X-rays increases with increasing atomic number of the emitting element","Z":"excitation of the electrons in a molecule takes place on a shorter time scale than motion of the nuclei"},"a":{"t":"the concentration of a species that absorbs light can be measured by the amount of light absorbed","l":"X"},"x":"Also asked in NSB Regionals 2002 Set B, where it is played (question 88927)"}
 ]},

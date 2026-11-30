@@ -44,6 +44,9 @@
 {"rl": "Set 2 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-2/sample_questions_r8.pdf","q":[
 {"i":75826,"s":"energy","f":"MC","qt":"tossup","n":10,"q":"Which of the following is the most common cause of deaths in American women between the ages of 20 and 40?","a":{"t":"breast cancer","l":"X"},"c":{"W":"AIDS","X":"breast cancer","Y":"colon cancer","Z":"heart attacks"},"pg":5,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
+{"rl": "Set 3 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-8C-MS.pdf","q":[
+{"i":123513,"qt":"bonus","n":10,"s":"math","f":"SA","q":"Find the solution set of the following inequality: (–x + 3)/4 > –2/3","a":{"t":"x < 17/3"},"x":"Also asked in CSUB, where it is played (question 95019)"}
+]},
 {"rl": "Set 5 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round8.pdf","q":[
 {"i":77821,"s":"phys","f":"SA","qt":"bonus","n":16,"q":"In a second-class lever, where is the fulcrum located: 1) between the input and the output forces; 2) closer to the output force than the input force; or 3) closer to the input force than the output force?","a":{"t":"CLOSER TO THE OUTPUT FORCE THAN THE INPUT FORCE","ac":["2"]},"pg":8,"x":"The answer is an explanation, not a short answer"}
 ]},
@@ -56,6 +59,9 @@
 {"rl": "Set 7 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-7/MS_Round-9.pdf","q":[
 {"i":79441,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"How will the rate of movement of wind-driven sea ice with an uneven surface compare to the rate of movement of wind-driven sea ice with an even surface?","a":{"t":"SEA ICE WITH AN UNEVEN SURFACE WILL MOVE FASTER"},"pg":3,"x":"The answer is an explanation, not a short answer"}
 ]},
+{"rl": "Set 3 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-10C-MS.pdf","q":[
+{"i":123514,"qt":"bonus","n":13,"s":"math","f":"SA","q":"Express the following radical in its simplest radical form: -2√(80 a^2 b^4 c^3)","a":{"t":"-8ab^2 c√(5c)"},"x":"Also asked in NSB Regs, where it is played (question 73618)"}
+]},
 {"rl": "Set 9 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-9/RegionalMS_10A.pdf","q":[
 {"i":80963,"s":"energy","f":"SA","qt":"tossup","n":19,"q":"As of 2020, what state generated the most solar power in the United States?","a":{"t":"CALIFORNIA"},"pg":10,"x":"Dated: the answer has changed or may change"}
 ]},
@@ -65,8 +71,14 @@
 {"rl": "Set 11 · Round 11", "r": 11, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-set-11/MS_11A.pdf","q":[
 {"i":82522,"s":"energy","f":"MC","qt":"bonus","n":9,"q":"According to the American Wind Energy Association, wind energy is currently on pace to meet which of the following percentages of U.S. electricity production by 2020?","a":{"t":"10","l":"X"},"c":{"W":"5","X":"10","Y":"15","Z":"20"},"pg":5,"x":"Not science (trivia)"}
 ]},
+{"rl": "Set 8 · Round 11", "r": 11, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-11-A.pdf","q":[
+{"i":123516,"qt":"tossup","n":13,"s":"math","f":"SA","q":"If f(x) = x^n, then f^(n+1)(x) equals what?","a":{"t":"0"},"x":"Also asked in CSUB, where it is played (question 50370)"}
+]},
 {"rl": "Set 1 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round12.pdf","q":[
 {"i":75234,"s":"bio","f":"SA","qt":"bonus","n":19,"q":"Name all of the following 4 diseases for which effective vaccines are currently available: chicken pox; malaria; diphtheria; HIV","a":{"t":"CHICKEN POX; DIPHTHERIA"},"pg":10,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 3 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-12C-MS.pdf","q":[
+{"i":123515,"qt":"tossup","n":21,"s":"math","f":"SA","q":"Order the following 4 terms from largest to smallest: 1) 10^(11 × 12 × 13) 2) 11^(10 × 12 × 13) 3) 12^(10 × 11 × 13) 4) 13^(10 × 11 × 12)","a":{"t":"1,2,3,4"},"x":"Also asked in WSBT, where it is played (question 30967)"}
 ]},
 {"rl": "Set 5 · Round 13", "r": 13, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round13.pdf","q":[
 {"i":78052,"s":"bio","f":"SA","qt":"bonus","n":10,"q":"By name or number, identify all of the following five seafood choices that are currently being overfished or caught or farmed in ways that harm other marine life or the environment: 1) Atlantic cod, 2) squid, 3) red snapper, 4) farmed mussels, 5) wild oysters.","a":{"t":"ATLANTIC COD AND RED SNAPPER","ac":["1 AND 3"]},"pg":5,"x":"Dated: the answer has changed or may change"}

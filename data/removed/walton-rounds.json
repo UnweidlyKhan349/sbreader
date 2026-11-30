@@ -1,7 +1,16 @@
 [
+{"rl": "Copy of ROUND 1", "r": 1, "u": "https://lebot.djiang.xyz/packets/Walton%20Rounds/Copy%20of%20ROUND%201.pdf","q":[
+{"i":124930,"qt":"bonus","n":11,"s":"math","f":"SA","q":"What is the largest possible real domain of f(x) = ln(3x – 1)?","a":{"t":"x > 1/3","ac":["THE OPEN INTERVAL FROM 1/3 TO (POSITIVE) INFINITY"]},"x":"Also asked in NSB Regs, where it is played (question 60234)"}
+]},
 {"rl": "Copy of ROUND 3", "r": 3, "u": "https://lebot.djiang.xyz/packets/Walton%20Rounds/Copy%20of%20ROUND%203.pdf","q":[
 {"i":31672,"s":"energy","f":"SA","qt":"bonus","n":4,"q":"The Oak Ridge National Laboratory houses Summit, the most powerful of what kind of devices in the world?","a":{"t":"SUPERCOMPUTER"},"pg":3,"x":"Summit is no longer the most powerful supercomputer (Frontier and El Capitan surpassed it)"},
 {"i":31705,"s":"math","f":"SA","qt":"tossup","n":22,"q":"For a function with first coefficient a > 0 and with x - intercepts at -3, −1, 0, 5, and 7, which of the following domains contain points at which the second derivative of the function is positive? 1) from -3 to -1 2) from -1 to 0 3) from 0 to 5 4) from 5 to 7","a":{"t":"2 AND 4"},"pg":10,"x":"Only the x-intercepts are given; for the quintic with these roots the second derivative is positive somewhere in all four intervals"}
+]},
+{"rl": "Copy of ROUND 6", "r": 6, "u": "https://lebot.djiang.xyz/packets/Walton%20Rounds/Copy%20of%20ROUND%206.pdf","q":[
+{"i":124931,"qt":"tossup","n":3,"s":"chem","f":"SA","q":"What law states that the net enthalpy change of a reaction is independent of the number of steps the reaction occurs in?","a":{"t":"HESS’S LAW","ac":["law of constant heat summation"]},"x":"Also asked in Dasoni Standard1, where it is played (question 55045)"}
+]},
+{"rl": "Copy of ROUND 7", "r": 7, "u": "https://lebot.djiang.xyz/packets/Walton%20Rounds/Copy%20of%20ROUND%207.pdf","q":[
+{"i":124932,"qt":"bonus","n":4,"s":"math","f":"SA","q":"Considering the function f(x) = 3x^2 − 4x + 1, what is the average rate of change from x = 2 to x = 5?","a":{"t":"17"},"x":"Also asked in NSB Regs, where it is played (question 59418)"}
 ]},
 {"rl": "Copy of Round 8", "r": 8, "u": "https://lebot.djiang.xyz/packets/Walton%20Rounds/Copy%20of%20Round%208.pdf","q":[
 {"i":31941,"s":"bio","f":"MC","qt":"tossup","n":6,"q":"Which of the following amino acid changes will affect the structure of the protein the least?","a":{"t":"Replacing proline with arginine","l":"X"},"c":{"W":"Replacing glycine with alanine","X":"Replacing proline with arginine","Y":"Replacing phenylalanine with tryptophan","Z":"Replacing asparagine with glutamine"},"pg":3,"x":"Proline to arginine is a drastic change; several other choices are conservative so \"least\" has no single answer"}

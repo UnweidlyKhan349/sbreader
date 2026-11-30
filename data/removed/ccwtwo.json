@@ -7,5 +7,8 @@
 ]},
 {"rl": "Copy of Van Nuys Science Bowl_ CCTWO Questions", "r": null, "u": "https://lebot.djiang.xyz/packets/CCWTWO/Copy%20of%20Van%20Nuys%20Science%20Bowl_%20CCTWO%20Questions.pdf","q":[
 {"i":2981,"s":"chem","f":"MC","qt":"tossup","n":15,"q":"The equilibrium reaction, 2NO2 ⇌ N2O4, is occurring in a sealed container with a piston lid. If the piston is compressed to decrease pressure, which side of the reaction will be favored?","a":{"t":"Left","l":"W"},"c":{"W":"Left","X":"Right","Y":"Neither","Z":"It is impossible to predict"},"pg":7,"x":"Compressing a piston raises pressure, contradicting decrease pressure, so the key is not determinable"}
+]},
+{"rl": "FoothillCCWTWO (first draft)", "r": null, "u": "https://oly.mehvix.com/pdfs/scibowl/Winter%20%2B%20Summer%20Tournament/CCWTWO/First%20Drafts/FoothillCCWTWO.pdf","q":[
+{"i":123276,"qt":"tossup","n":12,"s":"math","f":"SA","q":"What function is the inverse of y = 3x + 4?","a":{"t":"y = (x − 4)/3"},"x":"Also asked in NSB Regs, where it is played (question 58139)"}
 ]}
 ]
