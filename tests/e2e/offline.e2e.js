@@ -85,8 +85,14 @@ test('after one visit, the whole site works offline', async () => {
   await page.goto(base + 'multiplayer', { waitUntil: 'load' });
   await page.waitForFunction(() => /offline/.test(document.getElementById('activeSummary').textContent), null, { timeout: 20000 });
 
-  // An address never saved (a built set page, or anything else).
+  // A static packet page never opened (the Set List links them on the
+  // deployed site): the saved packet page for it.
   await page.goto(base + 'sets/lost-3-hs/2', { waitUntil: 'load' });
+  assert.match(page.url(), /\/packet\?set=lost-3-hs&packet=2$/);
+  await page.waitForSelector('.packet-question', { timeout: 30000 });
+
+  // Any other address never saved.
+  await page.goto(base + 'no-such-page', { waitUntil: 'load' });
   assert.match(await page.title(), /Offline/);
   assert.match(await page.locator('h1').innerText(), /You're offline/);
 

@@ -15,7 +15,9 @@
      always current. The cached copy is used when the network fails
      (offline), or when it hasn't answered in 5 seconds (a connection that
      is up but not getting through). A page that was never saved opens
-     offline.html instead of the browser's error page.
+     offline.html instead of the browser's error page, except a static set
+     or packet page (sets/<slug>/...), which opens the saved set or packet
+     page for it.
    - The whole site is saved for offline use: every page, the scripts,
      stylesheets and libraries they load, and the question bank. That's
      done the first time the site is opened and again after each deploy
@@ -128,6 +130,21 @@ async function cachedPage(cache, url) {
   return cached(cache, url.href, { ignoreSearch: true });
 }
 
+// The deployed site's static set and packet pages (tools/build-pages.js,
+// /sets/<slug>/ and /sets/<slug>/<n>, which the Set List links to) aren't
+// saved ahead of time, one per packet; offline, one never opened goes to
+// the saved set or packet page for the same set, which shows the same
+// questions from the saved bank.
+async function savedShell(cache, url) {
+  const m = url.pathname.match(/\/sets\/([^/]+)\/(?:(\d+)(?:\.html)?|index\.html)?$/);
+  if (!m) return null;
+  const page = m[2] ? 'packet' : 'set';
+  const target = new URL(page, scopeUrl());
+  if (!(await cached(cache, target.href))) return null;
+  target.search = '?set=' + m[1] + (m[2] ? '&packet=' + m[2] : '');
+  return target.href;
+}
+
 async function networkFirst(event, request, url) {
   const cache = await openCache();
   const page = request.mode === 'navigate';
@@ -153,6 +170,8 @@ async function networkFirst(event, request, url) {
     const hit = await fromCache();
     if (hit) return hit;
     if (page) {
+      const shell = await savedShell(cache, url);
+      if (shell) return Response.redirect(shell, 302);
       const offline = await cached(cache, new URL('offline', scopeUrl()).href);
       if (offline) return offline;
     }

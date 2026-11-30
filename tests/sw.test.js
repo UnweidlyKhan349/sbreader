@@ -140,7 +140,7 @@ function offlineWorker(site = {}) {
     listeners.message({ data: { type: 'sb-save-offline', fresh }, waitUntil: (p) => waited.push(p) });
     await Promise.all(waited);
   };
-  return { cache, net, get, save };
+  return { cache, net, get, save, listeners };
 }
 
 test('the worker saves every page listed in PAGES, and PAGES lists every page', () => {
@@ -161,6 +161,25 @@ test('offline, a saved page opens under any query and as .html; an unsaved one o
   assert.strictEqual((await w.get(ORIGIN + '/sets/aves-2025/3', 'navigate')).body, 'offline page');
   // Not a page: no stand-in, the request fails as it would without a worker.
   assert.ok((await w.get(ORIGIN + '/data/img/x.png')).error);
+});
+
+// The Set List links the deployed site's static set pages (sets/<slug>/),
+// which aren't saved ahead of time: offline, one never opened goes to the
+// saved set or packet page instead of "You're offline".
+test('offline, a static set or packet page never opened goes to the saved set or packet page', async () => {
+  const w = offlineWorker({ [ORIGIN + '/set']: 'set page', [ORIGIN + '/packet']: 'packet page', [ORIGIN + '/sets/lost-3-hs/']: 'static set', [ORIGIN + '/offline']: 'offline page' });
+  for (const p of ['/set', '/packet', '/sets/lost-3-hs/', '/offline']) await w.get(ORIGIN + p, 'navigate');
+  w.net.offline = true;
+  assert.strictEqual((await w.get(ORIGIN + '/sets/lost-3-hs/', 'navigate')).body, 'static set', 'one already opened is its own saved copy');
+  const redirect = async (p) => {
+    let res;
+    w.listeners.fetch({ request: { method: 'GET', url: ORIGIN + p, mode: 'navigate' }, respondWith: (r) => { res = r; }, waitUntil() {} });
+    res = await res;
+    return [res.status, res.headers.get('location')];
+  };
+  assert.deepStrictEqual(await redirect('/sets/aves-2025/'), [302, ORIGIN + '/set?set=aves-2025']);
+  assert.deepStrictEqual(await redirect('/sets/aves-2025/3'), [302, ORIGIN + '/packet?set=aves-2025&packet=3']);
+  assert.deepStrictEqual(await redirect('/sets/aves-2025/3.html'), [302, ORIGIN + '/packet?set=aves-2025&packet=3']);
 });
 
 test('a connection that never answers gets the saved copy', async () => {

@@ -127,6 +127,15 @@ function build(outDir) {
       pages++;
     });
   }
+  // The Set List in the same copy links each set to its page here
+  // (set-list.html reads data-set-pages).
+  const setList = path.join(outDir, 'set-list.html');
+  if (fs.existsSync(setList)) {
+    const html = fs.readFileSync(setList, 'utf8');
+    const marked = html.replace('id="set-metadata-list"', 'id="set-metadata-list" data-set-pages="static"');
+    if (marked === html) throw new Error('#set-metadata-list not found in set-list.html');
+    fs.writeFileSync(setList, marked);
+  }
   // The sitemap: the main pages (from the repo's sitemap.xml), then these.
   const base = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
   const today = new Date().toISOString().slice(0, 10);

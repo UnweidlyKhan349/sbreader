@@ -107,6 +107,7 @@
     const KINDS = { tournament: 'Tournament', practice: 'Practice set', other: 'Other competition' };
     const body = document.getElementById('set-metadata-list');
     const search = document.getElementById('set-name-search');
+    const staticPages = body.dataset.setPages === 'static';
     const headers = [...document.querySelectorAll('th[data-sort]')];
     let rows = [];
     let sortKey = null;
@@ -129,8 +130,12 @@
         const tr = body.insertRow(-1);
         tr.classList.toggle('d-none', !matches(t));
         const a = document.createElement('a');
-        // As on QB Reader, a set opens its own page listing its packets.
-        a.href = 'set?set=' + encodeURIComponent(t.slug);
+        // As on QB Reader, a set opens its own page listing its packets: on
+        // the deployed site its static copy, the address search engines
+        // know (sets/<slug>/, built by tools/build-pages.js, which marks
+        // this table data-set-pages="static"); elsewhere (a local copy has
+        // no static pages) set?set=<slug>.
+        a.href = staticPages ? `sets/${encodeURIComponent(t.slug)}/` : 'set?set=' + encodeURIComponent(t.slug);
         a.textContent = t.name;
         tr.insertCell(-1).appendChild(a);
         tr.insertCell(-1).textContent = KINDS[t.kind] || '';

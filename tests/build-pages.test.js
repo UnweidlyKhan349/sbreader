@@ -16,6 +16,7 @@ test('every set and packet gets a page, listed in the sitemap, its packets numbe
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'sbreader-pages-'));
   try {
     fs.copyFileSync(path.join(__dirname, '..', 'sitemap.xml'), path.join(out, 'sitemap.xml'));
+    fs.copyFileSync(path.join(__dirname, '..', 'set-list.html'), path.join(out, 'set-list.html'));
     const r = build(out);
     const root = path.join(__dirname, '..');
     const meta = JSON.parse(fs.readFileSync(path.join(root, 'data', 'meta.json'), 'utf8'));
@@ -29,6 +30,9 @@ test('every set and packet gets a page, listed in the sitemap, its packets numbe
     assert.match(packet, /data-set="lost-3-ms" data-packet="1"/);
     assert.match(packet, /class="packet-question"/);
     assert.match(packet, /ANSWER: /);
+    // The Set List in the deployed copy links these pages (its canonical
+    // addresses), not set?set=<slug>.
+    assert.match(fs.readFileSync(path.join(out, 'set-list.html'), 'utf8'), /id="set-metadata-list" data-set-pages="static"/);
     const sitemap = fs.readFileSync(path.join(out, 'sitemap.xml'), 'utf8');
     assert.strictEqual((sitemap.match(/<loc>[^<]*\/sets\//g) || []).length, r.urls);
 

@@ -138,3 +138,23 @@ test('phone layouts: the Set List fits, the frequency list heading and Play stat
   assert.ok(await page.evaluate(() => document.getElementById('questionMetadata').getBoundingClientRect().top >= document.getElementById('statline').getBoundingClientRect().bottom - 1), 'the source is under the statline');
   await ctx.close();
 });
+
+// On the deployed site each set's link is its static page, the address
+// search engines know (tools/build-pages.js marks the table); a local copy
+// has no static pages and links set?set=<slug>.
+test('the Set List links each set to its static page on the deployed site, and to set?set= locally', async () => {
+  const fs = require('fs');
+  const path = require('path');
+  const ctx = await newContext(browser);
+  const page = await ctx.newPage();
+  await page.goto(server.url + 'set-list', { waitUntil: 'networkidle' });
+  await page.waitForSelector('#set-metadata-list tr a');
+  assert.match(await page.getAttribute('#set-metadata-list tr a', 'href'), /^set\?set=[\w-]+$/);
+  const html = fs.readFileSync(path.join(__dirname, '..', '..', 'set-list.html'), 'utf8').replace('id="set-metadata-list"', 'id="set-metadata-list" data-set-pages="static"');
+  await ctx.route(/\/set-list$/, (r) => r.fulfill({ contentType: 'text/html', body: html }));
+  await page.goto(server.url + 'set-list', { waitUntil: 'networkidle' });
+  await page.waitForSelector('#set-metadata-list tr a');
+  const hrefs = await page.$$eval('#set-metadata-list tr a', (as) => as.map((a) => a.getAttribute('href')));
+  assert.ok(hrefs.length > 100 && hrefs.every((h) => /^sets\/[\w-]+\/$/.test(h)), hrefs.slice(0, 3).join(' '));
+  await ctx.close();
+});
