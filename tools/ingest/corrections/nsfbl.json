@@ -26,7 +26,7 @@
 {"i":41675,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41676,"m":27},
 {"i":41677,"m":28},
-{"i":41678,"m":29,"set":{"q":"Find all complex roots of the equation x^4 − 256 = 0.","a.ac":["PLUS AND MINUS FOUR I"]}},
+{"i":41678,"m":29,"set":{"q":"Find all complex roots of the equation x^4 − 256 = 0.","a.ac":["PLUS AND MINUS FOUR I","+-4, +-4i","±4, ±4i","plus or minus 4 and plus or minus 4i"]}},
 {"i":41679,"m":30,"set":{"q":"What phenomenon causes the aurora borealis when it interacts with Earth’s magnetic field?"}},
 {"i":41680,"m":31,"set":{"a.ac":["red sprites"]}},
 {"i":41681,"m":32,"set":{"s":"bio","a.ac":["NUCLEAR MEMBRANE"],"a.rj":["NUCLEAR LAMINA"]}},
@@ -35,7 +35,7 @@
 {"i":41684,"m":35,"set":{"q":"Three different objects are rolled down a ramp. Order the following three objects in order of FASTEST to SLOWEST time to roll down the ramp: I. Hollow sphere II. Solid sphere III. Thin rod about center"}},
 {"i":41685,"m":36},
 {"i":41686,"m":37},
-{"i":41687,"m":38,"set":{"a.ac":["ARITHMETIC SPIRAL"],"a.rj":["SPIRAL"]}},
+{"i":41687,"m":38,"set":{"a.ac":["ARITHMETIC SPIRAL","Archimedean spiral"],"a.rj":["SPIRAL"]}},
 {"i":41688,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41689,"m":40,"set":{"c.Z":"Sulfur"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41690,"m":41},
@@ -206,7 +206,7 @@
 {"i":41851,"m":30},
 {"i":41852,"m":31,"set":{"q":"A certain star is main-sequence and has a mass of 4 solar masses. Which of the following is closest to the luminosity of the star, in terms of solar luminosity?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41853,"m":32},
-{"i":41854,"m":33},
+{"i":41854,"m":33,"set":{"a.t":"NONE"}},
 {"i":41855,"m":34,"set":{"s":"chem","a.ac":["2 AND 3"]}},
 {"i":41856,"m":35,"set":{"s":"bio","q":"Scientists at Lawrence Berkeley National Lab are investigating how DNA changes can limit the prevalence of mutations. Identify ALL of the following types of mutations that will result in a frame-shift: I. Nonsense II. Missense III. Silent","a.ac":["zero"]}},
 {"i":41857,"m":36},
@@ -228,7 +228,7 @@
 {"i":41872,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41873,"m":7},
 {"i":41874,"m":8,"set":{"a.t":"13"}},
-{"i":41875,"m":9,"set":{"a.t":"1/80 (SOLUTION: 10^8/(8 × 10^9))"}},
+{"i":41875,"m":9,"set":{"a.t":"1/80"}},
 {"i":41876,"m":10,"set":{"s":"phys"}},
 {"i":41877,"m":11},
 {"i":41878,"m":12,"set":{"a.ac":["k selection","k-selection"]}},
@@ -308,7 +308,7 @@
 {"i":41949,"m":42,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41950,"m":43,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41951,"m":44,"set":{"c.X":"sin(2x) = 2cos^2(x) − 1","c.Y":"sec^2(x) = tan^2(x) + 1","a.t":"sin(2x) = 2cos^2(x) − 1"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":41952,"m":45,"set":{"q":"Find the y coordinates of all real solutions to the following system of equations: y - 4 = x^2 + 3x and y = -5x + 4.","a.t":"4"}}],
+{"i":41952,"m":45,"set":{"q":"Find the y coordinates of all real solutions to the following system of equations: y - 4 = x^2 + 3x and y = -5x + 4."}}],
 [
 {"i":41953,"m":0},
 {"i":41954,"m":1},
@@ -368,7 +368,7 @@
 {"i":42008,"m":16,"set":{"a.t":"80 METERS"}},
 {"i":42009,"m":17,"set":{"c.X":"Ocean-continent convergent","a.t":"Ocean-continent convergent"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42010,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42011,"m":19},
+{"i":42011,"m":19,"set":{"a.ac":["Fermat's last theorem, Pythagoras' theorem"],"a.rj":["Pythagorean theorem, Fermat's Last Theorem"]}},
 {"i":42012,"m":20},
 {"i":42013,"m":21,"set":{"s":"chem","c.Y":"Rocking"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42014,"m":22,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -392,7 +392,7 @@
 {"i":42032,"m":41,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42033,"m":42,"set":{"q":"Order the following four layers of an ophiolite from DEEPEST to UPPERMOST: I. Sheeted dike complex II. Basaltic pillow lava III. Deep sea sediment IV. Gabbro layer"}},
 {"i":42034,"m":43},
-{"i":42035,"m":44,"set":{"a.ac":["2.5","2 ½"]}}],
+{"i":42035,"m":44,"set":{"q":"Suppose that 4^a = 11, 11^b = 18, 18^c = 25, and 25^d = 32. What is the product of a, b, c, and d?","a.ac":["2.5","2 ½"]}}],
 [
 {"i":42036,"m":0,"set":{"a.ac":["protein synthesis"]}},
 {"i":42037,"m":1},
@@ -424,7 +424,6 @@
 {"i":42063,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42064,"m":31,"set":{"a.ac":["VALLEY WIND","upslope wind"]}},
 {"i":42065,"m":32},
-{"i":42066,"m":33,"set":{"f":"MC","q":"Given positive integers m and n, with m < n, which of the following statements is TRUE about m and n?","c":true,"c.W":"0 ≤ √mn ≤ n","c.X":"1 ≤ √mn ≤ n","c.Y":"m ≤ √mn ≤ n","c.Z":"√m ≤ √mn ≤ n","a.t":"m ≤ √mn ≤ n","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":42067,"m":34,"set":{"s":"phys"}},
 {"i":42068,"m":35,"set":{"s":"phys"}},
 {"i":42069,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -578,9 +577,9 @@
 [
 {"i":71132,"m":13,"set":{"q":"Evaluate the following expression: (5^2022 + 5^2021 + 5^2020)/(5^2022 − 5^2021 − 5^2020)"}}],
 [
-{"i":71133,"m":548,"set":{"q":"Let x(t) = cos(t) and y(t) = sin(t). What is dy/dx?"}}],
+{"i":71133,"m":548,"set":{"q":"Let x(t) = cos(t) and y(t) = sin(t). What is dy/dx?","a.ac":["-cos(t)/sin(t)"]}}],
 [
-{"i":71134,"m":32,"set":{"a.t":"36/π"}}],
+{"i":71134,"m":32,"set":{"a.t":"36/π","a.rj":["36pi"]}}],
 [
 {"i":71135,"m":45,"set":{"q":"Solve the following improper integral: ∫_1^∞ 1/x^2 dx"}}],
 [

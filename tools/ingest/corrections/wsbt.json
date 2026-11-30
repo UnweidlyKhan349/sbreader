@@ -453,13 +453,13 @@
 [
 {"i":69700,"m":19},
 {"i":69703,"m":37,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69705,"m":41,"set":{"q":"Find the exact solution to the equation x^x = 10 in terms of the Lambert W function.","a.t":"e^(W(ln(10)))"}}],
+{"i":69705,"m":41,"set":{"q":"Find the exact solution to the equation x^x = 10 in terms of the Lambert W function.","a.t":"e^(W(ln(10)))","a.ac":["e^W(ln 10)"]}}],
 [
 {"i":69707,"m":16,"set":{"q":"Define a sequence with the following recurrence relation: x_(n+1) = (x_1)^(x_n) for n ≥ 1. For example, x_2 = x_1^(x_1) and x_3 = x_1^(x_1^(x_1)). If x_1 = √2, then evaluate lim_(n→∞) x_n"}},
 {"i":69709,"m":24,"set":{"a.ac":["atrioventricular bundle"]}},
 {"i":69711,"m":33}],
 [
-{"i":69713,"m":143,"set":{"q":"If line segment AB is 10 units long, define the locus of points L as all points P such that ∠APB ≥ 90°. Find the area of L."}}],
+{"i":69713,"m":143,"set":{"q":"If line segment AB is 10 units long, define the locus of points L as all points P such that ∠APB ≥ 90°. Find the area of L.","a.t":"25π"}}],
 [
 {"i":69714,"m":16,"set":{"q":"If e_1, e_2, e_3, and e_4 are the identity elements for addition, subtraction, multiplication, and division, then evaluate e_1 e_2 e_3 e_4"}},
 {"i":69715,"m":40,"set":{"f":"SA"}}],

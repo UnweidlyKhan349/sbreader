@@ -601,7 +601,7 @@
 [
 {"i":70468,"m":26,"set":{"q":"An object’s position as a function of time is given by x(t) = −t^2 + 6t + 3. At what time is the object stationary?"}}],
 [
-{"i":70469,"m":0,"set":{"q":"The roots of the function f(x) are −2, 3, and 4. What are the real roots of the function f(x^2)?","a.t":"−2, −√3, √3, 2"}}],
+{"i":70469,"m":0,"set":{"q":"The roots of the function f(x) are −2, 3, and 4. What are the real roots of the function f(x^2)?","a.t":"−2, −√3, √3, 2","a.ac":["+-2, +-sqrt(3)"]}}],
 [
 {"i":70470,"m":554,"set":{"q":"Huckel’s rule is used to predict whether a molecule observes what property, which is the stabilization observed from a fully conjugated, closed-shell pi system?"}}],
 [
@@ -611,7 +611,7 @@
 {"i":70475,"m":400,"set":{"q":"x and y satisfy the equation log_12(x+y)+log_12(x−y) = 2. Given that y = 5, what is the value of x?","c.W":"119","c.Y":"√14","c.Z":"197"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":70480,"m":158,"set":{"q":"What is the value of x^4 + 1/x^4 given that x + 1/x = 3?"}},
-{"i":70481,"m":181,"set":{"a.t":"(1 − √3, 1 + √3)"}}],
+{"i":70481,"m":181,"set":{"a.t":"(1 − √3, 1 + √3)","a.rj":["(1+sqrt(3), 1-sqrt(3))"]}}],
 [
 {"i":70484,"m":57,"set":{"q":"The vector (a, a^2, 2) is orthogonal to the vector (a, a^2, −3). What is the largest possible real value of a?","a.t":"√2"}},
 {"i":70486,"m":64,"set":{"q":"For what value of a are the vectors aî + 2ĵ − 9k̂ and 3î − 4k̂ orthogonal?"}}],

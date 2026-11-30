@@ -885,7 +885,7 @@
 {"i":17823,"m":48},
 {"i":17824,"m":49,"set":{"a.ac":["trigonal pyramid"]}}],
 [
-{"i":51637,"m":4,"set":{"q":"The point (−3, 8) is rotated 90° clockwise around the origin, then reflected across the line y = x. What is the coordinates of the image of these transformations?"}}],
+{"i":51637,"m":4,"set":{"q":"The point (−3, 8) is rotated 90° clockwise around the origin, then reflected across the line y = x. What is the coordinates of the image of these transformations?","a.rj":["(8, 3)"]}}],
 [
 {"i":51638,"m":29}],
 [
@@ -908,7 +908,7 @@
 [
 {"i":69042,"m":37}],
 [
-{"i":69043,"m":25,"set":{"a.t":"2√33"}}],
+{"i":69043,"m":25,"set":{"a.t":"2√33","a.ac":["sqrt(132)"]}}],
 [
 {"i":69048,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
@@ -918,19 +918,19 @@
 {"i":69054,"m":36},
 {"i":69055,"m":39,"set":{"q":"Identify all of the following three substituents on a carbocation that would destabilize the adjacent positive formal charge: 1) Phenyl; 2) Chloro; 3) Hydroxyl."}}],
 [
-{"i":69059,"m":13},
+{"i":69059,"m":13,"set":{"a.ac":["statements 1 and 3"]}},
 {"i":69060,"m":24},
 {"i":69063,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":69066,"m":7,"set":{"q":"Let f(x) = a^x + b^x, where a and b are positive integers. Given that f(1) = 9 and f(3) = 351, find the value of f(2)."}},
 {"i":69067,"m":12},
 {"i":69068,"m":15,"set":{"q":"Suppose a twice-differentiable function f satisfies f(0) = 0, f(1) = 10, and f″(x) ≥ 0 for all x ∈ [0, 1]. Identify all of the following three options that are possible values for f(0.5): 1) 2.5; 2) 5; 3) 7.5"}},
-{"i":69071,"m":44}],
+{"i":69071,"m":44,"set":{"a.ac":["75 yards"]}}],
 [
 {"i":69073,"m":15,"set":{"q":"What is the largest prime factor of 2^8 + 8^2?"}},
 {"i":69074,"m":29}],
 [
-{"i":69077,"m":19,"set":{"q":"For a function f and all reals x, f(2x) = 2x^2 + 4x. What is f(1/2)?"}}],
+{"i":69077,"m":19,"set":{"q":"For a function f and all reals x, f(2x) = 2x^2 + 4x. What is f(1/2)?","a.ac":["1 1/8"]}}],
 [
 {"i":69081,"m":33,"set":{"q":"Abigail is frolicking the Infinite Corridor according to the one-dimensional position function x(t) = √t. Identify all of the following three properties of Abigail’s motion that remain constant over time: 1) Velocity; 2) Acceleration; 3) Kinetic energy."}}],
 [
@@ -939,12 +939,12 @@
 [
 {"i":69090,"m":23,"set":{"q":"A large n-by-n-by-n cube is painted maroon on all faces and cut into n^3 unit cubes. If a unit cube is selected uniformly at random, what is the expected number of maroon faces on the unit cube?","c.W":"1/(6n^2)","c.X":"6/n^2","c.Y":"1/(6n)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69091,"m":29},
-{"i":69092,"m":30,"set":{"q":"The equations y = e^(x) − 1 and y = x are graphed on the x-y plane. Which of the following is the number of intersection points between these two graphs?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69092,"m":30,"set":{"q":"The equations y = e^(x) − 1 and y = x are graphed on the x-y plane. Which of the following is the number of intersection points between these two graphs?","a.t":"1","a.l":"X"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69094,"m":48,"set":{"q":"A particle in one dimension moves in the potential U(x) = x^3 − 3x. How many equilibrium points does this system have?"}}],
 [
 {"i":69096,"m":9},
 {"i":69099,"m":22,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69101,"m":31,"set":{"q":"What is the minimum positive value of a such that the graph x + y = a does NOT pass through the region x^2 + y^2 < 2025?","a.t":"45√2"}}],
+{"i":69101,"m":31,"set":{"q":"What is the minimum positive value of a such that the graph x + y = a does NOT pass through the region x^2 + y^2 < 2025?","a.t":"45√2","a.ac":["sqrt(4050)"]}}],
 [
 {"i":69103,"m":6}],
 [

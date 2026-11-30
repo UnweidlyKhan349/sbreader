@@ -492,7 +492,7 @@
 {"i":70342,"m":29},
 {"i":70343,"m":37,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":70344,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"For how many distinct integers n is (x^2-7x+11)^(x^2-2x) equal to 1?","a":true,"a.t":"4"},"order":["s","f","qt","n","q","a"]}],
+{"i":70344,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"For how many distinct integers x is (x^2-7x+11)^(x^2-2x) equal to 1?","a":true,"a.t":"4"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":70345,"m":15,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":70346,"m":20,"set":{"a.ac":["madreporite plate","sieve plate"]}},
@@ -509,7 +509,7 @@
 [
 {"i":73624,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":1,"q":"YBCO is a high temperature superconductor. Is YBCO a Type I or Type II superconductor?","a":true,"a.t":"Type II","a.ac":["Type 2","II"]},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":70357,"m":8,"set":{"q":"Daniel is computing the integral from -infinity to infinity of f(x) dx. He evaluates it and notices that when he evaluates the integral with the same bounds but the integrand replaced with f(x-1/x), he gets the same result. What theorem in integration can be used to prove this and gives a general class of substitutions helpful in solving complex integrals?"}},
+{"i":70357,"m":8,"set":{"q":"Daniel is computing the integral from -infinity to infinity of f(x) dx. He evaluates it and notices that when he evaluates the integral with the same bounds but the integrand replaced with f(x-1/x), he gets the same result. What theorem in integration can be used to prove this and gives a general class of substitutions helpful in solving complex integrals?","a.ac":["Glasser's theorem"]}},
 {"i":70358,"m":16,"set":{"a.t":"Decrease silica particle size","a.l":"X"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":70360,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

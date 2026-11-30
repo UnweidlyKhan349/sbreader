@@ -727,7 +727,7 @@
 {"i":70643,"m":11,"set":{"q":"For a natural number n with 16 factors, n^3 can have at most how many factors?"}},
 {"i":70644,"m":12,"set":{"q":"How many normal modes of vibration does allene, C3H4, have?","a.t":"15","a.l":"W"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":70646,"m":541,"set":{"q":"What is the partial derivative with respect to y of y ln (xyz)?","a.t":"ln(xyz) + 1"}}],
+{"i":70646,"m":541,"set":{"q":"What is the partial derivative with respect to y of y ln (xyz)?","a.t":"ln(xyz) + 1","a.ac":["ln(x)+ln(y)+ln(z)+1"]}}],
 [
 {"i":70647,"m":30,"set":{"q":"What is the largest prime factor of 3^8 − 1?"}}],
 [

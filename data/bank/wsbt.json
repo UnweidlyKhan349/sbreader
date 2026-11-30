@@ -453,13 +453,13 @@
 {"rl":"Playoff Round 8 WSBT","r":8,"u":"https://drive.google.com/file/d/1d2a1UrP38DtAgWTyoN5uYlOtFu87q35_/view","q":[
 {"i":69700,"s":"phys","f":"SA","qt":"bonus","n":10,"q":"A charged particle of spin ½ is placed in a magnetic field with strength 0.2 T. The resulting oscillation has angular frequency 1 rad/s. If the external magnetic field is doubled, what is the new angular frequency?","a":{"t":"2 rad/s"}},
 {"i":69703,"s":"bio","f":"MC","qt":"bonus","n":19,"q":"Which of the following is NOT true regarding Indole-3-acetic acid or IAA?","a":{"t":"IAA can only enter parenchyma cells through passive transport","l":"X"},"c":{"W":"IAA is the most abundant natural auxin","X":"IAA can only enter parenchyma cells through passive transport","Y":"PIN transport proteins allow for the efflux of deprotonated IAA out of the cell","Z":"IAA is also synthesized by environmental bacteria"}},
-{"i":69705,"s":"math","f":"SA","qt":"bonus","n":21,"q":"Find the exact solution to the equation x^x = 10 in terms of the Lambert W function.","a":{"t":"e^(W(ln(10)))"}}]},
+{"i":69705,"s":"math","f":"SA","qt":"bonus","n":21,"q":"Find the exact solution to the equation x^x = 10 in terms of the Lambert W function.","a":{"t":"e^(W(ln(10)))","ac":["e^W(ln 10)"]}}]},
 {"rl":"WSBT FINALS 1","r":9,"u":"https://drive.google.com/file/d/1bHgGLJGDwBSpcJcUqVkjO6_lKoQQS31j/view","q":[
 {"i":69707,"s":"math","f":"SA","qt":"tossup","n":9,"q":"Define a sequence with the following recurrence relation: x_(n+1) = (x_1)^(x_n) for n ≥ 1. For example, x_2 = x_1^(x_1) and x_3 = x_1^(x_1^(x_1)). If x_1 = √2, then evaluate lim_(n→∞) x_n","a":{"t":"2"}},
 {"i":69709,"s":"bio","f":"SA","qt":"tossup","n":13,"q":"What group of conducting-system fibers located within the interventricular septum propagates action potentials from the AV node?","a":{"t":"BUNDLE OF HIS","ac":["atrioventricular bundle"]}},
 {"i":69711,"s":"chem","f":"SA","qt":"bonus","n":17,"q":"What term describes donation of electron density into p-orbitals from neighboring sigma bonds that stabilizes carbocations?","a":{"t":"HYPERCONJUGATION"}}]},
 {"rl":"WSBT FINALS 2","r":10,"u":"https://drive.google.com/drive/folders/1Vk-6B-LjX42FS9ATS__629nBje5a6Ynx","q":[
-{"i":69713,"s":"math","f":"SA","qt":"bonus","n":3,"q":"If line segment AB is 10 units long, define the locus of points L as all points P such that ∠APB ≥ 90°. Find the area of L.","a":{"t":"25"}}]},
+{"i":69713,"s":"math","f":"SA","qt":"bonus","n":3,"q":"If line segment AB is 10 units long, define the locus of points L as all points P such that ∠APB ≥ 90°. Find the area of L.","a":{"t":"25π"}}]},
 {"rl":"WSBT FINALS 2","r":10,"u":"https://drive.google.com/file/d/1DdaBfEjgU5b7vLj-CCpwQzeOMyhZ2XSn/view","q":[
 {"i":69714,"s":"math","f":"SA","qt":"tossup","n":9,"q":"If e_1, e_2, e_3, and e_4 are the identity elements for addition, subtraction, multiplication, and division, then evaluate e_1 e_2 e_3 e_4","a":{"t":"0"}},
 {"i":69715,"s":"math","f":"SA","qt":"bonus","n":21,"q":"For a positive integer n, define f(n) as the sum of the digits of n in base 10. Find the sum of all integers n such that n-f(n)=180.","a":{"t":"1945"}}]},

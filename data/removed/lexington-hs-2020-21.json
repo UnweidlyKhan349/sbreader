@@ -2,6 +2,9 @@
 {"rl": "Round 1", "r": 1, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%201.pdf","q":[
 {"i":55456,"s":"chem","f":"MC","qt":"tossup","n":4,"q":"Which of the following substances has an activity factor of 1?","a":{"t":"Aqueous sodium chloride","l":"Z"},"c":{"W":"Liquid water","X":"Solid aluminum","Y":"Liquid benzene","Z":"Aqueous sodium chloride"},"pg":2,"x":"Pure liquid water, solid aluminum and liquid benzene all have activity 1, so more than one choice is right"}
 ]},
+{"rl": "Round 2", "r": 2, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%202.pdf","q":[
+{"i":55518,"s":"math","f":"MC","qt":"tossup","n":10,"q":"How many integer values of a exist such that the quadratic equation x^2 + ax + 9 has only rational roots?","a":{"t":"13","l":"Y"},"c":{"W":"11","X":"12","Y":"13","Z":"14"},"pg":5,"x":"Integer a with rational roots only gives a = 6, -6, 10, -10 (four values), which is not among the choices."}
+]},
 {"rl": "Round 3", "r": 3, "u": "https://drive.google.com/file/d/1qQxVdkMGTSOEarZDAHEer2H6vFN-ALis/view","q":[
 {"i":71439,"s":"ess","f":"MC","qt":"bonus","n":5,"q":"Which way do isotherms generally trend?","a":{"t":"East to West","l":"X"},"c":{"W":"West to East","X":"East to West","Y":"North to South","Z":"South to North"},"x":"West to East and East to West describe the same line, so two choices are correct"}
 ]},
@@ -12,6 +15,9 @@
 {"i":123407,"qt":"tossup","n":2,"s":"chem","f":"MC","q":"Which of the following bonds is the longest in length?","c":{"W":"Fluorine-fluorine","X":"Chlorine-chlorine","Y":"Bromine-bromine","Z":"Iodine-iodine"},"a":{"t":"Iodine-iodine","l":"Z"},"x":"Also asked in NSB Regs, where it is played (question 60677)"},
 {"i":123408,"qt":"tossup","n":16,"s":"phys","f":"SA","q":"What subatomic particle is composed of two up quarks and one down quark?","a":{"t":"PROTON"},"x":"Also asked in NSB MS Regs, where it is played (question 82172)"},
 {"i":55636,"s":"chem","f":"MC","qt":"bonus","n":22,"q":"Which of the following reactions would occer in the ocean if the ocean is too acidic?","a":{"t":"HCO3^- + H^+ → H2CO3","l":"W"},"c":{"W":"HCO3^- + H^+ → H2CO3","X":"H2CO3 → HCO3^- + H^+","Y":"H3O^+ + HCO3^- → H2CO3 + H2O","Z":"H2CO3 + H2O → H3O^+ + HCO3^-"},"pg":11,"x":"W and Y are the same reaction (H+ and H3O+), so two choices are correct"}
+]},
+{"rl": "Round 6", "r": 6, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%206.pdf","q":[
+{"i":55685,"s":"math","f":"SA","qt":"bonus","n":23,"q":"Alex is playing pokemon go on a 4 by 4 coordinate grid. He starts at (2,2), and can then take random one unit steps in any of the four cardinal directions. What is the probability that he will catch an oshawott at one of the four vertices of the grid in at most six steps?","a":{"t":"3/128"},"pg":12,"x":"Key 3/128 is below the chance of reaching a corner in exactly 4 steps (3/32) under any reading of the grid."}
 ]},
 {"rl": "Round 7", "r": 7, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%207.pdf","q":[
 {"i":55703,"s":"math","f":"SA","qt":"tossup","n":9,"q":"What is the ∫ dx","a":{"t":"(lnx)2/2 + C 2/2)","rj":["(lnx"]},"x":"A repeat of a question kept elsewhere in the bank"}
@@ -58,5 +64,8 @@
 ]},
 {"rl": "Round 16", "r": 16, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2016.pdf","q":[
 {"i":55944,"s":"chem","f":"MC","qt":"bonus","n":11,"q":"Which of the following molecules displays chirality?","a":{"t":"2-methylbutane","l":"X"},"c":{"W":"1-methylbutane","X":"2-methylbutane","Y":"1-butene","Z":"2-butene"},"pg":6,"x":"None of the choices has a stereocenter; 2-methylbutane is achiral"}
+]},
+{"rl": "Round 17", "r": 17, "u": "https://drive.google.com/file/d/1yyp4k5Al9A0D5vntJr1ypm08dPdE6WJ4/view","q":[
+{"i":71431,"s":"math","f":"SA","qt":"tossup","n":18,"q":"If John throws a stone and he models the stone’s height in meters with the function h(t)=5t^2-3t+9, what is the horizontal distance from John’s position and the point of maximum height in terms of meters.","a":{"t":"3/10"},"x":"h(t) is an upward parabola with no maximum and no horizontal speed is given; key is a time, not a distance"}
 ]}
 ]

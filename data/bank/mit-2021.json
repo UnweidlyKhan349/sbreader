@@ -594,7 +594,7 @@
 {"rl":"round12","r":12,"u":"https://drive.google.com/file/d/1L0z491MsHBsew6pI3hAm3tpdbemAjvlg/view","q":[
 {"i":70882,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"Researchers in the Kavli Institute at MIT are studying X- Ray Fluorescence in accreting Black Holes. In particular, they are looking at what variation of accretion which has characteristic thick disks and extreme radiation pressure?","a":{"t":"Super-Eddington accretion"}},
 {"i":70883,"s":"math","f":"MC","qt":"bonus","n":4,"q":"The solutions to the equation x^4 + x^3 + x + 1 = 0 are graphed on the complex plane. What is the area of the convex polygon bounded by those points?","a":{"t":"3√3/4","l":"Y"},"c":{"W":"√3/4","X":"√3/2","Y":"3√3/4","Z":"√3"}},
-{"i":70884,"s":"math","f":"SA","qt":"tossup","n":21,"q":"What is the transpose of the following matrix product: AT B T C","a":{"t":"C T BA"}}]},
+{"i":70884,"s":"math","f":"SA","qt":"tossup","n":21,"q":"What is the transpose of the following matrix product: AT B T C","a":{"t":"C T BA","ac":["C transpose B A"]}}]},
 {"rl":"round13","r":13,"u":"https://drive.google.com/file/d/1jFPaLLiFX1WR6H8GVtzrffq4oAQFzctM/view","q":[
 {"i":70888,"s":"math","f":"SA","qt":"bonus","n":20,"q":"Suppose that more than half of all n-digit integers contain the digit 7. What is the smallest possible value of the positive integer n?","a":{"t":"7"}}]},
 {"rl":"round2","r":2,"u":"https://drive.google.com/file/d/1-qpvSLXHX-z69VD7n0lR5YOAN1KbPdMu/view","q":[

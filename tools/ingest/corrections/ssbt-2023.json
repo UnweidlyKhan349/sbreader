@@ -514,7 +514,7 @@
 {"i":70208,"m":35},
 {"i":70209,"m":45,"set":{"s":"chem"}}],
 [
-{"i":70214,"m":19},
+{"i":70214,"m":19,"set":{"a.ac":["5/sqrt(119)","5/√119"]}},
 {"i":70215,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":70216,"m":31,"set":{"q":"Consider the reaction in the Haber-Bosch process, N2 + 3H2 → 2NH3. Identify all of the following three changes that would shift the reaction to the right. 1. Addition of NH3, 2. Increase in pressure, 3. Increase in temperature"}}],
 [

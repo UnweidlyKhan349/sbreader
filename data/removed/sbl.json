@@ -357,6 +357,9 @@
 {"i":25776,"s":"phys","f":"SA","qt":"tossup","n":23,"q":"Suppose a charged particle moves with an initial velocity neither parallel nor perpendicular to a uniform magnetic field. What type of curve will be traced out by its resultant motion?","a":{"t":"HELICAL"},"x":"Also asked in this set, where it is played (question 25176)"},
 {"i":25777,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"Identify all of the following three statements that are true regarding statistical mechanics: 1) All microstates have equal probability of being occupied: 2) Entropy is proportional to the natural log of the number of microstates; 3) Canonical ensembles have a fixed number of particles.","a":{"t":"ALL"},"x":"Also asked in this set, where it is played (question 25177)"}
 ]},
+{"rl": "Round15", "r": 15, "u": "https://drive.google.com/file/d/1GK9ofhfGbNB16bA1zz1EeyxL36EMWH6U/view","q":[
+{"i":70158,"s":"math","f":"MC","qt":"tossup","n":15,"q":"A group on the integers mod 256 is abelian. Which of the following operations could NOT be the operation associated with this group?","a":{"t":"Subtraction","l":"X"},"c":{"W":"Addition","X":"Subtraction","Y":"Multiplication","Z":"Binary XOR"},"x":"Multiplication mod 256 is also not a group (0 has no inverse), so two choices could not be the operation"}
+]},
 {"rl": "Comp Finals 2", "r": 19, "u": "https://lebot.djiang.xyz/packets/SBL/Comp%20Finals%202.pdf","q":[
 {"i":25021,"s":"chem","f":"SA","qt":"tossup","n":13,"q":"Identify all of the following three statements that are true about the bifluoride anion HF2^(-): 1) It is formed from the dissociation of acids in liquid HF; 2) It is bent; 3) It exhibits 3-center-2-electron bonding.","a":{"t":"3 ONLY"},"pg":11,"x":"bifluoride bonding is 3-center-4-electron, so statement 3 is false and key 3 only is wrong"}
 ]},

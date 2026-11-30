@@ -392,7 +392,7 @@
 [
 {"i":71047,"m":30,"set":{"q":"What type of interference, commonly used by noisecancelling headphones, occurs when the resultant wave has a lesser amplitude than either of the interacting waves?"}}],
 [
-{"i":71048,"m":9}],
+{"i":71048,"m":9,"set":{"a.ac":["(+-4, 0)"]}}],
 [
 {"i":71049,"m":362,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [

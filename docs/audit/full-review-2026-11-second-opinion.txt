@@ -10211,3 +10211,415 @@
 41401|ac|-1.6 - 1.8i
 41424|ac|10 2/3
 40071|rj|i
+41606|a|31/243
+41854|a|NONE
+41875|a|1/80
+41952|a|4 AND 44
+42035|q|["4a = 11, 11b = 18, 18c = 25, and 25d = 32","4^a = 11, 11^b = 18, 18^c = 25, and 25^d = 32"]
+42222|a|1 AND 3
+42282|a|2xy + 2 + 9y^2 + 32x^3y^7
+42452|a|√7
+42452|q|["AO3? √","AO3?"]
+42483|q|["f(x) = x + 2x","f(x) = x + 2^x"]
+42066|rm|
+42198|q|["(3√3)^6","(∛3)^6"]
+42392|rm|
+42602|q|["2xy = 1","2^(xy) = 1"]
+43614|rm|
+41621|ac|400e^0.5
+41678|ac|+-4, +-4i
+41678|ac|±4, ±4i
+41678|ac|plus or minus 4 and plus or minus 4i
+41687|ac|Archimedean spiral
+42011|ac|Fermat's last theorem, Pythagoras' theorem
+42300|ac|x^2-8x+25=0
+42647|ac|hyperbolic geometry
+42647|ac|Lobachevskian geometry
+42655|ac|sqrt(48)
+42830|ac|identity element
+42999|ac|regular dodecahedron
+43622|ac|3 and 4
+43622|ac|III and IV
+43622|ac|third and fourth quadrants
+43633|ac|2xe^(x^2)
+42011|rj|Pythagorean theorem, Fermat's Last Theorem
+43754|a|602
+44075|q|["ordered triples of integers","ordered triples of positive integers"]
+44278|a|Z
+44944|a|8.1
+44963|a|x*e^(xy)*cos(e^(xy))
+45338|rm|
+45419|rm|
+45518|rm|
+44133|ac|1-a+b
+44185|ac|2/sqrt(3)
+44185|ac|2/√3
+44300|ac|stationary point
+44977|ac|unitary matrices
+45004|ac|sqrt(50)
+45188|ac|12/sqrt(34)
+45247|ac|x=-2, 2, 3
+45433|ac|birthday problem
+45583|ac|8!
+45747|ac|statement 2
+45837|ac|cylindrical coordinate system
+45870|ac|dot and cross
+45889|ac|4x6
+45889|ac|4 by 6 matrix
+45903|ac|<3,3>
+45903|ac|(3,3)
+45912|ac|CLT
+45999|ac|king's property
+46019|ac|Cantor's diagonal argument
+46019|ac|cantor diagonal argument
+46107|ac|L0, L-infinity, L2, L1
+46130|ac|6 mod 11
+46130|ac|11n+6
+43708|rj|9-4√5
+46985|a|$0.20
+46995|a|120 WAYS
+47457|a|3/10
+46174|ac|26 2/3
+46247|ac|I
+46289|ac|cosine rule
+46290|ac|local min
+46290|ac|relative min
+46303|ac|gauss elimination
+46323|ac|6xe^(3x^2)
+46365|ac|l'hospital's rule
+46442|ac|x=3, x=4
+46464|ac|4:1
+46464|ac|4 to 1
+46602|ac|1 1/5
+46635|ac|x=-16, 28
+46722|ac|360 dollars
+46731|ac|3x2
+46731|ac|3 x 2
+46731|ac|3 rows by 2 columns
+46764|ac|ten
+46765|ac|eight
+46835|ac|81 eyes
+46847|ac|2 1/2
+46868|ac|1 1/4
+46903|ac|sqrt(27)
+46938|ac|sqrt(18)
+47027|ac|if it is raining, the sky is gray
+47053|ac|2 pm
+47084|ac|H0
+47168|ac|sqrt(2)/2
+47168|ac|sqrt(2):2
+47168|ac|1/sqrt(2)
+47191|ac|144 degrees
+47196|ac|sqrt(8)/3
+47213|ac|n^2 < e^n < n!
+47347|ac|sqrt(192)
+47359|ac|2 2/3
+47512|ac|21 1/5
+47613|ac|ZF axioms
+47613|ac|zermelo-fraenkel set theory
+47709|ac|0.1
+47714|ac|-2^10 cos(2x)
+46731|rj|2 by 3
+46985|rj|-0.80
+47168|rj|2 to √2
+47457|rj|1/3
+47500|rj|-ln(3)
+47800|rm|
+47829|q|["area 120 and","area 1200 and"]
+47960|q|["number of rounds","number of games"]
+48339|rm|
+48349|a|2, 4
+48389|a|21/4
+48408|a|π/4
+48428|a|1/3
+48458|rm|
+48469|a|2040
+48479|a|1/10
+48489|a|17.5
+48508|a|CAUCHY BOUNDARY CONDITION
+48518|a|NONE
+48529|q|["not be a ring?","not be a field?"]
+48693|rm|
+49231|a|Z
+49282|q|["maximum height","minimum height"]
+47848|ac|analysis of variance
+47981|ac|linearity of expected value
+48041|ac|euler phi function
+48320|ac|40%
+48398|ac|symplectic integrator
+48478|ac|simson line
+48478|ac|simsons line
+48478|ac|simson's line
+48488|ac|does not exist
+48488|ac|dne
+48805|ac|one side
+48805|ac|1 side
+49082|ac|vertical asymptote
+48091|ac|1 and 1/5 hours
+47931|ac|78.4%
+48150|ac|576 dollars
+48408|rj|pi/8
+48428|rj|1/2
+48508|rj|dirichlet
+50863|rm|
+51144|a|1
+51329|a|3
+51580|a|152
+49562|ac|negative one half
+49583|ac|x/2 - 5/2
+49732|ac|0xB
+49762|ac|sixty-three
+49768|ac|mean proportional
+49793|ac|log base 10
+49793|ac|common log
+49844|ac|csc
+49908|ac|isaac newton and gottfried leibniz
+49965|ac|u1*v1 + u2*v2
+49980|ac|orthogonal vectors
+50027|ac|96 square centimeters
+50030|ac|triangular pyramid
+50091|ac|slope of tangent lines
+50309|ac|slope of tangent lines
+50316|ac|(a,0) and x=-a
+50316|ac|(a, 0); x = -a
+50363|ac|x < 0
+50363|ac|x is less than zero
+50363|ac|x is a negative number
+50423|ac|3 and 4
+50423|ac|quadrants 3 and 4
+50423|ac|III and IV
+50439|ac|thirty-two
+50454|ac|x = 5, sqrt 6, -sqrt 6
+50454|ac|5 and plus or minus sqrt 6
+50470|ac|quadrant 4
+50470|ac|quadrant IV
+50563|ac|2x1
+50563|ac|2 rows by 1 column
+50583|ac|negative i
+50618|ac|function 2
+50618|ac|sin(x^3)
+50781|ac|x=5/2 y=-1/2
+50782|ac|2 am
+50877|ac|y = 0x + 3
+50965|ac|131 base 4
+50965|ac|131_4
+51006|ac|80/1296
+51020|ac|<147, -19, -35>
+51020|ac|(147, -19, -35)
+51030|ac|x - x^2 + (1/2)x^3
+51098|ac|never
+51302|ac|4/1
+51308|ac|delta function
+51349|ac|lebesgue integral
+51422|ac|15 miles per hour
+51598|q|["following four numbers","following three numbers"]
+51927|rm|
+51961|a|1, 2, AND 3
+52001|a|1/4, 1/12, AND 1/18
+52300|rm|
+52362|a|91
+52411|rm|
+52453|rm|
+52454|a|839
+52472|a|132/4165
+52504|rm|
+52646|a|156/625
+52721|a|125/324
+52738|a|2
+52845|a|1, 2, 3, AND 4
+51869|ac|2^16+1
+51869|ac|2^16 + 1
+51876|ac|taxicab distance
+51901|ac|five colour theorem
+51923|ac|2 2/3
+52076|ac|day 9
+52400|ac|r=4, center (4, 0)
+52401|ac|statement 1
+52471|ac|x^2+10x+74=0
+52613|ac|complete graph
+52613|ac|a complete graph
+52684|ac|x=-7, x=1
+52685|ac|x=-2, x=2
+52685|ac|-2, 2
+52701|ac|h/sqrt(2)
+52774|ac|113, 111, 114, 112
+52846|ac|0.75
+53121|ac|0xA2E
+53181|ac|3sqrt(15)
+53190|ac|de moivre's formula
+51637|rj|(8, 3)
+52001|rj|1, 1/3, 2/9
+52846|rj|4:3
+53624|a|(64 - 13√13)/27
+54063|a|1/3
+54157|a|2 AND 3
+54158|a|9
+54960|a|2/3
+55173|a|20
+55219|a|1
+55220|a|19676/19683
+53625|rm|
+53816|rm|
+54021|rm|
+54051|rm|
+54064|rm|
+53617|q|["For a positive integer n, what function of n yields the smallest positive integer n such that a^(n) ≡ 1 (mod m) for every integer a coprime to n?","For a positive integer m, what function of m yields the smallest positive integer n such that a^(n) ≡ 1 (mod m) for every integer a coprime to m?"]
+54940|q|["up to 4 stickers each of a man, woman, boy, girl, baby, dog or cat","up to 4 stickers in total, each one being a man, woman, boy, girl, baby, dog or cat"]
+55094|q|["of a trapezoid with","of an isosceles trapezoid with"]
+53327|ac|banach tarski theorem
+53387|ac|de morgan's laws
+53407|ac|x=-2, 4
+53526|ac|x=-3, 13
+53527|ac|sd
+53527|ac|std dev
+53561|ac|cosine of x
+53561|ac|cos
+53570|ac|x=1/2
+53577|ac|(2,3,6)/7
+53601|ac|(-12,-5)/13
+53610|ac|i, -2, and -3/4
+53617|ac|carmichael lambda function
+53671|ac|x=-9
+53733|ac|t=4
+53801|ac|12021102 base 3
+53801|ac|12021102 (base 3)
+53840|ac|((1-2sqrt(3))/2, (2+sqrt(3))/2)
+53965|ac|hollow matrix
+53966|ac|2^-3
+53978|ac|2/sqrt(3)
+54092|ac|none
+54134|ac|5/sqrt(2)
+54173|ac|2 2/3
+54894|ac|8:00 pm
+54894|ac|20:00
+55087|ac|0 shells, 6 dots, 6 lines
+55095|ac|0-8i
+55209|ac|cylindrical coordinate system
+55210|ac|archimedes spiral
+55210|ac|spiral of archimedes
+55210|ac|archimedes' spiral
+55302|ac|45 cents
+55302|ac|$.45
+53680|rj|x-1
+53852|rj|1:7
+54860|rj|80 hours
+55518|rm|
+55685|rm|
+55576|a|65/153
+55638|a|Z
+55655|a|425
+55674|a|560
+55713|a|√2/2
+55753|a|94
+55802|a|40%-60%
+55937|a|11/18
+55966|a|2/5 + (2/5)ln(5/2)
+68829|a|40
+68877|a|102
+55598|q|["= -144","= -148"]
+55827|q|["a sum of 2 fibonacci numbers","a sum of non-consecutive fibonacci numbers"]
+55366|ac|150pi
+55366|ac|150π
+55366|ac|150 pi cm^2
+55398|ac|65pi
+55398|ac|65π
+55482|ac|1/√2
+55482|ac|1/sqrt(2)
+55589|ac|x=5
+55603|ac|circle, line, cardioid
+55603|ac|circle line cardioid
+55733|ac|sin(x)+sin(x)sec^2(x)
+55733|ac|sin(x)(1+sec^2(x))
+55768|ac|sin(x)-(1/3)sin^3(x)+C
+55787|ac|f(z)=ze^z
+55787|ac|z*e^z
+55795|ac|18pi
+55795|ac|18π
+55812|ac|26 base 8
+55842|ac|x(t)=5e^(-bt)
+55971|ac|2/sqrt(3)
+68090|ac|3.75 dollars
+68138|ac|0
+68179|ac|statement 1
+68482|ac|cevian line
+68593|ac|stationary point
+68712|ac|2 bits
+68876|ac|1/2 + sqrt(13)/2
+69043|ac|sqrt(132)
+69059|ac|statements 1 and 3
+69092|a|X
+69167|a|35
+69248|a|(1 - 3√3/2, √3 + 3/2)
+69615|a|7
+69713|a|25π
+69938|a|4
+70158|rm|
+69899|q|["when the domain is non-negative real numbers","when the domain is x ≥ 3"]
+69922|q|["larger than 1","larger than 3"]
+69071|ac|75 yards
+69077|ac|1 1/8
+69101|ac|sqrt(4050)
+69142|ac|sqrt(48)
+69145|ac|x=1, x=-2
+69185|ac|166 2/3
+69243|ac|(2pi+6)/pi
+69299|ac|1 1/3
+69363|ac|never
+69454|ac|sqrt(50)
+69490|ac|±2
+69494|ac|x=2, y=1
+69595|ac|-2/(5sqrt(14))
+69631|ac|none
+69705|ac|e^W(ln 10)
+69729|ac|32 sec(4x)^2 tan(4x)
+69729|ac|32tan(4x)/cos^2(4x)
+69733|ac|1/e^pi
+69767|ac|y=-0.125
+69788|ac|(4, 3)
+69788|ac|<4, 3>
+69867|ac|Bertrand-Chebyshev theorem
+69883|ac|5^3
+69899|ac|f^-1(x)=sqrt(x)+3
+69968|ac|x=2
+69984|ac|mean 70, sd 9
+70108|ac|sqrt(67500)
+70214|ac|5/sqrt(119)
+70214|ac|5/√119
+69248|rj|(1-3√3/2, √3/2+3/2)
+69494|rj|(1, 2)
+69733|rj|e^π
+70144|rj|i
+70936|a|214/25
+71027|a|25
+71297|a|W
+71304|a|2.5
+71418|a|10√61/61
+70600|rm|
+70604|rm|
+71431|rm|
+70344|q|["distinct integers n is","distinct integers x is"]
+70280|ac|7/3 - sqrt(7)/3
+70299|ac|cos(x)
+70299|ac|cos x
+70309|ac|<0,0,-18>
+70309|ac|(0,0,-18)
+70357|ac|Glasser's theorem
+70469|ac|+-2, +-sqrt(3)
+70521|ac|0x4C9
+70525|ac|AC
+70551|ac|-1, +-i
+70646|ac|ln(x)+ln(y)+ln(z)+1
+70749|ac|4 and algebraic
+70749|ac|4, algebraic
+70884|ac|C transpose B A
+70955|ac|x^x < x^e < e^x
+71048|ac|(+-4, 0)
+71060|ac|<8sin(x)cos(x)cos(y), -4sin^2(x)sin(y)>
+71133|ac|-cos(t)/sin(t)
+71253|ac|tanh
+72031|ac|none
+72031|ac|none of them
+72075|ac|statement 2
+70309|rj|-18
+70481|rj|(1+sqrt(3), 1-sqrt(3))
+71134|rj|36pi

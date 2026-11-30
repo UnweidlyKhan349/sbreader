@@ -592,13 +592,13 @@
 {"i":70517,"m":3,"set":{"s":"bio","q":"Researchers in the Reddien group at MIT deployed singlecell RNA sequencing while investigating planarian regeneration. By name or number, identify all of the following four choices that explain why single-cell RNA sequencing in bacteria is more difficult than in mammals: 1) High coverage in RNA contigs 2) Lack of polyadenylated mRNA 3) Scarcity of total RNA 4) Low sensitivity with rRNA"}},
 {"i":70518,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":70520,"m":25,"set":{"q":"For four vectors u1, u2, v1, and v2 in the first quadrant of the plane, even if u1 has a smaller slope than v1 and u2 has a smaller slope than v2, it is possible for the vector u1 + u2 to have a larger slope than the vector v1 + v2 . This innocent fact about vectors manifests in what real-world phenomenon?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70521,"m":42}],
+{"i":70521,"m":42,"set":{"a.ac":["0x4C9"]}}],
 [
 {"i":70522,"m":26},
 {"i":70523,"m":27,"set":{"q":"Andrew is trying to ice skate through a circular loopde-loop with radius 2 meters. If there is no frictional energy loss in this loop, what is the minimum speed, in meters per second to the nearest integer, that Andrew needs at the beginning of the loop to clear it?"}},
 {"i":70524,"m":36,"set":{"a.ac":["Peierls instability"]}}],
 [
-{"i":70525,"m":592,"set":{"q":"The Banach-Tarski Paradox is a theorem stating that a sphere can be divided into finitely many pieces that can be rearranged to form two spheres of the same size. What somewhat controversial postulate commonly used in set theory is required to prove this theorem?"}},
+{"i":70525,"m":592,"set":{"q":"The Banach-Tarski Paradox is a theorem stating that a sphere can be divided into finitely many pieces that can be rearranged to form two spheres of the same size. What somewhat controversial postulate commonly used in set theory is required to prove this theorem?","a.ac":["Choice","Well-Ordering Principle","AC"]}},
 {"i":70527,"m":596,"set":{"q":"The Sunyaev-Zel’dovich effect, which is used by cosmologists to study the cosmic microwave background in galaxy clusters, is a result of which of the following physical phenomena?","c.X":"Bremsstrahlung"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":70530,"m":59,"set":{"s":"bio","q":"Researchers in the Voigt group at MIT are developing novel gene pathways to produce new molecules in bacteria. What is the name for a group of genes in bacteria under the same promoter?"}}],
@@ -616,7 +616,7 @@
 {"i":70549,"m":26},
 {"i":70550,"m":28,"set":{"q":"Which of the following animals would exhibit a pulmocutaneous circuit?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":70551,"m":187,"set":{"q":"Find the roots of the quartic equation x^4 + 2x^3 + 2x^2 + 2x + 1 = 0."}},
+{"i":70551,"m":187,"set":{"q":"Find the roots of the quartic equation x^4 + 2x^3 + 2x^2 + 2x + 1 = 0.","a.ac":["-1, +-i"]}},
 {"i":70552,"m":190,"set":{"q":"Antidepressant medications such as fluoxetine (Prozac) and sertraline (Zoloft) work by which of the following mechanisms?","c.Z":"Serotonin-norepinephrine reuptake inhibition"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":70554,"m":18}],

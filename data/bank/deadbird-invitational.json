@@ -392,7 +392,7 @@
 {"rl":"DBHSST round 3","r":3,"u":"https://drive.google.com/file/d/1Gj9UgDSt3pRb_THL6YU5qU91mH1_1ZcN/view","q":[
 {"i":71047,"s":"phys","f":"SA","qt":"tossup","n":16,"q":"What type of interference, commonly used by noisecancelling headphones, occurs when the resultant wave has a lesser amplitude than either of the interacting waves?","a":{"t":"DESTRUCTIVE"}}]},
 {"rl":"DBHSST round 5","r":5,"u":"https://drive.google.com/file/d/1nzO6N_tNl1MYXalIFb9GW6khc3M4oFbj/view","q":[
-{"i":71048,"s":"math","f":"SA","qt":"bonus","n":5,"q":"What are the coordinates of the vertices of the hyperbola with equation x^2 over 16 minus y^2 over 25 equals 1?","a":{"t":"(-4, 0), (4, 0)"}}]},
+{"i":71048,"s":"math","f":"SA","qt":"bonus","n":5,"q":"What are the coordinates of the vertices of the hyperbola with equation x^2 over 16 minus y^2 over 25 equals 1?","a":{"t":"(-4, 0), (4, 0)","ac":["(+-4, 0)"]}}]},
 {"rl":"DBHSST round 5","r":5,"u":"https://drive.google.com/drive/folders/13GVZwEB73qxjo6r6cUKfdT7FiOHpapDb","q":[
 {"i":71049,"s":"chem","f":"MC","qt":"tossup","n":21,"q":"Which of the following pairs of water-soluble substances will create a buffer solution?","a":{"t":"Carbonic acid and sodium bicarbonate","l":"Y"},"c":{"W":"Sucrose and sulfuric acid","X":"Sodium chloride and nitric acid","Y":"Carbonic acid and sodium bicarbonate","Z":"Ammonium chloride and glucose"}}]},
 {"rl":"DBHSST round 6","r":6,"u":"https://drive.google.com/file/d/1I6hc53PPiF05rUHglrQt_SAX7-AXdRL3/view","q":[

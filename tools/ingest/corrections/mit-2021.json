@@ -594,7 +594,7 @@
 [
 {"i":70882,"m":3,"set":{"s":"ess"}},
 {"i":70883,"m":7,"set":{"q":"The solutions to the equation x^4 + x^3 + x + 1 = 0 are graphed on the complex plane. What is the area of the convex polygon bounded by those points?","c.W":"√3/4","c.X":"√3/2","c.Y":"3√3/4","c.Z":"√3","a.t":"3√3/4"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70884,"m":40,"set":{"q":"What is the transpose of the following matrix product: AT B T C","a.t":"C T BA"}}],
+{"i":70884,"m":40,"set":{"q":"What is the transpose of the following matrix product: AT B T C","a.t":"C T BA","a.ac":["C transpose B A"]}}],
 [
 {"i":70888,"m":39}],
 [

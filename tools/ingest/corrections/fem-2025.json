@@ -554,18 +554,18 @@
 {"i":53558,"m":342,"set":{"q":"The vertices of a polygon are labeled A, B, C, and so on, in that order. If angle BAC is found to be 12 degrees, how many sides does the polygon have?","a.t":"15"}}],
 [
 {"i":53560,"m":349,"set":{"f":"SA","q":"Find the number of stereoisomers of the compound [CoCl3(NH3)3]"}},
-{"i":53561,"m":350},
+{"i":53561,"m":350,"set":{"a.ac":["cosine of x","cos"]}},
 {"i":53562,"m":353,"set":{"f":"SA","a.t":"3, 1, 2"}},
 {"i":53563,"m":359},
 {"i":53564,"m":362,"set":{"q":"An airplane flying at constant velocity v with power output P experiences quadratic drag. If an identical airplane is flying at velocity 3v, what is its power output in terms of P?","a.t":"27P"}},
 {"i":53565,"m":364,"set":{"q":"Rank the following acids in the order of increasing acidity. 1) H3BO3 2) HClO3 3) H3PO4","a.t":"1, 3, 2"}},
 {"i":53566,"m":365,"set":{"q":"Rank the following three cycloalkanes in terms of increasing heat of combustion per CH2 group. 1) Cyclobutane 2) Cyclohexane 3) Cyclopentane","a.t":"2, 3, 1"}},
-{"i":53570,"m":374,"set":{"q":"Compute all real solutions of the equation x^10 = (x − 1)^10","a.t":"1/2"}}],
+{"i":53570,"m":374,"set":{"q":"Compute all real solutions of the equation x^10 = (x − 1)^10","a.t":"1/2","a.ac":["x=1/2"]}}],
 [
 {"i":53572,"m":76,"set":{"q":"The IR spectrum of SnCl2 exhibits absorptions at 352, 334, and 120 cm^(−1) . What shape does this data suggest for the molecule?"}},
 {"i":53573,"m":78,"set":{"a.t":"14"}},
 {"i":53576,"m":94,"set":{"q":"Roshan throws an object of mass 2 kg in a constant gravitational field downwards of magnitude 10 N/kg. There is a constant wind force to the left of magnitude 20 N. At what acute angle, measured with respect to the horizontal and in degrees, must he throw the ball to maximize the distance between its landing point and its initial position?","a.t":"22.5°"}},
-{"i":53577,"m":96},
+{"i":53577,"m":96,"set":{"a.ac":["(2,3,6)/7"]}},
 {"i":53578,"m":108,"set":{"q":"Rank the following three solutions by increasing osmotic pressure. 1) 1 mol CaCl2 dissolved in 1 kg water 2) 2 mol AlCl3 dissolved in 5 kg water 3) 5 mol C12H22O11 dissolved in 10 kg water","a.t":"3, 2, 1"}},
 {"i":53579,"m":113,"set":{"q":"How many unique pairs of integers x and y are solutions to the equation x^2 − 4y^2 = 36?"}}],
 [
@@ -581,27 +581,26 @@
 {"i":53594,"m":440,"set":{"q":"Triangle ABC has an altitude with length 4 and an altitude with length 5. What is the minimum integer length of the third altitude?"}},
 {"i":53595,"m":441,"set":{"q":"What point on the circle with equation (x − 1)^2 + (y + 3)^2 = 100 is closest to the point (16, 17)?"}}],
 [
-{"i":53601,"m":127,"set":{"q":"What is the unit vector in the direction of steepest descent of the function f(x, y) = 5x^2 + 2xy + y^3 at the point (1, 1)?","a.t":"(-12/13, -5/13)"}},
+{"i":53601,"m":127,"set":{"q":"What is the unit vector in the direction of steepest descent of the function f(x, y) = 5x^2 + 2xy + y^3 at the point (1, 1)?","a.t":"(-12/13, -5/13)","a.ac":["(-12,-5)/13"]}},
 {"i":53603,"m":132,"set":{"f":"SA"}},
 {"i":53604,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":13,"q":"Order the following four minerals by increasing solubility in ocean water: 1) Halite 2) Gypsum 3) Calcite 4) Aragonite","a":true,"a.t":"3, 4, 2, 1"},"order":["s","f","qt","n","q","a"]},
 {"i":53605,"m":137,"set":{"f":"SA","q":"Order the following three groups by increasing proportion of E-alkene product in a Wittig reaction if coupled to the ylide carbanion: 1) Ester 2) Methyl 3) Phenyl","a.t":"2, 3, 1"}},
 {"i":53606,"m":140,"set":{"a.t":"1024"}},
 {"i":53607,"m":144,"set":{"q":"Order the following three ketone reactions by increasing K_eq for the forward reaction: 1) Acetal formation from cyclohexanone 2) Wolff-Kishner reduction of butanone 3) Cyanohydrin formation from acetone","a.t":"1, 3, 2"}}],
 [
-{"i":53610,"m":13,"set":{"q":"The Mandelbrot set consists of all complex numbers c such that the sequence obtained by repeatedly applying the transformation f(z) = z^2 + c to the number 0 remains bounded. Select ALL of the following numbers that are contained in the Mandelbrot set: 1) 1 2) i 3) -2 4) − 3/4","a.t":"2, 3, 4"}},
+{"i":53610,"m":13,"set":{"q":"The Mandelbrot set consists of all complex numbers c such that the sequence obtained by repeatedly applying the transformation f(z) = z^2 + c to the number 0 remains bounded. Select ALL of the following numbers that are contained in the Mandelbrot set: 1) 1 2) i 3) -2 4) − 3/4","a.t":"2, 3, 4","a.ac":["i, -2, and -3/4"]}},
 {"i":53611,"m":15,"set":{"f":"SA","q":"While performing an ELISA, Selena accidentally adds betamercaptoethanol to an antibody solution. If she runs a Western blot on this sample, which of the following will be observed? 1) 2 bands of equal intensity 2) 3 bands of equal intensity 3) 2 bands of different intensity 4) 3 bands of different intensity","a.t":"2 bands of equal intensity"}},
 {"i":53612,"m":28,"set":{"q":"Select ALL of the following statements that are true of matrices A and B: 1) det(AB) = det(A) det(B) 2) det(A + B) = det(A) + det(B) 3) (AB)^T = A^T B^T","a.t":"1"}}],
 [
 {"i":53614,"m":396,"set":{"q":"In homogenized barycentric coordinates, what are the coordinates of the centroid of the reference triangle?","a.t":"(1/3, 1/3, 1/3)"}},
 {"i":53616,"m":404,"set":{"q":"Identify all of the following three properties that are satisfied by the Hessian matrix of the function f(x, y) = (x^2 − y^2)/2: 1) Invertible 2) Symmetric 3) Orthogonal","a.t":"All"}},
-{"i":53617,"m":405,"set":{"q":"For a positive integer n, what function of n yields the smallest positive integer n such that a^(n) ≡ 1 (mod m) for every integer a coprime to n?","a.t":"Carmichael function"}},
+{"i":53617,"m":405,"set":{"q":"For a positive integer m, what function of m yields the smallest positive integer n such that a^(n) ≡ 1 (mod m) for every integer a coprime to m?","a.t":"Carmichael function","a.ac":["carmichael lambda function"]}},
 {"i":53618,"m":412,"set":{"q":"What is the area of the region that satisfies the inequalities x^2 + y^2 ≤ 100 and y ≥ 5?","a.t":"100π/3 − 25√3"}}],
 [
 {"i":53619,"m":164,"set":{"a.t":"None"}},
 {"i":53622,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":16,"q":"Shown on the left is the ^(1)H NMR spectrum of 5-chloro-1,3-dimethoxybenzene. Shown on the right is the structure of 5-chloro-1,3-dimethoxybenzene. Answer the following 2 questions about the images: 1) What type of coupling exists between hydrogen atoms (A) and (B)? 2) Match each of the hydrogen environments on the right image (A, B, or C) to the corresponding signal of the ^(1)H NMR spectrum (1, 2, or 3).","a":true,"a.t":"1) ^(4)J_HH coupling; 2) A-1, B-2, C-3","a.ac":["Allylic coupling","W-coupling","4J coupling"],"im":[{"f":"fem-2025/53622.webp","w":1325,"h":629}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":53623,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":18,"q":"Answer the following three questions using the spectrum shown: 1) Using the spectrum shown, identify the feature labeled A, which consists of numerous narrow absorption lines between the quasar’s Lyman-α emission and shorter wavelengths. 2) Each line in the erratic line in the spectrum corresponds to what type of structure along the line of sight? 3) The Lyman-α lines appear at different wavelengths because of what cosmological effect?","a":true,"a.t":"1) Lyman-α forest; 2) HI cloud; 3) Doppler effect","a.ac":["Redshift"],"im":[{"f":"fem-2025/53623.webp","w":1257,"h":832}]},"order":["s","f","qt","n","q","a","im"]},
-{"i":53624,"m":180,"set":{"q":"What is the arc length from x = 1 to x = 4/3 of the function y = x^(1.5)?","a.t":"56/27"}},
-{"i":53625,"m":187,"set":{"a.t":"45"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":53624,"m":180,"set":{"q":"What is the arc length from x = 1 to x = 4/3 of the function y = x^(1.5)?","a.t":"(64 - 13√13)/27"}}],
 [
 {"i":71092,"m":19,"set":{"q":"A charged capacitor of capacitance 2F is connected in series with a 3Ω resistor. If the capacitor is then discharged, to the nearest tenth of a second how long does it take for the charge on the capacitor to drop to 50% of its initial value?"}}],
 [

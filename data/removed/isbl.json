@@ -1,0 +1,5 @@
+[
+{"rl": "2024 ISBI SE1 - Final", "r": 4, "u": "https://lebot.djiang.xyz/packets/ISBL/2024%20ISBI%20SE1%20-%20Final.pdf","q":[
+{"i":48693,"s":"math","f":"MC","qt":"tossup","n":null,"q":"Which of the following polynomials is divisible by x + 2?","a":{"t":"x^3 + 8","l":"X"},"c":{"W":"x^2 + 4","X":"x^3 + 8","Y":"x^4 + 16","Z":"x^5 + 32"},"pg":8,"x":"Both x^3 + 8 and x^5 + 32 equal 0 at x = -2, so two choices are divisible by x + 2."}
+]}
+]

@@ -576,7 +576,7 @@
 [
 {"i":70933,"m":15,"set":{"q":"What is the integral from -3π to 4π of 2x − sin(x) dx?","a.t":"7π^2 + 2"}}],
 [
-{"i":70936,"m":207,"set":{"q":"Let a, b, and c be the roots of the polynomial x^3 − 7x^2 + 12x + 5. What is 1/a^2 + 1/b^2 + 1/c^2?"}}],
+{"i":70936,"m":207,"set":{"q":"Let a, b, and c be the roots of the polynomial x^3 − 7x^2 + 12x + 5. What is 1/a^2 + 1/b^2 + 1/c^2?","a.t":"214/25"}}],
 [
 {"i":70937,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":70938,"m":36,"set":{"q":"Points A, B, C, and D lie on a circle in that order such that AB = 10, BC = 5, CD = 3 and DA = 9. What is the value of AC * BD?"}}],
@@ -595,7 +595,7 @@
 {"i":70953,"m":74,"set":{"f":"MC","q":"When the expression 81^2 + 81^2 + 81^2 is written in the form (√3)^n, what is n?","c":true,"c.W":"9","c.X":"10","c.Y":"14","c.Z":"18","a.t":"18","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":70954,"m":29,"set":{"q":"Consider the number F, which is equal to [2 0 2 3 base 4]. How many base 2 numbers T end with the digit 0 and satisfy the inequality 0 < T < F?"}},
-{"i":70955,"m":35,"set":{"q":"Order the integral from 1 to e of the following 3 functions from smallest to largest value: 1) x^x 2) x^e 3) e^x"}},
+{"i":70955,"m":35,"set":{"q":"Order the integral from 1 to e of the following 3 functions from smallest to largest value: 1) x^x 2) x^e 3) e^x","a.ac":["x^x < x^e < e^x"]}},
 {"i":70956,"m":44,"set":{"q":"If the greatest common denominator of two positive numbers a and b is 5 and the least common multiple of a and b is 20, what is the least possible sum of a and b?"}}],
 [
 {"i":70957,"m":15,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

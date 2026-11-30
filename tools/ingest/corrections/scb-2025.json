@@ -442,7 +442,7 @@
 {"i":28351,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":28352,"m":39}],
 [
-{"i":44075,"m":26,"set":{"f":"MC","q":"How many ordered triples of integers (a,b,c) have the property that a*b*c = 2025?","c":true,"c.W":"60","c.X":"72","c.Y":"90","c.Z":"108","a.t":"90","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
+{"i":44075,"m":26,"set":{"f":"MC","q":"How many ordered triples of positive integers (a,b,c) have the property that a*b*c = 2025?","c":true,"c.W":"60","c.X":"72","c.Y":"90","c.Z":"108","a.t":"90","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":44076,"m":27}],
 [
 {"i":44077,"m":27,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],

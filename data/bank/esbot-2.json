@@ -576,7 +576,7 @@
 {"rl":"DE7","r":7,"u":"https://drive.google.com/file/d/1ieHwb7YaOGY4sXMneHGvCPVmF3EUQZTe/view","q":[
 {"i":70933,"s":"math","f":"SA","qt":"bonus","n":8,"q":"What is the integral from -3π to 4π of 2x − sin(x) dx?","a":{"t":"7π^2 + 2"}}]},
 {"rl":"DE8","r":8,"u":"https://drive.google.com/drive/folders/1PAsTEqru1GXl_wwheX1GioDrDooCWVeY","q":[
-{"i":70936,"s":"math","f":"SA","qt":"bonus","n":12,"q":"Let a, b, and c be the roots of the polynomial x^3 − 7x^2 + 12x + 5. What is 1/a^2 + 1/b^2 + 1/c^2?","a":{"t":"–1"}}]},
+{"i":70936,"s":"math","f":"SA","qt":"bonus","n":12,"q":"Let a, b, and c be the roots of the polynomial x^3 − 7x^2 + 12x + 5. What is 1/a^2 + 1/b^2 + 1/c^2?","a":{"t":"214/25"}}]},
 {"rl":"DE8","r":8,"u":"https://drive.google.com/file/d/1Q-bPeal3iED6T3HTmuIPwogUq9PvIVGx/view","q":[
 {"i":70937,"s":"chem","f":"MC","qt":"tossup","n":16,"q":"An SN1 reaction is carried out on a chiral center of a substrate. Which of the following best describes the stereochemical outcome?","a":{"t":"Partial inversion with a preference for inversion of configuration","l":"X"},"c":{"W":"Complete inversion of the stereocenter","X":"Partial inversion with a preference for inversion of configuration","Y":"Partial inversion with a preference for retention of configuration","Z":"Nearly perfectly racemic"}},
 {"i":70938,"s":"math","f":"SA","qt":"tossup","n":19,"q":"Points A, B, C, and D lie on a circle in that order such that AB = 10, BC = 5, CD = 3 and DA = 9. What is the value of AC * BD?","a":{"t":"75"}}]},
@@ -595,7 +595,7 @@
 {"i":70953,"s":"math","f":"MC","qt":"tossup","n":15,"q":"When the expression 81^2 + 81^2 + 81^2 is written in the form (√3)^n, what is n?","a":{"t":"18","l":"Z"},"c":{"W":"9","X":"10","Y":"14","Z":"18"}}]},
 {"rl":"RR4","r":4,"u":"https://drive.google.com/file/d/1V8VMtKpwz8Lo-rCLB3Hfa5ghgh4ggzl0/view","q":[
 {"i":70954,"s":"math","f":"SA","qt":"bonus","n":15,"q":"Consider the number F, which is equal to [2 0 2 3 base 4]. How many base 2 numbers T end with the digit 0 and satisfy the inequality 0 < T < F?","a":{"t":"69"}},
-{"i":70955,"s":"math","f":"SA","qt":"bonus","n":18,"q":"Order the integral from 1 to e of the following 3 functions from smallest to largest value: 1) x^x 2) x^e 3) e^x","a":{"t":"1, 2, 3"}},
+{"i":70955,"s":"math","f":"SA","qt":"bonus","n":18,"q":"Order the integral from 1 to e of the following 3 functions from smallest to largest value: 1) x^x 2) x^e 3) e^x","a":{"t":"1, 2, 3","ac":["x^x < x^e < e^x"]}},
 {"i":70956,"s":"math","f":"SA","qt":"tossup","n":23,"q":"If the greatest common denominator of two positive numbers a and b is 5 and the least common multiple of a and b is 20, what is the least possible sum of a and b?","a":{"t":"25"}}]},
 {"rl":"RR5","r":5,"u":"https://drive.google.com/file/d/1WQy6VAq1jFbgY-6LEgxleKHpq-49cld4/view","q":[
 {"i":70957,"s":"chem","f":"MC","qt":"bonus","n":8,"q":"The compound Hg2Cl2 decomposes into HgCl2 and Hg endothermically. Which of the following best describes the spontaneity of the decomposition reaction?","a":{"t":"Spontaneous at high temperatures","l":"X"},"c":{"W":"Spontaneous at low temperature","X":"Spontaneous at high temperatures","Y":"Always spontaneous","Z":"Never spontaneous"}},

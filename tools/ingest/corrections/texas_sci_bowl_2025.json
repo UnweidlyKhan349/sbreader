@@ -626,7 +626,7 @@
 {"i":69865,"m":31,"set":{"q":"Krutharth sets up an electric field of (2x + y)î + e^x ĵ Newtons per coulomb in the x-y plane, where x and y are measured in meters. He then places an ideal electric dipole with dipole moment 10î coulomb-meters at the origin. What is the force, in Newtons, felt by the dipole?","a.t":"20î + 10ĵ"}}],
 [
 {"i":69866,"m":637,"set":{"q":"What is the slope of the intersection chord of the two circles given by the equations x^2 + y^2 + 4x − 6y = 0 and x^2 + y^2 − 4x − 2y = 4?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69867,"m":638,"set":{"q":"Which postulate, proven by Chebyshev, states that for every positive integer n greater than 1, there exists a prime number strictly between n and 2n?"}}],
+{"i":69867,"m":638,"set":{"q":"Which postulate, proven by Chebyshev, states that for every positive integer n greater than 1, there exists a prime number strictly between n and 2n?","a.ac":["Bertrand-Chebyshev theorem"]}}],
 [
 {"i":69869,"m":7,"set":{"q":"What is the sum of the roots of the equation 8^x − 6 · 4^x − 3 · 2^x + 4 = 0?"}}],
 [
@@ -641,7 +641,7 @@
 [
 {"i":69881,"m":14,"set":{"q":"At depths below 300 km in a Wadati-Benioff zone, which of the following is the primary mechanism thought to be responsible for generating earthquakes?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69882,"m":19,"set":{"q":"Suzuko created a supercrop by identifying 5 high-fitness mutant corn strains and introducing one of these strains at a time to a population of corn under high selective pressure every four generations. The final population had multiple very-high-fitness individuals exhibiting all 5 mutant traits. However, when Aryan replicated the experiment, introducing the strains in a different order, his final population was genetically identical to wild-type. This implies the presence of what genetic phenomenon in this set of genes?"}},
-{"i":69883,"m":22,"set":{"q":"What is the largest power of 5 that divides 2^25 +3^25?"}},
+{"i":69883,"m":22,"set":{"q":"What is the largest power of 5 that divides 2^25 +3^25?","a.ac":["5^3"]}},
 {"i":69884,"m":23,"set":{"q":"How many distinct roots does the polynomial (x − 1)(x^2 − 1)... (x^7 − 1) have?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69885,"m":39,"set":{"q":"Roundup-Ready soybeans are resistant to the glyphosatederived herbicide Roundup because they have a mutant version of the EPSP Synthase gene. This gene is important to what metabolic pathway that can synthesize amino acids like tryptophan?","a.t":"Shikimic Acid Pathway","a.ac":["Shikimate Pathway"]}}],
 [
@@ -657,7 +657,7 @@
 [
 {"i":69896,"m":2},
 {"i":69898,"m":19,"set":{"q":"What is the name of the most stable threedimensional conformation of cyclohexane, characterized by minimal torsional strain?","a.ac":["chair conformation"]}},
-{"i":69899,"m":21,"set":{"q":"What is the inverse of the function f(x) = x^2 − 6x + 9 when the domain is non-negative real numbers?","a.t":"√x + 3"}},
+{"i":69899,"m":21,"set":{"q":"What is the inverse of the function f(x) = x^2 − 6x + 9 when the domain is x ≥ 3?","a.t":"√x + 3","a.ac":["f^-1(x)=sqrt(x)+3"]}},
 {"i":69900,"m":27}],
 [
 {"i":69902,"m":559,"set":{"q":"For a reaction with the rate law Rate = k[NO]^2[Cl], what is the overall order of the reaction?"}}],
@@ -689,7 +689,7 @@
 [
 {"i":69921,"m":5,"set":{"q":"The standard reduction potential of Au^(+) to Au is +1.69 V. The standard reduction potential of Au^(3+) to Au is +1.40 V. To three significant figures, what is the standard reduction potential of Au^(3+) to Au^(+)?"}}],
 [
-{"i":69922,"m":235,"set":{"q":"Let x be some real number larger than 1. If log_3(x) = x/9, find x."}}],
+{"i":69922,"m":235,"set":{"q":"Let x be some real number larger than 3. If log_3(x) = x/9, find x."}}],
 [
 {"i":69924,"m":25,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [

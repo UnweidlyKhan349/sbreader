@@ -242,14 +242,14 @@
 {"i":22374,"m":34,"set":{"s":"ess","q":"Scientists at Niskayuna Newtons Lab are researching the various layers of the earth. What is the approximate depth of the Earth’s D'’ layer?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22375,"m":35,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":45188,"m":21,"set":{"f":"SA","q":"What is the shortest distance between the point (4,3) and the equation 3y=5x+1?","a.t":"6√34/17"}}],
+{"i":45188,"m":21,"set":{"f":"SA","q":"What is the shortest distance between the point (4,3) and the equation 3y=5x+1?","a.t":"6√34/17","a.ac":["12/sqrt(34)"]}}],
 [
 {"i":45189,"m":26,"set":{"q":"What is the lowest unoccupied molecular orbital in a molecule of O2?","c":true,"c.W":"Sigma 2p","c.X":"Pi 2p","c.Y":"Pi 2p star","c.Z":"Sigma 2p star","a.t":"Sigma 2p star","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
 {"i":45190,"m":13,"set":{"q":"Which of the following functional group changes would be necessary to convert Chlorophyll A to Chlorophyll B?","c":true,"c.W":"Ketone to Methyl","c.X":"Methyl to Ketone","c.Y":"Aldehyde to Methyl","c.Z":"Methyl to Aldehyde","a.t":"Methyl to Aldehyde","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":45191,"m":23,"set":{"s":"phys","f":"SA","q":"Researchers at the Very Large Telescope use four telescopes named Antu, Kueyen, Melipal, and Yepun to observe the universe. Given that each of these telescopes has a primary mirror diameter of 8.2 m and disregarding atmospheric distortion, how far apart would two objects 4.6 × 10^5 km away, emitting an average wavelength of 550 nm, have to be from each other in order to be resolved by a single telescope, to the nearest whole meter?"}}],
 [
-{"i":71060,"m":8,"set":{"q":"If a multivariate function is defined as f(x, y) = 4sin^2(x)cos(y), evaluate ∇f(x, y)","a.t":"8sin(x)cos(x)cos(y)i - 4sin^2(x)sin(y)j"}}],
+{"i":71060,"m":8,"set":{"q":"If a multivariate function is defined as f(x, y) = 4sin^2(x)cos(y), evaluate ∇f(x, y)","a.t":"8sin(x)cos(x)cos(y)i - 4sin^2(x)sin(y)j","a.ac":["<8sin(x)cos(x)cos(y), -4sin^2(x)sin(y)>"]}}],
 [
 {"i":71062,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":9,"q":"What term describes high-density, gravity-driven winds coming off higher elevations which can open up polynyas in ice shelves?","a":true,"a.t":"KATABATIC WINDS"},"order":["s","f","qt","n","q","a"]}],
 [

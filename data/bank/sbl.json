@@ -1113,7 +1113,7 @@
 {"i":70141,"s":"bio","f":"SA","qt":"tossup","n":13,"q":"A population of mice varies in their tail length, with shorter tails being advantageous for balance and longer tails being ideal for movement. If the longer-tailed phenotypes and shorter-tailed phenotypes both have higher fitness than intermediate-tailed phenotypes, what type of selection will likely occur?","a":{"t":"DISRUPTIVE"}},
 {"i":70142,"s":"math","f":"MC","qt":"tossup","n":18,"q":"A unit circle in the coordinate plane has the point (5, 12) on its circumference. Which of the following points could NOT also be on the circumference?","a":{"t":"(6, 10)","l":"Z"},"c":{"W":"(4, 11)","X":"(5, 10)","Y":"(5, 14)","Z":"(6, 10)"}}]},
 {"rl":"Round 12","r":12,"u":"https://drive.google.com/file/d/1iDd3i0n20ub-8CxTVyQN2RZV7kRXXEF1/view","q":[
-{"i":70144,"s":"math","f":"SA","qt":"tossup","n":14,"q":"Simplify the expression i^123.","a":{"t":"–i"}},
+{"i":70144,"s":"math","f":"SA","qt":"tossup","n":14,"q":"Simplify the expression i^123.","a":{"t":"–i","rj":["i"]}},
 {"i":70145,"s":"math","f":"SA","qt":"bonus","n":14,"q":"Jeffrey rolls a fair six-sided die three times. What is the probability that he rolled a 1 at least once?","a":{"t":"91/216"}},
 {"i":70146,"s":"ess","f":"SA","qt":"bonus","n":15,"q":"21 centimeter radiation is produced from a spin-flip transition of an electron between hyperfine levels of which element?","a":{"t":"HYDROGEN","ac":["neutral hydrogen","hi"]}},
 {"i":70147,"s":"bio","f":"SA","qt":"bonus","n":20,"q":"What is the term for the gill-like lungs that spiders use for respiration?","a":{"t":"BOOK LUNGS"}}]},
@@ -1125,7 +1125,6 @@
 {"i":70154,"s":"ess","f":"SA","qt":"tossup","n":2,"q":"In a mid-latitude cyclone, what type of front is formed when the cold front overtakes a warm front?","a":{"t":"OCCLUDED FRONT","ac":["occlusion"]}},
 {"i":70155,"s":"ess","f":"MC","qt":"bonus","n":8,"q":"Which of the following most closely approximates the time of the last geomagnetic reversal, in years?","a":{"t":"1,000,000","l":"Z"},"c":{"W":"1,000","X":"10,000","Y":"100,000","Z":"1,000,000"}},
 {"i":70156,"s":"math","f":"SA","qt":"bonus","n":10,"q":"How many positive three-digit integers have a bigger units digit than tens digit?","a":{"t":"405"}},
-{"i":70158,"s":"math","f":"MC","qt":"tossup","n":15,"q":"A group on the integers mod 256 is abelian. Which of the following operations could NOT be the operation associated with this group?","a":{"t":"Subtraction","l":"X"},"c":{"W":"Addition","X":"Subtraction","Y":"Multiplication","Z":"Binary XOR"}},
 {"i":70160,"s":"math","f":"SA","qt":"bonus","n":19,"q":"What is the indefinite integral of the tangent squared of x with respect to x?","a":{"t":"tan(x) – x + C"}}]},
 {"rl":"Round2","r":2,"u":"https://drive.google.com/file/d/1D9ZJp2Q_KqzATYDfxYBh7qijChsJVbSN/view","q":[
 {"i":70162,"s":"math","f":"SA","qt":"tossup","n":3,"q":"What is the distance between the points (8, –4) and (3, 8)?","a":{"t":"13"}},

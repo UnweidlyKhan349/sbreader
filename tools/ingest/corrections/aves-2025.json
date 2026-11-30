@@ -523,7 +523,7 @@
 {"i":70745,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":70746,"m":19,"set":{"a.t":"Negative; the transition state resembles the reactants more than the products"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":70747,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70749,"m":31},
+{"i":70749,"m":31,"set":{"a.ac":["4 and algebraic","4, algebraic"]}},
 {"i":70750,"m":33,"set":{"q":"In certain plants, a single large P-protein body called a forisome is formed that does not disperse. Identify all of the following four characteristics that the plant possessing a forisome could have: 1) Coleoptile in the seed; 2) Flagellated spores; 3) Vessel elements in the xylem; 4) Leghemoglobin in the root nodules."}}],
 [
 {"i":70753,"m":15},

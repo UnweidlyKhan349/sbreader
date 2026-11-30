@@ -230,7 +230,7 @@
 [
 {"i":68089,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":8,"q":"What is 7^15 (mod 50)?","a":true,"a.t":"43"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":68090,"m":15,"set":{"q":"A coffee shop is trying to determine the optimal price of their coffee. They know that if the price is P, the number of cups sold will be 1200 − 200P . If the average cost to produce 1 cup of coffee is $1.50, what price of coffee will produce the highest total profit?"}},
+{"i":68090,"m":15,"set":{"q":"A coffee shop is trying to determine the optimal price of their coffee. They know that if the price is P, the number of cups sold will be 1200 − 200P . If the average cost to produce 1 cup of coffee is $1.50, what price of coffee will produce the highest total profit?","a.ac":["3.75 dollars"]}},
 {"i":68091,"m":16},
 {"i":68092,"m":17}],
 [
@@ -295,7 +295,7 @@
 [
 {"i":68137,"m":173}],
 [
-{"i":68138,"m":24},
+{"i":68138,"m":24,"set":{"a.ac":["0"]}},
 {"i":68139,"m":25},
 {"i":68140,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68141,"m":27,"set":{"q":"Thai is spinning a ball in a horizontal loop in uniform circular motion. Identify all of following 3 values of the ball that are not changing: 1) Velocity 2) Gravitational force 3) Acceleration"}},
@@ -345,7 +345,7 @@
 {"i":68176,"m":12,"set":{"c.W":"1500 cm^-1","c.X":"2500 cm^-1","c.Y":"3500 cm^-1","c.Z":"4500 cm^-1","a.t":"3500 cm^-1"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68177,"m":13},
 {"i":68178,"m":14,"set":{"q":"What is the difference between the probability of summing to 3 with 2 die, and summing to 3 with 3 die?","c.W":"11/216","c.X":"1/18","c.Y":"13/216","c.Z":"7/108","a.t":"11/216"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68179,"m":15}],
+{"i":68179,"m":15,"set":{"a.ac":["statement 1"]}}],
 [
 {"i":68180,"m":116,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
@@ -748,7 +748,7 @@
 {"i":68478,"m":20},
 {"i":68480,"m":22,"set":{"q":"In square planar transition metal complexes, the rate at which a ligand is substituted in a ligand replacement reaction is highly dependent on the group trans to the ligand. Order the following ligands in increasing effect of accelerating removal of a group trans to itself. 1) nitrite 2) hydroxide 3) cyanide"}},
 {"i":68481,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68482,"m":24}],
+{"i":68482,"m":24,"set":{"a.ac":["cevian line"]}}],
 [
 {"i":68483,"m":355,"set":{"q":"In triangle ABC, let D be point on segment AB, let E be a point on segment BC, and let F be a point on segment CA. If AD/DB = 2/3, BE/EC = 2, and CF/FA = 3/4. Which of the following statements is true about the 3 lines AE, BF, and CD?","c.X":"The 3 lines are concurrent if and only if ∠ABC is a right angle"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [

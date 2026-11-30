@@ -615,7 +615,7 @@
 [
 {"i":69593,"m":13,"set":{"q":"What is the average value of the function f(x) = x^4 over the interval x = 2 to x = 3?"}},
 {"i":69594,"m":41},
-{"i":69595,"m":43,"set":{"a.t":"−√14/35","a.ac":["NEGATIVE SQUARE ROOT OF 14 OVER 35"]}}],
+{"i":69595,"m":43,"set":{"a.t":"−√14/35","a.ac":["NEGATIVE SQUARE ROOT OF 14 OVER 35","-2/(5sqrt(14))"]}}],
 [
 {"i":69596,"m":1},
 {"i":69598,"m":9,"set":{"s":"chem","q":"Scientists at Argonne National Lab have recently formed a 2-dimensional diamond-like structure via compression of few-layer graphene samples. Identify all of the following three statements that are true about this diamond structure: 1) It was formed via compression under 4 to 6 megapascals; 2) The material conducts electricity well; 3) The material formed has a greater hardness than the graphene substrate."}},
@@ -635,7 +635,7 @@
 {"i":69610,"m":29,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69613,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69614,"m":41,"set":{"a.ac":["radiolaria"]}},
-{"i":69615,"m":43}],
+{"i":69615,"m":43,"set":{"a.t":"7"}}],
 [
 {"i":69616,"m":0},
 {"i":69617,"m":3,"set":{"q":"For the function f of x equals x^3 + 3x^2 – 24x + 12 on the domain of the closed interval from –3 to 4, at which of the following x values is the function at its global maximum?","a.t":"–3","a.l":"W"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -653,7 +653,7 @@
 {"i":69628,"m":12,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69629,"m":25,"set":{"s":"chem"}},
 {"i":69630,"m":31,"set":{"a.t":"840/1681"}},
-{"i":69631,"m":32},
+{"i":69631,"m":32,"set":{"a.ac":["none"]}},
 {"i":69632,"m":39,"set":{"a.t":"HYPERCONJUGATION"},"del":["a.ac"]},
 {"i":71542,"m":28}],
 [

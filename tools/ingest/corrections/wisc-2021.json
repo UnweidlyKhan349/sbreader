@@ -364,7 +364,7 @@
 {"i":70103,"m":9,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":70104,"m":11,"set":{"s":"bio","a.ac":["climax","climax stage"]}},
 {"i":70105,"m":12,"set":{"q":"O n a circular loop of a roller coaster, at which point would the normal force exerted by the track onto the car be greatest?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70108,"m":31,"set":{"a.t":"150√3"}},
+{"i":70108,"m":31,"set":{"a.t":"150√3","a.ac":["sqrt(67500)"]}},
 {"i":70109,"m":32}],
 [
 {"i":70112,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

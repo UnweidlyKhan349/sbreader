@@ -636,10 +636,10 @@
 {"i":69140,"m":13,"set":{"q":"Which of the following conditions is present in Hardy- Weinberg equilibrium?","a.t":"Large population"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":69141,"m":42,"set":{"q":"In the Taylor series expansion of e^(3x) about x = 0, what is the coefficient of the x^3 term?"}},
-{"i":69142,"m":43,"set":{"q":"The non-integer solutions to x^6 = 64 are graphed on the complex plane. What is the area of the convex polygon formed by using the solutions as vertices?","a.t":"4√3"}}],
+{"i":69142,"m":43,"set":{"q":"The non-integer solutions to x^6 = 64 are graphed on the complex plane. What is the area of the convex polygon formed by using the solutions as vertices?","a.t":"4√3","a.ac":["sqrt(48)"]}}],
 [
 {"i":69144,"m":14,"set":{"q":"What is the x-value of the vertex of the parabola x = 4y^2 + 16y − 26?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69145,"m":15,"set":{"q":"Solve the following equation over the real numbers: 4^(x+1) = 9 · 2^x − 2."}}],
+{"i":69145,"m":15,"set":{"q":"Solve the following equation over the real numbers: 4^(x+1) = 9 · 2^x − 2.","a.ac":["x=1, x=-2"]}}],
 [
 {"i":69146,"m":329,"set":{"q":"Suppose f(x) = sin(x) + sin(x + 90°). What is the maximum value of f(x)?","a.t":"√2"}}],
 [
@@ -657,7 +657,7 @@
 {"i":69165,"m":43,"set":{"q":"Water has a surface tension of approximately 10^(−2) newtons per meter. The Eotvos number is a dimensionless quantity characterizing the ratio of the significance of gravity to that of surface tension in a specific situation, and surface tension appears in the formula raised to the −1. To the nearest power of 10, what is the Eotvos number of a spherical water droplet near the surface of Earth with a radius of 1 millimeter?","a.ac":["100"]}},
 {"i":69166,"m":12}],
 [
-{"i":69167,"m":83,"set":{"q":"How many ways are there to color the cells of a 3 × 3 square grid each red or blue such that no two blue cells touch along an edge or corner?"}}],
+{"i":69167,"m":83,"set":{"q":"How many ways are there to color the cells of a 3 × 3 square grid each red or blue such that no two blue cells touch along an edge or corner?","a.t":"35"}}],
 [
 {"i":69168,"m":3,"set":{"q":"What is the area bounded by the parabolas y = 4 − x^2 and y = x^2 − 4?"}}],
 [
@@ -675,7 +675,7 @@
 [
 {"i":69184,"m":263,"set":{"q":"Which of the following Köppen classification climates would be the most likely to have significant permafrost?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":69185,"m":25,"set":{"q":"What is the area of the region bounded by the x-axis and the conic with equation y = x^2 − 25?"}}],
+{"i":69185,"m":25,"set":{"q":"What is the area of the region bounded by the x-axis and the conic with equation y = x^2 − 25?","a.ac":["166 2/3"]}}],
 [
 {"i":69187,"m":286,"set":{"q":"What is the units digit of 3^(3^(3^(3^3)))?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [

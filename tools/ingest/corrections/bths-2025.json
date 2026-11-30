@@ -64,7 +64,6 @@
 {"i":43611,"m":18},
 {"i":43612,"m":19,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43613,"m":20,"set":{"q":"Find the radius and center, respectively, of the circle with the equation x^2+y^2 -12x+4y + 15 = 0"}},
-{"i":43614,"m":21,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43615,"m":22,"set":{"q":"Which problem in astronomy conflicts the assumption of an infinite number of stars with the darkness of the night sky, implying the universe had a beginning?"}},
 {"i":43616,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43617,"m":24,"set":{"q":"Which of the following is not a scalar?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -72,7 +71,7 @@
 {"i":43619,"m":27,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43620,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43621,"m":29},
-{"i":43622,"m":30,"set":{"q":"A complex number Z lies in the second quadrant of the complex plane. Out of the four quadrants in the Argand diagram, name the quadrant(s) that Z^2 could lie in."}},
+{"i":43622,"m":30,"set":{"q":"A complex number Z lies in the second quadrant of the complex plane. Out of the four quadrants in the Argand diagram, name the quadrant(s) that Z^2 could lie in.","a.ac":["3 and 4","III and IV","third and fourth quadrants"]}},
 {"i":43623,"m":31,"set":{"q":"Complex number W is positioned at a 30-degree angle from the positive real axis, and complex number Z is positioned at a 45-degree angle from the positive real axis. Let Z' be the reflection of Z across the imaginary axis. What is the angle of the product Z' times W?","a.ac":["11π/12 radians","-195 degrees","-13π/12 radians"]}},
 {"i":43624,"m":32,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43625,"m":33,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -83,7 +82,7 @@
 {"i":43630,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43631,"m":39,"set":{"f":"MC","q":"If the reaction quotient is greater than the equilibrium constant, which of the following is true?","c":true,"c.W":"The system shifts to the left","c.X":"The system shifts to the right","c.Y":"The ratio of initial concentration of reactants to initial concentration of products is too large","c.Z":"None of the above","a.t":"The system shifts to the left","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":43632,"m":40,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":43633,"m":41,"set":{"q":"What is the derivative of e^(x^2)?"}}],
+{"i":43633,"m":41,"set":{"q":"What is the derivative of e^(x^2)?","a.ac":["2xe^(x^2)"]}}],
 [
 {"i":43634,"m":0},
 {"i":43635,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -166,7 +165,7 @@
 {"i":43706,"m":34},
 {"i":43707,"m":35,"set":{"c.W":"[-7,4]","a.t":"[-23,29]","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":43708,"m":36,"set":{"q":"Given that the golden ratio equals (1+√5)/2, compute the golden ratio raised to the 6th power.","a.t":"9 + 4√5"}}],
+{"i":43708,"m":36,"set":{"q":"Given that the golden ratio equals (1+√5)/2, compute the golden ratio raised to the 6th power.","a.t":"9 + 4√5","a.rj":["9-4√5"]}}],
 [
 {"i":43710,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43711,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -215,7 +214,7 @@
 {"i":43751,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43752,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43753,"m":2},
-{"i":43754,"m":3,"set":{"a.t":"602 (3^6-2*2^6+1)"}},
+{"i":43754,"m":3,"set":{"a.t":"602"}},
 {"i":43755,"m":4,"set":{"a.ac":["CONVECTIVE HEAT TRANSFER","convective energy transport"]}},
 {"i":43756,"m":5,"set":{"a.ac":["ASTROMETRIC BINARY STARS","astrometric binary system"]}},
 {"i":43757,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

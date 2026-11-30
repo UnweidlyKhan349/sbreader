@@ -596,13 +596,13 @@
 {"i":69727,"m":379,"set":{"q":"A cloud of gas has an ideal gas equation given as p = ρRT/m where ρ is the constant density of the cloud and m is the individual mass of each gas molecule. The phase speed in the cloud would then be proportional to what power of temperature?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69728,"m":383,"set":{"q":"The ring-opening reaction of an epoxide with which of the following ions has the lowest equilibrium constant?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":69729,"m":31,"set":{"a.t":"32 sec^2(4x) tan(4x)"}}],
+{"i":69729,"m":31,"set":{"a.t":"32 sec^2(4x) tan(4x)","a.ac":["32 sec(4x)^2 tan(4x)","32tan(4x)/cos^2(4x)"]}}],
 [
 {"i":69730,"m":440,"set":{"q":"How many ordered pairs of non-negative integers (a, b) satisfy 24a! = b!?"}}],
 [
 {"i":69731,"m":21,"set":{"q":"Peter wants to solve the integral from 0 to 1 of √(1 − x^2) dx by substituting x = sin(u) and dx = cos(u)du. Which of the following should be the bounds of the new integral?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":69733,"m":470,"set":{"q":"What is the value of the sum from n = 0 to infinity of the alternating series (−π)^n/n!?","a.t":"e^(−π)"}},
+{"i":69733,"m":470,"set":{"q":"What is the value of the sum from n = 0 to infinity of the alternating series (−π)^n/n!?","a.t":"e^(−π)","a.ac":["1/e^pi"],"a.rj":["e^π"]}},
 {"i":69734,"m":471,"set":{"q":"Trapezoid ABCD has point A at (0, 0), point B at (5, 8), point C at (9, 8), and point D at (16, 0). A line passing through the origin intersects CD at point E such that triangle ADE has half of the area of trapezoid ABCD. What is the x-coordinate of point E?"}}],
 [
 {"i":69735,"m":39,"set":{"q":"How many times more likely is a particle to be found in the second state than the first state if a wavefunction of the particle is given by (1/A^2)[(1/2)Ψ_1 + (√3/2)Ψ_2] where 1/A^2 is the normalization constant?"}}],
@@ -640,7 +640,7 @@
 {"i":69765,"m":9,"set":{"q":"A particle’s position on the x-axis is given by the equation x = t^3 − 27t + 4, where t is in seconds. At what values of t is its velocity equal to 0?"}},
 {"i":69766,"m":19,"set":{"q":"Derek is moving at 0.8c in the y-direction and appears to be 2 meters tall in his frame of reference along the y-direction. To an observer, how tall does Derek appear, in meters?"}}],
 [
-{"i":69767,"m":310,"set":{"q":"What is the directrix of the parabola with equation y = 2x^2?"}}],
+{"i":69767,"m":310,"set":{"q":"What is the directrix of the parabola with equation y = 2x^2?","a.ac":["−1/8","y=-0.125"]}}],
 [
 {"i":69770,"m":20,"set":{"q":"The equation x^2 + y^2 = r^2 is the general equation for describing a circle in a plane. What would be the resulting shape if the circle was projected onto all planes parallel to the original plane?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69774,"m":29,"set":{"q":"An aircraft goes supersonic, forming a shockwave. What shape does the shockwave form as it approaches flat ground?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

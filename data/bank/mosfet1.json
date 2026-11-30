@@ -527,7 +527,7 @@
 {"i":33790,"s":"ess","f":"SA","qt":"tossup","n":16,"q":"Pyroxenes are inosilicates that contain chains of silica tetrahedra. What is the charge of the silicate ion in pyroxenes?","a":{"t":"2-","ac":["-2","negative 2","minus 2"]},"pg":8},
 {"i":33791,"s":"ess","f":"SA","qt":"bonus","n":16,"q":"What moon of Saturn has the highest albedo?","a":{"t":"ENCELADUS"},"pg":8}]},
 {"rl":"MOSFET Round 1 (done)","r":1,"u":"https://drive.google.com/file/d/1GMtTDTZaKh4G-LRWSMpfvfgqFxNZiqT6/view","q":[
-{"i":69788,"s":"math","f":"SA","qt":"bonus","n":4,"q":"Let vector u = i + 2j and vector v = 3i + j. What is the value of u + v?","a":{"t":"4i + 3j"}},
+{"i":69788,"s":"math","f":"SA","qt":"bonus","n":4,"q":"Let vector u = i + 2j and vector v = 3i + j. What is the value of u + v?","a":{"t":"4i + 3j","ac":["(4, 3)","<4, 3>"]}},
 {"i":69790,"s":"phys","f":"SA","qt":"tossup","n":13,"q":"3 amps of current flows through a 20-ohm resistor. What is the voltage across the resistor?","a":{"t":"60 VOLTS"}},
 {"i":69791,"s":"math","f":"MC","qt":"bonus","n":16,"q":"How many times does the graph y = (x + 2)^2 (x + 3)^3 cross the line x = 0?","a":{"t":"1","l":"X"},"c":{"W":"0","X":"1","Y":"3","Z":"5"}}]},
 {"rl":"MOSFET Round 1 (done)","r":1,"u":"https://drive.google.com/drive/folders/1y8sgq6nn4MNJ60AiVlsMi2RSVRhGhkEP","q":[

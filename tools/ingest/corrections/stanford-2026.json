@@ -33,7 +33,7 @@
 {"i":42449,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42450,"m":31,"set":{"q":"Identify all of the following three statements that are true of black smoker hydrothermal vents when compared to white smokers: 1) They are hotter; 2) They form closer to a mid ocean ridge; 3) They emit more heavy metals."}},
 {"i":42451,"m":32},
-{"i":42452,"m":33,"set":{"q":"Hua draws three circles with radius 1 with centers O1, O2, and O3 in a plane so that each circle is tangent to the two other circles. If Hua extends line O1 O2 to points A and B, where points A and B each lie on one of the two circles, what is the length of AO3? √","a.t":"7"}},
+{"i":42452,"m":33,"set":{"q":"Hua draws three circles with radius 1 with centers O1, O2, and O3 in a plane so that each circle is tangent to the two other circles. If Hua extends line O1 O2 to points A and B, where points A and B each lie on one of the two circles, what is the length of AO3?","a.t":"√7"}},
 {"i":42453,"m":34,"set":{"q":"Impedance in AC circuits is calculated using resistance and what other quantity of a circuit?"}},
 {"i":42454,"m":35},
 {"i":42455,"m":36,"set":{"q":"What is the name of the mixture of two or more liquids whose proportions are not changed when boiled on a ternary phase diagram?","a.ac":["azeotropic mixture"]}},
@@ -62,7 +62,7 @@
 {"i":42480,"m":17,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42481,"m":18,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":42483,"m":250,"set":{"q":"If f(x) = x + 2x, what is f (f(2))?"}}],
+{"i":42483,"m":250,"set":{"q":"If f(x) = x + 2^x, what is f (f(2))?"}}],
 [
 {"i":42485,"m":22},
 {"i":42486,"m":23,"set":{"q":"A suspension of Staphylococcus bacteria is treated with lysozyme. In which of the following osmolarity conditions would there be the greatest bacterial death after treatment?","c.Z":"Hypertonic and hypotonic conditions will have equal death rates, but higher"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -176,7 +176,7 @@
 {"i":42600,"m":2,"set":{"q":"A reversible reaction, A goes to B has forward rate constant of 0.8 inverse seconds, and reverse rate constant of 0.2 inverse seconds. If the system is allowed to reach equilibrium, what fraction of the molecules will be present as B?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42601,"m":3}],
 [
-{"i":42602,"m":602},
+{"i":42602,"m":602,"set":{"q":"If two integers x and y satisfy x + y = 2 and 2^(xy) = 1, what is xy?"}},
 {"i":42603,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":3,"q":"What is lim_(x→2) (x^6 − 64)/(x^2 − 4)?","a":true,"a.t":"48"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":42604,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -225,13 +225,13 @@
 {"i":42644,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42645,"m":1},
 {"i":42646,"m":2,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42647,"m":3},
+{"i":42647,"m":3,"set":{"a.ac":["hyperbolic geometry","Lobachevskian geometry"]}},
 {"i":42648,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42649,"m":5,"set":{"c.W":"(1/3)πGρ","c.X":"(2/3)πGρ","c.Y":"(4/3)πGρ","c.Z":"(8/3)πGρ","a.t":"(4/3)πGρ"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42650,"m":6,"set":{"q":"Which of the following organisms has higher blood pressure in arteries supplying respiratory capillaries than in arteries supplying the capillaries of other body tissues?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42652,"m":8,"set":{"s":"math","q":"Scientists at Stanford’s Leskovec Lab are using graph models to study patterns of social interactions, where each person is represented as a vertex and each interaction between two people is represented as an undirected edge. If there are n people in a room, how many different possible interaction networks could exist?","c.W":"2^n","c.Y":"2^(C(n, 2))","c.Z":"C(n, 2)","a.t":"2^(C(n, 2))"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42654,"m":10},
-{"i":42655,"m":12,"set":{"a.t":"4√3"}},
+{"i":42655,"m":12,"set":{"a.t":"4√3","a.ac":["sqrt(48)"]}},
 {"i":42656,"m":13,"set":{"a.t":"700/9"}},
 {"i":42657,"m":14,"set":{"s":"chem","q":"Scientists at UCLA are studying the production of elemental phosphorus, in which minerals are reduced under heat to form phosphorus vapor. In accordance with Ostwald’s step rule, what allotrope of phosphorus is initially deposited from vapor?","a.ac":["p4"]}},
 {"i":42658,"m":15,"set":{"s":"bio","q":"Scientists at the Johns Hopkins Sahetya Lab are studying the effects of positive-pressure ventilation in patients with acute respiratory distress syndrome. Identify all of the following three organisms that use positive-pressure breathing under normal physiological conditions: 1) Caecilians; 2) Turtles; 3) Frogs."}}],
@@ -401,7 +401,7 @@
 [
 {"i":42828,"m":12,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42829,"m":13,"set":{"s":"math"}},
-{"i":42830,"m":14},
+{"i":42830,"m":14,"set":{"a.ac":["identity element"]}},
 {"i":42831,"m":15}],
 [
 {"i":42832,"m":154,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
@@ -588,7 +588,7 @@
 {"i":42997,"m":94,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":42998,"m":3,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42999,"m":4},
+{"i":42999,"m":4,"set":{"a.ac":["regular dodecahedron"]}},
 {"i":43000,"m":5,"set":{"a.t":"1/2"}},
 {"i":43001,"m":6,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43002,"m":7,"set":{"s":"math"}},
@@ -677,7 +677,7 @@
 {"i":68827,"m":14,"set":{"q":"What rule states that a planar, cyclic, fully conjugated molecule is aromatic only if it contains 4n + 2π electrons, where n is a nonnegative integer?","a.t":"Hückel’s rule","a.ac":["4n+2 rule"]}},
 {"i":68828,"m":19,"set":{"s":"phys","q":"Scientists at the Johns Hopkins Sing Lab are studying the atmospheric composition of exoplanets. Order the following planets in increasing gravitational field strength: 1) Planet with mass M and radius R/2; 2) Planet with mass 2M and radius R; 3) Planet with mass M/4 and radius 4R."}}],
 [
-{"i":68829,"m":251,"set":{"q":"What is the sum of the coefficients of the polynomial (x + 4) (x + 7) when it is expanded?"}}],
+{"i":68829,"m":251,"set":{"q":"What is the sum of the coefficients of the polynomial (x + 4) (x + 7) when it is expanded?","a.t":"40"}}],
 [
 {"i":68830,"m":27,"set":{"s":"phys","q":"Engineers on the Johns Hopkins University Rocketry Team are calculating how air resistance will affect the landing trajectory of their rocket. Identify all of the following four factors that directly affect air resistance: 1) Mass of the rocket; 2) Gravitational acceleration; 3) Drag coefficient of the object; 4) Density of surrounding air."}}],
 [
@@ -736,9 +736,9 @@
 {"i":68873,"m":33,"set":{"q":"p53 with isoelectric point 7.0 and p21 with isoelectric point 5.0 are separated through various techniques. Identify all of the following three techniques for which p21 will move through the separation medium faster than p53: 1) Anion exchange chromatography at buffer pH 6.0; 2) SDS-PAGE; 3) Gel filtration chromatography."}},
 {"i":68874,"m":34,"set":{"q":"The Debye model predicts that at very low temperatures, the heat capacity of a solid is proportional to temperature raised to what power?"}},
 {"i":68875,"m":36,"set":{"q":"Identify all of the following three constitutional isomers that can undergo nucleophilic aromatic substitution in a reaction with NaOH: 1) ortho-bromonitrobenzene; 2) meta-bromonitrobenzene; 3) parabromonitrobenzene."}},
-{"i":68876,"m":45,"set":{"q":"What is the value of the nested square root √(3 + √(3 + √(3 + ...)))?","a.t":"(1 + √13)/2"}}],
+{"i":68876,"m":45,"set":{"q":"What is the value of the nested square root √(3 + √(3 + √(3 + ...)))?","a.t":"(1 + √13)/2","a.ac":["1/2 + sqrt(13)/2"]}}],
 [
-{"i":68877,"m":0,"set":{"q":"In trapezoid ABCD, angles A, B, C, D form an arithmetic sequence in that order. If angle A is equal to 54 degrees, what is the measure of angle C in degrees?"}},
+{"i":68877,"m":0,"set":{"q":"In trapezoid ABCD, angles A, B, C, D form an arithmetic sequence in that order. If angle A is equal to 54 degrees, what is the measure of angle C in degrees?","a.t":"102"}},
 {"i":68878,"m":2,"set":{"q":"In the analytic solutions to the hydrogen wave equation, the eigenfunctions of the angular part are known as what class of functions?"}},
 {"i":68879,"m":3,"set":{"q":"The Otto cycle is defined as holding what two thermodynamic quantities constant at alternating stages during the cycle?"}},
 {"i":68880,"m":11,"set":{"q":"An inert atmosphere must be held over the reaction environment if either the reactants or products are unstable in ambient atmosphere. Identify all of the following three reactions that must be performed in an inert atmosphere: 1) Addition of phenylmagnesium bromide to a ketone; 2) Claisen condensation of an ester using sodium ethoxide; 3) Solvated-electron reduction of an aromatic ring."}},

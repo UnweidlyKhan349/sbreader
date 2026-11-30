@@ -73,7 +73,7 @@
 {"i":45834,"m":20},
 {"i":45835,"m":21},
 {"i":45836,"m":22},
-{"i":45837,"m":23},
+{"i":45837,"m":23,"set":{"a.ac":["cylindrical coordinate system"]}},
 {"i":45838,"m":24},
 {"i":45839,"m":25},
 {"i":45840,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -107,7 +107,7 @@
 {"i":45867,"m":10},
 {"i":45868,"m":11},
 {"i":45869,"m":12,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":45870,"m":13},
+{"i":45870,"m":13,"set":{"a.ac":["dot and cross"]}},
 {"i":45871,"m":14,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45872,"m":15,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45873,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -130,7 +130,7 @@
 [
 {"i":45888,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":16,"q":"Four particles, each with charge +Q are placed in a square with sides of length L. The electric potential energy of this system can be written in the form A*k*Q^2/L, where A is a number and k is Coulomb's constant. What is the value of A?","a":true,"a.t":"4 + √2"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":45889,"m":32}],
+{"i":45889,"m":32,"set":{"a.ac":["4x6","4 by 6 matrix"]}}],
 [
 {"i":45890,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":17,"q":"If f(x) = 3x^3 - 6, what is the derivative of the inverse of f of x at x = 18?","a":true,"a.t":"1/36"},"order":["s","f","qt","n","q","a"]}],
 [
@@ -148,7 +148,7 @@
 {"i":45901,"m":1},
 {"i":45902,"m":2}],
 [
-{"i":45903,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":2,"q":"Find the orthogonal projection of the vector 4i + 2j onto the vector i + j.","a":true,"a.t":"3i + 3j"},"order":["s","f","qt","n","q","a"]}],
+{"i":45903,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":2,"q":"Find the orthogonal projection of the vector 4i + 2j onto the vector i + j.","a":true,"a.t":"3i + 3j","a.ac":["<3,3>","(3,3)"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":45904,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45905,"m":5},
@@ -158,7 +158,7 @@
 {"i":45909,"m":9},
 {"i":45910,"m":10},
 {"i":45911,"m":11},
-{"i":45912,"m":12},
+{"i":45912,"m":12,"set":{"a.ac":["CLT"]}},
 {"i":45913,"m":13},
 {"i":45914,"m":14},
 {"i":45915,"m":15,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -253,7 +253,7 @@
 [
 {"i":45998,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":7,"q":"What is the derivative of f of x at x = π/2, if f of x equals the integral from 0 to t^2 of sin(√x) in respect to x?","a":true,"a.t":"π"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":45999,"m":13},
+{"i":45999,"m":13,"set":{"a.ac":["king's property"]}},
 {"i":46000,"m":14},
 {"i":46001,"m":15},
 {"i":46002,"m":16,"set":{"q":"The compound N_5^+ consists of 5 atoms of nitrogen bonded to each other. How many total lone pairs are present in the compound for the most stable Lewis structure of N5+?"}},
@@ -273,7 +273,7 @@
 {"i":46016,"m":30},
 {"i":46017,"m":31,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46018,"m":32},
-{"i":46019,"m":33},
+{"i":46019,"m":33,"set":{"a.ac":["Cantor's diagonal argument","cantor diagonal argument"]}},
 {"i":46020,"m":34,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46021,"m":35},
 {"i":46022,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -371,7 +371,7 @@
 [
 {"i":46105,"m":0},
 {"i":46106,"m":1},
-{"i":46107,"m":2,"set":{"q":"Order the following 4 values for the 3-dimensional vector 6i + 2j - 3k: 1) L0 norm 2) L1 norm 3) L2 norm 4) L-infinity norm"}},
+{"i":46107,"m":2,"set":{"q":"Order the following 4 values for the 3-dimensional vector 6i + 2j - 3k: 1) L0 norm 2) L1 norm 3) L2 norm 4) L-infinity norm","a.ac":["L0, L-infinity, L2, L1"]}},
 {"i":46108,"m":3},
 {"i":46109,"m":4},
 {"i":46110,"m":5},
@@ -394,7 +394,7 @@
 {"i":46127,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46128,"m":29,"set":{"a.ac":["pair instability supernova, low metallicity","pair-instability, low metallicity"]}},
 {"i":46129,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46130,"m":32}],
+{"i":46130,"m":32,"set":{"a.ac":["6 mod 11","11n+6"]}}],
 [
 {"i":46131,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":17,"q":"Evaluate the integral from 0 to 1 of x^6 * (1-x)^3 in respect to x.","a":true,"a.t":"1/840"},"order":["s","f","qt","n","q","a"]}],
 [
@@ -448,7 +448,7 @@
 {"i":46171,"m":0},
 {"i":46172,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46173,"m":2,"set":{"q":"What is the area inside the equation |x| + |y| = 2?"}},
-{"i":46174,"m":3},
+{"i":46174,"m":3,"set":{"a.ac":["26 2/3"]}},
 {"i":46175,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46176,"m":5,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46177,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -530,7 +530,7 @@
 {"i":46244,"m":30},
 {"i":46245,"m":31},
 {"i":46246,"m":32},
-{"i":46247,"m":33},
+{"i":46247,"m":33,"set":{"a.ac":["I"]}},
 {"i":46248,"m":34,"set":{"q":"In bacteria, tryptophan synthesis decreases when cellular concentrations of tryptophan are high. This is because tryptophan has which of the following functions in the trp operon?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46249,"m":35,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46250,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -575,8 +575,8 @@
 {"i":46286,"m":29,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46287,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46288,"m":31},
-{"i":46289,"m":32},
-{"i":46290,"m":33,"set":{"a.ac":["Local minimum"],"a.rj":["Absolute minimum"]},"sub":{"a":["t","ac","rj"]}},
+{"i":46289,"m":32,"set":{"a.ac":["cosine rule"]}},
+{"i":46290,"m":33,"set":{"a.ac":["Local minimum","local min","relative min"],"a.rj":["Absolute minimum"]},"sub":{"a":["t","ac","rj"]}},
 {"i":46291,"m":34,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46292,"m":35,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46293,"m":36,"set":{"a.ac":["most probable, mean, rms"]}},
@@ -590,7 +590,7 @@
 {"i":46300,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46301,"m":1},
 {"i":46302,"m":2,"set":{"q":"Which of the following special numbers is the exact value of 1 + 1/(1 + 1/(1 +...))?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46303,"m":3},
+{"i":46303,"m":3,"set":{"a.ac":["Gauss-Jordan elimination","Row reduction","gauss elimination"]}},
 {"i":46304,"m":4,"set":{"a.ac":["Phosphoenol pyruvate carboxylase","PEPC"]}},
 {"i":46305,"m":5},
 {"i":46306,"m":6},
@@ -610,7 +610,7 @@
 {"i":46320,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46321,"m":21},
 {"i":46322,"m":22,"set":{"q":"Which of the following properly describes the number 3 - √2?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46323,"m":23,"set":{"q":"What is the derivative of e^(3x^2)?"}},
+{"i":46323,"m":23,"set":{"q":"What is the derivative of e^(3x^2)?","a.ac":["6xe^(3x^2)"]}},
 {"i":46324,"m":24,"set":{"a.ac":["myelin sheath"]}},
 {"i":46325,"m":25,"set":{"a.ac":["programmed cell death"]}},
 {"i":46326,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -659,7 +659,7 @@
 {"i":46362,"m":19,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46363,"m":20,"set":{"a.t":"10√2"}},
 {"i":46364,"m":21,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46365,"m":22},
+{"i":46365,"m":22,"set":{"a.ac":["l'hospital's rule"]}},
 {"i":46366,"m":23},
 {"i":46367,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46368,"m":25},
@@ -690,7 +690,7 @@
 [
 {"i":71203,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":4,"q":"Which of the following is the strongest activator for an aromatic ring?","c":true,"c.W":"Hydroxyl group","c.X":"Methyl group","c.Y":"Halogens","c.Z":"Nitro group","a":true,"a.t":"Hydroxyl group","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":71253,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":5,"q":"The Bernoulli sequence is identical to the coefficients of the taylor series expansion of what hyperbolic function?","a":true,"a.t":"Tangent"},"order":["s","f","qt","n","q","a"]},
+{"i":71253,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":5,"q":"The Bernoulli sequence is identical to the coefficients of the taylor series expansion of what hyperbolic function?","a":true,"a.t":"Tangent","a.ac":["tanh"]},"order":["s","f","qt","n","q","a"]},
 {"i":71254,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":6,"q":"Ziang and 370 other CLASHers are sitting in a row of chairs. When Kevin and Ken arrive to sing \"Stateside\", all 371 people get up from their chairs to form a crowd. However, after the performance, everyone forgets where they sat initially and decides to sit down in a random order. To the nearest percent, what is the probability that no one is sitting in their original seat?","a":true,"a.t":"37%"},"order":["s","f","qt","n","q","a"]},
 {"i":71255,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":6,"q":"How many ways are there to traverse from (0,0) to (4,5) if every move must consist of either +1 or +2 in either the positive x or positive y directions only?","a":true,"a.t":"1390"},"order":["s","f","qt","n","q","a"]}],
 [

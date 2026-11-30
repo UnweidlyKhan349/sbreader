@@ -596,13 +596,13 @@
 {"i":69727,"s":"phys","f":"MC","qt":"bonus","n":12,"q":"A cloud of gas has an ideal gas equation given as p = ρRT/m where ρ is the constant density of the cloud and m is the individual mass of each gas molecule. The phase speed in the cloud would then be proportional to what power of temperature?","a":{"t":"1/2","l":"X"},"c":{"W":"-1/2","X":"1/2","Y":"-3/2","Z":"3/2"}},
 {"i":69728,"s":"chem","f":"MC","qt":"bonus","n":15,"q":"The ring-opening reaction of an epoxide with which of the following ions has the lowest equilibrium constant?","a":{"t":"Chloride","l":"X"},"c":{"W":"Methyl","X":"Chloride","Y":"Hydronium","Z":"Hydroxide"}}]},
 {"rl":"Olympus_DE2","r":7,"u":"https://drive.google.com/file/d/1hx-_QN7qCh6IttZ-UneMOezmQ95yfhS_/view","q":[
-{"i":69729,"s":"math","f":"SA","qt":"bonus","n":20,"q":"What is the second derivative of the function tan(4x)?","a":{"t":"32 sec^2(4x) tan(4x)"}}]},
+{"i":69729,"s":"math","f":"SA","qt":"bonus","n":20,"q":"What is the second derivative of the function tan(4x)?","a":{"t":"32 sec^2(4x) tan(4x)","ac":["32 sec(4x)^2 tan(4x)","32tan(4x)/cos^2(4x)"]}}]},
 {"rl":"Olympus_DE3","r":8,"u":"https://drive.google.com/drive/folders/1C_59S8dXNWHTH5087uxhJ1rmU54aosSw","q":[
 {"i":69730,"s":"math","f":"SA","qt":"tossup","n":2,"q":"How many ordered pairs of non-negative integers (a, b) satisfy 24a! = b!?","a":{"t":"3"}}]},
 {"rl":"Olympus_DE3","r":8,"u":"https://drive.google.com/file/d/1ibWMZMeEAG3lNDtfwWwysFMv9c34TIt_/view","q":[
 {"i":69731,"s":"math","f":"MC","qt":"bonus","n":14,"q":"Peter wants to solve the integral from 0 to 1 of √(1 − x^2) dx by substituting x = sin(u) and dx = cos(u)du. Which of the following should be the bounds of the new integral?","a":{"t":"0 to π/2","l":"X"},"c":{"W":"0 to π/4","X":"0 to π/2","Y":"0 to π","Z":"0 to 2π"}}]},
 {"rl":"Olympus_DE3","r":8,"u":"https://drive.google.com/drive/folders/1C_59S8dXNWHTH5087uxhJ1rmU54aosSw","q":[
-{"i":69733,"s":"math","f":"SA","qt":"tossup","n":20,"q":"What is the value of the sum from n = 0 to infinity of the alternating series (−π)^n/n!?","a":{"t":"e^(−π)"}},
+{"i":69733,"s":"math","f":"SA","qt":"tossup","n":20,"q":"What is the value of the sum from n = 0 to infinity of the alternating series (−π)^n/n!?","a":{"t":"e^(−π)","ac":["1/e^pi"],"rj":["e^π"]}},
 {"i":69734,"s":"math","f":"SA","qt":"bonus","n":20,"q":"Trapezoid ABCD has point A at (0, 0), point B at (5, 8), point C at (9, 8), and point D at (16, 0). A line passing through the origin intersects CD at point E such that triangle ADE has half of the area of trapezoid ABCD. What is the x-coordinate of point E?","a":{"t":"93/8"}}]},
 {"rl":"Olympus_DE3","r":8,"u":"https://drive.google.com/file/d/1ibWMZMeEAG3lNDtfwWwysFMv9c34TIt_/view","q":[
 {"i":69735,"s":"phys","f":"SA","qt":"bonus","n":24,"q":"How many times more likely is a particle to be found in the second state than the first state if a wavefunction of the particle is given by (1/A^2)[(1/2)Ψ_1 + (√3/2)Ψ_2] where 1/A^2 is the normalization constant?","a":{"t":"3"}}]},
@@ -640,7 +640,7 @@
 {"i":69765,"s":"phys","f":"SA","qt":"bonus","n":6,"q":"A particle’s position on the x-axis is given by the equation x = t^3 − 27t + 4, where t is in seconds. At what values of t is its velocity equal to 0?","a":{"t":"3 and -3"}},
 {"i":69766,"s":"phys","f":"SA","qt":"bonus","n":12,"q":"Derek is moving at 0.8c in the y-direction and appears to be 2 meters tall in his frame of reference along the y-direction. To an observer, how tall does Derek appear, in meters?","a":{"t":"1.2 meters"}}]},
 {"rl":"Olympus_RR3","r":3,"u":"https://drive.google.com/drive/folders/1C_59S8dXNWHTH5087uxhJ1rmU54aosSw","q":[
-{"i":69767,"s":"math","f":"SA","qt":"tossup","n":20,"q":"What is the directrix of the parabola with equation y = 2x^2?","a":{"t":"y = −1/8","ac":["−1/8"]}}]},
+{"i":69767,"s":"math","f":"SA","qt":"tossup","n":20,"q":"What is the directrix of the parabola with equation y = 2x^2?","a":{"t":"y = −1/8","ac":["−1/8","y=-0.125"]}}]},
 {"rl":"Olympus_RR4","r":4,"u":"https://drive.google.com/file/d/1Pvtz9VtgEH4u7ic0mRR-6PqgHrQjDg6T/view","q":[
 {"i":69770,"s":"math","f":"MC","qt":"tossup","n":14,"q":"The equation x^2 + y^2 = r^2 is the general equation for describing a circle in a plane. What would be the resulting shape if the circle was projected onto all planes parallel to the original plane?","a":{"t":"Cylinder","l":"X"},"c":{"W":"Cone","X":"Cylinder","Y":"Ellipse","Z":"Sphere"}},
 {"i":69774,"s":"phys","f":"MC","qt":"bonus","n":18,"q":"An aircraft goes supersonic, forming a shockwave. What shape does the shockwave form as it approaches flat ground?","a":{"t":"Hyperbola","l":"Y"},"c":{"W":"Circle","X":"Ellipse","Y":"Hyperbola","Z":"Parabola"}},

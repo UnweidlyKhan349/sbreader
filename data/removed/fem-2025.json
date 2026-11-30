@@ -44,6 +44,9 @@
 {"rl": "Round 12", "r": 12, "u": "https://drive.google.com/drive/folders/1pbjCAO25spaXxLma6yZDt5tWcXVRtzgT","q":[
 {"i":53613,"s":"phys","f":"SA","qt":"tossup","n":2,"q":"A deep-water wave has angular frequency described by ω = √k, where ω is the angular frequency and k is the wavenumber. What is the ratio of group velocity to phase velocity for this wave?","a":{"t":"1/2"},"x":"Also asked in this set, where it is played (question 8809)"}
 ]},
+{"rl": "DE8", "r": 13, "u": "https://drive.google.com/drive/folders/1pbjCAO25spaXxLma6yZDt5tWcXVRtzgT","q":[
+{"i":53625,"s":"math","f":"MC","qt":"tossup","n":24,"q":"For which of the following numbers n is n − 1 a quadratic residue modulo n?","a":{"t":"45","l":"X"},"c":{"W":"23","X":"45","Y":"99","Z":"103"},"x":"By -1 being a quadratic residue only when n has no prime factor 3 mod 4, none of 23, 45, 99, 103 works"}
+]},
 {"rl": "DE8", "r": 13, "u": "https://lebot.djiang.xyz/packets/FE%21M-2025/DE8.pdf","q":[
 {"i":8900,"s":"math","f":"MC","qt":"bonus","n":24,"q":"The Hairy Ball Theorem states that any continuous tangent vector field on a 2-sphere must vanish at one or more points. For which of the following manifolds is it possible for there to exist a nonvanishing continuous tangent vector field?","a":{"t":"Torus","l":"Z"},"c":{"W":"4-sphere","X":"Real projective plane","Y":"Klein bottle","Z":"Torus"},"pg":21,"x":"Both the Klein bottle and the torus have Euler characteristic 0 and admit nonvanishing vector fields"}
 ]},

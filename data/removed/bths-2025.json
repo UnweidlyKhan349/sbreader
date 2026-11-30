@@ -1,4 +1,7 @@
 [
+{"rl": "BTHS RR 2", "r": 2, "u": "https://drive.google.com/file/d/18sqgtDKvvpRdisqA4Ig3wtIYFpnKKIvo/view","q":[
+{"i":43614,"s":"math","f":"MC","qt":"bonus","n":11,"q":"In a class of 9 students, how many different ways can a teacher create groups of 3 students each?","a":{"t":"1680","l":"Y"},"c":{"W":"1260","X":"1620","Y":"1680","Z":"2160"},"x":"Groups of 3 from 9 students number 280 if groups are unlabeled; 280 is not a choice"}
+]},
 {"rl": "2025 BTHS Fall Invitational Packet Release", "r": null, "u": "https://lebot.djiang.xyz/packets/BTHS-2025/2025%20BTHS%20Fall%20Invitational%20Packet%20Release.pdf","q":[
 {"i":1860,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What is the term for an organism's observable physical or behavioral traits, such as brown eyes or albino skin?","a":{"t":"Phenotype"},"x":"Also asked in Brooklyn Tech Invitational, where it is played (question 52648)"},
 {"i":1861,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"Order the following 4 taxonomic levels from broadest to most specific. 1. Class 2. Phylum 3. Genus 4. Order","a":{"t":"2, 1, 4, 3","ac":["Phylum, Class, Order, Genus"]},"x":"Also asked in Brooklyn Tech Invitational, where it is played (question 52649)"},

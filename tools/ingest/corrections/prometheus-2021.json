@@ -835,7 +835,7 @@
 {"i":69357,"m":1,"set":{"q":"For the system of two differential equations x_1′ = 4x_1 + 2x_2 and x_2′ = 3x_1 − x_2, what are the distinct real eigenvalues?"}},
 {"i":69358,"m":3,"set":{"q":"A certain atom is sp^n hybridized, where n is a real number but is not necessarily an integer. If the hybrid sp^n orbitals are separated by an angle of 150 degrees, then to two significant figures, what is n?"}}],
 [
-{"i":69363,"m":0,"set":{"q":"How many times does the function y = e^sin x intersect the x-axis?"}},
+{"i":69363,"m":0,"set":{"q":"How many times does the function y = e^sin x intersect the x-axis?","a.ac":["never"]}},
 {"i":69364,"m":10,"set":{"q":"What is the value of log_300 3 to one significant figure?"}}],
 [
 {"i":69366,"m":26,"set":{"q":"Which amino acid is the only one to exhibit achirality, since its side chain consists of a single hydrogen atom?"}}],

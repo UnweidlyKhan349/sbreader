@@ -26110,3 +26110,1564 @@
 41413|alt|6sqrt(3) ;; 6 root 3
 41424|alt|10.67 ;; 10.667 ;; 10 2/3
 41424|not|8 ;; 2.67
+41606|a|31/243|Numbers 1 to 243 using only 0s and 2s in base 3 are 31 (32 patterns minus zero; 243 is 100000 in base 3)
+41854|a|NONE|I is false (absolutely convergent series are not conditionally convergent), II and III are also false
+41875|a|1/80|Key contains a left-over solution note; the answer is 1/80
+41952|a|4 AND 44|x^2+8x=0 gives x=0 or -8, so y=4 or y=44
+42035|a|8|The product telescopes: (11/4)(18/11)(25/18)(32/25)=32/4=8
+42222|a|1 AND 3|Alpha is the Type I error probability and the significance level, so statements 1 and 3 are true; 2 is false
+42282|a|2xy + 2 + 9y^2 + 32x^3y^7|Moderator note left in the key
+42452|a|√7|A is 1 from O1 on the line O1O2 and O3 is sqrt3 up, so AO3 is sqrt(4+3)=sqrt7
+42452|q|["AO3? √","AO3?"]|Stray radical sign at the end of the question
+42483|q|["f(x) = x + 2x","f(x) = x + 2^x"]|Lost exponent: x + 2^x gives f(f(2)) = f(6) = 70, while x + 2x gives 18
+42066|rm||All four choices are true statements for positive integers m<n
+42198|rm||(3 sqrt3)^6 = 3^9 = 19683, which is not among the choices
+42392|rm||Two perpendicular non-intersecting chords of 10 and 15 do not fix the radius (any R above about 9.01 works)
+42602|rm||2xy=1 gives xy=1/2 and no integers fit; key 0 is inconsistent with the given equations
+43614|rm||Groups of 3 from 9 students number 280 if groups are unlabeled; 280 is not a choice
+41454|alt|2/pi
+41454|not|pi/2 ;; 1/2
+41467|alt|4sqrt(11) ;; 4 sqrt 11
+41501|not|9/5
+41511|alt|13/5 and -13/5 ;; plus or minus 13/5 ;; +-13/5
+41511|not|13/5 ;; -13/5
+41543|alt|36sqrt(3) ;; 36 sqrt 3
+41543|not|12sqrt(3) ;; 36sqrt(2)
+41621|alt|400sqrt(e) ;; 400e^(1/2) ;; 400e^0.5
+41621|not|400e ;; 400e^5
+41677|not|136 ;; 26
+41678|alt|+-4, +-4i ;; ±4, ±4i ;; plus or minus 4 and plus or minus 4i
+41687|alt|Archimedean spiral ;; Archimedes spiral ;; spiral of Archimedes
+41687|not|logarithmic spiral ;; Fibonacci spiral
+41703|alt|1 ;; I ;; only I
+41703|not|II ONLY ;; I AND III
+41756|alt|2 ;; II ;; only II
+41756|not|I ONLY ;; I AND II
+41768|alt|1/2 ;; 0.5
+41778|alt|1 ;; I ;; only I
+41779|alt|(1,-2,1,0) and (2,-3,0,1) ;; <1,-2,1,0> and <2,-3,0,1>
+41821|alt|1, 5 ;; 5 and 1
+41821|not|1 ;; 5
+41829|alt|49pi/4 ;; (49/4)pi
+41830|alt|y=tan(x/4) ;; tan(0.25x)
+41941|alt|49/2 - 49pi/8 ;; 24.5 - 49pi/8
+41952|alt|4, 44 ;; 44 and 4
+41952|not|4 ;; 44
+41961|alt|2 ;; II ;; only II
+41983|alt|none of them ;; none
+42011|alt|Fermat's Last Theorem and the Pythagorean theorem ;; Fermat's last theorem, Pythagoras' theorem
+42011|not|Pythagorean theorem, Fermat's Last Theorem ;; Fermat's Little Theorem, Pythagorean theorem
+42024|alt|(3/10)x^2 ;; 3/10 x^2
+42091|alt|<18, 11, 14> ;; (18, 11, 14) ;; 18i+11j+14k
+42151|alt|1 + x + x^2/2 ;; 1, x, (x^2)/2
+42205|alt|Hessian ;; the Hessian ;; Hessian matrix
+42205|not|Jacobian ;; Jacobian matrix
+42219|alt|4sqrt(2) ;; 4 sqrt 2
+42222|alt|1, 3 ;; 1 and 3 ;; 3 and 1
+42222|not|1 ;; 1 and 2
+42229|alt|2 ;; only 2
+42229|not|1 ;; 3
+42243|alt|100% ;; 100 percent
+42243|not|62.5 ;; 0
+42300|alt|x^2-8x+25 ;; x^2-8x+25=0
+42339|alt|2pi
+42365|not|625 ;; 125
+42402|alt|1, 2, and 3 ;; all of them ;; 1, 2, 3
+42452|alt|sqrt(7) ;; sqrt7 ;; root 7
+42474|alt|Rolle ;; Rolles theorem
+42474|not|Intermediate Value Theorem ;; Extreme Value Theorem
+42496|alt|350pi
+42553|alt|1 3 2 ;; 1, 3, and 2
+42553|not|3, 1, 2 ;; 2, 3, 1
+42647|alt|hyperbolic geometry ;; Lobachevskian geometry
+42647|not|elliptic ;; spherical
+42655|alt|4sqrt(3) ;; 4 sqrt 3 ;; sqrt(48)
+42655|not|4 ;; 2sqrt(3)
+42701|alt|Stokes theorem ;; generalized Stokes' theorem
+42701|not|Green's theorem ;; divergence theorem
+42731|alt|4/pi^2 ;; 4/(pi^2)
+42741|alt|76pi/3
+42746|alt|15pi
+42747|alt|2sqrt(13) ;; 2 sqrt 13
+42747|not|3sqrt(13) ;; 13/2
+42811|alt|1, 2 ;; 2 and 1
+42811|not|1 and 3 ;; 2
+42829|alt|1, 2 ;; 2 and 1
+42829|not|3 ;; 1, 2, and 3
+42830|alt|identity element ;; the identity ;; additive and multiplicative identity
+42830|not|inverse
+42891|alt|7,6 ;; (7,6)
+42891|not|(-7,-6) ;; (14, 12)
+42990|alt|3pi/2 + sqrt(3) ;; 1.5pi + sqrt(3)
+42999|alt|regular dodecahedron ;; the dodecahedron
+42999|not|icosahedron
+43002|alt|2, 3 ;; 3 and 2
+43002|not|1, 2, and 3 ;; 2 only
+43012|alt|2, 3 ;; 3 and 2
+43036|alt|geometric distribution ;; geometric
+43036|not|binomial ;; negative binomial
+43555|alt|1 and 3 ;; I, III ;; 1, 3
+43613|alt|5 and (6,-2) ;; radius 5, center (6,-2) ;; 5, (6,-2)
+43622|alt|3 and 4 ;; III and IV ;; third and fourth quadrants
+43622|not|Quadrants 1 and 2 ;; quadrant 3 only
+43623|alt|165 ;; 165 deg
+43623|not|75 degrees ;; 15 degrees
+43633|alt|2xe^(x^2) ;; 2x e^(x^2) ;; e^(x^2)*2x
+43633|not|e^(x^2) ;; 2e^(x^2)
+43641|not|8/17 ;; 17/15
+43754|a|602|key holds a leftover working note; the answer is 602
+44075|q|["ordered triples of integers","ordered triples of positive integers"]|with negatives allowed there are 360 triples; 90 counts positive triples only
+44278|a|Z|tan22/tan11 = 2/(1-0.04) = 2.08, which is closest to 2
+44944|a|8.1|t = (6-5.1)/(1/sqrt(81)) = 0.9*9 = 8.1
+44963|a|x*e^(xy)*cos(e^(xy))|exponents were lost in the key; chain rule gives x e^(xy) cos(e^(xy))
+45338|rm||both (-inf,-2/3) and (-inf,0) are intervals where f is concave down and increasing
+45419|rm||x - 1/x = 8/3 gives x = 3 or x = -1/3, so the sum is 10/3 or -10/3
+45518|rm||r^2 = 1/2 gives r = +/- 1/sqrt(2), so the sum is 2+sqrt(2) or 2-sqrt(2)
+43681|alt|x^x(1+lnx) ;; x^x*(ln(x)+1) ;; x^x + x^x ln x
+43681|not|x^x ;; x*x^(x-1)
+43708|alt|4√5+9 ;; 9+4sqrt(5)
+43708|not|9-4√5 ;; 8+4√5
+43717|alt|18pi
+43717|not|9π ;; 36π
+43735|alt|e+1/e ;; e+e^-1 ;; 2cosh(1)
+43735|not|(e+1/e)/2 ;; 2sin(1)
+43764|alt|3/4
+44080|alt|(5/4)^(1/9) ;; 1.25^(1/9)
+44088|alt|27 ;; 27 s
+44123|alt|4sqrt(21)/25
+44123|not|2√21/25 ;; 4/5
+44129|alt|19900% ;; 19900 percent increase
+44129|not|19900% decrease ;; 19800% increase
+44132|alt|1.25 days ;; 5/4
+44133|alt|1-a+b ;; b-a+1
+44133|not|1+a-b
+44139|alt|√6-2 ;; sqrt(6)-2 ;; -2+sqrt(6)
+44139|not|2-√6 ;; √6+2
+44143|alt|26 ;; 26°
+44158|alt|6/ln(2) ;; 6/ln2
+44158|not|6ln2 ;; 4/ln(2)
+44174|alt|(6, pi/3, 8)
+44174|not|(6, pi/6, 8) ;; (6, 2pi/3, 8)
+44175|alt|19.5
+44175|not|39 ;; 30
+44185|alt|2/sqrt(3) ;; 2sqrt(3)/3 ;; 2/√3
+44185|not|√3/3 ;; 2√3
+44206|alt|1/(6pi)
+44206|not|1/(12π) ;; 1/(36π)
+44225|alt|90pi
+44225|not|65π ;; 25π
+44235|alt|y=4x-14
+44235|not|y=4x+14 ;; y=4x-2
+44245|alt|1/2 ;; 0.5
+44245|not|-1/2 ;; 2
+44276|alt|2sqrt(5)
+44276|not|sqrt(10)
+44279|alt|-0.5
+44279|not|1/2 ;; -2
+44280|alt|sqrt(151)
+44280|not|sqrt(106)
+44300|alt|stationary point
+44300|not|local minimum ;; saddle point
+44301|alt|(2,4)
+44910|alt|(x-2)(x+3)(x+4) ;; (x+4)(x+3)(x-2)
+44910|not|(x+2)(x-3)(x+4) ;; (x-2)(x-3)(x-4)
+44912|alt|-5/3
+44912|not|5/3 ;; -3/5
+44945|alt|poincare conjecture ;; poincare's conjecture
+44945|not|Riemann hypothesis ;; Navier-Stokes
+44948|alt|3, 4 ;; line and plane
+44948|not|3 ;; 4
+44963|alt|x e^(xy) cos(e^(xy)) ;; e^(xy)*x*cos(e^(xy))
+44977|alt|unitary ;; unitary matrices
+44977|not|orthogonal matrix ;; hermitian matrix
+44987|alt|-1/2 and -2 ;; -2, -1/2 ;; x=-2, x=-1/2
+44987|not|1/2 and 2 ;; -1/2
+45004|alt|sqrt(50) ;; 5sqrt(2) ;; 5 sqrt 2
+45004|not|50 ;; 5sqrt(3)
+45041|alt|20pi
+45138|alt|1/6
+45188|alt|12/sqrt(34) ;; 6sqrt(34)/17 ;; 12sqrt(34)/34
+45188|not|12 ;; 3sqrt(34)/17
+45197|alt|(1,1,sqrt(2))
+45197|not|(1,1,1) ;; (1,1,2)
+45247|alt|-2, 2, 3 ;; 2, -2, 3 ;; x=-2, 2, 3
+45247|not|2, 3 ;; -2, 2
+45259|alt|18 ;; 18 degrees ;; pi/10
+45259|not|36 ;; 9
+45271|alt|1, 2, 3 ;; all three ;; 1, 2, and 3
+45271|not|2, 3 ;; 1, 3
+45350|alt|2 and 3
+45350|not|2 ;; 3
+45373|alt|sqrt(2), golden ratio, e, pi ;; 2 1 4 3
+45373|not|2, 1, 3, 4 ;; 1, 2, 4, 3
+45374|alt|1.2
+45374|not|12/5 ;; 3/2
+45411|alt|1 and 2 ;; non-response bias and volunteer bias
+45411|not|1, 2, 3 ;; 2
+45429|alt|2 and 3
+45433|alt|birthday problem
+45433|not|pigeonhole principle ;; coupon collector
+45441|alt|1 ;; 1/x ;; only 1
+45441|not|1, 3 ;; 3
+45464|alt|all ;; 1, 2, 3 ;; all three
+45497|alt|1 2 4 3
+45497|not|3, 4, 2, 1 ;; 1, 3, 2, 4
+45565|alt|1
+45565|not|1 and 2 ;; 3
+45583|alt|40320 ;; 8!
+45604|alt|Jacobian
+45604|not|Hessian ;; Wronskian
+45615|alt|1 and 2 ;; 1/x^2 and cot(x)
+45615|not|1, 2, 3 ;; 2
+45659|alt|1 and 3
+45659|not|1, 2, 3 ;; 2
+45682|alt|none of them ;; 0
+45682|not|1 ;; 1, 2
+45703|alt|1 and 2
+45703|not|1, 2, 3 ;; 2
+45714|alt|gram schmidt ;; gram-schmidt
+45714|not|Gaussian elimination ;; Cholesky decomposition
+45725|alt|1 and 3
+45725|not|1, 2, 3 ;; 3
+45747|alt|statement 2
+45747|not|1 ;; 3
+45749|alt|Pell equation ;; Pell's equation ;; pells equation
+45749|not|Diophantine equation ;; Pythagorean equation
+45768|alt|dottie ;; the dottie number
+45768|not|Euler's number ;; golden ratio
+45773|alt|2 1 3 4 ;; harmonic, geometric, arithmetic, quadratic
+45773|not|4, 3, 1, 2 ;; 1, 2, 3, 4
+45774|alt|y=e^(x^3) ;; e^(x^3)
+45804|alt|pi^2/6 ;; (pi^2)/6
+45827|alt|8.125
+45836|alt|Cauchy-Schwarz ;; Cauchy Schwarz inequality
+45836|not|Holder's inequality ;; Jensen's inequality
+45837|alt|cylindrical ;; cylindrical coordinate system
+45837|not|spherical coordinates ;; polar coordinates
+45846|alt|y=x+1 ;; x+1
+45846|not|y=-x+10 ;; y=x-1
+45847|alt|sqrt(24/5) ;; 2sqrt(30)/5
+45860|alt|x ln(x) - x + C ;; x*ln(x)-x+c
+45860|not|x ln x + C ;; 1/x + C
+45870|alt|dot and cross ;; dot product and cross product
+45870|not|cross product ;; dot product
+45880|alt|y=3x+10
+45880|not|y=3x+1 ;; y=3x-10
+45889|alt|4x6 ;; 4 by 6 matrix
+45902|alt|1, 3 ;; 1 and 3
+45902|not|1, 2, 3 ;; 2
+45903|alt|3i+3j ;; <3,3> ;; (3,3)
+45903|not|2i+2j ;; 6i+6j
+45912|alt|CLT ;; central limit
+45912|not|law of large numbers ;; Chebyshev's theorem
+45913|alt|well ordering principle ;; well ordering theorem
+45913|not|axiom of choice
+45956|alt|-(3y^2+2^x ln 2)/(6xy) ;; (-3y^2-2^x*ln(2))/(6xy)
+45956|not|(3y^2+2^x ln2)/(6xy) ;; -(3y^2+2^x)/(6xy)
+45966|alt|3sqrt(5)
+45975|alt|Hessian matrix ;; the Hessian
+45975|not|Jacobian ;; Wronskian
+45989|alt|9sqrt(19)
+45999|alt|king's property ;; kings rule
+45999|not|Fubini's theorem ;; Leibniz rule
+46008|alt|2, 3 ;; 2 and 3
+46008|not|1, 2, 3 ;; 2
+46009|alt|1
+46009|not|1 and 2 ;; 3
+46018|alt|1, 2 ;; 1 and 2
+46018|not|1, 2, 3 ;; 1
+46019|alt|Cantor's diagonal argument ;; cantor diagonal argument
+46019|not|Russell's paradox
+46041|alt|1, 3 ;; 1 and 3
+46041|not|2 ;; 1, 2, 3
+46049|alt|e^x(x^2-2x+2)+C ;; e^x(x^2-2x+2)
+46050|alt|1, 2, 3 ;; all three
+46050|not|1, 2 ;; 3
+46059|alt|groups, rings, fields ;; 2 1 3
+46059|not|1, 2, 3 ;; 3, 1, 2
+46070|alt|twin prime, goldbach, collatz ;; 1 3 2
+46070|not|1, 2, 3 ;; 3, 1, 2
+46077|alt|Fermat point ;; 2 only
+46077|not|1 ;; 3
+46078|alt|gamma distribution
+46078|not|normal distribution ;; beta distribution
+46107|alt|L0, L-infinity, L2, L1
+46107|not|1, 2, 3, 4 ;; 4, 3, 2, 1
+46108|alt|(2/3)R ;; 2/3 R
+46108|not|R/2 ;; 3R/4
+46130|alt|6 mod 11 ;; 11n+6
+46130|not|5 ;; 7
+44186|alt|2A/(C+2A)
+46985|a|$0.20|Expected winnings 0.2*5+0.3*4 = 2.2, minus the 2 dollar cost gives +0.20 not -0.80
+46995|a|120 WAYS|Stars and bars gives C(10,3) = 120 for 7 identical balls in 4 distinct boxes
+47457|a|3/10|N/M = (9!/(2!2!2!))/(10!/(3!2!2!)) = 3/10
+46157|alt|1 3 2 ;; orderability, commutativity, associativity
+46157|not|1, 2, 3 ;; 3, 2, 1
+46165|alt|2 2 2
+46174|alt|26 2/3 ;; 26.67
+46184|not|720
+46194|not|-3/4
+46216|alt|180 degrees
+46247|alt|identity matrix ;; I
+46247|not|inverse matrix ;; zero matrix
+46260|not|2
+46270|alt|0.5 ;; 50%
+46279|alt|0.5
+46289|alt|cosine rule ;; law of cosine ;; cosine law
+46289|not|law of sines
+46290|alt|local min ;; relative min
+46290|not|relative maximum ;; inflection point
+46303|alt|gauss elimination ;; row reduction
+46303|not|substitution
+46312|alt|1, 3 ;; 1 3
+46312|not|1 and 2 ;; 2 and 3
+46323|alt|6x e^(3x^2) ;; 6xe^(3x^2) ;; 6x*exp(3x^2)
+46323|not|e^(3x^2) ;; 6e^(3x^2)
+46332|alt|2.5
+46333|not|8/19 ;; 8/11
+46356|alt|fractals
+46365|alt|lhopital's rule ;; l'hospital's rule ;; lhopital
+46375|alt|1 ;; only 1
+46375|not|1 and 3 ;; all
+46387|alt|60 degrees
+46395|alt|8 - i
+46410|alt|0.375 ;; 37.5%
+46421|not|5/12
+46432|alt|1 ;; only 1
+46432|not|all
+46442|alt|3 and 4 ;; x=3, x=4 ;; 4, 3
+46451|alt|3 2 1 ;; 2/7, 2/5, 2/3
+46451|not|1, 2, 3
+46452|alt|0.04 ;; 4%
+46464|alt|4:1 ;; 4 to 1
+46474|alt|20 and -1/20 ;; 20, -0.05 ;; 20 and -0.05
+46474|not|-20, 1/20
+46475|alt|zero
+46484|alt|300%
+46484|not|3
+46495|alt|3 ;; multiplication ;; only 3
+46518|alt|6.75
+46518|not|27/2 ;; 13.5
+46528|alt|36pi ;; 36*pi
+46538|alt|33.3%
+46546|not|128
+46561|alt|all of them ;; 1, 2, and 3 ;; all three
+46602|alt|6/5 ;; 1 1/5 ;; 1.2 hours
+46602|not|2.5 ;; 5/6
+46603|alt|1, 3 ;; 1 3 ;; addition and multiplication
+46603|not|1 and 2 ;; all
+46613|not|5040
+46635|alt|28, -16 ;; -16 and 28 ;; x=-16, 28
+46635|not|28
+46655|alt|360 degrees
+46688|alt|sqrt(5) ;; sqrt5 ;; root 5
+46688|not|√3 ;; 3
+46689|alt|2 ;; only 2
+46689|not|1 and 2
+46722|alt|360 ;; 360 dollars
+46731|alt|3x2 ;; 3 x 2 ;; 3 rows by 2 columns
+46731|not|2 by 3
+46741|alt|10% ;; 10 percent ;; 1/10
+46764|alt|10 ;; ten
+46765|alt|8 ;; eight
+46777|alt|12
+46788|alt|0.5 ;; 50%
+46800|alt|90
+46801|alt|9
+46811|alt|24 ;; $24
+46823|alt|60
+46823|not|120
+46834|alt|1500
+46835|alt|81 ;; 81 eyes
+46846|alt|0.24 ;; 24%
+46847|alt|2.5 ;; 5/2 ;; 2 1/2
+46847|not|2
+46857|alt|x^3 + 3x^2 + 3x + 1 ;; 1+3x+3x^2+x^3
+46857|not|x^3+1
+46868|alt|1.25 ;; 5/4 ;; 1 1/4
+46869|alt|210
+46880|alt|15
+46881|alt|25
+46881|not|26 ;; 50
+46903|alt|3sqrt(3) ;; 3*sqrt(3) ;; sqrt(27)
+46903|not|3√2 ;; 3
+46914|alt|20
+46915|alt|324
+46927|alt|11
+46938|alt|3sqrt(2) ;; 3*sqrt(2) ;; sqrt(18)
+46949|alt|15
+46949|not|16
+46960|alt|600
+46960|not|500
+46961|alt|150
+46972|alt|sqrt(3) ;; sqrt3 ;; root 3
+46972|not|√3/3 ;; 1/√3
+46973|alt|64pi/3 ;; (64/3)pi ;; 64*pi/3
+46973|not|16π
+46981|not|1/64 ;; 1/4
+46985|alt|0.20 ;; 0.2 ;; 20 cents
+46985|not|2.20 ;; -0.80
+46995|not|35
+47019|alt|240
+47019|not|120 ;; 720
+47027|alt|if it is raining then the sky is grey ;; if it is raining, the sky is gray
+47027|not|if the sky is not grey, it is not raining ;; if it is not raining, the sky is not grey
+47030|alt|4.8
+47041|alt|51/2
+47053|alt|2 pm ;; 2:00pm
+47064|alt|90pi ;; 90*pi
+47065|not|-7/9 ;; 9/7
+47076|alt|(3sqrt(3), 3) ;; 3sqrt(3), 3 ;; (3*sqrt(3), 3)
+47077|alt|16 + 30i
+47077|not|34+30i
+47084|alt|H0 ;; the null hypothesis
+47084|not|alternative hypothesis
+47102|alt|60 ;; 60 percent
+47124|alt|sqrt(3) ;; sqrt3
+47127|alt|a tree
+47127|not|forest
+47129|not|0.84 ;; 0.32
+47136|alt|4:3 ;; 4 to 3 ;; 1.33
+47136|not|3/4
+47168|alt|sqrt(2)/2 ;; sqrt(2):2 ;; 1/sqrt(2)
+47168|not|2 to √2 ;; √2
+47181|alt|2 ;; only 2
+47181|not|1 and 2
+47191|alt|144 degrees
+47196|alt|2sqrt(2)/3 ;; sqrt(8)/3 ;; sqrt(8/9)
+47196|not|3/(2sqrt(2))
+47203|not|512
+47213|alt|3 1 2 ;; n^2, e^n, n! ;; n^2 < e^n < n!
+47213|not|3, 2, 1 ;; 1, 3, 2
+47214|alt|y = x + 3/2 ;; y=x+1.5 ;; y = x + 1.5
+47262|alt|1 ;; only 1
+47262|not|1 and 2
+47270|alt|none of them ;; none of these
+47271|not|16
+47280|alt|1, 2 ;; 1 2
+47280|not|1 and 3 ;; all
+47293|alt|0.8
+47325|alt|all of them ;; 1, 2, and 3 ;; all three
+47325|not|1 and 2
+47347|alt|8sqrt(3) ;; 8*sqrt(3) ;; sqrt(192)
+47347|not|16√3
+47359|alt|2 2/3 ;; 2.667
+47360|not|1
+47380|alt|2
+47396|alt|sqrt(7)/4 ;; sqrt7/4
+47396|not|3/4 ;; 7/16
+47412|alt|1, 2 ;; 1 2
+47412|not|1 and 3 ;; all
+47424|alt|0.16
+47424|not|2/5
+47434|alt|(1.44, 1.92) ;; 36/25, 48/25 ;; 1.44, 1.92
+47434|not|(48/25, 36/25)
+47446|alt|1, 3 ;; 1 3
+47446|not|1 only ;; all
+47447|alt|100pi/3 ;; (100/3)pi ;; 100*pi/3
+47447|not|100π
+47457|alt|0.3 ;; 30%
+47457|not|1/3
+47467|alt|1, 3 ;; 1 3
+47467|not|2 and 3 ;; all
+47483|alt|0.6 ;; 60%
+47483|not|2/5
+47500|alt|ln 3 ;; ln3
+47500|not|-ln(3)
+47512|alt|21.2 ;; 21 1/5
+47534|alt|1 ;; only 1
+47534|not|1 and 2
+47535|alt|3 ;; only 3 ;; klein group
+47535|not|1 and 3 ;; 2 and 3
+47544|not|2/65
+47555|alt|all of them ;; 1, 2, and 3 ;; all three
+47556|alt|sqrt(6)/4 ;; sqrt6/4
+47556|not|1/2 ;; √2/2
+47565|alt|darboux theorem ;; darboux
+47565|not|rolle's theorem ;; mean value theorem
+47577|alt|3 ;; only 3
+47577|not|1 and 3
+47586|alt|apery's constant ;; apery constant ;; apery
+47595|alt|3 ;; only 3
+47595|not|2 only
+47596|not|504
+47603|alt|hensel lemma ;; hensels lemma ;; hensel
+47613|alt|zermelo fraenkel ;; ZF axioms ;; zermelo-fraenkel set theory
+47614|alt|1.4
+47622|alt|2 ;; only 2
+47631|alt|1 ;; only 1
+47631|not|1 and 3
+47639|alt|0.75
+47639|not|4/3
+47640|alt|heegner ;; heegner numbers
+47652|alt|all of them ;; 1, 2, and 3 ;; all three
+47660|alt|root of unity filter ;; multisection
+47661|alt|2, 3 ;; 2 3
+47661|not|1 and 3 ;; all
+47669|alt|all of them ;; 1, 2, and 3 ;; all three
+47678|alt|kobayashi's theorem ;; kobayashi theorem ;; kobayashi
+47709|alt|10 ;; 10 percent ;; 0.1
+47714|alt|-1024 cos(2x) ;; -1024cos 2x ;; -2^10 cos(2x)
+47714|not|1024cos(2x) ;; -1024sin(2x)
+47800|rm||Both Y (14, 28, 35) and Z (28, 45, 33) fail the Pythagorean test; Z is a garbled 28, 45, 53.
+47829|rm||With sides 40 and 20√3 and area 120, sin(theta) = √3/20, not π/3; a side length is garbled.
+47960|q|["number of rounds","number of games"]|63 is the most games (2n-1) in a 32-player double elimination, not the number of rounds.
+48339|rm||cos(f x) has a single frequency (two peaks at ±f), so the key 5 does not follow; the function is garbled.
+48349|a|2, 4|Dirac delta is infinite at (0,0) while Kronecker delta is 1, so only (1,0) and (0,1) match.
+48389|a|21/4|Knight moves on 8x8 total 336 over 64 squares, so the expectation is 5.25.
+48408|a|π/4|Spherical excess is 60+75+90-180 = 45 degrees = π/4 steradians.
+48428|a|1/3|Largest tetrahedron in a unit cube uses alternate vertices and has volume 1/3.
+48458|rm||Two ellipses meet in at most 4 points and two cubic elliptic curves in at most 9, so 6 matches neither.
+48469|a|2040|Subtracting 2 from each step gives closed 6-step walks on the triangular lattice, of which there are 2040.
+48479|a|1/10|Shoelace sum is (1/2)*(1/6)/(1-1/6) = 1/10.
+48489|a|35/2|Integral of 7t*5 dt from 0 to 1 is 17.5.
+48508|a|CAUCHY BOUNDARY CONDITION|Specifying both the value and the gradient on the boundary is a Cauchy condition.
+48518|a|NONE|f can have narrow spikes between integers, so none of the three statements must hold.
+48529|q|["not be a ring?","not be a field?"]|Integers mod n are a ring for every n; Z_9 fails to be a field.
+48693|rm||Both x^3 + 8 and x^5 + 32 equal 0 at x = -2, so two choices are divisible by x + 2.
+49231|a|Z|A plane parallel to the axis of a cone gives a hyperbola; the parabola needs a plane parallel to the side.
+49282|q|["maximum height","minimum height"]|The upward parabola has no maximum; the key 14 is its minimum value 14.25.
+49148|not|1/3
+47752|alt|0.001176
+47795|alt|1 and 3 ;; 1,3
+47795|not|1 and 2 ;; 3
+47824|alt|greens theorem ;; green's theorem
+47824|not|stokes theorem ;; divergence theorem
+47848|alt|anova ;; analysis of variance ;; one-way anova
+47848|not|t-test ;; chi-square test
+47872|alt|weierstrass ;; weierstrass function
+47901|alt|1,3 ;; addition and multiplication
+47901|not|1 only ;; 1, 2
+47981|alt|linearity ;; linearity of expected value
+47981|not|linearity of variance
+48020|alt|64pi
+48031|alt|4sqrt3 ;; 4sqrt(3)
+48041|alt|euler's totient function ;; totient function ;; euler phi function
+48041|not|mobius function
+48080|alt|1, 2, 3 ;; all three ;; all of them
+48080|not|1 and 3 ;; 1, 2
+48101|alt|2 ;; incenter ;; the incenter
+48101|not|2 and 3 ;; 1 and 2
+48120|alt|100pi
+48251|alt|2, 3 ;; surjective and bijective
+48251|not|3 only ;; 1 and 2
+48271|alt|2 ;; mean value theorem
+48271|not|1 and 2 ;; 3
+48320|alt|2/5 ;; 0.4 ;; 40%
+48350|not|6 ;; 3
+48379|alt|2sqrt(3)-3
+48389|alt|5.25
+48389|not|5 ;; 6
+48398|alt|symplectic integrator ;; symplectic method ;; symplectic
+48398|not|euler method ;; runge-kutta
+48408|alt|pi/4
+48408|not|pi/8 ;; pi/2
+48428|not|1/2 ;; 1/6
+48478|alt|simson line ;; simsons line ;; simson's line
+48478|not|euler line ;; newton line
+48479|alt|0.1
+48479|not|1/5 ;; 1/20
+48488|alt|does not exist ;; dne
+48489|alt|17.5
+48489|not|12.5 ;; 5
+48499|alt|12(sqrt(6)-sqrt(2))
+48508|alt|cauchy ;; cauchy condition
+48508|not|dirichlet ;; neumann
+48519|alt|2+4sqrt(2)/3 ;; 2 + (4/3)sqrt(2)
+48554|alt|5pi/12
+48603|alt|60 ;; 60°
+48603|not|120 ;; 30
+48613|not|I, II, III, IV ;; I and III
+48674|not|1, 2 and 3 ;; 2 and 3
+48805|alt|1 ;; one side ;; 1 side
+48805|not|two ;; zero
+48817|alt|540 ;; 540 degrees
+48817|not|360 ;; 720
+48851|alt|250% ;; 250 percent
+48851|not|40% ;; 62.5%
+48886|alt|270000 ;; 270,000
+48950|alt|60 ;; 60 degrees
+49000|alt|1/2, -1 ;; x=1/2, x=-1 ;; -1, 1/2
+49016|alt|12500 ;; $12,500 ;; 12,500
+49016|not|$8,000 ;; $12,000
+49033|not|85% ;; 80%
+49049|not|720 ;; 24
+49082|alt|vertical asymptote ;; an asymptote
+49082|not|horizontal asymptote
+49098|alt|a circle
+49098|not|ellipse
+49099|alt|22, 23
+49112|alt|1/3 pi r^2 h ;; pi r^2 h/3 ;; v=(1/3)pi r^2 h
+49133|alt|-45, -43 ;; -45 and -43
+49182|alt|2, 3 ;; x=2, x=3 ;; 2 and 3
+49281|not|I and II ;; II and III
+49346|alt|a cube
+49346|not|tetrahedron ;; octahedron
+49396|alt|40pi
+49496|alt|6pi
+48543|alt|25 ;; 25 percent
+48543|not|50% ;; 75%
+48753|alt|94 ;; 94 percent
+48653|alt|40 ;; 40 min
+48091|alt|6/5 hours ;; 1 and 1/5 hours
+48201|alt|-pi^2
+48151|alt|3 and 10 ;; 10, 3
+48011|alt|0.7 ;; 70%
+47931|alt|0.784 ;; 78.4%
+48150|alt|$576 ;; 576 dollars
+50863|rm||Numbers between 1000 and 2023 that are odd and not multiples of 3 number 342, which is not among the choices
+51144|a|1|The key has a worked example left in it; the minimum value of x is 1
+51329|a|3|After the first game each game ends it with probability 1/2, so the expected number is 1 + 2 = 3
+51580|a|152|43 + 41 + 12 + 10 = 106 = 152 in base 8
+49561|alt|klein bottle ;; the klein bottle
+49561|not|mobius strip ;; mobius band
+49562|alt|-0.5 ;; -1/2 ;; negative one half
+49578|alt|1 ;; one
+49583|alt|(x-5)/2 ;; x/2 - 5/2 ;; 0.5x - 2.5
+49596|alt|six
+49598|alt|5/7 ;; 0.714 ;; 71.4%
+49598|not|5/2 ;; 2/7
+49622|alt|negative 1 ;; negative one
+49709|alt|10 ;; 10 cm
+49715|alt|pi/4 ;; 0.785
+49732|alt|b ;; 0xB
+49762|alt|63 ;; sixty-three
+49768|alt|geometric mean ;; mean proportional
+49769|alt|geometric progression ;; geometric sequence ;; geometric series
+49793|alt|logarithm ;; log base 10 ;; common log
+49793|not|natural logarithm ;; exponent
+49787|alt|-1, 2 ;; x = 2 and x = -1 ;; 2 and -1
+49829|alt|6
+49844|alt|csc ;; cosecant
+49845|alt|0 ;; zero
+49893|alt|1/12
+49908|alt|newton and leibniz ;; leibniz and newton ;; isaac newton and gottfried leibniz
+49965|alt|u1v1 + u2v2 ;; u1*v1 + u2*v2
+49980|alt|orthogonal ;; perpendicular ;; orthogonal vectors
+49959|alt|asymptote ;; an asymptote
+50027|alt|96 cm^2 ;; 96 square centimeters
+50028|alt|singular ;; singular matrix
+50030|alt|tetrahedron ;; triangular pyramid
+50091|alt|tangents ;; slopes ;; slope of tangent lines
+50091|not|derivatives ;; secants
+50092|alt|5
+50113|alt|360 degrees
+50123|alt|fourier analysis ;; fourier ;; fourier transform
+50135|alt|fermat's last theorem ;; fermats last theorem ;; flt
+50140|alt|ellipse
+50160|alt|3
+50180|alt|2sinxcosx ;; sin(2x) ;; 2 sin(x) cos(x)
+50213|alt|twenty
+50214|alt|0 ;; zero
+50309|alt|tangents ;; slopes ;; slope of tangent lines
+50316|alt|focus (a,0) directrix x=-a ;; (a,0) and x=-a ;; (a, 0); x = -a
+50363|alt|x < 0 ;; x is less than zero ;; x is a negative number
+50364|alt|ellipse
+50370|alt|zero
+50423|alt|3 and 4 ;; quadrants 3 and 4 ;; III and IV
+50423|not|first and second ;; second and third
+50439|alt|32 ;; thirty-two
+50448|alt|x^2/64 + y^2/39 = 1 ;; 39x^2 + 64y^2 = 2496
+50453|alt|0.111 ;; 1/9
+50454|alt|5, sqrt(6), -sqrt(6) ;; x = 5, sqrt 6, -sqrt 6 ;; 5 and plus or minus sqrt 6
+50469|alt|198
+50470|alt|4 ;; quadrant 4 ;; quadrant IV
+50470|not|third ;; first
+50485|alt|1411
+50486|alt|10 and 11 ;; 11 and 10
+50489|alt|4
+50505|alt|2/3 ;; 0.667
+50506|alt|x=-3, y=4, z=-1 ;; (-3, 4, -1)
+50521|alt|8
+50522|alt|(2,-2), (5,-4), (2,-6)
+50530|alt|4
+50535|alt|x^3 + 3x^2y + 3xy^2 + y^3 ;; x^3+y^3+3x^2y+3xy^2
+50536|alt|53
+50555|alt|720
+50556|alt|6
+50563|alt|2x1 ;; 2 by 1 ;; 2 rows by 1 column
+50583|alt|-i ;; negative i
+50584|alt|1 ;; one
+50593|alt|101
+50594|alt|7.5
+50609|alt|81
+50610|alt|79
+50617|alt|-24/13
+50618|alt|2 ;; function 2 ;; sin(x^3) ;; only 2
+50635|alt|y=-3x+1 ;; y = 1 - 3x
+50636|alt|33pi
+50645|alt|1/6 ;; 0.1667
+50646|alt|15
+50651|alt|23sqrt(3) ;; 23 root 3 ;; 23*sqrt(3)
+50661|alt|20
+50662|alt|6 and -4 ;; -4 and 6 ;; t=6, t=-4
+50682|alt|77/2048 ;; 0.0376
+50691|alt|45 minutes
+50692|alt|55
+50697|alt|11
+50698|alt|162/625 ;; 0.2592
+50729|alt|-15
+50730|alt|265
+50737|alt|0
+50738|alt|(-1,-12) ;; x=-1, y=-12
+50751|alt|1008
+50752|alt|sqrt(10) ;; sqrt 10 ;; 3.162
+50754|alt|1/2 ;; one half ;; 0.5
+50763|alt|9600
+50764|alt|monday
+50773|alt|12x^2+y
+50781|alt|(2.5, -0.5) ;; (5/2,-1/2) ;; x=5/2 y=-1/2
+50782|alt|2 am ;; 2:00 ;; 02:00
+50787|alt|84
+50788|alt|25
+50805|alt|-2/81 ;; -0.0247
+50806|alt|1/18 ;; 0.0556
+50819|alt|168
+50820|alt|5 ;; five
+50832|alt|320/3 ;; 106.67 ;; 106.7
+50837|alt|1170
+50838|alt|31/121
+50845|alt|144 degrees
+50846|alt|32/81
+50864|alt|47
+50877|alt|y=3 ;; y = 0x + 3
+50878|alt|1 ;; one
+50886|alt|r/2 ;; 0.5r ;; r over 2
+50901|alt|8
+50913|alt|9
+50914|alt|17
+50924|alt|198
+50935|alt|197
+50947|alt|9
+50948|alt|20 hexagons, 12 pentagons, 60 vertices ;; 20 12 60
+50957|alt|pi^4/90 ;; (pi^4)/90
+50958|alt|11/221 ;; 0.0498
+50965|alt|131 base 4 ;; 131_4
+50965|not|29 ;; 133
+50966|alt|-1 ;; negative 1
+50977|alt|800
+50978|alt|1030
+50993|alt|6720
+50994|alt|-306
+51005|alt|2yi + 2xj + 3z^2k ;; <2y, 2x, 3z^2> ;; (2y, 2x, 3z^2)
+51006|alt|5/81 ;; 80/1296
+51015|alt|all three ;; all of them ;; 1, 2, and 3
+51016|alt|375pi and 75pi sqrt(10) ;; 375pi, 75pi*sqrt(10)
+51019|alt|12e ;; 12*e
+51020|alt|147i - 19j - 35k ;; <147, -19, -35> ;; (147, -19, -35)
+51029|alt|(-10,16)
+51030|alt|x - x^2 + x^3/2 ;; x - x^2 + (1/2)x^3
+51051|alt|15
+51052|alt|4 ;; four
+51059|alt|(-5sqrt(3), 5) ;; (-5 root 3, 5)
+51060|alt|2.5 ;; 5/2
+51065|alt|pi ;; 3.14
+51066|alt|sqrt(3)/2 ;; 0.866
+51070|alt|24
+51071|alt|81sqrt(3)/8 ;; 81 root 3 over 8
+51078|alt|62
+51079|alt|2550 ;; $2,550
+51098|alt|0 ;; zero ;; never
+51099|alt|7 ;; seven
+51114|alt|121/3 ;; 40.33
+51115|alt|101 ;; 100.5
+51129|alt|-16
+51133|alt|140
+51134|alt|(24,6) and (12,12) ;; (12,12) and (24,6)
+51143|alt|2013
+51155|alt|38
+51156|alt|8
+51165|alt|5 days ;; five
+51166|alt|344
+51172|alt|17
+51210|alt|1 ;; one
+51215|alt|10
+51216|alt|1 ;; one
+51228|alt|0 ;; zero
+51229|alt|54
+51233|alt|3/40 ;; 0.075 ;; 7.5%
+51238|alt|4
+51263|alt|210
+51269|alt|4
+51271|alt|54(1+sqrt2) ;; 54+54sqrt(2) ;; 54 + 54 root 2
+51288|alt|2.4 ;; 12/5
+51289|alt|615
+51294|alt|1 ;; one
+51295|alt|0 ;; zero
+51302|alt|4 ;; 4/1
+51303|alt|2 and 3 ;; II and III ;; 2, 3
+51308|alt|dirac delta ;; delta function ;; dirac delta function
+51308|not|heaviside step function ;; kronecker delta
+51328|alt|31
+51342|alt|0, 2, 3 ;; 0,2,3 ;; 3, 2, 0
+51343|alt|4 ;; four
+51348|alt|25
+51349|alt|lebesgue ;; lebesgue integral ;; lebesgue integration
+51349|not|riemann integration ;; riemann-stieltjes
+51366|alt|sqrt(55) ;; root 55 ;; 7.416
+51367|alt|-3/2 ;; -1.5
+51378|alt|20pi ;; 20 pi
+51385|alt|42
+51387|alt|1 only ;; I only ;; just I
+51398|alt|venn diagram ;; venn ;; a venn diagram
+51398|not|euler diagram ;; karnaugh map
+51408|alt|25
+51409|alt|25
+51422|alt|15 ;; 15 miles per hour
+51423|alt|0 ;; zero
+51431|alt|4x^5
+51432|alt|234
+51446|alt|126
+51468|alt|1 and 4 ;; I and IV ;; 1, 4
+51489|alt|22
+51490|alt|72
+51495|alt|140
+51496|alt|-8
+51537|alt|a+7
+51538|alt|-3/2 ;; -1.5
+51547|alt|2.5 ;; 5/2
+51548|alt|29
+51551|alt|475
+51559|alt|2, 3, 4 ;; II III IV ;; II, III, IV
+51560|alt|1/3
+51565|alt|1 + sqrt(3)i ;; 1 + i sqrt 3 ;; 1+sqrt(3)i
+51566|alt|1 only ;; I only ;; just I
+51579|alt|20
+51591|alt|18
+51592|alt|1 and 3 ;; I and III ;; 1, 3
+51598|q|["following four numbers","following three numbers"]|Only three numbers are listed
+51927|rm||Vector Laplacian of a curl is defined, so all four sequences are valid and no choice is invalid
+51961|a|1, 2, AND 3|Median can drop (if 16 is the upper middle value) or stay, SD always decreases, and it is never unchanged
+52001|a|1/4, 1/12, AND 1/18|Similar matrices share eigenvalues 2, 6, 9; (2B)^T inverse has eigenvalues 1/(2 lambda)
+52300|rm||Both 5x7 and 5x5 can follow the 4x5 and the 2x4 can precede it, so more than one choice works
+52362|a|91|Sum of squares 1 to 6 is 91
+52411|rm||Says four coordinates but lists five, and the points in the given order make a self-crossing figure, so key 55/2 does not match
+52453|rm||Not enough information: x could be 3^7 giving 176 or 75 giving 224, so the answer is not unique
+52454|a|839|Integers 1 to 1175 minus phi(1176)=336 coprime leaves 839; 840 counts 1176 itself
+52472|a|132/4165|12/52 x 11/51 x 40/50 x 39/49 = 132/4165
+52504|a|0, pi/3, 5pi/3, 2pi, 2arcsin((sqrt(13)-1)/4), 2pi-2arcsin((sqrt(13)-1)/4)|Equation factors to sin(x/2)(2s-1)(4s^2+2s-3)=0, which gives two more solutions near 1.419 and 4.865
+52646|a|156/625|Exactly three rainy days has probability 0.2496 = 156/625 not 12/25
+52721|a|125/324|4 x (1/6) x (5/6)^3 = 500/1296 = 125/324
+52738|a|2|Key has a joke note left in it; 677 is prime so it has 2 factors
+52845|a|1, 2, 3, AND 4|All four follow: A and not B is impossible so 1 holds vacuously, and 4 is the contrapositive of A implies B
+51598|alt|1, 2, and 3 ;; 1, 2, 3 ;; i, ii, iii
+51637|not|(-3, -8) ;; (8, 3)
+51640|alt|(-2.5, -30.75) ;; -5/2, -123/4
+51640|not|(5/2, -123/4)
+51659|alt|2, 3 ;; rotation and reflection
+51659|not|2 ;; 1, 2, 3
+51684|alt|1/100
+51698|alt|16 ;; 16 percent
+51713|alt|2, 4 ;; rational numbers and prime numbers
+51713|not|2 ;; 1, 2, 4
+51760|alt|[[2,5],[0,12],[7,-2]]
+51766|alt|2, 3, 4 ;; 2 3 4
+51780|alt|(-1+5i)/13 ;; -1/13 + (5/13)i
+51789|alt|exp(3)
+51815|alt|sqrt(pi) ;; pi^(1/2)
+51817|alt|2 ;; only 2
+51818|alt|1, 3 ;; divergence test and root test
+51818|not|1, 2, 3 ;; 3
+51853|alt|3, 4 ;; Dirac delta function and definite integrals
+51853|not|4
+51869|alt|2^16+1 ;; 2^16 + 1
+51876|alt|taxicab ;; manhattan ;; taxicab distance
+51901|alt|5 color theorem ;; five colour theorem
+51901|not|four color theorem
+51909|alt|1, 2, 4 ;; 1 2 4
+51909|not|1, 2, 3, 4
+51923|alt|2 2/3
+51943|alt|e^x(sin(x)-cos(x))/2 + C ;; (e^x/2)(sin x - cos x) + C
+51950|alt|1, 3, 4
+51950|not|1, 2, 3, 4
+51958|alt|googolplex, graham's number, tree(3), rayo's number
+51961|alt|1, 2, 3 ;; 1 2 and 3
+52001|not|1, 1/3, 2/9 ;; 4, 12, 18
+52008|alt|1, 3
+52008|not|1, 2, 3
+52028|alt|sqrt(5)
+52076|alt|9 ;; day 9 ;; 9th
+52130|alt|1, 3 ;; pi and phi
+52130|not|1, 2, 3 ;; 2
+52184|not|18
+52237|not|8 ;; 12
+52248|alt|200pi
+52301|alt|36sqrt(14)
+52325|alt|54pi
+52351|alt|-512 + 512sqrt(3)i ;; -512+512i sqrt(3)
+52400|alt|r=4, center (4, 0) ;; radius 4, center (4,0)
+52401|alt|1 ;; statement 1
+52401|not|2 ;; 1, 2
+52422|alt|sqrt(13)/2
+52422|not|sqrt(13)/3 ;; 3/2
+52423|not|2/pi ;; pi/2
+52444|not|19 ;; 21
+52471|alt|x^2+10x+74=0
+52496|alt|I ;; 1 only
+52496|not|I and III ;; I and II
+52497|alt|II ;; 2 only
+52497|not|I and II
+52524|alt|none ;; none are true
+52546|alt|2, 3 ;; 2 and 3
+52546|not|3 ;; 2
+52613|alt|complete graph ;; a complete graph
+52674|alt|3pi/4 ;; 2.356
+52675|alt|150 ;; 150°
+52675|not|105 ;; 30
+52684|alt|x=-7, x=1 ;; 1, -7
+52685|alt|x=-2, x=2 ;; -2, 2
+52701|alt|h/sqrt(2) ;; sqrt(2)h/2 ;; 0.707h
+52737|alt|67*101 ;; 67x101
+52745|alt|3 ;; 3 only
+52774|alt|113, 111, 114, 112
+52775|alt|109pi
+52809|alt|1, 2 ;; 1 and 2
+52809|not|1 ;; 1, 2, 3
+52819|not|intermediate value theorem ;; mean value theorem
+52820|alt|1/2
+52845|alt|all ;; 1, 2, 3, 4
+52846|alt|3/4 ;; 0.75 ;; 3 to 4
+52846|not|4:3
+52881|not|5040
+53040|alt|5^3, 3^5, 4^4
+53041|alt|1, 2 ;; 1 and 2
+53041|not|1, 2, 3
+53101|alt|1, 2, 4 ;; diameter, chord, and secant
+53101|not|1, 2, 3, 4
+53121|alt|0xA2E ;; a2e
+53181|alt|3sqrt(15) ;; 11.62
+53190|alt|de moivre ;; de moivre's formula
+53624|a|(64 - 13√13)/27|Arc length of y=x^1.5 from 1 to 4/3 is (8/27)(8 - 13√13/8); 56/27 is the length from 0 to 4/3
+54063|a|1/3|Of the 3 distinct ways to join 4 points in a cycle only 1 is convex, so 1/3
+54157|a|2 AND 3|Statement 1 is false for a kite (diagonals 4 and 2 give 20 but sides give 24); statements 2 and 3 are true
+54158|a|9|f(2020)=2020*2021+2021=2021^2=43^2*47^2, which has 9 divisors
+54960|a|2/3|With BX:XC=1:3 and CY=YA mass points give BP/PY=2/3 (key 6 fits BX=3CX)
+55173|a|20|Moderator note "(6 choose 3)" left in the key
+55219|a|1|The most likely number of tosses to the first tail is 1 (probability 0.2); 5 is the expected value
+55220|a|19676/19683|Win chance per bet is 4/6=2/3 so 1-(1+20)/3^10; key 1013/1024 uses p=1/2
+53625|rm||By -1 being a quadratic residue only when n has no prime factor 3 mod 4, none of 23, 45, 99, 103 works
+53816|rm||A planar graph cannot be complete with 45 edges (K10 is not planar), so the question contradicts itself
+54021|rm||Angle A=2B leaves the triangle undetermined with BC=10 (area 25 only for B=45, 28.9 for B=30)
+54051|rm||A real matrix with trace 12 has no maximum determinant (size not given and det is unbounded)
+54064|rm||Sum of roots is 1-6/a with a negative and near 0, so it is unbounded and has no greatest value
+53617|q|["For a positive integer n, what function of n yields the smallest positive integer n such that a^(n) ≡ 1 (mod m) for every integer a coprime to n?","For a positive integer m, what function of m yields the smallest positive integer n such that a^(n) ≡ 1 (mod m) for every integer a coprime to m?"]|Variables mixed up between m and n
+54940|q|["up to 4 stickers each of a man, woman, boy, girl, baby, dog or cat","up to 4 stickers in total, each one being a man, woman, boy, girl, baby, dog or cat"]|Key 204 counts families of at most 4 stickers in total, not up to 4 of each kind
+55094|q|["of a trapezoid with","of an isosceles trapezoid with"]|Key 3 only holds for an isosceles trapezoid; a right trapezoid gives 8
+53221|alt|4
+53230|alt|tetrahedron and dodecahedron ;; 1 and 3 ;; 3 and 1
+53230|not|tetrahedron ;; 1, 3, 4
+53261|not|644
+53299|alt|42pi ;; 42 pi
+53319|alt|simpsons paradox ;; simpson's paradox ;; simpson paradox
+53327|alt|banach-tarski ;; banach tarski theorem ;; banach tarski
+53347|alt|2pi ;; 2 pi ;; 2pi radians
+53347|not|pi ;; 360
+53356|alt|1 and 4 ;; 25 and 100 ;; 1, 4
+53387|alt|de morgan's law ;; de morgan's laws ;; demorgan's laws
+53397|alt|1 and 67 ;; 1, 67 ;; 67 and 1
+53407|alt|4 and -2 ;; x=-2, 4 ;; -2, 4
+53407|not|2 and -4 ;; 4
+53456|alt|1 ;; only 1
+53467|alt|natural, whole, real, complex ;; natural whole real complex ;; 3 2 1 4
+53487|alt|y=1+2x ;; 2x-y=-1
+53506|alt|113 ;; 113 degrees
+53506|not|67 ;; 23
+53526|alt|13 and -3 ;; x=-3, 13 ;; -3, 13
+53526|not|3 and -13 ;; 13
+53527|alt|standard deviation ;; sd ;; std dev
+53527|not|variance
+53550|alt|-34
+53550|not|34 ;; 38
+53554|alt|3 ;; cos x ;; cos(x)
+53561|alt|cos x ;; cosine of x ;; cos
+53563|alt|(sqrt(33)-1)/8 ;; (-1+sqrt(33))/8 ;; (-1+√33)/8
+53570|alt|0.5 ;; x=1/2
+53577|alt|(2/7,3/7,6/7) ;; (2,3,6)/7 ;; 2/7, 3/7, 6/7
+53585|alt|1 and 3 ;; e^x and cosh x ;; e^x and cosh(x)
+53585|not|1, 2, 3 ;; 2 and 3
+53595|alt|(7,5) ;; 7,5
+53601|alt|-12/13, -5/13 ;; (-12,-5)/13 ;; (-12/13,-5/13)
+53610|alt|2 and 3 and 4 ;; 2, 3, and 4 ;; i, -2, and -3/4
+53610|not|2 and 3 ;; 1, 2, 3
+53612|alt|only 1 ;; det(AB) = det(A) det(B)
+53612|not|1 and 3 ;; 1, 2
+53614|alt|1/3, 1/3, 1/3 ;; (1/3,1/3,1/3)
+53616|alt|all three ;; 1, 2, 3 ;; 1, 2, and 3
+53616|not|1 and 2 ;; 2 only
+53617|alt|carmichael ;; carmichael lambda function ;; carmichael's function
+53617|not|euler's totient function ;; totient
+53618|alt|100pi/3 - 25sqrt(3) ;; 100pi/3-25*sqrt(3)
+53619|alt|none of them ;; 0
+53619|not|1 ;; all
+53624|alt|(64-13sqrt(13))/27 ;; 64/27 - 13sqrt(13)/27
+53635|alt|0.5
+53648|alt|1 and 3 ;; 1, 3 ;; 5 and 11
+53648|not|1 only ;; 2 and 3
+53671|alt|x=-9
+53671|not|7 ;; 9
+53680|alt|x+1 ;; 1+x
+53680|not|x-1
+53681|alt|1:6
+53716|alt|(x^2-1)^(3/2)+c ;; (x^2-1)^1.5+C ;; sqrt((x^2-1)^3)+C
+53733|alt|t=4
+53757|alt|1+sqrt(2) ;; 1+sqrt2 ;; 1 + sqrt 2
+53757|not|2+√2 ;; √2
+53769|alt|320 ;; 320 degrees
+53777|alt|3sqrt(3) ;; 3sqrt3 ;; 3 root 3
+53777|not|6√3
+53788|alt|-9, -1 ;; (-9,-1)
+53788|not|(9,1) ;; (-9,1)
+53801|alt|12021102 base 3 ;; 12021102 (base 3)
+53828|alt|15.25
+53840|alt|(1/2-sqrt(3), 1+sqrt(3)/2) ;; (0.5-sqrt(3), 1+sqrt(3)/2) ;; ((1-2sqrt(3))/2, (2+sqrt(3))/2)
+53852|alt|7 to 1 ;; 7/1
+53852|not|1:7 ;; 7:8
+53853|alt|sqrt(2) ;; sqrt2 ;; root 2
+53880|alt|60pi ;; 60 pi
+53965|alt|hollow matrix
+53966|alt|0.125 ;; 2^-3
+53978|alt|2sqrt(3)/3 ;; 2/sqrt(3) ;; 2sqrt3/3
+53978|not|2 - 2√3/3 ;; 4√3/3
+53986|alt|0.6
+53986|not|2/5 ;; 3/2
+53998|alt|1 and 2 ;; 1, 2
+53998|not|1, 2, 3 ;; 2 and 3
+54009|not|1 ;; 3
+54085|alt|none of them ;; 0
+54092|alt|none ;; zero
+54103|alt|none of them ;; 0
+54103|not|1 and 3 ;; all
+54134|alt|5/sqrt(2) ;; 5sqrt(2)/2 ;; 5sqrt2/2
+54157|alt|2, 3 ;; 2 and 3
+54157|not|1 and 3 ;; 2 only
+54158|not|4 ;; 3
+54167|alt|sqrt(13) ;; root 13 ;; sqrt13
+54173|alt|2 2/3
+54174|alt|(0,0) and (1,1) ;; (1,1) and (0,0) ;; (0,0),(1,1)
+54174|not|(0,0) ;; (1,1)
+54708|not|12 ;; 0
+54720|alt|292200
+54730|alt|289pi ;; 289 pi
+54731|not|40320 ;; 840
+54783|alt|0.6
+54793|alt|2 and 3 ;; 2, 3 ;; 24 and 36
+54793|not|2 only ;; 1 and 2
+54796|alt|45 degrees
+54804|alt|0.02 ;; 2%
+54826|alt|0.5625
+54839|not|2 ;; 3/2
+54850|alt|28 ;; 28 min
+54850|not|14
+54860|alt|80 ;; 80 min
+54860|not|80 hours
+54894|alt|8pm ;; 8:00 pm ;; 20:00
+54948|alt|51,000
+54959|alt|78pi ;; 78 pi
+54960|alt|2:3 ;; 2 to 3
+54960|not|6 ;; 3/2
+54971|alt|4 feet
+54982|alt|2+sqrt(5) ;; sqrt(5)+2 ;; 2+sqrt5
+54983|alt|90 ;; 90°
+54983|not|45 ;; 60
+55003|alt|(x-2)(x-3)(x+1)
+55004|alt|0.5
+55004|not|1/3 ;; 2/3
+55015|not|4 ;; 1
+55016|not|2 ;; 4
+55060|alt|0.216
+55061|alt|18pi
+55083|alt|0.2 ;; 20%
+55087|alt|0, 6, 6 ;; zero six six ;; 0 shells, 6 dots, 6 lines
+55087|not|0, 3, 3 ;; 6, 6, 0
+55095|alt|-8*i ;; 0-8i
+55141|alt|1 and 2 ;; 1, 2 ;; equilateral triangle and square
+55141|not|1, 2, and 4 ;; 2 and 4
+55173|alt|6 choose 3
+55173|not|15 ;; 120
+55185|alt|(1,2) ;; 1, 2
+55186|alt|84pi ;; 84 pi
+55209|alt|cylindrical ;; cylindrical coordinate system
+55210|alt|archimedes spiral ;; spiral of archimedes ;; archimedes' spiral
+55210|not|logarithmic spiral ;; fermat's spiral
+55219|not|5
+55220|not|1013/1024
+55231|alt|16pi ;; 16 pi
+55232|alt|limacon ;; limaçons ;; limacons
+55232|not|cardioid ;; rose
+55244|alt|107.5
+55256|alt|8 petals
+55256|not|4 ;; 12
+55278|alt|2sqrt(5) ;; 2sqrt5 ;; 2 root 5
+55302|alt|0.45 ;; 45 cents ;; $.45
+55302|not|$0.60 ;; $0.15
+55336|alt|1000
+55518|rm||Integer a with rational roots only gives a = 6, -6, 10, -10 (four values), which is not among the choices.
+55685|rm||Key 3/128 is below the chance of reaching a corner in exactly 4 steps (3/32) under any reading of the grid.
+55576|a|65/153|13 men times 5 women over C(18,2)=153 gives 65/153.
+55638|a|Z|k ends in 0 and is a multiple of 4, so k^2 ends in 0 and 2^k ends in 6, giving units digit 6.
+55655|a|425|x(x+1)=30 gives x=5, d=30, so 15th term is 5+14*30=425.
+55674|a|560|Divisible by exactly one of 4 and 5: (400-80)+(320-80)=560.
+55713|a|√2/2|sin75-sin15 = 2cos45 sin30 = √2/2.
+55753|a|94|With the stations on a line at 0,1,3,7,15,31 the best order from Weapons totals 94.
+55802|a|40%-60%|A 95% interval is 50% plus or minus 2 standard deviations of 5%, i.e. 40% to 60%.
+55937|a|11/18|Even sums 18 ways plus odd non-prime sum 9 (4 ways) gives 22/36 = 11/18.
+55966|a|2/5 + (2/5)ln(5/2)|P = 0.4 + integral from 4 to 10 of (4/A)(1/10) dA = 0.4(1+ln 2.5), about 0.767.
+68829|a|40|Sum of coefficients is the value at x=1: 5*8=40.
+68877|a|102|Angles 54, 78, 102, 126 sum to 360 (d=24), so C=102.
+55598|q|["= -144","= -148"]|Completing the square gives 16(x+4)^2+9(y-2)^2=148 only if the right side is -148, which makes the area 12π.
+55827|q|["a sum of 2 fibonacci numbers","a sum of non-consecutive fibonacci numbers"]|Zeckendorf's theorem is about sums of non-consecutive Fibonacci numbers, not exactly two.
+55347|alt|sqrt(105)
+55348|not|-3k
+55357|alt|0.2
+55358|alt|135
+55358|not|225
+55366|alt|150pi ;; 150π ;; 150 pi cm^2
+55374|alt|0.8
+55374|not|-4/5 ;; 3/5
+55382|alt|2 and 3 ;; ii and iii ;; II, III
+55383|alt|sqrt(7)-2 ;; √7 - 2
+55383|not|2 + √7
+55391|alt|2,-29 ;; (2,-29)
+55391|not|(-29, 2) ;; (2, 29)
+55398|alt|65pi ;; 65π ;; 65 pi cm^2
+55399|not|3/16
+55433|alt|rabbit ;; rabbits
+55453|not|9/17
+55482|alt|1/√2 ;; sqrt(2)/2 ;; 1/sqrt(2)
+55539|alt|2, 3 ;; 2 and 3 ;; cosh x and e^-x
+55564|alt|sqrt(3) ;; sqrt3
+55565|alt|2041210
+55576|alt|65/153
+55576|not|65/306 ;; 13/153
+55589|alt|x=5 ;; 5
+55593|not|1/3
+55598|alt|12pi ;; 12π ;; 12 pi
+55603|alt|circle, line, cardioid ;; circle line cardioid
+55603|not|parabola
+55613|alt|25pi/2 ;; 12.5π ;; 12.5 pi
+55618|alt|3.4
+55623|alt|exp(e^x) + C ;; e^(e^x)
+55642|alt|1.75
+55642|not|-7/4 ;; -4/7
+55713|alt|sqrt(2)/2 ;; 1/sqrt(2) ;; sqrt2/2
+55723|alt|1.75
+55723|not|-7/4
+55733|alt|sin(x)+sin(x)sec^2(x) ;; sin(x)(1+sec^2(x))
+55768|alt|sin(x)-(1/3)sin^3(x)+C ;; sin x - sin^3 x/3 + C
+55770|alt|1/3
+55787|alt|f(z)=ze^z ;; z*e^z ;; z e^z
+55795|alt|18pi ;; 18π
+55798|alt|0.25
+55812|alt|26 base 8 ;; 26
+55827|alt|Zeckendorf ;; Zeckendorf theorem ;; Zeckendorf's
+55837|alt|-1024 - 1024i ;; -1024(1+i)
+55842|alt|x = 5e^(-bt) ;; x(t)=5e^(-bt) ;; 5exp(-bt)
+55868|alt|8pi e^5 - 2pi e^2 ;; 2pi(4e^5 - e^2)
+55874|alt|(e^27 - e^8)/3
+55887|alt|x^x(1+ln x) ;; x^x(1+ln(x))
+55907|alt|2sqrt(10) ;; 2 root 10
+55912|alt|2+sqrt(3) ;; sqrt(3)+2
+55912|not|2 - √3
+55917|alt|0.625
+55917|not|3/8 ;; 2/5
+55922|alt|3.25
+55940|alt|-117/125 + 44/125 i ;; (-117+44i)/125
+55940|not|117/125 + 44/125 i
+55961|alt|(-2i+j+k)/sqrt(6) ;; (2i-j-k)/sqrt(6)
+55971|alt|2/sqrt(3) ;; 2sqrt(3)/3
+55981|alt|864pi ;; 864π
+67950|alt|1, 2, and 3 ;; all three ;; all of them
+68090|alt|3.75 ;; 3.75 dollars
+68100|alt|2 and 3
+68100|not|3 ;; 2
+68120|alt|i-j ;; i - j
+68120|not|i + j ;; j - i
+68138|alt|0
+68159|alt|26-14sqrt(3)
+68179|alt|1 ;; statement 1 ;; 1 only
+68189|alt|20pi ;; 20π
+68239|alt|all ;; all three ;; 1, 2, 3
+68306|alt|all ;; all three ;; 1, 2, 3
+68316|alt|Gram Schmidt ;; Gram Schmidt Process
+68316|not|QR decomposition
+68375|alt|2, 3 ;; 20, 34
+68375|not|1, 2, 3 ;; 18 and 20
+68385|alt|pi/4 ;; π/4
+68394|alt|orthocenter and centroid ;; 1, 2 ;; 1 and 2
+68394|not|1, 2, and 3 ;; 2 and 3
+68405|alt|5/(8pi) ;; 5/(8π)
+68444|alt|1, 2 ;; 1 and 2
+68444|not|1, 2, and 3 ;; 2 and 3
+68463|alt|2 1 3 ;; pi, log_2 10, sqrt(12)
+68482|alt|cevian line
+68501|alt|sqrt(5)
+68509|alt|Apery constant ;; Apery's constant ;; Apéry's constant
+68529|alt|all ;; all three ;; 1, 2, 3
+68549|alt|Hasse Minkowski ;; Hasse-Minkowski theorem ;; Hasse Minkowski theorem
+68550|alt|sqrt(5+2sqrt(3)) ;; sqrt(5 + 2√3)
+68593|alt|stationary point
+68712|alt|2 bits
+68798|not|12/5 ;; -5/12
+68816|alt|parabola
+68816|not|ellipse ;; hyperbola
+68821|not|9 ;; -3
+68829|alt|40
+68829|not|11
+68855|alt|1, 2 ;; 1 and 2 ;; 1 & 2
+68855|not|2 and 3 ;; 1, 2, and 3
+68867|alt|sqrt(2)-1 ;; sqrt(2) - 1
+68867|not|√2
+68872|alt|1 2 3
+68876|alt|(1+sqrt(13))/2 ;; 1/2 + sqrt(13)/2
+68877|not|108 ;; 78
+68896|alt|8+3sqrt(7) ;; 8 + 3 root 7
+68896|not|8 - 3√7
+68926|alt|18sqrt(2)
+68982|alt|(1/2, -1, sqrt(3)/2)
+68983|alt|16+8pi ;; 16 + 8π
+68983|not|8π
+69043|alt|2sqrt(33) ;; sqrt(132)
+69059|alt|1 and 3 ;; 1, 3 ;; statements 1 and 3
+69059|not|1, 2, 3 ;; 1 and 2
+69092|a|X|e^x - 1 >= x with equality only at x = 0, so the graphs meet exactly once
+69167|a|35|Row-by-row count of valid 3x3 placements gives 1+9+16+8+1 = 35
+69248|a|(1 - 3√3/2, √3 + 3/2)|y' = 2 sin60 + 3 cos60 = √3 + 3/2, not √3/2 + 3/2
+69615|a|7|S_n = 1 - (-3)^n, so S_7 = 2188 > 2021 while S_6 = -728
+69713|a|25π|The locus is a disk of radius 5 (circle on diameter AB), area 25π
+69938|a|4|x - 2 must divide f(2) = 11, giving x = 3, 1, 13, -9
+70158|rm||Multiplication mod 256 is also not a group (0 has no inverse), so two choices could not be the operation
+69899|q|["when the domain is non-negative real numbers","when the domain is x ≥ 3"]|f(x) = (x-3)^2 is not one-to-one on x >= 0, so no inverse exists there
+69922|q|["larger than 1","larger than 3"]|log_3(x) = x/9 also has a root near 1.15, so x > 1 does not give a single answer
+69066|not|81
+69068|alt|1 and 2 ;; 1, 2 ;; all but 3
+69068|not|1 ;; 2 and 3
+69071|alt|75 yards
+69077|alt|1.125 ;; 1 1/8
+69096|alt|36pi ;; 36 pi
+69096|not|18π ;; 144π
+69101|alt|45sqrt(2) ;; 45*sqrt(2) ;; sqrt(4050)
+69101|not|45
+69123|alt|1 ;; p+1 ;; only 1
+69123|not|1 and 2 ;; 1 and 3
+69141|alt|4.5
+69142|alt|4sqrt(3) ;; 4*sqrt(3) ;; sqrt(48)
+69142|not|6√3
+69145|alt|-2, 1 ;; 1, -2 ;; x=1, x=-2
+69145|not|-2 ;; 2, -1
+69146|alt|sqrt(2) ;; sqrt2
+69146|not|2
+69166|alt|1, 3 ;; 1 3 ;; all but 2
+69166|not|1 and 2 ;; 1 only
+69168|not|32/3 ;; 128/3
+69185|alt|166 2/3
+69185|not|250/3
+69197|alt|-3/2, 5 ;; -1.5 and 5 ;; 5, -3/2
+69197|not|3/2, 5 ;; -3/2
+69198|alt|0.015625
+69215|not|0
+69217|alt|3 ;; only 3
+69217|not|2 and 3 ;; 1
+69225|not|2/3 ;; -3/2
+69230|alt|none of them ;; none
+69230|not|1 ;; 3
+69235|not|720 ;; -1080
+69243|alt|2+6/pi ;; (2pi+6)/pi
+69243|not|2 ;; 2+3/π
+69244|not|(-2, 12) ;; (-4, 10)
+69246|alt|4pi ;; 4 pi
+69246|not|16π ;; 2π
+69248|alt|(1-(3sqrt(3))/2, sqrt(3)+3/2) ;; ((2-3sqrt(3))/2, (2sqrt(3)+3)/2)
+69248|not|(1-3√3/2, √3/2+3/2)
+69270|not|385
+69299|alt|1 1/3 ;; 1.333
+69335|alt|16pi ;; 16 pi
+69335|not|64π ;; 8π
+69343|not|50
+69345|alt|5, -5 ;; 5 and -5 ;; +-5
+69345|not|5 ;; ±25
+69346|not|-1/720
+69354|alt|1, 3 ;; 1 3 ;; 5 and 8
+69354|not|1 and 2 ;; 1, 3, and 4
+69357|alt|5, -2 ;; -2, 5 ;; -2 and 5
+69357|not|5 and 2 ;; -5 and 2
+69363|alt|zero ;; never
+69363|not|1 ;; infinitely many
+69364|alt|1/5
+69364|not|0.02
+69368|not|18
+69372|not|5
+69373|alt|31/2
+69373|not|15 ;; 16
+69377|alt|zero
+69414|not|153/190
+69426|not|105 ;; 24
+69442|alt|6pi ;; 6 pi
+69442|not|36π ;; 12π
+69450|not|18
+69454|alt|5sqrt(2) ;; sqrt(50) ;; 5*sqrt(2)
+69459|alt|55,000
+69489|alt|1 and 2 ;; I, II ;; 1, 2
+69489|not|I only ;; I, II and III
+69490|alt|±2 ;; 2, -2 ;; -2, 2
+69490|not|2 ;; 4, -4
+69494|alt|(2, 1) ;; x=2, y=1
+69494|not|(1, 2)
+69495|alt|33/2
+69495|not|13.5
+69498|alt|2-sqrt(3) ;; 2-sqrt3
+69498|not|√3-2 ;; 2+√3
+69499|alt|(sqrt(2)+sqrt(6))/4 ;; (sqrt(6)+sqrt(2))/4
+69499|not|(√6-√2)/4
+69503|alt|mode, median, mean ;; 3, 2, 1 ;; III II I
+69503|not|I, II, III ;; III, I, II
+69510|not|1/8 ;; 3/4
+69515|not|3
+69546|alt|(5, 1)
+69546|not|(5, -1)
+69559|not|25
+69581|alt|0.4
+69593|alt|42.2
+69595|alt|-sqrt(14)/35 ;; -2/(5sqrt(14))
+69595|not|√14/35 ;; -2/5
+69599|not|49 ;; 40
+69619|alt|(0, -4)
+69619|not|(-8, 8)
+69627|not|(-1, 7)
+69631|alt|none ;; zero
+69636|not|768
+69638|not|50
+69705|alt|ln(10)/W(ln(10)) ;; e^W(ln 10) ;; exp(W(ln10))
+69705|not|W(ln 10) ;; 10
+69707|not|4
+69713|alt|25pi ;; 25 pi
+69713|not|25 ;; 50π
+69714|not|1
+69723|alt|(8, pi/3) ;; 8, π/3 ;; (8, 60 degrees)
+69723|not|(8, π/6)
+69725|not|1/3
+69729|alt|32 tan(4x) sec^2(4x) ;; 32 sec(4x)^2 tan(4x) ;; 32tan(4x)/cos^2(4x)
+69729|not|16 sec^2(4x) tan(4x) ;; 32 sec^2(4x)
+69733|alt|e^-pi ;; 1/e^pi ;; exp(-pi)
+69733|not|e^π
+69734|alt|11.625
+69736|alt|x+5 ;; y=x+5
+69736|not|y = x - 5
+69737|not|625
+69743|alt|pi/3 ;; 60 degrees
+69743|not|π/6 ;; 2π/3
+69749|alt|2, 3, 4 ;; 2 3 4 ;; 2 and 3 and 4
+69749|not|2 and 3 ;; 1, 2, 3
+69767|alt|-1/8 ;; y=-0.125
+69767|not|y = 1/8
+69782|alt|none ;; none of them ;; 0
+69782|not|1 ;; 1 and 2
+69788|alt|(4, 3) ;; <4, 3>
+69788|not|2i + j
+69799|not|10/3 ;; 5/6
+69815|not|4
+69821|alt|sqrt(61) ;; sqrt61
+69821|not|61 ;; 11
+69823|not|90
+69832|not|(5, 5) ;; (-5, 1)
+69838|alt|0.8333
+69838|not|1/6
+69859|not|20
+69864|alt|sqrt(41) ;; sqrt41
+69864|not|9 ;; 41
+69867|alt|Bertrand's theorem ;; Bertrand-Chebyshev theorem ;; Bertrand
+69867|not|Chebyshev's theorem ;; Goldbach's conjecture
+69883|alt|5^3
+69883|not|25 ;; 5
+69888|alt|2 only
+69888|not|1 and 2
+69899|alt|sqrt(x)+3 ;; 3+sqrt(x) ;; f^-1(x)=sqrt(x)+3
+69899|not|√x - 3 ;; sqrt(x+3)
+69907|not|16 ;; 256
+69933|alt|center (3,-2) radius sqrt(14) ;; (3,-2), sqrt(14) ;; (3, -2) and √14
+69933|not|(-3, 2); √14 ;; (3, -2); 14
+69938|not|2 ;; 3
+69950|not|40 ;; 160
+69963|not|4/15
+69968|alt|x=2
+69968|not|4
+69984|alt|70 and 9 ;; 70, 9 ;; mean 70, sd 9
+69984|not|9 and 70 ;; 70 and 81
+69987|not|1/9
+70003|alt|mn-1 ;; m*n-1 ;; m·n - 1
+70003|not|m+n-1 ;; mn
+70016|not|0 ;; 1
+70018|alt|zero
+70048|alt|2, 3 ;; 2 3 ;; e^(2pi i/3) and e^(4 pi i/3)
+70048|not|1, 2, 3 ;; 1 and 2
+70053|not|76
+70063|not|4 ;; 6
+70094|not|5
+70108|alt|150sqrt(3) ;; 150*sqrt(3) ;; sqrt(67500)
+70108|not|300√3 ;; 75√3
+70114|not|512
+70125|alt|4 ln 2 ;; 4*ln(2) ;; ln 16
+70125|not|2 ln 2 ;; 4
+70144|not|i
+70145|not|1/6 ;; 125/216
+70156|not|450
+70160|alt|tan x - x + c ;; tan(x) - x ;; tanx - x
+70160|not|tan(x) + x + C ;; sec^2(x) + C
+70178|not|10 ;; 15
+70179|not|7 ;; 25
+70184|alt|0.0833
+70184|not|12
+70191|alt|0.25
+70191|not|1/2
+70203|not|111 ;; 3
+70204|alt|b590f1 ;; #B590F1
+70204|not|4A6F0E
+70214|alt|5/sqrt(119) ;; 5/√119
+70214|not|√119/5 ;; 12/5
+70232|alt|15pi
+70232|not|30π ;; 15
+70256|alt|0.3125 ;; 31.25%
+70256|not|2/5 ;; 1/16
+70262|not|715 ;; 5720
+70267|not|18 ;; 19
+70269|not|0 ;; 1
+70270|alt|1/3, 1/3, 1/3
+70936|a|214/25|Sum of 1/r^2 = (e2/e3)^2 - 2e1/e3 = 144/25 + 14/5 = 214/25, not -1
+71027|a|25|202 = 2*101, so 202^4 = 2^4*101^4 has 5*5 = 25 factors
+71297|a|W|Fourth derivative of sin(x) is sin(x): cos, -sin, -cos, sin
+71304|a|2.5|Binomial n=25, p=1/2 gives sigma = sqrt(25*1/4) = 2.5 (variance is 6.25)
+71418|a|10√61/61|Distance = |-18+20-12|/sqrt(36+25) = 10/sqrt(61)
+70600|rm||Both a=4 (b=3) and a=8 (b=7) give integer a, b with root -1-sqrt(2), so no single answer
+70604|rm||Tangent slope at (21,-14) is 3/2 (perpendicular to the radius), which is not among the choices
+71431|rm||h(t) is an upward parabola with no maximum and no horizontal speed is given; key is a time, not a distance
+70344|q|["distinct integers n is","distinct integers x is"]|Variable in the expression is x, not n
+70271|alt|27sqrt(3)/2 ;; 13.5sqrt(3) ;; (27/2)sqrt(3)
+70271|not|27sqrt(3) ;; 27sqrt(3)/4
+70272|not|-24/7 ;; 7/24
+70280|alt|(7-sqrt(7))/3 ;; 7/3 - sqrt(7)/3
+70280|not|(7+sqrt(7))/3
+70288|alt|-24
+70292|alt|(0,11)
+70293|alt|2/pi
+70293|not|pi/2 ;; 1/pi
+70294|alt|4,6,7,9,10,12,16 ;; 16, 12, 10, 9, 7, 6, 4
+70299|alt|cos(x) ;; cos x
+70299|not|sin x ;; -sin x
+70309|alt|-18k ;; <0,0,-18> ;; (0,0,-18)
+70309|not|18k ;; -18
+70325|alt|3sqrt(10) ;; 3 sqrt 10
+70338|not|25/12 ;; 10
+70357|alt|Glasser's theorem ;; Glasser master theorem ;; Glasser's master theorem
+70374|alt|(8/3,4)
+70404|not|2/5 ;; 1/125
+70418|not|300 ;; 1500
+70427|not|8 ;; 6
+70469|alt|-2, -sqrt(3), sqrt(3), 2 ;; 2, -2, sqrt(3), -sqrt(3) ;; +-2, +-sqrt(3)
+70480|not|49 ;; 7
+70481|alt|(1-sqrt(3), 1+sqrt(3))
+70481|not|(1+sqrt(3), 1-sqrt(3))
+70484|alt|sqrt(2)
+70501|alt|(6/5, -3/5) ;; (1.2, -0.6)
+70513|alt|(cbrt(49)+cbrt(14)+cbrt(4))/5
+70521|alt|4c9 ;; 0x4C9
+70525|alt|AC ;; axiom of choice ;; the axiom of choice
+70525|not|continuum hypothesis ;; axiom of infinity
+70549|alt|-0.5
+70549|not|1/2 ;; -2
+70551|alt|i, -i, -1 ;; -1, +-i
+70551|not|i, -i
+70578|alt|61/10
+70580|alt|25% ;; 25 percent
+70580|not|20 ;; 20%
+70593|alt|10%
+70593|not|30
+70615|alt|(4,7), (1,8) ;; (1,8) and (4,7)
+70624|alt|8pi
+70640|alt|-(1/a)
+70642|alt|2*e^e
+70646|alt|1 + ln(xyz) ;; ln(x)+ln(y)+ln(z)+1
+70682|not|32 ;; 64
+70696|not|5 ;; 6
+70719|alt|<0,0,0> ;; 0
+70732|alt|I and III ;; type I and type III ;; 1, 3
+70732|not|1 ;; 2 and 3
+70749|alt|4 and algebraic ;; 4, algebraic
+70763|not|69
+70766|alt|all ;; all three ;; 1, 2 and 3
+70780|alt|(3/2+sqrt(3), 3sqrt(3)/2-1)
+70782|alt|2nd ;; II
+70804|not|15
+70820|alt|64/pi
+70829|not|3 ;; 5
+70855|alt|all ;; all of them ;; all three
+70855|not|none
+70861|alt|-3/2
+70862|alt|1, 2, 3 ;; I, II, III ;; circle, hexagon, square
+70862|not|II and III ;; all of them
+70869|alt|20pi
+70884|alt|C^T B A ;; C transpose B A
+70884|not|C^T B^T A^T ;; A B^T C^T
+70892|alt|x=-1 ;; x = -1
+70895|alt|0.6
+70902|not|16
+70913|alt|32pi
+70926|alt|9/5 ;; 1.8
+70928|alt|4-8i
+70933|alt|7pi^2+2 ;; 2+7pi^2
+70936|alt|214/25 ;; 8.56
+70942|not|8
+70947|alt|64pi
+70955|alt|x^x, x^e, e^x ;; 1 2 3 ;; x^x < x^e < e^x
+70958|not|32 ;; 30
+70972|not|25
+70975|alt|none ;; none of them
+70975|not|35
+70988|alt|(5.4, 7.2) ;; (27/5, 36/5)
+71019|alt|y = x + 1 ;; x+1
+71027|not|256 ;; 255
+71048|alt|(4,0), (-4,0) ;; (+-4, 0)
+71048|not|(0,5), (0,-5)
+71056|alt|(0,8)
+71060|alt|<8sin(x)cos(x)cos(y), -4sin^2(x)sin(y)> ;; (4sin(2x)cos(y), -4sin^2(x)sin(y))
+71067|alt|none ;; none of them
+71070|alt|(3,12)
+71072|alt|y = x - 4 ;; x-4
+71075|alt|-4sqrt(2)+4sqrt(2)i ;; 4sqrt(2)(-1+i)
+71133|alt|-cot t ;; -cos(t)/sin(t)
+71134|alt|36/pi
+71134|not|36pi
+71137|alt|7^(e^x) e^x ln 7 ;; e^x*7^(e^x)*ln(7)
+71139|alt|20% ;; 0.2
+71139|not|4/5
+71149|alt|1, 3 ;; I and III
+71149|not|1 and 2 ;; 3
+71249|alt|2pi-2sqrt(3)
+71251|alt|sqrt(15)
+71252|alt|Poincare's conjecture ;; Poincare conjecture ;; Poincaré conjecture
+71252|not|Riemann hypothesis
+71253|alt|hyperbolic tangent ;; tanh
+71253|not|hyperbolic sine ;; hyperbolic cosine
+71254|alt|37 ;; 37 percent ;; 0.37
+71268|alt|Heine-Borel ;; Heine Borel theorem
+71293|alt|15/2
+71300|alt|Taylor
+71300|not|Fourier series
+71304|alt|5/2
+71304|not|1.25 ;; 6.25
+71323|alt|0 ;; zero ;; 0 percent
+71418|alt|10/sqrt(61) ;; 10sqrt(61)/61
+71457|alt|a^4 + 4a^3 b + 6a^2 b^2 + 4a b^3 + b^4
+71462|alt|1, 2 ;; I, II ;; I and II
+71479|alt|18sqrt(3)
+71494|alt|x ln(x) - x + C ;; x ln x - x
+71500|alt|5e17 ;; 5*10^17 ;; 5x10^17
+71504|not|40
+71517|alt|(4,9) ;; (4, 9)
+72031|alt|none ;; none of them
+72059|alt|cube, octahedron, dodecahedron ;; 1 3 2
+72075|alt|2 ;; only 2 ;; statement 2
+72132|alt|1,2 ;; I and II
+72132|not|1, 2 and 3 ;; 1 only
+72213|alt|2, 3 ;; trace and determinant
+72213|not|1 and 2 ;; 2 only
+72229|alt|1/11, 1/37, 1/23 ;; 1 3 2
+72229|not|1, 2, 3 ;; 3, 1, 2

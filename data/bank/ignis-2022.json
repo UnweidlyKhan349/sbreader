@@ -727,7 +727,7 @@
 {"i":70643,"s":"math","f":"SA","qt":"bonus","n":8,"q":"For a natural number n with 16 factors, n^3 can have at most how many factors?","a":{"t":"256"}},
 {"i":70644,"s":"chem","f":"MC","qt":"tossup","n":9,"q":"How many normal modes of vibration does allene, C3H4, have?","a":{"t":"15","l":"W"},"c":{"W":"15","X":"16","Y":"18","Z":"19"}}]},
 {"rl":"Ignis_DE8","r":13,"u":"https://drive.google.com/drive/folders/1qKhFvTaqx5wB9Idb7MfgbrJ2wULDlRq6","q":[
-{"i":70646,"s":"math","f":"SA","qt":"bonus","n":14,"q":"What is the partial derivative with respect to y of y ln (xyz)?","a":{"t":"ln(xyz) + 1"}}]},
+{"i":70646,"s":"math","f":"SA","qt":"bonus","n":14,"q":"What is the partial derivative with respect to y of y ln (xyz)?","a":{"t":"ln(xyz) + 1","ac":["ln(x)+ln(y)+ln(z)+1"]}}]},
 {"rl":"Ignis_DE8","r":13,"u":"https://drive.google.com/file/d/1wxCfcx5iRIiq-4cNBwF1T7jBi_vxfmke/view","q":[
 {"i":70647,"s":"math","f":"SA","qt":"tossup","n":20,"q":"What is the largest prime factor of 3^8 − 1?","a":{"t":"41"}}]},
 {"rl":"Ignis_DE9","r":14,"u":"https://drive.google.com/file/d/1AivmcaQe9l9nOukXqsb4nsm0RV2JAhsv/view","q":[

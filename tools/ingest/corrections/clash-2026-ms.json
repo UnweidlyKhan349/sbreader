@@ -66,7 +66,7 @@
 {"i":46439,"m":20},
 {"i":46440,"m":21},
 {"i":46441,"m":22},
-{"i":46442,"m":23,"set":{"q":"Solve for x that satisfies the equation x^2 - 7x + 12 = 0."}},
+{"i":46442,"m":23,"set":{"q":"Solve for x that satisfies the equation x^2 - 7x + 12 = 0.","a.ac":["x=3, x=4"]}},
 {"i":46443,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46444,"m":25,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46445,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -89,7 +89,7 @@
 [
 {"i":46462,"m":0},
 {"i":46463,"m":1},
-{"i":46464,"m":2},
+{"i":46464,"m":2,"set":{"a.ac":["4:1","4 to 1"]}},
 {"i":46465,"m":3},
 {"i":46466,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46467,"m":5},
@@ -238,7 +238,7 @@
 {"i":46599,"m":9,"set":{"f":"MC","q":"In which of the following quadrants of the Hertzsprung-Russell diagram can luminous blue variables be found?","c":true,"c.W":"Top right","c.X":"Top left","c.Y":"Bottom right","c.Z":"Bottom left","a.t":"Top left","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":46600,"m":10},
 {"i":46601,"m":11},
-{"i":46602,"m":12},
+{"i":46602,"m":12,"set":{"a.ac":["1 1/5"]}},
 {"i":46603,"m":13},
 {"i":46604,"m":14},
 {"i":46605,"m":15,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -276,7 +276,7 @@
 [
 {"i":46633,"m":0},
 {"i":46634,"m":1},
-{"i":46635,"m":2,"set":{"q":"Find all solutions of x that satisfy |x - 6| = 22."}},
+{"i":46635,"m":2,"set":{"q":"Find all solutions of x that satisfy |x - 6| = 22.","a.ac":["x=-16, 28"]}},
 {"i":46636,"m":3,"set":{"q":"What is the units digit of 2^20 + 3^20 + 5^20?"}},
 {"i":46637,"m":4,"set":{"a.ac":["wernicke"]}},
 {"i":46638,"m":5,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -369,7 +369,7 @@
 [
 {"i":46721,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":2,"q":"In line segment AB, point A has coordinates (3, -2), and the midpoint of AB has coordinates (-9, 4). What are the coordinates of B?","c":true,"c.W":"(-3, 1)","c.X":"(-6, 2)","c.Y":"(-21, 10)","c.Z":"(-27, -8)","a":true,"a.t":"(-21, 10)","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":46722,"m":3},
+{"i":46722,"m":3,"set":{"a.ac":["360 dollars"]}},
 {"i":46723,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46724,"m":5},
 {"i":46725,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -378,7 +378,7 @@
 {"i":46728,"m":9},
 {"i":46729,"m":10},
 {"i":46730,"m":11},
-{"i":46731,"m":12,"set":{"q":"What are the dimensions of a matrix with 6 entries and first row 4, -2?"}}],
+{"i":46731,"m":12,"set":{"q":"What are the dimensions of a matrix with 6 entries and first row 4, -2?","a.ac":["3x2","3 x 2","3 rows by 2 columns"],"a.rj":["2 by 3"]}}],
 [
 {"i":46732,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":7,"q":"What is the set of solutions to the inequality √(x - 6) < 3?","c":true,"c.W":"[6, 15]","c.X":"(6, 15]","c.Y":"[6, 15)","c.Z":"(6, 15)","a":true,"a.t":"[6, 15)","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
 [

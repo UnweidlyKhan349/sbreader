@@ -631,12 +631,9 @@
 {"i":70593,"m":40}],
 [
 {"i":70597,"m":382,"set":{"q":"The central atom in the triiodide anion, I3^-, exhibits which of the following types of electron geometry?","a.t":"Trigonal bypyramidal"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70600,"m":389,"set":{"q":"One of the roots of the cubic polynomial x^3 + 2√a x^2 + bx − 2 is −1 − √2. If both a and b are integers, what is the value of a?"}},
 {"i":70601,"m":405,"set":{"q":"The equilibrium constant for the reaction H2 + I2 → 2 HI is 64 at 330 K. When 1 atmosphere of hydrogen iodide gas is injected into a sealed container and allowed to reach equilibrium, what is the partial pressure of hydrogen gas to one significant figure and in atmospheres?"}}],
 [
 {"i":70603,"m":166,"set":{"q":"How many times does the curve x = 3y^2 − 5y + 4 intersect the x- and y-axes, respectively?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":70604,"m":41,"set":{"q":"The point at which the quadratic ax^2 + bx + c is closest to the origin is the point (21, −14). What is the slope of the tangent line to the quadratic at this point?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":70605,"m":2,"set":{"s":"bio","q":"Researchers at the Rajbhandari Lab worked with Moderna scientists to study the N-formylation of certain amino acids in bacteria since it is involved in protein synthesis. In bacteria, N-formylation likely occurs most often on which amino acid?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [

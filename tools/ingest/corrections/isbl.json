@@ -157,7 +157,6 @@
 {"i":48690,"m":31,"set":{"n":null},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48691,"m":32,"set":{"n":null}},
 {"i":48692,"m":33,"set":{"n":null}},
-{"i":48693,"m":34,"set":{"n":null},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48694,"m":35,"set":{"n":null}},
 {"i":48695,"m":36,"set":{"n":null}},
 {"i":48696,"m":37,"set":{"n":null,"q":"A particle of charge -2 coulombs travels at 100 m/s in the positive x-direction. If a 5 Tesla magnetic field is set up in the positive y direction, what is the magnitude and direction of the resulting magnetic force is newtons?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
@@ -260,7 +259,7 @@
 {"i":55363,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":4,"q":"Chordata and Echinodermata fall into what clade, characterized by the formation of the mouth secondary to the anus?","a":true,"a.t":"DEUTEROSTOME","a.ac":["deuterostomia"],"pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":55364,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":5,"q":"Which of the following reactions is a double-replacement reaction?","c":true,"c.W":"2Mg + O2 yields 2MgO","c.X":"2H2O yields 2H2 + O2","c.Y":"AgNO3 + NaCl yields AgCl + NaNO3","c.Z":"Zn + 2HCl yields ZnCl2 + H2","a":true,"a.t":"AgNO3 + NaCl yields AgCl + NaNO3","a.l":"Y","pg":3},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":55365,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":6,"q":"How many unpaired electrons are in a neutral fluorine atom?","a":true,"a.t":"1","pg":3},"order":["s","f","qt","n","q","a","pg"]},
-{"i":55366,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":7,"q":"In square centimeters, what is the surface area of a cylinder of radius 5 cm and height 10 cm in terms of pi?","a":true,"a.t":"150π centimeters squared","pg":3},"order":["s","f","qt","n","q","a","pg"]},
+{"i":55366,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":7,"q":"In square centimeters, what is the surface area of a cylinder of radius 5 cm and height 10 cm in terms of pi?","a":true,"a.t":"150π centimeters squared","a.ac":["150pi","150π","150 pi cm^2"],"pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":55367,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":8,"q":"What is the sum of the first 3 terms in a geometric sequence with 4th term 64 and 5th term 32?","c":true,"c.W":"1792","c.X":"1536","c.Y":"896","c.Z":"384","a":true,"a.t":"896","a.l":"Y","pg":3},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
 {"i":55368,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":1,"q":"What geological feature is formed at a convergent boundary between two tectonic plates when one plate is forced beneath the other?","a":true,"a.t":"SUBDUCTION ZONE","a.ac":["SUBDUCTION"],"pg":4},"order":["s","f","qt","n","q","a","pg"]},
@@ -296,7 +295,7 @@
 {"i":55395,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":4,"q":"Which of the following parts of the adult brain originates from the embryonic forebrain in humans?","c":true,"c.W":"Medulla Oblongata","c.X":"Pons","c.Y":"Hypothalamus","c.Z":"Cerebellum","a":true,"a.t":"Hypothalamus","a.l":"Y","pg":9},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":55396,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":5,"q":"The acid- or base-catalyzed tautomerization of an enol results in a molecule with what functional group?","a":true,"a.t":"KETONE","pg":9},"order":["s","f","qt","n","q","a","pg"]},
 {"i":55397,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":6,"q":"A molecule of toluene (C7H8) contains how many chemically distinct carbon molecules?","c":true,"c.W":"1","c.X":"3","c.Y":"5","c.Z":"7","a":true,"a.t":"5","a.l":"Y","pg":9},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":55398,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":7,"q":"In terms of pi and in centimeters squared, what is the lateral surface area of a cone with radius 5 cm and height 12 cm?","a":true,"a.t":"65π cm^2","pg":9},"order":["s","f","qt","n","q","a","pg"]},
+{"i":55398,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":7,"q":"In terms of pi and in centimeters squared, what is the lateral surface area of a cone with radius 5 cm and height 12 cm?","a":true,"a.t":"65π cm^2","a.ac":["65pi","65π"],"pg":9},"order":["s","f","qt","n","q","a","pg"]},
 {"i":55399,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":8,"q":"Brennan the penguin sits at the origin of a coordinate grid. Every minute, Brennan waddles one unit north, south, east, or west, choosing between them at random. What is the probability that Brennan is back at the origin 4 waddles later?","a":true,"a.t":"9/64","pg":9},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":71140,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":null,"q":"According to the island equilibrium model, which of the following islands would have the greatest amount of species diversity?","c":true,"c.W":"Small island, close to the mainland","c.X":"Small island, far from the mainland","c.Y":"Large island, close to the mainland","c.Z":"Large island, far from the mainland","a":true,"a.t":"Large island, close to the mainland","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},

@@ -45,7 +45,7 @@
 {"i":42196,"m":34,"set":{"q":"Which of the following is not a glacial feature?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42197,"m":35}],
 [
-{"i":42198,"m":263,"set":{"q":"What is the value of (3√3)^6?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":42198,"m":263,"set":{"q":"What is the value of (∛3)^6?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":42199,"m":37,"set":{"q":"Given that log(2) is 0.30 and log(3) is 0.48, find the value, to the nearest tenth, of log_2(12)."}}],
 [
@@ -73,7 +73,7 @@
 {"i":42219,"m":19,"set":{"q":"Given triangle ABC, where angle A is 45 degrees, angle C is 105 degrees, and side A is 8 inches, what is the length of side B in inches? Express your answer in simplest radical form."}},
 {"i":42220,"m":20,"set":{"q":"Which of the following is a baryon?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42221,"m":21,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42222,"m":22,"set":{"s":"math","a.t":"1"}},
+{"i":42222,"m":22,"set":{"s":"math"}},
 {"i":42223,"m":23,"set":{"s":"chem","a.ac":["PFAS","perfluoroalkyl and polyfluoroalkyl substances"]}},
 {"i":42224,"m":24,"set":{"q":"What protein is the main component of the spindle fibers in animal cells undergoing mitosis?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42225,"m":25},
@@ -137,7 +137,7 @@
 {"i":42279,"m":6,"set":{"q":"What physical process, occurring during the evolution of massive stars, involves the synthesis of new nuclei from earlier nuclei and nucleons?","a.ac":["stellar nucleosynthesis"]}},
 {"i":42280,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42281,"m":8,"set":{"q":"Given a differentiable function that only outputs a single value, what is the arc length of the function on bounds 8.8 to 11.3?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42282,"m":9,"set":{"q":"What is the partial derivative, with respect to x, of the multivariable function x^2y + 2x + 3y^7 + 9xy^2 + 8x^4y^7?","a.t":"(ALLOWING COMMUTATIVE PROPERTY) 2xy + 2 + 9y^2 + 32x^3y^7"}},
+{"i":42282,"m":9,"set":{"q":"What is the partial derivative, with respect to x, of the multivariable function x^2y + 2x + 3y^7 + 9xy^2 + 8x^4y^7?","a.t":"2xy + 2 + 9y^2 + 32x^3y^7"}},
 {"i":42283,"m":10},
 {"i":42284,"m":11},
 {"i":42285,"m":12,"set":{"q":"What is the acceleration of a cat with mass 4 kg thrown off of a building which has reached its terminal velocity of 100 km/hour to the nearest integer?"}},
@@ -155,7 +155,7 @@
 {"i":42297,"m":25,"set":{"a.ac":["E. coli"]}},
 {"i":42298,"m":26,"set":{"q":"Chalk is which of the following types of sedimentary rock?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42299,"m":27,"set":{"a.ac":["coccolithophorids"]}},
-{"i":42300,"m":28,"set":{"q":"Given that one of the solutions to a quadratic equation is 3i+4, what is the quadratic in standard form?","a.t":"x^2 − 8x + 25"}}],
+{"i":42300,"m":28,"set":{"q":"Given that one of the solutions to a quadratic equation is 3i+4, what is the quadratic in standard form?","a.t":"x^2 − 8x + 25","a.ac":["x^2-8x+25=0"]}}],
 [
 {"i":42301,"m":104,"set":{"q":"The diagonal of a cube is √27. Let A be the volume of the cube and B be the surface area of the cube. Compute the product AB."}}],
 [
@@ -254,7 +254,6 @@
 {"i":42389,"m":5,"set":{"s":"phys"}},
 {"i":42390,"m":6},
 {"i":42391,"m":7,"set":{"a.t":"48","a.l":"Y"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42392,"m":8,"set":{"q":"Given that the lengths of two perpendicular but not intersecting chords are 10 and 15. Which of the following is closest to the radius of the circle?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42393,"m":9},
 {"i":42394,"m":10},
 {"i":42395,"m":11,"set":{"a.ac":["NO","nitroso group"]}},

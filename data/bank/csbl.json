@@ -426,7 +426,7 @@
 {"i":55170,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"What is the bond order of the N-O bond in nitric oxide?","a":{"t":"2.5","ac":["2 1/2"]}},
 {"i":55171,"s":"phys","f":"SA","qt":"tossup","n":3,"q":"When traveling at relativistic speed, your clock may not agree with someone’s clock in a reference frame at rest, what effect in special relativity causes this discrepancy?","a":{"t":"TIME DILATION"}},
 {"i":55172,"s":"phys","f":"SA","qt":"bonus","n":3,"q":"How many numbers completely describe the spacetime position of an event in our universe?","a":{"t":"4"}},
-{"i":55173,"s":"math","f":"SA","qt":"tossup","n":4,"q":"How many distinct sets of 3 vertices can be chosen from a regular hexagon?","a":{"t":"20 (6 choose 3)"}},
+{"i":55173,"s":"math","f":"SA","qt":"tossup","n":4,"q":"How many distinct sets of 3 vertices can be chosen from a regular hexagon?","a":{"t":"20"}},
 {"i":55174,"s":"math","f":"SA","qt":"bonus","n":4,"q":"How many prime numbers are less than 100?","a":{"t":"25"}},
 {"i":55175,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"Order the following three seismic waves by the order in which they arrive at a seismograph: 1) P waves 2) S waves 3) Surface waves","a":{"t":"1, 2, 3","ac":["p, s, surface"]}},
 {"i":55176,"s":"ess","f":"SA","qt":"bonus","n":5,"q":"What rock comprises the majority of Earth’s mantle?","a":{"t":"PERIDOTITE"}},
@@ -462,8 +462,8 @@
 {"i":55206,"s":"chem","f":"MC","qt":"bonus","n":20,"q":"Which of the following molecules contains a triple bond?","a":{"t":"Acetylene","l":"W"},"c":{"W":"Acetylene","X":"Ethylene","Y":"Ethane","Z":"Propane"}},
 {"i":55207,"s":"phys","f":"SA","qt":"tossup","n":21,"q":"What theorem in fluid mechanics, derivable from Bernouill’s principle, gives the velocity of a stream of laminar fluid exiting a container?","a":{"t":"TORRICELLI'S THEOREM","ac":["TORRICELLI'S LAW"]}},
 {"i":55208,"s":"phys","f":"SA","qt":"bonus","n":21,"q":"Fluids often form stable structures such as smoke rings that are examples of what 3 dimensional shape that is a closed loop?","a":{"t":"TORUS"}},
-{"i":55209,"s":"math","f":"SA","qt":"tossup","n":22,"q":"What 3d analog of polar coordinates is defined by a series of xy planes each defined by an r and theta for the function in that plane and a z value for the z coordinate of the function in each plane?","a":{"t":"CYLINDRICAL COORDINATES"}},
-{"i":55210,"s":"math","f":"SA","qt":"bonus","n":22,"q":"What is the name of the spiral formed when the function r = θ is plotted in polar coordinates?","a":{"t":"ARCHIMEDEAN SPIRAL"}},
+{"i":55209,"s":"math","f":"SA","qt":"tossup","n":22,"q":"What 3d analog of polar coordinates is defined by a series of xy planes each defined by an r and theta for the function in that plane and a z value for the z coordinate of the function in each plane?","a":{"t":"CYLINDRICAL COORDINATES","ac":["cylindrical coordinate system"]}},
+{"i":55210,"s":"math","f":"SA","qt":"bonus","n":22,"q":"What is the name of the spiral formed when the function r = θ is plotted in polar coordinates?","a":{"t":"ARCHIMEDEAN SPIRAL","ac":["archimedes spiral","spiral of archimedes","archimedes' spiral"]}},
 {"i":55211,"s":"ess","f":"SA","qt":"tossup","n":23,"q":"What is the name of the boundary that separates the Earth’s mantle and its crust?","a":{"t":"MOHOROVICIC DISCONTINUITY"}},
 {"i":55212,"s":"ess","f":"SA","qt":"bonus","n":23,"q":"What is the name of a binary system in which both stars are larger than their Roche lobes?","a":{"t":"CONTACT BINARY"}}]},
 {"rl":"Round_8 (1)","r":8,"u":"https://oly.mehvix.com/pdfs/scibowl/CSBL/Round_8%20%281%29.pdf","q":[
@@ -473,8 +473,8 @@
 {"i":55216,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"By what value does the oxidation state of phosphorus change when PCl3 is reacted with water?","a":{"t":"ZERO","ac":["no change"]}},
 {"i":55217,"s":"phys","f":"SA","qt":"tossup","n":3,"q":"In 1980, James Cronin and Val Fitch won the Nobel Prize in Physics for their discovery of the violation of what symmetry in kaon decay. This historically violated previously accepted principles of particle mechanics.","a":{"t":"CP"}},
 {"i":55218,"s":"phys","f":"SA","qt":"bonus","n":3,"q":"What dimensionless constant is used as a measure of the strength of the electromagnetic force between elementary charged particles? It is represented by the Greek letter alpha.","a":{"t":"FINE STRUCTURE CONSTANT"}},
-{"i":55219,"s":"math","f":"SA","qt":"tossup","n":4,"q":"If the chance of landing heads on an unfair coin is 0.8, what is the most likely number of tosses that will be necessary in order to land the first tail?","a":{"t":"5"}},
-{"i":55220,"s":"math","f":"SA","qt":"bonus","n":4,"q":"A gambler wins a bet if a 6-sided dice rolls on a prime number or 1. What is the probability that the gambler wins at least 2 out of 10 bets.","a":{"t":"1013/1024"}},
+{"i":55219,"s":"math","f":"SA","qt":"tossup","n":4,"q":"If the chance of landing heads on an unfair coin is 0.8, what is the most likely number of tosses that will be necessary in order to land the first tail?","a":{"t":"1"}},
+{"i":55220,"s":"math","f":"SA","qt":"bonus","n":4,"q":"A gambler wins a bet if a 6-sided dice rolls on a prime number or 1. What is the probability that the gambler wins at least 2 out of 10 bets.","a":{"t":"19676/19683"}},
 {"i":55221,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"In astronomy, what phenomenon occurs when a planet appears to be moving backwards in its orbit, often compared to when “one car overtakes another on a highway”?","a":{"t":"Retrograde Motion","ac":["retrograde","apparent retrograde motion"]}},
 {"i":55222,"s":"ess","f":"SA","qt":"bonus","n":5,"q":"Order the following spectral classes from the one with the least temperature to the one with the most temperature: 1) M, (2) B, (3) F, (4) G.","a":{"t":"1, 4, 3, 2","ac":["m g f b"]}},
 {"i":55223,"s":"bio","f":"SA","qt":"tossup","n":6,"q":"Researchers at Brookhaven National Laboratory are exploring DNA self-assembly and replication in an attempt to create smaller electronic components. What famous experiment in 1958 demonstrated that DNA replication is semi-conservative?","a":{"t":"Meselson-Stahl Experiment"}},
@@ -557,7 +557,7 @@
 {"i":55299,"s":"phys","f":"MC","qt":"tossup","n":21,"q":"Which of the following statements is not true about the Doppler effect?","a":{"t":"The equations for sound and light are the same at high speeds","l":"Y"},"c":{"W":"It is responsible for astronomical redshift","X":"The equations for sound and light are the same at low speeds","Y":"The equations for sound and light are the same at high speeds","Z":"If something emitting sound travels faster than the speed of sound, its sound would sound reversed"}},
 {"i":55300,"s":"phys","f":"SA","qt":"bonus","n":21,"q":"What is the observed frequency from a source emitting sound at 300 Hz and moving at 0.5c towards you? Give your answer to two significant figures.","a":{"t":"520"}},
 {"i":55301,"s":"math","f":"SA","qt":"tossup","n":22,"q":"In a lottery game, there are two winning tickets in 50 tickets. If a man buys 15 of those tickets, what is the probability that he wins twice?","a":{"t":"3/35"}},
-{"i":55302,"s":"math","f":"SA","qt":"bonus","n":22,"q":"In a lottery game, there are two winning tickets in 50 tickets. If a man buys 15 of those tickets, what is his average profit if the payoff is $1 and the price of a ticket is 1 cent, to the nearest cent?","a":{"t":"$0.45"}},
+{"i":55302,"s":"math","f":"SA","qt":"bonus","n":22,"q":"In a lottery game, there are two winning tickets in 50 tickets. If a man buys 15 of those tickets, what is his average profit if the payoff is $1 and the price of a ticket is 1 cent, to the nearest cent?","a":{"t":"$0.45","ac":["45 cents","$.45"]}},
 {"i":55303,"s":"ess","f":"MC","qt":"tossup","n":23,"q":"Which of the following types of dunes is intermediate between barchan and transverse?","a":{"t":"Barchanoid","l":"X"},"c":{"W":"Parabolic","X":"Barchanoid","Y":"Longitudinal","Z":"Semibarchan"}},
 {"i":55304,"s":"ess","f":"SA","qt":"bonus","n":23,"q":"The most common cations in seawater are sodium and magnesium, in decreasing order of abundance. What are the two most common cations, in decreasing order of abundance, in water taken from the Dead Sea in Jordan?","a":{"t":"MAGNESIUM AND SODIUM","ac":["Mg^(2+) AND Na^+","Mg AND Na"]}}]},
 {"rl":"Round_10 (1)","r":10,"u":"https://oly.mehvix.com/pdfs/scibowl/CSBL/Round_10%20%281%29.pdf","q":[
@@ -617,11 +617,11 @@
 {"rl":"CSBL_Round_2","r":2,"u":"https://drive.google.com/drive/folders/1L7iFkKdPA65qulB_iQQoBN_k3u82hlu_","q":[
 {"i":69489,"s":"math","f":"SA","qt":"bonus","n":11,"q":"Identify all of the following limits that go to 0. I. lim_(x→∞) (x/e^x) II. lim_(x→0) (x) III. lim_(x→0) (ln(x))","a":{"t":"I AND II"}}]},
 {"rl":"CSBL_Round_2","r":2,"u":"https://drive.google.com/file/d/1U6bmxCnf7QjzWBDfUe6EscVPlHyZIMbG/view","q":[
-{"i":69490,"s":"math","f":"SA","qt":"tossup","n":23,"q":"What are the real roots of the function f(x) = x^4 - 16?","a":{"t":"2 AND -2"}}]},
+{"i":69490,"s":"math","f":"SA","qt":"tossup","n":23,"q":"What are the real roots of the function f(x) = x^4 - 16?","a":{"t":"2 AND -2","ac":["±2"]}}]},
 {"rl":"CSBL_Round_3","r":3,"u":"https://drive.google.com/file/d/1_XnuUA-mdT-JRy5_aDgU7V3JHf6vO1hJ/view","q":[
 {"i":69492,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"Rank the following acid-base indicators from most acidic to most basic: I. Methyl Orange II. Methyl Red III. Phenolphthalein","a":{"t":"I, II, III"}},
 {"i":69493,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"Which of the following best describes graupel?","a":{"t":"Irregular masses of soft ice","l":"X"},"c":{"W":"Raindrops which do NOT freeze on contact with solid objects","X":"Irregular masses of soft ice","Y":"Supercooled cloud or fog droplets that freeze upon contact","Z":"Ice particles that form when raindrops freeze as they fall"}},
-{"i":69494,"s":"math","f":"SA","qt":"tossup","n":5,"q":"What is the ordered pair of the point of intersection of the functions f(x) = (x − 1)^2 and g(x) = 2x − 3?","a":{"t":"(2,1)"}}]},
+{"i":69494,"s":"math","f":"SA","qt":"tossup","n":5,"q":"What is the ordered pair of the point of intersection of the functions f(x) = (x − 1)^2 and g(x) = 2x − 3?","a":{"t":"(2,1)","ac":["x=2, y=1"],"rj":["(1, 2)"]}}]},
 {"rl":"CSBL_Round_3","r":3,"u":"https://drive.google.com/drive/folders/1L7iFkKdPA65qulB_iQQoBN_k3u82hlu_","q":[
 {"i":69495,"s":"math","f":"SA","qt":"bonus","n":5,"q":"What is the area of the region enclosed by the line y = 3x + 1, the line x = 3, and the x- and y-axes?","a":{"t":"16.5"}}]},
 {"rl":"CSBL_Round_3","r":3,"u":"https://drive.google.com/file/d/1_XnuUA-mdT-JRy5_aDgU7V3JHf6vO1hJ/view","q":[

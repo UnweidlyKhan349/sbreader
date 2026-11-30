@@ -636,10 +636,10 @@
 {"i":69140,"s":"bio","f":"MC","qt":"bonus","n":7,"q":"Which of the following conditions is present in Hardy- Weinberg equilibrium?","a":{"t":"Large population","l":"Y"},"c":{"W":"Migration","X":"Nonrandom mating","Y":"Large population","Z":"Random mutations"}}]},
 {"rl":"Round_10","r":10,"u":"https://drive.google.com/file/d/1h5zyXORL91hgQNuTuSoRJBpUkTAO5vqf/view","q":[
 {"i":69141,"s":"math","f":"SA","qt":"tossup","n":22,"q":"In the Taylor series expansion of e^(3x) about x = 0, what is the coefficient of the x^3 term?","a":{"t":"9/2"}},
-{"i":69142,"s":"math","f":"SA","qt":"bonus","n":22,"q":"The non-integer solutions to x^6 = 64 are graphed on the complex plane. What is the area of the convex polygon formed by using the solutions as vertices?","a":{"t":"4√3"}}]},
+{"i":69142,"s":"math","f":"SA","qt":"bonus","n":22,"q":"The non-integer solutions to x^6 = 64 are graphed on the complex plane. What is the area of the convex polygon formed by using the solutions as vertices?","a":{"t":"4√3","ac":["sqrt(48)"]}}]},
 {"rl":"Round_11","r":11,"u":"https://drive.google.com/file/d/1cCri4cnn6ozdfywFOUy7yPK9cR0hsbbx/view","q":[
 {"i":69144,"s":"math","f":"MC","qt":"tossup","n":8,"q":"What is the x-value of the vertex of the parabola x = 4y^2 + 16y − 26?","a":{"t":"−42","l":"W"},"c":{"W":"−42","X":"−38","Y":"−34","Z":"−30"}},
-{"i":69145,"s":"math","f":"SA","qt":"bonus","n":8,"q":"Solve the following equation over the real numbers: 4^(x+1) = 9 · 2^x − 2.","a":{"t":"x = −2, 1"}}]},
+{"i":69145,"s":"math","f":"SA","qt":"bonus","n":8,"q":"Solve the following equation over the real numbers: 4^(x+1) = 9 · 2^x − 2.","a":{"t":"x = −2, 1","ac":["x=1, x=-2"]}}]},
 {"rl":"Round_11","r":11,"u":"https://drive.google.com/drive/folders/1gh-j4YxBev9mxn0Dab7F6lTSy0FsWiey","q":[
 {"i":69146,"s":"math","f":"SA","qt":"tossup","n":15,"q":"Suppose f(x) = sin(x) + sin(x + 90°). What is the maximum value of f(x)?","a":{"t":"√2"}}]},
 {"rl":"Round_12","r":12,"u":"https://drive.google.com/file/d/1MbEjgNyxPClSGpNhhJIVBD_Mh07gaohl/view","q":[
@@ -657,7 +657,7 @@
 {"i":69165,"s":"phys","f":"SA","qt":"bonus","n":22,"q":"Water has a surface tension of approximately 10^(−2) newtons per meter. The Eotvos number is a dimensionless quantity characterizing the ratio of the significance of gravity to that of surface tension in a specific situation, and surface tension appears in the formula raised to the −1. To the nearest power of 10, what is the Eotvos number of a spherical water droplet near the surface of Earth with a radius of 1 millimeter?","a":{"t":"1","ac":["100"]}},
 {"i":69166,"s":"math","f":"SA","qt":"tossup","n":7,"q":"Suppose that f(x, y) is a smooth function with a saddle point at the origin. By name or number, identify all of the following statements which must be true of f at the origin: 1) The gradient of f is zero 2) The second derivatives of f in x and in y have opposite signs 3) f does not have a local maximum at the origin","a":{"t":"1 and 3","ac":["All but 2"]}}]},
 {"rl":"Round_13","r":13,"u":"https://drive.google.com/drive/folders/1gh-j4YxBev9mxn0Dab7F6lTSy0FsWiey","q":[
-{"i":69167,"s":"math","f":"SA","qt":"bonus","n":19,"q":"How many ways are there to color the cells of a 3 × 3 square grid each red or blue such that no two blue cells touch along an edge or corner?","a":{"t":"33"}}]},
+{"i":69167,"s":"math","f":"SA","qt":"bonus","n":19,"q":"How many ways are there to color the cells of a 3 × 3 square grid each red or blue such that no two blue cells touch along an edge or corner?","a":{"t":"35"}}]},
 {"rl":"Round_2","r":2,"u":"https://drive.google.com/file/d/1V_pbcdeiDdDCHgQMWKuTLE95jpwq4NGY/view","q":[
 {"i":69168,"s":"math","f":"SA","qt":"bonus","n":2,"q":"What is the area bounded by the parabolas y = 4 − x^2 and y = x^2 − 4?","a":{"t":"64/3"}}]},
 {"rl":"Round_3","r":3,"u":"https://drive.google.com/file/d/1yJnMc6JwFYkH5nei2inVwKjJ-8_pwpZ7/view","q":[
@@ -675,7 +675,7 @@
 {"rl":"Round_5","r":5,"u":"https://drive.google.com/drive/folders/1gh-j4YxBev9mxn0Dab7F6lTSy0FsWiey","q":[
 {"i":69184,"s":"ess","f":"MC","qt":"tossup","n":10,"q":"Which of the following Köppen classification climates would be the most likely to have significant permafrost?","a":{"t":"Dfc","l":"Z"},"c":{"W":"Af","X":"BSk","Y":"Csa","Z":"Dfc"}}]},
 {"rl":"Round_5","r":5,"u":"https://drive.google.com/file/d/1YhISMQbdDfPZFkM3vB0-tLk7lQKlrmB7/view","q":[
-{"i":69185,"s":"math","f":"SA","qt":"bonus","n":13,"q":"What is the area of the region bounded by the x-axis and the conic with equation y = x^2 − 25?","a":{"t":"500/3"}}]},
+{"i":69185,"s":"math","f":"SA","qt":"bonus","n":13,"q":"What is the area of the region bounded by the x-axis and the conic with equation y = x^2 − 25?","a":{"t":"500/3","ac":["166 2/3"]}}]},
 {"rl":"Round_5","r":5,"u":"https://drive.google.com/drive/folders/1gh-j4YxBev9mxn0Dab7F6lTSy0FsWiey","q":[
 {"i":69187,"s":"math","f":"MC","qt":"bonus","n":21,"q":"What is the units digit of 3^(3^(3^(3^3)))?","a":{"t":"7","l":"Z"},"c":{"W":"1","X":"3","Y":"5","Z":"7"}}]},
 {"rl":"Round_5","r":5,"u":"https://drive.google.com/file/d/1YhISMQbdDfPZFkM3vB0-tLk7lQKlrmB7/view","q":[

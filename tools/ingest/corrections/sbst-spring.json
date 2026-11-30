@@ -577,7 +577,7 @@
 {"i":73625,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":1,"q":"Which law states that the vertical progression of various facies forms as a succession of laterally ordered depositional environments?","a":true,"a.t":"WALTHER’S LAW"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":70279,"m":12,"set":{"a.ac":["aldol addition"]}},
-{"i":70280,"m":39,"set":{"a.t":"(7 − √7)/3","a.ac":["7 MINUS SQUARE ROOT 7 ALL OVER 3"]}},
+{"i":70280,"m":39,"set":{"a.t":"(7 − √7)/3","a.ac":["7 MINUS SQUARE ROOT 7 ALL OVER 3","7/3 - sqrt(7)/3"]}},
 {"i":73626,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":1,"q":"The formation of coastal polynyas is primarily driven by what winds that flow out from the Antarctic interior?","a":true,"a.t":"KATABATIC WINDS"},"order":["s","f","qt","n","q","a"]},
 {"i":73627,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":2,"q":"Polynyas are thought to drive the formation of what dense water mass via brine rejection and surface cooling?","a":true,"a.t":"ANTARCTIC BOTTOM WATER","a.ac":["AABW"]},"order":["s","f","qt","n","q","a"]}],
 [
@@ -599,7 +599,7 @@
 {"i":70296,"m":18,"set":{"f":"SA"}}],
 [
 {"i":70298,"m":24,"set":{"a.t":"The heat of vaporization for water is greater than the heat of fusion"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70299,"m":32}],
+{"i":70299,"m":32,"set":{"a.ac":["cos(x)","cos x"]}}],
 [
 {"i":70301,"m":8},
 {"i":70303,"m":40},
@@ -608,7 +608,7 @@
 {"i":70306,"m":5,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":70307,"m":13},
 {"i":70308,"m":17,"set":{"q":"What is the largest prime factor of the quantity 5^6 + 5^8 + 5^10?"}},
-{"i":70309,"m":22},
+{"i":70309,"m":22,"set":{"a.ac":["<0,0,-18>","(0,0,-18)"],"a.rj":["-18"]}},
 {"i":70310,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":70312,"m":45,"set":{"q":"2,3-dichlorobutane is reacted with excess potassium tertbutoxide. Which of the following functional groups will form?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [

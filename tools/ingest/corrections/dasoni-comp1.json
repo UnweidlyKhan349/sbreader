@@ -422,7 +422,7 @@
 [
 {"i":73649,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":1,"q":"An electron moves at 3.2 × 10^-13 m/s perpendicular to a magnetic field with magnitude of 9.11 × 10^-22 Teslas. What is the radius of the orbit that the electron travels in, in meters and to one significant figure?","a":true,"a.t":"2 × 10^-3"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":69454,"m":6,"set":{"a.t":"5√2"}},
+{"i":69454,"m":6,"set":{"a.t":"5√2","a.ac":["sqrt(50)"]}},
 {"i":69455,"m":12},
 {"i":69457,"m":15},
 {"i":69458,"m":20},

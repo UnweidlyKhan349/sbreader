@@ -527,7 +527,7 @@
 {"i":33790,"m":17,"set":{"a.ac":["-2","negative 2","minus 2"]}},
 {"i":33791,"m":18}],
 [
-{"i":69788,"m":7,"set":{"q":"Let vector u = i + 2j and vector v = 3i + j. What is the value of u + v?","a.t":"4i + 3j"}},
+{"i":69788,"m":7,"set":{"q":"Let vector u = i + 2j and vector v = 3i + j. What is the value of u + v?","a.t":"4i + 3j","a.ac":["(4, 3)","<4, 3>"]}},
 {"i":69790,"m":24,"set":{"q":"3 amps of current flows through a 20-ohm resistor. What is the voltage across the resistor?"}},
 {"i":69791,"m":31,"set":{"q":"How many times does the graph y = (x + 2)^2 (x + 3)^3 cross the line x = 0?","c":true,"c.W":"0","c.X":"1","c.Y":"3","c.Z":"5","a.t":"1","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
 [
