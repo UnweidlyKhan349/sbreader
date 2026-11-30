@@ -34,6 +34,8 @@ Write exactly one JSON line per input line, in the same order, with the same `k`
     - `A repeat of a question kept elsewhere in the bank` (the same question, said a little differently, as a stored one whose answer differs only in form)
     or a short sentence of your own when none fits.
 
+  When the parsed answer `a` is empty, the packet's key was lost in the parse. Work it out and play the question only when it is a calculation with one certain answer (say so in `"note"`); otherwise use `"x": "No answer in the packet"` and leave `"a": {"t": ""}`.
+
   A KEEP whose text is garbled past repair (math lost, words missing) is still kept, with `"x": "Unreadable after conversion"` and the text as best you can make it. Use KEEP with `x` rather than NOISE whenever it is clearly a question of the packet.
 
 Add `"note": "…"` to any line for something worth a second look. Be decisive: most lines should take a minute.
