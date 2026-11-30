@@ -9797,3 +9797,366 @@
 # 69794: both readers said ocean-continent subduction, but Tarbuck & Lutgens define Cordilleran-type mountain building as terrane accretion (the key); kept
 # 70831: argon and nitrogen are within a few tenths of a percent on Mars and sources differ on which is more abundant
 70831|rm|Sources differ on whether argon or nitrogen is more abundant on Mars, so no single order is right
+16064|q|["plus 100","plus 99"]
+16662|q|["three terms and common difference 3","three positive terms and common difference 3"]
+16737|rm|No choice matches: rho is sqrt(14) and theta is 3pi/4 but phi is arccos(sqrt(3/7)), not pi/3
+18567|rm|Bases 6 and 14 with legs 8 and 16 make a degenerate trapezoid (8+8=16), and BC perpendicular to AB would force AD=8sqrt(2)
+16726|q|["gravitaitonal-wave","gravitational-wave"]
+16366|q|["isoceles","isosceles"]
+16859|q|["equilaterial","equilateral"]
+17100|q|["strctly","strictly"]
+15916|ac|statement 2
+15994|ac|f(x)=x^3-4x^2+14x-20
+16797|ac|+-7.5
+16797|ac|plus or minus 7.5
+16832|ac|0-8i
+17117|ac|3 1/3
+17243|ac|n^1
+17367|ac|nov
+17402|ac|1 1/3
+17430|ac|sine of x
+17800|ac|-13 3/4
+18665|a|-1.5
+19741|a|10
+19884|q|["geometric progression","sequence"]
+20015|rmac|SUM
+20060|a|8
+20565|q|["11 2-8^2","11^2-8^2"]
+20645|rm|both 2√2 and 2√3 cannot be x-coordinates (only 0, 2 and 4 are possible), so two choices are correct
+20656|a|22
+20712|a|-12
+20815|q|["natural logarithm of x","natural logarithm of 1 + x"]
+18827|ac|4 1/2
+19511|ac|1000000000
+19511|ac|1 billion
+19562|ac|54 sq cm
+19562|ac|54 square cm
+19614|ac|51 dollars
+19652|ac|ninety
+19711|ac|945 dollars
+19758|ac|newton and leibniz
+19758|ac|leibniz and newton
+19758|ac|isaac newton and gottfried leibniz
+19851|ac|catenary curve
+19901|ac|lays eggs
+19901|ac|egg laying
+19958|ac|6 in
+20154|ac|isosceles trapezoid
+20154|ac|an isosceles trapezoid
+20229|ac|3 pounds
+20229|ac|3 lb
+20256|ac|14 square meters
+20377|ac|circumcentre
+20407|ac|6 dollars
+20485|ac|none
+20792|ac|mean 19/3 median 7
+20826|ac|x*sqrt(1-x^2)+asin(x)+C
+20826|ac|x*sqrt(1-x^2)+sin^-1(x)+C
+20954|ac|(1/6)arctan(2x/3)+C
+20954|ac|1/6 arctan(2x/3)+C
+20954|ac|(1/6)atan(2x/3)+C
+21079|ac|75 mph
+21079|ac|75 miles per hour
+20908|rj|sqrt(3)
+21459|rm|profanity in a joke filler line, not a real question
+21481|a|-5/13
+21561|a|-20i + 15j - 12k
+21795|a|-142
+21876|a|-2030
+22097|a|1 AND 3
+22138|q|["If A is a n x n matrix","If A is an invertible n x n matrix"]
+22149|rm|70x^2 has exponents of 2, 5, 7 all odd, so its factor count is a multiple of 8, never 70
+22218|a|1568
+22220|rm|the standard normal is symmetric about its median (which equals its mean); only the 95% within 2 SD claim is loose
+23475|a|1 ONLY
+21367|ac|no statements
+21436|ac|statement 1
+21454|ac|lotka-volterra equations
+21539|ac|(7+i)/10
+21539|ac|7/10 + i/10
+21539|ac|0.7+0.1i
+22018|ac|5 x 10^4
+22018|ac|5e4
+22114|ac|e minus 1
+22290|ac|least squares
+22290|ac|ordinary least squares
+22290|ac|OLS
+22325|ac|64 minus 16 pi
+22856|ac|2:30
+22856|ac|14:30
+22958|ac|december 8
+22958|ac|dec 8
+22958|ac|8th
+22999|ac|<-1,19,-26>
+22999|ac|(-1,19,-26)
+23103|ac|80/20 rule
+23104|ac|e^x/x^2 - 2e^x/x^3
+23235|ac|1/10 [[4,-3],[-6,7]]
+23258|ac|row equivalence
+23367|ac|heteroscedasticity
+23367|ac|heteroskedasticity
+23367|ac|heteroskedastic
+21561|rj|20i+15j-12k
+24012|q|["How many positive numbers","How many three-digit positive numbers"]
+24143|q|["is correct?","is incorrect?"]
+25277|q|["angle BAX","angle ABX"]
+25133|q|["Another circle is drawn internally tangent","The largest possible circle is drawn internally tangent"]
+25347|a|2
+25723|a|tan x – x + C
+23798|ac|17 in
+23940|ac|(+-3/2, 0)
+23940|ac|(1.5, 0) and (-1.5, 0)
+24009|ac|linearly separable
+24035|ac|2:1
+24312|ac|0xD69
+24430|ac|minimax strategy
+25016|ac|euler's constant
+25016|ac|euler gamma
+25339|ac|1+sqrt(2)/2
+25339|ac|(2+sqrt(2))/2
+25723|ac|tan(x)-x+C
+25750|ac|maclaurin expansion
+26000|ac|(3+2sqrt(2))/2
+26072|ac|x=-2, y=4
+26184|ac|(-25, -15, -15)
+24035|rj|1 to 2
+25723|rj|tan x + C
+25851|rj|6:1
+26829|a|4√2
+27360|a|1/ln 2
+27889|a|-2025
+27993|a|107/26
+28230|a|-3/2
+26496|ac|0, infinite, 0
+26757|ac|(-192, -256)
+26757|ac|<-192, -256>
+26776|ac|sqrt(3)-3/2
+26902|ac|4^(1/3)/2
+27113|ac|<10, -5, 25>
+27113|ac|(10, -5, 25)
+27407|ac|EF = 9, FA = 9
+27693|ac|FLT
+27702|ac|pi/(3sqrt(3))
+27983|ac|s-curve
+27983|ac|logistic curve
+28018|ac|-17
+28065|ac|9/sqrt(85)
+28299|ac|phi
+28845|a|-9/25
+29111|a|-130
+29178|a|-5/2
+29224|a|-60/7
+29269|a|12
+29876|a|1/3
+28469|q|["has first term 8 and third term 4","has first term 8, a positive common ratio, and third term 4"]
+28605|ac|antiholomorphic function
+28768|ac|5^4
+28901|ac|8.64 dollars
+29075|ac|1/sqrt(3)
+29178|ac|-2.5
+29189|ac|48*x*y^5
+29213|ac|cuberoot(10)
+29490|ac|(2/3)^6
+29520|ac|0xA6F
+29762|ac|2 root pi
+30796|q|["A, b, and c are real numbers satisfying","A, b, and c are positive real numbers satisfying"]
+31022|rm|Hyperbolic geometry has infinitely many parallels through P, so both at least 3 and at least 2 are true
+31056|a||z| < 1
+31069|q|["how much more macaroni will euler have made than his opponent","how much more macaroni will his opponent have made than Euler"]
+31262|a|18
+31264|a|0.2
+31307|q|["What value of x yields the maximum possible value","What value of x yields the minimum possible value"]
+31347|rmac|0
+31411|rmac|POINTS OF INTERSECTION
+31517|q|["such that 3^(n-1) is divisible by 97","such that 3^n - 1 is divisible by 97"]
+31571|rm|The count is C(13,2) = 78 = 13!/(2!11!), which is none of the four choices
+31302|rm|Both the fourth Taylor term -x^6/6! and symmetry about the y-axis are true statements about cos(x)
+31604|rmac|FUNCTION
+31705|rm|Only the x-intercepts are given; for the quintic with these roots the second derivative is positive somewhere in all four intervals
+31836|q|["the total distance you walked","the total distance you traveled"]
+32735|rm|The Fourier transform also reduces a PDE to algebraic equations, so more than one choice is correct
+32770|q|["What is the left endpoint Riemann sum","What is the right endpoint Riemann sum"]
+32806|rm|The IVT guarantees only some x with f(x) between 8 and 10; points (3,6), (3,9) and (7,9) are all possible and none is forced
+32900|a|-16
+32937|a|128π/3
+32964|a|Z
+33018|q|["the graph of y equals 2 over (x plus 1) around the x-axis","the graph of y equals 2 over (x plus 1) for x greater than or equal to 0 around the x-axis"]
+30899|ac|1/(e^W(x)(1+W(x)))
+30955|ac|e^(.5x^2)
+30998|ac|8x^(3/2)/(3sqrt(pi))
+31035|ac|atan(x+1)+C
+31035|ac|tan^-1(x+1)+C
+31044|ac|fifth postulate
+31044|ac|parallel axiom
+31045|ac|does not exist
+31045|ac|DNE
+31080|ac|number 2
+31090|ac|(pi^2/6)^2
+31172|ac|3cos(2t)/(2sin(2t))
+31231|ac|ipi
+31253|ac|1 by 1
+31253|ac|1x1
+31253|ac|1 cm by 1 cm
+31286|ac|cos(x)/x - sin(x)/x^2
+31287|ac|x = 0, 2
+31294|ac|prime numbers
+31318|ac|four lines
+31383|ac|6 1/128
+31412|ac|x=1, y=0, theta=pi/2
+31484|ac|0 radians
+31484|ac|0 degrees
+31490|ac|differentiating
+31490|ac|taking the derivative
+31623|ac|first derivative
+31816|ac|cosine
+31926|ac|b = a
+31926|ac|b=a
+32653|ac|sqrt(80)
+32689|ac|donut
+32752|ac|independent, independent, dependent
+32783|ac|gradient vector
+32875|ac|sqrt(40)
+32912|ac|Fourier series expansion
+32965|ac|number 1
+32977|ac|pair 1
+33000|ac|de morgan's theorem
+30909|rj|y = x - pi/2
+33100|a|-3
+34951|a|24
+35068|a|-5
+33124|ac|1 1/2 pounds
+33154|ac|150 square centimeters
+33157|ac|0x64
+33163|ac|(-8/3, 4)
+33244|ac|sqrt(50)
+33255|ac|sqrt(12)
+33302|ac|+-2
+33314|ac|<0,-11,0>
+33314|ac|(0,-11,0)
+33416|ac|3:1
+33416|ac|3/1
+34980|ac|+-18
+34980|ac|-18 and 18
+34980|ac|plus or minus 18
+35112|ac|2/sqrt(3)
+35152|ac|sqrt(8)
+35206|ac|8!
+35207|ac|circumcentre
+35247|ac|maclaurin expansion
+35340|ac|9 feet
+35340|ac|9 ft
+35411|ac|2+1/sqrt(2)
+35471|ac|sqrt(84)
+35481|ac|sqrt(243)
+35488|ac|none
+35489|ac|sqrt(32)
+35508|ac|sqrt(40)/3
+36138|ac|greedy
+36138|ac|greedy strategy
+36138|ac|greedy approach
+36286|ac|cos
+36286|ac|cos(x)
+36307|ac|1/8 pi^2
+36337|ac|1 2/3
+36380|ac|barycentric coordinate system
+36448|ac|expressions 1 and 2
+36529|ac|d^-9
+36569|ac|12/99
+36599|ac|sqrt(96)
+33565|rj|-sqrt(11)
+38035|q|["maximum possible perimeter","minimum possible perimeter"]
+38389|rm|Counting paths to (1,4) gives 20 (5 vertical compositions with the right step inserted), which is not among the choices.
+39016|q|["every self-intersecting curve","every non-self-intersecting closed curve"]
+39049|a|360360
+37940|ac|(-5,-5,5)
+37940|ac|(10,10,-10)
+38108|ac|x=0, x=4
+38131|ac|120 degrees
+38216|ac|cos
+38216|ac|cosine
+38497|ac|double covering
+38632|ac|6 pm
+38632|ac|6:00 p.m.
+38632|ac|18:00
+38643|ac|24 units left
+38648|ac|stirling's formula
+38740|ac|5sqrt(3)/3
+38740|ac|10/sqrt(12)
+38836|ac|(3sqrt(3)+2pi)/6
+38890|ac|tetrahedron
+38979|ac|feigenbaum delta
+39015|ac|clopen set
+39057|ac|compact subset
+39176|ac|clt
+39203|ac|x=6, x=7
+39213|ac|cos
+39905|q|["7226 mod 227","7^226 mod 227"]
+39930|a|200 + 100√3 – 125π/3
+40012|rm|inscribed equilateral triangle in unit circle has area 3√3/4, not √3
+40307|a|160
+40509|q|["minus 12 x, plus b times x","minus 12 x squared, plus b times x"]
+40717|q|["if x is a real number","if x is a positive real number"]
+41121|a|-1/3
+41152|q|["conclusions? hypothesis.","conclusions?"]
+41204|a|4/7
+41313|a|8√3
+41413|q|["lies inside a circle","is inscribed in a circle"]
+41424|a|32/3
+41443|q|["Three numbers a, b, and c,","Three positive numbers a, b, and c,"]
+39377|ac|pi squared over 6
+39378|ac|pi squared over 18
+39447|ac|7/sqrt(19)
+39447|ac|7/√19
+39821|ac|<2, 2, 0>
+39821|ac|(2, 2, 0)
+39821|ac|2i + 2j
+39906|ac|root pi
+39919|ac|david hilbert
+39930|ac|100(2+sqrt(3)) - 125pi/3
+39930|ac|200 + 100sqrt(3) - 125pi/3
+39982|ac|+/-45
+39982|ac|plus or minus 45
+40011|ac|voronoi tessellation
+40071|ac|negative i
+40098|ac|12 1/4
+40119|ac|1 +/- 2sqrt(2)
+40119|ac|1+2root2 and 1-2root2
+40143|ac|cosine of x-3
+40157|ac|1 and 3
+40157|ac|I and III
+40183|ac|4x2
+40183|ac|4 x 2
+40203|ac|quadrant iv
+40203|ac|IV
+40204|ac|euler's number
+40227|ac|<-6, -1, 4>
+40227|ac|(-6, -1, 4)
+40248|ac|plus or minus sqrt(3)
+40248|ac|+/-sqrt(3)
+40415|ac|ODE
+40565|ac|e^pi + e^-pi
+40565|ac|e^pi+e^(-pi)
+40685|ac|2:1
+40685|ac|2 to 1
+40704|ac|12.5%
+40738|ac|1 1/5
+40980|ac|+/-10
+40980|ac|plus or minus 10
+41121|ac|negative one third
+41121|ac|negative 1/3
+41185|ac|2/sqrt(3)
+41291|ac|1 1/2
+41303|ac|6 1/2
+41313|ac|8sqrt(3)
+41313|ac|8 root 3
+41313|ac|8*sqrt(3)
+41347|ac|40 cubic centimeters
+41401|ac|-8/5 - 9/5 i
+41401|ac|-1.6 - 1.8i
+41424|ac|10 2/3
+40071|rj|i
+23223|q|["maximum possible area","maximum possible volume"]
+# wave 3 by hand: 31056 key written |z| < 1 (the readers wrote abs(z) to avoid the | separator)
+# wave 3 by hand: 23223 question asks for the volume (the key 45π√5/2 is the swept sphere's volume); the verifier's fix, not in the agreed lines
+# wave 3 by hand: 20565 "11 2 - 8^2" -> "11^2 - 8^2" and 33018 "for x greater than or equal to 0", applied to the stored text (the lines didn't match its spacing)
+# wave 3: 40012 (equilateral triangle in a unit circle) removed as the readers' disagreement left it: "the sector" outside the triangle is π - 3√3/4 for the whole region or a third of that for one segment

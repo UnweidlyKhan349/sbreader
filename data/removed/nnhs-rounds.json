@@ -11,5 +11,8 @@
 ]},
 {"rl": "NNHS 2020-21 Round 9 (done)", "r": 9, "u": "https://lebot.djiang.xyz/packets/NNHS%20Rounds/NNHS%20Rounds%205-13%20%28Regionals%20DE%29/NNHS%202020-21%20Round%209%20%28done%29.pdf","q":[
 {"i":21156,"s":"ess","f":"MC","qt":"tossup","n":9,"q":"Which of the following planets undergoes retrograde motion?","a":{"t":"Venus","l":"W"},"c":{"W":"Venus","X":"Jupiter","Y":"Saturn","Z":"Neptune"},"pg":5,"x":"All four listed planets show retrograde motion so no single right answer"}
+]},
+{"rl": "NNHS 2020-21 Round 15 (done)", "r": 15, "u": "https://lebot.djiang.xyz/packets/NNHS%20Rounds/NNHS%20Rounds%2014-17%20%28Nationals%20RR-DE%29/NNHS%202020-21%20Round%2015%20%28done%29.pdf","q":[
+{"i":20645,"s":"math","f":"MC","qt":"tossup","n":4,"q":"A square has two vertices at (0,0) and (4, 0). Which of the following could NOT be the x - coordinate of one of the other two vertices?","a":{"t":"2√3","l":"Y"},"c":{"W":"0","X":"2√2","Y":"2√3","Z":"4"},"pg":2,"x":"both 2√2 and 2√3 cannot be x-coordinates (only 0, 2 and 4 are possible), so two choices are correct"}
 ]}
 ]

@@ -2,11 +2,17 @@
 {"rl": "DAST Round 2", "r": 2, "u": "https://lebot.djiang.xyz/packets/dast-2025/DAST%20Round%202.pdf","q":[
 {"i":32781,"s":"chem","f":"SA","qt":"bonus","n":14,"q":"How many sigma and pi bonds, respectively, are there in the chemical compound C6H10?","a":{"t":"14 Sigma bonds, 2 pi bonds"},"pg":7,"x":"formula C6H10 does not fix the bonding (15 sigma 2 pi acyclic or 16 sigma 1 pi cyclic); key of 14 is wrong either way"}
 ]},
+{"rl": "DAST Round 3", "r": 3, "u": "https://lebot.djiang.xyz/packets/dast-2025/DAST%20Round%203.pdf","q":[
+{"i":32806,"s":"math","f":"MC","qt":"tossup","n":8,"q":"A continuous function f passes through points 2 comma 8 and 6 comma 10. Which of the following points can f pass through, by the Intermediate Value Theorem:","a":{"t":"3 comma 9","l":"Z"},"c":{"W":"3 comma 6","X":"6 comma 7","Y":"7 comma 9","Z":"3 comma 9"},"pg":4,"x":"The IVT guarantees only some x with f(x) between 8 and 10; points (3,6), (3,9) and (7,9) are all possible and none is forced"}
+]},
 {"rl": "DAST Round 6", "r": 6, "u": "https://lebot.djiang.xyz/packets/dast-2025/DAST%20Round%206.pdf","q":[
 {"i":32909,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"In a first order reaction, the concentration of reactant A at t = 0 seconds is 1 molar. At t = 2 seconds, the concentration of A is 2.7 molar. What is the value of rate constant with appropriate units to the nearest 10th?","a":{"t":"-0.5 Hz","ac":["1/s"]},"pg":1,"x":"concentration rises from 1 M to 2.7 M so a first-order reactant gives a negative rate constant; question is garbled"},
 {"i":32922,"s":"bio","f":"SA","qt":"tossup","n":10,"q":"Shlok had his last period on March 14th and took a pregnancy test 1 week later on March 21st and tested positive. Using today's date, and estimating a month to 4 weeks, what is the embryonic age of Shlok’s fetus?","a":{"t":"4 WEEKS"},"pg":5,"x":"Needs \"today's date\" which is not given, so the embryonic age cannot be determined"}
 ]},
 {"rl": "DAST Round 8", "r": 8, "u": "https://lebot.djiang.xyz/packets/dast-2025/DAST%20Round%208.pdf","q":[
 {"i":32983,"s":"chem","f":"SA","qt":"tossup","n":3,"q":"Identify all of the following four leaving groups that are better than an OTs group 1) Hydroxide 2) Bromide 3) Chloride 4) Thiolate","a":{"t":"2 & 3 Only"},"pg":2,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "DAST Round 12", "r": 12, "u": "https://lebot.djiang.xyz/packets/dast-2025/DAST%20Round%2012.pdf","q":[
+{"i":32735,"s":"math","f":"MC","qt":"tossup","n":10,"q":"Which mathematical technique is used to solve partial differential equations by representing them as simpler algebraic equations?","a":{"t":"Laplace transformation","l":"X"},"c":{"W":"Poisson bracket","X":"Laplace transformation","Y":"Fourier transform","Z":"Partial differential decomposition"},"pg":5,"x":"The Fourier transform also reduces a PDE to algebraic equations, so more than one choice is correct"}
 ]}
 ]

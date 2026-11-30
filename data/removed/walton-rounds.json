@@ -1,9 +1,16 @@
 [
 {"rl": "Copy of ROUND 3", "r": 3, "u": "https://lebot.djiang.xyz/packets/Walton%20Rounds/Copy%20of%20ROUND%203.pdf","q":[
-{"i":31672,"s":"energy","f":"SA","qt":"bonus","n":4,"q":"The Oak Ridge National Laboratory houses Summit, the most powerful of what kind of devices in the world?","a":{"t":"SUPERCOMPUTER"},"pg":3,"x":"Summit is no longer the most powerful supercomputer (Frontier and El Capitan surpassed it)"}
+{"i":31672,"s":"energy","f":"SA","qt":"bonus","n":4,"q":"The Oak Ridge National Laboratory houses Summit, the most powerful of what kind of devices in the world?","a":{"t":"SUPERCOMPUTER"},"pg":3,"x":"Summit is no longer the most powerful supercomputer (Frontier and El Capitan surpassed it)"},
+{"i":31705,"s":"math","f":"SA","qt":"tossup","n":22,"q":"For a function with first coefficient a > 0 and with x - intercepts at -3, −1, 0, 5, and 7, which of the following domains contain points at which the second derivative of the function is positive? 1) from -3 to -1 2) from -1 to 0 3) from 0 to 5 4) from 5 to 7","a":{"t":"2 AND 4"},"pg":10,"x":"Only the x-intercepts are given; for the quintic with these roots the second derivative is positive somewhere in all four intervals"}
 ]},
 {"rl": "Copy of Round 8", "r": 8, "u": "https://lebot.djiang.xyz/packets/Walton%20Rounds/Copy%20of%20Round%208.pdf","q":[
 {"i":31941,"s":"bio","f":"MC","qt":"tossup","n":6,"q":"Which of the following amino acid changes will affect the structure of the protein the least?","a":{"t":"Replacing proline with arginine","l":"X"},"c":{"W":"Replacing glycine with alanine","X":"Replacing proline with arginine","Y":"Replacing phenylalanine with tryptophan","Z":"Replacing asparagine with glutamine"},"pg":3,"x":"Proline to arginine is a drastic change; several other choices are conservative so \"least\" has no single answer"}
+]},
+{"rl": "Copy of ROUND 10", "r": 10, "u": "https://lebot.djiang.xyz/packets/Walton%20Rounds/Copy%20of%20ROUND%2010.pdf","q":[
+{"i":31302,"s":"math","f":"MC","qt":"tossup","n":22,"q":"Which of the following is true about the function f(x) = cos(x).","a":{"t":"The fourth term in its Taylor series expansion is - x^6/6!","l":"X"},"c":{"W":"Its third derivative is - sin(x)","X":"The fourth term in its Taylor series expansion is - x^6/6!","Y":"cos(π/2+x) = - cos(x)","Z":"Its symmetrical about the y - axis"},"pg":11,"x":"Both the fourth Taylor term -x^6/6! and symmetry about the y-axis are true statements about cos(x)"}
+]},
+{"rl": "Copy of ROUND 16", "r": 16, "u": "https://lebot.djiang.xyz/packets/Walton%20Rounds/Copy%20of%20ROUND%2016.pdf","q":[
+{"i":31571,"s":"math","f":"MC","qt":"tossup","n":22,"q":"How many ordered, nonnegative integer triples (x, y, z) satisfy the equation x + y + z = 11?","a":{"t":"13! / 2!","l":"X"},"c":{"W":"13! / 3!","X":"13! / 2!","Y":"14! / 3!","Z":"14! / 2!"},"pg":11,"x":"The count is C(13,2) = 78 = 13!/(2!11!), which is none of the four choices"}
 ]},
 {"rl": "Copy of ROUND 17", "r": 17, "u": "https://lebot.djiang.xyz/packets/Walton%20Rounds/Copy%20of%20ROUND%2017.pdf","q":[
 {"i":31612,"s":"chem","f":"MC","qt":"tossup","n":20,"q":"Which of the following pairs of compounds is made by the transesterification of a fat or vegetable soil?","a":{"t":"Biodiesel and glycerol","l":"X"},"c":{"W":"Biodiesel and glycerine","X":"Biodiesel and glycerol","Y":"Bioethanol and glycerine","Z":"Bioethanol and glycerol"},"pg":10,"x":"glycerine and glycerol are the same compound so choices W and X are both correct; also text says soil for oil"}

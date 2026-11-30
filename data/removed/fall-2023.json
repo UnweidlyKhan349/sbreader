@@ -4,5 +4,8 @@
 ]},
 {"rl": "Fall Round 11", "r": 11, "u": "https://drive.google.com/file/d/18jNZbFgkqJnr_y2XchQp2GEIQRM1i4WZ/view","q":[
 {"i":39933,"s":"chem","f":"MC","qt":"bonus","n":19,"q":"Which of the following statements about brass is true?","a":{"t":"Brass does not have a fixed melting point","l":"Y"},"c":{"W":"Brass is a heterogeneous alloy","X":"Brass is denser than zinc","Y":"Brass does not have a fixed melting point","Z":"Brass has a lower melting point than zinc"},"x":"Brass is denser than zinc and also has no fixed melting point, so two choices are true"}
+]},
+{"rl": "Fall Round 14", "r": 14, "u": "https://drive.google.com/file/d/1G3y2OkkOTOFT8mVW1QkTKPVcz0oCxL11/view","q":[
+{"i":40012,"s":"math","f":"SA","qt":"tossup","n":18,"q":"For a circle of radius 1 with an inscribed equilateral triangle, what is the area of the sector within the circle that is outside of the equilateral triangle?","a":{"t":"π – √3","ac":["π – ROOT 3"]},"x":"inscribed equilateral triangle in unit circle has area 3√3/4, not √3"}
 ]}
 ]

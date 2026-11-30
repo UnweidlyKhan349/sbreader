@@ -20,7 +20,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | CCWTWO | 304 |  | hs |
 | CLASH 2026 HS | 713 | 30 | hs |
 | CLASH 2026 MS | 429 | 10 | ms |
-| Clements 2025 | 502 |  | hs |
+| Clements 2025 | 501 |  | hs |
 | CSBL | 653 | 6 | hs |
 | CSUB | 1,641 |  | hs |
 | CSUN Regional Practice Rounds | 23 |  | hs |
@@ -29,7 +29,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Dasoni Comp1 | 419 |  | hs |
 | Dasoni Standard1 | 509 |  | ms |
 | DAST 2 | 13 |  | hs |
-| Dast 2025 | 474 | 2 | hs |
+| Dast 2025 | 472 | 2 | hs |
 | DAST1 | 442 | 7 | hs |
 | David Rounds 2019 | 307 |  | hs |
 | Deadbird Invitational | 392 |  | ms |
@@ -39,7 +39,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | ESBOT 1 | 559 |  | hs |
 | ESBOT 2 | 589 | 30 | hs |
 | Evan Zhong Study Sets | 155 |  | hs |
-| Fall 2023 | 640 | 22 | hs |
+| Fall 2023 | 639 | 22 | hs |
 | FE!M 2025 | 595 | 5 | hs |
 | GWHS Rounds | 768 |  | hs |
 | HSBT 2026 | 639 | 27 | hs |
@@ -64,30 +64,30 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | MIT 2021 | 596 |  | hs |
 | MIT 2022 | 647 |  | hs |
 | MIT 2023 | 595 |  | hs |
-| MIT 2024 | 645 | 25 | hs |
+| MIT 2024 | 644 | 25 | hs |
 | MIT 2025 | 948 | 36 | hs |
 | MIT 2026 | 946 | 34 | hs |
 | MIT MS Study Guides | 33 |  | ms |
 | MNSBT 2024 | 649 |  | hs |
 | MOOSE 2021 | 408 |  | ms |
-| MOSFET 2 | 506 |  | hs |
+| MOSFET 2 | 505 |  | hs |
 | MOSFET 2024 | 602 |  | hs |
 | Mosfet1 | 587 |  | hs |
 | National Chemistry Bowl Fall 2026 | 424 |  | hs |
 | National Ocean Sciences Bowl | 519 |  | hs |
 | NCB 2026 | 284 |  | hs |
 | NESB | 992 |  | hs |
-| NNHS Rounds 2020-21 | 776 |  | hs |
+| NNHS Rounds 2020-21 | 775 |  | hs |
 | NSB MS Regs | 11,434 |  | ms |
 | NSB Nationals 2005 | 788 |  | hs |
 | NSB Regionals 2002 Set B | 832 |  | hs |
 | NSB Regs | 12,018 |  | hs |
-| NSBA1 | 720 | 31 | hs |
+| NSBA1 | 719 | 31 | hs |
 | NSBA2 | 314 |  | hs |
 | NSBA4 | 480 |  | hs |
 | NSFBL | 551 | 8 | hs |
 | NSI 2023 | 267 |  | hs |
-| NSI 2024 | 251 |  | hs |
+| NSI 2024 | 249 |  | hs |
 | NWI 2024 | 275 |  | hs |
 | NWI 2025 | 394 |  | hs |
 | Olympus 2022 | 620 |  | hs |
@@ -115,8 +115,8 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Trio Online Math Bowl 2026 | 560 | 12 | hs |
 | Tycho Practice Rounds | 501 |  | hs |
 | University Prep | 49 |  | hs |
-| Walton Rounds | 773 |  | hs |
+| Walton Rounds | 770 |  | hs |
 | WISC 2021 | 370 | 5 | hs |
-| WSBT | 456 | 23 | hs |
+| WSBT | 455 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (115)** | **107,036** | **601** | |
+| **Total (115)** | **107,022** | **601** | |

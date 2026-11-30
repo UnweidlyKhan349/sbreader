@@ -5,5 +5,8 @@
 {"rl": "Clements DE 1", "r": 6, "u": "https://drive.google.com/file/d/1flS6xTeJ0ydPftyVpvy6WrfEsq7jsCnx/view","q":[
 {"i":38292,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Which of the following human diseases is caused by flavivirus?","a":{"t":"Yellow fever","l":"Z"},"c":{"W":"West Nile","X":"Severe Acute Respiratory Syndrome","Y":"Mumps","Z":"Yellow fever"},"x":"West Nile virus and yellow fever virus are both flaviviruses, so two choices are correct"},
 {"i":38303,"s":"bio","f":"SA","qt":"tossup","n":7,"q":"What are the two main types of cells involved in CAM photosynthesis?","a":{"t":"MESOPHYLL AND VACUOLAR"},"x":"CAM separates CO2 fixation and the Calvin cycle in time within one cell type, so there is no mesophyll-and-vacuolar cell pair"}
+]},
+{"rl": "Clements DE 3", "r": 8, "u": "https://drive.google.com/file/d/1FmMblG0uJ_27WZl3ASryZJPT1wEeJAvL/view","q":[
+{"i":38389,"s":"math","f":"MC","qt":"tossup","n":4,"q":"Rix the rabbit is at the origin of the coordinate plane. Every second, he chooses between 3 options: walk 1 unit up, jump 2 units up, or walk 1 unit to the right. How many ways are there for him to reach the point (1, 4)?","a":{"t":"12","l":"X"},"c":{"W":"11","X":"12","Y":"13","Z":"14"},"x":"Counting paths to (1,4) gives 20 (5 vertical compositions with the right step inserted), which is not among the choices."}
 ]}
 ]

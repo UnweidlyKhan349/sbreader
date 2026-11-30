@@ -2,6 +2,9 @@
 {"rl": "RR2", "r": 2, "u": "https://lebot.djiang.xyz/packets/NSBA1/RR2.pdf","q":[
 {"i":21513,"s":"bio","f":"MC","qt":"bonus","n":2,"q":"Which of the following organisms has the most stable internal osmolarity?","a":{"t":"Atlantic lobster","l":"Y"},"c":{"W":"Striped bass","X":"Camel","Y":"Atlantic lobster","Z":"Salmon"},"pg":1,"x":"Atlantic lobster is an osmoconformer with the least stable osmolarity; the other options are regulators with no single answer."}
 ]},
+{"rl": "RR10", "r": 10, "u": "https://lebot.djiang.xyz/packets/NSBA1/RR10.pdf","q":[
+{"i":21459,"s":"math","f":"SA","qt":"bonus","n":21,"q":"Congratulations! You successfully dealt with David’s bullshit. For 10 points, what is 17 + 44?","a":{"t":"61"},"pg":9,"x":"profanity in a joke filler line, not a real question"}
+]},
 {"rl": "RR11", "r": 11, "u": "https://lebot.djiang.xyz/packets/NSBA1/RR11.pdf","q":[
 {"i":21466,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"Identify all of the following 3 bacteria that would cause the release of interferons when infecting a human cell: 1) E coli; 2) M tuberculosis; 3) H Pylori.","a":{"t":"NONE"},"pg":1,"x":"Intracellular bacteria such as M tuberculosis do induce interferons, so NONE is not defensible."}
 ]},

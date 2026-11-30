@@ -7,5 +7,8 @@
 ]},
 {"rl": "Playoff Round 5 WSBT", "r": 5,"q":[
 {"i":69679,"s":"math","f":"SA","qt":"tossup","n":3,"q":"If y=sin ( x ), find when x= dy 4","a":{"t":"√ ❑"},"x":"A repeat of a question kept elsewhere in the bank"}
+]},
+{"rl": "Playoff Round 6 WSBT", "r": 6, "u": "https://lebot.djiang.xyz/packets/WSBT/Playoff%20Round%206%20WSBT.pdf","q":[
+{"i":31022,"s":"math","f":"MC","qt":"tossup","n":15,"q":"In hyperbolic geometry, for a line L, a point P not on L, and a plane containing both L and P, which of the following is always true?","a":{"t":"There are at least 2 distinct lines through P parallel to L","l":"X"},"c":{"W":"There are at least 3 distinct lines through P parallel to L","X":"There are at least 2 distinct lines through P parallel to L","Y":"There are at most 3 distinct lines through P parallel to L","Z":"There are at most 2 distinct lines through P parallel to L"},"pg":9,"x":"Hyperbolic geometry has infinitely many parallels through P, so both at least 3 and at least 2 are true"}
 ]}
 ]
