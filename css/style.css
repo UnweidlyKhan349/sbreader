@@ -399,15 +399,17 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 /* The question label links to the packet once the question is over. */
 /* Above the question: the statline keeps its one line, and the question's
    source sits at the right, lighter and smaller than the question, its parts
-   set apart with dots, wrapping into even lines when the set's name is long;
-   a link (to the packet, once answered) underlines on hover. Until December
-   1, 2026 it was bold and underlined, squeezing the statline. */
+   set apart with dots, wrapping into even lines when the set's name is long,
+   while the question is read (until December 1, 2026 it was bold and
+   underlined throughout, squeezing the statline). */
 .statline-row { gap: 0 2rem; }
 .statline-row #statline { flex: 0 0 auto; white-space: nowrap; }
 .statline-row #questionMetadata, .statline-row #mpQuestionMetadata { flex: 1 1 0; min-width: 0; padding-left: 0 !important; text-wrap: balance; font-size: .925em; }
 #questionInfo, #mpQuestionInfo { font-weight: 500; color: var(--bs-secondary-color); }
-.question-info-link { color: inherit; text-decoration: none; }
-.question-info-link:hover { color: var(--bs-body-color); text-decoration: underline; }
+/* Once the question is done its source becomes the link to the packet:
+   bold and underlined, in the body colour, as before December 1, 2026. */
+.question-info-link { color: var(--bs-body-color); font-weight: 700; text-decoration: underline; }
+.question-info-link:hover { color: var(--bs-body-color); }
 .do-not-accept { color: inherit; font-weight: inherit; }
 
 .question-panel { position: relative; }
