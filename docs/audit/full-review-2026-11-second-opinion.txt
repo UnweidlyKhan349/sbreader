@@ -11543,3 +11543,980 @@
 15894|ac|meissner-ochsenfeld effect
 15945|ac|positive hole
 15987|ac|one eighth
+16182|a|W
+16195|a|10√3
+16232|rmac|1
+16232|rmac|2
+16232|rmac|3
+16507|a|Y
+16645|a|W
+16717|a|Galilean
+16723|a|-1
+16742|a|0.09
+16853|a|19
+17160|drop|
+17512|a|-19.6
+16003|ac|Bose-Einstein distribution
+16069|ac|Bragg's equation
+16075|ac|10^3 N/C
+16098|ac|16:1
+16098|ac|16 to 1
+16113|ac|first power
+16132|ac|h/2pi
+16172|ac|T^-1
+16194|ac|statement 1
+16195|ac|10sqrt(3)
+16195|ac|10*sqrt(3)
+16220|ac|Feynman graphs
+16276|ac|-i hat
+16276|ac|negative i
+16322|ac|geodesic path
+16371|ac|energy operator
+16389|ac|15/17 c
+16390|ac|r^-5
+16429|ac|hbar
+16489|ac|0 ohms
+16491|ac|metastable state
+16492|ac|Auger process
+16534|ac|4x
+16539|ac|superposition state
+16539|ac|quantum superposition
+16578|ac|one sixth
+16664|ac|Bose-Einstein statistics
+16679|ac|Curie temperature
+16679|ac|Curie temp
+16717|ac|Galilean transformation
+16717|ac|Galilean transform
+16723|ac|negative 1
+16723|ac|r^-1
+16742|ac|9 x 10^-2
+16755|ac|semiconductor diode
+16756|ac|34 kg m^2
+16756|ac|34 kg m2
+16775|ac|one and a half
+16776|ac|three halves
+16799|ac|5 over 4
+16836|ac|1/r^3
+16853|ac|19 W/m^2
+16853|ac|19 watts per square meter
+16860|ac|pair creation
+16861|ac|-27.2 electron volts
+16862|ac|laser interferometry
+16903|ac|alpha
+16904|ac|0.1 kg*m/s
+16918|ac|pair creation
+16918|ac|electron-positron pair production
+16973|ac|12 C
+16993|ac|3 x 10^3
+16993|ac|3e3
+17047|ac|susceptibility
+17120|ac|antineutrinos
+17120|ac|electron antineutrinos
+17130|ac|7.5 electron-volts
+17194|ac|F = ma
+17194|ac|Newton's second law of motion
+17225|ac|kg/(m s)
+17225|ac|kg m^-1 s^-1
+17225|ac|kg/m/s
+17250|ac|energy-momentum tensor
+17250|ac|energy momentum tensor
+17262|ac|Auger electron emission
+17262|ac|Auger process
+17263|ac|0.95
+17296|ac|Maxwell distribution
+17306|ac|speed of light
+17306|ac|1 c
+17357|ac|4:1
+17357|ac|4 to 1
+17368|ac|3:1
+17368|ac|3 to 1
+17438|ac|294 newton-meters
+17464|ac|r^-2
+17512|ac|-19.6 J
+17512|ac|negative 19.6
+17512|ac|-19.6 joules
+16195|rj|10sqrt(3)/3
+16276|rj|i
+17802|a|-1/8
+18470|a|-2
+19521|a|Z
+19662|rm|
+17784|q|["incomprehensible","incompressible"]
+17560|ac|strong nuclear
+17701|ac|kb
+17701|ac|k_B
+17702|ac|m s^2/kg
+17702|ac|m*s^2/kg
+17711|ac|cherenkov
+17711|ac|cerenkov radiation
+17711|ac|cherenkov effect
+17712|ac|meissner-ochsenfeld effect
+17757|ac|612 m/s^2
+17766|ac|(cube root of 3)/2
+17766|ac|3^(1/3)/2
+17768|ac|3 bodies
+17784|ac|50.0
+17797|ac|flavour oscillation
+17802|ac|-0.125
+17802|ac|negative 1/8
+17821|ac|principle of least time
+17821|ac|fermat's principle of least time
+17822|ac|half a second
+18470|ac|negative two
+18470|ac|minus 2
+18495|ac|doppler shift
+18504|ac|work done
+18527|ac|one ninth
+18541|ac|zeeman splitting
+18550|ac|w+
+18560|ac|compton effect
+18597|ac|second power
+18629|ac|second power
+18630|ac|2e2
+18630|ac|2 x 10^2
+18651|ac|1.6 m/s
+18674|ac|einstein's special relativity
+18697|ac|48/5 kg m^2
+18697|ac|9.6 kg m^2
+18709|ac|quantum tunnelling
+18709|ac|barrier penetration
+18766|ac|precessing
+18766|ac|gyroscopic precession
+18778|ac|maxwellian distribution
+18779|ac|meissner-ochsenfeld effect
+18788|ac|40 m/s
+18812|ac|f
+18823|ac|classical hall effect
+18846|ac|curie temperature
+18857|ac|torricelli's law
+18857|ac|torricelli's theorem
+18870|ac|5 times f
+18879|ac|huygens-fresnel principle
+18924|ac|9x
+18924|ac|9 times
+18935|ac|colour charge
+18935|ac|colour
+18948|ac|2 N
+18948|ac|2 newtons
+19461|ac|light water
+19461|ac|ordinary water
+19465|ac|terminal speed
+19509|ac|cosmic rays
+19576|ac|spallation reaction
+19606|ac|12 ft/s^2
+19606|ac|12 feet per second squared
+19611|ac|0 ft/s
+19646|ac|4/3
+19709|ac|pa
+19829|ac|6 x 10^4 j
+19845|ac|up, down, top, bottom
+19845|ac|charm, strange, top, bottom
+19860|ac|james clerk maxwell
+19860|ac|james maxwell
+19860|ac|clerk maxwell
+19896|ac|rgb
+19909|ac|4x
+20058|ac|wave amplitude
+20058|ac|their amplitude
+18539|rj|5/√2
+20207|rm|
+20397|q|["In 1932, the first","In 1934, the first"]
+20798|a|100
+20994|a|X
+21118|a|X
+21187|rm|
+21198|a|√(21/20)
+21207|a|1 × 10^-4 SECONDS
+21227|a|2/3
+21364|rm|
+21365|a|14/5
+21464|a|X
+21476|a|HYSTERESIS
+20106|ac|fluorescence
+20206|ac|line
+20206|ac|straight
+20366|ac|Erwin Schrodinger
+20373|ac|Albert Einstein
+20378|ac|Max Planck
+20406|ac|metre
+20406|ac|m
+20409|ac|Bernoulli's law
+20443|ac|Meissner-Ochsenfeld effect
+20446|ac|speed of light
+20446|ac|1c
+20455|ac|2 m/s
+20455|ac|2 meters per second
+20502|ac|10 kg m/s
+20502|ac|10 kg*m/s
+20547|ac|change in volume
+20547|ac|V
+20605|ac|Bohr-Sommerfeld
+20606|ac|p-brane
+20618|ac|quarter wave retarder
+20630|ac|Schwinger mechanism
+20630|ac|Schwinger pair production
+20662|ac|alpha
+20663|ac|tunneling
+20663|ac|quantum mechanical tunneling
+20663|ac|tunnel effect
+20674|ac|6.4 m/s^2
+20674|ac|6.4 meters per second squared
+20696|ac|-1.5 D
+20696|ac|-3/2
+20717|ac|Rashba splitting
+20749|ac|W
+20773|ac|pair creation
+20773|ac|electron-positron pair production
+20785|ac|Rayleigh
+20795|ac|quantum superposition
+20810|ac|Born rule
+20810|ac|Born's rule
+20810|ac|Born postulate
+20843|ac|Galileo's transformation
+20844|ac|+-2
+20844|ac|plus or minus 2
+20865|ac|Foucault
+20888|ac|c quark
+20889|ac|entanglement
+20911|ac|Cerenkov radiation
+20911|ac|Cherenkov effect
+20911|ac|Cherenkov light
+20912|ac|Joule-Kelvin effect
+20935|ac|10 electron volts
+20957|ac|energy conservation
+21003|ac|1200 kg m/s
+21003|ac|1200 N s
+21003|ac|1200 N*s
+21016|ac|W minus
+21016|ac|W-
+21027|ac|anisotropy
+21027|ac|anisotropic property
+21036|ac|piezo effect
+21039|ac|torsion pendulum
+21039|ac|Cavendish balance
+21084|ac|Einstein equivalence principle
+21085|ac|circularly polarized
+21094|ac|Ampere's circuital law
+21107|ac|Leidenfrost phenomenon
+21140|ac|mass deficit
+21141|ac|Casimir force
+21153|ac|electromagnetic and weak
+21164|ac|21/10
+21198|ac|sqrt(1.05)
+21207|ac|1e-4 s
+21207|ac|1e-4 seconds
+21207|ac|0.0001 seconds
+21279|ac|renormalisation
+21326|ac|8 kg m^2
+21326|ac|8 kg*m^2
+21326|ac|8 kg m2
+21345|ac|velocity field
+21345|ac|v
+21346|ac|40 C
+21346|ac|40 degrees
+21365|ac|2.8
+21365|ac|1.4/0.5
+21365|ac|(2.4-1)/(1.5-1)
+21391|ac|T
+21402|ac|undulator magnets
+21403|ac|e=0
+21433|ac|10 kg*m^2
+21476|ac|magnetic hysteresis
+21533|ac|antiferromagnetic
+21533|ac|antiferromagnetic order
+21535|ac|8e13 N
+21535|ac|8 x 10^13 N
+21547|ac|20 m/s2
+21556|ac|103 m/s
+21556|ac|103 meters per second
+21557|ac|Janibekov effect
+21579|ac|Maxwell's displacement current
+21590|ac|0 N m
+21590|ac|0 N*m
+21207|rj|2e-4 s
+21678|rmac|20^2/(30 * 9.8)
+21678|rmac|4/3
+21771|rm|
+21794|rmac|15
+21824|a|5/6
+21854|a|10/7
+22103|a|-4
+22116|a|0.25
+22170|drop|
+22216|a|4,1,2,3
+22251|a|1180
+22264|a|1
+22336|a|198 Hz
+22371|a|6 cm
+22782|a|1 ONLY
+22795|a|GIBBS FREE ENERGY
+22796|q|["In kilograms per meter squared,","In kilogram meters squared,"]
+22821|q|["in newton-meters","in newtons per meter"]
+22925|a|2 + 2√2
+23182|rm|
+23230|drop|
+23338|rm|
+23363|a|8
+23447|a|A(2^(n+1) − 1)/(n + 1)
+23459|a|1200
+23603|rm|
+21630|ac|modulus of elasticity
+21630|ac|elastic modulus
+21630|ac|E
+21640|ac|jpsi
+21648|ac|h/2pi
+21659|ac|27 m/s
+21660|ac|8/13
+21669|ac|n=4
+21688|ac|circular
+21698|ac|geodesic lines
+21792|ac|moire fringes
+21901|ac|-x
+21901|ac|-x direction
+21902|ac|12/7 N s
+21913|ac|half of G
+22008|ac|U
+22019|ac|fermat's principle of least time
+22053|ac|pair creation
+22053|ac|electron-positron pair production
+22181|ac|ampere's circuital law
+22240|ac|white light
+22252|ac|10.6 N*m
+22276|ac|r^-1
+22276|ac|1/r
+22288|ac|0.0150
+22299|ac|75 m/s to the east
+22299|ac|75 east
+22323|ac|dioptre
+22323|ac|dioptres
+22335|ac|faraday shield
+22360|ac|120 N*m
+22774|ac|coulomb potential barrier
+22774|ac|electrostatic barrier
+22824|ac|ideal black body
+22875|ac|+x
+22875|ac|forward
+22897|ac|ampere loop
+22897|ac|amperian path
+22908|ac|carnot limit
+22908|ac|carnot cycle efficiency
+22936|ac|2 m/s east
+22951|ac|4
+22951|ac|4 seconds
+22963|ac|auger process
+22990|ac|stark splitting
+23003|ac|60 m/s
+23015|ac|lenz's rule
+23039|ac|diamagnetic
+23065|ac|nozick's utility monster
+23075|ac|25/7
+23087|ac|1/(4sqrt(2))
+23135|ac|symmetric
+23135|ac|symmetrical
+23159|ac|neel point
+23206|ac|hadronic jets
+23219|ac|456 N
+23219|ac|456 newtons
+23231|ac|sigma d/2
+23231|ac|sigma*d/2
+23242|ac|double refraction
+23242|ac|birefringent
+23255|ac|1.5 times
+23292|ac|pu-240
+23292|ac|pu240
+23339|ac|n = 3
+23374|ac|variational method
+23410|ac|4 states
+23423|ac|20 J/mol K
+23423|ac|20 J/(mol K)
+23446|ac|associated legendre polynomial
+23446|ac|associated legendre function
+23482|ac|bohr sommerfeld
+23482|ac|wilson-sommerfeld quantization
+23555|ac|anticlockwise
+23567|ac|huygens-fresnel principle
+23639|ac|80 J
+23639|ac|80 joules
+23651|ac|polarizing angle
+23687|ac|torsional constant
+21854|rj|7/10
+22264|rj|sqrt(2)/2
+23447|rj|(2^(n+1)-1)/(n+1)
+23781|drop|
+23924|drop|
+23936|a|NONE
+24115|a|25
+24116|a|W
+24439|a|COSMOLOGICAL CONSTANT
+25131|a|32/5
+25425|a|250√3
+25471|a|0
+25254|rm|
+25300|rm|
+24417|q|["fission reactions","fusion reactions"]
+23711|ac|14 m/s
+23722|ac|in phase
+23759|ac|bohr correspondence principle
+23770|ac|6^(1/2)
+23806|ac|9 times I
+23852|ac|e/m
+23852|ac|q/m
+23853|ac|31/32
+23864|ac|DIS
+23888|ac|P and D
+23888|ac|polarization and displacement
+23900|ac|U
+23935|ac|spin-orbit interaction
+23983|ac|strong interaction
+24031|ac|Q
+24032|ac|1:1
+24032|ac|same
+24163|ac|Terrell rotation
+24163|ac|Penrose-Terrell rotation
+24235|ac|third law
+24271|ac|critical damping
+24274|ac|deterministic model
+24343|ac|Zeeman splitting
+24392|ac|negative one half
+24403|ac|weak interaction
+24415|ac|Cerenkov radiation
+24415|ac|Vavilov-Cherenkov radiation
+24415|ac|Cherenkov effect
+24462|ac|2:1
+24462|ac|2 to 1
+24463|ac|confinement
+24463|ac|quark confinement
+25001|ac|L1 and L3
+25029|ac|London penetration length
+25031|ac|1 rad/s
+25048|ac|irrotational flow
+25076|ac|alpha
+25085|ac|WKB method
+25109|ac|12.8 cubic cm
+25120|ac|matter-antimatter asymmetry
+25121|ac|700 m/s
+25130|ac|25 m/s
+25153|ac|induced emission
+25166|ac|external field
+25166|ac|applied field
+25176|ac|helix
+25176|ac|helical path
+25246|ac|unchanged
+25246|ac|it stays the same
+25326|ac|elastic hysteresis
+25329|ac|third component of weak isospin
+25419|ac|1:8
+25419|ac|1/8
+25419|ac|0.125
+25424|ac|0.01 s
+25424|ac|0.01 seconds
+25482|ac|polarizing angle
+25513|ac|transmittance
+25513|ac|transmissivity
+25533|ac|square root
+25535|ac|Dirac bra-ket notation
+25558|ac|weak interaction
+25558|ac|weak nuclear force
+25558|ac|weak
+25559|ac|30 m/s
+25604|ac|axial vector
+25648|ac|L
+25648|ac|angular momentum L
+25672|ac|mu0
+25672|ac|mu naught
+25683|ac|20x
+25683|ac|20:1
+25736|ac|applied field
+25736|ac|external field
+25736|ac|H field
+25766|ac|T
+25766|ac|absolute temperature
+25766|ac|thermodynamic temperature
+25767|ac|Zeeman splitting
+25845|ac|Z
+25845|ac|Z zero boson
+25891|ac|W and Z
+25937|ac|Meissner-Ochsenfeld effect
+25946|ac|rocket thrust
+25954|ac|Doppler laser cooling
+26004|ac|SR
+26050|ac|60/61
+26054|ac|K-alpha line
+26075|ac|1.2 solar masses
+26092|ac|10 meters
+26107|ac|susceptibility
+26500|a|32/5
+26704|a|1 AND 3
+26715|rm|
+26739|rm|
+26750|q|["curl of the electric field","curl of the magnetic field"]
+26898|rm|
+26961|a|9800
+26974|a|1 ONLY
+27013|a|3,2,1
+27132|q|["superdoncutorors","superconductors"]
+27184|rm|
+27344|rm|
+27345|rm|
+27357|a|2 ONLY
+27435|rm|
+27471|rm|
+27480|rm|
+27493|rm|
+27583|a|500
+27584|a|24000/π
+26198|ac|cd
+26331|ac|e+
+26397|ac|r^4
+26397|ac|4th power
+26434|ac|meissner-ochsenfeld effect
+26499|ac|dipole moment
+26562|ac|inverse square law
+26562|ac|1/r^2
+26563|ac|magnetic confinement fusion
+26683|ac|auger process
+26683|ac|auger decay
+26693|ac|lorentz-lorenz relation
+26722|ac|debye theory
+26725|ac|h
+26760|ac|60 j/k
+26805|ac|frame dragging
+26823|ac|gauss's law for magnetic fields
+26926|ac|superfluid helium
+26960|ac|statement 1
+27029|ac|bohr correspondence principle
+27046|ac|vacuum permittivity
+27046|ac|permittivity of vacuum
+27053|ac|1/4 f
+27132|ac|antiferromagnetic
+27132|ac|antiferromagnetic order
+27139|ac|fermat's principle of least time
+27156|ac|neutrino flavor oscillations
+27168|ac|helical path
+27231|ac|coulomb potential barrier
+27269|ac|-48 c
+27279|ac|h
+27294|ac|3.61
+27328|ac|state vectors
+27425|ac|detailed balance limit
+27504|ac|j/psi
+27504|ac|jpsi
+27504|ac|j/psi particle
+27528|ac|tir
+27595|ac|gravitational radiation
+27704|ac|170 km/s
+27734|ac|anti electron neutrino
+27754|ac|neutrino flavor oscillation
+27948|a|-1
+28004|a|-1
+28106|a|4/3
+28601|a|-4
+28803|rmac|Faraday's law
+28896|a|2 AND 3
+28936|a|0.5 MM
+28020|rm|
+28173|rm|
+28638|drop|
+29028|rm|
+29390|rm|
+28017|q|["If the 2 masses collide","If the 2 masses collide elastically"]
+28619|q|["1) A-field","1) B-field"]
+27850|ac|fermat's principle of least time
+27901|ac|16 times I
+27940|ac|principle of stationary action
+27940|ac|hamilton's principle
+28016|ac|decoherence
+28053|ac|3/4
+28143|ac|U(1)
+28143|ac|u(1) gauge symmetry
+28143|ac|U(1) symmetry
+28203|ac|3F/2
+28242|ac|5 m/s2
+28253|ac|40/3
+28282|ac|15 m/s^2
+28282|ac|15 m/s2
+28292|ac|monopole
+28293|ac|8pi e-5
+28312|ac|3.2pi e-3 J
+28312|ac|3.2π×10^-3 J
+28331|ac|third law
+28368|ac|refractive index
+28387|ac|superfluidity
+28455|ac|casimir force
+28505|ac|magnetic field strength
+28552|ac|div
+28553|ac|5
+28572|ac|sommerfeld constant
+28582|ac|canonical momentum
+28591|ac|DIS
+28647|ac|terminal speed
+28648|ac|3F/4 attractive
+28708|ac|1/6 W
+28717|ac|√15 m/s
+28726|ac|static friction
+28737|ac|26/3 Ns
+28802|ac|non-newtonian fluids
+28802|ac|non-newtonian fluid
+28921|ac|cerenkov
+28921|ac|cherenkov effect
+28958|ac|electron and electron antineutrino
+29027|ac|2.5x
+29080|ac|7.2 x 10^5 J
+29138|ac|inverse piezoelectric effect
+29138|ac|piezoelectricity
+29170|ac|10 m/s
+29238|ac|weak interaction
+29238|ac|weak nuclear force
+29247|ac|6.4
+29247|ac|32/5
+29261|ac|electron and hole
+29261|ac|an electron and a hole
+29283|ac|sqrt(24)/5 c
+29378|ac|30 m/s
+29423|ac|ccw
+29423|ac|anticlockwise
+29463|ac|-1 power
+29463|ac|r^-1
+29504|ac|the speed of light
+29504|ac|1c
+29516|ac|2/3 m r^2
+28896|rj|3
+28936|rj|5 cm
+29685|a|1 ONLY
+30522|a|Y
+30556|a|(3/32)E
+30810|a|0.5
+30856|a|2.5 × 10^4
+30882|a|Mossbauer effect
+30990|rm|
+31004|a|Jellium
+31059|a|60
+31149|a|-3
+31173|a|√(2k/m)
+31245|a|64
+30476|q|["focal length of 6 centimeters","focal length of 12 centimeters"]
+31316|rm|
+29659|ac|negative K
+29715|ac|Bohr's complementarity
+29757|ac|Majorana
+29757|ac|Majorana fermions
+29757|ac|Majorana fermion
+29773|ac|airy disc
+29802|ac|NVE ensemble
+29802|ac|NVE
+29803|ac|Joule-Kelvin effect
+29818|ac|principal axis theorem
+29830|ac|linear momentum
+29944|ac|Huygens-Fresnel principle
+29944|ac|Huygens Fresnel
+29955|ac|-3 m/s^2
+29964|ac|reynolds
+29965|ac|infrared light
+30032|ac|synchrotron emission
+30046|ac|0 m/s
+30451|ac|Snell-Descartes law
+30464|ac|8.25 × 10^3 N
+30497|ac|Bernoulli's equation
+30497|ac|Bernoulli's law
+30575|ac|muon neutrino
+30577|ac|sqrt(136)
+30587|ac|no statements
+30609|ac|pi meson
+30657|ac|6 × 10^4 N
+30669|ac|inverted population
+30680|ac|800 mF
+30692|ac|ground state energy
+30701|ac|antiferromagnetic materials
+30701|ac|antiferromagnetic
+30716|ac|320000 N
+30716|ac|3.2 × 10^5 N
+30809|ac|2^(1/2)
+30824|ac|Cherenkov effect
+30824|ac|Cerenkov radiation
+30824|ac|Vavilov-Cherenkov radiation
+30832|ac|2 × 10^3
+30832|ac|2e3
+30832|ac|2000 m/s
+30844|ac|1/(2sqrt(3))
+30848|ac|Zeeman splitting
+30866|ac|no statements
+30882|ac|Mössbauer effect
+30882|ac|Mossbauer
+30882|ac|recoilless nuclear resonance fluorescence
+30889|ac|1e-19 J
+30901|ac|2 m/s
+30915|ac|geodetic precession
+30934|ac|zero
+30946|ac|2e-4
+30946|ac|2 × 10^-4
+30947|ac|3 meters
+30957|ac|near infrared
+30957|ac|near-IR
+30969|ac|7 joules
+30979|ac|bulk modulus of elasticity
+30982|ac|plasmon polariton
+30982|ac|plasmon-polariton
+30991|ac|Maxwell-Boltzmann approximation
+31001|ac|24L/(25c)
+31001|ac|0.96L/c
+31004|ac|jellium model
+31004|ac|uniform electron gas
+31004|ac|homogeneous electron gas
+31013|ac|pi meson
+31013|ac|pi mesons
+31028|ac|QGP
+31046|ac|310 LEDs
+31047|ac|Lorenz-Mie scattering
+31058|ac|to the left
+31062|ac|electrical breakdown
+31063|ac|Hagedorn temp
+31070|ac|304 m/s^2
+31071|ac|Joule-Kelvin effect
+31082|ac|catenary curve
+31096|ac|RT instability
+31103|ac|Bohr correspondence principle
+31108|ac|evanescent field
+31127|ac|charge
+31127|ac|capacitor charge
+31137|ac|transverse force
+31174|ac|arccos(2/3)
+31174|ac|cos^-1(2/3)
+31174|ac|acos(2/3)
+31184|ac|half of O
+31200|ac|Townsend avalanche
+31208|ac|h/√3
+31208|ac|h/sqrt(3)
+31218|ac|h/√3
+31218|ac|h/sqrt(3)
+31234|ac|Balmer lines
+31235|ac|pi
+31336|ac|Cherenkov effect
+31336|ac|Cerenkov radiation
+31336|ac|Cherenkov light
+31337|ac|second law
+31337|ac|2nd law
+31350|ac|Pauli principle
+31350|ac|exclusion principle
+29659|rj|K
+31404|a|196/15 METERS
+31606|rm|
+31635|a|W
+31704|rm|
+31750|a|REAL, INVERTED, SAME SIZE
+31806|rm|
+31853|a|W
+31878|a|35c/37
+31898|q|["A bow weighing 35 N","A box weighing 35 N"]
+31930|a|6300 m/s
+31556|a|h^2/(8mL^2)
+31960|rm|
+32714|rm|
+32715|a|29,400 N
+32745|a|22.5
+32774|a|Frequency, 1 only
+32803|a|490 J
+33010|a|330
+33388|a|1,2,3
+31386|ac|higgs
+31386|ac|higgs particle
+31404|ac|196/15
+31407|ac|nuclear fusion
+31423|ac|mit bag model
+31447|ac|inversely proportional
+31469|ac|sommerfeld constant
+31470|ac|gluon, w, z, higgs
+31481|ac|mu_0/(4pi)
+31514|ac|laser interferometer
+31542|ac|lorentz contraction
+31555|ac|penetration depth
+31574|ac|tunneling
+31574|ac|quantum tunnelling
+31575|ac|np-237
+31575|ac|np237
+31594|ac|majorana particle
+31594|ac|majorana fermion
+31717|ac|terminal speed
+31750|ac|real inverted same size
+31750|ac|real, inverted, and the same size as the object
+31778|ac|geodesic path
+31821|ac|joule effect
+31838|ac|12 m/s2
+31843|ac|higgs
+31843|ac|higgs particle
+31856|ac|delta u
+31856|ac|change in internal energy
+31884|ac|16 ns
+31884|ac|16 n s
+31878|ac|35/37 c
+31929|ac|6 nodes and 5 antinodes
+31930|ac|6300
+31930|ac|6300 m/s
+31930|ac|6.3e3 m/s
+31952|ac|5/4
+32611|ac|uncertainty principle
+32641|ac|resolving power
+32642|ac|2 and 4
+32642|ac|2,4
+32642|ac|cross area and conductivity
+32672|ac|19 to 1
+32672|ac|19:1
+32672|ac|19/1
+32715|ac|29400
+32715|ac|29400 n
+32715|ac|29,400
+32720|ac|pi n m
+32745|ac|22.5 v
+32745|ac|22.5 volts
+32745|ac|45/2
+32772|ac|cerenkov radiation
+32772|ac|cherenkov effect
+32774|ac|frequency
+32774|ac|1
+32796|ac|1,4
+32796|ac|electron, antineutrino
+32803|ac|490
+32803|ac|490 joules
+32804|ac|600 kg m/s
+32831|ac|3, 4
+32831|ac|3 and 4
+32845|ac|betz limit
+32882|ac|6.4e10
+32899|ac|up and down quarks
+32899|ac|u and d
+32931|ac|4x
+32988|ac|d'alembert operator
+32988|ac|wave operator
+32989|ac|40 m/s3
+33010|ac|330 k
+33010|ac|330 kelvin
+33010|ac|330 degrees
+33012|ac|625/2
+33013|ac|poiseuille equation
+33013|ac|hagen-poiseuille law
+33049|ac|1,4
+33049|ac|1 and 4
+33073|ac|e=mc2
+33073|ac|e equals m c squared
+33091|ac|56 kg m/s
+33091|ac|56 ns
+33091|ac|56 kg*m/s
+33101|ac|132 w
+33101|ac|132 watts
+33108|ac|60 mi
+33116|ac|gravitation
+33116|ac|gravitational force
+33117|ac|2 and 1
+33117|ac|two and one
+33126|ac|isaac newton
+33126|ac|sir isaac newton
+33170|ac|1/4 f
+33172|ac|convex lens
+33180|ac|30/11
+33226|ac|10 m/s
+33226|ac|10 meters per second
+33248|ac|thermal conduction
+33261|ac|9 m/s
+33261|ac|9 meters per second
+33262|ac|doppler shift
+33329|ac|paramagnetic
+33329|ac|paramagnet
+33342|ac|neutrino flavor oscillation
+33353|ac|einstein's equivalence principle
+33363|ac|pair creation
+33387|ac|bohr correspondence principle
+33388|ac|1, 2, 3
+33388|ac|1 2 3
+33400|ac|superconducting
+33409|ac|(1/9)f
+33420|ac|superconducting materials
+33422|ac|180 m/s^2
+33422|ac|180 m/s2
+33445|ac|three times c
+33454|ac|cerenkov radiation
+33454|ac|cherenkov effect
+33466|ac|van der waals law
+33466|ac|van der waals equation of state
+33479|ac|120 kg m^2
+33479|ac|120 kg*m^2
+35001|a|-4
+35086|a|2600
+35097|a|L/2
+35425|a|0.45
+35507|a|W
+36353|rm|
+36454|rm|
+35064|rm|
+33488|ac|0 electron volts
+33671|ac|Maxwell distribution
+33695|ac|+14
+33695|ac|14
+33716|ac|Meissner-Ochsenfeld effect
+33728|ac|Rutherford experiment
+33728|ac|Rutherford scattering experiment
+33763|ac|2.5 D
+34922|ac|w/4
+34922|ac|0.25 omega
+34972|ac|principal axes theorem
+34982|ac|sqrt(3/5)
+35001|ac|-4
+35001|ac|negative 4
+35001|ac|r^-4
+35021|ac|kB
+35021|ac|k_B
+35022|ac|1.2 x 10^3
+35022|ac|1.2e3
+35046|ac|3/2 power
+35086|ac|2600 kg
+35086|ac|2,600
+35086|ac|2600
+35097|ac|0.5L
+35097|ac|0.5 L
+35116|ac|transverse gauge
+35127|ac|position in x and momentum in y
+35188|ac|terminal speed
+35218|ac|Pascal's law
+35244|ac|1.16e5
+35244|ac|1.16 x 10^5 Pa
+35252|ac|Z
+35264|ac|Bernoulli's equation
+35264|ac|Bernoulli's law
+35383|ac|11 C
+35425|ac|0.45 kJ
+35425|ac|0.45 kilojoules
+35425|ac|9/20
+35445|ac|6 m/s
+35497|ac|7 kPa
+35497|ac|7e3
+35517|ac|5.0e-3
+36144|ac|4:1
+36144|ac|4 to 1
+36252|ac|1/81 F
+36253|ac|3/sqrt(2)
+36352|ac|Yukawa interaction
+36352|ac|Yukawa term
+36378|ac|0.65
+36425|ac|+1, 0, -1
+36434|ac|negative Q
+36434|ac|-1Q
+36435|ac|1.50
+36445|ac|V/sqrt(2)
+36455|ac|increase the cross-sectional area
+36465|ac|1/27th
+36505|ac|4 m/s^2
+36514|ac|second law
+36514|ac|law of areas
+36515|ac|16 times
+36525|ac|2:1
+36544|ac|Archimedes law
+36554|ac|R^-1
+36555|ac|unchanged
+36555|ac|stays the same
+36584|ac|2.5:1
+36594|ac|centre of gravity
+36614|ac|tunneling
+36614|ac|quantum mechanical tunneling
+36614|ac|quantum tunnelling
+36634|ac|Gauss's law for electricity
+36655|ac|4 times
+37684|ac|12 Ns
+35097|rj|2L/pi^2

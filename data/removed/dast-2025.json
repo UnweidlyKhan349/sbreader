@@ -14,6 +14,9 @@
 {"rl": "DAST Round 8", "r": 8, "u": "https://lebot.djiang.xyz/packets/dast-2025/DAST%20Round%208.pdf","q":[
 {"i":32983,"s":"chem","f":"SA","qt":"tossup","n":3,"q":"Identify all of the following four leaving groups that are better than an OTs group 1) Hydroxide 2) Bromide 3) Chloride 4) Thiolate","a":{"t":"2 & 3 Only"},"pg":2,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
+{"rl": "DAST Round 11", "r": 11, "u": "https://lebot.djiang.xyz/packets/dast-2025/DAST%20Round%2011.pdf","q":[
+{"i":32714,"s":"phys","f":"SA","qt":"tossup","n":19,"q":"Liquid water is poured into a fish tank. Initially, the water's temperature at the bottom and top of the tank is 4 degrees Celsius and 0 degrees Celsius, respectively. Choose all of the following four processes of how heat is transferred from the bottom of the tank to the top. 1) Convection, 2) Conduction, 3) Radiation","a":{"t":"1, 2 Only"},"pg":10,"x":"Water at 4 C at the bottom is densest so there is no convection; key \"1, 2\" is wrong and the question says \"four\" for three options"}
+]},
 {"rl": "DAST Round 12", "r": 12, "u": "https://lebot.djiang.xyz/packets/dast-2025/DAST%20Round%2012.pdf","q":[
 {"i":32735,"s":"math","f":"MC","qt":"tossup","n":10,"q":"Which mathematical technique is used to solve partial differential equations by representing them as simpler algebraic equations?","a":{"t":"Laplace transformation","l":"X"},"c":{"W":"Poisson bracket","X":"Laplace transformation","Y":"Fourier transform","Z":"Partial differential decomposition"},"pg":5,"x":"The Fourier transform also reduces a PDE to algebraic equations, so more than one choice is correct"}
 ]}
