@@ -66,7 +66,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | MIT 2023 | 595 |  | hs |
 | MIT 2024 | 642 | 25 | hs |
 | MIT 2025 | 948 | 36 | hs |
-| MIT 2026 | 946 | 34 | hs |
+| MIT 2026 | 947 | 34 | hs |
 | MIT MS Study Guides | 34 |  | ms |
 | MNSBT 2024 | 647 |  | hs |
 | MOOSE 2021 | 408 |  | ms |
@@ -119,4 +119,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 370 | 5 | hs |
 | WSBT | 454 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (115)** | **107,672** | **601** | |
+| **Total (115)** | **107,673** | **601** | |
