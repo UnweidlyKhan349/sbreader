@@ -2,9 +2,10 @@
 //   set.html?set=<slug>              the set's packets, with their counts
 //   packet.html?set=<slug>&packet=N  every question in packet N, read in
 //                                    order, each with its answer line
-// Both list the set's questions that aren't played too (data/removed/,
-// SBData.loadRemoved), marked with why: the set list holds every question
-// the packets have.
+// Both list every question the packets have, the ones that aren't played
+// (data/removed/, SBData.loadRemoved) too, shown and counted like the rest
+// (until December 1, 2026 they were dimmed, with why, in a column of their
+// own).
 // The deployed site also has a static copy of each, built by
 // tools/build-pages.js: /sets/<slug> and /sets/<slug>/<N>, with the content
 // already in the HTML (for search engines) and data-set / data-packet on
@@ -43,20 +44,16 @@
   function renderSet(t, packets) {
     document.title = `SBReader - ${t.name}`;
     setPageHeading(t.name);
-    // Toss-ups and bonuses count the questions that are played; a set with
-    // removed questions gets a column for those.
-    const anyRemoved = packets.some((p) => p.questions.some((q) => q.removed));
+    // Every question the packets have, played or not, counts alike (until
+    // December 1, 2026 the ones not played had their own column).
     const rows = packets.map((p, i) => {
-      const played = p.questions.filter((q) => !q.removed);
-      const tu = played.filter((q) => q.qtype === 'tossup').length;
-      const b = played.length - tu;
-      const gone = p.questions.length - played.length;
-      return `<tr><td>${i + 1}</td><td><a href="${packetHref(t.slug, i + 1)}">${escapeHtml(p.label)}</a></td><td>${tu}</td><td>${b}</td>${anyRemoved ? `<td>${gone || ''}</td>` : ''}</tr>`;
+      const tu = p.questions.filter((q) => q.qtype === 'tossup').length;
+      const b = p.questions.length - tu;
+      return `<tr><td>${i + 1}</td><td><a href="${packetHref(t.slug, i + 1)}">${escapeHtml(p.label)}</a></td><td>${tu}</td><td>${b}</td></tr>`;
     }).join('');
     root.innerHTML = heading(`View ${escapeHtml(t.name)} here:`)
       + SBData.tournamentSourceHTML(t, packets)
       + '<div class="table-responsive"><table class="table table-hover"><thead><tr><th scope="col">#</th><th scope="col">Packet Name</th><th scope="col"># of Toss-ups</th><th scope="col"># of Bonuses</th>'
-      + (anyRemoved ? '<th scope="col" title="Questions in the packet that are not played: wrong or broken, not science, dated, or a repeat of one played elsewhere">Not played</th>' : '')
       + `</tr></thead><tbody class="table-group-divider">${rows}</tbody></table></div>`;
   }
 
@@ -69,7 +66,7 @@
       + SBData.packetSourceHTML(p);
     p.questions.forEach((q, i) => {
       const item = document.createElement('div');
-      item.className = 'packet-question' + (q.removed ? ' packet-question-removed' : '');
+      item.className = 'packet-question';
       const text = document.createElement('div');
       text.className = 'q-text';
       text.innerHTML = `${escapeHtml(String(q.num || i + 1))}. ` + SBData.readoutHTML(q);
@@ -84,12 +81,6 @@
       const ans = document.createElement('div');
       ans.innerHTML = 'ANSWER: ' + SBData.answerLineHTML(SBData.answerDisplayText(q), a.letter, a.accept, a.reject).replace(/^Answer: /, '');
       item.appendChild(ans);
-      if (q.removed) {
-        const note = document.createElement('div');
-        note.className = 'removed-note';
-        note.textContent = 'Not played: ' + q.removed;
-        item.appendChild(note);
-      }
       root.appendChild(item);
       if (i < p.questions.length - 1) root.appendChild(document.createElement('hr'));
     });

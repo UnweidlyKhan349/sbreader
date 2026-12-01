@@ -30,21 +30,17 @@ function heading(html) {
   return `<div class="float-row mb-3"><span class="float-start">${html}</span><a class="float-end" href="set-list">Back to all sets</a></div>`;
 }
 
-// (As js/set-pages.js draws them: the questions that aren't played are in
-// the list too, counted in their own column and marked with why.)
+// (As js/set-pages.js draws them: every question the packets have, played
+// or not, counted alike.)
 function setBody(t, packets) {
-  const anyRemoved = packets.some((p) => p.questions.some((q) => q.removed));
   const rows = packets.map((p, i) => {
-    const played = p.questions.filter((q) => !q.removed);
-    const tu = played.filter((q) => q.qtype === 'tossup').length;
-    const b = played.length - tu;
-    const gone = p.questions.length - played.length;
-    return `<tr><td>${i + 1}</td><td><a href="sets/${encodeURIComponent(t.slug)}/${i + 1}">${escapeHtml(p.label)}</a></td><td>${tu}</td><td>${b}</td>${anyRemoved ? `<td>${gone || ''}</td>` : ''}</tr>`;
+    const tu = p.questions.filter((q) => q.qtype === 'tossup').length;
+    const b = p.questions.length - tu;
+    return `<tr><td>${i + 1}</td><td><a href="sets/${encodeURIComponent(t.slug)}/${i + 1}">${escapeHtml(p.label)}</a></td><td>${tu}</td><td>${b}</td></tr>`;
   }).join('');
   return heading(`View ${escapeHtml(t.name)} here:`)
     + SBData.tournamentSourceHTML(t, packets)
     + '<div class="table-responsive"><table class="table table-hover"><thead><tr><th scope="col">#</th><th scope="col">Packet Name</th><th scope="col"># of Toss-ups</th><th scope="col"># of Bonuses</th>'
-    + (anyRemoved ? '<th scope="col" title="Questions in the packet that are not played: wrong or broken, not science, dated, or a repeat of one played elsewhere">Not played</th>' : '')
     + `</tr></thead><tbody class="table-group-divider">${rows}</tbody></table></div>`;
 }
 
@@ -58,12 +54,11 @@ function packetBody(t, p, n) {
     + SBData.packetSourceHTML(p);
   html += p.questions.map((q, i) => {
     const a = q.answer || {};
-    return `<div class="packet-question${q.removed ? ' packet-question-removed' : ''}">`
+    return '<div class="packet-question">'
       + `<div class="q-text">${escapeHtml(String(q.num || i + 1))}. ${SBData.readoutHTML(q)}</div>`
       + (q.visual ? figures(q) : '')
       + (q.choices ? `<div>${['W', 'X', 'Y', 'Z'].filter((L) => q.choices[L]).map((L) => `${L}) ${SBData.renderMathHTML(q.choices[L])}`).join('<br>')}</div>` : '')
       + `<div>ANSWER: ${SBData.answerLineHTML(SBData.answerDisplayText(q), a.letter, a.accept, a.reject).replace(/^Answer: /, '')}</div>`
-      + (q.removed ? `<div class="removed-note">Not played: ${escapeHtml(q.removed)}</div>` : '')
       + '</div>';
   }).join('<hr>');
   return html;
@@ -106,7 +101,7 @@ function build(outDir) {
     fs.writeFileSync(path.join(dir, 'index.html'), fillTemplate(setTpl, {
       title: `SBReader - ${t.name}`,
       heading: t.name,
-      description: `${t.name}: ${t.count.toLocaleString('en-US')} ${level} Science Bowl questions in ${packets.length} packets, with answers.`,
+      description: `${t.name}: ${packets.reduce((n, p) => n + p.questions.length, 0).toLocaleString('en-US')} ${level} Science Bowl questions in ${packets.length} packets, with answers.`,
       urlPath: `sets/${t.slug}/`,
       data: { set: t.slug },
       body: setBody(t, packets),

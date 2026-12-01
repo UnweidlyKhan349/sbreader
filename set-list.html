@@ -20,7 +20,7 @@
 <meta property="og:url" content="https://sbreader.org/set-list" />
 <meta name="twitter:card" content="summary" />
 <link rel="stylesheet" href="css/bootstrap.min.css?v=8f8173cb2d" />
-<link rel="stylesheet" href="css/style.css?v=1062de270e" />
+<link rel="stylesheet" href="css/style.css?v=d12920e076" />
 <script src="js/site.js?v=c05794b698"></script>
 <link rel="preload" href="data/meta.json" as="fetch" crossorigin />
 <link rel="icon" href="favicon.ico" sizes="32x32" />
@@ -146,7 +146,9 @@
         if (short) level.innerHTML = `<span class="d-none d-sm-inline">${full}</span><span class="d-sm-none">${short}</span>`;
         else level.textContent = full;
         tr.insertCell(-1).textContent = monthYear(t.date);
-        [t.packets, t.tossups, t.bonuses].forEach((n) => { tr.insertCell(-1).textContent = n == null ? '-' : n.toLocaleString(); });
+        // every question the packets have, played or not (meta.json `all`)
+        const all = t.all || t;
+        [all.packets, all.tossups, all.bonuses].forEach((n) => { tr.insertCell(-1).textContent = n == null ? '-' : n.toLocaleString(); });
       });
     }
     function sortBy(key) {

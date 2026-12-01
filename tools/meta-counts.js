@@ -7,7 +7,8 @@
    Frequency List doesn't need the whole bank.
 
    A tournament with questions that aren't played (data/removed/<slug>.json:
-   shown in its set list only) also gets `removed`, how many, and `rv`, the
+   in its set list, never played) also gets `all`, the Set List's packets,
+   toss-ups and bonuses counting every question, `removed`, how many, and `rv`, the
    file's stamp; one with none has neither.
 
      node tools/meta-counts.js            rewrite data/meta.json
@@ -58,9 +59,16 @@ function expectedMeta(meta) {
   const bank = new Map(readBank(meta).map((b) => [b.slug, b.packets]));
   const tournaments = meta.tournaments.map((t) => {
     const out = { ...t, ...countsFor(bank.get(t.slug) || []), v: fileStamp(`data/bank/${t.slug}.json`) };
-    delete out.removed; delete out.rv;
+    delete out.removed; delete out.rv; delete out.all;
     const removed = removedCount(t.slug);
-    if (removed) { out.removed = removed; out.rv = fileStamp(`data/removed/${t.slug}.json`); }
+    if (removed) {
+      out.removed = removed; out.rv = fileStamp(`data/removed/${t.slug}.json`);
+      // What the set list shows: every question the packets have, played
+      // or not (December 1, 2026).
+      const rfile = path.join(ROOT, 'data', 'removed', t.slug + '.json');
+      const all = countsFor((bank.get(t.slug) || []).concat(JSON.parse(fs.readFileSync(rfile, 'utf8'))));
+      out.all = { packets: all.packets, tossups: all.tossups, bonuses: all.bonuses };
+    }
     return out;
   });
   return {
@@ -110,7 +118,7 @@ if (require.main === module) {
   const text = fs.readFileSync(META, 'utf8');
   const meta = JSON.parse(text);
   const next = expectedMeta(meta);
-  const stale = meta.tournaments.filter((t, i) => ['count', 'tossups', 'bonuses', 'packets', 'v', 'removed', 'rv'].some((k) => t[k] !== next.tournaments[i][k]));
+  const stale = meta.tournaments.filter((t, i) => ['count', 'tossups', 'bonuses', 'packets', 'v', 'removed', 'rv'].some((k) => t[k] !== next.tournaments[i][k]) || JSON.stringify(t.all) !== JSON.stringify(next.tournaments[i].all));
   if (meta.bankIndex !== next.bankIndex) stale.push({ slug: 'index.json' });
   if (meta.bankAliases !== next.bankAliases) stale.push({ slug: 'aliases.json' });
   if (meta.totalQuestions !== next.totalQuestions) stale.push({ slug: 'totalQuestions' });
