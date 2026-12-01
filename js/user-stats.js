@@ -1,8 +1,9 @@
 // Shared by stats.html and graphs.html, as on QB Reader's user stats pages:
 // the account's answers and the filter form above the tables and charts
-// (tournaments, a range of rounds, tossups / bonuses, multiplayer /
-// singleplayer, start and end date). Until November 29, 2026 the form had a
-// level menu and a set name box instead of the tournaments and rounds. Tossups and bonuses are on one page, since Science Bowl
+// (tournaments, tossups / bonuses, multiplayer / singleplayer, start and end
+// date). Until November 29, 2026 the form had a level menu and a set name
+// box instead of the tournaments; it had a round slider from then until
+// December 1, 2026. Tossups and bonuses are on one page, since Science Bowl
 // scores them alike here; the two switches show either alone. (An old
 // link's ?type=bonus or ?type=tossup opens with just that type on.)
 //
@@ -16,9 +17,6 @@
   const page = /graphs/.test(location.pathname) ? 'graphs' : 'stats';
   let all = null; // every answer, normalized
   let onData = null;
-  let roundSlider = null;
-  let roundTop = 1; // the slider's highest round
-  let rounds = null; // [lo, hi], or null for every round
 
   // The links across the top: this page's is the active one.
   function markNav() {
@@ -38,8 +36,6 @@
       tossups: $('include-tossups').checked,
       bonuses: $('include-bonuses').checked,
       tournaments: pickedTournaments(),
-      rounds: rounds || undefined,
-      roundsAll: !rounds,
       mp: $('include-multiplayer').checked,
       solo: $('include-singleplayer').checked,
       start: $('start-date').value,
@@ -48,16 +44,6 @@
   }
   function apply() {
     if (all && onData) onData(core.filterAnswers(all, filters()), all);
-  }
-
-  // The round slider's top is the highest round of the tournaments picked
-  // (of every tournament when none is), as in the Database.
-  function syncRoundMax() {
-    if (!roundSlider) return;
-    const slugs = new Set((SBData.meta.tournaments || []).filter((t) => pickedTournaments().includes(t.name)).map((t) => t.slug));
-    roundTop = SBData.maxRoundFor(slugs);
-    const moved = roundSlider.setMax(roundTop);
-    if (moved) rounds = moved[0] === 1 && moved[1] === roundTop ? null : moved;
   }
 
   async function load(user) {
@@ -84,21 +70,6 @@
       all = rows.map((r) => core.normalizeAnswer({ ...r, level: levelOf.get(r.tournament) || null }));
       $('statsError').hidden = true;
       apply();
-      // Each answer's round, from its question: only the tournaments you
-      // have answers in are downloaded. (Until they arrive, and for a
-      // question no longer in the bank, the round isn't known: such an
-      // answer counts while the slider spans every round.)
-      const ids = [...new Set(rows.map((r) => r.question_id).filter((x) => x != null))];
-      if (ids.length) {
-        SBData.loadIds(ids).then(() => SBData.loadAliases()).then((aliases) => {
-          all.forEach((r) => {
-            const q = SBData.byId && (SBData.byId.get(r.question_id) || SBData.byId.get((aliases || {})[r.question_id]));
-            if (q && typeof q.round === 'number') r.round = q.round;
-          });
-          syncRoundMax();
-          apply();
-        }).catch(() => {});
-      }
     } catch (err) {
       $('statsError').textContent = 'Could not load your stats: ' + SBAccount.friendlyError(err);
       $('statsError').hidden = false;
@@ -112,15 +83,7 @@
     if (preset === 'tossup') $('include-bonuses').checked = false;
     SBData.enhanceMultiSelect($('tournaments'), { noun: 'tournament' });
     $('form').addEventListener('submit', (e) => { e.preventDefault(); apply(); });
-    $('tournaments').addEventListener('change', () => { syncRoundMax(); apply(); });
-    SBData.loadMeta().then(() => {
-      roundTop = SBData.maxRoundFor(null);
-      roundSlider = SBData.wireRoundRangeSlider({
-        minInput: $('roundMin'), maxInput: $('roundMax'), fillEl: $('roundSliderFill'), labelEl: $('roundRangeLabel'),
-        maxRound: roundTop,
-        onChange: (lo, hi) => { rounds = lo === 1 && hi === roundTop ? null : [lo, hi]; apply(); },
-      });
-    }).catch(() => {});
+    $('tournaments').addEventListener('change', apply);
     ['include-tossups', 'include-bonuses', 'include-multiplayer', 'include-singleplayer', 'start-date', 'end-date'].forEach((id) => $(id).addEventListener('change', apply));
     let shownFor;
     const show = (u) => {

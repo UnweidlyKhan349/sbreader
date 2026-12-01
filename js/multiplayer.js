@@ -626,12 +626,13 @@
       }, { passive: true, capture: true });
     }
     const heard = (p.correct || 0) + (p.incorrect || 0) + (p.negs || 0);
-    const pill = (v) => `<span class="float-end badge rounded-pill bg-secondary">${escapeHtml(String(v))}</span>`;
-    const plain = (v) => `<span class="float-end">${escapeHtml(String(v))}</span>`;
+    // As QB Reader's: each row a flex line, its number centred on the label.
+    const pill = (v) => `<span class="badge rounded-pill bg-secondary">${escapeHtml(String(v))}</span>`;
+    const plain = (v) => `<span>${escapeHtml(String(v))}</span>`;
     playerPopover.querySelector('.popover-header').textContent = p.name;
     playerPopover.querySelector('.popover-body').innerHTML = '<ul class="list-group list-group-flush">' + [
       ['Points', pill(p.score)], ['Correct', pill(p.correct || 0)], ['Incorrect', pill(p.incorrect || 0)], ['Negs', pill(p.negs || 0)], ['Accuracy', plain(heard ? Math.round((100 * (p.correct || 0)) / heard) + '%' : '-')], ['Celerity', plain((p.celN ? 1 - p.celSum / p.celN : 0).toFixed(3))],
-    ].concat(p.offline ? [] : [['Ping', plain(pingText(p))]]).map(([k, v]) => `<li class="list-group-item"><span>${k}</span>${v}</li>`).join('') + '</ul>';
+    ].concat(p.offline ? [] : [['Ping', plain(pingText(p))]]).map(([k, v]) => `<li class="list-group-item d-flex justify-content-between align-items-center"><span>${k}</span>${v}</li>`).join('') + '</ul>';
     clearTimeout(popoverHideTimer);
     const appearing = playerPopover.hidden || !playerPopover.classList.contains('show');
     playerPopover.hidden = false;

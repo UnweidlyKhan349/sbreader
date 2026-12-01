@@ -95,12 +95,10 @@
     const played = days.length;
     if ($('filter').checked) days = days.filter((d) => d.count >= 5);
     const note = $('graphNote');
-    note.hidden = days.length > 0;
-    if (!days.length) {
-      note.textContent = played
-        ? 'No day has 5 or more questions yet. Turn off "Exclude days with fewer than 5 data points" to see them all.'
-        : `Nothing to plot yet. Questions you answer in Play and Multiplayer while logged in show up here.`;
-    }
+    // Nothing answered yet gets a line; days filtered out don't (their
+    // two sentences were removed on December 1, 2026).
+    note.hidden = played > 0;
+    if (!played) note.textContent = 'Nothing to plot yet. Questions you answer in Play and Multiplayer while logged in show up here.';
     const xs = days.map((d) => timeOf(d.key));
     const cumulative = $('cumulative').checked;
     const line = (label, color, values) => ({
