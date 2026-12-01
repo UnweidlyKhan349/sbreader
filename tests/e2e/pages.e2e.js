@@ -4,7 +4,7 @@ const test = require('node:test');
 const assert = require('node:assert');
 const { chromium, startServer, newContext } = require('./helpers');
 
-const PAGES = ['', 'about', 'tips', 'solo', 'multiplayer', 'database', 'database?answer=mitochondria', 'set-list', 'set?set=lost-3-hs', 'packet?set=lost-3-ms&packet=10', 'frequency-list', 'frequency-list?subject=bio', 'login', 'signup', 'forgot-password', 'account', 'stats', 'graphs', 'stars', 'edit-profile', 'edit-password', 'offline'];
+const PAGES = ['', 'about', 'tips', 'solo', 'multiplayer', 'database', 'database?answer=mitochondria', 'set-list', 'set?set=lost-3-hs', 'packet?set=lost-3-ms&packet=10', 'frequency-list', 'frequency-list-biology', 'login', 'signup', 'forgot-password', 'account', 'stats', 'graphs', 'stars', 'edit-profile', 'edit-password', 'offline'];
 
 let server; let browser;
 test.before(async () => { server = await startServer(); browser = await chromium.launch(); });
@@ -125,7 +125,7 @@ test('phone layouts: the Set List fits, the frequency list heading and Play stat
   await page.goto(server.url + 'set-list', { waitUntil: 'networkidle' });
   await page.waitForSelector('#set-metadata-list tr');
   assert.strictEqual(await page.evaluate(() => { const t = document.querySelector('.table-responsive'); return t.scrollWidth <= t.clientWidth; }), true, 'the Set List has no sideways scroll at 360 px');
-  await page.goto(server.url + 'frequency-list?subject=bio', { waitUntil: 'networkidle' });
+  await page.goto(server.url + 'frequency-list-biology', { waitUntil: 'networkidle' });
   await page.waitForSelector('#frequency-list tr', { timeout: 30000 });
   assert.ok(await page.evaluate(() => document.getElementById('freqTitle').getBoundingClientRect().width > 0.8 * document.getElementById('freqPage').clientWidth), 'the heading is not squeezed beside the back link');
   await page.goto(server.url + 'multiplayer', { waitUntil: 'networkidle' });

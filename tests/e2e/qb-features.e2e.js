@@ -221,21 +221,27 @@ test('Set and packet pages link their sources; packet questions have no tag line
   assert.doesNotMatch(text, /Download packet|<Physics|Report/);
   const bankFiles = [];
   ctx.on('request', (r) => { if (/\/data\/bank\//.test(r.url())) bankFiles.push(r.url()); });
-  const freq = await openPage(ctx, server.url + 'frequency-list?subject=bio');
+  // The index links each subject's own page.
+  const freq = await openPage(ctx, server.url + 'frequency-list');
+  await freq.waitForSelector('#freqPage .list-group-item a', { timeout: 30000 });
+  assert.strictEqual(await freq.locator('#freqPage a', { hasText: 'Biology' }).getAttribute('href'), 'frequency-list-biology');
+  await freq.locator('#freqPage a', { hasText: 'Biology' }).click();
+  await freq.waitForURL(/\/frequency-list-biology$/);
   await freq.waitForSelector('#frequency-list tr', { timeout: 30000 });
-  // The lists come from data/frequency.json, not the whole bank.
+  // The list is in the page, built ahead of time: no bank file is downloaded.
   assert.deepStrictEqual(bankFiles, [], 'the frequency list downloads no bank files');
+  assert.strictEqual(await freq.title(), 'SBReader - Frequency List - Biology');
   // Just the top 50: no downloads, round, limit, type or year pickers.
   const page = await freq.locator('#freqPage').innerText();
   assert.doesNotMatch(page, /Download this page|Choose a round|Choose a limit|Choose a question type|Year range/);
   assert.strictEqual(await freq.locator('#freqPage input, #freqPage select').count(), 0);
   assert.strictEqual(await freq.locator('#frequency-list tr').count(), 50);
   assert.match(await freq.locator('#freqTitle').innerText(), /^The 50 most frequent answers in Biology questions:$/);
-  // An old link's filters are ignored.
-  await freq.goto(server.url + 'frequency-list?subject=bio&limit=7&type=bonus', { waitUntil: 'networkidle' });
+  // An old ?subject= link opens the subject's page; its filters are dropped.
+  await freq.goto(server.url + 'frequency-list?subject=bio&limit=7&type=bonus');
+  await freq.waitForURL(/\/frequency-list-biology$/);
   await freq.waitForSelector('#frequency-list tr', { timeout: 30000 });
   assert.strictEqual(await freq.locator('#frequency-list tr').count(), 50);
-  assert.strictEqual(await freq.evaluate(() => location.search), '?subject=bio');
   assert.deepStrictEqual([...set.errors, ...packet.errors, ...freq.errors], []);
   await ctx.close();
 });

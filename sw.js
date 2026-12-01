@@ -41,6 +41,8 @@ const CACHE = 'sbreader-v1';
 // site links them (GitHub Pages serves "solo" from solo.html).
 // tests/sw.test.js checks this against the pages in the repository.
 const PAGES = ['./', 'solo', 'multiplayer', 'database', 'set-list', 'set', 'packet', 'frequency-list',
+  'frequency-list-biology', 'frequency-list-chemistry', 'frequency-list-earth-and-space', 'frequency-list-energy',
+  'frequency-list-math', 'frequency-list-physics',
   'stars', 'stats', 'graphs', 'tips', 'about', 'account', 'login', 'signup', 'forgot-password',
   'edit-password', 'edit-profile', 'offline'];
 // Waited for before a cached copy stands in for a slow network.

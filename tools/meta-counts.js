@@ -128,13 +128,19 @@ if (require.main === module) {
   const freq = fs.existsSync(FREQUENCY) ? fs.readFileSync(FREQUENCY, 'utf8') : '';
   const nextFreq = expectedFrequency(next);
   if (freq !== nextFreq) stale.push({ slug: 'data/frequency.json' });
+  // Each subject's page (frequency-list-biology.html, …), from frequency.json.
+  const freqPages = require('./build-frequency-pages.js');
+  const pageStale = (pages) => Object.keys(pages).filter((f) => { const p = path.join(ROOT, f); return !fs.existsSync(p) || fs.readFileSync(p, 'utf8') !== pages[f]; });
   if (process.argv.includes('--check')) {
+    pageStale(freqPages.expectedPages()).forEach((f) => stale.push({ slug: f }));
     if (stale.length) { console.error('Out of date:', stale.map((t) => t.slug).join(', ')); process.exit(1); }
     console.log('meta.json counts, the home page and the frequency lists are up to date.');
   } else {
     fs.writeFileSync(META, pyJson(next) + (text.endsWith('\n') ? '\n' : ''));
     fs.writeFileSync(HOME, nextHome);
     fs.writeFileSync(FREQUENCY, nextFreq);
+    const pages = freqPages.expectedPages();
+    pageStale(pages).forEach((f) => { stale.push({ slug: f }); fs.writeFileSync(path.join(ROOT, f), pages[f]); });
     console.log(`Updated ${stale.length} item(s): ${stale.map((t) => t.slug).join(', ') || 'none'}.`);
   }
 }

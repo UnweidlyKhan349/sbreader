@@ -378,6 +378,17 @@ test('data/frequency.json holds each subject\'s current frequency list (node too
   for (const list of Object.values(lists)) assert.strictEqual(list.length, 50);
 });
 
+test('each subject\'s frequency-list page holds its current list (node tools/meta-counts.js)', () => {
+  const fs = require('fs');
+  const { expectedPages } = require('../tools/build-frequency-pages.js');
+  const pages = expectedPages();
+  assert.strictEqual(Object.keys(pages).length, 6);
+  for (const [f, html] of Object.entries(pages)) {
+    assert.strictEqual(fs.readFileSync(require('path').join(ROOT, f), 'utf8'), html, f + ' is out of date');
+    assert.strictEqual((html.match(/<tr><td>/g) || []).length, 50, f);
+  }
+});
+
 test("a frequency list's counts are what its Database links find", () => {
   const { SBData } = globalThis;
   const { questions } = loadCorpus();
