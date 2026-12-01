@@ -62,7 +62,8 @@ test('a name is a describing word then a noun, never a person or an adjective as
   const first = new Set(FIRST.map((w) => w.word.toLowerCase()));
   const second = new Set(SECOND.map((w) => w.word.toLowerCase()));
   for (const w of ['phreatic', 'alluvial', 'katabatic', 'casparian']) assert.ok(first.has(w), w);
-  for (const w of ['zero', 'chicken', 'ampere', 'henyey', 'kozai', 'greatest']) assert.ok(!first.has(w), w);
+  for (const w of ['zero', 'chicken', 'ampere', 'henyey', 'kozai', 'greatest', 'cross', 'common', 'open', 'red', 'total']) assert.ok(!first.has(w), w);
+  assert.ok(first.has('gravitational'));
   for (const w of ['ventifact', 'tholins', 'drumlin']) assert.ok(second.has(w), w);
   for (const w of ['isopycnal', 'equipotential', 'points', 'body', 'mass', 'line', 'zone', 'flow']) assert.ok(!second.has(w), w);
 });

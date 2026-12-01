@@ -129,25 +129,22 @@
   })();
   // A name is [describing word]-[noun], and both have to read that way on
   // their own: "phreatic-ventifact", not "zero-isopycnal" (December 1, 2026).
-  // So the first word is taken only from these, the adjectives and the
-  // nouns that naturally describe another ("barchan dune", "subduction
-  // zone"); a person's name (Ampere, Henyey), a word that only works inside
-  // its own term ("Chicken", "Greatest", "Zero") and pieces of a word stay out.
-  const DESCRIBING = new Set(`amphoteric band beta boiling bottleneck brine casparian cell cepheid columnar common ion crystal field
-    cyclic cyclotron directional disruptive fluid mosaic founder freezing protein receptor geostrophic free hard soft acid base hot
-    hydrostatic inert infrared inner core isostatic junction lanthanide meso metal organic molecular orbital nuclear magnetic orographic
-    outer oxbow parallel pentose phosphate photoelectric polar exponential quantum tyrosine recessive relativistic sonic stabilizing
-    thermal thermohaline tidal total internal turbidity ultraviolet displacement angular normal reverse strike slip oblique dip thrust
-    megathrust karst pyroclastic shield cinder plinian phreatic alluvial kettle terminal lateral medial barchan parabolic star barchanoid
-    transverse longitudinal banded iron vesicular porphyritic discontinuous continuous western eastern inferior superior plasma metallic
-    ejecta lunar open globular zombie black gravitational solar bow shock coronal asymptotic giant red blue helium proton triple eclipsing
-    spectroscopic visual contact luminous white neutron event accretion elliptical lenticular spiral flocculent barred active galactic
-    planetary emission dark brown cosmic microwave background inflation monopole heat vacuum retrograde sidereal synodic neap spring
-    annular ring zodiacal ozone jet stream katabatic chinook foehn urban island sea land squall storm enhanced adiabatic dry wet
-    environmental dew absolute conditional neutral relative occluded stationary warm cold antarctic amphidromic emerging submerging
-    longshore barrier baymouth continental submarine abyssal subduction transform divergent convergent rift ocean volcanic mantle
-    specific clastic chemical biogenic cross graded ripple mud fossil radiometric index metamorphic burial regional accretionary partial
-    flux decompression pressure crystalloblastic dissolution exfoliation hummocky equilibrium boundary saros`.split(/\s+/));
+  // So the first word is taken only from these: adjectives and nouns that
+  // naturally describe another ("barchan dune", "subduction zone"), and
+  // that are terms of their own ("gravitational", "phreatic"), not plain
+  // words ("cross", "common", "open", "red"); a person's name (Ampere,
+  // Henyey), a word that only works inside its own term ("Chicken",
+  // "Greatest", "Zero") and pieces of a word stay out.
+  const DESCRIBING = new Set(`amphoteric bottleneck brine casparian cepheid columnar cyclotron disruptive geostrophic hydrostatic
+    inert infrared isostatic lanthanide meso molecular nuclear magnetic orographic orbital oxbow pentose photoelectric quantum tyrosine
+    recessive relativistic sonic stabilizing thermal thermohaline tidal turbidity ultraviolet angular oblique thrust megathrust karst
+    pyroclastic cinder plinian phreatic alluvial kettle barchan parabolic barchanoid transverse longitudinal banded vesicular
+    porphyritic discontinuous metallic ejecta lunar globular zombie gravitational solar coronal asymptotic helium eclipsing
+    spectroscopic luminous neutron accretion elliptical lenticular spiral flocculent barred galactic planetary cosmic microwave
+    inflation monopole vacuum retrograde sidereal synodic neap annular zodiacal ozone katabatic chinook foehn squall adiabatic
+    occluded antarctic amphidromic longshore baymouth continental submarine abyssal subduction transform divergent convergent rift
+    volcanic clastic biogenic graded ripple radiometric metamorphic accretionary decompression crystalloblastic dissolution
+    exfoliation hummocky saros fluid plasma`.split(/\s+/));
   // The noun is a term of its own that names something particular (a
   // ventifact, graupel, a syzygy), never a word that could sit in any
   // sentence ("points", "body", "line", "zone"; December 1, 2026), nor an
