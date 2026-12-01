@@ -405,11 +405,10 @@
     }
   }
 
-  // A blank submission renders as the literal word (blank), with no quote
-  // marks (they'd wrongly imply the player typed the word "(blank)"); a
-  // real submission still renders quoted.
+  // A real submission renders quoted; a blank one as nothing (it read
+  // "(blank)" until December 1, 2026).
   function formatUserAnswer(text) {
-    return text ? `"${escapeHtml(text)}"` : '(blank)';
+    return text ? `"${escapeHtml(text)}"` : '';
   }
   function sanitizeQuestion(q) {
     return {
@@ -747,7 +746,7 @@
     // White text on both (QB Reader uses dark text on the green one).
     const cls = correct ? 'badge text-white bg-success' : 'badge text-white bg-danger';
     li.querySelector('.badge').className = cls;
-    li.querySelector('.live-answer').textContent = userText ? userText : '(blank)';
+    li.querySelector('.live-answer').textContent = userText || '';
     const second = document.createElement('span');
     second.className = cls + ' ms-1';
     second.textContent = correct ? 'Correct' : 'Incorrect';
@@ -770,7 +769,7 @@
     const cls = a.correct ? 'badge text-white bg-success' : 'badge text-white bg-danger';
     li.innerHTML = `<span class="${cls}">${buzzLabel(!!a.early)}</span> <b></b> <span class="live-answer"></span><span class="${cls} ms-1">${a.correct ? 'Correct' : 'Incorrect'}</span>`;
     li.querySelector('b').textContent = a.playerName || '?';
-    li.querySelector('.live-answer').textContent = a.userText ? a.userText : '(blank)';
+    li.querySelector('.live-answer').textContent = a.userText || '';
     if (!a.correct && a.close) {
       const hint = document.createElement('span');
       hint.className = 'close-hint ms-2';
@@ -905,7 +904,7 @@
     document.getElementById('mpQuestionPanel').classList.toggle('mp-lobby-compact', game.phase === 'lobby');
     const info = document.getElementById('mpQuestionInfo');
     if (game.question && game.phase === 'reveal' && game.lastRevealData) SBPlay.linkQuestionInfo(info, game.question, game.lastRevealData.sourceUrl || null, labelOpts());
-    else info.textContent = game.question && game.phase !== 'lobby' ? SBData.sourceLabelFor(game.question, ' ', labelOpts()) : '';
+    else info.textContent = game.question && game.phase !== 'lobby' ? SBPlay.questionInfoLabel(game.question, labelOpts()) : '';
     document.getElementById('mpTimer').classList.toggle('d-none', !roomSetting('timer', true));
 
     revealBox.style.display = 'none';
@@ -974,9 +973,11 @@
 
   // Anyone who buzzed and was graded this question can override their own
   // answer once it's revealed, until someone's been overridden to correct
-  // (see hostOverrideLastGrade, SBMpRules.canOverrideOwn). The link sits on
-  // the same line as your buzz ("Buzz Henry … Incorrect"), at the right, as
-  // Play puts it beside the grade.
+  // (see hostOverrideLastGrade, SBMpRules.canOverrideOwn), room owner or
+  // not. It's QB Reader's blue Toggle Correct badge (which QB Reader gives
+  // only a private room's owner), at the end of your buzz's line ("Buzz
+  // Henry … Incorrect Toggle Correct"); until December 1, 2026 it was an
+  // "I was right" / "I was wrong" link at the line's right.
   function renderOverrideLinkSoon() { setTimeout(renderOverrideLink, 0); }
   function renderOverrideLink() {
     const overrideBtn = document.getElementById('mpOverrideBtn');
@@ -990,8 +991,7 @@
     const ans = document.querySelector('#mpRevealBox .ans-line');
     if (ans && window.SBReports && q) ans.prepend(SBPlay.answerReportLink(q));
     if (!SBMpRules.canOverrideOwn(game.attempts, myState.myId, game.overrideLocked)) return;
-    const mine = game.attempts.filter((x) => x.playerId === myState.myId).pop();
-    const label = mine && mine.correct ? 'I was wrong' : 'I was right';
+    const label = 'Toggle Correct';
     const myLine = [...historyEl().querySelectorAll('li[data-buzz-player]')]
       .find((x) => x.dataset.buzzPlayer === myState.myId && x.dataset.buzzQ === String(game.index));
     if (!myLine) {
@@ -1001,7 +1001,7 @@
     }
     const link = document.createElement('a');
     link.href = '#';
-    link.className = 'btn btn-link p-0 float-end mp-inline-override';
+    link.className = 'badge text-light bg-primary clickable mp-inline-override';
     link.title = 'Shortcut: q';
     link.textContent = label;
     link.addEventListener('click', (e) => { e.preventDefault(); link.blur(); doOverride(); });
@@ -1024,8 +1024,8 @@
       if (!line || line.querySelector('.mp-past-override')) return;
       const link = document.createElement('a');
       link.href = '#';
-      link.className = 'btn btn-link p-0 float-end mp-past-override';
-      link.textContent = mine.correct ? 'I was wrong' : 'I was right';
+      link.className = 'badge text-light bg-primary clickable mp-past-override';
+      link.textContent = 'Toggle Correct';
       link.addEventListener('click', (e) => {
         e.preventDefault(); link.blur();
         if (myState.role === 'host') hostOverridePast(myState.myId, entry.idx);

@@ -374,7 +374,7 @@
     setNextButtonMode('skip');
     setBuzzEnabled(true);
     document.getElementById('pauseBtn').disabled = false;
-    document.getElementById('questionInfo').textContent = SBData.sourceLabelFor(q, ' ');
+    document.getElementById('questionInfo').textContent = SBPlay.questionInfoLabel(q);
 
     const qDisplay = document.getElementById('qDisplay');
     // Read out as a moderator would: "TOSS-UP Physics Short Answer ...".
@@ -454,7 +454,7 @@
     li.className = 'answer-line';
     li.dataset.serial = String(runtime.serial);
     li.innerHTML = '<span class="badge text-white"></span> <span class="user-answer"></span>';
-    li.querySelector('.user-answer').textContent = userText.trim() ? userText : '(blank)';
+    li.querySelector('.user-answer').textContent = userText.trim() ? userText : '';
     paintAnswerLine(li, correct, close);
     document.getElementById('questionLog').prepend(li);
   }
@@ -612,13 +612,13 @@
     box.style.display = 'block';
     SBPlay.headerStar(document.getElementById('qDisplay'), q.id, () => SBPlay.repaintStars(document.getElementById('questionLog'), q.id));
 
-    // "I was wrong" undoes a Correct; "I was right" undoes an Incorrect.
+    // Toggle Correct (QB Reader's badge; "I was wrong" / "I was right"
+    // links until December 1, 2026) flips the grade either way.
     const override = document.getElementById('overrideBtn');
     const line = outcome && outcome.attempted ? lastAnswerLine() : null;
     if (line) {
       paintAnswerLine(line, outcome.correct, outcome.close);
-      override.textContent = outcome.correct ? 'I was wrong' : 'I was right';
-      // On the same line as "Correct neptune", at the right.
+      // On the same line as "Correct neptune", after it.
       line.appendChild(override);
       override.classList.remove('d-none');
     } else {
@@ -680,9 +680,10 @@
     if (!line || line.querySelector('.past-override')) return;
     const link = document.createElement('a');
     link.href = '#';
-    link.className = 'btn btn-link p-0 float-end past-override';
+    link.className = 'badge text-light bg-primary clickable past-override';
     link.setAttribute('role', 'button');
-    const paint = () => { link.textContent = o.correct ? 'I was wrong' : 'I was right'; paintAnswerLine(line, o.correct, o.close); };
+    link.textContent = 'Toggle Correct';
+    const paint = () => { paintAnswerLine(line, o.correct, o.close); };
     link.addEventListener('click', (e) => { e.preventDefault(); link.blur(); flipOutcome(o); paint(); });
     paint();
     line.appendChild(link);

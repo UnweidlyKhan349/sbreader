@@ -33,7 +33,7 @@ test('a player name fits and a room name is already clean', () => {
   const rand = seeded(2);
   for (let i = 0; i < 2000; i++) {
     const name = playerName(rand);
-    assert.match(name, /^[A-Z][A-Za-z']* [A-Z][A-Za-z']*$/);
+    assert.match(name, /^[a-z]+-[a-z]+$/);
     const room = roomName(rand);
     assert.match(room, /^[a-z]+-[a-z]+$/);
     assert.strictEqual(cleanRoomName(room), room);
@@ -54,4 +54,15 @@ test('a term\'s last word is a noun and the words before it describe', () => {
   for (const w of ['Casparian', 'Okazaki', 'Thermal', 'Hot', 'Ampere', 'Amphoteric']) assert.ok(role(w).first && !role(w).second, w);
   for (const w of ['Strip', 'Tholins', 'Jupiter', 'Fragments', 'Center', 'Mass', 'Apoptosis']) assert.ok(role(w).second, w);
   assert.ok(role('Spiral').first && role('Spiral').second); // "Spiral galaxy", "Ekman spiral"
+});
+
+// December 1, 2026: a name reads [describing word]-[noun] ("phreatic-ventifact");
+// "zero-isopycnal" (no describing word, no noun) can't come up.
+test('a name is a describing word then a noun, never a person or an adjective as the noun', () => {
+  const first = new Set(FIRST.map((w) => w.word.toLowerCase()));
+  const second = new Set(SECOND.map((w) => w.word.toLowerCase()));
+  for (const w of ['phreatic', 'alluvial', 'katabatic', 'casparian']) assert.ok(first.has(w), w);
+  for (const w of ['zero', 'chicken', 'ampere', 'henyey', 'kozai', 'greatest']) assert.ok(!first.has(w), w);
+  for (const w of ['ventifact', 'tholins', 'drumlin']) assert.ok(second.has(w), w);
+  for (const w of ['isopycnal', 'equipotential']) assert.ok(!second.has(w), w);
 });

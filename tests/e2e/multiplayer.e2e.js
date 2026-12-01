@@ -69,7 +69,7 @@ test('a wrong answer can be overridden, and taken back, on the buzz line', async
   const st = await statsOf(a, gName);
   assert.deepStrictEqual([st.Correct, st.Negs, st.Incorrect], ['1', '0', '0']);
   await a.keyboard.press('Escape');
-  assert.strictEqual(await g.locator('#mpHistory .mp-inline-override').innerText(), 'I was wrong');
+  assert.strictEqual(await g.locator('#mpHistory .mp-inline-override').innerText(), 'Toggle Correct');
   await g.locator('#mpHistory .mp-inline-override').click(); await g.waitForTimeout(1000);
   assert.strictEqual(await badges(a), 'red red');
   await ctx.close();
@@ -107,7 +107,7 @@ test('"I was right" after someone else was marked correct takes the question fro
   const scores = (p) => p.$$eval('.mp-player-row:visible', (rows) => rows.map((x) => x.textContent.replace(/Votekick/g, ' ').replace(/\s+/g, ' ').trim()).sort().join(' | '));
   assert.strictEqual(await badges(g), 'green red', 'newest first: the key, then the wrong interrupt');
   // The guest says they were right: their line turns green, the other's red.
-  assert.strictEqual(await g.locator('#mpHistory .mp-inline-override').innerText(), 'I was right');
+  assert.strictEqual(await g.locator('#mpHistory .mp-inline-override').innerText(), 'Toggle Correct');
   await g.locator('#mpHistory .mp-inline-override').click(); await g.waitForTimeout(1000);
   for (const p of [a, g]) assert.strictEqual(await badges(p), 'red green');
   assert.doesNotMatch(await a.locator('#mpHistory').innerText(), /was marked/, 'no line for it');
@@ -115,7 +115,7 @@ test('"I was right" after someone else was marked correct takes the question fro
   assert.match(await scores(a), / 0 \| .* 4$/, 'the guest has the 4 points, the other player none');
   // The other player can still say they were right (no lock); here the
   // guest takes it back instead, which restores both.
-  assert.strictEqual(await a.locator('#mpHistory .mp-inline-override').innerText(), 'I was right');
+  assert.strictEqual(await a.locator('#mpHistory .mp-inline-override').innerText(), 'Toggle Correct');
   await g.locator('#mpHistory .mp-inline-override').click(); await g.waitForTimeout(1000);
   for (const p of [a, g]) assert.strictEqual(await badges(p), 'green red');
   // The guest flipped twice: one line, rewritten.

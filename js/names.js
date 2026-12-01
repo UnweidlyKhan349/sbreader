@@ -1,5 +1,6 @@
-/* SB Reader - random names for a new room ("casparian-tholins", the lobby's
-   placeholder) and for a first-time player ("Casparian Tholins").
+/* SB Reader - random names for a new room ("phreatic-ventifact", the lobby's
+   placeholder) and for a first-time player (the same form; until December 1,
+   2026 a player's was "Casparian Tholins").
 
    The words come from the club's word bank of Science Bowl terms: the
    "SciBowl stock" and "ESS only" lists (the USESO rocks and minerals list is
@@ -126,8 +127,31 @@
     });
     return [...found.values()];
   })();
-  const FIRST = WORDS.filter((w) => w.first);
-  const SECOND = WORDS.filter((w) => w.second);
+  // A name is [describing word]-[noun], and both have to read that way on
+  // their own: "phreatic-ventifact", not "zero-isopycnal" (December 1, 2026).
+  // So the first word is taken only from these, the adjectives and the
+  // nouns that naturally describe another ("barchan dune", "subduction
+  // zone"); a person's name (Ampere, Henyey), a word that only works inside
+  // its own term ("Chicken", "Greatest", "Zero") and pieces of a word stay out.
+  const DESCRIBING = new Set(`amphoteric band beta boiling bottleneck brine casparian cell cepheid columnar common ion crystal field
+    cyclic cyclotron directional disruptive fluid mosaic founder freezing protein receptor geostrophic free hard soft acid base hot
+    hydrostatic inert infrared inner core isostatic junction lanthanide meso metal organic molecular orbital nuclear magnetic orographic
+    outer oxbow parallel pentose phosphate photoelectric polar exponential quantum tyrosine recessive relativistic sonic stabilizing
+    thermal thermohaline tidal total internal turbidity ultraviolet displacement angular normal reverse strike slip oblique dip thrust
+    megathrust karst pyroclastic shield cinder plinian phreatic alluvial kettle terminal lateral medial barchan parabolic star barchanoid
+    transverse longitudinal banded iron vesicular porphyritic discontinuous continuous western eastern inferior superior plasma metallic
+    ejecta lunar open globular zombie black gravitational solar bow shock coronal asymptotic giant red blue helium proton triple eclipsing
+    spectroscopic visual contact luminous white neutron event accretion elliptical lenticular spiral flocculent barred active galactic
+    planetary emission dark brown cosmic microwave background inflation monopole heat vacuum retrograde sidereal synodic neap spring
+    annular ring zodiacal ozone jet stream katabatic chinook foehn urban island sea land squall storm enhanced adiabatic dry wet
+    environmental dew absolute conditional neutral relative occluded stationary warm cold antarctic amphidromic emerging submerging
+    longshore barrier baymouth continental submarine abyssal subduction transform divergent convergent rift ocean volcanic mantle
+    specific clastic chemical biogenic cross graded ripple mud fossil radiometric index metamorphic burial regional accretionary partial
+    flux decompression pressure crystalloblastic dissolution exfoliation hummocky equilibrium boundary saros`.split(/\s+/));
+  // Second words that aren't nouns.
+  const NOT_NOUN = new Set(['equipotential', 'isopycnal']);
+  const FIRST = WORDS.filter((w) => w.first && DESCRIBING.has(w.word.toLowerCase()));
+  const SECOND = WORDS.filter((w) => w.second && !NOT_NOUN.has(w.word.toLowerCase()));
   const MAX_NAME = 24; // SBMpRules.LIMITS.name
 
   // A describing word and a noun from different terms, as shown
@@ -143,9 +167,10 @@
       return [a.word, b.word];
     }
   }
-  function playerName(rand) { return randomPair(rand).join(' '); }
-  // Lower case with dashes, letters only ("o'keefe" loses its apostrophe).
+  // Lower case with a dash, letters only, for a room and (as QB Reader's
+  // are) for a player: "phreatic-ventifact".
   function roomName(rand) { return randomPair(rand).join('-').toLowerCase().replace(/[^a-z-]/g, ''); }
+  function playerName(rand) { return roomName(rand); }
 
   global.SBNames = { TERMS, WORDS, FIRST, SECOND, MAX_NAME, randomPair, playerName, roomName };
 })(typeof window !== 'undefined' ? window : globalThis);

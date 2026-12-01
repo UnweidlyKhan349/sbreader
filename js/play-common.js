@@ -197,8 +197,14 @@
   // "AVES 2 RR 3 Toss-up 12" above the question ("... of 25" in a set). Once the question is over it links
   // to the packet (underlined, in the text colour) when there is one.
   // opts: SBData.sourceLabelFor's ({ ofPacket }).
+  // The set, packet and question are set apart with dots ("Mira Loma
+  // Question Database · Science Bowl School Year 2010-11 Question Set 1 ·
+  // Toss-up 12"; spaces only until December 1, 2026, when a long set and
+  // packet name ran together).
+  const INFO_SEP = ' · ';
+  function questionInfoLabel(q, opts) { return SBData.sourceLabelFor(q, INFO_SEP, opts); }
   function linkQuestionInfo(el, q, url, opts) {
-    const label = SBData.sourceLabelFor(q, ' ', opts);
+    const label = questionInfoLabel(q, opts);
     if (/^https?:\/\//i.test(url || '')) {
       el.innerHTML = `<a class="question-info-link" href="${escapeHtml(url)}" target="_blank" rel="noopener" title="Open the packet">${escapeHtml(label)}</a>`;
     } else {
@@ -303,7 +309,7 @@
   }
 
   window.SBPlay = {
-    subjectButtons, packetSelect, historyCard, linkQuestionInfo, toggleLatest, starLatest, repaintStars, headerStar, answerReportLink, releaseQuestionSelection, typingIn,
+    subjectButtons, packetSelect, historyCard, linkQuestionInfo, questionInfoLabel, toggleLatest, starLatest, repaintStars, headerStar, answerReportLink, releaseQuestionSelection, typingIn,
     packetsOf, parsePacketNumbers,
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = window.SBPlay;

@@ -370,7 +370,7 @@ test('an answer on an earlier question can be claimed later: I was right on its 
   const before = Number(await scoreOf(a));
   const pastLink = g.locator('#mpHistory .mp-past-override');
   await g.waitForSelector('#mpHistory .mp-past-override', { timeout: 10000 });
-  assert.strictEqual(await pastLink.innerText(), 'I was right');
+  assert.strictEqual(await pastLink.innerText(), 'Toggle Correct');
   assert.strictEqual(await a.locator('#mpHistory .mp-past-override').count(), 0, 'only on your own answers');
   await pastLink.click();
   await a.waitForFunction(() => /changed their answer on an earlier question to correct/.test(document.getElementById('mpHistory').textContent), null, { timeout: 10000 });
@@ -379,7 +379,7 @@ test('an answer on an earlier question can be claimed later: I was right on its 
   assert.strictEqual(Number(await scoreOf(a)), 4, 'the score follows');
   const lineColour = (p) => p.$$eval('#mpHistory li[data-buzz-q]', (ls) => ls.map((l) => (l.querySelector('.badge.bg-success') ? 'green' : 'red')).join(' '));
   assert.strictEqual(await lineColour(a), 'green');
-  await g.waitForFunction(() => document.querySelector('#mpHistory .mp-past-override') && document.querySelector('#mpHistory .mp-past-override').textContent === 'I was wrong', null, { timeout: 5000 });
+  await g.waitForFunction(() => document.querySelector('#mpHistory .mp-past-override') && document.querySelector('#mpHistory .mp-past-override').textContent === 'Toggle Correct', null, { timeout: 5000 });
   await g.locator('#mpHistory .mp-past-override').click();
   await waitScore(a, gName, before);
   // Flipped back by the same player: the line is rewritten, not added to.
@@ -430,7 +430,7 @@ test('"I was right" on an earlier question someone else got takes it from them (
   assert.ok(gBefore === 0 || gBefore === -4);
   // The other player can still say they were right: they take it back.
   await a.waitForSelector('#mpHistory .mp-past-override', { timeout: 5000 });
-  assert.strictEqual(await a.locator('#mpHistory .mp-past-override').innerText(), 'I was right');
+  assert.strictEqual(await a.locator('#mpHistory .mp-past-override').innerText(), 'Toggle Correct');
   await a.locator('#mpHistory .mp-past-override').click();
   await waitScore(a, aName, 4);
   assert.strictEqual(await score(a, aName), 4);

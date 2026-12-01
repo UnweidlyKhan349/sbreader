@@ -1252,6 +1252,15 @@ test('second look: names, formulas, abbreviations and words the question supplie
   assert.ok(isCorrect('BANDED IRON FORMATIONS', 'BIFs', { question: 'What rocks record the Great Oxidation Event?' }));
   assert.ok(isCorrect('BIF', 'banded iron formation', { question: 'What rock is this?' }));
   assert.ok(isCorrect('BANDED IRON FORMATION', 'bif', { question: 'What rock is this?' }));
+  // December 1, 2026: more abbreviations from the bank's own keys, both ways
+  assert.ok(isCorrect('COSMIC MICROWAVE BACKGROUND RADIATION', 'CMB', { question: 'What radiation fills the universe?' }));
+  assert.ok(isCorrect('CORONAL MASS EJECTION', 'cme', { question: 'What solar event is this?' }));
+  assert.ok(isCorrect('FIXED ACTION PATTERN', 'FAP', { question: 'What behavior is this?' }));
+  assert.ok(isCorrect('FLUORESCENCE RESONANCE ENERGY TRANSFER', 'FRET', { question: 'What technique?' }));
+  assert.ok(isCorrect('GPCR', 'g protein-coupled receptor', { question: 'What receptor?' }));
+  assert.ok(isCorrect('ZERO-AGE MAIN SEQUENCE', 'ZAMS', { question: 'Where does a star start?' }));
+  assert.ok(isCorrect('ENDOPLASMIC RETICULUM', 'ER', { question: 'What organelle?' }));
+  assert.ok(!isCorrect('CORONAL MASS EJECTION', 'CMB', { question: 'What solar event is this?' }));
   assert.ok(isCorrect('COUNTERCURRENT EXCHANGE', 'counter-current exchange', { question: 'What mechanism?' }));
   assert.ok(isCorrect('Antoine Lavoisier', 'Lavoisier', { question: 'What scientist discovered the law of conservation of mass?' }));
   assert.ok(!isCorrect('SMALL INTESTINE', 'intestine', { question: 'In man, what organ absorbs most nutrients?' }));
