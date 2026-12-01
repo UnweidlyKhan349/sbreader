@@ -148,10 +148,27 @@
     longshore barrier baymouth continental submarine abyssal subduction transform divergent convergent rift ocean volcanic mantle
     specific clastic chemical biogenic cross graded ripple mud fossil radiometric index metamorphic burial regional accretionary partial
     flux decompression pressure crystalloblastic dissolution exfoliation hummocky equilibrium boundary saros`.split(/\s+/));
-  // Second words that aren't nouns.
-  const NOT_NOUN = new Set(['equipotential', 'isopycnal']);
+  // The noun is a term of its own that names something particular (a
+  // ventifact, graupel, a syzygy), never a word that could sit in any
+  // sentence ("points", "body", "line", "zone"; December 1, 2026), nor an
+  // adjective ("isopycnal").
+  const NOUNS = new Set(`apoptosis arete asteroid caspases chlorophyll chloroplast cirque comet diastereomer drumlin dynein enantiomer
+    enceladus enthalpy entropy esker europa halocline helicase hexagon jupiter kinesin ligase mars mimas mitochondria moraine neptune
+    neutrinos octagon parallax paramagnetism diamagnetism pericycle photorespiration primase pulsar pycnocline redshift saturn telomeres
+    thermocline topoisomerase ubiquitin upwelling uranus zeolites batholith sill laccolith lopolith dike xenolith unconformity
+    disconformity nonconformity paraconformity eluviation syncline anticline graben horst scarp sinkhole stalactite stalagmite
+    speleothem volcano stratovolcano fumarole lahar delta levee jokulhlaup pingo thermokarst fjord calving ablation dune playa yardang
+    ventifact varve foliation chondrite achondrite conjunction torus regolith rille maria penitentes tholins nadir zenith globule
+    birthline centaurs trojans theia eclipse heliopause heliosheath sunspot chromosphere photosphere corona prominence granulation
+    supergranulation magnetar ergosphere quasar blazar galaxy nova supernova hypernova kilonova nebula protostar blueshift perihelion
+    aphelion eccentricity precession obliquity nutation libration occultation syzygy umbra antumbra aurora magnetosphere ionosphere
+    stratosphere mesosphere thermosphere exosphere tropopause derecho microburst downburst supercell tornado mesocyclone cyclone
+    anticyclone eyewall isobar isotherm isochron cumulonimbus virga graupel sleet rime hail iceberg downwelling cyclothem regelation
+    mirage seiche gyre eddy polynya spit tombolo estuary canyon trench paleomagnetism isostasy asthenosphere lithosphere cleavage
+    luster streak silicate carbonate evaporite sediment aureole metasomatism metamorphism facies zeolite crenulation diaphaneity
+    pleochroism stratification commutativity associativity cooperativity determinant derivative wavelength epistasis`.split(/\s+/));
   const FIRST = WORDS.filter((w) => w.first && DESCRIBING.has(w.word.toLowerCase()));
-  const SECOND = WORDS.filter((w) => w.second && !NOT_NOUN.has(w.word.toLowerCase()));
+  const SECOND = WORDS.filter((w) => w.second && NOUNS.has(w.word.toLowerCase()));
   const MAX_NAME = 24; // SBMpRules.LIMITS.name
 
   // A describing word and a noun from different terms, as shown
