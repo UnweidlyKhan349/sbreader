@@ -989,7 +989,7 @@
     // Report at the right of the answer line, for everyone.
     const q = game.question && ((SBData.byId && SBData.byId.get(game.question.id)) || game.question);
     const ans = document.querySelector('#mpRevealBox .ans-line');
-    if (ans && window.SBReports && q) ans.prepend(SBPlay.answerReportLink(q));
+    if (ans && window.SBReports && q) SBPlay.addAnswerReport(ans, q);
     if (!SBMpRules.canOverrideOwn(game.attempts, myState.myId, game.overrideLocked)) return;
     const label = 'Toggle Correct';
     const myLine = [...historyEl().querySelectorAll('li[data-buzz-player]')]

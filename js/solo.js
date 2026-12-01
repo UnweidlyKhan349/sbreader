@@ -625,7 +625,7 @@
       override.classList.add('d-none');
     }
     // Report at the right of the answer line, answered or skipped.
-    if (window.SBReports) box.querySelector('.ans-line').prepend(SBPlay.answerReportLink(q));
+    if (window.SBReports) SBPlay.addAnswerReport(box.querySelector('.ans-line'), q);
   }
 
   // The override link lives on your answer's line in the history while the

@@ -304,12 +304,29 @@
   // "Report" floated to the right of a revealed answer line. Needs reports.js.
   function answerReportLink(q) {
     const a = SBReports.link(q);
-    a.classList.add('answer-report', 'float-end', 'ms-2', 'fw-normal');
+    a.classList.add('answer-report', 'fw-normal');
     return a;
+  }
+  // Puts the Report link at the right of an answer line, after the answer
+  // in the page's order: selecting the question and its answer doesn't take
+  // "Report" from the middle of them (it was put first, floated, until
+  // December 1, 2026).
+  function addAnswerReport(line, q) {
+    if (!line) return;
+    line.querySelectorAll('.answer-report').forEach((el) => el.remove());
+    let text = line.querySelector(':scope > .ans-text');
+    if (!text) {
+      text = document.createElement('span');
+      text.className = 'ans-text';
+      while (line.firstChild) text.appendChild(line.firstChild);
+      line.appendChild(text);
+    }
+    line.classList.add('has-report');
+    line.appendChild(answerReportLink(q));
   }
 
   window.SBPlay = {
-    subjectButtons, packetSelect, historyCard, linkQuestionInfo, questionInfoLabel, toggleLatest, starLatest, repaintStars, headerStar, answerReportLink, releaseQuestionSelection, typingIn,
+    subjectButtons, packetSelect, historyCard, linkQuestionInfo, questionInfoLabel, toggleLatest, starLatest, repaintStars, headerStar, answerReportLink, addAnswerReport, releaseQuestionSelection, typingIn,
     packetsOf, parsePacketNumbers,
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = window.SBPlay;

@@ -448,19 +448,20 @@ test('on a phone, Play opens with its settings showing and the first question fo
   await ctx.close();
 });
 
-test('A selection over the question and its answer leaves out "Report", and lets go when the next question starts', async () => {
+test('"Report" comes after the answer: a selection from the question to the answer leaves it out, and lets go when the next question starts', async () => {
   const { ctx, page } = await freshPlay();
   await page.keyboard.press('n'); await page.waitForTimeout(500);
   await page.keyboard.press('s'); await page.waitForTimeout(500);
-  const text = await page.evaluate(() => {
+  const select = (end) => page.evaluate((endSel) => {
     const r = document.createRange();
     r.setStartBefore(document.getElementById('questionPanel'));
-    r.setEndAfter(document.getElementById('revealBox'));
+    r.setEndAfter(document.querySelector(endSel));
     const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
     return sel.toString();
-  });
+  }, end);
   assert.ok(await page.locator('#revealBox .answer-report').count(), 'the answer line has its Report link');
-  assert.doesNotMatch(text, /Report/, 'Report is not part of the selection');
+  assert.doesNotMatch(await select('#revealBox .ans-text'), /Report/, 'the question and answer, without Report');
+  assert.match(await select('#revealBox'), /ANSWER:[\s\S]*Report\s*$/, 'Report can be selected, after the answer');
   await page.keyboard.press('n'); await page.waitForTimeout(500);
   assert.strictEqual(await page.evaluate(() => getSelection().toString()), '', 'the selection is let go for the new question');
   assert.deepStrictEqual(page.errors, []);
