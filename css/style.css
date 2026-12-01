@@ -472,6 +472,9 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
    wraps on a phone. */
 .room-history li[data-buzz-player], .room-history li[data-buzz-q], #questionLog > li.answer-line { display: flow-root; }
 .room-history .mp-inline-override, .room-history .mp-past-override, .room-history .past-override, .room-history #overrideBtn { margin-left: .25rem; }
+/* Toggle Correct keeps QB Reader's bright blue in Night too (Night's own
+   primary, #375a7f, made it a muted slate). */
+#overrideBtn, #mpOverrideBtn, .past-override, .mp-inline-override, .mp-past-override { background-color: #0d6efd !important; color: #fff !important; }
 /* Hidden rooms (empty ones, or "No public rooms." while there are rooms)
    are still in the list, so Bootstrap's sibling rule takes the top border
    and corners off whichever item shows first. Put them back on the first
