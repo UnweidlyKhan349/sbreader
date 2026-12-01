@@ -420,4 +420,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Set lists: a set's packet table, its packet pages and the Set List's totals show every question the packets have alike; the ones that aren't played are no longer dimmed, marked or counted apart.
 - Multiplayer: the numbers in the grey circles of a player's popover (points, buzzes, ping…) sit centred on their row, as on QB Reader.
 - Graphs: the note under the charts only appears when there's nothing to plot yet.
-- Frequency lists: each subject's list is a page of its own (frequency-list-biology, frequency-list-chemistry, …), with the list in the page, so it opens at once and search engines find it; old frequency-list?subject= links open the new pages.
+- Frequency lists: each subject's list is a page of its own under the Frequency List page (frequency-list/biology, frequency-list/chemistry, …), with the list in the page, so it opens at once and search engines find it; old frequency-list?subject= links open the new pages.

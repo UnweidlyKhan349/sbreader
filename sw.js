@@ -40,9 +40,9 @@ const CACHE = 'sbreader-v1';
 // The pages saved for offline use, relative to the worker's folder, as the
 // site links them (GitHub Pages serves "solo" from solo.html).
 // tests/sw.test.js checks this against the pages in the repository.
-const PAGES = ['./', 'solo', 'multiplayer', 'database', 'set-list', 'set', 'packet', 'frequency-list',
-  'frequency-list-biology', 'frequency-list-chemistry', 'frequency-list-earth-and-space', 'frequency-list-energy',
-  'frequency-list-math', 'frequency-list-physics',
+const PAGES = ['./', 'solo', 'multiplayer', 'database', 'set-list', 'set', 'packet', 'frequency-list/',
+  'frequency-list/biology', 'frequency-list/chemistry', 'frequency-list/earth-and-space', 'frequency-list/energy',
+  'frequency-list/math', 'frequency-list/physics',
   'stars', 'stats', 'graphs', 'tips', 'about', 'account', 'login', 'signup', 'forgot-password',
   'edit-password', 'edit-profile', 'offline'];
 // Waited for before a cached copy stands in for a slow network.
@@ -115,12 +115,15 @@ async function cacheFirst(event, request, url) {
 // A page is kept under its address without the query (database?answer=x
 // and database are the same page), so one copy serves them all.
 function pageKey(url) { return url.origin + url.pathname; }
-// Where else the same page may be kept: solo.html is saved as solo, and
-// index.html as the folder.
+// Where else the same page may be kept: solo.html is saved as solo,
+// index.html as the folder, and a folder asked for without its slash
+// (frequency-list, which GitHub Pages sends on to frequency-list/) as the
+// folder.
 function pageAliases(url) {
   const out = [pageKey(url)];
   if (url.pathname.endsWith('/index.html')) out.push(url.origin + url.pathname.slice(0, -'index.html'.length));
   else if (url.pathname.endsWith('.html')) out.push(url.origin + url.pathname.slice(0, -'.html'.length));
+  else if (!url.pathname.endsWith('/')) out.push(pageKey(url) + '/');
   return out;
 }
 async function cachedPage(cache, url) {
@@ -205,6 +208,10 @@ function wantedFile(u) {
 }
 function filesIn(html, base) {
   const out = [];
+  // A page's <base href> (the frequency lists in frequency-list/ link from
+  // the site root) is what its links are read against.
+  const own = html.match(/<base href="([^"]+)"/);
+  if (own) { try { base = new URL(own[1], base).href; } catch (err) { /* keep the page's address */ } }
   for (const m of html.matchAll(/\b(?:src|href)="([^"]+)"/g)) {
     let u;
     try { u = new URL(m[1].replace(/&amp;/g, '&'), base); } catch (err) { continue; }

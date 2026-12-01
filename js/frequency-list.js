@@ -1,6 +1,6 @@
-// frequency-list.html, as QB Reader's frequency lists: a link per subject.
-// Each subject's list is a page of its own, frequency-list-biology and so
-// on, built ahead of time with the table in the page
+// frequency-list/ (frequency-list/index.html), as QB Reader's frequency
+// lists: a link per subject. Each subject's list is a page of its own under
+// it, frequency-list/biology and so on, built ahead of time with the table in the page
 // (tools/build-frequency-pages.js). Until December 1, 2026 the lists were
 // drawn on this page from ?subject=<key>; an old link like that now opens
 // the subject's page. (Round, limit, type and year filters and TXT/CSV
@@ -12,7 +12,8 @@
   const subject = new URLSearchParams(location.search).get('subject');
   // Keep in step with SLUGS in tools/build-frequency-pages.js.
   const SLUGS = { bio: 'biology', chem: 'chemistry', ess: 'earth-and-space', energy: 'energy', math: 'math', phys: 'physics' };
-  const pageOf = (key) => 'frequency-list-' + (SLUGS[key] || key);
+  // Links are from the site root (the page's <base href="/">).
+  const pageOf = (key) => 'frequency-list/' + (SLUGS[key] || key);
 
   if (subject && SLUGS[subject]) { location.replace(pageOf(subject)); return; }
 

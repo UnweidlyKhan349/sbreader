@@ -17,6 +17,14 @@ function startServer(root = ROOT) {
     let file = path.join(root, p);
     if (!file.startsWith(root)) { res.writeHead(403); res.end(); return; }
     if (!fs.existsSync(file) && fs.existsSync(file + '.html')) file += '.html';
+    // A folder asked for without its slash goes on to it, as on GitHub Pages
+    // (frequency-list -> frequency-list/), query and all.
+    if (fs.existsSync(file) && fs.statSync(file).isDirectory() && fs.existsSync(path.join(file, 'index.html'))) {
+      const u = new URL(req.url, 'http://x');
+      res.writeHead(301, { Location: u.pathname + '/' + u.search });
+      res.end();
+      return;
+    }
     if (!fs.existsSync(file) || fs.statSync(file).isDirectory()) {
       res.writeHead(404, { 'Content-Type': TYPES['.html'] });
       fs.createReadStream(path.join(root, '404.html')).pipe(res);

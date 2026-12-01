@@ -34,8 +34,11 @@ function stamp(html) {
   });
 }
 
+// Every page: the top-level ones and the frequency lists in frequency-list/
+// (whose links are from the site root, through <base href="/">).
+const PAGE_DIRS = ['', 'frequency-list'];
 function pages() {
-  return fs.readdirSync(ROOT).filter((f) => f.endsWith('.html')).map((f) => path.join(ROOT, f));
+  return PAGE_DIRS.flatMap((d) => fs.readdirSync(path.join(ROOT, d)).filter((f) => f.endsWith('.html')).map((f) => path.join(ROOT, d, f)));
 }
 
 if (require.main === module) {

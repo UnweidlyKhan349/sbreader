@@ -146,7 +146,9 @@ function offlineWorker(site = {}) {
 test('the worker saves every page listed in PAGES, and PAGES lists every page', () => {
   const listed = JSON.parse(SOURCE.match(/const PAGES = (\[[^\]]*\]);/)[1].replace(/'/g, '"'));
   const pages = fs.readdirSync(ROOT).filter((f) => f.endsWith('.html') && f !== '404.html' && !/^google[0-9a-f]+\.html$/.test(f))
-    .map((f) => (f === 'index.html' ? './' : f.replace(/\.html$/, ''))).sort();
+    .map((f) => (f === 'index.html' ? './' : f.replace(/\.html$/, '')))
+    .concat(fs.readdirSync(path.join(ROOT, 'frequency-list')).map((f) => 'frequency-list/' + (f === 'index.html' ? '' : f.replace(/\.html$/, ''))))
+    .sort();
   assert.deepStrictEqual([...listed].sort(), pages);
 });
 
@@ -204,7 +206,8 @@ test('one visit saves every page, the files they load and the bank; a deploy rep
   const deploy = (version, jsStamp, bankStamp) => {
     const site = { [ORIGIN + '/version.json']: JSON.stringify({ version }) };
     const page = `<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" /><script src="js/site.js?v=${jsStamp}"></script><link href="favicon.ico" /><link rel="preload" href="data/meta.json" /><a href="solo">Play</a>`;
-    for (const p of listed) site[new URL(p, ORIGIN + '/').href] = page;
+    // (Pages in a folder, frequency-list/, link from the root through <base href="/">.)
+    for (const p of listed) site[new URL(p, ORIGIN + '/').href] = p.includes('/') ? '<base href="/" />' + page : page;
     site[ORIGIN + '/js/site.js?v=' + jsStamp] = "const lib = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.115.0/dist/umd/supabase.js';";
     site['https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css'] = 'css';
     site['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.115.0/dist/umd/supabase.js'] = 'lib';

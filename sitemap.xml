@@ -5,13 +5,13 @@
   <url><loc>https://sbreader.org/solo</loc><lastmod>2026-11-02</lastmod><priority>0.8</priority></url>
   <url><loc>https://sbreader.org/multiplayer</loc><lastmod>2026-11-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://sbreader.org/set-list</loc><lastmod>2026-11-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sbreader.org/frequency-list</loc><lastmod>2026-11-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sbreader.org/frequency-list-biology</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority></url>
-  <url><loc>https://sbreader.org/frequency-list-chemistry</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority></url>
-  <url><loc>https://sbreader.org/frequency-list-earth-and-space</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority></url>
-  <url><loc>https://sbreader.org/frequency-list-energy</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority></url>
-  <url><loc>https://sbreader.org/frequency-list-math</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority></url>
-  <url><loc>https://sbreader.org/frequency-list-physics</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority></url>
+  <url><loc>https://sbreader.org/frequency-list/</loc><lastmod>2026-11-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sbreader.org/frequency-list/biology</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority></url>
+  <url><loc>https://sbreader.org/frequency-list/chemistry</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority></url>
+  <url><loc>https://sbreader.org/frequency-list/earth-and-space</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority></url>
+  <url><loc>https://sbreader.org/frequency-list/energy</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority></url>
+  <url><loc>https://sbreader.org/frequency-list/math</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority></url>
+  <url><loc>https://sbreader.org/frequency-list/physics</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority></url>
   <url><loc>https://sbreader.org/about</loc><lastmod>2026-11-04</lastmod><priority>0.5</priority></url>
   <url><loc>https://sbreader.org/tips</loc><lastmod>2026-11-09</lastmod><priority>0.5</priority></url>
   <url><loc>https://sbreader.org/login</loc><lastmod>2026-11-26</lastmod><priority>0.3</priority></url>

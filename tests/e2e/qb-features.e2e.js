@@ -224,9 +224,9 @@ test('Set and packet pages link their sources; packet questions have no tag line
   // The index links each subject's own page.
   const freq = await openPage(ctx, server.url + 'frequency-list');
   await freq.waitForSelector('#freqPage .list-group-item a', { timeout: 30000 });
-  assert.strictEqual(await freq.locator('#freqPage a', { hasText: 'Biology' }).getAttribute('href'), 'frequency-list-biology');
+  assert.strictEqual(await freq.locator('#freqPage a', { hasText: 'Biology' }).getAttribute('href'), 'frequency-list/biology');
   await freq.locator('#freqPage a', { hasText: 'Biology' }).click();
-  await freq.waitForURL(/\/frequency-list-biology$/);
+  await freq.waitForURL(/\/frequency-list\/biology$/);
   await freq.waitForSelector('#frequency-list tr', { timeout: 30000 });
   // The list is in the page, built ahead of time: no bank file is downloaded.
   assert.deepStrictEqual(bankFiles, [], 'the frequency list downloads no bank files');
@@ -239,7 +239,7 @@ test('Set and packet pages link their sources; packet questions have no tag line
   assert.match(await freq.locator('#freqTitle').innerText(), /^The 50 most frequent answers in Biology questions:$/);
   // An old ?subject= link opens the subject's page; its filters are dropped.
   await freq.goto(server.url + 'frequency-list?subject=bio&limit=7&type=bonus');
-  await freq.waitForURL(/\/frequency-list-biology$/);
+  await freq.waitForURL(/\/frequency-list\/biology$/);
   await freq.waitForSelector('#frequency-list tr', { timeout: 30000 });
   assert.strictEqual(await freq.locator('#frequency-list tr').count(), 50);
   assert.deepStrictEqual([...set.errors, ...packet.errors, ...freq.errors], []);

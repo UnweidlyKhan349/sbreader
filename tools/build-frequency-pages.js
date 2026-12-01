@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 /* Each subject's frequency list is a page of its own (since December 1,
-   2026), as QB Reader gives each category its own list page:
-   frequency-list-biology.html, frequency-list-chemistry.html, … served as
-   /frequency-list-biology and so on. They are built from frequency-list.html
-   (its head, navbar and scripts) and data/frequency.json, with the table
+   2026), as QB Reader gives each category its own list page, under the
+   index: frequency-list/biology.html, frequency-list/chemistry.html, …
+   served as /frequency-list/biology and so on. They are built from
+   frequency-list/index.html (its head, with its <base href="/">, navbar and
+   scripts) and data/frequency.json, with the table
    written into the page, so a list shows without any download and search
    engines see it. node tools/meta-counts.js rebuilds them whenever the bank
    changes; a test fails if one is out of date.
@@ -23,10 +24,10 @@ const SITE = 'https://sbreader.org/';
 // The address of each subject's page.
 const SLUGS = { bio: 'biology', chem: 'chemistry', ess: 'earth-and-space', energy: 'energy', math: 'math', phys: 'physics' };
 
-function pageName(key) { return 'frequency-list-' + (SLUGS[key] || key); }
+function pageName(key) { return 'frequency-list/' + (SLUGS[key] || key); }
 
 function replaceOnce(html, from, to) {
-  if (!html.includes(from)) throw new Error('frequency-list.html has no ' + JSON.stringify(from));
+  if (!html.includes(from)) throw new Error('frequency-list/index.html has no ' + JSON.stringify(from));
   return html.replace(from, () => to);
 }
 
@@ -39,7 +40,7 @@ function listHtml(key, label, list) {
   return `<div class="container-xl mt-3 mb-5 pb-5" id="freqPage" data-subject="${esc(key)}">
   <div class="d-flex flex-wrap justify-content-between align-items-start column-gap-3 mb-3 freq-head">
     <div class="lead" id="freqTitle">The ${LIMIT} most frequent answers in ${esc(label)} questions:</div>
-    <div class="text-nowrap ms-auto"><a href="frequency-list">Back to all frequency lists</a></div>
+    <div class="text-nowrap ms-auto"><a href="frequency-list/">Back to all frequency lists</a></div>
   </div>
   <p>Click on an answer to search for it in the database:</p>
   <table class="table table-hover">
@@ -51,9 +52,9 @@ ${rows}
 </div>`;
 }
 
-// { 'frequency-list-biology.html': html, … }
+// { 'frequency-list/biology.html': html, … }
 function expectedPages() {
-  const template = fs.readFileSync(path.join(ROOT, 'frequency-list.html'), 'utf8');
+  const template = fs.readFileSync(path.join(ROOT, 'frequency-list', 'index.html'), 'utf8');
   const lists = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'frequency.json'), 'utf8'));
   const out = {};
   for (const key of Object.keys(lists)) {
@@ -61,11 +62,11 @@ function expectedPages() {
     const name = pageName(key);
     const desc = `The ${LIMIT} most frequent answers in Science Bowl ${label} questions, from 100,000+ real toss-ups and bonuses.`;
     let html = template;
-    html = replaceOnce(html, '<!DOCTYPE html>\n', `<!DOCTYPE html>\n<!-- Built by tools/build-frequency-pages.js from frequency-list.html and data/frequency.json (node tools/meta-counts.js); don't edit by hand. -->\n`);
+    html = replaceOnce(html, '<!DOCTYPE html>\n', `<!DOCTYPE html>\n<!-- Built by tools/build-frequency-pages.js from frequency-list/index.html and data/frequency.json (node tools/meta-counts.js); don't edit by hand. -->\n`);
     html = replaceOnce(html, '<title>SBReader - Frequency List</title>', `<title>SBReader - Frequency List - ${label}</title>`);
     html = html.replace(/<meta (name|property)="(description|og:description)" content="[^"]*" \/>/g, (m, a, b) => `<meta ${a}="${b}" content="${SBData.escapeHtml(desc)}" />`);
-    html = replaceOnce(html, `<link rel="canonical" href="${SITE}frequency-list" />`, `<link rel="canonical" href="${SITE}${name}" />`);
-    html = replaceOnce(html, `<meta property="og:url" content="${SITE}frequency-list" />`, `<meta property="og:url" content="${SITE}${name}" />`);
+    html = replaceOnce(html, `<link rel="canonical" href="${SITE}frequency-list/" />`, `<link rel="canonical" href="${SITE}${name}" />`);
+    html = replaceOnce(html, `<meta property="og:url" content="${SITE}frequency-list/" />`, `<meta property="og:url" content="${SITE}${name}" />`);
     html = replaceOnce(html, '<meta property="og:title" content="Frequency List – SBReader" />', `<meta property="og:title" content="${SBData.escapeHtml(label)} Frequency List – SBReader" />`);
     // This page needs neither meta.json nor the script that draws the index.
     html = html.replace(/<link rel="preload" href="data\/meta\.json"[^>]*>\n/, '');
