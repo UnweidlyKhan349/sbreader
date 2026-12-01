@@ -1,4 +1,7 @@
 [
+{"rl": "CLASH DE 7", "r": 12, "u": "https://docs.google.com/document/d/1qA0sDmqxddN_zhzAxUSC5-JEWQ5Xeez0ngIsaZZ9bB8/edit","q":[
+{"i":46058,"s":"phys","f":"MC","qt":"bonus","n":16,"q":"Which of the following expressions is equivalent to the unit of a statcoulomb?","a":{"t":"√(grams^3) * √(centimeters) / seconds","l":"Z"},"c":{"W":"√(grams) * √(centimeters) * seconds","X":"√(grams^3) * √(centimeters) * seconds","Y":"√(grams) * √(centimeters) / seconds","Z":"√(grams^3) * √(centimeters) / seconds"},"x":"The statcoulomb is g^(1/2) cm^(3/2)/s and no choice matches"}
+]},
 {"rl": "CLASH DE 8", "r": 13, "u": "https://docs.google.com/document/d/1nbrVH0zNwCJS8x7IPPyrJAgfWeVxS-HTPA2jqSd5lfw/edit","q":[
 {"i":46072,"s":"chem","f":"MC","qt":"tossup","n":4,"q":"Typically, the molar solubility x of an ionic compound in pure water and its Ksp are related by a simple formula, such as Ksp = 4x^3. Which of the following formulas could be expected for the Ksp of an ionic compound in terms of its molar solubility?","a":{"t":"16x^5","l":"Y"},"c":{"W":"27x^3","X":"8x^4","Y":"16x^5","Z":"54x^6"},"x":"Ksp = a^a b^b x^(a+b) gives none of 27x^3, 8x^4, 16x^5, 54x^6"}
 ]}

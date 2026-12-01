@@ -1,4 +1,7 @@
 [
+{"rl": "BASED - Double Elimination 2", "r": 7, "u": "https://lebot.djiang.xyz/packets/BASED-2025/BASED%20-%20Double%20Elimination%202.pdf","q":[
+{"i":51710,"s":"phys","f":"MC","qt":"tossup","n":9,"q":"Students at Saratoga High School are taking a field trip to Fermi National Accelerator Laboratory, also known as Fermilab. Which of the following fundamental particles was NOT discovered at Fermilab?","a":{"t":"Higgs boson","l":"Z"},"c":{"W":"Bottom quark","X":"W plus minus boson","Y":"Z boson","Z":"Higgs boson"},"pg":11,"x":"W and Z bosons were discovered at CERN as well as the Higgs, so more than one choice is correct"}
+]},
 {"rl": "BASED - Double Elimination 3", "r": 8, "u": "https://lebot.djiang.xyz/packets/BASED-2025/BASED%20-%20Double%20Elimination%203.pdf","q":[
 {"i":51768,"s":"chem","f":"SA","qt":"bonus","n":14,"q":"Benzene is added to a solution of concentrated nitric and sulfuric acids. By name or number, order the following three dinitro products that are produced by this scheme: 1. Ortho-dinitrobenzene 2. Meta-dinitrobenzene 3. Para-dinitrobenzene","a":{"t":"2, 3, 1"},"pg":16,"x":"Question gives no ordering criterion and the key does not match either direction of the real isomer yields"}
 ]},

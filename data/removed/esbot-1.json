@@ -1,4 +1,7 @@
 [
+{"rl": "RR 3", "r": 3, "u": "https://lebot.djiang.xyz/packets/ESBOT%201/RR%203.pdf","q":[
+{"i":51492,"s":"phys","f":"SA","qt":"bonus","n":8,"q":"Thanush puts on Nikhil’s glasses. His glasses have convex lenses of focal length 3 cm. Thanush looks at a book of length 30 cm. In centimeters, how long does the book appear to him through Nikhil’s glasses?","a":{"t":"10/3"},"pg":4,"x":"no distance from the lens to the book is given, so the image length cannot be found"}
+]},
 {"rl": "DE 6", "r": 6, "u": "https://lebot.djiang.xyz/packets/ESBOT%201/DE%206.pdf","q":[
 {"i":51076,"s":"ess","f":"MC","qt":"tossup","n":8,"q":"Which of the following statements is NOT true about Pluto?","a":{"t":"It undergoes prograde rotation","l":"X"},"c":{"W":"It is in a 3 to 2 orbital resonance with Neptune","X":"It undergoes prograde rotation","Y":"Its ice is made up of primarily methane","Z":"It rotates over 10,000 times in one orbit around the sun"},"pg":4,"x":"Both prograde rotation (Pluto is retrograde) and methane-dominated ice (it is nitrogen ice) are false, so two choices are not true."}
 ]},

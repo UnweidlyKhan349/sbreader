@@ -2,5 +2,8 @@
 {"rl": "ICSBT RR 3", "r": 3, "u": "https://docs.google.com/document/d/13jCQhp4wyfIfuy_gX6gcv8jZ70pHckN1geHdOiLfht4/edit","q":[
 {"i":125057,"qt":"tossup","n":7,"s":"bio","f":"MC","q":"A plant produces flowers that are white and have a sweet fragrance. Which of the following organisms would most likely pollinate this flower?","c":{"W":"Bird","X":"Fly","Y":"Moth","Z":"Bee"},"a":{"t":"Moth","l":"Y"},"x":"Also asked in Olympus 2022, where it is played (question 24377)"},
 {"i":40721,"s":"ess","f":"MC","qt":"bonus","n":17,"q":"Which of the following exoplanet detection techniques is least likely to detect Earth-sized exoplanets or smaller?","a":{"t":"Transit photometry","l":"W"},"c":{"W":"Transit photometry","X":"Radial velocity","Y":"Gravitational microlensing","Z":"Astrometry"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "ICSBT DE 5", "r": 10, "u": "https://docs.google.com/document/d/1_DZHp4ydDqgeQrXNo-RMeaT3hQzvAxjXNmPUHytzYso/edit","q":[
+{"i":40476,"s":"phys","f":"MC","qt":"bonus","n":3,"q":"In space, a rocket expels fuel at an effective exhaust velocity of 4 kilometers/second. If 90 percent of the rocket's weight is fuel, which of the following is closest to its final change in velocity in kilometers per second?","a":{"t":"2.5","l":"X"},"c":{"W":"1","X":"2.5","Y":"4","Z":"5.5"},"x":"Delta v = 4 ln(10) = 9.2 km/s for a 90 percent fuel fraction, and no choice matches"}
 ]}
 ]

@@ -605,6 +605,7 @@
 {"i":122906,"m":44,"set":{"q":"Which of the following alkynes produces the same stereoisomer when hydrogenated using Lindlar’s catalyst and dissolving metal reduction?"},"sub":{"a":["t","l"]}},
 {"i":122907,"m":45,"set":{"q":"Mingwen graphs the delta G of the reaction CaCO3(s) → CaO(s) + CO2(g) as a function of the natural log of the partial pressure of CO2 while holding the temperature at 298 kelvin, and obtains a linear plot. Given that this reaction is non-spontaneous at standard conditions, which of the following correctly describes the slope and y-intercept of this plot, respectively?"},"sub":{"a":["t","l"]}},
 {"i":122908,"m":46,"sub":{"a":["t","l"]}},
+{"i":122909,"m":47,"set":{"a.ac":["3","MEMORY ACCESS","ONLY 3"]}},
 {"i":122910,"m":48},
 {"i":122911,"m":49,"set":{"q":"Let f(x) = ∫_0^x t^3 e^t dt. In the Taylor expansion of f(x), what is the coefficient of the x^7 term?"}}],
 [

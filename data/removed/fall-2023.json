@@ -1,9 +1,19 @@
 [
 {"rl": "Fall Round 4", "r": 4, "u": "https://drive.google.com/file/d/1dDicpFtbLo-gLJFrT3_23J7Ft43FuaM3/view","q":[
+{"i":40100,"s":"phys","f":"SA","qt":"bonus","n":8,"q":"A large tank of unknown liquid has a top which is open to the atmosphere. The liquid leaks out of the tank from a small hole in the side at a horizontal velocity of 2.5 meters per second. In centimeters, at what depth is the hole from the surface of the liquid?","a":{"t":"62.5","ac":["125/2"]},"x":"Torricelli gives v^2=2gh, so h=6.25/20 m=31.25 cm with g=10; the key left out the factor 2"},
 {"i":40107,"s":"chem","f":"SA","qt":"bonus","n":13,"q":"Identify all of the following three statements that are true about the exothermic decomposition of dinitrogen tetroxide into nitrogen dioxide: 1) Increasing temperature shifts the reaction right; 2) Increasing pressure shifts the reaction right 3) The reaction is spontaneous at room temperature.","a":{"t":"3 ONLY"},"x":"Decomposition of N2O4 into NO2 is endothermic, so the premise is false"}
+]},
+{"rl": "Fall Round 8", "r": 8, "u": "https://drive.google.com/file/d/16nxJbZJvtFWxKtJ9FqSa5cK2fXscj7Ps/view","q":[
+{"i":40230,"s":"phys","f":"MC","qt":"bonus","n":6,"q":"Consider two charged conducting spherical shells of equal radius, where sphere A has twice the charge of sphere B. If initially the surface of sphere A has electric potential V, then what is the electric potential at the center of sphere B after connecting the two spheres?","a":{"t":"4V/3","l":"X"},"c":{"W":"V","X":"4V/3","Y":"3V/2","Z":"2V"},"x":"After joining, both spheres sit at 3V/4 (total 3q on equal radii), which is not among the choices"}
+]},
+{"rl": "Fall Round 9", "r": 9, "u": "https://drive.google.com/file/d/1JWO7d2gTBZ_Gl_EZAY3F-DK0KD38wUft/view","q":[
+{"i":40270,"s":"phys","f":"SA","qt":"bonus","n":10,"q":"Suppose a very long cylindrical resistor loses heat proportional to its surface area and power dissipated. Assuming the voltage across the resistor stays constant, if the radius of the resistor is doubled, by what factor is the amount of lost heat multiplied?","a":{"t":"2"},"x":"power goes as r^2 (R goes as 1/r^2 at fixed V) and surface area as r, so heat goes as r^3 = 8"}
 ]},
 {"rl": "Fall Round 11", "r": 11, "u": "https://drive.google.com/file/d/18jNZbFgkqJnr_y2XchQp2GEIQRM1i4WZ/view","q":[
 {"i":39933,"s":"chem","f":"MC","qt":"bonus","n":19,"q":"Which of the following statements about brass is true?","a":{"t":"Brass does not have a fixed melting point","l":"Y"},"c":{"W":"Brass is a heterogeneous alloy","X":"Brass is denser than zinc","Y":"Brass does not have a fixed melting point","Z":"Brass has a lower melting point than zinc"},"x":"Brass is denser than zinc and also has no fixed melting point, so two choices are true"}
+]},
+{"rl": "Fall Round 13", "r": 13, "u": "https://drive.google.com/file/d/1W9jk_GhtahHQytEsIBSjNNUVgKIgQKAo/view","q":[
+{"i":39975,"s":"phys","f":"SA","qt":"bonus","n":10,"q":"Arthur measures the period of a pendulum of length L on planet X to be 2 seconds. On Earth, Constantine measures the period of a pendulum of length 3L to be 3 seconds. To the nearest integer and in meters per second squared, what is the gravitational field strength on planet X?","a":{"t":"13"},"x":"g_X = 4 pi^2 L/T^2 = 7.4 m/s^2 using g=9.8 on Earth (key inverted the ratio)"}
 ]},
 {"rl": "Fall Round 14", "r": 14, "u": "https://drive.google.com/file/d/1G3y2OkkOTOFT8mVW1QkTKPVcz0oCxL11/view","q":[
 {"i":40012,"s":"math","f":"SA","qt":"tossup","n":18,"q":"For a circle of radius 1 with an inscribed equilateral triangle, what is the area of the sector within the circle that is outside of the equilateral triangle?","a":{"t":"π – √3","ac":["π – ROOT 3"]},"x":"inscribed equilateral triangle in unit circle has area 3√3/4, not √3"}

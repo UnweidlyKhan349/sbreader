@@ -445,7 +445,7 @@
 [
 {"i":44077,"m":27,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":44078,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":5,"q":"Arjun gave up biology and is now studying QED. To predict how electrons can repel each other, he uses Feynman diagrams. Since there are infinitely many possible interactions through virtual particles, we assign probabilities to each interaction. Each interaction vertex reduces the probability by approximately what factor?","a":true,"a.t":"1/137","a.ac":["FINE STRUCTURE CONSTANT","0.0073"]},"order":["s","f","qt","n","q","a"]},
+{"i":44078,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":5,"q":"Arjun gave up biology and is now studying QED. To predict how electrons can repel each other, he uses Feynman diagrams. Since there are infinitely many possible interactions through virtual particles, we assign probabilities to each interaction. Each interaction vertex reduces the probability by approximately what factor?","a":true,"a.t":"1/137","a.ac":["FINE STRUCTURE CONSTANT","0.0073","alpha"]},"order":["s","f","qt","n","q","a"]},
 {"i":44079,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":5,"q":"A 1 kg mass is connected to a 10 N/m spring on a surface where the coefficients of static and kinetic friction are equal to 1. The mass is pulled a distance of 2 meters away from the spring’s equilibrium position. Assume g = 10 m/s^2. Which of the following describes the resulting motion?","c":true,"c.W":"Simple Harmonic","c.X":"Underdamped","c.Y":"Critically damped","c.Z":"Over damped","a":true,"a.t":"Critically damped","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":44080,"m":11}],
 [

@@ -80,7 +80,7 @@
 {"i":43624,"m":32,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43625,"m":33,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43626,"m":34},
-{"i":43627,"m":35,"set":{"q":"A 5 kilogram block is initially at rest on a frictionless horizontal surface. It is pulled with a constant horizontal force of 3 newtons. Answer the following two questions on the block’s motion: (a) How long must it be pulled before its speed is 12 meters per second? (b) What is the displacement of the block in this time?","a.t":"20 SECONDS AND 43.2 METERS"}},
+{"i":43627,"m":35,"set":{"q":"A 5 kilogram block is initially at rest on a frictionless horizontal surface. It is pulled with a constant horizontal force of 3 newtons. Answer the following two questions on the block’s motion: (a) How long must it be pulled before its speed is 12 meters per second? (b) What is the displacement of the block in this time?","a.t":"20 SECONDS AND 120 METERS","a.ac":["20 s, 120 m"]}},
 {"i":43628,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43629,"m":37,"set":{"a.ac":["endochondral"]}},
 {"i":43630,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -105,7 +105,7 @@
 {"i":43644,"m":11,"set":{"s":"phys"}},
 {"i":43645,"m":12}],
 [
-{"i":43646,"m":170,"set":{"f":"SA","a.t":"t^1.5"}}],
+{"i":43646,"m":170,"set":{"f":"SA","a.t":"t^1.5","a.ac":["t^(3/2)","t to the 3/2"]}}],
 [
 {"i":43647,"m":14,"set":{"a.t":"CARTILAGE","a.ac":["FIBROCARTILAGE"]}},
 {"i":43648,"m":15,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -127,7 +127,7 @@
 {"i":43662,"m":30},
 {"i":43663,"m":31,"set":{"c.Z":"Coronal holes"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43664,"m":32},
-{"i":43665,"m":33},
+{"i":43665,"m":33,"set":{"a.ac":["terminal velocity depends on mass"]}},
 {"i":43666,"m":34},
 {"i":43667,"m":35,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43668,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -138,7 +138,7 @@
 {"i":43673,"m":41,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":85339,"m":23,"set":{"n":null,"c.Y":"W minus boson, wavy line","a.t":"W minus boson, wavy line","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":43674,"m":0},
+{"i":43674,"m":0,"set":{"a.ac":["2:1"]}},
 {"i":43675,"m":1,"set":{"a.ac":["EFE","field equations","Einstein’s equations"]}}],
 [
 {"i":43676,"m":2}],
@@ -223,7 +223,7 @@
 {"i":43744,"m":33,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43745,"m":34,"set":{"a.ac":["Stellar Associations, Open Clusters, Globular Clusters"]}},
 {"i":43746,"m":35},
-{"i":43747,"m":36},
+{"i":43747,"m":36,"set":{"a.ac":["atomic hydrogen"]}},
 {"i":43748,"m":37,"set":{"a.ac":["chromatic distortion","color fringing","spherochromatism","purple fringing"]}},
 {"i":43749,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":21,"q":"Which of the following types of organisms are not classified as embryophytes?","c":true,"c.W":"Algae","c.X":"Ferns","c.Y":"Mosses","c.Z":"Trees","a":true,"a.t":"Algae","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
 [
@@ -269,7 +269,7 @@
 {"i":43782,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":17,"q":"Fatal familial insomnia is a rare neurodegenerative disease. A patient exhibiting symptoms of fatal familial insomnia, or any other heritable neurodegenerative prion disease, is likely to have a mutation in what gene?","a":true,"a.t":"PRNP","a.ac":["PRION PROTEIN","CD230","CLUSTER OF DIFFERENTIATION 230"]},"order":["s","f","qt","n","q","a"]},
 {"i":43783,"m":32,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43784,"m":33},
-{"i":43785,"m":34},
+{"i":43785,"m":34,"set":{"a.ac":["low-frequency sound","infrasonic","infrasonic sound"]}},
 {"i":43786,"m":35},
 {"i":43787,"m":36,"set":{"a.ac":["V"]}},
 {"i":43788,"m":37,"set":{"a.ac":["L-cysteine"]}},

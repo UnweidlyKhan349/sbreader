@@ -132,7 +132,7 @@
 {"i":40867,"m":44,"set":{"q":"Which of the following is an instrument used to measure air pressure?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":40869,"m":0,"set":{"q":"Which of the following fractions is the correct difference when 1/4 is subtracted from 1/3?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":40872,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":2,"q":"A particle starts at x=0, moves to x=17, and back to x=0. What are its displacement and distance traveled respectively?","a":true,"a.t":"0 and 34"},"order":["s","f","qt","n","q","a"]},
+{"i":40872,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":2,"q":"A particle starts at x=0, moves to x=17, and back to x=0. What are its displacement and distance traveled respectively?","a":true,"a.t":"0 and 34","a.ac":["displacement 0 distance 34"]},"order":["s","f","qt","n","q","a"]},
 {"i":40873,"m":3,"set":{"q":"Which of the following elements is the lightest noble gas?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":40876,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":40878,"m":8,"set":{"s":"chem","q":"Which of the following correctly gives the two metals that make up the alloy brass?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -184,7 +184,7 @@
 {"i":40979,"m":13,"set":{"c.X":"x^2-x-8","c.Y":"x^2-3x-10","c.Z":"x^2-5x+8"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":40980,"m":14,"set":{"a.t":"10 and -10","a.ac":["+/-10","plus or minus 10"]}}],
 [
-{"i":40984,"m":0},
+{"i":40984,"m":0,"set":{"a.ac":["Newton's third law","third law of motion","Newton's 3rd law"]}},
 {"i":40987,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":22,"q":"A 20 kg object is moving at 3 m/s around a track with radius 18 m. What is the centripetal force the object experiences?","a":true,"a.t":"10 N"},"order":["s","f","qt","n","q","a"]},
 {"i":40988,"m":3},
 {"i":40989,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":22,"q":"If Jasper’s football weighs 2 kg, how much force must he exert to accelerate the ball 5 m/s^2?","a":true,"a.t":"10 N"},"order":["s","f","qt","n","q","a"]},

@@ -20,7 +20,7 @@
 {"i":55468,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55469,"m":19},
 {"i":55470,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55471,"m":21},
+{"i":55471,"m":21,"set":{"a.ac":["120 kg*m^2"]}},
 {"i":55472,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55473,"m":23,"set":{"q":"For two complementary angles α and β, if sin(α) + sin(β) = 1/3, what is sin^3(α) + sin^3(β)?"}},
 {"i":55474,"m":24,"set":{"a.ac":["EtBr"]}},
@@ -50,7 +50,6 @@
 {"i":55498,"m":48,"set":{"q":"What event occurred around 12,900 years ago as a result of the weakening of the Atlantic meridional overturning circulation, causing a reversal to glacial conditions?"}},
 {"i":55499,"m":49}],
 [
-{"i":55500,"m":0},
 {"i":55501,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55502,"m":2},
 {"i":55503,"m":3},
@@ -123,7 +122,6 @@
 {"i":71440,"m":18,"set":{"a.ac":["20 g/kg","20 grams per kilogram"]}},
 {"i":71441,"m":19}],
 [
-{"i":55566,"m":20},
 {"i":55567,"m":21},
 {"i":55568,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55569,"m":23},
@@ -230,7 +228,7 @@
 [
 {"i":71464,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":55610,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":21,"q":"Calculate the change in entropy when a mol of gas is isothermally expanded from 100L to 271L.","a":true,"a.t":"nRln(271/100) = 8.314 J/K","pg":12},"order":["s","f","qt","n","q","a","pg"]}],
+{"i":55610,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":21,"q":"Calculate the change in entropy when a mol of gas is isothermally expanded from 100L to 271L.","a":true,"a.t":"8.3 J/K","pg":12},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":71465,"m":37}],
 [
@@ -250,7 +248,7 @@
 [
 {"i":71469,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":55615,"m":1,"set":{"a.t":"√3/3"}},
+{"i":55615,"m":1,"set":{"a.t":"√3/3","a.ac":["1/sqrt(3)"]}},
 {"i":55616,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":2,"q":"A reaction between the two solutions A and B has a rate constant k of 1. If A increases from 2.0 to 4.0 moles while B is held constant, the reaction rate is doubled. If B increases from 2.0 to 4.0 moles while A is held constant, the reaction rate is quadrupled. What is the order of the reaction?","a":true,"a.t":"3","a.ac":["3rd order"],"pg":2},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":118106,"m":3,"set":{"q":"List the following supercontinents from oldest to newest: I) Laurentia; II) Laurasia; III) Gondwana."}}],
@@ -301,7 +299,7 @@
 {"i":71480,"m":25,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":55629,"m":26,"set":{"a.ac":["double reciprocal plot"]}},
-{"i":55630,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":16,"q":"Name the third generation quarks in order of increasing mass.","a":true,"a.t":"Bottom, Top","pg":9},"order":["s","f","qt","n","q","a","pg"]},
+{"i":55630,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":16,"q":"Name the third generation quarks in order of increasing mass.","a":true,"a.t":"Bottom, Top","a.ac":["b, t"],"pg":9},"order":["s","f","qt","n","q","a","pg"]},
 {"i":125061,"m":28,"set":{"q":"How many unpaired electrons does an Fe^(3+) ion have?"},"del":["pg"],"order":["qt","n","s","f","q","a"]},
 {"i":55631,"m":29,"set":{"q":"How many total carbons are in the organic compound 1, 1-dichloro-3-ethyl-2,4 dimethylpentane?"}}],
 [
@@ -330,7 +328,7 @@
 {"i":55639,"m":44,"set":{"q":"Order the following steps in production of the receptor potential from first to occur to last to occur: I. Transducin activates the enzyme phosphodiesterase II. Na+ channels close when the cGMP detaches III. cis-retinal converted to trans-retinal, and rhodopsin is activated","a.t":"III, I, II"}},
 {"i":55635,"m":36,"set":{"f":"MC","n":null,"q":"Rounded to the nearest ten thousand, what is the distance between a satellite in a geosynchronous orbit and the center of the Earth?","c":true,"c.W":"10,000","c.X":"20,000","c.Y":"30,000","c.Z":"40,000","a.t":"40,000","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
-{"i":55640,"m":0},
+{"i":55640,"m":0,"set":{"a.ac":["lead-207","lead 207"]},"sub":{"a":["t","ac","rj"]}},
 {"i":55641,"m":1},
 {"i":55642,"m":2},
 {"i":55643,"m":3},
@@ -341,7 +339,7 @@
 {"i":55648,"m":8},
 {"i":55649,"m":9,"set":{"a.ac":["o-o, c-c, c=o"]}},
 {"i":55650,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55651,"m":11},
+{"i":55651,"m":11,"set":{"a.ac":["superconduction"]}},
 {"i":55652,"m":12},
 {"i":55653,"m":13,"set":{"a.ac":["T. aquaticus"]}},
 {"i":55654,"m":14},
@@ -351,7 +349,7 @@
 {"i":55658,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55659,"m":19,"set":{"a.ac":["octahedron"]}},
 {"i":55660,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55661,"m":21,"set":{"a.t":"8.3 × 10^3"}},
+{"i":55661,"m":21,"set":{"a.t":"1.3 × 10^3","a.ac":["1.3 x 10^3","1.3e3"]}},
 {"i":55662,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55663,"m":23},
 {"i":55664,"m":24},
@@ -360,7 +358,6 @@
 {"i":55667,"m":27},
 {"i":55668,"m":28},
 {"i":55669,"m":29},
-{"i":55670,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55671,"m":31},
 {"i":55672,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55673,"m":33},
@@ -370,7 +367,7 @@
 {"i":55677,"m":37},
 {"i":55678,"m":38,"set":{"a.ac":["neutral hydrogen","h i"]},"sub":{"a":["t","ac","rj"]}},
 {"i":55679,"m":39},
-{"i":55680,"m":40},
+{"i":55680,"m":40,"set":{"a.ac":["cerenkov radiation","cherenkov light"]}},
 {"i":55681,"m":41},
 {"i":55682,"m":42},
 {"i":55683,"m":43,"set":{"a.ac":["lh, gh"]}},
@@ -380,7 +377,7 @@
 {"i":55688,"m":48,"set":{"a.ac":["neutron degeneracy"]}},
 {"i":55689,"m":49,"set":{"a.t":"2, 1, 3","a.ac":["rock avalanche, mudflow, slump","2 1 3"]}}],
 [
-{"i":55690,"m":0},
+{"i":55690,"m":0,"set":{"a.t":"0","a.ac":["neutral"]}},
 {"i":55691,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55692,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55693,"m":3,"set":{"a.ac":["cao and co2"]}},
@@ -419,7 +416,7 @@
 {"i":55724,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55725,"m":39},
 {"i":55726,"m":40},
-{"i":55727,"m":41},
+{"i":55727,"m":41,"set":{"a.ac":["1/2, strong force","1/2 and strong interaction","0.5, strong"]}},
 {"i":55728,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55729,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55730,"m":44,"set":{"a.ac":["coccolithophores and foraminifera"]}},
@@ -462,9 +459,9 @@
 {"i":71490,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":71491,"m":27,"set":{"a.ac":["braided rivers"]}}],
 [
-{"i":55758,"m":28},
+{"i":55758,"m":28,"set":{"a.ac":["work done"]}},
 {"i":55759,"m":29},
-{"i":55760,"m":30,"set":{"s":"phys"}},
+{"i":55760,"m":30,"set":{"s":"phys","a.ac":["work done"]}},
 {"i":55761,"m":31,"set":{"s":"phys"}},
 {"i":55762,"m":32,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":125062,"m":33,"set":{"s":"phys","q":"Scientists at Brookhaven National Lab, Fermi, Lawrence Berkeley National Lab, and others around the world are building new focusing and kicker magnets for the LHC, which increase the chance of potential collisions. Which of the following terms describes the rate at which the particles are made to collide?"},"del":["pg"],"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}},
@@ -569,7 +566,7 @@
 [
 {"i":71290,"m":2}],
 [
-{"i":55790,"m":3}],
+{"i":55790,"m":3,"set":{"a.ac":["faraday's law of induction"]}}],
 [
 {"i":71291,"m":4}],
 [
@@ -594,10 +591,7 @@
 [
 {"i":55796,"m":16}],
 [
-{"i":71299,"m":-1,"set":{"s":"phys","f":"MC","qt":"tossup","n":10,"q":"A pendulum follows simple harmonic motion when angle theta is smaller than","c":true,"c.W":"⅙ radians","c.X":"¼ radians","c.Y":"⅓ radians","c.Z":"½ radians","a":true,"a.t":"¼ radians","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":55797,"m":17,"set":{"a.t":"2"}}],
-[
+{"i":71299,"m":-1,"set":{"s":"phys","f":"MC","qt":"tossup","n":10,"q":"A pendulum follows simple harmonic motion when angle theta is smaller than","c":true,"c.W":"⅙ radians","c.X":"¼ radians","c.Y":"⅓ radians","c.Z":"½ radians","a":true,"a.t":"¼ radians","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":71300,"m":18}],
 [
 {"i":55798,"m":19}],
@@ -634,7 +628,6 @@
 [
 {"i":71310,"m":35,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":55806,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":86001,"m":37,"set":{"a.ac":["pillow basalt"]}},
 {"i":55807,"m":38}],
 [
@@ -725,11 +718,10 @@
 [
 {"i":71335,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":22,"q":"What is the velocity of the center of mass after a 50 kg object initially at rest explodes into 4 equal sized pieces each of which have no angular momentum around the axis?","a":true,"a.t":"0"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":55829,"m":38},
+{"i":55829,"m":38,"set":{"a.t":"ANGULAR MOMENTUM"}},
 {"i":125064,"m":39,"del":["pg"],"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":55830,"m":40},
-{"i":125065,"m":41,"set":{"a.t":"5/2 R","a.ac":["2.5R","2.5 R"]},"del":["pg"],"order":["qt","n","s","f","q","a"]},
-{"i":55831,"m":42,"set":{"q":"The angular momentum of a round hollow ball with a mass and radius of 1 kilogram and 6 meters, respectively, is L=t^4+3t^3+6t^2+10t+15, where t is time. What is the angular velocity over the time interval from initial t=0 to t=5 seconds, in radians per second?"}}],
+{"i":125065,"m":41,"set":{"a.t":"5/2 R","a.ac":["2.5R","2.5 R"]},"del":["pg"],"order":["qt","n","s","f","q","a"]}],
 [
 {"i":71336,"m":43,"set":{"a.ac":["Hematopoietin","EPO"]}}],
 [
@@ -742,17 +734,17 @@
 {"i":55837,"m":8},
 {"i":55838,"m":10},
 {"i":55839,"m":12},
-{"i":55840,"m":14},
+{"i":55840,"m":14,"set":{"a.ac":["1:1"]}},
 {"i":55841,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":9,"q":"What formation occurs as large masses of granite are exposed and the upper layers sheet off in onion like layers?","a":true,"a.t":"Exfoliation dome","pg":5},"order":["s","f","qt","n","q","a","pg"]},
 {"i":55842,"m":17,"set":{"a.t":"x=5e^(−bt)","a.ac":["x(t)=5e^(-bt)"]}},
 {"i":55843,"m":19,"set":{"a.ac":["programmed cell death"]}},
 {"i":55844,"m":21,"set":{"a.ac":["sodium nitrite"]}},
-{"i":55845,"m":23},
+{"i":55845,"m":23,"set":{"a.ac":["33.4 kpa","3.34 × 10^4 pa"]}},
 {"i":55846,"m":24,"set":{"c.Z":"Environmental lapse rate is less than wet adiabatic lapse rate"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55847,"m":26},
 {"i":55848,"m":28},
 {"i":55849,"m":30,"set":{"q":"Identify all of the following three factors that would increase the C-N bond stretching frequency in the Fe(CN)6^(4-) ion: I. Oxidizing Fe(II) to Fe(III) with DDQ II. Substituting half the CN^(-) ligands with H2O ligands III. Replacing Fe(II) with Ni(II)"}},
-{"i":55850,"m":32,"set":{"a.t":"7.5 × 10^6 m/s"}},
+{"i":55850,"m":32,"set":{"a.t":"7.5 × 10^6 m/s","a.ac":["7500000 m/s"]}},
 {"i":55851,"m":34},
 {"i":55852,"m":36,"set":{"a.ac":["t tauri"]}},
 {"i":55853,"m":38,"set":{"a.ac":["X chromosome and Xist gene"]}},
@@ -866,7 +858,7 @@
 [
 {"i":71360,"m":10}],
 [
-{"i":55889,"m":11}],
+{"i":55889,"m":11,"set":{"a.t":"640 N","a.ac":["640","640 newtons"]}}],
 [
 {"i":71361,"m":12,"set":{"a.t":"0"}}],
 [
@@ -903,7 +895,7 @@
 [
 {"i":71369,"m":28}],
 [
-{"i":55899,"m":29},
+{"i":55899,"m":29,"set":{"a.ac":["einstein's equivalence principle"]}},
 {"i":86005,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55900,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":17,"q":"Given that the heat of formation for one mole of NO2(g) is +33.9 kJ/mol and that the heat of formation for one mole of NO(g) is +90.4 kJ/mol, what is ΔH of the synthesis reaction between NO and O2 that produces 1 mole of NO2?","a":true,"a.t":"-56.5 kJ/mol","pg":9},"order":["s","f","qt","n","q","a","pg"]}],
 [
@@ -937,7 +929,7 @@
 [
 {"i":71377,"m":0}],
 [
-{"i":55909,"m":1},
+{"i":55909,"m":1,"set":{"a.ac":["u, d, s, c, b, t"]}},
 {"i":125072,"m":2,"del":["pg"],"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":55910,"m":3}],
 [
@@ -967,10 +959,7 @@
 [
 {"i":55918,"m":18,"set":{"a.t":"Protein Kinase C and Ca^(2+)","a.ac":["PKC and calcium","protein kinase C and calcium"]}}],
 [
-{"i":71383,"m":19}],
-[
-{"i":55919,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
+{"i":71383,"m":19},
 {"i":71384,"m":21}],
 [
 {"i":55920,"m":22,"set":{"q":"Which of the following is why the observed van’t hoff's factor for an electrolyte is less than the expected factor?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
@@ -987,7 +976,7 @@
 [
 {"i":71387,"m":-1,"set":{"s":"phys","f":"MC","qt":"tossup","n":16,"q":"Which of the following orders the 4 fundamental forces from weakest to strongest?","c":true,"c.W":"Gravity, Weak, Strong, Electromagnetic","c.X":"Weak, Gravity, Electromagnetic, Strong","c.Y":"Gravity, Weak, Electromagnetic, Strong","c.Z":"Gravity, Electromagnetic, Weak, Strong","a":true,"a.t":"Gravity, Weak, Electromagnetic, Strong","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":55924,"m":29},
+{"i":55924,"m":29,"set":{"a.ac":["124 m/h and 20 m/h","124, 20","124 and 20"]}},
 {"i":55925,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":17,"q":"How many sigma and pi bonds respectively are present within one molecule of 2-pentene?","a":true,"a.t":"14 sigma, 1 pi","a.ac":["14, 1"],"pg":9},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":71389,"m":31,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
@@ -1049,7 +1038,7 @@
 [
 {"i":71402,"m":14}],
 [
-{"i":55942,"m":15,"set":{"a.t":"3 only"}},
+{"i":55942,"m":15,"set":{"a.t":"1 AND 3","a.ac":["1, 3","1 3","decreasing the length and increasing the principal quantum number"]}},
 {"i":86010,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":10,"q":"Order the following 3 minerals in order of increasing hardness? 1. Diamond 2. Talc 3. Quartz","a":true,"a.t":"2, 3, 1","pg":6},"order":["s","f","qt","n","q","a","pg"]},
 {"i":55943,"m":16,"set":{"a.ac":["cyanite"]}}],
 [
@@ -1058,10 +1047,7 @@
 [
 {"i":55945,"m":20}],
 [
-{"i":71405,"m":21}],
-[
-{"i":55946,"m":22}],
-[
+{"i":71405,"m":21},
 {"i":71406,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":55947,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
@@ -1160,7 +1146,7 @@
 [
 {"i":71429,"m":26}],
 [
-{"i":55972,"m":27},
+{"i":55972,"m":27,"set":{"a.ac":["0.2 rad/s"]}},
 {"i":86013,"m":28,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55973,"m":29,"set":{"q":"The reversible oxidation of Ce^(3+) to Ce^(4+), with standard potential –1.7 V, is performed against a reference hydrogen electrode held at a pH of 0 with an applied potential difference that increases linearly with time. The absorbance of Ce^(4+) is monitored throughout the experiment with a spectrophotometer. Identify all of the following three statements that are true: I. The absorbance of the solution increases linearly with time II. The absorbance is maximal when the applied potential is 1.7 V III. The pH of the solution increases"}}],
 [
@@ -1173,7 +1159,7 @@
 [
 {"i":71432,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":55977,"m":37}],
+{"i":55977,"m":37,"set":{"a.ac":["increasing temperature"]}}],
 [
 {"i":71433,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":20,"q":"Identify all of the following three models in which the HOMO-LUMO gap increases in energy with increasing principal quantum number: I. Bohr hydrogen atom II. 1-dimensional box III. Spherical potential well","a":true,"a.t":"II, III"},"order":["s","f","qt","n","q","a"]}],
 [

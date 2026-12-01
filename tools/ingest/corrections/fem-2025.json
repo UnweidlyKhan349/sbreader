@@ -29,7 +29,7 @@
 {"i":8536,"m":16,"set":{"q":"Surrounded by unrelated ion transporters and structural proteins, the in-jectisome apparatus responsible for extending bacterial flagella shares significant homology with proteins used for Type III secretion systems. This can be attributed to the bacterial flagellum forming through what general process in which biological structures are evolutionarily repurposed?"}},
 {"i":8537,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":53564,"m":362,"set":{"q":"An airplane flying at constant velocity v with power output P experiences quadratic drag. If an identical airplane is flying at velocity 3v, what is its power output in terms of P?","a.t":"27P"}}],
+{"i":53564,"m":362,"set":{"q":"An airplane flying at constant velocity v with power output P experiences quadratic drag. If an identical airplane is flying at velocity 3v, what is its power output in terms of P?","a.t":"27P","a.ac":["27 times P"]}}],
 [
 {"i":8539,"m":19,"set":{"a.t":"4"}}],
 [
@@ -90,7 +90,7 @@
 {"i":8585,"m":16,"set":{"q":"Dr. Mopuri is experimenting in his kitchen lab and is making a tropical potassium smoothie. He mixes potassium chromate in water which forms chromate and potassium ions. He accidentally spills extra potassium nitrate, adding even more potassium ions into the mixture. Which of the following statements is true with respect to the reaction quotient, Q compared to equilibrium constant, K for the dissolution of potassium chromate?","c.W":"Q is greater than K","c.X":"Q is less than K","c.Y":"Q is exactly equal to K","c.Z":"Q is approximately equal to K","a.t":"Q is greater than K"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8586,"m":17,"set":{"q":"Which of the following best explains why the electrophilic aromatic substitution of nitrobenzene with Br2 is slower than benzene itself?","a.t":"The nitro group strongly deactivates the benzene ring via M and I effects"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":53576,"m":94,"set":{"q":"Roshan throws an object of mass 2 kg in a constant gravitational field downwards of magnitude 10 N/kg. There is a constant wind force to the left of magnitude 20 N. At what acute angle, measured with respect to the horizontal and in degrees, must he throw the ball to maximize the distance between its landing point and its initial position?","a.t":"22.5°"}}],
+{"i":53576,"m":94,"set":{"q":"Roshan throws an object of mass 2 kg in a constant gravitational field downwards of magnitude 10 N/kg. There is a constant wind force to the left of magnitude 20 N. At what acute angle, measured with respect to the horizontal and in degrees, must he throw the ball to maximize the distance between its landing point and its initial position?","a.t":"67.5°"}}],
 [
 {"i":71092,"m":19,"set":{"q":"A charged capacitor of capacitance 2F is connected in series with a 3Ω resistor. If the capacitor is then discharged, to the nearest tenth of a second how long does it take for the charge on the capacitor to drop to 50% of its initial value?"}}],
 [
@@ -156,7 +156,7 @@
 {"i":8634,"m":16,"set":{"q":"Inside of a container, Rutvik adds acetone to iodine (I2) and sodium hydroxide (NaOH). Identify all of the following three statements that are true regarding the reaction: 1) It leads to the formation of a yellow precipitate 2) It creates a carboxylic acid 3) In the end, it creates a triiodomethyl ketone","a.t":"1, 2"}},
 {"i":8635,"m":17,"set":{"q":"Two identical point charges with equal and opposite charges are fixed a certain distance apart. The positive charge is at the origin and the negative charge is at x = 2. Identify all of the following three regions that contain a point that experiences zero electric field: 1) x < 0 2) 0 < x ≤ 2 3) x > 2","a.t":"None","a.ac":["no regions"]}}],
 [
-{"i":53584,"m":58,"set":{"a.t":"2.5"}}],
+{"i":53584,"m":58,"set":{"a.t":"2/5","a.ac":["0.4"]}}],
 [
 {"i":8637,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":13,"q":"Identify all of the following three environmental conditions that are conducive to the formation of dust devils: 1) Rough terrain 2) Strong winds 3) Clear skies","a":true,"a.t":"3","pg":12},"order":["s","f","qt","n","q","a","pg"]},
 {"i":8638,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":13,"q":"While lag deposits are a leading theory to explain the formation of desert pavement in aeolian environments, they can also occur in other environments. Which of the following sedimentary rocks would most likely form from a lag deposit in a fluvial environment?","c":true,"c.W":"Shale","c.X":"Arkose","c.Y":"Conglomerate","c.Z":"Breccia","a":true,"a.t":"Conglomerate","a.l":"Y","pg":12},"order":["s","f","qt","n","q","a","c","pg"]}],
@@ -293,7 +293,7 @@
 {"i":8741,"m":22},
 {"i":8742,"m":23,"set":{"c.W":"Accurate, proportional to T^3","c.X":"Accurate, proportional to T^4","c.Y":"Inaccurate, proportional to T^3","c.Z":"Inaccurate, proportional to T^4","a.t":"Accurate, proportional to T^3"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":53606,"m":140,"set":{"a.t":"1024"}}],
+{"i":53606,"m":140,"set":{"a.t":"1/256","a.ac":["2^-8","1/2^8"]}}],
 [
 {"i":8743,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":18,"q":"Which of the following best explains why white dwarfs cannot act as pulsars?","c":true,"c.W":"White dwarfs do not have strong enough magnetic fields","c.X":"Electron degeneracy pressure cannot support the rapid spin of pulsars","c.Y":"White dwarfs are not massive enough to generate significant radiation","c.Z":"White dwarfs lack free electrons required to generate synchrotron jets","a":true,"a.t":"Electron degeneracy pressure cannot support the rapid spin of pulsars","a.l":"X","pg":14},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8744,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":18,"q":"Identify all of the following four quantities for an air parcel that increase with increasing temperature, assuming all other variables remain constant: 1) Water vapor pressure 2) Saturation vapor pressure 3) Relative humidity 4) Dew point","a":true,"a.t":"2 only","pg":15},"order":["s","f","qt","n","q","a","pg"]},
@@ -660,7 +660,7 @@
 {"i":9050,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":16,"q":"In the sodium potassium antiporter, also known as the Na-K pump, how many Na^+ and K^+ ions, respectively, are transported per ATP?","c":true,"c.W":"3, 2","c.X":"3, 1","c.Y":"2, 3","c.Z":"1, 1","a":true,"a.t":"3, 2","a.l":"W","pg":12},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":9051,"m":24,"set":{"a.ac":["agamospermy"]}}],
 [
-{"i":53548,"m":215,"set":{"f":"SA","q":"A mass-spring system has a mass of 3kg and a spring constant of 300 N/m. If it is pulled back at an amplitude of 2 meters, what is its velocity when it reaches its equilibrium position?","a.t":"20"}}],
+{"i":53548,"m":215,"set":{"f":"SA","q":"A mass-spring system has a mass of 3kg and a spring constant of 300 N/m. If it is pulled back at an amplitude of 2 meters, what is its velocity when it reaches its equilibrium position?","a.t":"20","a.ac":["20 m/s"]}}],
 [
 {"i":9052,"m":26,"set":{"a.t":"500/ε_0","a.ac":["500 / epsilon_0 N/C"]}}],
 [

@@ -581,7 +581,7 @@
 [
 {"i":44897,"m":0,"set":{"c.W":"(5, π/5)","c.X":"(5, π/6)","c.Y":"(5, π/7)","c.Z":"(5, π/8)","a.t":"(5, π/8)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":44902,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":7,"q":"Hafnium 178m2 is a candidate for experiments studying induced gamma emission, a controversial process which has the potential for use in nuclear weaponry. This process involves the fluorescent emission of gamma rays from a metastable atomic nucleus. What is the term given to these high-energy metastable states of atomic nuclei?","a":true,"a.t":"Nuclear isomers","pg":8},"order":["s","f","qt","n","q","a","pg"]}],
+{"i":44902,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":7,"q":"Hafnium 178m2 is a candidate for experiments studying induced gamma emission, a controversial process which has the potential for use in nuclear weaponry. This process involves the fluorescent emission of gamma rays from a metastable atomic nucleus. What is the term given to these high-energy metastable states of atomic nuclei?","a":true,"a.t":"Nuclear isomers","a.ac":["isomers"],"pg":8},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":69717,"m":321,"set":{"q":"Use implicit differentiation to solve for dy/dx of x^2 + y^2 = r^2."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [

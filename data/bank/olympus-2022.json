@@ -581,7 +581,7 @@
 {"rl":"Olympus_DE1","r":6,"u":"https://lebot.djiang.xyz/packets/Prometheus%202023/Olympus_DE1.pdf","q":[
 {"i":44897,"s":"math","f":"MC","qt":"tossup","n":2,"q":"Which of the following polar numbers has the largest x value in rectangular coordinates?","a":{"t":"(5, π/8)","l":"Z"},"c":{"W":"(5, π/5)","X":"(5, π/6)","Y":"(5, π/7)","Z":"(5, π/8)"},"pg":3}]},
 {"rl":"Olympus_DE8","r":13,"u":"https://lebot.djiang.xyz/packets/Prometheus%202023/Olympus_DE8.pdf","q":[
-{"i":44902,"s":"phys","f":"SA","qt":"bonus","n":7,"q":"Hafnium 178m2 is a candidate for experiments studying induced gamma emission, a controversial process which has the potential for use in nuclear weaponry. This process involves the fluorescent emission of gamma rays from a metastable atomic nucleus. What is the term given to these high-energy metastable states of atomic nuclei?","a":{"t":"Nuclear isomers"},"pg":8}]},
+{"i":44902,"s":"phys","f":"SA","qt":"bonus","n":7,"q":"Hafnium 178m2 is a candidate for experiments studying induced gamma emission, a controversial process which has the potential for use in nuclear weaponry. This process involves the fluorescent emission of gamma rays from a metastable atomic nucleus. What is the term given to these high-energy metastable states of atomic nuclei?","a":{"t":"Nuclear isomers","ac":["isomers"]},"pg":8}]},
 {"rl":"Olympus_DE1","r":6,"u":"https://drive.google.com/drive/folders/1C_59S8dXNWHTH5087uxhJ1rmU54aosSw","q":[
 {"i":69717,"s":"math","f":"MC","qt":"bonus","n":2,"q":"Use implicit differentiation to solve for dy/dx of x^2 + y^2 = r^2.","a":{"t":"−x/y","l":"W"},"c":{"W":"−x/y","X":"x/y","Y":"−y/x","Z":"y/x"}}]},
 {"rl":"Olympus_DE1","r":6,"u":"https://drive.google.com/file/d/1f2_p8mGvnz5onpIoGfcmmqPpAlnS0pxg/view","q":[
