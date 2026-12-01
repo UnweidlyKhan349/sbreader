@@ -199,7 +199,7 @@
 {"i":23205,"m":27,"set":{"a.ac":["Helicobacter pylori"]}},
 {"i":23206,"m":28,"set":{"a.ac":["hadronic jets"]}}],
 [
-{"i":69325,"m":29}],
+{"i":69325,"m":29,"set":{"a.ac":["0.8"]}}],
 [
 {"i":23208,"m":-1,"set":{"s":"energy","f":"MC","qt":"tossup","n":19,"q":"Which of the following is NOT a route to artificial general intelligence that is generally considered promising by researchers?","c":true,"c.W":"Whole brain emulation","c.X":"Quantum computation","c.Y":"Turing test success","c.Z":"De novo AGI","a":true,"a.t":"Turing test success","a.l":"Y","pg":19},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":23209,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":19,"q":"Identify all of the following three situations that may potentially be examples of the unilateralist’s curse in AI development: 1) Tragedy of the Commons; 2) Gain-of-function research leading to engineered pandemics; 3) Geoengineering.","a":true,"a.t":"All","pg":19},"order":["s","f","qt","n","q","a","pg"]},
@@ -912,7 +912,7 @@
 {"i":23828,"m":27},
 {"i":23829,"m":28}],
 [
-{"i":69390,"m":29,"set":{"q":"Incompressible air travels through a tunnel of cross-sectional area 240 square meters at 7 meters per second. What is the new air velocity in the tunnel while a train with cross sectional area of 100 square meters goes through?"}}],
+{"i":69390,"m":29,"set":{"q":"Incompressible air travels through a tunnel of cross-sectional area 240 square meters at 7 meters per second. What is the new air velocity in the tunnel while a train with cross sectional area of 100 square meters goes through?","a.ac":["12 m/s"]}}],
 [
 {"i":23831,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":19,"q":"What term describes a utility function which will accept the first possibility considered that is above a certain utility threshold, regardless of whether this option produces the greatest possible utility?","a":true,"a.t":"Satisficing","a.ac":["Satisficer","Satisfice"],"pg":19},"order":["s","f","qt","n","q","a","pg"]},
 {"i":23832,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":19,"q":"It has been speculated that an AGI which satisfices its reward function would be safer than an AGI maximizer. What behavior is considered the main contributor to existential risk specifically from a satisficing AGI?","c":true,"c.W":"Self-modifying source code so the utility function is always satisfied","c.X":"Self-modifying source code into a maximizing utility function","c.Y":"Preventing any human behavior that would create a maximizer","c.Z":"Using all the world’s resources to build more satisficing AGI","a":true,"a.t":"Self-modifying source code into a maximizing utility function","a.l":"X","pg":19},"order":["s","f","qt","n","q","a","c","pg"]},

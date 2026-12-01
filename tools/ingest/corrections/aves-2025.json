@@ -541,9 +541,9 @@
 [
 {"i":70766,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":6,"q":"Rohan expands the binomial (ax + b)^6 and notices that the sum of the coefficients of the polynomial is 64, where a and b are real numbers and x is the variable. Identify all of the following three possible ordered pairs (a, b) that satisfy this condition: 1) (2, 0); 2) (-1, 3); 3) (5, -3).","a":true,"a.t":"All of them"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":70767,"m":15},
+{"i":70767,"m":15,"set":{"a.ac":["50 kg"]}},
 {"i":70769,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70770,"m":34,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70770,"m":34,"set":{"a.t":"Positive x","a.l":"W"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":85464,"m":11,"set":{"n":null,"q":"An isosceles trapezoid has bases of length 4 and 8. If a circle can be inscribed inside it, what is the radius of the circle?","c":true,"c.W":"√5","c.X":"2√2","c.Y":"3","c.Z":"2√3","a.t":"2√2","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}]
 ]

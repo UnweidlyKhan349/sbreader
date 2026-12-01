@@ -13422,3 +13422,685 @@
 41382|q|["mass 100kg","mass 1000kg"]
 54994|q|["halfway between the jackfruit and the fulcrum","halfway between the apple and the fulcrum"]
 39004|rmac|2*sqrt(g/(3L))
+== wave 8 (chunks 91-100)
+68021|rm|Wire E field is J/sigma so doubling the current doubles E and the flux through a cross section; nothing listed stays constant
+68122|a|Y
+68711|a|1 Kelvin
+68733|a|8 Kelvin/second
+68729|a|Reduced Planck constant
+68781|a|1.9 × 10^10 N m^2/C
+69165|rmac|100
+68329|ac|kq^2Ra/(a^2-R^2)^2
+68368|ac|R*omega_0/3
+68397|ac|(hbar^2/2m)(3pi^2 n)^(2/3)
+68426|ac|tangential E and normal D
+68465|ac|arccos(g/(R omega^2))
+68485|ac|7.5 rho v^2
+68531|ac|Routh reduction
+68552|ac|8GM/3c^2
+68686|ac|L^-2
+68690|ac|eigenmodes
+68694|ac|T
+68694|ac|temp
+68702|ac|P and T
+68744|ac|k
+68744|ac|wavevector
+68753|ac|Z
+68788|ac|center of gravity
+68788|ac|centre of mass
+68805|ac|grey body
+68809|ac|linear
+68870|ac|an electron gas
+68874|ac|T^3
+68878|ac|spherical harmonics Y_lm
+68879|ac|isochoric and isentropic
+68919|ac|Meissner-Ochsenfeld effect
+68986|ac|(-1,-2)
+69264|ac|i - 4j + 3k
+69325|ac|0.8
+69390|ac|12 m/s
+69419|ac|T
+69419|ac|temp
+69441|ac|Townsend avalanche
+69458|ac|stress tensor and strain tensor
+69576|ac|ferroelectric materials
+69646|ac|10
+69684|ac|-5 J
+69726|ac|Hagedorn temp
+69765|ac|plus or minus 3
+69818|ac|8/7
+69831|ac|work done
+69831|ac|work done by the gas
+70060|a|Y
+70368|rm|A Carnot heat pump has COP 800/300 = 267 percent and none of the choices; 38 percent is the Carnot engine efficiency
+70456|rm|M = chi H gives 2/3 (or 8/3 for constant B); the key 1/4 matches neither reading
+70700|a|1/5
+70770|a|W
+71397|a|200 Megahertz
+71459|a|5m
+73659|rm|Key 4 is far too low; the Taylor remainder bound for 4cos(2t) at t = 4 needs a degree above 20
+70105|q|["O n a circular","On a circular"]
+69865|ac|(20, 10)
+69903|ac|amplitude and phase
+69940|ac|uncertainty principle
+70201|ac|elastic modulus
+70201|ac|modulus of elasticity
+70233|ac|energy gap
+70234|ac|1/sqrt(3)
+70254|ac|quantum superposition
+70277|ac|(1/2)^7
+70296|ac|1 and 5 m/s
+70339|ac|49 joules
+70350|ac|16
+70370|ac|e+
+70370|ac|antielectron
+70468|ac|3 s
+70468|ac|3 seconds
+70512|ac|energy and y momentum
+70651|ac|2c/3
+70651|ac|2/3 c
+70702|ac|4 kg m^2
+70767|ac|50 kg
+70776|ac|positive z
+70794|ac|tanh
+70794|ac|hyperbolic tan
+70979|ac|dispersion equation
+70981|ac|9e3
+70981|ac|9 x 10^3
+71043|ac|4c/5
+71097|ac|3
+71259|ac|Killing field
+71267|ac|Sturm Liouville problem
+71294|ac|R and C
+71307|ac|mass, charge, spin
+71335|ac|0 m/s
+71360|ac|helium nucleus
+71369|ac|0.87c
+71405|ac|tangent theta
+71413|ac|10/e0
+71447|ac|inverse meters
+71447|ac|per meter
+71447|ac|inverse meter
+71472|ac|45 degrees
+71495|ac|0 J
+71509|ac|no change
+71509|ac|stays the same
+71509|ac|unchanged
+72072|ac|0.0002
+72118|ac|top
+72118|ac|t quark
+72164|ac|position vs time and position vs velocity
+72210|ac|8/17
+72262|ac|statement 1
+72304|ac|Hagedorn limiting temperature
+72330|ac|Casimir force
+72331|ac|muonic hydrogen atom
+72346|ac|x4
+72346|ac|quadruples
+72375|ac|lambda*sqrt(6)/2
+73649|ac|0.002
+73665|ac|Joule-Kelvin effect
+70350|rj|1:16
+73993|q|["scientists at SLAC discovered","scientists at CERN discovered"]
+74054|rm|Both W and X are also false for a series RLC (below resonance current leads; above, voltage leads), so several choices are NOT true.
+84993|a|Shockley-Queisser limit
+85877|a|REDUCED PLANCK CONSTANT
+85480|a|1
+73744|ac|curie temperature
+73769|ac|0 K
+73769|ac|zero kelvin
+73769|ac|0 kelvin
+73778|ac|W+, W-, Z
+73827|ac|solar cells
+73827|ac|photovoltaic cells
+73827|ac|PV
+73854|ac|power inverter
+73854|ac|DC to AC inverter
+73865|ac|weak force
+73945|ac|sqrt(8) v
+73970|ac|plutonium-239
+74015|ac|e=mc^2
+74070|ac|Z0
+74572|ac|0 J
+74582|ac|1.25 rad/s
+74582|ac|1.25 radians per second
+74584|ac|SM
+74602|ac|3.6 m/s
+84587|ac|12 J/(mol K)
+84631|ac|gravity and electromagnetism
+84642|ac|12/13
+84675|ac|flavor oscillation
+84723|ac|233 and 235
+84723|ac|U-233 and U-235
+84733|ac|S=-3, Q=-e
+84733|ac|-3, -1
+84756|ac|energy gap
+84766|ac|Trouton's law
+84777|ac|-2
+84777|ac|inverse square
+84788|ac|-4/17
+84800|ac|1/4 g
+84822|ac|mach 2
+84833|ac|1.7 kJ
+84856|ac|r^-2
+84856|ac|1/r^2
+84868|ac|spontaneous nuclear fission
+84869|ac|21 km/s
+84878|ac|neel point
+84879|ac|low resistance, P
+84890|ac|3000 m/s
+84958|ac|10 meters, 4 meters
+84969|ac|-pi
+84993|ac|detailed balance limit
+85013|ac|remanent magnetization
+85013|ac|remnant magnetization
+85013|ac|retentivity
+85014|ac|alpha
+85025|ac|Pontecorvo-Maki-Nakagawa-Sakata matrix
+85025|ac|neutrino mixing matrix
+85059|ac|Ising spin model
+85070|ac|7/2 kg m^2
+85070|ac|3.5 kg m^2
+85088|ac|principle of corresponding states
+85104|ac|equal area rule
+85104|ac|Maxwell equal area construction
+85105|ac|reciprocal lattice vector G
+85122|ac|ergodic assumption
+85130|ac|h/(2e)
+85149|ac|Mermin-Wagner-Hohenberg theorem
+85158|ac|isochrone curve
+85159|ac|sqrt(8)
+85851|ac|2L^2 kg m^2
+85865|ac|ion trapping
+85865|ac|ion trap method
+85866|ac|3c/4
+85877|ac|hbar
+85877|ac|h bar
+85877|ac|planck constant over 2 pi
+85909|ac|abs
+85909|ac|modulus
+86000|ac|weber, henry, debye
+86083|ac|-8
+86094|ac|work done
+86094|ac|work done by the gas
+86101|ac|elastic modulus
+86101|ac|modulus of elasticity
+86105|ac|T^1
+86105|ac|first power
+86105|ac|linearly
+86137|ac|rotational inertia
+86137|ac|I
+86144|ac|refraction of light
+86144|ac|light refraction
+86148|ac|2x
+86148|ac|twice
+86148|ac|doubles
+86158|ac|r^-4
+86170|ac|brownian movement
+73822|rj|100 to 1
+86974|a|mg/3
+86190|ac|thermal radiation
+86190|ac|electromagnetic radiation
+86230|ac|electron hole
+86273|ac|1 up and 2 down
+86273|ac|1 up, 2 down
+86288|ac|15
+86309|ac|pair creation
+86309|ac|electron-positron pair production
+86317|ac|2^3
+86317|ac|factor of 8
+86317|ac|8x
+86358|ac|2k ln 2
+86372|ac|tennis racquet theorem
+86372|ac|Dzhanibekov effect
+86373|ac|1 A
+86373|ac|1 amp
+86392|ac|2/sqrt(3)
+86393|ac|Foucault currents
+86415|ac|action integral
+86435|ac|superposition principle
+86435|ac|principle of superposition
+86436|ac|k
+86436|ac|k_B
+86469|ac|-y
+86469|ac|-y direction
+86479|ac|one thirty-second
+86487|ac|half the Compton wavelength
+86501|ac|Hohmann transfer orbit
+86501|ac|Hohmann maneuver
+86511|ac|Helmholtz function
+86543|ac|H
+86588|ac|one ninth
+86614|ac|polarizing angle
+86625|ac|1/sqrt(3)
+86641|ac|auxetic materials
+86645|ac|energy eigenstate
+87053|ac|3.75
+87073|ac|5.9 × 10^5 Pa
+87083|ac|zero
+87112|ac|Ampere's law with Maxwell's correction
+87233|ac|doubles
+87233|ac|2x
+87233|ac|factor of 2
+87242|ac|Maxwell distribution
+87292|ac|0
+87292|ac|zero
+87302|ac|dynamical Casimir effect
+87312|ac|thermoelectric Peltier effect
+87313|ac|4pi^2e-7
+87322|ac|(1/8)R
+87343|ac|6x
+87343|ac|6 times
+87362|ac|deconfinement temperature
+87373|ac|Hamilton operator
+87373|ac|H
+87382|ac|Cauchy equation of motion
+87383|ac|meters per second squared
+87401|ac|Josephson tunnel junction
+87402|ac|h/(2e)
+87411|ac|stimulated emission of radiation
+87412|ac|charm quark, quark composition of protons and neutrons, tau lepton
+87422|ac|64x
+87422|ac|64 times P
+87432|ac|double beta decay without neutrinos
+87452|ac|ergoregion
+87462|ac|3c/5
+87471|ac|Fulling-Davies-Unruh effect
+87471|ac|Unruh radiation
+87471|ac|Davies-Unruh effect
+87472|ac|doubles
+87472|ac|2x
+87482|ac|16x
+87482|ac|16 times P
+87496|ac|nuclear spallation
+87496|ac|spallation reaction
+87503|ac|quasiperiodic motion
+87519|ac|x = 1/6, y = 0
+87521|ac|50 D
+87521|ac|50 dioptres
+87521|ac|50 m^-1
+87525|ac|Ampere's law with Maxwell's correction
+87525|ac|Ampere's law with displacement current
+96053|ac|half the escape velocity of Earth
+96054|ac|Pascal's law of pressure
+96468|ac|533 and 547
+96469|ac|4π seconds
+96478|ac|Kirchhoff's current law
+96478|ac|KCL
+96478|ac|Kirchhoff's first law
+96488|ac|superposition of forces
+96489|ac|4x
+96489|ac|4 times R
+96521|ac|45/R K
+96583|ac|tau, Z, top, proton
+96615|ac|1:1
+96624|ac|R
+96624|ac|gas constant
+96624|ac|molar gas constant
+96657|ac|x = 4, y = 0
+96676|ac|brachistochrone curve
+96676|ac|inverted cycloid
+96677|ac|5.0*10^-27 kg m/s
+96696|ac|polarizing angle
+96697|ac|2:1
+96716|ac|k_B
+96716|ac|k
+96736|ac|tennis racquet theorem
+96736|ac|Dzhanibekov effect
+96767|ac|conservation of angular momentum
+96767|ac|L
+96777|ac|thermoelectric Seebeck effect
+96786|ac|twice
+96786|ac|2x
+96786|ac|doubles
+86186|rj|1, 2, 3
+86186|rj|2, 3, 1
+96857|q|["The total energy of a system as the number of its microstates goes to 1","The entropy of a system as the number of its microstates goes to 1"]
+97006|q|["2π√(g/L)","2π√(L/g)"]
+97386|rm|Both a low-pass and a high-pass filter can be built from an RL circuit, so two choices are right.
+97446|rm|Both the magnetic spin and the spin quantum number are not results of the Schrodinger equation, so two choices are right.
+96817|ac|15 yrs
+96847|ac|none
+96856|ac|mu_B
+96866|ac|magnetostrictive effect
+96896|ac|mk^-2
+96907|ac|1.2 x 10^2
+96907|ac|1.2e2
+96916|ac|state probabilities
+96956|ac|hagedorn temp
+96976|ac|delta function
+96976|ac|dirac delta distribution
+96986|ac|self-adjoint operator
+96996|ac|action variable
+97057|ac|linear momentum
+97057|ac|change in momentum
+97066|ac|coriolis effect
+97067|ac|third law
+97067|ac|law of action and reaction
+97076|ac|thermal energy and sound
+97086|ac|none
+97106|ac|triple point of water
+97176|ac|none
+97177|ac|sqrt(20)
+97187|ac|250 yrs
+97216|ac|x
+97256|ac|pauli principle
+97257|ac|lambda divided by 1800
+97277|ac|virtual photon
+97297|ac|electron spin
+97297|ac|spin angular momentum
+97306|ac|piezoelectric effect
+97306|ac|the piezoelectric effect
+97346|ac|lenz's rule
+97366|ac|18 times
+97366|ac|18x
+97376|ac|einstein's equivalence principle
+97427|ac|1.2 x 10^2 hz
+97436|ac|action integral
+97436|ac|classical action
+97466|ac|stark splitting
+97486|ac|cavitation bubbles
+97486|ac|vapor cavities
+97496|ac|double refraction
+97507|ac|cuberoot(2)E
+56608|rm|Both X (3.4 nm is the helical pitch; base spacing is 0.34 nm) and Z (3-prime hydroxyl and 5-prime phosphate is correct) are false
+56676|a|INTERMEMBRANE SPACE
+57169|a|BUBBLE NETTING
+57169|ac|bubble net feeding
+57169|ac|bubble net
+55999|ac|T cells and B cells
+56012|ac|2 cotyledons
+56023|ac|37 C
+56027|ac|kingdom and phylum
+56064|ac|genus level
+56089|ac|adrenals
+56103|ac|3' UUU 5'
+56103|ac|uracil uracil uracil
+56129|ac|rod-shaped
+56147|ac|tear fluid
+56184|ac|attenuating the virus
+56212|ac|collenchyma cells
+56225|ac|amine and carboxyl
+56226|ac|sodium and potassium ions
+56264|ac|ribosome mitochondrion erythrocyte monocyte
+56280|ac|COOH
+56280|ac|carboxylic acid group
+56281|ac|DNA pol
+56295|ac|secondary structure
+56309|ac|photolysis
+56329|ac|phloem tissue
+56333|ac|gram negative enteric bacillus
+56346|ac|immunoglobulin E
+56361|ac|mitochondrial matrix
+56374|ac|1 ovum
+56426|ac|sclerenchyma cells
+56458|ac|deoxyribose
+56472|ac|alpha and beta tubulin
+56535|ac|1 2 3
+56549|ac|red bread mold
+56576|ac|G1 S G2
+56576|ac|G1, S, G2
+56576|ac|gap 1, synthesis, gap 2
+56577|ac|G1
+56577|ac|gap 1
+56577|ac|G1 phase
+56621|ac|B2
+56670|ac|3' end
+56677|ac|T4 and epinephrine
+56677|ac|adrenaline and thyroxine
+56682|ac|DNA pol III
+56697|ac|RNA pol
+56697|ac|RNAP
+56742|ac|reduced NAD
+56775|ac|vitamin B12
+56775|ac|cobalamin
+56775|ac|B-12
+56879|ac|3'
+56879|ac|3'-OH
+56984|ac|heel bone
+57164|ac|it would decrease
+57192|ac|analogy
+57225|ac|acoustic melon
+57249|ac|sponges
+57298|ac|freshwater snail
+57339|ac|parietal cell
+57339|ac|parietal cells
+57339|ac|oxyntic cell
+57530|q|["within the past ten years","in 2006"]
+57879|rm|Claim about a recent CDC breakthrough is undated, outdated and not a verified fact
+58074|a|Y
+58264|a|SCHISTOSOMIASIS
+57943|rmac|TETANY
+58518|rmac|CYTOKINESIS
+57524|ac|PEPC
+57530|ac|baiji
+57530|ac|baiji dolphin
+57536|ac|Ca2+
+57558|ac|heart valves
+57558|ac|AV valves
+57558|ac|atrioventricular valves
+57703|ac|zymogenic cells
+57703|ac|peptic cells
+57760|ac|fibrous cartilage
+57789|ac|Ca++
+57803|ac|sodium and potassium ions
+57811|ac|ETC
+57811|ac|electron transport chain
+57831|ac|urate
+57960|ac|3:1
+57960|ac|3/1
+58006|ac|Krebs cycle and glycolysis
+58204|ac|3 and 2
+58210|ac|n=1, s=2
+58346|ac|testicles
+58347|ac|C4 and CAM
+58347|ac|C4 plants and CAM plants
+58440|ac|light-independent reactions
+58440|ac|dark reactions
+58440|ac|Calvin-Benson cycle
+58466|ac|they dissolve
+58466|ac|the shells dissolve
+58674|ac|1/2
+58686|ac|O-
+58686|ac|O neg
+58725|ac|misfolded proteins
+58741|ac|lactate
+58824|ac|classical conditioning
+57853|rj|endoderm, mesoderm, ectoderm
+58881|a|RADIAL
+59046|a|IgG
+59276|a|GYMNOSPERMS, MOSSES, FERNS
+59518|a|PECCARIES, CAMELS, GOATS, AND BISON
+59672|a|COELOM
+59804|a|MANGANESE AND SELENIUM
+60199|rmac|MYOCONDITIS
+58940|q|["chlorine ring","chlorin ring"]
+58839|ac|convergence
+58881|ac|superficial radial nerve
+58890|ac|sympatric speciation
+58939|ac|calvin-benson cycle
+58939|ac|light independent reactions
+58943|ac|golgi
+58943|ac|golgi body
+59024|ac|ATP synthetase
+59024|ac|complex V
+59046|ac|immunoglobulin G
+59085|ac|genetic mapping
+59085|ac|chromosome mapping
+59123|ac|1/4
+59123|ac|0.25
+59128|ac|1, 3, 5
+59150|ac|natural selection and drift
+59150|ac|selection and genetic drift
+59164|ac|macrophage
+59164|ac|macrophages
+59166|ac|alpha helix
+59166|ac|alpha-helix
+59175|ac|SA node, AV node, bundle of His, bundle branches, Purkinje fibers
+59202|ac|microtubules and actin filaments
+59243|ac|thyroxin
+59300|ac|monoecious plant
+59315|ac|CO2 fixation
+59315|ac|carbon dioxide fixation
+59316|ac|G3P
+59316|ac|GAP
+59316|ac|PGAL
+59323|ac|medulla
+59433|ac|somatic motor system
+59518|ac|1, 2, 3, 4
+59518|ac|peccaries, camels, goats, and bison
+59534|ac|southern blotting
+59534|ac|southern hybridization
+59672|ac|coelomic cavity
+59699|ac|PYY
+59734|ac|ESC
+59759|ac|gastropod
+59759|ac|gastropods
+59766|ac|bicarbonate
+59766|ac|sodium hydrogen carbonate
+59794|ac|chitin and beta-glucans
+59804|ac|1, 5
+59804|ac|manganese and selenium
+59843|ac|tracheae
+59843|ac|tracheal tubes
+59872|ac|hepatitis A
+59872|ac|hep A
+59902|ac|obligate brood parasite
+59906|ac|atypical nevus
+59906|ac|atypical mole
+59906|ac|Clark nevus
+59921|ac|endotoxins
+59921|ac|bacterial endotoxins
+59931|ac|mastocytes
+59935|ac|agrobacterium tumefaciens
+60058|ac|moulting
+60146|ac|cellulosic ethanol
+60146|ac|bioethanol
+60271|ac|mitochondrial matrix
+60421|a|X
+60754|rm|Diatoms have chlorophyll a and c (not a and b), so choice X is also not a characteristic and two choices fit
+60775|rmac|AMINE BOND
+61265|rm|Question asks for four characteristics but the key gives only one
+61529|rmac|FERRITIN
+60282|ac|komodo monitor
+60294|ac|pioneer community
+60319|ac|short-sightedness
+60377|ac|primary endosymbiosis
+60377|ac|endosymbiotic theory
+60390|ac|aposematic coloration
+60390|ac|warning coloration
+60416|ac|heterokaryon, fungi
+60441|ac|pyruvic acid
+60506|ac|platypus
+60515|ac|linnaeus
+60515|ac|carl linnaeus
+60515|ac|carolus linnaeus
+60522|ac|primary active transport
+60531|ac|tubulin dimer
+60544|ac|aba
+60617|ac|most recent common ancestor
+60617|ac|mrca
+60646|ac|antennae
+60708|ac|countercurrent heat exchanger
+60731|ac|heterozygote
+60774|ac|tp53
+60774|ac|p53 protein
+60774|ac|tumor protein p53
+60835|ac|gap 1
+60835|ac|g1 phase
+60907|ac|chemolithotroph
+60925|ac|alternative rna splicing
+60934|ac|ovogenesis
+60949|ac|myosin ii
+60955|ac|denaturation annealing extension
+60960|ac|anabolism
+60960|ac|anabolic
+60960|ac|anabolic pathway
+61070|ac|cf
+61139|ac|single strand dna binding protein
+61195|ac|marchantiophyta
+61340|ac|allosteric modulation
+61340|ac|allostery
+61381|ac|ca2+
+61425|ac|california grunion
+61454|ac|crocodylia
+61477|ac|hox genes
+61633|ac|hydrogen bonding
+61196|rj|3' AUG UUU UAG 5'
+61879|rmac|RENAL CORTEX
+61934|a|COELOM
+62006|rm|Cocaine blocks reuptake, not release, so choices X and Z are both mismatched
+61681|ac|DNA helicase
+61727|ac|PTH and calcitonin
+61727|ac|calcitonin and PTH
+61763|ac|dark reactions
+61778|ac|ascending, transverse, descending, sigmoid
+61825|ac|molecular oxygen
+61842|ac|A, B, O, AB
+61842|ac|all four
+61842|ac|A B AB O
+61916|ac|prion proteins
+61934|ac|true coelom
+61934|ac|coelomic cavity
+62018|ac|sarcopterygians
+62060|ac|ovovivipary
+62068|ac|Benedict's reagent
+62072|ac|soy
+62072|ac|soya
+62107|ac|ETC, glycolysis, citric acid cycle
+62125|ac|oxyntic cells
+62175|ac|cAMP and DAG
+62309|ac|P680 chlorophyll
+62309|ac|photosystem II P680
+62326|ac|CD4 T cells
+62326|ac|TH cells
+62338|ac|maximum parsimony
+62339|ac|RNAi
+62362|ac|immunoglobulin M
+62378|ac|neuroglia
+62379|ac|K-selected
+62390|ac|caecum
+62410|ac|nematode
+62410|ac|nematodes
+62417|ac|zymogenic cells
+62417|ac|peptic cells
+62431|ac|AQP
+62459|ac|lycophyta
+62459|ac|lycopods
+62479|ac|meristem
+62479|ac|meristems
+62489|ac|RA
+62499|ac|butterfly wings and bird wings
+62499|ac|2) butterfly wings and bird wings
+62512|ac|chemiosmotic coupling
+62512|ac|chemiosmotic theory
+62529|ac|Drosophila
+62529|ac|fruit flies
+62529|ac|D. melanogaster
+62550|ac|RA
+62551|ac|promoter region
+62593|ac|adhering junctions
+62621|ac|Hardy-Weinberg equilibrium
+62621|ac|Hardy Weinberg law
+62661|ac|catecholamine hormones
+62709|ac|occluding junctions
+62709|ac|zonula occludens
+62824|ac|brown adipose tissue
+62824|ac|BAT
+62824|ac|brown adipose
+62839|ac|restriction endonuclease
+62839|ac|restriction endonucleases
+62841|ac|facultative anaerobic
+62864|ac|B12
+62864|ac|vitamin B12
+62868|ac|G1P
+62868|ac|glucose-1-P
+62871|ac|10th cranial nerve
+62900|ac|interstitial cells
+62900|ac|interstitial cells of Leydig
+62918|ac|basic local alignment search tool
+62919|ac|confocal laser scanning microscopy
+62930|ac|TMV
+62931|ac|cranial nerve X
+63045|ac|Pseudomonadota
+63053|ac|Frank-Starling mechanism

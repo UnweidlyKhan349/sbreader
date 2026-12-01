@@ -592,7 +592,7 @@
 {"rl":"Olympus_DE2","r":7,"u":"https://drive.google.com/file/d/1hx-_QN7qCh6IttZ-UneMOezmQ95yfhS_/view","q":[
 {"i":69725,"s":"math","f":"SA","qt":"bonus","n":8,"q":"Triangle ABC has side AB with length 8, side AC with length 6√2, and angle A measuring 45 degrees. What is the tangent of angle B?","a":{"t":"3"}}]},
 {"rl":"Olympus_DE2","r":7,"u":"https://drive.google.com/drive/folders/1C_59S8dXNWHTH5087uxhJ1rmU54aosSw","q":[
-{"i":69726,"s":"phys","f":"SA","qt":"tossup","n":12,"q":"The J/Ψ meson is expected to melt beyond what temperature, the temperature at which all hadronic matter is expected to convert into quark matter?","a":{"t":"Hagedorn temperature"}},
+{"i":69726,"s":"phys","f":"SA","qt":"tossup","n":12,"q":"The J/Ψ meson is expected to melt beyond what temperature, the temperature at which all hadronic matter is expected to convert into quark matter?","a":{"t":"Hagedorn temperature","ac":["Hagedorn temp"]}},
 {"i":69727,"s":"phys","f":"MC","qt":"bonus","n":12,"q":"A cloud of gas has an ideal gas equation given as p = ρRT/m where ρ is the constant density of the cloud and m is the individual mass of each gas molecule. The phase speed in the cloud would then be proportional to what power of temperature?","a":{"t":"1/2","l":"X"},"c":{"W":"-1/2","X":"1/2","Y":"-3/2","Z":"3/2"}},
 {"i":69728,"s":"chem","f":"MC","qt":"bonus","n":15,"q":"The ring-opening reaction of an epoxide with which of the following ions has the lowest equilibrium constant?","a":{"t":"Chloride","l":"X"},"c":{"W":"Methyl","X":"Chloride","Y":"Hydronium","Z":"Hydroxide"}}]},
 {"rl":"Olympus_DE2","r":7,"u":"https://drive.google.com/file/d/1hx-_QN7qCh6IttZ-UneMOezmQ95yfhS_/view","q":[
@@ -637,7 +637,7 @@
 {"rl":"Olympus_RR3","r":3,"u":"https://drive.google.com/drive/folders/1C_59S8dXNWHTH5087uxhJ1rmU54aosSw","q":[
 {"i":69764,"s":"chem","f":"SA","qt":"bonus","n":3,"q":"The face-on-face overlap of two dxy orbitals creates what type of exotic bond?","a":{"t":"Delta bond"}}]},
 {"rl":"Olympus_RR3","r":3,"u":"https://drive.google.com/file/d/1Zafecg9Y247CR7_gAmHxzrIu1lRtjhW3/view","q":[
-{"i":69765,"s":"phys","f":"SA","qt":"bonus","n":6,"q":"A particle’s position on the x-axis is given by the equation x = t^3 − 27t + 4, where t is in seconds. At what values of t is its velocity equal to 0?","a":{"t":"3 and -3"}},
+{"i":69765,"s":"phys","f":"SA","qt":"bonus","n":6,"q":"A particle’s position on the x-axis is given by the equation x = t^3 − 27t + 4, where t is in seconds. At what values of t is its velocity equal to 0?","a":{"t":"3 and -3","ac":["plus or minus 3"]}},
 {"i":69766,"s":"phys","f":"SA","qt":"bonus","n":12,"q":"Derek is moving at 0.8c in the y-direction and appears to be 2 meters tall in his frame of reference along the y-direction. To an observer, how tall does Derek appear, in meters?","a":{"t":"1.2 meters"}}]},
 {"rl":"Olympus_RR3","r":3,"u":"https://drive.google.com/drive/folders/1C_59S8dXNWHTH5087uxhJ1rmU54aosSw","q":[
 {"i":69767,"s":"math","f":"SA","qt":"tossup","n":20,"q":"What is the directrix of the parabola with equation y = 2x^2?","a":{"t":"y = −1/8","ac":["−1/8","y=-0.125"]}}]},

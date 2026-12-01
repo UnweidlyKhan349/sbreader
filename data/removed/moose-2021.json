@@ -1,5 +1,8 @@
 [
 {"rl": "Round 7", "r": 7, "u": "https://speriphery.com/query","q":[
 {"i":73980,"s":"math","f":"SA","qt":"tossup","n":10,"q":"By name or number, order the following 4 mathematical discoveries from earliest to latest: 1) Euler discovers how to construct a 17 sided polygon 2) Euclid writes the Elements 3) Heron's formula is discovered 4) The golden ratio is discovered","a":{"t":"2, 3, 4, 1"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Round 9", "r": 9, "u": "https://speriphery.com/query","q":[
+{"i":74054,"s":"phys","f":"MC","qt":"bonus","n":7,"q":"Which of the following is NOT true of an RLC circuit?","a":{"t":"The total impedance of the circuit can be reduced by arranging all the resistors in series","l":"Z"},"c":{"W":"At frequencies lower than the resonant frequency the voltage leads the current","X":"At frequencies higher than the resonant frequency the current leads the voltage","Y":"The total impedance of the circuit can be reduced by arranging all the resistors in parallel","Z":"The total impedance of the circuit can be reduced by arranging all the resistors in series"},"x":"Both W and X are also false for a series RLC (below resonance current leads; above, voltage leads), so several choices are NOT true."}
 ]}
 ]

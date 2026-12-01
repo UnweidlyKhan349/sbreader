@@ -592,7 +592,7 @@
 [
 {"i":69725,"m":11,"set":{"q":"Triangle ABC has side AB with length 8, side AC with length 6√2, and angle A measuring 45 degrees. What is the tangent of angle B?"}}],
 [
-{"i":69726,"m":378,"set":{"q":"The J/Ψ meson is expected to melt beyond what temperature, the temperature at which all hadronic matter is expected to convert into quark matter?"}},
+{"i":69726,"m":378,"set":{"q":"The J/Ψ meson is expected to melt beyond what temperature, the temperature at which all hadronic matter is expected to convert into quark matter?","a.ac":["Hagedorn temp"]}},
 {"i":69727,"m":379,"set":{"q":"A cloud of gas has an ideal gas equation given as p = ρRT/m where ρ is the constant density of the cloud and m is the individual mass of each gas molecule. The phase speed in the cloud would then be proportional to what power of temperature?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69728,"m":383,"set":{"q":"The ring-opening reaction of an epoxide with which of the following ions has the lowest equilibrium constant?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
@@ -637,7 +637,7 @@
 [
 {"i":69764,"m":283}],
 [
-{"i":69765,"m":9,"set":{"q":"A particle’s position on the x-axis is given by the equation x = t^3 − 27t + 4, where t is in seconds. At what values of t is its velocity equal to 0?"}},
+{"i":69765,"m":9,"set":{"q":"A particle’s position on the x-axis is given by the equation x = t^3 − 27t + 4, where t is in seconds. At what values of t is its velocity equal to 0?","a.ac":["plus or minus 3"]}},
 {"i":69766,"m":19,"set":{"q":"Derek is moving at 0.8c in the y-direction and appears to be 2 meters tall in his frame of reference along the y-direction. To an observer, how tall does Derek appear, in meters?"}}],
 [
 {"i":69767,"m":310,"set":{"q":"What is the directrix of the parabola with equation y = 2x^2?","a.ac":["−1/8","y=-0.125"]}}],

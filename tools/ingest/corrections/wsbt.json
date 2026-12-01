@@ -428,7 +428,7 @@
 {"i":31219,"m":43,"set":{"q":"Rank the following three bonds by increasing bond dissociation energy; 1) Oxygen sp^2 bonded to hydrogen; 2) Carbon sp^2 bonded to Hydrogen; 3) Carbon sp bonded to Hydrogen;","a.t":"2,3,1"}},
 {"i":31220,"m":44}],
 [
-{"i":69646,"m":6},
+{"i":69646,"m":6,"set":{"a.ac":["10"]}},
 {"i":69650,"m":19,"set":{"q":"An object traveling under a constant acceleration of 8m/s^2 with an initial velocity of 8m/s. The object travels 60 meters after a certain amount of time. How long, in seconds, is the object in motion?"}},
 {"i":69652,"m":26,"set":{"a.t":"ANTHRACITE","a.ac":["anthracite coal"]}}],
 [
@@ -440,7 +440,7 @@
 {"i":69675,"m":25,"set":{"q":"Alice is studying protein-induced membrane curvature. She finds that a variety of membrane proteins which cause membrane curvature contain a shared sequence of amino acids. What is the name of this protein structure, characterized by a conserved sequence of positively charged amino acid residues?"}}],
 [
 {"i":69683,"m":22,"set":{"s":"bio"}},
-{"i":69684,"m":31,"set":{"f":"SA","a.t":"-5"}},
+{"i":69684,"m":31,"set":{"f":"SA","a.t":"-5","a.ac":["-5 J"]}},
 {"i":69686,"m":44,"set":{"q":"Identify the following metals that are substitution-inert. 1) Chromium^(3+) 2) Vanadium^(2+) 3) Mercury^(2+)"}}],
 [
 {"i":69690,"m":38,"set":{"a.t":"32","a.ac":["32x"]}}],

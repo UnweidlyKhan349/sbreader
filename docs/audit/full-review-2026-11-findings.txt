@@ -35203,3 +35203,1862 @@
 67952|alt|5:1 ;; 5 to 1
 67952|not|1/5 ;; 0.2
 67961|alt|1 kg ;; 1 kilogram ;; 1.0
+== chunk 091 (wave 8)
+68021|a|NONE|Wire E field is J/sigma so doubling the current doubles E and the flux through a cross section; nothing listed stays constant
+68122|a|Y|At constant pressure work P*dV is larger than isothermal, adiabatic or free expansion for the same volume change
+68711|a|1 Kelvin|T_s = T*sqrt(R/(2d)) = 400*sqrt(5e5/4e10) = 1.4 K, about 1 K
+68733|a|8 Kelvin/second|dT/dt = 0.01*(64+720+0) = 7.84, which rounds to 8
+68729|a|Reduced Planck constant|Spin angular momentum is measured in units of hbar; the Bohr magneton is a unit of magnetic moment
+68781|a|1.9 × 10^10 N m^2/C|Solid angle of the pentagon from height 5.5 m is about 1.07 sr, so flux is 2*1.07/(4*pi*eps0) = 1.9e10
+69165|a|1|ALSO ACCEPTED entry 100 is wrong; the Eotvos number is about 1 (10^0)
+67981|alt|2 1 3 ;; sphere, cylinder, hoop ;; solid sphere, solid cylinder, hoop
+67981|not|3, 1, 2 ;; 1, 2, 3
+67982|alt|0.5
+67991|alt|12.5
+67992|alt|50
+68002|alt|8e-6 ;; 8*10^-6
+68021|alt|none
+68022|alt|6.25
+68031|alt|2400
+68051|not|1/3
+68062|alt|50
+68071|alt|destructive ;; destructive interference
+68071|not|constructive interference
+68072|alt|800
+68072|not|600
+68081|alt|2.5
+68102|alt|135
+68141|alt|2 ;; gravitational force
+68141|not|1 and 3
+68150|alt|0.3
+68161|alt|1 and 2 ;; 1 2 ;; leptons and fermions
+68161|not|2 and 3 ;; 1 only
+68200|alt|wave function ;; psi
+68201|alt|3 1 2 ;; circular, parabolic, hyperbolic
+68201|not|2, 1, 3 ;; 1, 2, 3
+68231|alt|0.5 ;; 0.50 s
+68241|alt|0 N/C
+68260|alt|1.5 V
+68279|alt|3 C0 ;; 3C
+68318|alt|sqrt(3g/L)
+68329|alt|kq^2Ra/(a^2-R^2)^2
+68339|alt|3.1e-6 ;; 3.1*10^-6
+68349|alt|0.03125
+68359|alt|17-12sqrt(2)
+68368|alt|R*omega_0/3 ;; (1/3)R*omega
+68397|alt|(hbar^2/2m)(3pi^2 n)^(2/3)
+68417|alt|Mgd/(I omega_s)
+68426|alt|1 and 3 ;; 1 3 ;; tangential E and normal D
+68426|not|1 and 2 ;; 2 and 3
+68437|alt|1/3 + sqrt(3)/(2pi) ;; 0.609
+68465|alt|arccos(g/(R omega^2))
+68484|alt|5E_1 ;; 5E1
+68485|alt|7.5 rho v^2 ;; 15/2 rho v^2
+68494|alt|4aT^3/3
+68503|alt|E/c^2
+68522|alt|(v/c)^2 ;; beta^2
+68531|alt|Routhian ;; Routh reduction ;; Routhian reduction
+68542|alt|-1
+68542|not|1
+68552|alt|8GM/3c^2
+68561|alt|resistor, inductor, capacitor ;; R resistor, L inductor, C capacitor
+68566|alt|0.667 ;; 66.7%
+68686|alt|-2 ;; L^-2
+68686|not|2
+68690|alt|normal mode ;; normal modes ;; eigenmodes
+68694|alt|T ;; temp
+68695|alt|20 J
+68695|not|12 Joules ;; 4 Joules
+68698|alt|Dulong-Petit ;; Dulong Petit law
+68702|alt|1 and 4 ;; P and T ;; pressure and temperature
+68702|not|1 and 3
+68709|alt|3f
+68709|not|f/3
+68713|alt|saddle ;; saddle points
+68716|alt|1, 3, 5 ;; 1 3 5
+68716|not|1 2 3 5 ;; 1 3 4
+68717|alt|0
+68729|alt|hbar ;; h-bar ;; reduced Planck's constant
+68744|alt|k ;; wavevector
+68745|alt|-2
+68753|alt|partition function ;; Z
+68767|alt|0.5 ;; 1/2 ohm
+68771|alt|2*pi*sqrt(3) ;; 10.88
+68783|alt|4
+68784|alt|180 N/m ;; 180
+68788|alt|center of gravity ;; centre of mass
+68789|alt|isothermal
+68790|alt|-1
+68790|not|1
+68801|alt|1.5*sqrt(6) v ;; 3sqrt(6)/2 v
+68804|alt|1
+68804|not|2
+68805|alt|grey body ;; gray body
+68809|alt|1 ;; linear
+68810|alt|1 and 2 ;; 1 2
+68810|not|1, 2, 3
+68812|alt|Einstein field equations ;; field equations
+68814|alt|15 m/s^2
+68815|alt|23
+68828|alt|3 2 1
+68828|not|1, 2, 3
+68830|alt|3, 4 ;; 3 4
+68830|not|3 only ;; 1 and 3
+68832|alt|1, 3 ;; 1 3
+68842|alt|1, 4 ;; 1 4 ;; adiabatic and isothermal
+68859|alt|the skin effect ;; skin depth effect
+68869|alt|Yukawa ;; Yukawa potential
+68870|alt|electron ;; an electron gas
+68874|alt|3 ;; T^3 ;; cubed
+68874|not|4 ;; 2
+68878|alt|spherical harmonic ;; spherical harmonics Y_lm
+68879|alt|volume and entropy ;; isochoric and adiabatic ;; isochoric and isentropic
+68879|not|temperature and volume
+68887|alt|1, 3 ;; 1 3 ;; acceleration and momentum
+68890|alt|2, 3 ;; 2 3
+68890|not|1 and 2 ;; 2 only
+68918|alt|zero
+68918|not|1
+68919|alt|Meissner ;; Meissner-Ochsenfeld effect
+68923|alt|1.89 ;; 36/19 microfarads
+68934|alt|15/pi ;; 4.77 N
+68942|alt|2 and 3 ;; 2, 3 ;; 2 3
+68964|alt|gauge transformation ;; gauge transformations
+68977|alt|2 ;; 2 ohms
+68977|not|4 ohms
+68978|alt|2 ;; neutron ;; neutrons
+68986|alt|2 ;; (-1,-2)
+68992|alt|5 ;; 5 m/s
+68993|alt|3e-27 ;; 3*10^-27 m
+69007|alt|15 ohms
+69007|not|7.6 ;; 5.1
+69081|alt|none ;; none of them
+69088|not|1 ;; 2
+69130|not|4 ;; 1/2
+69169|alt|6 A
+69222|alt|1 2 3 ;; carbon, nitrogen, oxygen
+69264|alt|(1,-4,3) ;; i - 4j + 3k
+69264|not|(-1, 4, -3)
+69284|alt|1 and 3 ;; 1 3
+69284|not|1 and 2
+69325|alt|0.8 ;; 0.8c
+69330|alt|0 ;; zero ;; 0 J
+69331|alt|bhang meter
+69390|alt|12 m/s
+69394|alt|1, 3 ;; 1 3
+69404|alt|2.6 seconds
+69416|alt|Poynting
+69417|alt|2, 3 ;; 2 3 ;; spacelike and lightlike
+69417|not|1 and 2 ;; 1 and 3
+69419|alt|T ;; temp
+69440|alt|Langmuir
+69441|alt|avalanche ;; Townsend avalanche
+69453|alt|6 R
+69453|not|3R ;; 4R
+69458|alt|stress and strain ;; stress tensor and strain tensor
+69513|alt|0.4 meters ;; 40 cm
+69576|alt|ferroelectrics ;; ferroelectric materials
+69579|alt|3*sqrt(11) ;; 9.95 N
+69587|alt|22 m/s^2
+69608|alt|-750 ;; -750 J
+69618|alt|Planck ;; Planck's law
+69646|alt|10 amps ;; 10
+69650|alt|3 seconds
+69684|alt|-5 J
+69700|alt|2
+69726|alt|Hagedorn ;; Hagedorn temp
+69735|alt|3 times
+69765|alt|-3, 3 ;; plus or minus 3
+69766|alt|1.2 ;; 1.2 m
+69778|alt|eddy current ;; Foucault currents
+69785|alt|2, 3 ;; 2 3 ;; leptons and quarks
+69785|not|1 and 2
+69790|alt|60 ;; 60 V
+69795|alt|18 ;; 18 J
+69797|alt|cosmic ray
+69798|alt|space-time
+69818|alt|8/7 ;; 1.14 m/s
+69831|alt|work done ;; work done by the gas
+69840|alt|36000 J ;; 3.6e4
+69843|alt|20 ;; 20 m/s
+69845|alt|800 ;; 800 Hz
+69846|alt|50 ;; 50 N
+== chunk 092 (wave 8)
+70060|a|Y|Entropy is a state function so a reversible path between the same states gives the same change as the irreversible one
+70368|rm||A Carnot heat pump has COP 800/300 = 267 percent and none of the choices; 38 percent is the Carnot engine efficiency
+70456|rm||M = chi H gives 2/3 (or 8/3 for constant B); the key 1/4 matches neither reading
+70700|a|1/5|Series Q = sqrt(L/C)/R = 5 gives sqrt(L/C) = 25 with R = 5; parallel Q = R/sqrt(L/C) = 1/5
+70770|a|W|F = qv x B with v along +z and F along +y needs B along +x since z cross x = y
+71397|a|200 Megahertz|Receding source is redshifted: 400 * sqrt(0.4/1.6) = 200 MHz
+71459|a|5m|Pulling down 10 m through a mechanical advantage of 2 lifts the cat 5 m, not 20 m
+73659|rm||Key 4 is far too low; the Taylor remainder bound for 4cos(2t) at t = 4 needs a degree above 20
+70105|q|["O n a circular","On a circular"]|Stray space in the first word
+69865|alt|20i + 10j ;; (20, 10)
+69893|alt|sqrt(3)F ;; sqrt(3) F
+69893|not|F ;; 2F
+69900|alt|-2E
+69903|alt|1, 3 ;; amplitude and phase
+69914|not|9 ;; 4.5
+69936|alt|8t^5/3 ;; 8/3 t^5
+69940|alt|uncertainty principle ;; Heisenberg uncertainty principle
+69946|alt|600
+69946|not|100 ;; 500
+69960|alt|3 ;; arsenic
+69960|not|1 and 3 ;; 2
+69976|not|Doppler effect
+69980|alt|16 epsilon0 ;; 16 epsilon naught ;; 16e0
+69981|alt|2.4e-6 ;; 2.4 x 10^-6 ;; 2.4*10^-6
+69990|alt|Thomson
+69990|not|Compton scattering ;; Rayleigh scattering
+70010|not|voltage
+70066|alt|sqrt(3)A ;; sqrt(3) A
+70068|alt|13.8 ;; 13.8 m
+70081|not|1.5
+70193|alt|sqrt(6) ;; sqrt 6
+70193|not|1/sqrt(6) ;; 6
+70196|alt|1e-6 ;; 1 x 10^-6 ;; 10^-6
+70201|alt|elastic modulus ;; modulus of elasticity ;; Young modulus
+70233|alt|bandgap ;; energy gap
+70234|alt|1/sqrt(3) ;; 0.577
+70243|alt|5.2 ;; 5.2 kilojoules ;; 5200 J
+70254|alt|quantum superposition
+70254|not|entanglement
+70255|alt|30 kPa ;; 3e4
+70260|alt|75 ;; 0.75 ;; 3/4
+70277|alt|(1/2)^7
+70296|alt|1, 5 ;; 1 and 5 m/s
+70296|not|5 and 1 ;; 3 and 5
+70329|alt|2, 3 ;; momentum and spin
+70329|not|1 and 2 ;; 2 only
+70337|alt|1/4 ;; .25
+70339|alt|49 J ;; 49 joules
+70350|alt|16 ;; 16 to 1
+70350|not|4:1 ;; 1:16
+70370|alt|e+ ;; antielectron
+70370|not|electron ;; neutrino
+70377|alt|5/2 ;; 2.5 N
+70468|alt|3 s ;; 3 seconds
+70471|alt|2, 3
+70471|not|1 and 2 ;; 3 only
+70489|alt|exciton
+70512|alt|1, 3 ;; energy and y momentum
+70512|not|1 and 2 ;; 2 and 3
+70522|alt|two thirds
+70523|alt|10 ;; 10 m/s
+70626|alt|1, 2, 3 ;; all three
+70651|alt|2c/3 ;; 2/3 c
+70655|alt|none ;; none of them
+70655|not|1 ;; 3
+70685|alt|(100,250) ;; 100, 250
+70690|alt|0.35 mol ;; 0.35 moles
+70691|alt|100000 ;; 100 kW ;; 1e5
+70700|alt|0.2 ;; 1/5
+70702|alt|4 kg m^2
+70753|alt|Landau level ;; Landau quantization
+70759|alt|1800 N
+70767|alt|50 kg
+70776|alt|positive z ;; +z ;; up
+70785|alt|3 ;; sheet
+70786|alt|104000 Pa ;; 1.04e5 Pa
+70794|alt|tanh ;; hyperbolic tan
+70795|alt|phonon
+70809|alt|5 ;; 5 m
+70813|alt|1 and 3
+70842|alt|1, 3, 4 ;; I, III, IV
+70852|alt|3 ;; x = 0.5
+70852|not|I ;; II
+70858|alt|2, 3 ;; Rankine and Kelvin
+70858|not|II only ;; 3 only
+70864|alt|9 ;; 9 joules
+70866|alt|1 and 3 ;; I, III
+70866|not|1 and 2 ;; all
+70949|alt|4G/9 ;; (4/9)G
+70949|not|9/4 G ;; G
+70979|alt|dispersion ;; dispersion equation
+70979|not|wave equation
+70981|alt|9e3 ;; 9 x 10^3 ;; 9000 m
+71001|alt|0.012 s ;; 0.012 seconds
+71004|alt|35 +- 1.3 ;; 35 plus or minus 1.3
+71009|alt|BEC ;; Bose Einstein condensate
+71009|not|Fermi condensate
+71012|alt|6.6e-11 ;; 6.6 x 10^-11
+71021|alt|8/7 uF
+71043|alt|4c/5 ;; 4/5 c
+71043|not|1.25c ;; 0.8
+71047|alt|destructive interference
+71047|not|constructive
+71092|alt|4.2 s ;; 4.2 seconds
+71097|alt|3 ;; 3 seconds
+71109|alt|8 m/s
+71130|alt|1e17 ;; 10^17 J
+71136|alt|30 degrees
+71136|not|60 ;; 45
+71142|alt|Earnshaw ;; Earnshaws theorem
+71142|not|Gauss's theorem ;; Bell's theorem
+71256|alt|heat of vaporization ;; enthalpy of vaporization
+71258|alt|Dirac
+71258|not|Schrodinger equation ;; Klein-Gordon equation
+71259|alt|Killing vector ;; Killing field
+71263|alt|Euler angle
+71264|alt|excitons
+71264|not|phonon ;; polaron
+71267|alt|Sturm-Liouville ;; Sturm Liouville problem
+71273|alt|190 nm ;; 190 nanometers
+71290|alt|0.25 ;; 1/4
+71294|alt|resistor, capacitor ;; R and C ;; capacitor and resistor
+71303|alt|750 N
+71307|alt|mass, charge, spin ;; mass, charge, angular momentum
+71318|alt|p-n junction ;; p n junction
+71319|alt|Meissner ;; Meissner-Ochsenfeld
+71319|not|Hall effect ;; Josephson effect
+71327|not|80 ;; 10^8
+71335|alt|0 m/s
+71341|alt|I ;; 1
+71341|not|I and II ;; I, II, III
+71346|alt|all ;; 1, 2, 3
+71346|not|I and II ;; II only
+71356|alt|20 ;; 20 meters per second
+71360|alt|alpha ;; alpha particles ;; helium nucleus
+71369|alt|0.87 ;; 0.87c
+71372|alt|360
+71377|alt|mass, charge, spin ;; mass, electric charge, angular momentum
+71383|alt|245 J ;; 245 joules
+71397|alt|200 ;; 200 MHz
+71397|not|500 megahertz ;; 300
+71405|alt|tan(θ) ;; tangent theta
+71413|alt|10/ε0 ;; 10/epsilon0 ;; 10/e0
+71419|alt|weak, strong, electromagnetic ;; 1 2 3
+71424|alt|doubling the mass ;; 1 only
+71424|not|1 and 2 ;; 3
+71429|alt|cylinder, cylinder, sphere
+71447|alt|inverse meters ;; per meter ;; inverse meter
+71451|alt|10 s ;; 10
+71459|alt|5 ;; 5 meters ;; 5 m
+71472|alt|45 degrees ;; pi/4
+71483|alt|1, 2 ;; electric field and force ;; I and II
+71495|alt|zero ;; 0 J
+71509|alt|no change ;; stays the same ;; unchanged
+71529|alt|5/4
+71541|alt|1, 3 ;; 1 and 3
+71541|not|1 only ;; all three
+72027|alt|25% ;; 25 percent
+72028|alt|20 kg m^2/s
+72055|alt|314 Wb ;; 100pi
+72071|alt|2.5 A ;; 2.5 amps
+72072|alt|2e-4 ;; 2 x 10^-4 ;; 0.0002
+72080|alt|(64/5)pi ;; 12.8pi
+72088|alt|1, 2, 3 ;; all ;; all three
+72089|alt|1, 3, 4 ;; circle, helix, cycloid
+72108|alt|0.5 ;; one half
+72109|alt|10pi ;; 31 A
+72117|alt|1, 2 ;; 1/2 and 3/2
+72118|alt|top ;; t quark
+72118|not|bottom quark ;; charm quark
+72144|alt|adiabatic, isothermal, isobaric ;; 3 2 1
+72154|alt|30 degrees ;; pi/6
+72155|alt|none ;; none of them
+72163|alt|Poisson brackets ;; symplectic structure
+72163|not|Lagrangian ;; Hamiltonian
+72164|alt|1, 3 ;; position vs time and position vs velocity
+72173|alt|185 Hz ;; 185 hertz
+72182|alt|2.5 m/s^2
+72191|alt|0.6 ;; 60% ;; 3/5
+72210|alt|8/17 c ;; 8/17
+72217|alt|1 ;; reaching a height of 5 meters
+72226|alt|20 s ;; 20 seconds
+72236|alt|1, 2, 3 ;; all ;; all three
+72246|alt|5.1 m ;; 5.1 meters
+72254|alt|27 W
+72255|alt|55 m/s
+72261|alt|Seebeck ;; thermoelectric effect
+72261|not|Peltier effect ;; Thomson effect
+72262|alt|1 ;; statement 1
+72270|alt|54 J
+72304|alt|Hagedorn ;; Hagedorn limiting temperature
+72304|not|Curie temperature ;; Planck temperature
+72314|alt|5 s
+72323|alt|1, 3 ;; 1 and 3
+72330|alt|Casimir ;; Casimir force
+72330|not|Lamb shift
+72331|alt|muonic hydrogen atom
+72337|alt|2, 3 ;; charge and magnetic field strength
+72337|not|1 and 3 ;; 1, 2, 3
+72338|alt|frame dragging ;; Lense-Thirring
+72346|alt|x4 ;; quadruples
+72346|not|2 ;; 1/4
+72347|alt|0.5 ;; one half
+72356|alt|1, 3 ;; liquid helium and superconducting niobium
+72356|not|2 and 3 ;; 1 only
+72357|alt|1 - e^-2 ;; 1-exp(-2)
+72366|alt|1, 2, 3 ;; all ;; all three
+72366|not|1 and 2 ;; none
+72375|alt|lambda*sqrt(6)/2 ;; sqrt(6)λ/2
+73628|alt|0.22 s
+73649|alt|2e-3 ;; 2 x 10^-3 ;; 0.002
+73650|alt|1 ;; acceleration
+73662|alt|Lawson criterion ;; Lawson
+73662|not|Chandrasekhar limit
+73665|alt|Joule-Thomson ;; Joule Thomson effect ;; Joule-Kelvin effect
+73665|not|Joule heating ;; Peltier effect
+== chunk 093 (wave 8)
+73993|q|["scientists at SLAC discovered","scientists at CERN discovered"]|The Higgs boson was discovered at CERN in 2012, not SLAC.
+74054|rm||Both W and X are also false for a series RLC (below resonance current leads; above, voltage leads), so several choices are NOT true.
+84993|a|Shockley-Queisser limit|Misspelled; the name is Queisser.
+85877|a|REDUCED PLANCK CONSTANT|Misspelled; the name is Planck.
+85480|a|1|Side 0.0198 m so L=0.0099 m, R=rho L^2/V=1.47 ohm, and 2R/3 is about 1 ohm.
+73672|not|9F ;; F/9
+73684|alt|jaynes cummings ;; jaynes-cummings
+73684|not|rabi model ;; tavis-cummings model
+73690|alt|liouville ;; liouville theorem
+73717|not|29.4 ;; 60
+73744|alt|curie temperature ;; curie
+73744|not|neel temperature
+73769|alt|0 K ;; zero kelvin ;; 0 kelvin
+73770|alt|BEC ;; bose einstein condensate
+73778|alt|W+, W-, Z ;; 1, 2, 3
+73778|not|1 and 2 ;; 1, 2, 3, 4
+73809|alt|cooper pair
+73822|alt|1:100 ;; 1/100 ;; 0.01
+73822|not|100 to 1 ;; 1 to 20
+73827|alt|solar cells ;; photovoltaic cells ;; PV
+73854|alt|power inverter ;; DC to AC inverter
+73856|alt|quark
+73865|alt|weak interaction ;; weak force ;; 2
+73869|not|14
+73873|alt|neutrons and protons ;; 2, 3
+73878|alt|elastic ;; perfectly elastic collision
+73878|not|inelastic collision
+73879|alt|neel point ;; neel
+73879|not|curie temperature
+73885|alt|weight, momentum, force ;; 1, 3, 4
+73885|not|1 and 4 ;; 3 and 4
+73916|not|1300 ;; 650
+73917|not|5
+73945|alt|2sqrt(2) v ;; 2*sqrt(2)*v ;; sqrt(8) v
+73955|alt|catenary curve
+73956|alt|neutrino
+73961|alt|archimedes principle ;; archimedes
+73961|not|bernoulli's principle ;; pascal's principle
+73962|not|-13.3 ;; 10
+73970|alt|Pu ;; plutonium-239
+73976|alt|positron ;; 1
+73977|alt|all ;; 1, 2, 3 ;; all three
+73991|alt|frequency and centripetal acceleration ;; 2, 3
+73991|not|1, 2, 3 ;; 3
+73992|alt|-2sqrt(11) ;; -2*sqrt(11) ;; -sqrt(44)
+74015|alt|e=mc^2 ;; mass-energy equivalence
+74016|alt|WIMP ;; weakly interacting massive particle
+74028|not|10
+74030|alt|spacetime ;; space time
+74070|alt|Z ;; Z0 boson ;; Z0
+74070|not|W boson ;; photon
+74071|alt|-8pi^2/3 ;; -(8/3)pi^2 ;; -26.3
+74079|alt|1, 2, 4 ;; 1 2 4
+74079|not|1, 2, 3, 4
+74084|alt|(0,3,0)
+74532|alt|3 2 1
+74542|not|25 ;; 12.5
+74551|alt|normal force ;; the normal force
+74551|not|friction ;; tension
+74552|not|10 ;; 40
+74572|alt|zero ;; 0 J
+74582|alt|1.25 rad/s ;; 1.25 radians per second
+74582|not|20 ;; 2.5
+74583|alt|1, 2
+74584|alt|the standard model ;; SM
+74591|alt|45 degrees ;; 45° ;; pi/4 radians
+74602|alt|3.6 m/s
+84563|alt|1 and 3 ;; proton and pion
+84575|not|5 ;; 2.5
+84577|alt|brown out
+84587|alt|3R/2 ;; 12 J/(mol K)
+84608|alt|convex lens and concave mirror ;; 1, 4 ;; 1 and 4
+84620|alt|1.33 ;; 1.333
+84631|alt|gravitational and electromagnetic ;; 3, 4 ;; gravity and electromagnetism
+84642|alt|12/13 ;; 0.923 ;; 0.92 ohms
+84651|alt|1000 ;; 1000 hertz ;; 1 kHz
+84653|alt|0.1 ;; 10 percent ;; 1/10
+84653|not|90% ;; 11%
+84663|alt|6 V ;; 6*V
+84664|not|120 ;; 240
+84666|alt|75 ;; 75 percent ;; 0.75
+84675|alt|neutrino oscillations ;; flavor oscillation
+84675|not|neutrino decay
+84676|not|-6 ;; 0
+84677|alt|distribution, generation, transmission ;; 2 3 1
+84700|alt|neutrons ;; fast neutrons
+84710|alt|128 E ;; 128*E
+84720|not|0.67 ;; 670
+84721|not|g ;; 0
+84723|alt|233 and 235 ;; U-233 and U-235 ;; 1, 2
+84732|not|120 ;; 60
+84733|alt|S=-3, Q=-e ;; strangeness -3, charge -e ;; -3, -1
+84743|alt|25 cm ;; 25 centimeters
+84755|alt|5000 Hz ;; 5000 hertz
+84755|not|8600 ;; 6800
+84756|alt|bandgap ;; energy gap ;; band-gap
+84757|alt|2 3 1 ;; liquid metal, molten salt, heavy water
+84766|alt|Trouton's rule ;; Trouton ;; Trouton's law
+84777|alt|-2 ;; 3 only ;; inverse square
+84778|alt|ammeter, ohmmeter, voltmeter ;; 2 1 3
+84787|alt|Earnshaw's theorem ;; Earnshaw theorem ;; Earnshaw
+84788|alt|-4c/17 ;; -0.235c ;; -4/17
+84789|alt|adiabatic expansion, isothermal compression, adiabatic compression ;; 3 1 2
+84799|alt|4 P ;; 4*P
+84800|alt|0.25g ;; 1/4 g
+84812|not|proximity effect ;; hall effect
+84813|alt|1, 3 ;; 1 and 3
+84822|alt|mach 2 ;; 2.0
+84833|alt|1700 ;; 1.7 kJ ;; 1700 joules
+84834|alt|perovskite ;; halide perovskites ;; perovskite materials
+84844|not|6 ;; 2
+84847|alt|10 ;; 10 megawatts
+84856|alt|r^-2 ;; 1/r^2 ;; negative 2
+84868|alt|spontaneous nuclear fission
+84868|not|alpha decay ;; induced fission
+84869|alt|21 km/s ;; 21.2
+84878|alt|neel point ;; neel
+84878|not|curie temperature
+84879|alt|low, P ;; low and P ;; low resistance, P
+84890|alt|3 ;; 3 km/s ;; 3000 m/s
+84914|alt|1.5 S ;; 3S/2 ;; 1.5S
+84915|alt|4/3 m ;; 1.33
+84924|alt|zero
+84925|alt|sqrt(2)A ;; A sqrt(2) ;; A*sqrt(2)
+84935|alt|0.4 ;; 2/5
+84946|alt|2 1 3 ;; sphere, cylinder, shell
+84947|alt|9c/7 ;; 9/7 * C
+84958|alt|10, 4 ;; distance 10 height 4 ;; 10 meters, 4 meters
+84969|alt|-pi ;; -3.14
+84981|alt|all ;; 1 and 2 and 3 ;; 1, 2, and 3
+84993|alt|Shockley Queisser limit ;; SQ limit ;; detailed balance limit
+84994|alt|21.2 ;; 21 W
+85013|alt|remanent magnetization ;; remnant magnetization ;; retentivity
+85013|not|coercivity ;; permeability
+85014|alt|fine structure constant ;; alpha
+85014|not|1 and 2 ;; 3
+85015|alt|2, 3 ;; 2 and 3 ;; isentropic compression and isobaric heat addition
+85025|alt|PMNS ;; Pontecorvo-Maki-Nakagawa-Sakata matrix ;; neutrino mixing matrix
+85026|alt|128/27 ;; 4.74 ;; 4.741
+85037|alt|Mott insulators ;; Mott
+85038|not|6 ;; 12
+85040|alt|kaplan francis pelton ;; 2 1 3
+85059|alt|Ising ;; Ising spin model
+85060|alt|all three ;; 1, 2, 3 ;; 1 and 2 and 3
+85070|alt|3.5 ;; 7/2 kg m^2 ;; 3.5 kg m^2
+85071|alt|shunt resistance ;; 2
+85071|not|1 and 2 ;; series resistance
+85088|alt|principle of corresponding states ;; corresponding states
+85089|alt|1 and 3
+85104|alt|equal area rule ;; Maxwell equal area construction ;; Maxwell's construction
+85104|not|Maxwell relations ;; Gibbs construction
+85105|alt|reciprocal lattice vector G
+85114|alt|none of them ;; 0 ;; none of the above
+85116|alt|0.5 ;; 1:2 ;; 1 to 2
+85122|alt|ergodic assumption ;; ergodic theorem
+85130|alt|h/(2e) ;; h over 2e
+85131|alt|Gouy-Stodola ;; Gouy Stodola theorem ;; Stodola theorem
+85138|alt|5 m, 4 m/s ;; 5 and 4 ;; 5 meters and 4 meters per second
+85139|alt|1, 2 ;; 1 and 2
+85148|alt|Landauer's principle ;; Landauer principle ;; Landauer limit
+85149|alt|Mermin Wagner ;; Mermin-Wagner-Hohenberg theorem
+85150|alt|reynolds and weber ;; 1, 4 ;; 1 and 4
+85150|not|1 and 2 ;; 3
+85158|alt|tautochrone curve ;; isochrone curve
+85158|not|brachistochrone ;; cycloid
+85159|alt|2sqrt(2) ;; 2*sqrt(2) ;; sqrt(8)
+85159|not|2 ;; 4
+85337|alt|-2, photolithography ;; -2 and photolithography ;; optical lithography
+85469|not|8 ;; 2
+85473|alt|2.8 m/s ;; 2.80 ;; 2.8 meters per second
+85480|not|4 ;; 2
+85767|alt|0.692 ;; 0.69 ;; 9/13
+85767|not|3/5 ;; 4/13
+85815|alt|4, -3/2 ;; 4 and -1.5
+85850|alt|SUSY
+85851|alt|2L^2 kg m^2 ;; 2*L^2
+85865|alt|ion trapping ;; ion trap method
+85866|alt|0.75c ;; 3/4 c ;; 3c/4
+85874|alt|2.25 m/s^2 ;; 2.25
+85877|alt|hbar ;; h bar ;; planck constant over 2 pi
+85877|not|planck constant ;; h
+85907|alt|1, 2 ;; 1 and 2 ;; acceleration decreases and velocity increases
+85907|not|1, 2, 3 ;; 2 and 3
+85909|alt|abs ;; modulus ;; abs(sin x)
+85914|alt|3 rad/s ;; 3 radians per second
+85916|alt|3 ;; 3 s
+85941|alt|sqrt(3) ;; 1.73 ;; 1.732
+85980|alt|8 m/s ;; 8 ;; 8 meters per second
+85989|not|9 ;; 6
+85990|alt|3 ;; the principal quantum number
+86000|alt|weber, henry, debye ;; weber, henry, coulomb meter
+86006|alt|2 ;; plus 2
+86006|not|1 ;; 0
+86028|alt|66.7 ;; 66.67 ;; 66.7 m
+86032|alt|sterile neutrinos
+86035|not|22.4 ;; 5.6
+86047|alt|axions
+86048|not|velocity ;; position
+86083|alt|-8 ;; -8 meters per second
+86094|alt|work done ;; work done by the gas ;; net work
+86094|not|heat ;; internal energy
+86101|alt|Young modulus ;; elastic modulus ;; modulus of elasticity
+86101|not|shear modulus ;; bulk modulus
+86105|alt|T^1 ;; first power ;; linearly
+86106|alt|14 m/s ;; 14.0 ;; 14 meters per second
+86115|alt|4/3 ;; 1.33 ;; 1.3333
+86128|not|3 ;; 2
+86137|alt|moment of inertia ;; rotational inertia ;; I
+86137|not|torque ;; angular momentum
+86138|alt|6 ohms ;; 6 Ω
+86144|alt|refraction of light ;; light refraction ;; the refraction
+86144|not|diffraction ;; reflection
+86145|alt|5 hours ;; 5 h
+86148|alt|2x ;; twice ;; doubles
+86149|alt|39 J ;; 39 joules
+86158|alt|r^-4 ;; negative 4
+86170|alt|brownian movement ;; brownian
+== chunk 094 (wave 8)
+86974|a|mg/3|Lift one vertex about the opposite edge: F x (sqrt(3)/2)s = mg x (sqrt(3)/6)s gives mg/3
+86171|not|1 ;; -2
+86180|alt|5e-4 ;; 5*10^-4
+86180|not|5 × 10^-3
+86186|alt|air, steel, copper ;; air steel copper
+86186|not|1, 2, 3 ;; 2, 3, 1
+86190|alt|thermal radiation ;; electromagnetic radiation
+86190|not|convection ;; conduction
+86191|alt|5sqrt(3)/4 ;; 1.08
+86200|alt|4 N ;; 4 newtons
+86200|not|20 ;; 16
+86201|alt|capacitor and inductor ;; 3, 2
+86201|not|1, 2, 3
+86212|not|2C ;; C/2
+86213|alt|1.3e-15 ;; 1.3*10^-15
+86213|not|1.3 × 10^-16
+86223|alt|Reissner-Nordström ;; Reissner Nordstrom ;; Reissner-Nordstrom metric
+86223|not|Kerr ;; Schwarzschild
+86230|alt|electron hole ;; holes
+86230|not|positron
+86233|not|5 ;; 7.07
+86234|alt|1:3 ;; 1 to 3
+86234|not|1/2 ;; 3
+86243|alt|+13 ;; 13 microcoulombs
+86243|not|8 ;; 3
+86244|alt|2800 K
+86244|not|700 ;; 1400
+86256|not|1 ;; 4
+86266|not|78
+86273|alt|1 up and 2 down ;; 1 up, 2 down ;; 1:2
+86277|alt|rarefactions
+86277|not|compression
+86278|not|spontaneous emission ;; absorption
+86287|alt|critical ;; the critical angle
+86287|not|Brewster's angle
+86288|alt|15 ;; 15 amps ;; 15 amperes
+86288|not|0.6 ;; 3
+86299|alt|9.8 m/s^2 ;; g
+86299|not|4.9
+86300|alt|13.33 ;; 40/3
+86300|not|20
+86308|alt|2/epsilon_0 ;; 2/(epsilon0)
+86308|not|0 ;; 1/ε0
+86309|alt|pair creation ;; electron-positron pair production ;; pair formation
+86309|not|pair annihilation ;; annihilation
+86316|alt|0.6 ;; 3:5 ;; 3 to 5
+86316|not|5/3 ;; 3/7
+86317|alt|2^3 ;; factor of 8 ;; 8x
+86317|not|16 ;; 4
+86320|alt|up, charm, top ;; up charm top ;; 2 1 3
+86320|not|3, 1, 2
+86329|alt|30
+86329|not|60 ;; 45
+86351|alt|31/32 I ;; (31/32)I ;; 0.97I
+86351|not|I/32 ;; 7I/8
+86358|alt|k ln 4 ;; k*ln(4) ;; 2k ln 2
+86359|alt|5.4
+86359|not|5/27
+86362|not|2T ;; T/4
+86363|alt|3.9e-15 ;; 3.9*10^-15 m
+86363|not|3.9 × 10^-14
+86372|alt|intermediate axis theorem ;; tennis racquet theorem ;; Dzhanibekov effect
+86372|not|parallel axis theorem ;; perpendicular axis theorem
+86373|alt|1 A ;; 1 amp
+86373|not|0
+86392|alt|2/sqrt(3) ;; 2sqrt(3)/3 ;; 1.15
+86392|not|sqrt(3)/2 ;; 1/sqrt(2)
+86393|alt|eddy current ;; Foucault currents
+86393|not|Lenz's law ;; Faraday's law
+86404|alt|angular velocity and angular momentum ;; 3, 1
+86404|not|1, 2, 3
+86405|alt|2.5k
+86405|not|3k ;; 4k
+86415|alt|action integral
+86415|not|Hamiltonian
+86426|not|64S ;; S
+86435|alt|superposition principle ;; principle of superposition ;; superposition
+86435|not|Huygens' principle
+86436|alt|Boltzmann's constant ;; k ;; k_B
+86436|not|Planck constant ;; Stefan-Boltzmann constant
+86443|alt|BEC ;; Bose Einstein condensate ;; Bose-Einstein condensation
+86443|not|Fermionic condensate ;; superfluid
+86444|alt|1.1 ;; 1.1 electronvolts
+86448|alt|1 2 3
+86448|not|3, 2, 1
+86458|alt|1.8e10 ;; 1.8*10^10
+86458|not|1.8 × 10^7
+86469|alt|-y ;; negative y direction ;; -y direction
+86469|not|positive y ;; positive z
+86470|alt|pair production and bremsstrahlung ;; 3, 2
+86470|not|1, 2, 3
+86479|alt|0.03125 ;; one thirty-second
+86479|not|32 ;; 1/8
+86480|alt|2 J/K ;; 2 joules per kelvin
+86487|alt|0.5 lambda_C ;; half the Compton wavelength
+86487|not|lambda_C ;; 2 lambda_C
+86500|alt|Maxwell's demon thought experiment ;; Maxwell demon
+86501|alt|Hohmann transfer orbit ;; Hohmann maneuver ;; Hohmann
+86501|not|bi-elliptic transfer ;; gravity assist
+86511|alt|Helmholtz energy ;; Helmholtz function
+86511|not|Gibbs free energy ;; enthalpy
+86521|not|divergence ;; gradient
+86532|not|20 ;; 12
+86533|not|5 ;; 20
+86543|alt|Hamiltonian operator ;; the Hamiltonian ;; H
+86543|not|Lagrangian ;; Laplacian
+86554|alt|neutron and pion ;; 3, 1
+86554|not|1, 2, 3
+86564|alt|glue ball ;; gluonium
+86572|alt|1e7 ;; 10^7 K ;; 10000000
+86572|not|10^6 ;; 10^8
+86578|not|2 ;; -1
+86588|alt|one ninth ;; 0.111
+86588|not|1/3 ;; 9
+86589|alt|soliton ;; solitary wave
+86603|alt|Rayleigh-Plateau ;; Plateau-Rayleigh instability ;; Rayleigh-Plateau instability
+86603|not|Kelvin-Helmholtz ;; Rayleigh-Taylor
+86605|alt|Laplace's equation ;; Laplace equation
+86605|not|Poisson's equation
+86614|alt|Brewster angle ;; Brewsters angle ;; polarizing angle
+86614|not|critical angle
+86624|alt|1000 ;; 1000 Hertz ;; 1 kHz
+86624|not|250 ;; 400
+86625|alt|sqrt(3)/3 ;; 1/sqrt(3) ;; 0.577
+86625|not|0.5 ;; 0.75
+86634|alt|natural unit system ;; natural unit
+86634|not|Planck units ;; SI units
+86635|alt|sqrt(41) ;; sqrt 41
+86635|not|9 ;; 3
+86641|alt|auxetic materials ;; auxetic
+86645|alt|stationary ;; energy eigenstate ;; stationary eigenstate
+86645|not|ground state ;; coherent state
+86646|alt|hyperfine interaction ;; hyperfine
+86646|not|fine structure ;; Lamb shift
+86653|not|Fraunhofer number ;; Reynolds number
+86654|alt|Oberth maneuver ;; Oberth
+86654|not|Hohmann transfer ;; Coriolis effect
+86662|alt|2.4 m/s ;; 2.4 meters per second
+86662|not|6.4 ;; 1.6
+86668|alt|4 A
+86668|not|8 ;; 2.83
+86981|alt|2T/sqrt(3) ;; (2/sqrt(3))T ;; 2sqrt(3)T/3
+86981|not|sqrt(3)T/2 ;; 2T
+86982|alt|13c/14 ;; 13/14 c ;; 0.93c
+86982|not|9c/10 ;; 13c/10
+86992|alt|3L/5 ;; 0.6L ;; 3/5 L
+86992|not|2L/3 ;; L/2
+86994|alt|1/sqrt(3) ;; sqrt(3)/3 ;; tan(30)
+86994|not|1/2 ;; sqrt(3)/2
+87003|alt|sqrt(2) ;; 1.41 ;; 1.414
+87003|not|3 ;; 1/sqrt(2)
+87012|alt|70 degrees
+87012|not|110 ;; 35
+87022|alt|voltage ;; the voltage
+87022|not|1 ;; 1, 2, 3
+87033|not|8
+87052|alt|transistors ;; bipolar junction transistor ;; BJT
+87052|not|diode ;; capacitor
+87053|alt|3.75 ;; 3.75 amps ;; 3.75 amperes
+87053|not|1.5 ;; 2.25
+87063|alt|16.9 ;; 16.9 liters ;; 16.9 L
+87063|not|23.7
+87072|alt|90 ;; 90 newtons ;; 90N
+87072|not|30 ;; 10
+87073|alt|590000 ;; 590,000 ;; 5.9 × 10^5 Pa
+87073|not|596000 ;; 300000
+87083|alt|0 ;; zero
+87093|alt|0.01 ;; 10 mJ
+87093|not|0.02 ;; 0.1
+87103|not|1.47 ;; 6.8
+87112|alt|Ampere's law with Maxwell's correction ;; Ampere-Maxwell law ;; Maxwell-Ampere law
+87112|not|Faraday's law ;; Gauss's law for magnetism
+87113|alt|1225 ;; 1,225
+87113|not|1250 ;; 2450
+87123|alt|neutrino and positron ;; 3, 2
+87123|not|1, 2, 3, 4 ;; 2
+87133|alt|sqrt(3)/2 ;; 0.87 ;; 0.866
+87133|not|1/2 ;; 3/4
+87143|alt|160 pi ;; 160*pi ;; 160 pi N
+87143|not|1000π ;; 160
+87152|not|decreases ;; stays the same
+87153|not|156 ;; 75
+87163|alt|2.74 meters
+87172|not|2.5 ;; 2.45
+87173|alt|2 ohm ;; 2 Ω
+87173|not|9 ;; 4.5
+87183|alt|660 radians per second
+87183|not|132 ;; 55
+87193|alt|60 degrees ;; 60°
+87193|not|30 ;; 90
+87202|alt|5.5 coulombs ;; 5.5 C
+87202|not|0.5 ;; 66
+87203|alt|4.9e6 ;; 4.9*10^6 N/C
+87203|not|4.9 × 10^-6 ;; 9.8 × 10^6
+87213|alt|9.6e-10 ;; 9.6*10^-10 N
+87213|not|9.6 × 10^-8 ;; 9.6 × 10^-9
+87223|alt|3 J ;; 3 joules
+87223|not|-3 ;; 12
+87232|not|3 ;; 0
+87233|alt|doubles ;; 2x ;; factor of 2
+87233|not|1/2 ;; 4
+87242|alt|Maxwell distribution ;; Maxwell-Boltzmann ;; Maxwell speed distribution
+87242|not|Fermi-Dirac distribution ;; Bose-Einstein distribution
+87243|alt|sqrt(5/2) ;; sqrt(2.5) ;; 1.58
+87243|not|5/2 ;; sqrt(2/5)
+87253|alt|2.12 ;; 2.12 m^3
+87253|not|2.04 ;; 2.08
+87272|alt|700 ;; 0.7 g/cm^3
+87272|not|300 ;; 1300
+87273|alt|1250 ;; 1.25 g/cm^3
+87273|not|750 ;; 833
+87282|alt|7.5 ;; 7.5 joules
+87282|not|22.5 ;; 0.75
+87283|alt|45 ;; 45 joules
+87283|not|90 ;; 22.5
+87292|alt|0 ;; zero
+87292|not|0.5 ;; 5
+87293|alt|(409/24)R ;; 409R/24 ;; 17.04R
+87293|not|25R/24 ;; 16R
+87302|alt|dynamical Casimir effect ;; dynamic Casimir ;; DCE
+87302|not|Casimir effect ;; Unruh effect
+87312|alt|Peltier ;; thermoelectric Peltier effect
+87312|not|Seebeck effect ;; Thomson effect
+87313|alt|4pi^2 * 10^-7 ;; 4pi^2 x 10^-7 H ;; 4pi^2e-7
+87313|not|4π × 10^-7 ;; 4π^2 × 10^-3
+87322|alt|0.125R ;; (1/8)R
+87322|not|R/4 ;; R/16
+87323|alt|178.6 ohms
+87323|not|139.3 ;; 78.6
+87332|alt|E over B ;; v = E/B
+87332|not|B/E ;; EB
+87333|alt|3.3 ;; 3.3 radians per second squared
+87333|not|8.2 ;; 6.5
+87343|alt|6x ;; six ;; 6 times
+87343|not|3/2 ;; 3
+87352|alt|phonons ;; lattice vibrations
+87352|not|photon ;; magnon
+87362|alt|deconfinement temperature ;; critical temperature
+87363|alt|delayed choice quantum eraser ;; delayed-choice quantum eraser
+87363|not|double-slit experiment ;; Wheeler's delayed-choice experiment
+87373|alt|Hamilton operator ;; the Hamiltonian ;; H
+87373|not|Lagrangian ;; momentum operator
+87382|alt|Cauchy momentum equations ;; Cauchy's momentum equation ;; Cauchy equation of motion
+87382|not|Euler equations ;; Navier-Stokes
+87383|alt|m/s² ;; meters per second squared ;; m s^-2
+87383|not|m/s ;; N
+87392|not|310 ;; 320
+87401|alt|SIS junction ;; Josephson tunnel junction
+87401|not|Josephson effect ;; SQUID
+87402|alt|h/(2e) ;; h over 2e
+87402|not|h/e ;; 2h/e
+87411|alt|stimulated emission of radiation ;; light amplification by stimulated emission
+87411|not|spontaneous emission ;; population inversion
+87412|alt|charm quark, quark composition of protons and neutrons, tau lepton ;; 3, 2, 1
+87412|not|1, 2, 3, 4 ;; 1, 2, 3, 5
+87421|alt|all of them ;; all four ;; all
+87421|not|1, 2, 4
+87422|alt|64 P ;; 64x ;; 64 times P
+87422|not|16P ;; 32P
+87432|alt|neutrinoless double beta decay ;; 0νββ ;; double beta decay without neutrinos
+87432|not|double beta decay ;; two-neutrino double beta decay
+87442|alt|all of them ;; all ;; 1 2 3 4
+87442|not|1, 2, 3
+87451|alt|N-body simulation ;; numerical simulation
+87451|not|analytic solution ;; perturbation theory
+87452|alt|ergoregion ;; the ergosphere
+87452|not|photon sphere ;; innermost stable circular orbit
+87461|alt|adiabatic ;; adiabatic theorem
+87461|not|diabatic ;; sudden approximation
+87462|alt|0.6 ;; 0.6c ;; 3c/5
+87462|not|4/5 ;; 0.8
+87471|alt|Fulling-Davies-Unruh effect ;; Unruh radiation ;; Davies-Unruh effect
+87471|not|Hawking radiation ;; Casimir effect
+87472|alt|doubles ;; 2x
+87472|not|1/2 ;; 4
+87481|alt|Wigner distribution ;; Wigner quasiprobability ;; Wigner quasi-probability function
+87481|not|Husimi Q function ;; Glauber-Sudarshan P function
+87482|alt|16 P ;; 16x ;; 16 times P
+87482|not|4P ;; 8P
+87489|alt|EEP ;; Einstein's equivalence principle
+87489|not|weak equivalence principle ;; strong equivalence principle
+87496|alt|nuclear spallation ;; spallation reaction
+87496|not|fission ;; evaporation
+87503|alt|quasi-periodic ;; quasiperiodic motion ;; quasi periodic
+87503|not|periodic ;; chaotic
+87504|alt|3.33 ;; 10:3
+87504|not|5/3 ;; 20/3
+87512|alt|2, 3, and 5 ;; 5, 3, 2 ;; permeability of free space, permittivity of free space, relative permeability
+87512|not|2, 3 ;; 2, 3, 4, 5
+87519|alt|(0.167, 0) ;; (1/6,0) ;; x = 1/6, y = 0
+87519|not|(0, 0) ;; (-1/6, 0)
+87521|alt|50 D ;; 50 dioptres ;; 50 m^-1
+87521|not|0.5 ;; 2
+87525|alt|Ampere's law with Maxwell's correction ;; Ampere's law with displacement current ;; Maxwell-Ampere law
+87525|not|Faraday's law ;; Biot-Savart law
+87534|alt|1.77e-12 ;; 1.8e-12 ;; 1.8 pF
+87534|not|5.3 × 10^-12 ;; 1.8 × 10^-9
+87535|not|50 ;; 12.5
+87685|alt|7/48 ML^2 ;; (7/48)ML^2 ;; 7mL^2/48
+87685|not|ML^2/12 ;; 7ML^2/24
+96053|alt|0.5 v_e ;; v_e / 2 ;; half the escape velocity of Earth
+96053|not|2v_e ;; v_e/4
+96054|alt|Pascal's principle ;; Pascal law ;; Pascal's law of pressure
+96054|not|Bernoulli's principle ;; Archimedes' principle
+96427|alt|1e-38 ;; 1*10^-38 m
+96427|not|1 × 10^-34 ;; 1 × 10^-37
+96428|alt|2e-3 ;; 2*10^-3 m
+96428|not|2 × 10^-6 ;; 4 × 10^-3
+96468|alt|533 and 547 ;; 3, 1 ;; 1 and 3
+96468|not|1, 2, 3 ;; 2
+96469|alt|4pi ;; 4π seconds
+96469|not|2π ;; 8π
+96478|alt|Kirchhoff's current law ;; KCL ;; Kirchhoff's first law
+96478|not|Kirchhoff's voltage law ;; Ohm's law
+96479|alt|3.5 N ;; 3.5 newtons
+96479|not|12.5 ;; 1.4
+96488|alt|superposition of forces ;; superposition principle ;; superposition
+96488|not|Newton's third law ;; principle of equivalence
+96489|alt|4 R ;; 4x ;; 4 times R
+96489|not|8R ;; 2R
+96510|not|10 ;; 5
+96521|alt|45/R K ;; T = 45/R
+96521|not|45R ;; 75/R
+96530|not|5 ;; 3
+96540|alt|neutrons and neutrinos ;; 3, 2
+96540|not|1, 2, 3 ;; 1, 2
+96541|alt|60 ;; 60°
+96541|not|59 ;; 30
+96550|alt|antimony and arsenic ;; arsenic and antimony ;; 2, 1
+96550|not|3 ;; 1, 2, 3
+96551|alt|niobium and vanadium ;; 3, 1 ;; vanadium and niobium
+96551|not|2 ;; 1, 2, 3
+96552|alt|Everest, Cairo, North Pole ;; 3 2 1 ;; Mount Everest, Cairo, North Pole
+96552|not|1, 2, 3 ;; 3, 1, 2
+96553|alt|3 1 2 ;; 6 kg, 5 kg, 8 kg
+96553|not|1, 2, 3 ;; 2, 1, 3
+96562|alt|Young modulus ;; modulus of elasticity ;; elastic modulus
+96562|not|shear modulus ;; bulk modulus
+96563|alt|2 3 4 1 ;; elastic limit, plastic deformation, ultimate tensile strength, fracture
+96563|not|2, 4, 3, 1 ;; 1, 2, 3, 4
+96572|alt|3.2 m/s
+96572|not|1.6 ;; 0.2
+96583|alt|tauon, Z boson, top quark, proton ;; 3 4 2 1 ;; tau, Z, top, proton
+96583|not|1, 2, 4, 3 ;; 4, 3, 2, 1
+96592|alt|Doppler ;; the Doppler effect
+96592|not|interference ;; reflection
+96594|alt|3.7 m/s
+96594|not|2.3 ;; 0
+96595|alt|96 W ;; 96 watts ;; 96
+96595|not|24 ;; 72
+96604|alt|gluon and pion ;; gluons and pions ;; 2, 1
+96604|not|1 ;; 1, 2, 3
+96605|alt|all of them ;; all three ;; all
+96605|not|1, 2 ;; 1
+96615|alt|1:1 ;; one
+96615|not|2 ;; 0.5
+96624|alt|R ;; gas constant ;; molar gas constant
+96624|not|Boltzmann constant ;; Avogadro's number
+96636|alt|Majorana particle ;; Majorana
+96636|not|Dirac particles ;; Weyl particles
+96637|alt|object orientation ;; orientation
+96637|not|1, 2, 3, 4 ;; 1, 3, 4
+96656|alt|Wheatstone ;; Wheatstone's bridge ;; Wheatstone bridge circuit
+96656|not|Wien bridge ;; Maxwell bridge
+96657|alt|4 ;; x = 4, y = 0
+96657|not|(2, 0) ;; (-4, 0)
+96676|alt|brachistochrone curve ;; a cycloid ;; inverted cycloid
+96676|not|straight line ;; parabola
+96677|alt|5.0e-27 ;; 5.0*10^-27 kg m/s
+96677|not|5.0 × 10^-25 ;; 5.0 × 10^-28
+96687|alt|72 centimeters
+96687|not|40 ;; 36
+96696|alt|Brewster angle ;; polarizing angle
+96696|not|critical angle
+96697|alt|2:1 ;; helium-3 ;; He-3
+96697|not|1:1 ;; 3:1
+96707|alt|32 J ;; 32 joules
+96707|not|18 ;; 50
+96716|alt|Boltzmann constant ;; k_B ;; k
+96716|not|Avogadro constant ;; gas constant
+96726|alt|9 m ;; 9 meters
+96726|not|4.5 ;; 13.5
+96736|alt|tennis racquet theorem ;; Dzhanibekov effect ;; Dzhanibekov theorem
+96736|not|parallel axis theorem ;; perpendicular axis theorem
+96737|alt|3/2 ;; 1.50
+96737|not|2 ;; 1.3
+96747|alt|1.36 ;; 1.364
+96747|not|11/9 ;; 7/5
+96756|alt|Hawking effect
+96756|not|Unruh effect ;; Penrose process
+96757|alt|frequency ;; current frequency
+96757|not|2
+96766|alt|positron and neutrino ;; neutrino and positron ;; 3, 2
+96766|not|1, 2, 3 ;; 2
+96767|alt|conservation of angular momentum ;; L
+96767|not|linear momentum ;; energy
+96776|not|proximity effect ;; Meissner effect
+96777|alt|Seebeck ;; thermoelectric Seebeck effect
+96777|not|Peltier effect ;; Thomson effect
+96786|alt|twice ;; 2x ;; doubles
+96786|not|3 ;; 1
+== chunk 095 (wave 8)
+96857|q|["The total energy of a system as the number of its microstates goes to 1","The entropy of a system as the number of its microstates goes to 1"]|Entropy (S = k ln W) goes to 0 at one microstate; total energy does not.
+97006|q|["2π√(g/L)","2π√(L/g)"]|The small-angle pendulum period is 2π√(L/g).
+97386|rm||Both a low-pass and a high-pass filter can be built from an RL circuit, so two choices are right.
+97446|rm||Both the magnetic spin and the spin quantum number are not results of the Schrodinger equation, so two choices are right.
+96797|alt|7.2 x 10^2 ;; 7.2e2
+96797|not|7.2 x 10^3 ;; 7.2 x 10^-2
+96807|alt|sqrt(GM)/R ;; sqrt(GM/R^2) ;; (GM)^(1/2)/R
+96807|not|sqrt(GM/R)
+96817|alt|15 ;; 15 yrs
+96817|not|5 years
+96826|alt|mie ;; mie theory
+96826|not|rayleigh scattering ;; rayleigh
+96827|not|-2 ;; 2
+96846|alt|doppler
+96846|not|sisyphus cooling ;; evaporative cooling
+96847|alt|none ;; zero
+96856|alt|bohr magnetons ;; mu_B
+96856|not|nuclear magneton
+96866|alt|magnetostrictive effect
+96866|not|electrostriction ;; piezoelectricity
+96867|alt|1.4e-7 ;; 1.4 x 10^-7 ;; 1.4*10^-7
+96867|not|1.4 x 10^-6 ;; 2.0 x 10^-7
+96896|alt|m/k^2 ;; mk^-2
+96896|not|m/k
+96906|alt|W boson, muon, down quark
+96907|alt|1.2 x 10^2 ;; 1.2e2
+96916|alt|state probabilities ;; populations
+96916|not|energies
+96917|alt|(v/c)^2
+96917|not|v/c
+96926|alt|bessel functions ;; bessel
+96926|not|legendre polynomial
+96936|alt|landau level ;; landau levels
+96936|not|fermi level
+96956|alt|hagedorn ;; hagedorn limit ;; hagedorn temp
+96956|not|curie temperature ;; debye temperature
+96957|alt|V2/sqrt(V1*L*dI/dt) ;; V2/(V1*L*dI/dt)^(1/2)
+96957|not|V2/sqrt(V1*L)
+96976|alt|dirac delta ;; delta function ;; dirac delta distribution
+96976|not|heaviside step function
+96986|alt|hermitian ;; self-adjoint operator ;; hermitian matrix
+96986|not|unitary operator
+96987|alt|(3-2sqrt(2))I ;; (3-2*sqrt(2))*I ;; (sqrt(2)-1)^2 I
+96987|not|(3+2sqrt(2))I
+96996|alt|action variable ;; classical action
+96996|not|angular momentum ;; energy
+97026|alt|49:9 ;; 49 to 9
+97026|not|7/3
+97037|alt|7.5 ;; 7.5 joules ;; 7.5 j
+97037|not|750 J ;; 0.075 J
+97047|alt|archimedes ;; archimedes' principle
+97056|alt|88 ;; 88 degrees
+97056|not|2 degrees ;; 92 degrees
+97057|alt|linear momentum ;; change in momentum
+97057|not|kinetic energy ;; force
+97066|alt|coriolis ;; coriolis effect
+97066|not|centrifugal force
+97067|alt|third law ;; newtons third law ;; law of action and reaction
+97067|not|newton's second law ;; newton's first law
+97076|alt|sound and heat ;; heat, sound ;; thermal energy and sound
+97076|not|heat; light
+97077|alt|electron, proton, neutron
+97077|not|1, 3, 2
+97086|alt|none ;; zero
+97106|alt|triple point of water ;; the triple point
+97106|not|critical point
+97107|alt|supercritical ;; supercritical fluids
+97107|not|plasma ;; superfluid
+97117|alt|17 turns
+97117|not|425
+97126|alt|quark
+97126|not|leptons ;; gluons
+97127|alt|120 N ;; 120 newtons
+97127|not|100 ;; 150
+97137|alt|1320 ;; 1320 m/s ;; 1,320
+97137|not|660 m/s ;; 2640 m/s
+97147|alt|2 ;; 2 meters per second
+97147|not|6 m/s
+97156|not|880 ;; 1320
+97157|alt|2.5 m/s ;; 2.5 meters per second ;; 5/2
+97157|not|5 ;; 1.25
+97167|not|1 ;; 2, 3
+97176|alt|none ;; zero
+97177|alt|2sqrt(5) ;; sqrt(20) ;; 2*sqrt(5)
+97177|not|2.5 ;; 20
+97186|alt|energy and angular momentum
+97186|not|1, 2, 3 ;; 3
+97187|alt|250 ;; 250 years ;; 250 yrs
+97187|not|50 years ;; 125 years
+97196|alt|photoelectric ;; the photoelectric effect
+97196|not|compton effect ;; photovoltaic effect
+97197|not|1, 2, 3 ;; 2, 3, 1
+97206|alt|resistor and capacitor ;; resistor, capacitor
+97206|not|1, 2, 3 ;; 1, 3
+97216|alt|x
+97216|not|momentum ;; energy
+97217|alt|0.5 ;; 0.5 j ;; 1/2 joule
+97217|not|1 joule ;; 2
+97236|alt|boson
+97236|not|fermions ;; leptons
+97247|alt|neutrinos and electrons
+97247|not|1, 2, 3 ;; 2
+97256|alt|pauli exclusion ;; pauli's exclusion principle ;; pauli principle
+97256|not|hund's rule ;; aufbau principle
+97257|alt|lambda/1800 ;; lambda divided by 1800
+97257|not|1800 lambda ;; lambda*1800
+97266|alt|tir ;; total internal reflectance
+97266|not|refraction ;; diffraction
+97267|alt|10 ;; 10 n ;; 10 newton
+97267|not|100 newtons
+97277|alt|photons ;; the photon ;; virtual photon
+97277|not|graviton ;; gluon
+97287|alt|-90 ;; -90 j ;; -90 joules
+97287|not|250 joules ;; -160 joules
+97297|alt|electron spin ;; spin angular momentum ;; intrinsic spin
+97297|not|orbital angular momentum ;; charge
+97306|alt|piezoelectric effect ;; piezoelectric ;; the piezoelectric effect
+97306|not|pyroelectricity ;; triboelectric effect
+97307|alt|superfluids ;; super fluid
+97307|not|supercritical fluid ;; superconductor
+97317|alt|20 ;; 20 s ;; 20 sec
+97317|not|5 seconds ;; 7 seconds
+97326|alt|all of them ;; all
+97326|not|1, 3 ;; 3
+97336|alt|10 ;; 10 vm ;; 10 v*m
+97336|not|2.5 volt meters ;; 40 volt meters
+97337|alt|sqrt(3/2) ;; sqrt(3)/sqrt(2) ;; sqrt(6)/2
+97337|not|sqrt(2)/sqrt(3) ;; 2/3
+97346|alt|lenz law ;; lenzs law ;; lenz's rule
+97346|not|faraday's law ;; ampere's law
+97347|alt|375 W ;; 375 watts
+97347|not|37.5 ;; 750
+97357|alt|4.8 A ;; 4.8 amps ;; 4.8 amperes
+97357|not|12/5 ;; 6
+97366|alt|18 times ;; 18x
+97366|not|36 ;; 9
+97376|alt|the equivalence principle ;; einstein's equivalence principle ;; principle of equivalence
+97377|alt|quarks and leptons ;; quarks, leptons
+97377|not|1, 2, 3 ;; 1
+97387|alt|compton and raman ;; compton, raman
+97387|not|1, 2, 3 ;; 1, 3
+97396|not|2 ;; 0.33
+97407|alt|2e-9 ;; 2 x 10^-9 ;; 2 x 10^-9 m
+97407|not|2 x 10^-6 m ;; 2 x 10^-12 m
+97416|alt|volume, velocity, time ;; all of them
+97416|not|2, 3 ;; 1, 3
+97417|alt|24 J ;; 24 joules
+97417|not|36 ;; 12
+97427|alt|120 ;; 120 hz ;; 1.2 x 10^2 hz
+97427|not|60 hz ;; 240 hz
+97436|alt|action integral ;; classical action ;; the action
+97436|not|lagrangian ;; hamiltonian
+97447|alt|0 degrees ;; 0
+97447|not|1, 4 ;; 1, 2, 3
+97456|alt|frequency and mechanical energy ;; frequency, mechanical energy
+97456|not|1, 2, 3 ;; 3
+97466|alt|stark ;; stark splitting ;; the stark effect
+97466|not|zeeman effect ;; paschen-back effect
+97477|alt|2 ;; 2 m ;; 2 meter
+97477|not|4 meters ;; 1 meter
+97486|alt|cavitation bubbles ;; bubbles ;; vapor cavities
+97487|alt|all of them ;; all
+97487|not|2 ;; 2, 3
+97496|alt|double refraction ;; birefringent
+97496|not|polarization ;; dichroism
+97507|alt|2^(1/3)*E ;; cuberoot(2)E ;; 1.26E
+97507|not|2E ;; 2^(2/3) E
+97529|alt|3R/2 ;; 12.47
+97529|not|21 ;; 8
+== chunk 096 (wave 8)
+56608|rm||Both X (3.4 nm is the helical pitch; base spacing is 0.34 nm) and Z (3-prime hydroxyl and 5-prime phosphate is correct) are false
+56676|a|INTERMEMBRANE SPACE|H+ are pumped from the matrix into the intermembrane space
+56676|alt|intermembrane space ;; inner membrane space ;; space between the membranes
+56676|not|matrix ;; cytosol
+57169|a|BUBBLE NETTING|Alternate names left inside the key
+57169|alt|bubble net feeding ;; bubble net ;; bubble nets
+55984|alt|phenotypes
+55985|alt|phagocytic engulfment
+55999|alt|B and T ;; T cells and B cells ;; T and B cells
+56012|alt|two ;; 2 cotyledons
+56013|alt|geranium and rose ;; rose and geranium
+56022|alt|N2 ;; nitrogen gas
+56023|alt|37 degrees ;; 37 C
+56027|alt|phylum and kingdom ;; kingdom and phylum
+56032|alt|Escherichia coli
+56033|not|glycolysis ;; glycogenolysis
+56036|alt|front ;; anterior
+56037|alt|cytosine and thymine ;; thymine and cytosine ;; C and T
+56037|not|adenine and guanine ;; uracil and cytosine
+56050|alt|right ventricle ;; RV
+56051|alt|thyroid gland
+56059|alt|collagen protein
+56064|alt|genera ;; genus level
+56064|not|species ;; family
+56065|alt|D-glucose ;; glucose
+56082|alt|the heart
+56083|alt|right atrium ;; RA
+56083|not|left atrium ;; right ventricle
+56089|alt|adrenal glands ;; adrenal cortex ;; adrenals
+56102|alt|cytokinesis ;; cytoplasmic division
+56103|alt|UUU ;; 3' UUU 5' ;; uracil uracil uracil
+56103|not|TTT ;; AAA
+56107|alt|temperate rain forest ;; temperate rainforest
+56121|alt|jute plant linen plant wool animal ;; jute plants linen plants wool animals
+56129|alt|rod ;; bacilli ;; rod-shaped
+56129|not|coccus ;; spirillum
+56134|alt|phylum class order family genus
+56147|alt|tear fluid ;; tear
+56148|alt|dandelion and milkweed
+56175|alt|spit ;; saliva
+56180|alt|green
+56181|alt|measles and AIDS ;; HIV
+56184|alt|attenuation ;; attenuating the virus
+56198|alt|photoautotroph ;; phototrophs ;; photosynthesizers
+56211|alt|all ;; all of them ;; 1 2 3
+56212|alt|collenchyma cells
+56225|alt|amino and carboxyl ;; amine and carboxyl ;; amino group and carboxyl group
+56226|alt|Na+ and K+ ;; sodium and potassium ions ;; Na and K
+56235|alt|calvin benson cycle ;; light independent reactions ;; dark reactions
+56236|alt|two
+56250|alt|duodenum
+56263|alt|TEM ;; transmission electron microscope
+56264|alt|ribosome mitochondrion erythrocyte monocyte
+56277|alt|active transport and sodium potassium pump ;; all but facilitated diffusion
+56280|alt|carboxyl group ;; COOH ;; carboxylic acid group
+56280|not|amino ;; hydroxyl
+56281|alt|DNA pol ;; DNA polymerase III
+56294|alt|myoglobin
+56295|alt|2 ;; secondary structure
+56295|not|tertiary ;; primary
+56308|alt|photosynthesis
+56309|alt|water splitting ;; photolysis ;; splitting water
+56322|alt|seminiferous tubule ;; seminiferous tubules
+56323|alt|thymus gland
+56328|alt|pollen grain ;; pollen grains
+56329|alt|phloem tissue
+56333|alt|gram negative enteric bacillus ;; all but non-motile
+56346|alt|IgE ;; immunoglobulin E ;; E
+56360|alt|two polar nuclei ;; polar nuclei ;; both polar nuclei
+56361|alt|mitochondria ;; mitochondrial matrix
+56374|alt|one ;; 1 ovum
+56374|not|4 ;; 2
+56375|alt|humans only ;; human
+56385|alt|2 guard cells ;; two guard cells
+56398|alt|prophase I ;; prophase 1 ;; prophase
+56398|not|metaphase I ;; anaphase I
+56399|alt|secondary follicle corpus luteum corpus albicans largest corpus luteum
+56413|alt|middle lamella ;; the middle lamella
+56426|alt|sclerenchyma cells
+56427|alt|cycads and conifers
+56431|alt|the liver ;; hepatocytes
+56445|alt|pepsin
+56458|alt|sugars ;; deoxyribose ;; pentose sugars
+56472|alt|tubulin ;; alpha and beta tubulin ;; microtubules
+56473|alt|toxoplasmosis
+56478|alt|IgE ;; immunoglobulin E
+56478|not|IgG ;; IgA
+56479|alt|plasma cells lymphocytes neurons ;; all but erythrocytes
+56483|alt|rheumatoid arthritis and lupus ;; RA and lupus
+56497|alt|IgG ;; immunoglobulin G
+56497|not|IgA ;; IgM
+56511|alt|batesian ;; Batesian mimicry
+56511|not|mullerian mimicry ;; aposematism
+56524|alt|monocytes
+56525|alt|neutrophil and basophil
+56535|alt|all ;; all of them ;; 1 2 3
+56541|alt|beta carotene ;; carotene
+56549|alt|neurospora crassa ;; bread mold ;; red bread mold
+56576|alt|G1 S G2 ;; G1, S, G2 ;; gap 1, synthesis, gap 2
+56577|alt|G1 ;; gap 1 ;; G1 phase
+56577|not|G2 ;; S
+56580|alt|cholesterol
+56594|alt|O2 ;; oxygen
+56617|alt|canola ;; canola oil
+56620|alt|nitrosomonas
+56621|alt|vitamin B2 ;; B2
+56621|not|niacin ;; thiamine
+56626|alt|nucleosome
+56670|alt|3' end ;; 3 prime end ;; acceptor stem
+56670|not|5' end ;; anticodon loop
+56671|alt|p53 ;; TP53 ;; tumor protein 53
+56677|alt|thyroxine and epinephrine ;; T4 and epinephrine ;; adrenaline and thyroxine
+56682|alt|DNA polymerase III ;; DNA pol III
+56697|alt|RNA pol ;; RNAP
+56710|alt|cAMP ;; cyclic adenosine monophosphate
+56724|alt|parenchyma cells
+56725|alt|96 chromosomes
+56725|not|48 ;; 24
+56742|alt|NADH ;; reduced NAD
+56755|alt|calmodulin
+56769|alt|osteoblast ;; osteoblasts
+56770|alt|osteoclast ;; osteoclasts
+56775|alt|vitamin B12 ;; cobalamin ;; B-12
+56776|alt|indoleacetic acid ;; IAA ;; auxins
+56807|alt|DNA ;; deoxyribonucleic acid
+56808|alt|all ;; all of them ;; all four
+56819|alt|RNA ;; mRNA ;; messenger RNA
+56820|alt|transcription spliceosome translation golgi modification
+56825|alt|histidine ;; his
+56826|alt|-45 ;; -45 mV ;; -50 to -40
+56827|alt|lenticels
+56828|alt|2 and 3 ;; 2,3
+56840|alt|1 3 4 ;; 1, 3, and 4
+56879|alt|3' ;; 3 prime ;; 3'-OH
+56879|not|2 prime ;; 5 prime
+56891|alt|3 ;; white oak
+56903|alt|1 and 3 ;; tapeworms and blood flukes
+56924|alt|Carnivora and skunk ;; Carnivora, skunk
+56924|not|Rodentia and skunk ;; Chiroptera and skunk
+56969|alt|B cell ;; B lymphocytes ;; B cells
+56970|alt|ascending limb ;; 4
+56984|alt|calcaneus ;; heel bone
+57020|alt|myoglobin
+57023|alt|3 1 4 2 ;; 3, 1, 4, 2
+57073|alt|H2O ;; water
+57116|alt|CAM photosynthesis ;; crassulacean acid metabolism
+57164|alt|decrease ;; decreases ;; it would decrease
+57164|not|increase ;; stay the same
+57188|alt|urea
+57192|alt|analogous structures ;; analogy ;; homoplasy
+57192|not|homologous structures ;; vestigial structures
+57225|alt|melon ;; acoustic melon
+57236|alt|1 3 4 ;; 1, 3, and 4 ;; carboxypeptidase, chymotrypsin, amylase
+57249|alt|sponges ;; porifera
+57250|alt|corpora allata ;; corpus allatum
+57255|alt|radula
+57256|alt|1 and 3 ;; thyroid gland and kidney
+57263|alt|3 and 4 ;; lysine and arginine
+57275|alt|2, 3 ;; 2 and 3
+57287|alt|2 4 1 3 ;; 2, 4, 1, 3
+57298|alt|aquatic snail ;; snails ;; freshwater snail
+57310|alt|2 and 4 ;; basophilic erythroblast and normoblast
+57315|alt|monocyte
+57327|alt|ectoderm
+57328|alt|1 and 2 ;; sulfur oxidation and nitrification
+57339|alt|parietal cell ;; parietal cells ;; oxyntic cell
+57352|alt|1, 3 ;; 1 and 3
+57373|alt|gular flutter ;; gular fluttering ;; gular panting
+57382|alt|coelenterazine ;; luciferin
+== chunk 097 (wave 8)
+57530|q|["within the past ten years","in 2006"]|Baiji was declared functionally extinct in 2006, so the time reference is out of date
+57879|rm||Claim about a recent CDC breakthrough is undated, outdated and not a verified fact
+58074|a|Y|Most water reabsorption (about 65%) occurs in the proximal convoluted tubule
+58264|a|SCHISTOSOMIASIS|Key is misspelled
+57943|a|TETANUS|Tetany is a different condition so it is not an acceptable alternate
+58518|a|MITOSIS|Cytokinesis only divides the cytoplasm so it is not an acceptable alternate
+57424|alt|brachial and axillary ;; 2 and 4 ;; 2,4
+57475|not|cdk ;; cyclin dependent kinases
+57524|alt|PEPC ;; PEP carboxylase
+57530|alt|baiji ;; baiji dolphin
+57535|not|collenchyma ;; parenchyma
+57536|alt|Ca2+ ;; calcium ion
+57557|alt|ribosome
+57558|alt|heart valves ;; AV valves ;; atrioventricular valves
+57572|not|jejunum ;; ileum
+57625|alt|clam, oyster, mussel ;; clams, oysters and mussels
+57639|alt|muscle tissue
+57653|alt|esophagus and cervix
+57660|not|46 ;; 22
+57688|alt|callosum
+57703|alt|zymogenic cells ;; peptic cells
+57703|not|parietal cells ;; mucous cells
+57707|alt|echinoderms and sea urchins
+57748|alt|spiracle
+57749|alt|centrioles, flagella, lysosomes
+57755|alt|tunicates and rotifers
+57760|alt|fibrous cartilage
+57789|alt|Ca2+ ;; Ca++ ;; calcium ion
+57789|not|potassium ;; sodium
+57803|alt|Na+ and K+ ;; sodium and potassium ions
+57811|alt|ETC ;; electron transport chain
+57831|alt|urate
+57839|alt|fern
+57853|alt|ectoderm, mesoderm, endoderm ;; ectoderm mesoderm endoderm
+57853|not|endoderm, mesoderm, ectoderm
+57870|alt|plus one ;; 1+
+57870|not|-1 ;; +2
+57884|alt|ticks ;; tick
+57897|not|pistil ;; carpel
+57916|alt|algae and fungus ;; fungi and algae ;; fungus and algae
+57924|alt|raspberry, pineapple ;; pineapple and raspberry
+57930|alt|diphtheria and strep throat
+57960|alt|3:1 ;; 3/1
+58001|alt|epithelium
+58006|alt|citric acid cycle and glycolysis ;; Krebs cycle and glycolysis
+58053|not|ATG ;; AUC
+58054|alt|S-35 and P-32 ;; sulfur-35 and phosphorus-32
+58054|not|P-32 and S-35
+58110|alt|1, 2, 3 ;; 1 2 3
+58197|not|64 ;; 20
+58198|alt|nucleus, mitochondrion, chloroplast ;; nucleus, mitochondria, chloroplasts
+58204|alt|3 and 2 ;; NADH 3, FADH2 2
+58210|alt|n=1, s=2 ;; 1n, 2s
+58224|alt|1 and 3
+58252|alt|0.375 ;; 37.5%
+58259|alt|sodium ions ;; Na+
+58259|not|potassium ;; calcium
+58293|alt|4800 mL ;; 4.8 L/min ;; 4.8 liters
+58300|alt|2 and 4 ;; 2 chromosomes and 4 chromatids
+58301|alt|acetyl-CoA ;; acetyl coenzyme A ;; acetyl coa
+58346|alt|testes ;; testicles ;; Leydig cells
+58347|alt|C4 and CAM ;; C4 plants and CAM plants
+58353|alt|troponin C
+58387|alt|agave and corn
+58399|alt|LH and FSH ;; luteinizing hormone and follicle stimulating hormone
+58400|alt|TAT GTC TGA AAG TAA ;; TAT,GTC,TGA,AAG,TAA
+58429|not|osmosis ;; facilitated diffusion
+58440|alt|light-independent reactions ;; dark reactions ;; Calvin-Benson cycle
+58466|alt|dissolve ;; they dissolve ;; the shells dissolve
+58467|alt|magnetic field ;; Earth's magnetic field ;; magnetic field of the Earth
+58518|not|meiosis ;; binary fission
+58582|alt|TEM and SEM ;; scanning and transmission
+58583|not|incomplete dominance ;; dominance
+58596|not|allele ;; gene
+58674|alt|50 ;; 50 percent ;; 1/2
+58686|alt|O- ;; O neg ;; type O negative
+58700|alt|monocot ;; monocotyledons ;; monocotyledon
+58725|alt|misfolded proteins ;; abnormal proteins
+58741|alt|lactate
+58753|not|heterothallic
+58757|alt|H2S
+58824|alt|classical conditioning ;; conditioning
+58824|not|operant conditioning
+== chunk 098 (wave 8)
+58881|a|RADIAL|The lateral dorsum of the hand is supplied by the superficial branch of the radial nerve, not the ulnar nerve
+59046|a|IgG|IgG is the isotype transported across the neonatal gut into the blood; IgA stays in the gut
+59276|a|GYMNOSPERMS, MOSSES, FERNS|Key misspells gymnosperms
+59518|a|PECCARIES, CAMELS, GOATS, AND BISON|Bison are even-toed ungulates too (Artiodactyla)
+59672|a|COELOM|A fluid-filled cavity formed within the mesoderm is a coelom; a pseudocoelom is only partly lined by mesoderm
+59761|a|ANAEROBIC DIGESTION|Also-accepted gasification and prolysis are wrong; they do not make methane from algae decomposition
+59804|a|MANGANESE AND SELENIUM|Magnesium is a major mineral, not a trace element
+60199|a|ARTERIOSCLEROSIS|Also-accepted myocondition is not a disease of hardened vessels
+58940|q|["chlorine ring","chlorin ring"]|Chlorophyll's ring is a chlorin ring
+58839|alt|convergence ;; convergent
+58839|not|divergent evolution ;; parallel evolution
+58881|alt|radial nerve ;; superficial radial nerve
+58881|not|ulnar ;; median
+58890|alt|sympatric speciation
+58890|not|allopatric ;; parapatric
+58903|alt|retrovirus
+58917|alt|prophase, metaphase, anaphase, telophase
+58939|alt|calvin-benson cycle ;; light independent reactions
+58940|alt|Mg ;; Mg2+ ;; magnesium ion
+58940|not|iron ;; calcium
+58943|alt|golgi ;; golgi body
+58944|alt|amyloplasts ;; leucoplast
+58944|not|chloroplasts ;; chromoplasts
+59024|alt|ATP synthetase ;; complex V
+59046|alt|immunoglobulin G
+59046|not|IgA ;; IgM
+59071|not|convergent evolution
+59085|alt|genetic mapping ;; linkage mapping ;; chromosome mapping
+59088|alt|stoneflies, damselflies, and mayflies ;; 1, 2, and 4
+59088|not|dragonflies
+59123|alt|1/4 ;; 0.25 ;; 25 percent
+59128|alt|1, 3, 5 ;; leopard frog, bull shark, and human
+59136|alt|protogynous
+59136|not|protandry ;; protandrous flowering
+59149|alt|punctuated equilibria ;; punctuationism
+59149|not|phyletic gradualism
+59150|alt|natural selection and drift ;; selection and genetic drift
+59150|not|mutation and gene flow
+59164|alt|macrophage ;; macrophages
+59166|alt|alpha helix ;; alpha-helix
+59166|not|beta sheet
+59175|alt|3, 1, 4, 2, 5 ;; SA node, AV node, bundle of His, bundle branches, Purkinje fibers
+59202|alt|microtubules and microfilaments ;; microtubules and actin filaments
+59202|not|intermediate filaments and microtubules
+59221|not|iron ;; calcium
+59243|alt|thyroxin ;; thyroid hormone
+59244|not|4
+59266|alt|auxin
+59269|alt|salivary glands ;; salivary gland
+59270|alt|1, 2, 4, 5 ;; forest fire, hurricane, flood, and tsunami
+59270|not|3
+59276|alt|gymnosperms, mosses, ferns ;; 1, 3, 5
+59286|not|endodermis ;; epidermis
+59296|alt|malpighian tubules ;; Malpighian tubule
+59300|alt|monoecious plant
+59300|not|dioecious
+59315|alt|CO2 fixation ;; carbon dioxide fixation
+59316|alt|G3P ;; GAP ;; PGAL
+59323|alt|medulla
+59323|not|pons ;; hypothalamus
+59346|not|soybeans ;; wheat
+59354|alt|0.125 ;; 12.5%
+59410|alt|water, cholesterol, and bilirubin
+59425|alt|aldoses
+59433|alt|somatic nervous system ;; somatic motor system
+59433|not|autonomic ;; sympathetic
+59440|not|staphylococcus epidermidis ;; streptococcus pyogenes
+59494|not|trophic
+59518|alt|1, 2, 3, 4 ;; peccaries, camels, goats, and bison
+59518|not|1, 2, 3
+59534|alt|southern blotting ;; southern hybridization
+59564|not|8
+59600|alt|gap junctions
+59601|alt|six
+59621|alt|book lung
+59622|alt|horseshoe crab ;; Limulus
+59625|alt|one
+59625|not|2 ;; 16
+59672|alt|coelomic cavity
+59672|not|pseudocoelom ;; blastocoel
+59699|alt|PYY ;; PYY3-36
+59734|alt|embryonic stem cell ;; ESC
+59756|alt|myxomycetes
+59756|not|oomycota
+59759|alt|gastropod ;; gastropods
+59761|alt|anaerobic decomposition ;; methanogenesis
+59766|alt|bicarbonate ;; NaHCO3 ;; sodium hydrogen carbonate
+59766|not|hydrochloric acid ;; pepsin
+59775|not|crenation
+59776|not|oviparous ;; ovoviviparous
+59794|alt|chitin and glucan ;; chitin and beta-glucans
+59797|alt|ACh
+59804|alt|1, 5 ;; manganese and selenium
+59826|alt|Hox genes ;; homeobox genes
+59827|alt|2, 3, 4
+59832|alt|frustule
+59833|alt|1, 2, 4, and 5
+59843|alt|tracheae ;; tracheal tubes
+59851|alt|lips and fingers ;; hands and lips
+59861|alt|KaiA, KaiB, KaiC
+59872|alt|hepatitis A ;; hep A
+59872|not|hepatitis B ;; hepatitis C
+59902|alt|brood parasites ;; obligate brood parasite
+59906|alt|atypical nevus ;; atypical mole ;; Clark nevus
+59912|alt|icterids and polyplacophores ;; 4 and 5
+59921|alt|endotoxins ;; bacterial endotoxins ;; lipopolysaccharide
+59922|alt|1, 2, 4, 5
+59931|alt|mast cells ;; mastocytes
+59931|not|basophils
+59935|alt|agrobacterium tumefaciens
+59936|not|1/32 ;; 1/256
+59997|alt|inner hair cells ;; inner hair cell
+59997|not|outer hair cells
+60022|not|4
+60047|not|tertiary
+60048|alt|FSH, LH ;; follicle stimulating hormone and luteinizing hormone
+60058|alt|moulting
+60058|not|metamorphosis
+60070|alt|1 and 3
+60096|alt|histone deacetylase ;; HDACs
+60146|alt|cellulosic ethanol ;; bioethanol
+60148|alt|gametogenesis, fertilization, cleavage, gastrulation, organogenesis
+60174|not|initiation ;; termination
+60183|not|plantae
+60199|alt|hardening of the arteries
+60244|alt|O2
+60271|alt|mitochondrion ;; mitochondrial matrix
+60281|alt|directional selection ;; directional
+== chunk 099 (wave 8)
+60421|a|X|The TATA box marks where transcription begins on DNA, not replication
+60754|rm||Diatoms have chlorophyll a and c (not a and b), so choice X is also not a characteristic and two choices fit
+60775|a|PEPTIDE BOND|ALSO ACCEPTED entry AMINE BOND is a wrong answer and should be removed
+61265|a|ANY 4 OF: NOTOCHORD; DORSAL HOLLOW NERVE CORD; PHARYNGEAL SLITS; POST-ANAL TAIL; ENDOSTYLE|Question asks for four characteristics but the key gives only one
+61529|a|IRON|ALSO ACCEPTED entries IRON-2 and FERRITIN are not valid alternates for iron
+60282|alt|komodo ;; komodo monitor
+60294|alt|pioneer community
+60318|not|poison ivy ;; poison oak
+60319|alt|nearsightedness ;; short-sightedness
+60319|not|hyperopia ;; farsightedness
+60342|alt|1,2,3,5 ;; biodiesel, methane, ethanol, biogasoline
+60342|not|1, 2, 3, 4
+60360|alt|spiracle
+60377|alt|primary endosymbiosis ;; endosymbiotic theory
+60390|alt|aposematic coloration ;; warning coloration
+60390|not|camouflage ;; mimicry
+60395|alt|median nerve
+60396|alt|3 and 5 ;; 3,5
+60415|not|anopheles ;; culex
+60416|alt|heterokaryotic, fungi ;; heterokaryon, fungi
+60422|alt|2,4,5 ;; 2 4 5
+60422|not|2, 4
+60432|alt|1 4 2 5 3
+60441|alt|pyruvic acid
+60470|alt|bateman's principle ;; batemans principle ;; bateman principle
+60481|not|vitamin B2 ;; vitamin B6
+60506|alt|platypus ;; echidna ;; spiny anteater
+60515|alt|linnaeus ;; carl linnaeus ;; carolus linnaeus
+60515|not|darwin
+60522|alt|primary active transport ;; primary active transporter
+60531|alt|tubulin dimer
+60531|not|actin ;; kinesin
+60532|alt|cys
+60532|not|methionine
+60544|alt|aba ;; abscisic
+60544|not|gibberellin ;; ethylene
+60555|alt|elephant ;; african elephant ;; asian elephant
+60569|alt|colony collapse
+60594|not|3, 1, 4, 2
+60598|not|4 ;; 8
+60617|alt|most recent common ancestor ;; mrca
+60640|not|3, 1, 2
+60646|alt|antennae
+60665|alt|cytokinins
+60691|alt|fomites
+60708|alt|countercurrent heat exchanger ;; rete mirabile
+60719|alt|mitochondria and chloroplasts ;; chloroplasts, mitochondria ;; mitochondrion, chloroplast
+60719|not|ribosomes, mitochondria
+60731|alt|heterozygote
+60731|not|homozygous
+60774|alt|tp53 ;; p53 protein ;; tumor protein p53
+60774|not|rb ;; p21
+60775|alt|peptide linkage
+60775|not|glycosidic bond ;; ester bond
+60784|alt|intron
+60784|not|exons
+60785|alt|three
+60785|not|2 ;; 1
+60796|alt|small pox
+60835|alt|gap 1 ;; g1 phase
+60848|alt|spermatogonium and primary spermatocyte ;; 1 and 4 ;; 1,4
+60848|not|1, 2, 4
+60859|alt|0.60 ;; 3/5
+60860|alt|3,4,1,2 ;; fish, birds, amphibians, mammals
+60879|alt|halophytes
+60902|alt|plasmodesmata and gap junctions ;; gap junctions and plasmodesmata ;; plasmodesmata, gap junctions
+60907|alt|chemolithotroph
+60909|alt|klinefelter syndrome ;; klinefelter's syndrome ;; klinefelter's
+60909|not|turner syndrome
+60925|alt|alternative rna splicing
+60925|not|transcription
+60934|alt|ovogenesis
+60934|not|spermatogenesis
+60949|alt|myosin ii
+60955|alt|denaturation, annealing, elongation ;; denaturation annealing extension
+60955|not|1, 2, 3
+60960|alt|anabolism ;; anabolic ;; anabolic pathway
+60960|not|catabolism
+61010|alt|prions
+61010|not|viroid ;; virus
+61070|alt|cf
+61070|not|sickle cell anemia ;; tay-sachs
+61071|alt|1,3,4 ;; 1, 3, and 4 ;; norway spruce, eastern white pine, white fir
+61082|alt|base pairs ;; basepair
+61094|alt|transposon ;; transposable element
+61106|not|chemotaxis ;; biofilm formation
+61127|not|1, 4, 3, 2
+61139|alt|ssb protein ;; single-stranded binding protein ;; single strand dna binding protein
+61171|not|transformation ;; conjugation
+61172|not|BBee ;; bbee
+61195|alt|liverworts ;; marchantiophyta
+61196|alt|5' AUG UUU UAG 3' ;; AUGUUUUAG
+61196|not|3' AUG UUU UAG 5'
+61223|alt|peptidoglycan
+61235|alt|six
+61254|alt|three
+61255|alt|x linked recessive ;; x-linked recessive inheritance
+61255|not|x-linked dominant ;; autosomal recessive
+61301|alt|capsule and slime layer ;; capsules, slime layers
+61316|not|cellular respiration
+61340|alt|allosteric modulation ;; allostery
+61360|alt|4 3 1 2
+61381|alt|ca2+ ;; calcium ions
+61381|not|sodium ;; potassium
+61424|alt|cloacal bursa ;; bursa fabricii
+61425|alt|california grunion ;; grunions
+61453|alt|beetles
+61454|alt|crocodylia ;; crocodilians
+61455|alt|2 and 3 ;; 2, 3 ;; trochlear and hypoglossal
+61466|alt|pro
+61466|not|glycine ;; alanine
+61477|alt|hox genes ;; homeotic genes
+61490|alt|2 and 4 ;; 2,4
+61509|alt|ginkgo tree ;; maidenhair tree
+61519|alt|lichens
+61529|alt|fe
+61529|not|ferritin ;; copper
+61530|alt|thylakoid lumen ;; lumen
+61530|not|stroma
+61551|alt|proteins
+61551|not|lipids ;; carbohydrates
+61563|not|active transport ;; osmosis
+61579|alt|guard cell
+61587|alt|ach
+61599|not|genus ;; subspecies
+61633|alt|hydrogen bonds ;; hydrogen bonding
+61645|alt|sponges
+61660|alt|trinucleotide repeat expansion ;; repeat expansion
+61660|not|deletion ;; frameshift
+== chunk 100 (wave 8)
+61879|a|RENAL CORPUSCLE|Bowman's capsule plus glomerulus is the renal (Malpighian) corpuscle; the accepted "renal cortex" is wrong
+61934|a|COELOM|A fluid-filled cavity lined by mesoderm is a coelom; a pseudocoelom is only partly lined by mesoderm
+62006|rm||Cocaine blocks reuptake, not release, so choices X and Z are both mismatched
+62252|not|thigmotropism ;; phototropism
+61670|not|parthenocarpy
+61681|alt|DNA helicase
+61681|not|topoisomerase ;; primase
+61682|alt|1/2 ;; 50% ;; 0.5
+61719|alt|nucleosomes
+61719|not|histone
+61727|alt|PTH and calcitonin ;; calcitonin and parathyroid hormone ;; calcitonin and PTH
+61763|alt|Calvin-Benson cycle ;; dark reactions ;; light-independent reactions
+61763|not|light reactions
+61767|alt|herbaceous perennials
+61778|alt|ascending, transverse, descending, sigmoid
+61798|alt|3, 2 ;; 3 and 2
+61825|alt|O2 ;; molecular oxygen
+61833|alt|connective tissue
+61842|alt|A, B, O, AB ;; all four ;; A B AB O
+61862|alt|carboxypeptidase, pancreas ;; carboxypeptidase A, pancreas
+61879|alt|renal corpuscle ;; Malpighian corpuscle
+61879|not|nephron ;; renal tubule
+61916|alt|prion ;; prion proteins
+61934|alt|true coelom ;; coelomic cavity
+61934|not|pseudocoelom ;; blastocoel
+61969|alt|nephron
+61978|alt|mRNA ;; 2) mRNA ;; messenger RNA
+61990|alt|1, 3, 4 ;; maltose, glutamine, palmitate ;; 1 3 4
+61990|not|1 and 3 ;; 1, 2, 3, 4
+61994|alt|archaea and bacteria ;; bacteria, archaea
+61994|not|bacteria ;; archaea
+62018|alt|sarcopterygians ;; lobe-finned fishes ;; lobe finned fish
+62018|not|actinopterygii
+62045|alt|photobioreactor
+62060|alt|ovoviviparous ;; ovovivipary
+62060|not|viviparity
+62061|alt|medulla oblongata
+62061|not|pons
+62068|alt|Benedict's reagent ;; benedicts test ;; benedict test
+62068|not|Fehling's test ;; Biuret test
+62072|alt|soybean ;; soy ;; soya
+62076|alt|protein
+62107|alt|electron transport chain, glycolysis, krebs cycle ;; 2 1 3 ;; ETC, glycolysis, citric acid cycle
+62124|alt|glutamate ;; 3) glutamate
+62124|not|acetylcholine
+62125|alt|parietal cell ;; parietal ;; oxyntic cells
+62137|alt|36
+62137|not|18
+62163|alt|growth hormone and prolactin ;; 1, 2 ;; 1 and 2
+62163|not|1, 2 and 3
+62175|alt|1, 2 ;; cyclic AMP and diacylglycerol ;; cAMP and DAG
+62234|not|phenylalanine ;; tryptophan
+62253|alt|parenchyma tissue
+62253|not|collenchyma ;; sclerenchyma
+62296|alt|CSF ;; cerebrospinal
+62309|alt|P680 chlorophyll ;; photosystem II P680
+62326|alt|helper T cells ;; CD4 T cells ;; TH cells
+62327|alt|phage ;; bacteriophages
+62338|alt|maximum parsimony
+62339|alt|RNAi ;; RNA silencing
+62354|alt|ACh
+62354|not|norepinephrine
+62357|alt|NAD
+62357|not|FADH2 ;; NADPH
+62362|alt|immunoglobulin M
+62362|not|IgG ;; IgA
+62378|alt|glia ;; neuroglia ;; glial cells
+62378|not|Schwann cells
+62379|alt|K selection ;; K-selected
+62390|alt|caecum
+62391|alt|centriole
+62410|alt|nematode ;; nematodes
+62411|not|urea ;; uric acid
+62416|not|genotype
+62417|alt|chief cell ;; zymogenic cells ;; peptic cells
+62429|alt|1, 3, 4 ;; pyruvate, ATP, H2O ;; 1 3 4
+62429|not|1 and 3 ;; 1, 2, 3, 4
+62431|alt|aquaporins ;; AQP
+62458|alt|lysosome
+62458|not|peroxisomes
+62459|alt|lycophyta ;; lycopods ;; club mosses
+62467|not|respiration ;; glycolysis
+62470|alt|lamina ;; the nuclear lamina
+62478|alt|neurotransmitter
+62479|alt|meristem ;; meristems ;; meristematic
+62489|alt|RA
+62489|not|osteoarthritis
+62499|alt|2 ;; butterfly wings and bird wings ;; 2) butterfly wings and bird wings
+62512|alt|chemiosmotic coupling ;; chemiosmotic theory
+62513|alt|TCA cycle ;; Krebs
+62513|not|glycolysis ;; electron transport chain
+62517|not|necrosis
+62529|alt|Drosophila ;; fruit flies ;; D. melanogaster
+62541|alt|oxytocin ;; 1) oxytocin
+62550|alt|RA ;; the right atrium
+62551|alt|promoter region ;; promoters
+62557|alt|rhizome
+62557|not|stolons
+62585|alt|telomere
+62593|alt|adherens junction ;; adhering junctions
+62593|not|desmosomes ;; tight junction
+62609|not|urea ;; ammonia
+62621|alt|Hardy-Weinberg equilibrium ;; Hardy-Weinberg ;; Hardy Weinberg law
+62647|alt|nucleus
+62661|alt|catecholamines ;; catecholamine hormones
+62689|alt|cyclic adenosine monophosphate
+62700|alt|I2
+62709|alt|tight junctions ;; occluding junctions ;; zonula occludens
+62718|alt|1, 2 ;; D-glucose and L-alanine ;; 1 and 2
+62718|not|1, 2 and 3
+62780|alt|1, 3 ;; 1 and 3
+62780|not|1, 2 and 3
+62781|alt|1, 2 and 3 ;; all of them ;; all three
+62798|alt|M
+62798|not|IgG ;; IgA
+62814|alt|1, 2 and 3 ;; all three ;; all of them
+62821|alt|electrofuel
+62823|not|oxaloacetate
+62824|alt|brown adipose tissue ;; BAT ;; brown adipose
+62839|alt|restriction endonuclease ;; restriction enzymes ;; restriction endonucleases
+62841|alt|facultative anaerobe ;; facultative ;; facultative anaerobic
+62850|alt|2 ;; importing an Australian moth
+62864|alt|B12 ;; vitamin B12
+62864|not|folate ;; biotin
+62865|alt|1, 2 ;; 1 and 2
+62865|not|1, 2 and 3
+62868|alt|glucose 1-phosphate ;; G1P ;; glucose-1-P
+62870|alt|basidiocarp ;; fruiting body
+62871|alt|vagus ;; cranial nerve 10 ;; 10th cranial nerve
+62871|not|glossopharyngeal nerve
+62876|alt|dark reactions ;; light-independent reactions ;; Calvin
+62876|not|light reactions
+62900|alt|Leydig cell ;; interstitial cells ;; interstitial cells of Leydig
+62900|not|Sertoli cells
+62918|alt|basic local alignment search tool ;; NCBI BLAST
+62919|alt|confocal ;; confocal laser scanning microscopy
+62930|alt|TMV ;; tobacco mosaic
+62931|alt|vagus ;; cranial nerve X ;; vagus nerve
+62931|not|glossopharyngeal nerve
+62938|alt|accessory pigment
+62939|alt|1, 2 ;; 1 and 2
+62939|not|1, 2 and 3
+62956|alt|1, 3 ;; 1 and 3
+62956|not|1 and 2
+62958|not|etiolation
+63010|not|Diptera ;; Lepidoptera
+63011|alt|2, 1, 3, 4 ;; E. coli, S. cerevisiae, D. melanogaster, H. sapiens ;; 2 1 3 4
+63011|not|2, 1, 4, 3
+63017|alt|1, 4 ;; 1 and 4 ;; telencephalon and diencephalon
+63028|alt|kinase ;; protein kinases
+63045|alt|Pseudomonadota
+63052|alt|microtubule
+63052|not|microfilaments
+63053|alt|Starling's law ;; Frank-Starling mechanism ;; Frank-Starling
+63069|alt|1, 2 ;; bile salts and bilirubin ;; 1 and 2
+63069|not|2 and 3
+63081|alt|synaptonemal complexes ;; SC
+63081|not|chiasma ;; kinetochore

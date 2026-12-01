@@ -157,7 +157,7 @@
 {"i":55588,"s":"bio","f":"SA","qt":"bonus","n":24,"q":"For each of the following three examples, determine whether the response is caused by the sympathetic division or the parasympathetic division of the autonomic nervous system. I. Increased glycogen production II. Dilation of the pupils III. Constriction of the bronchi","a":{"t":"PARASYMPATHETIC, SYMPATHETIC, PARASYMPATHETIC","ac":["para, sym, para","psns, sns, psns"]},"pg":12},
 {"i":55589,"s":"math","f":"SA","qt":"bonus","n":25,"q":"Find all real solutions of x^3 - 4x^2 - 4x - 5 = 0.","a":{"t":"5","ac":["x=5"]},"pg":13}]},
 {"rl":"Round 4","r":4,"u":"https://drive.google.com/file/d/1AY9YnvxNv27fK1XSFNymLcXe3ZtEWfy1/view","q":[
-{"i":71447,"s":"phys","f":"SA","qt":"tossup","n":1,"q":"Express the unit for optical power in terms of the SI base units.","a":{"t":"1/m","ac":["m^-1"],"rj":["Diopter"]}}]},
+{"i":71447,"s":"phys","f":"SA","qt":"tossup","n":1,"q":"Express the unit for optical power in terms of the SI base units.","a":{"t":"1/m","ac":["m^-1","inverse meters","per meter","inverse meter"],"rj":["Diopter"]}}]},
 {"rl":"Round 4","r":4,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%204.pdf","q":[
 {"i":55590,"s":"phys","f":"MC","qt":"bonus","n":1,"q":"Which of the following is true of light traveling into a denser medium?","a":{"t":"The angle of incidence is greater than the angle of refraction","l":"X"},"c":{"W":"The index of refraction of the denser medium is lower","X":"The angle of incidence is greater than the angle of refraction","Y":"The average speed of light is faster in the denser medium","Z":"The light loses energy while traveling into the denser medium"},"pg":1}]},
 {"rl":"Round 4","r":4,"u":"https://drive.google.com/file/d/1AY9YnvxNv27fK1XSFNymLcXe3ZtEWfy1/view","q":[
@@ -206,7 +206,7 @@
 {"rl":"Round 4","r":4,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%204.pdf","q":[
 {"i":118105,"s":"bio","f":"SA","qt":"bonus","n":15,"q":"Choose all of the following that are NOT correct about catecholamines. I. They increase heart rate and stroke volume. II. They dilate the bronchioles in the lungs. III. They shunt blood towards the skin, digestive organs, and kidneys.","a":{"t":"III"},"pg":9}]},
 {"rl":"Round 4","r":4,"u":"https://drive.google.com/file/d/1AY9YnvxNv27fK1XSFNymLcXe3ZtEWfy1/view","q":[
-{"i":71459,"s":"phys","f":"SA","qt":"tossup","n":16,"q":"Tim installs a pulley system to help him lift his cat. Initially, he pulls down 10m, applying 100N to lift his cat 10m. If the mechanical advantage of the pulley is the two, what is the resulting distance the cat is lifted if he uses the same amount of energy and pulls down the same distance?","a":{"t":"20m"}}]},
+{"i":71459,"s":"phys","f":"SA","qt":"tossup","n":16,"q":"Tim installs a pulley system to help him lift his cat. Initially, he pulls down 10m, applying 100N to lift his cat 10m. If the mechanical advantage of the pulley is the two, what is the resulting distance the cat is lifted if he uses the same amount of energy and pulls down the same distance?","a":{"t":"5m"}}]},
 {"rl":"Round 4","r":4,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%204.pdf","q":[
 {"i":55605,"s":"phys","f":"SA","qt":"bonus","n":16,"q":"Name all of which of the following pairs forming a particle are pions: I. Up quark, down quark II. Up quark, anti down quark III. Muon, anti electron","a":{"t":"II only"},"pg":9}]},
 {"rl":"Round 4","r":4,"u":"https://drive.google.com/file/d/1AY9YnvxNv27fK1XSFNymLcXe3ZtEWfy1/view","q":[
@@ -263,7 +263,7 @@
 {"rl":"Round 5","r":5,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%205.pdf","q":[
 {"i":55619,"s":"bio","f":"SA","qt":"bonus","n":5,"q":"Name all of the following which are NOT differences between protostome and deuterostome development. I. In deuterostome development radial or indeterminate cleavage occurs while in protostome development spiral or determinate cleavage occurs II. In deuterostome development the anus develops from the blastopore while in protostome development the mouth develops from the blastopore III. In deuterostome development folds of archenteron form the coelom while in protostome development solid masses of mesoderm split and form the coelom","a":{"t":"NONE"},"pg":3}]},
 {"rl":"Round 5","r":5,"u":"https://drive.google.com/file/d/1W6_-JxsUG7jejohPsowUwM1By8P4xXxI/view","q":[
-{"i":71472,"s":"phys","f":"SA","qt":"tossup","n":6,"q":"Tim launches a piece of galena from his cannon. At what angle should he angle the cannon so that the galena goes the furthest?","a":{"t":"45"}}]},
+{"i":71472,"s":"phys","f":"SA","qt":"tossup","n":6,"q":"Tim launches a piece of galena from his cannon. At what angle should he angle the cannon so that the galena goes the furthest?","a":{"t":"45","ac":["45 degrees"]}}]},
 {"rl":"Round 5","r":5,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%205.pdf","q":[
 {"i":55620,"s":"phys","f":"SA","qt":"bonus","n":6,"q":"A 5kg block of bytownite has an initial potential energy of 500J. If the block is then dropped from a building and has a new potential energy of 200J at time t, how far has it fallen in the time t in meters? Assume that g=10 m/s^2.","a":{"t":"6"},"pg":4}]},
 {"rl":"Round 5","r":5,"u":"https://drive.google.com/file/d/1W6_-JxsUG7jejohPsowUwM1By8P4xXxI/view","q":[
@@ -483,7 +483,7 @@
 {"rl":"Round 9","r":9,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%209.pdf","q":[
 {"i":55768,"s":"math","f":"SA","qt":"bonus","n":4,"q":"What is the indefinite integral of cos^3(x)?","a":{"t":"sin(x) - sin^3(x)/3 + C","ac":["sin(x)-(1/3)sin^3(x)+C"]},"pg":2}]},
 {"rl":"Round 9","r":9,"u":"https://drive.google.com/file/d/1-v06Yhlto5y3rEFtf_CpCQkls-WBZrvD/view","q":[
-{"i":71495,"s":"phys","f":"SA","qt":"tossup","n":5,"q":"If the electric field along the x axis is defined as E(x) = 3x, what is the total amount of work done by the electric field if a particle is moved from x = 6 to x = 10 and back to x = 6?","a":{"t":"0"}}]},
+{"i":71495,"s":"phys","f":"SA","qt":"tossup","n":5,"q":"If the electric field along the x axis is defined as E(x) = 3x, what is the total amount of work done by the electric field if a particle is moved from x = 6 to x = 10 and back to x = 6?","a":{"t":"0","ac":["0 J"]}}]},
 {"rl":"Round 9","r":9,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%209.pdf","q":[
 {"i":86048,"s":"phys","f":"SA","qt":"bonus","n":5,"q":"What is the integral of jerk with respect to time?","a":{"t":"ACCELERATION"},"pg":2}]},
 {"rl":"Round 9","r":9,"u":"https://drive.google.com/file/d/1-v06Yhlto5y3rEFtf_CpCQkls-WBZrvD/view","q":[
@@ -544,7 +544,7 @@
 {"rl":"Round 9","r":9,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%209.pdf","q":[
 {"i":55784,"s":"chem","f":"SA","qt":"bonus","n":21,"q":"What functional group, characterized by a carbon carbon double bond between the alpha and beta carbons, is used in the Stork synthesis as an alternative to Michael additions?","a":{"t":"Enamine"},"pg":9}]},
 {"rl":"Round 9","r":9,"u":"https://drive.google.com/file/d/1-v06Yhlto5y3rEFtf_CpCQkls-WBZrvD/view","q":[
-{"i":71509,"s":"phys","f":"SA","qt":"tossup","n":22,"q":"If the mass of a satellite is doubled, by what factor will its orbital velocity increase if it stays in the same orbit?","a":{"t":"1"}}]},
+{"i":71509,"s":"phys","f":"SA","qt":"tossup","n":22,"q":"If the mass of a satellite is doubled, by what factor will its orbital velocity increase if it stays in the same orbit?","a":{"t":"1","ac":["no change","stays the same","unchanged"]}}]},
 {"rl":"Round 9","r":9,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%209.pdf","q":[
 {"i":55785,"s":"phys","f":"SA","qt":"bonus","n":22,"q":"What quantity is defined as the cross product of the force applied and the position vector?","a":{"t":"Torque"},"pg":9}]},
 {"rl":"Round 9","r":9,"u":"https://drive.google.com/file/d/1-v06Yhlto5y3rEFtf_CpCQkls-WBZrvD/view","q":[
@@ -577,7 +577,7 @@
 {"i":55792,"s":"bio","f":"SA","qt":"bonus","n":4,"q":"Which hormone is an inhibitor to the action of leptin?","a":{"t":"Ghrelin"},"pg":2}]},
 {"rl":"Round 10","r":10,"u":"https://drive.google.com/file/d/1gI8HzaAD_N9Aul_9PeWdzMu7oVdoKAJG/view","q":[
 {"i":71293,"s":"math","f":"SA","qt":"tossup","n":5,"q":"What is the limit of the sum of the geometric series 5*(⅓)^n as n tends to infinity?","a":{"t":"7.5"}},
-{"i":71294,"s":"phys","f":"SA","qt":"tossup","n":6,"q":"What two elements are located in an RC circuit?","a":{"t":"Resistor and Capacitor"}}]},
+{"i":71294,"s":"phys","f":"SA","qt":"tossup","n":6,"q":"What two elements are located in an RC circuit?","a":{"t":"Resistor and Capacitor","ac":["R and C"]}}]},
 {"rl":"Round 10","r":10,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2010.pdf","q":[
 {"i":55794,"s":"phys","f":"SA","qt":"bonus","n":6,"q":"What is the amount of energy stored in an inductor of inductance 2 henrys, if there is a constant current of 3A in the circuit?","a":{"t":"9J"},"pg":3}]},
 {"rl":"Round 10","r":10,"u":"https://drive.google.com/file/d/1gI8HzaAD_N9Aul_9PeWdzMu7oVdoKAJG/view","q":[
@@ -614,7 +614,7 @@
 {"rl":"Round 10","r":10,"u":"https://drive.google.com/file/d/1gI8HzaAD_N9Aul_9PeWdzMu7oVdoKAJG/view","q":[
 {"i":71305,"s":"ess","f":"SA","qt":"tossup","n":16,"q":"What is the name of the salt concentration change over depth in a saltwater body of water?","a":{"t":"Halocline"}},
 {"i":71306,"s":"ess","f":"SA","qt":"bonus","n":16,"q":"In which ocean, and at what latitude is the highest salinity ocean water found?","a":{"t":"The Atlantic Ocean, 10 degrees north"}},
-{"i":71307,"s":"phys","f":"SA","qt":"tossup","n":17,"q":"What are the 3 independent measurable properties that a black hole posses?","a":{"t":"Charge, Mass, Angular Momentum"}}]},
+{"i":71307,"s":"phys","f":"SA","qt":"tossup","n":17,"q":"What are the 3 independent measurable properties that a black hole posses?","a":{"t":"Charge, Mass, Angular Momentum","ac":["mass, charge, spin"]}}]},
 {"rl":"Round 10","r":10,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2010.pdf","q":[
 {"i":55803,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"If a mouse on a large spinning disk is located at the axis that is spins around and walks towards the edge, name if each of the following values will change I. Angular Momentum of the Mouse-Disk System II. Angular Momentum of the Disk III. Angular Velocity of the Mouse IV. Tangential Acceleration of the bug","a":{"t":"I. will not, II. will, III. will not, IV. will"},"pg":8}]},
 {"rl":"Round 10","r":10,"u":"https://drive.google.com/file/d/1gI8HzaAD_N9Aul_9PeWdzMu7oVdoKAJG/view","q":[
@@ -716,7 +716,7 @@
 {"i":55828,"s":"chem","f":"SA","qt":"bonus","n":20,"q":"List the following 4 oxides as acidic, basic, or amphoteric: 1. Sodium Ethoxide 2. Carbon Dioxide 3. Aluminum Oxide 4. Magnesium Oxide","a":{"t":"1) Basic, 2) Acidic, 3) Amphoteric, 4) Basic"},"pg":8},
 {"i":118103,"s":"math","f":"SA","qt":"tossup","n":21,"q":"Evaluate (2 + 3i)/(3 + 2i).","a":{"t":"12/13 + (5/13)i","ac":["(12 + 5i)/13"]},"pg":2}]},
 {"rl":"Round 11","r":11,"u":"https://drive.google.com/file/d/1b3fEld2KiuPThAznfMYVTCVDCG7eBYoP/view","q":[
-{"i":71335,"s":"phys","f":"SA","qt":"tossup","n":22,"q":"What is the velocity of the center of mass after a 50 kg object initially at rest explodes into 4 equal sized pieces each of which have no angular momentum around the axis?","a":{"t":"0"}}]},
+{"i":71335,"s":"phys","f":"SA","qt":"tossup","n":22,"q":"What is the velocity of the center of mass after a 50 kg object initially at rest explodes into 4 equal sized pieces each of which have no angular momentum around the axis?","a":{"t":"0","ac":["0 m/s"]}}]},
 {"rl":"Round 11","r":11,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2011.pdf","q":[
 {"i":55829,"s":"phys","f":"SA","qt":"bonus","n":22,"q":"What is the cross product of the linear momentum and the position vector?","a":{"t":"ANGULAR MOMENTUM"},"pg":9},
 {"i":125064,"qt":"tossup","n":23,"s":"ess","f":"MC","q":"At which of the following locations would you most likely find a slightly acidic soil?","c":{"W":"Amazon Rainforest","X":"Antarctica","Y":"Serengeti","Z":"Sahara Desert"},"a":{"t":"Amazon Rainforest","l":"W"}},
@@ -856,7 +856,7 @@
 {"rl":"Round 14","r":14,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2014.pdf","q":[
 {"i":55888,"s":"bio","f":"SA","qt":"bonus","n":5,"q":"What hormone do the S cells of the duodenum secrete to eventually lead to the release of bicarbonate in the pancreas?","a":{"t":"Secretin"},"pg":3}]},
 {"rl":"Round 14","r":14,"u":"https://drive.google.com/file/d/12r-23d2hmnIXhTObZ3d7PQPyTQFN3o7C/view","q":[
-{"i":71360,"s":"phys","f":"SA","qt":"tossup","n":6,"q":"Earnest Rutherford used what type of particle to prove the existence of the nucleus in an atom?","a":{"t":"Alpha particle"}}]},
+{"i":71360,"s":"phys","f":"SA","qt":"tossup","n":6,"q":"Earnest Rutherford used what type of particle to prove the existence of the nucleus in an atom?","a":{"t":"Alpha particle","ac":["helium nucleus"]}}]},
 {"rl":"Round 14","r":14,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2014.pdf","q":[
 {"i":55889,"s":"phys","f":"SA","qt":"bonus","n":6,"q":"Jimothy spins a ball with mass 5kg attached to a 2m-long string in a horizontal circle. If the ball is going 16 m/s, what is the tension on the string?","a":{"t":"640 N","ac":["640","640 newtons"]},"pg":3}]},
 {"rl":"Round 14","r":14,"u":"https://drive.google.com/file/d/12r-23d2hmnIXhTObZ3d7PQPyTQFN3o7C/view","q":[
@@ -893,7 +893,7 @@
 {"rl":"Round 14","r":14,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2014.pdf","q":[
 {"i":55898,"s":"bio","f":"SA","qt":"bonus","n":15,"q":"Name all of the following parts of a child or adult brain that develop from the hindbrain in the embryo: I. Pons II. Cerebrum III. Cerebellum IV. Medulla Oblongata","a":{"t":"I, III, IV (PONS, CEREBELLUM, MEDULLA OBLONGATA)"},"pg":8}]},
 {"rl":"Round 14","r":14,"u":"https://drive.google.com/file/d/12r-23d2hmnIXhTObZ3d7PQPyTQFN3o7C/view","q":[
-{"i":71369,"s":"phys","f":"SA","qt":"tossup","n":16,"q":"At what fraction of the speed of light to the nearest hundredth does an object have to move to have a lorentz factor of 2?","a":{"t":"87/100"}}]},
+{"i":71369,"s":"phys","f":"SA","qt":"tossup","n":16,"q":"At what fraction of the speed of light to the nearest hundredth does an object have to move to have a lorentz factor of 2?","a":{"t":"87/100","ac":["0.87c"]}}]},
 {"rl":"Round 14","r":14,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2014.pdf","q":[
 {"i":55899,"s":"phys","f":"SA","qt":"bonus","n":16,"q":"Which principle in General Relativity states that inertial forces and gravitational forces are indistinguishable?","a":{"t":"Equivalence Principle","ac":["einstein's equivalence principle"]},"pg":8},
 {"i":86005,"s":"chem","f":"MC","qt":"tossup","n":17,"q":"At which of the following conditions do most gases behave like an ideal gas?","a":{"t":"Low pressure, High Temperature","l":"Y"},"c":{"W":"Low pressure, Low Temperature","X":"High pressure, High Temperature","Y":"Low pressure, High Temperature","Z":"High pressure, Low Temperature"},"pg":8},
@@ -1014,7 +1014,7 @@
 {"rl":"Round 16","r":16,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2016.pdf","q":[
 {"i":55935,"s":"bio","f":"MC","qt":"bonus","n":2,"q":"In which of the following types of estuarine environments would you most likely observe snails and oysters in a semi-diurnal tide zone, creating a rich environment?","a":{"t":"Mud Flat","l":"Y"},"c":{"W":"Fjord","X":"Salt Wedge","Y":"Mud Flat","Z":"Intermittent"},"pg":1}]},
 {"rl":"Round 16","r":16,"u":"https://drive.google.com/file/d/1RGEEyRplVv9kpMohxE9-47tR7ZFtgfFU/view","q":[
-{"i":71397,"s":"phys","f":"SA","qt":"tossup","n":3,"q":"A certain type of pulsar emits a frequency of 400 megahertz. What is the frequency observed on Earth if the pulsar is moving at a speed of 0.6 c away from the earth?","a":{"t":"500 Megahertz"}}]},
+{"i":71397,"s":"phys","f":"SA","qt":"tossup","n":3,"q":"A certain type of pulsar emits a frequency of 400 megahertz. What is the frequency observed on Earth if the pulsar is moving at a speed of 0.6 c away from the earth?","a":{"t":"200 Megahertz"}}]},
 {"rl":"Round 16","r":16,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2016.pdf","q":[
 {"i":55936,"s":"phys","f":"SA","qt":"bonus","n":3,"q":"Give, by name or number, all of the following 3 pairs of limits and objects which are correctly paired together. 1. Electrically Charged Black hole – Swartzchild 2. Neutron Star – TOV 3. White Dwarf – chandrasekhar","a":{"t":"2 and 3"},"pg":2}]},
 {"rl":"Round 16","r":16,"u":"https://drive.google.com/file/d/1RGEEyRplVv9kpMohxE9-47tR7ZFtgfFU/view","q":[
@@ -1047,7 +1047,7 @@
 {"rl":"Round 16","r":16,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2016.pdf","q":[
 {"i":55945,"s":"math","f":"SA","qt":"bonus","n":12,"q":"What is the maximum number of intersections between 5 lines and 2 circles?","a":{"t":"32"},"pg":7}]},
 {"rl":"Round 16","r":16,"u":"https://drive.google.com/file/d/1RGEEyRplVv9kpMohxE9-47tR7ZFtgfFU/view","q":[
-{"i":71405,"s":"phys","f":"SA","qt":"tossup","n":13,"q":"A block of mass m slides down a ramp of length L inclined at an angle of theta to the horizontal. In terms of trigonometric functions and all necessary given variables, what is the coefficient of static friction of the block?","a":{"t":"tan(theta)"}},
+{"i":71405,"s":"phys","f":"SA","qt":"tossup","n":13,"q":"A block of mass m slides down a ramp of length L inclined at an angle of theta to the horizontal. In terms of trigonometric functions and all necessary given variables, what is the coefficient of static friction of the block?","a":{"t":"tan(theta)","ac":["tangent theta"]}},
 {"i":71406,"s":"bio","f":"MC","qt":"tossup","n":14,"q":"Daniel 1 is a fish that secretes very dilute urine and has mechanisms for non shivering thermogenesis. Knowing these characteristics, where does Daniel 1 most likely live","a":{"t":"Lake Winnipeg","l":"Z"},"c":{"W":"The Atlantic Ocean","X":"The Jellyfish lake","Y":"Sargasso Sea","Z":"Lake Winnipeg"}}]},
 {"rl":"Round 16","r":16,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2016.pdf","q":[
 {"i":55947,"s":"bio","f":"MC","qt":"bonus","n":14,"q":"What amino acid is the precursor for the synthesis of norepinephrine?","a":{"t":"Tyrosine","l":"W"},"c":{"W":"Tyrosine","X":"Tryptophan","Y":"Phenylalanine","Z":"Histidine"},"pg":8}]},
@@ -1080,7 +1080,7 @@
 {"rl":"Round 16","r":16,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2016.pdf","q":[
 {"i":55955,"s":"bio","f":"SA","qt":"bonus","n":22,"q":"What is the name for the pouch that the anterior pituitary gland develops out of.","a":{"t":"Rathke’s pouch"},"pg":12}]},
 {"rl":"Round 16","r":16,"u":"https://drive.google.com/file/d/1RGEEyRplVv9kpMohxE9-47tR7ZFtgfFU/view","q":[
-{"i":71413,"s":"phys","f":"SA","qt":"tossup","n":23,"q":"An infinitely wide electrically charged sheet with surface charge density of 20 Coulombs per square meter has a particle located 4 meters away from the sheet. In terms of epsilon naught, the permittivity of free space, what is the electric field acting on the particle?","a":{"t":"10/epsilon naught"}}]},
+{"i":71413,"s":"phys","f":"SA","qt":"tossup","n":23,"q":"An infinitely wide electrically charged sheet with surface charge density of 20 Coulombs per square meter has a particle located 4 meters away from the sheet. In terms of epsilon naught, the permittivity of free space, what is the electric field acting on the particle?","a":{"t":"10/epsilon naught","ac":["10/e0"]}}]},
 {"rl":"Round 16","r":16,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2016.pdf","q":[
 {"i":55956,"s":"phys","f":"MC","qt":"bonus","n":23,"q":"Which of the following is equivalent to the permittivity of free space?","a":{"t":"1/(mu*c^2)","l":"X"},"c":{"W":"mu * c^2","X":"1/(mu*c^2)","Y":"1/(mu^2 * c^2)","Z":"1/√(mu*c)"},"pg":12}]},
 {"rl":"Round 16","r":16,"u":"https://drive.google.com/file/d/1RGEEyRplVv9kpMohxE9-47tR7ZFtgfFU/view","q":[

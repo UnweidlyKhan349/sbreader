@@ -577,7 +577,7 @@
 [
 {"i":73681,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Which of the following adjectives best characterizes iPS cells?","c":true,"c.W":"Totipotent","c.X":"Pluripotent","c.Y":"Multipotent","c.Z":"Unipotent","a":true,"a.t":"Pluripotent","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":69576,"m":17,"set":{"s":"phys","f":"SA"}},
+{"i":69576,"m":17,"set":{"s":"phys","f":"SA","a.ac":["ferroelectric materials"]}},
 {"i":69577,"m":35,"set":{"q":"What is the smallest value of x greater than 2 such that x^2 + 20x + 4 is divisible by 24?"}},
 {"i":73682,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":1,"q":"What is the lowest temperature spectral class that is capable of ionizing gas to emit visual wavelengths;","a":true,"a.t":"B","a.ac":["class b","b-type"]},"order":["s","f","qt","n","q","a"]}],
 [

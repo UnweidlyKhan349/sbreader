@@ -573,7 +573,7 @@
 [
 {"i":69815,"m":7,"set":{"q":"What is the discriminant of the quadratic x^2 + 4x + 5?","a.t":"–4"}},
 {"i":69816,"m":9,"set":{"q":"If the half-life of a sample of radioactive carbon-14 is 5,700 years, then how many grams of a 200 gram sample of carbon-14 will remain after 11,400 years?","a.t":"50"}},
-{"i":69818,"m":13,"set":{"q":"A 4-kilogram ball traveling at 2 meters per second collides head-on with a 7-kilogram ball, initially at rest. After the collision, the 4-kilogram ball is stationary. What is the final speed of the 7-kilogram ball?","a.t":"8/7 METERS PER SECOND"}},
+{"i":69818,"m":13,"set":{"q":"A 4-kilogram ball traveling at 2 meters per second collides head-on with a 7-kilogram ball, initially at rest. After the collision, the 4-kilogram ball is stationary. What is the final speed of the 7-kilogram ball?","a.t":"8/7 METERS PER SECOND","a.ac":["8/7"]}},
 {"i":69821,"m":31,"set":{"q":"What is the distance between the points (0, 3) and (6, –2)?","a.t":"√61","a.ac":["SQUARE ROOT OF 61"]}},
 {"i":69822,"m":32,"set":{"q":"What is the value of the angular momentum quantum number of an electron in the 3p orbital?","a.t":"1"}},
 {"i":69823,"m":42,"set":{"q":"How many two-digit numbers have two distinct digits?","a.t":"81"}}],
@@ -586,7 +586,7 @@
 [
 {"i":69830,"m":191,"set":{"q":"A sequence is defined by a_1 = 1, a_2 = 3, and for n greater than 0, a_(n+2) = 3a_(n+1) – 2a_n. What is the value of a_5?","a.t":"31"}}],
 [
-{"i":69831,"m":12,"set":{"q":"What quantity equals the area under a curve on a P-V diagram?","a.t":"WORK"}},
+{"i":69831,"m":12,"set":{"q":"What quantity equals the area under a curve on a P-V diagram?","a.t":"WORK","a.ac":["work done","work done by the gas"]}},
 {"i":69832,"m":42,"set":{"q":"A point has the coordinates (5, 3). It is reflected across the y-axis and translated 2 units up. What are the coordinates of the new point?","a.t":"(–5, 5)"}}],
 [
 {"i":69834,"m":13,"set":{"q":"The thermal resistance, or R-value, of an insulating material is a measure of how good of an insulator it is. It is defined as the thickness of a material divided by its thermal conductivity. Based on R-value, which of the following combinations would make for the best insulator?","c":true,"c.W":"Very thin rubber","c.X":"Very thick rubber","c.Y":"Very thin copper","c.Z":"Very thick copper","a.t":"Very thick rubber","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},

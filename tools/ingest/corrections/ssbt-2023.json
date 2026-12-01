@@ -502,7 +502,7 @@
 {"i":51644,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":11,"q":"Researchers in the U.S. Department of Energy’s Fermi National Accelerator Laboratory have announced the first successful demonstration of a new technique that improves particle beams. Future particle accelerators could potentially use the method to create better, denser particle beams. Which of the following is a benefit of denser particle beams?","c":true,"c.W":"Reduced velocity of the particles within the beams","c.X":"Increased velocity of the particles within the beams","c.Y":"Reduced number of collisions within the beam","c.Z":"Increased number of collisions within the beam","a":true,"a.t":"Increased number of collisions within the beam","a.l":"Z","pg":5},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":51645,"m":43,"set":{"q":"An airplane travels at a speed of 500 mph with a bearing of 330° at a fixed altitude. The airplane encounters wind with a velocity of 70 mph in the direction N 45° E. What is the velocity of the airplane in the wind in vector notation?"}}],
 [
-{"i":70201,"m":8},
+{"i":70201,"m":8,"set":{"a.ac":["elastic modulus","modulus of elasticity"]}},
 {"i":70202,"m":9,"set":{"q":"If a 65-kilogram man climbs from the bottom to the top of a vertical 8-meter pole in 13 seconds. Assuming g to be 10 m/s^2, what is the man’s average power output, in watts?"}},
 {"i":70203,"m":12},
 {"i":70204,"m":13},
@@ -538,8 +538,8 @@
 {"i":70230,"m":1},
 {"i":70231,"m":15},
 {"i":70232,"m":18},
-{"i":70233,"m":21,"set":{"s":"phys"}},
-{"i":70234,"m":23}],
+{"i":70233,"m":21,"set":{"s":"phys","a.ac":["energy gap"]}},
+{"i":70234,"m":23,"set":{"a.ac":["1/sqrt(3)"]}}],
 [
 {"i":70235,"m":15},
 {"i":70237,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -562,7 +562,7 @@
 {"i":70252,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":7,"q":"What is the pH of a 0.1 molar solution of hydroiodic acid?","a":true,"a.t":"1"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":70253,"m":22,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70254,"m":33,"set":{"s":"phys"}},
+{"i":70254,"m":33,"set":{"s":"phys","a.ac":["quantum superposition"]}},
 {"i":70255,"m":39},
 {"i":70256,"m":43}],
 [

@@ -577,7 +577,7 @@
 {"rl":"SBST Round 10","r":10,"u":"https://speriphery.com/query","q":[
 {"i":73681,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Which of the following adjectives best characterizes iPS cells?","a":{"t":"Pluripotent","l":"X"},"c":{"W":"Totipotent","X":"Pluripotent","Y":"Multipotent","Z":"Unipotent"}}]},
 {"rl":"Round 11","r":11,"u":"https://drive.google.com/file/d/1-KMrEzAqzSI_7KrFtucO5a3XY-kbHccw/view","q":[
-{"i":69576,"s":"phys","f":"SA","qt":"bonus","n":9,"q":"Scientists at Argonne national lab have synthesized perovskite materials with the ability to have a spontaneous electric polarization that can be changed by an applied electric field. What is the name given to materials with this property?","a":{"t":"FERROELECTRIC"}},
+{"i":69576,"s":"phys","f":"SA","qt":"bonus","n":9,"q":"Scientists at Argonne national lab have synthesized perovskite materials with the ability to have a spontaneous electric polarization that can be changed by an applied electric field. What is the name given to materials with this property?","a":{"t":"FERROELECTRIC","ac":["ferroelectric materials"]}},
 {"i":69577,"s":"math","f":"SA","qt":"bonus","n":18,"q":"What is the smallest value of x greater than 2 such that x^2 + 20x + 4 is divisible by 24?","a":{"t":"14"}},
 {"i":73682,"s":"ess","f":"SA","qt":"bonus","n":1,"q":"What is the lowest temperature spectral class that is capable of ionizing gas to emit visual wavelengths;","a":{"t":"B","ac":["class b","b-type"]}}]},
 {"rl":"Round 13","r":13,"u":"https://drive.google.com/file/d/1H9GyIn7l7gFDQ9eor-hfDG6qXczqyaGZ/view","q":[

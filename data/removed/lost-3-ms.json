@@ -1,4 +1,7 @@
 [
+{"rl": "DE 4", "r": 9, "u": "https://drive.google.com/file/d/14hjEt5otRJeuwuBHyvW-54xhest0zlnO/view","q":[
+{"i":97386,"s":"phys","qt":"tossup","n":16,"f":"MC","q":"Inductors in RL circuits can be used to create which of the following devices:","c":{"W":"Harmonic oscillator","X":"Band stopper","Y":"Low-pass filter","Z":"High-pass filter"},"a":{"t":"Low-pass filter","l":"Y"},"x":"Both a low-pass and a high-pass filter can be built from an RL circuit, so two choices are right."}
+]},
 {"rl": "DE 5", "r": 10, "u": "https://drive.google.com/file/d/1fMJgfklHEYmX9E1Rw89MaTt6i9mNSn-0/view","q":[
 {"i":125082,"qt":"tossup","n":20,"s":"ess","f":"MC","q":"Which of the following devices is contained within a Secchi disk?","c":{"W":"Spectrophotometer","X":"Refractometer","Y":"CTD meter","Z":"Nephelometer"},"a":{"t":"Nephelometer","l":"Z"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
@@ -8,6 +11,7 @@
 {"i":97472,"s":"chem","qt":"tossup","n":19,"f":"MC","q":"Graphite is an allotrope of carbon containing graphene sheets on top of each other. How many different bond lengths does graphite have between adjacent carbon atoms?","c":{"W":"1","X":"2","Y":"3","Z":"4"},"a":{"t":"1","l":"W"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "Finals 1", "r": 11, "u": "https://drive.google.com/file/d/1Q5mLpfz5RKjX9YaTsGKcppl2JXZxjO7s/view","q":[
+{"i":97446,"s":"phys","qt":"tossup","n":6,"f":"MC","q":"Which of the following is NOT a result that can come from solving Schrodinger's equation for an electron in a hydrogen atom?","c":{"W":"Principle quantum number","X":"Angular quantum number","Y":"Magnetic spin quantum number","Z":"Spin quantum number"},"a":{"t":"Spin quantum number","l":"Z"},"x":"Both the magnetic spin and the spin quantum number are not results of the Schrodinger equation, so two choices are right."},
 {"i":97452,"s":"chem","qt":"tossup","n":9,"f":"SA","q":"Name all of the following 3 options that MUST be true of a molecule with a square planar molecular geometry: 1) It has an octahedral electron pair geometry; 2) It must have an atom with d electrons as its central atom; 3) It must have t_2g d orbitals as a part of its hybridized orbitals","a":{"t":"2"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "Finals 2", "r": 12, "u": "https://drive.google.com/file/d/1ll4kVZcBjDhHPDdaHTuBTaDFf6lXpCJ8/view","q":[

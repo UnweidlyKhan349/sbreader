@@ -512,7 +512,7 @@
 {"i":10643,"m":26,"set":{"q":"Erythromycin and tetracyclines function as antibiotics to inhibit bacteria by interfering with which of the following?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10644,"m":27,"set":{"a.ac":["LGN","lateral geniculate body"]}}],
 [
-{"i":70651,"m":28,"set":{"q":"Two spaceships, moving at 0.5c and 0.25c with respect to a stationary observer, are traveling towards one another. An observer on the first ship sees that the spaceships are moving towards one another at what fraction of the speed of light?"}}],
+{"i":70651,"m":28,"set":{"q":"Two spaceships, moving at 0.5c and 0.25c with respect to a stationary observer, are traveling towards one another. An observer on the first ship sees that the spaceships are moving towards one another at what fraction of the speed of light?","a.ac":["2c/3","2/3 c"]}}],
 [
 {"i":10647,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":19,"q":"The Johnson & Johnson and AstraZeneca COVID-19 vaccines both use which technology to induce immunity to COVID-19?","c":true,"c.W":"Attenuated coronavirus","c.X":"Adenoviral vector","c.Y":"Inactivated coronavirus","c.Z":"Spike protein peptides","a":true,"a.t":"Adenoviral vector","a.l":"X","pg":20},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":10648,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":19,"q":"What distinguishes a feedforward neural network from a recurrent neural network?","c":true,"c.W":"Presence or absence of cycles","c.X":"Number of layers","c.Y":"Activation function used","c.Z":"Algorithm used in training","a":true,"a.t":"Presence or absence of cycles","a.l":"W","pg":20},"order":["s","f","qt","n","q","a","c","pg"]}],

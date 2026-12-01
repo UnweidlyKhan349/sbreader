@@ -128,7 +128,7 @@ if (require.main === module) {
   const freq = fs.existsSync(FREQUENCY) ? fs.readFileSync(FREQUENCY, 'utf8') : '';
   const nextFreq = expectedFrequency(next);
   if (freq !== nextFreq) stale.push({ slug: 'data/frequency.json' });
-  // Each subject's page (frequency-list-biology.html, …), from frequency.json.
+  // Each subject's page (frequency-list/biology.html, …), from frequency.json.
   const freqPages = require('./build-frequency-pages.js');
   const pageStale = (pages) => Object.keys(pages).filter((f) => { const p = path.join(ROOT, f); return !fs.existsSync(p) || fs.readFileSync(p, 'utf8') !== pages[f]; });
   if (process.argv.includes('--check')) {

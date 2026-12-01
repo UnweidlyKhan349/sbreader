@@ -2,6 +2,9 @@
 {"rl": "2024 SMH Invitational Cup - RR2", "r": 2, "u": "https://lebot.djiang.xyz/packets/SMH-2025/2024%20SMH%20Invitational%20Cup%20-%20RR2.pdf","q":[
 {"i":28692,"s":"math","f":"SA","qt":"bonus","n":5,"q":"Giving your","a":{"t":"2x + y = 19","ac":["9,1"]},"x":"Unreadable after conversion (the formatting pass)"}
 ]},
+{"rl": "2024 SMH Invitational Cup - RR3_", "r": 3, "u": "https://docs.google.com/document/d/1ID1c1WuLoKJmEm5NTm7Z9tCyLljqEwCpgQjjJ3TkKAE/edit","q":[
+{"i":70368,"s":"phys","f":"MC","qt":"tossup","n":18,"q":"Giving your answer to the nearest percent, what is the efficiency of a Carnot heat pump running between two reservoirs of temperature 500 Kelvin and 800 Kelvin?","a":{"t":"38%","l":"X"},"c":{"W":"13%","X":"38%","Y":"63%","Z":"88%"},"x":"A Carnot heat pump has COP 800/300 = 267 percent and none of the choices; 38 percent is the Carnot engine efficiency"}
+]},
 {"rl": "2024 SMH Invitational Cup - RR4", "r": 4, "u": "https://lebot.djiang.xyz/packets/SMH-2025/2024%20SMH%20Invitational%20Cup%20-%20RR4.pdf","q":[
 {"i":28763,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"What is the differential rate law for the forward reaction with the single elementary step?","a":{"t":"Rate = k[NOBr]^2","ac":["k[NOBr]^2"]},"pg":2,"x":"refers to a reaction with NOBr that is not given in the question"}
 ]},

@@ -396,8 +396,8 @@
 {"i":70698,"m":33,"set":{"q":"Let r1, r2, r3 be roots of the polynomial x^3 + 5x^2 - 4x + 9. What is the value of 1/r1 + 1/r2 + 1/r3?"}},
 {"i":70699,"m":36}],
 [
-{"i":70700,"m":5},
-{"i":70702,"m":29,"set":{"q":"The rotational inertia about the z-axis of a uniform rod of mass M and length L set along the x-axis, with one end on the origin, is ⅓*ML^2. What is the moment of inertia of a rod of mass 3 kg and length 4 meters about an axis parallel to the z-axis passing through the middle of the rod?"}},
+{"i":70700,"m":5,"set":{"a.t":"1/5"}},
+{"i":70702,"m":29,"set":{"q":"The rotational inertia about the z-axis of a uniform rod of mass M and length L set along the x-axis, with one end on the origin, is ⅓*ML^2. What is the moment of inertia of a rod of mass 3 kg and length 4 meters about an axis parallel to the z-axis passing through the middle of the rod?","a.ac":["4 kg m^2"]}},
 {"i":70703,"m":31},
 {"i":70704,"m":45,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [

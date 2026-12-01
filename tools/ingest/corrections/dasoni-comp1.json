@@ -243,7 +243,7 @@
 {"i":6034,"m":18},
 {"i":6035,"m":19}],
 [
-{"i":69458,"m":20}],
+{"i":69458,"m":20,"set":{"a.ac":["stress tensor and strain tensor"]}}],
 [
 {"i":6037,"m":21,"set":{"a.t":"2 and 3"}},
 {"i":6038,"m":22,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -450,7 +450,7 @@
 [
 {"i":69409,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":73649,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":1,"q":"An electron moves at 3.2 × 10^-13 m/s perpendicular to a magnetic field with magnitude of 9.11 × 10^-22 Teslas. What is the radius of the orbit that the electron travels in, in meters and to one significant figure?","a":true,"a.t":"2 × 10^-3"},"order":["s","f","qt","n","q","a"]}],
+{"i":73649,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":1,"q":"An electron moves at 3.2 × 10^-13 m/s perpendicular to a magnetic field with magnitude of 9.11 × 10^-22 Teslas. What is the radius of the orbit that the electron travels in, in meters and to one significant figure?","a":true,"a.t":"2 × 10^-3","a.ac":["0.002"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":71261,"m":1,"set":{"q":"Identify all of the following three statements that are true about boundaries between biomes: 1. Predation rates are typically lower on the boundaries between biomes than in the interior of biomes 2. The boundary between biomes can harbor more species diversity than the communities on either side of the boundary 3. Riparian zones are ecotones"}},
 {"i":69410,"m":2,"set":{"a.t":"D∞h","a.ac":["Dinfh"]}}],
@@ -466,7 +466,7 @@
 {"i":69416,"m":8},
 {"i":69417,"m":9,"set":{"q":"Lightning strikes a tower. It then strikes another place. An infinitely resourceful alien tries to find a reference frame in which an observer would observe the two lightning strikes to occur at the same spatial location. However, he cannot do so without breaking the laws of physics. Name all of the following that could represent the relationship between the two lightning strikes. 1) Timelike 2) Spacelike 3) Lightlike"}},
 {"i":69418,"m":10,"set":{"s":"chem"}},
-{"i":69419,"m":11,"set":{"s":"phys"}},
+{"i":69419,"m":11,"set":{"s":"phys","a.ac":["T","temp"]}},
 {"i":69420,"m":12},
 {"i":69421,"m":13,"set":{"q":"Derek is studying hemoglobin and myoglobin and places a small sample of each protein into two tubes, but he forgets to label the tubes. Identify all of the following three observations that would lead him to conclude that the contents of one of the tubes is myoglobin and not hemoglobin: 1) A Hill plot constructed with the contents of the tube has a slope of 1 2) The contents of the tube have a lower Kd than the contents of the other tube 3) An oxygen dissociation curve constructed with the contents of the tube has a hyperbolic shape"}},
 {"i":69422,"m":14,"set":{"a.ac":["Fe(Cp)2","bis(cyclopentadienyl)iron"]}},
@@ -477,7 +477,7 @@
 {"i":69427,"m":19,"set":{"a.t":"8"}},
 {"i":69428,"m":-1,"set":{"s":"phys","f":"MC","qt":"tossup","n":11,"q":"Which of the following is true about the Poincare recurrence theorem?","c":true,"c.W":"Every initial phase of a system must return to itself infinite times","c.X":"No system that returns to its initial state can be chaotic","c.Y":"A bounded region in physical space where energy is conserved always corresponds to a finite region in phase space","c.Z":"All parts of the phase volume have the same recurrence time","a":true,"a.t":"A bounded region in physical space where energy is conserved always corresponds to a finite region in phase space","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":69429,"m":21,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69441,"m":33}],
+{"i":69441,"m":33,"set":{"a.ac":["TOWNSEND DISCHARGE","Townsend avalanche"]}}],
 [
 {"i":69430,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":12,"q":"Davidson HS A Team members are studying PSR B1957+20, a tidally locked binary system consisting of a brown dwarf and a pulsar nicknamed the “black widow pulsar.” Which of the following best describes what will happen to this system in the future?","c":true,"c.W":"Due to its greater mass, the pulsar will accrete mass from the brown dwarf","c.X":"Due to tidal dragging, the two bodies are in a decaying orbit and will eventually collide","c.Y":"The radiation from the pulsar will ionize nearby gas clouds, eventually obscuring the system from view","c.Z":"Radiation from the pulsar will eventually strip the brown dwarf of all its gas","a":true,"a.t":"Radiation from the pulsar will eventually strip the brown dwarf of all its gas","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
 [

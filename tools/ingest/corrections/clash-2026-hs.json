@@ -715,7 +715,7 @@
 [
 {"i":71258,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":2,"q":"Which equation is a first-order relativistic wave equation for spin-one-half particles whose negative-energy solutions led to the prediction of antimatter?","a":true,"a.t":"Dirac equation"},"order":["s","f","qt","n","q","a"]},
 {"i":71257,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":2,"q":"How many independent gluon types exist in quantum chromodynamics?","a":true,"a.t":"8"},"order":["s","f","qt","n","q","a"]},
-{"i":71259,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":3,"q":"In general relativity, what is the name for a vector field defined at every point such that the spacetime metric is invariant under a translation in the direction of the vector at that point?","a":true,"a.t":"Killing vector field"},"order":["s","f","qt","n","q","a"]}],
+{"i":71259,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":3,"q":"In general relativity, what is the name for a vector field defined at every point such that the spacetime metric is invariant under a translation in the direction of the vector at that point?","a":true,"a.t":"Killing vector field","a.ac":["Killing field"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":71203,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":4,"q":"Which of the following is the strongest activator for an aromatic ring?","c":true,"c.W":"Hydroxyl group","c.X":"Methyl group","c.Y":"Halogens","c.Z":"Nitro group","a":true,"a.t":"Hydroxyl group","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
 [

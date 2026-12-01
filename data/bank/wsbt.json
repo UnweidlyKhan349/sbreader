@@ -428,7 +428,7 @@
 {"i":31219,"s":"chem","f":"SA","qt":"tossup","n":23,"q":"Rank the following three bonds by increasing bond dissociation energy; 1) Oxygen sp^2 bonded to hydrogen; 2) Carbon sp^2 bonded to Hydrogen; 3) Carbon sp bonded to Hydrogen;","a":{"t":"2,3,1"},"pg":9},
 {"i":31220,"s":"chem","f":"SA","qt":"bonus","n":23,"q":"Identify all of the following three reactions that proceed via a carbon anion intermediate 1) Williamson's ether synthesis; 2) E2 substitution; 3) Oxymercuration-Demercuration","a":{"t":"NONE"},"pg":9}]},
 {"rl":"Playoff Round 1 WSBT","r":1,"u":"https://drive.google.com/file/d/1duVMFqxGCG1Leb_S8IlvwqPa1f_nBZB-/view","q":[
-{"i":69646,"s":"phys","f":"SA","qt":"tossup","n":4,"q":"How much current flows through a circuit composed of 2-ohm, 6-ohm, and another 6-ohm resistor connected in parallel with a 12V battery?","a":{"t":"10 A"}},
+{"i":69646,"s":"phys","f":"SA","qt":"tossup","n":4,"q":"How much current flows through a circuit composed of 2-ohm, 6-ohm, and another 6-ohm resistor connected in parallel with a 12V battery?","a":{"t":"10 A","ac":["10"]}},
 {"i":69650,"s":"phys","f":"SA","qt":"bonus","n":10,"q":"An object traveling under a constant acceleration of 8m/s^2 with an initial velocity of 8m/s. The object travels 60 meters after a certain amount of time. How long, in seconds, is the object in motion?","a":{"t":"3"}},
 {"i":69652,"s":"ess","f":"SA","qt":"tossup","n":14,"q":"What highest-quality grade of coal is hard and shiny due to undergoing the most metamorphism?","a":{"t":"ANTHRACITE","ac":["anthracite coal"]}}]},
 {"rl":"Playoff Round 3 WSBT","r":3,"u":"https://drive.google.com/file/d/1WtZsisz7f1sBdrGXNcESGdFrHUAKugGP/view","q":[
@@ -440,7 +440,7 @@
 {"i":69675,"s":"bio","f":"SA","qt":"bonus","n":13,"q":"Alice is studying protein-induced membrane curvature. She finds that a variety of membrane proteins which cause membrane curvature contain a shared sequence of amino acids. What is the name of this protein structure, characterized by a conserved sequence of positively charged amino acid residues?","a":{"t":"BAR Domains"}}]},
 {"rl":"Playoff Round 5 WSBT","r":5,"u":"https://drive.google.com/file/d/1qR36Nip3IALWkkS64WGpuus5JV-5Kx8n/view","q":[
 {"i":69683,"s":"bio","f":"SA","qt":"tossup","n":12,"q":"Ames Lab pharmacologists observe that the Wolff-Chaikoff effect leads to a reduction of thyroid hormone synthesis within follicular cells. What ion, when ingested, leads to this effect?","a":{"t":"Iodide"}},
-{"i":69684,"s":"phys","f":"SA","qt":"bonus","n":16,"q":"How much does work is done by the force 3i + 4j - 2k newtons through a displacement of -1i + 2j + 5k meters?","a":{"t":"-5"}},
+{"i":69684,"s":"phys","f":"SA","qt":"bonus","n":16,"q":"How much does work is done by the force 3i + 4j - 2k newtons through a displacement of -1i + 2j + 5k meters?","a":{"t":"-5","ac":["-5 J"]}},
 {"i":69686,"s":"chem","f":"SA","qt":"tossup","n":23,"q":"Identify the following metals that are substitution-inert. 1) Chromium^(3+) 2) Vanadium^(2+) 3) Mercury^(2+)","a":{"t":"1 AND 2"}}]},
 {"rl":"Playoff Round 6 WSBT","r":6,"u":"https://drive.google.com/file/d/1fRm2V-hOHQfqlj3V3fijElzmM8BmjalX/view","q":[
 {"i":69690,"s":"ess","f":"SA","qt":"tossup","n":20,"q":"How many times greater is the lifetime of a main-sequence star of 4 solar masses than one of 16 solar masses?","a":{"t":"32","ac":["32x"]}}]},

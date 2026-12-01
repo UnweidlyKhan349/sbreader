@@ -485,7 +485,7 @@
 {"i":70335,"m":14,"set":{"a.t":"No conclusion can be made"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":70337,"m":25},
 {"i":70338,"m":29},
-{"i":70339,"m":35,"set":{"q":"A force given by the vector 9i plus 5j minus 6k moves a particle along the displacement vector 4i minus j minus 3k. What is the work done by the force on the particle?"}},
+{"i":70339,"m":35,"set":{"q":"A force given by the vector 9i plus 5j minus 6k moves a particle along the displacement vector 4i minus j minus 3k. What is the work done by the force on the particle?","a.ac":["49 joules"]}},
 {"i":70340,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":70341,"m":14,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -500,7 +500,7 @@
 [
 {"i":70348,"m":14,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":70349,"m":21,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70350,"m":35},
+{"i":70350,"m":35,"set":{"a.ac":["16"],"a.rj":["1:16"]}},
 {"i":70351,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":70354,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -519,11 +519,10 @@
 [
 {"i":70365,"m":1},
 {"i":70366,"m":2,"set":{"q":"An unknown element A can form the ion AO4^-. Which of the following elements could A be?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70367,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70368,"m":34,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70367,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":70369,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70370,"m":14},
+{"i":70370,"m":14,"set":{"a.ac":["e+","antielectron"]}},
 {"i":70371,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":70372,"m":34,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [

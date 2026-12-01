@@ -457,7 +457,7 @@
 [
 {"i":70774,"m":22,"set":{"q":"For a given reaction, the line formed from graphing ln(Keq) vs 1/T is linear with positive slope. Which of the following statements must be true regarding this reaction?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":70775,"m":33,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70776,"m":38}],
+{"i":70776,"m":38,"set":{"a.ac":["positive z"]}}],
 [
 {"i":70777,"m":9}],
 [
@@ -475,7 +475,7 @@
 {"i":70789,"m":20,"set":{"a.ac":["proopiomelanocortin"]}},
 {"i":70790,"m":24},
 {"i":70792,"m":31,"set":{"q":"For element A, the reduction potential from A^(3+) to A^(+) is 0.6 volts, and the reduction potential from A^(+) to A is 0.3 volts. To one significant figure and in volts, what is the reduction potential for the reduction of A^(3+) to A?","a.t":"0.5"}},
-{"i":70794,"m":35}],
+{"i":70794,"m":35,"set":{"a.ac":["tanh","hyperbolic tan"]},"sub":{"a":["t","ac","rj"]}}],
 [
 {"i":70795,"m":2},
 {"i":70797,"m":5,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

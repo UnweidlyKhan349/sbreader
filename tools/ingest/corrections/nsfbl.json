@@ -1,7 +1,7 @@
 [
 [
 {"i":41651,"m":0},
-{"i":96053,"m":1,"set":{"q":"A newly discovered planet has a mass that is 5 times that of the Earth, but with a radius that is 20 times larger. Giving your answer in terms of v_e, the escape velocity of Earth, what would be the escape velocity of that planet?","a.t":"v_e/2","a.ac":["1/2 v_e","HALF OF v_e"]}},
+{"i":96053,"m":1,"set":{"q":"A newly discovered planet has a mass that is 5 times that of the Earth, but with a radius that is 20 times larger. Giving your answer in terms of v_e, the escape velocity of Earth, what would be the escape velocity of that planet?","a.t":"v_e/2","a.ac":["1/2 v_e","HALF OF v_e","half the escape velocity of Earth"]}},
 {"i":41653,"m":2,"set":{"a.t":"1, 3, 2"}},
 {"i":41654,"m":3,"set":{"a.t":"I AND III"}},
 {"i":41655,"m":4,"set":{"s":"chem","q":"Researchers at Ames National Labs are developing platinum catalysts to help break down plastics. The substrate plastics bind to what location on the catalyst to help initiate the reaction?"}},

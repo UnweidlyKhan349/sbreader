@@ -139,10 +139,7 @@
 {"i":68018,"m":223,"set":{"q":"Let the K_a of acetic acid be 1.8 × 10^-5, and the base-10 log of 1.8 be 0.255. A buffer is created with 0.1 M acetic acid and 0.01 M sodium acetate. To two significant digits, what is the pH of the buffer?","a.t":"3.7"}}],
 [
 {"i":68019,"m":24},
-{"i":68020,"m":25,"set":{"q":"Two points are chosen at random from the circumference of a unit circle. What is the probability the chord connecting them has length exceeding √3?","c.X":"1/6","c.Y":"1/3","c.Z":"1/2","a.t":"1/3"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":68021,"m":226}],
-[
+{"i":68020,"m":25,"set":{"q":"Two points are chosen at random from the circumference of a unit circle. What is the probability the chord connecting them has length exceeding √3?","c.X":"1/6","c.Y":"1/3","c.Z":"1/2","a.t":"1/3"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68022,"m":27},
 {"i":68023,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
@@ -273,7 +270,7 @@
 {"i":68120,"m":155,"set":{"q":"What is the cross product of i + j and k?"}}],
 [
 {"i":68121,"m":6,"set":{"q":"The angular position of a point 50 centimeters away from the center of a rotating disc is given by θ(t) = t^4, where t is time in seconds. What is the translational velocity, in meters per second, of the point at t = 2 seconds?"}},
-{"i":68122,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":68122,"m":7,"set":{"a.t":"Under constant pressure","a.l":"Y"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68123,"m":8,"set":{"q":"What type of waves are formed when polar air moves towards the equator while tropical air moves toward the poles, typically associated with the jetstream?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68124,"m":9,"set":{"a.ac":["42 hdd"]}},
 {"i":68125,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
@@ -555,7 +552,7 @@
 [
 {"i":68327,"m":15,"set":{"q":"How many lattice points are strictly in the interior of the region defined by |x| + |2y| ≤ 10?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68328,"m":16,"set":{"c.W":"q′ = −q R/a at b = R^2/a","c.X":"q′ = −q a/R at b = R^2/a","c.Y":"q′ = +q R/a at b = R^2/a","c.Z":"q′ = −q R/a at b = a^2/R","a.t":"q′ = −q R/a at b = R^2/a"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68329,"m":17,"set":{"a.t":"F = k q^2Ra/(a^2 − R^2)^2"}}],
+{"i":68329,"m":17,"set":{"a.t":"F = k q^2Ra/(a^2 − R^2)^2","a.ac":["kq^2Ra/(a^2-R^2)^2"]}}],
 [
 {"i":68330,"m":68,"set":{"a.t":"The weakening of the trade winds during La Nina deepens the thermocline in the Eastern Pacific."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
@@ -611,7 +608,7 @@
 {"i":96052,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":3,"q":"What is ∫_0^(π/2) 1/(1 + tan x)?","a":true,"a.t":"π/4"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":68367,"m":6,"set":{"c.W":"2/7","c.X":"5/12","c.Y":"7/12","c.Z":"5/7","a.t":"5/7"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68368,"m":7,"set":{"q":"A disk of mass M and radius R spinning at angular velocity ω_0 is dropped onto a rough horizontal surface. After the disk begins rolling without slipping, in terms of R and ω_0, what is its final linear speed?","a.t":"(1/3)Rω_0"}},
+{"i":68368,"m":7,"set":{"q":"A disk of mass M and radius R spinning at angular velocity ω_0 is dropped onto a rough horizontal surface. After the disk begins rolling without slipping, in terms of R and ω_0, what is its final linear speed?","a.t":"(1/3)Rω_0","a.ac":["R*omega_0/3"]}},
 {"i":68369,"m":8,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68370,"m":9},
 {"i":68371,"m":10},
@@ -648,7 +645,7 @@
 {"i":68395,"m":35,"set":{"q":"Alice and Bob both flip 4 fair coins. What is the probability that they both get the exact same number of heads?","a.t":"35/128"}}],
 [
 {"i":68396,"m":36,"set":{"q":"A 3D nonrelativistic ideal Fermi gas at T = 0 has total energy U and volume V. In terms of the energy density u = U/V, what is its pressure?","c.W":"u/3","c.X":"2u/3","c.Y":"2u/5","c.Z":"5u/2","a.t":"2u/3"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68397,"m":37,"set":{"q":"For a spin-1/2 3D ideal Fermi gas of number density n = N/V at T = 0, the filled Fermi sphere satisfies n = k_F^3/(3π^2). In terms of n, m, and ℏ, what is the Fermi energy E_F?","a.t":"E_F = (ℏ^2/2m)(3π^2n)^(2/3)","a.ac":["(ℏ^2(3π^2)^(2/3)/2m) n^(2/3)"]}}],
+{"i":68397,"m":37,"set":{"q":"For a spin-1/2 3D ideal Fermi gas of number density n = N/V at T = 0, the filled Fermi sphere satisfies n = k_F^3/(3π^2). In terms of n, m, and ℏ, what is the Fermi energy E_F?","a.t":"E_F = (ℏ^2/2m)(3π^2n)^(2/3)","a.ac":["(ℏ^2(3π^2)^(2/3)/2m) n^(2/3)","(hbar^2/2m)(3pi^2 n)^(2/3)"]}}],
 [
 {"i":68398,"m":38,"set":{"q":"Crater saturation equilibrium is the state in which a surface is so heavily cratered that new impacts tend to erase older craters at roughly the same rate they form. Order the following three moons from least close to most close to crater saturation equilibrium: 1) Titan 2) Enceladus 3) Mimas","a.ac":["ENCLEADUS, TITAN, MIMAS"]}},
 {"i":68399,"m":39,"set":{"a.ac":["1","2","3"]}},
@@ -691,7 +688,7 @@
 {"i":68424,"m":14},
 {"i":68425,"m":15}],
 [
-{"i":68426,"m":616,"set":{"q":"At a boundary between two linear dielectric materials with no free surface charge, which of the following must be continuous across the boundary? 1) The tangential component of E 2) The normal component of E 3) The normal component of D"}}],
+{"i":68426,"m":616,"set":{"q":"At a boundary between two linear dielectric materials with no free surface charge, which of the following must be continuous across the boundary? 1) The tangential component of E 2) The normal component of E 3) The normal component of D","a.ac":["tangential E and normal D"]}}],
 [
 {"i":68427,"m":17,"set":{"q":"A cylindrical capacitor has inner radius a, outer radius b, and length L ≫ b. A cylindrical dielectric shell with constant κ fills the region from radius a to radius c, where a < c < b. Express the capacitance in terms of ε_0, κ, a, b, c, and L.","a.t":"2πε_0L/((1/κ) ln(c/a) + ln(b/c))"}},
 {"i":68428,"m":18},
@@ -747,7 +744,7 @@
 {"i":96444,"m":335,"set":{"q":"A 7-segment display is often used in digital clocks to display time. Assuming that a configuration refers to one of the 128 possible ways to light up the display, answer the following three questions: 1) What digit uses the most segments in this display? 2) How many configurations have a prime number of lit segments? 3) If neither reflections nor rotations are unique, how many distinct configurations exist on the display?","a.t":"1) 8; 2) 78; 3) 48"}},
 {"i":96050,"m":336,"set":{"c.W":"√(GM/(2a))","c.X":"√(GM/a)","c.Y":"√(2GM/a)"},"sub":{"a":["t","l"]}}],
 [
-{"i":68465,"m":7,"set":{"q":"A bead of mass m slides without friction on a circular hoop of radius R rotating about a vertical diameter with constant angular velocity ω. At what angle θ from the bottom of the hoop (measured from center) is there a stable equilibrium for ω > √(g/R)?","a.t":"θ = cos^(-1)(g/(Rω^2))"}},
+{"i":68465,"m":7,"set":{"q":"A bead of mass m slides without friction on a circular hoop of radius R rotating about a vertical diameter with constant angular velocity ω. At what angle θ from the bottom of the hoop (measured from center) is there a stable equilibrium for ω > √(g/R)?","a.t":"θ = cos^(-1)(g/(Rω^2))","a.ac":["arccos(g/(R omega^2))"]}},
 {"i":68466,"m":8,"set":{"q":"Given the following sequence of rock from bottom to top in a column: Limestone, Sandstone, Limestone, Sandstone, Shale, which of the following sequences of events most likely occurred?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68467,"m":9},
 {"i":68468,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -773,7 +770,7 @@
 [
 {"i":68484,"m":26,"set":{"q":"A particle in a one-dimensional infinite square well is in the state (|1⟩ + |3⟩)/√2 at t = 0. In terms of the ground-state energy E_1, what is the expectation value ⟨E⟩?","a.t":"5E_1"}}],
 [
-{"i":68485,"m":357,"set":{"a.t":"(15/2)ρv^2"}}],
+{"i":68485,"m":357,"set":{"a.t":"(15/2)ρv^2","a.ac":["7.5 rho v^2"]}}],
 [
 {"i":68486,"m":28,"set":{"q":"As the universe expands, the temperature of the cosmic microwave background scales by the scale factor raised to what power?"}},
 {"i":68487,"m":29,"set":{"a.ac":["one twelfth"]}},
@@ -837,7 +834,7 @@
 {"i":68529,"m":574,"set":{"q":"Consider the series 1 − 1/2 + 1/3 − 1/4 + .... According to the Riemann Rearrangement Theorem, which of the following three sums can be possible values of this series, when the series is rearranged? 1) ln 2 2) π/2 3) π/3"}},
 {"i":68530,"m":575,"set":{"q":"In the equation x^3 ≡ 1 (mod 2401), how many integer solutions exist between 0 and 2400 inclusive?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":68531,"m":26},
+{"i":68531,"m":26,"set":{"a.ac":["Routh reduction"]}},
 {"i":68532,"m":27,"set":{"q":"A torque-free rigid body has principal moments I_1 < I_2 < I_3. If it spins primarily about the axis with moment I_2 with small perturbations, the perturbation amplitude evolves as e^(σt) where σ^2 is proportional to:","c.W":"(I_3 − I_2)(I_2 − I_1), so σ is real","c.X":"(I_3 − I_2)(I_1 − I_2), so σ is imaginary","c.Y":"(I_1 − I_3)^2, so σ is imaginary","c.Z":"(I_2 − I_1)(I_2 − I_3), so σ is imaginary","a.t":"(I_3 − I_2)(I_2 − I_1), so σ is real"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68533,"m":28,"set":{"c.X":"The jet stream is migrating northward, which strengthens Rossby wave formation.","c.Z":"The jet stream is migrating southward, which strengthens Rossby wave formation.","a.t":"The jet stream is migrating northward, which strengthens Rossby wave formation."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68534,"m":29,"set":{"q":"Quasi-stationary spiral structure in disk galaxies, in which spiral arms persist as a long-lived pattern with a pattern speed distinct from the orbital speeds of individual stars, can be explained by what theory?"}},
@@ -865,7 +862,7 @@
 {"i":68550,"m":45,"set":{"a.t":"√(5 + 2√3)"}},
 {"i":68551,"m":46,"set":{"q":"In terms of r_s, at what distance does the escape velocity from a non-rotating black hole equal c/2?","c.W":"(7/4)r_s","c.X":"(8/3)r_s","c.Y":"(9/2)r_s","c.Z":"4r_s","a.t":"4r_s"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":68552,"m":597,"set":{"q":"In Schwarzschild spacetime, light emitted at radius r_e and received at infinity has gravitational redshift 1 + z = 1/√(1 − 2GM/(r_e c^2)). If a photon is received at infinity with half the emission frequency, what is r_e?","a.t":"8GM/(3c^2)"}}],
+{"i":68552,"m":597,"set":{"q":"In Schwarzschild spacetime, light emitted at radius r_e and received at infinity has gravitational redshift 1 + z = 1/√(1 − 2GM/(r_e c^2)). If a photon is received at infinity with half the emission frequency, what is r_e?","a.t":"8GM/(3c^2)","a.ac":["8GM/3c^2"]}}],
 [
 {"i":68553,"m":48,"set":{"q":"Order the following three feedback mechanisms in increasing order of time taken for the effects of the cycle to be significantly felt: 1) Carbonate-silicate weathering 2) Cloud feedback 3) Water vapor feedback."}},
 {"i":68554,"m":49}]

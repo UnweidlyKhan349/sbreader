@@ -157,7 +157,7 @@
 {"i":55588,"m":46,"set":{"a.ac":["para, sym, para","psns, sns, psns"]}},
 {"i":55589,"m":48,"set":{"q":"Find all real solutions of x^3 - 4x^2 - 4x - 5 = 0.","a.ac":["x=5"]}}],
 [
-{"i":71447,"m":0,"set":{"a.t":"1/m","a.ac":["m^-1"],"a.rj":["Diopter"]},"sub":{"a":["t","ac","rj"]}}],
+{"i":71447,"m":0,"set":{"a.t":"1/m","a.ac":["m^-1","inverse meters","per meter","inverse meter"],"a.rj":["Diopter"]},"sub":{"a":["t","ac","rj"]}}],
 [
 {"i":55590,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
@@ -206,7 +206,7 @@
 [
 {"i":118105,"m":25,"set":{"a.t":"III"}}],
 [
-{"i":71459,"m":26}],
+{"i":71459,"m":26,"set":{"a.t":"5m"}}],
 [
 {"i":55605,"m":27}],
 [
@@ -263,7 +263,7 @@
 [
 {"i":55619,"m":8,"set":{"f":"SA"}}],
 [
-{"i":71472,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":6,"q":"Tim launches a piece of galena from his cannon. At what angle should he angle the cannon so that the galena goes the furthest?","a":true,"a.t":"45"},"order":["s","f","qt","n","q","a"]}],
+{"i":71472,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":6,"q":"Tim launches a piece of galena from his cannon. At what angle should he angle the cannon so that the galena goes the furthest?","a":true,"a.t":"45","a.ac":["45 degrees"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":55620,"m":9}],
 [
@@ -483,7 +483,7 @@
 [
 {"i":55768,"m":7,"set":{"q":"What is the indefinite integral of cos^3(x)?","a.t":"sin(x) - sin^3(x)/3 + C","a.ac":["sin(x)-(1/3)sin^3(x)+C"]}}],
 [
-{"i":71495,"m":8}],
+{"i":71495,"m":8,"set":{"a.ac":["0 J"]}}],
 [
 {"i":86048,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":5,"q":"What is the integral of jerk with respect to time?","a":true,"a.t":"ACCELERATION","pg":2},"order":["s","f","qt","n","q","a","pg"]}],
 [
@@ -544,7 +544,7 @@
 [
 {"i":55784,"m":39}],
 [
-{"i":71509,"m":40}],
+{"i":71509,"m":40,"set":{"a.ac":["no change","stays the same","unchanged"]}}],
 [
 {"i":55785,"m":41}],
 [
@@ -577,7 +577,7 @@
 {"i":55792,"m":6}],
 [
 {"i":71293,"m":7,"set":{"a.t":"7.5"}},
-{"i":71294,"m":9}],
+{"i":71294,"m":9,"set":{"a.ac":["R and C"]}}],
 [
 {"i":55794,"m":10}],
 [
@@ -614,7 +614,7 @@
 [
 {"i":71305,"m":28},
 {"i":71306,"m":29},
-{"i":71307,"m":30}],
+{"i":71307,"m":30,"set":{"a.ac":["mass, charge, spin"]}}],
 [
 {"i":55803,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":17,"q":"If a mouse on a large spinning disk is located at the axis that is spins around and walks towards the edge, name if each of the following values will change I. Angular Momentum of the Mouse-Disk System II. Angular Momentum of the Disk III. Angular Velocity of the Mouse IV. Tangential Acceleration of the bug","a":true,"a.t":"I. will not, II. will, III. will not, IV. will","pg":8},"order":["s","f","qt","n","q","a","pg"]}],
 [
@@ -716,7 +716,7 @@
 {"i":55828,"m":35},
 {"i":118103,"m":36,"set":{"q":"Evaluate (2 + 3i)/(3 + 2i).","a.t":"12/13 + (5/13)i","a.ac":["(12 + 5i)/13"],"pg":2}}],
 [
-{"i":71335,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":22,"q":"What is the velocity of the center of mass after a 50 kg object initially at rest explodes into 4 equal sized pieces each of which have no angular momentum around the axis?","a":true,"a.t":"0"},"order":["s","f","qt","n","q","a"]}],
+{"i":71335,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":22,"q":"What is the velocity of the center of mass after a 50 kg object initially at rest explodes into 4 equal sized pieces each of which have no angular momentum around the axis?","a":true,"a.t":"0","a.ac":["0 m/s"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":55829,"m":38,"set":{"a.t":"ANGULAR MOMENTUM"}},
 {"i":125064,"m":39,"del":["pg"],"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}},
@@ -856,7 +856,7 @@
 [
 {"i":55888,"m":9}],
 [
-{"i":71360,"m":10}],
+{"i":71360,"m":10,"set":{"a.ac":["helium nucleus"]}}],
 [
 {"i":55889,"m":11,"set":{"a.t":"640 N","a.ac":["640","640 newtons"]}}],
 [
@@ -893,7 +893,7 @@
 [
 {"i":55898,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":15,"q":"Name all of the following parts of a child or adult brain that develop from the hindbrain in the embryo: I. Pons II. Cerebrum III. Cerebellum IV. Medulla Oblongata","a":true,"a.t":"I, III, IV (PONS, CEREBELLUM, MEDULLA OBLONGATA)","pg":8},"order":["s","f","qt","n","q","a","pg"]}],
 [
-{"i":71369,"m":28}],
+{"i":71369,"m":28,"set":{"a.ac":["0.87c"]}}],
 [
 {"i":55899,"m":29,"set":{"a.ac":["einstein's equivalence principle"]}},
 {"i":86005,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -1014,7 +1014,7 @@
 [
 {"i":55935,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":71397,"m":4}],
+{"i":71397,"m":4,"set":{"a.t":"200 Megahertz"}}],
 [
 {"i":55936,"m":5,"set":{"q":"Give, by name or number, all of the following 3 pairs of limits and objects which are correctly paired together. 1. Electrically Charged Black hole – Swartzchild 2. Neutron Star – TOV 3. White Dwarf – chandrasekhar"}}],
 [
@@ -1047,7 +1047,7 @@
 [
 {"i":55945,"m":20}],
 [
-{"i":71405,"m":21},
+{"i":71405,"m":21,"set":{"a.ac":["tangent theta"]}},
 {"i":71406,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":55947,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
@@ -1080,7 +1080,7 @@
 [
 {"i":55955,"m":39}],
 [
-{"i":71413,"m":40}],
+{"i":71413,"m":40,"set":{"a.ac":["10/e0"]}}],
 [
 {"i":55956,"m":41,"set":{"q":"Which of the following is equivalent to the permittivity of free space?","c":true,"c.W":"mu * c^2","c.X":"1/(mu*c^2)","c.Y":"1/(mu^2 * c^2)","c.Z":"1/√(mu*c)","a.t":"1/(mu*c^2)","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]}],
 [

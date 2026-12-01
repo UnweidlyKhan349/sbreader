@@ -593,13 +593,11 @@
 {"i":70452,"s":"math","f":"SA","qt":"tossup","n":8,"q":"To the nearest whole number, what is the sum of the base-ten logarithm of each of the first seven positive integers?","a":{"t":"4"}}]},
 {"rl":"Round 11","r":11,"u":"https://drive.google.com/drive/folders/12PbnOBUHXLJNZc-uNrXqGdEZKreGXBth","q":[
 {"i":70454,"s":"math","f":"MC","qt":"tossup","n":20,"q":"What value does the fraction with numerator x^3 − 27 and denominator x − 3 approach as x approaches 3?","a":{"t":"27","l":"Y"},"c":{"W":"9","X":"18","Y":"27","Z":"36"}}]},
-{"rl":"Round 12","r":12,"u":"https://drive.google.com/file/d/1JzKIZd2V-LCAmBx7i4CWN_ciXu-SUbmu/view","q":[
-{"i":70456,"s":"phys","f":"SA","qt":"tossup","n":16,"q":"Material A has a magnetic susceptibility of −2 and Material B has a magnetic susceptibility of 3. If bricks of both materials are placed in a magnetic field with constant strength everywhere, what is the ratio of the magnitude of the magnetization inside brick A to the magnitude of the magnetization inside brick B?","a":{"t":"1/4"}}]},
 {"rl":"Round 13","r":13,"u":"https://drive.google.com/file/d/1gMXmfmRhmtXTi8JV5ma_WvIYBBazNE1u/view","q":[
 {"i":70460,"s":"chem","f":"MC","qt":"tossup","n":8,"q":"Researchers at the Pentelute lab are investigating arylation of peptides through reaction of hexafluorobenzene with which of the following amino acids?","a":{"t":"Cysteine","l":"Y"},"c":{"W":"Lysine","X":"Alanine","Y":"Cysteine","Z":"Methionine"}},
 {"i":70464,"s":"math","f":"SA","qt":"tossup","n":21,"q":"What is the period of the function defined as f(x) = ⌈x/2⌉ − x/2?","a":{"t":"2"}}]},
 {"rl":"Round 2","r":2,"u":"https://drive.google.com/file/d/11D4i7u5DmuU4X896I2UxgyDJOcYfsELm/view","q":[
-{"i":70468,"s":"phys","f":"SA","qt":"tossup","n":14,"q":"An object’s position as a function of time is given by x(t) = −t^2 + 6t + 3. At what time is the object stationary?","a":{"t":"3","ac":["t = 3"]}}]},
+{"i":70468,"s":"phys","f":"SA","qt":"tossup","n":14,"q":"An object’s position as a function of time is given by x(t) = −t^2 + 6t + 3. At what time is the object stationary?","a":{"t":"3","ac":["t = 3","3 s","3 seconds"]}}]},
 {"rl":"Round 3","r":3,"u":"https://drive.google.com/file/d/1tj5U4DdDobJNtwQTli0rZvmFLaX-pVh-/view","q":[
 {"i":70469,"s":"math","f":"SA","qt":"tossup","n":1,"q":"The roots of the function f(x) are −2, 3, and 4. What are the real roots of the function f(x^2)?","a":{"t":"−2, −√3, √3, 2","ac":["+-2, +-sqrt(3)"]}}]},
 {"rl":"Round 3","r":3,"u":"https://drive.google.com/drive/folders/12PbnOBUHXLJNZc-uNrXqGdEZKreGXBth","q":[

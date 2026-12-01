@@ -94,7 +94,7 @@
 {"i":13065,"s":"phys","f":"MC","qt":"tossup","n":16,"q":"Which of the following are the correct dimensions for Planck’s constant?","a":{"t":"Joule-seconds","l":"X"},"c":{"W":"Joules","X":"Joule-seconds","Y":"Newtons","Z":"Newton-seconds"},"pg":8},
 {"i":13066,"s":"phys","f":"SA","qt":"bonus","n":16,"q":"What phenomenon, seen with a spinning bicycle wheel, is the change in orientation of the rotational axis of a rotating body?","a":{"t":"PRECESSION"},"pg":8}]},
 {"rl":"Copy of MHS Set 2 Round 1","r":1,"u":"https://drive.google.com/file/d/1GsrLKiacucy0RV3D3oOrB_y0WIaslaGh/view","q":[
-{"i":69264,"s":"phys","f":"SA","qt":"bonus","n":16,"q":"If the magnetic vector potential is given by (xyz, xyz, xyz), calculate the magnetic field at (1,2,3).","a":{"t":"(1, -4, 3)"}}]},
+{"i":69264,"s":"phys","f":"SA","qt":"bonus","n":16,"q":"If the magnetic vector potential is given by (xyz, xyz, xyz), calculate the magnetic field at (1,2,3).","a":{"t":"(1, -4, 3)","ac":["i - 4j + 3k"]}}]},
 {"rl":"Copy of MHS Set 2 Round 1","r":1,"u":"https://lebot.djiang.xyz/packets/MHS%20Rounds/Copy%20of%20MHS%20Set%202%20Round%201.pdf","q":[
 {"i":13067,"s":"chem","f":"SA","qt":"tossup","n":17,"q":"What order reaction characterizes an alpha decay?","a":{"t":"FIRST","ac":["1"]},"pg":9},
 {"i":13068,"s":"chem","f":"SA","qt":"bonus","n":17,"q":"What is the hybridization of the central atom in the following 3 molecules: 1) SF4; 2) IF5; 3) CH4","a":{"t":"1) sp^3d; 2) sp^3d^2; 3) sp^3"},"pg":9},

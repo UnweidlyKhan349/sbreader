@@ -385,7 +385,7 @@
 {"i":7395,"s":"ess","f":"SA","qt":"tossup","n":14,"q":"Scientists at Princeton Plasma Physics Lab are looking into the history of the moon by studying the craters that formed. These craters were formed during what period where there was an increased surge in debris impact rate?","a":{"t":"LATE HEAVY BOMBARDMENT","ac":["LHB","lunar cataclysm"]},"pg":7},
 {"i":7396,"s":"chem","f":"MC","qt":"bonus","n":14,"q":"Scientists at Los Alamos National Lab are studying types of magnetism. Which of the following is indicated by the presence of paramagnetism in a molecule?","a":{"t":"The molecule possesses unpaired electrons","l":"W"},"c":{"W":"The molecule possesses unpaired electrons","X":"The molecule possesses no unpaired electrons","Y":"The molecule is positively charged","Z":"The molecule is negatively charged"},"pg":7}]},
 {"rl":"DBHSST round 1","r":1,"u":"https://drive.google.com/file/d/1hsBHbR5IePwMgAgqWOlcI3QYH710kz-d/view","q":[
-{"i":71043,"s":"phys","f":"SA","qt":"bonus","n":16,"q":"Giving your answer in terms of c, what is the speed of light in a material with an index of refraction of 1.25?","a":{"t":"0.8C"}}]},
+{"i":71043,"s":"phys","f":"SA","qt":"bonus","n":16,"q":"Giving your answer in terms of c, what is the speed of light in a material with an index of refraction of 1.25?","a":{"t":"0.8C","ac":["4c/5"]}}]},
 {"rl":"DBHSST round 2","r":2,"u":"https://drive.google.com/file/d/17z8p8T5VdX-QnYZAnqGBUQuNxteGnlO-/view","q":[
 {"i":71044,"s":"ess","f":"SA","qt":"tossup","n":4,"q":"What crater-like volcanic feature typically forms after a volcano erupts and collapses?","a":{"t":"CALDERA"}}]},
 {"rl":"DBHSST round 3","r":3,"u":"https://drive.google.com/file/d/1Gj9UgDSt3pRb_THL6YU5qU91mH1_1ZcN/view","q":[

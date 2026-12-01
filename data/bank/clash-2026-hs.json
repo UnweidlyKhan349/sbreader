@@ -715,7 +715,7 @@
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1Qz4MwJGE3uVOT7s_usiUajbiLjaRmmShMXxucWRL8r4/edit","q":[
 {"i":71258,"s":"phys","f":"SA","qt":"tossup","n":2,"q":"Which equation is a first-order relativistic wave equation for spin-one-half particles whose negative-energy solutions led to the prediction of antimatter?","a":{"t":"Dirac equation"}},
 {"i":71257,"s":"phys","f":"SA","qt":"bonus","n":2,"q":"How many independent gluon types exist in quantum chromodynamics?","a":{"t":"8"}},
-{"i":71259,"s":"phys","f":"SA","qt":"tossup","n":3,"q":"In general relativity, what is the name for a vector field defined at every point such that the spacetime metric is invariant under a translation in the direction of the vector at that point?","a":{"t":"Killing vector field"}}]},
+{"i":71259,"s":"phys","f":"SA","qt":"tossup","n":3,"q":"In general relativity, what is the name for a vector field defined at every point such that the spacetime metric is invariant under a translation in the direction of the vector at that point?","a":{"t":"Killing vector field","ac":["Killing field"]}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1SYySG3ORxC7R9vP4DOoIBo4gWQy4EQ5-E_jaZiCHtN0/edit","q":[
 {"i":71203,"s":"chem","f":"MC","qt":"tossup","n":4,"q":"Which of the following is the strongest activator for an aromatic ring?","a":{"t":"Hydroxyl group","l":"W"},"c":{"W":"Hydroxyl group","X":"Methyl group","Y":"Halogens","Z":"Nitro group"}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1M5GTvNAzCWq4ebOkRMxFUHf70cJu5otQn3ji8T96nWw/edit","q":[

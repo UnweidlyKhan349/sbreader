@@ -582,7 +582,7 @@
 {"i":70503,"m":153,"set":{"s":"chem","q":"Researchers in the Jarillo-Herrero group at MIT have discovered that rotating adjacent sheets of graphene in a graphene lattice can change the electronic properties of the lattice. What is the main force that holds graphene sheets together?"}}],
 [
 {"i":70511,"m":41,"set":{"q":"Transcription factors can often be split into DNAbinding and activation domains. Scientists exploit this fact to study protein interactions in which of the following assays?","c.W":"ChIP-seq"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70512,"m":43,"set":{"q":"A particle moving in the xy-plane has Lagrangian L = ẋ^2 + ẏ^2 − αx. By name or number, identify all of the following three quantities that are conserved for this particle: 1) Energy 2) x component of momentum 3) y component of momentum"}},
+{"i":70512,"m":43,"set":{"q":"A particle moving in the xy-plane has Lagrangian L = ẋ^2 + ẏ^2 − αx. By name or number, identify all of the following three quantities that are conserved for this particle: 1) Energy 2) x component of momentum 3) y component of momentum","a.ac":["energy and y momentum"]}},
 {"i":70513,"m":44,"set":{"q":"Giving your answer in simplest radical form, rationalize the denominator of the following expression: 1/(∛7 − ∛2)","a.t":"(∛49 + ∛14 + ∛4)/5"}}],
 [
 {"i":70515,"m":34,"set":{"q":"How many nodal planes does the LUMO of hexatriene have?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

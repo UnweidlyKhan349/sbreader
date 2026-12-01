@@ -594,12 +594,10 @@
 [
 {"i":70454,"m":314,"set":{"q":"What value does the fraction with numerator x^3 − 27 and denominator x − 3 approach as x approaches 3?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":70456,"m":30,"set":{"q":"Material A has a magnetic susceptibility of −2 and Material B has a magnetic susceptibility of 3. If bricks of both materials are placed in a magnetic field with constant strength everywhere, what is the ratio of the magnitude of the magnetization inside brick A to the magnitude of the magnetization inside brick B?"}}],
-[
 {"i":70460,"m":14,"set":{"s":"chem","q":"Researchers at the Pentelute lab are investigating arylation of peptides through reaction of hexafluorobenzene with which of the following amino acids?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":70464,"m":40}],
 [
-{"i":70468,"m":26,"set":{"q":"An object’s position as a function of time is given by x(t) = −t^2 + 6t + 3. At what time is the object stationary?"}}],
+{"i":70468,"m":26,"set":{"q":"An object’s position as a function of time is given by x(t) = −t^2 + 6t + 3. At what time is the object stationary?","a.ac":["t = 3","3 s","3 seconds"]}}],
 [
 {"i":70469,"m":0,"set":{"q":"The roots of the function f(x) are −2, 3, and 4. What are the real roots of the function f(x^2)?","a.t":"−2, −√3, √3, 2","a.ac":["+-2, +-sqrt(3)"]}}],
 [

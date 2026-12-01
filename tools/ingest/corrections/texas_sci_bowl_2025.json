@@ -79,7 +79,7 @@
 {"i":34961,"m":29,"set":{"q":"Alice and Bob play a game by flipping a fair coin. If the coin lands HHHH consecutively before landing THHH consecutively, Alice wins. Otherwise, Bob wins. Find the probability that Bob wins.","a.t":"15/16"}},
 {"i":34962,"m":30,"set":{"a.t":"0.0625"}}],
 [
-{"i":69865,"m":31,"set":{"q":"Krutharth sets up an electric field of (2x + y)î + e^x ĵ Newtons per coulomb in the x-y plane, where x and y are measured in meters. He then places an ideal electric dipole with dipole moment 10î coulomb-meters at the origin. What is the force, in Newtons, felt by the dipole?","a.t":"20î + 10ĵ"}}],
+{"i":69865,"m":31,"set":{"q":"Krutharth sets up an electric field of (2x + y)î + e^x ĵ Newtons per coulomb in the x-y plane, where x and y are measured in meters. He then places an ideal electric dipole with dipole moment 10î coulomb-meters at the origin. What is the force, in Newtons, felt by the dipole?","a.t":"20î + 10ĵ","a.ac":["(20, 10)"]}}],
 [
 {"i":34964,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":34965,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -472,7 +472,7 @@
 {"i":35300,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35301,"m":4}],
 [
-{"i":69903,"m":5,"set":{"q":"A general traveling wave solution takes the form A cos(ωt − kx − φ). Identify all the constants that are determined by initial conditions. 1) A 2) ω 3) φ"}}],
+{"i":69903,"m":5,"set":{"q":"A general traveling wave solution takes the form A cos(ωt − kx − φ). Identify all the constants that are determined by initial conditions. 1) A 2) ω 3) φ","a.ac":["amplitude and phase"]}}],
 [
 {"i":35303,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35304,"m":7},

@@ -406,7 +406,7 @@
 {"i":42752,"m":22,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42753,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42754,"m":24,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68870,"m":25,"set":{"s":"phys","q":"Scientists at Stanford’s Leinweber Institute for Theoretical Physics are studying the properties of Wigner crystals. Wigner crystals form from a gas composed of what substance?"}},
+{"i":68870,"m":25,"set":{"s":"phys","q":"Scientists at Stanford’s Leinweber Institute for Theoretical Physics are studying the properties of Wigner crystals. Wigner crystals form from a gas composed of what substance?","a.ac":["an electron gas"]}},
 {"i":42756,"m":26},
 {"i":68871,"m":27,"set":{"q":"In the absence of a catalyst, step-growth polyesterification is self-catalyzed by carboxylic acids and follows third-order kinetics with respect to monomer concentration. At long reaction times, the fraction of monomers that have reacted is proportional to time raised to what power?","a.t":"1/2"}},
 {"i":42758,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -417,7 +417,7 @@
 [
 {"i":42762,"m":32,"set":{"c.W":"Mature B lymphocytes require additional transcription factors to silence lineage-"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68873,"m":33,"set":{"q":"p53 with isoelectric point 7.0 and p21 with isoelectric point 5.0 are separated through various techniques. Identify all of the following three techniques for which p21 will move through the separation medium faster than p53: 1) Anion exchange chromatography at buffer pH 6.0; 2) SDS-PAGE; 3) Gel filtration chromatography."}},
-{"i":68874,"m":34,"set":{"q":"The Debye model predicts that at very low temperatures, the heat capacity of a solid is proportional to temperature raised to what power?"}},
+{"i":68874,"m":34,"set":{"q":"The Debye model predicts that at very low temperatures, the heat capacity of a solid is proportional to temperature raised to what power?","a.ac":["T^3"]}},
 {"i":42765,"m":35,"set":{"c.W":"1/v^2","c.X":"1/v","c.Y":"v^2 e^(−v)","c.Z":"e^(−v)","a.t":"v^2 e^(−v)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68875,"m":36,"set":{"q":"Identify all of the following three constitutional isomers that can undergo nucleophilic aromatic substitution in a reaction with NaOH: 1) ortho-bromonitrobenzene; 2) meta-bromonitrobenzene; 3) parabromonitrobenzene."}},
 {"i":42767,"m":37,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -434,8 +434,8 @@
 [
 {"i":68877,"m":0,"set":{"q":"In trapezoid ABCD, angles A, B, C, D form an arithmetic sequence in that order. If angle A is equal to 54 degrees, what is the measure of angle C in degrees?","a.t":"102"}},
 {"i":42776,"m":1},
-{"i":68878,"m":2,"set":{"q":"In the analytic solutions to the hydrogen wave equation, the eigenfunctions of the angular part are known as what class of functions?"}},
-{"i":68879,"m":3,"set":{"q":"The Otto cycle is defined as holding what two thermodynamic quantities constant at alternating stages during the cycle?"}},
+{"i":68878,"m":2,"set":{"q":"In the analytic solutions to the hydrogen wave equation, the eigenfunctions of the angular part are known as what class of functions?","a.ac":["spherical harmonics Y_lm"]}},
+{"i":68879,"m":3,"set":{"q":"The Otto cycle is defined as holding what two thermodynamic quantities constant at alternating stages during the cycle?","a.ac":["isochoric and isentropic"]}},
 {"i":42779,"m":4,"set":{"q":"MiRNA and siRNA precursors must be cleaved in the cytosol to create the mature product. What enzyme performs this cleavage?","a.ac":["DICER1"]}},
 {"i":42780,"m":5,"set":{"q":"A patient with Angelman syndrome is found to have two genetically identical copies of chromosome 15 with no deletions or structural rearrangements detected. Identify all of the following three mechanisms that could be the cause of this karyotype: 1) Trisomy rescue following paternal nondisjunction in meiosis I; 2) Monosomy rescue following fertilization of a nullisomic egg; 3) Gamete complementation of a disomic sperm from meiosis II."}},
 {"i":42781,"m":6,"set":{"a.ac":["Claypan","duripan","fragipan"]}},
@@ -734,7 +734,7 @@
 {"i":43011,"m":108,"set":{"q":"Let f(x) be a continuous function on the closed interval from 0 to 1. If ∫_0^1 f(x) dx = 5, then which of the following is equal to ∫_0^1 f(x + 2) dx?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":43012,"m":17},
-{"i":68919,"m":18,"set":{"s":"phys","q":"Scientists at UCLA’s Wang Lab are studying superconductors. What effect describes the expulsion of magnetic flux from a material as it enters the superconducting state?"}},
+{"i":68919,"m":18,"set":{"s":"phys","q":"Scientists at UCLA’s Wang Lab are studying superconductors. What effect describes the expulsion of magnetic flux from a material as it enters the superconducting state?","a.ac":["Meissner-Ochsenfeld effect"]}},
 {"i":43014,"m":19,"set":{"s":"bio"}},
 {"i":68920,"m":20,"set":{"q":"Aurora typically occur within what electromagnetic layer of the atmosphere, which consists of free electrons and can reflect radio waves?"}},
 {"i":45173,"m":21,"set":{"a.t":"The far side has thicker crust, suppressing magma ascent to the surface"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

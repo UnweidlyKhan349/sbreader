@@ -267,7 +267,7 @@
 {"i":11452,"m":45},
 {"i":11453,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":25,"q":"The following drawing depicts the phase diagram of a superconductor. Answer the following three questions about the material depicted. 1) What type of superconductor is represented here? 2) What is the name for the vortices formed in phase A, which allow magnetic field lines through? 3) In superconductors, what term describes the distance which a magnetic field can penetrate into the surface?","a":true,"a.t":"1) TYPE-II; 2) QUANTUM VORTICES; 3) LONDON PENETRATION DEPTH","a.ac":["1) TYPE-II; 2) ABRIKOSOV VORTICES; 3) LONDON PENETRATION DEPTH"],"pg":13,"im":[{"f":"lost-1/11453.webp","w":1033,"h":789}]},"order":["s","f","qt","n","q","a","im","pg"]}],
 [
-{"i":69940,"m":0},
+{"i":69940,"m":0,"set":{"a.ac":["uncertainty principle"]}},
 {"i":69941,"m":1},
 {"i":69942,"m":2,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69943,"m":3},

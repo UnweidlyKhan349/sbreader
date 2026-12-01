@@ -633,7 +633,7 @@
 {"i":29981,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29982,"m":6,"set":{"q":"A block is at rest on a plane and the plane is tilted until just before the block begins to slip. The block is then pushed slightly such that it begins moving. Neglecting air resistance, which of the following best describes the motion of the block after it is pushed?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70060,"m":375,"set":{"q":"Let ΔS denote the change in entropy of a sample for an irreversible process from state A to state B. A different reversible process then causes a change from state A to state B. Which of the following best describes how the change in entropy of this second process compares to ΔS?","c.W":"Greater than ΔS","c.X":"Less than ΔS","c.Y":"The same as ΔS","a.t":"Less than ΔS"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70060,"m":375,"set":{"q":"Let ΔS denote the change in entropy of a sample for an irreversible process from state A to state B. A different reversible process then causes a change from state A to state B. Which of the following best describes how the change in entropy of this second process compares to ΔS?","c.W":"Greater than ΔS","c.X":"Less than ΔS","c.Y":"The same as ΔS","a.t":"The same as ΔS","a.l":"Y"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":29984,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29985,"m":9,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

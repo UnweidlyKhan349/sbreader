@@ -174,7 +174,7 @@
 {"i":27411,"m":30,"set":{"a.ac":["quenching","galaxy quenching"]}},
 {"i":27413,"m":32}],
 [
-{"i":70277,"m":33,"set":{"q":"An electron has wave function psi of r equals Nr^2 for r is less than or equal to 1, where N is a normalization constant. What is the probability that the particle is found with r is less than 1/2?"}}],
+{"i":70277,"m":33,"set":{"q":"An electron has wave function psi of r equals Nr^2 for r is less than or equal to 1, where N is a normalization constant. What is the probability that the particle is found with r is less than 1/2?","a.ac":["(1/2)^7"]}}],
 [
 {"i":27415,"m":34},
 {"i":27416,"m":35},
@@ -409,7 +409,7 @@
 {"i":27624,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":27625,"m":17}],
 [
-{"i":70296,"m":18,"set":{"f":"SA"}}],
+{"i":70296,"m":18,"set":{"f":"SA","a.ac":["1 and 5 m/s"]}}],
 [
 {"i":27626,"m":19},
 {"i":27627,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

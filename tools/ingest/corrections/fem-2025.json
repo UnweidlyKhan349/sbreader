@@ -242,7 +242,7 @@
 {"i":8703,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8704,"m":33,"set":{"q":"Roshan shines a beam of light through a linear polarizer and notices that the outgoing light has an intensity of I. He then rotates the polarizer and observes that the intensity of outgoing light remains constant. Which of the following could the incoming light be? 1) Linearly polarized light 2) Circularly polarized light 3) Unpolarized light","a.t":"2, 3","a.ac":["circular and unpolarized"]}}],
 [
-{"i":71097,"m":34}],
+{"i":71097,"m":34,"set":{"a.ac":["3"]}}],
 [
 {"i":8706,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":23,"q":"In stars, the first dredge-up, where fusion products are surfaced through convection, occurs between which two stellar stages?","c":true,"c.W":"Main sequence and red giant branch","c.X":"Red giant branch and horizontal branch","c.Y":"Horizontal branch and asymptotic giant branch","c.Z":"Asymptotic giant branch and white dwarf","a":true,"a.t":"Main sequence and red giant branch","a.l":"W","pg":19},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8707,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":23,"q":"Abhiraam is building a planet in his solar system simulation and needs help understanding factors designing an atmosphere. Identify all of the following three changes that would increase the rate of atmospheric escape on his planet: 1) Replacing all the protium in the atmosphere with deuterium 2) Increasing the semi-major axis of the planet’s orbit 3) Increasing the size of the planet","a":true,"a.t":"None","pg":20},"order":["s","f","qt","n","q","a","pg"]},

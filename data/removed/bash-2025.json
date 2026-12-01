@@ -1,5 +1,8 @@
 [
 {"rl": "DE6", "r": 11, "u": "https://lebot.djiang.xyz/packets/bash-2025/DE6.pdf","q":[
 {"i":47561,"s":"chem","f":"MC","qt":"tossup","n":19,"q":"Which of the following compounds will have a constant pressure specific heat capacity of 10R, assuming sufficiently high temperatures for all vibrational modes to be excited?","a":{"t":"Ethylene","l":"X"},"c":{"W":"Methane","X":"Ethylene","Y":"Carbon dioxide","Z":"Benzene"},"pg":20,"x":"No choice has Cp = 10R: methane 13R, ethylene 16R, CO2 7.5R, benzene 34R with all vibrations excited"}
+]},
+{"rl": "DE7", "r": 12, "u": "https://docs.google.com/document/d/1UquZ_V8Hj70WSRH0_yJU83Qv57lvLJ4bNIVSpKJkXQM/edit","q":[
+{"i":73659,"s":"phys","f":"SA","qt":"bonus","n":3,"q":"Ritwik has a spring with spring constant 4 Newtons per meter. He places a mass of 1 kilogram on the spring and stretches it 4 meters from its resting state. He then lets it oscillate and wants to measure its position at t = 4. He uses a Maclaurin Series expansion of the position function and wants to estimate it with an error of at most 0.5. What degree Maclaurin series does he need to use for this?","a":{"t":"4"},"x":"Key 4 is far too low; the Taylor remainder bound for 4cos(2t) at t = 4 needs a degree above 20"}
 ]}
 ]

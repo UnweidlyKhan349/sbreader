@@ -654,7 +654,7 @@
 [
 {"i":69156,"m":2,"set":{"s":"bio","q":"The Boyer Lab at MIT also uses hiPSC-directed differentiation strategies in modeling the human heart. They were able to replicate a fetal disorder in which the right and left atria are connected via what hole?"}},
 {"i":69160,"m":13,"set":{"q":"What is the sum of all integer values of x such that x^3 + 8 is the square of a prime?"}},
-{"i":69165,"m":43,"set":{"q":"Water has a surface tension of approximately 10^(−2) newtons per meter. The Eotvos number is a dimensionless quantity characterizing the ratio of the significance of gravity to that of surface tension in a specific situation, and surface tension appears in the formula raised to the −1. To the nearest power of 10, what is the Eotvos number of a spherical water droplet near the surface of Earth with a radius of 1 millimeter?","a.ac":["100"]}},
+{"i":69165,"m":43,"set":{"q":"Water has a surface tension of approximately 10^(−2) newtons per meter. The Eotvos number is a dimensionless quantity characterizing the ratio of the significance of gravity to that of surface tension in a specific situation, and surface tension appears in the formula raised to the −1. To the nearest power of 10, what is the Eotvos number of a spherical water droplet near the surface of Earth with a radius of 1 millimeter?"},"del":["a.ac"]},
 {"i":69166,"m":12}],
 [
 {"i":69167,"m":83,"set":{"q":"How many ways are there to color the cells of a 3 × 3 square grid each red or blue such that no two blue cells touch along an edge or corner?","a.t":"35"}}],
