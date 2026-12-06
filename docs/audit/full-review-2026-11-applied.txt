@@ -16702,3 +16702,658 @@
 61904|ac|two neutron stars
 61983|ac|continent-continent collision
 61983|ac|continental collision
+62094|rm|Quartz and garnet are both common in pelitic rocks and sphalerite is not, so the key is wrong and two choices fit
+62387|q|["ages increase westward","ages increase eastward"]
+63334|rmac|WHICH IS A CLASSIFICATION FOR FAULTS RATHER THAN PLATE BOUNDARIES
+62078|ac|hydrostatic balance
+62148|ac|tar sands
+62148|ac|bituminous sands
+62203|ac|death valley california
+62295|ac|1000 cubic kilometers
+62306|ac|basin and range province
+62374|ac|orogenesis
+62546|ac|chlorine atoms
+62555|ac|iron oxide
+62724|ac|carbon-14 dating
+62724|ac|c-14 dating
+62734|ac|neve
+62796|ac|convective motion
+62808|ac|death valley california
+62856|ac|cosmic inflation
+62873|ac|organic horizon
+62910|ac|planetary nebulae
+62964|ac|alpha cen
+62996|ac|subgiant
+62996|ac|sgb
+63007|ac|rain shadow
+63027|ac|m^2/s^2
+63027|ac|meters squared per second squared
+63027|ac|m2/s2
+63064|ac|spiral galaxies
+63064|ac|spiral galaxy
+63076|ac|sio4 4-
+63076|ac|sio4^4-
+63076|ac|sio4(4-)
+63087|ac|paricutin volcano
+63102|ac|cygnus x1
+63102|ac|cyg x-1
+63103|ac|30 c
+63183|ac|44.7 mph
+63188|ac|perennially frozen ground
+63208|ac|thermohaline
+63234|ac|intertropical convergence
+63267|ac|facing east
+63267|ac|e
+63308|ac|mauna loa observatory
+63491|ac|250 cubic meters per second
+63519|ac|5 magnitudes
+63525|ac|hydrogen lines
+63590|ac|fluorspar
+63591|ac|high plains aquifer
+63665|ac|0.2 arcseconds
+63665|ac|0.2 arcsec
+63692|ac|hayashi
+64353|a|1000
+63828|ac|6th magnitude
+63828|ac|magnitude 6
+63897|ac|volcanic caldera
+63911|ac|g class
+63911|ac|g-type
+63911|ac|class g
+63928|ac|desert armor
+63935|ac|euclidean
+63935|ac|flat universe
+63993|ac|8 light years
+64207|ac|basalt
+64222|ac|oort
+64248|ac|alpha carinae
+64249|ac|crater lake oregon
+64270|ac|cambrian radiation
+64271|ac|perennially frozen ground
+64287|ac|half life of the isotope
+64299|ac|roche radius
+64306|ac|orographic uplift
+64306|ac|orographic lift
+64333|ac|mesoscale eddies
+64339|ac|occlusion
+64348|ac|tropospheric ozone
+64353|ac|1,000
+64353|ac|10^3
+64353|ac|1e3
+64407|ac|radio waves
+64482|ac|orogenesis
+64483|ac|organic horizon
+64520|ac|1 plane
+64520|ac|one plane
+64521|ac|soil liquefaction
+64525|ac|shepherd moons
+64525|ac|shepherding satellites
+64525|ac|shepherd satellites
+64600|ac|h0
+64603|ac|3 alpha process
+64613|ac|euphotic zone
+64613|ac|sunlit zone
+64614|ac|mammatus clouds
+64614|ac|mamma
+64614|ac|mammatocumulus
+64628|ac|neutral hydrogen
+64639|ac|solar neutrinos
+64685|ac|spiral galaxies
+64726|ac|spectrometry
+64736|ac|hypocentre
+64756|ac|beta orionis
+64834|ac|soil creep
+64835|ac|intertropical convergence
+64835|ac|doldrums
+64890|ac|hydrogen atom
+64890|ac|neutral hydrogen
+64891|ac|jupiter's gravity
+64902|ac|upper left
+64927|ac|10 light years
+64936|ac|meltwater
+64936|ac|liquid water
+65000|ac|fixation
+65000|ac|nitrogen fixing
+65007|ac|chandrasekhar mass
+65072|ac|tropical storm stage
+65073|ac|9 cm/yr
+65094|ac|eastern side
+65094|ac|to the east
+65095|ac|earth's magnetic polarity
+65140|ac|he-3
+65140|ac|3he
+65205|ac|dark matter particles
+65268|ac|umbral shadow
+65306|ac|dark belts
+65718|q|["Edwin Purcell won the Nobel Prize in Physics for detecting","Edward Purcell and Harold Ewen detected"]
+65345|ac|io-europa-ganymede
+65350|ac|desert armor
+65370|ac|gamma
+65385|ac|3 to 2 resonance
+65441|ac|amphidromic node
+65441|ac|amphidrome
+65450|ac|a-type
+65450|ac|a type
+65467|ac|newtonian reflector
+65519|ac|core-collapse supernova
+65539|ac|he-4
+65539|ac|4he
+65589|ac|pole star
+65610|ac|circumpolar constellation
+65617|ac|atmosphere, lakes, groundwater
+65664|ac|el nino event
+65704|ac|coriolis force
+65718|ac|hydrogen atoms
+65753|ac|westerly winds
+65779|ac|epicentre
+65832|ac|andromeda
+65832|ac|m31
+65832|ac|messier 31
+65842|ac|carbonate minerals
+65906|ac|g-type
+65906|ac|g type
+65923|ac|fall equinox
+65952|ac|southward
+65952|ac|toward the south
+66044|ac|zeeman splitting
+66050|ac|nitrogen gas
+66050|ac|molecular nitrogen
+66063|ac|16 astronomical units
+66088|ac|o-type
+66088|ac|o type
+66088|ac|o class
+66127|ac|sodium atoms
+66133|ac|glacial ice
+66148|ac|trojan asteroids
+66232|ac|pyroclastic material
+66274|ac|m-type
+66274|ac|m type
+66274|ac|m class
+66296|ac|hubble-lemaitre law
+66314|ac|mmi
+66320|ac|molecular hydrogen
+66342|ac|liquid outer core
+66354|ac|geologic eras
+66386|ac|299792458 m/s
+66408|ac|solar corona
+66468|ac|radiative transfer
+66468|ac|radiation transport
+66488|ac|shield volcanoes
+66488|ac|shield volcano
+66489|ac|hii region
+66500|ac|spreading center
+66566|ac|supernova explosion
+66566|ac|core collapse supernova
+66577|ac|groundwater table
+66577|ac|phreatic surface
+66586|ac|first point of aries
+66586|ac|vernal point
+66630|ac|weak interaction
+66681|ac|water of hydration
+66681|ac|waters of hydration
+66686|ac|magnifying power
+66686|ac|magnification power
+66687|ac|first power
+66703|ac|methane ice
+66771|ac|dew point temperature
+66777|ac|white dwarf stars
+66789|ac|milky way and m31
+66838|ac|earthflow, lahar, pyroclastic flow
+66848|ac|1/s
+66848|ac|s^-1
+66848|ac|per second
+66873|ac|carbon-12
+66873|ac|c-12
+66877|ac|helium-4
+66887|ac|ccn
+66887|ac|cloud condensation nuclei
+66890|ac|great dying
+66922|ac|liquid outer core
+72577|q|["tiled and eroded","tilted and eroded"]
+72789|q|["Helium flash; White dwarf; Asymptotic giant branch","1) Helium flash; 2) White dwarf; 3) Asymptotic giant branch"]
+66941|ac|white dwarf star
+67037|ac|cassini gap
+67049|ac|first quarter moon
+67049|ac|first-quarter moon
+67080|ac|north atlantic subtropical gyre
+67163|ac|carbon-12
+67163|ac|c-12
+67221|ac|westward
+67221|ac|to the west
+67311|ac|hadley and ferrel cells
+67311|ac|ferrel and hadley
+67311|ac|hadley cell and ferrel cell
+67472|ac|25 times
+67472|ac|x25
+67528|ac|fourth
+67529|ac|smbh
+67615|ac|solar corona
+67618|ac|geodynamo theory
+67632|ac|austral spring
+67656|ac|900 thousand
+67674|ac|half
+67685|ac|groundwater table
+67713|ac|edgeworth-kuiper belt
+67726|ac|laughing gas
+67759|ac|-k
+67759|ac|-1k
+67759|ac|minus k
+67760|ac|white dwarf star
+67785|ac|zeeman splitting
+67874|ac|40 watts per square meter
+67884|ac|helium-4
+67884|ac|he-4
+72485|ac|northeast and southeast trade winds
+72504|ac|river delta
+72522|ac|sulphuric acid
+72522|ac|sulfuric acid clouds
+72551|ac|mantle convection
+72551|ac|convection currents
+72597|ac|southward
+72597|ac|to the south
+72689|ac|iron-56
+72704|ac|perennially frozen ground
+72715|ac|stellar parallax
+72715|ac|trigonometric parallax
+72715|ac|annual parallax
+72734|ac|jupiter trojans
+72771|ac|clay minerals
+72779|ac|wave refraction
+72789|ac|helium flash, asymptotic giant branch, white dwarf
+72798|ac|six hours
+72804|ac|barred spiral galaxy
+72813|ac|curie temp
+72823|ac|none
+72823|ac|none of them
+72838|ac|e-
+72848|ac|gravitational lens
+72848|ac|gravity lensing
+72892|ac|lunar maria
+72909|ac|planetary accretion
+74720|rm|Altostratus, altocumulus and cirrus all have little vertical development, so more than one choice fits
+75133|rm|The Sun rises due east in both March and September, so two choices are correct
+72910|ac|heliocentrism
+72910|ac|sun-centered model
+72947|ac|drainage divide
+72947|ac|watershed divide
+72958|ac|monsoon winds
+73060|ac|red giant star
+73104|ac|pangea
+73129|ac|3he
+73142|ac|december solstice
+73172|ac|none
+73191|ac|ice wedging
+73239|ac|eclipsing
+73282|ac|supernova explosion
+73314|ac|lake-effect precipitation
+73431|ac|hubble parameter
+73431|ac|h0
+73504|ac|none
+73525|ac|neutron degeneracy
+74089|ac|ib, ic, ii
+74690|ac|ocean tides
+74711|ac|temperature and pressure
+74729|ac|lines of longitude
+74729|ac|meridians of longitude
+74733|ac|90 degrees
+74733|ac|90n
+74736|ac|continental glacier
+74736|ac|continental ice sheet
+74754|ac|polar jet
+74910|ac|nuclear fusion
+75005|ac|big bang theory
+75014|ac|titan, earth, brown dwarf
+75087|ac|transform plate boundary
+75099|ac|ast
+75145|ac|precession of the equinoxes
+75145|ac|axial precession
+75187|ac|gravitational force
+75212|ac|24h50m
+75221|ac|shield volcano
+75221|ac|shield volcanoes
+75243|ac|red dwarf star
+75244|ac|class o
+75352|q|["what do refractor telescope use","what do reflector telescopes use"]
+75484|rm|Closest approach of 0.3 AU fits an orbit of 0.7 AU or 1.3 AU, so there is no single answer
+75594|rm|Dinosaurs were abundant in both the Jurassic and the Cretaceous, so two choices fit
+76185|a|Y
+75281|ac|90 degrees north
+75315|ac|tempel 1
+75315|ac|comet tempel 1
+75330|ac|white dwarf star
+75337|ac|neve
+75346|ac|p, s, l
+75346|ac|p-wave, s-wave, surface wave
+75352|ac|curved mirrors
+75353|ac|white dwarf star
+75363|ac|end-permian extinction
+75363|ac|great dying
+75363|ac|permian-triassic extinction
+75373|ac|steam fog
+75404|ac|tidal and geothermal
+75404|ac|geothermal and tidal
+75420|ac|kepler's first law
+75420|ac|law of ellipses
+75457|ac|pc
+75468|ac|supernova explosion
+75475|ac|calcareous and siliceous ooze
+75503|ac|oceanic 2, continental 1, mantle 3
+75516|ac|1:55 am december 10
+75516|ac|1:55 am on december 10th
+75516|ac|1:55 am, dec 10
+75577|ac|spring and fall equinoxes
+75577|ac|march and september equinoxes
+75612|ac|spring equinox
+75612|ac|march equinox
+75637|ac|dew point temperature
+75653|ac|nebulae
+75655|ac|autumn equinox
+75655|ac|fall equinox
+75655|ac|september equinox
+75701|ac|hydroelectric dams
+75709|ac|pyrite
+75709|ac|fes2
+75735|ac|hubble space telescope
+75735|ac|hst
+75761|ac|solar corona
+75775|ac|seismic shadow zone
+75861|ac|pyrrhotine
+75926|ac|twice
+75933|ac|antarctic and greenland
+75951|ac|sunlight
+75972|ac|o and si
+76025|ac|earth's crust
+76069|ac|dwarf planet
+76069|ac|a dwarf planet
+76122|ac|earth's mantle
+76139|ac|geologic periods
+76193|ac|epicentre
+76221|ac|they slow down
+76221|ac|decrease
+76246|ac|p
+76340|ac|shield volcano
+76340|ac|shield volcanoes
+76358|ac|cenozoic era
+76363|ac|annular eclipse
+76363|ac|annular solar eclipse
+77177|rm|The Antarctic ice sheet sits on land and strongly affects sea level; floating Arctic sea ice does not
+76402|ac|halite; gypsum
+76402|ac|gypsum and halite
+76445|ac|half
+76496|ac|w
+76497|ac|p, s, surface
+76522|ac|largest = pacific; smallest = juan de fuca
+76522|ac|pacific, juan de fuca
+76533|ac|spectral analysis
+76533|ac|spectrum analysis
+76533|ac|spectrometry
+76547|ac|sulphuric acid
+76588|ac|initial mass
+76636|ac|60 W
+76655|ac|caprock
+76655|ac|seal
+76661|ac|none
+76665|ac|convergent plate boundary
+76692|ac|1/2 as large
+76804|ac|earth's crust
+76809|ac|riparian
+76809|ac|riparian ecosystems
+76826|ac|ooids
+76836|ac|tropical pacific ocean
+76856|ac|ice
+76856|ac|h2o ice
+76882|ac|anticlockwise
+76905|ac|electrical conductivity
+76921|ac|granitic rock
+77008|ac|methane gas
+77069|ac|vernal and autumnal equinox
+77091|ac|intrusive
+77091|ac|intrusive igneous
+77108|ac|pangea
+77128|ac|0 degrees latitude
+77142|ac|150,000,000
+77166|ac|occlusion
+77185|ac|H2O
+77185|ac|water vapour
+77252|ac|proxima
+77257|ac|brackish water
+77291|ac|holocene epoch
+77295|ac|1/9 as strong
+77295|ac|one ninth
+77301|ac|solar corona
+77367|ac|radio waves
+77384|ac|air pressure
+77384|ac|barometric pressure
+77441|ac|one twenty-fifth
+77449|ac|basalt
+77449|ac|solidified lava
+77452|ac|shale gas
+77807|rm|2-4 mm is granule or pebble size, not medium sand (0.25-0.5 mm), so no choice is correct
+78093|a|GOETHITE
+77493|ac|fringing reef
+77525|ac|SAL
+77535|ac|compressional
+77535|ac|compressive stress
+77588|ac|objective lens diameter of 50 millimeters
+77688|ac|trellis pattern
+77701|ac|cumulus clouds
+77748|ac|convective heat transfer
+77805|ac|pyroclastic fragments
+77805|ac|tephra
+77849|ac|new and full
+77877|ac|plagioclase
+77883|ac|first quarter
+77883|ac|first quarter moon
+77893|ac|240 feet per mile
+77893|ac|240 ft/mi
+77901|ac|tufa towers
+77901|ac|tufa pillars
+77961|ac|ophiolite sequence
+77961|ac|ophiolite complex
+77990|ac|permian and triassic periods
+78000|ac|aluminium
+78003|ac|hydrofracking
+78011|ac|active galactic nuclei
+78054|ac|dropwindsonde
+78054|ac|dropsonde probe
+78105|ac|w
+78123|ac|center of mass
+78123|ac|barycentre
+78152|ac|condensation trails
+78167|ac|O horizon
+78174|ac|upward streamer
+78189|ac|ZrSiO4
+78195|ac|66 degrees 33 minutes north
+78218|ac|reelfoot rift zone
+78252|ac|2 miles
+78302|ac|0.2 Sv
+78313|ac|shield volcano
+78352|ac|freeze-thaw
+78352|ac|freeze thaw
+78379|ac|dyke
+78393|ac|san andreas
+78393|ac|san andreas fault zone
+78405|ac|physical weathering
+78406|ac|glacial erratic
+78413|ac|subduction
+78448|ac|incus
+78483|ac|land reclamation
+78483|ac|mine reclamation
+78491|ac|southern lights
+78491|ac|aurora
+78512|ac|sun-synchronous
+78538|ac|category 3
+78538|ac|category three
+78568|ac|geothermal power
+78624|ac|geological sequestration
+78627|ac|bigger crystals
+78636|ac|reserves
+78725|ac|elliptical
+78734|ac|shale formations
+78746|ac|aluminum oxide
+78746|ac|Al2O3
+78779|ac|anticyclonic system
+78779|ac|high pressure system
+79002|a|X
+78920|q|["Novarupa eruption","Novarupta eruption"]
+79770|q|["Murdo Sound","McMurdo Sound"]
+78845|ac|h2o
+78845|ac|water
+78849|ac|columbia river flood basalts
+78880|ac|sodium ion and chloride ion
+78997|ac|secchi disc
+78997|ac|secchi
+79041|ac|gravitational force
+79041|ac|gravitation
+79047|ac|san andreas
+79053|ac|hydrogen fusion
+79053|ac|nuclear fusion of hydrogen
+79071|ac|basaltic lava
+79077|ac|nitrogen gas
+79081|ac|ocean crust
+79135|ac|decreases freeboard
+79135|ac|reduces freeboard
+79137|ac|theory of plate tectonics
+79137|ac|plate tectonic theory
+79214|ac|pangea
+79241|ac|basaltic rock
+79264|ac|kt extinction
+79264|ac|k-pg extinction
+79264|ac|cretaceous-paleogene extinction
+79318|ac|light availability
+79318|ac|solar radiation
+79345|ac|decay of radioactive elements
+79345|ac|radioactivity
+79365|ac|acidification
+79365|ac|seawater acidification
+79384|ac|soil liquefaction
+79395|ac|watershed divide
+79395|ac|drainage divide
+79407|ac|occlusion
+79412|ac|volcanism
+79412|ac|volcanic activity
+79412|ac|volcanoes
+79557|ac|p wave
+79557|ac|p-wave
+79571|ac|synthetic aperture radar
+79571|ac|sar
+79602|ac|stratovolcano
+79602|ac|composite cone
+79671|ac|artesian aquifer
+79696|ac|magnetic north pole
+79697|ac|emergent layer, canopy, understory, forest floor
+79697|ac|emergent, canopy, understory, forest floor
+79708|ac|fetch, wind speed, duration
+79718|ac|6 pm
+79718|ac|6:00 pm
+79718|ac|18:00
+79755|ac|karst topography
+79755|ac|karst landscape
+79781|ac|tremor
+79815|ac|seawater
+79883|ac|oxygenic photosynthesis
+79895|ac|core-collapse supernova
+79895|ac|type ii supernova
+79908|ac|0 degrees latitude
+79908|ac|0 latitude
+79921|ac|anticlockwise
+79991|ac|mw
+79996|ac|arctic ocean
+80001|ac|subduction
+80014|ac|density of the ice
+80032|ac|ocean acidification
+80032|ac|decrease in ph
+80032|ac|lowering of ph
+80041|ac|undersea earthquakes
+80041|ac|seismic activity
+80046|ac|type g
+80046|ac|class g
+80046|ac|g-type
+80057|ac|nephrite jade
+80060|ac|dni
+80060|ac|direct beam
+80070|ac|protons
+80080|ac|volcanically active areas
+80080|ac|geothermal areas
+80095|ac|k-type
+80095|ac|class k
+80095|ac|type k
+80162|rm|No chain called Trans-Arctic exists and the Urals and Himalayas are about equal in length, so the order is not reliable
+80202|rm|New moon is about June 5, so June 10 is near first quarter and tides are neap
+80652|a|PLATE TECTONICS
+80846|rm|Sundogs need the Sun in view, so both solar eclipse and aphelion could be right
+81328|a|JAMES WEBB SPACE TELESCOPE
+80132|ac|lunar maria
+80155|ac|achromatic doublet
+80179|ac|hypocentre
+80230|ac|ice calving
+80230|ac|glacier calving
+80334|ac|karst topography
+80334|ac|karst landscape
+80346|ac|convergent plate boundary
+80383|ac|younger outward
+80407|ac|warm humid air
+80407|ac|moist air
+80439|ac|marcellus
+80440|ac|frozen water
+80455|ac|dinitrogen
+80477|ac|phreatic surface
+80477|ac|groundwater table
+80481|ac|extinct volcano
+80490|ac|at opposition
+80624|ac|reflectivity
+80624|ac|reflectance
+80637|ac|divergent margin
+80689|ac|atmospheric greenhouse effect
+80695|ac|parallels of latitude
+80700|ac|magnetism
+80702|ac|june solstice
+80761|ac|shear waves
+80778|ac|summer and winter solstice
+80793|ac|supergiant stars
+80794|ac|earth's mantle
+80829|ac|zero meridian
+80829|ac|meridian at greenwich
+80842|ac|geothermal power
+80858|ac|pole star
+80858|ac|alpha ursae minoris
+80860|ac|methane gas
+80866|ac|sunspot number
+80871|ac|eor
+80871|ac|tertiary recovery
+80871|ac|enhanced recovery
+80890|ac|lunar maria
+80899|ac|supernovae
+80899|ac|core collapse supernova
+80926|ac|solar energy
+80926|ac|sunlight
+81068|ac|solar corona
+81072|ac|annular solar eclipse
+81087|ac|4x
+81087|ac|1/4 as bright
+81115|ac|slab-pull force
+81124|ac|foliation
+81124|ac|foliated texture
+81125|ac|freons
+81138|ac|crude oil
+81153|ac|passive continental margin
+81165|ac|neutral hydrogen
+81165|ac|atomic hydrogen
+81167|ac|hoar
+81187|ac|wind erosion
+81187|ac|aeolian
+81187|ac|eolian
+81201|ac|cloud nuclei
+81217|ac|hubble-lemaitre law
+81218|ac|general theory of relativity
+81218|ac|einstein's general relativity
+81218|ac|gr
+81230|ac|radio
+81230|ac|radio emission
+81256|ac|solar plasma
+81272|ac|h1 regions
+81281|ac|neutrino burst
+81287|ac|between mars and jupiter
+81305|ac|composite volcano
+81341|ac|mohs
+81341|ac|mohs hardness

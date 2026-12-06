@@ -93,6 +93,9 @@
 {"rl": "Set 7 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-12.pdf","q":[
 {"i":61265,"s":"bio","f":"SA","qt":"bonus","n":4,"q":"Name four of the five structural characteristics shared by all Chordata at some point in their life cycle?","a":{"t":"DORSAL HOLLOW NERVE CORD","ac":["NOTOCHORD","GILL-SLITS","POST-ANAL TAIL","ENDOSTYLE","DORSAL NERVE CORD","TAIL"]},"pg":2,"x":"Question asks for four characteristics but the key gives only one"}
 ]},
+{"rl": "Set 8 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-8/Round-12-A.pdf","q":[
+{"i":62094,"s":"ess","f":"MC","qt":"tossup","n":23,"q":"Which of the following minerals are present in pelitic rocks, resulting from the metamorphism of aluminous sedimentary rocks such as shales and mudrocks?","a":{"t":"Sphalerite","l":"W"},"c":{"W":"Sphalerite","X":"Calcite","Y":"Quartz","Z":"Garnet"},"pg":12,"x":"Quartz and garnet are both common in pelitic rocks and sphalerite is not, so the key is wrong and two choices fit"}
+]},
 {"rl": "Set 1 · Round 13", "r": 13, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-1/round13.pdf","q":[
 {"i":56608,"s":"bio","f":"MC","qt":"bonus","n":15,"q":"Which of the following is NOT true of the most common form of DNA:","a":{"t":"each strand has a 3-prime phosphate and a 5-prime hydroxyl at opposite ends","l":"Z"},"c":{"W":"it is a right-handed helix","X":"it has 3.4 nanometers between each successive nucleotide base of the same strand","Y":"the strands are considered anti-parallel","Z":"each strand has a 3-prime phosphate and a 5-prime hydroxyl at opposite ends"},"pg":8,"x":"Both X (3.4 nm is the helical pitch; base spacing is 0.34 nm) and Z (3-prime hydroxyl and 5-prime phosphate is correct) are false"}
 ]},

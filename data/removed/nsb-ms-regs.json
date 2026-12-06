@@ -1,4 +1,7 @@
 [
+{"rl": "Set 1 · Round 1", "r": 1, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round01.pdf","q":[
+{"i":74720,"s":"ess","f":"MC","qt":"bonus","n":18,"q":"Which of the following clouds has little vertical development:","a":{"t":"cirrus","l":"Y"},"c":{"W":"altostratus","X":"altocumulus","Y":"cirrus","Z":"nimbostratus"},"pg":9,"x":"Altostratus, altocumulus and cirrus all have little vertical development, so more than one choice fits"}
+]},
 {"rl": "Set 4 · Round 1", "r": 1, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round1.pdf","q":[
 {"i":76653,"s":"bio","f":"SA","qt":"tossup","n":8,"q":"In a symbiotic relationship, what is the minimum number of organisms that benefits from the relationship?","a":{"t":"0"},"pg":4,"x":"In every symbiotic relationship (mutualism, commensalism, parasitism) at least one partner benefits"},
 {"i":125588,"qt":"bonus","n":15,"s":"math","f":"SA","q":"Providing your answer as a decimal to the nearest tenth, evaluate x x 5 3 6 − + for x = 6.","a":{"t":"1.3"},"x":"Unreadable after conversion"}
@@ -18,6 +21,9 @@
 ]},
 {"rl": "Set 1 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round03.pdf","q":[
 {"i":74804,"s":"energy","f":"SA","qt":"bonus","n":13,"q":"What state in the U.S. has the largest continuous system of mangroves in the world?","a":{"t":"FLORIDA"},"pg":7,"x":"Not science (place-name geography or minor history)"}
+]},
+{"rl": "Set 2 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-2/sample_questions_r3.pdf","q":[
+{"i":75594,"s":"ess","f":"MC","qt":"tossup","n":9,"q":"When, in the geological time scale, did dinosaurs roam the Earth in large numbers:","a":{"t":"Jurassic","l":"W"},"c":{"W":"Jurassic","X":"Triassic","Y":"Cretaceous","Z":"Tertiary"},"pg":5,"x":"Dinosaurs were abundant in both the Jurassic and the Cretaceous, so two choices fit"}
 ]},
 {"rl": "Set 5 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round3.pdf","q":[
 {"i":77582,"s":"energy","f":"MC","qt":"bonus","n":19,"q":"According to the Energy Information Administration, as of 2009, approximately what percentage of U.S. crude oil production took place in the Gulf of Mexico?","a":{"t":"30%","l":"X"},"c":{"W":"15%","X":"30%","Y":"45%","Z":"60%"},"pg":10,"x":"Dated: the answer has changed or may change"}
@@ -61,10 +67,14 @@
 {"i":123513,"qt":"bonus","n":10,"s":"math","f":"SA","q":"Find the solution set of the following inequality: (–x + 3)/4 > –2/3","a":{"t":"x < 17/3"},"x":"Also asked in CSUB, where it is played (question 95019)"}
 ]},
 {"rl": "Set 5 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round8.pdf","q":[
+{"i":77807,"s":"ess","f":"MC","qt":"tossup","n":9,"q":"Sediment with a diameter between 2 millimeters and 4 millimeters would be classified as which of the following?","a":{"t":"Medium sand","l":"Y"},"c":{"W":"Silt","X":"Coarse sand","Y":"Medium sand","Z":"Cobble"},"pg":5,"x":"2-4 mm is granule or pebble size, not medium sand (0.25-0.5 mm), so no choice is correct"},
 {"i":77821,"s":"phys","f":"SA","qt":"bonus","n":16,"q":"In a second-class lever, where is the fulcrum located: 1) between the input and the output forces; 2) closer to the output force than the input force; or 3) closer to the input force than the output force?","a":{"t":"CLOSER TO THE OUTPUT FORCE THAN THE INPUT FORCE","ac":["2"]},"pg":8,"x":"The answer is an explanation, not a short answer"}
 ]},
 {"rl": "Set 8 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-8-A.pdf","q":[
 {"i":80093,"s":"bio","f":"MC","qt":"bonus","n":5,"q":"Which of the following would be an example of a mycorrhizal symbiosis?","a":{"t":"The bacterium Rhizobium infecting the roots of a peanut plant","l":"X"},"c":{"W":"A parasitic wasp laying eggs on a caterpillar","X":"The bacterium Rhizobium infecting the roots of a peanut plant","Y":"Ants living in Acacia thorns and protecting the host plant","Z":"Ants that harvest honeydew from aphids feeding on plants"},"pg":3,"x":"No choice is mycorrhizal; Rhizobium nodules are bacterial, not fungal root symbiosis."}
+]},
+{"rl": "Set 9 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-9/RegionalMS_8A.pdf","q":[
+{"i":80846,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"During which of the following situations will sundogs be visible?","a":{"t":"Solar eclipse","l":"W"},"c":{"W":"Solar eclipse","X":"Lunar eclipse","Y":"Full moon","Z":"Aphelion"},"pg":2,"x":"Sundogs need the Sun in view, so both solar eclipse and aphelion could be right"}
 ]},
 {"rl": "Set 11 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-set-11/MS_9A.pdf","q":[
 {"i":82426,"s":"energy","f":"MC","qt":"bonus","n":7,"q":"According to the US Energy Information Administration, in cents per kilowatt-hour, which of the following is closest to the average cost of electricity for an American household in 2014?","a":{"t":"12","l":"Y"},"c":{"W":"2","X":"6","Y":"12","Z":"16"},"pg":4,"x":"Dated: the answer has changed or may change"}
@@ -81,7 +91,11 @@
 {"rl": "Set 7 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-7/MS_Round-9.pdf","q":[
 {"i":79441,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"How will the rate of movement of wind-driven sea ice with an uneven surface compare to the rate of movement of wind-driven sea ice with an even surface?","a":{"t":"SEA ICE WITH AN UNEVEN SURFACE WILL MOVE FASTER"},"pg":3,"x":"The answer is an explanation, not a short answer"}
 ]},
+{"rl": "Set 8 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-9-A.pdf","q":[
+{"i":80162,"s":"ess","f":"SA","qt":"bonus","n":17,"q":"Rank the following mountain chains from shortest to longest: Andes, Himalayas, Trans-Arctic, Urals.","a":{"t":"URALS, TRANS-ARCTIC, HIMALAYAS, ANDES"},"pg":9,"x":"No chain called Trans-Arctic exists and the Urals and Himalayas are about equal in length, so the order is not reliable"}
+]},
 {"rl": "Set 1 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round10.pdf","q":[
+{"i":75133,"s":"ess","f":"MC","qt":"tossup","n":15,"q":"During which of the following months will the Sun rise exactly in the east to an observer at mid-northern latitudes:","a":{"t":"March","l":"X"},"c":{"W":"December","X":"March","Y":"June","Z":"September"},"pg":8,"x":"The Sun rises due east in both March and September, so two choices are correct"},
 {"i":125570,"qt":"bonus","n":25,"s":"math","f":"SA","q":"Find the following product and give your answer to the first decimal place: 2 5 3 3 5","a":{"t":"0.6"},"x":"Unreadable after conversion"}
 ]},
 {"rl": "Set 3 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-10C-MS.pdf","q":[
@@ -90,6 +104,9 @@
 {"rl": "Set 4 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round10.pdf","q":[
 {"i":77093,"s":"chem","f":"MC","qt":"bonus","n":11,"q":"The secret to the prevention of oxidation is to provide a layer of protection between the exposed material and the air. Which of the following is NOT an example of a process used to prevent oxidation?","a":{"t":"Anodizing aluminum","l":"W"},"c":{"W":"Anodizing aluminum","X":"Waxing a car","Y":"Putting lemon juice on exposed fruit","Z":"Spraying paint on metal objects"},"pg":6,"x":"Anodizing builds a protective oxide layer on aluminum so it does prevent corrosion; no choice is clearly the one that is not an example"},
 {"i":77104,"s":"bio","f":"SA","qt":"tossup","n":17,"q":"The dinosaur known as a Brontosaurus since 1879 is correctly referred to by what name?","a":{"t":"APATOSAURUS"},"pg":9,"x":"Brontosaurus was restored as a valid genus in 2015, so the key is out of date."}
+]},
+{"rl": "Set 8 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-10-A.pdf","q":[
+{"i":80202,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"What kind of tide should be expected on June 10 if the last full moon was May 21?","a":{"t":"SPRING TIDE"},"pg":7,"x":"New moon is about June 5, so June 10 is near first quarter and tides are neap"}
 ]},
 {"rl": "Set 9 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-9/RegionalMS_10A.pdf","q":[
 {"i":80963,"s":"energy","f":"SA","qt":"tossup","n":19,"q":"As of 2020, what state generated the most solar power in the United States?","a":{"t":"CALIFORNIA"},"pg":10,"x":"Dated: the answer has changed or may change"}
@@ -112,7 +129,8 @@
 {"i":123515,"qt":"tossup","n":21,"s":"math","f":"SA","q":"Order the following 4 terms from largest to smallest: 1) 10^(11 × 12 × 13) 2) 11^(10 × 12 × 13) 3) 12^(10 × 11 × 13) 4) 13^(10 × 11 × 12)","a":{"t":"1,2,3,4"},"x":"Also asked in WSBT, where it is played (question 30967)"}
 ]},
 {"rl": "Set 4 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round12.pdf","q":[
-{"i":77174,"s":"bio","f":"SA","qt":"bonus","n":3,"q":"Kohlrabi, asparagus, cauliflower, and broccoli are all edible examples of which part of the plant?","a":{"t":"STEM"},"pg":2,"x":"Cauliflower and broccoli are flower clusters while kohlrabi and asparagus are stems, so there is no single plant part."}
+{"i":77174,"s":"bio","f":"SA","qt":"bonus","n":3,"q":"Kohlrabi, asparagus, cauliflower, and broccoli are all edible examples of which part of the plant?","a":{"t":"STEM"},"pg":2,"x":"Cauliflower and broccoli are flower clusters while kohlrabi and asparagus are stems, so there is no single plant part."},
+{"i":77177,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"What is the only ice sheet that does not affect sea level change?","a":{"t":"ANTARCTIC ICE SHEET"},"pg":3,"x":"The Antarctic ice sheet sits on land and strongly affects sea level; floating Arctic sea ice does not"}
 ]},
 {"rl": "Set 8 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-12-A.pdf","q":[
 {"i":80266,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Which of the following species thrives in a mangrove?","a":{"t":"Alligators","l":"Z"},"c":{"W":"Blue crabs","X":"Sea turtles","Y":"Sea horses","Z":"Alligators"},"pg":1,"x":"Seahorses (and blue crabs) also live in mangroves, so more than one choice is correct."}
@@ -166,6 +184,7 @@
 {"i":80527,"s":"bio","f":"MC","qt":"tossup","n":19,"q":"Which of the following is the difference between a viroid and a virus?","a":{"t":"Viroids do not contain a protein coat; viruses do","l":"W"},"c":{"W":"Viroids do not contain a protein coat; viruses do","X":"Viroids only contain RNA; viruses also contain protein","Y":"Viroids only contain DNA; viruses also contain protein","Z":"Viroids contain DNA; viruses do not"},"pg":10,"x":"Both W and X are true: viroids are naked RNA with no protein coat."}
 ]},
 {"rl": "Set 1 · Round 18", "r": 18, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round18.pdf","q":[
+{"i":75484,"s":"ess","f":"SA","qt":"tossup","n":6,"q":"Rounding your answer to the first decimal place, if at its closest approach to the Earth, a satellite in a circular orbit about the Sun is 0.3 astronomical units from Earth, how many astronomical units is the satellite from the Sun?","a":{"t":"0.7"},"pg":3,"x":"Closest approach of 0.3 AU fits an orbit of 0.7 AU or 1.3 AU, so there is no single answer"},
 {"i":125578,"qt":"tossup","n":25,"s":"phys","f":"SA","q":"If the half-life of a given isotope is 7 days, what fraction of the original isotope will be left after 14 days?","a":{"t":""},"x":"No answer in the packet"}
 ]}
 ]
