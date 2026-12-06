@@ -15554,3 +15554,651 @@
 62173|rj|3, 2, 1
 62173|rj|1, 3, 2
 61295|a|ONE; TWO; TWO
+63104|a|1, 3
+63449|q|["formally polyhydroxy ketones","formally polyhydroxy aldehydes or ketones"]
+62775|ac|-3.0 x 10^2
+62826|ac|base hydrolysis
+62921|ac|B2+, B2, B2-
+62980|ac|poly(vinyl chloride)
+63109|ac|fats and oils
+63118|ac|UO2
+63142|ac|alpha emission
+63220|ac|25 C
+63283|ac|ultraviolet light
+63302|ac|methyl alcohol
+63449|ac|saccharides
+63471|ac|amino group
+63486|ac|carbon tetrachloride
+63547|ac|hydrogen sulphide
+63572|ac|black phosphorous
+63724|ac|oxide, chloride, bromide
+63725|ac|PTC
+63753|ac|glycerine
+63753|ac|crude glycerol
+63760|ac|trigonal pyramid
+63775|ac|back bonding
+63781|ac|trigonal pyramid
+63805|ac|x8
+63805|ac|8 times
+63856|ac|doubled
+63856|ac|twice
+63856|ac|x2
+63878|ac|simple cubic, body-centered cubic, hexagonal close-packed
+63879|ac|saytzeff rule
+63958|ac|black phosphorous
+64000|ac|sigma and pi
+64001|ac|sp3, sp3d2, sp2
+64001|ac|1 sp3, 2 sp3d2, 3 sp2
+64061|ac|sigma*
+64061|ac|sigma star
+64061|ac|sigma antibonding orbital
+64137|ac|s^-1
+64137|ac|1/s
+64137|ac|per second
+64177|ac|red phosphorous
+64193|ac|isosbestic
+64193|ac|isosbestic wavelength
+64195|ac|configurational entropy
+64330|rm|All four statements are true for hydrogen (energy depends on n only), so no choice is NOT true
+64431|a|1 AND 2
+64462|a|W
+64522|rm|Equimolar mixing with K=1e-9 gives x/c about 3e-5, one in 10^4.5, not 10^9
+64587|rm|All four statements are true of early versus late transition metals, so none is NOT true
+64986|a|1, 2, 3
+65054|a|X
+65235|rm|Crystallization lowers entropy, so no choice (all say entropy gained or enthalpy gained) is correct
+64246|ac|2^5
+64294|ac|3c-2e bond
+64294|ac|3c2e
+64351|ac|hund's rule of maximum multiplicity
+64388|ac|1 only
+64388|ac|t-butyl lithium
+64388|ac|tert-butyllithium
+64397|ac|aufbau rule
+64397|ac|building-up principle
+64411|ac|H+
+64411|ac|hydrogen ions
+64415|ac|nitrogen oxides
+64476|ac|hydronium ion
+64594|ac|olefin
+64598|ac|platinum catalyst
+64637|ac|3 only
+64638|ac|wittig olefination
+64699|ac|lead sulphate
+64714|ac|change in internal energy
+64714|ac|delta U
+64760|ac|trigonal bipyramid
+64787|ac|p, m, o
+64815|ac|carbon-13
+64837|ac|caesium
+64881|ac|2^-6
+64892|ac|fourth order
+64892|ac|4th order
+64908|ac|+1
+64908|ac|I
+64942|ac|azeotropic mixture
+64953|ac|0.56 m
+64953|ac|0.56 molal
+64966|ac|carbonyl group
+64966|ac|C=O
+64995|ac|ammonium and chloride ions
+64995|ac|NH4+ and Cl-
+65010|ac|gibbs energy
+65043|ac|gauche conformation
+65043|ac|gauche conformer
+65114|ac|NiMH
+65120|ac|unchanged
+65121|ac|C-H, S-H, C-S
+65182|ac|trigonal bipyramid
+65196|ac|caustic soda
+65254|ac|tetracarbonylnickel(0)
+65261|ac|H-H, H-CH3, CH3-CH3
+65310|ac|sigma and pi bonds
+65353|ac|cyano
+65497|ac|sodium chlorate(I)
+65499|ac|101 C
+65542|ac|C=O
+64431|rj|1 only
+66092|a|ALL
+66161|rm|NO2 written N2O, and adding nitrogen to the piston cylinder also shifts the equilibrium
+66186|a|TRIGONAL BIPYRAMIDAL AND SQUARE PYRAMIDAL
+65568|ac|porous barrier
+65630|ac|hydrogen electrode
+65630|ac|normal hydrogen electrode
+65644|ac|hydrogen bonds
+65644|ac|h-bonding
+65675|ac|-1
+65698|ac|CH2=CH2
+65699|ac|2^6
+65706|ac|water electrolysis
+65706|ac|electrolysis of water
+65734|ac|ammonium ion
+65735|ac|HCHO
+65735|ac|CH2O
+65751|ac|methyl alcohol
+65769|ac|silicon, phosphorus, chlorine
+65769|ac|Si, P, Cl
+65776|ac|dinitrogen tetraoxide
+65793|ac|molecular crystal
+65825|ac|C2H5Br
+65825|ac|1-bromoethane
+65955|ac|benzene and 1,3-butadiene
+65973|ac|perovskite structure
+66027|ac|TFE
+66027|ac|tetrafluoroethene
+66053|ac|2-bromopropane
+66073|ac|oxalate and ethylenediamine
+66172|ac|supercritical state
+66230|ac|olefin
+66231|ac|pH and electrode potential
+66234|ac|cd
+66235|ac|allotropic
+66256|ac|avogadro's hypothesis
+66257|ac|2s and 2p orbitals
+66270|ac|ortho position
+66270|ac|o-
+66291|ac|london dispersion forces
+66346|ac|homogenous
+66347|ac|two molecules
+66364|ac|carbon tetrachloride
+66364|ac|CCl4
+66407|ac|27 c
+66439|ac|both +
+66445|ac|dehydrogenation reaction
+66458|ac|lattice enthalpy
+66458|ac|lattice dissociation energy
+66466|ac|amontons' law
+66467|ac|alkene and cycloalkane
+66482|ac|cal
+66505|ac|2,2-dimethyldodecane
+66555|ac|barium sulfate, barium hydroxide, magnesium sulfate
+66557|ac|3 carbon atoms
+66589|ac|87.8 f
+66616|ac|unsaturated hydrocarbon
+66616|ac|unsaturated hydrocarbons
+66669|ac|sqrt(8)
+66674|ac|4 electrons
+66677|ac|antimony(V)
+66701|ac|hess's law of constant heat summation
+66741|ac|le chatelier's law
+66762|ac|sodium bromide, sodium chloride, magnesium fluoride
+66773|ac|2x
+66797|ac|combination
+66797|ac|combination reaction
+66805|ac|activation barrier
+66805|ac|Ea
+66823|ac|carbon rod
+66849|ac|geometrical isomers
+66849|ac|geometric isomerism
+66929|ac|transition state complex
+66930|ac|CsCl, NaCl, MgO
+66965|ac|body-centred cubic
+66976|ac|one ninth
+67023|ac|Keq
+67023|ac|Q equals K
+67009|rj|2 and 0
+67550|a|2, 1, 3
+67343|rm|KCl (-436.5 kJ/mol) is slightly more exothermic than RbCl (-435.4 kJ/mol); other pairs are much less
+67047|ac|exclusion principle
+67047|ac|pauli principle
+67053|ac|clausius clapeyron equation
+67053|ac|clausius-clapeyron equation
+67091|ac|activation barrier
+67091|ac|Ea
+67092|ac|hydrogen sulfide and fluoromethane
+67103|ac|the 2p subshell
+67129|ac|one sixteenth
+67129|ac|1:16
+67141|ac|-273 c
+67161|ac|disphenoidal
+67178|ac|graphene sheets
+67185|ac|markovnikov's law
+67207|ac|ethan-1-ol
+67220|ac|silicon dioxide
+67246|ac|diamond cubic structure
+67246|ac|diamond lattice
+67254|ac|Co(NH3)6 3+
+67266|ac|CH3CH2NH2
+67266|ac|C2H5NH2
+67275|ac|activation barrier
+67275|ac|Ea
+67275|ac|activation free energy
+67310|ac|-E/R
+67310|ac|-Ea/R
+67321|ac|hexadentate ligand
+67333|ac|planar triangular
+67334|ac|hexane-1,6-dicarboxylic acid, nitrobenzene, toluene
+67334|ac|octanedioic acid, nitrobenzene, toluene
+67377|ac|nitrate ion
+67458|ac|first ionization energy
+67458|ac|ionisation energy
+67525|ac|racemisation
+67537|ac|hydration shell
+67537|ac|solvation sphere
+67571|ac|spectators
+67594|ac|2.96e4
+67613|ac|coordinate covalent
+67613|ac|dative covalent
+67629|ac|-1
+67629|ac|minus one
+67645|ac|smectic phase
+67645|ac|smectic liquid crystal
+67699|ac|racemic modification
+67712|ac|hess's law of heat summation
+67723|ac|hund's rule of maximum multiplicity
+67769|ac|second power
+67771|ac|-2
+67771|ac|minus two
+67852|ac|C60
+67871|ac|aldehyde or ketone
+67881|ac|4-bromotoluene
+67881|ac|para-bromotoluene
+72428|ac|-273 c
+72431|ac|helium(I) cation
+72483|ac|pi orbital
+72483|ac|pi bonding orbital
+72483|ac|pi molecular orbital
+72484|ac|amphiprotic substance
+72503|ac|endothermic reaction
+72542|ac|reduction reaction
+72575|ac|chemical equilibrium
+72575|ac|equilibrium state
+72583|ac|caesium fluoride
+72588|ac|non-crystalline
+72588|ac|amorphous metal
+72624|ac|neutralization reaction
+72624|ac|acid-base neutralization
+72624|ac|neutralisation
+72647|ac|lithium, copper, cesium
+72647|ac|Li, Cu, Cs
+72651|ac|hydrogen atoms
+72660|ac|carboxylate group
+72660|ac|carboxylic acid group
+72758|ac|nitrogen atom
+72768|ac|barium-141
+72812|ac|0.014 mmol
+72869|ac|dihydrogen monoxide
+72942|ac|oxygen atoms
+72980|ac|eighty
+73035|ac|ethanoic acid
+73035|ac|HC2H3O2
+73048|ac|raw natural gas
+73048|ac|natural gas mixture
+73053|ac|non-crystalline
+73053|ac|amorphous solid
+73057|ac|reaction
+73088|ac|CH3
+75237|rm|Cold concentrated sulfuric acid passivates aluminum and hot concentrated acid gives sulfur dioxide, so hydrogen is not the product
+75408|rm|Both 1 atmosphere with 273 K (STP) and 1 atmosphere with 25 C (SATP) are standard conditions, so the pair is not unique
+75704|a|X
+75944|a|TOMATO JUICE, MILK, PURE WATER, HOUSEHOLD LIQUID AMMONIA
+73338|ac|tandem ms
+73338|ac|tandem mass spec
+73350|ac|m^3
+73350|ac|m3
+73411|ac|gibbs energy
+73419|ac|Ea
+73471|ac|negative catalyst
+74771|ac|protons
+74771|ac|proton
+74858|ac|valence electrons
+75084|ac|absolute temperature
+75084|ac|kelvin temperature
+75332|ac|heating
+76048|ac|steam
+76048|ac|water vapor
+77093|rm|Anodizing builds a protective oxide layer on aluminum so it does prevent corrosion; no choice is clearly the one that is not an example
+76630|ac|bromomethane
+76630|ac|methyl bromide
+76698|ac|group 7A
+76782|ac|diprotic acid
+76811|ac|increases
+76811|ac|goes up
+76811|ac|it increases
+76823|ac|hexagon
+76888|ac|acidity
+76888|ac|hydrogen ion concentration
+76888|ac|H+ concentration
+76889|ac|0-14
+76940|ac|thermal energy
+77012|ac|adhesive forces
+77045|ac|14 amu
+77045|ac|14 u
+77113|ac|760 mmHg
+77149|ac|decreases
+77149|ac|goes down
+77149|ac|it gets smaller
+77357|ac|+II
+77421|ac|lone pair
+77439|ac|burning
+77447|ac|hydrogen bonding
+77447|ac|H-bonds
+77488|ac|limiting reactant
+77561|ac|+VI
+77639|ac|decreases
+77639|ac|goes down
+77716|ac|transition elements
+77729|ac|potential difference
+77729|ac|cell potential
+77729|ac|emf
+77777|ac|brittle, dull, insulator
+77777|ac|brittle, dull, nonconducting
+77789|ac|NH4NO3
+77804|ac|Rf-267
+77992|ac|copper(II)
+77992|ac|copper ii
+78028|ac|dispersion forces
+78095|ac|decreases
+78095|ac|goes down
+78096|ac|+IV
+78116|ac|hydrogen phthalate ion
+81112|q|["a carbon cathode","a carbon anode"]
+78909|ac|pauli
+78957|ac|hso4-
+78957|ac|bisulfate ion
+78968|ac|helium gas
+78983|ac|1:1
+78983|ac|equal
+79163|ac|co2 = 3, h2o = 4
+79267|ac|hydrogen fuel cells
+79373|ac|20 c
+79467|ac|sis2, h2s, ph3
+79678|ac|acid-base titration
+79748|ac|c-12 and c-14
+79748|ac|12c and 14c
+79833|ac|6 each
+79940|ac|endothermic reaction
+80208|ac|ionic bonding
+80208|ac|ionic bond
+80213|ac|li-ion
+80232|ac|hydrogen bond
+80232|ac|hydrogen bonding
+80232|ac|hydrogen bonds
+80237|ac|alkali
+80237|ac|group 1
+80325|ac|ph
+80325|ac|acidity or basicity
+80325|ac|acid/base
+80348|ac|cation, neutral, anion
+80348|ac|cation, atom, anion
+80352|ac|h2, co
+80352|ac|co, co2
+80352|ac|hydrogen, carbon dioxide
+80367|ac|seawater, blood, vinegar, battery acid
+80434|ac|5 yr
+80555|ac|burning
+80577|ac|it increases
+80577|ac|increases
+80577|ac|rises
+80591|ac|latent heat of fusion
+80591|ac|heat of melting
+80713|ac|two lone pairs
+80744|ac|none
+80769|ac|ethyl alcohol
+80769|ac|etoh
+80786|ac|triple bond
+80845|ac|2h
+80845|ac|d
+80848|ac|2al + 6hcl -> 2alcl3 + 3h2
+80848|ac|2, 6, 2, 3
+80870|ac|desublimation
+80874|ac|lead compounds
+80894|ac|beta
+80894|ac|beta ray
+80894|ac|beta minus
+80910|ac|22.4 l/mol
+80922|ac|buret
+80972|ac|primary amine
+81013|ac|1.2e24 and 2.4e24
+81013|ac|1.2 x 10^24, 2.4 x 10^24
+81025|ac|aluminium oxide
+81028|ac|agcl
+81057|ac|octane number
+81057|ac|octane scale
+81078|ac|dispersion forces
+81078|ac|london forces
+81090|ac|lanthanoids
+81112|ac|li-ion
+81131|ac|bicarbonate and hydronium
+81131|ac|hco3- and h+
+81131|ac|hydrogen carbonate and hydronium
+81155|ac|e/m
+81155|ac|charge/mass
+81162|ac|pauli
+81205|ac|none
+81206|ac|valence electrons
+81234|ac|cetane rating
+81271|ac|aluminium
+79194|rj|7 and 6
+83315|ac|group 1
+81398|ac|first ionization energy
+81398|ac|ionization potential
+81398|ac|ie
+81436|ac|metallurgical coke
+81453|ac|supersaturated solution
+81467|ac|no and no2
+81519|ac|sulphur
+81564|ac|ethyl alcohol
+81564|ac|bioethanol
+81604|ac|endothermic reaction
+81690|ac|moisture
+81703|ac|exothermic reaction
+81711|ac|flash point temperature
+81742|ac|anode
+81806|ac|temp
+81824|ac|health, flammability, instability, special
+81886|ac|chemical kinetics
+81886|ac|reaction kinetics
+81906|ac|methyl substituent
+81908|ac|bond dissociation enthalpy
+81908|ac|bde
+81953|ac|catabolic reactions
+82013|ac|enthalpy of vaporization
+82013|ac|latent heat of vaporization
+82046|ac|allotropic forms
+82047|ac|hund's rule of maximum multiplicity
+82080|ac|beta-minus
+82195|ac|n-14, c-14, o-18
+82209|ac|helium-4
+82209|ac|helium 4
+82221|ac|3 half-lives
+82325|ac|bicarbonate of soda
+82422|ac|bromine-81
+82422|ac|br-81
+82452|ac|burning
+82478|ac|zinc and manganese dioxide
+82478|ac|zn and mno2
+82478|ac|anode: zinc; cathode: manganese dioxide
+82510|ac|7 neutrons
+82557|ac|bituminous coal
+82562|ac|bonding molecular orbital
+82562|ac|bonding mo
+82565|ac|allotropy
+82591|ac|tetrahedron
+82599|ac|iron(ii) oxide
+82599|ac|iron ii oxide
+82599|ac|feo
+82653|ac|unshared pair
+82675|ac|statement 1
+82710|ac|she
+82732|ac|trigonal bipyramidal
+82752|ac|co
+82758|ac|two pairs
+82780|ac|methane gas
+82882|ac|metallic elements
+82892|ac|2 electrons
+82893|ac|statements 1 and 3
+82922|ac|e-
+82924|ac|colloidal dispersion
+82952|ac|desalinization
+82952|ac|water desalination
+82952|ac|desalting
+82969|ac|2.2 g/cm3
+82969|ac|2.2 g/cc
+82978|ac|fifty
+82983|ac|30 h
+82987|ac|lithium metal
+82996|ac|protons in the nucleus
+83069|ac|carbon dioxide gas
+83082|ac|exothermic reactions
+83131|ac|taking it to a higher altitude
+83170|ac|c and h
+83170|ac|h and c
+83214|ac|triprotic acid
+83236|ac|e-
+83253|ac|moisture
+83258|ac|ch3cooh
+83258|ac|acetic
+83267|ac|18 electrons
+83283|ac|activation energy barrier
+83283|ac|ea
+83347|ac|carbon dioxide gas
+83362|ac|inert gases
+83362|ac|group 8a
+83371|ac|acid-base indicators
+83371|ac|ph indicators
+83387|ac|2 electrons
+83387|ac|one pair
+83403|ac|lone pair
+83423|ac|none
+83458|ac|no2 group
+83466|ac|carbon monoxide gas
+83478|ac|oxygen gas
+83490|ac|sulphur
+83498|ac|acid-base neutralization
+83498|ac|neutralisation
+83512|ac|carbon dioxide gas
+81587|rj|ammonia
+81696|rj|0.1
+81696|rj|0.10
+84348|rm|One mole of glass has the largest heat capacity and N2 at constant volume the smallest, so the temperature rise increases glass, copper, nitrogen
+83575|ac|d subshell
+83593|ac|koh
+83692|ac|hydrogen bonding
+83714|ac|latent heat of fusion
+83720|ac|1.8 x 10^3
+83886|ac|co
+83974|ac|li-ion
+84010|ac|avogadro's hypothesis
+84068|ac|steam
+84079|ac|electrorefining
+84079|ac|electrolytic refining
+84109|ac|one million
+84144|ac|amorphous solid
+84166|ac|methyl alcohol
+84176|ac|spectators
+84208|ac|alkane, alkene
+84208|ac|alkane and alkene
+84226|ac|c-c, c-h, o-h
+84238|ac|2 and 2
+84238|ac|2, 2
+84245|ac|10 psi
+84337|ac|ea
+84337|ac|activation barrier
+84378|ac|24k
+84385|ac|oxidation reaction
+84385|ac|oxidization
+84412|ac|sulfuric
+84412|ac|sulphuric acid
+84456|ac|6.02 x 10^23
+84553|ac|radon-222
+85242|ac|tetrahedron
+85376|ac|none
+85514|ac|hard carbon
+85540|ac|exothermic reaction
+85569|ac|8 single and 0 double
+85704|ac|mol
+85719|ac|racemic modification
+85728|ac|law of constant heat summation
+88196|ac|halide salt
+88205|ac|contain and deliver
+88227|ac|mass number
+88228|ac|polar bond
+88240|ac|caesium
+88244|ac|190 mm hg
+88244|ac|190 mmhg
+88244|ac|190 torr
+88271|ac|24k
+88339|ac|sodium metal
+88452|ac|thermal tempering
+88520|ac|graham's law of effusion
+88540|ac|orthohydrogen and parahydrogen
+88571|ac|diamagnet
+88583|ac|ideal gas equation
+88583|ac|pv=nrt
+88583|ac|pv = nrt
+88619|ac|4 and 2
+88631|ac|lanthanoids
+84208|rj|alkene and alkane
+84501|rj|110
+88619|rj|period 2 and group 4
+88735|ac|hclo4, hcl, hno3, ch3cooh
+88751|ac|ch3ch2oh
+88767|ac|ethene
+88767|ac|c2h4
+88775|ac|silicon dioxide
+88775|ac|sio2
+88816|ac|lauric, myristic, palmitic
+88917|ac|.07 ppm
+88946|ac|radial node
+88946|ac|nodal sphere
+88955|ac|james dewar
+88995|ac|2092
+88995|ac|2092 j
+88995|ac|2.09 x 10^3 j
+89026|ac|oxygen solute, nitrogen solvent
+89042|ac|fischer esterification
+89042|ac|esterification reaction
+89069|ac|ethyl alcohol and carbon dioxide
+89121|ac|isoelectric pH
+89163|ac|radon-222
+89174|ac|beta-glucose
+89174|ac|d-glucose
+89200|ac|4 degrees celsius
+89200|ac|4 c
+89218|ac|group 18
+89218|ac|group 8a
+89306|ac|228 mmhg
+89306|ac|228 mm hg
+89338|ac|ch3(ch2)3ch3
+89338|ac|ch3-ch2-ch2-ch2-ch3
+89366|ac|strontium-90
+89366|ac|sr-90
+89387|ac|denaturing
+89404|ac|h2, n2, o2, f2, cl2
+89404|ac|hydrogen, nitrogen, oxygen, fluorine, chlorine
+89404|ac|hydrogen, nitrogen, oxygen, chlorine, bromine
+89434|ac|peptide linkages
+89434|ac|peptide
+89450|ac|33 g/eq
+89472|ac|3 h2
+89488|ac|white phosphorus
+89488|ac|yellow phosphorus
+89520|ac|soda-lime glass
+89520|ac|soda lime glass
+89546|ac|sodium borate
+89546|ac|sodium tetraborate
+89564|ac|trigonal planar geometry
+89564|ac|planar triangular
+89570|ac|mothball
+89634|ac|hcooh
+89672|ac|vulcanisation
+89672|ac|vulcanizing
+89672|ac|vulcanization of rubber
+89704|ac|2,4,6-trinitrotoluene
+89719|ac|alkyl
+89719|ac|alkyl substituent
+89763|ac|extractive metallurgy
+90535|ac|marie sklodowska curie
+90535|ac|madame curie
+90538|ac|dmitri ivanovich mendeleev
+90538|ac|mendeleyev
+90538|ac|dimitri mendeleev
+90545|ac|burnt lime
+90545|ac|unslaked lime
+90548|ac|sir james chadwick
+90551|ac|sterling silver
+90596|ac|sulphur
+90615|ac|werner heisenberg
+90622|ac|aluminium
+88816|rj|palmitic acid, myristic acid, lauric acid

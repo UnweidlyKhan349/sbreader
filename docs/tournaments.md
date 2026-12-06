@@ -78,10 +78,10 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | NCB 2026 | 284 |  | hs |
 | NESB | 990 |  | hs |
 | NNHS Rounds 2020-21 | 776 |  | hs |
-| NSB MS Regs | 11,469 |  | ms |
+| NSB MS Regs | 11,465 |  | ms |
 | NSB Nationals 2005 | 788 |  | hs |
 | NSB Regionals 2002 Set B | 835 |  | hs |
-| NSB Regs | 12,007 |  | hs |
+| NSB Regs | 12,001 |  | hs |
 | NSBA1 | 716 | 31 | hs |
 | NSBA2 | 314 |  | hs |
 | NSBA4 | 480 |  | hs |
@@ -119,4 +119,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 370 | 5 | hs |
 | WSBT | 454 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (115)** | **107,615** | **601** | |
+| **Total (115)** | **107,605** | **601** | |

@@ -2,7 +2,7 @@
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3551","q":[
 {"i":89025,"s":"chem","f":"MC","qt":"tossup","n":1,"q":"Which one of the following statements is true about the neutralization of an acid by a base:","c":{"W":"the pH decreases when the base is added to the acid","X":"a salt and water are end products","Y":"gas is an end product","Z":"organic compounds are end products"},"a":{"t":"a salt and water are end products","l":"X"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3551","q":[
-{"i":89026,"s":"chem","f":"SA","qt":"bonus","n":1,"q":"4.0 liters of oxygen are mixed with 8.0 liters of nitrogen. Identify the solute and solvent in this mixture:","a":{"t":"OXYGEN IS THE SOLUTE; NITROGEN IS THE SOLVENT"}}]},
+{"i":89026,"s":"chem","f":"SA","qt":"bonus","n":1,"q":"4.0 liters of oxygen are mixed with 8.0 liters of nitrogen. Identify the solute and solvent in this mixture:","a":{"t":"OXYGEN IS THE SOLUTE; NITROGEN IS THE SOLVENT","ac":["oxygen solute, nitrogen solvent"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3552","q":[
 {"i":89027,"s":"phys","f":"MC","qt":"tossup","n":2,"q":"Scientists at Brookhaven National Laboratory invented the forerunner of the PET, which was subsequently found to be well-suited for wide use in institutions around the world for which of the following:","c":{"W":"metabolic studies and clinical tests","X":"deep sea drilling","Y":"nuclear spallation","Z":"deep space studies"},"a":{"t":"metabolic studies and clinical tests","l":"W"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3552","q":[
@@ -34,7 +34,7 @@
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3559","q":[
 {"i":89041,"s":"chem","f":"MC","qt":"tossup","n":9,"q":"The property of water which permits an insect to “walk” on water is:","c":{"W":"viscosity","X":"surface tension","Y":"tensile strength","Z":"turgor pressure"},"a":{"t":"surface tension","l":"X"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3559","q":[
-{"i":89042,"s":"chem","f":"SA","qt":"bonus","n":9,"q":"The reaction of an acid with an alcohol to form an ester and water is called:","a":{"t":"ESTERIFICATION"}}]},
+{"i":89042,"s":"chem","f":"SA","qt":"bonus","n":9,"q":"The reaction of an acid with an alcohol to form an ester and water is called:","a":{"t":"ESTERIFICATION","ac":["fischer esterification","esterification reaction"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3560","q":[
 {"i":89043,"s":"phys","f":"SA","qt":"tossup","n":10,"q":"What secondary color of light is produced by mixing the primary colors of red and blue?","a":{"t":"MAGENTA"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3560","q":[
@@ -88,7 +88,7 @@
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3573","q":[
 {"i":89068,"s":"chem","f":"MC","qt":"tossup","n":23,"q":"In the chemistry lab, for safety reasons, when a concentrated acid is mixed with water:","c":{"W":"the water is always added to the acid","X":"the acid is always added to the water","Y":"these can only be mixed at cold temperatures","Z":"these can never be mixed"},"a":{"t":"the acid is always added to the water","l":"X"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3573","q":[
-{"i":89069,"s":"chem","f":"SA","qt":"bonus","n":23,"q":"What are the two most common end-products of alcoholic fermentation?","a":{"t":"ETHANOL AND CARBON DIOXIDE","ac":["ALCOHOL AND CARBON DIOXIDE","C2H5OH AND CO2"]}}]},
+{"i":89069,"s":"chem","f":"SA","qt":"bonus","n":23,"q":"What are the two most common end-products of alcoholic fermentation?","a":{"t":"ETHANOL AND CARBON DIOXIDE","ac":["ALCOHOL AND CARBON DIOXIDE","C2H5OH AND CO2","ethyl alcohol and carbon dioxide"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3574","q":[
 {"i":89070,"s":"phys","f":"MC","qt":"tossup","n":24,"q":"When a person whirls a rock on the end of a string and maintains it in uniform circular motion, the force exerted on the rock is most accurately referred to as:","c":{"W":"centrifugal","X":"centripetal","Y":"rotational","Z":"center fleeing"},"a":{"t":"centripetal","l":"X"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3574","q":[
@@ -192,7 +192,7 @@
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3600","q":[
 {"i":89120,"s":"chem","f":"MC","qt":"tossup","n":25,"q":"The wavelength of yellow light is 600 nanometers. What is the wavelength in centimeters:","c":{"W":"6.0 × 10^-9","X":"6.0 × 10^-7","Y":"6.0 × 10^-5","Z":"6.0 × 10^-2"},"a":{"t":"6.0 × 10^-5","l":"Y"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3600","q":[
-{"i":89121,"s":"chem","f":"SA","qt":"bonus","n":25,"q":"What is the term for the pH at which an amino acid or protein becomes electrically neutral?","a":{"t":"ISOELECTRIC POINT"}}]},
+{"i":89121,"s":"chem","f":"SA","qt":"bonus","n":25,"q":"What is the term for the pH at which an amino acid or protein becomes electrically neutral?","a":{"t":"ISOELECTRIC POINT","ac":["isoelectric pH"]}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3601","q":[
 {"i":89122,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Sound frequencies below 16 Hertz are usually referred to by scientists as:","a":{"t":"INFRASONIC"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3602","q":[
@@ -276,7 +276,7 @@
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3621","q":[
 {"i":89162,"s":"ess","f":"SA","qt":"bonus","n":21,"q":"Which equinox marks the moment when fall begins in the Northern Hemisphere?","a":{"t":"AUTUMNAL EQUINOX"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3622","q":[
-{"i":89163,"s":"chem","f":"SA","qt":"tossup","n":22,"q":"The presence of what radioactive gas in houses poses a health risk for cancer of the lungs and may account for as high as 10% of lung cancer deaths in the USA.","a":{"t":"RADON"}}]},
+{"i":89163,"s":"chem","f":"SA","qt":"tossup","n":22,"q":"The presence of what radioactive gas in houses poses a health risk for cancer of the lungs and may account for as high as 10% of lung cancer deaths in the USA.","a":{"t":"RADON","ac":["radon-222"]}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3622","q":[
 {"i":89164,"s":"chem","f":"SA","qt":"bonus","n":22,"q":"What is the substance fresh coal becomes after heat has driven off all the elements that give off smoke and yellow flames, and the remaining substance then yields only a blue flame:","a":{"t":"COKE"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3623","q":[
@@ -298,7 +298,7 @@
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3627","q":[
 {"i":89173,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"Fish in an aquarium require oxygen to live, which is usually done by pumping air into the fish tank using a mechanical pump. If all other things remain constant, the most effective transfer of oxygen to water comes from:","c":{"W":"small bubbles of air","X":"large bubbles of air","Y":"bubbling of cold air","Z":"slow bubbling of air"},"a":{"t":"small bubbles of air","l":"W"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3627","q":[
-{"i":89174,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"Cellulose is a polymer of repeating units of what molecule?","a":{"t":"GLUCOSE"}}]},
+{"i":89174,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"Cellulose is a polymer of repeating units of what molecule?","a":{"t":"GLUCOSE","ac":["beta-glucose","d-glucose"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3628","q":[
 {"i":89175,"s":"phys","f":"SA","qt":"tossup","n":3,"q":"A color made from the addition of two primary colors is called:","a":{"t":"SECONDARY COLOR"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3628","q":[
@@ -350,7 +350,7 @@
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3640","q":[
 {"i":89199,"s":"bio","f":"MC","qt":"tossup","n":15,"q":"Photobiology is the branch of science which is basically concerned with:","c":{"W":"how organisms see","X":"how to record images of living systems with various optical instruments","Y":"the effects of visible and ultraviolet radiation on living systems","Z":"how living systems produce visible light"},"a":{"t":"the effects of visible and ultraviolet radiation on living systems","l":"Y"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3640","q":[
-{"i":89200,"s":"chem","f":"SA","qt":"bonus","n":15,"q":"At what temperature, rounded off to whole degrees Centigrade, does distilled water reach its maximum density at sea level?","a":{"t":"4 DEGREES"}}]},
+{"i":89200,"s":"chem","f":"SA","qt":"bonus","n":15,"q":"At what temperature, rounded off to whole degrees Centigrade, does distilled water reach its maximum density at sea level?","a":{"t":"4 DEGREES","ac":["4 degrees celsius","4 c"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3641","q":[
 {"i":89201,"s":"energy","f":"MC","qt":"tossup","n":16,"q":"Which of the following would be a measurement of a computer screen’s dot pitch:","c":{"W":"0.25 millimeters","X":"70 hertz","Y":"1200 dpi","Z":"650 megabytes"},"a":{"t":"0.25 millimeters","l":"W"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3641","q":[
@@ -386,7 +386,7 @@
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3649","q":[
 {"i":89217,"s":"chem","f":"MC","qt":"tossup","n":24,"q":"Which of the following is NOT true about the Periodic Table:","c":{"W":"metals tend to gain electrons while nonmetals tend to lose electrons","X":"metals tend to lose electrons while nonmetals tend to gain electrons","Y":"elements with metallic properties are found on the left side of the table","Z":"alkali metals are found in the vertical column that contains lithium"},"a":{"t":"metals tend to gain electrons while nonmetals tend to lose electrons","l":"W"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3649","q":[
-{"i":89218,"s":"chem","f":"SA","qt":"bonus","n":24,"q":"Until the early 1960’s, what group of elements were called the inert gases:","a":{"t":"NOBLE GASES"}}]},
+{"i":89218,"s":"chem","f":"SA","qt":"bonus","n":24,"q":"Until the early 1960’s, what group of elements were called the inert gases:","a":{"t":"NOBLE GASES","ac":["group 18","group 8a"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3650","q":[
 {"i":89219,"s":"phys","f":"MC","qt":"tossup","n":25,"q":"A crane lifts a 4,000 ton concrete slab 10 feet above the ground in 5 seconds. If it does the same task in 10 seconds, this involves a different amount of what:","c":{"W":"energy","X":"work","Y":"power","Z":"potential energy"},"a":{"t":"power","l":"Y"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3650","q":[
@@ -562,7 +562,7 @@
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3694","q":[
 {"i":89305,"s":"chem","f":"MC","qt":"tossup","n":19,"q":"Which of the following is an organic molecule:","c":{"W":"CaSO4","X":"CH4","Y":"NH3","Z":"H2O"},"a":{"t":"CH4","l":"X"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3694","q":[
-{"i":89306,"s":"chem","f":"SA","qt":"bonus","n":19,"q":"To the nearest whole number, convert 0.300 atmosphere into millimeters of mercury, or torr:","a":{"t":"228 MILLIMETERS OF MERCURY","ac":["228 TORR"]}}]},
+{"i":89306,"s":"chem","f":"SA","qt":"bonus","n":19,"q":"To the nearest whole number, convert 0.300 atmosphere into millimeters of mercury, or torr:","a":{"t":"228 MILLIMETERS OF MERCURY","ac":["228 TORR","228 mmhg","228 mm hg"]}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3695","q":[
 {"i":89307,"s":"ess","f":"MC","qt":"tossup","n":20,"q":"What is the term for the amount of energy released from each square meter of an object’s surface each second:","c":{"W":"energy flux","X":"Pascal’s Law","Y":"Boltzman’s Equation","Z":"Kelvin’s Law"},"a":{"t":"energy flux","l":"W"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3695","q":[
@@ -626,7 +626,7 @@
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3710","q":[
 {"i":89337,"s":"chem","f":"MC","qt":"tossup","n":10,"q":"The use of electricity to decompose molten sodium chloride into its component elements is an example of:","c":{"W":"electrolysis","X":"galvanization","Y":"a voltaic cell","Z":"electroplating"},"a":{"t":"electrolysis","l":"W"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3710","q":[
-{"i":89338,"s":"chem","f":"SA","qt":"bonus","n":10,"q":"Convert the molecular structure of the hydrocarbon C5H12 into its straight-chain Condensed Structural Formula:","a":{"t":"CH3CH2CH2CH2CH3"}}]},
+{"i":89338,"s":"chem","f":"SA","qt":"bonus","n":10,"q":"Convert the molecular structure of the hydrocarbon C5H12 into its straight-chain Condensed Structural Formula:","a":{"t":"CH3CH2CH2CH2CH3","ac":["ch3(ch2)3ch3","ch3-ch2-ch2-ch2-ch3"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3711","q":[
 {"i":89339,"s":"bio","f":"MC","qt":"tossup","n":11,"q":"Physicians give patients immuno-suppressing drugs after an organ transplant to prevent:","c":{"W":"infection","X":"a graft verses host response","Y":"rejection of the transplant","Z":"viral infections"},"a":{"t":"rejection of the transplant","l":"Y"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3711","q":[
@@ -682,7 +682,7 @@
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3724","q":[
 {"i":89365,"s":"chem","f":"MC","qt":"tossup","n":24,"q":"Which of the following is NOT true about cholesterol:","c":{"W":"there is no cholesterol in plants","X":"cholesterol is found in meats, milk and eggs","Y":"cholesterol is not synthesized in the human body","Z":"cholesterol is a component of cellular membranes"},"a":{"t":"cholesterol is not synthesized in the human body","l":"Y"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3724","q":[
-{"i":89366,"s":"chem","f":"SA","qt":"bonus","n":24,"q":"What radioactive isotope of this alkaline earth element formed as a fission product of uranium and is of particular importance because it is assimilated in the body much like calcium:","a":{"t":"STRONTIUM","ac":["Sr"]}}]},
+{"i":89366,"s":"chem","f":"SA","qt":"bonus","n":24,"q":"What radioactive isotope of this alkaline earth element formed as a fission product of uranium and is of particular importance because it is assimilated in the body much like calcium:","a":{"t":"STRONTIUM","ac":["Sr","strontium-90","sr-90"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3725","q":[
 {"i":89367,"s":"bio","f":"MC","qt":"tossup","n":25,"q":"Stems grow longer by creating new cells at their tips, in a region known as the:","c":{"W":"terminal division section","X":"terminal mitotic","Y":"shoot apical meristem","Z":"apical terminus"},"a":{"t":"shoot apical meristem","l":"Y"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3725","q":[
@@ -724,7 +724,7 @@
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3734","q":[
 {"i":89386,"s":"bio","f":"SA","qt":"bonus","n":9,"q":"For a flower to be complete, it must possess what four types of floral appendages?","a":{"t":"SEPALS, PETALS, STAMENS, AND CARPELS","ac":["SEPALS, PETALS, STAMENS, AND PISTILS","calyx, corolla, androecium, gynoecium"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3735","q":[
-{"i":89387,"s":"chem","f":"SA","qt":"tossup","n":10,"q":"The disruption of the three-dimensional shape of a protein by factors such as heat, acids, bases, and organic solvents, is called what?","a":{"t":"DENATURATION"}}]},
+{"i":89387,"s":"chem","f":"SA","qt":"tossup","n":10,"q":"The disruption of the three-dimensional shape of a protein by factors such as heat, acids, bases, and organic solvents, is called what?","a":{"t":"DENATURATION","ac":["denaturing"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3735","q":[
 {"i":89388,"s":"chem","f":"SA","qt":"bonus","n":10,"q":"This metal lies between silicon and tin in its chemical and physical properties and used extensively in the making of transistors:","a":{"t":"GERMANIUM","ac":["Ge"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3736","q":[
@@ -758,7 +758,7 @@
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3743","q":[
 {"i":89403,"s":"chem","f":"MC","qt":"tossup","n":18,"q":"Which of the following is true of an oxidation reaction:","c":{"W":"in an electrolytic cell, oxidation takes place at the cathode","X":"in the following reaction, bromine is oxidized: Br2 + 2e- → 2Br-","Y":"in a chemical reaction, the substance that is being oxidized is also known as the reducing agent","Z":"in a chemical reaction, the substance that is being oxidized is also known as the oxidizing agent"},"a":{"t":"in a chemical reaction, the substance that is being oxidized is also known as the reducing agent","l":"Y"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3743","q":[
-{"i":89404,"s":"chem","f":"SA","qt":"bonus","n":18,"q":"Name any 5 of the 8 nonmetals that form homonuclear diatomic molecules:","a":{"t":"HYDROGEN, NITROGEN, OXYGEN, FLUORINE, CHLORINE, BROMINE, IODINE, ASTATINE","ac":["H2, N2, O2, F2, Cl2, Br2, I2, At2"]}}]},
+{"i":89404,"s":"chem","f":"SA","qt":"bonus","n":18,"q":"Name any 5 of the 8 nonmetals that form homonuclear diatomic molecules:","a":{"t":"HYDROGEN, NITROGEN, OXYGEN, FLUORINE, CHLORINE, BROMINE, IODINE, ASTATINE","ac":["H2, N2, O2, F2, Cl2, Br2, I2, At2","h2, n2, o2, f2, cl2","hydrogen, nitrogen, oxygen, fluorine, chlorine","hydrogen, nitrogen, oxygen, chlorine, bromine"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3744","q":[
 {"i":89405,"s":"phys","f":"SA","qt":"tossup","n":19,"q":"The lowest frequency that determines the pitch of a musical note is most commonly called the:","a":{"t":"FUNDAMENTAL","ac":["FUNDAMENTAL TONE"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3745","q":[
@@ -818,7 +818,7 @@
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3358","q":[
 {"i":89433,"s":"energy","f":"SA","qt":"bonus","n":8,"q":"The most common connection point on the motherboard whereby new peripheral devices, such as printers, drives and monitors, can be connected through their respective interface cards is called:","a":{"t":"THE EXPANSION BUS","ac":["I/O","INPUT/OUTPUT BUS"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3359","q":[
-{"i":89434,"s":"chem","f":"SA","qt":"tossup","n":9,"q":"Long chains of amino acids are linked together through what type ofbond?","a":{"t":"PEPTIDE BONDS","ac":["AMIDE BOND"],"rj":["POLYPEPTIDE"]}}]},
+{"i":89434,"s":"chem","f":"SA","qt":"tossup","n":9,"q":"Long chains of amino acids are linked together through what type ofbond?","a":{"t":"PEPTIDE BONDS","ac":["AMIDE BOND","peptide linkages","peptide"],"rj":["POLYPEPTIDE"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3359","q":[
 {"i":89435,"s":"chem","f":"SA","qt":"bonus","n":9,"q":"A patient in the Emergency Room required 20 grams of a clot-busting drug based on his body weight of 150 pounds. The weight per volume (w/v) of the drug solution is 10%. How many milliliters of the drug solution should be administered?","a":{"t":"200 MILLILITERS","ac":["200mL"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3360","q":[
@@ -850,7 +850,7 @@
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3367","q":[
 {"i":89449,"s":"chem","f":"MC","qt":"tossup","n":17,"q":"Which of the following is a nonpolar molecule:","c":{"W":"HCl","X":"NaCl","Y":"CaCl","Z":"H2"},"a":{"t":"H2","l":"Z"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3367","q":[
-{"i":89450,"s":"chem","f":"SA","qt":"bonus","n":17,"q":"Knowing that the molar mass of phosphoric acid (H3PO4) is 98, calculate its equivalent weight rounded off to the nearest whole number:","a":{"t":"33","ac":["32.7 GRAMS/EQUIVALENTS"]}}]},
+{"i":89450,"s":"chem","f":"SA","qt":"bonus","n":17,"q":"Knowing that the molar mass of phosphoric acid (H3PO4) is 98, calculate its equivalent weight rounded off to the nearest whole number:","a":{"t":"33","ac":["32.7 GRAMS/EQUIVALENTS","33 g/eq"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3368","q":[
 {"i":89451,"s":"phys","f":"MC","qt":"tossup","n":18,"q":"Certain products have been designed so that people wearing headphones do not hear the objectionably loud sound from certain machinery with which they are working. These headphones most likely work based on which one of the following principles:","c":{"W":"doppler effect","X":"destructive interference","Y":"constructive interference","Z":"audiopolarization"},"a":{"t":"destructive interference","l":"X"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3368","q":[
@@ -892,7 +892,7 @@
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3378","q":[
 {"i":89471,"s":"chem","f":"MC","qt":"tossup","n":3,"q":"Which of the following does NOT describe alkanes:","c":{"W":"alkanes with a carbon-carbon double bond are called straight-chain alkanes","X":"all alkanes are saturated hydrocarbons","Y":"the molecular formula C2H6 is one example of an alkane","Z":"crude oil contains a wide variety of alkanes"},"a":{"t":"alkanes with a carbon-carbon double bond are called straight-chain alkanes","l":"W"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3378","q":[
-{"i":89472,"s":"chem","f":"SA","qt":"bonus","n":3,"q":"How many molecules of diatomic hydrogen would have to be added to a molecule of benzene to produce cyclohexane?","a":{"t":"3"}}]},
+{"i":89472,"s":"chem","f":"SA","qt":"bonus","n":3,"q":"How many molecules of diatomic hydrogen would have to be added to a molecule of benzene to produce cyclohexane?","a":{"t":"3","ac":["3 h2"]}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3379","q":[
 {"i":89473,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"The atmosphere of the Saturn's moon Titan is mostly composed of what gas:","c":{"W":"carbon dioxide","X":"methane","Y":"hydrogen","Z":"nitrogen"},"a":{"t":"nitrogen","l":"Z"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3379","q":[
@@ -924,7 +924,7 @@
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3386","q":[
 {"i":89487,"s":"chem","f":"MC","qt":"tossup","n":11,"q":"Which of the following hydrocarbons is an example of an alkyne:","c":{"W":"ethane","X":"ethylene","Y":"acetylene","Z":"benzene"},"a":{"t":"acetylene","l":"Y"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3386","q":[
-{"i":89488,"s":"chem","f":"SA","qt":"bonus","n":11,"q":"What is the allotropic form of phosphorous that is a white waxy solid that reacts violently with air?","a":{"t":"WHITE PHOSPHOROUS"}}]},
+{"i":89488,"s":"chem","f":"SA","qt":"bonus","n":11,"q":"What is the allotropic form of phosphorous that is a white waxy solid that reacts violently with air?","a":{"t":"WHITE PHOSPHOROUS","ac":["white phosphorus","yellow phosphorus"]}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3387","q":[
 {"i":89489,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"At the North and South poles, which of the following correctly describes apparent motion of the stars:","c":{"W":"they move in circles parallel with the horizon","X":"they rise and set vertically","Y":"they remain stationary","Z":"they rise and set at an angle to the horizon"},"a":{"t":"they move in circles parallel with the horizon","l":"W"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3387","q":[
@@ -988,7 +988,7 @@
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3402","q":[
 {"i":89519,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"Which of the following is NOT true of esters:","c":{"W":"carboxylic acid reacts with an alcohol in the presence of an acid catalyst to produce an ester","X":"an example of an ester is vitamin C","Y":"fats are esters","Z":"esters are derivatives of ammonia"},"a":{"t":"esters are derivatives of ammonia","l":"Z"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3402","q":[
-{"i":89520,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"What is produced when silica, in the form of sand, is mixed with sodium carbonate and calcium carbonate, and the mixture melted and then rapidly cooled?","a":{"t":"GLASS"}}]},
+{"i":89520,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"What is produced when silica, in the form of sand, is mixed with sodium carbonate and calcium carbonate, and the mixture melted and then rapidly cooled?","a":{"t":"GLASS","ac":["soda-lime glass","soda lime glass"]}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3403","q":[
 {"i":89521,"s":"bio","f":"MC","qt":"tossup","n":3,"q":"Which of the following instruments can separate cells according to their size and density:","c":{"W":"electron microscope","X":"electrophoretic gel","Y":"liquid chromatograph","Z":"centrifuge"},"a":{"t":"centrifuge","l":"Z"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3403","q":[
@@ -1040,7 +1040,7 @@
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3415","q":[
 {"i":89545,"s":"energy","f":"SA","qt":"tossup","n":15,"q":"What is the usual name for the recent technology which is involved with the fabrication of structures measuring in the realm of molecular and atomic sizes?","a":{"t":"NANOTECHNOLOGY"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3415","q":[
-{"i":89546,"s":"chem","f":"SA","qt":"bonus","n":15,"q":"Occurring as a colorless crystalline salt or white powder, what substance, commonly sold in hardware stores and supermarkets, is used as an antiseptic, cleansing agent, water softener, corrosion inhibitor in antifreeze, in flux for silver soldering and in the manufacture of Pyrex glass?","a":{"t":"BORAX","ac":["SODIUM TETRABORATE DECAHYDRATE"]}}]},
+{"i":89546,"s":"chem","f":"SA","qt":"bonus","n":15,"q":"Occurring as a colorless crystalline salt or white powder, what substance, commonly sold in hardware stores and supermarkets, is used as an antiseptic, cleansing agent, water softener, corrosion inhibitor in antifreeze, in flux for silver soldering and in the manufacture of Pyrex glass?","a":{"t":"BORAX","ac":["SODIUM TETRABORATE DECAHYDRATE","sodium borate","sodium tetraborate"]}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3416","q":[
 {"i":89547,"s":"energy","f":"MC","qt":"tossup","n":16,"q":"Starting a computer as minimalistically as possible by loading only those files and programs that are absolutely required by the operating system, is called a:","c":{"W":"cold boot","X":"warm boot","Y":"clean boot","Z":"clear boot"},"a":{"t":"clean boot","l":"Y"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3416","q":[
@@ -1076,7 +1076,7 @@
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3424","q":[
 {"i":89563,"s":"chem","f":"MC","qt":"tossup","n":24,"q":"An element that can exist in several natural forms, such as coal versus diamonds, are typically referred to as:","c":{"W":"morphotropes","X":"heliotropes","Y":"isotopes","Z":"allotropes"},"a":{"t":"allotropes","l":"Z"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3424","q":[
-{"i":89564,"s":"chem","f":"SA","qt":"bonus","n":24,"q":"What is the characteristic geometrical arrangement in a molecule that has a hybrid orbital set of three identical sp^2 orbitals?","a":{"t":"TRIGONAL PLANAR"}}]},
+{"i":89564,"s":"chem","f":"SA","qt":"bonus","n":24,"q":"What is the characteristic geometrical arrangement in a molecule that has a hybrid orbital set of three identical sp^2 orbitals?","a":{"t":"TRIGONAL PLANAR","ac":["trigonal planar geometry","planar triangular"]}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3425","q":[
 {"i":89565,"s":"bio","f":"MC","qt":"tossup","n":25,"q":"PCR does NOT use which of the following:","c":{"W":"heat to separate strands","X":"primers","Y":"DNA polymerase","Z":"reverse transcriptase"},"a":{"t":"reverse transcriptase","l":"Z"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3425","q":[
@@ -1088,7 +1088,7 @@
 {"rl":"Round 13","r":13,"u":"https://scibowldb.com/tossup/3427","q":[
 {"i":89569,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"Which of the following is NOT true of the Kinetic Molecular Theory of gases:","c":{"W":"gases consist of molecules or atoms in continuous random motion","X":"collisions between these molecules and/or atoms in a gas are elastic","Y":"the volume occupied by the atoms and/or molecules in a gas is large","Z":"the attractive forces between the atoms and/or molecules in a gas are negligible"},"a":{"t":"the volume occupied by the atoms and/or molecules in a gas is large","l":"Y"}}]},
 {"rl":"Round 13","r":13,"u":"https://scibowldb.com/bonus/3427","q":[
-{"i":89570,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"What is the common household name for para-dichloro-benzene?","a":{"t":"MOTH BALLS"}}]},
+{"i":89570,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"What is the common household name for para-dichloro-benzene?","a":{"t":"MOTH BALLS","ac":["mothball"]}}]},
 {"rl":"Round 13","r":13,"u":"https://scibowldb.com/tossup/3428","q":[
 {"i":89571,"s":"phys","f":"MC","qt":"tossup","n":3,"q":"In Erwin Schrodinger’s model of the atom, he replaced electrons with:","c":{"W":"positrons","X":"electrons of opposite spin","Y":"de Broglie waves","Z":"atomic spectra"},"a":{"t":"de Broglie waves","l":"Y"}}]},
 {"rl":"Round 13","r":13,"u":"https://scibowldb.com/bonus/3428","q":[
@@ -1214,7 +1214,7 @@
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3459","q":[
 {"i":89633,"s":"chem","f":"MC","qt":"tossup","n":9,"q":"Which of the following is a value that determines whether or not a reaction is spontaneous:","c":{"W":"entropy change","X":"exothermic reaction","Y":"heat of formation","Z":"Gibbs free energy"},"a":{"t":"Gibbs free energy","l":"Z"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3459","q":[
-{"i":89634,"s":"chem","f":"SA","qt":"bonus","n":9,"q":"This strong reducing agent is an acid which occurs naturally in ants and nettles:","a":{"t":"FORMIC ACID","ac":["METHANOIC ACID"]}}]},
+{"i":89634,"s":"chem","f":"SA","qt":"bonus","n":9,"q":"This strong reducing agent is an acid which occurs naturally in ants and nettles:","a":{"t":"FORMIC ACID","ac":["METHANOIC ACID","hcooh"]}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3460","q":[
 {"i":89635,"s":"phys","f":"SA","qt":"tossup","n":10,"q":"This future Nobel laureate and champion of science education would co-discover more than a dozen new elements while working at Berkeley California along with Edwin McMillan:","a":{"t":"GLENN SEABORG"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3460","q":[
@@ -1290,7 +1290,7 @@
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/tossup/3478","q":[
 {"i":89671,"s":"chem","f":"MC","qt":"tossup","n":3,"q":"The most direct and accurate means for determining atomic and molecular weights is by:","c":{"W":"mass spectrometry","X":"nuclear magnetic resonance spectrometry","Y":"atomic absorption spectrometry","Z":"atomic force microscopy"},"a":{"t":"mass spectrometry","l":"W"}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/bonus/3478","q":[
-{"i":89672,"s":"chem","f":"SA","qt":"bonus","n":3,"q":"The process that improves the quality of rubber by crosslinking polymer chains is called:","a":{"t":"VULCANIZATION"}}]},
+{"i":89672,"s":"chem","f":"SA","qt":"bonus","n":3,"q":"The process that improves the quality of rubber by crosslinking polymer chains is called:","a":{"t":"VULCANIZATION","ac":["vulcanisation","vulcanizing","vulcanization of rubber"]}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/tossup/3479","q":[
 {"i":89673,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"The idea of shepherding moons was proposed by Tremaine and Goldreich in 1979 to explain:","c":{"W":"anomalies in Saturn’s rings discovered by Voyager 1","X":"the existence of some of Saturn’s moons","Y":"anomalies in Saturn’s rings discovered by Voyager 2","Z":"why rings of Uranus were so narrow"},"a":{"t":"why rings of Uranus were so narrow","l":"Z"}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/bonus/3479","q":[
@@ -1354,7 +1354,7 @@
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/tossup/3494","q":[
 {"i":89703,"s":"chem","f":"MC","qt":"tossup","n":19,"q":"Which of the following is the formula for the hydronium ion:","c":{"W":"OH^-","X":"H^+","Y":"H3O^-","Z":"H3O^+"},"a":{"t":"H3O^+","l":"Z"}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/bonus/3494","q":[
-{"i":89704,"s":"chem","f":"SA","qt":"bonus","n":19,"q":"The explosive TNT made from nitric acid is formally known as:","a":{"t":"TRINITROTOLUENE"}}]},
+{"i":89704,"s":"chem","f":"SA","qt":"bonus","n":19,"q":"The explosive TNT made from nitric acid is formally known as:","a":{"t":"TRINITROTOLUENE","ac":["2,4,6-trinitrotoluene"]}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/tossup/3495","q":[
 {"i":89705,"s":"ess","f":"MC","qt":"tossup","n":20,"q":"It was not until the early 20th century that astronomers were able to distinguish true nebulae from:","c":{"W":"dark nebulae","X":"galaxies","Y":"comets","Z":"binary stars"},"a":{"t":"galaxies","l":"X"}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/bonus/3495","q":[
@@ -1384,7 +1384,7 @@
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3501","q":[
 {"i":89718,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"This experiment, named after its two creators, was originally considered a failure, but it eventually overturned theories of the “ether” and demanded an alternative theory for why the speed of light was a constant:","a":{"t":"MICHELSON-MORLEY EXPERIMENT"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3502","q":[
-{"i":89719,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"If a hydrogen atom is removed from an alkane, the carbon and hydrogen portion that remains is called what:","a":{"t":"ALKYL GROUP"}}]},
+{"i":89719,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"If a hydrogen atom is removed from an alkane, the carbon and hydrogen portion that remains is called what:","a":{"t":"ALKYL GROUP","ac":["alkyl","alkyl substituent"]}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3503","q":[
 {"i":89720,"s":"bio","f":"MC","qt":"tossup","n":3,"q":"The major antibody of the human body, especially for immunity after vaccinations, is:","c":{"W":"IgG","X":"IgA","Y":"IgF","Z":"IgN"},"a":{"t":"IgG","l":"W"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3503","q":[
@@ -1472,7 +1472,7 @@
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3524","q":[
 {"i":89762,"s":"chem","f":"MC","qt":"tossup","n":24,"q":"Which of the following is NOT true of titration:","c":{"W":"if a strong acid is exactly neutralized by a strong base, a pH 7 is achieved","X":"if a strong acid is exactly neutralized by a weak base, a pH less than 7 is achieved","Y":"if a weak acid is exactly neutralized by a strong base, a pH greater than 7 is achieved","Z":"if a strong base is exactly neutralized by a strong acid, a pH greater than 7 is achieved"},"a":{"t":"if a strong base is exactly neutralized by a strong acid, a pH greater than 7 is achieved","l":"Z"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3524","q":[
-{"i":89763,"s":"chem","f":"SA","qt":"bonus","n":24,"q":"The science and technology of extracting metals from their natural sources and preparing them for practical use is called:","a":{"t":"METALLURGY"}}]},
+{"i":89763,"s":"chem","f":"SA","qt":"bonus","n":24,"q":"The science and technology of extracting metals from their natural sources and preparing them for practical use is called:","a":{"t":"METALLURGY","ac":["extractive metallurgy"]}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3525","q":[
 {"i":89764,"s":"bio","f":"MC","qt":"tossup","n":25,"q":"Tiny openings in the insect body through which air enters are called:","c":{"W":"protopodites","X":"stomata","Y":"spinnerets","Z":"spiracles"},"a":{"t":"spiracles","l":"Z"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3525","q":[

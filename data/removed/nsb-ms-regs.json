@@ -84,6 +84,7 @@
 {"i":123514,"qt":"bonus","n":13,"s":"math","f":"SA","q":"Express the following radical in its simplest radical form: -2√(80 a^2 b^4 c^3)","a":{"t":"-8ab^2 c√(5c)"},"x":"Also asked in NSB Regs, where it is played (question 73618)"}
 ]},
 {"rl": "Set 4 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round10.pdf","q":[
+{"i":77093,"s":"chem","f":"MC","qt":"bonus","n":11,"q":"The secret to the prevention of oxidation is to provide a layer of protection between the exposed material and the air. Which of the following is NOT an example of a process used to prevent oxidation?","a":{"t":"Anodizing aluminum","l":"W"},"c":{"W":"Anodizing aluminum","X":"Waxing a car","Y":"Putting lemon juice on exposed fruit","Z":"Spraying paint on metal objects"},"pg":6,"x":"Anodizing builds a protective oxide layer on aluminum so it does prevent corrosion; no choice is clearly the one that is not an example"},
 {"i":77104,"s":"bio","f":"SA","qt":"tossup","n":17,"q":"The dinosaur known as a Brontosaurus since 1879 is correctly referred to by what name?","a":{"t":"APATOSAURUS"},"pg":9,"x":"Brontosaurus was restored as a valid genus in 2015, so the key is out of date."}
 ]},
 {"rl": "Set 9 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-9/RegionalMS_10A.pdf","q":[
@@ -99,7 +100,8 @@
 {"i":123516,"qt":"tossup","n":13,"s":"math","f":"SA","q":"If f(x) = x^n, then f^(n+1)(x) equals what?","a":{"t":"0"},"x":"Also asked in CSUB, where it is played (question 50370)"}
 ]},
 {"rl": "Set 1 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round12.pdf","q":[
-{"i":75234,"s":"bio","f":"SA","qt":"bonus","n":19,"q":"Name all of the following 4 diseases for which effective vaccines are currently available: chicken pox; malaria; diphtheria; HIV","a":{"t":"CHICKEN POX; DIPHTHERIA"},"pg":10,"x":"Dated: the answer has changed or may change"}
+{"i":75234,"s":"bio","f":"SA","qt":"bonus","n":19,"q":"Name all of the following 4 diseases for which effective vaccines are currently available: chicken pox; malaria; diphtheria; HIV","a":{"t":"CHICKEN POX; DIPHTHERIA"},"pg":10,"x":"Dated: the answer has changed or may change"},
+{"i":75237,"s":"chem","f":"SA","qt":"tossup","n":21,"q":"When aluminum filings are added to a beaker containing concentrated sulfuric acid, what gas is produced?","a":{"t":"HYDROGEN","ac":["H2"]},"pg":11,"x":"Cold concentrated sulfuric acid passivates aluminum and hot concentrated acid gives sulfur dioxide, so hydrogen is not the product"}
 ]},
 {"rl": "Set 3 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-12C-MS.pdf","q":[
 {"i":125585,"qt":"tossup","n":11,"s":"math","f":"SA","q":"Remove all negative exponents and simplify the following expression: x z y x 4 4 4 3 0 −","a":{"t":"3"},"x":"Unreadable after conversion"},
@@ -144,8 +146,14 @@
 {"rl": "Set 5 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round15.pdf","q":[
 {"i":78136,"s":"energy","f":"SA","qt":"bonus","n":4,"q":"In which state is the world's largest onshore wind farm?","a":{"t":"TEXAS"},"pg":2,"x":"Not science (place-name geography or minor history)"}
 ]},
+{"rl": "Set 1 · Round 16", "r": 16, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round16.pdf","q":[
+{"i":75408,"s":"chem","f":"SA","qt":"bonus","n":17,"q":"Which 2 of the following 4 choices represent standard conditions when working with gases: 1 atmosphere; 273 kelvin; 25°C; 760 atmospheres","a":{"t":"1 ATMOSPHERE; 25°C"},"pg":9,"x":"Both 1 atmosphere with 273 K (STP) and 1 atmosphere with 25 C (SATP) are standard conditions, so the pair is not unique"}
+]},
 {"rl": "Set 5 · Round 16", "r": 16, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round16.pdf","q":[
 {"i":78220,"s":"energy","f":"SA","qt":"bonus","n":24,"q":"As of 2009, name the two countries that have the highest oil production in barrels of oil per day.","a":{"t":"RUSSIA AND SAUDI ARABIA"},"pg":12,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 13 · Round 17", "r": 17, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-13/2019-NSB-MSR-Round-17A.pdf","q":[
+{"i":84348,"s":"chem","f":"SA","qt":"bonus","n":9,"q":"Given that you have one mole of each of the following three substances at 4 degrees Celsius, rank them in terms of increasing temperature change when 100 calories of energy is transferred into them: 1) Copper; 2) Nitrogen gas kept at constant volume; 3) Borosilicate glass.","a":{"t":"1, 3, 2"},"pg":5,"x":"One mole of glass has the largest heat capacity and N2 at constant volume the smallest, so the temperature rise increases glass, copper, nitrogen"}
 ]},
 {"rl": "Set 4 · Round 17", "r": 17, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round17.pdf","q":[
 {"i":125596,"qt":"bonus","n":20,"s":"math","f":"SA","q":"Find the reference angle to angle A =","a":{"t":""},"x":"Unreadable after conversion"}

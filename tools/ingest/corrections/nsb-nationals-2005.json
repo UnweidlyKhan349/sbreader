@@ -2,7 +2,7 @@
 [
 {"i":89025,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
-{"i":89026,"m":0,"set":{"n":1}}],
+{"i":89026,"m":0,"set":{"n":1,"a.ac":["oxygen solute, nitrogen solvent"]}}],
 [
 {"i":89027,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
@@ -34,7 +34,7 @@
 [
 {"i":89041,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
-{"i":89042,"m":0,"set":{"n":9}}],
+{"i":89042,"m":0,"set":{"n":9,"a.ac":["fischer esterification","esterification reaction"]}}],
 [
 {"i":89043,"m":0,"set":{"n":10}}],
 [
@@ -88,7 +88,7 @@
 [
 {"i":89068,"m":0,"set":{"n":23},"sub":{"a":["t","l"]}}],
 [
-{"i":89069,"m":0,"set":{"n":23,"a.ac":["ALCOHOL AND CARBON DIOXIDE","C2H5OH AND CO2"]}}],
+{"i":89069,"m":0,"set":{"n":23,"a.ac":["ALCOHOL AND CARBON DIOXIDE","C2H5OH AND CO2","ethyl alcohol and carbon dioxide"]}}],
 [
 {"i":89070,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
@@ -192,7 +192,7 @@
 [
 {"i":89120,"m":0,"set":{"n":25,"c.W":"6.0 × 10^-9","c.X":"6.0 × 10^-7","c.Y":"6.0 × 10^-5","c.Z":"6.0 × 10^-2","a.t":"6.0 × 10^-5"},"sub":{"a":["t","l"]}}],
 [
-{"i":89121,"m":0,"set":{"n":25}}],
+{"i":89121,"m":0,"set":{"n":25,"a.ac":["isoelectric pH"]}}],
 [
 {"i":89122,"m":0,"set":{"n":1}}],
 [
@@ -276,7 +276,7 @@
 [
 {"i":89162,"m":0,"set":{"n":21}}],
 [
-{"i":89163,"m":0,"set":{"s":"chem","n":22}}],
+{"i":89163,"m":0,"set":{"s":"chem","n":22,"a.ac":["radon-222"]}}],
 [
 {"i":89164,"m":0,"set":{"s":"chem","n":22}}],
 [
@@ -298,7 +298,7 @@
 [
 {"i":89173,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
-{"i":89174,"m":0,"set":{"n":2}}],
+{"i":89174,"m":0,"set":{"n":2,"a.ac":["beta-glucose","d-glucose"]}}],
 [
 {"i":89175,"m":0,"set":{"n":3}}],
 [
@@ -350,7 +350,7 @@
 [
 {"i":89199,"m":0,"set":{"s":"bio","n":15},"sub":{"a":["t","l"]}}],
 [
-{"i":89200,"m":0,"set":{"s":"chem","n":15}}],
+{"i":89200,"m":0,"set":{"s":"chem","n":15,"a.ac":["4 degrees celsius","4 c"]}}],
 [
 {"i":89201,"m":0,"set":{"n":16},"sub":{"a":["t","l"]}}],
 [
@@ -386,7 +386,7 @@
 [
 {"i":89217,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
-{"i":89218,"m":0,"set":{"n":24}}],
+{"i":89218,"m":0,"set":{"n":24,"a.ac":["group 18","group 8a"]}}],
 [
 {"i":89219,"m":0,"set":{"n":25,"a.t":"power"},"sub":{"a":["t","l"]}}],
 [
@@ -562,7 +562,7 @@
 [
 {"i":89305,"m":0,"set":{"n":19},"sub":{"a":["t","l"]}}],
 [
-{"i":89306,"m":0,"set":{"n":19,"a.t":"228 MILLIMETERS OF MERCURY","a.ac":["228 TORR"]}}],
+{"i":89306,"m":0,"set":{"n":19,"a.t":"228 MILLIMETERS OF MERCURY","a.ac":["228 TORR","228 mmhg","228 mm hg"]}}],
 [
 {"i":89307,"m":0,"set":{"n":20},"sub":{"a":["t","l"]}}],
 [
@@ -626,7 +626,7 @@
 [
 {"i":89337,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
-{"i":89338,"m":0,"set":{"n":10}}],
+{"i":89338,"m":0,"set":{"n":10,"a.ac":["ch3(ch2)3ch3","ch3-ch2-ch2-ch2-ch3"]}}],
 [
 {"i":89339,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
@@ -682,7 +682,7 @@
 [
 {"i":89365,"m":0,"set":{"n":24,"a.t":"cholesterol is not synthesized in the human body"},"sub":{"a":["t","l"]}}],
 [
-{"i":89366,"m":0,"set":{"n":24}}],
+{"i":89366,"m":0,"set":{"n":24,"a.ac":["Sr","strontium-90","sr-90"]}}],
 [
 {"i":89367,"m":0,"set":{"n":25},"sub":{"a":["t","l"]}}],
 [
@@ -724,7 +724,7 @@
 [
 {"i":89386,"m":0,"set":{"n":9,"a.ac":["SEPALS, PETALS, STAMENS, AND PISTILS","calyx, corolla, androecium, gynoecium"]}}],
 [
-{"i":89387,"m":0,"set":{"n":10}}],
+{"i":89387,"m":0,"set":{"n":10,"a.ac":["denaturing"]}}],
 [
 {"i":89388,"m":0,"set":{"n":10}}],
 [
@@ -758,7 +758,7 @@
 [
 {"i":89403,"m":0,"set":{"n":18,"c.X":"in the following reaction, bromine is oxidized: Br2 + 2e- → 2Br-"},"sub":{"a":["t","l"]}}],
 [
-{"i":89404,"m":0,"set":{"n":18,"a.ac":["H2, N2, O2, F2, Cl2, Br2, I2, At2"]}}],
+{"i":89404,"m":0,"set":{"n":18,"a.ac":["H2, N2, O2, F2, Cl2, Br2, I2, At2","h2, n2, o2, f2, cl2","hydrogen, nitrogen, oxygen, fluorine, chlorine","hydrogen, nitrogen, oxygen, chlorine, bromine"]}}],
 [
 {"i":89405,"m":0,"set":{"n":19}}],
 [
@@ -818,7 +818,7 @@
 [
 {"i":89433,"m":0,"set":{"n":8}}],
 [
-{"i":89434,"m":0,"set":{"n":9}}],
+{"i":89434,"m":0,"set":{"n":9,"a.ac":["AMIDE BOND","peptide linkages","peptide"]}}],
 [
 {"i":89435,"m":0,"set":{"n":9,"a.t":"200 MILLILITERS"}}],
 [
@@ -850,7 +850,7 @@
 [
 {"i":89449,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
 [
-{"i":89450,"m":0,"set":{"n":17,"a.t":"33"}}],
+{"i":89450,"m":0,"set":{"n":17,"a.t":"33","a.ac":["32.7 GRAMS/EQUIVALENTS","33 g/eq"]}}],
 [
 {"i":89451,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
@@ -892,7 +892,7 @@
 [
 {"i":89471,"m":0,"set":{"n":3,"a.t":"alkanes with a carbon-carbon double bond are called straight-chain alkanes"},"sub":{"a":["t","l"]}}],
 [
-{"i":89472,"m":0,"set":{"n":3}}],
+{"i":89472,"m":0,"set":{"n":3,"a.ac":["3 h2"]}}],
 [
 {"i":89473,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
@@ -924,7 +924,7 @@
 [
 {"i":89487,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
-{"i":89488,"m":0,"set":{"n":11}}],
+{"i":89488,"m":0,"set":{"n":11,"a.ac":["white phosphorus","yellow phosphorus"]}}],
 [
 {"i":89489,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
@@ -988,7 +988,7 @@
 [
 {"i":89519,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
-{"i":89520,"m":0,"set":{"n":2}}],
+{"i":89520,"m":0,"set":{"n":2,"a.ac":["soda-lime glass","soda lime glass"]}}],
 [
 {"i":89521,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
@@ -1040,7 +1040,7 @@
 [
 {"i":89545,"m":0,"set":{"n":15}}],
 [
-{"i":89546,"m":0,"set":{"s":"chem","n":15}}],
+{"i":89546,"m":0,"set":{"s":"chem","n":15,"a.ac":["SODIUM TETRABORATE DECAHYDRATE","sodium borate","sodium tetraborate"]}}],
 [
 {"i":89547,"m":0,"set":{"n":16},"sub":{"a":["t","l"]}}],
 [
@@ -1076,7 +1076,7 @@
 [
 {"i":89563,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
-{"i":89564,"m":0,"set":{"n":24,"q":"What is the characteristic geometrical arrangement in a molecule that has a hybrid orbital set of three identical sp^2 orbitals?"}}],
+{"i":89564,"m":0,"set":{"n":24,"q":"What is the characteristic geometrical arrangement in a molecule that has a hybrid orbital set of three identical sp^2 orbitals?","a.ac":["trigonal planar geometry","planar triangular"]}}],
 [
 {"i":89565,"m":0,"set":{"n":25},"sub":{"a":["t","l"]}}],
 [
@@ -1088,7 +1088,7 @@
 [
 {"i":89569,"m":0,"set":{"n":2,"a.t":"the volume occupied by the atoms and/or molecules in a gas is large"},"sub":{"a":["t","l"]}}],
 [
-{"i":89570,"m":0,"set":{"n":2}}],
+{"i":89570,"m":0,"set":{"n":2,"a.ac":["mothball"]}}],
 [
 {"i":89571,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
@@ -1214,7 +1214,7 @@
 [
 {"i":89633,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
-{"i":89634,"m":0,"set":{"n":9}}],
+{"i":89634,"m":0,"set":{"n":9,"a.ac":["METHANOIC ACID","hcooh"]}}],
 [
 {"i":89635,"m":0,"set":{"n":10}}],
 [
@@ -1290,7 +1290,7 @@
 [
 {"i":89671,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
-{"i":89672,"m":0,"set":{"n":3}}],
+{"i":89672,"m":0,"set":{"n":3,"a.ac":["vulcanisation","vulcanizing","vulcanization of rubber"]}}],
 [
 {"i":89673,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
@@ -1354,7 +1354,7 @@
 [
 {"i":89703,"m":0,"set":{"n":19,"c.W":"OH^-","c.Y":"H3O^-","a.t":"H3O^+"},"sub":{"a":["t","l"]}}],
 [
-{"i":89704,"m":0,"set":{"n":19}}],
+{"i":89704,"m":0,"set":{"n":19,"a.ac":["2,4,6-trinitrotoluene"]}}],
 [
 {"i":89705,"m":0,"set":{"n":20},"sub":{"a":["t","l"]}}],
 [
@@ -1384,7 +1384,7 @@
 [
 {"i":89718,"m":0,"set":{"n":1}}],
 [
-{"i":89719,"m":0,"set":{"n":2}}],
+{"i":89719,"m":0,"set":{"n":2,"a.ac":["alkyl","alkyl substituent"]}}],
 [
 {"i":89720,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
@@ -1472,7 +1472,7 @@
 [
 {"i":89762,"m":0,"set":{"n":24,"a.t":"if a strong base is exactly neutralized by a strong acid, a pH greater than 7 is achieved"},"sub":{"a":["t","l"]}}],
 [
-{"i":89763,"m":0,"set":{"n":24}}],
+{"i":89763,"m":0,"set":{"n":24,"a.ac":["extractive metallurgy"]}}],
 [
 {"i":89764,"m":0,"set":{"n":25},"sub":{"a":["t","l"]}}],
 [
