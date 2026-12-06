@@ -418,7 +418,7 @@
 [
 {"i":89233,"m":0,"set":{"s":"phys","n":7},"sub":{"a":["t","l"]}}],
 [
-{"i":89234,"m":0,"set":{"n":7}}],
+{"i":89234,"m":0,"set":{"n":7,"a.ac":["carl gustav jung"]}}],
 [
 {"i":89235,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
@@ -518,7 +518,7 @@
 [
 {"i":89283,"m":0,"set":{"n":7},"sub":{"a":["t","l"]}}],
 [
-{"i":89284,"m":0,"set":{"n":7}}],
+{"i":89284,"m":0,"set":{"n":7,"a.ac":["occams razor","occam's razor"]}}],
 [
 {"i":89285,"m":0,"set":{"n":8,"c.X":"to speed up access to files","a.t":"to speed up access to files","a.l":"X"},"sub":{"a":["t","l"]}}],
 [
@@ -1012,8 +1012,6 @@
 [
 {"i":89531,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
-{"i":89532,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
-[
 {"i":89533,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
 {"i":89534,"m":0,"set":{"n":9,"a.t":"20 METERS"}}],
@@ -1038,7 +1036,7 @@
 [
 {"i":89544,"m":0,"set":{"n":14}}],
 [
-{"i":89545,"m":0,"set":{"n":15}}],
+{"i":89545,"m":0,"set":{"n":15,"a.ac":["nanotech"]}}],
 [
 {"i":89546,"m":0,"set":{"s":"chem","n":15,"a.ac":["SODIUM TETRABORATE DECAHYDRATE","sodium borate","sodium tetraborate"]}}],
 [
@@ -1264,7 +1262,7 @@
 [
 {"i":89658,"m":0,"set":{"n":21}}],
 [
-{"i":89659,"m":0,"set":{"n":22,"q":"This nurse/statistician was the first person in the English speaking world to apply statistics to the study of public health and popularized the polar area diagram, or \"coxcomb\":"}}],
+{"i":89659,"m":0,"set":{"n":22,"q":"This nurse/statistician was the first person in the English speaking world to apply statistics to the study of public health and popularized the polar area diagram, or \"coxcomb\":","a.ac":["nightingale"]}}],
 [
 {"i":89660,"m":0,"set":{"s":"ess","n":22},"sub":{"a":["t","l"]}}],
 [
@@ -1408,7 +1406,7 @@
 [
 {"i":89730,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
-{"i":89731,"m":0,"set":{"n":8}}],
+{"i":89731,"m":0,"set":{"n":8,"a.ac":["NATURAL LANGUAGE PROCESSING","nlp"]}}],
 [
 {"i":89732,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
@@ -1534,7 +1532,7 @@
 [
 {"i":89793,"m":0,"set":{"s":"bio","n":15}}],
 [
-{"i":89794,"m":0,"set":{"n":15,"a.t":"ZARYA AND UNITY"}}],
+{"i":89794,"m":0,"set":{"n":15,"a.t":"ZARYA AND UNITY","a.ac":["zarya and unity module"]}}],
 [
 {"i":89795,"m":0,"set":{"n":16},"sub":{"a":["t","l"]}}],
 [

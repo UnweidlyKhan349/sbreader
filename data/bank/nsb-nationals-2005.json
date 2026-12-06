@@ -418,7 +418,7 @@
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/tossup/3657","q":[
 {"i":89233,"s":"phys","f":"MC","qt":"tossup","n":7,"q":"Which of the following is most specifically designed to measure low temperatures:","c":{"W":"alcohol thermometer","X":"pyrometer","Y":"cryometer","Z":"mercury thermometer"},"a":{"t":"cryometer","l":"Y"}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/bonus/3657","q":[
-{"i":89234,"s":"energy","f":"SA","qt":"bonus","n":7,"q":"Who was the first president of the International Psychoanalysis Association who theorized that the shadow archetype consists of animal instincts:","a":{"t":"CARL JUNG"}}]},
+{"i":89234,"s":"energy","f":"SA","qt":"bonus","n":7,"q":"Who was the first president of the International Psychoanalysis Association who theorized that the shadow archetype consists of animal instincts:","a":{"t":"CARL JUNG","ac":["carl gustav jung"]}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/tossup/3658","q":[
 {"i":89235,"s":"energy","f":"MC","qt":"tossup","n":8,"q":"Which of the following would be a measurement of a typical printer’s resolution:","c":{"W":"0.25 millimeters","X":"300 dpi","Y":"640 X 480","Z":"200 RSU"},"a":{"t":"300 dpi","l":"X"}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/bonus/3658","q":[
@@ -518,7 +518,7 @@
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3682","q":[
 {"i":89283,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"An experiment is testing whether a certain water-based plant fertilizer helps plants grow better. The experimental group contains plants that are given 20 milliliters of the fertilizer per day. Which of the following would be the best control in this experiment:","c":{"W":"an equal number of plants that received nothing in place of the fertilizer","X":"an equal number of plants that received 20 milliliters of pure water in place of the fertilizer","Y":"an equal number of plants that received twice as much fertilizer","Z":"there is no need for a control"},"a":{"t":"an equal number of plants that received 20 milliliters of pure water in place of the fertilizer","l":"X"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3682","q":[
-{"i":89284,"s":"energy","f":"SA","qt":"bonus","n":7,"q":"This term is used by scientists when referring to the belief that the simplest explanation is most likely the correct explanation?","a":{"t":"OCKHAM’S RAZOR"}}]},
+{"i":89284,"s":"energy","f":"SA","qt":"bonus","n":7,"q":"This term is used by scientists when referring to the belief that the simplest explanation is most likely the correct explanation?","a":{"t":"OCKHAM’S RAZOR","ac":["occams razor","occam's razor"]}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3683","q":[
 {"i":89285,"s":"energy","f":"MC","qt":"tossup","n":8,"q":"Why should you periodically defragment the hard drive:","c":{"W":"to prevent damage to the read/write heads on the hard drive","X":"to speed up access to files","Y":"to identify bad sectors on the hard drive","Z":"to improve the quality of the sound card"},"a":{"t":"to speed up access to files","l":"X"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3683","q":[
@@ -1011,8 +1011,6 @@
 {"i":89530,"s":"phys","f":"MC","qt":"bonus","n":7,"q":"What optical instrument is an essential tool used for a number of purposes in surveying, navigation, and meteorology:","c":{"W":"wallastone prism","X":"theodolite","Y":"immerect","Z":"two way parralax meter"},"a":{"t":"theodolite","l":"X"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3408","q":[
 {"i":89531,"s":"energy","f":"MC","qt":"tossup","n":8,"q":"A computer that delivers web pages is called a:","c":{"W":"web site","X":"web page","Y":"web server","Z":"web master"},"a":{"t":"web server","l":"Y"}}]},
-{"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3408","q":[
-{"i":89532,"s":"energy","f":"MC","qt":"bonus","n":8,"q":"Which is NOT an example of a record-based data model used in database development:","c":{"W":"relational model","X":"semantic data model","Y":"hierarchical model","Z":"pyramidal model"},"a":{"t":"semantic data model","l":"X"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3409","q":[
 {"i":89533,"s":"phys","f":"MC","qt":"tossup","n":9,"q":"If the velocity of a charged particle is doubled while it is moving in a circular orbit in a uniform magnetic field, what will happen to the orbital radius:","c":{"W":"it is halved","X":"it decreases by the square of the velocity","Y":"it is doubled","Z":"it remains the same"},"a":{"t":"it is doubled","l":"Y"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3409","q":[
@@ -1038,7 +1036,7 @@
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3414","q":[
 {"i":89544,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"As glaciers erode the surface over which they move, the process by which rock fragments are loosened, picked up, and carried away by glaciers is called:","a":{"t":"PLUCKING"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3415","q":[
-{"i":89545,"s":"energy","f":"SA","qt":"tossup","n":15,"q":"What is the usual name for the recent technology which is involved with the fabrication of structures measuring in the realm of molecular and atomic sizes?","a":{"t":"NANOTECHNOLOGY"}}]},
+{"i":89545,"s":"energy","f":"SA","qt":"tossup","n":15,"q":"What is the usual name for the recent technology which is involved with the fabrication of structures measuring in the realm of molecular and atomic sizes?","a":{"t":"NANOTECHNOLOGY","ac":["nanotech"]}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3415","q":[
 {"i":89546,"s":"chem","f":"SA","qt":"bonus","n":15,"q":"Occurring as a colorless crystalline salt or white powder, what substance, commonly sold in hardware stores and supermarkets, is used as an antiseptic, cleansing agent, water softener, corrosion inhibitor in antifreeze, in flux for silver soldering and in the manufacture of Pyrex glass?","a":{"t":"BORAX","ac":["SODIUM TETRABORATE DECAHYDRATE","sodium borate","sodium tetraborate"]}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3416","q":[
@@ -1264,7 +1262,7 @@
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3471","q":[
 {"i":89658,"s":"math","f":"SA","qt":"bonus","n":21,"q":"In a class of 20 students, each student speaks German, Chinese, or both. Thirteen students speak German and 17 students speak Chinese. How many speak both German and Chinese?","a":{"t":"10"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3472","q":[
-{"i":89659,"s":"energy","f":"SA","qt":"tossup","n":22,"q":"This nurse/statistician was the first person in the English speaking world to apply statistics to the study of public health and popularized the polar area diagram, or \"coxcomb\":","a":{"t":"FLORENCE NIGHTINGALE"}}]},
+{"i":89659,"s":"energy","f":"SA","qt":"tossup","n":22,"q":"This nurse/statistician was the first person in the English speaking world to apply statistics to the study of public health and popularized the polar area diagram, or \"coxcomb\":","a":{"t":"FLORENCE NIGHTINGALE","ac":["nightingale"]}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3472","q":[
 {"i":89660,"s":"ess","f":"MC","qt":"bonus","n":22,"q":"Over a time period of thousands of years, which of the following is true for the Carbon Cycle:","c":{"W":"the oceans determine atmospheric CO2 concentration","X":"the atmosphere determines the oceanic CO2 concentration","Y":"the oceans have only a minor affect on atmospheric CO2 concentration","Z":"the terrestrial CO2 reservoir directly determines the oceanic CO2 concentration"},"a":{"t":"the oceans determine atmospheric CO2 concentration","l":"W"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3473","q":[
@@ -1408,7 +1406,7 @@
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3508","q":[
 {"i":89730,"s":"energy","f":"MC","qt":"tossup","n":8,"q":"Which of the following best explains the D in DRAM:","c":{"W":"the memory must constantly be refreshed","X":"it speeds up access to data in files by using an inverted index","Y":"it allows the retention of the same data throughout the execution of a program","Z":"the memory is refreshed only once a session upon shutdown"},"a":{"t":"the memory must constantly be refreshed","l":"W"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3508","q":[
-{"i":89731,"s":"energy","f":"SA","qt":"bonus","n":8,"q":"A type of artificial intelligence that deals with designing computer systems that can comprehend and understand human languages is called:","a":{"t":"NATURAL LANGUAGE","ac":["NATURAL LANGUAGE PROCESSING"]}}]},
+{"i":89731,"s":"energy","f":"SA","qt":"bonus","n":8,"q":"A type of artificial intelligence that deals with designing computer systems that can comprehend and understand human languages is called:","a":{"t":"NATURAL LANGUAGE","ac":["NATURAL LANGUAGE PROCESSING","nlp"]}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3509","q":[
 {"i":89732,"s":"phys","f":"MC","qt":"tossup","n":9,"q":"In the first half of the 20th century, a new law of physics called the “Bose-Einstein Distribution” was formulated. This explained which of the following:","c":{"W":"how time dilation occurs with particles at sub atomic levels","X":"how energy is shared among particles in gases","Y":"how energy and mass are related at extremely low temperatures","Z":"how solids behave at extremely low temperatures"},"a":{"t":"how energy is shared among particles in gases","l":"X"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3509","q":[
@@ -1534,7 +1532,7 @@
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3540","q":[
 {"i":89793,"s":"bio","f":"SA","qt":"tossup","n":15,"q":"What publication of Rachael Carson ushered in a new era of environmental awareness in the USA?","a":{"t":"SILENT SPRING"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3540","q":[
-{"i":89794,"s":"energy","f":"SA","qt":"bonus","n":15,"q":"What are the names for the International Space Station’s first two segments?","a":{"t":"ZARYA AND UNITY"}}]},
+{"i":89794,"s":"energy","f":"SA","qt":"bonus","n":15,"q":"What are the names for the International Space Station’s first two segments?","a":{"t":"ZARYA AND UNITY","ac":["zarya and unity module"]}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3541","q":[
 {"i":89795,"s":"energy","f":"MC","qt":"tossup","n":16,"q":"A computer virus that can hide in an executable program is called a:","c":{"W":"raid virus","X":"boot sector virus","Y":"exterminator","Z":"file virus"},"a":{"t":"file virus","l":"Z"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3541","q":[

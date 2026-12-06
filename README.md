@@ -12,16 +12,16 @@ Created by **Henry Lu** ([UnweidlyKhan349](https://github.com/UnweidlyKhan349) o
 
 Under the hood it's a static site (a searchable question database, a solo buzzer trainer, a peer-to-peer multiplayer mode, and starred questions kept per device) written in plain HTML/CSS/JS, with no build step, JavaScript framework or server of its own to run, so it can be deployed straight to GitHub Pages or any static host. The optional extras use a [Supabase](https://supabase.com) project: accounts, the Multiplayer room list and relay, and question reports, through the database schema in `supabase/schema.sql`, plus one small Edge Function that hands out TURN logins for Multiplayer (`supabase/functions/turn-credentials`). Without a project everything else still works. Its look follows [QB Reader](https://www.qbreader.org/), the quizbowl reader: Bootstrap 5.3's stylesheet (a copy of 5.3.8 served by the site itself, `css/bootstrap.min.css`) with Light, Night and Auto themes.
 
-**Current question bank: 107,605 questions from 115 sets** (58,266 tossups / 49,339 bonuses; 66,186 short answer / 41,419 multiple choice), including **601 visual questions** whose figures (607 images) are shown with the question. Every question links to where it's published, and 63,008 of those links open the packet at the question's page or line.
+**Current question bank: 107,593 questions from 115 sets** (58,261 tossups / 49,332 bonuses; 66,181 short answer / 41,412 multiple choice), including **601 visual questions** whose figures (607 images) are shown with the question. Every question links to where it's published, and 62,997 of those links open the packet at the question's page or line.
 
 | Subject | Questions |
 |---|---|
 | Biology | 23,563 |
-| Earth & Space | 22,563 |
+| Earth & Space | 22,556 |
 | Physics | 21,052 |
 | Math | 17,204 |
 | Chemistry | 20,263 |
-| Energy | 2,960 |
+| Energy | 2,955 |
 
 This README covers what the site does, how it's built, the data format, and how to run and test it. Where the questions came from and how they were cleaned is in [docs/data-history.md](docs/data-history.md), the per-tournament counts are in [docs/tournaments.md](docs/tournaments.md), and site changes are in [CHANGELOG.md](CHANGELOG.md).
 

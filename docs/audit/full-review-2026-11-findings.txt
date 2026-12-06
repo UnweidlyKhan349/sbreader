@@ -43742,3 +43742,1095 @@
 90626|not|carboxyl ;; hydroxyl
 90627|alt|li, be, b, c ;; lithium beryllium boron carbon
 90627|not|lithium, beryllium, boron, nitrogen
+90631|alt|erwin schrodinger ;; schroedinger
+90631|not|heisenberg ;; bohr
+90633|not|C10H8 ;; C5H5
+90635|not|C6H12O6
+90638|alt|zinc sulfide ;; zinc and sulphur ;; zinc, sulfur
+90638|not|zinc ;; zinc oxide
+90639|alt|magnesium oxide ;; magnesium, oxygen
+90642|not|+1 ;; -2
+90649|alt|critical point ;; critical temp ;; Tc
+90649|not|triple point
+90650|alt|B, O, F ;; boron oxygen fluorine ;; boron, oxygen, fluorine
+90650|not|fluorine, oxygen, boron ;; oxygen, boron, fluorine
+90651|alt|actinoids ;; actinide series ;; actinide
+90651|not|lanthanides
+90652|alt|an aldehyde ;; ketone
+90652|not|carboxylic acid ;; alkene
+90653|alt|aluminium ;; Al
+90656|alt|Br
+90656|not|chlorine ;; iodine
+90657|alt|C, Si, Ge, Sn, Pb ;; carbon silicon germanium tin lead
+90657|not|carbon, silicon, germanium, tin
+90669|alt|900 mL ;; 900 ml ;; 0.9 L
+90669|not|1000 mL ;; 450 mL
+90673|alt|O
+90673|not|carbon ;; hydrogen
+90678|alt|three
+90683|not|deposition ;; vaporization
+90686|alt|hydrogen gas and a base ;; H2 and a base ;; hydrogen and metal hydroxide
+90686|not|hydrogen and an acid
+90688|not|phenol ;; phenol red
+90690|alt|Rn
+90690|not|radium ;; uranium
+90692|alt|4 m ;; 4 molal
+90692|not|2 ;; 0.004
+90693|alt|H2 ;; hydrogen gas
+90693|not|oxygen
+90695|alt|NH4Cl
+90695|not|ammonium chlorate ;; ammonia chloride
+90696|alt|ethanoic acid ;; CH3COOH
+90696|not|citric acid ;; formic acid
+90698|alt|3c-2e bonds ;; three center two electron bond ;; three-center bonds
+90698|not|hydrogen bonding ;; ionic bonding
+90701|not|Na2CO3 ;; NaOH
+90705|alt|aluminium ;; Al
+90706|alt|salt
+90706|not|base ;; acid
+90707|alt|soaps
+90708|alt|sulfur trioxide
+90708|not|SO2 ;; sulfur dioxide
+90712|alt|peptide ;; peptide linkage ;; amide bond
+90712|not|glycosidic bond ;; ester bond
+90716|alt|s ;; s-orbital ;; s orbital
+90716|not|p orbital
+90717|alt|109.5 ;; 109.47 ;; 109.5°
+90717|not|120 degrees ;; 90 degrees
+90747|not|hexane ;; butane
+90748|alt|8
+90748|not|6 ;; 10
+90749|alt|sodium metal ;; Na ;; liquid sodium
+90749|not|chlorine
+90755|alt|H2CO3
+90755|not|carbonate ;; carbon dioxide
+90756|alt|sulphurous acid
+90756|not|sulfuric acid
+90757|not|Mg2N3 ;; MgN
+90758|not|cyclobutene ;; butane
+90762|alt|2
+90764|alt|water and acetic acid ;; ethanoic acid and water
+90764|not|acetic acid ;; citric acid and water
+90765|alt|100000 ;; 1e5 ;; 10^5
+90765|not|100 ;; 5
+90766|alt|2-
+90766|not|+2 ;; -1
+90772|alt|zinc and copper ;; copper, zinc ;; Cu, Zn
+90772|not|copper and tin
+90776|alt|twelve
+90776|not|8 ;; 6
+90793|alt|three
+90793|not|2 ;; 4
+90797|alt|180 ;; 180° ;; 180 degree
+90797|not|120 ;; 109.5
+90798|alt|120 ;; 120° ;; 120 degree
+90798|not|109.5 ;; 180
+90800|not|11.7 ;; 2
+90814|alt|TCDD ;; 2,3,7,8-TCDD ;; tetrachlorodibenzodioxin
+90815|alt|defoliant ;; herbicide ;; to defoliate
+90815|not|insecticide ;; fertilizer
+90816|alt|carbon-carbon double bonds ;; double bond ;; C=C
+90816|not|triple bonds ;; hydroxyl groups
+90817|alt|Antoine Lavoisier ;; Antoine Laurent Lavoisier
+90817|not|Priestley ;; Scheele
+90818|alt|H2S ;; hydrogen sulphide
+90818|not|sulfur dioxide ;; ammonia
+90819|alt|iron and cobalt ;; iron, nickel ;; Fe, Co
+90820|alt|O
+90820|not|silicon
+90822|alt|NO2
+90822|not|nitric oxide ;; ozone
+90824|alt|1s2 2s2 2p6 ;; [Ne] ;; 1s^2 2s^2 2p^6
+90824|not|1s2 2s2 2p6 3s1 ;; 1s2 2s2 2p5
+90830|alt|angular momentum ;; l ;; orbital angular momentum quantum number
+90830|not|principal quantum number ;; spin quantum number
+90832|not|C6H6
+90833|alt|two
+90834|alt|Wilhelm Conrad Roentgen ;; Rontgen ;; Wilhelm Rontgen
+90834|not|Becquerel ;; Curie
+90843|alt|increases ;; it goes up ;; gets more concentrated
+90843|not|decreases ;; stays the same
+90844|not|tellurium ;; titanium
+90845|alt|Hall-Heroult ;; Hall-Heroult process ;; Hall Heroult process
+90845|not|Haber process ;; Bayer process
+90846|not|sol ;; emulsion
+90847|alt|S
+90847|not|enthalpy
+90848|alt|monoclinic sulfur ;; beta sulfur ;; beta
+90848|not|rhombic ;; orthorhombic
+90850|alt|p orbitals ;; unhybridized p ;; p
+90850|not|sp2 orbitals ;; s orbitals
+90852|alt|two pi and one sigma ;; 2 pi 1 sigma ;; 1 sigma 2 pi
+90852|not|three sigma bonds ;; one pi and two sigma
+90853|not|galactose ;; lactose
+90854|alt|Mg ;; Mg2+ ;; magnesium ion
+90854|not|iron ;; manganese
+90857|alt|B vitamins ;; vitamin B ;; B complex
+90857|not|vitamin C ;; vitamin A
+90859|alt|Boyle ;; Boyles law ;; Boyle's
+90859|not|Charles's law ;; Gay-Lussac's law
+90861|not|lithium chlorate ;; lithium hypochlorite
+90862|not|H3PO4 ;; H3PO2
+90863|not|C2H4 ;; C2H6
+90864|alt|CnH(2n)
+90864|not|CnH2n+2 ;; CnH2n-2
+90866|alt|Rutherford ;; D. Rutherford
+90866|not|Lavoisier ;; Priestley
+90868|not|ethylene ;; ethene
+90869|alt|four
+90869|not|2
+90870|not|C6H12O6
+90872|alt|D-glucose ;; dextrose
+90872|not|fructose ;; galactose
+90875|alt|polar covalent ;; polar bond ;; polar covalent bonding
+90875|not|ionic bond ;; nonpolar covalent bond
+90878|alt|6
+90878|not|4 ;; 8
+90879|alt|orange-red ;; brick red ;; red-orange
+90879|not|green ;; crimson
+90880|alt|base ;; a hydroxide ;; metal hydroxide
+90880|not|an acid ;; a salt
+90881|not|density ;; surface tension
+90882|not|hydrated ;; hygroscopic
+90883|alt|1+
+90883|not|-1 ;; +3
+90884|alt|o-xylene ;; ortho xylene ;; orthoxylene
+90884|not|meta-xylene ;; para-xylene
+90885|alt|m-xylene ;; meta xylene ;; metaxylene
+90885|not|ortho-xylene ;; para-xylene
+90886|alt|p-xylene ;; para xylene ;; paraxylene
+90886|not|ortho-xylene ;; meta-xylene
+90889|alt|unit cell ;; the unit cell
+90889|not|crystal lattice
+90892|not|diamond ;; coal
+90893|alt|He
+90893|not|neon ;; hydrogen
+90894|alt|silicon dioxide ;; silica
+90894|not|SiO ;; SiC
+90895|alt|Josiah Willard Gibbs ;; Willard Gibbs ;; Gibbs
+90895|not|Helmholtz ;; Boltzmann
+90896|not|Avogadro's number ;; STP
+90897|alt|MgSO4 ;; MgSO4.7H2O
+90897|not|magnesium sulfite ;; calcium sulfate
+90898|alt|Ni
+90898|not|cobalt ;; copper
+90899|alt|C6H6
+90899|not|toluene ;; phenol
+90900|not|germanium ;; gadolinium
+90901|alt|H ;; heat content ;; delta H
+90901|not|entropy ;; internal energy
+90902|alt|noble gas compound ;; compound of xenon ;; xenon hexafluoroplatinate
+90902|not|a krypton compound
+90903|not|aurum ;; plumbum
+90904|not|stannum ;; tungstenum
+90905|alt|oxygen 8 ;; oxygen, atomic number 8 ;; O, 8
+90905|not|sulfur, 16
+90906|alt|-COOH ;; CO2H ;; carboxyl
+90906|not|OH ;; CHO
+90907|alt|decanoic ;; n-decanoic acid
+90907|not|decanol ;; nonanoic acid
+90910|alt|sulphur dioxide
+90910|not|sulfur trioxide ;; sulfuric acid
+90912|alt|ester ;; esters
+90912|not|ether ;; ketone
+90913|alt|van der Waals radii ;; vdW radius ;; Van der Waals
+90913|not|covalent radius ;; ionic radius
+90914|alt|boron, oxygen, fluorine ;; B, O, F ;; boron oxygen fluorine
+90914|not|fluorine, oxygen, boron ;; oxygen, boron, fluorine
+90915|not|C4H8 ;; C4H10
+90916|not|C5H10 ;; C5H6
+90917|alt|C ;; vit c
+90917|not|vitamin B ;; vitamin E
+90918|alt|A ;; vit a
+90918|not|vitamin D ;; vitamin E
+90919|alt|4.18 J ;; 4.184 J
+90919|not|4180 ;; 1
+90920|alt|4+
+90920|not|+6 ;; -2
+90922|alt|Na3AlF6 ;; sodium hexafluoroaluminate
+90922|not|bauxite ;; alumina
+90924|alt|disulfuric acid ;; H2S2O7 ;; pyrosulfuric
+90924|not|sulfur trioxide ;; sulfurous acid
+90925|alt|4
+90925|not|3
+90926|alt|peptide ;; peptide linkage ;; amide bond
+90926|not|glycosidic bond ;; ester bond
+90928|alt|methyl alcohol ;; CH3OH
+90928|not|ethanol ;; methane
+91053|a|ENANTIOMERS|STEREOISOMERS is too broad because diastereomers are also stereoisomers; only enantiomers are non-superimposable mirror images
+91053|alt|optical isomers ;; mirror image isomers
+91053|not|diastereomers ;; geometric isomers
+90929|not|ruthenium ;; rubidium
+90930|alt|polythene ;; polyethene ;; PE
+90930|not|polystyrene ;; polypropylene
+90931|alt|polytetrafluoroethene ;; teflon ;; PTFE
+90931|not|polyethylene ;; PVC
+90933|alt|E ;; vit e
+90933|not|vitamin K ;; vitamin D
+90934|alt|D ;; vit d
+90934|not|vitamin K
+90935|alt|hydroxybenzene ;; carbolic acid
+90935|not|benzene ;; benzyl alcohol
+90937|alt|A ;; vit a
+90937|not|vitamin D
+90938|not|hafnium ;; hassium
+90939|alt|6 hours ;; 6 ;; 6 h
+90939|not|12 hours ;; 3 hours
+90941|alt|milk sugar
+90941|not|sucrose ;; glucose
+90950|alt|0 ;; 0 F ;; 0°F
+90950|not|-18 ;; 32
+90951|not|livermorium ;; lanthanum
+90952|alt|Br ;; Br2
+90952|not|iodine ;; chlorine
+90954|alt|ligands
+90954|not|complex ion ;; chelate
+90955|alt|Ce
+90955|not|lanthanum ;; praseodymium
+90960|not|C70 ;; C6
+90968|alt|Antoine Lavoisier
+90968|not|Cavendish ;; Priestley
+90971|alt|carbonate ;; CO3^2- ;; CO3 2-
+90971|not|carbonic acid ;; hydrogen carbonate
+90972|alt|HOCl
+90972|not|HClO2 ;; HClO3
+90981|alt|109.5 ;; 109.47 ;; 109.5°
+90981|not|120 ;; 90
+90985|not|238 ;; 94
+90986|alt|carbohydrate ;; sugar ;; monosaccharide
+90986|not|lipids ;; proteins
+91002|not|Ca2N3 ;; CaN
+91006|alt|caesium ;; Cs
+91006|not|francium ;; rubidium
+91008|alt|O
+91008|not|tellurium ;; polonium
+91010|not|+4 ;; +6
+91011|alt|it decreases ;; decreases ;; gets smaller
+91011|not|increases ;; stays the same
+91013|alt|noble gas ;; inert gases ;; group 18
+91013|not|halogens ;; alkaline earths
+91014|not|40 ;; -32
+91016|alt|Antoine Lavoisier ;; Antoine Laurent Lavoisier
+91016|not|Dalton ;; Mendeleev
+91017|alt|potash alum ;; potassium alum
+91017|not|borax ;; Epsom salt
+91019|not|LiO ;; Li2O
+91020|alt|sodium carbonate
+91020|not|NaHCO3 ;; NaOH
+91021|not|H2SO4 ;; H2SO3
+91022|alt|HIO4
+91022|not|HIO3 ;; HI
+91023|alt|sodium fluoride
+91023|not|NaF2 ;; Na2F
+91024|not|chlorite ;; chlorate
+91025|alt|Ge
+91025|not|silicon ;; tin
+91026|alt|grain alcohol
+91026|not|methanol ;; propanol
+91027|alt|94 ;; 94 percent
+91027|not|188% ;; 47%
+91028|not|graphite ;; ruby
+91029|alt|Er
+91029|not|europium ;; holmium
+91031|alt|N,N-dimethylformamide ;; dimethyl formamide
+91031|not|dimethyl sulfoxide ;; dimethylacetamide
+91032|alt|alloy of mercury ;; mercury alloy
+91033|alt|3 ;; plus 3
+91033|not|+5 ;; +4
+91034|alt|1/6 ;; 1 to 6
+91034|not|6:1 ;; 1:2
+91037|alt|USA ;; US ;; America
+91037|not|France ;; Canada
+91040|alt|5
+91040|not|four ;; six
+91043|alt|allotrope ;; allotropes ;; allotropy
+91043|not|isotope ;; isomer
+91044|alt|hexagons ;; hexagonal rings
+91044|not|tetrahedral ;; cubic
+91045|alt|cis-trans ;; cis, trans
+91045|not|cis ;; trans
+91046|alt|lanthanoids ;; lanthanide series
+91046|not|actinides ;; transition metals
+91047|not|+7 ;; +3
+91049|alt|colour writing ;; writing with color
+91049|not|color separation
+91055|alt|the triple point
+91055|not|critical point ;; boiling point
+91057|alt|5.6 ;; 5.6 L
+91057|not|11.2 liters ;; 22.4 liters
+91060|alt|6.02e24 ;; 6.022 x 10^24 ;; 6.02 x 10^24
+91060|not|6.02 x 10^23 ;; 6.02 x 10^22
+91061|alt|Dy
+91061|not|terbium ;; holmium
+91063|alt|49 g ;; 49
+91063|not|98 grams ;; 24.5 grams
+91069|alt|mercury and bromine ;; Hg and Br ;; mercury, bromine
+91069|not|gallium and mercury
+91071|alt|protium ;; H-1 ;; H
+91071|not|deuterium ;; helium
+91072|alt|lead and gold ;; Au and Pb ;; gold, lead
+91072|not|gold and tin
+91080|alt|420 cc ;; 420 ;; 420 cm^3
+91080|not|105 cubic centimeters ;; 840 cubic centimeters
+91085|alt|sulphur ;; N ;; S
+91085|not|carbon ;; chlorine
+91087|alt|digoxin ;; digitoxin
+91087|not|quinine ;; atropine
+91090|alt|CO2
+91090|not|hydrogen ;; carbon monoxide
+91091|alt|silica ;; silicon(IV) oxide
+91091|not|silicon monoxide ;; silicon carbide
+91092|alt|Fe
+91092|not|aluminum ;; copper
+91093|alt|sp3d ;; dsp3 ;; sp^3d
+91093|not|sp3 ;; sp3d2
+91094|alt|conjugated diene ;; 1,3-dienes
+91094|not|cumulated dienes ;; isolated dienes
+91095|not|benzene ;; hexane
+91096|alt|isomer ;; structural isomers
+91096|not|isotopes ;; enantiomers
+91101|alt|0 ;; 0 K ;; absolute zero
+91101|not|273 K ;; 298 K
+91103|alt|polymer ;; macromolecules
+91103|not|monomers ;; copolymers
+91105|alt|specific heat capacity ;; specific heat
+91105|not|heat of fusion ;; enthalpy
+91106|alt|S
+91106|not|enthalpy ;; free energy
+91107|alt|760 mmHg ;; 760 mm Hg ;; 760 torr
+91107|not|76 ;; 29.92
+91110|not|specific gravity
+91111|alt|it is halved ;; volume is cut in half ;; decreases by half
+91111|not|doubles ;; stays the same
+91113|not|density ;; surface tension
+91114|alt|pascal second ;; Pa s
+91114|not|stokes
+91119|alt|E. O. Lawrence ;; Ernest Lawrence
+91119|not|Fermi ;; Rutherford
+91120|alt|two
+91120|not|1 ;; 6
+91121|alt|N2O ;; nitrous oxide
+91121|not|nitric oxide ;; nitrogen dioxide
+91122|alt|it is higher ;; higher boiling point
+91122|not|lower ;; same
+91130|alt|-273 ;; -273.15 C
+91130|not|273.15 ;; -459.67
+91133|alt|fat ;; lipids
+91133|not|protein ;; carbohydrate
+91145|alt|boiling ;; it boils
+91145|not|evaporates ;; freezes
+91150|alt|oxidization ;; loss of electrons
+91150|not|reduction
+91151|alt|trinitrotoluene
+91151|not|dynamite ;; nitroglycerin
+91156|alt|ethane-1,2-diol ;; 1,2-ethanediol
+91156|not|ethanol ;; methanol
+91158|alt|H2O
+91158|not|ethanol ;; hexane
+91160|alt|graphite carbon ;; plumbago
+91160|not|diamond ;; charcoal
+91162|alt|CH3OH
+91162|not|ethanol ;; isopropanol
+91163|alt|propanone ;; 2-propanone ;; dimethyl ketone
+91163|not|ethanol ;; isopropanol
+91164|alt|increases ;; it increases ;; goes up
+91164|not|decrease ;; stay the same
+91166|alt|less than water ;; lower than water ;; less dense than water
+91166|not|greater than ;; equal to
+91167|not|C2H4 ;; C2H6
+91168|alt|methanoic acid ;; HCOOH ;; HCO2H
+91168|not|acetic acid ;; carbonic acid
+91170|alt|mercury and bromine ;; Hg and Br ;; mercury, bromine
+91170|not|gallium and mercury
+91178|alt|increases ;; it increases ;; more ice
+91178|not|decrease ;; remain the same
+91180|alt|water and carbon dioxide ;; CO2, H2O ;; H2O and CO2
+91180|not|carbon monoxide and water ;; carbon and water
+91184|alt|the cathode ;; negative electrode ;; the negative electrode
+91184|not|anode ;; positive electrode
+91185|alt|water ;; water first ;; put water in first
+91185|not|acid ;; the acid
+91186|alt|isomer ;; structural isomers ;; constitutional isomers
+91186|not|isotopes ;; allotropes
+91189|alt|isopropyl alcohol ;; isopropanol ;; isopropyl rubbing alcohol
+91189|not|ethanol ;; wood alcohol
+91192|alt|fermenting ;; by fermentation ;; fermenting grain
+91192|not|hydration of ethylene ;; synthesis from ethylene
+91195|alt|carbon, hydrogen, and oxygen ;; C H O ;; oxygen, hydrogen, carbon
+91195|not|carbon, hydrogen, nitrogen
+91197|alt|aluminium ;; Al
+91197|not|iron ;; tin
+91199|alt|hydrogen chloride ;; muriatic acid
+91199|not|sulfuric acid ;; nitric acid
+91201|alt|Dmitri Ivanovich Mendeleev ;; Mendeleyev
+91201|not|Moseley ;; Lavoisier
+91208|alt|-40 degrees ;; -40 C ;; minus 40
+91208|not|40 ;; -72
+91213|alt|2 g ;; 2 ;; two grams
+91213|not|1 gram ;; 4 grams
+91214|alt|increases ;; it increases ;; gets hotter
+91214|not|decrease ;; stay the same
+91215|alt|a catalyst ;; catalysts ;; catalytic agent
+91215|not|enzyme ;; inhibitor
+91225|alt|Cr
+91225|not|iridium ;; chlorine
+91226|alt|silver halides ;; AgBr ;; AgCl
+91226|not|silver nitrate ;; silver sulfide
+91227|alt|U
+91227|not|neptunium ;; plutonium
+91230|alt|aluminium ;; Al ;; aluminum metal
+91230|not|alumina ;; bauxite
+58535|rm||ENERGY STAR clothes dryers now exist, so all four options are valid ways to cut dryer energy use
+59264|a|KEROSENE, WOOD, NATURAL GAS, COAL|Natural gas stationary combustion emits far more CO2 per year in the US than wood or kerosene
+59264|alt|4, 1, 3, 2 ;; kerosene, wood, natural gas, coal
+59474|a|X|Venezuela puts Central and South America above Eurasia in proven oil reserves outside the Middle East
+61084|a|TIME OF USE|Key is right but the ALSO ACCEPTED entries PEAK USE and REAL-TIME PRICING are not time of use
+91232|not|hydrogen
+91239|alt|PTFE ;; polytetrafluoroethylene
+91241|alt|Grignard reagent
+91276|alt|Si
+91882|alt|methanal
+91885|alt|vulcanisation
+91886|alt|K
+91886|not|sodium
+91887|alt|Hg
+91890|not|glucose ;; fructose
+91908|alt|water and carbon dioxide
+91915|alt|O3
+91956|alt|Tyndall
+91972|alt|saccharine
+91977|not|Rosalind Franklin
+91990|alt|yellow cake
+92016|alt|ethane-1,2-diol ;; glycol
+92016|not|propylene glycol
+92025|alt|4 degrees ;; 4 C
+92036|alt|1 g
+92038|alt|aluminum, cobalt, and nickel ;; Al, Co, Ni
+92061|alt|Cu
+92075|alt|Rn ;; radon gas
+92097|alt|methyl mercury
+92097|not|mercury ;; dimethylmercury
+92117|alt|C6H6
+96414|alt|1 sigma and 2 pi ;; two pi bonds and one sigma bond
+96415|not|-3 ;; +5
+97516|alt|Mendeleyev
+97520|alt|paraxylene
+97520|not|ortho-xylene ;; meta-xylene
+97522|alt|He
+97522|not|neon
+97523|not|-3 ;; +5
+56390|alt|deductive and inductive
+56638|alt|1F4, 3E8, BB8
+57517|alt|hydropower, nuclear, conventional coal, natural gas
+57780|alt|petroleum ;; oil
+58282|alt|Earth Simulator
+58555|alt|Gagarin
+58736|not|Africa
+59018|alt|embedded energy
+59302|alt|Hubbert peak ;; peak petroleum
+59560|alt|CA
+59724|alt|three gorges
+59908|alt|B
+60462|alt|Edwin L. Drake
+60846|alt|Tanganyika
+60857|alt|the Montreal Protocol
+60857|not|Kyoto Protocol
+61037|alt|DR
+61155|alt|grid-parity
+61260|alt|LCOE ;; levelized cost of energy ;; levelized cost of electricity
+61568|alt|Pacific
+61568|not|Atlantic Ocean
+61655|alt|E-15
+61684|alt|hydro ;; hydroelectric power
+62571|alt|hydropower ;; hydroelectric power ;; hydro
+62825|alt|US ;; USA ;; United States of America
+63278|not|United States
+63459|alt|CHP ;; co-generation
+63638|alt|3D printed
+63660|alt|1, 3 ;; 1 3
+63783|alt|RFS ;; renewable fuel standard
+75843|a|OIL, HYDROELECTRICITY, NUCLEAR, COAL|Oil supplies about 1 to 3 percent of US electricity, less than hydro at about 7 percent
+81647|a|Y|Biomass supplies about 4.8 quads, roughly twice hydropower's 2.5 quads
+64241|alt|nuclear ;; nuclear energy
+64290|not|Kyoto Protocol
+64398|alt|UChicago
+64547|alt|complementary metal-oxide-semiconductor
+64632|not|Saudi Arabia ;; Mexico
+64744|alt|Argonne National Laboratory ;; ANL
+66709|alt|Atlantic Ocean
+66852|alt|all three ;; 1, 2, 3
+66978|alt|principal components analysis
+67326|alt|deep neural network ;; deep neural networks
+67561|alt|Mississippi River
+67561|not|Missouri River
+67898|alt|hidden layers ;; hidden layer
+72506|alt|artificial neural network ;; ANN ;; neural net
+73012|not|Greenland
+74826|alt|kilobyte, megabyte, gigabyte, terabyte
+75638|alt|id
+75689|alt|alpha beta gamma delta epsilon
+76787|alt|France, Brazil, India, China
+76808|alt|Colorado
+77782|alt|Marie Sklodowska Curie
+77806|alt|2001 Mars Odyssey ;; Odyssey
+77965|alt|UK ;; Great Britain ;; Britain
+78257|alt|Sputnik 1 ;; Sputnik I
+78433|alt|waste prevention
+79149|alt|Pennsylvania and Illinois
+79307|alt|line plot
+79574|alt|efficiency
+79683|alt|1 and 2
+79695|alt|tidal power, Maine
+79728|alt|1,3,4
+79786|alt|nuclear power
+79794|alt|independent variable
+79874|alt|TMI
+79888|alt|Hubbert peak ;; peak petroleum
+80024|alt|Badwater Basin
+80592|alt|independent variable
+80592|not|dependent
+80618|alt|0x15
+80618|not|21
+80620|alt|geothermal and hydropower ;; hydroelectric and geothermal ;; geothermal and hydro
+80633|alt|hydroelectric power ;; hydroelectricity ;; hydro
+80820|alt|U.S. Nuclear Regulatory Commission
+80923|not|United States
+80944|alt|TB ;; 1 terabyte
+80944|not|gigabyte ;; petabyte
+81014|alt|control group
+81014|not|experimental group
+81019|alt|nuclear power
+81060|alt|Marianas Trench
+81386|alt|drop height ;; height of drop
+81437|alt|Kyoto Treaty
+81437|not|Paris Agreement
+81583|alt|Washington State
+81583|not|Oregon
+81670|alt|Manhattan Project
+81707|alt|shale gas
+81834|alt|double blind ;; double-blind study
+81834|not|single-blind
+81847|alt|Ohio River
+81874|alt|Mojave ;; the Mojave Desert
+81880|alt|none ;; no
+81881|alt|3 2 1 4
+81987|alt|three gorges ;; Three Gorges Dam
+82126|alt|Organization of the Petroleum Exporting Countries
+82340|alt|Sally K. Ride ;; Ride
+82690|alt|petroleum
+82690|not|coal
+82803|alt|2, 4, 1, 3
+82971|alt|Lawrence Berkeley National Laboratory ;; Berkeley Lab ;; LBL
+83241|alt|Argonne ;; Argonne National Laboratory
+84492|alt|id
+85202|rm||Time-dependent: "recently landed" and "currently at an 11-year high" were true only when written
+89532|rm||Both semantic data model and pyramidal model are not record-based models, so two choices fit
+85537|alt|five
+85555|alt|qbit ;; quantum bit
+85555|not|bit
+88258|alt|TB
+88258|not|gigabyte
+88273|alt|static ram ;; SRAM
+88273|not|dynamic random access memory
+88332|not|ego ;; superego
+88355|not|byte ;; bit
+88368|alt|burrhus frederic skinner ;; bf skinner
+88420|alt|.101
+88500|alt|earth, air, fire, water ;; fire, air, water, earth
+88763|alt|beginners all purpose symbolic instruction code
+88796|alt|1001, 11, 9 ;; binary 1001 octal 11 hex 9
+88809|alt|aether ;; quintessence
+88911|alt|binary coded decimal
+88958|alt|double byte character set
+89006|alt|modulator demodulator
+89055|alt|tcp ip
+89115|not|NASA and NIH
+89234|alt|carl gustav jung ;; jung
+89284|alt|occams razor ;; occam's razor ;; ockhams razor
+89286|not|hub ;; amplifier
+89334|alt|internet
+89545|alt|nanotech
+89659|alt|nightingale
+89731|alt|nlp
+89794|alt|zarya, unity ;; zarya and unity module
+89832|alt|first american woman to fly in space ;; first us woman in space
+89837|alt|guion bluford ;; guion s. bluford
+89837|not|Ronald McNair ;; Mae Jemison
+89838|alt|first crewed spacecraft ;; first manned spaceflight
+89947|alt|12
+89955|alt|first manned moon landing ;; first moon landing
+89972|alt|gene cernan ;; eugene cernan
+89972|not|Neil Armstrong
+90640|alt|georges leclanche ;; leclanche
+91249|alt|modulator demodulator ;; modulate demodulate
+91251|not|1111
+91255|not|103000
+91260|alt|x^2+2x+3
+91261|alt|microcode, machine language, assembler language, basic
+91262|alt|fortran, algol, basic, pascal
+91272|alt|identification, environment, data, procedure
+91275|alt|arithmetic logic unit and control unit
+91291|not|integrated circuit
+91295|not|1110 ;; 0011
+91299|alt|list
+91312|not|random
+91313|not|-6
+91328|not|EF
+91341|not|-2
+91345|not|122
+91348|alt|6 ;; column six
+91350|not|Lord Byron
+91352|not|0101
+91355|alt|45 hex ;; 0x45 ;; 45h
+91357|alt|0-255 ;; 0 to 255
+91358|alt|f
+91363|alt|50 45 40 ;; 50, 45, 40
+56122|a|23|Obliquity is about 23.4 degrees, so it rounds to 23, not 24 (24 is wrongly listed as accepted)
+91370|alt|a queue
+91370|not|stack
+91372|alt|compile link load ;; compile, link, load
+91373|alt|sector
+91373|not|cylinders
+91376|alt|dir
+91377|alt|1000
+91378|alt|infinite loop ;; it loops forever
+91380|alt|autoexec ;; autoexec.bat
+91394|alt|0, 1, and hi-z ;; 0, 1, high impedance ;; low, high, and high impedance
+91394|not|0 and 1
+91397|not|43
+91399|alt|type
+91404|not|rewrite
+91406|not|-5
+91408|alt|5 8 11 ;; 5, 8, 11
+91412|alt|Y := SUM/N ;; y = sum/n
+91417|alt|defines a function ;; defines a function fnd of v and a
+91426|alt|static scoping ;; static
+91427|alt|object oriented ;; oop
+91431|alt|1024 bytes ;; 1,024
+91458|alt|com exe bat ;; com, exe, bat
+91462|alt|blaise pascal
+91465|alt|garbage in garbage out
+91473|alt|computer aided manufacturing
+91474|alt|computer aided design
+91475|alt|bell telephone laboratories ;; at&t bell laboratories
+91477|alt|beginners all purpose symbolic instruction code
+91479|alt|hex
+91480|alt|ics ;; integrated circuit ;; chips
+91487|not|print
+91488|not|reset
+91489|not|delete
+91499|not|exponentiation
+91502|alt|hard disk, ega, laser printer ;; hard disk, ega, laser
+91511|alt|spreadsheet ;; spreadsheet programs
+91519|alt|parity bit
+91532|alt|baud rate
+91541|alt|reduced instruction set computing
+91544|alt|programmable read only memory
+91547|alt|albert gore jr ;; al gore jr
+91686|alt|ca
+91689|alt|denali, alaska ;; mount mckinley, alaska
+91764|alt|wa
+91768|alt|the andes
+91861|alt|12
+91863|alt|usa ;; united states of america ;; us
+91865|alt|dead sea
+91868|alt|printing press ;; movable type printing press
+91895|alt|valentina tereshkova
+91913|alt|dam ;; dams
+91927|alt|sir isaac newton
+91975|alt|irene joliot curie ;; joliot curie
+91975|not|Marie Curie
+91976|alt|gerty theresa cori
+91978|alt|rosalyn sussman yalow
+91981|alt|alan b shepard ;; al shepard
+91984|alt|giant sequoia, sequoia national park ;; giant sequoia in sequoia national park
+91992|alt|united states department of energy ;; doe
+92022|alt|thomas alva edison
+92029|alt|ak
+92037|alt|uss nautilus
+92068|alt|charles yeager ;; chuck yeager
+92441|alt|john bardeen
+92443|alt|ferdinand braun
+92719|alt|james maxwell
+93039|alt|marie sklodowska curie
+97526|alt|blaise pascal
+118124|alt|to collect more data to prove the hypothesis ;; number 1
+55997|alt|the big dipper
+56010|alt|the sun ;; sol
+56011|not|mars
+56024|alt|90 degrees ;; +90 degrees
+56025|alt|milky way ;; the milky way galaxy ;; milky way galaxy
+56046|alt|gravitation ;; gravitational force
+56047|alt|mercury, venus, mars, jupiter, saturn ;; saturn, jupiter, mars, venus, mercury
+56060|alt|big bang theory
+56060|not|steady state
+56070|alt|precambrian eon ;; pre-cambrian
+56070|not|phanerozoic
+56071|alt|cenozoic era
+56071|not|mesozoic
+56073|alt|sulfur dioxide and nitrogen oxides ;; sox and nox ;; so2 and nox
+56075|alt|right ascension and declination ;; right ascension, declination
+56093|alt|swell ;; swells ;; ocean swell
+56110|alt|jupiter and mars ;; mars and jupiter
+56123|alt|andromeda galaxy ;; m31
+56124|alt|constellation
+56144|alt|1000 ;; 1000 millibars
+56159|alt|uranus planet
+56159|not|neptune
+56207|alt|gravitational force ;; gravitation
+56221|not|mars
+56222|not|neptune
+56258|not|ethane
+56270|alt|1 ;; 1.00
+56288|alt|metalimnion
+56288|not|halocline
+56291|alt|10000 ;; 10000 km ;; 1e4
+56320|alt|gravitational force ;; gravitation
+56356|alt|comet ;; comets
+56356|not|asteroids ;; asteroid
+56367|alt|cloud condensation nuclei ;; ccn ;; condensation nuclei
+56370|not|synodic period
+56405|alt|all of them ;; all four
+56406|not|evaporation ;; vaporization
+56442|alt|cepheids ;; cepheid ;; cepheid variable stars
+56456|rm||Two statements are not true (satellites can be damaged) and the "next peak 2010 to 2012" claim is out of date
+56457|alt|top left ;; upper-left
+56457|not|lower left
+56469|alt|ground-level ozone ;; tropospheric ozone
+56470|alt|jupiter and saturn ;; saturn and jupiter ;; saturn; jupiter
+56470|not|uranus and neptune
+56488|alt|ar
+56520|not|venus
+56521|not|sunset ;; midnight
+56553|not|rhyolitic
+56570|alt|43 degrees ;; 43°
+56571|alt|full phase ;; full moon
+56606|alt|bottom left ;; lower-left
+56606|not|upper left
+56614|a|W|A land breeze is a mesoscale circulation, not microscale
+56618|alt|.4 ;; 0.40
+56664|not|mesosphere ;; exosphere
+56669|not|b
+56687|alt|all of them ;; all four
+56691|alt|100x ;; 100 times
+56718|q|["In astronomical units to the first decimal place","In solar masses to the first decimal place"]|The Chandrasekhar limit is 1.4 solar masses, not astronomical units
+56718|alt|1.4 solar masses ;; 1.4 msun
+56719|alt|may 19 ;; 19 ;; may 19th
+56737|not|basaltic ;; andesitic
+56740|alt|t tauri; red giant; white dwarf
+56741|alt|upper-right ;; top right
+56741|not|lower right
+56750|alt|jan 7 ;; january 7th ;; 7 january
+56751|not|thermosphere ;; stratosphere
+56752|alt|thermosphere and stratosphere ;; thermosphere; stratosphere
+56752|not|troposphere and stratosphere
+56761|alt|neutrino
+56767|alt|cno ;; carbon, nitrogen, oxygen ;; c n o
+56768|a|193|Wien's law gives 2.898e6 nm K / 15000 K = 193 nm, not 200
+56768|alt|193 nm ;; 193.2
+56788|alt|tuesday 12:47 am ;; 12:47 am tuesday ;; 0:47
+56800|not|basaltic ;; rhyolitic
+56803|alt|fe
+56813|alt|90 degrees ;; 90°
+56817|a|OXYGEN; HELIUM; HYDROGEN|Sun's third most abundant element is oxygen, and least to most reverses the listed order
+56818|a|114155|35,000 pc x 3.2616 ly/pc = about 114,155 light years, so 114,155 years
+56818|alt|114,155 ;; 114155 years
+56846|alt|continental drift theory ;; theory of continental drift
+56856|alt|caldera
+56917|alt|atlantic ocean
+56917|not|pacific
+56927|alt|basin and range province ;; basin & range
+56940|not|plagioclase ;; albite
+57018|not|hydrogen sulfide
+57018|alt|sulfur dioxide ;; so2 ;; sulfate aerosols
+57029|alt|lahars
+57041|not|europa
+57063|alt|fringing, barrier, atoll ;; fringing; barrier; atoll
+57064|alt|high specific heat ;; specific heat capacity ;; high heat capacity
+57064|not|thermal conductivity ;; heat of vaporization
+57097|alt|hadley cell ;; hadley cells
+57109|alt|cno ;; cno-cycle ;; carbon-nitrogen-oxygen cycle
+57109|not|proton-proton chain
+57119|alt|cu
+57133|alt|divergent boundary ;; divergent plate boundary
+57133|not|convergent
+57134|alt|fumaroles
+57144|alt|2 and 4 ;; 2;4
+57167|alt|2 3 1 4 ;; 2; 3; 1; 4
+57179|alt|150 km
+57191|alt|olbers paradox ;; olbers' paradox
+57224|alt|lenticular ;; lenticular galaxy ;; s0 galaxy
+57224|not|sa
+57234|alt|saffir simpson ;; saffir-simpson scale
+57380|alt|magnetars
+57407|alt|no hydrogen ;; no hydrogen lines ;; absence of hydrogen lines
+57432|alt|1000 ;; 1e3
+57467|alt|epilimnion, thermocline, hypolimnion ;; epilimnion; metalimnion; hypolimnion
+57487|a|1, 2, 4, 3|Water at a small zenith angle has albedo about 0.05, lower than short grass at about 0.25
+57487|alt|fresh snow, old snow, short grass, water
+57488|alt|aberration ;; stellar aberration ;; annual aberration
+57488|not|parallax
+57510|alt|magellanic clouds ;; large and small magellanic clouds
+57510|not|andromeda and triangulum
+57545|not|ph ;; acidity
+57546|alt|1, 3, and 4 ;; 134
+57546|not|1 and 3 ;; 1, 2, 3, 4
+57565|alt|oxygen and nitrogen ;; n2 and o2
+57565|not|nitrogen and carbon dioxide ;; oxygen and argon
+57566|alt|ice sheet ;; continental ice sheet ;; ice cap
+57566|not|alpine ;; valley
+57597|not|venus
+57646|alt|ecliptic
+57664|alt|50 ;; 50 percent ;; 0.5
+57678|not|spring tides
+57697|alt|first quarter moon ;; first-quarter ;; 1st quarter
+57719|alt|22 years
+57747|alt|1 parsec ;; pc ;; 3.26 light years
+57779|alt|clays
+57796|rm||20,000 K is class B, which is not offered (O stars are over 30,000 K and A stars under 10,000 K)
+57797|not|aphelion
+57815|alt|streamflow ;; discharge rate
+57833|alt|45 degrees ;; 45°
+57846|not|venus
+57895|alt|10 parsecs ;; 10 pc
+57945|not|jupiter
+57994|alt|earth, titan, pluto ;; earth; titan; pluto
+57994|not|earth and titan ;; earth, titan, venus
+57995|alt|red supergiant ;; a red supergiant ;; red giant
+57996|alt|brown dwarf
+58045|alt|hubble's constant ;; h0 ;; hubble parameter
+58095|alt|ceres, juno ;; ceres; juno ;; juno and ceres
+58096|alt|4x ;; 4 times
+58131|not|east
+58145|alt|81x ;; 81 times
+58146|alt|mercury only
+58181|alt|16x ;; 16 times
+58195|alt|meteors and bolides ;; meteors; bolides
+58196|alt|22 degrees
+58216|alt|nitric acid ;; hno3
+58216|not|hydrochloric acid ;; carbonic acid
+58232|alt|zeeman ;; zeeman splitting
+58245|not|superior conjunction
+58246|alt|65 ;; 65°
+58295|alt|photosphere, chromosphere, corona ;; photosphere; chromosphere; corona
+58315|alt|118 degrees ;; 118°
+58344|alt|li
+58345|alt|all three ;; cobe, wmap, boomerang
+58389|alt|wisconsin ;; wisconsin glaciation ;; wisconsinan
+58390|alt|32 ;; 31.6 ;; 31.62
+58390|not|10 ;; 100
+58393|alt|o-type star, sun, red dwarf ;; o star; sun; red dwarf
+58394|alt|580 nm ;; 579.6
+58426|alt|comets
+58426|not|asteroid
+58435|alt|robot astronaut ;; robotic astronaut
+58436|alt|vega ;; alpha lyrae
+58436|not|polaris ;; thuban
+58462|alt|coriolis
+58501|alt|earth-like planets ;; planets like earth
+58581|alt|101.3 kpa ;; 101.325
+58585|alt|high pressure systems ;; highs
+58585|not|low pressure
+58610|alt|solar flare ;; flares
+58626|not|photosynthesis and respiration
+58633|alt|topographic map ;; contour map ;; topo map
+58656|not|oxygen ;; hydrogen
+58672|alt|300 days
+58681|a|X|The Moon's bulk composition resembles Earth's mantle, not its crust
+58703|alt|east antarctic ;; east antarctica ice sheet
+58721|alt|h ;; h2
+59034|q|["Deccan Traps in Siberia","Deccan Traps in India"]|The Deccan Traps are in India; the Siberian Traps are Permian.
+59045|rm||In May the Sun rises north of east in both hemispheres, and noon altitude below 90 degrees only rules out the equator, so no single hemisphere follows.
+59114|rm||Mercury also has water ice on its surface in permanently shadowed polar craters, so Mars is not the only other planet.
+59590|a|NORMAL|Hanging wall moving down relative to the footwall is a normal fault; reverse faults move it up.
+60196|rm||The field extends past Neptune, Pluto, the asteroid belt and 0.5 au alike, so every choice satisfies "at least" and no single answer follows.
+59887|a|EPILIMNION|The epilimnion (choice 1) is the layer oxygenated from the atmosphere; the accepted alternate 2 is the hypolimnion, which is wrong.
+58737|alt|dark
+58747|not|rock ;; methane
+58750|alt|silicon dioxide ;; SiO2 ;; silica content
+58750|not|silicon
+58760|alt|hydrocarbon
+58776|alt|between 0 and 1 ;; 0 to 1
+58785|alt|stratification ;; stratified water
+58785|not|mixed
+58791|alt|olympus
+58798|alt|surficial map ;; surficial geologic map
+58798|not|bedrock
+58836|alt|hydrogen and helium ;; helium and hydrogen ;; H and He
+58836|not|hydrogen and oxygen
+58867|alt|temp
+58876|alt|hadley, ferrel, polar ;; hadley ferrel polar
+58876|not|hadley and polar
+58886|alt|mercury transit
+58894|alt|dark energy and dark matter
+58942|alt|gulf stream
+58942|not|labrador current
+58946|not|respiration
+58947|alt|surface area to volume ;; SA:V ratio
+58981|not|oligotrophic ;; eutrophic
+59004|alt|0.01 ;; 1:100
+59004|not|1/10 ;; 100
+59035|alt|SO2
+59035|not|sulfur trioxide
+59075|alt|nazca
+59109|alt|fram strait
+59131|alt|new ;; new moon phase
+59131|not|full moon
+59147|alt|volcanic island arc
+59154|alt|O-16 and O-18 ;; 16O and 18O
+59170|alt|lenticular ;; altocumulus lenticularis
+59185|alt|K-40 and Th-232 ;; potassium and thorium
+59187|alt|tidal flexing ;; tidal friction
+59187|not|radioactive decay
+59235|alt|kuiper belt ;; kuiper
+59235|not|oort cloud
+59261|alt|sulfate ion ;; SO4
+59261|not|sulfite ;; sulfide
+59262|not|convection
+59281|alt|volcanic eruptions ;; volcanic activity
+59341|alt|triangulum
+59341|not|andromeda
+59389|alt|nebular theory ;; nebular hypothesis
+59397|alt|corona, chromosphere, photosphere
+59398|alt|rise ;; it will rise ;; uplift
+59402|alt|DU ;; dobson
+59421|alt|noreaster ;; northeaster
+59422|alt|mirror
+59451|alt|stellar nucleosynthesis
+59469|alt|Kamaehuakanaloa
+59469|not|kilauea
+59470|not|chlorine and argon
+59477|not|betelgeuse
+59481|alt|7 PM and 7 AM ;; 7am and 7pm
+59500|alt|hydrostatic equilibrium
+59506|alt|12:25 ;; 12 hours 25 minutes
+59506|not|24 hours 50 minutes
+59520|alt|x-rays ;; x rays
+59536|alt|ice cores
+59590|alt|normal fault
+59590|not|reverse ;; thrust
+59647|not|mercury
+59695|alt|uranus and venus
+59739|alt|newtonian telescope ;; newtonian reflector
+59739|not|cassegrain
+59748|not|carbon dioxide ;; oxygen
+59752|alt|phosphate ;; P
+59752|not|nitrogen
+59786|alt|loop current
+59790|not|pumice
+59856|alt|lobate scarps
+59857|alt|cap cloud
+59865|alt|dryline
+59887|alt|1 ;; the epilimnion
+59887|not|hypolimnion ;; thermocline
+59895|alt|water density ;; density difference
+59923|alt|TIROS-1 ;; tiros 1
+59947|alt|hydrographic survey ;; hydrography
+59965|alt|eustatic ;; eustatic sea level change
+59987|alt|H2O and CO2 ;; water and CO2
+60020|alt|magnetic reversal ;; geomagnetic reversal ;; magnetic field reversal
+60020|not|continental drift
+60023|not|breccia
+60034|alt|infrared radiation ;; infrared light
+60046|alt|feldspar and quartz
+60057|alt|SiO2 ;; silicon dioxide
+60077|alt|chemical weathering
+60123|alt|carbon 14 ;; radiocarbon ;; 14C
+60164|not|extinct ;; active
+60220|alt|gas and dust ;; ion and dust
+60247|not|erosion
+60268|alt|2 ;; 2 revolutions
+60268|not|3
+60279|alt|el niño
+60279|not|la nina
+60291|not|stratopause
+60303|alt|radio waves
+60315|not|divergent ;; transform
+60399|q|["Falidand Current","Falkland Current"]|Misspelled choice; the Falkland Current is meant.
+61125|rm||La Nina brings drought to the southwestern U.S. and also wetter than normal conditions to Oregon and Washington, so two choices are correct.
+61337|rm||White dwarf radius goes as M^(-1/3), so M is proportional to R^(-3); -3 is not among the choices and the keyed -1/3 is the exponent for R.
+60337|not|mercury
+60412|alt|D
+60438|not|gypsum
+60444|not|perennial
+60454|not|basalt
+60483|alt|mass, angular momentum, and charge ;; mass spin charge
+60483|not|mass and spin
+60507|alt|axial precession ;; precession of the earth's axis
+60507|not|nutation
+60508|alt|equatorial mount ;; equatorial telescope mount
+60508|not|altazimuth
+60518|alt|4- ;; negative 4
+60518|not|+4 ;; -2
+60542|not|67 ;; 6700
+60576|alt|10000 ;; 10^4
+60576|not|100 ;; 1000
+60596|alt|Indian plate and Eurasian plate ;; India and Eurasia
+60596|not|African and Eurasian
+60603|alt|geomagnetic field ;; magnetic field
+60604|alt|nitrogen oxygen argon ;; N2, O2, Ar
+60604|not|nitrogen, oxygen, and carbon dioxide ;; oxygen, nitrogen, and argon
+60644|alt|ice core
+60702|alt|lagrange points ;; lagrangian points
+60727|alt|medial
+60727|not|lateral moraine ;; terminal moraine
+60739|alt|calcium carbonate
+60739|not|H2SO4 ;; CaSO4
+60779|alt|celestial meridian ;; local meridian
+60779|not|celestial equator ;; ecliptic
+60788|not|suspension ;; creep
+60789|alt|class b ;; type b
+60789|not|a ;; O
+60908|alt|sulfur and nitrogen ;; S and N
+60908|not|carbon and sulfur
+60931|alt|conservation of angular momentum ;; angular momentum
+60997|alt|tunneling ;; quantum mechanical tunneling
+61034|alt|frame-dragging ;; lense-thirring effect
+61045|alt|CMB ;; cosmic microwave background radiation ;; CMBR
+61058|not|event horizon
+61067|alt|75 days and 150 days ;; 75, 150
+61067|not|year=75, solar day=50 ;; year=150, solar day=75
+61068|alt|B and O ;; O, B
+61112|not|F ;; K
+61178|alt|Ogallala ;; high plains aquifer
+61231|alt|stefan boltzmann law ;; stefan-boltzmann law
+61231|not|wien's law ;; kirchhoff's law
+61241|not|mercury
+61268|not|hydrogen
+61269|alt|andromeda and the milky way
+61269|not|milky way and triangulum
+61290|alt|gravity and pressure ;; pressure gradient and gravity
+61326|alt|type 1a ;; Ia ;; 1a
+61326|not|type II ;; type ib
+61358|alt|conservation of absolute vorticity ;; absolute vorticity
+61358|not|relative vorticity ;; angular momentum
+61369|alt|8 years
+61398|alt|radioactive decay of isotopes ;; radioactivity
+61398|not|primordial heat
+61432|alt|collision and coalescence ;; collision coalescence
+61560|alt|CaCO3
+61578|alt|gondwana and laurasia ;; Laurasia and Gondwanaland
+61613|alt|mass extinction event
+61663|not|regression
+61694|alt|pH decreases and temperature increases ;; decrease, increase
+61715|not|peridotite
+61723|alt|transform fault ;; transform boundary
+61723|not|convergent
+61739|alt|marine invertebrate ;; shallow marine invertebrates
+61746|alt|refractor ;; refracting telescope
+61794|alt|10 pc ;; 10 parsecs
+61794|not|1 ;; 100
+61829|alt|180 degrees
+61829|not|90 ;; 360
+61852|not|siliceous ooze
+61877|alt|hydrogen to helium ;; hydrogen, helium
+61889|alt|paleozoic to mesozoic ;; paleozoic and mesozoic eras
+61889|not|mesozoic and cenozoic
+61904|alt|two neutron stars
+61904|not|black holes ;; white dwarfs
+61966|not|color ;; luster
+61983|alt|continent-continent collision ;; continental collision
+61983|not|ocean-continent convergent ;; subduction
+62014|not|dark matter
+62021|alt|local group
+62032|not|brown dwarf ;; super earth

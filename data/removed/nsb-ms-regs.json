@@ -54,7 +54,8 @@
 {"i":125598,"qt":"tossup","n":26,"s":"energy","f":"SA","q":"What scientist received the Nobel Prize for perfecting a technique for refining uranium?","a":{"t":"MARIE CURIE"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "Set 2 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-2/sample_questions_r8.pdf","q":[
-{"i":75826,"s":"energy","f":"MC","qt":"tossup","n":10,"q":"Which of the following is the most common cause of deaths in American women between the ages of 20 and 40?","a":{"t":"breast cancer","l":"X"},"c":{"W":"AIDS","X":"breast cancer","Y":"colon cancer","Z":"heart attacks"},"pg":5,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"i":75826,"s":"energy","f":"MC","qt":"tossup","n":10,"q":"Which of the following is the most common cause of deaths in American women between the ages of 20 and 40?","a":{"t":"breast cancer","l":"X"},"c":{"W":"AIDS","X":"breast cancer","Y":"colon cancer","Z":"heart attacks"},"pg":5,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":75843,"s":"energy","f":"SA","qt":"bonus","n":18,"q":"Order the following from the least used energy source to produce electricity in the U.S.A. to the most: hydroelectricity, oil, coal, nuclear","a":{"t":"HYDROELECTRICITY, OIL, NUCLEAR, COAL"},"pg":9,"x":"Oil supplies about 1 to 3 percent of US electricity, less than hydro at about 7 percent"}
 ]},
 {"rl": "Set 3 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-8C-MS.pdf","q":[
 {"i":123513,"qt":"bonus","n":10,"s":"math","f":"SA","q":"Find the solution set of the following inequality: (–x + 3)/4 > –2/3","a":{"t":"x < 17/3"},"x":"Also asked in CSUB, where it is played (question 95019)"}
@@ -67,6 +68,9 @@
 ]},
 {"rl": "Set 11 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-set-11/MS_9A.pdf","q":[
 {"i":82426,"s":"energy","f":"MC","qt":"bonus","n":7,"q":"According to the US Energy Information Administration, in cents per kilowatt-hour, which of the following is closest to the average cost of electricity for an American household in 2014?","a":{"t":"12","l":"Y"},"c":{"W":"2","X":"6","Y":"12","Z":"16"},"pg":4,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 3 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-9C-MS.pdf","q":[
+{"i":85202,"s":"energy","f":"MC","qt":"tossup","n":15,"q":"Which of the following is NOT true:","a":{"t":"solar activity is currently at an 11-year cyclical high point","l":"Z"},"c":{"W":"a robotic spacecraft recently landed on the surface of a near-Earth asteroid","X":"a team of researchers plan to build a neutrino observatory at the bottom of the Mediterranean Sea","Y":"skin cancer is becoming more common and appearing at younger ages","Z":"solar activity is currently at an 11-year cyclical high point"},"pg":1,"x":"Time-dependent: \"recently landed\" and \"currently at an 11-year high\" were true only when written"}
 ]},
 {"rl": "Set 4 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round9.pdf","q":[
 {"i":77031,"s":"phys","f":"SA","qt":"tossup","n":5,"q":"Why do most rocks sink in water?","a":{"t":"THEY ARE DENSER THAN THE WATER","ac":["THEY WEIGH MORE THAN THE WATER THEY DISPLACE"]},"pg":3,"x":"The answer is an explanation, not a short answer"}

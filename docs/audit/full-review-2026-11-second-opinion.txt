@@ -16304,3 +16304,508 @@
 90615|ac|werner heisenberg
 90622|ac|aluminium
 88816|rj|palmitic acid, myristic acid, lauric acid
+90631|ac|erwin schrodinger
+90631|ac|schroedinger
+90638|ac|zinc and sulphur
+90649|ac|critical temp
+90651|ac|actinoids
+90653|ac|aluminium
+90686|ac|hydrogen gas and a base
+90686|ac|hydrogen and metal hydroxide
+90692|ac|4 m
+90692|ac|4 molal
+90695|ac|NH4Cl
+90696|ac|ethanoic acid
+90696|ac|CH3COOH
+90698|ac|3c-2e bonds
+90698|ac|three-center bonds
+90705|ac|aluminium
+90712|ac|peptide linkage
+90749|ac|sodium metal
+90749|ac|liquid sodium
+90756|ac|sulphurous acid
+90764|ac|ethanoic acid and water
+90814|ac|2,3,7,8-TCDD
+90814|ac|tetrachlorodibenzodioxin
+90815|ac|to defoliate
+90816|ac|C=C
+90817|ac|Antoine Lavoisier
+90817|ac|Antoine Laurent Lavoisier
+90818|ac|hydrogen sulphide
+90830|ac|orbital angular momentum quantum number
+90834|ac|Wilhelm Conrad Roentgen
+90843|ac|increases
+90843|ac|it goes up
+90843|ac|gets more concentrated
+90848|ac|beta sulfur
+90850|ac|p orbitals
+90857|ac|B complex
+90864|ac|CnH(2n)
+90866|ac|D. Rutherford
+90872|ac|D-glucose
+90872|ac|dextrose
+90875|ac|polar bond
+90875|ac|polar covalent bonding
+90880|ac|a hydroxide
+90880|ac|metal hydroxide
+90895|ac|Josiah Willard Gibbs
+90895|ac|Willard Gibbs
+90895|ac|Gibbs
+90897|ac|MgSO4
+90897|ac|MgSO4.7H2O
+90901|ac|heat content
+90906|ac|CO2H
+90907|ac|n-decanoic acid
+90910|ac|sulphur dioxide
+90913|ac|vdW radius
+90917|ac|C
+90917|ac|vit c
+90918|ac|A
+90918|ac|vit a
+90922|ac|Na3AlF6
+90922|ac|sodium hexafluoroaluminate
+90926|ac|peptide linkage
+90695|rj|ammonia chloride
+90852|rj|one pi and two sigma
+91053|rmac|STEREOISOMERS
+91053|ac|optical isomers
+91053|ac|mirror image isomers
+90930|ac|polythene
+90930|ac|polyethene
+90930|ac|PE
+90931|ac|polytetrafluoroethene
+90933|ac|E
+90933|ac|vit e
+90934|ac|D
+90934|ac|vit d
+90935|ac|hydroxybenzene
+90935|ac|carbolic acid
+90937|ac|A
+90937|ac|vit a
+90939|ac|6
+90939|ac|6 h
+90941|ac|milk sugar
+90950|ac|0 F
+90968|ac|Antoine Lavoisier
+90971|ac|carbonate
+90971|ac|CO3^2-
+90971|ac|CO3 2-
+90972|ac|HOCl
+91006|ac|caesium
+91011|ac|gets smaller
+91013|ac|inert gases
+91013|ac|group 18
+91016|ac|Antoine Lavoisier
+91016|ac|Antoine Laurent Lavoisier
+91017|ac|potash alum
+91017|ac|potassium alum
+91026|ac|grain alcohol
+91031|ac|N,N-dimethylformamide
+91032|ac|alloy of mercury
+91032|ac|mercury alloy
+91037|ac|USA
+91037|ac|US
+91037|ac|America
+91044|ac|hexagons
+91044|ac|hexagonal rings
+91046|ac|lanthanoids
+91046|ac|lanthanide series
+91049|ac|colour writing
+91049|ac|writing with color
+91071|ac|protium
+91071|ac|H-1
+91080|ac|420 cc
+91085|ac|sulphur
+91091|ac|silica
+91091|ac|silicon(IV) oxide
+91107|ac|760 mmHg
+91107|ac|760 mm Hg
+91107|ac|760 torr
+91111|ac|it is halved
+91111|ac|volume is cut in half
+91111|ac|decreases by half
+91114|ac|Pa s
+91119|ac|E. O. Lawrence
+91119|ac|Ernest Lawrence
+91122|ac|higher boiling point
+91130|ac|-273.15 C
+91150|ac|oxidization
+91150|ac|loss of electrons
+91156|ac|ethane-1,2-diol
+91156|ac|1,2-ethanediol
+91160|ac|plumbago
+91163|ac|propanone
+91163|ac|2-propanone
+91163|ac|dimethyl ketone
+91164|ac|it increases
+91164|ac|goes up
+91166|ac|lower than water
+91166|ac|less dense than water
+91168|ac|methanoic acid
+91168|ac|HCOOH
+91168|ac|HCO2H
+91178|ac|it increases
+91178|ac|more ice
+91184|ac|negative electrode
+91184|ac|the negative electrode
+91185|ac|water first
+91185|ac|put water in first
+91189|ac|isopropyl rubbing alcohol
+91192|ac|by fermentation
+91192|ac|fermenting grain
+91197|ac|aluminium
+91199|ac|muriatic acid
+91201|ac|Dmitri Ivanovich Mendeleev
+91201|ac|Mendeleyev
+91208|ac|-40 C
+91214|ac|it increases
+91214|ac|gets hotter
+91215|ac|catalytic agent
+91226|ac|AgBr
+91226|ac|AgCl
+91230|ac|aluminium
+91034|rj|6:1
+91230|rj|alumina
+58535|rm|
+59264|rm|
+59474|a|X
+61084|rmac|REAL-TIME PRICING
+61084|rmac|PEAK USE
+91239|ac|PTFE
+91239|ac|polytetrafluoroethylene
+91882|ac|methanal
+91885|ac|vulcanisation
+91972|ac|saccharine
+92016|ac|ethane-1,2-diol
+92025|ac|4 degrees
+92025|ac|4 C
+92075|ac|radon gas
+97516|ac|Mendeleyev
+57780|ac|oil
+58555|ac|Gagarin
+59018|ac|embedded energy
+59302|ac|Hubbert peak
+59302|ac|peak petroleum
+59560|ac|CA
+59908|ac|B
+60462|ac|Edwin L. Drake
+61037|ac|DR
+61260|ac|LCOE
+61260|ac|levelized cost of energy
+61260|ac|levelized cost of electricity
+61655|ac|E-15
+61684|ac|hydro
+61684|ac|hydroelectric power
+62571|ac|hydropower
+62571|ac|hydroelectric power
+62571|ac|hydro
+62825|ac|US
+62825|ac|USA
+62825|ac|United States of America
+63459|ac|CHP
+63638|ac|3D printed
+63783|ac|RFS
+63783|ac|renewable fuel standard
+75843|rm|
+81647|a|Y
+64241|ac|nuclear energy
+64398|ac|UChicago
+64744|ac|ANL
+67898|ac|hidden layers
+67898|ac|hidden layer
+72506|ac|ANN
+72506|ac|neural net
+74826|ac|kilobyte, megabyte, gigabyte, terabyte
+77782|ac|Marie Sklodowska Curie
+77806|ac|2001 Mars Odyssey
+77806|ac|Odyssey
+77965|ac|UK
+77965|ac|Great Britain
+77965|ac|Britain
+78257|ac|Sputnik 1
+78257|ac|Sputnik I
+78433|ac|waste prevention
+79307|ac|line plot
+79574|ac|efficiency
+79695|ac|tidal power, Maine
+79786|ac|nuclear power
+79874|ac|TMI
+79888|ac|Hubbert peak
+79888|ac|peak petroleum
+80024|ac|Badwater Basin
+80618|ac|0x15
+80620|ac|geothermal and hydropower
+80620|ac|geothermal and hydro
+80633|ac|hydroelectric power
+80633|ac|hydroelectricity
+80633|ac|hydro
+80820|ac|U.S. Nuclear Regulatory Commission
+80944|ac|TB
+80944|ac|1 terabyte
+81014|ac|control group
+81019|ac|nuclear power
+81386|ac|drop height
+81386|ac|height of drop
+81437|ac|Kyoto Treaty
+81583|ac|Washington State
+81834|ac|double-blind study
+81847|ac|Ohio River
+81987|ac|three gorges
+82340|ac|Sally K. Ride
+82690|ac|petroleum
+82971|ac|Lawrence Berkeley National Laboratory
+82971|ac|Berkeley Lab
+82971|ac|LBL
+83241|ac|Argonne
+83241|ac|Argonne National Laboratory
+85202|rm|
+89532|rm|
+85555|ac|qbit
+88258|ac|TB
+88368|ac|burrhus frederic skinner
+88368|ac|bf skinner
+88796|ac|binary 1001 octal 11 hex 9
+88809|ac|aether
+88809|ac|quintessence
+89234|ac|carl gustav jung
+89284|ac|occams razor
+89284|ac|occam's razor
+89545|ac|nanotech
+89659|ac|nightingale
+89731|ac|nlp
+89794|ac|zarya and unity module
+89832|ac|first american woman to fly in space
+89832|ac|first us woman in space
+89837|ac|guion bluford
+89838|ac|first crewed spacecraft
+89838|ac|first manned spaceflight
+89955|ac|first manned moon landing
+89972|ac|gene cernan
+91348|ac|6
+91355|ac|0x45
+91355|ac|45h
+91357|ac|0-255
+56122|rmac|24
+91378|ac|it loops forever
+91380|ac|autoexec
+91394|ac|low, high, and high impedance
+91417|ac|defines a function fnd of v and a
+91426|ac|static scoping
+91426|ac|static
+91427|ac|oop
+91475|ac|bell telephone laboratories
+91475|ac|at&t bell laboratories
+91479|ac|hex
+91480|ac|ics
+91502|ac|hard disk, ega, laser
+91511|ac|spreadsheet programs
+91519|ac|parity bit
+91532|ac|baud rate
+91541|ac|reduced instruction set computing
+91547|ac|albert gore jr
+91547|ac|al gore jr
+91686|ac|ca
+91764|ac|wa
+91863|ac|usa
+91863|ac|united states of america
+91863|ac|us
+91868|ac|movable type printing press
+91927|ac|sir isaac newton
+91976|ac|gerty theresa cori
+91978|ac|rosalyn sussman yalow
+91981|ac|alan b shepard
+91981|ac|al shepard
+91984|ac|giant sequoia, sequoia national park
+91992|ac|united states department of energy
+92022|ac|thomas alva edison
+92029|ac|ak
+92037|ac|uss nautilus
+92068|ac|charles yeager
+92443|ac|ferdinand braun
+92719|ac|james maxwell
+118124|ac|number 1
+56010|ac|sol
+56024|ac|90 degrees
+56024|ac|+90 degrees
+56046|ac|gravitation
+56046|ac|gravitational force
+56060|ac|big bang theory
+56073|ac|sulfur dioxide and nitrogen oxides
+56073|ac|sox and nox
+56073|ac|so2 and nox
+56093|ac|swell
+56093|ac|swells
+56093|ac|ocean swell
+56123|ac|andromeda galaxy
+56123|ac|m31
+56456|rm|
+56614|a|W
+56718|q|["In astronomical units to the first decimal place","In solar masses to the first decimal place"]
+56768|a|193
+56817|a|OXYGEN; HELIUM; HYDROGEN
+56818|rm|
+56159|ac|uranus planet
+56207|ac|gravitational force
+56207|ac|gravitation
+56270|ac|1
+56270|ac|1.00
+56320|ac|gravitational force
+56320|ac|gravitation
+56356|ac|comet
+56356|ac|comets
+56367|ac|cloud condensation nuclei
+56367|ac|ccn
+56442|ac|cepheids
+56442|ac|cepheid
+56457|ac|top left
+56469|ac|tropospheric ozone
+56606|ac|bottom left
+56691|ac|100x
+56691|ac|100 times
+56718|ac|1.4 solar masses
+56718|ac|1.4 msun
+56719|ac|may 19
+56719|ac|may 19th
+56741|ac|top right
+56750|ac|jan 7
+56750|ac|january 7th
+56767|ac|cno
+56767|ac|c n o
+56788|ac|12:47 am tuesday
+57018|ac|sulfate aerosols
+57064|ac|high specific heat
+57064|ac|specific heat capacity
+57109|ac|cno
+57109|ac|carbon-nitrogen-oxygen cycle
+57224|ac|lenticular
+57224|ac|lenticular galaxy
+57224|ac|s0 galaxy
+57234|ac|saffir-simpson scale
+57407|ac|no hydrogen
+57407|ac|no hydrogen lines
+57407|ac|absence of hydrogen lines
+57487|a|1, 2, 4, 3
+57796|rm|
+58681|a|X
+57467|ac|epilimnion, thermocline, hypolimnion
+57487|ac|fresh snow, old snow, short grass, water
+57488|ac|stellar aberration
+57488|ac|annual aberration
+57510|ac|large and small magellanic clouds
+57566|ac|ice sheet
+57566|ac|continental ice sheet
+57697|ac|first quarter moon
+57747|ac|1 parsec
+57747|ac|pc
+57995|ac|red supergiant
+57995|ac|a red supergiant
+58045|ac|h0
+58096|ac|4x
+58145|ac|81x
+58181|ac|16x
+58232|ac|zeeman splitting
+58389|ac|wisconsin
+58389|ac|wisconsin glaciation
+58389|ac|wisconsinan
+58390|ac|32
+58390|ac|31.6
+58390|ac|31.62
+58393|ac|o-type star, sun, red dwarf
+58393|ac|o star; sun; red dwarf
+58435|ac|robot astronaut
+58436|ac|alpha lyrae
+58610|ac|flares
+58633|ac|contour map
+58633|ac|topo map
+58703|ac|east antarctica ice sheet
+59034|q|["Deccan Traps in Siberia","Deccan Traps in India"]
+59045|rm|
+59114|rm|
+59590|a|NORMAL
+60196|drop|
+59887|rmac|2
+58737|ac|dark
+58750|ac|silicon dioxide
+58750|ac|SiO2
+58750|ac|silica content
+58776|ac|between 0 and 1
+58776|ac|0 to 1
+58785|ac|stratification
+58798|ac|surficial geologic map
+58867|ac|temp
+58876|ac|hadley, ferrel, polar
+58876|ac|hadley ferrel polar
+58947|ac|surface area to volume
+58947|ac|SA:V ratio
+59131|ac|new
+59154|ac|O-16 and O-18
+59154|ac|16O and 18O
+59170|ac|altocumulus lenticularis
+59185|ac|K-40 and Th-232
+59187|ac|tidal flexing
+59187|ac|tidal friction
+59389|ac|nebular hypothesis
+59398|ac|rise
+59398|ac|it will rise
+59398|ac|uplift
+59402|ac|DU
+59421|ac|northeaster
+59451|ac|stellar nucleosynthesis
+59469|ac|Kamaehuakanaloa
+59506|ac|12:25
+59590|ac|normal fault
+59739|ac|newtonian reflector
+59856|ac|lobate scarps
+59895|ac|water density
+59895|ac|density difference
+59923|ac|TIROS-1
+59923|ac|tiros 1
+59947|ac|hydrography
+59965|ac|eustatic
+59965|ac|eustatic sea level change
+60020|ac|magnetic reversal
+60020|ac|geomagnetic reversal
+60020|ac|magnetic field reversal
+60034|ac|infrared radiation
+60034|ac|infrared light
+60057|ac|SiO2
+60057|ac|silicon dioxide
+60077|ac|chemical weathering
+60123|ac|radiocarbon
+60220|ac|gas and dust
+60268|ac|2 revolutions
+60303|ac|radio waves
+58750|rj|silicon
+59887|rj|hypolimnion
+60399|q|["Falidand Current","Falkland Current"]
+61125|rm|
+61337|rm|
+60412|ac|D
+60507|ac|precession of the earth's axis
+60596|ac|Indian plate and Eurasian plate
+60596|ac|India and Eurasia
+60603|ac|geomagnetic field
+60779|ac|celestial meridian
+60779|ac|local meridian
+60789|ac|class b
+60789|ac|type b
+60997|ac|tunneling
+60997|ac|quantum mechanical tunneling
+61034|ac|lense-thirring effect
+61045|ac|cosmic microwave background radiation
+61067|ac|75 days and 150 days
+61178|ac|high plains aquifer
+61290|ac|pressure gradient and gravity
+61326|ac|Ia
+61326|ac|1a
+61358|ac|conservation of absolute vorticity
+61398|ac|radioactive decay of isotopes
+61398|ac|radioactivity
+61694|ac|pH decreases and temperature increases
+61723|ac|transform fault
+61746|ac|refractor
+61889|ac|paleozoic to mesozoic
+61889|ac|paleozoic and mesozoic eras
+61904|ac|two neutron stars
+61983|ac|continent-continent collision
+61983|ac|continental collision
