@@ -3082,7 +3082,7 @@
 {"i":121386,"s":"ess","f":"MC","qt":"tossup","n":203,"q":"Weathered Shale will turn into which of the following?","c":{"W":"clay","X":"feldspar","Y":"carbonates","Z":"quartz"},"a":{"t":"clay","l":"W"}},
 {"i":121387,"s":"ess","f":"MC","qt":"tossup","n":204,"q":"How many satellites do modern GPS navigation device use to trilaterate its position on Earth?","c":{"W":"1","X":"2","Y":"3","Z":"4"},"a":{"t":"4","l":"Z"}},
 {"i":121388,"s":"ess","f":"MC","qt":"tossup","n":205,"q":"An earthquake with a magnitude of 6 releases about how much more energy than one with a magnitude of 5?","c":{"W":"2 times","X":"5 times","Y":"10 times","Z":"30 times"},"a":{"t":"30 times","l":"Z"}},
-{"i":121389,"s":"ess","f":"SA","qt":"bonus","n":206,"q":"Where did the possibly largest-magnitude earthquake take place?","a":{"t":"Chile"}},
+{"i":121389,"s":"energy","f":"SA","qt":"bonus","n":206,"q":"Where did the possibly largest-magnitude earthquake take place?","a":{"t":"Chile"}},
 {"i":121390,"s":"ess","f":"MC","qt":"tossup","n":207,"q":"Which basic dune type forms where vegetation partially covers the sand?","c":{"W":"Barchan","X":"Longitudinal","Y":"Parabolic","Z":"Star"},"a":{"t":"Parabolic","l":"Y"}},
 {"i":121391,"s":"ess","f":"SA","qt":"bonus","n":208,"q":"What are the two ways that glaciers usually erode land in?","a":{"t":"plucking and abrasion"}},
 {"i":121392,"s":"ess","f":"SA","qt":"tossup","n":209,"q":"What process involves the removal of salts and other chemicals from sea water to make the water suitable for drinking?","a":{"t":"desalination","ac":["desalinization","desalting"]}},

@@ -421,3 +421,8 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Multiplayer: the numbers in the grey circles of a player's popover (points, buzzes, ping…) sit centred on their row, as on QB Reader.
 - Graphs: the note under the charts only appears when there's nothing to plot yet.
 - Frequency lists: each subject's list is a page of its own under the Frequency List page (frequency-list/biology, frequency-list/chemistry, …), with the list in the page, so it opens at once and search engines find it; old frequency-list?subject= links open the new pages.
+- Multiplayer: clearing your username and pressing Enter or clicking away gives you a new random name, instead of putting your old one back.
+- Four geography trivia questions (the city on the prime meridian, the state with the most glaciers, the country of the largest earthquake) are Energy, not Earth & Space.
+- Multiplayer: the room list no longer counts players the room's owner banned, and a room opened while the room list was slow to answer still shows its offline players once the answer comes, so a room's count matches the players it shows with Show offline players on. (For the first, run `supabase/schema.sql` again.)
+- Multiplayer: while you're disconnected, Buzz, Start, Next, Skip, Pause and chat show "Disconnected from server" again instead of playing on in a copy of the room nobody else sees, as on QB Reader; once back, you rejoin the room, however long you were away.
+- Database: the search is in the page's address, as on QB Reader, so copying or bookmarking it brings back that exact search (filters, search box, page); Back and Forward go through your searches.

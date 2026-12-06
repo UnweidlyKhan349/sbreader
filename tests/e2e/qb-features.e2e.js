@@ -95,6 +95,67 @@ test('Database: a year slider, before the rounds, narrows the results', async ()
   await ctx.close();
 });
 
+test('Database: the search is in the address, which brings it back; Back goes to the search before', async () => {
+  const ctx = await newContext(browser);
+  const page = await openPage(ctx, server.url + 'database');
+  const loaded = (p) => p.waitForFunction(() => /seconds\)/.test(document.getElementById('resultCount').textContent), null, { timeout: 60000 });
+  await loaded(page);
+  assert.strictEqual(new URL(page.url()).search, '', 'a fresh page has nothing in its address');
+  await page.fill('#searchBox', 'acid');
+  await page.keyboard.press('Enter');
+  await page.locator('#subjectChips [data-subject="chem"]').click();
+  await page.locator('#searchTypeQuestion').check();
+  await page.locator('#exactWords').check();
+  await page.evaluate(() => { const el = document.getElementById('yearMin'); el.value = 2010; el.dispatchEvent(new Event('input', { bubbles: true })); });
+  await page.waitForTimeout(400);
+  const onePage = await page.locator('#results .card, #results > *').count();
+  assert.ok(await results(page) > onePage, 'more than one page of results');
+  await page.locator('#pagination .page-link', { hasText: /^2$/ }).click();
+  await page.waitForTimeout(300);
+  const url = new URL(page.url());
+  assert.strictEqual(url.search, '?query=acid&searchType=question&exactWords=true&subject=chem&minYear=2010&page=2');
+  const firstCard = await page.locator('#results > *').first().innerText();
+  const count = await results(page);
+
+  // The same address, opened afresh, is the same search.
+  const again = await openPage(ctx, url.href);
+  await loaded(again);
+  assert.strictEqual(await again.inputValue('#searchBox'), 'acid');
+  assert.strictEqual(await again.locator('#searchTypeQuestion').isChecked(), true);
+  assert.strictEqual(await again.locator('#exactWords').isChecked(), true);
+  assert.strictEqual(await again.locator('#ignoreWordOrder').isChecked(), true);
+  assert.strictEqual(await again.locator('#subjectChips [data-subject="chem"]').getAttribute('aria-pressed'), 'true');
+  assert.match(await again.locator('#yearRangeLabel').innerText(), /^Years 2010-\d{4}$/);
+  assert.strictEqual(await results(again), count);
+  assert.strictEqual(await again.locator('#pagination .active .page-link').innerText(), '2');
+  assert.strictEqual(await again.locator('#results > *').first().innerText(), firstCard);
+  assert.strictEqual(again.url(), url.href, 'the address stays as it was');
+
+  // Back: page 1 of the same search, then the search before it.
+  await page.goBack();
+  await page.waitForTimeout(300);
+  assert.strictEqual(new URL(page.url()).searchParams.get('page'), null);
+  assert.strictEqual(await page.locator('#pagination .active .page-link').innerText(), '1');
+  assert.strictEqual(await page.locator('#subjectChips [data-subject="chem"]').getAttribute('aria-pressed'), 'true');
+  await page.goBack();
+  await page.waitForTimeout(300);
+  assert.strictEqual(page.url(), server.url + 'database');
+  assert.strictEqual(await page.inputValue('#searchBox'), '');
+  assert.strictEqual(await page.locator('#subjectChips [data-subject="chem"]').getAttribute('aria-pressed'), 'false');
+  await page.goForward();
+  await page.waitForTimeout(300);
+  assert.strictEqual(await page.inputValue('#searchBox'), 'acid');
+
+  // The frequency lists' links still open that answer's questions.
+  const freq = await openPage(ctx, server.url + 'database?answer=mitochondria&subject=bio');
+  await loaded(freq);
+  assert.strictEqual(await freq.inputValue('#searchBox'), 'mitochondria');
+  assert.ok(await results(freq) > 0);
+  assert.strictEqual(new URL(freq.url()).search, '?answer=mitochondria&subject=bio');
+  assert.deepStrictEqual([...page.errors, ...again.errors, ...freq.errors], []);
+  await ctx.close();
+});
+
 test('Login: the eye shows the password and turns into a crossed-out eye, which hides it again', async () => {
   const ctx = await newContext(browser);
   const page = await openPage(ctx, server.url + 'login');

@@ -1107,6 +1107,7 @@
   }
   function sendChat(text) {
     text = (text || '').trim();
+    if (text && cutOff()) return false;
     const cid = myChatId;
     endLiveChat(!text);
     if (!text) return;
@@ -2555,6 +2556,19 @@
   // Its TURN logins are asked for alongside (see SBPeer.makeMesh).
   const DISCONNECTED_TEXT = 'Disconnected from server';
   let connectionTimer = null;
+  let connectionLost = false;
+  // While this player's connection is lost, buzzing, answering, starting,
+  // skipping, pausing and chat do nothing but show "Disconnected from
+  // server" again, as on QB Reader, where nothing reaches the room until
+  // the connection is back. Until December 6, 2026 they all worked: a
+  // player cut off from everyone carries on the room from their own copy
+  // (takeOver), as when whoever ran it leaves, so they could play on alone
+  // in a copy nobody else saw, and lose it all on getting back.
+  function cutOff() {
+    if (!connectionLost || !myState.role) return false;
+    SBSite.alert(DISCONNECTED_TEXT);
+    return true;
+  }
   function openMesh() {
     if (!mesh) {
       mesh = SBPeer.makeMesh({
@@ -2562,9 +2576,14 @@
         onLeave: onMemberLeft,
         // As QB Reader does when its connection to the room drops: a
         // message in a dialog on the page, with an OK button.
-        onDisconnect: () => { if (myState.role) SBSite.alert(DISCONNECTED_TEXT); },
-        // Reconnected: the "Disconnected" dialog, if still up, goes away.
+        onDisconnect: () => { connectionLost = true; if (myState.role) SBSite.alert(DISCONNECTED_TEXT); },
+        // Reconnected: the "Disconnected" dialog, if still up, goes away,
+        // and a player who was carrying on the room alone (cut off from
+        // everyone, see cutOff) finds the room again, however long they
+        // were away (keepDoor gives up after a couple of minutes).
         onReconnect: () => {
+          connectionLost = false;
+          if (myState.role === 'host') keepDoor();
           const el = document.getElementById('alert-modal');
           const text = document.getElementById('alert-modal-text');
           if (el && el.classList.contains('show') && text && text.textContent === DISCONNECTED_TEXT) SBSite.hideModal(el);
@@ -2990,10 +3009,32 @@
     heartbeatTimer = setInterval(beat, 30 * 1000);
   }
 
+  // The players the room list has seen in this room (SBRooms.roomInfo's
+  // players), as offline players with their scores; this player's own row
+  // gives back their score. `late` (the list answered after the room
+  // opened): only players not here already, and this player's score only
+  // if they haven't answered yet.
+  function addListedPlayers(info, me, late) {
+    ((info && info.players) || []).forEach((r) => {
+      if (!r || !SBMpRules.cleanPid(r.pid) || game.banned.includes(r.pid)) return;
+      // Negs and celerity come back too (they're 0 on a project whose
+      // schema predates them).
+      const stats = { score: r.score || 0, correct: r.correct || 0, incorrect: r.incorrect || 0, negs: r.negs || 0, celSum: r.cel_sum || 0, celN: r.cel_n || 0 };
+      if (r.pid === myState.pid) {
+        if (!late || (!me.score && !me.correct && !me.incorrect && !me.negs)) Object.assign(me, stats);
+        return;
+      }
+      if (late && (departedPlayers.has(r.pid) || [...hostPlayers.values()].some((p) => p.pid === r.pid))) return;
+      const entry = { pid: r.pid, name: r.username, ...stats, leftAt: Date.parse(r.last_seen) || Date.now() };
+      if (SBMpRules.stillOffline(entry, Date.now())) departedPlayers.set(r.pid, entry);
+    });
+  }
+
   // Opens the room under `roomId`, with this player first in it, once this
   // player holds its door (enterRoomByDoor). `info` is what the room list
-  // keeps about it (SBRooms.roomInfo), or null.
-  async function startRoom({ roomId, filters, name, rate, lobby, info }) {
+  // keeps about it (SBRooms.roomInfo), or null; `infoLater` the same answer
+  // when it comes after `info` was given up on.
+  async function startRoom({ roomId, filters, name, rate, lobby, info, infoLater }) {
     term = 1;
     coordinatorId = mesh.id;
     myState.role = 'host';
@@ -3055,16 +3096,20 @@
 
     // As on QB Reader, a room keeps its players after they leave: anyone the
     // room list has seen here comes back as offline, with their score.
-    ((info && info.players) || []).forEach((r) => {
-      if (!r || !SBMpRules.cleanPid(r.pid) || game.banned.includes(r.pid)) return;
-      // Negs and celerity come back too (they're 0 on a project whose
-      // schema predates them).
-      const stats = { score: r.score || 0, correct: r.correct || 0, incorrect: r.incorrect || 0, negs: r.negs || 0, celSum: r.cel_sum || 0, celN: r.cel_n || 0 };
-      if (r.pid === myState.pid) { Object.assign(me, stats); return; }
-      const entry = { pid: r.pid, name: r.username, ...stats, leftAt: Date.parse(r.last_seen) || Date.now() };
-      if (SBMpRules.stillOffline(entry, Date.now())) departedPlayers.set(r.pid, entry);
-    });
+    addListedPlayers(info, me);
     hostPlayers.set(mesh.id, me);
+    // The room list was slow to answer (enterRoomByDoor waits 4 seconds):
+    // its players are added when it does, so the room shows everyone the
+    // list counts. (Until December 6, 2026 a room opened without the answer
+    // never showed them.)
+    if (!info && infoLater) {
+      infoLater.then((late) => {
+        if (!late || myState.role !== 'host' || myState.roomId !== roomId || hostPlayers.get(mesh.id) !== me) return;
+        const before = departedPlayers.size;
+        addListedPlayers(late, me, true);
+        if (departedPlayers.size !== before) broadcastLobby();
+      }).catch(() => {});
+    }
     admitted = true;
     enterRoomAs(roomId, name, lobby);
     // A room this player opens (nobody else in it) starts with its settings
@@ -3174,7 +3219,8 @@
     setJoinStatus('');
     showConnecting(`Connecting to ${label}…`);
     document.title = `SBReader - Multiplayer - ${label}`;
-    const infoP = within(SBRooms.roomInfo(key), 4000, null);
+    const infoFull = SBRooms.roomInfo(key);
+    const infoP = within(infoFull, 4000, null);
     // The players the room list has as in the room right now: joining asks
     // them who's there as well as the door (SBPeer's join).
     const hint = infoP.then((info) => (info && Array.isArray(info.players) ? info.players : [])
@@ -3232,7 +3278,7 @@
           return;
         }
         try {
-          await startRoom({ roomId: peerId, filters, name, rate: SBMpRules.readingSpeed(null), lobby, info });
+          await startRoom({ roomId: peerId, filters, name, rate: SBMpRules.readingSpeed(null), lobby, info, infoLater: info ? null : infoFull });
           joining = false;
           return;
         } catch (err) {
@@ -3524,6 +3570,7 @@
     keyboardProxyTimer = setTimeout(() => { if (document.activeElement === px) px.blur(); }, 4000);
   }
   function doBuzz() {
+    if (cutOff()) return;
     if (game.paused) return;
     if (game.phase !== 'reading' && game.phase !== 'buzzwindow') return;
     if (game.lockedOut.has(myState.myId)) return;
@@ -3532,16 +3579,19 @@
   }
   function doSubmitAnswer(text) {
     if (game.phase !== 'answering' || game.buzzedPlayerId !== myState.myId) return;
+    if (cutOff()) return;
     if (myState.role === 'host') hostHandleAnswer(myState.myId, text);
     else if (client) client.send({ type: 'submitAnswer', text });
   }
   function doNext() {
     if (game.phase !== 'reveal' && game.phase !== 'lobby') return;
+    if (cutOff()) return;
     if (myState.role === 'host') { if (game.phase === 'lobby') hostEvent(myState.myId, 'started the game'); hostNextQuestion(); }
     else if (client) client.send({ type: 'next' });
   }
   function doSkip() {
     if (game.phase !== 'reading' && game.phase !== 'buzzwindow') return;
+    if (cutOff()) return;
     if (!canSkip()) return;
     if (myState.role === 'host') { if (isRealSkip()) hostEvent(myState.myId, 'skipped the question'); hostSkipQuestion(); }
     else if (client) client.send({ type: 'skip' });
@@ -3561,6 +3611,7 @@
   }
   function doTogglePause() {
     if (game.phase === 'lobby' || game.phase === 'reveal') return;
+    if (cutOff()) return;
     if (myState.role === 'host') { hostEvent(myState.myId, game.paused ? 'unpaused the game' : 'paused the game'); hostTogglePause(); }
     else if (client) client.send({ type: 'togglePause' });
   }
@@ -3985,10 +4036,15 @@
 
   /* ================= YOUR NAME ================= */
   // The username box in the sidebar, as on QB Reader: changing it renames
-  // you for everyone ("Bob changed their username to Rob").
+  // you for everyone ("Bob changed their username to Rob"). Emptied (and
+  // left, or Enter pressed), it gives you a new random name, as on QB
+  // Reader. (Until December 6, 2026 an empty box put your old name back.)
   function submitRename(raw) {
-    const name = (raw || '').trim().slice(0, SBMpRules.LIMITS.name);
-    if (!name) { document.getElementById('mpUsername').value = myState.myName; return; }
+    let name = (raw || '').trim().slice(0, SBMpRules.LIMITS.name);
+    if (!name) {
+      name = SBNames.playerName().slice(0, SBMpRules.LIMITS.name);
+      document.getElementById('mpUsername').value = name;
+    }
     saveName(name);
     if (myState.role === 'host') hostRenamePlayer(myState.myId, name);
     else if (client) client.send({ type: 'rename', name });
@@ -4041,7 +4097,8 @@
     document.getElementById('mpAnswerInput').addEventListener('input', (e) => doTypingInput(e.target.value));
     const sendFromBox = () => {
       const input = document.getElementById('mpChatInput');
-      sendChat(input.value);
+      // (Cut off, the message stays in the box, to send once back.)
+      if (sendChat(input.value) === false) return;
       hideChatRow();
     };
     document.getElementById('mpChatSendBtn').addEventListener('click', sendFromBox);
