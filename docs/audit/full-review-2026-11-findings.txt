@@ -38885,3 +38885,2230 @@
 81251|alt|spore ;; haploid spores
 81251|not|seeds ;; pollen
 80527|rm||Both W and X are true: viroids are naked RNA with no protein coat.
+81996|q|["surrounded by a double membrane","surrounded by more than two membranes"]|A plastid with only a double membrane indicates primary endosymbiosis; secondary has three or four membranes.
+81264|alt|transposable elements ;; mobile genetic elements ;; mobile elements
+81264|not|plasmids ;; retroviruses
+81265|alt|bacteriophage ;; phage ;; phages
+81279|alt|agar agar ;; agar-agar
+81279|not|agarose
+81283|alt|parenchyma cells ;; parenchyma
+81283|not|collenchyma ;; sclerenchyma
+81302|alt|bear
+81317|not|collagen ;; elastin
+81322|alt|enzyme
+81339|alt|skunks
+81352|alt|tear
+81362|not|ileum ;; duodenum
+81382|alt|decomposers ;; saprobe
+81382|not|detritivore ;; producer
+81400|not|commensalism ;; parasitism
+81401|alt|macrophage
+81401|not|neutrophils
+81443|not|phylogeny
+81454|alt|lactate
+81454|not|pyruvic acid ;; acetic acid
+81462|alt|kingdom class genus species ;; kingdom, class, genus, species
+81462|not|1, 4, 3, 2
+81481|alt|gamma-aminobutyric acid ;; gamma aminobutyric acid
+81481|not|glutamate ;; glycine
+81484|not|passive transport ;; facilitated diffusion
+81501|not|myofibril ;; sarcolemma
+81544|alt|polyploid ;; polyploidization
+81544|not|aneuploidy
+81556|alt|Darwin's finches ;; finch ;; Galapagos finches
+81565|alt|1, 2, 3 ;; 1 and 2 and 3 ;; all
+81565|not|1 and 2
+81569|alt|interferon ;; IFN ;; IFNs
+81569|not|interleukins
+81581|not|plumule ;; hypocotyl
+81594|alt|bone and teeth ;; teeth and bones
+81596|alt|haem
+81615|not|glucagon
+81625|alt|retroviruses
+81629|alt|sugar cane
+81629|not|sugar beet
+81638|alt|oncogenes
+81638|not|tumor suppressor genes
+81649|alt|intron
+81649|not|exons
+81668|alt|cotyledons ;; seed leaf
+81669|not|radius ;; femur
+81683|not|gamete
+81684|alt|ligaments
+81684|not|tendon
+81687|alt|leaf abscission
+81687|not|senescence
+81697|alt|white blood cell ;; WBCs ;; WBC
+81697|not|red blood cells
+81698|alt|cone cells ;; cone
+81698|not|rods
+81715|alt|retinol
+81715|not|vitamin C
+81722|alt|petioles
+81722|not|peduncle ;; pedicel
+81786|alt|birthrate ;; fertility rate
+81786|not|death rate
+81792|alt|eukarya and archaea ;; archaea and eukaryotes
+81792|not|bacteria and archaea
+81818|alt|CaCO3
+81818|not|calcium phosphate
+81826|alt|breastbone
+81826|not|clavicle
+81835|alt|arachnids ;; arachnid
+81835|not|insecta
+81861|alt|1 and 4 ;; asparagine and lysine ;; 4 and 1
+81861|not|2 and 3
+81867|alt|3 1 4 2 ;; fish, amphibians, crocodiles, birds
+81867|not|3, 1, 2, 4
+81878|alt|thyroid gland
+81878|not|parathyroid ;; pituitary
+81879|alt|neutrophils
+81879|not|lymphocyte ;; eosinophil
+81892|not|polyploidy ;; monosomy
+81893|not|18
+81916|alt|random genetic drift ;; drift
+81916|not|natural selection ;; gene flow
+81945|alt|3 4 1 2 ;; chordata, primate, hominidae, sapiens
+81945|not|4, 3, 1, 2
+81968|alt|otolith ;; ear stones
+81968|not|statoliths
+81981|alt|plant growth ;; rate of plant growth
+82011|alt|laminar flow cabinet ;; biosafety cabinet ;; laminar hood
+82011|not|fume hood
+82015|alt|ectotherms
+82015|not|endothermic
+82021|alt|2 1 3 4
+82021|not|1, 2, 3, 4
+82068|alt|enzyme
+82091|alt|cytoplasmic membrane
+82091|not|cell wall ;; nuclear membrane
+82092|alt|crossover ;; crossing-over
+82092|not|mutation
+82113|alt|chloroplasts
+82113|not|mitochondrion
+82131|alt|simple microscope ;; optical microscope
+82131|not|electron microscope
+82132|alt|alveolus ;; alveolar sacs
+82132|not|bronchioles ;; bronchi
+82180|alt|flagella
+82180|not|pilus ;; cilia
+82181|not|facilitated diffusion ;; passive transport
+82226|not|12
+82248|alt|pulmonary artery
+82248|not|pulmonary veins ;; aorta
+82271|alt|lysosome
+82271|not|peroxisomes ;; ribosomes
+82272|alt|63 nucleotides ;; 63 bases
+82272|not|60 ;; 20
+82276|alt|vein ;; venous system
+82276|not|arteries ;; capillaries
+82287|not|glucagon
+82293|alt|kingdom fungi ;; fungus
+82293|not|plantae
+82317|alt|3 ;; 3 levels
+82317|not|four ;; two
+82318|alt|mitochondria
+82324|alt|ovaries
+82324|not|uterus ;; fallopian tube
+82327|not|xylem
+82328|alt|0 ;; 0% ;; zero percent
+82328|not|25% ;; 50%
+82336|not|citric acid cycle
+82363|not|meiosis ;; binary fission
+82364|alt|mitochondria ;; mitochondrial matrix
+82364|not|cytosol
+82368|not|left ventricle ;; right atrium
+82369|alt|maize
+82369|not|sugarcane ;; soybeans
+82373|alt|Darwin
+82373|not|Lamarck ;; Wallace
+82374|not|phloem
+82387|alt|small intestine ;; the small intestine
+82387|not|stomach ;; liver
+82388|alt|carbon dioxide gas ;; atmospheric carbon dioxide
+82388|not|glucose ;; water
+82403|not|diffusion ;; plasmolysis
+82404|alt|kidneys
+82404|not|liver ;; bladder
+82414|alt|4 3 2 1
+82414|not|3, 4, 2, 1
+82429|alt|archaebacteria ;; archaeans
+82429|not|bacteria ;; eukarya
+82430|alt|1, 2 ;; 2 and 1 ;; nuclear envelope and mitochondria
+82430|not|2 and 3 ;; 1, 2, and 3
+82437|not|mitosis ;; budding
+82438|alt|2
+82438|not|four ;; one
+82453|not|liver ;; stomach
+82454|alt|glycolytic pathway
+82454|not|citric acid cycle ;; gluconeogenesis
+82457|alt|ribosomes
+82457|not|lysosome ;; nucleolus
+82458|alt|nucleoli
+82458|not|nucleus ;; ribosome
+82475|alt|1 ;; one species
+82475|not|two
+82476|alt|protists ;; kingdom protista ;; protoctista
+82476|not|fungi ;; monera
+82485|alt|meiosis I
+82485|not|mitosis
+82486|not|exocytosis ;; diffusion
+82497|alt|cytoplasm ;; the cytoplasm
+82497|not|mitochondria ;; mitochondrial matrix
+82498|alt|neurotransmitter ;; transmitters
+82498|not|hormones ;; neurons
+82501|alt|Franklin
+82501|not|Maurice Wilkins ;; Watson
+82502|alt|bacteriophage ;; phages ;; phage
+82513|alt|autocrine signaling
+82513|not|paracrine ;; endocrine
+82514|alt|1 ;; 1 ATP
+82514|not|two ;; 36
+82523|alt|chloroplasts
+82523|not|mitochondrion ;; thylakoid
+82524|alt|milk sugar
+82524|not|sucrose ;; maltose
+82537|alt|nucleotide sequence ;; nucleotides
+82537|not|proteins ;; amino acids
+82541|alt|aminoacyl-tRNA synthetases ;; tRNA synthetase ;; aminoacyl tRNA synthetases
+82541|not|RNA polymerase ;; peptidyl transferase
+82545|alt|diploids ;; 2n
+82545|not|haploid ;; polyploid
+82559|alt|hormone
+82559|not|neurotransmitters ;; enzymes
+82560|alt|kinase ;; protein kinases
+82560|not|phosphatases ;; phosphorylases
+82567|not|carbon dioxide ;; CO2
+82581|not|metaphase ;; telophase
+82589|not|RNA ;; protein
+82595|alt|sclerenchyma cells
+82595|not|collenchyma ;; parenchyma
+82596|alt|vestigial organs ;; vestigial ;; vestigial structure
+82596|not|homologous structures ;; analogous structures
+82597|not|cerebrum ;; medulla
+82606|alt|parasitic ;; parasitic relationship
+82606|not|commensalism ;; mutualism
+82607|alt|4
+82607|not|two ;; three
+82628|alt|glial cells ;; neuroglia
+82628|not|neurons
+82629|alt|2, 3 ;; 3 and 2 ;; cardiac and skeletal ;; skeletal and cardiac
+82629|not|1 and 2 ;; 2 only
+82632|alt|neuron ;; nerve cells
+82632|not|glia
+82633|not|keratin ;; elastin
+82638|not|kidney ;; spleen
+82639|alt|4
+82639|not|three ;; two
+82643|not|thalamus ;; pituitary
+82654|not|liver
+82655|alt|vasodilatation
+82655|not|vasoconstriction
+82670|alt|platelet
+82670|not|erythrocytes ;; leukocytes
+82671|alt|skeletal ;; skeletal muscles
+82671|not|smooth muscle
+82678|alt|exoskeletons
+82678|not|endoskeleton ;; hydrostatic skeleton
+82679|alt|cnidarians ;; phylum cnidaria
+82679|not|Porifera ;; Ctenophora
+82686|alt|RBCs ;; red blood cell ;; RBC
+82686|not|leukocytes ;; platelets
+82687|not|liver ;; gallbladder
+82920|q|["Canis lupis familiaris","Canis lupus familiaris"]|The species name is lupus, misspelled lupis.
+83007|a|MICROCEPHALY|The alternate lisencephaly is a different condition (smooth brain), not small head size.
+82697|alt|synapses ;; synaptic cleft
+82697|not|axon ;; dendrite
+82708|alt|meristem ;; meristematic tissues ;; apical meristem
+82708|not|parenchyma ;; cambium
+82709|alt|DNA helicase
+82709|not|polymerase ;; ligase
+82712|alt|TMV
+82713|alt|the cloaca
+82713|not|penis
+82720|alt|exocrine glands
+82720|not|endocrine
+82721|alt|fungus ;; kingdom fungi
+82728|alt|gallbladder
+82728|not|liver ;; pancreas
+82729|alt|hydrochloric ;; HCl
+82729|not|acetic acid ;; sulfuric acid
+82741|alt|an autoclave
+82754|alt|phloem and xylem ;; xylem, phloem
+82754|not|xylem ;; phloem
+82755|alt|the pancreas
+82755|not|liver ;; adrenal gland
+82762|alt|endocrine system
+82762|not|nervous system
+82763|alt|epithelial tissue ;; epithelial
+82763|not|connective tissue
+82774|alt|villus
+82774|not|cilia
+82775|alt|isometric contraction
+82775|not|isotonic ;; concentric
+82778|alt|retroviruses
+82779|alt|haptotropism
+82779|not|phototropism ;; gravitropism
+82783|alt|action potentials ;; nerve impulse
+82783|not|resting potential ;; graded potential
+82800|alt|S ;; synthesis
+82800|not|G1 phase ;; G2 phase
+82801|alt|myelin sheath
+82801|not|keratin ;; collagen
+82810|alt|ectoderm layer
+82810|not|endoderm ;; mesoderm
+82811|alt|phylum porifera ;; poriferans
+82811|not|Cnidaria
+82818|alt|human immunodeficiency virus ;; HIV-1
+82818|not|HPV ;; SIV
+82819|not|Tyrannosaurus ;; Pterodactyl
+82822|alt|the small intestine ;; small bowel
+82822|not|large intestine ;; stomach
+82823|alt|oesophagus ;; gullet
+82823|not|trachea ;; larynx
+82832|alt|Alzheimer's ;; Alzheimers ;; Alzheimer disease
+82832|not|Parkinson's disease ;; Huntington's disease
+82838|alt|the heart
+82860|alt|end-product inhibition ;; feedback inhibition ;; negative feedback inhibition
+82860|not|positive feedback ;; competitive inhibition
+82864|alt|fermenting
+82864|not|saccharification ;; pretreatment
+82868|alt|ribosomes
+82868|not|nucleolus ;; Golgi apparatus
+82869|alt|haploid cell ;; n ;; monoploid
+82869|not|diploid ;; polyploid
+82880|alt|oxygen gas ;; dioxygen
+82880|not|carbon dioxide ;; hydrogen
+82881|alt|1 and 3 ;; 3 and 1 ;; substrate and reactant
+82881|not|1, 2, 3 ;; 2 and 3
+82886|alt|gut flora ;; gut microbiota ;; intestinal microbiome
+82886|not|probiotics ;; microbiota of skin
+82887|alt|auditory tube ;; pharyngotympanic tube ;; eustachian
+82887|not|cochlea ;; ear canal
+82898|alt|M phase ;; mitotic phase
+82898|not|meiosis ;; interphase
+82899|alt|nematocysts ;; cnidocyte ;; stinging cells
+82899|not|choanocytes ;; amoebocytes
+82912|alt|chordates
+82913|alt|3 1 4 2 ;; esophagus stomach duodenum colon ;; oesophagus, stomach, duodenum, colon
+82913|not|3, 1, 2, 4 ;; 1, 3, 4, 2
+82921|alt|nitrogenous bases ;; base pairs ;; nucleotide bases
+82921|not|sugars ;; phosphates
+82932|alt|two ;; 2 sugars ;; two sugars
+82932|not|3 ;; 1
+82933|alt|left and right ventricles ;; ventricle ;; both ventricles
+82933|not|atria ;; right atrium
+82941|alt|anaphase
+82941|not|metaphase ;; telophase
+82953|alt|the cytoskeleton
+82953|not|extracellular matrix ;; nuclear lamina
+82960|alt|optic nerves ;; cranial nerve II ;; second cranial nerve
+82960|not|oculomotor nerve ;; vagus nerve
+82961|alt|3 2 1 ;; urethra bladder kidney ;; urethra, bladder, kidney
+82961|not|1, 2, 3 ;; 2, 3, 1
+82966|not|oxygen ;; hydrogen
+82967|alt|brown adipose tissue ;; BAT ;; brown adipose
+82967|not|white fat ;; subcutaneous fat
+82976|alt|adenosine triphosphate ;; ATP
+82976|not|ADP ;; NADH
+82977|alt|energy of activation ;; activation barrier
+82977|not|free energy change ;; enthalpy
+82990|alt|collagen fibers
+82990|not|keratin ;; elastin
+82991|alt|Batesian ;; Batesian mimic
+82991|not|Mullerian mimicry ;; aggressive mimicry
+82999|alt|loci ;; locus ;; gene locus
+82999|not|chromosome ;; allele
+83006|alt|44 chromosomes ;; 22 pairs
+83006|not|46 ;; 22
+83007|not|macrocephaly ;; hydrocephalus
+83020|alt|alleles
+83020|not|genotype ;; loci
+83021|alt|prophase
+83021|not|prometaphase ;; metaphase
+83028|alt|phenotypes
+83028|not|genotype
+83029|alt|lactate ;; lactic acid fermentation
+83029|not|ethanol ;; pyruvate
+83034|alt|polysaccharides ;; complex carbohydrate
+83034|not|monosaccharide ;; disaccharide
+83035|alt|S ;; synthesis phase ;; S-phase
+83035|not|G1 ;; G2
+83040|alt|phospholipids ;; phosphoglycerides
+83040|not|triglycerides ;; cholesterol
+83041|alt|phosphate group ;; phosphoryl group
+83041|not|hydroxyl ;; carboxyl
+83048|alt|the mouth ;; oral cavity ;; mouth and salivary glands
+83048|not|stomach ;; small intestine
+83049|alt|nitrogen and hydrogen ;; hydrogen, nitrogen ;; H and N
+83049|not|calcium and phosphorus ;; hydrogen and calcium
+83066|alt|cellulose fibers
+83066|not|lignin ;; chitin
+83067|alt|codominant ;; co-dominance
+83067|not|incomplete dominance ;; epistasis
+83073|alt|flagellum
+83073|not|pili ;; cilia
+83075|alt|myoglobins
+83075|not|hemoglobin ;; cytochrome c
+83087|alt|Thalomid
+83087|not|aspirin ;; ibuprofen
+83094|alt|smooth ER ;; smooth endoplasmic reticulum ;; SER
+83094|not|rough ;; rough ER
+83095|alt|1 and 3 ;; 3 and 1 ;; mitochondrion and nucleus
+83095|not|1, 2, 3 ;; 2 and 3
+83098|alt|endocrine glands
+83098|not|exocrine
+83099|alt|the cytoskeleton
+83099|not|endoplasmic reticulum ;; cell wall
+83104|alt|cell walls
+83104|not|capsule ;; cytoskeleton
+83105|alt|the small intestine
+83105|not|stomach ;; large intestine
+83109|alt|beta-glucose ;; glucose molecules ;; glucose monomers
+83109|not|fructose ;; sucrose
+83119|alt|metastases ;; metastasize
+83119|not|angiogenesis ;; apoptosis
+83123|alt|Mullerian
+83123|not|Batesian mimicry ;; aggressive mimicry
+83127|alt|phosphate group ;; phosphoryl group
+83127|not|methyl ;; acetyl
+83128|alt|asexual reproduction ;; cloning
+83128|not|sexual ;; meiosis
+83129|alt|epithelium ;; epithelial tissue
+83129|not|connective ;; muscle
+83135|alt|2 1 3 ;; prophase metaphase telophase ;; prophase, metaphase, telophase
+83135|not|2, 3, 1 ;; 1, 2, 3
+83144|alt|capillary ;; capillary beds
+83144|not|arterioles ;; veins
+83145|alt|cysteines
+83145|not|methionine ;; serine
+83156|alt|eukaryota ;; eukaryotes ;; eukaryote
+83156|not|bacteria ;; archaea
+83166|not|cytoplasm ;; chloroplast
+83174|alt|3 ;; hydrogen
+83174|not|1 ;; 2
+83175|alt|carbon dioxide ;; CO2
+83175|not|glucose ;; carbon monoxide
+83180|alt|lipid ;; fats and oils
+83180|not|proteins ;; carbohydrates
+83191|alt|spinneret ;; spinnerets
+83191|not|pedipalps ;; chelicerae
+83199|alt|E. coli
+83199|not|Salmonella ;; Bacillus
+83204|alt|respiratory system ;; pulmonary system
+83204|not|circulatory ;; excretory
+83208|alt|75% ;; 75 percent ;; 3/4
+83208|not|25 ;; 50
+83220|alt|trisomy 21 ;; Down's syndrome ;; Down's
+83220|not|Edwards syndrome ;; Patau syndrome
+83228|alt|monohybrid cross
+83228|not|dihybrid ;; test cross
+83229|alt|1 and 2 ;; 2 and 1 ;; mitochondrion and chloroplast
+83229|not|1, 2, 3 ;; 2 and 3
+83234|alt|hemoglobins ;; Hb ;; haemoglobin
+83234|not|myoglobin ;; heme
+83235|alt|chiasmata ;; chiasmas
+83235|not|centromere ;; kinetochore
+83244|alt|smooth muscle ;; visceral muscle
+83244|not|skeletal ;; cardiac
+83245|alt|intermediate filaments
+83245|not|microtubules ;; microfilaments
+83256|alt|amniote ;; amniota ;; the amniotes
+83256|not|reptiles ;; tetrapods
+83264|alt|PCD ;; programmed cell death
+83264|not|necrosis ;; autophagy
+83270|alt|the cytoplasm ;; cytosol
+83270|not|mitochondria ;; nucleus
+83282|alt|beta cells ;; islet beta cells ;; pancreatic beta cells
+83282|not|alpha cells ;; delta cells
+83296|alt|lysosomes ;; a lysosome
+83296|not|Golgi ;; mitochondrion
+83309|alt|undercooked pork ;; pig meat
+83309|not|beef ;; chicken
+83314|alt|lymphatic system ;; lymph
+83314|not|digestive ;; circulatory
+83325|alt|the hypothalamus
+83325|not|thalamus ;; pituitary gland
+83326|alt|T
+83326|not|uracil ;; guanine
+83340|alt|prophase I
+83340|not|2 ;; 1 and 2
+83352|alt|connective tissue
+83352|not|epithelial ;; muscle
+83359|alt|2 ;; 2 alleles
+83359|not|one ;; four
+83360|alt|krebs cycle ;; citric acid cycle ;; 2
+83360|not|1 ;; 3
+83364|alt|synovial ;; synovia
+83364|not|cerebrospinal fluid ;; lymph
+83373|alt|chloroplasts
+83373|not|mitochondrion ;; mitochondria
+83374|alt|DNA polymerase ;; DNA pol
+83374|not|RNA polymerase ;; helicase
+83384|alt|x-rays ;; X rays ;; x ray
+83384|not|ultraviolet ;; gamma ray
+83392|alt|2 ;; walks slowly
+83392|not|1 ;; 3
+83394|alt|P53 ;; TP53
+83394|not|Rb ;; p21
+83408|alt|the spinal cord
+83408|not|cerebellum ;; brain stem
+83415|alt|the right atrium
+83415|not|left atrium ;; right ventricle
+83416|alt|1, 2, and 3 ;; 1 2 3 ;; all three
+83416|not|1 and 3
+83426|not|nucleosomes ;; ribosomes
+83427|alt|confocal microscopy ;; confocal laser scanning microscopy ;; confocal microscope
+83427|not|fluorescence microscopy ;; electron microscopy
+83440|alt|chordates
+83440|not|arthropoda ;; mollusca
+83441|alt|1 and 3 ;; 3 and 1 ;; 1, 3
+83441|not|1 and 2 ;; 2 and 3
+83460|alt|telophase
+83460|not|anaphase ;; prophase
+83461|alt|2 ;; fibroblast ;; fibroblasts
+83461|not|1 ;; 1 and 3
+83471|alt|2, 3 ;; 3 and 2 ;; roots and leaves ;; leaves and roots
+83471|not|1, 2, 3 ;; 1 and 2
+83489|alt|1, 2, 3 ;; all three ;; 1 2 3
+83489|not|1 and 2 ;; 2 and 3
+83496|alt|archaebacteria ;; archaeans
+83496|not|bacteria ;; eubacteria
+83502|alt|phosphorylate
+83502|not|methylation ;; acetylation
+83503|alt|peptidoglycan layer ;; murein
+83503|not|lipopolysaccharide ;; chitin
+83510|alt|X-ray diffraction ;; xray crystallography ;; crystallography
+83510|not|NMR spectroscopy ;; cryo-EM
+83531|alt|holdfasts
+83531|not|rhizoid ;; stipe
+83539|alt|ulnar
+83539|not|radial nerve ;; median nerve
+83555|alt|aquaporin ;; AQP
+83555|not|ion channels ;; gap junctions
+83558|alt|fungus ;; yeast
+83558|not|bacteria ;; plantae
+83568|alt|competitive inhibition
+83568|not|noncompetitive ;; allosteric
+83573|alt|transcription factor ;; TFs
+83573|not|polymerases ;; histones
+83582|alt|keratin ;; keratins
+83582|not|collagen ;; elastin
+83583|alt|three ;; 3 nucleotides ;; three nucleotides
+83583|not|2 ;; 4
+83596|alt|anaphase 2 ;; anaphase II
+83596|not|anaphase I ;; telophase II
+83597|alt|1, 3 ;; 3 and 1 ;; Down syndrome and Turner syndrome
+83597|not|1, 2, 3 ;; 2 and 3
+83604|alt|neurotransmitter
+83604|not|hormones ;; enzymes
+83605|alt|nodes
+83605|not|internode ;; petiole
+83616|alt|reflexes ;; reflex action ;; reflex arc
+83616|not|instinct ;; habit
+83617|alt|nucleoli ;; nucleolus
+83617|not|nucleus ;; nuclear envelope
+83628|alt|monotreme ;; monotremata
+83628|not|marsupials ;; reptiles
+83629|alt|metaphase
+83629|not|prometaphase ;; anaphase
+83639|alt|the retina
+83639|not|cornea ;; iris
+83642|alt|bacteria ;; Bacteria domain
+83642|not|archaea ;; eukarya
+83647|alt|peripheral nervous system ;; PNS
+83647|not|central ;; autonomic
+83652|alt|breast milk
+83652|not|sweat ;; oil
+83658|alt|the cerebrum ;; cerebral cortex ;; cerebral hemispheres
+83658|not|cerebellum ;; brain stem
+83659|alt|chromatin fibers
+83659|not|chromosomes ;; nucleolus
+83664|alt|chordates ;; phylum chordata
+83664|not|arthropoda ;; vertebrata
+83665|alt|citric acid cycle ;; TCA cycle ;; tricarboxylic acid cycle
+83665|not|glycolysis ;; electron transport chain
+83676|alt|bilateral symmetry
+83676|not|radial ;; asymmetrical
+83677|alt|the placenta
+83677|not|umbilical cord ;; amnion
+83691|alt|synapses ;; synaptic cleft
+83691|not|axon terminal ;; dendrite
+83698|alt|fungus ;; kingdom fungi
+83698|not|plantae ;; protista
+83699|alt|pheromone
+83699|not|hormones ;; allomones
+83710|alt|Fe ;; iron ions
+83710|not|copper ;; zinc
+83717|alt|the phloem ;; phloem tissue
+83717|not|xylem ;; cambium
+83727|alt|RBCs ;; red blood cell ;; erythrocyte
+83727|not|leukocytes ;; platelets
+83737|alt|prokaryote ;; prokaryotic
+83737|not|eukaryotes ;; archaea
+83738|alt|chlorophyll a
+83738|not|carotenoids ;; xanthophyll
+83744|alt|fission
+83744|not|mitosis ;; budding
+83753|alt|insulin hormone
+83753|not|glucagon ;; amylin
+83754|alt|mitotic division
+83754|not|meiosis ;; binary fission
+83756|alt|deoxyribonucleic acid ;; new DNA
+83756|not|RNA ;; protein
+83767|alt|endocrine system
+83767|not|nervous ;; exocrine
+83768|alt|secondary
+83768|not|primary succession
+83775|alt|founder effect ;; founder
+83775|not|bottleneck effect ;; gene flow
+83776|alt|90 bpm ;; 90 beats per minute ;; 90 beats
+83776|not|15 ;; 150
+83784|alt|virus
+83784|not|bacteria ;; prions
+83793|alt|amino acid
+83793|not|nucleotides ;; peptides
+83794|alt|the eye ;; eyes
+83794|not|ear ;; brain
+83797|alt|the heart
+83797|not|lungs ;; diaphragm
+83798|alt|endosymbiosis theory ;; endosymbiont theory ;; endosymbiotic hypothesis
+83798|not|panspermia ;; gaia hypothesis
+83805|alt|2 only ;; statement 2
+83805|not|1 and 2 ;; 3
+83809|alt|oxygen gas ;; dioxygen
+83809|not|carbon dioxide ;; ATP
+83811|alt|sponge ;; porifera
+83811|not|cnidarians ;; ctenophores
+83812|alt|incomplete
+83812|not|codominance ;; epistasis
+83817|alt|bacteriophages ;; phages ;; phage
+83818|alt|2 and 3 ;; 3 and 2 ;; thermoregulation and blood glucose control
+83818|not|1, 2, 3 ;; 1 and 2
+83825|alt|allele
+83825|not|genotypes ;; loci
+83826|alt|1 and 4 ;; 4 and 1 ;; cell wall and ribosome
+83826|not|1, 2, 4 ;; 1, 3, 4
+83843|alt|arthropods ;; phylum arthropoda
+83843|not|mollusca ;; chordata
+83844|not|glycolysis ;; aerobic respiration
+83849|alt|yolk sac
+83849|not|albumen ;; shell
+83863|alt|lichens ;; a lichen
+83863|not|mycorrhiza ;; biofilm
+83864|alt|directional ;; directional selection
+83864|not|stabilizing selection ;; disruptive selection
+83874|alt|ribosome
+83874|not|spliceosomes ;; proteasomes
+83875|alt|1, 3, 4 ;; clam, octopus, snail ;; 1 3 4
+83875|not|1, 2, 3, 4 ;; 1 and 3
+83880|alt|invertebrate
+83880|not|vertebrates ;; arthropods
+83881|alt|eukaryote ;; eukaryotic cells ;; eukarya
+83881|not|prokaryotes ;; archaea
+83884|alt|bioethanol ;; ethyl alcohol
+83884|not|biodiesel ;; methanol
+83885|alt|viruses ;; viral
+83885|not|bacterium ;; fungus
+83905|alt|adaptive radiations
+83905|not|convergent evolution ;; genetic drift
+83911|alt|1 and 2 ;; 2 and 1 ;; disease and predation
+83911|not|1, 2, 3 ;; 2 and 3
+84462|q|["AWAY from the heart","TOWARD the heart"]|The pulmonary vein carries oxygen-rich blood toward the heart; arteries carry it away.
+85191|q|["Zea maize","Zea mays"]|Corn's species name is mays.
+88492|a|Z|Freeze-fracture replicas are classically examined by transmission electron microscopy.
+83920|alt|pseudopodia ;; pseudopods ;; pseudopod
+83920|not|cilia ;; flagella
+83921|not|6 ;; 12
+83930|alt|cancers ;; tumors
+83932|alt|meristems
+83942|alt|phylum, class, family, genus ;; 1 3 4 2
+83942|not|1, 3, 2, 4
+83943|alt|myelin sheath
+83943|not|axon
+83957|alt|spiders
+83957|not|2, 4
+83965|not|geographic isolation
+83966|alt|2 and 3
+83966|not|1, 2, 3
+83992|alt|globular ;; globular protein
+83995|alt|mycorrhizae
+83996|alt|palisade layer ;; palisade parenchyma
+83996|not|spongy mesophyll
+84009|alt|1 and 3
+84009|not|1, 2, 3
+84018|not|coccus ;; spirillum
+84031|alt|1 and 3
+84031|not|1, 2, 3
+84038|alt|ultraviolet radiation ;; UV light
+84039|alt|mosses
+84039|not|1, 2
+84045|alt|1 and 2
+84045|not|1, 2, 3
+84056|alt|heart valves
+84057|alt|NaCl ;; sodium chloride ;; salts
+84064|alt|sclerenchyma tissue
+84064|not|collenchyma ;; parenchyma
+84065|alt|spiracle
+84066|not|archaea
+84071|not|epinephrine ;; dopamine
+84078|not|pink ;; red
+84085|not|medusa
+84088|alt|dinoflagellate
+84088|not|diatoms
+84099|alt|endospores ;; bacterial spore
+84100|alt|AB positive ;; type AB
+84100|not|O ;; O negative
+84113|alt|obligate aerobes ;; strict aerobe
+84113|not|facultative anaerobe ;; facultative aerobe
+84114|alt|protostomes
+84114|not|deuterostome
+84123|alt|kidneys
+84124|not|archaea
+84136|alt|retroviruses
+84137|not|sapwood
+84154|alt|brain stem
+84154|not|midbrain ;; cerebellum
+84155|alt|sympathetic nervous system ;; sympathetic division
+84155|not|parasympathetic
+84165|alt|kangaroo
+84165|not|1, 2
+84170|alt|behavioral ;; behavioural isolation
+84170|not|temporal isolation ;; mechanical isolation
+84171|not|amnion ;; chorion
+84175|alt|NA
+84175|not|hemagglutinin
+84180|alt|cerebrospinal fluid
+84189|alt|2 and 3
+84189|not|1, 2, 3
+84199|alt|amniote egg ;; shelled egg
+84200|not|ectoderm ;; endoderm
+84214|not|uric acid ;; ammonia
+84219|alt|restriction endonucleases ;; restriction enzyme ;; restriction endonuclease
+84220|not|hominini ;; hominoidea
+84227|alt|endogenous opioids ;; endorphin ;; enkephalins
+84228|alt|1, 2, 3 ;; all three ;; all
+84233|alt|angiosperm
+84233|not|gymnosperms
+84234|alt|silicon dioxide
+84234|not|silicon ;; calcium carbonate
+84243|alt|anaphylactic shock ;; anaphylactic reaction
+84251|alt|ebolavirus ;; EBOV
+84261|not|NAD
+84276|alt|1, 2, 3 ;; all three ;; all
+84283|not|pituitary ;; thalamus
+84284|not|1, 3
+84291|not|estrogen
+84292|alt|stimulus, transduction, transmission, interpretation ;; 4 2 1 3
+84303|alt|facilitated transport
+84303|not|simple diffusion ;; osmosis
+84312|alt|occipital lobe
+84312|not|parietal
+84317|alt|atria ;; right atrium
+84317|not|ventricle
+84327|alt|neuron ;; nerve cells
+84327|not|glia ;; astrocytes
+84328|alt|promoter ;; promoter regions ;; promoter sequences
+84328|not|enhancers ;; terminators
+84335|not|urethra
+84336|alt|steroid hormones ;; steroid
+84336|not|peptide hormones
+84352|alt|cranial nerve II ;; second cranial nerve ;; CN II
+84356|alt|2 and 3
+84356|not|1, 2, 3
+84361|alt|lungs
+84362|not|NADH ;; NADP+
+84377|alt|potatoes
+84401|alt|U
+84401|not|thymine
+84418|alt|forest ;; tree
+84419|alt|50 ;; 1/2 ;; one half
+84419|not|25% ;; 100%
+84427|alt|parasitic
+84427|not|mutualism ;; commensalism
+84453|not|arthralgia
+84454|alt|RT ;; RNA-dependent DNA polymerase ;; reverse transcriptases
+84454|not|DNA polymerase ;; RNA polymerase
+84462|alt|pulmonary veins
+84462|not|pulmonary artery
+84463|alt|35 ;; 0.35
+84463|not|15% ;; 70%
+84471|not|32
+84480|not|respiration
+84502|alt|objective lens ;; objective lenses
+84502|not|ocular ;; eyepiece
+84506|alt|anther ;; anthers
+84516|not|liver
+84543|not|thermoregulation
+84551|alt|tear fluid ;; lacrimal fluid
+84552|not|choroid ;; cornea
+85176|alt|peptide linkage
+85176|not|glycosidic bond ;; hydrogen bond
+85179|not|meninges ;; spinal cord
+85185|alt|genus, species ;; genus and species
+85244|alt|bird
+85245|alt|chloroplasts
+85246|alt|cell walls
+85246|not|cell membrane
+85254|alt|platelet
+85254|not|white blood cells
+85255|alt|monocots, dicots ;; dicots and monocots ;; monocot and dicot
+85257|alt|chloroplasts
+85260|alt|eight
+85274|not|fructose ;; galactose
+85275|alt|kingdom Monera
+85275|not|archaea
+85283|alt|haemoglobin ;; Hb
+85283|not|myoglobin
+85294|alt|vitamin d ;; cholecalciferol
+85294|not|vitamin C ;; vitamin K
+85324|alt|between cells ;; extracellular ;; interstitial space
+85324|not|inside cells ;; in the cytoplasm
+85347|alt|0.001 ;; 0.1%
+85347|not|1/100 ;; 1/10000
+85379|not|trypsin ;; chymotrypsin
+85381|not|left atrium ;; right ventricle
+85516|not|cellulose ;; peptidoglycan
+85532|not|ear canal ;; semicircular canals
+85562|alt|compound microscope ;; compound light microscope ;; light microscopy
+85562|not|electron microscope
+85574|not|peripheral nervous system ;; autonomic nervous system
+85581|alt|ciliary muscle
+85581|not|iris
+85591|alt|keratins
+85591|not|collagen ;; chitin
+85600|alt|nucleus, mitochondrion, chloroplast ;; nucleus mitochondrion and chloroplast
+85600|not|1, 2, 3, 4 ;; 2, 4
+85707|alt|restriction enzyme ;; restriction endonuclease
+85712|alt|parkinsons disease ;; parkinsons ;; PD
+85712|not|alzheimer's ;; huntington's
+85726|not|thalamus ;; pituitary
+85727|alt|surface ectoderm
+85727|not|mesoderm ;; endoderm
+85734|alt|swimbladder
+85743|alt|integrins
+85743|not|cadherin
+85744|alt|1 and 2
+85744|not|1, 2, 3
+87712|alt|tendon
+87712|not|ligaments ;; cartilage
+87737|not|dermis
+87747|alt|prophase 1 ;; prophase one
+87747|not|prophase II ;; metaphase I
+87764|alt|echinoderms ;; echinoderm
+87764|not|mollusca ;; arthropoda
+88193|alt|antigens
+88193|not|antibody
+88209|not|guttation
+88210|alt|A, B, AB, O ;; O, A, B, AB ;; A B AB O
+88225|not|stem ;; root
+88226|alt|catabolic
+88226|not|anabolism
+88237|alt|ethanol ;; ethyl alcohol
+88237|not|water
+88238|alt|van leeuwenhoek ;; antonie van leeuwenhoek ;; anthony van leeuwenhoek
+88247|not|proglottid
+88263|alt|between cells ;; extracellular ;; interstitial space
+88263|not|inside cells ;; in the cytoplasm
+88279|alt|carpels
+88279|not|stamen ;; anther
+88290|alt|self ;; the same person ;; from themselves
+88294|alt|B. anthracis
+88294|not|Yersinia pestis ;; Bacillus subtilis
+88295|alt|koch
+88295|not|Louis Pasteur
+88304|alt|arctic tundra
+88304|not|taiga
+88320|not|confocal
+88324|alt|commensal
+88324|not|mutualism ;; parasitism
+88325|alt|lenticels
+88325|not|stoma
+88336|not|extension ;; adduction
+88345|not|pupil ;; cornea
+88360|alt|neutrophils ;; polymorphonuclear neutrophil
+88360|not|eosinophil ;; basophil
+88361|alt|nightshades ;; nightshade family
+88382|alt|castanea dentata
+88382|not|american elm ;; american beech
+88389|alt|chemoautotroph ;; chemolithoautotrophs
+88389|not|chemoheterotrophs ;; photoautotrophs
+88390|not|kinesis
+88422|not|kingdom, class, order, genus, family, species
+88433|alt|potatoes
+88433|not|rhizome
+88439|not|ADP ;; AMP
+88455|alt|stirrup
+88455|not|incus ;; malleus
+88470|alt|uterine lining ;; endometrial lining
+88470|not|myometrium ;; cervix
+88471|alt|triglycerides ;; triacylglycerol ;; triacylglycerols
+88471|not|diglyceride ;; phospholipid
+88482|alt|immunoglobulin A ;; secretory IgA ;; sIgA
+88482|not|IgG ;; IgE
+88491|not|water ;; oxygen
+88507|alt|hans krebs ;; hans adolf krebs ;; sir hans krebs
+88507|not|szent-gyorgyi ;; calvin
+88523|alt|histone ;; histone proteins
+88914|q|[", coined by Mendel,",""]|Mendel did not coin allele; the term came from Bateson, so the false attribution is removed.
+88535|alt|endoderm layer
+88535|not|mesoderm ;; ectoderm
+88536|alt|chagas disease ;; american trypanosomiasis
+88536|not|african sleeping sickness
+88556|alt|immunoglobulin A ;; secretory IgA
+88556|not|IgG ;; IgE
+88557|alt|condenser lens ;; substage condenser
+88557|not|diaphragm ;; objective
+88572|alt|rotator cuff muscles
+88572|not|deltoid
+88573|alt|neurospora crassa
+88573|not|drosophila ;; aspergillus
+88584|not|conjugation ;; transduction
+88590|alt|pineal ;; pineal body ;; epiphysis
+88590|not|pituitary ;; hypothalamus
+88623|alt|frank-starling law ;; starling's law ;; frank starling
+88623|not|laplace's law
+88652|alt|spores ;; bacterial spore
+88653|not|division ;; growth
+88667|alt|glucose and fructose ;; fructose, glucose ;; glucose, fructose
+88667|not|glucose and galactose ;; glucose and glucose
+88675|alt|lactobacilli
+88678|not|liver ;; bone marrow
+88684|alt|motor neurons ;; motor
+88684|not|interneuron ;; sensory neuron
+88700|alt|frontal and parietal ;; frontal and parietal bones ;; parietal bones and frontal bone
+88700|not|parietal and occipital ;; frontal and temporal
+88716|alt|vitamin B3 ;; b3 ;; nicotinic acid
+88716|not|riboflavin ;; vitamin B2
+88717|not|polymyxin ;; streptomycin
+88725|alt|cysteine
+88725|not|methionine
+88728|alt|deoxyribonucleic acid
+88728|not|protein ;; RNA
+88729|alt|E ;; tocopherol
+88729|not|vitamin C ;; vitamin A
+88768|alt|secondary structure ;; secondary level ;; 2
+88768|not|tertiary ;; primary
+88769|alt|prophase I ;; prophase 1 ;; pachytene
+88769|not|metaphase ;; anaphase
+88780|alt|x-ray ;; x rays ;; xrays
+88781|alt|leucine and phenylalanine ;; phenylalanine and leucine ;; phenylalanine, leucine
+88781|not|serine and glutamine ;; leucine and serine
+88782|alt|serum albumin ;; albumins ;; plasma albumin
+88782|not|globulin ;; fibrinogen
+88783|alt|echinococcus and leishmania ;; leishmania and echinococcus
+88783|not|Rickettsia, Neisseria
+88797|alt|waring blender
+88797|not|centrifuge
+88825|alt|a, b ;; b and a ;; type a and type b
+88825|not|AB and O ;; A, B and O
+88835|not|axon
+88851|alt|ligase
+88851|not|DNA polymerase I ;; helicase
+88860|alt|cave
+88867|alt|3' hydroxyl ;; 3'-OH ;; 3' OH
+88867|not|5 prime phosphate ;; 5' end
+88868|alt|citrate
+88868|not|alpha-ketoglutaric acid
+88879|alt|chlorophyll a ;; chlorophylls
+88879|not|heme ;; carotenoid
+88880|alt|glyceraldehyde, threose, xylose ;; glyceraldehyde threose xylose
+88880|not|xylose, threose, glyceraldehyde
+88884|alt|twelve
+88884|not|6 ;; 2
+88894|alt|beriberi ;; beri beri
+88894|not|pellagra ;; scurvy
+88899|alt|electron ;; high-energy electrons
+88899|not|protons
+88900|alt|glyceraldehyde, erythrose, arabinose
+88900|not|glyceraldehyde, arabinose, erythrose
+88914|alt|alleles
+88914|not|gene ;; locus
+88925|alt|urate
+88925|not|urea ;; allantoin
+88926|alt|lag, exponential, stationary, death ;; lag log stationary death
+88926|not|log, lag, stationary, decline
+88929|not|thylakoid ;; grana
+88930|alt|poliovirus, rickettsia, anthrax bacillus, red blood cell
+88930|not|rickettsia, polio virus, anthrax bacillus, red blood cell
+88944|not|desmosomes ;; tight junctions
+88959|alt|NAD+
+88959|not|NADP ;; FAD
+88960|alt|G3P, 1,3-BPG, 3-PG, PEP ;; glyceraldehyde-3-phosphate, 1,3-bisphosphoglycerate, 3-phosphoglycerate, phosphoenolpyruvate
+88980|alt|primary structure ;; 1
+88980|not|secondary ;; tertiary
+88996|alt|fumaric acid
+88996|not|malate
+89012|alt|guard cells
+89012|not|epidermal
+89024|alt|sternocleidomastoid ;; sternocleidomastoideus
+89024|not|trapezius ;; platysma
+89030|not|kingdom, order, class, family, genus, species
+89038|alt|corn smut ;; ustilago maydis
+89038|not|rust
+89072|not|necrosis
+89077|alt|the genus
+89077|not|species
+89091|alt|fungus ;; kingdom fungi
+89091|not|protista
+89102|not|microbiology ;; immunology
+89108|alt|transmission electron microscope ;; transmission electron microscopy
+89108|not|scanning electron microscopy ;; SEM
+89119|alt|neuroectoderm
+89119|not|mesoderm ;; endoderm
+89157|alt|inside cells ;; within cells ;; in the cytosol
+89157|not|between cells ;; in the interstitium
+89170|alt|gram-positive and gram-negative ;; gram negative and gram positive ;; positive and negative
+89170|not|aerobic and anaerobic ;; acid-fast and non acid-fast
+89172|alt|antibody ;; immunoglobulins ;; immunoglobulin
+89172|not|antigens ;; cytokines
+89204|alt|medially
+89204|not|lateral ;; proximal
+89216|alt|gustation ;; sense of taste
+89216|not|smell ;; touch
+89226|not|epicardium ;; pericardium
+89241|alt|pea plants ;; peas ;; pisum sativum
+89241|not|bean ;; corn
+89242|not|esophagus, jejunum, duodenum, ileum
+89250|alt|prion
+89250|not|viruses ;; viroids
+89270|not|serotonin ;; acetylcholine
+89274|alt|babinski ;; babinski's sign ;; babinski's reflex
+89274|not|patellar reflex ;; plantar reflex
+89290|alt|indoleacetic acid ;; indole-3-acetic acid ;; IAA
+89290|not|gibberellin ;; cytokinin
+89304|alt|tick ;; ticks ;; dermacentor ticks
+89304|not|mosquito ;; flea
+89316|alt|stigma, style, ovary ;; ovary, style, stigma ;; stigma style ovary
+89316|not|stigma, style, and anther
+89324|alt|swim bladder ;; air bladder ;; gas bladder
+89324|not|lung ;; gills
+89340|alt|head, thorax, abdomen ;; head, abdomen, thorax
+89340|not|cephalothorax, abdomen
+89348|alt|eastern black walnut ;; american black walnut
+89348|not|english walnut ;; butternut
+89356|alt|tympanum ;; ear drum
+89356|not|oval window ;; round window
+89368|alt|sympathetic ;; sympathetic nervous system ;; sympathetic division
+89368|not|parasympathetic ;; somatic
+89370|alt|twelve ;; 12 pairs
+89370|not|31 ;; 10
+89381|alt|small pox ;; variola
+89381|not|polio ;; measles
+89386|alt|sepals, petals, stamens, carpels ;; calyx, corolla, androecium, gynoecium ;; petals, sepals, stamens, carpels
+89386|not|sepals, petals, stamens ;; sepals, petals, stamens, anthers
+89402|alt|scolices
+89402|not|proglottid ;; strobila
+89422|alt|cocci
+89422|not|bacillus ;; spirillum
+89438|not|corpus albicans
+89446|alt|wood and chestnuts ;; nuts and timber ;; chestnuts and timber
+89454|alt|neutrophils ;; polymorphonuclear neutrophil
+89454|not|lymphocyte ;; eosinophil
+89460|alt|C, N, Ca, Mg
+89460|not|carbon, calcium, nitrogen, magnesium
+89466|alt|rhizome
+89466|not|stolons ;; tubers
+89470|alt|50 ;; 1/2 ;; half
+89470|not|25% ;; 75%
+89486|alt|shoulder blade
+89486|not|clavicle ;; humerus
+89721|alt|ggu ggg ggu aug ggg aau aua ;; GGUGGGGGUAUGGGGAAUAUA
+89721|not|GGT-GGG-GGT-ATG-GGG-AAT-ATA ;; CCA-CCC-CCA-UAC-CCC-UUA-UAU
+89729|alt|aestivation ;; summer dormancy
+89729|not|hibernation ;; torpor
+89745|alt|yams ;; wild yam ;; mexican yam
+89745|not|soybean ;; sweet potato
+89753|alt|a and o ;; o and a ;; type a and type o
+89753|not|b and ab ;; a and b
+89759|not|aristotle ;; dioscorides
+89767|alt|exocarp, mesocarp, endocarp ;; endocarp, mesocarp, exocarp ;; epicarp, mesocarp, endocarp
+89778|alt|claviceps purpurea ;; claviceps ;; ergot fungus
+89778|not|smut
+90099|alt|allele ;; allelomorphs
+90099|not|genes ;; loci
+90100|alt|ilium, ischium, pubis ;; pubis, ischium, ilium
+90100|not|ilium, ischium, and sacrum ;; ilium, pubis, and coccyx
+90101|alt|sphincter ;; sphincter muscles
+90101|not|dilators
+90102|alt|actin, myosin ;; myosin, actin
+90102|not|actin and troponin ;; myosin and tropomyosin
+90103|alt|aneurism
+90103|not|hematoma ;; embolism
+90107|alt|cellular respiration ;; aerobic respiration
+90107|not|photosynthesis ;; decomposition
+90108|not|kingdom, phylum, order, class, family, genus, species
+90109|not|genotype
+90111|alt|deletion ;; chromosome deletion ;; deletion mutation
+90111|not|translocation ;; duplication
+90117|alt|polyunsaturated fat ;; PUFA ;; polyunsaturated fatty acid
+90117|not|monounsaturated ;; saturated
+90121|alt|linnaeus ;; carl linnaeus ;; carolus linnaeus
+90121|not|darwin ;; aristotle
+90129|alt|adenosine triphosphate
+90129|not|ADP ;; NADPH
+90134|alt|enzyme
+90134|not|hormones ;; substrates
+90140|not|starch ;; amylopectin
+90141|alt|twelve ;; 12 pairs
+90141|not|24 ;; 31
+90142|not|sclera ;; conjunctiva
+90143|not|nucleosides ;; nucleic acids
+90144|alt|allosteric enzyme ;; allosteric
+90146|alt|introns
+90146|not|exon
+90149|alt|ovaries
+90149|not|ovule
+90153|alt|tracheid
+90153|not|vessel elements
+90154|alt|stomate ;; stoma
+90155|alt|fat ;; lipids
+90156|alt|vitreous humour ;; vitreous
+90156|not|aqueous humor
+90157|alt|no nucleus ;; nuclei
+90163|not|skeletal
+90166|not|oligotrophic
+90176|alt|calcaneal tendon ;; achilles ;; tendo calcaneus
+90179|alt|adrenals ;; adrenal ;; suprarenal glands
+90180|alt|agar-agar
+90180|not|gelatin
+90192|not|fluorescence ;; phosphorescence
+90193|not|luciferin
+90212|alt|bryophyta ;; bryophyte
+90213|alt|plague ;; black death
+90214|alt|Ca
+90216|alt|CO2
+90216|not|carbon monoxide
+90218|alt|caterpillars
+90218|not|pupa ;; chrysalis
+90223|alt|CSF ;; cerebrospinal
+90266|alt|acid ;; acidic solution
+90266|not|basic
+90277|alt|kidneys, lungs, skin, intestines ;; skin, lungs, kidneys, large intestine
+90279|alt|three
+90281|alt|water and carbon dioxide ;; carbon dioxide, water
+90287|alt|spheres, rods, and spirals
+90288|alt|dextrose ;; blood sugar
+90288|not|fructose ;; sucrose
+90291|alt|heterozygote
+90291|not|homozygous
+90292|not|46 ;; 45
+90293|alt|1/2 ;; 50 percent ;; 50
+90293|not|25% ;; 75%
+90294|alt|amino acid
+90294|not|peptides
+90295|not|glycogen ;; cellulose
+90444|alt|O ;; blood type O ;; O negative
+90444|not|type AB ;; type A
+90457|alt|pineal body ;; pineal ;; epiphysis cerebri
+90457|not|pituitary gland
+90458|alt|spinal cord and brain
+90464|alt|immunoglobulin ;; Ig
+90464|not|albumin
+90465|alt|polio and Jonas Salk ;; poliomyelitis, Salk
+90465|not|smallpox; Salk ;; polio; Sabin
+90466|alt|1
+90466|not|two
+90468|not|antibody
+90469|not|encephalitis
+90470|not|cellulose ;; chitin
+90471|alt|acquired immune deficiency syndrome ;; HIV/AIDS
+90473|alt|lyme ;; borreliosis
+90473|not|Rocky Mountain spotted fever
+90474|alt|prokaryote ;; prokaryotic ;; procaryotic cell
+90474|not|eukaryotic cell
+90475|alt|CD4 and CD8 ;; T4 and T8 ;; helper T cells and suppressor T cells
+90475|not|B cells and T cells
+90476|not|biome ;; community
+90477|not|ecosystem ;; habitat
+90481|alt|specific epithet ;; species ;; specific name
+90481|not|family ;; genus
+90482|alt|prokaryotic ;; prokaryotes ;; no nucleus
+90482|not|unicellular
+90485|alt|partial dominance
+90485|not|codominance ;; complete dominance
+90486|alt|gene linkage ;; linked genes
+90486|not|crossing over ;; independent assortment
+90487|not|CUA ;; CTA
+90488|alt|0.5 ;; 50% ;; one half
+90488|not|1/4 ;; 3/4
+90489|not|trisomy ;; nullisomy
+90490|alt|polyploid ;; polyploidy
+90490|not|aneuploidy ;; trisomy
+90491|alt|16704 ;; 16,700 years
+90492|alt|mycelia
+90492|not|hypha ;; hyphae
+90493|alt|reproductive
+90496|not|rat ;; chimpanzee
+90498|alt|carbon dioxide and water ;; co2 and water
+90502|alt|herbicides ;; weedkiller
+90502|not|pesticide ;; fungicide
+90503|alt|nerve cells
+90503|not|glial cell
+90504|not|starch ;; chitin
+90505|not|ribonucleic acid
+90521|not|cloning
+90532|alt|lung ;; the lungs
+90532|not|heart
+90533|alt|leukocyte ;; leucocyte
+90533|not|erythrocytes ;; lymphocytes
+91859|alt|bananas
+91870|alt|echidna ;; monotreme ;; platypuses
+91871|alt|flax plant ;; flaxseed
+91872|alt|porcupines ;; North American porcupine
+91872|not|beaver
+91875|alt|flax plant ;; linum
+91875|not|hemp ;; cotton
+91876|alt|study of arachnids ;; study of spiders and scorpions
+91876|not|entomology
+91878|alt|bat ;; chiroptera
+91879|alt|narwhals
+91902|alt|eustachian ;; auditory tube ;; pharyngotympanic tube
+91902|not|Fallopian tube
+91903|alt|marsupials
+91903|not|monotreme ;; placental
+91906|alt|bryophyte ;; bryophyta
+91906|not|pteridophytes
+91907|not|sinusitis ;; pharyngitis
+91918|alt|loss of bone mass ;; decrease in bone density ;; porous bones
+91918|not|arthritis ;; rickets
+91924|alt|oak family ;; oaks ;; quercus
+91925|alt|hickories ;; hickory family ;; carya
+91925|not|walnut
+91926|alt|walnuts ;; walnut family ;; juglans
+91926|not|hickory
+91929|alt|goose
+91929|not|ducks
+91931|not|bone
+91932|alt|architeuthis ;; giant squids
+91932|not|octopus
+91933|not|turtle ;; iguana
+91934|alt|common adder ;; common viper ;; vipera berus
+91934|not|grass snake ;; cobra
+91935|alt|skin cells ;; dead skin cells
+91936|alt|nose and paw pads ;; paw pads and nose
+91936|not|tongue and paws
+91937|alt|vomiting ;; throw up ;; puke
+91937|not|sweat
+91957|alt|bactrian camel ;; camelus bactrianus
+91957|not|dromedary
+91961|alt|locusts ;; locust family
+91962|not|Coleoptera ;; Diptera
+91963|alt|grasses
+91963|not|sedges ;; legumes
+91973|alt|karolinska ;; nobel assembly at the karolinska institute
+91973|not|Nobel Foundation ;; Royal Swedish Academy of Sciences
+91979|not|Rosalind Franklin ;; Rosalyn Yalow
+91985|not|ikebana
+91986|alt|annual rings ;; growth rings ;; rings of trees
+91987|alt|hemlocks ;; hemlock tree
+91987|not|spruce ;; pine
+92002|alt|gum
+92002|not|rubber
+92003|alt|yoghurt
+92003|not|cheese ;; kefir
+92005|alt|lead ;; lead toxicity
+92005|not|mercury poisoning ;; arsenic poisoning
+92010|not|pathology
+92012|alt|B vitamins ;; vitamin B complex ;; B-complex
+92012|not|vitamin C ;; vitamin B12
+92021|alt|lung ;; the lungs
+92021|not|heart
+92024|alt|C ;; vitamin c
+92024|not|vitamin B ;; vitamin A
+92027|not|Joseph Lister ;; Robert Koch
+92030|alt|deciduous trees ;; deciduous plants
+92030|not|evergreen ;; perennial
+92032|alt|egg laying ;; reproduces by laying eggs
+92032|not|it gives birth to live young ;; it is ovoviviparous
+92033|alt|balsa tree ;; ochroma
+92099|alt|vanilla bean
+92099|not|cinnamon
+92111|alt|calcaneal tendon ;; achilles ;; tendo calcaneus
+92111|not|patellar tendon
+92120|alt|gravitropism ;; positive gravitropism ;; positive geotropism
+92120|not|phototropism ;; hydrotropism
+55987|alt|144 g ;; 144 g/mol ;; 144 grams
+55994|alt|three
+55994|not|2 ;; 6
+55995|not|24.14 ;; 24.1
+56000|alt|covalent bonds ;; covalent bonding
+56000|not|ionic ;; metallic
+56001|alt|evaporation and melting ;; evaporation and water melts
+56001|not|condensation ;; water freezes
+56015|alt|group 1 ;; group 1A ;; alkali metal
+56015|not|group 2 ;; alkaline earth metals
+56028|not|HS^- ;; S^2-
+56029|alt|Rb+ and Li+ ;; rubidium, lithium
+56029|not|K+ and Na+ ;; Li+ and Rb+
+56034|not|density ;; specific heat
+56045|alt|18 g ;; 18 grams
+56045|not|1.8 ;; 0.9
+56049|alt|FeS ;; iron (II) sulfide
+56049|not|iron sulfate ;; iron(III) sulfide
+56058|not|sodium ;; phosphorus
+56062|not|6.8 ;; 7
+56076|alt|nine
+56076|not|10 ;; 7
+56077|alt|225 g ;; 225 grams
+56077|not|75 ;; 450
+56086|alt|ionic bond ;; ionic bonding
+56086|not|covalent ;; polar covalent
+56100|alt|Au
+56100|not|silver ;; platinum
+56101|alt|HSO4- ;; HSO4^-
+56101|not|H2SO4 ;; HSO3-
+56108|alt|sulphuric acid
+56108|not|hydrochloric acid ;; nitric acid
+56128|alt|nine
+56128|not|10 ;; 3
+56132|alt|0.4 M ;; 0.4 molar ;; .4
+56132|not|4 ;; 0.016
+56136|alt|14.0
+56136|not|0 ;; 13
+56162|alt|three ;; triple
+56162|not|2 ;; 1
+56163|alt|SO3^2- ;; SO3 2- ;; SO3(2-)
+56163|not|SO4^2- ;; HSO3^-
+56177|alt|1s2 2s2 2p6 3s2 3p4 ;; [Ne] 3s2 3p4
+56177|not|1s2 2s2 2p6 3s2 3p6
+56183|alt|+6 ;; 6+ ;; six
+56183|not|+3 ;; +7
+56206|alt|C2H4 ;; H2C=CH2
+56206|not|propylene ;; styrene
+56210|alt|NO2- ;; nitrite ion ;; nitrite
+56210|not|NO3^- ;; NO2
+56233|alt|540 cal ;; 540 calories
+56233|not|2260 ;; 80
+56234|alt|n-pentane ;; C5H12
+56234|not|butane ;; hexane
+56247|alt|polar covalent bond ;; polar covalent bonding
+56247|not|nonpolar covalent ;; ionic
+56262|not|KClO3 ;; KClO2
+56275|alt|21% ;; 20.9% ;; 21 percent
+56275|not|26 ;; 36
+56278|alt|perfect gas ;; ideal gases
+56278|not|real gas
+56297|alt|7 g ;; 7 grams
+56297|not|14 ;; 71
+56310|not|trigonal pyramidal ;; square planar
+56324|alt|H2 ;; hydrogen gas
+56324|not|chlorine ;; oxygen
+56331|alt|K 32%, Cl 29%, O 39% ;; potassium 32%; chlorine 29%; oxygen 39%
+56331|not|K = 32%; Cl = 39%; O = 29%
+56345|alt|7.0 ;; pH 7
+56345|not|0 ;; 14
+56372|alt|copper and chlorine ;; Cu; Cl2 ;; copper, chlorine gas
+56372|not|chlorine; copper ;; hydrogen; chlorine
+56373|not|NH4SO4 ;; (NH4)2SO3
+56411|alt|O2- ;; O2^- ;; superoxide ion
+56411|not|O2^(2–) ;; CO
+56424|alt|C2H4 and C3H6
+56424|not|ethane; propane ;; butene
+56425|alt|Au, Zn, Al, Ca ;; gold < zinc < aluminum < calcium
+56425|not|calcium; aluminum; zinc; gold ;; gold; aluminum; zinc; calcium
+56428|alt|catalysts
+56428|not|inhibitor ;; reactant
+56429|alt|200 mL ;; 200 milliliters
+56429|not|125 ;; 1250
+56441|alt|2000 ppm ;; 2000 ;; 2x10^3
+56441|not|2 ;; 20000
+56474|alt|hydration reaction ;; acid catalyzed hydration
+56474|not|hydrolysis ;; hydrogenation
+56475|alt|30 kPa ;; 30 kilopascals
+56475|not|480 ;; 90
+56481|not|Al2(CO3)3 ;; AlHCO3
+56495|alt|F2 < O2 < N2 ;; fluorine, oxygen, nitrogen
+56495|not|N2; O2; F2 ;; O2; F2; N2
+56509|alt|6 x 10^22 ;; 6e22 ;; 6.0 × 10^22
+56509|not|3 × 10^22 ;; 1 × 10^23
+56522|alt|2, 6, 10, 14 ;; s=2, p=6, d=10, f=14
+56522|not|2, 8, 18, 32 ;; 2, 4, 6, 8
+56523|alt|118.4 kPa ;; 118.4 kilopascals
+56523|not|121.6 ;; 120
+56561|alt|Li-F, K-Br, P-Cl, Br-Br ;; LiF, KBr, PCl, Br2
+56561|not|Br-Br; P-Cl; K-Br; Li-F ;; Li-F; P-Cl; K-Br; Br-Br
+56569|alt|C2H4 and C3H6
+56569|not|ethane; propane
+56574|alt|Fe2+; O2-; Ga atom ;; iron(II) ion; oxygen 2- ion; gallium atom
+56574|not|iron 3 plus ion; oxygen atom; gallium 3 plus ion
+56575|alt|Na3PO4(aq) + 3H2O(l) ;; 3H2O(l) + Na3PO4(aq)
+56575|not|Na3PO4(s) + 3H2O(l) ;; NaPO4(aq) + 3H2O(l)
+56578|alt|22.4 L ;; 22.4 liters
+56578|not|22.7 ;; 24.5
+56579|alt|1.2 atm ;; 1.2 atmospheres
+56579|not|3.3 ;; 0.8
+56583|alt|chromic selenate ;; chromium (III) selenate ;; chromium III selenate
+56583|not|chromium(III) selenite ;; chromium(II) selenate
+56622|alt|molarity and normality ;; normality and molarity
+56622|not|molality ;; molal, molarity, and normality
+56623|alt|44 kJ ;; 44 kilojoules ;; 44 kJ/mol
+56623|not|-44 ;; 40.7
+56628|alt|zinc and copper ;; Zn and Cu ;; Zn; Cu
+56628|not|copper; zinc
+56128|a|9|N2+ has 5+5-1 = 9 valence electrons, so 9 dots, not 3
+56410|q|["2NaCl2","2NaCl"]|Sodium chloride is NaCl, not NaCl2
+56681|a|0.03|key holds a stray note; the rate of reaction is 0.03 mole/L-min
+56681|alt|0.03 mol/L-min ;; 0.03 M/min ;; 0.03 mol/(L min)
+56681|not|0.06 ;; 0.09
+56656|alt|four
+56672|alt|Fe(OH)2 and BaSO4 ;; iron(II) hydroxide and barium sulfate
+56672|not|barium sulfate ;; iron(II) hydroxide
+56673|alt|1 x 10^-2 ;; 1e-2 ;; 0.01 M/s
+56673|not|0.02 ;; 0.0167
+56723|alt|10H2O + 8CO2 ;; 8CO2 + 10H2O
+56723|not|4CO2 + 5H2O
+56726|alt|ethane and cyclohexane
+56726|not|ethylene
+56727|alt|5 mL ;; 5 milliliters
+56727|not|10 ;; 2.5
+56730|alt|90 and 180 ;; 90 degrees and 180 degrees
+56730|not|109.5 and 120
+56731|alt|0.05 M ;; .05
+56731|not|0.10 ;; 0.025
+56757|q|["change in enthalpy, or ΔS°","change in entropy, or ΔS°"]|ΔS° is entropy, not enthalpy
+56757|alt|positive, positive, negative ;; +, +, -
+56757|not|1) +; 2) -; 3) -
+56758|alt|8e-3 ;; 8 x 10^-3 ;; 0.008 mol
+56758|not|0.08 ;; 0.02
+56772|alt|chair conformation
+56772|not|boat
+56778|alt|14 sigma and 1 pi ;; 14 sigma, 1 pi
+56778|not|14 pi and 1 sigma
+56792|alt|100 g/mol ;; 100 grams per mole
+56792|not|200 ;; 50
+56806|alt|2H2O -> O2 + 4H+ + 4e- ;; 2H2O(l) -> O2(g) + 4H+(aq) + 4e-
+56806|not|2H2O(l) + 2e- -> H2(g) + 2OH-(aq)
+56821|alt|second order ;; 2nd order
+56821|not|1 ;; 3
+56822|a|0.07|0.0667 m x 2.0 rounds to 0.07, so the accepted 0.06 is wrong
+56822|alt|0.067 ;; 0.0667
+56822|not|0.7 ;; 0.14
+56829|a|Z|AgBr has the smallest electronegativity difference and a polarizable ion pair, so most covalent, not BeF2
+56842|alt|3 ;; 3+ ;; +3 oxidation state
+56842|not|+2 ;; -3
+56862|rm||adding water to the receiving flask does not change moles of acid, so it cannot raise the result; no choice is clearly right
+56863|alt|1 4 3 2 ;; CaO, LiF, KCl, CsI
+56863|not|2, 3, 4, 1
+56875|alt|125 C ;; 125 degrees Celsius
+56875|not|100 ;; 35
+56935|alt|see-saw ;; see saw
+56935|not|tetrahedral ;; T-shaped
+56959|a|1) 2, 2) 4, 3) 2, 4) 5|2660 Torr is exactly 3.5 atm, which rounds to 4
+56959|alt|2, 4, 2, 5 ;; 2 4 2 5
+56972|alt|He, CO, NH3, H2O ;; 1 4 3 2
+56972|not|1, 4, 2, 3
+56996|alt|26 g ;; 26 grams
+56996|not|44 ;; 79
+57012|not|coal ;; dry wood
+57016|alt|1 and 2 ;; 1, 2 ;; pressure and average kinetic energy
+57016|not|1, 2, 3
+57025|alt|1, 2, 10 ;; 1 2 10
+57036|a|9.5|13.6(1-1/9)/(13.6(1/4-1/16)) x 2 = 9.48, so 9.6 in the accepted list is wrong
+57036|alt|9.5 eV
+57046|alt|bent, trigonal bipyramidal, trigonal pyramidal, trigonal planar ;; angular, trigonal bipyramidal, trigonal pyramidal, trigonal planar
+57058|alt|3d, 4d, 3p ;; 3d; 4d; 3p
+57058|not|1) 4s, 2) 4d, 3) 3p
+57072|alt|150, 50, 100 ;; N2 = 150 kPa; H2 = 50 kPa; O2 = 100 kPa
+57072|not|N2 = 100; H2 = 50; O2 = 150
+57083|alt|250 mL ;; 250 milliliters
+57083|not|125 ;; 500
+57103|alt|first-order ;; first order reaction
+57103|not|second order ;; zero order
+57114|alt|hydrogen bond ;; H-bonding ;; hydrogen bonds
+57114|not|dipole-dipole ;; London dispersion
+57177|alt|-199 J/mol K ;; negative 199
+57177|not|+199
+57187|alt|0.65 V
+57187|not|0.89
+57195|alt|Td ;; tetrahedral
+57195|not|Oh ;; D4h
+57203|alt|16 electrons
+57203|not|18
+57230|alt|square planar shape
+57230|not|tetrahedral ;; octahedral
+57237|alt|335 K
+57237|not|255
+57244|not|3.85 ;; 2.85
+57258|alt|HF, HCl, NH3, H2O ;; 4 1 2 3
+57258|not|1, 4, 2, 3
+57266|alt|malonyl CoA ;; malonyl coenzyme A
+57266|not|acetoacetyl-CoA ;; succinyl-CoA
+57278|alt|2 to 3 ;; 2/3 ;; Ca3As2
+57278|not|3:2
+57289|alt|5.0 x 10^-3 ;; 5.0e-3 ;; 5.0 x 10^-3 M/s
+57289|not|5.0 x 10^-2
+57312|alt|6 g ;; 6 grams
+57312|not|4 ;; 8
+57313|alt|500 J ;; 500 joules
+57313|not|2500 ;; 5
+57325|not|5.6
+57326|alt|nitrous, hydrosulfuric, periodic, dichromic
+57326|not|nitric acid; hydrosulfuric acid; iodic acid; dichromic acid
+57338|alt|[Ar] 3d10 4s2 4p1 ;; 1s2 2s2 2p6 3s2 3p6 3d10 4s2 4p1 ;; [Ar] 4s2 3d10 4p1
+57338|not|[Ar] 4s2 3d10 4p2
+57348|alt|Mg2+, Na+, F-, Cl- ;; 4 3 1 2
+57348|not|3, 4, 1, 2
+57353|a|POTASSIUM CHLORIDE|the calomel electrode uses KCl; NaCl in the accepted list is wrong
+57353|alt|saturated KCl ;; KCl solution
+57353|not|potassium nitrate
+57354|alt|nine
+57354|not|8 ;; 10
+57367|alt|2 M/s ;; 2 molar per second
+57367|not|4 ;; 8
+57376|alt|20 g ;; 20 grams
+57376|not|40 ;; 80
+57389|alt|gasification ;; gasification of coal
+57389|not|coal liquefaction ;; pyrolysis
+57390|alt|octahedral geometry
+57390|not|tetrahedral ;; square planar
+57391|alt|3 1 2 ;; variety, polar aprotic, polar protic
+57391|not|1, 3, 2 ;; 2, 1, 3
+57404|alt|L-glutamine ;; Gln
+57404|not|glutamate ;; asparagine
+57413|alt|elementary process
+57413|not|rate-determining step ;; intermediate
+57414|alt|Ala ;; L-alanine
+57414|not|glycine ;; valine
+57425|q|["dinitrogen tetroxide decomposes to form nitric oxide","dinitrogen tetroxide decomposes to form nitrogen dioxide"]|N2O4 decomposes to NO2, not nitric oxide
+57425|q|["generation of more nitric oxide","generation of more nitrogen dioxide"]|N2O4 decomposes to NO2, not nitric oxide
+57425|alt|1, 2, and 3 ;; 1 2 3 ;; all three
+57425|not|2 only ;; 1 and 2
+57426|alt|2 x 10^-6 ;; 2e-6 ;; 2 x 10^-6 M
+57426|not|5 x 10^-9
+57435|alt|1 only
+57435|not|1, 3
+57436|alt|HCP and FCC ;; hexagonal close packed and cubic close packed ;; hexagonal and face-centered cubic
+57436|not|body-centered cubic ;; simple cubic
+57447|alt|15 L ;; 15 liters
+57447|not|45 ;; 22
+57459|alt|mammogram, airplane flight, chest X-ray, bananas ;; 4 3 1 2
+57459|not|2, 1, 3, 4
+57493|alt|Diels Alder ;; Diels-Alder reaction
+57493|not|Wittig ;; Grignard
+57504|alt|400 s ;; 400 seconds ;; 4 x 10^2
+57504|not|4 x 10^3 ;; 0.4
+57505|alt|2 packets ;; two
+57505|not|1 ;; 3
+57519|alt|steel, aluminum, nitric acid, nickel ;; steel; aluminium; nitric acid; nickel
+57519|not|steel, aluminum, ammonia, nickel
+57528|alt|5/2 ;; two and a half
+57528|not|3 ;; 2
+57541|alt|three
+57541|not|5 ;; 2
+57542|alt|1-hexanal
+57542|not|2-hexanone ;; 1-hexanol
+57559|alt|cations and anions ;; cation, anion
+57559|not|anions and cations
+57560|alt|gastric juice, orange juice, blood, ammonia
+57560|not|aqueous ammonia, blood, orange juice, human gastric juice
+57573|not|carbon dioxide
+57574|alt|21 neutrons
+57574|not|19 ;; 40
+57586|alt|one ;; 1 unpaired electron
+57586|not|0 ;; 7
+57600|not|diffusion ;; dialysis
+57606|alt|water and oxygen ;; H2O and O2
+57606|not|carbon dioxide and water
+57607|alt|iodine, silicon, iron ;; I, Si, Fe
+57607|not|silicon, iron, iodine
+57473|rm||the key lists 4d and 4f, but a single-step transition from s must change l by 1, so only p sublevels qualify
+57551|rm||the answer depends on a series/table labelled C, F, J, K that is not shown
+57620|alt|C
+57620|not|silicon
+57621|alt|2 Al, 3 S, 12 O ;; 2, 3, 12 ;; Al2 S3 O12
+57621|not|Al = 2; S = 1; O = 4
+57634|alt|fractional distillation
+57634|not|filtration ;; chromatography
+57635|alt|hydrogen bonds ;; H-bonding
+57635|not|dipole-dipole ;; London dispersion
+57648|not|electroplating
+57649|alt|half life ;; t1/2
+57649|not|rate constant ;; mean life
+57659|alt|Tyndall ;; Tyndall scattering
+57659|not|Brownian motion
+57686|alt|fuel cells
+57686|not|battery
+57695|alt|paracetamol ;; APAP
+57695|not|ibuprofen ;; aspirin
+57701|alt|chlorine
+57701|not|F ;; N
+57705|alt|100 g ;; 100 grams
+57705|not|40
+57709|alt|Hg, water, ethanol ;; mercury, water, ethanol
+57709|not|water, mercury, ethanol
+57722|alt|hydrogenation reaction ;; catalytic hydrogenation
+57722|not|hydrolysis ;; saponification
+57723|alt|4 ppm
+57723|not|0.4
+57736|alt|MeOH
+57736|not|ethanol
+57737|alt|1s2 2s2 2p5 ;; [He]2s2 2p5
+57737|not|1s2 2s2 2p6 ;; 1s2 2s2 2p4
+57751|not|C18H33N6O3
+57770|alt|0 ;; no nodes
+57770|not|1
+57785|alt|zero
+57785|not|+1 ;; -1
+57798|not|toluene ;; cyclohexane
+57799|alt|0.31 atm ;; 0.31 atmospheres
+57799|not|0.32 ;; 0.95
+57823|alt|540000 ;; 540 kcal ;; 5.4 x 10^5
+57823|not|540
+57836|alt|5 carbons and 10 hydrogens ;; C5H10 ;; 5 and 10
+57836|not|5 carbon and 12 hydrogen
+57837|alt|hypochlorous
+57837|not|chlorous acid ;; hydrochloric acid
+57851|alt|O, Li, Na, K
+57851|not|potassium, sodium, lithium, oxygen
+57855|alt|[He] 2s2 2p6 ;; 1s2 2s2 2p6
+57855|not|1s2 2s2 2p6 3s1 ;; 1s2 2s2 2p5
+57859|not|C2H4O2
+57872|alt|7.2 moles ;; 7.2 mol
+57872|not|4.8
+57893|alt|8 carbons and 18 hydrogens ;; C8H18 ;; 8 and 18
+57893|not|8 and 16 ;; 8 and 20
+57900|alt|methane and nitrogen ;; CH4 and N2 ;; N2 and CH4
+57900|not|BaCl2
+57906|alt|HCO3- ;; bicarbonate ;; hydrogen carbonate
+57906|not|CO3 2- ;; H3O+
+57920|alt|7.0 L ;; 7 liters ;; 7
+57920|not|14.3
+57934|alt|8 carbons and 18 hydrogens ;; C8H18 ;; 8 and 18
+57934|not|8 and 16
+57947|not|-4 ;; 10
+57948|alt|H-S, H-Cl, H-O, H-F
+57948|not|F-H; O-H; Cl-H; S-H
+57999|alt|5 sigma and 1 pi ;; 5 and 1 ;; 5, 1
+57999|not|4 sigma and 1 pi
+58000|not|rubidium chlorate ;; rubidium chlorite
+58003|not|5
+58004|alt|3 moles ;; 3 mol ;; three
+58004|not|67 ;; 1
+58022|alt|6 g/L ;; 6.0 ;; 6 grams per liter
+58022|not|3.0 ;; 22.4
+58035|alt|three ;; 3 sp2 orbitals
+58035|not|2 ;; 4
+58049|alt|120 ;; 120 degrees
+58049|not|109.5 ;; 180
+58050|alt|11 carbons ;; eleven
+58050|not|10 ;; 12
+58056|alt|7+ ;; plus 7
+58056|not|+6 ;; -1
+58069|alt|1, 2 ;; carbons 1 and 2
+58069|not|1 and 3 ;; 1 and 4
+58083|alt|linear ;; 180 degrees ;; 180
+58083|not|120 ;; 109.5
+58097|alt|iron(III) nitrite ;; ferric nitrite
+58097|not|iron(II) nitrite ;; iron(III) nitrate
+58098|alt|0.78 M
+58098|not|0.26 ;; 0.52
+58108|alt|ammonia and methanol ;; NH3 and CH3OH
+58108|not|H2S ;; CH4
+58116|alt|nuclear magnetic resonance spectroscopy ;; NMR spectroscopy
+58116|not|ESR ;; infrared spectroscopy
+58122|alt|29%
+58122|not|71
+58136|alt|CO, HCl, LiBr, KF
+58136|not|KF, LiBr, HCl, CO
+58143|alt|hydrogen peroxide ;; 30% H2O2
+58143|not|benzene ;; methanol
+58149|alt|five
+58149|not|4 ;; 6
+58150|alt|.08
+58150|not|0.8
+58153|alt|25% carbon, 50% hydrogen, 25% oxygen
+58153|not|C = 40%; H = 7%; O = 53%
+58154|alt|40% carbon, 7% hydrogen, 53% oxygen
+58154|not|C = 25%; H = 50%; O = 25%
+58157|alt|paramagnet
+58157|not|diamagnetism ;; ferromagnetism
+58199|alt|LiBr, NaBr, KBr
+58199|not|KBr, NaBr, LiBr
+58200|alt|HBrO < HBrO2 < HBrO3
+58200|not|HBrO3; HBrO2; HBrO
+58234|alt|six
+58234|not|8 ;; 12
+58249|alt|120 ;; 120 degrees ;; three 120 degree angles
+58249|not|109.5 ;; 90
+58250|alt|74 L ;; 74 liters
+58250|not|7.4 ;; 22
+58258|alt|Ba2+ + SO4 2- -> BaSO4 ;; Ba2+(aq) + SO4 2-(aq) -> BaSO4(s)
+58258|not|NH4+ + NO3- -> NH4NO3
+58298|alt|Hunds rule ;; Hund rule
+58298|not|Pauli exclusion principle ;; Aufbau principle
+58299|alt|[Ar] 3d10 4s2 4p1 ;; [Ar]4s2 3d10 4p1
+58299|not|[Ar] 4s2 3d10 4p2
+58302|alt|Gly
+58302|not|alanine ;; proline
+58303|alt|22 atm ;; 22 atmospheres
+58303|not|20
+58307|alt|C-H, triple, double, single
+58307|not|C-H; C=C; C≡C; C−C
+58321|alt|200 mL ;; 200 milliliters
+58321|not|300
+58335|alt|100 mL ;; 100 milliliters
+58335|not|50 ;; 25
+58348|alt|SiCl4 and Mg ;; oxidizing = SiCl4, reducing = Mg
+58348|not|Mg; SiCl4
+58349|alt|16 g/mol
+58349|not|8
+58354|alt|arginine and lysine ;; Arg and Lys ;; lysine and arginine
+58354|not|glutamic acid ;; glycine
+58355|a|2.5|n = 0.40/(0.0821x250) + 0.10 gives 2.45 atm, which rounds to 2.5, so the accepted 2.4 is wrong
+58355|alt|2.5 atm ;; 2.5 atmospheres
+58355|not|2.0
+58369|alt|0.637 V ;; .637
+58369|not|0.889
+58383|alt|50 kPa
+58383|not|200
+58395|alt|trigonal bipyramid ;; trigonal bipyramidal shape
+58395|not|octahedral ;; tetrahedral
+58396|alt|90, 120, 180 ;; 90, 120, and 180 degrees
+58396|not|90 and 120
+58422|alt|electrolysis of water ;; water electrolysis
+58422|not|electroplating
+58441|alt|zero
+58441|not|+1 ;; -1
+58442|alt|negative 1
+58442|not|+1 ;; 0
+58450|alt|zero ;; 0 J
+58460|alt|s subshell ;; s orbital
+58460|not|p ;; d
+58461|alt|Niels Bohr
+58461|not|Rutherford ;; Planck
+58520|alt|F
+58520|not|oxygen ;; chlorine
+58597|alt|neutron ;; number of neutrons
+58597|not|protons ;; electrons
+58598|alt|61 neutrons
+58598|not|47 ;; 108
+58603|not|nitrogen dioxide ;; dinitrogen trioxide
+58604|alt|2C8H18 + 25O2 -> 16CO2 + 18H2O ;; C8H18 + 12.5O2 -> 8CO2 + 9H2O
+58604|not|2C8H18 + 25O2 -> 16CO2 + 20H2O
+58614|alt|yellow cake ;; triuranium octaoxide ;; uranium concentrate
+58614|not|uranium hexafluoride ;; uranium dioxide
+58629|alt|273 ;; 273.15 K ;; 273.15
+58629|not|298 ;; 0
+58637|alt|crystalline ;; crystalline solid ;; crystal lattice
+58637|not|amorphous
+58648|not|2 ;; 14
+58649|alt|1.10 V ;; 1.10 ;; 1.1
+58649|not|-1.10 ;; 0.42
+58667|a|Fe^(3+)|iron metal is the product, not the substance reduced, so it is wrongly in the accepted list
+58667|alt|Fe3+ ;; iron(III) ;; Fe2O3
+58667|not|Zn ;; zinc
+58688|alt|78 years
+58688|not|104 ;; 52
+58691|alt|valence
+58691|not|core electrons ;; free electrons
+58692|alt|18 electrons ;; eighteen
+58692|not|8 ;; 32
+58708|alt|2C4H10 + 13O2 -> 8CO2 + 10H2O ;; C4H10 + 6.5O2 -> 4CO2 + 5H2O
+58708|not|2C4H10 + 13O2 -> 8CO2 + 8H2O
+58716|alt|KOH and Ca(OH)2 ;; 1 and 4 ;; 1, 4
+58716|not|potassium hydroxide only ;; 1, 2, 4
+58727|alt|4 moles ;; four
+58727|not|2 ;; 1
+58794|alt|carbon +3, oxygen -2 ;; carbon 3+, oxygen 2- ;; C = +3; O = -2
+58794|not|C = +4; O = -2
+58801|alt|blue light
+58801|not|red ;; yellow
+58806|alt|0.4 g ;; 0.4 grams
+58806|not|0.3 ;; 1.5
+58833|alt|7 ;; 7+
+58833|not|+6 ;; +4
+58844|alt|plus ;; +
+58844|not|negative
+58871|alt|S
+58871|not|nitrogen ;; oxygen
+58879|alt|tetrahedron ;; tetrahedral lattice
+58879|not|hexagonal ;; planar
+58936|alt|32 electrons
+58936|not|18 ;; 8
+58951|alt|1 ;; alloy ;; 1) alloy
+58951|not|colloid ;; emulsion
+58958|alt|Ca + 1/2 O2 -> CaO + 635.5 kJ ;; Ca(s) + 0.5 O2(g) -> CaO(s) + 635.5 kJ
+58958|not|2Ca + O2 -> 2CaO + 635.5 kJ
+58959|alt|3/4 ;; .75
+58959|not|1.33 ;; 12
+58970|alt|amphoteric ;; amphiprotic ;; amphiprotism
+58970|not|autoionization ;; buffering
+58974|alt|barium phosphate and water ;; Ba3(PO4)2, H2O
+58974|not|Ba3(PO4)2 and H2
+58992|alt|one
+58992|not|2 ;; 0
+58993|alt|crimson ;; crimson red
+58993|not|yellow ;; violet
+59010|not|H2SO4 ;; H2S
+59015|alt|inverse ;; inversely related ;; higher bond order means shorter bond
+59015|not|direct ;; proportional
+59082|not|1 ;; 12
+59083|alt|enantiomer
+59083|not|diastereomers ;; epimers
+59117|not|14 ;; 1
+59118|alt|resonance structures ;; resonance hybrid
+59118|not|isomerism ;; tautomerism
+59145|alt|sweet light ;; light sweet crude ;; light, sweet
+59145|not|heavy sour ;; light sour
+59146|alt|H2S
+59146|not|sulfur dioxide ;; mercaptan
+59157|alt|decrease, increase ;; hydrogen ion concentration decreases, percentage of ionization increases
+59157|not|increase, increase ;; decrease, decrease
+59158|alt|H+ ;; hydrogen ion ;; hydronium
+59158|not|HSO4- ;; H2SO4
+59165|alt|4 C ;; 4 degrees Celsius ;; 3.98
+59165|not|0 ;; 100
+59177|alt|decrease by 2 ;; loses 2 hydrogens ;; 2 fewer hydrogens
+59177|not|gain of 2 hydrogens ;; loss of 1 hydrogen
+59181|alt|C=O ;; carbonyl group
+59181|not|hydroxyl ;; nitrile
+59845|a|4, 5, 1, 2, 3|Chloroform melts near -64 C, below carbon tetrachloride at -23 C, so the order is O2, CHCl3, CCl4, water, NaCl
+60075|q|["fill the 3p subshells","fill the 2p subshells"]|Oxygen's electrons fill the 2p subshells; 3p is empty
+60273|a|Z|Chlorine has a more exothermic electron affinity than fluorine (-349 vs -328 kJ/mol)
+60286|q|[".010, respectively","0.10, respectively"]|The fractions must sum to 1, so argon is 0.10
+60479|a|TAILINGS|The leached coarse residue is tailings; yellowcake is the extracted product
+60502|a|4.2|Equal acid and conjugate base give pH = pKa = 4.2
+60586|a|5|DeltaG = -T DeltaS, so -1500 = -300 x DeltaS gives +5 cal/mol K
+60241|a|PRIESTLEY|Key is misspelled
+60898|a|INVERSE SQUARE ROOT|Speed is proportional to 1 over the square root of molar mass
+61065|a|6|pH = pKa + log(10) = 6
+61221|a|AMMONIUM CHLORIDE|Accepted entries fluoride and bromide are wrong; AgF is soluble and AgBr is not white
+59810|alt|co+ ;; co^+
+59810|not|3 ;; co
+59811|not|iodine, bromine, chlorine, fluorine ;; 4, 3, 2, 1
+59823|alt|hydrogen, helium, lithium, beryllium, boron
+59837|alt|krypton difluoride and carbon dioxide ;; krf2 and co2
+59837|not|1 and 2 ;; 4
+59844|alt|p type ;; p
+59844|not|n-type
+59845|alt|o2, chloroform, carbon tetrachloride, water, sodium chloride ;; o2, chcl3, ccl4, h2o, nacl
+59845|not|4, 1, 5, 2, 3
+59853|alt|second order in no, zero order in o2, second order overall
+59853|not|third order overall
+59875|alt|electron capture, ar-37 ;; ec, argon-37
+59875|not|beta minus decay, calcium-37
+59882|not|primary amine ;; tertiary amine
+59883|not|5 ;; 10
+59901|alt|zircaloy ;; zirconium alloy
+59915|alt|brass, pewter, and sterling silver
+59915|not|1, 2, 3, 4
+59916|not|7.5 ;; 750
+59929|alt|cerium dioxide
+59945|alt|se, as, pb
+59945|not|selenium, arsenic, lead, and boron
+59946|not|12 ;; 25
+59949|alt|one
+59949|not|0 ;; 3
+59950|not|0.2 ;; 0.05
+59954|alt|75 ;; 75 percent
+59954|not|133%
+59961|alt|sp3d2
+59982|alt|3 ;; 3+
+59993|alt|none ;; zero
+60027|not|critical temperature
+60028|alt|n-propyl acetate ;; n-propyl ethanoate
+60028|not|butyl acetate ;; isopropyl acetate
+60040|alt|-200 kj ;; -200 kilojoules
+60040|not|200 ;; -800
+60076|alt|c2h4 ;; h2c=ch2
+60076|not|ethane ;; ethyne
+60087|alt|k
+60087|not|sodium ;; lithium
+60122|not|sphingosine ;; sphingomyelin
+60128|alt|galvanic cell ;; voltaic cell
+60128|not|electrolytic
+60133|not|+2 ;; -2
+60150|alt|racemate ;; racemic mixture
+60150|not|meso ;; chiral
+60161|alt|sp3
+60162|alt|inductively coupled plasma
+60180|alt|1.5 ml
+60180|not|3 ;; 0.75
+60208|alt|ch3cooh
+60217|alt|cu
+60217|not|silver ;; ag+
+60230|alt|amontons' law ;; amonton's law ;; pressure-temperature law
+60230|not|boyle's law ;; charles's law
+60240|alt|ester bond ;; ester linkage
+60240|not|peptide ;; glycosidic
+60241|alt|joseph priestley
+60241|not|lavoisier ;; scheele
+60252|alt|be
+60253|not|1, 3, 4
+60264|alt|iodine clock reaction
+60264|not|briggs-rauscher
+60274|not|sucrose ;; maltose
+60286|alt|1 ;; 1 atm ;; 1.0 atm
+60286|not|0.25 ;; 2.6
+60298|alt|octahedron
+60298|not|square planar
+60309|alt|group 1 ;; alkali metal ;; group ia
+60309|not|alkaline earth metals
+60324|alt|1 and 3 ;; sodium sulfate and barium chloride
+60324|not|1, 3, 5
+60335|not|3p ;; 4d
+60352|not|1, 2, 5 ;; 1, 2, 3
+60364|alt|3e-3 ;; 3 x 10^-3
+60370|alt|[ar] 3d5 ;; 1s2 2s2 2p6 3s2 3p6 3d5
+60375|alt|ti
+60376|not|methanol ;; ethanol
+60382|not|1, 3, 5 ;; 3, 4, 5
+60387|alt|proton exchange membrane ;; pem
+60388|alt|87% iso-octane and 13% heptane ;; 87 and 13
+60398|alt|nine
+60398|not|8 ;; 10
+60410|alt|400 ml ;; 400 milliliters
+60410|not|500 ;; 300
+60428|not|2478 ;; 2913
+60440|not|11.295 ;; 45.18
+60455|not|18 ;; 24
+60456|alt|co2
+60467|alt|so2 and no2 ;; sulfur dioxide and nitrogen dioxide
+60467|not|1, 2, 3 ;; 1, 4
+60478|alt|3/4 ;; 0.75 ;; +0.75
+60478|not|-3/4
+60503|not|fluorescence recovery after photobleaching
+60535|alt|t shaped ;; t-shape ;; t shape
+60535|not|trigonal planar ;; trigonal bipyramidal
+60536|alt|0.5a ;; half of a
+60552|alt|19f ;; fluorine 19
+60552|not|nitrogen-19 ;; neon-19
+60573|alt|3/2 ;; 1.5
+60573|not|2 ;; 1
+60579|alt|prevent knocking ;; antiknock ;; stop knocking
+60579|not|to increase fuel economy
+60586|alt|+5 ;; 5 cal/mol k
+60586|not|-5
+60602|alt|1.265
+60602|not|2.53 ;; 0.63
+60607|alt|catalytic cracking ;; thermal cracking
+60620|alt|[ar]3d10 4s2 4p5 ;; [ar] 3d10 4s2 4p5 ;; [ar]4s2 3d10 4p5
+60660|alt|1.67 x 10^-11 ;; 1.7e-11 ;; 1.7 x 10^-11
+60660|not|6 x 10^-4 ;; 1.7 x 10^-3
+60689|alt|3rd ;; third order ;; 3rd order
+60689|not|2 ;; 4
+60705|alt|125.5 ;; 125.6
+60717|not|3 ;; 1
+60729|alt|-173 c ;; -173 degrees celsius
+60729|not|100 ;; 173
+60748|not|melting point ;; density
+60749|alt|gas, gas, liquid ;; ethane gas, butane gas, octane liquid
+60749|not|gas, liquid, liquid ;; gas, gas, gas
+60753|not|ozone ;; peroxyacid
+60763|alt|fluoride ;; f ;; fluoride ion
+60763|not|iodine
+60783|alt|azimuthal quantum number ;; secondary quantum number
+60783|not|principal quantum number ;; magnetic quantum number
+60795|alt|0.5 ;; 1/2
+60795|not|1.1 ;; 0.25
+60808|alt|ba-137, s-32, n-14 ;; barium-137, sulfur-32, nitrogen-14
+60817|alt|[ar]3d5 4s1 ;; 1s2 2s2 2p6 3s2 3p6 3d5 4s1
+60817|not|[ar]3d4 4s2
+60818|not|ether ;; carboxylic acid
+60837|alt|raise pressure
+60841|alt|32 hours ;; 32 h
+60841|not|96 ;; 24
+60842|alt|1.333
+60842|not|1.5 ;; 1
+60854|alt|d2h
+60854|not|c2v ;; d2d
+60874|alt|no change ;; no shift ;; it does not shift
+60874|not|right ;; left
+60886|alt|cr and mo ;; chromium, molybdenum
+60886|not|chromium and copper
+60898|alt|inversely proportional to the square root of molar mass ;; inverse square root relationship
+60927|not|10 ;; 50
+60937|alt|ethoxypropane ;; 1-ethoxypropane
+60937|not|diethyl ether ;; 1-propanol
+60944|alt|400 kj/mol
+60944|not|1600 ;; 100
+60950|alt|dipole-dipole forces ;; dipole dipole ;; permanent dipole
+60950|not|hydrogen bonding ;; london dispersion
+60951|alt|ru
+60951|not|palladium ;; rhodium
+60975|alt|noyori and knowles ;; knowles, noyori
+60975|not|sharpless and noyori ;; knowles and sharpless
+60999|alt|butyraldehyde ;; butyl aldehyde
+60999|not|butanoic acid ;; 1-butanol
+61018|alt|ne and f ;; neon, fluorine
+61018|not|fluorine and neon ;; argon and chlorine
+61019|alt|carboxylic acids ;; rcooh
+61019|not|ester ;; acyl chloride
+61028|not|aldehyde ;; ketone
+61054|alt|glass transition temperature ;; glass transition range ;; tg
+61054|not|melting point ;; crystallization
+61065|alt|ph 6
+61065|not|4 ;; 5
+61076|alt|acetyl-coa ;; acetyl coa ;; acetyl coenzyme a
+61076|not|propionyl-coa ;; malonyl-coa
+61077|alt|6 ;; six-membered ;; cyclohexane
+61077|not|five ;; seven
+61089|alt|stereoselectivity
+61089|not|stereospecific ;; regioselective
+61101|alt|11.2 l ;; 11.2 liters
+61101|not|22.4 ;; 5.6
+61162|alt|c3^2 ;; c3 squared ;; c_3^2
+61162|not|c3 ;; c3^1
+61163|alt|3, 2, 4 ;; 3 translational, 2 rotational, 4 vibrational
+61163|not|3, 3, 3 ;; 3, 3, 6
+61170|alt|cohesion and hydrogen bonds ;; cohesion, hydrogen bonding
+61170|not|adhesion and hydrogen bonding ;; cohesion and van der waals
+61183|not|2 ;; 1
+61184|alt|0.0625 and 0.125 ;; 0.0625, 0.125
+61184|not|0.125 and 0.0625
+61198|alt|9 ;; 9 isomers
+61198|not|8 ;; 7
+61213|not|4.74 ;; 7
+61221|alt|nh4cl
+61221|not|ammonium bromide ;; ammonium fluoride
+61228|alt|from anode to cathode
+61228|not|cathode to anode
+61233|not|-3 ;; 1
+61284|alt|lanthanide series ;; lanthanoids
+61284|not|actinides ;; transition metals
+61285|alt|mgo
+61285|not|mg2o2 ;; mgo2
+61295|alt|1, 2, 2 ;; one, two, two
+61295|not|1, 4, 2 ;; 1, 2, 1
+61299|alt|3.0 ;; 3 moles ;; 3.00
+61299|not|0.3 ;; 30
+61353|alt|4 ;; 4+
+61353|not|+2 ;; -4
+61354|alt|chiral resolution ;; optical resolution
+61354|not|racemization ;; deracemization
+61364|alt|quantum harmonic oscillator ;; simple harmonic oscillator
+61364|not|particle in a box ;; rigid rotor
+61365|not|chain transfer ;; propagation
+61375|alt|constitutional isomers ;; constitutional isomer
+61375|not|stereoisomers ;; enantiomers
+61508|rm||Unpolarized Rayleigh scattering goes as 1+cos^2(theta), so it is strongest at both 0 and 180 degrees and weakest at 90, leaving two correct choices and not the keyed one
+61528|a|FRANCK-CONDON|Key is misspelled
+61979|q|["Lewis structure of phosphoric acid had","Lewis structure of phosphorous acid had"]|H bonded directly to P describes phosphorous acid (H3PO3), which is diprotic
+61979|q|["how phosphoric acid actually behaves","how phosphorous acid actually behaves"]|Same repair as above, phosphorous acid
+62283|a|NONE|First-order half-life is ln2/k, independent of concentration, and a larger k shortens it
+61384|alt|at, i, br, cl, f ;; astatine, iodine, bromine, chlorine, fluorine
+61384|not|fluorine, chlorine, bromine, iodine, astatine
+61388|alt|c2h
+61388|not|c2 ;; c2v
+61402|not|13%
+61417|alt|photolithography ;; nanolithography
+61417|not|scanning probe microscopy ;; self-assembly
+61418|alt|electrocyclic, thermal, disrotatory ;; electrocyclization, heat, disrotatory
+61418|not|electrocyclic, photochemical, conrotatory ;; cycloaddition, thermal, disrotatory
+61441|not|2 ;; 4
+61461|alt|hexagonal lattice ;; honeycomb lattice
+61461|not|cubic ;; tetragonal
+61464|alt|copper(i) ;; cu(i) ;; cu+
+61464|not|copper(ii) ;; copper 2+
+61475|not|paschen ;; pfund
+61476|not|2, 4, 1, 3
+61507|alt|born oppenheimer ;; born-oppenheimer approximation
+61507|not|franck-condon ;; hartree-fock
+61525|not|platinum ;; titanium
+61528|alt|franck-condon principle ;; franck condon ;; franck-condon factor
+61528|not|heisenberg uncertainty ;; born-oppenheimer
+61540|not|water ;; superoxide
+61542|alt|77 ppm ;; 77.16
+61542|not|7.26 ;; 29.8
+61561|not|violet
+61562|alt|2 and 3
+61562|not|1, 4 ;; 1, 3
+61574|alt|1e-10 ;; 10^-10 m ;; 1 x 10^-10
+61574|not|10^-9 ;; 10^-11
+61585|alt|lewis acid-base theory ;; lewis acids and bases ;; lewis
+61585|not|bronsted-lowry ;; arrhenius
+61595|alt|alkyne
+61595|not|alkenes ;; alkanes
+61601|alt|daniell
+61601|not|voltaic pile ;; leclanche cell
+61602|alt|h2 ;; hydrogen gas
+61602|not|carbon monoxide
+61610|alt|tin and zinc ;; sn and zn
+61610|not|zinc and tin
+61621|alt|2 ;; statement 2
+61621|not|1 and 3 ;; 3 only
+61627|alt|-198 kj ;; -198 kilojoules
+61627|not|+198 ;; -396
+61634|alt|henrys law ;; henry law
+61634|not|raoult's law ;; dalton's law
+61635|alt|1-c, 2-d, 3-a, 4-b ;; c, d, a, b
+61635|not|1-c, 2-d, 3-b, 4-a ;; 1-d, 2-c, 3-a, 4-b
+61647|alt|charles law ;; charles' law
+61647|not|boyle's law ;; gay-lussac's law
+61656|alt|diamond and graphite ;; graphite, diamond
+61656|not|graphite and graphene
+61665|not|1, 2, 3 ;; 2 and 3
+61669|alt|glycerol ;; glycerine
+61669|not|methanol ;; fatty acids
+61679|alt|caso4.2h2o ;; caso4 2h2o ;; calcium sulfate dihydrate
+61680|alt|+1 and -2 ;; unchanged ;; no change
+61697|alt|-3 ;; minus 3
+61697|not|+3 ;; -2
+61709|alt|disproportionation reaction ;; dismutation
+61709|not|comproportionation ;; synproportionation
+61710|alt|109.5 degrees and tetrahedral ;; tetrahedral, 109.5
+61710|not|90, octahedral ;; 120, trigonal planar
+61718|not|36 ;; 54
+61721|alt|nernst ;; nernst's equation
+61721|not|butler-volmer equation ;; goldman equation
+61729|not|3 ;; 12
+61733|alt|na+, f-, o2- ;; na+ < f- < o2-
+61733|not|o2-, f-, na+ ;; f-, na+, o2-
+61740|alt|aluminium ;; al
+61740|not|alumina ;; bauxite
+61760|alt|+1/2 and -1/2 ;; 1/2 and -1/2
+61760|not|+1 and -1 ;; +1/2 and +1/2
+61761|not|3.0 ;; 12
+61774|not|tetrahedral ;; octahedral
+61779|alt|handedness
+61799|alt|octahedron
+61799|not|square planar ;; trigonal bipyramidal
+61811|alt|i3- ;; triiodide ion
+61811|not|iodide ;; iodate
+61822|alt|-173 ;; -173 c ;; -173 degrees
+61822|not|-100 ;; 173
+61824|not|1, 3, 2 ;; 2, 1, 3
+61892|not|5.8 ;; 4.8
+61898|alt|120 degrees
+61898|not|119 ;; 109.5
+61899|alt|2, 0, 3, 5 ;; l 2 m 0 n 3 overall 5
+61899|not|1, 0, 3, 4 ;; 2, 0, 1, 3
+61906|alt|none and steric ;; none, steric strain
+61906|not|none, torsional ;; steric, steric
+61924|not|1, 3, 4 ;; 1 only
+61935|not|1, 3, 2 ;; 3, 2, 1
+61936|alt|i-
+61936|not|fluoride ;; bromide
+61944|alt|8 ;; 8 moles
+61944|not|7 ;; 5
+61956|not|1 and 3 ;; 1 and 2
+61959|alt|hbro3, hbro2, hio2
+61959|not|bromous acid, bromic acid, iodous acid ;; iodous acid, bromous acid, bromic acid
+61968|not|32 ;; 4
+61980|alt|nh4no3
+61980|not|2 ;; 1 and 2
+61988|alt|-0.28 v ;; -0.28 volts
+61988|not|+0.28 ;; -1.24
+61998|alt|uf6 ;; uranium(vi) fluoride
+61998|not|uranium dioxide ;; uranium tetrafluoride
+62002|alt|4 l ;; 4 liters
+62002|not|2 ;; 20
+62016|alt|250 k ;; 250
+62016|not|0.25 ;; 25
+62020|not|fluorescence ;; intersystem crossing
+62028|alt|6 moles ;; 6 mol
+62028|not|8 ;; 4.5
+62040|alt|6e-30 ;; 6.0 x 10^-30
+62040|not|6.0 x 10^-20 ;; 6.0 x 10^-28
+62048|alt|first order ;; 1st order
+62048|not|second ;; zero
+62051|alt|-150 kj ;; -150 kj/mol
+62051|not|+150 ;; -422
+62063|alt|3+ ;; +3 ;; 3
+62063|not|+2 ;; +4
+62101|not|3/2 r ;; 7/2 r
+62111|alt|huckels rule ;; huckel rule ;; 4n+2 rule
+62111|not|hund's rule ;; octet rule
+62135|alt|1.2e-12 ;; 1.2 x 10^-12
+62135|not|6.0 x 10^-12 ;; 1.2 x 10^-11
+62157|alt|1 and 2 ;; 1, 2
+62157|not|2 and 3 ;; 1, 2, 3
+62165|not|3.0 ;; 2
+62173|not|3, 2, 1 ;; 1, 3, 2
+62177|not|fluorescence ;; phosphorescence
+62184|alt|catalytic hydrogenation
+62184|not|dehydrogenation ;; hydration
+62185|alt|31.8 g and 1 mole ;; 31.8 grams, one mole
+62185|not|63.6 g, 2 moles ;; 31.8 g, 2 moles
+62189|not|100 ;; 400
+62197|not|1.5 ;; 4
+62207|alt|3 sigma and 2 pi ;; 3 and 2
+62207|not|2 sigma and 3 pi
+62216|alt|-2, -2, 0
+62216|not|-2, -3, 0
+62217|alt|constant-volume calorimeter
+62217|not|coffee-cup calorimeter
+62230|alt|7e2 ;; 7 x 10^2
+62230|not|70 ;; 1400
+62247|alt|franck-condon ;; franck condon principle
+62247|not|born-oppenheimer approximation
+62255|alt|15 ml ;; 15 milliliters
+62255|not|30 ;; 45
+62265|not|path functions
+62273|alt|born-oppenheimer ;; born oppenheimer
+62273|not|franck-condon principle
+62277|not|101 ;; 106
+62278|not|2 ;; 8
+62283|alt|none ;; none of them
+62283|not|3 ;; 2
+62302|not|1 and 2 ;; 4 only
+62303|alt|3 ;; statement 3
+62303|not|1 and 3 ;; 2 and 3
+62316|not|1 and 3 ;; 1, 3, 4
+62317|not|8 ;; 4
+62332|not|entropy ;; gibbs free energy
+62345|alt|4 l/min ;; 4 liters per minute
+62345|not|2 ;; 1
+62367|alt|100 ml
+62367|not|150 ;; 50
+62376|alt|pre-exponential factor ;; pre exponential factor ;; arrhenius factor
+62377|alt|200 torr
+62377|not|320 ;; 400
+62388|not|hydrophobic ;; hydrophilic
+62389|alt|-470 j ;; -470 joules
+62389|not|-170 ;; +470
+62398|alt|lithium ion battery ;; li-ion battery ;; lithium ion
+62401|not|2, 1, 3, 4 ;; 1, 2, 4, 3
+62415|not|mo ;; m3o2
+62422|not|1 ;; 5
+62428|alt|s ;; sulphur
+62432|alt|1 and 2
+62432|not|1, 2, 3 ;; 2, 3
+62443|alt|orthorhombic sulfur ;; alpha sulfur ;; rhombic
+62453|not|1, 2, 3 ;; 1, 3
+62472|alt|amorphous solid ;; amorphous
+62473|alt|sp3d3
+62473|not|sp3d2 ;; sp3d
+62490|alt|spectator ion
+62502|not|1, 2, 3 ;; 2 only
+62508|alt|nernst ;; nernst's equation
+62508|not|butler-volmer equation ;; gibbs-helmholtz equation
+62509|not|h3po3 ;; h3po4
+62520|not|deposition ;; evaporation
+62521|not|1 and 2 ;; 1 and 3
+62522|alt|h2 ;; h
+62522|not|platinum ;; oxygen
+62532|alt|sp2, bent ;; sp2 and bent
+62532|not|sp3 and bent ;; sp2 and linear
+62533|alt|amine and methyl ;; 1, 2
+62533|not|1, 2, 3 ;; 2 and 3
+62545|alt|-895 kj
+62545|not|+895 ;; -965
+62560|not|3 ;; 10
+62562|not|trigonal pyramidal ;; bent
+62563|alt|le chatelier ;; le chatelier's law
+62570|alt|lead acid ;; lead-acid ;; lead acid battery
+62574|not|1 and 2 ;; 1, 2, 3
+62586|not|1, 2 ;; 1, 2, 3
+62596|not|1 and 2 ;; 3
+62597|not|1 and 2 ;; 1, 2, 3
+62611|not|1 only ;; 1 and 4
+62618|alt|c2h6
+62618|not|ethene ;; ethanol
+62628|alt|lead-acid battery ;; lead acid ;; lead-acid
+62631|not|12 ;; 6
+62644|alt|3rd order ;; third order ;; 3
+62644|not|2 ;; 4
+62645|alt|1 only ;; increasing the temperature
+62645|not|1 and 2 ;; 1, 3
+62652|alt|0 and 0 ;; zero, zero
+62652|not|2 and 0 ;; 0 and 3
+62664|not|2/3 ;; 6
+62672|alt|thomson ;; joseph john thomson
+62672|not|millikan ;; rutherford
+62673|not|molarity ;; mole fraction
+62702|not|Na2CO3 ;; NaCO3
+62732|alt|silica gel ;; sio2
+62738|alt|sp3d2
+62738|not|sp3d ;; sp3d3

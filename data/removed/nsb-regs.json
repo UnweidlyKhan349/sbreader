@@ -1,4 +1,8 @@
 [
+{"rl": "Set 2 · Round 1", "r": 1, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-2/round1.pdf","q":[
+{"i":56829,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"Which of the following species would be expected to have the most covalent character?","a":{"t":"Beryllium fluoride","l":"W"},"c":{"W":"Beryllium fluoride","X":"Magnesium chloride","Y":"Aluminum oxide","Z":"Silver bromide"},"pg":1,"x":"AgBr has the smallest electronegativity difference and a polarizable ion pair, so most covalent, not BeF2"},
+{"i":56862,"s":"chem","f":"MC","qt":"tossup","n":19,"q":"A student is titrating an unknown acid with 0.100 molar sodium hydroxide. At the end of the experiment, the student calculates the concentration of the acid to be 1.1% higher than the actual value. Which of the following sources of possible experimental error most likely contributed to this final error?","a":{"t":"Leaving some water in the receiving Erlenmeyer flask before adding the acid","l":"Z"},"c":{"W":"Not zeroing the balance","X":"Adding 2 drops of indicator instead of the procedure-stated 3 drops","Y":"Not reading from the bottom of the meniscus when reading the burette","Z":"Leaving some water in the receiving Erlenmeyer flask before adding the acid"},"pg":10,"x":"adding water to the receiving flask does not change moles of acid, so it cannot raise the result; no choice is clearly right"}
+]},
 {"rl": "Set 7 · Round 1", "r": 1, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-1.pdf","q":[
 {"i":60754,"s":"bio","f":"MC","qt":"tossup","n":19,"q":"Which of the following is NOT a characteristic of diatoms?","a":{"t":"They have a saccharide cell covering","l":"W"},"c":{"W":"They have a saccharide cell covering","X":"They contain carotenoids, as well as chlorophyll a and b","Y":"They have a frustule made up of silica","Z":"Some species produce toxins"},"pg":10,"x":"Diatoms have chlorophyll a and c (not a and b), so choice X is also not a characteristic and two choices fit"}
 ]},
@@ -10,6 +14,9 @@
 ]},
 {"rl": "Set 8 · Round 2", "r": 2, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-8/Round-2-A.pdf","q":[
 {"i":61619,"s":"energy","f":"SA","qt":"bonus","n":12,"q":"Order the following four sources of energy from least to greatest in terms of the percentage share of total electricity generation in the United States: 1) coal; 2) nuclear; 3) petroleum; 4) hydropower.","a":{"t":"3, 4, 2, 1","ac":["PETROLEUM, HYDROPOWER, NUCLEAR, COAL"]},"pg":6,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 1 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-1/round3.pdf","q":[
+{"i":56128,"s":"chem","f":"SA","qt":"bonus","n":23,"q":"The Lewis dot structure for the N2^+ ion would show how many dots?","a":{"t":"3"},"pg":12,"x":"N2+ has 5+5-1 = 9 valence electrons, so 9 dots, not 3"}
 ]},
 {"rl": "Set 5 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-5/Round3.pdf","q":[
 {"i":59373,"s":"energy","f":"SA","qt":"tossup","n":19,"q":"Tidal energy is difficult to practically harness because the difference between high tide and low tide needs to be at least 16 feet. What country is the largest producer of electricity from tidal energy?","a":{"t":"FRANCE"},"pg":10,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
@@ -82,13 +89,20 @@
 {"rl": "Set 11 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-11/HS_14A.pdf","q":[
 {"i":64498,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"Why is solar power underutilized in American households?","a":{"t":"It increases the price of a home by about 5-10%","l":"W"},"c":{"W":"It increases the price of a home by about 5-10%","X":"North America is mostly cloudy","Y":"Solar technology is currently not very effective","Z":"Solar cells are not effective in cold climates"},"pg":4,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
+{"rl": "Set 2 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-2/round14.pdf","q":[
+{"i":57473,"s":"chem","f":"SA","qt":"bonus","n":7,"q":"According to electronic transition rules, to what sublevels can an electron move from the 3s sublevel in a single step transition?","a":{"t":"4P, 4D, 4F, 2P","rj":["4S AND 2S"]},"pg":4,"x":"the key lists 4d and 4f, but a single-step transition from s must change l by 1, so only p sublevels qualify"}
+]},
 {"rl": "Set 13-14 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-13/2019-NSB-HSR-Round-15A.pdf","q":[
 {"i":66141,"s":"bio","f":"SA","qt":"bonus","n":23,"q":"Identify all of the following three classes of chordates that possess vertebrae: 1) Myxini; 2) Reptilia; 3) Cephalochordata.","a":{"t":"1, 2"},"pg":12,"x":"Hagfish (Myxini) lack vertebrae; lancelets are not vertebrates either"}
 ]},
 {"rl": "Set 2 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-2/round15.pdf","q":[
-{"i":57539,"s":"phys","f":"SA","qt":"tossup","n":17,"q":"Besides length, what is the primary characteristic that determines line losses in electricity transmission?","a":{"t":"FREQUENCY"},"pg":9,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"i":57539,"s":"phys","f":"SA","qt":"tossup","n":17,"q":"Besides length, what is the primary characteristic that determines line losses in electricity transmission?","a":{"t":"FREQUENCY"},"pg":9,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":57551,"s":"chem","f":"MC","qt":"tossup","n":23,"q":"Members of which of the following series, such as plutonium, are generally used in the nuclear energy field?","a":{"t":"K","l":"Z"},"c":{"W":"C","X":"F","Y":"J","Z":"K"},"pg":12,"x":"the answer depends on a series/table labelled C, F, J, K that is not shown"}
 ]},
 {"rl": "Set 3 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-3/Round-15C.pdf","q":[
 {"i":58294,"s":"ess","f":"SA","qt":"tossup","n":21,"q":"In what region of the electromagnetic spectrum is a supernova most commonly detected?","a":{"t":"ULTRAVIOLET","ac":["UV"]},"pg":11,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 7 · Round 17", "r": 17, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-17.pdf","q":[
+{"i":61508,"s":"chem","f":"MC","qt":"bonus","n":3,"q":"In which of the following scattering angles is Rayleigh scattering from unpolarized light the most intense?","a":{"t":"90°","l":"Y"},"c":{"W":"0°","X":"45°","Y":"90°","Z":"180°"},"pg":2,"x":"Unpolarized Rayleigh scattering goes as 1+cos^2(theta), so it is strongest at both 0 and 180 degrees and weakest at 90, leaving two correct choices and not the keyed one"}
 ]}
 ]

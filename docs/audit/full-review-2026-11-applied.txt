@@ -14826,3 +14826,731 @@
 81224|ac|flatworms
 81227|ac|neuroglial cells
 81251|ac|haploid spores
+81996|q|["surrounded by a double membrane","surrounded by more than two membranes"]
+81264|ac|transposable elements
+81279|ac|agar agar
+81279|ac|agar-agar
+81382|ac|saprobe
+81454|ac|lactate
+81556|ac|Darwin's finches
+81596|ac|haem
+81668|ac|seed leaf
+81687|ac|leaf abscission
+81698|ac|cone cells
+81792|ac|archaea and eukaryotes
+81826|ac|breastbone
+81835|ac|arachnids
+81835|ac|arachnid
+81916|ac|random genetic drift
+81916|ac|drift
+81981|ac|plant growth
+82011|ac|laminar flow cabinet
+82011|ac|laminar hood
+82015|ac|ectotherms
+82091|ac|cytoplasmic membrane
+82092|ac|crossover
+82131|ac|simple microscope
+82131|ac|optical microscope
+82272|ac|63 nucleotides
+82272|ac|63 bases
+82276|ac|venous system
+82317|ac|3 levels
+82328|ac|zero percent
+82364|ac|mitochondrial matrix
+82369|ac|maize
+82388|ac|carbon dioxide gas
+82388|ac|atmospheric carbon dioxide
+82429|ac|archaebacteria
+82429|ac|archaeans
+82454|ac|glycolytic pathway
+82475|ac|one species
+82476|ac|protists
+82476|ac|protoctista
+82485|ac|meiosis I
+82497|ac|cytoplasm
+82497|ac|the cytoplasm
+82502|ac|phages
+82502|ac|phage
+82513|ac|autocrine signaling
+82514|ac|1 ATP
+82524|ac|milk sugar
+82537|ac|nucleotide sequence
+82537|ac|nucleotides
+82541|ac|tRNA synthetase
+82545|ac|2n
+82595|ac|sclerenchyma cells
+82596|ac|vestigial organs
+82606|ac|parasitic
+82606|ac|parasitic relationship
+82628|ac|glial cells
+82628|ac|neuroglia
+82632|ac|nerve cells
+82655|ac|vasodilatation
+82679|ac|cnidarians
+82920|q|["Canis lupis familiaris","Canis lupus familiaris"]
+83007|rmac|LISENCEPHALY
+82709|ac|DNA helicase
+82712|ac|TMV
+82729|ac|hydrochloric
+82763|ac|epithelial tissue
+82763|ac|epithelial
+82775|ac|isometric contraction
+82779|ac|haptotropism
+82783|ac|nerve impulse
+82801|ac|myelin sheath
+82810|ac|ectoderm layer
+82811|ac|poriferans
+82822|ac|small bowel
+82823|ac|oesophagus
+82823|ac|gullet
+82860|ac|end-product inhibition
+82860|ac|negative feedback inhibition
+82864|ac|fermenting
+82880|ac|oxygen gas
+82880|ac|dioxygen
+82886|ac|gut flora
+82886|ac|gut microbiota
+82886|ac|intestinal microbiome
+82887|ac|auditory tube
+82887|ac|pharyngotympanic tube
+82887|ac|eustachian
+82898|ac|M phase
+82898|ac|mitotic phase
+82899|ac|stinging cells
+82912|ac|chordates
+82913|ac|oesophagus, stomach, duodenum, colon
+82921|ac|base pairs
+82921|ac|nucleotide bases
+82932|ac|two sugars
+82933|ac|both ventricles
+82960|ac|cranial nerve II
+82960|ac|second cranial nerve
+82967|ac|brown adipose tissue
+82967|ac|BAT
+82967|ac|brown adipose
+82977|ac|activation barrier
+82990|ac|collagen fibers
+82991|ac|Batesian mimic
+82999|ac|loci
+82999|ac|locus
+82999|ac|gene locus
+83006|ac|22 pairs
+83035|ac|synthesis phase
+83041|ac|phosphoryl group
+83048|ac|oral cavity
+83066|ac|cellulose fibers
+83067|ac|codominant
+83094|ac|smooth ER
+83094|ac|smooth endoplasmic reticulum
+83094|ac|SER
+83109|ac|glucose molecules
+83119|ac|metastasize
+83127|ac|phosphoryl group
+83129|ac|epithelium
+83129|ac|epithelial tissue
+83144|ac|capillary beds
+83156|ac|eukaryota
+83156|ac|eukaryotes
+83156|ac|eukaryote
+83220|ac|Down's
+83228|ac|monohybrid cross
+83234|ac|Hb
+83234|ac|haemoglobin
+83235|ac|chiasmata
+83244|ac|smooth muscle
+83244|ac|visceral muscle
+83256|ac|amniota
+83282|ac|beta cells
+83282|ac|pancreatic beta cells
+83309|ac|undercooked pork
+83309|ac|pig meat
+83326|ac|T
+83352|ac|connective tissue
+83359|ac|2 alleles
+83360|ac|citric acid cycle
+83364|ac|synovia
+83374|ac|DNA pol
+83394|ac|TP53
+83427|ac|confocal laser scanning microscopy
+83427|ac|confocal microscope
+83440|ac|chordates
+83496|ac|archaebacteria
+83496|ac|archaeans
+83502|ac|phosphorylate
+83503|ac|peptidoglycan layer
+83503|ac|murein
+83555|ac|AQP
+83573|ac|TFs
+83583|ac|three nucleotides
+83616|ac|reflex action
+83628|ac|monotremata
+83647|ac|peripheral nervous system
+83647|ac|PNS
+83652|ac|breast milk
+83658|ac|cerebral hemispheres
+83659|ac|chromatin fibers
+83664|ac|chordates
+83665|ac|citric acid cycle
+83665|ac|TCA cycle
+83665|ac|tricarboxylic acid cycle
+83676|ac|bilateral symmetry
+83698|ac|fungus
+83710|ac|iron ions
+83717|ac|phloem tissue
+83727|ac|RBCs
+83727|ac|red blood cell
+83737|ac|prokaryotic
+83738|ac|chlorophyll a
+83754|ac|mitotic division
+83756|ac|new DNA
+83776|ac|90 bpm
+83776|ac|90 beats per minute
+83798|ac|endosymbiosis theory
+83798|ac|endosymbiont theory
+83798|ac|endosymbiotic hypothesis
+83805|ac|statement 2
+83809|ac|oxygen gas
+83809|ac|dioxygen
+83811|ac|porifera
+83843|ac|arthropods
+83881|ac|eukaryotic cells
+83881|ac|eukarya
+83884|ac|ethyl alcohol
+83885|ac|viral
+84462|q|["AWAY from the heart","TOWARD the heart"]
+88492|a|Z
+83920|ac|pseudopodia
+83920|ac|pseudopods
+83920|ac|pseudopod
+83995|ac|mycorrhizae
+83996|ac|palisade layer
+83996|ac|palisade parenchyma
+84038|ac|ultraviolet radiation
+84038|ac|UV light
+84056|ac|heart valves
+84057|ac|NaCl
+84057|ac|sodium chloride
+84100|ac|AB positive
+84100|ac|type AB
+84113|ac|strict aerobe
+84155|ac|sympathetic nervous system
+84170|ac|behavioural isolation
+84175|ac|NA
+84199|ac|amniote egg
+84243|ac|anaphylactic shock
+84243|ac|anaphylactic reaction
+84251|ac|EBOV
+84303|ac|facilitated transport
+84327|ac|nerve cells
+84328|ac|promoter sequences
+84352|ac|cranial nerve II
+84352|ac|second cranial nerve
+84352|ac|CN II
+84401|ac|U
+84427|ac|parasitic
+84454|ac|RT
+84454|ac|RNA-dependent DNA polymerase
+84502|ac|objective lens
+84502|ac|objective lenses
+84551|ac|tear fluid
+84551|ac|lacrimal fluid
+85176|ac|peptide linkage
+85275|ac|kingdom Monera
+85283|ac|haemoglobin
+85283|ac|Hb
+85324|ac|between cells
+85324|ac|extracellular
+85324|ac|interstitial space
+85562|ac|light microscopy
+85600|ac|nucleus, mitochondrion, chloroplast
+85600|ac|nucleus mitochondrion and chloroplast
+85712|ac|PD
+85727|ac|surface ectoderm
+87764|ac|echinoderms
+87764|ac|echinoderm
+88226|ac|catabolic
+88238|ac|van leeuwenhoek
+88238|ac|antonie van leeuwenhoek
+88238|ac|anthony van leeuwenhoek
+88263|ac|between cells
+88263|ac|extracellular
+88263|ac|interstitial space
+88290|ac|self
+88290|ac|the same person
+88290|ac|from themselves
+88304|ac|arctic tundra
+88324|ac|commensal
+88360|ac|polymorphonuclear neutrophil
+88382|ac|castanea dentata
+88389|ac|chemolithoautotrophs
+88455|ac|stirrup
+88470|ac|uterine lining
+88470|ac|endometrial lining
+88471|ac|triacylglycerol
+88471|ac|triacylglycerols
+88482|ac|immunoglobulin A
+88482|ac|secretory IgA
+88482|ac|sIgA
+88507|ac|hans krebs
+88507|ac|hans adolf krebs
+88507|ac|sir hans krebs
+84234|rj|silicon
+88914|q|[", coined by Mendel,",""]
+88536|ac|american trypanosomiasis
+88556|ac|immunoglobulin A
+88556|ac|secretory IgA
+88557|ac|condenser lens
+88557|ac|substage condenser
+88572|ac|rotator cuff muscles
+88590|ac|pineal body
+88623|ac|starling's law
+88652|ac|bacterial spore
+88700|ac|frontal and parietal bones
+88700|ac|parietal bones and frontal bone
+88716|ac|vitamin B3
+88716|ac|b3
+88716|ac|nicotinic acid
+88729|ac|E
+88768|ac|secondary structure
+88782|ac|serum albumin
+88797|ac|waring blender
+88825|ac|type a and type b
+88867|ac|3' hydroxyl
+88867|ac|3'-OH
+88867|ac|3' OH
+88868|ac|citrate
+88879|ac|chlorophyll a
+88899|ac|high-energy electrons
+88925|ac|urate
+88926|ac|lag, exponential, stationary, death
+88926|ac|lag log stationary death
+88960|ac|G3P, 1,3-BPG, 3-PG, PEP
+88960|ac|glyceraldehyde-3-phosphate, 1,3-bisphosphoglycerate, 3-phosphoglycerate, phosphoenolpyruvate
+88980|ac|primary structure
+88996|ac|fumaric acid
+89024|ac|sternocleidomastoideus
+89038|ac|corn smut
+89038|ac|ustilago maydis
+89157|ac|within cells
+89170|ac|positive and negative
+89172|ac|immunoglobulins
+89172|ac|immunoglobulin
+89204|ac|medially
+89216|ac|gustation
+89241|ac|pea plants
+89241|ac|pisum sativum
+89290|ac|indole-3-acetic acid
+89304|ac|dermacentor ticks
+89324|ac|air bladder
+89324|ac|gas bladder
+89348|ac|eastern black walnut
+89348|ac|american black walnut
+89356|ac|tympanum
+89368|ac|sympathetic nervous system
+89368|ac|sympathetic division
+89370|ac|12 pairs
+89381|ac|variola
+89386|ac|calyx, corolla, androecium, gynoecium
+89402|ac|scolices
+89446|ac|nuts and timber
+89446|ac|chestnuts and timber
+89454|ac|polymorphonuclear neutrophil
+89470|ac|half
+89486|ac|shoulder blade
+89729|ac|aestivation
+89745|ac|wild yam
+89745|ac|mexican yam
+89753|ac|a and o
+89753|ac|o and a
+89753|ac|type a and type o
+89767|ac|epicarp, mesocarp, endocarp
+89778|ac|claviceps purpurea
+89778|ac|claviceps
+89778|ac|ergot fungus
+90099|ac|allelomorphs
+90101|ac|sphincter muscles
+90103|ac|aneurism
+90107|ac|cellular respiration
+90111|ac|deletion
+90111|ac|chromosome deletion
+90111|ac|deletion mutation
+90117|ac|polyunsaturated fat
+90117|ac|PUFA
+90117|ac|polyunsaturated fatty acid
+90121|ac|carl linnaeus
+90129|ac|adenosine triphosphate
+90154|ac|stomate
+90154|ac|stoma
+90156|ac|vitreous humour
+90156|ac|vitreous
+90157|ac|no nucleus
+90176|ac|calcaneal tendon
+90176|ac|tendo calcaneus
+90179|ac|suprarenal glands
+90223|ac|cerebrospinal
+90266|ac|acid
+90266|ac|acidic solution
+90277|ac|kidneys, lungs, skin, intestines
+90287|ac|spheres, rods, and spirals
+90288|ac|blood sugar
+90291|ac|heterozygote
+90293|ac|1/2
+56128|rm|N2+ has 5+5-1 = 9 valence electrons, so 9 dots, not 3
+56410|q|["2NaCl2","2NaCl"]
+90444|ac|O
+90457|ac|pineal body
+90457|ac|pineal
+90457|ac|epiphysis cerebri
+90464|ac|Ig
+90465|ac|poliomyelitis, Salk
+90471|ac|acquired immune deficiency syndrome
+90471|ac|HIV/AIDS
+90475|ac|CD4 and CD8
+90475|ac|T4 and T8
+90475|ac|helper T cells and suppressor T cells
+90481|ac|specific name
+90482|ac|prokaryotic
+90482|ac|prokaryotes
+90485|ac|partial dominance
+90488|ac|50%
+90490|ac|polyploid
+90502|ac|weedkiller
+91871|ac|flaxseed
+91876|ac|study of spiders and scorpions
+91902|ac|pharyngotympanic tube
+91918|ac|loss of bone mass
+91918|ac|decrease in bone density
+91918|ac|porous bones
+91924|ac|quercus
+91925|ac|carya
+91926|ac|juglans
+91929|ac|goose
+91932|ac|architeuthis
+91934|ac|common adder
+91934|ac|common viper
+91934|ac|vipera berus
+91935|ac|skin cells
+91935|ac|dead skin cells
+91936|ac|nose and paw pads
+91936|ac|paw pads and nose
+91937|ac|vomiting
+91937|ac|throw up
+91937|ac|puke
+91957|ac|camelus bactrianus
+91973|ac|karolinska
+91973|ac|nobel assembly at the karolinska institute
+91986|ac|annual rings
+91986|ac|growth rings
+91987|ac|hemlock tree
+92002|ac|gum
+92003|ac|yoghurt
+92005|ac|lead toxicity
+92024|ac|C
+92030|ac|deciduous trees
+92032|ac|egg laying
+92032|ac|reproduces by laying eggs
+92033|ac|ochroma
+92099|ac|vanilla bean
+92111|ac|calcaneal tendon
+92111|ac|tendo calcaneus
+92120|ac|gravitropism
+92120|ac|positive gravitropism
+92120|ac|positive geotropism
+55987|ac|144 g
+55987|ac|144 g/mol
+55987|ac|144 grams
+56000|ac|covalent bonds
+56001|ac|evaporation and melting
+56015|ac|group 1
+56108|ac|sulphuric acid
+56162|ac|triple
+56206|ac|H2C=CH2
+56234|ac|n-pentane
+56278|ac|perfect gas
+56331|ac|potassium 32%; chlorine 29%; oxygen 39%
+56345|ac|pH 7
+56372|ac|copper, chlorine gas
+56411|ac|O2^-
+56411|ac|superoxide ion
+56424|ac|C2H4 and C3H6
+56441|ac|2000 ppm
+56474|ac|hydration reaction
+56561|ac|LiF, KBr, PCl, Br2
+56569|ac|C2H4 and C3H6
+56574|ac|Fe2+; O2-; Ga atom
+56574|ac|iron(II) ion; oxygen 2- ion; gallium atom
+56575|ac|Na3PO4(aq) + 3H2O(l)
+56575|ac|3H2O(l) + Na3PO4(aq)
+56623|ac|44 kJ/mol
+56622|rj|molal, molarity, and normality
+56681|a|0.03
+56757|q|["change in enthalpy, or ΔS°","change in entropy, or ΔS°"]
+56822|rmac|0.06
+56829|rm|AgBr has the smallest electronegativity difference and a polarizable ion pair, so most covalent, not BeF2
+56862|rm|adding water to the receiving flask does not change moles of acid, so it cannot raise the result; no choice is clearly right
+56959|a|1) 2, 2) 4, 3) 2, 4) 5
+57036|rmac|9.6
+57425|q|["generation of more nitric oxide","generation of more nitrogen dioxide"]
+57473|rm|the key lists 4d and 4f, but a single-step transition from s must change l by 1, so only p sublevels qualify
+57551|rm|the answer depends on a series/table labelled C, F, J, K that is not shown
+56681|ac|0.03 mol/L-min
+56681|ac|0.03 M/min
+56681|ac|0.03 mol/(L min)
+56672|ac|Fe(OH)2 and BaSO4
+56673|ac|0.01 M/s
+56730|ac|90 degrees and 180 degrees
+56757|ac|positive, positive, negative
+56757|ac|+, +, -
+56772|ac|chair conformation
+56778|ac|14 sigma and 1 pi
+56778|ac|14 sigma, 1 pi
+56842|ac|+3 oxidation state
+56863|ac|CaO, LiF, KCl, CsI
+56875|ac|125 C
+56959|ac|2, 4, 2, 5
+56959|ac|2 4 2 5
+57046|ac|angular, trigonal bipyramidal, trigonal pyramidal, trigonal planar
+57072|ac|150, 50, 100
+57072|ac|N2 = 150 kPa; H2 = 50 kPa; O2 = 100 kPa
+57103|ac|first order reaction
+57114|ac|hydrogen bond
+57114|ac|H-bonding
+57114|ac|hydrogen bonds
+57203|ac|16 electrons
+57230|ac|square planar shape
+57266|ac|malonyl coenzyme A
+57289|ac|5.0 x 10^-3 M/s
+57326|ac|nitrous, hydrosulfuric, periodic, dichromic
+57348|ac|Mg2+, Na+, F-, Cl-
+57367|ac|2 M/s
+57367|ac|2 molar per second
+57389|ac|gasification
+57404|ac|L-glutamine
+57413|ac|elementary process
+57414|ac|Ala
+57414|ac|L-alanine
+57436|ac|HCP and FCC
+57436|ac|hexagonal close packed and cubic close packed
+57493|ac|Diels-Alder reaction
+57504|ac|4 x 10^2
+57519|ac|steel; aluminium; nitric acid; nickel
+57528|ac|two and a half
+57542|ac|1-hexanal
+57560|ac|gastric juice, orange juice, blood, ammonia
+57621|ac|2 Al, 3 S, 12 O
+57621|ac|Al2 S3 O12
+57634|ac|fractional distillation
+57635|ac|hydrogen bonds
+57635|ac|H-bonding
+57659|ac|Tyndall scattering
+57695|ac|paracetamol
+57695|ac|APAP
+57722|ac|catalytic hydrogenation
+57723|ac|4 ppm
+57736|ac|MeOH
+57770|ac|no nodes
+57836|ac|C5H10
+57837|ac|hypochlorous
+57893|ac|C8H18
+57934|ac|C8H18
+57999|ac|5 sigma and 1 pi
+58035|ac|3 sp2 orbitals
+58069|ac|carbons 1 and 2
+57278|rj|3:2
+57391|rj|1, 3, 2
+57391|rj|2, 1, 3
+58355|rmac|2.4
+58667|rmac|IRON METAL
+58116|ac|nuclear magnetic resonance spectroscopy
+58116|ac|NMR spectroscopy
+58143|ac|hydrogen peroxide
+58143|ac|30% H2O2
+58153|ac|25% carbon, 50% hydrogen, 25% oxygen
+58154|ac|40% carbon, 7% hydrogen, 53% oxygen
+58249|ac|three 120 degree angles
+58258|ac|Ba2+ + SO4 2- -> BaSO4
+58258|ac|Ba2+(aq) + SO4 2-(aq) -> BaSO4(s)
+58307|ac|C-H, triple, double, single
+58348|ac|oxidizing = SiCl4, reducing = Mg
+58395|ac|trigonal bipyramid
+58395|ac|trigonal bipyramidal shape
+58422|ac|electrolysis of water
+58422|ac|water electrolysis
+58460|ac|s subshell
+58460|ac|s orbital
+58461|ac|Niels Bohr
+58597|ac|number of neutrons
+58614|ac|triuranium octaoxide
+58629|ac|273.15 K
+58629|ac|273.15
+58637|ac|crystalline
+58637|ac|crystalline solid
+58692|ac|18 electrons
+58716|ac|KOH and Ca(OH)2
+58794|ac|carbon +3, oxygen -2
+58794|ac|C = +3; O = -2
+58801|ac|blue light
+58844|ac|+
+58879|ac|tetrahedron
+58879|ac|tetrahedral lattice
+58936|ac|32 electrons
+58951|ac|alloy
+58958|ac|Ca + 1/2 O2 -> CaO + 635.5 kJ
+58958|ac|Ca(s) + 0.5 O2(g) -> CaO(s) + 635.5 kJ
+58959|ac|3/4
+58959|ac|.75
+58970|ac|amphoteric
+58993|ac|crimson
+58993|ac|crimson red
+59015|ac|inversely related
+59015|ac|higher bond order means shorter bond
+59118|ac|resonance structures
+59118|ac|resonance hybrid
+59157|ac|decrease, increase
+59157|ac|hydrogen ion concentration decreases, percentage of ionization increases
+59158|ac|hydrogen ion
+59158|ac|hydronium
+59165|ac|4 C
+59177|ac|decrease by 2
+59177|ac|2 fewer hydrogens
+59181|ac|C=O
+58307|rj|C-H; C=C; C≡C; C−C
+59845|a|MOLECULAR OXYGEN, CHLOROFORM, CARBON TETRACHLORIDE, WATER, SODIUM CHLORIDE
+60075|q|["fill the 3p subshells","fill the 2p subshells"]
+60273|a|Z
+60286|q|[".010, respectively","0.10, respectively"]
+60502|a|4.2
+60586|a|5
+60241|a|PRIESTLEY
+60898|a|INVERSE SQUARE ROOT
+61065|a|6
+61221|rmac|FLUORIDE
+61221|rmac|BROMIDE
+59837|ac|krf2 and co2
+59844|ac|p
+59875|ac|electron capture, ar-37
+59875|ac|ec, argon-37
+59901|ac|zircaloy
+59901|ac|zirconium alloy
+59929|ac|cerium dioxide
+59993|ac|none
+60028|ac|n-propyl acetate
+60028|ac|n-propyl ethanoate
+60076|ac|h2c=ch2
+60150|ac|racemic mixture
+60208|ac|ch3cooh
+60240|ac|ester linkage
+60241|ac|joseph priestley
+60298|ac|octahedron
+60535|ac|t-shape
+60535|ac|t shape
+60536|ac|half of a
+60579|ac|prevent knocking
+60579|ac|antiknock
+60579|ac|stop knocking
+60586|ac|+5
+60586|ac|5 cal/mol k
+60705|ac|125.5
+60705|ac|125.6
+60729|ac|-173 c
+60763|ac|fluoride
+60763|ac|fluoride ion
+60783|ac|secondary quantum number
+60808|ac|ba-137, s-32, n-14
+60837|ac|raise pressure
+60874|ac|no change
+60874|ac|no shift
+60874|ac|it does not shift
+60898|ac|inversely proportional to the square root of molar mass
+60898|ac|inverse square root relationship
+60937|ac|ethoxypropane
+60999|ac|butyraldehyde
+61019|ac|rcooh
+61054|ac|glass transition temperature
+61054|ac|glass transition range
+61054|ac|tg
+61065|ac|ph 6
+61076|ac|acetyl-coa
+61076|ac|acetyl coa
+61076|ac|acetyl coenzyme a
+61077|ac|six-membered
+61089|ac|stereoselectivity
+61170|ac|cohesion and hydrogen bonds
+61198|ac|9 isomers
+61228|ac|from anode to cathode
+61284|ac|lanthanide series
+61284|ac|lanthanoids
+61295|ac|1, 2, 2
+61354|ac|chiral resolution
+61354|ac|optical resolution
+61364|ac|quantum harmonic oscillator
+61018|rj|fluorine and neon
+61228|rj|cathode to anode
+61508|rm|Unpolarized Rayleigh scattering goes as 1+cos^2(theta), so it is strongest at both 0 and 180 degrees and weakest at 90, leaving two correct choices and not the keyed one
+61528|a|FRANCK-CONDON
+61979|q|["how phosphoric acid actually behaves","how phosphorous acid actually behaves"]
+61979|q|["Lewis structure of phosphoric acid","Lewis structure of phosphorous acid"]
+61979|q|["central phosphorous atom","central phosphorus atom"]
+61384|ac|at, i, br, cl, f
+61418|ac|electrocyclization, heat, disrotatory
+61464|ac|cu(i)
+61464|ac|cu+
+61528|ac|franck-condon principle
+61528|ac|franck condon
+61542|ac|77 ppm
+61601|ac|daniell
+61602|ac|hydrogen gas
+61610|ac|tin and zinc
+61610|ac|sn and zn
+61621|ac|statement 2
+61635|ac|c, d, a, b
+61669|ac|glycerol
+61669|ac|glycerine
+61679|ac|caso4.2h2o
+61679|ac|caso4 2h2o
+61680|ac|unchanged
+61680|ac|no change
+61709|ac|dismutation
+61710|ac|109.5 degrees and tetrahedral
+61710|ac|tetrahedral, 109.5
+61740|ac|aluminium
+61779|ac|handedness
+61799|ac|octahedron
+61811|ac|i3-
+61822|ac|-173 c
+61822|ac|-173 degrees
+61898|ac|120 degrees
+61899|ac|2, 0, 3, 5
+61899|ac|l 2 m 0 n 3 overall 5
+61936|ac|i-
+61944|ac|8 moles
+61959|ac|hbro3, hbro2, hio2
+61980|ac|nh4no3
+61998|ac|uf6
+61998|ac|uranium(vi) fluoride
+62063|ac|3+
+62063|ac|+3
+62063|ac|3
+62111|ac|4n+2 rule
+62184|ac|catalytic hydrogenation
+62185|ac|31.8 g and 1 mole
+62185|ac|31.8 grams, one mole
+62207|ac|3 and 2
+62217|ac|constant-volume calorimeter
+62303|ac|statement 3
+62377|ac|200 torr
+62398|ac|li-ion battery
+62428|ac|sulphur
+62443|ac|orthorhombic sulfur
+62443|ac|alpha sulfur
+62563|ac|le chatelier's law
+62644|ac|3rd order
+62644|ac|third order
+62672|ac|joseph john thomson
+62732|ac|silica gel
+61740|rj|alumina
+61959|rj|bromous acid, bromic acid, iodous acid
+61959|rj|iodous acid, bromous acid, bromic acid
+62173|rj|3, 2, 1
+62173|rj|1, 3, 2
+61295|a|ONE; TWO; TWO

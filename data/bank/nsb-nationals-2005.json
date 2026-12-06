@@ -26,7 +26,7 @@
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3557","q":[
 {"i":89037,"s":"ess","f":"MC","qt":"tossup","n":7,"q":"Water covers what percent of the earth's surface?","c":{"W":"25%","X":"55%","Y":"40%","Z":"70%"},"a":{"t":"70%","l":"Z"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3557","q":[
-{"i":89038,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"Severe annual crop damage to corn is caused by this fungus, which belongs to the order Ustiliginales:","a":{"t":"SMUT"}}]},
+{"i":89038,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"Severe annual crop damage to corn is caused by this fungus, which belongs to the order Ustiliginales:","a":{"t":"SMUT","ac":["corn smut","ustilago maydis"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3558","q":[
 {"i":89039,"s":"energy","f":"MC","qt":"tossup","n":8,"q":"With few exceptions, a computer infestation program that can replicate by attaching itself to other programs is called a:","c":{"W":"worm","X":"Trojan horse","Y":"terminator","Z":"virus"},"a":{"t":"virus","l":"Z"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3558","q":[
@@ -264,7 +264,7 @@
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3618","q":[
 {"i":89156,"s":"chem","f":"SA","qt":"bonus","n":18,"q":"Name the two most abundant elements in the universe?","a":{"t":"HYDROGEN AND HELIUM","ac":["H AND He"]}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3619","q":[
-{"i":89157,"s":"bio","f":"SA","qt":"tossup","n":19,"q":"Where is intracellular fluid normally found?","a":{"t":"INSIDE OF CELLS"}}]},
+{"i":89157,"s":"bio","f":"SA","qt":"tossup","n":19,"q":"Where is intracellular fluid normally found?","a":{"t":"INSIDE OF CELLS","ac":["within cells"]}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3619","q":[
 {"i":89158,"s":"bio","f":"MC","qt":"bonus","n":19,"q":"The exchange of gases between blood and the tissue occurs normally in:","c":{"W":"venules","X":"arterioles","Y":"veins","Z":"capillaries"},"a":{"t":"capillaries","l":"Z"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3620","q":[
@@ -290,11 +290,11 @@
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3625","q":[
 {"i":89169,"s":"bio","f":"MC","qt":"tossup","n":25,"q":"In the cell cycle, DNA synthesis occurs during:","c":{"W":"mitosis","X":"G1","Y":"G2","Z":"interphase"},"a":{"t":"interphase","l":"Z"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3625","q":[
-{"i":89170,"s":"bio","f":"SA","qt":"bonus","n":25,"q":"In 1884, the Danish microbiologist Hans Christian Gram invented the gram stain, which delineates the difference between what two general types of bacteria?","a":{"t":"GRAM POSITIVE AND GRAM NEGATIVE"}}]},
+{"i":89170,"s":"bio","f":"SA","qt":"bonus","n":25,"q":"In 1884, the Danish microbiologist Hans Christian Gram invented the gram stain, which delineates the difference between what two general types of bacteria?","a":{"t":"GRAM POSITIVE AND GRAM NEGATIVE","ac":["positive and negative"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3626","q":[
 {"i":89171,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Growth and development are synonymous, respectively, with which of the following:","c":{"W":"division and multiplication","X":"multiplication and division","Y":"multiplication and differentiation","Z":"zygote and embryo"},"a":{"t":"multiplication and differentiation","l":"Y"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3626","q":[
-{"i":89172,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"What are the main products of plasma cells called?","a":{"t":"ANTIBODIES"}}]},
+{"i":89172,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"What are the main products of plasma cells called?","a":{"t":"ANTIBODIES","ac":["immunoglobulins","immunoglobulin"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3627","q":[
 {"i":89173,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"Fish in an aquarium require oxygen to live, which is usually done by pumping air into the fish tank using a mechanical pump. If all other things remain constant, the most effective transfer of oxygen to water comes from:","c":{"W":"small bubbles of air","X":"large bubbles of air","Y":"bubbling of cold air","Z":"slow bubbling of air"},"a":{"t":"small bubbles of air","l":"W"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3627","q":[
@@ -358,7 +358,7 @@
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3642","q":[
 {"i":89203,"s":"bio","f":"MC","qt":"tossup","n":17,"q":"Transfer RNA with an amino acid attached to it is called:","c":{"W":"a charged tRNA","X":"an amino acyl tRNA","Y":"a tRNA with an amino acid attached","Z":"t-primed RNA"},"a":{"t":"an amino acyl tRNA","l":"X"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3642","q":[
-{"i":89204,"s":"bio","f":"SA","qt":"bonus","n":17,"q":"This anatomical term means “nearer the midsagittal plane”:","a":{"t":"MEDIAL"}}]},
+{"i":89204,"s":"bio","f":"SA","qt":"bonus","n":17,"q":"This anatomical term means “nearer the midsagittal plane”:","a":{"t":"MEDIAL","ac":["medially"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3643","q":[
 {"i":89205,"s":"chem","f":"MC","qt":"tossup","n":18,"q":"Under which of the following conditions will iron rust:","c":{"W":"in water","X":"in water and oxygen","Y":"in oil","Z":"in oil and water"},"a":{"t":"in water and oxygen","l":"X"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3643","q":[
@@ -382,7 +382,7 @@
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3648","q":[
 {"i":89215,"s":"bio","f":"MC","qt":"tossup","n":23,"q":"Which of the following is true about a brain cell from a ‘normal’ individual human:","c":{"W":"some DNA sequences are present in multiple copies","X":"most of the DNA codes for protein","Y":"most genes are transcribed","Z":"most genes are arranged in operon-like clusters"},"a":{"t":"some DNA sequences are present in multiple copies","l":"W"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3648","q":[
-{"i":89216,"s":"bio","f":"SA","qt":"bonus","n":23,"q":"The gustatory system has to do mostly with what human sense?","a":{"t":"TASTE"}}]},
+{"i":89216,"s":"bio","f":"SA","qt":"bonus","n":23,"q":"The gustatory system has to do mostly with what human sense?","a":{"t":"TASTE","ac":["gustation"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3649","q":[
 {"i":89217,"s":"chem","f":"MC","qt":"tossup","n":24,"q":"Which of the following is NOT true about the Periodic Table:","c":{"W":"metals tend to gain electrons while nonmetals tend to lose electrons","X":"metals tend to lose electrons while nonmetals tend to gain electrons","Y":"elements with metallic properties are found on the left side of the table","Z":"alkali metals are found in the vertical column that contains lithium"},"a":{"t":"metals tend to gain electrons while nonmetals tend to lose electrons","l":"W"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3649","q":[
@@ -432,7 +432,7 @@
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/bonus/3660","q":[
 {"i":89240,"s":"phys","f":"SA","qt":"bonus","n":10,"q":"All elements with an atomic number greater than what number are unstable?","a":{"t":"83"}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/tossup/3661","q":[
-{"i":89241,"s":"bio","f":"SA","qt":"tossup","n":11,"q":"Mendel did most of his original experimentation using this type of plant:","a":{"t":"PEA"}}]},
+{"i":89241,"s":"bio","f":"SA","qt":"tossup","n":11,"q":"Mendel did most of his original experimentation using this type of plant:","a":{"t":"PEA","ac":["pea plants","pisum sativum"]}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/bonus/3661","q":[
 {"i":89242,"s":"bio","f":"SA","qt":"bonus","n":11,"q":"Order the following from the part of the digestive tract nearest to the beginning to the part nearest to the end: jejunum, ileum, esophagus, duodenum","a":{"t":"ESOPHAGUS, DUODENUM, JEJUNUM, ILEUM"}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/tossup/3662","q":[
@@ -530,7 +530,7 @@
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3685","q":[
 {"i":89289,"s":"bio","f":"MC","qt":"tossup","n":10,"q":"In mammals, the embryos have a physiological connection to the mothers body during development. This is an example of:","c":{"W":"viviparity","X":"ovoviviparity","Y":"oviparity","Z":"parity"},"a":{"t":"viviparity","l":"W"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3685","q":[
-{"i":89290,"s":"bio","f":"SA","qt":"bonus","n":10,"q":"In plants, this naturally occurring auxin has the abbreviation IAA:","a":{"t":"INDOLE ACETIC ACID"}}]},
+{"i":89290,"s":"bio","f":"SA","qt":"bonus","n":10,"q":"In plants, this naturally occurring auxin has the abbreviation IAA:","a":{"t":"INDOLE ACETIC ACID","ac":["indole-3-acetic acid"]}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3686","q":[
 {"i":89291,"s":"chem","f":"MC","qt":"tossup","n":11,"q":"Which of the following dominates the gasses in the Earth’s atmosphere, making up some 78% of the air by volume:","c":{"W":"nitrogen","X":"oxygen","Y":"helium","Z":"hydrogen"},"a":{"t":"nitrogen","l":"W"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3686","q":[
@@ -558,7 +558,7 @@
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3693","q":[
 {"i":89303,"s":"bio","f":"MC","qt":"tossup","n":18,"q":"The following pathway, CO2 + H2O + energy yields (CH2O)n + O2, represents which of the following:","c":{"W":"cellular respiration","X":"photosynthesis","Y":"an irreversible reaction","Z":"glycolysis"},"a":{"t":"photosynthesis","l":"X"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3693","q":[
-{"i":89304,"s":"bio","f":"SA","qt":"bonus","n":18,"q":"What is the vector for Rocky Mountain Spotted Fever?","a":{"t":"THE TICK","ac":["DERMACENTOR"]}}]},
+{"i":89304,"s":"bio","f":"SA","qt":"bonus","n":18,"q":"What is the vector for Rocky Mountain Spotted Fever?","a":{"t":"THE TICK","ac":["DERMACENTOR","dermacentor ticks"]}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3694","q":[
 {"i":89305,"s":"chem","f":"MC","qt":"tossup","n":19,"q":"Which of the following is an organic molecule:","c":{"W":"CaSO4","X":"CH4","Y":"NH3","Z":"H2O"},"a":{"t":"CH4","l":"X"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3694","q":[
@@ -598,7 +598,7 @@
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3703","q":[
 {"i":89323,"s":"bio","f":"MC","qt":"tossup","n":3,"q":"Which of the following accounts for the largest decline in death rate in the USA between the years 1900 and 1990:","c":{"W":"accidents","X":"cancer","Y":"cardiovascular disease","Z":"infectious disease"},"a":{"t":"infectious disease","l":"Z"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3703","q":[
-{"i":89324,"s":"bio","f":"SA","qt":"bonus","n":3,"q":"What accessory organ allows bony fish to remain at a certain depth in the water without swimming?","a":{"t":"SWIMBLADDER"}}]},
+{"i":89324,"s":"bio","f":"SA","qt":"bonus","n":3,"q":"What accessory organ allows bony fish to remain at a certain depth in the water without swimming?","a":{"t":"SWIMBLADDER","ac":["air bladder","gas bladder"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3704","q":[
 {"i":89325,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"Astronomers usually detect the electromagnetic emissions of a single neutron star in what single form:","c":{"W":"cosmic radiation","X":"microwaves","Y":"radio waves","Z":"infrared waves"},"a":{"t":"radio waves","l":"Y"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3704","q":[
@@ -646,7 +646,7 @@
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3715","q":[
 {"i":89347,"s":"phys","f":"MC","qt":"tossup","n":15,"q":"At small apertures or high f stops, a single lens reflex camera will have which of the following properties:","c":{"W":"have more light gathering capacity","X":"generally require fast shutter speeds for all films in normal daylight","Y":"have more depth of field","Z":"have less depth of field"},"a":{"t":"have more depth of field","l":"Y"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3715","q":[
-{"i":89348,"s":"bio","f":"SA","qt":"bonus","n":15,"q":"Juglans nigra is the genus and species of what common name tree, whose wood is prized for its qualities in furniture making:","a":{"t":"BLACK WALNUT","ac":["WALNUT"]}}]},
+{"i":89348,"s":"bio","f":"SA","qt":"bonus","n":15,"q":"Juglans nigra is the genus and species of what common name tree, whose wood is prized for its qualities in furniture making:","a":{"t":"BLACK WALNUT","ac":["WALNUT","eastern black walnut","american black walnut"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3716","q":[
 {"i":89349,"s":"energy","f":"SA","qt":"tossup","n":16,"q":"A term coined by Jack Niles in the early 1970’s to describe an office where workers can work at home on a computer and transmit data and documents to a central office via telephone lines, is:","a":{"t":"TELECOMMUTING"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3716","q":[
@@ -662,7 +662,7 @@
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3719","q":[
 {"i":89355,"s":"bio","f":"MC","qt":"tossup","n":19,"q":"Which of the following does NOT directly function in the cytoskeleton:","c":{"W":"microtubules","X":"microfilaments","Y":"spectrin","Z":"actin"},"a":{"t":"spectrin","l":"Y"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3719","q":[
-{"i":89356,"s":"bio","f":"SA","qt":"bonus","n":19,"q":"Vibration of this membrane moves 3 small bones that span the cavity of the middle ear:","a":{"t":"TYMPANIC MEMBRANE","ac":["EARDRUM"]}}]},
+{"i":89356,"s":"bio","f":"SA","qt":"bonus","n":19,"q":"Vibration of this membrane moves 3 small bones that span the cavity of the middle ear:","a":{"t":"TYMPANIC MEMBRANE","ac":["EARDRUM","tympanum"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3720","q":[
 {"i":89357,"s":"math","f":"SA","qt":"tossup","n":20,"q":"According to \"Set Theory\", sets that do NOT contain themselves are typically referred to as:","a":{"t":"NORMAL SETS"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3720","q":[
@@ -686,11 +686,11 @@
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3725","q":[
 {"i":89367,"s":"bio","f":"MC","qt":"tossup","n":25,"q":"Stems grow longer by creating new cells at their tips, in a region known as the:","c":{"W":"terminal division section","X":"terminal mitotic","Y":"shoot apical meristem","Z":"apical terminus"},"a":{"t":"shoot apical meristem","l":"Y"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3725","q":[
-{"i":89368,"s":"bio","f":"SA","qt":"bonus","n":25,"q":"When the body is in a time of stress, which of the 2 divisions of the autonomic nervous system is primarily directing the response?","a":{"t":"SYMPATHETIC SYSTEM"}}]},
+{"i":89368,"s":"bio","f":"SA","qt":"bonus","n":25,"q":"When the body is in a time of stress, which of the 2 divisions of the autonomic nervous system is primarily directing the response?","a":{"t":"SYMPATHETIC SYSTEM","ac":["sympathetic nervous system","sympathetic division"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3726","q":[
 {"i":89369,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"In a typical cell, cytokinesis overlaps with:","c":{"W":"S phase","X":"metaphase","Y":"anaphase","Z":"telophase"},"a":{"t":"telophase","l":"Z"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3726","q":[
-{"i":89370,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"How many different cranial nerves are there in the human body?","a":{"t":"12"}}]},
+{"i":89370,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"How many different cranial nerves are there in the human body?","a":{"t":"12","ac":["12 pairs"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3727","q":[
 {"i":89371,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"If CO2 is bubbled through distilled water at room temperature, which of the following will most likely occur:","c":{"W":"the pH of the water increases","X":"the pH of the water decreases","Y":"the pH of the water is unchanged","Z":"carbon will precipitate out of solution"},"a":{"t":"the pH of the water decreases","l":"X"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3727","q":[
@@ -712,7 +712,7 @@
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3731","q":[
 {"i":89380,"s":"ess","f":"SA","qt":"bonus","n":6,"q":"A limestone cave that is open to the sky or whose roof has collapsed is now called a:","a":{"t":"SINKHOLE"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3732","q":[
-{"i":89381,"s":"bio","f":"SA","qt":"tossup","n":7,"q":"No reported cases of this pervasive and deadly disease has been reported in the western hemisphere for over two decades and it is believed to be nearly eliminated from the Earth:","a":{"t":"SMALLPOX"}}]},
+{"i":89381,"s":"bio","f":"SA","qt":"tossup","n":7,"q":"No reported cases of this pervasive and deadly disease has been reported in the western hemisphere for over two decades and it is believed to be nearly eliminated from the Earth:","a":{"t":"SMALLPOX","ac":["variola"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3732","q":[
 {"i":89382,"s":"bio","f":"MC","qt":"bonus","n":7,"q":"The majority of people experience the worst jet-lag flying in which of the following directions:","c":{"W":"East to West","X":"West to East","Y":"North to South","Z":"South to North"},"a":{"t":"West to East","l":"X"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3733","q":[
@@ -722,7 +722,7 @@
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3734","q":[
 {"i":89385,"s":"bio","f":"MC","qt":"tossup","n":9,"q":"Francesco Redi is known for an experiment that refuted which of the following theories:","c":{"W":"the theory of spontaneous generation","X":"phlogiston theory","Y":"the theory of bad humors","Z":"the theory that disease was caused by astrological events"},"a":{"t":"the theory of spontaneous generation","l":"W"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3734","q":[
-{"i":89386,"s":"bio","f":"SA","qt":"bonus","n":9,"q":"For a flower to be complete, it must possess what four types of floral appendages?","a":{"t":"SEPALS, PETALS, STAMENS, AND CARPELS","ac":["SEPALS, PETALS, STAMENS, AND PISTILS"]}}]},
+{"i":89386,"s":"bio","f":"SA","qt":"bonus","n":9,"q":"For a flower to be complete, it must possess what four types of floral appendages?","a":{"t":"SEPALS, PETALS, STAMENS, AND CARPELS","ac":["SEPALS, PETALS, STAMENS, AND PISTILS","calyx, corolla, androecium, gynoecium"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3735","q":[
 {"i":89387,"s":"chem","f":"SA","qt":"tossup","n":10,"q":"The disruption of the three-dimensional shape of a protein by factors such as heat, acids, bases, and organic solvents, is called what?","a":{"t":"DENATURATION"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3735","q":[
@@ -754,7 +754,7 @@
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3742","q":[
 {"i":89401,"s":"bio","f":"MC","qt":"tossup","n":17,"q":"Bacteria are more likely used to produce which of the following:","c":{"W":"gelatin","X":"wine","Y":"pasteurized milk","Z":"vinegar"},"a":{"t":"vinegar","l":"Z"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3742","q":[
-{"i":89402,"s":"bio","f":"SA","qt":"bonus","n":17,"q":"Biologists usually refer to the head of a tapeworm by what name?","a":{"t":"SCOLEX"}}]},
+{"i":89402,"s":"bio","f":"SA","qt":"bonus","n":17,"q":"Biologists usually refer to the head of a tapeworm by what name?","a":{"t":"SCOLEX","ac":["scolices"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3743","q":[
 {"i":89403,"s":"chem","f":"MC","qt":"tossup","n":18,"q":"Which of the following is true of an oxidation reaction:","c":{"W":"in an electrolytic cell, oxidation takes place at the cathode","X":"in the following reaction, bromine is oxidized: Br2 + 2e- → 2Br-","Y":"in a chemical reaction, the substance that is being oxidized is also known as the reducing agent","Z":"in a chemical reaction, the substance that is being oxidized is also known as the oxidizing agent"},"a":{"t":"in a chemical reaction, the substance that is being oxidized is also known as the reducing agent","l":"Y"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3743","q":[
@@ -842,7 +842,7 @@
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3365","q":[
 {"i":89445,"s":"chem","f":"MC","qt":"tossup","n":15,"q":"As more of the water turns into ice, the temperature of the remaining liquid in a vessel:","c":{"W":"decreases","X":"can not be determined from the available information","Y":"increases","Z":"remains the same"},"a":{"t":"remains the same","l":"Z"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3365","q":[
-{"i":89446,"s":"bio","f":"SA","qt":"bonus","n":15,"q":"What were the two most valuable products derived from the tree Castanea americana?","a":{"t":"CHESTNUTS AND WOOD","ac":["FOOD AND WOOD"]}}]},
+{"i":89446,"s":"bio","f":"SA","qt":"bonus","n":15,"q":"What were the two most valuable products derived from the tree Castanea americana?","a":{"t":"CHESTNUTS AND WOOD","ac":["FOOD AND WOOD","nuts and timber","chestnuts and timber"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3366","q":[
 {"i":89447,"s":"energy","f":"SA","qt":"tossup","n":16,"q":"There are several types of these systems commonly used in intranets designed to prevent unauthorized access by internet users to or from a private network:","a":{"t":"FIREWALL"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3366","q":[
@@ -856,7 +856,7 @@
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3368","q":[
 {"i":89452,"s":"phys","f":"SA","qt":"bonus","n":18,"q":"In the 19th century, this Scottish scientist showed that all magnetic and all electric phenomena could be described by four equations that often bear his name. What is his name?","a":{"t":"JAMES CLERK MAXWELL","ac":["MAXWELL"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3369","q":[
-{"i":89454,"s":"bio","f":"SA","qt":"bonus","n":19,"q":"Which white blood cell is typically known as the body’s first line of defense:","a":{"t":"NEUTROPHIL","ac":["POLYMORPHONUCLEAR LEUKOCYTE","PMN"]}}]},
+{"i":89454,"s":"bio","f":"SA","qt":"bonus","n":19,"q":"Which white blood cell is typically known as the body’s first line of defense:","a":{"t":"NEUTROPHIL","ac":["POLYMORPHONUCLEAR LEUKOCYTE","PMN","polymorphonuclear neutrophil"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3370","q":[
 {"i":89455,"s":"ess","f":"MC","qt":"tossup","n":20,"q":"What is the astronomical term for the successive dimming of light as it moves through space:","c":{"W":"interstellar extinction","X":"refraction","Y":"rarefraction","Z":"blotting"},"a":{"t":"interstellar extinction","l":"W"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3370","q":[
@@ -888,7 +888,7 @@
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3377","q":[
 {"i":89469,"s":"bio","f":"MC","qt":"tossup","n":2,"q":"The initial step in the preparation of recombinant DNA is to cut both DNA strands using enzymes known as:","c":{"W":"snurps","X":"restriction ligases","Y":"restriction endonucleases","Z":"restriction vectors"},"a":{"t":"restriction endonucleases","l":"Y"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3377","q":[
-{"i":89470,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"Assuming brown eyes is dominant over blue eyes and there is no polygenesis, if a mother is blue eyed and her husband is brown eyed heterozygous, what are the chances that any of the children will be blue eyed?","a":{"t":"50%"}}]},
+{"i":89470,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"Assuming brown eyes is dominant over blue eyes and there is no polygenesis, if a mother is blue eyed and her husband is brown eyed heterozygous, what are the chances that any of the children will be blue eyed?","a":{"t":"50%","ac":["half"]}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3378","q":[
 {"i":89471,"s":"chem","f":"MC","qt":"tossup","n":3,"q":"Which of the following does NOT describe alkanes:","c":{"W":"alkanes with a carbon-carbon double bond are called straight-chain alkanes","X":"all alkanes are saturated hydrocarbons","Y":"the molecular formula C2H6 is one example of an alkane","Z":"crude oil contains a wide variety of alkanes"},"a":{"t":"alkanes with a carbon-carbon double bond are called straight-chain alkanes","l":"W"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3378","q":[
@@ -920,7 +920,7 @@
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3385","q":[
 {"i":89485,"s":"bio","f":"MC","qt":"tossup","n":10,"q":"Bacteria that cannot grow in the presence of oxygen are:","c":{"W":"aerobes","X":"obligate anaerobes","Y":"facultative anaerobes","Z":"obligate aerobes"},"a":{"t":"obligate anaerobes","l":"X"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3385","q":[
-{"i":89486,"s":"bio","f":"SA","qt":"bonus","n":10,"q":"The acromion process is part of what human bone?","a":{"t":"SCAPULA"}}]},
+{"i":89486,"s":"bio","f":"SA","qt":"bonus","n":10,"q":"The acromion process is part of what human bone?","a":{"t":"SCAPULA","ac":["shoulder blade"]}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3386","q":[
 {"i":89487,"s":"chem","f":"MC","qt":"tossup","n":11,"q":"Which of the following hydrocarbons is an example of an alkyne:","c":{"W":"ethane","X":"ethylene","Y":"acetylene","Z":"benzene"},"a":{"t":"acetylene","l":"Y"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3386","q":[
@@ -1404,7 +1404,7 @@
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3507","q":[
 {"i":89728,"s":"chem","f":"MC","qt":"tossup","n":7,"q":"In a sodium chloride crystal, the lattice is based most closely on which of the following forms:","c":{"W":"body centered cubic","X":"cubic","Y":"hexagonal close packed","Z":"simple hexagonal"},"a":{"t":"cubic","l":"X"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3507","q":[
-{"i":89729,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"What is the scientific term for the hibernation of animals in the summer to avoid the heat of a desert environment?","a":{"t":"ESTIVATION"}}]},
+{"i":89729,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"What is the scientific term for the hibernation of animals in the summer to avoid the heat of a desert environment?","a":{"t":"ESTIVATION","ac":["aestivation"]}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3508","q":[
 {"i":89730,"s":"energy","f":"MC","qt":"tossup","n":8,"q":"Which of the following best explains the D in DRAM:","c":{"W":"the memory must constantly be refreshed","X":"it speeds up access to data in files by using an inverted index","Y":"it allows the retention of the same data throughout the execution of a program","Z":"the memory is refreshed only once a session upon shutdown"},"a":{"t":"the memory must constantly be refreshed","l":"W"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3508","q":[
@@ -1436,7 +1436,7 @@
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3515","q":[
 {"i":89744,"s":"energy","f":"MC","qt":"tossup","n":15,"q":"Which of the following is the BEST example of sound reasoning in science:","c":{"W":"scientific laws should not be subject to change","X":"theories can only be proven to be correct and cannot be proven false","Y":"correlation of cause and effect does not prove causation","Z":"scientific theories can only be tested by physical experimentation"},"a":{"t":"correlation of cause and effect does not prove causation","l":"Y"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3515","q":[
-{"i":89745,"s":"bio","f":"SA","qt":"bonus","n":15,"q":"The first birth control pill contained an anti-ovulatory analogue of progesterone, which was based on the research involving the manufacture of steroids from this natural source:","a":{"t":"YAM","ac":["DIOSCOREA"]}}]},
+{"i":89745,"s":"bio","f":"SA","qt":"bonus","n":15,"q":"The first birth control pill contained an anti-ovulatory analogue of progesterone, which was based on the research involving the manufacture of steroids from this natural source:","a":{"t":"YAM","ac":["DIOSCOREA","wild yam","mexican yam"]}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3516","q":[
 {"i":89746,"s":"energy","f":"MC","qt":"tossup","n":16,"q":"Which of the following CANNOT usually be used when connecting a printer to the computer:","c":{"W":"parallel port","X":"serial port","Y":"USB port","Z":"monitor port"},"a":{"t":"monitor port","l":"Z"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3516","q":[
@@ -1452,7 +1452,7 @@
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3519","q":[
 {"i":89752,"s":"bio","f":"MC","qt":"tossup","n":19,"q":"Which of the following will most likely occur as T3 and T4 levels rise in the blood:","c":{"W":"FSH will decrease and LH will rise","X":"TSH release will fall","Y":"insulin levels will fall and oxytocin will be released","Z":"ACTH and LH will both rise"},"a":{"t":"TSH release will fall","l":"X"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3519","q":[
-{"i":89753,"s":"bio","f":"SA","qt":"bonus","n":19,"q":"Of the four main blood types, which two will show no agglutination when tested against anti-B serum?","a":{"t":"TYPES “A” AND “O”"}}]},
+{"i":89753,"s":"bio","f":"SA","qt":"bonus","n":19,"q":"Of the four main blood types, which two will show no agglutination when tested against anti-B serum?","a":{"t":"TYPES “A” AND “O”","ac":["a and o","o and a","type a and type o"]}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3520","q":[
 {"i":89754,"s":"math","f":"MC","qt":"tossup","n":20,"q":"Sin(2A) is equal to which of the following:","c":{"W":"sin(A) - cos(A)","X":"3sin(A) ÷ cos(A)","Y":"2sin(A) × cos(A)","Z":"tan(A) - 1"},"a":{"t":"2sin(A) × cos(A)","l":"Y"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3520","q":[
@@ -1480,7 +1480,7 @@
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3526","q":[
 {"i":89766,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Which of the following is NOT true of the Calvin-Benson Cycle:","c":{"W":"it is also sometimes called the dark reactions of photosynthesis","X":"it is also sometimes called the light independent reactions of photosynthesis","Y":"it converts energy trapped in the light reactions into sugar","Z":"it does not require stores of potential energy"},"a":{"t":"it does not require stores of potential energy","l":"Z"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3526","q":[
-{"i":89767,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"What are the 3 tissue layers in plants that become distinct during fruit growth?","a":{"t":"EXOCARP, MESOCARP, AND ENDOCARP"}}]},
+{"i":89767,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"What are the 3 tissue layers in plants that become distinct during fruit growth?","a":{"t":"EXOCARP, MESOCARP, AND ENDOCARP","ac":["epicarp, mesocarp, endocarp"]}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3527","q":[
 {"i":89768,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"Which of the following is NOT an example of a voltaic cell:","c":{"W":"lead-storage battery","X":"electrolytic cell","Y":"dry cell","Z":"nickel-cadmium battery"},"a":{"t":"electrolytic cell","l":"X"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3527","q":[
@@ -1502,7 +1502,7 @@
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3532","q":[
 {"i":89777,"s":"math","f":"MC","qt":"tossup","n":7,"q":"Which of the following is the most appropriate statistical operation to evaluate whether three sets of plants, that differ only in their exposure to three different fertilizers, reacted differently:","c":{"W":"regression analysis","X":"range analysis","Y":"comparison of standard deviations","Z":"analysis of variance"},"a":{"t":"analysis of variance","l":"Z"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3532","q":[
-{"i":89778,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"This fungus is the causative agent for what was known in medieval times as St. Anthony’s fire, and is now used as a source for certain drugs:","a":{"t":"ERGOT"}}]},
+{"i":89778,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"This fungus is the causative agent for what was known in medieval times as St. Anthony’s fire, and is now used as a source for certain drugs:","a":{"t":"ERGOT","ac":["claviceps purpurea","claviceps","ergot fungus"]}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3533","q":[
 {"i":89779,"s":"energy","f":"MC","qt":"tossup","n":8,"q":"Upon booting up a computer, the message “non-system disk error” appears on the screen. What is the best way to troubleshoot this problem:","c":{"W":"restart the computer","X":"eject the floppy and restart the computer","Y":"eject the floppy and press any key","Z":"shutdown then restart the computer"},"a":{"t":"eject the floppy and press any key","l":"Y"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3533","q":[
