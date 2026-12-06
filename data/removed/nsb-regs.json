@@ -17,6 +17,9 @@
 {"rl": "Set 7 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-3.pdf","q":[
 {"i":60862,"s":"energy","f":"MC","qt":"bonus","n":24,"q":"A DOE geothermal research project has established the effectiveness of enhanced geothermal systems (EGS) for utilizing geothermal energy for the generation of electricity. Using this approach, which of the following percentages of total U.S. current generating capacity could be generated with EGS?","a":{"t":"50%","l":"Z"},"c":{"W":"5%","X":"15%","Y":"25%","Z":"50%"},"pg":12,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
+{"rl": "Set 15 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-15/2020-HS-Rd5.pdf","q":[
+{"i":66463,"s":"bio","f":"MC","qt":"bonus","n":23,"q":"The grouping of modern humans and chimpanzees forms which of the following types of groups?","a":{"t":"Polyphyletic","l":"W"},"c":{"W":"Polyphyletic","X":"Monophyletic","Y":"Paraphyletic","Z":"Cladistic"},"pg":12,"x":"Humans and chimpanzees with their common ancestor form a monophyletic group"}
+]},
 {"rl": "Set 10 · Round 6", "r": 6, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-10/6A_HS_Reg_2016.pdf","q":[
 {"i":63358,"s":"energy","f":"MC","qt":"tossup","n":12,"q":"Which of the following percentages is closest to the percent of U.S. electricity generated from fossil fuels in 2014?","a":{"t":"70","l":"Y"},"c":{"W":"30","X":"50","Y":"70","Z":"90"},"pg":6,"x":"Dated: the answer has changed or may change"}
 ]},
@@ -38,6 +41,12 @@
 ]},
 {"rl": "Set 14 · Round 8", "r": 8, "u": "https://isobowl.com/premier/tournaments/nsb-high-school-sample-set-3-2026-04-29-3?round=8","q":[
 {"i":85811,"s":"bio","f":"SA","qt":"tossup","n":11,"q":"How many different human codons code for methionine?","a":{"t":"ONE"},"x":"Also asked in this set, where it is played (question 65794)"}
+]},
+{"rl": "Set 16 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-16/Set-8-HS-2021.pdf","q":[
+{"i":67286,"s":"bio","f":"SA","qt":"bonus","n":10,"q":"Identify all of the following three plant hormones that would generally result in stem elongation when applied to a plant: 1) Ethylene; 2) Auxins; 3) Gibberellins.","a":{"t":"ALL (yes, ethylene really is a correct answer)"},"pg":10,"x":"Moderator note left in key; the answer is just ALL"}
+]},
+{"rl": "Set 17 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-17/2022-HS-8.pdf","q":[
+{"i":67628,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Which of the following groups of viruses needs to be in the nucleus of a eukaryotic host to replicate, as opposed to the cytoplasm?","a":{"t":"Herpesvirus","l":"Z"},"c":{"W":"Coronavirus","X":"Orthomyxovirus","Y":"Pico-RNA-virus","Z":"Herpesvirus"},"pg":1,"x":"Both influenza (orthomyxovirus) and herpesvirus replicate in the nucleus, so two choices are right"}
 ]},
 {"rl": "Set 7 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-8.pdf","q":[
 {"i":61109,"s":"energy","f":"SA","qt":"bonus","n":24,"q":"Rank the following four sources of U.S. primary energy production in 2011 from greatest to least: 1) coal, 2) solar, 3) natural gas, 4) crude oil.","a":{"t":"3, 1, 4, 2","ac":["NATURAL GAS, COAL, CRUDE OIL, SOLAR"]},"pg":12,"x":"Dated: the answer has changed or may change"}
@@ -72,6 +81,9 @@
 ]},
 {"rl": "Set 11 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-11/HS_14A.pdf","q":[
 {"i":64498,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"Why is solar power underutilized in American households?","a":{"t":"It increases the price of a home by about 5-10%","l":"W"},"c":{"W":"It increases the price of a home by about 5-10%","X":"North America is mostly cloudy","Y":"Solar technology is currently not very effective","Z":"Solar cells are not effective in cold climates"},"pg":4,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Set 13-14 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-13/2019-NSB-HSR-Round-15A.pdf","q":[
+{"i":66141,"s":"bio","f":"SA","qt":"bonus","n":23,"q":"Identify all of the following three classes of chordates that possess vertebrae: 1) Myxini; 2) Reptilia; 3) Cephalochordata.","a":{"t":"1, 2"},"pg":12,"x":"Hagfish (Myxini) lack vertebrae; lancelets are not vertebrates either"}
 ]},
 {"rl": "Set 2 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-2/round15.pdf","q":[
 {"i":57539,"s":"phys","f":"SA","qt":"tossup","n":17,"q":"Besides length, what is the primary characteristic that determines line losses in electricity transmission?","a":{"t":"FREQUENCY"},"pg":9,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}

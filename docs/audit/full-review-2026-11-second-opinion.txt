@@ -14182,3 +14182,738 @@
 62931|ac|cranial nerve X
 63045|ac|Pseudomonadota
 63053|ac|Frank-Starling mechanism
+63681|a|3
+64723|rmac|RECOMBINASE
+63329|ac|vitamin b12
+63329|ac|vitamin b-12
+63473|ac|mirna
+63484|ac|partial hydrogenation
+63605|ac|sickle cell disease
+63633|ac|c
+63681|ac|electron transport chain
+63698|ac|noncompetitive
+63711|ac|fructose 1,6-diphosphate
+63720|ac|mg2+
+63802|ac|actin filaments
+63802|ac|f-actin
+63811|ac|rrna
+63811|ac|ribosomal rna
+63893|ac|molecular oxygen
+63893|ac|oxygen gas
+63922|ac|chordates
+63978|ac|basidiomycete
+63978|ac|basidiomycetes
+64003|ac|mollusk
+64003|ac|molluscs
+64008|ac|cell fate mapping
+64008|ac|lineage tracing
+64008|ac|fate map
+64009|ac|soy bean
+64017|ac|oral opening
+64091|ac|quaternary structure
+64117|ac|quadriceps femoris
+64117|ac|quads
+64162|ac|f-actin
+64162|ac|actin filaments
+64163|ac|smooth muscle
+64167|ac|actin and myosin proteins
+64203|ac|hydrochloric
+64211|ac|thoracic diaphragm
+64252|ac|d
+64346|ac|two atp
+64346|ac|2 atp
+64369|ac|methane gas
+64378|ac|murein
+64379|ac|2
+64390|ac|drg
+64440|ac|arginine vasopressin
+64452|ac|juxtamedullary nephron
+64478|ac|arthropods
+64508|ac|nothing
+64509|ac|2n, n, n
+64517|ac|protein phosphatase
+64528|ac|phosphofructokinase-1
+64528|ac|pfk1
+64555|ac|lytic pathway
+64556|ac|3 cells
+64635|ac|t
+64656|ac|0/16
+64656|ac|none
+64667|ac|transposable elements
+64667|ac|jumping genes
+64711|ac|nine sixteenths
+64750|ac|echinoderms
+64758|ac|calcium ions
+64758|ac|ca2+
+64759|ac|cerebral ventricles
+64767|ac|c4 photosynthesis
+64767|ac|c4 pathway
+64767|ac|c4 plants
+65421|a|1 AND 3
+66041|drop|
+66141|rm|
+65929|q|["double-membrane-bound organelle","membrane-bound organelle"]
+65164|rmac|NUCLEAR LAMIN
+64774|ac|bacterial spore
+64775|ac|temperate phage
+64800|ac|none
+64801|ac|abscisic
+64819|ac|11-cis retinal
+64832|ac|arthropods
+64832|ac|arthropod
+64856|ac|zoonotic diseases
+64896|ac|plasmid vectors
+64897|ac|islets
+64906|ac|ascorbic acid
+64906|ac|C
+64930|ac|sinus node
+64947|ac|sex chromatin
+64978|ac|homologous chromosomes
+64978|ac|homologues
+64978|ac|homologous pairs
+64979|ac|alternative splicing
+64979|ac|RNA splicing
+64991|ac|association neurons
+64991|ac|connector neurons
+65009|ac|P450
+65009|ac|CYP450
+65009|ac|cytochrome p-450
+65018|ac|activation energy barrier
+65018|ac|Ea
+65027|ac|tumour suppressor
+65047|ac|45,X
+65080|ac|diving reflex
+65080|ac|mammalian dive reflex
+65080|ac|mammalian diving reflex
+65119|ac|bacterial conjugation
+65149|ac|ca2+
+65149|ac|calcium ions
+65164|ac|nuclear envelope
+65181|ac|distal enhancers
+65198|ac|hydrogen ions
+65199|ac|microglial cells
+65199|ac|microglial cell
+65210|ac|histone octamer
+65228|ac|meristem cells
+65228|ac|meristem
+65228|ac|meristems
+65240|ac|mollusks
+65240|ac|mollusc
+65240|ac|mollusk
+65312|ac|nuclear fusion
+65332|ac|pia
+65358|ac|murein
+65359|ac|calcium ions
+65399|ac|Broca's
+65430|ac|G
+65446|ac|vitreous humour
+65446|ac|vitreous
+65454|ac|A
+65465|ac|xylem tissue
+65492|ac|competitive inhibition
+65504|ac|catabolic reactions
+65505|ac|parenchyma cells
+65608|ac|vitamin b12
+65608|ac|b-12
+65639|ac|transposable elements
+65688|ac|BP
+65688|ac|arterial blood pressure
+65689|ac|RNA pol
+65689|ac|DNA-dependent RNA polymerase
+65726|ac|sex chromatin
+65743|ac|3 out of 16
+65761|ac|all four
+65761|ac|all of them
+65794|ac|one codon
+65829|ac|adrenal
+65829|ac|adrenals
+65853|ac|porphyrin ring
+65862|ac|ethanal
+65863|ac|cis configuration
+65909|ac|D-glucose
+65914|ac|nitrogenase enzyme
+65914|ac|nitrogenase complex
+65916|ac|sympatric speciation
+65986|ac|distal enhancers
+66002|ac|the photorespiratory pathway
+66002|ac|photorespiratory pathway
+66022|ac|cartilaginous fishes
+66028|ac|visual purple
+66031|ac|root system
+66040|ac|3',5'-cyclic AMP
+66121|ac|about 300
+66164|ac|hypophysis
+66175|ac|5-hydroxytryptamine
+66196|ac|CYP450
+66196|ac|P450
+66196|ac|cytochrome P450 enzymes
+66199|ac|cryogenic electron microscopy
+66236|ac|being pregnant
+66237|ac|phosphate group
+66237|ac|phosphoryl group
+66250|ac|necrotic cell death
+66251|ac|mycorrhiza
+66251|ac|mycorrhizal association
+66277|ac|aposematic coloration
+66277|ac|aposematic coloring
+66463|rm|
+66519|a|2
+67286|rm|
+67612|rm|
+67628|rm|
+67157|q|["second-mostabundant","second-most-abundant"]
+66945|q|["greenabsorbing","green-absorbing"]
+66918|q|["enzyme-atically","enzymatically"]
+67040|q|["photo-iso-mer-i-zation","photoisomerization"]
+67455|q|["highlyproductive","highly productive"]
+66287|ac|bat wing and porpoise flipper
+66308|ac|stabilising selection
+66356|ac|crossover
+66356|ac|genetic recombination
+66357|ac|sulphur
+66369|ac|egg yolk
+66402|ac|denaturing
+66403|ac|batesian mimicry
+66418|ac|pavlovian
+66419|ac|vitamin a
+66451|ac|3 out of 16
+66462|ac|endemic disease
+66469|ac|tata
+66469|ac|tata element
+66480|ac|streptococci
+66490|ac|stomates
+66498|ac|human herpesvirus 3
+66579|ac|phosphofructokinase-1
+66579|ac|pfk-1
+66579|ac|pfk1
+66618|ac|magnesium ion
+66624|ac|promoter region
+66625|ac|phosphoryl group
+66625|ac|po4
+66644|ac|roundworms
+66658|ac|carrying capacity k
+66691|ac|gastrula formation
+66699|ac|amniote egg
+66729|ac|memory b cells
+66729|ac|memory cells
+66763|ac|oaa
+66803|ac|nad plus
+66809|ac|seed leaves
+66835|ac|diploid sporophyte
+66853|ac|meristematic tissue
+66917|ac|trophic
+66923|ac|ribulose bisphosphate carboxylase
+66961|ac|aestivation
+66962|ac|north american continent
+66962|ac|n america
+66993|ac|insertion point
+67021|ac|vitamin k
+67033|ac|programmed cell death
+67045|ac|x chromosome
+67063|ac|anabolic reactions
+67069|ac|pancreatic beta cells
+67089|ac|reproductive fitness
+67089|ac|darwinian fitness
+67101|ac|hybrid infertility
+67107|ac|dna methylation
+67127|ac|nonsense codon
+67133|ac|reduced nadp
+67157|ac|lignin polymer
+67183|ac|bacilli bacteria
+67189|ac|sac fungi
+67212|ac|fe-s cluster
+67341|ac|complex v
+67341|ac|f1fo atpase
+67342|ac|thymus gland
+67359|ac|spike glycoprotein
+67427|ac|leaf
+67440|ac|phosphoryl group
+67467|ac|diastolic phase
+67467|ac|ventricular diastole
+67468|ac|c, h, o
+67501|ac|allopatric speciation
+67513|ac|actin filaments
+67513|ac|g-actin
+67553|ac|triacylglycerides
+67553|ac|tag
+67651|ac|calcium
+67651|ac|calcium ion
+67743|ac|HGT
+67743|ac|horizontal transfer
+67835|ac|BAT
+67864|ac|FDG
+67864|ac|18F-FDG
+67891|ac|silent
+72380|ac|RNA pol
+72416|ac|carbon dioxide gas
+72455|ac|mass extinction events
+72622|ac|recombination
+72622|ac|crossover
+72622|ac|genetic recombination
+72826|ac|phosphoryl group
+72923|ac|sunlight
+72929|ac|principle of independent assortment
+72929|ac|Mendel's second law
+72984|ac|vitamin A
+72990|ac|red blood corpuscles
+73014|ac|haemoglobin
+73022|ac|vitamin D
+73022|ac|vitamin D3
+73067|ac|no types
+73079|ac|oesophagus
+73091|ac|leaves
+73091|ac|modified leaves
+73097|ac|control group
+73115|ac|homozygote
+73175|ac|blood sugar
+73175|ac|blood glucose
+73198|ac|RT
+73207|ac|rRNA
+73286|ac|tympanum
+74946|rm|
+74989|q|["ileum bone","ilium bone"]
+75138|a|JELLYFISH; SEA ANEMONES; CORALS
+75245|rmac|RIBOSE
+75269|rm|
+75441|drop|
+75441|drop|
+75579|q|["Mallus ioeusis and Mallus sylvestris","Malus ioensis and Malus sylvestris"]
+73347|ac|radial symmetry
+73355|ac|shotgun sequencing
+73371|ac|oviduct
+73395|ac|sex cells
+73396|ac|phosphate ion
+73403|ac|adrenals
+73435|ac|programmed cell death
+73442|ac|X chromosome
+74686|ac|cell nucleus
+74749|ac|sunlight
+74927|ac|biological nitrogen fixation
+74962|ac|petri plate
+74998|ac|central vacuole
+75016|ac|T
+75127|ac|T
+75146|ac|Gram staining
+75180|ac|egg and sperm
+75245|ac|2-deoxyribose
+75285|ac|skeletal muscle
+75325|ac|saffron crocus
+75369|ac|primary structure
+75481|ac|NAD plus
+75529|ac|vitamin D3
+75629|rm|
+75946|a|X
+76100|a|NEMATODE; LOBSTER
+76198|a|Y
+76653|rm|
+76029|q|["biceps humoris","biceps brachii"]
+75610|q|["lysosomee","lysosomes"]
+75623|ac|c
+75623|ac|ascorbic acid
+75623|ac|vit c
+75663|ac|objective lens
+75683|ac|kingdom fungi
+75696|ac|dermacentor
+75706|ac|rat flea
+75706|ac|oriental rat flea
+75712|ac|groundnut
+75716|ac|pea plant
+75716|ac|garden pea
+75717|ac|between cells
+75717|ac|extracellular
+75717|ac|interstitium
+75793|ac|spider silk
+75858|ac|phellem
+75916|ac|leaves
+75916|ac|leaves or leaf
+75947|ac|carbs
+75966|ac|kcal
+75967|ac|leaf
+76003|ac|cuspid
+76003|ac|eyetooth
+76010|ac|liquid water
+76021|ac|gravitational force
+76046|ac|class insecta
+76076|ac|root hair cells
+76084|ac|objective and eyepiece
+76084|ac|objective lens and eyepiece
+76101|ac|open circulatory system
+76101|ac|open system
+76127|ac|parallel venation
+76127|ac|parallel veins
+76189|ac|chelicerae
+76208|ac|parenchyma cells
+76208|ac|parenchyma tissue
+76242|ac|twenty-three
+76243|ac|type o
+76243|ac|blood type o
+76251|ac|taproot system
+76251|ac|tap root system
+76268|ac|molt
+76268|ac|ecdysis
+76269|ac|beta keratin
+76283|ac|tracheids and vessels
+76310|ac|palm tree
+76354|ac|marrow
+76354|ac|red bone marrow
+76372|ac|twenty-three
+76380|ac|optic nerve
+76380|ac|optic nerves
+76381|ac|pulmonary veins
+76381|ac|pulmonary vein
+76432|ac|cone cells
+76440|ac|fruit flies
+76440|ac|drosophila melanogaster
+76500|ac|water molecules
+76528|ac|golgi complex
+76543|ac|half
+76582|ac|keystone
+76608|ac|sa node
+76608|ac|sinoatrial node
+76608|ac|sinus node
+76628|ac|ninety-two
+76709|ac|cardiovascular system
+76724|ac|half
+77104|rm|
+77174|rm|
+77794|drop|
+76756|ac|capillarity
+76776|ac|taiga and tundra
+76813|ac|salivary amylase
+76911|ac|live attenuated
+76911|ac|live virus
+76918|ac|fungi
+76918|ac|fungus
+76947|ac|chemical potential energy
+77036|ac|nucleus and membrane-bound organelles
+77036|ac|membrane-bound nucleus and organelles
+77058|ac|nitrogen gas
+77066|ac|platypus and echidna
+77083|ac|a, t, g, c
+77083|ac|a t c g
+77171|ac|chordates
+77192|ac|peat bog
+77192|ac|sphagnum bog
+77206|ac|karyotyping
+77206|ac|karyotype analysis
+77207|ac|trisomy 21
+77207|ac|three copies of chromosome 21
+77207|ac|extra copy of chromosome 21
+77271|ac|immunization
+77271|ac|inoculation
+77272|ac|variola
+77298|ac|cnidarians
+77320|ac|haemoglobin
+77320|ac|hb
+77338|ac|pentaradial symmetry
+77338|ac|pentamerous radial symmetry
+77358|ac|thermophilic
+77370|ac|negative delta g
+77370|ac|less than zero
+77370|ac|delta g is negative
+77372|ac|metacarpal bones
+77378|ac|.01%
+77399|ac|mycorrhizae
+77399|ac|mycorrhizal association
+77411|ac|prophase 1
+77411|ac|prophase i
+77419|ac|anadromous fish
+77428|ac|deuteromycetes
+77428|ac|fungi imperfecti
+77429|ac|penicillin antibiotic
+77437|ac|they declined
+77437|ac|dropped
+77461|ac|0.5
+77461|ac|one half
+77461|ac|1/2
+77480|ac|sessile leaf
+77497|ac|rod cells
+77497|ac|rod cell
+77498|ac|coniferous tree
+77508|ac|lagomorph
+77517|ac|in vivo fertilisation
+77537|ac|anurans
+77537|ac|order anura
+77552|ac|parasitic
+77553|ac|eusociality
+77555|ac|witch's hair lichen
+77555|ac|witches hair lichen
+77602|ac|membrane voltage
+77602|ac|transmembrane voltage
+77614|ac|golgi
+77614|ac|golgi body
+77614|ac|golgi complex
+77618|ac|north american beaver
+77700|ac|gallbladder and urinary bladder
+77700|ac|gall bladder and urinary bladder
+77726|ac|mutualistic
+77726|ac|mutualistic symbiosis
+77731|ac|homoeostasis
+77751|ac|leukocytes
+77752|ac|chnop
+77754|ac|cocci bacteria
+77761|ac|water vascular network
+77761|ac|ambulacral system
+77770|ac|aug codon
+77771|ac|photosynthesizing
+77778|ac|chitin exoskeleton
+77799|ac|cephalopod
+77799|ac|class cephalopoda
+77838|ac|bile salts
+77874|ac|echinoderms
+77917|ac|k
+77917|ac|carrying capacity k
+77924|ac|dna helicase
+77926|ac|ammonification
+77927|ac|c and u
+77941|ac|0.23
+77954|ac|peristaltic wave
+77954|ac|peristaltic contractions
+77957|ac|0.84
+77976|ac|myosin filaments
+77980|ac|secretion by exocytosis
+78005|a|AUXIN
+78126|rmac|AMPHISBAENIDS
+78178|a|Y
+78179|a|ACTINOMYCETES, CHILOPODA, ISOPODA
+78646|rm|
+78025|ac|alpha helices and beta sheets
+78025|ac|helix and sheet
+78031|ac|deuteromycetes
+78031|ac|fungi imperfecti
+78059|ac|two-winged
+78083|ac|chondrichthyans
+78083|ac|cartilaginous fish
+78088|ac|baleen and toothed
+78088|ac|mysticetes and odontocetes
+78106|ac|KI
+78106|ac|potassium iodide pills
+78109|ac|pupae
+78111|ac|thrombocytes
+78122|ac|3/4
+78122|ac|0.75
+78138|ac|virgin birth
+78159|ac|scaly anteater
+78184|ac|wingless
+78191|ac|coleoids
+78256|ac|abiotic factors
+78423|ac|voice box
+78551|ac|milk sugar
+78574|ac|lateral line system
+78614|ac|batrachochytrium dendrobatidis
+78614|ac|bd
+78654|ac|allometry
+78732|ac|thigmonasty
+78775|ac|carrageenan gum
+78872|ac|a single origin
+78883|ac|pyruvic acid
+78897|ac|aqueous humour
+78912|ac|1/2
+78912|ac|0.5
+78922|ac|haploid gametophyte
+78923|ac|none
+78927|ac|hardy-weinberg equilibrium
+78951|ac|meiosis I anaphase
+78951|ac|meiosis 1 anaphase 1
+78967|ac|vitamin b1
+78967|ac|thiamin
+78975|ac|gluconeogenic pathway
+78976|ac|pleiotropic effect
+78987|ac|marrow
+79000|ac|pancreatic lipase
+79009|ac|h bonds
+78797|ac|cocci, bacilli, spirilla
+78846|ac|adrenaline
+78846|ac|epi
+79367|q|["Mutliple Choice ",""]
+79368|q|["C6H12O2","C6H12O6"]
+79773|drop|
+79023|ac|camelina sativa
+79023|ac|false flax
+79025|ac|a
+79051|ac|fruit fly
+79051|ac|drosophila
+79131|ac|decrease
+79131|ac|it will decrease
+79158|ac|3000, 2000, 1500, 1000
+79165|ac|n fixation
+79168|ac|u
+79180|ac|varicella
+79184|ac|mutualistic
+79200|ac|thermal energy
+79200|ac|heat energy
+79223|ac|chordates
+79257|ac|75%
+79270|ac|secondary structure
+79314|ac|1 1/4
+79343|ac|medusae
+79398|ac|archaea and eukaryotes
+79406|ac|endosymbiont theory
+79406|ac|endosymbiotic hypothesis
+79410|ac|extinct birds
+79427|ac|haemoglobin
+79427|ac|hb
+79457|ac|circle
+79457|ac|ring
+79457|ac|circular dna
+79499|ac|digitalis
+79510|ac|n
+79510|ac|1n
+79511|ac|50% black, 50% white
+79511|ac|50% white and 50% black
+79511|ac|1:1
+79614|ac|0.5
+79614|ac|1/2
+79648|ac|light
+79648|ac|sun
+79648|ac|light energy
+79661|ac|mesophyll tissue
+79661|ac|mesophyll layer
+79677|ac|epithelial, connective, muscle, nervous
+79677|ac|epithelial, connective, muscular, nervous
+79677|ac|epithelial tissue, connective tissue, muscle tissue, nervous tissue
+79688|ac|h+
+79688|ac|hydrogen ions
+79701|ac|chondrichthyes
+79701|ac|cartilagenous fish
+79712|ac|vaquita porpoise
+79712|ac|gulf of california porpoise
+79764|ac|nitrogen gas
+79764|ac|dinitrogen
+79782|ac|echinoderms
+79801|ac|anopheles mosquito
+79801|ac|female anopheles mosquito
+79806|ac|flowering plants
+79894|ac|oxygen and water vapor
+79898|ac|dna pol
+79898|ac|dna-dependent dna polymerase
+79916|ac|molecular oxygen
+79947|ac|bioluminescent organisms
+79965|ac|buffering systems
+79969|ac|myelin sheath
+79979|ac|imperfect fungi
+79979|ac|deuteromycetes
+79992|ac|keystone predator
+80003|ac|understorey
+80011|ac|cytoplasmic membrane
+80027|ac|virginia opossum
+80027|ac|possum
+80034|ac|heterotrophic
+80045|q|["aquatic vertebrae","aquatic vertebrates"]
+80093|rm|
+80188|rmac|DIGESTION
+80266|rm|
+80572|rm|
+80644|rmac|VEGETABLE OIL, COOKING OIL
+81052|q|["Ethylene and cytokines","Ethylene and cytokinins"]
+81170|a|1, 2, AND 4
+80527|rm|
+80051|ac|saprotrophic
+80051|ac|saprobic
+80079|ac|invasive exotic species
+80087|ac|membrane-bound organelles
+80104|ac|varicosities
+80104|ac|varicosity
+80171|ac|animals, plants, fungi, protists
+80188|ac|cellular respiration
+80190|ac|dioxygen
+80193|ac|cell nucleus
+80212|ac|chl b
+80217|ac|hay fever
+80217|ac|allergic rhinitis
+80239|ac|muscular system
+80239|ac|muscle tissue
+80267|ac|autofluorescence
+80267|ac|chlorophyll fluorescence
+80271|ac|pyruvate ion
+80290|ac|bacterial cell wall
+80332|ac|convergence
+80389|ac|sperm and egg
+80389|ac|ova and sperm
+80389|ac|egg and sperm
+80421|ac|frontal lobe, parietal lobe, temporal lobe, occipital lobe
+80446|ac|5' cau 3'
+80446|ac|5'-cau-3'
+80486|ac|gross primary productivity
+80516|ac|dynamic equilibrium
+80521|ac|actin filaments, intermediate filaments, microtubules
+80559|ac|sphincter muscle
+80564|ac|zygomatic bone
+80564|ac|zygoma
+80626|ac|maize
+80626|ac|zea mays
+80629|ac|chordates
+80644|ac|methane
+80644|ac|landfill gas
+80644|ac|biomethane
+80657|ac|c4
+80657|ac|c-4 plants
+80664|ac|400x
+80669|ac|pineal body
+80692|ac|hemolysis
+80692|ac|bursting
+80692|ac|cytolysis
+80706|ac|canis lupus familiaris
+80706|ac|canis familiaris
+80726|ac|marsupials
+80726|ac|marsupial
+80743|ac|mammals
+80743|ac|mammal
+80743|ac|class mammalia
+80755|ac|virion
+80755|ac|viral particles
+80789|ac|echinoderms
+80789|ac|phylum echinodermata
+80789|ac|echinoderm
+80797|ac|myelin sheath
+80799|ac|apis mellifera
+80809|ac|monocotyledonous plants
+80817|ac|stoma
+80817|ac|stomates
+80817|ac|stomatal pores
+80837|ac|partial dominance
+80853|ac|hydroponic culture
+80859|ac|two cotyledons
+80868|ac|cnidarians
+80868|ac|cnidarian
+80875|ac|stomatal guard cells
+80920|ac|tissue fluid
+80920|ac|intercellular fluid
+80921|ac|apical meristems
+80921|ac|apical meristem
+80945|ac|pioneers
+80945|ac|pioneer community
+80952|ac|d-ribose
+80962|ac|poriferans
+80970|ac|suprarenal glands
+80976|ac|calvin cycle
+80976|ac|dark reactions
+81010|ac|chloroplast stroma
+81038|ac|calvin-benson cycle
+81038|ac|calvin benson cycle
+81038|ac|c3 cycle
+81049|ac|pairing 2
+81051|ac|acclimatisation
+81052|ac|plant kingdom
+81052|ac|plantae
+81086|ac|bacteria, archaea, eukaryotes
+81086|ac|archaea, bacteria, eukaryotes
+81094|ac|c=o
+81097|ac|catalytic rna
+81105|ac|water channels
+81106|ac|sympathetic nervous system
+81106|ac|sympathetic division
+81106|ac|sns
+81133|ac|varicella
+81139|ac|filter feeding
+81146|ac|d. melanogaster
+81151|ac|none
+81151|ac|no bones
+81169|ac|thyroid gland
+81189|ac|ameba
+81193|ac|population bottleneck
+81193|ac|genetic bottleneck
+81224|ac|flatworms
+81227|ac|neuroglial cells
+81251|ac|haploid spores
+80572|rj|10:1

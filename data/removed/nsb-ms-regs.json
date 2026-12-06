@@ -1,12 +1,14 @@
 [
 {"rl": "Set 4 · Round 1", "r": 1, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round1.pdf","q":[
+{"i":76653,"s":"bio","f":"SA","qt":"tossup","n":8,"q":"In a symbiotic relationship, what is the minimum number of organisms that benefits from the relationship?","a":{"t":"0"},"pg":4,"x":"In every symbiotic relationship (mutualism, commensalism, parasitism) at least one partner benefits"},
 {"i":125588,"qt":"bonus","n":15,"s":"math","f":"SA","q":"Providing your answer as a decimal to the nearest tenth, evaluate x x 5 3 6 − + for x = 6.","a":{"t":"1.3"},"x":"Unreadable after conversion"}
 ]},
 {"rl": "Set 5 · Round 1", "r": 1, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round1.pdf","q":[
 {"i":77479,"s":"energy","f":"SA","qt":"bonus","n":14,"q":"Which U.S. state will have the first wave-power farm?","a":{"t":"OREGON"},"pg":7,"x":"Not science (place-name geography or minor history)"}
 ]},
 {"rl": "Set 9 · Round 1", "r": 1, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-9/RegionalMS_1.pdf","q":[
-{"i":80568,"s":"energy","f":"SA","qt":"tossup","n":18,"q":"To the nearest ten percent, what portion of the electricity produced in the United States is generated through nuclear power?","a":{"t":"20"},"pg":9,"x":"Dated: the answer has changed or may change"}
+{"i":80568,"s":"energy","f":"SA","qt":"tossup","n":18,"q":"To the nearest ten percent, what portion of the electricity produced in the United States is generated through nuclear power?","a":{"t":"20"},"pg":9,"x":"Dated: the answer has changed or may change"},
+{"i":80572,"s":"bio","f":"SA","qt":"tossup","n":20,"q":"Healthy humans have many bacteria living on or in them. To the nearest whole numbers, what is the ratio of human to bacterial cells in most humans?","a":{"t":"1 HUMAN CELL TO 10 BACTERIAL CELLS","ac":["1:10"]},"pg":10,"x":"The 2016 estimate puts the ratio near 1:1, not 1:10."}
 ]},
 {"rl": "Set 10 · Round 2", "r": 2, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-10/2A_MS_Reg_2016.pdf","q":[
 {"i":81360,"s":"energy","f":"MC","qt":"tossup","n":18,"q":"How many states in the US mined coal in 2013?","a":{"t":"25","l":"X"},"c":{"W":"10","X":"25","Y":"48","Z":"50"},"pg":9,"x":"Dated: the answer has changed or may change"}
@@ -23,6 +25,9 @@
 {"rl": "Set 9 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-9/RegionalMS_3A.pdf","q":[
 {"i":80627,"s":"energy","f":"MC","qt":"bonus","n":3,"q":"Which of the following is closest to the percentage of electricity produced in the US using renewable energy sources?","a":{"t":"10%","l":"Z"},"c":{"W":"80%","X":"50%","Y":"30%","Z":"10%"},"pg":2,"x":"Dated: the answer has changed or may change"}
 ]},
+{"rl": "Set 2 · Round 4", "r": 4, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-2/sample_questions_r4.pdf","q":[
+{"i":75629,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"What is the common botanical term for the response a cell or plant has towards or away from a stimulus?","a":{"t":"TAXIS"},"pg":1,"x":"The botanical term for a plant's growth response toward or away from a stimulus is tropism; taxis is for motile organisms"}
+]},
 {"rl": "Set 8 · Round 4", "r": 4, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-4-A.pdf","q":[
 {"i":79920,"s":"energy","f":"SA","qt":"bonus","n":8,"q":"Of the approximately 12% of U.S. electricity production that comes from renewable resources, which source makes up 50-60% of this production?","a":{"t":"HYDROPOWER"},"pg":4,"x":"Not science (trivia)"}
 ]},
@@ -34,6 +39,9 @@
 ]},
 {"rl": "Set 9 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-9/RegionalMS_5A.pdf","q":[
 {"i":80720,"s":"energy","f":"MC","qt":"tossup","n":8,"q":"Approximately what percent of global energy production currently comes from renewable sources?","a":{"t":"16%","l":"Y"},"c":{"W":"1%","X":"5%","Y":"16%","Z":"20%"},"pg":4,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Set 1 · Round 6", "r": 6, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round06.pdf","q":[
+{"i":74946,"s":"bio","f":"SA","qt":"bonus","n":16,"q":"Name all of the following 4 plants that have male and female flowers on the same plant: apple tree; tomato; maple tree; pumpkin","a":{"t":"ALL"},"pg":8,"x":"Apple and tomato have perfect flowers, so \"all\" is wrong and no single clear answer remains"}
 ]},
 {"rl": "Set 8 · Round 6", "r": 6, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-6-A.pdf","q":[
 {"i":80025,"s":"energy","f":"SA","qt":"bonus","n":17,"q":"To date, most of the shale gas production has taken place in which U.S. state?","a":{"t":"TEXAS"},"pg":9,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
@@ -54,11 +62,17 @@
 {"rl": "Set 5 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round8.pdf","q":[
 {"i":77821,"s":"phys","f":"SA","qt":"bonus","n":16,"q":"In a second-class lever, where is the fulcrum located: 1) between the input and the output forces; 2) closer to the output force than the input force; or 3) closer to the input force than the output force?","a":{"t":"CLOSER TO THE OUTPUT FORCE THAN THE INPUT FORCE","ac":["2"]},"pg":8,"x":"The answer is an explanation, not a short answer"}
 ]},
+{"rl": "Set 8 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-8-A.pdf","q":[
+{"i":80093,"s":"bio","f":"MC","qt":"bonus","n":5,"q":"Which of the following would be an example of a mycorrhizal symbiosis?","a":{"t":"The bacterium Rhizobium infecting the roots of a peanut plant","l":"X"},"c":{"W":"A parasitic wasp laying eggs on a caterpillar","X":"The bacterium Rhizobium infecting the roots of a peanut plant","Y":"Ants living in Acacia thorns and protecting the host plant","Z":"Ants that harvest honeydew from aphids feeding on plants"},"pg":3,"x":"No choice is mycorrhizal; Rhizobium nodules are bacterial, not fungal root symbiosis."}
+]},
 {"rl": "Set 11 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-set-11/MS_9A.pdf","q":[
 {"i":82426,"s":"energy","f":"MC","qt":"bonus","n":7,"q":"According to the US Energy Information Administration, in cents per kilowatt-hour, which of the following is closest to the average cost of electricity for an American household in 2014?","a":{"t":"12","l":"Y"},"c":{"W":"2","X":"6","Y":"12","Z":"16"},"pg":4,"x":"Dated: the answer has changed or may change"}
 ]},
 {"rl": "Set 4 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round9.pdf","q":[
 {"i":77031,"s":"phys","f":"SA","qt":"tossup","n":5,"q":"Why do most rocks sink in water?","a":{"t":"THEY ARE DENSER THAN THE WATER","ac":["THEY WEIGH MORE THAN THE WATER THEY DISPLACE"]},"pg":3,"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Set 6 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-6/Round9.pdf","q":[
+{"i":78646,"s":"bio","f":"MC","qt":"bonus","n":23,"q":"Of the following, which is NOT considered a type of vascular tissue in plants?","a":{"t":"Sclerenchyma","l":"W"},"c":{"W":"Sclerenchyma","X":"Parenchyma","Y":"Xylem","Z":"Phloem"},"pg":12,"x":"Both sclerenchyma and parenchyma are ground tissues, not vascular tissue"}
 ]},
 {"rl": "Set 7 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-7/MS_Round-9.pdf","q":[
 {"i":79441,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"How will the rate of movement of wind-driven sea ice with an uneven surface compare to the rate of movement of wind-driven sea ice with an even surface?","a":{"t":"SEA ICE WITH AN UNEVEN SURFACE WILL MOVE FASTER"},"pg":3,"x":"The answer is an explanation, not a short answer"}
@@ -68,6 +82,9 @@
 ]},
 {"rl": "Set 3 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-10C-MS.pdf","q":[
 {"i":123514,"qt":"bonus","n":13,"s":"math","f":"SA","q":"Express the following radical in its simplest radical form: -2√(80 a^2 b^4 c^3)","a":{"t":"-8ab^2 c√(5c)"},"x":"Also asked in NSB Regs, where it is played (question 73618)"}
+]},
+{"rl": "Set 4 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round10.pdf","q":[
+{"i":77104,"s":"bio","f":"SA","qt":"tossup","n":17,"q":"The dinosaur known as a Brontosaurus since 1879 is correctly referred to by what name?","a":{"t":"APATOSAURUS"},"pg":9,"x":"Brontosaurus was restored as a valid genus in 2015, so the key is out of date."}
 ]},
 {"rl": "Set 9 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-9/RegionalMS_10A.pdf","q":[
 {"i":80963,"s":"energy","f":"SA","qt":"tossup","n":19,"q":"As of 2020, what state generated the most solar power in the United States?","a":{"t":"CALIFORNIA"},"pg":10,"x":"Dated: the answer has changed or may change"}
@@ -88,8 +105,15 @@
 {"i":125585,"qt":"tossup","n":11,"s":"math","f":"SA","q":"Remove all negative exponents and simplify the following expression: x z y x 4 4 4 3 0 −","a":{"t":"3"},"x":"Unreadable after conversion"},
 {"i":123515,"qt":"tossup","n":21,"s":"math","f":"SA","q":"Order the following 4 terms from largest to smallest: 1) 10^(11 × 12 × 13) 2) 11^(10 × 12 × 13) 3) 12^(10 × 11 × 13) 4) 13^(10 × 11 × 12)","a":{"t":"1,2,3,4"},"x":"Also asked in WSBT, where it is played (question 30967)"}
 ]},
+{"rl": "Set 4 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round12.pdf","q":[
+{"i":77174,"s":"bio","f":"SA","qt":"bonus","n":3,"q":"Kohlrabi, asparagus, cauliflower, and broccoli are all edible examples of which part of the plant?","a":{"t":"STEM"},"pg":2,"x":"Cauliflower and broccoli are flower clusters while kohlrabi and asparagus are stems, so there is no single plant part."}
+]},
+{"rl": "Set 8 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-12-A.pdf","q":[
+{"i":80266,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Which of the following species thrives in a mangrove?","a":{"t":"Alligators","l":"Z"},"c":{"W":"Blue crabs","X":"Sea turtles","Y":"Sea horses","Z":"Alligators"},"pg":1,"x":"Seahorses (and blue crabs) also live in mangroves, so more than one choice is correct."}
+]},
 {"rl": "Set 1 · Round 13", "r": 13, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round13.pdf","q":[
 {"i":125572,"qt":"tossup","n":12,"s":"math","f":"SA","q":"Express the following radical in simplified form for all positive values of x: 16 2 x","a":{"t":""},"x":"Unreadable after conversion"},
+{"i":75269,"s":"bio","f":"MC","qt":"tossup","n":14,"q":"Which of the following animals are believed to be the closest living relatives to the dinosaurs:","a":{"t":"crocodiles","l":"Z"},"c":{"W":"salamanders","X":"snakes","Y":"ostriches","Z":"crocodiles"},"pg":7,"x":"Birds are living dinosaurs, so ostriches are the closest living relatives"},
 {"i":125573,"qt":"tossup","n":23,"s":"math","f":"SA","q":"Multiply the following 2 radicals, giving your answer as a whole number: (5 4)(5 2)","a":{"t":"40"},"x":"Unreadable after conversion"}
 ]},
 {"rl": "Set 3 · Round 13", "r": 13, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-13C-MS.pdf","q":[
@@ -125,6 +149,9 @@
 ]},
 {"rl": "Set 4 · Round 17", "r": 17, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round17.pdf","q":[
 {"i":125596,"qt":"bonus","n":20,"s":"math","f":"SA","q":"Find the reference angle to angle A =","a":{"t":""},"x":"Unreadable after conversion"}
+]},
+{"rl": "Set 8 · Round 17", "r": 17, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-17-A.pdf","q":[
+{"i":80527,"s":"bio","f":"MC","qt":"tossup","n":19,"q":"Which of the following is the difference between a viroid and a virus?","a":{"t":"Viroids do not contain a protein coat; viruses do","l":"W"},"c":{"W":"Viroids do not contain a protein coat; viruses do","X":"Viroids only contain RNA; viruses also contain protein","Y":"Viroids only contain DNA; viruses also contain protein","Z":"Viroids contain DNA; viruses do not"},"pg":10,"x":"Both W and X are true: viroids are naked RNA with no protein coat."}
 ]},
 {"rl": "Set 1 · Round 18", "r": 18, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round18.pdf","q":[
 {"i":125578,"qt":"tossup","n":25,"s":"phys","f":"SA","q":"If the half-life of a given isotope is 7 days, what fraction of the original isotope will be left after 14 days?","a":{"t":""},"x":"No answer in the packet"}
