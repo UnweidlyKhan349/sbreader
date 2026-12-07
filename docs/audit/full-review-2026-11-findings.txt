@@ -51687,3 +51687,2098 @@
 67737|alt|magnons
 67761|alt|strong force ;; strong nuclear force ;; strong interaction
 67799|alt|meissner ;; meissner-ochsenfeld effect
+72496|a|SECOND LAW OF THERMODYNAMICS|the ALSO ACCEPTED entry Newton's law of cooling is a different law (rate of cooling), not the one that says heat flows from hot to cold
+72803|a|59/7|the ALSO ACCEPTED entry 83/7 is wrong: 24/7 + 5 = 59/7
+67822|not|39 ;; 3900
+67829|alt|phonons
+67834|alt|2.0 x 10^8 ;; 2e8 ;; 2.0e8
+67844|not|4.4 ;; 4.9
+67856|not|2450 ;; 24.5
+67867|alt|water and iron ;; iron and water ;; 1 and 2
+67868|alt|moving charge and current-carrying wire ;; 2 and 3
+67876|alt|0 ;; none
+67876|not|1 ;; -1
+67889|alt|gauss law ;; gauss's law ;; gauss
+67890|not|260 ;; 300
+67913|alt|32:1 ;; 32 to 1
+67913|not|8 ;; 18
+72401|alt|zero
+72408|alt|1, 3 ;; -1/2 and 1/2
+72408|not|1 only ;; 1, 2
+72468|not|reflection ;; diffraction
+72469|not|33 ;; 17
+72490|alt|N ;; newtons ;; kg m/s^2
+72491|not|3 ;; 300
+72496|alt|second law ;; 2nd law of thermodynamics ;; the second law of thermodynamics
+72496|not|first law of thermodynamics ;; zeroth law of thermodynamics
+72510|not|evaporation ;; condensation
+72529|alt|infrared, ultraviolet, gamma
+72529|not|1, 2, 3 ;; 2, 3, 1
+72539|not|neutron
+72540|alt|zero ;; 0 m/s^2
+72572|alt|zero ;; 0 cm
+72591|alt|v over 4 ;; v/4
+72591|not|v/3 ;; v/2
+72602|not|2 ;; 0.71
+72616|alt|mass and volume ;; 1, 2
+72616|not|mass, volume, and density
+72664|alt|3 x 10^2 ;; 3e2
+72664|not|3 ;; 30
+72686|not|centripetal force ;; normal force
+72710|alt|transverse wave
+72710|not|longitudinal
+72733|alt|radio, infrared, gamma
+72733|not|3, 1, 2
+72740|not|4 ;; 1/2
+72741|not|60 ;; 0.4
+72749|not|1, 3, 2 ;; 1, 2, 3
+72759|alt|32.5 kcal
+72759|not|32500 ;; 65
+72769|alt|light ;; 1
+72769|not|1 and 3 ;; 2 only
+72776|alt|GTR ;; einstein's general theory of relativity
+72776|not|special relativity ;; special theory of relativity
+72787|alt|water and methanol ;; 1, 3
+72787|not|1 and 2 ;; 2 only
+72790|alt|He
+72790|not|neon ;; hydrogen
+72795|alt|15 A ;; 15 amps
+72795|not|240 ;; 100
+72796|alt|4,900 ;; 4900 J ;; 4.9 x 10^3
+72796|not|490 ;; 2450
+72803|alt|8.43 ;; 8 3/7 ;; 8.4
+72803|not|11.86 ;; 24/7
+72816|alt|sterile neutrino ;; sterile
+72816|not|electron neutrinos ;; tau neutrinos
+72821|alt|10 m ;; 10 meters ;; 10.3
+72821|not|1 ;; 760
+72828|alt|change in momentum
+72828|not|momentum ;; work
+72832|alt|insulators ;; insulating material
+72832|not|conductor ;; semiconductor
+72846|alt|0.01 ;; 0 degrees celsius
+72846|not|100 ;; -273
+72847|alt|hoop, solid cylinder, solid sphere ;; hoop, cylinder, sphere
+72847|not|3, 2, 1 ;; 2, 1, 3
+72860|alt|-123 C ;; -123 degrees celsius
+72860|not|150 ;; -146
+72873|alt|antiferromagnetic ;; antiferromagnet
+72873|not|ferromagnetism ;; paramagnetism
+72879|not|isothermal ;; isobaric
+72889|alt|V ;; volts
+72889|not|ampere ;; joule
+72906|alt|zero ;; 0 joules
+72917|alt|60 W ;; 60 watts
+72936|not|5.7 ;; 11
+72959|alt|3x ;; three ;; 3 times
+72959|not|2 ;; 4
+72962|alt|0.5 ;; +1/2 ;; one half
+72962|not|1 ;; 3/2
+72963|alt|planck law ;; planck's radiation law ;; planck distribution
+72963|not|wien's law ;; stefan-boltzmann law
+72966|alt|centripetal force
+72966|not|centrifugal ;; normal
+72967|alt|charles's law ;; charles ;; 2
+72967|not|1 only ;; 1 and 3
+72973|alt|-273 ;; negative 273 ;; -273 C
+72973|not|273 ;; -223
+72981|alt|7 m/s
+72981|not|49 ;; 5
+72988|alt|2.5 m/s ;; 2.5 meters per second
+72988|not|10 ;; 3.5
+72993|alt|0 J ;; zero
+73002|alt|gamma radiation ;; gamma ray
+73002|not|x-ray ;; ultraviolet
+73006|alt|12 m/s
+73006|not|120 ;; 4
+73013|alt|strong interaction ;; strong ;; strong force
+73013|not|weak force ;; electromagnetic
+73017|alt|copper, ice, liquid water
+73024|alt|20 times ;; 20x
+73024|not|10 ;; 40
+73028|alt|zero ;; 0 N
+73028|not|300 ;; 150
+73034|alt|7 x 10^2 ;; 7e2
+73034|not|70 ;; 7000
+73036|alt|quark
+73036|not|leptons ;; gluons
+73042|alt|thermal conduction
+73042|not|convection ;; radiation
+73043|alt|2 ;; weight is nearly zero
+73043|not|1 only ;; 2 and 3
+73047|alt|two ;; 2 neutrons
+73051|alt|wave interference
+73051|not|diffraction ;; resonance
+73052|alt|x-rays ;; x ray ;; xrays
+73052|not|gamma ;; ultraviolet
+73058|not|linear momentum ;; momentum
+73068|alt|electric dipole
+73068|not|monopole ;; quadrupole
+73072|alt|photovoltaic cell ;; solar cell ;; photovoltaics
+73072|not|thermoelectric
+73075|not|frequency ;; wavelength
+73086|alt|electric and magnetic fields ;; 1, 2
+73086|not|3 ;; 1 and 3
+73087|alt|proton and neutron ;; protons and neutrons
+73087|not|electrons
+73106|not|0.2 ;; 96
+73107|alt|mercury ;; 1
+73107|not|1 and 3 ;; 3 only
+73112|alt|meson
+73121|alt|30 degrees
+73121|not|60 ;; 15
+73127|alt|direct sunlight ;; 2
+73127|not|1 ;; 1 and 3
+73140|alt|30 m/s ;; 30 meters per second
+73140|not|3 ;; 108
+73141|alt|75 percent
+73141|not|1/4 ;; 25%
+73148|alt|4 ohms
+73148|not|1.33 ;; 2
+73149|alt|convex lens
+73149|not|concave ;; plano-concave
+73153|alt|atomic mass number ;; nucleon count
+73153|not|atomic number ;; atomic mass
+73161|alt|alpha emission
+73161|not|beta ;; gamma
+73169|not|speed ;; acceleration
+73174|alt|four
+73174|not|2 ;; 8
+73179|alt|160 C ;; 160 degrees
+73179|not|320 ;; 80
+73184|alt|24 V ;; 24 volts
+73184|not|1.5 ;; 10
+73189|alt|electrical power ;; electric power
+73189|not|energy ;; work
+73190|alt|electromagnetism ;; electromagnetic force
+73190|not|gravity ;; normal force
+73202|alt|2 rev/s^2 ;; 1.9
+73202|not|12 ;; 1
+73209|alt|150 N
+73209|not|4500 ;; 15
+73215|alt|step-down transformer ;; pole transformer
+73215|not|capacitor ;; inductor
+73216|alt|light waves ;; light ;; 2
+73216|not|1 and 2 ;; 3 only
+73220|not|enthalpy ;; free energy
+73230|alt|state of matter and density ;; 1, 3
+73230|not|1 only ;; 2 and 3
+73231|not|0.3 ;; 1.67
+73235|not|red ;; cyan
+73243|not|1.0 ;; 0.05
+73262|alt|1, 2
+73262|not|1, 2, 3 ;; 2 and 3
+73269|alt|radiant energy ;; thermal radiation
+73269|not|thermal energy ;; kinetic energy
+73289|alt|250 nm ;; half a wavelength
+73289|not|500 ;; 125
+73290|alt|3 ;; velocity is changing
+73290|not|1 ;; 2 and 3
+73299|alt|static friction
+73300|alt|x-rays, visible light, radio waves ;; x-ray, visible, radio
+73300|not|2, 3, 1 ;; 3, 1, 2
+73306|alt|3 Hz ;; 3 hertz
+73306|not|437 ;; 877
+73312|alt|thermal radiation ;; radiant
+73312|not|convection ;; conduction
+73313|alt|10 m/s
+73313|not|14 ;; 2
+73322|alt|490 m ;; 490 meters
+73322|not|980 ;; 98
+73335|alt|60 m
+73335|not|120 ;; 6
+73343|alt|buoyancy ;; upthrust
+73344|alt|alternating ;; AC
+73344|not|direct current ;; DC
+73354|not|diffraction ;; reflection
+73366|alt|300 m/s
+73366|not|0.75 ;; 35
+73367|alt|5 Hz ;; 5 hertz
+73367|not|10 ;; 2.5
+73372|alt|antielectron ;; e+
+73372|not|antiproton ;; electron
+73377|alt|fusion
+73377|not|freezing ;; vaporization
+73378|alt|9.8 N ;; 9.8 newtons
+73378|not|1 ;; 980
+73392|alt|125000 ;; 1.25 x 10^5 ;; 125000 Pa
+73392|not|12500 ;; 1,250,000
+73404|alt|electrons
+73404|not|proton ;; neutron
+73410|alt|convection currents ;; natural convection
+73410|not|conduction ;; radiation
+73427|alt|22.5 m
+73427|not|45 ;; 11.25
+73433|alt|potential energy ;; PE
+73444|alt|semiconductors
+73444|not|conductor ;; insulator
+73445|alt|1, 3 ;; mass increases and volume decreases
+73445|not|1 only ;; 3 only
+73447|alt|Ar-36 ;; argon-36
+73447|not|chlorine ;; sulfur
+73458|alt|50 m
+73458|not|70 ;; 10
+73459|alt|two
+73459|not|1 ;; 4
+73466|alt|4,900 Pa ;; 4.9 x 10^3
+73466|not|490 ;; 49000
+73472|alt|18 J
+73472|not|6 ;; 24
+73481|alt|work done
+73481|not|power ;; impulse
+73482|alt|1.13 ;; 1.1333
+73482|not|15/17 ;; 1
+73501|alt|51 J
+73501|not|5.7 ;; 20
+73502|alt|none ;; zero ;; 0
+73502|not|1 only ;; 1 and 2
+73513|alt|30 C ;; 30 degrees celsius
+73513|not|54 ;; 18
+73518|not|refraction ;; reflection
+73521|alt|strong interaction ;; strong force
+73521|not|weak ;; electromagnetic
+73528|alt|120 kg m/s ;; 120 N s
+73528|not|7.5 ;; 34
+73535|alt|uranium 234 ;; U234
+73535|not|thorium-234 ;; uranium-238
+73537|alt|noncrystalline ;; amorphous solid
+73537|not|crystalline ;; polycrystalline
+73538|alt|90 V
+73538|not|40 ;; 120
+73611|alt|anti-hydrogen
+73611|not|antiproton ;; positron
+74699|alt|50 m
+74699|not|250 ;; 150
+74704|alt|metre ;; m
+74704|not|kilometer ;; centimeter
+74705|alt|mach and knots ;; knots and mach
+74705|not|newton ;; all
+74726|not|mass ;; density
+74734|alt|potential energy ;; PE
+74734|not|kinetic ;; chemical
+74735|alt|gravitation ;; gravitational force
+74735|not|electromagnetic ;; strong
+74743|alt|MA
+74743|not|efficiency ;; ideal mechanical advantage
+74747|alt|0 K ;; 0 kelvin
+74747|not|-273 ;; 273
+74762|not|black ;; white
+74789|alt|lever and ramp ;; ramp and lever ;; lever, inclined plane
+74789|not|bicycle ;; all
+74798|alt|15 min ;; 15 minutes
+74798|not|0.25 ;; 60
+74815|alt|27 degrees
+74815|not|63 ;; 54
+74824|not|density ;; elasticity
+74825|alt|1.0 ;; one
+74825|not|1000 ;; 0
+74830|alt|all of them ;; all three ;; length, mass, and density
+74830|not|length and mass ;; none
+74834|alt|-273 ;; negative 273 ;; minus 273
+74834|not|273 ;; -460
+74838|not|screw ;; lever
+74839|alt|4 times ;; four
+74839|not|16 ;; 8
+74844|alt|newtons ;; N
+74844|not|kilogram ;; pound
+74849|alt|.2 ;; 0.2 km/h/s
+74849|not|12 ;; 0.0
+74868|alt|centripetal force
+74868|not|centrifugal ;; gravity
+74869|alt|gravity, electromagnetic, strong, weak ;; gravitational, electromagnetic, strong nuclear, weak nuclear
+74877|not|0.17 ;; 20
+74886|alt|newton's first law ;; 1st law
+74886|not|second law ;; third law
+74887|alt|50 kg m/s ;; 50 N s
+74887|not|0.5 ;; 5000
+74891|alt|cd
+74891|not|lumen ;; lux
+74915|alt|secondary colors
+74915|not|primary ;; tertiary
+74922|alt|transistors
+74922|not|diode ;; capacitor
+74933|alt|celsius ;; degrees celsius
+74933|not|kilogram ;; mole
+74957|alt|5 m/s^2 ;; 5 m/s2
+74957|not|0.2 ;; 200000
+74965|alt|1.70
+74965|not|0.6 ;; 17
+75018|a|RADIO WAVES; X-RAYS; VISIBLE LIGHT|cathode rays are streams of electrons, not electromagnetic radiation, so not ALL
+75018|alt|all except cathode rays ;; radio waves, x-rays, and visible light
+75018|not|all ;; radio waves, x-rays, cathode rays, visible light
+74973|alt|250000 ;; 2.5 x 10^5
+74973|not|25000 ;; 2,500,000
+75001|alt|67% ;; 67 percent
+75001|not|150 ;; 33
+75006|not|v ;; e
+75017|alt|plane polarized ;; linearly polarized
+75017|not|unpolarized ;; circularly polarized
+75037|alt|40 N
+75037|not|60 ;; 500
+75038|alt|10 km/h
+75038|not|12.7 ;; 14
+75057|alt|5000 ;; 5 x 10^3
+75057|not|5 ;; 500
+75058|alt|80% ;; 80 percent
+75058|not|125 ;; 20
+75075|alt|3 times ;; triple ;; three
+75075|not|1 ;; 9
+75103|alt|photons
+75103|not|gluon ;; electron
+75104|alt|5e-4 ;; 1/2000 ;; 0.0005 seconds
+75104|not|2000 ;; 0.005
+75121|alt|charge and average speed
+75121|not|acceleration ;; all
+75149|alt|18 ;; 18 ohm
+75149|not|4.5 ;; 0.056
+75155|alt|frequency modulated
+75155|not|amplitude modulation ;; AM
+75191|not|red ;; purple
+75192|alt|0.1 m ;; 0.1 meters ;; 1/10
+75192|not|0.01 ;; 10
+75198|alt|all of them ;; all four
+75198|not|solid, liquid, and gas
+75199|not|5430 ;; 0.543
+75200|alt|140 N
+75200|not|35 ;; 0
+75210|alt|20 m/s ;; 20
+75210|not|40 ;; 10
+75215|alt|rockwell hardness ;; rockwell scale
+75215|not|austenite ;; ferrule
+75238|alt|0.5 A ;; .5 ;; 1/2
+75238|not|2 ;; 7200
+75250|alt|enriched uranium ;; U-235 ;; U
+75250|not|plutonium ;; thorium
+75254|not|magenta ;; white
+75255|not|FM radio, microwave, ultraviolet, gamma
+75287|alt|4 times ;; four
+75287|not|2 ;; 8
+75288|alt|117.6 J ;; 117.6 joules
+75288|not|12 ;; 39.2
+75324|alt|U-238 ;; uranium 238 ;; U238
+75324|not|uranium-235 ;; uranium-234
+75329|not|lead, gold, granite, rubber ;; rubber, granite, lead, gold
+75339|alt|1 ;; statement 1 ;; the first
+75339|not|1 and 2 ;; 2
+75356|alt|2 s ;; 2 seconds ;; two
+75356|not|1 ;; 0.8
+75371|alt|all of them ;; all three
+75371|not|electrical conductance and volume ;; density only
+75417|alt|strong nuclear force ;; strong ;; strong interaction
+75417|not|electromagnetic ;; weak force
+75418|alt|1000 m ;; 1000 meters ;; 1 km
+75418|not|100 ;; 10,000
+75423|alt|doppler shift ;; doppler
+75423|not|gravitational lensing ;; hubble's law
+75424|alt|intake, compression, combustion, exhaust
+75424|not|intake, power, compression, exhaust
+75456|alt|1 and 3 ;; 1, 3 ;; gravity and light
+75456|not|1 only ;; 2 and 3
+75464|alt|6 km/h ;; 6 kph
+75464|not|9 ;; 1
+75465|alt|spin and orbit ;; electron orbit and electron spin
+75465|not|neutron number and atomic charge ;; electron spin and neutron number
+75490|alt|9 times ;; nine
+75490|not|3 ;; 6
+75496|not|graphite ;; heavy water
+75509|alt|twice ;; double ;; factor of 2
+75509|not|4 ;; 1/2
+75510|alt|12 ;; $0.12 ;; 0.12 dollars
+75510|not|1.2 ;; 120
+75515|alt|Fe ;; iron-56
+75515|not|helium ;; deuterium
+75538|alt|pound-force per square inch ;; pounds per square inch
+75538|not|pounds per square foot
+75542|alt|-273 ;; negative 273 ;; -273 C
+75542|not|273 ;; -460
+75545|not|white ;; black
+75587|alt|2 ;; 2 amps ;; 2 A
+75587|not|0.5 ;; 20000
+75627|alt|1 ;; 1 A ;; 1 amp
+75627|not|10000 ;; 0
+75640|alt|calories ;; cal ;; 1 cal
+75640|not|kilocalorie ;; btu
+75646|alt|2 N ;; 2 ;; 2 newton
+75646|not|50 ;; 5
+75654|alt|212 F ;; 212 degrees ;; 212
+75654|not|373 ;; 100
+75659|not|speed ;; momentum
+75661|alt|secondary ;; secondary colors
+75661|not|primary ;; tertiary
+75666|alt|10 ;; 10 ohm
+75666|not|1440 ;; 0.1
+75682|alt|15 ;; 15 ohm
+75682|not|960 ;; 0.067
+75690|alt|-40 F ;; negative 40 ;; minus 40
+75690|not|40 ;; -72
+75697|alt|0 K ;; 0 kelvin ;; zero
+75697|not|273 ;; -273
+75718|alt|harmonic ;; harmonic series
+75718|not|octaves ;; beats
+75739|not|black ;; yellow
+75752|alt|centrifugal
+75752|not|centripetal force ;; coriolis force
+75780|alt|9 times ;; nine ;; by a factor of 9
+75780|not|3 ;; 6
+75803|alt|archimedes principle ;; archimedes' law
+75803|not|pascal's principle ;; bernoulli's principle
+75819|alt|centripetal force
+75819|not|centrifugal ;; gravity
+75828|alt|2 ;; twice ;; double
+75828|not|4 ;; 1/2
+75842|alt|power stroke ;; combustion ;; expansion
+75842|not|compression ;; exhaust
+75849|alt|benjamin franklin ;; franklin
+75849|not|thomas edison ;; alessandro volta
+75888|not|motor ;; generator
+75889|alt|45 N
+75889|not|5 ;; 0.2
+75895|alt|1,800 ;; 1800 degrees
+75895|not|1832 ;; 1000
+75901|not|annealing ;; etching
+75911|alt|4 ;; four ;; 4x
+75911|not|2 ;; 8
+75913|alt|60 ;; 60 kilograms
+75913|not|120 ;; 90
+75969|not|mass ;; density
+75970|alt|newtons ;; N
+75970|not|kilogram ;; pascal
+75994|alt|10000 ;; 1e4 ;; 10^4
+75994|not|1000 ;; 100,000
+75995|alt|meters and seconds ;; metre and second ;; m and s
+75995|not|feet and seconds ;; kilometer and hour
+75997|alt|1000 g ;; 1000 grams ;; 1000
+75997|not|3000 ;; 333
+76014|not|pure honey; pure olive oil; water
+76024|alt|1 ;; one
+76024|not|2 ;; 0.5
+76049|alt|zero ;; 0 J ;; 0 joules
+76049|not|4000 ;; 800
+76057|not|refraction ;; reflection
+76077|alt|condensing
+76077|not|evaporation ;; deposition
+76090|alt|326 K ;; 326 kelvin
+76090|not|53 ;; -220
+76091|alt|140 F ;; 140 degrees fahrenheit
+76091|not|108 ;; 15
+76120|alt|m/s^2 ;; m/s2 ;; meters per second per second
+76120|not|meters per second ;; newtons
+76121|alt|35 m/s^2 ;; 35 m/s2
+76121|not|14000 ;; 0.029
+76130|alt|hz ;; cycles per second
+76130|not|watt ;; second
+76147|alt|freefall ;; free-fall
+76147|not|zero gravity
+76148|alt|terminal speed ;; terminal
+76148|not|free fall ;; escape velocity
+76174|alt|4 ;; four ;; 4:1
+76174|not|0.25 ;; 1/4
+76175|alt|50 Hz ;; 50 hertz ;; 50 cycles per second
+76175|not|2 ;; 100
+76187|alt|kilogram, second ;; kilogram; second
+76187|not|newton and hertz ;; all
+76191|alt|8000 g ;; 8000 grams
+76191|not|8 ;; 5000
+76209|not|gas ;; liquid
+76237|alt|686 N ;; 686 newtons
+76237|not|70 ;; 7.14
+76253|alt|5 atm ;; 5 atmospheres ;; 4.97
+76253|not|4 ;; 40
+76275|alt|0.78 g/cm^3 ;; .78
+76275|not|0.22 ;; 0.88
+76312|not|16 ;; 0.125
+76313|alt|30 A ;; 30 amps ;; 30 amperes
+76313|not|3 ;; 432000
+76346|alt|4 ;; 4:1 ;; four
+76346|not|0.25 ;; 6
+76347|alt|890000 ;; 890 thousand ;; 8.9 x 10^5
+76347|not|890 ;; 8.9
+76357|alt|60 dB ;; 60 decibels
+76357|not|140 ;; 90
+76383|alt|iron, nickel ;; nickel and iron ;; nickel, iron
+76383|not|iron and copper ;; nickel and aluminum
+76400|alt|25 N ;; 25 newtons
+76400|not|50 ;; 5
+76401|alt|9000 g ;; 9000 grams ;; 9 x 10^3
+76401|not|9 ;; 900
+76417|not|electron, photon, neutron ;; neutron, electron, photon
+76452|alt|all ;; all three
+76452|not|temperature and density ;; density only
+76453|alt|ultrasound and cosmic rays ;; cosmic rays, ultrasound waves
+76453|not|gamma-rays and ultrasound waves ;; cosmic rays only
+76494|alt|photon and neutron ;; neutron, photon
+76494|not|electron and proton ;; neutron only
+76495|alt|harmonic motion
+76495|not|linear motion ;; circular motion
+76545|not|black ;; yellow
+76555|not|red ;; orange
+76564|alt|2500 J ;; 2500 joules ;; 2.5 x 10^3
+76564|not|5000 ;; 100
+76591|not|2, 3, 1 ;; 3, 1, 2
+76607|not|vacuum ;; water
+76611|alt|2 protons and 2 neutrons ;; 2, 2 ;; two and two
+76611|not|2 and 4 ;; 4 and 2
+76651|not|negative ;; neutral
+76667|alt|2.5 g/cm^3 ;; 2.5 g/cc
+76667|not|0.4 ;; 10
+76675|alt|N ;; newtons ;; kg m/s^2
+76675|not|dyne ;; pound
+76687|not|destructive
+76701|alt|RO ;; reverse-osmosis
+76713|alt|simple machines
+76713|not|complex machine ;; compound machine
+76719|alt|molecular kinetic energy ;; motion of molecules
+76719|not|potential energy ;; mass
+76752|alt|the normal force
+76752|not|friction ;; tension
+76753|alt|increases ;; bigger ;; greater than
+76753|not|lower ;; the same
+76794|alt|electromagnetic radiation ;; EM waves
+76794|not|sound ;; electrical
+76795|alt|their frequency ;; frequency ;; wavelength
+76795|not|amplitude ;; speed
+76818|not|wavelength ;; period
+76821|alt|gravitation ;; gravitational force
+76821|not|electromagnetism ;; centripetal force
+76834|not|conduction, radiation, and insulation
+76850|alt|liquids, gases, and plasma ;; gas, liquid, plasma
+76850|not|solids, liquids, and gases ;; solid, liquid, plasma
+76859|alt|electrical energy ;; electrical ;; electricity
+76859|not|thermal ;; chemical
+76869|alt|thermal radiation ;; electromagnetic radiation ;; radiant
+76869|not|conduction ;; convection
+76915|alt|double ;; 2x ;; twice as much
+76915|not|half ;; four times
+76919|alt|electron ;; free electrons
+76919|not|protons ;; neutrons
+76935|alt|180 C ;; 180 degrees celsius
+76935|not|-93 ;; 453
+76937|not|speed ;; acceleration
+76938|alt|5 mph/s ;; 5 miles per hour per second
+76938|not|720 ;; 0.2
+76939|alt|drops ;; it would be lower
+76939|not|higher ;; the same
+76951|not|violet ;; infrared
+76954|alt|remains constant ;; unchanged ;; stays constant
+76954|not|increases ;; decreases
+76975|alt|gravitational potential ;; gravitational energy ;; gpe
+76975|not|kinetic energy ;; thermal energy
+76980|alt|wave interference
+76980|not|diffraction ;; resonance
+76981|alt|destructive ;; total destructive interference
+76981|not|constructive interference ;; diffraction
+76992|not|surface tension ;; density
+76997|not|gravity ;; normal
+76998|alt|drag force ;; fluid friction ;; air resistance
+76998|not|viscosity ;; buoyancy
+77023|alt|cut in half ;; reduce by half ;; divide it by 2
+77023|not|double it ;; no change
+77038|alt|3.6 cents ;; 3.6
+77038|not|36 ;; 0.36
+77690|q|["Daiici","Daiichi"]|The plant is spelled Fukushima Daiichi.
+77815|a|ANY 3 OF: IRON, NICKEL, COBALT, DYSPROSIUM, AND GADOLINIUM|Plutonium is not ferromagnetic.
+77084|alt|power ;; electrical power
+77085|alt|10 volts ;; 10 V
+77103|alt|mirage
+77103|not|refraction
+77120|alt|a plasma
+77141|alt|72 ;; 72 percent
+77141|not|85
+77163|alt|zero ;; 0 kg m/s ;; 0 kilogram meters per second
+77163|not|2
+77184|alt|Co
+77184|not|samarium
+77189|not|wavelength
+77190|alt|300 m ;; 300 meters
+77216|alt|156 V ;; 156 volts
+77218|alt|none ;; darkness ;; no light passes through
+77230|alt|36 ;; 36 dollars
+77232|alt|2 V ;; 2 volts
+77268|alt|latent heat of fusion ;; heat of fusion ;; enthalpy of fusion
+77268|not|latent heat of vaporization ;; specific heat
+77281|alt|helium-4 nucleus ;; he nucleus ;; 2 protons, 2 neutrons
+77281|not|helium atom ;; electron
+77282|alt|radio waves, infrared, visible light, ultraviolet ;; radio, infrared, visible, ultraviolet
+77282|not|ultraviolet radiation, visible light, infrared radiation, radio waves
+77343|alt|.5 ;; 1/2
+77343|not|2
+77369|alt|a parabola ;; parabolic
+77371|alt|2.50 ;; 2.5 A ;; 2.5 amps
+77371|not|0.4
+77382|alt|drag ;; air drag ;; wind resistance
+77382|not|gravity
+77387|alt|.5 ;; 1/2
+77387|not|2
+77388|alt|91 N ;; 91 newtons
+77388|not|200
+77394|alt|20 J ;; 20 joules
+77394|not|40
+77406|alt|toward the center ;; towards the center ;; inward
+77406|not|tangent to the circle ;; away from the center
+77407|alt|2 m/s
+77407|not|4
+77414|alt|418400 ;; 418400 J ;; 418.4 kJ
+77414|not|418.4
+77415|alt|25000 ;; 25 kJ
+77416|alt|a heat engine
+77416|not|refrigerator
+77427|alt|velocity and mass ;; mass, velocity
+77427|not|mass and acceleration
+77432|alt|power stroke ;; the power stroke ;; expansion stroke
+77432|not|compression ;; intake
+77433|alt|heatsink ;; a heat sink
+77458|alt|100 N ;; 100 newtons
+77466|alt|1 eV ;; 1 electron volt
+77487|alt|2500000 ;; 2.5 million ;; 2.5 x 10^6
+77487|not|250,000
+77496|alt|mass, specific heat ;; 1 and 2 ;; 1, 2
+77496|not|mass and weight ;; 1 and 3
+77502|alt|2 A ;; 2 amps ;; 2 amperes
+77502|not|0.5
+77512|alt|windows ;; the windows
+77539|alt|aluminum, water, air ;; 1 3 2 ;; aluminium, water, air
+77539|not|water, aluminum, air ;; 1, 2, 3
+77543|alt|2 N ;; 2 newtons
+77543|not|0.5
+77544|alt|regenerative braking ;; regenerative brakes ;; regen braking
+77544|not|friction brake
+77560|alt|5 g/cm3 ;; 5 g/cm^3
+77560|not|0.2
+77565|alt|active sonar
+77565|not|passive
+77578|alt|700 N up ;; 700 newtons upward ;; 700 up
+77578|not|700 downward ;; 70 upward
+77579|alt|10 W ;; 10 watts
+77579|not|1 ;; 100
+77592|alt|5/4 ;; 1.25 ohms ;; 1.25 Ω
+77592|not|20
+77596|alt|they do the same work ;; equal ;; the same
+77596|not|Atlas ;; Hercules
+77599|alt|5000 J ;; 5,000 ;; 5000 joules
+77599|not|500
+77600|alt|400 J ;; 400 joules
+77600|not|800 ;; 40
+77607|alt|zero ;; none ;; 0 N
+77608|alt|12 N ;; 12 newtons
+77608|not|300
+77611|alt|746 W ;; 746 watts
+77622|alt|2 s ;; 2 seconds
+77622|not|4
+77650|alt|hydrokinetic ;; hydrokinetic generator
+77657|alt|magnetic induction
+77657|not|electrostatic induction
+77675|alt|toward one another ;; towards one another ;; they move together
+77675|not|away from each other ;; apart
+77678|alt|16 ohms ;; 16 Ω
+77678|not|1
+77686|alt|2.50 ;; 2.5 m/s^2 ;; 2.5 m/s2
+77686|not|0.4
+77690|alt|iodine 131 and cesium 137 ;; i-131 and cs-137 ;; iodine-131, cesium-137
+77694|alt|24 J ;; 24 joules
+77694|not|48 ;; 12
+77697|alt|gold leaf electroscope ;; gold-leaf electroscope
+77710|alt|conduction, convection, radiation
+77710|not|conduction, convection ;; conduction, radiation
+77730|alt|1.0 x 10^-8 ;; 1.0e-8 ;; 1e-8 seconds
+77730|not|1.0 x 10^8 ;; 1.0 x 10^-6
+77740|alt|a galvanometer
+77740|not|ammeter
+77746|alt|5:1 ;; 5 to 1 ;; 5.0
+77746|not|6
+77768|alt|first class ;; class 1 ;; 1st class
+77768|not|second ;; third
+77781|alt|2.4 m/s ;; 2.4 meters per second
+77781|not|6 ;; 4
+77787|alt|0.002 F ;; 2e-3 ;; 2 millifarads
+77787|not|500 ;; 0.02
+77795|alt|a critical mass
+77796|alt|a thermocouple
+77808|alt|proton, electron, antineutrino ;; proton, electron, and electron anti-neutrino
+77808|not|proton, electron, and neutrino ;; positron, proton, neutrino
+77815|alt|iron, nickel, cobalt ;; Fe, Ni, Co ;; iron, cobalt, gadolinium
+77815|not|iron, nickel, copper
+77825|alt|2240 J ;; 2,240 ;; 2240 joules
+77825|not|4480 ;; 280
+77833|alt|.5 ;; 1/2 ;; 0.5 m
+77833|not|2
+77855|alt|.4 ;; 2/5 ;; 0.40
+77855|not|4
+77862|alt|2, 3 ;; compressions, rarefactions ;; 2 and 3
+77862|not|1 and 2 ;; compressions only
+77866|alt|900 J ;; 900 joules ;; 900.
+77866|not|1800 ;; 600
+77905|alt|4 m/s ;; 4 meters per second
+77905|not|3
+77923|alt|0.2 m ;; 0.20 ;; .2
+77923|not|0.4
+77928|alt|10 A ;; 10 amps ;; 10 amperes
+77928|not|1000
+77933|alt|200 A ;; 200 amps ;; 200 amperes
+77933|not|50
+77945|alt|4.5 west ;; 4.5 m/s^2 west ;; 4.5 to the west
+77945|not|4.5 east ;; 4.5 north
+77949|alt|N ;; nitrogen-15 ;; N-15
+77949|not|fluorine
+77963|alt|6.2 x 10^18 ;; 6.2e18 ;; 6.2*10^18
+77963|not|6.2 x 10^-18 ;; 1.6 x 10^-19
+77974|alt|a sphere
+77975|alt|wind speed and rotor area ;; air density and wind speed ;; air density and rotor area
+77975|not|rotor mass ;; wind direction
+77982|alt|10 m/s ;; 10 meters per second
+77982|not|100 ;; 7.07
+77984|alt|10 down ;; 10 m/s^2 downward ;; 10 downward
+77984|not|0 ;; 10 upwards
+77987|alt|foucault pendulum ;; the foucault pendulum ;; foucault's pendulum
+77987|not|gyroscope
+77991|alt|lorentz force ;; the lorentz force
+77999|alt|20 W ;; 20 watts
+77999|not|40
+78029|alt|30 N s ;; 30 kg m/s ;; 30 newton seconds
+78029|not|7.5 ;; 21000
+78038|alt|muons ;; a muon
+78038|not|positron ;; electron
+78045|alt|electron ;; orbital electrons
+78045|not|protons ;; neutrons
+78057|alt|strong force ;; strong interaction
+78057|not|weak nuclear force ;; electromagnetic force
+78067|alt|brownian movement
+78070|alt|17000 ;; 17 thousand
+78070|not|17,000,000 ;; 1,700
+78074|alt|shear stress ;; shearing stress ;; shearing
+78074|not|tensile ;; compressive
+78098|alt|piezo-electric
+78132|alt|334 J/g ;; 334 joules per gram
+78132|not|2260 ;; 4184
+78163|alt|4800 J ;; 4,800 ;; 4800 joules
+78163|not|80 ;; 240
+78169|alt|a tesla coil ;; teslacoil
+78181|alt|iodine 129 and iodine 131 ;; i-129 and i-131 ;; iodine-129, iodine-131
+78181|not|iodine-127 and iodine-131
+78219|alt|herschel ;; sir william herschel ;; frederick william herschel
+78219|not|johann ritter ;; john herschel
+78232|alt|due south ;; south-facing ;; the south
+78232|not|north
+78238|alt|20 J ;; 20 joules
+78238|not|40 ;; 10
+78239|alt|300 g ;; 300 grams
+78239|not|270 ;; less than 300
+78249|alt|the metal spoon ;; metal spoon ;; the metal one
+78249|not|wooden ;; plastic
+78250|alt|UV ;; ultraviolet radiation ;; ultraviolet light
+78250|not|infrared ;; gamma rays
+78253|alt|less ;; lower ;; less than the electrical energy
+78253|not|more than ;; equal to
+78276|alt|5 ohms ;; 5 Ω
+78276|not|1.2 ;; 6
+78299|alt|their speed ;; constant speed
+78299|not|acceleration ;; momentum
+78300|alt|a parabola ;; parabolic
+78300|not|hyperbola ;; straight line
+78311|alt|0 ;; 0 m/s^2 ;; zero acceleration
+78311|not|constant ;; 9.8
+78312|alt|3 m/s^2 ;; 3 m/s2 ;; 3 meters per second squared
+78312|not|300 ;; 0.33
+78322|alt|an elastic collision ;; nearly elastic ;; approximately elastic
+78322|not|inelastic ;; perfectly inelastic
+78332|alt|1, 2, 3 ;; 1 2 3 ;; 1, 2, and 3
+78332|not|1 and 2 ;; 4
+78333|not|momentum ;; mass
+78348|alt|terminal speed
+78348|not|escape velocity ;; free fall speed
+78376|alt|0 ;; 0 m/s^2 ;; zero acceleration
+78376|not|constant
+78381|alt|3 ;; 3 wires
+78381|not|four ;; two
+78404|alt|.25 ;; 0.25 kWh ;; 1/4
+78404|not|250 ;; 2.5
+78416|alt|25 ;; 25 percent ;; 1/4
+78416|not|50% ;; 12.5%
+78430|alt|series circuit ;; a series circuit
+78430|not|parallel
+78439|alt|a screw ;; the screw
+78439|not|wedge ;; inclined plane
+78442|alt|increases ;; it gets stronger ;; gets stronger
+78442|not|decreases
+78471|not|white ;; red
+78500|alt|volt ;; V ;; joules per coulomb
+78500|not|amps ;; watts
+78519|alt|thermal
+78519|not|temperature ;; potential energy
+78535|alt|4 ohms ;; 4 Ω
+78535|not|8
+78560|alt|joules ;; J
+78560|not|newton ;; watt
+78569|not|reflection ;; diffraction
+78572|alt|500 J ;; 500 joules ;; 500.
+78572|not|5
+78585|alt|thermal radiation ;; electromagnetic radiation
+78585|not|conduction ;; convection
+78598|alt|1 4 2 5 3 ;; violet blue green orange red
+78598|not|3, 5, 2, 4, 1 ;; red, orange, green, blue, violet
+78607|alt|2nd ;; 2 ;; second law
+78607|not|first ;; third
+78613|alt|superheat
+78613|not|supercooling
+78618|alt|5 J ;; 5 joules
+78618|not|500 ;; 50
+78629|alt|2 m ;; 2 meters
+78629|not|0.5
+78704|alt|iron nail and steel can ;; 1 and 4 ;; steel can and iron nail
+78704|not|1, 3, 4 ;; 1
+78715|alt|.07 ;; 0.07 N ;; 0.07 newtons
+78715|not|7
+78721|alt|rarefactions ;; a rarefaction
+78721|not|compression
+78729|alt|60 kg ;; 60 kilograms
+78729|not|0
+78730|alt|a voltmeter
+78730|not|ammeter
+78738|alt|1 2 4 3
+78738|not|1, 2, 3, 4 ;; 3, 4, 2, 1
+78742|alt|2.7 m/s ;; 2.7 meters per second
+78742|not|24.5
+78750|alt|-10 m/s ;; negative 10 ;; -10 meters per second
+78750|not|10 ;; 40
+78753|alt|reversible process ;; a reversible process
+78753|not|adiabatic ;; isothermal
+78781|alt|2, 3 ;; it slows down and veers toward the right
+78781|not|2 and 4 ;; 1 and 3
+78890|alt|superfluid ;; super fluid
+78890|not|superconductors
+78891|alt|gravity, electromagnetic, strong nuclear, weak nuclear ;; gravity, electromagnetism, strong force, weak force ;; gravitational, electromagnetic, strong, weak
+78921|alt|magnetic field lines ;; a magnetic field line ;; field line
+78921|not|electric field ;; electric field line
+80069|a|W|One hour of a 100 watt bulb is 0.1 kilowatt hours, about 1 to 2 cents, so $.02 is closest.
+78925|alt|1400 J ;; 1,400 ;; 1400 joules
+78933|alt|conduction, radiation, convection ;; 1 conduction 2 radiation 3 convection
+78933|not|conduction, convection, radiation
+78936|alt|233 K ;; 233 kelvin
+78936|not|-40
+79029|alt|3 m/s^2 ;; 3 m/s2
+79061|alt|394 K ;; 394 kelvin
+79061|not|121 ;; 248
+79091|not|10000 ;; 0.1
+79113|alt|light emitting diode
+79152|alt|gamma ;; gamma ray
+79152|not|1, 2
+79159|alt|30 V ;; 30 volts
+79175|alt|infrared radiation ;; far infrared
+79175|not|microwave ;; visible
+79182|alt|neutrons ;; a neutron
+79182|not|proton ;; electron
+79192|alt|1.5 W ;; 1.5 watts
+79192|not|0.67 ;; 15
+79219|alt|lightning strike ;; lightning bolts ;; aurora
+79219|not|fire
+79237|alt|.5 ;; 0.5 s ;; half a second
+79237|not|1 ;; 0.25
+79249|alt|H ;; henrys
+79249|not|farad ;; weber
+79259|not|momentum ;; force
+79260|alt|plasma state ;; ionized gas
+79260|not|gas
+79268|alt|archimedes principle ;; archimedes ;; principle of buoyancy
+79268|not|pascal's principle ;; bernoulli's principle
+79287|alt|reflection and dispersion ;; dispersion, reflection
+79287|not|diffraction and reflection
+79288|alt|zero ;; 0 J ;; 0 joules
+79288|not|9.8
+79309|alt|direct
+79309|not|alternating current ;; AC
+79310|alt|fiberglass, brick, steel ;; 2 1 3
+79310|not|3, 1, 2 ;; steel, brick, fiberglass
+79322|alt|british thermal units ;; btus
+79322|not|calorie
+79344|alt|a transformer ;; step-down transformer ;; step down transformer
+79344|not|inverter ;; rectifier
+79377|alt|2 m ;; 2 meters
+79377|not|10
+79389|alt|6 ;; 6 V ;; 6 volts
+79389|not|1.5
+79392|alt|greenhouse effect ;; greenhouse
+79392|not|global warming
+79394|alt|meter, kilogram, kelvin, second ;; m, kg, K, s ;; metre, kilogram, kelvin, second
+79394|not|meter, kilogram, celsius, second
+79402|alt|1200000 ;; 1.2 x 10^6 ;; 1.2e6 kJ
+79402|not|400 ;; 1200
+79404|alt|1 uF ;; 1 microfarad
+79404|not|4
+79425|alt|32 ;; 32 F ;; 32 degrees
+79425|not|0
+79426|alt|1.75 ;; 1.75 dollars ;; $1.75 per hour
+79426|not|$2.25
+79430|alt|zero ;; 0 m/s^2 ;; 0 m/s2
+79430|not|-2
+79440|alt|$16 ;; 16 ;; 16 dollars
+79440|not|$4 ;; $20
+79443|alt|625 N s ;; 625 kg m/s ;; 625 Ns
+79443|not|312.5
+79452|alt|R, L, C ;; resistor, capacitor, inductor
+79452|not|resistor, inductor, diode ;; resistor, capacitor, transistor
+79455|alt|1/8 s ;; 0.125 seconds ;; 1/8 second
+79455|not|8
+79456|alt|4 times ;; four ;; 4x
+79456|not|2
+79477|alt|destructive ;; destructive wave interference
+79477|not|constructive interference
+79487|alt|5 m/s ;; 5 meters per second
+79487|not|0.005 ;; 18
+79496|alt|constructive interference
+79496|not|destructive
+79508|alt|0.3 ohm ;; 0.3 ohms ;; 0.3 Ω
+79508|not|3
+79521|alt|an inverter ;; solar inverter ;; power inverter
+79521|not|transformer ;; rectifier
+79523|alt|coils ;; multiple coils ;; tight coils
+79534|alt|0 and 10 ;; 0 m/s and 10 m/s
+79534|not|5 and 5 ;; 10 and 0
+79567|alt|400 nm ;; 400 nanometers
+79567|not|4000
+79596|alt|electrical potential energy ;; electrostatic potential energy ;; electrical energy
+79596|not|kinetic energy ;; chemical energy
+79597|alt|19.6 J ;; 19.6 joules
+79597|not|9.8
+79599|alt|7.5 m/s^2 ;; 7.5 meters per second squared
+79599|not|0.13
+79601|alt|49 ;; 49.0 ;; 49 N
+79601|not|37.24
+79611|alt|2 and 120 ;; 2 m/s^2 and 120 m/s
+79611|not|2 and 60
+79624|not|heat ;; thermal energy
+79657|alt|2 ohms ;; 2 Ω ;; 2 ohm
+79657|not|0.5
+79686|alt|light amplification by the stimulated emission of radiation
+79687|alt|4.5 km/h ;; 4.5 kph ;; 4.5 kilometers per hour
+79687|not|8.2
+79706|alt|copper, aluminum, iron, pyrex ;; 1 3 2 4
+79706|not|1, 2, 3, 4 ;; 4, 2, 3, 1
+79727|alt|a barrage ;; barrage dam
+79727|not|gravity dam ;; arch dam
+79729|alt|curie temperature ;; curie
+79729|not|neel temperature
+79740|alt|5 ohms ;; 5 Ω ;; 5 ohm
+79740|not|20 ;; 7.07
+79750|alt|greater ;; more than ;; greater than 29.5 degrees
+79750|not|less than ;; equal to
+79751|alt|protons ;; a proton ;; lead ions
+79751|not|electron ;; neutron
+79778|alt|nicola tesla
+79778|not|thomas edison
+79819|alt|wave superposition ;; principle of superposition
+79819|not|diffraction ;; resonance
+79831|alt|600 m ;; 600 meters
+79831|not|50
+79876|alt|diverge ;; they spread out ;; they will diverge
+79876|not|converge
+79903|alt|1 and 2 ;; length and gravity
+79903|not|1, 2, 3 ;; 2 and 3
+79911|alt|watts ;; W ;; the watt
+79911|not|joule
+79918|alt|specific gravity
+79938|alt|beta decay ;; beta radiation ;; beta particle
+79938|not|alpha ;; gamma
+79939|alt|third ;; newton's third law ;; third law
+79939|not|second law ;; first law
+79954|alt|increases ;; it gets larger ;; it goes up
+79954|not|decreases
+79970|alt|half life
+79970|not|decay constant ;; mean life
+79977|alt|4 m/s ;; 4 meters per second
+79977|not|256 ;; 0.25
+79981|alt|8.2 V ;; 8.2 volts
+79981|not|2.05
+79983|alt|2, 3 ;; mass and weight ;; weight and mass
+79983|not|3 and 4 ;; mass only
+80031|alt|glass, mica, and quartz ;; 2 3 4 ;; 2, 3, and 4
+80031|not|1, 2, 3 ;; 2 and 3
+80061|alt|turbine and generator ;; turbines, generators
+80061|not|turbines ;; boilers and turbines
+80065|alt|roygbiv
+80065|not|red, green, blue
+80077|not|matter
+80097|alt|thermal
+80097|not|kinetic energy ;; potential energy
+80100|alt|transistor ;; mosfet ;; mosfets
+80100|not|diodes ;; capacitors
+80113|alt|AC current ;; alternating
+80113|not|direct current ;; DC
+80123|alt|index of refraction ;; n
+80123|not|refraction
+80126|alt|thermocouple ;; solar cell ;; photovoltaic cells
+80126|not|generator
+80127|alt|south-facing
+80127|not|north
+80163|alt|terminal speed
+80163|not|escape velocity
+80166|alt|24/11 ;; 2.18 ;; 2.18 ohms
+80166|not|11/24
+80184|alt|50 ;; 50 F ;; 50 degrees
+80184|not|18
+80235|alt|intake, compression, power, exhaust ;; intake, compression, combustion, exhaust ;; suck, squeeze, bang, blow
+80252|alt|4500 J ;; 4,500 ;; 4410 J
+80252|not|450
+80261|alt|thermal capacity ;; thermal mass
+80261|not|specific heat ;; latent heat
+80292|alt|photons ;; a photon
+80292|not|electron
+80296|alt|2.4 kWh ;; 2.4 kilowatt hours
+80296|not|2400
+80316|alt|3 ;; 3 s ;; 3 seconds
+80316|not|1.5
+80339|alt|electromagnet ;; solenoid
+80339|not|generator
+80371|alt|3 2 1
+80371|not|1, 2, 3
+80393|alt|250 F ;; 250 degrees
+80393|not|212 ;; 120
+80410|alt|none ;; no effect ;; not affected
+80410|not|it increases ;; it decreases
+80415|alt|no change ;; equal ;; 0 J
+80415|not|it is greater on Earth ;; it is greater on the Moon
+80432|alt|212 F ;; 212 degrees ;; 212 degrees fahrenheit
+80432|not|232 ;; 100
+80463|alt|5700 ;; 5700 years ;; 5,700 years
+80463|not|6,000
+80484|alt|doppler shift ;; the doppler effect ;; doppler
+80484|not|beats
+80495|alt|360 m/s ;; 3.6 x 10^2 m/s
+80495|not|340
+80496|alt|perturb & observe ;; p&o
+80496|not|incremental conductance ;; constant voltage
+80508|alt|mri machine ;; mri scanner
+80508|not|ct scanner ;; x-ray machine
+80529|not|centripetal force
+80545|not|supercritical mass
+80562|not|reflection ;; diffraction
+80578|alt|15 m/s ;; 15 meters per second
+80578|not|225
+80585|alt|.1 ;; 0.1 kWh ;; 0.10
+80585|not|100 ;; 1
+80586|alt|nuclear fission ;; fission reaction
+80586|not|fusion
+80622|alt|elastic collision ;; an elastic collision
+80622|not|inelastic ;; perfectly inelastic
+80623|not|escape velocity
+80632|alt|4:1 ;; 4 ;; 4/1
+80632|not|1:4 ;; 1 to 4
+80635|alt|watts ;; W ;; joules per second
+80635|not|joule
+80645|alt|2, 3 ;; joules and kilowatt-hours ;; joules and kilowatt hours
+80645|not|1, 2, 3 ;; 1 and 2
+80655|alt|2nd law of thermodynamics ;; second law
+80655|not|first law of thermodynamics ;; third law of thermodynamics
+80672|alt|Einstein
+80684|alt|upward ;; toward the ceiling
+80684|not|down
+80707|alt|refrigerator ;; air conditioner
+80707|not|heat engine
+80723|alt|hookes law ;; hooke
+80729|alt|K
+80754|alt|2, 4 ;; velocity and acceleration
+80754|not|2, 3, 4 ;; 2
+80764|alt|60 percent ;; 60 %
+80801|alt|0 C ;; 0 degrees
+80812|alt|300 N ;; 300
+80812|not|260 ;; 150
+80824|alt|negative 9 ;; 10^-9
+80824|not|9 ;; -6
+80833|not|amplitude ;; wavelength
+80834|not|inductor ;; resistor
+80891|alt|microwave ;; microwave oven
+80897|alt|nuclear power ;; nuclear energy
+80903|alt|1 ;; 1 foot
+80919|alt|Planck constant ;; h
+80927|alt|x-ray ;; xrays ;; soft x-rays
+80931|alt|photoelectric
+80936|alt|amp ;; amperes ;; A
+80948|alt|pn junction ;; p/n junction
+80954|not|adhesion ;; capillary action
+80969|alt|adiabatic process
+80969|not|isothermal ;; isobaric
+80971|alt|mass times acceleration ;; m and a
+80973|alt|quark
+80974|alt|He ;; helium-4
+80989|alt|breeder reactor ;; breeder ;; fast breeder reactor
+80993|alt|-40 ;; negative forty ;; 40 below zero
+81005|alt|0.9 kWh ;; 0.9 kilowatt hours
+81012|alt|195 N s ;; 195 kg m/s
+81027|alt|destructive wave interference
+81027|not|constructive interference ;; resonance
+81029|alt|28 ;; 28 kg m/s
+81111|alt|Michelson Morley ;; Michelson-Morley ;; Michelson Morley experiment
+81113|alt|U-235 ;; uranium 235 ;; U235
+81143|not|2000
+81150|a|CARBURETOR|Also-accepted CRANKCASE is wrong; it holds the crankshaft and oil and does not mix air and fuel
+81150|alt|carburettor
+81150|not|spark plug ;; piston
+81156|alt|3rd class ;; class 3 ;; third
+81161|alt|positive x ;; +x
+81174|alt|nuclear power ;; nuclear energy ;; nuclear fission
+81194|alt|nuclear binding energy
+81216|alt|second law ;; 2nd ;; 2nd law
+81219|alt|gravitational force ;; force of gravity
+81225|alt|2,3,1 ;; incandescent, cfl, led
+81241|a|HUYGENS' PRINCIPLE|Key misspells Huygens
+81241|alt|huygens ;; huygens principle ;; huygens-fresnel principle
+81249|not|speed ;; acceleration
+81289|not|giga ;; peta
+81307|alt|potential energy
+81307|not|kinetic
+81310|alt|kWh/m2/day ;; kilowatt hours per square meter per day ;; kwh per square meter per day
+81312|alt|class IV ;; 4 ;; class four
+81323|alt|ohms law
+81333|alt|law of conservation of energy ;; first law of thermodynamics
+81335|alt|86% ;; 86 percent
+81349|alt|4m ;; 4 times M
+81350|alt|2e8 ;; 2x10^8 ;; 2*10^8
+81355|alt|liquids
+81355|not|gas ;; solid
+81366|alt|RC ;; resistor capacitor circuit
+81367|alt|inductor
+81367|not|capacitors ;; resistors
+81371|alt|1 ;; unchanged
+81392|alt|Planck
+81409|alt|blackbody ;; black body radiator
+81418|alt|kinetic energy
+81419|alt|1 N ;; 1 newton
+81427|alt|U-235 ;; uranium 235 ;; U235
+81438|not|capacitor ;; inductor
+81445|alt|light amplification by the stimulated emission of radiation
+81445|not|microwave amplification by stimulated emission of radiation
+81450|alt|Hz
+81451|alt|fuse and circuit breaker ;; fuse and breaker
+81452|alt|all ;; 1, 2, 3 ;; all three
+81492|alt|bernoulli effect ;; bernoulli principle
+81507|alt|W ;; wolfram
+81522|alt|2.5 seconds ;; 2.49 seconds
+81522|not|5 ;; 3
+81530|alt|ohms
+81531|alt|amplitude modulation, frequency modulation ;; frequency modulation and amplitude modulation
+81540|a|CRYOGENICS|Also-accepted CRYONICS is a different thing (freezing bodies for later revival)
+81540|alt|cryophysics
+81540|not|cryonics ;; thermodynamics
+81549|not|temperature ;; volume
+81563|alt|thermal radiation ;; infrared radiation ;; radiant heat
+81563|not|conduction ;; convection
+81578|alt|decreases ;; it goes down ;; goes down
+81578|not|increases ;; stays the same
+81579|alt|2,3,4,1 ;; chemical, thermal, mechanical, electrical
+81588|alt|2x10^8 ;; 2e8 ;; 2*10^8
+81588|not|3 x 10^8 ;; 5 x 10^8
+81605|alt|energy ;; 2 only
+81605|not|2 and 3 ;; 1 and 2
+81617|alt|amps ;; amperes ;; A
+81619|alt|1/4 ;; 0.25 J
+81619|not|250 ;; 250000
+81623|alt|-18 N ;; -18 newtons ;; negative 18
+81623|not|18 ;; -6
+81636|alt|Newton ;; Sir Isaac Newton
+81636|not|Galileo ;; Kepler
+81662|alt|mass and speed ;; mass and velocity ;; speed, mass
+81663|alt|0 ;; neutral ;; no charge
+81663|not|1 ;; -1
+81664|alt|angular speed ;; rotations per minute ;; rotation speed
+81664|not|linear speed ;; velocity
+81674|alt|brownian movement ;; brownian
+81678|alt|heisenberg's uncertainty principle ;; heisenberg uncertainty
+81678|not|Pauli exclusion principle ;; complementarity principle
+81682|alt|diamagnetic materials ;; diamagnets
+81682|not|paramagnetic ;; ferromagnetic
+81704|alt|electromagnetism ;; electromagnetic force ;; electromagnetic interaction
+81720|alt|carnot ;; carnot's cycle
+81735|alt|newton, archimedes, kepler
+81740|alt|30 degrees
+81771|alt|1/2 ;; 0.5 meters
+81782|alt|nuclear power plant ;; nuclear power ;; nuclear plant
+81790|alt|2 ;; 2 strokes ;; two strokes
+81796|alt|e=mc2 ;; e = mc^2
+81800|alt|third class ;; 3rd class ;; class 3
+81814|alt|3 amps ;; 3 a ;; 3 amperes
+81831|alt|mechanical equilibrium
+81831|not|inertia
+81832|alt|5.923 ;; 5.92
+81832|not|12/13
+81837|alt|540 pi ;; 540*pi ;; 1696.5
+81837|not|270 pi ;; 1080 pi
+81852|alt|gas centrifuge ;; centrifuges
+81858|alt|electron spin ;; spin quantum number
+81858|not|azimuthal ;; magnetic
+81887|alt|strong nuclear force ;; strong interaction ;; strong
+81887|not|weak force ;; electromagnetic force
+81896|alt|electrons
+81896|not|proton ;; neutron
+81909|alt|187.5 j ;; 187.5 joules
+81912|not|entropy ;; internal energy
+81913|alt|1e15 ;; 1 x 10^15 ;; 10^15
+81913|not|1 x 10^14 ;; 1 x 10^16
+81915|alt|1 and 3 ;; incandescent, halogen
+81915|not|1, 2, 3 ;; 2
+81927|alt|sqrt(2) ;; 1.41 ;; 1.414
+81927|not|2 ;; 1/sqrt(2)
+81943|not|135
+81952|alt|wedges
+81957|alt|77 volts ;; 77 v
+81957|not|11
+81959|alt|2 3 1 ;; electric space heater, combustion furnace, geothermal heat pump
+81959|not|1, 3, 2
+81972|alt|20% ;; 20 percent
+81972|not|25 ;; 80
+81973|alt|1 c ;; 1 coulomb
+81973|not|2 ;; 4
+81984|alt|quark
+81984|not|leptons ;; hadrons
+81985|alt|piezoelectric effect ;; piezoelectric
+81994|not|reflection ;; diffraction
+82017|alt|fractoluminescence
+82017|not|chemiluminescence ;; bioluminescence
+82032|alt|alpha, beta ;; alpha and beta particles ;; alpha and beta radiation
+82032|not|gamma ;; alpha
+82039|alt|MRI ;; magnetic resonance imaging
+82039|not|electron spin resonance
+82044|alt|the tevatron ;; fermilab tevatron
+82044|not|LHC ;; RHIC
+82065|alt|1.5 m/s^2 ;; 3/2
+82065|not|0.67 ;; 150
+82141|alt|volts ;; V
+82147|alt|archimedes' principle ;; archimedes
+82147|not|pascal's principle ;; bernoulli's principle
+82168|alt|9.8 m/s^2 ;; 9.8 m/s2
+82172|alt|p ;; p+ ;; hydrogen nucleus
+82172|not|neutron
+82197|not|heat ;; pressure
+82203|alt|length ;; string length ;; length of string
+82203|not|1 and 3 ;; 1, 2, 3
+82218|alt|9 ;; nine times ;; 9 times
+82218|not|3 ;; 6
+82239|alt|zero ;; 0 joules ;; none
+82240|alt|the large hadron collider ;; cern large hadron collider
+82240|not|tevatron ;; RHIC
+82246|alt|hydroelectric ;; hydroelectric power ;; hydroelectricity
+82246|not|geothermal ;; tidal
+82264|not|isothermal ;; isobaric
+82267|not|17 ;; 20
+82279|alt|1 2 3 ;; kilowatt-hour, british thermal unit, joule
+82279|not|1, 2, 3, 4 ;; 1 and 3
+82289|alt|therms
+82296|alt|gamma radiation ;; gamma rays ;; gamma ray
+82296|not|x-rays ;; beta
+82307|alt|static friction force ;; static frictional force
+82307|not|kinetic friction ;; sliding friction
+82310|alt|3:1 ;; 3/1 ;; three
+82310|not|1/3 ;; 2
+82311|alt|potential energy ;; gravitational potential energy ;; pe
+82311|not|kinetic ;; thermal
+82332|not|0.2 ;; 125
+82342|alt|a parabola ;; parabolic shape
+82342|not|hyperbola ;; sphere
+82344|alt|antielectron ;; e+ ;; positrons
+82359|alt|perfectly inelastic ;; completely inelastic ;; perfectly inelastic collision
+82359|not|elastic
+82378|alt|49 N ;; 49 newtons
+82378|not|98 ;; 10
+82382|alt|hookes law ;; hooke
+82384|alt|electric energy ;; electric charge
+82396|alt|thermal energy ;; thermal ;; heat energy
+82398|not|power ;; force
+82402|alt|meissner ;; meissner-ochsenfeld effect
+82407|alt|one mile east ;; 1 mile to the east
+82407|not|3 miles ;; 1 mile north
+82408|alt|500 Hz
+82408|not|5 ;; 50
+82416|alt|incandescent, fluorescent, led ;; 3 2 1
+82416|not|1, 2, 3
+82431|alt|total internal reflection
+82431|not|refraction
+82432|alt|1, 3 ;; electron and proton ;; electron, proton
+82432|not|1, 2, 3 ;; 2
+82444|alt|cd
+82470|not|3.06 ;; 3.0
+82491|alt|change in momentum
+82491|not|momentum ;; work
+82500|alt|8 ;; 8 Hz ;; 8 hertz
+82528|alt|1.5e3 ;; 1.5 x 10^3 ;; 1500 m
+82528|not|150 ;; 15000
+82540|alt|all ;; 1, 2, 3 ;; all three
+82543|alt|80 m/s
+82543|not|8 ;; 800
+82544|alt|0.5v ;; v over 2 ;; 1/2 v
+82544|not|V/4 ;; 2V
+82578|alt|1, 2 ;; 1 2
+82578|not|1, 2, 3 ;; 1 and 3
+82602|not|south ;; east
+82616|alt|2.5 wavelengths ;; 2.5 lambda
+82616|not|3 ;; 1.5
+82617|alt|12.5 meters ;; 25/2
+82617|not|25 ;; 12
+82627|alt|15 years
+82627|not|10 ;; 20
+82630|alt|decreases ;; slows down ;; it slows
+82630|not|increases ;; stays the same
+82631|alt|3 m
+82631|not|2.08 ;; 2.5
+82650|alt|photonic crystal
+82666|not|383 ;; 0
+82695|alt|10 m/s ;; 10 meters per second
+82714|alt|strong force ;; strong interaction
+82714|not|weak ;; electromagnetic
+82715|alt|zero ;; 0 ft/s
+82715|not|1 ;; 0.1
+82731|alt|.18 ;; 0.18 kg m/s
+82735|alt|neutron
+82735|not|protons ;; electrons
+82738|alt|1 ;; unity
+82739|alt|5 m/s
+82746|alt|centripetal
+82746|not|centrifugal force
+82747|alt|235.2
+82747|not|240
+82748|alt|flash ;; flash plant
+82748|not|dry steam ;; binary cycle
+82753|alt|plutonium-238 ;; pu-238 ;; pu
+82753|not|uranium ;; strontium
+82767|alt|electromagnetic force ;; electrostatic force ;; coulomb force
+82767|not|strong ;; gravity
+82770|alt|2nd law of thermodynamics ;; second law
+82770|not|first law of thermodynamics ;; third law of thermodynamics
+82781|alt|40 cents ;; $0.40
+82781|not|4 ;; 400
+82786|alt|4 J ;; 4 joules
+82786|not|4000 ;; 1
+82798|not|50 ;; 0.02
+82799|alt|20 m/s^2
+82799|not|1.8 ;; 0.05
+82806|alt|millikan ;; robert a. millikan
+82806|not|J.J. Thomson ;; Rutherford
+82807|alt|1e-3 ;; 10^-3 ;; 1/1000
+82807|not|1000 ;; 0.01
+82812|alt|general theory of relativity ;; gr
+82812|not|special relativity
+82871|alt|change in momentum
+82871|not|work ;; force
+82897|alt|1, 2 ;; car braking and moon orbiting the earth
+82897|not|1, 2, 3 ;; 2
+82903|alt|the advanced photon source
+82903|not|advanced light source ;; linac coherent light source
+82914|alt|160 J
+82914|not|40 ;; 80
+82915|alt|5/3 ;; 1.7 n/cm^2
+82915|not|0.6 ;; 17
+82925|alt|electrical insulator ;; insulating ;; nonconductor
+82925|not|semiconductor ;; conductor
+82928|alt|doppler ;; the doppler effect
+82929|alt|quark
+82968|not|speed ;; acceleration
+82997|alt|3 only ;; statement 3
+83003|alt|3.9 n ;; 3.9 newtons
+83003|not|4 ;; 0.04
+83010|not|momentum ;; force
+83022|alt|neutrinos
+83031|alt|2 only
+83033|alt|relativistic heavy ion collider ;; the rhic
+83033|not|lhc ;; tevatron
+83039|alt|10000 ;; 10000 newtons ;; 1e4
+83039|not|25
+83053|alt|1 only
+83053|not|1 and 2 ;; 1, 3
+83065|alt|gluon
+83084|alt|neutrinos
+83084|not|electrons ;; quarks
+83085|not|lhc ;; rhic
+83101|alt|none of them ;; none of the above ;; zero
+83108|alt|alternating ;; ac current
+83111|alt|1, 3
+83147|alt|2, 3 ;; weight and velocity
+83148|alt|linear momentum
+83148|not|kinetic energy ;; angular momentum
+83149|not|780 ;; 260
+83155|alt|1e15 ;; 1 x 10^15 ;; 10 to the 15
+83155|not|10^-15 ;; 10^12
+83160|alt|antineutrinos ;; neutrino
+83160|not|photons ;; electrons
+83169|alt|strong force ;; strong interaction
+83169|not|weak ;; electromagnetic
+83192|not|frequency ;; wavelength
+83193|alt|1, 2
+83193|not|1, 2, 3 ;; 2
+83195|alt|2 only ;; tension
+83195|not|1 and 2 ;; 2 and 3
+83226|alt|electron
+83237|not|185
+83240|alt|photon ;; x-ray photons
+83248|alt|thermal radiation ;; radiant heat
+83248|not|convection ;; conduction
+83249|alt|radio, infrared, visible light, x-rays ;; 3 4 2 1
+83275|alt|archimedes principle ;; archimedes
+83275|not|pascal's principle ;; bernoulli's principle
+83276|alt|2 only ;; statement 2
+83293|alt|zero ;; 0 mph
+83293|not|40
+83294|not|15 ;; 20
+83329|alt|photovoltaics ;; photovoltaic cells ;; pv
+83330|alt|1, 3
+83336|alt|1.33 ;; four thirds ;; 4 over 3
+83336|not|2/3 ;; 4
+83338|alt|laser interferometer gravitational wave observatory
+83345|not|manometer ;; thermometer
+83354|alt|bec ;; bose einstein condensate ;; bose-einstein condensation
+83367|alt|2, 3
+83367|not|1, 2, 3 ;; 2
+83379|alt|1, 3
+83379|not|1, 2, 3 ;; 1 and 2
+83380|alt|2 only
+83380|not|1 and 2 ;; 3
+83411|alt|standing wave ;; stationary wave ;; standing waves
+83411|not|traveling ;; transverse
+83412|alt|work done
+83412|not|power ;; impulse
+83432|alt|resonant frequency ;; resonance
+83432|not|harmonic ;; fundamental
+83433|alt|1, 2 ;; water and light
+83433|not|2 ;; 2 and 3
+83435|alt|top ;; t quark
+83435|not|bottom quark ;; charm quark
+83465|alt|diamagnetic ;; diamagnetic effect
+83465|not|paramagnetism ;; ferromagnetism
+83472|alt|s ;; seconds
+83473|not|0.4 ;; 0.02
+83506|alt|10000 ;; 10^4 ;; 1e4
+83506|not|2 ;; 100
+83507|alt|5/4 Hz ;; 1.25 Hz
+83507|not|5/6 ;; 5/12
+83514|alt|potential difference ;; potential
+83514|not|current ;; resistance
+83515|alt|4 m/s
+83515|not|1 ;; 2
+83550|alt|focus ;; the focus
+83550|not|center of curvature ;; vertex
+83551|alt|3 only ;; statement 3
+83551|not|1 and 3 ;; 2 and 3
+83565|alt|dielectric material ;; dielectric insulator
+83569|alt|ct ;; computed tomography ;; x-ray tomography
+83569|not|radiography ;; MRI
+83598|alt|series circuit
+83598|not|parallel
+83599|not|0.75 ;; 1.33
+83603|alt|all of them ;; 1, 2, 3 ;; all three
+83620|alt|hz
+83634|alt|6 mV ;; 6 millivolts
+83634|not|0.006 ;; 1.5
+83649|alt|1 2 3
+83649|not|3, 2, 1 ;; 1, 3, 2
+83657|alt|nanothermometer
+83660|not|manometer ;; thermometer
+83663|alt|helium-4 ;; he-4
+83663|not|hydrogen ;; lithium
+83674|alt|kinetic ;; ke
+83674|not|potential energy ;; thermal energy
+83675|alt|3 cm/s^2
+83675|not|45 ;; 0.33
+83681|alt|pair annihilation ;; matter-antimatter annihilation
+83685|alt|0.6 l-atm ;; 0.6 liter-atmospheres
+83685|not|4.8 ;; 4.2
+83693|alt|25 cm ;; 25 centimeters
+83693|not|50 ;; 75
+83702|alt|neutron and proton ;; proton, neutron ;; protons and neutrons
+83707|not|89 ;; 895
+83708|not|fission
+83719|not|energy ;; angular momentum
+83736|alt|10 sqrt(3) ;; 10*sqrt(3) ;; 17.3
+83736|not|10 ;; 20
+83759|not|momentum ;; force
+83763|alt|8
+83774|not|7 ;; 17
+83779|alt|antinode
+83779|not|nodes
+83780|alt|5/6 ;; 0.83 a ;; 0.83 amps
+83780|not|1.2
+83808|alt|5:1 ;; 5 to 1
+83816|alt|86 degrees
+83816|not|54
+83824|not|15
+83829|alt|photoelectric ;; the photoelectric effect
+83829|not|compton effect
+83842|alt|c ;; the speed of light ;; light speed
+83845|alt|nonconductor ;; non-conductor ;; electrical insulator
+83862|alt|x-rays ;; xrays ;; hard x-rays
+83862|not|gamma ;; ultraviolet
+83865|alt|centripetal force
+83876|alt|4800 J ;; 4800 joules
+83876|not|2400 ;; 9600
+83877|alt|196 j ;; 196 joules
+83877|not|200 ;; 20
+83902|alt|infrared radiation ;; ir
+83902|not|ultraviolet ;; microwave
+83903|alt|strong interaction ;; strong nuclear interaction
+83903|not|weak nuclear force ;; electromagnetic force
+83917|alt|1 only
+83922|alt|newtons ;; n
+83922|not|kilogram ;; pascal
+83923|not|3600 ;; 75
+83945|alt|7.5e-14 ;; 7.5 x 10^-14 ;; 7.5*10^-14
+83945|not|7.5 x 10^-15 ;; 7.5 x 10^-12
+83946|alt|c ;; coulombs
+83946|not|ampere ;; farad
+83947|alt|670 N ;; 670 newtons
+83947|not|330 ;; 500
+83953|alt|polystyrene, glass, gold ;; 1 2 3
+83961|alt|normal force ;; normal reaction force
+83961|not|weight ;; applied force
+83962|not|26 ;; 144
+83967|alt|black body ;; blackbody radiator ;; black-body
+83968|alt|1 only ;; velocity
+83968|not|1 and 2 ;; 1, 2, 3
+83969|alt|joules ;; j
+83977|alt|destructive interference
+83977|not|constructive
+83978|alt|2, 3 ;; 2 3
+83978|not|1, 2, 3 ;; 2 only
+83990|alt|-273.15 ;; negative 273 ;; -273 c
+83998|alt|32 cm^3 ;; 32 ml ;; 32 cubic centimeters
+83998|not|368 ;; 8
+84026|alt|electrons
+84027|alt|-137 ;; negative 137 ;; -137.15
+84027|not|409 ;; -136
+84032|alt|capacitors ;; condenser
+84033|not|20 ;; 0.2
+84051|alt|3 only ;; horizontal speed
+84051|not|2 ;; 2 and 3
+84058|alt|resonant frequency
+84058|not|harmonic ;; fundamental
+84076|alt|ohms law ;; ohm
+84077|alt|2 and 3 ;; acceleration and force
+84077|not|1, 2, 3 ;; 2
+84093|alt|photons ;; gamma ray ;; gamma photon
+84093|not|neutron ;; electron
+84103|alt|1/4 ;; one quarter ;; 0.25
+84103|not|1/2 ;; 4
+84104|alt|9/4 times ;; 2.25 times
+84104|not|9 ;; 3/2
+84118|alt|0.83 ;; 5/6 ;; 0.8 m/s
+84118|not|5 ;; 0
+84119|alt|turbulent ;; turbulent flow
+84119|not|laminar
+84139|alt|travel time ;; least time
+84139|not|distance ;; energy
+84152|alt|kelvin scale ;; kelvins ;; k
+84152|not|celsius ;; rankine
+84160|alt|2 amps ;; 2 a ;; 2 amperes
+84160|not|18 ;; 0.5
+84161|alt|30 m ;; 30 meters
+84161|not|60 ;; 15
+84206|alt|5 kj ;; 5 kilojoules
+84217|alt|strong force ;; strong interaction
+84217|not|weak ;; electromagnetic
+84232|alt|1 and 2 ;; alpha and beta
+84232|not|1, 2, 3 ;; 2 and 3
+84252|alt|neutrino
+84252|not|photons ;; protons
+84258|alt|electrons
+84258|not|proton ;; neutron
+84271|alt|parabolic ;; a parabola
+84271|not|hyperbola ;; ellipse
+84272|alt|1 only ;; statement 1
+84272|not|1 and 3 ;; 3
+84293|alt|net torque ;; a torque
+84293|not|force ;; impulse
+84324|alt|6 rad/s ;; 2pi ;; 6.28
+84324|not|3 ;; 1
+84329|alt|6 times ;; 6x
+84329|not|5 ;; 36
+84341|alt|1 x 10^-16 ;; 1e-16 ;; 10 to the negative 16
+84341|not|10^-18 ;; 10^-15
+84342|alt|magnetocaloric material ;; caloric material
+84342|not|thermoelectric ;; piezoelectric
+84403|alt|1 N ;; 1 newton
+84403|not|4 ;; 0.25
+84420|alt|ultrasound ;; ultrasonic
+84420|not|infrasound ;; supersonic
+84458|alt|9 ;; 9 cm
+84458|not|1 ;; 18
+84464|q|["MultipleChoice What","What"]|Stray "MultipleChoice" label at the start of the question text
+84465|not|1.6 ;; 2
+84466|alt|kg and s ;; kilogram, second ;; kg, s
+84473|alt|12.5 g/ml ;; 12.5 g/cm^3 ;; 12.5
+84473|not|0.1 ;; 125
+84482|not|90 ;; 30
+84484|alt|turbine ;; water turbine ;; hydro turbine
+84484|not|generator
+84511|alt|9.81 ;; 9.8 n ;; 9.8 newtons
+84511|not|1 ;; 0.98
+84518|not|0.5 ;; 200
+84527|not|gas ;; liquid
+84535|alt|electron
+84535|not|protons ;; photons
+85177|alt|relative density ;; sg
+85186|alt|at the surface ;; on the surface ;; surface
+85186|not|at the center ;; at infinity
+85222|alt|h ;; henries
+85227|alt|2 v ;; 2 volts
+85227|not|0.5 ;; 1
+85251|alt|625 newton seconds ;; 625 Ns
+85256|alt|neutron moderator
+85299|alt|C-14 ;; carbon 14 ;; 14C
+85306|alt|quark
+85306|not|gluons ;; leptons
+85374|alt|angular momentum
+85382|alt|one ninth ;; 1/9th ;; 0.111
+85546|alt|semiconductor diode
+85548|alt|half the peak-to-peak
+85551|a|FREQUENCY|wavelength is not pitch; frequency is the answer (remove WAVELENGTH from ALSO ACCEPTED)
+85551|not|wavelength ;; amplitude
+85557|alt|electron ;; SEM ;; TEM
+85577|alt|0.67 ;; 0.667 ohms ;; two thirds
+85711|alt|Archimedes principle ;; Archimedes
+85716|alt|principle of superposition ;; wave superposition
+85723|alt|up and down quarks ;; u and d ;; up, down
+85723|not|up and strange ;; charm and strange
+87706|alt|225 K ;; 225 kelvins
+87710|alt|air, sea water, iron ;; 3 2 1 ;; 321
+87713|alt|one ninth ;; 1/9th
+88213|alt|1/10 ;; one tenth ;; 0.1 nm
+88214|alt|one half ;; 0.5 ;; half
+88221|alt|-260.15 ;; -260.2 ;; -260 C
+88229|alt|secondary color ;; secondary
+88230|alt|doubles ;; two ;; 2 times
+88241|alt|red, green, blue ;; RGB ;; red green blue
+88242|alt|Pauli exclusion ;; exclusion principle
+88246|alt|A ;; capital A ;; uppercase A
+88256|a|567|20 oz is 566.99 g so nearest gram is 567; 566 and 568 are wrong (remove from ALSO ACCEPTED)
+88261|alt|acceleration
+88277|alt|yellow light
+88278|alt|15 ;; 15 ohms ;; 15 Ω
+88286|alt|60 kg ;; 60 kilograms ;; same
+88289|alt|0.02 ;; 0.02 s ;; 1/50
+88293|alt|9 ;; 9 N ;; 9 newtons
+88305|alt|10^18, 10^15, 10^9 ;; 1e18, 1e15, 1e9
+88309|alt|686 ;; 686 N ;; 686 newtons
+88335|alt|0.1 ;; 0.1 m ;; 1/10
+88340|alt|8 ;; 8 radians per second ;; 8 rad/s
+88341|alt|5 ;; 5 s ;; 5 seconds
+88352|alt|scalar quantity
+88356|alt|antinode
+88357|alt|1/8 ;; one eighth ;; 0.125
+88372|alt|350 ;; 350 N
+88383|alt|refractive index ;; n
+88384|alt|7 V ;; 7 volts
+88393|alt|2 ;; 2 A ;; 2 amps
+88394|alt|12 ;; 12 N
+88409|alt|30 kg ;; 30 ;; 30 kilograms
+88410|alt|water, iron, aluminum, gold
+88437|alt|Boyle ;; Robert Boyle
+88438|alt|176 feet per second ;; 176 ft/s
+88443|alt|2 ;; 2x ;; doubles
+88443|not|4 ;; 1/2
+88444|alt|80 ;; 80 m
+88458|alt|tokamak reactor
+88459|alt|BEC ;; Bose Einstein condensate
+88474|alt|kWh ;; kilowatt-hour ;; kW-h
+88485|alt|gluons
+88485|not|photon ;; graviton
+88486|alt|625 J ;; 625 joules
+88490|alt|8 ;; 8 cm
+88505|alt|2 ;; two ;; doubles
+88505|not|4 ;; 1/2
+88521|alt|photon ;; virtual photons
+88522|alt|1, 1/2, 0 ;; 1 1/2 0
+88533|alt|density and confinement time ;; ion density, energy confinement time
+88537|alt|12 m/s^2 ;; 12 meters per second squared
+88568|alt|Galileo Galilei
+88569|alt|3.2 m ;; 3.2 meters
+88588|alt|instantaneous speed
+88589|alt|3 ;; 3 s
+88604|q|["Rutherford discovered that x-rays","Roentgen discovered that x-rays"]|X-rays were discovered by Roentgen, not Rutherford
+88605|alt|velocity, acceleration, magnetic field ;; velocity acceleration and magnetic field
+88605|not|speed
+88620|alt|hydrogen atom ;; H
+88632|alt|45 ;; 45 kilometers
+88636|alt|12 ;; 12 Hz ;; 12 beats/sec
+88648|alt|hysteresis effect
+88650|alt|neutron
+88651|alt|Q/V ;; C=Q/V ;; capacitance equals charge over voltage
+88665|alt|48 ;; $0.48 ;; 0.48 dollars
+88676|alt|electron
+88677|alt|1500 ;; 1500 N ;; 1500 newtons
+88682|alt|nuclear fission ;; splitting of the atom
+88683|alt|-64 ft/s ;; 64 ft/s downward ;; negative 64
+88699|alt|1.2 N
+88715|alt|alkali metals ;; group I ;; alkali
+88715|not|alkaline earth metals ;; noble gases
+88727|alt|Braggs ;; William Bragg and Lawrence Bragg
+88733|alt|60 Hz, AM, VHF, UV ;; 60 hertz AC current, AM radio, VHF TV, ultraviolet
+88748|alt|12 ohms ;; 12 Ω
+88749|alt|-2 m/s^2 ;; negative 2
+88749|not|2
+88765|alt|5 ;; 5 m
+88777|alt|Sudbury Neutrino Observatory ;; Sudbury Neutrino Detector
+88785|alt|16 ;; 16 A ;; 16 amps
+88786|alt|240000 ;; 240000 km/s ;; 2.4x10^5
+88802|alt|340 m/s ;; 340 meters per second
+88817|alt|4 ;; four ;; 4x
+88817|not|2 ;; 8
+88818|alt|blue pigment
+88829|alt|gravity, electromagnetic, strong, weak ;; gravity, electromagnetism, strong nuclear, weak nuclear
+88830|alt|9 ;; nine times ;; 9x
+88830|not|3 ;; 6
+88834|alt|11.5 ;; 11.5 m
+88844|alt|Wilhelm Roentgen ;; Roentgen ;; Rontgen
+88850|alt|1685 m ;; 1685 meters
+88874|alt|Pb
+88877|alt|sqrt(2) ;; 1.41 ;; root 2
+88878|alt|0.02 kWh ;; 0.02 kilowatt-hours ;; 0.020
+88897|alt|Po
+88898|alt|Ra
+88912|alt|49 ;; 49 m/s ;; 49 meters per second
+88923|alt|deuteron nucleus ;; deuterium nucleus
+88923|not|deuterium ;; proton
+88924|alt|muon lepton, pion meson, neutron baryon ;; lepton, meson, baryon
+88933|alt|quantum mechanics ;; quantum physics
+88934|alt|27.6 ;; 27.6 m
+88940|alt|focal distance
+88948|alt|O and H ;; oxygen and a proton ;; oxygen-17 and hydrogen
+88956|alt|silver, copper, gold, aluminum ;; Ag, Cu, Au, Al
+88964|alt|2/3, -1/3, -1/3 ;; +2/3, -1/3, -1/3
+88964|not|2/3, 1/3, 1/3 ;; 2/3, -1/3, 1/3
+88975|alt|electron-positron pair production ;; pair creation
+88976|alt|32 km/h ;; 32 kilometers per hour
+88977|alt|air, rubber, quartz, water ;; air rubber quartz water
+88993|alt|27.0 ;; 27 kJ ;; 27.0 kilojoules
+89008|alt|240, 360 ;; 240 Hz and 360 Hz ;; 240 hertz and 360 hertz
+89019|alt|polonium and francium ;; Po-209 and Fr-223 ;; polonium-209, francium-223
+89019|not|deuterium and polonium-209 ;; polonium-209 only
+89020|alt|water, aluminum, iron, tungsten
+89028|alt|Pb
+89043|alt|magenta light
+89044|alt|four ;; 4 times ;; 1/4
+89044|not|2 ;; 8
+89053|alt|torsion balance ;; Cavendish torsion balance
+89058|alt|Planck constant ;; Planck's ;; h
+89059|alt|cyan light ;; aqua
+89071|alt|it doubles ;; doubles ;; increases by a factor of 2
+89071|not|quadruples ;; halves
+89075|alt|45 ;; 45 degrees ;; pi/4
+89075|not|90 degrees ;; 30 degrees
+89087|alt|red, orange, yellow, green, blue, indigo, violet ;; ROYGBIV
+89090|alt|escape speed ;; escape velocity of Earth
+89106|alt|neutrinos
+89117|alt|centrifugal ;; the centrifugal force
+89117|not|centripetal force ;; Coriolis force
+89122|alt|infrasound ;; infrasonic sound
+89138|alt|second law of thermodynamics ;; 2nd law ;; second
+89138|not|first law ;; third law
+89150|alt|compression ;; compression stroke
+89154|alt|resonant frequency
+89166|alt|Johannes Kepler
+89175|alt|secondary ;; secondary colour
+89176|alt|Bragg law ;; Bragg equation ;; Bragg's equation
+89191|alt|green color
+89192|alt|1,000,000 ;; 10^6 ;; a million
+89192|not|1000 ;; 60
+89208|alt|amplitude-modulation
+89220|alt|coil ;; electromagnet
+89223|alt|bipolar junction transistor ;; BJT
+89240|alt|83 (bismuth) ;; atomic number 83
+89256|alt|2 ;; 2 N ;; 2 newtons
+89268|alt|air, water, wood, steel
+89272|alt|beat ;; beat frequency
+89288|alt|1 proton and 1 neutron ;; one neutron and one proton
+89302|alt|H ;; hydrogen atom
+89314|alt|AM, FM, UHF, microwaves
+89320|alt|resistor symbol
+89336|alt|Carnot ;; Carnot engine cycle
+89352|alt|Coulomb ;; Coulomb's law of electrostatics
+89363|alt|electromagnets ;; electro-magnet
+89374|alt|Archimedes principle ;; Archimedes
+89390|alt|16 ;; sixteen ;; 1/16
+89390|not|4 ;; 8
+89405|alt|fundamental frequency ;; first harmonic
+89416|alt|Franklin
+89417|alt|588 ;; 588 N
+89420|alt|dielectrics
+89421|alt|C-14 ;; carbon-14 ;; 14C
+89436|alt|thermal energy ;; heat energy
+89452|alt|Maxwell ;; James Maxwell
+89464|alt|Tesla
+89468|alt|6 ;; 6 N
+89484|alt|Mach
+89500|alt|photons ;; gamma photon
+89512|alt|0.33 ;; 1/3 ;; 0.33 uF
+89534|alt|20 ;; 20 m ;; 20 meters
+89562|alt|45 ;; 45 N
+89572|alt|three ;; electron, muon and tau
+89572|not|6 ;; 2
+89588|alt|39.2 ;; 39.2 m/s ;; 39.2 meters per second
+89596|alt|1000 pm ;; 10^3 ;; 1e3
+89596|not|100 ;; 0.001
+89616|alt|Wb ;; webers
+89619|alt|water at 1 C, water at 4 C, iron, silver
+89630|alt|gravitation ;; gravitational force
+89635|alt|Seaborg ;; Glenn T. Seaborg
+89652|alt|one sixteenth ;; 0.0625 ;; 1/16th
+89664|alt|10 ;; 10 N ;; 10 newtons to the right
+89664|not|70 N ;; 0 N
+89668|alt|ammonia, water, tin, iron
+89684|alt|10 ;; 10 ohms ;; 10 Ω
+89700|alt|36 ;; $0.36 ;; 0.36 dollars
+89712|alt|second law ;; second law of thermodynamics ;; 2nd law of thermodynamics
+89712|not|first law of thermodynamics ;; third law of thermodynamics
+89718|alt|Michelson-Morley ;; Michelson Morley experiment
+89733|alt|3.3 ;; 3.3 m ;; 3.3 meters
+89749|alt|9 ;; 9 times ;; nine times
+89761|alt|1.7 ;; 1.7 s ;; 1.7 seconds
+89771|alt|900 ;; 900 coulombs
+89786|alt|20 ;; 20 J ;; 20 joules
+89802|alt|2000 ;; 2000 N ;; 2 kN
+89814|alt|355 ;; 355 m/s ;; 355 meters per second
+91411|alt|red, blue, green ;; RGB ;; red green blue
+91869|alt|fiber optic ;; fibre optics ;; optical fiber
+91883|alt|0 ;; zero kg ;; none
+91904|alt|1/2 ;; half ;; one half
+91904|not|twice the fundamental ;; one third
+91916|alt|increase ;; it increases ;; speeds up
+91916|not|decreases ;; stays the same
+91922|alt|-40 ;; negative 40 ;; -40 degrees
+91945|alt|Rankine cycle
+91947|alt|bandpass filter ;; band-pass filter ;; electrical filter
+91948|alt|flip flop ;; latch ;; bistable multivibrator
+91955|alt|holograms ;; hologram ;; laser holography
+91989|alt|U-235 and U-238 ;; uranium 235 and uranium 238 ;; 235 and 238
+91991|alt|He
+92008|alt|8.3 ;; 8 minutes 20 seconds ;; 8.3 min
+92017|alt|intake, compression, power, exhaust ;; intake compression power exhaust
+92039|alt|hydrogen bomb ;; H-bomb ;; thermonuclear bomb
+92059|alt|sound navigation and ranging
+92062|alt|low ;; thin oil
+92062|not|high viscosity ;; medium viscosity
+91997|alt|Sv ;; sievert ;; millisieverts
+91997|not|grays ;; rads
+92076|alt|1 mile ;; about a mile ;; 1.6 km
+92110|alt|Pa ;; pascals
+92113|alt|120 dB ;; 120
+92119|alt|current leads voltage ;; voltage lags current by 90 degrees ;; current leads by 90
+92119|not|voltage leads current by 90 degrees ;; in phase
+92419|alt|F ;; farads
+92422|alt|20 m/s down ;; 20 m/s downward ;; -20 m/s
+92422|not|20 m/s up ;; 40 m/s down
+92427|alt|1.84 ;; 1.8 m ;; 1.84 meters
+92428|alt|1.22 ;; 1.2 s ;; 1.22 s
+92429|alt|2 ;; 2 m/s^2 ;; 2 m/s2
+92430|alt|4000 ;; 4000 J ;; 4 kJ
+92430|not|6000 joules ;; 4000 watts
+92431|alt|30 kg m/s ;; 30 kg*m/s ;; 30 Ns
+92433|alt|4 ;; 4 m/s ;; 4 meters per second
+92434|alt|6 ;; 6 m ;; 6 meters
+92435|alt|6 m/s up ;; 6 m/s upward ;; 6 meters per second upward
+92437|alt|1960 ;; 1960 J ;; 1.96 kJ
+92438|alt|4 ;; 4 W ;; 4 watt
+92444|alt|P.A.M. Dirac ;; Paul Dirac
+92445|alt|Maria Mayer ;; Mayer ;; Goeppert-Mayer
+92446|alt|200 ;; 200 W ;; 200 watt
+92447|alt|1000 ;; 1000 J ;; 1 kJ
+92447|not|100 joules ;; 10000 joules
+92449|alt|250 ;; 250 V/m ;; 250 N/C
+92450|alt|1.25 ;; 1.25 A ;; 1.25 amperes
+92451|alt|2 ;; 2 V ;; 2 volt
+92456|alt|1.33 ;; 4/3 F ;; 1.33 farads
+92456|not|6 farads ;; 3/4 farads
+92459|alt|200 ;; 200 C ;; 200 coulomb
+92460|alt|0 ;; zero current ;; no current
+92461|alt|a straight line ;; line ;; straight
+92461|not|circle ;; helix
+92465|alt|8/3 m ;; 2.67 m ;; 2.67 meters in front of the mirror
+92466|alt|-13.5 cm ;; 13.5 cm in front of the lens ;; 13.5 cm on the same side as the object
+92467|alt|electrostatic force ;; electromagnetic force ;; electric force
+92467|not|gravity ;; strong force
+92468|alt|electrons have wave properties ;; wave nature of electrons ;; electrons behave like waves
+92469|alt|2 ;; 2 m ;; 2 meters
+92472|alt|30 ;; 30 degrees ;; 30°
+92473|alt|2 ;; 2 m ;; 2 meters
+92475|alt|90 ;; 90 degrees ;; 90°
+92478|alt|1250 m/s ;; 1250 meters per second
+92481|alt|plasma state ;; plasma phase
+92482|alt|escape speed ;; escape velocity
+92483|alt|time ;; space-time
+92485|alt|transistors
+92486|alt|robots
+92487|alt|triple point of water ;; the triple point
+92487|not|critical point ;; boiling point
+92613|alt|wb
+92614|not|galvani
+92615|not|zero
+92616|not|infinite
+92617|alt|the outer surface ;; on the outer surface
+92619|alt|c ;; 3e8 m/s ;; 3 x 10^8 m/s
+92620|alt|0.25 m ;; 25 cm ;; 0.25 meters
+92620|not|4 meters
+92647|alt|direction of propagation ;; direction of travel ;; direction of wave motion
+92663|alt|less than ;; aged less
+92663|not|more than ;; the same
+92665|alt|49 kj ;; 49000 j ;; 49 kilojoules
+92666|alt|30 kg m/s ;; 30 n s ;; 30 newton seconds
+92667|alt|67.5 kw ;; 67500 w ;; 67.5 kilowatts
+92667|not|675 watts
+92668|alt|2 m/s ;; 2 meters per second
+92670|alt|250 n ;; 250 newtons
+92670|not|125 newtons
+92671|alt|relative density ;; sg
+92677|alt|beta minus ;; beta minus decay ;; beta
+92677|not|alpha decay ;; beta plus decay
+92679|alt|thixotropy
+92679|not|dilatant ;; rheopectic
+92680|alt|60 kj ;; 60 kilojoules ;; 60000 j
+92681|alt|x/4 ;; 0.25x ;; 1/4 x
+92681|not|x/2
+92682|alt|12.5 a ;; 12.5 amperes ;; 12.5 amps
+92684|not|critical point
+92698|alt|inverses ;; reciprocals ;; f=1/t
+92698|not|directly proportional
+92701|alt|associative ;; associativity ;; associative property of vector addition
+92702|alt|32 ft/s^2 down ;; 32 feet per second squared down ;; 32 ft/s^2 downward
+92703|alt|3 n s ;; 3 kg m/s ;; 3 newton seconds
+92705|alt|6 m/s^2 ;; 6 meters per second squared ;; 6 m/s2
+92706|not|2 m/s^2
+92709|alt|98 j ;; 100 j ;; 98 joules
+92710|alt|90 j ;; 90 joules
+92710|not|180 joules
+92716|alt|0 c ;; 0 degrees centigrade ;; 273 k
+92717|alt|parabolic ;; a parabola
+92718|alt|faraday ;; michael faraday
+92718|not|joseph henry
+92720|alt|de broglie ;; louis victor de broglie ;; broglie
+92721|alt|bardeen cooper schrieffer ;; bcs ;; bardeen, cooper, schrieffer
+92722|alt|compton ;; arthur compton
+92722|not|einstein
+92723|alt|toward the proton
+92727|alt|500 j ;; 500 joules
+92728|alt|circular ;; a circle
+92729|alt|repel ;; they repel
+92729|not|attract each other
+92731|alt|magnetic field ;; in the magnetic field
+92731|not|in an electric field
+92739|alt|land ;; edwin land
+92743|alt|1 s ;; 1 second ;; 1 sec
+92746|alt|2 m ;; 2 meters
+92800|alt|760 torr
+92801|alt|5 n ;; 5 newtons
+92803|alt|0 j ;; 0 joules ;; zero joules
+92804|alt|22.5 kj ;; 22 kj ;; 22000 j
+92821|alt|diverge ;; they diverge ;; spread out
+92821|not|converge
+92823|alt|baryon
+92823|not|mesons ;; hadrons
+92829|alt|planck ;; max karl ernst ludwig planck
+92830|alt|law of inertia ;; first law ;; newton's 1st law
+92831|alt|angular momentum conservation
+92831|not|conservation of energy
+92832|alt|newton's 3rd law ;; third law ;; 3rd law
+92832|not|newton's second law
+92833|alt|fusion
+92833|not|fission
+92834|alt|isotope
+92834|not|isomers ;; isobars
+92840|alt|it increases ;; increases ;; goes up
+92841|alt|rms ;; rms values ;; effective values
+92844|alt|infinity ;; at infinity ;; no image
+92846|alt|294 j ;; 300 j ;; 294 joules
+92850|alt|1.6e-19 j ;; 1.6 x 10^-19 j ;; 1.602e-19 j
+92851|alt|rutherford ;; ernest rutherford
+92852|alt|L/2 ;; lambda = L/2
+92852|not|wavelength = L
+92853|alt|4 mph ;; 4 miles/hour ;; 4 miles per hour
+92855|alt|concave lenses ;; diverging ;; concave
+92855|not|converging lenses ;; convex lenses
+92856|alt|4 s ;; 4 seconds ;; 4 sec
+92860|alt|cherenkov radiation ;; cherenkov ;; cerenkov effect
+92860|not|bremsstrahlung ;; synchrotron radiation
+92861|alt|he
+92861|not|hydrogen
+92862|alt|strong force ;; strong nuclear force ;; strong interaction
+92862|not|weak force ;; electromagnetic force
+92866|alt|carl anderson ;; anderson ;; carl d anderson
+92866|not|paul dirac
+92867|alt|einsteinium, fermium ;; einsteinium and fermium ;; fermium and einsteinium
+92892|alt|5 lbs ;; 5 lb ;; 5 pounds
+92893|alt|goes down ;; down ;; it goes down
+92893|not|remain the same ;; go up
+92919|alt|175 ;; 175 turns
+92928|alt|it heats up ;; heat up ;; gets warmer
+92928|not|cool off ;; remain the same
+92929|alt|increases ;; it increases ;; goes up
+92930|alt|2 s ;; 2 seconds ;; 2 sec
+92943|alt|increases ;; it increases ;; gets larger
+92943|not|decrease
+92947|alt|43 psi ;; 43.3 psi ;; 43.3 lb/in^2
+92949|alt|blue green ;; bluish green ;; green
+92950|alt|rayleigh ;; rayleigh scattering
+92950|not|mie scattering ;; compton scattering
+92951|alt|temperature ;; its temperature ;; absolute temperature
+92953|alt|tesla ;; t ;; gauss
+92953|not|weber
+92954|alt|4 s ;; 4 seconds ;; 4 sec
+92957|alt|52920 j ;; 52920 joules ;; 52.92 kj
+92959|alt|700 coils ;; 700 coils and 3 amps ;; 700 turns with 3 amps
+92965|alt|3 m ;; 3 meters
+92966|alt|11.0 ;; 11 to 1
+92967|alt|h2o ;; liquid water
+92970|alt|the water ;; light water ;; ordinary water
+92970|not|heavy water ;; graphite
+92981|alt|cosmic rays ;; cosmic radiation ;; outer space
+92982|alt|irene and frederic joliot-curie ;; irene joliot-curie and frederic joliot ;; the joliot-curies
+92982|not|marie and pierre curie
+92986|alt|10 minutes ;; 10.1 minutes ;; 10.2 minutes
+92990|alt|10 cents ;; $0.10 ;; 10 cents
+92991|alt|12 ft/s^2 ;; 12 feet per second squared ;; 12 ft/s2
+92996|alt|75% ;; 75 percent ;; 0.75
+92996|not|25 percent
+92999|alt|320 kj ;; 320 kilojoules ;; 320000 j
+93000|alt|5 ohms ;; 5 ohm
+93002|alt|2 s ;; 2 seconds ;; 2 sec
+93003|alt|20 a ;; 20 amps ;; 20 amperes
+93004|alt|6 strands ;; six
+93008|alt|particle nature ;; light is made of photons ;; light behaves as particles
+93008|not|wave nature of light
+93009|alt|64 atm ;; 64 atmospheres
+93009|not|8 atmospheres
+93011|alt|breeder ;; breeder reactor ;; fast breeder reactor
+93012|alt|adiabatic processes ;; adiabatic process
+93012|not|isothermal ;; isobaric
+93013|alt|0 ;; zero ;; 0 ft/s
+93015|alt|10 mm ;; 1 cm ;; 1 centimeter
+93020|alt|fe, co, ni ;; iron, nickel, cobalt ;; iron cobalt nickel
+93021|alt|2e17 ;; 2 x 10^17 ;; 2 x 10^17 atoms
+93025|alt|5 m/s^2 ;; 5 m/s2 ;; 5 meters per second squared
+93030|alt|longer ;; it is longer
+93030|not|shorter
+93036|alt|maxwell ;; james maxwell
+93037|alt|millikan ;; robert millikan ;; robert andrews millikan
+93038|alt|bohr ;; neils bohr ;; niels henrik david bohr
+93040|alt|180 c ;; 180 coulomb ;; 180 coulombs
+93041|alt|5 a ;; 5 amperes ;; 5 amps
+93042|alt|west ;; toward the charge
+93042|not|east
+93045|alt|6 f ;; 6 farads ;; 6
+93046|alt|250 w ;; 250 watts
+93047|alt|lower ;; it is lower
+93047|not|higher
+93048|alt|10/3 ohms ;; 3.33 ohms ;; 3.33
+93049|alt|the same ;; same ;; equal
+93050|alt|shorter ;; shorter than
+93050|not|longer than
+93051|alt|real image
+93052|alt|virtual image
+93053|alt|frequency ;; the frequency
+93053|not|wavelength ;; speed
+93054|alt|sound wave ;; sound ;; a sound wave
+93055|alt|away from the normal ;; away ;; away from
+93055|not|toward the normal
+93056|alt|virtual image
+93057|alt|concave ;; concave mirror ;; a concave mirror
+93057|not|convex mirror ;; plane mirror
+93059|alt|5 s ;; 5 seconds ;; 5 sec
+93060|alt|decreases ;; decrease ;; it decreases
+93060|not|increases
+93063|alt|gamma ;; gamma rays ;; gamma radiation
+93063|not|alpha ;; beta
+93065|alt|red green blue ;; rgb ;; red, green, blue
+93066|alt|diffraction ;; wave diffraction
+93071|alt|decreases ;; decrease ;; decreases slightly
+93073|alt|mach ;; mach number ;; the mach number

@@ -73,6 +73,9 @@
 {"i":77755,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"Why are there no human vaccines against bacteriophages?","a":{"t":"BACTERIOPHAGES DO NOT INFECT HUMANS","ac":["BACTERIOPHAGES ONLY INFECT PROKARYOTES"]},"pg":4,"x":"The answer is an explanation, not a short answer"},
 {"i":125598,"qt":"tossup","n":26,"s":"energy","f":"SA","q":"What scientist received the Nobel Prize for perfecting a technique for refining uranium?","a":{"t":"MARIE CURIE"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
+{"rl": "Set 8 · Round 7", "r": 7, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-7-A.pdf","q":[
+{"i":80069,"s":"phys","f":"MC","qt":"bonus","n":16,"q":"A 100 watt light bulb is on for 10 hours in the U.S. What is the average approximate cost in electricity for that one hour?","a":{"t":"$.10","l":"X"},"c":{"W":"$.02","X":"$.10","Y":"$.25","Z":"$.50"},"pg":8,"x":"One hour of a 100 watt bulb is 0.1 kilowatt hours, about 1 to 2 cents, so $.02 is closest."}
+]},
 {"rl": "Set 2 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-2/sample_questions_r8.pdf","q":[
 {"i":75826,"s":"energy","f":"MC","qt":"tossup","n":10,"q":"Which of the following is the most common cause of deaths in American women between the ages of 20 and 40?","a":{"t":"breast cancer","l":"X"},"c":{"W":"AIDS","X":"breast cancer","Y":"colon cancer","Z":"heart attacks"},"pg":5,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":75843,"s":"energy","f":"SA","qt":"bonus","n":18,"q":"Order the following from the least used energy source to produce electricity in the U.S.A. to the most: hydroelectricity, oil, coal, nuclear","a":{"t":"HYDROELECTRICITY, OIL, NUCLEAR, COAL"},"pg":9,"x":"Oil supplies about 1 to 3 percent of US electricity, less than hydro at about 7 percent"}

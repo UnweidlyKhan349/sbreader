@@ -38,7 +38,7 @@
 [
 {"i":89043,"m":0,"set":{"n":10}}],
 [
-{"i":89044,"m":0,"set":{"n":10}}],
+{"i":89044,"m":0,"set":{"n":10,"a.ac":["4 times","1/4"]}}],
 [
 {"i":89045,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
@@ -56,7 +56,7 @@
 [
 {"i":89052,"m":0,"set":{"n":15,"q":"The WHO is the abbreviated name for what international scientific organization?"}}],
 [
-{"i":89053,"m":0,"set":{"s":"phys","n":15}}],
+{"i":89053,"m":0,"set":{"s":"phys","n":15,"a.ac":["Cavendish torsion balance"]}}],
 [
 {"i":89054,"m":0,"set":{"n":16}}],
 [
@@ -66,9 +66,9 @@
 [
 {"i":89057,"m":0,"set":{"n":17,"a.ac":["C, H, O"]}}],
 [
-{"i":89058,"m":0,"set":{"n":18,"q":"What is the name for the physical constant with a value of 6.62 × 10^-27 erg seconds?"}}],
+{"i":89058,"m":0,"set":{"n":18,"q":"What is the name for the physical constant with a value of 6.62 × 10^-27 erg seconds?","a.ac":["h"]}}],
 [
-{"i":89059,"m":0,"set":{"n":18}}],
+{"i":89059,"m":0,"set":{"n":18,"a.ac":["TURQUOISE","aqua"]}}],
 [
 {"i":89060,"m":0,"set":{"n":19},"sub":{"a":["t","l"]}}],
 [
@@ -92,7 +92,7 @@
 [
 {"i":89070,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
-{"i":89071,"m":0,"set":{"n":24,"a.t":"DOUBLED","a.ac":["DOUBLES","IT IS DOUBLED","IT DOUBLES","2 TIMES"]}}],
+{"i":89071,"m":0,"set":{"n":24,"a.t":"DOUBLED","a.ac":["DOUBLES","IT IS DOUBLED","IT DOUBLES","2 TIMES","increases by a factor of 2"]}}],
 [
 {"i":89072,"m":0,"set":{"n":25}}],
 [
@@ -124,13 +124,13 @@
 [
 {"i":89086,"m":0,"set":{"s":"chem","n":7},"sub":{"a":["t","l"]}}],
 [
-{"i":89087,"m":0,"set":{"s":"phys","n":7,"a.t":"RED, ORANGE, YELLOW, GREEN, BLUE, INDIGO, AND VIOLET"}}],
+{"i":89087,"m":0,"set":{"s":"phys","n":7,"a.t":"RED, ORANGE, YELLOW, GREEN, BLUE, INDIGO, AND VIOLET","a.ac":["ROYGBIV"]}}],
 [
 {"i":89088,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
 {"i":89089,"m":0,"set":{"n":8}}],
 [
-{"i":89090,"m":0,"set":{"n":9}}],
+{"i":89090,"m":0,"set":{"n":9,"a.ac":["escape speed","escape velocity of Earth"]}}],
 [
 {"i":89091,"m":0,"set":{"n":10}}],
 [
@@ -194,7 +194,7 @@
 [
 {"i":89121,"m":0,"set":{"n":25,"a.ac":["isoelectric pH"]}}],
 [
-{"i":89122,"m":0,"set":{"n":1}}],
+{"i":89122,"m":0,"set":{"n":1,"a.ac":["infrasound","infrasonic sound"]}}],
 [
 {"i":89123,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
@@ -226,7 +226,7 @@
 [
 {"i":89137,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
-{"i":89138,"m":0,"set":{"n":9}}],
+{"i":89138,"m":0,"set":{"n":9,"a.ac":["2nd law"]}}],
 [
 {"i":89139,"m":0,"set":{"n":10}}],
 [
@@ -282,7 +282,7 @@
 [
 {"i":89165,"m":0,"set":{"n":23},"sub":{"a":["t","l"]}}],
 [
-{"i":89166,"m":0,"set":{"n":23}}],
+{"i":89166,"m":0,"set":{"n":23,"a.ac":["Johannes Kepler"]}}],
 [
 {"i":89167,"m":0,"set":{"n":24,"q":"What is the pH of a solution with a hydronium ion concentration of 1 × 10^-8 moles/dm^3?"},"sub":{"a":["t","l"]}}],
 [
@@ -300,9 +300,9 @@
 [
 {"i":89174,"m":0,"set":{"n":2,"a.ac":["beta-glucose","d-glucose"]}}],
 [
-{"i":89175,"m":0,"set":{"n":3}}],
+{"i":89175,"m":0,"set":{"n":3,"a.ac":["secondary colour"]}}],
 [
-{"i":89176,"m":0,"set":{"n":3}}],
+{"i":89176,"m":0,"set":{"n":3,"a.ac":["Bragg equation","Bragg's equation"]}}],
 [
 {"i":89177,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
@@ -334,7 +334,7 @@
 [
 {"i":89191,"m":0,"set":{"n":11}}],
 [
-{"i":89192,"m":0,"set":{"n":11}}],
+{"i":89192,"m":0,"set":{"n":11,"a.ac":["1,000,000","10^6","a million"]}}],
 [
 {"i":89193,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
@@ -396,7 +396,7 @@
 [
 {"i":89222,"m":0,"set":{"n":1}}],
 [
-{"i":89223,"m":0,"set":{"n":2}}],
+{"i":89223,"m":0,"set":{"n":2,"a.ac":["bipolar junction transistor","BJT"]}}],
 [
 {"i":89224,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
@@ -430,7 +430,7 @@
 [
 {"i":89239,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
-{"i":89240,"m":0,"set":{"n":10}}],
+{"i":89240,"m":0,"set":{"n":10,"a.ac":["83 (bismuth)","atomic number 83"]}}],
 [
 {"i":89241,"m":0,"set":{"n":11,"a.ac":["pea plants","pisum sativum"]}}],
 [
@@ -554,7 +554,7 @@
 [
 {"i":89301,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
 [
-{"i":89302,"m":0,"set":{"n":17}}],
+{"i":89302,"m":0,"set":{"n":17,"a.ac":["hydrogen atom"]}}],
 [
 {"i":89303,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
@@ -578,7 +578,7 @@
 [
 {"i":89313,"m":0,"set":{"n":23},"sub":{"a":["t","l"]}}],
 [
-{"i":89314,"m":0,"set":{"n":23}}],
+{"i":89314,"m":0,"set":{"n":23,"a.ac":["AM, FM, UHF, microwaves"]}}],
 [
 {"i":89315,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
@@ -590,7 +590,7 @@
 [
 {"i":89319,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
-{"i":89320,"m":0,"set":{"n":1}}],
+{"i":89320,"m":0,"set":{"n":1,"a.ac":["resistor symbol"]}}],
 [
 {"i":89321,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
@@ -622,7 +622,7 @@
 [
 {"i":89335,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
-{"i":89336,"m":0,"set":{"n":9}}],
+{"i":89336,"m":0,"set":{"n":9,"a.ac":["Carnot engine cycle"]}}],
 [
 {"i":89337,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
@@ -654,7 +654,7 @@
 [
 {"i":89351,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
 [
-{"i":89352,"m":0,"set":{"n":17}}],
+{"i":89352,"m":0,"set":{"n":17,"a.ac":["Coulomb's law of electrostatics"]}}],
 [
 {"i":89353,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
@@ -730,7 +730,7 @@
 [
 {"i":89389,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
-{"i":89390,"m":0,"set":{"n":11}}],
+{"i":89390,"m":0,"set":{"n":11,"a.ac":["sixteen","1/16"]}}],
 [
 {"i":89391,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
@@ -760,7 +760,7 @@
 [
 {"i":89404,"m":0,"set":{"n":18,"a.ac":["H2, N2, O2, F2, Cl2, Br2, I2, At2","h2, n2, o2, f2, cl2","hydrogen, nitrogen, oxygen, fluorine, chlorine","hydrogen, nitrogen, oxygen, chlorine, bromine"]}}],
 [
-{"i":89405,"m":0,"set":{"n":19}}],
+{"i":89405,"m":0,"set":{"n":19,"a.ac":["FUNDAMENTAL TONE","fundamental frequency","first harmonic"]}}],
 [
 {"i":89406,"m":0,"set":{"n":20,"a.ac":["dwarf galaxies"]}}],
 [
@@ -822,7 +822,7 @@
 [
 {"i":89435,"m":0,"set":{"n":9,"a.t":"200 MILLILITERS"}}],
 [
-{"i":89436,"m":0,"set":{"n":10,"q":"A bullet of mass m travelling at velocity v has a kinetic energy of ½mv^2 when it strikes a ballistic pendulum of mass 1000 grams. The kinetic energy of the two masses moving together just after the moment of impact is about a thousand times smaller than ½mv^2. What has most of the bullet’s initial kinetic energy been converted to?"}}],
+{"i":89436,"m":0,"set":{"n":10,"q":"A bullet of mass m travelling at velocity v has a kinetic energy of ½mv^2 when it strikes a ballistic pendulum of mass 1000 grams. The kinetic energy of the two masses moving together just after the moment of impact is about a thousand times smaller than ½mv^2. What has most of the bullet’s initial kinetic energy been converted to?","a.ac":["thermal energy","heat energy"]}}],
 [
 {"i":89437,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
@@ -854,7 +854,7 @@
 [
 {"i":89451,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
-{"i":89452,"m":0,"set":{"n":18}}],
+{"i":89452,"m":0,"set":{"n":18,"a.ac":["MAXWELL","James Maxwell"]}}],
 [
 {"i":89454,"m":0,"set":{"n":19,"a.t":"NEUTROPHIL","a.ac":["POLYMORPHONUCLEAR LEUKOCYTE","PMN","polymorphonuclear neutrophil"]}}],
 [
@@ -876,7 +876,7 @@
 [
 {"i":89463,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
-{"i":89464,"m":0,"set":{"n":24}}],
+{"i":89464,"m":0,"set":{"n":24,"a.ac":["Tesla"]}}],
 [
 {"i":89465,"m":0,"set":{"n":25},"sub":{"a":["t","l"]}}],
 [
@@ -1176,7 +1176,7 @@
 [
 {"i":89615,"m":0,"set":{"n":25},"sub":{"a":["t","l"]}}],
 [
-{"i":89616,"m":0,"set":{"n":25}}],
+{"i":89616,"m":0,"set":{"n":25,"a.ac":["Wb"]}}],
 [
 {"i":89617,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
@@ -1204,7 +1204,7 @@
 [
 {"i":89629,"m":0,"set":{"s":"bio","n":7,"a.t":"nematodes"},"sub":{"a":["t","l"]}}],
 [
-{"i":89630,"m":0,"set":{"s":"phys","n":7}}],
+{"i":89630,"m":0,"set":{"s":"phys","n":7,"a.ac":["gravitation","gravitational force"]}}],
 [
 {"i":89631,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
@@ -1214,7 +1214,7 @@
 [
 {"i":89634,"m":0,"set":{"n":9,"a.ac":["METHANOIC ACID","hcooh"]}}],
 [
-{"i":89635,"m":0,"set":{"n":10}}],
+{"i":89635,"m":0,"set":{"n":10,"a.ac":["Glenn T. Seaborg"]}}],
 [
 {"i":89636,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
@@ -1248,7 +1248,7 @@
 [
 {"i":89651,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
-{"i":89652,"m":0,"set":{"n":18}}],
+{"i":89652,"m":0,"set":{"n":18,"a.ac":["one sixteenth","1/16th"]}}],
 [
 {"i":89653,"m":0,"set":{"n":19,"a.t":"meroblastic cleavage","a.l":"X"},"sub":{"a":["t","l"]}}],
 [
@@ -1272,7 +1272,7 @@
 [
 {"i":89663,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
-{"i":89664,"m":0,"set":{"n":24}}],
+{"i":89664,"m":0,"set":{"n":24,"a.ac":["10 newtons to the right"]}}],
 [
 {"i":89665,"m":0,"set":{"n":25},"sub":{"a":["t","l"]}}],
 [
@@ -1280,7 +1280,7 @@
 [
 {"i":89667,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
-{"i":89668,"m":0,"set":{"n":1}}],
+{"i":89668,"m":0,"set":{"n":1,"a.ac":["ammonia, water, tin, iron"]}}],
 [
 {"i":89669,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
@@ -1344,7 +1344,7 @@
 [
 {"i":89699,"m":0,"set":{"n":17,"c.Z":"Avogadro’s number"},"sub":{"a":["t","l"]}}],
 [
-{"i":89700,"m":0,"set":{"n":17,"a.t":"36 CENTS"}}],
+{"i":89700,"m":0,"set":{"n":17,"a.t":"36 CENTS","a.ac":["$0.36","0.36 dollars"]}}],
 [
 {"i":89701,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
@@ -1368,7 +1368,7 @@
 [
 {"i":89711,"m":0,"set":{"n":23},"sub":{"a":["t","l"]}}],
 [
-{"i":89712,"m":0,"set":{"n":23}}],
+{"i":89712,"m":0,"set":{"n":23,"a.ac":["2nd law of thermodynamics"]}}],
 [
 {"i":89713,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
@@ -1442,7 +1442,7 @@
 [
 {"i":89748,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
 [
-{"i":89749,"m":0,"set":{"n":17,"a.t":"9 TIMES FARTHER"}}],
+{"i":89749,"m":0,"set":{"n":17,"a.t":"9 TIMES FARTHER","a.ac":["9 times","nine times"]}}],
 [
 {"i":89750,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [

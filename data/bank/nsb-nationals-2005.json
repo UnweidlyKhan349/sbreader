@@ -38,7 +38,7 @@
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3560","q":[
 {"i":89043,"s":"phys","f":"SA","qt":"tossup","n":10,"q":"What secondary color of light is produced by mixing the primary colors of red and blue?","a":{"t":"MAGENTA"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3560","q":[
-{"i":89044,"s":"phys","f":"SA","qt":"bonus","n":10,"q":"If the distance separating two charges is doubled, the force between them decreases by what multiple factor?","a":{"t":"4"}}]},
+{"i":89044,"s":"phys","f":"SA","qt":"bonus","n":10,"q":"If the distance separating two charges is doubled, the force between them decreases by what multiple factor?","a":{"t":"4","ac":["4 times","1/4"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3561","q":[
 {"i":89045,"s":"bio","f":"MC","qt":"tossup","n":11,"q":"Proteins made up of two or more polypeptide chains are said to possess:","c":{"W":"a resistance to denaturation","X":"a quaternary structure","Y":"a tertiary structure","Z":"an enzymatic refractory period"},"a":{"t":"a quaternary structure","l":"X"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3561","q":[
@@ -56,7 +56,7 @@
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3565","q":[
 {"i":89052,"s":"energy","f":"SA","qt":"tossup","n":15,"q":"The WHO is the abbreviated name for what international scientific organization?","a":{"t":"WORLD HEALTH ORGANIZATION"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3565","q":[
-{"i":89053,"s":"phys","f":"SA","qt":"bonus","n":15,"q":"What type of balance is used for measuring forces of very small magnitudes by how much twist they cause in a fiber or wire?","a":{"t":"TORSION BALANCE"}}]},
+{"i":89053,"s":"phys","f":"SA","qt":"bonus","n":15,"q":"What type of balance is used for measuring forces of very small magnitudes by how much twist they cause in a fiber or wire?","a":{"t":"TORSION BALANCE","ac":["Cavendish torsion balance"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3566","q":[
 {"i":89054,"s":"energy","f":"SA","qt":"tossup","n":16,"q":"What is the field of GENERAL SCIENCE that deals with designing computer systems that can recognize spoken words:","a":{"t":"VOICE RECOGNITION","ac":["SPEECH RECOGNITION"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3566","q":[
@@ -66,9 +66,9 @@
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3567","q":[
 {"i":89057,"s":"chem","f":"SA","qt":"bonus","n":17,"q":"Carbohydrates are made of what three elements?","a":{"t":"CARBON, HYDROGEN, OXYGEN","ac":["C, H, O"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3568","q":[
-{"i":89058,"s":"phys","f":"SA","qt":"tossup","n":18,"q":"What is the name for the physical constant with a value of 6.62 × 10^-27 erg seconds?","a":{"t":"PLANCK’S CONSTANT"}}]},
+{"i":89058,"s":"phys","f":"SA","qt":"tossup","n":18,"q":"What is the name for the physical constant with a value of 6.62 × 10^-27 erg seconds?","a":{"t":"PLANCK’S CONSTANT","ac":["h"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3568","q":[
-{"i":89059,"s":"phys","f":"SA","qt":"bonus","n":18,"q":"If blue light is combined with green light, what color of light is produced?","a":{"t":"CYAN","ac":["TURQUOISE"]}}]},
+{"i":89059,"s":"phys","f":"SA","qt":"bonus","n":18,"q":"If blue light is combined with green light, what color of light is produced?","a":{"t":"CYAN","ac":["TURQUOISE","aqua"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3569","q":[
 {"i":89060,"s":"bio","f":"MC","qt":"tossup","n":19,"q":"A good light microscope has a resolving power of about:","c":{"W":"0.5 millimeters","X":"0.5 nanometers","Y":"0.5 microns","Z":"5 nanometers"},"a":{"t":"0.5 microns","l":"Y"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3569","q":[
@@ -92,7 +92,7 @@
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3574","q":[
 {"i":89070,"s":"phys","f":"MC","qt":"tossup","n":24,"q":"When a person whirls a rock on the end of a string and maintains it in uniform circular motion, the force exerted on the rock is most accurately referred to as:","c":{"W":"centrifugal","X":"centripetal","Y":"rotational","Z":"center fleeing"},"a":{"t":"centripetal","l":"X"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3574","q":[
-{"i":89071,"s":"phys","f":"SA","qt":"bonus","n":24,"q":"For two objects separated by a distance d, if the mass of one of the objects is doubled, what will happen to the gravitational attraction between them?","a":{"t":"DOUBLED","ac":["DOUBLES","IT IS DOUBLED","IT DOUBLES","2 TIMES"]}}]},
+{"i":89071,"s":"phys","f":"SA","qt":"bonus","n":24,"q":"For two objects separated by a distance d, if the mass of one of the objects is doubled, what will happen to the gravitational attraction between them?","a":{"t":"DOUBLED","ac":["DOUBLES","IT IS DOUBLED","IT DOUBLES","2 TIMES","increases by a factor of 2"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3575","q":[
 {"i":89072,"s":"bio","f":"SA","qt":"tossup","n":25,"q":"The biological term for programmed cell death is:","a":{"t":"APOPTOSIS"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3575","q":[
@@ -124,13 +124,13 @@
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3582","q":[
 {"i":89086,"s":"chem","f":"MC","qt":"tossup","n":7,"q":"Which of the following correctly describes STP:","c":{"W":"4° C at 1 Atmosphere","X":"0° C at 0 Atmosphere","Y":"23° C at 1 Atmosphere","Z":"0° C at 1 Atmosphere"},"a":{"t":"0° C at 1 Atmosphere","l":"Z"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3582","q":[
-{"i":89087,"s":"phys","f":"SA","qt":"bonus","n":7,"q":"What are the 7 colors that Newton used to describe the visible light spectrum:","a":{"t":"RED, ORANGE, YELLOW, GREEN, BLUE, INDIGO, AND VIOLET"}}]},
+{"i":89087,"s":"phys","f":"SA","qt":"bonus","n":7,"q":"What are the 7 colors that Newton used to describe the visible light spectrum:","a":{"t":"RED, ORANGE, YELLOW, GREEN, BLUE, INDIGO, AND VIOLET","ac":["ROYGBIV"]}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3583","q":[
 {"i":89088,"s":"energy","f":"MC","qt":"tossup","n":8,"q":"A typical CD-ROM can hold a maximum of about how much data?","c":{"W":"650 MB","X":"1.5 GB","Y":"2.5 GB","Z":"15 GB"},"a":{"t":"650 MB","l":"W"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3583","q":[
 {"i":89089,"s":"energy","f":"SA","qt":"bonus","n":8,"q":"What does the acronym CPU stand for?","a":{"t":"CENTRAL PROCESSING UNIT"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3584","q":[
-{"i":89090,"s":"phys","f":"SA","qt":"bonus","n":9,"q":"What is the term for the speed at which an object will overcome the gravitational attraction of the Earth?","a":{"t":"ESCAPE VELOCITY"}}]},
+{"i":89090,"s":"phys","f":"SA","qt":"bonus","n":9,"q":"What is the term for the speed at which an object will overcome the gravitational attraction of the Earth?","a":{"t":"ESCAPE VELOCITY","ac":["escape speed","escape velocity of Earth"]}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3585","q":[
 {"i":89091,"s":"bio","f":"SA","qt":"tossup","n":10,"q":"What kingdom of organisms does a professional Mycologist study?","a":{"t":"FUNGI"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3585","q":[
@@ -194,7 +194,7 @@
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3600","q":[
 {"i":89121,"s":"chem","f":"SA","qt":"bonus","n":25,"q":"What is the term for the pH at which an amino acid or protein becomes electrically neutral?","a":{"t":"ISOELECTRIC POINT","ac":["isoelectric pH"]}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3601","q":[
-{"i":89122,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Sound frequencies below 16 Hertz are usually referred to by scientists as:","a":{"t":"INFRASONIC"}}]},
+{"i":89122,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Sound frequencies below 16 Hertz are usually referred to by scientists as:","a":{"t":"INFRASONIC","ac":["infrasound","infrasonic sound"]}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3602","q":[
 {"i":89123,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"Another name for heavy water is:","c":{"W":"ice","X":"salt water","Y":"deuterium","Z":"deuterium oxide"},"a":{"t":"deuterium oxide","l":"Z"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3602","q":[
@@ -226,7 +226,7 @@
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3609","q":[
 {"i":89137,"s":"phys","f":"MC","qt":"tossup","n":9,"q":"AM radio stations have carrier frequencies of about:","c":{"W":"530 megahertz to 1600 megahertz","X":"680 megahertz to 1500 megahertz","Y":"280 kilohertz to 1400 kilohertz","Z":"530 kilohertz to 1600 kilohertz"},"a":{"t":"530 kilohertz to 1600 kilohertz","l":"Z"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3609","q":[
-{"i":89138,"s":"phys","f":"SA","qt":"bonus","n":9,"q":"Heat cannot pass from a cooler substance to a warmer substance without some other process being involved. This is an example of which law of thermodynamics?","a":{"t":"THE SECOND LAW"}}]},
+{"i":89138,"s":"phys","f":"SA","qt":"bonus","n":9,"q":"Heat cannot pass from a cooler substance to a warmer substance without some other process being involved. This is an example of which law of thermodynamics?","a":{"t":"THE SECOND LAW","ac":["2nd law"]}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3610","q":[
 {"i":89139,"s":"chem","f":"SA","qt":"tossup","n":10,"q":"How many significant figures are there in the number 0.0036:","a":{"t":"2"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3610","q":[
@@ -282,7 +282,7 @@
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3623","q":[
 {"i":89165,"s":"phys","f":"MC","qt":"tossup","n":23,"q":"A major advancement in modern science began with the 1946 announcement in the journal “Science” that Oak Ridge Laboratory would make this available to qualified scientists:","c":{"W":"mass produced penicillin","X":"x-ray machines","Y":"radioactive isotopes","Z":"the first electron microscope"},"a":{"t":"radioactive isotopes","l":"Y"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3623","q":[
-{"i":89166,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"Who determined that the square of a planet’s period is proportional to the cube of its average distance from the sun?","a":{"t":"KEPLER"}}]},
+{"i":89166,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"Who determined that the square of a planet’s period is proportional to the cube of its average distance from the sun?","a":{"t":"KEPLER","ac":["Johannes Kepler"]}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3624","q":[
 {"i":89167,"s":"chem","f":"MC","qt":"tossup","n":24,"q":"What is the pH of a solution with a hydronium ion concentration of 1 × 10^-8 moles/dm^3?","c":{"W":"7","X":"6","Y":"8","Z":"7.5"},"a":{"t":"8","l":"Y"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3624","q":[
@@ -300,9 +300,9 @@
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3627","q":[
 {"i":89174,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"Cellulose is a polymer of repeating units of what molecule?","a":{"t":"GLUCOSE","ac":["beta-glucose","d-glucose"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3628","q":[
-{"i":89175,"s":"phys","f":"SA","qt":"tossup","n":3,"q":"A color made from the addition of two primary colors is called:","a":{"t":"SECONDARY COLOR"}}]},
+{"i":89175,"s":"phys","f":"SA","qt":"tossup","n":3,"q":"A color made from the addition of two primary colors is called:","a":{"t":"SECONDARY COLOR","ac":["secondary colour"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3628","q":[
-{"i":89176,"s":"phys","f":"SA","qt":"bonus","n":3,"q":"What law yields an equation that is used in determining crystal structure from interference patterns produced by monochromatic X-rays?","a":{"t":"BRAGG’S LAW"}}]},
+{"i":89176,"s":"phys","f":"SA","qt":"bonus","n":3,"q":"What law yields an equation that is used in determining crystal structure from interference patterns produced by monochromatic X-rays?","a":{"t":"BRAGG’S LAW","ac":["Bragg equation","Bragg's equation"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3629","q":[
 {"i":89177,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"Which of the following is NOT true about meteorites:","c":{"W":"most of the meteorites that have been found have a high iron content","X":"iron meteorites often contain 10 - 20% nickel","Y":"most of the iron meteorites are octahedrites","Z":"on rare occasions, acid-etched iron meteorites display a pattern called the Widmanstatten pattern"},"a":{"t":"on rare occasions, acid-etched iron meteorites display a pattern called the Widmanstatten pattern","l":"Z"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3629","q":[
@@ -334,7 +334,7 @@
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3636","q":[
 {"i":89191,"s":"phys","f":"SA","qt":"tossup","n":11,"q":"When a green colored object is illuminated by a green light it will appear as what color to the human eye?","a":{"t":"GREEN"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3636","q":[
-{"i":89192,"s":"phys","f":"SA","qt":"bonus","n":11,"q":"How many more times louder is 70 decibels than 10 decibels?","a":{"t":"ONE MILLION"}}]},
+{"i":89192,"s":"phys","f":"SA","qt":"bonus","n":11,"q":"How many more times louder is 70 decibels than 10 decibels?","a":{"t":"ONE MILLION","ac":["1,000,000","10^6","a million"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3637","q":[
 {"i":89193,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"According to Kepler’s Third Law, plotting the squares of the periods of the planet against the cubes of the semi-major axes of their orbits will result in what sort of graph:","c":{"W":"a parabolic line","X":"a straight line","Y":"an irregular jagged line","Z":"a hyperbolic line"},"a":{"t":"a straight line","l":"X"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3637","q":[
@@ -396,7 +396,7 @@
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/bonus/3651","q":[
 {"i":89222,"s":"chem","f":"SA","qt":"bonus","n":1,"q":"What is the only known substance for which there is no triple point:","a":{"t":"HELIUM"}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/tossup/3652","q":[
-{"i":89223,"s":"phys","f":"SA","qt":"tossup","n":2,"q":"What is the name of the device that is made by combining two basic types of solid state rectifiers allowing the device to both rectify and amplify a current?","a":{"t":"TRANSISTOR"}}]},
+{"i":89223,"s":"phys","f":"SA","qt":"tossup","n":2,"q":"What is the name of the device that is made by combining two basic types of solid state rectifiers allowing the device to both rectify and amplify a current?","a":{"t":"TRANSISTOR","ac":["bipolar junction transistor","BJT"]}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/bonus/3652","q":[
 {"i":89224,"s":"phys","f":"MC","qt":"bonus","n":2,"q":"Which of the following was one of the first direct indications that the speed of light could not be exceeded:","c":{"W":"Faraday’s law of induction","X":"Einstein’s theory of Special Relativity","Y":"the Lorentz-Fitzgerald contraction","Z":"Planck’s constant"},"a":{"t":"the Lorentz-Fitzgerald contraction","l":"Y"}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/tossup/3653","q":[
@@ -430,7 +430,7 @@
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/tossup/3660","q":[
 {"i":89239,"s":"phys","f":"MC","qt":"tossup","n":10,"q":"Which of the following is NOT a consequence of the theory of electromagnetic radiation as formulated by J. C. Maxwell:","c":{"W":"electric fields can cause magnetic disturbance","X":"electromagnetic radiation consists of an electric and magnetic wave","Y":"light is a form of electromagnetic radiation","Z":"bright red light ejects no electrons from a metallic surface whereas dim violet light can"},"a":{"t":"bright red light ejects no electrons from a metallic surface whereas dim violet light can","l":"Z"}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/bonus/3660","q":[
-{"i":89240,"s":"phys","f":"SA","qt":"bonus","n":10,"q":"All elements with an atomic number greater than what number are unstable?","a":{"t":"83"}}]},
+{"i":89240,"s":"phys","f":"SA","qt":"bonus","n":10,"q":"All elements with an atomic number greater than what number are unstable?","a":{"t":"83","ac":["83 (bismuth)","atomic number 83"]}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/tossup/3661","q":[
 {"i":89241,"s":"bio","f":"SA","qt":"tossup","n":11,"q":"Mendel did most of his original experimentation using this type of plant:","a":{"t":"PEA","ac":["pea plants","pisum sativum"]}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/bonus/3661","q":[
@@ -554,7 +554,7 @@
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3692","q":[
 {"i":89301,"s":"phys","f":"MC","qt":"tossup","n":17,"q":"Which of the following exhibits the least resistivity at 0°C:","c":{"W":"mercury","X":"tungsten","Y":"gold","Z":"silver"},"a":{"t":"silver","l":"Z"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3692","q":[
-{"i":89302,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"Which element has the simplest absorption spectrum?","a":{"t":"HYDROGEN"}}]},
+{"i":89302,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"Which element has the simplest absorption spectrum?","a":{"t":"HYDROGEN","ac":["hydrogen atom"]}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3693","q":[
 {"i":89303,"s":"bio","f":"MC","qt":"tossup","n":18,"q":"The following pathway, CO2 + H2O + energy yields (CH2O)n + O2, represents which of the following:","c":{"W":"cellular respiration","X":"photosynthesis","Y":"an irreversible reaction","Z":"glycolysis"},"a":{"t":"photosynthesis","l":"X"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3693","q":[
@@ -578,7 +578,7 @@
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3698","q":[
 {"i":89313,"s":"phys","f":"MC","qt":"tossup","n":23,"q":"In beta minus emission, the number of nucleons in the atom:","c":{"W":"increases by one","X":"decreases by one","Y":"increases by four","Z":"remains the same"},"a":{"t":"remains the same","l":"Z"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3698","q":[
-{"i":89314,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"Order the following categories of electromagnetic radiation from the LOWEST frequency to the HIGHEST: FM radio, UHF TV, AM radio, microwaves","a":{"t":"AM RADIO; FM RADIO; UHF TV; MICROWAVES"}}]},
+{"i":89314,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"Order the following categories of electromagnetic radiation from the LOWEST frequency to the HIGHEST: FM radio, UHF TV, AM radio, microwaves","a":{"t":"AM RADIO; FM RADIO; UHF TV; MICROWAVES","ac":["AM, FM, UHF, microwaves"]}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3699","q":[
 {"i":89315,"s":"bio","f":"MC","qt":"tossup","n":24,"q":"George Gamow made a contribution to biology by correctly interpreting the:","c":{"W":"X-ray crystallographic structure of DNA","X":"existence of reverse transcriptase","Y":"minimum number of letters in the code for amino acids","Z":"existence of oncogenes"},"a":{"t":"minimum number of letters in the code for amino acids","l":"Y"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3699","q":[
@@ -590,7 +590,7 @@
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3701","q":[
 {"i":89319,"s":"phys","f":"MC","qt":"tossup","n":1,"q":"Physicists most commonly call a mass moving in a straight line path as having:","c":{"W":"angular or rotational momentum","X":"straight momentum","Y":"translational momentum","Z":"second order momentum"},"a":{"t":"translational momentum","l":"Y"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3701","q":[
-{"i":89320,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"On an electric schematic, what does the symbol of a horizontal line interrupted by a saw tooth shaped line represent?","a":{"t":"RESISTOR"}}]},
+{"i":89320,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"On an electric schematic, what does the symbol of a horizontal line interrupted by a saw tooth shaped line represent?","a":{"t":"RESISTOR","ac":["resistor symbol"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3702","q":[
 {"i":89321,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"Which of the following is NOT a final product of the overall cell reaction in a hydrogen fuel cell:","c":{"W":"heat","X":"electric power","Y":"carbon dioxide","Z":"water"},"a":{"t":"carbon dioxide","l":"Y"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3702","q":[
@@ -622,7 +622,7 @@
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3709","q":[
 {"i":89335,"s":"phys","f":"MC","qt":"tossup","n":9,"q":"A figure skater who, while spinning in place, pulls her arms in to increase her rotational speed, is most closely exhibiting which of the following:","c":{"W":"conservation of angular momentum","X":"centrifugal force","Y":"satellite motion","Z":"centripetal acceleration"},"a":{"t":"conservation of angular momentum","l":"W"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3709","q":[
-{"i":89336,"s":"phys","f":"SA","qt":"bonus","n":9,"q":"What cycle most directly describes the working cycle of a heat engine operating as an ideal engine of maximum thermal efficiency?","a":{"t":"CARNOT CYCLE"}}]},
+{"i":89336,"s":"phys","f":"SA","qt":"bonus","n":9,"q":"What cycle most directly describes the working cycle of a heat engine operating as an ideal engine of maximum thermal efficiency?","a":{"t":"CARNOT CYCLE","ac":["Carnot engine cycle"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3710","q":[
 {"i":89337,"s":"chem","f":"MC","qt":"tossup","n":10,"q":"The use of electricity to decompose molten sodium chloride into its component elements is an example of:","c":{"W":"electrolysis","X":"galvanization","Y":"a voltaic cell","Z":"electroplating"},"a":{"t":"electrolysis","l":"W"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3710","q":[
@@ -654,7 +654,7 @@
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3717","q":[
 {"i":89351,"s":"phys","f":"MC","qt":"tossup","n":17,"q":"The atom’s nucleus is held together by which of the following:","c":{"W":"strong interactions of the quark and gluon constituents of the atom’s nucleus","X":"strong interactions of the quark and lepton constituents of the atom’s nucleus","Y":"weak interactions of the quark and lepton constituents of the atom’s nucleus","Z":"strong interactions of the lepton and gluon constituents of the atom’s nucleus"},"a":{"t":"strong interactions of the quark and gluon constituents of the atom’s nucleus","l":"W"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3717","q":[
-{"i":89352,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"If F equals electric force, and q and q’ are the charges on two particles, the expression F is proportional to q times q prime divided by distance squared is what law?","a":{"t":"COULOMB’S LAW"}}]},
+{"i":89352,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"If F equals electric force, and q and q’ are the charges on two particles, the expression F is proportional to q times q prime divided by distance squared is what law?","a":{"t":"COULOMB’S LAW","ac":["Coulomb's law of electrostatics"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3718","q":[
 {"i":89353,"s":"chem","f":"MC","qt":"tossup","n":18,"q":"Which of the following metals react violently with water to produce hydrogen gas:","c":{"W":"sodium","X":"zinc","Y":"platinum","Z":"silver"},"a":{"t":"sodium","l":"W"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3718","q":[
@@ -730,7 +730,7 @@
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3736","q":[
 {"i":89389,"s":"phys","f":"MC","qt":"tossup","n":11,"q":"The Department of Energy’s B-Factory at the Stanford Linear Accelerator Lab is designed to collide electron and positron beams of unequal energies and produce millions of these particles, which are commonly called:","c":{"W":"B mesons","X":"B leptons","Y":"B muons","Z":"B neutrons"},"a":{"t":"B mesons","l":"W"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3736","q":[
-{"i":89390,"s":"phys","f":"SA","qt":"bonus","n":11,"q":"According to Coulomb’s Law, if two charged particles are repelled with a given force at a distance d, by what multiple will the force decrease by if d is increased by 4 times?","a":{"t":"16 TIMES"}}]},
+{"i":89390,"s":"phys","f":"SA","qt":"bonus","n":11,"q":"According to Coulomb’s Law, if two charged particles are repelled with a given force at a distance d, by what multiple will the force decrease by if d is increased by 4 times?","a":{"t":"16 TIMES","ac":["sixteen","1/16"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3737","q":[
 {"i":89391,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"Maria on the moon are:","c":{"W":"darker and smoother parts of the moon’s surface","X":"mountains of the moon","Y":"irregular craters","Z":"highland areas which show up as irregular contours"},"a":{"t":"darker and smoother parts of the moon’s surface","l":"W"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3737","q":[
@@ -760,7 +760,7 @@
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3743","q":[
 {"i":89404,"s":"chem","f":"SA","qt":"bonus","n":18,"q":"Name any 5 of the 8 nonmetals that form homonuclear diatomic molecules:","a":{"t":"HYDROGEN, NITROGEN, OXYGEN, FLUORINE, CHLORINE, BROMINE, IODINE, ASTATINE","ac":["H2, N2, O2, F2, Cl2, Br2, I2, At2","h2, n2, o2, f2, cl2","hydrogen, nitrogen, oxygen, fluorine, chlorine","hydrogen, nitrogen, oxygen, chlorine, bromine"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3744","q":[
-{"i":89405,"s":"phys","f":"SA","qt":"tossup","n":19,"q":"The lowest frequency that determines the pitch of a musical note is most commonly called the:","a":{"t":"FUNDAMENTAL","ac":["FUNDAMENTAL TONE"]}}]},
+{"i":89405,"s":"phys","f":"SA","qt":"tossup","n":19,"q":"The lowest frequency that determines the pitch of a musical note is most commonly called the:","a":{"t":"FUNDAMENTAL","ac":["FUNDAMENTAL TONE","fundamental frequency","first harmonic"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3745","q":[
 {"i":89406,"s":"ess","f":"SA","qt":"tossup","n":20,"q":"The Magellan clouds are actually what type of celestial body?","a":{"t":"GALAXIES","ac":["dwarf galaxies"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3745","q":[
@@ -822,7 +822,7 @@
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3359","q":[
 {"i":89435,"s":"chem","f":"SA","qt":"bonus","n":9,"q":"A patient in the Emergency Room required 20 grams of a clot-busting drug based on his body weight of 150 pounds. The weight per volume (w/v) of the drug solution is 10%. How many milliliters of the drug solution should be administered?","a":{"t":"200 MILLILITERS","ac":["200mL"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3360","q":[
-{"i":89436,"s":"phys","f":"SA","qt":"bonus","n":10,"q":"A bullet of mass m travelling at velocity v has a kinetic energy of ½mv^2 when it strikes a ballistic pendulum of mass 1000 grams. The kinetic energy of the two masses moving together just after the moment of impact is about a thousand times smaller than ½mv^2. What has most of the bullet’s initial kinetic energy been converted to?","a":{"t":"HEAT"}}]},
+{"i":89436,"s":"phys","f":"SA","qt":"bonus","n":10,"q":"A bullet of mass m travelling at velocity v has a kinetic energy of ½mv^2 when it strikes a ballistic pendulum of mass 1000 grams. The kinetic energy of the two masses moving together just after the moment of impact is about a thousand times smaller than ½mv^2. What has most of the bullet’s initial kinetic energy been converted to?","a":{"t":"HEAT","ac":["thermal energy","heat energy"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3361","q":[
 {"i":89437,"s":"bio","f":"MC","qt":"tossup","n":11,"q":"The tectorial membrane is found in which of the following anatomical structures of a human:","c":{"W":"inner ear","X":"eye","Y":"testes","Z":"ovaries"},"a":{"t":"inner ear","l":"W"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3361","q":[
@@ -854,7 +854,7 @@
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3368","q":[
 {"i":89451,"s":"phys","f":"MC","qt":"tossup","n":18,"q":"Certain products have been designed so that people wearing headphones do not hear the objectionably loud sound from certain machinery with which they are working. These headphones most likely work based on which one of the following principles:","c":{"W":"doppler effect","X":"destructive interference","Y":"constructive interference","Z":"audiopolarization"},"a":{"t":"destructive interference","l":"X"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3368","q":[
-{"i":89452,"s":"phys","f":"SA","qt":"bonus","n":18,"q":"In the 19th century, this Scottish scientist showed that all magnetic and all electric phenomena could be described by four equations that often bear his name. What is his name?","a":{"t":"JAMES CLERK MAXWELL","ac":["MAXWELL"]}}]},
+{"i":89452,"s":"phys","f":"SA","qt":"bonus","n":18,"q":"In the 19th century, this Scottish scientist showed that all magnetic and all electric phenomena could be described by four equations that often bear his name. What is his name?","a":{"t":"JAMES CLERK MAXWELL","ac":["MAXWELL","James Maxwell"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3369","q":[
 {"i":89454,"s":"bio","f":"SA","qt":"bonus","n":19,"q":"Which white blood cell is typically known as the body’s first line of defense:","a":{"t":"NEUTROPHIL","ac":["POLYMORPHONUCLEAR LEUKOCYTE","PMN","polymorphonuclear neutrophil"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3370","q":[
@@ -876,7 +876,7 @@
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3374","q":[
 {"i":89463,"s":"phys","f":"MC","qt":"tossup","n":24,"q":"Which of the following is the most accurate reason why a light bulb dropped on a rug does not break, but when dropped on a tile floor it does break:","c":{"W":"the time it takes to stop moving is less for the tile","X":"the change in momentum is greater for the tile","Y":"the light bulb weighs more when it hits the tile","Z":"the change in momentum is greater for the rug"},"a":{"t":"the time it takes to stop moving is less for the tile","l":"W"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3374","q":[
-{"i":89464,"s":"phys","f":"SA","qt":"bonus","n":24,"q":"When Thomas Edison was promoting the wide use of direct current, this personal enemy of Edison’s was the chief proponent and expert in alternating current:","a":{"t":"NIKOLA TESLA"}}]},
+{"i":89464,"s":"phys","f":"SA","qt":"bonus","n":24,"q":"When Thomas Edison was promoting the wide use of direct current, this personal enemy of Edison’s was the chief proponent and expert in alternating current:","a":{"t":"NIKOLA TESLA","ac":["Tesla"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3375","q":[
 {"i":89465,"s":"bio","f":"MC","qt":"tossup","n":25,"q":"Which of the following is not caused by a virus:","c":{"W":"mumps","X":"yellow fever","Y":"small pox","Z":"leprosy"},"a":{"t":"leprosy","l":"Z"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3375","q":[
@@ -1176,7 +1176,7 @@
 {"rl":"Round 13","r":13,"u":"https://scibowldb.com/tossup/3450","q":[
 {"i":89615,"s":"phys","f":"MC","qt":"tossup","n":25,"q":"A 100 horsepower engine is approximately the same as a:","c":{"W":"15 kilowatt engine","X":"35 kilowatt engine","Y":"55 kilowatt engine","Z":"75 kilowatt engine"},"a":{"t":"75 kilowatt engine","l":"Z"}}]},
 {"rl":"Round 13","r":13,"u":"https://scibowldb.com/bonus/3450","q":[
-{"i":89616,"s":"phys","f":"SA","qt":"bonus","n":25,"q":"What is the SI unit of magnetic flux that is equal to a tesla-meter squared?","a":{"t":"WEBER"}}]},
+{"i":89616,"s":"phys","f":"SA","qt":"bonus","n":25,"q":"What is the SI unit of magnetic flux that is equal to a tesla-meter squared?","a":{"t":"WEBER","ac":["Wb"]}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3451","q":[
 {"i":89617,"s":"chem","f":"MC","qt":"tossup","n":1,"q":"Which of the following is NOT an exothermic reaction:","c":{"W":"condensation","X":"freezing","Y":"vaporization","Z":"deposition"},"a":{"t":"vaporization","l":"Y"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3451","q":[
@@ -1204,7 +1204,7 @@
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3457","q":[
 {"i":89629,"s":"bio","f":"MC","qt":"tossup","n":7,"q":"To which of the following groups does the popular organism for developmental biological studies called C. elegans belong:","c":{"W":"budding yeasts","X":"nematodes","Y":"flatworms","Z":"vascular plants"},"a":{"t":"nematodes","l":"X"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3457","q":[
-{"i":89630,"s":"phys","f":"SA","qt":"bonus","n":7,"q":"What force of nature is responsible for the fact that heated gases in a flame take on a tear-drop shape?","a":{"t":"GRAVITY"}}]},
+{"i":89630,"s":"phys","f":"SA","qt":"bonus","n":7,"q":"What force of nature is responsible for the fact that heated gases in a flame take on a tear-drop shape?","a":{"t":"GRAVITY","ac":["gravitation","gravitational force"]}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3458","q":[
 {"i":89631,"s":"energy","f":"MC","qt":"tossup","n":8,"q":"A WAN would be absolutely required for a network:","c":{"W":"between two computers","X":"between two buildings on a college campus","Y":"between neighboring towns","Z":"between two continents"},"a":{"t":"between two continents","l":"Z"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3458","q":[
@@ -1214,7 +1214,7 @@
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3459","q":[
 {"i":89634,"s":"chem","f":"SA","qt":"bonus","n":9,"q":"This strong reducing agent is an acid which occurs naturally in ants and nettles:","a":{"t":"FORMIC ACID","ac":["METHANOIC ACID","hcooh"]}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3460","q":[
-{"i":89635,"s":"phys","f":"SA","qt":"tossup","n":10,"q":"This future Nobel laureate and champion of science education would co-discover more than a dozen new elements while working at Berkeley California along with Edwin McMillan:","a":{"t":"GLENN SEABORG"}}]},
+{"i":89635,"s":"phys","f":"SA","qt":"tossup","n":10,"q":"This future Nobel laureate and champion of science education would co-discover more than a dozen new elements while working at Berkeley California along with Edwin McMillan:","a":{"t":"GLENN SEABORG","ac":["Glenn T. Seaborg"]}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3460","q":[
 {"i":89636,"s":"phys","f":"MC","qt":"bonus","n":10,"q":"Which of the following is the conventional description of radioactive isomers:","c":{"W":"atoms with the same number of nucleons but different radioactive decay schemes","X":"atoms with different numbers of nucleons but the same radioactive decay schemes","Y":"atoms with the same numbers of nucleons and the same radioactive decay schemes","Z":"molecules with the same radioactive atoms but different structures"},"a":{"t":"atoms with the same number of nucleons but different radioactive decay schemes","l":"W"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3461","q":[
@@ -1248,7 +1248,7 @@
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3468","q":[
 {"i":89651,"s":"phys","f":"MC","qt":"tossup","n":18,"q":"Which of the following agrees most with current theories concerning quark-gluon plasma:","c":{"W":"it exists in the core of stars like our sun","X":"it exists in deep space and is probably the source of cosmic rays","Y":"it exists at the edge of our expanding universe","Z":"it existed in the early universe"},"a":{"t":"it existed in the early universe","l":"Z"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3468","q":[
-{"i":89652,"s":"phys","f":"SA","qt":"bonus","n":18,"q":"For a radioactive element with a half-life of 30 years, if a sample of the radioactive element is left to decay for 120 years, what fraction of the original radioactive atom in the sample will be left?","a":{"t":"1/16"}}]},
+{"i":89652,"s":"phys","f":"SA","qt":"bonus","n":18,"q":"For a radioactive element with a half-life of 30 years, if a sample of the radioactive element is left to decay for 120 years, what fraction of the original radioactive atom in the sample will be left?","a":{"t":"1/16","ac":["one sixteenth","1/16th"]}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3469","q":[
 {"i":89653,"s":"bio","f":"MC","qt":"tossup","n":19,"q":"Incomplete division of a yolk-rich egg is known as:","c":{"W":"holoblastic cleavage","X":"meroblastic cleavage","Y":"binary fission","Z":"determinate cleavage"},"a":{"t":"meroblastic cleavage","l":"X"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3469","q":[
@@ -1272,7 +1272,7 @@
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3474","q":[
 {"i":89663,"s":"phys","f":"MC","qt":"tossup","n":24,"q":"If mechanical work is done by a gas as its volume increases and its temperature falls, it would be considered:","c":{"W":"a violation of thermodynamic laws","X":"an adiabatic expansion","Y":"a violation of the Carnot Cycle","Z":"having a negative delta G"},"a":{"t":"an adiabatic expansion","l":"X"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3474","q":[
-{"i":89664,"s":"phys","f":"SA","qt":"bonus","n":24,"q":"In a tug of war over a cow, one woman pulls on the tail of the 200 Kg cow to the left of an observer with a force of 30 Newtons and another woman pulls on the head of the cow to the right of an observer with a force of 40 Newtons. What is the net force on the cow?","a":{"t":"10 NEWTONS"}}]},
+{"i":89664,"s":"phys","f":"SA","qt":"bonus","n":24,"q":"In a tug of war over a cow, one woman pulls on the tail of the 200 Kg cow to the left of an observer with a force of 30 Newtons and another woman pulls on the head of the cow to the right of an observer with a force of 40 Newtons. What is the net force on the cow?","a":{"t":"10 NEWTONS","ac":["10 newtons to the right"]}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3475","q":[
 {"i":89665,"s":"bio","f":"MC","qt":"tossup","n":25,"q":"Aposematic coloration does which of the following:","c":{"W":"tricks predators into believing the prey is bigger than it appears","X":"alerts predators to stay away","Y":"entices prey into a trap","Z":"camouflages its prey"},"a":{"t":"alerts predators to stay away","l":"X"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3475","q":[
@@ -1280,7 +1280,7 @@
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/tossup/3476","q":[
 {"i":89667,"s":"phys","f":"MC","qt":"tossup","n":1,"q":"In Rome in 1934, Enrico Fermi bombarded samples of uranium with neutrons. He thought the resulting radioactive products were evidence that he had:","c":{"W":"fissioned the uranium atoms","X":"fused the uranium atoms","Y":"created slow neutrons","Z":"created elements beyond uranium on the periodic chart"},"a":{"t":"created elements beyond uranium on the periodic chart","l":"Z"}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/bonus/3476","q":[
-{"i":89668,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Order the following from the LOWEST to the HIGHEST temperature: water boils, iron melts, ammonia boils, tin melts","a":{"t":"AMMONIA BOILS, WATER BOILS, TIN MELTS, IRON MELTS"}}]},
+{"i":89668,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Order the following from the LOWEST to the HIGHEST temperature: water boils, iron melts, ammonia boils, tin melts","a":{"t":"AMMONIA BOILS, WATER BOILS, TIN MELTS, IRON MELTS","ac":["ammonia, water, tin, iron"]}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/tossup/3477","q":[
 {"i":89669,"s":"bio","f":"MC","qt":"tossup","n":2,"q":"If the hormone ecdysone is inactivated in a monarch butterfly pupa, which of the following will occur:","c":{"W":"molting will occur immediately","X":"the chrysalis will rapidly develop into a larva","Y":"the mature butterfly will be sterile","Z":"molting will not occur"},"a":{"t":"molting will not occur","l":"Z"}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/bonus/3477","q":[
@@ -1344,7 +1344,7 @@
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/tossup/3492","q":[
 {"i":89699,"s":"phys","f":"MC","qt":"tossup","n":17,"q":"Werner Heisenberg found that when the uncertainties in the determinations of position and momentum of a single particle are multiplied together, the product is approximately greater than or equal to:","c":{"W":"the speed of light","X":"the energy of a photon","Y":"Planck’s constant","Z":"Avogadro’s number"},"a":{"t":"Planck’s constant","l":"Y"}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/bonus/3492","q":[
-{"i":89700,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"At 10 cents per kilowatt hour, how much does it cost to run an 1800 watt hair dryer for 2 hours?","a":{"t":"36 CENTS"}}]},
+{"i":89700,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"At 10 cents per kilowatt hour, how much does it cost to run an 1800 watt hair dryer for 2 hours?","a":{"t":"36 CENTS","ac":["$0.36","0.36 dollars"]}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/tossup/3493","q":[
 {"i":89701,"s":"bio","f":"MC","qt":"tossup","n":18,"q":"A sensory neuron is also referred to as which of the following:","c":{"W":"motor neuron","X":"interneuron","Y":"efferent neuron","Z":"afferent neuron"},"a":{"t":"afferent neuron","l":"Z"}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/bonus/3493","q":[
@@ -1368,7 +1368,7 @@
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/tossup/3498","q":[
 {"i":89711,"s":"phys","f":"MC","qt":"tossup","n":23,"q":"Van de Graaff generators are capable of producing:","c":{"W":"only low voltages","X":"high enough voltages for x-ray equipment","Y":"only small sparks","Z":"voltages many times greater than the average lightening bolt"},"a":{"t":"high enough voltages for x-ray equipment","l":"X"}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/bonus/3498","q":[
-{"i":89712,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"What specific law most directly dictates that no heat engine can convert all its heat energy into mechanical energy:","a":{"t":"THE SECOND LAW OF THERMODYNAMICS"}}]},
+{"i":89712,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"What specific law most directly dictates that no heat engine can convert all its heat energy into mechanical energy:","a":{"t":"THE SECOND LAW OF THERMODYNAMICS","ac":["2nd law of thermodynamics"]}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/tossup/3499","q":[
 {"i":89713,"s":"bio","f":"MC","qt":"tossup","n":24,"q":"In addition to the number of offspring produced at each birth and parental life span, what is the main determinant of biotic potential in a mammalian species:","c":{"W":"number of male offspring","X":"number of female offspring","Y":"number of males in the population","Z":"age of the female parent at first reproduction"},"a":{"t":"age of the female parent at first reproduction","l":"Z"}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/bonus/3499","q":[
@@ -1442,7 +1442,7 @@
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3517","q":[
 {"i":89748,"s":"phys","f":"MC","qt":"tossup","n":17,"q":"Which of the following types of thermometers is the standard, chosen to delineate the intermediate temperature readings on other thermometers:","c":{"W":"constant volume gas thermometer","X":"mercury in glass thermometer","Y":"alcohol in glass thermometer","Z":"condensed helium thermometer"},"a":{"t":"constant volume gas thermometer","l":"W"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3517","q":[
-{"i":89749,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"If a cyclist locks up her brakes at 15 km/hr, how much farther will she skid than if she were traveling at 5 km/hr?","a":{"t":"9 TIMES FARTHER"}}]},
+{"i":89749,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"If a cyclist locks up her brakes at 15 km/hr, how much farther will she skid than if she were traveling at 5 km/hr?","a":{"t":"9 TIMES FARTHER","ac":["9 times","nine times"]}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3518","q":[
 {"i":89750,"s":"chem","f":"MC","qt":"tossup","n":18,"q":"Which of the following has an empirical formula that is different from its molecular formula?","c":{"W":"C2H6O2","X":"HSO4","Y":"K2CO3","Z":"N2O3"},"a":{"t":"C2H6O2","l":"W"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3518","q":[

@@ -12194,7 +12194,7 @@
 {"i":67873,"m":30,"set":{"a.t":"Their periods and luminosities are highly correlated"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":67874,"m":31,"set":{"a.ac":["40 watts per square meter"]}},
 {"i":67875,"m":32,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":67876,"m":33,"set":{"s":"phys"}},
+{"i":67876,"m":33,"set":{"s":"phys","a.ac":["none"]}},
 {"i":67877,"m":34},
 {"i":67878,"m":35,"set":{"q":"What is the volume of the solid obtained by rotating about the y-axis the region bounded by the graphs of y = x^2 - x^3 and y = 0?","a.ac":["1/10π","0.1π"]}}],
 [
@@ -12232,7 +12232,7 @@
 {"i":67910,"m":31,"set":{"s":"phys","a.t":"Muons can interact with virtual hadrons"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":67911,"m":32},
 {"i":67912,"m":33,"set":{"q":"Given that cosine of 16 equals –0.9577, and expressing your answer to two decimal places, what is the integral from 0 to 2 of x^3 sin x^4 dx?"}},
-{"i":67913,"m":34},
+{"i":67913,"m":34,"set":{"a.ac":["32 TO 1","32:1"]}},
 {"i":67914,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":85346,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is the units digit of 7 raised to the 99th power?","a":true,"a.t":"3"},"order":["s","f","qt","n","q","a"]}],

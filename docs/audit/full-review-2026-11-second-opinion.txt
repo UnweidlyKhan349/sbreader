@@ -19044,3 +19044,816 @@
 67761|ac|strong nuclear force
 67761|ac|strong interaction
 67799|ac|meissner-ochsenfeld effect
+72496|rmac|NEWTON’S LAW OF COOLING
+72803|rmac|83/7
+67876|ac|none
+67913|ac|32:1
+72408|ac|-1/2 and 1/2
+72490|ac|N
+72490|ac|kg m/s^2
+72664|ac|3 x 10^2
+72664|ac|3e2
+72710|ac|transverse wave
+72776|ac|GTR
+72776|ac|einstein's general theory of relativity
+72803|ac|8 3/7
+72832|ac|insulating material
+72860|ac|-123 C
+72873|ac|antiferromagnetic
+72889|ac|V
+72959|ac|3x
+72963|ac|planck's radiation law
+72966|ac|centripetal force
+72967|ac|charles's law
+72973|ac|-273 C
+73002|ac|gamma radiation
+73013|ac|strong interaction
+73017|ac|copper, ice, liquid water
+73024|ac|20x
+73034|ac|7 x 10^2
+73034|ac|7e2
+73042|ac|thermal conduction
+73051|ac|wave interference
+73052|ac|xrays
+73068|ac|electric dipole
+73072|ac|photovoltaic cell
+73072|ac|solar cell
+73149|ac|convex lens
+73153|ac|atomic mass number
+73161|ac|alpha emission
+73179|ac|160 C
+73189|ac|electrical power
+73189|ac|electric power
+73190|ac|electromagnetism
+73190|ac|electromagnetic force
+73202|ac|2 rev/s^2
+73215|ac|step-down transformer
+73215|ac|pole transformer
+73269|ac|radiant energy
+73269|ac|thermal radiation
+73312|ac|thermal radiation
+73343|ac|buoyancy
+73343|ac|upthrust
+73372|ac|e+
+73377|ac|fusion
+73410|ac|convection currents
+73410|ac|natural convection
+73433|ac|PE
+73445|ac|mass increases and volume decreases
+73447|ac|Ar-36
+73447|ac|argon-36
+73481|ac|work done
+73502|ac|none
+73513|ac|30 C
+73521|ac|strong interaction
+73528|ac|120 kg m/s
+73537|ac|noncrystalline
+74704|ac|metre
+74704|ac|m
+74734|ac|potential energy
+74734|ac|PE
+74735|ac|gravitation
+74735|ac|gravitational force
+74743|ac|MA
+74789|ac|lever, inclined plane
+74830|ac|length, mass, and density
+74839|ac|4 times
+74844|ac|newtons
+74844|ac|N
+74868|ac|centripetal force
+74869|ac|gravity, electromagnetic, strong, weak
+74869|ac|gravitational, electromagnetic, strong nuclear, weak nuclear
+74886|ac|newton's first law
+74887|ac|50 N s
+74891|ac|cd
+74915|ac|secondary colors
+74957|ac|5 m/s2
+75018|a|RADIO WAVES; X-RAYS; VISIBLE LIGHT
+75018|ac|all except cathode rays
+75018|ac|radio waves, x-rays, and visible light
+75017|ac|plane polarized
+75017|ac|linearly polarized
+75075|ac|triple
+75104|ac|1/2000
+75121|ac|charge and average speed
+75155|ac|frequency modulated
+75215|ac|rockwell hardness
+75215|ac|rockwell scale
+75250|ac|enriched uranium
+75287|ac|4 times
+75339|ac|statement 1
+75339|ac|the first
+75417|ac|strong nuclear force
+75417|ac|strong interaction
+75423|ac|doppler shift
+75424|ac|intake, compression, combustion, exhaust
+75456|ac|gravity and light
+75464|ac|6 kph
+75465|ac|spin and orbit
+75509|ac|twice
+75509|ac|double
+75509|ac|factor of 2
+75510|ac|$0.12
+75510|ac|0.12 dollars
+75515|ac|iron-56
+75538|ac|pound-force per square inch
+75542|ac|-273 C
+75640|ac|cal
+75640|ac|1 cal
+75654|ac|212 F
+75690|ac|-40 F
+75780|ac|9 times
+75780|ac|by a factor of 9
+75803|ac|archimedes' law
+75819|ac|centripetal force
+75828|ac|twice
+75828|ac|double
+75842|ac|power stroke
+75842|ac|combustion
+75842|ac|expansion
+75849|ac|benjamin franklin
+75849|ac|franklin
+75911|ac|four
+75911|ac|4x
+75970|ac|N
+75995|ac|metre and second
+75995|ac|m and s
+76049|ac|0 J
+76049|ac|0 joules
+76077|ac|condensing
+76091|ac|140 F
+76120|ac|m/s^2
+76120|ac|m/s2
+76120|ac|meters per second per second
+76121|ac|35 m/s2
+76130|ac|hz
+76148|ac|terminal speed
+76174|ac|4:1
+76175|ac|50 cycles per second
+76346|ac|4:1
+76453|ac|ultrasound and cosmic rays
+76495|ac|harmonic motion
+76611|ac|2 protons and 2 neutrons
+76667|ac|2.5 g/cc
+76675|ac|N
+76675|ac|kg m/s^2
+76701|ac|RO
+76719|ac|molecular kinetic energy
+76719|ac|motion of molecules
+76753|ac|increases
+76753|ac|bigger
+76753|ac|greater than
+76794|ac|electromagnetic radiation
+76794|ac|EM waves
+76795|ac|their frequency
+76795|ac|wavelength
+76821|ac|gravitation
+76821|ac|gravitational force
+76859|ac|electrical energy
+76859|ac|electrical
+76859|ac|electricity
+76869|ac|thermal radiation
+76869|ac|electromagnetic radiation
+76915|ac|2x
+76915|ac|twice as much
+76919|ac|free electrons
+76935|ac|180 C
+76938|ac|5 mph/s
+76938|ac|5 miles per hour per second
+76939|ac|drops
+76939|ac|it would be lower
+76954|ac|remains constant
+76954|ac|unchanged
+76954|ac|stays constant
+76975|ac|gravitational energy
+76975|ac|gpe
+76980|ac|wave interference
+76981|ac|total destructive interference
+76998|ac|drag force
+76998|ac|fluid friction
+77023|ac|cut in half
+77023|ac|reduce by half
+77023|ac|divide it by 2
+77038|ac|3.6 cents
+75424|rj|intake, power, compression, exhaust
+77690|q|["Daiici","Daiichi"]
+77815|a|ANY 3 OF: IRON, NICKEL, COBALT, DYSPROSIUM, AND GADOLINIUM
+77084|ac|power
+77084|ac|electrical power
+77085|ac|10 volts
+77085|ac|10 V
+77163|ac|0 kg m/s
+77163|ac|0 kilogram meters per second
+77218|ac|none
+77218|ac|darkness
+77218|ac|no light passes through
+77230|ac|36 dollars
+77232|ac|2 V
+77232|ac|2 volts
+77268|ac|heat of fusion
+77268|ac|enthalpy of fusion
+77281|ac|helium-4 nucleus
+77281|ac|he nucleus
+77282|ac|radio waves, infrared, visible light, ultraviolet
+77282|ac|radio, infrared, visible, ultraviolet
+77369|ac|parabolic
+77371|ac|2.50
+77382|ac|drag
+77382|ac|air drag
+77382|ac|wind resistance
+77406|ac|toward the center
+77406|ac|towards the center
+77406|ac|inward
+77432|ac|expansion stroke
+77433|ac|heatsink
+77466|ac|1 electron volt
+77539|ac|aluminium, water, air
+77544|ac|regenerative braking
+77560|ac|5 g/cm3
+77578|ac|700 N up
+77578|ac|700 newtons upward
+77578|ac|700 up
+77596|ac|they do the same work
+77596|ac|equal
+77596|ac|the same
+77607|ac|none
+77607|ac|0 N
+77675|ac|toward one another
+77675|ac|towards one another
+77675|ac|they move together
+77686|ac|2.5 m/s2
+77690|ac|i-131 and cs-137
+77697|ac|gold leaf electroscope
+77697|ac|gold-leaf electroscope
+77746|ac|5:1
+77746|ac|5 to 1
+77768|ac|first class
+77768|ac|class 1
+77768|ac|1st class
+77808|ac|proton, electron, antineutrino
+77808|ac|proton, electron, and electron anti-neutrino
+77905|ac|4 m/s
+77905|ac|4 meters per second
+77945|ac|4.5 m/s^2 west
+77945|ac|4.5 to the west
+77984|ac|10 down
+77984|ac|10 m/s^2 downward
+78029|ac|30 kg m/s
+78045|ac|orbital electrons
+78057|ac|strong interaction
+78067|ac|brownian movement
+78074|ac|shearing stress
+78074|ac|shearing
+78181|ac|i-129 and i-131
+78219|ac|sir william herschel
+78219|ac|frederick william herschel
+78232|ac|due south
+78232|ac|south-facing
+78249|ac|the metal one
+78250|ac|ultraviolet radiation
+78250|ac|ultraviolet light
+78253|ac|lower
+78253|ac|less than the electrical energy
+78299|ac|their speed
+78299|ac|constant speed
+78300|ac|parabolic
+78311|ac|0 m/s^2
+78311|ac|zero acceleration
+78312|ac|3 m/s2
+78322|ac|nearly elastic
+78322|ac|approximately elastic
+78348|ac|terminal speed
+78376|ac|0 m/s^2
+78376|ac|zero acceleration
+78381|ac|3 wires
+78442|ac|increases
+78442|ac|it gets stronger
+78442|ac|gets stronger
+78500|ac|V
+78500|ac|joules per coulomb
+78560|ac|J
+78585|ac|thermal radiation
+78585|ac|electromagnetic radiation
+78753|ac|reversible process
+78753|ac|a reversible process
+78781|ac|it slows down and veers toward the right
+78890|ac|super fluid
+78891|ac|gravity, electromagnetic, strong nuclear, weak nuclear
+78891|ac|gravity, electromagnetism, strong force, weak force
+78891|ac|gravitational, electromagnetic, strong, weak
+78921|ac|field line
+77282|rj|ultraviolet radiation, visible light, infrared radiation, radio waves
+80069|rm|
+79029|ac|3 m/s2
+79159|ac|30 V
+79159|ac|30 volts
+79175|ac|infrared radiation
+79219|ac|lightning strike
+79219|ac|lightning bolts
+79219|ac|aurora
+79237|ac|half a second
+79249|ac|H
+79260|ac|plasma state
+79344|ac|step-down transformer
+79344|ac|step down transformer
+79389|ac|6 V
+79389|ac|6 volts
+79394|ac|m, kg, K, s
+79394|ac|metre, kilogram, kelvin, second
+79425|ac|32 F
+79426|ac|1.75 dollars
+79426|ac|$1.75 per hour
+79430|ac|0 m/s2
+79440|ac|16 dollars
+79443|ac|625 kg m/s
+79443|ac|625 Ns
+79452|ac|R, L, C
+79456|ac|4 times
+79456|ac|4x
+79477|ac|destructive
+79521|ac|solar inverter
+79521|ac|power inverter
+79523|ac|coils
+79523|ac|multiple coils
+79523|ac|tight coils
+79534|ac|0 m/s and 10 m/s
+79596|ac|electrical potential energy
+79596|ac|electrostatic potential energy
+79611|ac|2 m/s^2 and 120 m/s
+79687|ac|4.5 kph
+79750|ac|more than
+79750|ac|greater than 29.5 degrees
+79778|ac|nicola tesla
+79819|ac|wave superposition
+79819|ac|principle of superposition
+79876|ac|diverge
+79876|ac|they spread out
+79876|ac|they will diverge
+79911|ac|W
+79918|ac|specific gravity
+79938|ac|beta decay
+79938|ac|beta radiation
+79938|ac|beta particle
+79954|ac|increases
+79954|ac|it gets larger
+79954|ac|it goes up
+80065|ac|roygbiv
+80097|ac|thermal
+80113|ac|AC current
+80123|ac|index of refraction
+80126|ac|photovoltaic cells
+80127|ac|south-facing
+80163|ac|terminal speed
+80166|ac|24/11
+80184|ac|50 F
+80235|ac|intake, compression, combustion, exhaust
+80261|ac|thermal capacity
+80316|ac|3 s
+80316|ac|3 seconds
+80393|ac|250 F
+80410|ac|none
+80410|ac|no effect
+80410|ac|not affected
+80415|ac|no change
+80415|ac|equal
+80415|ac|0 J
+80484|ac|doppler shift
+80495|ac|360 m/s
+80495|ac|3.6 x 10^2 m/s
+80496|ac|p&o
+80508|ac|mri machine
+80508|ac|mri scanner
+80632|ac|4:1
+80632|ac|4
+80632|ac|4/1
+80635|ac|W
+80635|ac|joules per second
+79534|rj|10 and 0
+80632|rj|1 to 4
+81150|rmac|CRANKCASE
+81241|a|HUYGENS' PRINCIPLE
+81540|rmac|CRYONICS
+80684|ac|upward
+80707|ac|refrigerator
+80729|ac|K
+80801|ac|0 C
+80824|ac|10^-9
+80891|ac|microwave
+80897|ac|nuclear power
+80903|ac|1 foot
+80919|ac|h
+80936|ac|A
+80971|ac|mass times acceleration
+80971|ac|m and a
+80974|ac|helium-4
+80993|ac|negative forty
+80993|ac|40 below zero
+81012|ac|195 kg m/s
+81027|ac|destructive wave interference
+81029|ac|28 kg m/s
+81113|ac|U-235
+81113|ac|uranium 235
+81113|ac|U235
+81150|ac|carburettor
+81156|ac|class 3
+81161|ac|+x
+81174|ac|nuclear power
+81174|ac|nuclear fission
+81194|ac|nuclear binding energy
+81216|ac|2nd law
+81219|ac|gravitational force
+81225|ac|incandescent, cfl, led
+81241|ac|huygens-fresnel principle
+81310|ac|kWh/m2/day
+81310|ac|kilowatt hours per square meter per day
+81310|ac|kwh per square meter per day
+81312|ac|4
+81333|ac|first law of thermodynamics
+81349|ac|4 times M
+81366|ac|RC
+81366|ac|resistor capacitor circuit
+81371|ac|unchanged
+81409|ac|black body radiator
+81450|ac|Hz
+81492|ac|bernoulli effect
+81507|ac|wolfram
+81563|ac|thermal radiation
+81563|ac|radiant heat
+81578|ac|decreases
+81578|ac|it goes down
+81578|ac|goes down
+81579|ac|chemical, thermal, mechanical, electrical
+81617|ac|A
+81636|ac|Sir Isaac Newton
+81663|ac|no charge
+81664|ac|angular speed
+81664|ac|rotations per minute
+81664|ac|rotation speed
+81674|ac|brownian movement
+81674|ac|brownian
+81682|ac|diamagnets
+81704|ac|electromagnetism
+81704|ac|electromagnetic interaction
+81790|ac|2 strokes
+81790|ac|two strokes
+81796|ac|e=mc2
+81800|ac|third class
+81800|ac|3rd class
+81800|ac|class 3
+81831|ac|mechanical equilibrium
+81852|ac|gas centrifuge
+81858|ac|electron spin
+81887|ac|strong nuclear force
+81887|ac|strong interaction
+81985|ac|piezoelectric effect
+81985|ac|piezoelectric
+82032|ac|alpha and beta particles
+82032|ac|alpha and beta radiation
+82044|ac|fermilab tevatron
+82141|ac|V
+82168|ac|9.8 m/s2
+82172|ac|p
+82172|ac|p+
+82218|ac|nine times
+82218|ac|9 times
+82239|ac|none
+82240|ac|cern large hadron collider
+82246|ac|hydroelectric
+82246|ac|hydroelectric power
+82246|ac|hydroelectricity
+82296|ac|gamma rays
+82296|ac|gamma ray
+82310|ac|3:1
+82310|ac|3/1
+82311|ac|pe
+82344|ac|e+
+82359|ac|perfectly inelastic
+82359|ac|completely inelastic
+82359|ac|perfectly inelastic collision
+84464|q|["MultipleChoice What","What"]
+82384|ac|electric energy
+82384|ac|electric charge
+82396|ac|thermal energy
+82396|ac|thermal
+82402|ac|meissner-ochsenfeld effect
+82407|ac|1 mile to the east
+82444|ac|cd
+82491|ac|change in momentum
+82500|ac|8 Hz
+82500|ac|8 hertz
+82528|ac|1.5e3
+82528|ac|1.5 x 10^3
+82544|ac|1/2 v
+82616|ac|2.5 lambda
+82630|ac|decreases
+82630|ac|slows down
+82630|ac|it slows
+82714|ac|strong interaction
+82715|ac|0 ft/s
+82731|ac|0.18 kg m/s
+82738|ac|unity
+82748|ac|flash
+82748|ac|flash plant
+82753|ac|plutonium-238
+82753|ac|pu-238
+82781|ac|40 cents
+82781|ac|$0.40
+82812|ac|gr
+82925|ac|electrical insulator
+82925|ac|insulating
+82925|ac|nonconductor
+82997|ac|statement 3
+83108|ac|ac current
+83148|ac|linear momentum
+83169|ac|strong interaction
+83240|ac|x-ray photons
+83248|ac|radiant heat
+83276|ac|statement 2
+83293|ac|0 mph
+83329|ac|photovoltaic cells
+83329|ac|pv
+83336|ac|four thirds
+83411|ac|stationary wave
+83412|ac|work done
+83432|ac|resonant frequency
+83432|ac|resonance
+83435|ac|t quark
+83465|ac|diamagnetic
+83465|ac|diamagnetic effect
+83472|ac|s
+83514|ac|potential difference
+83514|ac|potential
+83550|ac|focus
+83550|ac|the focus
+83551|ac|statement 3
+83565|ac|dielectric material
+83565|ac|dielectric insulator
+83598|ac|series circuit
+83620|ac|hz
+83657|ac|nanothermometer
+83663|ac|helium-4
+83663|ac|he-4
+83674|ac|ke
+83681|ac|pair annihilation
+83681|ac|matter-antimatter annihilation
+83685|ac|0.6 l-atm
+83685|ac|0.6 liter-atmospheres
+83808|ac|5:1
+83808|ac|5 to 1
+83842|ac|c
+83842|ac|the speed of light
+83842|ac|light speed
+83845|ac|nonconductor
+83845|ac|non-conductor
+83845|ac|electrical insulator
+83862|ac|xrays
+83865|ac|centripetal force
+83902|ac|infrared radiation
+83903|ac|strong interaction
+83903|ac|strong nuclear interaction
+83922|ac|n
+83946|ac|c
+83961|ac|normal reaction force
+83967|ac|blackbody radiator
+83969|ac|j
+83977|ac|destructive interference
+83990|ac|-273 c
+83998|ac|32 cubic centimeters
+84032|ac|condenser
+84058|ac|resonant frequency
+84093|ac|gamma ray
+84093|ac|gamma photon
+84103|ac|1/4
+84103|ac|one quarter
+84103|ac|0.25
+84104|ac|9/4 times
+84104|ac|2.25 times
+84119|ac|turbulent
+84119|ac|turbulent flow
+84139|ac|travel time
+84139|ac|least time
+84152|ac|k
+84217|ac|strong force
+84217|ac|strong interaction
+84271|ac|parabolic
+84272|ac|statement 1
+84293|ac|net torque
+84329|ac|6 times
+84329|ac|6x
+84341|ac|10 to the negative 16
+84342|ac|magnetocaloric material
+84342|ac|caloric material
+84403|ac|1 N
+84403|ac|1 newton
+84420|ac|ultrasound
+84466|ac|kg and s
+84466|ac|kg, s
+84484|ac|water turbine
+84484|ac|hydro turbine
+85177|ac|relative density
+85177|ac|sg
+85186|ac|at the surface
+85186|ac|on the surface
+85186|ac|surface
+85222|ac|h
+85551|rmac|WAVELENGTH
+88256|rmac|566
+88256|rmac|568
+88604|q|["Rutherford discovered that x-rays","Roentgen discovered that x-rays"]
+85251|ac|625 Ns
+85256|ac|neutron moderator
+85382|ac|one ninth
+85382|ac|1/9th
+85546|ac|semiconductor diode
+85716|ac|wave superposition
+85723|ac|up and down quarks
+85723|ac|u and d
+87713|ac|one ninth
+87713|ac|1/9th
+88221|ac|-260 C
+88230|ac|doubles
+88230|ac|2 times
+88241|ac|RGB
+88246|ac|capital A
+88305|ac|1e18, 1e15, 1e9
+88357|ac|one eighth
+88383|ac|refractive index
+88383|ac|n
+88438|ac|176 feet per second
+88438|ac|176 ft/s
+88443|ac|2x
+88443|ac|doubles
+88458|ac|tokamak reactor
+88474|ac|kWh
+88474|ac|kW-h
+88505|ac|two
+88505|ac|doubles
+88521|ac|virtual photons
+88533|ac|density and confinement time
+88568|ac|Galileo Galilei
+88620|ac|hydrogen atom
+88636|ac|12 beats/sec
+88648|ac|hysteresis effect
+88651|ac|capacitance equals charge over voltage
+88665|ac|$0.48
+88665|ac|0.48 dollars
+88683|ac|-64 ft/s
+88683|ac|64 ft/s downward
+88715|ac|alkali
+88727|ac|William Bragg and Lawrence Bragg
+88733|ac|60 Hz, AM, VHF, UV
+88733|ac|60 hertz AC current, AM radio, VHF TV, ultraviolet
+88817|ac|four
+88817|ac|4x
+88818|ac|blue pigment
+88829|ac|gravity, electromagnetic, strong, weak
+88829|ac|gravity, electromagnetism, strong nuclear, weak nuclear
+88830|ac|9x
+88844|ac|Wilhelm Roentgen
+88844|ac|Roentgen
+88923|ac|deuteron nucleus
+88933|ac|quantum mechanics
+88933|ac|quantum physics
+88940|ac|focal distance
+88948|ac|oxygen and a proton
+88948|ac|oxygen-17 and hydrogen
+88975|ac|electron-positron pair production
+88975|ac|pair creation
+88977|ac|air, rubber, quartz, water
+88977|ac|air rubber quartz water
+89008|ac|240 Hz and 360 Hz
+89008|ac|240 hertz and 360 hertz
+89019|ac|polonium and francium
+89019|ac|Po-209 and Fr-223
+89044|ac|4 times
+89044|ac|1/4
+89053|ac|Cavendish torsion balance
+89058|ac|h
+89059|ac|aqua
+89071|ac|increases by a factor of 2
+89087|ac|ROYGBIV
+89090|ac|escape speed
+89090|ac|escape velocity of Earth
+89122|ac|infrasound
+89122|ac|infrasonic sound
+89138|ac|2nd law
+89166|ac|Johannes Kepler
+89175|ac|secondary colour
+89176|ac|Bragg equation
+89176|ac|Bragg's equation
+89192|ac|1,000,000
+89192|ac|10^6
+89192|ac|a million
+89223|ac|bipolar junction transistor
+89223|ac|BJT
+89240|ac|83 (bismuth)
+89240|ac|atomic number 83
+89302|ac|hydrogen atom
+89314|ac|AM, FM, UHF, microwaves
+89320|ac|resistor symbol
+89336|ac|Carnot engine cycle
+89352|ac|Coulomb's law of electrostatics
+89390|ac|sixteen
+89390|ac|1/16
+89405|ac|fundamental frequency
+89405|ac|first harmonic
+89436|ac|thermal energy
+89436|ac|heat energy
+89452|ac|James Maxwell
+89464|ac|Tesla
+89616|ac|Wb
+89630|ac|gravitation
+89630|ac|gravitational force
+89635|ac|Glenn T. Seaborg
+89652|ac|one sixteenth
+89652|ac|1/16th
+89664|ac|10 newtons to the right
+89668|ac|ammonia, water, tin, iron
+89700|ac|$0.36
+89700|ac|0.36 dollars
+89712|ac|2nd law of thermodynamics
+89749|ac|9 times
+89749|ac|nine times
+91869|ac|fibre optics
+91869|ac|optical fiber
+91883|ac|zero kg
+91916|ac|it increases
+91916|ac|speeds up
+91947|ac|electrical filter
+91948|ac|bistable multivibrator
+91955|ac|laser holography
+91989|ac|235 and 238
+92008|ac|8 minutes 20 seconds
+92039|ac|thermonuclear bomb
+92062|ac|thin oil
+91997|ac|Sv
+92076|ac|about a mile
+92110|ac|Pa
+92119|ac|current leads by 90
+92419|ac|F
+92429|ac|2 m/s2
+92431|ac|30 Ns
+92444|ac|P.A.M. Dirac
+92460|ac|zero current
+92460|ac|no current
+92461|ac|line
+92461|ac|straight
+92465|ac|2.67 meters in front of the mirror
+92466|ac|13.5 cm in front of the lens
+92468|ac|wave nature of electrons
+92468|ac|electrons behave like waves
+92481|ac|plasma state
+92481|ac|plasma phase
+92487|ac|triple point of water
+92119|rj|voltage leads current by 90 degrees
+92613|ac|wb
+92617|ac|on the outer surface
+92619|ac|3e8 m/s
+92619|ac|3 x 10^8 m/s
+92647|ac|direction of propagation
+92647|ac|direction of wave motion
+92666|ac|30 kg m/s
+92666|ac|30 n s
+92701|ac|associativity
+92701|ac|associative property of vector addition
+92702|ac|32 feet per second squared down
+92702|ac|32 ft/s^2 downward
+92705|ac|6 m/s2
+92717|ac|parabolic
+92720|ac|louis victor de broglie
+92729|ac|they repel
+92821|ac|spread out
+92829|ac|max karl ernst ludwig planck
+92840|ac|goes up
+92844|ac|infinity
+92853|ac|4 miles/hour
+92860|ac|cherenkov
+92860|ac|cerenkov effect
+92862|ac|strong interaction
+92892|ac|5 lbs
+92892|ac|5 lb
+92893|ac|goes down
+92929|ac|goes up
+92943|ac|it increases
+92943|ac|gets larger
+92947|ac|43.3 lb/in^2
+92949|ac|bluish green
+92951|ac|absolute temperature
+92953|ac|t
+92959|ac|700 turns with 3 amps
+92966|ac|11 to 1
+92967|ac|liquid water
+92970|ac|light water
+92970|ac|ordinary water
+92991|ac|12 ft/s^2
+92991|ac|12 ft/s2
+93008|ac|light behaves as particles
+93013|ac|0 ft/s
+93025|ac|5 m/s2
+93036|ac|james maxwell
+93038|ac|neils bohr
+93038|ac|niels henrik david bohr
+93049|ac|equal
+93051|ac|real image
+93052|ac|virtual image
+93056|ac|virtual image
