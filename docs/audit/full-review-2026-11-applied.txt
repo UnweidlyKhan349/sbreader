@@ -18204,3 +18204,725 @@
 88377|ac|sd
 88377|ac|std dev
 88495|ac|(1/x)cos(ln x)
+88626|ac|SEM
+88645|ac|0.5 g at $0.40 and 4.5 g at $0.60
+88658|ac|quadrants 1 and 2
+88691|ac|[-1, 2]
+88770|ac|H0
+88856|ac|1±sqrt(3)
+88872|ac|-3+sqrt(3) and -3-sqrt(3)
+88937|ac|(1/3)(x+1)^3 + C
+88937|ac|x^3/3 + x^2 + x + C
+88952|ac|(-5, 1)
+89097|ac|Pythagoras theorem
+89097|ac|Pythagoras' theorem
+89130|ac|two, one boy one girl
+89211|ac|(0,0)
+89246|ac|3+5 and 5+7
+89246|ac|3 and 5; 5 and 7
+89262|ac|1 and 3
+89262|ac|1, 3
+89344|ac|three
+89358|ac|2^15
+89362|ac|foot, rod, furlong, mile
+89476|ac|14 by 28
+89476|ac|width 14 length 28
+89542|ac|sqrt(15)/3
+89591|ac|breeding of rabbits
+89591|ac|rabbit population growth
+89626|ac|(x^2+1)^(-1/2)
+89725|ac|2 1/4
+89755|ac|12 in
+89790|ac|81 and 16
+92086|ac|26 2/3
+92148|ac|ternary
+92166|ac|sin and csc
+92173|ac|x=1
+92210|ac|97 cents
+92216|ac|pi/2, 3pi/2, 5pi/2 ...
+92223|ac|0x1B
+92238|ac|x^2+y^2-8x+8y+7=0
+92255|ac|0+10i
+92262|ac|circumcentre
+92262|ac|circumcenter of the triangle
+92266|ac|Sir Isaac Newton
+92267|ac|csc
+92267|ac|cosecant function
+92274|ac|x - x^3/6 + x^5/120 - x^7/5040
+92154|rj|cos(U) + C
+56558|q|["which was confirmed in the past decade,","which was confirmed by neutrino oscillation experiments,"]
+56693|q|["from 8.0 to 5.6","from 5.6 to 8.0"]
+92280|ac|two real and one complex
+92284|ac|±2, ±2i
+92286|ac|200 dollars
+92300|ac|6 dollars
+92309|ac|14 m^2
+92310|ac|x^2+y^2=6^2
+92317|ac|1/1,000,000
+92318|ac|0x20
+92318|ac|20 hex
+92323|ac|ten to the hundredth
+92335|ac|1 in 2
+92336|ac|Euclid of Alexandria
+92337|ac|6 in
+92338|ac|Fibonacci numbers
+92341|ac|yes
+92344|ac|54 square cm
+92352|ac|143 dollars
+92366|ac|3/4 cubic foot
+92366|ac|0.75 ft^3
+92369|ac|octal
+92391|ac|72 square centimeters
+92393|ac|23 games
+92404|ac|2^6
+92404|ac|64 cells
+92409|ac|2/3 of them
+92412|ac|16 m^2
+55989|ac|diffraction of light
+56002|ac|lightning bolt
+56009|ac|1 foot
+56031|ac|inertia of rest
+56039|ac|interference fringes
+56039|ac|double-slit interference
+56052|ac|green light
+56084|ac|thermal energy
+56095|ac|912 mmHg
+56098|ac|C
+56164|ac|none
+56171|ac|car body
+56186|ac|helium-4
+56186|ac|He-4
+56228|ac|880 and 1320 Hz
+56259|ac|radium-226
+56259|ac|Ra-226
+56260|ac|it can be accelerating
+56260|ac|three
+56272|ac|zero for both
+56272|ac|no charge and no mass
+56312|ac|condenser
+56313|ac|F
+56326|ac|brine solution
+56349|ac|first law of electrolysis
+56376|ac|conservation of electric charge
+56377|ac|2L
+56377|ac|twice the length
+56377|ac|2 times the length
+56395|ac|F/m
+56395|ac|farads/meter
+56408|ac|doping silicon
+56422|ac|two units
+56448|ac|doubled
+56448|ac|twice
+56448|ac|x2
+56476|ac|electromagnetism
+56476|ac|EM force
+56526|ac|stimulated emission of radiation
+56558|ac|non-zero mass
+56572|ac|decreases by 9
+56572|ac|by a factor of 9
+56573|ac|4.8 kilowatt-hours
+56585|ac|weak nuclear force
+56625|ac|x-rays, beta, alpha
+56675|ac|H-2, O-16, Fe-58
+56720|ac|alpha particle emission
+56721|ac|Wilson chamber
+92323|rj|10^1000
+57252|a|90,000
+57469|q|["kinetic potential energy","kinetic energy"]
+57984|rmac|213
+56796|ac|fermilab tevatron
+56823|ac|higgs particle
+56845|ac|momentum and de broglie wavelength
+56907|ac|0 A and 0.12 A
+56956|ac|28 kilowatt-hours
+56967|ac|0 volts
+56968|ac|15 dollars
+57135|ac|0 N/C
+57135|ac|zero newtons per coulomb
+57136|ac|sqrt(2*g*h)
+57136|ac|(2gh)^(1/2)
+57147|ac|to the east
+57148|ac|7.7e5
+57148|ac|7.7x10^5
+57158|ac|-z
+57158|ac|minus z
+57173|ac|sqrt(12)
+57211|ac|100 kilograms per cubic meter
+57218|ac|concentrating solar power
+57228|ac|-12000
+57291|ac|solid sphere
+57334|ac|1.6e3
+57334|ac|1.6 × 10^3
+57429|ac|22 m/s left
+57429|ac|22 m/s to the left
+57465|ac|carnot efficiency
+57465|ac|carnot limit
+57538|ac|3000 m/s
+57538|ac|3e3
+57538|ac|3 × 10^3
+57540|ac|200 kilowatt-hours
+57552|ac|0.4
+57562|ac|linear momentum
+57580|ac|m, kg, s
+57636|ac|due north
+57636|ac|northward
+57694|ac|optical fiber
+57694|ac|fiber optic cables
+57724|ac|size and direction
+57752|ac|4x
+57767|ac|50 F
+57787|ac|22000 ft-lb
+57787|ac|22,000 foot-pounds
+57849|ac|490.0
+57861|ac|7 psi
+57861|ac|7 pounds per square inch
+57908|ac|1.68 Ns
+57908|ac|1.68 N s
+57949|ac|4 resistors
+57954|ac|1500 N*s
+57997|ac|index of refraction of the glass
+57997|ac|refractive index of the glass
+58038|ac|everest, new york city, north pole
+58038|ac|mount everest, nyc, north pole
+58160|ac|vacuum paraffin mica water
+58160|ac|vacuum, paraffin, mica, water
+58208|ac|heisenberg principle
+58222|ac|zinc sulphide
+58236|ac|gauge bosons
+58243|ac|gy
+58254|ac|20 pirates
+58351|rmac|3.2 AND UP
+59259|a|THE OUTER EDGE
+59382|a|0.025
+58296|ac|524 Hz and 786 Hz
+58297|ac|o-ring, quarter, marble
+58297|ac|o-ring; quarter; marble
+58336|ac|strong, weak, and electromagnetic
+58336|ac|em, strong, weak
+58398|ac|5 N/C
+58398|ac|5 newtons per coulomb
+58402|ac|all except photon
+58404|ac|size and direction
+58424|ac|radio and tv
+58433|ac|static friction
+58433|ac|friction between the tires and the road
+58434|ac|air resistance
+58434|ac|air drag
+58472|ac|dispersion of light
+58472|ac|chromatic dispersion
+58485|ac|charge and distance
+58485|ac|amount of charge and distance
+58492|ac|-273 c
+58493|ac|it expands
+58505|ac|terminal velocity
+58505|ac|constant velocity
+58563|ac|gamma
+58573|ac|em, weak, strong
+58618|ac|gamma and x-ray
+58679|ac|1 g
+58679|ac|9.8 m/s2
+58690|ac|it gets stronger
+58690|ac|increases
+58754|ac|3 to 1
+58754|ac|3:1
+58772|ac|electric generator
+58783|ac|thermal energy
+58783|ac|thermal
+58835|ac|toward the center
+58835|ac|centripetal
+58858|ac|weight of the liquid column
+58858|ac|weight of the liquid
+58873|ac|refractive index
+58923|ac|heisenberg principle
+58962|ac|0 m/s2
+58978|ac|second law
+58978|ac|second law of thermodynamics
+58978|ac|2nd law
+58985|ac|the one at sea level
+59023|ac|large hadron collider at cern
+59029|ac|900 kilowatt-hours
+59051|ac|all three charges
+59060|ac|less bright than the single bulb
+59096|ac|200 N*m
+59103|ac|0 J
+59103|ac|no change
+59106|ac|receiver
+59140|ac|rotational velocity
+59142|ac|-100 J
+59208|ac|ultracold atomic physics
+59209|ac|0.9
+59233|ac|doughnut
+59233|ac|torus
+59233|ac|toroid
+59251|ac|5 m/s downward
+59251|ac|5 m/s down
+59289|ac|inertia
+59303|ac|it quadruples
+59303|ac|4x
+59303|ac|four times
+59304|ac|mass and lifetime
+59333|ac|wb
+59364|ac|incandescent, neon, cfl, led
+59374|ac|semiconductor doping
+59383|ac|neutron and electron neutrino
+59384|ac|0 to 2 s forward, after 2 s backward
+59388|ac|no work
+59462|ac|0 N/C
+59462|ac|zero newtons per coulomb
+59472|ac|4 capacitors
+59480|ac|1100 dollars
+59498|ac|0.09 kg*m^2
+59552|ac|4.5x10^6 N/C
+59576|ac|0.010
+59605|ac|1.6 s
+59605|ac|1.6 seconds
+59610|ac|lead-207
+59610|ac|pb-207
+59616|ac|statements 2 and 4
+59646|ac|18 people
+59384|rj|t > 2, t < 2
+59749|a|-3
+59964|a|20
+60374|a|0.75
+59849|q|["mass of the system in newtons","mass of the system in kilograms"]
+60584|a|5
+60599|rm|with k = 1, W = x^2/2, so both x and 2W/x equal the maximum force
+60138|rmac|1
+60138|rmac|2
+60138|rmac|3
+60373|rmac|1
+60373|rmac|2
+60373|rmac|3
+59784|ac|ionisation
+59789|ac|57 C
+59799|ac|reactive load
+59799|ac|purely reactive
+59829|ac|the same
+59829|ac|same
+59829|ac|equal
+59859|ac|2g/3 up and g down
+59859|ac|a = 2g/3 up, b = g down
+59878|ac|pair creation
+59878|ac|electron-positron pair production
+59884|ac|speed and radius
+59884|ac|velocity and r
+59889|ac|2e-5 T west
+59889|ac|2 × 10^-5 teslas west
+59889|ac|0.00002 T west
+59957|ac|density and velocity
+59957|ac|air density and speed
+59996|ac|radiative heat transfer
+59996|ac|radiation heat transfer
+60050|ac|pn
+60060|ac|free neutrons
+60082|ac|normal
+60082|ac|90 degrees
+60082|ac|perpendicular to the sun
+60101|ac|weight
+60101|ac|gravitational force
+60188|ac|9.8 m/s^2 down
+60188|ac|g downward
+60203|ac|inversely related
+60203|ac|reciprocal
+60203|ac|inversely
+60214|ac|3.2
+60248|ac|unchanged
+60249|ac|distance
+60249|ac|separation
+60249|ac|r
+60260|ac|H
+60278|ac|total internal reflection of light
+60302|ac|-2:1
+60302|ac|-2/1
+60330|ac|photovoltaic conversion
+60349|ac|3 kilohms
+60349|ac|3k
+60350|ac|one fourth F
+60357|ac|adiabatic process
+60366|ac|index of refraction
+60404|ac|reduce power loss
+60404|ac|less heat loss
+60404|ac|reduce resistive losses
+60498|ac|200 lbs
+60534|ac|16000 BTU
+60534|ac|16000 btus
+60551|ac|curie temperature
+60551|ac|curie temp
+60611|ac|plane polarized
+60611|ac|linear polarization
+60611|ac|plane-polarized
+60623|ac|nowhere
+60623|ac|none
+60623|ac|does not exist
+60664|ac|cerenkov
+60664|ac|cerenkov radiation
+60699|ac|gas centrifuge
+60699|ac|gas centrifugation
+60712|ac|antielectron neutrino
+60712|ac|anti electron neutrino
+60770|ac|wire resistance
+60770|ac|resistance of the line
+60781|ac|1.4e2
+60781|ac|1.4 × 10^2
+60831|ac|2x
+60831|ac|double
+60831|ac|doubles
+60856|ac|8:1
+60856|ac|8/1
+60856|ac|8 to 1
+60900|ac|a1, b4, c3, d2
+60900|ac|a-1 b-4 c-3 d-2
+59854|rj|r2/r1
+60900|rj|1; 4; 2; 3
+60900|rj|4; 1; 3; 2
+61768|a|1 AND 2
+61875|rmac|CHARGE-TO-MASS RATIO
+61052|ac|magnetostrictive effect
+61072|ac|refrigerant fluid
+61091|ac|1.6e5
+61091|ac|1.6 × 10^5
+61108|ac|pumped storage
+61108|ac|pumped-storage hydropower
+61147|ac|electron antineutrino
+61229|ac|increasing distance
+61229|ac|distance from the source
+61258|ac|remains the same
+61258|ac|the same
+61280|ac|dimensionless
+61280|ac|none
+61297|ac|lorentz symmetry
+61304|ac|synchrotron radiation
+61347|ac|law of refraction
+61411|ac|uud
+61411|ac|2 up and 1 down
+61411|ac|two up quarks and one down quark
+61412|ac|3 alpha process
+61413|ac|attic space
+61429|ac|the moon pendulum
+61437|ac|2/3 kg m^2
+61506|ac|ESP
+61576|ac|higgs
+61576|ac|higgs particle
+61638|ac|max karl ernst ludwig planck
+61639|ac|schroedinger
+61649|ac|four baryons and zero leptons
+61668|ac|neutron moderator
+61730|ac|0 J
+61754|ac|Bq
+61783|ac|adiabatic process
+61791|ac|colour temperature
+61791|ac|correlated color temperature
+61791|ac|cct
+61827|ac|F
+61846|ac|unchanged
+61846|ac|1x
+61854|ac|parabolic trough collectors
+61882|ac|unitless
+61882|ac|no units
+61902|ac|+y
+61902|ac|+y direction
+61921|ac|good quantum numbers
+61931|ac|bernoulli's equation
+61932|ac|5 degrees of freedom
+61948|ac|piezoelectric effect
+61948|ac|the piezoelectric effect
+61948|ac|piezo effect
+61964|ac|8x
+61964|ac|8 times
+61964|ac|8:1
+62012|ac|circular
+62012|ac|circular path
+62073|ac|led, cfl, halogen, incandescent
+62073|ac|led cfl halogen incandescent
+62092|ac|solar neutrinos
+62123|ac|500 V
+62123|ac|500 volts
+62150|ac|epsilon naught
+62150|ac|electric constant
+62168|ac|n = 1
+62187|ac|zeeman splitting
+62201|ac|3.2 Ah
+62201|ac|3.2 amp-hours
+62209|ac|c
+62224|ac|inverted population
+62226|ac|0.3 ach
+62238|ac|p-n
+62239|ac|-58 F
+62256|ac|cerenkov radiation
+62256|ac|cherenkov effect
+62308|ac|neutron moderators
+62340|ac|Ω
+62073|rj|led, halogen, compact fluorescent, incandescent
+62073|rj|incandescent, halogen, compact fluorescent, led
+62500|q|["45 \\^circ","45 degrees"]
+62801|rm|Two choices are untrue: the ALS is an electron synchrotron light source, so it is neither proton-based nor a cyclotron
+62934|q|["less than one half","at least one half"]
+62369|ac|Sv
+62385|ac|2 m/s south
+62427|ac|inductor-capacitor circuit
+62480|ac|elastic, inelastic, inelastic
+62480|ac|1 elastic, 2 inelastic, 3 inelastic
+62481|ac|Faraday shield
+62535|ac|k_B
+62535|ac|kB
+62548|ac|exclusion principle
+62565|ac|Millikan experiment
+62577|ac|60 Hz and 33 cm
+62587|ac|electron hole
+62598|ac|alpha rays
+62598|ac|helium nuclei
+62602|ac|0 J
+62615|ac|5.4*pi
+62624|ac|Galilean
+62624|ac|Galilean transform
+62629|ac|0.40
+62682|ac|Brownian movement
+62692|ac|a factor of 10
+62745|ac|0 m/s
+62756|ac|helium nucleus
+62818|ac|Coriolis effect
+62840|ac|diesel engine cycle
+62867|ac|5R/2
+62923|ac|circular
+62941|ac|Hans Oersted
+62941|ac|Orsted
+62960|ac|Leidenfrost phenomenon
+62999|ac|-2 m and -9 m/s
+63049|ac|W minus
+63049|ac|W-
+63059|ac|perfect diamagnetism
+63059|ac|diamagnetic
+63063|ac|all of them
+63063|ac|all three
+63084|ac|GR
+63084|ac|Einstein's theory of general relativity
+63097|ac|sphere, cylinder, pillbox
+63097|ac|sphere, cylinder, cylinder
+63097|ac|1 sphere, 2 cylinder, 3 pillbox
+63106|ac|energy quanta
+63157|ac|Helmholtz energy
+63157|ac|Helmholtz function
+63168|ac|aerodynamic drag
+63184|ac|VOM
+63215|ac|U-233
+63215|ac|uranium-233
+63250|ac|incandescent, CFL, LED
+63376|ac|Cerenkov radiation
+63376|ac|Cherenkov
+63376|ac|Cherenkov effect
+63416|ac|alpha emission
+63416|ac|alpha particle emission
+63433|ac|used fuel
+63433|ac|spent nuclear fuel
+63433|ac|used nuclear fuel
+63439|ac|second law
+63453|ac|100 negative x
+63479|ac|5.4
+63496|ac|neutron moderator
+63497|ac|supercap
+63501|ac|hydrostatic balance
+63516|ac|the equilibrium position
+63546|ac|electric generator
+63564|ac|Stokes scattering
+63564|ac|Stokes Raman scattering
+63575|ac|1e-3
+63588|ac|alpha rays
+63611|ac|3 x 10^7
+63611|ac|3e7
+63618|ac|radioactive decay heat
+63618|ac|afterheat
+63624|ac|paramagnetic
+63625|ac|bremsstrahlung radiation
+63666|ac|weak interaction
+63666|ac|weak nuclear interaction
+63674|ac|Joule cycle
+63677|ac|Pu-239
+63677|ac|plutonium-239
+63702|ac|quantum tunnelling
+63702|ac|tunnelling
+63703|ac|5e-3 J
+63479|rj|5:27
+64350|a|HUYGENS' PRINCIPLE
+64387|a|29
+64573|rm|Gluons carry energy so gravity acts on them as on photons
+63732|ac|thermal efficiency
+63732|ac|heat engine efficiency
+63741|ac|120 V, 60 Hz
+63764|ac|spin angular momentum
+63765|ac|1/sqrt(3)
+63782|ac|liquid sodium
+63795|ac|11/61 c
+63799|ac|Meissner-Ochsenfeld effect
+63826|ac|Bernoulli's principle
+63826|ac|Bernoulli principle
+63847|ac|plus and minus root 3
+63886|ac|3.6 x 10^6
+63886|ac|3.6e6
+63887|ac|charge-parity violation
+63887|ac|CP symmetry violation
+63887|ac|charge parity violation
+63913|ac|electron antineutrino
+63939|ac|neutral
+63939|ac|no charge
+63959|ac|D
+63959|ac|hydrogen-2
+63959|ac|2H
+63981|ac|0 m/s^2
+63994|ac|4 times M
+64013|ac|Compton scattering
+64024|ac|effective exhaust velocity
+64046|ac|delta v
+64140|ac|antinodes
+64157|ac|L/2
+64164|ac|1 m/s
+64164|ac|1 meter per second
+64178|ac|ferromagnetic
+64220|ac|+x
+64228|ac|resistor-capacitor circuit
+64281|ac|1.5 to 1
+64296|ac|6 to 1
+64336|ac|antielectrons
+64350|ac|Huygens-Fresnel principle
+64372|ac|alpha
+64383|ac|100 times
+64383|ac|100x
+64383|ac|100:1
+64399|ac|strong interaction
+64427|ac|up and down quarks
+64427|ac|u and d
+64443|ac|quartz crystal
+64454|ac|h-bar
+64454|ac|hbar
+64455|ac|strong force
+64455|ac|strong interaction
+64467|ac|armature winding
+64480|ac|Michelson interferometer
+64480|ac|Michelson-Morley interferometer
+64507|ac|x
+64507|ac|position x
+64534|ac|inverse cube
+64535|ac|m^2
+64535|ac|square meters
+64544|ac|free electrons
+64562|ac|charge parity time
+64562|ac|charge conjugation, parity, time reversal
+64577|ac|law of conservation of energy
+64591|ac|2 photons
+64591|ac|two photons
+64592|ac|rest mass
+64592|ac|non-zero mass
+64597|ac|total angular momentum
+64601|ac|total impedance
+64601|ac|Z
+64615|ac|photons
+64615|ac|electromagnetic waves
+64633|ac|superconducting state
+64649|ac|GR
+64649|ac|Einstein's general theory of relativity
+64663|ac|t quark
+64678|ac|quantum tunnelling
+64678|ac|tunnelling
+64681|ac|1/sqrt(2)
+64692|ac|3:1
+64693|ac|helium-4
+64712|ac|10:1
+64712|ac|10 times
+64712|ac|factor of 10
+64718|ac|weak interaction
+64718|ac|weak nuclear interaction
+64720|ac|hydrogen atoms
+64732|ac|flavor oscillation
+64778|ac|gravitation
+64778|ac|gravitational force
+64778|ac|the force of gravity
+64792|ac|diamagnetic
+64802|ac|time derivative
+64830|ac|Rontgen
+64830|ac|Wilhelm Rontgen
+64830|ac|Wilhelm Conrad Roentgen
+64836|ac|Curie point
+64836|ac|Curie temp
+64865|ac|s quark
+64899|ac|2.25 x 10^5 km/s
+64939|ac|9 cm and inverted
+64939|ac|9 cm inverted
+64962|ac|modulus of elasticity
+64998|ac|4:1
+65048|ac|self inductance
+65090|ac|e, mu, tau
+65090|ac|electron neutrino, muon neutrino, and tau neutrino
+65091|ac|ferroelectric
+65091|ac|ferroelectric effect
+63847|rj|sqrt(3) only
+64530|rj|2:1
+65390|rm|Polymer cells and organic cells are the same class, so W and Z are both correct
+65632|a|SCHWARZSCHILD RADIUS
+65113|ac|ten
+65176|ac|Lagrange points
+65218|ac|W+
+65218|ac|W plus
+65243|ac|rotation
+65316|ac|magnetic permeability
+65426|ac|+2/3
+65544|ac|solenoid magnet
+65572|ac|1:1
+65646|ac|compression ignition
+65646|ac|high compression
+65693|ac|-z
+65693|ac|-z axis
+65732|ac|D and T
+66122|ac|-y
+66122|ac|-y axis
+66131|ac|potassium-40
+66131|ac|K-40
+66136|ac|gauss's law for magnetic fields
+66136|ac|gauss's law for B
+66198|ac|beta decay and alpha decay
+66208|ac|K and R
+66238|ac|rotational inertia
+66304|ac|2nd law
+66397|ac|uncertainty principle
+66434|ac|triple point of water
+66434|ac|water's triple point
+66448|ac|H
+66453|ac|pi mesons
+66456|ac|times four
+67650|a|2
+67555|q|["8 meters per second when","8 meters per second squared when"]
+66503|ac|8 kg m/s
+66518|ac|conservation of angular momentum
+66520|ac|-2
+66570|ac|net torque
+66608|ac|current amplitude
+66608|ac|peak current
+66676|ac|cherenkov effect
+66676|ac|cherenkov
+66676|ac|cerenkov radiation
+66690|ac|negative 2f
+66720|ac|-3
+66723|ac|diamagnetism
+66723|ac|diamagnetic materials
+66753|ac|gauss's law for electricity
+66753|ac|gauss's law for electric fields
+66779|ac|e+
+66779|ac|antielectron
+66851|ac|charm quark
+66851|ac|c quark
+66883|ac|pair creation
+66883|ac|electron-positron pair production
+66906|ac|hamiltonian operator
+66995|ac|lorentz force
+67158|ac|neutron moderator
+67224|ac|boson gas
+67438|ac|T to the fourth
+67466|ac|law of equal areas
+67521|ac|conservation of angular momentum
+67545|ac|GR
+67556|ac|-1
+67621|ac|-2
+67691|ac|moment of force
+67704|ac|up and down quarks
+67704|ac|u and d
+67761|ac|strong nuclear force
+67761|ac|strong interaction
+67799|ac|meissner-ochsenfeld effect

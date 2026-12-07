@@ -49620,3 +49620,2070 @@
 88495|alt|(1/x)cos(ln x)
 88511|alt|95 ;; 95 percent
 88528|alt|4 pi
+88545|alt|4x+5 ;; y=5+4x
+88546|alt|(x+2)(x-2)(x^2+4)
+88546|not|(x^2-4)(x^2+4)
+88560|alt|{1, 2, 3, 4, 5, 6} ;; 1 2 3 4 5 6
+88560|not|3
+88574|not|2
+88575|alt|sqrt(x+1) ;; sqrt(1+x)
+88594|alt|fundamental theorem of algebra
+88595|alt|sqrt(6)/3 ;; (1/3)sqrt(6)
+88595|not|sqrt(6)/6
+88626|alt|SEM ;; standard error of the mean
+88626|not|standard deviation
+88627|alt|65, 67 ;; 65 and 67
+88644|alt|3pi/8 and 67.5 degrees ;; 3pi/8, 67.5
+88645|alt|0.5 g at $0.40 and 4.5 g at $0.60 ;; 0.5 and 4.5
+88658|alt|quadrants 1 and 2 ;; I, II
+88658|not|II and III ;; I and IV
+88690|not|tangent ;; diameter
+88691|alt|[-1, 2] ;; -1<=x<=2
+88691|not|-1<x<2
+88741|alt|-8x^3+12x^2-6x+1
+88757|alt|a=134, b=70, c=8 ;; 134, 70, 8
+88770|alt|null ;; H0
+88770|not|alternative hypothesis
+88806|alt|5pi
+88856|alt|1+sqrt(3) and 1-sqrt(3) ;; 1±sqrt(3)
+88856|not|-1±sqrt(3)
+88871|alt|-0.96
+88871|not|24/25
+88872|alt|-3±sqrt(3) ;; -3+sqrt(3) and -3-sqrt(3)
+88905|not|Hilbert ;; Turing
+88906|alt|6sqrt(x) - 2.5/sqrt(x)
+88937|alt|(1/3)(x+1)^3 + C ;; x^3/3 + x^2 + x + C
+88937|not|(x+1)^3
+88952|alt|(-5, 1)
+88952|not|x>-5
+88968|alt|1/2 1/4 1/2 3/4
+88984|alt|tetrahedron hexahedron octahedron dodecahedron icosahedron
+89014|alt|sin(2x+2)/2 + C ;; 0.5 sin(2x+2) + C
+89018|alt|four
+89034|alt|primes ;; the primes
+89034|not|odd numbers
+89049|alt|0, 1/5, -8
+89049|not|-8, -sqrt(3), 1/5, 0
+89065|alt|360
+89097|alt|Pythagorean ;; Pythagoras theorem ;; Pythagoras' theorem
+89097|not|law of cosines
+89129|alt|a parabola
+89129|not|hyperbola
+89130|alt|2 children, 1 boy and 1 girl ;; two, one boy one girl
+89134|not|interpolation
+89160|alt|x^2+14x+49
+89180|alt|20
+89196|alt|sqrt(-1) ;; the square root of -1
+89211|alt|0 ;; (0,0)
+89230|alt|14, 15, 16 ;; 14 15 16
+89246|alt|3+5 and 5+7 ;; 3 and 5; 5 and 7
+89262|alt|1 and 3 ;; 1, 3
+89279|alt|sqrt(3) and pi ;; sqrt(3), pi
+89279|not|2/3 and sqrt(3)
+89295|alt|4/3 pi r^3 ;; (4/3)*pi*r^3
+89295|not|4 pi R^2
+89343|alt|non euclidean
+89344|alt|3 ;; three
+89344|not|4 times
+89357|alt|normal
+89358|alt|32768 ;; 2^15
+89358|not|65536
+89362|alt|foot, rod, furlong, mile
+89377|alt|180 ;; 180 degrees
+89393|alt|540 ;; 540 degrees
+89426|alt|7x^-1
+89458|alt|(0.5, 2.5)
+89476|alt|14 by 28 ;; width 14 length 28
+89491|alt|-4pi ;; -4pi radians
+89542|alt|sqrt(15)/3 ;; (1/3)sqrt(15)
+89556|alt|(x-1)(x-5)
+89576|alt|-a^3+6a^2-14a+11
+89591|alt|rabbits ;; breeding of rabbits ;; rabbit population growth
+89607|not|hypocycloid
+89608|alt|one
+89608|not|2
+89625|alt|(x-2)(x+5)
+89626|alt|1/sqrt(x^2+1) ;; (x^2+1)^(-1/2)
+89642|alt|sqrt(5) ;; root 5
+89676|alt|7
+89692|alt|0.25
+89725|alt|9/4 ;; 2 1/4
+89755|alt|12 ;; 12 in
+89774|alt|1/2 ;; .5
+89789|alt|f+v-e=2 ;; v-e+f=2
+89789|not|f+e+v=2
+89790|alt|81 and 16 ;; 9 and 4
+91273|alt|Venn diagram
+92086|alt|26 2/3
+92086|not|30
+92126|alt|4/3 pi r^3 ;; (4/3)*pi*r^3
+92127|alt|4 pi r^2 ;; 4*pi*r^2
+92127|not|pi r^2
+92130|not|8 ;; 6
+92131|alt|(0, 0.25)
+92133|alt|0.75
+92133|not|4/3 ;; 3/5
+92139|alt|45 ;; 45 degrees ;; pi/4
+92139|not|30° ;; 90°
+92141|not|2
+92142|not|-25
+92146|alt|y=-x/2+5/2 ;; y=-0.5x+2.5 ;; x+2y=5
+92148|alt|three ;; base three ;; ternary
+92149|alt|e
+92150|alt|10,000,000 ;; 10 million
+92151|not|i
+92152|alt|x dy/dt + y dx/dt
+92152|not|(dx/dt)(dy/dt)
+92153|not|4t^3
+92154|not|cos(U) + C
+92156|not|(x-8)^2 + (y-8)^2 = 64
+92159|alt|2, 4, 5 ;; {2, 4, 5}
+92160|not|1/4 ;; 1/2
+92163|alt|18, 48
+92164|alt|pi ;; 3.14 meters
+92164|not|2pi meters
+92165|alt|one
+92166|alt|sin and csc ;; sine, cosecant
+92166|not|tangent and cotangent ;; cosine and secant
+92167|alt|1 radian ;; 1 rad
+92170|not|2
+92171|alt|-2 and 10 ;; -2, 10
+92172|alt|-3 and -4 ;; -3, -4
+92173|alt|x=1
+92176|not|5
+92179|alt|one
+92182|not|1/x
+92183|alt|Leibniz and Newton
+92183|not|Newton and Archimedes
+92185|not|25
+92186|alt|3, -2
+92189|alt|-2+2i and -2-2i
+92189|not|2±2i
+92193|alt|0.5 ;; .5
+92195|alt|one
+92196|alt|woman 53, daughter 31 ;; 53, 31
+92197|not|2pi ;; pi
+92201|not|3
+92209|alt|3 units
+92210|alt|97 cents ;; 0.97
+92212|not|2
+92213|alt|2 ln|x| + C ;; ln(x^2) + C
+92213|not|2/x^2 + C
+92214|alt|(1/3)pi r^2 h ;; pi r^2 h / 3
+92214|not|pi r^2 h
+92216|alt|pi/2 + n*pi ;; pi/2, 3pi/2, 5pi/2 ...
+92216|not|multiples of pi ;; 0
+92217|alt|10
+92223|alt|0x1B ;; 1b
+92229|not|10 ;; undefined
+92237|alt|56 pi ;; 175.9
+92237|not|15pi
+92238|alt|(x-4)^2+(y+4)^2=25 ;; x^2+y^2-8x+8y+7=0
+92240|alt|downward ;; opens down
+92241|alt|right ;; to the right
+92243|alt|y=-2
+92243|not|y=2 ;; x=-2
+92244|alt|-4, 5
+92246|alt|one
+92251|alt|90 ;; 90 degrees ;; pi/2
+92253|alt|0.78
+92253|not|0.18
+92255|alt|0+10i
+92255|not|6+6i
+92259|alt|one
+92260|alt|-sin(U) dU/dt ;; -sin(u)*du/dt
+92260|not|-sin(U)
+92262|alt|circumcentre ;; circumcenter of the triangle
+92262|not|incenter ;; centroid
+92263|alt|2pi ;; 360 degrees
+92264|not|35
+92266|alt|Newton ;; Sir Isaac Newton
+92267|alt|csc ;; cosecant function
+92267|not|secant
+92268|alt|nine
+92272|alt|9
+92272|not|6 ;; 15
+92273|alt|twenty ;; 20
+92274|alt|x - x^3/6 + x^5/120 - x^7/5040
+56558|q|["which was confirmed in the past decade,","which was confirmed by neutrino oscillation experiments,"]|"Past decade" is a dated phrase; neutrino mass was confirmed by oscillation experiments, so the time reference is replaced.
+56693|q|["from 8.0 to 5.6","from 5.6 to 8.0"]|Going from f/5.6 to f/8.0 halves the light; going from 8.0 to 5.6 doubles it, so the direction is reversed.
+92277|alt|10010 and 18 ;; 10010, 18
+92277|not|10010 only
+92280|alt|2 real roots, 1 complex root ;; two real and one complex
+92281|alt|log(10) ;; one
+92282|alt|135
+92283|not|4 ;; sqrt(2)
+92284|alt|±2, ±2i ;; 2, -2, 2i, -2i
+92284|not|2 and -2
+92286|alt|200 ;; 200 dollars
+92287|alt|9.29 percent
+92288|alt|+9 ;; 9 degrees
+92290|alt|two and four ;; 2, 4
+92290|not|1, 3 ;; 0
+92291|alt|190<250-x<230 ;; between 190 and 230
+92292|not|120 ;; 720
+92293|alt|three
+92293|not|2 and 3 ;; 6
+92294|alt|180 ;; 180°
+92295|alt|45 ;; 45°
+92295|not|60 degrees
+92296|alt|99
+92297|alt|4 to pi ;; 4/pi ;; 4:pi
+92297|not|2/pi
+92298|alt|4:pi ;; 4/pi
+92299|alt|50
+92300|alt|6 dollars ;; 6
+92300|not|$1.50 ;; $9
+92301|alt|40 ;; 40°
+92302|not|1/2 ;; 2/3
+92303|alt|45
+92305|alt|(30X)/(X+Y) ;; 30x/(x+y)
+92305|not|30(X+Y)/X
+92306|alt|3
+92306|not|4 miles
+92307|not|0 ;; 4
+92309|alt|14 m^2 ;; 14
+92310|alt|x²+y²=36 ;; x^2+y^2=6^2
+92312|alt|0.75
+92312|not|4/3 ;; 3/5
+92313|alt|-sin A
+92315|not|5
+92316|alt|slope -4/3, y-intercept 5/3 ;; -4/3 and 5/3
+92316|not|slope 4/3
+92317|alt|1/1,000,000 ;; one millionth of a gram ;; 10^-6
+92317|not|one thousandth ;; one billionth
+92318|alt|0x20 ;; 20 hex
+92320|not|36
+92323|alt|10 to the 100th power ;; 1 followed by 100 zeros ;; ten to the hundredth
+92323|not|10^10 ;; 10^1000
+92325|alt|100
+92329|alt|15, 21 ;; 15 and 21
+92330|alt|23 29 31 37 ;; 23, 29, 31, and 37
+92330|not|21, 23, 29, 31
+92331|alt|30
+92331|not|60
+92332|alt|24 ;; 4!
+92333|alt|1 ;; one
+92333|not|i ;; -1
+92334|alt|twelve
+92335|alt|50% ;; one half ;; 1 in 2
+92335|not|1/256 ;; 1/128
+92336|alt|Euclid of Alexandria ;; Euclid
+92337|alt|6 in
+92338|alt|Fibonacci numbers ;; Fibonacci sequence
+92339|alt|144
+92340|alt|81
+92340|not|90
+92341|alt|true ;; yes
+92342|alt|16
+92342|not|32 ;; 8
+92344|alt|54 cm^2 ;; 54 square cm
+92345|alt|three
+92346|alt|45
+92346|not|90
+92347|alt|6
+92348|alt|759
+92349|alt|3 1/3 ;; 10/3 hours ;; 3.33 hours ;; 3 hours 20 minutes
+92349|not|7.5 hours ;; 3 hours
+92350|alt|50 km ;; 50
+92350|not|10 kilometers ;; 100 kilometers
+92351|alt|2
+92352|alt|$143 ;; 143 dollars
+92352|not|$132
+92354|alt|7 primes
+92356|alt|720 degrees ;; 720°
+92357|alt|annulus ;; an annulus ;; ring
+92359|alt|20
+92360|alt|pico- ;; p
+92360|not|nano ;; femto
+92364|alt|323
+92365|alt|2, 3, 6 ;; 2 and 3 and 6
+92365|not|2 and 3 ;; 3
+92366|alt|0.75 cubic feet ;; 3/4 cubic foot ;; 0.75 ft^3
+92366|not|3/4 cubic inches ;; 1 cubic foot
+92367|alt|90
+92368|alt|2 hours ;; two hours
+92368|not|4.5 hours
+92369|alt|base eight ;; 8 ;; octal
+92369|not|base 7 ;; base 9
+92370|alt|45 coins
+92371|alt|6, 14 ;; 6 and 14
+92372|alt|woman 50, daughter 20 ;; 20 and 50
+92372|not|50 and 25
+92385|alt|52 cm^2 ;; 52
+92390|alt|brian 11, father 41 ;; 11, 41
+92391|alt|72 cm^2 ;; 72 square centimeters
+92393|alt|23 games ;; 23
+92395|alt|10 centimeters ;; 10
+92398|alt|6
+92401|alt|8
+92401|not|2
+92403|alt|3/5 ;; 60%
+92404|alt|2^6 ;; 64 cells
+92405|alt|15
+92407|alt|24 cubes ;; 24
+92407|not|12 ;; 8
+92409|alt|two thirds ;; 2/3 of them
+92409|not|1/3
+92412|alt|16 m^2 ;; 16
+92413|alt|(3,3) ;; x=3, y=3
+92414|alt|210
+92415|alt|120
+96426|alt|Newton ;; Isaac Newton
+96426|not|Galileo ;; Einstein
+96466|alt|(sqrt(6)+sqrt(2))/4 ;; (sqrt(2)+sqrt(6))/4
+96466|not|(sqrt(6)-sqrt(2))/4
+96467|alt|9pi/4 ;; 2.25pi ;; 7.07
+96467|not|9pi
+118112|alt|1/8
+118113|alt|3/28
+118114|alt|r=I/(pt) ;; I/pt ;; r = I/(p*t)
+118114|not|r=Ipt
+118115|alt|26/7
+118115|not|13/7
+118119|alt|-2/3
+118120|alt|5/11
+118121|alt|6^7 * 5^3 ;; 6^7 x 5^3
+118121|not|30^7
+118123|alt|y=1.4x-5.2 ;; y=-1.4x+3.2
+118123|not|y=(5/7)x - 26/5
+55988|alt|amp ;; height of the wave
+55988|not|frequency ;; wavelength
+55989|alt|diffraction of light
+55989|not|refraction ;; interference
+56002|alt|lightning bolt
+56009|alt|1 foot ;; one
+56031|alt|the law of inertia ;; inertia of rest
+56038|alt|red
+56039|alt|interference pattern ;; interference fringes ;; double-slit interference
+56039|not|diffraction pattern
+56052|alt|green ;; green light
+56052|not|white
+56066|alt|force ;; a force
+56067|alt|centripetal force
+56067|not|centrifugal ;; gravity
+56080|alt|Newton's third law of motion ;; third law ;; Newton's 3rd law
+56080|not|Newton's second law ;; Newton's first law
+56084|alt|thermal energy ;; heat energy
+56084|not|chemical ;; potential
+56095|alt|912 mmHg ;; 912 mm
+56095|not|760 ;; 1.2
+56098|alt|coulomb ;; C
+56098|not|ampere
+56099|alt|0.5 km/h/s
+56111|alt|instantaneous velocity ;; instantaneous speed
+56111|not|average velocity
+56112|alt|the electron
+56125|alt|1/2 ;; one half ;; 0.5 ;; half
+56126|alt|6 m ;; 6 meters
+56137|not|anemometer
+56143|alt|10^5 ;; 100000 ;; 1e5
+56143|not|10,000 ;; 101,325
+56151|alt|electrons
+56152|alt|25 m ;; 25 meters
+56164|alt|zero ;; 0 ;; none
+56164|not|one
+56165|alt|7 neutrons and 8 protons ;; 7, 8 ;; 7 and 8
+56165|not|8 neutrons and 7 protons
+56171|alt|chassis ;; frame ;; car body
+56178|alt|south ;; backward ;; opposite to her motion
+56178|not|north
+56179|alt|400 A ;; 400 amps
+56179|not|200
+56186|alt|helium-4 ;; He ;; He-4
+56186|not|hydrogen
+56187|alt|1, 2, 3 ;; transformers, generators, batteries
+56187|not|conductors
+56200|alt|2 ms ;; 2×10^-3 ;; 2e-3 s
+56200|not|0.2 ;; 500
+56214|alt|784 N ;; 784
+56214|not|80 N
+56227|alt|18 km/h northeast
+56228|alt|first 880 second 1320 ;; 880 and 1320 Hz ;; 880, 1320
+56228|not|880 and 1760 ;; 440 and 880
+56232|alt|50 m/s^2 ;; 50 m/s²
+56232|not|5 m/s^2
+56241|alt|1.8 degrees ;; 9/5
+56241|not|33.8
+56242|alt|60°C ;; 60 degrees C
+56246|alt|3600 ;; 3600 joules ;; 3.6 kJ
+56246|not|60 ;; 360
+56259|alt|Ra ;; radium-226 ;; Ra-226
+56259|not|uranium ;; polonium
+56260|alt|3 ;; it can be accelerating ;; three
+56260|not|1
+56272|alt|zero for both ;; no charge and no mass ;; neither has any
+56273|alt|40 dB ;; 40 decibels
+56273|not|4 ;; 10
+56312|alt|condenser ;; a capacitor
+56313|alt|F ;; farads
+56313|not|henry
+56326|alt|salt water ;; brine solution ;; saltwater
+56327|alt|180 ohms ;; 180 Ω ;; 180
+56327|not|0.45 ohms
+56348|alt|wave amplitude ;; height
+56349|alt|Faraday's first law of electrolysis ;; Faraday's law ;; first law of electrolysis
+56349|not|Faraday's second law ;; Ohm's law
+56376|alt|conservation of electric charge ;; charge conservation ;; law of conservation of charge
+56376|not|Coulomb's law
+56377|alt|2L ;; twice the length ;; 2 times the length
+56377|not|L ;; 4L
+56381|alt|14400 ;; 14400 C ;; 14,400 C
+56381|not|3600 ;; 4
+56391|alt|283 K
+56391|not|10 ;; 323
+56395|alt|F/m ;; farad per meter ;; farads/meter
+56395|not|farads ;; henrys per meter
+56408|alt|doping silicon ;; dopant addition
+56409|alt|n type ;; N ;; negative type ;; n-type semiconductor
+56409|not|p-type
+56422|alt|two units ;; 2 units
+56422|not|4 ;; 1
+56423|alt|sixteen
+56423|not|17 ;; 15
+56448|alt|doubled ;; twice ;; x2 ;; two
+56448|not|4 ;; 1/2
+56463|alt|-392 J ;; -392 joules
+56463|not|392 ;; 98
+56476|alt|electromagnetism ;; electromagnetic ;; EM force
+56476|not|gravity ;; strong force
+56477|alt|338 m/s
+56477|not|331 ;; 343
+56485|alt|40 m ;; 40
+56498|alt|Faraday's constant ;; F ;; 96485 C/mol
+56498|not|Avogadro's number
+56526|alt|stimulated ;; stimulated emission of radiation
+56526|not|spontaneous emission
+56513|alt|U-235 ;; uranium 235
+56513|not|iron-56 ;; helium-4
+56527|not|lead melts, water boils, copper freezes, solar corona
+56531|alt|235 N ;; 235 newtons
+56531|not|1176 ;; 24
+56545|alt|100
+56545|not|200 ;; 50
+56558|alt|neutrinos have mass ;; non-zero mass
+56558|not|spin ;; charge
+56559|alt|20 rad/s ;; 20 radians per second
+56559|not|0.2
+56572|alt|nine ;; decreases by 9 ;; by a factor of 9
+56572|not|3 ;; 27
+56573|alt|4.8 kWh ;; 4.8 kilowatt-hours
+56573|not|0.2 ;; 48
+56585|alt|weak ;; weak interaction ;; weak nuclear force
+56585|not|strong force ;; electromagnetic
+56590|alt|85°F, 32°C, 310 K ;; 85 F, 32 C, 310 K
+56590|not|32°C; 85°F; 310 K
+56598|alt|200 J ;; 200 joules ;; 200 J
+56598|not|300
+56612|alt|4e7 ;; 4×10^7 ;; 40,000,000 ;; 4 x 10^7
+56612|not|6.67 × 10^7 ;; 4 × 10^4
+56624|alt|a torsion balance
+56624|not|spring scale ;; compass
+56625|alt|x rays, beta rays, alpha rays ;; x-rays, beta, alpha
+56625|not|alpha, beta, x-rays
+56632|alt|Pb ;; lead-206 ;; Pb-206
+56632|not|bismuth ;; thorium
+56633|alt|0.8 m ;; 0.8 meters
+56633|not|1.6 ;; 0.7
+56647|not|electrons ;; protons
+56653|alt|384000 J ;; 384 kJ ;; 3.84 × 10^5
+56653|not|1280 ;; 38400
+56674|alt|the Higgs field ;; Higgs
+56674|not|gravitational field
+56675|alt|hydrogen-2, oxygen-16, iron-58 ;; H-2, O-16, Fe-58
+56675|not|iron-58, oxygen-16, hydrogen-2
+56707|alt|1/2 ;; one half ;; 0.5
+56707|not|1 ;; 0 ;; 3/2
+56720|alt|alpha decay ;; alpha particle emission ;; alpha
+56720|not|beta ;; gamma
+56721|alt|Wilson chamber ;; cloud chamber
+56721|not|bubble chamber
+56732|not|4 ;; 1
+56733|alt|12.5 kJ ;; 12.5 kilojoules
+56733|not|50 ;; 125
+56759|alt|neutrons ;; neutron
+56759|not|proton
+56773|alt|Rydberg's constant ;; R ;; Rydberg
+56773|not|Planck's constant
+56774|alt|6.67e-11 N ;; 6.67×10^-11 N ;; 6.67 x 10^-11
+56774|not|6.67 × 10^-9 ;; 6.67 × 10^-10
+56795|alt|quark
+56795|not|electron ;; neutrino
+56796|alt|fermilab tevatron ;; the tevatron
+56810|alt|electron and antineutrino ;; electron and electron antineutrino ;; antineutrinos and electrons
+56810|not|electron and neutrino
+56823|alt|higgs particle
+56824|alt|neutrinos and photons
+56824|not|photons and electrons ;; photons and neutrons
+56834|alt|6.4x10^-14 ;; 6.4*10^-14 ;; 6.4 × 10^-14
+56834|not|6.4 × 10^-13 ;; 3.2 × 10^-14
+56837|alt|18000
+56837|not|9000 ;; 1800
+56844|not|98 ;; 2
+56845|alt|momentum and wavelength ;; momentum and de broglie wavelength
+56845|not|energy and wavelength
+56866|alt|85 kg m/s
+56866|not|15 ;; 35
+56885|alt|30 cm
+56892|alt|40000
+56893|alt|r value
+56897|not|450 ;; 300
+56907|alt|0 and 0.12 ;; 0 A and 0.12 A
+56915|alt|0.6 min
+56919|alt|6e-4 ;; 6x10^-4 ;; 0.0006
+56931|alt|1/4 ;; 25%
+56931|not|0.5
+56932|alt|1 microfarad ;; 1 uF
+56932|not|14.5
+56934|alt|2,904 ;; 2904 W
+56954|alt|20 A ;; 20 amps
+56954|not|5 ;; 10
+56956|alt|28 kWh ;; 28 kilowatt-hours
+56967|alt|0 ;; 0 volts
+56968|alt|15 dollars ;; $15.00
+56974|alt|1500 m/s ;; 1,500
+56974|not|750 ;; 6000
+56976|alt|250000
+56985|alt|2 rad/s ;; 2 radians per second
+56985|not|0.32 ;; 4
+56986|alt|6/5 ;; 1.2 V
+56986|not|30 ;; 6
+56998|alt|1e-6 ;; 1x10^-6 ;; 0.000001
+56999|alt|20 percent ;; 20 %
+57000|alt|36 percent
+57000|not|64% ;; 20%
+57009|alt|3 N ;; 3 newtons
+57010|alt|3.3 cm
+57011|alt|25 Btu
+57011|not|400 ;; 4
+57028|alt|11 m ;; 11 meters
+57032|alt|6000000 ;; 6 million ;; 6e6
+57049|alt|12 m/s^2 ;; 12 meters per second squared
+57050|alt|2.5 m/s^2 ;; 2.5 meters per second squared
+57050|not|40 ;; 10
+57054|not|1/64 ;; 31/32
+57061|not|9/4 ;; 2/3
+57062|alt|1/4 ;; 0.25 kg/m
+57062|not|4
+57080|alt|8 rad/s
+57091|alt|16 m ;; 16 meters ;; 5pi
+57091|not|31 ;; 8
+57099|alt|180 V ;; 180 volts
+57099|not|60 ;; 18
+57112|alt|40 N
+57112|not|50 ;; 20
+57124|alt|180 m ;; 180 meters
+57124|not|720 ;; 360
+57135|alt|0 ;; 0 N/C ;; zero newtons per coulomb
+57136|alt|sqrt(2gh) ;; sqrt(2*g*h) ;; (2gh)^(1/2)
+57136|not|sqrt(gh) ;; 2gh
+57147|alt|to the east
+57147|not|west ;; south
+57148|alt|770000 ;; 7.7e5 ;; 7.7x10^5
+57148|not|10,000,000
+57158|alt|-z ;; negative z direction ;; minus z
+57158|not|positive z ;; negative x
+57172|alt|6/5 ;; 1.20
+57172|not|0.83
+57173|alt|2sqrt(3) ;; 2*sqrt(3) ;; sqrt(12)
+57173|not|4 ;; 2sqrt(2)
+57185|alt|1300 N ;; 1,300 ;; 1300 newtons
+57185|not|136
+57211|alt|100 kg/m^3 ;; 100 kilograms per cubic meter
+57211|not|900 ;; 10
+57218|alt|concentrating solar power ;; concentrated solar
+57228|alt|12000 ;; 12000 J ;; -12000
+57228|not|18000 ;; 6000
+57240|alt|2400 uJ ;; 2400 microjoules
+57240|not|9600 ;; 21600
+57252|a|90,000|E inside a uniformly charged insulating sphere is kQr/R^3 = 9e9*5e-6*0.25/0.125 = 9e4 N/C, not zero
+57252|alt|9e4 ;; 9x10^4 ;; 90000 N/C
+57252|not|0 ;; 4.5e4
+57283|alt|40 m ;; 40 meters
+57283|not|80 ;; 120
+57291|alt|solid sphere ;; the sphere
+57291|not|hoop ;; solid cylinder
+57296|alt|1e22 ;; 1x10^22 ;; 10^22
+57296|not|1 × 10^21
+57304|alt|1 and 2 ;; 2, 1 ;; total energy and angular momentum
+57304|not|1, 2, 3 ;; 1, 3
+57322|alt|13 J ;; 13 joules
+57334|alt|1600 Hz ;; 1.6e3 ;; 1.6 × 10^3
+57334|not|1400 ;; 1500
+57344|alt|48 m/s ;; 48 meters per second
+57344|not|12
+57363|alt|1 ohm ;; 1 Ω
+57363|not|0 ;; 10
+57365|alt|passive solar design
+57365|not|active solar
+57366|alt|1.5 MW ;; 1.5 megawatts
+57366|not|2.5 ;; 15
+57429|alt|22 m/s left ;; 22 m/s to the left ;; left 22
+57429|not|22 right ;; 18 left
+57439|alt|1 V ;; 1 volt
+57439|not|2 ;; 3
+57444|alt|4 2 3 1 ;; 4,2,3,1
+57444|not|1, 3, 2, 4
+57451|alt|10 dB ;; 10 decibels
+57451|not|1 ;; 100
+57465|alt|carnot efficiency ;; carnot limit ;; carnot
+57469|q|["kinetic potential energy","kinetic energy"]|"kinetic potential energy" is a garbled phrase for kinetic energy
+57469|alt|1.4 cm ;; 1.41 ;; sqrt(2)
+57469|not|1 ;; 2
+57476|alt|135 W
+57476|not|45
+57481|alt|2.5e-14 ;; 2.5x10^-14 ;; 2.5*10^-14
+57481|not|2.5 × 10^-13
+57515|not|2 ;; 0.5
+57525|alt|50 m/s ;; 50 meters per second
+57525|not|30 ;; 40
+57537|alt|600 MHz ;; 600 megahertz
+57537|not|66.7 ;; 400
+57538|alt|3000 m/s ;; 3e3 ;; 3 × 10^3
+57538|not|10000
+57540|alt|200 kWh ;; 200 kilowatt-hours
+57540|not|40
+57549|not|excitation
+57552|alt|40 percent ;; 0.4 ;; 40
+57552|not|30% ;; 50%
+57562|alt|linear momentum
+57562|not|impulse
+57575|not|amplitude
+57580|alt|meter, kilogram, second ;; meter kilogram second ;; m, kg, s
+57580|not|centimeter, gram, second
+57603|alt|carbon 12 ;; 12C
+57603|not|carbon-14 ;; carbon-13
+57609|alt|76 km ;; 76 kilometers
+57609|not|72 ;; 8
+57636|alt|due north ;; northward
+57636|not|south ;; east
+57651|alt|3 s ;; 3 seconds
+57651|not|0.33 ;; 20
+57654|alt|ohms
+57655|alt|15 A ;; 15 amps ;; 15 amperes
+57655|not|0.067
+57670|alt|resonant frequency
+57671|alt|0.6 m ;; 0.6 meters
+57671|not|6 ;; 216000
+57694|alt|fiber optic ;; optical fiber ;; fiber optic cables
+57698|alt|5 kg ;; 5 kilograms
+57698|not|2.5 ;; 10
+57699|alt|3
+57699|not|0.33
+57724|alt|size and direction
+57724|not|magnitude ;; direction
+57739|alt|2nd ;; second harmonic ;; 2
+57739|not|first ;; third
+57752|alt|4 ;; four times ;; 4x
+57752|not|2 ;; 8
+57753|alt|125 J ;; 125 joules
+57753|not|5 ;; 12.8
+57758|alt|white light
+57758|not|magenta ;; cyan
+57759|alt|10 ohms ;; 10 Ω
+57759|not|5760 ;; 0.1
+57767|alt|50 F ;; 50 degrees Fahrenheit
+57767|not|10 ;; 82
+57773|alt|3 s ;; 3 seconds
+57773|not|0.33
+57787|alt|22000 ;; 22000 ft-lb ;; 22,000 foot-pounds
+57787|not|25000 ;; 3000
+57806|alt|12 V ;; 12 volts
+57806|not|1/12 ;; 144
+57848|alt|3 nodes ;; three
+57848|not|2 ;; 4
+57849|alt|490 N ;; 490.0
+57849|not|4900 ;; 49
+57861|alt|7 psi ;; 7 pounds per square inch
+57861|not|28 ;; 70
+57901|alt|1000 ;; 1000 times
+57901|not|2 ;; 100
+57902|alt|39.2 N ;; 39.2 newtons
+57902|not|4 ;; 39
+57908|alt|1.68 kg m/s ;; 1.68 Ns ;; 1.68 N s
+57908|not|1680 ;; 0.17
+57922|alt|0.39 m ;; 0.39 meters
+57922|not|0.56
+57936|alt|480 nm ;; 480 nanometers
+57936|not|750 ;; 600
+57949|alt|4 resistors ;; four
+57949|not|5 ;; 80
+57950|alt|80000 ;; 8e4 ;; 80000 newtons
+57950|not|30000 ;; 50000
+57953|alt|1/60 W ;; 0.01667 ;; 1 over 60
+57953|not|60 ;; 1
+57954|alt|1500 kg m/s ;; 1500 kg*m/s ;; 1500 N*s
+57954|not|15 ;; 1500 newtons
+57956|alt|9375 J ;; 9375 joules
+57956|not|9.375 ;; 18750
+57969|alt|50 m/s^2 ;; 50 meters per second squared
+57969|not|5000 ;; 5
+57984|a|212|ALSO ACCEPTED 213 is wrong: 300 sin 45 = 212.13, which rounds to 212
+57984|alt|212 N ;; 212 newtons
+57984|not|150 ;; 300
+57997|alt|index of refraction of the glass ;; refractive index of the glass
+57997|not|dispersion
+57998|alt|6e14 ;; 6x10^14 ;; 6.0 × 10^14
+57998|not|6 × 10^15 ;; 6 × 10^13
+58024|alt|4.8e-4 ;; 4.8x10^-4 ;; 0.00048
+58024|not|4.8 × 10^-3 ;; 4.8 × 10^-5
+58038|alt|everest, new york city, north pole ;; mount everest, nyc, north pole
+58038|not|north pole, new york city, mount everest
+58051|alt|0.625 ;; 5/8
+58051|not|1.6 ;; 0.06
+58052|alt|58 N ;; 58 newtons
+58052|not|8 ;; 50
+58058|alt|14000 J ;; 14000 joules ;; 1.4e4
+58058|not|20000 ;; 10000
+58072|alt|1875 N ;; 1,875 ;; 1875 newtons
+58072|not|3750 ;; 937.5
+58099|alt|0.6 s ;; 0.6 seconds
+58099|not|0.4 ;; 1
+58100|alt|12 m ;; 12 meters
+58100|not|13
+58103|alt|3 atm ;; 3 atmospheres
+58103|not|2 ;; 20
+58104|alt|80 Hz ;; 80 hertz
+58104|not|500 ;; 160
+58106|alt|3 K ;; 3 kelvin
+58106|not|30
+58144|alt|stress concentration factor ;; stress concentrations
+58147|alt|n type ;; n-type semiconductor
+58147|not|p-type ;; intrinsic
+58148|alt|200 turns
+58148|not|2000 ;; 100
+58160|alt|vacuum, paraffin, mica, pure water ;; vacuum paraffin mica water ;; vacuum, paraffin, mica, water
+58160|not|pure water, mica, paraffin, vacuum ;; vacuum, mica, paraffin, pure water
+58173|alt|200 Hz ;; 200 hertz
+58173|not|400 ;; 100
+58201|alt|0.6 s ;; 0.6 seconds ;; 3/5
+58201|not|1.67
+58202|alt|134 J ;; 134 joules
+58202|not|253 ;; 96
+58207|alt|gluons
+58207|not|photon ;; W boson
+58208|alt|heisenberg's uncertainty principle ;; heisenberg uncertainty ;; heisenberg principle
+58208|not|pauli exclusion principle
+58222|alt|zinc sulphide ;; zns
+58222|not|zinc oxide ;; zinc sulfate
+58236|alt|gauge bosons ;; boson
+58236|not|fermions
+58243|alt|gy ;; grays
+58243|not|sievert ;; becquerel
+58247|alt|-6 ;; -6 cm ;; negative 6
+58247|not|6 ;; -12
+58248|not|fluorine ;; hydrogen
+58253|alt|3 rad/s ;; 3 radians per second
+58253|not|1.5 ;; 6
+58254|alt|20 pirates ;; twenty
+58254|not|22 ;; 21
+58269|alt|75 cm ;; 75 centimeters
+58269|not|0.75 ;; 750
+58296|alt|524, 786 ;; 524 Hz and 786 Hz ;; 524 786
+58296|not|524 and 1048 ;; 262 and 524
+58297|alt|o-ring, quarter, marble ;; o-ring; quarter; marble
+58297|not|marble, quarter, o-ring
+58323|alt|all but positron ;; neutron, proton, antiproton
+58323|not|all four ;; neutron, proton, positron
+58336|alt|electromagnetic, strong, weak ;; strong, weak, and electromagnetic ;; em, strong, weak
+58336|not|strong, weak, gravity ;; all four
+58337|not|cosmological principle ;; copernican principle
+58350|alt|980 W ;; 980 watts
+58350|not|98 ;; 9800
+58351|a|3.3 AND UP|ALSO ACCEPTED 3.2 is wrong: a = g/3 = 3.27, which is 3.3 to the first decimal
+58351|alt|3.3 up ;; 3.3 m/s^2 up ;; up 3.3
+58351|not|3.3 down ;; 9.8 up
+58371|alt|3.1 m/s ;; 3.1 meters per second
+58371|not|4.6 ;; 4.4
+58397|not|red ;; green
+58398|alt|5 volts per meter ;; 5 N/C ;; 5 newtons per coulomb
+58398|not|10 ;; 15
+58401|alt|lambda ;; the cosmological constant
+58401|not|dark energy ;; hubble constant
+58402|alt|all but photon ;; electron, muon, tau ;; all except photon
+58402|not|all four ;; muon, tau
+58403|alt|0 m ;; zero ;; 0 meters
+58403|not|390 ;; 195
+58404|alt|size and direction ;; magnitude, direction
+58424|alt|radio and television ;; radio and tv ;; 1 and 2
+58424|not|radio, television, p-waves ;; rayleigh and p-waves
+58433|alt|static friction ;; friction between the tires and the road
+58433|not|normal force ;; drag
+58434|alt|air resistance ;; drag force ;; air drag
+58434|not|lift
+58443|alt|ac and dc ;; direct and alternating current ;; alternating current and direct current
+58472|alt|dispersion of light ;; chromatic dispersion
+58472|not|diffraction ;; refraction
+58483|alt|3rd ;; third law ;; newton's third law
+58483|not|first ;; second
+58485|alt|charge and distance ;; amount of charge and distance
+58485|not|mass and distance ;; charge and mass
+58488|alt|gravitational potential energy ;; gravitational potential
+58488|not|elastic ;; chemical
+58492|alt|-273 ;; -273 c ;; -273.15
+58492|not|273 ;; -460
+58493|alt|it expands ;; expand
+58493|not|contracts ;; condenses
+58505|alt|terminal velocity ;; constant velocity
+58505|not|zero
+58529|alt|mechanical energy ;; rotational energy
+58529|not|electrical ;; thermal
+58562|alt|wave and particle ;; particles and waves ;; waves and particles
+58562|not|transverse and longitudinal
+58563|alt|gamma rays ;; gamma
+58563|not|x-rays ;; ultraviolet
+58572|alt|susy ;; supersymmetry theory
+58572|not|string theory ;; grand unified theory
+58573|alt|electromagnetic, weak, strong ;; em, weak, strong
+58573|not|gravity, weak, strong
+58592|alt|inelastic collision
+58592|not|elastic
+58608|alt|5 km ;; 5 kilometers
+58608|not|7 ;; 50
+58611|alt|velocity and charge ;; charge and speed
+58611|not|mass and charge ;; mass and velocity
+58612|alt|10800 C ;; 10800 coulombs ;; 10800
+58612|not|3 ;; 180
+58618|alt|gamma rays and x-rays ;; xrays and gamma rays ;; gamma and x-ray
+58618|not|ultraviolet and x-rays ;; ultraviolet and gamma rays
+58631|alt|doppler ;; the doppler effect
+58631|not|beats
+58632|alt|superstring theory
+58632|not|supersymmetry
+58679|alt|9.8 meters per second squared ;; 1 g ;; 9.8 m/s2
+58679|not|0 ;; 19.6
+58690|alt|it gets stronger ;; increases
+58690|not|decreases ;; stays the same
+58729|alt|100 W ;; 100 watts
+58729|not|10 ;; 1
+58754|alt|3 to 1 ;; 3:1
+58754|not|4 ;; 1/3
+58755|not|4 ;; 6
+58768|alt|4 m/s ;; 4 meters per second
+58768|not|8 ;; 2
+58772|alt|electric generator ;; a generator
+58772|not|transformer ;; inverter
+58783|alt|thermal energy ;; heat energy ;; thermal
+58814|alt|2 V ;; 2 volts
+58814|not|1 ;; 0.5
+58835|alt|toward the center ;; centripetal ;; towards the center of the circle
+58835|not|tangential ;; outward
+58850|alt|12 microfarads and 3 volts ;; 12 uF and 3 V ;; 12 µF, 3 V
+58850|not|1.33 microfarads and 3 volts ;; 12 microfarads and 1.5 volts
+58858|alt|weight of the liquid column ;; weight of the liquid
+58858|not|gravity ;; temperature
+58873|alt|refractive index
+58873|not|viscosity
+58883|alt|5 ohms ;; 5 Ω
+58883|not|20 ;; 10
+58923|alt|heisenberg's uncertainty principle ;; heisenberg uncertainty ;; heisenberg principle
+58923|not|pauli exclusion principle
+58924|alt|time and energy ;; energy-time
+58924|not|momentum and time
+58952|alt|iron, nickel and cobalt ;; fe, ni, co ;; cobalt, iron, nickel
+58952|not|iron, copper, nickel
+58953|alt|500 turns
+58953|not|20 ;; 5
+58962|alt|zero ;; 0 m/s^2 ;; 0 m/s2
+58962|not|9.8 ;; -9.8
+58972|alt|the skin effect
+58972|not|proximity effect ;; hall effect
+58973|alt|volts
+58973|not|frequency ;; power
+58978|alt|second ;; second law ;; second law of thermodynamics ;; 2nd law
+58978|not|first ;; third
+58979|not|ethanol ;; iron
+58982|alt|photon pressure
+58982|not|photoelectric effect
+58985|alt|the one at sea level ;; sea
+58985|not|14,000 feet ;; 5,000 feet
+58999|alt|84000 J ;; 84000 joules
+58999|not|168,000 ;; 20,000
+59002|not|binding energy ;; atomic mass
+59003|alt|5.3 m/s ;; 5.3 meters per second ;; 5.33
+59003|not|1.2 ;; 8.0
+59023|alt|lhc ;; the large hadron collider ;; large hadron collider at cern
+59023|not|tevatron ;; rhic
+59028|alt|10 percent ;; 0.1 ;; 10
+59028|not|90% ;; 1%
+59029|alt|900 kWh ;; 900 kilowatt-hours ;; 900 kilowatt hours
+59029|not|1200 ;; 90
+59042|alt|10 Hz ;; 10 hertz
+59042|not|405 ;; 810
+59051|alt|all three charges ;; q1, q2, q3 ;; all three
+59051|not|q1 and q2 ;; q3
+59060|alt|less bright than the single bulb
+59060|not|brighter ;; same
+59061|alt|2000 W ;; 2,000 watts ;; 2 kW
+59061|not|1,000,000 ;; 200
+59063|alt|100 kcal ;; 100 kilocalories
+59063|not|10 ;; 1000
+59069|alt|10 W ;; 10 watts
+59069|not|100 ;; 1
+59080|alt|destructive interference
+59080|not|constructive ;; constructive interference
+59090|alt|980 J ;; 980 joules
+59090|not|98 ;; 9800
+59091|alt|500 m ;; 500 meters
+59091|not|1000 ;; 5000
+59096|alt|200 N m ;; 200 N*m ;; 200 newton meters
+59096|not|100 ;; 50
+59103|alt|zero ;; 0 J ;; no change
+59103|not|mgh ;; -mgh
+59106|alt|the wide receiver ;; receiver
+59106|not|defensive lineman ;; they are equal
+59107|alt|125 m ;; 125 meters
+59107|not|250 ;; 63
+59140|alt|rotational velocity ;; omega
+59140|not|angular acceleration ;; angular momentum
+59142|alt|100 J ;; 100 joules ;; -100 J
+59142|not|1000 ;; 10
+59198|alt|2 atm ;; 2 atmospheres
+59198|not|26 ;; 0.5
+59208|alt|ultracold atomic physics ;; cold atom physics
+59208|not|plasma physics ;; cryogenics
+59209|alt|0.9c ;; 0.9
+59209|not|0.5c ;; 0.7c
+59215|alt|5 J ;; 5 joules
+59215|not|10 ;; 2.5
+59219|alt|52.5 cm ;; 52.5
+59219|not|25 ;; 50.4
+59224|alt|Q=I^2*R*t ;; I^2Rt ;; Q = i squared r t
+59224|not|Q = IRt ;; Q = I R^2 t
+59228|alt|0.8 m/s^2 ;; 0.8 meters per second squared
+59228|not|0.4 ;; 2
+59229|alt|hydrogen-3 ;; hydrogen 3 ;; 3h
+59229|not|deuterium ;; protium
+59233|alt|doughnut ;; torus ;; toroid
+59233|not|sphere ;; cylinder
+59234|alt|the loss cone
+59242|alt|144 W ;; 144 watts
+59242|not|1.2 ;; 14400
+59248|alt|2.5 ohms ;; 2.5 Ω
+59248|not|5 ;; 40
+59251|alt|-5 m/s ;; 5 m/s downward ;; 5 m/s down
+59251|not|5 up
+59252|alt|500 nm ;; 500 nanometers
+59252|not|5000 ;; 0.5
+59254|alt|counter weight ;; counter-balance
+59254|not|pulley ;; motor
+59259|a|THE OUTER EDGE|Bernoulli: flow is fastest near the center so pressure is lowest there and highest at the outer edge
+59259|alt|outer edge ;; outside ;; periphery
+59259|not|center ;; middle
+59260|alt|0.3 Pa ;; 0.3 pascals
+59260|not|1 ;; 3.1
+59274|alt|5 A ;; 5 amps ;; 5 amperes
+59274|not|72000 ;; 0.2
+59289|alt|inertial forces ;; inertia
+59289|not|viscous ;; viscosity
+59290|alt|8 m/s ;; 8 meters per second
+59290|not|16 ;; 4
+59294|alt|flywheel energy storage ;; flywheel storage
+59294|not|capacitor ;; battery
+59301|alt|Si
+59301|not|carbon ;; germanium
+59303|alt|quadruples ;; it quadruples ;; 4x ;; four times
+59303|not|double ;; stay the same
+59304|alt|mass and lifetime ;; mass and half-life
+59304|not|mass and charge ;; charge and half life
+59321|alt|50 MHz ;; 50 megahertz
+59321|not|0.05 ;; 5
+59322|alt|0.29 kcal/K ;; 0.293
+59322|not|0.08 ;; 80
+59333|alt|wb ;; webers
+59333|not|tesla ;; henry
+59351|alt|1000 Hz ;; 1000 hertz ;; 1 kHz
+59351|not|818 ;; 990
+59352|alt|5pi^2 ;; 5*pi^2 ;; 5 pi squared
+59352|not|5π ;; 10π^2
+59357|alt|0.2 µA ;; 0.2 uA ;; 0.2 microamps
+59357|not|0.02 ;; 2
+59362|alt|1440 J ;; 1440 joules ;; 1,440
+59362|not|360 ;; 720
+59364|alt|2, 3, 4, 1 ;; incandescent, neon, cfl, led ;; incandescent neon compact fluorescent led
+59364|not|2, 4, 3, 1 ;; 1, 4, 3, 2
+59370|not|3 ;; 0.03
+59374|alt|semiconductor doping
+59374|not|annealing ;; etching
+59382|a|0.025|E = mc^2 = 1e-12 kg * 9e16 = 9e4 J = 0.025 kWh, not 25
+59382|alt|0.025 kWh ;; 2.5e-2 ;; 2.5 × 10^-2
+59382|not|25 ;; 0.25
+59383|alt|neutron and neutrino ;; neutrino and neutron ;; neutron and electron neutrino
+59383|not|neutron and antineutrino ;; proton and neutrino
+59384|alt|t < 2, t > 2 ;; forward t<2, backward t>2 ;; 0 to 2 s forward, after 2 s backward
+59384|not|t > 2, t < 2
+59388|alt|0 J ;; zero ;; no work
+59388|not|0.002 ;; 0.004
+59392|alt|4e-3 ;; 4 mA ;; 0.004 A
+59392|not|0.04 ;; 4
+59394|alt|head and flow ;; flow, head
+59394|not|flow and time of day ;; water temperature and flow
+59400|alt|20 J ;; 20 joules
+59400|not|40 ;; 10
+59404|alt|1 kcal ;; 1 kilocalorie
+59404|not|0.8 ;; 0.2
+59413|alt|the work function
+59413|not|threshold frequency ;; ionization energy
+59414|alt|the vacuum cleaner ;; vacuum
+59414|not|can opener ;; washing machine
+59442|alt|147 kJ ;; 147 kilojoules ;; 147000 J
+59442|not|14.7 ;; 15000
+59444|alt|4 m/s ;; 4 meters per second
+59444|not|5 ;; 6.25
+59461|alt|1/16 N ;; 0.0625 N
+59461|not|1/4 ;; 16
+59462|alt|0 ;; 0 N/C ;; zero newtons per coulomb
+59462|not|3.6e7
+59467|alt|all of them ;; 1, 2, and 3 ;; axions photinos quark nuggets
+59467|not|axions only ;; axions and photinos
+59468|alt|210 m ;; 210 meters
+59468|not|21 ;; 2100
+59471|alt|gluons
+59471|not|photon ;; pion
+59472|alt|4 capacitors ;; four
+59472|not|5 ;; 20
+59479|alt|boson
+59479|not|fermions
+59480|alt|$1100 ;; 1100 dollars ;; 1100
+59480|not|$110 ;; $11
+59491|alt|4 kJ ;; 4 kilojoules
+59491|not|8 ;; 2
+59492|alt|57 Hz ;; 57 hertz
+59492|not|29 ;; 114
+59498|alt|0.09 kg m^2 ;; 0.09 kg*m^2
+59498|not|0.15 ;; 0.11
+59502|alt|16 W ;; 16 watts
+59502|not|0.32 ;; 32
+59509|alt|300 N ;; 300 newtons
+59509|not|500 ;; 400
+59513|alt|1900 J ;; 1900 joules
+59513|not|2000 ;; 1800
+59537|alt|870 K ;; 870 kelvin
+59537|not|51 ;; 324
+59538|alt|2, 3, 4 ;; 2 3 4 ;; 2, 3 and 4
+59538|not|1, 2, 3, 4 ;; 2 and 3
+59551|not|repelled ;; no interaction
+59552|alt|4.5e6 ;; 4.5 × 10^6 ;; 4.5x10^6 N/C
+59552|not|1.8e7 ;; 9e6
+59570|alt|1000 m/s ;; 1000 meters per second ;; 1 km/s
+59570|not|500 ;; 10000
+59576|alt|1/100 ;; 0.010
+59576|not|0.1 ;; 100
+59579|alt|300 J ;; 300 joules
+59579|not|500 ;; 200
+59580|alt|0.408
+59580|not|4 ;; 0.2
+59582|alt|9.3 hours ;; 9.3 h ;; 9.33
+59582|not|93 ;; 0.1
+59599|alt|83 kHz
+59599|not|82 ;; 84
+59604|alt|hadron
+59604|not|leptons ;; baryons
+59605|alt|1.6 s ;; 1.57 ;; 1.6 seconds
+59605|not|0.64 ;; 1.0
+59608|alt|200 J ;; 200 joules
+59608|not|50 ;; 100
+59609|alt|84 cm ;; 84 centimeters ;; 0.84 m
+59609|not|70 ;; 80
+59610|alt|lead-207 ;; pb ;; pb-207
+59610|not|bismuth ;; thorium
+59616|alt|2, 4 ;; 2 and 4 ;; statements 2 and 4
+59616|not|2 and 3 ;; 1 and 4
+59630|alt|20 m/s ;; 20 meters per second
+59630|not|28 ;; 40
+59634|alt|0.16 J ;; 0.16 joules
+59634|not|1.6 ;; 16
+59638|alt|9 s ;; 9 seconds
+59638|not|88 ;; 7
+59640|alt|10 m/s ;; 10 meters per second
+59640|not|20 ;; 5
+59646|alt|18 people ;; eighteen
+59646|not|20 ;; 19
+59749|a|-3|work by field is -q(V2-V1), so 6 J from 1 V to 3 V means q = -3 C
+59964|a|20|terminal speed falls by sqrt(2) to 70.7 km/h = 19.6 m/s, about 20 m/s; key 70 is in km/h
+60374|a|0.75|sheet force = m(a+g) = 0.025 x (20+10) = 0.75 N, not 0.5 N which omits the weight
+59849|q|["mass of the system in newtons","mass of the system in kilograms"]|mass is measured in kilograms, not newtons
+60584|a|5|force between plates is QE/2 = 1e-5 C x 1e6 V/m / 2 = 5 N
+60599|rm||with k = 1, W = x^2/2, so both x and 2W/x equal the maximum force
+60138|a|ALL|the accepted entries 1, 2 and 3 each name only part of an identify-all answer
+60373|a|ALL|the accepted entries 1, 2 and 3 each name only part of an identify-all answer
+59658|not|1125 ;; 4500
+59677|not|20 ;; 200
+59685|not|12000 ;; 0.012
+59721|alt|8.7e5 ;; 870000 ;; 8.7*10^5
+59721|not|8.7 × 10^4
+59737|alt|20000
+59741|not|isothermal ;; isochoric
+59742|alt|2e4 ;; 20000 ;; 2*10^4
+59749|not|3
+59762|alt|1.4e8 ;; 140000000 ;; 1.4*10^8
+59777|alt|2*d
+59782|alt|1.05e5 ;; 105000 ;; 1.05*10^5
+59784|alt|ionisation ;; ionization edges
+59789|alt|57 ;; 57 degrees ;; 57 C
+59799|alt|reactive load ;; purely reactive
+59799|not|resistive ;; inductive
+59829|alt|the same ;; same ;; equal
+59849|alt|32/pi^2 ;; 32/(pi^2)
+59854|not|r2/r1
+59858|alt|196, 204 ;; 204 and 196 ;; 196 or 204
+59858|not|204 ;; 196
+59859|alt|2g/3 up and g down ;; a = 2g/3 up, b = g down
+59867|alt|10000
+59878|alt|pair creation ;; electron-positron pair production
+59884|alt|radius and velocity ;; speed and radius ;; velocity and r
+59884|not|velocity and mass ;; mass and radius
+59885|not|lead ;; gold
+59889|alt|2e-5 T west ;; 2 × 10^-5 teslas west ;; 0.00002 T west
+59889|not|2 × 10^-5 east ;; 2 × 10^-5 south
+59909|alt|2,3,4 ;; 234 ;; 2 3 4
+59909|not|2 and 3 ;; 1, 2, 3, and 4
+59940|alt|1.2e5 ;; 120000 ;; 1.2*10^5
+59957|alt|density and velocity ;; air density and speed ;; velocity and air density
+59957|not|air density and temperature ;; mass and velocity
+59958|not|20 ;; -29
+59964|alt|20 m/s ;; 20 meters per second
+59964|not|70 ;; 71
+59968|alt|1e-38 ;; 1*10^-38 ;; 10^-38
+59970|alt|compression, heat addition, expansion, heat rejection ;; 4321 ;; 4 3 2 1
+59996|alt|radiative heat transfer ;; radiation heat transfer
+59996|not|conduction ;; convection
+60002|alt|2.42 ;; 242 cents
+60014|not|12 ;; 6
+60032|alt|sqrt(2) ;; 1.41
+60032|not|2 ;; 0.7
+60050|alt|pn junction ;; p-n ;; pn
+60050|not|p-i-n junction ;; schottky junction
+60060|alt|neutrons ;; free neutrons
+60060|not|proton ;; alpha particle
+60082|alt|normal ;; 90 degrees ;; perpendicular to the sun
+60101|alt|weight ;; gravitational force ;; the force of gravity
+60101|not|friction ;; magnetic force
+60102|not|0.25 ;; 1.33
+60113|alt|lorentz force ;; magnetic force
+60113|not|centripetal force ;; coulomb force
+60114|not|8.2 ;; 16.4
+60125|alt|2 protons and 2 neutrons ;; two protons, two neutrons
+60125|not|two protons and two electrons ;; two neutrons
+60138|alt|all three ;; 1, 2, and 3 ;; 1 2 3
+60156|alt|r value ;; r-factor ;; r factor
+60166|not|1 ;; 3
+60188|alt|9.8 m/s^2 downward ;; 9.8 m/s^2 down ;; g downward
+60188|not|0 ;; 9.8 m/s^2 horizontal
+60203|alt|inversely related ;; reciprocal ;; inversely
+60203|not|direct ;; proportional
+60204|alt|120 MHz ;; 1.2e8 hz
+60214|alt|3.20 ;; 3.2 ;; 320 cents
+60232|alt|20 ;; 20 percent ;; 0.2
+60232|not|25% ;; 80%
+60237|not|hydrogen
+60248|alt|same ;; unchanged ;; equal
+60249|alt|distance ;; separation ;; r
+60249|not|charge ;; mass
+60255|alt|reactive power ;; vars ;; var
+60255|not|real power ;; apparent power
+60260|alt|henries ;; H ;; the henry
+60260|not|farad ;; tesla
+60278|alt|TIR ;; total reflection ;; total internal reflection of light
+60278|not|refraction ;; diffraction
+60302|alt|-2:1 ;; -2/1 ;; -2 to 1
+60302|not|2 ;; -0.5
+60310|alt|2e-31 ;; 2*10^-31 ;; 2 × 10^-31
+60314|alt|10 ;; 10 percent ;; 0.1
+60314|not|90% ;; 1%
+60321|alt|gluons ;; the gluon
+60322|not|55 ;; 26400
+60330|alt|photovoltaic ;; photovoltaic conversion ;; the photovoltaic effect
+60330|not|photoelectric effect ;; photoconductive effect
+60349|alt|3 kilohms ;; 3000 ohms ;; 3k
+60350|alt|F/4 ;; 1/4 F ;; one fourth F
+60350|not|F/2 ;; 4F
+60357|alt|adiabatic process ;; adiabatic
+60357|not|isothermal ;; isentropic
+60366|alt|refractive index ;; index of refraction ;; n
+60366|not|dielectric constant ;; wavelength
+60373|alt|all three ;; 1, 2, and 3 ;; 1 2 3
+60374|alt|0.75 N ;; 3/4
+60374|not|0.5 ;; 0.25
+60386|not|79 ;; -11
+60402|not|10 ;; 160
+60404|alt|reduce power loss ;; less heat loss ;; reduce resistive losses
+60404|not|increase current ;; increase resistance
+60413|alt|74 dB ;; 74.0
+60413|not|77 ;; 40
+60435|alt|85 dB ;; 85.0
+60435|not|165 ;; 100
+60463|alt|40 ;; 40 percent ;; 0.4
+60463|not|60% ;; 88%
+60485|alt|.9 ;; 90% ;; 0.90
+60486|not|0.7 ;; 0.007
+60498|alt|same ;; 200 lbs ;; 200 pounds
+60510|alt|sqrt(10) ;; 3.162
+60528|not|960 ;; 1200
+60533|alt|prompt neutrons ;; prompt neutron
+60533|not|delayed ;; thermal
+60534|alt|16000 ;; 16000 BTU ;; 16000 btus
+60548|alt|33.3 ;; 33.3 percent
+60548|not|50% ;; 66.7%
+60551|alt|curie temperature ;; curie point ;; curie temp
+60551|not|neel temperature ;; debye temperature
+60558|alt|thermal neutrons ;; slow neutrons
+60558|not|fast ;; delayed
+60572|alt|sqrt(2) ;; 1.41
+60580|alt|2 MW ;; 2 megawatts
+60584|alt|5 N
+60600|alt|0.6c ;; 3/5 c ;; 0.6
+60600|not|4c/5 ;; 0.8c
+60608|alt|uv catastrophe ;; rayleigh jeans catastrophe ;; the ultraviolet catastrophe
+60608|not|photoelectric effect ;; vacuum catastrophe
+60611|alt|plane polarized ;; linear polarization ;; plane-polarized
+60611|not|circularly polarized ;; unpolarized
+60623|alt|nowhere ;; none ;; does not exist
+60636|alt|1/4 and 1 ;; 1 and 0.25 ;; 0.25, 1
+60636|not|0.5 and 0.5 ;; 0.75 and 0.5
+60663|alt|3
+60664|alt|cherenkov radiation ;; cerenkov ;; cerenkov radiation
+60664|not|bremsstrahlung ;; synchrotron radiation
+60699|alt|gas centrifuge ;; centrifuge ;; gas centrifugation
+60700|alt|98000 ;; 9.8 × 10^4 ;; 9.8e4
+60712|alt|electron anti-neutrino ;; antielectron neutrino ;; anti electron neutrino
+60712|not|electron neutrino ;; muon antineutrino
+60721|alt|2 and 3 ;; 2, 3 ;; equal 2, unequal 3
+60721|not|3 and 2 ;; 2 and 2
+60732|alt|6*10^9 ;; 6 × 10^9 V ;; 6 × 10^9 volts
+60732|not|6 × 10^6 volts ;; 3 × 10^9 volts
+60745|alt|3e5 ;; 300000 ;; 3*10^5 A
+60745|not|3 × 10^4 amperes ;; 6 × 10^9 amperes
+60770|alt|wire resistance ;; resistivity ;; resistance of the line
+60770|not|voltage ;; current
+60781|alt|1.4e2 ;; 140 cm ;; 1.4 × 10^2
+60805|not|phosphorescence ;; incandescence
+60816|alt|150 uC ;; 150 microcoulombs
+60816|not|1050 ;; 21
+60831|alt|2x ;; double ;; doubles
+60831|not|1/2 ;; 4
+60832|alt|120 L/s ;; 120 liters per second
+60856|alt|8:1 ;; 8/1 ;; 8 to 1
+60856|not|4 ;; 16
+60872|alt|1, 2 ;; 2 and 1 ;; 1 2
+60876|not|7.5 ;; 750
+60887|not|90 ;; 22.5
+60888|not|40 ;; 10
+60894|alt|14.1 ;; 10*sqrt(2) ;; sqrt(200)
+60899|alt|2,3,1 ;; 231 ;; 2 3 1
+60899|not|1, 3, 2 ;; 3, 2, 1
+60900|alt|a1, b4, c3, d2 ;; 1, 4, 3, 2 ;; a-1 b-4 c-3 d-2
+60900|not|1; 4; 2; 3 ;; 4; 1; 3; 2
+60913|alt|1.7 mm ;; 1.7 millimeters
+60913|not|17 ;; 0.17
+60920|alt|faraday's law ;; faraday ;; electromagnetic induction
+60920|not|lenz's law ;; ampere's law
+61768|a|1 AND 2|the graviton is hypothetical and not part of the Standard Model
+61875|a|CHARGE OF THE ELECTRON|the accepted alternate charge-to-mass ratio is wrong (Thomson measured that, not Millikan)
+60947|alt|84.9 ;; 84.85
+60947|not|120 ;; 170
+60979|alt|1e-15 ;; 1*10^-15 ;; 10^-15
+61002|alt|3 m/s
+61013|alt|-1.08e5 ;; -1.08 × 10^5 ;; -108 kPa
+61013|not|108000 ;; -216000
+61014|alt|quantum theory ;; quantum physics
+61014|not|quantum field theory ;; classical mechanics
+61015|alt|80000 ;; 8 × 10^4 ;; 8e4
+61052|alt|magnetostrictive effect ;; magnetostriction
+61052|not|piezoelectricity ;; hysteresis
+61072|alt|working fluid ;; refrigerant fluid
+61091|alt|160000 ;; 1.6e5 ;; 1.6 × 10^5
+61097|alt|2e-18 ;; 2*10^-18 ;; 2 × 10^-18
+61103|alt|2e19 ;; 2*10^19
+61108|alt|pumped storage ;; pumped-storage hydropower ;; pumped storage hydroelectricity
+61147|alt|electron antineutrino ;; antineutrino ;; anti-neutrino
+61147|not|electron neutrino ;; positron
+61161|alt|1-8x ;; -8x+1 ;; 1 - 8x
+61161|not|8x - 1 ;; -8x
+61229|alt|increasing distance ;; distance from the source
+61246|alt|1e-7 ;; 10^-7 ;; 1*10^-7
+61258|alt|remains the same ;; the same
+61280|alt|dimensionless ;; unitless ;; none
+61280|not|farads per meter
+61281|alt|9e-13 ;; 9*10^-13 ;; 9 × 10^-13 joules
+61297|alt|lorentz symmetry ;; special relativity
+61304|alt|synchrotron radiation
+61304|not|bremsstrahlung ;; cherenkov radiation
+61307|alt|14000 ;; 1.4 × 10^4 ;; 1.4e4
+61324|alt|40 ;; 40 percent ;; 0.4
+61324|not|60% ;; 166%
+61336|alt|6e-4 ;; 6*10^-4 ;; 6 × 10^-4 seconds
+61347|alt|snell's law ;; snells law ;; law of refraction
+61347|not|law of reflection ;; fermat's principle
+61348|alt|1.2 ;; 6:5 ;; 6 to 5
+61348|not|5/6 ;; 3/5
+61404|alt|1e-2 ;; 0.01 ;; 1*10^-2
+61411|alt|uud ;; 2 up and 1 down ;; two up quarks and one down quark
+61411|not|udd ;; two downs and one up
+61412|alt|triple alpha ;; triple alpha process ;; 3 alpha process
+61412|not|proton-proton chain ;; cno cycle
+61413|alt|the attic ;; attic space
+61413|not|walls ;; windows
+61429|alt|the moon pendulum ;; moon
+61429|not|1 ;; 3
+61437|alt|0.667 ;; .67 ;; 2/3 kg m^2
+61472|alt|2,3,4,1 ;; 2341 ;; 2 3 4 1
+61472|not|1, 4, 3, 2 ;; 3, 2, 4, 1
+61484|alt|100 MW ;; 100 megawatts
+61506|alt|ESP ;; electrostatic precipitators ;; precipitator
+61506|not|scrubber ;; cooling tower
+61526|alt|3e9 ;; 3*10^9 ;; 3 × 10^9 Hz
+61550|alt|2e-9 ;; 2*10^-9 ;; 2 nm
+61557|alt|electrons ;; an electron
+61557|not|proton ;; nucleus
+61558|alt|.15 ;; 0.15 W ;; 150 mW
+61576|alt|higgs ;; the higgs boson ;; higgs particle
+61576|not|graviton ;; w boson
+61583|alt|btu ;; british thermal units
+61583|not|calorie ;; joule
+61589|not|refraction ;; reflection
+61592|not|starter motor ;; starter
+61611|alt|capacitors ;; a capacitor
+61611|not|inductor ;; resistor
+61612|alt|1,2,3 ;; 123 ;; all three
+61630|alt|1,2,3 ;; 123 ;; all three
+61631|alt|1,3 ;; 13 ;; 1 and 3
+61631|not|1 and 2 ;; 1, 2, and 3
+61638|alt|planck ;; max karl ernst ludwig planck
+61638|not|einstein ;; bohr
+61639|alt|schrodinger ;; erwin schrödinger ;; schroedinger
+61639|not|heisenberg ;; de broglie
+61648|alt|faraday's constant ;; faraday
+61648|not|avogadro constant ;; elementary charge
+61649|alt|4 and 0 ;; 4, 0 ;; four baryons and zero leptons
+61649|not|two and two ;; zero and four
+61658|alt|0.5 ;; half ;; 50%
+61658|not|1/4 ;; 1/sqrt(2)
+61668|alt|neutron moderator ;; a moderator ;; moderators
+61668|not|coolant ;; control rod
+61676|alt|3 dB ;; three
+61677|alt|1,2 ;; 12 ;; 1 and 2
+61677|not|1, 2, and 3 ;; 2 and 3
+61695|alt|2,3 ;; 23 ;; 2 and 3
+61695|not|1, 2, and 3 ;; 1 and 2
+61696|not|2 ;; 4
+61706|alt|2 m ;; 2 meters ;; 1.95
+61706|not|1.2 ;; 1
+61714|alt|17.2 m ;; 17.2 meters
+61714|not|1.7 ;; 0.058
+61730|alt|0 ;; 0 J
+61736|alt|1, 2 ;; 1 and 2 ;; 12
+61736|not|1, 2, and 3 ;; 3
+61737|alt|2,1,3 ;; 213 ;; 2 1 3
+61737|not|1, 2, 3 ;; 3, 1, 2
+61745|alt|55 V ;; 55 volts
+61754|alt|becquerels ;; Bq ;; the becquerel
+61754|not|curie ;; gray
+61768|alt|1,2 ;; 12 ;; 1 and 2
+61768|not|1, 2, and 3 ;; 3
+61769|alt|2,3,4 ;; 234 ;; electron, neutrino, and proton
+61769|not|1, 2, 3, and 4 ;; 2 and 4
+61783|alt|adiabatic process
+61783|not|isothermal ;; isentropic
+61791|alt|colour temperature ;; correlated color temperature ;; cct
+61791|not|color rendering index ;; cri
+61801|alt|planck's constant ;; planck
+61801|not|boltzmann constant
+61802|alt|0.4 m/s ;; .4
+61802|not|0.04 ;; 4
+61815|alt|28.3 ;; 28 m/s
+61815|not|14 ;; 31
+61818|alt|831.4 J ;; 831.4 joules
+61827|alt|farads ;; F ;; the farad
+61827|not|henry ;; coulomb
+61838|alt|a black hole ;; black holes
+61838|not|neutron star ;; white dwarf
+61846|alt|1 ;; unchanged ;; 1x
+61846|not|2 ;; one half
+61854|alt|parabolic troughs ;; parabolic trough collectors ;; troughs
+61854|not|heliostats ;; parabolic dish
+61858|alt|1200 ;; 1200 J ;; 1.2 kJ
+61858|not|800 ;; 3333
+61865|alt|huygens' principle ;; huygens ;; huygens's principle
+61865|not|fermat's principle ;; snell's law
+61866|alt|1,3 ;; 13 ;; 1 and 3
+61866|not|1, 2, and 3 ;; 1 and 2
+61875|alt|electron charge ;; elementary charge ;; charge of an electron
+61875|not|mass of the electron ;; charge-to-mass ratio
+61882|alt|dimensionless ;; unitless ;; no units
+61902|alt|+y ;; positive y ;; +y direction
+61902|not|negative y ;; positive z
+61903|alt|2 only ;; only 2
+61903|not|1 and 2 ;; 3
+61920|alt|breeder ;; fast breeder reactor ;; breeder reactors
+61920|not|fusion reactor ;; thermal reactor
+61921|alt|quantum number ;; the quantum numbers ;; good quantum numbers
+61922|alt|500 m ;; 500 meters
+61922|not|1000 ;; 250
+61928|alt|60 ;; 60 percent ;; 0.6
+61928|not|40% ;; 150%
+61931|alt|bernoulli's principle ;; bernoulli ;; bernoulli's equation
+61931|not|pascal's principle ;; archimedes' principle
+61932|alt|5 ;; 5 degrees of freedom
+61932|not|three ;; seven
+61939|alt|20000 ;; 2 × 10^4 ;; 2e4
+61948|alt|piezoelectric effect ;; the piezoelectric effect ;; piezo effect
+61948|not|pyroelectric effect ;; photoelectric effect
+61958|alt|1,2,3,4 ;; 1234 ;; all four
+61964|alt|8x ;; 8 times ;; 8:1
+61964|not|4 ;; 2
+61972|alt|2,3,1 ;; 231 ;; rare earth, hard steel, pure iron
+61972|not|1, 3, 2 ;; 3, 2, 1
+61982|alt|1,2,3 ;; 123 ;; all three
+61995|alt|bremsstrahlung
+61995|not|cherenkov radiation ;; synchrotron radiation
+62012|alt|circular ;; circular path ;; a circle
+62012|not|helix ;; spiral
+62029|alt|drag ;; viscous drag
+62029|not|lift ;; buoyancy
+62054|alt|1,2 ;; 12 ;; 1 and 2
+62054|not|1, 2, and 3 ;; 1
+62064|alt|75 ;; 75 Ω ;; 75 ohm
+62073|alt|led, cfl, halogen, incandescent ;; led cfl halogen incandescent
+62073|not|led, halogen, compact fluorescent, incandescent ;; incandescent, halogen, compact fluorescent, led
+62092|alt|neutrino ;; solar neutrinos
+62092|not|photons ;; muons
+62093|alt|5.0 ;; five
+62093|not|6 ;; 0.2
+62123|alt|500 V ;; 500 volts
+62130|alt|80 cal/K
+62130|not|0.29 ;; 21840
+62150|alt|vacuum permittivity ;; epsilon naught ;; electric constant
+62150|not|permeability constant ;; coulomb constant
+62160|alt|15 s ;; 15 seconds
+62168|alt|n = 1 ;; one
+62168|not|2 ;; 0
+62187|alt|zeeman ;; the zeeman effect ;; zeeman splitting
+62187|not|stark effect ;; hyperfine splitting
+62201|alt|3.2 Ah ;; 3.2 amp-hours
+62201|not|0.4 ;; 12.8
+62209|alt|speed of light ;; c ;; light speed
+62209|not|speed of sound
+62224|alt|inverted population
+62224|not|stimulated emission ;; spontaneous emission
+62226|alt|.3 ;; 0.3 ach
+62226|not|3 ;; 30
+62238|alt|pn junction ;; p-n
+62238|not|p-i-n junction ;; schottky junction
+62239|alt|-58 F ;; -58 degrees ;; -58°F
+62256|alt|cherenkov ;; cerenkov radiation ;; cherenkov effect
+62256|not|bremsstrahlung ;; synchrotron radiation
+62257|alt|16000 ;; 15625
+62270|alt|1,3 ;; 13
+62270|not|2 and 3 ;; 1, 2, and 3
+62271|alt|11 m ;; 11 meters ;; 11.0
+62293|alt|1,2,3 ;; 123 ;; all three
+62301|alt|60 percent ;; 60 percent greater
+62301|not|37.5% ;; 160%
+62308|alt|moderator ;; neutron moderators ;; a moderator
+62308|not|control rods ;; coolants
+62312|alt|1 only ;; the photoelectric effect
+62312|not|1 and 2 ;; 2
+62320|alt|2,3,1 ;; 231 ;; 2 3 1
+62320|not|1, 3, 2 ;; 3, 2, 1
+62334|alt|0.25V ;; v/4
+62334|not|V/16 ;; V/2
+62340|alt|ohms ;; Ω ;; the ohm
+62340|not|siemens ;; volt
+62356|alt|uv catastrophe ;; rayleigh jeans catastrophe ;; the ultraviolet catastrophe
+62500|q|["45 \\^circ","45 degrees"]|garbled degree symbol in the critical angle
+62801|rm||Two choices are untrue: the ALS is an electron synchrotron light source, so it is neither proton-based nor a cyclotron
+62934|q|["less than one half","at least one half"]|The uncertainty product must be greater than or equal to hbar/2
+62359|alt|quarks and gluons ;; quark and gluon
+62359|not|quarks ;; gluons
+62368|alt|4e-19 ;; 4 x 10^-19 ;; 4*10^-19
+62368|not|4 x 10^-16 ;; 4 x 10^19
+62369|alt|Sv ;; sievert
+62369|not|grays ;; becquerels
+62385|alt|2 m/s south ;; 2 south
+62385|not|2 north ;; 10 south
+62406|alt|electron
+62407|alt|all of them ;; 1, 2, 3 ;; all three
+62426|alt|sine wave ;; sinusoidal wave
+62427|alt|LC ;; inductor-capacitor circuit
+62438|alt|Rn
+62439|alt|none ;; none of them
+62439|not|1, 2, 3 ;; 3
+62448|alt|Huygens principle ;; Huygens-Fresnel principle ;; Huygens
+62462|not|quarks ;; bosons
+62463|alt|neutrino
+62474|alt|4 2 3 1 ;; electron, proton, neutron, alpha
+62480|alt|elastic, inelastic, inelastic ;; 1 elastic, 2 inelastic, 3 inelastic
+62481|alt|Faraday shield
+62535|alt|k_B ;; kB
+62548|alt|Pauli exclusion ;; exclusion principle
+62549|alt|Stern Gerlach ;; Stern-Gerlach ;; Stern Gerlach experiment
+62565|alt|Millikan experiment ;; Millikan oil drop experiment
+62577|alt|60 Hz and 33 cm ;; 60, 33
+62587|alt|holes ;; electron hole
+62587|not|electron
+62598|alt|alpha ;; alpha rays ;; helium nuclei
+62602|alt|0 ;; 0 J
+62603|alt|1, 2, 3 ;; 1 2 3
+62610|not|work ;; force
+62614|alt|electrons ;; electron
+62614|not|1 and 2 ;; 3
+62615|alt|5.4 pi ;; 27pi/5 ;; 5.4*pi
+62624|alt|Galilean ;; Galilean transformations ;; Galilean transform
+62629|alt|40% ;; 0.40
+62668|alt|positron ;; 1 only
+62668|not|1 and 2 ;; 2
+62678|alt|Biot Savart ;; Biot-Savart ;; Biot Savart law
+62679|alt|Rayleigh scattering ;; elastic scattering
+62679|not|Compton scattering ;; Raman scattering
+62682|alt|Brownian movement ;; Brownian
+62692|alt|10:1 ;; 10 to 1 ;; a factor of 10
+62692|not|100 ;; 1
+62704|alt|a circle
+62710|alt|down and right ;; down, right
+62711|alt|Davisson-Germer ;; Davisson Germer ;; Davisson and Germer experiment
+62727|not|9 ;; 12
+62731|alt|all ;; all three ;; 1, 2, 3
+62744|alt|2:1 ;; 2 to 1 ;; two
+62745|alt|zero ;; 0 m/s
+62756|alt|alpha ;; alpha particles ;; helium nucleus
+62757|alt|all of them ;; 1, 2, and 3 ;; all three
+62768|alt|elastic collision ;; 1 only
+62768|not|1 and 2 ;; 3
+62779|alt|5
+62779|not|3 ;; 7
+62791|alt|all ;; all of them ;; 1, 2, 3
+62802|alt|Thomson
+62802|not|Compton scattering ;; Rayleigh scattering
+62818|alt|Coriolis force ;; Coriolis effect
+62819|alt|1, 2
+62819|not|1, 2, 3 ;; 2 and 3
+62829|alt|2 V ;; 2.0
+62829|not|1.5 ;; 2.5
+62840|alt|diesel ;; diesel engine cycle
+62840|not|Otto cycle ;; Brayton cycle
+62858|alt|bandgap ;; band gap energy
+62859|alt|adiabatic compression
+62859|not|isothermal ;; isobaric
+62866|alt|all ;; all of them ;; 1, 2, 3
+62867|alt|2.5 R ;; 5R/2 ;; 5/2 R
+62886|alt|Young
+62898|alt|Bragg ;; Bragg law
+62899|not|1 and 2 ;; 2 and 3
+62908|alt|no hair theorem
+62909|alt|0.1 percent ;; 0.1 %
+62909|not|1% ;; 0.01%
+62916|alt|Faraday effect
+62917|alt|2, 3
+62923|alt|a circle ;; circular
+62923|not|helix ;; parabola
+62934|alt|Planck constant ;; h-bar ;; reduced Planck constant
+62935|alt|2 A and 28 V ;; 2 amps and 28 volts
+62940|alt|2, 3
+62941|alt|Hans Oersted ;; Orsted
+62957|alt|2 and 3
+62957|not|1, 2, 3 ;; 2
+62960|alt|Leidenfrost ;; Leidenfrost phenomenon
+62974|alt|Michelson Morley ;; Michelson-Morley ;; Michelson Morley experiment
+62986|alt|bremsstrahlung ;; braking radiation
+62999|alt|-2 m and -9 m/s ;; -2, -9
+62999|not|-2 and 9 ;; 2 and -9
+63008|alt|24.75 atm ;; 99/4
+63009|alt|all ;; all of them ;; 1, 2, 3, 4
+63036|alt|0.8c ;; 4/5 ;; 4/5 c
+63049|alt|W- boson ;; W minus ;; W-
+63049|not|Z boson ;; W plus boson
+63058|alt|2 and 4 ;; 2, 4
+63058|not|1, 2, 4 ;; 4
+63059|alt|perfect diamagnetism ;; diamagnetic
+63062|alt|all ;; all of them ;; 1, 2, 3
+63063|alt|all of them ;; all three ;; -1, 0, +1
+63084|alt|GR ;; Einstein's theory of general relativity
+63085|alt|1 and 3 ;; 1, 3 ;; Diesel and Otto
+63097|alt|sphere, cylinder, pillbox ;; sphere, cylinder, cylinder ;; 1 sphere, 2 cylinder, 3 pillbox
+63106|alt|energy quanta
+63107|alt|zero ;; 0 m/s^2
+63134|alt|third law ;; Newton's third law ;; 3rd
+63156|alt|principle of superposition ;; superposition principle
+63157|alt|Helmholtz energy ;; Helmholtz function
+63157|not|Gibbs free energy ;; enthalpy
+63168|alt|drag force ;; air resistance ;; aerodynamic drag
+63184|alt|digital multimeter ;; multi-meter ;; VOM
+63192|alt|50 percent
+63192|not|76% ;; 25%
+63193|alt|266.7 W ;; 800/3 W
+63215|alt|U-233 ;; uranium-233 ;; U
+63215|not|protactinium ;; plutonium
+63250|alt|incandescent, CFL, LED ;; incandescent, compact fluorescent, LED
+63250|not|1, 3, 2 ;; 2, 1, 3
+63257|alt|2 pi ;; 6.28
+63257|not|4 pi ;; pi
+63287|not|1/4 ;; -4
+63304|alt|a short circuit ;; short ;; short-circuit
+63306|alt|centripetal and Lorentz ;; 2 and 3 ;; Lorentz and centripetal
+63306|not|1 and 4 ;; 3, 4
+63324|alt|2 only
+63324|not|1 and 2 ;; 2 and 3
+63340|alt|373 K ;; 373.15
+63340|not|100 ;; 273
+63341|alt|6% ;; 6 percent
+63351|alt|0 degrees ;; 0 C
+63351|not|80 ;; 40
+63376|alt|Cerenkov radiation ;; Cherenkov ;; Cherenkov effect
+63415|alt|H2O
+63416|alt|alpha decay ;; alpha emission ;; alpha particle emission
+63416|not|beta ;; proton emission
+63433|alt|used fuel ;; spent nuclear fuel ;; used nuclear fuel
+63439|alt|second law ;; 2nd law of thermodynamics
+63439|not|first law of thermodynamics ;; zeroth law
+63453|alt|-100 kg m/s ;; 100 negative x
+63453|not|+100 ;; 100 positive x
+63479|alt|27/5 ;; 27 to 5 ;; 5.4
+63479|not|5:27
+63496|alt|neutron moderator ;; a moderator
+63497|alt|supercap ;; EDLC ;; electric double-layer capacitor
+63501|alt|hydrostatic balance
+63516|alt|zero ;; the equilibrium position
+63517|alt|1 and 3 ;; 1, 3
+63517|not|1, 2, 3 ;; 2 and 4
+63535|alt|Rayleigh's criterion ;; Rayleigh limit
+63535|not|Sparrow criterion ;; Abbe limit
+63544|alt|1.32 x 10^6 ;; 1320000
+63545|alt|6e7 ;; 6.0e7 ;; 60,000,000
+63545|not|6 x 10^4 ;; 1.2 x 10^8
+63546|alt|electric generator
+63556|alt|solid state lighting
+63557|alt|BEC ;; Bose Einstein condensate ;; Bose-Einstein condensation
+63564|alt|Stokes scattering ;; Stokes Raman scattering
+63564|not|anti-Stokes ;; Rayleigh
+63565|alt|Cooper pair ;; Cooper pairs
+63570|alt|72 percent
+63570|not|28% ;; 0.28
+63575|alt|1e-3 ;; 10^-3
+63575|not|0.01 ;; 1
+63583|alt|2 only ;; voltage decreases
+63583|not|1 and 2 ;; 1, 2, 3
+63588|alt|alpha radiation ;; alpha rays
+63611|alt|3 x 10^7 ;; 30,000,000 ;; 3e7
+63611|not|3 x 10^6 ;; 3 x 10^8
+63618|alt|radioactive decay heat ;; afterheat
+63624|alt|paramagnetic
+63624|not|diamagnetism ;; ferromagnetism
+63625|alt|braking radiation ;; bremsstrahlung radiation
+63666|alt|weak interaction ;; weak nuclear interaction
+63666|not|strong force ;; electromagnetic force
+63674|alt|Brayton ;; Joule cycle
+63674|not|Rankine cycle ;; Otto cycle
+63677|alt|Pu ;; Pu-239 ;; plutonium-239
+63702|alt|quantum tunnelling ;; tunnelling
+63703|alt|5 mJ ;; 5e-3 J
+64350|a|HUYGENS' PRINCIPLE|the key misspells Huygens
+64387|a|29|Ideal air conditioner COP is Tc/(Th-Tc) = 290/10 = 29, not 30
+64573|a|1, 2, AND 3|Gluons carry energy so gravity acts on them as on photons
+63707|alt|fertile material
+63707|not|fissile ;; breeder
+63708|alt|1 and 3 ;; Si and Ge
+63708|not|1 only ;; 1, 3, 4
+63718|alt|gluon
+63718|not|photons ;; W bosons
+63719|not|-4.5 ;; 3.5
+63732|alt|thermal efficiency ;; heat engine efficiency
+63741|alt|120 volts and 60 hertz ;; 120 V, 60 Hz ;; 120 and 60
+63741|not|240 and 60 ;; 120 and 50
+63745|not|voltmeter ;; ohmmeter
+63764|alt|electron spin ;; spin angular momentum
+63765|alt|1/sqrt(3) ;; sqrt(3)/3 ;; tan(30)
+63765|not|sqrt(3) ;; 1/2
+63782|alt|liquid sodium ;; Na
+63782|not|water ;; helium
+63795|alt|11/61 c ;; 0.18
+63795|not|0.2 ;; 0.1
+63798|alt|Gauss's law ;; Gauss law ;; Gauss' law
+63799|alt|Meissner ;; Meissner-Ochsenfeld effect
+63799|not|Josephson effect ;; Hall effect
+63813|alt|He
+63819|alt|Raman
+63819|not|Rayleigh spectroscopy ;; infrared spectroscopy
+63826|alt|Bernoulli's principle ;; Bernoulli principle ;; Bernoulli equation
+63826|not|Pascal's law ;; Torricelli's law
+63837|alt|weakly interacting massive particle ;; weakly interacting massive particles
+63847|alt|+-sqrt(3) ;; plus and minus root 3 ;; sqrt(3) and -sqrt(3)
+63847|not|3 and -3 ;; sqrt(3) only
+63886|alt|3.6 x 10^6 ;; 3,600,000 ;; 3.6e6
+63886|not|3.6 x 10^3 ;; 3.6 x 10^9
+63887|alt|charge-parity violation ;; CP symmetry violation ;; charge parity violation
+63887|not|CPT violation ;; T violation
+63913|alt|electron antineutrino ;; anti-neutrino ;; antineutrinos
+63913|not|neutrino
+63918|alt|He ;; helium gas
+63924|alt|none of them ;; none
+63924|not|1, 2, 3 ;; 3
+63925|alt|none of them ;; none
+63939|alt|0 ;; neutral ;; no charge
+63939|not|+1 ;; -1
+63959|alt|D ;; hydrogen-2 ;; 2H
+63959|not|tritium ;; helium
+63966|alt|quark
+63967|not|diamagnetic ;; ferromagnetic
+63971|alt|3 and 4 ;; 3, 4
+63971|not|1, 3, 4 ;; 2, 3
+63981|alt|0 ;; 0 m/s^2
+63994|alt|4 times M
+63994|not|M/4 ;; 2M
+64013|alt|Compton scattering ;; Compton
+64013|not|Thomson scattering ;; Raman effect
+64024|alt|effective exhaust velocity
+64024|not|mass of rocket ;; thrust
+64031|alt|Pascal law ;; Pascal
+64046|alt|delta v
+64046|not|position ;; displacement
+64066|alt|laminar flow ;; streamline flow
+64066|not|turbulent
+64119|alt|C-14 ;; carbon 14 ;; 14C
+64140|alt|antinode ;; anti node ;; antinodes
+64140|not|node
+64141|alt|sqrt(2) ;; 1.41
+64141|not|2 ;; 0.7
+64143|alt|heavy water ;; D2O ;; deuterium oxide
+64143|not|light water and graphite ;; heavy water and graphite
+64156|alt|hole
+64156|not|electrons ;; positrons
+64157|alt|L/2 ;; 0.5 ;; one half
+64164|alt|1 ;; 1 m/s ;; 1 meter per second
+64164|not|4 ;; 2
+64178|alt|ferromagnetic
+64178|not|paramagnetism ;; diamagnetism
+64194|alt|neutron
+64194|not|protons ;; photons
+64197|alt|Coulomb law ;; Coulombs law
+64197|not|Gauss's law ;; Newton's law of gravitation
+64220|alt|+x ;; positive x-direction ;; the positive x direction
+64220|not|negative x ;; -x
+64221|not|paramagnetic ;; ferromagnetic
+64228|alt|RC ;; resistor-capacitor circuit ;; RC filter
+64228|not|RL circuit ;; LC circuit
+64235|alt|1 and 3 ;; 1, 3 ;; neutrino and positron
+64235|not|1, 2, 3 ;; 3
+64281|alt|3:2 ;; 1.5 to 1
+64281|not|2/3 ;; 1/2
+64296|alt|6 ;; 6 to 1
+64296|not|7 ;; 1/6
+64297|alt|2.3 ms ;; 2.27 ms
+64297|not|2.3 seconds ;; 4.5 ms
+64308|alt|three ;; 3 nodes
+64308|not|4 ;; 2
+64323|alt|quantum dot ;; QDs
+64323|not|nanowires ;; carbon nanotubes
+64336|alt|positron ;; antielectrons
+64336|not|antiprotons ;; electrons
+64349|alt|sterile neutrinos ;; sterile
+64349|not|Majorana neutrino ;; tau neutrino
+64350|alt|Huygens principle ;; Huygens-Fresnel principle ;; Huygens
+64372|alt|alpha ;; fine-structure constant
+64372|not|Rydberg constant ;; Bohr radius
+64374|not|hadrons ;; leptons
+64383|alt|100 times ;; 100x ;; 100:1
+64383|not|2 ;; 20
+64387|alt|29.0
+64387|not|30 ;; 10
+64399|alt|strong force ;; strong interaction
+64399|not|weak force ;; electromagnetic force
+64427|alt|up and down quarks ;; u and d ;; up, down
+64427|not|up and strange ;; charm and down
+64436|not|3 ;; 6
+64443|alt|quartz crystal
+64454|alt|Planck constant ;; h-bar ;; hbar
+64455|alt|strong force ;; strong interaction
+64455|not|weak force ;; electromagnetism
+64467|alt|armature winding ;; the armature
+64480|alt|Michelson interferometer ;; Michelson-Morley interferometer
+64492|alt|electrical resistance
+64492|not|capacitance ;; inductance
+64507|alt|x ;; position x
+64507|not|time ;; momentum
+64513|alt|the photoelectric effect ;; photoelectric
+64513|not|Brownian motion ;; relativity
+64530|alt|1 to 2 ;; 1/2
+64530|not|2:1 ;; 1:4
+64534|alt|1/r^3 ;; r^-3 ;; inverse cube
+64534|not|1/r^2 ;; 1/r^4
+64535|alt|m^2 ;; square meters
+64535|not|m^3 ;; kg
+64544|alt|electrons ;; free electrons
+64544|not|proton ;; neutron
+64562|alt|charge parity time ;; charge conjugation, parity, time reversal
+64573|alt|all of them ;; all three ;; 1, 2, 3
+64573|not|1 and 2 ;; 1 only
+64577|alt|energy conservation ;; law of conservation of energy
+64577|not|conservation of charge ;; conservation of momentum
+64591|alt|two ;; 2 photons ;; two photons
+64591|not|1 ;; 3
+64592|alt|rest mass ;; non-zero mass
+64597|alt|total angular momentum
+64601|alt|total impedance ;; Z
+64601|not|current ;; voltage
+64615|alt|photons ;; electromagnetic waves
+64615|not|sound ;; heat
+64633|alt|superconducting state ;; superconductor
+64634|alt|center of buoyancy, center of gravity, metacenter ;; 2 1 3
+64634|not|1, 2, 3 ;; 3, 1, 2
+64641|alt|the base ;; base terminal
+64641|not|emitter ;; collector
+64649|alt|GR ;; Einstein's general theory of relativity
+64649|not|special relativity ;; Newtonian gravity
+64663|alt|top ;; t quark
+64663|not|bottom quark ;; charm quark
+64664|not|1 and 2 ;; 3
+64678|alt|quantum tunnelling ;; tunnelling
+64680|not|velocity ;; jerk
+64681|alt|1/sqrt(2) ;; 0.71
+64681|not|1/2 ;; sqrt(2)
+64692|alt|3:1 ;; three
+64692|not|1/3 ;; 1
+64693|alt|He ;; helium-4
+64693|not|hydrogen ;; lithium
+64698|not|LHC ;; Tevatron
+64712|alt|10:1 ;; 10 times ;; factor of 10
+64712|not|1.5 ;; 100
+64718|alt|weak interaction ;; weak nuclear interaction
+64718|not|strong force ;; electromagnetic force
+64719|alt|sqrt(3) ;; 1.73
+64719|not|1/sqrt(3) ;; sqrt(3)/2
+64720|alt|H ;; hydrogen atoms
+64720|not|oxygen ;; carbon
+64731|alt|1.6 ohms
+64732|alt|neutrino oscillation ;; oscillations ;; flavor oscillation
+64732|not|decay ;; annihilation
+64742|not|work ;; force
+64743|alt|0.25 m ;; 1/4
+64743|not|2 ;; 16
+64763|alt|all of them ;; 1, 2, and 3 ;; all three
+64770|alt|20% ;; 20 percent
+64770|not|80 ;; 25
+64778|alt|gravitation ;; gravitational force ;; the force of gravity
+64778|not|electromagnetism ;; strong force
+64779|not|26 ;; 30
+64790|alt|electrons ;; the electron
+64790|not|proton ;; photon
+64792|alt|diamagnetic
+64792|not|paramagnetism ;; ferromagnetism
+64793|alt|31 g ;; 31.25 g
+64793|not|63 ;; 16
+64802|alt|the derivative ;; time derivative
+64802|not|integral ;; integration
+64830|alt|Rontgen ;; Wilhelm Rontgen ;; Wilhelm Conrad Roentgen
+64831|alt|6400 km/s^2 ;; 6.4 x 10^3 ;; 6.4e3
+64831|not|6.4 ;; 640
+64836|alt|Curie point ;; Curie temp
+64836|not|Neel temperature ;; Debye temperature
+64860|alt|beta minus ;; beta-minus decay ;; beta
+64860|not|alpha decay ;; beta plus decay
+64865|alt|strange ;; s quark
+64865|not|charm quark ;; down quark
+64866|not|refraction ;; reflection
+64867|alt|top quark ;; top
+64867|not|bottom ;; charm
+64878|alt|87.5 percent ;; 87.5 %
+64878|not|12.5% ;; 0.125
+64898|alt|Hund's rule ;; Hunds rules
+64898|not|Pauli exclusion principle ;; Aufbau principle
+64899|alt|225000 ;; 2.25 x 10^5 km/s ;; 2.25e8 m/s
+64899|not|400,000 ;; 300,000
+64910|not|critical point ;; melting point
+64911|alt|0.3 amps ;; 0.3 A
+64911|not|0.1 ;; 3
+64913|alt|WIMPs ;; 1 only
+64913|not|1 and 2 ;; 2
+64922|alt|eddy current ;; Foucault current
+64922|not|Hall currents ;; displacement current
+64923|alt|phasors ;; phasor diagram
+64928|alt|9:16 ;; 0.5625
+64928|not|3/4 ;; 16/9
+64929|alt|1, 3 ;; energy levels and electrons
+64929|not|1, 2, 3 ;; 2 and 3
+64938|alt|Pb
+64938|not|bismuth ;; polonium
+64939|alt|9 cm and inverted ;; 9 cm inverted ;; 9, inverted
+64939|not|9 and upright ;; 15 and inverted
+64962|alt|Young modulus ;; modulus of elasticity
+64962|not|shear modulus ;; bulk modulus
+64998|alt|4:1 ;; four
+64998|not|2 ;; 1/4
+65005|alt|0.92 ;; 0.923
+65005|not|9 ;; 13/12
+65020|alt|1, 2 ;; impulse and momentum
+65020|not|1, 2, 3 ;; 2 and 3
+65048|alt|self inductance
+65048|not|capacitance ;; resistance
+65049|alt|sqrt(2) ;; 1.41
+65049|not|1/sqrt(2) ;; 2
+65056|alt|tau lepton
+65056|not|muon ;; tau neutrino
+65057|alt|1, 2
+65057|not|2 and 3 ;; 1, 2, 3
+65060|alt|He ;; helium gas
+65064|alt|3/2 ohms
+65064|not|6/5 ;; 5
+65065|alt|2, 3
+65065|not|1, 2, 3 ;; 1 and 3
+65068|alt|gluons ;; the gluon
+65068|not|photon ;; W boson
+65076|alt|I/2 ;; 0.5I ;; 1/2 I
+65076|not|0.41 I ;; I
+65077|alt|none of them ;; none
+65077|not|1, 2, 3 ;; 2
+65089|alt|1250 ;; 1.25 kJ
+65089|not|-1250 ;; 125
+65090|alt|electron, muon, tau ;; e, mu, tau ;; electron neutrino, muon neutrino, and tau neutrino
+65090|not|electron, muon, proton ;; up, down, strange
+65091|alt|ferroelectric ;; ferroelectric effect
+65091|not|ferromagnetism ;; piezoelectricity
+65096|not|2.2 ;; 220
+65097|alt|one fourth ;; one quarter
+65097|not|1/2 ;; 4
+65102|not|magnetism ;; thermal conductivity
+65390|rm||Polymer cells and organic cells are the same class, so W and Z are both correct
+65632|a|SCHWARZSCHILD RADIUS|Key misspells Schwarzschild
+65113|alt|10 ;; ten
+65115|alt|1.6e-9 ;; 1.6 x 10^-9
+65115|not|1.6 x 10^-10 ;; 1.6 x 10^-19
+65128|alt|gluon
+65129|alt|electron and up quark ;; 2, 3
+65129|not|1 and 2 ;; all of them
+65147|alt|B mesons ;; B-meson
+65176|alt|Lagrange points ;; Lagrangian points
+65177|not|3, 1, 2, 4
+65180|alt|phonons
+65218|alt|W+ ;; W+ boson ;; W plus
+65218|not|Z boson ;; W minus boson
+65243|alt|rotational symmetry ;; rotation
+65243|not|translational
+65248|alt|Xe
+65253|alt|1, 2, 3 ;; all three
+65253|not|2 and 3
+65273|alt|semimetals
+65316|alt|permeability ;; mu0 ;; magnetic permeability
+65426|alt|2/3 e ;; +2/3 ;; 2e/3
+65426|not|-2/3 e ;; 1/3 e
+65442|not|Young's modulus ;; shear modulus
+65474|alt|static equilibrium ;; mechanical equilibrium
+65502|alt|Si
+65512|alt|1/16 ;; one-sixteenth
+65512|not|1/8 ;; 1/4
+65544|alt|solenoid magnet
+65572|alt|1 ;; 1:1
+65584|alt|sqrt(3) ;; root 3
+65646|alt|compression ignition ;; high compression
+65646|not|spark
+65693|alt|-z ;; negative z direction ;; -z axis
+65710|alt|p type ;; p-type semiconductor
+65710|not|n-type
+65732|alt|tritium and deuterium ;; D and T
+65737|not|1 and 3
+65763|not|electron ;; positron
+65766|not|1, 2, 3
+65830|alt|quarks
+65870|alt|He-4 ;; helium 4 ;; alpha particle
+65873|alt|H ;; hydrogen atoms
+65885|alt|exciton
+65946|alt|electron
+65951|alt|ln 2 ;; ln(2) ;; 0.693
+66000|alt|positron
+66024|alt|1 ;; first power
+66048|alt|principle of relativity
+66056|alt|1
+66056|not|2 ;; 0
+66064|alt|O-17 ;; oxygen 17
+66078|alt|gluon
+66090|alt|liquid drop ;; liquid-drop model
+66091|alt|1
+66122|alt|-y ;; negative y ;; -y axis
+66131|alt|potassium-40 ;; K-40 ;; K
+66131|not|calcium ;; chlorine
+66136|alt|gauss's law for magnetic fields ;; gauss's law for B
+66136|not|ampere's law ;; faraday's law
+66150|alt|valence band
+66153|alt|electron
+66173|alt|photons
+66182|alt|meson
+66198|alt|beta then alpha ;; beta decay and alpha decay
+66205|alt|neutrino
+66208|alt|rankine and kelvin ;; K and R
+66208|not|kelvin and celsius ;; celsius and fahrenheit
+66224|alt|gluons
+66238|alt|rotational inertia
+66265|alt|TIR
+66288|alt|nuclear fusion
+66304|alt|kepler's second law ;; second law ;; 2nd law
+66304|not|first ;; third
+66336|alt|neutrino
+66350|alt|4
+66397|alt|uncertainty principle ;; heisenberg's uncertainty principle
+66434|alt|triple point of water ;; water's triple point
+66448|alt|H
+66453|alt|pions ;; pi mesons
+66456|alt|4 ;; times four
+67650|a|2|Photon-on-electron pair production (triplet) threshold is 4 m c^2 = 2 MeV, not 2 m c^2
+67555|q|["8 meters per second when","8 meters per second squared when"]|Acceleration needs squared
+66492|alt|magnetic field
+66503|alt|8 kg m/s
+66518|alt|conservation of angular momentum
+66520|alt|-2 ;; negative 2 ;; inverse square
+66520|not|2 ;; positive two
+66526|alt|electrons
+66533|alt|2 and 3
+66570|alt|net torque
+66573|not|malleability
+66582|alt|pi/2 ;; 1.57
+66583|not|4 ;; 1
+66584|not|reactance ;; capacitance
+66608|alt|current amplitude ;; peak current
+66609|alt|sqrt(5) ;; 2.24
+66628|alt|lenz law
+66640|alt|sqrt(3) ;; 1.73
+66653|alt|antineutrinos ;; anti-neutrino
+66676|alt|cherenkov effect ;; cherenkov ;; cerenkov radiation
+66690|alt|-2f ;; negative 2f
+66695|alt|coriolis force
+66720|alt|-3 ;; negative 3
+66723|alt|diamagnetism ;; diamagnetic materials
+66723|not|paramagnetic ;; ferromagnetic
+66738|alt|pi^2/36 ;; (pi^2)/36 ;; 0.274
+66753|alt|gauss's law for electricity ;; gauss law ;; gauss's law for electric fields
+66779|alt|positron ;; e+ ;; antielectron
+66851|alt|charm quark ;; c quark
+66851|not|strange ;; bottom
+66883|alt|pair creation ;; electron-positron pair production
+66883|not|photoelectric effect
+66884|alt|2.67 ;; 8/3 m
+66894|alt|phonons
+66897|alt|inductor
+66897|not|capacitance ;; resistance
+66898|alt|1 C
+66906|alt|hamiltonian operator
+66995|alt|lorentz force
+67031|alt|electron
+67032|alt|5 sqrt 2 ;; 5sqrt(2) ;; 7.07
+67061|alt|eddy current ;; eddy currents
+67062|alt|sqrt(2) ;; 1.41 ;; 1.414
+67108|alt|glueballs
+67125|not|conduction ;; convection
+67126|alt|principle of superposition
+67158|alt|moderators ;; neutron moderator
+67224|alt|boson gas
+67237|alt|1/4
+67257|alt|rayleigh scattering
+67317|alt|photons
+67438|alt|T to the fourth ;; fourth
+67466|alt|kepler's 2nd law ;; law of equal areas
+67499|not|undamped
+67521|alt|conservation of angular momentum
+67541|alt|neutron
+67545|alt|general theory of relativity ;; GR
+67556|alt|-1 ;; negative 1 ;; inverse
+67621|alt|-2 ;; negative 2 ;; inverse square
+67691|alt|moment of force
+67704|alt|up and down quarks ;; u and d ;; down and up
+67737|alt|magnons
+67761|alt|strong force ;; strong nuclear force ;; strong interaction
+67799|alt|meissner ;; meissner-ochsenfeld effect

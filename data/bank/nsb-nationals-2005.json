@@ -144,7 +144,7 @@
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3587","q":[
 {"i":89096,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"In the Doppler effect, what is the correct term for the change in the color of light when an object that is emitting light is moving toward the observer?","a":{"t":"BLUE-SHIFT"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3588","q":[
-{"i":89097,"s":"math","f":"SA","qt":"tossup","n":13,"q":"The converse of this theorem is: if the sum of the squares of two sides of a triangle equal the square of the third side then the triangle is a right triangle. What is the name of the theorem?","a":{"t":"PYTHAGOREAN THEOREM"}}]},
+{"i":89097,"s":"math","f":"SA","qt":"tossup","n":13,"q":"The converse of this theorem is: if the sum of the squares of two sides of a triangle equal the square of the third side then the triangle is a right triangle. What is the name of the theorem?","a":{"t":"PYTHAGOREAN THEOREM","ac":["Pythagoras theorem","Pythagoras' theorem"]}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3588","q":[
 {"i":89098,"s":"math","f":"MC","qt":"bonus","n":13,"q":"Assuming a year in a dog’s life is equivalent to 7 years of a human’s life, what is 1 hour of a dog’s life approximately equivalent to in a human’s life?","c":{"W":"3.5 hours","X":"7 hours","Y":"5 hours","Z":"4.5 days"},"a":{"t":"7 hours","l":"X"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3589","q":[
@@ -210,7 +210,7 @@
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3605","q":[
 {"i":89129,"s":"math","f":"SA","qt":"tossup","n":5,"q":"When a quadratic function is plotted on a typical graph, it assumes what shape?","a":{"t":"PARABOLA"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3605","q":[
-{"i":89130,"s":"math","f":"SA","qt":"bonus","n":5,"q":"A country adopted a policy requiring all couples to continue having children until they had a girl, after which they must stop having children. How many children will the average family have and what will the sex distribution be?","a":{"t":"TWO CHILDREN – ONE BOY AND ONE GIRL"}}]},
+{"i":89130,"s":"math","f":"SA","qt":"bonus","n":5,"q":"A country adopted a policy requiring all couples to continue having children until they had a girl, after which they must stop having children. How many children will the average family have and what will the sex distribution be?","a":{"t":"TWO CHILDREN – ONE BOY AND ONE GIRL","ac":["two, one boy one girl"]}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3606","q":[
 {"i":89131,"s":"ess","f":"MC","qt":"tossup","n":6,"q":"The Arctic Circle lies at which of the following latitudes:","c":{"W":"66.5° North","X":"90° North","Y":"66.5° South","Z":"90° South"},"a":{"t":"66.5° North","l":"W"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3606","q":[
@@ -372,7 +372,7 @@
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3645","q":[
 {"i":89210,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"The celestial coordinate analogous to latitude is called:","a":{"t":"DECLINATION","ac":["dec"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3646","q":[
-{"i":89211,"s":"math","f":"SA","qt":"tossup","n":21,"q":"Where is the y intercept for y = sinx?","a":{"t":"ZERO"}}]},
+{"i":89211,"s":"math","f":"SA","qt":"tossup","n":21,"q":"Where is the y intercept for y = sinx?","a":{"t":"ZERO","ac":["(0,0)"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3646","q":[
 {"i":89212,"s":"math","f":"SA","qt":"bonus","n":21,"q":"The product of 6 factorial is how many times larger than the product of 5 factorial?","a":{"t":"6"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3647","q":[
@@ -442,7 +442,7 @@
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/tossup/3663","q":[
 {"i":89245,"s":"math","f":"MC","qt":"tossup","n":13,"q":"In a simple random sample:","c":{"W":"response bias will be small","X":"non-response bias will be small","Y":"any two samples of the same size will have the same chance of being drawn","Z":"each subject is asked every question and random responses are allowed"},"a":{"t":"any two samples of the same size will have the same chance of being drawn","l":"Y"}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/bonus/3663","q":[
-{"i":89246,"s":"math","f":"SA","qt":"bonus","n":13,"q":"Every even integer greater than 2 can be written as the sum of two primes. Give the respective two pairs of prime numbers that when added give 8 and 12:","a":{"t":"5 AND 3 FOR THE NUMBER 8; AND 7 AND 5 FOR THE NUMBER 12"}}]},
+{"i":89246,"s":"math","f":"SA","qt":"bonus","n":13,"q":"Every even integer greater than 2 can be written as the sum of two primes. Give the respective two pairs of prime numbers that when added give 8 and 12:","a":{"t":"5 AND 3 FOR THE NUMBER 8; AND 7 AND 5 FOR THE NUMBER 12","ac":["3+5 and 5+7","3 and 5; 5 and 7"]}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/tossup/3664","q":[
 {"i":89247,"s":"ess","f":"SA","qt":"tossup","n":14,"q":"What is the professional name for the person who studies fossils?","a":{"t":"PALEONTOLOGIST"}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/bonus/3664","q":[
@@ -474,7 +474,7 @@
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/tossup/3671","q":[
 {"i":89261,"s":"math","f":"SA","qt":"tossup","n":21,"q":"In 1700 AD, this person showed that a series of 0's and 1's could be used to denote a number:","a":{"t":"GOTTFRIED LEIBNIZ","ac":["LEIBNIZ"]}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/bonus/3671","q":[
-{"i":89262,"s":"math","f":"SA","qt":"bonus","n":21,"q":"If perfect numbers, except 6, can be expressed by the sum of the cubes of an unbroken sequence of consecutive odd integers, what are the consecutive odd integers which, when cubed, give the perfect number 28?","a":{"t":"1^3 + 3^3"}}]},
+{"i":89262,"s":"math","f":"SA","qt":"bonus","n":21,"q":"If perfect numbers, except 6, can be expressed by the sum of the cubes of an unbroken sequence of consecutive odd integers, what are the consecutive odd integers which, when cubed, give the perfect number 28?","a":{"t":"1^3 + 3^3","ac":["1 and 3","1, 3"]}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/tossup/3672","q":[
 {"i":89263,"s":"ess","f":"MC","qt":"tossup","n":22,"q":"Which of the following is responsible for the changing of the seasons in North America:","c":{"W":"the Earth's orbit is elliptical","X":"the Sun moves through space","Y":"the Earth's axis is not perpendicular to the ecliptic","Z":"the Earth's axis precesses"},"a":{"t":"the Earth's axis is not perpendicular to the ecliptic","l":"Y"}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/bonus/3672","q":[
@@ -638,7 +638,7 @@
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3713","q":[
 {"i":89343,"s":"math","f":"SA","qt":"tossup","n":13,"q":"What form of geometry is one in which the parallel postulate of Euclidean Geometry does NOT hold:","a":{"t":"NON-EUCLIDEAN GEOMETRY","ac":["HYPERBOLIC GEOMETRY","BOLYAI-LOBACHEVSKY GEOMETRY","RIEMANNIAN GEOMETRY"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3713","q":[
-{"i":89344,"s":"math","f":"SA","qt":"bonus","n":13,"q":"If the length of the cycloid is 4 times the diameter of a rotating circle, then the area under the arch traced out by that cycloid is how many times the area of the rotating circle?","a":{"t":"3 TIMES"}}]},
+{"i":89344,"s":"math","f":"SA","qt":"bonus","n":13,"q":"If the length of the cycloid is 4 times the diameter of a rotating circle, then the area under the arch traced out by that cycloid is how many times the area of the rotating circle?","a":{"t":"3 TIMES","ac":["three"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3714","q":[
 {"i":89345,"s":"ess","f":"MC","qt":"tossup","n":14,"q":"A low-gradient stream would most likely form a:","c":{"W":"V-shaped valley","X":"waterfall","Y":"meander","Z":"straight channel"},"a":{"t":"meander","l":"Y"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3714","q":[
@@ -666,7 +666,7 @@
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3720","q":[
 {"i":89357,"s":"math","f":"SA","qt":"tossup","n":20,"q":"According to \"Set Theory\", sets that do NOT contain themselves are typically referred to as:","a":{"t":"NORMAL SETS"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3720","q":[
-{"i":89358,"s":"math","f":"SA","qt":"bonus","n":20,"q":"If you start with 1 bacterium and double the number every 15 minutes, how many bacteria will you have at the end of 3 hours and 45 minutes?","a":{"t":"32,768"}}]},
+{"i":89358,"s":"math","f":"SA","qt":"bonus","n":20,"q":"If you start with 1 bacterium and double the number every 15 minutes, how many bacteria will you have at the end of 3 hours and 45 minutes?","a":{"t":"32,768","ac":["2^15"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3721","q":[
 {"i":89359,"s":"ess","f":"MC","qt":"tossup","n":21,"q":"The ability of rock or soil to transmit water is called its:","c":{"W":"permeability","X":"porosity","Y":"viscosity","Z":"wetability"},"a":{"t":"permeability","l":"W"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3721","q":[
@@ -674,7 +674,7 @@
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3722","q":[
 {"i":89361,"s":"phys","f":"MC","qt":"tossup","n":22,"q":"The SI prefix for the quantity 10^15 is:","c":{"W":"peta","X":"eta","Y":"tera","Z":"yotta"},"a":{"t":"peta","l":"W"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3722","q":[
-{"i":89362,"s":"math","f":"SA","qt":"bonus","n":22,"q":"Order the following from the SMALLEST unit of distance to the LARGEST: mile, rod, feet, furlong.","a":{"t":"FEET, ROD, FURLONG, MILE"}}]},
+{"i":89362,"s":"math","f":"SA","qt":"bonus","n":22,"q":"Order the following from the SMALLEST unit of distance to the LARGEST: mile, rod, feet, furlong.","a":{"t":"FEET, ROD, FURLONG, MILE","ac":["foot, rod, furlong, mile"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3723","q":[
 {"i":89363,"s":"phys","f":"SA","qt":"tossup","n":23,"q":"By passing current through a wire wrapped around an iron rod, William Sturgeon invented the:","a":{"t":"ELECTROMAGNET"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3723","q":[
@@ -900,7 +900,7 @@
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3380","q":[
 {"i":89475,"s":"math","f":"MC","qt":"tossup","n":5,"q":"Matrix C is the product of Matrix A times Matrix B. Which of the following must be TRUE:","c":{"W":"the number of rows of A = the number of rows of B","X":"the number of columns of A = the number of columns of B","Y":"the number of rows of A = the number of columns of B","Z":"the number of columns of A = the number of rows of B"},"a":{"t":"the number of columns of A = the number of rows of B","l":"Z"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3380","q":[
-{"i":89476,"s":"math","f":"SA","qt":"bonus","n":5,"q":"A rectangular family room is twice as long as it is wide and its perimeter is 84 feet. What are the dimensions of the room?","a":{"t":"W = 14 and L = 28"}}]},
+{"i":89476,"s":"math","f":"SA","qt":"bonus","n":5,"q":"A rectangular family room is twice as long as it is wide and its perimeter is 84 feet. What are the dimensions of the room?","a":{"t":"W = 14 and L = 28","ac":["14 by 28","width 14 length 28"]}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3381","q":[
 {"i":89477,"s":"ess","f":"MC","qt":"tossup","n":6,"q":"Which of the following is NOT an example of a pluton:","c":{"W":"cobble","X":"laccolith","Y":"volcanic pipe","Z":"dike"},"a":{"t":"cobble","l":"W"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3381","q":[
@@ -1030,7 +1030,7 @@
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3413","q":[
 {"i":89541,"s":"math","f":"MC","qt":"tossup","n":13,"q":"Using an x-y coordinate axis, a parabola is given by the equation y = x^2. Give the x-y coordinates of the focus for the parabola:","c":{"W":"(0, 1/4)","X":"(1, 1/4)","Y":"(1, 1)","Z":"(2, 1/4)"},"a":{"t":"(0, 1/4)","l":"W"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3413","q":[
-{"i":89542,"s":"math","f":"SA","qt":"bonus","n":13,"q":"Express the following radical in simplified form: √(5/3)","a":{"t":"1/3√15"}}]},
+{"i":89542,"s":"math","f":"SA","qt":"bonus","n":13,"q":"Express the following radical in simplified form: √(5/3)","a":{"t":"1/3√15","ac":["sqrt(15)/3"]}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3414","q":[
 {"i":89543,"s":"ess","f":"MC","qt":"tossup","n":14,"q":"Which of the following is a limestone originating from the compacted carbonate shells of minute organisms:","c":{"W":"coal","X":"chalk","Y":"siltstone","Z":"shale"},"a":{"t":"chalk","l":"X"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3414","q":[
@@ -1128,7 +1128,7 @@
 {"rl":"Round 13","r":13,"u":"https://scibowldb.com/bonus/3437","q":[
 {"i":89590,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"At various distances from the Sun, the areas where very few asteroids orbit are called:","a":{"t":"KIRKWOOD GAPS"}}]},
 {"rl":"Round 13","r":13,"u":"https://scibowldb.com/tossup/3438","q":[
-{"i":89591,"s":"math","f":"SA","qt":"tossup","n":13,"q":"During the study of what biological phenomenon concerning what animal did Fibonacci discover the sequence bearing his name?","a":{"t":"THE PROGENY OF RABBITS","ac":["THE MULTIPLICATION OF RABBITS"]}}]},
+{"i":89591,"s":"math","f":"SA","qt":"tossup","n":13,"q":"During the study of what biological phenomenon concerning what animal did Fibonacci discover the sequence bearing his name?","a":{"t":"THE PROGENY OF RABBITS","ac":["THE MULTIPLICATION OF RABBITS","breeding of rabbits","rabbit population growth"]}}]},
 {"rl":"Round 13","r":13,"u":"https://scibowldb.com/bonus/3438","q":[
 {"i":89592,"s":"math","f":"MC","qt":"bonus","n":13,"q":"The Fibonacci sequence begins with the numbers 0, 1, 1, 2, 3, 5, and 8. If the 11th and 12th terms of the sequence are 55 and 89, respectively, what is the 13th term:","c":{"W":"102","X":"121","Y":"144","Z":"163"},"a":{"t":"144","l":"Y"}}]},
 {"rl":"Round 13","r":13,"u":"https://scibowldb.com/tossup/3439","q":[
@@ -1196,7 +1196,7 @@
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3455","q":[
 {"i":89625,"s":"math","f":"SA","qt":"tossup","n":5,"q":"Factor the expression: x^2 + 3x - 10","a":{"t":"(x + 5)(x - 2)"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3455","q":[
-{"i":89626,"s":"math","f":"SA","qt":"bonus","n":5,"q":"Express cos(arctan x) without trigonometric functions:","a":{"t":"1/√(x^2 + 1)"}}]},
+{"i":89626,"s":"math","f":"SA","qt":"bonus","n":5,"q":"Express cos(arctan x) without trigonometric functions:","a":{"t":"1/√(x^2 + 1)","ac":["(x^2+1)^(-1/2)"]}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3456","q":[
 {"i":89627,"s":"ess","f":"MC","qt":"tossup","n":6,"q":"The Curie point of an iron-bearing mineral is 580°C. This value specifically indicates that at 581° C, the sample will be:","c":{"W":"radioactive","X":"a liquid","Y":"magnetic","Z":"non-magnetic"},"a":{"t":"non-magnetic","l":"Z"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3456","q":[
@@ -1394,7 +1394,7 @@
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3505","q":[
 {"i":89724,"s":"math","f":"MC","qt":"tossup","n":5,"q":"Express the product of the following complex numbers in the form a + bi where a and b are real: 4 + 2i and 2 + 5i","c":{"W":"6 + 10i","X":"-4 + 20i","Y":"-2 + 24i","Z":"2 + 24i"},"a":{"t":"-2 + 24i","l":"Y"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3505","q":[
-{"i":89725,"s":"math","f":"SA","qt":"bonus","n":5,"q":"Find the area of the triangle between f(x) = 2x + 3 and the x and y axes:","a":{"t":"2.25"}}]},
+{"i":89725,"s":"math","f":"SA","qt":"bonus","n":5,"q":"Find the area of the triangle between f(x) = 2x + 3 and the x and y axes:","a":{"t":"2.25","ac":["2 1/4"]}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3506","q":[
 {"i":89726,"s":"ess","f":"MC","qt":"tossup","n":6,"q":"Aquamarine is a gemstone that is a type of:","c":{"W":"beryl","X":"diamond","Y":"garnet","Z":"amber"},"a":{"t":"beryl","l":"W"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3506","q":[
@@ -1454,7 +1454,7 @@
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3520","q":[
 {"i":89754,"s":"math","f":"MC","qt":"tossup","n":20,"q":"Sin(2A) is equal to which of the following:","c":{"W":"sin(A) - cos(A)","X":"3sin(A) ÷ cos(A)","Y":"2sin(A) × cos(A)","Z":"tan(A) - 1"},"a":{"t":"2sin(A) × cos(A)","l":"Y"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3520","q":[
-{"i":89755,"s":"math","f":"SA","qt":"bonus","n":20,"q":"The pendulum of a clock swings through an angle of 1 radian, and the tip sweeps out an arc of 12 inches. How long is the pendulum?","a":{"t":"12 INCHES"}}]},
+{"i":89755,"s":"math","f":"SA","qt":"bonus","n":20,"q":"The pendulum of a clock swings through an angle of 1 radian, and the tip sweeps out an arc of 12 inches. How long is the pendulum?","a":{"t":"12 INCHES","ac":["12 in"]}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3521","q":[
 {"i":89756,"s":"ess","f":"MC","qt":"tossup","n":21,"q":"In general, a sand grain is too heavy to be picked up by the wind. However, it may be put into the air by this process:","c":{"W":"mass wasting","X":"siltation","Y":"frost heaving","Z":"saltation"},"a":{"t":"saltation","l":"Z"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3521","q":[
@@ -1522,7 +1522,7 @@
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3538","q":[
 {"i":89789,"s":"math","f":"SA","qt":"tossup","n":13,"q":"Considering the relationships of parts of polyhedra, if \"f\" is the number of faces, \"e\" is the number of edges, and \"v\" is the number of vertices, give the standard expression of Euler's formula for polyhedra:","a":{"t":"f - e + v = 2","ac":["v - e + f = 2"]}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3538","q":[
-{"i":89790,"s":"math","f":"SA","qt":"bonus","n":13,"q":"97 is the sum of what 2 squares?","a":{"t":"9^2 and 4^2"}}]},
+{"i":89790,"s":"math","f":"SA","qt":"bonus","n":13,"q":"97 is the sum of what 2 squares?","a":{"t":"9^2 and 4^2","ac":["81 and 16"]}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3539","q":[
 {"i":89791,"s":"ess","f":"MC","qt":"tossup","n":14,"q":"Which of the following would be the LEAST useful as an index fossil:","c":{"W":"is abundantly preserved in rocks","X":"is geographically widespread","Y":"existed as a species or genus for a relatively long time","Z":"is easily identifiable in the field"},"a":{"t":"existed as a species or genus for a relatively long time","l":"Y"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3539","q":[

@@ -144,7 +144,7 @@
 [
 {"i":89096,"m":0,"set":{"n":12}}],
 [
-{"i":89097,"m":0,"set":{"n":13}}],
+{"i":89097,"m":0,"set":{"n":13,"a.ac":["Pythagoras theorem","Pythagoras' theorem"]}}],
 [
 {"i":89098,"m":0,"set":{"n":13},"sub":{"a":["t","l"]}}],
 [
@@ -210,7 +210,7 @@
 [
 {"i":89129,"m":0,"set":{"n":5}}],
 [
-{"i":89130,"m":0,"set":{"n":5,"a.t":"TWO CHILDREN – ONE BOY AND ONE GIRL"}}],
+{"i":89130,"m":0,"set":{"n":5,"a.t":"TWO CHILDREN – ONE BOY AND ONE GIRL","a.ac":["two, one boy one girl"]}}],
 [
 {"i":89131,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
@@ -372,7 +372,7 @@
 [
 {"i":89210,"m":0,"set":{"n":20,"a.ac":["dec"]}}],
 [
-{"i":89211,"m":0,"set":{"n":21,"q":"Where is the y intercept for y = sinx?"}}],
+{"i":89211,"m":0,"set":{"n":21,"q":"Where is the y intercept for y = sinx?","a.ac":["(0,0)"]}}],
 [
 {"i":89212,"m":0,"set":{"n":21,"a.t":"6"}}],
 [
@@ -442,7 +442,7 @@
 [
 {"i":89245,"m":0,"set":{"n":13},"sub":{"a":["t","l"]}}],
 [
-{"i":89246,"m":0,"set":{"n":13,"a.t":"5 AND 3 FOR THE NUMBER 8; AND 7 AND 5 FOR THE NUMBER 12"}}],
+{"i":89246,"m":0,"set":{"n":13,"a.t":"5 AND 3 FOR THE NUMBER 8; AND 7 AND 5 FOR THE NUMBER 12","a.ac":["3+5 and 5+7","3 and 5; 5 and 7"]}}],
 [
 {"i":89247,"m":0,"set":{"n":14}}],
 [
@@ -474,7 +474,7 @@
 [
 {"i":89261,"m":0,"set":{"n":21,"a.t":"GOTTFRIED LEIBNIZ","a.ac":["LEIBNIZ"]}}],
 [
-{"i":89262,"m":0,"set":{"n":21,"a.t":"1^3 + 3^3"}}],
+{"i":89262,"m":0,"set":{"n":21,"a.t":"1^3 + 3^3","a.ac":["1 and 3","1, 3"]}}],
 [
 {"i":89263,"m":0,"set":{"s":"ess","n":22},"sub":{"a":["t","l"]}}],
 [
@@ -638,7 +638,7 @@
 [
 {"i":89343,"m":0,"set":{"n":13,"a.ac":["HYPERBOLIC GEOMETRY","BOLYAI-LOBACHEVSKY GEOMETRY","RIEMANNIAN GEOMETRY"]}}],
 [
-{"i":89344,"m":0,"set":{"n":13}}],
+{"i":89344,"m":0,"set":{"n":13,"a.ac":["three"]}}],
 [
 {"i":89345,"m":0,"set":{"n":14},"sub":{"a":["t","l"]}}],
 [
@@ -666,7 +666,7 @@
 [
 {"i":89357,"m":0,"set":{"n":20}}],
 [
-{"i":89358,"m":0,"set":{"n":20}}],
+{"i":89358,"m":0,"set":{"n":20,"a.ac":["2^15"]}}],
 [
 {"i":89359,"m":0,"set":{"n":21},"sub":{"a":["t","l"]}}],
 [
@@ -674,7 +674,7 @@
 [
 {"i":89361,"m":0,"set":{"s":"phys","n":22,"q":"The SI prefix for the quantity 10^15 is:"},"sub":{"a":["t","l"]}}],
 [
-{"i":89362,"m":0,"set":{"s":"math","n":22}}],
+{"i":89362,"m":0,"set":{"s":"math","n":22,"a.ac":["foot, rod, furlong, mile"]}}],
 [
 {"i":89363,"m":0,"set":{"n":23}}],
 [
@@ -900,7 +900,7 @@
 [
 {"i":89475,"m":0,"set":{"n":5},"sub":{"a":["t","l"]}}],
 [
-{"i":89476,"m":0,"set":{"n":5,"a.t":"W = 14 and L = 28"}}],
+{"i":89476,"m":0,"set":{"n":5,"a.t":"W = 14 and L = 28","a.ac":["14 by 28","width 14 length 28"]}}],
 [
 {"i":89477,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
@@ -1030,7 +1030,7 @@
 [
 {"i":89541,"m":0,"set":{"n":13,"q":"Using an x-y coordinate axis, a parabola is given by the equation y = x^2. Give the x-y coordinates of the focus for the parabola:"},"sub":{"a":["t","l"]}}],
 [
-{"i":89542,"m":0,"set":{"n":13,"q":"Express the following radical in simplified form: √(5/3)","a.t":"1/3√15"}}],
+{"i":89542,"m":0,"set":{"n":13,"q":"Express the following radical in simplified form: √(5/3)","a.t":"1/3√15","a.ac":["sqrt(15)/3"]}}],
 [
 {"i":89543,"m":0,"set":{"n":14},"sub":{"a":["t","l"]}}],
 [
@@ -1128,7 +1128,7 @@
 [
 {"i":89590,"m":0,"set":{"n":12}}],
 [
-{"i":89591,"m":0,"set":{"n":13,"a.t":"THE PROGENY OF RABBITS","a.ac":["THE MULTIPLICATION OF RABBITS"]}}],
+{"i":89591,"m":0,"set":{"n":13,"a.t":"THE PROGENY OF RABBITS","a.ac":["THE MULTIPLICATION OF RABBITS","breeding of rabbits","rabbit population growth"]}}],
 [
 {"i":89592,"m":0,"set":{"n":13},"sub":{"a":["t","l"]}}],
 [
@@ -1196,7 +1196,7 @@
 [
 {"i":89625,"m":0,"set":{"n":5,"q":"Factor the expression: x^2 + 3x - 10","a.t":"(x + 5)(x - 2)"}}],
 [
-{"i":89626,"m":0,"set":{"n":5,"a.t":"1/√(x^2 + 1)"}}],
+{"i":89626,"m":0,"set":{"n":5,"a.t":"1/√(x^2 + 1)","a.ac":["(x^2+1)^(-1/2)"]}}],
 [
 {"i":89627,"m":0,"set":{"n":6,"c.Z":"non-magnetic","a.t":"non-magnetic"},"sub":{"a":["t","l"]}}],
 [
@@ -1394,7 +1394,7 @@
 [
 {"i":89724,"m":0,"set":{"n":5},"sub":{"a":["t","l"]}}],
 [
-{"i":89725,"m":0,"set":{"n":5,"q":"Find the area of the triangle between f(x) = 2x + 3 and the x and y axes:","a.t":"2.25"}}],
+{"i":89725,"m":0,"set":{"n":5,"q":"Find the area of the triangle between f(x) = 2x + 3 and the x and y axes:","a.t":"2.25","a.ac":["2 1/4"]}}],
 [
 {"i":89726,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
@@ -1454,7 +1454,7 @@
 [
 {"i":89754,"m":0,"set":{"n":20,"q":"Sin(2A) is equal to which of the following:","c.W":"sin(A) - cos(A)","c.X":"3sin(A) ÷ cos(A)","c.Y":"2sin(A) × cos(A)","c.Z":"tan(A) - 1","a.t":"2sin(A) × cos(A)"},"sub":{"a":["t","l"]}}],
 [
-{"i":89755,"m":0,"set":{"n":20}}],
+{"i":89755,"m":0,"set":{"n":20,"a.ac":["12 in"]}}],
 [
 {"i":89756,"m":0,"set":{"n":21},"sub":{"a":["t","l"]}}],
 [
@@ -1522,7 +1522,7 @@
 [
 {"i":89789,"m":0,"set":{"n":13,"a.t":"f - e + v = 2","a.ac":["v - e + f = 2"]}}],
 [
-{"i":89790,"m":0,"set":{"n":13,"a.t":"9^2 and 4^2"}}],
+{"i":89790,"m":0,"set":{"n":13,"a.t":"9^2 and 4^2","a.ac":["81 and 16"]}}],
 [
 {"i":89791,"m":0,"set":{"n":14,"a.t":"existed as a species or genus for a relatively long time"},"sub":{"a":["t","l"]}}],
 [
