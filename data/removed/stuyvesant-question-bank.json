@@ -14,6 +14,9 @@
 {"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/pre-parsing/Questions.csv?plain=1","q":[
 {"i":98465,"s":"bio","f":"SA","qt":"bonus","n":74,"q":"How does one acquire an infection of the ear?","a":{"t":"By a virus","ac":["bacteria"]},"pg":266,"x":"The answer is an explanation, not a short answer"}
 ]},
+{"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
+{"i":98680,"s":"bio","f":"SA","qt":"bonus","n":99,"q":"List the 5 types of interspecific interaction.","a":{"t":"Predation, Commensalism, Parasitism, Mutualism, Neutral"},"pg":148,"x":"The five interspecific interactions include competition, not neutral"}
+]},
 {"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
 {"i":98681,"s":"bio","f":"SA","qt":"tossup","n":100,"q":"How many ATP molecules are produced by the Calvin cycle?","a":{"t":"0"},"x":"Also asked in 2016 Question Exchange, where it is played (question 95618)"},
 {"i":98150,"s":"energy","f":"SA","qt":"bonus","n":101,"q":"What country has the highest human life expectancy?","a":{"t":"Japan"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
@@ -48,7 +51,12 @@
 {"i":98196,"s":"bio","f":"SA","qt":"tossup","n":165,"q":"What is the purpose of SSBs (single strand binding proteins) in DNA replication?","a":{"t":"To prevent hybridisation of original parent strands"},"pg":200,"x":"The answer is an explanation, not a short answer"}
 ]},
 {"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
-{"i":98480,"s":"bio","f":"SA","qt":"tossup","n":179,"q":"In the 1920's, the Russian scientist Ivan Pavlov performed a famous set of experiments on dogs. What was the experiment?","a":{"t":"Conditioning the dogs to salivate when a bell was rung"},"x":"The answer is an explanation, not a short answer"},
+{"i":98480,"s":"bio","f":"SA","qt":"tossup","n":179,"q":"In the 1920's, the Russian scientist Ivan Pavlov performed a famous set of experiments on dogs. What was the experiment?","a":{"t":"Conditioning the dogs to salivate when a bell was rung"},"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/pre-parsing/Questions.csv?plain=1","q":[
+{"i":98484,"s":"bio","f":"SA","qt":"tossup","n":181,"q":"Name three structures that are in animal cells but not plant cells.","a":{"t":"Centrioles, Flagella"},"pg":699,"x":"Asks for three structures and the key gives two; mosses and ferns have flagellated sperm"}
+]},
+{"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
 {"i":98485,"s":"bio","f":"SA","qt":"bonus","n":181,"q":"What do invasive species do to the ecosystem they disrupt?","a":{"t":"They don't have natural predators, so they crowd out the native species, effectively killing them off"},"x":"The answer is an explanation, not a short answer"},
 {"i":98490,"s":"bio","f":"SA","qt":"tossup","n":184,"q":"What causes acid rain?","a":{"t":"Factories produce sulfur and nitrogen as wastes, and it gets into the air and mixes with rain"},"x":"The answer is an explanation, not a short answer"},
 {"i":98499,"s":"bio","f":"SA","qt":"bonus","n":191,"q":"How is radiation harmful?","a":{"t":"It causes cells to mutate, or spontaneously die"},"x":"The answer is an explanation, not a short answer"},
@@ -58,15 +66,28 @@
 {"i":98267,"s":"bio","f":"SA","qt":"tossup","n":231,"q":"What is the main respiratory pigment of skeletal muscle cells?","a":{"t":"MYOGLOBIN"},"x":"Also asked in NSB Regs, where it is played (question 56294)"},
 {"i":98269,"s":"bio","f":"SA","qt":"tossup","n":232,"q":"What scientist in 1936, building on the discoveries of Szent-Gyorgyi, postulated the basic reactions of the tricarboxylic acid cycle?","a":{"t":"KREBS"},"x":"Also asked in NSB Regionals 2002 Set B, where it is played (question 88507)"},
 {"i":98293,"s":"bio","f":"MC","qt":"tossup","n":248,"q":"Which of the following tissues is MOST directly responsible for the increased diameter of a tree trunk from year to year:","c":{"W":"apical meristem","X":"pericycle","Y":"vascular cambium","Z":"pith"},"a":{"t":"vascular cambium","l":"Y"},"x":"Also asked in NSB Regs, where it is played (question 57810)"},
-{"i":98294,"s":"bio","f":"SA","qt":"bonus","n":248,"q":"Name all of the following 3 metabolic processes which directly require oxygen: glycolysis; alcohol fermentation; electron transport system","a":{"t":"ELECTRON TRANSPORT SYSTEM"},"x":"Also asked in NSB Regs, where it is played (question 57811)"},
+{"i":98294,"s":"bio","f":"SA","qt":"bonus","n":248,"q":"Name all of the following 3 metabolic processes which directly require oxygen: glycolysis; alcohol fermentation; electron transport system","a":{"t":"ELECTRON TRANSPORT SYSTEM"},"x":"Also asked in NSB Regs, where it is played (question 57811)"}
+]},
+{"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/pre-parsing/Questions.csv?plain=1","q":[
+{"i":98525,"s":"bio","f":"MC","qt":"tossup","n":255,"q":"Photosynthesis and cellular respiration are said to be complimentary reactions. Which molecule is involved in both the Calvin cycle in photosynthesis and glycolysis in cellular respiration?","c":{"W":"OAA","X":"PGA","Y":"PGAL","Z":"1,3-BPG"},"a":{"t":"PGAL","l":"Y"},"pg":1006,"x":"PGA, PGAL and 1,3-BPG are all intermediates of both the Calvin cycle and glycolysis"}
+]},
+{"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
 {"i":98296,"s":"bio","f":"SA","qt":"bonus","n":256,"q":"What does MRSA stand for?","a":{"t":"Methicillin-resistant Staphylococcus aureus"},"x":"Also asked in scibowl.com Submissions, where it is played (question 118763)"},
 {"i":98752,"s":"bio","f":"MC","qt":"tossup","n":259,"q":"Which of the following blood types has blood cells that possess antibodies for type A antigens?","c":{"W":"A","X":"AB","Y":"B","Z":"O"},"a":{"t":"B","l":"Y"},"x":"Both type B and type O blood carry anti-A antibodies, so two choices are correct."},
-{"i":98529,"s":"bio","f":"SA","qt":"tossup","n":274,"q":"What is the powerhouse of the cell?","a":{"t":"Mitochondria!!!"},"x":"Also asked in this set, where it is played (question 98460)"},
+{"i":98529,"s":"bio","f":"SA","qt":"tossup","n":274,"q":"What is the powerhouse of the cell?","a":{"t":"Mitochondria!!!"},"x":"Also asked in this set, where it is played (question 98460)"}
+]},
+{"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/pre-parsing/Questions.csv?plain=1","q":[
+{"i":98531,"s":"bio","f":"MC","qt":"tossup","n":275,"q":"What type of plant has seeds?","c":{"W":"Sperm","X":"Angiosperm","Y":"Gymnosperm","Z":"Egg"},"a":{"t":"Angiosperm","l":"X"},"pg":1065,"x":"gymnosperms also have seeds, so two choices are correct"}
+]},
+{"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
 {"i":98327,"s":"bio","f":"SA","qt":"tossup","n":293,"q":"During the late Carboniferous period, terrestrial arthropods such as Hexapoda, Myriapoda, and Arachnida showed great diversity in form and size. Why, in terms of abiotic environmental factors, are modern day arthropods are much smaller than their Carboniferous ancestors?","a":{"t":"decreased volume of oxygen in the atmosphere in modern times versus comparatively higher volume of oxygen present during Carboniferous Era"},"x":"The answer is an explanation, not a short answer"},
 {"i":98533,"s":"bio","f":"MC","qt":"tossup","n":302,"q":"All of the following processes involve hydrogen bonding except","c":{"W":"DNA replication","X":"Protein folding","Y":"Formation of ice crystals","Z":"Binding of an enzyme and substrate"},"a":{"t":"Binding of an enzyme and substrate","l":"Z"},"x":"Enzyme-substrate binding also involves hydrogen bonding, so no choice is correct."},
 {"i":98344,"s":"bio","f":"SA","qt":"bonus","n":312,"q":"What is the term given to enzymes whose action is modulated by binding of a molecule to a site other than the active site?","a":{"t":"ALLOSTERIC ENZYMES"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 90144)"},
 {"i":98345,"s":"bio","f":"SA","qt":"tossup","n":313,"q":"What is the name given to the jellylike substance filling the chamber behind the lens of the human eye?","a":{"t":"VITREOUS HUMOR","ac":["VITREOUS BODY"]},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 90156)"},
 {"i":98346,"s":"bio","f":"SA","qt":"bonus","n":313,"q":"Name the clear watery liquid that surrounds the brain and spinal cord and fills the four cavities or ventricles of the brain.","a":{"t":"CEREBROSPINAL FLUID"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 90223)"}
+]},
+{"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
+{"i":98388,"s":"bio","f":"SA","qt":"tossup","n":352,"q":"Bob's mother had Cystic Fibrosis, and his father was a carrier, but Bob is unaffected. If Cynthia's parents were both carriers of Cystic Fibrosis, then what is the probability, expressed as a simple fraction, of Bob and Cynthia having a child with CF?","a":{"t":"1/8"},"pg":119,"x":"Bob is a certain carrier; the child risk is 1/4 if Cynthia's status is unspecified or 1/6 if she is unaffected, never 1/8"}
 ]},
 {"rl": "Chemistry", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
 {"i":98819,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"What is the fourth most abundant element on Earth?","c":{"W":"Oxygen","X":"Carbon","Y":"Sulfur","Z":"Argon"},"a":{"t":"Carbon","l":"X"},"x":"Carbon is not the fourth most abundant element on Earth and no choice is correct"},

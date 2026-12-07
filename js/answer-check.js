@@ -234,6 +234,11 @@
       // any "rank" ("rank how fast ...")
       // (the verb starting its clause, not "a list of numbers from 1 to 9")
       || /(?:^|[.?!:,]\s*|\bnumber,?\s+)(order|rank|arrange|sort|list|put|place)\b[^.?!]{0,100}\bfrom\s+(?:the\s+)?[a-z]+(?:\s+[a-z]+)?\s+to\s+(?:the\s+)?[a-z]+/i.test(s)
+      // "Name the regions of the sun from closest to the core to farthest",
+      // "name ... from lowest to highest", "from the outside to the inside"
+      // (a word that says where in the order, not "extract from seawater to
+      // build")
+      || /(?:^|[.?!:,]\s*)name\b[^.?!]{0,100}\bfrom\s+(?:the\s+)?(?:[a-z]+est|[a-z]*most|most|least|outside|inside|top|bottom|first|last|closes)\b[^.?!]{0,40}\bto\b/i.test(s)
       // "rank how fast ...", "rank the fundamental forces ..." (never the
       // noun: "taxonomic rank", "the rank of A")
       || /\brank\s+(?:how|the|these|them|which|each|in|by|from|according)\b/i.test(s);

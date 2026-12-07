@@ -53782,3 +53782,1985 @@
 93066|alt|diffraction ;; wave diffraction
 93071|alt|decreases ;; decrease ;; decreases slightly
 93073|alt|mach ;; mach number ;; the mach number
+97839|a|3 ONLY|explanation left inside the key; answer is just 3 ONLY
+97865|a|2 ONLY|explanation left inside the key; answer is just 2 ONLY
+97904|a|1 AND 3|ferredoxin-NADP+ reductase is an FAD flavoprotein with no iron-sulfur cluster, so statement 2 is false
+98053|a|I, II, AND IV|erythroblastosis fetalis is type II, so the ALSO ACCEPTED entry for it is wrong and the others are only partial
+98110|a|Plasmodesmata|desmotubule is only a part of a plasmodesma, so that ALSO ACCEPTED entry is wrong
+98146|a|THAWING AND FREEZING OF THE ICE|ALSO ACCEPTED entry population migrations is not an abiotic factor
+98183|a|NADH AND FADH2|NAD+ and FAD are the oxidized forms, not the carriers produced, so that ALSO ACCEPTED entry is wrong
+98067|q|["The disappearance of many male worker bees","The disappearance of many worker bees"]|worker bees are female, not male
+97541|alt|1, 2, 3 ;; 1 2 and 3
+97541|not|1 and 3 ;; all of them
+97553|alt|1, 3 ;; 1 and 3 only
+97553|not|1, 2, and 3 ;; 1 and 2
+97564|alt|2, 3 ;; seeds and flowers
+97564|not|1, 2, and 3 ;; 2 only
+97565|alt|beta-barrel ;; barrel
+97576|alt|1, 2 ;; allolactose and IPTG
+97576|not|1, 2, and 3 ;; 2 and 3
+97577|alt|1 ;; 1 only
+97577|not|1 and 3 ;; 2 only
+97589|alt|antheridia and archegonia ;; archegonium and antheridium
+97590|alt|TLRs ;; toll like receptors ;; TLR
+97593|alt|arginine and lysine ;; lysine and arginine ;; 2, 4
+97593|not|1 and 3 ;; arginine and aspartic acid
+97604|alt|PPP ;; pentose phosphate shunt ;; hexose monophosphate shunt
+97611|alt|1 ;; 1 only
+97611|not|1 and 2 ;; 3 only
+97629|alt|2, 3 ;; 2 and 3 only
+97629|not|1 and 2 ;; 1 and 4
+97646|alt|chaperones ;; chaperone proteins ;; molecular chaperone
+97647|alt|3 ;; 3 only
+97647|not|1 and 3 ;; 2 only
+97667|alt|aconitate hydratase
+97671|alt|CML ;; chronic myeloid leukemia
+97671|not|acute myeloid leukemia ;; chronic lymphocytic leukemia
+97703|alt|chronic myeloid leukemia
+97703|not|chronic lymphocytic leukemia ;; acute myeloid leukemia
+97715|alt|2, 3
+97715|not|1, 2, and 3 ;; 2 only
+97719|alt|3 ;; 3 only
+97719|not|2 and 3 ;; 1 only
+97737|alt|1, 2 ;; kidney and blood
+97737|not|1, 2, and 4 ;; 2 and 3
+97751|alt|3 ;; birds
+97751|not|3 and 4 ;; 2 only
+97764|alt|PEPC ;; phosphoenolpyruvate carboxylase ;; PEP carboxylase
+97764|not|rubisco
+97765|alt|1 ;; 1 only
+97765|not|1 and 3 ;; 2 only
+97774|alt|1, 3
+97774|not|1 and 2 ;; 1, 2, and 3
+97775|alt|1, 3
+97782|alt|hemocytoblast, normoblast, reticulocyte ;; 2 1 3
+97782|not|1, 2, 3 ;; 3, 1, 2
+97799|alt|parietal ;; gastric parietal cells
+97804|alt|1, 2, 3 ;; all three ;; all
+97804|not|1 and 2 ;; 2 and 3
+97815|alt|gold ;; colloidal gold nanoparticles
+97818|alt|1, 2
+97818|not|1, 2, and 3 ;; 2 and 3
+97819|alt|rotifers ;; rotifer ;; phylum Rotifera
+97832|alt|peptide tyrosine tyrosine
+97833|alt|1, 2
+97833|not|1, 2, and 3 ;; 1 and 3
+97838|alt|aminoacyl-tRNA synthetases ;; tRNA synthetases ;; aaRS
+97844|alt|1, 3
+97844|not|1 and 2 ;; 3 only
+97845|alt|COP1 ;; coat protein complex I
+97845|not|COPII ;; clathrin
+97851|alt|transmission EM, cryo-EM, protein NMR, X-ray crystallography ;; 4 1 2 3
+97851|not|3, 2, 1, 4
+97868|alt|1, 2 ;; epinephrine and glucagon
+97868|not|3 only ;; 1, 2, and 3
+97869|alt|none ;; 0
+97883|alt|3 ;; 3 only
+97883|not|1 and 2 ;; 3 and 4
+97889|alt|cryo-electron microscopy ;; cryoEM ;; cryo EM
+97894|alt|all ;; 1, 2, 3 ;; all three
+97895|alt|interleukin 2 ;; IL2
+97906|alt|1, 2
+97906|not|2 and 3 ;; 1 only
+97918|alt|slow oxidative, fast oxidative-glycolytic, fast glycolytic ;; 1 3 2
+97933|alt|1, 3
+97938|alt|K+ ;; potassium ions ;; potassium ion
+97944|alt|2 ;; 2 only
+97944|not|1 and 2
+97945|alt|MADS ;; MADS box ;; MADS-box genes
+97967|alt|1 ;; 1 only
+97967|not|1 and 3 ;; 2 only
+97968|alt|3 ;; 3 only
+97968|not|1 and 3 ;; 2 only
+97981|alt|2, 3 ;; trypsin and chymotrypsin
+97981|not|1 and 2 ;; 1, 2, and 3
+97982|alt|TTX
+97988|alt|magnetotactic ;; magnetotactic bacterium
+97993|alt|none ;; 0
+98003|alt|1, 3
+98005|alt|1, 2
+98005|not|1, 2, and 3 ;; 2 and 3
+98014|alt|1, 3
+98017|alt|1 ;; 1 only
+98018|alt|2 ;; 2 only
+98032|alt|1 ;; 1 only
+98043|alt|3 ;; hybrid zygote inviability
+98044|alt|2, 3 ;; 2 and 3 only
+98053|alt|1, 2, and 4 ;; I, II, IV
+98071|alt|chiasm ;; optic chiasma
+98072|alt|interferon ;; IFN ;; type I interferons
+98075|alt|MAC
+98076|alt|highly active antiretroviral therapy ;; highly active anti-retroviral therapy
+98078|alt|5 feet ;; 5 ;; five
+98081|alt|90 colonies
+98081|not|900 ;; 9
+98085|alt|condensation ;; condensation reaction ;; dehydration reaction
+98087|alt|3' ;; 3' end ;; three prime
+98089|alt|Okazaki fragments
+98090|alt|missense mutation ;; base substitution ;; substitution
+98090|not|frameshift mutation ;; nonsense mutation
+98098|alt|nucleus ;; the nucleus
+98100|alt|endosymbiosis ;; endosymbiotic theory ;; endosymbiont hypothesis
+98105|alt|1, 2, 3 ;; I, II, III
+98105|not|I and III ;; I, II, III, and IV
+98117|alt|B lymphocytes ;; B-cells
+98123|alt|peroxisomes
+98124|alt|H2O2
+98129|alt|population density
+98131|alt|fluid mosaic
+98132|alt|Singer and Nicolson
+98136|alt|parietal lobe
+98137|alt|MS
+98138|alt|mother ;; the mother
+98140|alt|Levinthal paradox
+98142|alt|1, 3
+98142|not|1, 2, and 3 ;; 1 and 2
+98148|alt|immune ;; the immune system
+98151|alt|Hayflick ;; Hayflick's limit
+98153|alt|galactose and glucose
+98153|not|glucose and fructose
+98154|alt|fructose and glucose
+98154|not|glucose and galactose
+98155|alt|guanine and adenine ;; A and G
+98155|not|cytosine and thymine
+98156|alt|uracil and cytosine ;; C and U
+98156|not|cytosine and thymine
+98158|alt|5
+98166|alt|plasma membrane and contractile vacuole ;; 1 and 4
+98167|alt|glutamate
+98168|alt|lacZ ;; beta galactosidase ;; ebg
+98171|alt|pyruvic acid
+98172|alt|fatty acid oxidation ;; beta-oxidation
+98173|alt|12 molecules
+98173|not|6
+98174|alt|cyclic electron transport ;; cyclic photophosphorylation
+98174|not|linear electron flow
+98177|alt|1 and 3 ;; 1, 3
+98177|not|1, 2, and 3
+98180|alt|H+, O2, and electrons ;; protons, oxygen, electrons
+98183|alt|FADH2 and NADH
+98185|alt|haversian canal
+98198|alt|R-group ;; variable side chain
+98203|alt|sickle cell ;; sickle cell disease ;; sickle-cell anemia
+98209|alt|negative feedback ;; negative feedback loop
+98209|not|positive feedback
+98231|alt|VI ;; type 6 ;; 6
+98235|alt|t=70/r
+98236|alt|diversity ;; species diversity
+98237|alt|zero
+98237|not|1 ;; infinity
+98239|alt|lysogenic cycle
+98241|alt|alphaproteobacteria ;; alpha-proteobacteria
+98243|alt|PFK ;; PFK-1 ;; phosphofructokinase-1
+98246|alt|NADP
+98247|alt|cyclin
+98249|alt|actin filaments ;; microfilament
+98250|alt|tubulin dimers
+98251|alt|microtubule
+98252|alt|intermediate filament
+98253|alt|RER
+98254|alt|smooth ER ;; SER
+98256|alt|thylakoids ;; thylakoid membranes
+98264|alt|H. pylori
+98388|rm||Bob is a certain carrier; the child risk is 1/4 if Cynthia's status is unspecified or 1/6 if she is unaffected, never 1/8
+98484|q|["Name three structures that are in animal cells but not plant cells.","Name two structures that are in animal cells but not plant cells."]|the key lists only two structures
+98502|q|["phinocytosis","pinocytosis"]|misspelled word; cell drinking is pinocytosis
+98525|rm||PGA, PGAL and 1,3-BPG are all intermediates of both the Calvin cycle and glycolysis
+98531|rm||gymnosperms also have seeds, so two choices are correct
+98534|q|["Exons, non-coding regions, are removed via splicing","Introns, non-coding regions, are removed via splicing"]|introns, not exons, are the non-coding regions removed
+98553|a|W|bacteria compete with decomposer fungi for dead matter and would gain most, not plants
+98270|alt|0.125 ;; 12.5%
+98270|not|1/4 ;; 3/8
+98271|alt|biome
+98272|alt|temperate deciduous forest ;; temperate forest ;; deciduous forest
+98280|alt|hemoglobin ;; haemoglobin
+98281|not|pinocytosis ;; endocytosis
+98283|alt|1 prime ;; carbon 1
+98286|alt|N ;; nitrogen-15 ;; N-15
+98298|alt|prions ;; prion protein
+98312|alt|6 and 6 ;; 6 CO2 and 6 O2
+98313|alt|immunodeficiency ;; primary immunodeficiency
+98326|alt|1 in 10^9 ;; 10^-9
+98340|alt|rock dove ;; rock pigeon ;; common pigeon
+98353|alt|cri-du-chat ;; cri du chat syndrome
+98353|not|Down syndrome
+98357|not|bovine spongiform encephalopathy
+98358|alt|CJD
+98358|not|kuru
+98376|alt|Bacillus thuringiensis
+98382|alt|plant height, pod color, and flower position
+98387|alt|PTH ;; parathormone ;; parathyroid hormone
+98387|not|calcitonin
+98390|alt|Bacillus anthracis ;; 2
+98396|alt|aminoacyl tRNA synthetase ;; tRNA synthetase ;; aaRS
+98406|alt|SSB ;; single-strand binding proteins ;; SSBs
+98410|alt|T lymphocyte ;; T-cell
+98417|alt|0.48 ;; 48 percent
+98417|not|36% ;; 16%
+98418|alt|all ;; all of them ;; 1, 2, 3
+98418|not|I and II
+98423|alt|hyaluronate
+98430|not|thymine
+98438|alt|pupillary reflex ;; light reflex
+98441|not|cAMP
+98447|alt|hagfish
+98448|alt|serine, threonine, and tyrosine ;; ser, thr, tyr ;; tyrosine, serine, threonine
+98454|alt|Aequorea victoria
+98462|alt|sight, smell, taste, touch, hearing
+98467|alt|TEM ;; transmission electron microscopy
+98468|alt|DNA -> RNA -> protein ;; DNA, RNA, protein
+98469|alt|mRNA, tRNA, and rRNA
+98475|alt|vesicles ;; secretory vesicles
+98496|alt|helper T cells ;; CD4+ T cells
+98500|not|6
+98507|alt|cytoplasm
+98512|alt|J-shaped ;; exponential growth curve
+98522|alt|four haploid cells
+98559|alt|Gly
+98559|not|alanine
+98560|alt|H ;; hydrogen ;; a hydrogen atom
+98577|alt|9+2 ;; nine plus two ;; 9 + 2 arrangement
+98585|alt|H+ ;; hydrogen ions
+98585|not|Na+
+98588|alt|aminoacyl site ;; A
+98598|alt|adenylate cyclase ;; adenylyl cyclase
+98667|a|polycythemia|Hematocrit above normal is polycythemia (erythrocytosis), not "hypercythemia"
+98667|alt|polycythaemia ;; erythrocytosis
+98667|not|anemia ;; leukocytosis
+98668|q|["jextaglomerular","juxtaglomerular"]|Misspelled juxtaglomerular
+98680|a|Predation, Commensalism, Parasitism, Mutualism, Competition|The five interspecific interactions include competition, not neutral
+98732|q|["hematopoietin","erythropoietin"]|RBC production hormone is erythropoietin
+98732|alt|TPO
+98732|not|erythropoietin ;; EPO
+100583|a|X|Interphase is the active phase when the cell grows and replicates DNA, not passive
+100595|q|["carbon, hydrogen, and oxygen;","carbon, hydrogen, oxygen, and nitrogen;"]|Nucleic acids contain nitrogen as well as phosphorus
+98599|alt|Down's syndrome ;; Downs syndrome
+98600|alt|XXY syndrome ;; Klinefelter's syndrome
+98600|not|XYY syndrome ;; Turner syndrome
+98601|alt|sinoatrial node ;; SAN
+98601|not|AV node
+98602|alt|bicuspid valve ;; left AV valve
+98602|not|tricuspid valve ;; aortic valve
+98603|alt|mouth and amylase ;; salivary amylase
+98604|not|trypsin
+98605|not|spleen ;; bone marrow
+98606|alt|megakaryocyte
+98607|alt|protein denaturation
+98609|alt|recessive allele ;; recessive gene
+98609|not|dominant ;; codominant
+98615|alt|pulmonary circuit ;; pulmonary
+98615|not|systemic circulation
+98616|alt|bicarbonate ;; HCO3- ;; HCO3
+98616|not|carbonic acid ;; carbaminohemoglobin
+98617|alt|osteoclasts
+98617|not|osteoblasts ;; osteocytes
+98618|alt|IgA ;; immunoglobulin A ;; secretory IgA
+98618|not|IgE ;; IgG
+98621|alt|ulna and radius
+98621|not|radius and humerus
+98624|alt|covalent bond
+98624|not|ionic ;; hydrogen bonding
+98625|alt|semiconservative ;; semiconservative replication ;; semi-conservative
+98625|not|conservative ;; dispersive
+98630|alt|2 and 3 ;; anaerobic respiration and aerobic respiration
+98630|not|fermentation
+98632|alt|chloride ion ;; Cl-
+98633|alt|1 to 3 ;; 1-3
+98634|alt|4 ATP
+98634|not|2 ;; 38
+98636|alt|22%
+98636|not|28 ;; 44
+98642|not|ectoderm ;; endoderm
+98645|not|choroid ;; sclera
+98647|alt|1 and 4 ;; eosinophil and megakaryocyte
+98647|not|2, 3 ;; 1, 3
+98649|alt|B. anthracis
+98649|not|Bacillus cereus
+98651|alt|plaque ;; dental plaque
+98653|not|cataract ;; amblyopia
+98655|not|ileum, jejunum, duodenum ;; duodenum, ileum, jejunum
+98656|alt|middle ear ;; the ear
+98657|alt|stapes bone
+98658|alt|Watson and Crick ;; Francis Crick and James Watson ;; Crick and Watson
+98658|not|Rosalind Franklin and Maurice Wilkins ;; Meselson and Stahl
+98659|alt|Pauling
+98659|not|Rosalind Franklin ;; James Watson
+98660|alt|mucous ;; stomach mucus
+98660|not|pepsin
+98662|alt|ependymal ;; ependymocytes
+98662|not|astrocytes ;; oligodendrocytes
+98663|alt|carbaminohaemoglobin ;; carbamino hemoglobin
+98663|not|carboxyhemoglobin ;; oxyhemoglobin
+98665|not|macula ;; optic disc
+98666|alt|methyl ;; CH3
+98669|alt|apocrine ;; apocrine gland
+98669|not|merocrine ;; holocrine
+98670|alt|chief cell ;; zymogenic cells ;; peptic cells
+98670|not|parietal cells ;; G cells
+98671|alt|factor Xa ;; factor 10 ;; Xa
+98671|not|factor V ;; factor XII
+98668|not|angiotensin ;; aldosterone
+98682|alt|18 ATP
+98682|not|12 ;; 9
+98683|alt|megakaryocyte
+98707|alt|CNS ;; central nervous system
+98707|not|digestive system
+98708|alt|helicase
+98708|not|DNA polymerase ;; topoisomerase
+98709|alt|0.0625 ;; 6.25% ;; 1 in 16
+98709|not|1/8 ;; 1/256
+98711|alt|coenzyme Q ;; CoQ ;; coenzyme Q10
+98711|not|cytochrome c ;; plastoquinone
+98713|alt|Mg
+98713|not|iron ;; Fe
+98714|alt|fats ;; triglycerides ;; lipid
+98714|not|proteins ;; carbohydrates
+98715|alt|occipital ;; the occipital lobe
+98715|not|temporal lobe ;; parietal lobe
+98716|alt|urothelium ;; transitional epithelial tissue ;; transitional
+98716|not|simple squamous epithelium ;; stratified squamous epithelium
+98717|not|epicardium ;; endocardium
+98720|not|insulin ;; epinephrine
+98722|alt|five
+98722|not|4 ;; 6
+98723|not|IgA ;; IgG
+98724|alt|intron
+98724|not|exons ;; operons
+98725|alt|exon
+98725|not|introns ;; codons
+98726|alt|VDJ ;; V(D)J
+98727|not|Niels Jerne ;; Georges Kohler
+98728|alt|recombination signal sequence ;; RSSs
+98728|not|RAG1
+98729|alt|terminal transferase ;; DNTT
+98729|not|RAG1 ;; DNA polymerase
+98730|alt|origin of replication ;; origin ;; ORI
+98730|not|telomere ;; promoter
+98733|alt|myeloid ;; myeloid lineage ;; myeloid progenitor
+98733|not|lymphoid lineage ;; lymphoid
+98734|alt|pine, cedar, hemlock ;; cedar, hemlock, pine ;; 1, 2, 5
+98734|not|pine, hemlock, palm ;; pine, maple, cedar
+98742|alt|genus Canis
+98742|not|Canis lupus ;; Canidae
+98743|not|Carcharhinidae ;; Lamniformes
+98744|alt|right ventricle to pulmonary artery ;; right ventricle, pulmonary artery ;; right ventricle and pulmonary artery
+98744|not|left ventricle into aorta ;; right ventricle into pulmonary vein
+98745|alt|2, 3 ;; two and three
+98745|not|3 and 2 ;; 2 and 2
+98746|alt|telomere
+98746|not|centromeres ;; kinetochores
+98747|alt|histone ;; histone proteins
+98747|not|protamines
+98748|not|transamination ;; decarboxylation
+98749|alt|val
+98749|not|leucine ;; alanine
+98750|alt|C4 ;; C4 pathway ;; Hatch-Slack
+98750|not|CAM ;; C3
+98751|alt|desert ;; hot and dry
+98753|alt|surfactant ;; lung surfactant
+98753|not|mucus
+98755|alt|red, green, blue ;; green, red, blue
+98755|not|red, yellow, blue
+98760|not|pharynx ;; trachea
+98764|alt|ball and socket ;; ball and socket joint
+98764|not|hinge joint ;; pivot joint
+98765|alt|gliding joint ;; planar joint ;; plane
+98765|not|hinge joint ;; pivot joint
+98768|alt|lysosomes
+98768|not|peroxisome
+98769|alt|phylum, order, family, species
+98769|not|species, family, order, phylum ;; phylum, family, order, species
+98770|alt|two ;; alpha and beta
+98770|not|4 ;; 13
+98771|alt|venae cavae
+98772|alt|subclavian ;; left subclavian vein
+98772|not|femoral vein ;; portal vein
+98773|alt|hydroxyl ;; OH ;; -OH
+98773|not|methyl group ;; amino group
+98776|alt|O
+98776|not|carbon ;; hydrogen
+98777|alt|concave lens ;; diverging lens ;; minus lens
+98777|not|converging ;; convex
+98778|alt|RK
+98778|not|LASIK ;; PRK
+98779|alt|Antonie van Leeuwenhoek ;; van Leeuwenhoek ;; Antony van Leeuwenhoek
+98779|not|Robert Hooke
+98780|not|Antony van Leeuwenhoek ;; Matthias Schleiden
+98781|not|strabismus ;; myopia
+98782|alt|cataract
+98782|not|glaucoma ;; macular degeneration
+98783|not|ornithology ;; arachnology
+98794|alt|lacteal
+98794|not|villi ;; microvilli
+98796|alt|protein
+98796|not|DNA ;; carbohydrates
+98799|alt|tropical rainforest ;; rainforest
+98799|not|tundra ;; savanna
+98800|alt|boreal ;; coniferous forest
+98800|not|tundra ;; tropical rain forest
+98801|not|myometrium ;; perimetrium
+98802|alt|ovulatory phase ;; ovulation phase
+98802|not|menstruation ;; luteal phase
+98803|alt|luteinizing hormone ;; LH surge
+98803|not|FSH ;; GnRH
+98804|alt|allantoic sac
+98804|not|amnion ;; chorion
+98806|alt|all ;; all of them
+98806|not|1, 3 ;; 3, 4
+98810|alt|RTK ;; receptor tyrosine kinases
+98810|not|G protein-coupled receptor ;; intracellular receptor
+98812|alt|PMNs ;; polymorphonuclear cells ;; polymorphs
+98812|not|mononuclear leukocytes ;; agranulocytes
+98813|alt|MHC II ;; MHC class II ;; class 2
+98813|not|class I ;; I
+98814|alt|1 and 3 ;; 3 and 1
+98814|not|1, 2, 3 ;; 1, 3, 4
+100474|alt|saltatory
+100474|not|continuous conduction
+100485|alt|Ne ;; effective population
+100485|not|census size ;; carrying capacity
+100490|not|karyogamy ;; meiosis
+100491|alt|haustorium
+100491|not|rhizoids ;; mycorrhizae
+100500|not|coelomate ;; acoelomate
+100509|alt|gnathostomes ;; Gnathostomata
+100509|not|agnathan ;; tetrapod
+100529|alt|cell theory
+100529|not|germ theory ;; endosymbiotic theory
+100545|not|deoxyribonucleic acid
+100530|not|ribonucleic acid
+100546|alt|clotting ;; blood clotting ;; coagulation
+100546|not|carry oxygen ;; fight infection
+100554|not|streptomycin ;; tetracycline
+100572|alt|urea, ammonia ;; ammonia and urea ;; urea, uric acid
+100580|not|starch ;; glucose
+100582|alt|passive diffusion ;; simple diffusion
+100582|not|osmosis ;; active transport
+100584|alt|spindle fibers ;; the spindle ;; microtubules
+100584|not|centrosomes
+100586|not|diffusion ;; facilitated diffusion
+100587|not|exocytosis
+100593|alt|C
+100602|not|translation ;; replication
+100605|not|allele ;; chromosome
+100606|not|genotype ;; gene pool
+100607|alt|mutation ;; gene mutation
+100608|not|crossing over ;; independent assortment
+100609|not|phenotype ;; genome
+100610|not|biome ;; biosphere
+100673|not|TACGTAAG ;; GAAUGCAU
+100677|alt|skin
+100677|not|spleen
+100703|not|multiple sclerosis ;; Parkinson's disease
+100706|alt|gly
+100706|not|alanine ;; proline
+100715|alt|archaea and bacteria ;; eubacteria and archaea
+100715|not|bacteria and eukarya ;; archaea and eukarya
+100718|not|endoplasmic reticulum ;; nucleolus
+100719|alt|plastid
+100721|alt|contractile vacuole
+100721|not|central vacuoles ;; food vacuoles
+100723|alt|-686 ;; -686 kcal
+100723|not|+686 kcal/mol ;; -7.3 kcal/mol
+100724|alt|catabolic pathway ;; catabolism
+100724|not|anabolic pathways ;; anabolism
+100725|alt|anabolism ;; anabolic pathway
+100725|not|catabolic pathways
+100726|alt|dG = dH - TdS ;; G = H - TS ;; deltaG = deltaH - T deltaS
+100726|not|ΔG = ΔH + TΔS
+100727|alt|forty-six ;; 23 pairs
+100727|not|23 ;; 92
+100729|alt|mitosis ;; M-phase
+100729|not|interphase ;; G1
+100730|alt|G1 S G2 ;; gap 1, S phase, gap 2
+100730|not|G1, S, M ;; G0, G1, G2
+100731|not|osmolarity ;; osmosis
+100732|not|homeostasis ;; osmosis
+100733|not|phylogeny ;; cladistics
+100734|alt|taxa
+100734|not|species ;; clade
+100736|alt|channel and carrier proteins ;; channels and carriers
+100736|not|channel proteins and receptor proteins ;; carrier proteins and enzymes
+100738|alt|virus
+100739|alt|lytic
+100739|not|lysogenic cycle ;; lysogeny
+100743|alt|ABO, Rh, MN
+100744|alt|fatty acids and glycerol ;; glycerol and fatty acid ;; glycerol and 3 fatty acids
+100744|not|glycerol and amino acids ;; glycerol and phosphate
+100745|alt|triglyceride ;; triglycerides ;; triacylglycerols
+100745|not|phospholipid ;; diglyceride
+100746|not|mRNA ;; rRNA
+100747|not|codon
+100748|alt|viroid
+100748|not|prions ;; viruses
+100758|rm||Adult stem cells are multipotent, and multipotent is not among the choices
+101147|a|2) It is a relatively cost efficient fuel source|Item 2 is the non-advantage; the key repeats the text but gives number 3 (short growth rate is an advantage)
+101147|alt|2 ;; cost efficient
+101147|not|3 ;; 1
+101263|rm||Chloroplast is the site of both the light reactions and the Calvin cycle, so key is not the single answer
+101286|rm||Opossums in the Americas (and New Guinea marsupials) live outside Australia, so there is no single marsupial
+101310|a|33|Standard count is 33 vertebrae (7 cervical, 12 thoracic, 5 lumbar, 5 sacral, 4 coccygeal)
+101604|q|["hope for attached algae","home for attached algae"]|Typo for home
+100749|alt|prion proteins ;; prion
+100749|not|viroids ;; viruses
+100754|alt|two
+100754|not|3 ;; 4
+100755|alt|partial septum
+100757|alt|ribosome
+100757|not|nucleus ;; mitochondria
+100759|alt|nuclear transfer ;; somatic cell nuclear transfer ;; SCNT
+100759|not|parthenogenesis ;; fertilization
+100761|alt|transmembrane ;; transmembrane proteins
+100761|not|peripheral protein
+100762|not|prophase, metaphase, anaphase, telophase, cytokinesis
+100763|not|telophase ;; prophase
+100866|alt|microorganisms ;; microbes ;; germ
+100866|not|miasma ;; spontaneous generation
+100867|alt|Pasteur and Koch ;; Robert Koch and Louis Pasteur
+100867|not|Pasteur and Leeuwenhoek ;; Koch and Lister
+100872|alt|(systolic + 2 x diastolic)/3 ;; DBP + 1/3 PP ;; 2/3 diastolic + 1/3 systolic
+100872|not|systolic + 1/3 pulse pressure ;; (systolic + diastolic)/2
+100873|alt|CO
+100873|not|stroke volume ;; heart rate
+100874|alt|Frank-Starling law ;; Starling law ;; Frank-Starling
+100874|not|Poiseuille's law ;; Laplace's law
+100884|alt|chaperones ;; chaperone proteins ;; molecular chaperones
+100885|not|tissue culture
+100886|alt|plasmodesma
+100886|not|gap junctions ;; tight junctions
+100888|not|endocytosis ;; phagocytosis
+100890|not|elastin ;; keratin
+100892|alt|mesophyll tissue ;; the mesophyll
+100892|not|epidermis ;; xylem
+100894|alt|glycolysis, citric acid cycle, oxidative phosphorylation ;; glycolysis, Krebs cycle, electron transport chain ;; glycolysis, TCA cycle, oxidative phosphorylation
+100894|not|glycolysis, Calvin cycle, oxidative phosphorylation ;; glycolysis, fermentation, electron transport
+100895|alt|4 ATP
+100895|not|2 ;; 38
+100896|alt|tonoplast membrane ;; vacuolar membrane
+100896|not|plasma membrane
+100898|alt|anti-parallel ;; antiparallel orientation
+100898|not|parallel ;; double helix
+100899|alt|Karl Landsteiner and Alexander Wiener ;; Wiener and Landsteiner
+100899|not|Landsteiner and Levine ;; Pasteur and Koch
+100900|alt|monotremes, marsupials, eutherians ;; monotremes, marsupials, placentals ;; monotreme, marsupial, placental
+100900|not|monotremes, marsupials, rodents ;; monotremes, ruminants, placentals
+100902|alt|6 to 7.4 ;; 6.0-7.4
+100902|not|1 to 3 ;; 7.4 to 8.4
+100903|alt|cell junction ;; intercellular junctions
+100903|not|tight junctions ;; desmosomes
+100904|alt|melanocyte
+100904|not|melanosomes ;; keratinocytes
+100906|alt|ribose sugar
+100906|not|deoxyribose ;; glucose
+100908|alt|phage ;; bacteriophages ;; phages
+100908|not|prion ;; plasmid
+100909|alt|base-pair substitution ;; base substitution
+100909|not|frameshift mutation ;; chromosomal mutation
+100910|alt|actin filaments ;; microtubules and microfilaments ;; actin microfilaments
+100910|not|cilia ;; intermediate filaments
+100912|alt|brassinosteroid
+100912|not|gibberellins ;; cytokinins
+100913|alt|gill cover ;; opercle
+100913|not|gill raker ;; gill arch
+100935|alt|pine ;; pine tree
+100935|not|oak ;; rubber tree
+100936|alt|CF ;; cystic fibrosis
+100936|not|sickle cell anemia ;; Tay-Sachs disease
+100942|not|phototropism ;; gravitropism
+100943|alt|38 ;; 36 to 38 ;; 36
+100943|not|2 ;; 4
+100950|alt|CCK
+100950|not|secretin ;; gastrin
+100957|alt|B and T cells ;; T cells and B cells ;; B lymphocytes and T lymphocytes
+100957|not|macrophages and neutrophils
+100962|alt|vitalism theory
+100962|not|mechanism ;; abiogenesis
+100963|alt|Miller ;; Stanley Miller and Harold Urey ;; Miller and Urey
+100963|not|Alexander Oparin ;; J.B.S. Haldane
+100976|alt|protein coat
+100976|not|envelope ;; capsomere
+100987|not|chitin ;; collagen
+100988|alt|rectrices ;; rectrix
+100988|not|remiges ;; primaries
+100989|alt|temperature regulation
+100989|not|osmoregulation ;; hibernation
+101001|alt|reticular dermis ;; the reticular layer
+101001|not|papillary layer ;; epidermis
+101002|alt|fibroblasts, adipose cells, macrophages ;; adipocytes, fibroblasts, macrophages
+101002|not|keratinocytes, melanocytes, Langerhans cells
+101003|alt|vasodilatation ;; dilation of blood vessels
+101003|not|vasoconstriction
+101004|alt|countercurrent exchange ;; countercurrent heat exchange ;; countercurrent exchanger
+101004|not|vasoconstriction
+101014|alt|alpha-ketoglutarate ;; 2-oxoglutarate ;; AKG
+101014|not|succinyl CoA ;; isocitrate
+101018|alt|1, 2, 3 ;; 1,2,3 ;; 1, 2, and 3
+101018|not|1, 2, 3, 4 ;; 4
+101022|alt|Down's syndrome ;; trisomy 21 ;; Downs syndrome
+101022|not|Edwards syndrome ;; Patau syndrome
+101027|alt|1, 2, and 3 ;; all three ;; all
+101027|not|1 and 2 ;; 1 and 3
+101032|alt|spore ;; fungal spores
+101032|not|pollen ;; mycelium
+101085|alt|1, 2, 3 ;; all ;; all three
+101085|not|1, 2 ;; 2, 3
+101086|alt|1 and 2 ;; sudden oak death and late blight
+101086|not|1, 2, 3 ;; 2, 3
+101097|alt|outside ;; outer surface ;; extracellular side
+101097|not|interior ;; cytoplasmic side
+101114|alt|2 ;; two ;; only 2
+101114|not|1 and 2 ;; 2 and 3
+101116|alt|1 only ;; number 1 ;; tonoplast
+101116|not|4 ;; 1, 4
+101129|not|abscission ;; dormancy
+101138|alt|pancreatic islets ;; islets ;; islet of Langerhans
+101138|not|acinar cells ;; Peyer's patches
+101139|alt|1 ;; option 1
+101139|not|2 ;; 4
+101151|not|streptomycin ;; tetracycline
+101161|alt|gum ;; sugar-free gum
+101162|alt|table sugar
+101162|not|lactose ;; maltose
+101164|not|thyroid ;; pancreas
+101169|alt|lay eggs ;; egg-laying ;; laying eggs
+101169|not|give birth to live young ;; carry young in pouches
+101170|not|platypus ;; long-beaked echidna
+101175|alt|Bacteria ;; Eubacteria
+101175|not|Archaea ;; Protista
+101176|alt|Animalia, Chordata, Mammalia, Primates, Hominidae, Homo, sapiens ;; Animalia Chordata Mammalia Primates Hominidae Homo sapiens
+101184|alt|tomatoes
+101184|not|carrot ;; orange
+101190|not|budding ;; fragmentation
+101193|alt|val
+101193|not|leucine ;; glutamine
+101194|alt|PAH
+101194|not|tyrosinase ;; tyrosine hydroxylase
+101199|alt|3 ;; number 3 ;; 3 only
+101199|not|1, 2 ;; 2
+101200|alt|photoheterotrophs, chemoheterotrophs, photoautotrophs ;; Rhodobacter photoheterotroph, fungi chemoheterotroph, cyanobacteria photoautotroph
+101200|not|chemoheterotroph, photoheterotroph, photoautotroph ;; photoautotroph, chemoheterotroph, photoheterotroph
+101219|alt|diversifying selection
+101219|not|stabilizing selection ;; directional selection
+101220|alt|1, 3, and 4 ;; 1, 3, 4
+101220|not|1, 2, 3, 4 ;; 1, 4
+101238|not|putrescine ;; indole
+101244|alt|400 ;; 400 cc ;; 400 cm3
+101244|not|1400 ;; 800
+101251|alt|ligase
+101251|not|DNA polymerase ;; helicase
+101258|alt|DNA topoisomerase ;; topoisomerase I ;; gyrase
+101258|not|helicase ;; ligase
+101262|alt|chloroplasts ;; the chloroplast
+101262|not|mitochondria ;; chlorophyll
+101264|alt|H2O ;; water molecules
+101264|not|carbon dioxide ;; CO2
+101265|alt|PSII ;; photosystem 2 ;; PS II
+101265|not|photosystem I ;; PSI
+101266|alt|O2 ;; molecular oxygen
+101266|not|NAD+ ;; water
+101267|alt|oxidative phosphorylation ;; chemiosmotic phosphorylation
+101267|not|substrate-level phosphorylation ;; photophosphorylation
+101268|alt|electrogenic pumps
+101268|not|ion channel ;; ATP synthase
+101269|not|action potential ;; electrochemical gradient
+101270|not|spindle ;; kinetochore
+101271|not|metaphase ;; prometaphase
+101272|alt|random mating and large population size ;; large population size, random mating
+101272|not|crossing over, independent assortment ;; random mating, crossing over
+101273|alt|no selection, no mutation, no gene flow ;; no natural selection, no mutations, no migration
+101274|alt|RT
+101274|not|integrase ;; RNA polymerase
+101275|alt|retrovirus
+101275|not|bacteriophages ;; DNA viruses
+101276|alt|type O ;; blood type O
+101276|not|AB ;; A
+101277|alt|none ;; impossible
+101277|not|O ;; AB
+101278|alt|non-disjunction
+101278|not|crossing over ;; translocation
+101279|alt|homologous pairs ;; homologs ;; homologous chromosome pairs
+101279|not|sister chromatids ;; nonsister chromatids
+101280|alt|two ;; 2 hydrogen bonds
+101280|not|3 ;; 1
+101281|alt|Chargaff's rules ;; Erwin Chargaff
+101281|not|Watson and Crick ;; Franklin
+101282|alt|semiconservative replication ;; semi-conservative model
+101282|not|conservative model ;; dispersive model
+101283|alt|0 ;; zero
+101283|not|2 ;; 4
+101284|alt|hair and mammary glands ;; hair, milk production ;; fur and mammary glands
+101284|not|hair and live birth ;; mammary glands and live birth
+101285|alt|a placenta
+101285|not|uterus ;; amnion
+101287|alt|monotreme
+101287|not|marsupials ;; eutherians
+101289|not|translation ;; replication
+101290|alt|carboxyl group ;; carboxylic acid group ;; COOH
+101290|not|hydroxyl group ;; methyl group
+101292|not|hydrogen
+101293|alt|salivary amylase ;; ptyalin ;; alpha amylase
+101293|not|pepsin ;; maltase
+101294|alt|olfactory receptors ;; olfactory cells ;; olfactory epithelium
+101294|not|gustatory receptors
+101295|alt|sweet, salty, sour, bitter ;; bitter, sour, salty, sweet
+101295|not|sweet, sour, salty, spicy
+101296|alt|starches
+101296|not|glycogen ;; cellulose
+101297|alt|alpha 1,6 ;; alpha-1,6 glycosidic bond ;; alpha 1,6 glycosidic linkage
+101297|not|alpha 1-4 linkage ;; beta 1-4 linkage
+101298|alt|ester bond ;; ester
+101298|not|glycosidic linkage ;; peptide bond
+101299|alt|amphiphilic
+101299|not|hydrophilic ;; polar
+101300|alt|proteins
+101300|not|lipids ;; carbohydrates
+101301|alt|beta-galactosidase ;; lactase enzyme
+101301|not|sucrase ;; maltase
+101302|not|reticulum ;; omasum
+101303|alt|four
+101303|not|3 ;; 5
+101305|alt|5 g ;; five grams
+101305|not|10 grams ;; 15 grams
+101306|alt|salmonellosis ;; salmonella poisoning
+101306|not|botulism ;; listeriosis
+101307|alt|nitrogen base ;; organic base
+101307|not|nucleoside ;; amino acid
+101308|alt|guanine and adenine ;; A and G
+101308|not|cytosine and thymine ;; adenine and thymine
+101309|alt|backbone ;; vertebral column
+101309|not|notochord ;; dorsal nerve cord
+101316|alt|archegonium
+101316|not|antheridia ;; ovules
+101326|alt|M
+101326|not|valine ;; leucine
+101331|alt|PEPC ;; phosphoenolpyruvate carboxylase
+101331|not|rubisco ;; PEP carboxykinase
+101337|alt|Lamarckism ;; inheritance of acquired traits ;; Lamarckian evolution
+101337|not|natural selection ;; Mendelian inheritance
+101350|not|telomere ;; telomerase
+101372|alt|100 ;; 100 percent ;; all
+101372|not|50% ;; 0%
+101380|alt|2^6
+101380|not|12 ;; 4096
+101435|alt|TSEs ;; prion diseases ;; transmissible spongiform encephalopathies
+101436|not|edema ;; pleural effusion
+101448|not|narrow, narrow, narrow, narrow ;; broad, broad, narrow, narrow
+101459|alt|Hamilton rule ;; Hamilton's inequality
+101459|not|kin selection ;; Haldane's rule
+101468|alt|parasites and saprobes ;; parasites and saprophytes ;; saprotrophs and parasites
+101468|not|parasites and mutualists ;; autotrophs and heterotrophs
+101469|alt|all ;; all four ;; I, II, III, IV
+101469|not|I, II, III ;; II, III, IV
+101481|alt|1, 3, 4 ;; I, III, IV
+101481|not|I, II, III, IV ;; I, III
+101487|not|Krebs cycle ;; Calvin cycle
+101500|alt|orthologs ;; orthologues
+101500|not|paralogs ;; analogous genes
+101524|alt|all ;; all four ;; I, II, III, IV
+101524|not|I and III ;; II, III, IV
+101532|alt|CH3COOH
+101532|not|lactic acid ;; formic acid
+101539|alt|N2 + 3H2 -> 2NH3 ;; N2 to NH3
+101539|not|N2 + O2 -> 2NO
+101540|not|nitrification ;; denitrification
+101543|alt|Lamarck ;; Jean Baptiste Lamarck
+101543|not|Charles Darwin ;; Alfred Wallace
+101586|alt|S. Typhi ;; Salmonella enterica serovar Typhi ;; Salmonella enterica
+101586|not|Salmonella typhimurium ;; Vibrio cholerae
+101594|alt|all ;; all three ;; I, II, III
+101594|not|I and II ;; II and III
+101614|not|ghrelin ;; insulin
+101615|alt|all ;; all three ;; I, II, III
+101615|not|I and III ;; II
+101627|alt|Lyell ;; Sir Charles Lyell
+101627|not|James Hutton ;; Georges Cuvier
+101640|alt|Eukaryota ;; Eucarya
+101640|not|Bacteria ;; Archaea
+101655|alt|plasmodesma
+101655|not|gap junctions
+101668|alt|allopatric ;; geographic isolation ;; allopatry
+101668|not|sympatric speciation ;; parapatric speciation
+101677|alt|sympatric ;; sympatry
+101677|not|allopatric speciation ;; parapatric speciation
+101690|alt|archaebacteria ;; archaeans
+101690|not|eubacteria ;; bacteria
+101705|alt|centriole
+101705|not|kinetochore ;; ribosomes
+101718|alt|lysosomes
+101718|not|peroxisome ;; Golgi apparatus
+101727|alt|analogous structures ;; analogy
+101727|not|homologous ;; vestigial
+101740|alt|methyl ;; CH3 ;; methyl group
+101740|not|hydroxyl group ;; amino group
+101755|not|cell plate ;; metaphase plate
+101767|alt|flagella
+101767|not|cilia ;; pili
+101776|alt|6.25 ;; 1/16 ;; 0.0625
+101776|not|25% ;; 12.5%
+101789|not|cytosine ;; cytidine monophosphate
+101804|alt|tricuspid ;; right AV valve
+101804|not|pulmonary valve ;; mitral valve
+101817|alt|pilus ;; fimbriae ;; pili
+101817|not|flagella ;; cilia
+101826|alt|sagittal
+101826|not|coronal suture ;; lambdoid suture
+101827|alt|costal cartilages ;; hyaline cartilage
+101827|not|ligaments ;; tendons
+101829|not|keratin
+101830|alt|sebaceous gland ;; oil glands ;; sebaceous
+101830|not|sweat glands ;; apocrine glands
+101831|alt|fascicle ;; fasciculi
+101831|not|myofibrils ;; sarcomeres
+101833|alt|connectin
+101833|not|nebulin ;; dystrophin
+101834|not|cerebellum ;; brainstem
+101835|alt|SCN ;; suprachiasmatic
+101835|not|pineal gland ;; supraoptic nucleus
+101836|alt|integumentary ;; integument
+101836|not|lymphatic system ;; muscular system
+101837|alt|plexuses ;; nerve plexus ;; plexi
+101837|not|ganglion ;; ganglia
+101838|alt|nodes of Ranvier ;; neurofibral nodes
+101838|not|axon hillock ;; synapse
+101839|alt|endochondral ;; cartilage bones
+101839|not|intramembranous bones ;; membrane bones
+101840|alt|vertebral body ;; centra
+101840|not|vertebral arch ;; spinous process
+101841|alt|condyloid joint ;; ellipsoid joint ;; ellipsoidal joint
+101841|not|saddle joint ;; hinge joint
+101842|alt|granulocytes and agranulocytes ;; agranular and granular ;; agranulocytes and granulocytes
+101842|not|lymphocytes and monocytes ;; phagocytes and lymphocytes
+101843|alt|oval fossa ;; fossa ovale
+101843|not|ductus arteriosus ;; ligamentum arteriosum
+101844|alt|Purkinje ;; Purkinje fibres ;; Purkinje network
+101844|not|AV node ;; SA node
+101845|alt|intima, media, adventitia ;; tunica interna, tunica media, tunica externa ;; intima media adventitia
+101845|not|tunica adventitia, tunica media, tunica intima ;; adventitia, media, intima
+101846|alt|basilar
+101846|not|carotid artery ;; vertebral artery
+101847|alt|popliteal artery ;; popliteal pulse
+101847|not|femoral ;; dorsalis pedis
+101848|alt|lower esophageal sphincter ;; LES ;; gastroesophageal sphincter
+101848|not|pyloric sphincter ;; upper esophageal sphincter
+101849|not|cortisol ;; epinephrine
+101850|alt|human chorionic gonadotropin ;; HCG ;; chorionic gonadotropin
+101850|not|LH ;; progesterone
+101906|alt|biotin ;; B7
+101906|not|vitamin B6 ;; vitamin B12
+101919|alt|Salk
+101919|not|Edward Jenner ;; Louis Pasteur
+101920|not|norovirus ;; adenovirus
+101930|alt|telomeres
+101930|not|centromere ;; telomerase
+101943|alt|nerve impulse ;; action potentials
+101943|not|resting potential ;; graded potential
+101944|alt|cisternae ;; cistern
+101944|not|vesicle ;; thylakoid
+101957|alt|CaCO3
+101957|not|calcium phosphate ;; calcium sulfate
+101970|alt|T.H. Huxley ;; Thomas Henry Huxley ;; Huxley
+101970|not|Alfred Russel Wallace ;; Ernst Haeckel
+101977|alt|autotrophism
+101977|not|heterotrophy ;; photosynthesis
+101978|alt|15 ;; chr 15 ;; 15q21
+101978|not|chromosome 5 ;; chromosome 17
+101990|alt|Hermann Muller ;; H. J. Muller ;; Muller
+101990|not|Thomas Hunt Morgan ;; George Beadle
+101991|alt|adrenal gland ;; adrenals ;; adrenal
+101991|not|pituitary gland ;; thyroid gland
+102001|alt|genetic drift ;; random genetic drift ;; drift
+102001|not|gene flow ;; natural selection
+102015|alt|BSE
+102015|not|Creutzfeldt-Jakob disease ;; scrapie
+102016|alt|cetaceans
+102016|not|Pinnipedia ;; Sirenia
+102030|alt|endosymbiotic theory ;; endosymbiotic hypothesis ;; endosymbiont theory
+102030|not|Gaia hypothesis ;; panspermia
+102036|alt|amphiphilic
+102036|not|hydrophilic ;; hydrophobic
+102068|alt|cardiac arrhythmia ;; dysrhythmia ;; arrhythmias
+102068|not|tachycardia ;; bradycardia
+102075|alt|DNA pol I ;; DNA polymerase 1 ;; pol I
+102075|not|DNA polymerase III ;; DNA ligase
+102076|alt|DNA, DNA, DNA ;; all DNA
+102076|not|RNA, DNA, DNA ;; DNA, DNA, RNA
+102084|alt|2, 3 ;; reabsorption and secretion ;; secretion and reabsorption
+102084|not|1, 2, 3 ;; 1 and 2
+102085|alt|all ;; all of them ;; 1, 2, and 3
+102085|not|1, 2 ;; 2, 3
+102095|alt|Claisen
+102095|not|aldol condensation ;; Fischer esterification
+102096|alt|malonyl-CoA ;; malonyl coenzyme A
+102096|not|acetyl-CoA ;; palmitate
+102105|alt|phytoalexin
+102105|not|tannins ;; defensins
+102106|alt|terpene ;; terpenoids
+102106|not|alkaloids ;; phenolics
+102117|alt|Bacteria and Archaea ;; archaea and bacteria
+102117|not|bacteria and eukarya ;; archaea and eukarya
+102118|alt|cocci, bacilli, spirilla, vibrio ;; coccus, bacillus, spirochete, vibrio
+102131|alt|haemophilia ;; color blindness ;; Duchenne muscular dystrophy
+102131|not|sickle cell anemia ;; cystic fibrosis
+102145|alt|mRNA, tRNA, rRNA ;; messenger RNA, transfer RNA, ribosomal RNA ;; tRNA, rRNA, mRNA
+102145|not|mRNA, tRNA, DNA
+102185|alt|pyruvic acid ;; pyruvic acid ion
+102185|not|lactate ;; acetyl CoA
+102197|alt|2 and 4 ;; 2, 4
+102214|alt|APC
+102217|alt|auxin ;; indole-3-acetic acid ;; indoleacetic acid
+102218|rm||Both 4 ATP and 2 pyruvates are not products of the citric acid cycle (it nets 2 ATP per glucose and consumes acetyl CoA, not pyruvate), so two choices fit
+102227|alt|insulin and glucagon ;; insulin, glucagon
+102233|not|autotrophs
+102236|alt|Broca's ;; Brocas area
+102241|alt|p53 ;; TP53 ;; tumor protein 53
+102246|alt|floral meristem identity genes
+102255|alt|B lymphocyte ;; B-cell
+102255|not|T cell ;; plasma cell
+102258|alt|Cori cycle ;; lactic acid cycle
+102310|alt|ulnar
+102338|alt|0.015625 ;; (1/4)^3
+102338|not|1/8 ;; 1/16
+102351|alt|cri du chat ;; cri-du-chat syndrome
+102364|alt|remora ;; suckerfish
+102377|alt|meticillin
+102377|not|penicillin ;; vancomycin
+102386|alt|met
+102400|alt|Fugate family ;; the Fugates ;; Fugates
+102453|alt|Koch
+102472|not|parthenogenesis
+102481|alt|contractile vacuole
+102500|q|["Michael Nirenberg","Marshall Nirenberg"]|The researcher was Marshall Nirenberg
+102501|alt|aminoacyl-tRNA synthetase ;; aminoacyl tRNA synthetase ;; tRNA synthetase
+102528|alt|Lohmann
+102541|alt|ddNTPs ;; dideoxynucleotide ;; dideoxy nucleotides
+102542|alt|Maxam-Gilbert sequencing ;; Maxam Gilbert
+102542|not|Sanger method
+102549|alt|indole-3-acetic acid ;; indoleacetic acid
+102573|rm||Both leukotrienes and prostaglandins are inflammatory mediators made from arachidonic acid, so two choices fit
+102585|alt|small interfering RNA ;; siRNA ;; siRNAs
+102585|not|microRNA ;; miRNA
+102586|alt|1
+102652|q|["exits the cell cycle into G1","exits the cell cycle into G0"]|Cells leaving the cycle at the restriction point enter G0, not G1
+102652|alt|R point ;; restriction checkpoint
+102678|alt|2, 3
+102689|alt|thiamin ;; vitamin B1 ;; thiamine pyrophosphate
+102699|alt|ibis
+102717|alt|CoA
+102717|not|acetyl CoA
+102737|alt|1) right, 2) Bohr effect, 3) H+ ;; right, Bohr effect, protons
+102766|alt|Sanger sequencing ;; chain termination method ;; dideoxy method
+102766|not|Maxam-Gilbert method
+102785|alt|brassinosteroid
+102794|alt|norepinephrine and acetylcholine ;; ACh and noradrenaline
+102795|not|acetylcholine ;; GABA
+102811|alt|acetyl-CoA ;; acetyl coenzyme A
+102823|alt|caspase
+102824|alt|Herpesviridae ;; herpesviruses
+102834|rm||Many more B vitamins are parts of coenzymes (B1, B6, B7, B9, B12), so no single set of three answers it
+102836|q|["nervous regulation of the heart","nervous regulation of breathing"]|All four choices describe respiratory control, not the heart
+102856|alt|1, 3
+102866|alt|hexokinase IV
+102866|not|hexokinase
+102868|alt|bicarbonate and phosphate
+102881|alt|rainforest ;; tropical rain forest
+102894|alt|keystone
+102902|alt|vitamin B2 ;; B2
+102935|alt|microRNA ;; microRNAs ;; micro RNA
+102935|not|siRNA
+102950|alt|flagellum
+102964|alt|lactate and ethanol ;; lactic acid and alcohol ;; ethanol and lactate
+102985|a|Golgi Apparatus|ALSO ACCEPTED "Bodies" alone is not an answer; it should read "Golgi bodies"
+102985|alt|Golgi ;; Golgi body ;; Golgi complex
+102986|alt|cisternal progression model ;; cisternal maturation
+102999|alt|axial, appendicular ;; axial skeleton and appendicular skeleton
+103014|alt|acetyl coenzyme A ;; acetyl-CoA
+103028|alt|tetrad
+103031|alt|Graves disease
+103040|alt|2
+103050|a|1, 2 and 3|A bird's wing is a modified tetrapod forelimb, homologous to a bat's wing (only analogous in function)
+103058|not|symplesiomorphy
+103067|alt|2, 4
+103068|alt|3, 4
+103070|alt|1, 2, 3 ;; 1,2,3
+103086|alt|2.5 and 1.5 ;; 2.5, 1.5
+103086|not|3 and 2 ;; 2 and 1
+103087|not|repressor
+103096|alt|AVP ;; arginine vasopressin
+103105|alt|ecdysozoans
+103107|alt|Casparian band
+103137|alt|immunoblot ;; western blotting
+103138|alt|PTM ;; post translational modifications
+103146|alt|cyclic electron transport ;; cyclic photophosphorylation
+103156|alt|crista
+103174|alt|2, 3, 4 ;; 2, 3 and 4
+103183|alt|saprotrophy ;; saprophytic nutrition ;; saprobic nutrition
+103195|alt|TLRs ;; toll like receptors ;; TLR
+103203|alt|2, 3
+103210|alt|KI
+103220|alt|signal sequence ;; leader sequence ;; leader peptide
+103229|alt|1, 2, 4
+103230|alt|GBS ;; Guillain-Barre ;; Guillain-Barré syndrome
+103231|alt|Reye syndrome ;; Reye's
+103248|alt|1, 3, 4
+103264|alt|2, 4
+103265|alt|coenzyme Q ;; CoQ ;; ubiquinone Q10
+103265|not|cytochrome c ;; NADH
+103272|alt|colon ;; large bowel
+103279|alt|aminoacyl tRNA synthetase ;; tRNA synthetase
+103281|alt|gnathostomata ;; gnathostome
+103289|alt|McClintock
+103293|not|uric acid, urea, ammonia
+103305|alt|nucleoli
+103309|alt|macrophage
+103320|alt|alpha-glucose ;; α-glucose ;; alpha D-glucose
+103320|not|beta glucose
+103321|alt|hydroxyl group ;; OH group
+103324|alt|C, T, U ;; thymine, cytosine, uracil ;; cytosine, thymine, and uracil
+103324|not|adenine, guanine
+103325|alt|G3P ;; glyceraldehyde 3-phosphate ;; PGAL
+103326|alt|aquaporin ;; water channels
+103329|alt|Paleozoic
+103332|alt|gated ion channels ;; gated channels ;; ion channel
+103333|alt|ligase
+103336|alt|cell biology
+103337|alt|Phaeophyceae ;; phaeophytes
+103318|q|["(All Bio questions) ",""]|Stray tag at the start of the question
+103296|rm||Estradiol and estrogen are both correct choices (estradiol is the estrogen that peaks before the LH surge)
+103340|alt|triose phosphate isomerase ;; TPI ;; triosephosphate isomerase
+103341|alt|inflorescence
+103342|alt|ATP synthetase ;; F1F0 ATP synthase
+103344|alt|obligate anaerobe ;; strict anaerobes
+103344|not|facultative anaerobes
+103352|alt|intron
+103355|q|["under the direction of RNA","under the direction of DNA"]|Transcription makes RNA from a DNA template; RNA-directed synthesis is replication
+103356|alt|myelination ;; myelin
+103358|alt|innate immune system
+103360|alt|neutrophil
+103362|rm||Key names receptors (Toll-like receptors) but the question asks for cells; macrophages and dendritic cells both fit
+103364|alt|interferon
+103366|alt|mast cell
+103368|alt|NK cells ;; natural killer ;; NK
+103368|not|cytotoxic T cells ;; T cells
+103369|alt|SVC
+103374|alt|SA node ;; sinus node ;; pacemaker
+103376|alt|murmur
+103378|alt|polymerase chain reaction
+103382|alt|temperate phage ;; temperate bacteriophages
+103385|alt|virulent phages ;; virulent bacteriophage
+103386|alt|Hardy-Weinberg ;; Hardy-Weinberg principle ;; Hardy Weinberg
+103388|alt|peptide bond ;; covalent peptide bonds
+103389|alt|Wiskott Aldrich
+103390|a|Sucrose|Key is misspelled as the plural "Sucroses"
+103390|alt|table sugar ;; cane sugar
+103392|alt|lysosome
+103394|alt|A, P, E ;; A site, P site, E site
+103396|alt|pluripotent stem cells ;; pluripotent stem cell
+103397|alt|retroviruses ;; retroviridae
+103398|alt|point mutation
+103400|alt|missense mutation ;; missense
+103403|alt|pyrogen
+103408|not|gibberellins
+103410|alt|BMR
+103416|alt|antidiuretic hormone ;; vasopressin
+103419|alt|catabolism ;; catabolic
+103420|alt|resolution
+103423|alt|nucleoid region
+103424|alt|monosaccharide ;; simple sugars
+103425|alt|adenosine triphosphate
+103427|alt|glycosidic bond
+103430|alt|muscle and liver ;; liver and muscle cells ;; muscle and liver cells
+103432|alt|chromosome
+103437|alt|allosteric regulatory site
+103438|alt|ER ;; endoplasmic reticulum
+103440|alt|substrate ;; substrate concentration
+103441|alt|free and bound ;; free ribosomes and bound ribosomes
+103442|alt|glycerol and fatty acids
+103443|alt|cofactor
+103445|alt|lipids
+103446|alt|35-40 ;; 35 to 40
+103448|alt|Overton ;; Ernest Overton
+103453|alt|thylakoid ;; thylakoid membranes ;; thylakoids
+103454|alt|sandwich model
+103458|a|INNER MITOCHONDRIAL MEMBRANE|ALSO ACCEPTED "mitochondrial matrix" is wrong; the electron transport chain and ATP synthase sit in the inner membrane
+103458|alt|inner membrane ;; cristae
+103460|alt|co-transport
+103461|alt|O2
+103463|alt|alpha helix ;; α-helices ;; α helix
+103464|alt|feedback inhibition ;; negative feedback
+103466|alt|exterior ;; extracellular side ;; outer side
+103467|alt|CO2, H2O, ATP ;; carbon dioxide, water and ATP
+103468|alt|rubisco ;; ribulose bisphosphate carboxylase ;; RuBP carboxylase
+103469|alt|carbohydrates ;; sugar
+103474|alt|glyceraldehyde-3-phosphate ;; PGAL
+103476|alt|NAD ;; NAD+
+103478|alt|gap junction
+103482|q|["How many chromosomes do gametes contain?","How many chromosomes do human gametes contain?"]|Gamete chromosome number depends on the species; 23 is the human number
+103483|alt|inheritance
+103486|alt|gene
+103487|alt|receptor tyrosine kinases ;; RTKs ;; tyrosine kinase
+103489|alt|asexual reproduction
+103492|alt|clones
+103493|alt|signal transduction pathways ;; signal transduction
+103499|alt|signal
+103500|alt|maturation promoting factor ;; M-phase promoting factor ;; mitosis promoting factor
+103505|alt|ligand-gated channels ;; ligand gated ion channels
+103508|alt|pea plants ;; peas
+103510|alt|phages ;; bacteriophage ;; phage
+103511|alt|monohybrid cross
+103513|alt|sugar-phosphate ;; deoxyribose and phosphate
+103515|alt|sex-linked
+103516|alt|Wilkins
+103518|alt|recombination
+103519|alt|right-handed ;; to the right ;; clockwise
+103521|alt|genetic linkage map ;; gene map
+103522|alt|hydrogen bond ;; H bonds
+103523|alt|gametes ;; gamete formation
+103524|alt|genetic linkage map
+103524|not|cytological map
+103530|alt|X-linked genes ;; sex-linked genes
+103531|alt|DNA polymerase
+103532|alt|independent assortment
+103533|alt|DMD ;; Duchenne ;; Duchenne's muscular dystrophy
+103534|alt|ligase
+103537|alt|DNA helicase
+103539|alt|4
+103540|alt|nucleosome
+103542|alt|proteins
+103544|alt|George Beadle and Edward Tatum ;; Beadle, Tatum
+103545|alt|capsid
+103546|alt|ribosome
+103547|alt|mature mRNA
+103549|alt|differentiation
+103550|alt|triplet ;; nucleotide triplets
+103551|alt|virulent phage
+103552|alt|any step ;; every step ;; all steps
+103553|alt|1
+103556|alt|codon
+103558|alt|initiation factors ;; translation initiation factors
+103560|alt|RT
+103561|alt|proto-oncogenes and tumor suppressor genes
+103562|alt|RNA polymerase
+103565|alt|initiation complex
+103568|alt|phenotypic plasticity
+103573|alt|polyribosome ;; polysome
+103575|alt|Meselson, Stahl ;; Matthew Meselson and Franklin Stahl
+103576|alt|roots, stems, leaves
+103577|alt|silent
+103578|alt|RNA and protein ;; protein and 7SL RNA
+103579|alt|photosynthate
+103582|alt|TP53 ;; tumor protein 53
+103584|alt|selective breeding
+103585|alt|adventitious roots
+103586|alt|all ;; all of the above
+103587|alt|allopatric
+103589|alt|root hair
+103592|alt|breathing roots
+103593|alt|mycelium
+103596|alt|crab and shrimp ;; shrimp, crab
+103603|alt|runner ;; runners ;; stolons
+103606|alt|dermal, ground, vascular ;; dermal tissue, vascular tissue, ground tissue
+103609|alt|trichomes
+103623|alt|G1 phase ;; G1 checkpoint
+103626|alt|Limulus ;; horseshoe crabs
+103629|alt|pedipalps
+103653|alt|aquaporins
+103655|alt|pyruvate oxidation ;; link reaction ;; oxidative decarboxylation
+103662|alt|PEPC ;; phosphoenolpyruvate carboxylase
+103663|alt|phosphatase ;; protein phosphatases
+103664|alt|Ca2+ ;; calcium ions ;; Ca
+103666|alt|C and U ;; locus C, locus U
+103669|alt|segregation ;; Mendel's law of segregation ;; Mendel's first law
+103669|not|law of independent assortment
+103670|alt|Tay Sachs ;; Tay-Sachs
+103670|not|Gaucher disease
+103672|alt|sporangium
+103672|not|gametangia
+103673|alt|liverworts, hornworts, mosses ;; mosses, liverworts, and hornworts
+103676|alt|G1 phase ;; gap 1
+103676|not|G2 ;; S phase
+103678|alt|vessel elements and tracheids
+103678|not|sieve tube members and companion cells
+103681|alt|upper epidermis, palisade, spongy, lower epidermis
+103681|not|upper epidermis, spongy mesophyll, palisade mesophyll, lower epidermis
+103683|alt|brassinosteroid ;; BRs
+103683|not|auxins ;; cytokinins
+103684|alt|ABA ;; abscisin
+103686|alt|cortex, medulla, papilla, calyx
+103686|not|renal cortex, renal medulla, calyx, papilla
+103689|alt|alpha-ketoglutarate ;; alpha ketoglutarate ;; 2-oxoglutarate
+103689|not|succinate ;; oxaloacetate
+103690|alt|Cambrian ;; Cambrian radiation
+103691|not|nonvascular plants, angiosperms, gymnosperms
+103696|alt|jean baptiste lamarck
+103696|not|Charles Darwin
+103703|alt|operant and classical
+103704|alt|parasympathetic division ;; parasympathetic system
+103704|not|sympathetic nervous system
+103706|alt|1 ;; one egg
+103706|not|4 ;; two
+103708|alt|phloem and xylem
+103712|not|prometaphase ;; anaphase
+103714|q|["What biome covers","What land biome covers"]|oceans cover more of the earth than taiga, so the question must ask for a land biome
+103714|alt|boreal forest ;; coniferous forest
+103714|not|tundra ;; tropical rainforest
+103719|not|Guillain-Barre syndrome
+103721|alt|2n=46 ;; forty-six
+103721|not|23 ;; 92
+103723|alt|shoot system ;; shoots
+103723|not|root ;; roots
+103724|rm||shark and platypus are both vertebrates, so two choices are correct
+103726|alt|phage ;; bacteriophages
+103728|not|bone marrow ;; spleen
+103730|alt|ethyl alcohol ;; EtOH ;; C2H5OH
+103730|not|methanol ;; isopropanol
+103733|alt|archaebacteria
+103733|not|Bacteria ;; Eukarya
+103734|q|["two pollen grains fertilize one ovule","two sperm cells fertilize one ovule"]|double fertilization is two sperm fertilizing one ovule, not two pollen grains
+103739|alt|1, 3 ;; 1,3 ;; statements 1 and 3
+103739|not|1 and 2 ;; 3 and 4
+103740|alt|Klinefelter's syndrome ;; Klinefelter
+103740|not|Turner syndrome ;; Down syndrome
+103749|alt|quorum-sensing
+103751|alt|8.6 x 10^6 ;; 8,600,000 ;; 8.6e6
+103751|not|8.6 billion ;; 860,000
+103753|alt|hydrogen cyanide ;; HCN
+103754|alt|DNA topoisomerase ;; topoisomerases
+103754|not|helicase ;; DNA ligase
+103756|alt|endotoxin
+103756|not|exotoxins
+103758|alt|temperate ;; a temperate phage
+103758|not|virulent phage ;; lytic phage
+103760|alt|N-formylmethionine ;; fMet ;; formyl methionine
+103761|not|ghrelin ;; insulin
+103763|alt|oxaloacetic acid
+103763|not|citrate ;; malate
+103764|alt|1, 2 ;; 1 & 2 ;; statements 1 and 2
+103764|not|2 and 3 ;; 3
+103769|alt|operant conditioning ;; instrumental conditioning ;; trial and error learning
+103769|not|classical conditioning ;; habituation
+103770|alt|1, 4 ;; statements 1 and 4
+103770|not|3 and 4 ;; 1, 2, and 4
+103771|alt|Cnidaria ;; cnidarian
+103771|not|Porifera ;; Ctenophora
+103774|q|["project into a gel called the cupula","project into a gel called the otolithic membrane"]|the cupula belongs to the semicircular canals; utricle and saccule hairs project into the otolithic membrane
+103775|alt|2, 1, 3 ;; 2 1 3 ;; dsDNA, ssRNA, dsRNA
+103775|not|1, 2, 3 ;; 3, 1, 2
+103777|not|Naegleria ;; Acanthamoeba
+103778|alt|IP3 and DAG ;; inositol trisphosphate and diacylglycerol ;; diacylglycerol and IP3
+103778|not|cAMP and cGMP
+103779|alt|sildenafil
+103781|alt|aluminum and pH ;; 1, 3 ;; aluminum content and soil pH
+103781|not|3 only ;; 2 and 4
+103783|alt|chondroblasts
+103783|not|osteocytes ;; fibroblasts
+103784|alt|murmur ;; heart murmurs
+103785|a|4, 2, 3, 1 (SINOATRIAL NODE, ATRIOVENTRICULAR NODE, PURKINJE FIBERS, HEART APEX)|Purkinje fibers carry the signal to the apex, so they come before the apex
+103785|alt|SA node, AV node, Purkinje fibers, heart apex ;; 4 2 3 1
+103785|not|4, 2, 1, 3 ;; 2, 4, 3, 1
+103787|alt|opsonisation
+103787|not|phagocytosis ;; agglutination
+103790|alt|guard cell
+103792|alt|casparian strips ;; casparian band
+103793|rm||guttation (misspelled in choice W) is also correct, so two choices are right
+103794|alt|auxin
+103794|not|cytokinins ;; gibberellins
+103796|not|amnion ;; allantois
+103798|not|gigantism ;; dwarfism
+103799|alt|catecholamine
+103801|alt|chelicerata ;; chelicerates
+103801|not|Crustacea ;; Myriapoda
+103802|alt|septum
+103803|alt|Glomeromycota ;; glomeromycete
+103803|not|Zygomycota ;; Ascomycota
+103804|alt|coronaviruses ;; Coronaviridae ;; SARS-CoV
+103804|not|retrovirus ;; influenza virus
+103805|alt|2 and 3 ;; 2, 3 ;; II and III
+103805|not|I, II ;; III, IV
+103811|alt|double reciprocal plot ;; Lineweaver Burk plot ;; Lineweaver-Burk
+103811|not|Eadie-Hofstee plot ;; Michaelis-Menten plot
+103817|q|["genus Canus","genus Canis"]|the genus is spelled Canis
+103817|alt|all three ;; 1, 2, 3 ;; I II III
+103817|not|I and III
+103822|alt|petal, petal, stamen, stamen ;; petals, petals, stamens, stamens
+103822|not|sepal, petal, stamen, carpel ;; stamen-stamen-carpel-carpel
+103828|q|["four substances","three substances"]|only three substances are listed
+103828|alt|2, 3 ;; 2 and 3 ;; II and III
+103828|not|I, II ;; I, III
+103829|not|zygote, blastula, morula, gastrula
+103831|not|Cambrian ;; Ordovician
+103834|not|Devonian ;; Permian
+103840|not|amnion ;; yolk sac
+103842|alt|CJD ;; Creutzfeldt Jakob disease ;; Creutzfeldt-Jakob
+103842|not|kuru ;; fatal familial insomnia
+103843|not|kuru ;; chronic wasting disease
+103848|alt|Spemann-Mangold organizer ;; Spemann's organizer ;; dorsal lip
+103848|not|Nieuwkoop center ;; blastocoel
+103849|alt|meroblastic cleavage ;; partial cleavage
+103849|not|holoblastic
+103855|alt|paralogs ;; paralogous ;; paralogues
+103855|not|orthologous genes ;; analogous genes
+103863|alt|T4 ;; thyroxin ;; tetraiodothyronine
+103869|alt|palaeoanthropology
+103869|not|anthropology ;; archaeology
+103871|alt|lateral gene transfer ;; HGT
+103871|not|vertical gene transfer
+103873|alt|trichome
+103873|not|root hairs
+103875|alt|Wiskott-Aldrich ;; WAS ;; Wiskott Aldrich syndrome
+103875|not|severe combined immunodeficiency ;; DiGeorge syndrome
+103900|alt|odorant ;; odor molecules
+103900|not|tastants ;; pheromones
+103911|alt|ocellus
+103911|not|ommatidia ;; photoreceptors
+103912|alt|ommatidium
+103912|not|ocelli ;; rods
+103923|alt|visual purple
+103923|not|iodopsin ;; photopsin
+103924|alt|bipolar neurons ;; bipolar
+103924|not|ganglion cells ;; horizontal cells
+103926|alt|venule
+103926|not|capillaries ;; arterioles
+103927|alt|pinniped ;; pinnipedia
+103927|not|cetaceans ;; sirenians
+103930|alt|skeletal
+103930|not|smooth muscle ;; cardiac muscle
+103931|alt|tailbone, jawbone, collarbone ;; tail bone, jaw, collar bone
+103934|alt|drift
+103934|not|gene flow ;; natural selection
+103935|alt|antigen
+103935|not|antibodies ;; pathogens
+103938|alt|thick filaments ;; myosin filaments
+103938|not|tropomyosin ;; troponin
+103939|alt|animalia, chordata, mammalia, primates, hominidae, homo, homo sapiens
+103942|alt|vacuolar membrane
+103942|not|plasma membrane
+103943|alt|Cori ;; the Cori cycle
+103943|not|Krebs cycle ;; Calvin cycle
+103946|alt|C1 ;; first cervical vertebra
+103946|not|axis ;; C2
+103947|not|jejunum ;; ileum
+103950|alt|glia ;; neuroglia ;; glial cell
+103950|not|neurons
+103951|alt|alveolus
+103951|not|bronchi ;; lungs
+103977|alt|atrioventricular ;; AVN
+103977|not|sinoatrial node ;; SA node
+103978|not|Cnidaria ;; Ctenophora
+103979|alt|chaperone ;; chaperones ;; molecular chaperone
+103981|alt|ethene
+103984|alt|ten ;; 10 G3P
+103984|not|5 ;; 6
+103985|not|Krebs cycle ;; electron transport chain
+103989|alt|malate
+103989|not|oxaloacetate ;; citrate
+103991|not|acetic acid ;; citric acid
+103992|not|urea ;; ammonia
+103996|alt|2, 4 ;; statements 2 and 4
+103996|not|1 and 3 ;; 2 only
+104001|alt|histone H1 ;; H1 histone
+104003|alt|pulvinus
+104004|alt|red light ;; red and far-red
+104004|not|blue ;; green
+104007|alt|high-density lipoprotein ;; high density lipoprotein ;; HDLs
+104007|not|LDL ;; VLDL
+104009|not|cholecystokinin ;; gastrin
+104011|alt|erythrocytes ;; RBCs ;; red blood cell
+104011|not|white blood cells
+104022|alt|apical ;; apical side ;; apical face
+104022|not|basal surface ;; basolateral surface
+104024|not|conduction ;; radiation
+104026|alt|aestivation ;; estivate
+104026|not|hibernation
+104028|alt|gastric gland
+104028|not|salivary glands ;; intestinal glands
+104031|alt|interventricular septum
+104031|not|valve ;; atrium
+104032|not|red blood cells ;; serum
+104034|alt|systemic and pulmonary ;; pulmonary circuit and systemic circuit
+104034|not|pulmonary and coronary
+104036|alt|Toll receptor ;; Toll protein
+104037|alt|hemocyte ;; haemocytes
+104037|not|lymphocytes
+104040|alt|toll-like receptor ;; toll like receptors ;; TLRs
+104040|not|MHC ;; antibodies
+104042|alt|immunoglobulin G ;; IgG antibody
+104042|not|IgA ;; IgM
+104044|alt|surfactant ;; pulmonary surfactant
+104044|not|mucus ;; lipoproteins
+104045|alt|haemocyanin ;; hemocyanins
+104045|not|hemoglobin ;; myoglobin
+104046|not|hemoglobin ;; cytochrome
+104047|alt|pyrogen ;; endogenous pyrogens
+104047|not|histamines ;; antipyretics
+104048|alt|secondary immune response ;; memory
+104048|not|primary immune response ;; innate immunity
+104049|q|["Questions Bacteria","Bacteria"]|stray word "Questions" at the start of the question
+104049|alt|sulfate ;; SO4 2- ;; sulphate
+104049|not|oxygen ;; nitrate
+104050|alt|TCA cycle ;; Krebs
+104050|not|Calvin cycle ;; urea cycle
+104052|alt|ISH ;; in-situ hybridization
+104052|not|Northern blot ;; immunohistochemistry
+104030|q|["two of the five major types","five major types"]|the key lists all five types, so the question must ask for the five
+104053|alt|nitrocellulose membrane ;; nitrocellulose paper
+104053|not|cellulose
+104054|alt|unequal crossing over ;; unequal crossover ;; nonreciprocal crossing over
+104054|not|reciprocal crossover
+104055|alt|Turner's syndrome ;; Turner ;; XO syndrome
+104055|not|Klinefelter syndrome ;; Down syndrome
+104058|alt|Graves disease
+104058|not|Hashimoto's thyroiditis ;; Addison's disease
+104059|alt|calcitriol ;; active vitamin D
+104059|not|vitamin K ;; vitamin A
+104060|alt|PEP ;; phosphoenolpyruvate
+104060|not|oxaloacetate ;; malate
+104062|alt|parasitic ;; parasitic relationship
+104062|not|mutualism ;; commensalism
+104063|alt|ascorbic acid ;; ascorbate
+104063|not|vitamin D ;; vitamin K
+104064|not|kinetin ;; auxin
+104065|alt|ABA ;; abscisin
+104065|not|gibberellin ;; ethylene
+104066|alt|dinoflagellate
+104066|not|diatoms ;; cyanobacteria
+104067|alt|chrysolaminarin ;; chrysolaminaran
+104067|not|starch ;; glycogen
+104068|alt|saccule and utricle ;; utricle, saccule
+104068|not|semicircular canals and cochlea
+104069|alt|GPCR ;; GPCRs ;; G protein-coupled receptors
+104069|not|ligand-gated ion channels ;; receptor tyrosine kinases
+104070|alt|phosphocreatine and glycogen ;; creatine phosphate, glycogen
+104071|alt|oligodendrocyte ;; oligodendroglia
+104071|not|Schwann cells ;; astrocytes
+104077|alt|HA and NA ;; neuraminidase and hemagglutinin ;; H and N
+104079|alt|circle ;; closed circle
+104079|not|linear ;; helical
+104080|a|ONCOVIRUS|the word is oncovirus, not oncavirus
+104080|alt|oncogenic virus ;; tumor virus
+104080|not|retrovirus ;; bacteriophage
+104081|alt|missense mutation ;; missense ;; nonsynonymous mutations
+104081|not|nonsense mutations ;; silent mutations
+104083|not|sexual selection ;; polymorphism
+104085|alt|CF
+104085|not|sickle cell anemia ;; Tay-Sachs
+104089|alt|beta sheets ;; beta pleated sheet ;; beta-sheet
+104089|not|alpha helix ;; random coil
+104090|alt|helix ;; helical shape
+104092|alt|maternal determinants ;; cytoplasmic determinant
+104093|alt|DNA fingerprint ;; DNA profile ;; genetic fingerprint
+104093|not|karyotype
+104095|alt|mutations ;; random mutation
+104095|not|natural selection ;; genetic drift
+104099|not|purple ;; blue
+104102|alt|orthologs ;; orthologous ;; orthologues
+104102|not|paralogous genes ;; analogous genes
+104103|alt|bacteria, archaea, eukarya ;; eukarya, archaea, bacteria ;; bacteria, archaea, eukaryota
+104103|not|bacteria, archaea, protists
+104104|not|cellulose ;; chitin
+104107|not|transduction ;; conjugation
+104110|alt|purple ;; blue-purple
+104110|not|red ;; pink
+104111|alt|blue-green bacteria ;; cyanobacterium ;; blue-green algae
+104111|not|green sulfur bacteria ;; purple bacteria
+104113|alt|parasite ;; parasitic
+104115|alt|pathogen
+104115|not|vectors
+104117|not|commensalism ;; parasitism
+104120|not|chitin ;; lignin
+104121|alt|strobilus
+104121|not|sori
+104127|alt|ES complex ;; enzyme substrate complex
+104127|not|enzyme-product complex
+104130|alt|succinic acid
+104130|not|succinyl CoA ;; fumarate
+104131|alt|alpha-ketoglutarate ;; 2-oxoglutarate ;; alpha ketoglutaric acid
+104131|not|isocitrate ;; succinyl CoA
+104132|alt|citrate synthetase
+104132|not|aconitase ;; citrate lyase
+104133|alt|CO2 fixation ;; fixation
+104133|not|reduction ;; regeneration
+104135|alt|programmed cell death
+104135|not|necrosis ;; autolysis
+104137|alt|H+ ;; protons ;; hydrogen ions
+104137|not|Na+ ;; K+
+104140|alt|ecdysis ;; molt
+104140|not|pupation
+104142|alt|nautilus ;; chambered nautilus ;; nautiluses
+104142|not|squid ;; octopus
+104143|alt|water vascular ;; water-vascular system ;; ambulacral system
+104143|not|tube feet
+104145|alt|neural crests ;; the neural crest
+104145|not|notochord ;; vertebral column
+104147|alt|gnathostome ;; gnathostomata
+104147|not|agnathans
+104149|alt|placoderm ;; Placodermi
+104149|not|ostracoderms
+104152|alt|lepidosaur ;; Lepidosauria
+104152|not|archosaurs
+104153|alt|flightless birds ;; cannot fly
+104154|a|XENARTHRA|the order is spelled Xenarthra
+104154|alt|xenarthrans
+104154|not|Pholidota ;; Carnivora
+104157|alt|stolon ;; runners
+104157|not|rhizomes ;; tubers
+104160|not|endodermis ;; cortex
+104163|not|digestion ;; absorption
+104165|a|ABSORPTION|the stage is absorption, singular
+104165|not|digestion ;; elimination
+104167|alt|mithridatization
+104167|not|vaccination
+104170|alt|gall bladder ;; the gallbladder
+104170|not|liver ;; pancreas
+104172|alt|decreases appetite ;; suppresses appetite ;; reduces appetite
+104172|not|increasing appetite
+104175|alt|chicken pox
+104175|not|shingles ;; smallpox
+104177|a|DENSITY-DEPENDENT INHIBITION|spelling: dependent, not dependant
+104177|alt|density dependent inhibition ;; contact inhibition
+104177|not|anchorage dependence ;; apoptosis
+104178|alt|anchorage dependency
+104178|not|density-dependent inhibition ;; contact inhibition
+104179|alt|blue-green ;; bluish green ;; blue green
+104179|not|olive green ;; yellow-orange
+104180|alt|yellow-green ;; olive-green ;; yellowish green
+104180|not|blue-green ;; red
+104181|alt|induced-fit model ;; induced fit model
+104181|not|lock and key ;; allosteric regulation
+104182|alt|proton pumps ;; H+ pump ;; H+-ATPase
+104182|not|sodium-potassium pump ;; calcium pump
+104188|alt|secondary ;; secondary protein structure
+104188|not|primary structure ;; tertiary structure
+104189|alt|tertiary ;; tertiary protein structure
+104189|not|secondary structure ;; quaternary structure
+104191|alt|amyloplasts ;; amyloplast
+104191|not|mitochondria ;; vacuoles
+104192|alt|mesophyll cells ;; mesophyll tissue
+104192|not|epidermis ;; bundle sheath
+104194|alt|46 chromosomes ;; 23 pairs
+104194|not|23 ;; 47
+104195|not|genetics ;; evolution
+104197|alt|diploid ;; 2n
+104197|not|haploid ;; gamete
+104200|alt|acetyl-CoA ;; acetyl coenzyme A
+104200|not|pyruvate ;; citrate
+104202|alt|cofactor
+104202|not|coenzymes ;; prosthetic groups
+104205|alt|activation energy ;; activation energy barrier ;; energy of activation
+104205|not|free energy ;; entropy
+104208|not|diastole
+104209|not|stigma ;; filament
+104211|alt|stramenopiles ;; heterokont ;; stramenopila
+104211|not|alveolates
+104213|alt|vectors ;; disease vector
+104213|not|host ;; reservoir
+104215|not|transformation ;; conjugation
+104218|not|megaspore ;; macrospore
+104219|alt|mixotrophic ;; mixotrophs ;; mixotrophy
+104219|not|photoautotroph ;; heterotroph
+104220|alt|monosomy
+104220|not|haploid ;; trisomic
+104232|alt|brassinosteroid ;; BRs
+104232|not|auxins ;; cytokinins
+104233|alt|all three ;; 1, 2, and 3 ;; all
+104233|not|1 and 2 ;; none of them
+104234|not|glomerulus ;; peritubular capillaries
+104257|alt|46 chromosomes ;; 23 pairs
+104257|not|23 ;; 92
+104272|alt|inverted ;; upside-down ;; inverted and reversed
+104272|not|right side up ;; upright
+104286|rm||nonpolar amino acid count depends on the classification (8, 9 or 10), so there is no single answer
+104299|alt|eight ;; 8 carpals
+104299|not|7 ;; 14
+104300|alt|carpal bones ;; carpal
+104300|not|tarsals ;; metacarpals
+104308|not|kingdom, domain, class, order, genus ;; domain, kingdom, order, class, genus
+104309|alt|archaea and bacteria
+104309|not|bacteria and eukarya ;; archaea and eukarya
+104320|alt|negative feedback inhibition ;; feedback inhibition ;; negative feedback loop
+104320|not|positive feedback ;; competitive inhibition
+104321|alt|protein denaturation
+104321|not|hydrolysis
+104330|not|natural gas ;; ethanol
+104332|alt|signal transduction
+104332|not|reception ;; response
+104333|alt|mutagens
+104333|not|carcinogen ;; teratogen
+104340|alt|polyploid ;; polyploid condition
+104340|not|aneuploidy ;; diploidy
+104341|alt|Down's syndrome
+104341|not|Edwards syndrome ;; Patau syndrome
+104344|alt|independent assortment ;; Mendel's law of independent assortment ;; Mendel's second law
+104344|not|law of segregation ;; law of dominance
+104345|alt|co-dominance
+104345|not|incomplete dominance ;; epistasis
+104346|alt|Hardy-Weinberg ;; Hardy-Weinberg equilibrium ;; Hardy Weinberg law
+104346|not|genetic drift
+104347|alt|fluorescence microscopy
+104347|not|phase-contrast microscopy ;; electron microscopy
+104400|alt|sesamoid bone ;; sesamoid bones
+104400|not|short bone
+104402|alt|3 ;; statement 3 ;; they bud from the ER
+104403|not|Trypanosoma ;; Toxoplasma
+104476|alt|a system ;; systems
+104476|not|organism
+104478|alt|double-helix ;; double helical
+104478|not|alpha helix
+104481|alt|lung ;; the lungs ;; pulmonary circuit
+104481|not|left atrium ;; aorta
+104482|alt|the body ;; systemic circuit ;; systemic circulation
+104482|not|lungs ;; left ventricle
+104483|alt|no nucleus ;; lack of a nucleus ;; lacks a membrane-bound nucleus
+104483|not|lacks ribosomes ;; lacks DNA
+104484|not|holism ;; systems biology
+104486|alt|devil's garden ant ;; Myrmelachista schumanni
+104486|not|fire ants ;; leafcutter ants
+104488|alt|positron emission tomography
+104490|alt|valency
+104490|not|electronegativity ;; oxidation state
+104494|alt|van der Waals forces ;; van der Waals
+104494|not|hydrogen bonds ;; covalent bonds
+104496|alt|polar covalent ;; polar covalent bonds
+104496|not|ionic bond ;; nonpolar covalent bond
+104498|not|cohesion ;; viscosity
+104500|alt|0.24 ;; .24 ;; 0.24 cal
+104500|not|4.18 ;; 0.024
+104501|alt|swimming pool ;; the pool ;; pool
+104501|not|the mug ;; both the same
+104502|not|heat ;; thermal energy
+104503|rm||many hydrophilic plant products fit (paper, wood, cellulose), so there is no single answer
+104504|alt|cellulose ;; cellulose fiber
+104504|not|starch ;; lignin
+104505|not|mechanism ;; creationism
+104506|not|vitalism ;; reductionism
+104507|alt|structural, cis-trans, enantiomers ;; structural isomers, cis-trans isomers, and enantiomers
+104508|alt|enantiomer ;; optical isomers
+104508|not|geometric isomers ;; structural isomers
+104509|alt|hydroxyl, carbonyl, carboxyl, amino, sulfhydryl, phosphate, methyl
+104510|alt|methyl group
+104510|not|hydroxyl ;; carbonyl
+104511|alt|sulfhydryl group ;; thiol ;; sulfhydryl groups
+104511|not|carboxyl ;; amino
+104512|alt|amino acid
+104512|not|carboxyl group ;; nucleotides
+104514|not|adenosine diphosphate ;; adenosine monophosphate
+104515|alt|protein
+104515|not|carbohydrates ;; nucleic acids
+104516|alt|polysaccharide
+104516|not|monosaccharides ;; disaccharides
+104517|alt|condensation reaction and dehydration reaction ;; dehydration reaction and condensation reaction
+104517|not|hydrolysis ;; redox reaction
+104519|not|glycolysis ;; fermentation
+104520|not|sucrose ;; lactose
+104521|alt|plastid ;; amyloplasts
+104521|not|mitochondria ;; vacuoles
+104522|alt|alpha glucose ;; glucose molecules
+104522|not|fructose ;; maltose
+104523|not|amylopectin ;; glycogen
+104524|not|chitin ;; lignin
+104525|alt|cellular fractionation ;; differential centrifugation
+104525|not|cell culture ;; chromatography
+104526|alt|ultracentrifuge ;; centrifuges
+104526|not|microscope ;; spectrophotometer
+104529|alt|free ribosome ;; ribosomes
+104529|not|bound ribosomes
+104532|alt|membrane
+104532|not|cytosol
+104534|not|monomer ;; polymer
+104536|alt|Davson Danielli ;; Davson-Danielli
+104536|not|fluid mosaic model ;; Singer-Nicolson model
+104538|a|FREEZE-FRACTURE METHOD|spelling: freeze-fracture, not freeze-facture
+104538|alt|freeze fracture ;; freeze-fracture ;; freeze fracture method
+104538|not|negative staining ;; sectioning
+104539|not|phospholipids ;; glycolipids
+104540|alt|cytoplasmic ;; cytosolic side ;; inside
+104540|not|extracellular side ;; outer side
+104543|alt|aquaporin
+104543|not|ion channels ;; carrier proteins
+104544|alt|LDL ;; LDLs ;; low-density lipoprotein
+104544|not|chylomicrons
+104546|alt|isolated ;; isolated systems
+104546|not|closed system ;; open system
+104548|not|dehydration synthesis
+104549|alt|chemical equilibrium ;; equilibrium state
+104549|not|steady state ;; homeostasis
+104550|alt|hydrolysis of ATP ;; the hydrolysis of ATP
+104550|not|ATP synthesis ;; ADP
+104552|alt|stability ;; a more stable state
+104554|alt|caspase
+104554|not|proteases ;; kinases
+104556|not|ATP
+104558|alt|dehydrogenase
+104558|not|oxidases ;; reductases
+104560|alt|pyruvic acid ;; pyruvates
+104562|alt|heme ;; haem
+104564|alt|ubiquinol ;; coenzyme Q10
+104566|a|XYLEM|water moves from roots to the rest of the plant through the xylem, not "veins"
+104566|alt|the xylem ;; xylem vessels ;; xylem tissue
+104566|not|phloem ;; root hairs
+104567|alt|thylakoids ;; thylakoid membrane ;; thylakoid
+104567|not|stroma ;; mitochondria
+104568|alt|chloroplast stroma ;; the stroma
+104568|not|thylakoids ;; thylakoid membrane
+104569|alt|electromagnetic radiation ;; electromagnetic
+104569|not|kinetic energy ;; chemical energy
+104571|not|light harvesting ;; photophosphorylation
+104572|not|phosphorescence
+104573|alt|oxaloacetic acid ;; OAA
+104573|not|PEP ;; pyruvate
+104575|alt|biofilm
+104575|not|colonies ;; mats
+104577|alt|endocrine ;; endocrine signalling
+104577|not|paracrine signaling ;; synaptic signaling
+104579|alt|nucleus and cytoplasm ;; cytoplasm and nucleus ;; cytosol and nucleus
+104579|not|cytoplasm and plasma membrane ;; nucleus and mitochondria
+104581|alt|protein kinase ;; kinases
+104581|not|phosphatase ;; phosphorylase
+104582|alt|voltage-gated channels ;; voltage gated ion channels ;; voltage-gated
+104582|not|ligand-gated ion channels ;; mechanically gated ion channels
+104583|alt|kinases ;; protein kinase
+104583|not|phosphatases ;; G proteins
+104585|not|centromere ;; centriole
+104587|alt|G1 ;; G1 checkpoint ;; G1 phase checkpoint
+104587|not|G2 phase ;; M phase
+104589|alt|kinases ;; protein kinase
+104589|not|phosphatases ;; phosphorylases
+104593|alt|spindle ;; mitotic spindle apparatus
+104621|not|hydrogen bond ;; glycosidic bond
+104623|not|translation ;; replication
+104889|alt|a, d, e, k ;; vitamins a, d, e, and k ;; k, e, d, a
+104901|a|WATER-SOLUBLE VITAMINS|key has a misspelled parenthetical note (hydrophillic) inside the answer
+105199|alt|dobereiner ;; Dobereiner
+105199|not|Newlands ;; Mendeleev
+105223|alt|5'-AUGUAGCUAU-3' ;; 5' AUGUAGCUAU 3'
+105237|alt|CML ;; chronic myelogenous leukemia
+105237|not|acute myeloid leukemia ;; chronic lymphocytic leukemia
+105240|alt|Har Gobind Khorana ;; Hargobind Khorana
+105244|not|apoenzyme ;; coenzyme
+105245|alt|3, 4 ;; 3 4
+105258|alt|1, 2, 3 ;; all three
+105279|alt|hayflick
+105293|q|["phonotype","phenotype"]|misspelled word, phenotype is meant
+105294|alt|cystic fibrosis and sickle-cell disease ;; 2, 4
+105314|alt|pseudogene
+105330|alt|cytokinin
+105345|alt|peroxisome
+105358|alt|actin
+105414|alt|IP3 ;; inositol trisphosphate ;; inositol 1,4,5-trisphosphate
+105414|not|DAG ;; diacylglycerol
+105430|alt|corticotropin ;; adrenocorticotropin
+105430|not|cortisol ;; CRH
+105431|alt|POMC ;; proopiomelanocortin
+105447|alt|red blood cell
+105456|alt|Km
+105465|alt|pulsar glitch
+105473|alt|nickel and cobalt ;; nickel and copper ;; cobalt and copper
+105727|alt|pyruvate
+105731|alt|Cori cycle
+105822|q|["to produce methanol","to produce methane"]|landfill microbes make methane, not methanol
+105822|alt|anaerobic bacteria
+105823|alt|none of them
+105825|alt|sugar cane
+105858|alt|ATP ;; adenosine triphosphate
+106022|alt|jaw
+106046|a|JEJUNUM|most nutrient absorption in the small intestine occurs in the jejunum
+106063|alt|Jean-Baptiste Lamarck ;; Jean Baptiste Lamarck
+106074|alt|dendritic cell
+106076|alt|Pavlov
+106083|alt|DNA polymerase I ;; pol I ;; DNA pol 1
+106083|not|DNA polymerase III ;; DNA ligase
+106095|alt|synergids
+106105|alt|1 and 2 ;; 1 2
+106105|not|1, 2, 3 ;; all of them
+106114|alt|brassinosteroids ;; brassinolide
+106169|alt|K selection
+106169|not|r-selection
+106181|q|["family of classification","kingdom of classification"]|Protista is a kingdom, not a family
+106185|alt|peregrine
+106189|alt|monotremes
+106192|alt|femur, tibia, and tarsus
+106203|rm||kelp is also a benthic algae used in toothpaste, cosmetics and paints, so W and Z are both right
+106209|alt|head, mesosoma, petiole, gaster
+106214|alt|alpha helix and beta sheet ;; alpha helix, beta sheet
+106295|alt|Watson ;; Francis Crick ;; Maurice Wilkins
+106334|alt|Carl Linnaeus ;; Carl von Linne
+106343|alt|H. pylori ;; helicobacter
+106347|alt|operant
+106347|not|classical conditioning
+106357|alt|Mendel
+106361|alt|Hooke
+106399|alt|Linnaeus ;; Carolus Linnaeus
+106417|alt|mRNA ;; messenger rna
+106422|alt|Linnaeus ;; Carl Linnaeus
+106430|alt|Lamarck
+106431|alt|drift
+106433|alt|bottleneck ;; population bottleneck
+106435|alt|allopatric ;; allopatry
+106436|alt|sympatric ;; sympatry
+106437|alt|autopolyploidy, allopolyploidy ;; allopolyploidy and autopolyploidy
+106438|not|allopolyploidy
+106439|not|autopolyploidy
+106441|alt|TEM ;; transmission electron microscope
+106441|not|scanning electron microscopy
+106443|alt|cell biology
+106445|alt|DIC ;; Nomarski ;; differential interference contrast
+106445|not|phase-contrast microscopy
+106446|alt|confocal microscopy ;; confocal laser scanning microscopy
+106450|alt|DNA pol I ;; pol I ;; DNA polymerase 1
+106450|not|DNA ligase ;; DNA polymerase III
+106452|alt|missense mutation
+106453|alt|frameshift mutation
+106454|not|missense
+106455|alt|Garrod ;; Archibald Garrod
+106456|alt|Beadle and Ephrussi
+106457|alt|Beadle and Tatum
+106458|alt|Nirenberg
+106459|alt|minimal growth medium
+106460|alt|complete medium
+106462|alt|3 prime ;; 3'
+106464|alt|ribozyme
+106466|alt|microRNA ;; miRNA
+106493|alt|heavy metal
+106497|alt|cell walls
+106502|rm||retinol has cis/trans (E/Z) stereoisomers, so all four choices have stereoisomers
+106504|alt|lime
+106526|alt|holoblastic
+106538|alt|leaf primordia
+106544|alt|conidia
+106550|alt|nucleus and mitochondrion ;; 1, 3
+106560|rm||John's phenotype is not stated and 3/16 fits neither reading (5/24 if unspecified, 3/20 if unaffected)
+106596|alt|starch and maltose
+106596|not|monosaccharide and polysaccharide
+106609|alt|SA node and AV node ;; SA node, AV node
+106620|alt|thalamus and hypothalamus
+106621|alt|SCN ;; suprachiasmatic nuclei
+106654|alt|wobble hypothesis ;; wobble pairing
+106674|alt|ribulose bisphosphate ;; RuBP ;; ribulose-1,5-bisphosphate
+106675|alt|H2O
+106676|alt|PEPC ;; phosphoenolpyruvate carboxylase
+106676|not|Rubisco
+106718|alt|rats ;; Rattus rattus
+106721|alt|Caenorhabditis elegans ;; c elegans
+106728|alt|succinyl CoA synthetase ;; succinate thiokinase
+106817|a|CGMP|Viagra blocks PDE5, which breaks down cGMP, not nitric oxide
+106827|alt|macrophage
+106830|alt|Lacks
+106853|alt|Haeckel
+106856|alt|Lamarck
+106873|alt|pseudopodia ;; pseudopod
+106877|alt|Emil von Behring ;; Behring
+106897|alt|micelle
+106945|alt|nematode ;; phylum nematoda
+106976|alt|condensation polymers
+106989|alt|chlorine ;; chloride ;; Cl
+106997|alt|statocyst
+107010|alt|plasmids ;; F plasmid
+107014|alt|carbonyl ;; C=O
+107030|alt|carbonyl ;; C=O
+107076|alt|parenchyma cells ;; parenchyma cell
+107115|alt|Schwann cell
+107132|alt|1-c, 2-a, 3-d, 4-b
+107173|alt|2, 3
+107175|alt|denaturing
+107175|not|annealing ;; extension
+107181|alt|ribose and galactose ;; 1, 4
+107186|alt|protobiont
+107260|alt|dioecy
+107282|alt|1, 2, 3, 4 ;; all four ;; all
+107284|alt|Ras ;; ras
+107297|alt|basidiocarp ;; basidiomata
+107308|alt|ABC ;; ABCDE model
+107309|alt|casparian band
+107333|alt|OO ;; IOIO
+107334|alt|DNA helicase
+107353|alt|aerobics
+107372|alt|fructose-1,6-bisphosphate ;; fructose 1,6 bisphosphate ;; F1,6BP
+107379|alt|microaerophilic ;; microaerophiles
+107404|alt|nitrocellulose ;; nitrocellulose paper
+107404|not|agarose
+107423|alt|zero ;; none ;; 0%
+107450|alt|DHAP ;; dihydroxyacetone phosphate
+107482|alt|dioecious ;; dioecy
+107498|alt|Populus tremuloides ;; aspen ;; trembling aspen
+107517|alt|xylem and phloem ;; 1, 2
+107531|alt|CO2
+107535|alt|Hox
+107559|alt|x-ray crystallography and nmr ;; I and III
+107561|alt|capsomere
+107565|alt|HMGCR ;; HMG CoA reductase ;; 3-hydroxy-3-methylglutaryl-CoA reductase
+107567|alt|lactate fermentation
+107569|alt|NADH, FADH2, NADPH
+107572|alt|thylakoids ;; thylakoid membrane
+107574|alt|CRP ;; catabolite activator protein ;; cAMP receptor protein
+107578|alt|GABA ;; gamma-aminobutyric acid
+107611|alt|immunoglobulin G
+107624|alt|calcium ;; Ca2+ ;; calcium ion
+107637|alt|2 1 3
+107723|alt|fimbria
+107725|alt|eutely
+107726|alt|hypocretins ;; orexin A and B ;; orexin
+107727|alt|loci
+107732|alt|allele
+107733|alt|anaphase 2
+107734|alt|chiasmata
+107736|alt|meiosis 2
+107736|not|meiosis I
+107739|alt|prophase 1
+107742|alt|reduction division
+107753|alt|fluid mosaic
+107763|alt|aquaporin
+107775|alt|co-transport ;; coupled transport
+107786|alt|allostery
+107823|alt|peripheral membrane protein
+107827|alt|ATP
+107830|alt|pyruvic acid
+107833|alt|ATP synthetase ;; complex V
+107854|alt|transport protein
+107861|alt|stoma
+107862|alt|CO2
+107863|alt|adenylate cyclase
+107881|alt|complex I ;; NADH-Q oxidoreductase ;; NADH ubiquinone oxidoreductase
+107896|alt|monosomy
+107898|alt|phenylalanine
+107900|alt|prophase 1
+107902|alt|cyclins
+107906|alt|NADP+ ;; ADP ;; Pi
+107907|alt|glucose 1-phosphate ;; G1P
+107964|alt|programmed cell death
+107975|alt|ionic and hydrogen
+107987|alt|Ailurus fulgens
+108055|alt|Frederick Griffith ;; Fred Griffith
+108067|alt|chloroplast
+108072|alt|TMV
+108073|alt|Beijerinck
+108076|alt|influenza ;; influenza virus ;; orthomyxovirus
+108079|alt|lysogeny
+108080|alt|λ
+108083|alt|plasmid
+108084|alt|rDNA
+108085|alt|recognition site ;; recognition sequence
+108086|alt|methylation
+108087|alt|sticky ends ;; cohesive end ;; overhang
+108088|q|["causes temporary base-pair associations in the sticky ends","makes the temporary base-pair associations of the sticky ends permanent"]|sticky ends pair by themselves; DNA ligase seals them covalently
+108089|alt|vector
+108092|alt|cDNA ;; complementary DNA
+108093|a|HAEMOPHILUS INFLUENZAE|misspelled genus in key
+108093|alt|H. influenzae
+108102|alt|Alu ;; Alu sequences
+108104|q|["Curvier","Cuvier"]|misspelled name, Cuvier is meant
+108108|alt|Lyell
+108110|alt|selective breeding
+108122|alt|mate choice
+108133|alt|seven
+108134|alt|GPCRs ;; G protein coupled receptors
+108138|alt|cell-cell recognition
+108140|alt|unsaturated fatty acids ;; unsaturated lipids
+108141|alt|N terminus ;; amino terminus
+108144|alt|first law ;; first law of thermodynamics ;; 1st law
+108145|alt|second law ;; second law of thermodynamics ;; 2nd law
+108158|alt|acetyl-CoA and succinyl-CoA
+108161|alt|zero
+108168|alt|PFK ;; PFK-1
+108174|alt|RTK ;; receptor tyrosine kinase
+108176|alt|protein kinase
+108179|alt|Ca2+ ;; calcium ions
+108182|alt|diacylglycerol ;; diglyceride
