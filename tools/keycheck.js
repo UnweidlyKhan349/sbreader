@@ -119,7 +119,9 @@ const cmds = {
         else if (act === 'q') {
           const k = m[3].lastIndexOf(']|');
           let arr; try { arr = JSON.parse(k >= 0 ? m[3].slice(0, k + 1) : m[3]); } catch (e) { reject('BAD JSON', l); continue; }
-          if (!Array.isArray(arr) || arr.length !== 2 || !arr[0] || !q.question.includes(arr[0])) { reject('TEXT NOT IN STEM', l); continue; }
+          // The text to repair can be in the question or in one of its choices.
+          const inChoice = q.choices && Object.values(q.choices).some((c) => String(c).includes(arr[0]));
+          if (!Array.isArray(arr) || arr.length !== 2 || !arr[0] || !(q.question.includes(arr[0]) || inChoice)) { reject('TEXT NOT IN STEM', l); continue; }
           fix = `${id}|q|${JSON.stringify(arr)}`;
         } else {
           const k = m[3].indexOf('|');
@@ -270,7 +272,7 @@ const cmds = {
     console.log(JSON.stringify(c), `queued ${out.length} -> ${fixes}; disputed -> ${disputed}`);
   },
 
-  // fixes.txt lines: id|rm|<why>   id|a|<new key or MC letter>   id|q|["old","new"]   id|ac|<extra accepted answer>
+  // fixes.txt lines: id|rm|<why>   id|a|<new key or MC letter>   id|q|["old","new"] (in the question, or a choice)   id|ac|<extra accepted answer>
   // A removed question isn't deleted: it moves to its tournament's
   // data/removed/<slug>.json with the reason (`x`), so the set list keeps it.
   apply(dir) {
@@ -301,8 +303,15 @@ const cmds = {
         const o = { t: r.a.t }; if (r.a.l) o.l = r.a.l; if (ac.length) o.ac = ac; if (rj.length) o.rj = rj; r.a = o;
       } else if (act === 'q') {
         const [x, y] = JSON.parse(val);
-        if (!r.q.includes(x)) { fail('TEXT NOT IN STEM'); continue; }
-        r.q = r.q.replace(x, y).replace(/\s+/g, ' ').trim();
+        // In the question, or else in the one choice that has it.
+        if (r.q.includes(x)) r.q = r.q.replace(x, y).replace(/\s+/g, ' ').trim();
+        else {
+          const keys = Object.keys(r.c || {}).filter((L) => String(r.c[L]).includes(x));
+          if (keys.length !== 1) { fail('TEXT NOT IN STEM'); continue; }
+          const L = keys[0];
+          r.c[L] = r.c[L].replace(x, y).replace(/\s+/g, ' ').trim();
+          if (r.a.l === L) r.a.t = r.c[L];   // an MC key's text is its choice's
+        }
       } else { fail('UNKNOWN ACTION'); continue; }
       done.add(l); n++;
     }
