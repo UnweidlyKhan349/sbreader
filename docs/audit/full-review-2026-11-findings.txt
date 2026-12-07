@@ -46812,3 +46812,2811 @@
 81324|not|1, 2, 3 ;; 1 and 4
 81341|alt|mohs ;; mohs hardness
 81341|not|richter scale ;; vickers
+81345|alt|the lithosphere
+81345|not|asthenosphere ;; crust
+81346|alt|african, pacific, australian ;; 2 3 4 ;; 2 and 3 and 4
+81346|not|1, 2, 3, 4 ;; 2, 3
+81364|not|gypsum ;; calcite
+81376|alt|sun ;; solar ;; solar radiation
+81380|not|stratosphere
+81381|alt|3
+81381|not|two ;; four
+81384|alt|nickel and iron ;; Fe and Ni ;; iron, nickel
+81384|not|iron and oxygen ;; iron
+81397|alt|absolute magnitude and temperature ;; 1 and 3 ;; 1, 3
+81411|alt|the southern lights
+81417|alt|ancient climate ;; past climates ;; paleoclimate
+81422|alt|grand canyon
+81428|alt|silicon dioxide ;; silica
+81470|alt|N2
+81470|not|oxygen
+81486|alt|river delta
+81486|not|estuary
+81500|alt|phanerozoic, paleozoic, carboniferous ;; 1 3 2
+81506|not|4 ;; 2
+81524|alt|Pb
+81524|not|zinc
+81537|alt|kettle and tarn ;; 1 3 ;; 1, 3
+81547|alt|the photic zone ;; euphotic
+81559|alt|deposition and precipitation ;; 1, 4
+81559|not|1 and 2 ;; precipitation
+81606|not|mesozoic
+81611|alt|tube worms and fish ;; 2 and 3 ;; 2, 3
+81621|alt|heaves and rockfalls ;; 2, 3
+81634|alt|1 ;; one star
+81652|alt|ellipticals, spirals, barred spirals, irregulars ;; elliptical, spiral, barred spiral, irregular
+81666|alt|stratovolcano ;; composite volcano ;; stratovolcanoes
+81667|alt|1, 3 ;; 1 and 3 ;; nutrient-poor and clear blue water
+81676|alt|cassiopeia and ursa major ;; 2, 3
+81676|not|1 and 2 ;; all
+81694|alt|moon and eros ;; 1, 3 ;; 1 and 3
+81694|not|all ;; 1 and 2
+81700|alt|silicon and oxygen ;; O and Si
+81700|not|oxygen and aluminum ;; silicon and aluminum
+81717|alt|stratosphere and thermosphere ;; thermosphere, stratosphere
+81717|not|troposphere and mesosphere ;; stratosphere
+81733|alt|80 m^2 ;; 80 square meters
+81747|alt|2 only
+81747|not|2 and 3
+81764|alt|Ar
+81764|not|oxygen ;; carbon dioxide
+81775|alt|SW ;; south west
+81783|alt|lignite coal
+81783|not|bituminous ;; anthracite
+81795|not|granite
+81805|alt|appalachian mountains ;; the appalachians ;; appalachians
+81809|alt|1, 2 ;; 1 and 2
+81809|not|1, 2 and 3 ;; 2 and 3
+81813|alt|stalactite
+81813|not|stalagmites
+81830|alt|atmosphere, lakes, groundwater, ice caps and glaciers ;; 3 4 2 1
+81842|alt|irregular galaxies ;; irregular galaxy
+81865|alt|devonian and jurassic ;; 2, 4
+81865|not|1 and 2 ;; 2, 3, 4
+81876|alt|eratosthenes of cyrene
+81885|alt|3 only
+81891|alt|au, light-year, parsec ;; 1 3 2 ;; astronomical unit, light year, parsec
+81891|not|1, 2, 3 ;; 3, 1, 2
+81923|not|laccolith ;; pluton
+81929|alt|tunguska explosion
+81954|alt|HCO3- ;; bicarbonate ion ;; hydrogen carbonate
+81954|not|carbonate ;; carbonic acid
+81955|alt|chandrasekhar mass ;; chandrasekhar
+81963|alt|dobson unit ;; DU ;; dobson
+81966|alt|a lightning strike ;; lightning strikes
+81977|alt|1 divergent, 2 convergent, 3 convergent ;; 1-divergent, 2-convergent, 3-convergent
+82000|not|anorthosite ;; granite
+82001|alt|trilobite, t rex, australopithecus ;; 2 1 3
+82009|alt|HI regions ;; H I regions ;; neutral hydrogen clouds
+82023|alt|methane clathrate ;; gas hydrate ;; clathrate hydrate
+82027|alt|all ;; 1 2 3 ;; 1, 2, and 3
+82033|alt|kepler's 2nd law ;; law of equal areas
+82037|alt|3 ;; only 3
+82048|alt|none of them ;; 0
+82049|alt|1, 4 ;; 1 and 4 ;; northeast australia and south of florida
+82067|alt|epipelagic ;; sunlight zone
+82083|not|emissivity
+82087|alt|the photosphere
+82087|not|corona ;; chromosphere
+82093|not|evaporation ;; deposition
+82094|alt|27.3 days
+82112|alt|atoll ;; coral atolls ;; atoll reef
+82124|alt|la nina
+82124|not|el nino
+82134|alt|van allen radiation belts ;; van allen belt ;; van allen
+82138|not|aphelion ;; perigee
+82139|alt|its rings ;; ring system ;; rings of uranus
+82139|not|moons
+82170|alt|a black hole
+82182|alt|all three ;; 1 2 3 ;; all of them
+82182|not|1 and 3
+82183|alt|3 ;; muscovite
+82183|not|1 and 3
+82208|alt|el nino southern oscillation ;; el nino-southern oscillation
+82208|not|el nino
+82213|alt|fjords ;; fiord ;; fiords
+82229|not|fusion ;; fission
+82230|alt|all ;; all three ;; 1 2 3
+82250|alt|epicentre ;; the epicenter
+82255|alt|igneous rocks ;; volcanic rocks ;; extrusive
+82255|not|metamorphic ;; sedimentary
+82256|alt|hyperbolic orbit ;; hyperbolic trajectory
+82273|alt|the sun ;; sol
+82295|alt|hubble ;; edwin powell hubble
+82300|alt|lagoons ;; a lagoon ;; the lagoon
+82301|alt|protoplanets ;; a protoplanet
+82301|not|planetesimal ;; protostar
+82319|alt|emission nebulae ;; H II region ;; HII region
+82320|alt|2, 3 ;; 2 and 3
+82320|not|1 and 2 ;; 3
+82349|alt|mt fuji and mt mazama ;; 1, 3 ;; 1 and 3
+82349|not|1 and 2 ;; 2
+82350|alt|ganymede, callisto, io, europa ;; 4 2 1 3
+82350|not|4, 2, 3, 1
+82365|alt|aquifers ;; an aquifer
+82366|alt|glacial rock flour
+82371|alt|estuaries ;; an estuary
+82372|not|photosynthesis ;; cellular respiration
+82380|alt|mercury and venus ;; venus, mercury
+82393|alt|glacier ;; a glacier
+82394|not|gas
+82411|alt|iceberg ;; an iceberg
+82412|not|water
+82417|alt|o horizon ;; horizon o ;; organic horizon
+82417|not|A ;; B
+82428|alt|1 ;; 1% ;; one percent
+82428|not|10 ;; 0.1
+82442|alt|stalagmites
+82442|not|stalactite
+82446|alt|neutrino ;; solar neutrinos ;; electron neutrinos
+82446|not|photons ;; antineutrinos
+82450|alt|1 only
+82450|not|1 and 3 ;; 2
+82461|alt|running water ;; flowing water
+82461|not|wind ;; ice
+82472|alt|the sun ;; sun ;; solar radiation
+82484|alt|100 parsecs ;; 100 pc
+82484|not|10 ;; 1000
+82488|alt|the stratosphere
+82488|not|troposphere ;; mesosphere
+82512|alt|gravitational lens ;; lensing
+82525|alt|supernova
+82525|not|nova ;; novae
+82526|alt|venus and uranus ;; uranus, venus
+82526|not|mercury and venus
+82529|alt|Fe
+82534|alt|the nutricline
+82534|not|thermocline ;; halocline
+82549|alt|tornadoes ;; tornados ;; tornado intensity
+82549|not|hurricanes
+82550|alt|light-minute, au, light-year, parsec ;; 4 1 2 3 ;; light minute, astronomical unit, light year, parsec
+82550|not|1, 4, 2, 3
+82571|alt|the troposphere
+82571|not|stratosphere
+82572|alt|the corona ;; solar corona
+82572|not|chromosphere ;; photosphere
+82575|alt|alluvial deposit
+82575|not|colluvium ;; till
+82576|alt|bering ;; vitus jonassen bering
+82579|alt|isobar
+82579|not|isotherms
+82600|alt|the trade winds ;; trades
+82600|not|westerlies ;; doldrums
+82609|alt|earth's nutation
+82609|not|precession
+82613|alt|anthracite coal
+82613|not|lignite ;; peat
+82620|alt|1.5 ;; 3/2 ;; 3 rotations per 2 orbits
+82620|not|1 ;; 2
+82621|alt|gravitational attraction ;; gravity
+82624|alt|modified mercalli ;; mercalli scale ;; mercalli ;; MMI
+82624|not|richter scale ;; moment magnitude scale
+82625|alt|2 1 3 ;; chloride, sodium, magnesium ;; cl, na, mg
+82625|not|1, 2, 3 ;; 2, 3, 1
+82640|alt|all ;; all of them ;; all four ;; 1 2 3 4
+82641|alt|photosphere, chromosphere, corona, core ;; 2 3 4 1
+82641|not|1, 4, 3, 2
+82646|alt|the great bear
+82646|not|ursa minor
+82656|alt|1/9 ;; one ninth ;; 0.11
+82656|not|1/3 ;; 9
+82657|not|wind-driven circulation ;; ekman transport
+82673|alt|lakes, atmosphere, rivers ;; 2 3 1
+82676|alt|about 32 ;; 32 times
+82676|not|10 ;; 31
+82677|alt|mercury mars venus earth
+82677|not|mercury, mars, earth, venus
+82684|alt|H2 ;; molecular hydrogen ;; hydrogen gas
+82684|not|helium
+82685|alt|all ;; all of them ;; all four ;; 1 2 3 4
+82692|alt|U
+82692|not|thorium ;; radium
+82702|alt|supermassive black hole ;; a black hole
+82702|not|neutron star ;; quasar
+82711|alt|4^(1/3) ;; 2^(2/3) ;; 1.59
+82711|not|2 ;; 4
+82719|alt|the main sequence
+82719|not|giant branch
+82722|alt|0 ;; none ;; never
+82722|not|one ;; two
+82723|alt|elliptical and spiral
+82723|not|spiral and irregular
+82727|alt|metallic hydrogen
+82727|not|helium
+82744|alt|W ;; wolfram
+82744|not|tin ;; molybdenum
+82756|alt|a supernova ;; supernova explosion
+82756|not|nova ;; planetary nebula
+82776|alt|CH4
+82776|not|water ;; ammonia
+82777|alt|practical salinity units
+82790|alt|sulfur and iron ;; Fe and S ;; iron and sulphur
+82790|not|iron and oxygen ;; copper and sulfur
+82796|alt|Edwin Powell Hubble ;; hubble
+82796|not|Henrietta Leavitt
+82797|alt|nitrogen, oxygen, argon, helium ;; 2 4 1 3
+82824|alt|a comet
+82825|alt|all ;; all of them ;; 1 2 3 4 ;; all four
+82829|alt|all ;; all of them ;; 1 2 3 ;; 1, 2 and 3
+82834|alt|jupiter and mars
+82840|alt|nuclear fusion ;; hydrogen fusion ;; stellar nucleosynthesis
+82840|not|fission
+82841|alt|new moon and full moon ;; 1, 3
+82841|not|2 ;; 1 and 2
+82855|alt|striations and drumlins ;; 1, 2
+82855|not|2 and 3
+82873|alt|zero
+82873|not|1 ;; 2
+82884|alt|oil and gas ;; natural gas and oil ;; petroleum and natural gas
+82884|not|coal and natural gas
+82890|alt|stalagmite
+82890|not|stalactites
+82891|alt|pacific, atlantic, indian ;; 2 3 1
+82901|alt|all ;; all of them ;; 1 2 3 ;; all three
+82909|alt|35% ;; 35 percent
+82909|not|21 ;; 65
+82916|alt|neutron star ;; neutron stars
+82916|not|white dwarfs
+82917|alt|k, f, o ;; 1 2 3
+82917|not|3 2 1
+82927|alt|corundum, quartz, apatite ;; 2 1 3
+82930|alt|treeline ;; timberline
+82934|alt|a supernova ;; type II supernova ;; core-collapse supernova
+82935|alt|2 ;; mars
+82935|not|2 and 3
+82946|alt|convergent boundary ;; convergent plate boundary
+82946|not|divergent ;; transform
+82947|alt|silicon and oxygen ;; O and Si
+82947|not|oxygen and aluminum ;; silicon and aluminum
+82963|alt|thermosphere, mesosphere, stratosphere ;; 3 2 1
+82963|not|1 2 3
+82964|alt|a black hole
+82992|alt|1 ;; 1 AU ;; one AU
+83005|alt|all ;; all of them ;; 1 2 3 ;; all three
+83018|alt|the greater dog
+83018|not|canis minor
+83019|not|conjunction ;; opposition
+83024|not|gypsum
+83045|alt|class A ;; spectral type A ;; A1
+83054|alt|CH4
+83054|not|carbon dioxide
+83056|alt|a comet
+83056|not|asteroids
+83062|alt|flash flooding
+83062|not|river flood ;; flood
+83063|alt|stratus, altocumulus, cirrus ;; 2 1 3
+83077|alt|mare tranquillitatis and oceanus procellarum ;; 1, 2
+83077|not|1, 2, 3
+83080|alt|radio waves
+83080|not|infrared ;; microwave
+83081|alt|convection and radiation ;; 2, 3
+83081|not|1 and 2
+83093|alt|EF5 ;; ef-5
+83093|not|4 ;; 6
+83102|alt|meteor showers ;; a meteor shower
+83102|not|meteorite
+83103|alt|planetary nebulae ;; planetary nebulas
+83103|not|supernova remnant ;; emission nebula
+83112|alt|the crust
+83112|not|mantle ;; lithosphere
+83113|alt|none ;; none of them ;; 0
+83120|alt|betelgeuze ;; alpha orionis
+83120|not|rigel ;; antares
+83121|alt|81 to 1 ;; 81:1
+83121|not|9 ;; 3
+83136|alt|the troposphere
+83136|not|stratosphere
+83137|alt|sodium and chloride ;; Na and Cl ;; Na+ and Cl-
+83137|not|sodium and magnesium ;; chloride and sulfate
+83142|alt|mountain glaciers ;; valley glacier ;; alpine glaciers
+83142|not|continental glaciers ;; piedmont glaciers
+83143|alt|barchan ;; barchan dunes ;; barchan dune
+83143|not|transverse dunes ;; parabolic dunes
+83151|alt|ptolemaic and tychonic ;; 2, 3
+83151|not|1, 2, 3 ;; 1 and 2
+83165|alt|iron and magnesium ;; Fe and Mg ;; magnesium, iron
+83165|not|silicon and aluminum ;; iron and silicon
+83183|alt|all ;; all of them ;; 1 2 3 ;; all three
+83188|alt|pacific ocean ;; the pacific
+83189|alt|september and march ;; march and september
+83189|not|june and december ;; december
+83201|alt|red, yellow, blue ;; 1 3 2
+83201|not|2 3 1
+83210|alt|transform fault ;; transform ;; transform plate boundary
+83210|not|convergent boundary ;; divergent boundary
+83211|alt|lakes, groundwater, ice ;; 1 3 2
+83224|alt|gravitational force ;; gravitation ;; gravitational attraction
+83224|not|magnetism ;; nuclear force
+83225|alt|meteoroid, meteor, meteorite ;; 3 1 2
+83225|not|1 2 3
+83233|alt|hurricane intensity ;; hurricane strength ;; hurricane category
+83233|not|tornadoes ;; earthquakes
+83243|alt|Hg
+83243|not|lead ;; zinc
+83250|alt|full moon ;; full phase
+83250|not|new ;; new moon
+83251|alt|1e11 ;; 11 ;; 10^11
+83251|not|8 ;; 9
+83261|alt|arete
+83261|not|horn ;; col
+83277|alt|radio waves
+83277|not|infrared ;; visible
+83278|alt|ceres, heliopause, oort cloud ;; 1 2 3
+83278|not|1 3 2 ;; 2 1 3
+83286|alt|Fe3+ ;; iron iii ;; ferric iron
+83297|not|uranus
+83307|alt|doppler effect ;; doppler shift
+83307|not|zeeman effect
+83308|alt|11 earth diameters
+83308|not|7 ;; 3
+83317|alt|accretion disc ;; accretion disk
+83317|not|protoplanetary disk
+83320|alt|slate and quartzite ;; 1, 2
+83320|not|1, 2 and 3 ;; 2 and 3
+83327|alt|class A ;; spectral class A ;; type A
+83327|not|B ;; F
+83328|alt|upper right ;; top-right ;; top right corner
+83328|not|bottom left ;; top left
+83333|not|tropic of cancer ;; antarctic circle
+83334|alt|uranus, andromeda galaxy, sirius, venus ;; 2 4 3 1
+83334|not|4 2 3 1 ;; 2 3 4 1
+83342|alt|2 ;; gabbro and basalt are chemically equivalent
+83342|not|1 and 2 ;; 3
+83350|alt|2, 3 ;; 2 and 3
+83350|not|1 and 2 ;; 1, 2, 3
+83356|alt|3 ;; 3 only
+83356|not|1 and 3 ;; 2
+83370|alt|modified mercalli scale ;; mercalli scale ;; mercalli ;; MMI
+83370|not|richter scale ;; moment magnitude scale
+83378|alt|protons and electrons ;; 1, 3
+83378|not|1 and 2 ;; all
+83383|not|carbon dioxide ;; nitrous oxide
+83386|alt|1.6 km ;; 1.6 kilometers
+83386|not|1.5 ;; 2.5
+83396|alt|3 ;; earth ;; only earth
+83396|not|2 and 3 ;; 3 and 4
+83406|alt|kames and eskers ;; 1, 2
+83406|not|2 and 3 ;; 1 and 3
+83413|alt|H2O
+83413|not|carbon dioxide ;; methane
+83414|alt|all ;; all of them ;; 1 2 3 ;; all three
+83421|not|silt ;; sand
+83430|alt|the pleiades ;; M45 ;; Messier 45
+83431|alt|1, 3, 4 ;; newtonian, cassegrain and schmidt-cassegrain
+83431|not|1 and 3 ;; all
+83438|alt|law of superposition ;; the principle of superposition ;; superposition principle
+83438|not|original horizontality ;; cross-cutting relationships
+83439|alt|phanerozoic eon, paleozoic era ;; phanerozoic and paleozoic ;; phanerozoic, paleozoic
+83439|not|proterozoic, paleozoic ;; phanerozoic, mesozoic
+83445|alt|seawater ;; the ocean ;; ocean water
+83445|not|earth's crust ;; groundwater
+83450|alt|Fe ;; iron-56
+83450|not|nickel ;; carbon
+83451|alt|3/2 ;; 3 over 2 ;; 3/2 power
+83451|not|2 ;; 3
+83456|alt|He ;; ionized helium ;; helium ions
+83456|not|hydrogen
+83457|alt|223 lunar months ;; 223 synodic months
+83457|not|235 ;; 242
+83468|alt|1 and 3 ;; calcite precipitation and photosynthesis
+83468|not|2 and 3 ;; all
+83474|alt|ammonia ice
+83474|not|methane ;; water
+83475|alt|all ;; all of them ;; 1 2 3 ;; all three
+83480|alt|mesozoic era ;; the mesozoic
+83480|not|cenozoic ;; paleozoic
+83481|alt|fringing, barrier, atoll ;; 1 3 2
+83481|not|3 1 2 ;; 2 3 1
+83494|alt|jet stream ;; jetstream ;; polar jet stream
+83494|not|trade winds ;; westerlies
+83516|alt|dec
+83516|not|right ascension ;; altitude
+83517|alt|1 and 3 ;; 1, 3
+83517|not|1 and 2 ;; all
+83525|alt|seyfert ;; seyfert galaxies ;; seyfert spiral
+83525|not|quasar ;; blazar
+83532|alt|all ;; all of them ;; 1 2 3 ;; all three
+83540|alt|chromatic aberration ;; chromatic
+83541|alt|2 ;; 2 only
+83541|not|2 and 3
+83549|alt|2, 3 ;; 2 and 3
+83549|not|1 and 2 ;; 3
+83577|alt|schist and gneiss ;; 1, 3
+83577|not|1, 2, 3 ;; 2 and 3
+83584|alt|adaptive optic ;; AO
+83584|not|active optics ;; interferometry
+83585|alt|2, 3 ;; 2 and 3
+83585|not|1 and 2 ;; all
+83591|alt|helium, carbon, oxygen ;; 2 3 1
+83591|not|1 2 3 ;; 3 2 1
+83601|alt|2 3 1 ;; outgassing, nitrogen and carbon dioxide, nitrogen and oxygen
+83601|not|1 3 2 ;; 3 2 1
+83606|alt|geostationary orbit ;; geosynchronous ;; GEO
+83606|not|polar orbit ;; low earth orbit
+83607|alt|tycho ;; brahe
+83607|not|johannes kepler ;; copernicus
+83613|alt|point bar and delta ;; 2 and 3 ;; 2 3
+83613|not|1 and 2 ;; all
+83618|alt|galaxies ;; a galaxy
+83618|not|star clusters ;; constellations
+83619|not|pluto ;; vulcan
+83633|alt|dune ;; sand dunes ;; dunes
+83640|alt|iron and nickel ;; Fe and Ni ;; iron, nickel
+83640|not|iron and cobalt ;; iron and sulfur
+83641|alt|fluorite, apatite, quartz ;; 1 2 3
+83641|not|3 2 1
+83648|alt|microwaves ;; microwave region ;; microwave band
+83648|not|infrared ;; radio
+83650|alt|He
+83650|not|hydrogen ;; oxygen
+83651|alt|parsecs ;; pc ;; a parsec
+83651|not|light-year ;; kiloparsec
+83662|alt|aquifers ;; an aquifer
+83662|not|aquiclude ;; water table
+83667|alt|glaciers, ground water, lakes ;; 3 1 2
+83668|alt|igneous rock ;; igneous rocks ;; intrusive igneous
+83668|not|metamorphic ;; sedimentary
+83678|not|mars
+83686|alt|a meteorite ;; meteorites
+83686|not|meteor ;; meteoroid
+83687|not|nitrogen ;; sulfur dioxide
+83705|alt|granite
+83705|not|gabbro ;; diorite
+83712|alt|terrestrial planets ;; rocky ;; terrestrial
+83713|alt|3 ;; 3 only
+83713|not|1 and 3 ;; 2 and 3
+83724|alt|p-waves ;; primary waves ;; p wave
+83724|not|s waves
+83733|alt|a supernova ;; core collapse supernova ;; type II supernova
+83733|not|nova ;; novae
+83735|not|dark matter
+83739|alt|magnesium and iron ;; Mg and Fe
+83739|not|aluminum and iron ;; silicon and aluminum
+83740|alt|5 km ;; 5 kilometers
+83740|not|3 ;; 15
+83741|not|saturn
+83748|alt|the water table
+83748|not|aquifer ;; capillary fringe
+83751|alt|Cu
+83751|not|aluminum ;; iron
+83752|alt|3 only
+83752|not|1 and 3 ;; all
+83757|alt|schwarzschild radius ;; the event horizon
+83757|not|singularity ;; photon sphere
+83770|alt|2 high and 2 low ;; two highs and two lows
+83770|not|one high and one low ;; two high and one low
+83781|alt|the big bang theory ;; big bang theory ;; the big bang
+83781|not|steady state ;; inflation
+83782|alt|the umbra
+83782|not|penumbra ;; antumbra
+83783|alt|index fossils ;; guide fossil ;; zone fossil
+83783|not|trace fossil ;; microfossil
+83789|alt|blue shift ;; doppler shift ;; doppler blueshift
+83789|not|redshift ;; gravitational redshift
+83790|not|stars ;; clusters
+83795|not|lithification ;; sedimentation
+83801|not|hydrogen ;; methane
+83821|alt|water vapour ;; H2O
+83821|not|carbon dioxide ;; methane
+83831|alt|the solar wind ;; solar winds
+83831|not|coronal mass ejection ;; solar flare
+83832|alt|a black dwarf ;; black dwarf star
+83832|not|white dwarf ;; neutron star
+83834|alt|1 only ;; diorite
+83834|not|2 and 3 ;; all
+83839|alt|jupiter's great red spot ;; GRS
+83839|not|great dark spot ;; oval BA
+83840|alt|carbon-12 ;; C-12 ;; C
+83840|not|helium ;; neon
+83857|alt|the kuiper belt ;; edgeworth-kuiper belt
+83857|not|oort cloud ;; asteroid belt
+83858|alt|black holes ;; binary black holes ;; two black holes
+83858|not|neutron stars ;; white dwarfs
+83869|alt|the lithosphere
+83869|not|asthenosphere ;; crust
+83878|alt|binary star ;; binary stars ;; binary system
+83878|not|trinary ;; multiple
+83879|alt|mars, neptune, jupiter ;; 1 3 2
+83879|not|1 2 3
+83888|alt|N2 and O2 ;; oxygen and nitrogen ;; nitrogen, oxygen
+83888|not|nitrogen and argon ;; oxygen and carbon dioxide
+83889|alt|1 only ;; extrusive
+83889|not|1 and 2 ;; 2
+83894|alt|the big bang
+83894|not|supernova ;; inflation
+83897|not|perihelion ;; apogee
+83912|alt|gravitational force ;; gravitational attraction
+83912|not|electromagnetic force ;; strong nuclear force
+83913|alt|aquicludes
+83913|not|aquifer ;; water table
+83918|alt|johannes kepler
+83918|not|tycho brahe ;; copernicus
+83919|alt|2 only ;; abundant atmospheric oxygen
+83919|not|1 and 2 ;; 1
+83926|alt|mountain ranges ;; mountain belts ;; mountain range
+83926|not|valleys ;; rift valleys
+83934|alt|the milky way ;; milky way galaxy
+83934|not|andromeda ;; triangulum
+83935|alt|mars and venus ;; venus, mars
+83935|not|venus and earth ;; venus
+83937|alt|earthquake ;; large earthquakes
+83937|not|volcanic eruptions ;; hurricanes
+83944|alt|cold dark matter
+83944|not|dark energy ;; neutrinos
+83958|alt|9 ft/mi ;; 9 feet per mile
+83958|not|164 ;; 14
+83963|not|earth ;; mars
+83964|alt|neutron stars ;; a neutron star
+83964|not|white dwarf ;; black hole
+84000|alt|gravel, sand, clay ;; 3 2 1
+84000|not|1 2 3
+84012|not|helium
+84016|alt|convection currents ;; mantle convection
+84017|alt|quartz
+84017|not|1, 2
+84025|alt|blue, white, yellow, red
+84025|not|3, 1, 2, 4
+84043|alt|desublimation
+84043|not|sublimation ;; condensation
+84052|alt|the solar wind ;; solar winds
+84053|alt|olbers paradox
+84060|alt|brown dwarfs
+84060|not|red dwarf
+84061|alt|sunspot
+84073|alt|calcium fluoride
+84082|alt|radiative diffusion ;; radiative transport
+84082|not|convection
+84083|not|7 ;; 15
+84101|alt|circumstellar habitable zone ;; HZ
+84102|not|Saturn
+84112|alt|the sun ;; our sun
+84115|alt|Kepler's third law ;; third law ;; 3rd
+84116|not|Mercury
+84121|alt|sodium, chlorine, hydrogen ;; 3 1 2
+84142|alt|El Nino ;; El Niño
+84142|not|La Niña ;; La Nina
+84143|not|Australia
+84150|alt|water vapor ;; H2O
+84151|not|Venus
+84157|alt|the magnetosphere
+84157|not|ionosphere ;; ozone layer
+84167|alt|halo ;; dark matter halo ;; the halo
+84167|not|galactic bulge
+84169|alt|Fe ;; iron-56
+84179|alt|hypocenter and focus ;; focus, hypocenter ;; 2 and 3
+84179|not|1, 2
+84203|alt|2 ;; Earth and Mars
+84212|alt|flow direction and relative flow speed ;; 1 and 2
+84218|alt|Saffir Simpson ;; Saffir-Simpson scale
+84218|not|Beaufort ;; Fujita
+84224|alt|Earth, Mercury, Venus
+84229|alt|occlusion ;; occluded front
+84230|alt|shale, sandstone, conglomerate
+84253|alt|comets
+84254|alt|core ;; the core
+84254|not|photosphere
+84267|alt|thunderstorm ;; thunderstorms
+84274|alt|stratosphere, mesosphere ;; mesosphere and stratosphere
+84285|not|propane ;; hydrogen
+84289|q|["the ratio of freshwater stored as groundwater to that in glaciers and ice sheets","the ratio of freshwater stored in glaciers and ice sheets to that as groundwater"]|Groundwater is about 0.4 of glacier ice, so the ratio as written is not 2 to 1; the terms are swapped
+84305|not|Neptune
+84306|not|Mars
+84308|alt|hypernovae
+84322|alt|brown dwarf, white dwarf, neutron star
+84339|alt|Saturn, Uranus, Neptune
+84340|alt|Rigel, Sirius, Sun, Proxima Centauri
+84349|alt|the corona ;; solar corona
+84350|alt|Io
+84358|alt|2 and 3
+84373|alt|16 times ;; 2^4
+84374|alt|1 and 3
+84397|alt|westerlies ;; westerly winds
+84398|not|talc, calcite, topaz, diamond
+84414|alt|redshift ;; red-shift
+84416|alt|carbonic acid
+84425|a|NUCLEAR, COAL, HYDROELECTRIC|Nuclear has out-generated coal in the US since 2020 (out of date)
+84425|alt|nuclear, coal, hydro
+84425|not|coal, nuclear, hydroelectric
+84431|alt|24 hours ;; 24.0 ;; 24
+84433|q|["and the Mesosphere","and the Stratosphere"]|Tropopause separates troposphere and stratosphere, not mesosphere
+84433|not|stratopause ;; mesopause
+84440|a|ARCTURUS|Sirius is in the southern sky; Arcturus is the brightest star of the northern celestial hemisphere
+84440|not|Sirius ;; Vega
+84449|alt|Jupiter and Mars ;; Mars, Jupiter
+84452|alt|medial ;; medial moraine
+84476|alt|Paleozoic, Mesozoic, Cenozoic
+84503|alt|Atlantic ;; the Atlantic
+84504|alt|sun dogs ;; sundog ;; parhelion
+84513|alt|continental slope, continental rise, abyssal plain
+84520|rm||Treats Pluto as a planet; out of date
+84521|a|CRETACEOUS, TERTIARY|Key misspells Cretaceous
+84521|alt|Cretaceous and Tertiary ;; Cretaceous-Paleogene ;; K-Pg
+84530|alt|doldrums ;; ITCZ ;; intertropical convergence zone
+84539|alt|1350 ;; 1350 m ;; 1,350 meters
+84546|alt|FeS2
+84548|alt|the San Andreas
+84549|alt|North American and Pacific ;; Pacific and North American
+85212|alt|H
+85215|alt|Pa ;; pascals
+85237|alt|spiral galaxy
+85259|alt|He
+85259|not|hydrogen
+85277|alt|G2V
+85313|alt|silicon dioxide
+85315|alt|O
+85326|alt|chromosphere
+85330|alt|nebulae ;; planetary nebula ;; planetary nebulae
+85378|alt|infrared radiation ;; infrared light
+85524|alt|H ;; atomic hydrogen ;; neutral hydrogen
+85528|alt|hill, basin, mountain range ;; all of them ;; 1, 2 and 3
+85544|alt|Mars and Earth
+85558|alt|the Oort cloud
+85563|alt|the cosmological principle
+85571|alt|Barnards star ;; Barnard star
+85578|alt|atmosphere, vegetation and soils, deep ocean, lithosphere and mantle ;; 3 1 4 2
+85590|alt|1 and 3
+85692|alt|primary wave ;; P wave ;; P-waves
+85692|not|S-wave
+85729|alt|the Kuiper belt ;; Edgeworth-Kuiper belt
+87716|alt|M, G, A ;; 2 1 3
+87725|alt|all of them ;; 1, 2, and 3
+87744|alt|barometer ;; mercury barometer ;; aneroid barometer
+88200|alt|asteroid ;; planetoids
+88204|alt|crust, mantle, core ;; core mantle crust
+88215|not|Uranus
+88231|not|Europa
+88253|alt|volcanic caldera
+88265|alt|two ;; 2
+88282|alt|225 million years ;; 225,000,000
+88298|alt|lower gravity ;; weaker gravity ;; less gravity
+88299|alt|zodiac ;; zodiacal band
+88314|alt|dec
+88328|alt|maria ;; mare
+88329|alt|solar wind ;; solar winds
+88362|alt|53 degrees
+88363|alt|neutron star
+88396|a|10 PARSECS|Entry 26 light years is wrong; 10 parsecs is 32.6 light years
+88396|alt|10 pc ;; 10 parsec ;; 32.6 light years
+88411|alt|brown dwarfs
+88427|alt|the Little Dipper
+88428|alt|Hubble law ;; Hubble's law ;; Hubble-Lemaitre law
+88432|alt|sedimentary rock ;; sedimentary rocks
+88446|alt|mass, size, density ;; size, mass, and density ;; density, size, mass
+88450|alt|Mohorovicic ;; Moho discontinuity
+88461|alt|Kepler's 3rd law ;; third law ;; Kepler's harmonic law
+88465|alt|Mercalli scale ;; MMI ;; Modified Mercalli
+88476|alt|Kirkwood gap
+88477|alt|rille ;; sinuous rille
+88510|alt|Nicolaus Copernicus
+88510|not|Galileo ;; Kepler
+88544|alt|RA ;; R.A.
+88544|not|declination
+88592|not|summer
+88593|alt|alpha Bootis ;; alpha Bootes
+88593|not|Sirius ;; Vega
+88596|alt|P wave ;; primary waves ;; P waves
+88596|not|S-waves
+88608|not|Neptune
+88609|alt|chondrite ;; chondrites
+88625|alt|Stefan Boltzmann ;; Stefan-Boltzmann
+88642|alt|the Sun ;; Sol
+88643|not|Canis Minor ;; Orion
+88657|alt|microwaves ;; microwave radiation ;; microwave region
+88671|alt|Sgr
+88688|alt|total luminosity ;; bolometric luminosity
+88688|not|apparent brightness ;; apparent magnitude
+88704|alt|C ;; carbon-12
+88720|alt|Perseid meteor shower ;; the Perseids ;; Perseid
+88739|alt|4 ;; fourth power ;; 4th
+88754|alt|90 ;; 90° ;; 90 degrees
+88754|not|45 ;; 180
+88755|alt|Juno and Ceres ;; Ceres, Juno
+88755|not|Eros and Amor
+88787|alt|nine ;; 9 times
+88788|alt|500 ;; 500 Mpc ;; 500 megaparsecs
+88804|alt|Mars, Jupiter, Saturn ;; Saturn Mars Jupiter
+88804|not|Venus and Mercury
+88808|alt|cirrus, cumulus, stratus ;; stratus, cumulus, cirrus
+88842|alt|basalt, andesite, rhyolite
+88858|alt|40 ;; 40 percent ;; 0.4
+88888|alt|3 arcseconds ;; 3 arc-seconds ;; 3 arcsec
+88892|alt|Paleozoic Era
+88903|alt|Cepheid ;; Cepheid variable stars
+88904|alt|12.4 synodic months
+88907|alt|waterspout
+88907|not|hurricanes
+88918|alt|equinox ;; the equinoxes ;; vernal and autumnal equinoxes
+88919|alt|81 ;; 81x
+88936|alt|20000 ;; 20000 K
+88939|alt|30 degrees
+88950|alt|Ar-37 ;; argon 37 ;; 37Ar
+88954|alt|urban heat island ;; urban heat island effect
+88966|alt|Mars, Neptune, Uranus, Saturn
+88983|alt|Titan and Charon ;; Charon, Titan
+88999|alt|x40 ;; 40 power
+89003|alt|geostrophic ;; geostrophic flow
+89032|alt|stony ;; stone meteorites
+89036|alt|vernal and autumnal ;; spring and fall equinoxes ;; March and September equinoxes
+89047|alt|Uranus and Venus
+89047|not|Venus and Mercury
+89051|alt|23.5 degrees south ;; 23.5 S
+89062|alt|two
+89063|q|["Persied’s Meteor Showers","Perseid Meteor Showers"]|Misspelled Perseid
+89081|alt|umbra, penumbra
+89095|alt|HST
+89096|alt|blueshift ;; blue shift
+89100|alt|transform boundary ;; transform fault ;; transform margin
+89112|alt|meteor shower ;; meteor showers
+89113|alt|striae ;; glacial striations ;; striation
+89128|not|ammonia
+89132|alt|sandpaper ;; emery paper
+89162|alt|September equinox ;; autumn equinox ;; fall equinox
+89178|alt|earth shine ;; ashen glow ;; Da Vinci glow
+89184|alt|magnetic declination ;; variation ;; magnetic variation
+89198|alt|fluorspar
+89210|alt|dec
+89232|alt|springs
+89260|not|Mercury
+89282|alt|water table ;; groundwater table ;; phreatic surface
+89294|not|Triton
+89297|alt|sedimentary ;; sedimentary rock
+89308|alt|90 ;; 90 degrees
+89310|alt|Brinell hardness test ;; Brinell ;; Brinell test
+89312|alt|78 nitrogen 21 oxygen 1 argon
+89330|alt|neap tide ;; neaps ;; neap
+89341|alt|supermassive black holes ;; black hole ;; supermassive black hole
+89342|alt|Van Allen radiation belts ;; Van Allen radiation belt ;; Van Allen belt
+89376|alt|nebulae ;; molecular cloud ;; stellar nursery
+89398|alt|epilimnion, metalimnion, hypolimnion
+89406|alt|galaxy ;; dwarf galaxies ;; irregular galaxies
+89407|alt|81x
+89425|alt|Leavitt ;; Henrietta Swan Leavitt
+89429|alt|sea floor spreading ;; sea-floor spreading ;; seafloor spreading hypothesis
+89474|alt|Venus and Mercury
+89490|alt|the magnetosphere ;; Earth's magnetosphere
+89505|alt|auroras ;; the aurora ;; polar lights
+89506|alt|HII region ;; H-II region ;; ionized hydrogen region
+89508|alt|elastic rebound ;; elastic rebound hypothesis
+89509|alt|geostationary ;; geostationary orbit ;; geosynchronous orbit
+89523|alt|periapsis
+89524|alt|Co
+89540|alt|galactic rotation curve ;; rotation curves
+89544|alt|glacial plucking ;; quarrying
+89558|alt|pluvial lake ;; pluvial lakes
+89578|alt|drumlin
+89590|alt|Kirkwood gap
+89594|alt|sundogs ;; parhelion ;; sun dog
+89606|not|Neptune
+89624|alt|planetary accretion
+89640|alt|absolute magnitude ;; intrinsic brightness
+89656|q|["adilade","alidade"]|Misspelled alidade
+89656|alt|astrolabe
+89674|alt|200 times
+89678|alt|barrier island
+89690|alt|brown dwarfs
+89706|alt|800 ;; 800 Mpc
+89723|alt|violet, blue, green, yellow, red
+89743|alt|catchment ;; drainage area ;; river basin
+89773|rm||Largest known structure is out of date; larger structures such as the Hercules-Corona Borealis Great Wall and Quipu have been found
+89788|alt|C ;; carbon-12
+89792|alt|Archean eon ;; Archaean ;; Archeozoic
+89804|alt|2 ;; 2x ;; double ;; twofold
+89917|a|PLUTO|Uranus was found by Herschel's telescope; Pluto was sought from perturbations of Neptune and Uranus
+89909|a|SUPERNOVAS|NOVAS in ALSO ACCEPTED is wrong; superbubbles come from supernova explosions
+90048|a|GEMINI|Key has a parenthetical note left in it
+90049|rm||Universe is about 13.8 billion years old and none of the choices is correct
+89816|alt|solar winds ;; the solar wind
+89823|not|pluto
+89826|alt|luminosity and temperature ;; temperature and luminosity
+89826|not|size and temperature ;; density and luminosity
+89829|alt|13 ;; apollo xiii
+89830|alt|foucault's pendulum ;; foucault pendulum experiment
+89834|not|mercury
+89835|alt|moon of pluto ;; a moon of pluto ;; plutos moon
+89836|alt|gap between the a and b rings of saturn ;; gap in saturn's rings
+89840|alt|liquid nitrogen ;; n2
+89840|not|water ;; methane
+89845|alt|fireball ;; bolides
+89847|alt|co2 ;; carbon dioxide gas
+89847|not|nitrogen ;; carbon monoxide
+89850|alt|june 21st ;; 21 june
+89850|not|december 21 ;; march 21
+89851|not|winter
+89852|alt|mercury and venus
+89852|not|earth and venus
+89854|alt|fall
+89854|not|winter ;; summer
+89855|not|cygnus
+89856|not|orion
+89857|alt|separation and period ;; distance between the stars and orbital period
+89858|alt|emission ;; an emission nebula
+89858|not|reflection nebula ;; planetary nebula
+89859|alt|cosmic radiation
+89859|not|gamma rays ;; solar wind
+89861|not|celestial equator
+89866|alt|asteroid belt ;; the asteroid belt
+89866|not|comets ;; meteoroids
+89867|alt|galaxy
+89867|not|nebulae ;; star clusters
+89868|alt|red giants
+89868|not|red dwarf ;; red supergiant
+89869|not|2.5 ;; 7.5
+89874|not|mars
+89877|alt|supernovae ;; a supernova
+89879|alt|ra and dec ;; declination and right ascension
+89879|not|ascension and declination ;; altitude and declination
+89880|not|jupiter
+89881|not|uranus
+89883|alt|mercury and venus
+89888|not|platinum
+89889|not|luminosity
+89895|alt|cosmic microwave background ;; cmb ;; cosmic background radiation
+89895|not|redshift ;; hubble's law
+89896|alt|john adams ;; adams ;; john couch adams
+89896|not|le verrier ;; galle
+89897|alt|pegasus and andromeda ;; andromeda and pegasus
+89897|not|pegasus and cassiopeia
+89898|alt|o3
+89908|not|termination shock ;; bow shock
+89909|alt|supernovae ;; supernova
+89909|not|novas ;; solar flares
+89910|alt|1.5 ;; 1 1/2 ;; one and a half
+89910|not|two ;; one
+89914|alt|van allen radiation belts ;; van allen
+89924|alt|1st ;; one ;; kepler's first law
+89924|not|second ;; third
+89925|alt|johannes kepler
+89925|not|copernicus ;; tycho brahe
+89928|alt|none of them ;; no jovian planet
+89929|not|saturn
+89930|alt|cooler than surroundings ;; colder ;; lower
+89930|not|hotter
+89934|alt|sirius a ;; the dog star ;; alpha canis majoris
+89934|not|canopus ;; polaris
+89940|alt|proxima ;; alpha centauri c
+89940|not|sirius ;; barnard's star
+89942|not|venus
+89943|alt|jupiter and mars ;; between mars and jupiter
+89943|not|earth and mars ;; jupiter and saturn
+89945|alt|volcano erupting ;; a volcanic eruption ;; volcanic eruptions
+89945|not|earthquake
+89948|alt|6
+89948|not|seven ;; twelve
+89949|alt|venus and mercury
+89949|not|mars and venus
+89951|alt|retroreflector ;; reflector
+89953|alt|23.5 degrees ;; 23 1/2 degrees ;; 23.5°
+89953|not|66.5 degrees ;; 18 degrees
+89954|alt|sundogs ;; parhelia ;; mock suns
+89954|not|sun pillars
+89956|alt|meteor shower ;; annual meteor showers
+89956|not|comets ;; asteroids
+89959|alt|4 ;; four times ;; four
+89959|not|2 times ;; 8 times
+89961|alt|spiral galaxy
+89961|not|elliptical
+89966|alt|alpha ursae majoris
+89966|not|merak ;; mizar
+89967|alt|27 1/3 days ;; 27.32 days
+89967|not|29.5 days ;; 28 days
+89968|not|lyra ;; aquila
+89970|alt|a white dwarf ;; sirius b
+89970|not|neutron star ;; red dwarf
+89973|alt|cassegrain reflector ;; cassegrain telescope
+89973|not|newtonian
+89974|alt|1987a ;; sn 1987a
+89974|not|1604 ;; 1054
+89975|alt|24 percent ;; about 24%
+89975|not|75% ;; 10%
+89976|alt|gravitational energy ;; gravitational potential energy
+89986|not|andromeda ;; cassiopeia
+89987|alt|parallax arcsecond ;; parallax arc second
+89991|not|saturn
+89999|alt|4
+89999|not|three ;; five
+90000|not|distance from the earth to the moon ;; one light year
+90002|alt|circular ;; circles ;; circular orbits
+90002|not|ellipse ;; oval
+90006|not|saturn ;; mars
+90007|alt|halley ;; comet halley ;; return of halley's comet
+90007|not|supernova 1987a ;; comet kohoutek
+90008|alt|the sun ;; sunspot cycle
+90008|not|moon ;; jupiter
+90009|alt|moons of jupiter ;; jupiter's moons ;; satellites of jupiter
+90009|not|moons of saturn ;; moons of mars
+90010|alt|ring systems ;; planetary rings ;; a ring system
+90010|not|moons ;; magnetic fields
+90012|alt|total solar eclipse ;; during a solar eclipse
+90012|not|lunar eclipse ;; during a full moon
+90014|alt|2
+90014|not|one ;; four
+90015|alt|full ;; the full moon
+90015|not|new moon ;; first quarter
+90016|alt|the northern lights
+90016|not|southern lights ;; aurora australis
+90017|not|mars ;; mercury
+90018|alt|van allen radiation belts ;; van allen
+90019|alt|sunspots ;; sunspot ;; sun spot
+90019|not|solar flares ;; prominences
+90020|alt|titan ;; saturn's moon titan
+90020|not|triton ;; io
+90021|alt|f ;; no
+90021|not|true
+90022|alt|it increases ;; gets bigger ;; grows
+90022|not|decrease ;; remain the same
+90025|alt|galileo galilei ;; galilei
+90025|not|copernicus ;; kepler
+90027|alt|f ;; no
+90027|not|true
+90031|alt|stellar parallax ;; annual parallax
+90031|not|aberration ;; proper motion
+90032|alt|spring equinox ;; march equinox
+90032|not|autumnal equinox ;; summer solstice
+90035|alt|100000 ;; 100,000 ly ;; 100000 light years
+90035|not|1,000,000 light years ;; 10,000 light years
+90036|alt|hydrogen fusion ;; nuclear fusion of hydrogen ;; hydrogen burning
+90036|not|helium fusion ;; nuclear fission
+90040|not|mars ;; mercury
+90043|alt|f ;; no
+90046|alt|longer ;; stretched ;; redshifted
+90046|not|shortened
+90048|alt|gemini the twins ;; the twins
+90048|not|orion ;; cancer
+90061|alt|the pleiades ;; m45 ;; messier 45
+90061|not|hyades
+90062|alt|perihelion
+90062|not|aphelion
+90070|alt|north star ;; alpha ursae minoris ;; pole star
+90070|not|vega ;; sirius
+90074|alt|venus and jupiter
+90074|not|jupiter ;; saturn and venus
+90075|alt|flare stars ;; uv ceti
+90075|not|cepheid ;; nova
+90076|alt|a black hole ;; collapses into a black hole ;; forms a black hole
+90076|not|neutron star ;; white dwarf
+90079|alt|redshift ;; the red shift ;; doppler red shift
+90079|not|blue shift ;; parallax
+90081|alt|alpha orionis
+90081|not|antares ;; rigel
+90085|alt|the southern cross
+90085|not|northern cross ;; orion's belt
+90092|alt|surface area ;; radius ;; the star's radius
+90092|not|mass ;; distance
+90094|alt|synthetic aperture radar ;; sar ;; radar imaging
+90094|not|sonar ;; photography
+91575|alt|exfoliating ;; exfoliation weathering
+91575|not|abrasion ;; frost wedging
+91576|alt|the lithosphere
+91576|not|hydrosphere ;; asthenosphere
+91578|alt|the mesosphere
+91578|not|stratosphere ;; thermosphere
+91579|alt|langleys
+91579|not|calorie
+91581|alt|n2 ;; nitrogen gas
+91581|not|oxygen ;; carbon dioxide
+91584|alt|nitrogen, oxygen ;; o2 and n2 ;; oxygen, nitrogen
+91584|not|carbon dioxide and water vapor ;; nitrogen and water vapor
+91586|alt|the stratosphere ;; lower stratosphere
+91586|not|troposphere ;; mesosphere
+56055|a|2 × 2 × 2 × 2 × 3 × 5|ALSO ACCEPTED 24 × 3 × 5 is a lost exponent and equals 360, not 240
+91602|alt|metamorphic rock
+91602|not|sedimentary ;; igneous
+91606|alt|china clay ;; kaolinite clay
+91606|not|montmorillonite ;; illite
+91607|not|limestone ;; dolomite
+91608|not|loess ;; caliche
+91617|alt|45 west ;; 45 degrees w ;; 45°w
+91617|not|45 degrees east ;; 90 degrees west
+91622|alt|subduction ;; a subduction zone
+91622|not|divergent boundary ;; transform fault
+91632|alt|the greenhouse effect
+91632|not|global warming ;; ozone depletion
+91657|not|anticline
+91659|alt|scleractinia ;; scleractinian corals
+91659|not|rugose ;; tabulate
+91665|alt|alluvial deposit ;; alluvial deposits
+91665|not|colluvium ;; loess
+91666|not|wadi ;; canyon
+91693|alt|geologist who studies the moon ;; lunar scientist
+91693|not|astronomer ;; geologist
+91698|alt|orthorhombic, monoclinic ;; monoclinic, orthorhombic
+91698|not|cubic and hexagonal ;; monoclinic and triclinic
+91706|alt|talus pile ;; rock talus
+91706|not|moraine
+91712|alt|ten
+91712|not|9
+91715|alt|aluminium ;; al
+91715|not|titanium ;; magnesium
+91720|alt|the cambrian
+91720|not|ordovician ;; precambrian
+91737|alt|guide fossil ;; index fossils ;; zone fossil
+91737|not|trace fossil ;; living fossil
+91741|not|lyell ;; fitzroy
+91743|not|tsunamis ;; storm surges
+91753|not|lava
+91754|alt|mt. st. helens ;; mount saint helens ;; mount st helens
+91754|not|mount rainier ;; mount hood
+91755|alt|shield cone ;; shield volcanoes
+91755|not|cinder cone ;; composite cone
+91757|not|kilauea ;; mauna kea
+91766|not|mount etna ;; stromboli
+91767|alt|ozark ;; the ozarks
+91767|not|ouachita mountains ;; appalachians
+91781|not|emissivity ;; insolation
+91782|alt|visible spectrum
+91782|not|ultraviolet ;; infrared
+91786|alt|absolute humidity
+91786|not|relative humidity ;; dew point
+91787|alt|uv radiation ;; ultraviolet light ;; ultraviolet radiation
+91787|not|infrared ;; visible
+91789|alt|ultraviolet radiation ;; uv rays ;; ultraviolet rays
+91789|not|infrared ;; gamma rays
+91804|not|shale
+91822|alt|metamorphic rock
+91823|alt|jadeite ;; nephrite
+91823|not|emerald ;; malachite
+91831|alt|66.5 degrees ;; 66.5 north ;; 66 and a half degrees
+91831|not|23.5 degrees ;; 90 degrees
+91832|not|ethane ;; propane
+91836|alt|ir
+91836|not|platinum ;; osmium
+91844|alt|less dense
+91844|not|heavier
+91852|alt|the international date line ;; date line ;; the date line
+91852|not|prime meridian ;; equator
+91856|alt|petrified ;; fossilized wood
+91856|not|coal ;; peat
+91867|not|stratus
+91901|not|la niña ;; la nina
+91921|not|coesite ;; tridymite
+92006|alt|jan
+92006|not|july ;; december
+92007|alt|24 hours ;; twenty-four ;; 24 hrs
+92007|not|12 ;; 0
+92009|alt|glacier
+92009|not|icebergs ;; ice caps
+92031|not|lignite ;; coal
+92052|alt|the dry bulb ;; dry bulb
+92052|not|the wet one ;; wet
+92072|alt|noon ;; 12 pm ;; 12:00 pm
+92072|not|1 pm ;; 11 am
+92073|not|astronomy ;; cosmogony
+92908|alt|isobar ;; isobaric lines ;; isobar lines
+92908|not|isotherms ;; isotachs
+96421|alt|volcano eruption ;; a volcanic eruption ;; volcanic eruptions
+96421|not|earthquake
+55990|alt|complementary angles ;; complements ;; complement
+55990|not|supplementary ;; adjacent
+55991|alt|4 x 10^5 ;; 4e5 ;; 4*10^5
+55991|not|4 × 10^4 ;; 2 × 10^3
+56004|alt|a^(b^2 + b) ;; a^(b+b^2) ;; a^(b(b+1))
+56004|not|a^(b^3) ;; a^(2b)
+56005|alt|5sqrt(2) ;; 5 sqrt 2 ;; 5*sqrt(2)
+56005|not|10√2 ;; 5
+56018|alt|9pi ;; 9*pi ;; 9 pi inches
+56018|not|18π ;; 81π
+56019|alt|120 square feet ;; 120 sq ft ;; 120 ft^2
+56019|not|240 ;; 60
+56040|alt|three
+56040|not|16
+56055|alt|2^4 × 3 × 5 ;; 2^4*3*5 ;; 2x2x2x2x3x5
+56055|not|2^3 × 3 × 5 ;; 4 × 4 × 3 × 5
+56068|alt|12 cm ;; 12 centimeters
+56068|not|12√2 ;; 24
+56069|alt|2.7e8 ;; 2.7x10^8 ;; 2.7*10^8
+56069|not|2.7 × 10^9 ;; 2.7 × 10^7
+56078|not|x^6 ;; 6xy^5
+56079|alt|12A + 1.2 - 4.03B ;; -4.03B + 12A + 1.2
+56079|not|12A – 4.03B – 1.2 ;; 12.06A – 4.03B + 1.2
+56090|alt|2.4e33 ;; 2.4x10^33 ;; 2.4*10^33
+56090|not|24 × 10^32 ;; 2.4 × 10^32
+56091|alt|(9x+10y)(9x+10y) ;; (10y+9x)^2 ;; (9x+10y)²
+56091|not|(9x – 10y)^2 ;; (9x + 10y)(9x – 10y)
+56094|alt|sixteen ;; base 16
+56118|alt|(-x-4)/x ;; -(4+x)/x
+56118|not|(x+4)/x
+56139|alt|6√3 and 12 ;; 6sqrt(3) and 12
+56140|not|AC; AB; BC
+56153|alt|-1.2
+56192|alt|1000 ;; 10^3
+56201|alt|6pi
+56216|alt|-2<=x<=5 ;; [-2, 5]
+56230|alt|25(2x - y)(2x + y)
+56230|not|25(4x^2 - y^2)
+56237|alt|internal tangent ;; transverse common tangent
+56237|not|external common tangent
+56251|alt|x=0, x=3 ;; 0 and 3
+56252|alt|-0.75
+56286|alt|-10
+56287|alt|-16 and 4 ;; x=4, x=-16
+56287|not|4
+56301|alt|11025 ;; 11,025
+56314|alt|II ;; second ;; quadrant 2
+56314|not|3rd
+56315|alt|-2 and 4 ;; x=4, x=-2
+56337|alt|17640
+56350|alt|6, 12 ;; 6 and 12
+56365|alt|-7 and 1 ;; x=1, x=-7
+56379|alt|23 degrees
+56415|alt|(8,0) and (0,16) ;; x-intercept (8,0) and y-intercept (0,16)
+56436|alt|cot=0, csc=1 ;; 0 and 1
+56436|not|cot=1, csc=0
+56450|alt|-6 and 5 ;; -6, 5
+56450|not|6 and 5
+56451|alt|sin=12/13, cos=-5/13, tan=-12/5
+56451|not|sin=12/13, cos=5/13, tan=12/5
+56464|not|ellipse
+56491|alt|10800
+56491|not|10.8
+56501|alt|3(√6+√10)/2 ;; (3sqrt(6)+3sqrt(10))/2
+56529|alt|4 and -4 ;; x=4 or x=-4
+56551|alt|x=0, y=3
+56564|alt|1, 2, and 3 ;; all three
+56564|not|1 and 3
+56586|alt|96pi
+56586|not|60π
+56635|not|24
+56662|alt|1, 2
+56662|not|1, 2 and 3
+56663|alt|(5x^2+2x)/((x+2)(x-6))
+56699|alt|(0,-1,0) ;; <0,-1,0>
+56699|not|0,1,0
+56712|alt|135 degrees
+56712|not|225
+56713|not|2, 4, 1, 3
+56734|alt|-3,0
+56735|alt|II, III ;; quadrants II and III
+56735|not|2 and 4
+56765|alt|abs(x), tan(x), greatest integer function
+56765|not|abs(x) and tan(x)
+56766|alt|A, C
+56766|not|B and D
+56784|alt|2/41, 5/41; 7/41, -3/41
+56853|alt|2sqrt(5)
+56865|alt|sqrt(74)
+56887|alt|3sqrt(2)pi ;; 3√2π
+56899|alt|no points ;; no intersection ;; none
+56909|alt|(1, -107/3)
+56920|alt|y=5sin(x) ;; y = 5cos(x - pi/2)
+56925|alt|-3
+56937|alt|2:1 ;; 2/1
+56937|not|1 to 2
+56938|alt|center (4,-3), radius 6 ;; (4,-3) and 6
+56948|alt|quadrant 4 ;; Q4
+56948|not|II
+56949|alt|(14+23i)/29 ;; 14/29 + (23/29)i
+56989|alt|80 ;; 80 percent
+57017|alt|-1/3<x<4/3
+57037|alt|12:48 ;; 12:48 pm
+57037|not|12:54 p.m
+57092|alt|-pi/4
+57100|alt|-11 k ;; (0,0,-11)
+57100|not|11k
+57102|alt|ln 4 ;; ln(4) ;; 2 ln 2
+57102|not|ln 2
+57113|alt|3
+57118|alt|45 ;; 45 degrees
+57130|alt|-cos(x) ;; negative cosine x
+57130|not|cos x
+57183|alt|-3 and 1 ;; x=1, x=-3
+57183|not|1
+57196|alt|90 degrees
+57196|not|180
+57197|alt|13500
+57222|alt|6120 ;; 6120 degrees
+57222|not|5940
+57231|alt|y^6/(16x^10)
+57245|alt|-sqrt(3) ;; -√3
+57245|not|√3
+57268|alt|2x(x+2)(x-2)(x^2+4)
+57280|alt|pi/3, 2pi/3, 4pi/3, 5pi/3
+57281|alt|y=4/3-x
+57281|not|y = x + 4/3
+57290|alt|13+8i
+57308|alt|1750
+57324|alt|(6,7pi/6)
+57336|alt|(3,-2) and (-3/2, 5/2) ;; (3,-2), (-1.5,2.5)
+57345|alt|(-inf,-9)U(-9,-4]U[4,inf)
+57346|alt|169pi
+57357|alt|-3+4i and -3-4i ;; x=-3±4i
+57369|alt|x^2-6x+13
+57428|alt|y=-x-1
+57437|alt|x=0, x=-1 ;; 0 and -1
+57437|not|x=0, x=-1, x=1
+57438|alt|-.01
+57438|not|0.01
+57449|alt|x<-4
+57471|alt|a=-2 and b=6 ;; -2, 6
+57491|alt|1/2 and 5/6 ;; 1/2, 5/6
+57503|alt|288pi
+57509|alt|pi/2
+57520|alt|none ;; zero ;; no statements
+57520|not|all
+57531|alt|6sqrt(2)
+57544|alt|4 and -3/2 ;; 4, -1.5
+57581|alt|1e7 ;; 10^7
+57581|not|1 × 10^4
+57612|alt|all reals ;; all real numbers ;; (-inf, inf)
+57613|alt|550
+57626|alt|1.6e-23 ;; 1.6x10^-23
+57663|alt|-7 and 3
+57667|alt|7200
+57676|alt|(0,3)
+57681|alt|1e-4 ;; 1x10^-4
+57681|not|1 × 10^-3
+57690|alt|universe ;; the universal set
+57690|not|empty set
+57726|alt|two
+57740|alt|x^(2/3)
+57762|alt|24 and 12√3 ;; 24 and 12sqrt(3)
+57762|not|12√3; 24
+57776|q|["5√(x+1) = 2","the fifth root of (x+1) = 2"]|Key 31 only fits the fifth root (x+1=32); read as 5 times a square root the answer would be -21/25.
+57791|alt|15^(1/3) ;; cube root of 15
+57812|alt|log(53)/log(4)
+57830|alt|1,000,000 ;; 1000000 ;; a million
+57830|not|one thousand
+57840|alt|14-7i
+57840|not|14 + 7i
+57876|alt|y=2x/3-11/3 ;; y = 2/3 x - 11/3
+57926|alt|x<=-4 or x>=-1
+57926|not|-4 <= x <= -1
+57961|alt|domain -2, 0, 3 and range 6, 9, 7
+57962|not|19
+57989|alt|(3+√x)/(9-x)
+58025|alt|(7x-13y^2)(7x+13y^2)
+58026|alt|1061 ;; $1,061
+58112|alt|2160
+58126|alt|x=±1, ±2√2 ;; 1, -1, 2√2, -2√2
+58139|alt|(x-4)/3 ;; y = x/3 - 4/3
+58140|alt|x=1, y=2
+58161|alt|30 and 150 ;; 30, 150
+58161|not|60° and 120°
+58189|alt|290
+58211|alt|sqrt(2)
+58225|alt|three ;; III
+58225|not|2
+58239|alt|sin theta ;; sin(theta)
+58261|alt|sin theta ;; sin(theta)
+58275|alt|±24 ;; 24, -24
+58275|not|24
+58287|alt|center (-4,1), radius 2 ;; (-4,1) and 2
+58287|not|radius 4
+58310|alt|2xcos(x^2)
+58339|alt|5sin x - 3cos x + C
+58361|alt|xe^x - e^x + C ;; e^x(x-1)+C
+58374|alt|e^sqrt(x)/(2sqrt(x)) ;; e^(√x)/(2√x)
+58407|alt|3x^3y^2
+58408|alt|3
+58409|alt|12500 ;; $12500
+58416|alt|0, 4 ;; x=0, x=4
+58437|alt|slope 2, y-intercept 5 ;; 2 and 5
+58437|not|slope 5, y-intercept 2
+58447|alt|the right tail ;; right tail
+58447|not|left
+58448|alt|7.5
+58486|alt|y=2x^3+4x
+58512|alt|exponential growth
+58512|not|linear
+58513|alt|50 and 50 ;; 50 by 50
+58526|alt|two
+58526|not|1
+58527|alt|-1 and -2 ;; h=-1, h=-2
+58533|alt|5040 ;; 7!
+58545|alt|37 degrees ;; 37
+58567|alt|-3 and 1 ;; x=1, x=-3
+58576|alt|125
+58577|alt|1655 menus
+58584|alt|csc
+58584|not|cosine ;; tangent
+58587|alt|triangles
+58587|not|quadrilateral
+58615|alt|g<5
+58624|alt|2 complex roots ;; two imaginary roots
+58624|not|two real roots ;; one real root
+58683|alt|360 degrees
+58683|not|180
+58694|alt|x=(5+sqrt(33))/4 and (5-sqrt(33))/4
+58702|alt|288pi
+58732|alt|never ;; no intersection ;; parallel lines
+58773|alt|6sqrt(2)
+58796|alt|2pi + pi^2/3
+58796|not|2π
+58819|alt|3sqrt(3)
+58830|alt|30 degrees
+58830|not|60
+58866|alt|(-1±sqrt(7))/3
+58866|not|(-1±√7)/6
+58897|alt|-2+i, -2-i
+58897|not|2 ± i
+58945|alt|5 to 65 ;; 5<x<65
+58945|not|0 and 65
+58948|a|X|Students were first grouped by hair color and then a random sample drawn from each group, which is stratified random sampling, not cluster.
+58949|alt|1 + x + x^2/2 ;; 1, x, x^2/2
+58949|not|1, x, x^2
+59026|alt|6, 9 ;; x=6, x=9
+59054|alt|120
+59054|not|60 degrees
+59065|q|["cos (+ w)","cos (π/2 + w)"]|The π/2 was lost; cos(π/2 + w) = -sin w has derivative -cos w, matching the key.
+59065|alt|-cos w
+59076|alt|three
+59076|not|4
+59112|alt|36x^2-12x-15/x^6 ;; 36x^2 - 12x - 15x^-6
+59116|alt|if not q then not p ;; not q implies not p
+59116|not|if q then p ;; not p implies not q
+59183|alt|x^2-4x+13
+59195|alt|60 and 12 ;; speed 60, acceleration 12
+59195|not|speed 12, acceleration 60
+59212|alt|4 ;; quadrant 4 ;; IV
+59212|not|2 ;; III
+59232|alt|12 and 30 ;; 12 vertices, 30 edges
+59232|not|30 and 12
+59239|alt|pi/3
+59239|not|pi
+59256|alt|1, 3 ;; 3 or 1 ;; one or three
+59256|not|0 or 2
+59267|alt|3pi/5
+59267|not|2π/5
+59278|alt|0.5
+59278|not|1
+59298|alt|(x+3)(x-√5)(x+√5)
+59308|alt|all reals ;; all real numbers ;; (-inf, inf)
+59308|not|abs(x)<1
+59320|alt|128pi/7 ;; (128/7)π
+59320|not|128π/5
+59331|alt|Newton and Leibniz ;; Isaac Newton and Gottfried Leibniz
+59331|not|Euler and Newton
+59336|alt|sqrt(3)/4 x^3 ;; sqrt(3)x^3/4
+59337|alt|10pi ;; 10π
+59337|not|25π
+59349|alt|30 ;; 30 degrees
+59349|not|60 ;; 150
+59366|alt|(-2,5)
+59366|not|(4,8) ;; (3,1)
+59372|not|20
+59377|alt|0.8 ;; 80%
+59377|not|1/5
+59378|a|√21|c^2 = 16 + 25 - 2(4)(5)cos60 = 21, so the third side is √21, not 21.
+59378|alt|sqrt(21)
+59396|alt|e^(-1)
+59396|not|e
+59432|alt|7, 12, -pi/12, -5
+59459|alt|three ;; statement 3
+59460|not|4(cos(2π/3) + i sin(2π/3))
+59490|alt|pi(e^2+1)/2
+59522|alt|3, -1/2 ;; c=3 and c=-1/2 ;; -0.5 and 3
+59522|not|3 only
+59526|alt|radius 5, center (8,-6) ;; 5 and (8,-6)
+59546|alt|-0.5
+59584|alt|(2+9i)/5
+59617|alt|circular paraboloid
+59617|not|hyperbolic paraboloid
+59624|alt|49+49sqrt(3)
+59624|not|49√3
+59690|alt|four ;; 4 petals
+59690|not|2 ;; 8
+59691|alt|0.1 and 0.5 ;; 0.1, 0.5
+59691|not|0.5 and 0.1
+59730|alt|-pi/2 <= x <= pi/2
+59745|alt|-4/3
+59746|alt|9pi
+59757|alt|x(1+6y)
+59816|alt|(4sqrt(2), 7pi/4)
+59817|alt|x=0 ;; only at 0 ;; zero
+59817|not|all real numbers
+59825|alt|-1/e ;; -0.368
+59835|alt|-4<x<2
+59835|not|(-2,4)
+59846|alt|0.02 ;; 2 percent
+59846|not|8% ;; 1%
+59847|alt|1, 3 ;; statements 1 and 3
+59847|not|1, 2 and 3 ;; 1 and 2
+59862|alt|-1/2 ;; -0.5
+59862|not|1/2 ;; -2
+59877|alt|minimum at (0,1) ;; local minimum at (0,1)
+59877|not|relative maximum at (0,1)
+59956|alt|x=8, y=2, z=0
+59956|not|(8,2,2)
+59972|alt|2/(5pi)
+59972|not|2/(25π)
+60003|not|IV ;; I
+60030|alt|(8-2x)(6-2x)x
+60030|not|x(8-x)(6-x)
+60107|alt|x=2
+60143|alt|25 to 49
+60143|not|5:7
+60168|alt|f is continuous on [-1, 3] ;; f is continuous ;; f is continuous on the interval
+60168|not|f is differentiable on [-1, 3]
+60182|alt|x = -1 and y = 3/2 ;; (-1, 3/2) ;; x=-1, y=1.5
+60182|not|x = -1; y = 1
+60197|alt|x = 2 and x = 3 ;; 2, 3 ;; x=2, x=3
+60198|alt|y = sqrt(-x-3) ;; y = sqrt(-(x+3))
+60198|not|y = sqrt(-x+3) ;; y = sqrt(x+3)
+60209|alt|7pi/3
+60209|not|7pi/6
+60210|alt|-4, -1 ;; (-4,-1)
+60210|not|(-4, 1)
+60234|alt|x > 1/3 ;; (1/3, infinity) ;; (1/3, inf)
+60234|not|x >= 1/3
+60287|alt|x = 1 ;; {1}
+60287|not|0
+60300|alt|-1/4 and 2/3 ;; x = 2/3 and x = -1/4 ;; (2/3, 0) and (-1/4, 0)
+60300|not|2/3 and 1/4
+60327|alt|sec^2(u) ;; (sec u)^2 ;; 1/cos^2(u)
+60328|alt|(5r - 3)(s + 5) ;; (5r-3)(s+5)
+60328|not|(5r + 3)(s - 5)
+60344|alt|18b^2 - 8b + 1 - 4/b^2
+60344|not|18b^2 - 8b + 1 + 4b^(-2)
+60392|alt|three
+60407|alt|-(3a)/(2b) ;; (-3a)/(2b)
+60407|not|-2b/(3a) ;; 3a/(2b)
+60420|alt|(3/8, 23/8) ;; 3/8 < r and r < 23/8
+60420|not|r < 23/8
+60430|alt|-sin(x)cos(cos(x))
+60457|alt|no solutions ;; none
+60457|not|infinitely many solutions
+60476|not|-5
+60487|alt|102 ;; 102 degrees
+60487|not|39°
+60488|alt|y < -2 ;; (-inf, -2) ;; (-infinity, -2)
+60488|not|(-inf, 0)
+60499|alt|1/4
+60499|not|3/4
+60500|alt|4000pi/3
+60512|alt|radius 5, center (-3, -4) ;; r = 5, center (-3,-4) ;; 5 and (-3, -4)
+60512|not|radius 5, center (3, 4)
+60526|alt|1 ;; one real solution
+60526|not|two
+60538|alt|-6/41 + (13/41)i ;; (-6 + 13i)/41
+60538|not|6/41 + 13/41i
+60550|alt|(15 + 10i)/13 ;; 15/13 + 10i/13
+60550|not|15/13 - (10/13)i
+60562|alt|16pi ;; 16 pi
+60590|alt|16pi
+60605|alt|90 ;; 90 degrees
+60605|not|25
+60606|alt|x = -19/2 and x = 25/2 ;; -19/2, 25/2
+60606|not|19/2 and 25/2
+60630|alt|ellipse centered at (-3, 1) ;; ellipse with center (-3,1)
+60630|not|hyperbola, (-3, 1)
+60642|alt|y' = 2x + 2 ;; dy/dx = 2x + 2
+60657|alt|(2/3)pi r^3 ;; 2pi r^3/3 ;; 2/3 pi r^3
+60657|not|(1/3)pi r^3
+60669|alt|x^5(6ln(x) + 1) ;; x^5 (6 ln x + 1)
+60669|not|6x^5 ln(x)
+60798|alt|8, 0
+60812|a|k = -49/20|Discriminant 49 + 20k = 0 gives k = -49/20; the also-accepted -2 is wrong
+60812|alt|-49/20 ;; k = -2.45
+60812|not|49/20
+60870|alt|2/5 - 1/5 i ;; (2 - i)/5 ;; 2/5 - i/5
+60870|not|2/5 + 1/5 i
+60881|alt|8(m + 1)
+60906|alt|3 to 1 ;; 3/1
+60906|not|1:3
+60917|alt|x(x-2) ;; x^2 - 2x
+60953|a|2|x = t + 2, y = 2t gives y = 2x - 4, slope 2 not 4
+60981|alt|x < -1 or x > 3 ;; (-infinity, -1) U (3, infinity)
+60981|not|-1 < x < 3
+61022|alt|(5, 45) and (-7/2, 28)
+61057|alt|y = -x/5 - 2 ;; y = -0.2x - 2
+61057|not|y = 5x - 2
+61075|alt|csc(x) ;; 1/sin(x)
+61087|alt|36000 ;; $36000 ;; 36,000
+61099|alt|5040 ;; 5040 degrees
+61199|alt|vertical x = -3 and x = 5, horizontal y = 1 ;; x = -3, x = 5, y = 1
+61199|not|vertical x = 3 and x = -5, horizontal y = 1
+61288|not|ellipse
+61308|alt|2x e^(x^2) ;; 2x*e^(x^2) ;; 2xexp(x^2)
+61320|alt|-1 + e
+61343|alt|0.5 ;; .5
+61372|alt|sqrt(1 - 4x^2)/(2x)
+61372|not|(2x)/sqrt(1 - 4x^2)
+61386|alt|-sqrt(3)/3 ;; -1/sqrt(3) ;; -1/√3
+61386|not|sqrt(3)/3
+61396|alt|x = 1 and y = x - 2 ;; x=1, y=x-2
+61407|alt|y = 0.75x + 6.25 ;; y = 3x/4 + 25/4 ;; y = (3/4)x + 25/4
+61407|not|y = -3/4 x + 25/4
+61419|alt|3i - 4
+61431|alt|h(t) = 10e^(t/2) ;; 10e^(0.5t) ;; h(t) = 10*e^(t/2)
+61482|not|8/3
+61494|alt|pi/2, 7pi/6, 11pi/6 ;; pi/2, 7pi/6, and 11pi/6
+61494|not|pi/2, 7pi/6
+61512|alt|(-inf, -5) U (3, inf) ;; x < -5 or x > 3
+61512|not|(-5, 3)
+61532|alt|24sqrt(6) ;; 24*sqrt(6)
+61545|not|1/16
+61555|alt|one ninth ;; divided by 9
+61555|not|9
+61581|alt|700 ;; 700 percent
+61581|not|800%
+61593|alt|3, 37 ;; 3 and 37
+61593|not|3
+61605|alt|0 and 9 ;; x = 0, 9
+61605|not|9
+61628|alt|unchanged ;; it stays the same
+61628|not|1.8
+61637|alt|1 and 4 ;; mean, range ;; 4, 1
+61637|not|1, 3, 4
+61674|alt|H0 ;; the null hypothesis
+61674|not|alternative hypothesis
+61748|alt|48 mph ;; 48 miles per hour
+61748|not|24
+61764|alt|-e^(cos x) sin x ;; -sin(x)e^(cos(x))
+61764|not|e^(cos x)
+61765|a|z + 2|Averages give x + y = 10 and x + z = 8, so y = z + 2; the also-accepted 2 is wrong
+61819|alt|x = 0
+61843|not|infinity
+61855|alt|90 ;; 90 mph
+61855|not|60 ;; 120
+61893|alt|(x + 2)/x ;; 2/x + 1
+61900|alt|0 ;; none ;; no points
+61918|alt|0x78
+61929|alt|7
+61929|not|6
+61937|alt|catenary ;; a catenary
+61937|not|parabola
+61938|alt|2, 3 ;; points 2 and 3
+61938|not|3 only
+62000|alt|5, 8, and 12 ;; all three
+62010|not|16/663
+62023|alt|theta = pi/4 ;; theta = 45 degrees
+60458|q|["divided by x-3","divided by x+3"]|Key -76 is the remainder on division by x+3, since f(-3) = -76 while f(3) = 50
+60562|q|["32π cubic centimeters","32π cubic meters"]|Radius is in meters and 16π only works if the volume is 32π cubic meters (h = 2 m)
+62158|alt|2 ;; only 2
+62158|not|1 and 2 ;; 2 and 3
+62166|alt|8
+62166|not|6
+62227|alt|Poisson ;; poisson distribution
+62237|alt|-1, -3 ;; -3 and -1
+62237|not|-2
+62250|alt|65pi
+62251|alt|1/2 ;; 1:2 ;; 1 to 2
+62251|not|1:3
+62274|alt|chi-squared test ;; chi square ;; chi-square test
+62274|not|t-test
+62287|alt|x = 1 + 2t; y = t; z = 4t - 1
+62287|not|x = 1 + 2t, y = t, z = 1 + 4t
+62298|not|multiplication ;; subtraction
+62318|alt|4
+62328|alt|-5/4 ;; x = -5/4
+62328|not|x = 5/4
+62343|alt|t = 1, 4 ;; 1 and 4 ;; t=1, t=4
+62343|not|t = 1
+62350|alt|2, 3, 4 ;; quadrants 2, 3, and 4 ;; II, III, IV
+62350|not|I, II, III ;; III and IV
+62351|alt|(1 + x)/(2x)
+62351|not|(x - 1)/(2x)
+62382|alt|subtraction
+62382|not|division
+62403|alt|4r^2 - pi r^2
+62403|not|pi r^2 ;; 4r^2 - 4pi r^2
+62507|alt|1/2 ;; 1 to 2
+62552|alt|12% ;; 12 percent
+62552|not|14 ;; 16
+62558|alt|13sqrt(2) ;; 13*sqrt(2)
+62580|alt|(xy)/(y-x) ;; -xy/(x-y)
+62580|not|xy/(x-y) ;; xy/(x+y)
+62581|alt|1 and 2
+62581|not|1, 2, 3
+62594|alt|seven
+62600|alt|H0 ;; the null hypothesis
+62600|not|alternative hypothesis
+62632|alt|105
+62651|alt|1 and 3 ;; mean and range ;; 1,3
+62651|not|1, 2, 3
+62685|alt|x = 2
+62685|not|-2
+62713|alt|Thu ;; Thursday
+62748|alt|-3/2
+62748|not|1.5
+62782|alt|1/2
+62782|not|1 ;; 0
+62788|a|DOES NOT EXIST|The also-accepted MINUS INFINITY and PLUS are wrong; the limit of (x+1)/x at 0 does not exist
+62788|alt|DNE ;; limit does not exist
+62788|not|infinity ;; 1
+62795|alt|3^(7k+1)
+62795|not|3^(7k)
+62810|alt|one
+62816|not|imaginary ;; rational
+62817|alt|1/2 ;; 0.5
+62830|alt|1/4 ;; one fourth ;; one quarter
+62830|not|4
+62831|alt|0.5 arctan(e^(2x)) ;; (1/2)atan(e^(2x)) ;; (1/2)tan^-1(e^(2x))
+62831|not|(1/2)arctan(e^(4x))
+62842|alt|integer
+62842|not|rational numbers
+62843|alt|pi/4, 3pi/4, 5pi/4, 7pi/4 ;; pi/4, 3pi/4, 5pi/4, and 7pi/4
+62843|not|pi/4, 5pi/4
+62852|alt|x = -2
+62853|alt|9pi/4
+62880|alt|supplementary angles
+62880|not|complementary
+62905|alt|cos(x) ;; cosine x ;; cosine of x
+62924|alt|4 2/3 ;; 4 and 2/3
+62924|not|4.5
+62936|not|x = 4
+62937|alt|2 only ;; some B are C
+62937|not|1, 2 ;; 2, 3
+62952|alt|3sqrt(5) ;; sqrt(45) ;; 3*sqrt(5)
+63003|alt|ln(2) ;; ln2
+63003|not|1
+63012|not|4/3 ;; 5/4
+63032|alt|700% ;; 700 percent
+63032|not|800
+63033|alt|120 degrees
+63054|alt|sqrt(2)/2 ;; 1/sqrt(2) ;; √2/2
+63054|not|sqrt(2)
+63073|alt|Sat
+63092|alt|Euler ;; Leonhard Euler
+63092|not|Gauss
+63093|alt|2sqrt(13) ;; sqrt(52)
+63140|alt|1/3 and -1/3 ;; t = ±1/3
+63140|not|1/3
+63151|not|(2, 15)
+63190|alt|none ;; zero ;; no points
+63191|alt|sin = -15/17, tan = -15/8 ;; -15/17 and -15/8 ;; -15/17, -15/8
+63191|not|-15/17 and -8/15
+63237|alt|1 and 3 ;; addition and multiplication ;; 1, 3
+63237|not|1, 2, 3 ;; 3
+63260|alt|(90, 180) ;; 90 < theta < 180 ;; open interval 90 to 180
+63260|not|[90, 180]
+63274|not|0
+63300|alt|40, 60, and 80
+63301|alt|Descartes rule of signs ;; rule of signs
+63301|not|Rational root theorem
+63313|alt|center (2,7,-1), radius 6 ;; (2, 7, -1) and 6
+63318|alt|3, 5, 7 ;; 3 and 5 and 7
+63332|not|4
+63355|alt|all of them ;; 1, 2, 3, and 4
+63380|alt|II and III ;; 2, 3
+63380|not|1 and 4 ;; 3 and 4
+63381|alt|-8 and 32/3 ;; x = -8, x = 32/3
+63381|not|8 and 32/3
+63389|not|7 - 18i
+63454|alt|sqrt(8) ;; 2sqrt(2)
+63464|alt|0.125 ;; one eighth
+63464|not|1/16
+63493|alt|6sqrt(5) ;; sqrt(180)
+63514|not|5/3 ;; -3/5
+63520|not|-32
+63563|alt|8:1 ;; 8/1
+63563|not|9 ;; 1/8
+63594|alt|I and II ;; quadrants 1 and 2
+63594|not|1 and 4 ;; 2 and 3
+63621|not|4
+63629|alt|100/9 and 11 ;; 11 1/9 and 11
+63655|not|2 + 2i
+63679|alt|75sqrt(3) ;; 75*sqrt(3)
+63759|alt|4sqrt(21)
+63763|alt|-5/17 - 14i/17 ;; (-5 - 14i)/17 ;; -5/17 - 14/17 i
+63763|not|-5/17 + 14/17 i
+63785|alt|sqrt(33)
+63832|alt|4 ;; quadrant 4 ;; IV ;; the fourth quadrant
+63832|not|second ;; third
+63833|alt|(-1, 0, 1) ;; k - i
+63833|not|i - k
+63865|alt|2sqrt(7) ;; sqrt(28)
+64419|a|20|100P80 is 100!/20! = 21x22x...x100, which has 24-4 = 20 factors of 5 and more factors of 2, so 20 zeros
+64419|alt|20 zeros ;; twenty
+64419|not|5 ;; 24
+63869|alt|-1/pi ;; decreasing by 1/pi
+63869|not|1/pi ;; -1/(2pi)
+63880|alt|-1 ;; negative 1
+63880|not|1 ;; i
+63881|alt|2pi-4sqrt(2) ;; 2pi-4sqrt2 ;; 2π-4√2
+63881|not|2pi ;; 2pi-4
+63890|not|-1/9 ;; 9
+63917|alt|96sqrt(3) ;; 96sqrt3
+63943|alt|2 and -2 ;; +-2 ;; -2, 2
+63943|not|2
+63963|alt|224pi
+63973|alt|144 ;; 144 base 16
+63973|not|324
+63991|alt|2sqrt(95) ;; 2sqrt95
+63998|alt|sqrt(130) ;; sqrt130
+63999|alt|1, 3 ;; 1 and 3 ;; first and third
+63999|not|2 and 3 ;; 1 and 2
+64037|not|3/4
+64051|not|1/6 ;; 5/36
+64069|not|168 ;; 47
+64075|alt|11 and 15 ;; 11, 15
+64075|not|11 ;; 15
+64084|alt|-1/3
+64084|not|1/3 ;; -2/3
+64106|alt|21025
+64107|alt|x=1/3
+64107|not|5 ;; 1/3 and 5
+64123|alt|slope 1/5, y-intercept -4/5 ;; 1/5 and -4/5
+64123|not|1/5 and 4/5 ;; 5 and -4
+64134|alt|quadrant 4 ;; fourth quadrant ;; IV
+64134|not|second ;; third
+64135|alt|-16/11 ;; -1 5/11
+64153|alt|radius 2sqrt(6), center (7,-4) ;; 2sqrt6 and (7,-4)
+64153|not|radius 24, center (7,-4) ;; radius 2sqrt(6), center (-7,4)
+64160|alt|(x-4) ;; (x+18) ;; x-4
+64160|not|x+4 ;; x-18
+64175|alt|2 and 5 ;; t=2 and t=5 ;; 2, 5
+64175|not|2 ;; 5
+64232|alt|2pi/7 ;; (2/7)pi
+64238|alt|1, 3, 4 ;; first, third, and fourth ;; I, III, IV
+64238|not|1 and 3 ;; 1, 2, 3
+64251|alt|-5 and -2 ;; -2, -5
+64251|not|-5 ;; 2 and -5
+64289|alt|infinity ;; positive infinity ;; +infinity
+64311|not|1/36 ;; 1/225
+64317|alt|sqrt(2) sine x ;; sqrt(2)sin(x) ;; sqrt2 sin x
+64317|not|sqrt(2) cosine x ;; 2 sine x
+64326|alt|4x^5y^3
+64344|alt|13 ;; 13 base 7
+64344|not|10
+64345|alt|16pi
+64424|alt|52 ;; 52 base 8
+64424|not|42 ;; 25
+64449|not|x^2+14x+113 ;; x^2-14x+65
+64484|alt|(-5,2) ;; x=-5, y=2
+64494|alt|2-x ;; f(x)=2-x
+64510|alt|sqrt(41) ;; sqrt41
+64526|alt|16:49 ;; 16 to 49
+64526|not|49/16 ;; 4/7
+64565|alt|180pi
+64565|not|150pi
+64570|alt|fri
+64570|not|thursday ;; saturday
+64579|alt|sqrt(35) ;; sqrt35
+64607|not|y=-2x-5 ;; y=-2x+5
+64646|alt|48+8sqrt(3) ;; 8sqrt(3)+48 ;; 48+8sqrt3
+64646|not|48 ;; 8sqrt(3)
+64658|alt|89298
+64666|alt|-4i+20k ;; -4i+0j+20k
+64675|alt|1 and 3 ;; 1, 3 ;; cube root of x and tangent of x
+64675|not|1 ;; 3
+64688|alt|none ;; no zeros ;; no zeroes
+64688|not|1 and 5 ;; 0
+64697|alt|y=x+5
+64725|alt|x=2, y=1 ;; (2,1) ;; 2, 1
+64734|alt|2pi/3
+64783|alt|(1,14,-16) ;; x=1, y=14, z=-16
+64789|alt|-2+2i ;; 2i-2
+64822|alt|(7,-3)
+64852|alt|-2, 8 ;; 8 and -2 ;; x=-2 or x=8
+64852|not|2 and 8 ;; -2
+64869|alt|radius 11, center (-6,2) ;; 11 and (-6,2)
+64886|alt|4sqrt(2) ;; 4sqrt2
+64887|alt|2:3
+64904|alt|x^2+y^2=196
+64940|alt|2i-4j
+64941|alt|36pi
+64957|alt|negative 12
+64957|not|12
+64975|alt|16pi
+64983|alt|1, 2, 4 ;; 1,2,4 ;; distance, collinearity, angle measure
+64983|not|1, 2, 3, 4 ;; 1 and 4
+65025|alt|(-2,5)
+65039|alt|6 1/3
+65039|not|-19/3
+65059|alt|2sqrt(58) ;; 2sqrt58
+65074|alt|12x-18
+65082|alt|1 and 2 ;; I and II ;; quadrants 1 and 2
+65093|alt|(-1-13i)/10 ;; -1/10-13i/10
+65099|alt|sine -15/17, tangent 15/8 ;; -15/17 and 15/8
+65099|not|15/17 and 15/8 ;; -15/17 and -15/8
+65185|alt|12sqrt(30) ;; 12sqrt30
+65207|alt|256
+65236|alt|quadrant 2 ;; II ;; second quadrant
+65237|alt|6 and 92 ;; 6, 92 degrees
+65237|not|6 and 22 ;; 92
+65265|alt|6pi-9sqrt(3) ;; 6pi-9sqrt3
+65287|alt|sqrt(17) ;; sqrt17
+65287|not|sqrt(68/3) ;; 17
+65295|alt|x=4-5t, y=-2-6t, z=8+2t ;; x=-5t+4, y=-6t-2, z=2t+8
+65331|alt|2sqrt(19) ;; 2sqrt19
+65347|alt|27sqrt(3) ;; 27sqrt3
+65356|alt|(3,1)
+65363|alt|x=8, y=-4, z=5 ;; (8,-4,5) ;; 8, -4, 5
+65373|alt|-3i+k ;; -3i+0j+k
+65386|alt|(-2,-1)
+65387|alt|86968
+65397|alt|pi/10
+65408|alt|0, -3 ;; -3 and 0 ;; x=0 and x=-3
+65408|not|0 ;; 3 and 0
+65409|alt|-198+10i ;; 10i-198
+65439|alt|radius 3, center (3,0) ;; 3 and (3,0)
+65439|not|radius 6, center (3,0) ;; radius 3, center (-3,0)
+65445|alt|(1,-2)
+65507|alt|129/10
+65517|alt|pi/6 ;; (1/6)pi
+65523|alt|-sqrt(3) ;; -sqrt3
+65523|not|sqrt(3)
+65580|alt|(-7,4)
+65581|alt|x=5/2
+65581|not|-7 ;; 5/2 and -7
+65595|alt|slope 1/3, y-intercept -2/3 ;; 1/3 and -2/3
+65595|not|1/3 and 2/3 ;; 3 and -2
+65605|not|-1/3 ;; 1
+65623|not|36 ;; 73
+65634|alt|sqrt(46) ;; sqrt46
+65635|alt|-5 and -2 ;; -2, -5
+65635|not|2 and 5 ;; -5
+65636|alt|-8-6i
+65650|not|16 ;; 18
+65669|not|8 ;; 10
+65677|not|1.3 ;; 1.5
+65686|alt|sqrt(85) ;; sqrt85
+65687|not|72 ;; 70
+65723|alt|-6/5 ;; -1 1/5
+65738|not|3.25 ;; 1.25
+65746|not|8 ;; 40320
+65747|alt|(-2,7) ;; x=-2, y=7
+65756|alt|-7
+65757|alt|25pi
+65774|not|perpendicular ;; parallel
+65775|alt|360pi
+65796|not|115 ;; 130
+65806|not|-3 ;; 48
+65807|alt|radius 5sqrt(2), center (4,-11) ;; 5sqrt2 and (4,-11)
+65807|not|radius 50, center (4,-11) ;; radius 5sqrt(2), center (-4,11)
+65816|alt|x+2 ;; x-36 ;; (x+2)
+65816|not|x-2 ;; x+36
+65817|alt|y=4x+2
+65820|not|1/12 ;; 6
+65840|alt|7x^3y^6
+65856|alt|25/3 ;; 8 1/3 ;; 8.33
+65856|not|-25/3 ;; 3/5
+65857|alt|33
+65865|alt|-1/3
+65875|alt|13, 17 ;; 13 or 17
+65875|not|13 ;; 17
+65880|alt|16/5 ;; 3.2 ;; 3 1/5
+65881|not|1/6 ;; 1/3
+65904|alt|-6/7
+65904|not|6/7 ;; 7/6
+65921|not|1/9 ;; 1/2
+65948|alt|(-2,2sqrt(3)) ;; x=-2, y=2sqrt3
+65949|alt|3 and 8 ;; t=3 and t=8
+65949|not|3 ;; 0 and 8
+65967|alt|432sqrt(3) ;; 432sqrt3
+65976|not|4 ;; 8
+65988|alt|-13 ;; (0,-13)
+65989|not|18/55 ;; 11/3
+65995|alt|-1 and 5 ;; -1, 5 ;; y=-1 and y=5
+65995|not|-2 and 4 ;; 4
+66009|not|2 ;; -3
+66019|not|22 ;; 24
+66039|alt|y=2x-6
+66046|alt|y=-2x-7
+66046|not|y=2x+7 ;; y=-2x+7
+66059|alt|(9,-5) ;; x=9, y=-5
+66069|not|14 ;; 9
+66077|alt|5/4 ;; 1.25 ;; 1 1/4
+66077|not|-4 ;; 4/5
+66113|alt|thurs ;; thu
+66113|not|wednesday ;; friday
+66128|not|4/9 ;; 9/27
+66129|alt|45pi
+66129|not|60pi ;; 15pi
+66138|alt|-11/2 ;; -5.5 ;; -5 1/2
+66138|not|11/2 ;; -16
+66139|not|5 ;; 156
+66144|alt|2e
+66145|alt|x^2+10x+74
+66145|not|x^2-10x+74 ;; x^2+10x+26
+66155|not|9 ;; 29
+66168|alt|2sqrt(5) ;; 2sqrt5
+66169|alt|2sqrt(6) ;; 2sqrt6
+66169|not|sqrt(32) ;; 24
+66178|alt|33 ;; 33 base 7
+66178|not|24 ;; 30
+66179|alt|-i+3k ;; -i+0j+3k
+66179|not|i-3k ;; i+3k
+66190|not|72 ;; 62
+66206|alt|sqrt(37) ;; sqrt37
+66221|alt|2pi/15
+66221|not|-pi/5 ;; pi/5
+66226|not|77 ;; 7
+66227|alt|-6
+66227|not|6 ;; 24
+66243|not|720 ;; 180
+66258|not|29 ;; 76
+66259|alt|x^2-6x+4
+66259|not|x^2-2x-4 ;; x^2-4x+4
+66272|alt|6x^2+5x-6
+66273|alt|2 ;; rectangle ;; only 2
+66273|not|1 and 2 ;; 2 and 4
+66284|alt|$729 ;; 729 dollars
+66299|alt|x=2, y=3 ;; (2,3) ;; 2, 3
+66313|not|0.57 ;; 1.43
+66317|alt|40/pi ;; 40/π
+66317|not|10 ;; 10/pi
+66326|alt|10/52 ;; 5/26
+66326|not|1/4 ;; 3/13
+66327|alt|10/11
+66327|not|-4 ;; 4
+66341|not|7 ;; 1
+66358|not|16 ;; 18
+66359|not|10 ;; 12
+66366|alt|-24
+66367|alt|25pi
+66376|alt|-12
+66377|alt|4-4i
+66393|alt|x=4/3, x=-4/3, y=4/3 ;; x=+-4/3 and y=4/3
+66393|not|x=4/3 and y=4/3 ;; y=12/9 only
+66404|alt|6.3 minutes
+66405|alt|2sqrt(62) ;; 2sqrt62
+66412|alt|-1/3
+66413|alt|48/5 ;; 9.6 ;; 9 3/5
+66429|not|8 ;; 48
+66437|alt|(-9,10,-22) ;; x=-9, y=10, z=-22
+66447|alt|7/13 ;; 7 to 13 ;; 7:13
+66447|not|7/12 ;; 3/13
+66454|not|7/11 ;; 7/4
+66455|alt|5+6i
+66455|not|5-6i ;; 6+5i
+66464|alt|13225
+66486|alt|-48
+66487|alt|sine -12/13, tangent 12/5 ;; -12/13 and 12/5 ;; -12/13 and 2.4
+66487|not|-12/13 and -12/5 ;; 12/13 and 12/5
+66497|alt|radius sqrt(31), center (4,-9) ;; sqrt31 and (4,-9)
+66497|not|radius 31, center (4,-9) ;; radius sqrt(31), center (-4,9)
+66507|not|4 ;; 69
+66515|alt|-17/29
+66528|alt|18/125 ;; 0.144 ;; 14.4%
+66529|alt|59/3 ;; 19 2/3 ;; 19.67
+66536|alt|x^2+y^2=256
+66537|not|12/7 ;; 12
+66548|alt|1 and 4 ;; first and fourth ;; quadrants 1 and 4 ;; I and IV
+66548|not|first and second ;; third and fourth
+66549|not|-1/55 ;; 11/20
+66565|not|112 ;; 140
+66575|alt|-26/3 ;; -8 2/3
+66575|not|26/3 ;; -8
+66580|alt|-7
+66581|alt|e
+66592|alt|6x
+66593|alt|absolute value 15sqrt(6), angle 33 ;; 15sqrt6 and 33
+66593|not|15sqrt(6) and 393 ;; 15sqrt(6) and 123
+66612|alt|14pi
+66613|alt|-97
+66623|alt|14sqrt(30) ;; 14sqrt30
+66637|not|140 ;; 91
+66646|alt|2sqrt(5) ;; 2sqrt5
+66647|not|6 ;; 0
+66657|alt|9pi sqrt(3) ;; 9sqrt(3)pi
+66666|alt|11 and -7 ;; -7 and 11 ;; x=11 or x=-7
+66666|not|11 ;; 7 and -11
+66667|alt|y=4x+5
+66678|alt|12x-28
+66679|alt|-8
+66685|not|14 ;; 24
+66698|not|512 ;; 125
+66707|alt|64
+66708|alt|-64
+66708|not|64 ;; -64i
+66727|not|18 ;; 22
+66728|not|28 ;; 30
+66735|not|87 ;; 51
+66736|alt|3/7
+66748|alt|1705
+66757|alt|42
+66757|not|168 ;; 6
+66766|alt|1.875
+66775|not|38 ;; 40
+66776|alt|5/6
+66776|not|3/5 ;; 1/2
+66792|alt|65+142i
+66801|alt|34
+66802|alt|sqrt(6) ;; sqrt6
+66802|not|sqrt(30)/2 ;; 6
+66817|alt|-1/14
+66817|not|1/14 ;; -1/7
+66818|alt|3x^2+8x+2
+66818|not|3x^2-8x+2 ;; x^2+8x+2
+66827|alt|64
+66828|alt|6i+4j-2k
+66833|alt|1/12
+66834|alt|54
+66834|not|-54 ;; 36
+66844|not|36 ;; 26
+66857|alt|21
+66858|alt|41/96
+66858|not|55/96
+66867|alt|5x^4y^8
+66868|alt|x^2+18x+106
+66868|not|x^2-18x+106 ;; x^2+18x+26
+66896|alt|(-2,7) ;; x=-2, y=7
+66909|alt|(-9,-6)
+66910|not|4 ;; 6
+66915|not|5 ;; 3
+66916|alt|4pi/15
+66933|alt|3/2 ;; 1.5
+66933|not|2/3 ;; -3/2
+66934|alt|19/3 ;; 6.33
+66934|not|7 ;; 20/3
+66943|alt|4
+66944|not|7735 ;; 7800
+66949|alt|100 and 140 ;; 140 and 100 ;; 100, 140
+66949|not|100 ;; 140 and 80
+66950|alt|0.15
+66959|not|12 ;; 14
+66960|not|888 ;; 252
+66973|alt|50pi
+66973|not|72pi ;; 60pi
+66974|alt|48sqrt(3) ;; 48sqrt3
+66983|alt|(2,-7)
+66984|not|220 ;; 1728
+66997|alt|monte carlo methods ;; monte carlo simulation ;; monte carlo method
+66997|not|markov chain ;; las vegas
+67001|alt|-27
+67002|alt|27/32 ;; 0.84375
+67002|not|9/16 ;; 3/4
+67014|alt|4e^2 ;; 4e²
+67018|alt|432pi
+67030|alt|4/3 ;; 1 1/3
+67041|alt|113
+67042|not|124 ;; 33
+67060|alt|-2
+67083|not|18 ;; 37
+67084|not|35/52 ;; 13/7
+67097|not|70 ;; 145
+67098|alt|-7 and -3 ;; -3, -7
+67098|not|3 and 7 ;; -7
+67109|alt|30
+67110|alt|3-4i
+67110|not|3+4i ;; -4+3i
+67122|not|15 ;; 17
+67124|alt|y=2x-6
+67124|not|y=2x+6 ;; x=-1/2
+67135|alt|48
+67135|not|24 ;; 36
+67136|alt|-19/23
+67147|alt|3200
+67148|alt|72/25 ;; 2.88 ;; 2 22/25
+67148|not|2/3 ;; 18/5
+67167|alt|49/4 ;; 12 1/4 ;; 12.25
+67167|not|-49/4 ;; 4/7
+67168|not|105 ;; 90
+67179|alt|15
+67180|alt|sqrt(14) ;; sqrt14
+67192|not|19 ;; 17
+67201|not|5 ;; 80
+67202|alt|slope -2/3, y-intercept -11/3 ;; -2/3 and -11/3 ;; -2/3 and -3 2/3
+67202|not|slope 2/3 and y-intercept 11/3 ;; slope -3/2 and y-intercept -7
+67213|alt|-15
+67214|not|6 ;; 8
+67225|alt|11
+67226|alt|38/9 ;; 4 2/9
+67235|alt|2sqrt(14) ;; 2sqrt14
+67236|not|10 ;; 8
+67247|alt|320
+67248|alt|25/3 ;; 8 1/3 ;; 8.33
+67259|alt|smallest 1/6, largest 10 ;; 1/6 and 10
+67259|not|smallest 1/10, largest 6 ;; 1 and 10
+67260|alt|120
+67260|not|2401 ;; 210
+67270|alt|-236+115i
+67270|not|-236-115i ;; 236+115i
+67281|not|5 ;; 3
+67282|not|12 ;; 14
+67293|alt|2 ;; parallelogram
+67293|not|1 and 2 ;; 3
+67294|alt|14/15
+67303|alt|11
+67304|alt|185pi
+67304|not|740pi ;; 185
+67315|alt|-5, -4, 4, 5 ;; +-4 and +-5 ;; 4, 5, -4, -5
+67315|not|-3, 4, 5 ;; 4 and 5
+67316|alt|8pi/21
+67316|not|4pi/21 ;; 8pi/15
+72896|q|["11/4 pounds","1 1/4 pounds"]|1 5/12 + 11/4 is 4 1/6; the key 2 2/3 fits 1 1/4 pounds of apples, so the mixed number lost its space.
+73493|a|10,269|10269 has digits 1,0,2,6,9 (sum 18, divisible by 9) and is smaller than 10278.
+67327|not|-81 ;; 27
+67349|alt|5sqrt(2) ;; 5*sqrt(2) ;; sqrt(50)
+67350|alt|11, 4 ;; (11,4)
+67361|alt|20e^2 ;; 20*e^2
+67362|alt|4i-2j-k ;; (4,-2,-1) ;; <4,-2,-1>
+67328|not|1/2 ;; 1/4
+67373|not|156 ;; 159
+67384|alt|3555
+67395|alt|sqrt(10) ;; sqrt10
+67396|alt|73, 116 ;; 116 and 73 ;; 116, 73
+67396|not|73 ;; 116
+67408|alt|-14
+67411|alt|-1/3
+67412|not|47 ;; 94
+67424|alt|-9 ;; y = -9
+67436|alt|3m^2-24m+29 ;; 3m²-24m+29
+67485|alt|-3, -5 ;; (-3,-5)
+67498|alt|y=3x+9
+67519|alt|4x^3*y^3 ;; 4x³y³
+67590|not|1/39
+67608|alt|-4, 25 ;; (-4,25)
+67635|alt|16k
+67647|alt|2x-4
+67689|alt|y=-2x
+67706|alt|2:1 ;; 2 to 1
+67718|alt|30, 61 ;; 30 and 61 ;; abs value 30 and angle 61
+67730|alt|1 horizontal and 1 vertical ;; one of each ;; 1 and 1
+67730|not|one horizontal and two vertical ;; two vertical
+67738|alt|anova ;; analysis of variance
+67738|not|t-test ;; chi-square test
+67740|alt|5sqrt(13) ;; sqrt(325)
+67763|alt|ENE ;; east northeast
+67763|not|northeast ;; east
+67764|alt|6e-4 ;; 6*e-4
+67778|alt|1 and 3 ;; 1,3 ;; points 1 and 3
+67778|not|1 ;; 1, 2, 3
+67831|alt|-3, 2 ;; (-3,2)
+67832|alt|4x^2+8x+7
+67853|alt|sqrt(5) ;; sqrt5
+67853|not|sqrt(2) ;; 5
+67877|not|8 ;; -2
+67878|alt|pi/10 ;; 0.1pi
+67899|alt|48pi
+72386|alt|x²+24x+144
+72461|not|10
+72537|not|9 ;; 30
+72581|not|2030
+72632|alt|6.4x10^8 ;; 6.4*10^8 ;; 6.4e8
+72639|alt|351pi
+72677|not|14
+72692|alt|y = x - 8
+72739|alt|0 or 2 ;; 2 or 0 ;; 0, 2
+72739|not|1
+72767|alt|x^2+6x+2
+72784|alt|24pi
+72801|alt|-18x+3x^2
+72819|alt|-3, -5 ;; (-3,-5)
+72883|alt|4pi
+72907|alt|63pi
+72943|alt|18pi
+72944|alt|y=2
+72955|alt|3 and 4 ;; 3,4
+72985|not|fourth ;; second
+73096|alt|84pi
+73126|alt|64pi
+73136|not|fourth ;; second
+73150|alt|2sqrt(58) ;; sqrt(232)
+73212|alt|1,3,4 ;; 1 3 and 4
+73218|alt|16sqrt(pi) ;; 16*sqrt(pi)
+73218|not|16pi
+73233|alt|4sqrt(105)
+73247|alt|44 and 56 ;; 56 and 44 ;; 44, 56
+73247|not|68 ;; 44
+73288|alt|1, 2 ;; 1 and 2
+73288|not|1 ;; 2
+73301|not|58.5
+73369|alt|1,0,0 ;; 1 0 0 ;; (1,0,0)
+73399|alt|153pi
+73406|not|2 ;; 1/4
+73407|alt|32sqrt(3)
+73418|alt|log(80) ;; log80
+73456|not|2 ;; 35
+73468|alt|48pi
+73476|not|43 ;; 45
+73487|alt|9.6 ;; $9.60
+73493|alt|10269
+73506|alt|-25
+73526|alt|2
+75151|a|x^5y^2|(x^3 y)(x^2 y) = x^5 y^2, the y exponents add.
+75891|a|-8xy - 4x + 6y|12xy - 20yx = -8xy, not -10xy.
+75918|rm||Both the identity choice and the infinite-solutions choice are true for 3x + 9 = 9 + 3x.
+73553|alt|-(x+1)/(2x) ;; (-x-1)/(2x)
+73555|alt|[[3/8,-1/8],[-1/8,3/8]] ;; 3/8 -1/8 -1/8 3/8
+73561|not|-20
+73563|not|5/4
+73570|alt|-sqrt(3)/3 ;; -1/sqrt(3)
+73572|not|1 to 5 ;; 1/5
+73573|alt|sqrt(2)/2 ;; 1/sqrt(2)
+73575|not|13/9 ;; 2/11
+73580|alt|y<1 ;; (-infinity, 1)
+73583|alt|0.375
+73600|alt|5pi/6
+73601|alt|[[-10,3],[4,14]] ;; -10 3 4 14
+73602|alt|pi/6
+73603|alt|e^3
+73604|alt|15/2
+73604|not|7
+73605|alt|x>-2 and x<=2
+73607|alt|e^-1
+73609|alt|sqrt(3)/3 ;; 1/sqrt(3)
+73613|alt|-12x^3/(5yz^2)
+73615|alt|10pi/3
+73618|alt|-8ab^2c*sqrt(5c)
+73621|alt|12i/7 ;; (12/7)i
+74684|not|7 ;; 9
+74694|not|11 ;; 12
+74714|alt|hectare and acre ;; acre, hectare
+74748|alt|1,000,000 ;; 1000000 ;; one million
+74766|alt|5 and 11 ;; 5, 11 ;; 11 and 5
+74792|alt|associative property
+74792|not|commutative ;; distributive
+74802|alt|16:50 ;; 16 hours and 50 minutes ;; 16h 50m
+74810|alt|parallel lines
+74842|alt|3.28e-10 ;; 3.28x10^-10
+74853|alt|41.25 ;; $41.25
+74862|alt|-6x + 18y - 9
+74863|not|35
+74892|alt|4*10^5
+74908|alt|-0.1
+74909|not|80
+74926|alt|1600 yards, 1 mile, 2 kilometers
+74960|not|360
+74984|alt|1, 2 ;; 1 and 2
+75004|alt|10 dimes and 5 quarters ;; 10 and 5 ;; 10, 5
+75004|not|5 dimes and 10 quarters
+75012|alt|2.80 ;; $2.8
+75022|alt|50, 130, 130 ;; 130, 130, 50
+75041|alt|4 terms, coefficient -1 ;; 4 and -1 ;; 4, -1
+75041|not|4 and 1
+75051|alt|y intercept ;; the y-intercept
+75060|alt|5^3, 200^1, 3^5, 20^2 ;; 125, 200, 243, 400
+75079|alt|400 ;; $400
+75088|alt|1, 2 ;; 1 and 2
+75098|alt|x>=2
+75115|alt|100000 ;; $100,000
+75115|not|75000 ;; 125000
+75123|alt|1, 3 ;; 1 and 3
+75186|alt|-1, 1 ;; (-1,1)
+75222|alt|2*3*3*5 ;; 2*3^2*5
+75241|alt|right triangle
+75249|alt|300 ;; $300
+75258|not|87
+75297|alt|-1, -9, -17 ;; -1 -9 -17
+75366|alt|the slope
+75383|alt|2000 ;; $2,000
+75401|alt|25% ;; 25 percent
+75411|alt|fractal geometry ;; fractal
+75430|not|12.8
+75476|not|four
+75504|alt|1 5 10 10 5 1
+75514|not|62.8
+75526|alt|4 ;; 4 coins
+75526|not|3 ;; five
+75585|alt|83 ;; 83 percent
+75620|alt|improper
+75625|alt|null set ;; the empty set
+75658|alt|25 ;; 25 percent
+75658|not|14
+75671|alt|4 pi r^2 ;; 4*pi*r^2
+75691|alt|quotient 5, dividend 15, divisor 3 ;; 5, 15, 3
+75692|alt|x^2+14x+49
+75724|alt|540 degrees ;; 540
+75727|alt|5 ;; 5 miles
+75741|alt|15 ;; 15 percent
+75760|alt|-8, 1/5, 0 ;; 0, 1/5, -8
+75799|alt|primes ;; prime
+75808|alt|50 ;; $50
+75810|alt|(x-2)(x+5)
+75823|alt|(x-1)(x-5)=0 ;; (x-1)(x-5)
+75827|alt|foot, rod, kilometer, mile ;; feet, rod, kilometer, mile
+75833|alt|no solutions ;; none
+75853|alt|1/2 ;; 0.5
+75898|not|1
+75905|alt|1, 2, 11, 22 ;; 1 2 11 22
+76178|rm||W is false (exterior angles sum to 360, not 720) and Y is false (a square is regular), so two choices fit NOT true
+76516|q|["188 cubic centimeters","188 square centimeters"]|surface area is measured in square units
+76867|rm||All four choices (-1.5, 0, 1/3, 2) are rational, so none is NOT rational
+76955|rm||An octagon with all angles 135 and a hexagon with all angles 120 are equiangular but not necessarily regular, as is the isosceles triangle
+77117|a|(1, -3)|first image is the y-axis reflection of (-1, -3), which is (1, -3); (-3, 1) is the second image
+75919|alt|12 13 14 ;; 12, 13, 14
+75919|not|12 and 13
+75935|alt|108 degrees
+75974|alt|132 ;; $132
+75983|alt|590700
+75984|alt|23, 29 ;; 23 29
+75984|not|23 ;; 21 and 27
+76000|alt|75
+76018|not|22 ;; -14
+76019|alt|6.34e5 ;; 6.34 x 10^5
+76036|alt|33, 63 ;; 33 and 63
+76036|not|33 ;; 3, 11, 53
+76089|alt|-16, 1, 9, 27
+76099|alt|8e5 ;; 8 x 10^5
+76159|alt|-17 ;; loss of 17 yards ;; 17 yard loss
+76159|not|gain of 17
+76223|alt|median 25 mean 28 mode 25 ;; 25, 28, 25
+76248|alt|31400
+76256|alt|no solutions ;; none ;; no real solution
+76257|alt|16, -16 ;; +-16 ;; x=16 or x=-16
+76257|not|16
+76394|alt|1/2
+76394|not|2 ;; -1/2
+76446|alt|(7x - 8)(7x + 8)
+76455|alt|5pi
+76455|not|10pi ;; 5
+76463|alt|30pi
+76463|not|90pi ;; 60pi
+76541|alt|-2
+76568|alt|24pi
+76568|not|72pi ;; 48pi
+76594|alt|(x+2)(x^2-2x+4)
+76594|not|(x+2)(x^2+2x+4)
+76604|alt|1 ;; quadrant I ;; first quadrant
+76604|not|2 ;; quadrant IV
+76614|alt|78pi
+76614|not|60pi ;; 48pi
+76633|alt|zero ;; none
+76633|not|1 ;; 2
+76647|alt|negative 3
+76647|not|1/3 ;; 3
+76715|alt|1/1075
+76715|not|1075
+76743|alt|9pi
+76754|alt|1500 below sea level ;; -1500 feet ;; 1500 feet below sea level
+76754|not|1500 above sea level
+76799|alt|(5, 0) ;; x=5, y=0 ;; x=5 y=0
+76799|not|x=0, y=5 ;; x=5
+76802|alt|50 percent
+76828|alt|outlier
+76845|alt|1, 2, 3, 4, 6, 12 ;; 1 2 3 4 6 12
+76845|not|1, 2, 3, 4, 6
+76851|alt|4pi r^2 ;; 4*pi*r^2
+76943|alt|negative 6
+77001|alt|60 ;; 60 degrees
+77168|alt|7x^3 - 6x^2 + 3pi - 20 ;; 3pi + 7x^3 - 6x^2 - 20
+77234|alt|5e14 ;; 5 x 10^14
+77234|not|5 x 10^13 ;; 2 x 10^14
+77241|alt|(3y - 2)(5y + 3)
+77241|not|(5y - 3)(3y + 2)
+77269|alt|x > -3 and x <= 10 ;; (-3, 10]
+77269|not|-3 <= x < 10 ;; -3 < x < 10
+77325|alt|10 ;; 10 C ;; 10 degrees Celsius
+77347|alt|one
+77347|not|0
+77364|alt|pi
+77364|not|2pi ;; 1
+77392|alt|x = 0.75 ;; x = 3/4
+77392|not|x = -3/4 ;; y = 3/4
+77403|alt|(3,-1)
+77443|alt|x=4, x=-3 ;; 4, -3 ;; (4,0), (-3,0)
+77443|not|(-4, 0) and (3, 0)
+77531|alt|22
+77559|alt|126
+77559|not|54
+77586|alt|3, 6, 8, 10, 12 ;; min 3 Q1 6 median 8 Q3 10 max 12
+78486|rm||y = 3^x also does not pass through the origin (y = 1 at x = 0), as well as x = 5
+78944|a|1/72|3/216 reduces to 1/72 in lowest terms
+79035|a|X|a^x + a^(-x) = b has one real solution only when b = 2 (x = 0), so exactly one value of b
+77603|alt|95 ;; 95 percent
+77603|not|68% ;; 99.7%
+77616|alt|y + x
+77625|alt|zero
+77625|not|12
+77626|alt|2pi
+77626|not|4pi ;; 2
+77638|alt|20pi
+77638|not|16pi ;; 28pi
+77646|alt|180pi
+77646|not|108pi ;; 144pi
+77667|alt|sqrt(41) ;; sqrt41
+77667|not|sqrt(41)/2
+77696|alt|27, 29 ;; 27 and 29
+77734|alt|x > -0.5 ;; -1/2 < x
+77734|not|x < -1/2 ;; x > 1/2
+77790|alt|x = 5 or x = -1 ;; 5, -1 ;; -1, 5
+77790|not|x = 5 ;; x = 5 or x = -5
+77791|alt|x <= -1/9
+77858|alt|120 degrees
+77914|alt|all real numbers except 0 ;; x not equal to 0
+77914|not|all real numbers ;; x > 0
+77920|alt|sqrt(13)
+77939|alt|-3 and 15 ;; 15, -3
+77939|not|15 ;; -3
+77959|alt|6 and 12 ;; 6, 12
+77959|not|8 and 12 ;; 6 and 8
+77967|alt|8:00 am ;; 8 am ;; 8:00
+77978|alt|19 percent ;; 19
+77978|not|20% ;; 21%
+77996|alt|12, 48 ;; 48 and 12
+77996|not|12 ;; 48
+78006|alt|7i + 11 ;; 11+7i
+78006|not|12 + 7i ;; 11 + i
+78017|alt|16pi
+78017|not|48pi ;; 16pi/3
+78056|alt|mode 90 median 83 range 39 ;; 90, 83, 39
+78099|alt|22.94
+78099|not|22.95 ;; 22.93
+78119|alt|30 ;; 30 degrees
+78119|not|60 ;; 45
+78139|alt|2880
+78139|not|2700 ;; 2520
+78161|alt|6, 8, 14 ;; 6 8 14
+78161|not|6 and 8 ;; 8, 14
+78175|alt|quadrant III ;; 3 ;; third
+78175|not|II ;; I
+78197|alt|3sqrt(5 - x) ;; g(x) = 3sqrt(-x + 5)
+78212|alt|von Koch snowflake
+78240|alt|3 ;; quadrant III ;; third quadrant
+78240|not|I ;; II
+78269|alt|135
+78269|not|45 ;; 55
+78309|alt|20 and 70 ;; 20, 70
+78309|not|70 ;; 20
+78326|alt|10 and 30 ;; 10, 30
+78326|not|30 and 20 ;; 10 and 40
+78337|alt|190, 210
+78337|not|190 ;; 210
+78338|alt|p <= -7 or p >= 3
+78338|not|-7 <= p <= 3 ;; p >= 3
+78385|alt|20pi
+78417|not|0 ;; 17
+78428|alt|1, 3, 4 ;; I, III, IV ;; quadrants 1, 3 and 4
+78428|not|1, 2, 3 ;; II
+78429|alt|y = -x/5 + 0.7 ;; y = -0.2x + 0.7
+78450|alt|0, 1, 2, 3, 4 ;; 0 through 4
+78450|not|0, 1, 2 ;; 1, 2, 3, 4
+78498|alt|4pi/3 ;; (4/3)pi
+78553|alt|7 and -5 ;; v = 7 or v = -5 ;; -5, 7
+78553|not|7 ;; -7, 5
+78557|alt|250pi
+78557|not|250 ;; 25pi
+78565|alt|no solutions
+78565|not|infinitely many solutions
+78575|alt|-8sqrt(3)
+78575|not|8sqrt(3) ;; -2sqrt(3)
+78600|alt|domain x >= 2, range y >= 5
+78600|not|domain x > 2 ;; range y >= 0
+78631|alt|all four ;; 1, 2, 3, 4 ;; 1234
+78631|not|1, 2, 3 ;; 2 and 4
+78643|alt|1800
+78643|not|1620 ;; 2160
+78747|alt|3, -3 ;; x = 3 or x = -3 ;; +-3
+78747|not|3 ;; -3
+78759|alt|it doubles ;; doubled ;; multiplied by 2
+78759|not|quadruples ;; triples
+78760|alt|sqrt(41)
+78760|not|5 ;; 41
+78786|alt|1:1
+78816|alt|3, 4, -2, 1 ;; {-2, 1, 3, 4}
+78854|alt|discriminant 241, 2 irrational
+78854|not|2 rational, 0 irrational
+78889|alt|parabola, y = (x-5)^2 - 4
+78889|not|hyperbola ;; y = (x+5)^2 - 4
+78952|alt|(1,2), x=1, 2
+79031|alt|10 and 0 ;; speed 10, velocity 0
+79031|not|0 and 10 ;; speed 0
+79097|alt|S O X ;; s, o, x
+79097|not|M, T ;; S and O
+79119|alt|3, -3 ;; +-3 ;; x = +-3
+79119|not|3 ;; 5
+79133|alt|71 73 79 ;; 71, 73, and 79
+79133|not|71, 73 ;; 71, 73, 79, 81
+79250|alt|1/9, -1/9 ;; +-1/9
+79250|not|9 ;; +-9
+79437|alt|2pi ;; 2pi inches
+79437|not|4pi ;; pi
+79461|alt|1/4 ;; 0.25
+79461|not|1/2 ;; 4
+79473|alt|1/2 ;; 0.5 ;; 50%
+79473|not|1/4 ;; 1/3
+79653|a|36|moderator note "(answer is unitless)" left in the key
+79505|alt|x+110 ;; 110+x
+79513|alt|32pi-64 ;; 32pi - 64
+79513|not|64-32pi ;; 32pi
+79526|alt|sqrt(2) ;; root 2
+79526|not|2 ;; 1
+79531|alt|6a^2b*sqrt(2b) ;; 6a^2b sqrt(2b)
+79532|not|2
+79543|alt|1.2x10^11 ;; 1.2*10^11
+79543|not|1.2x10^10 ;; 1.2x10^-11
+79544|alt|600
+79544|not|100% ;; 6%
+79555|alt|6 and 15 ;; 6, 15
+79555|not|15 and 6 ;; 0 and 15
+79558|alt|360 ;; 360 degrees
+79559|alt|5sqrt(3) ;; 5*sqrt(3)
+79583|not|800 ;; 3200
+79595|alt|-4 +/- 2sqrt(5) ;; -4+2sqrt(5), -4-2sqrt(5)
+79608|not|-3 + 4i ;; 3 - 4i
+79619|alt|(-2,-4) and (4,2) ;; (4,2), (-2,-4)
+79653|alt|36 degrees
+79653|not|18 ;; 72
+79664|not|-54 ;; 36
+79665|alt|122 ;; 122 degrees
+79693|alt|50 and 100 ;; 50, 100
+79725|alt|1x10^10 ;; 1*10^10
+79767|alt|220 ;; 220 degrees
+79767|not|140 ;; 70
+79768|alt|12sqrt(5) ;; 12*sqrt(5)
+79776|not|symmetric ;; reflexive
+79850|alt|2.125 and 212.5% ;; 2.125, 212.5%
+79860|alt|48pi
+79891|alt|(3^4)^x ;; 3^(4*x)
+79924|alt|1:8
+79924|not|1/4 ;; 1/2
+79944|alt|transitive property ;; transitivity
+79973|alt|median 90, mean 88.4 ;; 90 and 88.4
+79985|alt|y=6x-16
+80006|alt|96%
+80028|alt|8pi
+80059|alt|150 ;; 150 dollars
+80073|alt|pi, 22/7, sqrt(10) ;; pi<22/7<sqrt(10)
+80083|alt|mixed fraction, decimal ;; 2, 3
+80124|alt|2250
+80186|alt|10/30
+80245|alt|403 base 6 ;; 403_6
+80276|alt|33.1% ;; 33.1 percent
+80276|not|10 ;; 3.31
+80309|alt|1/2 ;; 1 to 2
+80318|alt|40, 70, 100 ;; 40, 70, and 100 ;; 100, 70, 40
+80318|not|40 and 70 ;; 70 and 100
+80330|alt|210 degrees
+80330|not|150 ;; 75
+80397|alt|sqrt(146) and 4sqrt(6) ;; 4sqrt6 and sqrt146
+80397|not|4sqrt(6) ;; sqrt(146)
+80459|not|50 ;; 225
+80482|alt|3sqrt(2), 6, 6sqrt(2) ;; 3sqrt2, 6, 6sqrt2
+80483|alt|-127
+80483|not|17 ;; -144
+80502|alt|x=-2, x=6 ;; -2 and 6 ;; 6, -2
+80502|not|2, -6
+80535|alt|(3,-4)
+80535|not|(-3,4)
+80576|alt|0 and 9 ;; 0, 9 ;; x=0, x=9
+80576|not|9 ;; 0
+80666|alt|40 ;; 40 dollars ;; $40
+80666|not|20
+80725|alt|2 13/20 ;; 53/20
+80735|alt|7 and 9 ;; 9 and 7
+80736|alt|(x+2)/(x-3)
+80739|alt|1 3 2 ;; tetrahedron, octahedron, dodecahedron
+80739|not|1, 2, 3
+80768|alt|4x^9/(3y^3) ;; (4/3)x^9y^-3
+80774|alt|17, 19 ;; 19 and 17
+80796|alt|11x^5+6x^3-24x^2-7x
+80863|alt|5 ft 0 in ;; 5 feet, 0 inches
+80879|alt|-3 and -5/2 ;; sum -3 product -5/2
+80879|not|3 and 5/2 ;; sum -3 product 5/2
+80885|alt|statement 1 ;; 1 only
+80885|not|2 ;; 1 and 3
+80892|alt|all ;; 1, 2, and 3 ;; 1,2,3
+80956|alt|99.2%
+80956|not|20 ;; 80
+80977|alt|1, -1 ;; +-1 ;; x=1, x=-1
+81092|alt|9
+81092|not|10
+81172|alt|240/7 ;; 34 and 2/7
+81172|not|120/7
+81207|alt|(3sqrt(3))/4 ;; 3sqrt3/4
+81207|not|sqrt(3)/4
+81208|alt|1/2 ;; 0.5
+81231|alt|p/2 ;; 0.5p
+81242|alt|2 2/5
+81258|not|112 ;; 224
+81262|alt|4/15
+81274|not|3 ;; 3yz
+81297|alt|1, 3 ;; 1 and 3
+81297|not|1 and 4 ;; 2 and 4
+81338|alt|1, 4
+81338|not|1 and 2 ;; 1, 2, 4
+81369|alt|1, 4
+81369|not|1, 3, 4 ;; 1 and 2
+81403|not|5 ;; -1/5
+81420|alt|zero ;; no real solutions
+81435|alt|16sqrt(3) ;; 16*sqrt(3)
+81459|alt|160pi ;; 160pi liters
+81472|not|3 ;; 6
+81476|not|3 ;; 1/3
+81487|alt|3.25x10^6 ;; 3.25*10^6
+81488|alt|75, 120 ;; 120 and 75
+81488|not|75 ;; 120
+81496|alt|6sqrt(10)
+81504|alt|100-25pi ;; 100 - 25pi
+81504|not|25pi-100 ;; 100-25
+81526|alt|126 ;; 126 dollars
+81543|alt|6sqrt(pi)
+81543|not|6pi ;; 3pi
+81551|alt|3sqrt(13)
+81560|alt|4200
+81570|not|105 ;; 105pi^2
+81589|alt|85 degrees
+81590|alt|6, 6 ;; mean 6 median 6
+81600|alt|1 and 2 ;; parallel and intersecting
+81600|not|1, 2, 3 ;; 1
+81627|alt|vertical ;; vertical angles
+81627|not|3 and 4 ;; 1, 2, 3, 4
+81641|alt|32sqrt(3)
+81641|not|64sqrt(3) ;; 32
+81644|not|360 ;; 27.8
+81673|alt|-sqrt(7) ;; -root 7
+81673|not|sqrt(7) ;; -7
+81680|alt|520000
+81685|alt|y=2x
+81738|alt|(0,1)
+81739|alt|240000
+81745|alt|(3,-4)
+81745|not|(-3,4) ;; (-3,-4)
+81755|not|1, 2, 3
+81763|alt|96sqrt(3)
+81785|alt|40pi
+81785|not|36pi
+81799|alt|25/4
+81802|alt|(-6,0) ;; x=-6
+81816|alt|-2, 5 ;; x=-2 and x=5
+81816|not|5 ;; 0 and 5
+81851|alt|sqrt(29)
+81856|alt|96%
+81856|not|40 ;; 1.96
+81857|alt|y=-3x-2
+81898|alt|12, -6 ;; -6 and 12 ;; x=-6, x=12
+81905|alt|7, -2 ;; x=7 y=-2
+81938|alt|90x^3
+81949|alt|(-4,2)
+81990|alt|140 ;; 140 degrees
+81991|alt|8sqrt(2)
+81998|alt|6sqrt(3)
+81999|not|64/125 ;; 16/125
+82019|alt|3x10^5 ;; 3*10^5
+82030|alt|quadrant 3 ;; quadrant III
+82055|alt|1, 3, 4
+82055|not|1, 2, 3, 4 ;; 1 and 4
+82081|alt|2 and 3
+82086|alt|5sqrt(2)
+82102|alt|(2/3, -26/3) ;; (2/3,-8 2/3)
+82128|alt|120 shelves
+82159|alt|1.3x10^7 ;; 1.3*10^7
+82166|not|2 ;; 200
+82167|alt|-8 and 15 ;; 15, -8 ;; x=-8, x=15
+82185|alt|-2+sqrt(3) ;; sqrt(3)-2
+82253|alt|15sqrt(2)
+82253|not|15
+82274|not|5 ;; 3
+82298|not|2905
+82314|alt|6.74x10^4 ;; 6.74*10^4
+82329|not|-4/7 ;; 7/4
+82348|alt|5sqrt(6)
+82354|alt|5sqrt(10)
+82358|alt|2*3*7^2 ;; 2*3*7*7
+82376|alt|2, -1/2 ;; x=2, x=-1/2
+82385|not|3/7 ;; 7/3
+82420|alt|(-4,-2)
+82436|alt|24sqrt(pi)
+82447|alt|y=-x+5
+82459|alt|2, 5, 11 ;; 2 5 11
+82460|alt|304
+82479|alt|12sqrt(3)
+82480|not|22 ;; 88
+82489|not|5280 ;; 21120
+82507|alt|0 and 7 ;; 0, 7
+82507|not|1 and 8 ;; 0 and 8
+82508|alt|3 and -7/4 ;; sum 3, product -7/4
+82508|not|3 and 7/4 ;; -3 and -7/4
+82516|not|9 ;; 7
+82520|not|32 ;; 11
+82556|not|25 ;; -11
+82594|alt|all three ;; 1, 2, and 3
+82594|not|2 and 3 ;; 1 and 3
+82614|not|37.5 ;; 62.5
+82636|alt|(x-9) ;; (x+8)
+82636|not|x+9 ;; x-8
+82645|alt|6.5 pounds
+82668|alt|8 pi ;; 8pi
+82669|alt|-1 1/3 ;; -4/3
+82669|not|4/3 ;; -3/4
+82689|alt|25431
+82699|alt|15/4 ;; 3 3/4
+82699|not|4 ;; 1.875
+82706|alt|-6 and -5 ;; 2, 3
+82706|not|1 and 2 ;; 3
+82737|alt|29/5 ;; 5 4/5
+82750|alt|3, 7 ;; 3 and 7
+82750|not|4 and 6 ;; 2 and 8
+82768|alt|4+sqrt(10) ;; sqrt(10)+4
+82769|alt|98589
+82772|not|3/7 ;; -7/3
+82805|alt|24sqrt3 ;; 24 sqrt(3)
+82816|alt|quadrant 3 ;; III ;; third quadrant
+82847|alt|sqrt(110)
+82919|alt|96pi ;; 96 pi
+83009|alt|y=-x/2+2 ;; y=-1/2x+2 ;; y=-0.5x+2
+83050|alt|-8, -1, 1 ;; x=-8, -1, 1
+83050|not|-8 and 1 ;; -1 and 1
+83059|alt|5.5 and 6 ;; 5.5, 6 ;; 11/2 and 6
+83059|not|6 and 5.5
+83097|alt|2/25 ;; 0.08
+83132|alt|2 ;; quadrant 2 ;; II
+83132|not|first ;; third
+83139|alt|2.15 ;; 2 3/20
+83207|alt|cube root of 36 to 3 ;; 36^(1/3) to 3 ;; cbrt(36):3
+83218|alt|fourth ;; quadrant 4 ;; IV
+83218|not|second ;; third
+83254|alt|0.125 ;; 12.5%
+83280|alt|1262 ;; 1262 base 8
+83280|not|1262 base 10
+83287|alt|75
+83305|alt|x=1, y=-2 ;; 1, -2
+83322|alt|2 6/7
+83368|alt|-8 ;; x=-8
+83410|alt|14sqrt(pi) ;; 14 sqrt(pi)
+83418|alt|0.432 ;; 43.2%
+83463|alt|x=-6, y=-3 ;; -6, -3
+83487|alt|50sqrt3 ;; 50 sqrt(3)
+83492|alt|2/3
+83493|alt|24.5 ;; 49/2
+83508|alt|4.8 ;; 4 4/5
+83537|alt|4sqrt(65) ;; 4 sqrt(65)
+83546|alt|-1, 13 ;; -1 and 13 ;; x=-1 or 13
+83580|alt|x=8, y=-3 ;; 8, -3
+83594|alt|sqrt(34)
+83623|alt|regular octahedron
+83623|not|icosahedron ;; tetrahedron
+83631|alt|slope 5/2, y-intercept 28 ;; 2.5 and 28
+83631|not|slope 5/2 only ;; slope 2/5 and y-intercept 28
+83673|alt|x^4-6x^3+6x^2+9x
+83688|alt|1 5/12
+83689|alt|288pi ;; 288 pi
+83722|alt|5 and -1/3 ;; -1/3, 5
+83725|alt|b+5a
+83750|alt|12 and -18 ;; x=-18, x=12
+83791|alt|9sqrt2 ;; 9 sqrt(2)
+83804|alt|1, 3, 4 ;; all but 2 ;; 1 3 4
+83820|alt|5.7e6 ;; 5.7 x 10^6 ;; 5.7*10^6
+83828|alt|16pi^2 ;; 16 pi squared
+83872|alt|4 ;; quadrant 4 ;; IV
+83883|alt|4sqrt(58) ;; 4 sqrt(58)
+83890|not|9/11
+83938|alt|x=-1, y=1 ;; -1, 1
+83959|alt|1 ;; quadrant 1 ;; I
+84028|alt|-0.6
+84029|alt|2sqrt2+3 ;; 3+2sqrt(2)
+84037|alt|2 cbrt(90) ;; 2*90^(1/3) ;; cube root of 720
+84047|alt|22sqrt3 ;; 22 sqrt(3)
+84097|alt|341/2 ;; 170.5
+84148|alt|x=2, y=-4 ;; 2, -4
+84149|alt|540 ;; 540 base 6
+84149|not|450 ;; 540 base 10
+84162|alt|largest 11, smallest 0 ;; 11 and 0
+84210|alt|9.125 ;; 9 1/8
+84216|alt|17/10
+84250|alt|-11, 14 ;; 14 and -11
+84259|alt|cube root of 2 ;; 2^(1/3)
+84296|alt|(-0.25, -3.25) ;; (-1/4, -3 1/4)
+84301|alt|2, 3, 5 ;; 2 3 5
+84302|alt|0 and 2 ;; 2, 0
+84353|alt|x=-4, y=5 ;; -4, 5
+84359|alt|3, 9 ;; 3 and 9
+84381|alt|120 ;; 120 degrees
+84417|alt|feb and march ;; february, march
+84435|alt|6
+84461|alt|16pi ;; 16 pi meters
+84469|alt|360 ;; 360
+84470|alt|2pi ;; 2 pi
+84477|alt|2 3 5 7 11 ;; 2, 3, 5, 7, and 11
+84487|alt|9 to 1 ;; 9:1 ;; 9/1
+84496|a|900|girls are 3/5 of 1500, which is 900 not 1000
+84496|not|600 ;; 1000
+85229|alt|-0.2
+85567|alt|5sqrt(61)pi ;; 5 pi sqrt(61)
+85576|alt|(4, -8)
+85584|alt|x^2-10x+18
+85595|alt|2/sqrt(3)
+85596|alt|(sqrt(6)-sqrt(2))/4
+85684|alt|2.5
+85685|alt|(sqrt(6)-sqrt(2))/4
+85689|alt|8/3 ;; (0, 8/3)
+85733|alt|30 and 61 ;; 30, 61
+85741|alt|one and one ;; 1 horizontal and 1 vertical
+85748|alt|radius 2sqrt(10), center (-5, 2)
+85805|alt|2, -1, -5, 3
+85806|alt|(2a-3b)(2a+3b)(4a^2+9b^2)
+85808|alt|log(n!) ;; log n factorial
+85810|alt|-sqrt(2)/2 ;; -1/sqrt(2)
+85813|not|7 ;; 1/5
+87703|alt|x=-9, y=-50 ;; -9, -50
+87731|alt|second ;; quadrant 2 ;; II
+87731|not|fourth ;; third
+88222|alt|9.5873e3 ;; 9.5873 x 10^3
+88233|alt|3% ;; 3.03%
+88283|alt|300 ;; 300 degrees
+88284|alt|median 8, mean 7, mode 8 ;; 8, 7, 8
+88285|alt|1 ;; one piece
+88300|alt|8/3 ;; 2 2/3 feet
+88364|alt|4/3 pi r^3 ;; V=4/3 pi r^3
+88377|alt|sd ;; std dev
+88378|a|34|4/3*pi*2^3 = 33.51 cubic inches, which rounds to 34
+88378|not|33 ;; 32
+88397|alt|quadratic equation
+88398|alt|9 sqrt(3) ;; 9sqrt3
+88413|alt|720 ;; 720 degrees
+88478|alt|diameter
+88495|alt|(1/x)cos(ln x)
+88511|alt|95 ;; 95 percent
+88528|alt|4 pi

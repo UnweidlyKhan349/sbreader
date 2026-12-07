@@ -37,6 +37,16 @@
 {"rl": "Set 8 · Round 4", "r": 4, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-4-A.pdf","q":[
 {"i":79920,"s":"energy","f":"SA","qt":"bonus","n":8,"q":"Of the approximately 12% of U.S. electricity production that comes from renewable resources, which source makes up 50-60% of this production?","a":{"t":"HYDROPOWER"},"pg":4,"x":"Not science (trivia)"}
 ]},
+{"rl": "Sample Rounds · Round Robin 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Rounds/rr5_for_web.pdf","q":[
+{"i":84425,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"Order the following from the most to the least as sources for electrical power produced in the United States: nuclear, hydroelectric, coal","a":{"t":"COAL, NUCLEAR, HYDROELECTRIC"},"pg":1,"x":"Nuclear has out-generated coal in the US since 2020 (out of date)"},
+{"i":84440,"s":"ess","f":"SA","qt":"tossup","n":11,"q":"What is the name of the brightest star in the northern hemisphere of the sky?","a":{"t":"SIRIUS"},"pg":6,"x":"Sirius is in the southern sky; Arcturus is the brightest star of the northern celestial hemisphere"}
+]},
+{"rl": "Set 3 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-5C-MS.pdf","q":[
+{"i":76178,"s":"math","f":"MC","qt":"tossup","n":25,"q":"Which of the following is NOT true about polygons:","a":{"t":"a square is not a regular polygon","l":"Y"},"c":{"W":"the sum of the exterior angles of any polygon equals 720°","X":"a regular polygon is always equilateral","Y":"a square is not a regular polygon","Z":"a regular pentagon is a polygon with 5 congruent angles and 5 congruent sides"},"pg":13,"x":"W is false (exterior angles sum to 360, not 720) and Y is false (a square is regular), so two choices fit NOT true"}
+]},
+{"rl": "Set 4 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round5.pdf","q":[
+{"i":76867,"s":"math","f":"MC","qt":"tossup","n":20,"q":"Which of the following is NOT a rational number?","a":{"t":"2","l":"Z"},"c":{"W":"-1.5","X":"0","Y":"1/3","Z":"2"},"pg":10,"x":"All four choices (-1.5, 0, 1/3, 2) are rational, so none is NOT rational"}
+]},
 {"rl": "Set 5 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round5.pdf","q":[
 {"i":77683,"s":"math","f":"SA","qt":"bonus","n":20,"q":"Consider the line y = 2x + 1. For what values of x will x and y have the same sign?","a":{"t":"x IS LESS THAN -½ OR x IS GREATER THAN 0"},"pg":10,"x":"The answer is an explanation, not a short answer"}
 ]},
@@ -49,10 +59,14 @@
 {"rl": "Set 1 · Round 6", "r": 6, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round06.pdf","q":[
 {"i":74946,"s":"bio","f":"SA","qt":"bonus","n":16,"q":"Name all of the following 4 plants that have male and female flowers on the same plant: apple tree; tomato; maple tree; pumpkin","a":{"t":"ALL"},"pg":8,"x":"Apple and tomato have perfect flowers, so \"all\" is wrong and no single clear answer remains"}
 ]},
+{"rl": "Set 6 · Round 6", "r": 6, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-6/Round6.pdf","q":[
+{"i":78486,"s":"math","f":"MC","qt":"tossup","n":16,"q":"If you were to graph a line for each of the following equations, which would NOT intersect the origin?","a":{"t":"x = 5","l":"Z"},"c":{"W":"y = 3^x","X":"y = 4x","Y":"x = 4y","Z":"x = 5"},"pg":8,"x":"y = 3^x also does not pass through the origin (y = 1 at x = 0), as well as x = 5"}
+]},
 {"rl": "Set 8 · Round 6", "r": 6, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-6-A.pdf","q":[
 {"i":80025,"s":"energy","f":"SA","qt":"bonus","n":17,"q":"To date, most of the shale gas production has taken place in which U.S. state?","a":{"t":"TEXAS"},"pg":9,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "Set 4 · Round 7", "r": 7, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round7.pdf","q":[
+{"i":76955,"s":"math","f":"MC","qt":"tossup","n":16,"q":"Which of the following is NOT necessarily a regular polygon?","a":{"t":"Isosceles triangle","l":"X"},"c":{"W":"Square","X":"Isosceles triangle","Y":"Octagon with all internal angles of 135°","Z":"Hexagon with all internal angles of 120°"},"pg":8,"x":"An octagon with all angles 135 and a hexagon with all angles 120 are equiangular but not necessarily regular, as is the isosceles triangle"},
 {"i":76964,"s":"bio","f":"MC","qt":"tossup","n":21,"q":"Transgenic animals carry the genes from other species in their DNA through a deliberate modification of their genome. Which of the following phrases does NOT reflect why transgenic animals are currently being produced in the United States?","a":{"t":"For the production of human food","l":"Y"},"c":{"W":"To have animal models for human diseases","X":"To test the purity of human proteins (such as human insulin) used as drugs","Y":"For the production of human food","Z":"Improving animal health or productivity"},"pg":11,"x":"Dated: the answer has changed or may change"}
 ]},
 {"rl": "Set 5 · Round 7", "r": 7, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round7.pdf","q":[
@@ -97,6 +111,9 @@
 {"rl": "Set 1 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round10.pdf","q":[
 {"i":75133,"s":"ess","f":"MC","qt":"tossup","n":15,"q":"During which of the following months will the Sun rise exactly in the east to an observer at mid-northern latitudes:","a":{"t":"March","l":"X"},"c":{"W":"December","X":"March","Y":"June","Z":"September"},"pg":8,"x":"The Sun rises due east in both March and September, so two choices are correct"},
 {"i":125570,"qt":"bonus","n":25,"s":"math","f":"SA","q":"Find the following product and give your answer to the first decimal place: 2 5 3 3 5","a":{"t":"0.6"},"x":"Unreadable after conversion"}
+]},
+{"rl": "Set 2 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-2/sample_questions_r10.pdf","q":[
+{"i":75918,"s":"math","f":"MC","qt":"tossup","n":10,"q":"Which of the following is TRUE of the following equation: 3x + 9 = 9 + 3x","a":{"t":"the equation is an identity","l":"X"},"c":{"W":"the equation is conditional","X":"the equation is an identity","Y":"it is an equation with no solution","Z":"the equation has an infinite number of solutions"},"pg":5,"x":"Both the identity choice and the infinite-solutions choice are true for 3x + 9 = 9 + 3x."}
 ]},
 {"rl": "Set 3 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-10C-MS.pdf","q":[
 {"i":123514,"qt":"bonus","n":13,"s":"math","f":"SA","q":"Express the following radical in its simplest radical form: -2√(80 a^2 b^4 c^3)","a":{"t":"-8ab^2 c√(5c)"},"x":"Also asked in NSB Regs, where it is played (question 73618)"}
@@ -186,5 +203,8 @@
 {"rl": "Set 1 · Round 18", "r": 18, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round18.pdf","q":[
 {"i":75484,"s":"ess","f":"SA","qt":"tossup","n":6,"q":"Rounding your answer to the first decimal place, if at its closest approach to the Earth, a satellite in a circular orbit about the Sun is 0.3 astronomical units from Earth, how many astronomical units is the satellite from the Sun?","a":{"t":"0.7"},"pg":3,"x":"Closest approach of 0.3 AU fits an orbit of 0.7 AU or 1.3 AU, so there is no single answer"},
 {"i":125578,"qt":"tossup","n":25,"s":"phys","f":"SA","q":"If the half-life of a given isotope is 7 days, what fraction of the original isotope will be left after 14 days?","a":{"t":""},"x":"No answer in the packet"}
+]},
+{"rl": "Sample Rounds · Double Elimination 3", "r": null, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Rounds/de3_for_web.pdf","q":[
+{"i":84520,"s":"ess","f":"MC","qt":"tossup","n":7,"q":"Pluto is the farthest planet from the sun during most, but not all, of its 249-year orbit. For about 20 years, what planet is actually the farthest from the Sun?","a":{"t":"Neptune","l":"W"},"c":{"W":"Neptune","X":"Uranus","Y":"Saturn","Z":"Jupiter"},"pg":4,"x":"Treats Pluto as a planet; out of date"}
 ]}
 ]

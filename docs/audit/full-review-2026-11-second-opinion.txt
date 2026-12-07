@@ -17468,3 +17468,854 @@
 81305|ac|composite volcano
 81341|ac|mohs
 81341|ac|mohs hardness
+81376|ac|solar radiation
+81417|ac|past climates
+81417|ac|paleoclimate
+81486|ac|river delta
+81547|ac|euphotic
+81634|ac|one star
+81733|ac|80 square meters
+81775|ac|SW
+81783|ac|lignite coal
+81805|ac|appalachian mountains
+81842|ac|irregular galaxies
+81842|ac|irregular galaxy
+81876|ac|eratosthenes of cyrene
+81929|ac|tunguska explosion
+81954|ac|bicarbonate ion
+81954|ac|hydrogen carbonate
+81955|ac|chandrasekhar mass
+81963|ac|DU
+81966|ac|a lightning strike
+81966|ac|lightning strikes
+82001|ac|trilobite, t rex, australopithecus
+82009|ac|HI regions
+82009|ac|neutral hydrogen clouds
+82023|ac|methane clathrate
+82023|ac|gas hydrate
+82023|ac|clathrate hydrate
+82033|ac|law of equal areas
+82067|ac|sunlight zone
+82094|ac|27.3 days
+82112|ac|atoll reef
+82139|ac|ring system
+82213|ac|fiord
+82213|ac|fiords
+82250|ac|epicentre
+82255|ac|extrusive
+82256|ac|hyperbolic trajectory
+82273|ac|sol
+82295|ac|edwin powell hubble
+82319|ac|emission nebulae
+82366|ac|glacial rock flour
+82417|ac|o horizon
+82417|ac|horizon o
+82417|ac|organic horizon
+82428|ac|one percent
+82446|ac|solar neutrinos
+82461|ac|running water
+82461|ac|flowing water
+82472|ac|solar radiation
+82512|ac|gravitational lens
+82525|ac|supernova
+82549|ac|tornado intensity
+82550|ac|light minute, astronomical unit, light year, parsec
+82572|ac|solar corona
+82575|ac|alluvial deposit
+82576|ac|bering
+82576|ac|vitus jonassen bering
+82609|ac|earth's nutation
+82620|ac|3 rotations per 2 orbits
+82621|ac|gravitational attraction
+82624|ac|mercalli scale
+82624|ac|mercalli
+82624|ac|MMI
+82625|ac|chloride, sodium, magnesium
+82646|ac|the great bear
+82656|ac|one ninth
+82676|ac|about 32
+82684|ac|molecular hydrogen
+82702|ac|supermassive black hole
+82711|ac|2^(2/3)
+82722|ac|none
+82722|ac|never
+82727|ac|metallic hydrogen
+82744|ac|wolfram
+82756|ac|supernova explosion
+82790|ac|iron and sulphur
+82796|ac|Edwin Powell Hubble
+82840|ac|nuclear fusion
+82840|ac|hydrogen fusion
+82884|ac|oil and gas
+82884|ac|petroleum and natural gas
+82930|ac|timberline
+82934|ac|core-collapse supernova
+82992|ac|1 AU
+82992|ac|one AU
+83018|ac|the greater dog
+83045|ac|class A
+83045|ac|spectral type A
+83062|ac|flash flooding
+83080|ac|radio waves
+83093|ac|EF5
+83093|ac|ef-5
+83103|ac|planetary nebulae
+83120|ac|betelgeuze
+83120|ac|alpha orionis
+83121|ac|81:1
+83142|ac|mountain glaciers
+83210|ac|transform fault
+83210|ac|transform plate boundary
+83224|ac|gravitational force
+83224|ac|gravitation
+83224|ac|gravitational attraction
+83233|ac|hurricane intensity
+83233|ac|hurricane strength
+83233|ac|hurricane category
+83250|ac|full moon
+83277|ac|radio waves
+83307|ac|doppler shift
+83308|ac|11 earth diameters
+83317|ac|accretion disc
+83327|ac|class A
+83327|ac|spectral class A
+83327|ac|type A
+83328|ac|upper right
+83342|ac|gabbro and basalt are chemically equivalent
+83370|ac|mercalli scale
+83370|ac|mercalli
+83370|ac|MMI
+83430|ac|M45
+83430|ac|Messier 45
+83438|ac|law of superposition
+83445|ac|ocean water
+83450|ac|iron-56
+83451|ac|3 over 2
+83451|ac|3/2 power
+83456|ac|ionized helium
+83456|ac|helium ions
+83457|ac|223 lunar months
+83457|ac|223 synodic months
+83474|ac|ammonia ice
+83494|ac|jetstream
+83516|ac|dec
+83540|ac|chromatic aberration
+83584|ac|AO
+83601|ac|outgassing, nitrogen and carbon dioxide, nitrogen and oxygen
+83606|ac|GEO
+83607|ac|tycho
+83648|ac|microwave region
+83648|ac|microwave band
+83651|ac|pc
+83668|ac|igneous rock
+83668|ac|igneous rocks
+83724|ac|primary waves
+83733|ac|core collapse supernova
+83770|ac|2 high and 2 low
+83770|ac|two highs and two lows
+83783|ac|guide fossil
+83783|ac|zone fossil
+83789|ac|doppler shift
+83789|ac|doppler blueshift
+83821|ac|water vapour
+83832|ac|black dwarf star
+83839|ac|jupiter's great red spot
+83839|ac|GRS
+83840|ac|carbon-12
+83840|ac|C-12
+83857|ac|edgeworth-kuiper belt
+83858|ac|binary black holes
+83858|ac|two black holes
+83878|ac|binary star
+83878|ac|binary stars
+83878|ac|binary system
+83912|ac|gravitational attraction
+83918|ac|johannes kepler
+83926|ac|mountain ranges
+83926|ac|mountain belts
+83926|ac|mountain range
+83937|ac|large earthquakes
+83958|ac|9 ft/mi
+83958|ac|9 feet per mile
+84289|q|["the ratio of freshwater stored as groundwater to that in glaciers and ice sheets","the ratio of freshwater stored in glaciers and ice sheets to that as groundwater"]
+84425|rm|
+84433|q|["and the Mesosphere","and the Stratosphere"]
+84440|rm|
+84520|rm|
+84521|a|CRETACEOUS, TERTIARY
+88396|rmac|26 LIGHT YEARS
+84016|ac|convection currents
+84016|ac|mantle convection
+84043|ac|desublimation
+84082|ac|radiative diffusion
+84082|ac|radiative transport
+84101|ac|circumstellar habitable zone
+84112|ac|our sun
+84167|ac|dark matter halo
+84169|ac|iron-56
+84229|ac|occluded front
+84308|ac|hypernovae
+84349|ac|solar corona
+84373|ac|16 times
+84373|ac|2^4
+84521|ac|Cretaceous and Tertiary
+84530|ac|ITCZ
+84530|ac|intertropical convergence zone
+84546|ac|FeS2
+84549|ac|North American and Pacific
+84549|ac|Pacific and North American
+85215|ac|Pa
+85277|ac|G2V
+85330|ac|nebulae
+85378|ac|infrared radiation
+85378|ac|infrared light
+85524|ac|atomic hydrogen
+85524|ac|neutral hydrogen
+85578|ac|atmosphere, vegetation and soils, deep ocean, lithosphere and mantle
+85692|ac|primary wave
+85729|ac|Edgeworth-Kuiper belt
+88253|ac|volcanic caldera
+88282|ac|225 million years
+88298|ac|lower gravity
+88298|ac|weaker gravity
+88298|ac|less gravity
+88314|ac|dec
+88328|ac|mare
+88396|ac|32.6 light years
+88428|ac|Hubble-Lemaitre law
+88461|ac|Kepler's harmonic law
+88465|ac|MMI
+88477|ac|rille
+88477|ac|sinuous rille
+89063|q|["Persied’s Meteor Showers","Perseid Meteor Showers"]
+89656|q|["adilade","alidade"]
+89773|rm|
+88510|ac|Nicolaus Copernicus
+88544|ac|RA
+88544|ac|R.A.
+88642|ac|Sol
+88657|ac|microwave radiation
+88671|ac|Sgr
+88688|ac|total luminosity
+88688|ac|bolometric luminosity
+88704|ac|carbon-12
+88720|ac|Perseid meteor shower
+88788|ac|500 Mpc
+88842|ac|basalt, andesite, rhyolite
+88888|ac|3 arcseconds
+88888|ac|3 arc-seconds
+88888|ac|3 arcsec
+88903|ac|Cepheid variable stars
+88918|ac|vernal and autumnal equinoxes
+88919|ac|81x
+88954|ac|urban heat island
+88954|ac|urban heat island effect
+88999|ac|x40
+88999|ac|40 power
+89003|ac|geostrophic flow
+89032|ac|stone meteorites
+89036|ac|spring and fall equinoxes
+89036|ac|March and September equinoxes
+89051|ac|23.5 degrees south
+89051|ac|23.5 S
+89100|ac|transform boundary
+89100|ac|transform margin
+89113|ac|striae
+89113|ac|glacial striations
+89132|ac|emery paper
+89162|ac|September equinox
+89162|ac|autumn equinox
+89162|ac|fall equinox
+89178|ac|ashen glow
+89178|ac|Da Vinci glow
+89184|ac|magnetic declination
+89184|ac|magnetic variation
+89198|ac|fluorspar
+89210|ac|dec
+89282|ac|groundwater table
+89282|ac|phreatic surface
+89310|ac|Brinell hardness test
+89341|ac|supermassive black holes
+89341|ac|supermassive black hole
+89342|ac|Van Allen radiation belts
+89342|ac|Van Allen radiation belt
+89376|ac|nebulae
+89398|ac|epilimnion, metalimnion, hypolimnion
+89406|ac|dwarf galaxies
+89407|ac|81x
+89425|ac|Henrietta Swan Leavitt
+89429|ac|seafloor spreading hypothesis
+89490|ac|Earth's magnetosphere
+89505|ac|polar lights
+89506|ac|ionized hydrogen region
+89508|ac|elastic rebound hypothesis
+89509|ac|geostationary
+89509|ac|geostationary orbit
+89523|ac|periapsis
+89540|ac|galactic rotation curve
+89544|ac|glacial plucking
+89544|ac|quarrying
+89624|ac|planetary accretion
+89640|ac|absolute magnitude
+89640|ac|intrinsic brightness
+89674|ac|200 times
+89706|ac|800 Mpc
+89743|ac|catchment
+89743|ac|drainage area
+89743|ac|river basin
+89788|ac|carbon-12
+89792|ac|Archean eon
+89792|ac|Archaean
+89792|ac|Archeozoic
+89804|ac|2x
+89804|ac|double
+89804|ac|twofold
+89917|rm|
+89909|rmac|NOVAS
+90048|drop|
+90049|drop|
+89829|ac|13
+89829|ac|apollo xiii
+89830|ac|foucault pendulum experiment
+89836|ac|gap between the a and b rings of saturn
+89836|ac|gap in saturn's rings
+89840|ac|liquid nitrogen
+89850|ac|june 21st
+89854|ac|fall
+89857|ac|separation and period
+89857|ac|distance between the stars and orbital period
+89859|ac|cosmic radiation
+89866|ac|asteroid belt
+89866|ac|the asteroid belt
+89877|ac|supernovae
+89879|ac|ra and dec
+89895|ac|cosmic microwave background
+89895|ac|cmb
+89895|ac|cosmic background radiation
+89896|ac|john adams
+89896|ac|john couch adams
+89909|ac|supernovae
+89910|ac|1.5
+89910|ac|1 1/2
+89910|ac|one and a half
+89914|ac|van allen radiation belts
+89924|ac|kepler's first law
+89925|ac|johannes kepler
+89928|ac|no jovian planet
+89930|ac|cooler than surroundings
+89930|ac|colder
+89934|ac|sirius a
+89934|ac|the dog star
+89934|ac|alpha canis majoris
+89940|ac|proxima
+89940|ac|alpha centauri c
+89943|ac|between mars and jupiter
+89945|ac|volcano erupting
+89951|ac|retroreflector
+89951|ac|reflector
+89953|ac|23.5 degrees
+89954|ac|parhelia
+89954|ac|mock suns
+89956|ac|annual meteor showers
+89959|ac|four
+89961|ac|spiral galaxy
+89966|ac|alpha ursae majoris
+89973|ac|cassegrain reflector
+89975|ac|about 24%
+89976|ac|gravitational energy
+89976|ac|gravitational potential energy
+89987|ac|parallax arcsecond
+89987|ac|parallax arc second
+90002|ac|circular
+90002|ac|circular orbits
+90007|ac|halley
+90007|ac|return of halley's comet
+90009|ac|moons of jupiter
+90009|ac|jupiter's moons
+90009|ac|satellites of jupiter
+90010|ac|ring systems
+90010|ac|planetary rings
+90010|ac|a ring system
+90012|ac|total solar eclipse
+90018|ac|van allen radiation belts
+90019|ac|sunspot
+90020|ac|titan
+90022|ac|it increases
+90022|ac|gets bigger
+90022|ac|grows
+90025|ac|galileo galilei
+90025|ac|galilei
+90031|ac|stellar parallax
+90031|ac|annual parallax
+90032|ac|spring equinox
+90032|ac|march equinox
+90036|ac|hydrogen fusion
+90036|ac|nuclear fusion of hydrogen
+90036|ac|hydrogen burning
+90046|ac|longer
+90046|ac|stretched
+90046|ac|redshifted
+90048|ac|gemini the twins
+90061|ac|m45
+90061|ac|messier 45
+90062|ac|perihelion
+90070|ac|alpha ursae minoris
+90070|ac|pole star
+90076|ac|collapses into a black hole
+90076|ac|forms a black hole
+90079|ac|doppler red shift
+90081|ac|alpha orionis
+90092|ac|surface area
+90092|ac|radius
+90092|ac|the star's radius
+90094|ac|synthetic aperture radar
+90094|ac|sar
+90094|ac|radar imaging
+91575|ac|exfoliation weathering
+56055|rmac|24 × 3 × 5
+91602|ac|metamorphic rock
+91606|ac|china clay
+91617|ac|45 west
+91617|ac|45 degrees w
+91617|ac|45°w
+91622|ac|subduction
+91659|ac|scleractinia
+91659|ac|scleractinian corals
+91665|ac|alluvial deposit
+91665|ac|alluvial deposits
+91693|ac|geologist who studies the moon
+91693|ac|lunar scientist
+91706|ac|talus pile
+91706|ac|rock talus
+91715|ac|aluminium
+91737|ac|guide fossil
+91737|ac|zone fossil
+91754|ac|mt. st. helens
+91754|ac|mount saint helens
+91755|ac|shield cone
+91782|ac|visible spectrum
+91786|ac|absolute humidity
+91787|ac|uv radiation
+91787|ac|ultraviolet light
+91787|ac|ultraviolet radiation
+91789|ac|ultraviolet radiation
+91789|ac|uv rays
+91822|ac|metamorphic rock
+91831|ac|66.5 north
+91831|ac|66 and a half degrees
+91844|ac|less dense
+91852|ac|date line
+91852|ac|the date line
+91856|ac|fossilized wood
+92006|ac|jan
+92007|ac|twenty-four
+92052|ac|the dry bulb
+92052|ac|dry bulb
+92072|ac|noon
+92072|ac|12 pm
+92072|ac|12:00 pm
+92908|ac|isobaric lines
+92908|ac|isobar lines
+96421|ac|volcano eruption
+55990|ac|complementary angles
+55990|ac|complements
+56004|ac|a^(b(b+1))
+56018|ac|9 pi inches
+56019|ac|120 square feet
+56019|ac|120 sq ft
+56019|ac|120 ft^2
+56091|ac|(9x+10y)(9x+10y)
+56090|rj|24 × 10^32
+57776|q|["5√(x+1) = 2","the fifth root of (x+1) = 2"]
+56094|ac|base 16
+56216|ac|[-2, 5]
+56237|ac|transverse common tangent
+56251|ac|x=0, x=3
+56287|ac|x=4, x=-16
+56314|ac|quadrant 2
+56315|ac|x=4, x=-2
+56365|ac|x=1, x=-7
+56415|ac|x-intercept (8,0) and y-intercept (0,16)
+56436|ac|cot=0, csc=1
+56551|ac|x=0, y=3
+56735|ac|quadrants II and III
+56899|ac|no points
+56899|ac|no intersection
+56920|ac|y=5sin(x)
+56937|ac|2:1
+56937|ac|2/1
+56948|ac|quadrant 4
+56948|ac|Q4
+57017|ac|-1/3<x<4/3
+57037|ac|12:48
+57037|ac|12:48 pm
+57100|ac|(0,0,-11)
+57102|ac|2 ln 2
+57130|ac|negative cosine x
+57183|ac|x=1, x=-3
+57336|ac|(3,-2), (-1.5,2.5)
+57345|ac|(-inf,-9)U(-9,-4]U[4,inf)
+57357|ac|-3+4i and -3-4i
+57357|ac|x=-3±4i
+57520|ac|no statements
+57581|ac|10^7
+57612|ac|all reals
+57612|ac|(-inf, inf)
+57676|ac|(0,3)
+57690|ac|universe
+57830|ac|a million
+57926|ac|x<=-4 or x>=-1
+58126|ac|x=±1, ±2√2
+58126|ac|1, -1, 2√2, -2√2
+58139|ac|y = x/3 - 4/3
+58140|ac|x=1, y=2
+58275|ac|±24
+56140|rj|AC; AB; BC
+56937|rj|1 to 2
+57130|rj|cos x
+57245|rj|√3
+58948|a|X
+59065|q|["cos (+ w)","cos (π/2 + w)"]
+59378|a|√21
+58416|ac|x=0, x=4
+58437|ac|slope 2, y-intercept 5
+58513|ac|50 and 50
+58513|ac|50 by 50
+58584|ac|csc
+58624|ac|two imaginary roots
+58732|ac|never
+58732|ac|no intersection
+58732|ac|parallel lines
+58866|ac|(-1±sqrt(7))/3
+58945|ac|5 to 65
+58945|ac|5<x<65
+59026|ac|x=6, x=9
+59116|ac|if not q then not p
+59212|ac|quadrant 4
+59308|ac|all reals
+59308|ac|(-inf, inf)
+59331|ac|Isaac Newton and Gottfried Leibniz
+59459|ac|statement 3
+59522|ac|c=3 and c=-1/2
+59730|ac|-pi/2 <= x <= pi/2
+59817|ac|x=0
+59817|ac|only at 0
+59835|ac|-4<x<2
+59846|ac|0.02
+59847|ac|statements 1 and 3
+59877|ac|minimum at (0,1)
+59877|ac|local minimum at (0,1)
+59956|ac|x=8, y=2, z=0
+60107|ac|x=2
+59116|rj|not p implies not q
+60812|rmac|-2
+60953|a|2
+61765|rmac|2
+60458|q|["divided by x-3","divided by x+3"]
+60562|q|["32π cubic centimeters","32π cubic meters"]
+60168|ac|f is continuous on [-1, 3]
+60168|ac|f is continuous on the interval
+60182|ac|x=-1, y=1.5
+60197|ac|x = 2 and x = 3
+60197|ac|x=2, x=3
+60234|ac|(1/3, infinity)
+60234|ac|(1/3, inf)
+60287|ac|x = 1
+60300|ac|x = 2/3 and x = -1/4
+60300|ac|(2/3, 0) and (-1/4, 0)
+60327|ac|(sec u)^2
+60327|ac|1/cos^2(u)
+60420|ac|(3/8, 23/8)
+60420|ac|3/8 < r and r < 23/8
+60457|ac|none
+60488|ac|y < -2
+60512|ac|r = 5, center (-3,-4)
+60526|ac|one real solution
+60606|ac|x = -19/2 and x = 25/2
+60630|ac|ellipse centered at (-3, 1)
+60630|ac|ellipse with center (-3,1)
+60642|ac|dy/dx = 2x + 2
+60669|ac|x^5(6ln(x) + 1)
+60669|ac|x^5 (6 ln x + 1)
+60812|ac|k = -2.45
+60981|ac|(-infinity, -1) U (3, infinity)
+61199|ac|x = -3, x = 5, y = 1
+61308|ac|2x*e^(x^2)
+61308|ac|2xexp(x^2)
+61386|ac|-1/sqrt(3)
+61386|ac|-1/√3
+61512|ac|(-inf, -5) U (3, inf)
+61512|ac|x < -5 or x > 3
+61555|ac|one ninth
+61555|ac|divided by 9
+61605|ac|0 and 9
+61605|ac|x = 0, 9
+61628|ac|unchanged
+61674|ac|H0
+61748|ac|48 mph
+61748|ac|48 miles per hour
+61819|ac|x = 0
+61855|ac|90 mph
+61900|ac|none
+61900|ac|no points
+61918|ac|0x78
+61938|ac|points 2 and 3
+62023|ac|theta = pi/4
+62023|ac|theta = 45 degrees
+60512|rj|radius 5, center (3, 4)
+60906|rj|1:3
+62788|rmac|MINUS INFINITY
+62788|rmac|PLUS
+62251|ac|1/2
+62251|ac|1:2
+62251|ac|1 to 2
+62274|ac|chi-squared test
+62328|ac|x = -5/4
+62343|ac|t=1, t=4
+62350|ac|quadrants 2, 3, and 4
+62600|ac|H0
+62685|ac|x = 2
+62713|ac|Thu
+62795|ac|3^(7k+1)
+62831|ac|0.5 arctan(e^(2x))
+62831|ac|(1/2)atan(e^(2x))
+62831|ac|(1/2)tan^-1(e^(2x))
+62852|ac|x = -2
+62880|ac|supplementary angles
+62905|ac|cosine x
+62905|ac|cosine of x
+62924|ac|4 2/3
+62924|ac|4 and 2/3
+62952|ac|sqrt(45)
+63054|ac|1/sqrt(2)
+63073|ac|Sat
+63093|ac|sqrt(52)
+63190|ac|no points
+63191|ac|sin = -15/17, tan = -15/8
+63260|ac|(90, 180)
+63260|ac|90 < theta < 180
+63260|ac|open interval 90 to 180
+63313|ac|(2, 7, -1) and 6
+63381|ac|x = -8, x = 32/3
+63454|ac|sqrt(8)
+63464|ac|one eighth
+63493|ac|sqrt(180)
+63563|ac|8:1
+63563|ac|8/1
+63594|ac|quadrants 1 and 2
+63629|ac|100/9 and 11
+63629|ac|11 1/9 and 11
+63832|ac|quadrant 4
+63833|ac|(-1, 0, 1)
+63865|ac|sqrt(28)
+63140|rj|1/3
+64419|a|20
+63973|ac|144
+63973|ac|144 base 16
+63999|ac|first and third
+64107|ac|x=1/3
+64134|ac|quadrant 4
+64175|ac|t=2 and t=5
+64317|ac|sqrt(2)sin(x)
+64317|ac|sqrt2 sin x
+64344|ac|13
+64344|ac|13 base 7
+64424|ac|52
+64424|ac|52 base 8
+64484|ac|x=-5, y=2
+64494|ac|f(x)=2-x
+64570|ac|fri
+64666|ac|-4i+0j+20k
+64688|ac|no zeros
+64688|ac|no zeroes
+64789|ac|2i-2
+64852|ac|x=-2 or x=8
+64869|ac|11 and (-6,2)
+65039|ac|6 1/3
+65082|ac|quadrants 1 and 2
+65236|ac|quadrant 2
+65237|ac|6, 92 degrees
+65363|ac|x=8, y=-4, z=5
+65408|ac|x=0 and x=-3
+65439|ac|3 and (3,0)
+65581|ac|x=5/2
+63943|rj|2
+64160|rj|x-18
+65523|rj|sqrt(3)
+65949|ac|t=3 and t=8
+65995|ac|y=-1 and y=5
+66113|ac|thurs
+66113|ac|thu
+66178|ac|33 base 7
+66393|ac|x=+-4/3 and y=4/3
+66548|ac|quadrants 1 and 4
+66666|ac|x=11 or x=-7
+66997|ac|monte carlo methods
+66997|ac|monte carlo simulation
+66997|ac|monte carlo method
+67202|ac|-2/3 and -3 2/3
+65816|rj|x-2
+66179|rj|i-3k
+66455|rj|5-6i
+67315|rj|4 and 5
+72896|q|["11/4 pounds","1 1/4 pounds"]
+73493|a|10,269
+67362|ac|(4,-2,-1)
+67362|ac|<4,-2,-1>
+67396|ac|116 and 73
+67396|ac|116, 73
+67424|ac|y = -9
+67706|ac|2:1
+67718|ac|abs value 30 and angle 61
+67730|ac|1 and 1
+67763|ac|ENE
+67778|ac|points 1 and 3
+75151|a|x^5y^2
+75891|a|-8xy – 4x + 6y
+75918|rm|
+73553|ac|-(x+1)/(2x)
+73553|ac|(-x-1)/(2x)
+73555|ac|[[3/8,-1/8],[-1/8,3/8]]
+73580|ac|(-infinity, 1)
+73605|ac|x>-2 and x<=2
+74748|ac|one million
+74802|ac|16h 50m
+74810|ac|parallel lines
+75060|ac|125, 200, 243, 400
+75411|ac|fractal geometry
+75526|ac|4 coins
+75625|ac|null set
+75827|ac|feet, rod, kilometer, mile
+75833|ac|none
+73572|rj|1 to 5
+76178|rm|
+76516|q|["188 cubic centimeters","188 square centimeters"]
+76867|rm|
+76955|rm|
+77117|a|(1, -3)
+76089|ac|-16, 1, 9, 27
+76159|ac|-17
+76159|ac|loss of 17 yards
+76159|ac|17 yard loss
+76256|ac|none
+76256|ac|no real solution
+76257|ac|+-16
+76257|ac|x=16 or x=-16
+76604|ac|quadrant I
+76633|ac|none
+76754|ac|-1500 feet
+76754|ac|1500 feet below sea level
+77269|ac|x > -3 and x <= 10
+77325|ac|10 C
+77392|ac|x = 0.75
+77392|ac|x = 3/4
+77443|ac|x=4, x=-3
+77586|ac|min 3 Q1 6 median 8 Q3 10 max 12
+77269|rj|-3 <= x < 10
+78486|rm|
+78944|a|1/72
+79035|a|X
+77734|ac|x > -0.5
+77790|ac|x = 5 or x = -1
+77790|ac|5, -1
+77790|ac|-1, 5
+77858|ac|120 degrees
+77914|ac|all real numbers except 0
+77914|ac|x not equal to 0
+77967|ac|8:00 am
+77967|ac|8 am
+77967|ac|8:00
+78175|ac|third
+78212|ac|von Koch snowflake
+78428|ac|quadrants 1, 3 and 4
+78429|ac|y = -x/5 + 0.7
+78450|ac|0 through 4
+78553|ac|v = 7 or v = -5
+78747|ac|x = 3 or x = -3
+78747|ac|+-3
+78759|ac|it doubles
+78759|ac|doubled
+78759|ac|multiplied by 2
+78786|ac|1:1
+78816|ac|{-2, 1, 3, 4}
+78854|ac|discriminant 241, 2 irrational
+79031|ac|speed 10, velocity 0
+79119|ac|+-3
+79119|ac|x = +-3
+79473|ac|50%
+79031|rj|0 and 10
+79653|a|36
+79555|ac|6 and 15
+79555|ac|6, 15
+79595|ac|-4+2sqrt(5), -4-2sqrt(5)
+79924|ac|1:8
+79944|ac|transitivity
+79973|ac|median 90, mean 88.4
+80059|ac|150 dollars
+80073|ac|pi<22/7<sqrt(10)
+80245|ac|403 base 6
+80245|ac|403_6
+80502|ac|x=-2, x=6
+80576|ac|0 and 9
+80576|ac|0, 9
+80863|ac|5 ft 0 in
+80885|ac|statement 1
+80977|ac|+-1
+80977|ac|x=1, x=-1
+80879|rj|sum -3 product 5/2
+81262|ac|4/15
+81420|ac|no real solutions
+81526|ac|126 dollars
+81590|ac|mean 6 median 6
+81627|ac|vertical angles
+81673|ac|-root 7
+81802|ac|x=-6
+81816|ac|x=-2 and x=5
+81898|ac|x=-6, x=12
+82030|ac|quadrant 3
+82030|ac|quadrant III
+82128|ac|120 shelves
+82167|ac|x=-8, x=15
+82358|ac|2*3*7*7
+82376|ac|x=2, x=-1/2
+82460|ac|304
+82645|ac|6.5 pounds
+81673|rj|sqrt(7)
+82636|rj|x-8
+82699|ac|3 3/4
+82737|ac|5 4/5
+82816|ac|quadrant 3
+83050|ac|x=-8, -1, 1
+83097|ac|2/25
+83097|ac|0.08
+83132|ac|quadrant 2
+83139|ac|2 3/20
+83207|ac|cbrt(36):3
+83218|ac|quadrant 4
+83280|ac|1262 base 8
+83368|ac|x=-8
+83463|ac|x=-6, y=-3
+83508|ac|4 4/5
+83546|ac|x=-1 or 13
+83750|ac|x=-18, x=12
+83872|ac|quadrant 4
+83959|ac|quadrant 1
+83959|ac|I
+84037|ac|cube root of 720
+83050|rj|-8 and 1
+84496|a|900
+88378|rm|
+84149|ac|540 base 6
+84210|ac|9 1/8
+84259|ac|2^(1/3)
+84296|ac|(-1/4, -3 1/4)
+84417|ac|feb and march
+84487|ac|9 to 1
+84487|ac|9/1
+85741|ac|one and one
+87731|ac|quadrant 2
+88285|ac|one piece
+88300|ac|2 2/3 feet
+88377|ac|sd
+88377|ac|std dev
+88495|ac|(1/x)cos(ln x)

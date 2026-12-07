@@ -14,7 +14,7 @@
 [
 {"i":89031,"m":0,"set":{"n":4,"c.Z":"about .5%"},"sub":{"a":["t","l"]}}],
 [
-{"i":89032,"m":0,"set":{"n":4}}],
+{"i":89032,"m":0,"set":{"n":4,"a.ac":["stone meteorites"]}}],
 [
 {"i":89033,"m":0,"set":{"n":5},"sub":{"a":["t","l"]}}],
 [
@@ -22,7 +22,7 @@
 [
 {"i":89035,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
-{"i":89036,"m":0,"set":{"n":6,"a.ac":["VERNAL AND AUTUMNAL EQUINOXES"]}}],
+{"i":89036,"m":0,"set":{"n":6,"a.ac":["VERNAL AND AUTUMNAL EQUINOXES","spring and fall equinoxes","March and September equinoxes"]}}],
 [
 {"i":89037,"m":0,"set":{"s":"ess","n":7},"sub":{"a":["t","l"]}}],
 [
@@ -52,7 +52,7 @@
 [
 {"i":89050,"m":0,"set":{"n":14}}],
 [
-{"i":89051,"m":0,"set":{"n":14}}],
+{"i":89051,"m":0,"set":{"n":14,"a.ac":["23.5 ° SOUTH OF THE EQUATOR","23.5 degrees south","23.5 S"]}}],
 [
 {"i":89052,"m":0,"set":{"n":15,"q":"The WHO is the abbreviated name for what international scientific organization?"}}],
 [
@@ -76,7 +76,7 @@
 [
 {"i":89062,"m":0,"set":{"n":20}}],
 [
-{"i":89063,"m":0,"set":{"n":20}}],
+{"i":89063,"m":0,"set":{"n":20,"q":"The Perseid Meteor Showers are viewed in the State of Maine during what month?"}}],
 [
 {"i":89064,"m":0,"set":{"n":21,"c.W":"π","c.X":"2π","c.Y":"4π","c.Z":"1/2 π","a.t":"4π"},"sub":{"a":["t","l"]}}],
 [
@@ -150,7 +150,7 @@
 [
 {"i":89099,"m":0,"set":{"n":14},"sub":{"a":["t","l"]}}],
 [
-{"i":89100,"m":0,"set":{"n":14}}],
+{"i":89100,"m":0,"set":{"n":14,"a.ac":["transform boundary","transform margin"]}}],
 [
 {"i":89101,"m":0,"set":{"s":"ess","n":15}}],
 [
@@ -176,7 +176,7 @@
 [
 {"i":89112,"m":0,"set":{"n":20}}],
 [
-{"i":89113,"m":0,"set":{"n":21}}],
+{"i":89113,"m":0,"set":{"n":21,"a.ac":["striae","glacial striations"]}}],
 [
 {"i":89114,"m":0,"set":{"n":21,"a.t":"cirrocumulus"},"sub":{"a":["t","l"]}}],
 [
@@ -214,7 +214,7 @@
 [
 {"i":89131,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
-{"i":89132,"m":0,"set":{"n":6}}],
+{"i":89132,"m":0,"set":{"n":6,"a.ac":["EMORY CLOTH","ALUMINUM OXIDE PAPER","emery paper"]}}],
 [
 {"i":89133,"m":0,"set":{"n":7},"sub":{"a":["t","l"]}}],
 [
@@ -274,7 +274,7 @@
 [
 {"i":89161,"m":0,"set":{"n":21},"sub":{"a":["t","l"]}}],
 [
-{"i":89162,"m":0,"set":{"n":21}}],
+{"i":89162,"m":0,"set":{"n":21,"a.ac":["September equinox","autumn equinox","fall equinox"]}}],
 [
 {"i":89163,"m":0,"set":{"s":"chem","n":22,"a.ac":["radon-222"]}}],
 [
@@ -306,7 +306,7 @@
 [
 {"i":89177,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
-{"i":89178,"m":0,"set":{"n":4}}],
+{"i":89178,"m":0,"set":{"n":4,"a.ac":["ashen glow","Da Vinci glow"]}}],
 [
 {"i":89179,"m":0,"set":{"n":5}}],
 [
@@ -318,7 +318,7 @@
 [
 {"i":89183,"m":0,"set":{"n":7}}],
 [
-{"i":89184,"m":0,"set":{"s":"ess","n":7}}],
+{"i":89184,"m":0,"set":{"s":"ess","n":7,"a.ac":["VARIATION","magnetic declination","magnetic variation"]}}],
 [
 {"i":89185,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
@@ -346,7 +346,7 @@
 [
 {"i":89197,"m":0,"set":{"n":14},"sub":{"a":["t","l"]}}],
 [
-{"i":89198,"m":0,"set":{"n":14}}],
+{"i":89198,"m":0,"set":{"n":14,"a.ac":["CALCIUM FLUORIDE","CaF2","fluorspar"]}}],
 [
 {"i":89199,"m":0,"set":{"s":"bio","n":15},"sub":{"a":["t","l"]}}],
 [
@@ -370,7 +370,7 @@
 [
 {"i":89209,"m":0,"set":{"n":20},"sub":{"a":["t","l"]}}],
 [
-{"i":89210,"m":0,"set":{"n":20}}],
+{"i":89210,"m":0,"set":{"n":20,"a.ac":["dec"]}}],
 [
 {"i":89211,"m":0,"set":{"n":21,"q":"Where is the y intercept for y = sinx?"}}],
 [
@@ -514,7 +514,7 @@
 [
 {"i":89281,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
-{"i":89282,"m":0,"set":{"n":6}}],
+{"i":89282,"m":0,"set":{"n":6,"a.ac":["groundwater table","phreatic surface"]}}],
 [
 {"i":89283,"m":0,"set":{"n":7},"sub":{"a":["t","l"]}}],
 [
@@ -570,7 +570,7 @@
 [
 {"i":89309,"m":0,"set":{"n":21}}],
 [
-{"i":89310,"m":0,"set":{"n":21}}],
+{"i":89310,"m":0,"set":{"n":21,"a.ac":["Brinell hardness test"]}}],
 [
 {"i":89311,"m":0,"set":{"s":"phys","n":22},"sub":{"a":["t","l"]}}],
 [
@@ -632,9 +632,9 @@
 [
 {"i":89340,"m":0,"set":{"n":11}}],
 [
-{"i":89341,"m":0,"set":{"n":12}}],
+{"i":89341,"m":0,"set":{"n":12,"a.ac":["supermassive black holes","supermassive black hole"]}}],
 [
-{"i":89342,"m":0,"set":{"n":12}}],
+{"i":89342,"m":0,"set":{"n":12,"a.ac":["Van Allen radiation belts","Van Allen radiation belt"]}}],
 [
 {"i":89343,"m":0,"set":{"n":13,"a.ac":["HYPERBOLIC GEOMETRY","BOLYAI-LOBACHEVSKY GEOMETRY","RIEMANNIAN GEOMETRY"]}}],
 [
@@ -702,7 +702,7 @@
 [
 {"i":89375,"m":0,"set":{"n":4,"c.W":"a series of bright lines superimposed on a black or continuous background","a.t":"a series of bright lines superimposed on a black or continuous background"},"sub":{"a":["t","l"]}}],
 [
-{"i":89376,"m":0,"set":{"n":4}}],
+{"i":89376,"m":0,"set":{"n":4,"a.ac":["nebulae"]}}],
 [
 {"i":89377,"m":0,"set":{"n":5,"q":"How many degrees are there in π radians:"}}],
 [
@@ -746,7 +746,7 @@
 [
 {"i":89397,"m":0,"set":{"s":"chem","n":15},"sub":{"a":["t","l"]}}],
 [
-{"i":89398,"m":0,"set":{"s":"ess","n":15,"a.t":"EPILIMNION; THERMOCLINE; HYPOLIMNION"}}],
+{"i":89398,"m":0,"set":{"s":"ess","n":15,"a.t":"EPILIMNION; THERMOCLINE; HYPOLIMNION","a.ac":["epilimnion, metalimnion, hypolimnion"]}}],
 [
 {"i":89399,"m":0,"set":{"n":16,"c.W":"it provides support for networking","c.Z":"it is a dynamic language"},"sub":{"a":["t","l"]}}],
 [
@@ -762,9 +762,9 @@
 [
 {"i":89405,"m":0,"set":{"n":19}}],
 [
-{"i":89406,"m":0,"set":{"n":20}}],
+{"i":89406,"m":0,"set":{"n":20,"a.ac":["dwarf galaxies"]}}],
 [
-{"i":89407,"m":0,"set":{"n":20,"a.ac":["3^4"]}}],
+{"i":89407,"m":0,"set":{"n":20,"a.ac":["3^4","81x"]}}],
 [
 {"i":89408,"m":0,"set":{"n":21,"q":"Given that the log_10 2 = 0.301, what is the log_10 8 equal to:"},"sub":{"a":["t","l"]}}],
 [
@@ -800,7 +800,7 @@
 [
 {"i":89424,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
-{"i":89425,"m":0,"set":{"n":4}}],
+{"i":89425,"m":0,"set":{"n":4,"a.ac":["Henrietta Swan Leavitt"]}}],
 [
 {"i":89426,"m":0,"set":{"n":5,"q":"Simplify the following equation: (7x^2)/(x^3)","a.t":"7/x","a.ac":["7x^(-1)"]}}],
 [
@@ -808,7 +808,7 @@
 [
 {"i":89428,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
-{"i":89429,"m":0,"set":{"n":6}}],
+{"i":89429,"m":0,"set":{"n":6,"a.ac":["seafloor spreading hypothesis"]}}],
 [
 {"i":89430,"m":0,"set":{"n":7},"sub":{"a":["t","l"]}}],
 [
@@ -928,7 +928,7 @@
 [
 {"i":89489,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
-{"i":89490,"m":0,"set":{"n":12}}],
+{"i":89490,"m":0,"set":{"n":12,"a.ac":["Earth's magnetosphere"]}}],
 [
 {"i":89491,"m":0,"set":{"n":13,"a.t":"-4π","a.ac":["-4π rad","-4π radians"]}}],
 [
@@ -958,15 +958,15 @@
 [
 {"i":89504,"m":0,"set":{"n":19,"a.t":"200 CALORIES"}}],
 [
-{"i":89505,"m":0,"set":{"n":20,"a.ac":["NORTHERN LIGHTS","SOUTHERN LIGHTS","AURORA AUSTRALIS","AURORA BOREALIS"]}}],
+{"i":89505,"m":0,"set":{"n":20,"a.ac":["NORTHERN LIGHTS","SOUTHERN LIGHTS","AURORA AUSTRALIS","AURORA BOREALIS","polar lights"]}}],
 [
-{"i":89506,"m":0,"set":{"n":20}}],
+{"i":89506,"m":0,"set":{"n":20,"a.ac":["ionized hydrogen region"]}}],
 [
 {"i":89507,"m":0,"set":{"n":21},"sub":{"a":["t","l"]}}],
 [
-{"i":89508,"m":0,"set":{"n":21}}],
+{"i":89508,"m":0,"set":{"n":21,"a.ac":["elastic rebound hypothesis"]}}],
 [
-{"i":89509,"m":0,"set":{"s":"ess","n":22}}],
+{"i":89509,"m":0,"set":{"s":"ess","n":22,"a.ac":["geostationary","geostationary orbit"]}}],
 [
 {"i":89510,"m":0,"set":{"s":"chem","n":22},"sub":{"a":["t","l"]}}],
 [
@@ -994,7 +994,7 @@
 [
 {"i":89522,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
-{"i":89523,"m":0,"set":{"n":4}}],
+{"i":89523,"m":0,"set":{"n":4,"a.ac":["PERIAPSE","periapsis"]}}],
 [
 {"i":89524,"m":0,"set":{"n":4}}],
 [
@@ -1026,7 +1026,7 @@
 [
 {"i":89539,"m":0,"set":{"n":12,"a.t":"only during totality can you safely view a solar eclipse"},"sub":{"a":["t","l"]}}],
 [
-{"i":89540,"m":0,"set":{"n":12}}],
+{"i":89540,"m":0,"set":{"n":12,"a.ac":["galactic rotation curve"]}}],
 [
 {"i":89541,"m":0,"set":{"n":13,"q":"Using an x-y coordinate axis, a parabola is given by the equation y = x^2. Give the x-y coordinates of the focus for the parabola:"},"sub":{"a":["t","l"]}}],
 [
@@ -1034,7 +1034,7 @@
 [
 {"i":89543,"m":0,"set":{"n":14},"sub":{"a":["t","l"]}}],
 [
-{"i":89544,"m":0,"set":{"n":14}}],
+{"i":89544,"m":0,"set":{"n":14,"a.ac":["glacial plucking","quarrying"]}}],
 [
 {"i":89545,"m":0,"set":{"n":15,"a.ac":["nanotech"]}}],
 [
@@ -1192,7 +1192,7 @@
 [
 {"i":89623,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
-{"i":89624,"m":0,"set":{"n":4}}],
+{"i":89624,"m":0,"set":{"n":4,"a.ac":["planetary accretion"]}}],
 [
 {"i":89625,"m":0,"set":{"n":5,"q":"Factor the expression: x^2 + 3x - 10","a.t":"(x + 5)(x - 2)"}}],
 [
@@ -1224,7 +1224,7 @@
 [
 {"i":89639,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
-{"i":89640,"m":0,"set":{"n":12}}],
+{"i":89640,"m":0,"set":{"n":12,"a.ac":["ABSOLUTE BRIGHTNESS","absolute magnitude","intrinsic brightness"]}}],
 [
 {"i":89641,"m":0,"set":{"n":13},"sub":{"a":["t","l"]}}],
 [
@@ -1256,7 +1256,7 @@
 [
 {"i":89655,"m":0,"set":{"n":20,"c.W":"comets that have origins outside of the Kuiper belt"},"sub":{"a":["t","l"]}}],
 [
-{"i":89656,"m":0,"set":{"n":20}}],
+{"i":89656,"m":0,"set":{"n":20,"q":"To use this ancient astronomical instrument, the user hangs it from a metal ring attached to the top of a round star map and looks toward a specific star through a sighting device called an alidade:"}}],
 [
 {"i":89657,"m":0,"set":{"n":21,"a.t":"a 3 inch by 5 inch index card"},"sub":{"a":["t","l"]}}],
 [
@@ -1292,7 +1292,7 @@
 [
 {"i":89673,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
-{"i":89674,"m":0,"set":{"n":4,"a.t":"200X"}}],
+{"i":89674,"m":0,"set":{"n":4,"a.t":"200X","a.ac":["200","200 times"]}}],
 [
 {"i":89675,"m":0,"set":{"n":5},"sub":{"a":["t","l"]}}],
 [
@@ -1356,7 +1356,7 @@
 [
 {"i":89705,"m":0,"set":{"n":20},"sub":{"a":["t","l"]}}],
 [
-{"i":89706,"m":0,"set":{"n":20,"a.t":"800 MEGAPARSECS"}}],
+{"i":89706,"m":0,"set":{"n":20,"a.t":"800 MEGAPARSECS","a.ac":["800 Mpc"]}}],
 [
 {"i":89707,"m":0,"set":{"n":21,"a.t":"it recurs erratically, but on average every 40 years"},"sub":{"a":["t","l"]}}],
 [
@@ -1430,7 +1430,7 @@
 [
 {"i":89742,"m":0,"set":{"n":14},"sub":{"a":["t","l"]}}],
 [
-{"i":89743,"m":0,"set":{"n":14}}],
+{"i":89743,"m":0,"set":{"n":14,"a.ac":["DRAINAGE BASIN","catchment","drainage area","river basin"]}}],
 [
 {"i":89744,"m":0,"set":{"n":15},"sub":{"a":["t","l"]}}],
 [
@@ -1490,8 +1490,6 @@
 [
 {"i":89772,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
-{"i":89773,"m":0,"set":{"n":4}}],
-[
 {"i":89774,"m":0,"set":{"n":5,"q":"What is the area of the region enclosed by the graph of the polar curve r = 1/(sin θ + cos θ) and the x axis and y axis?"}}],
 [
 {"i":89775,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
@@ -1520,7 +1518,7 @@
 [
 {"i":89787,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
-{"i":89788,"m":0,"set":{"n":12}}],
+{"i":89788,"m":0,"set":{"n":12,"a.ac":["carbon-12"]}}],
 [
 {"i":89789,"m":0,"set":{"n":13,"a.t":"f - e + v = 2","a.ac":["v - e + f = 2"]}}],
 [
@@ -1528,7 +1526,7 @@
 [
 {"i":89791,"m":0,"set":{"n":14,"a.t":"existed as a species or genus for a relatively long time"},"sub":{"a":["t","l"]}}],
 [
-{"i":89792,"m":0,"set":{"n":14}}],
+{"i":89792,"m":0,"set":{"n":14,"a.ac":["Archean eon","Archaean","Archeozoic"]}}],
 [
 {"i":89793,"m":0,"set":{"s":"bio","n":15}}],
 [
@@ -1552,7 +1550,7 @@
 [
 {"i":89803,"m":0,"set":{"n":20,"a.t":"36,000° F"},"sub":{"a":["t","l"]}}],
 [
-{"i":89804,"m":0,"set":{"n":20}}],
+{"i":89804,"m":0,"set":{"n":20,"a.ac":["2x","double","twofold"]}}],
 [
 {"i":89805,"m":0,"set":{"n":21},"sub":{"a":["t","l"]}}],
 [

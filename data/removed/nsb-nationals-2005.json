@@ -4,5 +4,8 @@
 ]},
 {"rl": "Round 13", "r": 13, "u": "https://scibowldb.com/bonus/3444","q":[
 {"i":89604,"s":"phys","f":"SA","qt":"bonus","n":19,"q":"Assume a gravitational acceleration of 10 meters per second squared and negligible air resistance: If a worker drops a tool off a high rise building and the tool strikes the ground in 5 seconds, what is the height of the building and what is the tool’s speed when it hits the ground?","a":{"t":"BUILDING HEIGHT IS 125 METERS AND THE SPEED OF THE TOOL IS 50 METERS PER SECOND"},"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Round 17", "r": 17, "u": "https://scibowldb.com/bonus/3529","q":[
+{"i":89773,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"The largest structure discovered in the universe is a supercluster nicknamed:","a":{"t":"THE GREAT WALL"},"x":"Largest known structure is out of date; larger structures such as the Hercules-Corona Borealis Great Wall and Quipu have been found"}
 ]}
 ]

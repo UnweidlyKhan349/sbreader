@@ -4,6 +4,7 @@
 {"i":126550,"qt":"tossup","n":98,"s":"ess","f":"MC","q":"In our solar system, which planet has a moon with a mass closest to its own?","c":{"W":"Earth","X":"Mars","Y":"Jupiter","Z":"Pluto"},"a":{"t":"Pluto","l":"Z"},"x":"Dated: the answer has changed or may change"}
 ]},
 {"rl": "Astronomy · 1992", "r": null, "u": "https://www.csun.edu/~vceed002/ref/games/questions/97_astr.pdf","q":[
+{"i":89917,"s":"ess","f":"SA","qt":"tossup","n":7,"q":"The planet Neptune was found by studying the deviations in another planet's orbit. Name the other planet discovered in this fashion.","a":{"t":"URANUS"},"pg":20,"x":"Uranus was found by Herschel's telescope; Pluto was sought from perturbations of Neptune and Uranus"},
 {"i":126551,"qt":"tossup","n":102,"s":"ess","f":"MC","q":"The largest moon in our solar system has an atmosphere that is denser than the atmosphere of Mars. The name of this moon is:","c":{"W":"Titan","X":"Ganymede","Y":"Triton","Z":"Io"},"a":{"t":"Titan","l":"W"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "Astronomy · 1993", "r": null, "u": "https://www.csun.edu/~vceed002/ref/games/questions/97_astr.pdf","q":[

@@ -14,7 +14,7 @@
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3554","q":[
 {"i":89031,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"What percent of stars in the sky that appear to be single stars are actually binary stars:","c":{"W":"about 90%","X":"about 50%","Y":"about 20%","Z":"about .5%"},"a":{"t":"about 50%","l":"X"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3554","q":[
-{"i":89032,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"Of the three types of meteorites, which is the most common, in terms of the number of samples, to fall to Earth in recorded history:","a":{"t":"STONY METEORITES"}}]},
+{"i":89032,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"Of the three types of meteorites, which is the most common, in terms of the number of samples, to fall to Earth in recorded history:","a":{"t":"STONY METEORITES","ac":["stone meteorites"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3555","q":[
 {"i":89033,"s":"math","f":"MC","qt":"tossup","n":5,"q":"Continuing up the number sequence of natural numbers, prime numbers become which of the following:","c":{"W":"non-existent at a certain point","X":"all even after a certain point","Y":"less and less frequent","Z":"more frequent"},"a":{"t":"less and less frequent","l":"Y"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3555","q":[
@@ -22,7 +22,7 @@
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3556","q":[
 {"i":89035,"s":"ess","f":"MC","qt":"tossup","n":6,"q":"Which of the following would give the best indication of how a rock was formed:","c":{"W":"structure and color","X":"mineralogy and texture","Y":"structure and weight","Z":"shape and size"},"a":{"t":"mineralogy and texture","l":"X"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3556","q":[
-{"i":89036,"s":"ess","f":"SA","qt":"bonus","n":6,"q":"During which equinoxes are day and night of equal length around the world:","a":{"t":"AUTUMNAL AND VERNAL EQUINOXES","ac":["VERNAL AND AUTUMNAL EQUINOXES"]}}]},
+{"i":89036,"s":"ess","f":"SA","qt":"bonus","n":6,"q":"During which equinoxes are day and night of equal length around the world:","a":{"t":"AUTUMNAL AND VERNAL EQUINOXES","ac":["VERNAL AND AUTUMNAL EQUINOXES","spring and fall equinoxes","March and September equinoxes"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3557","q":[
 {"i":89037,"s":"ess","f":"MC","qt":"tossup","n":7,"q":"Water covers what percent of the earth's surface?","c":{"W":"25%","X":"55%","Y":"40%","Z":"70%"},"a":{"t":"70%","l":"Z"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3557","q":[
@@ -52,7 +52,7 @@
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3564","q":[
 {"i":89050,"s":"ess","f":"SA","qt":"tossup","n":14,"q":"Magma that reached the Earth’s surface is called:","a":{"t":"LAVA"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3564","q":[
-{"i":89051,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"On the day of the summer solstice in the Southern Hemisphere, the sun can be seen directly overhead at what location around the globe?","a":{"t":"TROPIC OF CAPRICORN","ac":["23.5 ° SOUTH OF THE EQUATOR"]}}]},
+{"i":89051,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"On the day of the summer solstice in the Southern Hemisphere, the sun can be seen directly overhead at what location around the globe?","a":{"t":"TROPIC OF CAPRICORN","ac":["23.5 ° SOUTH OF THE EQUATOR","23.5 degrees south","23.5 S"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3565","q":[
 {"i":89052,"s":"energy","f":"SA","qt":"tossup","n":15,"q":"The WHO is the abbreviated name for what international scientific organization?","a":{"t":"WORLD HEALTH ORGANIZATION"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3565","q":[
@@ -76,7 +76,7 @@
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3570","q":[
 {"i":89062,"s":"ess","f":"SA","qt":"tossup","n":20,"q":"How many half-moons are there in a lunar cycle?","a":{"t":"2"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3570","q":[
-{"i":89063,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"The Persied’s Meteor Showers are viewed in the State of Maine during what month?","a":{"t":"AUGUST"}}]},
+{"i":89063,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"The Perseid Meteor Showers are viewed in the State of Maine during what month?","a":{"t":"AUGUST"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3571","q":[
 {"i":89064,"s":"math","f":"MC","qt":"tossup","n":21,"q":"The surface of a sphere subtends a solid angle of what amount at its center:","c":{"W":"π","X":"2π","Y":"4π","Z":"1/2 π"},"a":{"t":"4π","l":"Y"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3571","q":[
@@ -150,7 +150,7 @@
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3589","q":[
 {"i":89099,"s":"ess","f":"MC","qt":"tossup","n":14,"q":"Which of the following is primarily involved in the movement of a glacier:","c":{"W":"running water","X":"ambient temperature","Y":"topology","Z":"gravity"},"a":{"t":"gravity","l":"Z"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3589","q":[
-{"i":89100,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"What is the name for the margin where two plates in the lithosphere slide past each other?","a":{"t":"TRANSFORM FAULT MARGINS"}}]},
+{"i":89100,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"What is the name for the margin where two plates in the lithosphere slide past each other?","a":{"t":"TRANSFORM FAULT MARGINS","ac":["transform boundary","transform margin"]}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3590","q":[
 {"i":89101,"s":"ess","f":"SA","qt":"tossup","n":15,"q":"Iron pyrite is more popularly called:","a":{"t":"FOOL'S GOLD"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3590","q":[
@@ -176,7 +176,7 @@
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3595","q":[
 {"i":89112,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"The Kappa Cygnids and the Northern Delta Aquarids are names for what phenomena?","a":{"t":"METEOR SHOWERS"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3596","q":[
-{"i":89113,"s":"ess","f":"SA","qt":"tossup","n":21,"q":"As glaciers erode the surface over which they move, sets of parallel linear grooves are sometime worn into the rock surface. These grooves are called:","a":{"t":"STRIATIONS"}}]},
+{"i":89113,"s":"ess","f":"SA","qt":"tossup","n":21,"q":"As glaciers erode the surface over which they move, sets of parallel linear grooves are sometime worn into the rock surface. These grooves are called:","a":{"t":"STRIATIONS","ac":["striae","glacial striations"]}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3596","q":[
 {"i":89114,"s":"ess","f":"MC","qt":"bonus","n":21,"q":"Of the following, which are clouds formed at the highest altitude:","c":{"W":"altocumulus","X":"altostratus","Y":"cirrocumulus","Z":"nimbostratus"},"a":{"t":"cirrocumulus","l":"Y"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3597","q":[
@@ -214,7 +214,7 @@
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3606","q":[
 {"i":89131,"s":"ess","f":"MC","qt":"tossup","n":6,"q":"The Arctic Circle lies at which of the following latitudes:","c":{"W":"66.5° North","X":"90° North","Y":"66.5° South","Z":"90° South"},"a":{"t":"66.5° North","l":"W"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3606","q":[
-{"i":89132,"s":"ess","f":"SA","qt":"bonus","n":6,"q":"What common type of paper contains substantial amounts of corundum and magnetite?","a":{"t":"SAND PAPER","ac":["EMORY CLOTH","ALUMINUM OXIDE PAPER"]}}]},
+{"i":89132,"s":"ess","f":"SA","qt":"bonus","n":6,"q":"What common type of paper contains substantial amounts of corundum and magnetite?","a":{"t":"SAND PAPER","ac":["EMORY CLOTH","ALUMINUM OXIDE PAPER","emery paper"]}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3607","q":[
 {"i":89133,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"Which of the following is NOT true concerning electric cars:","c":{"W":"a major challenge to this form of transportation is an efficient durable battery","X":"in 1900, more battery operated electric cars were built in the USA than gasoline engine cars","Y":"fleet cars are currently employing battery powered vehicles in many states","Z":"they are unsuitable for urban areas"},"a":{"t":"they are unsuitable for urban areas","l":"Z"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3607","q":[
@@ -274,7 +274,7 @@
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3621","q":[
 {"i":89161,"s":"ess","f":"MC","qt":"tossup","n":21,"q":"Which of the following is NOT an example of a silicate mineral:","c":{"W":"potassium feldspar","X":"quartz","Y":"garnet","Z":"apatite"},"a":{"t":"apatite","l":"Z"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3621","q":[
-{"i":89162,"s":"ess","f":"SA","qt":"bonus","n":21,"q":"Which equinox marks the moment when fall begins in the Northern Hemisphere?","a":{"t":"AUTUMNAL EQUINOX"}}]},
+{"i":89162,"s":"ess","f":"SA","qt":"bonus","n":21,"q":"Which equinox marks the moment when fall begins in the Northern Hemisphere?","a":{"t":"AUTUMNAL EQUINOX","ac":["September equinox","autumn equinox","fall equinox"]}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3622","q":[
 {"i":89163,"s":"chem","f":"SA","qt":"tossup","n":22,"q":"The presence of what radioactive gas in houses poses a health risk for cancer of the lungs and may account for as high as 10% of lung cancer deaths in the USA.","a":{"t":"RADON","ac":["radon-222"]}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3622","q":[
@@ -306,7 +306,7 @@
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3629","q":[
 {"i":89177,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"Which of the following is NOT true about meteorites:","c":{"W":"most of the meteorites that have been found have a high iron content","X":"iron meteorites often contain 10 - 20% nickel","Y":"most of the iron meteorites are octahedrites","Z":"on rare occasions, acid-etched iron meteorites display a pattern called the Widmanstatten pattern"},"a":{"t":"on rare occasions, acid-etched iron meteorites display a pattern called the Widmanstatten pattern","l":"Z"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3629","q":[
-{"i":89178,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"Give the common name for the phenomenon which is the result of sunlight reflecting off the Earth and faintly illuminating the darkened portion of the moon:","a":{"t":"EARTHSHINE"}}]},
+{"i":89178,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"Give the common name for the phenomenon which is the result of sunlight reflecting off the Earth and faintly illuminating the darkened portion of the moon:","a":{"t":"EARTHSHINE","ac":["ashen glow","Da Vinci glow"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3630","q":[
 {"i":89179,"s":"math","f":"SA","qt":"tossup","n":5,"q":"In statistics, what is the common term for the square root of the variance?","a":{"t":"STANDARD DEVIATION"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3630","q":[
@@ -318,7 +318,7 @@
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3632","q":[
 {"i":89183,"s":"energy","f":"SA","qt":"tossup","n":7,"q":"Which federal agency is primarily in charge of our National Laboratories and is charged with ensuring a stable supply of energy for the nation?","a":{"t":"DEPARTMENT OF ENERGY","ac":["DOE"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3632","q":[
-{"i":89184,"s":"ess","f":"SA","qt":"bonus","n":7,"q":"What is the term for the error of a compass as a consequence of the difference between magnetic North and true North?","a":{"t":"DECLINATION","ac":["VARIATION"]}}]},
+{"i":89184,"s":"ess","f":"SA","qt":"bonus","n":7,"q":"What is the term for the error of a compass as a consequence of the difference between magnetic North and true North?","a":{"t":"DECLINATION","ac":["VARIATION","magnetic declination","magnetic variation"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3633","q":[
 {"i":89185,"s":"energy","f":"MC","qt":"tossup","n":8,"q":"Ultimately, the character of the pixel which is primarily responsible for the resolution of a CRT is:","c":{"W":"size","X":"number","Y":"shape","Z":"color"},"a":{"t":"size","l":"W"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3633","q":[
@@ -346,7 +346,7 @@
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3639","q":[
 {"i":89197,"s":"ess","f":"MC","qt":"tossup","n":14,"q":"A glacier that has neither advanced nor retreated for many years deposits which of the following:","c":{"W":"terminal moraine","X":"end moraine","Y":"ground moraine","Z":"medial moraine"},"a":{"t":"end moraine","l":"X"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3639","q":[
-{"i":89198,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"The name of this mineral is derived from the Latin word which means “to flow”. One of its major uses is as a flux to help melt iron ore. What is its name?","a":{"t":"FLUORITE","ac":["CALCIUM FLUORIDE","CaF2"]}}]},
+{"i":89198,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"The name of this mineral is derived from the Latin word which means “to flow”. One of its major uses is as a flux to help melt iron ore. What is its name?","a":{"t":"FLUORITE","ac":["CALCIUM FLUORIDE","CaF2","fluorspar"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3640","q":[
 {"i":89199,"s":"bio","f":"MC","qt":"tossup","n":15,"q":"Photobiology is the branch of science which is basically concerned with:","c":{"W":"how organisms see","X":"how to record images of living systems with various optical instruments","Y":"the effects of visible and ultraviolet radiation on living systems","Z":"how living systems produce visible light"},"a":{"t":"the effects of visible and ultraviolet radiation on living systems","l":"Y"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3640","q":[
@@ -370,7 +370,7 @@
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3645","q":[
 {"i":89209,"s":"ess","f":"MC","qt":"tossup","n":20,"q":"The time between two successive meridian transits of the Sun as observed from a stationary spot on the Earth’s surface is called:","c":{"W":"the stellar day","X":"an apparent solar day","Y":"lunar day","Z":"an apparent solar month"},"a":{"t":"an apparent solar day","l":"X"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3645","q":[
-{"i":89210,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"The celestial coordinate analogous to latitude is called:","a":{"t":"DECLINATION"}}]},
+{"i":89210,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"The celestial coordinate analogous to latitude is called:","a":{"t":"DECLINATION","ac":["dec"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3646","q":[
 {"i":89211,"s":"math","f":"SA","qt":"tossup","n":21,"q":"Where is the y intercept for y = sinx?","a":{"t":"ZERO"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3646","q":[
@@ -514,7 +514,7 @@
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3681","q":[
 {"i":89281,"s":"ess","f":"MC","qt":"tossup","n":6,"q":"A famous downslope wind that occurs in North America on the East side of the Rocky Mountains is called a:","c":{"W":"sirocco","X":"mistral","Y":"foehn","Z":"chinook"},"a":{"t":"chinook","l":"Z"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3681","q":[
-{"i":89282,"s":"ess","f":"SA","qt":"bonus","n":6,"q":"What is the upper surface of the saturated zone of groundwater called:","a":{"t":"THE WATER TABLE"}}]},
+{"i":89282,"s":"ess","f":"SA","qt":"bonus","n":6,"q":"What is the upper surface of the saturated zone of groundwater called:","a":{"t":"THE WATER TABLE","ac":["groundwater table","phreatic surface"]}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3682","q":[
 {"i":89283,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"An experiment is testing whether a certain water-based plant fertilizer helps plants grow better. The experimental group contains plants that are given 20 milliliters of the fertilizer per day. Which of the following would be the best control in this experiment:","c":{"W":"an equal number of plants that received nothing in place of the fertilizer","X":"an equal number of plants that received 20 milliliters of pure water in place of the fertilizer","Y":"an equal number of plants that received twice as much fertilizer","Z":"there is no need for a control"},"a":{"t":"an equal number of plants that received 20 milliliters of pure water in place of the fertilizer","l":"X"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3682","q":[
@@ -570,7 +570,7 @@
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3696","q":[
 {"i":89309,"s":"ess","f":"SA","qt":"tossup","n":21,"q":"What is the fossilized resin of ancient trees which forms through the natural polymerization of sap:","a":{"t":"AMBER"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3696","q":[
-{"i":89310,"s":"ess","f":"SA","qt":"bonus","n":21,"q":"What is the common name for the test that gives the hardness of the material by the size of an indent left in it by a standard steel ball?","a":{"t":"THE BRINELL TEST"}}]},
+{"i":89310,"s":"ess","f":"SA","qt":"bonus","n":21,"q":"What is the common name for the test that gives the hardness of the material by the size of an indent left in it by a standard steel ball?","a":{"t":"THE BRINELL TEST","ac":["Brinell hardness test"]}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3697","q":[
 {"i":89311,"s":"phys","f":"MC","qt":"tossup","n":22,"q":"Which of the following is the name for a rotating machine that converts mechanical energy into electrical energy by an armature rotating in a field produced by permanent magnets:","c":{"W":"electric motor","X":"turbine","Y":"magneto","Z":"kinetocycle"},"a":{"t":"magneto","l":"Y"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3697","q":[
@@ -632,9 +632,9 @@
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3711","q":[
 {"i":89340,"s":"bio","f":"SA","qt":"bonus","n":11,"q":"In many arthropods, the segments of the body are grouped into 3 distinct parts. Name all three parts:","a":{"t":"HEAD, THORAX, AND ABDOMEN"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3712","q":[
-{"i":89341,"s":"ess","f":"SA","qt":"tossup","n":12,"q":"Most astronomers believe that these celestial bodies are at the center of quasars and are the main reason for their large energy emissions:","a":{"t":"BLACK HOLES"}}]},
+{"i":89341,"s":"ess","f":"SA","qt":"tossup","n":12,"q":"Most astronomers believe that these celestial bodies are at the center of quasars and are the main reason for their large energy emissions:","a":{"t":"BLACK HOLES","ac":["supermassive black holes","supermassive black hole"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3712","q":[
-{"i":89342,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"These doughnut shaped zones of atomic particles consists of electrons and protons captured by the Earth’s magnetic field from the solar winds and are called:","a":{"t":"VAN ALLEN BELTS"}}]},
+{"i":89342,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"These doughnut shaped zones of atomic particles consists of electrons and protons captured by the Earth’s magnetic field from the solar winds and are called:","a":{"t":"VAN ALLEN BELTS","ac":["Van Allen radiation belts","Van Allen radiation belt"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3713","q":[
 {"i":89343,"s":"math","f":"SA","qt":"tossup","n":13,"q":"What form of geometry is one in which the parallel postulate of Euclidean Geometry does NOT hold:","a":{"t":"NON-EUCLIDEAN GEOMETRY","ac":["HYPERBOLIC GEOMETRY","BOLYAI-LOBACHEVSKY GEOMETRY","RIEMANNIAN GEOMETRY"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3713","q":[
@@ -702,7 +702,7 @@
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3729","q":[
 {"i":89375,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"An emission or bright line spectrum consists of:","c":{"W":"a series of bright lines superimposed on a black or continuous background","X":"a series of bright and dark lines superimposed on a black-lined grid","Y":"a series of faint black lines superimposed on a bright background","Z":"a circular array of dark ring patterns on a bright background"},"a":{"t":"a series of bright lines superimposed on a black or continuous background","l":"W"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3729","q":[
-{"i":89376,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"What is the name for the celestial body of interstellar gas and dust where stars are sometimes born?","a":{"t":"NEBULA"}}]},
+{"i":89376,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"What is the name for the celestial body of interstellar gas and dust where stars are sometimes born?","a":{"t":"NEBULA","ac":["nebulae"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3730","q":[
 {"i":89377,"s":"math","f":"SA","qt":"tossup","n":5,"q":"How many degrees are there in π radians:","a":{"t":"180°"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3730","q":[
@@ -746,7 +746,7 @@
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3740","q":[
 {"i":89397,"s":"chem","f":"MC","qt":"tossup","n":15,"q":"A mixture of turpentine, ether, camphor gum, and powdered emory, was historically used for which of the following:","c":{"W":"sealing mirrored surfaces","X":"grinding glass surfaces","Y":"gluing glass plates together","Z":"coating lenses for chromatic aberration"},"a":{"t":"grinding glass surfaces","l":"X"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3740","q":[
-{"i":89398,"s":"ess","f":"SA","qt":"bonus","n":15,"q":"Thermal stratification of lakes occurs in 3 layers. Give the names of these 3 layers from the top of a lake to the bottom:","a":{"t":"EPILIMNION; THERMOCLINE; HYPOLIMNION"}}]},
+{"i":89398,"s":"ess","f":"SA","qt":"bonus","n":15,"q":"Thermal stratification of lakes occurs in 3 layers. Give the names of these 3 layers from the top of a lake to the bottom:","a":{"t":"EPILIMNION; THERMOCLINE; HYPOLIMNION","ac":["epilimnion, metalimnion, hypolimnion"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3741","q":[
 {"i":89399,"s":"energy","f":"MC","qt":"tossup","n":16,"q":"Which of the following is NOT true about JAVA:","c":{"W":"it provides support for networking","X":"it is an ISO standard language","Y":"it is an object oriented language","Z":"it is a dynamic language"},"a":{"t":"it is an ISO standard language","l":"X"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3741","q":[
@@ -762,9 +762,9 @@
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3744","q":[
 {"i":89405,"s":"phys","f":"SA","qt":"tossup","n":19,"q":"The lowest frequency that determines the pitch of a musical note is most commonly called the:","a":{"t":"FUNDAMENTAL","ac":["FUNDAMENTAL TONE"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3745","q":[
-{"i":89406,"s":"ess","f":"SA","qt":"tossup","n":20,"q":"The Magellan clouds are actually what type of celestial body?","a":{"t":"GALAXIES"}}]},
+{"i":89406,"s":"ess","f":"SA","qt":"tossup","n":20,"q":"The Magellan clouds are actually what type of celestial body?","a":{"t":"GALAXIES","ac":["dwarf galaxies"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3745","q":[
-{"i":89407,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"If the temperature of a star increases from 10,000K to 30,000K, by what factor will the rate of energy radiated per second increase?","a":{"t":"81","ac":["3^4"]}}]},
+{"i":89407,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"If the temperature of a star increases from 10,000K to 30,000K, by what factor will the rate of energy radiated per second increase?","a":{"t":"81","ac":["3^4","81x"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3746","q":[
 {"i":89408,"s":"math","f":"MC","qt":"tossup","n":21,"q":"Given that the log_10 2 = 0.301, what is the log_10 8 equal to:","c":{"W":"0.903","X":"1.204","Y":"1.002","Z":"1.293"},"a":{"t":"0.903","l":"W"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3746","q":[
@@ -800,7 +800,7 @@
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3354","q":[
 {"i":89424,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"Which of the following is NOT another name for the Pleiades?","c":{"W":"M45","X":"the seven sisters","Y":"the false dipper","Z":"the bull’s bowl"},"a":{"t":"the bull’s bowl","l":"Z"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3354","q":[
-{"i":89425,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"The work of this Harvard College Observatory scientist made possible the first accurate determination of extragalactic distances by what is often called Henrietta’s Law:","a":{"t":"HENRIETTA LEAVITT"}}]},
+{"i":89425,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"The work of this Harvard College Observatory scientist made possible the first accurate determination of extragalactic distances by what is often called Henrietta’s Law:","a":{"t":"HENRIETTA LEAVITT","ac":["Henrietta Swan Leavitt"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3355","q":[
 {"i":89426,"s":"math","f":"SA","qt":"tossup","n":5,"q":"Simplify the following equation: (7x^2)/(x^3)","a":{"t":"7/x","ac":["7x^(-1)"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3355","q":[
@@ -808,7 +808,7 @@
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3356","q":[
 {"i":89428,"s":"ess","f":"MC","qt":"tossup","n":6,"q":"The physical property used in mineral identification for the way a mineral's surface reflects light is called:","c":{"W":"streak","X":"polish","Y":"refractivity","Z":"luster"},"a":{"t":"luster","l":"Z"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3356","q":[
-{"i":89429,"s":"ess","f":"SA","qt":"bonus","n":6,"q":"In 1962, Harry Hess at Princeton University hypothesized that the topography of the seafloor could be explained if the seafloor were moving sideways away from the oceanic ridge. This came to be called the Hess hypothesis of:","a":{"t":"SEAFLOOR SPREADING"}}]},
+{"i":89429,"s":"ess","f":"SA","qt":"bonus","n":6,"q":"In 1962, Harry Hess at Princeton University hypothesized that the topography of the seafloor could be explained if the seafloor were moving sideways away from the oceanic ridge. This came to be called the Hess hypothesis of:","a":{"t":"SEAFLOOR SPREADING","ac":["seafloor spreading hypothesis"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3357","q":[
 {"i":89430,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"The “Skinner Box” has been most extensively used in the evaluation and study of which of the following:","c":{"W":"drugs and behavior","X":"emotions","Y":"social behavior","Z":"neurological assessment of behavior"},"a":{"t":"drugs and behavior","l":"W"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3357","q":[
@@ -928,7 +928,7 @@
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3387","q":[
 {"i":89489,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"At the North and South poles, which of the following correctly describes apparent motion of the stars:","c":{"W":"they move in circles parallel with the horizon","X":"they rise and set vertically","Y":"they remain stationary","Z":"they rise and set at an angle to the horizon"},"a":{"t":"they move in circles parallel with the horizon","l":"W"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3387","q":[
-{"i":89490,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"What is the region around the Earth occupied by the Earth’s magnetic field:","a":{"t":"MAGNETOSPHERE"}}]},
+{"i":89490,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"What is the region around the Earth occupied by the Earth’s magnetic field:","a":{"t":"MAGNETOSPHERE","ac":["Earth's magnetosphere"]}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3388","q":[
 {"i":89491,"s":"math","f":"SA","qt":"tossup","n":13,"q":"Convert -720° into radians:","a":{"t":"-4π","ac":["-4π rad","-4π radians"]}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3388","q":[
@@ -958,15 +958,15 @@
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3394","q":[
 {"i":89504,"s":"chem","f":"SA","qt":"bonus","n":19,"q":"Calculate the number of calories needed to raise the temperature of 20 grams of water from 20° C to 30° C:","a":{"t":"200 CALORIES"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3395","q":[
-{"i":89505,"s":"ess","f":"SA","qt":"tossup","n":20,"q":"When high speed electrons or protons from the solar wind collide with gases in the Earth’s upper atmosphere causing them to fluoresce, this results in what phenomena?","a":{"t":"AURORA","ac":["NORTHERN LIGHTS","SOUTHERN LIGHTS","AURORA AUSTRALIS","AURORA BOREALIS"]}}]},
+{"i":89505,"s":"ess","f":"SA","qt":"tossup","n":20,"q":"When high speed electrons or protons from the solar wind collide with gases in the Earth’s upper atmosphere causing them to fluoresce, this results in what phenomena?","a":{"t":"AURORA","ac":["NORTHERN LIGHTS","SOUTHERN LIGHTS","AURORA AUSTRALIS","AURORA BOREALIS","polar lights"]}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3395","q":[
-{"i":89506,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"What is the astronomical term for the region of ionized hydrogen in interstellar space?","a":{"t":"H II REGION"}}]},
+{"i":89506,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"What is the astronomical term for the region of ionized hydrogen in interstellar space?","a":{"t":"H II REGION","ac":["ionized hydrogen region"]}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3396","q":[
 {"i":89507,"s":"ess","f":"MC","qt":"tossup","n":21,"q":"Which of the following is NOT a metamorphic rock:","c":{"W":"schist","X":"gneiss","Y":"slate","Z":"shale"},"a":{"t":"shale","l":"Z"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3396","q":[
-{"i":89508,"s":"ess","f":"SA","qt":"bonus","n":21,"q":"The theory that suggests that earthquakes result from the release of stored elastic energy by slippage on faults is called:","a":{"t":"ELASTIC REBOUND THEORY"}}]},
+{"i":89508,"s":"ess","f":"SA","qt":"bonus","n":21,"q":"The theory that suggests that earthquakes result from the release of stored elastic energy by slippage on faults is called:","a":{"t":"ELASTIC REBOUND THEORY","ac":["elastic rebound hypothesis"]}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3397","q":[
-{"i":89509,"s":"ess","f":"SA","qt":"tossup","n":22,"q":"A satellite that orbits the equatorial plane of the Earth at a speed matching the Earth’s orbit is said to be in what kind of orbit?","a":{"t":"GEOSYNCHRONOUS"}}]},
+{"i":89509,"s":"ess","f":"SA","qt":"tossup","n":22,"q":"A satellite that orbits the equatorial plane of the Earth at a speed matching the Earth’s orbit is said to be in what kind of orbit?","a":{"t":"GEOSYNCHRONOUS","ac":["geostationary","geostationary orbit"]}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3397","q":[
 {"i":89510,"s":"chem","f":"MC","qt":"bonus","n":22,"q":"After thorough cleaning and repeated applications of ammonium polysulfide followed by drying, the steel is then rubbed briskly with a cloth and sealed with linseed oil. This process describes which of the following:","c":{"W":"bluing of steel","X":"preparation of steel for cheap jewelry","Y":"long term storage preparation of high grade steel","Z":"preparation of steel for use in nuclear reactors"},"a":{"t":"bluing of steel","l":"W"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3398","q":[
@@ -994,7 +994,7 @@
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3403","q":[
 {"i":89522,"s":"bio","f":"MC","qt":"bonus","n":3,"q":"A restriction enzyme does which of the following:","c":{"W":"recognizes a specific nucleotide sequence and snips the DNA at or near this recognition site","X":"recognizes a non-specific nucleotide sequences and snips the DNA at or near this recognition site","Y":"anneals single strands of DNA","Z":"restricts which DNA strand will be transcribed"},"a":{"t":"recognizes a specific nucleotide sequence and snips the DNA at or near this recognition site","l":"W"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3404","q":[
-{"i":89523,"s":"ess","f":"SA","qt":"tossup","n":4,"q":"What is the term for the point in a planet’s orbit where it is nearest to the Sun?","a":{"t":"PERIHELION","ac":["PERIAPSE"],"rj":["PERIGEE"]}}]},
+{"i":89523,"s":"ess","f":"SA","qt":"tossup","n":4,"q":"What is the term for the point in a planet’s orbit where it is nearest to the Sun?","a":{"t":"PERIHELION","ac":["PERIAPSE","periapsis"],"rj":["PERIGEE"]}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3404","q":[
 {"i":89524,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"During a supernova, if an iron nucleus captures a neutron and undergoes beta minus decay, what element will be formed?","a":{"t":"COBALT"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3405","q":[
@@ -1026,7 +1026,7 @@
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3412","q":[
 {"i":89539,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"Which of the following is correct advice to give a person viewing a solar eclipse from Earth:","c":{"W":"only during totality can you safely view a solar eclipse","X":"you can safely view a solar eclipse with common mirrored sunglasses","Y":"there is no safe way to view any part of a solar eclipse","Z":"looking at an eclipse in any phase through a single lens reflex camera is safe"},"a":{"t":"only during totality can you safely view a solar eclipse","l":"W"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3412","q":[
-{"i":89540,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"What is the name for a plot of the orbital speeds of stars and nebula as a function of distance from the center of the galaxy?","a":{"t":"ROTATION CURVE"}}]},
+{"i":89540,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"What is the name for a plot of the orbital speeds of stars and nebula as a function of distance from the center of the galaxy?","a":{"t":"ROTATION CURVE","ac":["galactic rotation curve"]}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3413","q":[
 {"i":89541,"s":"math","f":"MC","qt":"tossup","n":13,"q":"Using an x-y coordinate axis, a parabola is given by the equation y = x^2. Give the x-y coordinates of the focus for the parabola:","c":{"W":"(0, 1/4)","X":"(1, 1/4)","Y":"(1, 1)","Z":"(2, 1/4)"},"a":{"t":"(0, 1/4)","l":"W"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3413","q":[
@@ -1034,7 +1034,7 @@
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3414","q":[
 {"i":89543,"s":"ess","f":"MC","qt":"tossup","n":14,"q":"Which of the following is a limestone originating from the compacted carbonate shells of minute organisms:","c":{"W":"coal","X":"chalk","Y":"siltstone","Z":"shale"},"a":{"t":"chalk","l":"X"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3414","q":[
-{"i":89544,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"As glaciers erode the surface over which they move, the process by which rock fragments are loosened, picked up, and carried away by glaciers is called:","a":{"t":"PLUCKING"}}]},
+{"i":89544,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"As glaciers erode the surface over which they move, the process by which rock fragments are loosened, picked up, and carried away by glaciers is called:","a":{"t":"PLUCKING","ac":["glacial plucking","quarrying"]}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3415","q":[
 {"i":89545,"s":"energy","f":"SA","qt":"tossup","n":15,"q":"What is the usual name for the recent technology which is involved with the fabrication of structures measuring in the realm of molecular and atomic sizes?","a":{"t":"NANOTECHNOLOGY","ac":["nanotech"]}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3415","q":[
@@ -1192,7 +1192,7 @@
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3454","q":[
 {"i":89623,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"Determining the mass of a planet is most easily done if:","c":{"W":"the planet has a satellite","X":"the planet is large","Y":"the planet has a comet pass by it","Z":"the planet is close to the Earth"},"a":{"t":"the planet has a satellite","l":"W"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3454","q":[
-{"i":89624,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"What is the process called when planetesimals grow into protoplanets by the accumulation of material driven by gravity?","a":{"t":"ACCRETION"}}]},
+{"i":89624,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"What is the process called when planetesimals grow into protoplanets by the accumulation of material driven by gravity?","a":{"t":"ACCRETION","ac":["planetary accretion"]}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3455","q":[
 {"i":89625,"s":"math","f":"SA","qt":"tossup","n":5,"q":"Factor the expression: x^2 + 3x - 10","a":{"t":"(x + 5)(x - 2)"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3455","q":[
@@ -1224,7 +1224,7 @@
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3462","q":[
 {"i":89639,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"In the early 1700’s, James Bradley calculated the speed of light at 185 thousand miles per second based partially on which of the following:","c":{"W":"the amount he angled his telescope to observe stars because of the motion of the Earth","X":"the reflection of light using three mirrors about 20 meters apart","Y":"the bending of light around planets","Z":"the reflection of light from an 8-sided rotating mirror"},"a":{"t":"the amount he angled his telescope to observe stars because of the motion of the Earth","l":"W"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3462","q":[
-{"i":89640,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"In Henrietta’s Law, the period of variation in a Cepheid star is directly related to its:","a":{"t":"LUMINOSITY","ac":["ABSOLUTE BRIGHTNESS"]}}]},
+{"i":89640,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"In Henrietta’s Law, the period of variation in a Cepheid star is directly related to its:","a":{"t":"LUMINOSITY","ac":["ABSOLUTE BRIGHTNESS","absolute magnitude","intrinsic brightness"]}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3463","q":[
 {"i":89641,"s":"math","f":"MC","qt":"tossup","n":13,"q":"For which of the following mathematical systems does the commutative law of multiplication NOT hold:","c":{"W":"ordinary algebra","X":"algebra of groups","Y":"algebra of fields","Z":"algebra of matrices"},"a":{"t":"algebra of matrices","l":"Z"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3463","q":[
@@ -1256,7 +1256,7 @@
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3470","q":[
 {"i":89655,"s":"ess","f":"MC","qt":"tossup","n":20,"q":"According to most accepted theories, the Oort Cloud cannot account for the origin of what types of comets in our solar system:","c":{"W":"comets that have origins outside of the Kuiper belt","X":"comets that have short orbits and travel along the ecliptic","Y":"comets that are classified as cold comets","Z":"comets that have origins at a distance farther from the sun than the Oort Cloud"},"a":{"t":"comets that have short orbits and travel along the ecliptic","l":"X"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3470","q":[
-{"i":89656,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"To use this ancient astronomical instrument, the user hangs it from a metal ring attached to the top of a round star map and looks toward a specific star through a sighting device called an adilade:","a":{"t":"AN ASTROLABE"}}]},
+{"i":89656,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"To use this ancient astronomical instrument, the user hangs it from a metal ring attached to the top of a round star map and looks toward a specific star through a sighting device called an alidade:","a":{"t":"AN ASTROLABE"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3471","q":[
 {"i":89657,"s":"math","f":"MC","qt":"tossup","n":21,"q":"Which of the following most closely approximates the golden ratio:","c":{"W":"an 8 inch by 10 inch photograph","X":"an 8.5 inch by 11 inch sheet of paper","Y":"a 3 inch by 5 inch index card","Z":"a square greeting card"},"a":{"t":"a 3 inch by 5 inch index card","l":"Y"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3471","q":[
@@ -1292,7 +1292,7 @@
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/tossup/3479","q":[
 {"i":89673,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"The idea of shepherding moons was proposed by Tremaine and Goldreich in 1979 to explain:","c":{"W":"anomalies in Saturn’s rings discovered by Voyager 1","X":"the existence of some of Saturn’s moons","Y":"anomalies in Saturn’s rings discovered by Voyager 2","Z":"why rings of Uranus were so narrow"},"a":{"t":"why rings of Uranus were so narrow","l":"Z"}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/bonus/3479","q":[
-{"i":89674,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"For a telescope with a focal length of 5,000 millimeters and an eyepiece of 25 millimeters, what is the magnifying power of the telescope?","a":{"t":"200X","ac":["200"]}}]},
+{"i":89674,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"For a telescope with a focal length of 5,000 millimeters and an eyepiece of 25 millimeters, what is the magnifying power of the telescope?","a":{"t":"200X","ac":["200","200 times"]}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/tossup/3480","q":[
 {"i":89675,"s":"math","f":"MC","qt":"tossup","n":5,"q":"Which of the following are NOT coterminal angles:","c":{"W":"90° and -270°","X":"180° and -180°","Y":"80° and -190°","Z":"80° and -280°"},"a":{"t":"80° and -190°","l":"Y"}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/bonus/3480","q":[
@@ -1356,7 +1356,7 @@
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/tossup/3495","q":[
 {"i":89705,"s":"ess","f":"MC","qt":"tossup","n":20,"q":"It was not until the early 20th century that astronomers were able to distinguish true nebulae from:","c":{"W":"dark nebulae","X":"galaxies","Y":"comets","Z":"binary stars"},"a":{"t":"galaxies","l":"X"}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/bonus/3495","q":[
-{"i":89706,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"Assume that the Hubble constant = 50 km/sec/megaparsec. How far away, in megaparsecs, is a galaxy whose red shift is 40,000 km/sec?","a":{"t":"800 MEGAPARSECS"}}]},
+{"i":89706,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"Assume that the Hubble constant = 50 km/sec/megaparsec. How far away, in megaparsecs, is a galaxy whose red shift is 40,000 km/sec?","a":{"t":"800 MEGAPARSECS","ac":["800 Mpc"]}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/tossup/3496","q":[
 {"i":89707,"s":"ess","f":"MC","qt":"tossup","n":21,"q":"Which of the following is NOT true of an El Nino:","c":{"W":"a pool of warm ocean water moves eastward to the central pacific","X":"geologic records of past El Nino events are obtained by analysis of growth layers in living coral","Y":"rainfall greatly increases in the mid-Pacific","Z":"it recurs erratically, but on average every 40 years"},"a":{"t":"it recurs erratically, but on average every 40 years","l":"Z"}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/bonus/3496","q":[
@@ -1430,7 +1430,7 @@
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3514","q":[
 {"i":89742,"s":"ess","f":"MC","qt":"tossup","n":14,"q":"Which of these would be LEAST likely to occur as a result of global warming:","c":{"W":"increased evaporation from oceans","X":"a lowering of sea levels around the globe","Y":"increased decomposition of organic matter in the soil","Z":"world-wide recession of low and middle latitude mountain glaciers"},"a":{"t":"a lowering of sea levels around the globe","l":"X"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3514","q":[
-{"i":89743,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"Ranging in size from less than a square kilometer to vast areas of subcontinental dimension, the land area from which water drains into a stream or river is called its:","a":{"t":"WATERSHED","ac":["DRAINAGE BASIN"]}}]},
+{"i":89743,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"Ranging in size from less than a square kilometer to vast areas of subcontinental dimension, the land area from which water drains into a stream or river is called its:","a":{"t":"WATERSHED","ac":["DRAINAGE BASIN","catchment","drainage area","river basin"]}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3515","q":[
 {"i":89744,"s":"energy","f":"MC","qt":"tossup","n":15,"q":"Which of the following is the BEST example of sound reasoning in science:","c":{"W":"scientific laws should not be subject to change","X":"theories can only be proven to be correct and cannot be proven false","Y":"correlation of cause and effect does not prove causation","Z":"scientific theories can only be tested by physical experimentation"},"a":{"t":"correlation of cause and effect does not prove causation","l":"Y"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3515","q":[
@@ -1489,8 +1489,6 @@
 {"i":89771,"s":"phys","f":"SA","qt":"bonus","n":3,"q":"For a circuit with a current of 3 amperes, operating for 5 minutes, how much charge, in coulombs, has gone by any point in the circuit?","a":{"t":"900 C"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3529","q":[
 {"i":89772,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"Which of the following is the BEST example of gravitational lensing:","c":{"W":"the distortion of light by intervening galaxies","X":"the diffraction of light by a large mass","Y":"the obstruction of light by a large mass","Z":"the chromatic aberration of an image by an unknown source of gravity"},"a":{"t":"the distortion of light by intervening galaxies","l":"W"}}]},
-{"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3529","q":[
-{"i":89773,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"The largest structure discovered in the universe is a supercluster nicknamed:","a":{"t":"THE GREAT WALL"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3530","q":[
 {"i":89774,"s":"math","f":"SA","qt":"bonus","n":5,"q":"What is the area of the region enclosed by the graph of the polar curve r = 1/(sin θ + cos θ) and the x axis and y axis?","a":{"t":"0.5"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3531","q":[
@@ -1520,7 +1518,7 @@
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3537","q":[
 {"i":89787,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"Which of the following is the most likely magnitude of quasar 3C-273:","c":{"W":"-3.0","X":"-1.0","Y":"+13.6","Z":"+6.0"},"a":{"t":"+13.6","l":"Y"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3537","q":[
-{"i":89788,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"In a red giant, at about 100 million degrees, the helium nuclei will fuse to form more of this element than any other:","a":{"t":"CARBON"}}]},
+{"i":89788,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"In a red giant, at about 100 million degrees, the helium nuclei will fuse to form more of this element than any other:","a":{"t":"CARBON","ac":["carbon-12"]}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3538","q":[
 {"i":89789,"s":"math","f":"SA","qt":"tossup","n":13,"q":"Considering the relationships of parts of polyhedra, if \"f\" is the number of faces, \"e\" is the number of edges, and \"v\" is the number of vertices, give the standard expression of Euler's formula for polyhedra:","a":{"t":"f - e + v = 2","ac":["v - e + f = 2"]}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3538","q":[
@@ -1528,7 +1526,7 @@
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3539","q":[
 {"i":89791,"s":"ess","f":"MC","qt":"tossup","n":14,"q":"Which of the following would be the LEAST useful as an index fossil:","c":{"W":"is abundantly preserved in rocks","X":"is geographically widespread","Y":"existed as a species or genus for a relatively long time","Z":"is easily identifiable in the field"},"a":{"t":"existed as a species or genus for a relatively long time","l":"Y"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3539","q":[
-{"i":89792,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"Four of the eras of geologic time are the Proterozoic, Paleozoic, Mesozoic, and the Cenozoic. What is the fifth?","a":{"t":"ARCHEAN"}}]},
+{"i":89792,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"Four of the eras of geologic time are the Proterozoic, Paleozoic, Mesozoic, and the Cenozoic. What is the fifth?","a":{"t":"ARCHEAN","ac":["Archean eon","Archaean","Archeozoic"]}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3540","q":[
 {"i":89793,"s":"bio","f":"SA","qt":"tossup","n":15,"q":"What publication of Rachael Carson ushered in a new era of environmental awareness in the USA?","a":{"t":"SILENT SPRING"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3540","q":[
@@ -1552,7 +1550,7 @@
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3545","q":[
 {"i":89803,"s":"ess","f":"MC","qt":"tossup","n":20,"q":"The lowest temperature of bluish stars is about:","c":{"W":"21,000° F","X":"25,000° F","Y":"36,000° F","Z":"45,000° F"},"a":{"t":"36,000° F","l":"Y"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3545","q":[
-{"i":89804,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"A red shift of z = 1.0 means the original wavelength has increased by what multiple?","a":{"t":"2 TIMES"}}]},
+{"i":89804,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"A red shift of z = 1.0 means the original wavelength has increased by what multiple?","a":{"t":"2 TIMES","ac":["2x","double","twofold"]}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3546","q":[
 {"i":89805,"s":"math","f":"MC","qt":"tossup","n":21,"q":"For which values of x from the set of real numbers does the following inequality hold: 8x - 6 < 2x + 6","c":{"W":"x < 2","X":"x > 2","Y":"x < 4","Z":"x > 4"},"a":{"t":"x < 2","l":"W"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3546","q":[
