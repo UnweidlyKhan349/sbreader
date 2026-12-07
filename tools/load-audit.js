@@ -27,7 +27,7 @@ const path = require('path');
 const zlib = require('zlib');
 const crypto = require('crypto');
 
-const PAGES = ['', 'solo', 'multiplayer', 'database', 'set-list', 'set?set=lost-3-hs', 'packet?set=lost-3-ms&packet=10',
+const PAGES = ['', 'solo', 'multiplayer', 'database', 'set-list', 'sets/lost-3-hs/', 'sets/lost-3-ms/10',
   'frequency-list', 'frequency-list/biology', 'about', 'tips', 'login', 'signup', 'forgot-password', 'account',
   'stats', 'graphs', 'stars', 'edit-profile', 'edit-password', 'offline', 'no-such-page'];
 // When each page can be used, as a test run in the page (by its path).

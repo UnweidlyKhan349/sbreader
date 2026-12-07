@@ -4,7 +4,7 @@ const test = require('node:test');
 const assert = require('node:assert');
 const { chromium, startServer, newContext } = require('./helpers');
 
-const PAGES = ['', 'about', 'tips', 'solo', 'multiplayer', 'database', 'database?answer=mitochondria', 'set-list', 'set?set=lost-3-hs', 'packet?set=lost-3-ms&packet=10', 'frequency-list', 'frequency-list/biology', 'login', 'signup', 'forgot-password', 'account', 'stats', 'graphs', 'stars', 'edit-profile', 'edit-password', 'offline'];
+const PAGES = ['', 'about', 'tips', 'solo', 'multiplayer', 'database', 'database?answer=mitochondria', 'set-list', 'sets/lost-3-hs/', 'sets/lost-3-ms/10', 'frequency-list', 'frequency-list/biology', 'login', 'signup', 'forgot-password', 'account', 'stats', 'graphs', 'stars', 'edit-profile', 'edit-password', 'offline'];
 
 let server; let browser;
 test.before(async () => { server = await startServer(); browser = await chromium.launch(); });
@@ -139,22 +139,28 @@ test('phone layouts: the Set List fits, the frequency list heading and Play stat
   await ctx.close();
 });
 
-// On the deployed site each set's link is its static page, the address
-// search engines know (tools/build-pages.js marks the table); a local copy
-// has no static pages and links set?set=<slug>.
-test('the Set List links each set to its static page on the deployed site, and to set?set= locally', async () => {
-  const fs = require('fs');
-  const path = require('path');
+// Each set and packet has one address, sets/<slug>/ and sets/<slug>/<n>
+// (since December 7, 2026): the Set List and the set pages link them, and
+// the old set?set=<slug> and packet?set=<slug>&packet=<n> go on to them.
+test('sets and packets have their own addresses, and the old set? and packet? addresses go on to them', async () => {
   const ctx = await newContext(browser);
   const page = await ctx.newPage();
   await page.goto(server.url + 'set-list', { waitUntil: 'networkidle' });
   await page.waitForSelector('#set-metadata-list tr a');
-  assert.match(await page.getAttribute('#set-metadata-list tr a', 'href'), /^set\?set=[\w-]+$/);
-  const html = fs.readFileSync(path.join(__dirname, '..', '..', 'set-list.html'), 'utf8').replace('id="set-metadata-list"', 'id="set-metadata-list" data-set-pages="static"');
-  await ctx.route(/\/set-list$/, (r) => r.fulfill({ contentType: 'text/html', body: html }));
-  await page.goto(server.url + 'set-list', { waitUntil: 'networkidle' });
-  await page.waitForSelector('#set-metadata-list tr a');
   const hrefs = await page.$$eval('#set-metadata-list tr a', (as) => as.map((a) => a.getAttribute('href')));
   assert.ok(hrefs.length > 100 && hrefs.every((h) => /^sets\/[\w-]+\/$/.test(h)), hrefs.slice(0, 3).join(' '));
+  await page.locator('#set-metadata-list tr a', { hasText: /^LOST 3 HS$/ }).click();
+  await page.waitForURL(/\/sets\/lost-3-hs\/$/);
+  await page.waitForSelector('#setPage tbody tr a');
+  assert.strictEqual(await page.getAttribute('#setPage tbody tr a', 'href'), 'sets/lost-3-hs/1');
+  await page.locator('#setPage tbody tr a').first().click();
+  await page.waitForURL(/\/sets\/lost-3-hs\/1$/);
+  await page.waitForSelector('.packet-question');
+  assert.strictEqual(await page.locator('#setPage a', { hasText: 'LOST 3 HS' }).getAttribute('href'), 'sets/lost-3-hs/');
+  assert.strictEqual(await page.title(), 'SBReader - LOST 3 HS ' + (await page.locator('#setPage .float-start').innerText()).match(/\((.*)\)/)[1]);
+  for (const [from, to] of [['set?set=lost-3-hs', /\/sets\/lost-3-hs\/$/], ['packet?set=lost-3-ms&packet=10', /\/sets\/lost-3-ms\/10$/], ['set', /\/set-list$/]]) {
+    await page.goto(server.url + from);
+    await page.waitForURL(to);
+  }
   await ctx.close();
 });

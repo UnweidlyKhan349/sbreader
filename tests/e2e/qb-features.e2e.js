@@ -271,10 +271,10 @@ test('Play and Multiplayer have no year slider (the Database keeps its own)', as
 
 test('Set and packet pages link their sources; packet questions have no tag line; frequency lists are a plain table', async () => {
   const ctx = await newContext(browser);
-  const set = await openPage(ctx, server.url + 'set?set=ncb-fall-2026');
+  const set = await openPage(ctx, server.url + 'sets/ncb-fall-2026/');
   await set.waitForSelector('.set-source', { timeout: 30000 });
   assert.strictEqual(await set.locator('.set-source a').getAttribute('href'), 'https://isobowl.com/premier/tournaments/national-chemistry-bowl');
-  const packet = await openPage(ctx, server.url + 'packet?set=lost-3-hs&packet=1');
+  const packet = await openPage(ctx, server.url + 'sets/lost-3-hs/1');
   await packet.waitForSelector('.packet-question', { timeout: 30000 });
   assert.strictEqual(await packet.locator('.set-source a').innerText(), 'Source packet');
   assert.match(await packet.locator('.set-source a').getAttribute('href'), /^https:\/\/drive\.google\.com\//);

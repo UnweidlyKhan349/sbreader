@@ -17,6 +17,11 @@ function startServer(root = ROOT) {
     let file = path.join(root, p);
     if (!file.startsWith(root)) { res.writeHead(403); res.end(); return; }
     if (!fs.existsSync(file) && fs.existsSync(file + '.html')) file += '.html';
+    // A set's or packet's page (sets/<slug>/, sets/<slug>/<n>; the deploy
+    // builds one for each, tools/build-pages.js): set.html or packet.html,
+    // which read the set and packet from the address.
+    const setPage = p.match(/^\/sets\/[^/]+\/(?:(\d+)(?:\.html)?|index\.html)$/);
+    if (setPage && !fs.existsSync(file)) file = path.join(root, setPage[1] ? 'packet.html' : 'set.html');
     // A folder asked for without its slash goes on to it, as on GitHub Pages
     // (frequency-list -> frequency-list/), query and all.
     if (fs.existsSync(file) && fs.statSync(file).isDirectory() && fs.existsSync(path.join(file, 'index.html'))) {

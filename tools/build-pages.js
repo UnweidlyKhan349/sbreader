@@ -10,8 +10,8 @@
      sets/<slug>/<n>.html    every question in a packet, with answers -> /sets/<slug>/<n>
      sitemap.xml             the main pages, then every set and packet
 
-   Each page is set.html / packet.html with the content already in the HTML,
-   a <base href="/"> (the site is served from the domain root) and
+   Each page is set.html / packet.html (which have <base href="/">: the site
+   is served from the domain root) with the content already in the HTML and
    data-set / data-packet on #setPage, so js/set-pages.js redraws it with the
    interactive parts (downloads, Report links, enlarging figures). */
 const fs = require('fs');
@@ -67,8 +67,8 @@ function packetBody(t, p, n) {
 // set.html / packet.html with this page's title, main heading (not shown),
 // description, address and content filled in.
 function fillTemplate(template, { title, heading, description, urlPath, data, body }) {
+  if (!template.includes('<base href="/" />')) throw new Error('<base href="/" /> not found in the template');
   let out = template
-    .replace('<meta charset="UTF-8" />', `<meta charset="UTF-8" />\n<base href="/" />`)
     .replace(/<title>[^<]*<\/title>/, `<title>${escapeHtml(title)}</title>\n<link rel="canonical" href="${SITE}${urlPath}" />`)
     .replace(/<meta name="description" content="[^"]*" \/>/, `<meta name="description" content="${escapeHtml(description)}" />`);
   const h1 = /<h1 class="visually-hidden" id="pageHeading">[^<]*<\/h1>/;
@@ -121,15 +121,6 @@ function build(outDir) {
       urls.push(`sets/${t.slug}/${n}`);
       pages++;
     });
-  }
-  // The Set List in the same copy links each set to its page here
-  // (set-list.html reads data-set-pages).
-  const setList = path.join(outDir, 'set-list.html');
-  if (fs.existsSync(setList)) {
-    const html = fs.readFileSync(setList, 'utf8');
-    const marked = html.replace('id="set-metadata-list"', 'id="set-metadata-list" data-set-pages="static"');
-    if (marked === html) throw new Error('#set-metadata-list not found in set-list.html');
-    fs.writeFileSync(setList, marked);
   }
   // The sitemap: the main pages (from the repo's sitemap.xml), then these.
   const base = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');

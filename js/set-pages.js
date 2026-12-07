@@ -1,32 +1,36 @@
-// set.html and packet.html, as QB Reader's set and packet pages.
-//   set.html?set=<slug>              the set's packets, with their counts
-//   packet.html?set=<slug>&packet=N  every question in packet N, read in
-//                                    order, each with its answer line
+// A set's page and a packet's page, as QB Reader's set and packet pages.
+//   /sets/<slug>/     the set's packets, with their counts
+//   /sets/<slug>/<N>  every question in packet N, read in order, each with
+//                     its answer line
 // Both list every question the packets have, the ones that aren't played
 // (data/removed/, SBData.loadRemoved) too, shown and counted like the rest
 // (until December 1, 2026 they were dimmed, with why, in a column of their
 // own).
-// The deployed site also has a static copy of each, built by
-// tools/build-pages.js: /sets/<slug> and /sets/<slug>/<N>, with the content
+// The deployed site has a page at each of those addresses, built by
+// tools/build-pages.js from set.html and packet.html, with the content
 // already in the HTML (for search engines) and data-set / data-packet on
 // #setPage; this script then redraws it with the interactive parts.
+// set.html and packet.html themselves, with no content, are served at those
+// addresses when a built page isn't there (offline, by the service worker;
+// locally, by the test server), and then read the set and packet from the
+// address.
+// Each set and packet has only that one address (since December 7, 2026):
+// the old ones, set?set=<slug> and packet?set=<slug>&packet=<N>, go on to it.
 (function () {
   const { escapeHtml } = SBData;
   const params = new URLSearchParams(location.search);
   const root = document.getElementById('setPage');
-  const isStatic = !!root.dataset.set;
-  const slug = params.get('set') || root.dataset.set || '';
-  // Where a set and its packets live: the static pages link to each other.
-  const setHref = (s) => (isStatic ? `sets/${encodeURIComponent(s)}/` : `set?set=${encodeURIComponent(s)}`);
-  const packetHref = (s, n) => (isStatic ? `sets/${encodeURIComponent(s)}/${n}` : `packet?set=${encodeURIComponent(s)}&amp;packet=${n}`);
-  // The search-engine address of this page is its static copy.
-  const SITE = 'https://sbreader.org/';
-  function canonical(path) {
-    if (isStatic || !slug) return;
-    const link = document.createElement('link');
-    link.rel = 'canonical';
-    link.href = SITE + path;
-    document.head.appendChild(link);
+  const isPacket = document.body.dataset.page === 'packet';
+  const where = location.pathname.match(/\/sets\/([^/]+)\/(?:(\d+)(?:\.html)?|index\.html)?$/);
+  const slug = root.dataset.set || (where ? decodeURIComponent(where[1]) : '');
+  const packetNum = parseInt(root.dataset.packet || (where && where[2]), 10);
+  const setHref = (s) => `sets/${encodeURIComponent(s)}/`;
+  const packetHref = (s, n) => `sets/${encodeURIComponent(s)}/${n}`;
+  if (!slug) {
+    const old = params.get('set');
+    const n = parseInt(params.get('packet'), 10);
+    location.replace(!old ? 'set-list' : isPacket && n > 0 ? packetHref(old, n) : setHref(old));
+    return;
   }
   function fail(text) {
     root.innerHTML = `<p>${escapeHtml(text)}</p><p><a href="set-list">Back to all sets</a></p>`;
@@ -86,17 +90,10 @@
     });
   }
 
-  if (!slug) { fail('No set chosen.'); return; }
   SBData.loadSet(slug).then((t) => (t ? SBData.loadRemoved(t).then((removed) => [t, removed]) : [null])).then(([t, removed]) => {
     if (!t) { fail('No set with that name.'); return; }
     const packets = SBPlay.packetsOf(t.slug, removed);
-    if (document.body.dataset.page === 'packet') {
-      const n = parseInt(params.get('packet') || root.dataset.packet, 10);
-      canonical(`sets/${t.slug}/${n}`);
-      renderPacket(t, packets, n);
-    } else {
-      canonical(`sets/${t.slug}/`);
-      renderSet(t, packets);
-    }
+    if (isPacket) renderPacket(t, packets, packetNum);
+    else renderSet(t, packets);
   }).catch((err) => fail(SBData.loadErrorText(err)));
 })();

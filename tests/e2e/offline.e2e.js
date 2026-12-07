@@ -58,7 +58,7 @@ test('after one visit, the whole site works offline', async () => {
   await ctx.setOffline(true);
 
   // Every page opens.
-  for (const p of ['', 'about', 'tips', 'set-list', 'frequency-list', 'stars', 'login', 'set?set=lost-3-hs']) {
+  for (const p of ['', 'about', 'tips', 'set-list', 'frequency-list', 'stars', 'login', 'set']) {
     const res = await page.goto(base + p, { waitUntil: 'load' });
     assert.strictEqual(res.status(), 200, p);
     assert.match(await page.title(), /^SBReader - /, p);
@@ -85,11 +85,11 @@ test('after one visit, the whole site works offline', async () => {
   await page.goto(base + 'multiplayer', { waitUntil: 'load' });
   await page.waitForFunction(() => /offline/.test(document.getElementById('activeSummary').textContent), null, { timeout: 20000 });
 
-  // A static packet page never opened (the Set List links them on the
-  // deployed site): the saved packet page for it.
+  // A packet page never opened: the saved packet page, at its address.
   await page.goto(base + 'sets/lost-3-hs/2', { waitUntil: 'load' });
-  assert.match(page.url(), /\/packet\?set=lost-3-hs&packet=2$/);
+  assert.match(page.url(), /\/sets\/lost-3-hs\/2$/);
   await page.waitForSelector('.packet-question', { timeout: 30000 });
+  assert.match(await page.locator('#setPage').innerText(), /Packet 2 \(/);
 
   // Any other address never saved.
   await page.goto(base + 'no-such-page', { waitUntil: 'load' });
