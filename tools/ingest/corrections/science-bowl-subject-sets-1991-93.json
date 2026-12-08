@@ -1020,9 +1020,8 @@
 {"i":90824,"m":296,"set":{"n":294,"q":"What is the ground-state configuration for Na^+? The atomic number for sodium is eleven.","a.t":"1s^2 2s^2 2p^6"}},
 {"i":90825,"m":297,"set":{"n":295,"q":"Which of the following four compounds would have the most ionic bond?"},"sub":{"a":["t","l"]}},
 {"i":90826,"m":298,"set":{"n":296},"sub":{"a":["t","l"]}},
-{"i":90827,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":297,"q":"Which of the following atoms or ions would be the smallest?","c":true,"c.W":"sodium atom","c.X":"magnesium atom","c.Y":"singly charged sodium ion","c.Z":"doubly charged magnesium ion","a":true,"a.t":"doubly charged magnesium ion","a.l":"Z","pg":60},"order":["s","f","qt","n","q","c","a","pg"]},
+{"i":90827,"m":299,"set":{"n":297},"sub":{"a":["t","l"]}},
 {"i":126566,"m":88,"set":{"n":298,"q":"Name any five of the six naturally occurring noble gases.","a.t":"(ANY FIVE) HELIUM, NEON, ARGON, KRYPTON, XENON, RADON"},"del":["pg"],"order":["qt","n","s","f","q","a"]},
-{"i":126568,"m":299,"set":{"q":"Which of the following metals melts in your hand?","c.W":"gallium","c.X":"cesium","c.Y":"sodium","c.Z":"magnesium","a.t":"gallium","a.l":"W"},"del":["pg"],"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":126569,"m":157,"set":{"n":301},"del":["pg"],"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}}],
 [
 {"i":90828,"m":0,"set":{"s":"energy","q":"Which of the following chemists was the first to use letters as symbols for elements?","c.W":"Ernest Oliver Lawrence","c.X":"Louis Andrew Proust","c.Y":"Jons Jacob Berzelius","c.Z":"none of these","a.t":"Jons Jacob Berzelius","a.l":"Y","pg":60},"sub":{"a":["t","l"]}},
@@ -1457,7 +1456,7 @@
 {"i":96417,"m":201,"set":{"n":153,"c.W":"an emulsion","c.Z":"a coalescent solution","a.l":"W","pg":137},"sub":{"a":["t","l"]}},
 {"i":91248,"m":737,"set":{"n":154},"sub":{"a":["t","l"]}},
 {"i":96418,"m":250,"set":{"n":155,"pg":137},"sub":{"a":["t","l"]}},
-{"i":126571,"m":594,"set":{"f":"SA","q":"When the pressure on a sample of gas at constant temperature is doubled, does its volume double, halve, or remain the same?","a.t":"HALVES","a.ac":["the volume halves","halve","it halves"]},"del":["pg"],"order":["qt","n","s","f","q","a"]},
+{"i":126571,"m":594,"set":{"f":"SA","q":"When the pressure on a sample of gas at constant temperature is doubled, does its volume double, halve, or remain the same?","a.t":"HALVES","a.ac":["the volume halves","halve","it halves","half","it is halved"]},"del":["pg"],"order":["qt","n","s","f","q","a"]},
 {"i":126572,"m":595,"set":{"c.Z":"are unstable and chemically react"},"del":["pg"],"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":126574,"m":679,"del":["pg"],"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}}],
 [

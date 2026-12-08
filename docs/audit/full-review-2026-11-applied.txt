@@ -25848,3 +25848,242 @@
 116285|q|["100 Pa","100 kPa"]
 116285|q|["150 Pa","150 kPa"]
 94995|rm|
+123134|rm|Drift strength depends only on effective population size, so the bacterial and rabbit populations of size 500 are equally strong (W and Y tie)
+125689|rm|Refers to a pictured series of steps that is not there and asks two separate questions with a two-part key
+122322|ac|complex V
+122358|ac|positive cooperativity
+122370|ac|ectomycorrhiza
+122370|ac|mycorrhiza
+122370|ac|mycorrhizal association
+122386|ac|disulphide bond
+122400|ac|convergence
+122424|ac|CH3
+122432|ac|turgor
+122454|ac|haem
+122468|ac|cohesin complex
+122484|ac|phage
+122552|ac|CD8 T cell
+122552|ac|cytotoxic T lymphocyte
+122552|ac|CTL
+122562|ac|lung surfactant
+122575|ac|DA
+122613|ac|cryo-electron microscopy
+122685|ac|thigmonastic movement
+122914|ac|Ago
+122920|ac|GSH
+123050|ac|CED9
+123168|ac|trimethylamine N-oxide
+123168|ac|trimethylamine oxide
+123222|ac|promoter region
+123224|ac|5-HT
+123224|ac|5-hydroxytryptamine
+123244|ac|auditory tube
+123244|ac|pharyngotympanic tube
+123244|ac|eustachian
+125142|ac|cyt c
+125290|ac|integral membrane protein
+125303|ac|PKA
+125411|ac|tumour
+125411|ac|neoplasm
+125507|ac|GHRH
+125507|ac|somatocrinin
+125520|ac|northern blot
+125549|ac|nicotinic acid
+125951|ac|agnathans
+125951|ac|agnathan
+126133|ac|cisterna
+126170|ac|Yangtze river dolphin
+126170|ac|freshwater dolphin
+126269|ac|11-cis-retinal
+126269|ac|retinaldehyde
+125207|rj|6 mL/min
+125507|rj|growth hormone
+126568|rm|Cesium (melting point 28.4 C) also melts in a hand, so gallium and cesium both fit
+122332|ac|Tyndall scattering
+122382|ac|Madelung rule
+122392|ac|azeotropic mixture
+122488|ac|activation barrier
+122488|ac|Ea
+122506|ac|overvoltage
+122572|ac|levelling effect
+122616|ac|5
+122790|ac|E1cB mechanism
+122890|ac|quantum mechanical tunneling
+122916|ac|vdW radius
+122942|ac|ylid
+123036|ac|T and P
+123096|ac|NGP
+123096|ac|neighboring group effect
+123228|ac|lithium dendrites
+124976|ac|Avogadro's hypothesis
+124976|ac|Avogadro's law
+125226|ac|carboxylic acid
+125227|ac|X
+125242|ac|acidic
+125253|ac|nucleon number
+125258|ac|ferrous ammonium sulphate
+125276|ac|Fischer diagram
+125286|ac|paraffin
+125371|ac|ammonium and hydroxide
+125457|ac|hydrogen gas
+125905|ac|Cr2O7^2- + 14H^+ + 6e^- -> 2Cr^3+ + 7H2O
+126347|ac|Cu2+ is reduced and Fe is oxidized
+126347|ac|copper is reduced and iron is oxidized
+122616|rj|1:5
+126347|rj|Fe is reduced and Cu is oxidized
+125860|ac|Lovell, Haise
+126571|ac|half
+126571|ac|it is halved
+122416|ac|quantum bit
+122643|ac|monte carlo algorithm
+122643|ac|monte carlo algorithms
+122939|ac|branch predictor
+123147|ac|turing completeness
+125874|ac|att
+125880|ac|marie sklodowska curie
+125946|ac|socorro
+125946|ac|socorro nm
+126030|ac|skagerrak and kattegat straits
+126120|ac|walleye pollock
+126169|ac|displacement and planing
+126169|ac|planing and displacement
+126179|ac|tack
+126243|ac|piccard and walsh
+126243|ac|walsh and piccard
+126375|ac|new brunswick and nova scotia
+126405|ac|international geophysical year 1957 to 1958
+126465|ac|franklin
+126465|ac|ben franklin
+126493|ac|ocean of atlas
+126510|ac|pacific tsunami warning centre
+122372|ac|hydrostatic balance
+122406|ac|gravitational radiation
+122482|ac|corrie
+122483|ac|sn ia
+122490|ac|core helium flash
+122490|ac|he flash
+122527|ac|airborne dust and itcz
+122540|ac|cassini gap
+122554|ac|transit method
+122554|ac|transit photometry
+122560|ac|ra
+122561|ac|h0
+122599|ac|10 magnitudes
+122628|ac|planetary nebulae
+122658|ac|s0 galaxies
+122842|ac|walker cell
+122425|rj|perceptron
+122954|ac|brine exclusion
+122988|ac|western boundary intensification
+123062|ac|redfield-ketchum-richards ratio
+123114|ac|m42
+123158|ac|snow line
+123158|ac|ice line
+123196|ac|uhi
+123218|ac|epoch of recombination
+123218|ac|recombination era
+123219|ac|thermal conduction
+123235|ac|1:16
+123235|ac|2^-4
+125093|ac|parallelism
+125112|ac|glacial flour
+125112|ac|glacial rock flour
+125260|ac|anthracite coal
+125263|ac|littoral drift
+125282|ac|apparent superluminal motion
+125306|ac|p-wave shadow zone
+125399|ac|galle and d'arrest
+125399|ac|johann galle
+125412|ac|isometric
+125437|ac|heavy crude
+125442|ac|offshore breakwater
+125442|ac|detached breakwater
+125850|ac|sixth extinction
+126039|ac|1.026 g/ml
+126083|ac|wilson
+126083|ac|robert wilson
+126083|ac|penzias
+126163|ac|zero
+126494|ac|elevation vs area
+126494|ac|height versus area
+122481|ac|3^(5/2)
+122652|ac|1 5/6
+122715|ac|corner x
+122715|ac|x corner
+122922|ac|2
+125415|ac|(1+sqrt(5))/2
+125415|ac|golden mean
+125415|ac|golden section
+125597|ac|±2
+125605|ac|x >= 3 and x != 5
+125605|ac|[3,5) U (5,inf)
+125614|ac|(5±sqrt(33))/4
+125614|ac|(5+sqrt(33))/4, (5-sqrt(33))/4
+125648|ac|7/44, -3/44, -1/11, 2/11
+125648|ac|[[7/44, -3/44],[-1/11, 2/11]]
+125648|ac|(1/44)[[7,-3],[-4,8]]
+125660|ac|-1/sqrt(2) + i/sqrt(2)
+125779|ac|(-inf, -2)
+125803|ac|[-1, 2]
+125803|ac|x between -1 and 2 inclusive
+125813|ac|(1/3)(1+x)^3 + C
+125855|ac|0i + 0j + 4k
+125890|ac|ce^x
+122316|ac|strong interaction
+122353|ac|brownian movement
+122367|ac|(1/2)ML^2
+122457|ac|25π m^2
+122470|ac|electron spin
+122470|ac|magnetic moment
+122512|ac|stationary waves
+122512|ac|stationary wave
+122578|ac|twice C
+122602|ac|twice T
+122716|ac|root 2 v
+122738|ac|circle, square, triangle
+122642|rj|plasma
+122811|ac|n^-3
+122816|ac|double beta
+122816|ac|double-beta decay
+122832|ac|orbital angular momentum
+122850|ac|(1/16)F
+122880|ac|4e2
+122880|ac|4 x 10^2
+122936|ac|DIS
+122952|ac|quark asymptotic freedom
+122987|ac|T^4
+122987|ac|fourth power
+122998|ac|magnetic flux pinning
+122998|ac|vortex pinning
+123011|ac|zeroth power
+123011|ac|independent of h
+123054|ac|1/sqrt(2)
+123105|ac|twice C
+123126|ac|7:1
+123126|ac|7 to 1
+123159|ac|material hysteresis
+123195|ac|300 quadrillion watts
+123231|ac|twice T
+123255|ac|1:1
+123258|ac|unchanged
+123258|ac|same
+125143|ac|Joule-Kelvin, constant enthalpy
+125271|ac|generalised coordinates
+125336|ac|sqrt(2) s, 14.1 m, 3sqrt(2)/2 m/s
+125419|ac|5.4e4 coulombs
+125719|ac|ramp
+125719|ac|incline
+125720|ac|1/2 m v^2
+126096|ac|no mutual inductance
+126096|ac|mutual inductance is zero
+126096|ac|inductors do not interact magnetically
+126271|ac|Ω
+126502|ac|calories and celsius
+126502|ac|joules and degrees celsius
+125860|a|ANY 2 OF: JIM LOVELL, FRED HAISE, JACK SWIGERT
+126002|a|ANY 4 OF: EVEREST, K2, KANGCHENJUNGA, LHOTSE, MAKALU, CHO OYU, DHAULAGIRI, MANASLU, NANGA PARBAT, ANNAPURNA, GASHERBRUM I, BROAD PEAK, GASHERBRUM II, SHISHAPANGMA
+125910|a|ANY 2 OF: SOUTH AMERICA, AFRICA, AUSTRALIA, ANTARCTICA
+126116|a|ANY 3 OF: FIT OF THE CONTINENTS, FOSSIL MATCHES ACROSS OCEANS, ROCK AND MOUNTAIN MATCHES ACROSS OCEANS, ANCIENT CLIMATE EVIDENCE
+126461|a|ANY 6 OF: PISCES, CETUS, TAURUS, ERIDANUS, ORION, MONOCEROS, CANIS MINOR, HYDRA, SEXTANS, LEO, VIRGO, SERPENS, OPHIUCHUS, AQUILA, AQUARIUS
+126512|a|ANY 2 OF: CONSTRUCTION RESTRICTIONS, BEACH REPLENISHMENT, RELOCATION
+125860|a|ANY 2 OF: (JIM) LOVELL, (FRED) HAISE, (JACK) SWIGERT

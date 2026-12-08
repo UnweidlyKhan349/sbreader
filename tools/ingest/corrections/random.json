@@ -628,7 +628,7 @@
 {"i":34740,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":34741,"m":42,"set":{"s":"phys","a.ac":["superfluid state"]}},
 {"i":34742,"m":43,"set":{"s":"phys"}},
-{"i":125660,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":24,"q":"Calculate the following: ((√2/2) + i(√2/2))^2019.","a":true,"a.t":"-√2/2 + i√2/2","a.ac":["(-1 + i)/√2"]},"order":["qt","n","s","f","q","a"]}],
+{"i":125660,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":24,"q":"Calculate the following: ((√2/2) + i(√2/2))^2019.","a":true,"a.t":"-√2/2 + i√2/2","a.ac":["(-1 + i)/√2","-1/sqrt(2) + i/sqrt(2)"]},"order":["qt","n","s","f","q","a"]}],
 [
 {"i":34743,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":34744,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

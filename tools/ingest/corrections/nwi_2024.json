@@ -295,7 +295,7 @@
 {"i":23019,"m":29,"set":{"s":"bio"}},
 {"i":23020,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23021,"m":31},
-{"i":125648,"m":32,"set":{"q":"What is the inverse of the 2x2 matrix with first row 8, 3 and second row 4, 7?","a.t":"first row 7/44, -3/44; second row -1/11, 2/11"},"del":["a.ac","pg"],"order":["qt","n","s","f","q","a"]},
+{"i":125648,"m":32,"set":{"q":"What is the inverse of the 2x2 matrix with first row 8, 3 and second row 4, 7?","a.t":"first row 7/44, -3/44; second row -1/11, 2/11","a.ac":["7/44, -3/44, -1/11, 2/11","[[7/44, -3/44],[-1/11, 2/11]]","(1/44)[[7,-3],[-4,8]]"]},"del":["pg"],"order":["qt","n","s","f","q","a"]},
 {"i":23022,"m":33,"set":{"q":"Solve the first-order differential equation dy/dx = −2xy^2, where y(1) = 0.25.","a.t":"y = 1/(x^2 + 3)"}},
 {"i":23023,"m":34,"set":{"c.X":"α-ketoglutarate to succinyl-CoA"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23024,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

@@ -66,7 +66,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | MIT 2023 | 594 |  | hs |
 | MIT 2024 | 642 | 25 | hs |
 | MIT 2025 | 948 | 36 | hs |
-| MIT 2026 | 947 | 34 | hs |
+| MIT 2026 | 946 | 34 | hs |
 | MIT MS Study Guides | 34 |  | ms |
 | MNSBT 2024 | 647 |  | hs |
 | MOOSE 2021 | 407 |  | ms |
@@ -97,11 +97,11 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Random Stuff | 345 |  | hs |
 | SBL | 1,239 | 44 | hs |
 | SBST | 637 |  | hs |
-| SBST (Spring) | 610 |  | hs |
+| SBST (Spring) | 609 |  | hs |
 | SCB 2025 | 476 | 1 | hs |
 | scibowl.com Submissions | 4,053 |  | hs |
 | ScibowlDB HW | 2,053 |  | hs |
-| Science Bowl Subject Sets 1991–93 | 3,287 |  | hs |
+| Science Bowl Subject Sets 1991–93 | 3,286 |  | hs |
 | SMH 2025 | 507 | 11 | hs |
 | SMH 2026 | 618 | 17 | hs |
 | SSBT 2023 | 549 | 9 | hs |
@@ -119,4 +119,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 370 | 5 | hs |
 | WSBT | 454 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (115)** | **107,413** | **601** | |
+| **Total (115)** | **107,410** | **601** | |

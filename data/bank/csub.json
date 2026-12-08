@@ -1658,5 +1658,5 @@
 {"i":50318,"s":"energy","f":"MC","qt":"bonus","n":25,"q":"The method of duplicating the pixels from a selected portion of an image to another area is called","a":{"t":"cloning","l":"X"},"c":{"W":"clip logging","X":"cloning","Y":"painting","Z":"retouching"},"pg":74},
 {"i":50368,"s":"bio","f":"MC","qt":"bonus","n":25,"q":"In bacteriophages, what stimulus is well known to cause an episome to enter the lytic phase?","a":{"t":"ultraviolet light","l":"Y"},"c":{"W":"cold","X":"heat","Y":"ultraviolet light","Z":"electric shock"},"pg":87},
 {"i":50418,"s":"chem","f":"MC","qt":"bonus","n":25,"q":"Projectiles with masses greater than the mass of an alpha particle are called","a":{"t":"heavy ions","l":"Y"},"c":{"W":"beta particles","X":"omega particles","Y":"heavy ions","Z":"nuclides"},"pg":101},
-{"i":124976,"qt":"tossup","n":26,"s":"chem","f":"SA","q":"Whose hypothesis states that equal volumes of gases at the same temperature and pressure contain equal numbers of particles?","a":{"t":"AVOGADRO"}}]}
+{"i":124976,"qt":"tossup","n":26,"s":"chem","f":"SA","q":"Whose hypothesis states that equal volumes of gases at the same temperature and pressure contain equal numbers of particles?","a":{"t":"AVOGADRO","ac":["Avogadro's hypothesis","Avogadro's law"]}}]}
 ]

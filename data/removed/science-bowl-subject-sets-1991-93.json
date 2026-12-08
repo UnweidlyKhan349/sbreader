@@ -32,6 +32,7 @@
 {"rl": "Chemistry · 1991", "r": null, "u": "https://www.csun.edu/~vceed002/ref/games/questions/97_chem.pdf","q":[
 {"i":97517,"n":116,"qt":"tossup","q":"Who was the first American chemist to receive a Nobel Prize? He was selected in 1914 for his precise determination of atomic weights.","c":{"W":"Edward Frankland","X":"Theodore Richards","Y":"John Bardeen","Z":"Paul Dirac"},"a":{"t":"Theodore Richards","l":"X"},"s":"chem","f":"MC","pg":2,"x":"Not science (place-name geography or minor history)"},
 {"i":126567,"qt":"tossup","n":299,"s":"chem","f":"SA","q":"Marie Curie shared the 1911 Nobel Prize in chemistry with two fellow chemists. Name them.","a":{"t":"PIERRE CURIE AND HENRI BECQUEREL"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":126568,"qt":"tossup","n":300,"s":"chem","f":"MC","q":"Which of the following metals melts in your hand?","c":{"W":"gallium","X":"cesium","Y":"sodium","Z":"magnesium"},"a":{"t":"gallium","l":"W"},"x":"Cesium (melting point 28.4 C) also melts in a hand, so gallium and cesium both fit"},
 {"i":126645,"qt":"tossup","n":379,"s":"chem","f":"SA","q":"A gaseous organic compound that is best known for its use in preservative solutions has the chemical formula HCHO.","a":{"t":""},"x":"Unreadable after conversion"}
 ]},
 {"rl": "Chemistry · 1993", "r": null, "u": "https://www.csun.edu/~vceed002/ref/games/questions/97_chem.pdf","q":[

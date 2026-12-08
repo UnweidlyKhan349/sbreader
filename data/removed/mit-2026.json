@@ -1,4 +1,7 @@
 [
+{"rl": "Wildcard Round 1", "r": 1, "u": "https://drive.google.com/file/d/1RZA6RNodTYzs4gti4RREwTfc9YY8ov50/view","q":[
+{"i":123134,"s":"bio","f":"MC","qt":"tossup","n":12,"q":"Which of the following populations would experience the strongest drift force?","c":{"W":"Bacterial population with effective population size 500","X":"Bacterial population with effective population size 1000","Y":"Rabbit population with effective population size 500","Z":"Rabbit population with effective population size 1000"},"a":{"t":"Bacterial population with effective population size 500","l":"W"},"x":"Drift strength depends only on effective population size, so the bacterial and rabbit populations of size 500 are equally strong (W and Y tie)"}
+]},
 {"rl": "Round 7", "r": 7, "u": "https://drive.google.com/file/d/1cDJZkrNafnU_scic9OyzKvAUMqaOil7e/view","q":[
 {"i":122638,"s":"ess","f":"MC","qt":"tossup","n":14,"q":"Which of the following best characterizes the pressure regimes of a surface-level cyclonic system?","c":{"W":"High pressure at the surface, high pressure aloft","X":"High pressure at the surface, low pressure aloft","Y":"Low pressure at the surface, high pressure aloft","Z":"Low pressure at the surface, low pressure aloft"},"a":{"t":"Low pressure at the surface, high pressure aloft","l":"Y"},"x":"The key is arguable: a mid-latitude surface cyclone usually sits under a trough (low pressure) aloft; low over high fits only warm-core lows"}
 ]},

@@ -1658,5 +1658,5 @@
 {"i":50318,"m":299,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50368,"m":349,"set":{"c.Z":"electric shock"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50418,"m":399,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":124976,"m":310,"set":{"n":26,"a.t":"AVOGADRO"},"del":["pg"],"order":["qt","n","s","f","q","a"]}]
+{"i":124976,"m":310,"set":{"n":26,"a.t":"AVOGADRO","a.ac":["Avogadro's hypothesis","Avogadro's law"]},"del":["pg"],"order":["qt","n","s","f","q","a"]}]
 ]

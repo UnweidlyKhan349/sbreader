@@ -65535,3 +65535,889 @@
 117269|alt|0.1 T ;; 0.1 tesla
 117215|rm||the stated numbers give n^2 + 6n = 45 (90 V / 2 A = 45 ohms), which has no whole-number solution; 7 resistors would need 91 ohms
 116962|a|1 × 10^3|omega = 1/sqrt(LC) = 1/sqrt(0.5 H x 2e-6 F) = 1000 rad/s
+123134|rm||Drift strength depends only on effective population size, so the bacterial and rabbit populations of size 500 are equally strong (W and Y tie)
+125689|rm||Refers to a pictured series of steps that is not there and asks two separate questions with a two-part key
+122317|alt|X ;; X-chromosome
+122317|not|Y chromosome
+122322|alt|complex V
+122336|not|elastin ;; keratin
+122341|alt|1 ;; topoisomerase
+122358|alt|positive cooperativity
+122358|not|allosteric effect
+122370|alt|ectomycorrhiza ;; mycorrhiza ;; mycorrhizal association
+122370|not|endomycorrhizae
+122386|alt|disulfide bond ;; disulfide bonds ;; disulphide bond
+122400|alt|convergence ;; convergent
+122401|alt|1, 2 ;; flower and leaf
+122401|not|2 and 3
+122414|alt|lysosomal interior, cytosol, mitochondrial matrix
+122424|alt|methyl group ;; CH3
+122432|alt|turgor
+122432|not|osmotic pressure
+122433|alt|red blood cell, podocyte, liver cell
+122454|alt|heme group ;; haem
+122454|not|porphyrin
+122455|alt|kinetochore
+122468|alt|cohesin ;; cohesin complex
+122468|not|condensins
+122469|alt|1 ;; sea urchin
+122471|alt|1, 3 ;; amino and carboxyl
+122471|not|1, 2, 3
+122475|alt|2, 3 ;; 2 and 3
+122484|alt|phage ;; bacteriophages
+122486|alt|cellulose, amylopectin, glycogen
+122487|alt|2, 3 ;; vascular cambium and cork cambium
+122487|not|1 and 2
+122530|alt|1 ;; coral
+122542|alt|desmosome
+122542|not|gap junctions
+122552|alt|CD8 T cell ;; cytotoxic T lymphocyte ;; CTL
+122552|not|natural killer cell ;; helper T cell
+122553|not|symplast
+122562|alt|lung surfactant
+122575|alt|DA
+122575|not|norepinephrine
+122600|not|competitive exclusion
+122613|alt|cryo-electron microscopy ;; cryo-EM ;; cryoEM
+122613|not|scanning electron microscopy
+122625|alt|1 ;; pressure
+122685|alt|thigmonastic movement ;; thigmonastic
+122685|not|thigmotropism
+122769|alt|1, 3 ;; pyrophosphate and ribonucleotide
+122780|alt|poikilotherms ;; poikilothermic
+122780|not|homeotherm ;; endotherm
+122793|alt|all three ;; 1, 2, and 3 ;; 1 2 3
+122799|alt|2, 3 ;; trypsin and chymotrypsin
+122799|not|1 and 2
+122809|alt|2
+122825|alt|1, 2 ;; crystal violet and iodine
+122825|not|1, 2, 3
+122837|alt|0.333 ;; 33.3% ;; one third
+122837|not|1/2 ;; 1/4
+122845|alt|1 ;; selenocysteine
+122864|alt|adjuvants
+122864|not|antigen
+122893|alt|2
+122902|alt|1, 2 ;; biofilm formation and toxin production
+122914|alt|AGO2 ;; Ago ;; Argonaute 2
+122914|not|Dicer
+122920|alt|GSH
+122924|alt|cadherin ;; desmogleins and desmocollins
+122924|not|integrins ;; connexins
+122925|alt|His
+122925|not|cysteine
+122947|not|0.1875 ;; 0.01
+122996|alt|syncytia ;; syncytial
+123000|alt|synaptotagmin
+123000|not|complexin ;; synaptobrevin
+123027|alt|2, 3 ;; NADPH and glutathione
+123050|alt|CED9 ;; ced-9
+123050|not|CED-3 ;; CED-4
+123058|not|FAD ;; riboflavin
+123070|alt|Allee
+123070|not|logistic growth
+123101|alt|all three ;; 1, 2, and 3
+123112|alt|rhizoids
+123121|alt|all three ;; 1, 2, 3
+123135|alt|3
+123148|alt|2 ;; sea urchin
+123155|alt|2, 3 ;; glucagon and citrate
+123168|alt|trimethylamine N-oxide ;; trimethylamine oxide
+123168|not|trimethylamine ;; urea
+123181|alt|anthocyanin
+123181|not|carotenoids ;; betalains
+123212|alt|1 ;; allantois
+123222|alt|promoter region ;; promoters
+123223|alt|all three
+123224|alt|5-HT ;; 5-hydroxytryptamine
+123224|not|dopamine
+123244|alt|auditory tube ;; pharyngotympanic tube ;; eustachian
+123244|not|ear canal
+123245|not|chronic bronchitis
+123257|alt|2 ;; homology directed repair
+125085|alt|translocases
+125097|alt|1 and 3 ;; genetic disease and thick mucus
+125101|not|gammaproteobacteria ;; enterobacteriaceae
+125142|alt|cyt c ;; cytochrome c
+125207|alt|6 liters per minute ;; 6 L/min
+125207|not|6 mL/min ;; 600 mL/min
+125221|alt|A
+125284|alt|zygospore
+125287|alt|glycoprotein
+125290|alt|integral protein ;; integral membrane protein
+125303|alt|PKA
+125410|alt|Hooke
+125411|alt|tumour ;; neoplasm
+125507|alt|GHRH ;; somatocrinin
+125507|not|growth hormone ;; somatostatin
+125520|alt|northern blot ;; northern
+125520|not|Southern blot ;; Western blot
+125549|alt|nicotinic acid ;; nicotinamide
+125549|not|riboflavin ;; thiamine
+125951|alt|agnathans ;; agnathan
+126133|alt|cisterna
+126170|alt|Yangtze river dolphin ;; freshwater dolphin
+126170|not|porpoise ;; whale
+126269|alt|11-cis-retinal ;; retinaldehyde
+126269|not|retinol ;; opsin
+126410|not|bacterium
+126568|rm||Cesium (melting point 28.4 C) also melts in a hand, so gallium and cesium both fit
+126546|alt|closed mariculture
+122312|alt|all three ;; 1, 2, and 3 ;; 1 2 3
+122332|alt|Tyndall ;; Tyndall scattering
+122332|not|Brownian motion
+122333|alt|1, 2 ;; enthalpy and entropy
+122333|not|1, 2, 3
+122347|alt|tetrahedral, square planar, trigonal bipyramidal
+122350|alt|1 ;; van der Waals ;; London dispersion
+122350|not|3
+122368|alt|1, 2 ;; CH4 and NH3
+122368|not|2 and 3
+122369|alt|2, -1 ;; 2 and -1
+122369|not|2 and 1
+122378|alt|beaker, graduated cylinder, buret
+122382|alt|aufbau ;; Madelung rule
+122382|not|Pauli exclusion principle ;; Hund's rule
+122392|alt|azeotropic mixture ;; azeotropic
+122392|not|eutectic
+122410|alt|1, 4 ;; principal and spin
+122410|not|1 and 3
+122413|alt|1:3 ;; 0.33
+122417|alt|2 ;; copper
+122458|alt|2, 3 ;; graphite and fullerene
+122458|not|1, 2
+122488|alt|activation barrier ;; Ea
+122488|not|Gibbs free energy
+122497|alt|2 ;; ammonium nitrate
+122506|alt|overvoltage
+122528|alt|products, reactants, transition state
+122534|alt|ammonia, nitrite, nitrate
+122544|alt|3 ;; Lewis
+122544|not|2 and 3
+122550|alt|back-titration
+122550|not|direct titration
+122551|alt|glucose, calcium carbonate, sodium chloride
+122572|alt|leveling ;; levelling effect
+122572|not|common ion effect
+122573|alt|3/2 ;; 1.50
+122573|not|2
+122609|alt|1, 3 ;; large ion size and delocalized charge
+122609|not|2 and 3
+122616|alt|5/1 ;; 5 to 1 ;; 5
+122616|not|1:5
+122617|alt|2, 3 ;; N2O4 and N2
+122617|not|1 and 2
+122632|alt|-1 ;; negative one
+122632|not|1 ;; -2
+122704|alt|none ;; neither
+122704|not|3
+122719|alt|1 ;; B2
+122719|not|1 and 2
+122724|alt|block copolymers ;; block co-polymer
+122724|not|graft copolymer ;; random copolymer
+122725|not|C2H3NO
+122765|not|ammonium chloride ;; sodium fluoride
+122776|alt|nucleation barrier
+122776|not|coarsening
+122785|alt|2, 3 ;; cyclopentadienyl anion and phenyl anion
+122785|not|1, 2
+122790|alt|E1cb ;; E1cB mechanism
+122790|not|E2 ;; E1
+122802|alt|translational, rotational, vibrational
+122846|alt|2, 3 ;; ketone and ester
+122846|not|1 and 3
+122856|alt|-2 ;; negative two
+122856|not|-1 ;; -3
+122890|alt|tunneling ;; quantum mechanical tunneling
+122898|not|Gibbs free energy
+122916|alt|van der Waals radii ;; vdW radius
+122916|not|covalent radius ;; ionic radius
+122917|alt|3 ;; Barton decarboxylation
+122942|alt|ylides ;; ylid
+122942|not|zwitterion
+122943|alt|all three ;; 1, 2, 3 ;; 1, 2, and 3
+122951|alt|2
+123006|alt|the alpha effect ;; alpha-effect
+123017|alt|0.333 ;; one third
+123017|not|1/2
+123024|alt|1, 2 ;; hydroxyl radical and ammonia
+123024|not|2 only
+123036|alt|pressure and temperature ;; T and P
+123036|not|temperature and volume
+123096|alt|NGP ;; neighboring group effect
+123096|not|inductive effect
+123116|alt|esters ;; ester group
+123116|not|carboxylic acid ;; amide
+123133|alt|ammonium, hydrofluoric acid, trifluoroacetic acid
+123144|alt|simple cubic, BCC, CCP
+123153|alt|all three ;; 1, 2, and 3
+123182|alt|1 ;; 5f
+123183|alt|copper(I) iodide ;; copper iodide
+123183|not|CuI2
+123187|alt|3.2e-8 ;; 3.2 x 10^-8
+123208|alt|O2+, O3, H2O2
+123209|alt|all three ;; 1, 2, 3
+123226|alt|acetaldehyde, ethanol, acetic acid
+123228|alt|dendrite ;; lithium dendrites
+123238|not|1.0 ;; 2.0
+124936|alt|mothball ;; moth balls
+124976|alt|Avogadro's hypothesis ;; Avogadro's law
+124976|not|Boyle ;; Charles
+125222|not|oxygen-16 ;; carbon-13
+125223|alt|syn gas
+125223|not|natural gas
+125226|alt|carboxylic acid
+125226|not|alcohol
+125227|alt|X
+125229|alt|curie and becquerel ;; becquerels and curies
+125229|not|gray and sievert
+125234|alt|6.02214 x 10^23 ;; 6.02214*10^23
+125234|not|6.022 x 10^23 ;; 6.02214 x 10^-23
+125242|alt|acidic
+125242|not|base
+125251|alt|Utq ;; un-tri-quadium
+125251|not|ununquadium
+125253|alt|nucleon number
+125253|not|atomic number ;; atomic mass
+125258|alt|Mohr's salt ;; ferrous ammonium sulphate
+125258|not|ferric ammonium sulfate
+125261|alt|lignin and hemicellulose
+125261|not|1, 2, 3 ;; 2 and 3
+125276|alt|Fischer projections ;; Fischer diagram
+125276|not|Newman projection ;; Haworth projection
+125286|alt|paraffin
+125371|alt|NH4+ and OH- ;; ammonium and hydroxide
+125371|not|NH3 and H2O
+125457|alt|H2 ;; hydrogen gas
+125457|not|oxygen ;; sodium
+125494|not|benzene ;; cyclohexene
+125729|alt|H2O2
+125729|not|water
+125735|alt|26 protons and 24 electrons ;; 26 and 24
+125905|alt|Cr2O7^2- + 14H^+ + 6e^- -> 2Cr^3+ + 7H2O
+125922|alt|water and carbon dioxide
+126324|not|dissociation
+126347|alt|Cu2+ is reduced and Fe is oxidized ;; copper is reduced and iron is oxidized
+126347|not|Fe is reduced and Cu is oxidized
+126389|alt|CnH(2n-2)
+125860|a|JIM LOVELL AND FRED HAISE|moderator note "(ANY TWO)" left in key; any two of the three crew members
+125860|alt|Jim Lovell and Jack Swigert ;; Fred Haise and Jack Swigert ;; Lovell, Haise
+126002|a|EVEREST, K2, KANGCHENJUNGA, LHOTSE|moderator note "(ANY FOUR)" left in key; any four of the fourteen eight-thousanders
+126002|alt|Makalu, Cho Oyu, Dhaulagiri, Manaslu ;; Nanga Parbat, Annapurna, Gasherbrum I, Broad Peak ;; Everest, K2, Makalu, Cho Oyu
+126571|alt|half ;; it is halved
+126571|not|doubles
+122394|alt|nash ;; nash equilibria
+122394|not|pareto optimality ;; dominant strategy
+122395|alt|greedy ;; greedy algorithm
+122395|not|dynamic programming
+122416|alt|qubits ;; quantum bit
+122416|not|bit
+122425|alt|multi-layer perceptron ;; multilayer perceptrons
+122425|not|perceptron ;; convolutional neural network
+122566|alt|activation functions ;; activation
+122566|not|loss function
+122567|alt|max heap, avl tree, linked list ;; 1 3 2
+122567|not|2, 3, 1
+122589|alt|metal-oxide-semiconductor field-effect transistor
+122589|not|bjt ;; jfet
+122643|alt|monte carlo algorithm ;; monte carlo algorithms
+122643|not|las vegas
+122746|alt|1, 2 ;; logarithmic and polynomial
+122746|not|2 only
+122810|alt|1, 3 ;; amplifier and switch
+122810|not|1 only
+122939|alt|branch predictor
+122939|not|pipelining
+123147|alt|turing completeness ;; turing-complete
+123147|not|turing machine
+123163|alt|machine code, assembly, c++, python ;; 4 3 1 2
+123163|not|3, 4, 1, 2
+125332|alt|fahlberg
+125725|alt|zeta eta theta ;; zeta, eta, and theta
+125725|not|epsilon, zeta, eta
+125727|alt|plug & play
+125874|alt|att
+125880|alt|curie ;; marie sklodowska curie
+125880|not|pierre curie
+125925|alt|comets
+125946|alt|socorro ;; socorro nm
+126011|alt|the earth
+126019|alt|eleven days
+126019|not|11 hours
+126030|alt|skagerrak and kattegat straits ;; the skagerrak and the kattegat
+126093|alt|washington state
+126093|not|oregon
+126120|alt|walleye pollock ;; pollack
+126120|not|cod
+126139|alt|amundsen
+126139|not|franklin
+126169|alt|displacement and planing ;; planing and displacement
+126179|alt|tack
+126179|not|jibing
+126207|alt|2 yards
+126243|alt|piccard and walsh ;; walsh and piccard
+126244|alt|20000 leagues under the sea ;; 20,000 leagues under the sea
+126297|alt|physiographic map ;; physiographic
+126306|alt|franklin
+126321|alt|iceland greenland vinland
+126321|not|greenland, iceland, vinland
+126375|alt|new brunswick and nova scotia
+126405|alt|international geophysical year, 1957-1958 ;; international geophysical year 1957 to 1958
+126405|not|1957
+126424|not|willem kolff
+126428|alt|sputnik-1
+126429|alt|pioneer10
+126429|not|pioneer 11 ;; voyager 1
+126465|alt|franklin ;; ben franklin
+126471|not|cobol ;; algol
+126472|not|wifi
+126493|alt|ocean of atlas
+126503|alt|geostationary operational environmental satellite
+126510|alt|pacific tsunami warning centre
+122314|alt|l4 and l5 ;; 2, 3
+122314|not|1 and 2
+122315|alt|ca and mg ;; calcium and magnesium ;; 2, 3
+122315|not|1 and 2
+122335|alt|the heliopause
+122335|not|termination shock ;; heliosheath
+122344|alt|arete and fjord ;; 1, 2
+122344|not|2 and 3
+122354|not|umbra ;; antumbra
+122372|alt|hydrostatic balance
+122372|not|thermal equilibrium
+122373|not|wavelength
+122380|alt|cumulus, altocumulus, cirrocumulus ;; 3 1 2
+122388|alt|ch4
+122389|alt|h2o
+122402|alt|clay, silt, sand
+122403|alt|mars, earth, venus
+122406|alt|gravitational radiation
+122406|not|electromagnetic waves
+122428|alt|neap ;; neap tides
+122428|not|spring tide
+122438|not|nutation
+122452|not|oligotrophic ;; mesotrophic
+122460|not|halocline ;; pycnocline
+122461|alt|nitrous oxide, methane, carbon dioxide
+122464|alt|mercury and venus
+122482|alt|cirques ;; corrie
+122482|not|arete ;; tarn
+122483|alt|type 1a ;; sn ia
+122490|alt|core helium flash ;; he flash
+122491|alt|tributaries
+122491|not|distributary
+122508|alt|dynamo ;; geodynamo
+122526|alt|shale, sandstone, conglomerate
+122527|alt|airborne dust and itcz ;; 1, 2
+122540|alt|cassini gap
+122540|not|encke gap
+122549|alt|quartz, topaz, corundum
+122554|alt|transit method ;; transit photometry
+122554|not|radial velocity
+122560|alt|ra
+122560|not|declination
+122561|alt|hubble constant ;; h0
+122561|not|cosmological constant
+122564|alt|nutrient-rich ;; only 2
+122585|alt|1, 2
+122599|alt|10 magnitudes
+122599|not|2.5 ;; 4
+122606|alt|parallax, cepheid variables, hubble's law
+122607|alt|precession, obliquity, eccentricity
+122628|alt|planetary nebulae
+122628|not|supernova remnant
+122639|alt|proper motions
+122639|not|radial velocity ;; parallax
+122658|alt|lenticular galaxies ;; s0 galaxies
+122659|alt|io, ganymede, callisto
+122667|alt|crust, inner core, lower mantle
+122692|alt|shepherd moon ;; shepherd satellite
+122693|alt|cirrus, nimbostratus, cumulonimbus
+122700|alt|headland, sea arch, sea stack
+122731|alt|1, 3
+122744|alt|ganymede, moon, charon
+122750|alt|disk ;; only disk
+122751|alt|wap
+122751|not|strong anthropic principle
+122761|alt|lmc and smc ;; large and small magellanic clouds
+122762|alt|nova ;; only 1
+122763|alt|1, 3
+122786|alt|zero
+122787|alt|venus, earth, mercury
+122796|not|limb brightening
+122797|alt|1, 2
+122800|alt|ring galaxies
+122800|not|spiral galaxy
+122826|alt|type ia
+122830|alt|1, 2, 3 ;; all three
+122842|alt|walker cell
+122842|not|hadley cell ;; el nino
+122843|alt|radiative zone, tachocline, transition region
+122866|alt|venus, earth, jupiter
+125910|a|SOUTH AMERICA AND AFRICA|moderator note "(ANY TWO)" left in key; any two of the continents not in Laurasia
+125910|alt|south america and australia ;; africa and antarctica ;; australia and antarctica
+126116|a|FIT OF THE CONTINENTS, FOSSIL MATCHES ACROSS OCEANS, ROCK AND MOUNTAIN MATCHES ACROSS OCEANS|moderator note "(ANY THREE)" left in key; any three of the evidence types
+126461|a|ORION, VIRGO, LEO, AQUARIUS, PISCES, CETUS|moderator note "(ANY SIX)" left in key; any six of the listed constellations
+126461|alt|Taurus, Eridanus, Monoceros, Canis Minor, Hydra, Sextans ;; Serpens, Ophiuchus, Aquila, Orion, Virgo, Leo
+126512|a|BEACH REPLENISHMENT AND RELOCATION|moderator note "(ANY TWO)" left in key; any two of the soft alternatives
+126512|alt|construction restrictions and relocation ;; construction restrictions and beach replenishment ;; soft stabilization
+122879|not|1.43
+122887|alt|hematite, olivine, halite
+122887|not|2, 3, 1
+122901|alt|3.33 ;; 10/3
+122901|not|2.7
+122913|alt|1, 2, 3 ;; all three
+122932|not|gravitational lensing
+122933|alt|rain bands and eyewall ;; 1, 2
+122933|not|2 and 3
+122941|alt|zero charge ;; only 1
+122941|not|1 and 3
+122954|alt|brine exclusion
+122954|not|evaporation
+122962|alt|polar vortex, mid-latitude cyclone, tornado
+122963|alt|reissner-nordstrom and schwarzschild ;; 1, 2
+122963|not|2 only
+122984|alt|stationary front, wave appears, occlusion
+122984|not|1, 2, 3
+122988|alt|western boundary intensification
+123008|not|big rip
+123022|alt|two ;; squared
+123022|not|3
+123023|alt|water ice, silicates, metal oxides
+123035|alt|termination shock, heliopause, bow shock
+123040|alt|ring down ;; ring-down
+123040|not|inspiral ;; merger
+123048|alt|alpha capture
+123048|not|s-process ;; r-process
+123062|alt|redfield ;; redfield-ketchum-richards ratio
+123063|alt|5 km ;; 5 kilometers
+123084|not|cosmological constant
+123095|alt|1, 2, 3 ;; all three
+123108|alt|mud cracks and cross bedding ;; 1, 3
+123114|alt|orion nebula ;; the orion nebula ;; m42
+123115|alt|1, 2
+123136|alt|ash, lapilli, bombs
+123143|alt|o, g, k
+123156|not|spectrograph
+123158|alt|snow line ;; ice line
+123158|not|habitable zone
+123173|alt|trojan asteroids ;; trojan
+123173|not|centaurs
+123179|alt|1, 2, 3 ;; all three
+123184|not|corona ;; photosphere
+123191|alt|3.26
+123196|alt|urban heat island ;; uhi
+123196|not|greenhouse effect
+123218|alt|epoch of recombination ;; recombination era
+123218|not|reionization
+123219|alt|thermal conduction ;; electron conduction
+123219|not|convection ;; radiation
+123234|alt|basalt, diorite, granite
+123235|alt|0.0625 ;; 1:16 ;; 2^-4
+123235|not|16 ;; 1/4
+123251|alt|mafic and ultramafic ;; 3, 4
+123252|alt|ism
+123252|not|intergalactic medium
+125093|alt|parallelism
+125093|not|axial tilt ;; precession
+125112|alt|glacial flour ;; glacial rock flour
+125112|not|till
+125260|alt|anthracite coal
+125260|not|bituminous coal
+125263|alt|littoral drift ;; longshore transport
+125263|not|rip current
+125264|not|plate tectonics
+125282|alt|apparent superluminal motion
+125282|not|redshift
+125306|alt|p-wave shadow zone
+125306|not|s-wave shadow zone
+125399|alt|galle and d'arrest ;; johann galle
+125399|not|galileo ;; herschel
+125412|alt|isometric ;; face-centered cubic
+125412|not|hexagonal
+125437|alt|heavy crude ;; extra heavy oil
+125437|not|light crude ;; kerogen
+125442|alt|offshore breakwater ;; detached breakwater
+125442|not|groin ;; seawall
+125443|alt|light curves ;; lightcurve
+125443|not|hr diagram ;; spectrum
+125445|alt|marble and anthracite ;; 1 and 2
+125445|not|marble, slate
+125483|alt|aluminum oxide ;; al2o3
+125483|not|ruby ;; beryl
+125732|alt|iron(iii) oxide ;; ferric oxide
+125732|not|Fe3O4 ;; FeO
+125846|alt|stromatolite
+125846|not|trilobites
+125850|alt|holocene extinction ;; sixth extinction
+125850|not|permian extinction ;; k-pg extinction
+125911|not|mars
+125933|alt|the holocene ;; holocene epoch
+125933|not|pleistocene ;; anthropocene
+125963|not|daphnis ;; atlas
+126039|alt|1.026 kg/l ;; 1.026 g/ml ;; 1026 kg/m^3
+126039|not|1.26 g/cm^3
+126047|alt|moon
+126083|alt|wilson ;; robert wilson ;; penzias
+126148|not|C = LT ;; C = T/L
+126163|alt|0 ;; zero
+126163|not|1 meter
+126223|alt|ss 0 ;; sea state zero
+126223|not|ss1
+126235|alt|theory of continental drift
+126235|not|plate tectonics ;; seafloor spreading
+126358|alt|thermosphere and stratosphere
+126358|not|stratosphere and mesosphere ;; troposphere and thermosphere
+126463|alt|janskys
+126482|alt|7500 m ;; 7500 meters ;; 7.5 kilometres
+126482|not|15 kilometers ;; 3.75 kilometers
+126494|alt|elevation vs area ;; height versus area
+126494|not|elevation versus time ;; latitude versus elevation
+126498|not|kepler ;; galileo
+126499|alt|dredges, corers, grab samplers ;; corers, dredges, grab samplers
+126506|alt|temperature and conductivity
+126506|not|temperature and pressure
+126515|alt|sea knoll ;; seaknoll
+126515|not|seamounts ;; guyots
+126517|alt|relict sediment
+126517|not|neritic sediments
+126518|alt|sio2 ;; silicon dioxide
+126518|not|feldspar ;; calcite
+126634|alt|none of them
+70930|not|49
+122319|alt|0.3889 ;; 0.389
+122319|not|7/9
+122330|alt|3sqrt(3)/2 ;; 3*sqrt(3)/2 ;; 2.598
+122330|not|3sqrt(3)
+122331|alt|0.4375
+122331|not|9/16
+122396|not|190
+122404|not|-15
+122420|alt|81pi ;; 81*pi ;; 254.5
+122420|not|9pi ;; 18pi
+122421|not|720 ;; 120
+122431|not|12
+122467|alt|1 ;; only 1 ;; quadratic
+122467|not|1 and 2
+122481|alt|9sqrt(3) ;; 9*sqrt(3) ;; 3^(5/2)
+122481|not|3sqrt(3)
+122492|not|3
+122493|not|0
+122498|not|9
+122517|alt|rectangle and isosceles trapezoid ;; 1, 3
+122517|not|1 and 2 ;; 2 and 3
+122537|alt|0.222 ;; 6/27
+122537|not|1/9
+122556|alt|centroid and incenter ;; 1, 3
+122556|not|1, 2, 3
+122557|alt|-1+3i and 3.5 ;; -1+3i, 7/2 ;; 7/2 and -1+3i
+122557|not|1+3i and 7/2 ;; -1+3i and -7/2
+122568|not|2025 ;; 2027
+122577|alt|pi/2 ;; 1.57
+122577|not|pi ;; 2
+122597|alt|2 ;; only 2
+122597|not|2 and 3
+122611|alt|0.5
+122611|not|1/4 ;; 3/4
+122620|alt|-x+2 and e^(-x) ;; 1, 2
+122621|alt|-60
+122621|not|60
+122645|not|25 ;; sqrt(5)
+122652|alt|1.8333 ;; 1 5/6
+122652|not|6
+122670|alt|0.1667 ;; 1:6
+122670|not|1/3
+122671|alt|pi/8 ;; 0.3927
+122671|not|pi/4 ;; pi/16
+122675|alt|pi/2 ;; 1.5708
+122675|not|pi ln 2
+122687|alt|24sqrt(3) ;; 24*sqrt(3) ;; 41.57
+122687|not|24 ;; 48
+122715|alt|corner x ;; x corner
+122715|not|y ;; z
+122736|not|256
+122740|not|4 ;; 3
+122741|not|0
+122770|alt|aabb and abba ;; 1, 2
+122770|not|1 and 3 ;; all
+122771|alt|1, 3
+122771|not|2 and 3
+122783|not|250
+122789|not|6 ;; -2
+122807|not|131
+122821|alt|5:4
+122828|alt|4pi ;; 4*pi ;; 12.57
+122828|not|2pi ;; 8pi
+122897|not|36 ;; 32
+122910|not|8
+122911|alt|0.0238
+122911|not|1/7
+122922|alt|2 ;; quadrant II ;; second quadrant
+122922|not|quadrant 1 ;; quadrant 3
+122968|alt|12 sqrt 3 ;; 12*sqrt(3) ;; 12 root 3
+122968|not|9√3 ;; 36√3
+123090|alt|(10, 10) ;; 10,10
+123106|alt|2 ;; divergence
+123106|not|3 only ;; 1 and 2
+123176|alt|2 sqrt 2 ;; 2*sqrt(2) ;; 2sqrt2
+123177|alt|275% ;; 275 percent
+123204|alt|2 ;; kite
+123204|not|2 and 3 ;; 1 and 2
+123247|alt|2.4
+123260|alt|0.96875
+123261|alt|2, 3 ;; 2 3
+123261|not|2 only ;; 3 only
+124962|alt|2sqrt(10) ;; 2 sqrt 10 ;; 2*sqrt(10)
+124965|alt|r sqrt(5)/3 ;; sqrt(5)r/3 ;; (sqrt(5)/3)r
+124965|not|2√2r/3 ;; r/3
+125035|alt|(9*sqrt(2)-6)/7 ;; (9sqrt2-6)/7
+125046|alt|(-2,-4,-3) ;; -2, -4, -3
+125050|alt|(2sqrt(2), 2sqrt(2)) ;; (2sqrt2,2sqrt2) ;; (sqrt(8), sqrt(8))
+125052|alt|55sqrt(3)/4 ;; (55 sqrt(3))/4 ;; 55*sqrt(3)/4
+125055|alt|(-3,2) ;; -3, 2
+125056|alt|pi sqrt(3)/36 ;; pi/(12 sqrt(3)) ;; (pi*sqrt(3))/36
+125073|alt|-17/8 ;; y=-17/8
+125115|not|mobius strip ;; torus
+125168|alt|17/25 ;; 0.68 ;; 68 percent
+125168|not|64% ;; 32%
+125296|alt|x^2 + 4x + 4 ;; 4 + 4x + x^2
+125315|not|1/51 ;; 1/13
+125409|not|1/2
+125415|alt|(1+sqrt(5))/2 ;; golden mean ;; golden section
+125415|not|e ;; pi
+125548|alt|ln2 ;; ln 2 ;; natural log of 2
+125548|not|ln(2m) ;; 1/2
+125565|alt|10/30 18/30 25/30 ;; 10/30, 18/30, 25/30
+125566|alt|1 and 1/2 ;; 1-1/2
+125568|alt|166.7% ;; 166.7 percent
+125571|alt|3 sqrt 7 ;; 3sqrt(7) ;; 3*sqrt(7)
+125580|not|29.72 ;; 29.7
+125582|alt|least -9 greatest 2 ;; -9 and 2 ;; -9, 2
+125583|not|1/2 ;; 5/6
+125584|alt|0.75
+125584|not|-3/4 ;; 4/3
+125590|alt|3 and 4/7
+125591|alt|2 and 3/4
+125594|alt|±5√2 ;; +-5sqrt(2) ;; 5sqrt2, -5sqrt2
+125597|alt|-2, 2 ;; ±2 ;; 2, -2
+125599|alt|3x^2+16x+29 ;; y=3x^2+16x+29
+125600|not|43/11
+125601|not|4 ;; 2
+125605|alt|x >= 3 and x != 5 ;; [3,5) U (5,inf) ;; [3,5) or (5,infinity)
+125614|alt|(5±sqrt(33))/4 ;; (5+sqrt(33))/4, (5-sqrt(33))/4 ;; x=(5 +- sqrt33)/4
+125618|alt|4 and 5/8
+125619|alt|sqrt(2)/4 ;; sqrt2/4
+125621|alt|1/(144 a^6 b^8 c^4) ;; 1/(144*a^6*b^8*c^4)
+125648|alt|7/44, -3/44, -1/11, 2/11 ;; [[7/44, -3/44],[-1/11, 2/11]] ;; (1/44)[[7,-3],[-4,8]]
+125649|alt|e^(-1) ;; e^-1
+125654|not|1/6 ;; 0
+125660|alt|(-1+i)/sqrt(2) ;; -sqrt(2)/2 + sqrt(2)/2 i ;; -1/sqrt(2) + i/sqrt(2)
+125701|alt|30 and 72/17 ;; 1. 30 2. 72/17 ;; 30, 72/17
+125708|alt|12+12sqrt(2)+2sqrt(3) ;; 12(1+sqrt(2))+2sqrt(3)
+125722|alt|50 ;; 50 percent ;; half
+125758|alt|-a^3+6a^2-14a+11 ;; 11-14a+6a^2-a^3
+125766|alt|1 6 15 20 15 6 1 ;; 1,6,15,20,15,6,1
+125766|not|1, 7, 21, 35, 35, 21, 7, 1
+125779|alt|(-inf, -2) ;; -2 > x
+125780|alt|3y-8x^3y+9x^3y^2+x^2y^3
+125803|alt|[-1, 2] ;; -1<=x<=2 ;; x between -1 and 2 inclusive
+125813|alt|x + x^2 + x^3/3 + C ;; (x+1)^3/3 + C ;; (1/3)(1+x)^3 + C
+125855|alt|4k ;; <0, 0, 4> ;; 0i + 0j + 4k
+125890|alt|e^x ;; ce^x ;; 0
+125907|alt|20 minutes
+125960|alt|75 pi ;; 75π
+125965|alt|2.28% ;; 2.3% ;; 0.0228
+125965|not|16% ;; 5%
+125985|alt|180 ;; 180 degrees ;; pi radians
+126018|alt|-2/5 + i/5 ;; -0.4+0.2i
+126262|alt|30π
+126355|alt|1
+122316|alt|strong nuclear force ;; strong interaction ;; strong
+122316|not|weak force ;; electromagnetic force
+122320|alt|30
+122328|not|19.6 ;; 0
+122353|alt|brownian ;; brownian movement
+122361|not|800 ;; 100
+122367|alt|(1/2)ML^2 ;; 0.5ML^2 ;; ML²/2
+122399|alt|2 ;; power ;; power exerted
+122399|not|2 and 3 ;; 1 only
+122418|alt|2/π ;; 0.637 ;; 2 over pi
+122418|not|pi/2 ;; 1/2
+122419|not|100 ;; 25
+122427|alt|3100 N ;; 3.1e3 ;; 3.1 x 10^3
+122427|not|6300 ;; 31000
+122457|alt|25 pi ;; 25π ;; 25π m^2
+122463|alt|-540 W ;; -540 watts
+122463|not|540
+122470|alt|electron spin ;; magnetic moment
+122479|alt|sqrt(3) ;; 1.73
+122479|not|0.58 ;; 1.2
+122512|alt|standing wave ;; stationary waves ;; stationary wave
+122525|alt|0.25 ;; 1:4 ;; 1 to 4
+122547|alt|liquid crystal ;; mesophase
+122547|not|plasma ;; amorphous solids
+122555|alt|quark
+122559|alt|720 degrees
+122559|not|360 ;; 180
+122571|alt|0.75F ;; (3/4)F ;; 3/4 F
+122571|not|F/2 ;; sqrt(3)F/2
+122578|alt|2 C ;; twice C
+122578|not|C/2 ;; 4C
+122591|alt|sqrt(2) ;; root 2 ;; 1.41
+122591|not|2 ;; 1/√2
+122602|alt|2 T ;; twice T
+122602|not|T/2 ;; 4T/3
+122614|alt|1, 3 ;; 1 3
+122614|not|1 and 2 ;; 3 only
+122615|alt|34000 J ;; 3.4e4 ;; 3.4 × 10^4
+122615|not|98000 ;; 64000
+122642|alt|quark gluon plasma ;; QGP
+122642|not|plasma ;; hadron gas
+122650|alt|black hole evaporation
+122664|alt|1, 2 ;; gravity and electromagnetism
+122664|not|2 only ;; 1, 2, 3
+122665|alt|none ;; 0 ;; none of them
+122665|not|2 only ;; 1
+122690|not|normal dispersion ;; birefringence
+122691|alt|3 ;; higgs boson
+122699|alt|1, 2
+122699|not|2 only ;; 2 and 3
+122708|not|Seebeck effect ;; Nernst effect
+122710|not|300
+122711|alt|(25/36)W ;; 0.694 W
+122711|not|W/4 ;; 5W/6
+122716|alt|sqrt(2) v ;; 1.41v ;; root 2 v
+122738|alt|2, 1, 3 ;; circle, square, triangle ;; 2 1 3
+122739|alt|10/sqrt(17) ;; 2.43
+122759|not|0.33
+122767|alt|13.4 m/s
+122767|not|10.4 ;; 6.6
+122775|alt|2.5 M ;; 5M/2 ;; 5/2 M
+122775|not|2M ;; 1.6M
+122794|not|4 ;; 1/2
+122805|not|7 ;; 10
+122811|alt|-3 ;; n^-3 ;; negative 3
+122811|not|-2 ;; 3
+122816|alt|2vbb ;; double beta ;; double-beta decay
+122816|not|single beta decay ;; beta decay
+122832|alt|angular momentum ;; orbital angular momentum
+122832|not|linear momentum ;; energy
+122838|alt|Bloch sphere ;; the Bloch sphere
+122838|not|sphere ;; Poincare sphere
+122840|alt|10
+122840|not|9 ;; 8
+122841|alt|0.01 H ;; 10 mH ;; 1/100
+122850|alt|F/16 ;; F over 16 ;; (1/16)F
+122850|not|F/4 ;; F/8
+122873|alt|2 m ;; 2 meters
+122880|alt|400 Pa ;; 4e2 ;; 4 x 10^2
+122880|not|800 ;; 40
+122889|alt|none ;; 0 ;; none of them
+122889|not|3 only ;; 2 only
+122919|not|48 ;; 12
+122930|alt|2, 3 ;; 2 and 3 ;; 2 3
+122930|not|1 and 2 ;; 3 only
+122931|alt|0.1 ;; 1/10
+122931|not|0.02 ;; 0.005
+122936|alt|DIS ;; deep inelastic ;; deep-inelastic scattering
+122936|not|elastic scattering ;; Rutherford scattering
+122937|alt|1.18 ;; sqrt(1.4)
+122937|not|1.4 ;; 1.4^2
+122948|alt|0.4 F ;; 2/5
+122948|not|0.8 ;; 0.2
+122952|alt|asymptotic freedom ;; quark asymptotic freedom
+122952|not|color confinement ;; confinement
+122987|alt|4 ;; T^4 ;; fourth power
+122987|not|3 ;; 5
+122998|alt|flux pinning ;; magnetic flux pinning ;; vortex pinning
+122998|not|Meissner effect ;; flux quantization
+123011|alt|0 ;; zeroth power ;; independent of h
+123011|not|1 ;; 1/2
+123028|alt|1, 2 ;; spin and mass ;; 1 2
+123028|not|2 and 3 ;; 3 only
+123029|alt|2, 1, 3 ;; 2 1 3
+123042|alt|3, 1, 2 ;; 3 1 2
+123043|alt|2, 3 ;; 2 3
+123043|not|1 and 2 ;; 1 and 3
+123054|alt|1/sqrt(2) ;; sqrt(2)/2 ;; 0.707
+123054|not|1/2 ;; 1
+123073|alt|1, 3 ;; 1 3
+123073|not|1 and 2 ;; all
+123080|alt|1, 3, 2 ;; leptons, mesons, hadrons
+123082|alt|decoherence ;; quantum decoherence
+123082|not|entanglement ;; superposition
+123098|alt|2, 4 ;; 2 and 4
+123098|not|1 and 3 ;; 2 only
+123105|alt|2 C ;; twice C
+123105|not|C ;; 3C
+123118|alt|12 µC ;; 12 uC ;; 12 microcoulombs
+123118|not|36 ;; 4
+123119|alt|sqrt(21)/5 ;; sqrt21/5 ;; 0.917
+123119|not|5/7 ;; 25/21
+123120|alt|1, 2 ;; 1 2
+123120|not|1 only ;; 2 and 3
+123126|alt|7 ;; 7:1 ;; 7 to 1
+123127|alt|1/4 ;; 0.25 ;; 1:4
+123127|not|4 ;; 1/2
+123141|alt|2, 3 ;; 2 3
+123141|not|1 and 2 ;; 3 only
+123159|alt|hysteresis ;; material hysteresis
+123159|not|elasticity ;; plasticity
+123160|alt|8 m ;; 8 meters
+123161|alt|2 ;; up quark
+123166|alt|9 J ;; 9 joules
+123167|alt|40 W ;; 40 watts
+123167|not|20 ;; 80
+123174|alt|2, 3 ;; 2 3
+123174|not|1 and 2 ;; 1 only
+123175|alt|1, 2, 3 ;; all three ;; 1 and 2 and 3
+123175|not|2 and 3 ;; none
+123195|alt|3e17 ;; 3 x 10^17 W ;; 300 quadrillion watts
+123195|not|1 × 10^18 ;; 3 × 10^16
+123207|alt|5 cm ;; 5 centimeters ;; at the focal point
+123207|not|10 ;; 2.5
+123231|alt|2 T ;; twice T
+123231|not|T/2 ;; 4T
+123237|alt|Rayleigh scattering
+123237|not|Mie scattering ;; Raman scattering
+123243|alt|25 N ;; 25 newtons
+123253|alt|1 ;; photons ;; photons only
+123253|not|1 and 3 ;; 2 only
+123254|alt|1/27 ;; 1 over 27 ;; 0.037
+123254|not|1/9 ;; 1/3
+123255|alt|1 ;; 1:1
+123255|not|2 ;; 1/2
+123258|alt|E ;; unchanged ;; same
+123258|not|E/2 ;; 2E
+125065|alt|5R/2 ;; 2.5R ;; 5/2R
+125065|not|3/2 R ;; 7/2 R
+125079|alt|24 A ;; 24 amps
+125079|not|16 ;; 32
+125081|alt|13/49 ;; 0.265
+125081|not|36/49 ;; 49/13
+125143|alt|Joule-Thomson, isenthalpic ;; Joule-Kelvin, constant enthalpy ;; Joule-Thomson effect and isenthalpic process
+125143|not|Joule effect ;; isothermal
+125271|alt|generalized coordinates ;; generalised coordinates
+125336|alt|1.414 s, 14 m, 2.12 m/s ;; sqrt(2) s, 14.1 m, 3sqrt(2)/2 m/s
+125346|alt|200 ;; 200 joules
+125419|alt|54000 C ;; 54000 ;; 5.4e4 coulombs
+125419|not|15 ;; 900
+125434|alt|25/pi^2 ;; 25/pi^2 m ;; 25/π² meters
+125434|not|5/pi^2 ;; 25/pi
+125500|alt|1: sqrt(2); 2: A=2, f=5; 3: -20pi
+125514|alt|volume hologram ;; white light hologram ;; reflection hologram ;; Denisyuk hologram
+125514|not|transmission holograms ;; thin holograms
+125719|alt|inclined planes ;; ramp ;; incline
+125719|not|lever ;; pulley
+125720|alt|KE = 1/2 mv^2 ;; 1/2 m v^2 ;; KE=0.5mv^2
+125831|alt|100 ;; 100 kg m^2 ;; 100 kg*m^2
+125831|not|250 ;; 400
+126096|alt|no mutual inductance ;; mutual inductance is zero ;; inductors do not interact magnetically
+126258|alt|QGP ;; quark gluon plasma ;; quark-gluon plasma
+126258|not|plasma ;; hadron gas
+126271|alt|ohm ;; ohms ;; Ω
+126271|not|volts ;; siemens
+126502|alt|joules and kelvin ;; calories and celsius ;; joules and degrees celsius
+126502|not|watts and joules ;; calories and joules
+126633|alt|0 ;; colorless ;; color neutral
+126633|not|1 ;; red
