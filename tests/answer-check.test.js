@@ -1299,3 +1299,14 @@ test('second look: listed items by another name, and orders that must hold', () 
   assert.ok(isCorrect('(-2, 2)', '(-2,2)', { question: dom, accept: ['-2 < x < 2'] }));
   assert.ok(!isCorrect('(-2, 2)', '[-2,2]', { question: dom, accept: ['-2 < x < 2'] }));
 });
+
+test('a number followed by a function of x is not a number with a unit', () => {
+  // dy/dx of sin^2 x is 2 sin x cos x; a bare "2" is wrong
+  assert.ok(!isCorrect('2 (sin x) (cos x)', '2'));
+  assert.ok(!isCorrect('2 sin x cos x', '2'));
+  assert.ok(!isCorrect('3 ln x', '3'));
+  assert.ok(isCorrect('2 sin x cos x', '2 sin x cos x'));
+  // a real unit after the number still lets the number alone pass
+  assert.ok(isCorrect('5 sec', '5'));
+  assert.ok(isCorrect('12 cm', '12'));
+});

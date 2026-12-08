@@ -1735,7 +1735,6 @@
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":99609,"s":"math","f":"SA","qt":"tossup","n":2,"q":"In simplest terms, find the value of the limit as x approaches 0 of (4^x -2^x) / x","a":{"t":"ln(2)","ac":["ln(4) - ln(2)"]},"pg":761},
 {"i":99614,"s":"math","f":"SA","qt":"bonus","n":4,"q":"If z_1 = 3 -4i and z_2 = 7 + i, find the absolute value of z_1z_2 in simplest terms.","a":{"t":"25*√2"},"pg":763},
-{"i":99616,"s":"math","f":"SA","qt":"bonus","n":5,"q":"The legs of an isosceles triangle have a length of 10, and the altitudes to the legs have a length of 6. In simplified radical form, what is the length of the altitude to the base of the triangle?","a":{"t":"3√10","rj":["√90"]},"pg":764},
 {"i":99618,"s":"math","f":"SA","qt":"bonus","n":6,"q":"Name all the following that are true: 1. An icosahedron has 18 faces. 2. A regular hexahedron has 16 edges. 3. There are only nine regular polyhedra. 4. A regular octahedron has 4 times the volume of a regular tetrahedron with the same side length.","a":{"t":"4"},"pg":774},
 {"i":99620,"s":"math","f":"SA","qt":"bonus","n":7,"q":"What is the remainder of x^10+x+1 divided by (x-1)^2?","a":{"t":"11x-8"},"pg":765},
 {"i":99624,"s":"math","f":"MC","qt":"tossup","n":10,"q":"Which of the following cannot be the root of a polynomial with rational coefficients?","c":{"W":"5*i + 6","X":"phi -1/2, where phi is the golden ratio","Y":"√(3+i)","Z":"6 - pi*i"},"a":{"t":"6 - pi*i","l":"Z"},"pg":766},
@@ -1747,7 +1746,7 @@
 {"i":99639,"s":"math","f":"SA","qt":"bonus","n":17,"q":"What is the sums of all the terms in the seventh row of Pascal's triangle?","a":{"t":"128"},"pg":768},
 {"i":99643,"s":"math","f":"SA","qt":"bonus","n":19,"q":"Let f(x) = ax^7 + bx^3 + cx -5, where a,b, and c are real numbers. What is the value of f(7) if f(-7) = 8?","a":{"t":"-18"},"pg":769},
 {"i":99644,"s":"math","f":"SA","qt":"tossup","n":20,"q":"What is the limit as x approaches 0 of x^x?","a":{"t":"1","rj":["1"]},"pg":770},
-{"i":99645,"s":"math","f":"SA","qt":"bonus","n":20,"q":"Let f(x) be a function with no real roots. If f(3) = 4, then in what quadrants can f(x) be in?","a":{"t":"All four quadrants (b.c. there's no specification f has to be continuous)"},"pg":770},
+{"i":99645,"s":"math","f":"SA","qt":"bonus","n":20,"q":"Let f(x) be a function with no real roots. If f(3) = 4, then in what quadrants can f(x) be in?","a":{"t":"ALL FOUR QUADRANTS"},"pg":770},
 {"i":99646,"s":"math","f":"MC","qt":"tossup","n":21,"q":"What statistical average is most appropriate to use when the quantities being averaged when one or more of the quantities are not necessarily bounded?","c":{"W":"Geometric mean","X":"median","Y":"Harmonic mean","Z":"Arithmetic mean"},"a":{"t":"Harmonic mean","l":"Y"},"pg":792},
 {"i":99648,"s":"math","f":"MC","qt":"tossup","n":22,"q":"Which of the following expressions in x grows fastest?","c":{"W":"3^x [3 to the x]","X":"10(3/2)^x [10 times three halves to the x]","Y":"x^2 [x squared]","Z":"2^(2x) [2 to the 2x]"},"a":{"t":"2^(2x) [2 to the 2x]","l":"Z"},"pg":795},
 {"i":99649,"s":"math","f":"SA","qt":"tossup","n":23,"q":"Which of the following statements concerning prime numbers are true? 1. If a and n are relatively prime than there are infinitely many primes that leave a remainder of a when divided by n. 2. All integers less than p are quadratic residues modulo p 3. There are infinitely many prime numbers","a":{"t":"1 and 3"},"pg":827},
@@ -1772,13 +1771,13 @@
 {"i":99694,"s":"math","f":"SA","qt":"bonus","n":48,"q":"Convert 6/5 pi radians to degrees","a":{"t":"216"},"pg":751},
 {"i":99698,"s":"math","f":"SA","qt":"bonus","n":50,"q":"What is the largest integer that cant be written as the sum of 3's and 4's?","a":{"t":"5"},"pg":757},
 {"i":99701,"s":"math","f":"SA","qt":"bonus","n":52,"q":"What conic section does this equation create? 25x^2-150x-16y^2-128y+481=0","a":{"t":"HYPERBOLA"},"pg":785},
-{"i":99702,"s":"math","f":"SA","qt":"tossup","n":53,"q":"Which of the following transformations is a wallpaper group 1 Rotation by 90 degrees 2 Glide Reflection 3 Dilation 4 Reflection","a":{"t":"1,2, and 4"},"pg":831}]},
+{"i":99702,"s":"math","f":"SA","qt":"tossup","n":53,"q":"Which of the following transformations is a wallpaper group 1 Rotation by 90 degrees 2 Glide Reflection 3 Dilation 4 Reflection","a":{"t":"1,2, and 4","ac":["rotation by 90, glide reflection, and reflection"]},"pg":831}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
 {"i":99860,"s":"math","f":"SA","qt":"tossup","n":55,"q":"How many non empty subsets are there of the set {1,2,6,9}?","a":{"t":"15"},"pg":864},
-{"i":99861,"s":"math","f":"SA","qt":"bonus","n":55,"q":"What are the roots of x^4-5x^2+4?","a":{"t":"1,-1,2,-2"},"pg":864}]},
+{"i":99861,"s":"math","f":"SA","qt":"bonus","n":55,"q":"What are the roots of x^4-5x^2+4?","a":{"t":"1,-1,2,-2","ac":["+-1, +-2"]},"pg":864}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":99705,"s":"math","f":"SA","qt":"tossup","n":56,"q":"What are all the rational roots of the polynomial y^3 +10y^2+123y+5?","a":{"t":"NONE","ac":["THERE ARE NONE","NO RATIONAL ROOTS"]},"pg":738},
-{"i":99706,"s":"math","f":"SA","qt":"bonus","n":56,"q":"What is the area of a equilateral triangle inscribed in a circle with a radius of 6?","a":{"t":"27√3","ac":["27 RADICAL 3"]},"pg":738}]},
+{"i":99706,"s":"math","f":"SA","qt":"bonus","n":56,"q":"What is the area of a equilateral triangle inscribed in a circle with a radius of 6?","a":{"t":"27√3","ac":["27 RADICAL 3","27root3"]},"pg":738}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
 {"i":99862,"s":"math","f":"MC","qt":"tossup","n":57,"q":"What is the height of an equilateral triangle with side length 4?","c":{"W":"8","X":"4","Y":"2rad3","Z":"4rad3"},"a":{"t":"2rad3","l":"Y"},"pg":860},
 {"i":99863,"s":"math","f":"SA","qt":"bonus","n":57,"q":"What is the area of an isosceles right triangle with hypotenuse 10rad2?","a":{"t":"50"},"pg":860}]},
@@ -1803,12 +1802,12 @@
 {"i":99877,"s":"math","f":"SA","qt":"tossup","n":67,"q":"If x^5 -4x^4 + 3x^2 -2x + 1 = 0, find the sum of all five of the roots.","a":{"t":"4"},"pg":902},
 {"i":99878,"s":"math","f":"SA","qt":"bonus","n":67,"q":"If polynomial P(x) leaves a remainder of 5 when divided by x-1 and a remainder of 7 when divided by x+1, find the remainder when P(x) is divided by x^2-1.","a":{"t":"-x+6"},"pg":902},
 {"i":99879,"s":"math","f":"MC","qt":"tossup","n":68,"q":"Which of the following shapes is always cyclic?","c":{"W":"A parallelogram","X":"A rhombus","Y":"An obtuse triangle","Z":"A pentagon"},"a":{"t":"An obtuse triangle","l":"Y"},"pg":862},
-{"i":99880,"s":"math","f":"SA","qt":"bonus","n":68,"q":"In a triangle with side lengths 10, 10√3, and 20, find the length of the angle bisector which intersects the side of length 10√3.","a":{"t":"20√3/3"},"pg":862}]},
+{"i":99880,"s":"math","f":"SA","qt":"bonus","n":68,"q":"In a triangle with side lengths 10, 10√3, and 20, find the length of the angle bisector which intersects the side of length 10√3.","a":{"t":"20√3/3","ac":["20/sqrt(3)"]},"pg":862}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":99711,"s":"math","f":"SA","qt":"tossup","n":69,"q":"In what type or types of triangle can the angle bisector, the altitude and the median be the same line?","a":{"t":"Isosceles and equilateral triangle"},"pg":742},
-{"i":99712,"s":"math","f":"SA","qt":"bonus","n":69,"q":"Find the other roots of x^3 + 6x^2 -13x -42 if one of them is -2","a":{"t":"-7, 3"},"pg":742},
+{"i":99712,"s":"math","f":"SA","qt":"bonus","n":69,"q":"Find the other roots of x^3 + 6x^2 -13x -42 if one of them is -2","a":{"t":"-7, 3","ac":["x=3, x=-7"]},"pg":742},
 {"i":99713,"s":"math","f":"MC","qt":"tossup","n":70,"q":"A set is countable","c":{"W":"If and only if it is finite.","X":"If and only if a surjection can be made between the set ant he natural numbers.","Y":"If it has the same cardinality as some subset of the natural numbers.","Z":"If it has the same cardinality as some subset of the real numbers."},"a":{"t":"If it has the same cardinality as some subset of the natural numbers.","l":"Y"},"pg":883},
-{"i":99714,"s":"math","f":"SA","qt":"bonus","n":70,"q":"Who was the famous German mathematician that invented Set Theory and effectively proved the unaccountableness of the reals?","a":{"t":"Georg Cantor","ac":["Cantor"]},"pg":883}]},
+{"i":99714,"s":"math","f":"SA","qt":"bonus","n":70,"q":"Who was the famous German mathematician that invented Set Theory and effectively proved the uncountability of the reals?","a":{"t":"Georg Cantor","ac":["Cantor"]},"pg":883}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
 {"i":99881,"s":"math","f":"SA","qt":"tossup","n":71,"q":"What is 64x^3 + 27y^3 factored in simplest form?","a":{"t":"(4x+3y)(16x^2-12xy+9y^2)"},"pg":836},
 {"i":99882,"s":"math","f":"SA","qt":"bonus","n":71,"q":"If i is the square root of -1, what is the value of i^97?","a":{"t":"i"},"pg":836},
@@ -1816,7 +1815,7 @@
 {"i":99884,"s":"math","f":"MC","qt":"bonus","n":72,"q":"What is the coefficient of the 3rd term in the expansion of (x+y)^7","c":{"W":"1","X":"7","Y":"21","Z":"35"},"a":{"t":"21","l":"Y"},"pg":856}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":99715,"s":"math","f":"MC","qt":"tossup","n":73,"q":"Simplify the following expression: (x^3+27)/(x+3) if x=12","c":{"W":"125","X":"117","Y":"136","Z":"109"},"a":{"t":"117","l":"X"},"pg":739},
-{"i":99716,"s":"math","f":"SA","qt":"bonus","n":73,"q":"Find all the real solutions of x^4-18=-2","a":{"t":"x=2, x=-2"},"pg":739},
+{"i":99716,"s":"math","f":"SA","qt":"bonus","n":73,"q":"Find all the real solutions of x^4-18=-2","a":{"t":"x=2, x=-2","ac":["plus or minus 2"]},"pg":739},
 {"i":99717,"s":"math","f":"SA","qt":"tossup","n":74,"q":"What is the sum of the interior angles of a nonagon?","a":{"t":"1260 degrees"},"pg":714},
 {"i":99718,"s":"math","f":"SA","qt":"bonus","n":74,"q":"How many edges does an octahedral prism have?","a":{"t":"30 edges"},"pg":714},
 {"i":99719,"s":"math","f":"SA","qt":"tossup","n":75,"q":"Convert CD from hexadecimal to decimal","a":{"t":"205"},"pg":744},
@@ -1838,11 +1837,11 @@
 {"i":99886,"s":"math","f":"SA","qt":"tossup","n":83,"q":"How many ways are there to distribute 4 identical blue balls and 3 identical red balls among 3 people?","a":{"t":"150"},"pg":945},
 {"i":99887,"s":"math","f":"SA","qt":"bonus","n":83,"q":"What are all possible shapes that are yielded by inverting a circle across another circle?","a":{"t":"circle, line"},"pg":945},
 {"i":99888,"s":"math","f":"MC","qt":"tossup","n":84,"q":"How many zeroes does the equation x^3 + 6x^2 + 11x + 6 = 0 have?","c":{"W":"1","X":"2","Y":"3","Z":"4"},"a":{"t":"3","l":"Y"},"pg":760},
-{"i":99889,"s":"math","f":"SA","qt":"bonus","n":84,"q":"Find the solution(s) of the following system of linear equations: 2x + 4y = 6, x + 2y = 5","a":{"t":"No solutions"},"pg":760},
+{"i":99889,"s":"math","f":"SA","qt":"bonus","n":84,"q":"Find the solution(s) of the following system of linear equations: 2x + 4y = 6, x + 2y = 5","a":{"t":"No solutions","ac":["none","inconsistent"]},"pg":760},
 {"i":99890,"s":"math","f":"MC","qt":"tossup","n":85,"q":"If x is positive, what is the minimum value of 2x + (2/x)?","c":{"W":"1","X":"2","Y":"3","Z":"4"},"a":{"t":"4","l":"Z"},"pg":813},
 {"i":99891,"s":"math","f":"MC","qt":"bonus","n":85,"q":"What is f(15) if f(x) = 2sin(x)cos(x), where x is in degrees?","c":{"W":"(√3)/2","X":"1/(√3)","Y":"1/2","Z":"1"},"a":{"t":"1/2","l":"Y"},"pg":813}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
-{"i":99733,"s":"math","f":"SA","qt":"tossup","n":86,"q":"Factor (mn)^2 - p^2.","a":{"t":"(mn - p)(mn + p) Difference of Squares"}}]},
+{"i":99733,"s":"math","f":"SA","qt":"tossup","n":86,"q":"Factor (mn)^2 - p^2.","a":{"t":"(mn-p)(mn+p)","ac":["(mn+p)(mn-p)"]}}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":99734,"s":"math","f":"MC","qt":"tossup","n":87,"q":"If f(x) = x^4 + 5x^8 + 7x^6 + 5, which of the following is true about f(x)?","c":{"W":"f(x) is odd, only","X":"f(x) is even, only","Y":"f(x) is neither odd nor even","Z":"f(x) is both even and odd"},"a":{"t":"f(x) is even, only","l":"X"},"pg":729},
 {"i":99735,"s":"math","f":"SA","qt":"bonus","n":87,"q":"Simplify: cos( sin^-1 (3/5))","a":{"t":"4/5"},"pg":729},
@@ -1854,7 +1853,7 @@
 {"i":99894,"s":"math","f":"MC","qt":"tossup","n":90,"q":"Given P(x) = x^2 + ax + b and P(1) = 9, what is a + b?","c":{"W":"8","X":"10","Y":"9","Z":"1"},"a":{"t":"8","l":"W"},"pg":826}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":99738,"s":"math","f":"MC","qt":"tossup","n":91,"q":"Simplify: (24*63)/(72*21)","c":{"W":"1","X":"3","Y":"7","Z":"1/3"},"a":{"t":"1","l":"W"},"pg":733},
-{"i":99739,"s":"math","f":"SA","qt":"bonus","n":91,"q":"Simplify (333(x^4 - x^2))/(9(x^2+2x+1)(x^2))","a":{"t":"37(x-1)/(x+1)"},"pg":733}]},
+{"i":99739,"s":"math","f":"SA","qt":"bonus","n":91,"q":"Simplify (333(x^4 - x^2))/(9(x^2+2x+1)(x^2))","a":{"t":"37(x-1)/(x+1)","ac":["(37x-37)/(x+1)"]},"pg":733}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
 {"i":99740,"s":"math","f":"SA","qt":"tossup","n":92,"q":"Compute: √((3*4*5-60)^2)","a":{"t":"0"}}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
@@ -1866,20 +1865,20 @@
 {"i":99746,"s":"math","f":"SA","qt":"tossup","n":95,"q":"What is the solution for square root of the quantity x+5 equals x+3","a":{"t":"-1","rj":["-1 and -4","-3"]},"pg":675},
 {"i":99747,"s":"math","f":"SA","qt":"bonus","n":95,"q":"In a certain language of a certain people of a certain world, to frack a number is to find the average of the number and its square. For example, the frack of 2 is 3 since it is the average of 2 and 2 squared. what is the frack of 100?","a":{"t":"5050"},"pg":675},
 {"i":99748,"s":"math","f":"SA","qt":"bonus","n":96,"q":"In space, what is the graph of the equation x^2 = y?","a":{"t":"A parabolic cylinder"},"pg":853},
-{"i":99749,"s":"math","f":"SA","qt":"tossup","n":97,"q":"What is the name for the rule that states that when you have a limit of indeterminant form as a fraction, it is equal to the limit of the derivative of the numerator over the derivative of the denominator?","a":{"t":"L'hopital's rule"},"pg":709},
+{"i":99749,"s":"math","f":"SA","qt":"tossup","n":97,"q":"What is the name for the rule that states that when you have a limit of indeterminant form as a fraction, it is equal to the limit of the derivative of the numerator over the derivative of the denominator?","a":{"t":"L'hopital's rule","ac":["L'Hospital's rule"]},"pg":709},
 {"i":99750,"s":"math","f":"SA","qt":"bonus","n":97,"q":"What famous function, named after a mathematician, takes the infinite sum of the reciprocals of the natural numbers raised to an argument?","a":{"t":"Riemann zeta function"},"pg":709},
 {"i":99751,"s":"math","f":"MC","qt":"tossup","n":98,"q":"If a statement about a relationship between natural quantities has been tested many times, and has not been contradicted, what is it?","c":{"W":"Fact","X":"Hypothesis","Y":"Law","Z":"Theory"},"a":{"t":"Law","l":"Y"},"pg":690},
 {"i":99752,"s":"math","f":"MC","qt":"bonus","n":98,"q":"What is a framework that includes many well-tested and verified hypotheses about one or more aspects of the natural world?","c":{"W":"Fact","X":"Hypothesis","Y":"Law","Z":"Theory"},"a":{"t":"Theory","l":"Z"},"pg":690},
 {"i":99753,"s":"math","f":"SA","qt":"tossup","n":99,"q":"The surface area of a sphere is how many times the area of a circle?","a":{"t":"4"},"pg":686},
 {"i":99754,"s":"math","f":"SA","qt":"bonus","n":99,"q":"What is the total surface area of a cone, given l as the slant height?","a":{"t":"(pi)r^2 + pi*r*l"},"pg":686},
 {"i":99755,"s":"math","f":"SA","qt":"tossup","n":100,"q":"What type of number is defined as a number that is not a root of a polynomial with rational coefficients?","a":{"t":"Transcendental numbers"},"pg":710},
-{"i":99756,"s":"math","f":"SA","qt":"bonus","n":100,"q":"Of the following, which of these numbers is transcendental? pi, e, i, phi, e times i, 2^(√2)","a":{"t":"pi, e, e times i, 2^(√2)"},"pg":710},
+{"i":99756,"s":"math","f":"SA","qt":"bonus","n":100,"q":"Of the following, which of these numbers is transcendental? pi, e, i, phi, e times i, 2^(√2)","a":{"t":"pi, e, e times i, 2^(√2)","ac":["pi, e, e*i, 2^sqrt(2)"]},"pg":710},
 {"i":99757,"s":"math","f":"SA","qt":"tossup","n":101,"q":"Given y = | x -6 |, what is the derivative at x = 6?","a":{"t":"DOES NOT EXIST","ac":["DNE","UNDEFINED","THE DERIVATIVE DOES NOT EXIST"]},"pg":694},
 {"i":99758,"s":"math","f":"SA","qt":"bonus","n":101,"q":"Find the derivative of x^3 / x^2","a":{"t":"1"},"pg":694},
 {"i":99759,"s":"math","f":"SA","qt":"tossup","n":102,"q":"Find the derivative of: 4x^3 + 18x + 2","a":{"t":"12x^2 + 18"},"pg":697},
 {"i":99760,"s":"math","f":"SA","qt":"bonus","n":102,"q":"At what point is the slope of the tangent line to the parabola y= 3x^2 + 5x + 23 equal to 0?","a":{"t":"(-5/6, 251/12)"},"pg":697},
 {"i":99761,"s":"math","f":"SA","qt":"tossup","n":103,"q":"Write an equation for a sine function with an amplitude of 5/3, a period of pi/2, and a vertical shift of 4 units up.","a":{"t":"y = (5/3)sin(4 x) + 4"},"pg":696},
-{"i":99762,"s":"math","f":"SA","qt":"bonus","n":103,"q":"Two large and 1 small pumps can fill a swimming pool in 4 hours. One large and 3 small pumps can also fill the same swimming pool in 4 hours. How many hours will it take 4 large and 4 small pumps to fill the swimming pool?","a":{"t":"1 hour and 40 minutes"},"pg":696}]},
+{"i":99762,"s":"math","f":"SA","qt":"bonus","n":103,"q":"Two large and 1 small pumps can fill a swimming pool in 4 hours. One large and 3 small pumps can also fill the same swimming pool in 4 hours. How many hours will it take 4 large and 4 small pumps to fill the swimming pool?","a":{"t":"1 hour and 40 minutes","ac":["100 minutes","5/3 hours"]},"pg":696}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
 {"i":99895,"s":"math","f":"MC","qt":"tossup","n":104,"q":"If a regular hexagon has a side length 2, what is its area?","c":{"W":"3√6","X":"√18","Y":"6√3","Z":"6√2"},"a":{"t":"6√3","l":"Y"},"pg":922},
 {"i":99896,"s":"math","f":"SA","qt":"bonus","n":104,"q":"If f(x) is (ln (x^2))/(e^x), what is f'(x) in simplest form?","a":{"t":"((2/x) − ln(x^2))/(e^x)"},"pg":922}]},
@@ -1887,20 +1886,20 @@
 {"i":99763,"s":"math","f":"MC","qt":"tossup","n":105,"q":"3^12=27^x. What is the value of x?","c":{"W":"x=12","X":"x=4","Y":"x=6","Z":"x=3"},"a":{"t":"x=4","l":"X"},"pg":706},
 {"i":99764,"s":"math","f":"SA","qt":"bonus","n":105,"q":"3^12+3^11+3^10=b*3^a What is the positive difference between the product and the sum of a and b?","a":{"t":"107"},"pg":706},
 {"i":99765,"s":"math","f":"MC","qt":"tossup","n":106,"q":"Donald Trump has 10x+5 apples where x=3. How many apples does he have if he eats two of them?","c":{"W":"35","X":"39","Y":"30","Z":"33"},"a":{"t":"33","l":"Z"},"pg":688},
-{"i":99766,"s":"math","f":"SA","qt":"bonus","n":106,"q":"Donald Trump has a tower consisting of 0.00405 × 10^45 grams of gold. How many kilograms of gold is in his tower? Express in scientific notation.","a":{"t":"4.05 × 10^39 (kilograms of gold)"},"pg":688}]},
+{"i":99766,"s":"math","f":"SA","qt":"bonus","n":106,"q":"Donald Trump has a tower consisting of 0.00405 × 10^45 grams of gold. How many kilograms of gold is in his tower? Express in scientific notation.","a":{"t":"4.05 × 10^39"},"pg":688}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
 {"i":99771,"s":"math","f":"SA","qt":"tossup","n":109,"q":"Describe the expression 2 log3 x + log3 5 as a single logarithmic expression","a":{"t":"log3 (5x^2)"}}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
-{"i":99772,"s":"math","f":"SA","qt":"bonus","n":109,"q":"Solve the equation 2|3x -2| -3 = 7","a":{"t":"x = (7/3), -1"},"pg":718},
+{"i":99772,"s":"math","f":"SA","qt":"bonus","n":109,"q":"Solve the equation 2|3x -2| -3 = 7","a":{"t":"x = (7/3), -1","ac":["x=7/3 and x=-1"]},"pg":718},
 {"i":99773,"s":"math","f":"MC","qt":"tossup","n":110,"q":"How many roots (real or complex) does x^4 - x^3 -9x^2 + 7x + 14 = 0 have?","c":{"W":"1","X":"2","Y":"3","Z":"4"},"a":{"t":"4","l":"Z"},"pg":745},
-{"i":99774,"s":"math","f":"SA","qt":"bonus","n":110,"q":"Find all real roots of x^4 - x^3 -9x^2 + 7x + 14 = 0","a":{"t":"-1, 2, +/- (√7)"},"pg":745},
+{"i":99774,"s":"math","f":"SA","qt":"bonus","n":110,"q":"Find all real roots of x^4 - x^3 -9x^2 + 7x + 14 = 0","a":{"t":"-1, 2, +/- (√7)","ac":["-1, 2, sqrt(7), -sqrt(7)"]},"pg":745},
 {"i":99775,"s":"math","f":"MC","qt":"tossup","n":111,"q":"If the diameter of a circle is 6 inches, what is the area of the circle?","c":{"W":"36π","X":"9π","Y":"12π","Z":"6π"},"a":{"t":"9π","l":"X"},"pg":695},
 {"i":99776,"s":"math","f":"SA","qt":"bonus","n":111,"q":"Find the equation of the line that passes through the point (3,4) and is perpendicular to the line y = 3x-2?","a":{"t":"y= -(1/3)x+5"},"pg":695},
 {"i":99777,"s":"math","f":"SA","qt":"tossup","n":112,"q":"What is the imaginary unit \"i\" when raised to the power 30?","a":{"t":"-1"},"pg":701},
 {"i":99778,"s":"math","f":"SA","qt":"bonus","n":112,"q":"What is the sum of the first 50 positive integers?","a":{"t":"1275"},"pg":701}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
 {"i":99898,"s":"math","f":"SA","qt":"bonus","n":113,"q":"Giving your answer in centimeters to the nearest whole number, if one leg of an isosceles right triangle is 100 centimeters long, how long is the hypotenuse?","a":{"t":"141"},"pg":847},
-{"i":99899,"s":"math","f":"SA","qt":"tossup","n":114,"q":"Solve the following equation for x: –3|x| = –15.","a":{"t":"5 and -5"},"pg":755}]},
+{"i":99899,"s":"math","f":"SA","qt":"tossup","n":114,"q":"Solve the following equation for x: –3|x| = –15.","a":{"t":"5 and -5","ac":["+-5","x=5 or x=-5"]},"pg":755}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":99902,"s":"math","f":"SA","qt":"bonus","n":115,"q":"Solve the following equation for x: (x+9) / (x+10) = 20 / 18","a":{"t":"-19"},"pg":676}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
@@ -1908,7 +1907,7 @@
 {"i":99907,"s":"math","f":"SA","qt":"tossup","n":118,"q":"By words or number, name all of the following 3 statements that are TRUE for the function, f(x) = –3x^2 –2x –2 = 0: 1) there are no real zeros 2) the graph is a parabola opening downward 3) the graph has no x-intercepts","a":{"t":"All","ac":["1,2,3"]},"pg":866},
 {"i":99908,"s":"math","f":"SA","qt":"bonus","n":118,"q":"Factor the following expression completely over integers: x^4 –16","a":{"t":"(x –2)(x + 2)(x^2 + 4)"},"pg":870},
 {"i":99909,"s":"math","f":"MC","qt":"tossup","n":119,"q":"What trigonometric ratio is equal to 1/2?","c":{"W":"sin 60","X":"sin 30","Y":"cos 30","Z":"sin 30 degrees"},"a":{"t":"sin 30 degrees","l":"Z"},"pg":818},
-{"i":99910,"s":"math","f":"SA","qt":"bonus","n":119,"q":"What is the probability of rolling a 1 on 3 die rolls?","a":{"t":"1/216"},"pg":818},
+{"i":99910,"s":"math","f":"SA","qt":"bonus","n":119,"q":"What is the probability of rolling a 1 on 3 die rolls?","a":{"t":"1/216","ac":["(1/6)^3"]},"pg":818},
 {"i":99911,"s":"math","f":"SA","qt":"tossup","n":121,"q":"Given a rectangular box with side lengths of 5, 5, and 5, what is the surface area of the box?","a":{"t":"150 units squared","ac":["150"]},"pg":861},
 {"i":99912,"s":"math","f":"SA","qt":"tossup","n":122,"q":"What is the value of x when 2x + 3 = 3x –4?","a":{"t":"7"},"pg":770}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
@@ -1917,11 +1916,11 @@
 {"i":99914,"s":"math","f":"MC","qt":"tossup","n":123,"q":"How many irrational numbers are there between 1 and 6?","c":{"W":"3","X":"7","Y":"10","Z":"infinitely many"},"a":{"t":"infinitely many","l":"Z"},"pg":881}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":99779,"s":"math","f":"SA","qt":"tossup","n":124,"q":"What is the tangent of (27(pi)/4)","a":{"t":"-1"},"pg":872},
-{"i":99780,"s":"math","f":"SA","qt":"bonus","n":124,"q":"With a 5 percent compound interest rate, how long, to the nearest year, will it take a sum of money to double?","a":{"t":"14 years"},"pg":872},
-{"i":99781,"s":"math","f":"SA","qt":"tossup","n":125,"q":"What is the probability of, in no particular order, flipping exactly 2 heads and 2 tails when flipping 4 coins?","a":{"t":"3/8","ac":["375","37.5%"]},"pg":859},
-{"i":99782,"s":"math","f":"SA","qt":"bonus","n":125,"q":"Given a circle centered at 1,2 what is the slope of a tangent line which passes through the point (3,3)","a":{"t":"-2"},"pg":859},
+{"i":99780,"s":"math","f":"SA","qt":"bonus","n":124,"q":"With a 5 percent compound interest rate, how long, to the nearest year, will it take a sum of money to double?","a":{"t":"14 years","ac":["14 yrs"]},"pg":872},
+{"i":99781,"s":"math","f":"SA","qt":"tossup","n":125,"q":"What is the probability of, in no particular order, flipping exactly 2 heads and 2 tails when flipping 4 coins?","a":{"t":"3/8","ac":["37.5%"]},"pg":859},
+{"i":99782,"s":"math","f":"SA","qt":"bonus","n":125,"q":"Given a circle centered at 1,2 what is the slope of the tangent line at the point (3,3) on the circle","a":{"t":"-2"},"pg":859},
 {"i":99783,"s":"math","f":"MC","qt":"tossup","n":126,"q":"What is the derivative of the curve y = x^3 at the origin?","c":{"W":"0","X":"3","Y":"2","Z":"3/2"},"a":{"t":"0","l":"W"},"pg":711},
-{"i":99784,"s":"math","f":"SA","qt":"bonus","n":126,"q":"Find dy/dx of y = sin^2 x","a":{"t":"2 (sin x) (cos x)"},"pg":711}]},
+{"i":99784,"s":"math","f":"SA","qt":"bonus","n":126,"q":"Find dy/dx of y = sin^2 x","a":{"t":"2 sin x cos x"},"pg":711}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
 {"i":99916,"s":"math","f":"MC","qt":"tossup","n":127,"q":"For the function f(x) = (x^2)/(x), what is the limit as x approaches 0?","c":{"W":"0","X":"1","Y":"infinity","Z":"There exist no limit"},"a":{"t":"0","l":"W"},"pg":863},
 {"i":99917,"s":"math","f":"SA","qt":"bonus","n":127,"q":"What is the line called that connects two points of a function, generally associated with average rate of change?","a":{"t":"Secant line"},"pg":863},
@@ -1937,10 +1936,10 @@
 {"i":99789,"s":"math","f":"MC","qt":"bonus","n":132,"q":"Which of the following is a primitive Pythagorean triple?","c":{"W":"9, 12, 15","X":"10, 24, 26","Y":"3, 4, 5","Z":"16, 30, 34"},"a":{"t":"3, 4, 5","l":"Y"},"pg":847},
 {"i":99790,"s":"math","f":"MC","qt":"tossup","n":133,"q":"Which of the following are prime factors of the number 5304?","c":{"W":"19","X":"7","Y":"5","Z":"13"},"a":{"t":"13","l":"Z"},"pg":845},
 {"i":99791,"s":"math","f":"SA","qt":"bonus","n":133,"q":"What integer satisfies the equation y = x^3 -1 when y = 0?","a":{"t":"x = 1"},"pg":845},
-{"i":99792,"s":"math","f":"SA","qt":"tossup","n":134,"q":"On which point does y = 10x + 8 and y = x + 5 intersect?","a":{"t":"( -1 / 3, 14 / 3 )"},"pg":734},
+{"i":99792,"s":"math","f":"SA","qt":"tossup","n":134,"q":"On which point does y = 10x + 8 and y = x + 5 intersect?","a":{"t":"( -1 / 3, 14 / 3 )","ac":["x=-1/3, y=14/3"]},"pg":734},
 {"i":99793,"s":"math","f":"SA","qt":"bonus","n":134,"q":"How many distinct roots does the cubic equation y = x^3 -4x^2 + 4x have?","a":{"t":"2","ac":["TWO","2 ROOTS","IT HAS 2 ROOTS"]},"pg":734},
-{"i":99794,"s":"math","f":"SA","qt":"tossup","n":135,"q":"What is the volume of a sphere if the radius is 7 inches? (use 22 / 7 for pi) You may either use fractions or decimals rounded to the nearest hundredth as your answer.","a":{"t":"4312/3 CUBIC INCHES","ac":["1437.33 CUBIC INCHES"]},"pg":861},
-{"i":99795,"s":"math","f":"SA","qt":"bonus","n":135,"q":"Find the surface area of a rectangular prism if the length is 2 inches, the width is 3 inches, and the height is 2 inches.","a":{"t":"32 square inches"},"pg":863}]},
+{"i":99794,"s":"math","f":"SA","qt":"tossup","n":135,"q":"What is the volume of a sphere if the radius is 7 inches? (use 22 / 7 for pi) You may either use fractions or decimals rounded to the nearest hundredth as your answer.","a":{"t":"4312/3 CUBIC INCHES","ac":["1437.33 CUBIC INCHES","4312/3"]},"pg":861},
+{"i":99795,"s":"math","f":"SA","qt":"bonus","n":135,"q":"Find the surface area of a rectangular prism if the length is 2 inches, the width is 3 inches, and the height is 2 inches.","a":{"t":"32 square inches","ac":["32 in^2"]},"pg":863}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
 {"i":99922,"s":"math","f":"MC","qt":"tossup","n":136,"q":"A card is randomly drawn from a 52 card deck, what is the probability that the card is either a spade or a 4?","c":{"W":"4/13","X":"7/52","Y":"17/52","Z":"2/13"},"a":{"t":"4/13","l":"W"},"pg":916},
 {"i":99923,"s":"math","f":"SA","qt":"bonus","n":136,"q":"What is the value of (10! / 3!) x 0!","a":{"t":"604,800"},"pg":916},
@@ -1951,12 +1950,12 @@
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":99796,"s":"math","f":"SA","qt":"tossup","n":139,"q":"What is the quadratic formula?","a":{"t":"x = (-b +/- √(b^2 -4ac))/2a"},"pg":680}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
-{"i":99928,"s":"math","f":"SA","qt":"tossup","n":140,"q":"A 1081 degree angle will lie in which quadrant in the Cartesian coordinate system?","a":{"t":"Quadrant 1","ac":["1","first"]},"pg":882},
+{"i":99928,"s":"math","f":"SA","qt":"tossup","n":140,"q":"A 1081 degree angle will lie in which quadrant in the Cartesian coordinate system?","a":{"t":"Quadrant 1","ac":["1","first","I"]},"pg":882},
 {"i":99929,"s":"math","f":"SA","qt":"bonus","n":140,"q":"Multiply 3x^2 –4xy + y^2 by -3xy^2","a":{"t":"–9x^3 y^2 + 12x^2 y^3 –3xy^4"},"pg":882}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":99798,"s":"math","f":"MC","qt":"tossup","n":141,"q":"If an arc of 60° on circle 1 has the same length as an arc of 45° on circle 2, what is the ratio of the area of circle 1 to the area of circle 2?","c":{"W":"9:16","X":"9:15","Y":"4:3","Z":"2:5"},"a":{"t":"9:16","l":"W"},"pg":857},
-{"i":99801,"s":"math","f":"SA","qt":"bonus","n":142,"q":"Find the zeros of the function: 0 = x^4 -81","a":{"t":"3i, -3i, 3, -3"},"pg":850},
-{"i":99802,"s":"math","f":"SA","qt":"tossup","n":143,"q":"A square is inscribed within a circle with a radius of 2.5 cm. To the nearest tenths place what is the area of the square?","a":{"t":"12.5 cm^2"},"pg":873}]},
+{"i":99801,"s":"math","f":"SA","qt":"bonus","n":142,"q":"Find the zeros of the function: 0 = x^4 -81","a":{"t":"3i, -3i, 3, -3","ac":["+-3, +-3i"]},"pg":850},
+{"i":99802,"s":"math","f":"SA","qt":"tossup","n":143,"q":"A square is inscribed within a circle with a radius of 2.5 cm. To the nearest tenths place what is the area of the square?","a":{"t":"12.5 cm^2","ac":["12.5 square centimeters"]},"pg":873}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
 {"i":99930,"s":"math","f":"MC","qt":"tossup","n":144,"q":"How many roots does the equation x^4 + 3x^3 + 2x^2 + 9x + 14 = 0 have?","c":{"W":"1","X":"2","Y":"3","Z":"4"},"a":{"t":"4","l":"Z"},"pg":885},
 {"i":99931,"s":"math","f":"SA","qt":"bonus","n":144,"q":"What is the limit of (1-1/n) as n goes to infinity?","a":{"t":"1"},"pg":885}]},
@@ -1977,7 +1976,7 @@
 {"i":99809,"s":"math","f":"MC","qt":"tossup","n":151,"q":"Which of the following the derivative with the highest degree?","c":{"W":"X^2 (x squared)","X":"20","Y":"104","Z":"3x"},"a":{"t":"X^2 (x squared)","l":"W"},"pg":875},
 {"i":99810,"s":"math","f":"SA","qt":"bonus","n":151,"q":"Find y' = dy/dx for x^3 + y^3 = 4.","a":{"t":"-x^2/y^2 (negative x squared over y squared)"},"pg":875}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
-{"i":99937,"s":"math","f":"SA","qt":"tossup","n":152,"q":"In interval notation, find the domain of 1/√(x^2+5x+4)>=0 (1 over the square root of x^+5x+4 is greater than or equal to 0.)","a":{"t":"(-infinite,-4) U (-1, infinite)"},"pg":889},
+{"i":99937,"s":"math","f":"SA","qt":"tossup","n":152,"q":"In interval notation, find the domain of 1/√(x^2+5x+4)>=0 (1 over the square root of x^+5x+4 is greater than or equal to 0.)","a":{"t":"(-infinite,-4) U (-1, infinite)","ac":["(-inf,-4) U (-1,inf)"]},"pg":889},
 {"i":99938,"s":"math","f":"SA","qt":"bonus","n":152,"q":"If x^2+7x-5=0, find (root 1 + root 2)^2","a":{"t":"49"},"pg":889},
 {"i":99939,"s":"math","f":"SA","qt":"tossup","n":153,"q":"Compute the number of diagonals in a convex 30-sided polygon.","a":{"t":"405"},"pg":909},
 {"i":99940,"s":"math","f":"SA","qt":"bonus","n":153,"q":"Find the number of way 30 people can shake hands if each person shakes hands with everyone else, excluding themeself.","a":{"t":"435"},"pg":909},
@@ -2001,7 +2000,7 @@
 {"i":99955,"s":"math","f":"SA","qt":"tossup","n":162,"q":"What was the first name of the person who discovered the Fibonacci Sequence?","a":{"t":"Leonardo"},"pg":965}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":99813,"s":"math","f":"MC","qt":"bonus","n":163,"q":"The sum of the squares of reciprocals of all positive integers equals which of the following?","c":{"W":"pi^1/2","X":"pi/3","Y":"pi^2/6","Z":"pi^3/12"},"a":{"t":"pi^2/6","l":"Y"},"pg":855},
-{"i":99814,"s":"math","f":"MC","qt":"tossup","n":164,"q":"Which of the following is an accurate representation of the inverse of f(x) = x^3 -5?","c":{"W":"x^3 -5","X":"(x -5)^3","Y":"(x -5)^(1/3)","Z":"1/(x-5)^3"},"a":{"t":"(x -5)^(1/3)","l":"Y"},"pg":860},
+{"i":99814,"s":"math","f":"MC","qt":"tossup","n":164,"q":"Which of the following is an accurate representation of the inverse of f(x) = x^3 + 5?","c":{"W":"x^3 -5","X":"(x -5)^3","Y":"(x -5)^(1/3)","Z":"1/(x-5)^3"},"a":{"t":"(x -5)^(1/3)","l":"Y"},"pg":860},
 {"i":99815,"s":"math","f":"SA","qt":"bonus","n":164,"q":"The three sides of a triangle are 5cm, 6cm, and 8cm. What is the cosine of the smallest angle in reduced fractional form?","a":{"t":"25/32"},"pg":860},
 {"i":99816,"s":"math","f":"SA","qt":"tossup","n":165,"q":"Giving your answer as up, down, left, or right, the graph of the equation x = 5y -8y^2 -1 opens in which direction","a":{"t":"left"},"pg":732},
 {"i":99817,"s":"math","f":"SA","qt":"bonus","n":165,"q":"If chord AB is 8 units from the center of a circle O with a radius of 17, what is the length of chord AB?","a":{"t":"30"},"pg":732},
@@ -2011,14 +2010,14 @@
 {"i":99957,"s":"math","f":"SA","qt":"tossup","n":167,"q":"What is the sum of the coefficients of (x + 1) to the 6th power?","a":{"t":"64"},"pg":899},
 {"i":99958,"s":"math","f":"SA","qt":"bonus","n":167,"q":"What is the height of a triangle with an area of 64 and a base of 5?","a":{"t":"25.6"},"pg":899},
 {"i":99959,"s":"math","f":"SA","qt":"tossup","n":168,"q":"If 3x -y = 12, what is the value of 8^x/2^y?","a":{"t":"2^12","ac":["4096"]},"pg":950},
-{"i":99960,"s":"math","f":"SA","qt":"bonus","n":168,"q":"What is the argument of 2 + 2i?","a":{"t":"45"},"pg":950},
+{"i":99960,"s":"math","f":"SA","qt":"bonus","n":168,"q":"What is the argument of 2 + 2i?","a":{"t":"45","ac":["45 degrees"]},"pg":950},
 {"i":99961,"s":"math","f":"SA","qt":"tossup","n":169,"q":"How many x intercepts in y = x^2 + 1?","a":{"t":"0"},"pg":814},
 {"i":99962,"s":"math","f":"SA","qt":"bonus","n":169,"q":"How many degrees are in pi/3 radians?","a":{"t":"60"},"pg":814}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":99963,"s":"math","f":"SA","qt":"tossup","n":170,"q":"What is the volume of a sphere?","a":{"t":"4/3 pi r^3"},"pg":747}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
 {"i":99964,"s":"math","f":"SA","qt":"bonus","n":170,"q":"What is the sum of the 7th row of Pascal's triangle?","a":{"t":"128"},"pg":787},
-{"i":99965,"s":"math","f":"SA","qt":"tossup","n":171,"q":"What is the center of a circle with the equation X^2 + Y^2 =69?","a":{"t":"(0,0)"},"pg":777},
+{"i":99965,"s":"math","f":"SA","qt":"tossup","n":171,"q":"What is the center of a circle with the equation X^2 + Y^2 =69?","a":{"t":"(0,0)","ac":["origin"]},"pg":777},
 {"i":99966,"s":"math","f":"SA","qt":"bonus","n":171,"q":"What is the area of an ellipse with axis lengths of 5 and 3, in terms of pi?","a":{"t":"15 pi"},"pg":777},
 {"i":99967,"s":"math","f":"SA","qt":"tossup","n":172,"q":"The figure represented by the equation [x^2/36] + [y^2/16] =1 is centered about what x-y coordinate point?","a":{"t":"(0,0)"},"pg":778},
 {"i":99968,"s":"math","f":"SA","qt":"bonus","n":172,"q":"In a right triangle, sin(A) is ⅗, what is tan(A)?","a":{"t":"3/4"},"pg":778},
@@ -2036,15 +2035,15 @@
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":99820,"s":"math","f":"SA","qt":"tossup","n":179,"q":"Find the first derivative of 10x^3 + 3x^2 + 3 in the simplest form.","a":{"t":"30x^2 + 6x"},"pg":713},
 {"i":99821,"s":"math","f":"SA","qt":"bonus","n":179,"q":"How many points of inflection does the graph x^3 + 5 have?","a":{"t":"1"},"pg":713},
-{"i":99822,"s":"math","f":"SA","qt":"tossup","n":180,"q":"Find the integral of 2x^3 + 2 with respect to x in simplest terms.","a":{"t":"(x^4)/2 + 2x"},"pg":717},
+{"i":99822,"s":"math","f":"SA","qt":"tossup","n":180,"q":"Find the integral of 2x^3 + 2 with respect to x in simplest terms.","a":{"t":"(x^4)/2 + 2x","ac":["(1/2)x^4 + 2x"]},"pg":717},
 {"i":99823,"s":"math","f":"MC","qt":"bonus","n":180,"q":"Which of the following is a conic section?","c":{"W":"Cylinder","X":"Triangle","Y":"Hyperbola","Z":"Asymptote"},"a":{"t":"Hyperbola","l":"Y"},"pg":717},
 {"i":99824,"s":"math","f":"MC","qt":"tossup","n":181,"q":"Solve the following equation for x: x^2 –20x + 19 = 0","c":{"W":"9, 10","X":"10 and 9","Y":"21 and 19","Z":"19 and 1"},"a":{"t":"19 and 1","l":"Z"},"pg":676}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
 {"i":99981,"s":"math","f":"SA","qt":"tossup","n":182,"q":"What is the sum of the roots of the polynomial f(x)= 3x^2-5x+5?","a":{"t":"5/3"},"pg":857},
-{"i":99982,"s":"math","f":"SA","qt":"bonus","n":182,"q":"Completely factor 2x^4-16x^2+32","a":{"t":"2(x+2)(x+2)(x-2)(x-2)"},"pg":857}]},
+{"i":99982,"s":"math","f":"SA","qt":"bonus","n":182,"q":"Completely factor 2x^4-16x^2+32","a":{"t":"2(x+2)(x+2)(x-2)(x-2)","ac":["2(x-2)^2(x+2)^2"]},"pg":857}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":99826,"s":"math","f":"SA","qt":"tossup","n":183,"q":"Subtract the following complex numbers, giving your answer in standard form: (11 –4i) – (–3 + 3i)","a":{"t":"14 − 7i"},"pg":681},
-{"i":99827,"s":"math","f":"SA","qt":"bonus","n":183,"q":"Solve the following inequality for x, giving your answer in fractional form, 1/3x + 2/3 is less than 5/6x -2.","a":{"t":"x is greater than 16/3"},"pg":682},
+{"i":99827,"s":"math","f":"SA","qt":"bonus","n":183,"q":"Solve the following inequality for x, giving your answer in fractional form, 1/3x + 2/3 is less than 5/6x -2.","a":{"t":"x is greater than 16/3","ac":["x>16/3"]},"pg":682},
 {"i":99831,"s":"math","f":"SA","qt":"bonus","n":185,"q":"Giving your answer as an ordered pair, find the solution of the system of the following 2 equations: 2x + 3y = 8, and 3x –2y = –1","a":{"t":"(1,2)"},"pg":684},
 {"i":99832,"s":"math","f":"MC","qt":"tossup","n":186,"q":"Find the points of intersection of the following curves: y = √(x^2 - x + 29) y = x + 2","c":{"W":"(5,7)","X":"(√2 -1, √2 + 1)","Y":"(√29 -1, √29 + 1)","Z":"(2,4)"},"a":{"t":"(5,7)","l":"W"},"pg":725},
 {"i":99833,"s":"math","f":"MC","qt":"bonus","n":186,"q":"Which of the following expressions is not divisible by 9","c":{"W":"5^3 + 7^3","X":"4^5 + 2^5","Y":"10^3 -7^3","Z":"9^7 -6^7"},"a":{"t":"4^5 + 2^5","l":"X"},"pg":727},
@@ -2059,14 +2058,14 @@
 {"i":99986,"s":"math","f":"SA","qt":"bonus","n":190,"q":"What is the remainder when 7^420 is divided by 3?","a":{"t":"1"},"pg":897},
 {"i":99987,"s":"math","f":"SA","qt":"tossup","n":191,"q":"What is the magnitude of the quantity (i + 1)^10?","a":{"t":"32"},"pg":883},
 {"i":99988,"s":"math","f":"SA","qt":"bonus","n":191,"q":"If the sum of the interior angles of a polygon is 18 thousand degrees, how many sides does it have?","a":{"t":"102"},"pg":883},
-{"i":99989,"s":"math","f":"SA","qt":"tossup","n":192,"q":"Alice flips a coin until it lands up heads. To the nearest tenth, what is the expected number of flips she will make?","a":{"t":"2"},"pg":923},
+{"i":99989,"s":"math","f":"SA","qt":"tossup","n":192,"q":"Alice flips a coin until it lands up heads. To the nearest tenth, what is the expected number of flips she will make?","a":{"t":"2","ac":["2.0"]},"pg":923},
 {"i":99990,"s":"math","f":"MC","qt":"bonus","n":192,"q":"What is the name of the curve traced by a fixed point on a circle that is rolling around fixed circle of the same radius? It also appears in the Mandelbrot set.","c":{"W":"cardioid","X":"nephroid","Y":"cycloid","Z":"hyperellipse"},"a":{"t":"cardioid","l":"W"},"pg":923},
 {"i":99991,"s":"math","f":"SA","qt":"tossup","n":193,"q":"What is the area of the ellipse given by the formula x^2 + 1/4 quantity y^2 = 1?","a":{"t":"2pi"},"pg":874},
 {"i":99992,"s":"math","f":"SA","qt":"bonus","n":193,"q":"How many faces does the dual polyhedron of the octahedron have?","a":{"t":"6"},"pg":874},
 {"i":99993,"s":"math","f":"SA","qt":"tossup","n":194,"q":"How many zeros are at the end of the number 25 factorial?","a":{"t":"6"},"pg":933},
 {"i":99994,"s":"math","f":"SA","qt":"bonus","n":194,"q":"What is the largest amount of money one can have, in cents, without being able to make change for a dollar? Half dollars don't count.","a":{"t":"119"},"pg":933}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
-{"i":99838,"s":"math","f":"SA","qt":"tossup","n":196,"q":"If the capstone is taken off the Great Pyramid of Giza, then it is no longer a pyramid but a what?","a":{"t":"A frustum"},"pg":708},
+{"i":99838,"s":"math","f":"SA","qt":"tossup","n":196,"q":"If the capstone is taken off the Great Pyramid of Giza, then it is no longer a pyramid but a what?","a":{"t":"A frustum","ac":["a frustum of a pyramid"]},"pg":708},
 {"i":99839,"s":"math","f":"MC","qt":"tossup","n":197,"q":"Which of the following is a triangular number?","c":{"W":"2","X":"6","Y":"9","Z":"11"},"a":{"t":"6","l":"X"},"pg":707},
 {"i":99840,"s":"math","f":"SA","qt":"bonus","n":197,"q":"What is the greatest common factor of 456 and 460?","a":{"t":"4"},"pg":707},
 {"i":99841,"s":"math","f":"SA","qt":"tossup","n":198,"q":"What is the smallest even triangular number?","a":{"t":"6"},"pg":699},
@@ -2074,7 +2073,7 @@
 {"i":99843,"s":"math","f":"MC","qt":"tossup","n":199,"q":"If 8 moles dig 8 holes in 8 years, how many holes can 4 moles dig in 1461 days?","c":{"W":"1","X":"2","Y":"4","Z":"8"},"a":{"t":"2","l":"X"},"pg":848},
 {"i":99844,"s":"math","f":"SA","qt":"bonus","n":199,"q":"If 9 moles dig 24 holes in 10 days, how many holes can 3 moles dig in 5 days?","a":{"t":"4"},"pg":848},
 {"i":99845,"s":"math","f":"SA","qt":"tossup","n":200,"q":"What is the name of the principle that states that 5 avocados cannot be placed in 4 holes without 2 of them being placed in the same one?","a":{"t":"Pigeonhole Principle"},"pg":712},
-{"i":99846,"s":"math","f":"SA","qt":"bonus","n":200,"q":"In triangle ABC with integer side lengths, AB = 7, BC = 14, and AC < 9. Find AC.","a":{"t":"8 (Triangle Inequality)"},"pg":712},
+{"i":99846,"s":"math","f":"SA","qt":"bonus","n":200,"q":"In triangle ABC with integer side lengths, AB = 7, BC = 14, and AC < 9. Find AC.","a":{"t":"8"},"pg":712},
 {"i":99847,"s":"math","f":"MC","qt":"tossup","n":201,"q":"What is the square root of 2 (to the nearest tenths)?","c":{"W":"1.7","X":"1.5","Y":"1.3","Z":"1.4"},"a":{"t":"1.4","l":"Z"},"pg":678},
 {"i":99848,"s":"math","f":"SA","qt":"bonus","n":201,"q":"What is the equation of a circle with circumference 6pi that is positioned 3 points above the x axis and 4 points before the y axis?","a":{"t":"(x+4)^2 + (y-3)^2 = 9"},"pg":678},
 {"i":99849,"s":"math","f":"MC","qt":"tossup","n":202,"q":"What is asymptote of the function: f(x) = 1/x?","c":{"W":"y = 0","X":"x = 0","Y":"x = 0, y = 1","Z":"x= 0, y = 0"},"a":{"t":"x= 0, y = 0","l":"Z"},"pg":700},
@@ -2106,7 +2105,7 @@
 {"i":100014,"s":"math","f":"SA","qt":"tossup","n":215,"q":"What is the most descriptive name for a quadrilateral whose sides are all congruent to one another?","a":{"t":"Rhombus"},"pg":791},
 {"i":100015,"s":"math","f":"SA","qt":"bonus","n":215,"q":"Given a cyclic quadrilateral whose sides are 5 units long and one of its diagonals is 5√2 units long, find the other diagonal.","a":{"t":"5√2"},"pg":791},
 {"i":100016,"s":"math","f":"SA","qt":"tossup","n":216,"q":"If (x-1)(x+1)=15, find x^2.","a":{"t":"16"},"pg":747},
-{"i":100017,"s":"math","f":"SA","qt":"bonus","n":216,"q":"Find all the roots of the cubic: x^3-25x","a":{"t":"-5, 0, and 5","ac":["in any order"]},"pg":747},
+{"i":100017,"s":"math","f":"SA","qt":"bonus","n":216,"q":"Find all the roots of the cubic: x^3-25x","a":{"t":"-5, 0, and 5","ac":["in any order","0, +-5"]},"pg":747},
 {"i":100018,"s":"math","f":"SA","qt":"tossup","n":217,"q":"How many distinct arrangements of the letters in SCIENCE are there?","a":{"t":"1260"},"pg":823},
 {"i":100019,"s":"math","f":"SA","qt":"bonus","n":217,"q":"How many diagonals are in a regular decagon?","a":{"t":"35"},"pg":823},
 {"i":100020,"s":"math","f":"SA","qt":"tossup","n":218,"q":"If f(x) = 5 what is f'(x)?","a":{"t":"0"},"pg":851},
@@ -2132,7 +2131,7 @@
 {"i":100029,"s":"math","f":"MC","qt":"tossup","n":227,"q":"Which of the following graphs passes through quadrant 1 and 2?","c":{"W":"x = 5","X":"x=5y","Y":"x^2 = y","Z":"y= -x(x-3)^2"},"a":{"t":"x^2 = y","l":"Y"},"pg":790},
 {"i":100030,"s":"math","f":"SA","qt":"bonus","n":227,"q":"What is the second term in the binomial expansion of (a + b)^5?","a":{"t":"5a^4b"},"pg":790}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
-{"i":99858,"s":"math","f":"SA","qt":"tossup","n":228,"q":"What is the 451st derived function of y = e^x?","a":{"t":"y = e^x","rj":["e^x"]},"pg":743}]},
+{"i":99858,"s":"math","f":"SA","qt":"tossup","n":228,"q":"What is the 451st derived function of y = e^x?","a":{"t":"y = e^x","ac":["e^x"],"rj":["e^x"]},"pg":743}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
 {"i":99956,"s":"energy","f":"SA","qt":"bonus","n":162,"q":"What is the full name of the man who invented the Power of a Point?","a":{"t":"Jacob Steiner"},"pg":965}]},
 {"rl":"Physics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[

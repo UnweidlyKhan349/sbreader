@@ -572,7 +572,11 @@
   // bare number isn't the whole answer.
   const SIGN_WORDS = new Set(['LESS', 'BELOW', 'DECREASE', 'DECREASES', 'DECREASED', 'LOSS', 'LOST', 'LOSE', 'LOSES',
     'DROP', 'DROPS', 'DROPPED', 'LOWER', 'FALL', 'FALLS', 'NEGATIVE', 'MINUS', 'DOWN', 'UNDER', 'DEFICIT', 'REDUCTION']);
-  const MATH_WORDS = new Set(['SQRT', 'CBRT', 'PI', 'OVER', 'PLUS', 'MINUS', 'DIVIDED', 'I']);
+  // A function of x after the number ("2 SIN X COS X", "3 LN X") is more
+  // math, so a bare "2" is not the answer. SEC counts only with an argument
+  // after it, since "5 SEC" is five seconds.
+  const MATH_WORDS = new Set(['SQRT', 'CBRT', 'PI', 'OVER', 'PLUS', 'MINUS', 'DIVIDED', 'I',
+    'SIN', 'COS', 'TAN', 'COT', 'CSC', 'LOG', 'LN', 'ARCSIN', 'ARCCOS', 'ARCTAN', 'SINH', 'COSH', 'TANH']);
   // A magnitude ("15 MILLION YEARS"), a second quantity ("1 CM X 1 CM",
   // "2n AND 4s") or letters stuck to the number ("2k^2", "4C9", "2N") are
   // part of the answer, not its unit.
@@ -596,6 +600,7 @@
       .replace(/\^\s*\(?\s*[+\-−–]?\d+\s*\)?|[²³]/g, '').replace(/\([^)]*\)\s*$/, '');
     if (/\d/.test(after)) return false;
     if (!/^[A-Z][A-Z0-9'./^*\-]*$/.test(tail[0]) || MATH_WORDS.has(tail[0]) || NOT_A_UNIT_TAIL.test(tail[0])) return false;
+    if (tail[0] === 'SEC' && tail.length > 1 && /^(?:X|THETA|Θ|T)$/.test(tail[1])) return false;
     // "1000 TIMES" or "4 TIMES AS FAST" is an answer; "24 TIMES THE
     // PERMITTIVITY ..." or "2 TIMES 10 TO THE 8TH" is more math
     if (tail[0] === 'TIMES' && tail.length > 1 && (/^\d|^\.\d/.test(tail[1]) || ['THE', 'SQUARE', 'CUBE', 'PI', 'SQRT', 'A', 'AN'].includes(tail[1]))) return false;

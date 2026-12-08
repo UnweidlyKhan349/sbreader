@@ -23900,3 +23900,710 @@
 109342|q|["19 mete","19 meters"]
 109386|rm|the benthic zone is lit in shallow water too, so the keyed two zones are not the only answer
 105579|rm|
+111494|a|NUCLEAR FUSION
+111506|a|METHANE
+111608|rm|225 million years ago falls in the Triassic, not the Permian, and the key is misspelled; the question names no single era
+111720|q|["Thbais vein","This vein"]
+111771|a|MILANKOVITCH HYPOTHESIS
+111782|a|MARCH
+111912|q|["emerald, s of what mineral","emerald, a form of what mineral"]
+112710|q|["Hedley cell","Hadley cell"]
+112978|rm|maria are younger than the late heavy bombardment, so the key contradicts the question
+111472|ac|stratigraphic correlation
+111477|ac|rain shadow
+111482|ac|f-5
+111494|ac|fusion
+111494|ac|hydrogen fusion
+111548|ac|warm ocean water
+111548|ac|warm water
+111567|ac|anthracite coal
+111617|ac|jokulhlaup
+111662|ac|gene shoemaker
+111689|ac|wien's displacement law
+111713|ac|be-10
+111730|ac|solar nebular theory
+111730|ac|nebular hypothesis
+111747|ac|s0 galaxy
+111747|ac|lenticular
+111748|ac|e6
+111771|ac|milankovitch theory
+111771|ac|milankovitch
+111791|ac|intraplate earthquake
+111791|ac|intraplate earthquakes
+111830|ac|kona storm
+111830|ac|kona low
+111852|ac|ntu and jtu
+111852|ac|nephelometric and jackson turbidity units
+111868|ac|silica tetrahedron
+111881|ac|3:2
+111881|ac|3/2
+111896|ac|glacial tillite
+111942|ac|sirius a
+111942|ac|the dog star
+111956|ac|iron-nickel alloy
+112026|ac|s andromedae
+112072|ac|reflector
+112072|ac|reflector telescope
+112081|ac|shepherd moons
+112081|ac|shepherd moon
+112106|ac|summer triangle asterism
+112162|ac|effluent streams
+112164|ac|strata and permafrost
+112164|ac|strata, permafrost
+112168|ac|h0
+112169|ac|tephra
+112169|ac|pyroclastic material
+112169|ac|pyroclasts
+112172|ac|valles marineris canyon
+112185|ac|london smog
+112185|ac|sulfurous smog
+112185|ac|industrial smog
+112308|ac|pop ii
+112393|ac|glacier mill
+112523|ac|goldich weathering series
+112523|ac|goldich series
+112523|ac|goldich stability series
+112531|ac|widmanstatten structure
+112531|ac|widmanstatten
+112556|ac|ductile flow
+112556|ac|plastic deformation
+112556|ac|plastic flow
+112568|ac|beach replenishment
+112591|ac|bolometric magnitude
+112592|ac|pioneer 10 anomaly
+112600|ac|o a g k
+112600|ac|o, a, g, k
+112608|ac|core helium flash
+112618|ac|bowen's series
+112625|ac|artesian well
+112625|ac|artesian flow
+112627|ac|glacial lake missoula
+112671|ac|cosmic dark ages
+112681|ac|slack tide
+112700|ac|nebular hypothesis
+112700|ac|solar nebular theory
+112700|ac|nebular theory
+112715|ac|classical nova
+112721|ac|snowball earth theory
+112736|ac|lsst
+112758|ac|tov limit
+112758|ac|oppenheimer-volkoff limit
+112834|ac|jupiter's gravity
+112847|ac|fiord
+112870|ac|saros period
+112943|ac|arkosic sandstone
+112944|ac|law of original horizontality
+112966|ac|permian extinction
+112966|ac|end-permian extinction
+113002|ac|conditionally unstable
+113003|ac|astronomical forcing
+113003|ac|milankovitch forcing
+113013|ac|huge-lqg
+113013|ac|huge lqg
+113049|ac|post-glacial rebound
+113049|ac|glacial isostatic adjustment
+113049|ac|isostatic uplift
+113074|a|2 1 4 3
+113289|q|["diameter is 12?","diameter is 12 inches?"]
+113871|rm|garbled question and a key that does not answer it
+113902|a|Y
+113061|ac|subtropical high-pressure belt
+113061|ac|subtropical ridge
+113144|ac|thunderhead
+113230|ac|panthalassic ocean
+113278|ac|dysphotic zone
+113278|ac|twilight zone
+113278|ac|disphotic
+113298|ac|tharsis rise
+113298|ac|tharsis bulge
+113309|ac|widmanstatten patterns
+113309|ac|widmanstatten structure
+113309|ac|widmanstatten
+113416|ac|composite cone
+113422|ac|composite cones
+113424|ac|volcanic crater
+113458|ac|1.5e8
+113458|ac|1.5 x 10^8
+113458|ac|150 million
+113466|ac|normal, reverse, strike-slip
+113501|ac|primary waves
+113501|ac|pressure waves
+113501|ac|longitudinal waves
+113503|ac|mid-oceanic ridge
+113639|ac|frost wedge
+113639|ac|freeze-thaw weathering
+113659|ac|l
+113659|ac|lifetime of civilizations
+113710|ac|electromagnetic waves
+113855|ac|intrusive and extrusive
+113855|ac|plutonic and volcanic
+113855|ac|intrusive and volcanic
+113862|ac|cvd
+113862|ac|chemical vapour deposition
+113903|ac|coronae
+113932|ac|steady state model
+113956|ac|sodium and aluminium
+113991|ac|hydra the water serpent
+114032|ac|radiocarbon
+114092|ac|m31
+114100|ac|circum-pacific belt
+114112|ac|loess deposits
+114126|ac|schwarzschild radius
+114132|ac|gelifluction
+114151|ac|normal, reverse, strike-slip
+114151|ac|strike-slip, normal, reverse
+114159|ac|dyke
+114160|ac|acasta
+114166|ac|dynamo effect
+114167|ac|convergent plate boundary
+114167|ac|convergent
+114169|ac|palaeontology
+114426|q|["Pluto's only moon","Pluto's largest moon"]
+115304|q|["Ammonium is produced","Ammonia is produced"]
+115228|rm|Clay is negatively charged; none of the choices is a positively charged particle that holds nitrate.
+114186|ac|ENSO
+114186|ac|El Nino Southern Oscillation
+114186|ac|El Nino-Southern Oscillation
+114187|ac|law of superposition
+114189|ac|double refraction
+114191|ac|twinning
+114200|ac|4.6 billion years
+114200|ac|4.6 billion
+114202|ac|gravitation
+114202|ac|gravitational force
+114213|ac|ring systems
+114222|ac|fusion
+114234|ac|AU and light year
+114241|ac|Large and Small Magellanic Clouds
+114256|ac|Ia
+114256|ac|1a
+114260|ac|stratovolcano
+114295|ac|Keck telescopes
+114295|ac|W. M. Keck Observatory
+114303|ac|Pacific plate and Philippine plate
+114307|ac|Ampere's circuital law
+114351|ac|1 trillion suns
+114351|ac|10^12
+114357|ac|rust
+114357|ac|iron(III) oxide
+114357|ac|iron oxide dust
+114371|ac|Alpha Orionis
+114387|ac|Lemaitre
+114392|ac|Proxima
+114392|ac|Alpha Centauri C
+114392|ac|Proxima Cen
+114404|ac|Hertzsprung and Russell
+114404|ac|Ejnar Hertzsprung and Henry Norris Russell
+114418|ac|10300 F
+114420|ac|elliptical
+114420|ac|elliptical orbits
+114422|ac|Apollo XIII
+114427|ac|Saffir-Simpson hurricane wind scale
+114508|ac|Mohs scale
+114584|ac|Galileo Galilei
+114594|ac|M31
+114600|ac|scarps
+114602|ac|columnar jointing
+114603|ac|orogeny
+114606|ac|accretionary prism
+114606|ac|accretionary complex
+114608|ac|continental shelf
+114610|ac|mantle convection
+114610|ac|convection currents
+114614|ac|anvil
+114618|ac|colour
+114623|ac|cubic
+114625|ac|Mohs hardness scale
+114628|ac|silica tetrahedron
+114628|ac|SiO4 tetrahedron
+114639|ac|aphanitic
+114641|ac|volcanic glass
+114705|ac|twice
+114774|ac|Puerto Rico and South Sandwich
+114791|ac|pelagic and neritic
+114999|ac|affluent
+115067|ac|III giant
+115067|ac|luminosity class III giant
+115068|ac|aurora australis
+115068|ac|southern lights
+115073|ac|Scorpio
+115094|ac|dyke
+115095|ac|monadnock
+115101|ac|volcanic mudflow
+115103|ac|perched aquifer
+115104|ac|Koppen climate classification
+115104|ac|Koppen-Geiger
+115227|ac|water clarity
+115227|ac|transparency
+115227|ac|water transparency
+115232|ac|Kepler's second law
+115232|ac|law of equal areas
+115241|ac|1/(4pi)
+115241|ac|1/4pi
+115304|ac|N2 and H2
+115304|ac|nitrogen and hydrogen
+115564|q|["Once their rotation is known","Once their period is known"]
+115785|q|["Once their rotation is known","Once their period is known"]
+115652|q|["is scheduled to return samples to Earth by June 2010","returned samples to Earth in June 2010"]
+116170|q|["roughly 100 in the Mantle","roughly 100 km in the Mantle"]
+115786|rmac|Rishi's Wong
+116613|rmac|SPITZER INFRARED ARRAY CAMERA
+116366|rm|The Sun is in Pisces and Virgo at the equinoxes, so no choice is correct.
+116369|rm|Because of precession the Sun is in Taurus at the June solstice and Sagittarius at the December solstice.
+115333|ac|organic horizon
+115334|ac|H0
+115320|ac|aluminosilicate
+115458|ac|halide mineral
+115482|ac|Mohs scale
+115482|ac|Mohs hardness scale
+115482|ac|Mohs
+115485|ac|lustre
+115488|ac|1 AU
+115488|ac|149.6 million km
+115555|ac|differentiation
+115555|ac|magma differentiation
+115563|ac|upper left, Virgo
+115648|ac|striations
+115648|ac|glacial striae
+115648|ac|striae
+115652|ac|MUSES-C
+115655|ac|planetary nebula
+115696|ac|electron degeneracy pressure
+115697|ac|uncertainty principle and exclusion principle
+115716|ac|occlusion
+115729|ac|age = 1/H
+115731|ac|the universe is flat
+115733|ac|ionized hydrogen
+115733|ac|H+
+115733|ac|HII
+115735|ac|linea
+115764|ac|oceanic climate
+115770|ac|semidiurnal tides
+115861|ac|the sun
+115861|ac|solar energy
+115861|ac|insolation
+115862|ac|BBN
+115862|ac|primordial nucleosynthesis
+115876|ac|groyne
+115912|ac|M
+115912|ac|M-type
+115912|ac|class M star
+115937|ac|soft gamma-ray repeater
+115941|ac|volcanic mudflows
+115950|ac|RH
+116023|ac|gravitational settling
+116023|ac|crystal sinking
+116029|ac|steady state theory
+116032|ac|Messier 101 in Ursa Major
+116141|ac|weather vane
+116141|ac|weathervane
+116143|ac|karst
+116165|ac|Sierra Nevada Batholith
+116167|ac|ablation zone
+116167|ac|zone of ablation
+116171|ac|land bridges
+116171|ac|land bridge hypothesis
+116185|ac|birefringence
+116229|ac|1900 Galveston hurricane
+116229|ac|Great Galveston Hurricane
+116229|ac|Galveston storm of 1900
+116276|ac|temperature and rotation
+116301|ac|coronal gas, intercloud medium, HI clouds, molecular clouds
+116373|ac|CMB
+116373|ac|cosmic microwave background
+116373|ac|cosmic microwave background radiation
+116375|ac|inflation
+116375|ac|cosmic inflation
+116375|ac|inflationary universe
+116376|ac|magma differentiation
+116376|ac|differentiation
+116378|ac|RA and dec
+116380|ac|March equinox
+116380|ac|first point of Aries
+116384|ac|binary star system
+116384|ac|binary systems
+116386|ac|900x
+116396|ac|emergent coastline
+116399|ac|Cambrian, Ordovician, Silurian, Devonian, Mississippian
+116400|ac|lava caves
+116414|ac|Cepheid instability strip
+116471|ac|glacial striae
+116471|ac|striae
+116495|ac|HI clouds
+116495|ac|H I clouds
+116495|ac|neutral hydrogen clouds
+116523|ac|sheepback rock
+116535|ac|asteroid family
+116585|ac|altazimuth mount
+116585|ac|alt-az mount
+116597|ac|neritic province
+116636|ac|orogenesis
+116642|ac|Yucca
+97734|a|7
+97971|rm|Both (1,-1) and (6,7) lie on a line through (5,5) with positive x-intercept and negative y-intercept
+99616|rm|Two different isosceles triangles fit (altitude to the base is 3sqrt(10) or sqrt(10)), so there is no single answer
+99645|a|ALL FOUR QUADRANTS
+99714|q|["unaccountableness","uncountability"]
+99733|a|(mn-p)(mn+p)
+99766|a|4.05 × 10^39
+116733|ac|APW
+116733|ac|polar wander
+116734|ac|basaltic, andesitic, rhyolitic
+116745|ac|1B 2C 3A 4E 5D
+116799|ac|decreasing temperature and adding water vapor
+116813|ac|SCT
+116837|ac|fluidized bed combustion
+116888|ac|glacial horn
+116932|ac|Rodinia, Gondwana, Pangaea
+116969|ac|geopressured
+116969|ac|geopressured geothermal
+116975|ac|Kelvin Helmholtz contraction
+116975|ac|Kelvin-Helmholtz contraction
+117034|ac|foraminifera ooze
+117034|ac|foram ooze
+117052|ac|emission nebula
+117073|ac|nebular theory
+117073|ac|solar nebula theory
+117078|ac|Pleistocene
+117079|ac|iii
+117079|ac|3
+117199|ac|25/4
+117242|ac|all
+117245|ac|CMB
+117245|ac|cosmic microwave background
+117245|ac|cosmic microwave background radiation
+97588|ac|-(x+1)e^(-x) + C
+97588|ac|-e^(-x)(x+1)+C
+97616|ac|primes, integers, and rationals
+97625|ac|3x + ln(y) + ln(z) + 1
+97642|ac|none
+97642|ac|never
+97642|ac|no points
+97696|ac|never
+97696|ac|no time
+97696|ac|none
+97745|ac|0x6DB
+97752|ac|rationals and finite sequences of rationals
+97769|ac|sqrt(24)
+97885|ac|3/sqrt(14)
+97911|ac|19e^-1
+97984|ac|maximum at x=1, minimum at x=3
+97984|ac|x=1 max, x=3 min
+99702|ac|rotation by 90, glide reflection, and reflection
+99706|ac|27root3
+99712|ac|x=3, x=-7
+99716|ac|plus or minus 2
+99733|ac|(mn+p)(mn-p)
+99739|ac|(37x-37)/(x+1)
+99749|ac|L'Hospital's rule
+99756|ac|pi, e, e*i, 2^sqrt(2)
+99762|ac|100 minutes
+99762|ac|5/3 hours
+99772|ac|x=7/3 and x=-1
+99774|ac|-1, 2, sqrt(7), -sqrt(7)
+117241|rj|hadley, ferrel, polar
+99781|rmac|375
+99782|q|["slope of a tangent line which passes through the point (3,3)","slope of the tangent line at the point (3,3) on the circle"]
+99814|q|["f(x) = x^3 -5","f(x) = x^3 + 5"]
+99846|a|8
+100524|q|["How many pounds are in 1 gallon?","How many pounds are in 1 gallon of water?"]
+100879|a|0.00283 km
+101171|q|["protractor and a straightedge","compass and a straightedge"]
+101650|rm|A diameter, a chord and a secant all meet the circle in exactly two points, so several choices fit
+99780|ac|14 yrs
+99792|ac|x=-1/3, y=14/3
+99794|ac|4312/3
+99795|ac|32 in^2
+99801|ac|+-3, +-3i
+99802|ac|12.5 square centimeters
+99822|ac|(1/2)x^4 + 2x
+99827|ac|x>16/3
+99838|ac|a frustum of a pyramid
+99858|ac|e^x
+99861|ac|+-1, +-2
+99880|ac|20/sqrt(3)
+99889|ac|none
+99889|ac|inconsistent
+99899|ac|+-5
+99899|ac|x=5 or x=-5
+99910|ac|(1/6)^3
+99928|ac|I
+99937|ac|(-inf,-4) U (-1,inf)
+99960|ac|45 degrees
+99965|ac|origin
+99982|ac|2(x-2)^2(x+2)^2
+99989|ac|2.0
+100017|ac|0, +-5
+100929|ac|hyperbolic cotangent of x
+100973|ac|minima at (1,2) and (-1,2)
+101332|ac|sin x + x cos x
+101332|ac|sin(x)+xcos(x)
+101464|ac|quadrants 2, 3, and 4
+101475|ac|50%
+101489|ac|x=2, y=3, z=4
+101610|ac|sqrt(24)
+102154|rm|Hyperbolic geometry has infinitely many parallels through the point, and no choice says so.
+102394|rm|An ellipse's circumference has no closed form; the key is only an approximation.
+102705|rm|The function has 15 to 17 x-axis crossings on [0, 8pi] depending on endpoints, never 12.
+102759|q|["If What is","What is"]
+102994|q|["\\*read pipe*\\",""]
+103226|a|ELLIPTIC FUNCTION
+103915|rm|One child is a girl leaves GB, BG, GG so the other is a boy with probability 2/3.
+104326|rm|Not all multiples of 17 are divisible by 34; the question is reversed and no choice is right.
+105261|a|NONEXISTENT
+105383|a|NONEXISTENT
+105272|a|RIEMANN ZETA FUNCTION
+101828|ac|7 true, 3 false, 2 floating
+101832|ac|Z discs
+101832|ac|Z disks
+101896|ac|375 square feet
+101896|ac|375 ft^2
+101904|ac|0x1E
+101904|ac|1E hex
+101916|ac|Monty Hall paradox
+101928|ac|0x42
+101928|ac|42 hex
+101939|ac|negative sine x
+101954|ac|2 e to the 5
+102000|ac|0x16
+102000|ac|16 hex
+102011|ac|0xA2
+102012|ac|8
+102039|ac|30 square cm
+102066|ac|tan^2 theta d theta
+102099|ac|3^8
+102129|ac|base 60
+102319|ac|1, i, -i
+102319|ac|x=1, i, -i
+102346|ac|x sec x + C
+102346|ac|x*sec(x) + C
+102366|ac|7!
+102441|ac|2 square meters
+102461|ac|Cramer
+102475|ac|x ln x - x + C
+102475|ac|x*ln(x) - x + C
+102488|ac|Heron
+102488|ac|Heron's
+102509|ac|(x-2)^2(x^2+5)
+102522|ac|1/sqrt(5)
+102554|ac|local minimum
+102561|ac|.5e^(2x) + 7x + C
+102583|ac|1 through 6
+102584|ac|28/11
+102634|ac|Ptolemy's theorem and Brahmagupta's formula
+102720|ac|two-tailed independent t-test
+102797|ac|eccentricity 2, distance 3, vertical
+102797|ac|2, 3, vertical
+102806|ac|unchanged
+102806|ac|stays the same
+102825|ac|multiplication principle
+102825|ac|rule of product
+102887|ac|30 dollars
+102958|ac|0b11100
+102971|ac|arccos((a^2+b^2-c^2)/(2ab))
+102971|ac|cos^-1((a^2+b^2-c^2)/(2ab))
+102993|ac|independence
+102993|ac|independent events
+103046|ac|Cramer's theorem
+103064|ac|24 square meters
+103075|ac|Bayes' rule
+103084|ac|(2sqrt(2), 45)
+103111|ac|ogive curve
+103126|ac|Bayes' rule
+103134|ac|sqrt(3)/2 + (1/2)i
+103144|ac|(9/2)e^-3
+103144|ac|9e^-3/2
+103181|ac|26 square units
+103200|ac|Gregory-Leibniz
+103208|ac|lemniscate of Bernoulli
+103217|ac|Leibniz test
+104249|ac|50%
+104269|ac|15pi
+104269|ac|15π
+104349|ac|equilateral triangle
+104356|ac|Mobius band
+104365|ac|regular dodecahedron
+104382|ac|.1
+104609|ac|6.022 x 10^25
+104609|ac|6.022e25
+104609|ac|6.022 × 10^25
+105222|ac|four color problem
+105272|ac|Riemann zeta
+105334|ac|Joseph Lagrange
+105350|ac|unique prime factorization theorem
+105384|ac|interquartile range 6
+105418|ac|xlnx - x + c
+101939|rj|sin(x)
+107955|rm|Volume 4/3 pi^3 r^6 gives R = pi^(2/3) r^2, not pi r^3; the question is garbled.
+108043|rm|The line y=0 (and any y=ax(x-4)) passes through both points, so there is no single least-degree answer.
+108048|q|["+(x+5)^2/2","+(y+5)^2/2"]
+106042|ac|d/(10p)
+106056|ac|3x^2+6x+4
+106057|ac|x^4/4 + x^3 + 2x^2 + 3x + C
+106136|ac|4.0625
+106136|ac|65/16
+106157|ac|(-1, ln(2))
+106600|ac|1/36 m/s
+106679|ac|42 m^3
+106704|ac|84 base 12
+106731|ac|x-coordinate
+106802|ac|base 60
+106802|ac|base sixty
+106876|ac|5 to 31 odds
+106910|ac|x root 3 over 2
+106958|ac|tan^-1(x) + C
+107006|ac|2 bars, no dots
+107006|ac|0 dots, 2 bars
+107006|ac|two bars
+107013|ac|isosceles and right
+107013|ac|isosceles, right
+107026|ac|4 dots, 1 bar
+107026|ac|four dots and one bar
+107117|ac|min at -1, max at 1
+107117|ac|minimum at x=-1, maximum at x=1
+107123|ac|1/cos(x) + C
+107129|ac|y = 8(x-4)+16
+107204|ac|Euclid of Alexandria
+107227|ac|-1/(8pi)
+107293|ac|6 dollars
+107327|ac|Bob 4, Joe 8
+107352|ac|division sign is the obelus
+107375|ac|5/12
+107453|ac|none
+107620|ac|4x^3+4x+8
+107660|ac|-ln(cos(2x))/2 + C
+107660|ac|(1/2)ln(sec(2x)) + C
+107672|ac|x=-5
+107673|ac|1
+107673|ac|one time
+107673|ac|at least once
+107677|ac|x=-2, y=0
+107684|ac|piecewise-defined function
+107688|ac|0
+107688|ac|zero
+107688|ac|no solutions
+107689|ac|infinitely many
+107689|ac|infinite number
+107692|ac|oblique
+107692|ac|oblique asymptote
+107695|ac|all
+107696|ac|complex conjugates
+107699|ac|Descartes' rule
+107701|ac|x = pi k
+107701|ac|x=k*pi
+107701|ac|multiples of pi
+107704|ac|1/6
+107710|ac|50%
+107715|ac|x-coordinate
+107717|ac|tiling
+107717|ac|tilings
+107758|ac|12 pi
+107758|ac|12π
+107781|ac|E
+107946|ac|60 units^2
+107957|ac|none
+107957|ac|no real solutions
+108034|ac|Fibonacci numbers
+109568|q|["x<y","x>y"]
+109369|rmac|813.9
+109854|a|100 cis(pi/2) = 100e^(i pi/2)
+110752|rm|A quadratic is neither injective nor surjective on the reals and its second derivative is 171.3
+110796|a|sec(theta)
+111683|a|1672
+111754|a|15.9%
+110943|q|["a n + b n = c n","a^n + b^n = c^n"]
+111638|rm|The process has no stated stopping point, so triangle YZA is undefined
+108423|ac|zeta function
+108571|ac|general relativity
+108642|ac|affine function
+108962|ac|27
+108963|ac|53
+109018|ac|cardioid
+109300|ac|(5,12,13) and (6,8,10)
+109300|ac|first and second
+109486|ac|omega
+109557|ac|true positive rate
+109743|ac|ln(abs(sec x)) + c
+109743|ac|-ln(abs(cos x)) + c
+109792|ac|ln(3)/0.05
+109792|ac|20 ln 3
+110144|ac|144 and 169
+110350|ac|2xe^(-x) - x^2e^(-x)
+110350|ac|xe^(-x)(2-x)
+110351|ac|(2013-x)e^(-x)
+110363|ac|Pythagoras' theorem
+110371|ac|differentiate the volume with respect to the radius
+110688|ac|3sqrt(5)
+110688|ac|sqrt(45)
+110923|ac|Pythagoras' theorem
+110926|ac|9sqrt(3)
+110927|ac|54sqrt(3)
+110936|ac|logarithm
+110936|ac|log
+110938|ac|Bombelli
+110951|ac|derivatives and integrals
+110951|ac|differential and integral calculus
+110952|ac|integral
+110952|ac|definite integral
+110954|ac|continuous on all real numbers
+110973|ac|tan^-1(x)
+110983|ac|16/3
+110983|ac|5 1/3 hours
+111576|ac|3/19
+111649|ac|25%
+112083|a|22
+112649|a|-1, 1
+112203|a|ARCHIMEDES
+112765|rm|The integral of 1/abs(t) diverges at 0 so f is not defined, and f'(2)=1/2 is true, so key X is not the false statement
+112957|rm|Time down a tautochrone is pi*sqrt(a/g), which is pi*sqrt(10)/5 for a=4 and g=10, not pi/5
+113075|rm|Largest values 10, 11, 12, 13 and 14 all satisfy the conditions, so the answer is not unique
+114243|a|±1, ±2, ±3, ±5, ±6, ±10, ±15, ±30, ±1/5, ±2/5, ±3/5, ±6/5
+112860|q|["x-1 is a factor of two, three, four, and twelve","x-1 is a multiple of two, three, four, and twelve"]
+112908|q|["equals six at (2,1)","equals two at (2,1)"]
+112112|ac|(-1,-1,1)
+112112|ac|<-1,-1,1>
+112159|ac|<5,0,6>
+112159|ac|(5,0,6)
+112289|ac|1, -1, -2
+112289|ac|x=1, -1, -2
+112290|ac|2sqrt(30)
+112290|ac|2√30
+112320|ac|88 base 9
+112351|ac|Georg Cantor
+112812|ac|zero vector
+112812|ac|<0,0,0>
+112825|ac|1, 2, 4
+112825|ac|1 2 4
+112871|ac|(ln x)^2/2 + c
+112872|ac|3cot(3x)/ln(2)
+112883|ac|+, -
+112945|ac|sinh
+112945|ac|sinh(x)
+112946|ac|sinh^3(2x)/6 + C
+112968|ac|(2x-1)^(3/2)/3 + c
+113015|ac|1/(2e^6)
+113027|ac|sinh
+113027|ac|sinh(x)
+113041|ac|-infinity
+113041|ac|-∞
+113053|ac|1/2 pound
+113222|ac|all real numbers
+113222|ac|(-inf,inf)
+113222|ac|R
+113301|ac|x=-4, -3, 2
+113311|ac|Goldbach's conjecture
+113682|ac|10^6
+113926|ac|-1/2
+113926|ac|-0.5
+113940|ac|-5
+113996|ac|8x cos(2x^2) - 6
+114088|ac|alternate interior angles
+112117|rj|sqrt(3)
+112123|rj|(4,3)
+112309|q|["possible nuclear fission","possible nuclear fusion"]
+112478|q|["Brunches normal chron","Brunhes normal chron"]
+115093|q|["pyncocline","pycnocline"]
+116157|q|["Mount Whichón","El Chichón"]
+115564|q|["rotational period is dependent on their mass","pulsation period is dependent on their luminosity"]
+115785|q|["rotational period is dependent on their mass","pulsation period is dependent on their luminosity"]
+99784|a|2 sin x cos x

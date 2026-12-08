@@ -49,6 +49,7 @@
 {"i":126632,"qt":"bonus","n":23,"s":"ess","f":"SA","q":"Indicate all of the following three statements that are TRUE of the Hubble tuning fork diagram: 1. Elliptical galaxies are on the far right of the diagram 2. Irregular galaxies are not pictured on the diagram 3. The Milky-Way is thought to be an SBb galaxy","a":{"t":"2, 3"},"x":"Needs a figure the packet does not have, or a joke question"}
 ]},
 {"rl": "Medium Round 2012", "r": null, "u": "https://github.com/OutplayedApps/tychoDB/blob/master/docx%20files%20input/Medium%20Round%202012.docx","q":[
+{"i":97971,"s":"math","f":"MC","qt":"tossup","n":10,"q":"Consider a line that passes through the point (5,5) and has a positive x-intercept and a negative y-intercept. Which of the following points could also be on this line?","c":{"W":"(5,7)","X":"(1,-1)","Y":"(7,6)","Z":"(6,7)"},"a":{"t":"(6,7)","l":"Z"},"x":"Both (1,-1) and (6,7) lie on a line through (5,5) with positive x-intercept and negative y-intercept"},
 {"i":97998,"s":"ess","f":"SA","qt":"bonus","n":23,"q":"What type of atmospheric instability, which is clearly visible in the Crab nebula, results from an interface of two fluids with two different densities?","a":{"t":"RAYLEIGH-TAYLOR INSTABILITY"},"x":"Also asked in this set, where it is played (question 97849)"}
 ]},
 {"rl": "Medium Round 2017", "r": null, "u": "https://github.com/OutplayedApps/tychoDB/blob/master/docx%20files%20input/Medium%20Round%202017.docx","q":[
