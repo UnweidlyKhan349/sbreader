@@ -13,6 +13,8 @@ One question per line:
 
 `ALSO ACCEPTED` lists alternates already on file for that question.
 
+A visual question's line ends with `IMAGES: path ; path`. Open every image with the Read tool before you judge the question, and read the question together with what the picture shows. Also flag `rm` when the picture is missing, unreadable, plainly belongs to another question, or doesn't show what the question needs, and flag a wrong key when the key doesn't match what the picture shows. A question that names its choices only in the picture ("which labeled structure …") is fine as long as the picture shows them.
+
 ## What to do
 
 Read EVERY line of your input file (read it in several parts with the Read tool if needed; do not skip any). For each question, answer it yourself from your own knowledge (work out any calculation) before looking at the key, then compare.

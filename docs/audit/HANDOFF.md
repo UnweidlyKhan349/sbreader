@@ -81,6 +81,15 @@ Limits: about 15–20 reviewer chunks fit in one five-hour usage window. An agen
 3. Merge `origin/main` normally (never force-push; other sessions land changes there; `CHANGELOG.md` conflicts keep both sides, then re-run `python3 tools/keycheck_sync.py`, `node tools/meta-counts.js`, `node tools/stamp-assets.js`).
 4. Tell the owner which grading policies changed (listed under "A second look" in the README) and what was and wasn't verified. Do not open a pull request unless asked.
 
+## New ingestions
+
+Since December 8, 2026, every ingestion gets this full audit before it is finished: a new tournament, more packets of one already in the bank, or any other batch of questions. Ingesting is not done until every new question is in `checked-ids.txt`.
+
+1. Ingest as usual (`tools/ingest/`, `docs/audit/INGEST-INSTRUCTIONS.md`), then `node tools/keycheck.js status` to see the new unchecked questions.
+2. Cut them into chunks in a fresh scratch directory (`node tools/keycheck.js chunks <dir> all 300`) and run them through the waves above: reviewer, `verify`, verifier, `collect`, read `disputed.txt`, `apply`, `done`.
+3. Visual questions too: the reviewer and the verifier open each question's image (`data/img/…`, listed in the record's `im`) and read the question with it, checking that the picture is there, is the right one, and that the key matches what it shows.
+4. Add the wave to the trail files and a sentence to the ingestion's entry in `docs/data-history.md` (questions read, removed, keys fixed, accepts added).
+
 ## Repo rules
 
 - Work on the given branch only. No model names in commits, PRs or code.

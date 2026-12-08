@@ -3,7 +3,7 @@
    and applies the queue to the bank. The procedure is in docs/audit/HANDOFF.md.
 
      node tools/keycheck.js status
-     node tools/keycheck.js chunks <dir> <group> [size]   group: team | official | practice | other | school | all
+     node tools/keycheck.js chunks <dir> <group> [size]   group: team | official | practice | other | school | all | visual
      node tools/keycheck.js review <dir> <n> [n...]       findings of chunk n beside their questions
      node tools/keycheck.js queue  <dir> <n> [n...]       validate out_<n>.txt, append to <dir>/fixes.txt
      node tools/keycheck.js verify <dir> <n> [n...]       write vin_<n>.txt for a second-opinion agent
@@ -37,11 +37,14 @@ function groupOf(q, kind) {
 function checkedIds() {
   return new Set(fs.existsSync(CHECKED) ? fs.readFileSync(CHECKED, 'utf8').split('\n').filter(Boolean).map(Number) : []);
 }
+// A visual question's pictures, as full paths a reader agent opens with its
+// Read tool before judging the question.
+const imgs = (q) => ((q.images || []).length ? ' | IMAGES: ' + q.images.map((im) => path.join(ROOT, im.src)).join(' ; ') : '');
 function line(q) {
   return `${q.id} | ${q.subject} | ${q.format} | Q: ${q.question}` +
     (q.choices ? ' | CHOICES: ' + Object.entries(q.choices).map(([l, t]) => l + ') ' + t).join('  ') : '') +
     ` | KEY: ${q.answer.letter ? q.answer.letter + ') ' : ''}${q.answer.text}` +
-    ((q.answer.accept || []).length ? ' | ALSO ACCEPTED: ' + q.answer.accept.join('; ') : '');
+    ((q.answer.accept || []).length ? ' | ALSO ACCEPTED: ' + q.answer.accept.join('; ') : '') + imgs(q);
 }
 
 const cmds = {
@@ -60,13 +63,14 @@ const cmds = {
     console.table(c);
   },
 
-  // Visual questions are left out: an agent can't see the figure.
+  // Group "visual" holds only the visual questions, each line naming its
+  // pictures; every other group leaves them out.
   chunks(dir, group, size) {
     size = +size || 300;
     const { questions, meta } = corpus();
     const kind = new Map(meta.tournaments.map((t) => [t.slug, t.kind]));
     const done = checkedIds();
-    const qs = questions.filter((q) => !q.visual && !done.has(q.id) && (group === 'all' || groupOf(q, kind) === group));
+    const qs = questions.filter((q) => (group === 'visual' ? q.visual : !q.visual) && !done.has(q.id) && (group === 'all' || group === 'visual' || groupOf(q, kind) === group));
     qs.sort((a, b) => (a.subject < b.subject ? -1 : a.subject > b.subject ? 1 : a.id - b.id));
     fs.mkdirSync(dir, { recursive: true });
     const first = fs.readdirSync(dir).filter((f) => /^in_\d+\.txt$/.test(f)).length;
@@ -169,7 +173,7 @@ const cmds = {
             let r; try { r = G.checkAnswer(q, t); } catch (e) { r = { correct: false }; }
             if (m[2] === 'alt' && !r.correct) { if (!A.has(q.id)) A.set(q.id, new Set()); A.get(q.id).add(t); }
             if (m[2] === 'not' && r.correct && t.toLowerCase() !== q.answer.text.toLowerCase() && !(q.answer.accept || []).some((x) => x.toLowerCase() === t.toLowerCase())) {
-              N.push(`N | ${q.id} | ${q.subject} | Q: ${q.question} | KEY: ${q.answer.text}${also(q)} | TYPED: ${t}`);
+              N.push(`N | ${q.id} | ${q.subject} | Q: ${q.question} | KEY: ${q.answer.text}${also(q)}${imgs(q)} | TYPED: ${t}`);
             }
           }
         } else {
@@ -180,7 +184,7 @@ const cmds = {
           F.push(`F | ${line(q).replace('ALSO ACCEPTED:', 'ALSO:')} | FINDING: ${want} | WHY: ${why}`);
         }
       }
-      const lines = [...F, ...[...A].map(([id, set]) => { const q = by.get(id); return `A | ${id} | ${q.subject} | Q: ${q.question} | KEY: ${q.answer.text}${also(q)} | TYPED: ${[...set].join(' ;; ')}`; }), ...N];
+      const lines = [...F, ...[...A].map(([id, set]) => { const q = by.get(id); return `A | ${id} | ${q.subject} | Q: ${q.question} | KEY: ${q.answer.text}${also(q)}${imgs(q)} | TYPED: ${[...set].join(' ;; ')}`; }), ...N];
       fs.writeFileSync(path.join(dir, `vin_${pad(n)}.txt`), lines.join('\n') + '\n');
       console.log(`chunk ${n}: ${F.length} findings, ${A.size} questions with refused alternates, ${N.length} accepted near misses`);
     }

@@ -29,4 +29,5 @@ Static Science Bowl practice site (https://sbreader.org): plain HTML/CSS/JS, no 
 - New pages copy the shared `<head>` (analytics, icons, manifest, theme colors) and have exactly one `<h1>` (hidden with `visually-hidden` if the page shows no title); `tests/page-heads.test.js` checks both. Indexable pages go in `sitemap.xml`.
 - Multiplayer: whoever runs the game ("host"/coordinator) validates every message with `SBMpRules.cleanHostMessage`. Never trust a client's message.
 - Don't hand-edit `?v=` stamps or `meta.json` counts; use the tools above.
+- Every ingestion (a new tournament, more packets, any batch of questions) gets a full audit before the work is done: every new question, visual ones with their pictures, read by a reviewer and a verifier as in `docs/audit/HANDOFF.md` ("New ingestions"). `node tools/keycheck.js status` must show nothing unchecked.
 - Deploys happen from `main` only, after CI passes (`.github/workflows/deploy.yml`). Don't push to `main` unless asked.

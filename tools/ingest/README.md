@@ -33,6 +33,10 @@ As of November 25, 2026 (106,366 questions, every source fetched): **45.0%** com
 | `build.js` | Step 3: matching, corrections, rebuilding, the report. |
 | `lib/` | Shared paths, a small zip reader for Office files, and a reader for old binary Word files (`doc.js`). |
 
+## New questions need a full audit
+
+Questions added to the bank (a new tournament or more packets) are read twice, by a reviewer and a verifier, before the ingestion counts as finished, visual questions with their pictures. See [docs/audit/HANDOFF.md](../../docs/audit/HANDOFF.md#new-ingestions).
+
 ## After changing the bank
 
 A hand edit to `data/bank/` (or a new tournament) has to reach the corrections, or `--check` reports the tournament as different:

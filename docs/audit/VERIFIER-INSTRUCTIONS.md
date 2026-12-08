@@ -17,7 +17,7 @@ One item per line, fields separated by ` | `. The first field is the kind of ite
 
 ## What to do
 
-Read every line. For each one, answer the question yourself first (work out any calculation), then judge.
+Read every line. For each one, answer the question yourself first (work out any calculation), then judge. When a line has `IMAGES: path ; path` (a visual question), open every image with the Read tool first and judge the question together with its picture.
 
 **F lines.** Decide what is true:
 - The key really is wrong and you know the right answer → `id|a|RIGHT ANSWER` (your answer, which may differ from the reviewer's; short, in the style of a key; for MC the letter).

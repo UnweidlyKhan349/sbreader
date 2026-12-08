@@ -600,7 +600,7 @@
       .replace(/\^\s*\(?\s*[+\-−–]?\d+\s*\)?|[²³]/g, '').replace(/\([^)]*\)\s*$/, '');
     if (/\d/.test(after)) return false;
     if (!/^[A-Z][A-Z0-9'./^*\-]*$/.test(tail[0]) || MATH_WORDS.has(tail[0]) || NOT_A_UNIT_TAIL.test(tail[0])) return false;
-    if (tail[0] === 'SEC' && tail.length > 1 && /^(?:X|THETA|Θ|T)$/.test(tail[1])) return false;
+    if (/^SEC(?:\^\d+)?$/.test(tail[0]) && tail.length > 1 && /^(?:[A-Z]|THETA|Θ|PHI)$/.test(tail[1])) return false;
     // "1000 TIMES" or "4 TIMES AS FAST" is an answer; "24 TIMES THE
     // PERMITTIVITY ..." or "2 TIMES 10 TO THE 8TH" is more math
     if (tail[0] === 'TIMES' && tail.length > 1 && (/^\d|^\.\d/.test(tail[1]) || ['THE', 'SQUARE', 'CUBE', 'PI', 'SQRT', 'A', 'AN'].includes(tail[1]))) return false;
@@ -2439,6 +2439,8 @@
         const word = two ? two[1] : w && w[1];
         const sym = word && unitSymbol(word.replace(/-/g, ' '));
         if (!sym) break;
+        // "SEC X", "SEC^2 X", "SEC(X)" is the secant of x, not seconds
+        if (/^SECS?$/.test(word) && /^\s*(?:\^\s*\(?\d+\)?\s*)?(?:\(\s*\d*(?:THETA|PHI|[A-ZΘ])\s*\)|(?:THETA|PHI|[A-ZΘ])(?![A-Z]))/.test(s.slice(j + w[0].length))) break;
         // (per "H" is per hour: no one asks for anything per henry)
         units.push((units.length ? (sep || ' ') : ' ') + (sep === '/' && sym === 'H' ? 'HR' : sym));
         sep = '';

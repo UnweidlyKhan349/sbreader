@@ -1310,3 +1310,14 @@ test('a number followed by a function of x is not a number with a unit', () => {
   assert.ok(isCorrect('5 sec', '5'));
   assert.ok(isCorrect('12 cm', '12'));
 });
+
+test('a number followed by the secant of x is not a number of seconds', () => {
+  assert.ok(!isCorrect('2 sec x', '2'));
+  assert.ok(!isCorrect('2 sec^2 x', '2'));
+  assert.ok(!isCorrect('2 sec x tan x', '2'));
+  assert.ok(!isCorrect('3 sec(x)', '3'));
+  assert.ok(isCorrect('2 sec x', '2 sec x'));
+  assert.ok(isCorrect('5 sec', '5'));
+  assert.ok(isCorrect('5 sec', '5 seconds'));
+  assert.ok(isCorrect('30 SEC (ACCEPT: HALF A MINUTE)', '30'));
+});
