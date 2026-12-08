@@ -67,7 +67,7 @@
 {"i":28950,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":28951,"m":27,"set":{"q":"To control metabolism and other key processes in the human body, the hypothalamus releases hormones such as dopamine into the hypothalamo-hypophyseal portal vessel to regulate the activity of the anterior pituitary gland. What is the collective term for these regulatory hormones?","a.ac":["hypophysiotropic factors"]}},
 {"i":28952,"m":28},
-{"i":28953,"m":29,"set":{"im":[{"f":"ssbt-2023/28953.webp","w":1147,"h":270}]},"order":["s","f","qt","n","q","a","im","pg"]},
+{"i":28953,"m":29,"set":{"a.ac":["Arenium Ion","wheland intermediate","arenium"],"im":[{"f":"ssbt-2023/28953.webp","w":1147,"h":270}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":28954,"m":30,"set":{"s":"phys","q":"The shock felt from static electricity occurs because of charge build-up resulting from two dissimilar objects coming in contact with each other. In 2012, scientists from the USA and China used this phenomenon to build a generator known as TENG that converts unused mechanical energy into useful electrical energy. What is the name of this phenomenon?"}},
 {"i":28955,"m":31,"set":{"s":"chem","q":"Scientists are currently studying effective means of developing inefficient catalysts to decrease the carbon dioxide concentration in the atmosphere. Many of these include enzymes from simple organisms such as bacteria and archaea. Specifically, researchers are studying the inexpensive lead-sulfur catalyst known as KGF - 9, which has a selectivity of over 99% to reduce CO2 into what highly energetic organic compound?","a.ac":["Formate Ion","HCOO^-"]}},
 {"i":28956,"m":32},
@@ -78,7 +78,7 @@
 {"i":28961,"m":37,"set":{"q":"H II regions often disperse to form open clusters due to the effects of what force?"}},
 {"i":28962,"m":38,"set":{"a.ac":["hydrocephaly"]}},
 {"i":28964,"m":40},
-{"i":28965,"m":41,"set":{"im":[{"f":"ssbt-2023/28965.webp","w":1400,"h":401}]},"order":["s","f","qt","n","q","a","im","pg"]},
+{"i":28965,"m":41,"set":{"a.t":"FRIEDEL-CRAFTS ALKYLATION","im":[{"f":"ssbt-2023/28965.webp","w":1400,"h":401}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":28966,"m":42,"set":{"q":"Find the determinant of the 3 by 3 matrix [[3, 1, 2], [5, 8, 7], [9, 4, 7]]"}}],
 [
 {"i":28967,"m":0},
@@ -553,7 +553,7 @@
 {"i":70245,"m":28}],
 [
 {"i":70246,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70247,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":12,"q":"Identify the following complex, a resonance-stabilized intermediate commonly found during a nucleophilic attack on an aromatic compound.","a":true,"a.t":"Meisenheimer Complex","im":[{"f":"ssbt-2023/70247.webp","w":802,"h":266}]},"order":["s","f","qt","n","q","a","im"]},
+{"i":70247,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":12,"q":"Identify the following complex, a resonance-stabilized intermediate commonly found during a nucleophilic attack on an aromatic compound.","a":true,"a.t":"Meisenheimer Complex","a.ac":["meisenheimer intermediate"],"im":[{"f":"ssbt-2023/70247.webp","w":802,"h":266}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":70248,"m":25}],
 [
 {"i":70250,"m":8},
@@ -578,7 +578,7 @@
 [
 {"i":86787,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":9,"q":"Which of the following diseases would most likely be associated with this pedigree?","c":true,"c.W":"Huntington’s Disease","c.X":"Tay-Sachs Disease","c.Y":"Hemophilia A","c.Z":"Cystic Fibrosis","a":true,"a.t":"Hemophilia A","a.l":"Y","pg":4,"im":[{"f":"ssbt-2023/86787.webp","w":676,"h":422}]},"order":["s","f","qt","n","q","a","c","im","pg"]}],
 [
-{"i":86788,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":21,"q":"Using the diagram above, calculate the inbreeding coefficient of Individual IV-1, assuming that the common ancestor has an inbreeding coefficient of 0","a":true,"a.t":"1/32","a.ac":["3.125%"],"pg":10,"im":[{"f":"ssbt-2023/86788.webp","w":806,"h":814}]},"order":["s","f","qt","n","q","a","im","pg"]}],
+{"i":86788,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":21,"q":"Using the diagram above, calculate the inbreeding coefficient of Individual IV-1, assuming that the common ancestor has an inbreeding coefficient of 0","a":true,"a.t":"1/32","a.ac":["3.125%","(1/2)^5"],"pg":10,"im":[{"f":"ssbt-2023/86788.webp","w":806,"h":814}]},"order":["s","f","qt","n","q","a","im","pg"]}],
 [
 {"i":86789,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":12,"q":"Using standard IUPAC nomenclature, correctly name the following compound","a":true,"a.t":"METHOXYBENZENE","a.ac":["1-METHOXYBENZENE"],"pg":6,"im":[{"f":"ssbt-2023/86789.webp","w":463,"h":377}]},"order":["s","f","qt","n","q","a","im","pg"]}],
 [

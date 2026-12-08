@@ -12,15 +12,15 @@ Created by **Henry Lu** ([UnweidlyKhan349](https://github.com/UnweidlyKhan349) o
 
 Under the hood it's a static site (a searchable question database, a solo buzzer trainer, a peer-to-peer multiplayer mode, and starred questions kept per device) written in plain HTML/CSS/JS, with no build step, JavaScript framework or server of its own to run, so it can be deployed straight to GitHub Pages or any static host. The optional extras use a [Supabase](https://supabase.com) project: accounts, the Multiplayer room list and relay, and question reports, through the database schema in `supabase/schema.sql`, plus one small Edge Function that hands out TURN logins for Multiplayer (`supabase/functions/turn-credentials`). Without a project everything else still works. Its look follows [QB Reader](https://www.qbreader.org/), the quizbowl reader: Bootstrap 5.3's stylesheet (a copy of 5.3.8 served by the site itself, `css/bootstrap.min.css`) with Light, Night and Auto themes.
 
-**Current question bank: 107,410 questions from 115 sets** (58,152 tossups / 49,258 bonuses; 66,066 short answer / 41,344 multiple choice), including **601 visual questions** whose figures (607 images) are shown with the question. Every question links to where it's published, and 62,949 of those links open the packet at the question's page or line.
+**Current question bank: 107,399 questions from 115 sets** (58,152 tossups / 49,247 bonuses; 66,055 short answer / 41,344 multiple choice), including **601 visual questions** whose figures (607 images) are shown with the question. Every question links to where it's published, and 62,945 of those links open the packet at the question's page or line.
 
 | Subject | Questions |
 |---|---|
-| Biology | 23,510 |
+| Biology | 23,504 |
 | Earth & Space | 22,507 |
-| Physics | 21,019 |
-| Math | 17,184 |
-| Chemistry | 20,242 |
+| Physics | 21,017 |
+| Math | 17,183 |
+| Chemistry | 20,240 |
 | Energy | 2,948 |
 
 This README covers what the site does, how it's built, the data format, and how to run and test it. Where the questions came from and how they were cleaned is in [docs/data-history.md](docs/data-history.md), the per-tournament counts are in [docs/tournaments.md](docs/tournaments.md), and site changes are in [CHANGELOG.md](CHANGELOG.md).
@@ -436,6 +436,7 @@ Some bonuses (and a few tossups) are about a picture: a diagram, graph, microgra
 - **Display**: figures sit between the question text and the choices, on a white card, capped at 420 px tall (300 px in Database cards, `min(52vh, 460px)` in the live question panel), and open full-size in a lightbox on click. The card's `width`/`height` attributes reserve the space before the image arrives.
 - **Filter**: a "Visual questions" toggle pair (Visual / Text only) in the Database, the Play settings and the multiplayer room settings; selecting neither or both means no filter. It's carried in the multiplayer settings messages like every other filter.
 - **Grading** is unchanged: the answer still comes from the record's key and accept list.
+- **Reviewed with their pictures (December 8, 2026)**: every visual question was read by two readers who opened its pictures, like the rest of the bank (see [data-history](docs/data-history.md)). Two NSBA1 reaction schemes that showed as solid black (saved without their transparency) and ICSBT 2 DE7's Holliday junction (which carried another question's picture) were replaced from the packets; 11 questions whose picture contradicts the key or lacks what the question needs were removed to the set lists.
 
 ---
 

@@ -428,13 +428,13 @@
 {"i":30746,"m":22,"set":{"s":"phys"}},
 {"i":30747,"m":23,"set":{"s":"phys"}},
 {"i":30748,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":86806,"m":25,"set":{"q":"Answer the following two questions about the process shown in the diagram. 1) What are the names of the particles labeled Nu and E+, respectively? 2) Shown in the diagram is beta-plus decay. In this type of decay, an up quark decays into a down quark and what other particle, which mediates the weak force and subsequently decays into E+ and Nu?","a.t":"1) (Electron) neutrino and positron; 2) W+ boson","im":[{"f":"wisc-2021/86806.webp","w":1301,"h":591}]},"order":["s","f","qt","n","q","a","im","pg"]}],
+{"i":86806,"m":25,"set":{"q":"Answer the following two questions about the process shown in the diagram. 1) What are the names of the particles labeled Nu and E+, respectively? 2) Shown in the diagram is beta-plus decay. In this type of decay, an up quark decays into a down quark and what other particle, which mediates the weak force and subsequently decays into E+ and Nu?","a.t":"1) (Electron) neutrino and positron; 2) W+ boson","a.ac":["electron neutrino and positron, W+"],"im":[{"f":"wisc-2021/86806.webp","w":1301,"h":591}]},"order":["s","f","qt","n","q","a","im","pg"]}],
 [
 {"i":70129,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":86807,"m":27,"set":{"a.t":"1) QRS interval; 2) Atrioventricular node; 3) Ventricles","a.ac":["Left and right ventricles"],"im":[{"f":"wisc-2021/86807.webp","w":955,"h":818}]},"order":["s","f","qt","n","q","a","im","pg"]},
+{"i":86807,"m":27,"set":{"a.t":"1) QRS interval; 2) Atrioventricular node; 3) Ventricles","a.ac":["Left and right ventricles","QRS complex; AV node; ventricles","QRS; atrioventricular node; left and right ventricles"],"im":[{"f":"wisc-2021/86807.webp","w":955,"h":818}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":30751,"m":28},
-{"i":51643,"m":29,"set":{"a.t":"1) A – L5, B – L3, C – L4, 2) KORDYLEWSKI CLOUDS","im":[{"f":"wisc-2021/51643.webp","w":880,"h":897}]},"order":["s","f","qt","n","q","a","im","pg"]},
+{"i":51643,"m":29,"set":{"a.t":"1) A – L5, B – L3, C – L4, 2) KORDYLEWSKI CLOUDS","a.ac":["1) A=L5, B=L3, C=L4; 2) Kordylewski dust clouds"],"a.rj":["1) A - L4, B - L3, C - L5; 2) KORDYLEWSKI CLOUDS"],"im":[{"f":"wisc-2021/51643.webp","w":880,"h":897}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":30752,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30753,"m":31},
 {"i":30754,"m":32}],
@@ -458,5 +458,5 @@
 [
 {"i":70134,"m":44}],
 [
-{"i":86808,"m":45,"set":{"q":"Answer the following two questions about the benzoic acid molecule, which is depicted in the provided image. 1) What functional group is attached to the phenyl group in this compound? 2) Order the carbons labeled A, B, and C in order of decreasing electrophilicity","a.t":"1) Carboxylic acid; 2) A, C, B","im":[{"f":"wisc-2021/86808.webp","w":524,"h":659}]},"order":["s","f","qt","n","q","a","im","pg"]}]
+{"i":86808,"m":45,"set":{"q":"Answer the following two questions about the benzoic acid molecule, which is depicted in the provided image. 1) What functional group is attached to the phenyl group in this compound? 2) Order the carbons labeled A, B, and C in order of decreasing electrophilicity","a.t":"1) Carboxylic acid; 2) A, C, B","a.ac":["carboxyl group, a c b"],"a.rj":["carboxylic acid, a b c"],"im":[{"f":"wisc-2021/86808.webp","w":524,"h":659}]},"order":["s","f","qt","n","q","a","im","pg"]}]
 ]

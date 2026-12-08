@@ -93,6 +93,13 @@ test('every visual question\'s images exist, and every image file is used', () =
       else used.add(im.f);
     }
   }
+  // a removed question keeps its pictures: the set and packet pages show it
+  const removedDir = path.join(ROOT, 'data/removed');
+  for (const f of fs.existsSync(removedDir) ? fs.readdirSync(removedDir) : []) {
+    for (const pk of JSON.parse(fs.readFileSync(path.join(removedDir, f), 'utf8'))) {
+      for (const q of pk.q || []) for (const im of q.im || []) if (fs.existsSync(path.join(imgDir, im.f))) used.add(im.f);
+    }
+  }
   const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.relative(imgDir, path.join(d, e.name))]));
   const unused = fs.existsSync(imgDir) ? walk(imgDir).filter((f) => !used.has(f)) : [];
   assert.deepStrictEqual(problems.slice(0, 10), []);

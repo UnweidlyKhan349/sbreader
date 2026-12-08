@@ -26197,3 +26197,508 @@
 126271|ac|Ω
 126502|ac|calories and celsius
 126502|ac|joules and degrees celsius
+30974|a|PHOSPHORUS
+31098|rm|
+86737|q|["phases of meiosis II in which","phases of meiosis in which"]
+3202|ac|D
+11351|ac|jasmonic acid, auxin, brassinosteroid
+11351|ac|A) jasmonic acid; B) IAA; C) brassinolide
+21320|ac|zone of cell division; QC
+28608|ac|Y; Lotka-Volterra competition model
+28625|ac|bone; central canal
+30974|ac|P
+30974|ac|phosphorus deficiency
+30995|ac|pancreatic islets; beta cells
+47654|ac|fluorescence resonance energy transfer; Z; 2 only
+54119|ac|substantia nigra; neuromelanin; Parkinson's disease
+68962|ac|Sertoli; Leydig; FSH
+68962|ac|sustentacular cells; interstitial cells of Leydig; follicle stimulating hormone
+69662|ac|(1/2)^5
+69662|ac|2^-5
+71143|ac|3; glycosylase
+85486|ac|x1 = 600 - 2x2 and x2 = 400 - 0.6x1
+86685|ac|well 1; decreased
+86689|ac|graph 1; W; B
+86715|ac|trehalose; alpha,alpha-1,1; blue
+86718|ac|LGN; geniculocalcarine radiation; macular sparing
+86725|ac|stripe of Gennari
+86725|ac|band of Gennari
+86735|ac|Lotka-Volterra equations; prey; predator
+86746|ac|greek key; 4 beta strands, 0 alpha helices
+86749|ac|HIV; CD4; chemokines
+86749|ac|HIV-1; CD4; chemokine
+86756|ac|ornithine cycle; mitochondria
+86762|ac|gill cover; ampullae of Lorenzini
+86771|ac|rose family and orchid family; A; lignin
+86777|ac|strain F; 4
+86779|ac|pancreatic islets; 1 and 3
+86784|ac|Ca2+; intrinsic; Y
+86788|ac|(1/2)^5
+86790|ac|5p; deletion; cri du chat
+86790|ac|short arm of chromosome 5; chromosomal deletion; cri-du-chat
+86793|ac|dicot; root; metaxylem
+86798|ac|beta oxidation; peroxisomes and mitochondria; acetyl coenzyme A
+86807|ac|QRS complex; AV node; ventricles
+86807|ac|QRS; atrioventricular node; left and right ventricles
+86746|rj|Greek key; 0, 4
+86773|rj|GWAS; 1, 2 and 3
+86855|q|["9 mb plasmid","9 kb plasmid"]
+86859|a|1) 3 ONLY; 2) A AND B
+86868|rm|
+86877|a|1) HYDROPHYTE; 2) SCLEREID
+86892|rm|
+86918|rm|
+86967|rm|
+87578|q|["connected to the round window and oval window, respectively","connected to the oval window and round window, respectively"]
+87578|a|1) A IS THE SCALA VESTIBULI, B IS THE SCALA TYMPANI; 2) ORGAN OF CORTI; 3) PERILYMPH AND ENDOLYMPH
+86824|ac|dead Cas9, DNA methylation, cytosine
+86829|ac|Brassicaceae; terminal bud
+86829|ac|Cruciferae; apical bud
+86829|ac|mustard family; apical bud
+86837|ac|75%; 50%
+86842|ac|copper(I); 4',6-diamidino-2-phenylindole
+86848|ac|Warburg; fludeoxyglucose
+86853|ac|A eosinophil, B lymphocyte; degranulation
+86853|ac|eosinophil, lymphocyte; degranulate
+86856|ac|ebola, viral hemorrhagic fever, northern blot
+86856|ac|ebola virus; hemorrhagic fever; northern
+86877|ac|hydrophyte, sclereid
+86877|ac|hydrophyte; astrosclereid
+86878|ac|(0,0), (0,100), (90,10), (150,0); B
+86889|ac|1: Watson-Crick, 2: Hoogsteen; A, T, G, C
+86889|ac|WC, Hoogsteen; A T G C
+86898|ac|H2O; Claisen
+86910|ac|rose family; 1, 2
+86921|ac|V(D)J recombination, TRECs, ADA
+86941|ac|chitin; GlcNAc
+86941|ac|chitin; N-acetyl-D-glucosamine
+86941|ac|chitin; NAG
+86944|ac|choroid plexus; CSF; ependymal cells
+86944|ac|choroid plexus; cerebrospinal fluid; ependymal
+86952|ac|GPCR; 1 only
+86960|ac|stratified columnar; W
+86960|ac|stratified columnar epithelium; conjunctiva
+87541|ac|B-form; 1 A, 2 B, 3 Z
+87541|ac|B-DNA; 1 is A, 2 is B, 3 is Z
+87546|ac|NREM; 1; sleep spindle, K-complex
+87546|ac|non-REM; theta; spindle, k complex
+87553|ac|HMGCR; statins; mevalonate
+87557|ac|ACE2; ssRNA
+87557|ac|ACE2; W
+87557|ac|angiotensin converting enzyme 2; single-stranded RNA
+87559|ac|synaptotagmin 1; v-SNARE, t-SNARE; A
+86827|rj|1, 2, 3, 4; 120
+86859|rj|3 only; B
+87559|rj|synaptotagmin; purple is t-SNARE, pink is v-SNARE; A
+87578|rj|A is scala tympani, B is scala vestibuli; organ of Corti; perilymph and endolymph
+87603|rm|
+87613|rm|
+8044|a|1) FCC; 2) 0.0 AND 6.7
+87582|ac|oxyanion hole, serine, increased
+87588|ac|Epstein Barr virus, B lymphocytes
+87611|ac|penicillin, beta-lactam, DD-transpeptidase
+87619|ac|A is conservative, B is semiconservative, C is dispersive; origins of replication
+87619|ac|A conservative, B semiconservative, C dispersive; origins
+87631|ac|collagen; A is proline and B is hydroxyproline
+87633|ac|PNMT, catecholamines, MAO
+87638|ac|catecholamine, noradrenaline
+87645|ac|lipoid proteinosis, amygdala, susceptibility weighted imaging
+87650|ac|CTA, non-contrast CT
+87650|ac|CT angiogram, noncontrast CT
+87659|ac|max 4, min 0; 2/3; 3/4
+87659|ac|4 and 0; 2/3; 0.75
+87665|ac|koniocellular, parvocellular, magnocellular; midget, parasol
+87673|ac|sustentacular cell, interstitial cell, tight junction
+96442|ac|mustard family, 6, perfect
+96971|ac|glycolysis and pentose phosphate pathway; tyrosine and phenylalanine; E1cB
+96981|ac|Parkinson's disease, Lewy body, alpha synuclein, MAO inhibitors
+97421|ac|crypts, water vapour, hairs
+118018|ac|Holliday structure, pachytene
+118036|ac|RTK, dimer
+118039|ac|ascomycetes, ascoma, asci
+118042|ac|depolarization, potassium
+118042|ac|depolarisation, K
+118047|ac|immunoglobulin M, B, C
+123003|ac|nuclear envelope, Phe and Gly, guanosine triphosphate
+123059|ac|inferior vena cava and aorta, ductus arteriosus
+123079|ac|ADP, 0.4 uM
+5427|ac|phosphorus ylide, four, true
+8025|ac|sulfur, 10, diamagnetic
+8025|ac|S, d10, diamagnetism
+8044|rj|FCC, 2.1 and 4.3
+28965|a|FRIEDEL-CRAFTS ALKYLATION
+30913|a|1 ONLY
+31049|a|1 ONLY
+54150|rm|
+86704|a|1) EGTA; 2) 8; 3) 16
+86740|q|["Phenophthalein","Phenolphthalein"]
+86740|a|1) Z) Phenolphthalein; 2) Y) [HPO4]2-; 3) 2.15
+86754|rm|
+86763|rm|
+11424|ac|suzuki, transmetalation, +2
+11424|ac|suzuki-miyaura coupling, transmetalation, 2+
+11424|ac|suzuki reaction, transmetallation, 2
+24993|ac|S, 16 electrons
+25022|ac|gibbs phase rule, nematic and smectic
+25022|ac|phase rule, X is nematic and Y is smectic
+28581|ac|white, black, red; B, C, A
+28953|ac|wheland intermediate
+28953|ac|arenium
+32751|ac|homo 9,1; lumo 3,2
+45140|ac|carboxylic acid and ester
+53622|ac|meta coupling, A-1 B-2 C-3
+53622|ac|4J coupling, A1 B2 C3
+54089|ac|Jablonski diagram, energy, Y to X fluorescence and Z to X phosphorescence
+70247|ac|meisenheimer intermediate
+70355|ac|naphthalene, position B
+70400|ac|0.3, not ergodic
+86691|ac|Fe3+, 48
+86691|ac|+3, 48 waves
+86699|ac|3 degrees of unsaturation, C10H16
+86708|ac|A suprafacial, B antarafacial; A disrotatory, B conrotatory; 8
+86712|ac|cyclic ether, molecule B, gem-dimethyl effect
+86712|ac|ether, B, Thorpe Ingold
+86716|ac|hydrogen bonding, iminium, pictet-spengler
+86716|ac|H-bonding, iminium ion, Pictet Spengler
+86728|ac|syn, cinchona, 1, 2
+86740|ac|Z, Y, 2.15
+86740|ac|phenolphthalein, HPO4 2-, 2.15
+86770|ac|D6h, inversion center and C2 axis
+86775|ac|Dess-Martin periodinane, +5, acetone
+86775|ac|DMP, 5+, propanone
+86780|ac|Heck reaction, 16
+86780|ac|Mizoroki-Heck coupling, 16
+86782|ac|singlet, -2.4 delta o
+86786|ac|graphene, anisotropic, moire
+25022|rj|gibbs phase rule, X is smectic and Y is nematic
+28600|rj|3, 1 and 2
+30913|rj|2
+31049|rj|2
+86708|rj|antarafacial, suprafacial; conrotatory, disrotatory; 8
+86850|a|1) Wittig reaction; 2) E-alkene
+86909|a|1) 110; 2) Photochemically; 3) 6
+86927|a|1) syndiotactic; 2) 16; 3) glass transition temperature
+86928|a|3, 2, 1
+87604|a|1) 0; 2) HClO2
+86799|ac|methanal, methanediol
+86799|ac|formaldehyde, methylene glycol
+86804|ac|suzuki-miyaura coupling, oxidative addition, transmetalation, reductive elimination, tm
+86804|ac|suzuki, oxidative addition, transmetallation, reductive elimination, transmetalation
+86808|ac|carboxyl group, a c b
+86811|ac|favorskii
+86823|ac|vitamin d3, photochemically
+86823|ac|cholecalciferol, light
+86823|ac|vitamin d, uv light
+86825|ac|a2, b3, c1, all of them
+86835|ac|r^-12, 3
+86841|ac|a: methylcyclohexane, b: n-heptane
+86843|ac|dmap b, ncs c, sncl4 a
+86844|ac|u4+, 22
+86844|ac|u(iv), 22
+86887|ac|reductive elimination, pd(0) and pd(ii)
+86894|ac|heterocyclic compound, aromatic
+86894|ac|heterocyclic, aromatic
+86900|ac|eutectic, 3
+86900|ac|eutectic, three
+86911|ac|butyllithium, tetramer, tmeda
+86911|ac|n-buli, tetramer, x
+86942|ac|carbene, base, 1-adamantyl
+86953|ac|fe(ii), d5h
+86968|ac|sigmatropic, claisen, keto-enol tautomerism
+86968|ac|[3,3] sigmatropic rearrangement, claisen rearrangement, keto-enol tautomerization
+87545|ac|-1 v, cr4+ and cr5+
+87551|ac|6, 4 4, 25%
+87568|ac|suzuki-miyaura coupling, 1 and 2, reductive elimination
+87568|ac|suzuki, 1, 2, reductive elimination
+87574|ac|10, thermal, a
+87577|ac|reaction 1
+87586|ac|statement 3
+87593|ac|claisen, dieckmann, y
+87593|ac|claisen condensation, dieckmann cyclization, y
+87596|ac|p, a white b black c violet d red
+87596|ac|phosphorus, white black violet red, d
+87600|ac|16, eta2, 0
+87600|ac|16, eta-2, 0
+87606|ac|clemmensen, dess-martin periodinane
+87606|ac|clemmensen, dess martin periodinane
+86808|rj|carboxylic acid, a b c
+86854|rj|t2g and eg, 5/6
+86863|rj|3, 2, 1, hyperconjugation
+86909|rj|90, photochemically, 6
+86966|rj|1, 2, 3, a
+87568|rj|suzuki coupling, 1 2 3, reductive elimination
+87604|rj|0, cl-
+87632|q|["oct-4-en-3-one","non-5-en-4-one"]
+118031|rm|
+21361|q|["the mass of an elliptical galaxy","the luminosity of an elliptical galaxy"]
+28621|a|1) Ganymede, Europa, Io; 2) 2^(4/3)
+53623|a|1) Lyman-α forest; 2) HI cloud; 3) Cosmological redshift
+87608|ac|1) alanine; 2) 1,2-diol
+87632|ac|1) aldol; 2) 2 only
+87632|ac|1) aldol condensation; 2) LDA only
+87641|ac|1) phosphorescence; 2) SOC
+87652|ac|I) charge; II) V(II); III) Z
+87654|ac|I) antarafacial; II) 2; III) 2, 2, 2
+87654|ac|I) antarafacial; II) 8; III) 2 2 2
+87660|ac|1) diamondoid; 2) 2; 3) (R)-methyl 3-hydroxybutanoate
+87666|ac|1) carbon nanotube; 2) X; 3) 4-nitrophenyl
+87666|ac|1) SWCNT; 2) X; 3) nitrophenyl
+87669|ac|I) torrefaction; II) III, II, I; III) A2 B3 C1
+87670|ac|1) borophene; 2) 3c-2e bond; 3) X
+87679|ac|1) secondary amide; 2) C4
+118016|ac|I) W; II) 450
+118016|ac|I) W; II) 450 C
+118025|ac|I) oxirane; II) B; III) ethene
+118034|ac|I) methylbenzene and phenol; II) B; III) X
+118034|ac|I) toluene and hydroxybenzene; II) B; III) more acidic
+118038|ac|I) Frost diagram; II) synproportionation; III) not favorable
+118043|ac|I) C then A; II) l=2, 3d_(x^2-y^2); III) 1 radial, 1 angular
+118045|ac|I) para; II) meta; III) meta
+122981|ac|1) fluxional; 2) Cope
+122983|ac|1) 3; 2) s-p mixing; 3) 2
+122983|ac|1) triplet; 2) 2s-2p mixing; 3) 2
+123025|ac|1) Pourbaix; 2) Y
+123037|ac|1) fluorescence, phosphorescence; 2) spin
+21355|ac|1) NOR; 2) 1,1
+21355|ac|1) NOR gate; 2) both 1
+86719|ac|1) forget gate, input gate, output gate; 2) vanishing gradients; 3) Leaky Rectified Linear Unit
+86759|ac|1) error matrix; 2) 150/165
+86882|ac|1) 2, 3; 2) H3
+87647|ac|I) 40; II) 14 trillion BTUs required; net savings of 41 trillion BTUs
+5464|ac|1A, 2C, 3B
+21361|ac|1) stellar velocity dispersion; 2) Faber-Jackson relation
+30965|ac|absolutely unstable, conditionally unstable, absolutely stable
+47635|ac|1) light curve; 2) millisecond pulsar, eclipsing binary star
+47635|ac|1) lightcurve; 2) pulsar, eclipsing binary star
+51643|ac|1) A=L5, B=L3, C=L4; 2) Kordylewski dust clouds
+54126|ac|1) winter; 2) eddies; 3) W
+54126|ac|1) winter; 2) eddy; 3) weakened prevailing northerly winds
+54145|ac|1) A dendrite, B column, C needle; 2) C, B, A
+54160|ac|1) x-rays; 2) warm-hot intergalactic medium
+68955|ac|1) beta-minus decay; 2) rapid neutron capture; 3) magic numbers
+69695|ac|1) Peles hair; 2) basalt
+86682|ac|1) C; 2) B-V increases
+86688|ac|1) thin section; 2) quartz; 3) A, B, C
+86692|ac|1) 22-degree halo; 2) none
+87636|rj|1) 2, 1, 3; 2) allenes
+87669|rj|I) torrefaction; II) 1, 2, 3; III) A = 2, B = 3, C = 1
+123037|rj|1) B = PHOSPHORESCENCE, C = FLUORESCENCE; 2) SPIN
+123067|rj|1) beta-hydride elimination; 2) 1, 2 and 3
+86755|rj|1) 1, 3, 6, 4; 2) 2
+30965|rj|absolute stability, conditional instability, absolute instability
+51643|rj|1) A - L4, B - L3, C - L5; 2) KORDYLEWSKI CLOUDS
+86720|drop|
+86791|a|1) Mira; 2) Kappa mechanism
+86828|a|1) 70%; 2) 70%
+86702|ac|analemma, eccentricity and axial tilt, axial tilt
+86705|ac|y, l1, nova
+86705|ac|sub-giant and white dwarf, l1 point, nova
+86709|ac|d, omega
+86711|ac|ppv, shear wave splitting, fe
+86724|ac|blandford-znajek process, broad, blazar
+86733|ac|equilibrium line altitude, 2,1,3
+86738|ac|pp chain, convection, temperature
+86747|ac|a, warm advection, no advection, cold advection
+86757|ac|sunspot butterfly diagram, maunder
+86781|ac|starburst, paschen and brackett, lawson criterion
+86797|ac|eastward, carbon
+86803|ac|-1, sagittarius
+86809|ac|erosion, deposition, transportation, erosion velocity, settling velocity
+86809|ac|a erosion b deposition c transport, 1 critical erosion velocity 2 fall velocity
+86817|ac|hilda group, 3/2
+86821|ac|widmanstatten, kamacite and taenite
+86821|ac|widmanstatten structure, taenite and kamacite
+86836|ac|southern, greater than, cyclostrophic
+86836|ac|southern hemisphere, greater, cyclostrophic wind
+86857|ac|distributaries, avulsion
+86857|ac|distributary channels, channel avulsion
+86861|ac|56 yr
+86871|ac|12, 60 degrees north
+86871|ac|12 hr, 60n
+86874|ac|el nino, reduce
+86895|ac|andean, graben
+86895|ac|cordilleran, graben
+86895|ac|andean-type orogeny, graben
+86899|ac|northwest pacific, right front quadrant
+86899|ac|nw pacific, right-front
+86901|ac|mass transfer, 1 2 and 3
+86901|ac|mass transfer, 1, 2, 3
+86904|ac|lake-effect snow, east, 1, 3
+86905|ac|radio, elliptical, synchrotron
+86905|ac|radio waves, elliptical galaxy, synchrotron emission
+86915|ac|iridescence, z
+86915|ac|iridescent clouds, z
+86915|ac|irisation, z
+86920|ac|radiosonde, tephigram
+86713|rj|potential vorticity, red, blue, stronger
+86733|rj|equilibrium line, 3 1 2
+86828|rj|70%, 30%
+86880|rj|enceladus, carbon dioxide, water
+86924|drop|
+86956|a|1) NORTHERN ANNULAR MODE; 2) NEGATIVE; 3) MORE
+87561|a|1) S IS AN ANGULAR UNCONFORMITY AND A NONCONFORMITY; R IS AN ANGULAR UNCONFORMITY AND A NONCONFORMITY; 2) G, H, I, F, J, K
+87644|drop|
+87656|a|I) GREEN IS GLOBULAR, RED IS OPEN; II) 200 PARSECS; III) KING PROFILE
+118012|a|I) 3 x 10^6 MICROKELVIN; II) BARYON ACOUSTIC OSCILLATIONS; III) Y) MACHOS
+86922|ac|1) brinicle; 2) decreases then increases
+86949|ac|1) Babcock; 2) differential rotation; 3) Sporer's law
+86949|ac|1) Babcock-Leighton model; 2) differential rotation; 3) Sporer law
+86954|ac|1) HI region; 2) X
+87590|ac|1) VLBI; 2) frame-dragging
+87594|ac|1) chalcedony; 2) rhyolite; 3) devitrification
+87602|ac|1) CH4; 2) E
+87607|ac|1) RR Lyrae variable; 2) horizontal branch; 3) globular
+87610|ac|1) migmatite; 2) ptygmatic fold
+87622|ac|1) fast rotation; 2) gravity darkening
+87622|ac|1) rapid rotation; 2) von Zeipel effect
+87624|ac|1) RR Lyrae variable; 2) horizontal branch; 3) globular
+87625|ac|1) RR Lyrae variable; 2) horizontal branch; 3) globular
+87635|ac|1) UV; 2) Lyman alpha forest; 3) quasar 2
+87639|ac|1) CH4; 2) E
+118014|ac|I) Y; II) W; III) CH4
+118017|ac|I) X; II) Neptune desert
+87602|rj|1) methane; 2) D
+87639|rj|1) methane; 2) D
+123031|q|["2.5 × 104 kilometers","2.5 × 10^4 kilometers"]
+86769|a|1) 10/3; 2) 32/125
+118041|ac|I) piezometric surface; II) permeability; III) aquifer, aquitard, aquiclude, aquifuge
+118046|ac|I) mammatus; II) 1 and 3
+123031|ac|1) 10000; 2) radial velocity
+123031|ac|1) 1e4; 2) doppler spectroscopy
+45121|ac|sqrt(8)
+47679|ac|1) Nagel; 2) Ceva's
+68931|ac|3-2ln2
+68931|ac|3-2ln(2)
+68931|ac|3-ln4
+68935|ac|π^2
+86690|ac|1) 1; 2) 0; 3) padic valuation
+86703|ac|1) prime numbers; 2) 41
+86714|ac|1) asymptotically stable; 2) nodal sink
+86730|ac|1) Enneper's surface; 2) confocal; 3) X
+86730|ac|1) Enneper surface; 2) confocal parabolas; 3) soap bubbles
+86734|ac|1) X; 2) Pascals triangle
+86739|ac|1) holes; 2) unknot
+86739|ac|1) genus; 2) 2
+86744|ac|1) regular icosahedron; 2) 30
+86753|ac|1) Euler path; 2) 1 and 5
+86753|ac|1) Eulerian trail; 2) 5 and 1
+86753|ac|1) Euler trail; 2) 1, 5
+86812|ac|reef knot
+86830|ac|1) chaos; 2) state space
+86876|ac|20%
+86862|rj|3:4
+86912|q|["could prisms be attached","could pyramids be attached"]
+118011|rm|
+86885|ac|1) 3; 2) 2.4
+86914|ac|n=2, 2*pi
+86925|ac|1) up; 2) 4; 3) 3.2
+86925|ac|1) positive y; 2) 4; 3) 16/5
+86926|ac|1) ln4/ln3; 2) 1.6
+86931|ac|1:2
+86932|ac|1) 1/phi; 2) ln2/ln(phi)
+86933|ac|1) 120, 120, 120; 2) Torricelli point; 3) 885 + 504sqrt(3)
+86933|ac|1) 120, 120, 120; 2) Fermat-Torricelli point; 3) 885+504*sqrt(3)
+86934|ac|1) 4; 2) 5 to 7
+86935|ac|1) 2pi; 2) smaller
+86937|ac|1) Ulam spiral; 2) Euler's prime-generating polynomial
+86937|ac|1) Ulam's spiral; 2) x^2+x+41
+86938|ac|1) 8.125, 8.125, 8.125; 2) circumcentre; 3) 65*pi/8
+86947|ac|1) trefoil knot; 2) yes; 3) Reidemeister
+86963|ac|1) Hamiltonian path; 2) O(n^2)
+86963|ac|1) Hamiltonian path problem; 2) n^2
+86969|ac|sqrt(480)
+87597|ac|1) not invertible; 2) 1
+87601|ac|sqrt(8)
+87609|ac|1) Weierstrass; 2) t/sqrt(1+t^2)
+87667|ac|Napoleon; Fermat-Torricelli point
+87677|ac|1) ln(1+sqrt2)/ln2; 2) Sierpinski gasket
+123045|ac|sqrt(3)/(sqrt(3)+2)
+86931|rj|2 to 1
+86935|rj|1) pi; 2) always smaller
+87560|rj|1:2
+54186|rm|
+86683|a|1) Tensegrity; 2) (T − Mg)/3
+86802|a|Y; -9
+123077|ac|eulerian trail, 2
+8034|ac|W; 5; Dirac delta
+8089|ac|QGP, color flavor locking
+11380|ac|W-, electron; lepton number
+11380|ac|W minus boson, electron, lepton number
+11453|ac|type II, flux tubes, london penetration depth
+25065|ac|strong force, gravity, electroweak
+25065|ac|strong, gravity, electroweak theory
+70356|ac|(3,-1) at omega and (2,3) at 3 omega
+86693|ac|ccw, 0.2 N, 0.012 N m
+86717|ac|von karman vortex street, Z
+86717|ac|karman vortices, Z
+86731|ac|equal, 1 only, 1
+86736|ac|Z, 0 J
+86741|ac|wheatstone, 15 kiloohms
+86743|ac|2, 4, 8, 4
+86743|ac|2 V, 4 V, 8 V, 4 V
+86752|ac|harmonic oscillator, raising operator, hermite
+86765|ac|2
+86778|ac|feynman diagram, double beta decay, majorana fermion
+86778|ac|feynman, double beta minus decay, majorana
+86785|ac|couette, laminar
+86795|ac|X, space-like, light cones
+86806|ac|electron neutrino and positron, W+
+86820|ac|feynman, annihilation and pair production
+86822|ac|feynman, virtual
+86834|ac|MOSFET, depletion layer, left to right
+86840|ac|r^-4
+86840|ac|1/r^4
+86870|ac|He-4 and Na-23
+86683|rj|tensegrity, (T+Mg)/3
+86800|rj|V, X
+86919|a|1) 6,000; 2) 500
+86958|a|7.3 × 10^-10
+87575|rm|
+118044|a|I) FAST FOURIER TRANSFORM; II) 295 HZ
+86883|ac|positron, electron neutrino; N-15
+86883|ac|positron and electron neutrino; nitrogen 15
+86886|ac|1 m; 4 oscillations
+86893|ac|1 - wave vector; 2 - first Brillouin zone
+86917|ac|0.375 mu_0 into the page
+86946|ac|1) Karman vortex street; 2) 10^2
+86957|ac|2k ln 2
+86957|ac|2k ln(2)
+86965|ac|body centered cubic; (0 2 0); rhombic dodecahedron
+86965|ac|1) bcc; 2) (0,2,0); 3) rhombic dodecahedron
+87538|ac|1) cyclotron; 2) 24
+87552|ac|A charge density, B electric field, C voltage; depletion zone; exciton
+87558|ac|impedance; 0.25 rad/s; 400 J
+87565|ac|PMNS; neutrino oscillations; 1
+87571|ac|plane couette flow; rotational
+87585|ac|1) hawking radiation; 2) black hole information paradox; 3) bekenstein bound
+87587|ac|diode; red schottky, blue p-n diode
+87651|ac|1) kaons; 2) OZI
+87655|ac|490 kW; 40 degrees
+87657|ac|spin glass; ferromagnetic
+87661|ac|viscoelastic material
+87664|ac|flash; 0.375; zeotropic blend
+87675|ac|I) our universe; II) black hole; III) parallel universe; IV) white hole
+87675|ac|I) right exterior; II) black hole interior; III) left exterior; IV) white hole interior
+87682|ac|moving coil galvanometer
+87682|ac|d'Arsonval galvanometer
+97027|ac|mu
+118009|ac|ccw; 2F(R2-R1)/(3*M*R1^2)
+118009|ac|counterclockwise; (2F/(3M R1^2))(R2-R1)
+118015|ac|wormhole; 2, 3, 4, 1
+118015|ac|I) Einstein Rosen bridge; II) event horizon, black hole, wormhole, white hole
+118032|ac|triple point and critical point; undercooling; supercritical fluid
+122967|ac|1) gravitational lensing; 2) hyperbolic
+122993|ac|diode; twice T
+123019|ac|positron; virtual; compton
+123019|ac|1) antielectron; 2) virtual; 3) compton effect
+123081|ac|capacitor; series resonance; decrease
+123111|ac|dihedral group D6
+123111|ac|6mm
+86919|rj|-6000; 500
+86958|rj|6.1 x 10^-10
+86958|rj|6.1e-10
+87552|rj|A is electric field, B is charge density, C is voltage; depletion region; exciton
+118015|rj|I) Einstein–Rosen bridge; II) 2, 4, 3, 1
+118015|rj|I) Einstein–Rosen bridge; II) 1, 3, 4, 2
+118032|rj|I) critical point, triple point; II) supercooling; III) supercritical fluid
+122993|rj|1) diode; 2) T/2

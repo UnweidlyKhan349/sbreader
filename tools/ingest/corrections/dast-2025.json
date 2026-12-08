@@ -143,7 +143,7 @@
 {"i":32748,"m":29},
 {"i":32749,"m":30,"set":{"a.t":"an esker is a thin ridge of rock typically formed when two glaciers erode parallel U-shaped valleys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32750,"m":31,"set":{"a.t":"The resonance stabilized anion formed after the binding of triphenylphosphine can deprotonate and thus intensify the nucleophile, in addition to deprotonating an unstable intermediate formed by the attack of the alcohol on the triphenylphosphine."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":32751,"m":32,"set":{"q":"The polycyclic aromatic hydrocarbon pentacene, containing 5 fused benzene rings, can be modeled as a 2-dimensional particle in a box with width 5d and height d. Give the quantum numbers n_x and n_y for both the HOMO and LUMO of pentacene according to this model","a.t":"HOMO: n_x = 9, n_y = 1; LUMO: n_x = 3, n_y = 2","im":[{"f":"dast-2025/32751.webp","w":1228,"h":429}]},"order":["s","f","qt","n","q","a","im","pg"]},
+{"i":32751,"m":32,"set":{"q":"The polycyclic aromatic hydrocarbon pentacene, containing 5 fused benzene rings, can be modeled as a 2-dimensional particle in a box with width 5d and height d. Give the quantum numbers n_x and n_y for both the HOMO and LUMO of pentacene according to this model","a.t":"HOMO: n_x = 9, n_y = 1; LUMO: n_x = 3, n_y = 2","a.ac":["homo 9,1; lumo 3,2"],"im":[{"f":"dast-2025/32751.webp","w":1228,"h":429}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":32752,"m":33,"set":{"a.ac":["independent, independent, dependent"]}},
 {"i":32753,"m":34},
 {"i":32754,"m":35},
@@ -445,7 +445,7 @@
 {"i":70397,"m":23,"set":{"f":"SA"}},
 {"i":70398,"m":37,"set":{"f":"SA"}}],
 [
-{"i":70400,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":11,"q":"The diagram shown depicts a concerted single-molecule isomerization reaction, switching between two isomers, A and B. A macroscale experiment demonstrated that the equilibrium constant of the conversion from A to B is 0.7. Given that the x-axis is indicative of time, answer the following two questions: 1) What is the time-calculated equilibrium constant for the conversion from A to B, to the nearest decimal place?; 2) Does this system satisfy the ergodic hypothesis?","a":true,"a.t":"1) 0.3; 2) NO","im":[{"f":"dast-2025/70400.webp","w":1400,"h":518}]},"order":["s","f","qt","n","q","a","im"]}],
+{"i":70400,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":11,"q":"The diagram shown depicts a concerted single-molecule isomerization reaction, switching between two isomers, A and B. A macroscale experiment demonstrated that the equilibrium constant of the conversion from A to B is 0.7. Given that the x-axis is indicative of time, answer the following two questions: 1) What is the time-calculated equilibrium constant for the conversion from A to B, to the nearest decimal place?; 2) Does this system satisfy the ergodic hypothesis?","a":true,"a.t":"1) 0.3; 2) NO","a.ac":["0.3, not ergodic"],"im":[{"f":"dast-2025/70400.webp","w":1400,"h":518}]},"order":["s","f","qt","n","q","a","im"]}],
 [
 {"i":70402,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":5,"q":"What is the resulting atom when Uranium-235 undergoes alpha decay, beta minus decay, then alpha decay again?","a":true,"a.t":"Actinium-227"},"order":["s","f","qt","n","q","a"]},
 {"i":70404,"m":21,"set":{"a.t":"8/125","a.ac":["0.064"]}},

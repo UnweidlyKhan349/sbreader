@@ -1,4 +1,7 @@
 [
+{"rl": "DE 7", "r": 12, "u": "https://drive.google.com/file/d/1Kut8q3mZhyi_cKlNnXOVm6dNKcMDZUhJ/view","q":[
+{"i":118011,"s":"math","qt":"bonus","n":12,"f":"SA","q":"Shown in the image are two pictures. Answer the following three questions about the pictures: I) What is the genus of the picture on the left? II) Given that the picture on the left has 32 faces and 32 vertices, how many edges does it have? III) In the picture on the right, find the Euler characteristic of the black shape, assuming red portions represent holes.","a":{"t":"I) 1; II) 64; III) −14"},"im":[{"f":"lost-3-hs/118011.webp","w":1400,"h":690}],"x":"The black disk has 8 red holes and the white notch is open to the outside, so chi = 1 - 8 = -7."}
+]},
 {"rl": "Finals 2", "r": 14, "u": "https://drive.google.com/file/d/1LTKPynFrJKq6wGnFL0yOVUbEssxr_Yf0/view","q":[
 {"i":97019,"s":"math","qt":"bonus","n":12,"f":"SA","q":"If f(x)+f(1-x)=x^2 for all real x, find the integral from 0 to 1 of f(x).","a":{"t":"1/6"},"x":"Setting x=0 and x=1 gives f(0)+f(1)=0 and =1, so no such function exists"}
 ]}

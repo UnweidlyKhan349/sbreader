@@ -13,5 +13,8 @@
 ]},
 {"rl": "Playoff Round 6 WSBT", "r": 6, "u": "https://lebot.djiang.xyz/packets/WSBT/Playoff%20Round%206%20WSBT.pdf","q":[
 {"i":31022,"s":"math","f":"MC","qt":"tossup","n":15,"q":"In hyperbolic geometry, for a line L, a point P not on L, and a plane containing both L and P, which of the following is always true?","a":{"t":"There are at least 2 distinct lines through P parallel to L","l":"X"},"c":{"W":"There are at least 3 distinct lines through P parallel to L","X":"There are at least 2 distinct lines through P parallel to L","Y":"There are at most 3 distinct lines through P parallel to L","Z":"There are at most 2 distinct lines through P parallel to L"},"pg":9,"x":"Hyperbolic geometry has infinitely many parallels through P, so both at least 3 and at least 2 are true"}
+]},
+{"rl": "Playoff Round 8 WSBT", "r": 8, "u": "https://lebot.djiang.xyz/packets/WSBT/Playoff%20Round%208%20WSBT.pdf","q":[
+{"i":31098,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"Using the image that represents the sarcomere of a striated muscle cell. Answer the following 3 questions. 1) Identify all of the locations that do not shorten during muscle contraction. 2) What are the names for the locations numbered 2, 5, and 7 3) What elastic protein connects the thick filaments to the Z disc","a":{"t":"1) H zone, Z line, and I band; 2) Thick and thin filaments; 3) Titin","ac":["Myosin and actin"],"rj":["H band"]},"im":[{"f":"wsbt/31098.webp","w":1080,"h":522}],"pg":5,"x":"Key does not fit the question: H zone and I band shorten during contraction, and structures 2, 5 and 7 are the H zone, Z disc and I band, not thick and thin filaments"}
 ]}
 ]
