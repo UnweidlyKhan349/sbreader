@@ -24607,3 +24607,32 @@
 115564|q|["rotational period is dependent on their mass","pulsation period is dependent on their luminosity"]
 115785|q|["rotational period is dependent on their mass","pulsation period is dependent on their luminosity"]
 99784|a|2 sin x cos x
+120625|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+120651|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+120652|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+120826|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+120938|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+121641|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+101856|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+121907|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+121911|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+122091|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+119572|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+118251|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+118413|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+117363|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+117423|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+117502|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+117583|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+114900|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+115522|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+113544|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+111023|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+111568|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+98273|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+99283|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+99275|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+91918|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+90494|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+113477|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+99311|rm|asks for a definition or description, keyed with a phrase a player could word many ways

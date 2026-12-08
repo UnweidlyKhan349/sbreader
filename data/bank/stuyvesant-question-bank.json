@@ -519,7 +519,6 @@
 {"rl":"Biology","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":98271,"s":"bio","f":"SA","qt":"tossup","n":235,"q":"The broad climatic zones that Earth's environments are organized into are called","a":{"t":"BIOMES"},"pg":13},
 {"i":98272,"s":"bio","f":"SA","qt":"bonus","n":235,"q":"What biome makes up the majority of NY State?","a":{"t":"temperate forest biome","ac":["temperate deciduous forest","deciduous forest"]},"pg":13},
-{"i":98273,"s":"bio","f":"SA","qt":"tossup","n":236,"q":"What is climax vegetation?","a":{"t":"The dominant type of vegetation in a biome"},"pg":42},
 {"i":98274,"s":"bio","f":"SA","qt":"bonus","n":236,"q":"What is the climax vegetation of the tundra?","a":{"t":"Mosses and/or lichens"},"pg":42},
 {"i":98275,"s":"bio","f":"MC","qt":"tossup","n":237,"q":"What is the main function of a vacuole in a cell?","c":{"W":"storage","X":"coordination","Y":"synthesis of molecules","Z":"release of energy"},"a":{"t":"storage","l":"W"},"pg":11},
 {"i":98276,"s":"bio","f":"MC","qt":"bonus","n":237,"q":"If 15% of a DNA sample is made up of thymine, T, what percentage is made up of cytosine, C?","c":{"W":"15%","X":"35%","Y":"70%","Z":"85%"},"a":{"t":"35%","l":"X"},"pg":11},
@@ -1390,14 +1389,12 @@
 {"i":99516,"s":"ess","f":"SA","qt":"tossup","n":2,"q":"What is the term for the point at which Earth is closest to the moon?","a":{"t":"Perigee"},"pg":658},
 {"i":99517,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"If planet A is twice as close to the sun as planet B, how many times brighter does the sun appear on planet A than planet B?","a":{"t":"4"},"pg":658}]},
 {"rl":"Earth and Space","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
-{"i":99275,"s":"ess","f":"SA","qt":"tossup","n":3,"q":"What is a front?","a":{"t":"boundary between two air masses"},"pg":577},
 {"i":99277,"s":"ess","f":"SA","qt":"tossup","n":4,"q":"What is the closest star to the solar system, 4.25 light years away from the sun?","a":{"t":"Proxima Centauri","ac":["Proxima","Alpha Centauri C"]},"pg":558},
 {"i":99278,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"On approximately which two days of the Gregorian calendar do full moons most commonly appear?","a":{"t":"15th and 16th of each month"},"pg":558},
 {"i":99279,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"What is the speed of light in km/hr, in scientific notation, to 2 decimal places?","a":{"t":"1.08 × 10^9"},"pg":586},
 {"i":99280,"s":"ess","f":"MC","qt":"bonus","n":5,"q":"How many sub levels does Cesium have?","c":{"W":"9","X":"10","Y":"11","Z":"12"},"a":{"t":"12","l":"Z"},"pg":586},
 {"i":99281,"s":"ess","f":"SA","qt":"tossup","n":6,"q":"In which hemisphere are constellations named after scientific instruments?","a":{"t":"Southern"},"pg":605},
 {"i":99282,"s":"ess","f":"SA","qt":"bonus","n":6,"q":"What is the latin name for the constellation that the big dipper is a part of?","a":{"t":"Ursa Major"},"pg":605},
-{"i":99283,"s":"ess","f":"SA","qt":"tossup","n":7,"q":"What is the angle of insolation?","a":{"t":"The angle at which light hits the earth"},"pg":559},
 {"i":99284,"s":"ess","f":"MC","qt":"bonus","n":7,"q":"Which of the following locations can have an angle of insolation of 90 degrees?","c":{"W":"20 degrees N","X":"40 degrees N","Y":"60 degrees N","Z":"30 degrees S"},"a":{"t":"20 degrees N","l":"W"},"pg":559}]},
 {"rl":"Earth and Space","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
 {"i":99518,"s":"ess","f":"SA","qt":"tossup","n":8,"q":"What is the name of the tectonic plate that is currently undergoing subduction under the South American plate, responsible for the Andes mountains?","a":{"t":"Nazca"},"pg":714}]},
@@ -1437,7 +1434,6 @@
 {"i":99307,"s":"ess","f":"MC","qt":"tossup","n":23,"q":"What happens as air rises?","c":{"W":"It gets warmer","X":"It gets colder","Y":"The temperature fluctuates","Z":"Nothing"},"a":{"t":"It gets colder","l":"X"},"pg":534},
 {"i":99309,"s":"ess","f":"SA","qt":"tossup","n":24,"q":"What is the main driving force behind all erosion?","a":{"t":"Gravity"},"pg":547},
 {"i":99310,"s":"ess","f":"SA","qt":"bonus","n":24,"q":"What type of body of water causes erosion to happen quickly?","a":{"t":"fast flowing streams and rivers"},"pg":547},
-{"i":99311,"s":"ess","f":"SA","qt":"tossup","n":25,"q":"What determines a mineral's properties?","a":{"t":"The internal arrangement of its atoms"},"pg":582},
 {"i":99312,"s":"ess","f":"SA","qt":"bonus","n":25,"q":"What type of currents cause plates to move in the mantle?","a":{"t":"Convection currents","ac":["mantle convection"]},"pg":582},
 {"i":99313,"s":"ess","f":"MC","qt":"tossup","n":26,"q":"In the Northern Hemisphere, the Coriolis force deflects in which direction?","c":{"W":"Up","X":"Down","Y":"Right","Z":"Left"},"a":{"t":"Right","l":"Y"},"pg":548},
 {"i":99314,"s":"ess","f":"SA","qt":"bonus","n":26,"q":"What is the altitude of Polaris equal to?","a":{"t":"Your latitude","ac":["latitude","the observer's latitude"]},"pg":548},

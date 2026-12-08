@@ -21,6 +21,7 @@
 {"i":126560,"qt":"tossup","n":278,"s":"bio","f":"SA","q":"All bacteria belong to which kingdom?","a":{"t":"MONERA"},"x":"Dated: the answer has changed or may change"}
 ]},
 {"rl": "Biology · 1992", "r": null, "u": "https://www.csun.edu/~vceed002/ref/games/questions/97_biol.pdf","q":[
+{"i":90494,"s":"bio","f":"SA","qt":"tossup","n":126,"q":"What is the whale's baleen?","a":{"t":"THE STRAINER IN ITS MOUTH"},"pg":77,"x":"asks for a definition or description, keyed with a phrase a player could word many ways"},
 {"i":126561,"qt":"tossup","n":284,"s":"bio","f":"MC","q":"What is the name of the blood vessels to the legs?","c":{"W":"mesenteric","X":"coronary","Y":"renal","Z":"iliac"},"a":{"t":"iliac","l":"Z"},"x":"Also asked in ScibowlDB HW, where it is played (question 93166)"},
 {"i":126562,"qt":"tossup","n":310,"s":"bio","f":"MC","q":"A plant bending toward sunlight is an example of which of the following?","c":{"W":"release of energy","X":"metabolism","Y":"phototaxis","Z":"reproduction"},"a":{"t":"phototaxis","l":"Y"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":126564,"qt":"tossup","n":393,"s":"bio","f":"SA","q":"In biology, which classification category contains the largest number of organisms?","a":{"t":"KINGDOM"},"x":"Dated: the answer has changed or may change"}
@@ -56,6 +57,7 @@
 {"i":126584,"qt":"tossup","n":262,"s":"ess","f":"SA","q":"In terms of the mass of material ejected into the atmosphere, what is the name of the largest volcanic eruption of this century, and where was it located?","a":{"t":"MOUNT PINATUBO, PHILIPPINES"},"x":"Dated: the answer has changed or may change"}
 ]},
 {"rl": "General Science · 1991", "r": null, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2009/09/general-science.pdf","q":[
+{"i":91918,"s":"bio","f":"SA","qt":"tossup","n":63,"q":"What is osteoporosis?","a":{"t":"LOSS OF CALCIUM FROM BONES","ac":["LOSS OF BONE DENSITY","BONE LOSS","loss of bone mass","decrease in bone density","porous bones"]},"pg":11,"x":"asks for a definition or description, keyed with a phrase a player could word many ways"},
 {"i":126585,"qt":"tossup","n":74,"s":"ess","f":"SA","q":"What weather phenomenon causes more deaths in the U.S. annually than any other except lightning?","a":{"t":"TORNADOES"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":126586,"qt":"tossup","n":75,"s":"bio","f":"SA","q":"Unlike rodents, the rabbit has how many incisor teeth?","a":{"t":"FOUR"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":126587,"qt":"tossup","n":76,"s":"phys","f":"MC","q":"As you go down into a well, your weight:","c":{"W":"increases slightly","X":"decreases slightly","Y":"remains exactly the same"},"a":{"t":"decreases slightly","l":"X"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},

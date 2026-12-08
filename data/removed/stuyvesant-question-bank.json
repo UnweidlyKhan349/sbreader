@@ -64,7 +64,12 @@
 {"i":98240,"s":"bio","f":"MC","qt":"tossup","n":210,"q":"Which of the following is thought to have underwent secondary endosymbiosis?","c":{"W":"Ciliate","X":"Dinoflagellates","Y":"Diatoms","Z":"Algae"},"a":{"t":"Algae","l":"Z"},"x":"Both dinoflagellates and diatoms arose by secondary endosymbiosis and Algae is too vague, so there is no single right choice."},
 {"i":98519,"s":"bio","f":"SA","qt":"tossup","n":224,"q":"In which two process of cellular does carbon dioxide released?","a":{"t":"Co2 is released in the link reaction and in the Krebs cycle"},"x":"The answer is an explanation, not a short answer"},
 {"i":98267,"s":"bio","f":"SA","qt":"tossup","n":231,"q":"What is the main respiratory pigment of skeletal muscle cells?","a":{"t":"MYOGLOBIN"},"x":"Also asked in NSB Regs, where it is played (question 56294)"},
-{"i":98269,"s":"bio","f":"SA","qt":"tossup","n":232,"q":"What scientist in 1936, building on the discoveries of Szent-Gyorgyi, postulated the basic reactions of the tricarboxylic acid cycle?","a":{"t":"KREBS"},"x":"Also asked in NSB Regionals 2002 Set B, where it is played (question 88507)"},
+{"i":98269,"s":"bio","f":"SA","qt":"tossup","n":232,"q":"What scientist in 1936, building on the discoveries of Szent-Gyorgyi, postulated the basic reactions of the tricarboxylic acid cycle?","a":{"t":"KREBS"},"x":"Also asked in NSB Regionals 2002 Set B, where it is played (question 88507)"}
+]},
+{"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
+{"i":98273,"s":"bio","f":"SA","qt":"tossup","n":236,"q":"What is climax vegetation?","a":{"t":"The dominant type of vegetation in a biome"},"pg":42,"x":"asks for a definition or description, keyed with a phrase a player could word many ways"}
+]},
+{"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
 {"i":98293,"s":"bio","f":"MC","qt":"tossup","n":248,"q":"Which of the following tissues is MOST directly responsible for the increased diameter of a tree trunk from year to year:","c":{"W":"apical meristem","X":"pericycle","Y":"vascular cambium","Z":"pith"},"a":{"t":"vascular cambium","l":"Y"},"x":"Also asked in NSB Regs, where it is played (question 57810)"},
 {"i":98294,"s":"bio","f":"SA","qt":"bonus","n":248,"q":"Name all of the following 3 metabolic processes which directly require oxygen: glycolysis; alcohol fermentation; electron transport system","a":{"t":"ELECTRON TRANSPORT SYSTEM"},"x":"Also asked in NSB Regs, where it is played (question 57811)"}
 ]},
@@ -137,13 +142,16 @@
 {"i":99104,"s":"chem","f":"MC","qt":"bonus","n":219,"q":"A certain chemical reaction involves reactants A and B and one product C. Reactant A and product C are both gases and reactant B is liquid water. The concentration of A, B, and C are 0.1 M, 0.5 M and 0.01 M respectively. If the order of the equilibrium constant is 3 and the coefficient in front of C in the chemical reaction was 2, what is the value of the equilibrium constant K?","c":{"W":"0.0001","X":"0.005","Y":"0.05","Z":"0.001"},"a":{"t":"0.001","l":"Z"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "Earth and Space", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
-{"i":99276,"s":"ess","f":"SA","qt":"bonus","n":3,"q":"How does a cold front form?","a":{"t":"cold air moves in and pushes warm air up"},"pg":577,"x":"The answer is an explanation, not a short answer"}
+{"i":99275,"s":"ess","f":"SA","qt":"tossup","n":3,"q":"What is a front?","a":{"t":"boundary between two air masses"},"pg":577,"x":"asks for a definition or description, keyed with a phrase a player could word many ways"},
+{"i":99276,"s":"ess","f":"SA","qt":"bonus","n":3,"q":"How does a cold front form?","a":{"t":"cold air moves in and pushes warm air up"},"pg":577,"x":"The answer is an explanation, not a short answer"},
+{"i":99283,"s":"ess","f":"SA","qt":"tossup","n":7,"q":"What is the angle of insolation?","a":{"t":"The angle at which light hits the earth"},"pg":559,"x":"asks for a definition or description, keyed with a phrase a player could word many ways"}
 ]},
 {"rl": "Earth and Space", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
 {"i":99287,"s":"ess","f":"MC","qt":"tossup","n":11,"q":"The San Andreas fault is what specific type of fault line?","c":{"W":"Transform plate boundary","X":"Normal fault","Y":"Reverse fault","Z":"Strike slip fault"},"a":{"t":"Strike slip fault","l":"Z"},"x":"San Andreas is both a transform plate boundary and a strike slip fault so two choices are correct"}
 ]},
 {"rl": "Earth and Space", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
-{"i":99308,"s":"ess","f":"SA","qt":"bonus","n":23,"q":"How are winds named?","a":{"t":"By the direction they are coming in"},"pg":534,"x":"The answer is an explanation, not a short answer"}
+{"i":99308,"s":"ess","f":"SA","qt":"bonus","n":23,"q":"How are winds named?","a":{"t":"By the direction they are coming in"},"pg":534,"x":"The answer is an explanation, not a short answer"},
+{"i":99311,"s":"ess","f":"SA","qt":"tossup","n":25,"q":"What determines a mineral's properties?","a":{"t":"The internal arrangement of its atoms"},"pg":582,"x":"asks for a definition or description, keyed with a phrase a player could word many ways"}
 ]},
 {"rl": "Earth and Space", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
 {"i":99379,"s":"ess","f":"MC","qt":"tossup","n":65,"q":"Which of the following is a sedimentary rock:","c":{"W":"slate","X":"marble","Y":"basalt","Z":"sandstone"},"a":{"t":"sandstone","l":"Z"},"x":"Also asked in NSB Regs, where it is played (question 56006)"},

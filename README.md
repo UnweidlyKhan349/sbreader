@@ -12,15 +12,15 @@ Created by **Henry Lu** ([UnweidlyKhan349](https://github.com/UnweidlyKhan349) o
 
 Under the hood it's a static site (a searchable question database, a solo buzzer trainer, a peer-to-peer multiplayer mode, and starred questions kept per device) written in plain HTML/CSS/JS, with no build step, JavaScript framework or server of its own to run, so it can be deployed straight to GitHub Pages or any static host. The optional extras use a [Supabase](https://supabase.com) project: accounts, the Multiplayer room list and relay, and question reports, through the database schema in `supabase/schema.sql`, plus one small Edge Function that hands out TURN logins for Multiplayer (`supabase/functions/turn-credentials`). Without a project everything else still works. Its look follows [QB Reader](https://www.qbreader.org/), the quizbowl reader: Bootstrap 5.3's stylesheet (a copy of 5.3.8 served by the site itself, `css/bootstrap.min.css`) with Light, Night and Auto themes.
 
-**Current question bank: 107,469 questions from 115 sets** (58,184 tossups / 49,285 bonuses; 66,113 short answer / 41,356 multiple choice), including **601 visual questions** whose figures (607 images) are shown with the question. Every question links to where it's published, and 62,960 of those links open the packet at the question's page or line.
+**Current question bank: 107,440 questions from 115 sets** (58,168 tossups / 49,272 bonuses; 66,084 short answer / 41,356 multiple choice), including **601 visual questions** whose figures (607 images) are shown with the question. Every question links to where it's published, and 62,950 of those links open the packet at the question's page or line.
 
 | Subject | Questions |
 |---|---|
-| Biology | 23,523 |
-| Earth & Space | 22,523 |
-| Physics | 21,047 |
+| Biology | 23,512 |
+| Earth & Space | 22,507 |
+| Physics | 21,046 |
 | Math | 17,184 |
-| Chemistry | 20,244 |
+| Chemistry | 20,243 |
 | Energy | 2,948 |
 
 This README covers what the site does, how it's built, the data format, and how to run and test it. Where the questions came from and how they were cleaned is in [docs/data-history.md](docs/data-history.md), the per-tournament counts are in [docs/tournaments.md](docs/tournaments.md), and site changes are in [CHANGELOG.md](CHANGELOG.md).
@@ -482,7 +482,7 @@ Questions are read on screen, not heard, so the bank stores each one the way a p
 - **A multiple-choice question has no accept list**. Multiple choice is graded by the letter or the exact choice text and nothing else, so an "also accept" on its card promised an answer that would be marked wrong.
 - **An accept or reject entry is an answer, never a sentence about answers**. No leading "or" / "and" (`or lurch` → `lurch`), no "must specify …", "either answer", "equivalent forms", "and any variation"; a "do not accept" filed under accept moves to the reject list; an entry that repeats the key or another entry is dropped. Two kinds of note stay because the grader or the player uses them: an order note ("in any order", "in that order"), and a range or class the player can override on ("ANYTHING BETWEEN 90 AND 95").
 - **Alternates go in the accept list, not in the key**: a key printed `A or B`, `A/B` (two names for one thing) or `A (or B)` is stored as `A` with `B` accepted, and an accept entry holds one alternate, not `B or C`. Left as printed: an "or" that joins the two halves of one answer (`x = 0 or x = 9` becomes `x = 0 AND x = 9` when both are required), "one of …" keys, lists, and a slash that belongs to the answer.
-- **A key is something a player can type**. A question that asks for an explanation (a reason, a purpose, how something works, a definition or the difference between two things: "Why …?", "What is the use of …?", "What is a ground blizzard?") and is keyed with a sentence is left out of the bank, however short the sentence (`They are condensation nuclei that absorb water`). A question that asks for a fact but wraps it in a sentence has its key cut down to the fact, with the sentence kept as an accept (`IT WILL DECREASE` → `DECREASE`, `IT FORMS A BLACK HOLE` → `BLACK HOLE`, `THE WOMAN IS 53 YEARS OLD, THE DAUGHTER IS 31 YEARS OLD` → `53 AND 31`): the grader needs the key's words, so "decrease" was marked wrong against `IT WILL DECREASE`.
+- **A key is something a player can type**. A question that asks for an explanation (a reason, a purpose, how something works, a definition or the difference between two things: "Why …?", "What is the use of …?", "What is a ground blizzard?") and is keyed with a sentence is left out of the bank, however short the sentence (`They are condensation nuclei that absorb water`), and so is one keyed with a description in place of a sentence (`A measure of the star's brightness` for "What is the magnitude of a star?"), unless the definition has only one wording (`THE STUDY OF ARACHNIDS`). A question that asks for a fact but wraps it in a sentence has its key cut down to the fact, with the sentence kept as an accept (`IT WILL DECREASE` → `DECREASE`, `IT FORMS A BLACK HOLE` → `BLACK HOLE`, `THE WOMAN IS 53 YEARS OLD, THE DAUGHTER IS 31 YEARS OLD` → `53 AND 31`): the grader needs the key's words, so "decrease" was marked wrong against `IT WILL DECREASE`.
 - **No notes in brackets in a key**: an order note moves to the accept list as `in any order` / `in that order` (the grader reads those), `(only)`, `(ALL)`, `(or equivalent)`, `(Solution = …)`, `(answer must be negative)` are dropped, and `(NOT 56)` becomes a reject. A bracket that is part of the answer stays (`ATP (ADENOSINE TRIPHOSPHATE)`), as do the "name any N" forms (`(ANY TWO) …`, `… (any 3)`).
 - **The key starts with the answer**: no "ANSWER:" in front, no choice letter on a short-answer key (`Y) ECCENTRICITY` → `ECCENTRICITY`), no bracket left open by a note that was cut away, and no full stop after a short key (`CARBONIC.` → `CARBONIC`; a key that is a whole sentence keeps its own).
 

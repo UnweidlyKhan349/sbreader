@@ -38,7 +38,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Earth and Space Scrimmage 2025 | 337 |  | hs |
 | ESBOT 1 | 558 |  | hs |
 | ESBOT 2 | 589 | 30 | hs |
-| Evan Zhong Study Sets | 154 |  | hs |
+| Evan Zhong Study Sets | 152 |  | hs |
 | Fall 2023 | 635 | 22 | hs |
 | FE!M 2025 | 595 | 5 | hs |
 | GWHS Rounds | 772 |  | hs |
@@ -59,7 +59,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | LOST 3 MS | 485 | 18 | ms |
 | MEHS Rounds | 759 |  | hs |
 | MHS Rounds | 823 |  | hs |
-| Mira Loma Question Database | 15,570 |  | hs |
+| Mira Loma Question Database | 15,563 |  | hs |
 | MIT 2020 | 596 |  | hs |
 | MIT 2021 | 596 |  | hs |
 | MIT 2022 | 647 |  | hs |
@@ -74,7 +74,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | MOSFET 2024 | 601 |  | hs |
 | Mosfet1 | 587 |  | hs |
 | National Chemistry Bowl Fall 2026 | 425 |  | hs |
-| National Ocean Sciences Bowl | 519 |  | hs |
+| National Ocean Sciences Bowl | 517 |  | hs |
 | NCB 2026 | 284 |  | hs |
 | NESB | 990 |  | hs |
 | NNHS Rounds 2020-21 | 776 |  | hs |
@@ -99,15 +99,15 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | SBST | 637 |  | hs |
 | SBST (Spring) | 610 |  | hs |
 | SCB 2025 | 476 | 1 | hs |
-| scibowl.com Submissions | 4,065 |  | hs |
+| scibowl.com Submissions | 4,053 |  | hs |
 | ScibowlDB HW | 2,054 |  | hs |
-| Science Bowl Subject Sets 1991–93 | 3,289 |  | hs |
+| Science Bowl Subject Sets 1991–93 | 3,287 |  | hs |
 | SMH 2025 | 507 | 11 | hs |
 | SMH 2026 | 618 | 17 | hs |
 | SSBT 2023 | 549 | 9 | hs |
 | Stanford 2025 | 642 |  | hs |
 | Stanford 2026 | 643 |  | hs |
-| Stuyvesant Question Bank | 2,149 |  | hs |
+| Stuyvesant Question Bank | 2,145 |  | hs |
 | Summer 2019 | 117 |  | hs |
 | Texas Sci Bowl 2025 | 648 |  | hs |
 | THUMB 2025 | 205 |  | hs |
@@ -119,4 +119,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 370 | 5 | hs |
 | WSBT | 454 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (115)** | **107,469** | **601** | |
+| **Total (115)** | **107,440** | **601** | |

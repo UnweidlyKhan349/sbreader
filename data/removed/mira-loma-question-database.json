@@ -156,6 +156,9 @@
 {"rl": "All Topic Questions 5 · copy 2", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/pool/AllXTopicXQuestionsX5.round","q":[
 {"i":101825,"s":"math","f":"SA","qt":"bonus","n":12,"q":"Solve the following exponential equation 4x = (1/2)x-3","a":{"t":"x =1"},"pg":1,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
+{"rl": "AnishERSC_Week1Part2", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/AnishERSC_Week1Part2.doc","q":[
+{"i":101856,"s":"ess","f":"SA","qt":"tossup","n":6,"q":"In relation to streams, what does competence measure?","a":{"t":"Maximum particle size it can carry"},"x":"asks for a definition or description, keyed with a phrase a player could word many ways"}
+]},
 {"rl": "AnishMATH_Week1Part2 · copy 1", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/AnishMATH_Week1Part2.doc","q":[
 {"i":101895,"s":"math","f":"SA","qt":"tossup","n":1,"q":"When using polar coordinates, the generic graph of represents the graph of what?","a":{"t":"Conic Section"},"x":"Equation is missing from the question."},
 {"i":101897,"s":"math","f":"SA","qt":"tossup","n":3,"q":"What is x if log_x49 = 6.","a":{"t":"Cube root of 7"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
@@ -1072,6 +1075,7 @@
 {"rl": "SCIENCE BOWL BIO QUESTIONS 1 PDF", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/SCIENCEXBOWLXBIOXQUESTIONSX1XPDF.pdf","q":[
 {"i":111015,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"What is the most common term for the substance recognized as foreign and able to elicit antibody production:","a":{"t":"ANTIGEN"},"x":"Also asked in NSB Regionals 2002 Set B, where it is played (question 88193)"},
 {"i":111019,"s":"bio","f":"SA","qt":"tossup","n":4,"q":"What does the cell theory state in its most basic form","a":{"t":"THE CELL IS THE FUNDAMENTAL UNIT OF LIFE"},"x":"The answer is an explanation, not a short answer"},
+{"i":111023,"s":"bio","f":"SA","qt":"tossup","n":6,"q":"What is the definition of genetics","a":{"t":"Science of heredity and variation in organisms"},"x":"asks for a definition or description, keyed with a phrase a player could word many ways"},
 {"i":111027,"s":"bio","f":"SA","qt":"tossup","n":8,"q":"How many major systems are there in the human body","a":{"t":"5 (nervous, respiratory, immune, endocrine, circulatory)"},"x":"Standard count is 11 organ systems; \"5\" depends on an unstated list and the key holds an explanation"},
 {"i":111041,"s":"bio","f":"SA","qt":"tossup","n":15,"q":"What is the definition of microbiology","a":{"t":"STUDY OF LIFE THAT IS TOO CANNOT BE SEEN BY HUMAN EYE"},"x":"The answer is an explanation, not a short answer"},
 {"i":111052,"s":"bio","f":"MC","qt":"bonus","n":20,"q":"How long ago is the earliest evidence of life we have","c":{"W":"1.2 million years","X":"2.5 million years","Y":"3.8 million years","Z":"5 million years"},"a":{"t":"3.8 million years","l":"Y"},"x":"All choices are in million years but earliest evidence of life is about 3.8 billion years old."},
@@ -1400,6 +1404,7 @@
 {"i":111563,"s":"energy","f":"SA","qt":"bonus","n":19,"q":"In Wind power, the greater the number of wind farms, the lower the capacity factor – why?","a":{"t":"That is because the best sites get developed first, and subsequent development goes onto sites with poorer wind characteristics, thus reducing the average capacity factor"},"x":"The answer is an explanation, not a short answer"},
 {"i":111565,"s":"energy","f":"SA","qt":"bonus","n":20,"q":"Where is China proposing to build world's largest Solar Power Plant?","a":{"t":"in the Mongolian desert will generate enough electricity to power three million homes"},"x":"The answer is an explanation, not a short answer"},
 {"i":111566,"s":"energy","f":"SA","qt":"bonus","n":21,"q":"What is the capacity of the large Solar Power Plant China is planning to build?","a":{"t":"2-gigawatt"},"x":"no identifiable plant: which large solar plant China is planning is unspecified and time dependent"},
+{"i":111568,"s":"chem","f":"SA","qt":"bonus","n":22,"q":"What is Coal liquefaction process?","a":{"t":"the process of producing synthetic liquid fuels from coal. (syncrude)"},"x":"asks for a definition or description, keyed with a phrase a player could word many ways"},
 {"i":111572,"s":"phys","f":"SA","qt":"bonus","n":24,"q":"Energy efficiency is defined as?","a":{"t":"The amount of energy extracted from a system divided by the total energy you put into the system"},"x":"The answer is an explanation, not a short answer"}
 ]},
 {"rl": "Science Bowl Earth Science PDF", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/ScienceXBowlXEarthXScienceXPDF.pdf","q":[
@@ -1517,6 +1522,7 @@
 ]},
 {"rl": "Science Bowl Questions 11-18-10", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/ScienceXBowlXQuestionsX11-18-10.docx","q":[
 {"i":113474,"s":"ess","f":"SA","qt":"bonus","n":9,"q":"In what year were faults recognized as the main source of earthquakes","a":{"t":"1855"},"x":"Not science (place-name geography or minor history)"},
+{"i":113477,"s":"ess","f":"SA","qt":"bonus","n":11,"q":"What is the cause of tidal waves","a":{"t":"the gravitational interactions between the Sun, Moon, and Earth"},"x":"asks for a definition or description, keyed with a phrase a player could word many ways"},
 {"i":113493,"s":"ess","f":"SA","qt":"bonus","n":19,"q":"What is happening inside the Earth where the deepest earthquakes occur?","a":{"t":"the Earth's crust is being subducted into the Earth's mantle"},"x":"The answer is an explanation, not a short answer"},
 {"i":113495,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"In kilometers, how long is the Andes Mountain Range?","a":{"t":"7, 564"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
@@ -1527,6 +1533,7 @@
 {"i":113528,"s":"energy","f":"MC","qt":"tossup","n":12,"q":"What percentage of oil is used in automobiles?","c":{"W":"22 %","X":"35 %","Y":"55 %","Z":"75 %"},"a":{"t":"55 %","l":"Y"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":113532,"s":"energy","f":"SA","qt":"bonus","n":14,"q":"What is the formula for power?","a":{"t":"Power = work done / time interval"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":113539,"s":"phys","f":"SA","qt":"bonus","n":18,"q":"If a hot piece of lead is put in water at room temperature, where will the heat flow?","a":{"t":"the heat will flow out of the lead, into the water"},"x":"The answer is an explanation, not a short answer"},
+{"i":113544,"s":"phys","f":"SA","qt":"tossup","n":21,"q":"What is gravitational potential energy","a":{"t":"potential energy due to elevated position"},"x":"asks for a definition or description, keyed with a phrase a player could word many ways"},
 {"i":125471,"qt":"tossup","n":26,"s":"ess","f":"MC","q":"What type of energy heats the Earth?","c":{"W":"electromagnetic energy","X":"nuclear energy","Y":"potential energy","Z":"chemical energy"},"a":{"t":"nuclear energy","l":"X"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "Science Bowl Questions 2 Lightning Round", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/unparsed/ScienceXBowlXQuestionsXX2XXLightningXRound.docx","q":[
@@ -1868,7 +1875,8 @@
 {"i":115504,"s":"chem","f":"SA","qt":"tossup","n":15,"q":"What weighs more, one mol of carbon or on mol of oxygen carbon oxygen they are the same it is impossible to tell","a":{"t":"y) a cell that can infinitely replicate"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":115511,"s":"bio","f":"SA","qt":"tossup","n":17,"q":"How many chromosomes are in the human body?","a":{"t":"34"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":115514,"s":"math","f":"SA","qt":"tossup","n":18,"q":"What is ln? The common log The natural log The infinitive log The imaginary log","a":{"t":"x) natural log"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
-{"i":115521,"s":"bio","f":"SA","qt":"tossup","n":20,"q":"What is the euthermia An muscle under the tounge The bone inside one's arm The human body temperature The amount of energy stored in one ATP","a":{"t":"y) the human body temperature"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"i":115521,"s":"bio","f":"SA","qt":"tossup","n":20,"q":"What is the euthermia An muscle under the tounge The bone inside one's arm The human body temperature The amount of energy stored in one ATP","a":{"t":"y) the human body temperature"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":115522,"s":"bio","f":"SA","qt":"bonus","n":20,"q":"What is the basal body temperature","a":{"t":"The lowest temperature a human reaches while sleeping"},"x":"asks for a definition or description, keyed with a phrase a player could word many ways"}
 ]},
 {"rl": "Sciencebowl Assorted 2", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/unparsed/SciencebowlXAssortedX2.doc","q":[
 {"i":115150,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"What is the biological name for a compound in which a central metal atom is surrounded by two planar cyclopentadienyl ligands?","a":{"t":"Heme Unit"},"x":"Question describes a metallocene, which is not heme, and has no biological name."}
@@ -2487,7 +2495,8 @@
 {"rl": "science bowl · 2009-11-02", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/archive/411.txt.mail","q":[
 {"i":114877,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"What characteristic separates Animalia from the other kingdoms?","a":{"t":"eukaryotic, multicellular, no cell walls, or they are all motile"},"x":"The answer is an explanation, not a short answer"},
 {"i":114881,"s":"bio","f":"SA","qt":"bonus","n":9,"q":"What does the Cell Theory state?","a":{"t":"The cell is the fundamental unit of life"},"x":"The answer is an explanation, not a short answer"},
-{"i":114897,"s":"bio","f":"MC","qt":"bonus","n":18,"q":"Mult. Choice: Which of the following animals can clone itself?","c":{"W":"Sea Anemone","X":"cow","Y":"starfish","Z":"cat"},"a":{"t":"Sea Anemone","l":"W"},"x":"Both sea anemones and starfish can reproduce asexually by cloning."}
+{"i":114897,"s":"bio","f":"MC","qt":"bonus","n":18,"q":"Mult. Choice: Which of the following animals can clone itself?","c":{"W":"Sea Anemone","X":"cow","Y":"starfish","Z":"cat"},"a":{"t":"Sea Anemone","l":"W"},"x":"Both sea anemones and starfish can reproduce asexually by cloning."},
+{"i":114900,"s":"bio","f":"SA","qt":"tossup","n":20,"q":"What is the Guthrie Test?","a":{"t":"a medical test performed on newborn infants to detect phenylketonuria"},"x":"asks for a definition or description, keyed with a phrase a player could word many ways"}
 ]},
 {"rl": "science bowl · 2012-01-14", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/archive/215.txt.mail","q":[
 {"i":114904,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"What is the bond order of a nitrate ion?","a":{"t":"4/3"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
