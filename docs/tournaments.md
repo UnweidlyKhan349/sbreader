@@ -59,7 +59,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | LOST 3 MS | 485 | 18 | ms |
 | MEHS Rounds | 759 |  | hs |
 | MHS Rounds | 823 |  | hs |
-| Mira Loma Question Database | 15,608 |  | hs |
+| Mira Loma Question Database | 15,589 |  | hs |
 | MIT 2020 | 596 |  | hs |
 | MIT 2021 | 596 |  | hs |
 | MIT 2022 | 647 |  | hs |
@@ -119,4 +119,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 370 | 5 | hs |
 | WSBT | 454 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (115)** | **107,509** | **601** | |
+| **Total (115)** | **107,490** | **601** | |

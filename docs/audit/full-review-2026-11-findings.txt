@@ -59992,3 +59992,1473 @@
 117282|not|Le Chatelier's principle ;; salting out effect
 117284|alt|weak base and hydroxide ion
 117284|not|1 ;; 2
+101739|alt|Adamian ;; Hovannes Adamyan
+101766|alt|Lake Assal ;; Assal
+101816|alt|Mount Vinson ;; Vinson
+101968|alt|Friendship Seven
+101968|not|Freedom 7 ;; Liberty Bell 7
+102270|not|5 millisieverts ;; 500 millisieverts
+102342|q|["Philipines","Philippines"]|spelling of Philippines
+102342|alt|Marianas Trench ;; Mariana
+102392|alt|Harald zur Hausen ;; Luc Montagnier ;; Francoise Barre-Sinoussi
+102459|alt|EPA ;; Environmental Protection Agency
+102519|alt|Millennium Problems ;; Millennium Prize
+102555|alt|PRC
+102588|alt|TX
+102643|alt|Fukushima ;; Fukushima Daiichi ;; Fukushima nuclear disaster
+102912|q|["feul","fuel"]|spelling of fuel
+104255|alt|10 percent ;; 10
+104255|not|15% ;; 85%
+104294|alt|Mead
+104439|alt|Pauling
+104639|alt|nuclear ;; nuclear power
+105229|alt|horse
+105760|alt|Australia, US, India, China
+105773|q|["Phillipines","Philippines"]|spelling of Philippines
+105792|alt|Three Gorges Dam ;; Three Gorges
+105796|alt|three ;; statement 3
+105807|a|TWO-THIRDS (ABOUT 66%)|surface mining is about two-thirds of US coal, not 33% (which is one-third)
+105809|alt|94 ;; 94 percent
+105838|rm||garbled question and outdated: more than two tidal barrages now operate commercially (e.g. Sihwa in South Korea)
+105922|alt|NM
+106072|alt|Space Shuttle Challenger
+106073|alt|Soviet Union
+106176|alt|Edwin Aldrin ;; Aldrin
+106184|alt|Jordan ;; the Jordan River
+106217|q|["Norbert Weiner","Norbert Wiener"]|the founder of cybernetics is Norbert Wiener
+106223|q|["Syndenham","Sydenham"]|the physician is Thomas Sydenham
+106225|q|["how many acres of tropical rainforest","how many hectares of tropical rainforest"]|choices are in hectares, not acres
+106270|alt|Maxim ;; Hiram S. Maxim
+106271|alt|Mead
+106279|alt|Kay
+106280|q|["Samuel Compton","Samuel Crompton"]|the spinning mule was invented by Samuel Crompton
+106296|q|["Samuel Compton","Samuel Crompton"]|the inventor is spelled Samuel Crompton
+106348|alt|Jung ;; Carl Gustav Jung
+106348|not|Sigmund Freud
+106350|alt|USSR
+106350|not|United States
+106352|alt|Armstrong
+106381|a|ALBERT EINSTEIN|Fermi is wrong in ALSO ACCEPTED; Einstein wrote the 1905 mass-energy paper
+106381|not|Max Planck ;; Enrico Fermi
+106515|alt|Sergei Korolev ;; Korolev ;; Sergey Korolyov
+106522|alt|oil, natural gas, coal ;; coal, oil, natural gas ;; petroleum, coal, natural gas
+106535|alt|hydroelectric, wind, solar
+106545|alt|electromechanical
+106823|alt|Earth rise
+106935|alt|Cerro Aconcagua ;; Mount Aconcagua
+106949|alt|Marconi
+107288|alt|Fermilab ;; Fermi Lab ;; FNAL
+107331|alt|EEZ
+107355|alt|Bell Telephone Laboratories ;; Bell Laboratories ;; Bell
+107388|alt|Nyquist-Shannon sampling theorem ;; Nyquist theorem ;; sampling theorem
+107420|alt|Sankey
+107556|alt|1 ;; one ;; the first
+107556|not|1 and 2 ;; 2 only
+107640|alt|BF Skinner ;; Skinner
+108448|alt|hydropower ;; hydro ;; hydroelectricity
+108694|alt|Suez Isthmus
+108800|alt|Midsummer Night's Dream
+108808|alt|Lunik 2 ;; Luna II
+108894|alt|159 ;; 159 L
+108894|not|42 liters ;; 119 liters
+108896|not|3 and 4 ;; 1 and 3
+108923|alt|residential, commercial, industrial, transportation
+108939|alt|WI
+109120|alt|intermittent energy ;; intermittent
+109182|alt|smart grid
+109188|alt|PA
+109260|alt|Helios Prototype
+109324|alt|Westinghouse AP1000
+109336|alt|baseload ;; base load ;; baseload power
+109960|alt|hypertext markup language
+109962|alt|Eugen Warming ;; Warming
+110147|alt|Dvorak keyboard
+110173|alt|0b1111
+110173|not|1110 ;; 10000
+110177|alt|National Television System Committee
+110177|not|PAL ;; SECAM
+110316|alt|Scientific Revolution
+110374|alt|solar ;; solar energy
+110634|alt|BMP ;; .bmp
+110673|a|4, 1, 2, 3|US now produces more oil than Saudi Arabia (US about 13+ million bpd crude vs Saudi under 11), so order is Brazil, China, Saudi Arabia, US
+110673|alt|Brazil, China, Saudi Arabia, United States
+110689|alt|wind ;; wind energy ;; wind turbines
+110848|alt|uniform resource locator
+110852|alt|Baikal
+111502|alt|photovoltaics
+111515|alt|William Grove ;; Grove
+111566|rm||no identifiable plant: which large solar plant China is planning is unspecified and time dependent
+111569|alt|pipelines
+111574|alt|Cleveland ;; Cleveland Ohio
+111909|alt|Oppenheimer ;; Robert Oppenheimer
+111934|alt|cut, color, clarity, carat
+112218|alt|Yuri Gagarin ;; Gagarin
+112236|alt|J. Craig Venter ;; Venter
+112538|alt|Mike ;; Operation Ivy Mike
+112767|alt|US ;; USA ;; America
+112778|rm||out of date: the US now out-produces Saudi Arabia and Russia, so the keyed order is no longer true
+112803|alt|People's Republic of China ;; PRC
+112970|alt|Kyoto ;; Kyoto treaty
+112970|not|Montreal Protocol ;; Paris Agreement
+112971|alt|Montreal ;; Montreal treaty
+112971|not|Kyoto Protocol
+112981|alt|Three Gorges ;; 3 Gorges Dam
+113016|alt|2 ;; Chernobyl and Fukushima
+113016|not|1 ;; 3
+113040|alt|M. King Hubbert
+113525|rm||incomplete question: burning fossil fuels also generates heat and CO2, so no single answer
+113678|q|["Ghandi","Gandhi"]|spelling of Gandhi
+113691|alt|Gagarin ;; Yuri Gagarin
+113690|not|2003 ;; 2006
+113708|alt|Szilard
+114067|alt|hydropower ;; hydroelectricity ;; hydro
+114080|alt|Goodyear
+114184|alt|Marshall
+114238|alt|Pluto
+114244|alt|Goddard ;; Robert Goddard
+114369|alt|GBR ;; The Great Barrier Reef
+114405|alt|Beginners All-purpose Symbolic Instruction Code
+114431|alt|700 megabytes ;; 700
+114548|alt|1024 bytes ;; 1,024
+114549|alt|Allen ;; Paul G. Allen
+114552|alt|hard drive ;; HDD ;; hard disk drive
+114567|alt|the printing press ;; movable type printing press
+114568|a|Johannes Gutenberg|the printer's name is spelled Gutenberg
+114568|alt|Gutenberg ;; Johann Gutenberg
+114569|alt|USA ;; US ;; America
+114586|alt|Martin Cooper ;; Cooper
+114667|alt|Neuberg ;; Carl Neuberg
+114707|alt|Iran and Russia
+114718|alt|Euclid and Leibniz
+115005|alt|compiler
+115011|a|The John von Neumann Architecture|the name is John von Neumann, not Jon Von Neumann
+115011|alt|von Neumann architecture ;; Von Neumann
+115020|alt|Alfred Nobel ;; portrait of Nobel
+115021|alt|Alan Turing
+115022|alt|WWII ;; World War II ;; World War Two
+115024|a|OPEN SYSTEMS INTERCONNECTION|OSI stands for Open Systems Interconnection, not Interconnect
+115024|alt|Open Systems Interconnection
+115025|alt|Common Business-Oriented Language
+115026|alt|Formula Translator ;; Formula Translation
+115125|a|3, 1, 2, 5, 4|out of date: Japan's nuclear output has fallen below South Korea's, so order is UK, Japan, South Korea, France, USA
+115125|alt|UK, Japan, South Korea, France, USA
+115230|alt|Rachel Carson ;; Carson
+115254|alt|2 ;; two ;; twice
+115255|alt|8
+115256|alt|1,024
+115274|alt|unconscious ;; the unconscious
+115277|alt|17th ;; seventeenth century ;; 1600s
+115291|alt|three
+115450|alt|Earl Sutherland ;; Sutherland
+115465|alt|three
+115467|alt|van 't Hoff ;; Jacobus van't Hoff ;; van't Hoff
+115469|q|["Paleothilic","Paleolithic"]|spelling of Paleolithic
+115469|alt|Old Stone Age
+115499|alt|Gagarin
+115508|rm||garbled and false: no state provides free WiFi to all residents and Nevada is not the most wired city
+115927|alt|Krebs ;; Edmond Fischer ;; Edmond H. Fischer
+116036|alt|Andrew Fire ;; Craig Mello ;; Mello
+116730|alt|Spitzer ;; SST
+116777|alt|1 and 2 ;; fluidized bed combustion and coal gasification
+117229|alt|Yucca ;; Yucca Mtn
+117341|alt|TRIUMF
+97538|alt|1 and 3 ;; 1, 3 ;; one and three
+97538|not|1 and 2 ;; 1 only
+97550|alt|2 and 3 ;; 2, 3
+97551|alt|zircons
+97563|a|Z|ice-core O-18 to O-16 rises with warming, so W means warmer; fewer spruce versus grass pollen fits cooling
+97569|alt|70 ;; 70 percent ;; 0.7
+97574|alt|128 ;; 128 solar luminosities
+97575|alt|2, 3
+97601|alt|LHB ;; Lunar Cataclysm
+97602|alt|the Nice model
+97609|alt|Strombolian and Hawaiian ;; 1, 3
+97610|alt|W Virginis stars ;; W Vir variables ;; W Virginis
+97641|alt|Roche radius ;; Roche
+97662|alt|fiord
+97674|alt|Erratics and Paternoster Lakes ;; 1, 2
+97675|alt|Wolf Rayet ;; WR stars
+97695|alt|Roche
+97701|alt|fiord
+97704|alt|Wolf Rayet ;; WR stars
+97712|alt|1, 2
+97713|alt|2 ;; two
+97717|alt|1 ;; one
+97726|alt|1, 3
+97727|a|128|answer is 128 (L proportional to M^3.5, 4^3.5 = 128); explanation removed from key
+97739|alt|1, 3
+97747|alt|1 ;; one
+97763|alt|1e10 ;; 10 to the 10
+97777|alt|stellar occultation
+97794|rm||two choices correct: higher O-18 in carbonate and lower alkenone unsaturation both indicate cooling
+97812|alt|1 ;; one
+97813|alt|3 ;; three
+97825|alt|1, 3
+97836|alt|625 nm
+97837|alt|T dwarf ;; T ;; class T
+97837|not|L dwarf ;; Y dwarf
+97849|alt|Rayleigh Taylor ;; RT instability
+97862|alt|1, 2
+97863|not|0.35 ;; 35
+97875|alt|3 ;; Haiti
+97876|alt|1 ;; one
+97886|alt|Hill sphere
+97887|alt|1, 2 ;; luminosity and radius
+97899|alt|komatiites
+97912|alt|1 ;; one
+97913|alt|3 ;; three
+97937|alt|1
+97961|alt|1, 2
+97962|alt|spherical
+97974|alt|1, 2, 4 ;; Bellatrix, Rigel, and Betelgeuse
+97985|alt|nonconformity
+97986|alt|750 nm
+97999|alt|JWST ;; Webb ;; James Webb Telescope
+98011|alt|RR Lyrae ;; RR Lyr
+98012|alt|1 ;; one
+98024|alt|super bubble
+98035|alt|2, 3
+98036|alt|3 ;; three
+99275|alt|the boundary between two air masses
+99277|alt|Proxima ;; Alpha Centauri C
+99279|alt|1.08e9 ;; 1.08 x 10^9
+99279|not|1.08 x 10^8 ;; 3.00 x 10^5
+99281|alt|southern hemisphere
+99288|alt|P and S ;; primary and secondary
+99290|alt|basaltic, andesitic, rhyolitic ;; basalt, andesite, rhyolite
+99291|q|["Morianes","Moraines"]|spelling of moraines
+99294|alt|clastic ;; clastic rocks
+99296|alt|Proxima ;; Proxima Centauri
+99302|alt|G2 ;; G2V
+99306|alt|zero ;; none
+99312|alt|convection ;; mantle convection
+99314|alt|latitude ;; the observer's latitude
+99319|alt|3 K ;; 3 kelvin ;; 3
+99320|alt|M dwarf ;; red dwarfs ;; M-type
+99324|alt|sundogs ;; sun dog ;; mock suns
+99331|alt|A horizon ;; topsoil ;; A
+99336|alt|1 ;; one
+99338|alt|igneous ;; igneous rocks
+99341|alt|Pacific ;; the Pacific Ocean
+99345|alt|it increases ;; rises
+99346|alt|radio detection and ranging
+99348|alt|NAC ;; North Atlantic Drift
+99348|not|Gulf Stream
+99349|alt|S wave ;; secondary wave
+99350|not|100 times ;; 31 times
+99351|alt|24 hours ;; 1 day ;; 23 hours 56 minutes
+99362|alt|plate tectonic theory ;; tectonics
+99363|alt|ellipse ;; elliptical orbit
+99366|alt|blue-white
+99366|not|red ;; white
+99367|alt|JWST ;; Webb ;; James Webb
+99368|alt|iron oxide ;; rust ;; oxidized iron
+99369|alt|Johannes Kepler
+99372|alt|all of them ;; all four ;; 1, 2, 3, 4
+99378|alt|4, 3, 1, 2
+99384|alt|Si
+99389|alt|Halley ;; Comet Halley
+99390|alt|the Cassini Division
+99392|alt|Hale-Bopp ;; Hale Bopp
+99394|alt|pebbles, sand, silt, clay ;; 3 1 2 4
+99395|alt|pedalfers and pedocals
+99396|alt|sodium and chlorine ;; sodium and chloride ;; chloride and sodium
+99524|a|Calcium carbonate|key lists moderator notes and extra rock names; the compound is calcium carbonate
+101216|a|Xenon poisoning|"reactor slagging" listed as accepted is not a name for xenon poisoning
+99398|alt|Titan and Ganymede ;; Ganymede, Titan
+99400|alt|oxygen, silicon, aluminium ;; oxygen silicon aluminum
+99406|not|mesosphere
+99408|alt|thermosphere and stratosphere
+99412|alt|march equinox
+99424|alt|mercury, venus, earth, mars
+99450|not|iridium
+99459|alt|27
+99459|not|29 days ;; 28 days
+99462|alt|CO2 ;; carbon dioxide gas
+99495|alt|4 and 2 ;; vernal equinox and autumnal equinox
+99498|alt|ITCZ ;; inter tropical convergence zone
+99501|alt|saturated zone ;; phreatic zone
+99593|alt|nitrogen ;; 4 ;; N2
+99578|not|1:2 ;; 3:4
+100486|alt|AXPs ;; AXP
+100487|alt|SGRs ;; soft gamma repeaters
+100496|alt|tidal locking ;; synchronous rotation
+100497|alt|rilles
+100506|alt|Miller-Urey experiment ;; Miller-Urey
+100685|alt|SiO2
+100709|alt|Indian and Eurasian plates ;; Indian and Eurasian
+100815|alt|derecho
+100819|alt|aurora ;; aurora borealis
+100816|not|aphelion
+100847|not|counterclockwise
+100822|alt|23.5 degrees ;; 23.4
+100860|not|limestone
+101166|alt|gale force
+101232|alt|laccolith
+101253|alt|lunar regolith
+101248|alt|mineral fiber asbestos
+101688|a|X|4.8-5.4 miles (7.7-8.7 km) is high-cloud height, which fits cirrocumulus; altostratus is a mid-level cloud below about 7 km
+102224|a|Chaparral|key is misspelled
+102242|q|["A type of slip-strike fault","A type of strike-slip fault"]|strike-slip is the correct term
+101256|alt|protoplanetary disc ;; proplyd
+101341|alt|class B ;; type B
+101341|not|A
+101365|not|Uranus
+101384|alt|Roche lobes
+101386|alt|neutron star
+101398|alt|inner Lagrangian point ;; L1 point
+101400|alt|anomalistic
+101401|alt|Proxima b ;; Proxima Centauri B
+101408|alt|pitch, roll, yaw ;; yaw, pitch, roll
+101410|not|cleavage
+101429|not|Jurassic ;; Triassic
+101431|alt|Tropic of Cancer ;; 23.5 degrees north
+101432|alt|Milankovitch cycles
+101439|alt|spicule
+101466|alt|long wall mining
+101490|not|Io
+101502|alt|ephemeral stream ;; intermittent streams
+101504|alt|artesian well
+101608|alt|Bailys beads ;; Baily beads
+101619|alt|Ar
+101632|alt|Mira ;; Mira Ceti
+101660|alt|Eta Aquariids
+101685|alt|chert
+101697|alt|Altair and Vega
+101710|not|Deneb
+101735|not|laccolith ;; dike
+101759|alt|Sirius A ;; Dog Star
+101796|alt|Proxima Centauri
+101824|alt|dark nebulae
+101852|not|sea level
+101858|alt|oxbow ;; oxbow bend
+101862|alt|the water table
+101870|not|calving ice
+101871|alt|aretes ;; arete
+101872|alt|cirque lake
+101877|not|Holocene ;; Pliocene
+101882|alt|transform boundaries ;; transform
+101883|alt|divergent ;; divergent plate boundary
+101884|alt|convergent ;; collision boundary
+101887|alt|Tuzo Wilson ;; John Tuzo Wilson
+101889|alt|mantle plumes ;; plume
+101891|alt|paleomagnetism
+101893|alt|2
+101911|alt|starburst
+101912|alt|lobate scarp
+101925|alt|type 2 ;; Type II
+101927|alt|geostrophic wind
+101936|not|Oberon ;; Umbriel
+101938|alt|horst
+101949|not|Vega
+101950|alt|Eddington luminosity
+101963|alt|RR Lyrae ;; RR Lyrae stars
+101965|alt|Steno ;; Niels Stensen
+101972|alt|Olbers paradox ;; Olbers' paradox
+101974|not|cirrus
+101985|alt|Wegener-Bergeron-Findeisen process ;; ice crystal process
+101997|alt|the terminator
+101999|alt|35 ppt ;; 35
+101999|not|3.5 ;; 350
+102007|alt|cosmological principle
+102008|alt|Babcock
+102021|alt|brown dwarf
+102021|not|red dwarfs
+102048|alt|2 pc ;; 2 parsec
+102059|alt|HII region ;; H2 region
+102071|alt|spiral galaxies
+102124|alt|convection ;; convective current
+102138|alt|Mohorovicic discontinuity ;; Mohorovicic
+102151|alt|nebula, protostar, red supergiant, supernova, neutron star
+102169|alt|Wegener
+102174|alt|mica
+102200|alt|asthenosphere
+102206|alt|Hydra constellation
+102212|alt|Taurus the bull
+102219|alt|benthic ;; benthos
+102229|alt|Jupiter's Ganymede
+102229|not|Titan ;; Callisto
+102257|alt|Rigil Kentaurus and Toliman ;; Alpha Cen
+102265|alt|Pleiades ;; M45 ;; Seven Sisters
+102280|alt|circumpolar ;; circumpolar stars
+102282|not|stratosphere ;; mantle
+102295|not|Csb ;; Cfa
+102312|alt|Argo ;; the ship Argo
+102327|alt|Earth's moon
+102329|alt|onshore breeze
+102329|not|land breeze
+102374|alt|Hydra and Nix ;; Nix, Hydra
+102373|alt|Charon and Pluto
+102376|alt|glacial depositional landforms ;; deposition landforms
+102650|q|["Trangulum","Triangulum"]|Triangulum galaxy is misspelled in a choice
+102674|rm||Limonite, cobaltite and hematite are not ferromagnetic either, so Bornite is not the only correct choice
+102810|a|TEPHRA|Moderator note about pyroclasts left in the key
+105239|a|SCHWARZSCHILD RADIUS EQUATION|Misspelled name; it is Schwarzschild
+105239|alt|Schwarzschild radius ;; Schwarzschild equation
+105301|rm||Minimum tornado speed depends on the scale (65 mph at EF0, 40 mph only on the old F-scale), so the question has no single answer
+105420|q|["pyncocline","pycnocline"]|Pycnocline is misspelled in a choice
+102407|alt|5 ;; 5 pc
+102407|not|50 parsecs ;; 0.2 parsecs
+102412|not|bearing ;; declination
+102421|alt|Herschel ;; Sir William Herschel
+102421|not|John Herschel ;; Caroline Herschel
+102423|alt|geostrophic ;; geostrophic winds
+102423|not|gradient wind
+102424|not|azimuth ;; heading
+102437|alt|Mercalli scale ;; Mercalli ;; modified Mercalli scale
+102437|not|Richter scale
+102454|alt|21 cm ;; 21 cm line ;; hydrogen line
+102468|alt|Oberon and Titania ;; Titania, Oberon
+102471|alt|intertropical convergence zone ;; ITCZ
+102471|not|Hadley cell
+102485|alt|right-lateral strike-slip ;; dextral strike-slip ;; right lateral strike slip
+102485|not|left-lateral strike-slip ;; thrust fault
+102502|alt|the termination shock ;; heliospheric termination shock
+102530|alt|Rayleigh Taylor ;; RT instability ;; Rayleigh-Taylor
+102530|not|Kelvin-Helmholtz instability
+102532|alt|roche moutonnée ;; roches moutonnees
+102544|not|BWk ;; BSh
+102553|alt|Umbriel, Titania, Oberon, Miranda, Ariel
+102557|alt|drumlin swarms ;; drumlin swarm ;; drumlin field
+102560|alt|spectroscopic binary ;; spectroscopic binary stars
+102560|not|eclipsing binaries ;; visual binaries
+102591|alt|extinction and reddening ;; reddening, extinction
+102592|alt|1, 2 ;; 2 and 1
+102592|not|1, 2, and 3 ;; 2 and 3
+102600|alt|Christiaan Huygens ;; Christian Huygens
+102600|not|Cassini ;; Galileo
+102601|alt|Cassini Division ;; Cassini gap ;; Cassini's gap
+102601|not|Encke gap ;; Encke division
+102608|alt|longwall ;; long wall mining
+102612|alt|lighthouse ;; the lighthouse model
+102613|alt|O ;; OIII
+102626|alt|Van Allen belts ;; Van Allen radiation belts ;; Van Allen belt
+102638|alt|16 ;; 16 megahertz ;; 16.0 MHz
+102638|not|4 MHz ;; 6.4 MHz
+102639|alt|methane hydrate ;; methane clathrate ;; methane clathrates
+102661|alt|pericenter
+102661|not|apoapsis ;; aphelion
+102662|not|TRITON, EARTH, PLUTO, MERCURY
+102673|alt|aluminium ;; Al
+102673|not|iron
+102685|not|sill ;; lopolith
+102727|alt|Crab ;; M1
+102733|alt|plasma tail ;; gas tail
+102733|not|dust tail
+102762|alt|plutonic ;; intrusive igneous ;; intrusive igneous rock
+102762|not|extrusive ;; volcanic
+102773|alt|10 pc ;; 10 parsecs
+102773|not|100 ;; 1
+102774|alt|1 and 4 ;; flux and apparent magnitude ;; apparent magnitude, flux
+102774|not|luminosity and flux ;; absolute magnitude and luminosity
+102790|alt|positron and neutrino ;; positrons and neutrinos ;; neutrinos and positrons
+102790|not|electron and neutrino ;; electron and antineutrino
+102791|alt|2 seconds ;; 2 s
+102791|not|170,000 years ;; 8 minutes
+102820|alt|thermohaline ;; THC ;; global conveyor belt
+102820|not|Ekman transport ;; Gulf Stream
+102831|not|aquifer ;; aquitard
+102832|alt|medial ;; medial moraines
+102832|not|lateral moraine ;; terminal moraine
+102842|alt|all four ;; F, G, K, M ;; all
+102862|not|laccolith ;; stock
+102863|not|batholith ;; sill
+102873|not|till ;; dune
+102874|alt|2 and 3 ;; porous and calcareous ;; calcareous, porous
+102874|not|heterogeneous and porous
+102891|alt|Neptune and Uranus ;; Uranus, Neptune
+102891|not|Jupiter and Saturn
+102892|not|Uranus
+102904|alt|Phanerozoic and Paleozoic ;; Phanerozoic, Paleozoic
+102904|not|Precambrian ;; Mesozoic era
+102917|not|nutation ;; precession
+102937|alt|helium core flash ;; the helium flash
+102951|alt|eclipsing binaries ;; eclipsing variable ;; eclipsing binary star
+102951|not|spectroscopic binary ;; Cepheid
+102952|alt|Beta Persei
+102953|not|downburst ;; macroburst
+102955|alt|Phoenix Mars Lander ;; Phoenix lander
+102955|not|Pathfinder ;; Spirit
+102966|alt|SN 2003fg ;; SNLS-03D3bb
+102968|alt|geologic system ;; systems
+102978|not|Spica ;; Denebola
+102979|alt|Sickle ;; Sickle of Leo
+102979|not|Big Dipper ;; Summer Triangle
+102987|alt|white dwarf star ;; white dwarfs
+102987|not|neutron star ;; planetary nebula
+102989|not|petrography ;; mineralogy
+103002|alt|85 ;; 85 percent
+103002|not|50% ;; 15%
+103003|alt|Beaufort wind scale ;; Beaufort
+103003|not|Fujita scale ;; Saffir-Simpson scale
+103004|alt|hurricane force
+103004|not|storm ;; violent storm
+103005|alt|22 degree halo ;; solar halo
+103005|not|corona ;; sun dog
+103015|alt|pulsar
+103015|not|magnetars ;; quasars
+103016|alt|decay of its magnetic field ;; magnetic field decay
+103018|alt|seven
+103020|alt|six ;; 6 magnitudes
+103020|not|5 ;; 7
+103029|not|Vesta ;; Pallas
+103034|alt|drumlin and roche moutonnee ;; 1, 3
+103034|not|2 and 4 ;; 1 and 4
+103035|alt|erratics ;; glacial erratic ;; erratic
+103072|alt|stellar-mass black hole
+103072|not|neutron star ;; pulsar
+103109|alt|all ;; all three ;; 1, 2, 3
+103122|alt|2, 4 ;; 4 and 2
+103122|not|1 and 3 ;; 2 and 3
+103131|alt|zodiacal glow ;; the zodiacal light
+103131|not|airglow ;; aurora
+103141|alt|unified model of AGN ;; AGN unification
+103149|alt|sheeting ;; exfoliation weathering
+103149|not|frost wedging ;; spheroidal weathering
+103159|alt|diamond and fluorite ;; 2, 3 ;; fluorite and diamond
+103159|not|1 and 4 ;; 3 and 4
+103160|alt|Miller indices ;; Miller notation ;; Miller index notation
+103160|not|Mohs scale
+103168|alt|gossamer ring ;; gossamer ;; the gossamer rings
+103168|not|halo rings ;; main rings
+103177|alt|9 ;; nine times ;; 9x
+103177|not|3 ;; 12
+103187|alt|Roche's limit
+103187|not|Hill sphere ;; Roche lobe
+103198|alt|VEI ;; volcanic explosivity index
+103198|not|Richter scale ;; Mercalli scale
+103205|alt|100 million ;; 10^8 years ;; 100 Myr
+103205|not|1 billion years ;; 10 million years
+103214|alt|2, 3 ;; 3 and 2
+103214|not|1 and 4 ;; 1 and 2
+103223|alt|braided river ;; braided channel ;; braided
+103223|not|meandering stream ;; straight channel
+103241|alt|moving cluster ;; stellar kinematic group
+103241|not|stellar association ;; open cluster
+103250|alt|artesian ;; artesian well
+103250|not|unconfined aquifer
+103251|alt|all four ;; 1, 2, 3, 4 ;; all of them
+103255|alt|Kelvin-Helmholtz contraction ;; Kelvin Helmholtz mechanism ;; KH mechanism
+103255|not|Kelvin-Helmholtz instability ;; nuclear fusion
+103260|not|microburst ;; haboob
+103328|alt|chemical gradient
+103328|not|pressure gradient ;; temperature gradient
+103882|alt|Coriolis force ;; Coriolis
+103882|not|Doppler effect ;; Magnus effect
+103893|alt|Van Allen belts ;; radiation belts ;; Van Allen radiation belts
+103893|not|magnetosphere ;; bow shock
+103894|alt|dynamo theory ;; magnetic dynamo ;; dynamo effect
+103906|alt|hydrogen corona ;; hydrogen coma
+103917|alt|Oort ;; the Oort cloud
+103917|not|Kuiper belt ;; scattered disc
+103918|alt|Kuiper ;; the Kuiper belt ;; Edgeworth-Kuiper belt
+103918|not|Oort cloud ;; asteroid belt
+104082|not|ecotone ;; gradient
+104087|not|glucose ;; chitin
+104097|alt|Paleogene and Neogene ;; Paleogene, Neogene ;; Neogene, Paleogene
+104097|not|Tertiary and Quaternary ;; Cretaceous and Paleogene
+104225|alt|galactic rotation curve ;; rotation curves
+104225|not|light curve ;; Hertzsprung-Russell diagram
+104227|alt|1, 2 ;; 2 and 1
+104227|not|1, 2, and 3 ;; 2 and 3
+104228|alt|recombination epoch ;; hydrogen recombination
+104228|not|reionization ;; ionization
+104268|not|asthenosphere ;; crust
+104277|alt|neutron star and black hole ;; black hole and neutron star ;; neutron stars and black holes
+104277|not|white dwarf and neutron star ;; supernova
+104278|alt|Great Bear ;; UMa
+104278|not|Ursa Minor ;; Cassiopeia
+104281|alt|Ar
+104281|not|carbon dioxide ;; oxygen
+104282|alt|Kármán line ;; von Karman line ;; Karman
+104282|not|Armstrong limit ;; mesopause
+104291|alt|Little Bear ;; UMi
+104291|not|Ursa Major
+104292|alt|Jupiter and Mars ;; between Mars and Jupiter
+104292|not|Venus and Earth ;; Jupiter and Saturn
+104296|not|gold ;; platinum
+104305|not|Avebury ;; Newgrange
+104306|alt|76
+104306|not|86 years ;; 100 years
+104317|not|Nitrogen, Oxygen, Carbon Dioxide, Argon, Ozone
+104328|alt|helium and hydrogen ;; H and He ;; hydrogen, helium
+104328|not|hydrogen and oxygen ;; carbon and oxygen
+104329|alt|I, II, III ;; Pop I, Pop II, Pop III
+104329|not|III, II, I
+104338|alt|Rayleigh wave ;; R-waves
+104338|not|Love waves ;; P waves
+104410|not|mesopause ;; ionosphere
+104411|alt|dynamo effect ;; geodynamo theory ;; dynamo
+104412|alt|26000 ;; 26000 years ;; 25,800
+104412|not|41,000 ;; 100,000
+104413|alt|angular momentum conservation ;; conservation of angular momentum ;; law of angular momentum
+104413|not|conservation of linear momentum ;; conservation of energy
+104635|alt|coal, oil, natural gas ;; petroleum, coal, natural gas
+104635|not|coal, oil, and uranium
+104818|alt|heat pollution
+104818|not|eutrophication ;; thermal shock
+104924|alt|Mount Everest ;; Everest ;; top of Mount Everest
+104924|not|Dead Sea ;; Mount Kilimanjaro
+104925|alt|Nyos
+104925|not|Lake Monoun ;; Lake Kivu
+105108|not|caloric ;; aether
+105114|alt|microwaves ;; microwave radiation
+105114|not|infrared ;; visible light
+105120|alt|Priestley
+105120|not|Antoine Lavoisier ;; Carl Scheele
+105149|alt|Leidenfrost ;; Leidenfrost phenomenon
+105149|not|Mpemba effect ;; Marangoni effect
+105185|alt|infrared ;; IR ;; infrared light
+105185|not|ultraviolet ;; visible light
+105197|not|bitumen ;; kerosene
+105209|alt|Green River
+105209|not|Bakken Formation ;; Marcellus Shale
+105220|not|bauxite ;; spinel
+105221|alt|Planck epoch ;; Planck era
+105221|not|Grand unification epoch ;; Planck length
+105251|alt|hurricane ;; typhoon
+105251|not|tornado ;; monsoon
+105254|alt|god rays ;; sunbeams
+105254|not|anticrepuscular rays ;; sun pillar
+105262|not|thermocline ;; halocline
+105270|alt|high-energy gamma rays ;; VHE gamma rays
+105270|not|X-rays ;; ultraviolet
+105271|alt|1 ;; only 1 ;; just one
+105271|not|1 and 2 ;; 1 and 3
+105300|alt|all ;; all four ;; 1 2 3 4
+105300|not|cold and warm ;; 1 and 2
+105304|not|hackly fracture ;; splintery fracture
+105317|alt|core collapse supernova ;; Type II ;; type 2
+105317|not|Type Ia supernova ;; nova
+105321|alt|Great Dying ;; Permian-Triassic extinction ;; end-Permian extinction
+105321|not|Cretaceous-Paleogene ;; Triassic-Jurassic
+105324|alt|1000 ;; 1,000 feet ;; 1000 ft
+105324|not|100 feet ;; 10,000 feet
+105325|alt|neve
+105325|not|permafrost ;; hail
+105331|alt|pulsars, supernovae ;; supernovae and pulsars
+105331|not|pulsars and black holes ;; all of them
+105335|alt|crag and tail ;; crag-and-tail
+105335|not|drumlins ;; roche moutonnee
+105340|alt|open cluster ;; open star cluster
+105340|not|globular clusters ;; galaxies
+105348|not|brown dwarf ;; neutron star
+105366|alt|lunar libration ;; librations
+105366|not|precession ;; nutation
+105373|alt|gemstone ;; gems
+105373|not|minerals ;; rocks
+105374|alt|asteria
+105374|not|chatoyancy ;; adularescence
+105381|alt|absolute temperature ;; surface temperature
+105381|not|luminosity ;; frequency
+105390|not|Equuleus ;; Sagitta
+105398|alt|protons and electrons ;; electrons, protons ;; proton and electron
+105398|not|protons and neutrons ;; electrons and neutrons
+105417|alt|gamma-ray bursts ;; GRBs ;; gamma ray burst
+105417|not|X-ray bursts ;; fast radio bursts
+105421|alt|supervolcano ;; super volcano
+105421|not|shield volcano ;; stratovolcano
+105424|alt|P wave ;; compressional waves ;; pressure waves
+105424|not|S waves ;; Love waves
+105425|alt|frostquake ;; cryoseisms
+105425|not|tectonic earthquake ;; volcanic earthquake
+105432|alt|Chandrasekhar limit ;; Chandrasekhar mass
+105432|not|Tolman-Oppenheimer-Volkoff limit ;; Eddington limit
+105436|alt|Younger Dryas stadial ;; the Younger Dryas
+105436|not|Older Dryas ;; Little Ice Age
+105441|alt|SGR ;; soft gamma repeaters ;; soft gamma-ray repeater
+105441|not|anomalous X-ray pulsar ;; gamma ray burst
+105449|alt|neutrino
+105449|not|neutrons ;; positrons
+105450|alt|rain shadow ;; rain-shadow effect
+105450|not|orographic lift ;; Coriolis effect
+105457|alt|lunar nodes ;; ascending and descending nodes
+105457|not|apsides ;; equinoxes
+105459|alt|Nazca, Scotia, Caribbean ;; Caribbean, Nazca, Scotia ;; Nazca, Caribbean, Scotia
+105459|not|Cocos plate and Nazca plate
+105461|alt|500 nm ;; 500 ;; 483 nm
+105461|not|5000 nm ;; 50 nm
+105462|alt|kame
+105462|not|eskers ;; drumlins
+105490|a|Z|Carbon fusion needs a core of about 8 solar masses; silicon burning needs far more
+105517|a|15.8|A 3-magnitude difference is a flux ratio of 100^(3/5) = 15.8; working was left in the key
+105517|alt|15.6 ;; 16
+105518|a|ISOSTASY|Option letter left in the key
+105518|alt|isostatic equilibrium ;; isostatic balance
+105548|a|HELIOSTATS|Option letter left in the key
+105548|alt|heliostat
+105579|q|["moreconfirmed","more confirmed"]|Missing space between two words
+105625|rm||Flowering plants first appear in the Cretaceous and birds in the Jurassic, so no single period fits
+105635|rm||Both Amor and Apollo asteroids are near-Earth asteroids, so two choices are right
+105680|rm||Trade winds blow from the northeast in the north and the southeast in the south, so two choices are right
+105886|a|31,600|3 magnitudes is 10^4.5 = 31,600 times the energy; working was left in the key
+105886|alt|31623 ;; 10^4.5
+105886|not|1,000 ;; 100,000
+105463|alt|melting, calving, sublimation ;; melting, calving, wind erosion ;; calving, sublimation, wind erosion
+105463|not|melting, calving, freezing
+105464|alt|pulsar winds ;; relativistic wind
+105464|not|solar wind
+105467|not|bedrock ;; saprolite
+105469|alt|ventifact ;; dreikanter
+105469|not|yardangs ;; desert varnish
+105471|alt|sinuous rille ;; rilles
+105471|not|arcuate rilles ;; straight rilles
+105472|alt|hydrogenous ;; hydrogenous sediments
+105472|not|biogenous sediment ;; lithogenous sediment
+105474|not|Ariel ;; Titania
+105475|alt|coronae
+105475|not|caldera ;; crater
+105476|alt|elastic rebound ;; elastic rebound hypothesis
+105476|not|plate tectonics ;; continental drift
+105478|alt|Type Ia ;; Type Ia supernova ;; Ia
+105478|not|Type II supernova ;; Type Ib
+105479|alt|longshore current ;; littoral currents
+105479|not|rip currents ;; undertow
+105480|alt|Argo ;; Argo Navis
+105481|alt|Virgo Diamond ;; the Diamond of Virgo
+105481|not|Spring Triangle
+105483|alt|cirrostratus cloud ;; Cs
+105483|not|cirrus ;; altostratus
+105485|alt|X-rays ;; X ray
+105485|not|gamma rays ;; ultraviolet
+105486|alt|overturned fold ;; overturned folds
+105486|not|recumbent ;; isoclinal
+105487|alt|anticline
+105487|not|synclines ;; monoclines
+105489|alt|laccoliths
+105489|not|sill ;; batholith
+105491|alt|luminosity and period ;; period-luminosity relationship ;; period and absolute magnitude
+105491|not|temperature and mass ;; color and size
+105493|alt|quasi stellar objects ;; quasi-stellar radio sources
+105493|not|blazars
+105495|alt|ophiolite ;; ophiolites ;; ophiolite sequence
+105495|not|melange ;; flysch
+105497|alt|soil creep ;; creeping
+105497|not|solifluction ;; slump
+105498|alt|zinc blende ;; ZnS
+105498|not|smithsonite ;; galena
+105499|alt|pressure release melting ;; adiabatic decompression melting
+105499|not|flux melting
+105501|alt|Herbig-Haro ;; Herbig Haro object ;; HH object
+105501|not|T Tauri star ;; planetary nebula
+105503|alt|degassing ;; volcanic outgassing
+105503|not|accretion ;; differentiation
+105505|alt|nitrogen and oxygen ;; nitrogen, oxygen ;; N2 and O2
+105505|not|oxygen and carbon dioxide ;; nitrogen and argon
+105509|not|period, epoch, era, eon ;; epoch, period, eon, era
+105513|alt|Arabic ;; ancient Arabic ;; Arabic language
+105513|not|Greek ;; Latin
+105518|not|isostatic rebound ;; subsidence
+105521|alt|habit ;; crystal habit ;; mineral habit
+105521|not|cleavage ;; luster
+105523|not|7 ;; 2.5
+105525|alt|iron(III) oxide ;; ferric oxide
+105525|not|Fe3O4 ;; FeO
+105529|alt|18 years 11 days ;; 18 years, 11 days, 8 hours
+105529|not|19 years ;; 11 years
+105531|alt|archeoastronomy ;; cultural astronomy
+105531|not|astrology ;; archaeology
+105532|alt|Ring of Fire ;; Pacific Ring of Fire ;; Circum-Pacific belt
+105532|not|Pacific Plate ;; Mid-Atlantic Ridge
+105533|alt|hotspot ;; volcanic hotspot
+105533|not|volcanic arc ;; rift
+105535|alt|volcanic caldera ;; collapsed volcano
+105535|not|crater ;; cinder cone
+105537|alt|langleys ;; Ly
+105537|not|Joule ;; Watt
+105539|alt|index fossils ;; guide fossil ;; zone fossil
+105539|not|trace fossil ;; living fossil
+105541|alt|photoelectric ;; photoemission
+105541|not|Compton effect ;; Hall effect
+105543|alt|solar cells ;; PV cells ;; photovoltaic
+105543|not|fuel cells ;; thermoelectric cells
+105545|not|aphelion ;; perigee
+105547|alt|gamma ;; gamma radiation ;; gamma waves
+105547|not|X-rays ;; radio waves
+105549|alt|Hubble ;; HST ;; the Hubble
+105549|not|Kepler Space Telescope ;; James Webb Space Telescope
+105551|alt|OBAFGKM ;; O B A F G K M
+105560|alt|peridotites
+105560|not|basalt ;; gabbro
+105563|alt|Mount St. Helens ;; Mt. St. Helens ;; St. Helens
+105563|not|Mount Rainier ;; Mount Hood
+105571|alt|Sc ;; stratocumulus cloud
+105571|not|altocumulus ;; cumulus
+105575|alt|2 and 3 ;; II and III ;; 2, 3
+105575|not|I and II ;; I, II, III
+105577|not|SIRIUS, CANOPUS, VEGA, ARCTURUS ;; CANOPUS, SIRIUS, ARCTURUS, VEGA
+105581|alt|hackly fracture ;; hackly
+105581|not|conchoidal ;; splintery
+105582|alt|surging breaker ;; surging waves
+105582|not|plunging breakers ;; spilling breakers
+105583|alt|plunging breaker ;; plunging waves
+105583|not|spilling breakers ;; surging breakers
+105585|alt|rip current ;; rip tides
+105585|not|undertow ;; longshore drift
+105587|alt|polar easterly winds
+105587|not|prevailing westerlies ;; doldrums
+105588|alt|gyre ;; ocean gyres ;; ocean gyre
+105588|not|eddies ;; upwellings
+105589|alt|counter-clockwise ;; anticlockwise ;; counter clockwise
+105589|not|clockwise
+105592|alt|wave crest ;; the crest
+105592|not|trough ;; wavelength
+105593|not|water ;; matter
+105595|alt|lagoon ;; a lagoon ;; central lagoon
+105595|not|islands ;; volcanoes
+105597|alt|the continental rise
+105597|not|continental slope ;; abyssal plain
+105599|alt|trench ;; oceanic trenches
+105599|not|rift valleys ;; ridges
+105600|not|pycnocline ;; halocline
+105601|not|thermocline ;; halocline
+105602|not|crust, upper mantle, lower mantle, outer core, inner core
+105603|not|asthenosphere ;; lithosphere
+105607|alt|nuee ardente ;; pyroclastic flow ;; glowing cloud
+105607|not|lahar ;; lava flow
+105608|alt|Moho ;; Mohorovičić discontinuity
+105608|not|Gutenberg discontinuity ;; Lehmann discontinuity
+105609|not|asthenosphere ;; mesosphere
+105611|alt|surface waves
+105611|not|P waves ;; S waves
+105612|alt|Richter ;; Richter magnitude scale
+105612|not|Mercalli scale ;; moment magnitude scale
+105613|alt|Mercalli ;; modified Mercalli scale ;; Mercalli intensity scale
+105613|not|Richter scale ;; moment magnitude scale
+105615|alt|Kaua'i
+105615|not|Niihau ;; Oahu
+105617|alt|trilateration
+105617|not|dead reckoning ;; GPS
+105618|alt|P and S waves ;; P-waves and S-waves ;; primary and secondary waves
+105618|not|L waves and P waves ;; Love waves and Rayleigh waves
+105619|alt|synclines ;; syncline fold
+105619|not|anticline ;; monocline
+105620|alt|structural dome ;; domes
+105620|not|basin ;; syncline
+105622|alt|reverse ;; thrust fault
+105622|not|normal fault ;; strike-slip fault
+105624|alt|Triassic ;; the Triassic
+105624|not|Jurassic period ;; Permian period
+105626|alt|Devonian ;; the Devonian ;; Devonian period
+105626|not|Silurian ;; Carboniferous
+105627|alt|Milankovitch cycles ;; Milankovitch
+105627|not|Gaia hypothesis ;; Snowball Earth
+105628|alt|orbital eccentricity
+105628|not|obliquity ;; precession
+105629|alt|basaltic ;; basalt magma ;; mafic
+105629|not|felsic magma ;; andesitic magma
+105630|alt|Yazoo ;; yazoo stream
+105630|not|distributary ;; braided stream
+105631|alt|2400 cubic meters per second ;; 2400 ;; 2400 m3/s
+105631|not|240 m^3/s ;; 24000 m^3/s
+105632|alt|A ;; spectral class A ;; type A star
+105632|not|B ;; F
+105634|alt|nickel and iron ;; Fe and Ni ;; iron, nickel
+105634|not|iron and cobalt ;; nickel and cobalt
+105638|alt|frontal lifting ;; frontal lift
+105638|not|orographic lifting ;; convergence lifting
+105639|not|granite ;; sandstone
+105640|alt|a'a ;; aa lava ;; a'a lava
+105640|not|pahoehoe ;; pillow lava
+105644|alt|Io torus
+105644|not|Io flux tube ;; Jovian magnetosphere
+105646|alt|streamline flow
+105646|not|turbulent flow ;; turbulent
+105649|alt|soil liquefaction
+105649|not|solifluction
+105650|not|Deimos ;; Io
+105651|not|spherical aberration ;; coma
+105652|alt|annular ;; annular solar eclipse
+105652|not|total eclipse ;; partial eclipse
+105653|alt|Bowen's series ;; Bowen reaction series
+105653|not|Mohs scale ;; rock cycle
+105656|alt|glacial till ;; glacial drift
+105656|not|loess ;; alluvium
+105660|not|eyewall
+105663|not|stratopause ;; mesopause
+105665|alt|feldspars
+105665|not|quartz ;; mica
+105667|not|troposphere ;; mesosphere
+105668|not|troposphere ;; stratosphere
+105677|alt|Hadley ;; the Hadley cell
+105677|not|Ferrel cell ;; Polar cell
+105678|alt|0 ;; equator ;; 0 degrees latitude
+105678|not|30 degrees ;; 60 degrees
+105683|alt|100 ;; 100x
+105683|not|1000 times ;; 10 times
+105686|alt|S waves ;; secondary waves ;; shear waves
+105686|not|P wave ;; Love wave
+105690|alt|dew point
+105690|not|frost point ;; wet-bulb temperature
+105692|alt|relative humidity ;; air humidity
+105692|not|temperature ;; air pressure
+105695|alt|O ;; organic horizon
+105695|not|A horizon ;; topsoil
+105696|alt|E ;; eluviation horizon
+105696|not|B horizon ;; C horizon
+105700|not|cumulus, stratus, cirrus ;; cirrus, cumulus, stratus
+105702|alt|index fossil ;; guide fossils
+105702|not|trace fossils ;; microfossils
+105703|alt|relative age ;; relative dating
+105703|not|absolute ages ;; radiometric ages
+105707|alt|faults ;; fault line
+105707|not|fold ;; joint
+105708|alt|igneous intrusion ;; pluton
+105708|not|extrusion ;; xenolith
+105711|alt|wadi ;; dry wash
+105711|not|canyon ;; gully
+105713|alt|Hutton ;; Dr. James Hutton
+105713|not|Charles Lyell ;; Charles Darwin
+105715|alt|igneous, sedimentary, metamorphic ;; metamorphic, igneous, sedimentary
+105715|not|igneous and sedimentary
+105716|not|water cycle ;; carbon cycle
+105717|alt|igneous rock
+105717|not|sedimentary ;; metamorphic
+105718|alt|superposition ;; principle of superposition
+105718|not|original horizontality ;; cross-cutting relationships
+105719|alt|tectonic plates ;; lithospheric plates
+105719|not|continents ;; layers
+105720|alt|plate tectonics ;; plate tectonic theory
+105720|not|continental drift ;; seafloor spreading
+105761|alt|1 and 3 ;; I, III ;; 1, 3
+105761|not|I and II ;; II and III
+105766|not|OZONE, CARBON DIOXIDE, METHANE, WATER VAPOR ;; WATER VAPOR, CARBON DIOXIDE, METHANE, OZONE
+105769|alt|biogenic gas
+105769|not|natural gas ;; syngas
+105770|alt|I and II ;; 1 and 2 ;; 1, 2
+105770|not|I, II, III ;; II and III
+105772|alt|Geysers ;; The Geysers geothermal field
+105772|not|Salton Sea ;; Yellowstone
+105777|alt|Moho ;; Mohorovičić discontinuity ;; Mohorovicic discontinuity
+105777|not|Gutenberg discontinuity ;; Conrad discontinuity
+105788|alt|1, 2 ;; 2 and 1
+105788|not|1 and 3 ;; 1 and 4
+105827|alt|volcanoes, geysers, hot springs ;; geysers, fumaroles, hot springs
+105827|not|earthquakes, volcanoes, hot springs
+105828|alt|hydrothermal system ;; hydrothermal reservoir
+105828|not|geothermal ;; fumarole
+105843|not|passive
+105850|not|peat ;; natural gas
+105884|alt|thermonuclear runaway ;; runaway carbon fusion
+105884|not|gravitational collapse ;; core collapse
+105904|alt|Cf-254 ;; Cf ;; californium 254
+105904|not|fermium ;; berkelium
+105908|alt|autoliths ;; cognate xenolith
+105908|not|xenolith ;; phenocryst
+105910|alt|mica-fish ;; micafish
+105910|not|porphyroclasts ;; boudins
+105912|alt|clay minerals ;; clay-sized particles
+105912|not|sand ;; quartz
+105914|alt|cold occlusion ;; cold occluded front
+105914|not|warm-type occluded front ;; stationary front
+105916|alt|antecedent river ;; antecedent
+105916|not|superposed stream ;; consequent stream
+105918|alt|nunatak
+105918|not|horn ;; drumlin
+105920|alt|Hutton Unconformity ;; Siccar Point
+105920|not|Great Unconformity ;; Lyell's unconformity
+105924|alt|transverse dunes ;; transverse dune
+105924|not|barchan ;; parabolic
+105926|alt|25% ;; 25
+105926|not|50 percent ;; 5 percent
+105928|alt|William M. Davis ;; W. M. Davis ;; Davis
+105928|not|Grove Karl Gilbert ;; John Wesley Powell
+105930|alt|lake-effect snow ;; lake effect snow
+105930|not|orographic snow ;; ocean-effect snow
+105931|alt|El Nino Southern Oscillation ;; El Niño–Southern Oscillation
+105932|not|Ekman transport ;; Coriolis effect
+105934|alt|calcite compensation depth
+105934|not|continental compensation depth ;; carbon compensation depth
+105936|not|percolation ;; runoff
+105938|alt|porphyroblast
+105938|not|phenocrysts ;; porphyroclasts
+105940|alt|Ar-40 ;; argon 40
+105940|not|argon-36 ;; potassium-39
+105942|alt|neve
+105942|not|powder snow ;; graupel
+105944|alt|hoodoos
+105944|not|yardang ;; arch
+105946|alt|cataclastic ;; cataclastic texture
+105946|not|porphyritic texture ;; foliated textures
+105950|not|granite ;; sandstone
+105952|alt|distributary ;; distributary channels
+105952|not|tributaries ;; deltas
+105955|alt|Gutenberg Richter law ;; Gutenberg-Richter relation
+105955|not|Omori's law ;; Richter scale
+105957|not|mesosphere ;; lithosphere
+105958|alt|alluvial cone
+105958|not|delta ;; floodplain
+105959|alt|sedimentary rock ;; sedimentary rocks
+105959|not|igneous ;; metamorphic
+105962|alt|wind fetch
+105968|alt|recumbent fold ;; recumbent
+105969|alt|pyroclasts ;; tephra
+105971|alt|law of fossil succession ;; fossil succession ;; faunal succession
+105980|alt|porphyritic ;; porphyry texture
+105980|not|aphanitic ;; phaneritic
+105981|alt|watershed ;; drainage area ;; catchment
+105984|alt|bowen reaction series ;; bowen's series
+105986|alt|fracture zone
+105996|not|batholith ;; sill
+105998|alt|gyre ;; ocean gyres
+106001|alt|confining layer ;; aquiclude
+106001|not|aquifer
+106006|alt|dynamo effect ;; geodynamo
+106037|alt|end moraine
+106037|not|lateral moraine ;; ground moraine
+106049|alt|Subrahmanyan Chandrasekhar ;; Chandrasekhar limit
+106050|not|batholith ;; sill
+106058|alt|quasi stellar radio source
+106062|alt|Lyell ;; Sir Charles Lyell
+106065|alt|lahar
+106078|alt|Ordovician
+106078|not|Cambrian ;; Devonian
+106090|alt|van allen belts ;; van allen radiation belts
+106102|alt|photosphere, chromosphere, corona ;; 123
+106104|alt|1, 3, 4 ;; 1,3,4
+106104|not|all
+106121|alt|2, 3, 4 ;; Jupiter, Saturn, Neptune
+106121|not|all
+106130|alt|conchoidal
+106130|not|cleavage
+106141|alt|1, 2, 3, 4 ;; all four
+106142|alt|5e12 ;; 5*10^12 m^3/s
+106150|alt|1 micrometer ;; 1000 nanometers ;; 966 nm
+106166|alt|easterlies ;; trade wind
+106166|not|westerlies
+106168|alt|black
+106180|alt|Mercalli scale ;; Mercalli
+106180|not|Richter scale ;; moment magnitude scale
+106256|alt|Tambora
+106274|alt|water spout
+106275|alt|intercloud lightning ;; cloud-to-cloud lightning
+106283|not|12 ;; 10
+106286|not|cirrostratus ;; cirrocumulus
+106287|alt|coriolis force ;; the coriolis effect
+106298|alt|cirrus clouds
+106328|not|Copernicus ;; Galileo
+106329|not|Kepler ;; Galileo
+106397|not|Pangaea ;; Rodinia
+106407|alt|Pinatubo ;; Mt. Pinatubo
+106411|alt|1
+106424|alt|Hutton
+106424|not|Charles Lyell
+106425|alt|palaeontology
+106426|alt|Cuvier ;; Georges Cuvier
+106426|not|Lamarck
+106427|not|uniformitarianism
+106428|not|catastrophism
+106429|alt|Lyell
+106429|not|James Hutton
+106468|alt|pelagic zone ;; oceanic zone
+106469|alt|littoral zone ;; intertidal
+106477|alt|stromatolites
+106495|alt|the great dying
+106500|alt|De revolutionibus ;; De revolutionibus orbium coelestium ;; On the Revolutions
+106523|not|magnetopause
+106533|alt|gossamer ring
+106534|alt|Thebe and Amalthea
+106541|alt|chondrules
+106541|not|chondrite
+106542|not|horizon problem
+106561|alt|1, 2, 3 ;; 1 2 3
+106561|not|all
+106562|alt|1.25e17 s ;; 1.25*10^17 seconds
+106562|not|1.25e16 seconds
+106572|alt|2, 3 ;; 2 and 3
+106573|alt|200 nm
+106585|alt|playa
+106586|alt|130 ;; 130 years
+106586|not|40 years
+106598|alt|1, 3, 5
+106611|alt|lobate scarp
+106623|alt|1, 3, 4
+106632|alt|decompression melting ;; pressure release melting
+106632|not|flux melting
+106655|alt|1, 3, 4
+106665|alt|2, 4 ;; S0 and elliptical
+106665|not|1 and 4
+106666|alt|0.116 arcsec ;; 0.116 arcseconds
+106685|a|4, 2, 1, 3|Listed as Mesosphere=1, Stratosphere=2, Thermosphere=3, Troposphere=4 the order is troposphere, stratosphere, mesosphere, thermosphere = 4, 2, 1, 3
+106685|alt|troposphere, stratosphere, mesosphere, thermosphere ;; 4 2 1 3
+106686|alt|CO2
+106686|not|nitrogen
+106687|alt|the exosphere
+106687|not|thermosphere
+106698|q|["closest galaxy to ours","closest large galaxy to ours"]|Andromeda is the nearest large galaxy; small dwarf galaxies and the LMC are closer
+106708|alt|Pb
+106708|not|sulfur
+106715|alt|EGGs ;; evaporating gas globules
+106744|alt|saros
+106786|alt|O horizon ;; organic horizon
+106806|alt|panspermia theory
+106826|alt|accretion disc
+106828|not|Pleistocene
+106836|alt|zodiac ;; the zodiac
+106837|rm||Both Filipino (Philippine) and Scotia plates do not border the North American plate
+106851|alt|Milankovitch ;; Milankovitch cycles
+106860|alt|Sagittarius A* ;; Sagittarius A star
+106884|alt|lambda
+106899|alt|mercury(II) sulfide ;; mercuric sulfide
+106925|alt|MCO
+106947|alt|pyramidal peak
+106971|alt|kettle lake ;; kettle hole
+106988|alt|0.89 solar masses ;; 8/9 Msun
+107000|alt|density wave ;; spiral density wave theory
+107002|alt|1, 2, and 3 ;; ilmenite, sphene, rutile
+107002|not|1, 2, 3, 4
+107045|alt|occlusion
+107045|not|cold front ;; warm front
+107052|alt|Olbers paradox
+107052|not|Fermi paradox
+107055|alt|100 cubic meters per second
+107057|alt|plutino
+107068|alt|intracluster medium
+107090|alt|synchrotron
+107090|not|thermal radiation ;; bremsstrahlung
+107098|alt|triple-alpha process ;; triple alpha ;; 3 alpha process
+107098|not|proton-proton chain ;; CNO cycle
+107102|alt|orographic ;; orographic uplift
+107106|alt|Type Ib ;; Ib supernova
+107106|not|Type Ia supernova ;; Type II supernova
+107110|alt|ENSO ;; Southern Oscillation index
+107110|not|El Nino ;; La Nina
+107125|not|horse latitudes
+107130|alt|1, 3, 4 ;; all but 2
+107136|alt|3 ;; spinel
+107141|alt|1, 4 ;; tombolo and spit
+107142|alt|21 cm line ;; 21 cm radiation ;; hydrogen line
+107143|not|Ediacaran
+107152|alt|manganese nodule
+107154|alt|1 ;; granules
+107154|not|1 and 2
+107155|alt|the water hole
+107158|alt|main sequence turnoff ;; turn-off point
+107160|a|FUJITA SCALE|The F-scale was developed and put into use in the 1970s; the Enhanced Fujita scale dates from 2007
+107160|alt|Fujita intensity scale ;; F-scale ;; Fujita
+107161|alt|drumlin
+107183|alt|partial melting
+107184|not|hydraulic mining
+107198|alt|Herschel ;; Sir William Herschel
+107198|not|John Herschel ;; Caroline Herschel
+107200|alt|Great Orion Nebula ;; M42 ;; Orion
+107201|not|Pluto
+107202|alt|glacial erratics ;; erratic
+107210|alt|gaining stream ;; effluent
+107210|not|influent stream
+107225|alt|Big Bang ;; the Big Bang
+107232|alt|Carina the keel
+107269|not|capacity
+107320|alt|HH object ;; Herbig Haro object
+107320|not|T Tauri star
+107322|alt|pressure broadening
+107325|alt|ventifact
+107344|not|thermal equilibrium
+107346|not|Harlow Shapley ;; Heber Curtis
+107348|not|pumice
+107359|alt|Great Square ;; Square of Pegasus
+107362|alt|Project Mercury
+107374|alt|humid subtropical climate
+107385|not|Betelgeuse ;; Rigel
+107399|not|abrasion
+107425|alt|beach drift and longshore drift
+107452|alt|red clay ;; pelagic clay
+107452|not|calcareous ooze
+107477|alt|quiescent prominence ;; prominence
+107478|alt|forbidden ;; forbidden transitions
+107488|alt|1, 2, 3, 4 ;; all
+107489|alt|1 ;; volcanic island arc
+107495|alt|Rigel and Polaris ;; Beta Orionis and Alpha Ursae Minoris
+107503|alt|1, 2, 3
+107509|alt|coronal gas and H II region
+107509|not|3 and 4
+107516|alt|the Kuiper Belt
+107516|not|Oort cloud
+107520|alt|the constellations
+107521|alt|1, 2, 3 ;; all
+107527|alt|all but 2
+107528|alt|2, 3
+107528|not|1, 2, 3
+107534|alt|X-ray binary ;; X ray binaries
+107539|alt|1, 3, 4
+107604|alt|crystal fractionation ;; fractionation
+107612|alt|concordant intrusions
+107612|not|discordant
+107614|not|Cenozoic ;; Paleozoic
+107625|alt|loam
+107635|alt|kilobar ;; kbar
+107636|alt|mass and radius ;; mass, radius
+107642|alt|Jurassic
+107642|not|Cretaceous ;; Triassic
+107751|not|conjunction
+107762|alt|wet adiabatic rate ;; saturated adiabatic lapse rate
+107762|not|dry adiabatic rate
+107772|alt|orographic uplift ;; orographic effect
+107773|not|kettle lake
+107784|alt|baselevel ;; erosional base level
+107850|alt|continuous branch ;; continuous reaction series
+107850|not|discontinuous series
+107867|alt|phyllite, schist, gneiss ;; 1, 2, 4
+107867|not|all
+107879|alt|HH objects ;; Herbig Haro objects
+107885|alt|3, 4
+107968|alt|wind power ;; wind
+107970|alt|2.5 million light years
+107980|alt|sun, moon, earth in a line
+107988|alt|5 ;; 5 billion
+108000|not|magma
+108308|not|quartz
+108309|not|citrine ;; rose quartz
+108314|alt|silicon, oxygen ;; Si and O
+108318|alt|atmosphere, biosphere, hydrosphere, geosphere
+108319|alt|core, mantle, crust
+108324|alt|P wave ;; primary wave ;; compressional wave
+108325|alt|S wave ;; secondary waves
+108326|alt|hypocenter
+108326|not|epicenter
+108327|not|focus ;; hypocenter
+108330|not|stoss slope
+108331|not|till
+108332|alt|physical weathering
+108333|not|mechanical weathering
+108334|alt|frost action ;; ice wedging
+108335|alt|gravitational force
+108337|alt|c b e a o
+108339|alt|iron and aluminum ;; Al and Fe
+108343|alt|P, S, surface
+108344|not|asthenosphere
+108345|not|lithosphere
+108348|alt|pahoehoe
+108349|alt|a'a ;; aa lava
+108352|not|albedo effect
+108371|alt|rain shadow effect
+108372|alt|piedmont glaciers
+108373|alt|glacial till clay
+108377|alt|-31 degrees F ;; -31F
+108384|alt|Newtonian telescope
+108384|not|Cassegrain
+108385|alt|4 1 3 2
+108413|a|ARCHIMEDES' PRINCIPLE|Floating is explained by Archimedes' buoyancy principle; isostasy concerns crustal equilibrium
+108413|alt|buoyancy ;; Archimedes principle
+108415|not|greywacke
+108417|alt|deep-sea fan ;; turbidite fan ;; abyssal fan
+108422|alt|QPO ;; quasi periodic oscillation
+108458|alt|bright giants
+108458|not|supergiant
+108459|rm||Both upwarping and anticline fit: an eroded arch has its youngest strata on the outer edge
+108464|alt|lunar geology
+108472|alt|reddening ;; extinction
+108474|not|alluvial fan
+108486|alt|ZAMS
+108487|alt|wind fetch
+108488|alt|slack water
+108498|alt|Halley ;; Comet Halley ;; 1P/Halley
+108507|not|F0
+108521|alt|Kerr
+108523|alt|Darcy law
+108523|not|Bernoulli's principle
+108534|alt|galactic chimney
+108536|alt|soda ash ;; sal soda
+108547|alt|lunar breccia
+108551|alt|Proxima ;; Alpha Centauri C
+108551|not|Alpha Centauri A ;; Sirius
+108563|not|white dwarf ;; brown dwarf
+108565|alt|continental glacier ;; ice sheets
+108573|not|asthenosphere
+108579|alt|degenerate matter ;; electron degenerate gas
+108646|rm||Solar parallax is about 8.8 arcseconds, not 90 degrees; the question and key do not make sense
+108835|a|METEOR|ALSO ACCEPTED lists meteorite and meteoroid, which are different objects, not a falling star
+108835|not|meteorite ;; meteoroid
+109269|a|SLATE|Shale metamorphoses to slate, the common low-grade product
+109270|a|4, 3, 1, 2|Hardness: calcite 3, fluorite 4, quartz 7, topaz 8 (key SLATE belongs to the previous question)
+109270|alt|calcite, fluorite, quartz, topaz ;; 4 3 1 2 ;; calcite fluorite quartz topaz
+109270|not|2, 1, 3, 4
+109281|a|ISOTROPIC, HOMOGENEOUS|Misspelled answer: homogeneous
+109345|a|COLLISION-COALESCENCE PROCESS|Misspelled answer: coalescence
+109349|a|ETA AQUARIIDS|Misspelled answer: Eta Aquariids
+109349|alt|eta aquarids ;; eta aquariid ;; eta aquarid
+109349|not|orionids ;; perseids
+109342|q|["19 mete","19 meters"]|Choice Z is cut off
+109386|q|["Pelagic zone Benthic zone Neritic zone Dysphotic zone","I. Pelagic zone II. Benthic zone III. Neritic zone IV. Dysphotic zone"]|Key refers to numerals the question never gives
+109517|a|QUARTZ, TOPAZ, ROCHELLE SALT|Basalt and limestone (calcite, centrosymmetric) are not piezoelectric
+108611|not|sleet ;; hail
+108660|not|sirius a
+108673|alt|fool's gold ;; iron pyrite
+108673|not|marcasite
+108690|alt|andromeda ;; m31
+108690|not|triangulum
+108698|alt|karman line ;; kármán line
+108707|alt|chamberlin ;; thomas c. chamberlin
+108717|not|precession
+108719|not|topaz
+108792|alt|laurasia, gondwanaland
+108795|alt|venera9
+108798|alt|100 hpa ;; 100
+108801|alt|2.9 ;; 2.9 au
+108806|alt|geysers ;; nitrogen geysers
+108809|alt|search for extraterrestrial intelligence ;; search for extra terrestrial intelligence
+108811|alt|3e11 ;; 3*10^11 ;; 3 x 10^11
+108834|alt|andromeda ;; m31
+108842|alt|aa ;; a'a ;; aa lava
+108844|not|yellow ;; purple
+108845|alt|ordovician
+108845|not|silurian ;; cambrian
+108847|alt|composite volcano ;; composite cone
+108857|alt|mercalli scale ;; modified mercalli scale ;; mercalli
+108857|not|richter scale
+108883|alt|mudflow ;; debris flow
+108887|not|stalagmite
+108942|alt|8 ;; figure 8
+108965|alt|interferometer ;; interferometry
+109013|alt|scattered disk ;; scattered disc
+109052|alt|6400 km ;; 6400 ;; 6400 kilometers
+109063|alt|radiation ;; electromagnetic radiation ;; light
+109076|alt|oblate spheroid ;; oblate sphere
+109106|not|abiogenesis
+109108|alt|cmb ;; cosmic microwave background ;; cmbr
+109121|not|sidereal month ;; anomalistic month
+109198|alt|tar sands ;; oil sand ;; bituminous sands
+109202|alt|katabatic ;; katabatic winds
+109208|alt|pahoehoe lava
+109219|alt|thermohaline ;; global conveyor belt
+109220|alt|nebular hypothesis ;; nebular theory ;; kant-laplace nebular hypothesis
+109230|alt|rheasilvia ;; rhea silvia
+109261|alt|magnetic storm ;; geomagnetic storms
+109272|alt|condensation trails ;; vapor trails
+109273|alt|ekman transport
+109275|alt|milankovitch cycles ;; milankovitch hypothesis
+109277|alt|triple-alpha process ;; triple alpha
+109277|not|proton-proton chain ;; cno cycle
+109279|alt|gravitational lens ;; gravity lensing
+109280|alt|seyfert ;; seyfert galaxy
+109283|alt|stony ;; stony meteorite
+109284|alt|c-type asteroids ;; carbonaceous ;; type c
+109287|alt|eolian
+109290|alt|glacial plucking ;; quarrying
+109297|alt|geodynamo ;; dynamo ;; dynamo theory
+109298|alt|birthline ;; stellar birth line
+109308|alt|aquitards ;; aquiclude ;; aquitard
+109309|alt|craton
+109320|alt|kimberlites ;; kimberlite pipes
+109321|alt|kaolin ;; kaolinite clay
+109333|alt|blue jet
+109337|alt|otec ;; ocean thermal energy ;; ocean thermal energy conversion
+109340|alt|stromatolite
+109343|alt|semi-diurnal ;; semidiurnal tide
+109344|alt|evaporation fog ;; sea smoke
+109344|not|advection fog ;; radiation fog
+109345|alt|collision coalescence ;; coalescence ;; collision and coalescence
+109345|not|bergeron process
+109348|alt|74 mph ;; 74 miles per hour
+109351|alt|butterfly diagram ;; maunder butterfly
+109352|alt|pp chain ;; proton-proton chain ;; proton-proton
+109352|not|cno cycle ;; triple alpha process
+109353|alt|top left ;; upper-left
+109358|alt|recessional moraine ;; end moraine
+109359|alt|pinatubo ;; mt pinatubo ;; mt. pinatubo
+109362|not|orographic lifting ;; convection
+109422|alt|o-type ;; class o ;; o stars
+109443|alt|maria ;; mare ;; lunar mare
+109489|alt|fe
+109489|not|nickel
+109501|alt|5.2 ;; 5 times ;; 5 au
+109507|alt|basal cleavage ;; pinacoidal cleavage
+109508|alt|primitive and base-centered ;; simple and base-centered
+109516|alt|piezoelectricity ;; piezo effect
+109527|alt|talus
+109576|alt|isallobar
+109583|alt|orographic fog
+109584|alt|nacreous ;; mother-of-pearl clouds ;; polar stratospheric clouds
+109607|alt|11 years
+109619|alt|.25 ;; z=0.25 ;; 1/4
+109632|alt|main sequence turnoff ;; turn off point ;; turnoff
+109644|alt|chron ;; magnetic chron
+109656|alt|ellipticals ;; elliptical galaxies
+109656|not|spiral
+109657|alt|cdm
+109661|alt|barrage
+109685|alt|longwall ;; longwall method
+110362|rm||Direction of the car relative to the lightning is not given, so the distance is not determined (1600 m or 1900 m)
+111400|rm||Open-ended question, no single answer; key ends with ETC
+110674|a|ASTEROIDS|Moderator note PLANETOIDS UNTIL MENTIONED is left in the accepted list
+109717|not|10 ;; 100
+109729|not|precession
+109730|alt|mass, charge, angular momentum ;; mass, charge, spin
+109741|alt|k-pg extinction ;; cretaceous-paleogene extinction ;; k-pg
+109753|alt|snowball earth hypothesis
+109765|alt|jwst ;; james webb space telescope ;; james webb telescope
+109778|alt|graded
+109790|alt|planck satellite ;; planck space observatory
+109887|alt|zams ;; zero age main sequence
+109888|alt|1/4 solar lifetimes ;; 1/4 ;; 0.25
+109909|alt|plinian eruption ;; plinian eruptions
+109916|alt|mohorovicic discontinuity ;; mohorovicic ;; moho discontinuity
+109935|alt|southern cross
+109944|alt|aluminium ;; al
+109982|alt|bootes ;; boötes
+110085|alt|lhb ;; lunar cataclysm ;; late heavy bombardment
+110086|not|intrusive
+110089|alt|sea floor spreading ;; seafloor spreading hypothesis
+110091|alt|fissure ;; fissure volcano ;; fissure eruption
+110093|alt|p wave ;; primary wave ;; p-wave
+110093|not|s-wave
+110095|alt|silica ;; silicon dioxide ;; si
+110097|not|pedology
+110099|alt|silica ;; sio2
+110103|not|syncline
+110105|alt|tidewater ;; tidewater glaciers
+110106|alt|1000 ;; 1,000 times
+110107|alt|mountain ;; mountain ranges
+110111|alt|karman ;; kármán line
+110113|alt|cave
+110114|alt|bergeron-findeisen process ;; bergeron ;; wegener-bergeron-findeisen process
+110115|alt|actinoform clouds
+110118|alt|silicon and oxygen ;; oxygen, silicon ;; o and si
+110119|not|archean
+110121|alt|normal fault
+110123|alt|foliations
+110126|alt|plume
+110129|not|mesozoic
+110131|alt|carboniferous period
+110133|alt|composite cone
+110160|alt|pacific ring of fire ;; circum-pacific belt
+110161|alt|saffir simpson ;; saffir-simpson hurricane wind scale ;; saffir simpson scale
+110293|alt|tycho ;; brahe
+110294|alt|kepler
+110300|alt|diatomite ;; diatomaceous earth
+110313|alt|21 ;; 21 percent
+110320|alt|agi
+110582|not|open ;; closed
+110593|alt|ocean trenches ;; trenches ;; trench
+110594|alt|puerto rico ;; puerto rico trench
+110615|not|thermopause
+110643|alt|pulsar
+110645|alt|longitude ;; line of longitude
+110655|alt|emission nebula ;; emission
+110690|alt|lenticular ;; lenticular galaxies ;; s0
+110693|alt|the magellanic stream
+110695|alt|galaxy filament ;; filaments ;; galaxy filaments
+110696|alt|mediterranean ;; dry-summer subtropical
+110699|alt|scattered disk ;; the scattered disc
+110705|alt|kelvin-helmholtz contraction ;; kelvin helmholtz mechanism ;; kelvin-helmholtz
+110709|alt|trapezium cluster ;; theta orionis ;; orion trapezium
+110775|alt|hawking ;; bekenstein-hawking radiation
+110821|alt|thermal pulses ;; helium shell flash
+110826|alt|seyfert ;; seyfert galaxy
+110871|not|july
+110873|not|perigee ;; aphelion
+110905|alt|landfill gas ;; coal bed methane ;; coal seam gas
+110917|alt|solar power tower ;; power tower ;; central receiver
+110985|alt|canis major ;; greater dog
+110998|alt|hale bopp ;; comet hale-bopp
+111388|alt|nebular theory ;; solar nebula theory
+111404|alt|ore
+111405|alt|smelt
+111440|alt|silica tetrahedron ;; silicate tetrahedron
+111446|alt|porphyritic ;; porphyry texture
+111455|alt|saturated zone ;; phreatic zone
+111457|alt|aquicludes ;; aquitard ;; aquiclude
+111460|alt|foreshock
+111461|alt|wegener ;; alfred wegener
+111465|alt|syncline
+111468|alt|orogeny

@@ -353,6 +353,7 @@
 {"i":102665,"s":"math","f":"SA","qt":"bonus","n":10,"q":"Given that expression: xdx+dy 2x+y","a":{"t":"X"},"x":"The answer is an explanation, not a short answer"}
 ]},
 {"rl": "Assorted_Full_3_25_12", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/Assorted_Full_3_25_12.pdf","q":[
+{"i":102674,"s":"ess","f":"MC","qt":"bonus","n":10,"q":"Which of the following mineral ores would not be ferromagnetic?","c":{"W":"Cobaltite","X":"Limonite","Y":"Bornite","Z":"Hematite"},"a":{"t":"Bornite","l":"Y"},"x":"Limonite, cobaltite and hematite are not ferromagnetic either, so Bornite is not the only correct choice"},
 {"i":102679,"s":"phys","f":"MC","qt":"tossup","n":15,"q":"Which of the following does not imply a lower pressure for an ideal fluid in a pipeline?","c":{"W":"Lower cross-sectional area","X":"Higher volumetric flow rate","Y":"Lower height","Z":"Lower velocity"},"a":{"t":"Lower velocity","l":"Z"},"x":"both lower height and lower velocity fail to imply lower pressure, so two choices are correct"},
 {"i":102696,"s":"math","f":"SA","qt":"bonus","n":32,"q":"Tyrone beats his wife. If she is disobedient, he beats her three times a day. If she is obedient, he beats her two times a day. Over the course of 7 days, his wife is disobedient for D days, obedient for O days, and leaves home for L days such that Tyrone is unable to beat his wife. Given that Tyrone's wife was found to have 10 bruise marks by the end of the month, what is the maximum possible value of D times O times L?","a":{"t":"12"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
@@ -564,6 +565,7 @@
 ]},
 {"rl": "December5", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/December5.docx","q":[
 {"i":105289,"s":"math","f":"SA","qt":"tossup","n":5,"q":"What is antilog100 + antilog10?","a":{"t":"3"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":105301,"s":"ess","f":"SA","qt":"tossup","n":17,"q":"What is the minimum speed, in mph a tornado must be?","a":{"t":"40"},"x":"Minimum tornado speed depends on the scale (65 mph at EF0, 40 mph only on the old F-scale), so the question has no single answer"},
 {"i":105306,"s":"phys","f":"SA","qt":"tossup","n":22,"q":"A man is standing in a long train that is travelling at 50 mph, and he takes a ball, and throws it 60 mph. What is the speed of the ball, relative to the ground?","a":{"t":"10 mph"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "ERSC", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/ERSC.doc","q":[
@@ -609,6 +611,9 @@
 {"i":123492,"qt":"tossup","n":24,"s":"ess","f":"MC","q":"Which of the following types of plutons is a cylindrical conduit of igneous rock below a volcanic vent:","c":{"W":"laccolith","X":"dike","Y":"volcanic stock","Z":"volcanic pipe"},"a":{"t":"volcanic pipe","l":"Z"},"x":"Also asked in NSB Regionals 2002 Set B, where it is played (question 88576)"},
 {"i":123493,"qt":"bonus","n":24,"s":"ess","f":"MC","q":"Trellis drainage patterns are most likely to form on:","c":{"W":"coastal plains","X":"folded terrains","Y":"glacial outwash","Z":"permafrost"},"a":{"t":"folded terrains","l":"X"},"x":"Also asked in NSB Regionals 2002 Set B, where it is played (question 88577)"}
 ]},
+{"rl": "Earth Science Questions · copy 1", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/EarthXScienceXQuestions.docx","q":[
+{"i":105625,"s":"ess","f":"SA","qt":"tossup","n":24,"q":"In which geological time period did the first flowering plants evolve and the first birds appear?","a":{"t":"JURASSIC PERIOD"},"x":"Flowering plants first appear in the Cretaceous and birds in the Jurassic, so no single period fits"}
+]},
 {"rl": "Earth and Space Questions", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/EarthXandXSpaceXQuestions.docx","q":[
 {"i":105536,"s":"ess","f":"MC","qt":"tossup","n":17,"q":"Which of the following energy sources does NOT originally come from the Sun?","c":{"W":"wind","X":"Ocean thermal energy conversion","Y":"geothermal","Z":"hydroelectric"},"a":{"t":"geothermal","l":"Y"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 91577)"},
 {"i":105544,"s":"ess","f":"SA","qt":"tossup","n":21,"q":"To the nearest half degree, the Arctic Circle is at what latitude?","a":{"t":"66 1/2 DEGREES","ac":["66.5","66.5 DEGREES NORTH","66 1/2 DEGREES NORTH"]},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 91831)"},
@@ -619,6 +624,9 @@
 {"i":105572,"s":"math","f":"SA","qt":"tossup","n":19,"q":"If 24x+3 = 4x−1, what is x?","a":{"t":"-5 2"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":105573,"s":"ess","f":"MC","qt":"tossup","n":20,"q":"Which of the following is true of stellar classification?","c":{"W":"The M class contains the hottest stars","X":"O class stars tend to be the most massive","Y":"A type stars have the strongest hydrogen lines","Z":"Most main sequence stars are A type stars"},"a":{"t":"A type stars have the strongest hydrogen lines","l":"Y"},"x":"Both X (O class most massive) and Y (A type strongest hydrogen lines) are true"},
 {"i":105576,"s":"math","f":"MC","qt":"tossup","n":23,"q":"A triangle has sides of length 7, 11, and X. Which of the following cannot be X?","c":{"W":"2","X":"4","Y":"8","Z":"12"},"a":{"t":"2","l":"W"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Earth and Space, Math, Physics 12-21-11 · copy 2", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/pool/EarthXandXSpace%2CXMath%2CXPhysicsX12-21-11.round","q":[
+{"i":105579,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"With 26 in total, this constellation contains more confirmed exoplanets than any other constellation. Its brightest star is Spica, which can be located by following the curve of the Big Dipper to Arcturus in Boötes. This constellation is...","c":{"W":"Ursa minor","X":"Virgo","Y":"Capricorn","Z":"Draco"},"a":{"t":"Virgo","l":"X"},"pg":1,"x":"Also asked in Mira Loma Question Database, where it is played"}
 ]},
 {"rl": "EarthXScience", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/EarthXScience.doc","q":[
 {"i":123435,"qt":"bonus","n":1,"s":"ess","f":"MC","q":"In geological studies, a fault in the earth's surface in which the hanging wall has moved UP relative to the footwall is termed:","c":{"W":"overthrust fault","X":"reverse fault","Y":"tear fault","Z":"none of these"},"a":{"t":"reverse fault","l":"X"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 91652)"},
@@ -646,7 +654,8 @@
 {"i":123457,"qt":"bonus","n":19,"s":"ess","f":"MC","q":"The principal aquifer of the artesian wells of Florida is a:","c":{"W":"porous sandstone","X":"fissured limestone","Y":"series of clay beds","Z":"mass of pumice"},"a":{"t":"fissured limestone","l":"X"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 91679)"}
 ]},
 {"rl": "EarthandSpaceXQuestions", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/EarthandSpaceXQuestions.doc","q":[
-{"i":105633,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"Which of the following is LEAST accurate?","c":{"W":"only visible light and radio waves can pass through the Earth's atmosphere","X":"the magnifying power of a telescope is the most significant of a telescope's three powers","Y":"a radio telescope consists of a dish reflector, an antenna, an amplifier, and a recorder","Z":"alt-azimuth mountings have a better sidereal drive than equatorial mountings"},"a":{"t":"the magnifying power of a telescope is the most significant of a telescope's three powers","l":"X"},"x":"Statements X and Z are both clearly inaccurate (magnifying power is least significant; equatorial mounts track better)"}
+{"i":105633,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"Which of the following is LEAST accurate?","c":{"W":"only visible light and radio waves can pass through the Earth's atmosphere","X":"the magnifying power of a telescope is the most significant of a telescope's three powers","Y":"a radio telescope consists of a dish reflector, an antenna, an amplifier, and a recorder","Z":"alt-azimuth mountings have a better sidereal drive than equatorial mountings"},"a":{"t":"the magnifying power of a telescope is the most significant of a telescope's three powers","l":"X"},"x":"Statements X and Z are both clearly inaccurate (magnifying power is least significant; equatorial mounts track better)"},
+{"i":105635,"s":"ess","f":"MC","qt":"tossup","n":6,"q":"Asteroids whose orbits carry them near Earth are known as","c":{"W":"Amor asteroids","X":"blazars","Y":"Apollo asteroids","Z":"Herbig-Haro object"},"a":{"t":"Apollo asteroids","l":"Y"},"x":"Both Amor and Apollo asteroids are near-Earth asteroids, so two choices are right"}
 ]},
 {"rl": "Energy Lightning 1", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/EnergyXLightningX1.docx","q":[
 {"i":105721,"s":"phys","f":"MC","qt":"tossup","n":1,"q":"Which of the following is not a part of the Carnot Cycle, when it is acting as part of a heat engine?","c":{"W":"Isentropic expansion of gas, leading to the gas's temperature decreasing","X":"Reversible isothermal expansion of the gas","Y":"Reversible adiabatic compression of the gas","Z":"Reversible adiabatic expansion of the gas"},"a":{"t":"Reversible adiabatic compression of the gas","l":"Y"},"x":"Not science (practice-set rule)"},
@@ -667,6 +676,7 @@
 {"i":105810,"s":"energy","f":"MC","qt":"tossup","n":3,"q":"Which of the following are primary sources of energy?","c":{"W":"Coal","X":"Nuclear","Y":"Electricity","Z":"Solar"},"a":{"t":"Coal","l":"W"},"x":"Coal, nuclear fuel and solar are all primary energy sources, so more than one choice is correct."},
 {"i":105815,"s":"phys","f":"SA","qt":"bonus","n":5,"q":"About how many watts is in one horsepower?","a":{"t":"750 (watts)"},"x":"Also asked in this set, where it is played (question 105813)"},
 {"i":105821,"s":"chem","f":"SA","qt":"bonus","n":8,"q":"Also known as landfill gas and biogas, what is it?","a":{"t":"Methane (gas)"},"x":"Also asked in this set, where it is played (question 105819)"},
+{"i":105838,"s":"energy","f":"SA","qt":"bonus","n":16,"q":"Which two countries are the two commercially operating barrages located?","a":{"t":"Canada and France"},"x":"garbled question and outdated: more than two tidal barrages now operate commercially (e.g. Sihwa in South Korea)"},
 {"i":105845,"s":"ess","f":"SA","qt":"bonus","n":19,"q":"Solar space heating systems can be classified as what when a collector absorbs solar radiation?","a":{"t":"Active"},"x":"Also asked in this set, where it is played (question 105843)"},
 {"i":105851,"s":"phys","f":"SA","qt":"bonus","n":22,"q":"Convert 58 short tons into mega joules with two significant figures.","a":{"t":"1,200,000"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
@@ -990,12 +1000,14 @@
 {"i":125312,"qt":"tossup","n":39,"s":"ess","f":"SA","q":"Denote all of the following three statements is what M-type rocks contain on their surface? 1: Rock 2: Carbon compounds 3: Metallic substances","a":{"t":""},"x":"No answer in the packet"}
 ]},
 {"rl": "Round1 · copy 1", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/Round1.docx","q":[
+{"i":108413,"s":"ess","f":"SA","qt":"bonus","n":1,"q":"What principle explains why an ice shelf or iceberg floats on the ocean?","a":{"t":"PRINCIPLE OF ISOSTASY"},"x":"Floating is explained by Archimedes' buoyancy principle; isostasy concerns crustal equilibrium"},
 {"i":108430,"s":"bio","f":"MC","qt":"tossup","n":8,"q":"The Irish potato famine was caused by eukaryotes from which of the following phylums?","c":{"W":"Stramenopiles","X":"Haptophytes","Y":"Cryptophytes","Z":"Ciliates"},"a":{"t":"Stramenopiles","l":"W"},"x":"Also asked in this set, where it is played (question 103335)"},
 {"i":108431,"s":"bio","f":"SA","qt":"bonus","n":8,"q":"What is the largest and most complex type of algae, which is also a stramenopile?","a":{"t":"BROWN ALGAE"},"x":"Also asked in this set, where it is played (question 103337)"},
 {"i":108440,"s":"chem","f":"SA","qt":"bonus","n":14,"q":"If the half life of a first order reaction is represented by ln 32, what would be the rate constant of this reaction?","a":{"t":"0.2 s^-1"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":108449,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"ENER VISUAL The following questions concern wind turbines: 1. Classify the three wind turbines as either HAWT or VAWT. 2. What are the specific names of each of the three turbines? 3. Name any of the three turbines that could be used efficiently in an area of high wind variability.","a":{"t":"1. A: VAWT, B: HAWT; 2. A: SAVONIUS, B: MODERN, C: GIROMILL; 3. A AND C"},"x":"Refers to a figure of three wind turbines that is not provided."}
 ]},
 {"rl": "Round1 · copy 2", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/Round1.doc","q":[
+{"i":108459,"s":"ess","f":"MC","qt":"tossup","n":5,"q":"What type of fold would cause a outcrop pattern with the youngest strata on the outer-most edge?","c":{"W":"Upwarping","X":"Downwarping","Y":"Anticline","Z":"Syncline"},"a":{"t":"Upwarping","l":"W"},"x":"Both upwarping and anticline fit: an eroded arch has its youngest strata on the outer edge"},
 {"i":108461,"s":"math","f":"MC","qt":"tossup","n":6,"q":"What type of polar equation would the graph of r squared equals a squared times sine 2 theta give?","c":{"W":"Limacon","X":"Lemniscate","Y":"Rose curve","Z":"Cardioid"},"a":{"t":"Lemniscate","l":"X"},"x":"Also asked in this set, where it is played (question 108425)"},
 {"i":108462,"s":"math","f":"SA","qt":"bonus","n":6,"q":"If, in a polar equation, r equals 0.5 and theta equals pi over 6, what does y equal when converted into rectangular form?","a":{"t":"1/4"},"x":"Also asked in this set, where it is played (question 108427)"},
 {"i":108478,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"CCD is the depth at which shells dissolve in seawater. What does CCD stand for?","a":{"t":"CARBONATE COMPENSATION DEPTH"},"x":"Also asked in this set, where it is played (question 105934)"},
@@ -1011,6 +1023,7 @@
 {"i":108525,"s":"math","f":"SA","qt":"bonus","n":15,"q":"What is the name for the function named after a German mathematician that describes the relation of the distribution of prime numbers?","a":{"t":"RIEMANN-ZETA FUNCTION"},"x":"Also asked in this set, where it is played (question 108423)"}
 ]},
 {"rl": "RoundX3", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/RoundX3.doc","q":[
+{"i":108646,"s":"ess","f":"SA","qt":"bonus","n":6,"q":"How many degrees is the parallax of our sun?","a":{"t":"90"},"x":"Solar parallax is about 8.8 arcseconds, not 90 degrees; the question and key do not make sense"},
 {"i":108658,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"Name all the minerals that start with the letter q.","a":{"t":"QUARTZ, QUENSTEDTITE"},"x":"Many minerals start with q so there is no single answer set"},
 {"i":108669,"s":"chem","f":"MC","qt":"tossup","n":18,"q":"According to the law of definite proportions, a chemical compound always contains the same proportion of elements by","c":{"W":"weight","X":"mass","Y":"charge","Z":"size"},"a":{"t":"mass","l":"X"},"x":"weight and mass are both correct completions of the law of definite proportions"}
 ]},
@@ -1231,6 +1244,7 @@
 ]},
 {"rl": "Sciecnce Bowl Set 5", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/SciecnceXBowlXSetX5.docx","q":[
 {"i":110359,"s":"energy","f":"MC","qt":"tossup","n":4,"q":"Approximately what percentage of the world's electricity is derived from nuclear sources?","c":{"W":"5%","X":"15%","Y":"25%","Z":"35%"},"a":{"t":"15%","l":"X"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":110362,"s":"ess","f":"SA","qt":"bonus","n":5,"q":"You see lightning from the backseat of a car going at 30 meters per second. Five seconds later, you hear thunder. How far away from you did the lightning occur in meters to 2 significant digits?","a":{"t":"1900 meters away"},"x":"Direction of the car relative to the lightning is not given, so the distance is not determined (1600 m or 1900 m)"},
 {"i":110366,"s":"chem","f":"MC","qt":"tossup","n":8,"q":"Which of the following is not an aromatic compound?","c":{"W":"4 carbon ring with two double bonds","X":"3 carbon ring with one double bond","Y":"6 carbon ring with two double bonds","Z":"6 carbon ring with three double bonds"},"a":{"t":"6 carbon ring with two double bonds","l":"Y"},"x":"Cyclobutadiene, cyclopropene and cyclohexadiene are all non-aromatic so W, X and Y are all correct"},
 {"i":110370,"s":"math","f":"SA","qt":"tossup","n":10,"q":"There are two inclined planes, one with hypotenuse 13, and distance 12, while the other has a hypotenuse of 5√2, and distance of 5. What is the difference in the work done, if a ball is rolled up both planes?","a":{"t":"0"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":110372,"s":"phys","f":"SA","qt":"tossup","n":11,"q":"Give the formula for calculating buoyant force.","a":{"t":"buoyant force is equal to mass of the object times (1-density of fluid over density of the object)"},"x":"The answer is an explanation, not a short answer"},
@@ -1293,6 +1307,9 @@
 {"i":110860,"s":"ess","f":"SA","qt":"bonus","n":17,"q":"In which mechanical layer of the Earth are the plate tectonics located?","a":{"t":"LITHOSPHERE"},"x":"Also asked in this set, where it is played (question 105609)"},
 {"i":110874,"s":"ess","f":"MC","qt":"tossup","n":25,"q":"Which of Hawaii's islands is the youngest?","c":{"W":"Hawaii","X":"Kauai","Y":"Maui","Z":"Oahu"},"a":{"t":"Hawaii","l":"W"},"x":"Also asked in this set, where it is played (question 105614)"},
 {"i":110875,"s":"ess","f":"SA","qt":"bonus","n":25,"q":"Which of Hawaii's islands is the oldest?","a":{"t":"KAUAI"},"x":"Also asked in this set, where it is played (question 105615)"}
+]},
+{"rl": "Science Bowl 3", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/ScienceXBowlX3.doc","q":[
+{"i":110673,"s":"energy","f":"SA","qt":"tossup","n":5,"q":"Rank the following four countries in order from fewest to most barrels of oil produced per day. 1: China 2: Saudi Arabia 3: United States 4: Brazil","a":{"t":"4, 1, 3, 2","ac":["Brazil, China, United States, Saudi Arabia"]},"x":"US now produces more oil than Saudi Arabia (US about 13+ million bpd crude vs Saudi under 11), so order is Brazil, China, Saudi Arabia, US"}
 ]},
 {"rl": "Science Bowl 5", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/ScienceXBowlX5.odt","q":[
 {"i":110736,"s":"math","f":"SA","qt":"tossup","n":24,"q":"What is the first derivative with respect to y of the line with parametric equations x=(5+t)/7 and y=(7+t)/3?","a":{"t":"7/3"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
@@ -1374,11 +1391,13 @@
 {"i":111562,"s":"energy","f":"SA","qt":"tossup","n":19,"q":"At the moment, what is the biggest disadvantage of solar power?","a":{"t":"Cost of production is still not feasible"},"x":"The answer is an explanation, not a short answer"},
 {"i":111563,"s":"energy","f":"SA","qt":"bonus","n":19,"q":"In Wind power, the greater the number of wind farms, the lower the capacity factor – why?","a":{"t":"That is because the best sites get developed first, and subsequent development goes onto sites with poorer wind characteristics, thus reducing the average capacity factor"},"x":"The answer is an explanation, not a short answer"},
 {"i":111565,"s":"energy","f":"SA","qt":"bonus","n":20,"q":"Where is China proposing to build world's largest Solar Power Plant?","a":{"t":"in the Mongolian desert will generate enough electricity to power three million homes"},"x":"The answer is an explanation, not a short answer"},
+{"i":111566,"s":"energy","f":"SA","qt":"bonus","n":21,"q":"What is the capacity of the large Solar Power Plant China is planning to build?","a":{"t":"2-gigawatt"},"x":"no identifiable plant: which large solar plant China is planning is unspecified and time dependent"},
 {"i":111572,"s":"phys","f":"SA","qt":"bonus","n":24,"q":"Energy efficiency is defined as?","a":{"t":"The amount of energy extracted from a system divided by the total energy you put into the system"},"x":"The answer is an explanation, not a short answer"}
 ]},
 {"rl": "Science Bowl Earth Science PDF", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/ScienceXBowlXEarthXScienceXPDF.pdf","q":[
 {"i":111395,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"Rounded to the tens digit, how many known plates are there","a":{"t":"50"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
-{"i":111397,"s":"ess","f":"SA","qt":"tossup","n":6,"q":"What are the three states of matter that Earth Science deals with","a":{"t":"SOLID, LIQUID, GAS"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"i":111397,"s":"ess","f":"SA","qt":"tossup","n":6,"q":"What are the three states of matter that Earth Science deals with","a":{"t":"SOLID, LIQUID, GAS"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":111400,"s":"ess","f":"SA","qt":"bonus","n":7,"q":"Name three valuable minerals","a":{"t":"GOLD, SILVER, DIAMOND ETC"},"x":"Open-ended question, no single answer; key ends with ETC"}
 ]},
 {"rl": "Science Bowl Legit Lightning Round 1", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/ScienceXBowlXLegitXLightningXRoundX1.pdf","q":[
 {"i":111863,"s":"ess","f":"SA","qt":"tossup","n":6,"q":"What are the beads of visible light around the rim of the moon at the beginning and end of a total solar eclipse commonly referred to as?","a":{"t":"BAILY'S BEADS"},"x":"Also asked in this set, where it is played (question 101608)"},
@@ -1495,6 +1514,7 @@
 ]},
 {"rl": "Science Bowl Questions 12-2-10", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/ScienceXBowlXQuestionsX12-2-10.docx","q":[
 {"i":113509,"s":"energy","f":"SA","qt":"bonus","n":2,"q":"What is the formula for work?","a":{"t":"Work = Force x Distance"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":113525,"s":"energy","f":"SA","qt":"bonus","n":10,"q":"Burning fossil fuels generates","a":{"t":"electricity"},"x":"incomplete question: burning fossil fuels also generates heat and CO2, so no single answer"},
 {"i":113527,"s":"phys","f":"SA","qt":"bonus","n":11,"q":"What happens to an atom in order to create nuclear energy?","a":{"t":"the nucleus is split into 2 smaller nuclei"},"x":"The answer is an explanation, not a short answer"},
 {"i":113528,"s":"energy","f":"MC","qt":"tossup","n":12,"q":"What percentage of oil is used in automobiles?","c":{"W":"22 %","X":"35 %","Y":"55 %","Z":"75 %"},"a":{"t":"55 %","l":"Y"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":113532,"s":"energy","f":"SA","qt":"bonus","n":14,"q":"What is the formula for power?","a":{"t":"Power = work done / time interval"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
@@ -1604,6 +1624,9 @@
 {"rl": "Science Bowl Questions19 Half Full", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/ScienceXBowlXQuestions19XHalfXFull.docx","q":[
 {"i":125451,"qt":"tossup","n":5,"s":"math","f":"MC","q":"What is the 15th derivative of 3sin(x)?","c":{"W":"3^15 sin x","X":"-3^15 sin x","Y":"3^15 cos x","Z":"-3^15 cos x"},"a":{"t":"-3^15 cos x","l":"Z"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":112743,"s":"energy","f":"MC","qt":"tossup","n":12,"q":"Which of the following country has the largest tidal energy facility in the world?","c":{"W":"China","X":"United States of America","Y":"Germany","Z":"France"},"a":{"t":"China","l":"W"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Science Bowl Questions21 half", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/unparsed/ScienceXBowlXQuestions21Xhalf.docx","q":[
+{"i":112778,"s":"energy","f":"SA","qt":"tossup","n":6,"q":"List the following 4 countries in order of decreasing crude oil production: Brazil, Saudi Arabia, Russia, United States","a":{"t":"Saudi arabia, russia, us, brazil"},"x":"out of date: the US now out-produces Saudi Arabia and Russia, so the keyed order is no longer true"}
 ]},
 {"rl": "Science Bowl Questions23 half", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/unparsed/ScienceXBowlXQuestions23Xhalf.docx","q":[
 {"i":112831,"s":"phys","f":"MC","qt":"bonus","n":8,"q":"A uniform disk rotates at a constant angular velocity on an axis passing through its center, perpendicular to the disk, and has kinetic energy E. The disk is then made to rotate about another axis on the edge of the disk, also normal to the plane of the disk at the same velocity. The disk's kinetic energy is now given by","c":{"W":"1/2 E","X":"E","Y":"3/2 E","Z":"2E"},"a":{"t":"E","l":"X"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
@@ -1778,6 +1801,7 @@
 {"i":115092,"s":"math","f":"MC","qt":"tossup","n":3,"q":"What is the area of an ellipse with the equation x^2 + 2xy + 5y^2 = 1?","c":{"W":"Pi","X":"Pi/2","Y":"Pi/4","Z":"Pi/8"},"a":{"t":"Pi/2","l":"X"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "ScienceBowl6", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/ScienceBowl6.odt","q":[
+{"i":115125,"s":"energy","f":"SA","qt":"tossup","n":21,"q":"Rank the following countries by INCREASING nuclear energy production: Japan, South Korea, the UK, the USA, and France.","a":{"t":"3, 2, 1, 5, 4"},"x":"out of date: Japan's nuclear output has fallen below South Korea's, so order is UK, Japan, South Korea, France, USA"},
 {"i":115126,"s":"energy","f":"MC","qt":"tossup","n":22,"q":"Which of the following countries produces the most wind power, per capita, with 21% of stationary electricity production in its country credited to it?","c":{"W":"Canada","X":"Portugal","Y":"Denmark","Z":"Germany"},"a":{"t":"Denmark","l":"Y"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "ScienceBowl7", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/ScienceBowl7.odt","q":[
@@ -2206,6 +2230,7 @@
 ]},
 {"rl": "earthsciencebowl", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/earthsciencebowl.docx","q":[
 {"i":105675,"s":"ess","f":"MC","qt":"tossup","n":11,"q":"Which of the following is not a result of El Niño?","c":{"W":"Warmer water in the West Pacific","X":"More nutrients in the West Pacific","Y":"Increased rainfall in the West Pacific","Z":"Increased drought in the West Pacific"},"a":{"t":"More nutrients in the West Pacific","l":"X"},"x":"Several choices are not results of El Nino (rainfall decreases in the West Pacific, drought increases)"},
+{"i":105680,"s":"ess","f":"MC","qt":"bonus","n":13,"q":"In which direction do trade winds blow?","c":{"W":"Northeast","X":"Northwest","Y":"Southeast","Z":"Southwest"},"a":{"t":"Northeast","l":"W"},"x":"Trade winds blow from the northeast in the north and the southeast in the south, so two choices are right"},
 {"i":105698,"s":"ess","f":"SA","qt":"bonus","n":22,"q":"What is the chemical formula of quartz?","a":{"t":"SiO2"},"x":"Also asked in BASIS Peoria Rounds, where it is played (question 1136)"}
 ]},
 {"rl": "folsom scrimmage round--winter break · copy 1", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/folsomXscrimmageXround--winterXbreak.docx","q":[
@@ -2291,6 +2316,7 @@
 ]},
 {"rl": "sci bowl full round", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/sciXbowlXfullXround.doc","q":[
 {"i":109384,"s":"math","f":"SA","qt":"tossup","n":1,"q":"Identify all of the 4 following options which is or are true about the Fibonacci sequence? The twelfth term of the sequence is 144 There are no two numbers in the sequence that are equal The Fibonacci sequence follows an arithmetic progression The are the sums of the shallow diagonals in Pascal's triangle","a":{"t":"I and IV"},"x":"Also asked in this set, where it is played (question 114820)"},
+{"i":109386,"s":"ess","f":"SA","qt":"tossup","n":2,"q":"Identify all of the following 4 options that are zones in the ocean that allows photosynthesis in any of its regions. Pelagic zone Benthic zone Neritic zone Dysphotic zone","a":{"t":"I and III"},"x":"the benthic zone is lit in shallow water too, so the keyed two zones are not the only answer"},
 {"i":109389,"s":"phys","f":"MC","qt":"tossup","n":4,"q":"If a rod 5m long and going 0.6c, which of the following phenomena would a stationary observer most likely see?","c":{"W":"Length expansion","X":"Length contraction","Y":"A decrease in mass","Z":"An increase in mass"},"a":{"t":"Length contraction","l":"X"},"x":"Also asked in this set, where it is played (question 114792)"},
 {"i":109390,"s":"phys","f":"SA","qt":"tossup","n":5,"q":"Identify all of the following 3 options that is or are true of Hawkings radiation. It is emitted through the creation of virtual electrons and positrons The associated black hole gains mass through the emission of Hawkings radiation Hawkings radiation occurs when a virtual positron is caught in the event horizon, leaving its paired electron.","a":{"t":"I and II"},"x":"A repeat of a question kept elsewhere in the bank"},
 {"i":109392,"s":"ess","f":"MC","qt":"tossup","n":6,"q":"Which of the following is the safest and most efficient type of mining used when extracting coal from underground?","c":{"W":"Surface mining","X":"deep mining","Y":"room – pillar mining","Z":"long wall mining"},"a":{"t":"long wall mining","l":"Z"},"x":"Also asked in this set, where it is played (question 114795)"},
@@ -2458,6 +2484,7 @@
 {"i":125506,"qt":"bonus","n":25,"s":"phys","f":"MC","q":"What is the resistance for an inductor with impedance of ri?","c":{"W":"r","X":"-r","Y":"ri","Z":"-ri"},"a":{"t":"r","l":"W"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "scienceXbowl", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/scienceXbowl.docx","q":[
+{"i":115508,"s":"energy","f":"SA","qt":"bonus","n":16,"q":"What rural state provides WiFi for all residents, making it the most wired city in America?","a":{"t":"NEVADA"},"x":"garbled and false: no state provides free WiFi to all residents and Nevada is not the most wired city"},
 {"i":115512,"s":"bio","f":"SA","qt":"bonus","n":17,"q":"What is the hardest substance in the human body?","a":{"t":"TOOTH ENAMEL"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "science_bowl_practice_questions", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/science_bowl_practice_questions.doc","q":[

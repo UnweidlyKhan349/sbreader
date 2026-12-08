@@ -23092,3 +23092,811 @@
 116874|q|["Given that Gd is a nuclide","Given that gadolinium-145 is a nuclide"]
 105284|rm|
 116874|rm|
+102342|q|["Philipines","Philippines"]
+102912|q|["feul","fuel"]
+105807|a|TWO-THIRDS
+105838|rm|garbled question and outdated: more than two tidal barrages now operate commercially (e.g. Sihwa in South Korea)
+106225|q|["how many acres of tropical rainforest","how many hectares of tropical rainforest"]
+106381|rmac|FERMI
+110673|rm|US now produces more oil than Saudi Arabia (US about 13+ million bpd crude vs Saudi under 11), so order is Brazil, China, Saudi Arabia, US
+111566|rm|no identifiable plant: which large solar plant China is planning is unspecified and time dependent
+112778|rm|out of date: the US now out-produces Saudi Arabia and Russia, so the keyed order is no longer true
+113525|rm|incomplete question: burning fossil fuels also generates heat and CO2, so no single answer
+101739|ac|Hovannes Adamyan
+101766|ac|Lake Assal
+101816|ac|Mount Vinson
+101816|ac|Vinson
+102392|ac|Harald zur Hausen
+102392|ac|Luc Montagnier
+102392|ac|Francoise Barre-Sinoussi
+102519|ac|Millennium Problems
+102555|ac|PRC
+102588|ac|TX
+102643|ac|Fukushima
+102643|ac|Fukushima nuclear disaster
+104639|ac|nuclear power
+105760|ac|Australia, US, India, China
+105792|ac|Three Gorges
+105796|ac|statement 3
+105922|ac|NM
+106073|ac|Soviet Union
+106176|ac|Edwin Aldrin
+106176|ac|Aldrin
+106270|ac|Hiram S. Maxim
+106271|ac|Mead
+106279|ac|Kay
+106348|ac|Jung
+106348|ac|Carl Gustav Jung
+106350|ac|USSR
+106515|ac|Sergei Korolev
+106515|ac|Korolev
+106522|ac|petroleum, coal, natural gas
+106535|ac|hydroelectric, wind, solar
+106935|ac|Cerro Aconcagua
+106935|ac|Mount Aconcagua
+107288|ac|FNAL
+107331|ac|EEZ
+107355|ac|Bell Telephone Laboratories
+107355|ac|Bell Laboratories
+107388|ac|Nyquist theorem
+107388|ac|sampling theorem
+107556|ac|the first
+107640|ac|BF Skinner
+107640|ac|Skinner
+108448|ac|hydropower
+108448|ac|hydro
+108448|ac|hydroelectricity
+108808|ac|Lunik 2
+108939|ac|WI
+109188|ac|PA
+109260|ac|Helios Prototype
+109324|ac|Westinghouse AP1000
+109336|ac|baseload
+109336|ac|base load
+109962|ac|Eugen Warming
+110147|ac|Dvorak keyboard
+110173|ac|0b1111
+110177|ac|National Television System Committee
+110374|ac|solar
+110374|ac|solar energy
+110689|ac|wind energy
+110848|ac|uniform resource locator
+111515|ac|William Grove
+111515|ac|Grove
+111574|ac|Cleveland
+111574|ac|Cleveland Ohio
+111909|ac|Oppenheimer
+111909|ac|Robert Oppenheimer
+112218|ac|Yuri Gagarin
+112236|ac|J. Craig Venter
+112538|ac|Mike
+112538|ac|Operation Ivy Mike
+112767|ac|US
+112767|ac|USA
+112767|ac|America
+112803|ac|People's Republic of China
+112803|ac|PRC
+112970|ac|Kyoto treaty
+112971|ac|Montreal treaty
+113040|ac|M. King Hubbert
+114067|ac|hydropower
+114067|ac|hydroelectricity
+114067|ac|hydro
+114244|ac|Robert Goddard
+114568|a|Johannes Gutenberg
+115011|a|VON NEUMANN ARCHITECTURE
+115024|a|OPEN SYSTEMS INTERCONNECTION
+115125|rm|out of date: Japan's nuclear output has fallen below South Korea's, so order is UK, Japan, South Korea, France, USA
+115469|q|["Paleothilic","Paleolithic"]
+115508|rm|garbled and false: no state provides free WiFi to all residents and Nevada is not the most wired city
+97563|a|Y
+97727|a|128
+114431|ac|700 megabytes
+114549|ac|Paul G. Allen
+114552|ac|hard drive
+114552|ac|HDD
+114552|ac|hard disk drive
+114567|ac|movable type printing press
+114568|ac|Gutenberg
+114568|ac|Johann Gutenberg
+114569|ac|USA
+114569|ac|US
+114569|ac|America
+114586|ac|Martin Cooper
+114586|ac|Cooper
+115020|ac|Alfred Nobel
+115020|ac|portrait of Nobel
+115021|ac|Alan Turing
+115022|ac|WWII
+115026|ac|Formula Translator
+115254|ac|twice
+115277|ac|17th
+115277|ac|seventeenth century
+115450|ac|Earl Sutherland
+115467|ac|van 't Hoff
+115467|ac|Jacobus van't Hoff
+115467|ac|van't Hoff
+115469|ac|Old Stone Age
+116036|ac|Andrew Fire
+116036|ac|Craig Mello
+116036|ac|Mello
+117229|ac|Yucca
+117229|ac|Yucca Mtn
+97569|ac|0.7
+97574|ac|128
+97574|ac|128 solar luminosities
+97601|ac|Lunar Cataclysm
+97610|ac|W Virginis stars
+97610|ac|W Vir variables
+97610|ac|W Virginis
+97641|ac|Roche radius
+97662|ac|fiord
+97674|ac|Erratics and Paternoster Lakes
+97675|ac|WR stars
+97701|ac|fiord
+97704|ac|WR stars
+97777|ac|stellar occultation
+97837|ac|T
+97837|ac|class T
+97849|ac|RT instability
+97999|ac|Webb
+97999|ac|James Webb Telescope
+98011|ac|RR Lyr
+99277|ac|Proxima
+99277|ac|Alpha Centauri C
+99288|ac|P and S
+99288|ac|primary and secondary
+99290|ac|basaltic, andesitic, rhyolitic
+99290|ac|basalt, andesite, rhyolite
+99294|ac|clastic
+99294|ac|clastic rocks
+99296|ac|Proxima
+99302|ac|G2
+99302|ac|G2V
+99306|ac|none
+99312|ac|mantle convection
+99314|ac|latitude
+99314|ac|the observer's latitude
+99320|ac|M dwarf
+99320|ac|M-type
+99324|ac|mock suns
+99331|ac|A
+99345|ac|it increases
+99345|ac|rises
+99349|ac|secondary wave
+99351|ac|24 hours
+99351|ac|23 hours 56 minutes
+99362|ac|plate tectonic theory
+99363|ac|ellipse
+99363|ac|elliptical orbit
+99367|ac|Webb
+99367|ac|James Webb
+99368|ac|iron oxide
+99368|ac|rust
+99368|ac|oxidized iron
+99369|ac|Johannes Kepler
+99372|ac|all of them
+99372|ac|all four
+99372|ac|1, 2, 3, 4
+99378|ac|4, 3, 1, 2
+99396|ac|sodium and chloride
+99396|ac|chloride and sodium
+99524|a|Calcium carbonate
+101216|rmac|reactor slagging
+99400|ac|oxygen, silicon, aluminium
+99412|ac|march equinox
+99501|ac|saturated zone
+99501|ac|phreatic zone
+99593|ac|nitrogen
+99593|ac|4
+99593|ac|N2
+100486|ac|AXPs
+100486|ac|AXP
+100487|ac|SGRs
+100487|ac|soft gamma repeaters
+100496|ac|tidal locking
+100496|ac|synchronous rotation
+100506|ac|Miller-Urey experiment
+100506|ac|Miller-Urey
+100709|ac|Indian and Eurasian
+101166|ac|gale force
+101253|ac|lunar regolith
+101248|ac|mineral fiber asbestos
+101688|a|X
+102224|a|Chaparral
+102242|q|["A type of slip-strike fault","A type of strike-slip fault"]
+101256|ac|protoplanetary disc
+101341|ac|class B
+101341|ac|type B
+101398|ac|L1 point
+101401|ac|Proxima b
+101432|ac|Milankovitch cycles
+101504|ac|artesian well
+101632|ac|Mira
+101632|ac|Mira Ceti
+101660|ac|Eta Aquariids
+101759|ac|Sirius A
+101759|ac|Dog Star
+101796|ac|Proxima Centauri
+101824|ac|dark nebulae
+101858|ac|oxbow
+101872|ac|cirque lake
+101882|ac|transform boundaries
+101882|ac|transform
+101883|ac|divergent plate boundary
+101887|ac|Tuzo Wilson
+101887|ac|John Tuzo Wilson
+101925|ac|type 2
+101963|ac|RR Lyrae
+101963|ac|RR Lyrae stars
+101965|ac|Niels Stensen
+101985|ac|Wegener-Bergeron-Findeisen process
+101985|ac|ice crystal process
+101999|ac|35 ppt
+102124|ac|convection
+102124|ac|convective current
+102206|ac|Hydra constellation
+102212|ac|Taurus the bull
+102219|ac|benthic
+102229|ac|Jupiter's Ganymede
+102257|ac|Alpha Cen
+102265|ac|M45
+102265|ac|Seven Sisters
+102312|ac|Argo
+102312|ac|the ship Argo
+102327|ac|Earth's moon
+102376|ac|glacial depositional landforms
+102376|ac|deposition landforms
+102674|rm|Limonite, cobaltite and hematite are not ferromagnetic either, so Bornite is not the only correct choice
+102810|a|TEPHRA
+105239|a|SCHWARZSCHILD RADIUS EQUATION
+105301|rm|Minimum tornado speed depends on the scale (65 mph at EF0, 40 mph only on the old F-scale), so the question has no single answer
+105239|ac|Schwarzschild radius
+102421|ac|Sir William Herschel
+102437|ac|Mercalli scale
+102437|ac|modified Mercalli scale
+102454|ac|21 cm
+102454|ac|21 cm line
+102454|ac|hydrogen line
+102471|ac|intertropical convergence zone
+102485|ac|right-lateral strike-slip
+102485|ac|dextral strike-slip
+102485|ac|right lateral strike slip
+102502|ac|heliospheric termination shock
+102530|ac|RT instability
+102557|ac|drumlin swarms
+102557|ac|drumlin swarm
+102560|ac|spectroscopic binary stars
+102600|ac|Christiaan Huygens
+102600|ac|Christian Huygens
+102601|ac|Cassini gap
+102601|ac|Cassini's gap
+102626|ac|Van Allen belts
+102626|ac|Van Allen belt
+102638|ac|16.0 MHz
+102639|ac|methane clathrate
+102639|ac|methane clathrates
+102661|ac|pericenter
+102673|ac|aluminium
+102727|ac|M1
+102733|ac|plasma tail
+102733|ac|gas tail
+102762|ac|plutonic
+102774|ac|1 and 4
+102791|ac|2 s
+102820|ac|global conveyor belt
+102842|ac|F, G, K, M
+102904|ac|Phanerozoic and Paleozoic
+102904|ac|Phanerozoic, Paleozoic
+102937|ac|helium core flash
+102951|ac|eclipsing variable
+102952|ac|Beta Persei
+102955|ac|Phoenix Mars Lander
+102955|ac|Phoenix lander
+102966|ac|SN 2003fg
+102966|ac|SNLS-03D3bb
+102968|ac|geologic system
+102979|ac|Sickle of Leo
+102987|ac|white dwarf star
+103003|ac|Beaufort wind scale
+103016|ac|magnetic field decay
+103034|ac|drumlin and roche moutonnee
+103072|ac|stellar-mass black hole
+103149|ac|sheeting
+103149|ac|exfoliation weathering
+103160|ac|Miller indices
+103160|ac|Miller notation
+103160|ac|Miller index notation
+103177|ac|9x
+103198|ac|volcanic explosivity index
+103205|ac|100 million
+103205|ac|10^8 years
+103205|ac|100 Myr
+103223|ac|braided river
+103223|ac|braided channel
+103223|ac|braided
+103241|ac|moving cluster
+103241|ac|stellar kinematic group
+103255|ac|Kelvin-Helmholtz contraction
+103255|ac|KH mechanism
+103882|ac|Coriolis force
+103893|ac|Van Allen belts
+103894|ac|dynamo theory
+103894|ac|dynamo effect
+103906|ac|hydrogen corona
+103906|ac|hydrogen coma
+103918|ac|Edgeworth-Kuiper belt
+104225|ac|galactic rotation curve
+104228|ac|hydrogen recombination
+104278|ac|Great Bear
+104278|ac|UMa
+104282|ac|von Karman line
+104291|ac|Little Bear
+104291|ac|UMi
+104292|ac|between Mars and Jupiter
+104329|ac|I, II, III
+104329|ac|Pop I, Pop II, Pop III
+104338|ac|R-waves
+104411|ac|dynamo effect
+104635|ac|petroleum, coal, natural gas
+104924|ac|Mount Everest
+104924|ac|Everest
+104924|ac|top of Mount Everest
+105114|ac|microwave radiation
+105120|ac|Priestley
+105149|ac|Leidenfrost phenomenon
+105185|ac|IR
+105185|ac|infrared light
+105221|ac|Planck epoch
+105221|ac|Planck era
+105254|ac|god rays
+105270|ac|VHE gamma rays
+105271|ac|1
+105271|ac|only 1
+105300|ac|1 2 3 4
+105317|ac|core collapse supernova
+105317|ac|type 2
+105321|ac|Great Dying
+105321|ac|end-Permian extinction
+105324|ac|1000 ft
+105325|ac|neve
+105335|ac|crag and tail
+105335|ac|crag-and-tail
+105340|ac|open star cluster
+105366|ac|lunar libration
+105373|ac|gems
+105381|ac|absolute temperature
+105421|ac|super volcano
+105424|ac|compressional waves
+105424|ac|pressure waves
+105432|ac|Chandrasekhar limit
+105432|ac|Chandrasekhar mass
+105436|ac|Younger Dryas stadial
+105441|ac|soft gamma-ray repeater
+105457|ac|lunar nodes
+105457|ac|ascending and descending nodes
+105459|ac|Nazca, Scotia, Caribbean
+105459|ac|Caribbean, Nazca, Scotia
+105459|ac|Nazca, Caribbean, Scotia
+105490|a|Z
+105517|a|15.8
+105518|a|ISOSTASY
+105548|a|HELIOSTATS
+105579|q|["moreconfirmed","more confirmed"]
+105625|rm|Flowering plants first appear in the Cretaceous and birds in the Jurassic, so no single period fits
+105635|rm|Both Amor and Apollo asteroids are near-Earth asteroids, so two choices are right
+105680|rm|Trade winds blow from the northeast in the north and the southeast in the south, so two choices are right
+105886|a|31,600
+105517|ac|15.6
+105517|ac|16
+105518|ac|isostatic equilibrium
+105518|ac|isostatic balance
+105886|ac|31623
+105886|ac|10^4.5
+105472|ac|hydrogenous
+105472|ac|hydrogenous sediments
+105475|ac|coronae
+105476|ac|elastic rebound hypothesis
+105478|ac|Type Ia
+105478|ac|Ia
+105479|ac|littoral currents
+105483|ac|Cs
+105493|ac|quasi-stellar radio sources
+105495|ac|ophiolite
+105495|ac|ophiolites
+105495|ac|ophiolite sequence
+105497|ac|soil creep
+105498|ac|zinc blende
+105499|ac|pressure release melting
+105499|ac|adiabatic decompression melting
+105501|ac|Herbig-Haro
+105501|ac|HH object
+105503|ac|degassing
+105503|ac|volcanic outgassing
+105521|ac|mineral habit
+105525|ac|ferric oxide
+105529|ac|18 years, 11 days, 8 hours
+105531|ac|archeoastronomy
+105532|ac|Pacific Ring of Fire
+105532|ac|Circum-Pacific belt
+105533|ac|volcanic hotspot
+105535|ac|volcanic caldera
+105535|ac|collapsed volcano
+105537|ac|Ly
+105539|ac|guide fossil
+105539|ac|zone fossil
+105541|ac|photoemission
+105543|ac|solar cells
+105543|ac|PV cells
+105547|ac|gamma
+105547|ac|gamma radiation
+105547|ac|gamma waves
+105551|ac|OBAFGKM
+105563|ac|Mount St. Helens
+105563|ac|Mt. St. Helens
+105563|ac|St. Helens
+105571|ac|Sc
+105581|ac|hackly fracture
+105582|ac|surging waves
+105583|ac|plunging waves
+105588|ac|ocean gyres
+105588|ac|ocean gyre
+105589|ac|anticlockwise
+105592|ac|wave crest
+105595|ac|central lagoon
+105599|ac|oceanic trenches
+105607|ac|pyroclastic flow
+105607|ac|glowing cloud
+105612|ac|Richter magnitude scale
+105613|ac|modified Mercalli scale
+105613|ac|Mercalli intensity scale
+105618|ac|P and S waves
+105618|ac|primary and secondary waves
+105620|ac|structural dome
+105627|ac|Milankovitch cycles
+105628|ac|orbital eccentricity
+105629|ac|basalt magma
+105630|ac|yazoo stream
+105631|ac|2400 cubic meters per second
+105631|ac|2400 m3/s
+105632|ac|A
+105632|ac|spectral class A
+105632|ac|type A star
+105638|ac|frontal lifting
+105638|ac|frontal lift
+105640|ac|aa lava
+105640|ac|a'a lava
+105644|ac|Io torus
+105646|ac|streamline flow
+105649|ac|soil liquefaction
+105652|ac|annular solar eclipse
+105653|ac|Bowen's series
+105678|ac|equator
+105678|ac|0 degrees latitude
+105683|ac|100x
+105686|ac|secondary waves
+105686|ac|shear waves
+105692|ac|relative humidity
+105692|ac|air humidity
+105695|ac|organic horizon
+105696|ac|eluviation horizon
+105702|ac|guide fossils
+105703|ac|relative dating
+105707|ac|fault line
+105711|ac|wadi
+105711|ac|dry wash
+105713|ac|Dr. James Hutton
+105718|ac|principle of superposition
+105719|ac|tectonic plates
+105719|ac|lithospheric plates
+105772|ac|The Geysers geothermal field
+105827|ac|volcanoes, geysers, hot springs
+105827|ac|geysers, fumaroles, hot springs
+105828|ac|hydrothermal system
+105828|ac|hydrothermal reservoir
+105884|ac|thermonuclear runaway
+105884|ac|runaway carbon fusion
+105904|ac|Cf-254
+105904|ac|californium 254
+105908|ac|cognate xenolith
+105912|ac|clay minerals
+105914|ac|cold occlusion
+105914|ac|cold occluded front
+105916|ac|antecedent river
+105920|ac|Siccar Point
+105928|ac|William M. Davis
+105928|ac|W. M. Davis
+105934|ac|calcite compensation depth
+105952|ac|distributary channels
+105955|ac|Gutenberg-Richter relation
+106685|a|4, 2, 1, 3
+106698|q|["closest galaxy to ours","closest large galaxy to ours"]
+105962|ac|wind fetch
+105969|ac|pyroclasts
+105971|ac|law of fossil succession
+105971|ac|fossil succession
+105971|ac|faunal succession
+105981|ac|watershed
+105981|ac|drainage area
+105981|ac|catchment
+105984|ac|bowen's series
+105998|ac|ocean gyres
+106006|ac|dynamo effect
+106037|ac|end moraine
+106049|ac|Subrahmanyan Chandrasekhar
+106062|ac|Sir Charles Lyell
+106065|ac|lahar
+106090|ac|van allen belts
+106104|ac|1, 3, 4
+106104|ac|1,3,4
+106121|ac|2, 3, 4
+106121|ac|Jupiter, Saturn, Neptune
+106130|ac|conchoidal
+106180|ac|Mercalli scale
+106180|ac|Mercalli
+106256|ac|Tambora
+106275|ac|intercloud lightning
+106287|ac|coriolis force
+106407|ac|Pinatubo
+106407|ac|Mt. Pinatubo
+106425|ac|palaeontology
+106468|ac|pelagic zone
+106469|ac|intertidal
+106500|ac|De revolutionibus
+106500|ac|De revolutionibus orbium coelestium
+106500|ac|On the Revolutions
+106632|ac|decompression melting
+106632|ac|pressure release melting
+106666|ac|0.116 arcsec
+106685|ac|troposphere, stratosphere, mesosphere, thermosphere
+106685|ac|4 2 1 3
+106715|ac|evaporating gas globules
+106786|ac|O horizon
+106786|ac|organic horizon
+106826|ac|accretion disc
+106851|ac|Milankovitch
+106860|ac|Sagittarius A*
+106860|ac|Sagittarius A star
+106971|ac|kettle lake
+106971|ac|kettle hole
+106988|ac|8/9 Msun
+107000|ac|density wave
+107000|ac|spiral density wave theory
+107002|ac|ilmenite, sphene, rutile
+107045|ac|occlusion
+107055|ac|100 cubic meters per second
+107068|ac|intracluster medium
+107160|a|FUJITA SCALE
+108413|rm|Floating is explained by Archimedes' buoyancy principle; isostasy concerns crustal equilibrium
+108459|rm|Both upwarping and anticline fit: an eroded arch has its youngest strata on the outer edge
+107098|ac|3 alpha process
+107102|ac|orographic uplift
+107106|ac|Ib supernova
+107142|ac|21 cm line
+107142|ac|hydrogen line
+107154|ac|granules
+107158|ac|main sequence turnoff
+107160|ac|Fujita intensity scale
+107160|ac|F-scale
+107198|ac|Sir William Herschel
+107200|ac|Great Orion Nebula
+107200|ac|M42
+107202|ac|glacial erratics
+107210|ac|gaining stream
+107232|ac|Carina the keel
+107320|ac|HH object
+107322|ac|pressure broadening
+107359|ac|Great Square
+107359|ac|Square of Pegasus
+107362|ac|Project Mercury
+107374|ac|humid subtropical climate
+107452|ac|red clay
+107452|ac|pelagic clay
+107495|ac|Rigel and Polaris
+107604|ac|crystal fractionation
+107635|ac|kbar
+107762|ac|wet adiabatic rate
+107762|ac|saturated adiabatic lapse rate
+107772|ac|orographic uplift
+107784|ac|erosional base level
+107850|ac|continuous branch
+107850|ac|continuous reaction series
+107867|ac|phyllite, schist, gneiss
+107879|ac|HH objects
+107968|ac|wind power
+107970|ac|2.5 million light years
+107980|ac|sun, moon, earth in a line
+107988|ac|5 billion
+108318|ac|atmosphere, biosphere, hydrosphere, geosphere
+108324|ac|primary wave
+108324|ac|compressional wave
+108325|ac|secondary waves
+108326|ac|hypocenter
+108332|ac|physical weathering
+108334|ac|ice wedging
+108335|ac|gravitational force
+108343|ac|P, S, surface
+108349|ac|aa lava
+108371|ac|rain shadow effect
+108384|ac|Newtonian telescope
+108417|ac|deep-sea fan
+108417|ac|abyssal fan
+108422|ac|QPO
+108487|ac|wind fetch
+108498|ac|1P/Halley
+108536|ac|sal soda
+108547|ac|lunar breccia
+108551|ac|Proxima
+108551|ac|Alpha Centauri C
+108565|ac|continental glacier
+108646|rm|Solar parallax is about 8.8 arcseconds, not 90 degrees; the question and key do not make sense
+108835|rmac|METEORITE
+108835|rmac|METEOROID
+109269|a|SLATE
+109270|a|4, 3, 1, 2
+109281|a|ISOTROPIC, HOMOGENEOUS
+109345|a|COLLISION-COALESCENCE PROCESS
+109517|a|QUARTZ, TOPAZ, ROCHELLE SALT
+109270|ac|calcite, fluorite, quartz, topaz
+109270|ac|4 3 1 2
+109270|ac|calcite fluorite quartz topaz
+109349|ac|eta aquariid
+108673|ac|fool's gold
+108673|ac|iron pyrite
+108690|ac|m31
+108707|ac|thomas c. chamberlin
+108798|ac|100 hpa
+108801|ac|2.9 au
+108806|ac|geysers
+108806|ac|nitrogen geysers
+108809|ac|search for extraterrestrial intelligence
+108834|ac|m31
+108842|ac|aa lava
+108847|ac|composite volcano
+108847|ac|composite cone
+108857|ac|mercalli scale
+108857|ac|modified mercalli scale
+108857|ac|mercalli
+108883|ac|mudflow
+108965|ac|interferometer
+109013|ac|scattered disc
+109063|ac|radiation
+109063|ac|electromagnetic radiation
+109076|ac|oblate spheroid
+109076|ac|oblate sphere
+109198|ac|tar sands
+109198|ac|bituminous sands
+109220|ac|nebular hypothesis
+109220|ac|nebular theory
+109220|ac|kant-laplace nebular hypothesis
+109261|ac|magnetic storm
+109272|ac|condensation trails
+109272|ac|vapor trails
+109273|ac|ekman transport
+109275|ac|milankovitch cycles
+109275|ac|milankovitch hypothesis
+109279|ac|gravitational lens
+109279|ac|gravity lensing
+109284|ac|carbonaceous
+109287|ac|eolian
+109290|ac|glacial plucking
+109290|ac|quarrying
+109297|ac|dynamo
+109298|ac|stellar birth line
+109308|ac|aquitards
+109308|ac|aquitard
+109320|ac|kimberlite pipes
+109321|ac|kaolin
+109321|ac|kaolinite clay
+109337|ac|ocean thermal energy
+109343|ac|semidiurnal tide
+109344|ac|evaporation fog
+109344|ac|sea smoke
+109345|ac|collision coalescence
+109345|ac|collision and coalescence
+109348|ac|74 mph
+109348|ac|74 miles per hour
+109351|ac|butterfly diagram
+109352|ac|pp chain
+109352|ac|proton-proton
+109353|ac|top left
+109358|ac|recessional moraine
+109359|ac|mt pinatubo
+109359|ac|mt. pinatubo
+109422|ac|o-type
+109422|ac|class o
+109422|ac|o stars
+109443|ac|maria
+109443|ac|mare
+109443|ac|lunar mare
+109508|ac|primitive and base-centered
+109508|ac|simple and base-centered
+109516|ac|piezoelectricity
+109516|ac|piezo effect
+109584|ac|mother-of-pearl clouds
+109619|ac|z=0.25
+109632|ac|main sequence turnoff
+109632|ac|turnoff
+109644|ac|magnetic chron
+109656|ac|elliptical galaxies
+109657|ac|cdm
+109661|ac|barrage
+109685|ac|longwall method
+110362|rm|Direction of the car relative to the lightning is not given, so the distance is not determined (1600 m or 1900 m)
+111400|rm|Open-ended question, no single answer; key ends with ETC
+110674|rmac|PLANETOIDS UNTIL MENTIONED
+109730|ac|mass, charge, angular momentum
+109730|ac|mass, charge, spin
+109741|ac|k-pg extinction
+109741|ac|k-pg
+109765|ac|jwst
+109765|ac|james webb space telescope
+109765|ac|james webb telescope
+109790|ac|planck satellite
+109790|ac|planck space observatory
+109935|ac|southern cross
+109944|ac|aluminium
+110085|ac|lunar cataclysm
+110089|ac|seafloor spreading hypothesis
+110091|ac|fissure
+110091|ac|fissure volcano
+110093|ac|p wave
+110093|ac|primary wave
+110093|ac|p-wave
+110099|ac|silica
+110106|ac|1,000 times
+110107|ac|mountain ranges
+110111|ac|karman
+110114|ac|bergeron-findeisen process
+110114|ac|wegener-bergeron-findeisen process
+110118|ac|o and si
+110126|ac|plume
+110133|ac|composite cone
+110160|ac|pacific ring of fire
+110160|ac|circum-pacific belt
+110161|ac|saffir-simpson hurricane wind scale
+110293|ac|tycho
+110300|ac|diatomite
+110320|ac|agi
+110593|ac|ocean trenches
+110593|ac|trenches
+110593|ac|trench
+110645|ac|line of longitude
+110655|ac|emission nebula
+110690|ac|s0
+110695|ac|galaxy filament
+110695|ac|galaxy filaments
+110696|ac|dry-summer subtropical
+110699|ac|scattered disk
+110705|ac|kelvin-helmholtz contraction
+110705|ac|kelvin-helmholtz
+110709|ac|trapezium cluster
+110709|ac|orion trapezium
+110775|ac|bekenstein-hawking radiation
+110821|ac|helium shell flash
+110826|ac|seyfert
+110905|ac|coal seam gas
+110917|ac|solar power tower
+110985|ac|greater dog
+111388|ac|nebular theory
+111388|ac|solar nebula theory
+111405|ac|smelt
+111440|ac|silica tetrahedron
+111440|ac|silicate tetrahedron
+111455|ac|saturated zone
+111455|ac|phreatic zone
+111457|ac|aquicludes
+111457|ac|aquiclude
+111468|ac|orogeny
+105773|q|["Phillipines","Philippines"]
+106217|q|["Norbert Weiner","Norbert Wiener"]
+106223|q|["Syndenham","Sydenham"]
+106280|q|["Samuel Compton","Samuel Crompton"]
+106296|q|["Samuel Compton","Samuel Crompton"]
+113678|q|["Ghandi","Gandhi"]
+99291|q|["Morianes","Moraines"]
+102650|q|["Trangulum","Triangulum"]
+105420|q|["pyncocline","pycnocline"]
+109342|q|["19 mete","19 meters"]
+109386|rm|the benthic zone is lit in shallow water too, so the keyed two zones are not the only answer
+105579|rm|
