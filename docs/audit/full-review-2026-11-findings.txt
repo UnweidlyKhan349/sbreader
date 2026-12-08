@@ -57910,3 +57910,2085 @@
 101260|not|faraday
 101315|alt|44 g/mol ;; 44 g ;; 44.01 g/mol
 101315|not|28 g/mol ;; 12 grams per mole
+101496|a|KIRCHHOFF'S LAW|Key misspelled; the law is named for Gustav Kirchhoff.
+101552|rm||Alkanes have no leaving group and do not undergo SN1; no choice is correct.
+102559|a|BIODEGRADABLE|Key misspelled.
+102756|a|I: SP^3; II: SINGLE-BONDED X HAS 3, DOUBLE-BONDED X HAS 2, AND Y HAS 3|Sulfur has three bonds and one lone pair (4 electron domains, as in sulfite), so sp3 not sp3d.
+102908|a|ANTIBONDING ORBITAL|The question never says pi or sigma, so the key is too specific.
+101320|alt|2 2 2 1
+101335|alt|antibonding molecular orbital ;; antibonding MO
+101335|not|bonding orbital
+101336|alt|NH3 and SO2 ;; ammonia and sulfur dioxide ;; 4 and 1
+101336|not|1 only ;; 1, 2 and 4
+101348|alt|3 and 4 ;; III, IV
+101348|not|III only
+101358|alt|Fischer-Tropsch synthesis ;; Fischer Tropsch
+101359|alt|Henry law
+101360|alt|2 and 4 ;; freezing point and vapor pressure ;; II, IV
+101360|not|II only ;; I and III
+101369|alt|H2O
+101370|alt|3/2
+101370|not|2 ;; 1
+101371|alt|2.5 2.5 2 ;; 5/2, 5/2, 2
+101371|not|3, 2.5, 2
+101382|not|square planar ;; tetrahedral
+101434|alt|esters ;; ester group
+101434|not|amide
+101444|alt|delta A ;; 5 ;; V
+101444|not|IV ;; IV and V
+101446|alt|2 and 4 ;; II, IV
+101446|not|II only
+101457|alt|sodium thiosulfate ;; Na2S2O3 ;; S2O3 2-
+101457|not|sodium sulfite ;; iodide
+101476|alt|zero order ;; zeroth order ;; 0th order
+101476|not|first order ;; second order
+101478|alt|CIP rules ;; Cahn-Ingold-Prelog rules
+101480|alt|1 and 3 ;; 1, 3
+101480|not|III and IV
+101483|alt|MnO2 and Zn ;; manganese dioxide and zinc ;; manganese(IV) oxide, zinc
+101488|alt|2, 3 and 4 ;; II, III, IV
+101488|not|III and IV
+101496|alt|Kirchhoff's law of thermochemistry
+101505|alt|1, 2 and 4 ;; I, II, IV
+101505|not|I and II
+101506|alt|1, 2 and 3 ;; I, II, III
+101506|not|I, II and IV
+101507|alt|none ;; zero ;; 0
+101507|not|III
+101508|alt|vant hoff factor ;; van't Hoff ;; i factor
+101508|not|molality
+101509|alt|117 ;; 117 mmHg ;; 116.7 torr
+101509|not|133 torr ;; 125 torr
+101511|alt|Raoult law
+101512|alt|Bayer
+101513|alt|all of them ;; 1, 2, 3 and 4 ;; all four
+101515|alt|Mond
+101516|alt|cryogenic distillation ;; fractionation
+101516|not|simple distillation
+101519|alt|Born-Haber
+101523|alt|Trouton's law ;; Trouton
+101529|alt|MEC ;; microbial electrolysis
+101538|alt|3 and 4 ;; hydrocyanic acid and hydrofluoric acid ;; HCN and HF
+101538|not|IV only ;; I and II
+101542|alt|2 ;; II ;; 2 only
+101542|not|III ;; I and II
+101545|alt|2 and 3 ;; II, III
+101545|not|I and II
+101558|alt|2 ;; d ;; l=2
+101558|not|l = 3 ;; l = 1
+101562|alt|2, 3 and 4 ;; II, III, IV
+101562|not|I, II and III
+101563|alt|van't Hoff ;; vant hoff factor
+101563|not|molality
+101564|alt|maximum boiling ;; maximum boiling azeotrope ;; negative azeotrope
+101564|not|minimum-boiling azeotrope
+101565|alt|flocculate
+101566|alt|1, 2 and 4
+101566|not|I and II
+101567|alt|mass action ;; mass action law
+101567|not|Le Chatelier's principle
+101568|alt|concerted reaction ;; concerted mechanism
+101568|not|elementary
+101569|alt|1 and 3 ;; I, III
+101569|not|I, III and IV
+101570|alt|ethylene ;; C2H4
+101570|not|ethane ;; ethyne
+101571|alt|transition-state theory ;; activated complex theory ;; TST
+101571|not|collision theory
+101572|alt|Li
+101572|not|sodium
+101591|alt|work and heat ;; 1 and 2 ;; I, II
+101591|not|III and IV
+101601|alt|Bayer
+101603|alt|1, 3 and 5 ;; I, III, V
+101603|not|I, II and V
+101612|alt|scrubbers ;; scrubber ;; gas scrubbers
+101613|alt|2 ;; second-order ;; second order reaction
+101613|not|first order
+101624|alt|Henderson Hasselbalch ;; H-H equation ;; Henderson-Hasselbalch
+101624|not|Nernst equation
+101639|alt|Seaborg ;; Glenn Seaborg
+101643|alt|seven
+101643|not|5 ;; 14
+101652|alt|brine ;; salt water ;; saltwater
+101656|alt|H2N2O2 ;; hyponitrous
+101656|not|nitrous acid
+101671|alt|Curie law ;; Curie
+101671|not|Curie-Weiss law
+101678|alt|hexacyanoferrate(III) ;; [Fe(CN)6]3-
+101678|not|ferrocyanide
+101693|alt|[Ar] 3d10 4s1 ;; [Ar]3d10 4s1
+101693|not|[Ar] 4s2 3d9
+101706|alt|paramagnetic ;; paramagnetic substance ;; paramagnet
+101721|alt|[Kr] 4d2 5s2 ;; [Kr]4d2 5s2
+101743|alt|[Kr] 4d5 5s2 ;; [Kr]4d5 5s2
+101770|alt|[Kr] 4d10 5s2 ;; [Kr]4d10 5s2
+101777|alt|CH4O ;; H3COH
+101792|alt|RTG ;; radioisotope thermoelectric generator
+101805|alt|[Xe] 4f1 5d1 6s2 ;; [Xe]4f1 5d1 6s2
+101820|alt|[Rn] 5f14 6d2 7s2 ;; [Rn]5f14 6d2 7s2
+101100|alt|alkyne ;; alkyne group
+101907|alt|negative electrode
+101907|not|anode
+101922|alt|methanoic acid ;; HCOOH ;; HCO2H
+101922|not|acetic acid
+101931|alt|molar concentration ;; M
+101931|not|molality
+101932|alt|101.3 ;; 101.325 kPa
+101932|not|100 kPa ;; 760
+101945|alt|HCO3- ;; bicarbonate ;; hydrogen carbonate
+101945|not|CO3 2-
+101946|alt|Castner Kellner ;; Castner-Kellner cell
+101946|not|Downs process
+101958|alt|NaOH
+101958|not|water
+101979|alt|Al ;; aluminium
+101979|not|iron
+101993|alt|Graham
+101993|not|Dalton
+102003|alt|3c-2e bond ;; three center two electron bond
+102003|not|two-center two-electron bond
+102004|alt|perchloric acid
+102004|not|HNO2
+102014|alt|Harold Urey ;; Urey
+102014|not|Gilbert Lewis
+102017|alt|blue-white ;; pale blue
+102018|alt|red ;; bright red
+102018|not|orange ;; green
+102025|alt|Geiger-Muller tube ;; GM counter
+102063|alt|tetrachlorocuprate(II) ;; tetrachlorocuprate(II) ion
+102063|not|tetrachlorocopper(II)
+102082|alt|NaBH4
+102082|not|lithium aluminum hydride ;; LiAlH4
+102091|alt|NH3 and H2O ;; ammonia and water ;; 3 and 1
+102091|not|1, 3, 4
+102101|alt|Dieckmann cyclization ;; Dieckmann reaction ;; Dieckmann
+102101|not|aldol condensation
+102102|alt|1 and 3 ;; carbonyl and strong base
+102102|not|2 and 3 ;; 1, 3 and 4
+102112|alt|London forces ;; dispersion forces
+102112|not|dipole-dipole ;; hydrogen bonding
+102133|alt|400 L ;; 400 ;; 400 liters
+102133|not|40 L
+102147|alt|Fe2O3 ;; iron(III) oxide ;; iron oxide
+102156|alt|Seaborg ;; Glenn T. Seaborg
+102160|alt|roentgens ;; rontgen
+102160|not|rad ;; rem
+102167|alt|reaction intermediate ;; intermediates
+102167|not|catalyst ;; transition state
+102184|alt|all temperatures ;; any temperature ;; at all temperatures
+102184|not|high temperatures ;; low temperatures
+102190|alt|redox pair ;; conjugate redox pair
+102198|alt|azabenzene
+102198|not|pyrrole ;; pyrimidine
+102204|alt|III ;; 3 ;; 3 only
+102204|not|II and III ;; I and III
+102210|alt|all of them ;; 1, 2 and 3 ;; I, II, III
+102210|not|I and II
+102215|alt|dehydrohalogenation ;; E2 ;; E2 elimination
+102215|not|substitution
+102225|alt|Al, Na, P ;; Al3+, Na+, P3-
+102225|not|phosphorus, sodium, aluminum ;; sodium, aluminum, phosphorus
+102234|alt|n-doping ;; n type doping
+102234|not|p-type doping
+102239|alt|Mn2+ and Cr3+ ;; manganese and chromium ;; 1, 2
+102239|not|all three ;; 3
+102244|alt|Lewis ;; Lewis theory ;; Lewis acid-base theory
+102244|not|Bronsted-Lowry ;; Arrhenius
+102276|alt|4 ;; four ;; 4 to 1
+102276|not|16 times ;; 1/4
+102288|alt|Pb ;; Pb-206 ;; lead-206
+102288|not|thorium
+102302|alt|crimson red
+102302|not|orange
+102303|not|polyethylene ;; polypropylene
+102323|alt|.0821
+102323|not|8.31 ;; 0.0831
+102335|alt|Cu ;; copper metal
+102335|not|zinc
+102349|not|plasmolysis ;; hemolysis
+102350|alt|the analyte ;; analyte solution
+102350|not|titrant
+102356|alt|Nernst ;; Nernst equation
+102356|not|Gibbs
+102370|alt|22.4 L ;; 22.4 ;; 22.4 liters
+102370|not|11.2 L ;; 44.8 L
+102383|alt|absolute temperature ;; temperature of the gas ;; T
+102383|not|pressure ;; volume
+102397|alt|formal concentration ;; formal
+102397|not|molarity ;; normality
+102398|alt|isotonic solution
+102398|not|hypertonic ;; hypotonic
+102404|alt|N_A*k_B ;; Avogadro's number times Boltzmann's constant
+102417|alt|van Helmont ;; Jan Baptist van Helmont
+102417|not|Joseph Priestley ;; Jan Ingenhousz
+102430|alt|NH4+ ;; ammonium ion ;; ammonium
+102430|not|NH2-
+102445|alt|gamma ray ;; gamma photon ;; gamma
+102445|not|alpha particle ;; beta particle
+102465|alt|ion recombination
+102465|not|ionization
+102478|alt|half life ;; t1/2
+102478|not|rate constant
+102492|alt|substitutional ;; substitution alloy
+102492|not|interstitial alloy
+102493|alt|Cu, 7.5% ;; copper, 7.5 percent
+102493|not|copper, 92.5%
+102499|alt|[NH3]^2/([N2][H2]^3) ;; K = [NH3]^2 / ([N2]*[H2]^3)
+102499|not|[N2][H2]^3/[NH3]^2
+102513|not|triple point
+102525|alt|normal alkane ;; linear alkane
+102525|not|isoalkane
+102539|alt|work done ;; net work
+102539|not|heat ;; entropy
+102540|alt|heat capacity ratio ;; adiabatic exponent
+102540|not|specific heat
+102546|alt|sphingolipids
+102546|not|glycerophospholipid
+102552|alt|phosphatidylethanolamine ;; cephalin ;; PE
+102552|not|lecithin ;; phosphatidylcholine
+102559|alt|biodegradable
+102566|alt|dextro ;; dextrorotary
+102566|not|levorotatory
+102577|alt|coordination isomerism ;; coordination isomer
+102577|not|linkage isomers ;; ionization isomers
+102578|alt|ambidentate ligands ;; ambidentate ligand
+102578|not|polydentate ;; bidentate
+102589|alt|1 and 2 ;; 1, 2
+102589|not|1 and 3 ;; all three
+102590|not|Pidgeon process
+102610|alt|1 to 2 ;; 1/2 ;; 0.5
+102610|not|2:1 ;; 1:1
+102625|alt|Ca < CaCl2 < Cl2(l) < Cl2(g)
+102625|not|Ca(s), Cl2(l), CaCl2(s), Cl2(g)
+102636|alt|five
+102636|not|6 ;; 4
+102648|alt|rock salt structure ;; NaCl structure ;; halite
+102648|not|zinc blende ;; cesium chloride
+102669|alt|Wittig ;; Wittig olefination
+102669|not|Horner-Wadsworth-Emmons
+102670|alt|CH2N2
+102670|not|methyl iodide
+102675|alt|Pt ;; platinum metal
+102675|not|palladium ;; gold
+102694|alt|isopropyl chloride ;; (CH3)2CHCl ;; 2-chloro propane
+102694|not|1-chloropropane ;; propyl chloride
+102730|alt|Wolff Kishner ;; Wolff-Kishner
+102730|not|Clemmensen reduction
+102745|not|collagen
+102768|alt|1.25 ;; 1.25 atm^-1 ;; 5/4
+102768|not|0.8 ;; 0.8 atm^-1
+102786|alt|16 sigma and 3 pi ;; 3 pi and 16 sigma
+102786|not|17 sigma, 3 pi
+102799|alt|beta glucans ;; beta-glucan
+102799|not|chitin ;; alpha-glucans
+102807|alt|Gay-Lussac ;; Amontons's law
+102807|not|Charles's law ;; Boyle's law
+102816|alt|aryl halides ;; haloarene ;; halogenoarene
+102816|not|alkyl halide ;; vinyl halide
+102840|alt|Friedel Crafts acylation ;; Friedel-Crafts acylation reaction
+102840|not|Friedel-Crafts alkylation
+102845|alt|methyl, ethyl, and propyl ;; methyl ethyl propyl
+102845|not|methyl, ethyl, propyl and butyl ;; butyl only
+102872|alt|keto-enol tautomers ;; tautomerism ;; tautomer
+102872|not|conformers ;; resonance structures
+102895|alt|Hess law ;; law of constant heat summation
+102895|not|Kirchhoff's law
+102908|alt|antibonding molecular orbital ;; antibonding
+102908|not|bonding orbital ;; nonbonding orbital
+102925|alt|bcc ;; body centered cubic ;; body-centered cubic lattice
+102925|not|face-centered cubic ;; simple cubic
+102948|alt|square antiprism ;; antiprismatic
+102948|not|octahedral
+102961|alt|carbolic acid ;; hydroxybenzene ;; benzenol
+102961|not|benzoic acid ;; cresol
+102974|alt|Daniell ;; Daniell battery
+102974|not|voltaic pile ;; Leclanche cell
+102975|alt|1.10 V ;; 1.1 V ;; 1.1 volts
+102975|not|0.42 V ;; -1.10 V
+102984|alt|2, 0, 2 ;; 2 sigma 0 pi 2 lone pairs
+102984|not|2, 1, 2
+102998|alt|3NaOH + Fe(NO3)3 -> Fe(OH)3 + 3NaNO3
+103011|alt|hybridization ;; hybridisation
+103011|not|molecular orbital theory ;; resonance
+103026|alt|15 L ;; 15 liters ;; 15
+103026|not|26.7 L ;; 240 L
+103045|alt|steric factor and collision frequency ;; collision frequency and steric factor ;; 4 and 2
+103045|not|1 and 3 ;; 3 and 4
+103054|alt|K = [A2]^2[B2]/[A2B]^2 ;; ([A2]^2 [B2])/[A2B]^2
+103054|not|[A2B]^2/([A2]^2[B2])
+104462|a|Anode: 2Cl^(-)(l) -> Cl2(g) + 2e^(-); Cathode: 2Na^(+)(l) + 2e^(-) -> 2Na(l)|A Downs cell electrolyzes molten NaCl, so ions are (l) and sodium is liquid, not (aq) and (s).
+104467|a|GIBBS FREE ENERGY|Key misspelled; the quantity is named for Josiah Willard Gibbs.
+104470|a|Pt(s) / H2(g), H^(+)(aq) // Cu^(2+)(aq) / Cu(s)|Copper ions are Cu2+, not Cu+ (single slash stands for the vertical phase-boundary bar).
+104689|a|NAPHTHALENE|Key misspelled.
+104758|rm||Choices W (1.5 x 10^22) and Z (1.50 x 10^22) are the same value, so two choices are correct.
+104798|a|(CH3)2C=OH+|Key lost the plus charge of the conjugate acid.
+103063|alt|isopropyl bromide ;; 2 bromopropane
+103063|not|1-bromopropane
+103074|alt|3 sigma and 2 pi ;; 3, 2
+103074|not|2 sigma, 3 pi
+103083|alt|100 J/K ;; 0.1
+103083|not|1 kJ/K ;; 0.01 kJ/K
+103092|alt|delta bond ;; delta
+103092|not|pi bond ;; sigma bond
+103101|alt|1, 3 ;; decreasing volume and increasing hydrogen
+103101|not|1 and 2 ;; 3 and 4
+103110|alt|glucose and alanine ;; 1, 4
+103110|not|2 and 4
+103124|alt|1, 3, 4 ;; aldehyde, carboxylic acid and ester
+103124|not|all four ;; 1 and 3
+103132|alt|all three ;; 1, 2 and 3
+103132|not|1 and 3
+103142|alt|1, 2
+103142|not|2 and 4
+103161|alt|carboxylate ion and phenols ;; 2, 4
+103161|not|1 and 3 ;; 2 and 3
+103169|alt|2, 4 ;; gold reduction and zinc oxidation
+103169|not|1 and 3 ;; 2 only
+103179|alt|1, 4 ;; temperature and number of moles
+103179|not|2 and 3
+103199|alt|none ;; none of them ;; 0
+103199|not|1 and 3 ;; all of them
+103202|alt|1, 4 ;; boron and hafnium
+103202|not|2 and 3
+103206|alt|heme group ;; haem ;; haem group
+103206|not|chlorophyll
+103225|alt|eleven
+103225|not|9 ;; 10
+103235|alt|first-order ;; 2 ;; first order only
+103235|not|zeroth-order ;; 2 and 3
+103242|alt|NSAID ;; nonsteroidal anti-inflammatory drugs ;; non-steroidal anti-inflammatory drugs
+103242|not|opioids ;; corticosteroids
+103262|alt|2/3 Vmax ;; 0.67 vmax ;; two thirds vmax
+103262|not|1/2 vmax ;; 1/3 vmax
+103348|alt|carotenoid ;; carotenes
+103348|not|chlorophylls
+103449|alt|oxidation reduction ;; redox reactions
+103449|not|acid-base
+103459|alt|primary electron acceptor
+103470|alt|-686 kcal ;; -686 kcal/mol
+103470|not|+686 ;; -2870
+103525|alt|bases ;; stacked bases ;; nucleotide bases
+103525|not|sugar-phosphate backbone
+103809|alt|336 ;; 336 kJ/K ;; 336.3 kJ/K
+103809|not|-336 kJ/K
+103815|alt|3d ;; 3d orbital ;; 3d orbitals
+103815|not|4d ;; 3p
+103821|alt|-800R ;; -800 R
+103821|not|800R J/mol ;; -400R J/mol
+103823|alt|STM ;; scanning tunneling microscope ;; scanning tunnelling microscopy
+103823|not|atomic force microscopy ;; scanning electron microscopy
+103826|alt|group transfer potentials ;; transfer potential
+103898|alt|positive delta G ;; positive free energy change ;; positive Gibbs energy
+103898|not|negative Gibbs free energy
+103907|alt|disulfide bridges ;; disulfide linkages ;; S-S bonds
+103907|not|hydrogen bonds ;; peptide bonds
+103908|alt|molecular chaperones ;; chaperone proteins
+103908|not|proteases
+103920|alt|myoglobin and hemoglobin ;; hemoglobin, myoglobin
+103920|not|hemoglobin and cytochrome c
+104061|alt|Mg ;; Mg2+ ;; magnesium ion
+104061|not|iron ;; zinc
+104186|alt|zero ;; 0 ;; no chiral carbons
+104186|not|1
+104243|alt|crimson ;; red ;; bright red
+104243|not|orange ;; green
+104245|alt|von Laue ;; Max Laue ;; Laue
+104245|not|Bragg ;; Rontgen
+104247|not|fractional distillation ;; recrystallization
+104260|alt|multiple proportions
+104260|not|Law of definite proportions
+104274|alt|Pb ;; lead-206
+104274|not|bismuth ;; thallium
+104288|alt|Arrhenius ;; Arrhenius equation ;; Arrhenius law
+104288|not|Eyring equation
+104302|alt|Hess law ;; Hess's ;; law of constant heat summation
+104302|not|Kirchhoff's law
+104310|alt|W ;; wolfram
+104310|not|osmium ;; rhenium
+104311|not|diffusion ;; active transport
+104322|alt|tetrahedron ;; tetrahedral geometry ;; tetrahedral structure
+104322|not|square planar ;; trigonal pyramidal
+104323|alt|He ;; helium nucleus ;; helium-4
+104334|alt|van der Waals forces ;; van der Waals
+104334|not|hydrogen bonds ;; covalent bonds
+104335|alt|cohesive forces ;; cohesive
+104335|not|adhesion ;; surface tension
+104404|alt|50000 cm^-1 ;; 5e4 cm-1 ;; 5 x 10^4 per cm
+104404|not|5 x 10^-5 cm^-1 ;; 5 x 10^3 cm^-1
+104405|alt|disulfide bond ;; disulfide linkage ;; disulfide bonds
+104405|not|peptide bond ;; hydrogen bond
+104427|alt|Gay-Lussac ;; Joseph Louis Gay-Lussac ;; Gay Lussac
+104427|not|Charles ;; Boyle
+104429|alt|Rutherford ;; Rutherford's model ;; nuclear model
+104429|not|Bohr model ;; Thomson model
+104434|alt|[Ar] 3d10 4s2 4p3 ;; [Ar]3d10 4s2 4p3
+104434|not|[Ar] 4s2 3d10 4p5 ;; [Ar] 4s2 3d10 4p2
+104437|alt|VSEPR ;; VSEPR theory ;; valence shell electron pair repulsion theory
+104437|not|valence bond theory ;; molecular orbital theory
+104442|alt|alkene metathesis ;; transalkylidenation
+104442|not|salt metathesis ;; cross-coupling
+104443|alt|kinetics ;; chemical kinetics ;; reaction kinetics
+104443|not|thermodynamics ;; equilibrium
+104448|not|band gap ;; valence band
+104454|not|nitrification ;; nitrogen fixation
+104458|alt|Kp = P_H2^2 * P_O2 / P_H2O^2 ;; Kp = (PH2)^2(PO2)/(PH2O)^2
+104458|not|(P_H2O)^2/((P_H2)^2 P_O2)
+104459|alt|acid anhydrides ;; acidic oxide
+104459|not|basic oxides ;; amphoteric oxides
+104460|alt|HNO2 > H2SO3 > HClO3 > HClO4
+104460|not|HClO4, HClO3, H2SO3, HNO2
+104466|alt|Henderson Hasselbalch ;; H-H equation ;; Henderson-Hasselbalch
+104466|not|Nernst equation ;; Arrhenius equation
+104467|alt|Gibbs energy ;; Gibbs free energy
+104467|not|Helmholtz free energy ;; enthalpy
+104472|alt|disproportionation ;; disproportionate
+104472|not|comproportionation ;; redox
+104474|alt|-91.5 kJ/mol ;; -90 kJ/mol ;; -91.5 kJ
+104474|not|+91.5 kJ ;; -183 kJ
+104594|alt|B ;; boron
+104594|not|aluminum ;; gallium
+104601|not|C8H16 ;; C6H14
+104603|alt|lead sulfide ;; lead(II) sulfide
+104603|not|PbSO4 ;; PbO
+104604|alt|bromide ion ;; Br-
+104604|not|bromate ;; bromite
+104606|alt|-1 ;; 1- ;; minus one
+104606|not|+1 ;; -2
+104607|alt|hypochlorite ion
+104607|not|chlorite ;; chlorate
+104610|alt|heating ;; heat applied
+104610|not|light ;; catalyst
+104611|alt|hydrocarbon
+104611|not|carbohydrates
+104613|alt|1s2 2s2 2p6 ;; [He] 2s2 2p6
+104613|not|1s2 2s2 2p5 ;; 1s2 2s2 2p6 3s1
+104614|alt|addition ;; addition reactions
+104614|not|substitution ;; elimination
+104615|alt|p-dichlorobenzene ;; 1,4-dichlorobenzene ;; paradichlorobenzene
+104616|alt|3 ;; tertiary ;; 3°
+104616|not|2 ;; 1
+104617|alt|8 °C ;; 7.4 °C ;; 8
+104617|not|80 °C ;; 35 °C
+104618|alt|R-O-R' ;; R-O-R ;; ROR
+104618|not|ROH ;; RCOR
+104645|alt|C-12 ;; carbon 12 ;; 12C
+104645|not|hydrogen-1 ;; oxygen-16
+104648|alt|equivalence ;; stoichiometric point ;; the equivalence point
+104648|not|end point ;; half-equivalence point
+104650|alt|van der Waals equation ;; van der Waals ;; van der Waals equation of state
+104650|not|ideal gas law ;; Redlich-Kwong equation
+104652|alt|Born ;; Alfred Lande ;; Alfred Landé
+104652|not|Fritz Haber
+104654|alt|Rydberg ;; R_infinity ;; Rydberg's constant
+104654|not|Planck constant
+104656|alt|group 17 ;; halogen
+104656|not|alkali metals ;; noble gases
+104658|alt|increase ;; goes up ;; it increases
+104658|not|decreases ;; stays the same
+104660|alt|debye (D) ;; D ;; debyes
+104660|not|coulomb meter ;; esu
+104662|alt|40 kJ/mol ;; 40 kJ ;; 40
+104662|not|400 kJ/mol ;; 4 kJ/mol
+104666|alt|1000 s ;; 1.00 x 10^3 s ;; 1e3 seconds
+104666|not|100 seconds ;; 693 seconds
+104668|alt|mass action ;; mass-action law
+104668|not|Le Chatelier's principle
+104670|alt|hydronium ;; H3O+
+104670|not|HCl ;; perchloric acid
+104672|alt|hydrolysis ;; salt hydrolysis reaction
+104672|not|neutralization ;; hydration
+104676|alt|HNO2 and HNO3 ;; nitrous and nitric acid ;; nitric acid and nitrous acid
+104676|not|nitric acid only ;; nitrogen dioxide and nitric oxide
+104678|alt|decrease ;; negative ;; delta S < 0
+104678|not|positive ;; zero
+104680|alt|frog ;; frogs ;; a dead frog
+104680|not|rat ;; dog
+104682|alt|p-type ;; p-type semiconductor ;; p type
+104682|not|n-type semiconductors ;; intrinsic semiconductors
+104685|not|oxidation number ;; coordination sphere
+104687|alt|radical ;; radicals
+104687|not|ions
+104689|not|anthracene ;; biphenyl
+104691|alt|poly(tetrafluoroethylene)
+104691|not|polyethylene ;; polyvinyl chloride
+104692|alt|Ca and O2 ;; calcium, oxygen
+104692|not|oxygen; calcium
+104695|alt|K, Ca, Pb, Au ;; potassium > calcium > lead > gold
+104695|not|gold, lead, calcium, potassium ;; calcium, potassium, lead, gold
+104699|alt|water, magnesium, aluminum, tungsten ;; liquid water > magnesium > aluminum > tungsten
+104699|not|tungsten, aluminum, magnesium, water ;; water, aluminum, magnesium, tungsten
+104702|alt|chemical ;; chemical reaction ;; a chemical change
+104702|not|physical change
+104703|alt|0.8 M ;; 0.80 M ;; 0.8 molar
+104703|not|0.4 M ;; 1.6 M
+104704|alt|physical ;; physical properties
+104704|not|chemical property
+104706|alt|8 p, 8 n, 10 e ;; 8, 8, 10 ;; 8 protons 8 neutrons 10 electrons
+104706|not|8, 8, 6 ;; 8, 8, 8
+104707|alt|electroplate ;; plating ;; electrodeposition
+104707|not|galvanization ;; anodizing
+104708|alt|AsO4 3- ;; AsO4^3- ;; AsO4(3-)
+104708|not|AsO3 3- ;; AsO4 2-
+104709|alt|mercury(II) oxide ;; HgO ;; mercury oxide
+104709|not|mercury(I) oxide ;; potassium chlorate
+104711|not|caloric ;; aether
+104715|alt|Henry law ;; Henry's
+104715|not|Raoult's law ;; Dalton's law
+104716|alt|photon
+104717|alt|N2 + 3H2 -> 2NH3 ;; N2(g) + 3H2(g) <-> 2NH3(g) ;; N2 + 3 H2 = 2 NH3
+104719|alt|right ;; forward ;; toward products
+104719|not|left ;; no change
+104722|alt|Aufbau ;; Aufbau principle ;; building-up principle
+104722|not|Hund's rule ;; Pauli exclusion principle
+104723|alt|Helmholtz free energy ;; Helmholtz ;; Helmholtz function
+104723|not|Gibbs free energy ;; enthalpy
+104724|alt|Pauli ;; Pauli exclusion ;; Pauli's exclusion principle
+104724|not|Hund's rule ;; Aufbau principle
+104726|alt|electron configurations
+104726|not|orbital diagram ;; Lewis structure
+104727|alt|increase ;; goes up ;; it increases
+104727|not|decreases
+104728|alt|orbital diagrams ;; orbital box diagram ;; box diagram
+104728|not|electron configuration ;; Lewis dot structure
+104730|alt|main group elements ;; main-group elements ;; representative element
+104730|not|transition metals ;; noble gases
+104732|alt|transition metals ;; transition element
+104732|not|representative elements ;; metalloids
+104734|alt|1 ;; one ;; one orbital
+104734|not|3 ;; 2
+104735|alt|-91.5 kJ/mol ;; -91.5 kJ ;; -91.5
+104735|not|+91.5 kJ
+104736|alt|3 ;; three ;; three orbitals
+104736|not|1 ;; 6
+104738|alt|5 ;; five
+104738|not|7 ;; 10
+104739|alt|Lewis ;; Lewis definition ;; Lewis acid-base theory
+104739|not|Bronsted-Lowry ;; Arrhenius
+104740|alt|7 ;; seven
+104740|not|14 ;; 5
+104742|alt|2 ;; two
+104742|not|1 ;; 6
+104744|alt|6 ;; six
+104744|not|2 ;; 10
+104746|alt|2 ;; two ;; 2 e-
+104746|not|10 ;; 14
+104747|alt|NH3
+104747|not|urea ;; ammonium chloride
+104748|alt|14 ;; fourteen
+104748|not|7 ;; 10
+104750|alt|5p orbital ;; 5p sublevel
+104750|not|4d ;; 5s
+104751|alt|salt brine ;; brine water
+104752|alt|7p orbital ;; 7p sublevel
+104752|not|5f ;; 7s
+104753|alt|1 and 3 ;; 1, 3 ;; statements 1 and Y
+104753|not|1 and 2 ;; 2 and 3
+104754|alt|1s2 2s2 2p6 3s2 3p1 ;; [Ne] 3s2 3p1 ;; [Ne]3s2 3p1
+104754|not|1s2 2s2 2p6 3s2 3p2 ;; [Ne] 3s2 3p3
+104755|alt|He ;; helium
+104755|not|neon ;; hydrogen
+104757|alt|none ;; zero ;; 0
+104757|not|all three ;; 1 only
+104759|alt|EA
+104759|not|ionization energy ;; electronegativity
+104760|alt|334 J/g ;; 333.5 J/g ;; 6.01 kJ/mol
+104760|not|2260 J/g ;; 4.184 J/g
+104761|alt|15 g/mol ;; 15 grams per mole ;; 15 amu
+104761|not|150 g/mol ;; 1.5 g/mol
+104762|alt|2260 J/g ;; 40.7 kJ/mol ;; 2.26 kJ per gram
+104762|not|334 J/g ;; 4.184 J/g
+104763|alt|-3.72 °C ;; -3.72 ;; 269.43 K
+104763|not|3.72 °C ;; -1.86 °C
+104764|alt|4.184 J/g C ;; 4.18 J/g°C ;; 1 cal/g C
+104764|not|0.418 J/g°C ;; 41.84 J/g C
+104765|alt|2 ;; only 2 ;; statement 2 only
+104765|not|1 and 2 ;; all of them
+104766|alt|1 g/mL ;; 1.00 g/mL ;; 1 g/cm3
+104766|not|0.917 g/mL
+104767|alt|Cu and Zn ;; zinc and copper ;; Zn and Cu
+104767|not|copper and tin ;; copper and nickel
+104768|not|deposition ;; evaporation
+104769|alt|critical temp ;; Tc
+104769|not|critical pressure ;; boiling point
+104770|alt|Fe2+ ;; iron(II) ;; ferrous ion
+104770|not|ferric
+104771|alt|Hg, H2O, NH3, Ar ;; mercury > water > ammonia > argon
+104771|not|water, mercury, ammonia, argon ;; argon, ammonia, water, mercury
+104772|alt|Sn4+ ;; tin(IV) ;; stannic ion
+104772|not|stannous
+104773|alt|all three ;; 1, 2 and 3 ;; all of them
+104773|not|1 and 2 ;; 2 and 3
+104774|alt|HCO3- ;; bicarbonate ion
+104774|not|carbonate ;; carbonic acid
+104776|alt|HSO4- ;; bisulfate ion ;; hydrogen sulfate
+104776|not|sulfite ;; bisulfite
+104778|alt|magnesium nitride
+104778|not|MgN ;; Mg2N3
+104779|alt|phenyl group ;; Ph ;; C6H5
+104779|not|benzyl ;; benzene
+104780|alt|rubidium phosphide
+104780|not|RbP ;; Rb2P3
+104782|alt|-40 ;; -40 degrees C ;; -40 C
+104782|not|-40 K ;; 0
+104783|alt|sulfate ;; SO4 2- ;; sulfate anion
+104783|not|sulfite ;; nitrate
+104784|alt|50 ;; 50 F ;; 50°F
+104784|not|18 ;; 283
+104785|alt|3 ;; only 3 ;; statement 3 only
+104785|not|1 and 3 ;; all of them
+104786|alt|-273 ;; -273.15 ;; -273 C
+104786|not|0 ;; -460
+104787|alt|18 electrons ;; eighteen ;; 2n^2 = 18
+104787|not|8 ;; 32
+104788|alt|-460 ;; -459.67 ;; -460 F
+104788|not|-273 ;; 32
+104789|alt|transition state ;; activated-complex
+104789|not|intermediate ;; catalyst
+104790|alt|16 ;; 16 oz ;; sixteen
+104790|not|12 ;; 8
+104791|alt|Ostwald ;; Ostwald's process
+104791|not|Haber process ;; Contact process
+104792|alt|128 ;; 128 fl oz ;; 128 oz
+104792|not|64 fluid ounces ;; 16
+104793|alt|2 and 3 ;; statements 2 and 3 ;; 2, 3
+104793|not|1 and 2 ;; 3 only
+104796|alt|hcp ;; hexagonal close packed ;; hexagonal close packing
+104796|not|cubic close-packed ;; body-centered cubic
+104798|alt|protonated propanone ;; (CH3)2COH+ ;; protonated acetone
+104798|not|(CH3)2CHOH ;; propanol
+104800|not|steric strain ;; angle strain
+104801|alt|He, Ne, O2, F2 ;; helium > neon > oxygen > fluorine ;; helium, neon, oxygen, fluorine
+104801|not|Fluorine, Oxygen, Neon, Helium ;; helium, neon, fluorine, oxygen
+104802|alt|16000 J ;; 1.6 x 10^4 J ;; 16 kJ
+104802|not|1,600 J ;; 160,000 J
+104803|alt|smectic ;; smectic liquid crystal
+104804|alt|Hess's law ;; Hess law
+104805|alt|sp3d2, octahedral
+104812|alt|109.5 ;; 109.5 degrees
+104813|alt|condensed phase ;; condensed
+104814|not|concave meniscus
+104816|alt|heat of vaporization ;; enthalpy of vaporisation
+104816|not|enthalpy of fusion ;; enthalpy of sublimation
+104817|alt|9.08% ;; 9.1
+104819|alt|0.693/k ;; ln2/k
+104821|alt|self-ionization ;; autoprotolysis
+104822|alt|proton acceptor ;; accepts protons
+104823|alt|tetrahedral, sp3
+104824|alt|1/2 ;; 0.5
+104825|alt|dispersion forces ;; London forces
+104825|not|dipole-dipole forces ;; hydrogen bonding
+104826|alt|capillarity
+104827|alt|fcc ;; cubic close packed
+104830|alt|Raoult
+104831|alt|pseudo first order
+104832|alt|Q
+104832|not|equilibrium constant
+104833|alt|ion product constant ;; ion-product of water
+104834|alt|hydrated lime
+104835|alt|sigma
+104838|alt|amorphous
+104839|alt|bcc
+104840|alt|65
+104841|alt|2/302 ;; 0.00662
+104842|alt|9/10 ;; 0.9
+104843|alt|elementary reaction
+104844|alt|Le Chatelier
+104845|alt|1e-14 ;; 10^-14 ;; 1.0 x 10^-14
+104846|alt|lime soda process ;; lime-soda softening
+104851|alt|electron-sea model ;; sea of electrons model
+104852|a|46.7 kJ/mol|6.02 + 40.7 = 46.72, not 46.9
+104855|alt|rate-limiting step ;; rate determining step
+104856|alt|Arrhenius
+104859|alt|pi
+104863|alt|band theory ;; molecular orbital model
+104865|alt|dichlorodiphenyltrichloroethane
+104866|not|positive deviation
+104867|alt|orientation factor
+104868|alt|hydronium ;; H3O+
+104870|not|basic
+104872|not|carbon and oxygen
+104884|not|boron and oxygen
+104887|alt|silicon dioxide ;; SiO2
+104890|alt|isotonic
+104890|not|hypertonic solutions
+104895|alt|sp3d ;; dsp3
+104898|alt|covalent network solids ;; network covalent solids
+104902|not|2
+104903|alt|TEL ;; tetraethyllead
+104904|alt|acid ionization constant
+104905|alt|H3O+, Cl-, H2O
+104916|alt|carboxylic acid group ;; carboxyl
+104918|alt|SO3 ;; sulfur trioxide
+104927|alt|CFCs ;; chlorofluorocarbons
+104928|alt|amphiprotic
+104930|alt|electron pair acceptor ;; electron-pair acceptor
+104931|q|["1/13/09 1.What is","What is"]|stray date and number left at the start of the question
+104932|alt|589590
+104935|alt|Cl-
+104938|alt|hydrated lime
+104939|alt|Na2B4O7*10H2O
+104940|alt|Mg(OH)2
+104941|alt|Chile saltpeter
+104942|not|pentahydrate
+104946|not|anion
+104954|alt|Robert Boyle
+104958|alt|zinc and copper ;; Cu and Zn
+104959|alt|tin and copper ;; Cu and Sn
+104965|a|1.5|viscosity of mercury is about 1.5 mPa s; key has a stray space ("1. 5")
+104971|not|hydrophobic
+104974|alt|-1 ;; 1-
+104979|alt|5 ;; 5 molar
+104980|alt|2Na + 2H2O -> 2NaOH + H2
+104982|alt|2 pounds ;; 2
+104985|alt|positive ;; +
+104987|alt|aliphatic and aromatic
+104990|alt|2NaBr + Cl2 -> 2NaCl + Br2
+105017|alt|piezoelectricity
+105018|alt|graft copolymer
+105021|alt|154
+105029|alt|210000 g/mol ;; 2.1e5 g/mol
+105031|alt|amphoteric
+105033|a|Ethanol, Tetrachloromethane, Octane|key misspells tetrachloromethane
+105036|alt|Ziegler Natta catalyst ;; Ziegler-Natta
+105041|alt|zn
+105072|alt|Hess's law ;; Hess law
+105079|alt|Boyle law
+105091|alt|tau, muon neutrino, tau neutrino
+105095|alt|neopentane ;; 2,2-dimethylpropane
+105096|alt|Agricola ;; Georgius Agricola
+105099|alt|44 ;; 44 g/mol
+105105|alt|bond distance
+105110|alt|ethanedioic acid
+105112|alt|none ;; no precipitate
+105121|alt|Hg and hydrargyrum
+105127|alt|-2, -1, 0, 1, 2 ;; -2 to 2
+105130|alt|ClF
+105133|alt|group 15
+105137|alt|4.18
+105142|alt|lone pair ;; nonbonding pairs
+105144|alt|law of constant composition
+105145|alt|Uqq
+105148|alt|8/3 ;; +2.67
+105156|alt|HO
+105159|alt|solvation
+105161|alt|enthalpy of formation ;; standard heat of formation
+105166|alt|Lewis dot structure ;; Lewis diagram
+105168|alt|Gay-Lussac
+105171|alt|hydrogen sulfate ;; bisulfate
+105172|alt|mercury manometer
+105175|alt|dz2 ;; d z squared
+105181|a|Cadmium Sulfide|moderator note "(No Roman numeral)" left in the key
+105182|alt|gallium(III) sulfate
+105183|alt|3 ;; 3 mol
+105184|alt|101325 ;; 101325 Pa
+105187|alt|penetration
+105191|alt|see-saw ;; see saw
+105194|alt|hydrogen cyanide
+105195|alt|standard
+105196|alt|1.5 ;; 3/2 times
+105203|alt|t shaped ;; T-shape
+105207|alt|stock solution ;; stock
+105208|alt|11.1 ;; 11.1 L
+105211|alt|Newlands
+105212|alt|degenerate
+105215|a|pentagonal pyramidal|key has a stray plural "s"
+105224|alt|iridium and osmium
+105241|alt|120 ;; 120 degrees
+105284|q|["potash alummakes","potash alum makes"]|missing space between alum and makes
+105297|alt|Bartlett
+105310|alt|Charles's law ;; Charles' law
+105376|rm||no molecule is named, so the second lowest pi orbital cannot be classified
+105391|q|["lowering the temperate","lowering the temperature"]|misspelled choice Z
+105392|not|right
+105404|alt|spectator
+105426|alt|acetylsalicylic acid
+105427|alt|MO theory
+105439|alt|Al ;; aluminium
+105452|alt|zero-order ;; zeroth order reaction
+105452|not|first order reaction
+105728|alt|Haber process
+105734|alt|Born Haber cycle
+105745|alt|Fischer Tropsch ;; Fischer-Tropsch synthesis
+105749|alt|butanol
+105759|alt|n-octane ;; normal octane
+105762|alt|all ;; 1,2,3,4 ;; all of them
+105771|alt|all ;; all of them
+105778|alt|smoldering
+105782|alt|89.0
+105795|alt|Gibbs Duhem equation
+106017|alt|Pauli exclusion ;; Pauli principle
+106027|alt|law of combining volumes ;; Gay-Lussac's law
+106039|alt|voltaic cell
+106039|not|electrolytic cell
+106040|not|galvanic cell
+106067|alt|alpha helix and beta sheet ;; alpha helix and beta pleated sheet
+106097|alt|1,2,3 ;; all three
+106107|alt|2-
+106126|alt|nonlinear, atom, linear ;; 3R nonlinear
+106127|alt|2HNO3 + Ba(OH)2 -> Ba(NO3)2 + 2H2O
+106132|alt|soybean ;; soy oil
+106137|alt|1,2,3 ;; all three
+106138|alt|5, 4, 1, 2 ;; +5, +4, +1, +2
+106147|rm||dipole-dipole energy of freely rotating dipoles in a gas also falls as 1/r^6 (Y), as does London (Z)
+106158|alt|hexene, pentane, 2,2-dimethylpropane, helium
+106163|alt|scrubbers ;; flue gas scrubber
+106208|alt|gold silver and copper ;; gold, silver, copper
+106213|alt|4
+106266|alt|ignis fatuus
+106290|alt|William Ramsay ;; Ramsay
+106291|alt|brine ;; salt water
+106302|alt|Rutherford
+106316|alt|reprocessing ;; spent fuel reprocessing
+106345|q|["Robert Woodword","Robert Woodward"]|the chemist is Robert Woodward, misspelled
+106385|alt|flash furnace smelting
+106391|alt|CaCO3
+106419|alt|vulcanisation ;; vulcanizing
+106421|alt|quench ;; rapid cooling
+106487|alt|C-12 ;; carbon 12
+106491|alt|C60
+106513|alt|petroleum naphtha
+106637|q|["biomass gratification","biomass gasification"]|gratification should be gasification
+106640|alt|all ;; 1,2,3 ;; all three
+106652|alt|Berry pseudorotation
+106683|alt|non-polar
+106696|alt|s and p ;; s and p orbitals
+106707|alt|3.3e-19 ;; 3.3 x 10^-19 J
+106713|alt|the cathode
+106720|alt|Charles law ;; law of Charles
+106748|alt|1000 times ;; 10^3
+106797|alt|KNO3
+106816|alt|Ka ;; acid ionization constant
+106834|alt|stoichiometric point
+106841|alt|Dalton
+106865|alt|Volta
+106882|alt|van der Waals ;; van der Waals equation ;; van der Waals' equation
+106901|alt|Haber
+106906|alt|2.0
+106913|alt|Ksp ;; solubility product
+106930|alt|Gibbs free energy ;; Gibbs energy ;; free energy
+106937|alt|Florence
+106954|alt|coordination complex ;; complex
+106961|alt|Hall-Heroult process ;; Hall-Heroult
+106982|alt|-60.6 ;; -60.8 J
+106990|alt|Arrhenius ;; Arrhenius equation
+106994|alt|HF and NO2-
+106998|rm||H2O, CO and NH3 are all Lewis bases only, so NH3 is not the single answer
+107001|alt|condensation polymerization ;; polyester
+107004|alt|Pu
+107008|alt|2 ;; two
+107024|alt|buckyball ;; bucky ball ;; C60
+107025|alt|osmium
+107028|alt|electrons
+107029|alt|four
+107067|alt|+2 kJ ;; 2 kJ/mol
+107069|alt|1 radial, 1 angular
+107114|alt|antimony and tin ;; 1,3
+107126|alt|zinc blende, rock salt, cesium chloride
+107131|alt|120 ;; 120 degrees
+107135|alt|718 ;; 717.6 kJ
+107174|alt|4 sigma, 0 pi ;; 4 and 0
+107179|alt|7R/2 ;; 3.5R
+107194|a|C9H8O4|the key has a zero in place of the letter O; aspirin is C9H8O4
+107194|alt|acetylsalicylic acid ;; C9H8O4
+107217|not|nickel
+107230|alt|sigma orbital
+107230|not|pi molecular orbital
+107234|alt|C9H8O4 ;; acetylsalicylic acid
+107234|not|C7H6O3
+107235|alt|1, 3
+107236|alt|1250 atm ;; 1250
+107240|alt|Beer-Lambert law ;; Beers law ;; Beer Lambert law
+107240|not|Boyle's law
+107243|alt|0.005 M ;; 5x10^-3 M ;; 0.005
+107243|not|0.05 M
+107247|alt|1, 2
+107249|not|8
+107252|not|3
+107253|alt|zero ;; zeroth order
+107253|not|1
+107262|alt|Frasch ;; Frasch method
+107264|alt|oxygen and nitric oxide ;; O2 and NO
+107286|alt|rate-limiting step ;; rate determining step
+107299|alt|group V ;; group 5 ;; 5
+107312|alt|left ;; toward the reactants ;; backward
+107312|not|right
+107337|not|3
+107339|alt|Neel point ;; Neel temp
+107357|alt|seesaw ;; distorted tetrahedral
+107357|not|T-shaped
+107364|alt|HSO4- ;; bisulfate ;; hydrogen sulfate
+107364|not|SO4 2-
+107378|alt|hydrogen azide ;; hydronitric acid
+107378|not|sodium azide
+107383|alt|mass deficit
+107383|not|binding energy
+107390|alt|O ;; O2
+107408|alt|Fick's law ;; Ficks first law
+107408|not|Fick's second law
+107413|alt|Saturnian atom model ;; Saturn model
+107415|alt|1.33 atm ;; 1.333 atmospheres
+107429|alt|Pu
+107435|alt|zero ;; none
+107442|alt|11.2 L ;; 11.2 liters
+107442|not|22.4
+107456|alt|0.025 ;; 0.025 moles ;; 2.5 x 10^-2 mol
+107456|not|0.05 mol
+107461|alt|-6n ;; 6n minus
+107466|alt|azeotropic mixture ;; constant boiling mixture
+107466|not|eutectic
+107467|alt|ANFO ;; ammonium nitrate fuel oil
+107493|alt|2, 3 ;; Boyle's and Henry's
+107500|alt|none ;; 0 ;; none of them
+107507|alt|ammonia and water ;; 1, 2
+107511|alt|3 ;; iron ;; only iron
+107518|alt|unchanged ;; same ;; it stays the same
+107518|not|tripled
+107532|alt|zero ;; none ;; 0 electrons
+107536|alt|Rh
+107542|alt|200 torr
+107542|not|100 torr
+107547|alt|50 ;; 50 M ;; 50 mol/L
+107553|alt|hexadecanoic acid ;; palmitate
+107589|alt|buffer solution
+107613|alt|Pauling ;; Linus Carl Pauling
+107615|alt|three sp2 ;; 3 sp2 orbitals
+107615|not|2 sp2
+107616|alt|alanine, isoleucine, methionine ;; isoleucine, methionine, alanine
+107627|alt|sp3d
+107629|alt|3 ;; sulfur content ;; III
+107629|not|I and III
+107630|alt|Upjohn ;; Upjohn reaction
+107644|alt|ribulose bisphosphate carboxylase ;; ribulose-1,5-bisphosphate carboxylase/oxygenase
+107693|alt|joint variation
+107721|alt|1, 4, 6 ;; I, IV, and VI ;; methane, C8H18, C20H42
+107721|not|I, IV, VI, VIII ;; II, III, V
+107765|alt|pH 3 ;; 3.0
+107765|not|11
+107776|alt|ammonium ;; NH4+ ;; ammonium ion
+107777|alt|critical temperature
+107788|alt|desublimation
+107788|not|sublimation
+107799|alt|ionisation
+107840|alt|capillarity
+107841|alt|pH 2 ;; 2.0
+107864|alt|2, 4 ;; 2 and 4
+107882|alt|1, 2, 3 ;; all except 4 ;; all but 4
+107913|alt|hydrargyrum
+107914|a|PHOSPHORUS AND SULFUR|the key misspells phosphorus as "phosphorous"
+107914|alt|P and S ;; phosphorus and sulfur ;; P4 and S8
+107916|alt|2620 ;; -2620 J ;; 2.62 kJ
+107919|alt|1.8066 x 10^24 ;; 1.81 x 10^24 ;; 1.807e24
+107919|not|6.022 x 10^23
+107921|alt|saturated solution
+107924|alt|3s2 3p3
+107925|alt|quicksilver
+107926|alt|ethyne
+107930|alt|5 ;; 5 g/cm3 ;; 5 g/mL
+107932|alt|paraffin ;; saturated hydrocarbons ;; paraffins
+107932|not|alkene
+107934|alt|melting point
+107934|not|boiling point
+107935|alt|endothermic reaction ;; endo
+107936|alt|SiO3 2- ;; SiO3^2-
+107965|alt|dispersion forces ;; London forces ;; LDF
+107965|not|hydrogen bonding
+107985|alt|Boyles law
+107986|alt|43, 93, 94 ;; technetium, neptunium, plutonium
+107991|alt|less than zero ;; delta G < 0
+107996|alt|2 2 2 1 ;; 2:2:2:1
+107997|alt|He
+108052|q|["H2 + 2 O2","H2 + O2"]|the decomposition of water gives one O2 per H2, not two
+108053|alt|1, 11, 7, 8
+108065|alt|25 ;; 25 C ;; 25 degrees
+108258|alt|noncrystalline ;; non-crystalline
+108266|alt|lanthanoids ;; lanthanoid series
+108267|alt|ductile
+108268|alt|malleable
+108269|alt|hydrogen, nitrogen, oxygen, fluorine, chlorine, bromine, iodine
+108272|alt|physical properties
+108272|not|chemical properties
+108274|alt|1 cal ;; 4.184 J ;; calorie
+108275|alt|250 cal ;; 1046 J
+108275|not|25 calories
+108278|alt|cathode ray
+108284|not|atomic number
+108286|alt|heavy hydrogen ;; D
+108295|alt|single replacement ;; single displacement ;; single-replacement reaction
+108296|alt|double replacement ;; double displacement ;; metathesis
+108297|alt|enthalpy of reaction ;; enthalpy change
+108301|alt|1s2 2s2 2p4 ;; [He]2s2 2p4
+108302|alt|1s2 2s2 2p6 ;; [He]2s2 2p6 ;; [Ne]
+108304|alt|supersaturated solution
+108367|alt|HCHO ;; CH2O
+108368|alt|dioxin
+108369|alt|shape memory alloy ;; SMA ;; shape-memory alloys
+108374|alt|burette
+108409|alt|octahedral holes
+108439|alt|rate-limiting step ;; rate determining step
+108468|alt|B
+108482|alt|weight percent and mole fraction ;; mass percent and mole fraction
+108494|alt|Hammett function ;; Hammett acidity
+108517|alt|electron gain enthalpy
+108544|alt|Hess's law ;; Hess law ;; Hess
+108559|alt|Ra ;; radium-226
+108582|alt|gold, silver, platinum, palladium ;; Au, Ag, Pd, Pt
+108594|alt|pyruvate
+108616|alt|-78.5 ;; -79 C
+108621|alt|rhombic
+108624|alt|2
+108639|alt|Ag
+108640|alt|Os
+108654|alt|Tc
+108670|alt|coulombs
+108678|alt|2-methyl-1,3-butadiene ;; 2-methylbuta-1,3-diene
+108688|alt|Hg
+108702|alt|heterogeneous reactions ;; heterogeneous reaction
+108769|alt|Mendeleev ;; Dmitri Ivanovich Mendeleev ;; Mendeleyev
+108770|alt|unsaturated fatty acid ;; unsaturated fat
+108772|alt|buffer
+108777|alt|Si
+108787|alt|monomer
+108906|alt|flammable and odorless ;; 1, 3
+108906|not|1 and 4
+108920|alt|1, 4, 5 ;; landfill gas, alcohol fuels, crops
+108933|alt|chromatography ;; paper chromatography
+108669|rm||weight and mass are both correct completions of the law of definite proportions
+109606|a|2, 1, 3|a polar silica plate holds a nonpolar compound least in the most polar solvent, so it travels slowest in hexane and fastest in methanol
+109606|alt|hexane, diethyl ether, methanol
+109606|not|3, 1, 2
+109618|q|["2-ethylbutane","2-methylbutane"]|hydrogenating 2-methylbutene gives 2-methylbutane; there is no 2-ethylbutane
+109851|a|-165 kJ/mol|products -1556.44 minus reactants -1391.52 gives -164.92, about -165 kJ/mol
+109851|alt|-165 ;; -165 kJ ;; -164.92 kJ/mol
+109851|not|237 kJ/mol ;; 165 kJ/mol
+109947|rm||the question is garbled and the key (ferro/ferricyanide) does not clearly answer it; the intended answer is likely Prussian blue
+110384|a|highest lattice energy at bottom, lower on top|minerals with the highest lattice energy crystallize first and settle at the bottom
+108954|alt|5730 ;; 5700 years
+108954|not|1600 years
+108956|alt|6
+108984|alt|2, 5 ;; Ch, Ct
+108991|alt|6.022e23 ;; 6.022 x 10^23 per mol ;; 6.022 x 10^23 mol^-1
+109008|alt|Xe ;; caesium ;; Cs
+109017|alt|2 ;; monoisomers
+109033|alt|three
+109046|alt|1 atm ;; 760 mmHg ;; 101.3 kPa
+109055|alt|Basil Valentine ;; Basilius Valentinus
+109059|alt|waters of hydration
+109077|alt|Fischer Tropsch ;; FT process ;; Fischer-Tropsch synthesis
+109092|alt|molten salt reactor ;; MSR ;; molten salt
+109102|alt|quasicrystals ;; quasi-crystal
+109105|alt|hydrogen and methane ;; 1, 2
+109107|alt|1, 3, 4
+109114|alt|1, 2, 3
+109115|alt|Cr ;; chrome
+109116|alt|1 only ;; statement 1
+109177|alt|fatty acid methyl esters ;; FAMEs ;; methyl esters
+109177|not|glycerol ;; triglycerides
+109179|alt|biobutanol and bioethanol ;; 1, 2
+109185|alt|tires, heart valves, jet fuel ;; 1, 2, 4
+109196|alt|1, 2
+109210|alt|catalytic cracking
+109217|alt|oxygen, carbon, lithium, cesium ;; O, C, Li, Cs
+109222|alt|ethanoic acid ;; CH3COOH
+109226|not|critical temperature
+109228|alt|Huckel's rule ;; 4n+2 rule
+109234|alt|1, 2, 3, 4 ;; all of them ;; all four
+109250|alt|Claus
+109262|alt|control rod ;; control rods
+109301|alt|ethyl mercaptan ;; ethanethiol
+109306|alt|toward the products ;; forward ;; to the right
+109306|not|left
+109325|alt|steam methane reforming ;; SMR ;; steam reforming of methane
+109331|alt|water
+109366|alt|pH 3 ;; 3.0
+109366|not|6
+109367|alt|0.083 M ;; 0.0833 ;; 0.083
+109367|not|0.12 M
+109374|alt|1, 3, 4 ;; metastable, isotope, molecular ion
+109398|alt|3 and 4 ;; III, IV
+109418|alt|potassium chloride pink, lithium chloride red, sodium chloride orange ;; 1 pink, 2 red, 3 orange
+109419|alt|CO2 sp with 2 orbitals; PF5 sp3d with 5 orbitals
+109430|alt|1s2 2s2 2p6 3s2 3p6 4s1 3d10 ;; [Ar] 4s1 3d10 ;; 1s2 2s2 2p6 3s2 3p6 3d10 4s1
+109430|not|[Ar] 3d9 4s2
+109484|alt|C-12 ;; carbon-12 ;; 12C
+109487|alt|five
+109491|alt|273 ;; 273 K ;; 273.15 K
+109499|alt|mercury and bromine ;; Hg and Br ;; Br2 and Hg
+109521|alt|1-butanethiol ;; n-butyl mercaptan
+109565|alt|Saytzeff's rule ;; Zaitsev rule ;; Saytzev's rule
+109570|alt|scrubber ;; gas scrubber ;; scrubbers
+109582|alt|SN2 ;; only SN2
+109588|alt|Zr
+109593|alt|6 ;; +VI ;; positive 6
+109593|not|+4
+109594|alt|three
+109630|alt|1, 3, 4
+109649|alt|segre chart ;; segre plot
+109654|alt|NH3 ;; ammonia ;; 2
+109666|alt|1, 2
+109667|alt|0.05 ;; 5 x 10^-2 ;; 5e-2
+109680|alt|CH4
+109680|not|chloromethane
+109690|alt|oxygen, carbon, lithium, cesium ;; O, C, Li, Cs
+109702|alt|IV, I, II, III ;; p-nitrobenzoic acid, p-chlorobenzoic acid, benzoic acid, p-methylbenzoic acid
+109708|alt|1, 2, 3
+109715|alt|HCl and NaOH ;; 1, 2
+109739|alt|Lindlar's catalyst ;; Lindlar
+109744|alt|1, 3
+109762|not|144
+109763|alt|3 ;; only 3 ;; increasing the temperature
+109768|alt|2 ;; statement 2
+109788|alt|2, 3
+109794|alt|1, 2, 4
+109806|alt|ethanethiol ;; thiol
+109819|alt|3 8 4 2 5 1 7 6
+109831|alt|steam methane reforming ;; SMR ;; steam reforming
+109920|alt|Bohr frequency condition
+109933|alt|allotropes ;; allotropy
+109940|alt|W
+109965|alt|oxyanion ;; oxoanions
+109970|alt|ZnS ;; zinc sulphide
+109980|alt|propanone ;; dimethyl ketone ;; (CH3)2CO
+110036|alt|hydrogen bonding ;; hydrogen bonds
+110037|alt|two ;; 2 hydrogen bonds
+110037|not|4 ;; 1
+110040|alt|eight
+110041|not|alkane ;; alkyne
+110044|alt|ethane-1,2-diol ;; 1,2-ethanediol ;; ethanediol
+110045|alt|spontaneous ;; spontaneous process
+110048|alt|lattice enthalpy
+110049|alt|it gets stronger ;; stronger
+110052|alt|chloride ;; Cl- ;; chloride ion
+110055|alt|Ea ;; energy of activation
+110056|alt|1 ;; plus 1
+110059|alt|electrolytic ;; electrolysis cell
+110059|not|galvanic cell ;; voltaic cell
+110061|alt|alcohols ;; an alcohol
+110063|alt|photolysis ;; photodecomposition
+110064|not|blue
+110067|alt|2 3 2 ;; 2Fe + 3Cl2 = 2FeCl3
+110068|alt|super fluid ;; superfluidity
+110071|alt|2+4n ;; 4n+2 electrons
+110072|alt|cloud ;; electron cloud ;; electron clouds
+110073|alt|Pauli exclusion ;; Pauli principle ;; exclusion principle
+110074|alt|Thomson ;; Joseph John Thomson ;; JJ Thomson
+110077|alt|buckminsterfullerene ;; buckyballs
+110079|not|suspension ;; solution
+110083|alt|ionic compound ;; salts ;; ionic solid
+110159|alt|B, Si, Ge, As, Sb, Te, Po
+110164|alt|Cavendish
+110184|alt|it increases ;; speeds up
+110187|alt|galvanic cell ;; voltaic cell ;; galvanic
+110187|not|electrolytic
+110191|alt|Hess law ;; law of constant heat summation
+110192|alt|pH 2 ;; 2.0
+110195|alt|mass deficit
+110196|alt|dative bond ;; coordinate bond ;; dative covalent bond
+110197|alt|pyramidal ;; trigonal pyramid
+110200|alt|charge of the electron ;; elementary charge ;; electron charge
+110201|alt|anti-electron
+110202|alt|faraday constant ;; faradays
+110203|alt|Pauli exclusion ;; Pauli principle ;; exclusion principle
+110206|alt|volume decreases ;; goes down ;; decrease
+110210|alt|addition reaction
+110211|alt|photolysis ;; photodecomposition
+110213|alt|0 ;; 0 kJ/mol ;; zero kJ/mol
+110214|alt|Bohr ;; Bohr atomic model ;; Bohr atom
+110215|alt|halogen ;; group 17 ;; 7A
+110217|alt|fractional distillation
+110217|not|filtration
+110218|alt|suspension, colloid, solution
+110221|alt|4 ;; four times ;; 4x
+110222|alt|Brownian movement ;; Brownian
+110223|alt|alkenes, alkynes ;; alkene and alkyne
+110225|alt|blue-green ;; bluish green
+110226|alt|cations ;; positive ions ;; metal cation
+110229|alt|lambda temperature ;; lambda transition
+110231|alt|ethane-1,2-diol ;; 1,2-ethanediol
+110295|alt|salt and water ;; water and a salt
+110306|alt|1 ;; one cubic centimeter
+110310|alt|Democritos
+110328|alt|7 ;; pH 7
+110335|alt|ceramics ;; a ceramic
+110355|alt|five
+110356|alt|12 lone pairs on the oxygen atoms ;; twelve, oxygen
+110367|alt|2+4n ;; 4n + 2
+110376|alt|diastereoisomers ;; diastereomer
+110377|alt|M ;; molecular weight ;; molecular mass
+110385|alt|radicals ;; free radical ;; radical
+110388|alt|Born-Haber ;; Born Haber cycle
+110576|alt|4.7 and 9.8 ;; pH 4.7, pH 9.8
+110585|alt|1 and 2 ;; entropy and enthalpy
+110586|alt|1.4 ;; 1.40
+110586|not|4/3 ;; 5/3
+110595|alt|H2O ;; water vapor
+110596|alt|H2 and O2 ;; hydrogen at the anode and oxygen at the cathode
+110608|alt|cyano ;; cyano group ;; nitrile group
+110609|alt|carboxylic acid and ester ;; A is a carboxylic acid and B is an ester
+110618|alt|Frasch ;; Frasch method
+110619|alt|Na3AlF6 ;; sodium aluminum fluoride
+110625|alt|neutron ;; mass of a neutron
+110625|not|electron
+110651|alt|374.82 ;; 374.8 K
+110900|a|180 Torr|Final volume is 10 L + 15 L = 25 L, so P = 450 x 10 / 25 = 180 Torr
+110901|q|["of fixed volume of 20 atm","of fixed volume at a pressure of 20 atm"]|pressure is 20 atm, not the volume
+111292|a|0.1%|explanation left in the key
+111312|a|VALENCE ELECTRONS|key misspelled "Valance"
+111335|a|SEVEN|list of elements left inside the key
+111362|q|["Benzanoic acid","Benzoic acid"]|benzoic acid is misspelled
+111556|a|carbon dioxide|the also-accepted "oxygen" is wrong; oxygen is not a reactor coolant
+111582|rm||CO2 + 2LiOH needs 40 mol LiOH for 20 mol CO2 and 40 is not a choice
+111618|q|["The melting point of NaCl (80°C)","The melting point of NaCl (801°C)"]|NaCl melts at 801 C; 80 is a lost digit
+112191|a|FRIEDRICH WOHLER|key misspelled "Fredrich"
+112396|q|["two polysaccharides","two disaccharides"]|four monosaccharides make two disaccharides, losing 2 waters
+110663|alt|Ea ;; activation barrier
+110663|not|enthalpy change ;; free energy
+110670|alt|Be
+110681|alt|all of them ;; all four
+110771|alt|32.3 ;; 32.3 J/mol K
+110789|alt|Daniell
+110801|alt|128 ;; 128 g
+110819|alt|chiral nematic ;; cholesteric
+110878|alt|1s2 2s2 2p6 ;; [Ne] ;; 1s2s2p6
+110879|not|trigonal planar ;; bent
+110900|alt|180 ;; 180 torr
+110901|alt|2
+110911|alt|Trouton's law ;; Trouton
+110912|alt|-140 J/K ;; -140
+110967|alt|tautomers ;; keto-enol tautomer
+110971|not|1, 2, 3, 4
+110994|alt|Boyle's law ;; Boyle
+110995|alt|180 ;; 180 g/mol ;; 180 g
+111001|alt|100 cal ;; 100 calories
+111005|alt|1, 2, 3, and 4 ;; all of them ;; all four
+111006|alt|4/25 ;; 0.16
+111006|not|0.4 ;; 6.25
+111012|alt|1, 2, 3, and 4 ;; all of them
+111291|alt|vaporisation ;; boiling
+111291|not|condensation ;; sublimation
+111292|alt|0.1 ;; 0.1 percent
+111299|alt|neutrons ;; number of neutrons ;; mass number
+111301|alt|semimetals ;; metalloid
+111305|alt|transition elements ;; transition metal
+111306|alt|covalent compounds ;; molecular
+111307|alt|inner transition metals ;; lanthanides and actinides
+111309|alt|Lavoisier
+111310|alt|specific heat capacity
+111312|alt|valence electron ;; valence electrons
+111313|alt|hydrocarbon
+111318|alt|aufbau ;; aufbau rule
+111319|alt|sublimation
+111319|not|vaporization ;; deposition
+111321|alt|lone pair ;; unshared pair ;; nonbonding pair
+111322|alt|lattice enthalpy
+111323|alt|law of constant composition ;; Proust's law ;; definite proportions
+111324|alt|malleable ;; malleability
+111327|alt|11.2 ;; 11.2 percent ;; 11
+111328|alt|period
+111332|alt|ball and stick ;; ball and stick model
+111335|alt|7
+111338|alt|valence shell electron pair repulsion
+111340|alt|supersaturated solution
+111341|alt|mol/L ;; M ;; molarity
+111342|not|alkanes ;; alkynes
+111346|alt|equilibrium ;; dynamic equilibrium
+111350|alt|PV = nRT ;; pv=nrt
+111352|alt|1.45 x 10^25 ;; 1.45e25
+111353|alt|carbohydrates, lipids, proteins, nucleic acids
+111357|alt|Tc
+111360|alt|1,000,000 ;; 10^6 ;; 1 million
+111360|not|1000 ;; 100,000
+111361|alt|methanoic acid ;; HCOOH
+111361|not|acetic acid
+111363|alt|neutralization
+111365|alt|optical rotation ;; chirality
+111368|alt|noble gas ;; group 18
+111370|alt|cohesive forces
+111372|not|sodium ;; lithium
+111374|alt|Fe and C ;; iron, carbon
+111377|alt|nucleon
+111379|alt|2 protons and 2 neutrons ;; 2 and 2
+111381|alt|thiol ;; -SH ;; sulfhydryl group
+111382|alt|aliphatic ;; aliphatics
+111536|alt|combustion of methane ;; methane combustion ;; burning methane
+111551|alt|2.09 J/g C ;; 0.5 cal/g C
+111556|alt|CO2
+111584|alt|90 g ;; 90 grams
+111593|alt|-130 ;; -130 kJ
+111626|alt|0.18 ;; 0.18 M
+111646|alt|negative and negative ;; both negative
+111654|alt|1 ;; condensation
+111654|not|1 and 3 ;; all of them
+111675|alt|1.6e-6 ;; 1.6 x 10^-6 M
+111690|alt|760 ;; 1 atm
+111699|alt|Henry's ;; Henry's law
+111701|alt|0.2 ;; 0.2 m ;; 0.2 mol/kg
+111718|alt|CsCl structure ;; cesium chloride ;; CsCl
+111736|alt|3 and 4 ;; internal energy and enthalpy
+111737|alt|98 ;; 98 kJ
+111745|alt|Hess's law ;; Hess
+111752|alt|42 J/K ;; 42 J/(mol K)
+111767|alt|1 ;; 1 only ;; H2S
+111775|alt|3 ;; BCl3 ;; 3 only
+111793|alt|2 ;; 2 only
+111794|alt|aromatic ;; being aromatic
+111803|alt|ipso ;; C1
+111833|alt|4 ;; plus 4
+111835|alt|1 ;; I only
+111847|alt|8.7 x 10^-6 ;; 8.7e-6
+111848|alt|F2 nonpolar, CO2 nonpolar, NH3 polar ;; nonpolar, nonpolar, polar
+111851|alt|17 ;; 17 L
+111876|alt|three center two electron bond ;; 3c-2e bond ;; 3 center 2 electron bond
+111894|alt|1
+111929|alt|tetraethyl lead ;; Pb
+111941|alt|2
+111969|alt|V-shaped ;; angular
+111969|not|linear ;; trigonal planar
+111994|alt|chair
+112010|alt|Hess's ;; Hess's law
+112030|not|7 ;; 15
+112035|alt|+1 ;; 1+ ;; plus one
+112066|alt|Born-Haber ;; Born Haber cycle
+112076|alt|carbocation ;; carbonium ion
+112077|alt|syndiotactic
+112087|alt|Bravais ;; Bravais lattice
+112088|alt|interstitial sites ;; interstitial holes ;; interstitial spaces
+112099|alt|Ar
+112100|alt|XePtF6 ;; xenon hexafluoroplatinate(V) ;; Xe PtF6
+112191|alt|Wohler ;; Friedrich Wohler
+112224|alt|1 ;; 1 g/mL
+112297|alt|HCOOH ;; CH2O2
+112299|alt|1, 2, 3 ;; 1 2 3 ;; carbonate, dichromate, silicate
+112299|not|1, 2, 3, 4
+112301|alt|CCl4 and AlCl3 ;; carbon tetrachloride and aluminum chloride
+112382|alt|triple point
+112395|alt|1.5 ;; 1.5 liters
+112396|alt|two
+112397|alt|CO2, F2, O2, N2 ;; 1, 3, 4, 2
+112410|alt|2.7
+112441|alt|heptane ;; n-heptane
+112441|not|iso-octane ;; octane
+112465|alt|ethylene ;; C2H4
+112481|alt|homolysis ;; homolytic fission ;; homolytic bond cleavage
+112481|not|heterolytic cleavage
+112482|alt|-109 ;; -109 kJ
+112518|alt|pyridine
+112519|alt|carbolic acid ;; C6H5OH ;; hydroxybenzene
+112527|alt|2, 4, 3, 1 ;; I2, Br2, Cl2, F2 ;; iodine, bromine, chlorine, fluorine
+112534|alt|linear, tetrahedral, pyramidal ;; linear, tetrahedral, trigonal pyramid
+112542|alt|solids ;; solid state
+112548|alt|Bergius ;; Bergius hydrogenation
+112555|alt|[Ag(NH3)2]+ ;; diamminesilver(I) ;; Ag(NH3)2+
+112567|alt|1 sigma and 2 pi ;; one sigma two pi
+112577|alt|fractionation ;; fractional distillation of crude oil
+112637|alt|-333 ;; -333 J/K
+112640|alt|ortho and meta ;; ortho, meta ;; ortho
+112657|alt|4r/sqrt(3) ;; 4r/sqrt3 ;; 2.31r
+112676|alt|chelate formation ;; chelating
+112684|alt|trigonal bipyramidal and seesaw ;; trigonal bipyramidal, see-saw
+112684|not|tetrahedral, bent ;; octahedral, square planar
+112695|alt|-803 ;; -803 kJ/mol
+112749|alt|0.8 ;; 0.80 ;; 80%
+112750|alt|less than, equal, less than ;; q<K, q=K, q<K
+112761|alt|0.5 ;; 500 mL ;; 0.5 liters
+112773|alt|(1 -1 2) ;; (1,-1,2) ;; 1 -1 2
+112796|alt|octahedral, octahedral ;; both octahedral
+113143|q|["into Br^- and the allyl cation","into a bromine atom and the allyl radical"]|homolytic cleavage gives Br atom and allyl radical, not ions
+113826|rm||gold, copper, silver and platinum all occur native so no single answer
+113848|a|X|a hydrate that has lost its water is anhydrous; an anhydride is a different thing
+114098|a|Trigonal Planar, Trigonal Pyramidal, T-shaped|AX3 cannot be tetrahedral or trigonal bipyramidal; with lone pairs it is trigonal pyramidal or T-shaped
+114685|a|KIRCHHOFF'S LAW|key misspelled
+114818|a|Joule-Thomson effect|key misspelled "Thompson"
+114825|q|["Steam refining","Steam reforming"]|the industrial method is steam reforming
+112797|alt|5e-6 ;; 5 x 10^-6 ;; 0.000005
+112797|not|2.0 x 10^5 ;; 5 x 10^6
+112845|alt|eight
+112856|alt|12 ;; 12 J/K
+112873|alt|Cl2 ;; chlorine gas
+112891|alt|chair conformation
+112903|alt|negative ;; exothermic
+112903|not|positive
+112915|alt|Hückel's rule ;; Huckel rule ;; 4n+2 rule
+112921|alt|fractional distillation ;; continuous distillation
+112922|not|gasoline, diesel, kerosene, asphalt
+112928|alt|21.1 ;; 21.1 J/mol K
+112941|alt|2
+112958|alt|catalytic converter
+112959|alt|Pb ;; lead acetate
+112965|alt|zwitterions ;; dipolar ion
+112975|alt|Markovnikov ;; Markovnikov's law
+112976|alt|2-chlorobutane ;; 2 chlorobutane ;; sec-butyl chloride
+112989|alt|the cathode ;; negative electrode
+112990|alt|1 3 2 ;; gold, silver, then copper
+112995|alt|molten cryolite ;; Na3AlF6 ;; sodium hexafluoroaluminate
+113000|alt|Cl ;; chlorine
+113022|alt|copper(II) ;; Cu2+ ;; Cu
+113029|alt|graphite ;; carbon
+113039|alt|SN1 reaction ;; unimolecular substitution
+113039|not|SN2
+113045|alt|zeroth ;; zero order ;; zero
+113045|not|first order ;; second order
+113060|alt|3, 2, 3 ;; three, two, three
+113065|alt|Xenon-135 and boric acid ;; 1 and 2
+113066|alt|Cu2+ + H2 -> Cu + 2H+
+113072|alt|leveling ;; levelling effect ;; leveling
+113084|alt|Burgi Dunitz angle ;; Burgi-Dunitz
+113108|alt|34.5 ;; 34.5 torr
+113119|alt|van 't Hoff equation ;; van't Hoff
+113120|alt|[SO2]^2[H2O]^2/([H2S]^2[O2]^3) ;; K = [SO2]^2[H2O]^2/([H2S]^2[O2]^3)
+113124|alt|HNO3
+113125|alt|NH3
+113130|alt|square planar geometry
+113130|not|tetrahedral
+113131|alt|I-, H2O, NH3, CN- ;; 3 4 2 1
+113148|alt|heptane ;; n-heptane
+113149|alt|2,2,4-trimethylpentane
+113156|alt|1, 2, 3 ;; all three ;; all
+113180|alt|crown ether
+113181|alt|methyl propanoate ;; CH3CH2CO2CH3 ;; CH3CH2COOCH3
+113197|alt|Hg2Cl2 ;; mercury(I) chloride ;; mercurous chloride
+113198|alt|S ;; S8
+113217|alt|saponification
+113218|alt|tertiary alcohol ;; 3 degree alcohol
+113218|not|secondary alcohol ;; ketone
+113228|alt|B
+113229|alt|heterolysis ;; heterolytic cleavage
+113229|not|homolytic fission
+113241|alt|z2 and x2-y2 ;; 1, 3
+113270|alt|KAlCl4 ;; AlCl4K
+113285|alt|clathrate ;; clathrate hydrates
+113294|alt|pyramidalisation
+113295|alt|pentagonal bipyramid ;; pentagonal bipyramidal geometry
+113304|alt|GLPC ;; gas-liquid chromatography ;; gas liquid partition chromatography
+113314|alt|CFT ;; crystal field
+113543|alt|O2
+113561|alt|HgS ;; mercury sulfide ;; mercury(II) sulfide
+113638|alt|crown ethers
+113648|alt|amides
+113656|alt|1 and 3 ;; I, III
+113657|alt|12.5 ;; 12.5 mol
+113680|alt|cork ring support
+113697|alt|liquid
+113698|alt|hydrargyrum ;; Hg
+113703|alt|lead
+113704|alt|plumbum
+113806|alt|mauveine ;; mauve ;; synthetic dye
+113808|alt|alchemy
+113809|alt|Boyle
+113811|alt|Si
+113813|alt|tailing ;; mine tailings
+113815|alt|Tc
+113816|alt|Wohler ;; Friedrich Wohler
+113818|alt|up, down, charm, strange, top, bottom
+113820|alt|quicksilver ;; liquid silver
+113821|alt|mercuric chloride ;; HgCl2 ;; corrosive sublimate
+113823|alt|CO2
+113825|alt|colloid ;; colloidal dispersions
+113829|alt|substituted ;; substituted hydrocarbon ;; derivative
+113839|alt|marmatite ;; (Zn,Fe)S
+113842|alt|Rutherford gold foil experiment ;; Geiger-Marsden experiment ;; gold foil
+113843|alt|alpha ;; alpha rays ;; helium nuclei
+113844|alt|pH 5
+113846|alt|-40 ;; negative 40 ;; -40 degrees
+113849|alt|H ;; H2
+113850|alt|He
+113852|alt|pH 7 ;; neutral
+113854|alt|reactants and products
+113925|alt|mercury, water, ethanol, propane
+113935|alt|carborane acid ;; H(CHB11Cl11) ;; carborane
+113961|alt|2.5
+113962|alt|18 ;; 18 times
+113974|alt|Pauling
+114026|alt|CH2O2 ;; HCO2H
+114036|alt|Mg
+114039|alt|tetrahedral geometry
+114040|alt|3.02 ;; 3.0 L
+114052|alt|C2H5OH ;; C2H6O
+114061|alt|BF3, NH4, NH3 ;; BF3 > NH4+ > NH3
+114062|alt|one
+114073|alt|valence shell electron pair repulsion
+114085|alt|109.5 ;; 109.5°
+114086|alt|cubane
+114101|alt|three
+114102|alt|four
+114115|alt|carbamide ;; CO(NH2)2
+114119|alt|Fischer Tropsch ;; Fischer-Tropsch synthesis
+114137|alt|saponification
+114259|alt|halogens ;; group 17 ;; halogen
+114266|not|88 ;; 90
+114275|alt|peptidoglycan ;; murein
+114284|alt|h bar/2 ;; hbar/2 ;; h/4pi
+114285|alt|Hamiltonian operator ;; the Hamiltonian
+114313|alt|1, 2, 3 ;; graviton, photon, and meson
+114315|alt|Stark ;; Stark effect
+114319|alt|[Ar] 4s1 3d10 ;; [Ar] 3d10 4s1 ;; 1s2 2s2 2p6 3s2 3p6 3d10 4s1
+114321|alt|5.1e8 ;; 5.1 x 10^8 angstroms
+114325|alt|750 ;; 750 K
+114358|alt|Bohr ;; Niels Henrik David Bohr
+114391|alt|ascorbic acid ;; vitamin c ;; ascorbate
+114421|alt|Rutherford
+114441|alt|1, 2, 3 ;; all of them ;; all three
+114442|alt|1.25 ;; 5/4 ;; 1 and 1/4
+114452|alt|1, 2, 4 ;; 1, 2, and 4
+114463|alt|acetate ion ;; ethanoate ;; CH3COO-
+114463|not|formate ;; carbonate
+114471|alt|CH4
+114473|alt|sulfur content ;; sulfur ;; amount of sulfur
+114502|alt|lanthanide and actinide series ;; lanthanides, actinides
+114504|alt|burning ;; combustion reaction
+114560|alt|alcohol and mercury ;; mercury and alcohol
+114582|alt|chemistry
+114645|alt|1 and 3 ;; I and III
+114652|alt|Fajans's rules ;; Fajans rules
+114653|alt|ligands
+114654|alt|two
+114655|alt|1 and 3 ;; I and III
+114665|alt|distillation ;; simple distillation
+114672|alt|Ostwald ;; Ostwald's process
+114677|alt|LiF, LiCl, LiBr, LiI
+114677|not|LiI, LiBr, LiCl, LiF
+114678|alt|Hess's ;; Hess's law of constant heat summation
+114679|alt|Born-Haber ;; Born Haber cycle
+114680|alt|2 ;; II ;; Gibbs free energy
+114684|alt|fusion, vaporization, sublimation
+114688|alt|Clausius-Clapeyron ;; Clausius Clapeyron
+114690|alt|liquid, solid, gas
+114692|alt|supercritical ;; supercritical fluid state
+114693|alt|Faraday's law ;; Faraday's laws of electrolysis
+114710|alt|benzene ring ;; C6H6
+114740|alt|Biot-Savart ;; Biot Savart law
+114746|alt|capillarity ;; capillary effect ;; capillary rise
+114747|alt|2 and 3 ;; 2, 3
+114758|alt|1 and 2 ;; Gouy balance and SQUID magnetometer
+114759|alt|1, 2, 4
+114768|alt|1, 2, 3 ;; gasoline, diesel, propane
+114770|alt|227.4 ;; 227.4 J/K
+114782|alt|three
+114796|alt|1, 2, 3, 4 ;; all four
+114818|alt|Joule-Kelvin effect ;; Joule Thomson ;; Joule-Thomson expansion
+114829|alt|1/10^(2/5) ;; 10^(-2/5) ;; 10^-0.4
+114835|alt|water and ester ;; 1 and 2 ;; i and ii
+114835|not|I only ;; II and III
+114852|alt|electrophilic addition reaction
+114910|alt|sulfite ;; 2
+114910|not|borate ;; 3
+114911|alt|304 ;; 304 kPa ;; 304 kilopascal
+114911|not|0.304 kilopascals ;; 304 pascals
+114916|alt|74 ;; 74 g ;; 74 g/mol
+114917|alt|sodium, zinc, tin, copper ;; 4 2 3 1 ;; 4,2,3,1
+114917|not|1, 3, 2, 4 ;; 4, 3, 2, 1
+114923|alt|1s2 2s2 2p6 3s2 3p6 3d10 4s1 ;; 1s^2 2s^2 2p^6 3s^2 3p^6 3d^10 4s^1
+114923|not|1s2 2s2 2p6 3s2 3p6 4s2 3d9
+114929|not|0.082
+114935|alt|1, 2, 3 ;; 1 2 3 ;; methyl alcohol, ethylene glycol and sugar
+114935|not|4 ;; 1, 2, 3, 4
+114940|not|osmosis ;; filtration
+114941|alt|2 ;; barium and calcium
+114957|alt|Pb
+114960|alt|polar covalent ;; polar covalent bonding
+114960|not|nonpolar covalent bond ;; ionic bond
+114984|alt|tautomerization
+114984|not|resonance
+115019|alt|royal water
+115076|alt|ethers
+115076|not|ester
+115077|a|-285 JOULES|key carries a note; H = G + TS = 15 + 30(-10) = -285 J
+115077|alt|-285 ;; -285 J ;; -0.285 kJ
+115077|not|315 J ;; 285 J
+115084|alt|one and two ;; 1, 2 ;; 1,2
+115084|not|1 only ;; 2 only
+115085|rm||positive delta G only makes it endergonic; endothermic or exothermic cannot be known so Y and Z both fit
+115086|alt|2 3 5 ;; 2, 3, 5 ;; 2,3,5
+115086|not|1 and 4 ;; 2 and 3
+115109|alt|1 ;; statement 1
+115109|not|1 and 2 ;; 4 only
+115113|alt|1653 J ;; 1653 ;; 1.653 kJ
+115113|not|-1653 J ;; -2257 J
+115114|alt|3 ;; three
+115114|not|4 only
+115119|alt|potassium, aluminum, technetium, osmium, fluorine ;; 4 2 1 5 3 ;; 4,2,1,5,3
+115119|not|3, 5, 1, 2, 4
+115120|alt|1, 2, 3, 4 ;; 1 2 3 4 ;; all
+115120|not|1, 2, 3
+115149|alt|2 ;; statement 2
+115149|not|2 and 3 ;; 1 and 2
+115154|alt|cumene ;; hock process
+115240|rm||specific heat of water is nearly constant and is higher at 0 C than at 60 C, so hot water is not the single right choice
+115286|alt|ring support ;; iron ring ;; ring clamp
+115305|alt|saturated hydrophilic amphiphilic ;; amphiphilic, hydrophilic, saturated
+115305|not|saturated, hydrophobic
+115317|alt|K
+115317|not|sodium ;; lithium
+115326|alt|1
+115337|alt|Tc and Pm ;; technetium, promethium ;; promethium and technetium
+115337|not|technetium only
+115394|alt|electrons ;; e-
+115394|not|neutron ;; proton
+115395|alt|2 protons and 2 neutrons ;; 2 and 2 ;; two protons and two neutrons
+115396|alt|ionization potential ;; first ionization energy
+115396|not|electron affinity
+115397|alt|He
+115398|alt|3.0
+115398|not|11 ;; -3
+115401|alt|alpha-amylase ;; salivary amylase
+115401|not|lipase ;; protease
+115402|alt|levulose ;; D-fructose
+115402|not|glucose
+115403|alt|D-ribose
+115403|not|deoxyribose
+115406|alt|2 to 1
+115406|not|1:2 ;; 1:1
+115408|alt|isomer
+115408|not|isotopes ;; allotropes
+115409|alt|three
+115409|not|2 ;; 5
+115410|alt|condensation reaction ;; dehydration reaction ;; condensation
+115410|not|hydrolysis
+115413|alt|1 to 1 ;; one to one
+115414|not|LEU ;; ILU
+115416|a|6.022 × 10^23|accepted entry 60,220,000,... is only 6.022e22, a wrong power of ten
+115416|alt|6.022e23 ;; 6.022 x 10^23 ;; 6.022*10^23
+115416|not|6.022 x 10^22 ;; 1.66 x 10^-24
+115422|alt|Gy ;; gray (Gy)
+115422|not|rad ;; sievert
+115424|alt|H ;; H2 ;; hydrogen gas
+115424|not|helium
+115425|alt|1.008 ;; 1.01 ;; 1.008 u
+115426|alt|exothermic reaction
+115426|not|endothermic
+115430|alt|3 moles ;; 3 mol
+115430|not|1.5 ;; 2
+115432|alt|carboxyl ;; carboxylic acid group ;; COOH
+115432|not|hydroxyl ;; amino
+115433|alt|twenty
+115433|not|21 ;; 22
+115434|alt|-OH ;; hydroxyl ;; hydroxyl group
+115434|not|COOH ;; R-O-R
+115435|alt|H2O ;; water molecule
+115435|not|hydrogen peroxide ;; alcohol
+115437|rm||both carbonates and amines react with hydrochloric acid, so X and Y are both correct
+115439|alt|phosphate group ;; PO4
+115439|not|phosphorus
+115456|alt|resonance structures ;; delocalization
+115456|not|isomerism ;; tautomerism
+115472|alt|ethanol ;; galinstan
+115474|not|stannous
+115475|not|colorless
+115497|alt|hydrochloric acid
+115519|alt|233 degrees ;; 233 C ;; 233 degrees celsius
+115519|not|451 ;; 233 K
+115526|alt|15 atm ;; 15 ;; 15 atmospheres
+115526|not|20 atm
+115527|alt|0 ;; zero order ;; zeroth
+115527|not|first ;; 1
+115529|alt|Ni ;; nickel
+115529|not|iron ;; cobalt
+115531|not|primary alcohol ;; tertiary alcohol
+115568|alt|6e-4 M ;; 6.0e-4 ;; 0.0006 M
+115568|not|0.06 M ;; 6.0e-8
+115570|alt|Pt(en)2Cl2(NO3)2 ;; [PtCl2(en)2](NO3)2
+115572|alt|markovnikov ;; markovnikovs rule ;; Markovnikov rule
+115572|not|anti-Markovnikov rule ;; Zaitsev's rule
+115609|alt|NaClO ;; sodium hypochlorite ;; NaOCl
+115609|not|calcium hypochlorite ;; sodium chlorite
+115619|alt|potassium hydroxide
+115619|not|KCl
+115621|alt|polyamide ;; nylon
+115659|alt|cesium ;; caesium
+115659|not|Li ;; Fr
+115660|alt|selenium is reduced and iodine is oxidized ;; Se reduced, I oxidized ;; selenium reduced, iodide oxidized
+115660|not|iodine is reduced, selenium is oxidized
+115663|alt|HOCl and HCl ;; hypochlorous and hydrochloric ;; hydrochloric acid, hypochlorous acid
+115663|not|chlorous acid and hydrochloric acid
+115700|alt|HF, 2 ;; HF, 2x as fast ;; hydrogen fluoride, 2 times
+115700|not|HBr, 2 times ;; HF, 4 times
+115703|alt|tetrahedral and sp3 ;; tetrahedral, sp3 ;; tetrahedral sp^3
+115703|not|square planar, sp3d2 ;; tetrahedral, sp2
+115705|q|["to form an alkene by dehydrogenation","to form an alkene by dehydration"]|2-butanol with sulfuric acid loses water (dehydration), not hydrogen
+115705|alt|but-2-ene ;; 2 butene
+115705|not|1-butene
+115745|alt|strontium and lithium ;; Sr and Li
+115745|not|sodium, potassium
+115753|alt|cesium chloride ;; CsCl ;; cesium chloride structure
+115753|not|NaCl unit cell ;; zinc blende
+115791|alt|Georgius Agricola ;; Agricola ;; Georg Bauer
+115791|not|Paracelsus ;; Robert Boyle
+115792|alt|Proust ;; Joseph Louis Proust
+115792|not|Dalton
+115793|alt|Dalton
+115793|not|Proust ;; Lavoisier
+115794|alt|Gay-Lussac ;; Joseph Louis Gay-Lussac ;; Gay Lussac
+115794|not|Avogadro ;; Charles
+115795|alt|plum pudding ;; plum pudding model ;; Thomson model
+115796|not|sodium tellurite
+115797|alt|mercury(I) thiocyanate ;; mercurous thiocyanate
+115797|not|mercury(II) thiocyanate ;; mercuric thiocyanate
+115798|not|lithium oxide ;; lithium superoxide
+115800|not|dinitrogen trioxide
+115801|alt|stoichiometry
+115801|not|thermochemistry ;; kinetics
+115802|alt|mass spec ;; mass spectrograph
+115804|alt|Avogadro's constant ;; 6.022 x 10^23
+115804|not|molar mass
+115806|alt|limiting reagent ;; limiting reactant
+115806|not|excess reactant
+115807|alt|aqueous
+115809|alt|Svante Arrhenius
+115809|not|Ostwald ;; Faraday
+115810|not|strong electrolyte ;; nonelectrolyte
+115811|alt|standardized solution
+115811|not|stock solution
+115812|alt|0.333 L ;; 0.33 L ;; 333 mL
+115812|not|3 L ;; 0.15 L
+115813|alt|precipitation ;; precipitate reaction
+115813|not|neutralization
+115814|alt|total ionic equation ;; complete ionic
+115814|not|net ionic equation ;; molecular equation
+115815|alt|Ba2+ + SO4 2- -> BaSO4 ;; Ba^2+(aq) + SO4^2-(aq) -> BaSO4(s)
+115816|not|titrant
+115817|alt|end point ;; end-point
+115817|not|equivalence point
+115818|alt|oxygen is oxidized and chlorine is reduced ;; O, Cl ;; oxygen oxidized, chlorine reduced
+115818|not|chlorine, oxygen
+115819|alt|oxygen, methane ;; O2 and CH4 ;; oxygen gas, methane
+115819|not|CH4, O2
+115820|alt|Sn2+ -> Sn4+ + 2e- ;; Sn^2+ -> Sn^4+ + 2e^-
+115820|not|Ce4+ + e- -> Ce3+ ;; Sn4+ + 2e- -> Sn2+
+115821|alt|2e13 Pa ;; 2 x 10^13 Pa ;; 2 × 10^13 N/m^2
+115821|not|2 x 10^7 Pa ;; 2 x 10^12 Pa
+115822|alt|Evangelista Torricelli
+115822|not|Pascal ;; Boyle
+115823|alt|hyperbolic ;; a hyperbola ;; rectangular hyperbola
+115823|not|parabola ;; straight line
+115824|not|temperature
+115825|alt|Charles's Law ;; Charles' Law ;; Charles's
+115825|not|Gay-Lussac's law ;; Boyle's law
+115827|alt|P, V, n, T ;; pressure, volume, moles, temperature ;; temperature, pressure, volume, and amount
+115827|not|pressure and volume
+115828|alt|22.4 L ;; standard molar volume
+115828|not|molar mass
+115829|not|temperature
+115830|alt|Dalton's Law ;; Dalton's law of partial pressure ;; law of partial pressures
+115830|not|Avogadro's law ;; Boyle's law
+115831|alt|mol fraction ;; mole fractions
+115831|not|molarity ;; molality
+115832|alt|temperature ;; absolute temperature ;; kelvin temperature
+115832|not|pressure ;; volume
+115835|not|effusion
+115836|alt|high temperature and low pressure ;; low pressure, high temperature ;; high T low P
+115836|not|high pressure and low temperature ;; low pressure and low temperature
+115837|alt|van der Waals ;; Johannes Diderik van der Waals ;; Van der Waals
+115837|not|Avogadro ;; Boyle
+115838|alt|P and V ;; volume and pressure ;; pressure, volume
+115839|alt|smog ;; photochemical
+115839|not|acid rain
+115840|alt|internal energy ;; E ;; U
+115840|not|enthalpy ;; Gibbs free energy
+115841|alt|path
+115843|alt|-15000 ;; -15,000 J ;; -15 kJ
+115843|not|25000 J ;; +15000 J
+115844|alt|greater than zero
+115844|not|negative
+115845|alt|4.05e5 J ;; 405300 J ;; 4 atm m^3
+115845|not|-4.05 x 10^5 J ;; 4.05 x 10^3 J
+115846|alt|enthalpy ;; delta H ;; change in enthalpy
+115846|not|internal energy ;; entropy
+115847|alt|greater than 0
+115847|not|negative ;; zero
+115848|alt|molar specific heat ;; heat capacity per mole
+115848|not|specific heat ;; heat capacity
+115849|alt|Hess law ;; Hess' law ;; Hess's law of heat summation
+115849|not|Le Chatelier's principle
+115850|alt|1 atm and 298 K ;; 25 C and 1 atm ;; 298 K and 1 bar
+115850|not|0 C and 1 atm ;; STP
+115892|alt|square pyramid ;; square-pyramidal
+115892|not|octahedral ;; trigonal bipyramidal
+115917|alt|T-shaped ;; t shaped ;; distorted T
+115917|not|trigonal planar ;; see-saw
+115942|alt|Helmholtz energy ;; A ;; Helmholtz function
+115942|not|Gibbs free energy
+115969|alt|AgNO3 and Na2S2O3
+115993|alt|Ga
+115993|not|indium ;; aluminum
+115994|alt|Q = 1 ;; one
+115994|not|0 ;; K
+115997|alt|tetraamminecopper(II) ion ;; [Cu(NH3)4]2+ ;; tetraamminecopper II
+115997|not|hexaaquacopper(II) ;; tetraamminecopper(I)
+115999|alt|Cu2O ;; copper(I) oxide ;; cuprous oxide
+115999|not|copper(II) oxide ;; CuO
+116103|alt|[Ni(CO)4]/[CO]^4 ;; K = [Ni(CO)4]/[CO]^4
+116103|not|[CO]^4/[Ni(CO)4]
+116126|alt|iron ;; Fe
+116127|alt|4f orbital ;; 4f subshell
+116127|not|5f ;; 3d
+116128|alt|neutron moderator
+116128|not|control rod ;; coolant
+116130|alt|the activation energy
+116130|not|enthalpy change ;; equilibrium constant
+116131|alt|activated complex
+116131|not|intermediate ;; catalyst
+116132|not|endpoint
+116133|alt|pKa ;; pka of the acid ;; -log Ka
+116133|not|7 ;; pKb
+116134|alt|gibbs energy ;; G
+116134|not|enthalpy ;; Helmholtz free energy
+116135|alt|10 J/K/mol ;; 10 J/(mol K) ;; 10
+116135|not|100 J/K ;; 0.1 J/K
+116189|alt|H2SO4 ;; sulphuric acid
+116189|not|nitric acid
+116194|alt|Curie ;; Madame Curie ;; Marie Sklodowska Curie
+116194|not|Pierre Curie
+116197|alt|30 g ;; 30 grams ;; 30 g/mol
+116197|not|28 ;; 32
+116209|alt|H3PO4 ;; orthophosphoric acid
+116209|not|phosphorous acid ;; phosphate
+116213|not|sulfur
+116240|alt|0.75 L ;; 0.75 ;; 750 mL
+116240|not|7.5 L
+116241|alt|2.4e3 Pa ;; 2400 Pa ;; 2.4 kPa
+116241|not|5.4 × 10^3 Pa ;; 3.6 × 10^3 Pa
+116252|alt|statement 1 ;; 1 only
+116252|not|1 and 2 ;; 1 and 3
+116253|alt|rectifier diode
+116253|not|transformer ;; inverter
+116261|not|C16H32O2 ;; CH2
+116287|alt|1.0 ;; 1.00
+116287|not|0.1 ;; 13
+116296|alt|0 ;; zero ;; 0 kJ/mol
+116298|alt|3 ;; plot C
+116298|not|1 and 2 ;; 2 only
+116306|alt|BCl3 and CO3 2- ;; 1, 3 ;; BCl3 and carbonate
+116306|not|1 only ;; 2 and 3
+116307|alt|1.5 L ;; 1.5 ;; 1500 mL
+116307|not|0.5 L ;; 3.0 L
+116308|alt|heptane and isooctane ;; n-heptane and iso-octane ;; heptane and 2,2,4-trimethylpentane
+116308|not|hexane and isooctane ;; heptane and octane
+116318|alt|1 radial and 1 angular ;; 1 radial, 1 angular ;; one radial, one angular
+116318|not|2 radial, 1 angular ;; 1 radial, 2 angular
+116321|alt|1, 3 ;; 1,3
+116321|not|1, 2, and 3 ;; 1 only
+116339|alt|2, 3 ;; 2,3
+116339|not|1 and 4 ;; 2 only
+116341|alt|scrubber ;; flue gas desulfurization
+116406|alt|cycloalkane ;; cycloparaffins
+116406|not|alkenes ;; alkynes
+116407|alt|2 ;; statement 2
+116407|not|1 and 2 ;; 3 only
+116418|alt|homogeneous
+116418|not|heterogeneous catalyst
+116419|alt|1, 3 ;; 1,3
+116419|not|1 and 2 ;; 2 and 3
+116441|alt|azeotrope ;; azeotropic solution
+116441|not|eutectic mixture
+116442|alt|1, 3 ;; 1,3
+116442|not|1 and 2 ;; all of them
+116456|alt|stoichiometric point ;; equivalence
+116456|not|endpoint
+116457|alt|1, 2, 4 ;; 1 2 4 ;; 1,2,4
+116457|not|1, 2, 3, 4 ;; 1 and 4
+116467|alt|Haber process ;; Haber ;; haber-bosch
+116467|not|Ostwald process ;; Contact process
+116468|alt|2, 4 ;; 2,4
+116468|not|1 and 3 ;; 2 only
+116474|alt|1, 3 ;; 1,3
+116474|not|1 and 2 ;; all of them
+116480|alt|1, 3, 4 ;; 1,3,4 ;; 1 3 4
+116480|not|1, 2, 3, 4 ;; 1 and 3
+116485|alt|1 ;; statement 1 ;; 1 only
+116485|not|1 and 2 ;; 3 only
+116491|alt|rate limiting step ;; rate-determining step ;; rate determining step
+116491|not|fast step ;; activation step
+116501|alt|1 ;; 1 only
+116501|not|1 and 2 ;; 3 only
+116502|alt|Haber process ;; haber-bosch ;; Haber
+116502|not|Ostwald process
+116510|alt|left, right, right, left ;; 1 left, 2 right, 3 right, 4 left ;; 1 left 2 right 3 right 4 left
+116510|not|left, left, right, left ;; right, right, right, left
+116514|alt|2, 4, 5 ;; 2 4 5 ;; radium-226, potassium-40, uranium-238
+116514|not|2 and 5 ;; 1, 3
+116521|alt|an alcohol and a carboxylic acid ;; carboxylic acid and alcohol
+116521|not|aldehyde and alcohol ;; ester and water
+116522|alt|1 secondary, 2 tertiary, 3 primary ;; secondary, tertiary, primary
+116522|not|primary, secondary, tertiary
+116533|alt|one
+116533|not|2 ;; 1.5
+116534|alt|trigonal planar, tetrahedral, trigonal bipyramidal ;; 1 trigonal planar 2 tetrahedral 3 trigonal bipyramidal
+116534|not|trigonal planar, tetrahedral, octahedral
+116545|alt|but-2-ene ;; 2 butene
+116545|not|1-butene
+116546|alt|-91.1 kJ, spontaneous ;; -91 kJ and spontaneous
+116546|not|+91.1 kJ, nonspontaneous ;; -176 kJ, spontaneous
+116549|alt|heptane and isooctane ;; n-heptane and 2,2,4-trimethylpentane ;; isooctane and heptane
+116549|not|hexane and octane
+116556|alt|ethylammonium chloride ;; ethylamine hydrochloride ;; CH3CH2NH3Cl
+116556|not|ethyl chloride
+116559|alt|0.5 g ;; 0.500 ;; 0.5
+116559|not|1.00 g ;; 0.250 g
+116567|alt|aldehyde, ether, ketone ;; 1 aldehyde 2 ether 3 ketone
+116567|not|aldehyde, ester, ketone ;; ketone, ether, aldehyde
+116568|alt|0.0625 mol ;; 0.0625 ;; 6.25 x 10^-2 moles
+116568|not|0.25 moles ;; 62.5 moles
+116580|alt|1, 2, 3 ;; 1 2 3 ;; all
+116580|not|1 and 3 ;; 2 and 3
+116591|alt|3/2
+116591|not|2 ;; 2.5
+116592|alt|oxidation, oxidation, reduction, oxidation ;; 1 oxidation 2 oxidation 3 reduction 4 oxidation
+116592|not|reduction, oxidation, oxidation, oxidation
+116609|alt|2 ;; carbonate ion ;; carbonate
+116609|not|1 and 3 ;; ammonia
+116621|alt|crystal field theory ;; CFT ;; crystal-field theory
+116621|not|valence bond theory ;; molecular orbital theory
+116622|alt|1, 2 ;; 1,2
+116622|not|1 and 3 ;; 1 only
+116631|alt|2, 3
+116631|not|1 and 2 ;; 3 only
+116632|alt|5/2
+116632|not|2 ;; 3
+116633|alt|3, 4 ;; positron emission and electron capture ;; 3,4
+116633|not|2 only ;; 1 and 2
+116644|alt|stays the same, decreases, stays the same ;; 1 same, 2 decreases, 3 same ;; no change, decreases, no change
+116644|not|stays the same, increases, stays the same ;; increases, decreases, stays the same
+116645|alt|1, 3 ;; potassium and rubidium ;; 1,3
+116645|not|2 and 4 ;; 1 and 2
+116661|alt|N-14, Sr-87, Ra-224 ;; nitrogen 14, strontium 87, radium 224
+116661|not|nitrogen-14, krypton-87, radium-224
+116673|alt|trigonal bipyramidal for all three ;; all trigonal bipyramidal
+116673|not|t-shaped, linear, trigonal bipyramidal ;; octahedral
+116677|alt|1, 2, 3 ;; all ;; 1 2 3
+116677|not|1 and 2 ;; 1 and 3
+116684|alt|chromophore ;; chromophoric group
+116684|not|auxochrome
+116685|alt|statement 3 ;; 3 only
+116685|not|2 only ;; 1 and 3
+116696|alt|van't Hoff isochore equation ;; van't Hoff ;; Van 't Hoff equation
+116696|not|Arrhenius equation ;; Nernst equation
+116700|alt|synthesis gas ;; syn gas
+116700|not|natural gas ;; producer gas
+116712|alt|3 ;; 3 only
+116712|not|1 and 2 ;; 2 only
+116713|alt|third order ;; 3rd order ;; third
+116713|not|2 ;; 4
+116724|alt|zinc blende ;; sphalerite ;; ZnS structure
+116724|not|rock salt structure ;; cesium chloride structure
+116725|alt|sp2 sp2 sp ;; sp2, sp2, and sp
+116725|not|sp3, sp2, sp ;; sp2, sp, sp
+116736|alt|NH3, N2, NO2 ;; ammonia, nitrogen, nitrogen dioxide ;; 2 1 3
+116736|not|NO2, N2, NH3 ;; 1, 2, 3
+116746|alt|smectic ;; smectic liquid crystal
+116746|not|nematic ;; cholesteric
+116747|alt|5.0 mL ;; 5 ;; 5 ml
+116747|not|50 mL ;; 0.5 mL
+116773|alt|2 ;; CN ;; CN radical
+116773|not|1 and 3 ;; 3 only
+116787|alt|10 electrons ;; 10 e-
+116787|not|6 ;; 14
+116788|alt|6 ;; 6.0 ;; pH 6
+116788|not|8 ;; 7.00
+116804|alt|375 ;; 375 picometers ;; 3.75 x 10^2 pm
+116804|not|125 pm ;; 750 pm
+116816|alt|He, O2, Cl2, SF6 ;; 2 1 4 3 ;; helium, oxygen, chlorine, sulfur hexafluoride
+116816|not|SF6, Cl2, O2, He ;; 1, 2, 3, 4
+116819|alt|Karrick ;; low temperature carbonization
+116819|not|Bergius process ;; Fischer-Tropsch process
+116834|q|["Given that is a nuclide","Given that gadolinium-145 is a nuclide"]|the nuclide is missing from the text; the duplicate question 116874 names Gd-145
+116834|alt|1 2 4 ;; 1,2,4
+116834|not|1 and 3 ;; 3 only
+116846|alt|zinc-blende, rock-salt, cesium chloride ;; 3 2 1
+116846|not|1, 2, 3
+116847|alt|-2.0e5 J/mol ;; -200 kJ/mol ;; -2.0 x 10^5 J
+116847|not|2.0 × 10^5 ;; -1.0 × 10^5
+116849|alt|0 J/mol ;; zero ;; 0 J
+116849|not|6.01 kJ/mol ;; 6010 J/mol
+116857|alt|milk and mayonnaise ;; 1 3
+116857|not|2 only ;; all three
+116858|alt|1.40 ;; 7:5
+116858|not|5/3 ;; 1.67
+116866|alt|8 sigma and 1 pi ;; 8 and 1 ;; 8, 1
+116866|not|9 sigma, 2 pi ;; 7 sigma, 2 pi
+116867|alt|1 ;; 1 only
+116867|not|1 and 3 ;; 2 only
+116874|q|["Given that Gd is a nuclide","Given that gadolinium-145 is a nuclide"]|the nuclide Gd-145 is garbled in the text
+116874|q|["undergo: 145 64 1:","undergo: 1:"]|stray mass and atomic numbers left in the list
+116874|alt|1 2 4 ;; 1,2,4
+116874|not|3 only ;; 1 and 3
+116895|alt|n, p, p, n ;; n p p n ;; phosphorus n-type, boron p-type, gallium p-type, arsenic n-type
+116895|not|p, n, n, p ;; n, n, p, p
+116903|a|-8300 kJ|delta H = -8282 + (delta n)RT is -8299 or -8270 kJ, which is -8300 to 2 sig figs, not -8200
+116903|alt|-8.3 x 10^3 kJ ;; -8300
+116903|not|-8200 kJ
+116906|alt|-32.90 kJ ;; -32.9 kJ/mol ;; -32.9 kJ
+116906|not|-16.45 kJ/mol ;; +32.90 kJ/mol
+116913|alt|but-2-ene ;; 2 butene
+116913|not|1-butene
+116914|alt|reduction, oxidation, reduction ;; 1 reduction 2 oxidation 3 reduction
+116914|not|oxidation, oxidation, reduction
+116928|alt|25 J/mol K ;; 24.9 ;; 3R
+116928|not|12.5 ;; 50
+116954|alt|MnO4- + 8H+ + 5e- -> Mn2+ + 4H2O
+116954|not|MnO4- + 4H+ + 3e- -> MnO2 + 2H2O
+116965|alt|t2g ;; t2g orbitals ;; t2g set
+116965|not|eg orbitals
+116966|alt|2.0e5 J/mol ;; 200 kJ/mol
+116966|not|2.0 × 10^-19 ;; 3.3 × 10^-19
+116998|a|SQRT(3)|rate ratio is sqrt(132/44) = sqrt(3), not 1
+116998|alt|sqrt(132/44) ;; 1.73 ;; root 3
+116998|not|3 ;; 1/sqrt(3)
+117038|not|benzyl alcohol ;; phenyl
+117043|alt|HOD ;; DHO ;; DOH
+117043|not|D2O ;; H2O
+117050|alt|TMS ;; tetramethylsilane ;; Si(CH3)4
+117057|alt|Na ;; sodium atom
+117057|not|Mg
+117059|alt|H2O ;; liquid water
+117059|not|ethanol
+117062|alt|fission
+117062|not|nuclear fusion ;; radioactive decay
+117103|not|methanol ;; ethane
+117104|alt|steam reforming ;; steam methane reforming ;; methane steam reforming
+117104|not|Haber process ;; water-gas shift reaction
+117126|alt|Graham's ;; Graham's law of effusion ;; Graham's law of diffusion
+117126|not|Dalton's law ;; Avogadro's law
+117133|alt|emulsifier ;; surfactant
+117133|not|coagulant ;; flocculant
+117143|alt|right, left, right, left, no effect ;; 1 right 2 left 3 right 4 left 5 no effect
+117143|not|right, right, right, left, no effect ;; left, right, left, right, no effect
+117150|alt|Markovnikov ;; Markovnikov's law ;; markovnikov rule
+117150|not|anti-Markovnikov rule ;; Zaitsev's rule
+117161|alt|.57 V ;; 0.57 ;; 0.569 V
+117161|not|0.45 V ;; 0.51 V
+117164|alt|3 ;; 3 only
+117164|not|1 and 3 ;; 4 only
+117171|alt|HNO3, H3O+ ;; HNO3 and H3O^+ ;; nitric acid and hydronium
+117171|not|H2O and NO3- ;; HNO3 only
+117175|alt|Bergius ;; Bergius-Pier process
+117175|not|Fischer-Tropsch process ;; Haber process
+117183|alt|iron, 3+, [Fe(CN)6]3-, cyanide
+117183|not|iron, 2+, [Fe(CN)6]3-, cyanide
+117192|alt|shielding ;; shielding effect ;; electron shielding
+117192|not|effective nuclear charge ;; penetration
+117204|alt|left ;; toward the reactants
+117204|not|right ;; no shift
+117213|q|["with 1 temperature, a graph is created such that ln K is plotted on the y-axis and is plotted on the x-axis. RT What quantity","with temperature, a graph is created such that ln K is plotted on the y-axis and 1/(RT) is plotted on the x-axis. What quantity"]|the 1/(RT) fraction was split apart and lost its place in the sentence
+117213|alt|-delta H ;; negative enthalpy of reaction ;; -ΔH
+117213|not|ΔS° ;; -ΔG°
+117218|alt|CH4
+117218|not|carbon dioxide
+117224|a|1.9 × 10^6|2000 mol e- x 9.7e4 C/mol / 100 A = 1.94e6 s, which is 1.9e6 to 2 sig figs, not 2.0e6
+117224|alt|1.9e6 s ;; 1.9 x 10^6 ;; 1.94e6 s
+117224|not|2.0 × 10^6 ;; 9.7 × 10^5
+117232|alt|collision frequency and orientation factor ;; collision frequency, steric factor
+117232|not|temperature and activation energy
+117237|alt|bio-char
+117237|not|activated carbon ;; coke
+117238|alt|4 1 3 2
+117238|not|2, 3, 1, 4 ;; 1, 4, 3, 2
+117262|alt|2, 3
+117262|not|1 and 2 ;; 2 only
+117263|alt|racemate ;; racemic
+117263|not|meso compound ;; diastereomers
+117281|alt|hydrochloric acid and sodium fluoride ;; 1 and 3
+117281|not|2 and 3 ;; 1 only
+117282|alt|common-ion effect ;; common ion
+117282|not|Le Chatelier's principle ;; salting out effect
+117284|alt|weak base and hydroxide ion
+117284|not|1 ;; 2

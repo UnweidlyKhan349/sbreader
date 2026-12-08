@@ -5,7 +5,7 @@
 {"i":117281,"m":2},
 {"i":117282,"m":3},
 {"i":117283,"m":4,"set":{"c.W":"HSO4^- has a larger Ka when not in a solution with sulfuric acid"},"sub":{"a":["t","l"]}},
-{"i":117284,"m":5},
+{"i":117284,"m":5,"set":{"a.ac":["weak base and hydroxide ion"]}},
 {"i":117285,"m":6,"set":{"q":"In the generalized weak acid buffer represented by equation OH^-(aq) + HA(aq) → A-(aq) + H2O(l) which of the following best describes why the solution is able to buffer and maintain constant pH?","c.W":"The OH^- ions are not allowed to accumulate but are replaced by A- ions","c.X":"The OH^- ions are neutralized by the H2O species","c.Z":"The OH^- is not allowed to dissociate due to the presence of common ion A-","a.t":"The OH^- ions are not allowed to accumulate but are replaced by A- ions"},"sub":{"a":["t","l"]}},
 {"i":117287,"m":9,"sub":{"a":["t","l"]}},
 {"i":117288,"m":10,"set":{"q":"Calculate the concentration of H^+ ions in a 0.3M solution of HF (Ka = 7.2 × 10^-4) and 0.5M NaF","a.t":"4.32 × 10^-4M"}},

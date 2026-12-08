@@ -22090,3 +22090,1133 @@
 99216|rj|benzene, methane, hexane
 99272|rj|carbon sp2, oxygen sp
 101257|rj|20 pentagons, 12 hexagons
+101496|a|KIRCHHOFF'S LAW
+101552|rm|
+102559|a|BIODEGRADABLE
+102756|a|I: SP^3; II: SINGLE-BONDED X HAS 3, DOUBLE-BONDED X HAS 2, AND Y HAS 3
+102908|a|ANTIBONDING ORBITAL
+101335|ac|antibonding molecular orbital
+101335|ac|antibonding MO
+101336|ac|NH3 and SO2
+101336|ac|ammonia and sulfur dioxide
+101358|ac|Fischer-Tropsch synthesis
+101360|ac|freezing point and vapor pressure
+101457|ac|sodium thiosulfate
+101457|ac|Na2S2O3
+101457|ac|S2O3 2-
+101476|ac|zeroth order
+101476|ac|0th order
+101478|ac|CIP rules
+101478|ac|Cahn-Ingold-Prelog rules
+101483|ac|MnO2 and Zn
+101483|ac|manganese dioxide and zinc
+101483|ac|manganese(IV) oxide, zinc
+101496|ac|Kirchhoff's law of thermochemistry
+101509|ac|117 mmHg
+101516|ac|cryogenic distillation
+101523|ac|Trouton's law
+101529|ac|MEC
+101538|ac|HCN and HF
+101564|ac|negative azeotrope
+101568|ac|concerted reaction
+101568|ac|concerted mechanism
+101570|ac|ethylene
+101612|ac|gas scrubbers
+101639|ac|Glenn Seaborg
+101652|ac|brine
+101652|ac|salt water
+101652|ac|saltwater
+101656|ac|H2N2O2
+101678|ac|hexacyanoferrate(III)
+101678|ac|[Fe(CN)6]3-
+101693|ac|[Ar] 3d10 4s1
+101693|ac|[Ar]3d10 4s1
+101706|ac|paramagnetic
+101706|ac|paramagnetic substance
+101721|ac|[Kr] 4d2 5s2
+101721|ac|[Kr]4d2 5s2
+101743|ac|[Kr] 4d5 5s2
+101743|ac|[Kr]4d5 5s2
+101770|ac|[Kr] 4d10 5s2
+101770|ac|[Kr]4d10 5s2
+101777|ac|CH4O
+101777|ac|H3COH
+101805|ac|[Xe] 4f1 5d1 6s2
+101805|ac|[Xe]4f1 5d1 6s2
+101820|ac|[Rn] 5f14 6d2 7s2
+101820|ac|[Rn]5f14 6d2 7s2
+101907|ac|negative electrode
+101922|ac|methanoic acid
+101922|ac|HCOOH
+101922|ac|HCO2H
+101931|ac|molar concentration
+101931|ac|M
+101946|ac|Castner-Kellner cell
+101979|ac|aluminium
+102003|ac|3c-2e bond
+102004|ac|perchloric acid
+102014|ac|Harold Urey
+102017|ac|pale blue
+102018|ac|red
+102018|ac|bright red
+102025|ac|GM counter
+102063|ac|tetrachlorocuprate(II) ion
+102082|ac|NaBH4
+102091|ac|NH3 and H2O
+102091|ac|ammonia and water
+102101|ac|Dieckmann cyclization
+102101|ac|Dieckmann reaction
+102102|ac|carbonyl and strong base
+102112|ac|London forces
+102112|ac|dispersion forces
+102156|ac|Glenn T. Seaborg
+102160|ac|rontgen
+102167|ac|reaction intermediate
+102184|ac|any temperature
+102184|ac|at all temperatures
+102190|ac|redox pair
+102190|ac|conjugate redox pair
+102198|ac|azabenzene
+102215|ac|dehydrohalogenation
+102225|ac|Al3+, Na+, P3-
+102234|ac|n-doping
+102239|ac|Mn2+ and Cr3+
+102239|ac|manganese and chromium
+102244|ac|Lewis theory
+102244|ac|Lewis acid-base theory
+102276|ac|four
+102276|ac|4 to 1
+102288|ac|Pb-206
+102288|ac|lead-206
+102302|ac|crimson red
+102335|ac|copper metal
+102350|ac|analyte solution
+102356|ac|Nernst
+102383|ac|absolute temperature
+102383|ac|temperature of the gas
+102397|ac|formal concentration
+102398|ac|isotonic solution
+102404|ac|N_A*k_B
+102404|ac|Avogadro's number times Boltzmann's constant
+102417|ac|van Helmont
+102417|ac|Jan Baptist van Helmont
+102445|ac|gamma ray
+102445|ac|gamma photon
+102445|ac|gamma
+102465|ac|ion recombination
+102478|ac|t1/2
+102492|ac|substitutional
+102492|ac|substitution alloy
+102499|ac|[NH3]^2/([N2][H2]^3)
+102499|ac|K = [NH3]^2 / ([N2]*[H2]^3)
+102525|ac|normal alkane
+102525|ac|linear alkane
+102539|ac|work done
+102539|ac|net work
+102540|ac|heat capacity ratio
+102540|ac|adiabatic exponent
+102552|ac|phosphatidylethanolamine
+102559|ac|biodegradable
+102566|ac|dextro
+102566|ac|dextrorotary
+102577|ac|coordination isomerism
+102648|ac|NaCl structure
+102648|ac|halite
+102669|ac|Wittig olefination
+102670|ac|CH2N2
+102675|ac|platinum metal
+102694|ac|isopropyl chloride
+102694|ac|(CH3)2CHCl
+102768|ac|5/4
+102807|ac|Amontons's law
+102816|ac|haloarene
+102816|ac|halogenoarene
+102872|ac|keto-enol tautomers
+102872|ac|tautomerism
+102895|ac|law of constant heat summation
+102908|ac|antibonding molecular orbital
+102908|ac|antibonding
+102925|ac|bcc
+102948|ac|square antiprism
+102961|ac|carbolic acid
+102961|ac|hydroxybenzene
+102961|ac|benzenol
+102974|ac|Daniell battery
+102984|ac|2, 0, 2
+102998|ac|3NaOH + Fe(NO3)3 -> Fe(OH)3 + 3NaNO3
+103011|ac|hybridization
+103011|ac|hybridisation
+102610|rj|2:1
+104462|a|Anode: 2Cl^(-)(l) -> Cl2(g) + 2e^(-); Cathode: 2Na^(+)(l) + 2e^(-) -> 2Na(l)
+104467|a|GIBBS FREE ENERGY
+104470|rm|
+104689|a|NAPHTHALENE
+104758|rm|
+104798|a|(CH3)2C=OH+
+103074|ac|3, 2
+103083|ac|100 J/K
+103101|ac|decreasing volume and increasing hydrogen
+103206|ac|heme group
+103206|ac|haem
+103206|ac|haem group
+103242|ac|nonsteroidal anti-inflammatory drugs
+103242|ac|non-steroidal anti-inflammatory drugs
+103262|ac|two thirds vmax
+103525|ac|bases
+103525|ac|stacked bases
+103525|ac|nucleotide bases
+103815|ac|3d orbital
+103815|ac|3d orbitals
+103821|ac|-800R
+103821|ac|-800 R
+103823|ac|STM
+103823|ac|scanning tunneling microscope
+103823|ac|scanning tunnelling microscopy
+103898|ac|positive delta G
+103898|ac|positive free energy change
+103898|ac|positive Gibbs energy
+103907|ac|disulfide bridges
+103907|ac|disulfide linkages
+103907|ac|S-S bonds
+103908|ac|molecular chaperones
+103908|ac|chaperone proteins
+104061|ac|Mg2+
+104186|ac|no chiral carbons
+104243|ac|bright red
+104245|ac|von Laue
+104245|ac|Max Laue
+104288|ac|Arrhenius law
+104302|ac|law of constant heat summation
+104310|ac|wolfram
+104322|ac|tetrahedron
+104322|ac|tetrahedral geometry
+104323|ac|helium nucleus
+104323|ac|helium-4
+104334|ac|van der Waals forces
+104334|ac|van der Waals
+104335|ac|cohesive forces
+104404|ac|5 x 10^4 per cm
+104405|ac|disulfide bond
+104405|ac|disulfide linkage
+104405|ac|disulfide bonds
+104427|ac|Gay-Lussac
+104427|ac|Joseph Louis Gay-Lussac
+104427|ac|Gay Lussac
+104429|ac|nuclear model
+104437|ac|VSEPR
+104437|ac|VSEPR theory
+104437|ac|valence shell electron pair repulsion theory
+104442|ac|alkene metathesis
+104442|ac|transalkylidenation
+104443|ac|reaction kinetics
+104458|ac|Kp = P_H2^2 * P_O2 / P_H2O^2
+104458|ac|Kp = (PH2)^2(PO2)/(PH2O)^2
+104459|ac|acid anhydrides
+104467|ac|Gibbs energy
+104604|ac|bromide ion
+104607|ac|hypochlorite ion
+104610|ac|heating
+104610|ac|heat applied
+104613|ac|[He] 2s2 2p6
+104615|ac|p-dichlorobenzene
+104615|ac|1,4-dichlorobenzene
+104650|ac|van der Waals equation of state
+104654|ac|R_infinity
+104656|ac|group 17
+104658|ac|goes up
+104658|ac|it increases
+104660|ac|debye (D)
+104660|ac|D
+104672|ac|salt hydrolysis reaction
+104676|ac|nitrous and nitric acid
+104678|ac|decrease
+104678|ac|delta S < 0
+104680|ac|a dead frog
+104691|ac|poly(tetrafluoroethylene)
+104699|ac|water, magnesium, aluminum, tungsten
+104702|ac|chemical reaction
+104703|ac|0.8 M
+104703|ac|0.80 M
+104706|ac|8 p, 8 n, 10 e
+104707|ac|electrodeposition
+104708|ac|AsO4(3-)
+104709|ac|mercury(II) oxide
+104709|ac|HgO
+104717|ac|N2(g) + 3H2(g) <-> 2NH3(g)
+104717|ac|N2 + 3 H2 = 2 NH3
+104719|ac|toward products
+104722|ac|building-up principle
+104723|ac|Helmholtz free energy
+104723|ac|Helmholtz function
+104724|ac|Pauli
+104727|ac|goes up
+104727|ac|it increases
+104728|ac|orbital box diagram
+104728|ac|box diagram
+104730|ac|main group elements
+104730|ac|main-group elements
+104732|ac|transition metals
+104734|ac|one
+104735|ac|-91.5 kJ/mol
+104736|ac|three
+104738|ac|five
+104739|ac|Lewis
+104739|ac|Lewis definition
+104739|ac|Lewis acid-base theory
+104740|ac|seven
+104742|ac|two
+104744|ac|six
+104746|ac|two
+104746|ac|2 e-
+104748|ac|fourteen
+104750|ac|5p orbital
+104750|ac|5p sublevel
+104751|ac|salt brine
+104751|ac|brine water
+104752|ac|7p orbital
+104752|ac|7p sublevel
+104753|ac|statements 1 and Y
+104754|ac|[Ne] 3s2 3p1
+104754|ac|[Ne]3s2 3p1
+104759|ac|EA
+104761|ac|15 g/mol
+104761|ac|15 grams per mole
+104761|ac|15 amu
+104762|ac|2260 J/g
+104764|ac|4.184 J/g C
+104765|ac|statement 2 only
+104766|ac|1 g/cm3
+104769|ac|critical temp
+104769|ac|Tc
+104770|ac|ferrous ion
+104772|ac|stannic ion
+104774|ac|bicarbonate ion
+104776|ac|bisulfate ion
+104779|ac|Ph
+104783|ac|sulfate
+104783|ac|SO4 2-
+104783|ac|sulfate anion
+104784|ac|50 F
+104785|ac|3
+104785|ac|only 3
+104785|ac|statement 3 only
+104786|ac|-273 C
+104787|ac|18 electrons
+104787|ac|2n^2 = 18
+104788|ac|-460 F
+104789|ac|transition state
+104790|ac|16 oz
+104790|ac|sixteen
+104792|ac|128 fl oz
+104792|ac|128 oz
+104793|ac|statements 2 and 3
+104796|ac|hcp
+104796|ac|hexagonal close packing
+104798|ac|protonated propanone
+104798|ac|(CH3)2COH+
+104798|ac|protonated acetone
+104802|ac|1.6 x 10^4 J
+104802|ac|16 kJ
+104692|rj|oxygen; calcium
+104852|a|46.7 kJ/mol
+104931|q|["1/13/09 1.What is","What is"]
+104965|rm|
+105033|a|Ethanol, Tetrachloromethane, Octane
+104803|ac|smectic liquid crystal
+104804|ac|Hess's law
+104804|ac|Hess law
+104813|ac|condensed phase
+104816|ac|heat of vaporization
+104816|ac|enthalpy of vaporisation
+104821|ac|self-ionization
+104821|ac|autoprotolysis
+104822|ac|accepts protons
+104825|ac|dispersion forces
+104825|ac|London forces
+104826|ac|capillarity
+104827|ac|cubic close packed
+104832|ac|Q
+104833|ac|ion-product of water
+104834|ac|hydrated lime
+104839|ac|bcc
+104841|ac|2/302
+104842|ac|0.9
+104843|ac|elementary reaction
+104846|ac|lime-soda softening
+104855|ac|rate-limiting step
+104856|ac|Arrhenius
+104863|ac|band theory
+104868|ac|hydronium
+104887|ac|silicon dioxide
+104895|ac|sp3d
+104895|ac|dsp3
+104898|ac|covalent network solids
+104898|ac|network covalent solids
+104903|ac|TEL
+104904|ac|acid ionization constant
+104905|ac|H3O+, Cl-, H2O
+104916|ac|carboxylic acid group
+104918|ac|sulfur trioxide
+104927|ac|CFCs
+104927|ac|chlorofluorocarbons
+104928|ac|amphiprotic
+104930|ac|electron pair acceptor
+104930|ac|electron-pair acceptor
+104938|ac|hydrated lime
+104939|ac|Na2B4O7*10H2O
+104940|ac|Mg(OH)2
+104941|ac|Chile saltpeter
+104974|ac|-1
+104974|ac|1-
+104982|ac|2 pounds
+104985|ac|+
+104990|ac|2NaBr + Cl2 -> 2NaCl + Br2
+105017|ac|piezoelectricity
+105018|ac|graft copolymer
+105029|ac|210000 g/mol
+105091|ac|tau, muon neutrino, tau neutrino
+105095|ac|2,2-dimethylpropane
+105096|ac|Agricola
+105096|ac|Georgius Agricola
+105099|ac|44 g/mol
+105105|ac|bond distance
+105112|ac|none
+105112|ac|no precipitate
+105127|ac|-2 to 2
+105130|ac|ClF
+105133|ac|group 15
+105142|ac|nonbonding pairs
+105144|ac|law of constant composition
+105156|ac|HO
+105161|ac|standard heat of formation
+105166|ac|Lewis dot structure
+105166|ac|Lewis diagram
+105171|ac|hydrogen sulfate
+105171|ac|bisulfate
+105181|a|Cadmium Sulfide
+105215|a|pentagonal pyramidal
+105284|q|["potash alummakes","potash alum makes"]
+105376|rm|
+105391|q|["lowering the temperate","lowering the temperature"]
+106147|rm|
+106345|q|["Robert Woodword","Robert Woodward"]
+106637|q|["biomass gratification","biomass gasification"]
+106998|drop|
+105172|ac|mercury manometer
+105175|ac|d z squared
+105196|ac|3/2 times
+105203|ac|T-shape
+105404|ac|spectator
+105439|ac|aluminium
+105452|ac|zeroth order reaction
+105728|ac|Haber process
+105745|ac|Fischer-Tropsch synthesis
+105749|ac|butanol
+105759|ac|normal octane
+105778|ac|smoldering
+106017|ac|Pauli principle
+106027|ac|law of combining volumes
+106067|ac|alpha helix and beta sheet
+106132|ac|soybean
+106132|ac|soy oil
+106138|ac|5, 4, 1, 2
+106138|ac|+5, +4, +1, +2
+106158|ac|hexene, pentane, 2,2-dimethylpropane, helium
+106163|ac|flue gas scrubber
+106266|ac|ignis fatuus
+106290|ac|William Ramsay
+106291|ac|brine
+106291|ac|salt water
+106316|ac|reprocessing
+106316|ac|spent fuel reprocessing
+106385|ac|flash furnace smelting
+106419|ac|vulcanisation
+106419|ac|vulcanizing
+106491|ac|C60
+106513|ac|petroleum naphtha
+106696|ac|s and p
+106696|ac|s and p orbitals
+106797|ac|KNO3
+106816|ac|Ka
+106816|ac|acid ionization constant
+106834|ac|stoichiometric point
+106913|ac|Ksp
+106930|ac|Gibbs energy
+106954|ac|coordination complex
+107174|ac|4 and 0
+107194|a|C9H8O4
+107914|a|PHOSPHORUS AND SULFUR
+108052|q|["2 H2O -> H2 + 2 O2","2 H2O -> 2 H2 + O2"]
+108669|rm|
+107194|ac|C9H8O4
+107240|ac|Beer-Lambert law
+107240|ac|Beer Lambert law
+107253|ac|zeroth order
+107262|ac|Frasch method
+107264|ac|oxygen and nitric oxide
+107286|ac|rate-limiting step
+107299|ac|5
+107312|ac|left
+107312|ac|toward the reactants
+107312|ac|backward
+107339|ac|Neel point
+107339|ac|Neel temp
+107364|ac|bisulfate
+107364|ac|hydrogen sulfate
+107378|ac|hydronitric acid
+107383|ac|mass deficit
+107413|ac|Saturnian atom model
+107413|ac|Saturn model
+107435|ac|none
+107442|ac|11.2 L
+107442|ac|11.2 liters
+107456|ac|2.5 x 10^-2 mol
+107461|ac|-6n
+107461|ac|6n minus
+107466|ac|azeotropic mixture
+107466|ac|constant boiling mixture
+107518|ac|unchanged
+107518|ac|it stays the same
+107532|ac|none
+107532|ac|0 electrons
+107553|ac|hexadecanoic acid
+107613|ac|Linus Carl Pauling
+107615|ac|3 sp2 orbitals
+107629|ac|sulfur content
+107630|ac|Upjohn
+107630|ac|Upjohn reaction
+107644|ac|ribulose bisphosphate carboxylase
+107644|ac|ribulose-1,5-bisphosphate carboxylase/oxygenase
+107765|ac|pH 3
+107776|ac|ammonium ion
+107777|ac|critical temperature
+107788|ac|desublimation
+107799|ac|ionisation
+107840|ac|capillarity
+107841|ac|pH 2
+107914|ac|P and S
+107914|ac|phosphorus and sulfur
+107914|ac|P4 and S8
+107916|ac|2620
+107921|ac|saturated solution
+107930|ac|5 g/cm3
+107930|ac|5 g/mL
+107932|ac|paraffin
+107932|ac|paraffins
+107935|ac|endothermic reaction
+107936|ac|SiO3 2-
+107936|ac|SiO3^2-
+107965|ac|dispersion forces
+107965|ac|London forces
+107965|ac|LDF
+107986|ac|technetium, neptunium, plutonium
+107991|ac|less than zero
+107991|ac|delta G < 0
+108065|ac|25 degrees
+108258|ac|noncrystalline
+108258|ac|non-crystalline
+108266|ac|lanthanoids
+108266|ac|lanthanoid series
+108274|ac|1 cal
+108274|ac|4.184 J
+108274|ac|calorie
+108275|ac|1046 J
+108286|ac|heavy hydrogen
+108286|ac|D
+108295|ac|single replacement
+108295|ac|single-replacement reaction
+108296|ac|double replacement
+108296|ac|metathesis
+108297|ac|enthalpy of reaction
+108301|ac|[He]2s2 2p4
+108302|ac|[He]2s2 2p6
+108304|ac|supersaturated solution
+108367|ac|HCHO
+108367|ac|CH2O
+108369|ac|SMA
+108374|ac|burette
+108439|ac|rate-limiting step
+108482|ac|weight percent and mole fraction
+108482|ac|mass percent and mole fraction
+108494|ac|Hammett function
+108494|ac|Hammett acidity
+108517|ac|electron gain enthalpy
+108559|ac|radium-226
+108616|ac|-79 C
+108621|ac|rhombic
+108678|ac|2-methyl-1,3-butadiene
+108678|ac|2-methylbuta-1,3-diene
+108702|ac|heterogeneous reactions
+108702|ac|heterogeneous reaction
+108769|ac|Dmitri Ivanovich Mendeleev
+108769|ac|Mendeleyev
+108772|ac|buffer
+109606|a|2, 1, 3
+109618|q|["2-ethylbutane","2-methylbutane"]
+109851|a|-165 kJ/mol
+109947|drop|
+110384|rm|
+109606|ac|hexane, diethyl ether, methanol
+109851|ac|-165
+109851|ac|-165 kJ
+108954|ac|5700 years
+108991|ac|6.022 x 10^23 per mol
+108991|ac|6.022 x 10^23 mol^-1
+109008|ac|caesium
+109046|ac|1 atm
+109046|ac|760 mmHg
+109055|ac|Basil Valentine
+109055|ac|Basilius Valentinus
+109077|ac|FT process
+109077|ac|Fischer-Tropsch synthesis
+109092|ac|MSR
+109116|ac|statement 1
+109210|ac|catalytic cracking
+109222|ac|ethanoic acid
+109222|ac|CH3COOH
+109228|ac|4n+2 rule
+109301|ac|ethyl mercaptan
+109301|ac|ethanethiol
+109306|ac|toward the products
+109306|ac|forward
+109306|ac|to the right
+109325|ac|steam methane reforming
+109325|ac|SMR
+109325|ac|steam reforming of methane
+109366|ac|pH 3
+109367|ac|0.0833
+109374|ac|metastable, isotope, molecular ion
+109418|ac|potassium chloride pink, lithium chloride red, sodium chloride orange
+109419|ac|CO2 sp with 2 orbitals; PF5 sp3d with 5 orbitals
+109565|ac|Saytzeff's rule
+109565|ac|Saytzev's rule
+109570|ac|scrubber
+109570|ac|gas scrubber
+109570|ac|scrubbers
+109593|ac|+VI
+109654|ac|NH3
+109654|ac|ammonia
+109690|ac|oxygen, carbon, lithium, cesium
+109690|ac|O, C, Li, Cs
+109715|ac|HCl and NaOH
+109763|ac|increasing the temperature
+109768|ac|statement 2
+109806|ac|ethanethiol
+109806|ac|thiol
+109831|ac|steam methane reforming
+109831|ac|SMR
+109933|ac|allotropes
+109965|ac|oxoanions
+109970|ac|ZnS
+109970|ac|zinc sulphide
+109980|ac|propanone
+109980|ac|dimethyl ketone
+109980|ac|(CH3)2CO
+110036|ac|hydrogen bonding
+110036|ac|hydrogen bonds
+110045|ac|spontaneous process
+110048|ac|lattice enthalpy
+110049|ac|it gets stronger
+110049|ac|stronger
+110052|ac|chloride
+110052|ac|Cl-
+110052|ac|chloride ion
+110055|ac|Ea
+110059|ac|electrolysis cell
+110063|ac|photolysis
+110063|ac|photodecomposition
+110067|ac|2Fe + 3Cl2 = 2FeCl3
+110071|ac|4n+2 electrons
+110072|ac|electron cloud
+110072|ac|electron clouds
+110073|ac|Pauli principle
+110073|ac|exclusion principle
+110074|ac|Joseph John Thomson
+110074|ac|JJ Thomson
+110077|ac|buckyballs
+110083|ac|ionic compound
+110184|ac|it increases
+110184|ac|speeds up
+110191|ac|law of constant heat summation
+110192|ac|pH 2
+110195|ac|mass deficit
+110196|ac|dative bond
+110196|ac|coordinate bond
+110196|ac|dative covalent bond
+110197|ac|trigonal pyramid
+110200|ac|elementary charge
+110201|ac|anti-electron
+110202|ac|faraday constant
+110203|ac|Pauli principle
+110203|ac|exclusion principle
+110206|ac|volume decreases
+110206|ac|goes down
+110210|ac|addition reaction
+110211|ac|photolysis
+110211|ac|photodecomposition
+110213|ac|0 kJ/mol
+110213|ac|zero kJ/mol
+110214|ac|Bohr atomic model
+110214|ac|Bohr atom
+110215|ac|group 17
+110215|ac|7A
+110221|ac|four times
+110221|ac|4x
+110222|ac|Brownian movement
+110226|ac|positive ions
+110229|ac|lambda temperature
+110231|ac|ethane-1,2-diol
+110231|ac|1,2-ethanediol
+110306|ac|one cubic centimeter
+110310|ac|Democritos
+110328|ac|pH 7
+110356|ac|12 lone pairs on the oxygen atoms
+110356|ac|twelve, oxygen
+110376|ac|diastereoisomers
+110377|ac|M
+110377|ac|molecular weight
+110377|ac|molecular mass
+110385|ac|radicals
+110385|ac|radical
+110595|ac|water vapor
+110596|ac|hydrogen at the anode and oxygen at the cathode
+110608|ac|cyano
+110608|ac|cyano group
+110609|ac|carboxylic acid and ester
+110609|ac|A is a carboxylic acid and B is an ester
+110618|ac|Frasch method
+110619|ac|Na3AlF6
+110619|ac|sodium aluminum fluoride
+110625|ac|mass of a neutron
+110900|rm|
+110901|q|["of fixed volume of 20 atm","of fixed volume at a pressure of 20 atm"]
+111292|a|0.1%
+111312|a|VALENCE ELECTRONS
+111335|rm|
+111362|q|["Benzanoic acid","Benzoic acid"]
+111556|rmac|oxygen
+111582|rm|
+111618|q|["The melting point of NaCl (80°C)","The melting point of NaCl (801°C)"]
+112191|a|FRIEDRICH WOHLER
+112396|q|["two polysaccharides","two disaccharides"]
+110663|ac|Ea
+110663|ac|activation barrier
+110819|ac|chiral nematic
+110819|ac|cholesteric
+110911|ac|Trouton's law
+110912|ac|-140 J/K
+110995|ac|180 g/mol
+111291|ac|vaporisation
+111305|ac|transition elements
+111306|ac|covalent compounds
+111307|ac|inner transition metals
+111307|ac|lanthanides and actinides
+111309|ac|Lavoisier
+111310|ac|specific heat capacity
+111312|ac|valence electron
+111312|ac|valence electrons
+111318|ac|aufbau rule
+111321|ac|unshared pair
+111321|ac|nonbonding pair
+111322|ac|lattice enthalpy
+111323|ac|law of constant composition
+111323|ac|Proust's law
+111323|ac|definite proportions
+111332|ac|ball and stick
+111341|ac|M
+111346|ac|dynamic equilibrium
+111360|ac|1,000,000
+111360|ac|10^6
+111360|ac|1 million
+111361|ac|methanoic acid
+111361|ac|HCOOH
+111368|ac|group 18
+111379|ac|2 and 2
+111381|ac|thiol
+111381|ac|-SH
+111536|ac|combustion of methane
+111536|ac|methane combustion
+111536|ac|burning methane
+111584|ac|90 g
+111584|ac|90 grams
+111626|ac|0.18 M
+111646|ac|negative and negative
+111646|ac|both negative
+111701|ac|0.2 m
+111718|ac|CsCl structure
+111718|ac|CsCl
+111752|ac|42 J/K
+111752|ac|42 J/(mol K)
+111794|ac|being aromatic
+111848|ac|F2 nonpolar, CO2 nonpolar, NH3 polar
+111876|ac|three center two electron bond
+111876|ac|3c-2e bond
+111876|ac|3 center 2 electron bond
+111969|ac|V-shaped
+111969|ac|angular
+112035|ac|+1
+112035|ac|plus one
+112076|ac|carbonium ion
+112077|ac|syndiotactic
+112088|ac|interstitial sites
+112088|ac|interstitial holes
+112088|ac|interstitial spaces
+112100|ac|xenon hexafluoroplatinate(V)
+112191|ac|Friedrich Wohler
+112224|ac|1 g/mL
+112297|ac|HCOOH
+112297|ac|CH2O2
+112301|ac|CCl4 and AlCl3
+112397|ac|CO2, F2, O2, N2
+112441|ac|heptane
+112481|ac|homolysis
+112481|ac|homolytic fission
+112481|ac|homolytic bond cleavage
+112519|ac|carbolic acid
+112519|ac|C6H5OH
+112519|ac|hydroxybenzene
+112527|ac|2, 4, 3, 1
+112527|ac|I2, Br2, Cl2, F2
+112527|ac|iodine, bromine, chlorine, fluorine
+112534|ac|linear, tetrahedral, trigonal pyramid
+112542|ac|solid state
+112548|ac|Bergius hydrogenation
+112555|ac|diamminesilver(I)
+112577|ac|fractional distillation of crude oil
+112676|ac|chelate formation
+112684|ac|trigonal bipyramidal, see-saw
+112750|ac|less than, equal, less than
+112750|ac|q<K, q=K, q<K
+112796|ac|both octahedral
+113143|q|["into Br^- and the allyl cation","into a bromine atom and the allyl radical"]
+113826|rm|
+113848|rm|
+114098|rm|
+114685|a|KIRCHHOFF'S LAW
+114818|a|Joule-Thomson effect
+114825|q|["Steam refining","Steam reforming"]
+112873|ac|chlorine gas
+112915|ac|4n+2 rule
+112965|ac|dipolar ion
+112975|ac|Markovnikov's law
+112976|ac|sec-butyl chloride
+112990|ac|1 3 2
+112990|ac|gold, silver, then copper
+112995|ac|molten cryolite
+112995|ac|Na3AlF6
+112995|ac|sodium hexafluoroaluminate
+113022|ac|copper(II)
+113022|ac|Cu2+
+113039|ac|SN1 reaction
+113060|ac|3, 2, 3
+113060|ac|three, two, three
+113066|ac|Cu2+ + H2 -> Cu + 2H+
+113072|ac|leveling
+113072|ac|levelling effect
+113084|ac|Burgi-Dunitz
+113148|ac|heptane
+113149|ac|2,2,4-trimethylpentane
+113181|ac|CH3CH2CO2CH3
+113197|ac|Hg2Cl2
+113197|ac|mercurous chloride
+113198|ac|S8
+113218|ac|3 degree alcohol
+113229|ac|heterolysis
+113229|ac|heterolytic cleavage
+113241|ac|z2 and x2-y2
+113270|ac|KAlCl4
+113294|ac|pyramidalisation
+113295|ac|pentagonal bipyramid
+113304|ac|GLPC
+113304|ac|gas-liquid chromatography
+113680|ac|cork ring support
+113806|ac|mauveine
+113806|ac|mauve
+113806|ac|synthetic dye
+113813|ac|mine tailings
+113821|ac|mercuric chloride
+113821|ac|HgCl2
+113821|ac|corrosive sublimate
+113825|ac|colloidal dispersions
+113842|ac|Rutherford gold foil experiment
+113842|ac|Geiger-Marsden experiment
+113843|ac|alpha rays
+113843|ac|helium nuclei
+113844|ac|pH 5
+113846|ac|negative 40
+113852|ac|pH 7
+113925|ac|mercury, water, ethanol, propane
+113935|ac|carborane acid
+113962|ac|18 times
+114026|ac|CH2O2
+114026|ac|HCO2H
+114039|ac|tetrahedral geometry
+114052|ac|C2H5OH
+114061|ac|BF3 > NH4+ > NH3
+114115|ac|carbamide
+114115|ac|CO(NH2)2
+114119|ac|Fischer-Tropsch synthesis
+114259|ac|group 17
+114275|ac|murein
+114284|ac|h bar/2
+114284|ac|hbar/2
+114285|ac|Hamiltonian operator
+114358|ac|Niels Henrik David Bohr
+114441|ac|all of them
+114441|ac|all three
+114442|ac|1 and 1/4
+114463|ac|ethanoate
+114473|ac|sulfur content
+114473|ac|sulfur
+114473|ac|amount of sulfur
+114502|ac|lanthanide and actinide series
+114504|ac|burning
+114504|ac|combustion reaction
+114678|ac|Hess's law of constant heat summation
+114684|ac|fusion, vaporization, sublimation
+114692|ac|supercritical fluid state
+114693|ac|Faraday's law
+114710|ac|benzene ring
+114746|ac|capillarity
+114746|ac|capillary effect
+114758|ac|Gouy balance and SQUID magnetometer
+114768|ac|gasoline, diesel, propane
+114770|ac|227.4
+114818|ac|Joule-Kelvin effect
+114818|ac|Joule Thomson
+114829|ac|1/10^(2/5)
+114829|ac|10^(-2/5)
+115077|a|-285 JOULES
+115085|drop|
+115240|rm|
+115416|rmac|60, 220, 000, 000, 000, 000, 000, 000
+115437|rm|
+115705|q|["to form an alkene by dehydrogenation","to form an alkene by dehydration"]
+114852|ac|electrophilic addition reaction
+114910|ac|sulfite
+114916|ac|74 g/mol
+114960|ac|polar covalent bonding
+114984|ac|tautomerization
+115109|ac|statement 1
+115119|ac|potassium, aluminum, technetium, osmium, fluorine
+115149|ac|statement 2
+115154|ac|hock process
+115286|ac|iron ring
+115286|ac|ring clamp
+115394|ac|e-
+115396|ac|ionization potential
+115396|ac|first ionization energy
+115402|ac|levulose
+115402|ac|D-fructose
+115403|ac|D-ribose
+115410|ac|condensation reaction
+115410|ac|condensation
+115413|ac|one to one
+115422|ac|Gy
+115422|ac|gray (Gy)
+115424|ac|hydrogen gas
+115425|ac|1.008 u
+115432|ac|carboxylic acid group
+115432|ac|COOH
+115435|ac|water molecule
+115439|ac|PO4
+115456|ac|resonance structures
+115519|ac|233 degrees
+115519|ac|233 C
+115527|ac|zero order
+115527|ac|zeroth
+115570|ac|[PtCl2(en)2](NO3)2
+115609|ac|NaClO
+115609|ac|NaOCl
+115660|ac|Se reduced, I oxidized
+115660|ac|selenium reduced, iodide oxidized
+115663|ac|HOCl and HCl
+115663|ac|hypochlorous and hydrochloric
+115700|ac|HF, 2x as fast
+115700|ac|hydrogen fluoride, 2 times
+115705|ac|but-2-ene
+115753|ac|cesium chloride
+115753|ac|cesium chloride structure
+115791|ac|Georgius Agricola
+115791|ac|Agricola
+115791|ac|Georg Bauer
+115792|ac|Joseph Louis Proust
+115793|ac|Dalton
+115794|ac|Joseph Louis Gay-Lussac
+115794|ac|Gay Lussac
+115795|ac|Thomson model
+115797|ac|mercury(I) thiocyanate
+115797|ac|mercurous thiocyanate
+115801|ac|stoichiometry
+115802|ac|mass spec
+115809|ac|Svante Arrhenius
+115811|ac|standardized solution
+115813|ac|precipitate reaction
+115814|ac|total ionic equation
+115815|ac|Ba2+ + SO4 2- -> BaSO4
+115815|ac|Ba^2+(aq) + SO4^2-(aq) -> BaSO4(s)
+115818|ac|oxygen is oxidized and chlorine is reduced
+115818|ac|oxygen oxidized, chlorine reduced
+115819|ac|oxygen gas, methane
+115821|ac|2 × 10^13 N/m^2
+115822|ac|Evangelista Torricelli
+115823|ac|hyperbolic
+115823|ac|rectangular hyperbola
+115827|ac|P, V, n, T
+115827|ac|pressure, volume, moles, temperature
+115827|ac|temperature, pressure, volume, and amount
+115828|ac|standard molar volume
+115830|ac|Dalton's Law
+115830|ac|law of partial pressures
+115831|ac|mol fraction
+115832|ac|temperature
+115832|ac|absolute temperature
+115832|ac|kelvin temperature
+115836|ac|high T low P
+115837|ac|van der Waals
+115837|ac|Johannes Diderik van der Waals
+115837|ac|Van der Waals
+115838|ac|P and V
+115840|ac|internal energy
+115840|ac|E
+115840|ac|U
+115841|ac|path
+115844|ac|greater than zero
+115846|ac|enthalpy
+115846|ac|delta H
+115846|ac|change in enthalpy
+115847|ac|greater than 0
+115848|ac|molar specific heat
+115848|ac|heat capacity per mole
+115849|ac|Hess's law of heat summation
+115850|ac|1 atm and 298 K
+115892|ac|square pyramid
+115917|ac|distorted T
+115942|ac|Helmholtz energy
+115942|ac|A
+115942|ac|Helmholtz function
+115969|ac|AgNO3 and Na2S2O3
+115994|ac|Q = 1
+115999|ac|Cu2O
+115999|ac|cuprous oxide
+116103|ac|K = [Ni(CO)4]/[CO]^4
+116126|ac|iron
+116127|ac|4f orbital
+116127|ac|4f subshell
+116128|ac|neutron moderator
+116131|ac|activated complex
+116133|ac|pKa
+116133|ac|-log Ka
+115406|rj|1:2
+115818|rj|chlorine, oxygen
+115819|rj|CH4, O2
+115836|rj|high pressure and low temperature
+116834|q|["Given that is a nuclide","Given that gadolinium-145 is a nuclide"]
+116874|q|["Given that Gd is a nuclide","Given that gadolinium-145 is a nuclide"]
+116874|q|["undergo: 145 64 1:","undergo: 1:"]
+116903|a|-8300 kJ
+116998|a|SQRT(3)
+117213|q|["with 1 temperature, a graph is created such that ln K is plotted on the y-axis and is plotted on the x-axis. RT What quantity","with temperature, a graph is created such that ln K is plotted on the y-axis and 1/(RT) is plotted on the x-axis. What quantity"]
+117224|a|1.9 × 10^6
+116134|ac|gibbs energy
+116134|ac|G
+116135|ac|10 J/K/mol
+116135|ac|10 J/(mol K)
+116189|ac|sulphuric acid
+116194|ac|Madame Curie
+116194|ac|Marie Sklodowska Curie
+116209|ac|orthophosphoric acid
+116240|ac|0.75 L
+116240|ac|0.75
+116252|ac|statement 1
+116296|ac|zero
+116296|ac|0 kJ/mol
+116306|ac|BCl3 and CO3 2-
+116306|ac|BCl3 and carbonate
+116308|ac|heptane and isooctane
+116308|ac|n-heptane and iso-octane
+116406|ac|cycloparaffins
+116407|ac|statement 2
+116441|ac|azeotrope
+116441|ac|azeotropic solution
+116456|ac|stoichiometric point
+116467|ac|Haber process
+116467|ac|Haber
+116485|ac|statement 1
+116491|ac|rate-determining step
+116491|ac|rate determining step
+116502|ac|Haber process
+116502|ac|Haber
+116545|ac|but-2-ene
+116549|ac|n-heptane and 2,2,4-trimethylpentane
+116549|ac|isooctane and heptane
+116556|ac|ethylammonium chloride
+116556|ac|ethylamine hydrochloride
+116568|ac|6.25 x 10^-2 moles
+116644|ac|1 same, 2 decreases, 3 same
+116644|ac|no change, decreases, no change
+116661|ac|N-14, Sr-87, Ra-224
+116673|ac|trigonal bipyramidal for all three
+116673|ac|all trigonal bipyramidal
+116684|ac|chromophoric group
+116685|ac|statement 3
+116700|ac|synthesis gas
+116713|ac|third order
+116713|ac|3rd order
+116713|ac|third
+116724|ac|sphalerite
+116736|ac|NH3, N2, NO2
+116736|ac|ammonia, nitrogen, nitrogen dioxide
+116746|ac|smectic liquid crystal
+116773|ac|CN
+116773|ac|CN radical
+116787|ac|10 electrons
+116787|ac|10 e-
+116788|ac|pH 6
+116804|ac|3.75 x 10^2 pm
+116816|ac|He, O2, Cl2, SF6
+116816|ac|helium, oxygen, chlorine, sulfur hexafluoride
+116846|ac|zinc-blende, rock-salt, cesium chloride
+116847|ac|-2.0e5 J/mol
+116847|ac|-2.0 x 10^5 J
+116849|ac|0 J/mol
+116866|ac|8 and 1
+116866|ac|8, 1
+116895|ac|n, p, p, n
+116895|ac|n p p n
+116903|ac|-8.3 x 10^3 kJ
+116903|ac|-8300
+116913|ac|but-2-ene
+116928|ac|25 J/mol K
+116954|ac|MnO4- + 8H+ + 5e- -> Mn2+ + 4H2O
+116965|ac|t2g
+116965|ac|t2g set
+116966|ac|2.0e5 J/mol
+116998|ac|root 3
+117043|ac|HOD
+117043|ac|DHO
+117043|ac|DOH
+117050|ac|Si(CH3)4
+117057|ac|sodium atom
+117059|ac|liquid water
+117062|ac|fission
+117104|ac|steam reforming
+117104|ac|steam methane reforming
+117104|ac|methane steam reforming
+117126|ac|Graham's law of effusion
+117126|ac|Graham's law of diffusion
+117133|ac|emulsifier
+117150|ac|Markovnikov's law
+117161|ac|.57 V
+117183|ac|iron, 3+, [Fe(CN)6]3-, cyanide
+117192|ac|shielding
+117192|ac|shielding effect
+117192|ac|electron shielding
+117204|ac|left
+117204|ac|toward the reactants
+117213|ac|negative enthalpy of reaction
+117224|ac|1.9e6 s
+117224|ac|1.9 x 10^6
+117232|ac|collision frequency and orientation factor
+117263|ac|racemate
+117284|ac|weak base and hydroxide ion
