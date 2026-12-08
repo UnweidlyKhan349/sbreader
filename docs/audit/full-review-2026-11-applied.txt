@@ -24636,3 +24636,1215 @@
 90494|rm|asks for a definition or description, keyed with a phrase a player could word many ways
 113477|rm|asks for a definition or description, keyed with a phrase a player could word many ways
 99311|rm|asks for a definition or description, keyed with a phrase a player could word many ways
+114986|a|0
+115551|q|["Farmer Brown 59.8 pounds","Farmer Brown gives 59.8 pounds"]
+115860|q|["Calculus the positive solutions","Calculate the positive solutions"]
+115911|q|["intersection of the groups","intersection of the graphs"]
+115977|q|["F(x)=πlnxcose^tdt","F(x)=∫[π to ln x] cos(e^t) dt"]
+116634|q|["a * b = a^b + 1 / a –1","a * b = (a^b + 1) / (a –1)"]
+115111|rmac|6/64
+114288|ac|sqrt(80)
+114320|ac|2i - j - k
+114537|ac|equilateral triangles
+114539|ac|regular pentagons
+114543|ac|(1/2)x^2 + C
+114737|ac|72 square feet per second
+114737|ac|72 ft^2/sec
+114798|ac|4.89 mph
+114798|ac|44/9
+114819|ac|x=-5/3
+114975|ac|sexagesimal
+115111|ac|12/64
+115133|ac|Hausdorff-Besicovitch dimension
+115153|ac|perimeter 12, area 6
+115225|ac|20 days
+115235|ac|400 square meters
+115246|ac|sinh
+115329|ac|(1+i)/sqrt(2)
+115445|ac|zeta function
+115484|ac|square root of negative one
+115486|ac|fibonacci numbers
+115553|ac|P2=x-x^2/2, P3=x-x^2/2+x^3/3
+115780|ac|3π feet
+115860|ac|x=3 and x=4
+115867|ac|1 2/3
+115929|ac|ln(x)+1
+115929|ac|ln x + 1
+115974|ac|z x^y ln(x)
+115974|ac|z*ln(x)*x^y
+115977|ac|cos(x)/x
+115979|ac|tan^-1(x)+C
+115979|ac|atan(x)+C
+115982|ac|(1/2)(e^x+e^(-x))
+115983|ac|y=ce^4x
+115985|ac|-1/sin(x)+C
+115986|ac|(du/dx)/(1-u^2)
+115987|ac|integral curves
+115987|ac|family of solution curves
+115990|ac|f'(x)=cosh(x), f''(x)=sinh(x)
+116019|ac|x arcsin(x)+sqrt(1-x^2)+C
+116019|ac|x sin^-1(x)+sqrt(1-x^2)+C
+116021|ac|P3=x-x^3/6, P5=x-x^3/6+x^5/120
+116207|ac|11
+116207|ac|11 square meters
+116272|ac|1260 degrees
+116293|ac|e^x(x-1)+C
+116310|ac|greatest integer and natural log
+116311|ac|√11/6 and √11/5
+116331|ac|x=-4/3
+116343|ac|-1/sqrt(3)
+116433|ac|22 units squared
+116611|ac|12x^2-6x+2
+116623|ac|-3/(x-2)^2
+116624|ac|x=1/2
+116634|ac|5 2/3
+116752|ac|euler's number
+116755|ac|tan(x)^2
+116761|ac|2xcosh(x^2-3)
+117030|ac|5732/10989
+117041|ac|decreasing on (-inf,4.5), increasing on (4.5,inf)
+117041|ac|increasing: (9/2, infinity), decreasing: (-infinity, 9/2)
+117042|ac|x=-2, x=1
+117163|ac|1 2/3
+114316|rj|36x+32
+115153|rj|6 and 12
+116481|rj|(3,9)
+97592|a|(10√3 –10) m/s^2
+97665|a|Z
+97724|a|1, 3, 2
+97778|q|["at ORAU","at ORNL"]
+97802|q|["pure silicon-28 sphere","copper-aluminium alloy sphere"]
+97850|rm|RHIC collides gold ions while ALICE collides lead, so no single element answers the question
+97892|a|Z
+100142|rm|Premise is false: total energy is always conserved, only kinetic energy is lost in inelastic collisions, and no choice explains it correctly
+100147|a|1.1
+100155|a|0.4
+100197|rmac|neutrino
+117184|ac|statements 1 and 2
+117247|ac|t-test
+117247|ac|two-sample t-test
+117249|ac|bell curve
+117249|ac|bell-shaped
+97584|ac|Darrieus turbine
+97591|ac|rod
+97759|ac|10^15 Hz and 225 nm
+97759|ac|1e15 Hz, 225 nm
+97767|ac|split-ring commutator
+97767|ac|split ring commutator
+97802|ac|gravitational radiation
+97820|ac|1, 2, 3
+97901|ac|SMRs
+97926|ac|weak interaction
+97926|ac|weak nuclear force
+97930|ac|8:1
+97950|ac|tidal stream generator
+97950|ac|tidal stream
+97969|ac|top quark and muon
+97976|ac|p and p-bar
+97992|ac|t=1/3 s
+99584|ac|electromagnetic induction
+99584|ac|inductive coupling
+99584|ac|magnetic induction
+99595|ac|Joule
+99595|ac|James Prescott Joule
+99596|ac|Watt
+100035|ac|gamma, x-rays, ultraviolet, visible, infrared, microwaves, radio
+100041|ac|aerial
+100052|ac|amperes
+100052|ac|amps
+100052|ac|C/s
+100055|ac|0.72
+100068|ac|Pa
+100069|ac|jolt
+100073|ac|12 newtons
+100075|ac|20 m/s
+100083|ac|60000000000
+100085|ac|4MLf^2
+100085|ac|4*L*M*f^2
+100090|ac|J
+100091|ac|C
+100096|ac|Gauss's law for electricity
+100097|ac|Faraday's law of induction
+100097|ac|Faraday's law of electromagnetic induction
+100106|ac|18 m
+100144|ac|L^5/(M^2*T^3)
+100154|ac|3.5 N down
+100169|ac|5.76e5 J
+100173|ac|125 microjoules
+100173|ac|125 uJ
+100174|ac|a=1, b=-1, c=-1
+100175|ac|+z
+100175|ac|+z direction
+100179|ac|200 Ns/m
+100184|ac|downward
+100185|ac|0 N
+100185|ac|no force
+100188|ac|1 - Qc/Qh
+100188|ac|(Qh-Qc)/Qh
+100197|ac|deuteron, positron, electron neutrino
+100202|ac|2.5 V
+100202|ac|2.5 volts
+100208|ac|200 revolutions per minute
+100262|a|NONE OF THEM
+100335|rmac|Hydrogen
+100335|rmac|Deuterium
+100335|rmac|Tritium
+100382|q|["10 m/x","10 m/s"]
+100678|q|["that has an official definition derived from a single existing prototype","that had, until 2019, a definition based on a single physical prototype"]
+100221|ac|10sqrt(3) m/s
+100221|ac|10sqrt(3)
+100252|ac|4
+100254|ac|0 m/s
+100261|ac|27 years
+100287|ac|1000 lbs
+100300|ac|3 m
+100304|ac|0.05 F
+100304|ac|0.05 farads
+100306|ac|it increases
+100307|ac|Pa
+100330|ac|up quark
+100353|ac|40 N and 80 N
+100359|ac|-8 G m^2 / d
+100360|ac|K = -1/2 U
+100366|ac|Nm^2/C^2
+100368|ac|to the west
+100374|ac|twice y
+100391|ac|300000 km/s
+100391|ac|3x10^5 km/s
+100391|ac|299792 km/s
+100392|ac|e=mc2
+100410|ac|2
+100418|ac|5x10^4 Pa
+100424|ac|gravity, electromagnetism, weak nuclear, strong nuclear
+100424|ac|strong, weak, electromagnetic, gravitational
+100433|ac|Kepler's first
+100433|ac|Kepler's 1st law
+100434|ac|helical
+100434|ac|helical path
+100438|ac|Rayleigh scatter
+100441|ac|gravitational force
+100441|ac|gravitation
+100445|ac|-1e
+100445|ac|-e
+100445|ac|negative one
+100458|ac|cal
+100495|ac|impedance match
+100551|ac|m
+100551|ac|metre
+100559|ac|frictional force
+100561|ac|it will float
+100617|ac|diamagnetic
+100629|ac|400-700
+100629|ac|400 to 700 nm
+100629|ac|400-700 nm
+100635|ac|stress
+100637|ac|weight
+100637|ac|force of gravity
+100643|ac|completely inelastic
+100643|ac|totally inelastic
+100645|ac|R/5 m^3
+100650|ac|gyroscopic precession
+100652|ac|regular reflection
+100653|ac|Snellius
+100656|ac|1.44x10^4 m/s
+100661|ac|clockwise from above
+100661|ac|clockwise when viewed from above
+100662|ac|gravity, weak, electromagnetic, strong
+100664|ac|160
+100664|ac|160 C
+100664|ac|160 degrees Celsius
+100665|ac|37 C, 310 K
+100665|ac|37 C and 310 K
+100678|ac|kg
+100681|ac|0 V
+100681|ac|0
+100252|rj|1:4
+100704|a|WILHELM RONTGEN
+101606|q|["by using a different wave function","by using a different metal"]
+101765|q|["commuter","commutator"]
+102108|a|7R/2 AND 9R/2
+102114|rm|Neither the Lagrangian (KE minus PE) nor any other choice is maximized in physical processes; the action is only stationary, so no choice is correct.
+102207|q|["+1 or -1","+1/2 or -1/2"]
+102243|rm|Choice W (only two ways to harvest solar energy) is also false and Z (largest facility under construction) is out of date, so no single answer fits.
+102274|a|HIGGS BOSON
+102438|a|Y
+102524|rm|Refers to "the setup in the last problem", which is not shown with this question.
+102582|a|VAN DE GRAAFF ELECTROSTATIC GENERATOR
+100692|ac|third class lever
+100692|ac|third-class lever
+100699|ac|5 km northwest
+100699|ac|5 km NW
+100699|ac|5 kilometers NW
+100704|ac|Roentgen
+100704|ac|Wilhelm Roentgen
+100918|ac|2pi seconds
+100918|ac|2pi
+100920|ac|Rayleigh limit
+100938|ac|1/sqrt(1-v^2/c^2)
+100938|ac|1/sqrt(1-(v/c)^2)
+100945|ac|80 m/s2
+100959|ac|750 N*m
+100959|ac|750 Nm
+100959|ac|750 N m
+100967|ac|k=1
+100981|ac|about 207
+101108|ac|perpendicular
+101121|ac|Coriolis and centrifugal
+101142|ac|Compton effect
+101149|ac|carbon filament
+101174|ac|Isaac Newton
+101196|ac|increase
+101196|ac|they get heavier
+101222|ac|2
+101239|ac|rest mass energy
+101239|ac|energy at rest
+101252|ac|rontgen
+101255|ac|focal distance
+101259|ac|flux
+101259|ac|energy flux
+101363|ac|Carnot engine
+101477|ac|Boltzmann entropy formula
+101477|ac|Boltzmann's entropy equation
+101482|ac|statement I
+101491|ac|Higgs
+101491|ac|the Higgs
+101497|ac|v = v0 cos(wt + alpha)
+101497|ac|v=v0cos(omega t + alpha)
+101518|ac|no change
+101588|ac|doubled
+101588|ac|it doubles
+101588|ac|2x
+101672|ac|baroclinicity
+101722|ac|Kepler's third law
+101722|ac|Kepler's 3rd law
+101722|ac|law of periods
+101771|ac|Kepler's 1st law
+101771|ac|law of ellipses
+101780|ac|5 minutes
+101793|ac|Meissner-Ochsenfeld effect
+101808|ac|30th
+101808|ac|30
+101808|ac|story 30
+101917|ac|H
+101923|ac|Compton wavelength of the electron
+101923|ac|electron Compton wavelength
+101934|ac|perfectly elastic
+101948|ac|6/17
+101961|ac|weak nuclear force
+101961|ac|weak interaction
+101969|ac|Max Laue
+101969|ac|Von Laue
+101981|ac|Stefan-Boltzmann law
+101981|ac|Stefan Boltzmann law
+101982|ac|declination
+101982|ac|magnetic variation
+101989|ac|Victor Hess
+102019|ac|streamline flow
+102019|ac|laminar flow
+102047|ac|524 Hz and 786 Hz
+102069|ac|Stefan-Boltzmann law
+102182|ac|Pauli principle
+102182|ac|exclusion principle
+102213|ac|quantum confinement effect
+102213|ac|quantum size effect
+102226|ac|third law
+102226|ac|Nernst theorem
+102231|ac|16 Hz
+102240|ac|20pi seconds
+102256|ac|average speed
+102274|ac|Higgs particle
+102287|ac|W-
+102301|ac|t quark
+102301|ac|truth quark
+102344|ac|MOX
+102344|ac|mixed oxide fuel
+102344|ac|mixed oxide
+102368|ac|colour force
+102396|ac|Malus' law
+102396|ac|Malus's law
+102396|ac|Etienne Malus
+102439|ac|Owen Chamberlain
+102439|ac|Emilio Segre
+102439|ac|Chamberlain
+102463|ac|pi s
+102477|ac|torque-induced precession
+102487|ac|10^26 m
+102487|ac|10^27 meters
+102487|ac|8.8x10^26 m
+102497|ac|pi*mu0*I/L
+102497|ac|pi mu_0 I / L
+102511|ac|H
+102537|ac|K e0 s
+102551|ac|400pi^2 m/s^2
+102551|ac|400 pi^2
+102581|ac|ice pail experiment
+102582|ac|Van de Graaff generator
+102582|ac|Van de Graaff
+102602|ac|monopole
+102632|ac|isotopic spin
+102701|ac|Torricelli's law
+102701|ac|Torricelli's principle
+102701|ac|Torricelli
+102722|rm|Key 1.25 is just 15/12; the image forms at 60 cm so linear magnification is 4 and no angular magnification is defined by the data
+102926|a|REYNOLDS NUMBER
+102972|rmac|unnamed law
+102980|q|["1.0x10[−7]","1.0x10^(−7)"]
+103121|a|ELECTRICAL IMPEDANCE
+104643|a|RADIANT FLUX
+104828|a|DYNAMIC EQUILIBRIUM
+105412|a|HIGGS BOSON
+105559|a|Y
+102780|rm|Cutoff frequency is phi over h, so it is also independent of the speed of light; both X and Y fit
+102793|rm|Key relativistic mass does not answer a question asking for total energy of a system
+103813|rm|Statement III is false since neutron emission occurs in heavy nuclei such as Br-87, and II is doubtful, so the key cannot be right
+103819|rm|Entropy change cannot be determined from work and end states without the amount of gas
+104304|rm|No established link between red and brain pleasure sensors; no sound answer
+104625|rm|Question is garbled; virtual photons are not a lowest energy state
+102708|ac|all of them
+102708|ac|all three
+102747|ac|twice
+102747|ac|2x
+102818|ac|venturi meter
+102818|ac|venturi
+102829|ac|double refraction
+102858|ac|force and torque
+102870|ac|Re
+102870|ac|Reynolds
+102886|ac|Coriolis force
+102915|ac|gravitation
+102915|ac|gravitational force
+102926|ac|Re
+102926|ac|Reynolds
+102960|ac|the book's gravitational pull on the Earth
+102960|ac|the gravitational force of the book on the Earth
+102970|ac|transistor and superconductivity
+102970|ac|the transistor and the BCS theory of superconductivity
+102995|ac|net torque
+103010|ac|8 Earth years
+103010|ac|8 yr
+103033|ac|pi meson
+103066|ac|Betz limit
+103097|ac|Torricelli's theorem
+103121|ac|impedance
+103127|ac|Lagrangian mechanics
+103127|ac|Lagrangian formulation
+103129|ac|synchrotron light
+103147|ac|heiligenschein effect
+103158|ac|v/sqrt(2)
+103164|ac|Faraday's law of induction
+103164|ac|Faraday's law of electromagnetic induction
+103166|ac|(1/4)B
+103167|ac|generalized Stokes theorem
+103185|ac|gravitational singularity
+103185|ac|spacetime singularity
+103192|ac|0.012
+103196|ac|Bekenstein-Hawking radiation
+103204|ac|FET
+103204|ac|FETs
+103213|ac|Hagen-Poiseuille equation
+103213|ac|Poiseuille's law
+103213|ac|Hagen-Poiseuille law
+103219|ac|4.32e4 J
+103221|ac|precessing
+103221|ac|gyroscopic precession
+103227|ac|Planck's radiation law
+103227|ac|Planck's law of blackbody radiation
+103227|ac|Planck distribution
+103239|ac|RT instability
+103246|ac|Brayton cycle
+103246|ac|Joule cycle
+103246|ac|Brayton
+103258|ac|P violation
+103258|ac|parity non-conservation
+103412|ac|SMR
+103494|ac|metaphase plane
+103494|ac|equatorial plate
+103824|ac|Rydberg equation
+103877|ac|net torque
+103878|ac|10 N m
+103878|ac|10 N*m
+103878|ac|10 Nm
+104051|ac|visible
+104051|ac|visible spectrum
+104237|ac|fundamental frequency and first harmonic
+104238|ac|remanent magnetization
+104238|ac|residual magnetism
+104239|ac|24 kg*m/s
+104239|ac|24 N s
+104275|ac|500 newton-seconds
+104289|ac|Meissner-Ochsenfeld effect
+104312|ac|law of inertia
+104312|ac|first law of motion
+104313|ac|perfectly elastic collision
+104324|ac|moment of force
+104416|ac|2.4 m/s
+104416|ac|2.4 meters per second
+104417|ac|conservation of mechanical energy
+104417|ac|law of conservation of energy
+104418|ac|normal and gravity
+104418|ac|normal force and gravity
+104599|ac|J/g C
+104599|ac|J/g°C
+104627|ac|kinetic and potential energy
+104627|ac|kinetic energy and potential energy
+104630|ac|J
+104641|ac|DOF
+104850|ac|crystal lattice
+104850|ac|space lattice
+104874|ac|x-ray crystallography
+104874|ac|XRD
+104876|ac|superheat
+104886|ac|Bragg's law
+104886|ac|Bragg law
+104909|ac|adhesion
+104923|ac|n side
+105101|ac|state variable
+105101|ac|state property
+105102|ac|nu
+105102|ac|v
+105103|ac|h/(4pi)
+105103|ac|hbar/2
+105103|ac|h-bar/2
+105113|ac|28 L*atm
+105115|ac|angular momentum quantum number
+105115|ac|orbital quantum number
+105132|ac|Antoine-Laurent de Lavoisier
+105162|ac|de Broglie
+105162|ac|Louis Victor de Broglie
+105186|ac|destructive
+105198|ac|1e15 h
+105198|ac|1.0e15 h
+105204|ac|Becquerel
+105204|ac|Antoine Henri Becquerel
+105210|ac|h/(2pi)
+105210|ac|h/(2*pi)
+105232|ac|1.5 N m
+105232|ac|1.5 N*m
+105232|ac|1.5 Nm
+105238|ac|a0
+105278|ac|supersymmetric theory
+105305|ac|converging lens
+105305|ac|positive lens
+105312|ac|Glenn T. Seaborg
+105313|ac|Hamiltonian formulation
+105313|ac|Hamilton's mechanics
+105327|ac|16 times
+105338|ac|S.N. Bose
+105355|ac|top
+105355|ac|t quark
+105362|ac|vapor pressure
+105362|ac|saturated vapor pressure
+105378|ac|stress
+105378|ac|applied mechanical stress
+105388|ac|Tevatron collider
+105394|ac|two unpaired electrons
+105445|ac|perfect diamagnets
+105445|ac|perfect diamagnetic
+105454|ac|positron decay
+105562|ac|confinement
+105562|ac|quark confinement
+105562|ac|colour confinement
+105568|ac|gamma
+105568|ac|gamma factor
+105733|ac|Faraday's law of induction
+105733|ac|Faraday's law of electromagnetic induction
+105751|ac|Helmholtz energy
+105751|ac|Helmholtz function
+105752|ac|heat capacity at constant pressure
+105752|ac|Cp
+105753|ac|triples
+105756|ac|root mean square current
+105756|ac|effective current
+105756|ac|RMS
+105765|ac|Van de Graaff machine
+105784|ac|tokamak reactor
+105797|ac|photovoltaic cell
+105797|ac|PV cell
+105798|ac|PV effect
+105833|ac|dry steam, flash steam, and binary cycle
+105833|ac|dry steam, flash steam, binary cycle
+105833|ac|binary cycle, flash steam, dry steam
+105835|rm|Question is garbled and does not ask anything answerable
+106568|rm|Hyperbolic orbit needs the closest-approach distance or eccentricity, which is not given, so the speed is not determined
+106660|q|["of e11 kg","of e^11 kg"]
+107122|q|["and C1 = 3.0","and C2 = 3.0"]
+107182|a|(1/2)mv^2
+107645|q|["parallel universes","dimensions"]
+105840|ac|dc current
+105842|ac|trough, dish, and tower
+105849|ac|the gas furnace
+105849|ac|natural gas furnace
+105853|ac|3e4
+105853|ac|3 x 10^4
+105856|ac|hp
+105857|ac|6.3e-2
+105864|ac|conservation of momentum
+105864|ac|momentum conservation
+105867|ac|mass deficit
+105873|ac|100 W
+105873|ac|100 watts
+105880|ac|escape speed
+105892|ac|3e4 W
+105893|ac|eV
+105897|ac|Rankine steam cycle
+105906|ac|2.5e2
+106089|ac|3.2 m/s
+106089|ac|3.2 meters per second
+106108|ac|epsilon0
+106108|ac|epsilon naught
+106108|ac|electric constant
+106122|ac|fabrication facility
+106122|ac|fuel fabrication plant
+106122|ac|fuel fabrication facility
+106129|ac|300 J
+106129|ac|300
+106129|ac|3.0 x 10^2 J
+106139|ac|forty days
+106149|ac|up up down and up down down
+106164|ac|18000 J
+106267|ac|Wilhelm Conrad Roentgen
+106267|ac|Rontgen
+106303|ac|turbojet
+106330|ac|cd
+106440|ac|SEM
+106440|ac|scanning electron microscope
+106442|ac|electromagnetic lenses
+106442|ac|magnetic lenses
+106479|ac|per second
+106489|ac|triple point
+106508|ac|RFID tag
+106508|ac|radio frequency identification
+106518|ac|calliper
+106527|ac|Kirchhoff's current law
+106527|ac|KCL
+106527|ac|Kirchhoff's junction rule
+106540|ac|optical axis
+106540|ac|principal optical axis
+106580|ac|4h/3mc
+106616|ac|one tenth
+106628|ac|CP
+106628|ac|charge-parity symmetry
+106649|ac|1e6 m/s
+106649|ac|1 x 10^6 m/s
+106649|ac|1000000 m/s
+106650|ac|mu0
+106660|ac|20000 m/s
+106660|ac|2e4 m/s
+106660|ac|20 km/s
+106691|ac|sqrt(200) m/s
+106726|ac|Pascal's principle
+106747|ac|2 and 5
+106747|ac|2, 5
+106751|ac|Stefan-Boltzmann law
+106751|ac|Stefan Boltzmann law
+106788|ac|ionizing radiation
+106798|ac|positive two thirds
+106839|ac|optical fiber
+106839|ac|fibre optics
+106863|ac|Carnot engine
+106878|ac|mgd sin(theta)
+106878|ac|mgd*sin(theta)
+106895|ac|0 m/s
+106919|ac|vacuum permittivity
+106919|ac|permittivity of vacuum
+106919|ac|electric constant
+106950|ac|0.2 m/s2
+106967|ac|30/11
+106974|ac|pi/5
+106974|ac|0.2 pi rad/s
+106979|ac|equipartition theorem
+106979|ac|equipartition principle
+106987|ac|0.25 rad
+107016|ac|rest energy
+107016|ac|energy at rest
+107019|ac|Amalie Emmy Noether
+107021|ac|superfluid
+107021|ac|superfluid phase
+107022|ac|floats
+107022|ac|hovers
+107034|ac|superfluid
+107034|ac|superfluid phase
+107035|ac|floats
+107035|ac|hovers
+107075|ac|Lawson
+107176|ac|far-field diffraction
+107176|ac|Fraunhofer
+107176|ac|far field diffraction
+107182|ac|mv^2/2
+107182|ac|0.5mv^2
+107182|ac|1/2 mv^2
+107196|ac|electric power
+107197|ac|magnetic domains
+107197|ac|Weiss domains
+107231|ac|permeability of vacuum
+107231|ac|magnetic constant
+107265|ac|regular reflection
+107265|ac|mirror reflection
+107275|ac|Enrico Fermi
+107276|ac|PWRs
+107301|ac|tone color
+107301|ac|tone quality
+107315|ac|Lord Kelvin
+107317|ac|Bernoulli's principle
+107318|ac|inverse piezoelectric effect
+107318|ac|converse piezoelectric effect
+107318|ac|piezoelectricity
+107354|ac|Arno Penzias and Robert Wilson
+107376|ac|Gy
+107395|ac|Einstein equivalence principle
+107401|ac|sr
+107427|ac|lm
+107447|ac|Gy
+107448|ac|equipotential surface
+107448|ac|equipotential surfaces
+107470|ac|QE
+107474|ac|flyball governor
+107474|ac|fly-ball governor
+107474|ac|Watt governor
+107487|ac|0 T
+107487|ac|0 tesla
+107508|ac|gamma factor
+107530|ac|accelerator
+107533|ac|h
+107533|ac|h bar
+107610|ac|f sqrt(2)/2
+107632|ac|Faraday rotation
+107632|ac|Faraday magneto-optic effect
+107749|ac|total mechanical energy
+107871|q|["boron, which has a high porosity","carbon, which has a high porosity"]
+107874|rm|X and Z are both false: MHD generators use electrodes not brushes, and need a very hot ionized plasma not any temperature
+107995|q|["P = IR2","P = I^2R"]
+109123|q|["William Rontgen","Wilhelm Rontgen"]
+109227|a|2
+109329|a|300 N
+109641|a|34 N
+109293|a|500 Hz to 512 Hz
+109688|rm|wavelength is 2*1.5/3=1 m so f=20/1=20 Hz, and no choice gives 1 m with 20 Hz
+107759|ac|latent heat of fusion or vaporization
+107779|ac|smaller plates and a smaller dielectric constant
+107779|ac|1 and 3
+107782|ac|W
+107810|ac|x^3 + 3x^2 + 5x
+107877|ac|it doubles
+107890|ac|a, c, e, g
+107890|ac|a c e and g
+107961|ac|2.5 square meters
+108356|ac|doubles
+108356|ac|a factor of two
+108357|ac|csc
+108357|ac|1/sin
+108357|ac|csc(theta)
+108358|ac|perpendicular
+108391|ac|4:08
+108400|ac|Poiseuille's equation
+108400|ac|Hagen-Poiseuille law
+108400|ac|Hagen-Poiseuille equation
+108443|ac|dielectric material
+108444|ac|Noether's theorem
+108444|ac|Noether theorem
+108444|ac|Noethers theorem
+108446|ac|10^-5 m
+108446|ac|1e-5 m
+108446|ac|0.00001 meters
+108456|ac|sqrt(k)/7 rad/s
+108496|ac|silver, iron, rubber, quartz
+108496|ac|silver, iron, hard rubber, quartz
+108519|ac|100 m/s right
+108545|ac|G.B. Venturi
+108545|ac|Giovanni Battista Venturi
+108549|ac|Bq
+108601|ac|equal
+108601|ac|the same on all plates
+108602|ac|series circuit
+108602|ac|in series
+108604|ac|Gustav Kirchhoff
+108604|ac|Kirchoff
+108638|ac|Max Born, Werner Heisenberg, Pascual Jordan
+108692|ac|amp
+108692|ac|A
+108692|ac|amps
+108712|ac|Alessandro Volta
+108712|ac|Count Volta
+108713|ac|photon, gluon, W and Z bosons, graviton
+108713|ac|gluon, photon, W/Z bosons, graviton
+108715|ac|Carl D. Anderson
+108900|ac|tidal barrages and tidal turbines
+108900|ac|tidal fences and turbines
+108927|ac|4.7 x 10^2 J
+108950|ac|mechanical stress
+109041|ac|altitude
+109061|ac|6.626 x 10^-34 J s
+109061|ac|6.626 x 10^-34 J*s
+109072|ac|11.5° S of W
+109083|ac|t quark
+109086|ac|Minkowski spacetime
+109089|ac|annihilate
+109089|ac|pair annihilation
+109089|ac|particle-antiparticle annihilation
+109094|ac|unity
+109123|ac|x rays
+109123|ac|xrays
+109123|ac|X-radiation
+109181|ac|1, 2 and 3
+109189|ac|step-up or step-down transformer
+109191|ac|horizontal axis wind turbine
+109191|ac|HAWT
+109194|ac|Cerenkov radiation
+109199|ac|one fourth V
+109204|ac|fissile
+109211|ac|half of I_o
+109215|ac|Rayleigh-Jeans catastrophe
+109215|ac|ultraviolet disaster
+109244|ac|5 J/kg C
+109244|ac|5 J/(kg*C)
+109247|ac|half of I_o
+109256|ac|inverter
+109256|ac|photovoltaic inverter
+109265|ac|LWR
+109313|ac|mining, milling, conversion, enrichment, fuel fabrication, reactor, used fuel storage, reprocessing
+109316|ac|Galilean transform
+109316|ac|Galilean
+109317|ac|Shapiro time delay and light bending
+109468|ac|Compton effect
+109468|ac|the Compton effect
+109469|ac|quantum tunneling
+109469|ac|tunneling
+109469|ac|quantum tunnelling
+109479|ac|cotangent x
+109512|ac|Maxwellian distribution
+109515|ac|color confinement
+109515|ac|quark confinement
+109600|ac|parabolic trough collectors
+109600|ac|trough mirrors
+109604|ac|Bragg's law
+109604|ac|Bragg law
+109615|ac|strong, electromagnetic, weak, gravitational
+109615|ac|strong, em, weak, gravity
+109629|ac|60 Hz, 10/3 m
+109665|ac|Moseley's law
+109665|ac|Moseley law
+109672|ac|Rankine cycle
+109672|ac|the Rankine cycle
+109673|ac|Diesel cycle
+109701|ac|Bremsstrahlung radiation
+109721|ac|positron emission
+109721|ac|β+ decay
+109733|ac|blue, green, red
+109738|ac|80 Pa
+109738|ac|80 N/m^2
+109479|rj|-cot x
+109927|rm|the three options are not numbered so the key I points at nothing, and none of them correctly says a positive charge accelerates along the field
+111643|rm|a linear spring cannot compress by 12 m for one added rock and only 6 m for the next, so the data are contradictory
+111706|a|Y
+111769|q|["6 micro F R^2>4LC","6 micro F"]
+111893|rm|the heat of the reaction is not given, so the change in internal energy cannot be found and is not zero
+112438|a|1 and 2
+109787|ac|W-
+109818|ac|fabrication
+109822|ac|statement 2
+109873|ac|statement I only
+109883|ac|zero
+109896|ac|pair creation
+109908|ac|far-field diffraction
+109908|ac|far field diffraction
+109923|ac|5 x 10^4 m/s
+109972|ac|Principia
+109972|ac|Philosophiae Naturalis Principia Mathematica
+109972|ac|the Principia
+110150|ac|1/2 mv^2
+110150|ac|1/2 m v squared
+110172|ac|one quadrillionth
+110291|ac|peak
+110292|ac|one wavelength
+110304|ac|E. Rutherford
+110305|ac|cd
+110317|ac|index of refraction
+110317|ac|the index of refraction
+110342|ac|20% lower
+110345|ac|20 nJ
+110352|ac|electron lepton, proton baryon, photon boson, muon lepton
+110357|ac|the twin on earth will be older
+110358|ac|eastward
+110358|ac|east
+110381|ac|centroid, 2 to 1
+110392|ac|nuclear bomb
+110392|ac|atom bomb
+110400|ac|v and B
+110401|ac|electric power
+110401|ac|electricity generation
+110401|ac|electrical energy
+110587|ac|centre of mass
+110640|ac|the ability to do work is energy
+110641|ac|Doppler shift
+110653|ac|amp
+110653|ac|A
+110653|ac|amps
+110665|ac|shift toward blue
+110677|ac|Ampere's circuital law
+110677|ac|Ampere's circuital
+110687|ac|f-stop
+110728|ac|8x
+110728|ac|increases by a factor of 8
+110743|ac|62.5 microjoules
+110743|ac|62.5 uJ
+110758|ac|340 e0
+110768|ac|4800 kg*m^2
+110830|ac|very low temperature
+110830|ac|temperature at low values
+110854|ac|Johann Christian Doppler
+110854|ac|Christian Andreas Doppler
+110865|ac|10^-21 of a unit
+110897|ac|$0.06
+110897|ac|0.06 dollars
+110902|ac|Arthur Eddington
+110902|ac|Sir Arthur Eddington
+110970|ac|strong, electromagnetic, weak, gravity
+110988|ac|water vapor density
+111000|ac|zeroth law
+111296|ac|discovered nuclear fission
+111296|ac|co-discovered nuclear fission
+111298|ac|1e-15 m
+111315|ac|fission
+111315|ac|nuclear fission reaction
+111320|ac|equilibrium bond length
+111320|ac|bond distance
+111336|ac|PE
+111485|ac|1 N
+111486|ac|10^18 J
+111486|ac|1 x 10^18 joules
+111486|ac|1e18 J
+111504|ac|direct current
+111524|ac|electricity
+111524|ac|electric
+111559|ac|U-235
+111559|ac|U235
+111560|ac|solar updraft tower
+111560|ac|solar chimney
+111667|ac|six days
+111705|ac|0 m/s
+111714|ac|4.5
+111727|ac|-6 x 10^1 J
+111732|ac|9 V/m
+111732|ac|9 N/C
+111732|ac|9 volts per meter
+111733|ac|13/(4*pi*e0)
+111733|ac|13/4pi e0
+111741|ac|5 right and 8 left
+111741|ac|5 right, 8 left
+111741|ac|right 5, left 8
+111749|ac|Lorentz transform
+111759|ac|circuit III, circuit II, circuit I
+111777|ac|half a wavelength
+111792|ac|2 D
+111792|ac|2 dioptres
+111801|ac|bremsstrahlung radiation
+111801|ac|braking radiation
+111801|ac|Bremsstrahlung X-rays
+111802|ac|holographic imaging
+111806|ac|Fermilab
+111806|ac|Fermi National Accelerator Laboratory
+111806|ac|the Tevatron at Fermilab
+111813|ac|0 J/K
+111814|ac|24.9 J/(mol K)
+111814|ac|24.9 J/mol K
+111823|ac|Lyman transitions
+111827|ac|3 sqrt(2) seconds and 30 m/s
+111842|ac|quantum tunneling
+111842|ac|tunnelling
+111842|ac|quantum tunnelling
+111856|ac|Kelvin Planck statement
+111856|ac|Kelvin-Planck statement
+111860|ac|Stefan's law
+111864|ac|gravity, electromagnetism, strong force, weak force
+111864|ac|gravity, electromagnetic, strong, weak
+111966|ac|weak and gravity
+111977|ac|both 600 Hz
+111982|ac|gravity, weak, electromagnetic, strong
+111982|ac|gravitational, weak, electromagnetic, strong
+111988|ac|zero slope
+111988|ac|0 slope
+111992|ac|Max Karl Ernst Ludwig Planck
+112002|ac|holographic image
+112012|ac|1400 times m
+112012|ac|1400m newtons
+112046|ac|up and charm
+112046|ac|up quark and charm quark
+112046|ac|up, charm
+112070|ac|k_B
+112071|ac|12-6 potential
+112091|ac|Henry Moseley
+112091|ac|Henry Gwyn Jeffreys Moseley
+112104|ac|Segre nuclide chart
+112149|ac|80 minutes
+112225|ac|f (femto)
+112288|ac|inverse piezoelectric effect
+112288|ac|converse piezoelectric effect
+112288|ac|piezoelectricity
+112379|ac|27.7 miles per hour
+112408|ac|wave damping
+112424|ac|6x
+112424|ac|a factor of 6
+112427|ac|vapour
+112428|ac|4 times
+112428|ac|quadruples
+112428|ac|a factor of 4
+112431|ac|a factor of 6
+112443|ac|Gen II
+112443|ac|second generation
+112444|ac|LWR
+112446|ac|H. Yukawa
+111792|rj|2 meters
+112497|a|Huygens' principle
+112553|a|8,000 Joules
+112586|a|1
+112651|q|["A released from rest","A ball released from rest"]
+112659|q|["Order the following 4 leptons","Order the following 4 particles"]
+112717|q|["5,000 Joules","50,000 Joules"]
+112819|q|["more kinetic energy than iceboat A","more kinetic energy than iceboat B"]
+112854|a|Y
+112855|rm|x is used as time and as displacement; the maximum force kA = 60 N occurs at a displacement of 3 m, not 0 m
+113048|a|Z
+113118|a|2 only
+113223|a|none of them
+113670|rm|the options are not numbered and garbled; the high speed shaft and rotary shaft are also parts of a wind turbine so I and II cannot be the full answer
+112493|ac|5/(2pi^2)
+112493|ac|5/(2pi^2) m
+112504|ac|1/3
+112515|ac|Roentgen
+112515|ac|Rontgen
+112515|ac|Wilhelm Roentgen
+112533|ac|2 D
+112576|ac|10^4 h m/s
+112576|ac|10000h
+112585|ac|ice pail experiment
+112631|ac|photoelectric work function
+112696|ac|twice as far
+112696|ac|double
+112707|ac|1, 3, 4
+112707|ac|1 3 4
+112738|ac|-20 m, virtual
+112762|ac|-2pi
+112770|ac|8π²
+112770|ac|8pi^2 m/s^2
+112779|ac|C, B, A
+112807|ac|5 to 3
+112842|ac|Noether's first theorem
+112843|ac|energy, momentum, angular momentum
+112935|ac|constant pressure
+112999|ac|W minus
+112999|ac|W-
+113052|ac|uranium-238
+113052|ac|uranium 238
+113077|ac|Hideki Yukawa
+113081|ac|polarizing angle
+113274|ac|BJT
+113274|ac|bipolar transistor
+113276|ac|emitter, base, collector
+113286|ac|Glashow-Weinberg-Salam theory
+113286|ac|GWS theory
+113287|ac|W and Z bosons
+113287|ac|Z boson and W boson
+113306|ac|electric current
+113372|ac|it sinks
+113382|ac|inverse relationship
+113382|ac|inversely proportional
+113395|ac|1.2 x 10^4 J
+113401|ac|directly proportional
+113409|ac|1200
+113521|ac|AM
+113554|ac|-40
+113554|ac|negative 40
+113554|ac|-40 degrees
+113559|ac|9 V
+113559|ac|9
+113654|ac|10 ft
+113695|a|HENRI BECQUEREL
+114332|q|["done on gas","done by gas"]
+115000|q|["μ01c2","1/(μ0 c^2)"]
+114985|rm|choices X and Y are garbled together (stray text from Y inside X) so the choices cannot be read
+115078|rm|no single answer: a gasoline engine and the Otto cycle get different keys and the Carnot cycle is isothermal plus adiabatic
+115625|a|FRINGE SHIFT
+115698|q|["10[1][1]","10^11 Pa"]
+115725|a|BOHR MAGNETON
+113930|ac|newton meter squared per coulomb squared
+113931|ac|-2 m/s
+113931|ac|2 m/s downward
+113938|ac|E. O. Lawrence
+113944|ac|weak force
+113944|ac|weak interaction
+113957|ac|weak force
+113957|ac|weak interaction
+113958|ac|electromagnetic and weak
+113989|ac|Meissner-Ochsenfeld effect
+114028|ac|constructive
+114076|ac|Albert Einstein
+114118|ac|second postulate
+114118|ac|constancy of the speed of light
+114281|ac|interference fringes
+114330|ac|Stefan-Boltzmann law
+114330|ac|Stefan Boltzmann law
+114334|ac|Faraday's law of induction
+114337|ac|gamma rays
+114344|ac|Wilhelm Roentgen
+114344|ac|Rontgen
+114383|ac|charge
+114383|ac|electric charge
+114397|ac|dB
+114398|ac|5520 kg/m^3
+114403|ac|ROYGBIV
+114423|ac|N
+114435|ac|capital omega
+114455|ac|Higgs
+114455|ac|Higgs particle
+114475|ac|Pa
+114493|ac|Newton's laws
+114493|ac|laws of motion
+114495|ac|PE
+114511|ac|gravity
+114511|ac|gravitational force
+114514|ac|KE
+114514|ac|kinetic
+114515|ac|linear momentum
+114520|ac|moment
+114521|ac|terminal speed
+114522|ac|ramp
+114522|ac|incline
+114523|ac|input force
+114525|ac|class 1
+114526|ac|class 2
+114527|ac|class 3
+114529|ac|IMA
+114529|ac|ideal MA
+114530|ac|1:1
+114556|ac|milli
+114556|ac|milli-
+114648|ac|D
+114674|ac|equipartition of energy
+114694|ac|30/31
+114698|ac|far-field diffraction
+114713|ac|tone quality
+114716|ac|dyne and 1e-7 joules
+114765|ac|Tesla transformer
+114813|ac|1
+114836|ac|1/3
+114854|ac|hole
+114862|ac|equipartition of energy
+114907|ac|15/7
+114942|ac|Doppler shift
+114979|ac|300000 Pa
+114982|ac|Otto engine cycle
+115000|ac|epsilon0
+115000|ac|vacuum permittivity
+115000|ac|permittivity of vacuum
+115007|ac|series
+115080|ac|-10x
+115136|ac|Fourier transformation
+115136|ac|FT
+115139|ac|angular 5, linear -40
+115224|ac|0.000002 ohms
+115295|ac|9 times
+115316|ac|resistor symbol
+115328|ac|about 1800
+115332|ac|krypton-86
+115338|ac|Rydberg equation
+115498|ac|300,000,000 m/s
+115518|ac|Fahrenheit
+115539|ac|electron-type neutrino
+115573|ac|RC time constant
+115575|ac|achromat
+115575|ac|achromatic lens
+115577|ac|Bohr's complementarity principle
+115613|ac|electron, muon, tau
+115625|ac|shift in interference fringes
+115666|ac|proportional, elastic, breaking
+115720|ac|Steiner's theorem
+115720|ac|Huygens-Steiner theorem
+115721|ac|9/4
+115727|ac|neutrino flavor oscillation
+115778|ac|5000
+115778|ac|5 km/s
+115878|ac|Samuel Goudsmit
+115910|ac|equipartition of energy
+116218|a|Z
+116285|q|["process abd","process abc"]
+116455|a|1 AND 3
+116655|a|-2 m/s
+116347|rm|two choices fail to conserve mass number (Mo-103 + Sn-132 + 2 n gives 237, Xe-139 + Sr-85 + 2 n gives 226 against 236)
+116540|rm|the direction of the changing magnetic field is not given, so clockwise or counterclockwise cannot be determined
+117215|rm|the stated numbers give n^2 + 6n = 45 (90 V / 2 A = 45 ohms), which has no whole-number solution; 7 resistors would need 91 ohms
+116962|a|1 × 10^3
+115971|ac|Stirling cycle
+115971|ac|Stirling
+116034|ac|Stefan's law
+116259|ac|triboluminescent
+116270|ac|scintillation detector
+116283|ac|5 pi^2 N
+116283|ac|5pi^2
+116302|ac|3.6 x 10^4 J
+116443|ac|optical pump
+116454|ac|Wilson cloud chamber
+116465|ac|8-fold way
+116528|ac|20%, 8000 J, 50 kW
+116643|ac|mining, milling, conversion, enrichment, fuel fabrication
+116652|ac|Lorentz transform
+116655|ac|-2
+116655|ac|2 m/s in the negative x-direction
+116678|ac|40pi rad/s
+116690|ac|confinement
+116690|ac|quark confinement
+116703|ac|3 m/s
+116703|ac|3
+116716|ac|dichroic
+116749|ac|magnetic hysteresis
+116780|ac|20 m/s
+116780|ac|20
+116792|ac|Betz limit
+116795|ac|1.6 Nm
+116824|ac|uus
+116824|ac|two up and a strange
+116824|ac|u u s
+116848|ac|supersonic combustion ramjet
+116848|ac|supersonic combustion ramjet engine
+116850|ac|Moseley's relation
+116870|ac|-y
+116870|ac|-y axis
+116871|ac|8
+116890|ac|u and d
+116894|ac|reactor scram
+116923|ac|1.8 nF
+116945|ac|2 s
+116951|ac|neutral kaon
+116951|ac|K0
+116952|ac|20 N/C
+116952|ac|20 V/m
+116970|ac|1.4 kW/m^2
+116970|ac|1.4 kW m^-2
+116972|ac|near-field diffraction
+117015|ac|Reynolds
+117015|ac|RN
+117015|ac|Re
+117048|ac|0th law
+117054|ac|v
+117055|ac|h
+117077|ac|h
+117083|ac|the 30 gram object
+117083|ac|30 g
+117083|ac|the first one
+117095|ac|PE
+117124|ac|inverted population
+117205|ac|Stark splitting
+117217|ac|Gen IV
+97778|a|1 AND 3
+106660|q|["of e15 kg","of e^15 kg"]
+109505|q|["O N","0 N"]
+109505|q|["20 mls","20 m/s"]
+109505|q|["30.000 N","30,000 N"]
+109545|q|["10 mls","10 m/s"]
+109545|q|["10 m!s","10 m/s"]
+109545|q|["14 m!s","14 m/s"]
+109545|q|["20 m!s","20 m/s"]
+112962|q|["front-black reversal","front-back reversal"]
+115000|a|PERMITTIVITY OF FREE SPACE
+116285|q|["100 Pa","100 kPa"]
+116285|q|["150 Pa","150 kPa"]
+94995|rm|

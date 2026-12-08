@@ -59,7 +59,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | LOST 3 MS | 485 | 18 | ms |
 | MEHS Rounds | 759 |  | hs |
 | MHS Rounds | 823 |  | hs |
-| Mira Loma Question Database | 15,563 |  | hs |
+| Mira Loma Question Database | 15,539 |  | hs |
 | MIT 2020 | 596 |  | hs |
 | MIT 2021 | 596 |  | hs |
 | MIT 2022 | 647 |  | hs |
@@ -100,23 +100,23 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | SBST (Spring) | 610 |  | hs |
 | SCB 2025 | 476 | 1 | hs |
 | scibowl.com Submissions | 4,053 |  | hs |
-| ScibowlDB HW | 2,054 |  | hs |
+| ScibowlDB HW | 2,053 |  | hs |
 | Science Bowl Subject Sets 1991–93 | 3,287 |  | hs |
 | SMH 2025 | 507 | 11 | hs |
 | SMH 2026 | 618 | 17 | hs |
 | SSBT 2023 | 549 | 9 | hs |
 | Stanford 2025 | 642 |  | hs |
 | Stanford 2026 | 643 |  | hs |
-| Stuyvesant Question Bank | 2,145 |  | hs |
+| Stuyvesant Question Bank | 2,144 |  | hs |
 | Summer 2019 | 117 |  | hs |
 | Texas Sci Bowl 2025 | 648 |  | hs |
 | THUMB 2025 | 205 |  | hs |
 | TJSBT 2025 | 592 |  | hs |
 | Trio Online Math Bowl 2026 | 560 | 12 | hs |
-| Tycho Practice Rounds | 501 |  | hs |
+| Tycho Practice Rounds | 500 |  | hs |
 | University Prep | 49 |  | hs |
 | Walton Rounds | 768 |  | hs |
 | WISC 2021 | 370 | 5 | hs |
 | WSBT | 454 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (115)** | **107,440** | **601** | |
+| **Total (115)** | **107,413** | **601** | |

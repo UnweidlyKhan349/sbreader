@@ -85,5 +85,8 @@
 ]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/7576","q":[
 {"i":96401,"s":"phys","f":"SA","qt":"tossup","n":1608,"q":"A closed 2-liter container holds 3 moles of an ideal gas. If 200 Joules of heat is added, what is the change in internal energy of the system?","a":{"t":"200 JOULES"},"x":"Also asked in CSUB, where it is played (question 50259)"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/7684","q":[
+{"i":94995,"s":"phys","f":"SA","qt":"tossup","n":1805,"q":"Light, with a frequency f, is incident on a photoemissive metal. It is observed that electrons are emitted with both minimal and maximum kinetic energies. By name or number, identify all of the following four actions that can be done to increase the maximum kinetic energy of the emitted electrons. I. Increase the intensity of the incident light II. Increase the frequency of the incident light III. Decrease the frequency of the incident light IV. Decrease the work function by using a different metal","a":{"t":"II AND IV","ac":["2 AND 4"]},"x":"Also asked in Mira Loma Question Database, where it is played"}
 ]}
 ]

@@ -23,7 +23,7 @@ Flag a question ONLY when you are confident of one of these:
 
 1. **Wrong key**: the keyed answer is factually or mathematically wrong and you know the right one. For MC, the right answer must be one of the four choices.
 2. **No right answer**: MC where no choice is correct or more than one clearly is; SA with no single answer or not enough information.
-3. **Unusable**: text cut off or garbled so it cannot be answered, a reference to a figure/graph/list/"previous question" that is not there, or a key that does not answer the question asked.
+3. **Unusable**: text cut off or garbled so it cannot be answered, a reference to a figure/graph/list/"previous question" that is not there, or a key that does not answer the question asked. Also an SA question that asks for an explanation or a definition and is keyed with a sentence or a description a player could word many ways ("What is the magnitude of a star?" keyed "A measure of the star's brightness"; "Why …?"; "Describe …"); flag it `rm`. A definition with only one wording ("the study of arachnids") is fine.
 4. **Out of date**: the answer depended on when it was written and is no longer true ("how many moons are known", "the most recent …", Pluto as a planet).
 5. **Text error with one obvious repair** in the question or in the key: a lost exponent, a wrong word ("sulfur" where phosphorus is meant), a misspelled answer, a moderator note or explanation left inside the key ("CARBON (accept: C)", "4/5 Solution: draw a triangle"), an "ALSO ACCEPTED" entry that is actually a wrong answer.
 

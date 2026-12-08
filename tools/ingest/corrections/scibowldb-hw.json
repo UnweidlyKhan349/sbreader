@@ -4062,8 +4062,6 @@
 [
 {"i":94994,"m":0,"set":{"n":1804,"a.t":"Homestake experiment"},"sub":{"a":["t","l"]}}],
 [
-{"i":94995,"m":0,"set":{"n":1805,"q":"Light, with a frequency f, is incident on a photoemissive metal. It is observed that electrons are emitted with both minimal and maximum kinetic energies. By name or number, identify all of the following four actions that can be done to increase the maximum kinetic energy of the emitted electrons. I. Increase the intensity of the incident light II. Increase the frequency of the incident light III. Decrease the frequency of the incident light IV. Decrease the work function by using a different metal","a.ac":["2 AND 4"]}}],
-[
 {"i":94996,"m":0,"set":{"n":1806,"q":"Two parallel slits are 1.0 × 10^-3 meters apart. The light passing through them has a wavelength of 5.4 × 10^-7 meters. It falls on a viewing screen 2.0 meters away from the slits. Approximately what is the distance, in meters, between the central bright band and the first band next to it?","c.W":"1.1 × 10^-3","c.X":"2.1 × 10^-3","c.Y":"3.0 × 10^-3","c.Z":"3.6 × 10^-3","a.t":"1.1 × 10^-3"},"sub":{"a":["t","l"]}}],
 [
 {"i":94997,"m":0,"set":{"n":1807,"a.t":"10 RADIANS PER SECOND","a.ac":["10 S^-1","10"]}}],
