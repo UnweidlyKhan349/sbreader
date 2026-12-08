@@ -38,7 +38,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Earth and Space Scrimmage 2025 | 337 |  | hs |
 | ESBOT 1 | 558 |  | hs |
 | ESBOT 2 | 589 | 30 | hs |
-| Evan Zhong Study Sets | 156 |  | hs |
+| Evan Zhong Study Sets | 154 |  | hs |
 | Fall 2023 | 635 | 22 | hs |
 | FE!M 2025 | 595 | 5 | hs |
 | GWHS Rounds | 772 |  | hs |
@@ -59,7 +59,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | LOST 3 MS | 485 | 18 | ms |
 | MEHS Rounds | 759 |  | hs |
 | MHS Rounds | 823 |  | hs |
-| Mira Loma Question Database | 15,641 |  | hs |
+| Mira Loma Question Database | 15,624 |  | hs |
 | MIT 2020 | 596 |  | hs |
 | MIT 2021 | 596 |  | hs |
 | MIT 2022 | 647 |  | hs |
@@ -107,7 +107,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | SSBT 2023 | 549 | 9 | hs |
 | Stanford 2025 | 642 |  | hs |
 | Stanford 2026 | 643 |  | hs |
-| Stuyvesant Question Bank | 2,153 |  | hs |
+| Stuyvesant Question Bank | 2,150 |  | hs |
 | Summer 2019 | 117 |  | hs |
 | Texas Sci Bowl 2025 | 648 |  | hs |
 | THUMB 2025 | 205 |  | hs |
@@ -119,4 +119,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 370 | 5 | hs |
 | WSBT | 454 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (115)** | **107,547** | **601** | |
+| **Total (115)** | **107,525** | **601** | |

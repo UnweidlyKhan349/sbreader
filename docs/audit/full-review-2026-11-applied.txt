@@ -20827,3 +20827,1139 @@
 106502|q|["does not have any stereoisomers","does not have any enantiomers"]
 98484|rm|Asks for three structures and the key gives two; mosses and ferns have flagellated sperm
 98053|ac|SYSTEMIC LUPUS ERYTHEMATOSUS, FARMER'S LUNG, AND GLOMERULONEPHRITIS
+108183|q|["from each chromosome","from each centrosome"]
+108386|a|1 AMNION, 1 CHORION
+108528|q|["In DNA replication, joins","In DNA replication, what joins"]
+108952|a|1
+108952|ac|TRIACYLGLYCEROLS
+109103|rm|the Mono Lake arsenic-life claim was refuted and the paper retracted, so the question rests on a false premise
+108192|ac|replication of chromosome, movement of chromosome to ends of cell, formation of new cell wall, cleavage
+108194|ac|maturation promoting factor
+108194|ac|M-phase promoting factor
+108194|ac|mitosis promoting factor
+108197|ac|P680 plus
+108200|ac|PSI
+108201|ac|3-phosphoglyceric acid
+108201|ac|3PG
+108201|ac|PGA
+108204|ac|RuBP
+108204|ac|ribulose 1,5-bisphosphate
+108205|ac|oxaloacetic acid
+108205|ac|OAA
+108207|ac|separation in time
+108209|ac|hooke
+108210|ac|prokaryotes and eukaryotes
+108210|ac|prokaryote and eukaryote
+108213|ac|A, T, G, C
+108226|ac|HGP
+108227|ac|negative feedback loop
+108232|ac|passive transport
+108233|ac|binomial system
+108233|ac|binomial
+108238|ac|muscle and bone
+108242|ac|producers
+108242|ac|producer
+108244|ac|constitutional isomers
+108245|ac|punnet square
+108245|ac|punnett
+108246|ac|25%
+108250|ac|ursus, americanus
+108250|ac|genus ursus species americanus
+108359|ac|haematoma
+108361|ac|phyletic gradualism
+108362|ac|RT
+108386|ac|one amnion and one chorion
+108386|ac|1 amnion and 1 chorion
+108387|ac|microfilaments
+108387|ac|actin microfilaments
+108396|ac|peristome teeth
+108426|ac|medulla oblongata, pons
+108501|ac|siphonophora
+108501|ac|siphonophores
+108501|ac|siphonophore
+108541|ac|torpidity
+108569|ac|ostrich egg
+108569|ac|ostrich egg cell
+108569|ac|ostrich ovum
+108592|ac|eusocial
+108596|ac|neoplasia
+108636|ac|CF
+108664|ac|bacteria, archaea, eukarya
+108664|ac|bacteria, archaea, eukaryotes
+108679|ac|inner mitochondrial membrane
+108679|ac|cristae
+108685|ac|phosphodiester
+108685|ac|phosphodiester bond
+108685|ac|phosphoester bond
+108696|ac|parietal
+108696|ac|parietal cortex
+108708|ac|cell body
+108708|ac|perikaryon
+108724|ac|insecta
+108742|ac|geotropism
+108749|ac|thrombocytes
+108749|ac|thrombocyte
+108751|ac|leaf
+108751|ac|modified leaves
+108752|ac|D
+108753|ac|torpor
+108755|ac|REM
+108755|ac|rapid eye movement
+108759|ac|hair follicle
+108761|ac|auricle
+108762|ac|auditory tube
+108762|ac|pharyngotympanic tube
+108765|ac|decay
+108908|ac|calvin-benson cycle
+108908|ac|calvin benson cycle
+108931|ac|citric acid cycle
+108931|ac|TCA cycle
+108947|ac|integumentary
+108967|ac|transposable elements
+108967|ac|jumping genes
+108968|ac|oncogene; histone; mRNA, tRNA, rRNA
+108981|ac|cephalochordata and urochordata
+108981|ac|lancelets and tunicates
+109005|ac|golgi
+109005|ac|golgi body
+109005|ac|golgi complex
+108993|ac|cambrian explosion
+109030|ac|latent fingerprints
+109030|ac|latent
+109044|ac|agglutination
+109079|ac|colorblindness, duchenne muscular dystrophy, hemophilia
+109080|ac|EtBr
+109081|ac|rosette cellulose synthesizing complexes and phragmoplast
+109082|ac|chytrid fungus
+109098|ac|leakey family
+109100|ac|horseshoe bats
+109100|ac|horseshoe bat
+109109|ac|methicillin-resistant staphylococcus aureus
+109109|ac|methicillin resistant staph aureus
+109109|ac|methicillin-resistant s. aureus
+109117|ac|HAART
+109127|ac|oxyntic cells
+109130|ac|C
+109132|ac|naphthaleneacetic acid
+109132|ac|1-naphthaleneacetic acid
+109132|ac|naphthalene acetic acid
+109133|ac|Bt
+109133|ac|B. thuringiensis
+109134|ac|AMD
+109134|ac|age-related macular degeneration
+109136|ac|lactalbumin
+109138|ac|Hfr
+109138|ac|Hfr strain
+109142|ac|shiga-like toxin
+109142|ac|verotoxin
+109142|ac|stx
+109144|ac|piRNA
+109144|ac|piRNAs
+109144|ac|piwi rna
+109147|ac|tsetse
+109147|ac|glossina
+109150|ac|lysergic acid diethylamide
+109153|ac|ascorbic acid
+109153|ac|C
+109156|ac|immunoglobulin M
+109160|ac|end plate
+109167|ac|primordia
+109167|ac|primordium
+109171|ac|alu
+109171|ac|alu sequences
+109171|ac|alu repeats
+109175|ac|UCP1
+109175|ac|uncoupling protein 1
+109213|ac|canaliculi
+109218|ac|hypercortisolism
+109223|ac|HTH
+109223|ac|helix turn helix motif
+109235|ac|IL-1
+109235|ac|IL1
+109241|ac|glucosuria
+109302|ac|synaptonemal
+109303|ac|statement 2
+109315|ac|conidiophore hyphae
+109326|ac|solute and pressure
+109326|ac|osmotic potential and pressure potential
+109327|ac|cranberry simple, strawberry aggregate, pineapple multiple, apple accessory
+109543|a|AMYOTROPHIC LATERAL SCLEROSIS
+109602|a|ISOELECTRIC FOCUSING
+110015|a|TROPHOBLAST
+110408|a|ENDORPHINS
+110402|a|ANY 7 OF: OXYGEN, CARBON, HYDROGEN, NITROGEN, CALCIUM, PHOSPHORUS, POTASSIUM, SULFUR, SODIUM, CHLORINE
+110002|rm|serotonin regulates mood, sleep and gut movement, so more than one choice is correct and the key is arbitrary
+110235|rm|phages have both a lytic and a lysogenic cycle, so the question does not single out the lysogenic cycle
+109338|ac|microglial cells
+109338|ac|microglial cell
+109339|ac|spiral organ
+109339|ac|corti
+109363|ac|immediate hypersensitivity
+109415|ac|EPO
+109426|ac|ependymal cells
+109426|ac|ependymal layer
+109426|ac|ependymal
+109427|ac|astrocytes, microglia, oligodendrocytes, ependyma
+109438|ac|1, 2, 3
+109438|ac|all three
+109446|ac|annelids
+109446|ac|annelid
+109488|ac|A, T, G, C
+109500|ac|prokaryotic and eukaryotic
+109500|ac|eukaryotic and prokaryotic
+109503|ac|ethene
+109503|ac|C2H4
+109523|ac|uterine tube, infundibulum, fimbriae
+109541|ac|ICM
+109543|ac|ALS
+109543|ac|amyotrophic lateral sclerosis
+109589|ac|alditols
+109590|ac|ACC
+109590|ac|acetyl coenzyme A carboxylase
+109601|ac|ribosomal, messenger, transfer
+109602|ac|IEF
+109613|ac|cellular slime moulds
+109625|ac|autosomal recessive, x-linked recessive, autosomal dominant
+109626|ac|homeodomain motif
+109627|ac|protease inhibitors and AZT
+109628|ac|sialidase
+109628|ac|NA
+109638|ac|hesperidia
+109650|ac|Na+ = 15 mM, K+ = 150 mM, Cl- = 7 mM
+109650|ac|150 K, 15 Na, 7 Cl
+109662|ac|LH leydig cells, FSH sertoli cells
+109662|ac|leydig, sertoli
+109663|ac|A, M, G, E
+109674|ac|DNA transfection
+109676|ac|hymenoptera and isoptera
+109677|ac|jasmonate
+109677|ac|jasmonates
+109677|ac|JA
+109687|ac|chorionic villus sampling
+109687|ac|chorionic villi sampling
+109687|ac|chorionic villus biopsy
+109699|ac|acetylcholine, glutamic acid, 5-HT, nitric oxide
+109709|ac|acetone-butanol-ethanol fermentation
+109709|ac|acetone butanol ethanol fermentation
+109709|ac|ABE process
+109711|ac|ammonifying bacteria, nitrifying bacteria, denitrifying bacteria, nitrogen-fixing bacteria
+109711|ac|ammonifiers, nitrifiers, denitrifiers, nitrogen fixers
+109723|ac|nissl substance
+109723|ac|nissl granules
+109723|ac|chromatophilic substance
+109724|ac|arachnoid
+109724|ac|arachnoid layer
+109735|ac|1, 2, 3, 4
+109735|ac|1 2 3 4
+109735|ac|lampreys, carp, coelacanths, falcons
+109746|ac|prophase of meiosis I
+109758|ac|desert, open ocean, savannah, coral reefs
+109759|ac|chytridiomycota
+109772|ac|1 aldolase, 2 enolase, 3 phosphofructokinase
+109772|ac|aldolase, enolase, PFK
+109773|ac|45 CO2
+109784|ac|peptide, glycoprotein, amino acid derivative, steroid
+109785|ac|JH
+109797|ac|aneurism
+109809|ac|Ruffini endings
+109871|ac|middle ear
+109881|ac|K-selected
+109893|ac|Smac
+109893|ac|Smac/DIABLO
+109893|ac|DIABLO
+109894|ac|activated macrophages
+109936|ac|ishihara test
+109936|ac|ishihara plates
+109939|ac|tooth enamel
+109942|ac|olfaction
+109950|ac|central vacuole
+109951|ac|rhesus factor
+109951|ac|rhesus monkey
+109969|ac|amygdalae
+109973|ac|mesophyll cells
+109973|ac|mesophyll layer
+109974|ac|benign tumour
+109976|ac|chiasmata
+109985|ac|virchow
+109985|ac|rudolph virchow
+109987|ac|drift
+109987|ac|random genetic drift
+109990|ac|gaia theory
+109993|ac|thylakoid membrane
+109996|ac|pancreatic islets
+109996|ac|islets
+109997|ac|type 1 diabetes
+110000|ac|geotropism
+110001|ac|dark
+110001|ac|absence of light
+110001|ac|nighttime
+110003|ac|raises it
+110003|ac|increases blood pressure
+110003|ac|increase
+110007|ac|balloon angioplasty
+110011|ac|omega-3 fatty acids
+110011|ac|omega 3 fatty acids
+110013|ac|rennin
+110013|ac|chymosin
+110015|ac|trophectoderm
+110015|ac|trophoblasts
+110019|ac|peritoneal membrane
+110021|ac|eukaryota
+110021|ac|eukarya domain
+110025|ac|triacylglycerol
+110025|ac|triacylglycerols
+110027|ac|central canals
+110028|ac|carboxylate ion
+110032|ac|essential amino acid
+110033|ac|RNA pol
+110033|ac|RNAP
+110033|ac|DNA-dependent RNA polymerase
+110149|ac|darwin's finches
+110149|ac|galapagos finches
+110153|ac|sir alexander fleming
+110232|ac|bacterial cell wall
+110236|ac|pancreatic islets
+110236|ac|islets
+110239|ac|vitamin B2
+110239|ac|B2
+110240|ac|ATP synthetase
+110240|ac|F0F1 ATP synthase
+110241|ac|NADH + H+
+110243|ac|linear electron transport
+110243|ac|non-cyclic electron flow
+110243|ac|noncyclic electron flow
+110244|ac|body cells
+110245|ac|twenty-three
+110245|ac|twenty three
+110245|ac|23 chromosomes
+110247|ac|synthesis phase
+110247|ac|synthesis
+110253|ac|autosomal chromosomes
+110253|ac|non-sex chromosomes
+110255|ac|prophase of meiosis I
+110256|ac|F1
+110256|ac|first filial generation
+110259|ac|chromosomal nondisjunction
+110260|ac|chromosomal deletion
+110260|ac|deletion mutation
+110263|ac|DNA helicase
+110264|ac|DNA pol I
+110264|ac|pol I
+110265|ac|ligase
+110271|ac|peptidyl site
+110271|ac|peptidyl-tRNA site
+110275|ac|carboxyl and alcohol
+110275|ac|carboxylic acid and alcohol
+110277|ac|phosphodiester bond
+110277|ac|phosphodiester
+110280|ac|cell body
+110280|ac|perikaryon
+110280|ac|cell soma
+110298|ac|red-green color blindness
+110298|ac|red green colorblindness
+110303|ac|watson and crick
+110303|ac|crick and watson
+110309|ac|carolus linnaeus
+110309|ac|carl linne
+110364|ac|2 for A-T, 3 for G-C
+110365|ac|guanine-cytosine pairings
+110378|ac|inner mitochondrial membrane
+110378|ac|mitochondrial cristae
+110386|ac|calvin benson cycle
+110386|ac|calvin-benson cycle
+110396|ac|hydrophilic head, hydrophobic tail
+110396|ac|polar head and nonpolar tail
+110396|ac|polar head, nonpolar tails
+110397|ac|Na+ out, K+ in
+110397|ac|keep sodium out and potassium in
+110406|ac|nitrogen-14
+110406|ac|N-14
+110407|ac|van der waals forces
+110407|ac|london dispersion forces
+110407|ac|van der waals
+110409|ac|six
+110412|ac|about 10 percent
+110413|ac|sulfur dioxide and nitrogen oxides
+110414|ac|37 degrees
+110415|ac|evaporation
+110415|ac|evaporation of sweat
+110416|ac|pH 2
+110416|ac|about 2
+110417|ac|hydration sphere
+110418|ac|pH 3
+110419|ac|close to neutral
+110419|ac|neutral pH
+110419|ac|around 7
+110420|ac|buffer reactions
+110420|ac|buffer
+110421|ac|pH 5.6
+110422|ac|urea
+110422|ac|carbamide
+110423|ac|constitutional isomers
+110423|ac|constitutional isomer
+110424|ac|cis-trans isomers
+110424|ac|cis trans isomers
+110425|ac|optical isomers
+110425|ac|mirror image isomers
+110426|ac|alkanal
+110427|ac|propanone
+110427|ac|dimethyl ketone
+110427|ac|CH3COCH3
+110428|ac|thiol
+110431|ac|dehydration synthesis
+110431|ac|condensation reaction
+110433|ac|40 to 50
+110433|ac|40-50
+110434|ac|table sugar
+110437|ac|amyloplasts
+110440|ac|beta glucose
+110440|ac|d-glucose
+110442|ac|hydrophobicity
+110442|ac|insoluble in water
+110444|ac|unsaturated fat
+110444|ac|unsaturated fats
+110445|ac|storing energy
+110445|ac|long-term energy storage
+110448|ac|first
+110448|ac|first rank
+110448|ac|primary
+110449|ac|polypeptide chain
+110449|ac|polypeptide chains
+110450|ac|amine and carboxylic acid
+110450|ac|amino group and carboxyl group
+110451|ac|hydrogen
+110451|ac|a hydrogen atom
+110453|ac|chaperones
+110453|ac|chaperone proteins
+110453|ac|molecular chaperones
+110454|ac|DNA and RNA
+110454|ac|RNA and DNA
+110456|ac|nucleotide monomers
+110458|ac|3' TCCAGGC 5'
+110460|ac|endergonic reaction
+110462|ac|phospholipids and proteins
+110462|ac|proteins and phospholipids
+110463|ac|amphipathic
+110463|ac|amphiphilic
+110465|ac|gorter and grendel
+110465|ac|evert gorter and francois grendel
+110465|ac|grendel and gorter
+110466|ac|singer and nicolson
+110466|ac|singer and nicholson
+110466|ac|seymour singer and garth nicolson
+110468|ac|isosmotic
+110468|ac|isotonic solution
+110469|ac|hypotonic solution
+110469|ac|hypoosmotic
+110470|ac|electrogenic pump
+110470|ac|electrogenic protein
+110470|ac|electrogenic pumps
+110471|ac|H+ pump
+110471|ac|proton pump ATPase
+110471|ac|H+ ATPase
+110472|ac|-222 kJ/mol
+110473|ac|cytoplasm
+109601|rj|mRNA, rRNA, tRNA
+109601|rj|tRNA, mRNA, rRNA
+109662|rj|LH - Sertoli, FSH - Leydig
+109663|rj|IgA, IgG, IgM, IgE
+109711|rj|nitrifying, ammonifying, denitrifying, nitrogen fixing
+109772|rj|phosphofructokinase, aldolase, enolase
+109772|rj|aldolase, phosphofructokinase, enolase
+109784|rj|peptide, glycoprotein, steroid, amino acid
+110364|rj|3, 2
+110557|rm|Both W (photoperiod is set by night length) and Y (florigen is now identified as the FT protein) are arguably false, so no single false statement
+110564|q|["G [protein-coupled","G protein-coupled"]
+110721|q|["vascular cambrium","vascular cambium"]
+110836|rm|Sternocleidomastoid originates on the sternum and clavicle and inserts on the mastoid process, not the clavicle and mandible, so the question is wrong
+110887|a|PRIMARY XYLEM, SECONDARY PHLOEM, CORK CAMBIUM, PERIDERM
+110898|a|ABSCISIC ACID
+111003|q|["popular expected","population expected"]
+111013|a|STUDY OF LIFE
+111027|rm|Standard count is 11 organ systems; "5" depends on an unstated list and the key holds an explanation
+111033|a|4
+111035|a|DENSER PHOTORECEPTORS IN RETINA
+111040|a|LIQUID NITROGEN TEMPERATURE
+111042|a|ANTONIE VAN LEEUWENHOEK
+111072|q|["periotoneum","peritoneum"]
+111094|a|NISSL BODIES
+111102|a|GASTROINTESTINAL TRACT
+110474|ac|ox phos
+110477|ac|phosphoenolpyruvic acid
+110478|ac|fructose-bisphosphate aldolase
+110479|ac|triose phosphate isomerase
+110479|ac|TPI
+110481|ac|oxaloacetic acid
+110481|ac|OAA
+110483|ac|2-PGA
+110483|ac|2PG
+110488|ac|thylakoid membrane
+110490|ac|400-500 nm
+110490|ac|400 to 500
+110491|ac|Theodor Engelmann
+110494|ac|RuBP
+110494|ac|ribulose bisphosphate
+110494|ac|ribulose-1,5-bisphosphate
+110495|ac|G3P
+110495|ac|glyceraldehyde 3-phosphate
+110495|ac|PGAL
+110498|ac|C3
+110527|ac|actin filaments, microtubules, intermediate filaments
+110539|ac|plasmodesma
+110552|ac|intrasexual, intersexual, intersexual, intrasexual
+110567|ac|imprinting
+110637|ac|selective breeding
+110649|ac|evolution
+110675|ac|allopolyploid
+110685|ac|membrane blebbing
+110691|ac|haplodiploidy
+110691|ac|haplodiploid
+110798|ac|0.49
+111066|ac|metaphase plane
+111066|ac|equatorial plane
+111076|ac|hydroxyapatite
+111084|ac|lambdoidal suture
+111094|ac|nissl substance
+111098|ac|cranial nerve VIII
+111098|ac|eighth cranial nerve
+111102|ac|GI tract
+111102|ac|digestive tract
+111106|ac|left lymphatic duct
+111121|ac|organelles
+111136|ac|Miller
+111141|ac|levodopa
+111150|ac|methanoic acid
+111163|rm|Fatty acids are lipids, so all four choices are lipids and none is correct
+111275|a|PEPTIDYL-TRNA
+111840|q|["posophyll","mesophyll"]
+111156|ac|simple sugars
+111161|ac|glycosidic bond
+111164|ac|ester bond
+111168|ac|chaperonins
+111172|ac|adenosine triphosphate
+111192|ac|amphiphilic
+111194|ac|cyclosis
+111198|ac|passive
+111202|ac|H+ pump
+111202|ac|proton pump (H+ ATPase)
+111207|ac|catabolism
+111209|ac|glycolysis, citric acid cycle, and oxidative phosphorylation
+111210|ac|glycolysis and citric acid cycle
+111229|ac|homologs
+111253|ac|sex-determining region Y
+111262|ac|ori
+111265|ac|homogentisic acid
+111270|ac|post-transcriptional modification
+111275|ac|peptidyl
+111280|ac|polysomes
+111290|ac|virulent phages
+111541|ac|light to chemical
+111541|ac|light energy to chemical energy
+111579|ac|1, 2, 4
+111579|ac|I, II, IV
+111590|ac|5'-ACCUAUGCC-3'
+111756|ac|allopolyploidy
+111808|ac|hepatic portal vein
+112536|q|["following five organisms","following four organisms"]
+113706|rm|Cod liver oil is rich in both vitamin A and vitamin D, and the question is phrased backwards, so no single vitamin answers it.
+113741|q|["Trismony 21, or trismony G","Trisomy 21, or trisomy G"]
+113742|q|["trismony 21","trisomy 21"]
+113760|q|["Hooke's Law","Robert Hooke"]
+113767|a|DUODENUM, JEJUNUM, AND ILEUM
+113778|rm|Statements 1 and 4 give protostome features to deuterostomes (spiral/determinate cleavage, blastopore forming the anus), so the key 1, 3, 4 cannot be a true list of differences.
+112386|ac|transduction, transformation, conjugation
+112400|ac|TCA cycle
+112400|ac|tricarboxylic acid cycle
+112404|ac|silver
+112404|ac|silvery white
+112404|ac|silver white
+112540|ac|ribulose bisphosphate carboxylase
+112540|ac|RuBP carboxylase
+112551|ac|g0
+112551|ac|g naught
+112563|ac|exit site
+112647|ac|wild type phenotype
+112692|ac|RT
+112746|ac|g1
+112746|ac|g1 restriction point
+112769|ac|A1 B3 C2
+112769|ac|A-1, B-3, C-2
+112804|ac|murein
+112865|ac|3 4 2 1
+112875|ac|ectomycorrhiza
+112875|ac|ectomycorrhizal
+112887|ac|violet
+112899|ac|d
+112937|ac|aqueous humour
+112949|ac|pantothenic acid
+112949|ac|b5
+112949|ac|vitamin b-5
+112985|ac|stamens and carpels
+112986|ac|CCD
+113079|ac|exit site
+113127|ac|1 reducing, 2 oxidizing, 3 reducing
+113139|ac|graft
+113150|ac|primary response
+113152|ac|ampulla of lorenzini
+113213|ac|heart muscle
+113225|ac|1A 2C 3B
+113266|ac|hepatophyta
+113302|ac|CAMs
+113312|ac|p53
+113312|ac|tp53
+113312|ac|tumor protein p53
+113313|ac|apc, polyp, ras, adenoma, p53
+113317|ac|pancreatic islets
+113322|ac|DNA primase
+113330|ac|glyoxysome
+113330|ac|glyoxysomes
+113334|ac|cooperative binding
+113335|ac|2-phosphoenolpyruvate
+113338|ac|ribulose bisphosphate carboxylase
+113340|ac|chiasma
+113357|ac|av
+113630|ac|neuroglia
+113634|ac|saturated fatty acid
+113643|ac|HGT
+113643|ac|lateral gene transfer
+113693|ac|genus quercus
+113724|ac|spider silk
+113724|ac|silk protein
+113728|ac|central vacuole
+113740|ac|fertilized egg
+113744|ac|AL amyloidosis
+113753|ac|human microbiota
+113753|ac|normal flora
+113759|ac|schleiden and schwann
+113767|ac|duodenum, jejunum, ileum
+113767|ac|duodenum jejunum ileum
+113768|ac|caecum, colon, and rectum
+113770|ac|ORT
+113632|rj|oxygen, hydrogen, carbon
+113794|a|PANTOTHENIC ACID (B5)
+114050|rm|Key "life processes" does not name the systems the question asks about (organ systems); the question is too vague to answer.
+114278|a|3
+114379|rm|Scanning tunneling microscope is not an electron microscope, so the three-item key is wrong and no fixed third variant is given.
+114558|a|STAPHYLOCOCCI
+114801|rm|Statement I is false (both groups are medusa-dominant) and II is a true difference (cubozoans have complex eyes), so the key I and IV is wrong and the question is unreliable.
+115171|rm|Cortisol and ecdysone (ecdysin) are both steroids with no nitrogen, so two choices fit.
+115187|rm|No general rule gives D-form for crossing the blood-brain barrier; the standard example is L-DOPA, an L isomer.
+115194|rm|The connectivity of the molecule is not given, so the number of single bonds cannot be determined.
+115308|a|PROTOZOA AND METAZOA
+113785|ac|GnRH
+113793|ac|zygomycota
+113794|ac|vitamin b5
+113794|ac|b5
+113801|ac|alginate
+113801|ac|alginic acid
+113800|ac|edwin southern
+113950|ac|water channels
+114024|ac|succession
+114065|ac|lactate
+114081|ac|cranial nerve x
+114083|ac|noradrenaline
+114095|ac|methyl alcohol
+114095|ac|wood alcohol
+114254|ac|actin filaments, intermediate filaments, microtubules
+114258|ac|plasmodesma
+114265|ac|dehydration reaction
+114265|ac|condensation reaction
+114290|ac|adenylate cyclase
+114298|ac|ethanal
+114350|ac|ockham's razor
+114350|ac|law of parsimony
+114454|ac|gibberellic acid
+114461|ac|plant science
+114461|ac|plant biology
+114557|ac|fleming and florey
+114557|ac|fleming and chain
+114557|ac|florey and chain
+114656|ac|chimera
+114712|ac|right hemidiaphragm
+114752|ac|gram staining
+114764|ac|ox phos
+114809|ac|gastropod torsion
+114866|ac|crassulacean acid metabolism
+114874|ac|animal kingdom
+114875|ac|amphibia
+114880|ac|life
+114880|ac|living things
+114882|ac|nucleoid region
+114891|ac|palaeontology
+114899|ac|fragmentation, ligation, transfection, screening
+114921|ac|archaeoglobus fulgidus, e coli, humans, lily
+114951|ac|neuroglia
+114969|ac|prokaryotic cells
+114995|ac|POMC
+115151|ac|thalassaemia
+115158|ac|archaea, bacteria, eukaryotes
+115163|ac|galapagos finches
+115175|ac|opioid receptors
+115177|ac|carboxylic acid group
+115177|ac|COOH
+115178|ac|capillarity
+115181|ac|hydrogen carbonate
+115189|ac|NH2
+115202|ac|ester bond
+115208|ac|resolving power
+115210|ac|TEM
+115210|ac|transmission electron microscope
+115212|ac|actin filaments, intermediate filaments, microtubules
+115214|ac|alpha-tubulin and beta-tubulin
+115214|ac|alpha and beta
+115218|ac|nine plus two
+115220|ac|nine plus zero
+115229|ac|giemsa bands
+115271|ac|novel h1n1
+115271|ac|2009 h1n1
+115308|ac|protozoa and helminths
+115310|ac|matthew meselson
+115310|ac|franklin stahl
+115340|ac|sliding filament theory
+115340|ac|sliding filament model
+115494|a|HTT
+115494|ac|HUNTINGTIN
+115494|ac|HUNTINGTIN GENE
+115507|rmac|208
+115965|rm|Renin acts on angiotensinogen to make angiotensin I; angiotensinogen is not a choice and angiotensin I is the product
+115760|q|["rise stems","rice stems"]
+115354|ac|superior vena cava and inferior vena cava
+115354|ac|SVC and IVC
+115356|ac|lymph system
+115367|ac|vertebral canal
+115367|ac|spinal canal
+115367|ac|vertebral cavity
+115375|ac|serum albumin
+115383|ac|M. tuberculosis
+115383|ac|m tuberculosis
+115388|ac|arteries of the brain
+115390|ac|blood pressure
+115468|ac|chordate
+115493|ac|mother
+115493|ac|your mom
+115513|ac|chromosome 21
+115513|ac|trisomy 21
+115543|ac|radiolaria
+115581|ac|wobble pairing
+115581|ac|wobble hypothesis
+115583|ac|HGT
+115583|ac|lateral gene transfer
+115583|ac|horizontal transfer
+115586|ac|pharyngeal clefts
+115586|ac|pharyngeal gill slits
+115608|ac|thiomersal
+115634|ac|neutral theory of molecular evolution
+115634|ac|neutral evolution
+115674|ac|cyclic photophosphorylation
+115674|ac|cyclic electron transport
+115680|ac|toll-like receptor
+115712|ac|effector and memory cells
+115743|ac|green fluorescent protein
+115757|ac|thermus aquaticus polymerase
+115760|ac|gibberellic acid
+115852|ac|mycorrhiza
+115852|ac|mycorrhizal associations
+115940|ac|MHC II
+116013|ac|primitive gut
+116044|ac|sleeping sickness
+116044|ac|african trypanosomiasis
+116044|ac|human african trypanosomiasis
+116052|ac|bipolar neurons
+116060|ac|geotropism
+116060|ac|positive gravitropism
+116070|ac|haem
+116070|ac|heme group
+116072|ac|ribulose bisphosphate carboxylase oxygenase
+116074|ac|calcium
+116074|ac|calcium ion
+116077|ac|low density lipoprotein
+116077|ac|low-density lipoprotein
+116081|ac|gamma-aminobutyric acid
+116081|ac|gamma aminobutyric acid
+116082|ac|producers
+116082|ac|primary producers
+116191|ac|origin of species
+116191|ac|the origin of species
+116191|ac|On the Origin of Species by Means of Natural Selection
+116210|ac|messenger RNA
+116226|ac|ATP synthetase
+116226|ac|complex V
+116227|ac|parrotfish
+116227|ac|wrasse
+116227|ac|anemonefish
+116230|ac|monotremata
+116265|ac|osteichthyes
+116275|ac|instrumental conditioning
+116275|ac|operant learning
+116290|ac|camp
+116290|ac|cyclic adenosine monophosphate
+116348|ac|26S proteasome
+116405|ac|statement 1
+116424|ac|choroid layer
+116463|ac|c3
+116476|ac|statement 4
+116500|ac|statement 2
+116508|ac|proximal tubule, descending limb of the loop of Henle, ascending limb of the loop of Henle, distal tubule, collecting duct
+116519|ac|phosphodiester linkage
+116520|ac|statement 3
+116543|ac|denaturation, annealing, extension
+116563|ac|fick's first law
+116599|ac|murein
+116599|ac|peptidoglycan layer
+116616|ac|1c, 2a, 3b
+116628|ac|leptotene, zygotene, pachytene, diplotene, diakinesis
+116650|ac|steroid, peptide, steroid, peptide
+116658|ac|NAD
+116658|ac|nicotinamide adenine dinucleotide
+116658|ac|NAD plus
+116682|ac|immunoglobulin M
+116682|ac|IgM antibody
+116694|ac|mitochondrial matrix
+116709|ac|tandem duplication
+116731|ac|PFK
+116731|ac|PFK-1
+116731|ac|phosphofructokinase-1
+116790|ac|oligodendroglia
+116791|ac|sodium and potassium
+116791|ac|Na+ in and K+ out
+116817|ac|provascular tissue
+117110|rm|Garbled question ("scientific name was mucus") with no clear single answer; phlegm is not a scientific name
+117360|a|THEY EITHER DONATE OR TAKE HYDROGEN IONS
+117353|rm|Choice W (evaporative cooling happens even at very low temperatures) is also true, so more than one choice is correct
+117384|rm|Cell membrane exterior (hydrophilic phosphate heads) and cotton (cellulose) are both hydrophilic
+117432|a|SULFURIC ACID AND NITRIC ACID
+97549|a|1) BESSEMER = STEEL, 2) OSTWALD = NITRIC ACID, 3) MOND = NICKEL
+97790|a|3, 1, 2
+97853|a|1 AND 2
+97952|q|["alkyl or aryl hydride","alkyl or aryl halide"]
+98820|rm|Many metals give grayish-white compounds; no single answer
+98832|a|ANY 2 OF: BORON, SILICON, GERMANIUM, ARSENIC, ANTIMONY, TELLURIUM, POLONIUM
+116854|ac|ampullae
+116864|ac|icosahedral
+116864|ac|icosahedral symmetry
+116918|ac|IL-1
+116918|ac|IL1
+116955|ac|submaxillary glands
+116978|ac|cellulose nitrate
+116978|ac|nitrocellulose membrane
+117017|ac|IFN
+117017|ac|IFNs
+117066|ac|gregor mendel
+117102|ac|i, iii, ii, iv
+117102|ac|1, 3, 2, 4
+117113|ac|rod cells and cone cells
+117145|ac|sex chromatin
+117180|ac|statement 1
+117207|ac|SNPs
+117227|ac|ganglion cells, bipolar cells, rods and cones
+117256|ac|suspensor cells
+117257|ac|caecum
+117259|ac|preinitiation complex
+117360|ac|donate or accept hydrogen ions
+117360|ac|accept or donate hydrogen ions
+117363|ac|sphere of water molecules around an ion
+117364|ac|180 da
+117364|ac|180 amu
+117376|ac|molar concentration
+117394|ac|colloidal suspension
+117402|ac|colloidal suspension
+117405|ac|hydration sphere
+117411|ac|1000
+117411|ac|1000 times
+117411|ac|10^3
+117416|ac|buffer solution
+117416|ac|buffering agents
+117422|ac|1 and 2
+117422|ac|1, 2
+117422|ac|1,2
+117430|ac|342 da
+117430|ac|342 amu
+117435|ac|1 and 3
+117435|ac|1, 3
+117435|ac|1,3
+117443|ac|colloidal suspension
+97544|ac|glycerin
+97544|ac|glycerine
+97544|ac|1,2,3-propanetriol
+97561|ac|mode, mean, rms
+97568|ac|hydrogen gas
+97595|ac|claisen ester condensation
+97623|ac|azide group
+97623|ac|azido
+97624|ac|increasing the blood pH
+97658|ac|1, 2, 3
+97658|ac|1,2,3
+97672|ac|seesaw and sp3d
+97672|ac|see saw and sp3d
+97672|ac|see-saw and sp^3d
+97673|ac|statement 2
+97676|ac|E1 mechanism
+97676|ac|E1 elimination
+97677|ac|hydroxide, fluoride, chloride, iodide
+97681|ac|trigonal bipyramidal and linear
+97681|ac|trigonal bipyramidal, linear
+97716|ac|frasch method
+97721|ac|statement 1
+97730|ac|aldol addition
+97748|ac|carboxyl group
+97748|ac|COOH
+97761|ac|body-centred cubic
+97791|ac|SN2 mechanism
+97791|ac|bimolecular nucleophilic substitution
+97791|ac|sn2 reaction
+97807|ac|hexane, ethyl acetate, dimethyl sulfoxide
+97816|ac|statement 2
+97902|ac|b2-, b2, b2+
+97903|ac|Raman scattering
+97907|ac|cyclopropenyl cation
+97949|ac|fischer-tropsch synthesis
+97949|ac|FT process
+97951|ac|ketone
+97956|ac|methyl, isopropyl, tert-butyl
+97978|ac|dsp3 and t-shaped
+97978|ac|sp3d and t-shaped
+98002|ac|methane, methylamine, formaldehyde
+98006|ac|isopropyl chloride, isopropyl triflate, t-butyl triflate
+98818|ac|ethyl acetate and water
+98818|ac|ethyl acetate, water
+98824|ac|hcn
+98824|ac|hydrogen cyanide
+98826|ac|hund's rule
+98826|ac|hunds rule
+98826|ac|hund's rule of maximum multiplicity
+98827|ac|calcium ion
+98828|ac|dmitri mendeleyev
+98828|ac|dmitri ivanovich mendeleev
+98831|ac|12
+98831|ac|group 12 elements
+98831|ac|zinc group
+98833|ac|group 1
+98833|ac|group 1a
+98833|ac|group ia
+98834|ac|pnicogens
+98834|ac|nitrogen group
+97841|rj|1, 3, 2
+98930|q|["1. Flourine","1. Fluorine"]
+98931|a|FLUORINE
+98999|a|FLUORINE
+99050|q|["CuO+H2SO4 CuSO4→H2O","CuO + H2SO4 → CuSO4 + H2O"]
+99068|q|["amalga?","amalgams?"]
+99069|q|["and n to prepare","and want to prepare"]
+99111|q|["for the reaction ΔHf(NH3(g))","for the reaction NH3(g) + HCl(g) -> NH4Cl(s). ΔHf(NH3(g))"]
+99135|rm|diffusion is faster through an amorphous solid than through a crystal
+99138|a|1.0 × 10^-8
+98863|a|Z
+98836|ac|none
+98836|ac|unitless
+98836|ac|dimensionless
+98840|ac|alkali
+98840|ac|group 1
+98842|ac|chloride, bromide, iodide
+98842|ac|chloride bromide iodide
+98849|ac|3 and 2
+98849|ac|3, 2
+98865|ac|6.2 h
+98878|ac|dispersion forces
+98878|ac|ldf
+98883|ac|water and barium sulfate
+98884|ac|per second
+98892|ac|trigonal pyramid
+98900|ac|trigonal pyramid
+98904|ac|nad
+98904|ac|nicotinamide adenine dinucleotide
+98913|ac|o, f, n
+98925|ac|hydrogen bond
+98925|ac|hydrogen bonds
+98925|ac|h-bonding
+98927|ac|alkaline earth
+98927|ac|group 2
+98927|ac|alkaline earths
+98929|ac|sulfur dioxide and oxygen difluoride
+98930|ac|br, cl, f
+98931|ac|f
+98947|ac|zaitsev's rule
+98947|ac|zaitsev rule
+98947|ac|zaitsev
+98953|ac|magnesium ion
+98958|ac|hcl
+98962|ac|ammonia and methane
+98962|ac|hydrogen and methane
+98963|ac|cooh and nh2
+98964|ac|glycerin
+98964|ac|glycerine
+98972|ac|lattice enthalpy
+98982|ac|centrifugation
+98988|ac|2, 3, 1, 4
+98988|ac|hcl hbr hi hf
+98995|ac|hydrochloric acid
+98997|ac|9 and 2
+98997|ac|9, 2
+98998|ac|sphere shaped
+98999|ac|f
+99000|ac|h, n, o, f, cl, br, i
+99014|ac|chair conformation
+99017|ac|ag+ + cl- = agcl(s)
+99017|ac|ag+(aq) + cl-(aq) -> agcl(s)
+99018|ac|bacro4 and ni(oh)2
+99025|ac|2so2 + o2 <-> 2so3
+99025|ac|2so2 + o2 = 2so3
+99026|ac|high specific heat capacity
+99026|ac|high heat capacity
+99028|ac|sulphate
+99031|ac|calcium phosphate
+99045|ac|delta g
+99045|ac|gibbs energy
+99045|ac|gibbs free energy change
+99047|ac|oxygen family
+99056|ac|nitrogen
+99059|ac|1
+99059|ac|plus 1
+99074|ac|ph 7
+99075|ac|lioh, sr(oh)2, csoh, ba(oh)2
+99078|ac|goes down
+99078|ac|it decreases
+99079|ac|h, o, f, cl, n
+99082|ac|3p orbital
+99082|ac|3p4
+99084|ac|pent-2-yne
+99090|ac|electron beam
+99106|ac|sulfurous acid and sulfuric acid
+99106|ac|sulfurous, sulfuric
+99115|ac|at no temperature
+99115|ac|not at any temperature
+99117|ac|colloidal mixtures
+99126|ac|4x
+99128|ac|6 yr
+99128|ac|6 yrs
+99130|ac|decrease
+99130|ac|shrinks
+99130|ac|gets smaller
+99138|ac|0.00000001
+99145|ac|at the anode
+99158|ac|2 and 2
+99158|ac|2, 2
+98955|rj|good, poor
+99196|rm|chloric acid HClO3 is a strong acid (pKa about -1), so every choice is strong and none is correct
+99257|a|H2SO4
+100481|q|["51.2 pounds","78.7 pounds"]
+100553|a|Hg3(BO3)2
+101260|q|["Questions 1. CHEM SA ",""]
+99160|ac|0.25 m
+99160|ac|0.25 molal
+99164|ac|0.25
+99164|ac|0.25 moles
+99169|ac|colloidal suspension
+99169|ac|colloidal dispersion
+99183|ac|transition elements
+99187|ac|727 c
+99187|ac|727 degrees
+99192|ac|atomic weight
+99194|ac|trigonal pyramid
+99195|ac|1, 2, 13-18
+99199|ac|grey tin
+99199|ac|alpha tin
+99200|ac|piezoelectric effect
+99200|ac|piezoelectricity
+99202|ac|bright green
+99213|ac|ni-62
+99213|ac|62ni
+99240|ac|p and v
+99241|ac|polyprotic
+99246|ac|n-butane
+99260|ac|antoine laurent lavoisier
+99269|ac|hydrogen bonding
+99269|ac|h-bonds
+99272|ac|sp for carbon, sp2 for oxygen
+99579|ac|hydrogen sulphide
+100492|ac|p-type, holes
+100492|ac|p type layer, positive holes
+100498|ac|potassium alum
+100498|ac|potash alum
+100535|ac|dmitri mendeleyev
+100535|ac|mendeleyev
+100536|ac|antoine-laurent de lavoisier
+100538|ac|oh-
+100538|ac|hydroxide
+100538|ac|oh^-
+100540|ac|h+
+100540|ac|hydronium ions
+100555|ac|gaseous
+100555|ac|gaseous phase
+100558|ac|negative catalyst
+100764|ac|440.33 f
+100765|ac|34 p, 45 n, 35 e
+100768|ac|109.5 degrees
+100770|ac|fe(cn)6 3- hexacyanoferrate(iii)
+100773|ac|brownian motion
+100776|ac|h, o, n, cl, f, br, i, s, p
+100779|ac|4 c, 1000 ml
+100779|ac|4 degrees, 1000 ml
+100782|ac|fe 3+, c 2+, n 3-
+100782|ac|iron +3, carbon +2, nitrogen -3
+100788|ac|12 cal/g c
+100796|ac|tetrahedron
+100797|ac|carbon-carbon triple bond
+100798|ac|ch4, c2h6, c3h8, c4h10
+100800|ac|n2 + 3h2 -> 2nh3
+100800|ac|n2 + 3h2 = 2nh3
+100800|ac|n2 + 3h2 <-> 2nh3
+100802|ac|[h+] = 1e-3 m, [oh-] = 1e-11 m
+100802|ac|1 x 10^-3 and 1 x 10^-11
+100809|ac|na2b4o7.10h2o
+100810|ac|disodium tetraborate decahydrate
+100811|ac|international union of pure and applied chemistry
+100876|ac|change in entropy
+100881|ac|hydration sphere
+100882|ac|dehydration synthesis
+100917|ac|[ar] 3d5 4s1
+100917|ac|[ar]3d^5 4s^1
+100934|ac|wood charcoal
+100951|ac|van't hoff
+100951|ac|vant hoff
+100951|ac|jacobus henricus van't hoff
+100975|ac|traite elementaire de chimie
+100975|ac|elements of chemistry
+100991|ac|uranium-234
+100991|ac|u-234
+101037|ac|antoine henri becquerel
+101048|ac|lithium-6
+101048|ac|lithium 6
+101050|ac|sulphuric acid
+101054|ac|henry cavendish
+101056|ac|humphry davy
+101056|ac|humphrey davy
+101057|ac|lead, phosphorus, hydrogen, calcium
+101057|ac|pb, p, h, ca
+101065|ac|lanthanoids
+101065|ac|lanthanide series
+101079|ac|ag2s
+101125|ac|potassium hydroxide
+101125|ac|caustic potash
+101125|ac|koh
+101131|ac|second order in no, first order in o2, l^2 mol^-2 s^-1
+101131|ac|no: 2, o2: 1, l^2 mol^-2 s^-1
+101141|ac|sol, foam, emulsion
+101141|ac|sol foam emulsion
+101152|ac|element, molecule, formula unit
+101182|ac|oxidation is loss of electrons, reduction is gain of electrons
+101207|ac|virial expansion
+101208|ac|unimolecular and bimolecular
+101208|ac|unimolecular, bimolecular
+101217|ac|ceramic materials
+101236|ac|1.6e-6 m
+101250|ac|beryllium, magnesium, calcium, strontium, barium
+101250|ac|be, mg, ca, sr, ba
+101260|ac|svante arrhenius
+99208|rj|silver, gold, copper, bronze
+99208|rj|copper, silver, gold, bronze
+99216|rj|hexane, benzene, methane
+99216|rj|benzene, methane, hexane
+99272|rj|carbon sp2, oxygen sp
+101257|rj|20 pentagons, 12 hexagons
+111003|q|["train governed","trait governed"]
+112652|q|["ectomicorrhizae","ectomycorrhizae"]
+113687|q|["Antropods","Arthropods"]
+117447|q|["equal to 1 × 10^14","equal to 1 × 10^-14"]
+97549|q|["2. Otswald process","2. Ostwald process"]
+98930|a|BROMINE, CHLORINE, FLUORINE
+98930|ac|3, 2, 1

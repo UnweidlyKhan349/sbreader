@@ -90,8 +90,18 @@
 {"i":98388,"s":"bio","f":"SA","qt":"tossup","n":352,"q":"Bob's mother had Cystic Fibrosis, and his father was a carrier, but Bob is unaffected. If Cynthia's parents were both carriers of Cystic Fibrosis, then what is the probability, expressed as a simple fraction, of Bob and Cynthia having a child with CF?","a":{"t":"1/8"},"pg":119,"x":"Bob is a certain carrier; the child risk is 1/4 if Cynthia's status is unspecified or 1/6 if she is unaffected, never 1/8"}
 ]},
 {"rl": "Chemistry", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
-{"i":98819,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"What is the fourth most abundant element on Earth?","c":{"W":"Oxygen","X":"Carbon","Y":"Sulfur","Z":"Argon"},"a":{"t":"Carbon","l":"X"},"x":"Carbon is not the fourth most abundant element on Earth and no choice is correct"},
-{"i":98829,"s":"chem","f":"SA","qt":"tossup","n":12,"q":"What element has the largest atomic radius?","a":{"t":"francium"},"x":"Also asked in DASONI 2, where it is played (question 39229)"},
+{"i":98819,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"What is the fourth most abundant element on Earth?","c":{"W":"Oxygen","X":"Carbon","Y":"Sulfur","Z":"Argon"},"a":{"t":"Carbon","l":"X"},"x":"Carbon is not the fourth most abundant element on Earth and no choice is correct"}
+]},
+{"rl": "Chemistry", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
+{"i":98820,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"What metal forms compounds that give a grayish-white color?","a":{"t":"Lead"},"pg":493,"x":"Many metals give grayish-white compounds; no single answer"}
+]},
+{"rl": "Chemistry", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
+{"i":98829,"s":"chem","f":"SA","qt":"tossup","n":12,"q":"What element has the largest atomic radius?","a":{"t":"francium"},"x":"Also asked in DASONI 2, where it is played (question 39229)"}
+]},
+{"rl": "Chemistry", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
+{"i":99135,"s":"chem","f":"SA","qt":"tossup","n":19,"q":"Order the following in terms of the rate of diffusion along them, from fastest to slowest. 1: Open Surface. 2: Through an amorphous material. 3: Through a crystal.","a":{"t":"1, 3, 2"},"pg":538,"x":"diffusion is faster through an amorphous solid than through a crystal"}
+]},
+{"rl": "Chemistry", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
 {"i":99149,"s":"chem","f":"MC","qt":"tossup","n":29,"q":"Which of the following exhibits diamagnetism?","c":{"W":"bronze","X":"water","Y":"liquid oxygen","Z":"diamond"},"a":{"t":"water","l":"X"},"x":"Water and diamond are both diamagnetic"},
 {"i":98895,"s":"chem","f":"SA","qt":"bonus","n":64,"q":"What is the bond order of H2O?","a":{"t":"2"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":98901,"s":"chem","f":"MC","qt":"bonus","n":67,"q":"Which of the following is not an ionic compound?","c":{"W":"NaCl","X":"HF","Y":"FeCl3","Z":"H2SO4"},"a":{"t":"HF","l":"X"},"x":"Both HF and H2SO4 are molecular, not ionic"},
@@ -105,7 +115,12 @@
 {"i":99009,"s":"chem","f":"MC","qt":"tossup","n":140,"q":"What is the mass of an electron relative to a proton?","c":{"W":"9.1 × 10^-31","X":"8.2 × 10^-14","Y":"1/1836","Z":"0.51"},"a":{"t":"1/1836","l":"Y"},"x":"Also asked in NSB Regs, where it is played (question 58726)"},
 {"i":99010,"s":"chem","f":"MC","qt":"bonus","n":140,"q":"Which of the following is NOT a component of a phospholipid?","c":{"W":"Water","X":"Glycerol","Y":"Fatty acid","Z":"Phosphate group"},"a":{"t":"Water","l":"W"},"x":"Also asked in NSB Regs, where it is played (question 59994)"},
 {"i":99011,"s":"chem","f":"SA","qt":"tossup","n":141,"q":"What is the IUPAC name for SnCl2 · 6H2O?","a":{"t":"TIN (II) CHLORIDE HEXAHYDRATE"},"x":"Also asked in NSB Regs, where it is played (question 59427)"},
-{"i":99022,"s":"chem","f":"MC","qt":"bonus","n":146,"q":"Which of the following is a type of colloid that is classified as a sol at room temperature:","c":{"W":"gelatin","X":"milk","Y":"whipped cream","Z":"marshmallow"},"a":{"t":"gelatin","l":"W"},"x":"Also asked in NSB Regs, where it is played (question 57809)"},
+{"i":99022,"s":"chem","f":"MC","qt":"bonus","n":146,"q":"Which of the following is a type of colloid that is classified as a sol at room temperature:","c":{"W":"gelatin","X":"milk","Y":"whipped cream","Z":"marshmallow"},"a":{"t":"gelatin","l":"W"},"x":"Also asked in NSB Regs, where it is played (question 57809)"}
+]},
+{"rl": "Chemistry", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
+{"i":99196,"s":"chem","f":"MC","qt":"tossup","n":147,"q":"Which of the following is NOT a strong acid?","c":{"W":"hydrobromic acid (HBr)","X":"perchloric acid (HClO4)","Y":"hydroiodic acid (HI)","Z":"chloric acid (HClO3)"},"a":{"t":"chloric acid (HClO3)","l":"Z"},"pg":489,"x":"chloric acid HClO3 is a strong acid (pKa about -1), so every choice is strong and none is correct"}
+]},
+{"rl": "Chemistry", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
 {"i":99030,"s":"chem","f":"MC","qt":"tossup","n":166,"q":"Which of the following reactions is expected to produce a precipitate?","c":{"W":"CdSO4 + K2S --> CdS + K2SO4","X":"CoCl2 + Na2SO4 --> CoSO4 + NaCl","Y":"HI + Zn(NO3)2 --> ZnI + H(NO3)2","Z":"Pb(NO3)2 + K2SO4 --> 2KNO3 + PbSO4"},"a":{"t":"CdSO4 + K2S --> CdS + K2SO4","l":"W"},"x":"Both W (CdS) and Z (PbSO4) form precipitates"},
 {"i":99228,"s":"chem","f":"SA","qt":"tossup","n":174,"q":"What is the atomic number of uranium?","a":{"t":"92"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 90985)"},
 {"i":99044,"s":"chem","f":"MC","qt":"tossup","n":177,"q":"Which of the following has the greatest entropy?","c":{"W":"Gaseous Substances","X":"Gases","Y":"Liquids","Z":"Solids"},"a":{"t":"Gases","l":"X"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
