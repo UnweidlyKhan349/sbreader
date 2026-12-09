@@ -1,5 +1,7 @@
 # Handoff: the full review (every question read twice by subagents)
 
+**Open work as of December 9, 2026 (subjects, Energy, merging) is in [HANDOFF-2026-12-09.md](HANDOFF-2026-12-09.md).**
+
 The owner asked for every question's text, key and grading to be reviewed with subagents, keeping in mind a player who types an answer and a moderator who judges it. This file is the procedure and the state. Read it all before continuing.
 
 ## What the review does

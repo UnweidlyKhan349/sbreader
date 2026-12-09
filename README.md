@@ -281,6 +281,8 @@ tools/meta-counts.js refreshes each tournament's question, tossup, bonus and pac
 tools/link-sweep.js find the published packet (or tournament folder) for questions with no link, in public Drive archives
 tools/subject-audit.js   checks each question's subject, type and number against its packet; records the printed subject in data/source-subjects.json
 tools/subject-screen.js  lists questions whose wording fits another subject much better (a naive Bayes screen), to be read
+tools/subject-apply.js   files questions under new subjects from a list of moves, keeping data/subject-overrides.json in step
+tools/energy-piles.js    sorts the Energy questions into keyword piles (the keep-or-remove review of December 9, 2026)
 tools/stamp-assets.js   stamps each page's script and stylesheet links with a hash of the file (js/x.js?v=…), so a deploy never pairs a new page with a cached old script; run it after changing any .js or .css (npm test checks)
 tools/build-pages.js    builds a static page for every set and packet, and the full sitemap (run by the deploy)
 tools/build-frequency-pages.js   writes each subject's frequency-list page (frequency-list/<subject>.html) from data/frequency.json (run by meta-counts.js)
