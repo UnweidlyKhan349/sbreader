@@ -1,0 +1,29 @@
+[
+{"rl": "RR2", "r": 2, "u": "https://lebot.djiang.xyz/packets/NSBA1/RR2.pdf","q":[
+{"i":21513,"s":"bio","f":"MC","qt":"bonus","n":2,"q":"Which of the following organisms has the most stable internal osmolarity?","a":{"t":"Atlantic lobster","l":"Y"},"c":{"W":"Striped bass","X":"Camel","Y":"Atlantic lobster","Z":"Salmon"},"pg":1,"x":"Atlantic lobster is an osmoconformer with the least stable osmolarity; the other options are regulators with no single answer."}
+]},
+{"rl": "RR8", "r": 8, "u": "https://lebot.djiang.xyz/packets/NSBA1/RR8.pdf","q":[
+{"i":21771,"s":"phys","f":"SA","qt":"bonus","n":7,"q":"In a coaxial cable, the inner conductor has radius 1 meter and the outer conductor has radius 2 meters, and they have currents of 5 and 4 amperes, respectively. If both currents have the same direction, then what is the ratio of the strength of the magnetic field outside the cable to that between the two conductors?","a":{"t":"7/5"},"pg":3,"x":"Ratio of fields outside to between the conductors depends on the distances chosen, and 7/5 does not match the enclosed-current ratio 9/5"}
+]},
+{"rl": "RR9 (1)", "r": 9, "u": "https://lebot.djiang.xyz/packets/NSBA1/RR9%20%281%29.pdf","q":[
+{"i":125645,"qt":"bonus","n":4,"s":"ess","f":"SA","q":"Identify all of the following statements that are true of pegmatites: 1) They form from the solidification of anhydrous melt; 2) They are fine-grained igneous rocks; 3) They contain high amounts of corundum","a":{"t":"None"},"x":"Also asked in ICSBT 2025, where it is played (question 9950)"}
+]},
+{"rl": "RR10", "r": 10, "u": "https://lebot.djiang.xyz/packets/NSBA1/RR10.pdf","q":[
+{"i":21459,"s":"math","f":"SA","qt":"bonus","n":21,"q":"Congratulations! You successfully dealt with David’s bullshit. For 10 points, what is 17 + 44?","a":{"t":"61"},"pg":9,"x":"profanity in a joke filler line, not a real question"}
+]},
+{"rl": "RR11", "r": 11, "u": "https://lebot.djiang.xyz/packets/NSBA1/RR11.pdf","q":[
+{"i":21466,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"Identify all of the following 3 bacteria that would cause the release of interferons when infecting a human cell: 1) E coli; 2) M tuberculosis; 3) H Pylori.","a":{"t":"NONE"},"pg":1,"x":"Intracellular bacteria such as M tuberculosis do induce interferons, so NONE is not defensible."}
+]},
+{"rl": "Playoffs 2.3", "r": 14, "u": "https://lebot.djiang.xyz/packets/NSBA1/Playoffs%202.3.pdf","q":[
+{"i":21364,"s":"phys","f":"MC","qt":"tossup","n":1,"q":"An object experiences a force given by F(x, y, z) = <2x + 2y, 3x^2, 4y + 5z>. The object would experience zero net work after traveling along which of the following trajectories?","a":{"t":"One full circle in the yz plane centered at the origin","l":"X"},"c":{"W":"One full circle in the xy plane centered at the origin","X":"One full circle in the yz plane centered at the origin","Y":"Straight line starting at the origin, moving 5 units along the x axis","Z":"Straight line starting at the origin, moving 5 units along the z axis"},"pg":1,"x":"Curl of F is nonzero in the x direction (4) and z direction (6x-2) and the straight paths do work too, so no listed path gives zero work"}
+]},
+{"rl": "Finals 1", "r": 15, "u": "https://lebot.djiang.xyz/packets/NSBA1/Finals%201.pdf","q":[
+{"i":21187,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"A system consists of 2 identical particles, each taking one of 4 equally likely states. In terms of Boltzmann’s constant k, how much is the entropy of the system increased by if 7 more particles are added?","a":{"t":"k ln(12)","ac":["k log(12)"]},"pg":1,"x":"4^2 states become 4^9 states for 9 particles, so entropy rises by k ln(4^7) = 7k ln 4, not k ln 12"}
+]},
+{"rl": "Finals 3", "r": 17, "u": "https://lebot.djiang.xyz/packets/NSBA1/Finals%203.pdf","q":[
+{"i":21240,"s":"bio","f":"MC","qt":"tossup","n":8,"q":"Which of the following is NOT true about genetic hitchhiking?","a":{"t":"The occurrence of genetic hitchhiking supports the neutral theory of evolution.","l":"Y"},"c":{"W":"Genetic hitchhiking is caused by stochastic forces.","X":"The hitchhiking gene is likely not undergoing a selective sweep.","Y":"The occurrence of genetic hitchhiking supports the neutral theory of evolution.","Z":"Genetic hitchhiking causes linkage disequilibrium."},"pg":5,"x":"Both W (hitchhiking is caused by selection, not stochastic forces) and Y are false, so two choices are NOT true."}
+]},
+{"rl": "NSBA Combine", "r": 18,"q":[
+{"i":68936,"s":"math","f":"SA","qt":"tossup","n":null,"q":"What is the sum of the roots of the polynomial 4x^3 – 6x^2 + 9x + 17?","a":{"t":"3/2","ac":["1.5"]},"x":"Also asked in this set, where it is played (question 21261)"}
+]}
+]

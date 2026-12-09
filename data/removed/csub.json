@@ -1,0 +1,15 @@
+[
+{"rl": "round1-9", "r": 1, "u": "https://lebot.djiang.xyz/packets/CSUB/rround1-9.pdf","q":[
+{"i":124974,"qt":"tossup","n":26,"s":"energy","f":"SA","q":"What is the name of the space probe that provided a close-up look at three asteroids in 1998 as they crossed Earth's orbit?","a":{"t":"CLEMENTINE"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":124975,"qt":"tossup","n":27,"s":"energy","f":"MC","q":"Which of the following is not a valid integer constant?","c":{"W":"521","X":"-32.0","Y":"5,621","Z":"-0"},"a":{"t":"-32.0","l":"X"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "round05", "r": 5, "u": "https://lebot.djiang.xyz/packets/CSUB/rround05.pdf","q":[
+{"i":49006,"s":"energy","f":"MC","qt":"bonus","n":16,"q":"Considering the standard printers commonly used today, which of the following can attain resolutions of up to 1400 dpi or higher:","a":{"t":"ink jet","l":"X"},"c":{"W":"laser","X":"ink jet","Y":"dot matrix","Z":"line printer"},"pg":8,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "round14", "r": 14, "u": "https://lebot.djiang.xyz/packets/CSUB/rround14.pdf","q":[
+{"i":49384,"s":"chem","f":"MC","qt":"bonus","n":7,"q":"Cellophane is which of the following polymers:","a":{"t":"cellulose acetate","l":"Z"},"c":{"W":"cellulose arylate","X":"nitrocellulose","Y":"colloidon cellulose","Z":"cellulose acetate"},"pg":4,"x":"Cellophane is regenerated cellulose (viscose); none of the choices is correct"}
+]},
+{"rl": "round17", "r": 17, "u": "https://lebot.djiang.xyz/packets/CSUB/rround17.pdf","q":[
+{"i":49553,"s":"bio","f":"MC","qt":"tossup","n":17,"q":"Which of the following is well-suited for staining nuclear material and most bacterial outer surfaces:","a":{"t":"eosin","l":"Y"},"c":{"W":"methylene blue","X":"crystal violet","Y":"eosin","Z":"safranin"},"pg":9,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]}
+]

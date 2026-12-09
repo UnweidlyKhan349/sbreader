@@ -1,0 +1,8 @@
+[
+{"rl": "Round 6 [DE1]", "r": 6,"q":[
+{"i":69909,"s":"ess","f":"MC","qt":"tossup","n":16,"q":"In the cross-section of an ophiolite sequence, which of the following features would typically be found at the highest elevation?","a":{"t":"Pillow lavas","l":"Z"},"c":{"W":"Sheeted dikes","X":"Peridotite","Y":"Layered gabbro","Z":"Pillow lavas"},"x":"Also asked in this set, where it is played (question 35376)"}
+]},
+{"rl": "Round 12 [DE7]", "r": 12, "u": "https://lebot.djiang.xyz/packets/texas_sci_bowl_2025/Round%2012%20%5BDE7%5D.pdf","q":[
+{"i":35064,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"Aprameya connects a 12 Ohm resistor, 4 Farad capacitor, and 9 Henry inductor in parallel to a 6 Volt AC source. To two significant figures, what angular frequency maximizes the current amplitude through the resistor?","a":{"t":"0.17"},"pg":11,"x":"Current through a resistor in parallel with an ideal source does not depend on frequency, so there is no single maximizing frequency"}
+]}
+]

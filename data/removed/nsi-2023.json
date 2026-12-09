@@ -1,0 +1,23 @@
+[
+{"rl": "NSI RR 1", "r": 1,"q":[
+{"i":71125,"s":"energy","f":"SA","qt":"tossup","n":20,"q":"Not including this question, to the nearest ten, how many times did the character ‘a’ appear in this packet?","a":{"t":"520"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "NSI RR 3", "r": 3, "u": "https://drive.google.com/file/d/1dPRlWI08J2zNs5tzi9RVQFGGX9uL8sp2/view","q":[
+{"i":42238,"s":"phys","f":"MC","qt":"tossup","n":1,"q":"Which of the following factors does not affect the flow rate of a fluid through a horizontal pipe?","a":{"t":"Length of the pipe","l":"Z"},"c":{"W":"Diameter of the pipe","X":"Viscosity of the fluid","Y":"Pressure difference across the pipe","Z":"Length of the pipe"},"x":"Poiseuille flow rate depends on pipe length, so every choice affects flow rate"},
+{"i":42250,"s":"phys","f":"MC","qt":"bonus","n":7,"q":"Approximately how much more intense is 50 decibels than 10 decibels?","a":{"t":"16 times","l":"Y"},"c":{"W":"4 times","X":"8 times","Y":"16 times","Z":"32 times"},"x":"40 dB is a factor of 10^4 in intensity and none of the choices is correct"},
+{"i":125647,"qt":"bonus","n":21,"s":"phys","f":"SA","q":"In December 2022, Lawrence Livermore National Lab became the first lab on Earth to produce a net energy gain from a fusion reaction. What is the name given to the torus-shaped plasma confinement device that was used for this fusion reaction?","a":{"t":"TOKAMAK"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "NSI SE 2", "r": 5, "u": "https://drive.google.com/file/d/1XMn69DVtroy-bH1FB2SG6F2k8hT5M74X/view","q":[
+{"i":42311,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"ANdrey has a juicy balloon where the balloon itself is in the shape of a rigid hollow cylinder with mass m and radius r. His balloon is filled to the brim with juice of total mass 8kg. Assume that the outer surface of the balloon has friction while the inner surface is frictionless. If ANdrey releases the balloon from rest at the top of a slope with height 4m, in meters per second, what will be the speed of the balloon at the bottom of the slope? Express your answer as a fraction in simplest form and assume gravity to be 9.8 meters per second squared.","a":{"t":"42/5"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":71129,"s":"energy","f":"SA","qt":"tossup","n":20,"q":"To 2 significant figures, how long, in seconds, is the length of Taylor Swift’s full discography, or compilation of every song she’s ever written?","a":{"t":"75000"},"x":"Not science (trivia)"}
+]},
+{"rl": "NSI SE 3", "r": 6, "u": "https://drive.google.com/file/d/16p7udUzSShhff93qhhNw0E9nPR56VfME/view","q":[
+{"i":42374,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"By name or number, identify all of the following 4 galaxy structures or types of structures that are types of spiral galaxies: 1) Barred 2) Flocculent 3) Ring 4) Shell","a":{"t":"1"},"x":"flocculent galaxies are a spiral type, so key 1 only is wrong, and ringed spirals make the intended set unclear"}
+]},
+{"rl": "NSI SE 4", "r": 7, "u": "https://drive.google.com/file/d/11ZQOeb_mu6LzpcUSF3ZW28DsSY0MfAeq/view","q":[
+{"i":42392,"s":"math","f":"MC","qt":"tossup","n":5,"q":"Given that the lengths of two perpendicular but not intersecting chords are 10 and 15. Which of the following is closest to the radius of the circle?","a":{"t":"9","l":"X"},"c":{"W":"8","X":"9","Y":"10","Z":"11"},"x":"Two perpendicular non-intersecting chords of 10 and 15 do not fix the radius (any R above about 9.01 works)"}
+]},
+{"rl": "NSI SE 4", "r": 7,"q":[
+{"i":71131,"s":"energy","f":"SA","qt":"tossup","n":20,"q":"Arjun/Mihir has previously decided on a number between 1 and 200 that has meaning to him. What is it?","a":{"t":"179"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]}
+]

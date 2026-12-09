@@ -1,0 +1,8 @@
+[
+{"rl": "Round 9", "r": 9, "u": "https://lebot.djiang.xyz/packets/MOSFET-2/Round%209.pdf","q":[
+{"i":18956,"s":"chem","f":"SA","qt":"bonus","n":21,"q":"Order the following three thermodynamic quantities from lowest to highest: 1) Enthalpy of dissolution of CaCl2 2) Enthalpy of formation of graphite at 25 degrees Celsius 3) Enthalpy of formation of graphite at 50 degrees Celsius","a":{"t":"1,2,3"},"pg":18,"x":"Enthalpy of formation of an element in its standard state is zero at any temperature, so items 2 and 3 tie"}
+]},
+{"rl": "Round 11", "r": 11, "u": "https://lebot.djiang.xyz/packets/MOSFET-2/Round%2011.pdf","q":[
+{"i":18567,"s":"math","f":"MC","qt":"bonus","n":8,"q":"Trapezoid ABCD with bases AB and CD has AB = 6, BC = 8, CD = 14, and AD = 16. If BC is perpendicular to AB, what is the measure of angle DAC in degrees?","a":{"t":"60","l":"Z"},"c":{"W":"15","X":"30","Y":"45","Z":"60"},"pg":7,"x":"Bases 6 and 14 with legs 8 and 16 make a degenerate trapezoid (8+8=16), and BC perpendicular to AB would force AD=8sqrt(2)"}
+]}
+]

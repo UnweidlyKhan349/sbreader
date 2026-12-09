@@ -14,7 +14,7 @@
 <meta name="description" content="Your SB Reader stats plotted over time: questions heard, points per question and celerity." />
 <meta name="robots" content="noindex" />
 <link rel="stylesheet" href="css/bootstrap.min.css?v=8f8173cb2d" />
-<link rel="stylesheet" href="css/style.css?v=8188a36510" />
+<link rel="stylesheet" href="css/style.css?v=96fcbab18a" />
 <script src="js/site.js?v=c05794b698"></script>
 <link rel="icon" href="favicon.ico" sizes="32x32" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -23,7 +23,7 @@
 <meta name="apple-mobile-web-app-title" content="SBReader" />
 <meta name="theme-color" content="#dfebfb" media="(prefers-color-scheme: light)" />
 <meta name="theme-color" content="#333333" media="(prefers-color-scheme: dark)" />
-<script src="js/data.js?v=7c0d4c52f9"></script>
+<script src="js/data.js?v=46fe63561f"></script>
 </head>
 <body>
 <nav class="navbar navbar-expand-lg" id="navbar">
@@ -41,7 +41,7 @@
           <div class="dropdown-menu" data-bs-popper="static">
             <a class="dropdown-item" href="database">Search</a>
             <a class="dropdown-item" href="set-list">Set List</a>
-            <a class="dropdown-item" href="frequency-list">Frequency List</a>
+            <a class="dropdown-item" href="frequency-list/">Frequency List</a>
           </div>
         </div>
         <a class="nav-link" href="about">About</a>
@@ -83,17 +83,7 @@
     <form class="mb-3" id="form">
       <div class="row">
         <div class="col-12 col-md-6 mb-2">
-          <select id="levels" aria-label="Levels">
-            <option value="hs">High School</option>
-            <option value="ms">Middle School</option>
-          </select>
-        </div>
-        <div class="col-12 col-md-6 mb-2">
-          <div class="input-group">
-            <input type="text" class="form-control" id="set-name" placeholder="Set Name" list="set-list" autocomplete="off" aria-label="Set name" />
-            <datalist id="set-list"></datalist>
-            <button type="submit" class="btn btn-info">Submit</button>
-          </div>
+          <select id="tournaments" multiple aria-label="Tournaments"></select>
         </div>
       </div>
       <div class="row">
@@ -148,9 +138,9 @@
 
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js" integrity="sha384-jb8JQMbMoBUzgWatfe6COACi2ljcDdZQ2OxczGA3bGNeWe+6DChMTBJemed7ZnvJ" crossorigin="anonymous"></script>
 <script src="js/config.js?v=d72942fd70"></script>
-<script src="js/account-core.js?v=fb96918069"></script>
+<script src="js/account-core.js?v=aba60751ad"></script>
 <script src="js/account.js?v=7a5a8615d9"></script>
-<script src="js/user-stats.js?v=68b2dd2406"></script>
-<script src="js/graphs.js?v=9b23eeaa17"></script>
+<script src="js/user-stats.js?v=90db411930"></script>
+<script src="js/graphs.js?v=187c8d12f3"></script>
 </body>
 </html>

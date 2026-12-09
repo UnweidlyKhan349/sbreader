@@ -12,7 +12,8 @@
 {"i":118070,"m":47,"set":{"q":"Which of the following terms refers to a material that slows the speed of neutrons?","c":true,"c.W":"retarder","c.X":"moderator","c.Y":"buffer","c.Z":"bottleneck","a.t":"moderator","a.l":"X"}}],
 [
 {"i":118071,"m":6,"set":{"q":"In cell division, the phase following the metaphase is:","c":true,"c.W":"prophase","c.X":"anaphase","c.Y":"telophase","c.Z":"extophase","a.t":"anaphase","a.l":"X"}},
-{"i":118072,"m":34,"set":{"q":"In geological studies, arkose gets its reddish color from which of the following minerals?","c":true,"c.W":"orthoclase","c.X":"calcite","c.Y":"aragonite","c.Z":"quartz","a.t":"orthoclase","a.l":"W"}}],
+{"i":118072,"m":34,"set":{"q":"In geological studies, arkose gets its reddish color from which of the following minerals?","c":true,"c.W":"orthoclase","c.X":"calcite","c.Y":"aragonite","c.Z":"quartz","a.t":"orthoclase","a.l":"W"}},
+{"i":124999,"m":42,"set":{"q":"In which of the following is the \"octet rule\" violated?","c":true,"c.W":"carbon dioxide","c.X":"ammonium ion","c.Y":"sulfate ion","c.Z":"nitrogen dioxide","a.t":"nitrogen dioxide","a.l":"Z"},"order":["qt","n","s","f","q","c","a"]}],
 [
 {"i":118073,"m":16,"set":{"q":"How is the atmospheric pressure of Mars as compared to the atmospheric pressure of the earth?","c":true,"c.W":"about the same as the earth's","c.X":"about 1/10th that of the earth's","c.Y":"about 1/200th that of the earth's","c.Z":"half as much as that of the earth's","a.t":"about 1/200th that of the earth's","a.l":"Y"}},
 {"i":118074,"m":21,"set":{"a.t":"C10H8"}},
@@ -23,7 +24,7 @@
 {"i":118078,"m":2,"set":{"q":"The physical appearance and properties of an organism, also known as the expression of the genetic makeup, is called the:","c":true,"c.W":"phenotype","c.X":"pangenesis","c.Y":"parental trait","c.Z":"genotype","a.t":"phenotype","a.l":"W"}},
 {"i":118079,"m":18,"set":{"q":"Three capacitors with different capacitances are connected in series. Which of the following statements is TRUE?","c":true,"c.W":"All three of the capacitors have the same potential difference between their plates.","c.X":"The magnitude of the charge is the same on all of the capacitor plates.","c.Y":"The capacitance of the system depends on the voltage applied across the three capacitors.","c.Z":"the equivalent capacitance of the system is larger than the largest individual capacitance.","a.t":"The magnitude of the charge is the same on all of the capacitor plates.","a.l":"X"}},
 {"i":118080,"m":26,"set":{"q":"What type of star has a relatively low effective temperature (3,000 to 4,000 kelvins), and has a large radius, about 100 times that of the Sun?"}},
-{"i":118081,"m":30},
-{"i":118082,"m":45,"set":{"q":"Express the decimal number 27 in Base 16."}},
+{"i":118081,"m":30,"set":{"a.ac":["4 electrons"]}},
+{"i":118082,"m":45,"set":{"q":"Express the decimal number 27 in Base 16.","a.ac":["0x1B"]}},
 {"i":118083,"m":47}]
 ]

@@ -1,0 +1,53 @@
+[
+{"rl": "Ignis_DE1", "r": 1, "u": "https://lebot.djiang.xyz/packets/IGNIS%202022/Ignis_DE1.pdf","q":[
+{"i":10182,"s":"math","f":"SA","qt":"tossup","n":2,"q":"Find both ordered pairs of positive integers (a, b) with a < b that satisfy a^2 + b^2 = 65.","a":{"t":"(1, 8) and (4, 7)"},"x":"Also asked in this set, where it is played (question 70615)"},
+{"i":44905,"s":"bio","f":"SA","qt":"tossup","n":19,"q":"HIV is a member of what family of viruses, which use reverse transcriptase to convert their single-stranded RNA genome to double-stranded DNA?","a":{"t":"Retroviruses","ac":["Retroviridae"]},"x":"Also asked in this set, where it is played (question 10216)"}
+]},
+{"rl": "Ignis_DE2", "r": 2,"q":[
+{"i":70619,"s":"phys","f":"MC","qt":"bonus","n":6,"q":"Which of the following is an example of a non-inertial reference frame?","a":{"t":"A particle rotating at a constant speed","l":"Z"},"c":{"W":"An object moving at constant velocity through a viscous medium","X":"A stationary electric charge","Y":"A stationary charged particle in a magnetic field","Z":"A particle rotating at a constant speed"},"x":"Also asked in this set, where it is played (question 10286)"}
+]},
+{"rl": "Ignis_DE3", "r": 3, "u": "https://lebot.djiang.xyz/packets/IGNIS%202022/Ignis_DE3.pdf","q":[
+{"i":44907,"s":"ess","f":"SA","qt":"bonus","n":7,"q":"What astronomical phenomena, often caused by core-collapse supernovae, can result in increased levels of ground-based UV radiation and significant DNA damage?","a":{"t":"Gamma-ray bursts","ac":["grb","grbs"]},"x":"Also asked in this set, where it is played (question 10336)"}
+]},
+{"rl": "Ignis_DE3", "r": 3,"q":[
+{"i":70627,"s":"chem","f":"MC","qt":"tossup","n":9,"q":"Which of the following ions is amphoteric in water?","a":{"t":"Bisulfite","l":"X"},"c":{"W":"Sulfate","X":"Bisulfite","Y":"Oxalate","Z":"Phosphate"},"x":"Also asked in this set, where it is played (question 10339)"}
+]},
+{"rl": "Ignis_DE6", "r": 6,"q":[
+{"i":70633,"s":"phys","f":"SA","qt":"bonus","n":6,"q":"The gravitational field on the Moon is 1/6 that of the Earth, and the equatorial radius of the Moon is 1/4 that of the Earth. Assuming the Earth and Moon to be spheres of uniform density, what is the ratio of the density of the Moon to the density of the Earth?","a":{"t":"2/3","ac":["2 to 3"]},"x":"Also asked in this set, where it is played (question 10478)"},
+{"i":70634,"s":"math","f":"SA","qt":"bonus","n":8,"q":"What is the remainder when the polynomial x^2 − 5 x − 2 is divided by x − 3?","a":{"t":"-8"},"x":"Also asked in this set, where it is played (question 10482)"},
+{"i":70635,"s":"ess","f":"SA","qt":"bonus","n":16,"q":"The lowermost region of an ophiolite sequence tends to be formed from what ultramafic rock?","a":{"t":"Peridotite"},"x":"Also asked in this set, where it is played (question 10498)"}
+]},
+{"rl": "Ignis_DE7", "r": 7,"q":[
+{"i":70637,"s":"math","f":"SA","qt":"tossup","n":2,"q":"Find the derivative of min(sin x, cos x, tan x) at the point x = π/6.","a":{"t":"√3/2"},"x":"Also asked in this set, where it is played (question 10517)"}
+]},
+{"rl": "Ignis_DE7", "r": 7, "u": "https://lebot.djiang.xyz/packets/IGNIS%202022/Ignis_DE7.pdf","q":[
+{"i":10542,"s":"math","f":"SA","qt":"bonus","n":14,"q":"A function is given as f(x) = a − √(a^2 + x^2) where a is a constant. Using a first-order Maclaurin series approximation, compute the value of f(√2).","a":{"t":"−1/a"},"x":"Also asked in this set, where it is played (question 70640)"}
+]},
+{"rl": "Ignis_DE7", "r": 7,"q":[
+{"i":70641,"s":"bio","f":"SA","qt":"bonus","n":17,"q":"The family of catecholamines is dervived from tyrosine. Identify all of the following three molecules that are catecholamines: 1) Glutamine; 2) Gaba; 3) Dopamine.","a":{"t":"3 only"},"x":"Also asked in this set, where it is played (question 10548)"}
+]},
+{"rl": "Ignis_DE7", "r": 7, "u": "https://lebot.djiang.xyz/packets/IGNIS%202022/Ignis_DE7.pdf","q":[
+{"i":10554,"s":"math","f":"SA","qt":"bonus","n":20,"q":"What is the derivative of x^x at x = e?","a":{"t":"2e^e"},"x":"Also asked in this set, where it is played (question 70642)"}
+]},
+{"rl": "Ignis_DE3", "r": 8, "u": "https://lebot.djiang.xyz/packets/IGNIS%202022/Ignis_DE3.pdf","q":[
+{"i":10323,"s":"ess","f":"SA","qt":"bonus","n":null,"q":"Identify all of the following four solar system moons that are believed to have subsurface liquid water deposits: 1) Enceladus; 2) Europa; 3) Ganymede; 4) Titan.","a":{"t":"All"},"x":"Also asked in this set, where it is played (question 44906)"}
+]},
+{"rl": "Ignis_DE8", "r": 8,"q":[
+{"i":70645,"s":"math","f":"SA","qt":"tossup","n":14,"q":"If two of the roots of the cubic polynomial x^3 + ax^2 + bx + c = 0 are 1 and -1, then what is the value of b?","a":{"t":"-1"},"x":"Also asked in this set, where it is played (question 10589)"}
+]},
+{"rl": "Ignis_DE8", "r": 8, "u": "https://lebot.djiang.xyz/packets/IGNIS%202022/Ignis_DE8.pdf","q":[
+{"i":10590,"s":"math","f":"SA","qt":"bonus","n":14,"q":"What is the partial derivative with respect to y of y ln (xyz)?","a":{"t":"ln(xyz) + 1"},"x":"Also asked in this set, where it is played (question 70646)"}
+]},
+{"rl": "Ignis_DE8", "r": 8,"q":[
+{"i":70648,"s":"math","f":"SA","qt":"bonus","n":20,"q":"What is the remainder when 2^2023 is divided by 17?","a":{"t":"9"},"x":"Also asked in this set, where it is played (question 10602)"}
+]},
+{"rl": "Ignis_DE6", "r": 11, "u": "https://lebot.djiang.xyz/packets/IGNIS%202022/Ignis_DE6.pdf","q":[
+{"i":10514,"s":"phys","f":"SA","qt":"bonus","n":24,"q":"What is the intensity of a light beam with a Poynting vector given by 4 cos^2(x) sin^2(x) x̂?","a":{"t":"1"},"pg":25,"x":"Intensity is the average of sin^2(2x), which is 1/2"}
+]},
+{"rl": "Ignis_DE8", "r": 13, "u": "https://lebot.djiang.xyz/packets/IGNIS%202022/Ignis_DE8.pdf","q":[
+{"i":10574,"s":"phys","f":"MC","qt":"bonus","n":6,"q":"A particle moving at 0.5c has its kinetic energy measured by a student. However, the student forgets to factor in relativistic effects. How many times greater would the kinetic energy have been if the student had not forgotten relativistic effects?","a":{"t":"16√3/3","l":"W"},"c":{"W":"16√3/3","X":"32√3/3","Y":"16√5/5","Z":"32√5/5"},"pg":7,"x":"Key 16sqrt(3)/3 is total energy over classical KE; the true kinetic energy ratio is about 1.24, which is not a choice"}
+]},
+{"rl": "Ignis_DE9", "r": 14, "u": "https://lebot.djiang.xyz/packets/IGNIS%202022/Ignis_DE9.pdf","q":[
+{"i":10646,"s":"phys","f":"SA","qt":"bonus","n":18,"q":"A four kilogram ball of radius 0.25 meters is attached to one end of a string, while the other end of the string is connected to the top of a five meter pole. What is the moment of inertia of the ball about the pole, in kilogram meters squared?","a":{"t":"1.1"},"pg":19,"x":"The string length (distance of the ball from the pole) is not given, so the moment of inertia cannot be found"}
+]}
+]

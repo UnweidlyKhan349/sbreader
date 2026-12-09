@@ -12,7 +12,8 @@
 {"i":118070,"s":"chem","f":"MC","qt":"bonus","n":24,"q":"Which of the following terms refers to a material that slows the speed of neutrons?","c":{"W":"retarder","X":"moderator","Y":"buffer","Z":"bottleneck"},"a":{"t":"moderator","l":"X"}}]},
 {"rl":"Regional Competition Round 2","r":2,"u":"https://drive.google.com/file/d/1Vx_MrcBcQQ8AUjzeAVEcDgTBslso-0W8/view","q":[
 {"i":118071,"s":"bio","f":"MC","qt":"tossup","n":4,"q":"In cell division, the phase following the metaphase is:","c":{"W":"prophase","X":"anaphase","Y":"telophase","Z":"extophase"},"a":{"t":"anaphase","l":"X"}},
-{"i":118072,"s":"ess","f":"MC","qt":"bonus","n":18,"q":"In geological studies, arkose gets its reddish color from which of the following minerals?","c":{"W":"orthoclase","X":"calcite","Y":"aragonite","Z":"quartz"},"a":{"t":"orthoclase","l":"W"}}]},
+{"i":118072,"s":"ess","f":"MC","qt":"bonus","n":18,"q":"In geological studies, arkose gets its reddish color from which of the following minerals?","c":{"W":"orthoclase","X":"calcite","Y":"aragonite","Z":"quartz"},"a":{"t":"orthoclase","l":"W"}},
+{"i":124999,"qt":"bonus","n":22,"s":"chem","f":"MC","q":"In which of the following is the \"octet rule\" violated?","c":{"W":"carbon dioxide","X":"ammonium ion","Y":"sulfate ion","Z":"nitrogen dioxide"},"a":{"t":"nitrogen dioxide","l":"Z"}}]},
 {"rl":"Regional Competition Round 3","r":3,"u":"https://drive.google.com/file/d/1hHfPIrbhZOEQiY-ON_4NW8_SV_nNkI7A/view","q":[
 {"i":118073,"s":"ess","f":"MC","qt":"tossup","n":9,"q":"How is the atmospheric pressure of Mars as compared to the atmospheric pressure of the earth?","c":{"W":"about the same as the earth's","X":"about 1/10th that of the earth's","Y":"about 1/200th that of the earth's","Z":"half as much as that of the earth's"},"a":{"t":"about 1/200th that of the earth's","l":"Y"}},
 {"i":118074,"s":"chem","f":"SA","qt":"bonus","n":11,"q":"Give the molecular formula for the organic compound naphthalene.","a":{"t":"C10H8"}},
@@ -23,7 +24,7 @@
 {"i":118078,"s":"bio","f":"MC","qt":"tossup","n":2,"q":"The physical appearance and properties of an organism, also known as the expression of the genetic makeup, is called the:","c":{"W":"phenotype","X":"pangenesis","Y":"parental trait","Z":"genotype"},"a":{"t":"phenotype","l":"W"}},
 {"i":118079,"s":"phys","f":"MC","qt":"tossup","n":10,"q":"Three capacitors with different capacitances are connected in series. Which of the following statements is TRUE?","c":{"W":"All three of the capacitors have the same potential difference between their plates.","X":"The magnitude of the charge is the same on all of the capacitor plates.","Y":"The capacitance of the system depends on the voltage applied across the three capacitors.","Z":"the equivalent capacitance of the system is larger than the largest individual capacitance."},"a":{"t":"The magnitude of the charge is the same on all of the capacitor plates.","l":"X"}},
 {"i":118080,"s":"ess","f":"SA","qt":"tossup","n":14,"q":"What type of star has a relatively low effective temperature (3,000 to 4,000 kelvins), and has a large radius, about 100 times that of the Sun?","a":{"t":"RED GIANT"}},
-{"i":118081,"s":"chem","f":"SA","qt":"tossup","n":16,"q":"In the filling of electron orbitals for the element sulfur, which has 16 electrons, the number of electrons in the 3p orbitals is:","a":{"t":"4"}},
-{"i":118082,"s":"math","f":"SA","qt":"bonus","n":23,"q":"Express the decimal number 27 in Base 16.","a":{"t":"1B"}},
+{"i":118081,"s":"chem","f":"SA","qt":"tossup","n":16,"q":"In the filling of electron orbitals for the element sulfur, which has 16 electrons, the number of electrons in the 3p orbitals is:","a":{"t":"4","ac":["4 electrons"]}},
+{"i":118082,"s":"math","f":"SA","qt":"bonus","n":23,"q":"Express the decimal number 27 in Base 16.","a":{"t":"1B","ac":["0x1B"]}},
 {"i":118083,"s":"bio","f":"SA","qt":"bonus","n":24,"q":"How many chromosomes per cell does a Down's Syndrome individual have?","a":{"t":"47"}}]}
 ]

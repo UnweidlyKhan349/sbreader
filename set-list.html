@@ -20,7 +20,7 @@
 <meta property="og:url" content="https://sbreader.org/set-list" />
 <meta name="twitter:card" content="summary" />
 <link rel="stylesheet" href="css/bootstrap.min.css?v=8f8173cb2d" />
-<link rel="stylesheet" href="css/style.css?v=8188a36510" />
+<link rel="stylesheet" href="css/style.css?v=96fcbab18a" />
 <script src="js/site.js?v=c05794b698"></script>
 <link rel="preload" href="data/meta.json" as="fetch" crossorigin />
 <link rel="icon" href="favicon.ico" sizes="32x32" />
@@ -47,7 +47,7 @@
           <div class="dropdown-menu" data-bs-popper="static">
             <a class="dropdown-item" href="database">Search</a>
             <a class="dropdown-item" href="set-list">Set List</a>
-            <a class="dropdown-item" href="frequency-list">Frequency List</a>
+            <a class="dropdown-item" href="frequency-list/">Frequency List</a>
           </div>
         </div>
         <a class="nav-link" href="about">About</a>
@@ -100,7 +100,7 @@
   <div class="d-block mx-auto mt-3 spinner-border" id="spinner" role="status"><span class="d-none">Loading...</span></div>
 </div>
 
-<script src="js/data.js?v=7c0d4c52f9"></script>
+<script src="js/data.js?v=46fe63561f"></script>
 <script>
   (function () {
     const LEVELS = { hs: 'High School', ms: 'Middle School' };
@@ -129,8 +129,10 @@
         const tr = body.insertRow(-1);
         tr.classList.toggle('d-none', !matches(t));
         const a = document.createElement('a');
-        // As on QB Reader, a set opens its own page listing its packets.
-        a.href = 'set?set=' + encodeURIComponent(t.slug);
+        // As on QB Reader, a set opens its own page listing its packets, at
+        // its own address: sets/<slug>/ (built by tools/build-pages.js).
+        // Until December 7, 2026 a local copy linked set?set=<slug>.
+        a.href = `sets/${encodeURIComponent(t.slug)}/`;
         a.textContent = t.name;
         tr.insertCell(-1).appendChild(a);
         tr.insertCell(-1).textContent = KINDS[t.kind] || '';
@@ -141,7 +143,9 @@
         if (short) level.innerHTML = `<span class="d-none d-sm-inline">${full}</span><span class="d-sm-none">${short}</span>`;
         else level.textContent = full;
         tr.insertCell(-1).textContent = monthYear(t.date);
-        [t.packets, t.tossups, t.bonuses].forEach((n) => { tr.insertCell(-1).textContent = n == null ? '-' : n.toLocaleString(); });
+        // every question the packets have, played or not (meta.json `all`)
+        const all = t.all || t;
+        [all.packets, all.tossups, all.bonuses].forEach((n) => { tr.insertCell(-1).textContent = n == null ? '-' : n.toLocaleString(); });
       });
     }
     function sortBy(key) {
@@ -188,7 +192,7 @@
   })();
 </script>
 <script src="js/config.js?v=d72942fd70"></script>
-<script src="js/account-core.js?v=fb96918069"></script>
+<script src="js/account-core.js?v=aba60751ad"></script>
 <script src="js/account.js?v=7a5a8615d9"></script>
 </body>
 </html>

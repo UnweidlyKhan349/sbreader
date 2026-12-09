@@ -1,0 +1,526 @@
+{"k": "a0001", "v": "SAME", "i": 89839}
+{"k": "a0002", "v": "SAME", "i": 89956}
+{"k": "a0003", "v": "SAME", "i": 90098}
+{"k": "a0004", "v": "SAME", "i": 90123}
+{"k": "a0005", "v": "SAME", "i": 90148}
+{"k": "a0006", "v": "SAME", "i": 90158}
+{"k": "a0007", "v": "SAME", "i": 90166}
+{"k": "a0008", "v": "SAME", "i": 90167}
+{"k": "a0009", "v": "SAME", "i": 90169}
+{"k": "a0010", "v": "SAME", "i": 90175}
+{"k": "a0011", "v": "SAME", "i": 90190}
+{"k": "a0012", "v": "SAME", "i": 90197}
+{"k": "a0013", "v": "SAME", "i": 90200}
+{"k": "a0014", "v": "SAME", "i": 90201}
+{"k": "a0015", "v": "SAME", "i": 90207}
+{"k": "a0016", "v": "SAME", "i": 90224}
+{"k": "a0017", "v": "SAME", "i": 90235}
+{"k": "a0018", "v": "SAME", "i": 90283}
+{"k": "a0019", "v": "SAME", "i": 90307}
+{"k": "a0020", "v": "SAME", "i": 90313}
+{"k": "a0021", "v": "SAME", "i": 90331}
+{"k": "a0022", "v": "SAME", "i": 90332}
+{"k": "a0023", "v": "SAME", "i": 90362}
+{"k": "a0024", "v": "SAME", "i": 90372}
+{"k": "a0025", "v": "SAME", "i": 90383}
+{"k": "a0026", "v": "SAME", "i": 90384}
+{"k": "a0027", "v": "SAME", "i": 90385}
+{"k": "a0028", "v": "SAME", "i": 90387}
+{"k": "a0029", "v": "SAME", "i": 90395}
+{"k": "a0030", "v": "SAME", "i": 90403}
+{"k": "a0031", "v": "SAME", "i": 90404}
+{"k": "a0032", "v": "SAME", "i": 90413}
+{"k": "a0033", "v": "SAME", "i": 90429}
+{"k": "a0034", "v": "SAME", "i": 90440}
+{"k": "a0035", "v": "SAME", "i": 90462}
+{"k": "a0036", "v": "SAME", "i": 90483}
+{"k": "a0037", "v": "SAME", "i": 90484}
+{"k": "a0038", "v": "SAME", "i": 90506}
+{"k": "a0039", "v": "SAME", "i": 90507}
+{"k": "a0040", "v": "SAME", "i": 90728}
+{"k": "a0041", "v": "KEEP", "s": "chem", "f": "MC", "q": "Which of the following minerals is a source of iron?", "c": {"W": "Bauxite", "X": "Hematite", "Y": "Malachite", "Z": "Galena"}, "a": {"t": "Hematite", "l": "X"}, "play": true, "note": "Stem was cut off at 'iro'; completed as 'iron' (the only reading that fits the choices and key). Sibling lead and copper questions are stored."}
+{"k": "a0042", "v": "KEEP", "s": "chem", "f": "SA", "q": "A gaseous organic compound that is best known for its use in preservative solutions has the chemical formula HCHO.", "a": {"t": ""}, "x": "Unreadable after conversion", "note": "Stem cut off after the formula; the ask and key were lost (the parsed answer belongs to another question). Likely formaldehyde."}
+{"k": "a0043", "v": "SAME", "i": 90934}
+{"k": "a0044", "v": "SAME", "i": 90997}
+{"k": "a0045", "v": "SAME", "i": 91038}
+{"k": "a0046", "v": "SAME", "i": 91045}
+{"k": "a0047", "v": "SAME", "i": 91061}
+{"k": "a0048", "v": "NOISE", "why": "Ramie question cut off mid-sentence, run together with the stored plutonium-238 question (91089)"}
+{"k": "a0049", "v": "SAME", "i": 91593}
+{"k": "a0050", "v": "SAME", "i": 91636}
+{"k": "a0051", "v": "SAME", "i": 91647}
+{"k": "a0052", "v": "SAME", "i": 91693}
+{"k": "a0053", "v": "SAME", "i": 91695}
+{"k": "a0054", "v": "KEEP", "s": "bio", "f": "SA", "q": "This large bird of prey is related to the eagle. The bird is found on all continents. Three species, the swallow-tailed, white-tailed and the Mississippi are found in North America. Name this bird.", "a": {"t": ""}, "x": "No answer in the packet", "note": "Key lost (parsed answer is the next question's); almost certainly KITE. Text ended at 'Name this'."}
+{"k": "a0055", "v": "KEEP", "s": "bio", "f": "SA", "q": "Members of the order Apodes, these elongated slender fishes are without pelvic fins and in some species lack pectoral or median", "a": {"t": ""}, "x": "Unreadable after conversion", "note": "Cut off mid-sentence; likely eels."}
+{"k": "a0056", "v": "SAME", "i": 91986}
+{"k": "a0057", "v": "SAME", "i": 92808}
+{"k": "a0058", "v": "SAME", "i": 92837}
+{"k": "a0059", "v": "KEEP", "s": "phys", "f": "MC", "q": "Three resistors which have different values are connected in series. Which one of the following statements is correct?", "c": {"W": "The potential drop across all three resistors is the same.", "X": "The same current passes through all three resistors.", "Y": "The same power is dissipated by all three resistors."}, "a": {"t": "The same current passes through all three resistors.", "l": "X"}, "play": true, "note": "Printed with three choices only (w, x, y)."}
+{"k": "a0060", "v": "SAME", "i": 124981}
+{"k": "a0061", "v": "SAME", "i": 124983}
+{"k": "a0062", "v": "SAME", "i": 124986, "note": "Parsed key (medullary cavity) is wrong; stored key cancellous bone is right."}
+{"k": "a0063", "v": "SAME", "i": 124989}
+{"k": "a0064", "v": "SAME", "i": 124991}
+{"k": "a0065", "v": "SAME", "i": 124996}
+{"k": "a0066", "v": "SAME", "i": 125001}
+{"k": "a0067", "v": "SAME", "i": 125005}
+{"k": "a0068", "v": "SAME", "i": 125024}
+{"k": "a0069", "v": "SAME", "i": 69136}
+{"k": "a0070", "v": "SAME", "i": 69127}
+{"k": "a0071", "v": "SAME", "i": 15074}
+{"k": "a0072", "v": "SAME", "i": 15078}
+{"k": "a0073", "v": "SAME", "i": 15136}
+{"k": "a0074", "v": "SAME", "i": 69152}
+{"k": "a0075", "v": "SAME", "i": 15175}
+{"k": "a0076", "v": "SAME", "i": 15176}
+{"k": "a0077", "v": "SAME", "i": 15217}
+{"k": "a0078", "v": "SAME", "i": 15235}
+{"k": "a0079", "v": "SAME", "i": 15260}
+{"k": "a0080", "v": "SAME", "i": 15315}
+{"k": "a0081", "v": "SAME", "i": 15323}
+{"k": "a0082", "v": "SAME", "i": 15354}
+{"k": "a0083", "v": "SAME", "i": 15355}
+{"k": "a0084", "v": "SAME", "i": 15318}
+{"k": "a0085", "v": "SAME", "i": 69181}
+{"k": "a0086", "v": "SAME", "i": 15381}
+{"k": "a0087", "v": "SAME", "i": 15390}
+{"k": "a0088", "v": "SAME", "i": 15398}
+{"k": "a0089", "v": "SAME", "i": 15409}
+{"k": "a0090", "v": "SAME", "i": 15469}
+{"k": "a0091", "v": "SAME", "i": 15473}
+{"k": "a0092", "v": "SAME", "i": 15521}
+{"k": "a0093", "v": "SAME", "i": 15549}
+{"k": "a0094", "v": "SAME", "i": 15561}
+{"k": "a0095", "v": "SAME", "i": 15608}
+{"k": "a0096", "v": "SAME", "i": 69216}
+{"k": "a0097", "v": "SAME", "i": 15632}
+{"k": "a0098", "v": "SAME", "i": 48554}
+{"k": "a0099", "v": "KEEP", "s": "chem", "f": "MC", "q": "Which of the following oxyacids would you expect to be the strongest?", "c": {"W": "HNO", "X": "HNO2", "Y": "HNO3", "Z": "HNO4"}, "a": {"t": "HNO4", "l": "Z"}, "x": "Wrong or unusable: a wrong key, broken text or no single right answer", "note": "Parsed letter W disagrees with the key text HNO4 (choice Z). HNO3 is the strongest nitrogen oxyacid; HNO4 (peroxynitric acid) is weak, so the key looks wrong, or the choices were damaged (perhaps meant to be a chlorine series). Not fixable with certainty."}
+{"k": "a0100", "v": "SAME", "i": 46857}
+{"k": "a0101", "v": "KEEP", "s": "math", "f": "SA", "q": "If f(x) = 2x + 1, what is f(f(2))?", "a": {"t": "11"}, "play": true, "note": "f(2) = 5, f(5) = 11."}
+{"k": "a0102", "v": "SAME", "i": 46994}
+{"k": "a0103", "v": "KEEP", "s": "math", "f": "SA", "q": "If f(x) = 2x + 3 and g(x) = 2x + 4, find f(g(x)).", "a": {"t": "4x + 11"}, "play": true, "note": "f(g(x)) = 2(2x + 4) + 3 = 4x + 11."}
+{"k": "a0104", "v": "SAME", "i": 47077}
+{"k": "a0105", "v": "SAME", "i": 34944}
+{"k": "a0106", "v": "SAME", "i": 35019}
+{"k": "a0107", "v": "SAME", "i": 69889}
+{"k": "a0108", "v": "SAME", "i": 35178}
+{"k": "a0109", "v": "SAME", "i": 69903}
+{"k": "a0110", "v": "SAME", "i": 35345}
+{"k": "a0111", "v": "KEEP", "s": "math", "f": "SA", "q": "If log_3(4) × log_16(x) = 3, what is x?", "a": {"t": "729"}, "play": true, "note": "log_3(4) log_16(x) = ln x / (2 ln 3) = 3, so x = 3^6 = 729."}
+{"k": "a0112", "v": "SAME", "i": 35510}
+{"k": "a0113", "v": "SAME", "i": 35511}
+{"k": "a0114", "v": "SAME", "i": 15715}
+{"k": "a0115", "v": "SAME", "i": 15743}
+{"k": "a0116", "v": "SAME", "i": 15749}
+{"k": "a0117", "v": "SAME", "i": 15779}
+{"k": "a0118", "v": "SAME", "i": 15794}
+{"k": "a0119", "v": "SAME", "i": 15870}
+{"k": "a0120", "v": "SAME", "i": 15894}
+{"k": "a0121", "v": "SAME", "i": 15945}
+{"k": "a0122", "v": "SAME", "i": 16157}
+{"k": "a0123", "v": "SAME", "i": 16165}
+{"k": "a0124", "v": "SAME", "i": 16170}
+{"k": "a0125", "v": "SAME", "i": 16171}
+{"k": "a0126", "v": "SAME", "i": 16186}
+{"k": "a0127", "v": "SAME", "i": 16197}
+{"k": "a0128", "v": "SAME", "i": 16230}
+{"k": "a0129", "v": "SAME", "i": 16273}
+{"k": "a0130", "v": "SAME", "i": 16289}
+{"k": "a0131", "v": "SAME", "i": 16306}
+{"k": "a0132", "v": "SAME", "i": 16311}
+{"k": "a0133", "v": "SAME", "i": 16384}
+{"k": "a0134", "v": "SAME", "i": 86830}
+{"k": "a0135", "v": "SAME", "i": 16461}
+{"k": "a0136", "v": "SAME", "i": 70582}
+{"k": "a0137", "v": "SAME", "i": 70585}
+{"k": "a0138", "v": "SAME", "i": 16707}
+{"k": "a0139", "v": "SAME", "i": 16746}
+{"k": "a0140", "v": "SAME", "i": 16773}
+{"k": "a0141", "v": "SAME", "i": 16812}
+{"k": "a0142", "v": "SAME", "i": 16866}
+{"k": "a0143", "v": "SAME", "i": 16871, "note": "Parsed key 3, 2, 1 is wrong; the stored 1,3,2 is right (graptolites ~320 Ma, ammonites 66 Ma, multituberculates ~35 Ma)."}
+{"k": "a0144", "v": "SAME", "i": 17334}
+{"k": "a0145", "v": "SAME", "i": 17604}
+{"k": "a0146", "v": "KEEP", "s": "math", "f": "SA", "q": "If f(x) = 4x^2 - 5x + 14 and g(x) = 2x^2, what is g(f(2))?", "a": {"t": "800"}, "play": true, "note": "f(2) = 20, g(20) = 800."}
+{"k": "a0147", "v": "KEEP", "s": "math", "f": "SA", "q": "If f(x) = 6x^2 - 3x + 17, what is f(4)?", "a": {"t": "101"}, "play": true, "note": "96 - 12 + 17 = 101."}
+{"k": "a0148", "v": "SAME", "i": 53510}
+{"k": "a0149", "v": "KEEP", "s": "math", "f": "SA", "q": "What is the sum from n = 0 to n = 11 of e^(iπn/6)?", "a": {"t": "0"}, "play": true, "note": "Sum of the twelve 12th roots of unity is 0."}
+{"k": "a0150", "v": "SAME", "i": 51839}
+{"k": "a0151", "v": "KEEP", "s": "math", "f": "SA", "q": "If f(x) = sin^2 x + cos x and g(x) = 15x^2 + 2x - 30, what is the value of g(f(π/2))?", "a": {"t": "-13"}, "play": true, "note": "f(π/2) = 1, g(1) = -13."}
+{"k": "a0152", "v": "KEEP", "s": "math", "f": "SA", "q": "What is the value of ∫_(-π/2)^(π/2) x^3 cos(x) dx?", "a": {"t": "0"}, "play": true, "note": "Odd integrand over a symmetric interval."}
+{"k": "a0153", "v": "SAME", "i": 5051}
+{"k": "a0154", "v": "SAME", "i": 5052}
+{"k": "a0155", "v": "SAME", "i": 5246}
+{"k": "a0156", "v": "SAME", "i": 45862}
+{"k": "a0157", "v": "SAME", "i": 46117}
+{"k": "a0158", "v": "SAME", "i": 46131}
+{"k": "a0159", "v": "SAME", "i": 46173}
+{"k": "a0160", "v": "KEEP", "s": "math", "f": "SA", "q": "What is the derivative of e^(3x^2)?", "a": {"t": "6x*e^(3x^2)"}, "play": true}
+{"k": "a0161", "v": "KEEP", "s": "math", "f": "SA", "q": "What is (2 + i)(3 - 2i)?", "a": {"t": "8 - i"}, "play": true, "note": "6 - 4i + 3i + 2 = 8 - i."}
+{"k": "a0162", "v": "SAME", "i": 46431}
+{"k": "a0163", "v": "KEEP", "s": "math", "f": "SA", "q": "Let f(x) = (x - 2)^2 + 5 and g(x) = √x. What is f(g(4)) - g(f(4))?", "a": {"t": "2"}, "play": true, "note": "f(g(4)) = f(2) = 5; g(f(4)) = √9 = 3; difference 2."}
+{"k": "a0164", "v": "SAME", "i": 46580}
+{"k": "a0165", "v": "KEEP", "s": "math", "f": "MC", "q": "Which of the following is equivalent to e^(iπ/6)?", "c": {"W": "1/2 + i√3/2", "X": "1/2 - i√3/2", "Y": "√3/2 + i/2", "Z": "√3/2 - i/2"}, "a": {"t": "√3/2 + i/2", "l": "Y"}, "play": true, "note": "cos 30° + i sin 30°."}
+{"k": "a0166", "v": "SAME", "i": 46732}
+{"k": "a0167", "v": "SAME", "i": 38447}
+{"k": "a0168", "v": "SAME", "i": 38652}
+{"k": "a0169", "v": "SAME", "i": 5847}
+{"k": "a0170", "v": "KEEP", "s": "math", "f": "SA", "q": "What is (1 + i√3)^8?", "a": {"t": "-128 + 128√3i", "ac": ["-128 + 128*sqrt(3)*i"]}, "play": true, "note": "2^8 e^(i 8π/3) = 256(-1/2 + i√3/2)."}
+{"k": "a0171", "v": "SAME", "i": 6181}
+{"k": "a0172", "v": "KEEP", "s": "math", "f": "SA", "q": "What is log_3(7) × log_7(81)?", "a": {"t": "4"}, "play": true, "note": "Change of base gives log_3(81) = 4."}
+{"k": "a0173", "v": "SAME", "i": 3393}
+{"k": "a0174", "v": "SAME", "i": 69543}
+{"k": "a0175", "v": "KEEP", "s": "math", "f": "SA", "q": "Find f(g(4)) if f(x) = 3x - 2 and g(x) = x^2.", "a": {"t": "46"}, "play": true, "note": "g(4) = 16, f(16) = 46."}
+{"k": "a0176", "v": "SAME", "i": 3751}
+{"k": "a0177", "v": "KEEP", "s": "math", "f": "SA", "q": "What is the magnitude of (1 + 2i)^8?", "a": {"t": "625"}, "play": true, "note": "(√5)^8 = 625."}
+{"k": "a0178", "v": "SAME", "i": 54737}
+{"k": "a0179", "v": "SAME", "i": 7025}
+{"k": "a0180", "v": "SAME", "i": 7033}
+{"k": "a0181", "v": "SAME", "i": 7178}
+{"k": "a0182", "v": "SAME", "i": 7207}
+{"k": "a0183", "v": "SAME", "i": 7298}
+{"k": "a0184", "v": "SAME", "i": 7351}
+{"k": "a0185", "v": "SAME", "i": 8585}
+{"k": "a0186", "v": "SAME", "i": 8664}
+{"k": "a0187", "v": "SAME", "i": 8686}
+{"k": "a0188", "v": "SAME", "i": 8730}
+{"k": "a0189", "v": "SAME", "i": 8771}
+{"k": "a0190", "v": "SAME", "i": 8837, "note": "Parsed key 4B is garbled; stored 4B/(9A) is right."}
+{"k": "a0191", "v": "SAME", "i": 8892}
+{"k": "a0192", "v": "SAME", "i": 85857}
+{"k": "a0193", "v": "SAME", "i": 53548}
+{"k": "a0194", "v": "SAME", "i": 9999}
+{"k": "a0195", "v": "KEEP", "s": "math", "f": "SA", "q": "What is the derivative of e^(x^2)?", "a": {"t": "2x*e^(x^2)", "ac": ["2xe^(x^2)"]}, "play": true}
+{"k": "a0196", "v": "SAME", "i": 43769}
+{"k": "a0197", "v": "SAME", "i": 55463}
+{"k": "a0198", "v": "SAME", "i": 118103}
+{"k": "a0199", "v": "SAME", "i": 96057}
+{"k": "a0200", "v": "SAME", "i": 71357}
+{"k": "a0201", "v": "KEEP", "s": "math", "f": "SA", "q": "What is l →1 −1 l ()", "a": {"t": "1"}, "x": "Unreadable after conversion"}
+{"k": "a0202", "v": "KEEP", "s": "math", "f": "MC", "q": "Which of the following is not a deficient number?", "c": {"W": "27", "X": "223", "Y": "224", "Z": "259"}, "a": {"t": "224", "l": "Y"}, "play": true, "note": "Checked: sigma(224)=504>448 is abundant; 27, 223, 259 are deficient. Stray 'TOSS-UP' removed from choice X."}
+{"k": "a0203", "v": "COPY", "i": 119183}
+{"k": "a0204", "v": "KEEP", "s": "math", "f": "SA", "q": "Evaluate ∫_(-π)^π x^3 sin(x^2) dx.", "a": {"t": "0"}, "play": true, "note": "Odd integrand; parenthetical explanation dropped from key."}
+{"k": "a0205", "v": "KEEP", "s": "math", "f": "SA", "q": "What is ∫ e^(x + e^x) dx?", "a": {"t": "e^(e^x)", "ac": ["e^(e^x) + C"]}, "play": true, "note": "Stored as MC in parse but has no choices, so short answer. Substituting u = e^x gives e^(e^x); exponent read as x + e^x from the garbled text and the key."}
+{"k": "a0206", "v": "SAME", "i": 55752}
+{"k": "a0207", "v": "KEEP", "s": "math", "f": "MC", "q": "Which of the following is equivalent to ln(-3)?", "c": {"W": "ln(3) + πi", "X": "ln(3) − πi", "Y": "ln(3) · ln(πi)", "Z": "ln(3) / ln(πi)"}, "a": {"t": "ln(3) + πi", "l": "W"}, "play": true, "note": "Principal value is ln 3 + πi; X is another branch, so a pedant could dispute. Spoken readings removed and choices rebuilt from them."}
+{"k": "a0208", "v": "SAME", "i": 11479}
+{"k": "a0209", "v": "SAME", "i": 13054}
+{"k": "a0210", "v": "SAME", "i": 13608}
+{"k": "a0211", "v": "SAME", "i": 70503}
+{"k": "a0212", "v": "SAME", "i": 13824}
+{"k": "a0213", "v": "SAME", "i": 13850}
+{"k": "a0214", "v": "SAME", "i": 13853}
+{"k": "a0215", "v": "SAME", "i": 13867}
+{"k": "a0216", "v": "SAME", "i": 13883}
+{"k": "a0217", "v": "SAME", "i": 13927}
+{"k": "a0218", "v": "SAME", "i": 13936}
+{"k": "a0219", "v": "SAME", "i": 13968}
+{"k": "a0220", "v": "SAME", "i": 14021}
+{"k": "a0221", "v": "SAME", "i": 70527}
+{"k": "a0222", "v": "SAME", "i": 14047}
+{"k": "a0223", "v": "SAME", "i": 14092}
+{"k": "a0224", "v": "SAME", "i": 14132}
+{"k": "a0225", "v": "SAME", "i": 14163}
+{"k": "a0226", "v": "SAME", "i": 14172}
+{"k": "a0227", "v": "SAME", "i": 14210}
+{"k": "a0228", "v": "SAME", "i": 14236}
+{"k": "a0229", "v": "SAME", "i": 14264}
+{"k": "a0230", "v": "SAME", "i": 14265}
+{"k": "a0231", "v": "SAME", "i": 14280}
+{"k": "a0232", "v": "SAME", "i": 14281}
+{"k": "a0233", "v": "SAME", "i": 70550}
+{"k": "a0234", "v": "SAME", "i": 14300}
+{"k": "a0235", "v": "SAME", "i": 14316}
+{"k": "a0236", "v": "SAME", "i": 70552}
+{"k": "a0237", "v": "SAME", "i": 14319}
+{"k": "a0238", "v": "SAME", "i": 14345}
+{"k": "a0239", "v": "SAME", "i": 14394}
+{"k": "a0240", "v": "SAME", "i": 14402}
+{"k": "a0241", "v": "SAME", "i": 14489}
+{"k": "a0242", "v": "SAME", "i": 14570}
+{"k": "a0243", "v": "SAME", "i": 14601}
+{"k": "a0244", "v": "SAME", "i": 96049}
+{"k": "a0245", "v": "SAME", "i": 14606}
+{"k": "a0246", "v": "SAME", "i": 14634}
+{"k": "a0247", "v": "SAME", "i": 14660}
+{"k": "a0248", "v": "KEEP", "s": "math", "f": "SA", "q": "If log_2 x = 17, then what is log_x 4?", "a": {"t": "2/17"}, "play": true}
+{"k": "a0249", "v": "SAME", "i": 14683}
+{"k": "a0250", "v": "SAME", "i": 14916}
+{"k": "a0251", "v": "SAME", "i": 14959}
+{"k": "a0252", "v": "SAME", "i": 14960}
+{"k": "a0253", "v": "SAME", "i": 14982}
+{"k": "a0254", "v": "SAME", "i": 48145}
+{"k": "a0255", "v": "SAME", "i": 48363}
+{"k": "a0256", "v": "KEEP", "s": "math", "f": "SA", "q": "If f(x) = 2x^2 and g(x) = x + 3, what is f(g(2))?", "a": {"t": "50"}, "play": true, "note": "g(2)=5, f(5)=50. Point value and subject tag removed."}
+{"k": "a0257", "v": "SAME", "i": 41184}
+{"k": "a0258", "v": "SAME", "i": 41246}
+{"k": "a0259", "v": "SAME", "i": 18898}
+{"k": "a0260", "v": "KEEP", "s": "math", "f": "SA", "q": "Find f(g(4)) if f(x) = 3x − 2 and g(x) = x^2.", "a": {"t": "46"}, "play": true, "note": "g(4)=16, 3*16-2=46."}
+{"k": "a0261", "v": "SAME", "i": 22125}
+{"k": "a0262", "v": "SAME", "i": 71132}
+{"k": "a0263", "v": "SAME", "i": 41928}
+{"k": "a0264", "v": "SAME", "i": 42079}
+{"k": "a0265", "v": "KEEP", "s": "math", "f": "MC", "q": "What is the value of (∛3)^6?", "c": {"W": "3", "X": "9", "Y": "27", "Z": "81"}, "a": {"t": "9", "l": "X"}, "play": true, "note": "Cube root index lost in the parse; the reading 'the cube root of 3 to the power of 6' gives (∛3)^6 = 9. Author tag removed."}
+{"k": "a0266", "v": "KEEP", "s": "math", "f": "MC", "q": "What is ∫_0^1 (8x^3 - 6x^5) dx?", "c": {"W": "0", "X": "1", "Y": "2", "Z": "3"}, "a": {"t": "1", "l": "X"}, "play": true, "note": "2 - 1 = 1."}
+{"k": "a0267", "v": "SAME", "i": 45188}
+{"k": "a0268", "v": "SAME", "i": 22250}
+{"k": "a0269", "v": "KEEP", "s": "math", "f": "SA", "q": "What is the sum from n = 0 to infinity of 3(1/4)^n?", "a": {"t": "4"}, "play": true, "note": "3/(1-1/4)=4."}
+{"k": "a0270", "v": "SAME", "i": 22183}
+{"k": "a0271", "v": "SAME", "i": 71060}
+{"k": "a0272", "v": "SAME", "i": 22857}
+{"k": "a0273", "v": "SAME", "i": 86998}
+{"k": "a0274", "v": "SAME", "i": 71028}
+{"k": "a0275", "v": "SAME", "i": 86983}
+{"k": "a0276", "v": "SAME", "i": 68336}
+{"k": "a0277", "v": "SAME", "i": 68347}
+{"k": "a0278", "v": "SAME", "i": 68349}
+{"k": "a0279", "v": "SAME", "i": 68358}
+{"k": "a0280", "v": "KEEP", "s": "math", "f": "SA", "q": "What is ∫_0^(π/2) 1/(1 + tan x) dx?", "a": {"t": "π/4"}, "play": true, "note": "Parsed key was 'π', fraction lost; the integral is π/4 (symmetry x -> π/2 - x)."}
+{"k": "a0281", "v": "SAME", "i": 68377}
+{"k": "a0282", "v": "SAME", "i": 68391}
+{"k": "a0283", "v": "SAME", "i": 68400}
+{"k": "a0284", "v": "SAME", "i": 68416}
+{"k": "a0285", "v": "SAME", "i": 68427}
+{"k": "a0286", "v": "SAME", "i": 68444}
+{"k": "a0287", "v": "SAME", "i": 124941, "note": "parsed key 15 is garbled; stored copy has 15√π/8"}
+{"k": "a0288", "v": "KEEP", "s": "math", "f": "SA", "q": "Let x = e^(2iπ/9). What is ∏_(k=0)^8 (2 − x^k)?", "a": {"t": "511"}, "play": true, "note": "product of (2 − x^k) over all 9th roots of unity = 2^9 − 1 = 511"}
+{"k": "a0289", "v": "SAME", "i": 68502}
+{"k": "a0290", "v": "SAME", "i": 68508}
+{"k": "a0291", "v": "SAME", "i": 68546}
+{"k": "a0292", "v": "SAME", "i": 67979}
+{"k": "a0293", "v": "KEEP", "s": "math", "f": "SA", "q": "What is 12^12 (mod 11)?", "a": {"t": "1"}, "play": true, "note": "12 ≡ 1 mod 11"}
+{"k": "a0294", "v": "SAME", "i": 124945}
+{"k": "a0295", "v": "KEEP", "s": "math", "f": "SA", "q": "How many solutions exist for the equation (7 − x)^(x^2 − 8x + 15) = 1?", "a": {"t": "3"}, "play": true, "note": "exponent 0 at x = 3, 5; base 1 at x = 6; x = 8 gives (−1)^15 = −1"}
+{"k": "a0296", "v": "KEEP", "s": "math", "f": "SA", "q": "If 25!/(23! + x!) = 24, what is the value of x?", "a": {"t": "24"}, "play": true, "note": "25·23! = 23! + x! gives x! = 24!"}
+{"k": "a0297", "v": "SAME", "i": 47147}
+{"k": "a0298", "v": "KEEP", "s": "math", "f": "SA", "q": "Using the long scale, how many zeros does the product of two billion and 5 trillion have, and what is the sum of all the digits?", "a": {"t": "31, 1"}, "x": "A joke question", "note": "SMH boss-battle joke round (excluded as in earlier passes); stored as MC with no choices; long scale: 2×10^12 · 5×10^18 = 10^31, digit sum 1"}
+{"k": "a0299", "v": "KEEP", "s": "bio", "f": "SA", "q": "Ballet dancers are commonly asked to stand on their toes while dancing. What part of their body is responsible for keeping them upright?", "a": {"t": "Their toes"}, "x": "A joke question", "note": "SMH boss-battle joke round; printed MC with no choices"}
+{"k": "a0300", "v": "KEEP", "s": "bio", "f": "SA", "q": "Peter is uniquely good at middle school science bowl because since birth, whenever he hears the word seismometer, he buzzes and responds with “3”. What is the name for this type of response?", "a": {"t": "Fixed action pattern"}, "x": "A joke question", "note": "SMH boss-battle joke round; printed MC with no choices"}
+{"k": "a0301", "v": "KEEP", "s": "chem", "f": "SA", "q": "The Haber-Bosch process, often catalyzed with iron, reacts diatomic nitrogen and diatomic hydrogen to produce a simple nitrogen compound with trigonal pyramidal molecular geometry. What is the name of this compound’s conjugate acid?", "a": {"t": "Ammonium"}, "x": "A joke question", "note": "SMH boss-battle joke round; the question itself is sound (NH3 → NH4+)"}
+{"k": "a0302", "v": "SAME", "i": 51083}
+{"k": "a0303", "v": "SAME", "i": 70848}
+{"k": "a0304", "v": "KEEP", "s": "math", "f": "SA", "q": "What is the integral from π/2 to 15π/2 of sin(x/2)?", "a": {"t": "0"}, "play": true, "note": "−2[cos(15π/4) − cos(π/4)] = 0"}
+{"k": "a0305", "v": "KEEP", "s": "math", "f": "SA", "q": "If a^2 + b = 6 and a + b^2 = 7, then what is the value of a^2b^2 + a^3 + b^3 + ab?", "a": {"t": "42"}, "play": true, "note": "it is (a^2 + b)(a + b^2) = 42"}
+{"k": "a0306", "v": "SAME", "i": 51367}
+{"k": "a0307", "v": "SAME", "i": 70848, "note": "same question as a0303 in this file"}
+{"k": "a0308", "v": "SAME", "i": 23050, "note": "stored copy's text is cut off before choice 4"}
+{"k": "a0309", "v": "SAME", "i": 23067}
+{"k": "a0310", "v": "KEEP", "s": "math", "f": "SA", "q": "Compute ∫_(π/4)^(9π/4) (sin^2 x + cos^2 x) dx.", "a": {"t": "2π"}, "play": true, "note": "integrand is 1 over an interval of length 2π"}
+{"k": "a0311", "v": "KEEP", "s": "math", "f": "SA", "q": "What is lim_(x→0) (sin x − x)/x^3?", "a": {"t": "-1/6"}, "play": true, "note": "wrong key: packet's -1 is wrong; Taylor sin x = x − x^3/6 + … gives -1/6"}
+{"k": "a0312", "v": "KEEP", "s": "math", "f": "SA", "q": "If f(x) = e^x x^2, what is f′(x)?", "a": {"t": "e^x(x^2 + 2x)"}, "play": true, "note": "packet's key was lost; product rule gives e^x x^2 + 2x e^x; read f(x) as e^x times x^2"}
+{"k": "a0313", "v": "SAME", "i": 23153}
+{"k": "a0314", "v": "SAME", "i": 23174}
+{"k": "a0315", "v": "SAME", "i": 23189}
+{"k": "a0316", "v": "SAME", "i": 69327}
+{"k": "a0317", "v": "KEEP", "s": "math", "f": "SA", "q": "Calculate (1 + i√3)^3.", "a": {"t": "-8"}, "play": true, "note": "(2 cis 60°)^3 = 8 cis 180° = -8"}
+{"k": "a0318", "v": "SAME", "i": 23331}
+{"k": "a0319", "v": "SAME", "i": 69349}
+{"k": "a0320", "v": "SAME", "i": 23477}
+{"k": "a0321", "v": "SAME", "i": 23480}
+{"k": "a0322", "v": "SAME", "i": 23483}
+{"k": "a0323", "v": "KEEP", "s": "math", "f": "SA", "q": "Evaluate Γ(15)/Γ(12).", "a": {"t": "2184"}, "play": true, "note": "14·13·12 = 2184"}
+{"k": "a0324", "v": "SAME", "i": 23546}
+{"k": "a0325", "v": "SAME", "i": 23570}
+{"k": "a0326", "v": "SAME", "i": 23637}
+{"k": "a0327", "v": "SAME", "i": 69376}
+{"k": "a0328", "v": "SAME", "i": 69377}
+{"k": "a0329", "v": "SAME", "i": 23721}
+{"k": "a0330", "v": "SAME", "i": 69385}
+{"k": "a0331", "v": "SAME", "i": 23786}
+{"k": "a0332", "v": "SAME", "i": 23801}
+{"k": "a0333", "v": "SAME", "i": 23827}
+{"k": "a0334", "v": "KEEP", "s": "math", "f": "SA", "q": "Evaluate ∫_0^1 e^x dx.", "a": {"t": "e − 1"}, "play": true}
+{"k": "a0335", "v": "SAME", "i": 10296}
+{"k": "a0336", "v": "SAME", "i": 10410}
+{"k": "a0337", "v": "SAME", "i": 10493}
+{"k": "a0338", "v": "SAME", "i": 10517}
+{"k": "a0339", "v": "KEEP", "s": "math", "f": "SA", "q": "Compute ∫_0^(π/2) sin^2 θ cos^3 θ dθ.", "a": {"t": "2/15"}, "play": true, "note": "u = sin θ: 1/3 − 1/5 = 2/15"}
+{"k": "a0340", "v": "SAME", "i": 10639, "note": "packet key as parsed (2, 3, 1) differs from stored (3, 2, 1); silica is polar so the stored 3, 2, 1 is right"}
+{"k": "a0341", "v": "SAME", "i": 10680}
+{"k": "a0342", "v": "SAME", "i": 10794}
+{"k": "a0343", "v": "SAME", "i": 10837}
+{"k": "a0344", "v": "SAME", "i": 23897, "note": "parsed key is the first choice, not the packet's; stored copy says Nasal congestion"}
+{"k": "a0345", "v": "SAME", "i": 23989}
+{"k": "a0346", "v": "SAME", "i": 23993}
+{"k": "a0347", "v": "SAME", "i": 24056}
+{"k": "a0348", "v": "SAME", "i": 69744}
+{"k": "a0349", "v": "SAME", "i": 69745}
+{"k": "a0350", "v": "SAME", "i": 24198}
+{"k": "a0351", "v": "SAME", "i": 24318}
+{"k": "a0352", "v": "SAME", "i": 24422}
+{"k": "a0353", "v": "SAME", "i": 69780}
+{"k": "a0354", "v": "SAME", "i": 8027}
+{"k": "a0355", "v": "KEEP", "s": "math", "f": "SA", "q": "If x + 1/x = 3, what is x^4 + 1/x^4?", "a": {"t": "47"}, "play": true, "note": "text rebuilt from garbled stacked fractions; x^2 + 1/x^2 = 7, so 49 − 2 = 47"}
+{"k": "a0356", "v": "SAME", "i": 8174}
+{"k": "a0357", "v": "SAME", "i": 8258}
+{"k": "a0358", "v": "KEEP", "s": "math", "f": "SA", "q": "What is the value of (√3 + i)^7?", "a": {"t": "-64√3 - 64i"}, "play": true, "note": "packet key '4 4i' is garbled; (2 cis 30°)^7 = 128 cis 210° = −64√3 − 64i", "ac": ["-64(√3 + i)"]}
+{"k": "a0359", "v": "SAME", "i": 32764}
+{"k": "a0360", "v": "SAME", "i": 26172, "note": "packet says 2-mm wide wire; stored copy says radius 1 mm (same wire)"}
+{"k": "a0361", "v": "SAME", "i": 27252}
+{"k": "a0362", "v": "SAME", "i": 27554}
+{"k": "a0363", "v": "SAME", "i": 70005}
+{"k": "a0364", "v": "KEEP", "s": "math", "f": "SA", "q": "Evaluate ∫_0^√π x sin(x^2) dx.", "a": {"t": "1"}, "play": true, "note": "½[−cos x^2] from 0 to √π = 1"}
+{"k": "a0365", "v": "SAME", "i": 29706}
+{"k": "a0366", "v": "SAME", "i": 29715}
+{"k": "a0367", "v": "SAME", "i": 29729}
+{"k": "a0368", "v": "SAME", "i": 29767}
+{"k": "a0369", "v": "SAME", "i": 29772}
+{"k": "a0370", "v": "SAME", "i": 29814}
+{"k": "a0371", "v": "SAME", "i": 70034}
+{"k": "a0372", "v": "SAME", "i": 70039}
+{"k": "a0373", "v": "SAME", "i": 29892}
+{"k": "a0374", "v": "SAME", "i": 70045}
+{"k": "a0375", "v": "SAME", "i": 29939}
+{"k": "a0376", "v": "SAME", "i": 30051}
+{"k": "a0377", "v": "SAME", "i": 30061}
+{"k": "a0378", "v": "SAME", "i": 45152}
+{"k": "a0379", "v": "KEEP", "s": "math", "f": "SA", "q": "If 3x − 4y = 5, what is the value of 2^(3x)/2^(4y)?", "a": {"t": "32"}, "play": true, "note": "2^(3x − 4y) = 2^5"}
+{"k": "a0380", "v": "SAME", "i": 42438}
+{"k": "a0381", "v": "KEEP", "s": "math", "f": "SA", "q": "If f(x) = x + 2x, what is f(f(2))?", "a": {"t": "70"}, "x": "Unreadable after conversion", "note": "Function lost its exponent in conversion; as printed f(x)=3x gives 18, not the key 70."}
+{"k": "a0382", "v": "SAME", "i": 42492}
+{"k": "a0383", "v": "SAME", "i": 68834}
+{"k": "a0384", "v": "SAME", "i": 68840}
+{"k": "a0385", "v": "KEEP", "s": "math", "f": "SA", "q": "What is lim_(x→2) (x^6 − 64)/(x^2 − 4)?", "a": {"t": "48"}, "play": true}
+{"k": "a0386", "v": "SAME", "i": 42637}
+{"k": "a0387", "v": "SAME", "i": 68856}
+{"k": "a0388", "v": "SAME", "i": 68867}
+{"k": "a0389", "v": "SAME", "i": 42887}
+{"k": "a0390", "v": "SAME", "i": 42936}
+{"k": "a0391", "v": "SAME", "i": 42974}
+{"k": "a0392", "v": "SAME", "i": 68912}
+{"k": "a0393", "v": "SAME", "i": 86811}
+{"k": "a0394", "v": "SAME", "i": 31113}
+{"k": "a0395", "v": "SAME", "i": 31114}
+{"k": "a0396", "v": "KEEP", "s": "math", "f": "MC", "q": "What is the period of the function y = 10 cos(4πx + 5) + 6?", "c": {"W": "4π", "X": "π/2", "Y": "4", "Z": "½"}, "a": {"t": "½", "l": "Z"}, "play": true}
+{"k": "a0397", "v": "KEEP", "s": "math", "f": "SA", "q": "If f(x) = sin^2 x + cos x and g(x) = 15x^2 + 2x − 30, what is the value of g(f(π/2))?", "a": {"t": "-13"}, "play": true}
+{"k": "a0398", "v": "SAME", "i": 52189}
+{"k": "a0399", "v": "SAME", "i": 48974}
+{"k": "a0400", "v": "SAME", "i": 48991}
+{"k": "a0401", "v": "SAME", "i": 49123}
+{"k": "a0402", "v": "SAME", "i": 49776}
+{"k": "a0403", "v": "SAME", "i": 49934}
+{"k": "a0404", "v": "KEEP", "s": "math", "f": "SA", "q": "If y = x^2 + x, find dy/dx at x = 2.", "a": {"t": "5"}, "play": true}
+{"k": "a0405", "v": "SAME", "i": 49216}
+{"k": "a0406", "v": "SAME", "i": 49304}
+{"k": "a0407", "v": "SAME", "i": 49320}
+{"k": "a0408", "v": "SAME", "i": 49323}
+{"k": "a0409", "v": "SAME", "i": 49408}
+{"k": "a0410", "v": "SAME", "i": 69399}
+{"k": "a0411", "v": "SAME", "i": 6181}
+{"k": "a0412", "v": "SAME", "i": 54737}
+{"k": "a0413", "v": "SAME", "i": 73645}
+{"k": "a0414", "v": "SAME", "i": 54751}
+{"k": "a0415", "v": "SAME", "i": 71003}
+{"k": "a0416", "v": "SAME", "i": 54807}
+{"k": "a0417", "v": "SAME", "i": 54866}
+{"k": "a0418", "v": "SAME", "i": 96428}
+{"k": "a0419", "v": "SAME", "i": 54879}
+{"k": "a0420", "v": "SAME", "i": 54909}
+{"k": "a0421", "v": "SAME", "i": 55022}
+{"k": "a0422", "v": "SAME", "i": 55121}
+{"k": "a0423", "v": "SAME", "i": 20367}
+{"k": "a0424", "v": "SAME", "i": 125649}
+{"k": "a0425", "v": "SAME", "i": 63756}
+{"k": "a0426", "v": "KEEP", "s": "math", "f": "SA", "q": "Evaluate 11^2 + 21^2 + 31^2.", "a": {"t": "1523"}, "play": true}
+{"k": "a0427", "v": "SAME", "i": 64317}
+{"k": "a0428", "v": "SAME", "i": 64541}
+{"k": "a0429", "v": "SAME", "i": 64229}
+{"k": "a0430", "v": "SAME", "i": 65444}
+{"k": "a0431", "v": "SAME", "i": 64871}
+{"k": "a0432", "v": "SAME", "i": 64965}
+{"k": "a0433", "v": "SAME", "i": 66139}
+{"k": "a0434", "v": "KEEP", "s": "math", "f": "SA", "q": "If f of x equals 3x^2 – x + 2, what is f prime of 3?", "a": {"t": "17"}, "play": true}
+{"k": "a0435", "v": "KEEP", "s": "math", "f": "SA", "q": "If f of x equals 4x^2 – x + 3, what is f of –2?", "a": {"t": "21"}, "play": true}
+{"k": "a0436", "v": "SAME", "i": 66446}
+{"k": "a0437", "v": "SAME", "i": 67205}
+{"k": "a0438", "v": "SAME", "i": 85738}
+{"k": "a0439", "v": "SAME", "i": 67430}
+{"k": "a0440", "v": "SAME", "i": 56325}
+{"k": "a0441", "v": "KEEP", "s": "math", "f": "SA", "q": "Find the ratio of x to y if: (x − y)/(x + y) = 2/3.", "a": {"t": "5 TO 1"}, "play": true}
+{"k": "a0442", "v": "SAME", "i": 57269}
+{"k": "a0443", "v": "SAME", "i": 57287}
+{"k": "a0444", "v": "KEEP", "s": "math", "f": "SA", "q": "Solve the following expression when x = 4: (x^3/9)^(-1/2).", "a": {"t": "3/8"}, "play": true, "note": "Key printed as 'x = 3/8'; cut to the value."}
+{"k": "a0445", "v": "KEEP", "s": "math", "f": "SA", "q": "Determine the value of the following: ∑_(n=1)^17 (3n − 5).", "a": {"t": "374"}, "play": true}
+{"k": "a0446", "v": "KEEP", "s": "math", "f": "SA", "q": "Evaluate: ∫_(-1)^2 (x^3 + 1) dx.", "a": {"t": "6.75"}, "play": true, "note": "The printed bracket reading says the limits are -1 to 1 (which gives 2), but the symbols show upper limit 2 and the key 6.75 fits -1 to 2; kept as the symbols and key."}
+{"k": "a0447", "v": "SAME", "i": 57404}
+{"k": "a0448", "v": "KEEP", "s": "math", "f": "SA", "q": "Solve for x: (x – 3)(x + 5) = x^2 + x.", "a": {"t": "15"}, "play": true}
+{"k": "a0449", "v": "SAME", "i": 56879}
+{"k": "a0450", "v": "KEEP", "s": "math", "f": "SA", "q": "Solve the inequality −3 + |3 − 6x| < 2.", "a": {"t": "-1/3 < x < 4/3"}, "play": true}
+{"k": "a0451", "v": "SAME", "i": 57038}
+{"k": "a0452", "v": "SAME", "i": 57092}
+{"k": "a0453", "v": "KEEP", "s": "math", "f": "SA", "q": "Evaluate ∫_(-π/4)^(π/4) tan x dx.", "a": {"t": "0"}, "play": true}
+{"k": "a0454", "v": "KEEP", "s": "math", "f": "MC", "q": "Which of the following is equivalent to the expression: (x^2 – 2)^2?", "c": {"W": "x^4 + 4", "X": "x^4 – 4x + 4", "Y": "x^4 – 4x^2 + 4", "Z": "x^4 – 4"}, "a": {"t": "x^4 – 4x^2 + 4", "l": "Y"}, "play": true}
+{"k": "a0455", "v": "KEEP", "s": "math", "f": "SA", "q": "In the expansion of (1 – 5x)^3, what is the coefficient of x^2?", "a": {"t": "75"}, "play": true}
+{"k": "a0456", "v": "KEEP", "s": "math", "f": "SA", "q": "Evaluate ∑_(k=1)^30 (3k + 2).", "a": {"t": "1455"}, "play": true}
+{"k": "a0457", "v": "KEEP", "s": "math", "f": "SA", "q": "If sin θ + cos θ = 1/3, find sin 2θ.", "a": {"t": "-8/9"}, "play": true, "note": "Key lost in the parse; worked out: squaring gives 1 + sin 2θ = 1/9, so sin 2θ = -8/9."}
+{"k": "a0458", "v": "SAME", "i": 57246}
+{"k": "a0459", "v": "SAME", "i": 59017}
+{"k": "a0460", "v": "SAME", "i": 58469}
+{"k": "a0461", "v": "KEEP", "s": "math", "f": "SA", "q": "Evaluate y = 5x^2 + 4x^3 + 12 when x = -2.", "a": {"t": "0"}, "play": true}
+{"k": "a0462", "v": "SAME", "i": 73601}
+{"k": "a0463", "v": "KEEP", "s": "math", "f": "SA", "q": "Evaluate lim_(x→π/3) (sin x − √3/2)/(x − π/3).", "a": {"t": "1/2"}, "x": "Unreadable after conversion", "note": "Fraction lost in conversion; the numerator and denominator are reconstructed to fit the key 1/2 (derivative of sin x at π/3)."}
+{"k": "a0464", "v": "KEEP", "s": "math", "f": "MC", "q": "Which of the following is an equivalent form of 2/(3 + i)?", "c": {"W": "(3 – i)/4", "X": "(3 – i)/5", "Y": "(4 – i)/4", "Z": "(4 – i)/5"}, "a": {"t": "(3 – i)/5", "l": "X"}, "play": true}
+{"k": "a0465", "v": "KEEP", "s": "math", "f": "SA", "q": "Solve for x: 5 + √(x + 14) = x + 7.", "a": {"t": "2"}, "play": true}
+{"k": "a0466", "v": "KEEP", "s": "math", "f": "SA", "q": "If f(x) = -2x - e^x, what is the range of f'?", "a": {"t": "(-∞, -2)"}, "play": true}
+{"k": "a0467", "v": "SAME", "i": 60513}
+{"k": "a0468", "v": "KEEP", "s": "math", "f": "SA", "q": "How many real solutions does the following equation have: (x^2 + 1)^2 + 2(x^2 + 1) - 3 = 0?", "a": {"t": "ONE"}, "play": true}
+{"k": "a0469", "v": "SAME", "i": 60538}
+{"k": "a0470", "v": "SAME", "i": 60702}
+{"k": "a0471", "v": "SAME", "i": 60072}
+{"k": "a0472", "v": "KEEP", "s": "math", "f": "SA", "q": "If f(x) = 4x^3 – 4x^2 + 10, then what is f(-2)?", "a": {"t": "-38"}, "play": true}
+{"k": "a0473", "v": "SAME", "i": 60167}
+{"k": "a0474", "v": "KEEP", "s": "math", "f": "SA", "q": "If g(u) = ∫_0^u sec^2 t dt, find g'(u).", "a": {"t": "sec^2 u"}, "play": true}
+{"k": "a0475", "v": "KEEP", "s": "math", "f": "SA", "q": "If g(b) = 6b^3 – 4b^2 + b + 4b^-1, what is g'(b)?", "a": {"t": "18b^2 – 8b + 1 – 4b^-2"}, "play": true}
+{"k": "a0476", "v": "KEEP", "s": "math", "f": "SA", "q": "Evaluate the following: ∫_0^2 (1/t) e^(ln t) dt.", "a": {"t": "2"}, "play": true}
+{"k": "a0477", "v": "KEEP", "s": "math", "f": "MC", "q": "Which of the following is equivalent to (a^-1 + b^-1)^-1?", "c": {"W": "ab/(a + b)", "X": "a + b", "Y": "a^2 b^2", "Z": "ab"}, "a": {"t": "ab/(a + b)", "l": "W"}, "play": true, "note": "Choice W was printed 'aa (a+b)' with the fraction bar lost; ab/(a + b) is the only reading that equals the expression and matches the key."}
+{"k": "a0478", "v": "KEEP", "s": "math", "f": "MC", "q": "If f(x) = sin^2 x + cos^2 x, what is f'(x)?", "c": {"W": "0", "X": "1", "Y": "2 sin x cos x", "Z": "sin 2x"}, "a": {"t": "0", "l": "W"}, "play": true}
+{"k": "a0479", "v": "SAME", "i": 60762}
+{"k": "a0480", "v": "KEEP", "s": "math", "f": "SA", "q": "Evaluate sin 15°.", "a": {"t": "(√6 - √2)/4", "ac": ["√6/4 - √2/4"]}, "play": true, "note": "Key lost in the parse; sin 15° = sin(45° - 30°) = (√6 - √2)/4, one certain value."}
+{"k": "a0481", "v": "SAME", "i": 61272}
+{"k": "a0482", "v": "KEEP", "s": "math", "f": "SA", "q": "Solve for x: ln(x + 1) - 1 = 0.", "a": {"t": "e - 1"}, "play": true}
+{"k": "a0483", "v": "SAME", "i": 61349, "note": "Stored copy is a reworded version (Kyoto first commitment period) with the same answer 21."}
+{"k": "a0484", "v": "SAME", "i": 61381}
+{"k": "a0485", "v": "KEEP", "s": "math", "f": "SA", "q": "Solve for x: 14 − √(3 − x) = 9.", "a": {"t": "-22"}, "play": true}
+{"k": "a0486", "v": "SAME", "i": 61418}
+{"k": "a0487", "v": "KEEP", "s": "math", "f": "SA", "q": "Find h(t) if 2h'(t) - h(t) = 0 and h(0) = 10.", "a": {"t": "h(t) = 10e^(t/2)", "ac": ["10e^(t/2)", "h(t) = 10e^((1/2)t)", "10e^((1/2)t)"]}, "play": true}
+{"k": "a0488", "v": "KEEP", "s": "math", "f": "SA", "q": "Find an antiderivative for ln(e^(-x^2)).", "a": {"t": "-(1/3)x^3", "ac": ["-x^3/3"]}, "play": true}
+{"k": "a0489", "v": "SAME", "i": 73570, "note": "Key lost in this parse; stored copy has -(√3)/3."}
+{"k": "a0490", "v": "KEEP", "s": "math", "f": "SA", "q": "Solve for x: 2^(x+1) = 4^(x+3).", "a": {"t": "-5"}, "play": true}
+{"k": "a0491", "v": "KEEP", "s": "math", "f": "SA", "q": "Simplify the following expression: sec^2(3π/4) − csc^2(π/4) − cos^2(4π).", "a": {"t": "-1"}, "play": true}
+{"k": "a0492", "v": "KEEP", "s": "math", "f": "SA", "q": "Simplify: x^(1/2)(x^(1/2) + x^(1/2)).", "a": {"t": "2x"}, "play": true}
+{"k": "a0493", "v": "KEEP", "s": "math", "f": "MC", "q": "What is the derivative of y = (3x + 1)^2?", "c": {"W": "18x + 6", "X": "18x", "Y": "6x + 1", "Z": "6x + 2"}, "a": {"t": "18x + 6", "l": "W"}, "play": true}
+{"k": "a0494", "v": "KEEP", "s": "math", "f": "SA", "q": "Given f(x) = √(2 − x), for what value or values of x does f(x + 2) = 1?", "a": {"t": "-1", "ac": ["x = -1"]}, "play": true}
+{"k": "a0495", "v": "KEEP", "s": "math", "f": "MC", "q": "If y = 2cos^2 x, what is dy/dx at x = π/4?", "c": {"W": "-2", "X": "-1", "Y": "1", "Z": "2"}, "a": {"t": "-2", "l": "W"}, "play": true}
+{"k": "a0496", "v": "SAME", "i": 61008}
+{"k": "a0497", "v": "KEEP", "s": "math", "f": "SA", "q": "If f(x) = 2 – x, find f(f'(x)).", "a": {"t": "3"}, "play": true}
+{"k": "a0498", "v": "SAME", "i": 61077}
+{"k": "a0499", "v": "KEEP", "s": "math", "f": "MC", "q": "Given f(x) = √(7x^2 − 3), which of the following are u(x) and g(u) such that f(x) = g(u(x))?", "c": {"W": "u(x) = 7x^2 − 3 and g(u) = √u", "X": "u(x) = √x and g(u) = 7u^2 − 3", "Y": "u(x) = √(7x^2 − 3) and g(u) = √u", "Z": "u(x) = √(7x − 3) and g(u) = u^2"}, "a": {"t": "u(x) = 7x^2 − 3 and g(u) = √u", "l": "W"}, "play": true, "note": "Choices W and X were damaged ('2T3T3'); read as 7x^2 − 3, which fits the key. Only W composes to f."}
+{"k": "a0500", "v": "SAME", "i": 61117}
+{"k": "a0501", "v": "KEEP", "s": "math", "f": "MC", "q": "What is the coefficient of the xy^2 term in the expansion of (x + 2y)^3?", "c": {"W": "3", "X": "8", "Y": "12", "Z": "18"}, "a": {"t": "12", "l": "Y"}, "play": true, "note": "Stored 64724 asks the same with a and b; different letters, kept as its own question."}
+{"k": "a0502", "v": "KEEP", "s": "math", "f": "SA", "q": "What is the largest prime factor of the quantity 5^2014 + 5^2015 + 5^2016?", "a": {"t": "31"}, "play": true}
+{"k": "a0503", "v": "SAME", "i": 61999}
+{"k": "a0504", "v": "KEEP", "s": "math", "f": "SA", "q": "If A = 20° and B = 25°, what is the value of (1 + tan A)(1 + tan B)?", "a": {"t": "2"}, "play": true}
+{"k": "a0505", "v": "SAME", "i": 62152}
+{"k": "a0506", "v": "KEEP", "s": "math", "f": "SA", "q": "If a * b = ab ÷ (a + b), then find the value of 4 * (4 * 4).", "a": {"t": "4/3"}, "play": true}
+{"k": "a0507", "v": "KEEP", "s": "math", "f": "MC", "q": "What is the limit as x approaches 3 of (x^2 − 9)/(x^4 − 81)?", "c": {"W": "1", "X": "1/9", "Y": "1/18", "Z": "1/27"}, "a": {"t": "1/18", "l": "Y"}, "play": true, "note": "Choices were in a damaged font; read as 1, 1/9, 1/18, 1/27. The limit is 1/(x^2 + 9) = 1/18, matching key Y."}
+{"k": "a0508", "v": "KEEP", "s": "math", "f": "SA", "q": "You are given that xy = 6 and x^2 y + xy^2 + x + y = 63. Calculate: x^2 + y^2.", "a": {"t": "69"}, "play": true}
+{"k": "a0509", "v": "KEEP", "s": "math", "f": "SA", "q": "Solve for x in (2x – 9)^2 = 81.", "a": {"t": "x = 0 AND x = 9", "ac": ["0 AND 9"]}, "play": true}
+{"k": "a0510", "v": "COPY", "i": 109611}
+{"k": "a0511", "v": "KEEP", "s": "math", "f": "SA", "q": "If 1/x^3 – 1/x^2 – 1/x – 1 = 0, then find the value of x^3 + x^2 + x + 1.", "a": {"t": "2"}, "play": true}
+{"k": "a0512", "v": "SAME", "i": 61719}
+{"k": "a0513", "v": "KEEP", "s": "math", "f": "SA", "q": "Differentiate f(x) = e^(cos x) with respect to x.", "a": {"t": "-e^(cos x) sin x", "ac": ["-sin x e^(cos x)"]}, "play": true, "note": "Parsed key was cut to 'sin'; worked out: d/dx e^(cos x) = -sin x e^(cos x)."}
+{"k": "a0514", "v": "KEEP", "s": "math", "f": "MC", "q": "If ∫_2^5 f(x) dx = 18, then ∫_2^5 (f(x) + 4) dx equals what?", "c": {"W": "18", "X": "22", "Y": "25", "Z": "30"}, "a": {"t": "30", "l": "Z"}, "play": true}
+{"k": "a0515", "v": "SAME", "i": 61798}
+{"k": "a0516", "v": "SAME", "i": 61825}
+{"k": "a0517", "v": "KEEP", "s": "math", "f": "SA", "q": "Determine lim_(x→0) (x + 1)/x.", "a": {"t": "DOES NOT EXIST", "ac": ["THE LIMIT DOES NOT EXIST", "DNE"]}, "play": true, "note": "Limit symbol was lost; read from the bracket as (x + 1)/x. Key shortened from 'THE LIMIT DOES NOT EXIST'."}
+{"k": "a0518", "v": "KEEP", "s": "math", "f": "SA", "q": "Simplify: (log_b(b^(a^b)) / log_a(a^b))^a", "a": {"t": "1"}, "x": "Unreadable after conversion", "note": "The nested powers in the spoken reading are ambiguous and the text shown does not simplify to 1; best reading only."}
+{"k": "a0519", "v": "KEEP", "s": "math", "f": "MC", "q": "If f(x) = (1 + x)/x, which of the following is equivalent to f(x)?", "c": {"W": "f(-x)", "X": "f( )", "Y": "f( )", "Z": "f(1/x)/x"}, "a": {"t": "f(1/x)/x", "l": "Z"}, "x": "Unreadable after conversion", "note": "Choices X and Y lost their arguments in conversion. Z checks out: f(1/x)/x = (x + 1)/x."}
+{"k": "a0520", "v": "SAME", "i": 61877, "note": "Stored copy is the reworded two-part version; answer hydrogen to helium."}
+{"k": "a0521", "v": "SAME", "i": 62823}
+{"k": "a0522", "v": "SAME", "i": 62905}
+{"k": "a0523", "v": "KEEP", "s": "math", "f": "SA", "q": "What is the value of (log_2 4)(log_4 6)(log_6 8)(log_8 16)?", "a": {"t": "4"}, "play": true, "note": "Logs chain to log_2 16 = 4."}
+{"k": "a0524", "v": "KEEP", "s": "math", "f": "MC", "q": "The derivative of sin^3(2θ) with respect to θ is equal to which of the following?", "c": {"W": "cos^3(2θ)", "X": "3 sin^2(2θ)", "Y": "6 sin^2(2θ) cos(2θ)", "Z": "6 cos^3(2θ) sin^2(2θ)"}, "a": {"t": "6 sin^2(2θ) cos(2θ)", "l": "Y"}, "play": true}
+{"k": "a0525", "v": "SAME", "i": 62476}
+{"k": "a0526", "v": "SAME", "i": 28987}

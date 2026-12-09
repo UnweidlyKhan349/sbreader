@@ -351,7 +351,28 @@
   function clientTickElapsed(ct) {
     return ct.paused ? ct.pausedElapsed : ct.pausedElapsed + (Date.now() - ct.runStart);
   }
+  // The buzz countdown starts on each player's screen the moment their own
+  // reading finishes, instead of when the game's "buzzing is open" message
+  // reaches them (a busy or far-away coordinator could leave a second or two
+  // with nothing counting). When the coordinator's ticks arrive they are
+  // shifted by however far ahead this player's countdown already is, so it
+  // carries on down and never jumps back up. The coordinator still decides
+  // when buzzing closes. (buzzLead resets with each new countdown.)
+  let buzzLead = null;
+  function clientStartBuzzCountdown(q) {
+    if (myState.role !== 'client' || game.phase !== 'reading' || game.paused || !roomSetting('timer', true)) return;
+    let ms = q && q.qtype === 'bonus' ? BONUS_BUZZ_MS : TOSSUP_BUZZ_MS;
+    if (game.attempts && game.attempts.length) ms = Math.max(ms, AFTER_BUZZ_MS);
+    onClientTick(ms, ms, 'buzz');
+    if (clientTick) clientTick.provisional = true;
+  }
   function onClientTick(remainingMs, totalMs, kind) {
+    if (kind !== 'buzz') buzzLead = null;
+    else if (clientTick && clientTick.provisional && clientTick.kind === 'buzz') {
+      const ahead = Math.max(0, clientTick.remainingAtAnchor - clientTickElapsed(clientTick));
+      buzzLead = Math.max(0, remainingMs - ahead);
+    }
+    if (kind === 'buzz' && buzzLead) remainingMs = Math.max(0, remainingMs - buzzLead);
     stopClientTickLoop();
     clientTick = {
       totalMs, remainingAtAnchor: remainingMs, kind,
@@ -384,11 +405,10 @@
     }
   }
 
-  // A blank submission renders as the literal word (blank), with no quote
-  // marks (they'd wrongly imply the player typed the word "(blank)"); a
-  // real submission still renders quoted.
+  // A real submission renders quoted; a blank one as nothing (it read
+  // "(blank)" until December 1, 2026).
   function formatUserAnswer(text) {
-    return text ? `"${escapeHtml(text)}"` : '(blank)';
+    return text ? `"${escapeHtml(text)}"` : '';
   }
   function sanitizeQuestion(q) {
     return {
@@ -606,12 +626,13 @@
       }, { passive: true, capture: true });
     }
     const heard = (p.correct || 0) + (p.incorrect || 0) + (p.negs || 0);
-    const pill = (v) => `<span class="float-end badge rounded-pill bg-secondary">${escapeHtml(String(v))}</span>`;
-    const plain = (v) => `<span class="float-end">${escapeHtml(String(v))}</span>`;
+    // As QB Reader's: each row a flex line, its number centred on the label.
+    const pill = (v) => `<span class="badge rounded-pill bg-secondary">${escapeHtml(String(v))}</span>`;
+    const plain = (v) => `<span>${escapeHtml(String(v))}</span>`;
     playerPopover.querySelector('.popover-header').textContent = p.name;
     playerPopover.querySelector('.popover-body').innerHTML = '<ul class="list-group list-group-flush">' + [
       ['Points', pill(p.score)], ['Correct', pill(p.correct || 0)], ['Incorrect', pill(p.incorrect || 0)], ['Negs', pill(p.negs || 0)], ['Accuracy', plain(heard ? Math.round((100 * (p.correct || 0)) / heard) + '%' : '-')], ['Celerity', plain((p.celN ? 1 - p.celSum / p.celN : 0).toFixed(3))],
-    ].concat(isOwner(p) ? [['Room owner', plain('Yes')]] : []).map(([k, v]) => `<li class="list-group-item"><span>${k}</span>${v}</li>`).join('') + '</ul>';
+    ].concat(p.offline ? [] : [['Ping', plain(pingText(p))]]).map(([k, v]) => `<li class="list-group-item d-flex justify-content-between align-items-center"><span>${k}</span>${v}</li>`).join('') + '</ul>';
     clearTimeout(popoverHideTimer);
     const appearing = playerPopover.hidden || !playerPopover.classList.contains('show');
     playerPopover.hidden = false;
@@ -620,6 +641,19 @@
       void playerPopover.offsetWidth; // start from transparent, then fade in
       playerPopover.classList.add('show');
     }
+  }
+  // The round trip between this player's browser and that player's, as the
+  // connection measures it (SBPeer's pings); on your own row, the round trip
+  // to whoever runs the game, which every buzz and answer goes through.
+  function pingText(p) {
+    if (!mesh || !p.id) return '-';
+    if (p.id === myState.myId) {
+      if (myState.role === 'host') return 'you run the game';
+      const v = coordinatorId ? mesh.rtt(coordinatorId) : null;
+      return v == null ? '-' : Math.round(v) + ' ms to the game';
+    }
+    const v = mesh.rtt(p.id);
+    return v == null ? '-' : Math.round(v) + ' ms';
   }
   // Where the popover goes, as Bootstrap's Popper places QB Reader's: to the
   // left of the player (below it when there's no room on the left, as on a
@@ -713,7 +747,7 @@
     // White text on both (QB Reader uses dark text on the green one).
     const cls = correct ? 'badge text-white bg-success' : 'badge text-white bg-danger';
     li.querySelector('.badge').className = cls;
-    li.querySelector('.live-answer').textContent = userText ? userText : '(blank)';
+    li.querySelector('.live-answer').textContent = userText || '';
     const second = document.createElement('span');
     second.className = cls + ' ms-1';
     second.textContent = correct ? 'Correct' : 'Incorrect';
@@ -736,7 +770,7 @@
     const cls = a.correct ? 'badge text-white bg-success' : 'badge text-white bg-danger';
     li.innerHTML = `<span class="${cls}">${buzzLabel(!!a.early)}</span> <b></b> <span class="live-answer"></span><span class="${cls} ms-1">${a.correct ? 'Correct' : 'Incorrect'}</span>`;
     li.querySelector('b').textContent = a.playerName || '?';
-    li.querySelector('.live-answer').textContent = a.userText ? a.userText : '(blank)';
+    li.querySelector('.live-answer').textContent = a.userText || '';
     if (!a.correct && a.close) {
       const hint = document.createElement('span');
       hint.className = 'close-hint ms-2';
@@ -871,7 +905,7 @@
     document.getElementById('mpQuestionPanel').classList.toggle('mp-lobby-compact', game.phase === 'lobby');
     const info = document.getElementById('mpQuestionInfo');
     if (game.question && game.phase === 'reveal' && game.lastRevealData) SBPlay.linkQuestionInfo(info, game.question, game.lastRevealData.sourceUrl || null, labelOpts());
-    else info.textContent = game.question && game.phase !== 'lobby' ? SBData.sourceLabelFor(game.question, ' ', labelOpts()) : '';
+    else info.textContent = game.question && game.phase !== 'lobby' ? SBPlay.questionInfoLabel(game.question, labelOpts()) : '';
     document.getElementById('mpTimer').classList.toggle('d-none', !roomSetting('timer', true));
 
     revealBox.style.display = 'none';
@@ -885,8 +919,9 @@
     // redraw the last known tick in a timer-bearing phase rather than
     // zeroing the timer. Nothing counts down while the question is read, so
     // the timer is at 0 there (also when reading picks up again after a
-    // wrong interrupt).
-    if (game.lastTick && (game.phase === 'buzzwindow' || game.phase === 'answering')) {
+    // wrong interrupt), unless this player's reading has finished and their
+    // own countdown has started ahead of the coordinator's word.
+    if (game.lastTick && (game.phase === 'buzzwindow' || game.phase === 'answering' || (game.phase === 'reading' && clientTick && clientTick.provisional))) {
       renderTick(game.lastTick.remainingMs);
     } else {
       hideTimer();
@@ -920,8 +955,12 @@
       if (amBuzzed) {
         answerRow.classList.remove('d-none');
         if (!answerWasOpen) {
-          document.getElementById('mpAnswerInput').value = '';
-          document.getElementById('mpAnswerInput').focus();
+          const input = document.getElementById('mpAnswerInput');
+          // (anything already typed into the keyboard's stand-in box comes along)
+          const px = document.getElementById('mpKeyboardProxy');
+          input.value = px && document.activeElement === px ? px.value : '';
+          input.focus();
+          clearTimeout(keyboardProxyTimer);
         }
       }
     } else if (game.phase === 'reveal') {
@@ -935,9 +974,11 @@
 
   // Anyone who buzzed and was graded this question can override their own
   // answer once it's revealed, until someone's been overridden to correct
-  // (see hostOverrideLastGrade, SBMpRules.canOverrideOwn). The link sits on
-  // the same line as your buzz ("Buzz Henry … Incorrect"), at the right, as
-  // Play puts it beside the grade.
+  // (see hostOverrideLastGrade, SBMpRules.canOverrideOwn), room owner or
+  // not. It's QB Reader's blue Toggle Correct badge (which QB Reader gives
+  // only a private room's owner), at the end of your buzz's line ("Buzz
+  // Henry … Incorrect Toggle Correct"); until December 1, 2026 it was an
+  // "I was right" / "I was wrong" link at the line's right.
   function renderOverrideLinkSoon() { setTimeout(renderOverrideLink, 0); }
   function renderOverrideLink() {
     const overrideBtn = document.getElementById('mpOverrideBtn');
@@ -949,10 +990,9 @@
     // Report at the right of the answer line, for everyone.
     const q = game.question && ((SBData.byId && SBData.byId.get(game.question.id)) || game.question);
     const ans = document.querySelector('#mpRevealBox .ans-line');
-    if (ans && window.SBReports && q) ans.prepend(SBPlay.answerReportLink(q));
+    if (ans && window.SBReports && q) SBPlay.addAnswerReport(ans, q);
     if (!SBMpRules.canOverrideOwn(game.attempts, myState.myId, game.overrideLocked)) return;
-    const mine = game.attempts.filter((x) => x.playerId === myState.myId).pop();
-    const label = mine && mine.correct ? 'I was wrong' : 'I was right';
+    const label = 'Toggle Correct';
     const myLine = [...historyEl().querySelectorAll('li[data-buzz-player]')]
       .find((x) => x.dataset.buzzPlayer === myState.myId && x.dataset.buzzQ === String(game.index));
     if (!myLine) {
@@ -962,10 +1002,13 @@
     }
     const link = document.createElement('a');
     link.href = '#';
-    link.className = 'btn btn-link p-0 float-end mp-inline-override';
+    link.className = 'badge text-light bg-primary clickable mp-inline-override';
     link.title = 'Shortcut: q';
     link.textContent = label;
     link.addEventListener('click', (e) => { e.preventDefault(); link.blur(); doOverride(); });
+    // (Its line contains it, display: flow-root, so on a phone where the
+    // line wraps it stays at the right of the line's last row instead of
+    // spilling beside the card below.)
     myLine.appendChild(link);
   }
 
@@ -982,8 +1025,8 @@
       if (!line || line.querySelector('.mp-past-override')) return;
       const link = document.createElement('a');
       link.href = '#';
-      link.className = 'btn btn-link p-0 float-end mp-past-override';
-      link.textContent = mine.correct ? 'I was wrong' : 'I was right';
+      link.className = 'badge text-light bg-primary clickable mp-past-override';
+      link.textContent = 'Toggle Correct';
       link.addEventListener('click', (e) => {
         e.preventDefault(); link.blur();
         if (myState.role === 'host') hostOverridePast(myState.myId, entry.idx);
@@ -1064,6 +1107,7 @@
   }
   function sendChat(text) {
     text = (text || '').trim();
+    if (text && cutOff()) return false;
     const cid = myChatId;
     endLiveChat(!text);
     if (!text) return;
@@ -2512,6 +2556,19 @@
   // Its TURN logins are asked for alongside (see SBPeer.makeMesh).
   const DISCONNECTED_TEXT = 'Disconnected from server';
   let connectionTimer = null;
+  let connectionLost = false;
+  // While this player's connection is lost, buzzing, answering, starting,
+  // skipping, pausing and chat do nothing but show "Disconnected from
+  // server" again, as on QB Reader, where nothing reaches the room until
+  // the connection is back. Until December 6, 2026 they all worked: a
+  // player cut off from everyone carries on the room from their own copy
+  // (takeOver), as when whoever ran it leaves, so they could play on alone
+  // in a copy nobody else saw, and lose it all on getting back.
+  function cutOff() {
+    if (!connectionLost || !myState.role) return false;
+    SBSite.alert(DISCONNECTED_TEXT);
+    return true;
+  }
   function openMesh() {
     if (!mesh) {
       mesh = SBPeer.makeMesh({
@@ -2519,9 +2576,14 @@
         onLeave: onMemberLeft,
         // As QB Reader does when its connection to the room drops: a
         // message in a dialog on the page, with an OK button.
-        onDisconnect: () => { if (myState.role) SBSite.alert(DISCONNECTED_TEXT); },
-        // Reconnected: the "Disconnected" dialog, if still up, goes away.
+        onDisconnect: () => { connectionLost = true; if (myState.role) SBSite.alert(DISCONNECTED_TEXT); },
+        // Reconnected: the "Disconnected" dialog, if still up, goes away,
+        // and a player who was carrying on the room alone (cut off from
+        // everyone, see cutOff) finds the room again, however long they
+        // were away (keepDoor gives up after a couple of minutes).
         onReconnect: () => {
+          connectionLost = false;
+          if (myState.role === 'host') keepDoor();
           const el = document.getElementById('alert-modal');
           const text = document.getElementById('alert-modal-text');
           if (el && el.classList.contains('show') && text && text.textContent === DISCONNECTED_TEXT) SBSite.hideModal(el);
@@ -2881,6 +2943,12 @@
   function roomKey() { return myState.publicLobby ? SBRooms.key('', myState.publicLobby.key) : myState.roomName; }
 
   function enterRoomAs(roomId, name, lobby) {
+    // A link straight into a room leaves the question bank (tens of MB on a
+    // first visit) until the room is reached, so its download doesn't
+    // compete with connecting. Now it starts: at low priority for a player
+    // who joined someone else's game (needed only to take the game over),
+    // at once for whoever runs it.
+    SBData.load({ lowPriority: myState.role !== 'host' }).catch(() => {});
     myState.myId = mesh.id;
     myState.myName = name;
     myState.publicLobby = lobby || null;
@@ -2941,10 +3009,32 @@
     heartbeatTimer = setInterval(beat, 30 * 1000);
   }
 
+  // The players the room list has seen in this room (SBRooms.roomInfo's
+  // players), as offline players with their scores; this player's own row
+  // gives back their score. `late` (the list answered after the room
+  // opened): only players not here already, and this player's score only
+  // if they haven't answered yet.
+  function addListedPlayers(info, me, late) {
+    ((info && info.players) || []).forEach((r) => {
+      if (!r || !SBMpRules.cleanPid(r.pid) || game.banned.includes(r.pid)) return;
+      // Negs and celerity come back too (they're 0 on a project whose
+      // schema predates them).
+      const stats = { score: r.score || 0, correct: r.correct || 0, incorrect: r.incorrect || 0, negs: r.negs || 0, celSum: r.cel_sum || 0, celN: r.cel_n || 0 };
+      if (r.pid === myState.pid) {
+        if (!late || (!me.score && !me.correct && !me.incorrect && !me.negs)) Object.assign(me, stats);
+        return;
+      }
+      if (late && (departedPlayers.has(r.pid) || [...hostPlayers.values()].some((p) => p.pid === r.pid))) return;
+      const entry = { pid: r.pid, name: r.username, ...stats, leftAt: Date.parse(r.last_seen) || Date.now() };
+      if (SBMpRules.stillOffline(entry, Date.now())) departedPlayers.set(r.pid, entry);
+    });
+  }
+
   // Opens the room under `roomId`, with this player first in it, once this
   // player holds its door (enterRoomByDoor). `info` is what the room list
-  // keeps about it (SBRooms.roomInfo), or null.
-  async function startRoom({ roomId, filters, name, rate, lobby, info }) {
+  // keeps about it (SBRooms.roomInfo), or null; `infoLater` the same answer
+  // when it comes after `info` was given up on.
+  async function startRoom({ roomId, filters, name, rate, lobby, info, infoLater }) {
     term = 1;
     coordinatorId = mesh.id;
     myState.role = 'host';
@@ -3006,18 +3096,26 @@
 
     // As on QB Reader, a room keeps its players after they leave: anyone the
     // room list has seen here comes back as offline, with their score.
-    ((info && info.players) || []).forEach((r) => {
-      if (!r || !SBMpRules.cleanPid(r.pid) || game.banned.includes(r.pid)) return;
-      // Negs and celerity come back too (they're 0 on a project whose
-      // schema predates them).
-      const stats = { score: r.score || 0, correct: r.correct || 0, incorrect: r.incorrect || 0, negs: r.negs || 0, celSum: r.cel_sum || 0, celN: r.cel_n || 0 };
-      if (r.pid === myState.pid) { Object.assign(me, stats); return; }
-      const entry = { pid: r.pid, name: r.username, ...stats, leftAt: Date.parse(r.last_seen) || Date.now() };
-      if (SBMpRules.stillOffline(entry, Date.now())) departedPlayers.set(r.pid, entry);
-    });
+    addListedPlayers(info, me);
     hostPlayers.set(mesh.id, me);
+    // The room list was slow to answer (enterRoomByDoor waits 4 seconds):
+    // its players are added when it does, so the room shows everyone the
+    // list counts. (Until December 6, 2026 a room opened without the answer
+    // never showed them.)
+    if (!info && infoLater) {
+      infoLater.then((late) => {
+        if (!late || myState.role !== 'host' || myState.roomId !== roomId || hostPlayers.get(mesh.id) !== me) return;
+        const before = departedPlayers.size;
+        addListedPlayers(late, me, true);
+        if (departedPlayers.size !== before) broadcastLobby();
+      }).catch(() => {});
+    }
     admitted = true;
     enterRoomAs(roomId, name, lobby);
+    // A room this player opens (nobody else in it) starts with its settings
+    // showing on a phone, as on QB Reader, so the subjects and the rest are
+    // there to set before the first question folds them away.
+    if (!WIDE.matches) document.getElementById('settings').classList.add('show');
     showSettingsFromState();
     broadcastLobby();
     // The room's first line, as for everyone who comes in after.
@@ -3121,7 +3219,8 @@
     setJoinStatus('');
     showConnecting(`Connecting to ${label}…`);
     document.title = `SBReader - Multiplayer - ${label}`;
-    const infoP = within(SBRooms.roomInfo(key), 4000, null);
+    const infoFull = SBRooms.roomInfo(key);
+    const infoP = within(infoFull, 4000, null);
     // The players the room list has as in the room right now: joining asks
     // them who's there as well as the door (SBPeer's join).
     const hint = infoP.then((info) => (info && Array.isArray(info.players) ? info.players : [])
@@ -3130,6 +3229,7 @@
       .map((p) => p.peer));
     const name = myName();
     let lastErr = null;
+    let askedPlayers = false;
     openMesh().catch(() => {});
     for (let attempt = 0; attempt < ROOM_ATTEMPTS; attempt++) {
       if (attempt) showConnecting(`Still connecting to ${label}…`);
@@ -3140,6 +3240,24 @@
         mesh = null;
         lastErr = self.reason;
         break;
+      }
+      if (door.status === 'fulfilled' && !askedPlayers && (await hint).length) {
+        // The door is free, but the room list saw players in the room a
+        // moment ago: whoever runs the game now is most likely still taking
+        // the door over from someone who left (it can take a while to free
+        // up). Opening a fresh room here would end their question for
+        // everyone, so join them through the players instead, and open the
+        // room only if none of them answers.
+        askedPlayers = true;
+        mesh.releaseDoor();
+        try {
+          await joinExisting(peerId, name, lobby, await hint);
+          joining = false;
+          return;
+        } catch (err) {
+          lastErr = err;
+          continue;
+        }
       }
       if (door.status === 'fulfilled') {
         // Nobody's here: this player opens the room.
@@ -3160,7 +3278,7 @@
           return;
         }
         try {
-          await startRoom({ roomId: peerId, filters, name, rate: SBMpRules.readingSpeed(null), lobby, info });
+          await startRoom({ roomId: peerId, filters, name, rate: SBMpRules.readingSpeed(null), lobby, info, infoLater: info ? null : infoFull });
           joining = false;
           return;
         } catch (err) {
@@ -3292,10 +3410,11 @@
     }
     if (msg.type === 'question') {
       if (window.SBQuestionStats) SBQuestionStats.flush(); // the last question's play is final
+      SBPlay.releaseQuestionSelection();
       hideSettingsOnPhone();
       game.index = msg.index; game.total = msg.total; game.question = msg.question;
       if (msg.question && msg.question.id != null && !game.asked.includes(msg.question.id)) game.asked.push(msg.question.id);
-      game.phase = 'reading'; game.buzzedPlayerId = null; game.lockedOut = new Set();
+      game.phase = 'reading'; game.buzzedPlayerId = null; game.lockedOut = new Set(); buzzLead = null;
       game.liveTypingText = ''; game.liveTypingFrom = null;
       game.lastGrade = null; game.attempts = [];
       game.overrideLocked = false;
@@ -3303,7 +3422,7 @@
       fullRenderFromState();
       // Whoever runs the game opens buzzing when their reading finishes;
       // that can become this player at any moment.
-      startLocalReveal(msg.question, false, () => hostStartBuzzWindow());
+      startLocalReveal(msg.question, false, () => { hostStartBuzzWindow(); clientStartBuzzCountdown(msg.question); });
       return;
     }
     if (msg.type === 'phase') {
@@ -3420,7 +3539,38 @@
   }
 
   /* ================= SHARED ACTIONS ================= */
+  function canBuzzNow() {
+    return !game.paused && (game.phase === 'reading' || game.phase === 'buzzwindow') && !game.lockedOut.has(myState.myId);
+  }
+  // A phone opens its keyboard only for a box focused during the tap
+  // itself, but the answer box shows only once the game says this buzz was
+  // first, a moment later. So the tap focuses a hidden box at once (the
+  // keyboard comes up), and the answer box takes the focus over when it
+  // opens; the keyboard stays. If the buzz doesn't win, the hidden box lets
+  // go after a few seconds. (Touch screens only; whoever runs the game is
+  // answered at once and needs none of this.)
+  let keyboardProxyTimer = null;
+  function primeKeyboard() {
+    if (!window.matchMedia || !matchMedia('(pointer: coarse)').matches) return;
+    let px = document.getElementById('mpKeyboardProxy');
+    if (!px) {
+      px = document.createElement('input');
+      px.type = 'text';
+      px.id = 'mpKeyboardProxy';
+      px.setAttribute('aria-hidden', 'true');
+      px.tabIndex = -1;
+      px.autocomplete = 'off';
+      // 16px, so iOS doesn't zoom in on it; off to the side, invisible.
+      px.style.cssText = 'position:fixed;left:0;bottom:0;width:1px;height:1px;opacity:0;font-size:16px;border:0;padding:0;';
+      document.body.appendChild(px);
+    }
+    px.value = '';
+    px.focus({ preventScroll: true });
+    clearTimeout(keyboardProxyTimer);
+    keyboardProxyTimer = setTimeout(() => { if (document.activeElement === px) px.blur(); }, 4000);
+  }
   function doBuzz() {
+    if (cutOff()) return;
     if (game.paused) return;
     if (game.phase !== 'reading' && game.phase !== 'buzzwindow') return;
     if (game.lockedOut.has(myState.myId)) return;
@@ -3429,16 +3579,19 @@
   }
   function doSubmitAnswer(text) {
     if (game.phase !== 'answering' || game.buzzedPlayerId !== myState.myId) return;
+    if (cutOff()) return;
     if (myState.role === 'host') hostHandleAnswer(myState.myId, text);
     else if (client) client.send({ type: 'submitAnswer', text });
   }
   function doNext() {
     if (game.phase !== 'reveal' && game.phase !== 'lobby') return;
+    if (cutOff()) return;
     if (myState.role === 'host') { if (game.phase === 'lobby') hostEvent(myState.myId, 'started the game'); hostNextQuestion(); }
     else if (client) client.send({ type: 'next' });
   }
   function doSkip() {
     if (game.phase !== 'reading' && game.phase !== 'buzzwindow') return;
+    if (cutOff()) return;
     if (!canSkip()) return;
     if (myState.role === 'host') { if (isRealSkip()) hostEvent(myState.myId, 'skipped the question'); hostSkipQuestion(); }
     else if (client) client.send({ type: 'skip' });
@@ -3458,6 +3611,7 @@
   }
   function doTogglePause() {
     if (game.phase === 'lobby' || game.phase === 'reveal') return;
+    if (cutOff()) return;
     if (myState.role === 'host') { hostEvent(myState.myId, game.paused ? 'unpaused the game' : 'paused the game'); hostTogglePause(); }
     else if (client) client.send({ type: 'togglePause' });
   }
@@ -3882,10 +4036,15 @@
 
   /* ================= YOUR NAME ================= */
   // The username box in the sidebar, as on QB Reader: changing it renames
-  // you for everyone ("Bob changed their username to Rob").
+  // you for everyone ("Bob changed their username to Rob"). Emptied (and
+  // left, or Enter pressed), it gives you a new random name, as on QB
+  // Reader. (Until December 6, 2026 an empty box put your old name back.)
   function submitRename(raw) {
-    const name = (raw || '').trim().slice(0, SBMpRules.LIMITS.name);
-    if (!name) { document.getElementById('mpUsername').value = myState.myName; return; }
+    let name = (raw || '').trim().slice(0, SBMpRules.LIMITS.name);
+    if (!name) {
+      name = SBNames.playerName().slice(0, SBMpRules.LIMITS.name);
+      document.getElementById('mpUsername').value = name;
+    }
     saveName(name);
     if (myState.role === 'host') hostRenamePlayer(myState.myId, name);
     else if (client) client.send({ type: 'rename', name });
@@ -3917,7 +4076,7 @@
   function wireGameControls() {
     document.getElementById('mpUsername').addEventListener('change', (e) => submitRename(e.target.value));
     document.getElementById('mpUsername').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); e.target.blur(); } });
-    document.getElementById('mpBuzzBtn').addEventListener('click', function () { this.blur(); doBuzz(); });
+    document.getElementById('mpBuzzBtn').addEventListener('click', function () { this.blur(); if (canBuzzNow() && myState.role !== 'host') primeKeyboard(); doBuzz(); });
     document.getElementById('mpNextBtn').addEventListener('click', function () { this.blur(); handleNextBtn(); });
     document.getElementById('mpOverrideBtn').addEventListener('click', (e) => { e.preventDefault(); doOverride(); });
     document.getElementById('mpPauseBtn').addEventListener('click', function () { this.blur(); doTogglePause(); });
@@ -3938,7 +4097,8 @@
     document.getElementById('mpAnswerInput').addEventListener('input', (e) => doTypingInput(e.target.value));
     const sendFromBox = () => {
       const input = document.getElementById('mpChatInput');
-      sendChat(input.value);
+      // (Cut off, the message stays in the box, to send once back.)
+      if (sendChat(input.value) === false) return;
       hideChatRow();
     };
     document.getElementById('mpChatSendBtn').addEventListener('click', sendFromBox);
@@ -3953,8 +4113,7 @@
       if (document.getElementById('mpGameScreen').style.display === 'none') return;
       if (e.ctrlKey || e.metaKey || e.altKey) return;
       if (window.SBSite && SBSite.modalOpen()) return;
-      const tag = (e.target && e.target.tagName) || '';
-      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable)) return;
+      if (SBPlay.typingIn(e.target)) return;
       switch ((e.key || '').toLowerCase()) {
         case ' ':
           // Nothing focused (a history card, its star) acts on this Space too.
@@ -3997,8 +4156,9 @@
   window.addEventListener('pageshow', (e) => { if (e.persisted && myState.role && leftRoomList) startHeartbeat(); });
 
   // The lobby needs only meta.json, so it shows at once; the question bank
-  // (SBData.load, started from <head>) keeps downloading and is waited for
-  // only on entering a room.
+  // (SBData.load, started from <head> on the lobby, on reaching the room
+  // from a link) keeps downloading and is waited for only by whoever runs
+  // the game.
   let lobbyRendered = false;
   SBData.loadMeta().then(() => {
     myState.pid = myPid();

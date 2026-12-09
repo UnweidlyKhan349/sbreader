@@ -1,0 +1,5 @@
+[
+{"rl": "Tiebreak_3", "r": 3, "u": "https://lebot.djiang.xyz/packets/MIT-2022/Tiebreak_3.pdf","q":[
+{"i":15611,"s":"math","f":"MC","qt":"tossup","n":5,"q":"In simplest form, what is the reciprocal of the fraction with numerator 3i + 1 and denominator 50?","a":{"t":"15i − 5","l":"Z"},"c":{"W":"3i − 1","X":"3i − 5","Y":"15i − 1","Z":"15i − 5"},"pg":2,"x":"Reciprocal of (3i+1)/50 is 5 - 15i, and no choice equals it (Z is its negative)"}
+]}
+]

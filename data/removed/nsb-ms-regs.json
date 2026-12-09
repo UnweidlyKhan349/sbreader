@@ -1,0 +1,213 @@
+[
+{"rl": "Set 1 · Round 1", "r": 1, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round01.pdf","q":[
+{"i":74720,"s":"ess","f":"MC","qt":"bonus","n":18,"q":"Which of the following clouds has little vertical development:","a":{"t":"cirrus","l":"Y"},"c":{"W":"altostratus","X":"altocumulus","Y":"cirrus","Z":"nimbostratus"},"pg":9,"x":"Altostratus, altocumulus and cirrus all have little vertical development, so more than one choice fits"}
+]},
+{"rl": "Set 4 · Round 1", "r": 1, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round1.pdf","q":[
+{"i":76653,"s":"bio","f":"SA","qt":"tossup","n":8,"q":"In a symbiotic relationship, what is the minimum number of organisms that benefits from the relationship?","a":{"t":"0"},"pg":4,"x":"In every symbiotic relationship (mutualism, commensalism, parasitism) at least one partner benefits"},
+{"i":125588,"qt":"bonus","n":15,"s":"math","f":"SA","q":"Providing your answer as a decimal to the nearest tenth, evaluate x x 5 3 6 − + for x = 6.","a":{"t":"1.3"},"x":"Unreadable after conversion"}
+]},
+{"rl": "Set 5 · Round 1", "r": 1, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round1.pdf","q":[
+{"i":77479,"s":"energy","f":"SA","qt":"bonus","n":14,"q":"Which U.S. state will have the first wave-power farm?","a":{"t":"OREGON"},"pg":7,"x":"Not science (place-name geography or minor history)"}
+]},
+{"rl": "Set 9 · Round 1", "r": 1, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-9/RegionalMS_1.pdf","q":[
+{"i":80568,"s":"energy","f":"SA","qt":"tossup","n":18,"q":"To the nearest ten percent, what portion of the electricity produced in the United States is generated through nuclear power?","a":{"t":"20"},"pg":9,"x":"Dated: the answer has changed or may change"},
+{"i":80572,"s":"bio","f":"SA","qt":"tossup","n":20,"q":"Healthy humans have many bacteria living on or in them. To the nearest whole numbers, what is the ratio of human to bacterial cells in most humans?","a":{"t":"1 HUMAN CELL TO 10 BACTERIAL CELLS","ac":["1:10"]},"pg":10,"x":"The 2016 estimate puts the ratio near 1:1, not 1:10."}
+]},
+{"rl": "Set 10 · Round 2", "r": 2, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-10/2A_MS_Reg_2016.pdf","q":[
+{"i":81360,"s":"energy","f":"MC","qt":"tossup","n":18,"q":"How many states in the US mined coal in 2013?","a":{"t":"25","l":"X"},"c":{"W":"10","X":"25","Y":"48","Z":"50"},"pg":9,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 11 · Round 2", "r": 2, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-set-11/MS_2.pdf","q":[
+{"i":82115,"s":"energy","f":"MC","qt":"tossup","n":11,"q":"Which of the following is closest to the percentage of the electricity in the United States that is generated from wind?","a":{"t":"4","l":"W"},"c":{"W":"4","X":"10","Y":"16","Z":"22"},"pg":6,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 1 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round03.pdf","q":[
+{"i":74804,"s":"energy","f":"SA","qt":"bonus","n":13,"q":"What state in the U.S. has the largest continuous system of mangroves in the world?","a":{"t":"FLORIDA"},"pg":7,"x":"Not science (place-name geography or minor history)"}
+]},
+{"rl": "Set 2 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-2/sample_questions_r3.pdf","q":[
+{"i":75594,"s":"ess","f":"MC","qt":"tossup","n":9,"q":"When, in the geological time scale, did dinosaurs roam the Earth in large numbers:","a":{"t":"Jurassic","l":"W"},"c":{"W":"Jurassic","X":"Triassic","Y":"Cretaceous","Z":"Tertiary"},"pg":5,"x":"Dinosaurs were abundant in both the Jurassic and the Cretaceous, so two choices fit"}
+]},
+{"rl": "Set 5 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round3.pdf","q":[
+{"i":77582,"s":"energy","f":"MC","qt":"bonus","n":19,"q":"According to the Energy Information Administration, as of 2009, approximately what percentage of U.S. crude oil production took place in the Gulf of Mexico?","a":{"t":"30%","l":"X"},"c":{"W":"15%","X":"30%","Y":"45%","Z":"60%"},"pg":10,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 9 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-9/RegionalMS_3A.pdf","q":[
+{"i":80627,"s":"energy","f":"MC","qt":"bonus","n":3,"q":"Which of the following is closest to the percentage of electricity produced in the US using renewable energy sources?","a":{"t":"10%","l":"Z"},"c":{"W":"80%","X":"50%","Y":"30%","Z":"10%"},"pg":2,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 2 · Round 4", "r": 4, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-2/sample_questions_r4.pdf","q":[
+{"i":75629,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"What is the common botanical term for the response a cell or plant has towards or away from a stimulus?","a":{"t":"TAXIS"},"pg":1,"x":"The botanical term for a plant's growth response toward or away from a stimulus is tropism; taxis is for motile organisms"}
+]},
+{"rl": "Set 8 · Round 4", "r": 4, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-4-A.pdf","q":[
+{"i":79920,"s":"energy","f":"SA","qt":"bonus","n":8,"q":"Of the approximately 12% of U.S. electricity production that comes from renewable resources, which source makes up 50-60% of this production?","a":{"t":"HYDROPOWER"},"pg":4,"x":"Not science (trivia)"}
+]},
+{"rl": "Sample Rounds · Round Robin 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Rounds/rr5_for_web.pdf","q":[
+{"i":84425,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"Order the following from the most to the least as sources for electrical power produced in the United States: nuclear, hydroelectric, coal","a":{"t":"COAL, NUCLEAR, HYDROELECTRIC"},"pg":1,"x":"Nuclear has out-generated coal in the US since 2020 (out of date)"},
+{"i":84440,"s":"ess","f":"SA","qt":"tossup","n":11,"q":"What is the name of the brightest star in the northern hemisphere of the sky?","a":{"t":"SIRIUS"},"pg":6,"x":"Sirius is in the southern sky; Arcturus is the brightest star of the northern celestial hemisphere"}
+]},
+{"rl": "Set 3 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-5C-MS.pdf","q":[
+{"i":76178,"s":"math","f":"MC","qt":"tossup","n":25,"q":"Which of the following is NOT true about polygons:","a":{"t":"a square is not a regular polygon","l":"Y"},"c":{"W":"the sum of the exterior angles of any polygon equals 720°","X":"a regular polygon is always equilateral","Y":"a square is not a regular polygon","Z":"a regular pentagon is a polygon with 5 congruent angles and 5 congruent sides"},"pg":13,"x":"W is false (exterior angles sum to 360, not 720) and Y is false (a square is regular), so two choices fit NOT true"}
+]},
+{"rl": "Set 4 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round5.pdf","q":[
+{"i":76867,"s":"math","f":"MC","qt":"tossup","n":20,"q":"Which of the following is NOT a rational number?","a":{"t":"2","l":"Z"},"c":{"W":"-1.5","X":"0","Y":"1/3","Z":"2"},"pg":10,"x":"All four choices (-1.5, 0, 1/3, 2) are rational, so none is NOT rational"}
+]},
+{"rl": "Set 5 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round5.pdf","q":[
+{"i":77683,"s":"math","f":"SA","qt":"bonus","n":20,"q":"Consider the line y = 2x + 1. For what values of x will x and y have the same sign?","a":{"t":"x IS LESS THAN -½ OR x IS GREATER THAN 0"},"pg":10,"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Set 7 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-7/MS_Round-5.pdf","q":[
+{"i":79266,"s":"energy","f":"SA","qt":"tossup","n":16,"q":"What state leads the U.S. in crude oil production and accounts for about one quarter of total U.S. production?","a":{"t":"TEXAS"},"pg":8,"x":"Not science (trivia)"}
+]},
+{"rl": "Set 9 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-9/RegionalMS_5A.pdf","q":[
+{"i":80720,"s":"energy","f":"MC","qt":"tossup","n":8,"q":"Approximately what percent of global energy production currently comes from renewable sources?","a":{"t":"16%","l":"Y"},"c":{"W":"1%","X":"5%","Y":"16%","Z":"20%"},"pg":4,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Set 1 · Round 6", "r": 6, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round06.pdf","q":[
+{"i":74946,"s":"bio","f":"SA","qt":"bonus","n":16,"q":"Name all of the following 4 plants that have male and female flowers on the same plant: apple tree; tomato; maple tree; pumpkin","a":{"t":"ALL"},"pg":8,"x":"Apple and tomato have perfect flowers, so \"all\" is wrong and no single clear answer remains"}
+]},
+{"rl": "Set 6 · Round 6", "r": 6, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-6/Round6.pdf","q":[
+{"i":78486,"s":"math","f":"MC","qt":"tossup","n":16,"q":"If you were to graph a line for each of the following equations, which would NOT intersect the origin?","a":{"t":"x = 5","l":"Z"},"c":{"W":"y = 3^x","X":"y = 4x","Y":"x = 4y","Z":"x = 5"},"pg":8,"x":"y = 3^x also does not pass through the origin (y = 1 at x = 0), as well as x = 5"}
+]},
+{"rl": "Set 8 · Round 6", "r": 6, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-6-A.pdf","q":[
+{"i":80025,"s":"energy","f":"SA","qt":"bonus","n":17,"q":"To date, most of the shale gas production has taken place in which U.S. state?","a":{"t":"TEXAS"},"pg":9,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Set 4 · Round 7", "r": 7, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round7.pdf","q":[
+{"i":76955,"s":"math","f":"MC","qt":"tossup","n":16,"q":"Which of the following is NOT necessarily a regular polygon?","a":{"t":"Isosceles triangle","l":"X"},"c":{"W":"Square","X":"Isosceles triangle","Y":"Octagon with all internal angles of 135°","Z":"Hexagon with all internal angles of 120°"},"pg":8,"x":"An octagon with all angles 135 and a hexagon with all angles 120 are equiangular but not necessarily regular, as is the isosceles triangle"},
+{"i":76964,"s":"bio","f":"MC","qt":"tossup","n":21,"q":"Transgenic animals carry the genes from other species in their DNA through a deliberate modification of their genome. Which of the following phrases does NOT reflect why transgenic animals are currently being produced in the United States?","a":{"t":"For the production of human food","l":"Y"},"c":{"W":"To have animal models for human diseases","X":"To test the purity of human proteins (such as human insulin) used as drugs","Y":"For the production of human food","Z":"Improving animal health or productivity"},"pg":11,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 5 · Round 7", "r": 7, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round7.pdf","q":[
+{"i":77755,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"Why are there no human vaccines against bacteriophages?","a":{"t":"BACTERIOPHAGES DO NOT INFECT HUMANS","ac":["BACTERIOPHAGES ONLY INFECT PROKARYOTES"]},"pg":4,"x":"The answer is an explanation, not a short answer"},
+{"i":125598,"qt":"tossup","n":26,"s":"energy","f":"SA","q":"What scientist received the Nobel Prize for perfecting a technique for refining uranium?","a":{"t":"MARIE CURIE"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Set 8 · Round 7", "r": 7, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-7-A.pdf","q":[
+{"i":80069,"s":"phys","f":"MC","qt":"bonus","n":16,"q":"A 100 watt light bulb is on for 10 hours in the U.S. What is the average approximate cost in electricity for that one hour?","a":{"t":"$.10","l":"X"},"c":{"W":"$.02","X":"$.10","Y":"$.25","Z":"$.50"},"pg":8,"x":"One hour of a 100 watt bulb is 0.1 kilowatt hours, about 1 to 2 cents, so $.02 is closest."}
+]},
+{"rl": "Set 2 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-2/sample_questions_r8.pdf","q":[
+{"i":75826,"s":"energy","f":"MC","qt":"tossup","n":10,"q":"Which of the following is the most common cause of deaths in American women between the ages of 20 and 40?","a":{"t":"breast cancer","l":"X"},"c":{"W":"AIDS","X":"breast cancer","Y":"colon cancer","Z":"heart attacks"},"pg":5,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":75843,"s":"energy","f":"SA","qt":"bonus","n":18,"q":"Order the following from the least used energy source to produce electricity in the U.S.A. to the most: hydroelectricity, oil, coal, nuclear","a":{"t":"HYDROELECTRICITY, OIL, NUCLEAR, COAL"},"pg":9,"x":"Oil supplies about 1 to 3 percent of US electricity, less than hydro at about 7 percent"}
+]},
+{"rl": "Set 3 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-8C-MS.pdf","q":[
+{"i":123513,"qt":"bonus","n":10,"s":"math","f":"SA","q":"Find the solution set of the following inequality: (–x + 3)/4 > –2/3","a":{"t":"x < 17/3"},"x":"Also asked in CSUB, where it is played (question 95019)"}
+]},
+{"rl": "Set 5 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round8.pdf","q":[
+{"i":77807,"s":"ess","f":"MC","qt":"tossup","n":9,"q":"Sediment with a diameter between 2 millimeters and 4 millimeters would be classified as which of the following?","a":{"t":"Medium sand","l":"Y"},"c":{"W":"Silt","X":"Coarse sand","Y":"Medium sand","Z":"Cobble"},"pg":5,"x":"2-4 mm is granule or pebble size, not medium sand (0.25-0.5 mm), so no choice is correct"},
+{"i":77821,"s":"phys","f":"SA","qt":"bonus","n":16,"q":"In a second-class lever, where is the fulcrum located: 1) between the input and the output forces; 2) closer to the output force than the input force; or 3) closer to the input force than the output force?","a":{"t":"CLOSER TO THE OUTPUT FORCE THAN THE INPUT FORCE","ac":["2"]},"pg":8,"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Set 8 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-8-A.pdf","q":[
+{"i":80093,"s":"bio","f":"MC","qt":"bonus","n":5,"q":"Which of the following would be an example of a mycorrhizal symbiosis?","a":{"t":"The bacterium Rhizobium infecting the roots of a peanut plant","l":"X"},"c":{"W":"A parasitic wasp laying eggs on a caterpillar","X":"The bacterium Rhizobium infecting the roots of a peanut plant","Y":"Ants living in Acacia thorns and protecting the host plant","Z":"Ants that harvest honeydew from aphids feeding on plants"},"pg":3,"x":"No choice is mycorrhizal; Rhizobium nodules are bacterial, not fungal root symbiosis."}
+]},
+{"rl": "Set 9 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-9/RegionalMS_8A.pdf","q":[
+{"i":80846,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"During which of the following situations will sundogs be visible?","a":{"t":"Solar eclipse","l":"W"},"c":{"W":"Solar eclipse","X":"Lunar eclipse","Y":"Full moon","Z":"Aphelion"},"pg":2,"x":"Sundogs need the Sun in view, so both solar eclipse and aphelion could be right"}
+]},
+{"rl": "Set 11 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-set-11/MS_9A.pdf","q":[
+{"i":82426,"s":"energy","f":"MC","qt":"bonus","n":7,"q":"According to the US Energy Information Administration, in cents per kilowatt-hour, which of the following is closest to the average cost of electricity for an American household in 2014?","a":{"t":"12","l":"Y"},"c":{"W":"2","X":"6","Y":"12","Z":"16"},"pg":4,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 3 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-9C-MS.pdf","q":[
+{"i":85202,"s":"energy","f":"MC","qt":"tossup","n":15,"q":"Which of the following is NOT true:","a":{"t":"solar activity is currently at an 11-year cyclical high point","l":"Z"},"c":{"W":"a robotic spacecraft recently landed on the surface of a near-Earth asteroid","X":"a team of researchers plan to build a neutrino observatory at the bottom of the Mediterranean Sea","Y":"skin cancer is becoming more common and appearing at younger ages","Z":"solar activity is currently at an 11-year cyclical high point"},"pg":1,"x":"Time-dependent: \"recently landed\" and \"currently at an 11-year high\" were true only when written"}
+]},
+{"rl": "Set 4 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round9.pdf","q":[
+{"i":77031,"s":"phys","f":"SA","qt":"tossup","n":5,"q":"Why do most rocks sink in water?","a":{"t":"THEY ARE DENSER THAN THE WATER","ac":["THEY WEIGH MORE THAN THE WATER THEY DISPLACE"]},"pg":3,"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Set 6 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-6/Round9.pdf","q":[
+{"i":78646,"s":"bio","f":"MC","qt":"bonus","n":23,"q":"Of the following, which is NOT considered a type of vascular tissue in plants?","a":{"t":"Sclerenchyma","l":"W"},"c":{"W":"Sclerenchyma","X":"Parenchyma","Y":"Xylem","Z":"Phloem"},"pg":12,"x":"Both sclerenchyma and parenchyma are ground tissues, not vascular tissue"}
+]},
+{"rl": "Set 7 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-7/MS_Round-9.pdf","q":[
+{"i":79441,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"How will the rate of movement of wind-driven sea ice with an uneven surface compare to the rate of movement of wind-driven sea ice with an even surface?","a":{"t":"SEA ICE WITH AN UNEVEN SURFACE WILL MOVE FASTER"},"pg":3,"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Set 8 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-9-A.pdf","q":[
+{"i":80162,"s":"ess","f":"SA","qt":"bonus","n":17,"q":"Rank the following mountain chains from shortest to longest: Andes, Himalayas, Trans-Arctic, Urals.","a":{"t":"URALS, TRANS-ARCTIC, HIMALAYAS, ANDES"},"pg":9,"x":"No chain called Trans-Arctic exists and the Urals and Himalayas are about equal in length, so the order is not reliable"}
+]},
+{"rl": "Set 1 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round10.pdf","q":[
+{"i":75133,"s":"ess","f":"MC","qt":"tossup","n":15,"q":"During which of the following months will the Sun rise exactly in the east to an observer at mid-northern latitudes:","a":{"t":"March","l":"X"},"c":{"W":"December","X":"March","Y":"June","Z":"September"},"pg":8,"x":"The Sun rises due east in both March and September, so two choices are correct"},
+{"i":125570,"qt":"bonus","n":25,"s":"math","f":"SA","q":"Find the following product and give your answer to the first decimal place: 2 5 3 3 5","a":{"t":"0.6"},"x":"Unreadable after conversion"}
+]},
+{"rl": "Set 2 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-2/sample_questions_r10.pdf","q":[
+{"i":75918,"s":"math","f":"MC","qt":"tossup","n":10,"q":"Which of the following is TRUE of the following equation: 3x + 9 = 9 + 3x","a":{"t":"the equation is an identity","l":"X"},"c":{"W":"the equation is conditional","X":"the equation is an identity","Y":"it is an equation with no solution","Z":"the equation has an infinite number of solutions"},"pg":5,"x":"Both the identity choice and the infinite-solutions choice are true for 3x + 9 = 9 + 3x."}
+]},
+{"rl": "Set 3 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-10C-MS.pdf","q":[
+{"i":123514,"qt":"bonus","n":13,"s":"math","f":"SA","q":"Express the following radical in its simplest radical form: -2√(80 a^2 b^4 c^3)","a":{"t":"-8ab^2 c√(5c)"},"x":"Also asked in NSB Regs, where it is played (question 73618)"}
+]},
+{"rl": "Set 4 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round10.pdf","q":[
+{"i":77093,"s":"chem","f":"MC","qt":"bonus","n":11,"q":"The secret to the prevention of oxidation is to provide a layer of protection between the exposed material and the air. Which of the following is NOT an example of a process used to prevent oxidation?","a":{"t":"Anodizing aluminum","l":"W"},"c":{"W":"Anodizing aluminum","X":"Waxing a car","Y":"Putting lemon juice on exposed fruit","Z":"Spraying paint on metal objects"},"pg":6,"x":"Anodizing builds a protective oxide layer on aluminum so it does prevent corrosion; no choice is clearly the one that is not an example"},
+{"i":77104,"s":"bio","f":"SA","qt":"tossup","n":17,"q":"The dinosaur known as a Brontosaurus since 1879 is correctly referred to by what name?","a":{"t":"APATOSAURUS"},"pg":9,"x":"Brontosaurus was restored as a valid genus in 2015, so the key is out of date."}
+]},
+{"rl": "Set 8 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-10-A.pdf","q":[
+{"i":80202,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"What kind of tide should be expected on June 10 if the last full moon was May 21?","a":{"t":"SPRING TIDE"},"pg":7,"x":"New moon is about June 5, so June 10 is near first quarter and tides are neap"}
+]},
+{"rl": "Set 9 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-9/RegionalMS_10A.pdf","q":[
+{"i":80963,"s":"energy","f":"SA","qt":"tossup","n":19,"q":"As of 2020, what state generated the most solar power in the United States?","a":{"t":"CALIFORNIA"},"pg":10,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 10 · Round 11", "r": 11, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-10/11A_MS_Reg_2016.pdf","q":[
+{"i":81757,"s":"energy","f":"SA","qt":"bonus","n":14,"q":"The Vermont Yankee Nuclear Power Plant closed in 2014. After that closure, according to the Nuclear Energy Institute, what U.S. state has the largest percentage of the electricity generated within its borders from nuclear power?","a":{"t":"SOUTH CAROLINA"},"pg":7,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 11 · Round 11", "r": 11, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-set-11/MS_11A.pdf","q":[
+{"i":82522,"s":"energy","f":"MC","qt":"bonus","n":9,"q":"According to the American Wind Energy Association, wind energy is currently on pace to meet which of the following percentages of U.S. electricity production by 2020?","a":{"t":"10","l":"X"},"c":{"W":"5","X":"10","Y":"15","Z":"20"},"pg":5,"x":"Not science (trivia)"}
+]},
+{"rl": "Set 8 · Round 11", "r": 11, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-11-A.pdf","q":[
+{"i":123516,"qt":"tossup","n":13,"s":"math","f":"SA","q":"If f(x) = x^n, then f^(n+1)(x) equals what?","a":{"t":"0"},"x":"Also asked in CSUB, where it is played (question 50370)"}
+]},
+{"rl": "Set 1 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round12.pdf","q":[
+{"i":75234,"s":"bio","f":"SA","qt":"bonus","n":19,"q":"Name all of the following 4 diseases for which effective vaccines are currently available: chicken pox; malaria; diphtheria; HIV","a":{"t":"CHICKEN POX; DIPHTHERIA"},"pg":10,"x":"Dated: the answer has changed or may change"},
+{"i":75237,"s":"chem","f":"SA","qt":"tossup","n":21,"q":"When aluminum filings are added to a beaker containing concentrated sulfuric acid, what gas is produced?","a":{"t":"HYDROGEN","ac":["H2"]},"pg":11,"x":"Cold concentrated sulfuric acid passivates aluminum and hot concentrated acid gives sulfur dioxide, so hydrogen is not the product"}
+]},
+{"rl": "Set 3 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-12C-MS.pdf","q":[
+{"i":125585,"qt":"tossup","n":11,"s":"math","f":"SA","q":"Remove all negative exponents and simplify the following expression: x z y x 4 4 4 3 0 −","a":{"t":"3"},"x":"Unreadable after conversion"},
+{"i":123515,"qt":"tossup","n":21,"s":"math","f":"SA","q":"Order the following 4 terms from largest to smallest: 1) 10^(11 × 12 × 13) 2) 11^(10 × 12 × 13) 3) 12^(10 × 11 × 13) 4) 13^(10 × 11 × 12)","a":{"t":"1,2,3,4"},"x":"Also asked in WSBT, where it is played (question 30967)"}
+]},
+{"rl": "Set 4 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round12.pdf","q":[
+{"i":77174,"s":"bio","f":"SA","qt":"bonus","n":3,"q":"Kohlrabi, asparagus, cauliflower, and broccoli are all edible examples of which part of the plant?","a":{"t":"STEM"},"pg":2,"x":"Cauliflower and broccoli are flower clusters while kohlrabi and asparagus are stems, so there is no single plant part."},
+{"i":77177,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"What is the only ice sheet that does not affect sea level change?","a":{"t":"ANTARCTIC ICE SHEET"},"pg":3,"x":"The Antarctic ice sheet sits on land and strongly affects sea level; floating Arctic sea ice does not"}
+]},
+{"rl": "Set 8 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-12-A.pdf","q":[
+{"i":80266,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Which of the following species thrives in a mangrove?","a":{"t":"Alligators","l":"Z"},"c":{"W":"Blue crabs","X":"Sea turtles","Y":"Sea horses","Z":"Alligators"},"pg":1,"x":"Seahorses (and blue crabs) also live in mangroves, so more than one choice is correct."}
+]},
+{"rl": "Set 1 · Round 13", "r": 13, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round13.pdf","q":[
+{"i":125572,"qt":"tossup","n":12,"s":"math","f":"SA","q":"Express the following radical in simplified form for all positive values of x: 16 2 x","a":{"t":""},"x":"Unreadable after conversion"},
+{"i":75269,"s":"bio","f":"MC","qt":"tossup","n":14,"q":"Which of the following animals are believed to be the closest living relatives to the dinosaurs:","a":{"t":"crocodiles","l":"Z"},"c":{"W":"salamanders","X":"snakes","Y":"ostriches","Z":"crocodiles"},"pg":7,"x":"Birds are living dinosaurs, so ostriches are the closest living relatives"},
+{"i":125573,"qt":"tossup","n":23,"s":"math","f":"SA","q":"Multiply the following 2 radicals, giving your answer as a whole number: (5 4)(5 2)","a":{"t":"40"},"x":"Unreadable after conversion"}
+]},
+{"rl": "Set 3 · Round 13", "r": 13, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-13C-MS.pdf","q":[
+{"i":125586,"qt":"bonus","n":25,"s":"math","f":"SA","q":"Simplify the following expression if x represents a negative quantity: 4 1 4) 16 (x!","a":{"t":"2x"},"x":"Unreadable after conversion"}
+]},
+{"rl": "Set 4 · Round 13", "r": 13, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round13.pdf","q":[
+{"i":125595,"qt":"tossup","n":18,"s":"math","f":"SA","q":"What is the largest integer smaller than?","a":{"t":"12"},"x":"Unreadable after conversion"}
+]},
+{"rl": "Set 5 · Round 13", "r": 13, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round13.pdf","q":[
+{"i":78052,"s":"bio","f":"SA","qt":"bonus","n":10,"q":"By name or number, identify all of the following five seafood choices that are currently being overfished or caught or farmed in ways that harm other marine life or the environment: 1) Atlantic cod, 2) squid, 3) red snapper, 4) farmed mussels, 5) wild oysters.","a":{"t":"ATLANTIC COD AND RED SNAPPER","ac":["1 AND 3"]},"pg":5,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 1 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round14.pdf","q":[
+{"i":125574,"qt":"tossup","n":11,"s":"math","f":"SA","q":"Express the following radical in simplified form for all positive values of x and y: 36 (6 4 y x","a":{"t":"6x^2"},"x":"Unreadable after conversion"},
+{"i":125575,"qt":"bonus","n":11,"s":"math","f":"SA","q":"Find the product of 2 5x times x 5, giving your answer in its simplest radical form for all positive values of x:","a":{"t":"x"},"x":"Unreadable after conversion"}
+]},
+{"rl": "Set 10 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-10/14A_MS_Reg_2016.pdf","q":[
+{"i":81901,"s":"energy","f":"MC","qt":"bonus","n":18,"q":"According to the EPA, which of the following is closest to the percentage of U.S. greenhouse gas emissions in 2009 that resulted from the provision of food?","a":{"t":"13","l":"Y"},"c":{"W":"1","X":"7","Y":"13","Z":"19"},"pg":9,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 3 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-14C-MS.pdf","q":[
+{"i":125587,"qt":"bonus","n":24,"s":"math","f":"SA","q":"In simplest terms, give the 6th term of the geometric sequence whose second term is –3 and whose third term is 2 3:","a":{"t":"–"},"x":"Unreadable after conversion"}
+]},
+{"rl": "Set 5 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round14.pdf","q":[
+{"i":78114,"s":"energy","f":"SA","qt":"bonus","n":18,"q":"By name or number, rank the following five renewable energy sources in order from least to greatest according to their contribution to U.S. energy production in 2009: 1) geothermal, 2) biofuels, 3) wind, 4) hydropower, 5) solar.","a":{"t":"SOLAR, GEOTHERMAL, WIND, BIOFUELS, HYDROPOWER","ac":["5, 1, 3, 2, 4"]},"pg":9,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 3 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-15C-MS.pdf","q":[
+{"i":76597,"s":"ess","f":"MC","qt":"bonus","n":4,"q":"Which of the following is currently the MOST popular method of making very large telescopes with immense abilities to detect very faint light sources in deep outer space:","a":{"t":"linking multiple telescopes on Earth by computers","l":"X"},"c":{"W":"launching large parts of telescopes and assembling them in outer space","X":"linking multiple telescopes on Earth by computers","Y":"using a new form of ceramic glass to pour mirrors with diameters greater than 15 meters","Z":"using ultra-light carbon-fiber reinforced mirrors"},"pg":2,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 5 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round15.pdf","q":[
+{"i":78136,"s":"energy","f":"SA","qt":"bonus","n":4,"q":"In which state is the world's largest onshore wind farm?","a":{"t":"TEXAS"},"pg":2,"x":"Not science (place-name geography or minor history)"}
+]},
+{"rl": "Set 1 · Round 16", "r": 16, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round16.pdf","q":[
+{"i":75408,"s":"chem","f":"SA","qt":"bonus","n":17,"q":"Which 2 of the following 4 choices represent standard conditions when working with gases: 1 atmosphere; 273 kelvin; 25°C; 760 atmospheres","a":{"t":"1 ATMOSPHERE; 25°C"},"pg":9,"x":"Both 1 atmosphere with 273 K (STP) and 1 atmosphere with 25 C (SATP) are standard conditions, so the pair is not unique"}
+]},
+{"rl": "Set 5 · Round 16", "r": 16, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round16.pdf","q":[
+{"i":78220,"s":"energy","f":"SA","qt":"bonus","n":24,"q":"As of 2009, name the two countries that have the highest oil production in barrels of oil per day.","a":{"t":"RUSSIA AND SAUDI ARABIA"},"pg":12,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 13 · Round 17", "r": 17, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-13/2019-NSB-MSR-Round-17A.pdf","q":[
+{"i":84348,"s":"chem","f":"SA","qt":"bonus","n":9,"q":"Given that you have one mole of each of the following three substances at 4 degrees Celsius, rank them in terms of increasing temperature change when 100 calories of energy is transferred into them: 1) Copper; 2) Nitrogen gas kept at constant volume; 3) Borosilicate glass.","a":{"t":"1, 3, 2"},"pg":5,"x":"One mole of glass has the largest heat capacity and N2 at constant volume the smallest, so the temperature rise increases glass, copper, nitrogen"}
+]},
+{"rl": "Set 4 · Round 17", "r": 17, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round17.pdf","q":[
+{"i":125596,"qt":"bonus","n":20,"s":"math","f":"SA","q":"Find the reference angle to angle A =","a":{"t":""},"x":"Unreadable after conversion"}
+]},
+{"rl": "Set 8 · Round 17", "r": 17, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-17-A.pdf","q":[
+{"i":80527,"s":"bio","f":"MC","qt":"tossup","n":19,"q":"Which of the following is the difference between a viroid and a virus?","a":{"t":"Viroids do not contain a protein coat; viruses do","l":"W"},"c":{"W":"Viroids do not contain a protein coat; viruses do","X":"Viroids only contain RNA; viruses also contain protein","Y":"Viroids only contain DNA; viruses also contain protein","Z":"Viroids contain DNA; viruses do not"},"pg":10,"x":"Both W and X are true: viroids are naked RNA with no protein coat."}
+]},
+{"rl": "Set 1 · Round 18", "r": 18, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round18.pdf","q":[
+{"i":75484,"s":"ess","f":"SA","qt":"tossup","n":6,"q":"Rounding your answer to the first decimal place, if at its closest approach to the Earth, a satellite in a circular orbit about the Sun is 0.3 astronomical units from Earth, how many astronomical units is the satellite from the Sun?","a":{"t":"0.7"},"pg":3,"x":"Closest approach of 0.3 AU fits an orbit of 0.7 AU or 1.3 AU, so there is no single answer"},
+{"i":125578,"qt":"tossup","n":25,"s":"phys","f":"SA","q":"If the half-life of a given isotope is 7 days, what fraction of the original isotope will be left after 14 days?","a":{"t":""},"x":"No answer in the packet"}
+]},
+{"rl": "Sample Rounds · Double Elimination 3", "r": null, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Rounds/de3_for_web.pdf","q":[
+{"i":84520,"s":"ess","f":"MC","qt":"tossup","n":7,"q":"Pluto is the farthest planet from the sun during most, but not all, of its 249-year orbit. For about 20 years, what planet is actually the farthest from the Sun?","a":{"t":"Neptune","l":"W"},"c":{"W":"Neptune","X":"Uranus","Y":"Saturn","Z":"Jupiter"},"pg":4,"x":"Treats Pluto as a planet; out of date"}
+]}
+]

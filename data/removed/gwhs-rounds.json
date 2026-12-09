@@ -1,0 +1,19 @@
+[
+{"rl": "Round 7", "r": 7, "u": "https://lebot.djiang.xyz/packets/GWHS%20Rounds/Round%207.pdf","q":[
+{"i":125054,"qt":"bonus","n":14,"s":"ess","f":"MC","q":"Which of the following best describes the type of rock that was studied in this research for the formation of carbonates?","c":{"W":"Porous","X":"Intrusive pluton","Y":"Extrusive pluton","Z":"Evaporites"},"a":{"t":"Porous","l":"W"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Round 9", "r": 9, "u": "https://lebot.djiang.xyz/packets/GWHS%20Rounds/Round%209.pdf","q":[
+{"i":9823,"s":"chem","f":"MC","qt":"bonus","n":19,"q":"Which of the following unit cells has the highest packing efficiency?","a":{"t":"Diamond cubic","l":"Y"},"c":{"W":"Body-centered cubic","X":"Hexagonal close-packed","Y":"Diamond cubic","Z":"Face-centered cubic"},"pg":13,"x":"Hexagonal close-packed and face-centered cubic tie at 74%; diamond cubic is only 34%"}
+]},
+{"rl": "Round 10", "r": 10, "u": "https://lebot.djiang.xyz/packets/GWHS%20Rounds/Round%2010.pdf","q":[
+{"i":9143,"s":"phys","f":"MC","qt":"bonus","n":1,"q":"A lens has a focal length of f in water, and a focal length of r in a medium with index of refraction 1.66. The ratio of f/r is closest to which of the following?","a":{"t":"2","l":"Z"},"c":{"W":"1/4","X":"1/2","Y":"1","Z":"2"},"pg":1,"x":"Lens index is not given and f/r cannot be 2 for any lens index with water (1.33) versus a 1.66 medium"}
+]},
+{"rl": "Round 14", "r": 14, "u": "https://lebot.djiang.xyz/packets/GWHS%20Rounds/Round%2014.pdf","q":[
+{"i":9344,"s":"phys","f":"MC","qt":"bonus","n":15,"q":"A ball moving at v meters per second collides with another ball at rest in an elastic collision. After the collision, one ball travels at 9 meters per second at an angle 30° below the horizontal, and the other ball travels at 12 meters per second 30° above the horizontal. What is the initial velocity of the ball, v?","a":{"t":"√117","l":"X"},"c":{"W":"15 meters per second","X":"√117","Y":"12 + 15√3/4","Z":"√333"},"pg":10,"x":"Momentum and energy equations with these angles and speeds are inconsistent for any mass ratio, so no choice fits"},
+{"i":9345,"s":"ess","f":"SA","qt":"tossup","n":16,"q":"Assume a star has an apparent magnitude of 5. Given that log(2) is .30, how far away is an observer from the star, in parsecs, if the absolute magnitude is 3.6?","a":{"t":"250"},"pg":10,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":125051,"qt":"bonus","n":20,"s":"phys","f":"SA","q":"Blocks A, B, C, and D are at positions x = 0, x = 5, and x = 20 respectively. Block D has double the mass of Block C, which has the double the mass of Block B, which has double the mass of block A. The velocities of Blocks A, B, C, and D are 2 m/s to the right, 7 m/s to the right, 26 m/s to the left, and 5 m/s to the left. The blocks suffer one of more collisions, all of which are elastic. After the collisions, what is the velocity of the center of mass of the system?","a":{"t":"13/15 m/s to the left"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Round 17", "r": 17, "u": "https://lebot.djiang.xyz/packets/GWHS%20Rounds/Round%2017.pdf","q":[
+{"i":9480,"s":"phys","f":"MC","qt":"bonus","n":20,"q":"Photons are a discrete unit of what form of wave?","a":{"t":"Sound Waves","l":"W"},"c":{"W":"Sound Waves","X":"Seismic Waves","Y":"String Waves","Z":"Dirac Waves"},"pg":12,"x":"Photons are quanta of electromagnetic waves, which none of the choices lists; sound waves have phonons"}
+]}
+]

@@ -1,0 +1,12 @@
+[
+{"rl": "BSB Round 2", "r": 2, "u": "https://lebot.djiang.xyz/packets/Berkeley-2023/BSB%20Round%202.pdf","q":[
+{"i":50499,"s":"ess","f":"MC","qt":"tossup","n":18,"q":"Which of the following astronomers proposed the idea of retrograde motion, the apparent westward drift of planets in the night sky?","a":{"t":"Tycho Brahe","l":"Y"},"c":{"W":"Nicolaus Copernicus","X":"Johannes Kepler","Y":"Tycho Brahe","Z":"Galileo Galilei"},"pg":9,"x":"Retrograde motion was known since antiquity; none of the choices proposed it (Tycho did not)"}
+]},
+{"rl": "BSB Round 4", "r": 4, "u": "https://lebot.djiang.xyz/packets/Berkeley-2023/BSB%20Round%204.pdf","q":[
+{"i":50560,"s":"bio","f":"MC","qt":"bonus","n":2,"q":"Which of the following is not a necessary component for the CRISPR-Cas9 system to function effectively for gene editing?","a":{"t":"sgRNA","l":"W"},"c":{"W":"sgRNA","X":"PAM sequence","Y":"Double-stranded DNA break repair machinery","Z":"Nuclear localization sequence on Cas9 protein"},"pg":1,"x":"sgRNA is essential for Cas9 targeting so keyed answer is wrong and no clear alternative"}
+]},
+{"rl": "BSB Round 10", "r": 10, "u": "https://lebot.djiang.xyz/packets/Berkeley-2023/BSB%20Round%2010.pdf","q":[
+{"i":50840,"s":"phys","f":"SA","qt":"bonus","n":4,"q":"A spring-mass system with a damping force is stretched past its equilibrium position and released from rest. Rank the following three damping situations from first to cross through the equilibrium position to last: 1) Underdamped; 2) Overdamped; 3) Critically damped.","a":{"t":"1, 2, 3"},"pg":2,"x":"Critically damped and overdamped systems never cross equilibrium so the ranking is undefined"},
+{"i":50863,"s":"math","f":"MC","qt":"tossup","n":16,"q":"Which of the following is equal to the number of values between 1000 and 2023, inclusive, that are neither multiples of 2 nor 3?","a":{"t":"343","l":"W"},"c":{"W":"343","X":"345","Y":"347","Z":"349"},"pg":8,"x":"Numbers between 1000 and 2023 that are odd and not multiples of 3 number 342, which is not among the choices"}
+]}
+]

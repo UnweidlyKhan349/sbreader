@@ -1,0 +1,8 @@
+[
+{"rl": "RR1", "r": 1, "u": "https://docs.google.com/document/d/1NVRNr-nRXVQW6AefNX6r7MeJBYF2Tjc5p6SzFgllOz0/edit","q":[
+{"i":52657,"s":"ess","f":"SA","qt":"bonus","n":5,"q":"A seismometer on the opposite side of the Earth of an earthquake will not detect any p-waves. What process causes this to occur?","a":{"t":"Refraction"},"x":"Antipodal stations do receive P waves; the P-wave shadow zone is 104 to 140 degrees, so the premise is false"}
+]},
+{"rl": "RR5c", "r": 5, "u": "https://docs.google.com/document/d/1NVRNr-nRXVQW6AefNX6r7MeJBYF2Tjc5p6SzFgllOz0/edit","q":[
+{"i":52960,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"Dr. Brickman in New York City notices Star Lemma and finds the declination of Lemma to be -55.3 degrees, and right ascension 23 hours. The coordinates of New York City are 40.7 degrees north and 74.1 degrees west. Assuming that it is noon, calculate the altitude of Star Lemma in degrees.","a":{"t":"75.4 degrees"},"x":"Altitude cannot be found without the date or sidereal time; at the meridian this star would be below the horizon"}
+]}
+]

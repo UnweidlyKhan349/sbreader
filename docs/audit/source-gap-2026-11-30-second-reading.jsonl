@@ -1,0 +1,822 @@
+{"k": "g0002", "v": "OK"}
+{"k": "g0005", "v": "FIX", "q": "Which type of leukocyte is the most common in human blood?", "why": "There are five main types of leukocytes, not four; the stem is reworded so it no longer states a wrong count. Key unchanged."}
+{"k": "g0007", "v": "FIX", "q": "What is the value of K_w, the ion product of water, at 25 °C?", "why": "'What is K_w?' could be answered with a definition; the key is the numerical value at 25 °C, so the stem asks for that."}
+{"k": "g0008", "v": "OK"}
+{"k": "g0010", "v": "OK"}
+{"k": "g0011", "v": "OK"}
+{"k": "g0026", "v": "OK"}
+{"k": "g0029", "v": "OK"}
+{"k": "g0031", "v": "OK"}
+{"k": "g0032", "v": "OK"}
+{"k": "g0033", "v": "OK"}
+{"k": "g0039", "v": "OK"}
+{"k": "g0040", "v": "OK"}
+{"k": "g0041", "v": "OK"}
+{"k": "g0042", "v": "NO", "x": "The premise is false: a white dwarf shrinks as it gains mass, and accreted mass brings angular momentum, so the key rests on wrong physics."}
+{"k": "g0043", "v": "OK"}
+{"k": "g0044", "v": "OK"}
+{"k": "g0045", "v": "OK"}
+{"k": "g0046", "v": "OK"}
+{"k": "g0047", "v": "OK"}
+{"k": "g0048", "v": "OK"}
+{"k": "g0049", "v": "OK"}
+{"k": "g0050", "v": "OK"}
+{"k": "g0051", "v": "OK"}
+{"k": "g0052", "v": "OK"}
+{"k": "g0055", "v": "OK"}
+{"k": "g0057", "v": "OK"}
+{"k": "g0059", "v": "OK"}
+{"k": "g0060", "v": "OK"}
+{"k": "g0062", "v": "OK"}
+{"k": "g0067", "v": "OK"}
+{"k": "g0090", "v": "OK"}
+{"k": "g0123", "v": "OK"}
+{"k": "g0126", "v": "OK"}
+{"k": "g0133", "v": "OK"}
+{"k": "g0139", "v": "OK"}
+{"k": "g0145", "v": "OK"}
+{"k": "g0146", "v": "FIX", "q": "Which of the following is not a factor that affects the formation of shallow cumulus clouds?", "why": "The stem opened with a lead-in ('The scientists are studying ... these shallow cumulus clouds') that refers to missing context; it is cut so the question stands alone. Key unchanged (10-20 km is above the troposphere where cumulus clouds form)."}
+{"k": "g0147", "v": "OK"}
+{"k": "g0149", "v": "OK"}
+{"k": "g0151", "v": "OK"}
+{"k": "g0154", "v": "OK"}
+{"k": "g0155", "v": "OK"}
+{"k": "g0158", "v": "OK"}
+{"k": "g0165", "v": "OK"}
+{"k": "g0166", "v": "OK"}
+{"k": "g0168", "v": "OK"}
+{"k": "g0169", "v": "OK"}
+{"k": "g0177", "v": "OK"}
+{"k": "g0178", "v": "OK"}
+{"k": "g0179", "v": "OK"}
+{"k": "g0187", "v": "OK"}
+{"k": "g0192", "v": "OK"}
+{"k": "g0196", "v": "OK"}
+{"k": "g0197", "v": "OK"}
+{"k": "g0200", "v": "OK"}
+{"k": "g0201", "v": "FIX", "q": "This thin-film material is made of low-cost materials, which allows companies to produce more of this type than others; although its conversion efficiency is less than the best thin-film cells, its price to performance ratio is among the top in thin-film materials. What is this material?", "why": "Broken grammar in the stem ('These ... materials ... allow companies to produce more of this type than other') repaired; meaning and key unchanged."}
+{"k": "g0202", "v": "OK"}
+{"k": "g0204", "v": "FIX", "q": "What point is the maximum of the graph of y = -3x^2 - 6x + 3?", "why": "Awkward stem reworded. Vertex at x = -1, y = -3 + 6 + 3 = 6, so (-1, 6) is right."}
+{"k": "g0206", "v": "OK"}
+{"k": "g0207", "v": "OK"}
+{"k": "g0208", "v": "OK"}
+{"k": "g0209", "v": "OK"}
+{"k": "g0210", "v": "OK"}
+{"k": "g0211", "v": "OK"}
+{"k": "g0213", "v": "OK"}
+{"k": "g0214", "v": "FIX", "a": {"t": "PROTEOBACTERIA", "ac": ["PSEUDOMONADOTA"]}, "why": "The phylum Proteobacteria was formally renamed Pseudomonadota in 2021; both names are accepted. Key unchanged."}
+{"k": "g0215", "v": "OK"}
+{"k": "g0222", "v": "FIX", "q": "A solution of potassium chromate, or K2CrO4, is yellow. Upon addition of hydrochloric acid, the solution turns orange. Answer the following two questions about this situation. What forms in the solution that causes it to be orange? Give the balanced, net ionic equation for the reaction that changes the solution from yellow to orange.", "why": "The stem referred to beakers in a picture the packet does not have; the situation is described in words instead. Key unchanged."}
+{"k": "g0225", "v": "OK"}
+{"k": "g0226", "v": "OK"}
+{"k": "g0227", "v": "OK"}
+{"k": "g0228", "v": "OK"}
+{"k": "g0229", "v": "OK"}
+{"k": "g0230", "v": "OK"}
+{"k": "g0231", "v": "OK"}
+{"k": "g0232", "v": "OK"}
+{"k": "g0233", "v": "OK"}
+{"k": "g0234", "v": "OK"}
+{"k": "g0235", "v": "OK"}
+{"k": "g0236", "v": "OK"}
+{"k": "g0237", "v": "OK"}
+{"k": "g0238", "v": "OK"}
+{"k": "g0253", "v": "OK"}
+{"k": "g0254", "v": "OK"}
+{"k": "g0255", "v": "OK"}
+{"k": "g0256", "v": "FIX", "q": "In a classical thermodynamics experiment, air is allowed to effuse through a small opening in a throttle, and the temperature difference is found to be proportional to the pressure difference across the throttle. What is the name of this effect? Which type of thermodynamic process is occurring here?", "a": {"t": "1) Joule-Thomson effect; 2) Isenthalpic", "ac": ["Joule-Kelvin effect"]}, "why": "The stem referred to a visual the packet does not have; the experiment is described in words instead. The two-part key is written with ';' between parts so the grader reads each part; Joule-Kelvin effect is the same effect's other name. Answers unchanged."}
+{"k": "g0260", "v": "OK"}
+{"k": "g0264", "v": "OK"}
+{"k": "g0281", "v": "OK"}
+{"k": "g0282", "v": "OK"}
+{"k": "g0283", "v": "OK"}
+{"k": "g0287", "v": "OK"}
+{"k": "g0293", "v": "OK"}
+{"k": "g0300", "v": "OK"}
+{"k": "g0319", "v": "OK"}
+{"k": "g0320", "v": "OK"}
+{"k": "g0321", "v": "OK"}
+{"k": "g0322", "v": "OK"}
+{"k": "g0323", "v": "OK"}
+{"k": "g0324", "v": "OK"}
+{"k": "g0325", "v": "OK"}
+{"k": "g0326", "v": "OK"}
+{"k": "g0327", "v": "OK"}
+{"k": "g0328", "v": "OK"}
+{"k": "g0329", "v": "OK"}
+{"k": "g0330", "v": "OK"}
+{"k": "g0331", "v": "OK"}
+{"k": "g0334", "v": "OK"}
+{"k": "g0335", "v": "FIX", "q": "Before the 2019 SI redefinition, which isotope of an element was the definition of Avogadro’s number based upon?", "why": "Since the 2019 SI redefinition Avogadro's number is a fixed exact value, no longer defined from carbon-12; worded as history the key stays right."}
+{"k": "g0336", "v": "OK"}
+{"k": "g0337", "v": "OK"}
+{"k": "g0338", "v": "OK"}
+{"k": "g0339", "v": "OK"}
+{"k": "g0340", "v": "OK"}
+{"k": "g0341", "v": "OK"}
+{"k": "g0342", "v": "OK"}
+{"k": "g0343", "v": "OK"}
+{"k": "g0344", "v": "OK"}
+{"k": "g0345", "v": "OK"}
+{"k": "g0347", "v": "OK"}
+{"k": "g0348", "v": "OK"}
+{"k": "g0349", "v": "OK"}
+{"k": "g0350", "v": "OK"}
+{"k": "g0351", "v": "OK"}
+{"k": "g0352", "v": "OK"}
+{"k": "g0353", "v": "OK"}
+{"k": "g0354", "v": "OK"}
+{"k": "g0355", "v": "OK"}
+{"k": "g0356", "v": "OK"}
+{"k": "g0357", "v": "OK"}
+{"k": "g0358", "v": "OK"}
+{"k": "g0359", "v": "OK"}
+{"k": "g0361", "v": "OK"}
+{"k": "g0362", "v": "OK"}
+{"k": "g0364", "v": "OK"}
+{"k": "g0365", "v": "OK"}
+{"k": "g0366", "v": "OK"}
+{"k": "g0367", "v": "OK"}
+{"k": "g0368", "v": "OK"}
+{"k": "g0371", "v": "OK"}
+{"k": "g0373", "v": "OK"}
+{"k": "g0374", "v": "OK"}
+{"k": "g0375", "v": "OK"}
+{"k": "g0376", "v": "OK"}
+{"k": "g0377", "v": "OK"}
+{"k": "g0378", "v": "OK"}
+{"k": "g0383", "v": "OK"}
+{"k": "g0386", "v": "OK"}
+{"k": "g0387", "v": "OK"}
+{"k": "g0389", "v": "OK"}
+{"k": "g0390", "v": "OK"}
+{"k": "g0391", "v": "OK"}
+{"k": "g0392", "v": "OK"}
+{"k": "g0393", "v": "OK"}
+{"k": "g0397", "v": "OK"}
+{"k": "g0398", "v": "FIX", "a": {"t": "SUPERLUMINAL EXPANSION", "ac": ["SUPERLUMINAL MOTION"]}, "why": "Superluminal motion is the standard name for this apparent faster-than-light motion; accepted alongside the printed key."}
+{"k": "g0401", "v": "OK"}
+{"k": "g0404", "v": "OK"}
+{"k": "g0405", "v": "OK"}
+{"k": "g0408", "v": "OK"}
+{"k": "g0409", "v": "OK"}
+{"k": "g0410", "v": "OK"}
+{"k": "g0411", "v": "OK"}
+{"k": "g0413", "v": "OK"}
+{"k": "g0414", "v": "OK"}
+{"k": "g0415", "v": "OK"}
+{"k": "g0416", "v": "OK"}
+{"k": "g0417", "v": "OK"}
+{"k": "g0418", "v": "OK"}
+{"k": "g0419", "v": "OK"}
+{"k": "g0421", "v": "OK"}
+{"k": "g0422", "v": "OK"}
+{"k": "g0424", "v": "OK"}
+{"k": "g0425", "v": "OK"}
+{"k": "g0427", "v": "OK"}
+{"k": "g0429", "v": "FIX", "a": {"t": "10, 10, 8, 4, 12", "ac": ["10, 10, 14, 4, 12"]}, "why": "I3^- 2 bonds + 3 lone pairs = 10; PCl5 5 bonds = 10; BeCl2 2 bonds = 4; ICl4^- 4 bonds + 2 lone pairs = 12. XeO3 has 8 with single Xe-O bonds (octet structure) but 14 with the formal-charge-minimized structure of three Xe=O double bonds and a lone pair, which many textbooks draw, so that reading is accepted too."}
+{"k": "g0433", "v": "OK"}
+{"k": "g0434", "v": "OK"}
+{"k": "g0435", "v": "OK"}
+{"k": "g0436", "v": "OK"}
+{"k": "g0438", "v": "FIX", "a": {"t": "MAXWELL SPEED DISTRIBUTION CURVE", "ac": ["MAXWELL-BOLTZMANN DISTRIBUTION", "MAXWELL DISTRIBUTION"]}, "why": "The curve is commonly called the Maxwell-Boltzmann (speed) distribution; accepted alongside the printed key."}
+{"k": "g0439", "v": "OK"}
+{"k": "g0440", "v": "OK"}
+{"k": "g0441", "v": "OK"}
+{"k": "g0444", "v": "OK"}
+{"k": "g0454", "v": "OK"}
+{"k": "g0455", "v": "OK"}
+{"k": "g0458", "v": "FIX", "q": "A ball rests at the top of a 10 m tall building, and a target T is on the ground 3 m from the building. Use g = 10 m/s^2. 1) If the ball rolls off the building with a horizontal velocity of 10 m/s, about how long will it remain in the air before hitting the ground? 2) About how far from the building will it land? 3) At what speed must the ball roll off the building to strike the target T? Answers can be in radical form.", "a": {"t": "1) 1.414 SECONDS; 2) 14 METERS; 3) 2.12 METERS PER SECOND", "ac": ["√2 SECONDS", "3√2/2 METERS PER SECOND"]}, "why": "The stem pointed to a diagram whose content it already states, so it is rewritten without it. t = √(2h/g) = √(20/10) = √2 ≈ 1.414 s; distance = 10 × √2 ≈ 14 m; speed = 3/√2 = 3√2/2 ≈ 2.12 m/s. The printed numbers use g = 10 m/s^2, now stated. Key relabelled 1) 2) 3) as the bank writes multi-part keys, with the radical forms accepted."}
+{"k": "g0468", "v": "OK"}
+{"k": "g0484", "v": "OK"}
+{"k": "g0485", "v": "OK"}
+{"k": "g0486", "v": "OK"}
+{"k": "g0487", "v": "OK"}
+{"k": "g0489", "v": "OK"}
+{"k": "g0490", "v": "OK"}
+{"k": "g0491", "v": "OK"}
+{"k": "g0492", "v": "OK"}
+{"k": "g0493", "v": "FIX", "q": "In the equation NH3 + H2O ⇌ NH4^+ + OH^-, identify 1) the conjugate acid and 2) the conjugate base.", "a": {"t": "1) NH4^+; 2) OH^-", "ac": ["AMMONIUM", "HYDROXIDE"]}, "why": "Key was a sentence (\"CONJUGATE ACID = NH4^+, CONJUGATE BASE = OH^-\"); cut down to the two answers in the bank's multi-part form. NH3 gains a proton to give NH4^+ (conjugate acid); H2O loses one to give OH^- (conjugate base)."}
+{"k": "g0494", "v": "OK"}
+{"k": "g0495", "v": "OK"}
+{"k": "g0496", "v": "OK"}
+{"k": "g0497", "v": "OK"}
+{"k": "g0498", "v": "OK"}
+{"k": "g0499", "v": "OK"}
+{"k": "g0500", "v": "OK"}
+{"k": "g0501", "v": "OK"}
+{"k": "g0502", "v": "OK"}
+{"k": "g0503", "v": "OK"}
+{"k": "g0505", "v": "OK"}
+{"k": "g0506", "v": "OK"}
+{"k": "g0507", "v": "OK"}
+{"k": "g0508", "v": "OK"}
+{"k": "g0510", "v": "OK"}
+{"k": "g0511", "v": "OK"}
+{"k": "g0512", "v": "OK"}
+{"k": "g0513", "v": "OK"}
+{"k": "g0514", "v": "OK"}
+{"k": "g0517", "v": "OK"}
+{"k": "g0518", "v": "OK"}
+{"k": "g0521", "v": "FIX", "a": {"t": "Sir Humphry Davy", "ac": ["Humphry Davy", "Davy", "Carl Wilhelm Scheele", "Scheele"]}, "why": "Scheele is credited with discovering barium (as baryta, 1772-1774); Davy first isolated the metal in 1808. Both answers have to be accepted."}
+{"k": "g0522", "v": "FIX", "a": {"t": "Johann Gottfried Galle and Louis d'Arrest", "ac": ["Galle", "Johann Gottfried Galle", "Urbain Le Verrier", "Le Verrier", "John Couch Adams", "Adams"]}, "why": "Neptune's discovery is credited to Le Verrier and Adams, who predicted it, as well as to Galle, who first saw it; a player naming Le Verrier is right."}
+{"k": "g0523", "v": "OK"}
+{"k": "g0524", "v": "OK"}
+{"k": "g0525", "v": "OK"}
+{"k": "g0526", "v": "OK"}
+{"k": "g0527", "v": "OK"}
+{"k": "g0528", "v": "OK"}
+{"k": "g0529", "v": "OK"}
+{"k": "g0530", "v": "OK"}
+{"k": "g0531", "v": "OK"}
+{"k": "g0533", "v": "OK"}
+{"k": "g0534", "v": "OK"}
+{"k": "g0535", "v": "OK"}
+{"k": "g0536", "v": "OK"}
+{"k": "g0539", "v": "OK"}
+{"k": "g0540", "v": "OK"}
+{"k": "g0543", "v": "OK"}
+{"k": "g0544", "v": "OK"}
+{"k": "g0546", "v": "NO", "x": "Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"k": "g0547", "v": "OK"}
+{"k": "g0548", "v": "OK"}
+{"k": "g0549", "v": "OK"}
+{"k": "g0550", "v": "OK"}
+{"k": "g0551", "v": "OK"}
+{"k": "g0552", "v": "OK"}
+{"k": "g0553", "v": "OK"}
+{"k": "g0557", "v": "OK"}
+{"k": "g0559", "v": "OK"}
+{"k": "g0560", "v": "OK"}
+{"k": "g0562", "v": "OK"}
+{"k": "g0564", "v": "OK"}
+{"k": "g0566", "v": "OK"}
+{"k": "g0567", "v": "OK"}
+{"k": "g0568", "v": "OK"}
+{"k": "g0570", "v": "OK"}
+{"k": "g0571", "v": "OK"}
+{"k": "g0572", "v": "OK"}
+{"k": "g0577", "v": "OK"}
+{"k": "g0578", "v": "OK"}
+{"k": "g0579", "v": "OK"}
+{"k": "g0581", "v": "OK"}
+{"k": "g0583", "v": "OK"}
+{"k": "g0585", "v": "OK"}
+{"k": "g0587", "v": "OK"}
+{"k": "g0588", "v": "OK"}
+{"k": "g0589", "v": "OK"}
+{"k": "g0590", "v": "OK"}
+{"k": "g0591", "v": "OK"}
+{"k": "g0592", "v": "NO", "x": "Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"k": "g0593", "v": "OK"}
+{"k": "g0594", "v": "OK"}
+{"k": "g0595", "v": "OK"}
+{"k": "g0596", "v": "OK"}
+{"k": "g0598", "v": "OK"}
+{"k": "g0599", "v": "OK"}
+{"k": "g0600", "v": "FIX", "s": "energy", "why": "Defense mechanisms (reaction formation) are psychology, which fits none of the five science subjects, so it goes under Energy."}
+{"k": "g0603", "v": "OK"}
+{"k": "g0604", "v": "OK"}
+{"k": "g0605", "v": "OK"}
+{"k": "g0607", "v": "OK"}
+{"k": "g0609", "v": "OK"}
+{"k": "g0620", "v": "OK"}
+{"k": "g0621", "v": "OK"}
+{"k": "g0622", "v": "OK"}
+{"k": "g0623", "v": "OK"}
+{"k": "g0625", "v": "OK"}
+{"k": "g0626", "v": "OK"}
+{"k": "g0630", "v": "OK"}
+{"k": "g0631", "v": "OK"}
+{"k": "g0633", "v": "OK"}
+{"k": "g0634", "v": "OK"}
+{"k": "g0635", "v": "OK"}
+{"k": "g0636", "v": "OK"}
+{"k": "g0637", "v": "OK"}
+{"k": "g0638", "v": "OK"}
+{"k": "g0639", "v": "OK"}
+{"k": "g0640", "v": "FIX", "a": {"t": "Volume holograms", "ac": ["White light holograms", "Reflection holograms"]}, "why": "Thick-emulsion holograms viewed in white light are reflection (Denisyuk) volume holograms; reflection holograms is a correct answer."}
+{"k": "g0641", "v": "OK"}
+{"k": "g0642", "v": "OK"}
+{"k": "g0643", "v": "OK"}
+{"k": "g0644", "v": "OK"}
+{"k": "g0646", "v": "OK"}
+{"k": "g0647", "v": "OK"}
+{"k": "g0648", "v": "OK"}
+{"k": "g0649", "v": "OK"}
+{"k": "g0651", "v": "OK"}
+{"k": "g0665", "v": "OK"}
+{"k": "g0668", "v": "OK"}
+{"k": "g0674", "v": "OK"}
+{"k": "g0675", "v": "OK"}
+{"k": "g0676", "v": "OK"}
+{"k": "g0681", "v": "OK"}
+{"k": "g0685", "v": "OK"}
+{"k": "g0687", "v": "FIX", "q": "Lindlar's catalyst is an example of what general type of catalyst that has lowered chemical activity due to the presence of another substance?", "why": "Raney nickel is a highly active sponge-nickel catalyst, not a poisoned one; Lindlar's catalyst (palladium poisoned with lead and quinoline) alone fits the description. The key is unchanged."}
+{"k": "g0691", "v": "NO", "x": "Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"k": "g0696", "v": "OK"}
+{"k": "g0697", "v": "OK"}
+{"k": "g0698", "v": "OK"}
+{"k": "g0699", "v": "OK"}
+{"k": "g0700", "v": "OK"}
+{"k": "g0701", "v": "OK"}
+{"k": "g0702", "v": "OK"}
+{"k": "g0703", "v": "OK"}
+{"k": "g0705", "v": "OK"}
+{"k": "g0710", "v": "OK"}
+{"k": "g0711", "v": "OK"}
+{"k": "g0713", "v": "OK"}
+{"k": "g0714", "v": "OK"}
+{"k": "g0715", "v": "OK"}
+{"k": "g0716", "v": "OK"}
+{"k": "g0717", "v": "OK"}
+{"k": "g0718", "v": "OK"}
+{"k": "g0723", "v": "OK"}
+{"k": "g0724", "v": "OK"}
+{"k": "g0725", "v": "OK"}
+{"k": "g0726", "v": "OK"}
+{"k": "g0727", "v": "OK"}
+{"k": "g0728", "v": "OK"}
+{"k": "g0731", "v": "OK"}
+{"k": "g0733", "v": "OK"}
+{"k": "g0734", "v": "OK"}
+{"k": "g0735", "v": "OK"}
+{"k": "g0736", "v": "OK"}
+{"k": "g0737", "v": "OK"}
+{"k": "g0738", "v": "OK"}
+{"k": "g0739", "v": "OK"}
+{"k": "g0740", "v": "OK"}
+{"k": "g0741", "v": "OK"}
+{"k": "g0742", "v": "OK"}
+{"k": "g0743", "v": "OK"}
+{"k": "g0744", "v": "OK"}
+{"k": "g0745", "v": "OK"}
+{"k": "g0746", "v": "OK"}
+{"k": "g0747", "v": "OK"}
+{"k": "g0748", "v": "OK"}
+{"k": "g0749", "v": "OK"}
+{"k": "g0750", "v": "OK"}
+{"k": "g0751", "v": "OK"}
+{"k": "g0752", "v": "OK"}
+{"k": "g0753", "v": "OK"}
+{"k": "g0754", "v": "OK"}
+{"k": "g0755", "v": "OK"}
+{"k": "g0756", "v": "OK"}
+{"k": "g0757", "v": "OK"}
+{"k": "g0758", "v": "OK"}
+{"k": "g0759", "v": "OK"}
+{"k": "g0760", "v": "OK"}
+{"k": "g0770", "v": "OK"}
+{"k": "g0771", "v": "OK"}
+{"k": "g0775", "v": "FIX", "c": {"W": "dipole-dipole", "X": "dipole-induced dipole", "Y": "induced dipole-induced dipole", "Z": "induced"}, "why": "Choice Y was cut off in the packet; the only reading is induced dipole-induced dipole. The key (W) is unaffected."}
+{"k": "g0776", "v": "FIX", "q": "Which of the following was the first fully synthetic polymer?", "why": "Celluloid (about 1870, made from cellulose) was man-made before Bakelite (1907), so 'first man-made polymer' has two answers; Bakelite is the first fully synthetic polymer, which is what the key means."}
+{"k": "g0778", "v": "OK"}
+{"k": "g0782", "v": "NO", "x": "Built on a false premise: helium is monatomic, so the key holds only for a made-up diatomic helium gas."}
+{"k": "g0786", "v": "NO", "x": "Built on a false premise: helium is monatomic, so the key holds only for a made-up diatomic helium gas."}
+{"k": "g0857", "v": "OK"}
+{"k": "g0858", "v": "OK"}
+{"k": "g0861", "v": "OK"}
+{"k": "g0862", "v": "OK"}
+{"k": "g0864", "v": "OK"}
+{"k": "g0865", "v": "OK"}
+{"k": "g0868", "v": "OK"}
+{"k": "g0870", "v": "OK"}
+{"k": "g0875", "v": "OK"}
+{"k": "g0877", "v": "OK"}
+{"k": "g0878", "v": "OK"}
+{"k": "g0889", "v": "NO", "x": "Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"k": "g0890", "v": "OK"}
+{"k": "g0891", "v": "OK"}
+{"k": "g0895", "v": "OK"}
+{"k": "g0898", "v": "OK"}
+{"k": "g0902", "v": "FIX", "q": "Shown in the image is a schematic of the mitochondrial enzyme ATP synthase. Answer the following two questions regarding the image: 1. Using proper terminology, in what region does the portion labeled F1 lie? 2. Identify all of the following four amino acids that you would expect to be abundant in the c subunits: 1) Alanine; 2) Glycine; 3) Proline; 4) Aspartic acid.", "why": "Without the figure the F1 portion could lie in the chloroplast stroma or the bacterial cytoplasm; the key (mitochondrial matrix) shows the figure was the mitochondrial enzyme, so the stem now says so."}
+{"k": "g0903", "v": "OK"}
+{"k": "g0905", "v": "OK"}
+{"k": "g0908", "v": "OK"}
+{"k": "g0909", "v": "OK"}
+{"k": "g0910", "v": "OK"}
+{"k": "g0912", "v": "OK"}
+{"k": "g0915", "v": "OK"}
+{"k": "g0918", "v": "OK"}
+{"k": "g0919", "v": "NO", "x": "Needs a figure the packet does not have, or a joke question"}
+{"k": "g0920", "v": "FIX", "q": "Two plants of the same species are compared: one is wild type and the other has a loss-of-function mutation in the PIN1 gene, and the mutant grows a bare, pin-like inflorescence. What plant hormone is PIN1 most likely involved with?", "why": "The figure was never published, but the question is answerable from the text (PIN1 is an auxin efflux carrier); the reference to the image is removed."}
+{"k": "g0922", "v": "FIX", "q": "Triangle ABC has AB = 10 and BC = 17. The length of the altitude from B to AC is 8. Answer the following two questions about ABC: 1. What is the sum of all possible lengths of AC? 2. Assume that angle BAC is obtuse. A point P is in the same plane as ABC. What is the minimum sum of the lengths of the altitudes from P to AB, AC, and BC?", "why": "The text describes the triangle completely; only the reference to the missing image is removed. Key checked: AC = 6 + 15 = 21 or 15 - 6 = 9, sum 30; obtuse at A gives AC = 9, area 36, minimum sum 2·36/17 = 72/17."}
+{"k": "g0928", "v": "FIX", "q": "In a cross section of a developing chick leg bud, fluorescently labelled nucleotide chains have been attached to the 3’ ends of DNA fragments. Answer the following three questions: 1. What biological process is being detected in the labelled cells? 2. What is the name of the procedure used to fluorescently label the DNA? 3. What is the name for a bulge in the plasma membrane that results from a cell undergoing this process?", "a": {"t": "1 – APOPTOSIS; 2 – TUNEL; 3 – BLEB", "ac": ["MEMBRANE BLEB"]}, "why": "The figure was never published, but the description (labelling of 3' ends of fragmented DNA) answers every part; references to the picture are removed and the key's spaced hyphen made an en dash like the other parts."}
+{"k": "g0929", "v": "FIX", "q": "The truncated cube is formed by cutting off pyramids with equilateral triangle bases from each corner of a cube. In addition, each of the final edges is the same length. If the initial cube had a side length of 1 + √2, what is the new surface area?", "why": "Text is complete without the diagram; reference removed. Key checked: edge s with s(1 + √2) = 1 + √2 gives s = 1; 6 octagons of 2 + 2√2 plus 8 triangles of √3/4 give 12 + 12√2 + 2√3."}
+{"k": "g0932", "v": "FIX", "q": "ABC is an acute triangle with circumcircle omega. The perpendicular of AB through C meets AB at P and omega again at D. If the area of triangle APC is 9, the area of triangle CPB is 24, and the area of triangle BPD is 16, what is the length of side AD?", "why": "Text is complete without the diagram; reference removed. Key checked: AP·CP = 18, PB·CP = 48, PB·PD = 32 and AP·PB = CP·PD give AP = 3, PD = 4, so AD = 5."}
+{"k": "g0936", "v": "OK"}
+{"k": "g0937", "v": "OK"}
+{"k": "g0938", "v": "OK"}
+{"k": "g0939", "v": "OK"}
+{"k": "g0940", "v": "OK"}
+{"k": "g0941", "v": "OK"}
+{"k": "g0942", "v": "OK"}
+{"k": "g0943", "v": "OK"}
+{"k": "g0946", "v": "OK"}
+{"k": "g0947", "v": "OK"}
+{"k": "g0948", "v": "OK"}
+{"k": "g0951", "v": "OK"}
+{"k": "g0952", "v": "OK"}
+{"k": "g0953", "v": "OK"}
+{"k": "g0954", "v": "OK"}
+{"k": "g0955", "v": "OK"}
+{"k": "g0956", "v": "OK"}
+{"k": "g0957", "v": "OK"}
+{"k": "g0958", "v": "OK"}
+{"k": "g0967", "v": "OK"}
+{"k": "g0970", "v": "OK"}
+{"k": "g0976", "v": "OK"}
+{"k": "g0977", "v": "OK"}
+{"k": "g0980", "v": "OK"}
+{"k": "g0988", "v": "OK"}
+{"k": "g0994", "v": "OK"}
+{"k": "g1001", "v": "OK"}
+{"k": "g1002", "v": "OK"}
+{"k": "g1004", "v": "FIX", "a": {"t": "30 KILOGRAMS", "ac": ["30 KG", "30,000 GRAMS", "294 NEWTONS", "294 N"]}, "why": "Key unchanged; the apparent weight in newtons is also accepted: (60 - 30) kg × 9.8 m/s^2 = 294 N."}
+{"k": "g1007", "v": "FIX", "c": {"W": "dipole-dipole", "X": "dipole-induced dipole", "Y": "induced dipole-induced dipole", "Z": "induced"}, "why": "Choice Y was cut short; the only reading beside X is induced dipole-induced dipole (London forces). Key (dipole-dipole) unchanged."}
+{"k": "g1008", "v": "FIX", "q": "Which of the following was the first fully synthetic polymer:", "why": "Celluloid (1860s-70s) is a man-made, semi-synthetic polymer older than Bakelite (1907), so 'first man-made polymer' had two right choices; Bakelite is the first fully synthetic one, which is what the key means."}
+{"k": "g1019", "v": "NO", "x": "Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"k": "g1025", "v": "OK"}
+{"k": "g1029", "v": "NO", "x": "Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"k": "g1035", "v": "FIX", "a": {"t": "(1 + x)^3/3 + C", "ac": ["x + x^2 + x^3/3 + C"]}, "why": "The expanded antiderivative x + x^2 + x^3/3 + C differs from the key only by a constant and is equally correct."}
+{"k": "g1037", "v": "NO", "x": "Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"k": "g1039", "v": "OK"}
+{"k": "g1046", "v": "FIX", "q": "In what year did Alfred Wegener publish his book setting out the theory of continental drift?", "why": "Wegener's 1915 book proposed continental drift; plate tectonics came in the 1960s. Key 1915 unchanged."}
+{"k": "g1047", "v": "OK"}
+{"k": "g1049", "v": "OK"}
+{"k": "g1051", "v": "OK"}
+{"k": "g1052", "v": "OK"}
+{"k": "g1053", "v": "OK"}
+{"k": "g1054", "v": "OK"}
+{"k": "g1060", "v": "FIX", "q": "In 1960, an earthquake of magnitude 9.5 occurred in what country?", "why": "The 1960 Valdivia earthquake's 9.5 is a moment magnitude, not a Richter value. Key Chile unchanged."}
+{"k": "g1063", "v": "OK"}
+{"k": "g1068", "v": "OK"}
+{"k": "g1070", "v": "OK"}
+{"k": "g1072", "v": "FIX", "a": {"t": "Holocene extinction event", "ac": ["ANTHROPOCENE EXTINCTION", "SIXTH MASS EXTINCTION"]}, "why": "Key unchanged; the same event is also called the Anthropocene extinction or the sixth mass extinction."}
+{"k": "g1075", "v": "FIX", "q": "In 2008, what country launched an unmanned lunar orbiter, making it the sixth space program to visit the Moon?", "why": "'Recently' replaced by the date of Chandrayaan-1 (October 2008), after the USSR, USA, Japan, ESA and China. Key India unchanged."}
+{"k": "g1077", "v": "OK"}
+{"k": "g1078", "v": "OK"}
+{"k": "g1079", "v": "OK"}
+{"k": "g1082", "v": "OK"}
+{"k": "g1086", "v": "OK"}
+{"k": "g1087", "v": "OK"}
+{"k": "g1091", "v": "OK"}
+{"k": "g1093", "v": "OK"}
+{"k": "g1094", "v": "FIX", "q": "Which of the following is not a gene called a tumor suppressor in cell cycle activity?", "why": "'Tumor repressor' is a slip for tumor suppressor (p53, INK4a/ARF and Cip/Kip are tumor suppressors). Key unchanged."}
+{"k": "g1095", "v": "OK"}
+{"k": "g1096", "v": "FIX", "a": {"t": "AT&T", "ac": ["BELL LABS", "BELL LABORATORIES"]}, "why": "Key unchanged; Unix was developed at AT&T's Bell Labs, which is also accepted."}
+{"k": "g1102", "v": "FIX", "q": "Who was the first woman to win a Nobel Prize?", "why": "As printed it read as if a woman won the very first Nobel Prize (1901). Marie Curie (1903) was the first woman laureate; key unchanged."}
+{"k": "g1106", "v": "FIX", "q": "In the eukaryotic cell cycle, which of the following is the name of the phase in which the nucleus divides?", "why": "The cell itself divides in cytokinesis, not mitosis; asking for nuclear division makes the keyed Mitosis the one right choice. Key unchanged."}
+{"k": "g1110", "v": "OK"}
+{"k": "g1111", "v": "OK"}
+{"k": "g1112", "v": "OK"}
+{"k": "g1118", "v": "OK"}
+{"k": "g1120", "v": "OK"}
+{"k": "g1121", "v": "OK"}
+{"k": "g1123", "v": "OK"}
+{"k": "g1124", "v": "NO", "x": "Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"k": "g1125", "v": "OK"}
+{"k": "g1126", "v": "OK"}
+{"k": "g1127", "v": "OK"}
+{"k": "g1129", "v": "OK"}
+{"k": "g1130", "v": "OK"}
+{"k": "g1132", "v": "OK"}
+{"k": "g1133", "v": "OK"}
+{"k": "g1136", "v": "OK"}
+{"k": "g1138", "v": "NO", "x": "Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"k": "g1142", "v": "FIX", "c": {"W": "Radius", "X": "Fibula", "Y": "Femur", "Z": "The Tibia"}, "why": "Misspelled choice 'Phemur' corrected to Femur. Key (tibia) unchanged."}
+{"k": "g1143", "v": "OK"}
+{"k": "g1144", "v": "OK"}
+{"k": "g1145", "v": "OK"}
+{"k": "g1146", "v": "OK"}
+{"k": "g1147", "v": "OK"}
+{"k": "g1151", "v": "OK"}
+{"k": "g1153", "v": "OK"}
+{"k": "g1155", "v": "OK"}
+{"k": "g1156", "v": "OK"}
+{"k": "g1159", "v": "OK"}
+{"k": "g1160", "v": "OK"}
+{"k": "g1163", "v": "OK"}
+{"k": "g1166", "v": "FIX", "q": "A burned-out white dwarf star in the constellation Centaurus was found in 2004 to have crystallized into a giant:", "why": "'Recently discovered' replaced by the date (BPM 37093, announced 2004). Key Diamond unchanged."}
+{"k": "g1168", "v": "OK"}
+{"k": "g1169", "v": "OK"}
+{"k": "g1171", "v": "OK"}
+{"k": "g1172", "v": "OK"}
+{"k": "g1173", "v": "OK"}
+{"k": "g1174", "v": "OK"}
+{"k": "g1175", "v": "OK"}
+{"k": "g1176", "v": "OK"}
+{"k": "g1178", "v": "FIX", "q": "What is the largest known dwarf planet and the ninth-largest known object that directly orbits the Sun?", "why": "Pluto is not the ninth-largest body in the solar system (Ganymede, Titan and others are larger); it is the ninth-largest known object directly orbiting the Sun."}
+{"k": "g1182", "v": "OK"}
+{"k": "g1183", "v": "FIX", "q": "What is the total surface area, including the flat base, of a hemisphere of radius 5?", "why": "The key 75π = 3πr^2 counts the flat base; without saying so the curved area 50π is an equally fair answer."}
+{"k": "g1185", "v": "OK"}
+{"k": "g1186", "v": "FIX", "q": "Which of Saturn's named moons orbits closest to the planet?", "why": "Pan is the innermost named moon; small unnamed moonlets (S/2009 S 1) orbit closer. Also fixes 'Saturns'."}
+{"k": "g1188", "v": "FIX", "a": {"t": "2.5%", "ac": ["2.5 percent", "2.3%", "2.28%"]}, "why": "P(X < 0) = P(Z < -2) = 2.28% exactly; the key 2.5% uses the 68-95-99.7 rule, so the exact value is accepted too."}
+{"k": "g1189", "v": "OK"}
+{"k": "g1191", "v": "OK"}
+{"k": "g1192", "v": "OK"}
+{"k": "g1193", "v": "OK"}
+{"k": "g1202", "v": "OK"}
+{"k": "g1203", "v": "OK"}
+{"k": "g1204", "v": "OK"}
+{"k": "g1205", "v": "OK"}
+{"k": "g1208", "v": "OK"}
+{"k": "g1211", "v": "OK"}
+{"k": "g1215", "v": "OK"}
+{"k": "g1222", "v": "OK"}
+{"k": "g1224", "v": "OK"}
+{"k": "g1225", "v": "FIX", "a": {"t": "(ANY FOUR) Everest, K2, Kangchenjunga, Lhotse, Makalu, Cho Oyu, Dhaulagiri, Manaslu, Nanga Parbat, Annapurna, Gasherbrum I, Broad Peak, Gasherbrum II, Shishapangma"}, "why": "There are 14 peaks above 8,000 m; the list was missing Broad Peak and Gasherbrum II."}
+{"k": "g1228", "v": "OK"}
+{"k": "g1231", "v": "OK"}
+{"k": "g1235", "v": "OK"}
+{"k": "g1238", "v": "NO", "x": "Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"k": "g1239", "v": "OK"}
+{"k": "g1240", "v": "OK"}
+{"k": "g1241", "v": "OK"}
+{"k": "g1242", "v": "FIX", "q": "What is the solution of 5x^2 + 4x + 1 = 0 that has a positive imaginary part?", "why": "Complex numbers are not ordered, so 'greater' has no meaning; roots are (-4 ± 2i)/10 = (-2 ± i)/5, and the keyed one has positive imaginary part."}
+{"k": "g1243", "v": "FIX", "q": "For all you all-nighters, in 1964, Randy Gardner, a 17-year-old high school student, set a record for going without sleep. How long did he stay awake?", "a": {"t": "11 days", "ac": ["264 hours", "ANYTHING BETWEEN 8 AND 14 DAYS"]}, "why": "Gardner's 264-hour stay awake ran from December 28, 1963 to January 8, 1964, not 1965; his was later exceeded, so 'a record' rather than 'the record'."}
+{"k": "g1254", "v": "OK"}
+{"k": "g1263", "v": "OK"}
+{"k": "g1268", "v": "OK"}
+{"k": "g1271", "v": "OK"}
+{"k": "g1273", "v": "OK"}
+{"k": "g1274", "v": "OK"}
+{"k": "g1279", "v": "OK"}
+{"k": "g1283", "v": "OK"}
+{"k": "g1285", "v": "OK"}
+{"k": "g1289", "v": "OK"}
+{"k": "g1291", "v": "OK"}
+{"k": "g1298", "v": "OK"}
+{"k": "g1299", "v": "OK"}
+{"k": "g1300", "v": "OK"}
+{"k": "g1301", "v": "FIX", "q": "Which of the following is not a group within the domains Archaea or Bacteria?", "why": "Chlamydias, cyanobacteria and spirochetes are bacterial phyla, not kingdoms; diatoms are eukaryotes either way."}
+{"k": "g1302", "v": "OK"}
+{"k": "g1303", "v": "OK"}
+{"k": "g1307", "v": "OK"}
+{"k": "g1314", "v": "OK"}
+{"k": "g1315", "v": "OK"}
+{"k": "g1316", "v": "OK"}
+{"k": "g1317", "v": "FIX", "s": "energy", "why": "The answer is a place (a ranking of places), which the placement rules file under Energy."}
+{"k": "g1318", "v": "OK"}
+{"k": "g1319", "v": "OK"}
+{"k": "g1320", "v": "OK"}
+{"k": "g1324", "v": "OK"}
+{"k": "g1326", "v": "OK"}
+{"k": "g1328", "v": "OK"}
+{"k": "g1329", "v": "FIX", "c": {"W": "Gulf of Alaska", "X": "Princess Francis's Estuary", "Y": "Prince William Sound", "Z": "Gulf of Mexico"}, "a": {"t": "Prince William Sound", "l": "Y"}, "why": "Spelling: the sound is Prince William Sound."}
+{"k": "g1335", "v": "OK"}
+{"k": "g1337", "v": "OK"}
+{"k": "g1338", "v": "OK"}
+{"k": "g1339", "v": "OK"}
+{"k": "g1340", "v": "FIX", "a": {"t": "(ANY THREE) Fit of the continents, fossil matches across oceans, rock and mountain matches across oceans, ancient climate evidence"}, "why": "Key written in the '(ANY THREE)' form the conventions use."}
+{"k": "g1342", "v": "OK"}
+{"k": "g1343", "v": "OK"}
+{"k": "g1344", "v": "OK"}
+{"k": "g1346", "v": "OK"}
+{"k": "g1348", "v": "OK"}
+{"k": "g1350", "v": "OK"}
+{"k": "g1352", "v": "OK"}
+{"k": "g1353", "v": "OK"}
+{"k": "g1355", "v": "OK"}
+{"k": "g1357", "v": "OK"}
+{"k": "g1358", "v": "OK"}
+{"k": "g1360", "v": "OK"}
+{"k": "g1363", "v": "OK"}
+{"k": "g1364", "v": "OK"}
+{"k": "g1367", "v": "OK"}
+{"k": "g1369", "v": "OK"}
+{"k": "g1370", "v": "FIX", "q": "How many United Nations Conferences on the Law of the Sea were held between 1956 and 1982?", "why": "Worded as history so the count cannot go stale; UNCLOS I (1958), II (1960) and III (1973-82)."}
+{"k": "g1373", "v": "OK"}
+{"k": "g1376", "v": "FIX", "q": "Tectonic plates are made of", "why": "Grammar ('Plates of plate tectonics is comprised of')."}
+{"k": "g1379", "v": "OK"}
+{"k": "g1381", "v": "OK"}
+{"k": "g1383", "v": "OK"}
+{"k": "g1388", "v": "OK"}
+{"k": "g1389", "v": "OK"}
+{"k": "g1390", "v": "OK"}
+{"k": "g1394", "v": "OK"}
+{"k": "g1395", "v": "OK"}
+{"k": "g1396", "v": "OK"}
+{"k": "g1397", "v": "OK"}
+{"k": "g1398", "v": "OK"}
+{"k": "g1399", "v": "OK"}
+{"k": "g1401", "v": "OK"}
+{"k": "g1402", "v": "OK"}
+{"k": "g1404", "v": "OK"}
+{"k": "g1405", "v": "OK"}
+{"k": "g1408", "v": "OK"}
+{"k": "g1412", "v": "OK"}
+{"k": "g1414", "v": "OK"}
+{"k": "g1418", "v": "OK"}
+{"k": "g1420", "v": "OK"}
+{"k": "g1423", "v": "OK"}
+{"k": "g1425", "v": "OK"}
+{"k": "g1428", "v": "OK"}
+{"k": "g1429", "v": "OK"}
+{"k": "g1434", "v": "FIX", "a": {"t": "6 feet", "ac": ["6 ft", "six feet"]}, "why": "Dropped an accept entry that repeats the key."}
+{"k": "g1436", "v": "OK"}
+{"k": "g1438", "v": "OK"}
+{"k": "g1439", "v": "NO", "x": "The key is a legend: the Fountain of Youth story was attached to Ponce de León after his death, and historians doubt he was looking for it."}
+{"k": "g1442", "v": "OK"}
+{"k": "g1445", "v": "FIX", "q": "___ percent of the Arctic's water exchange is with the North Atlantic, and ___ percent is with the Pacific.", "why": "Missing apostrophe in Arctic's."}
+{"k": "g1448", "v": "OK"}
+{"k": "g1449", "v": "OK"}
+{"k": "g1451", "v": "OK"}
+{"k": "g1452", "v": "OK"}
+{"k": "g1454", "v": "OK"}
+{"k": "g1455", "v": "OK"}
+{"k": "g1456", "v": "OK"}
+{"k": "g1457", "v": "OK"}
+{"k": "g1458", "v": "OK"}
+{"k": "g1459", "v": "OK"}
+{"k": "g1460", "v": "OK"}
+{"k": "g1463", "v": "FIX", "a": {"t": "Continental Drift", "ac": ["continental drift theory"]}, "why": "Dropped an accept entry that differs from another only in case."}
+{"k": "g1464", "v": "OK"}
+{"k": "g1467", "v": "OK"}
+{"k": "g1471", "v": "OK"}
+{"k": "g1472", "v": "OK"}
+{"k": "g1473", "v": "OK"}
+{"k": "g1475", "v": "OK"}
+{"k": "g1478", "v": "OK"}
+{"k": "g1479", "v": "OK"}
+{"k": "g1480", "v": "OK"}
+{"k": "g1481", "v": "OK"}
+{"k": "g1483", "v": "OK"}
+{"k": "g1486", "v": "OK"}
+{"k": "g1490", "v": "FIX", "q": "What is the area of an ellipse with major axis 12 and minor axis 10?", "why": "The printed axes were swapped (a minor axis cannot be longer than the major axis); semi-axes 6 and 5 give area 30π, so the key is unchanged."}
+{"k": "g1497", "v": "OK"}
+{"k": "g1499", "v": "OK"}
+{"k": "g1500", "v": "OK"}
+{"k": "g1501", "v": "FIX", "q": "The afterimages that occur when staring at a color are ____ the color being stared at.", "why": "Stem began with a dangling 'These' and lacked a space after the blank."}
+{"k": "g1504", "v": "FIX", "q": "What does the acronym HTML stand for?", "why": "HTML is a markup language, not a programming language; reworded without giving away the answer."}
+{"k": "g1505", "v": "OK"}
+{"k": "g1506", "v": "OK"}
+{"k": "g1508", "v": "OK"}
+{"k": "g1510", "v": "FIX", "q": "Which type of deep-sea hydrothermal vent is the hottest?", "why": "Volcanic fumaroles on land can be far hotter than black smokers (several hundred to about 1000 °C); limiting the question to deep-sea vents leaves black smokers (about 350-400 °C) as the one right choice."}
+{"k": "g1513", "v": "OK"}
+{"k": "g1518", "v": "FIX", "a": {"t": "Ocean Dumping Act"}, "why": "The accept list held the act's own name, which is given in the question."}
+{"k": "g1525", "v": "OK"}
+{"k": "g1528", "v": "FIX", "q": "What did the Ocean Drilling Program change into in 2003?", "why": "The Ocean Drilling Program ended in 2003 and the Integrated Ocean Drilling Program began in October 2003; key unchanged."}
+{"k": "g1529", "v": "OK"}
+{"k": "g1533", "v": "OK"}
+{"k": "g1534", "v": "FIX", "q": "Who published the first map of the Gulf Stream, which was distributed among captains of British mail ships?", "why": "The Franklin-Folger chart was printed in 1769-1770 and given to the Falmouth packet captains then, not in 1777; key unchanged."}
+{"k": "g1540", "v": "OK"}
+{"k": "g1543", "v": "FIX", "q": "The Exxon Valdez oil spill, the largest spill in U.S. waters until the 2010 Deepwater Horizon spill, occurred during what year?", "why": "Deepwater Horizon (2010) was larger, so the 'largest spill' description is now worded as history; key 1989 unchanged."}
+{"k": "g1548", "v": "OK"}
+{"k": "g1549", "v": "OK"}
+{"k": "g1550", "v": "OK"}
+{"k": "g1551", "v": "NO", "x": "The answer is an explanation, not a short answer"}
+{"k": "g1552", "v": "OK"}
+{"k": "g1554", "v": "OK"}
+{"k": "g1556", "v": "NO", "x": "Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"k": "g1557", "v": "OK"}
+{"k": "g1558", "v": "FIX", "c": {"W": "John Harrison", "X": "Harry Hess", "Y": "William Beebe", "Z": "Sir John Ross"}, "a": {"t": "Harry Hess", "l": "X"}, "why": "The geologist who proposed seafloor spreading was Harry Hammond Hess, not 'Henry' Hess."}
+{"k": "g1565", "v": "FIX", "q": "Which Greek scholar made the first accurate estimate of the circumference of the Earth?", "why": "Doubled 'first' in the stem."}
+{"k": "g1566", "v": "OK"}
+{"k": "g1567", "v": "OK"}
+{"k": "g1568", "v": "OK"}
+{"k": "g1569", "v": "OK"}
+{"k": "g1570", "v": "OK"}
+{"k": "g1572", "v": "OK"}
+{"k": "g1574", "v": "OK"}
+{"k": "g1575", "v": "OK"}
+{"k": "g1576", "v": "OK"}
+{"k": "g1579", "v": "OK"}
+{"k": "g1580", "v": "OK"}
+{"k": "g1581", "v": "OK"}
+{"k": "g1583", "v": "OK"}
+{"k": "g1586", "v": "OK"}
+{"k": "g1587", "v": "OK"}
+{"k": "g1588", "v": "OK"}
+{"k": "g1589", "v": "FIX", "q": "Referring to computer networking, what does SSL stand for?", "why": "SSL is a security protocol, not a computer language."}
+{"k": "g1590", "v": "OK"}
+{"k": "g1593", "v": "OK"}
+{"k": "g1594", "v": "OK"}
+{"k": "g1604", "v": "OK"}
+{"k": "g1609", "v": "OK"}
+{"k": "g1611", "v": "OK"}
+{"k": "g1614", "v": "OK"}
+{"k": "g1616", "v": "OK"}
+{"k": "g1617", "v": "OK"}
+{"k": "g1618", "v": "OK"}
+{"k": "g1620", "v": "OK"}
+{"k": "g1621", "v": "OK"}
+{"k": "g1626", "v": "OK"}
+{"k": "g1629", "v": "OK"}
+{"k": "g1631", "v": "OK"}
+{"k": "g1632", "v": "OK"}
+{"k": "g1634", "v": "OK"}
+{"k": "g1635", "v": "FIX", "a": {"t": "International Geophysical Year AND 1957-1958"}, "why": "The question asks for both the name and the years, so the name alone should not be accepted; the two parts are joined with AND."}
+{"k": "g1637", "v": "OK"}
+{"k": "g1640", "v": "OK"}
+{"k": "g1645", "v": "OK"}
+{"k": "g1647", "v": "OK"}
+{"k": "g1649", "v": "OK"}
+{"k": "g1653", "v": "OK"}
+{"k": "g1654", "v": "OK"}
+{"k": "g1655", "v": "OK"}
+{"k": "g1658", "v": "FIX", "a": {"t": "Sputnik 1", "ac": ["Sputnik"]}, "why": "Sputnik alone names the same satellite and should be accepted."}
+{"k": "g1659", "v": "OK"}
+{"k": "g1661", "v": "OK"}
+{"k": "g1664", "v": "OK"}
+{"k": "g1665", "v": "OK"}
+{"k": "g1666", "v": "OK"}
+{"k": "g1671", "v": "OK"}
+{"k": "g1672", "v": "OK"}
+{"k": "g1675", "v": "OK"}
+{"k": "g1677", "v": "FIX", "a": {"t": "The water ocean and the atmosphere", "ac": ["the sea and the air", "ocean AND atmosphere", "water AND air"]}, "why": "Adds the plain forms of the same two answers (ocean and atmosphere, water and air) as accepts."}
+{"k": "g1678", "v": "OK"}
+{"k": "g1682", "v": "OK"}
+{"k": "g1688", "v": "FIX", "q": "In which year did the Survey of the Coast, later known as the National Ocean Survey, form?", "why": "The agency is no longer called the National Ocean Survey (that name was used from 1970 into the 1980s); the stale background is reworded as history. Answer 1807 unchanged."}
+{"k": "g1689", "v": "OK"}
+{"k": "g1690", "v": "OK"}
+{"k": "g1691", "v": "OK"}
+{"k": "g1693", "v": "OK"}
+{"k": "g1694", "v": "OK"}
+{"k": "g1695", "v": "OK"}
+{"k": "g1698", "v": "OK"}
+{"k": "g1701", "v": "FIX", "q": "What form of wired LAN technology was first developed by Robert Metcalfe in 1973?", "why": "Metcalfe's Ethernet memo at Xerox PARC dates from May 1973, not 1972; answer unchanged."}
+{"k": "g1702", "v": "OK"}
+{"k": "g1703", "v": "OK"}
+{"k": "g1704", "v": "OK"}
+{"k": "g1705", "v": "OK"}
+{"k": "g1712", "v": "OK"}
+{"k": "g1713", "v": "OK"}
+{"k": "g1714", "v": "OK"}
+{"k": "g1715", "v": "OK"}
+{"k": "g1717", "v": "OK"}
+{"k": "g1718", "v": "NO", "x": "Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"k": "g1721", "v": "OK"}
+{"k": "g1722", "v": "OK"}
+{"k": "g1723", "v": "OK"}
+{"k": "g1724", "v": "FIX", "a": {"t": "SEA OF ATLAS"}, "why": "Drops the accept entry that only repeats the key."}
+{"k": "g1725", "v": "OK"}
+{"k": "g1729", "v": "OK"}
+{"k": "g1730", "v": "OK"}
+{"k": "g1733", "v": "OK"}
+{"k": "g1734", "v": "OK"}
+{"k": "g1736", "v": "OK"}
+{"k": "g1737", "v": "OK"}
+{"k": "g1738", "v": "OK"}
+{"k": "g1740", "v": "OK"}
+{"k": "g1741", "v": "OK"}
+{"k": "g1743", "v": "FIX", "a": {"t": "(ANY TWO) construction restrictions, beach replenishment, relocation"}, "why": "The question asks for two alternatives; the accept 'soft stabilization' is one general term, not two of them, and would pass alone."}
+{"k": "g1745", "v": "OK"}
+{"k": "g1746", "v": "OK"}
+{"k": "g1748", "v": "OK"}
+{"k": "g1749", "v": "OK"}
+{"k": "g1755", "v": "OK"}
+{"k": "g1756", "v": "OK"}
+{"k": "g1757", "v": "OK"}
+{"k": "g1760", "v": "OK"}
+{"k": "g1761", "v": "OK"}
+{"k": "g1762", "v": "OK"}
+{"k": "g1763", "v": "OK"}
+{"k": "g1765", "v": "OK"}
+{"k": "g1766", "v": "OK"}
+{"k": "g1767", "v": "FIX", "q": "Who was the first known person to sail alone around the world, from Nova Scotia in 1895 in a small wooden boat?", "why": "Slocum was the first to sail around the world alone; without 'alone' the stem claims he was the first person to sail around the world at all."}
+{"k": "g1768", "v": "OK"}
+{"k": "g1769", "v": "OK"}
+{"k": "g1772", "v": "OK"}
+{"k": "g1776", "v": "OK"}
+{"k": "g1777", "v": "FIX", "a": {"t": "CLOSED MARICULTURE", "ac": ["INTENSIVE MARICULTURE"]}, "why": "Drops the accept entry 'CLOSED OR INTENSIVE MARICULTURE', which only joins the key and the other accept with 'or'."}
+{"k": "g1778", "v": "OK"}
+{"k": "g1779", "v": "OK"}
+{"k": "g1871", "v": "OK"}
+{"k": "g1872", "v": "OK"}
+{"k": "g1879", "v": "OK"}
+{"k": "g1880", "v": "OK"}
+{"k": "g1882", "v": "OK"}
+{"k": "g1883", "v": "OK"}
+{"k": "g1884", "v": "OK"}
+{"k": "g1886", "v": "OK"}
+{"k": "g1889", "v": "OK"}
+{"k": "g1890", "v": "FIX", "a": {"t": "2, 3"}, "why": "An identify-all key is written as a comma list."}
+{"k": "g1891", "v": "FIX", "a": {"t": "0", "ac": ["colorless", "white", "color neutral", "neutral"]}, "why": "A neutron is a color singlet; colorless, white and neutral are the usual ways to say a color charge of zero."}
+{"k": "g1892", "v": "OK"}
+{"k": "g1894", "v": "OK"}
+{"k": "g1896", "v": "OK"}
+{"k": "g0016", "v": "OK"}
+{"k": "g0017", "v": "OK"}
+{"k": "g0018", "v": "OK"}
+{"k": "g0019", "v": "OK"}
+{"k": "g0022", "v": "OK"}
+{"k": "g0023", "v": "OK"}
+{"k": "g0849", "v": "OK"}
+{"k": "g1804", "v": "FIX", "q": "The virus which causes mononucleosis is which of the following?", "why": "Epstein-Barr virus is a herpesvirus, not a family of its own; the stem asked for a family while the keyed choice is the virus. Reworded so the keyed choice answers it."}
+{"k": "g1807", "v": "FIX", "q": "Name any five of the six naturally occurring noble gases.", "why": "Group 18 now has seven elements (oganesson, named 2016), so 'the six noble gases' is outdated; the five-of-six key still holds for the naturally occurring ones."}
+{"k": "g1809", "v": "OK"}
+{"k": "g1810", "v": "OK"}
+{"k": "g1813", "v": "NO", "x": "Three-choice item whose choices are full statements, left out like the rest of the 1991–93 set's."}
+{"k": "g1814", "v": "FIX", "f": "SA", "c": null, "q": "When the pressure on a sample of gas at constant temperature is doubled, does its volume double, halve, or remain the same?", "a": {"t": "HALVES", "ac": ["HALVE", "THE VOLUME HALVES"]}, "why": "Three-choice item with short choices, converted to short answer listing the choices as the rest of the 1991–93 set's are. Boyle's law: PV constant, so doubling P halves V."}
+{"k": "g1815", "v": "OK"}
+{"k": "g1817", "v": "OK"}
+{"k": "g1822", "v": "NO", "x": "Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"k": "g1843", "v": "NO", "x": "Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"k": "g1849", "v": "OK"}
+{"k": "g1850", "v": "OK"}
+{"k": "g1854", "v": "OK"}
+{"k": "g1856", "v": "OK"}
+{"k": "g1859", "v": "NO", "x": "Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"k": "g1866", "v": "NO", "x": "Three-choice item whose choices are full statements, left out like the rest of the 1991–93 set's."}
+{"k": "g1875", "v": "OK"}

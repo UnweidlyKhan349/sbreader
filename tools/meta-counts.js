@@ -6,6 +6,11 @@
    each subject's most frequent answers (SBData.frequencyList), so the
    Frequency List doesn't need the whole bank.
 
+   A tournament with questions that aren't played (data/removed/<slug>.json:
+   in its set list, never played) also gets `all`, the Set List's packets,
+   toss-ups and bonuses counting every question, `removed`, how many, and `rv`, the
+   file's stamp; one with none has neither.
+
      node tools/meta-counts.js            rewrite data/meta.json
      node tools/meta-counts.js --check    exit 1 if anything is out of date */
 const fs = require('fs');
@@ -43,9 +48,29 @@ function fileStamp(rel) {
   return fs.existsSync(file) ? crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex').slice(0, 10) : '';
 }
 
+// How many questions a tournament's removed file holds (0 if it has none).
+function removedCount(slug) {
+  const file = path.join(ROOT, 'data', 'removed', slug + '.json');
+  if (!fs.existsSync(file)) return 0;
+  return JSON.parse(fs.readFileSync(file, 'utf8')).reduce((n, p) => n + p.q.length, 0);
+}
+
 function expectedMeta(meta) {
   const bank = new Map(readBank(meta).map((b) => [b.slug, b.packets]));
-  const tournaments = meta.tournaments.map((t) => ({ ...t, ...countsFor(bank.get(t.slug) || []), v: fileStamp(`data/bank/${t.slug}.json`) }));
+  const tournaments = meta.tournaments.map((t) => {
+    const out = { ...t, ...countsFor(bank.get(t.slug) || []), v: fileStamp(`data/bank/${t.slug}.json`) };
+    delete out.removed; delete out.rv; delete out.all;
+    const removed = removedCount(t.slug);
+    if (removed) {
+      out.removed = removed; out.rv = fileStamp(`data/removed/${t.slug}.json`);
+      // What the set list shows: every question the packets have, played
+      // or not (December 1, 2026).
+      const rfile = path.join(ROOT, 'data', 'removed', t.slug + '.json');
+      const all = countsFor((bank.get(t.slug) || []).concat(JSON.parse(fs.readFileSync(rfile, 'utf8'))));
+      out.all = { packets: all.packets, tossups: all.tossups, bonuses: all.bonuses };
+    }
+    return out;
+  });
   return {
     ...meta,
     totalQuestions: tournaments.reduce((n, t) => n + t.count, 0),
@@ -87,13 +112,13 @@ function pyJson(v) {
   return JSON.stringify(v);
 }
 
-module.exports = { countsFor, expectedMeta, expectedHome, expectedFrequency, fileStamp, pyJson };
+module.exports = { removedCount, countsFor, expectedMeta, expectedHome, expectedFrequency, fileStamp, pyJson };
 
 if (require.main === module) {
   const text = fs.readFileSync(META, 'utf8');
   const meta = JSON.parse(text);
   const next = expectedMeta(meta);
-  const stale = meta.tournaments.filter((t, i) => ['count', 'tossups', 'bonuses', 'packets', 'v'].some((k) => t[k] !== next.tournaments[i][k]));
+  const stale = meta.tournaments.filter((t, i) => ['count', 'tossups', 'bonuses', 'packets', 'v', 'removed', 'rv'].some((k) => t[k] !== next.tournaments[i][k]) || JSON.stringify(t.all) !== JSON.stringify(next.tournaments[i].all));
   if (meta.bankIndex !== next.bankIndex) stale.push({ slug: 'index.json' });
   if (meta.bankAliases !== next.bankAliases) stale.push({ slug: 'aliases.json' });
   if (meta.totalQuestions !== next.totalQuestions) stale.push({ slug: 'totalQuestions' });
@@ -103,13 +128,19 @@ if (require.main === module) {
   const freq = fs.existsSync(FREQUENCY) ? fs.readFileSync(FREQUENCY, 'utf8') : '';
   const nextFreq = expectedFrequency(next);
   if (freq !== nextFreq) stale.push({ slug: 'data/frequency.json' });
+  // Each subject's page (frequency-list/biology.html, …), from frequency.json.
+  const freqPages = require('./build-frequency-pages.js');
+  const pageStale = (pages) => Object.keys(pages).filter((f) => { const p = path.join(ROOT, f); return !fs.existsSync(p) || fs.readFileSync(p, 'utf8') !== pages[f]; });
   if (process.argv.includes('--check')) {
+    pageStale(freqPages.expectedPages()).forEach((f) => stale.push({ slug: f }));
     if (stale.length) { console.error('Out of date:', stale.map((t) => t.slug).join(', ')); process.exit(1); }
     console.log('meta.json counts, the home page and the frequency lists are up to date.');
   } else {
     fs.writeFileSync(META, pyJson(next) + (text.endsWith('\n') ? '\n' : ''));
     fs.writeFileSync(HOME, nextHome);
     fs.writeFileSync(FREQUENCY, nextFreq);
+    const pages = freqPages.expectedPages();
+    pageStale(pages).forEach((f) => { stale.push({ slug: f }); fs.writeFileSync(path.join(ROOT, f), pages[f]); });
     console.log(`Updated ${stale.length} item(s): ${stale.map((t) => t.slug).join(', ') || 'none'}.`);
   }
 }

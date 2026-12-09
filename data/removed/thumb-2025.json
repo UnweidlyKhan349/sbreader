@@ -1,0 +1,5 @@
+[
+{"rl": "THUMB SE1", "r": 6, "u": "https://lebot.djiang.xyz/packets/THUMB-2025/THUMB%20SE1.pdf","q":[
+{"i":47800,"s":"math","f":"MC","qt":"bonus","n":18,"q":"Alex is weird and likes strange pythagorean triples. Which of the following groups of side lengths do NOT form a pythagorean triple?","a":{"t":"14, 28, 35","l":"Y"},"c":{"W":"7, 24, 25","X":"20, 21, 29","Y":"14, 28, 35","Z":"28, 45, 33"},"pg":4,"x":"Both Y (14, 28, 35) and Z (28, 45, 33) fail the Pythagorean test; Z is a garbled 28, 45, 53."}
+]}
+]

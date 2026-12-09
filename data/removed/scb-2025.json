@@ -1,0 +1,14 @@
+[
+{"rl": "SCB RR1", "r": 1, "u": "https://lebot.djiang.xyz/packets/SCB-2025/SCB%20RR1.pdf","q":[
+{"i":28173,"s":"phys","f":"SA","qt":"bonus","n":10,"q":"An object moves at a speed of 2 m/s and collides with a 4 kg object initially at rest. If the final velocity of the object is 3 m/s, what is the original velocity of the 2 kg object?","a":{"t":"9 m/s"},"pg":6,"x":"Garbled: the 2 kg object is never introduced and the stated data cannot give a 9 m/s original velocity"}
+]},
+{"rl": "SCB DE4", "r": 9, "u": "https://lebot.djiang.xyz/packets/SCB-2025/SCB%20DE4.pdf","q":[
+{"i":28020,"s":"phys","f":"MC","qt":"tossup","n":11,"q":"Which of the following are not conjugate physical pairs of a quantum system?","a":{"t":"Angular momentum and angular displacement","l":"Z"},"c":{"W":"Position and momentum","X":"Energy and time","Y":"Number of particles and phase","Z":"Angular momentum and angular displacement"},"pg":8,"x":"All four pairs are conjugate (angular momentum and angle are canonical conjugates), so none is the non-conjugate pair"}
+]},
+{"rl": "SCB DE6", "r": 11,"q":[
+{"i":70793,"s":"ess","f":"SA","qt":"tossup","n":19,"q":"Type II-P supernovae have a light curve that plateaus out for a few months before decreasing in brightness. This plateau is caused by the decay of what isotope?","a":{"t":"Nickel-56"},"x":"A repeat of a question kept elsewhere in the bank"}
+]},
+{"rl": "SCB DE7", "r": 12, "u": "https://lebot.djiang.xyz/packets/SCB-2025/SCB%20DE7.pdf","q":[
+{"i":28124,"s":"chem","f":"MC","qt":"bonus","n":5,"q":"Typically, the molar solubility X of an ionic compound in pure water and its K_sp are related by a simple formula, such as K_sp = 4x^3. Which formula is not expected for the K_sp of an ionic compound in terms of its molar solubility?","a":{"t":"8x^4","l":"Z"},"c":{"W":"27x^5","X":"4x^4","Y":"16x^5","Z":"8x^4"},"pg":5,"x":"no choice is a possible Ksp formula (AB3 gives 27x^4, A2B3 gives 108x^5, AB4 gives 256x^5) so all four are unexpected"}
+]}
+]

@@ -10,8 +10,8 @@
      sets/<slug>/<n>.html    every question in a packet, with answers -> /sets/<slug>/<n>
      sitemap.xml             the main pages, then every set and packet
 
-   Each page is set.html / packet.html with the content already in the HTML,
-   a <base href="/"> (the site is served from the domain root) and
+   Each page is set.html / packet.html (which have <base href="/">: the site
+   is served from the domain root) with the content already in the HTML and
    data-set / data-packet on #setPage, so js/set-pages.js redraws it with the
    interactive parts (downloads, Report links, enlarging figures). */
 const fs = require('fs');
@@ -30,6 +30,8 @@ function heading(html) {
   return `<div class="float-row mb-3"><span class="float-start">${html}</span><a class="float-end" href="set-list">Back to all sets</a></div>`;
 }
 
+// (As js/set-pages.js draws them: every question the packets have, played
+// or not, counted alike.)
 function setBody(t, packets) {
   const rows = packets.map((p, i) => {
     const tu = p.questions.filter((q) => q.qtype === 'tossup').length;
@@ -38,8 +40,8 @@ function setBody(t, packets) {
   }).join('');
   return heading(`View ${escapeHtml(t.name)} here:`)
     + SBData.tournamentSourceHTML(t, packets)
-    + '<div class="table-responsive"><table class="table table-hover"><thead><tr><th scope="col">#</th><th scope="col">Packet Name</th><th scope="col"># of Toss-ups</th><th scope="col"># of Bonuses</th></tr></thead>'
-    + `<tbody class="table-group-divider">${rows}</tbody></table></div>`;
+    + '<div class="table-responsive"><table class="table table-hover"><thead><tr><th scope="col">#</th><th scope="col">Packet Name</th><th scope="col"># of Toss-ups</th><th scope="col"># of Bonuses</th>'
+    + `</tr></thead><tbody class="table-group-divider">${rows}</tbody></table></div>`;
 }
 
 function figures(q) {
@@ -65,8 +67,8 @@ function packetBody(t, p, n) {
 // set.html / packet.html with this page's title, main heading (not shown),
 // description, address and content filled in.
 function fillTemplate(template, { title, heading, description, urlPath, data, body }) {
+  if (!template.includes('<base href="/" />')) throw new Error('<base href="/" /> not found in the template');
   let out = template
-    .replace('<meta charset="UTF-8" />', `<meta charset="UTF-8" />\n<base href="/" />`)
     .replace(/<title>[^<]*<\/title>/, `<title>${escapeHtml(title)}</title>\n<link rel="canonical" href="${SITE}${urlPath}" />`)
     .replace(/<meta name="description" content="[^"]*" \/>/, `<meta name="description" content="${escapeHtml(description)}" />`);
   const h1 = /<h1 class="visually-hidden" id="pageHeading">[^<]*<\/h1>/;
@@ -90,14 +92,16 @@ function build(outDir) {
     const raw = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'bank', t.slug + '.json'), 'utf8'));
     SBData.questions = SBData.expandQuestions({ tournaments: [t] }, [{ slug: t.slug, packets: raw }]);
     SBData.byId = new Map(SBData.questions.map((q) => [q.id, q]));
-    const packets = SBPlay.packetsOf(t.slug);
+    const removedFile = path.join(ROOT, 'data', 'removed', t.slug + '.json');
+    const removed = fs.existsSync(removedFile) ? SBData.expandRemoved(t, JSON.parse(fs.readFileSync(removedFile, 'utf8'))) : [];
+    const packets = SBPlay.packetsOf(t.slug, removed);
     const dir = path.join(outDir, 'sets', t.slug);
     fs.mkdirSync(dir, { recursive: true });
     const level = t.level === 'ms' ? 'middle school' : 'high school';
     fs.writeFileSync(path.join(dir, 'index.html'), fillTemplate(setTpl, {
       title: `SBReader - ${t.name}`,
       heading: t.name,
-      description: `${t.name}: ${t.count.toLocaleString('en-US')} ${level} Science Bowl questions in ${packets.length} packets, with answers.`,
+      description: `${t.name}: ${packets.reduce((n, p) => n + p.questions.length, 0).toLocaleString('en-US')} ${level} Science Bowl questions in ${packets.length} packets, with answers.`,
       urlPath: `sets/${t.slug}/`,
       data: { set: t.slug },
       body: setBody(t, packets),

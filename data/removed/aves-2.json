@@ -1,0 +1,17 @@
+[
+{"rl": "AVES RR 4", "r": 4, "u": "https://docs.google.com/document/d/1WASVRqSgdAHoyewk5Y1sesWOeOopHCnHgHUqLdIcMfY/edit","q":[
+{"i":36610,"s":"chem","f":"MC","qt":"tossup","n":8,"q":"When comparing rubidium chloride with barium fluoride, which of the following characteristics is higher for barium fluoride than rubidium chloride?","a":{"t":"Lattice energy","l":"W"},"c":{"W":"Lattice energy","X":"Ionic character","Y":"Solubility in water","Z":"Melting point"},"x":"BaF2 has higher lattice energy and also a much higher melting point than RbCl, so two choices are correct"}
+]},
+{"rl": "AVES DE 1", "r": 6, "u": "https://docs.google.com/document/d/1kKGI7xjpnkkGztGsPyz2gid9XkuV8IFs8Oln5cJCr1E/edit","q":[
+{"i":36133,"s":"ess","f":"MC","qt":"bonus","n":9,"q":"A binary neutron star system has recently merged, emitting a large amount of electromagnetic radiation. Which of the following space telescopes could possibly observe this emission?","a":{"t":"Fermi Space Telescope","l":"Z"},"c":{"W":"Cosmic Background Explorer","X":"James Webb Space Telescope","Y":"Hubble Space Telescope","Z":"Fermi Space Telescope"},"x":"Hubble and JWST both observed kilonova emission from neutron star mergers so more than one choice could work"}
+]},
+{"rl": "AVES DE 6", "r": 11, "u": "https://docs.google.com/document/d/1B2_BCGbUnDh1-MqzBhzOP6bo7tqN-5kVYsEblyUSt6w/edit","q":[
+{"i":36353,"s":"phys","f":"SA","qt":"bonus","n":20,"q":"Ethan is building a thin lens out of a sheet of glass, with refractive index 1.5. He decides to build the lens with one side holding a 40-centimeter radius of curvature and the other holding a 50-centimeter radius of curvature. What is the focal length of this lens, in centimeters?","a":{"t":"40"},"x":"1/f = 0.5(1/40 + 1/50) = 0.0225 so f is about 44.4 cm for a biconvex lens"}
+]},
+{"rl": "AVES DE 7", "r": 12, "u": "https://docs.google.com/document/d/1scQxT2nrsMP-Amp106yD55uw2UMRUnQ7YgEuZPk2Aic/edit","q":[
+{"i":36368,"s":"ess","f":"SA","qt":"bonus","n":9,"q":"Connor is in a spaceship orbiting a black hole. He notices that his main onboard gyroscope precesses 0.4 arcseconds every year, so he decides to double the distance he is from the black hole to slow this precession. What is the new precession of his gyroscope, to the nearest hundredth of an arcsecond?","a":{"t":"0.05"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "AVES DE 8", "r": 13, "u": "https://docs.google.com/document/d/1nWI3_imUgr0FiMl7XgobYjpT2lMXOnNdK4O8unOVGZI/edit","q":[
+{"i":36454,"s":"phys","f":"MC","qt":"tossup","n":40,"q":"Assuming no air resistance, the minimum static friction necessary to keep a block stationary on an incline with angle theta is proportional to which of the following trigonometric functions of theta?","a":{"t":"Tangent","l":"Z"},"c":{"W":"Sine","X":"Cosine","Y":"Secant","Z":"Tangent"},"x":"Friction force needed is mg sin(theta), proportional to sine"}
+]}
+]

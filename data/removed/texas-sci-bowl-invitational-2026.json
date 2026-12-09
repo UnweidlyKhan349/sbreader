@@ -1,0 +1,24 @@
+[
+{"rl": "Swiss 3", "r": 3, "u": "https://drive.google.com/drive/folders/17VxXpvTxq3oc1gRhK7VGPE0GZeBorhze","q":[
+{"i":68021,"s":"phys","f":"SA","qt":"tossup","n":14,"q":"The current through a wire is doubled. Which of the following stay constant? 1) Magnetic field strength around the wire 2) Drift speed of electrons through the wire 3) Electric flux through a cross section of wire","a":{"t":"3 only"},"x":"Wire E field is J/sigma so doubling the current doubles E and the flux through a cross section; nothing listed stays constant"}
+]},
+{"rl": "Swiss 4", "r": 4,"q":[
+{"i":68050,"s":"math","f":"SA","qt":"bonus","n":8,"q":"Order the following three functions by increasing average value from 0 to π2: 1) Sine 2) Secant 3) Tangent","a":{"t":"1, 3, 2"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Double Elimination 2", "r": 7,"q":[
+{"i":68198,"s":"math","f":"SA","qt":"tossup","n":18,"q":"The polar graph r = sin(2θ) touches the unit circle how many times between θ = 0 and θ = 12, exclusive?","a":{"t":"1"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Double Elimination 3", "r": 8, "u": "https://drive.google.com/file/d/1igm6byGRUvoyXvgF4H5US3OIdDFVGoAT/view","q":[
+{"i":68253,"s":"ess","f":"MC","qt":"bonus","n":20,"q":"A spacecraft is in a bound elliptical orbit around the Sun and is currently at perihelion. To increase its speed while keeping its orbital period unchanged, in which direction should it apply an instantaneous impulse?","a":{"t":"Tangentially in the prograde direction","l":"Y"},"c":{"W":"Radially outward, away from the Sun","X":"Radially inward, toward the Sun","Y":"Tangentially in the prograde direction","Z":"Tangentially in the retrograde direction"},"x":"Any impulse that raises speed raises orbital energy and so changes the period; no choice keeps the period unchanged"}
+]},
+{"rl": "Double Elimination 7", "r": 12,"q":[
+{"i":68416,"s":"phys","f":"MC","qt":"tossup","n":4,"q":"A yo-yo consists of two solid disks of radius R connected by an axle of radius r = R/3. A string is wrapped around the axle. If the yo-yo is released from rest with the string vertical, what is its downward acceleration?","a":{"t":"10 g","l":"W"},"c":{"W":"10 g","X":"5 g","Y":"19 g","Z":"2 g"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Double Elimination 7", "r": 12, "u": "https://drive.google.com/file/d/1vCuE47c8Ws4JjZYUlSLmdULe4VKWpW5I/view","q":[
+{"i":124946,"qt":"bonus","n":15,"s":"ess","f":"SA","q":"Your bonus will be visual. Consider the images of two rocks shown in front of you. Given that these rocks are different forms of sandstone, answer the following two questions regarding the images: 1. Which rock is more likely to form in high energy environments? 2. Which rock is more likely to be used as a material in heavy construction?","a":{"t":"1) ROCK TWO; 2) ROCK ONE"},"x":"Needs a figure the packet does not have, or a joke question"}
+]},
+{"rl": "Finals 1", "r": 13, "u": "https://drive.google.com/file/d/1TsSNmXS6Tcxj3D0xWjUTf5aRM2-_JAf_/view","q":[
+{"i":68479,"s":"bio","f":"SA","qt":"bonus","n":11,"q":"Prey 1 contains 100 kJ and has a handling time of 5 minutes. Prey 2 contains 300 kJ and has a handling time of 20 minutes. Select all of the following combinations of search times for Prey 1 and Prey 2 would make eating Prey 2 more profitable than eating Prey 1: 1) Prey 1 - 5 minutes, Prey 2 - 10 minutes 2) Prey 1 - 5 minutes, Prey 2 - 30 minutes 3) Prey 1 - 15 minutes, Prey 2 - 10 minutes","a":{"t":"None of them"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":124943,"qt":"bonus","n":25,"s":"ess","f":"SA","q":"Your bonus will be visual. Consider the following profile of the beach face. Answer the following two questions regarding the image: 1. Identify which profile, top or bottom, is representative of the beach face in the winter. 2. Suppose an atmospheric ridge aloft persists for days offshore of the beach. Would that push the beach towards the top or bottom profile?","a":{"t":"1) BOTTOM; 2) TOP"},"x":"Needs a figure the packet does not have, or a joke question"}
+]}
+]

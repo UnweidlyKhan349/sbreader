@@ -1,0 +1,17 @@
+[
+{"rl": "Round 4", "r": 4, "u": "https://speriphery.com/query","q":[
+{"i":74159,"s":"bio","f":"MC","qt":"tossup","n":11,"q":"Which of the following correctly pairs a cis-acting element with the trans-acting factor that binds to it?","a":{"t":"Operator and Repressor protein","l":"X"},"c":{"W":"Promoter and RNA Polymerase","X":"Operator and Repressor protein","Y":"Enhancer and Transcription Factor","Z":"Insulator and Inducer"},"x":"Operator-repressor, enhancer-transcription factor and promoter-RNA polymerase are all valid cis/trans pairs."}
+]},
+{"rl": "Round 5", "r": 5, "u": "https://speriphery.com/query","q":[
+{"i":74170,"s":"bio","f":"MC","qt":"tossup","n":3,"q":"Which of the following types of microscopy would be used to enhance the contrast in unstained, transparent samples using a light microscope?","a":{"t":"Normarski","l":"W"},"c":{"W":"Normarski","X":"Bright field","Y":"Dark field","Z":"Phase contrast"},"x":"Both Nomarski (DIC) and phase contrast enhance contrast in unstained transparent samples; key also misspells Nomarski."}
+]},
+{"rl": "Round 6", "r": 6, "u": "https://speriphery.com/query","q":[
+{"i":74234,"s":"bio","f":"MC","qt":"bonus","n":24,"q":"Sean, who is not the brightest farmer, did not realize that during his mark-and-recapture survey of pigs, he made an error that caused his total estimate of pigs to be an underestimate. Which of the following could be an error Sean made?","a":{"t":"Sean used red marker to mark the pigs, which gradually rubbed off before recapture.","l":"X"},"c":{"W":"Pigs are immobile creatures, and there was a higher chance one of the pigs he recaptured was present in the initial sample of pigs.","X":"Sean used red marker to mark the pigs, which gradually rubbed off before recapture.","Y":"Sean's pigs are heavily inbred, causing them to form into a random distribution.","Z":"Sean likes the color he used to mark the pigs and recaptures more of them as a result."},"x":"Marks rubbing off lowers recaptured marks and overestimates N, while W and Z both underestimate, so key X is wrong and two choices fit."}
+]},
+{"rl": "Round 11", "r": 11, "u": "https://speriphery.com/query","q":[
+{"i":74452,"s":"bio","f":"MC","qt":"bonus","n":12,"q":"Based on the following four descriptions of insect orders, identify the insect that does not undergo complete metamorphosis?","a":{"t":"Utilize the ZW sex determination system","l":"W"},"c":{"W":"Utilize the ZW sex determination system","X":"Have long probosci specialized in feeding","Y":"Are the most species-rich order","Z":"Have halteres which are a second pair of modified wings for balancing"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Round 12", "r": 12, "u": "https://speriphery.com/query","q":[
+{"i":74518,"s":"bio","f":"SA","qt":"tossup","n":23,"q":"Identify all of the following three groups of bacteria that lack peptidoglycan: 1) Mycoplasma 2) Chlamydia 3) Cyanobacteria","a":{"t":"2 only"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]}
+]

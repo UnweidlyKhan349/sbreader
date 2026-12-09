@@ -1,0 +1,8 @@
+[
+{"rl": "SE4", "r": 9, "u": "https://drive.google.com/file/d/14DGHBqn291wpo3xb0pGU_kgsBA0bXMWf/view","q":[
+{"i":44510,"s":"ess","f":"SA","qt":"bonus","n":8,"q":"A hypothetical river forms the shape of the letter “Z” when viewed from above. If both interior angles of this shape are 45 degrees, then to two significant figures, what is the river’s sinuosity?","a":{"t":"2.4"},"x":"Segment lengths are not given; the key 2.4 only follows from an unstated Z drawn in a square"}
+]},
+{"rl": "Bonus", "r": 10, "u": "https://drive.google.com/file/d/12ihThPxeXPkj817a9VS7GzPX5qFM0Esu/view","q":[
+{"i":44528,"s":"ess","f":"MC","qt":"bonus","n":2,"q":"A parcel of air has a specific humidity of 80 grams per kilogram. In grams per kilogram and at STP, what is the air parcel’s mixing ratio?","a":{"t":"4","l":"Y"},"c":{"W":"1","X":"2","Y":"4","Z":"8"},"x":"80 g/kg specific humidity gives a mixing ratio near 87 g/kg, not any of the choices"}
+]}
+]

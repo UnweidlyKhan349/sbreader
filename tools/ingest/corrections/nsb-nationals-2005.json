@@ -2,7 +2,7 @@
 [
 {"i":89025,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
-{"i":89026,"m":0,"set":{"n":1}}],
+{"i":89026,"m":0,"set":{"n":1,"a.ac":["oxygen solute, nitrogen solvent"]}}],
 [
 {"i":89027,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
@@ -14,7 +14,7 @@
 [
 {"i":89031,"m":0,"set":{"n":4,"c.Z":"about .5%"},"sub":{"a":["t","l"]}}],
 [
-{"i":89032,"m":0,"set":{"n":4}}],
+{"i":89032,"m":0,"set":{"n":4,"a.ac":["stone meteorites"]}}],
 [
 {"i":89033,"m":0,"set":{"n":5},"sub":{"a":["t","l"]}}],
 [
@@ -22,11 +22,11 @@
 [
 {"i":89035,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
-{"i":89036,"m":0,"set":{"n":6,"a.ac":["VERNAL AND AUTUMNAL EQUINOXES"]}}],
+{"i":89036,"m":0,"set":{"n":6,"a.ac":["VERNAL AND AUTUMNAL EQUINOXES","spring and fall equinoxes","March and September equinoxes"]}}],
 [
 {"i":89037,"m":0,"set":{"s":"ess","n":7},"sub":{"a":["t","l"]}}],
 [
-{"i":89038,"m":0,"set":{"s":"bio","n":7}}],
+{"i":89038,"m":0,"set":{"s":"bio","n":7,"a.ac":["corn smut","ustilago maydis"]}}],
 [
 {"i":89039,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
@@ -34,11 +34,11 @@
 [
 {"i":89041,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
-{"i":89042,"m":0,"set":{"n":9}}],
+{"i":89042,"m":0,"set":{"n":9,"a.ac":["fischer esterification","esterification reaction"]}}],
 [
 {"i":89043,"m":0,"set":{"n":10}}],
 [
-{"i":89044,"m":0,"set":{"n":10}}],
+{"i":89044,"m":0,"set":{"n":10,"a.ac":["4 times","1/4"]}}],
 [
 {"i":89045,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
@@ -52,11 +52,11 @@
 [
 {"i":89050,"m":0,"set":{"n":14}}],
 [
-{"i":89051,"m":0,"set":{"n":14}}],
+{"i":89051,"m":0,"set":{"n":14,"a.ac":["23.5 ° SOUTH OF THE EQUATOR","23.5 degrees south","23.5 S"]}}],
 [
 {"i":89052,"m":0,"set":{"n":15,"q":"The WHO is the abbreviated name for what international scientific organization?"}}],
 [
-{"i":89053,"m":0,"set":{"s":"phys","n":15}}],
+{"i":89053,"m":0,"set":{"s":"phys","n":15,"a.ac":["Cavendish torsion balance"]}}],
 [
 {"i":89054,"m":0,"set":{"n":16}}],
 [
@@ -66,9 +66,9 @@
 [
 {"i":89057,"m":0,"set":{"n":17,"a.ac":["C, H, O"]}}],
 [
-{"i":89058,"m":0,"set":{"n":18,"q":"What is the name for the physical constant with a value of 6.62 × 10^-27 erg seconds?"}}],
+{"i":89058,"m":0,"set":{"n":18,"q":"What is the name for the physical constant with a value of 6.62 × 10^-27 erg seconds?","a.ac":["h"]}}],
 [
-{"i":89059,"m":0,"set":{"n":18}}],
+{"i":89059,"m":0,"set":{"n":18,"a.ac":["TURQUOISE","aqua"]}}],
 [
 {"i":89060,"m":0,"set":{"n":19},"sub":{"a":["t","l"]}}],
 [
@@ -76,7 +76,7 @@
 [
 {"i":89062,"m":0,"set":{"n":20}}],
 [
-{"i":89063,"m":0,"set":{"n":20}}],
+{"i":89063,"m":0,"set":{"n":20,"q":"The Perseid Meteor Showers are viewed in the State of Maine during what month?"}}],
 [
 {"i":89064,"m":0,"set":{"n":21,"c.W":"π","c.X":"2π","c.Y":"4π","c.Z":"1/2 π","a.t":"4π"},"sub":{"a":["t","l"]}}],
 [
@@ -88,11 +88,11 @@
 [
 {"i":89068,"m":0,"set":{"n":23},"sub":{"a":["t","l"]}}],
 [
-{"i":89069,"m":0,"set":{"n":23,"a.ac":["ALCOHOL AND CARBON DIOXIDE","C2H5OH AND CO2"]}}],
+{"i":89069,"m":0,"set":{"n":23,"a.ac":["ALCOHOL AND CARBON DIOXIDE","C2H5OH AND CO2","ethyl alcohol and carbon dioxide"]}}],
 [
 {"i":89070,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
-{"i":89071,"m":0,"set":{"n":24,"a.ac":["DOUBLES","DOUBLED"]}}],
+{"i":89071,"m":0,"set":{"n":24,"a.t":"DOUBLED","a.ac":["DOUBLES","IT IS DOUBLED","IT DOUBLES","2 TIMES","increases by a factor of 2"]}}],
 [
 {"i":89072,"m":0,"set":{"n":25}}],
 [
@@ -124,13 +124,13 @@
 [
 {"i":89086,"m":0,"set":{"s":"chem","n":7},"sub":{"a":["t","l"]}}],
 [
-{"i":89087,"m":0,"set":{"s":"phys","n":7,"a.t":"RED, ORANGE, YELLOW, GREEN, BLUE, INDIGO, AND VIOLET"}}],
+{"i":89087,"m":0,"set":{"s":"phys","n":7,"a.t":"RED, ORANGE, YELLOW, GREEN, BLUE, INDIGO, AND VIOLET","a.ac":["ROYGBIV"]}}],
 [
 {"i":89088,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
 {"i":89089,"m":0,"set":{"n":8}}],
 [
-{"i":89090,"m":0,"set":{"n":9}}],
+{"i":89090,"m":0,"set":{"n":9,"a.ac":["escape speed","escape velocity of Earth"]}}],
 [
 {"i":89091,"m":0,"set":{"n":10}}],
 [
@@ -144,13 +144,13 @@
 [
 {"i":89096,"m":0,"set":{"n":12}}],
 [
-{"i":89097,"m":0,"set":{"n":13}}],
+{"i":89097,"m":0,"set":{"n":13,"a.ac":["Pythagoras theorem","Pythagoras' theorem"]}}],
 [
 {"i":89098,"m":0,"set":{"n":13},"sub":{"a":["t","l"]}}],
 [
 {"i":89099,"m":0,"set":{"n":14},"sub":{"a":["t","l"]}}],
 [
-{"i":89100,"m":0,"set":{"n":14}}],
+{"i":89100,"m":0,"set":{"n":14,"a.ac":["transform boundary","transform margin"]}}],
 [
 {"i":89101,"m":0,"set":{"s":"ess","n":15}}],
 [
@@ -176,7 +176,7 @@
 [
 {"i":89112,"m":0,"set":{"n":20}}],
 [
-{"i":89113,"m":0,"set":{"n":21}}],
+{"i":89113,"m":0,"set":{"n":21,"a.ac":["striae","glacial striations"]}}],
 [
 {"i":89114,"m":0,"set":{"n":21,"a.t":"cirrocumulus"},"sub":{"a":["t","l"]}}],
 [
@@ -192,9 +192,9 @@
 [
 {"i":89120,"m":0,"set":{"n":25,"c.W":"6.0 × 10^-9","c.X":"6.0 × 10^-7","c.Y":"6.0 × 10^-5","c.Z":"6.0 × 10^-2","a.t":"6.0 × 10^-5"},"sub":{"a":["t","l"]}}],
 [
-{"i":89121,"m":0,"set":{"n":25}}],
+{"i":89121,"m":0,"set":{"n":25,"a.ac":["isoelectric pH"]}}],
 [
-{"i":89122,"m":0,"set":{"n":1}}],
+{"i":89122,"m":0,"set":{"n":1,"a.ac":["infrasound","infrasonic sound"]}}],
 [
 {"i":89123,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
@@ -210,11 +210,11 @@
 [
 {"i":89129,"m":0,"set":{"n":5}}],
 [
-{"i":89130,"m":0,"set":{"n":5,"a.t":"TWO CHILDREN – ONE BOY AND ONE GIRL"}}],
+{"i":89130,"m":0,"set":{"n":5,"a.t":"TWO CHILDREN – ONE BOY AND ONE GIRL","a.ac":["two, one boy one girl"]}}],
 [
 {"i":89131,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
-{"i":89132,"m":0,"set":{"n":6}}],
+{"i":89132,"m":0,"set":{"n":6,"a.ac":["EMORY CLOTH","ALUMINUM OXIDE PAPER","emery paper"]}}],
 [
 {"i":89133,"m":0,"set":{"n":7},"sub":{"a":["t","l"]}}],
 [
@@ -226,7 +226,7 @@
 [
 {"i":89137,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
-{"i":89138,"m":0,"set":{"n":9}}],
+{"i":89138,"m":0,"set":{"n":9,"a.ac":["2nd law"]}}],
 [
 {"i":89139,"m":0,"set":{"n":10}}],
 [
@@ -264,7 +264,7 @@
 [
 {"i":89156,"m":0,"set":{"n":18,"a.t":"HYDROGEN AND HELIUM"}}],
 [
-{"i":89157,"m":0,"set":{"n":19}}],
+{"i":89157,"m":0,"set":{"n":19,"a.ac":["within cells"]}}],
 [
 {"i":89158,"m":0,"set":{"n":19},"sub":{"a":["t","l"]}}],
 [
@@ -274,15 +274,15 @@
 [
 {"i":89161,"m":0,"set":{"n":21},"sub":{"a":["t","l"]}}],
 [
-{"i":89162,"m":0,"set":{"n":21}}],
+{"i":89162,"m":0,"set":{"n":21,"a.ac":["September equinox","autumn equinox","fall equinox"]}}],
 [
-{"i":89163,"m":0,"set":{"s":"chem","n":22}}],
+{"i":89163,"m":0,"set":{"s":"chem","n":22,"a.ac":["radon-222"]}}],
 [
 {"i":89164,"m":0,"set":{"s":"chem","n":22}}],
 [
 {"i":89165,"m":0,"set":{"n":23},"sub":{"a":["t","l"]}}],
 [
-{"i":89166,"m":0,"set":{"n":23}}],
+{"i":89166,"m":0,"set":{"n":23,"a.ac":["Johannes Kepler"]}}],
 [
 {"i":89167,"m":0,"set":{"n":24,"q":"What is the pH of a solution with a hydronium ion concentration of 1 × 10^-8 moles/dm^3?"},"sub":{"a":["t","l"]}}],
 [
@@ -290,23 +290,23 @@
 [
 {"i":89169,"m":0,"set":{"n":25},"sub":{"a":["t","l"]}}],
 [
-{"i":89170,"m":0,"set":{"n":25}}],
+{"i":89170,"m":0,"set":{"n":25,"a.ac":["positive and negative"]}}],
 [
 {"i":89171,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
-{"i":89172,"m":0,"set":{"n":1}}],
+{"i":89172,"m":0,"set":{"n":1,"a.ac":["immunoglobulins","immunoglobulin"]}}],
 [
 {"i":89173,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
-{"i":89174,"m":0,"set":{"n":2}}],
+{"i":89174,"m":0,"set":{"n":2,"a.ac":["beta-glucose","d-glucose"]}}],
 [
-{"i":89175,"m":0,"set":{"n":3}}],
+{"i":89175,"m":0,"set":{"n":3,"a.ac":["secondary colour"]}}],
 [
-{"i":89176,"m":0,"set":{"n":3}}],
+{"i":89176,"m":0,"set":{"n":3,"a.ac":["Bragg equation","Bragg's equation"]}}],
 [
 {"i":89177,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
-{"i":89178,"m":0,"set":{"n":4}}],
+{"i":89178,"m":0,"set":{"n":4,"a.ac":["ashen glow","Da Vinci glow"]}}],
 [
 {"i":89179,"m":0,"set":{"n":5}}],
 [
@@ -318,7 +318,7 @@
 [
 {"i":89183,"m":0,"set":{"n":7}}],
 [
-{"i":89184,"m":0,"set":{"s":"ess","n":7}}],
+{"i":89184,"m":0,"set":{"s":"ess","n":7,"a.ac":["VARIATION","magnetic declination","magnetic variation"]}}],
 [
 {"i":89185,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
@@ -334,7 +334,7 @@
 [
 {"i":89191,"m":0,"set":{"n":11}}],
 [
-{"i":89192,"m":0,"set":{"n":11}}],
+{"i":89192,"m":0,"set":{"n":11,"a.ac":["1,000,000","10^6","a million"]}}],
 [
 {"i":89193,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
@@ -346,11 +346,11 @@
 [
 {"i":89197,"m":0,"set":{"n":14},"sub":{"a":["t","l"]}}],
 [
-{"i":89198,"m":0,"set":{"n":14}}],
+{"i":89198,"m":0,"set":{"n":14,"a.ac":["CALCIUM FLUORIDE","CaF2","fluorspar"]}}],
 [
 {"i":89199,"m":0,"set":{"s":"bio","n":15},"sub":{"a":["t","l"]}}],
 [
-{"i":89200,"m":0,"set":{"s":"chem","n":15}}],
+{"i":89200,"m":0,"set":{"s":"chem","n":15,"a.ac":["4 degrees celsius","4 c"]}}],
 [
 {"i":89201,"m":0,"set":{"n":16},"sub":{"a":["t","l"]}}],
 [
@@ -358,7 +358,7 @@
 [
 {"i":89203,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
 [
-{"i":89204,"m":0,"set":{"n":17}}],
+{"i":89204,"m":0,"set":{"n":17,"a.ac":["medially"]}}],
 [
 {"i":89205,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
@@ -370,9 +370,9 @@
 [
 {"i":89209,"m":0,"set":{"n":20},"sub":{"a":["t","l"]}}],
 [
-{"i":89210,"m":0,"set":{"n":20}}],
+{"i":89210,"m":0,"set":{"n":20,"a.ac":["dec"]}}],
 [
-{"i":89211,"m":0,"set":{"n":21,"q":"Where is the y intercept for y = sinx?"}}],
+{"i":89211,"m":0,"set":{"n":21,"q":"Where is the y intercept for y = sinx?","a.ac":["(0,0)"]}}],
 [
 {"i":89212,"m":0,"set":{"n":21,"a.t":"6"}}],
 [
@@ -382,11 +382,11 @@
 [
 {"i":89215,"m":0,"set":{"n":23},"sub":{"a":["t","l"]}}],
 [
-{"i":89216,"m":0,"set":{"n":23}}],
+{"i":89216,"m":0,"set":{"n":23,"a.ac":["gustation"]}}],
 [
 {"i":89217,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
-{"i":89218,"m":0,"set":{"n":24}}],
+{"i":89218,"m":0,"set":{"n":24,"a.ac":["group 18","group 8a"]}}],
 [
 {"i":89219,"m":0,"set":{"n":25,"a.t":"power"},"sub":{"a":["t","l"]}}],
 [
@@ -396,7 +396,7 @@
 [
 {"i":89222,"m":0,"set":{"n":1}}],
 [
-{"i":89223,"m":0,"set":{"n":2}}],
+{"i":89223,"m":0,"set":{"n":2,"a.ac":["bipolar junction transistor","BJT"]}}],
 [
 {"i":89224,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
@@ -418,7 +418,7 @@
 [
 {"i":89233,"m":0,"set":{"s":"phys","n":7},"sub":{"a":["t","l"]}}],
 [
-{"i":89234,"m":0,"set":{"n":7}}],
+{"i":89234,"m":0,"set":{"n":7,"a.ac":["carl gustav jung"]}}],
 [
 {"i":89235,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
@@ -430,9 +430,9 @@
 [
 {"i":89239,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
-{"i":89240,"m":0,"set":{"n":10}}],
+{"i":89240,"m":0,"set":{"n":10,"a.ac":["83 (bismuth)","atomic number 83"]}}],
 [
-{"i":89241,"m":0,"set":{"n":11}}],
+{"i":89241,"m":0,"set":{"n":11,"a.ac":["pea plants","pisum sativum"]}}],
 [
 {"i":89242,"m":0,"set":{"n":11}}],
 [
@@ -442,7 +442,7 @@
 [
 {"i":89245,"m":0,"set":{"n":13},"sub":{"a":["t","l"]}}],
 [
-{"i":89246,"m":0,"set":{"n":13,"a.t":"5 AND 3 FOR THE NUMBER 8; AND 7 AND 5 FOR THE NUMBER 12"}}],
+{"i":89246,"m":0,"set":{"n":13,"a.t":"5 AND 3 FOR THE NUMBER 8; AND 7 AND 5 FOR THE NUMBER 12","a.ac":["3+5 and 5+7","3 and 5; 5 and 7"]}}],
 [
 {"i":89247,"m":0,"set":{"n":14}}],
 [
@@ -474,7 +474,7 @@
 [
 {"i":89261,"m":0,"set":{"n":21,"a.t":"GOTTFRIED LEIBNIZ","a.ac":["LEIBNIZ"]}}],
 [
-{"i":89262,"m":0,"set":{"n":21,"a.t":"1^3 + 3^3"}}],
+{"i":89262,"m":0,"set":{"n":21,"a.t":"1^3 + 3^3","a.ac":["1 and 3","1, 3"]}}],
 [
 {"i":89263,"m":0,"set":{"s":"ess","n":22},"sub":{"a":["t","l"]}}],
 [
@@ -514,11 +514,11 @@
 [
 {"i":89281,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
-{"i":89282,"m":0,"set":{"n":6}}],
+{"i":89282,"m":0,"set":{"n":6,"a.ac":["groundwater table","phreatic surface"]}}],
 [
 {"i":89283,"m":0,"set":{"n":7},"sub":{"a":["t","l"]}}],
 [
-{"i":89284,"m":0,"set":{"n":7}}],
+{"i":89284,"m":0,"set":{"n":7,"a.ac":["occams razor","occam's razor"]}}],
 [
 {"i":89285,"m":0,"set":{"n":8,"c.X":"to speed up access to files","a.t":"to speed up access to files","a.l":"X"},"sub":{"a":["t","l"]}}],
 [
@@ -530,7 +530,7 @@
 [
 {"i":89289,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
-{"i":89290,"m":0,"set":{"n":10}}],
+{"i":89290,"m":0,"set":{"n":10,"a.ac":["indole-3-acetic acid"]}}],
 [
 {"i":89291,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
@@ -554,15 +554,15 @@
 [
 {"i":89301,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
 [
-{"i":89302,"m":0,"set":{"n":17}}],
+{"i":89302,"m":0,"set":{"n":17,"a.ac":["hydrogen atom"]}}],
 [
 {"i":89303,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
-{"i":89304,"m":0,"set":{"n":18,"a.ac":["DERMACENTOR"]}}],
+{"i":89304,"m":0,"set":{"n":18,"a.ac":["DERMACENTOR","dermacentor ticks"]}}],
 [
 {"i":89305,"m":0,"set":{"n":19},"sub":{"a":["t","l"]}}],
 [
-{"i":89306,"m":0,"set":{"n":19,"a.t":"228 MILLIMETERS OF MERCURY","a.ac":["228 TORR"]}}],
+{"i":89306,"m":0,"set":{"n":19,"a.t":"228 MILLIMETERS OF MERCURY","a.ac":["228 TORR","228 mmhg","228 mm hg"]}}],
 [
 {"i":89307,"m":0,"set":{"n":20},"sub":{"a":["t","l"]}}],
 [
@@ -570,7 +570,7 @@
 [
 {"i":89309,"m":0,"set":{"n":21}}],
 [
-{"i":89310,"m":0,"set":{"n":21}}],
+{"i":89310,"m":0,"set":{"n":21,"a.ac":["Brinell hardness test"]}}],
 [
 {"i":89311,"m":0,"set":{"s":"phys","n":22},"sub":{"a":["t","l"]}}],
 [
@@ -578,7 +578,7 @@
 [
 {"i":89313,"m":0,"set":{"n":23},"sub":{"a":["t","l"]}}],
 [
-{"i":89314,"m":0,"set":{"n":23}}],
+{"i":89314,"m":0,"set":{"n":23,"a.ac":["AM, FM, UHF, microwaves"]}}],
 [
 {"i":89315,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
@@ -590,7 +590,7 @@
 [
 {"i":89319,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
-{"i":89320,"m":0,"set":{"n":1}}],
+{"i":89320,"m":0,"set":{"n":1,"a.ac":["resistor symbol"]}}],
 [
 {"i":89321,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
@@ -598,7 +598,7 @@
 [
 {"i":89323,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
-{"i":89324,"m":0,"set":{"n":3}}],
+{"i":89324,"m":0,"set":{"n":3,"a.ac":["air bladder","gas bladder"]}}],
 [
 {"i":89325,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
@@ -622,23 +622,23 @@
 [
 {"i":89335,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
-{"i":89336,"m":0,"set":{"n":9}}],
+{"i":89336,"m":0,"set":{"n":9,"a.ac":["Carnot engine cycle"]}}],
 [
 {"i":89337,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
-{"i":89338,"m":0,"set":{"n":10}}],
+{"i":89338,"m":0,"set":{"n":10,"a.ac":["ch3(ch2)3ch3","ch3-ch2-ch2-ch2-ch3"]}}],
 [
 {"i":89339,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
 {"i":89340,"m":0,"set":{"n":11}}],
 [
-{"i":89341,"m":0,"set":{"n":12}}],
+{"i":89341,"m":0,"set":{"n":12,"a.ac":["supermassive black holes","supermassive black hole"]}}],
 [
-{"i":89342,"m":0,"set":{"n":12}}],
+{"i":89342,"m":0,"set":{"n":12,"a.ac":["Van Allen radiation belts","Van Allen radiation belt"]}}],
 [
 {"i":89343,"m":0,"set":{"n":13,"a.ac":["HYPERBOLIC GEOMETRY","BOLYAI-LOBACHEVSKY GEOMETRY","RIEMANNIAN GEOMETRY"]}}],
 [
-{"i":89344,"m":0,"set":{"n":13}}],
+{"i":89344,"m":0,"set":{"n":13,"a.ac":["three"]}}],
 [
 {"i":89345,"m":0,"set":{"n":14},"sub":{"a":["t","l"]}}],
 [
@@ -646,7 +646,7 @@
 [
 {"i":89347,"m":0,"set":{"s":"phys","n":15},"sub":{"a":["t","l"]}}],
 [
-{"i":89348,"m":0,"set":{"s":"bio","n":15}}],
+{"i":89348,"m":0,"set":{"s":"bio","n":15,"a.ac":["WALNUT","eastern black walnut","american black walnut"]}}],
 [
 {"i":89349,"m":0,"set":{"n":16}}],
 [
@@ -654,7 +654,7 @@
 [
 {"i":89351,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
 [
-{"i":89352,"m":0,"set":{"n":17}}],
+{"i":89352,"m":0,"set":{"n":17,"a.ac":["Coulomb's law of electrostatics"]}}],
 [
 {"i":89353,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
@@ -662,11 +662,11 @@
 [
 {"i":89355,"m":0,"set":{"n":19},"sub":{"a":["t","l"]}}],
 [
-{"i":89356,"m":0,"set":{"n":19}}],
+{"i":89356,"m":0,"set":{"n":19,"a.ac":["EARDRUM","tympanum"]}}],
 [
 {"i":89357,"m":0,"set":{"n":20}}],
 [
-{"i":89358,"m":0,"set":{"n":20}}],
+{"i":89358,"m":0,"set":{"n":20,"a.ac":["2^15"]}}],
 [
 {"i":89359,"m":0,"set":{"n":21},"sub":{"a":["t","l"]}}],
 [
@@ -674,7 +674,7 @@
 [
 {"i":89361,"m":0,"set":{"s":"phys","n":22,"q":"The SI prefix for the quantity 10^15 is:"},"sub":{"a":["t","l"]}}],
 [
-{"i":89362,"m":0,"set":{"s":"math","n":22}}],
+{"i":89362,"m":0,"set":{"s":"math","n":22,"a.ac":["foot, rod, furlong, mile"]}}],
 [
 {"i":89363,"m":0,"set":{"n":23}}],
 [
@@ -682,15 +682,15 @@
 [
 {"i":89365,"m":0,"set":{"n":24,"a.t":"cholesterol is not synthesized in the human body"},"sub":{"a":["t","l"]}}],
 [
-{"i":89366,"m":0,"set":{"n":24}}],
+{"i":89366,"m":0,"set":{"n":24,"a.ac":["Sr","strontium-90","sr-90"]}}],
 [
 {"i":89367,"m":0,"set":{"n":25},"sub":{"a":["t","l"]}}],
 [
-{"i":89368,"m":0,"set":{"n":25}}],
+{"i":89368,"m":0,"set":{"n":25,"a.ac":["sympathetic nervous system","sympathetic division"]}}],
 [
 {"i":89369,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
-{"i":89370,"m":0,"set":{"n":1}}],
+{"i":89370,"m":0,"set":{"n":1,"a.ac":["12 pairs"]}}],
 [
 {"i":89371,"m":0,"set":{"n":2,"a.t":"the pH of the water decreases"},"sub":{"a":["t","l"]}}],
 [
@@ -702,7 +702,7 @@
 [
 {"i":89375,"m":0,"set":{"n":4,"c.W":"a series of bright lines superimposed on a black or continuous background","a.t":"a series of bright lines superimposed on a black or continuous background"},"sub":{"a":["t","l"]}}],
 [
-{"i":89376,"m":0,"set":{"n":4}}],
+{"i":89376,"m":0,"set":{"n":4,"a.ac":["nebulae"]}}],
 [
 {"i":89377,"m":0,"set":{"n":5,"q":"How many degrees are there in π radians:"}}],
 [
@@ -712,7 +712,7 @@
 [
 {"i":89380,"m":0,"set":{"n":6}}],
 [
-{"i":89381,"m":0,"set":{"s":"bio","n":7}}],
+{"i":89381,"m":0,"set":{"s":"bio","n":7,"a.ac":["variola"]}}],
 [
 {"i":89382,"m":0,"set":{"s":"bio","n":7},"sub":{"a":["t","l"]}}],
 [
@@ -722,15 +722,15 @@
 [
 {"i":89385,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
-{"i":89386,"m":0,"set":{"n":9,"a.ac":["SEPALS, PETALS, STAMENS, AND PISTILS"]}}],
+{"i":89386,"m":0,"set":{"n":9,"a.ac":["SEPALS, PETALS, STAMENS, AND PISTILS","calyx, corolla, androecium, gynoecium"]}}],
 [
-{"i":89387,"m":0,"set":{"n":10}}],
+{"i":89387,"m":0,"set":{"n":10,"a.ac":["denaturing"]}}],
 [
 {"i":89388,"m":0,"set":{"n":10}}],
 [
 {"i":89389,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
-{"i":89390,"m":0,"set":{"n":11}}],
+{"i":89390,"m":0,"set":{"n":11,"a.ac":["sixteen","1/16"]}}],
 [
 {"i":89391,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
@@ -746,7 +746,7 @@
 [
 {"i":89397,"m":0,"set":{"s":"chem","n":15},"sub":{"a":["t","l"]}}],
 [
-{"i":89398,"m":0,"set":{"s":"ess","n":15,"a.t":"EPILIMNION; THERMOCLINE; HYPOLIMNION"}}],
+{"i":89398,"m":0,"set":{"s":"ess","n":15,"a.t":"EPILIMNION; THERMOCLINE; HYPOLIMNION","a.ac":["epilimnion, metalimnion, hypolimnion"]}}],
 [
 {"i":89399,"m":0,"set":{"n":16,"c.W":"it provides support for networking","c.Z":"it is a dynamic language"},"sub":{"a":["t","l"]}}],
 [
@@ -754,17 +754,17 @@
 [
 {"i":89401,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
 [
-{"i":89402,"m":0,"set":{"n":17}}],
+{"i":89402,"m":0,"set":{"n":17,"a.ac":["scolices"]}}],
 [
 {"i":89403,"m":0,"set":{"n":18,"c.X":"in the following reaction, bromine is oxidized: Br2 + 2e- → 2Br-"},"sub":{"a":["t","l"]}}],
 [
-{"i":89404,"m":0,"set":{"n":18,"a.ac":["H2, N2, O2, F2, Cl2, Br2, I2, At2"]}}],
+{"i":89404,"m":0,"set":{"n":18,"a.ac":["H2, N2, O2, F2, Cl2, Br2, I2, At2","h2, n2, o2, f2, cl2","hydrogen, nitrogen, oxygen, fluorine, chlorine","hydrogen, nitrogen, oxygen, chlorine, bromine"]}}],
 [
-{"i":89405,"m":0,"set":{"n":19}}],
+{"i":89405,"m":0,"set":{"n":19,"a.ac":["FUNDAMENTAL TONE","fundamental frequency","first harmonic"]}}],
 [
-{"i":89406,"m":0,"set":{"n":20}}],
+{"i":89406,"m":0,"set":{"n":20,"a.ac":["dwarf galaxies"]}}],
 [
-{"i":89407,"m":0,"set":{"n":20,"a.ac":["3^4"]}}],
+{"i":89407,"m":0,"set":{"n":20,"a.ac":["3^4","81x"]}}],
 [
 {"i":89408,"m":0,"set":{"n":21,"q":"Given that the log_10 2 = 0.301, what is the log_10 8 equal to:"},"sub":{"a":["t","l"]}}],
 [
@@ -800,7 +800,7 @@
 [
 {"i":89424,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
-{"i":89425,"m":0,"set":{"n":4}}],
+{"i":89425,"m":0,"set":{"n":4,"a.ac":["Henrietta Swan Leavitt"]}}],
 [
 {"i":89426,"m":0,"set":{"n":5,"q":"Simplify the following equation: (7x^2)/(x^3)","a.t":"7/x","a.ac":["7x^(-1)"]}}],
 [
@@ -808,7 +808,7 @@
 [
 {"i":89428,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
-{"i":89429,"m":0,"set":{"n":6}}],
+{"i":89429,"m":0,"set":{"n":6,"a.ac":["seafloor spreading hypothesis"]}}],
 [
 {"i":89430,"m":0,"set":{"n":7},"sub":{"a":["t","l"]}}],
 [
@@ -818,11 +818,11 @@
 [
 {"i":89433,"m":0,"set":{"n":8}}],
 [
-{"i":89434,"m":0,"set":{"n":9}}],
+{"i":89434,"m":0,"set":{"n":9,"a.ac":["AMIDE BOND","peptide linkages","peptide"]}}],
 [
 {"i":89435,"m":0,"set":{"n":9,"a.t":"200 MILLILITERS"}}],
 [
-{"i":89436,"m":0,"set":{"n":10,"q":"A bullet of mass m travelling at velocity v has a kinetic energy of ½mv^2 when it strikes a ballistic pendulum of mass 1000 grams. The kinetic energy of the two masses moving together just after the moment of impact is about a thousand times smaller than ½mv^2. What has most of the bullet’s initial kinetic energy been converted to?"}}],
+{"i":89436,"m":0,"set":{"n":10,"q":"A bullet of mass m travelling at velocity v has a kinetic energy of ½mv^2 when it strikes a ballistic pendulum of mass 1000 grams. The kinetic energy of the two masses moving together just after the moment of impact is about a thousand times smaller than ½mv^2. What has most of the bullet’s initial kinetic energy been converted to?","a.ac":["thermal energy","heat energy"]}}],
 [
 {"i":89437,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
@@ -842,7 +842,7 @@
 [
 {"i":89445,"m":0,"set":{"s":"chem","n":15},"sub":{"a":["t","l"]}}],
 [
-{"i":89446,"m":0,"set":{"s":"bio","n":15}}],
+{"i":89446,"m":0,"set":{"s":"bio","n":15,"a.ac":["FOOD AND WOOD","nuts and timber","chestnuts and timber"]}}],
 [
 {"i":89447,"m":0,"set":{"n":16}}],
 [
@@ -850,13 +850,13 @@
 [
 {"i":89449,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
 [
-{"i":89450,"m":0,"set":{"n":17,"a.t":"33"}}],
+{"i":89450,"m":0,"set":{"n":17,"a.t":"33","a.ac":["32.7 GRAMS/EQUIVALENTS","33 g/eq"]}}],
 [
 {"i":89451,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
-{"i":89452,"m":0,"set":{"n":18}}],
+{"i":89452,"m":0,"set":{"n":18,"a.ac":["MAXWELL","James Maxwell"]}}],
 [
-{"i":89454,"m":0,"set":{"n":19,"a.t":"NEUTROPHIL"}}],
+{"i":89454,"m":0,"set":{"n":19,"a.t":"NEUTROPHIL","a.ac":["POLYMORPHONUCLEAR LEUKOCYTE","PMN","polymorphonuclear neutrophil"]}}],
 [
 {"i":89455,"m":0,"set":{"n":20},"sub":{"a":["t","l"]}}],
 [
@@ -876,7 +876,7 @@
 [
 {"i":89463,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
-{"i":89464,"m":0,"set":{"n":24}}],
+{"i":89464,"m":0,"set":{"n":24,"a.ac":["Tesla"]}}],
 [
 {"i":89465,"m":0,"set":{"n":25},"sub":{"a":["t","l"]}}],
 [
@@ -888,11 +888,11 @@
 [
 {"i":89469,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
-{"i":89470,"m":0,"set":{"n":2}}],
+{"i":89470,"m":0,"set":{"n":2,"a.ac":["half"]}}],
 [
 {"i":89471,"m":0,"set":{"n":3,"a.t":"alkanes with a carbon-carbon double bond are called straight-chain alkanes"},"sub":{"a":["t","l"]}}],
 [
-{"i":89472,"m":0,"set":{"n":3}}],
+{"i":89472,"m":0,"set":{"n":3,"a.ac":["3 h2"]}}],
 [
 {"i":89473,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
@@ -900,7 +900,7 @@
 [
 {"i":89475,"m":0,"set":{"n":5},"sub":{"a":["t","l"]}}],
 [
-{"i":89476,"m":0,"set":{"n":5,"a.t":"W = 14 and L = 28"}}],
+{"i":89476,"m":0,"set":{"n":5,"a.t":"W = 14 and L = 28","a.ac":["14 by 28","width 14 length 28"]}}],
 [
 {"i":89477,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
@@ -920,15 +920,15 @@
 [
 {"i":89485,"m":0,"set":{"n":10,"a.t":"obligate anaerobes"},"sub":{"a":["t","l"]}}],
 [
-{"i":89486,"m":0,"set":{"n":10}}],
+{"i":89486,"m":0,"set":{"n":10,"a.ac":["shoulder blade"]}}],
 [
 {"i":89487,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
-{"i":89488,"m":0,"set":{"n":11}}],
+{"i":89488,"m":0,"set":{"n":11,"a.ac":["white phosphorus","yellow phosphorus"]}}],
 [
 {"i":89489,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
-{"i":89490,"m":0,"set":{"n":12}}],
+{"i":89490,"m":0,"set":{"n":12,"a.ac":["Earth's magnetosphere"]}}],
 [
 {"i":89491,"m":0,"set":{"n":13,"a.t":"-4π","a.ac":["-4π rad","-4π radians"]}}],
 [
@@ -958,15 +958,15 @@
 [
 {"i":89504,"m":0,"set":{"n":19,"a.t":"200 CALORIES"}}],
 [
-{"i":89505,"m":0,"set":{"n":20,"a.ac":["NORTHERN LIGHTS","SOUTHERN LIGHTS","AURORA AUSTRALIS","AURORA BOREALIS"]}}],
+{"i":89505,"m":0,"set":{"n":20,"a.ac":["NORTHERN LIGHTS","SOUTHERN LIGHTS","AURORA AUSTRALIS","AURORA BOREALIS","polar lights"]}}],
 [
-{"i":89506,"m":0,"set":{"n":20}}],
+{"i":89506,"m":0,"set":{"n":20,"a.ac":["ionized hydrogen region"]}}],
 [
 {"i":89507,"m":0,"set":{"n":21},"sub":{"a":["t","l"]}}],
 [
-{"i":89508,"m":0,"set":{"n":21}}],
+{"i":89508,"m":0,"set":{"n":21,"a.ac":["elastic rebound hypothesis"]}}],
 [
-{"i":89509,"m":0,"set":{"s":"ess","n":22}}],
+{"i":89509,"m":0,"set":{"s":"ess","n":22,"a.ac":["geostationary","geostationary orbit"]}}],
 [
 {"i":89510,"m":0,"set":{"s":"chem","n":22},"sub":{"a":["t","l"]}}],
 [
@@ -988,13 +988,13 @@
 [
 {"i":89519,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
-{"i":89520,"m":0,"set":{"n":2}}],
+{"i":89520,"m":0,"set":{"n":2,"a.ac":["soda-lime glass","soda lime glass"]}}],
 [
 {"i":89521,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
 {"i":89522,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
-{"i":89523,"m":0,"set":{"n":4}}],
+{"i":89523,"m":0,"set":{"n":4,"a.ac":["PERIAPSE","periapsis"]}}],
 [
 {"i":89524,"m":0,"set":{"n":4}}],
 [
@@ -1012,8 +1012,6 @@
 [
 {"i":89531,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
-{"i":89532,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
-[
 {"i":89533,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
 {"i":89534,"m":0,"set":{"n":9,"a.t":"20 METERS"}}],
@@ -1028,19 +1026,19 @@
 [
 {"i":89539,"m":0,"set":{"n":12,"a.t":"only during totality can you safely view a solar eclipse"},"sub":{"a":["t","l"]}}],
 [
-{"i":89540,"m":0,"set":{"n":12}}],
+{"i":89540,"m":0,"set":{"n":12,"a.ac":["galactic rotation curve"]}}],
 [
 {"i":89541,"m":0,"set":{"n":13,"q":"Using an x-y coordinate axis, a parabola is given by the equation y = x^2. Give the x-y coordinates of the focus for the parabola:"},"sub":{"a":["t","l"]}}],
 [
-{"i":89542,"m":0,"set":{"n":13,"q":"Express the following radical in simplified form: √(5/3)","a.t":"1/3√15"}}],
+{"i":89542,"m":0,"set":{"n":13,"q":"Express the following radical in simplified form: √(5/3)","a.t":"1/3√15","a.ac":["sqrt(15)/3"]}}],
 [
 {"i":89543,"m":0,"set":{"n":14},"sub":{"a":["t","l"]}}],
 [
-{"i":89544,"m":0,"set":{"n":14}}],
+{"i":89544,"m":0,"set":{"n":14,"a.ac":["glacial plucking","quarrying"]}}],
 [
-{"i":89545,"m":0,"set":{"n":15}}],
+{"i":89545,"m":0,"set":{"n":15,"a.ac":["nanotech"]}}],
 [
-{"i":89546,"m":0,"set":{"s":"chem","n":15}}],
+{"i":89546,"m":0,"set":{"s":"chem","n":15,"a.ac":["SODIUM TETRABORATE DECAHYDRATE","sodium borate","sodium tetraborate"]}}],
 [
 {"i":89547,"m":0,"set":{"n":16},"sub":{"a":["t","l"]}}],
 [
@@ -1076,7 +1074,7 @@
 [
 {"i":89563,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
-{"i":89564,"m":0,"set":{"n":24,"q":"What is the characteristic geometrical arrangement in a molecule that has a hybrid orbital set of three identical sp^2 orbitals?"}}],
+{"i":89564,"m":0,"set":{"n":24,"q":"What is the characteristic geometrical arrangement in a molecule that has a hybrid orbital set of three identical sp^2 orbitals?","a.ac":["trigonal planar geometry","planar triangular"]}}],
 [
 {"i":89565,"m":0,"set":{"n":25},"sub":{"a":["t","l"]}}],
 [
@@ -1088,7 +1086,7 @@
 [
 {"i":89569,"m":0,"set":{"n":2,"a.t":"the volume occupied by the atoms and/or molecules in a gas is large"},"sub":{"a":["t","l"]}}],
 [
-{"i":89570,"m":0,"set":{"n":2}}],
+{"i":89570,"m":0,"set":{"n":2,"a.ac":["mothball"]}}],
 [
 {"i":89571,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
@@ -1130,7 +1128,7 @@
 [
 {"i":89590,"m":0,"set":{"n":12}}],
 [
-{"i":89591,"m":0,"set":{"n":13,"a.t":"THE PROGENY OF RABBITS","a.ac":["THE MULTIPLICATION OF RABBITS"]}}],
+{"i":89591,"m":0,"set":{"n":13,"a.t":"THE PROGENY OF RABBITS","a.ac":["THE MULTIPLICATION OF RABBITS","breeding of rabbits","rabbit population growth"]}}],
 [
 {"i":89592,"m":0,"set":{"n":13},"sub":{"a":["t","l"]}}],
 [
@@ -1178,7 +1176,7 @@
 [
 {"i":89615,"m":0,"set":{"n":25},"sub":{"a":["t","l"]}}],
 [
-{"i":89616,"m":0,"set":{"n":25}}],
+{"i":89616,"m":0,"set":{"n":25,"a.ac":["Wb"]}}],
 [
 {"i":89617,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
@@ -1194,11 +1192,11 @@
 [
 {"i":89623,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
-{"i":89624,"m":0,"set":{"n":4}}],
+{"i":89624,"m":0,"set":{"n":4,"a.ac":["planetary accretion"]}}],
 [
 {"i":89625,"m":0,"set":{"n":5,"q":"Factor the expression: x^2 + 3x - 10","a.t":"(x + 5)(x - 2)"}}],
 [
-{"i":89626,"m":0,"set":{"n":5,"a.t":"1/√(x^2 + 1)"}}],
+{"i":89626,"m":0,"set":{"n":5,"a.t":"1/√(x^2 + 1)","a.ac":["(x^2+1)^(-1/2)"]}}],
 [
 {"i":89627,"m":0,"set":{"n":6,"c.Z":"non-magnetic","a.t":"non-magnetic"},"sub":{"a":["t","l"]}}],
 [
@@ -1206,7 +1204,7 @@
 [
 {"i":89629,"m":0,"set":{"s":"bio","n":7,"a.t":"nematodes"},"sub":{"a":["t","l"]}}],
 [
-{"i":89630,"m":0,"set":{"s":"phys","n":7}}],
+{"i":89630,"m":0,"set":{"s":"phys","n":7,"a.ac":["gravitation","gravitational force"]}}],
 [
 {"i":89631,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
@@ -1214,9 +1212,9 @@
 [
 {"i":89633,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
-{"i":89634,"m":0,"set":{"n":9}}],
+{"i":89634,"m":0,"set":{"n":9,"a.ac":["METHANOIC ACID","hcooh"]}}],
 [
-{"i":89635,"m":0,"set":{"n":10}}],
+{"i":89635,"m":0,"set":{"n":10,"a.ac":["Glenn T. Seaborg"]}}],
 [
 {"i":89636,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
@@ -1226,7 +1224,7 @@
 [
 {"i":89639,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
-{"i":89640,"m":0,"set":{"n":12}}],
+{"i":89640,"m":0,"set":{"n":12,"a.ac":["ABSOLUTE BRIGHTNESS","absolute magnitude","intrinsic brightness"]}}],
 [
 {"i":89641,"m":0,"set":{"n":13},"sub":{"a":["t","l"]}}],
 [
@@ -1250,7 +1248,7 @@
 [
 {"i":89651,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
-{"i":89652,"m":0,"set":{"n":18}}],
+{"i":89652,"m":0,"set":{"n":18,"a.ac":["one sixteenth","1/16th"]}}],
 [
 {"i":89653,"m":0,"set":{"n":19,"a.t":"meroblastic cleavage","a.l":"X"},"sub":{"a":["t","l"]}}],
 [
@@ -1258,13 +1256,13 @@
 [
 {"i":89655,"m":0,"set":{"n":20,"c.W":"comets that have origins outside of the Kuiper belt"},"sub":{"a":["t","l"]}}],
 [
-{"i":89656,"m":0,"set":{"n":20}}],
+{"i":89656,"m":0,"set":{"n":20,"q":"To use this ancient astronomical instrument, the user hangs it from a metal ring attached to the top of a round star map and looks toward a specific star through a sighting device called an alidade:"}}],
 [
 {"i":89657,"m":0,"set":{"n":21,"a.t":"a 3 inch by 5 inch index card"},"sub":{"a":["t","l"]}}],
 [
 {"i":89658,"m":0,"set":{"n":21}}],
 [
-{"i":89659,"m":0,"set":{"n":22,"q":"This nurse/statistician was the first person in the English speaking world to apply statistics to the study of public health and popularized the polar area diagram, or \"coxcomb\":"}}],
+{"i":89659,"m":0,"set":{"n":22,"q":"This nurse/statistician was the first person in the English speaking world to apply statistics to the study of public health and popularized the polar area diagram, or \"coxcomb\":","a.ac":["nightingale"]}}],
 [
 {"i":89660,"m":0,"set":{"s":"ess","n":22},"sub":{"a":["t","l"]}}],
 [
@@ -1274,7 +1272,7 @@
 [
 {"i":89663,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
-{"i":89664,"m":0,"set":{"n":24}}],
+{"i":89664,"m":0,"set":{"n":24,"a.ac":["10 newtons to the right"]}}],
 [
 {"i":89665,"m":0,"set":{"n":25},"sub":{"a":["t","l"]}}],
 [
@@ -1282,7 +1280,7 @@
 [
 {"i":89667,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
-{"i":89668,"m":0,"set":{"n":1}}],
+{"i":89668,"m":0,"set":{"n":1,"a.ac":["ammonia, water, tin, iron"]}}],
 [
 {"i":89669,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
@@ -1290,11 +1288,11 @@
 [
 {"i":89671,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
-{"i":89672,"m":0,"set":{"n":3}}],
+{"i":89672,"m":0,"set":{"n":3,"a.ac":["vulcanisation","vulcanizing","vulcanization of rubber"]}}],
 [
 {"i":89673,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
-{"i":89674,"m":0,"set":{"n":4,"a.t":"200X"}}],
+{"i":89674,"m":0,"set":{"n":4,"a.t":"200X","a.ac":["200","200 times"]}}],
 [
 {"i":89675,"m":0,"set":{"n":5},"sub":{"a":["t","l"]}}],
 [
@@ -1346,7 +1344,7 @@
 [
 {"i":89699,"m":0,"set":{"n":17,"c.Z":"Avogadro’s number"},"sub":{"a":["t","l"]}}],
 [
-{"i":89700,"m":0,"set":{"n":17,"a.t":"36 CENTS"}}],
+{"i":89700,"m":0,"set":{"n":17,"a.t":"36 CENTS","a.ac":["$0.36","0.36 dollars"]}}],
 [
 {"i":89701,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
@@ -1354,11 +1352,11 @@
 [
 {"i":89703,"m":0,"set":{"n":19,"c.W":"OH^-","c.Y":"H3O^-","a.t":"H3O^+"},"sub":{"a":["t","l"]}}],
 [
-{"i":89704,"m":0,"set":{"n":19}}],
+{"i":89704,"m":0,"set":{"n":19,"a.ac":["2,4,6-trinitrotoluene"]}}],
 [
 {"i":89705,"m":0,"set":{"n":20},"sub":{"a":["t","l"]}}],
 [
-{"i":89706,"m":0,"set":{"n":20,"a.t":"800 MEGAPARSECS"}}],
+{"i":89706,"m":0,"set":{"n":20,"a.t":"800 MEGAPARSECS","a.ac":["800 Mpc"]}}],
 [
 {"i":89707,"m":0,"set":{"n":21,"a.t":"it recurs erratically, but on average every 40 years"},"sub":{"a":["t","l"]}}],
 [
@@ -1370,7 +1368,7 @@
 [
 {"i":89711,"m":0,"set":{"n":23},"sub":{"a":["t","l"]}}],
 [
-{"i":89712,"m":0,"set":{"n":23}}],
+{"i":89712,"m":0,"set":{"n":23,"a.ac":["2nd law of thermodynamics"]}}],
 [
 {"i":89713,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
@@ -1384,7 +1382,7 @@
 [
 {"i":89718,"m":0,"set":{"n":1}}],
 [
-{"i":89719,"m":0,"set":{"n":2}}],
+{"i":89719,"m":0,"set":{"n":2,"a.ac":["alkyl","alkyl substituent"]}}],
 [
 {"i":89720,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
@@ -1396,7 +1394,7 @@
 [
 {"i":89724,"m":0,"set":{"n":5},"sub":{"a":["t","l"]}}],
 [
-{"i":89725,"m":0,"set":{"n":5,"q":"Find the area of the triangle between f(x) = 2x + 3 and the x and y axes:","a.t":"2.25"}}],
+{"i":89725,"m":0,"set":{"n":5,"q":"Find the area of the triangle between f(x) = 2x + 3 and the x and y axes:","a.t":"2.25","a.ac":["2 1/4"]}}],
 [
 {"i":89726,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
@@ -1404,11 +1402,11 @@
 [
 {"i":89728,"m":0,"set":{"s":"chem","n":7},"sub":{"a":["t","l"]}}],
 [
-{"i":89729,"m":0,"set":{"s":"bio","n":7}}],
+{"i":89729,"m":0,"set":{"s":"bio","n":7,"a.ac":["aestivation"]}}],
 [
 {"i":89730,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
-{"i":89731,"m":0,"set":{"n":8}}],
+{"i":89731,"m":0,"set":{"n":8,"a.ac":["NATURAL LANGUAGE PROCESSING","nlp"]}}],
 [
 {"i":89732,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
@@ -1432,11 +1430,11 @@
 [
 {"i":89742,"m":0,"set":{"n":14},"sub":{"a":["t","l"]}}],
 [
-{"i":89743,"m":0,"set":{"n":14}}],
+{"i":89743,"m":0,"set":{"n":14,"a.ac":["DRAINAGE BASIN","catchment","drainage area","river basin"]}}],
 [
 {"i":89744,"m":0,"set":{"n":15},"sub":{"a":["t","l"]}}],
 [
-{"i":89745,"m":0,"set":{"s":"bio","n":15}}],
+{"i":89745,"m":0,"set":{"s":"bio","n":15,"a.ac":["DIOSCOREA","wild yam","mexican yam"]}}],
 [
 {"i":89746,"m":0,"set":{"n":16},"sub":{"a":["t","l"]}}],
 [
@@ -1444,7 +1442,7 @@
 [
 {"i":89748,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
 [
-{"i":89749,"m":0,"set":{"n":17,"a.t":"9 TIMES FARTHER"}}],
+{"i":89749,"m":0,"set":{"n":17,"a.t":"9 TIMES FARTHER","a.ac":["9 times","nine times"]}}],
 [
 {"i":89750,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
@@ -1452,11 +1450,11 @@
 [
 {"i":89752,"m":0,"set":{"n":19},"sub":{"a":["t","l"]}}],
 [
-{"i":89753,"m":0,"set":{"n":19}}],
+{"i":89753,"m":0,"set":{"n":19,"a.ac":["a and o","o and a","type a and type o"]}}],
 [
 {"i":89754,"m":0,"set":{"n":20,"q":"Sin(2A) is equal to which of the following:","c.W":"sin(A) - cos(A)","c.X":"3sin(A) ÷ cos(A)","c.Y":"2sin(A) × cos(A)","c.Z":"tan(A) - 1","a.t":"2sin(A) × cos(A)"},"sub":{"a":["t","l"]}}],
 [
-{"i":89755,"m":0,"set":{"n":20}}],
+{"i":89755,"m":0,"set":{"n":20,"a.ac":["12 in"]}}],
 [
 {"i":89756,"m":0,"set":{"n":21},"sub":{"a":["t","l"]}}],
 [
@@ -1472,7 +1470,7 @@
 [
 {"i":89762,"m":0,"set":{"n":24,"a.t":"if a strong base is exactly neutralized by a strong acid, a pH greater than 7 is achieved"},"sub":{"a":["t","l"]}}],
 [
-{"i":89763,"m":0,"set":{"n":24}}],
+{"i":89763,"m":0,"set":{"n":24,"a.ac":["extractive metallurgy"]}}],
 [
 {"i":89764,"m":0,"set":{"n":25},"sub":{"a":["t","l"]}}],
 [
@@ -1480,7 +1478,7 @@
 [
 {"i":89766,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
-{"i":89767,"m":0,"set":{"n":1},"del":["a.ac"]}],
+{"i":89767,"m":0,"set":{"n":1,"a.ac":["epicarp, mesocarp, endocarp"]}}],
 [
 {"i":89768,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
@@ -1492,8 +1490,6 @@
 [
 {"i":89772,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
-{"i":89773,"m":0,"set":{"n":4}}],
-[
 {"i":89774,"m":0,"set":{"n":5,"q":"What is the area of the region enclosed by the graph of the polar curve r = 1/(sin θ + cos θ) and the x axis and y axis?"}}],
 [
 {"i":89775,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
@@ -1502,7 +1498,7 @@
 [
 {"i":89777,"m":0,"set":{"s":"math","n":7},"sub":{"a":["t","l"]}}],
 [
-{"i":89778,"m":0,"set":{"s":"bio","n":7}}],
+{"i":89778,"m":0,"set":{"s":"bio","n":7,"a.ac":["claviceps purpurea","claviceps","ergot fungus"]}}],
 [
 {"i":89779,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
@@ -1522,19 +1518,19 @@
 [
 {"i":89787,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
-{"i":89788,"m":0,"set":{"n":12}}],
+{"i":89788,"m":0,"set":{"n":12,"a.ac":["carbon-12"]}}],
 [
 {"i":89789,"m":0,"set":{"n":13,"a.t":"f - e + v = 2","a.ac":["v - e + f = 2"]}}],
 [
-{"i":89790,"m":0,"set":{"n":13,"a.t":"9^2 and 4^2"}}],
+{"i":89790,"m":0,"set":{"n":13,"a.t":"9^2 and 4^2","a.ac":["81 and 16"]}}],
 [
 {"i":89791,"m":0,"set":{"n":14,"a.t":"existed as a species or genus for a relatively long time"},"sub":{"a":["t","l"]}}],
 [
-{"i":89792,"m":0,"set":{"n":14}}],
+{"i":89792,"m":0,"set":{"n":14,"a.ac":["Archean eon","Archaean","Archeozoic"]}}],
 [
 {"i":89793,"m":0,"set":{"s":"bio","n":15}}],
 [
-{"i":89794,"m":0,"set":{"n":15,"a.t":"ZARYA AND UNITY"}}],
+{"i":89794,"m":0,"set":{"n":15,"a.t":"ZARYA AND UNITY","a.ac":["zarya and unity module"]}}],
 [
 {"i":89795,"m":0,"set":{"n":16},"sub":{"a":["t","l"]}}],
 [
@@ -1554,7 +1550,7 @@
 [
 {"i":89803,"m":0,"set":{"n":20,"a.t":"36,000° F"},"sub":{"a":["t","l"]}}],
 [
-{"i":89804,"m":0,"set":{"n":20}}],
+{"i":89804,"m":0,"set":{"n":20,"a.ac":["2x","double","twofold"]}}],
 [
 {"i":89805,"m":0,"set":{"n":21},"sub":{"a":["t","l"]}}],
 [

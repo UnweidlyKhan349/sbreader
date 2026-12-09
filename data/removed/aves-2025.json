@@ -1,0 +1,8 @@
+[
+{"rl": "AVES DE3", "r": 8, "u": "https://lebot.djiang.xyz/packets/AVES-2025/AVES%20DE3.pdf","q":[
+{"i":100,"s":"math","f":"MC","qt":"tossup","n":11,"q":"Aarav has a triangle and for each pair of sides, he computes the ratio of the larger side to the smaller side. He obtains 3 numbers as a result and takes the minimum of these 3. Which of the following is true about the minimum?","a":{"t":"It can be any positive real number less than 2 but greater than or equal to 1","l":"Z"},"c":{"W":"It can be any positive real number","X":"It can be any positive real number less than 3 but greater than or equal to 1","Y":"It can be any positive real number less than or equal to 2 but greater than or equal to 1","Z":"It can be any positive real number less than 2 but greater than or equal to 1"},"pg":11,"x":"No choice is correct: the smallest ratio can be any value in [1, golden ratio), so it cannot be any number up to 2."}
+]},
+{"rl": "AVES DE8", "r": 13,"q":[
+{"i":70752,"s":"math","f":"MC","qt":"bonus","n":6,"q":"An isosceles trapezoid has bases of length 4 and 8. If a circle can be inscribed inside it, what is the radius of the circle?","a":{"t":"√5","l":"W"},"c":{"W":"√5","X":"3","Y":"2√3"},"x":"Unreadable after conversion (the formatting pass)"}
+]}
+]

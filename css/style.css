@@ -38,21 +38,26 @@
   --timer-bg: linear-gradient(#ddd, #eee);
 }
 
-/* Night: qbreader's palette on top of Bootstrap's dark theme. */
+/* Night: qbreader's palette on top of Bootstrap's dark theme. Borders,
+   slider tracks, menu hovers and links take QB Reader's night colours
+   (November 29, 2026: borders were #444, links #6ea8fe turning lighter on
+   hover, the slider track #2d2d2d); headings stay white. */
 [data-bs-theme=dark] {
   color-scheme: dark;
   --bs-body-bg: #222;
   --bs-body-bg-rgb: 34, 34, 34;
   --bs-body-color: #e0e0e0;
   --bs-body-color-rgb: 224, 224, 224;
-  --bs-secondary-bg: #2d2d2d;
-  --bs-tertiary-bg: #2a2a2a;
-  --bs-border-color: #444;
+  --bs-secondary-bg: #6c757d;
+  --bs-tertiary-bg: #2b3035;
+  --bs-border-color: #6c757d;
   --bs-primary: #375a7f;
   --bs-primary-rgb: 55, 90, 127;
-  --bs-link-color: #6ea8fe;
-  --bs-link-color-rgb: 110, 168, 254;
-  --bs-link-hover-color: #9ec5fe;
+  --bs-link-color: #6699ff;
+  --bs-link-color-rgb: 102, 153, 255;
+  --bs-link-hover-color: #527acc;
+  --bs-link-hover-color-rgb: 82, 122, 204;
+  --bs-code-color: #d63384;
   --warn: #e8b445;
   --math: #8c68cd;
   --phys: #d7559a;
@@ -80,6 +85,10 @@
 [data-bs-theme=dark] .list-group { --bs-list-group-bg: transparent; --bs-list-group-active-bg: #375a7f; --bs-list-group-active-border-color: #375a7f; }
 [data-bs-theme=dark] .pagination { --bs-pagination-active-bg: #375a7f; --bs-pagination-active-border-color: #375a7f; }
 [data-bs-theme=dark] .form-check-input:checked { background-color: #375a7f; border-color: #375a7f; }
+/* A switch that's off has QB Reader's grey knob; one that's on keeps the
+   white knob on blue. Menus have QB Reader's border. */
+[data-bs-theme=dark] .form-switch .form-check-input:not(:checked), [data-bs-theme=dark] .form-switch .form-check-input:not(:checked):not(:focus) { --bs-form-switch-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%236c757d'/%3e%3c/svg%3e"); }
+[data-bs-theme=dark] .dropdown-menu { --bs-dropdown-border-color: rgba(0, 0, 0, .175); --bs-dropdown-link-hover-bg: var(--bs-tertiary-bg); }
 
 /* Links aren't underlined, and hovering doesn't underline them either, as on
    QB Reader: only the colour changes. (Underline on hover removed on
@@ -388,8 +397,19 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 /* As on QB Reader: some space, a rule, then the history. */
 .room-history { border-top: .5px solid var(--bs-border-color); margin-top: 1rem; padding-top: .5rem; }
 /* The question label links to the packet once the question is over. */
-.question-info-link { color: inherit; text-decoration: underline; }
-.question-info-link:hover { color: inherit; }
+/* Above the question: the statline keeps its one line, and the question's
+   source sits at the right, bold and a little smaller than the question, its
+   parts set apart with dots, wrapping into even lines when the set's name is
+   long; underlined only once it's the link to the packet (until December 1,
+   2026 it was underlined throughout, squeezing the statline). */
+.statline-row { gap: 0 2rem; }
+.statline-row #statline { flex: 0 0 auto; white-space: nowrap; }
+.statline-row #questionMetadata, .statline-row #mpQuestionMetadata { flex: 1 1 0; min-width: 0; padding-left: 0 !important; text-wrap: balance; font-size: .925em; }
+#questionInfo, #mpQuestionInfo { font-weight: 700; color: var(--bs-body-color); }
+/* Once the question is done its source becomes the link to the packet:
+   bold and underlined, in the body colour, as before December 1, 2026. */
+.question-info-link { color: var(--bs-body-color); font-weight: 700; text-decoration: underline; }
+.question-info-link:hover { color: var(--bs-body-color); }
 .do-not-accept { color: inherit; font-weight: inherit; }
 
 .question-panel { position: relative; }
@@ -448,7 +468,10 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 .room-history .event-username { font-weight: 500; }
 /* A chat message still being typed reads a little greyer, as on QB Reader. */
 .room-history .chat-live .live-chat-text { color: var(--bs-secondary-color) !important; }
-.room-history .mp-inline-override, .room-history .mp-past-override, .room-history #overrideBtn, .room-history .past-override { line-height: inherit; vertical-align: baseline; border: 0; }
+/* A buzz line keeps its Toggle Correct badge inside it however the line
+   wraps on a phone. */
+.room-history li[data-buzz-player], .room-history li[data-buzz-q], #questionLog > li.answer-line { display: flow-root; }
+.room-history .mp-inline-override, .room-history .mp-past-override, .room-history .past-override, .room-history #overrideBtn { margin-left: .25rem; }
 /* Hidden rooms (empty ones, or "No public rooms." while there are rooms)
    are still in the list, so Bootstrap's sibling rule takes the top border
    and corners off whichever item shows first. Put them back on the first
@@ -551,6 +574,13 @@ select:disabled { cursor: default; }
    and padding above and below an inline link doesn't change the line. */
 .star-question { padding: 4px; margin: -4px; }
 .stats-link, .report-link, [id^="download-questions-"] { padding-block: 4px; }
+/* The answer line's Report link comes after the answer in the page (it's
+   shown at the right), so a selection dragged from the question to the
+   answer stops before it; it can still be selected. (From November 29 to
+   December 1, 2026 these links couldn't be selected at all.) */
+.ans-line.has-report { display: flex; align-items: baseline; gap: .5rem; }
+.ans-line.has-report > .ans-text { flex: 1 1 auto; min-width: 0; }
+.ans-line.has-report > .answer-report { flex: 0 0 auto; }
 /* A finished question's star, at the right of its "TOSS-UP Physics …" line. */
 .q-display .header-star { float: right; margin-left: .5rem; white-space: normal; }
 .history-card .q-text { margin-bottom: .25rem; }
@@ -639,6 +669,7 @@ html.mp-direct #lobbyScreen { display: none !important; }
 @media (max-width: 575.98px) {
   .statline-row { flex-direction: column; }
   .statline-row #questionMetadata { padding-left: 0 !important; text-align: left !important; }
+  .statline-row #statline { white-space: normal; }
 }
 /* Phones: the Set List leaves out its Type and packet-count columns (a
    set's own page lists its packets), says "TUs" and "Bonuses" for "# of

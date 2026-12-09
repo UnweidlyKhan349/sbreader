@@ -1,0 +1,18 @@
+[
+{"rl": "round robin 3", "r": 3, "u": "https://lebot.djiang.xyz/packets/tjsbt-2025/round%20robin%203.pdf","q":[
+{"i":45323,"s":"bio","f":"MC","qt":"bonus","n":19,"q":"Which of the following neurotransmitters can induce an inhibitory postsynaptic potential?","a":{"t":"GABA","l":"Y"},"c":{"W":"Glutamate","X":"Glycine","Y":"GABA","Z":"Dopamine"},"pg":20,"x":"Both glycine and GABA (choices X and Y) induce IPSPs so two choices are correct"}
+]},
+{"rl": "round robin 4", "r": 4, "u": "https://lebot.djiang.xyz/packets/tjsbt-2025/round%20robin%204.pdf","q":[
+{"i":45338,"s":"math","f":"MC","qt":"bonus","n":4,"q":"Over which of the following intervals is the function f(x) = x^3-x^2 concave down and increasing?","a":{"t":"(−∞, 0)","l":"X"},"c":{"W":"(−∞, -2/3)","X":"(−∞, 0)","Y":"(0, 2/3)","Z":"(0, ∞)"},"pg":5,"x":"both (-inf,-2/3) and (-inf,0) are intervals where f is concave down and increasing"}
+]},
+{"rl": "round robin 5", "r": 5, "u": "https://lebot.djiang.xyz/packets/tjsbt-2025/round%20robin%205.pdf","q":[
+{"i":45392,"s":"chem","f":"SA","qt":"bonus","n":8,"q":"By name or number, rank the following 3 compounds in order of increasing electrophilicity. 1. AlF3 2. AlCl3 3. AlBr3","a":{"t":"3, 2, 1"},"pg":9,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":45419,"s":"math","f":"SA","qt":"bonus","n":22,"q":"If the value of a number subtracted by its reciprocal is 8/3, what is the value of this number plus its reciprocal?","a":{"t":"10/3"},"pg":23,"x":"x - 1/x = 8/3 gives x = 3 or x = -1/3, so the sum is 10/3 or -10/3"}
+]},
+{"rl": "double elimination 3", "r": 8, "u": "https://lebot.djiang.xyz/packets/tjsbt-2025/double%20elimination%203.pdf","q":[
+{"i":45518,"s":"math","f":"SA","qt":"bonus","n":4,"q":"An infinite geometric series with first term 1 and common ratio r^2 has a sum of 2. What is the sum of the infinite geometric series with first term 1 and common ratio r?","a":{"t":"2+√2"},"pg":5,"x":"r^2 = 1/2 gives r = +/- 1/sqrt(2), so the sum is 2+sqrt(2) or 2-sqrt(2)"}
+]},
+{"rl": "double elimination 4", "r": 9, "u": "https://lebot.djiang.xyz/packets/tjsbt-2025/double%20elimination%204.pdf","q":[
+{"i":45570,"s":"ess","f":"MC","qt":"tossup","n":9,"q":"Which of the following best explains the difference between superior and inferior mirages?","a":{"t":"Superior mirages occur when light bends upward due to cooler air above warmer air, while inferior mirages occur when light bends downward due to warmer air above cooler air","l":"Z"},"c":{"W":"Superior mirages occur when light bends downward due to warmer air below cooler air, while inferior mirages occur when light bends upward due to warmer air above cooler air","X":"Superior mirages occur when light bends upward due to cooler air below warmer air, while inferior mirages occur when light bends downward due to cooler air above warmer air","Y":"Superior mirages occur when light bends downward due to cooler air above warmer air, while inferior mirages occur when light bends upward due to warmer air above cooler air","Z":"Superior mirages occur when light bends upward due to cooler air above warmer air, while inferior mirages occur when light bends downward due to warmer air above cooler air"},"pg":10,"x":"Superior mirages bend light downward (warm air over cool) and inferior bend it upward, so no choice is right"}
+]}
+]

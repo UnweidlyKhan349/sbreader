@@ -1,0 +1,8 @@
+[
+{"rl": "Double Elimination 2", "r": 7, "u": "https://docs.google.com/document/d/1e2ppDUGeTKuvwYmHjWNcpTeNAoD3-IKYknluUEhNPcQ/edit","q":[
+{"i":126617,"qt":"bonus","n":23,"s":"math","f":"SA","q":"What is the value of the expression?","a":{"t":"3/4"},"x":"Unreadable after conversion"}
+]},
+{"rl": "Double Elimination 8", "r": 13, "u": "https://docs.google.com/document/d/1pU-uNHdZgd4-eywm8ycVjdrRitVXSARAlzAwPtdmSNA/edit","q":[
+{"i":86918,"s":"bio","f":"SA","qt":"bonus","n":6,"q":"Shown in the image is an EKG diagram. Answer the following 3 questions about this image 1. What is the specific name for this condition? 2. Administration of which of the following drugs would most likely exacerbate symptoms? W) Atropine X) Epinephrine Y) Adenosine Z) Albuterol 3. In this condition, what region on an EKG diagram is prolonged?","a":{"t":"1) 2nd degree AV block; 2) Y) Adenosine; 3) PR Interval"},"im":[{"f":"smh-2026/86918.webp","w":970,"h":376}],"x":"The tracing shows constant PR intervals with a sudden dropped QRS (Mobitz II), so \"PR interval prolonged\" is wrong and \"2nd degree AV block\" is not the specific name asked."}
+]}
+]

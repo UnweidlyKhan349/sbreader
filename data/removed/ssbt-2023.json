@@ -1,0 +1,14 @@
+[
+{"rl": "Copy of SSBT Prelim 3", "r": 3, "u": "https://lebot.djiang.xyz/packets/SSBT-2023/Copy%20of%20SSBT%20Prelim%203.pdf","q":[
+{"i":29390,"s":"phys","f":"MC","qt":"bonus","n":6,"q":"A circuit with an open switch has a resistor and a capacitor in parallel. Which of the following is true about the current through the resistor and capacitor immediately after the switch is closed?","a":{"t":"It flows only through the resistor","l":"W"},"c":{"W":"It flows only through the resistor","X":"It flows only through the capacitor","Y":"It flows through both equally","Z":"It flows through both unequally"},"pg":3,"x":"Right after closing, an uncharged capacitor acts as a short so the current does not flow only through the resistor; no choice is correct"}
+]},
+{"rl": "Copy of SSBT Playoffs Round 2", "r": 5, "u": "https://lebot.djiang.xyz/packets/SSBT-2023/Copy%20of%20SSBT%20Playoffs%20Round%202.pdf","q":[
+{"i":29028,"s":"phys","f":"MC","qt":"bonus","n":8,"q":"A 10 kilogram satellite 300 km away from a planet’s surface has a circular orbit with an orbital period of 1 hour. Which of the following is closest to the magnitude of the gravitational force between the planet and the satellite in Newtons?","a":{"t":"1","l":"W"},"c":{"W":"1","X":"100","Y":"750","Z":"2000"},"pg":4,"x":"The planet radius is not given and F = m w^2 r is at least 9 N for any r above 300 km, so the choice cannot be determined"}
+]},
+{"rl": "Copy of SSBT Playoffs Round 4", "r": 7, "u": "https://lebot.djiang.xyz/packets/SSBT-2023/Copy%20of%20SSBT%20Playoffs%20Round%204.pdf","q":[
+{"i":29146,"s":"chem","f":"SA","qt":"bonus","n":21,"q":"Without stereo configuration, name the pictured compound using standard IUPAC nomenclature. Image","a":{"t":"3 - CHLORO - 4 - METHYL - 2 - PENTENE","ac":["3 - CHLORO - 4 - METHYLPENT - 2 - ENE"]},"x":"Needs a figure the packet does not have, or a joke question"}
+]},
+{"rl": "Copy of SSBT Playoffs Round 6", "r": 9, "u": "https://lebot.djiang.xyz/packets/SSBT-2023/Copy%20of%20SSBT%20Playoffs%20Round%206.pdf","q":[
+{"i":29241,"s":"chem","f":"MC","qt":"bonus","n":23,"q":"Which of the following statements is INCORRECT regarding ethers?","a":{"t":"Acidic cleavage of an ether in the presence of a strong acid produces two alcohols","l":"Y"},"c":{"W":"Benzene can be utilized as a reagent to solvate a cation inside a crown ether","X":"The Williamson ether synthesis involves an SN2 nucleophilic attack","Y":"Acidic cleavage of an ether in the presence of a strong acid produces two alcohols","Z":"A ring opening reaction of an epoxide occurs in the presence of a strong nucleophile"},"pg":11,"x":"Two choices are incorrect: benzene does not solvate a cation in a crown ether, and acidic ether cleavage gives an alcohol plus an alkyl halide"}
+]}
+]

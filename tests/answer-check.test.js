@@ -180,11 +180,14 @@ test('longer ranking stems are recognised; set questions are not', () => {
     'Order the convectively available potential energy of the following three setups in increasing order. 1) a 2) b 3) c',
     'Place the following three events in chronological order: 1) a; 2) b; 3) c.',
     'By name or number, sort the following compounds by increasing vibrational modes: 1) a 2) b 3) c',
+    'Name the regions of the sun from closes to the core to farthest. 1) photosphere 2) chromosphere 3) corona',
+    'Name the colors of the rainbow, from the outside to the inside.',
   ]) assert.ok(isRankingQuestion(q), q);
   for (const q of [
     'In a second-order phase transition, identify all of the following quantities that are discontinuous: 1) a 2) b 3) c',
     'In order to improve his training sample, identify all of the following techniques that would help: 1) a 2) b 3) c',
     'Identify all of the following that are true: 1) a 2) b 3) c',
+    'Name the two minerals organisms extract from seawater to build protective coverings.',
   ]) assert.ok(!isRankingQuestion(q), q);
 });
 
@@ -784,10 +787,10 @@ test('equal value is not enough when the typed answer works the question out, ch
     ['(x − 2)(x + 2)', 'x^2-4', 'Factor x^2 − 4.'],
     ['5√2', '√50', 'Simplify √50.'],
     ['√3', 'tan(pi/3)', 'What is the exact value of tan(π/3)?'],
-    ['3/28', '15/140', 'Multiply.'], ['380', '380.0', 'Q?'],
+    ['3/28', '15/140', 'Multiply.'],
     ['e^7 √π', 'e^7*1.7724538509', 'Q?'],
     ['16ε0', '26ε0', 'Q?'], ['1.0 × 10^-14', '2.0 × 10^-14', 'Q?'], ['300 μ0', '400 μ0', 'Q?'],
-    ['1', '1.0', 'Q?'], ['i', '1 only', 'What is the sum of i^(5k)?'],
+    ['i', '1 only', 'What is the sum of i^(5k)?'],
     ['x^2 + C', 'x^2', 'Integrate 2x.'],
   ]) assert.ok(!isCorrect(key, typed, { question: q }), `${typed} for ${key}`);
 });
@@ -1111,4 +1114,210 @@ test('November 22 rules: simplified forms only, ± typed any way, multi-part spl
   for (const typed of ['first quarter, full', 'first quarter full', 'first quarter; full']) assert.ok(isCorrect('FIRST QUARTER; FULL', typed), typed);
   for (const typed of ['16 18', '16, 18', '4s 1/16'].slice(0, 2)) assert.ok(isCorrect('16; 18', typed), typed);
   assert.ok(isCorrect('1) 4s; 2) 1/16', '4s 1/16'));
+});
+
+// A second look (November 26, 2026): answers a moderator would take that the
+// checks above refuse.
+test('second look: trailing zeros, unreduced fractions, percent and fraction', () => {
+  const closeOnly = (key, typed, extra) => { const r = grade(key, typed, extra); return !r.correct && !!r.close; };
+  for (const [key, typed] of [['1.50 L', '1.5'], ['380', '380.0'], ['1', '1.0'], ['$100,000.00', '100000'], ['2.5', '2.50']]) assert.ok(isCorrect(key, typed, { question: 'How much?' }), `${typed} for ${key}`);
+  assert.ok(closeOnly('1.50', '1.5', { question: 'Give your answer to three significant figures.' }));
+  assert.ok(closeOnly('2.50', '2.5', { question: 'Give your answer to the nearest hundredth.' }));
+  assert.ok(closeOnly('1/2', '3/6', { question: 'What fraction?' }));
+  assert.ok(closeOnly('3/28', '15/140', { question: 'Multiply.' }));
+  assert.ok(isCorrect('1/2', '50%', { question: 'What is the probability?' }));
+  assert.ok(isCorrect('3/4', '75 percent', { question: 'What is the probability?' }));
+  assert.ok(closeOnly('1/2', '50%', { question: 'What is the probability, as a fraction?' }));
+  assert.ok(!isCorrect('1/3', '33%', { question: 'What is the probability?' }));
+  assert.ok(isCorrect('48%', '0.48', { question: 'What is the efficiency?' }));
+  assert.ok(closeOnly('48', '0.48', { question: 'What percent of the light passes?' }));
+  assert.ok(!isCorrect('24500', '24501'));
+});
+
+test('second look: constant of integration', () => {
+  const closeOnly = (key, typed, extra) => { const r = grade(key, typed, extra); return !r.correct && !!r.close; };
+  assert.ok(isCorrect('x^2', 'x^2 + C', { question: 'What is the antiderivative of 2x?' }));
+  assert.ok(closeOnly('x^2 + C', 'x^2', { question: 'Integrate 2x.' }));
+  assert.ok(isCorrect('x^2 + C', 'x^2 + C', { question: 'Integrate 2x.' }));
+  assert.ok(!isCorrect('x^3', 'x^2 + C', { question: 'Integrate 3x^2.' }));
+});
+
+test('second look: SI prefixes and scientific notation', () => {
+  assert.ok(isCorrect('1200', '1.2 kPa', { question: 'What is the pressure in pascals?' }));
+  assert.ok(isCorrect('25 GRAMS', '0.025 kg', { question: 'What mass?' }));
+  assert.ok(isCorrect('360 KJ', '360000 joules', { question: 'How much energy?' }));
+  assert.ok(isCorrect('207 J', '2.07 x 10^2 J', { question: 'How much energy?' }));
+  assert.ok(!isCorrect('25 GRAMS', '0.25 kg', { question: 'What mass?' }));
+  assert.ok(!isCorrect('360 KJ', '360000 watts', { question: 'How much energy?' }));
+  assert.ok(!isCorrect('207 J', '2.07 x 10^2 J', { question: 'Give your answer to three significant figures.' }));
+});
+
+test('second look: formulas and symbols for names', () => {
+  const closeOnly = (key, typed, extra) => { const r = grade(key, typed, extra); return !r.correct && !!r.close; };
+  assert.ok(isCorrect('TECHNETIUM AND PROMETHIUM', 'Tc and Pm', { question: 'Name the two elements.' }));
+  assert.ok(isCorrect('carbon dioxide', 'co2', { question: 'What gas do plants take in?' }));
+  assert.ok(isCorrect('NITRATE', 'NO3-', { question: 'What ion?' }));
+  assert.ok(!isCorrect('NITRATE', 'NO3 2-', { question: 'What ion?' }));
+  assert.ok(isCorrect('LEUCINE AND ISOLEUCINE', 'Leu and Ile', { question: 'Name the two amino acids.' }));
+  assert.ok(closeOnly('H2O', 'water', { question: 'What is the chemical formula?' }));
+  assert.ok(!isCorrect('Co', 'co', { question: 'What element is it?' }));
+});
+
+test('second look: a last name for a person', () => {
+  assert.ok(isCorrect('Antoine Lavoisier', 'Lavoisier', { question: 'Which French chemist named oxygen?' }));
+  assert.ok(isCorrect('Barbara McClintock', 'mcclintock', { question: 'Who discovered transposons?' }));
+  assert.ok(!isCorrect('Antoine Lavoisier', 'Lavoisier', { question: 'Give the full name of the chemist who named oxygen.' }));
+  assert.ok(!isCorrect('Antoine Lavoisier', 'Antoine', { question: 'Which chemist named oxygen?' }));
+  assert.ok(!isCorrect('Halley Comet', 'comet', { question: 'Which comet?' }));
+});
+
+test('second look: words the question supplies', () => {
+  assert.ok(isCorrect('SECOND LAW', 'second law of thermodynamics', { question: 'Which law of thermodynamics says entropy increases?' }));
+  assert.ok(isCorrect('X CHROMOSOME', 'X', { question: 'On what chromosome is the gene for hemophilia?' }));
+  assert.ok(!isCorrect('CARBON DIOXIDE', 'carbon', { question: 'What dioxide do plants take in?' }));
+  assert.ok(!isCorrect('WHITE DWARF', 'dwarf', { question: 'What kind of dwarf star is Sirius B?' }));
+});
+
+// ---- The second look, cases from the November 2026 full review: what a player types and a moderator takes ----
+const closeOnly = (key, typed, extra) => { const r = grade(key, typed, extra); return !r.correct && !!r.close; };
+test('second look: none, trailing zeros, percent, + C, equation forms', () => {
+  const idAll = 'Identify all of the following three moraines that are sorted: 1) Lateral 2) Ground 3) Terminal';
+  for (const t of ['none of them', 'none are true', 'none of the above', 'neither']) assert.ok(isCorrect('None', t, { question: idAll }), t);
+  // 0 is "none of the numbers" when the question numbers its items; Close otherwise
+  assert.ok(isCorrect('None', '0', { question: idAll }));
+  assert.ok(isCorrect('NONE', '0', { question: 'Which of the following are noble gases? I) Nitrogen II) Oxygen III) Chlorine' }));
+  assert.ok(closeOnly('None', '0', { question: 'How many of its moons are larger than Mercury?' }));
+  // equal value, other trailing zeros: right, unless the question asks for a precision
+  assert.ok(isCorrect('1.50 L', '1.5', { question: 'What volume is needed? Give your answer in liters.' }));
+  assert.ok(isCorrect('1.50 L', '1.5 liters', { question: 'What volume is needed? Give your answer in liters.' }));
+  assert.ok(isCorrect('$100,000.00', '100000', { question: 'How much did she earn?' }));
+  assert.ok(isCorrect('380', '380.0'));
+  assert.ok(closeOnly('2.50', '2.5', { question: 'To three significant figures, what is the mass?' }));
+  assert.ok(!isCorrect('1.50 L', '15', { question: 'Give your answer in liters.' }));
+  // percent, fraction and decimal
+  assert.ok(isCorrect('1/2', '50%', { question: 'What is the probability that he rolls a prime number?' }));
+  assert.ok(isCorrect('3/4', '75%', { question: 'What is the chance of an encounter?' }));
+  assert.ok(closeOnly('1/2', '50%', { question: 'As a fraction, what is the probability?' }));
+  assert.ok(closeOnly('48%', '0.48', { question: 'What percentage of offspring are blue?' }));
+  assert.ok(!isCorrect('1/3', '33%', { question: 'What is the probability?' }));
+  assert.ok(closeOnly('1/2', '3/6', { question: 'What is the probability?' }));
+  // a constant of integration: given where the key has none is right, left out where it has one is Close
+  assert.ok(isCorrect('e^x', 'e^x + C', { question: 'What is the integral of e^x?' }));
+  assert.ok(closeOnly('x^2 + C', 'x^2', { question: 'Integrate 2x.' }));
+  assert.ok(!isCorrect('-cos(x) + C', '+cos(x)', { question: 'Integrate sin x.' }));
+  assert.ok(isCorrect('f(x)=sinx', 'sin x', { question: 'What is the 2009th derivative of f(x) = -cos x?' }));
+  assert.ok(!isCorrect('f(x)=sinx', 'cos x', { question: 'What is the 2009th derivative of f(x) = -cos x?' }));
+  assert.ok(isCorrect('x^2-6x + 13 = 0', 'x^2-6x+13', { question: 'Find the quadratic equation with roots 3-2i and its conjugate.' }));
+});
+
+test('second look: units the question names, SI prefixes, signs', () => {
+  const volts = 'If the potential at one point is 20 volts, what is the electric potential at the point (6, 6, 7)?';
+  assert.ok(isCorrect('14', '14 V', { question: volts }));
+  assert.ok(isCorrect('14', '14 volts', { question: volts }));
+  assert.ok(!isCorrect('14', '14 amps', { question: volts }));
+  assert.ok(!isCorrect('14', '15 volts', { question: volts }));
+  assert.ok(isCorrect('100', '100 GJ', { question: 'What is the change in kinetic energy, in gigajoules?' }));
+  assert.ok(isCorrect('6', '6h', { question: 'What is the right ascension, to the nearest hour, of the Sun?' }));
+  assert.ok(isCorrect('9', '9 times', { question: 'How many times as much kinetic energy does it have?' }));
+  assert.ok(isCorrect('FOUR', '4 moons', { question: "How many of Jupiter's moons were known?", accept: ['4'] }));
+  assert.ok(isCorrect('4.5', '4.5 units', { question: 'What is the height of the water?' }));
+  assert.ok(isCorrect('1200', '1.2 kPa', { question: 'What is the pressure drop in pascals?' }));
+  assert.ok(isCorrect('25 GRAMS', '0.025 kg', { question: 'What is the mass?' }));
+  assert.ok(isCorrect('360 KJ', '360000 joules', { question: 'How much energy?' }));
+  assert.ok(!isCorrect('360 KJ', '360 joules', { question: 'How much energy?' }));
+  assert.ok(isCorrect('(√k / 7) HERTZ', 'sqrt(k)/7', { question: 'Leave your answer in terms of k.' }));
+  assert.ok(isCorrect('8π × 10^-5 Amps', '8pi x 10^-5 A', { question: 'What is the current in terms of pi?' }));
+  assert.ok(isCorrect('-1', 'negative one', { question: 'Raised to what power?' }));
+  assert.ok(isCorrect('-1', '1-', { question: 'What is the electrical charge of acetate?' }));
+  assert.ok(!isCorrect('-1', '1', { question: 'What is the electrical charge of acetate?' }));
+  assert.ok(!isCorrect('-1', '+1', { question: 'What is the electrical charge of acetate?' }));
+  assert.ok(isCorrect('+2', '2+', { question: 'What is the oxidation state of carbon?', reject: ['2'] }));
+  assert.ok(!isCorrect('+2', '2', { question: 'What is the oxidation state of carbon?', reject: ['2'] }));
+  assert.ok(isCorrect('−j', '-j', { question: 'In what direction is the field?', reject: ['j', '+j'] }));
+  assert.ok(!isCorrect('−j', 'j', { question: 'In what direction is the field?', reject: ['j', '+j'] }));
+  assert.ok(isCorrect('10^-15', '1e-15', { question: 'The prefix femto- represents what value?' }));
+  assert.ok(isCorrect('π^2', 'pi squared'));
+  assert.ok(isCorrect('11/10', '11:10', { question: 'What is the ratio of the two sums?' }));
+});
+
+test('second look: names, formulas, abbreviations and words the question supplies', () => {
+  assert.ok(isCorrect('TECHNETIUM AND PROMETHIUM', 'Tc and Pm', { question: 'Which elements do not occur naturally?' }));
+  assert.ok(isCorrect('NITROGEN, CARBON DIOXIDE AND OXYGEN', 'N2, O2, CO2', { question: 'What three gases make up most dissolved gas?' }));
+  assert.ok(isCorrect('carbon dioxide', 'co2', { question: 'What gas carries the heat away?' }));
+  assert.ok(closeOnly('CO2', 'carbon dioxide', { question: 'What is the formula of dry ice?' }));
+  assert.ok(isCorrect('NITRATE', 'NO3-', { question: 'Which ion is a spectator?' }));
+  assert.ok(!isCorrect('NITRATE', 'NO3+', { question: 'Which ion is a spectator?' }));
+  assert.ok(!isCorrect('NITRATE', 'NO2-', { question: 'Which ion is a spectator?' }));
+  assert.ok(isCorrect('Leucine and Isoleucine', 'Leu and Ile', { question: 'Which two amino acids are isomers?' }));
+  assert.ok(isCorrect('Radio Frequency Identification Device (RFID)', 'RFID', { question: 'What tag-like chip is used?' }));
+  assert.ok(isCorrect('ACETYLCHOLINE', 'ACh', { question: 'What neurotransmitter is released?' }));
+  assert.ok(isCorrect('INFRARED', 'IR', { question: 'What type of radiation?' }));
+  assert.ok(isCorrect('BANDED IRON FORMATIONS', 'BIFs', { question: 'What rocks record the Great Oxidation Event?' }));
+  assert.ok(isCorrect('BIF', 'banded iron formation', { question: 'What rock is this?' }));
+  assert.ok(isCorrect('BANDED IRON FORMATION', 'bif', { question: 'What rock is this?' }));
+  // December 1, 2026: more abbreviations from the bank's own keys, both ways
+  assert.ok(isCorrect('COSMIC MICROWAVE BACKGROUND RADIATION', 'CMB', { question: 'What radiation fills the universe?' }));
+  assert.ok(isCorrect('CORONAL MASS EJECTION', 'cme', { question: 'What solar event is this?' }));
+  assert.ok(isCorrect('FIXED ACTION PATTERN', 'FAP', { question: 'What behavior is this?' }));
+  assert.ok(isCorrect('FLUORESCENCE RESONANCE ENERGY TRANSFER', 'FRET', { question: 'What technique?' }));
+  assert.ok(isCorrect('GPCR', 'g protein-coupled receptor', { question: 'What receptor?' }));
+  assert.ok(isCorrect('ZERO-AGE MAIN SEQUENCE', 'ZAMS', { question: 'Where does a star start?' }));
+  assert.ok(isCorrect('ENDOPLASMIC RETICULUM', 'ER', { question: 'What organelle?' }));
+  assert.ok(!isCorrect('CORONAL MASS EJECTION', 'CMB', { question: 'What solar event is this?' }));
+  assert.ok(isCorrect('COUNTERCURRENT EXCHANGE', 'counter-current exchange', { question: 'What mechanism?' }));
+  assert.ok(isCorrect('Antoine Lavoisier', 'Lavoisier', { question: 'What scientist discovered the law of conservation of mass?' }));
+  assert.ok(!isCorrect('SMALL INTESTINE', 'intestine', { question: 'In man, what organ absorbs most nutrients?' }));
+  // the word the question asks by, and what it is "of"
+  assert.ok(isCorrect('SECOND LAW', 'second law of thermodynamics', { question: 'Which law of thermodynamics states that entropy increases?' }));
+  assert.ok(isCorrect('SPIN', 'electron spin', { question: 'What is the quantum mechanical property of electrons that splits the beam?' }));
+  assert.ok(isCorrect('STROMA', 'chloroplast stroma', { question: 'The Calvin cycle occurs in what part of the chloroplast?' }));
+  assert.ok(isCorrect('X chromosome', 'X', { question: 'On what chromosome are the opsin genes located?' }));
+  assert.ok(isCorrect('SCHWARZSCHILD RADIUS', 'Schwarzschild', { question: "What is the name for the radius of a black hole's event horizon?" }));
+  assert.ok(isCorrect('Transverse Wave', 'transverse', { question: 'What term is defined as a wave that vibrates at right angles?' }));
+  assert.ok(!isCorrect('CARBON DIOXIDE', 'carbon', { question: 'Which gas, unlike sulfur dioxide, is odorless?' }));
+  assert.ok(!isCorrect('WHITE DWARF', 'dwarf', { question: 'What remnant does the Sun become?' }));
+  assert.ok(!isCorrect('GAP JUNCTIONS', 'gap junctions and desmosomes', { question: 'Which of 1) gap junctions 2) desmosomes connect cytoplasm?' }));
+});
+
+test('second look: listed items by another name, and orders that must hold', () => {
+  const rank = (items) => 'Rank the following three in increasing order: ' + items;
+  assert.ok(isCorrect('1, 3, 2', 'Li, K, Na', { question: rank('1) Lithium; 2) Sodium; 3) Potassium.') }));
+  assert.ok(!isCorrect('1, 3, 2', 'Li, Na, K', { question: rank('1) Lithium; 2) Sodium; 3) Potassium.') }));
+  assert.ok(isCorrect('2,1,3', 'iron, nickel, copper', { question: rank('1) Ni^(2+); 2) Fe^(2+); 3) Cu^(2+).') }));
+  assert.ok(isCorrect('2,1,3', 'turner, klinefelter, triple x', { question: rank("1) Klinefelter syndrome; 2) Turner's syndrome; 3) Triple X.") }));
+  assert.ok(isCorrect('2, 1, 3', 'hdl, ldl, chylomicrons', { question: rank('1) Low density lipoproteins 2) High density lipoproteins 3) Chylomicrons') }));
+  assert.ok(isCorrect('2,3,1', 'Kr, Ar, HCl', { question: rank('1) Hydrogen Chloride 2) Krypton 3) Argon') }));
+  assert.ok(isCorrect('I & II', 'lh and estradiol', { question: 'Identify all of the following three hormones: I. Luteinizing hormone; II. Estradiol, III. Progesterone' }));
+  assert.ok(isCorrect('I, III, IV', 'notochord, pharyngeal slits, post-anal tail', { question: 'Identify all of the following four characteristics: I – Notochord II – Backbone III – Pharyngeal Slits IV – Post-Anal Tail' }));
+  assert.ok(isCorrect('2, 4, 5', 'dendritic cells, neutrophils, monocytes', { question: 'Which of the following cells are phagocytic? 1.Megakaryocyte 2.Dendritic cells 3.Natural killer cells 4.Neutrophils 5.Monocytes' }));
+  // a key that numbers its answers holds them to that order
+  const tides = 'Give the type of tide at each of the following 3 locations: 1) Boston 2) Galveston 3) Los Angeles';
+  assert.ok(isCorrect('1) Semidiurnal, 2) Diurnal, 3) Mixed', 'semidiurnal, diurnal, mixed', { question: tides }));
+  assert.ok(!isCorrect('1) Semidiurnal, 2) Diurnal, 3) Mixed', 'diurnal, semidiurnal, mixed', { question: tides }));
+  // an interval's brackets count even when an accept is written as an inequality
+  const dom = 'What is the largest possible real domain for the function?';
+  assert.ok(isCorrect('(-2, 2)', '(-2,2)', { question: dom, accept: ['-2 < x < 2'] }));
+  assert.ok(!isCorrect('(-2, 2)', '[-2,2]', { question: dom, accept: ['-2 < x < 2'] }));
+});
+
+test('a number followed by a function of x is not a number with a unit', () => {
+  // dy/dx of sin^2 x is 2 sin x cos x; a bare "2" is wrong
+  assert.ok(!isCorrect('2 (sin x) (cos x)', '2'));
+  assert.ok(!isCorrect('2 sin x cos x', '2'));
+  assert.ok(!isCorrect('3 ln x', '3'));
+  assert.ok(isCorrect('2 sin x cos x', '2 sin x cos x'));
+  // a real unit after the number still lets the number alone pass
+  assert.ok(isCorrect('5 sec', '5'));
+  assert.ok(isCorrect('12 cm', '12'));
+});
+
+test('a number followed by the secant of x is not a number of seconds', () => {
+  assert.ok(!isCorrect('2 sec x', '2'));
+  assert.ok(!isCorrect('2 sec^2 x', '2'));
+  assert.ok(!isCorrect('2 sec x tan x', '2'));
+  assert.ok(!isCorrect('3 sec(x)', '3'));
+  assert.ok(isCorrect('2 sec x', '2 sec x'));
+  assert.ok(isCorrect('5 sec', '5'));
+  assert.ok(isCorrect('5 sec', '5 seconds'));
+  assert.ok(isCorrect('30 SEC (ACCEPT: HALF A MINUTE)', '30'));
 });

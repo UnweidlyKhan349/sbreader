@@ -320,6 +320,21 @@ drop function if exists public.mp_set_room(text, text, boolean, text, text[], bo
 -- set here, by the server's clock. `banned` is kept as the list of pids.
 -- Bans from before this have no time and are over.
 alter table public.mp_rooms add column if not exists ban_times jsonb not null default '{}'::jsonb;
+-- The room list's count leaves out a player the room's owner banned in the
+-- last 30 minutes (since December 6, 2026): the room hides them, so the
+-- list said one more player than the room showed. (mp_list is made again
+-- here, once ban_times exists.)
+create or replace function public.mp_list()
+returns table (name text, is_public boolean, is_permanent boolean, players integer, online integer)
+language sql stable security definer set search_path = public as $$
+  select r.name, r.is_public, r.is_permanent,
+         count(p.pid)::integer,
+         count(p.pid) filter (where p.last_seen > now() - interval '90 seconds')::integer
+  from mp_rooms r left join mp_players p on p.room = r.name and mp_player_live(p)
+    and not coalesce((r.ban_times ->> p.pid)::bigint > (extract(epoch from now()) * 1000)::bigint - 1800000, false)
+  where r.is_public and mp_room_live(r)
+  group by r.name, r.is_public, r.is_permanent;
+$$;
 -- Room settings were kept on mp_rooms for a day (November 15, 2026), and so
 -- went at the daily reset: what that column holds moves to mp_room_settings.
 do $$

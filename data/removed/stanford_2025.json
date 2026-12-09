@@ -1,0 +1,37 @@
+[
+{"rl": "ssb_2025_de1", "r": 1,"q":[
+{"i":70001,"s":"bio","f":"MC","qt":"bonus","n":9,"q":"Caspases initiate apoptosis by acting via which of the following enzymatic mechanisms?","a":{"t":"Protease","l":"X"},"c":{"W":"Kinase","X":"Protease","Y":"Ubiquitinase","Z":"Nuclease"},"x":"Also asked in this set, where it is played (question 29534)"}
+]},
+{"rl": "ssb_2025_de2", "r": 2,"q":[
+{"i":70006,"s":"bio","f":"SA","qt":"bonus","n":12,"q":"Identify all of the following three meristems that are more common in eudicots than monocots: 1) Cork cambium; 2) Protoderm; 3) Vascular cambium.","a":{"t":"1 and 3"},"x":"Also asked in this set, where it is played (question 29586)"},
+{"i":70007,"s":"math","f":"SA","qt":"tossup","n":16,"q":"What is the dot product of the two vectors ⟨3, −8, 1⟩ and ⟨4, 5, −4⟩?","a":{"t":"-32"},"x":"Also asked in this set, where it is played (question 29593)"},
+{"i":70009,"s":"math","f":"SA","qt":"bonus","n":20,"q":"The difference between the roots of the quadratic x^2 − 5x + c is 7. What is the value of c?","a":{"t":"-6"},"x":"Also asked in this set, where it is played (question 29602)"}
+]},
+{"rl": "ssb_2025_de3", "r": 3,"q":[
+{"i":70012,"s":"math","f":"SA","qt":"bonus","n":10,"q":"Let X_k be drawn independently from a normal distribution with mean k and standard deviation k. What are the mean and standard deviation, respectively, of X_2 + X_3 − X_6?","a":{"t":"-1 and 7","rj":["7 and -1"]},"x":"Also asked in this set, where it is played (question 29628)"},
+{"i":70013,"s":"phys","f":"SA","qt":"bonus","n":20,"q":"Anurag is flying through space in his ellipsoid-shaped spaceship. The semi-major axis of the ship in the direction of travel has length 50 meters, and the semi-minor axes perpendicular to the direction of travel have equal lengths of 40 meters. Meanwhile, an inertial observer observes that Anurag’s spaceship is shaped like a perfect sphere. In terms of c, at what speed is Anurag observed to be moving?","a":{"t":"(3/5)c"},"x":"Also asked in this set, where it is played (question 29648)"}
+]},
+{"rl": "ssb_2025_de4", "r": 4,"q":[
+{"i":70020,"s":"math","f":"SA","qt":"bonus","n":23,"q":"Let r and s be the roots of the quadratic x^2 − 3x + 6. What is the value of r^3 + s^3?","a":{"t":"-27"},"x":"Also asked in this set, where it is played (question 29700)"}
+]},
+{"rl": "ssb_2025_de5", "r": 5,"q":[
+{"i":70024,"s":"math","f":"SA","qt":"bonus","n":22,"q":"An elliptic curve consists of points (x, y) satisfying the equation y^2 = x^3 + ax + b. Given an elliptic curve with a = −6 and b = 4, what is the slope of the tangent line at the point (0, 2)?","a":{"t":"-3/2"},"x":"Also asked in this set, where it is played (question 29744)"}
+]},
+{"rl": "ssb_2025_de1", "r": 6, "u": "https://lebot.djiang.xyz/packets/Stanford_2025/ssb_2025_de1.pdf","q":[
+{"i":29550,"s":"chem","f":"SA","qt":"bonus","n":17,"q":"Several hydrocarbons are combusted in the presence of excess oxygen. If one mole of each hydrocarbon is present, order the following three molecules by increasing number of gas molecules produced: 1) Propane; 2) Butyne; 3) Pentene.","a":{"t":"2,3,1"},"pg":18,"x":"Propane and butyne both give 7 gas molecules (3 CO2 + 4 H2O vs 4 CO2 + 3 H2O), so the ranking is a tie and 2,3,1 matches no reading"}
+]},
+{"rl": "ssb_2025_de6", "r": 6,"q":[
+{"i":70027,"s":"math","f":"SA","qt":"bonus","n":8,"q":"Evaluate the derivative of sin(x^2) cos(x^2) at x = √π.","a":{"t":"2√π"},"x":"Also asked in this set, where it is played (question 29762)"}
+]},
+{"rl": "ssb_2025_de8", "r": 8,"q":[
+{"i":70037,"s":"phys","f":"MC","qt":"bonus","n":7,"q":"A sinusoidal standing wave defined by sin(kx) cos(ωt) is excited on a string, which is fixed on both ends. Which of the following sets of functions correctly describes the oscillation of potential and kinetic energy, respectively?","a":{"t":"cos^2(ωt), sin^2(ωt)","l":"Z"},"c":{"W":"cos(ωt), cos(ωt)","X":"cos^2(ωt), cos^2(ωt)","Y":"cos(ωt), sin(ωt)","Z":"cos^2(ωt), sin^2(ωt)"},"x":"Also asked in this set, where it is played (question 29852)"},
+{"i":70040,"s":"chem","f":"MC","qt":"tossup","n":17,"q":"Which of the following heterocyclic nitrogen-containing compounds is NOT aromatic?","a":{"t":"Pyrrolidine","l":"X"},"c":{"W":"Pyrrole","X":"Pyrrolidine","Y":"Pyridine","Z":"Pyrimidine"},"x":"Also asked in this set, where it is played (question 29871)"}
+]},
+{"rl": "ssb_2025_de9", "r": 9,"q":[
+{"i":70047,"s":"ess","f":"MC","qt":"bonus","n":12,"q":"Which of the following statements regarding Seyfert galaxies is false?","a":{"t":"Type II Seyferts contain large radio lobes that extend beyond the galaxy","l":"X"},"c":{"W":"Both Type I and Type II Seyferts are considered radio-quiet","X":"Type II Seyferts contain large radio lobes that extend beyond the galaxy","Y":"Type I Seyferts have broader emission lines than Type II Seyferts","Z":"Both Type I and Type II Seyferts lack visible accretionary disks"},"x":"Also asked in this set, where it is played (question 29907)"},
+{"i":70049,"s":"math","f":"SA","qt":"tossup","n":18,"q":"Let z = e^(5πi/3). What is the complex conjugate of −z?","a":{"t":"e^(4πi/3)","ac":["e^(-2πi/3)","−1/2 − (√3/2)i"]},"x":"Also asked in this set, where it is played (question 29918)"}
+]},
+{"rl": "ssb_2025_de9", "r": 14, "u": "https://lebot.djiang.xyz/packets/Stanford_2025/ssb_2025_de9.pdf","q":[
+{"i":29908,"s":"chem","f":"SA","qt":"tossup","n":13,"q":"Identify all of the following three cations that will cause a sodium alginate solution to polymerize by cross-linking: 1) Na^(+); 2) Mg^(2+); 3) Ca^(2+).","a":{"t":"2 and 3"},"pg":14,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]}
+]

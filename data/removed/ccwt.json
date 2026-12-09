@@ -1,0 +1,15 @@
+[
+{"rl": "Tesla - 2 (1)", "r": 1, "u": "https://lebot.djiang.xyz/packets/CCWT/Tesla%20-%202%20%281%29.pdf","q":[
+{"i":2685,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"Which of the following statements about important angles in structural geology is true? 1) true dip is always greater than apparent dip; 2) trend is equal to strike if the ground surface is parallel to the horizontal plane; 3) plunge is measured along the limb of a fold","a":{"t":"1,2,3","ac":["ALL"]},"pg":6,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Westview - 4 (1)", "r": 1, "u": "https://lebot.djiang.xyz/packets/CCWT/Westview%20-%204%20%281%29.pdf","q":[
+{"i":2734,"s":"chem","f":"SA","qt":"bonus","n":17,"q":"From smallest to largest binding energy, the photoelectron spectroscopy spectrum of a neutral element has peaks of amplitudes 4 units, 4 units, 8 units. What element is this?","a":{"t":"OXYGEN"},"pg":9,"x":"Peak amplitudes 4,4,8 match no neutral element (O gives 4,2,2)"}
+]},
+{"rl": "Editors - 2", "r": 2, "u": "https://lebot.djiang.xyz/packets/CCWT/mike%20oxlong%2Beditors%20-%202.pdf","q":[
+{"i":2758,"s":"ess","f":"MC","qt":"bonus","n":9,"q":"Which of the following is NOT associated with La Niña:","a":{"t":"Australia experiences increased precipitation","l":"Y"},"c":{"W":"Southeasterly Trade Winds weaken","X":"Upwelling off South America nearly ceases","Y":"Australia experiences increased precipitation","Z":"The Eastern Pacific warms"},"pg":5,"x":"W, X and Z are not La Niña features while Y is one, so the key is wrong and there is no single answer"}
+]},
+{"rl": "shittier kids - 2", "r": 2, "u": "https://lebot.djiang.xyz/packets/CCWT/shittier%20kids%20-%202.pdf","q":[
+{"i":2783,"s":"math","f":"SA","qt":"tossup","n":2,"q":"Giving your","a":{"t":"lnx x − x","ac":["if moderator is gay then he/she can choose to be annoying about +c"]},"x":"Unreadable after conversion (the formatting pass)"},
+{"i":2784,"s":"math","f":"SA","qt":"bonus","n":2,"q":"Giving your","a":{"t":"lnx x 2 − x 4 1 2","ac":["same thing about +c"]},"x":"Unreadable after conversion (the formatting pass)"}
+]}
+]

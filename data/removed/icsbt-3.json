@@ -1,0 +1,8 @@
+[
+{"rl": "Double Elimination 5", "r": 10, "u": "https://isobowl.com/premier/tournaments/icsbt-3?round=10","q":[
+{"i":125058,"qt":"bonus","n":12,"s":"chem","f":"MC","q":"According to MO theory, what are the bond orders of PF5?","c":{"W":"Axial 1, Equatorial 1","X":"Axial 3/4, Equatorial 1","Y":"Axial 1, Equatorial 1/2","Z":"Axial 9/10, Equatorial 9/10"},"a":{"t":"Axial 3/4, Equatorial 1","l":"X"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Double Elimination 8", "r": 13, "u": "https://isobowl.com/premier/tournaments/icsbt-3?round=13","q":[
+{"i":87678,"s":"phys","f":"SA","qt":"bonus","n":10,"q":"Name the process that the Feynman diagram shown describes.","a":{"t":"AN ELECTRON AND A POSITRON ANNIHILATE, PRODUCING A PHOTON THAT BECOMES A QUARK-ANTIQUARK PAIR, AFTER WHICH THE ANTIQUARK RADIATES A GLUON"},"im":[{"f":"icsbt-3/87678.webp","w":557,"h":312}],"x":"The answer is an explanation, not a short answer"}
+]}
+]

@@ -1,0 +1,16 @@
+[
+{"rl": "Clements RR 1", "r": 1, "u": "https://drive.google.com/drive/folders/1dnii3a8XzUXNGRi03W-uiIsr9IxfoelF","q":[
+{"i":38606,"s":"chem","f":"MC","qt":"bonus","n":20,"q":"A radioactive isotope of Francium-223 undergoes an alpha decay, a beta minus decay, another alpha decay, and another beta decay. What is the final daughter nucleus produced after this decay chain?","a":{"t":"Bismuth-211","l":"Y"},"c":{"W":"Radon-211","X":"Actinium-219","Y":"Bismuth-211","Z":"Astatine-219"},"x":"alpha beta alpha beta from Fr-223 gives At-215 which is not a choice"}
+]},
+{"rl": "Clements DE 1", "r": 6, "u": "https://drive.google.com/file/d/1flS6xTeJ0ydPftyVpvy6WrfEsq7jsCnx/view","q":[
+{"i":38292,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Which of the following human diseases is caused by flavivirus?","a":{"t":"Yellow fever","l":"Z"},"c":{"W":"West Nile","X":"Severe Acute Respiratory Syndrome","Y":"Mumps","Z":"Yellow fever"},"x":"West Nile virus and yellow fever virus are both flaviviruses, so two choices are correct"},
+{"i":38303,"s":"bio","f":"SA","qt":"tossup","n":7,"q":"What are the two main types of cells involved in CAM photosynthesis?","a":{"t":"MESOPHYLL AND VACUOLAR"},"x":"CAM separates CO2 fixation and the Calvin cycle in time within one cell type, so there is no mesophyll-and-vacuolar cell pair"}
+]},
+{"rl": "Clements DE 2", "r": 7, "u": "https://drive.google.com/file/d/1VBkviqw3cWMPcoiXIY45HDpJqAgG9fkc/view","q":[
+{"i":38366,"s":"phys","f":"MC","qt":"bonus","n":15,"q":"If a high-energy proton collides with a deuteron in a particle accelerator, which of the following sets of particles is most likely to be produced in the reaction?","a":{"t":"Proton, proton, neutron, and positive pion","l":"Y"},"c":{"W":"Proton, neutron, and positive pion","X":"Sigma baryon, neutral pion, and photon","Y":"Proton, proton, neutron, and positive pion","Z":"Lambda baryon, positive kaon, and negative meson"},"x":"no choice conserves charge and baryon number for p + d (charge 2, baryon number 3); Y has charge 3 and W has baryon number 2"}
+]},
+{"rl": "Clements DE 3", "r": 8, "u": "https://drive.google.com/file/d/1FmMblG0uJ_27WZl3ASryZJPT1wEeJAvL/view","q":[
+{"i":38389,"s":"math","f":"MC","qt":"tossup","n":4,"q":"Rix the rabbit is at the origin of the coordinate plane. Every second, he chooses between 3 options: walk 1 unit up, jump 2 units up, or walk 1 unit to the right. How many ways are there for him to reach the point (1, 4)?","a":{"t":"12","l":"X"},"c":{"W":"11","X":"12","Y":"13","Z":"14"},"x":"Counting paths to (1,4) gives 20 (5 vertical compositions with the right step inserted), which is not among the choices."},
+{"i":38412,"s":"phys","f":"MC","qt":"bonus","n":15,"q":"Charges of 2 and -4 coulombs are placed along a number line at points -6 and 8, respectively. How many points along the line have an electric field of 0?","a":{"t":"2","l":"W"},"c":{"W":"2","X":"3","Y":"4","Z":"infinitely many"},"x":"with charges of opposite sign the field is zero at only one point (left of the smaller charge), so 2 is wrong and it is not among the choices"}
+]}
+]

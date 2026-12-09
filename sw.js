@@ -15,7 +15,9 @@
      always current. The cached copy is used when the network fails
      (offline), or when it hasn't answered in 5 seconds (a connection that
      is up but not getting through). A page that was never saved opens
-     offline.html instead of the browser's error page.
+     offline.html instead of the browser's error page, except a set or
+     packet page (sets/<slug>/...), which opens the saved set or packet
+     page at the same address, showing that set or packet.
    - The whole site is saved for offline use: every page, the scripts,
      stylesheets and libraries they load, and the question bank. That's
      done the first time the site is opened and again after each deploy
@@ -38,7 +40,9 @@ const CACHE = 'sbreader-v1';
 // The pages saved for offline use, relative to the worker's folder, as the
 // site links them (GitHub Pages serves "solo" from solo.html).
 // tests/sw.test.js checks this against the pages in the repository.
-const PAGES = ['./', 'solo', 'multiplayer', 'database', 'set-list', 'set', 'packet', 'frequency-list',
+const PAGES = ['./', 'solo', 'multiplayer', 'database', 'set-list', 'set', 'packet', 'frequency-list/',
+  'frequency-list/biology', 'frequency-list/chemistry', 'frequency-list/earth-and-space', 'frequency-list/energy',
+  'frequency-list/math', 'frequency-list/physics',
   'stars', 'stats', 'graphs', 'tips', 'about', 'account', 'login', 'signup', 'forgot-password',
   'edit-password', 'edit-profile', 'offline'];
 // Waited for before a cached copy stands in for a slow network.
@@ -111,12 +115,15 @@ async function cacheFirst(event, request, url) {
 // A page is kept under its address without the query (database?answer=x
 // and database are the same page), so one copy serves them all.
 function pageKey(url) { return url.origin + url.pathname; }
-// Where else the same page may be kept: solo.html is saved as solo, and
-// index.html as the folder.
+// Where else the same page may be kept: solo.html is saved as solo,
+// index.html as the folder, and a folder asked for without its slash
+// (frequency-list, which GitHub Pages sends on to frequency-list/) as the
+// folder.
 function pageAliases(url) {
   const out = [pageKey(url)];
   if (url.pathname.endsWith('/index.html')) out.push(url.origin + url.pathname.slice(0, -'index.html'.length));
   else if (url.pathname.endsWith('.html')) out.push(url.origin + url.pathname.slice(0, -'.html'.length));
+  else if (!url.pathname.endsWith('/')) out.push(pageKey(url) + '/');
   return out;
 }
 async function cachedPage(cache, url) {
@@ -126,6 +133,18 @@ async function cachedPage(cache, url) {
   }
   // Saved by an older copy of this worker, query and all.
   return cached(cache, url.href, { ignoreSearch: true });
+}
+
+// The set and packet pages (tools/build-pages.js, /sets/<slug>/ and
+// /sets/<slug>/<n>) aren't saved ahead of time, one per packet; offline, one
+// never opened is answered with the saved set.html or packet.html, which
+// reads the set and packet from the address and shows the same questions
+// from the saved bank. (Until December 7, 2026 it went on to set?set=<slug>
+// or packet?set=<slug>&packet=<n>, addresses that are gone.)
+async function savedShell(cache, url) {
+  const m = url.pathname.match(/\/sets\/([^/]+)\/(?:(\d+)(?:\.html)?|index\.html)?$/);
+  if (!m) return null;
+  return cached(cache, new URL(m[2] ? 'packet' : 'set', scopeUrl()).href);
 }
 
 async function networkFirst(event, request, url) {
@@ -153,6 +172,8 @@ async function networkFirst(event, request, url) {
     const hit = await fromCache();
     if (hit) return hit;
     if (page) {
+      const shell = await savedShell(cache, url);
+      if (shell) return shell;
       const offline = await cached(cache, new URL('offline', scopeUrl()).href);
       if (offline) return offline;
     }
@@ -184,6 +205,10 @@ function wantedFile(u) {
 }
 function filesIn(html, base) {
   const out = [];
+  // A page's <base href> (the frequency lists in frequency-list/ link from
+  // the site root) is what its links are read against.
+  const own = html.match(/<base href="([^"]+)"/);
+  if (own) { try { base = new URL(own[1], base).href; } catch (err) { /* keep the page's address */ } }
   for (const m of html.matchAll(/\b(?:src|href)="([^"]+)"/g)) {
     let u;
     try { u = new URL(m[1].replace(/&amp;/g, '&'), base); } catch (err) { continue; }

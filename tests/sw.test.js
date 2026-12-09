@@ -140,13 +140,15 @@ function offlineWorker(site = {}) {
     listeners.message({ data: { type: 'sb-save-offline', fresh }, waitUntil: (p) => waited.push(p) });
     await Promise.all(waited);
   };
-  return { cache, net, get, save };
+  return { cache, net, get, save, listeners };
 }
 
 test('the worker saves every page listed in PAGES, and PAGES lists every page', () => {
   const listed = JSON.parse(SOURCE.match(/const PAGES = (\[[^\]]*\]);/)[1].replace(/'/g, '"'));
   const pages = fs.readdirSync(ROOT).filter((f) => f.endsWith('.html') && f !== '404.html' && !/^google[0-9a-f]+\.html$/.test(f))
-    .map((f) => (f === 'index.html' ? './' : f.replace(/\.html$/, ''))).sort();
+    .map((f) => (f === 'index.html' ? './' : f.replace(/\.html$/, '')))
+    .concat(fs.readdirSync(path.join(ROOT, 'frequency-list')).map((f) => 'frequency-list/' + (f === 'index.html' ? '' : f.replace(/\.html$/, ''))))
+    .sort();
   assert.deepStrictEqual([...listed].sort(), pages);
 });
 
@@ -161,6 +163,19 @@ test('offline, a saved page opens under any query and as .html; an unsaved one o
   assert.strictEqual((await w.get(ORIGIN + '/sets/aves-2025/3', 'navigate')).body, 'offline page');
   // Not a page: no stand-in, the request fails as it would without a worker.
   assert.ok((await w.get(ORIGIN + '/data/img/x.png')).error);
+});
+
+// The set and packet pages (sets/<slug>/, sets/<slug>/<n>) aren't saved
+// ahead of time: offline, one never opened is the saved set or packet page,
+// at its own address, instead of "You're offline".
+test('offline, a set or packet page never opened is the saved set or packet page', async () => {
+  const w = offlineWorker({ [ORIGIN + '/set']: 'set page', [ORIGIN + '/packet']: 'packet page', [ORIGIN + '/sets/lost-3-hs/']: 'static set', [ORIGIN + '/offline']: 'offline page' });
+  for (const p of ['/set', '/packet', '/sets/lost-3-hs/', '/offline']) await w.get(ORIGIN + p, 'navigate');
+  w.net.offline = true;
+  assert.strictEqual((await w.get(ORIGIN + '/sets/lost-3-hs/', 'navigate')).body, 'static set', 'one already opened is its own saved copy');
+  assert.strictEqual((await w.get(ORIGIN + '/sets/aves-2025/', 'navigate')).body, 'set page');
+  assert.strictEqual((await w.get(ORIGIN + '/sets/aves-2025/3', 'navigate')).body, 'packet page');
+  assert.strictEqual((await w.get(ORIGIN + '/sets/aves-2025/3.html', 'navigate')).body, 'packet page');
 });
 
 test('a connection that never answers gets the saved copy', async () => {
@@ -185,7 +200,8 @@ test('one visit saves every page, the files they load and the bank; a deploy rep
   const deploy = (version, jsStamp, bankStamp) => {
     const site = { [ORIGIN + '/version.json']: JSON.stringify({ version }) };
     const page = `<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" /><script src="js/site.js?v=${jsStamp}"></script><link href="favicon.ico" /><link rel="preload" href="data/meta.json" /><a href="solo">Play</a>`;
-    for (const p of listed) site[new URL(p, ORIGIN + '/').href] = page;
+    // (Pages in a folder, frequency-list/, link from the root through <base href="/">.)
+    for (const p of listed) site[new URL(p, ORIGIN + '/').href] = p.includes('/') ? '<base href="/" />' + page : page;
     site[ORIGIN + '/js/site.js?v=' + jsStamp] = "const lib = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.115.0/dist/umd/supabase.js';";
     site['https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css'] = 'css';
     site['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.115.0/dist/umd/supabase.js'] = 'lib';

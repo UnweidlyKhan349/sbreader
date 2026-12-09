@@ -1,0 +1,162 @@
+[
+{"rl": "Set 2 · Round 1", "r": 1, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-2/round1.pdf","q":[
+{"i":56829,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"Which of the following species would be expected to have the most covalent character?","a":{"t":"Beryllium fluoride","l":"W"},"c":{"W":"Beryllium fluoride","X":"Magnesium chloride","Y":"Aluminum oxide","Z":"Silver bromide"},"pg":1,"x":"AgBr has the smallest electronegativity difference and a polarizable ion pair, so most covalent, not BeF2"},
+{"i":56862,"s":"chem","f":"MC","qt":"tossup","n":19,"q":"A student is titrating an unknown acid with 0.100 molar sodium hydroxide. At the end of the experiment, the student calculates the concentration of the acid to be 1.1% higher than the actual value. Which of the following sources of possible experimental error most likely contributed to this final error?","a":{"t":"Leaving some water in the receiving Erlenmeyer flask before adding the acid","l":"Z"},"c":{"W":"Not zeroing the balance","X":"Adding 2 drops of indicator instead of the procedure-stated 3 drops","Y":"Not reading from the bottom of the meniscus when reading the burette","Z":"Leaving some water in the receiving Erlenmeyer flask before adding the acid"},"pg":10,"x":"adding water to the receiving flask does not change moles of acid, so it cannot raise the result; no choice is clearly right"}
+]},
+{"rl": "Set 5 · Round 1", "r": 1, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-5/Round1.pdf","q":[
+{"i":59264,"s":"energy","f":"SA","qt":"bonus","n":14,"q":"By name or number, order the following four fuels from least to greatest amount of carbon dioxide produced annually from stationary combustion in the United States: 1) wood, 2) coal, 3) natural gas, 4) kerosene.","a":{"t":"NATURAL GAS, KEROSENE, WOOD, COAL","ac":["3, 4, 1, 2"]},"pg":7,"x":"Natural gas stationary combustion emits far more CO2 per year in the US than wood or kerosene"}
+]},
+{"rl": "Set 7 · Round 1", "r": 1, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-1.pdf","q":[
+{"i":60754,"s":"bio","f":"MC","qt":"tossup","n":19,"q":"Which of the following is NOT a characteristic of diatoms?","a":{"t":"They have a saccharide cell covering","l":"W"},"c":{"W":"They have a saccharide cell covering","X":"They contain carotenoids, as well as chlorophyll a and b","Y":"They have a frustule made up of silica","Z":"Some species produce toxins"},"pg":10,"x":"Diatoms have chlorophyll a and c (not a and b), so choice X is also not a characteristic and two choices fit"}
+]},
+{"rl": "Set 13 · Round 2", "r": 2, "u": "https://isobowl.com/premier/tournaments/nsb-high-school-sample-set-3-2026-04-29-2?round=2","q":[
+{"i":85601,"s":"ess","f":"SA","qt":"bonus","n":11,"q":"Neutron stars are generally created as remnants of what type of supernovae?","a":{"t":"TYPE TWO","ac":["TWO","ONE B","ONE C","II","Ib","Ic","Type 1b","Type 1c"]},"x":"Also asked in this set, where it is played (question 65519)"}
+]},
+{"rl": "Set 5 · Round 2", "r": 2, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-5/Round2.pdf","q":[
+{"i":59332,"s":"math","f":"MC","qt":"bonus","n":23,"q":"Which of the following 2 by 2 matrices is equivalent to a clockwise rotation of 90 degrees? 0 −1","a":{"t":"−1 0 0 −1","l":"X"},"c":{"W":"1 0 0 1","X":"−1 0 0 −1","Y":"−1 0 0 1","Z":"1 0 0 1"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Set 8 · Round 2", "r": 2, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-8/Round-2-A.pdf","q":[
+{"i":61619,"s":"energy","f":"SA","qt":"bonus","n":12,"q":"Order the following four sources of energy from least to greatest in terms of the percentage share of total electricity generation in the United States: 1) coal; 2) nuclear; 3) petroleum; 4) hydropower.","a":{"t":"3, 4, 2, 1","ac":["PETROLEUM, HYDROPOWER, NUCLEAR, COAL"]},"pg":6,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 1 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-1/round3.pdf","q":[
+{"i":56128,"s":"chem","f":"SA","qt":"bonus","n":23,"q":"The Lewis dot structure for the N2^+ ion would show how many dots?","a":{"t":"3"},"pg":12,"x":"N2+ has 5+5-1 = 9 valence electrons, so 9 dots, not 3"}
+]},
+{"rl": "Set 4 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-4/Round3.pdf","q":[
+{"i":58535,"s":"energy","f":"MC","qt":"bonus","n":17,"q":"A clothes dryer can be a high consumer of household electricity. Which of the following options is NOT a way in which to reduce energy consumption when using your clothes dryer?","a":{"t":"Purchase a dryer model that has an ENERGY STAR label","l":"W"},"c":{"W":"Purchase a dryer model that has an ENERGY STAR label","X":"Use the moisture sensor option, if you have one","Y":"Clean the lint filter to improve the efficiency of the dryer","Z":"Scrub the lint filter if you use dryer sheets"},"pg":9,"x":"ENERGY STAR clothes dryers now exist, so all four options are valid ways to cut dryer energy use"}
+]},
+{"rl": "Set 5 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-5/Round3.pdf","q":[
+{"i":59373,"s":"energy","f":"SA","qt":"tossup","n":19,"q":"Tidal energy is difficult to practically harness because the difference between high tide and low tide needs to be at least 16 feet. What country is the largest producer of electricity from tidal energy?","a":{"t":"FRANCE"},"pg":10,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Set 7 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-3.pdf","q":[
+{"i":60862,"s":"energy","f":"MC","qt":"bonus","n":24,"q":"A DOE geothermal research project has established the effectiveness of enhanced geothermal systems (EGS) for utilizing geothermal energy for the generation of electricity. Using this approach, which of the following percentages of total U.S. current generating capacity could be generated with EGS?","a":{"t":"50%","l":"Z"},"c":{"W":"5%","X":"15%","Y":"25%","Z":"50%"},"pg":12,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Set 15 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-15/2020-HS-Rd5.pdf","q":[
+{"i":66463,"s":"bio","f":"MC","qt":"bonus","n":23,"q":"The grouping of modern humans and chimpanzees forms which of the following types of groups?","a":{"t":"Polyphyletic","l":"W"},"c":{"W":"Polyphyletic","X":"Monophyletic","Y":"Paraphyletic","Z":"Cladistic"},"pg":12,"x":"Humans and chimpanzees with their common ancestor form a monophyletic group"}
+]},
+{"rl": "Set 3 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-3/Round-5C.pdf","q":[
+{"i":57796,"s":"ess","f":"MC","qt":"tossup","n":21,"q":"A star is found to have a surface temperature of 20,000 kelvin. Which of the following spectral types is it most likely to be:","a":{"t":"O","l":"Z"},"c":{"W":"A","X":"F","Y":"G","Z":"O"},"pg":11,"x":"20,000 K is class B, which is not offered (O stars are over 30,000 K and A stars under 10,000 K)"}
+]},
+{"rl": "Set 10 · Round 6", "r": 6, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-10/6A_HS_Reg_2016.pdf","q":[
+{"i":63358,"s":"energy","f":"MC","qt":"tossup","n":12,"q":"Which of the following percentages is closest to the percent of U.S. electricity generated from fossil fuels in 2014?","a":{"t":"70","l":"Y"},"c":{"W":"30","X":"50","Y":"70","Z":"90"},"pg":6,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 5 · Round 6", "r": 6, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-5/Round6.pdf","q":[
+{"i":59503,"s":"energy","f":"MC","qt":"tossup","n":9,"q":"Which of the following BEST represents the percentage of global oil reserves located in North America?","a":{"t":"5","l":"W"},"c":{"W":"5","X":"10","Y":"15","Z":"20"},"pg":5,"x":"Dated: the answer has changed or may change"},
+{"i":59519,"s":"energy","f":"SA","qt":"tossup","n":18,"q":"Which country supplies the U.S. with 95% of its needed rare earth elements, key components in electronics, solar panels, and hybrid cars?","a":{"t":"CHINA"},"pg":9,"x":"Not science (place-name geography or minor history)"}
+]},
+{"rl": "Set 7 · Round 6", "r": 6, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-6.pdf","q":[
+{"i":60970,"s":"energy","f":"MC","qt":"tossup","n":4,"q":"What percentage of the world’s geothermally produced electricity is produced in the United States?","a":{"t":"30%","l":"Z"},"c":{"W":"11%","X":"17%","Y":"24%","Z":"30%"},"pg":2,"x":"Not science (trivia)"}
+]},
+{"rl": "Set 3 · Round 7", "r": 7, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-3/Round-7C.pdf","q":[
+{"i":57879,"s":"bio","f":"MC","qt":"tossup","n":13,"q":"In a recent breakthrough announcement by the CDC, which of the following diseases has been shown to have both a genetic and physiological component:","a":{"t":"chronic fatigue syndrome","l":"X"},"c":{"W":"malaria","X":"chronic fatigue syndrome","Y":"Tay Sach’s disease","Z":"sleeping sickness"},"pg":7,"x":"Claim about a recent CDC breakthrough is undated, outdated and not a verified fact"}
+]},
+{"rl": "Set 4 · Round 7", "r": 7, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-4/Round7.pdf","q":[
+{"i":58735,"s":"energy","f":"MC","qt":"bonus","n":19,"q":"The Organization of the Petroleum Exporting Countries (OPEC) produces about what percentage of the world’s crude oil?","a":{"t":"40%","l":"X"},"c":{"W":"20%","X":"40%","Y":"60%","Z":"80%"},"pg":10,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 7 · Round 7", "r": 7, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-7.pdf","q":[
+{"i":61017,"s":"energy","f":"MC","qt":"bonus","n":2,"q":"Rare earth magnets are often used in the production of electrical energy. What percentage of world production of the rare earth materials used to produce these magnets was mined in the United States in 2011?","a":{"t":"0%","l":"W"},"c":{"W":"0%","X":"5%","Y":"7%","Z":"12%"},"pg":1,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 14 · Round 8", "r": 8, "u": "https://isobowl.com/premier/tournaments/nsb-high-school-sample-set-3-2026-04-29-3?round=8","q":[
+{"i":85811,"s":"bio","f":"SA","qt":"tossup","n":11,"q":"How many different human codons code for methionine?","a":{"t":"ONE"},"x":"Also asked in this set, where it is played (question 65794)"}
+]},
+{"rl": "Set 16 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-16/Set-8-HS-2021.pdf","q":[
+{"i":67286,"s":"bio","f":"SA","qt":"bonus","n":10,"q":"Identify all of the following three plant hormones that would generally result in stem elongation when applied to a plant: 1) Ethylene; 2) Auxins; 3) Gibberellins.","a":{"t":"ALL (yes, ethylene really is a correct answer)"},"pg":10,"x":"Moderator note left in key; the answer is just ALL"}
+]},
+{"rl": "Set 17 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-17/2022-HS-8.pdf","q":[
+{"i":67628,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Which of the following groups of viruses needs to be in the nucleus of a eukaryotic host to replicate, as opposed to the cytoplasm?","a":{"t":"Herpesvirus","l":"Z"},"c":{"W":"Coronavirus","X":"Orthomyxovirus","Y":"Pico-RNA-virus","Z":"Herpesvirus"},"pg":1,"x":"Both influenza (orthomyxovirus) and herpesvirus replicate in the nucleus, so two choices are right"}
+]},
+{"rl": "Set 7 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-8.pdf","q":[
+{"i":61109,"s":"energy","f":"SA","qt":"bonus","n":24,"q":"Rank the following four sources of U.S. primary energy production in 2011 from greatest to least: 1) coal, 2) solar, 3) natural gas, 4) crude oil.","a":{"t":"3, 1, 4, 2","ac":["NATURAL GAS, COAL, CRUDE OIL, SOLAR"]},"pg":12,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 7 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-9.pdf","q":[
+{"i":61118,"s":"energy","f":"MC","qt":"tossup","n":4,"q":"What percentage of the world’s production of rare earth metals is produced by China?","a":{"t":"95%","l":"Z"},"c":{"W":"57%","X":"68%","Y":"83%","Z":"95%"},"pg":2,"x":"Not science (trivia)"},
+{"i":61125,"s":"ess","f":"MC","qt":"bonus","n":7,"q":"During La Niña events, which of the following is most likely?","a":{"t":"Drought in the southwestern U.S.","l":"Y"},"c":{"W":"Drought in northeast Brazil","X":"Drought in most of Australia","Y":"Drought in the southwestern U.S.","Z":"Wetter than normal in Oregon and Washington"},"pg":4,"x":"La Nina brings drought to the southwestern U.S. and also wetter than normal conditions to Oregon and Washington, so two choices are correct."}
+]},
+{"rl": "Set 1 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-1/round10.pdf","q":[
+{"i":56456,"s":"ess","f":"MC","qt":"tossup","n":14,"q":"Which of the following is NOT true of coronal mass ejections:","a":{"t":"they typically will not damage space-based satellites","l":"Y"},"c":{"W":"they can lead to a loss in radio communications","X":"they can indirectly cause damage to electrical transformers","Y":"they typically will not damage space-based satellites","Z":"the next peak of ejections will likely be during the years 2010 to 2012"},"pg":7,"x":"Two statements are not true (satellites can be damaged) and the \"next peak 2010 to 2012\" claim is out of date"}
+]},
+{"rl": "Set 10 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-10/10A_HS_Reg_2016.pdf","q":[
+{"i":63541,"s":"energy","f":"MC","qt":"bonus","n":11,"q":"According to the Energy Information Administration, which of the following is closest to the net number of barrels of oil per day imported by the United States in 2012?","a":{"t":"10 million","l":"X"},"c":{"W":"1 million","X":"10 million","Y":"100 million","Z":"1 billion"},"pg":6,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 11 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-11/HS_10A.pdf","q":[
+{"i":64330,"s":"chem","f":"MC","qt":"tossup","n":15,"q":"Which of the following statements is NOT true concerning the hydrogen atom, if only gross structure contributions are accounted for?","a":{"t":"4s orbitals are at a higher energy than 3d orbitals","l":"W"},"c":{"W":"4s orbitals are at a higher energy than 3d orbitals","X":"4d orbitals are at a higher energy than 3d orbitals","Y":"A 2p to 1s transition is more energetic than a 4p to 2s transition","Z":"The Balmer series includes only transitions to n=2"},"pg":8,"x":"All four statements are true for hydrogen (energy depends on n only), so no choice is NOT true"}
+]},
+{"rl": "Set 16 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-16/Set-10-HS-2021.pdf","q":[
+{"i":67343,"s":"chem","f":"MC","qt":"tossup","n":3,"q":"Which of the following pairs would have the most exothermic reaction?","a":{"t":"Rubidium and chlorine","l":"W"},"c":{"W":"Rubidium and chlorine","X":"Potassium and chlorine","Y":"Potassium and bromine","Z":"Rubidium and iodine"},"pg":3,"x":"KCl (-436.5 kJ/mol) is slightly more exothermic than RbCl (-435.4 kJ/mol); other pairs are much less"}
+]},
+{"rl": "Set 10 · Round 11", "r": 11, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-10/11A_HS_Reg_2016.pdf","q":[
+{"i":63582,"s":"energy","f":"MC","qt":"tossup","n":9,"q":"Which of the following percentages is closest to the percent of energy used in Texas in 2014 that was generated by wind?","a":{"t":"10","l":"W"},"c":{"W":"10","X":"20","Y":"30","Z":"40"},"pg":5,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 8 · Round 11", "r": 11, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-8/Round-11-A.pdf","q":[
+{"i":62006,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Which of the following drugs is mismatched to its action on neurotransmission?","a":{"t":"Nicotine: decreases brain dopamine levels","l":"Z"},"c":{"W":"Benzodiazepines: Increases inhibitory neurotransmission","X":"Cocaine: inhibits release of dopamine and norepinephrine","Y":"LSD: Binds to serotonin receptors","Z":"Nicotine: decreases brain dopamine levels"},"pg":1,"x":"Cocaine blocks reuptake, not release, so choices X and Z are both mismatched"},
+{"i":62037,"s":"energy","f":"MC","qt":"tossup","n":17,"q":"According to the U.S. Energy Information Administration, energy consumption per capita in the U.S. is expected to change at what annual percentage from now until 2035?","a":{"t":"-0.5","l":"X"},"c":{"W":"-0.12","X":"-0.5","Y":"+0.5","Z":"+0.12"},"pg":9,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 9 · Round 11", "r": 11, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-9/RegionalHS_11A.pdf","q":[
+{"i":62801,"s":"phys","f":"MC","qt":"bonus","n":9,"q":"Which of the following is not true of the Advanced Light Source at Lawrence Berkeley National Lab?","a":{"t":"It uses accelerated protons to produce light","l":"W"},"c":{"W":"It uses accelerated protons to produce light","X":"It primarily produces x-rays","Y":"It is a cyclotron","Z":"Photons from it can be used to solve protein crystal structures"},"pg":5,"x":"Two choices are untrue: the ALS is an electron synchrotron light source, so it is neither proton-based nor a cyclotron"}
+]},
+{"rl": "Set 7 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-12.pdf","q":[
+{"i":61265,"s":"bio","f":"SA","qt":"bonus","n":4,"q":"Name four of the five structural characteristics shared by all Chordata at some point in their life cycle?","a":{"t":"DORSAL HOLLOW NERVE CORD","ac":["NOTOCHORD","GILL-SLITS","POST-ANAL TAIL","ENDOSTYLE","DORSAL NERVE CORD","TAIL"]},"pg":2,"x":"Question asks for four characteristics but the key gives only one"}
+]},
+{"rl": "Set 8 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-8/Round-12-A.pdf","q":[
+{"i":62094,"s":"ess","f":"MC","qt":"tossup","n":23,"q":"Which of the following minerals are present in pelitic rocks, resulting from the metamorphism of aluminous sedimentary rocks such as shales and mudrocks?","a":{"t":"Sphalerite","l":"W"},"c":{"W":"Sphalerite","X":"Calcite","Y":"Quartz","Z":"Garnet"},"pg":12,"x":"Quartz and garnet are both common in pelitic rocks and sphalerite is not, so the key is wrong and two choices fit"}
+]},
+{"rl": "Set 1 · Round 13", "r": 13, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-1/round13.pdf","q":[
+{"i":56608,"s":"bio","f":"MC","qt":"bonus","n":15,"q":"Which of the following is NOT true of the most common form of DNA:","a":{"t":"each strand has a 3-prime phosphate and a 5-prime hydroxyl at opposite ends","l":"Z"},"c":{"W":"it is a right-handed helix","X":"it has 3.4 nanometers between each successive nucleotide base of the same strand","Y":"the strands are considered anti-parallel","Z":"each strand has a 3-prime phosphate and a 5-prime hydroxyl at opposite ends"},"pg":8,"x":"Both X (3.4 nm is the helical pitch; base spacing is 0.34 nm) and Z (3-prime hydroxyl and 5-prime phosphate is correct) are false"}
+]},
+{"rl": "Set 10 · Round 13", "r": 13, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-10/13A_HS_Reg_2016.pdf","q":[
+{"i":63682,"s":"energy","f":"MC","qt":"tossup","n":13,"q":"According to the US Energy Information Administration, which of the following is closest to the percentage of worldwide electricity produced using renewable sources in 2011?","a":{"t":"20","l":"X"},"c":{"W":"5","X":"20","Y":"30","Z":"50"},"pg":7,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 12 · Round 13", "r": 13, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-12/2018-HSRound-13.pdf","q":[
+{"i":65235,"s":"chem","f":"MC","qt":"bonus","n":7,"q":"Scientists at Pacific Northwest National Lab tested theoretical predictions of the rate of crystallization of metastable liquid water at temperatures well below 0 °C. Which of the following is true of the crystallization of supercooled water in this regime?","a":{"t":"Water gains entropy, but loses enthalpy and Gibbs free energy","l":"Y"},"c":{"W":"Water gains enthalpy and entropy, but loses Gibbs free energy","X":"Water gains enthalpy, but loses entropy and Gibbs free energy","Y":"Water gains entropy, but loses enthalpy and Gibbs free energy","Z":"Water gains entropy, loses enthalpy, and its Gibbs free energy stays constant"},"pg":4,"x":"Crystallization lowers entropy, so no choice (all say entropy gained or enthalpy gained) is correct"}
+]},
+{"rl": "Set 6 · Round 13", "r": 13, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-6/Sample6_ROUND13.pdf","q":[
+{"i":60588,"s":"ess","f":"SA","qt":"bonus","n":10,"q":"With regard to Earth’s axis, what are the two principal reasons that the Sun’s position in the sky traces an analemma from a fixed position at the same time each day?","a":{"t":"EARTH IS TILTED AND EARTH HAS A ELLIPTICAL ORBIT"},"pg":5,"x":"The answer is an explanation, not a short answer"},
+{"i":60599,"s":"phys","f":"MC","qt":"tossup","n":16,"q":"Work W is done to extend a spring beyond its natural length by a small distance x. Assuming a spring constant of 1, which of the following is the magnitude of the maximum force done by the person stretching the spring?","a":{"t":"2W/x","l":"Y"},"c":{"W":"x","X":"x/2W","Y":"2W/x","Z":"2W/x^2"},"pg":8,"x":"with k = 1, W = x^2/2, so both x and 2W/x equal the maximum force"}
+]},
+{"rl": "Set 7 · Round 13", "r": 13, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-13.pdf","q":[
+{"i":61337,"s":"ess","f":"MC","qt":"tossup","n":16,"q":"For the mass-radius relation of white dwarfs, M is proportional to R to what power?","a":{"t":"-1/3","l":"W"},"c":{"W":"-1/3","X":"1/3","Y":"1","Z":"3"},"pg":8,"x":"White dwarf radius goes as M^(-1/3), so M is proportional to R^(-3); -3 is not among the choices and the keyed -1/3 is the exponent for R."}
+]},
+{"rl": "Set 10 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-10/14A_HS_Reg_2016.pdf","q":[
+{"i":63727,"s":"energy","f":"MC","qt":"bonus","n":12,"q":"Which of the following countries currently has a full ban on incandescent light bulbs?","a":{"t":"Argentina","l":"Y"},"c":{"W":"United States","X":"Australia","Y":"Argentina","Z":"Italy"},"pg":6,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Set 11 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-11/HS_14A.pdf","q":[
+{"i":64498,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"Why is solar power underutilized in American households?","a":{"t":"It increases the price of a home by about 5-10%","l":"W"},"c":{"W":"It increases the price of a home by about 5-10%","X":"North America is mostly cloudy","Y":"Solar technology is currently not very effective","Z":"Solar cells are not effective in cold climates"},"pg":4,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":64522,"s":"chem","f":"SA","qt":"tossup","n":19,"q":"Acetylene has a pKa of 25, while hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts, one in how many molecules of acetylene would be deprotonated?","a":{"t":"9","ac":["10^9"]},"pg":10,"x":"Equimolar mixing with K=1e-9 gives x/c about 3e-5, one in 10^4.5, not 10^9"}
+]},
+{"rl": "Set 2 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-2/round14.pdf","q":[
+{"i":57473,"s":"chem","f":"SA","qt":"bonus","n":7,"q":"According to electronic transition rules, to what sublevels can an electron move from the 3s sublevel in a single step transition?","a":{"t":"4P, 4D, 4F, 2P","rj":["4S AND 2S"]},"pg":4,"x":"the key lists 4d and 4f, but a single-step transition from s must change l by 1, so only p sublevels qualify"}
+]},
+{"rl": "Set 4 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-4/Round14.pdf","q":[
+{"i":59045,"s":"ess","f":"SA","qt":"bonus","n":3,"q":"If where you live, the sun rises at 75° northeast on the horizon, in May, and the solar altitude is less than 90° at the equinox, in which hemisphere do you live?","a":{"t":"NORTHERN HEMISPHERE"},"pg":2,"x":"In May the Sun rises north of east in both hemispheres, and noon altitude below 90 degrees only rules out the equator, so no single hemisphere follows."}
+]},
+{"rl": "Set 11 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-11/HS_15A.pdf","q":[
+{"i":64573,"s":"phys","f":"SA","qt":"tossup","n":22,"q":"Identify all of the following three particles that, according to the standard model, can be affected by gravity: 1) Electron; 2) Pion; 3) Gluon.","a":{"t":"1 AND 2"},"pg":11,"x":"Gluons carry energy so gravity acts on them as on photons"}
+]},
+{"rl": "Set 13-14 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-13/2019-NSB-HSR-Round-15A.pdf","q":[
+{"i":66141,"s":"bio","f":"SA","qt":"bonus","n":23,"q":"Identify all of the following three classes of chordates that possess vertebrae: 1) Myxini; 2) Reptilia; 3) Cephalochordata.","a":{"t":"1, 2"},"pg":12,"x":"Hagfish (Myxini) lack vertebrae; lancelets are not vertebrates either"}
+]},
+{"rl": "Set 2 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-2/round15.pdf","q":[
+{"i":57539,"s":"phys","f":"SA","qt":"tossup","n":17,"q":"Besides length, what is the primary characteristic that determines line losses in electricity transmission?","a":{"t":"FREQUENCY"},"pg":9,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":57551,"s":"chem","f":"MC","qt":"tossup","n":23,"q":"Members of which of the following series, such as plutonium, are generally used in the nuclear energy field?","a":{"t":"K","l":"Z"},"c":{"W":"C","X":"F","Y":"J","Z":"K"},"pg":12,"x":"the answer depends on a series/table labelled C, F, J, K that is not shown"}
+]},
+{"rl": "Set 3 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-3/Round-15C.pdf","q":[
+{"i":58294,"s":"ess","f":"SA","qt":"tossup","n":21,"q":"In what region of the electromagnetic spectrum is a supernova most commonly detected?","a":{"t":"ULTRAVIOLET","ac":["UV"]},"pg":11,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Set 4 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-4/Round15.pdf","q":[
+{"i":59114,"s":"ess","f":"SA","qt":"tossup","n":13,"q":"Besides Earth, what is the only other planet in our solar system known to have water ice on its surface?","a":{"t":"MARS"},"pg":7,"x":"Mercury also has water ice on its surface in permanently shadowed polar craters, so Mars is not the only other planet."}
+]},
+{"rl": "Set 11 · Round 16", "r": 16, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-11/HS_16A.pdf","q":[
+{"i":64587,"s":"chem","f":"MC","qt":"tossup","n":6,"q":"Which of the following is not true about early transition metals in comparison to late transition metals?","a":{"t":"Easier to oxidize","l":"W"},"c":{"W":"Easier to oxidize","X":"More electropositive","Y":"Higher oxidation states","Z":"Larger radii"},"pg":3,"x":"All four statements are true of early versus late transition metals, so none is NOT true"}
+]},
+{"rl": "Set 12 · Round 16", "r": 16, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-12/2018-HSRound-16.pdf","q":[
+{"i":65390,"s":"phys","f":"MC","qt":"tossup","n":16,"q":"Researchers at SLAC developed a microscopic rake that enables better mixing of deposited materials on surfaces, resulting in more efficient solar cells. Which of the following solar cells benefit from this invention?","a":{"t":"Polymer cell","l":"W"},"c":{"W":"Polymer cell","X":"Thin-film cell","Y":"Wafer cell","Z":"Organic cell"},"pg":8,"x":"Polymer cells and organic cells are the same class, so W and Z are both correct"}
+]},
+{"rl": "Set 13-14 · Round 16", "r": 16, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-13/2019-NSB-HSR-Round-16A.pdf","q":[
+{"i":66161,"s":"chem","f":"SA","qt":"bonus","n":10,"q":"N2O is in equilibrium with N2O4 in a transparent cylinder fitted with a piston. Identify all of the following three changes that would increase the number of N2O molecules in the cylinder: 1) Depressing the piston; 2) Increasing the temperature; 3) Adding nitrogen gas.","a":{"t":"2"},"pg":5,"x":"NO2 written N2O, and adding nitrogen to the piston cylinder also shifts the equilibrium"}
+]},
+{"rl": "Set 1 · Round 17", "r": 17, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-1/round17.pdf","q":[
+{"i":56818,"s":"ess","f":"SA","qt":"bonus","n":21,"q":"If a supernova with an apparent magnitude of –2.0 was observed for the first time in the year 2,000 at 35.00 kiloparsecs from Earth, how many years before observation, rounded to the nearest whole number, did the supernova most likely occur?","a":{"t":"114"},"pg":11,"x":"35,000 pc x 3.2616 ly/pc = about 114,155 light years, so 114,155 years"}
+]},
+{"rl": "Set 7 · Round 17", "r": 17, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-17.pdf","q":[
+{"i":61508,"s":"chem","f":"MC","qt":"bonus","n":3,"q":"In which of the following scattering angles is Rayleigh scattering from unpolarized light the most intense?","a":{"t":"90°","l":"Y"},"c":{"W":"0°","X":"45°","Y":"90°","Z":"180°"},"pg":2,"x":"Unpolarized Rayleigh scattering goes as 1+cos^2(theta), so it is strongest at both 0 and 180 degrees and weakest at 90, leaving two correct choices and not the keyed one"}
+]}
+]

@@ -7,7 +7,9 @@ const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
 // (Not Google's verification file, which isn't a page people browse.)
-const pages = fs.readdirSync(ROOT).filter((f) => f.endsWith('.html') && !/^google[0-9a-f]+\.html$/.test(f));
+const pages = fs.readdirSync(ROOT).filter((f) => f.endsWith('.html') && !/^google[0-9a-f]+\.html$/.test(f))
+  // The frequency lists live in a folder of their own (frequency-list/biology, …).
+  .concat(fs.readdirSync(path.join(ROOT, 'frequency-list')).filter((f) => f.endsWith('.html')).map((f) => 'frequency-list/' + f));
 const head = (f) => { const s = fs.readFileSync(path.join(ROOT, f), 'utf8'); return s.slice(0, s.indexOf('</head>')); };
 
 const EVERY_PAGE = {
@@ -41,7 +43,7 @@ test('every indexable page has a description, a canonical address and link-previ
   // set.html and packet.html are templates: their canonical is the static page (js/set-pages.js).
   for (const f of pages.filter((p) => !/name="robots" content="noindex"/.test(head(p)) && p !== 'set.html' && p !== 'packet.html')) {
     const h = head(f);
-    const address = 'https://sbreader.org/' + (f === 'index.html' ? '' : f.replace(/\.html$/, ''));
+    const address = 'https://sbreader.org/' + f.replace(/(^|\/)index\.html$/, '$1').replace(/\.html$/, '');
     if (!/<meta name="description" content="[^"]{50,}" \/>/.test(h)) missing.push(`${f}: description`);
     if (!h.includes(`<link rel="canonical" href="${address}" />`)) missing.push(`${f}: canonical ${address}`);
     if (!h.includes(`<meta property="og:url" content="${address}" />`)) missing.push(`${f}: og:url`);
@@ -54,7 +56,7 @@ test('every indexable page has a description, a canonical address and link-previ
 test('every page in the sitemap exists and is indexable', () => {
   const sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
   for (const [, url] of sitemap.matchAll(/<loc>https:\/\/sbreader\.org\/([^<]*)<\/loc>/g)) {
-    const f = (url || 'index') + '.html';
+    const f = url === '' || url.endsWith('/') ? url + 'index.html' : url + '.html';
     assert.ok(pages.includes(f), `${f} is in the sitemap but isn't a page`);
     assert.doesNotMatch(head(f), /noindex/, `${f} is in the sitemap but noindex`);
   }

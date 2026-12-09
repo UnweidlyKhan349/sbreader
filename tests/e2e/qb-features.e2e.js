@@ -95,6 +95,67 @@ test('Database: a year slider, before the rounds, narrows the results', async ()
   await ctx.close();
 });
 
+test('Database: the search is in the address, which brings it back; Back goes to the search before', async () => {
+  const ctx = await newContext(browser);
+  const page = await openPage(ctx, server.url + 'database');
+  const loaded = (p) => p.waitForFunction(() => /seconds\)/.test(document.getElementById('resultCount').textContent), null, { timeout: 60000 });
+  await loaded(page);
+  assert.strictEqual(new URL(page.url()).search, '', 'a fresh page has nothing in its address');
+  await page.fill('#searchBox', 'acid');
+  await page.keyboard.press('Enter');
+  await page.locator('#subjectChips [data-subject="chem"]').click();
+  await page.locator('#searchTypeQuestion').check();
+  await page.locator('#exactWords').check();
+  await page.evaluate(() => { const el = document.getElementById('yearMin'); el.value = 2010; el.dispatchEvent(new Event('input', { bubbles: true })); });
+  await page.waitForTimeout(400);
+  const onePage = await page.locator('#results .card, #results > *').count();
+  assert.ok(await results(page) > onePage, 'more than one page of results');
+  await page.locator('#pagination .page-link', { hasText: /^2$/ }).click();
+  await page.waitForTimeout(300);
+  const url = new URL(page.url());
+  assert.strictEqual(url.search, '?query=acid&searchType=question&exactWords=true&subject=chem&minYear=2010&page=2');
+  const firstCard = await page.locator('#results > *').first().innerText();
+  const count = await results(page);
+
+  // The same address, opened afresh, is the same search.
+  const again = await openPage(ctx, url.href);
+  await loaded(again);
+  assert.strictEqual(await again.inputValue('#searchBox'), 'acid');
+  assert.strictEqual(await again.locator('#searchTypeQuestion').isChecked(), true);
+  assert.strictEqual(await again.locator('#exactWords').isChecked(), true);
+  assert.strictEqual(await again.locator('#ignoreWordOrder').isChecked(), true);
+  assert.strictEqual(await again.locator('#subjectChips [data-subject="chem"]').getAttribute('aria-pressed'), 'true');
+  assert.match(await again.locator('#yearRangeLabel').innerText(), /^Years 2010-\d{4}$/);
+  assert.strictEqual(await results(again), count);
+  assert.strictEqual(await again.locator('#pagination .active .page-link').innerText(), '2');
+  assert.strictEqual(await again.locator('#results > *').first().innerText(), firstCard);
+  assert.strictEqual(again.url(), url.href, 'the address stays as it was');
+
+  // Back: page 1 of the same search, then the search before it.
+  await page.goBack();
+  await page.waitForTimeout(300);
+  assert.strictEqual(new URL(page.url()).searchParams.get('page'), null);
+  assert.strictEqual(await page.locator('#pagination .active .page-link').innerText(), '1');
+  assert.strictEqual(await page.locator('#subjectChips [data-subject="chem"]').getAttribute('aria-pressed'), 'true');
+  await page.goBack();
+  await page.waitForTimeout(300);
+  assert.strictEqual(page.url(), server.url + 'database');
+  assert.strictEqual(await page.inputValue('#searchBox'), '');
+  assert.strictEqual(await page.locator('#subjectChips [data-subject="chem"]').getAttribute('aria-pressed'), 'false');
+  await page.goForward();
+  await page.waitForTimeout(300);
+  assert.strictEqual(await page.inputValue('#searchBox'), 'acid');
+
+  // The frequency lists' links still open that answer's questions.
+  const freq = await openPage(ctx, server.url + 'database?answer=mitochondria&subject=bio');
+  await loaded(freq);
+  assert.strictEqual(await freq.inputValue('#searchBox'), 'mitochondria');
+  assert.ok(await results(freq) > 0);
+  assert.strictEqual(new URL(freq.url()).search, '?answer=mitochondria&subject=bio');
+  assert.deepStrictEqual([...page.errors, ...again.errors, ...freq.errors], []);
+  await ctx.close();
+});
+
 test('Login: the eye shows the password and turns into a crossed-out eye, which hides it again', async () => {
   const ctx = await newContext(browser);
   const page = await openPage(ctx, server.url + 'login');
@@ -210,10 +271,10 @@ test('Play and Multiplayer have no year slider (the Database keeps its own)', as
 
 test('Set and packet pages link their sources; packet questions have no tag line; frequency lists are a plain table', async () => {
   const ctx = await newContext(browser);
-  const set = await openPage(ctx, server.url + 'set?set=ncb-fall-2026');
+  const set = await openPage(ctx, server.url + 'sets/ncb-fall-2026/');
   await set.waitForSelector('.set-source', { timeout: 30000 });
   assert.strictEqual(await set.locator('.set-source a').getAttribute('href'), 'https://isobowl.com/premier/tournaments/national-chemistry-bowl');
-  const packet = await openPage(ctx, server.url + 'packet?set=lost-3-hs&packet=1');
+  const packet = await openPage(ctx, server.url + 'sets/lost-3-hs/1');
   await packet.waitForSelector('.packet-question', { timeout: 30000 });
   assert.strictEqual(await packet.locator('.set-source a').innerText(), 'Source packet');
   assert.match(await packet.locator('.set-source a').getAttribute('href'), /^https:\/\/drive\.google\.com\//);
@@ -221,21 +282,27 @@ test('Set and packet pages link their sources; packet questions have no tag line
   assert.doesNotMatch(text, /Download packet|<Physics|Report/);
   const bankFiles = [];
   ctx.on('request', (r) => { if (/\/data\/bank\//.test(r.url())) bankFiles.push(r.url()); });
-  const freq = await openPage(ctx, server.url + 'frequency-list?subject=bio');
+  // The index links each subject's own page.
+  const freq = await openPage(ctx, server.url + 'frequency-list');
+  await freq.waitForSelector('#freqPage .list-group-item a', { timeout: 30000 });
+  assert.strictEqual(await freq.locator('#freqPage a', { hasText: 'Biology' }).getAttribute('href'), 'frequency-list/biology');
+  await freq.locator('#freqPage a', { hasText: 'Biology' }).click();
+  await freq.waitForURL(/\/frequency-list\/biology$/);
   await freq.waitForSelector('#frequency-list tr', { timeout: 30000 });
-  // The lists come from data/frequency.json, not the whole bank.
+  // The list is in the page, built ahead of time: no bank file is downloaded.
   assert.deepStrictEqual(bankFiles, [], 'the frequency list downloads no bank files');
+  assert.strictEqual(await freq.title(), 'SBReader - Frequency List - Biology');
   // Just the top 50: no downloads, round, limit, type or year pickers.
   const page = await freq.locator('#freqPage').innerText();
   assert.doesNotMatch(page, /Download this page|Choose a round|Choose a limit|Choose a question type|Year range/);
   assert.strictEqual(await freq.locator('#freqPage input, #freqPage select').count(), 0);
   assert.strictEqual(await freq.locator('#frequency-list tr').count(), 50);
   assert.match(await freq.locator('#freqTitle').innerText(), /^The 50 most frequent answers in Biology questions:$/);
-  // An old link's filters are ignored.
-  await freq.goto(server.url + 'frequency-list?subject=bio&limit=7&type=bonus', { waitUntil: 'networkidle' });
+  // An old ?subject= link opens the subject's page; its filters are dropped.
+  await freq.goto(server.url + 'frequency-list?subject=bio&limit=7&type=bonus');
+  await freq.waitForURL(/\/frequency-list\/biology$/);
   await freq.waitForSelector('#frequency-list tr', { timeout: 30000 });
   assert.strictEqual(await freq.locator('#frequency-list tr').count(), 50);
-  assert.strictEqual(await freq.evaluate(() => location.search), '?subject=bio');
   assert.deepStrictEqual([...set.errors, ...packet.errors, ...freq.errors], []);
   await ctx.close();
 });

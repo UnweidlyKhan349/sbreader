@@ -1,0 +1,14 @@
+[
+{"rl": "Round 6", "r": 6, "u": "https://lebot.djiang.xyz/packets/MIT-2023/Round%206.pdf","q":[
+{"i":16056,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"Identify all of the following three variables that you would expect to decrease significantly as you go deeper into the ocean off the coast of Antarctica: 1) Temperature 2) Salinity 3) Density","a":{"t":"2 and 3"},"pg":2,"x":"Salinity and density increase with depth near Antarctica, so the key is wrong and no clear correct answer is given"}
+]},
+{"rl": "Round 10", "r": 10, "u": "https://lebot.djiang.xyz/packets/MIT-2023/Round%2010.pdf","q":[
+{"i":15715,"s":"bio","f":"MC","qt":"tossup","n":16,"q":"Which of the following neurotransmitters would be broken down by monoamine oxidase?","a":{"t":"Dopamine","l":"Y"},"c":{"W":"Serotonin","X":"Acetylcholine","Y":"Dopamine","Z":"Glycine"},"pg":13,"x":"both serotonin and dopamine are broken down by monoamine oxidase"}
+]},
+{"rl": "Round 12", "r": 12, "u": "https://drive.google.com/file/d/1JzKIZd2V-LCAmBx7i4CWN_ciXu-SUbmu/view","q":[
+{"i":70456,"s":"phys","f":"SA","qt":"tossup","n":16,"q":"Material A has a magnetic susceptibility of −2 and Material B has a magnetic susceptibility of 3. If bricks of both materials are placed in a magnetic field with constant strength everywhere, what is the ratio of the magnitude of the magnetization inside brick A to the magnitude of the magnetization inside brick B?","a":{"t":"1/4"},"x":"M = chi H gives 2/3 (or 8/3 for constant B); the key 1/4 matches neither reading"}
+]},
+{"rl": "Round 13", "r": 13, "u": "https://lebot.djiang.xyz/packets/MIT-2023/Round%2013.pdf","q":[
+{"i":15854,"s":"chem","f":"SA","qt":"bonus","n":16,"q":"Viraj takes a sample of zinc sulfide and adds fills all tetrahedral holes with manganese atoms. What is the molar ratio of manganese to zinc in his product?","a":{"t":"1/2","ac":["0.5"]},"pg":14,"x":"Mn fills only the vacant half of the tetrahedral holes (ratio 1) or all of them (ratio 2); key 1/2 fits neither"}
+]}
+]

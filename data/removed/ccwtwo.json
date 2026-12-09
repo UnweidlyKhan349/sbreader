@@ -1,0 +1,19 @@
+[
+{"rl": "Blair_C_Packet_1_CCWTWO", "r": 1, "u": "https://lebot.djiang.xyz/packets/CCWTWO/Blair_C_Packet_1_CCWTWO.pdf","q":[
+{"i":2835,"s":"math","f":"MC","qt":"bonus","n":8,"q":"Where do the lines with the equations y = 5x + 2 and 6x + 4y = 3 intersect","a":{"t":"The lines containing two intersecting chords","l":"Z"},"c":{"W":"Two tangents","X":"Two secants that intersect outside the circle","Y":"A tangent and a secant that intersect outside the circle","Z":"The lines containing two intersecting chords"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":2843,"s":"phys","f":"MC","qt":"tossup","n":13,"q":"A ball with mass 5 kg moves at 6 m/s towards a second stationary ball. The perfectly elastic collision sends the first ball back at 2 m/s, while the first ball shoots forward at 20 m/s. What is the mass in kilograms of the second ball?","a":{"t":"2","l":"Y"},"c":{"W":"0.5","X":"1","Y":"2","Z":"4"},"pg":7,"x":"Momentum gives 2 kg but kinetic energy is not conserved, so not an elastic collision"}
+]},
+{"rl": "Scibowl_Blair_B_Set_1", "r": 1, "u": "https://lebot.djiang.xyz/packets/CCWTWO/Scibowl_Blair_B_Set_1.pdf","q":[
+{"i":3006,"s":"energy","f":"MC","qt":"tossup","n":6,"q":"Which of the following is the closest to the percentage of energy produced in the United States that is derived from nuclear energy?","a":{"t":"20%","l":"Z"},"c":{"W":"5%","X":"10%","Y":"15%","Z":"20%"},"pg":3,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Copy of Van Nuys Science Bowl_ CCTWO Questions", "r": null, "u": "https://lebot.djiang.xyz/packets/CCWTWO/Copy%20of%20Van%20Nuys%20Science%20Bowl_%20CCTWO%20Questions.pdf","q":[
+{"i":2981,"s":"chem","f":"MC","qt":"tossup","n":15,"q":"The equilibrium reaction, 2NO2 ⇌ N2O4, is occurring in a sealed container with a piston lid. If the piston is compressed to decrease pressure, which side of the reaction will be favored?","a":{"t":"Left","l":"W"},"c":{"W":"Left","X":"Right","Y":"Neither","Z":"It is impossible to predict"},"pg":7,"x":"Compressing a piston raises pressure, contradicting decrease pressure, so the key is not determinable"}
+]},
+{"rl": "FoothillCCWTWO (first draft)", "r": null, "u": "https://oly.mehvix.com/pdfs/scibowl/Winter%20%2B%20Summer%20Tournament/CCWTWO/First%20Drafts/FoothillCCWTWO.pdf","q":[
+{"i":124957,"qt":"tossup","n":5,"s":"phys","f":"MC","q":"A white dwarf grows from 1 to 1.4 solar masses, causing its radius to increase by a factor of about 1.1. If its original angular velocity is ω, which of the following is closest to its new angular velocity?","c":{"W":"0.9ω","X":"0.8ω","Y":"0.6ω","Z":"0.5ω"},"a":{"t":"0.6ω","l":"Y"},"x":"The premise is false: a white dwarf shrinks as it gains mass, and accreted mass brings angular momentum, so the key rests on wrong physics."},
+{"i":123276,"qt":"tossup","n":12,"s":"math","f":"SA","q":"What function is the inverse of y = 3x + 4?","a":{"t":"y = (x − 4)/3"},"x":"Also asked in NSB Regs, where it is played (question 58139)"}
+]},
+{"rl": "mnms ccwt", "r": null, "u": "https://lebot.djiang.xyz/packets/CCWTWO/mnms%20ccwt.pdf","q":[
+{"i":3081,"s":"phys","f":"MC","qt":"tossup","n":21,"q":"Which of the following particles has at least one strange quark?","a":{"t":"Hyperon","l":"Y"},"c":{"W":"Pion","X":"Axion","Y":"Hyperon","Z":"Lambda"},"pg":11,"x":"Both hyperon and lambda contain a strange quark"}
+]}
+]

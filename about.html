@@ -20,7 +20,7 @@
 <meta property="og:url" content="https://sbreader.org/about" />
 <meta name="twitter:card" content="summary" />
 <link rel="stylesheet" href="css/bootstrap.min.css?v=8f8173cb2d" />
-<link rel="stylesheet" href="css/style.css?v=8188a36510" />
+<link rel="stylesheet" href="css/style.css?v=96fcbab18a" />
 <script src="js/site.js?v=c05794b698"></script>
 <link rel="icon" href="favicon.ico" sizes="32x32" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -46,7 +46,7 @@
           <div class="dropdown-menu" data-bs-popper="static">
             <a class="dropdown-item" href="database">Search</a>
             <a class="dropdown-item" href="set-list">Set List</a>
-            <a class="dropdown-item" href="frequency-list">Frequency List</a>
+            <a class="dropdown-item" href="frequency-list/">Frequency List</a>
           </div>
         </div>
         <a class="nav-link" href="about">About</a>
@@ -130,11 +130,12 @@
   <p>The whole question bank is in the <a href="https://github.com/UnweidlyKhan349/sbreader/tree/main/data/bank">source code</a>, one JSON file per tournament.</p>
 
   <h4>How are answers graded?</h4>
-  <p>Automatically, following Science Bowl conventions. If the grader gets one wrong, use <b>I was wrong</b> / <b>I was right</b> (or q) to flip it.</p>
+  <p>Automatically, following Science Bowl conventions. If the grader gets one wrong, use <b>Toggle Correct</b> beside your answer (or q) to flip it.</p>
   <ul>
     <li>Multiple choice: give the letter (W, X, Y or Z) or the exact text of the choice.</li>
     <li>Short answer: capitalisation, punctuation and spacing don't matter, and the packet's "accept" and "do not accept" notes are followed.</li>
     <li>Numbers are compared whole, with their sign. Scientific notation can be typed as <code>3.2 x 10^23</code>, <code>3.2*10^23</code> or <code>3.2e23</code>; a decimal matches a fraction in lowest terms with the same value (<code>0.5</code> = <code>1/2</code>); units may be written out or abbreviated (<code>10 joules</code> = <code>10 J</code>).</li>
+    <li>Before an answer is marked wrong, it gets a second look: <code>1.5</code> passes for <code>1.50</code> unless the question asks for significant figures or decimal places, <code>50%</code> for <code>1/2</code>, <code>1.2 kPa</code> for <code>1200</code> pascals, <code>co2</code> for carbon dioxide, a scientist's last name, and <code>+ C</code> on an integral. An unreduced fraction (<code>3/6</code> for <code>1/2</code>) is Close.</li>
     <li>"Identify all" questions: give the item numbers in any form (<code>1 and 3</code>, <code>13</code>, <code>1, 3</code>). Ranking questions must be in the right order.</li>
     <li>Multi-part answers: every part must be given, separated by commas, semicolons or "and".</li>
     <li>The last word of an answer (effect, law, theorem, experiment, relation and the like) can be left off when the words before it say which one is meant: <code>michelson-morley</code>, <code>photoelectric</code>, <code>ideal gas</code>. A short everyday word still needs it (<code>rock</code> isn't the rock cycle). <code>all</code>, <code>all of them</code> and <code>all of the above</code> are the same answer.</li>
@@ -146,7 +147,7 @@
   <p>Please visit the <a href="set-list">Set List</a> for every tournament, its level and date, and its packets.</p>
 </div>
 <script src="js/config.js?v=d72942fd70"></script>
-<script src="js/account-core.js?v=fb96918069"></script>
+<script src="js/account-core.js?v=aba60751ad"></script>
 <script src="js/account.js?v=7a5a8615d9"></script>
 </body>
 </html>

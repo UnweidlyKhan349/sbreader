@@ -1,0 +1,25 @@
+[
+{"rl": "rr_6", "r": 6, "u": "https://lebot.djiang.xyz/packets/NESB/rr_6.pdf","q":[
+{"i":20207,"s":"phys","f":"MC","qt":"bonus","n":24,"q":"The speed of sound waves is greater in steel than in air due to steel’s","a":{"t":"greater density.","l":"Y"},"c":{"W":"greater mass.","X":"lesser elasticity.","Y":"greater density.","Z":"lesser density."},"pg":12,"x":"No choice is right: sound is faster in steel because of its greater elasticity (stiffness), and greater density would lower the speed"}
+]},
+{"rl": "de_1", "r": 10, "u": "https://lebot.djiang.xyz/packets/NESB/de_1.pdf","q":[
+{"i":19444,"s":"energy","f":"MC","qt":"bonus","n":14,"q":"As of 1996, approximately what percentage of the electricity generated in the U.S. was produced by nuclear power plants?","a":{"t":"20%","l":"Y"},"c":{"W":"5%","X":"10%","Y":"20%","Z":"40%"},"pg":7,"x":"Dated: the answer has changed or may change"},
+{"i":19460,"s":"math","f":"SA","qt":"bonus","n":22,"q":"A woman is 22 years older than her daughter. Nine years ago she was twice as old as her daughter. What are their present ages?","a":{"t":"THE WOMAN IS 53 YEARS OLD, THE DAUGHTER IS 31 YEARS OLD"},"pg":11,"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "de_2", "r": 11, "u": "https://lebot.djiang.xyz/packets/NESB/de_2.pdf","q":[
+{"i":19517,"s":"ess","f":"MC","qt":"tossup","n":1,"q":"Recent measurements by the Hipparcos satellite place the Andromeda galaxy further than previously believed. The new estimate for the distance from the Sun to the Andromeda galaxy is approximately","a":{"t":"2.93 million light years.","l":"Z"},"c":{"W":"880,000 parsecs.","X":"335,000 light years.","Y":"1.94 million light years.","Z":"2.93 million light years."},"pg":1,"x":"Out of date: Andromeda is now put at about 2.5 million light years, which is not a choice"},
+{"i":19545,"s":"energy","f":"MC","qt":"tossup","n":15,"q":"As of 2010, coal is the energy source that produces the highest percentage of electricity in the United States. What energy source produces the second highest percentage?","a":{"t":"nuclear energy","l":"Y"},"c":{"W":"hydropower","X":"oil","Y":"nuclear energy","Z":"solar energy"},"pg":8,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "de_3", "r": 12, "u": "https://lebot.djiang.xyz/packets/NESB/de_3.pdf","q":[
+{"i":19608,"s":"bio","f":"MC","qt":"bonus","n":21,"q":"Parathyroid hormone regulates the calcium levels of the blood by","a":{"t":"increasing reabsorption of calcium in the kidneys.","l":"X"},"c":{"W":"decreasing uptake of calcium from the digestive system.","X":"increasing reabsorption of calcium in the kidneys.","Y":"altering the rate of calcium metabolism.","Z":"increasing the release of calcium from bones."},"pg":11,"x":"Both increased renal reabsorption of calcium and increased release of calcium from bone are true effects of PTH"}
+]},
+{"rl": "de_4", "r": 13, "u": "https://lebot.djiang.xyz/packets/NESB/de_4.pdf","q":[
+{"i":19662,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"Name any four of the five elements that are ferromagnetic at room temperature (25 degrees Celsius).","a":{"t":"IRON; COBALT; NICKEL; GADOLINIUM; DYSPROSIUM"},"pg":12,"x":"Only iron, cobalt and nickel are ferromagnetic at 25 C; gadolinium (Curie 19 C) and dysprosium are not"}
+]},
+{"rl": "de_6", "r": 15, "u": "https://lebot.djiang.xyz/packets/NESB/de_6.pdf","q":[
+{"i":19747,"s":"ess","f":"MC","qt":"bonus","n":16,"q":"Pluto is different from the other outer planets because","a":{"t":"it may have been a moon of Neptune that escaped","l":"W"},"c":{"W":"it may have been a moon of Neptune that escaped","X":"it formed near Earth and moved outward","Y":"it is too close to the inner planets","Z":"none of the above"},"pg":8,"x":"Treats Pluto as an outer planet and relies on a discredited escaped-moon idea"}
+]},
+{"rl": "extra", "r": null, "u": "https://lebot.djiang.xyz/packets/NESB/extra.PDF","q":[
+{"i":19932,"s":"ess","f":"MC","qt":"bonus","n":9,"q":"Approximately how many known minerals are there on Earth?","a":{"t":"4000","l":"Y"},"c":{"W":"400","X":"2000","Y":"4000","Z":"10,000"},"pg":5,"x":"Out of date: over 5,500 minerals are now known, so no choice fits"}
+]}
+]

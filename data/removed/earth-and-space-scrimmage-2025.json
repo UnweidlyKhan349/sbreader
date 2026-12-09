@@ -1,0 +1,12 @@
+[
+{"rl": "RR3", "r": 3, "u": "https://docs.google.com/document/d/1QW0Xix2JthyRrptT1VqGcuptvC4oAjIH2ScD3CU2-Fs/edit","q":[
+{"i":44611,"s":"ess","f":"SA","qt":"tossup","n":19,"q":"Max is standing on Earth at 60 degrees north on the winter solstice. To the nearest tenth of a degree, what is the declination of the Sun at local noon as seen by Max?","a":{"t":"83.5"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "DE3", "r": 8, "u": "https://docs.google.com/document/d/1By9VwGENvPhIgxgRB7BWxlPIVs25GHn5_tsKQY3KIWo/edit","q":[
+{"i":44714,"s":"ess","f":"SA","qt":"bonus","n":1,"q":"Order the following 3 exoplanet detection mechanisms by decreasing number of exoplanets detected to date: 1) Transits 2) Radial velocity 3) Microlensing","a":{"t":"1, 2, 3"},"x":"Dated: the answer has changed or may change"},
+{"i":44729,"s":"ess","f":"MC","qt":"tossup","n":9,"q":"Which of the following statements is NOT true regarding an air parcel rising over a mountain?","a":{"t":"The parcel hinders adiabatic wind development on the leeward side","l":"X"},"c":{"W":"The parcel brings increased rainfall to the windward side","X":"The parcel hinders adiabatic wind development on the leeward side","Y":"The dew point increases as the parcel ascends","Z":"The parcel will have higher temperatures at the same altitudes after it descends the mountain"},"x":"Dew point decreases as a parcel ascends so choice Y is also false and no single choice is the NOT-true one"}
+]},
+{"rl": "DE5", "r": 10, "u": "https://docs.google.com/document/d/1pipADRAfSFZCvd-MVkSYWWp8xX45S_QSxhVntM2hrI0/edit","q":[
+{"i":44797,"s":"ess","f":"MC","qt":"tossup","n":13,"q":"Planet X has twice the mass of earth and half the radius. Which of the following is closest to the dry adiabatic lapse rate near the surface of planet X?","a":{"t":"14","l":"Y"},"c":{"W":"6","X":"10","Y":"14","Z":"20"},"x":"Planet X has g equal to 8 times Earth so the lapse rate g/cp is about 78 K/km and no choice fits"}
+]}
+]

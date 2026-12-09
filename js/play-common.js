@@ -197,8 +197,14 @@
   // "AVES 2 RR 3 Toss-up 12" above the question ("... of 25" in a set). Once the question is over it links
   // to the packet (underlined, in the text colour) when there is one.
   // opts: SBData.sourceLabelFor's ({ ofPacket }).
+  // The set, packet and question are set apart with dots ("Mira Loma
+  // Question Database · Science Bowl School Year 2010-11 Question Set 1 ·
+  // Toss-up 12"; spaces only until December 1, 2026, when a long set and
+  // packet name ran together).
+  const INFO_SEP = ' · ';
+  function questionInfoLabel(q, opts) { return SBData.sourceLabelFor(q, INFO_SEP, opts); }
   function linkQuestionInfo(el, q, url, opts) {
-    const label = SBData.sourceLabelFor(q, ' ', opts);
+    const label = questionInfoLabel(q, opts);
     if (/^https?:\/\//i.test(url || '')) {
       el.innerHTML = `<a class="question-info-link" href="${escapeHtml(url)}" target="_blank" rel="noopener" title="Open the packet">${escapeHtml(label)}</a>`;
     } else {
@@ -208,16 +214,26 @@
 
   /* ---------------- Sets and packets ---------------- */
   // A tournament's packets in reading order: [{ label, questions }].
-  function packetsOf(slugOrName) {
+  // removed: the set's questions that aren't played (SBData.loadRemoved), for
+  // the set and packet pages. They join their own packet in packet order; a
+  // packet that has only removed questions comes after the others, so a
+  // packet keeps the number Play's "Select by Set Name" gives it.
+  function packetsOf(slugOrName, removed) {
     const qs = SBData.questions.filter((q) => q.tSlug === slugOrName || q.tournament === slugOrName);
     const ordered = SBData.sortByPacketOrder(qs, { recent: false });
     const packets = [];
     const byLabel = new Map();
-    ordered.forEach((q) => {
+    const add = (q) => {
       const label = SBData.roundLabelFor(q) || 'Unlabeled';
       if (!byLabel.has(label)) { byLabel.set(label, { label, questions: [] }); packets.push(byLabel.get(label)); }
       byLabel.get(label).questions.push(q);
-    });
+    };
+    ordered.forEach(add);
+    if (removed && removed.length) {
+      const pool = qs.concat(removed);
+      SBData.sortByPacketOrder(removed, { recent: false, pool }).forEach(add);
+      packets.forEach((p) => { if (p.questions.some((q) => q.removed)) p.questions = SBData.sortByPacketOrder(p.questions, { recent: false, pool }); });
+    }
     return packets;
   }
   // "1-3, 5" -> [1, 2, 3, 5] (1-based, within 1..max). Empty -> every packet.
@@ -260,15 +276,57 @@
     };
   }
 
+  // Is a key pressed here meant for a field the player is typing in (so the
+  // shortcuts leave it alone)? A text box, a text area, a drop-down or an
+  // editable area is; a slider, a checkbox or a toggle someone just clicked
+  // isn't, so n, s, p and Space still work after setting the rounds or the
+  // reading speed.
+  const TEXT_INPUTS = new Set(['text', 'search', 'email', 'password', 'number', 'url', 'tel', 'date', 'time', '']);
+  function typingIn(el) {
+    if (!el || !el.tagName) return false;
+    if (el.isContentEditable) return true;
+    if (el.tagName === 'TEXTAREA' || el.tagName === 'SELECT') return true;
+    return el.tagName === 'INPUT' && TEXT_INPUTS.has((el.getAttribute('type') || '').toLowerCase());
+  }
+
+  // A new question is drawn where the last one was, so a selection the
+  // player left in the question (to copy it) would run on into the new
+  // question's words as they appear: it's let go when the next one starts.
+  // A selection elsewhere on the page (the history, chat) is left alone.
+  function releaseQuestionSelection() {
+    const sel = window.getSelection && window.getSelection();
+    if (!sel || sel.isCollapsed || !sel.rangeCount) return;
+    const live = [...document.querySelectorAll('.question-panel, .reveal-box, #questionInfo, #mpQuestionInfo')];
+    const range = sel.getRangeAt(0);
+    if (live.some((el) => range.intersectsNode(el))) sel.removeAllRanges();
+  }
+
   // "Report" floated to the right of a revealed answer line. Needs reports.js.
   function answerReportLink(q) {
     const a = SBReports.link(q);
-    a.classList.add('answer-report', 'float-end', 'ms-2', 'fw-normal');
+    a.classList.add('answer-report', 'fw-normal');
     return a;
+  }
+  // Puts the Report link at the right of an answer line, after the answer
+  // in the page's order: selecting the question and its answer doesn't take
+  // "Report" from the middle of them (it was put first, floated, until
+  // December 1, 2026).
+  function addAnswerReport(line, q) {
+    if (!line) return;
+    line.querySelectorAll('.answer-report').forEach((el) => el.remove());
+    let text = line.querySelector(':scope > .ans-text');
+    if (!text) {
+      text = document.createElement('span');
+      text.className = 'ans-text';
+      while (line.firstChild) text.appendChild(line.firstChild);
+      line.appendChild(text);
+    }
+    line.classList.add('has-report');
+    line.appendChild(answerReportLink(q));
   }
 
   window.SBPlay = {
-    subjectButtons, packetSelect, historyCard, linkQuestionInfo, toggleLatest, starLatest, repaintStars, headerStar, answerReportLink,
+    subjectButtons, packetSelect, historyCard, linkQuestionInfo, questionInfoLabel, toggleLatest, starLatest, repaintStars, headerStar, answerReportLink, addAnswerReport, releaseQuestionSelection, typingIn,
     packetsOf, parsePacketNumbers,
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = window.SBPlay;

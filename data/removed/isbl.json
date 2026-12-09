@@ -1,0 +1,9 @@
+[
+{"rl": "2024 ISBI RR1 - Final", "r": 1, "u": "https://lebot.djiang.xyz/packets/ISBL/2024%20ISBI%20RR1%20-%20Final.pdf","q":[
+{"i":125060,"qt":"tossup","n":13,"s":"ess","f":"SA","q":"The gravitational influence of what two planets cause the Kirkwood Gaps?","a":{"t":"Mars, Jupiter"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "2024 ISBI SE1 - Final", "r": 4, "u": "https://lebot.djiang.xyz/packets/ISBL/2024%20ISBI%20SE1%20-%20Final.pdf","q":[
+{"i":126648,"qt":"bonus","n":13,"s":"chem","f":"MC","q":"Which of the following oxyacids would you expect to be the strongest?","c":{"W":"HNO","X":"HNO2","Y":"HNO3","Z":"HNO4"},"a":{"t":"HNO4","l":"Z"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":48693,"s":"math","f":"MC","qt":"tossup","n":null,"q":"Which of the following polynomials is divisible by x + 2?","a":{"t":"x^3 + 8","l":"X"},"c":{"W":"x^2 + 4","X":"x^3 + 8","Y":"x^4 + 16","Z":"x^5 + 32"},"pg":8,"x":"Both x^3 + 8 and x^5 + 32 equal 0 at x = -2, so two choices are divisible by x + 2."}
+]}
+]

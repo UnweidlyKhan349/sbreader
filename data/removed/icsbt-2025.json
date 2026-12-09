@@ -1,0 +1,18 @@
+[
+{"rl": "RR2", "r": 2, "u": "https://drive.google.com/file/d/1nup0XwLtNJdWtElCzEypolZbLQ0lc4s-/view","q":[
+{"i":68797,"s":"chem","f":"MC","qt":"tossup","n":9,"q":"The reactant concentration for some reaction at time t=1 is C. If the reaction is second order, what is the reactant concentration at time t=3?","a":{"t":"C/3","l":"W"},"c":{"W":"C/3","X":"C","Y":"3C","Z":"9C"},"x":"second-order concentration at t=3 depends on the rate constant, which is not given"}
+]},
+{"rl": "DE4", "r": 7,"q":[
+{"i":68725,"s":"energy","f":"MC","qt":"bonus","n":6,"q":"Which of the following best describes the issue with selfattention?","a":{"t":"It has space complexity O(n2 )","l":"Z"},"c":{"W":"It has issues maintaining long-sequence dependencies","X":"It is hard to parallelize","Y":"It has time complexity O(n2 )","Z":"It has space complexity O(n2 )"},"x":"A repeat of a question kept elsewhere in the bank"}
+]},
+{"rl": "DE4", "r": 7, "u": "https://lebot.djiang.xyz/packets/ICSBT-2025/DE4.pdf","q":[
+{"i":9955,"s":"energy","f":"SA","qt":"bonus","n":14,"q":"Which of the following are true of hash functions? 1) No hash function is injective 2) There are no collision-resistant hash functions 3) Probing occurs during closed hashing 4) Probing occurs during open hashing","a":{"t":"1,2,3"},"pg":8,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "DE5", "r": 8, "u": "https://lebot.djiang.xyz/packets/ICSBT-2025/DE5.pdf","q":[
+{"i":9993,"s":"bio","f":"MC","qt":"bonus","n":17,"q":"Which of the following statements about RNA interference (RNAi) is FALSE?","a":{"t":"RNAi can regulate gene expression at both the transcriptional and post-transcriptional levels","l":"X"},"c":{"W":"RNA-induced silencing complexes (RISC) degrade target mRNA sequences complementary to the guide strand","X":"RNAi can regulate gene expression at both the transcriptional and post-transcriptional levels","Y":"The guide strand of siRNA is loaded into the RISC for target recognition","Z":"siRNA typically requires a double-stranded RNA substrate to initiate gene silencing"},"pg":12,"x":"Statement X is true (RNAi acts at both transcriptional and post-transcriptional levels) and no other choice is false"}
+]},
+{"rl": "DE6", "r": 9, "u": "https://lebot.djiang.xyz/packets/ICSBT-2025/DE6.pdf","q":[
+{"i":10022,"s":"chem","f":"MC","qt":"tossup","n":15,"q":"Which of the following are NOT true of coordination numbers?","a":{"t":"Coordination number 1 commonly occurs for complexes in the solid phase","l":"W"},"c":{"W":"Coordination number 1 commonly occurs for complexes in the solid phase","X":"Tetrahedral and Square planar complexes often correspond to a coordination number of 4","Y":"The most common coordination number is 6","Z":"Coordination number 8 only exists in ionic lattices"},"pg":10,"x":"Choice Z is also false (coordination number 8 occurs in molecular complexes like Mo(CN)8 4-), so two choices are not true"},
+{"i":10023,"s":"chem","f":"SA","qt":"bonus","n":15,"q":"Which of the following 3 statements about the chemical potential are true? 1) The chemical potential is equivalent to the helmholtz free energy per molecule 2) Stoichiometric coefficients are inversely proportional to the chemical potential 3) On a pressure-temperature graph, phase coexistence occurs along lines of constant chemical potential","a":{"t":"2,3"},"pg":10,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]}
+]

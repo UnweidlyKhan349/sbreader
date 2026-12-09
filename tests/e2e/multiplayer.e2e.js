@@ -22,6 +22,13 @@ test('a second player joins and both see the same settings', async () => {
   const g = await joinRoom(ctx, server.url, r);
   await g.waitForFunction(() => document.querySelectorAll('.mp-player-row').length >= 2, null, { timeout: 20000 });
   assert.match(await g.locator('#mpUsername').inputValue(), / 2$/, 'the second player with the same name is renamed, and sees it');
+  // An emptied username box gives a new random name, as on QB Reader.
+  const before = await g.locator('#mpUsername').inputValue();
+  await g.locator('#mpUsername').fill('');
+  await g.locator('#mpUsername').press('Enter');
+  const after = await g.locator('#mpUsername').inputValue();
+  assert.ok(after && after !== before, `a new name (${after})`);
+  await a.waitForFunction((n) => [...document.querySelectorAll('.mp-player-row')].some((r) => r.textContent.includes(n)), after, { timeout: 10000 });
   await g.locator('#mpSubjectButtons .btn-subject[data-subject="chem"]').click();
   await a.waitForTimeout(800);
   assert.strictEqual(await subjectOn(a, 'chem'), false);
@@ -69,7 +76,7 @@ test('a wrong answer can be overridden, and taken back, on the buzz line', async
   const st = await statsOf(a, gName);
   assert.deepStrictEqual([st.Correct, st.Negs, st.Incorrect], ['1', '0', '0']);
   await a.keyboard.press('Escape');
-  assert.strictEqual(await g.locator('#mpHistory .mp-inline-override').innerText(), 'I was wrong');
+  assert.strictEqual(await g.locator('#mpHistory .mp-inline-override').innerText(), 'Toggle Correct');
   await g.locator('#mpHistory .mp-inline-override').click(); await g.waitForTimeout(1000);
   assert.strictEqual(await badges(a), 'red red');
   await ctx.close();
@@ -107,7 +114,7 @@ test('"I was right" after someone else was marked correct takes the question fro
   const scores = (p) => p.$$eval('.mp-player-row:visible', (rows) => rows.map((x) => x.textContent.replace(/Votekick/g, ' ').replace(/\s+/g, ' ').trim()).sort().join(' | '));
   assert.strictEqual(await badges(g), 'green red', 'newest first: the key, then the wrong interrupt');
   // The guest says they were right: their line turns green, the other's red.
-  assert.strictEqual(await g.locator('#mpHistory .mp-inline-override').innerText(), 'I was right');
+  assert.strictEqual(await g.locator('#mpHistory .mp-inline-override').innerText(), 'Toggle Correct');
   await g.locator('#mpHistory .mp-inline-override').click(); await g.waitForTimeout(1000);
   for (const p of [a, g]) assert.strictEqual(await badges(p), 'red green');
   assert.doesNotMatch(await a.locator('#mpHistory').innerText(), /was marked/, 'no line for it');
@@ -115,7 +122,7 @@ test('"I was right" after someone else was marked correct takes the question fro
   assert.match(await scores(a), / 0 \| .* 4$/, 'the guest has the 4 points, the other player none');
   // The other player can still say they were right (no lock); here the
   // guest takes it back instead, which restores both.
-  assert.strictEqual(await a.locator('#mpHistory .mp-inline-override').innerText(), 'I was right');
+  assert.strictEqual(await a.locator('#mpHistory .mp-inline-override').innerText(), 'Toggle Correct');
   await g.locator('#mpHistory .mp-inline-override').click(); await g.waitForTimeout(1000);
   for (const p of [a, g]) assert.strictEqual(await badges(p), 'green red');
   // The guest flipped twice: one line, rewritten.
@@ -375,6 +382,29 @@ test('the "Disconnected from server" dialog goes away by itself once the connect
   await ctx.setOffline(true);
   await page.evaluate(() => window.dispatchEvent(new Event('offline')));
   await page.waitForSelector('#alert-modal.show');
+  await ctx.close();
+});
+
+test('while disconnected, Start, Buzz and chat only show "Disconnected from server" again; once back they work', async () => {
+  const ctx = await newContext(browser);
+  const page = await joinRoom(ctx, server.url, room());
+  const label = () => page.evaluate(() => document.getElementById('mpNextBtn').textContent);
+  await ctx.setOffline(true);
+  await page.evaluate(() => window.dispatchEvent(new Event('offline')));
+  await page.waitForSelector('#alert-modal.show');
+  await page.click('#alert-modal-close');
+  await page.waitForSelector('#alert-modal', { state: 'hidden' });
+  await page.locator('#mpNextBtn').click();
+  await page.waitForSelector('#alert-modal.show');
+  assert.strictEqual(await page.textContent('#alert-modal-text'), 'Disconnected from server');
+  assert.strictEqual(await label(), 'Start', 'the game did not start');
+  await page.click('#alert-modal-close');
+  await ctx.setOffline(false);
+  await page.evaluate(() => window.dispatchEvent(new Event('online')));
+  await page.waitForTimeout(300);
+  await page.locator('#mpNextBtn').click();
+  await page.waitForFunction(() => document.getElementById('mpNextBtn').textContent === 'Skip');
+  assert.strictEqual(await page.isVisible('#alert-modal'), false);
   await ctx.close();
 });
 

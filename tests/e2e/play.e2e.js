@@ -31,9 +31,9 @@ test('a question can be buzzed, graded and overridden', async () => {
   assert.doesNotMatch(await page.locator('#revealBox').innerText(), /Correct|Incorrect/, 'the grade is in the history, not under the answer');
   // The answer is kept in the history: "Incorrect definitely not the answer", with the override at its right.
   const line = page.locator('#questionLog > li.answer-line').first();
-  assert.match(await line.innerText(), /^Incorrect definitely not the answer\s*I was right$/);
+  assert.match(await line.innerText(), /^Incorrect definitely not the answer\s*Toggle Correct$/);
   await page.locator('#overrideBtn').click();
-  assert.match(await line.innerText(), /^Correct definitely not the answer\s*I was wrong$/);
+  assert.match(await line.innerText(), /^Correct definitely not the answer\s*Toggle Correct$/);
   assert.ok(await line.locator('.badge.bg-success').count() === 1, 'green once overridden');
   // The next question cards this one above its answer line, which stays.
   await page.keyboard.press('n');
@@ -41,7 +41,7 @@ test('a question can be buzzed, graded and overridden', async () => {
   assert.strictEqual(await page.locator('#questionLog > *').first().evaluate((x) => x.classList.contains('history-card')), true);
   // The past line keeps its own link (not the current question's).
   const past = page.locator('#questionLog > li.answer-line').first();
-  assert.match(await past.innerText(), /^Correct definitely not the answer\s*I was wrong$/);
+  assert.match(await past.innerText(), /^Correct definitely not the answer\s*Toggle Correct$/);
   assert.strictEqual(await past.locator('#overrideBtn').count(), 0);
   assert.strictEqual(await past.locator('.past-override').count(), 1);
   assert.deepStrictEqual(page.errors, []);
@@ -227,7 +227,7 @@ test('on a phone, a history card footer that wraps keeps "Source packet | Report
 test('q is listed among the shortcuts, and flips I was wrong / I was right in Play', async () => {
   const ctx = await newContext(browser);
   const page = await openPage(ctx, server.url + 'solo');
-  assert.match(await page.locator('body').innerText(), /q = I was wrong \/ I was right/);
+  assert.match(await page.locator('body').innerText(), /q = Toggle Correct/);
   await page.waitForFunction(() => /match your settings(?! so far)/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
   await page.keyboard.press('n');
   await page.waitForTimeout(600);
@@ -397,11 +397,11 @@ test('a past question\'s answer keeps an I was right / I was wrong link that fli
   await page.keyboard.press('n'); await page.waitForTimeout(400);
   // The first question is past: its line has its own link.
   const line = page.locator('#questionLog > li.answer-line').first();
-  assert.strictEqual(await line.locator('.past-override').innerText(), 'I was right');
+  assert.strictEqual(await line.locator('.past-override').innerText(), 'Toggle Correct');
   assert.strictEqual(await line.locator('#overrideBtn').count(), 0);
   await line.locator('.past-override').click();
   assert.match(await stats(), /^1\/0 /);
-  assert.match(await line.innerText(), /^Correct zzzz not the answer\s*I was wrong$/);
+  assert.match(await line.innerText(), /^Correct zzzz not the answer\s*Toggle Correct$/);
   await line.locator('.past-override').click();
   assert.match(await stats(), /^0\/1 /);
   assert.ok(await line.locator('.badge.bg-danger').count() === 1);
@@ -444,6 +444,26 @@ test('on a phone, Play opens with its settings showing and the first question fo
   assert.ok(await page.locator('#timer').isVisible(), 'the timer stays');
   await page.locator('#settingsBtn').click();
   assert.ok(await page.locator('#matchCount').isVisible(), 'the gear opens them again');
+  assert.deepStrictEqual(page.errors, []);
+  await ctx.close();
+});
+
+test('"Report" comes after the answer: a selection from the question to the answer leaves it out, and lets go when the next question starts', async () => {
+  const { ctx, page } = await freshPlay();
+  await page.keyboard.press('n'); await page.waitForTimeout(500);
+  await page.keyboard.press('s'); await page.waitForTimeout(500);
+  const select = (end) => page.evaluate((endSel) => {
+    const r = document.createRange();
+    r.setStartBefore(document.getElementById('questionPanel'));
+    r.setEndAfter(document.querySelector(endSel));
+    const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+    return sel.toString();
+  }, end);
+  assert.ok(await page.locator('#revealBox .answer-report').count(), 'the answer line has its Report link');
+  assert.doesNotMatch(await select('#revealBox .ans-text'), /Report/, 'the question and answer, without Report');
+  assert.match(await select('#revealBox'), /ANSWER:[\s\S]*Report\s*$/, 'Report can be selected, after the answer');
+  await page.keyboard.press('n'); await page.waitForTimeout(500);
+  assert.strictEqual(await page.evaluate(() => getSelection().toString()), '', 'the selection is let go for the new question');
   assert.deepStrictEqual(page.errors, []);
   await ctx.close();
 });

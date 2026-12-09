@@ -1,0 +1,47 @@
+[
+{"rl": "Olympus_DE1", "r": 1,"q":[
+{"i":69719,"s":"bio","f":"SA","qt":"tossup","n":11,"q":"How many molecules of sodium dodecyl sulfate would bind to a protein composed of 36 amino acids?","a":{"t":"18"},"x":"Also asked in this set, where it is played (question 23862)"},
+{"i":69721,"s":"bio","f":"MC","qt":"tossup","n":17,"q":"Which of the following eicosanoids would be deficient in a person possessing a knockout mutation for the lipoxygenase enzyme?","a":{"t":"Leukotrienes","l":"Y"},"c":{"W":"Thromboxanes","X":"Prostacyclins","Y":"Leukotrienes","Z":"Cyclic endoperoxides"},"x":"Also asked in this set, where it is played (question 23874)"},
+{"i":69722,"s":"bio","f":"SA","qt":"bonus","n":17,"q":"Because of the presence of gamma carboxyglutamate residues on prothrombin, blood clotting cannot occur without the presence of which ion?","a":{"t":"Ca^(2+)","ac":["Calcium"]},"x":"Also asked in this set, where it is played (question 23875)"}
+]},
+{"rl": "Olympus_DE2", "r": 2,"q":[
+{"i":69724,"s":"bio","f":"MC","qt":"tossup","n":5,"q":"Greycen has been prescribed oxymetazoline, a type of beta blocker, from Dr. Tyler. Which of the following medical conditions does he likely have?","a":{"t":"Nasal congestion","l":"Y"},"c":{"W":"Hypertension","X":"Atherosclerosis","Y":"Nasal congestion","Z":"Hyperglycemia"},"x":"Also asked in this set, where it is played (question 23897)"}
+]},
+{"rl": "Olympus_DE2", "r": 2, "u": "https://lebot.djiang.xyz/packets/Prometheus%202023/Olympus_DE2.pdf","q":[
+{"i":23928,"s":"math","f":"SA","qt":"bonus","n":20,"q":"What is the second derivative of the function tan(4x)?","a":{"t":"32 sec^2(4x) tan(4x)"},"x":"Also asked in this set, where it is played (question 69729)"}
+]},
+{"rl": "Olympus_DE3", "r": 3,"q":[
+{"i":69732,"s":"chem","f":"SA","qt":"bonus","n":15,"q":"For a reaction obeying the Arrhenius model at temperature T, which of the following three graphs of the rate constant k will produce a straight line? 1) k against e to the T; 2) Inverse of log k against T; 3) Log k against inverse of T.","a":{"t":"3 only","ac":["log k against 1/T"]},"x":"Also asked in this set, where it is played (question 23966)"}
+]},
+{"rl": "Olympus_RR3", "r": 3, "u": "https://lebot.djiang.xyz/packets/Prometheus%202023/Olympus_RR3.pdf","q":[
+{"i":24333,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"What is not considered an example of greenwashing in climate change prevention?","a":{"t":"Ignoring catastrophic climate change in discussion of climate change prevention","l":"Y"},"c":{"W":"Appointing an environmental oversight committee without real power","X":"Focusing only on environmental measures that save money for your company","Y":"Ignoring catastrophic climate change in discussion of climate change prevention","Z":"Writing climate protection statements as a means of social signaling"},"pg":8,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":24341,"s":"bio","f":"MC","qt":"tossup","n":11,"q":"Jack is trying to analyze a metabolic pathway in a human cell. He notices that GTP is being produced, and water is also being utilized. Which of the following pathways is he analyzing?","a":{"t":"Pentose phosphate pathway","l":"W"},"c":{"W":"Pentose phosphate pathway","X":"Fatty acid synthesis","Y":"Glycolysis","Z":"Gluconeogenesis"},"pg":12,"x":"No listed pathway produces GTP while using water; the pentose phosphate pathway does not make GTP"},
+{"i":24322,"s":"chem","f":"SA","qt":"bonus","n":null,"q":"Order the following three gases by increasing global warming potential: 1) CO2; 2) N2O; 3) SF6.","a":{"t":"1,2,3"},"x":"Also asked in this set, where it is played (question 44893)"}
+]},
+{"rl": "Olympus_RR4", "r": 4, "u": "https://lebot.djiang.xyz/packets/Prometheus%202023/Olympus_RR4.pdf","q":[
+{"i":24385,"s":"chem","f":"MC","qt":"tossup","n":9,"q":"According to kinetic molecular theory, which of the following is true about a particle in an ideal gas?","a":{"t":"The direction of the particle’s motion only changes following collisions","l":"Z"},"c":{"W":"The particle’s energy only changes following collisions","X":"The particle’s volume only changes after collisions","Y":"The particle’s speed only changes following collisions","Z":"The direction of the particle’s motion only changes following collisions"},"pg":10,"x":"W, Y and Z are all true statements of kinetic molecular theory"},
+{"i":24369,"s":"chem","f":"MC","qt":"bonus","n":null,"q":"Which of the following best explains why H2O absorbs infrared light but O2 does not?","a":{"t":"H2O can vibrate asymmetrically while O2 cannot","l":"Y"},"c":{"W":"H2O has no net dipole moment while O2 does","X":"H2O exhibits hydrogen bonding while O2 does not","Y":"H2O can vibrate asymmetrically while O2 cannot","Z":"H2O has single bonds while O2 has double bonds"},"x":"Also asked in this set, where it is played (question 44894)"}
+]},
+{"rl": "Olympus_DE5", "r": 5, "u": "https://lebot.djiang.xyz/packets/Prometheus%202023/Olympus_DE5.pdf","q":[
+{"i":44900,"s":"bio","f":"MC","qt":"tossup","n":19,"q":"One of the leading causes of death in the world right now is Malaria, which is caused by the apicomplexan Plasmodium Falci-parum. Which of the following serves as the vector for this parasite?","a":{"t":"Anopheles mosquitos","l":"X"},"c":{"W":"Aedes mosquitos","X":"Anopheles mosquitos","Y":"Ixodes ticks","Z":"Xenopsylla fleas"},"x":"Also asked in this set, where it is played (question 24069)"}
+]},
+{"rl": "Olympus_DE5", "r": 5,"q":[
+{"i":69741,"s":"chem","f":"MC","qt":"tossup","n":21,"q":"The reaction of aryl diazonium salts with cuprous halides follows which of the following types of reaction mechanisms?","a":{"t":"Radical","l":"Y"},"c":{"W":"Nucleophilic","X":"Ionic","Y":"Radical","Z":"Pericyclic"},"x":"Also asked in this set, where it is played (question 24073)"}
+]},
+{"rl": "Olympus_DE6", "r": 6,"q":[
+{"i":69746,"s":"math","f":"SA","qt":"bonus","n":20,"q":"What are the last 2 digits of the number 3^2023?","a":{"t":"27"},"x":"Also asked in this set, where it is played (question 24120)"}
+]},
+{"rl": "Olympus_DE7", "r": 7,"q":[
+{"i":69748,"s":"phys","f":"MC","qt":"bonus","n":12,"q":"Given a spherical object with three principal axes A, B, and C, which of the following inequality relations between the lengths of these axes best represents the object after undergoing rotation in a stable manner and then an unstable manner, respectively?","a":{"t":"A = B > C and C > A = B","l":"W"},"c":{"W":"A = B > C and C > A = B","X":"C > A = B and A = B > C","Y":"A = B = C and C > A = B","Z":"A = B > C and A = B = C"},"x":"Also asked in this set, where it is played (question 24152)"}
+]},
+{"rl": "Olympus_DE8", "r": 8,"q":[
+{"i":69752,"s":"math","f":"SA","qt":"tossup","n":2,"q":"Let Z be a standard normal variable, and let μ and σ be two real numbers greater than zero. If the random variable X = e^(μ + Zσ), then X is what type of distribution?","a":{"t":"Log-normal"},"x":"Also asked in this set, where it is played (question 24179)"},
+{"i":69753,"s":"bio","f":"SA","qt":"bonus","n":5,"q":"A restriction enzyme has recognition sequence 5’GTTCA3’. If you treat a 4096 base pair long length of DNA with this restriction enzyme, what is the expected number of fragments you will have?","a":{"t":"9"},"x":"Also asked in this set, where it is played (question 24186)"}
+]},
+{"rl": "Olympus_DE6", "r": 11, "u": "https://lebot.djiang.xyz/packets/Prometheus%202023/Olympus_DE6.pdf","q":[
+{"i":24081,"s":"bio","f":"SA","qt":"bonus","n":null,"q":"Methicillin-resistant Staphylococcus aureus can grow in the presence of methicillin due to the mecA gene present in the Staphylococcal cassette chromosome. This gene encodes what group of enzymes that target a namesake motif found in methicillin and penicillin?","a":{"t":"Beta-lactamases"},"x":"Also asked in this set, where it is played (question 44901)"}
+]},
+{"rl": "Olympus_DE7", "r": 12, "u": "https://lebot.djiang.xyz/packets/Prometheus%202023/Olympus_DE7.pdf","q":[
+{"i":24158,"s":"chem","f":"SA","qt":"bonus","n":15,"q":"A 1.0 mole sample of a diatomic ideal gas is expanded from 5 liters to 15 liters against an external pressure of 2 bars. To one significant figure and in joules, what is the change in entropy of the ideal gas?","a":{"t":"+ 30","ac":["30"]},"pg":16,"x":"not enough information to fix the process; key of 30 J/K matches no consistent calculation (isothermal gives about 9)"}
+]}
+]

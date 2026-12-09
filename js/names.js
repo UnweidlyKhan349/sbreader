@@ -1,5 +1,6 @@
-/* SB Reader - random names for a new room ("casparian-tholins", the lobby's
-   placeholder) and for a first-time player ("Casparian Tholins").
+/* SB Reader - random names for a new room ("phreatic-ventifact", the lobby's
+   placeholder) and for a first-time player (the same form; until December 1,
+   2026 a player's was "Casparian Tholins").
 
    The words come from the club's word bank of Science Bowl terms: the
    "SciBowl stock" and "ESS only" lists (the USESO rocks and minerals list is
@@ -126,8 +127,45 @@
     });
     return [...found.values()];
   })();
-  const FIRST = WORDS.filter((w) => w.first);
-  const SECOND = WORDS.filter((w) => w.second);
+  // A name is [describing word]-[noun], and both have to read that way on
+  // their own: "phreatic-ventifact", not "zero-isopycnal" (December 1, 2026).
+  // So the first word is taken only from these: adjectives and nouns that
+  // naturally describe another ("barchan dune", "subduction zone"), and
+  // that are terms of their own ("gravitational", "phreatic"), not plain
+  // words ("cross", "common", "open", "red"); a person's name (Ampere,
+  // Henyey), a word that only works inside its own term ("Chicken",
+  // "Greatest", "Zero") and pieces of a word stay out.
+  const DESCRIBING = new Set(`amphoteric bottleneck brine casparian cepheid columnar cyclotron disruptive geostrophic hydrostatic
+    inert infrared isostatic lanthanide meso molecular nuclear magnetic orographic orbital oxbow pentose photoelectric quantum tyrosine
+    recessive relativistic sonic stabilizing thermal thermohaline tidal turbidity ultraviolet angular oblique thrust megathrust karst
+    pyroclastic cinder plinian phreatic alluvial kettle barchan parabolic barchanoid transverse longitudinal banded vesicular
+    porphyritic discontinuous metallic ejecta lunar globular zombie gravitational solar coronal asymptotic helium eclipsing
+    spectroscopic luminous neutron accretion elliptical lenticular spiral flocculent barred galactic planetary cosmic microwave
+    inflation monopole vacuum retrograde sidereal synodic neap annular zodiacal ozone katabatic chinook foehn squall adiabatic
+    occluded antarctic amphidromic longshore baymouth continental submarine abyssal subduction transform divergent convergent rift
+    volcanic clastic biogenic graded ripple radiometric metamorphic accretionary decompression crystalloblastic dissolution
+    exfoliation hummocky saros fluid plasma`.split(/\s+/));
+  // The noun is a term of its own that names something particular (a
+  // ventifact, graupel, a syzygy), never a word that could sit in any
+  // sentence ("points", "body", "line", "zone"; December 1, 2026), nor an
+  // adjective ("isopycnal").
+  const NOUNS = new Set(`apoptosis arete asteroid caspases chlorophyll chloroplast cirque comet diastereomer drumlin dynein enantiomer
+    enceladus enthalpy entropy esker europa halocline helicase hexagon jupiter kinesin ligase mars mimas mitochondria moraine neptune
+    neutrinos octagon parallax paramagnetism diamagnetism pericycle photorespiration primase pulsar pycnocline redshift saturn telomeres
+    thermocline topoisomerase ubiquitin upwelling uranus zeolites batholith sill laccolith lopolith dike xenolith unconformity
+    disconformity nonconformity paraconformity eluviation syncline anticline graben horst scarp sinkhole stalactite stalagmite
+    speleothem volcano stratovolcano fumarole lahar delta levee jokulhlaup pingo thermokarst fjord calving ablation dune playa yardang
+    ventifact varve foliation chondrite achondrite conjunction torus regolith rille maria penitentes tholins nadir zenith globule
+    birthline centaurs trojans theia eclipse heliopause heliosheath sunspot chromosphere photosphere corona prominence granulation
+    supergranulation magnetar ergosphere quasar blazar galaxy nova supernova hypernova kilonova nebula protostar blueshift perihelion
+    aphelion eccentricity precession obliquity nutation libration occultation syzygy umbra antumbra aurora magnetosphere ionosphere
+    stratosphere mesosphere thermosphere exosphere tropopause derecho microburst downburst supercell tornado mesocyclone cyclone
+    anticyclone eyewall isobar isotherm isochron cumulonimbus virga graupel sleet rime hail iceberg downwelling cyclothem regelation
+    mirage seiche gyre eddy polynya spit tombolo estuary canyon trench paleomagnetism isostasy asthenosphere lithosphere cleavage
+    luster streak silicate carbonate evaporite sediment aureole metasomatism metamorphism facies zeolite crenulation diaphaneity
+    pleochroism stratification commutativity associativity cooperativity determinant derivative wavelength epistasis`.split(/\s+/));
+  const FIRST = WORDS.filter((w) => w.first && DESCRIBING.has(w.word.toLowerCase()));
+  const SECOND = WORDS.filter((w) => w.second && NOUNS.has(w.word.toLowerCase()));
   const MAX_NAME = 24; // SBMpRules.LIMITS.name
 
   // A describing word and a noun from different terms, as shown
@@ -143,9 +181,10 @@
       return [a.word, b.word];
     }
   }
-  function playerName(rand) { return randomPair(rand).join(' '); }
-  // Lower case with dashes, letters only ("o'keefe" loses its apostrophe).
+  // Lower case with a dash, letters only, for a room and (as QB Reader's
+  // are) for a player: "phreatic-ventifact".
   function roomName(rand) { return randomPair(rand).join('-').toLowerCase().replace(/[^a-z-]/g, ''); }
+  function playerName(rand) { return roomName(rand); }
 
   global.SBNames = { TERMS, WORDS, FIRST, SECOND, MAX_NAME, randomPair, playerName, roomName };
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -1,0 +1,8 @@
+[
+{"rl": "round9", "r": 9, "u": "https://lebot.djiang.xyz/packets/MIT-2021/round9.pdf","q":[
+{"i":14987,"s":"chem","f":"SA","qt":"bonus","n":18,"q":"Researchers in the Dinca group at MIT are studying the use of porous catalysts to selectively dimerize ethylene into 1-butene. How many different alkene isomers exist with the same chemical formula as 1-butene?","a":{"t":"4"},"pg":13,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "round13", "r": 13, "u": "https://lebot.djiang.xyz/packets/MIT-2021/round13.pdf","q":[
+{"i":14608,"s":"chem","f":"MC","qt":"bonus","n":11,"q":"Which of the following is true of the lowest-energy d -orbitals in the complex [Cu(CN)4]^(2-)?","a":{"t":"It is a singly degenerate d_xy orbital","l":"W"},"c":{"W":"It is a singly degenerate d_xy orbital","X":"It is a singly degenerate d_(z^2) orbital","Y":"It is a set of doubly degenerate d_xz and d_yz orbitals","Z":"It is a set of triply degenerate d_xy, d_xz, and d_yz orbitals"},"pg":8,"x":"Key dxy is not lowest in square planar d9 (dxy is second highest); correct lowest set is dxz/dyz or dz2, so key is wrong and ambiguous"}
+]}
+]

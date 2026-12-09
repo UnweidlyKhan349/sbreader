@@ -1,0 +1,30 @@
+[
+{"rl": "RR2", "r": 2,"q":[
+{"i":68895,"s":"bio","f":"SA","qt":"tossup","n":14,"q":"Identify all of the following three types of inheritance patterns in which heterozygotes display a distinct phenotype from homozygotes: 1) Complete dominance; 2) Incomplete dominance; 3) Codominance.","a":{"t":"2 and 3"},"x":"Also asked in this set, where it is played (question 42887)"},
+{"i":68898,"s":"math","f":"SA","qt":"tossup","n":22,"q":"How many four-digit palindromes have the consecutive digits 26 somewhere in the number?","a":{"t":"2"},"x":"Also asked in this set, where it is played (question 42901)"}
+]},
+{"rl": "RR3", "r": 3,"q":[
+{"i":68902,"s":"chem","f":"MC","qt":"bonus","n":17,"q":"Jianyu wants to determine the types of functional groups in an unknown organic molecule by analyzing bond vibrational frequencies. Which of the following analytical techniques would be most appropriate?","a":{"t":"IR spectroscopy","l":"X"},"c":{"W":"UV-vis spectroscopy","X":"IR spectroscopy","Y":"Mass spectrometry","Z":"NMR spectroscopy"},"x":"Also asked in this set, where it is played (question 42936)"}
+]},
+{"rl": "RR4", "r": 4,"q":[
+{"i":68906,"s":"chem","f":"MC","qt":"tossup","n":5,"q":"Which of the following is the molecular geometry of iodine trifluoride?","a":{"t":"T-shaped","l":"Y"},"c":{"W":"Trigonal planar","X":"Trigonal pyramidal","Y":"T-shaped","Z":"Tetrahedral"},"x":"Also asked in this set, where it is played (question 42957)"},
+{"i":68910,"s":"math","f":"SA","qt":"bonus","n":13,"q":"What is the sum of the digits of the base 9 representation of the number 134_8?","a":{"t":"4"},"x":"Also asked in this set, where it is played (question 42974)"}
+]},
+{"rl": "DE1", "r": 6,"q":[
+{"i":68822,"s":"phys","f":"SA","qt":"tossup","n":18,"q":"Impedance in AC circuits is calculated using resistance and what other quantity of a circuit?","a":{"t":"Reactance"},"x":"Also asked in this set, where it is played (question 42453)"}
+]},
+{"rl": "DE4", "r": 9,"q":[
+{"i":68843,"s":"chem","f":"MC","qt":"tossup","n":17,"q":"A molecule has the formula C4H8 and contains a carbon-carbon double bond. Which of the following is capable of exhibiting cis-trans stereoisomerism?","a":{"t":"2-butene","l":"X"},"c":{"W":"1-butene","X":"2-butene","Y":"2-methylpropene","Z":"Cyclobutane"},"x":"Also asked in this set, where it is played (question 42586)"},
+{"i":68845,"s":"math","f":"SA","qt":"bonus","n":18,"q":"What is the least common multiple of the three numbers 21, 35, and 56?","a":{"t":"840"},"x":"Also asked in this set, where it is played (question 42589)"}
+]},
+{"rl": "DE5", "r": 10,"q":[
+{"i":68849,"s":"chem","f":"MC","qt":"tossup","n":10,"q":"Which of the following best describes a Grignard reagent?","a":{"t":"Hard nucleophile","l":"Y"},"c":{"W":"Hard electrophile","X":"Soft electrophile","Y":"Hard nucleophile","Z":"Soft nucleophile"},"x":"Also asked in this set, where it is played (question 42616)"},
+{"i":68850,"s":"chem","f":"MC","qt":"tossup","n":13,"q":"Which of the following substituted cyclohexanes would not possess any chiral centers?","a":{"t":"trans-1,4-dimethylcyclohexane","l":"Y"},"c":{"W":"trans-1,2-dimethylcyclohexane","X":"trans-1,3-dimethylcyclohexane","Y":"trans-1,4-dimethylcyclohexane","Z":"trans-1,5-dimethylcyclohexane"},"x":"Also asked in this set, where it is played (question 42622)"}
+]},
+{"rl": "Stanford DE 8", "r": 13, "u": "https://drive.google.com/file/d/1coKZY9ISfllnGHICHZYRpGXzQ7Zw7uJH/view","q":[
+{"i":42749,"s":"chem","f":"MC","qt":"bonus","n":10,"q":"At 25 °C, you attempt to add 0.50 moles of an ionic compound to 1.00 L of water, stirring until equilibrium is reached. Which of the following compounds will produce the largest boiling point elevation of the water?","a":{"t":"Rubidium chloride","l":"Y"},"c":{"W":"Sodium chloride","X":"Magnesium carbonate","Y":"Rubidium chloride","Z":"Strontium sulfide"},"x":"NaCl and RbCl both give 1.0 mol of ions so no unique largest boiling point elevation"}
+]},
+{"rl": "DE9", "r": 14,"q":[
+{"i":68882,"s":"bio","f":"SA","qt":"tossup","n":10,"q":"Identify all of the following three forms of reproduction that can be utilized by some species of sharks: 1) Oviparous; 2) Ovoviviparous; 3) Viviparous.","a":{"t":"All"},"x":"Also asked in this set, where it is played (question 42792)"}
+]}
+]

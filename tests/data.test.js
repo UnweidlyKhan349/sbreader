@@ -93,6 +93,13 @@ test('every visual question\'s images exist, and every image file is used', () =
       else used.add(im.f);
     }
   }
+  // a removed question keeps its pictures: the set and packet pages show it
+  const removedDir = path.join(ROOT, 'data/removed');
+  for (const f of fs.existsSync(removedDir) ? fs.readdirSync(removedDir) : []) {
+    for (const pk of JSON.parse(fs.readFileSync(path.join(removedDir, f), 'utf8'))) {
+      for (const q of pk.q || []) for (const im of q.im || []) if (fs.existsSync(path.join(imgDir, im.f))) used.add(im.f);
+    }
+  }
   const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.relative(imgDir, path.join(d, e.name))]));
   const unused = fs.existsSync(imgDir) ? walk(imgDir).filter((f) => !used.has(f)) : [];
   assert.deepStrictEqual(problems.slice(0, 10), []);
@@ -378,6 +385,17 @@ test('data/frequency.json holds each subject\'s current frequency list (node too
   for (const list of Object.values(lists)) assert.strictEqual(list.length, 50);
 });
 
+test('each subject\'s frequency-list page holds its current list (node tools/meta-counts.js)', () => {
+  const fs = require('fs');
+  const { expectedPages } = require('../tools/build-frequency-pages.js');
+  const pages = expectedPages();
+  assert.strictEqual(Object.keys(pages).length, 6);
+  for (const [f, html] of Object.entries(pages)) {
+    assert.strictEqual(fs.readFileSync(require('path').join(ROOT, f), 'utf8'), html, f + ' is out of date');
+    assert.strictEqual((html.match(/<tr><td>/g) || []).length, 50, f);
+  }
+});
+
 test("a frequency list's counts are what its Database links find", () => {
   const { SBData } = globalThis;
   const { questions } = loadCorpus();
@@ -389,4 +407,39 @@ test("a frequency list's counts are what its Database links find", () => {
       assert.strictEqual(found, count, `${subject}: ${answer}`);
     });
   }
+});
+
+// data/removed/<slug>.json: questions the packets have that aren't played,
+// shown only in the set list (tools/removed-restore.py, tools/keycheck.js).
+test('removed questions: their own tournament, an id the bank does not use, a reason, and counted in meta.json', () => {
+  const fs = require('fs');
+  const path = require('path');
+  const { fileStamp } = require('../tools/meta-counts.js');
+  const dir = path.join(ROOT, 'data/removed');
+  const tournaments = new Map(meta.tournaments.map((t) => [t.slug, t]));
+  const bankIds = new Set(raw.map((q) => q.i));
+  const seen = new Set();
+  const found = {};
+  const bad = (name, id) => (found[name] = found[name] || []).length < 10 && found[name].push(id);
+  for (const f of fs.readdirSync(dir)) {
+    const slug = f.replace(/\.json$/, '');
+    const t = tournaments.get(slug);
+    if (!t) { bad('file for a tournament not in meta.json', f); continue; }
+    let n = 0;
+    for (const p of JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))) {
+      for (const q of p.q) {
+        n++;
+        if (bankIds.has(q.i)) bad('id also in the bank', q.i);
+        if (seen.has(q.i)) bad('id twice', q.i);
+        seen.add(q.i);
+        if (typeof q.x !== 'string' || !q.x.trim()) bad('no reason (x)', q.i);
+        if (!['tossup', 'bonus'].includes(q.qt)) bad('unknown question type', q.i);
+        if (typeof q.q !== 'string' || !q.a || typeof q.a.t !== 'string') bad('no question or answer text', q.i);
+      }
+    }
+    if (t.removed !== n) bad('meta.json removed count (node tools/meta-counts.js)', slug);
+    if (t.rv !== fileStamp(`data/removed/${f}`)) bad('meta.json rv stamp (node tools/meta-counts.js)', slug);
+  }
+  for (const t of meta.tournaments) if (t.removed && !fs.existsSync(path.join(dir, t.slug + '.json'))) bad('meta.json counts removed questions with no file', t.slug);
+  assert.deepStrictEqual(found, {});
 });

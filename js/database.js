@@ -150,27 +150,7 @@
       });
       SBData.enhanceMultiSelect(tSelect);
 
-      // database?tournament=<slug>[,<slug>] (the set list's links)
-      // opens with those tournaments picked.
-      const wanted = (new URLSearchParams(location.search).get('tournament') || '')
-        .split(',').map((x) => x.trim()).filter((slug) => SBData.meta.tournaments.some((t) => t.slug === slug));
-      if (wanted.length) {
-        state.tournaments = new Set(wanted);
-        tSelect.setMultiValues(wanted);
-      }
-
       const searchBox = document.getElementById('searchBox');
-      // database?answer=<answer>&subject=<key>[&qtype=][&level=] (the
-      // frequency list's links): that answer's questions.
-      const url = new URLSearchParams(location.search);
-      if (url.get('answer')) {
-        searchBox.value = url.get('answer');
-        state.search = url.get('answer');
-        state.exactAnswer = SBData.answerKey({ answer: { text: url.get('answer') } });
-      }
-      [['subject', 'subjects'], ['qtype', 'qtypes'], ['level', 'levels']].forEach(([param, key]) => {
-        if (url.get(param)) state[key].add(url.get(param));
-      });
       const runSearch = () => {
         state.exactAnswer = '';
         state.search = searchBox.value;
@@ -178,14 +158,17 @@
         render();
       };
       searchBox.addEventListener('input', debounce(runSearch, 220));
-      searchBox.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); state.random = false; runSearch(); } });
-      document.getElementById('searchBtn').addEventListener('click', () => { state.random = false; runSearch(); });
+      // Search, Enter and Random are a new entry in the browser's history;
+      // typing and the filters only update the address.
+      searchBox.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); state.random = false; historyMode = 'push'; runSearch(); } });
+      document.getElementById('searchBtn').addEventListener('click', () => { state.random = false; historyMode = 'push'; runSearch(); });
       document.getElementById('randomBtn').addEventListener('click', () => {
         if (searchBox.value !== state.search) state.exactAnswer = '';
         state.search = searchBox.value;
         state.random = true;
         state.randomPick = null;
         state.page = 1;
+        historyMode = 'push';
         render();
       });
 
@@ -228,10 +211,18 @@
         state.yearRange = null;
         document.getElementById('includeUnlabeledRounds').checked = true;
         state.includeUnlabeled = true;
+        state.random = false;
+        historyMode = 'push';
         render();
       });
 
+      ui = { searchBox, typeRadios, ignoreOrder, exactWords, tSelect, includeUnlabeled: document.getElementById('includeUnlabeledRounds'), firstYear, lastYear };
+      applyAddress();
+      // Back and Forward go through the searches made.
+      window.addEventListener('popstate', () => { applyAddress(); historyMode = 'none'; render(); });
+
       ready = true;
+      historyMode = 'replace';
       render();
       SBData.prepareSearch();
     }).catch((err) => {
@@ -259,8 +250,107 @@
     });
   }
 
+  /* ----- The search in the page's address (since December 6, 2026) -----
+     As on QB Reader's database, the address always holds the search on
+     show, so copying it (or bookmarking it) brings back exactly that search:
+       database?query=mitosis&searchType=answer&subject=bio,chem&page=2
+     Only what differs from a fresh page is written:
+       query                the search box (answer: the same, matching only
+                            questions with that answer, as the frequency
+                            lists' links do)
+       searchType           question or answer (all, the default, isn't written)
+       ignoreWordOrder=false, exactWords=true
+       subject, qtype, format, level, visual, tournament
+                            the picked chips and tournaments, comma separated
+       minRound, maxRound, includeUnlabeled=false, minYear, maxYear
+       page                 the page of results (from 2)
+       randomize=true       Random (a fresh handful each time it's opened)
+     Search, Enter, Random, Clear all filters and the pager each add an
+     entry to the browser's history, so Back goes to the search before;
+     typing and the other filters update the address in place. The links
+     from before (database?tournament=, database?answer=&subject=) are of
+     this form and still work. "Hide answers" is a setting of this device
+     and stays out of the address. */
+  let historyMode = 'replace'; // how the next render records the address: 'push', 'replace' or 'none'
+  let applying = false;
+  let ui = null;
+  const LIST_PARAMS = [['subject', 'subjects'], ['qtype', 'qtypes'], ['format', 'formats'], ['level', 'levels'], ['visual', 'visuals'], ['tournament', 'tournaments']];
+  function roundTop() { return parseInt(document.getElementById('roundMax').max, 10) || 1; }
+  function addressQuery() {
+    const out = [];
+    // Readable: spaces as +, commas as they are.
+    const add = (k, v) => out.push(k + '=' + encodeURIComponent(String(v)).replace(/%20/g, '+').replace(/%2C/gi, ','));
+    if (state.search) add(state.exactAnswer ? 'answer' : 'query', state.search);
+    if (state.searchType !== 'all') add('searchType', state.searchType);
+    if (!state.ignoreWordOrder) add('ignoreWordOrder', 'false');
+    if (state.exactWords) add('exactWords', 'true');
+    LIST_PARAMS.forEach(([k, key]) => { if (state[key].size) add(k, [...state[key]].join(',')); });
+    if (roundSliderApi) {
+      const [lo, hi] = roundSliderApi.getRange();
+      if (lo > 1) add('minRound', lo);
+      if (hi < roundTop()) add('maxRound', hi);
+    }
+    if (!state.includeUnlabeled) add('includeUnlabeled', 'false');
+    if (state.yearRange) {
+      if (state.yearRange[0] > ui.firstYear) add('minYear', state.yearRange[0]);
+      if (state.yearRange[1] < ui.lastYear) add('maxYear', state.yearRange[1]);
+    }
+    if (state.random) add('randomize', 'true');
+    else if (state.page > 1) add('page', state.page);
+    return out.join('&');
+  }
+  function updateAddress() {
+    const mode = historyMode;
+    historyMode = 'replace';
+    if (mode === 'none' || !ui) return;
+    const qs = addressQuery();
+    const want = location.pathname + (qs ? '?' + qs : '') + location.hash;
+    if (want === location.pathname + location.search + location.hash) return;
+    try { history[mode === 'push' ? 'pushState' : 'replaceState'](null, '', want); } catch (e) { /* the address stays */ }
+  }
+  // Sets the filters and the form from the address (on opening the page,
+  // and on Back or Forward).
+  function applyAddress() {
+    const url = new URLSearchParams(location.search);
+    const list = (k) => (url.get(k) || '').split(',').map((x) => x.trim()).filter(Boolean);
+    const int = (k) => { const n = parseInt(url.get(k), 10); return Number.isFinite(n) ? n : null; };
+    const clamp = (n, lo, hi) => Math.min(hi, Math.max(lo, n));
+    const known = {
+      subjects: subjectItems, qtypes: qtypeItems, formats: formatItems, levels: levelItems, visuals: visualItems,
+      tournaments: SBData.meta.tournaments.map((t) => ({ value: t.slug })),
+    };
+    applying = true;
+    try {
+      LIST_PARAMS.forEach(([k, key]) => { state[key] = new Set(list(k).filter((v) => known[key].some((i) => i.value === v))); });
+      ui.tSelect.setMultiValues([...state.tournaments]);
+      const answer = url.get('answer') || '';
+      state.search = answer || url.get('query') || '';
+      state.exactAnswer = answer ? SBData.answerKey({ answer: { text: answer } }) : '';
+      ui.searchBox.value = state.search;
+      state.searchType = ['question', 'answer'].includes(url.get('searchType')) ? url.get('searchType') : 'all';
+      ui.typeRadios.forEach((r) => { r.checked = r.value === state.searchType; });
+      state.ignoreWordOrder = url.get('ignoreWordOrder') !== 'false';
+      ui.ignoreOrder.checked = state.ignoreWordOrder;
+      state.exactWords = url.get('exactWords') === 'true';
+      ui.exactWords.checked = state.exactWords;
+      state.includeUnlabeled = url.get('includeUnlabeled') !== 'false';
+      ui.includeUnlabeled.checked = state.includeUnlabeled;
+      roundSliderApi.setMax(SBData.maxRoundFor(state.tournaments));
+      const top = roundTop();
+      const rLo = clamp(int('minRound') || 1, 1, top);
+      roundSliderApi.setRange(rLo, clamp(int('maxRound') || top, rLo, top));
+      const yLo = clamp(int('minYear') || ui.firstYear, ui.firstYear, ui.lastYear);
+      yearSliderApi.setRange(yLo, clamp(int('maxYear') || ui.lastYear, yLo, ui.lastYear));
+      state.random = url.get('randomize') === 'true';
+      state.randomPick = null;
+      state.page = Math.max(1, int('page') || 1);
+    } finally {
+      applying = false;
+    }
+  }
+
   function render() {
-    if (!ready) return;
+    if (!ready || applying) return;
     syncChipVisuals();
     if (roundSliderApi) {
       const moved = roundSliderApi.setMax(SBData.maxRoundFor(state.tournaments));
@@ -313,12 +403,14 @@
     }
 
     renderPagination(totalPages);
+    updateAddress();
   }
 
   // Changes page from the pager under the results and, as on QB Reader,
   // scrolls back up to the first result (just under the result count).
   function goToPage(n) {
     state.page = n;
+    historyMode = 'push';
     render();
     const top = document.getElementById('resultCount').getBoundingClientRect().top + window.scrollY - 100;
     if (window.scrollY > top) window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });

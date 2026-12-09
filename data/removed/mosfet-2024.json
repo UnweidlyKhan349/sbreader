@@ -1,0 +1,8 @@
+[
+{"rl": "Round11", "r": 11,"q":[
+{"i":71118,"s":"phys","f":"SA","qt":"tossup","n":14,"q":"What law states that two systems in thermal equilibrium with a third system are also in thermal equilibrium with each other?","a":{"t":"ZEROTH LAW OF THERMODYNAMICS"},"x":"Also asked in this set, where it is played (question 45088)"}
+]},
+{"rl": "MOSFET Round 12", "r": 12, "u": "https://drive.google.com/file/d/17OcUP2Zf-kjTm1jc2mC4gPIAS-S3QLnB/view","q":[
+{"i":41231,"s":"phys","f":"SA","qt":"bonus","n":6,"q":"Researchers at UW Madison are studying supersymmetric string theories, specifically M theory. One drawback to this theory is that it can only explain quantum gravity in a universe with 11 spatial dimensions. Researchers have attempted to explain this apparent discrepancy with our universe by conjecturing that the extra dimensions are curled up in our universe, in what theoretical structures?","a":{"t":"Branes","ac":["CALABI-YAU MEMBRANES"]},"x":"M theory has 10 space and 1 time dimension, and the extra dimensions are curled up in Calabi-Yau manifolds, not branes"}
+]}
+]

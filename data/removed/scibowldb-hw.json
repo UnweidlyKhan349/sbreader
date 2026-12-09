@@ -1,0 +1,92 @@
+[
+{"rl": "Astronomy", "r": null, "u": "https://scibowldb.com/tossup/5506","q":[
+{"i":124915,"qt":"tossup","n":65,"s":"ess","f":"SA","q":"Where is the Great Dark Spot located?","a":{"t":"Neptune"},"x":"Also asked in scibowl.com Submissions, where it is played (question 120600)"}
+]},
+{"rl": "Biology", "r": null, "u": "https://scibowldb.com/bonus/5951","q":[
+{"i":93167,"s":"bio","f":"MC","qt":"bonus","n":41,"q":"Diatoms are:","c":{"W":"bacteria","X":"twinned crystals","Y":"seaweed","Z":"algae"},"a":{"t":"algae","l":"Z"},"x":"Also asked in NSB Regs, where it is played (question 56305)"}
+]},
+{"rl": "Chemistry", "r": null, "u": "https://scibowldb.com/bonus/6026","q":[
+{"i":93175,"s":"chem","f":"MC","qt":"bonus","n":2,"q":"The IUPAC name for formaldehyde is","c":{"W":"methanone.","X":"acetal.","Y":"methanal.","Z":"propanone."},"a":{"t":"methanal.","l":"Y"},"x":"Also asked in NESB, where it is played (question 20041)"}
+]},
+{"rl": "Chemistry", "r": null, "u": "https://scibowldb.com/tossup/6066","q":[
+{"i":93177,"s":"chem","f":"SA","qt":"tossup","n":5,"q":"Arrange the following 4 bonds in order of INCREASING bond lengths: C−C; C=C; C≡C; C–H","a":{"t":"C–H; C≡C; C=C; C−C"},"x":"Also asked in NSB Regs, where it is played (question 58307)"}
+]},
+{"rl": "Earth Science", "r": null, "u": "https://scibowldb.com/tossup/6441","q":[
+{"i":96295,"s":"ess","f":"MC","qt":"tossup","n":23,"q":"All of the following are examples of chemically precipitated sedimentary rock except:","c":{"W":"limestone","X":"sandstone","Y":"dolomite","Z":"marble"},"a":{"t":"sandstone","l":"X"},"x":"Both sandstone (clastic) and marble (metamorphic) are not chemically precipitated rocks."}
+]},
+{"rl": "Energy", "r": null, "u": "https://scibowldb.com/bonus/6451","q":[
+{"i":96296,"s":"ess","f":"MC","qt":"bonus","n":4,"q":"Which of the following is considered a renewable resource?","c":{"W":"Coal fired power plant","X":"Hydroelectric dam","Y":"Combustion turbine facility","Z":"Nuclear fission power plant"},"a":{"t":"Hydroelectric dam","l":"X"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 92112)"}
+]},
+{"rl": "Energy", "r": null, "u": "https://scibowldb.com/tossup/6453","q":[
+{"i":96297,"s":"phys","f":"MC","qt":"tossup","n":5,"q":"What is the theoretical limit of the efficiency of a single-crystal single-junction cell in a photovoltaic system?","c":{"W":"9 percent","X":"29 percent","Y":"79 percent","Z":"99 percent"},"a":{"t":"29 percent","l":"X"},"x":"Also asked in NESB, where it is played (question 19620)"}
+]},
+{"rl": "Energy", "r": null, "u": "https://scibowldb.com/tossup/6455","q":[
+{"i":96299,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"What state in the United States has the most nuclear power plants?","c":{"W":"New York","X":"Illinois","Y":"Pennsylvania","Z":"South Carolina"},"a":{"t":"Illinois","l":"X"},"x":"Not science (practice-set rule)"}
+]},
+{"rl": "Energy", "r": null, "u": "https://scibowldb.com/bonus/6455","q":[
+{"i":93201,"s":"energy","f":"MC","qt":"bonus","n":8,"q":"What percent of U.S. electricity is generated from nuclear power?","c":{"W":"5%","X":"10%","Y":"20%","Z":"45%"},"a":{"t":"20%","l":"Y"},"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Energy", "r": null, "u": "https://scibowldb.com/bonus/6466","q":[
+{"i":96303,"s":"phys","f":"MC","qt":"bonus","n":16,"q":"In a typical power plant used to generate electricity in the U.S., the percentage of energy in the fuel that is converted to electricity is about:","c":{"W":"99 percent","X":"50 percent","Y":"35 percent","Z":"10 percent"},"a":{"t":"35 percent","l":"Y"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 91946)"}
+]},
+{"rl": "Energy", "r": null, "u": "https://scibowldb.com/bonus/6467","q":[
+{"i":96304,"s":"ess","f":"MC","qt":"bonus","n":17,"q":"Of the energy used in the United States, about what percent is provided by hydroelectric power?","c":{"W":"4%","X":"20%","Y":"50%","Z":"75%"},"a":{"t":"4%","l":"W"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 91674)"}
+]},
+{"rl": "Energy", "r": null, "u": "https://scibowldb.com/tossup/6469","q":[
+{"i":96306,"s":"chem","f":"MC","qt":"tossup","n":20,"q":"The use of which of the following energy sources does not normally produce nitrogen oxides as a byproduct?","c":{"W":"gasoline","X":"coal","Y":"nuclear","Z":"natural gas"},"a":{"t":"nuclear","l":"Y"},"x":"Also asked in NESB, where it is played (question 19774)"}
+]},
+{"rl": "Energy", "r": null, "u": "https://scibowldb.com/bonus/6469","q":[
+{"i":93208,"s":"energy","f":"MC","qt":"bonus","n":21,"q":"What country generates the most electricity from nuclear power?","c":{"W":"Japan","X":"United States","Y":"France","Z":"Russia"},"a":{"t":"United States","l":"X"},"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Math", "r": null, "u": "https://scibowldb.com/bonus/6508","q":[
+{"i":93232,"s":"math","f":"SA","qt":"bonus","n":25,"q":"Solve the following equation for x: –10 |(x + 2)| = –50","a":{"t":"3 AND –7"},"x":"Also asked in NSB Regs, where it is played (question 57663)"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/6744","q":[
+{"i":93310,"s":"phys","f":"MC","qt":"tossup","n":27,"q":"Which of the following is an example of secondary storage in most modern computers?","c":{"W":"RAM","X":"hard drives","Y":"DRAM","Z":"CDs"},"a":{"t":"hard drives","l":"X"},"x":"both hard drives and CDs are secondary storage, so two choices are correct"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/6967","q":[
+{"i":93723,"s":"phys","f":"SA","qt":"tossup","n":458,"q":"The Sun is a white star. Why does it appear yellow when seen from the Earth?","a":{"t":"RAYLEIGH SCATTERING REMOVES THE SHORTER (BLUE) WAVELENGTHS FROM ITS DIRECT LIGHT","ac":["RAYLEIGH SCATTERING","BLUE LIGHT IS SCATTERED"]},"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/6967","q":[
+{"i":93724,"s":"phys","f":"SA","qt":"bonus","n":459,"q":"Why does the Sun appear red as it grows closer to the horizon?","a":{"t":"ITS LIGHT CROSSES MORE AIR, SO MORE OF THE SHORTER WAVELENGTHS ARE SCATTERED AWAY","ac":["RAYLEIGH SCATTERING","MORE RAYLEIGH SCATTERING","MORE ATMOSPHERE SCATTERS THE SHORTER WAVELENGTHS"]},"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/6994","q":[
+{"i":93772,"s":"phys","f":"SA","qt":"tossup","n":508,"q":"Time travel to the past is believed to be impossible because of the existence of temporal paradoxes. Describe the most famous of these paradoxes, the grandfather paradox.","a":{"t":"IF A MAN WENT BACK IN TIME AND ACCIDENTALLY (OR NOT) KILLED HIS GRANDFATHER BEFORE MEETING HIS GRANDMOTHER, THEN HE WOULD HAVE NEVER BEEN CONCEIVED AND WOULD HAVE NEVER BEEN ABLE TO GO BACK IN TIME AND KILL HIS GRANDFATHER","ac":["A TIME TRAVELER WHO KILLS HIS GRANDFATHER WOULD NEVER BE BORN, SO COULD NOT GO BACK TO KILL HIM"]},"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7088","q":[
+{"i":96349,"s":"phys","f":"MC","qt":"bonus","n":693,"q":"If materials become superconducting when cooled, any magnetic field will be expelled. This is called:","c":{"W":"diamagnetism","X":"repulsion","Y":"the Landow Effect","Z":"the Meissner effect"},"a":{"t":"the Meissner effect","l":"Z"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 92998)"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7112","q":[
+{"i":93990,"s":"phys","f":"MC","qt":"bonus","n":739,"q":"If Bob continues to tumble frictionlessly down a ramp with height 2.4 meters, what is his final speed at the bottom of the hill?","c":{"W":"4 M/S","X":"6 M/S","Y":"8 M/S","Z":"10 M/S"},"a":{"t":"8 M/S","l":"Y"},"x":"Refers to Bob from a previous question and gives no initial speed, so it cannot be answered alone"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7169","q":[
+{"i":96355,"s":"phys","f":"SA","qt":"bonus","n":847,"q":"State the Zeroth Law of Thermodynamics.","a":{"t":"IF TWO SYSTEMS ARE EACH IN THERMAL EQUILIBRIUM WITH A THIRD, THEY ARE IN THERMAL EQUILIBRIUM WITH EACH OTHER","ac":["SYSTEMS IN THERMAL EQUILIBRIUM WITH A THIRD SYSTEM ARE IN THERMAL EQUILIBRIUM WITH EACH OTHER"]},"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7245","q":[
+{"i":94233,"s":"phys","f":"SA","qt":"bonus","n":992,"q":"What is the main difference between refracting and reflecting telescopes?","a":{"t":"REFRACTING TELESCOPES USE ONLY LENSES, BUT REFLECTING TELESCOPES USE MIRRORS AND LENSES","ac":["REFRACTING TELESCOPES USE LENSES, REFLECTING TELESCOPES USE MIRRORS"]},"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7376","q":[
+{"i":94473,"s":"phys","f":"MC","qt":"bonus","n":1240,"q":"The particle is now replaced with a 10 m plank moving at exactly the same speed. What is the plank’s length according to the stationary observer?","c":{"W":"3 m","X":"6 m","Y":"9 m","Z":"10 m"},"a":{"t":"6 m","l":"X"},"x":"Refers to the previous question's particle and speed (\"same speed\") which is not given"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/7393","q":[
+{"i":96371,"s":"phys","f":"SA","qt":"tossup","n":1272,"q":"What is the SI unit of inductance?","a":{"t":"HENRY"},"x":"Also asked in NSB MS Regs, where it is played (question 85222)"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7458","q":[
+{"i":96381,"s":"phys","f":"MC","qt":"bonus","n":1393,"q":"The area under the velocity-time curve between two time intervals","c":{"W":"is the displacement","X":"is the velocity","Y":"is the acceleration","Z":"has no physical significance"},"a":{"t":"is the displacement","l":"W"},"x":"Also asked in CSUB, where it is played (question 50218)"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7520","q":[
+{"i":94719,"s":"phys","f":"SA","qt":"bonus","n":1506,"q":"How long is this projectile in the air, to 1 decimal place (taking g = 10 m/s^2)?","a":{"t":"2.0 SECONDS","ac":["2.0","2"]},"x":"Refers to \"this projectile\" from the previous question; no data given"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7552","q":[
+{"i":96399,"s":"phys","f":"MC","qt":"bonus","n":1562,"q":"The wave nature of electrons was EXPERIMENTALLY verified by:","c":{"W":"Einstein","X":"Davisson and Germer","Y":"Balmer","Z":"Bohr"},"a":{"t":"Davisson and Germer","l":"X"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 92733)"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/7560","q":[
+{"i":94780,"s":"phys","f":"SA","qt":"tossup","n":1577,"q":"How are the amplitudes of the electric field and the magnetic field in light related?","a":{"t":"THE ELECTRIC FIELD AMPLITUDE IS c TIMES THE MAGNETIC FIELD AMPLITUDE","ac":["E = cB","E/B = c"]},"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/7576","q":[
+{"i":96401,"s":"phys","f":"SA","qt":"tossup","n":1608,"q":"A closed 2-liter container holds 3 moles of an ideal gas. If 200 Joules of heat is added, what is the change in internal energy of the system?","a":{"t":"200 JOULES"},"x":"Also asked in CSUB, where it is played (question 50259)"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/7684","q":[
+{"i":94995,"s":"phys","f":"SA","qt":"tossup","n":1805,"q":"Light, with a frequency f, is incident on a photoemissive metal. It is observed that electrons are emitted with both minimal and maximum kinetic energies. By name or number, identify all of the following four actions that can be done to increase the maximum kinetic energy of the emitted electrons. I. Increase the intensity of the incident light II. Increase the frequency of the incident light III. Decrease the frequency of the incident light IV. Decrease the work function by using a different metal","a":{"t":"II AND IV","ac":["2 AND 4"]},"x":"Also asked in Mira Loma Question Database, where it is played"}
+]}
+]
