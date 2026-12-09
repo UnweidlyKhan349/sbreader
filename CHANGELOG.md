@@ -440,3 +440,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Play and Multiplayer: the question's label sets its parts apart with hyphens ("Trio Online Math Bowl 2026 - Round Robin 2 - Toss-up 13"), and Play's is the same size as Multiplayer's.
 - Multiplayer: changing your answer on one question, then on another, adds a new log line for the second instead of rewriting the first.
 - The Google site-verification file is gone from the site.
+- Subjects: 441 questions are in a better subject after a screen of the whole bank and two readings (the isomers of butane were under Biology, the Stefan-Boltzmann law under Earth & Space, Kepler's third law under Physics). Energy now has 3,017 questions.

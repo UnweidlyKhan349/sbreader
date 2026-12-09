@@ -139,7 +139,7 @@
 {"i":52782,"s":"math","f":"SA","qt":"tossup","n":23,"q":"At the bank, Al exchanged a $10 bill for an equal number of nickels, dimes, and quarters. How many of each type of coin did Al receive?","a":{"t":"25"}},
 {"i":52783,"s":"math","f":"SA","qt":"bonus","n":23,"q":"Emma the playground bandit wants to steal candy from the 10 children sitting on a bench. This time, she can steal from any number of children she wants, but she still can't steal from any two children sitting next to each other. In how many different ways can she do this?","a":{"t":"144"}}]},
 {"rl":"RR3","r":3,"u":"https://speriphery.com/query","q":[
-{"i":74091,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"EVIL King Henry really wants to have a boy. He will have five children, each with an equal chance of being a boy or a girl. What are the chances he will have exactly one boy?","a":{"t":"5/32"}}]},
+{"i":74091,"s":"math","f":"SA","qt":"bonus","n":1,"q":"EVIL King Henry really wants to have a boy. He will have five children, each with an equal chance of being a boy or a girl. What are the chances he will have exactly one boy?","a":{"t":"5/32"}}]},
 {"rl":"RR4","r":4,"u":"https://docs.google.com/document/d/1NVRNr-nRXVQW6AefNX6r7MeJBYF2Tjc5p6SzFgllOz0/edit","q":[
 {"i":52784,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"By name or number, identify all of the following five clades that did NOT come about during the Cambrian explosion. 1. Eutherians 2. Tunicates 3. Reptiles 4. Gastropods 5. Crustaceans","a":{"t":"1 AND 3"}},
 {"i":52785,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"What is the term used to describe an organism with more than two sets of chromosomes, its polyploidy being derived from the asexual reproduction of a sterile hybrid?","a":{"t":"ALLOPOLYPLOID","rj":["autopolyploid"]}},
