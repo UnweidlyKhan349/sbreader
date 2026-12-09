@@ -22,11 +22,17 @@ Ask: **what does a player need to know to answer?** File the question under that
 - Astronomy is `ess`. Space technology as technology (what rocket, what spacecraft company) is `energy`; what a mission found about a planet is `ess`.
 - Computer science is `energy`, unless it is really a math question (binary arithmetic, logic, counting) — then `math`.
 
+- **The packet's own label counts.** Where the packet printed a subject (`printed` below), keep it whenever the question fits it, even if it also fits another subject: a Heisenberg question in a chemistry packet stays `chem`, a thermodynamics-of-reactions question in a physics packet stays `phys`. Move it only when it belongs to the other subject at least as much and plainly fits the printed one poorly (an enzyme question printed under Chemistry, a Kepler's-laws question printed under Physics, a heat-of-vaporization question printed under Biology). `printed: other` means the packet's section was Energy, General Science, Physical Science or similar; `printed: none` means no label was found. Those are placed by the rules above alone.
+- **A lead-in about a lab is not the subject.** "Researchers at Argonne National Laboratory are studying…" is judged by what the question then asks.
+- **Rule for trivia** (geography, minor history, biography, policy, agencies, products, statistics about people): `energy`, unless the science is the point (plate boundaries and the features they make, other planets' features, oceans, weather and climate even when a place is named, who made or proposed a major piece of science together with the idea itself, a Nobel question whose answer is the science).
+
 Most questions are already right. Change a subject only when you are confident the current one is wrong.
 
 ## Input
 
-One question per line: `id | current subject | section | Q: question | CHOICES: … | KEY: answer`
+One question per line: `id | current subject | printed: <packet's label> | screen: <subject> | Q: question | CHOICES: … | KEY: answer`
+
+Every question in your chunk was picked out by a word-count model (`tools/subject-screen.js`) because its words look like the `screen:` subject's. The model knows words, not science, and is wrong more often than right here: it reads "energy" or "work" as physics, any element name as chemistry, any lab lead-in as its field. Treat it as the reason the question is in front of you, nothing more.
 
 ## Output
 
@@ -39,3 +45,15 @@ id|new subject|short reason
 `new subject` is one of `bio`, `chem`, `phys`, `math`, `ess`, `energy`. Leave a question out when its subject is right. Do not put `|` inside the reason.
 
 Read every line of the input file (in parts with the Read tool if needed). When done, your final reply must be only the word DONE.
+
+## Second reader (verifier)
+
+A second reader gets the moves the first reader proposed: `id | current subject | printed: … | proposed: <subject> | first reader's reason | Q: … | CHOICES: … | KEY: …`. Read the question yourself under the same rules, then write one line per question:
+
+```
+id|agree
+id|disagree|short reason
+id|other|<subject>|short reason
+```
+
+`other` is for a question that should move, but to a different subject than proposed. Read every line. When done, your final reply must be only the word DONE.

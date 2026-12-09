@@ -398,13 +398,14 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 .room-history { border-top: .5px solid var(--bs-border-color); margin-top: 1rem; padding-top: .5rem; }
 /* The question label links to the packet once the question is over. */
 /* Above the question: the statline keeps its one line, and the question's
-   source sits at the right, bold and a little smaller than the question, its
-   parts set apart with dots, wrapping into even lines when the set's name is
-   long; underlined only once it's the link to the packet (until December 1,
-   2026 it was underlined throughout, squeezing the statline). */
+   source sits at the right, bold and the size of the question as in
+   Multiplayer (Play's was a little smaller until December 9, 2026), its
+   parts set apart with hyphens, wrapping into even lines when the set's name
+   is long; underlined only once it's the link to the packet (until December
+   1, 2026 it was underlined throughout, squeezing the statline). */
 .statline-row { gap: 0 2rem; }
 .statline-row #statline { flex: 0 0 auto; white-space: nowrap; }
-.statline-row #questionMetadata, .statline-row #mpQuestionMetadata { flex: 1 1 0; min-width: 0; padding-left: 0 !important; text-wrap: balance; font-size: .925em; }
+.statline-row #questionMetadata, .statline-row #mpQuestionMetadata { flex: 1 1 0; min-width: 0; padding-left: 0 !important; text-wrap: balance; }
 #questionInfo, #mpQuestionInfo { font-weight: 700; color: var(--bs-body-color); }
 /* Once the question is done its source becomes the link to the packet:
    bold and underlined, in the body colour, as before December 1, 2026. */

@@ -2388,13 +2388,17 @@
       recolorBuzzLine(playerId, correct); renderOverrideLinkSoon();
       // (Someone else's override changing this player's grade gets no line:
       // the colours and scores show it.)
-      // A player flipping their answer back and forth rewrites the line on
-      // top ("changed their answer to ...") rather than adding another.
+      // A player flipping their answer on this question back and forth
+      // rewrites the line on top ("changed their answer to ...") rather than
+      // adding another; a change on another question always gets its own
+      // line (until December 9, 2026 any of the player's lines on top was
+      // rewritten, whichever question it was about).
       if (!by || by === playerId) {
+        const key = `${playerId}:${game.index}`;
         const top = historyEl().firstElementChild;
         const li = logEvent(playerName(playerId), `changed their answer to ${correct ? 'correct' : 'incorrect'}`);
-        li.dataset.answerChange = playerId;
-        if (top && top.dataset.answerChange === playerId) top.remove();
+        li.dataset.answerChange = key;
+        if (top && top.dataset.answerChange === key) top.remove();
       }
     }
     else finishBuzzLine(playerId, playerName(playerId), correct, userText, close);
@@ -2469,7 +2473,8 @@
     });
     const by = msg.changes.find((c) => c.pid === msg.by);
     // The same player flipping the same earlier answer again rewrites the
-    // line on top rather than adding another.
+    // line on top rather than adding another; a different question gets a
+    // new line.
     if (by) {
       const key = `${by.pid}:${msg.idx}`;
       const top = historyEl().firstElementChild;

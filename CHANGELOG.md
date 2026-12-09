@@ -437,3 +437,6 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Grading: a bare number in the unit the question asks in is right for a key written with another prefix, so `5000` passes for `5 kJ` on "how many joules" and `0.0000405` for `40.5 μJ` on a question "in joules".
 - Play and Multiplayer: the shortcut list reads "q = toggle correct", in lowercase like the other lines.
 - The site no longer serves CLAUDE.md (the notes for coding agents) at sbreader.org/CLAUDE.md.
+- Play and Multiplayer: the question's label sets its parts apart with hyphens ("Trio Online Math Bowl 2026 - Round Robin 2 - Toss-up 13"), and Play's is the same size as Multiplayer's.
+- Multiplayer: changing your answer on one question, then on another, adds a new log line for the second instead of rewriting the first.
+- The Google site-verification file is gone from the site.

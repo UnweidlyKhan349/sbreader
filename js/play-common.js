@@ -197,11 +197,11 @@
   // "AVES 2 RR 3 Toss-up 12" above the question ("... of 25" in a set). Once the question is over it links
   // to the packet (underlined, in the text colour) when there is one.
   // opts: SBData.sourceLabelFor's ({ ofPacket }).
-  // The set, packet and question are set apart with dots ("Mira Loma
-  // Question Database · Science Bowl School Year 2010-11 Question Set 1 ·
-  // Toss-up 12"; spaces only until December 1, 2026, when a long set and
-  // packet name ran together).
-  const INFO_SEP = ' · ';
+  // The set, packet and question are set apart with hyphens ("Trio Online
+  // Math Bowl 2026 - Round Robin 2 - Toss-up 13"; spaces only until
+  // December 1, 2026, when a long set and packet name ran together, then
+  // dots until December 9, 2026).
+  const INFO_SEP = ' - ';
   function questionInfoLabel(q, opts) { return SBData.sourceLabelFor(q, INFO_SEP, opts); }
   function linkQuestionInfo(el, q, url, opts) {
     const label = questionInfoLabel(q, opts);
