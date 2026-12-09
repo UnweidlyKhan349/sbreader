@@ -2084,7 +2084,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7146","q":[
 {"i":94055,"s":"phys","f":"MC","qt":"bonus","n":806,"q":"An increase of 3 decibels corresponds to what multiplicative increase in the power density of a sound?","c":{"W":"2 times","X":"3 times","Y":"30 times","Z":"1000 times"},"a":{"t":"2 times","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7147","q":[
-{"i":94056,"s":"ess","f":"MC","qt":"tossup","n":807,"q":"Which of the following phrases is associated with Fermi's Paradox?","c":{"W":"Why are we here?","X":"Why is the sky dark at night?","Y":"Are we alone?","Z":"Where are they?"},"a":{"t":"Where are they?","l":"Z"}}]},
+{"i":94056,"s":"phys","f":"MC","qt":"tossup","n":807,"q":"Which of the following phrases is associated with Fermi's Paradox?","c":{"W":"Why are we here?","X":"Why is the sky dark at night?","Y":"Are we alone?","Z":"Where are they?"},"a":{"t":"Where are they?","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7147","q":[
 {"i":94057,"s":"energy","f":"MC","qt":"bonus","n":808,"q":"Which of the following is true about Universal Time?","c":{"W":"it is synonymous with sidereal time","X":"it is synonymous with International Atomic Time","Y":"it is now offset by about 30 seconds from mean solar time","Z":"it is a modern replacement for Greenwich Mean Time"},"a":{"t":"it is a modern replacement for Greenwich Mean Time","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7148","q":[
@@ -2638,7 +2638,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7294","q":[
 {"i":94325,"s":"energy","f":"MC","qt":"tossup","n":1085,"q":"Physics nobel prize winner Nils Dalén was known mainly for his work concerning","c":{"W":"equations of state for non-ideal gases","X":"light fixtures designed for lighthouses","Y":"theory of electron flow in electric current","Z":"wireless transmission across large bodies of water"},"a":{"t":"light fixtures designed for lighthouses","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7294","q":[
-{"i":94326,"s":"chem","f":"SA","qt":"bonus","n":1086,"q":"Carbide lamps, which operate on the same principles as Dalén lights, use what hydrocarbon as fuel?","a":{"t":"ACETYLENE","ac":["ETHYNE"]}}]},
+{"i":94326,"s":"phys","f":"SA","qt":"bonus","n":1086,"q":"Carbide lamps, which operate on the same principles as Dalén lights, use what hydrocarbon as fuel?","a":{"t":"ACETYLENE","ac":["ETHYNE"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7295","q":[
 {"i":94327,"s":"phys","f":"MC","qt":"tossup","n":1087,"q":"Liquid mirrors most often employ what liquid as the medium of rotation?","c":{"W":"gallium","X":"bromine","Y":"mercury","Z":"arsenic"},"a":{"t":"mercury","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7295","q":[
@@ -3078,7 +3078,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7411","q":[
 {"i":94536,"s":"phys","f":"MC","qt":"bonus","n":1307,"q":"Two long parallel wires are separated by a distance d. One wire, on the left side of the plane, carries a steady current I into the plane of the page, and the other wire, on the right side of the plane, carries an equal steady current I out of the page. The net magnetic field at a point halfway between the wires will point in which direction?","c":{"W":"Out of the page","X":"Into the page","Y":"Downwards","Z":"Upwards"},"a":{"t":"Downwards","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7412","q":[
-{"i":94537,"s":"math","f":"SA","qt":"tossup","n":1308,"q":"A scale in which the data is arranged simply by rank and not by relative size or degree of difference between the items measured is said to be this. An example would be the Mohs Hardness Scale, while the Decibel Scale would not be an example. What is this type of scale called?","a":{"t":"ORDINAL SCALE"}}]},
+{"i":94537,"s":"phys","f":"SA","qt":"tossup","n":1308,"q":"A scale in which the data is arranged simply by rank and not by relative size or degree of difference between the items measured is said to be this. An example would be the Mohs Hardness Scale, while the Decibel Scale would not be an example. What is this type of scale called?","a":{"t":"ORDINAL SCALE"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7412","q":[
 {"i":94538,"s":"phys","f":"SA","qt":"bonus","n":1309,"q":"This is an additional scale which allows a distance or angle measurement to be read more precisely than directly reading a uniformly-divided straight or circular measurement scale. It is a sliding secondary scale on a ruler that is used to indicate where the measurement lies when it is in between two of the marks on the main scale. What is it?","a":{"t":"VERNIER SCALE","ac":["VERNIER","VERNIER CALIPER SCALE"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7413","q":[
@@ -3168,7 +3168,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7436","q":[
 {"i":94577,"s":"phys","f":"MC","qt":"tossup","n":1352,"q":"What is the CGS unit for the magnetic flux?","c":{"W":"Gauss","X":"Henry","Y":"Maxwell","Z":"Tesla"},"a":{"t":"Maxwell","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7436","q":[
-{"i":94578,"s":"bio","f":"SA","qt":"bonus","n":1353,"q":"What is the name for the ability in animals, such as birds, that allow them to detect the presence of a magnetic field, and possibly perceive its direction, altitude, or location?","a":{"t":"MAGNETOCEPTION","ac":["MAGNETORECEPTION"]}}]},
+{"i":94578,"s":"phys","f":"SA","qt":"bonus","n":1353,"q":"What is the name for the ability in animals, such as birds, that allow them to detect the presence of a magnetic field, and possibly perceive its direction, altitude, or location?","a":{"t":"MAGNETOCEPTION","ac":["MAGNETORECEPTION"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7437","q":[
 {"i":94579,"s":"phys","f":"MC","qt":"tossup","n":1354,"q":"Doubling the cross-sectional area of a piece of wire has what effect on the current at the same voltage?","c":{"W":"It is halved","X":"It is doubled","Y":"It is squared","Z":"It is unaffected"},"a":{"t":"It is doubled","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7437","q":[
@@ -3498,7 +3498,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7528","q":[
 {"i":96391,"s":"phys","f":"SA","qt":"tossup","n":1519,"q":"What is the name for the ratio of the focal length of a lens to its diameter?","a":{"t":"F-NUMBER","ac":["focal ratio"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7528","q":[
-{"i":94731,"s":"bio","f":"MC","qt":"bonus","n":1520,"q":"What is the name for the condition where a person is able to focus on nearby objects but not faraway objects?","c":{"W":"Astigmatism","X":"Hyperopia","Y":"Presbyopia","Z":"Myopia"},"a":{"t":"Myopia","l":"Z"}}]},
+{"i":94731,"s":"phys","f":"MC","qt":"bonus","n":1520,"q":"What is the name for the condition where a person is able to focus on nearby objects but not faraway objects?","c":{"W":"Astigmatism","X":"Hyperopia","Y":"Presbyopia","Z":"Myopia"},"a":{"t":"Myopia","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7529","q":[
 {"i":94732,"s":"phys","f":"MC","qt":"tossup","n":1521,"q":"Which of the following equations describes the relativistic kinetic energy of a system, where K is the Lorentz Factor, m is mass, and s is the speed of light squared.","c":{"W":"ms","X":"Kms","Y":"(K-1)ms","Z":"(1-K)ms"},"a":{"t":"(K-1)ms","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7529","q":[
@@ -3576,7 +3576,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7550","q":[
 {"i":96398,"s":"phys","f":"MC","qt":"bonus","n":1558,"q":"What is a typical wavelength of an AM radio wave?","c":{"W":"30,000 meters","X":"3,000 meters","Y":"300 meters","Z":"30 meters"},"a":{"t":"300 meters","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7551","q":[
-{"i":94763,"s":"math","f":"MC","qt":"tossup","n":1559,"q":"The distance from Pt A to Pt B is 60 miles. A person travels at an average speed of 30mph going from A to B. If the person wishes to average 60mph for a round trip, how fast must they go","c":{"W":"90MPH","X":"120MPH","Y":"180MPH","Z":"Impossible to average 60MPH for entire trip"},"a":{"t":"Impossible to average 60MPH for entire trip","l":"Z"}}]},
+{"i":94763,"s":"phys","f":"MC","qt":"tossup","n":1559,"q":"The distance from Pt A to Pt B is 60 miles. A person travels at an average speed of 30mph going from A to B. If the person wishes to average 60mph for a round trip, how fast must they go","c":{"W":"90MPH","X":"120MPH","Y":"180MPH","Z":"Impossible to average 60MPH for entire trip"},"a":{"t":"Impossible to average 60MPH for entire trip","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7551","q":[
 {"i":94764,"s":"phys","f":"SA","qt":"bonus","n":1560,"q":"What is the potential energy of a 20-pound mass 2 km above the ground, to 2 significant figures?","a":{"t":"180 KJ","ac":["178 KJ","1.8 × 10^5 J"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7552","q":[

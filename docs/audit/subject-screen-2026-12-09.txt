@@ -7,7 +7,7 @@
 9619|energy|bio|asks for the name of the connections between nerve cells|agree|moved to bio
 9696|phys|energy|basic unit of quantum computing information is computing terminology|disagree qubit fits the printed physics label well enough|kept
 10035|phys|energy|data structure from computer science|agree|moved to energy
-10037|phys|bio|plasmid superhelix density is molecular biology|agree|moved to bio
+10037|phys|bio|plasmid superhelix density is molecular biology|agree|moved to bio (back to the packet's phys the same day: the packet's printed science is kept)
 10756|phys|energy|nuclear power plant problems is energy resources and policy|agree|moved to energy
 10827|phys|energy|trivia about which element is used in weapons|agree|moved to energy
 16515|energy|math|binary arithmetic: largest 8-bit unsigned value|agree|moved to math
@@ -16,7 +16,7 @@
 19502|ess|energy|nuclear power plant pollution, energy topic|agree|moved to energy
 19526|bio|energy|biomass as an energy resource|agree|moved to energy
 19862|energy|math|binary arithmetic: largest 8-bit integer|agree|moved to math
-19888|chem|math|rounding numbers convention|agree|moved to math
+19888|chem|math|rounding numbers convention|agree|moved to math (back to the packet's chem the same day: the packet's printed science is kept)
 19901|math|bio|oviparous animal, biology|agree|moved to bio
 19949|chem|energy|name-only history fact about who invented a scale|agree|moved to energy
 20055|phys|energy|solar energy resource comparison|agree|moved to energy
@@ -28,89 +28,89 @@
 20397|phys|energy|name-only history fact|agree|moved to energy
 20615|ess|energy|coal processing, energy resource|agree|moved to energy
 21860|energy|math|binary logic of XOR and sequences|agree|moved to math
-22222|bio|chem|intermolecular force explaining surface tension|agree|moved to chem
+22222|bio|chem|intermolecular force explaining surface tension|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
 22863|phys|energy|reactor coolant, power plant technology|agree|moved to energy
 23269|math|energy|control system engineering|agree|moved to energy
 23496|math|energy|philosophy of population ethics, not math|agree|moved to energy
 24237|chem|phys|critical mass of fissile material is nuclear physics|agree|moved to phys
 24418|ess|energy|nuclear weapon design is technology, not earth or space|agree|moved to energy
-24619|phys|ess|Kepler's third law of planets, printed physics fits poorly|agree|moved to ess
-25419|phys|ess|Kepler's third law of solar orbits, printed physics fits poorly|agree|moved to ess
+24619|phys|ess|Kepler's third law of planets, printed physics fits poorly|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
+25419|phys|ess|Kepler's third law of solar orbits, printed physics fits poorly|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
 30130|phys|energy|name of an observatory, trivia|agree|moved to energy
 30644|phys|chem|identify element by atomic number|agree|moved to chem
-30775|chem|phys|Meissner effect is superconductivity physics|agree|moved to phys
+30775|chem|phys|Meissner effect is superconductivity physics|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
 31281|chem|energy|identifying a device (cathode ray tube)|agree|moved to energy
 31585|phys|math|cycloid curve and its parametric equations|disagree brachistochrone is classical mechanics and printed physics fits|kept
-31813|chem|ess|mineral luster, not chemistry|agree|moved to ess
+31813|chem|ess|mineral luster, not chemistry|agree|moved to ess (back to the packet's chem the same day: the packet's printed science is kept)
 32724|ess|energy|yellowcake is nuclear fuel processing, energy resources|agree|moved to energy
-32931|phys|ess|Kepler's third law of planets, printed physics fits poorly|agree|moved to ess
+32931|phys|ess|Kepler's third law of planets, printed physics fits poorly|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
 33137|bio|ess|permafrost is a geology and climate term|agree|moved to ess
 34848|phys|chem|Resonance of Lewis structures is a chemistry bonding concept|agree|moved to chem
 42379|phys|energy|Names of the elements in a historical bomb's initiator is history and weapons trivia|agree|moved to energy
 45942|energy|phys|Euler's rotation theorem is a rigid-body mechanics idea, not trivia|agree|moved to phys
 46026|energy|math|approximation methods and series are math|agree|moved to math
-47062|bio|math|simple arithmetic on growth rate, no biology tested|agree|moved to math
+47062|bio|math|simple arithmetic on growth rate, no biology tested|agree|moved to math (back to the packet's bio the same day: the packet's printed science is kept)
 48808|energy|math|binary to hexadecimal conversion is number-base arithmetic|agree|moved to math
 48922|bio|chem|tincture solvent is a solution question|agree|moved to chem
-49211|ess|phys|names a subatomic particle, not astronomy|agree|moved to phys
-49527|ess|phys|diffraction grating optics|agree|moved to phys
-49543|ess|phys|eyepiece lens optics|agree|moved to phys
+49211|ess|phys|names a subatomic particle, not astronomy|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+49527|ess|phys|diffraction grating optics|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+49543|ess|phys|eyepiece lens optics|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
 49976|ess|phys|radio waves energy and wavelength|agree|moved to phys
-50106|bio|chem|losing an electron makes an ion|agree|moved to chem
-50168|ess|phys|wavelength of red vs blue light|agree|moved to phys
-50306|ess|phys|Doppler effect as a wave idea|agree|moved to phys
+50106|bio|chem|losing an electron makes an ion|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+50168|ess|phys|wavelength of red vs blue light|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+50306|ess|phys|Doppler effect as a wave idea|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
 51482|energy|math|bitwise logic operations|agree|moved to math
-52211|bio|math|expected value calculation|agree|moved to math
-53325|ess|phys|electrical discharge patterns are an electricity topic|agree|moved to phys
+52211|bio|math|expected value calculation|agree|moved to math (back to the packet's bio the same day: the packet's printed science is kept)
+53325|ess|phys|electrical discharge patterns are an electricity topic|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
 53668|bio|chem|polymer precursor chemistry|agree|moved to chem
 53910|ess|phys|blackbody radiation scaling|agree|moved to phys
 55411|phys|energy|tidal power generation|agree|moved to energy
-55840|phys|ess|Kepler's third law for orbits|agree|moved to ess
-56085|phys|chem|electrochemical cell electrode|agree|moved to chem
-56422|phys|chem|electrolysis of water|agree|moved to chem
+55840|phys|ess|Kepler's third law for orbits|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
+56085|phys|chem|electrochemical cell electrode|agree|moved to chem (back to the packet's phys the same day: the packet's printed science is kept)
+56422|phys|chem|electrolysis of water|agree|moved to chem (back to the packet's phys the same day: the packet's printed science is kept)
 56661|ess|energy|geothermal heat pump energy resource|agree|moved to energy
 57266|chem|bio|fatty acid synthesis biochemistry|agree|moved to bio
 58534|phys|energy|home energy saving|agree|moved to energy
 58579|bio|energy|biofuel feedstock|agree|moved to energy
-58689|phys|chem|ions make water conduct|agree|moved to chem
+58689|phys|chem|ions make water conduct|agree|moved to chem (back to the packet's phys the same day: the packet's printed science is kept)
 58744|phys|energy|ocean thermal energy conversion|agree|moved to energy
-58840|chem|bio|firefly bioluminescence|agree|moved to bio
-58947|ess|bio|cell size limit|agree|moved to bio
+58840|chem|bio|firefly bioluminescence|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
+58947|ess|bio|cell size limit|agree|moved to bio (back to the packet's ess the same day: the packet's printed science is kept)
 59200|ess|energy|household item trivia|agree|moved to energy
 59225|ess|bio|nitrification is a biological process|disagree nitrogen cycle fits printed Earth science|kept
 59453|chem|energy|SI prefix convention|agree|moved to energy
 59619|chem|energy|fuel cell vehicle technology|agree|moved to energy
-59712|ess|phys|photon momentum solar sail|agree|moved to phys
-60098|ess|phys|nuclear fusion fuels|agree|moved to phys
-60123|ess|chem|isotope of carbon is a nuclear chemistry fact, poor fit for Earth science|agree|moved to chem
-60179|chem|ess|greenhouse effect is climate science|agree|moved to ess
-60587|ess|phys|Lorentz contraction is physics|agree|moved to phys
+59712|ess|phys|photon momentum solar sail|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+60098|ess|phys|nuclear fusion fuels|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+60123|ess|chem|isotope of carbon is a nuclear chemistry fact, poor fit for Earth science|agree|moved to chem (back to the packet's ess the same day: the packet's printed science is kept)
+60179|chem|ess|greenhouse effect is climate science|agree|moved to ess (back to the packet's chem the same day: the packet's printed science is kept)
+60587|ess|phys|Lorentz contraction is physics|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
 60591|phys|energy|OTEC is an energy resource question|agree|moved to energy
-61003|phys|ess|Kepler orbital speed is astronomy|agree|moved to ess
-61076|chem|bio|fatty acid oxidation is biochemistry|agree|moved to bio
+61003|phys|ess|Kepler orbital speed is astronomy|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
+61076|chem|bio|fatty acid oxidation is biochemistry|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
 61401|chem|energy|who invented the first cell is a name fact|agree|moved to energy
-61473|ess|bio|bird ancestry is biology|agree|moved to bio
-61534|ess|phys|rainbow optics is physics|agree|moved to phys
-61561|chem|phys|color and wavelength of light is physics|agree|moved to phys
-61597|chem|bio|protein structure is biology|agree|moved to bio
-61728|chem|bio|enzyme inhibition kinetics is biology|agree|moved to bio
-62741|ess|bio|carrying capacity is ecology|agree|moved to bio
+61473|ess|bio|bird ancestry is biology|agree|moved to bio (back to the packet's ess the same day: the packet's printed science is kept)
+61534|ess|phys|rainbow optics is physics|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+61561|chem|phys|color and wavelength of light is physics|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
+61597|chem|bio|protein structure is biology|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
+61728|chem|bio|enzyme inhibition kinetics is biology|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
+62741|ess|bio|carrying capacity is ecology|agree|moved to bio (back to the packet's ess the same day: the packet's printed science is kept)
 62956|bio|energy|cellulosic ethanol as fuel is energy|agree|moved to energy
-63253|phys|chem|malleability of an element is chemistry|agree|moved to chem
+63253|phys|chem|malleability of an element is chemistry|agree|moved to chem (back to the packet's phys the same day: the packet's printed science is kept)
 63396|ess|energy|oil recovery methods are energy technology|agree|moved to energy
 63639|ess|energy|use of captured CO2 is energy technology|agree|moved to energy
-63659|chem|phys|energy of colors of light is physics|agree|moved to phys
+63659|chem|phys|energy of colors of light is physics|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
 64028|chem|energy|wind turbine versus engines is energy technology|disagree tests which devices involve chemical reactions so chem fits|kept
-64212|ess|bio|taxonomic groups of life is biology|agree|moved to bio
+64212|ess|bio|taxonomic groups of life is biology|agree|moved to bio (back to the packet's ess the same day: the packet's printed science is kept)
 64366|ess|energy|GPS satellites are technology|agree|moved to energy
-65451|ess|phys|time dilation is physics|agree|moved to phys
-65498|chem|phys|barometer pressure is physics|agree|moved to phys
-65509|ess|phys|nuclear decay mass number is nuclear physics|agree|moved to phys
-66234|chem|phys|SI unit of luminous intensity is physics units|agree|moved to phys
+65451|ess|phys|time dilation is physics|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+65498|chem|phys|barometer pressure is physics|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
+65509|ess|phys|nuclear decay mass number is nuclear physics|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+66234|chem|phys|SI unit of luminous intensity is physics units|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
 73350|chem|phys|SI base units for volume, units of physical quantities|agree|moved to phys
 74091|bio|math|binomial probability of one boy in five children|agree|moved to math
-74923|ess|bio|structures of giant kelp, an organism's anatomy|agree|moved to bio
-75372|ess|chem|smelting removes oxygen from iron ore, a chemistry process|agree|moved to chem
+74923|ess|bio|structures of giant kelp, an organism's anatomy|agree|moved to bio (back to the packet's ess the same day: the packet's printed science is kept)
+75372|ess|chem|smelting removes oxygen from iron ore, a chemistry process|agree|moved to chem (back to the packet's ess the same day: the packet's printed science is kept)
 75539|chem|energy|trivia about which planet has an element named after it|agree|moved to energy
 75701|ess|energy|names the kind of structure for US dams, trivia about man-made structures|agree|moved to energy
 75942|bio|math|tree growth arithmetic|agree|moved to math
@@ -118,28 +118,28 @@
 76940|chem|phys|entropy and energy forms|agree|moved to phys
 76968|ess|bio|primary producers ecology|agree|moved to bio
 77105|ess|bio|dinosaur animal facts|agree|moved to bio
-77210|ess|phys|SI unit of temperature|agree|moved to phys
-77306|ess|phys|energy in phase change|agree|moved to phys
+77210|ess|phys|SI unit of temperature|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+77306|ess|phys|energy in phase change|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
 77788|ess|energy|geothermal energy use|agree|moved to energy
-77960|ess|bio|chemosynthetic food chain|agree|moved to bio
+77960|ess|bio|chemosynthetic food chain|agree|moved to bio (back to the packet's ess the same day: the packet's printed science is kept)
 78219|phys|energy|name of discoverer only|agree|moved to energy
-78378|ess|bio|plankton biology|agree|moved to bio
-78929|ess|bio|animal magnetic sense|agree|moved to bio
-79199|ess|bio|origin of life experiment|agree|moved to bio
+78378|ess|bio|plankton biology|agree|moved to bio (back to the packet's ess the same day: the packet's printed science is kept)
+78929|ess|bio|animal magnetic sense|agree|moved to bio (back to the packet's ess the same day: the packet's printed science is kept)
+79199|ess|bio|origin of life experiment|agree|moved to bio (back to the packet's ess the same day: the packet's printed science is kept)
 79211|ess|bio|mollusk classification|agree|moved to bio
 79707|energy|ess|tallest mountain geology|agree|moved to ess
 79922|ess|bio|nitrogen cycle microbes|disagree nitrogen cycle fits printed Earth science|kept
-80455|ess|chem|Haber-Bosch process|agree|moved to chem
+80455|ess|chem|Haber-Bosch process|agree|moved to chem (back to the packet's ess the same day: the packet's printed science is kept)
 80618|energy|math|binary to hexadecimal|agree|moved to math
-80700|ess|phys|Zeeman effect|agree|moved to phys
+80700|ess|phys|Zeeman effect|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
 80715|energy|ess|deepest ocean point|agree|moved to ess
-80730|ess|bio|ecosystem definition|agree|moved to bio
+80730|ess|bio|ecosystem definition|agree|moved to bio (back to the packet's ess the same day: the packet's printed science is kept)
 80821|phys|energy|tidal power source|agree|moved to energy
 80871|ess|energy|oil recovery method|agree|moved to energy
 80915|ess|energy|carbon sequestration policy|agree|moved to energy
 81060|energy|ess|ocean trench|agree|moved to ess
-81094|bio|chem|functional group|agree|moved to chem
-81257|ess|bio|plant adaptation biome|agree|moved to bio
+81094|bio|chem|functional group|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+81257|ess|bio|plant adaptation biome|agree|moved to bio (back to the packet's ess the same day: the packet's printed science is kept)
 81344|bio|energy|biomass fuel|agree|moved to energy
 81372|ess|chem|air gas ratio|disagree composition of the atmosphere fits Earth science|kept
 81373|chem|math|significant figures|agree|moved to math
@@ -149,30 +149,30 @@
 82246|phys|energy|power plant energy resource|agree|moved to energy
 82372|ess|bio|chemosynthesis is a biology process|agree|moved to bio
 82446|ess|phys|neutrino detection is particle physics|agree|moved to phys
-82718|ess|bio|astronaut body effects are physiology|agree|moved to bio
+82718|ess|bio|astronaut body effects are physiology|agree|moved to bio (back to the packet's ess the same day: the packet's printed science is kept)
 82748|phys|energy|geothermal plant types are energy technology|agree|moved to energy
 83302|chem|bio|phospholipid structure is biology|agree|moved to bio
-83540|ess|phys|chromatic aberration is optics|agree|moved to phys
-84373|ess|phys|Stefan's law is physics|agree|moved to phys
+83540|ess|phys|chromatic aberration is optics|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+84373|ess|phys|Stefan's law is physics|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
 84457|phys|energy|invention trivia about Romans|agree|moved to energy
 84589|phys|energy|wind turbine technology|agree|moved to energy
-85215|ess|phys|SI unit of pressure|agree|moved to phys
-85217|ess|phys|SI units|agree|moved to phys
-87957|chem|ess|composition of Earth's core|agree|moved to ess
+85215|ess|phys|SI unit of pressure|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+85217|ess|phys|SI units|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+87957|chem|ess|composition of Earth's core|agree|moved to ess (back to the packet's chem the same day: the packet's printed science is kept)
 88208|energy|math|number base conversion|agree|moved to math
 88224|energy|math|number base conversion|agree|moved to math
-88237|bio|chem|iodine tincture solvent is chemistry|agree|moved to chem
+88237|bio|chem|iodine tincture solvent is chemistry|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
 88274|energy|math|number base conversion|agree|moved to math
 88307|energy|math|number base conversion|agree|moved to math
-88625|ess|phys|Stefan-Boltzmann law is physics|agree|moved to phys
-88689|ess|phys|escape velocity is mechanics|agree|moved to phys
+88625|ess|phys|Stefan-Boltzmann law is physics|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+88689|ess|phys|escape velocity is mechanics|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
 88739|ess|phys|Stefan-Boltzmann law is physics|agree|moved to phys
 88796|energy|math|number base conversion|agree|moved to math
 88801|energy|phys|quarks and hadrons in a physics packet|agree|moved to phys
-88888|ess|phys|telescope resolution is optics|agree|moved to phys
+88888|ess|phys|telescope resolution is optics|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
 88988|phys|chem|choosing a metal by its properties (corrosion, sparks, conductivity) is materials chemistry|agree|moved to chem
 89350|energy|math|largest 8-bit binary number is binary arithmetic|agree|moved to math
-89723|ess|phys|dispersion and focal length of a lens is optics not astronomy|agree|moved to phys
+89723|ess|phys|dispersion and focal length of a lens is optics not astronomy|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
 91387|energy|math|radix of base 16 is number-system math|agree|moved to math
 92058|phys|energy|environmental effects of a nuclear power plant is energy and power plants|agree|moved to energy
 92121|bio|energy|age of a found body is a trivia fact|agree|moved to energy
@@ -181,260 +181,260 @@
 93524|phys|energy|who estimated Earth's circumference is a name and history fact|agree|moved to energy
 93561|phys|energy|asks only for the names of the Nobel co-winners|agree|moved to energy
 93793|phys|energy|medical instrument as technology|agree|moved to energy
-94056|phys|ess|Fermi paradox is an astronomy question|agree|moved to ess
+94056|phys|ess|Fermi paradox is an astronomy question|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
 94057|phys|energy|time standard convention|agree|moved to energy
 94324|phys|energy|history of the Curies' minerals|agree|moved to energy
-94326|phys|chem|acetylene as a fuel is chemistry|agree|moved to chem
-94537|phys|math|types of measurement scales are statistics|agree|moved to math
+94326|phys|chem|acetylene as a fuel is chemistry|agree|moved to chem (back to the packet's phys the same day: the packet's printed science is kept)
+94537|phys|math|types of measurement scales are statistics|agree|moved to math (back to the packet's phys the same day: the packet's printed science is kept)
 94564|phys|energy|who invented the telescope is invention trivia|agree|moved to energy
-94578|phys|bio|animal sense of magnetic fields|agree|moved to bio
-94731|phys|bio|eye condition name|agree|moved to bio
-94763|phys|math|average speed puzzle is arithmetic|agree|moved to math
+94578|phys|bio|animal sense of magnetic fields|agree|moved to bio (back to the packet's phys the same day: the packet's printed science is kept)
+94731|phys|bio|eye condition name|agree|moved to bio (back to the packet's phys the same day: the packet's printed science is kept)
+94763|phys|math|average speed puzzle is arithmetic|agree|moved to math (back to the packet's phys the same day: the packet's printed science is kept)
 94793|phys|energy|unit conversion convention|agree|moved to energy
 95173|chem|energy|petroleum industry term|agree|moved to energy
 95252|chem|phys|piezoelectricity is a physics property|disagree printed chem and quartz property fits chem/materials|kept
 95721|phys|chem|kinetic theory of gases stays in the printed chemistry|agree|moved to chem
 95722|phys|chem|degrees of freedom stays in the printed chemistry|agree|moved to chem
-95783|ess|chem|radioactive element in smoke detectors|agree|moved to chem
+95783|ess|chem|radioactive element in smoke detectors|agree|moved to chem (back to the packet's ess the same day: the packet's printed science is kept)
 97516|energy|chem|periodic table is the central idea|agree|moved to chem
-97624|chem|bio|hemoglobin oxygen affinity is physiology|agree|moved to bio
-97659|chem|bio|C4 photosynthesis is plant biology|agree|moved to bio
+97624|chem|bio|hemoglobin oxygen affinity is physiology|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
+97659|chem|bio|C4 photosynthesis is plant biology|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
 97876|ess|energy|solar thermal energy policy and resources|agree|moved to energy
-99016|chem|phys|caloric theory and heat, Joule is about heat physics|agree|moved to phys
-99279|ess|phys|speed of light value is physics|agree|moved to phys
+99016|chem|phys|caloric theory and heat, Joule is about heat physics|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
+99279|ess|phys|speed of light value is physics|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
 99343|ess|energy|how a space station is powered is technology|agree|moved to energy
-99378|ess|phys|specific heat ordering is physics|agree|moved to phys
-99450|ess|chem|densest element is chemistry|agree|moved to chem
-100056|phys|math|modular arithmetic|agree|moved to math
-100072|phys|ess|relative humidity is meteorology|agree|moved to ess
-100204|phys|chem|periodic table question|agree|moved to chem
-100205|phys|chem|periodic table question|agree|moved to chem
-100259|phys|chem|electron shell orbitals|agree|moved to chem
-100261|phys|ess|Kepler orbital period|agree|moved to ess
-100273|phys|chem|atomic mass and isotopes|agree|moved to chem
-100361|phys|ess|Kepler orbital period|agree|moved to ess
-100373|phys|math|trigonometric functions|agree|moved to math
-100398|phys|bio|photoreceptor proteins in the eye|agree|moved to bio
-100423|phys|ess|Lagrange points in astronomy|agree|moved to ess
-100506|ess|bio|origin of life experiment|agree|moved to bio
-100624|phys|ess|Earth's magnetic pole location|agree|moved to ess
-100833|ess|phys|latent heat is heat physics|agree|moved to phys
-100834|ess|phys|latent heat is heat physics|agree|moved to phys
+99378|ess|phys|specific heat ordering is physics|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+99450|ess|chem|densest element is chemistry|agree|moved to chem (back to the packet's ess the same day: the packet's printed science is kept)
+100056|phys|math|modular arithmetic|agree|moved to math (back to the packet's phys the same day: the packet's printed science is kept)
+100072|phys|ess|relative humidity is meteorology|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
+100204|phys|chem|periodic table question|agree|moved to chem (back to the packet's phys the same day: the packet's printed science is kept)
+100205|phys|chem|periodic table question|agree|moved to chem (back to the packet's phys the same day: the packet's printed science is kept)
+100259|phys|chem|electron shell orbitals|agree|moved to chem (back to the packet's phys the same day: the packet's printed science is kept)
+100261|phys|ess|Kepler orbital period|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
+100273|phys|chem|atomic mass and isotopes|agree|moved to chem (back to the packet's phys the same day: the packet's printed science is kept)
+100361|phys|ess|Kepler orbital period|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
+100373|phys|math|trigonometric functions|agree|moved to math (back to the packet's phys the same day: the packet's printed science is kept)
+100398|phys|bio|photoreceptor proteins in the eye|agree|moved to bio (back to the packet's phys the same day: the packet's printed science is kept)
+100423|phys|ess|Lagrange points in astronomy|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
+100506|ess|bio|origin of life experiment|agree|moved to bio (back to the packet's ess the same day: the packet's printed science is kept)
+100624|phys|ess|Earth's magnetic pole location|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
+100833|ess|phys|latent heat is heat physics|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+100834|ess|phys|latent heat is heat physics|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
 101149|phys|energy|inventor trivia about the lightbulb|agree|moved to energy
 101216|ess|phys|reactor physics|agree|moved to phys
-101291|bio|chem|structural isomers of butane|agree|moved to chem
-101292|bio|chem|organic chemistry definition|agree|moved to chem
+101291|bio|chem|structural isomers of butane|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+101292|bio|chem|organic chemistry definition|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
 101407|ess|energy|gimbal is an engineering device|agree|moved to energy
 101408|ess|energy|gimbal is an engineering device|agree|moved to energy
-101486|phys|chem|proton NMR|agree|moved to chem
-101545|chem|bio|cell cycle|agree|moved to bio
-101671|chem|phys|Curie's law magnetism|agree|moved to phys
+101486|phys|chem|proton NMR|agree|moved to chem (back to the packet's phys the same day: the packet's printed science is kept)
+101545|chem|bio|cell cycle|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
+101671|chem|phys|Curie's law magnetism|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
 101749|ess|chem|alloy of gold and silver|disagree electrum is a natural gold-silver mineral so ess fits as well|kept
-101771|phys|ess|Kepler's laws of planetary orbits|agree|moved to ess
-101779|phys|chem|Avogadro's law of gases|agree|moved to chem
-101798|ess|chem|rare earth alloy composition|agree|moved to chem
+101771|phys|ess|Kepler's laws of planetary orbits|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
+101779|phys|chem|Avogadro's law of gases|agree|moved to chem (back to the packet's phys the same day: the packet's printed science is kept)
+101798|ess|chem|rare earth alloy composition|agree|moved to chem (back to the packet's ess the same day: the packet's printed science is kept)
 102342|energy|ess|trench formed at a subduction zone|agree|moved to ess
-102349|chem|bio|red blood cells in solution|agree|moved to bio
-102405|bio|chem|ester functional group|agree|moved to chem
-102406|bio|chem|ester compound|agree|moved to chem
-102491|phys|ess|stellar populations|agree|moved to ess
+102349|chem|bio|red blood cells in solution|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
+102405|bio|chem|ester functional group|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+102406|bio|chem|ester compound|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+102491|phys|ess|stellar populations|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
 102533|phys|energy|Nobel trivia by person|agree|moved to energy
-102683|math|phys|relativity|agree|moved to phys
-102704|chem|bio|RNA and DNA stability|agree|moved to bio
-102745|chem|bio|connective tissue protein|agree|moved to bio
-103010|phys|ess|Kepler's third law for a planet|agree|moved to ess
+102683|math|phys|relativity|agree|moved to phys (back to the packet's math the same day: the packet's printed science is kept)
+102704|chem|bio|RNA and DNA stability|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
+102745|chem|bio|connective tissue protein|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
+103010|phys|ess|Kepler's third law for a planet|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
 103103|ess|energy|tidal power generation is an energy resource|agree|moved to energy
-103133|chem|bio|blood pH regulation response|agree|moved to bio
-103167|phys|math|Stokes theorem in differential geometry|agree|moved to math
+103133|chem|bio|blood pH regulation response|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
+103167|phys|math|Stokes theorem in differential geometry|agree|moved to math (back to the packet's phys the same day: the packet's printed science is kept)
 103473|phys|chem|electronegativity and electron energy|agree|moved to chem
 103494|phys|bio|spindle in metaphase|agree|moved to bio
-103832|bio|ess|geologic time boundary date|agree|moved to ess
-103835|bio|ess|geologic epochs|agree|moved to ess
-104296|ess|chem|conductivity of metals|agree|moved to chem
-104407|chem|phys|fermions and bosons|agree|moved to phys
-104413|ess|phys|conservation of angular momentum|agree|moved to phys
-104435|chem|phys|heat transfer and specific heat|agree|moved to phys
+103832|bio|ess|geologic time boundary date|agree|moved to ess (back to the packet's bio the same day: the packet's printed science is kept)
+103835|bio|ess|geologic epochs|agree|moved to ess (back to the packet's bio the same day: the packet's printed science is kept)
+104296|ess|chem|conductivity of metals|agree|moved to chem (back to the packet's ess the same day: the packet's printed science is kept)
+104407|chem|phys|fermions and bosons|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
+104413|ess|phys|conservation of angular momentum|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+104435|chem|phys|heat transfer and specific heat|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
 104440|chem|energy|Nobel prize collaborator name trivia|agree|moved to energy
-104454|chem|bio|nitrogen cycle denitrification|agree|moved to bio
+104454|chem|bio|nitrogen cycle denitrification|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
 104680|chem|energy|history trivia about Galvani's animal|agree|moved to energy
 104790|chem|energy|unit conversion convention|agree|moved to energy
 104792|chem|energy|unit conversion convention|agree|moved to energy
 104876|phys|chem|superheating of a liquid|agree|moved to chem
 104956|chem|energy|word origin trivia|agree|moved to energy
-104961|chem|phys|elastic collisions|agree|moved to phys
-105078|phys|chem|Avogadro's law of gases|agree|moved to chem
-105091|chem|phys|leptons in particle physics|agree|moved to phys
+104961|chem|phys|elastic collisions|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
+105078|phys|chem|Avogadro's law of gases|agree|moved to chem (back to the packet's phys the same day: the packet's printed science is kept)
+105091|chem|phys|leptons in particle physics|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
 105120|ess|energy|who discovered oxygen is name trivia|agree|moved to energy
 105132|phys|energy|who is the scientist name trivia|agree|moved to energy
-105465|bio|ess|neutron star pulsar glitch|agree|moved to ess
-105541|ess|phys|photoelectric effect|agree|moved to phys
+105465|bio|ess|neutron star pulsar glitch|agree|moved to ess (back to the packet's bio the same day: the packet's printed science is kept)
+105541|ess|phys|photoelectric effect|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
 105543|ess|energy|solar cell technology|agree|moved to energy
-105547|ess|phys|electromagnetic spectrum|agree|moved to phys
-105705|chem|ess|igneous rock age is geology|agree|moved to ess
-105709|chem|ess|unconformity is geology|agree|moved to ess
-105714|chem|ess|rock classes are geology|agree|moved to ess
+105547|ess|phys|electromagnetic spectrum|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+105705|chem|ess|igneous rock age is geology|agree|moved to ess (back to the packet's chem the same day: the packet's printed science is kept)
+105709|chem|ess|unconformity is geology|agree|moved to ess (back to the packet's chem the same day: the packet's printed science is kept)
+105714|chem|ess|rock classes are geology|agree|moved to ess (back to the packet's chem the same day: the packet's printed science is kept)
 105761|ess|energy|coal and fuel facts|agree|moved to energy
-106066|chem|bio|most abundant body protein|agree|moved to bio
-106081|chem|bio|enzymes are biology|agree|moved to bio
+106066|chem|bio|most abundant body protein|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
+106081|chem|bio|enzymes are biology|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
 106317|phys|bio|size of a cell nucleus|agree|moved to bio
 106374|phys|energy|name of inventor only|agree|moved to energy
 106381|energy|phys|E=mc^2 paper is the idea itself|agree|moved to phys
-106890|bio|chem|phenyl group is organic chemistry|agree|moved to chem
-106914|bio|chem|diol term is organic chemistry|agree|moved to chem
-106976|bio|chem|condensation polymers are chemistry|agree|moved to chem
+106890|bio|chem|phenyl group is organic chemistry|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+106914|bio|chem|diol term is organic chemistry|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+106976|bio|chem|condensation polymers are chemistry|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
 107009|math|bio|daily food intake of a human|agree|moved to bio
-107479|ess|phys|forces of grand unified theory|agree|moved to phys
-107566|bio|chem|functional groups and pKa|agree|moved to chem
-107644|chem|bio|rubisco is an enzyme|agree|moved to bio
-107998|bio|chem|alkane isomers|agree|moved to chem
-108107|bio|ess|strata and fossils are geology|agree|moved to ess
-108108|bio|ess|Lyell is a geologist and the idea is geology|agree|moved to ess
-108243|bio|chem|isomers are chemistry|agree|moved to chem
-108244|bio|chem|isomers are chemistry|agree|moved to chem
-108593|chem|bio|ATP as a biomolecule|agree|moved to bio
-108670|chem|phys|coulomb is a unit of charge|agree|moved to phys
-108776|chem|ess|obsidian is a rock|agree|moved to ess
-108850|ess|chem|allotropy is chemistry|agree|moved to chem
-108851|ess|chem|properties of oxygen|agree|moved to chem
-108858|ess|chem|miscibility is chemistry|agree|moved to chem
-108859|ess|chem|alloys and mixtures are chemistry|agree|moved to chem
+107479|ess|phys|forces of grand unified theory|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+107566|bio|chem|functional groups and pKa|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+107644|chem|bio|rubisco is an enzyme|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
+107998|bio|chem|alkane isomers|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+108107|bio|ess|strata and fossils are geology|agree|moved to ess (back to the packet's bio the same day: the packet's printed science is kept)
+108108|bio|ess|Lyell is a geologist and the idea is geology|agree|moved to ess (back to the packet's bio the same day: the packet's printed science is kept)
+108243|bio|chem|isomers are chemistry|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+108244|bio|chem|isomers are chemistry|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+108593|chem|bio|ATP as a biomolecule|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
+108670|chem|phys|coulomb is a unit of charge|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
+108776|chem|ess|obsidian is a rock|agree|moved to ess (back to the packet's chem the same day: the packet's printed science is kept)
+108850|ess|chem|allotropy is chemistry|agree|moved to chem (back to the packet's ess the same day: the packet's printed science is kept)
+108851|ess|chem|properties of oxygen|agree|moved to chem (back to the packet's ess the same day: the packet's printed science is kept)
+108858|ess|chem|miscibility is chemistry|agree|moved to chem (back to the packet's ess the same day: the packet's printed science is kept)
+108859|ess|chem|alloys and mixtures are chemistry|agree|moved to chem (back to the packet's ess the same day: the packet's printed science is kept)
 108900|phys|energy|tidal power technology|agree|moved to energy
 108903|math|phys|unit conversion of energy|agree|moved to phys
 108904|math|phys|unit conversion of energy|agree|moved to phys
-108960|phys|ess|fate of the sun is astronomy|agree|moved to ess
-108971|chem|phys|mesons and quarks are particle physics|agree|moved to phys
-108972|chem|phys|quarks are particle physics|agree|moved to phys
-108994|bio|ess|geologic periods|agree|moved to ess
-109036|ess|phys|electromagnetic spectrum|agree|moved to phys
-109071|phys|math|hexagon geometry|agree|moved to math
-109135|bio|ess|Permian period is geologic time|agree|moved to ess
+108960|phys|ess|fate of the sun is astronomy|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
+108971|chem|phys|mesons and quarks are particle physics|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
+108972|chem|phys|quarks are particle physics|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
+108994|bio|ess|geologic periods|agree|moved to ess (back to the packet's bio the same day: the packet's printed science is kept)
+109036|ess|phys|electromagnetic spectrum|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+109071|phys|math|hexagon geometry|agree|moved to math (back to the packet's phys the same day: the packet's printed science is kept)
+109135|bio|ess|Permian period is geologic time|agree|moved to ess (back to the packet's bio the same day: the packet's printed science is kept)
 109377|chem|bio|enzyme reactions|agree|moved to bio
-109476|phys|ess|lunar craters history|agree|moved to ess
-109477|phys|ess|geologic time scale|agree|moved to ess
-109478|phys|math|calculus|agree|moved to math
-109479|phys|math|calculus|agree|moved to math
-109482|phys|bio|psilocybin and mind effects|agree|moved to bio
-109516|ess|phys|piezoelectric effect|agree|moved to phys
-109658|math|phys|Fermat principle of light|agree|moved to phys
+109476|phys|ess|lunar craters history|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
+109477|phys|ess|geologic time scale|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
+109478|phys|math|calculus|agree|moved to math (back to the packet's phys the same day: the packet's printed science is kept)
+109479|phys|math|calculus|agree|moved to math (back to the packet's phys the same day: the packet's printed science is kept)
+109482|phys|bio|psilocybin and mind effects|agree|moved to bio (back to the packet's phys the same day: the packet's printed science is kept)
+109516|ess|phys|piezoelectric effect|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+109658|math|phys|Fermat principle of light|agree|moved to phys (back to the packet's math the same day: the packet's printed science is kept)
 109912|ess|energy|solar panel disadvantages|agree|moved to energy
-109989|bio|chem|naming an organic compound|agree|moved to chem
-110016|bio|chem|pyrimidine structure is chemistry|agree|moved to chem
-110028|bio|chem|conjugate base is chemistry|agree|moved to chem
-110029|bio|chem|alkyl group formula|agree|moved to chem
-110069|chem|phys|superconductivity|agree|moved to phys
-110096|ess|phys|adiabatic process|agree|moved to phys
+109989|bio|chem|naming an organic compound|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+110016|bio|chem|pyrimidine structure is chemistry|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+110028|bio|chem|conjugate base is chemistry|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+110029|bio|chem|alkyl group formula|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+110069|chem|phys|superconductivity|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
+110096|ess|phys|adiabatic process|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
 110315|chem|energy|name of inventor only|agree|moved to energy
 110380|phys|math|dot product of vectors|disagree perpendicular force vectors in a physics packet; fits phys|kept
-110381|phys|math|triangle geometry|agree|moved to math
+110381|phys|math|triangle geometry|agree|moved to math (back to the packet's phys the same day: the packet's printed science is kept)
 110398|math|energy|name of a mathematician only|agree|moved to energy
-110405|bio|chem|isotope of carbon|agree|moved to chem
-110406|bio|chem|nuclear decay product|agree|moved to chem
-110407|bio|chem|intermolecular forces|agree|moved to chem
-110413|bio|ess|acid rain is atmosphere|agree|moved to ess
-110418|bio|chem|pH calculation|agree|moved to chem
-110422|bio|chem|first synthesized organic compound|agree|moved to chem
-110423|bio|chem|isomers are chemistry|agree|moved to chem
-110424|bio|chem|isomers are chemistry|agree|moved to chem
-110425|bio|chem|enantiomers are chemistry|agree|moved to chem
-110426|bio|chem|aldehyde is organic chemistry|agree|moved to chem
-110427|bio|chem|ketone is organic chemistry|agree|moved to chem
-110628|ess|phys|relativity|agree|moved to phys
+110405|bio|chem|isotope of carbon|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+110406|bio|chem|nuclear decay product|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+110407|bio|chem|intermolecular forces|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+110413|bio|ess|acid rain is atmosphere|agree|moved to ess (back to the packet's bio the same day: the packet's printed science is kept)
+110418|bio|chem|pH calculation|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+110422|bio|chem|first synthesized organic compound|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+110423|bio|chem|isomers are chemistry|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+110424|bio|chem|isomers are chemistry|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+110425|bio|chem|enantiomers are chemistry|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+110426|bio|chem|aldehyde is organic chemistry|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+110427|bio|chem|ketone is organic chemistry|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+110628|ess|phys|relativity|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
 110917|ess|energy|solar power tower technology|agree|moved to energy
 110978|phys|bio|efficiency of a cell|agree|moved to bio
-110988|phys|ess|humidity is meteorology|agree|moved to ess
-111115|bio|chem|hydrogen bonds are chemistry|agree|moved to chem
-111131|bio|energy|name of a chemist only|other chem distinguishing organic from inorganic is the idea itself|moved to chem
+110988|phys|ess|humidity is meteorology|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
+111115|bio|chem|hydrogen bonds are chemistry|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+111131|bio|energy|name of a chemist only|other chem distinguishing organic from inorganic is the idea itself|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
 111132|bio|energy|name of a chemist only|agree|moved to energy
-111133|bio|chem|hydrogen bonding in ice|agree|moved to chem
-111134|bio|chem|buffers are chemistry|agree|moved to chem
-111137|bio|chem|bond angles are chemistry|agree|moved to chem
-111140|bio|chem|butane isomers|agree|moved to chem
-111144|bio|chem|thiol functional group|agree|moved to chem
-111145|bio|chem|carbonyl group|agree|moved to chem
-111149|bio|chem|carboxylic acids|agree|moved to chem
-111150|bio|chem|simplest carboxylic acid|agree|moved to chem
+111133|bio|chem|hydrogen bonding in ice|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+111134|bio|chem|buffers are chemistry|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+111137|bio|chem|bond angles are chemistry|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+111140|bio|chem|butane isomers|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+111144|bio|chem|thiol functional group|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+111145|bio|chem|carbonyl group|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+111149|bio|chem|carboxylic acids|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+111150|bio|chem|simplest carboxylic acid|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
 111320|phys|chem|bond length|agree|moved to chem
-111345|chem|bio|auxins are plant hormones|agree|moved to bio
-111353|chem|bio|biological macromolecules|agree|moved to bio
-111354|chem|bio|amino acids and proteins|agree|moved to bio
-111378|chem|phys|quarks and particles|agree|moved to phys
-111405|ess|chem|extracting metals from ores|agree|moved to chem
+111345|chem|bio|auxins are plant hormones|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
+111353|chem|bio|biological macromolecules|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
+111354|chem|bio|amino acids and proteins|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
+111378|chem|phys|quarks and particles|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
+111405|ess|chem|extracting metals from ores|agree|moved to chem (back to the packet's ess the same day: the packet's printed science is kept)
 111452|ess|energy|dam engineering|agree|moved to energy
 111557|ess|energy|renewable energy resource|agree|moved to energy
-111631|ess|bio|extremophile organism|agree|moved to bio
+111631|ess|bio|extremophile organism|agree|moved to bio (back to the packet's ess the same day: the packet's printed science is kept)
 111667|phys|bio|plant circadian rhythm|agree|moved to bio
 111743|math|bio|population growth model|agree|moved to bio
-111812|chem|math|average of numbers is an algebra problem|agree|moved to math
-111882|chem|phys|Carnot-type engine cycle is heat-engine physics|agree|moved to phys
-112276|bio|ess|ordering geologic epochs is geology|agree|moved to ess
+111812|chem|math|average of numbers is an algebra problem|agree|moved to math (back to the packet's chem the same day: the packet's printed science is kept)
+111882|chem|phys|Carnot-type engine cycle is heat-engine physics|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
+112276|bio|ess|ordering geologic epochs is geology|agree|moved to ess (back to the packet's bio the same day: the packet's printed science is kept)
 112379|phys|math|average speed puzzle is a math problem|agree|moved to math
 112445|chem|energy|classifying nuclear reactors is power plant technology|agree|moved to energy
-112749|chem|phys|floating block and buoyancy is physics|agree|moved to phys
+112749|chem|phys|floating block and buoyancy is physics|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
 112827|ess|energy|diesel fuel policy and emissions|agree|moved to energy
 113327|phys|bio|cardiac cycle timing is biology|agree|moved to bio
-113363|phys|chem|atomic number of an element is chemistry|agree|moved to chem
-113383|phys|ess|layers of the atmosphere|agree|moved to ess
-113384|phys|ess|temperature in the mesosphere|agree|moved to ess
-113406|phys|math|volume of a sphere formula|agree|moved to math
+113363|phys|chem|atomic number of an element is chemistry|agree|moved to chem (back to the packet's phys the same day: the packet's printed science is kept)
+113383|phys|ess|layers of the atmosphere|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
+113384|phys|ess|temperature in the mesosphere|agree|moved to ess (back to the packet's phys the same day: the packet's printed science is kept)
+113406|phys|math|volume of a sphere formula|agree|moved to math (back to the packet's phys the same day: the packet's printed science is kept)
 113526|energy|phys|how solar energy arrives is radiation physics|agree|moved to phys
 113541|ess|energy|types of renewable energy|agree|moved to energy
-113579|ess|phys|parts of a wave|agree|moved to phys
+113579|ess|phys|parts of a wave|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
 113583|ess|energy|element naming trivia|agree|moved to energy
-113598|bio|chem|ketone structure is organic chemistry|agree|moved to chem
-113617|bio|chem|structural isomers of pentane|agree|moved to chem
-113618|bio|chem|functional group classification|agree|moved to chem
-113752|bio|chem|definition of organic chemistry|agree|moved to chem
-113818|chem|phys|quark names are particle physics|agree|moved to phys
-113819|chem|phys|hadrons are particle physics|agree|moved to phys
-113862|ess|chem|synthetic diamond deposition process|agree|moved to chem
-113882|ess|phys|electromagnetic field|agree|moved to phys
-114017|ess|phys|detection of antimatter is particle physics|agree|moved to phys
-114018|ess|phys|specific heat of water|agree|moved to phys
-114165|ess|phys|electromagnet|agree|moved to phys
-114189|ess|phys|birefringence is optics|agree|moved to phys
-114275|chem|bio|bacterial cell wall molecule|agree|moved to bio
-114307|ess|phys|Ampere's law|agree|moved to phys
-114313|chem|phys|bosons are particle physics|agree|moved to phys
+113598|bio|chem|ketone structure is organic chemistry|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+113617|bio|chem|structural isomers of pentane|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+113618|bio|chem|functional group classification|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+113752|bio|chem|definition of organic chemistry|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+113818|chem|phys|quark names are particle physics|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
+113819|chem|phys|hadrons are particle physics|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
+113862|ess|chem|synthetic diamond deposition process|agree|moved to chem (back to the packet's ess the same day: the packet's printed science is kept)
+113882|ess|phys|electromagnetic field|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+114017|ess|phys|detection of antimatter is particle physics|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+114018|ess|phys|specific heat of water|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+114165|ess|phys|electromagnet|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+114189|ess|phys|birefringence is optics|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+114275|chem|bio|bacterial cell wall molecule|agree|moved to bio (back to the packet's chem the same day: the packet's printed science is kept)
+114307|ess|phys|Ampere's law|agree|moved to phys (back to the packet's ess the same day: the packet's printed science is kept)
+114313|chem|phys|bosons are particle physics|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
 114343|math|ess|length of Mercury's year|agree|moved to ess
 114353|phys|ess|moon receding from Earth|agree|moved to ess
 114406|phys|ess|Big Bang temperature is cosmology|agree|moved to ess
 114408|phys|ess|Earth's average surface temperature|agree|moved to ess
-114740|chem|phys|Biot-Savart law is magnetism|agree|moved to phys
-114817|chem|phys|Carnot cycle processes|agree|moved to phys
-114933|bio|ess|geologic eras of periods|agree|moved to ess
-115174|bio|chem|benzene versus cyclohexane bonding|agree|moved to chem
-115185|bio|chem|acid rain reacting with carbonate|agree|moved to chem
+114740|chem|phys|Biot-Savart law is magnetism|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
+114817|chem|phys|Carnot cycle processes|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
+114933|bio|ess|geologic eras of periods|agree|moved to ess (back to the packet's bio the same day: the packet's printed science is kept)
+115174|bio|chem|benzene versus cyclohexane bonding|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+115185|bio|chem|acid rain reacting with carbonate|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
 115257|chem|energy|who is called father of chemistry is a name fact|agree|moved to energy
 115287|math|energy|Greek letter convention|agree|moved to energy
-115304|ess|chem|Haber-Bosch process gases|agree|moved to chem
-115500|phys|chem|valence electrons of zinc|agree|moved to chem
-115692|ess|chem|Raman spectroscopy|agree|moved to chem
+115304|ess|chem|Haber-Bosch process gases|agree|moved to chem (back to the packet's ess the same day: the packet's printed science is kept)
+115500|phys|chem|valence electrons of zinc|agree|moved to chem (back to the packet's phys the same day: the packet's printed science is kept)
+115692|ess|chem|Raman spectroscopy|agree|moved to chem (back to the packet's ess the same day: the packet's printed science is kept)
 115863|math|phys|unit conversion of force|agree|moved to phys
-116253|chem|phys|rectifier and p-n junction|agree|moved to phys
-116431|phys|bio|trichromatic color vision|agree|moved to bio
-116432|phys|bio|color blindness|agree|moved to bio
+116253|chem|phys|rectifier and p-n junction|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
+116431|phys|bio|trichromatic color vision|agree|moved to bio (back to the packet's phys the same day: the packet's printed science is kept)
+116432|phys|bio|color blindness|agree|moved to bio (back to the packet's phys the same day: the packet's printed science is kept)
 116643|phys|energy|uranium fuel cycle|agree|moved to energy
 116689|phys|energy|ocean thermal energy conversion|agree|moved to energy
 116768|ess|energy|map projection convention|agree|moved to energy
-117118|chem|phys|Carnot cycle processes|agree|moved to phys
-117351|bio|phys|heat versus temperature|agree|moved to phys
-117355|bio|chem|molecular mass of glucose|agree|moved to chem
-117357|bio|chem|molarity preparation|agree|moved to chem
-117358|bio|chem|pH comparison|agree|moved to chem
-117361|bio|ess|ice cores for past CO2|agree|moved to ess
-117364|bio|chem|molecular mass|agree|moved to chem
-117368|bio|chem|Avogadro's number|agree|moved to chem
-117375|bio|chem|homogeneous mixture|agree|moved to chem
-117376|bio|chem|molarity|agree|moved to chem
-117388|bio|chem|strong acids and bases|agree|moved to chem
-117391|bio|chem|molarity|agree|moved to chem
-117395|bio|chem|hydronium ion|agree|moved to chem
-117400|bio|chem|the mole|agree|moved to chem
-117402|bio|chem|colloid|agree|moved to chem
-117407|bio|chem|heat of vaporization definition|agree|moved to chem
-117411|bio|chem|pH comparison|agree|moved to chem
-117413|bio|chem|ion product of water|agree|moved to chem
-117414|bio|chem|definition of pH|agree|moved to chem
+117118|chem|phys|Carnot cycle processes|agree|moved to phys (back to the packet's chem the same day: the packet's printed science is kept)
+117351|bio|phys|heat versus temperature|agree|moved to phys (back to the packet's bio the same day: the packet's printed science is kept)
+117355|bio|chem|molecular mass of glucose|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+117357|bio|chem|molarity preparation|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+117358|bio|chem|pH comparison|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+117361|bio|ess|ice cores for past CO2|agree|moved to ess (back to the packet's bio the same day: the packet's printed science is kept)
+117364|bio|chem|molecular mass|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+117368|bio|chem|Avogadro's number|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+117375|bio|chem|homogeneous mixture|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+117376|bio|chem|molarity|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+117388|bio|chem|strong acids and bases|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+117391|bio|chem|molarity|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+117395|bio|chem|hydronium ion|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+117400|bio|chem|the mole|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+117402|bio|chem|colloid|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+117407|bio|chem|heat of vaporization definition|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+117411|bio|chem|pH comparison|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+117413|bio|chem|ion product of water|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
+117414|bio|chem|definition of pH|agree|moved to chem (back to the packet's bio the same day: the packet's printed science is kept)
 117449|ess|phys|wavelength definition is a wave idea|agree|moved to phys
 117454|energy|ess|largest ocean basin is oceanography|agree|moved to ess
 117464|energy|ess|what satellites measure of the ocean is ocean science|agree|moved to ess
