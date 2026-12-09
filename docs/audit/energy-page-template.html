@@ -1,0 +1,162 @@
+<title>Energy Keep or Remove</title>
+<meta name="claude:search" content="A review sheet for the Energy subject of a Science Bowl question bank. Questions are grouped into topic piles with a sample from each, and a reviewer marks each pile or each question keep or remove. A ruled table look with a stacked bar across the top showing every pile's share.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work
+   IDEA an editor's marking sheet: piles of questions, each stamped keep or remove
+   PICTURE one full-width bar of all Energy questions split into piles, each coloured by its verdict
+   COLOUR stone ground, black ink, brick for remove, green for keep, white panels
+   TYPE Schibsted Grotesk 700 + Schibsted Grotesk
+   LAYOUT title and tally across the top, the bar beneath, then one ruled section per pile; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#211e1b);--ink:light-dark(#111,#eeebe6);--mute:light-dark(#5d5852,#a8a29a);--rule:light-dark(#cfcac2,#3a3530);--rm:light-dark(#c8371e,#ef6a4f);--keep:light-dark(#2f7a3b,#6cc27a);--un:light-dark(#b9b3aa,#4a443e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;font-weight:700}
+.lede{max-width:68ch;margin:0;color:var(--mute)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.tally{display:flex;gap:22px;flex-wrap:wrap}
+.tally div{white-space:nowrap}
+.tally b{display:block;font-size:30px;line-height:1;font-variant-numeric:tabular-nums}
+.tally span{font-size:13px;color:var(--mute)}
+.bar{display:flex;height:64px;margin-top:26px;border:1px solid var(--ink);background:var(--panel)}
+.seg{position:relative;border-right:1px solid var(--bg);background:var(--un);cursor:pointer;transition:background .2s}
+.seg:last-child{border-right:0}
+.seg[data-c=keep]{background:var(--keep)}.seg[data-c=remove]{background:var(--rm)}.seg[data-c=mixed]{background:repeating-linear-gradient(135deg,var(--keep) 0 6px,var(--rm) 6px 12px)}
+.seg:hover,.seg:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+.legend{display:grid;grid-template-columns:repeat(auto-fill,minmax(13em,1fr));gap:4px 18px;margin-top:12px;font-size:14px}
+.legend a{color:var(--ink);text-decoration:none;display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid var(--rule);padding:3px 0}
+.legend a:hover{border-color:var(--ink)}
+.legend i{font-style:normal;color:var(--mute);font-variant-numeric:tabular-nums}
+.status{font-size:13px;color:var(--mute);margin-top:10px;min-height:1.4em}
+section.pile{background:var(--panel);border:1px solid var(--rule);margin-top:22px}
+.ph{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 18px;border-bottom:1px solid var(--ink)}
+.ph h2{font-size:22px;line-height:1.15;margin:0;letter-spacing:-.01em}
+.ph p{margin:4px 0 0;font-size:14px;color:var(--mute)}
+.seg3{display:inline-flex;border:1px solid var(--ink)}
+.seg3 button{font:inherit;font-size:14px;padding:8px 12px;min-height:40px;border:0;border-right:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;white-space:nowrap}
+.seg3 button:last-child{border-right:0}
+.seg3 button:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)}
+.seg3 button[aria-pressed=true][data-v=keep]{background:var(--keep);color:#fff}
+.seg3 button[aria-pressed=true][data-v=remove]{background:var(--rm);color:#fff}
+.seg3 button[aria-pressed=true][data-v=mixed]{background:var(--ink);color:var(--panel)}
+.seg3.sm button{padding:5px 10px;min-height:34px;font-size:13px}
+ol{list-style:none;margin:0;padding:0}
+li.q{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:14px 18px;border-bottom:1px solid var(--rule)}
+li.q:last-child{border-bottom:0}
+li.q[data-c=keep]{box-shadow:inset 4px 0 0 var(--keep)}li.q[data-c=remove]{box-shadow:inset 4px 0 0 var(--rm)}
+.meta{font-size:13px;color:var(--mute)}
+.qt{margin:3px 0}
+.ch{font-size:14px;margin:2px 0 4px;padding-left:1em}
+.ans{font-size:14px}
+.ans b{font-weight:700}
+li.q[data-dim] .qt,li.q[data-dim] .ans{opacity:.55}
+textarea{width:100%;min-height:110px;font:16px/1.5 inherit;font-family:inherit;padding:10px;border:1px solid var(--ink);background:var(--panel);color:var(--ink)}
+label{font-weight:700;display:block;margin-bottom:6px}
+.foot{font-size:13px;color:var(--mute);margin-top:18px}
+@media(max-width:700px){.head{grid-template-columns:1fr}.ph{grid-template-columns:1fr}li.q{grid-template-columns:1fr}}
+</style>
+
+<div class="band"><div class="wrap">
+  <div class="head">
+    <div>
+      <h1>Energy: what stays</h1>
+      <p class="lede">All <b id="total"></b> Energy questions, sorted into piles by the words they use, with a sample from each pile (spread over the tournaments in it). Mark a whole pile, or choose “Decide each” and mark the samples. Your marks save as you go and I can read them.</p>
+    </div>
+    <div class="tally" aria-live="polite">
+      <div><b id="tKeep">0</b><span>keep</span></div>
+      <div><b id="tRm">0</b><span>remove</span></div>
+      <div><b id="tUn">0</b><span>not yet marked</span></div>
+    </div>
+  </div>
+  <div class="bar" id="bar" role="list" aria-label="Energy questions by pile"></div>
+  <div class="legend" id="legend"></div>
+  <div class="status" id="status">Loading your marks…</div>
+  <div id="piles"></div>
+  <section class="pile" style="padding:18px">
+    <label for="notes">Anything else (moves to another subject, rules for the rest of a pile)</label>
+    <textarea id="notes" placeholder="e.g. computer questions from 1991–93 go, recent ML research questions stay"></textarea>
+  </section>
+  <p class="foot">Piles come from keywords, so a few questions sit in the wrong pile; the first matching pile wins, in the order shown. Counts in the tally are questions in whole piles marked keep or remove; a pile decided question by question counts under “not yet marked” until you say what happens to the rest of it in the notes.</p>
+</div></div>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const state = { piles: {}, qs: {}, notes: '' };
+let db = null;
+const $ = (id) => document.getElementById(id);
+$('total').textContent = D.total.toLocaleString();
+
+function render() {
+  $('bar').innerHTML = D.buckets.map((b) => `<div class="seg" role="listitem" tabindex="0" data-k="${b.key}" data-c="${state.piles[b.key] || ''}" style="flex:${b.count}" title="${esc(b.label)}: ${b.count}" aria-label="${esc(b.label)}, ${b.count} questions"></div>`).join('');
+  $('legend').innerHTML = D.buckets.map((b) => `<a href="#p-${b.key}"><span>${esc(b.label)}</span><i>${b.count}</i></a>`).join('');
+  $('piles').innerHTML = D.buckets.map((b) => {
+    const c = state.piles[b.key] || '';
+    const tops = b.tops.map(([t, n]) => `${esc(t)} ${n}`).join(', ');
+    const qs = b.sample.map((q) => {
+      const qc = state.qs[q.id] || '';
+      const eff = c === 'mixed' ? qc : c;
+      const ch = q.ch && Object.keys(q.ch).length ? `<div class="ch">${Object.entries(q.ch).map(([l, x]) => `${esc(l)}) ${esc(x)}`).join('<br>')}</div>` : '';
+      return `<li class="q" data-c="${eff}" ${c && c !== 'mixed' ? 'data-dim' : ''}>
+        <div><div class="meta">${esc(q.t)} · ${esc(q.lvl || '')} ${esc(q.type || '')} · #${q.id}</div>
+        <p class="qt">${esc(q.q)}</p>${ch}<div class="ans"><b>Answer:</b> ${esc(q.a)}</div></div>
+        ${c === 'mixed' ? `<div class="seg3 sm" data-q="${q.id}"><button data-v="keep" aria-pressed="${qc === 'keep'}">Keep</button><button data-v="remove" aria-pressed="${qc === 'remove'}">Remove</button></div>` : ''}
+      </li>`;
+    }).join('');
+    return `<section class="pile" id="p-${b.key}"><div class="ph"><div><h2>${esc(b.label)}</h2><p>${b.count} questions · ${b.sample.length} shown · most from ${tops}</p></div>
+      <div class="seg3" data-p="${b.key}"><button data-v="keep" aria-pressed="${c === 'keep'}">Keep all</button><button data-v="remove" aria-pressed="${c === 'remove'}">Remove all</button><button data-v="mixed" aria-pressed="${c === 'mixed'}">Decide each</button></div></div>
+      <ol>${qs}</ol></section>`;
+  }).join('');
+  let k = 0, r = 0;
+  for (const b of D.buckets) { if (state.piles[b.key] === 'keep') k += b.count; else if (state.piles[b.key] === 'remove') r += b.count; }
+  $('tKeep').textContent = k.toLocaleString(); $('tRm').textContent = r.toLocaleString(); $('tUn').textContent = (D.total - k - r).toLocaleString();
+}
+
+async function save(path, data) {
+  if (!db) { $('status').textContent = 'Not saved: this view can’t store marks. Copy them from the notes box instead.'; return; }
+  try { await db.doc(path).set(data); $('status').textContent = 'Saved.'; }
+  catch (e) { $('status').textContent = 'Couldn’t save that mark (' + (e && e.code || 'error') + ').'; }
+}
+
+document.addEventListener('click', (e) => {
+  const btn = e.target.closest('.seg3 button'); if (!btn) return;
+  const grp = btn.parentElement; const v = btn.dataset.v;
+  if (grp.dataset.p) {
+    const k = grp.dataset.p; const nv = state.piles[k] === v ? '' : v; state.piles[k] = nv;
+    save('piles/' + k, { choice: nv, at: Date.now() });
+  } else {
+    const id = grp.dataset.q; const nv = state.qs[id] === v ? '' : v; state.qs[id] = nv;
+    save('questions/q' + id, { id: Number(id), choice: nv, at: Date.now() });
+  }
+  const y = window.scrollY; render(); window.scrollTo(0, y);
+});
+const jump = (el) => { const s = el.closest('.seg'); if (s) document.getElementById('p-' + s.dataset.k).scrollIntoView({ behavior: 'smooth' }); };
+$('bar').addEventListener('click', (e) => jump(e.target));
+$('bar').addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); jump(e.target); } });
+let nt;
+$('notes').addEventListener('input', () => { state.notes = $('notes').value; clearTimeout(nt); nt = setTimeout(() => save('notes/main', { text: state.notes, at: Date.now() }), 700); });
+
+render();
+(async () => {
+  const timer = setTimeout(() => { $('status').textContent = 'Couldn’t load saved marks yet; new marks still try to save.'; }, 10000);
+  try {
+    db = await window.claude?.use?.('db');
+    if (!db) { clearTimeout(timer); $('status').textContent = 'This view can’t store marks.'; return; }
+    const [p, q, n] = await Promise.all([db.collection('piles').get(), db.collection('questions').get(), db.doc('notes/main').get()]);
+    clearTimeout(timer);
+    for (const d of p.docs) { const x = d.data(); state.piles[d.id] = x.choice || ''; }
+    for (const d of q.docs) { const x = d.data(); state.qs[String(x.id)] = x.choice || ''; }
+    if (n.exists) { state.notes = n.data().text || ''; $('notes').value = state.notes; }
+    $('status').textContent = 'Marks save as you click.';
+    const y = window.scrollY; render(); window.scrollTo(0, y);
+  } catch (e) { clearTimeout(timer); $('status').textContent = 'Couldn’t load saved marks (' + (e && e.code || 'error') + ').'; }
+})();
+}
+</script>
