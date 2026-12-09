@@ -1,0 +1,667 @@
+# Packet-label re-read of December 9, 2026: questions whose packet printed one science and that were filed, or proposed, under another.
+# id|printed|alternative|reader A|reader B|outcome
+470|phys|ess|printed|printed|filed phys
+1143|phys|ess|printed|printed|filed phys
+1186|chem|phys|alternative superconductivity is physics|alternative BCS superconductivity is physics|filed phys
+1379|ess|chem|printed|printed|filed ess
+1380|ess|chem|printed|printed|filed ess
+1390|ess|chem|printed|printed|filed ess
+1407|chem|phys|printed|printed|filed chem
+1433|ess|chem|printed|printed|filed ess
+1458|ess|chem|printed|printed|filed ess
+1469|ess|phys|printed|printed|filed ess
+1474|phys|ess|printed|printed|filed phys
+1828|bio|chem|printed|printed|filed bio
+3196|ess|phys|alternative general relativity is physics|printed|split, decided by hand: filed ess
+3361|phys|ess|printed|printed|filed phys
+3420|ess|phys|alternative Cherenkov radiation is physics|alternative Cherenkov radiation is physics|filed phys
+5193|chem|phys|printed|printed|filed chem
+5330|chem|phys|printed|printed|filed chem
+5979|phys|ess|printed|printed|filed phys
+7170|ess|bio|alternative mycorrhizae is biology|alternative mycorrhizae is biology|filed bio
+8157|phys|chem|alternative Van't Hoff factor is chemistry|alternative Van't Hoff factor is chemistry|filed chem
+8716|ess|chem|printed|printed|filed ess
+8727|ess|chem|printed|printed|filed ess
+9129|chem|phys|printed|printed|filed chem
+9831|bio|chem|printed|printed|filed bio
+9984|chem|phys|alternative magnetism is physics|alternative Neel temperature is solid state physics|filed phys
+10037|phys|bio|alternative plasmid DNA is biology|alternative plasmid supercoiling is biology|filed bio
+10550|phys|ess|printed|printed|filed phys
+12723|chem|phys|printed|printed|filed chem
+13020|chem|phys|printed|printed|filed chem
+13085|chem|phys|printed|printed|filed chem
+13167|chem|phys|printed|printed|filed chem
+14358|chem|phys|printed|printed|filed chem
+14777|bio|ess|printed|printed|filed bio
+15457|phys|ess|printed|printed|filed phys
+15786|chem|phys|printed|printed|filed chem
+15796|math|phys|printed|printed|filed math
+16984|chem|ess|printed|printed|filed chem
+18683|chem|phys|printed|printed|filed chem
+19598|phys|chem|alternative bond chemistry|alternative free radicals is chemistry|filed chem
+19888|chem|math|printed|printed|filed chem
+19900|ess|bio|alternative plant biology|alternative angiosperm botany is biology|filed bio
+19961|chem|bio|printed|printed|filed chem
+20046|chem|bio|printed|printed|filed chem
+20047|chem|bio|printed|printed|filed chem
+20071|phys|ess|printed|printed|filed phys
+20075|chem|bio|printed|printed|filed chem
+20084|chem|bio|printed|printed|filed chem
+20095|chem|bio|printed|printed|filed chem
+20122|chem|bio|printed|printed|filed chem
+21516|ess|phys|printed|printed|filed ess
+21530|chem|phys|printed|printed|filed chem
+22158|phys|ess|printed|printed|filed phys
+22222|bio|chem|printed|printed|filed bio
+22900|chem|phys|printed|printed|filed chem
+23171|phys|chem|printed|printed|filed phys
+23261|chem|bio|alternative Bohr effect is biology|alternative Bohr effect is physiology|filed bio
+24525|phys|chem|printed|printed|filed phys
+24580|phys|ess|printed|printed|filed phys
+24619|phys|ess|printed|printed|filed phys
+25419|phys|ess|printed|printed|filed phys
+27978|chem|bio|alternative germ layers is biology|alternative germ layers is biology|filed bio
+30677|chem|phys|printed|printed|filed chem
+30775|chem|phys|alternative Meissner effect is physics|alternative Meissner effect is physics|filed phys
+31026|chem|phys|printed|printed|filed chem
+31060|chem|bio|alternative immunology|alternative complement system is immunology|filed bio
+31425|ess|bio|alternative animal biology|alternative animals of biomes is biology|filed bio
+31812|chem|ess|alternative mineral luster is earth science|printed|split, decided by hand: filed ess
+31813|chem|ess|alternative mineral luster is earth science|printed|split, decided by hand: filed ess
+31962|chem|phys|printed|printed|filed chem
+32616|bio|chem|printed|printed|filed bio
+32931|phys|ess|printed|printed|filed phys
+33010|chem|phys|printed|alternative Carnot engine is physics|split, decided by hand: filed chem
+35240|chem|phys|printed|printed|filed chem
+38536|chem|bio|printed|printed|filed chem
+38950|phys|chem|printed|printed|filed phys
+41178|phys|ess|printed|printed|filed phys
+42275|chem|bio|printed|printed|filed chem
+43640|chem|bio|printed|printed|filed chem
+43644|ess|phys|alternative gravity is physics|alternative gravity inside shell is physics|filed phys
+44219|chem|phys|printed|printed|filed chem
+45088|chem|phys|printed|printed|filed chem
+45300|chem|phys|printed|printed|filed chem
+45671|phys|chem|printed|printed|filed phys
+45688|chem|phys|alternative optics is physics|alternative optical path length is optics|filed phys
+46362|chem|ess|alternative structural geology|alternative joints and faults is geology|filed ess
+46500|bio|ess|alternative hydrology is earth science|alternative freshwater storage is earth science|filed ess
+47058|phys|ess|printed|printed|filed phys
+47062|bio|math|alternative arithmetic|printed|split, decided by hand: filed bio
+47365|chem|phys|printed|printed|filed chem
+47593|phys|chem|printed|printed|filed phys
+48116|phys|ess|printed|printed|filed phys
+48871|chem|bio|printed|printed|filed chem
+48971|chem|ess|printed|printed|filed chem
+49021|chem|bio|printed|printed|filed chem
+49120|chem|ess|alternative mineral is earth science|alternative mineral is geology|filed ess
+49211|ess|phys|alternative particle physics|alternative neutrino is particle physics|filed phys
+49243|chem|bio|printed|printed|filed chem
+49506|chem|bio|printed|printed|filed chem
+49527|ess|phys|printed|printed|filed ess
+49543|ess|phys|printed|printed|filed ess
+49567|chem|bio|printed|printed|filed chem
+49616|ess|chem|alternative pH is chemistry|alternative pH is chemistry|filed chem
+49653|ess|phys|alternative Newton's law is physics|alternative Newton's second law is physics|filed phys
+49758|ess|bio|alternative seaweed is biology|alternative kelp is biology|filed bio
+50106|bio|chem|alternative ionization is chemistry|alternative ionization is chemistry|filed chem
+50168|ess|phys|alternative light wavelength is physics|alternative light wavelength is physics|filed phys
+50184|chem|phys|printed|printed|filed chem
+50306|ess|phys|alternative Doppler effect is physics|printed|split, decided by hand: filed ess
+50315|math|phys|printed|printed|filed math
+50800|chem|bio|printed|printed|filed chem
+52211|bio|math|alternative expected value math|alternative expected value word problem is math|filed math
+53014|chem|phys|printed|printed|filed chem
+53325|ess|phys|alternative electrical physics|alternative Lichtenberg discharge is electricity|filed phys
+53350|chem|phys|printed|printed|filed chem
+53486|math|phys|printed|printed|filed math
+53814|bio|chem|alternative hydrogen bonding is chemistry|alternative hydrogen bonding is chemistry|filed chem
+53929|chem|bio|alternative kidney is biology|alternative kidney physiology is biology|filed bio
+53988|chem|ess|printed|printed|filed chem
+54034|chem|ess|alternative orbital mechanics is earth and space|alternative apsidal precession is orbital mechanics|filed ess
+54125|chem|ess|alternative geology|alternative Laramide orogeny is geology|filed ess
+54144|chem|ess|alternative oceanography|alternative polynyas are oceanography|filed ess
+54161|chem|phys|alternative particle physics|alternative charm quark is particle physics|filed phys
+54164|phys|chem|alternative organometallic chemistry|alternative metal carbonyl bonding is chemistry|filed chem
+55038|phys|ess|printed|printed|filed phys
+55359|phys|math|alternative combinatorics|alternative counting problem is math|filed math
+55441|phys|chem|alternative element is chemistry|printed|split, decided by hand: filed phys
+55840|phys|ess|printed|printed|filed phys
+56085|phys|chem|alternative electrochemistry|alternative electrochemical cell is chemistry|filed chem
+56422|phys|chem|alternative electrolysis is chemistry|alternative electrolysis is chemistry|filed chem
+56888|chem|phys|printed|printed|filed chem
+57100|phys|math|printed|printed|filed phys
+57409|bio|ess|printed|alternative reef formation is earth science|split, decided by hand: filed bio
+57821|phys|chem|alternative vapor pressure is chemistry|alternative vapor pressure is chemistry|filed chem
+57835|phys|chem|alternative atomic mass is chemistry|alternative average atomic mass is chemistry|filed chem
+58105|phys|ess|printed|printed|filed phys
+58270|chem|bio|printed|printed|filed chem
+58308|phys|ess|printed|printed|filed phys
+58309|phys|ess|printed|printed|filed phys
+58462|phys|ess|printed|printed|filed phys
+58463|phys|ess|printed|printed|filed phys
+58485|chem|phys|alternative Coulomb force is physics|alternative Coulomb force is physics|filed phys
+58689|phys|chem|printed|printed|filed phys
+58840|chem|bio|alternative firefly biology|alternative firefly bioluminescence is biology|filed bio
+58851|ess|bio|alternative ecology|alternative trophic levels is biology|filed bio
+58868|ess|bio|alternative ecology|alternative ecology levels is biology|filed bio
+58894|phys|ess|printed|printed|filed phys
+58947|ess|bio|alternative cell biology|alternative cell size limits is biology|filed bio
+59166|chem|bio|printed|printed|filed chem
+59221|chem|bio|printed|printed|filed chem
+59634|chem|phys|alternative spring energy is physics|alternative spring potential energy is physics|filed phys
+59657|bio|chem|alternative LNG chemistry|alternative LNG is energy resource|filed chem
+59712|ess|phys|alternative solar sail physics|alternative solar sail propulsion is technology|filed phys
+60039|chem|bio|printed|printed|filed chem
+60098|ess|phys|printed|printed|filed ess
+60104|chem|bio|printed|printed|filed chem
+60123|ess|chem|printed|alternative carbon-14 isotope is chemistry|split, decided by hand: filed ess
+60146|ess|bio|alternative enzymes and biofuel is biology|alternative biofuel is energy|filed bio
+60173|bio|chem|alternative water bonds chemistry|alternative water bonds is chemistry|filed chem
+60179|chem|ess|printed|printed|filed chem
+60366|ess|phys|alternative refractive index is physics|alternative refractive index is optics|filed phys
+60524|chem|bio|printed|printed|filed chem
+60551|chem|phys|alternative Curie temperature is physics|alternative Curie temperature is physics|filed phys
+60587|ess|phys|alternative special relativity is physics|alternative Lorentz contraction is physics|filed phys
+60612|phys|ess|printed|printed|filed phys
+60904|ess|chem|alternative water solvent chemistry|alternative water as solvent is chemistry|filed chem
+60973|ess|phys|alternative time dilation is physics|alternative muon time dilation is physics|filed phys
+60986|chem|bio|printed|printed|filed chem
+61003|phys|ess|printed|printed|filed phys
+61067|phys|ess|printed|printed|filed phys
+61076|chem|bio|printed|printed|filed chem
+61304|ess|phys|printed|printed|filed ess
+61406|chem|bio|printed|printed|filed chem
+61473|ess|bio|alternative bird evolution is biology|alternative bird evolution is biology|filed bio
+61487|chem|bio|printed|printed|filed chem
+61517|chem|bio|printed|printed|filed chem
+61534|ess|phys|printed|printed|filed ess
+61561|chem|phys|alternative light color is physics|printed|split, decided by hand: filed chem
+61596|chem|bio|printed|printed|filed chem
+61597|chem|bio|printed|printed|filed chem
+61728|chem|bio|printed|printed|filed chem
+61732|chem|phys|printed|printed|filed chem
+61773|chem|bio|printed|printed|filed chem
+61866|ess|phys|printed|printed|filed ess
+61971|ess|phys|alternative solar cooker technology|alternative solar cookers are technology|filed phys
+62008|chem|phys|printed|printed|filed chem
+62127|bio|chem|alternative alkaline earth chemistry|alternative alkaline earth chemistry|filed chem
+62313|phys|chem|printed|printed|filed phys
+62347|ess|phys|alternative friction is physics|alternative rolling friction is physics|filed phys
+62349|ess|bio|alternative invasive species ecology|alternative invasive species is biology|filed bio
+62665|chem|bio|printed|printed|filed chem
+62741|ess|bio|alternative ecology|alternative carrying capacity is biology|filed bio
+63253|phys|chem|alternative element property is chemistry|alternative malleability is chemistry|filed chem
+63290|phys|math|alternative arc length math|alternative arc length is math|filed math
+63385|chem|bio|printed|printed|filed chem
+63421|phys|ess|printed|printed|filed phys
+63487|chem|ess|printed|printed|filed chem
+63659|chem|phys|printed|printed|filed chem
+64212|ess|bio|alternative taxonomy biology|alternative early life taxonomy is biology|filed bio
+64351|phys|chem|alternative Hund's rule is chemistry|alternative Hund's rule is chemistry|filed chem
+64397|phys|chem|alternative Aufbau principle is chemistry|alternative Aufbau principle is chemistry|filed chem
+64451|ess|bio|alternative coral symbiosis biology|alternative coral symbionts is biology|filed bio
+64606|chem|phys|printed|printed|filed chem
+64850|phys|ess|printed|printed|filed phys
+65451|ess|phys|alternative time dilation is physics|alternative time dilation is physics|filed phys
+65498|chem|phys|alternative fluid pressure is physics|printed|split, decided by hand: filed chem
+65509|ess|phys|alternative nuclear decay is chemistry|alternative nuclear decay is physics|filed phys
+65704|phys|ess|printed|alternative winds and Coriolis is meteorology|split, decided by hand: filed phys
+66234|chem|phys|alternative SI unit of light is physics|alternative SI units is physics|filed phys
+66995|ess|phys|printed|printed|filed ess
+67173|chem|ess|alternative ore rock is earth science|alternative bauxite is geology|filed ess
+67194|phys|ess|printed|printed|filed phys
+68763|ess|math|alternative counting math|alternative counting problem is math|filed math
+68993|ess|phys|printed|printed|filed ess
+70866|ess|phys|alternative thermodynamics|alternative isothermal expansion is thermodynamics|filed phys
+71505|chem|bio|printed|printed|filed chem
+72457|chem|ess|alternative humidity is earth science|alternative humidity is meteorology|filed ess
+72462|phys|ess|printed|printed|filed phys
+73650|chem|phys|alternative inertial frames are physics|alternative inertial frames is physics|filed phys
+73686|chem|bio|alternative respiratory biology|alternative lung physiology is biology|filed bio
+73868|chem|bio|printed|printed|filed chem
+73890|chem|bio|alternative muscle tissue biology|alternative muscle tissue is biology|filed bio
+74053|ess|phys|alternative particle physics|alternative bosons are particle physics|filed phys
+74840|ess|bio|printed|printed|filed ess
+74923|ess|bio|printed|printed|filed ess
+75372|ess|chem|alternative metallurgy chem|alternative chem: smelting|filed chem
+77191|bio|ess|printed|printed|filed bio
+77210|ess|phys|alternative SI unit phys|alternative phys: unit|filed phys
+77306|ess|phys|alternative freezing energy phys|alternative phys: freezing energy|filed phys
+77838|chem|bio|printed|printed|filed chem
+77960|ess|bio|printed|printed|filed ess
+78378|ess|bio|printed|printed|filed ess
+78921|ess|phys|printed|printed|filed ess
+78929|ess|bio|alternative animal sense bio|alternative bio: magnetoception|filed bio
+79199|ess|bio|printed|printed|filed ess
+79527|bio|ess|printed|printed|filed bio
+79717|ess|bio|alternative plant adaptation bio|alternative bio: plants|filed bio
+79907|ess|bio|alternative respiration bio|alternative bio: respiration|filed bio
+79954|ess|phys|alternative photon energy phys|alternative phys: photon|filed phys
+79977|ess|phys|printed|alternative phys: wave|split, decided by hand: filed ess
+80249|bio|ess|printed|printed|filed bio
+80284|chem|ess|alternative ocean waves ess|alternative ess: ocean waves|filed ess
+80455|ess|chem|alternative Haber-Bosch chem|alternative chem: Haber-Bosch|filed chem
+80602|ess|chem|alternative alloy chem|alternative chem: alloy|filed chem
+80700|ess|phys|printed|alternative phys: Zeeman|split, decided by hand: filed ess
+80730|ess|bio|printed|alternative bio: ecosystem|split, decided by hand: filed ess
+81094|bio|chem|alternative functional group chem|alternative chem: functional group|filed chem
+81210|bio|chem|alternative functional group chem|alternative chem: functional group|filed chem
+81257|ess|bio|printed|printed|filed ess
+81348|math|phys|printed|printed|filed math
+82401|phys|chem|alternative elements chem|alternative chem: elements|filed chem
+82718|ess|bio|printed|alternative bio: astronaut health|split, decided by hand: filed ess
+83378|phys|ess|printed|printed|filed phys
+83447|bio|chem|printed|printed|filed bio
+83540|ess|phys|printed|alternative phys: optics|split, decided by hand: filed ess
+83783|bio|ess|printed|printed|filed bio
+84373|ess|phys|printed|printed|filed ess
+85215|ess|phys|alternative SI unit phys|alternative phys: unit|filed phys
+85217|ess|phys|alternative SI unit phys|alternative phys: unit|filed phys
+86071|ess|bio|alternative amino acids bio|alternative bio: amino acids|filed bio
+87957|chem|ess|alternative Earth core ess|alternative ess: Earth core|filed ess
+88237|bio|chem|alternative solvent chem|alternative chem: solvent|filed chem
+88625|ess|phys|printed|printed|filed ess
+88689|ess|phys|printed|printed|filed ess
+88888|ess|phys|printed|printed|filed ess
+89723|ess|phys|alternative lens optics phys|alternative phys: lens|filed phys
+89898|ess|chem|printed|printed|filed ess
+90005|ess|phys|printed|printed|filed ess
+90027|ess|phys|alternative Newton motion phys|alternative phys: Newton|filed phys
+90028|ess|phys|alternative light speed phys|alternative phys: light speed|filed phys
+90033|ess|phys|alternative prism phys|alternative phys: prism|filed phys
+90106|bio|ess|alternative atmosphere ess|alternative ess: atmosphere|filed ess
+90137|bio|phys|printed|printed|filed bio
+90266|bio|chem|alternative acidic solution chem|alternative chem: acid|filed chem
+90491|bio|chem|alternative carbon dating chem|alternative chem: radiodating|filed chem
+90575|chem|phys|alternative units phys|alternative phys: unit|filed phys
+90576|chem|phys|alternative units phys|printed|split, decided by hand: filed chem
+90667|chem|phys|printed|printed|filed chem
+90820|chem|ess|printed|printed|filed chem
+90873|chem|bio|alternative DNA bases bio|alternative bio: DNA|filed bio
+90943|chem|bio|printed|printed|filed chem
+90976|chem|bio|printed|printed|filed chem
+91074|chem|ess|printed|printed|filed chem
+91076|chem|ess|printed|printed|filed chem
+91087|chem|bio|alternative drug from plant bio|alternative bio: plant drug|filed bio
+91100|chem|bio|alternative glucose metabolism bio|printed|split, decided by hand: filed chem
+91133|chem|bio|printed|printed|filed chem
+91174|chem|bio|printed|printed|filed chem
+91620|ess|bio|printed|printed|filed ess
+91621|ess|bio|printed|printed|filed ess
+92631|phys|chem|alternative elements chem|alternative chem: element|filed chem
+92632|phys|chem|alternative noble gas chem|alternative chem: noble gas|filed chem
+92870|phys|chem|alternative bonding chem|alternative chem: bonding|filed chem
+92871|phys|chem|alternative electron shells chem|alternative chem: electron shells|filed chem
+92872|phys|chem|alternative noble gases chem|alternative chem: noble gases|filed chem
+92873|phys|chem|alternative redox chem|alternative chem: redox|filed chem
+92890|phys|chem|printed|alternative chem: effusion|split, decided by hand: filed phys
+92891|phys|chem|printed|alternative chem: vapor pressure|split, decided by hand: filed phys
+92896|phys|chem|alternative mole chem|alternative chem: gas moles|filed chem
+92901|phys|chem|alternative metals chem|alternative chem: metals|filed chem
+92908|phys|ess|alternative weather map ess|alternative ess: weather map|filed ess
+93023|phys|chem|alternative atomic number chem|alternative chem: element|filed chem
+93145|bio|chem|alternative NMR chem|alternative chem: NMR|filed chem
+93150|bio|ess|alternative SETI astronomy trivia|alternative ess: Arecibo message|filed ess
+93279|math|bio|alternative metabolism bio|alternative bio: citric acid cycle|filed bio
+93322|phys|math|alternative sig figs math|alternative math: sig figs|filed math
+94056|phys|ess|alternative Fermi paradox ess|alternative ess: Fermi paradox|filed ess
+94326|phys|chem|alternative acetylene chem|alternative chem: acetylene|filed chem
+94537|phys|math|alternative scales math|alternative math: scales|filed math
+94578|phys|bio|alternative animal sense bio|alternative bio: magnetoception|filed bio
+94586|phys|ess|alternative ocean iron ess|alternative ess: ocean iron seeding|filed ess
+94587|phys|ess|alternative hydrothermal vents ess|alternative ess: hydrothermal vents|filed ess
+94615|phys|ess|printed|printed|filed phys
+94731|phys|bio|alternative eye condition bio|alternative bio: eye condition|filed bio
+94763|phys|math|alternative average speed math|alternative math: average speed|filed math
+95183|math|phys|printed|printed|filed math
+95314|chem|phys|alternative EM wave phys|alternative phys: EM wave|filed phys
+95719|chem|phys|printed|printed|filed chem
+95723|chem|phys|printed|printed|filed chem
+95724|chem|phys|printed|printed|filed chem
+95725|chem|phys|printed|printed|filed chem
+95726|chem|phys|printed|printed|filed chem
+95727|chem|phys|printed|printed|filed chem
+95783|ess|chem|alternative element chem|alternative chem: americium|filed chem
+95794|ess|chem|alternative flame color chem|alternative chem: flame color|filed chem
+97518|chem|phys|alternative units phys|alternative phys: unit|filed phys
+97624|chem|bio|printed|alternative bio: hemoglobin|split, decided by hand: filed chem
+97659|chem|bio|alternative plant pathway bio|alternative bio: C4 plants|filed bio
+99016|chem|phys|alternative heat theory phys|alternative phys: caloric theory|filed phys
+99279|ess|phys|alternative speed of light phys|alternative phys: speed of light|filed phys
+99378|ess|phys|alternative specific heat phys|alternative phys: specific heat|filed phys
+99450|ess|chem|alternative element chem|alternative chem: element density|filed chem
+100056|phys|math|alternative modular arithmetic math|alternative math: modulus|filed math
+100072|phys|ess|printed|alternative ess: humidity|split, decided by hand: filed phys
+100204|phys|chem|alternative periodic table chem|alternative chem: radioactive elements|filed chem
+100205|phys|chem|alternative periodic table chem|alternative chem: periodic table|filed chem
+100259|phys|chem|alternative orbitals chem|alternative chem: orbitals|filed chem
+100261|phys|ess|printed|printed|filed phys
+100273|phys|chem|alternative atomic mass chem|alternative chem: atomic mass|filed chem
+100361|phys|ess|printed|printed|filed phys
+100373|phys|math|alternative trig math|alternative math: trig|filed math
+100398|phys|bio|alternative photoreceptor bio|alternative bio: photoreceptors|filed bio
+100423|phys|ess|printed|printed|filed phys
+100506|ess|bio|printed|printed|filed ess
+100624|phys|ess|printed|printed|filed phys
+100833|ess|phys|alternative latent heat phys|alternative phys: latent heat|filed phys
+100834|ess|phys|alternative latent heat phys|alternative phys: latent heat|filed phys
+101291|bio|chem|alternative isomers chem|alternative chem: isomers|filed chem
+101292|bio|chem|alternative organic chem|alternative chem: organic|filed chem
+101486|phys|chem|alternative NMR chem|alternative chem: NMR|filed chem
+101545|chem|bio|alternative cell cycle bio|alternative bio: cell cycle|filed bio
+101671|chem|phys|printed|alternative phys: paramagnetism|split, decided by hand: filed chem
+101771|phys|ess|printed|printed|filed phys
+101779|phys|chem|printed|printed|filed phys
+101798|ess|chem|alternative alloy chem|alternative chem: alloy|filed chem
+102349|chem|bio|alternative cell bio|alternative bio: red cells|filed bio
+102405|bio|chem|alternative functional group chem|alternative chem: esters|filed chem
+102406|bio|chem|alternative ester chem|alternative chem: esters|filed chem
+102491|phys|ess|alternative stars ess|alternative ess: stars|filed ess
+102683|math|phys|printed|printed|filed math
+102704|chem|bio|printed|printed|filed chem
+102745|chem|bio|alternative protein tissue bio|alternative bio: protein|filed bio
+103010|phys|ess|printed|printed|filed phys
+103133|chem|bio|printed|printed|filed chem
+103167|phys|math|printed|printed|filed phys
+103832|bio|ess|alternative geologic time ess|alternative ess: geologic time|filed ess
+103835|bio|ess|alternative geologic time ess|alternative ess: geologic time|filed ess
+104296|ess|chem|alternative metal chem|alternative chem: metal conductivity|filed chem
+104407|chem|phys|alternative particles phys|alternative phys: fermions|filed phys
+104413|ess|phys|alternative angular momentum phys|printed|split, decided by hand: filed ess
+104435|chem|phys|alternative heat capacity phys|printed|split, decided by hand: filed chem
+104454|chem|bio|printed|alternative bio: denitrification|split, decided by hand: filed chem
+104961|chem|phys|alternative collisions phys|alternative phys: collisions|filed phys
+105078|phys|chem|printed|printed|filed phys
+105091|chem|phys|alternative leptons phys|alternative phys: leptons|filed phys
+105465|bio|ess|alternative neutron star ess|alternative ess: neutron stars|filed ess
+105541|ess|phys|alternative photoelectric phys|alternative phys: photoelectric|filed phys
+105547|ess|phys|printed|alternative phys: EM spectrum|split, decided by hand: filed ess
+105705|chem|ess|alternative rocks ess|alternative ess: rocks|filed ess
+105709|chem|ess|alternative geology ess|alternative ess: geology|filed ess
+105714|chem|ess|alternative rocks ess|alternative ess: rocks|filed ess
+106066|chem|bio|printed|alternative bio: collagen|split, decided by hand: filed chem
+106081|chem|bio|printed|printed|filed chem
+106101|bio|ess|alternative planet ess|alternative ess: Mercury|filed ess
+106890|bio|chem|alternative organic chem|alternative chem: phenyl|filed chem
+106914|bio|chem|alternative organic chem|alternative chem: organic|filed chem
+106976|bio|chem|alternative polymers chem|alternative chem: polymers|filed chem
+107169|ess|bio|alternative hormone bio|alternative bio: prolactin|filed bio
+107173|ess|bio|alternative metabolism bio|alternative bio: energetics|filed bio
+107180|ess|chem|alternative water chem|alternative chem: autoprotolysis|filed chem
+107181|ess|bio|alternative sugars chem|alternative chem: sugars|filed bio
+107479|ess|phys|alternative forces phys|alternative phys: GUT|filed phys
+107566|bio|chem|alternative organic chem|alternative chem: pKa|filed chem
+107625|bio|ess|printed|printed|filed bio
+107644|chem|bio|printed|printed|filed chem
+107998|bio|chem|alternative isomers chem|alternative chem: isomers|filed chem
+108107|bio|ess|alternative strata ess|alternative ess: strata|filed ess
+108108|bio|ess|alternative geologist trivia|alternative ess: Lyell|filed ess
+108243|bio|chem|alternative isomers chem|alternative chem: isomers|filed chem
+108244|bio|chem|alternative isomers chem|alternative chem: isomers|filed chem
+108593|chem|bio|printed|printed|filed chem
+108670|chem|phys|alternative Millikan unit phys|alternative phys: Millikan|filed phys
+108776|chem|ess|alternative volcanic glass ess|alternative ess: obsidian|filed ess
+108850|ess|chem|alternative allotropy chem|alternative chem: allotropy|filed chem
+108851|ess|chem|alternative oxygen chem|alternative chem: oxygen|filed chem
+108858|ess|chem|alternative miscibility chem|alternative chem: miscibility|filed chem
+108859|ess|chem|alternative alloys chem|alternative chem: alloys|filed chem
+108960|phys|ess|alternative sun ess|alternative ess: Sun red giant|filed ess
+108971|chem|phys|alternative quarks phys|alternative phys: mesons|filed phys
+108972|chem|phys|alternative quarks phys|alternative phys: quarks|filed phys
+108994|bio|ess|alternative geologic time ess|alternative ess: geologic periods|filed ess
+109036|ess|phys|printed|alternative phys: EM radiation|split, decided by hand: filed ess
+109071|phys|math|alternative geometry math|alternative math: geometry|filed math
+109135|bio|ess|printed|printed|filed bio
+109476|phys|ess|alternative moon ess|alternative ess: lunar bombardment|filed ess
+109477|phys|ess|alternative geologic time ess|alternative ess: geologic order|filed ess
+109478|phys|math|alternative calculus math|alternative math: calculus|filed math
+109479|phys|math|alternative calculus math|alternative math: calculus|filed math
+109482|phys|bio|alternative compound bio|alternative bio: psilocybin|filed bio
+109516|ess|phys|alternative piezoelectric phys|alternative phys: piezoelectric|filed phys
+109658|math|phys|alternative light principle phys|printed|split, decided by hand: filed math
+109989|bio|chem|alternative organic chem|alternative chem: benzaldehyde|filed chem
+110016|bio|chem|printed|printed|filed bio
+110028|bio|chem|alternative organic chem|alternative chem: carboxylate|filed chem
+110029|bio|chem|alternative organic chem|alternative chem: alkyl|filed chem
+110069|chem|phys|alternative superconductor phys|alternative phys: superconductor|filed phys
+110096|ess|phys|alternative adiabatic phys|alternative phys: adiabatic|filed phys
+110381|phys|math|alternative geometry math|alternative math: centroid|filed math
+110405|bio|chem|alternative isotope chem|alternative chem: isotopes|filed chem
+110406|bio|chem|alternative decay chem|alternative chem: decay|filed chem
+110407|bio|chem|alternative intermolecular chem|alternative chem: van der Waals|filed chem
+110413|bio|ess|printed|printed|filed bio
+110418|bio|chem|alternative pH chem|alternative chem: pH|filed chem
+110422|bio|chem|alternative organic synthesis chem|alternative chem: organic synthesis|filed chem
+110423|bio|chem|alternative isomers chem|alternative chem: isomers|filed chem
+110424|bio|chem|alternative isomers chem|alternative chem: isomers|filed chem
+110425|bio|chem|alternative isomers chem|alternative chem: enantiomers|filed chem
+110426|bio|chem|alternative organic chem|alternative chem: aldehyde|filed chem
+110427|bio|chem|alternative organic chem|alternative chem: ketone|filed chem
+110628|ess|phys|alternative relativity phys|alternative phys: relativity|filed phys
+110988|phys|ess|printed|alternative ess: humidity|split, decided by hand: filed ess
+111115|bio|chem|alternative bonds chem|alternative chem: hydrogen bonds|filed chem
+111131|bio|energy|alternative chemist trivia|alternative energy: Berzelius history|filed chem (Berzelius and the organic/inorganic distinction: the idea itself, so chemistry, not a name-only question)
+111133|bio|chem|alternative ice chem|alternative chem: ice|filed chem
+111134|bio|chem|alternative buffers chem|alternative chem: buffers|filed chem
+111137|bio|chem|alternative bond angles|alternative not printed science, is chem|filed chem
+111140|bio|chem|alternative isomers|alternative not printed science, is chem|filed chem
+111144|bio|chem|printed|printed|filed bio
+111145|bio|chem|printed|printed|filed bio
+111149|bio|chem|alternative organic chem|printed|split, decided by hand: filed chem
+111150|bio|chem|alternative organic chem|alternative not printed science, is chem|filed chem
+111345|chem|bio|printed|alternative not printed science, is bio|split, decided by hand: filed bio
+111353|chem|bio|printed|printed|filed chem
+111354|chem|bio|printed|printed|filed chem
+111378|chem|phys|alternative quarks|alternative not printed science, is phys|filed phys
+111405|ess|chem|printed|printed|filed ess
+111631|ess|bio|alternative extremophile bio|alternative not printed science, is bio|filed bio
+111812|chem|math|alternative math averages|alternative not printed science, is math|filed math
+111882|chem|phys|printed|printed|filed chem
+112276|bio|ess|alternative geologic epochs|alternative not printed science, is ess|filed ess
+112749|chem|phys|printed|printed|filed chem
+113363|phys|chem|alternative atomic number|alternative not printed science, is chem|filed chem
+113383|phys|ess|alternative atmosphere layers|alternative not printed science, is ess|filed ess
+113384|phys|ess|alternative atmosphere layers|alternative not printed science, is ess|filed ess
+113406|phys|math|alternative geometry formula|alternative not printed science, is math|filed math
+113579|ess|phys|printed|printed|filed ess
+113598|bio|chem|alternative organic chem|alternative not printed science, is chem|filed chem
+113617|bio|chem|alternative organic chem|alternative not printed science, is chem|filed chem
+113618|bio|chem|printed|printed|filed bio
+113752|bio|chem|alternative organic chem|alternative not printed science, is chem|filed chem
+113818|chem|phys|alternative particle physics|alternative not printed science, is phys|filed phys
+113819|chem|phys|alternative particle physics|alternative not printed science, is phys|filed phys
+113862|ess|chem|printed|alternative not printed science, is chem|split, decided by hand: filed chem
+113882|ess|phys|alternative electromagnetic field|alternative not printed science, is phys|filed phys
+114017|ess|phys|alternative antimatter physics|alternative not printed science, is phys|filed phys
+114018|ess|phys|printed|printed|filed ess
+114165|ess|phys|alternative electromagnet|alternative not printed science, is phys|filed phys
+114189|ess|phys|alternative optics|printed|split, decided by hand: filed ess
+114275|chem|bio|alternative bacterial cell wall|alternative not printed science, is bio|filed bio
+114307|ess|phys|alternative Ampere law|alternative not printed science, is phys|filed phys
+114313|chem|phys|alternative particle physics|alternative not printed science, is phys|filed phys
+114740|chem|phys|alternative magnetism|alternative not printed science, is phys|filed phys
+114817|chem|phys|printed|printed|filed chem
+114933|bio|ess|alternative geologic eras|alternative not printed science, is ess|filed ess
+115174|bio|chem|alternative organic chem|alternative not printed science, is chem|filed chem
+115185|bio|chem|alternative acid rain chemistry|alternative not printed science, is chem|filed chem
+115304|ess|chem|alternative Haber process|alternative not printed science, is chem|filed chem
+115500|phys|chem|alternative valence electrons|alternative not printed science, is chem|filed chem
+115692|ess|chem|alternative spectroscopy|alternative not printed science, is chem|filed chem
+116253|chem|phys|alternative rectifier|alternative not printed science, is phys|filed phys
+116431|phys|bio|alternative vision biology|printed|split, decided by hand: filed phys
+116432|phys|bio|alternative vision biology|printed|split, decided by hand: filed bio
+117118|chem|phys|printed|printed|filed chem
+117351|bio|phys|alternative heat and temperature|alternative not printed science, is phys|filed phys
+117355|bio|chem|printed|printed|filed bio
+117357|bio|chem|printed|alternative not printed science, is chem|split, decided by hand: filed chem
+117358|bio|chem|alternative strong acids|printed|split, decided by hand: filed chem
+117361|bio|ess|alternative ice cores climate|alternative not printed science, is ess|filed ess
+117364|bio|chem|printed|printed|filed bio
+117368|bio|chem|printed|alternative not printed science, is chem|split, decided by hand: filed chem
+117375|bio|chem|printed|alternative not printed science, is chem|split, decided by hand: filed chem
+117376|bio|chem|printed|alternative not printed science, is chem|split, decided by hand: filed chem
+117388|bio|chem|printed|alternative not printed science, is chem|split, decided by hand: filed chem
+117391|bio|chem|printed|alternative not printed science, is chem|split, decided by hand: filed chem
+117395|bio|chem|printed|printed|filed bio
+117400|bio|chem|alternative mole|alternative not printed science, is chem|filed chem
+117402|bio|chem|alternative colloid|alternative not printed science, is chem|filed chem
+117407|bio|chem|alternative heat of vaporization|alternative not printed science, is chem|filed chem
+117411|bio|chem|printed|printed|filed bio
+117413|bio|chem|printed|printed|filed bio
+117414|bio|chem|printed|printed|filed bio
+118493|bio|chem|alternative ionization energy|alternative not printed science, is chem|filed chem
+118494|bio|chem|alternative ionization energy|alternative not printed science, is chem|filed chem
+118495|bio|chem|alternative electron affinity|alternative not printed science, is chem|filed chem
+118512|bio|chem|alternative Hund rule|alternative not printed science, is chem|filed chem
+118513|bio|chem|alternative lattice energy|alternative not printed science, is chem|filed chem
+118618|bio|ess|printed|alternative not printed science, is ess|split, decided by hand: filed ess
+118818|bio|ess|printed|printed|filed bio
+118925|bio|ess|alternative faults|alternative not printed science, is ess|filed ess
+118926|bio|ess|alternative plate boundary|alternative not printed science, is ess|filed ess
+118927|bio|ess|alternative galaxies|alternative not printed science, is ess|filed ess
+118949|bio|phys|alternative optics law|alternative not printed science, is phys|filed phys
+118950|bio|phys|alternative relativity|alternative not printed science, is phys|filed phys
+118956|bio|phys|alternative free fall|alternative not printed science, is phys|filed phys
+118957|bio|phys|alternative wind turbines energy|alternative not printed science, is phys|filed phys
+118958|bio|phys|alternative moment of inertia|alternative not printed science, is phys|filed phys
+118959|bio|phys|alternative capacitor|alternative not printed science, is phys|filed phys
+119129|chem|ess|alternative continents|alternative not printed science, is ess|filed ess
+119154|chem|phys|alternative transformer|alternative not printed science, is phys|filed phys
+119207|chem|bio|alternative cone cells|alternative not printed science, is bio|filed bio
+119208|chem|bio|alternative integrase|alternative not printed science, is bio|filed bio
+119225|chem|phys|alternative Nobel physics|alternative not printed science, is phys|filed phys
+119286|chem|ess|alternative salinity|alternative not printed science, is ess|filed ess
+119287|chem|ess|alternative salinity|alternative not printed science, is ess|filed ess
+119292|chem|ess|printed|printed|filed chem
+119295|chem|ess|alternative Keeling curve|alternative not printed science, is ess|filed ess
+119303|chem|phys|alternative Lorentz factor|alternative not printed science, is phys|filed phys
+119304|chem|phys|alternative Lorentz factor|alternative not printed science, is phys|filed phys
+119307|chem|ess|alternative hydrothermal circulation|alternative not printed science, is ess|filed ess
+119308|chem|ess|printed|printed|filed chem
+119309|chem|ess|alternative Dead Sea salinity|alternative not printed science, is ess|filed ess
+119311|chem|ess|printed|printed|filed chem
+119312|chem|ess|printed|printed|filed chem
+119313|chem|ess|alternative ocean salinity|alternative not printed science, is ess|filed ess
+119314|chem|ess|alternative seawater|alternative not printed science, is ess|filed ess
+119315|chem|ess|printed|printed|filed chem
+119316|chem|ess|alternative ocean gases|printed|split, decided by hand: filed chem
+119317|chem|ess|printed|printed|filed chem
+119323|chem|bio|alternative actin|alternative not printed science, is bio|filed bio
+119324|chem|bio|alternative cell biology|alternative not printed science, is bio|filed bio
+119337|chem|ess|alternative greenhouse effect|alternative not printed science, is ess|filed ess
+119338|chem|ess|alternative ozone|printed|split, decided by hand: filed chem
+119340|chem|ess|printed|printed|filed chem
+119341|chem|ess|printed|printed|filed chem
+119342|chem|ess|printed|printed|filed chem
+119343|chem|ess|alternative ocean volume|alternative not printed science, is ess|filed ess
+119344|chem|ess|alternative sea floor spreading|alternative not printed science, is ess|filed ess
+119345|chem|ess|alternative light in ocean|alternative not printed science, is ess|filed ess
+119373|chem|ess|printed|printed|filed chem
+119374|chem|ess|alternative trawls oceanography|alternative not printed science, is ess|filed ess
+119375|chem|ess|alternative atmosphere|alternative not printed science, is ess|filed ess
+119377|chem|ess|printed|printed|filed chem
+119378|chem|ess|printed|printed|filed chem
+119379|chem|ess|printed|printed|filed chem
+119380|chem|ess|alternative seawater density|alternative not printed science, is ess|filed ess
+119381|chem|ess|alternative seawater density|alternative not printed science, is ess|filed ess
+119385|chem|ess|alternative ocean layers|alternative not printed science, is ess|filed ess
+119386|chem|ess|alternative ocean layers|alternative not printed science, is ess|filed ess
+119387|chem|ess|alternative ocean salinity|alternative not printed science, is ess|filed ess
+119388|chem|ess|alternative groundwater|alternative not printed science, is ess|filed ess
+119389|chem|ess|alternative mineral|alternative not printed science, is ess|filed ess
+119391|chem|ess|alternative ocean temperature|alternative not printed science, is ess|filed ess
+119397|chem|ess|printed|printed|filed chem
+119399|chem|ess|alternative salinity|alternative not printed science, is ess|filed ess
+119409|chem|ess|printed|printed|filed chem
+119417|chem|ess|printed|printed|filed chem
+119418|chem|ess|alternative ocean depth|alternative not printed science, is ess|filed ess
+119419|chem|ess|alternative volcanism|alternative not printed science, is ess|filed ess
+119420|chem|ess|alternative ocean temperature|alternative not printed science, is ess|filed ess
+119421|chem|ess|printed|printed|filed chem
+119432|chem|bio|alternative fermentation|alternative not printed science, is bio|filed bio
+119433|chem|bio|alternative respiration|alternative not printed science, is bio|filed bio
+119434|chem|bio|alternative photosynthesis|alternative not printed science, is bio|filed bio
+119453|chem|ess|printed|printed|filed chem
+119454|chem|ess|alternative ozone units|printed|split, decided by hand: filed chem
+119455|chem|ess|printed|printed|filed chem
+119456|chem|ess|printed|printed|filed chem
+119457|chem|ess|alternative greenhouse gas|printed|split, decided by hand: filed chem
+119472|chem|ess|printed|alternative not printed science, is ess|split, decided by hand: filed chem
+119473|chem|ess|alternative lake types|alternative not printed science, is ess|filed ess
+119497|chem|ess|alternative water table|alternative not printed science, is ess|filed ess
+119498|chem|ess|alternative pluvial lake|alternative not printed science, is ess|filed ess
+119529|chem|bio|alternative plant anatomy|alternative not printed science, is bio|filed bio
+119530|chem|bio|alternative plant anatomy|alternative not printed science, is bio|filed bio
+119542|chem|ess|alternative ocean carbon uptake|printed|split, decided by hand: filed chem
+119545|chem|ess|alternative SOFAR ocean|alternative not printed science, is ess|filed ess
+119546|chem|ess|printed|printed|filed chem
+119547|chem|ess|printed|printed|filed chem
+119549|chem|ess|alternative seawater freezing|alternative not printed science, is ess|filed ess
+119550|chem|ess|alternative sea level|alternative not printed science, is ess|filed ess
+119552|chem|ess|printed|printed|filed chem
+119553|chem|ess|printed|printed|filed chem
+119556|chem|ess|alternative seawater density|alternative not printed science, is ess|filed ess
+119558|chem|ess|alternative ocean composition|printed|split, decided by hand: filed chem
+119559|chem|ess|printed|printed|filed chem
+119564|chem|ess|printed|printed|filed chem
+119565|chem|ess|alternative water masses|alternative not printed science, is ess|filed ess
+119567|chem|ess|alternative Dead Sea|alternative not printed science, is ess|filed ess
+119568|chem|ess|alternative sea ice|alternative not printed science, is ess|filed ess
+119569|chem|ess|alternative ocean volume|alternative not printed science, is ess|filed ess
+119570|chem|ess|alternative surface salinity|alternative not printed science, is ess|filed ess
+119599|phys|ess|printed|printed|filed phys
+119600|phys|ess|printed|printed|filed phys
+119711|phys|bio|alternative vision biology|printed|split, decided by hand: filed bio
+119712|phys|bio|alternative ear anatomy|alternative not printed science, is bio|filed bio
+119737|phys|ess|printed|printed|filed phys
+119738|phys|ess|alternative atmospheric optics|printed|split, decided by hand: filed phys
+119739|phys|ess|alternative subglacial lake|alternative not printed science, is ess|filed ess
+119852|phys|ess|alternative climate|alternative not printed science, is ess|filed ess
+119853|phys|bio|alternative species diversity|alternative not printed science, is bio|filed bio
+119857|phys|ess|alternative jet stream|alternative not printed science, is ess|filed ess
+119858|phys|ess|alternative ITCZ|alternative not printed science, is ess|filed ess
+119881|phys|ess|alternative planets|alternative not printed science, is ess|filed ess
+119882|phys|ess|alternative planets|alternative not printed science, is ess|filed ess
+119918|phys|ess|printed|printed|filed phys
+120040|phys|ess|alternative galaxies|alternative not printed science, is ess|filed ess
+120041|phys|ess|alternative meteor showers|alternative not printed science, is ess|filed ess
+120214|math|phys|printed|printed|filed math
+120397|math|chem|alternative molecular shape|alternative not printed science, is chem|filed chem
+120398|math|chem|alternative resonance structure|alternative not printed science, is chem|filed chem
+120474|math|ess|alternative planet definition|alternative not printed science, is ess|filed ess
+120484|math|bio|alternative evolution|alternative not printed science, is bio|filed bio
+120485|math|bio|alternative vitamins|alternative not printed science, is bio|filed bio
+120590|ess|phys|alternative fluorescence|alternative not printed science, is phys|filed phys
+120695|ess|chem|alternative gas solubility|alternative not printed science, is chem|filed chem
+120746|ess|chem|alternative halogens|alternative not printed science, is chem|filed chem
+120747|ess|chem|alternative halogens|alternative not printed science, is chem|filed chem
+121085|ess|chem|alternative hydrogen fuel|printed|split, decided by hand: filed chem
+121214|ess|bio|alternative rhodopsin|alternative not printed science, is bio|filed bio
+121215|ess|bio|alternative reverse transcriptase|alternative not printed science, is bio|filed bio
+121284|ess|bio|alternative seeds|alternative not printed science, is bio|filed bio
+121286|ess|phys|alternative Newton laws|alternative not printed science, is phys|filed phys
+121287|ess|phys|alternative universal gravitation|alternative not printed science, is phys|filed phys
+121402|ess|bio|alternative cancer medicine|alternative not printed science, is bio|filed bio
+121463|ess|bio|alternative salmon|alternative not printed science, is bio|filed bio
+121478|ess|math|alternative divergent series|alternative not printed science, is math|filed math
+121514|ess|bio|alternative trophic levels|alternative not printed science, is bio|filed bio
+121515|ess|bio|alternative biomagnification|alternative not printed science, is bio|filed bio
+121574|ess|bio|alternative bones|alternative not printed science, is bio|filed bio
+121575|ess|bio|alternative blood cells|alternative not printed science, is bio|filed bio
+121739|ess|chem|alternative cubic zirconia|printed|split, decided by hand: filed ess
+121782|ess|bio|alternative histones|alternative not printed science, is bio|filed bio
+121811|ess|phys|alternative wave theory of light|alternative not printed science, is phys|filed phys
+121812|ess|phys|alternative EM spectrum|alternative not printed science, is phys|filed phys
+121847|ess|bio|alternative kingdom|alternative not printed science, is bio|filed bio
+122039|ess|chem|alternative pH|alternative not printed science, is chem|filed chem
+122044|ess|bio|alternative algae|alternative not printed science, is bio|filed bio
+122046|ess|bio|alternative seagrass|alternative not printed science, is bio|filed bio
+122047|ess|bio|alternative seaweed|alternative not printed science, is bio|filed bio
+122048|ess|bio|alternative algae|alternative not printed science, is bio|filed bio
+122049|ess|bio|alternative pigments|alternative not printed science, is bio|filed bio
+122050|ess|bio|alternative chlorophyll|alternative not printed science, is bio|filed bio
+122051|ess|phys|alternative OTEC energy|printed|split, decided by hand: filed energy
+122052|ess|phys|alternative OTEC energy|printed|split, decided by hand: filed energy
+125985|ess|math|alternative geometry|alternative not printed science, is math|filed math
+125999|bio|chem|alternative platinum metals|alternative not printed science, is chem|filed chem

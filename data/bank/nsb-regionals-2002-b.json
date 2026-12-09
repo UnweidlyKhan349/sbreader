@@ -44,7 +44,7 @@
 {"i":88234,"s":"math","f":"SA","qt":"bonus","n":21,"q":"After a 20% increase, the new price of a tennis racket is $180.00. What was the original price of the racket?","a":{"t":"$150.00"},"pg":11},
 {"i":88235,"s":"ess","f":"MC","qt":"tossup","n":22,"q":"What scale is used to classify the strength of hurricanes based on its greatest wind speed:","c":{"W":"Saffir-Simpson","X":"Beaufort","Y":"Modified Mercalli","Z":"Fujita"},"a":{"t":"Saffir-Simpson","l":"W"},"pg":11},
 {"i":88236,"s":"ess","f":"MC","qt":"bonus","n":22,"q":"Which of the following is NOT classified as a low-level cloud:","c":{"W":"altostratus","X":"nimbostratus","Y":"stratocumulus","Z":"stratus"},"a":{"t":"altostratus","l":"W"},"pg":11},
-{"i":88237,"s":"bio","f":"SA","qt":"tossup","n":23,"q":"To prepare a tincture of iodine the iodine is mixed in what general type of solvent?","a":{"t":"ALCOHOL"},"pg":12},
+{"i":88237,"s":"chem","f":"SA","qt":"tossup","n":23,"q":"To prepare a tincture of iodine the iodine is mixed in what general type of solvent?","a":{"t":"ALCOHOL"},"pg":12},
 {"i":88238,"s":"bio","f":"SA","qt":"bonus","n":23,"q":"What person, in 1676, reported to the Royal Society of London the first known observations of protozoans?","a":{"t":"ANTON VAN LEEUWENHOEK","ac":["LEEUWENHOEK","van leeuwenhoek","antonie van leeuwenhoek","anthony van leeuwenhoek"]},"pg":12},
 {"i":88239,"s":"chem","f":"SA","qt":"tossup","n":24,"q":"What is the name of the element with the symbol Sb?","a":{"t":"ANTIMONY"},"pg":12},
 {"i":88240,"s":"chem","f":"SA","qt":"bonus","n":24,"q":"Which element has the lowest ionization energy of all stable neutral atoms?","a":{"t":"CESIUM","ac":["CS","caesium"]},"pg":12},

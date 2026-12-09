@@ -96,7 +96,7 @@
 {"i":43636,"s":"phys","f":"MC","qt":"bonus","n":2,"q":"Which of the following statements is true about the maximum transverse speed of a particle in a wave with wave speed v?","a":{"t":"It is unrelated to v","l":"X"},"c":{"W":"It is always equal to v","X":"It is unrelated to v","Y":"It is always greater than v","Z":"It is always less than v"}},
 {"i":43637,"s":"bio","f":"SA","qt":"tossup","n":3,"q":"What is the term for the connective tissue found between the vertebrae of animals?","a":{"t":"CARTILAGE","ac":["FIBROCARTILAGE"]}},
 {"i":43638,"s":"bio","f":"MC","qt":"bonus","n":3,"q":"Which type of epithelium can be found in the alveoli of the lungs?","a":{"t":"Simple Squamous","l":"Y"},"c":{"W":"Simple Columnar","X":"Stratified Squamous","Y":"Simple Squamous","Z":"Cuboidal"}},
-{"i":43640,"s":"bio","f":"SA","qt":"bonus","n":4,"q":"Sally is classifying hormones by chemical structure. In what category would the hormone adrenaline fall?","a":{"t":"AMINE","ac":["CATECHOLAMINE","AMINO ACID DERIVED","AMINO ACID DERIVATIVE"]}},
+{"i":43640,"s":"chem","f":"SA","qt":"bonus","n":4,"q":"Sally is classifying hormones by chemical structure. In what category would the hormone adrenaline fall?","a":{"t":"AMINE","ac":["CATECHOLAMINE","AMINO ACID DERIVED","AMINO ACID DERIVATIVE"]}},
 {"i":43641,"s":"math","f":"SA","qt":"tossup","n":5,"q":"Compute the secant of the arcsine of 15/17","a":{"t":"17/8","ac":["2.125","2 1/8"]}}]},
 {"rl":"BTHS RR 3","r":3,"u":"https://drive.google.com/drive/folders/17CvnsTwOrde25C_GdXJjapoF9y37HKwc","q":[
 {"i":43642,"s":"math","f":"SA","qt":"bonus","n":5,"q":"Given roots r,s, and t of the cubic polynomial 3x^3 - 5x + 7, compute r^3+s^3+t^3","a":{"t":"-7"}}]},

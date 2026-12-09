@@ -33,7 +33,7 @@
 {"i":9126,"s":"ess","f":"SA","qt":"tossup","n":16,"q":"What common group of minerals tends to cleave into thin sheets and includes the mineral Muscovite?","a":{"t":"MICA"},"pg":8},
 {"i":9127,"s":"ess","f":"SA","qt":"bonus","n":16,"q":"Cleavage is the tendency of a mineral to break along a plane or planes of weak bonding. How many planes of cleavage does fluorite have?","a":{"t":"4"},"pg":8},
 {"i":9128,"s":"chem","f":"SA","qt":"tossup","n":17,"q":"What is the noble gas configuration of the element with electron configuration 1s^2 2s^2 2p^6 3s^2 3p^5?","a":{"t":"[Ne] 3s^2 3p^5"},"pg":9},
-{"i":9129,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"What principle states that we can never measure the exact position or velocity of a particle at any time?","a":{"t":"HEISENBERG UNCERTAINTY PRINCIPLE","ac":["uncertainty principle"]},"pg":9},
+{"i":9129,"s":"chem","f":"SA","qt":"bonus","n":17,"q":"What principle states that we can never measure the exact position or velocity of a particle at any time?","a":{"t":"HEISENBERG UNCERTAINTY PRINCIPLE","ac":["uncertainty principle"]},"pg":9},
 {"i":9130,"s":"math","f":"SA","qt":"tossup","n":18,"q":"What is the term for a function that is always increasing or always decreasing?","a":{"t":"MONOTONIC","ac":["monotone","monotonic function"]},"pg":9},
 {"i":9131,"s":"math","f":"SA","qt":"bonus","n":18,"q":"What is the derivative of 3x^3 at x = 2?","a":{"t":"36"},"pg":9},
 {"i":9132,"s":"chem","f":"SA","qt":"tossup","n":19,"q":"What is the oxidation number of oxygen in hydrogen peroxide?","a":{"t":"-1"},"pg":10},

@@ -1390,7 +1390,7 @@
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3504","q":[
 {"i":89722,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"General relativity does NOT allow for which of the following descriptions of the universe:","c":{"W":"the universe is constructed like a 4-dimensional hyperbola","X":"the universe is infinite and unbounded","Y":"the universe is both finite and unbounded","Z":"the universe is both finite and bounded"},"a":{"t":"the universe is both finite and bounded","l":"Z"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3504","q":[
-{"i":89723,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"Upon passing through a fixed biconvex lens, order the following colors from the SHORTEST to the LONGEST focal lengths: red, violet, yellow, blue, and green","a":{"t":"VIOLET; BLUE; GREEN; YELLOW; RED"}}]},
+{"i":89723,"s":"phys","f":"SA","qt":"bonus","n":4,"q":"Upon passing through a fixed biconvex lens, order the following colors from the SHORTEST to the LONGEST focal lengths: red, violet, yellow, blue, and green","a":{"t":"VIOLET; BLUE; GREEN; YELLOW; RED"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3505","q":[
 {"i":89724,"s":"math","f":"MC","qt":"tossup","n":5,"q":"Express the product of the following complex numbers in the form a + bi where a and b are real: 4 + 2i and 2 + 5i","c":{"W":"6 + 10i","X":"-4 + 20i","Y":"-2 + 24i","Z":"2 + 24i"},"a":{"t":"-2 + 24i","l":"Y"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3505","q":[

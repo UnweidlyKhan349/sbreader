@@ -344,7 +344,7 @@
 {"rl":"Aug 25 · Granada Hills","r":null,"u":"https://scibowldb.com/tossup/4671","q":[
 {"i":96123,"s":"math","f":"MC","qt":"tossup","n":11,"q":"Which of the following numbers is a semiprime?","c":{"W":"3","X":"5","Y":"8","Z":"10"},"a":{"t":"10","l":"Z"}}]},
 {"rl":"Aug 25 · Granada Hills","r":null,"u":"https://scibowldb.com/bonus/4671","q":[
-{"i":95183,"s":"phys","f":"SA","qt":"bonus","n":12,"q":"A jerk of 6 meters per second cubed is placed on an object. Starting from rest what is the distance the object covers in 4 seconds in kilometers?","a":{"t":"0.064","ac":["64 METERS"],"rj":["64"]}}]},
+{"i":95183,"s":"math","f":"SA","qt":"bonus","n":12,"q":"A jerk of 6 meters per second cubed is placed on an object. Starting from rest what is the distance the object covers in 4 seconds in kilometers?","a":{"t":"0.064","ac":["64 METERS"],"rj":["64"]}}]},
 {"rl":"Aug 25 · Mark Keppel","r":null,"u":"https://scibowldb.com/tossup/4672","q":[
 {"i":95184,"s":"phys","f":"MC","qt":"tossup","n":1,"q":"What is the kinetic energy of a 5 gram ball traveling 10 m/s?","c":{"W":"0.25 Joules","X":"2.5 Joules","Y":"25 Joules","Z":"250 Joules"},"a":{"t":"0.25 Joules","l":"W"}}]},
 {"rl":"Aug 25 · Mark Keppel","r":null,"u":"https://scibowldb.com/bonus/4672","q":[
@@ -1566,7 +1566,7 @@
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5021","q":[
 {"i":96216,"s":"chem","f":"SA","qt":"bonus","n":110,"q":"The wavelength of yellow light is 600 nanometers. What is the wavelength in centimeters: (use scientific notation)?","a":{"t":"6.0 × 10^-5","ac":["6 × 10^-5"]}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5022","q":[
-{"i":95719,"s":"phys","f":"MC","qt":"tossup","n":111,"q":"An adiabatic process for an ideal gas is represented on a p-V diagram by:","c":{"W":"a horizontal line","X":"a vertical line","Y":"a hyperbola","Z":"a curve connecting isotherms"},"a":{"t":"a curve connecting isotherms","l":"Z"}}]},
+{"i":95719,"s":"chem","f":"MC","qt":"tossup","n":111,"q":"An adiabatic process for an ideal gas is represented on a p-V diagram by:","c":{"W":"a horizontal line","X":"a vertical line","Y":"a hyperbola","Z":"a curve connecting isotherms"},"a":{"t":"a curve connecting isotherms","l":"Z"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5022","q":[
 {"i":95720,"s":"chem","f":"MC","qt":"bonus","n":112,"q":"Evidence that molecules of a gas are in constant motion is:","c":{"W":"winds exert pressure","X":"two gases interdiffuse quickly","Y":"warm air rises","Z":"gases are easily compressed"},"a":{"t":"two gases interdiffuse quickly","l":"X"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5023","q":[
@@ -1574,17 +1574,17 @@
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5023","q":[
 {"i":95722,"s":"chem","f":"MC","qt":"bonus","n":114,"q":"The number of degrees of freedom of a rigid diatomic molecule is","c":{"W":"2","X":"3","Y":"4","Z":"5"},"a":{"t":"5","l":"Z"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5024","q":[
-{"i":95723,"s":"phys","f":"MC","qt":"tossup","n":115,"q":"The number of degrees of freedom of a triatomic molecule is:","c":{"W":"1","X":"3","Y":"6","Z":"9"},"a":{"t":"9","l":"Z"}}]},
+{"i":95723,"s":"chem","f":"MC","qt":"tossup","n":115,"q":"The number of degrees of freedom of a triatomic molecule is:","c":{"W":"1","X":"3","Y":"6","Z":"9"},"a":{"t":"9","l":"Z"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5024","q":[
-{"i":95724,"s":"phys","f":"SA","qt":"bonus","n":116,"q":"The internal energy of an ideal gas depends on which of the following: temperature, pressure, volume.","a":{"t":"Temperature","ac":["temp"]}}]},
+{"i":95724,"s":"chem","f":"SA","qt":"bonus","n":116,"q":"The internal energy of an ideal gas depends on which of the following: temperature, pressure, volume.","a":{"t":"Temperature","ac":["temp"]}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5025","q":[
-{"i":95725,"s":"phys","f":"MC","qt":"bonus","n":117,"q":"An ideal monatomic gas has a molar specific heat Cv at constant volume of:","c":{"W":"R","X":"3R/2","Y":"5R/2","Z":"7R/2"},"a":{"t":"3R/2","l":"X"}}]},
+{"i":95725,"s":"chem","f":"MC","qt":"bonus","n":117,"q":"An ideal monatomic gas has a molar specific heat Cv at constant volume of:","c":{"W":"R","X":"3R/2","Y":"5R/2","Z":"7R/2"},"a":{"t":"3R/2","l":"X"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5026","q":[
-{"i":95726,"s":"phys","f":"MC","qt":"tossup","n":118,"q":"Monatomic, diatomic, and polyatomic ideal gases each undergo slow adiabatic expansions from the same initial volume and the same initial pressure to the same final volume. The magnitude of the work done by the environment on the gas:","c":{"W":"is greatest for the polyatomic gas","X":"is greatest for the diatomic gas","Y":"is greatest for the monatomic gas","Z":"is the same only for the diatomic and polyatomic gases"},"a":{"t":"is greatest for the polyatomic gas","l":"W"}}]},
+{"i":95726,"s":"chem","f":"MC","qt":"tossup","n":118,"q":"Monatomic, diatomic, and polyatomic ideal gases each undergo slow adiabatic expansions from the same initial volume and the same initial pressure to the same final volume. The magnitude of the work done by the environment on the gas:","c":{"W":"is greatest for the polyatomic gas","X":"is greatest for the diatomic gas","Y":"is greatest for the monatomic gas","Z":"is the same only for the diatomic and polyatomic gases"},"a":{"t":"is greatest for the polyatomic gas","l":"W"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5026","q":[
 {"i":96217,"s":"chem","f":"MC","qt":"bonus","n":119,"q":"The mean free path of a gas molecule is:","c":{"W":"the shortest dimension of the containing vessel","X":"the cube root of the volume of the containing vessel","Y":"average distance between adjacent molecules","Z":"average distance a molecule travels between intermolecular collisions"},"a":{"t":"average distance a molecule travels between intermolecular collisions","l":"Z"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5027","q":[
-{"i":95727,"s":"phys","f":"MC","qt":"tossup","n":120,"q":"The change in entropy is zero for:","c":{"W":"reversible adiabatic processes","X":"reversible isothermal processes","Y":"reversible processes during which no work is done","Z":"all adiabatic processes"},"a":{"t":"reversible adiabatic processes","l":"W"}}]},
+{"i":95727,"s":"chem","f":"MC","qt":"tossup","n":120,"q":"The change in entropy is zero for:","c":{"W":"reversible adiabatic processes","X":"reversible isothermal processes","Y":"reversible processes during which no work is done","Z":"all adiabatic processes"},"a":{"t":"reversible adiabatic processes","l":"W"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5027","q":[
 {"i":95728,"s":"chem","f":"MC","qt":"bonus","n":121,"q":"The Hall-Heroult process is used in the production of:","c":{"W":"Mg","X":"Fe","Y":"Al","Z":"Au"},"a":{"t":"Al","l":"Y"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5028","q":[
@@ -1722,7 +1722,7 @@
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5069","q":[
 {"i":95782,"s":"ess","f":"SA","qt":"tossup","n":38,"q":"What is the term used to describe silt and mud deposited by a stream during periods of high water?","a":{"t":"ALLUVIUM","ac":["ALLUVIAL DEPOSITS","ALLUVIAL","alluvial sediment"]}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5069","q":[
-{"i":95783,"s":"ess","f":"MC","qt":"bonus","n":39,"q":"Which radioactive element is generally present in smoke detectors today?","c":{"W":"Americium","X":"Radium","Y":"Radon","Z":"Actinium"},"a":{"t":"Americium","l":"W"}}]},
+{"i":95783,"s":"chem","f":"MC","qt":"bonus","n":39,"q":"Which radioactive element is generally present in smoke detectors today?","c":{"W":"Americium","X":"Radium","Y":"Radon","Z":"Actinium"},"a":{"t":"Americium","l":"W"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5070","q":[
 {"i":95784,"s":"ess","f":"SA","qt":"tossup","n":40,"q":"In approximately 4 billion years, another galaxy is predicted to collide with the Milky Way. What is the name of this galaxy?","a":{"t":"Andromeda","ac":["andromeda galaxy","m31","messier 31"]}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5070","q":[
