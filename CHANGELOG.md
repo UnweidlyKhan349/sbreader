@@ -431,3 +431,9 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Grading: a bare number no longer passes for a key where a function of x follows it, so `2` is wrong for dy/dx of sin² x (`2 sin x cos x`); a real unit after a number (`5 sec`, `12 cm`) can still be left off.
 - Grading: a bare number no longer passes for a key where the secant of x follows it, so `2` is wrong for `2 sec x`; `5 sec` (five seconds) still takes `5`.
 - Questions with pictures: all 601 were checked against their pictures. Two reaction schemes that showed as solid black and a Holliday-junction question that showed the wrong picture now show the right ones; 29 keys are corrected, 11 questions whose picture doesn't fit the key were taken out of play, and about 400 more correct answers are accepted.
+- Multiplayer: the player popover's ping on your own row reads "0 ms" when you run the game (it said "you run the game").
+- Multiplayer: the player popover moves with the page as QB Reader's does: beside the row while it fits, below it once the row nears the top, and scrolling away with the page rather than being held on screen.
+- Multiplayer: changing your answer on an earlier question logs "changed their answer to correct" (or incorrect), the same line as on the current question.
+- Grading: a bare number in the unit the question asks in is right for a key written with another prefix, so `5000` passes for `5 kJ` on "how many joules" and `0.0000405` for `40.5 μJ` on a question "in joules".
+- Play and Multiplayer: the shortcut list reads "q = toggle correct", in lowercase like the other lines.
+- The site no longer serves CLAUDE.md (the notes for coding agents) at sbreader.org/CLAUDE.md.

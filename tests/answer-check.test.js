@@ -1150,6 +1150,14 @@ test('second look: SI prefixes and scientific notation', () => {
   assert.ok(!isCorrect('25 GRAMS', '0.25 kg', { question: 'What mass?' }));
   assert.ok(!isCorrect('360 KJ', '360000 watts', { question: 'How much energy?' }));
   assert.ok(!isCorrect('207 J', '2.07 x 10^2 J', { question: 'Give your answer to three significant figures.' }));
+  // A bare number in the unit the question asks in, for a key with another prefix.
+  assert.ok(isCorrect('5 kJ', '5000', { question: 'How many joules of work are done?' }));
+  assert.ok(isCorrect('38 km', '38000', { question: 'How far apart, to the nearest whole meter?' }));
+  assert.ok(isCorrect('40.5 μJ', '0.0000405', { question: 'What is the energy in joules?' }));
+  assert.ok(isCorrect('0.02 A', '20', { question: 'What is the current in milliamperes?' }));
+  assert.ok(!isCorrect('250 GRAMS', '0.25', { question: 'What mass?' }), 'no unit asked: the number must match the key');
+  assert.ok(!isCorrect('3 km', '3000', { question: 'A runner laps a 400 meter track. How far is that in kilometers?' }));
+  assert.ok(!isCorrect('5 kJ', '50', { question: 'How many joules of work are done?' }));
 });
 
 test('second look: formulas and symbols for names', () => {

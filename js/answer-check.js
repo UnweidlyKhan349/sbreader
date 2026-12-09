@@ -3629,6 +3629,19 @@
               if (u && u.base === tq.base && eq(tq.value, kq.value * u.factor)) return RIGHT;
             }
           }
+          if (!tq.base && kq.base) {
+            // a bare number in the unit the question asks in, for a key
+            // written with another prefix: "5000" for "5 KJ" on "how many
+            // joules", "500" for "5 x 10^-7 m" on "in nanometers". Only a
+            // unit the question asks in ("in", "how many", "number of",
+            // "nearest"), never one it just mentions.
+            const re = /\b(?:in|how\s+many|number\s+of|nearest(?:\s+whole)?(?:\s+number\s+of)?)\s+(?:units\s+of\s+)?([A-Za-zΩμµ-]+)/gi;
+            let m;
+            while ((m = re.exec(q))) {
+              const u = siUnit(m[1]);
+              if (u && u.base === kq.base && u.factor !== kq.factor && eq(tq.value * u.factor, kq.value)) return RIGHT;
+            }
+          }
           if (!tq.base && !kq.base && eq(tq.value, kq.value) && /\^|e/i.test(typed + k) && trimZeros(typed) !== trimZeros(k)) return RIGHT;
         }
       }
