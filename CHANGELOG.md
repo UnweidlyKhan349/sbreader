@@ -451,3 +451,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Multiplayer: going offline in the lobby shows the "Disconnected from server" dialog, which closes when the connection is back; the offline line no longer adds "(Play works offline)".
 - Home, Tips and About say in a line that, after one visit, Play, the Database and your starred questions work offline.
 - Energy: 380 questions of trivia without science are no longer played ("in what year" questions about incidental events, random facts like a nickel's weight, and history like who first rounded Africa), mostly from practice sets; they still show in the Set List. Energy now has 3,885 questions.
+- Answer lines read "(ACCEPT: a, b)" and "(DO NOT ACCEPT: c)" as packets print them, with commas between the answers (semicolons when one has a comma of its own), instead of "(also accept: a; b)".
+- Night mode looks more like QB Reader's: the line above the question is light grey, the lobby's room lists and other lists have faint white borders, and green, red, orange and blue buttons, cards, dialogs and tabs take QB Reader's night colours.

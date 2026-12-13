@@ -331,10 +331,10 @@
   };
 
   // Builds the "Answer: ..." line's inner HTML, with any accept-list
-  // alternates folded inline as "(also accept: ...)" rather than shown as
+  // alternates folded inline as "(ACCEPT: ...)" rather than shown as
   // their own separate line - keeps the primary and alternate answers
   // visually tied together instead of reading as two unrelated facts.
-  // "Answer: X) LITHIUM-ION (also accept: Li-ion) (do not accept: LITHIUM)",
+  // "Answer: X) LITHIUM-ION (ACCEPT: Li-ion) (DO NOT ACCEPT: LITHIUM)",
   // all on one line.
   function answerLineHTML(mainText, letter, acceptList, rejectList) {
     // (In Multiplayer these arrive from another player's browser: anything
@@ -343,15 +343,27 @@
     acceptList = list(acceptList);
     rejectList = list(rejectList);
     let s = 'Answer: ' + (letter ? `${escapeHtml(letter)}) ` : '') + renderMathHTML(typeof mainText === 'string' ? mainText : '');
-    if (acceptList && acceptList.length) {
-      s += ' <span class="also-accept">(also accept: ' + renderMathHTML(acceptList.join('; ')) + ')</span>';
-    }
-    if (rejectList && rejectList.length) {
-      s += ' <span class="do-not-accept">(do not accept: ' + renderMathHTML(rejectList.join('; ')) + ')</span>';
-    }
+    return s + altListsHTML(acceptList, rejectList);
+  }
+  // " (ACCEPT: a, b) (DO NOT ACCEPT: c)", as packets print them (December
+  // 13, 2026; it read "(also accept: a; b)" before). The answers are set
+  // apart with commas, or with semicolons when one of them has a comma of
+  // its own ("1, 2 and 3; all three").
+  function altListText(list) {
+    return list.join(list.some((x) => x.includes(',')) ? '; ' : ', ');
+  }
+  function altListsHTML(acceptList, rejectList) {
+    const list = (x) => (Array.isArray(x) ? x.filter((v) => typeof v === 'string') : []);
+    acceptList = list(acceptList);
+    rejectList = list(rejectList);
+    let s = '';
+    if (acceptList.length) s += ' <span class="also-accept">(ACCEPT: ' + renderMathHTML(altListText(acceptList)) + ')</span>';
+    if (rejectList.length) s += ' <span class="do-not-accept">(DO NOT ACCEPT: ' + renderMathHTML(altListText(rejectList)) + ')</span>';
     return s;
   }
   SBData.answerLineHTML = answerLineHTML;
+  SBData.altListsHTML = altListsHTML;
+  SBData.altListText = altListText;
   SBData.escapeHtml = escapeHtml;
 
   /* ---------------- Question cards (database, starred questions, session logs) ---------------- */
