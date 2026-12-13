@@ -293,8 +293,6 @@
 {"i":93198,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Approximately what percent of energy is lost as heat going up the energy pyramid?","c":{"W":"Ten","X":"Eighty","Y":"Thirty","Z":"Ninety"},"a":{"t":"Ninety","l":"Z"}}]},
 {"rl":"Energy","r":null,"u":"https://scibowldb.com/bonus/6450","q":[
 {"i":93199,"s":"energy","f":"MC","qt":"bonus","n":2,"q":"The Thanet offshore wind farm, the world's largest when it opened in 2010, is located in the North Sea off the coast of what country?","c":{"W":"France","X":"UK","Y":"China","Z":"Denmark"},"a":{"t":"UK","l":"X"}}]},
-{"rl":"Energy","r":null,"u":"https://scibowldb.com/tossup/6451","q":[
-{"i":93200,"s":"energy","f":"MC","qt":"tossup","n":3,"q":"The Ruhr, a region heavily dependent on its vast coal reserves is located in which of the following countries?","c":{"W":"France","X":"Germany","Y":"Poland","Z":"Vatican City"},"a":{"t":"Germany","l":"X"}}]},
 {"rl":"Energy","r":null,"u":"https://scibowldb.com/tossup/6457","q":[
 {"i":93202,"s":"energy","f":"MC","qt":"tossup","n":11,"q":"Which of the following countries has not ratified the NPT (Nuclear non proliferation treaty)?","c":{"W":"Iran","X":"India","Y":"China","Z":"Russia"},"a":{"t":"India","l":"X"}}]},
 {"rl":"Energy","r":null,"u":"https://scibowldb.com/tossup/6454","q":[
@@ -717,8 +715,6 @@
 {"i":93395,"s":"phys","f":"MC","qt":"bonus","n":117,"q":"A wire is pointing straight towards you, with current flowing towards you as well. The magnetic field produced is","c":{"W":"pointing radially outward from the wire","X":"pointing radially inward from the wire","Y":"circling the wire, clockwise","Z":"circling the wire, counterclockwise"},"a":{"t":"circling the wire, counterclockwise","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6791","q":[
 {"i":93396,"s":"phys","f":"SA","qt":"tossup","n":118,"q":"The splitting of absorption lines due to the presence of an electric field is known as the what?","a":{"t":"INVERSE STARK EFFECT","ac":["STARK EFFECT"]}}]},
-{"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6791","q":[
-{"i":93397,"s":"energy","f":"MC","qt":"bonus","n":119,"q":"Johannes Stark won a nobel prize for his discovery in which year?","c":{"W":"1914","X":"1919","Y":"1929","Z":"1942"},"a":{"t":"1919","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6792","q":[
 {"i":93398,"s":"phys","f":"MC","qt":"tossup","n":120,"q":"A positive point charge is stationary. Electrical equipotential lines caused by this charge will be","c":{"W":"radial lines pointing outward","X":"radial lines pointing inward","Y":"concentric circles","Z":"there are no equipotential lines"},"a":{"t":"concentric circles","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6792","q":[
@@ -2261,8 +2257,6 @@
 {"i":94141,"s":"phys","f":"SA","qt":"bonus","n":895,"q":"What is the expression for relativistic momentum?","a":{"t":"γmv","ac":["GAMMA * M * V","mv/√(1 - v^2/c^2)"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7195","q":[
 {"i":94142,"s":"phys","f":"MC","qt":"tossup","n":896,"q":"The light output of digital projectors is measured in what SI unit?","c":{"W":"lumens","X":"candelas","Y":"candlepower","Z":"radiants"},"a":{"t":"lumens","l":"W"}}]},
-{"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7195","q":[
-{"i":94143,"s":"energy","f":"MC","qt":"bonus","n":897,"q":"Who is the grandfather of Olivia Newton John and a Nobel Physics laureate?","c":{"W":"Isaac Newton","X":"Max Born","Y":"Gilbert Lewis","Z":"Edwin Thall"},"a":{"t":"Max Born","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7196","q":[
 {"i":94144,"s":"phys","f":"SA","qt":"tossup","n":898,"q":"An object is in uniform circular motion. If it retains the same radius but its velocity is increased by a factor of 5, by what factor does the centripetal acceleration increase?","a":{"t":"25"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7197","q":[
@@ -3633,8 +3627,6 @@
 {"i":94791,"s":"phys","f":"MC","qt":"tossup","n":1588,"q":"Leptons are affected by all of the following forces but:","c":{"W":"Gravity","X":"Electromagnetism","Y":"Weak Nuclear","Z":"Strong Nuclear"},"a":{"t":"Strong Nuclear","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7566","q":[
 {"i":94792,"s":"phys","f":"MC","qt":"bonus","n":1589,"q":"Which of the following colors is NOT a color charge in Quantum Chromodynamics (QCD) (assuming not the analogy to paint)?","c":{"W":"Red","X":"Green","Y":"Yellow","Z":"Blue"},"a":{"t":"Yellow","l":"Y"}}]},
-{"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7567","q":[
-{"i":94793,"s":"energy","f":"MC","qt":"tossup","n":1590,"q":"How many feet in a furlong?","c":{"W":"660","X":"250","Y":"100","Z":"8"},"a":{"t":"660","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7567","q":[
 {"i":94794,"s":"phys","f":"SA","qt":"bonus","n":1591,"q":"What is the unit of electrical conductance and electric admittance?","a":{"t":"SIEMENS","ac":["mho"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7568","q":[

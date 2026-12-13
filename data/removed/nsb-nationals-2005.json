@@ -1,9 +1,18 @@
 [
+{"rl": "Round 6", "r": 6, "u": "https://scibowldb.com/bonus/3672","q":[
+{"i":89264,"s":"energy","f":"MC","qt":"bonus","n":22,"q":"Which of the following most closely approximates the weight of a 1999 United States nickel:","c":{"W":"1.9 grams","X":"2.9 grams","Y":"5.9 grams","Z":"8.9 grams"},"a":{"t":"5.9 grams","l":"Y"},"x":"Energy trivia left out on December 13, 2026 (owner rule): marked remove by the owner"}
+]},
+{"rl": "Round 10", "r": 10, "u": "https://scibowldb.com/bonus/3365","q":[
+{"i":89446,"s":"energy","f":"SA","qt":"bonus","n":15,"q":"What were the two most valuable products derived from the tree Castanea americana?","a":{"t":"CHESTNUTS AND WOOD","ac":["FOOD AND WOOD","nuts and timber","chestnuts and timber"]},"x":"Energy trivia left out on December 13, 2026 (owner rule): products of the American chestnut, random trivia"}
+]},
 {"rl": "Round 12", "r": 12, "u": "https://scibowldb.com/bonus/3408","q":[
 {"i":89532,"s":"energy","f":"MC","qt":"bonus","n":8,"q":"Which is NOT an example of a record-based data model used in database development:","c":{"W":"relational model","X":"semantic data model","Y":"hierarchical model","Z":"pyramidal model"},"a":{"t":"semantic data model","l":"X"},"x":"Both semantic data model and pyramidal model are not record-based models, so two choices fit"}
 ]},
 {"rl": "Round 13", "r": 13, "u": "https://scibowldb.com/bonus/3444","q":[
 {"i":89604,"s":"phys","f":"SA","qt":"bonus","n":19,"q":"Assume a gravitational acceleration of 10 meters per second squared and negligible air resistance: If a worker drops a tool off a high rise building and the tool strikes the ground in 5 seconds, what is the height of the building and what is the tool’s speed when it hits the ground?","a":{"t":"BUILDING HEIGHT IS 125 METERS AND THE SPEED OF THE TOOL IS 50 METERS PER SECOND"},"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Round 16", "r": 16, "u": "https://scibowldb.com/tossup/3522","q":[
+{"i":89758,"s":"energy","f":"MC","qt":"tossup","n":22,"q":"Which of the following was introduced to the Americas from Africa:","c":{"W":"banana","X":"sweet potato","Y":"corn","Z":"lima bean"},"a":{"t":"banana","l":"W"},"x":"Energy trivia left out on December 13, 2026 (owner rule): crop introduced from Africa, history with no science"}
 ]},
 {"rl": "Round 17", "r": 17, "u": "https://scibowldb.com/bonus/3529","q":[
 {"i":89773,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"The largest structure discovered in the universe is a supercluster nicknamed:","a":{"t":"THE GREAT WALL"},"x":"Largest known structure is out of date; larger structures such as the Hercules-Corona Borealis Great Wall and Quipu have been found"}

@@ -12,6 +12,9 @@
 {"rl": "Set 13 · Round 2", "r": 2, "u": "https://isobowl.com/premier/tournaments/nsb-high-school-sample-set-3-2026-04-29-2?round=2","q":[
 {"i":85601,"s":"ess","f":"SA","qt":"bonus","n":11,"q":"Neutron stars are generally created as remnants of what type of supernovae?","a":{"t":"TYPE TWO","ac":["TWO","ONE B","ONE C","II","Ib","Ic","Type 1b","Type 1c"]},"x":"Also asked in this set, where it is played (question 65519)"}
 ]},
+{"rl": "Set 4 · Round 2", "r": 2, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-4/Round2.pdf","q":[
+{"i":58490,"s":"energy","f":"SA","qt":"tossup","n":20,"q":"In what year did astronauts first land on the Moon?","a":{"t":"1969"},"pg":10,"x":"Energy trivia left out on December 13, 2026 (owner rule): what year astronauts first landed on the Moon"}
+]},
 {"rl": "Set 5 · Round 2", "r": 2, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-5/Round2.pdf","q":[
 {"i":59332,"s":"math","f":"MC","qt":"bonus","n":23,"q":"Which of the following 2 by 2 matrices is equivalent to a clockwise rotation of 90 degrees? 0 −1","a":{"t":"−1 0 0 −1","l":"X"},"c":{"W":"1 0 0 1","X":"−1 0 0 −1","Y":"−1 0 0 1","Z":"1 0 0 1"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
@@ -29,6 +32,9 @@
 ]},
 {"rl": "Set 7 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-3.pdf","q":[
 {"i":60862,"s":"energy","f":"MC","qt":"bonus","n":24,"q":"A DOE geothermal research project has established the effectiveness of enhanced geothermal systems (EGS) for utilizing geothermal energy for the generation of electricity. Using this approach, which of the following percentages of total U.S. current generating capacity could be generated with EGS?","a":{"t":"50%","l":"Z"},"c":{"W":"5%","X":"15%","Y":"25%","Z":"50%"},"pg":12,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Set 3 · Round 4", "r": 4, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-3/Round-4C.pdf","q":[
+{"i":57717,"s":"energy","f":"SA","qt":"bonus","n":6,"q":"What is the Roman numeral equivalent of the year 1776?","a":{"t":"MDCCLXXVI"},"pg":3,"x":"Energy trivia left out on December 13, 2026 (owner rule): Roman numeral for 1776, nobody-cares fact"}
 ]},
 {"rl": "Set 15 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-15/2020-HS-Rd5.pdf","q":[
 {"i":66463,"s":"bio","f":"MC","qt":"bonus","n":23,"q":"The grouping of modern humans and chimpanzees forms which of the following types of groups?","a":{"t":"Polyphyletic","l":"W"},"c":{"W":"Polyphyletic","X":"Monophyletic","Y":"Paraphyletic","Z":"Cladistic"},"pg":12,"x":"Humans and chimpanzees with their common ancestor form a monophyletic group"}

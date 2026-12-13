@@ -883,12 +883,6 @@
 {"i":98420,"s":"bio","f":"SA","qt":"tossup","n":388,"q":"What structure in the small intestine increases epithelial surface area?","a":{"t":"Villi","ac":["microvilli"]},"pg":134},
 {"i":98421,"s":"bio","f":"SA","qt":"bonus","n":388,"q":"What structure in the stomach increases epithelial surface area?","a":{"t":"Rugae"},"pg":134}]},
 {"rl":"Biology","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
-{"i":98756,"s":"energy","f":"SA","qt":"tossup","n":263,"q":"What U.S. state was the first to use DNA to capture a serial rapist/murderer?","a":{"t":"Virginia"}},
-{"i":98757,"s":"energy","f":"SA","qt":"bonus","n":263,"q":"Who was the first person in the United States to be executed for a murder conviction based on DNA evidence?","a":{"t":"Timothy Wilson Spencer","ac":["Spencer","Timothy Spencer","Southside Strangler\""]}}]},
-{"rl":"Biology","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
-{"i":98758,"s":"energy","f":"SA","qt":"tossup","n":264,"q":"What state was the first to use DNA to exonerate an accused serial rapist/murderer?","a":{"t":"Virginia"},"pg":36},
-{"i":98759,"s":"energy","f":"SA","qt":"bonus","n":264,"q":"Who was the first person to be exonerated based on contradictory DNA evidence?","a":{"t":"David Vasquez"},"pg":36}]},
-{"rl":"Biology","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
 {"i":98790,"s":"bio","f":"SA","qt":"bonus","n":322,"q":"Which class of microscopic animals is famous for having reproduced only asexually for tens of millions of years?","a":{"t":"Bdelloid rotifers"}}]},
 {"rl":"Chemistry","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":98817,"s":"chem","f":"MC","qt":"tossup","n":1,"q":"Which of these compounds is not a saturated compound?","c":{"W":"ethane","X":"propanol","Y":"butanal","Z":"acetylene"},"a":{"t":"acetylene","l":"Z"},"pg":491},
@@ -1466,7 +1460,6 @@
 {"i":99341,"s":"ess","f":"SA","qt":"tossup","n":40,"q":"The Ring of Fire surrounds which ocean?","a":{"t":"Pacific Ocean"},"pg":574},
 {"i":99342,"s":"ess","f":"MC","qt":"bonus","n":40,"q":"What kind of volcano is Mauna Loa?","c":{"W":"cone","X":"shield","Y":"subglacial","Z":"stratovolcano"},"a":{"t":"shield","l":"X"},"pg":574},
 {"i":99343,"s":"energy","f":"MC","qt":"tossup","n":41,"q":"How is the ISS powered?","c":{"W":"Solar Energy from photovoltaic cells","X":"Nuclear Power","Y":"A combination of solar energy and nuclear power","Z":"Rocket fuel"},"a":{"t":"Solar Energy from photovoltaic cells","l":"W"},"pg":572},
-{"i":99344,"s":"energy","f":"SA","qt":"bonus","n":41,"q":"Who was the first American astronaut in space?","a":{"t":"Alan Shepard"},"pg":572},
 {"i":99345,"s":"ess","f":"SA","qt":"tossup","n":42,"q":"In the stratosphere, what happens to the temperature as altitude increases?","a":{"t":"increases","ac":["it increases","rises"]},"pg":560},
 {"i":99346,"s":"ess","f":"SA","qt":"bonus","n":42,"q":"What does radar stand for?","a":{"t":"RAdio Detection And Ranging"},"pg":560},
 {"i":99347,"s":"ess","f":"MC","qt":"tossup","n":43,"q":"The North Pacific Gyre is mostly located within what latitudinal zone?","c":{"W":"The North Frigid Zone","X":"The Torrid Zone","Y":"The Horse Latitudes","Z":"The North Temperate Zone"},"a":{"t":"The North Temperate Zone","l":"Z"},"pg":633},
@@ -1648,7 +1641,6 @@
 {"i":99465,"s":"ess","f":"SA","qt":"tossup","n":128,"q":"Potential evapotranspiration as measured on a town's water budget is most directly affected by what variable?","a":{"t":"Air temperature"},"pg":611},
 {"i":99466,"s":"ess","f":"MC","qt":"bonus","n":128,"q":"Why is adiabatic warming on the leeward side of a mountain range rapid?","c":{"W":"because of a decreased relative humidity","X":"because of cloud formation","Y":"because of a lower temperature on the windward side of the mountain range","Z":"because of adiabatic expansion"},"a":{"t":"because of a decreased relative humidity","l":"W"},"pg":611},
 {"i":99467,"s":"ess","f":"SA","qt":"tossup","n":129,"q":"Name the layers of the atmosphere, from lowest to highest altitude.","a":{"t":"Troposphere, Stratosphere, Mesosphere, Thermosphere"},"pg":573},
-{"i":99468,"s":"energy","f":"SA","qt":"bonus","n":129,"q":"Through what city does the prime meridian run through?","a":{"t":"Greenwich, England","ac":["Greenwich"]},"pg":573},
 {"i":99469,"s":"ess","f":"SA","qt":"tossup","n":130,"q":"A time difference of 5 hours separates London and New York City. What is the longitude of New York City?","a":{"t":"75 degrees west","ac":["74 degrees west"]},"pg":561},
 {"i":99470,"s":"ess","f":"SA","qt":"bonus","n":130,"q":"Any location north of the equator has latitude equal to the angle what star makes above the horizon at said location?","a":{"t":"Polaris","ac":["The North Star"]},"pg":561},
 {"i":99471,"s":"ess","f":"MC","qt":"tossup","n":131,"q":"What is the main source of energy for the Sun?","c":{"W":"Hydrogen fusion","X":"Internal combustion","Y":"Nuclear fission of metals","Z":"Burning of solar gases"},"a":{"t":"Hydrogen fusion","l":"W"},"pg":531},
@@ -1705,8 +1697,6 @@
 {"rl":"Energy","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":99579,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"What is the most common sulfur compound that occurs naturally in natural gas?","a":{"t":"HYDROGEN SULFIDE","ac":["hydrogen sulphide"]},"pg":663}]},
 {"rl":"Energy","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
-{"i":99595,"s":"energy","f":"SA","qt":"tossup","n":2,"q":"Who was the Joule named after?","a":{"t":"James Joule","ac":["Joule","James Prescott Joule"]},"pg":725},
-{"i":99596,"s":"energy","f":"SA","qt":"bonus","n":2,"q":"Who was the watt named after?","a":{"t":"James Watt","ac":["Watt"]},"pg":725},
 {"i":99597,"s":"energy","f":"MC","qt":"tossup","n":3,"q":"In what bulk form is the most energy stored?","c":{"W":"compressed gases","X":"water behind dams","Y":"chemical batteries","Z":"temperature gradients"},"a":{"t":"water behind dams","l":"X"},"pg":742},
 {"i":99599,"s":"phys","f":"SA","qt":"tossup","n":4,"q":"Order the following fuels by extractable energy per pound, from least to greatest. uranium, thorium, gasoline, coal","a":{"t":"coal, gasoline, uranium, thorium"},"pg":743},
 {"i":99600,"s":"energy","f":"MC","qt":"bonus","n":4,"q":"Which is the leading source of carbon monoxide emissions in the US?","c":{"W":"forest fires","X":"vehicles","Y":"factories","Z":"lightning"},"a":{"t":"vehicles","l":"X"},"pg":743}]},
@@ -2128,8 +2118,6 @@
 {"i":100030,"s":"math","f":"SA","qt":"bonus","n":227,"q":"What is the second term in the binomial expansion of (a + b)^5?","a":{"t":"5a^4b"},"pg":790}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":99858,"s":"math","f":"SA","qt":"tossup","n":228,"q":"What is the 451st derived function of y = e^x?","a":{"t":"y = e^x","ac":["e^x"],"rj":["e^x"]},"pg":743}]},
-{"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
-{"i":99956,"s":"energy","f":"SA","qt":"bonus","n":162,"q":"What is the full name of the man who invented the Power of a Point?","a":{"t":"Jacob Steiner"},"pg":965}]},
 {"rl":"Physics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":100034,"s":"phys","f":"MC","qt":"tossup","n":1,"q":"A light ray passes through a prism, causing a dispersion of light. Which color will have the greatest angle of deviation?","c":{"W":"Red","X":"Yellow","Y":"Green","Z":"Blue"},"a":{"t":"Blue","l":"Z"},"pg":1041},
 {"i":100035,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Put the following electromagnetic waves in order of increasing wavelength: Microwaves, Ultraviolet, Gamma Rays, Radio Waves, Visible Light, Infrared, X-rays.","a":{"t":"Gamma Rays, X-rays, Ultraviolet, Visible Light, Infrared, Microwaves, Radio Waves","ac":["gamma, x-rays, ultraviolet, visible, infrared, microwaves, radio"]},"pg":1041},

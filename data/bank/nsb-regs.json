@@ -1798,7 +1798,6 @@
 {"i":57714,"s":"ess","f":"MC","qt":"tossup","n":5,"q":"Which of the following BEST describes Earth’s current climate type:","a":{"t":"interglacial","l":"X"},"c":{"W":"glacial","X":"interglacial","Y":"pre-ice age","Z":"post-ice age"},"pg":3},
 {"i":57715,"s":"ess","f":"MC","qt":"bonus","n":5,"q":"Which of the following is NOT true about volcanoes:","a":{"t":"the Ring of Fire is dominated by volcanoes that erupt basaltic magma","l":"Z"},"c":{"W":"stratovolcanoes are typically found at convergent plate boundaries","X":"80% of all magma erupted by volcanoes on Earth is basaltic","Y":"Mount Kilimanjaro is a stratovolcano","Z":"the Ring of Fire is dominated by volcanoes that erupt basaltic magma"},"pg":3},
 {"i":57716,"s":"chem","f":"MC","qt":"tossup","n":6,"q":"Which of the following numbers has 6 significant figures:","a":{"t":"55.0000","l":"W"},"c":{"W":"55.0000","X":"555,000","Y":"0.00500","Z":"0.55000"},"pg":3},
-{"i":57717,"s":"energy","f":"SA","qt":"bonus","n":6,"q":"What is the Roman numeral equivalent of the year 1776?","a":{"t":"MDCCLXXVI"},"pg":3},
 {"i":57718,"s":"ess","f":"MC","qt":"tossup","n":7,"q":"Which of the following is NOT true:","a":{"t":"cosmic rays are electromagnetic radiation of very high energies","l":"Z"},"c":{"W":"Vega is part of the summer triangle","X":"the Seven Sisters is a star cluster","Y":"Cassiopeia is a constellation generally shaped like a W","Z":"cosmic rays are electromagnetic radiation of very high energies"},"pg":4},
 {"i":57719,"s":"ess","f":"SA","qt":"bonus","n":7,"q":"The north magnetic pole of the Sun reverses every so many years. How many years does it take for one complete cycle for the Sun to return to its original state or what might be looked at as two reversals?","a":{"t":"22"},"pg":4},
 {"i":57720,"s":"bio","f":"MC","qt":"tossup","n":8,"q":"The cloaca is a reproductive structure of:","a":{"t":"female bird","l":"W"},"c":{"W":"female bird","X":"male shark","Y":"female cestode","Z":"male lobster"},"pg":4},
@@ -12321,8 +12320,6 @@
 {"i":58178,"s":"ess","f":"MC","qt":"bonus","n":12,"q":"By what multiple does the brightness of two stars differ with apparent magnitudes of –3 and +4:","a":{"t":"625","l":"Z"},"c":{"W":"2.5","X":"25","Y":"250","Z":"625"},"pg":6}]},
 {"rl":"Set 3 · Round 15","r":15,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-3/Round-15C.pdf","q":[
 {"i":58261,"s":"math","f":"SA","qt":"bonus","n":4,"q":"Simplify the following trigonometric expression completely: (sec θ − cos θ)/tan θ","a":{"t":"sin θ"},"pg":2}]},
-{"rl":"Set 4 · Round 2","r":2,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-4/Round2.pdf","q":[
-{"i":58490,"s":"energy","f":"SA","qt":"tossup","n":20,"q":"In what year did astronauts first land on the Moon?","a":{"t":"1969"},"pg":10}]},
 {"rl":"Set 4 · Round 7","r":7,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-4/Round7.pdf","q":[
 {"i":58736,"s":"energy","f":"SA","qt":"tossup","n":20,"q":"The world’s largest desert is on which continent?","a":{"t":"ANTARCTICA"},"pg":10}]},
 {"rl":"Set 4 · Round 10","r":10,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-4/Round10.pdf","q":[

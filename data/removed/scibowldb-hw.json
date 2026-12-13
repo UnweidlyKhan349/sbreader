@@ -14,6 +14,9 @@
 {"rl": "Earth Science", "r": null, "u": "https://scibowldb.com/tossup/6441","q":[
 {"i":96295,"s":"ess","f":"MC","qt":"tossup","n":23,"q":"All of the following are examples of chemically precipitated sedimentary rock except:","c":{"W":"limestone","X":"sandstone","Y":"dolomite","Z":"marble"},"a":{"t":"sandstone","l":"X"},"x":"Both sandstone (clastic) and marble (metamorphic) are not chemically precipitated rocks."}
 ]},
+{"rl": "Energy", "r": null, "u": "https://scibowldb.com/tossup/6451","q":[
+{"i":93200,"s":"energy","f":"MC","qt":"tossup","n":3,"q":"The Ruhr, a region heavily dependent on its vast coal reserves is located in which of the following countries?","c":{"W":"France","X":"Germany","Y":"Poland","Z":"Vatican City"},"a":{"t":"Germany","l":"X"},"x":"Energy trivia left out on December 13, 2026 (owner rule): marked remove by the owner"}
+]},
 {"rl": "Energy", "r": null, "u": "https://scibowldb.com/bonus/6451","q":[
 {"i":96296,"s":"ess","f":"MC","qt":"bonus","n":4,"q":"Which of the following is considered a renewable resource?","c":{"W":"Coal fired power plant","X":"Hydroelectric dam","Y":"Combustion turbine facility","Z":"Nuclear fission power plant"},"a":{"t":"Hydroelectric dam","l":"X"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 92112)"}
 ]},
@@ -44,6 +47,9 @@
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/6744","q":[
 {"i":93310,"s":"phys","f":"MC","qt":"tossup","n":27,"q":"Which of the following is an example of secondary storage in most modern computers?","c":{"W":"RAM","X":"hard drives","Y":"DRAM","Z":"CDs"},"a":{"t":"hard drives","l":"X"},"x":"both hard drives and CDs are secondary storage, so two choices are correct"}
 ]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/6791","q":[
+{"i":93397,"s":"energy","f":"MC","qt":"bonus","n":119,"q":"Johannes Stark won a nobel prize for his discovery in which year?","c":{"W":"1914","X":"1919","Y":"1929","Z":"1942"},"a":{"t":"1919","l":"X"},"x":"Energy trivia left out on December 13, 2026 (owner rule): what year Nobel prize"}
+]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/6967","q":[
 {"i":93723,"s":"phys","f":"SA","qt":"tossup","n":458,"q":"The Sun is a white star. Why does it appear yellow when seen from the Earth?","a":{"t":"RAYLEIGH SCATTERING REMOVES THE SHORTER (BLUE) WAVELENGTHS FROM ITS DIRECT LIGHT","ac":["RAYLEIGH SCATTERING","BLUE LIGHT IS SCATTERED"]},"x":"The answer is an explanation, not a short answer"}
 ]},
@@ -61,6 +67,9 @@
 ]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7169","q":[
 {"i":96355,"s":"phys","f":"SA","qt":"bonus","n":847,"q":"State the Zeroth Law of Thermodynamics.","a":{"t":"IF TWO SYSTEMS ARE EACH IN THERMAL EQUILIBRIUM WITH A THIRD, THEY ARE IN THERMAL EQUILIBRIUM WITH EACH OTHER","ac":["SYSTEMS IN THERMAL EQUILIBRIUM WITH A THIRD SYSTEM ARE IN THERMAL EQUILIBRIUM WITH EACH OTHER"]},"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7195","q":[
+{"i":94143,"s":"energy","f":"MC","qt":"bonus","n":897,"q":"Who is the grandfather of Olivia Newton John and a Nobel Physics laureate?","c":{"W":"Isaac Newton","X":"Max Born","Y":"Gilbert Lewis","Z":"Edwin Thall"},"a":{"t":"Max Born","l":"X"},"x":"Energy trivia left out on December 13, 2026 (owner rule): random trivia about a singer's grandfather"}
 ]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7245","q":[
 {"i":94233,"s":"phys","f":"SA","qt":"bonus","n":992,"q":"What is the main difference between refracting and reflecting telescopes?","a":{"t":"REFRACTING TELESCOPES USE ONLY LENSES, BUT REFLECTING TELESCOPES USE MIRRORS AND LENSES","ac":["REFRACTING TELESCOPES USE LENSES, REFLECTING TELESCOPES USE MIRRORS"]},"x":"The answer is an explanation, not a short answer"}
@@ -82,6 +91,9 @@
 ]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/7560","q":[
 {"i":94780,"s":"phys","f":"SA","qt":"tossup","n":1577,"q":"How are the amplitudes of the electric field and the magnetic field in light related?","a":{"t":"THE ELECTRIC FIELD AMPLITUDE IS c TIMES THE MAGNETIC FIELD AMPLITUDE","ac":["E = cB","E/B = c"]},"x":"The answer is an explanation, not a short answer"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/7567","q":[
+{"i":94793,"s":"energy","f":"MC","qt":"tossup","n":1590,"q":"How many feet in a furlong?","c":{"W":"660","X":"250","Y":"100","Z":"8"},"a":{"t":"660","l":"W"},"x":"Energy trivia left out on December 13, 2026 (owner rule): furlong unit trivia"}
 ]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/7576","q":[
 {"i":96401,"s":"phys","f":"SA","qt":"tossup","n":1608,"q":"A closed 2-liter container holds 3 moles of an ideal gas. If 200 Joules of heat is added, what is the change in internal energy of the system?","a":{"t":"200 JOULES"},"x":"Also asked in CSUB, where it is played (question 50259)"}

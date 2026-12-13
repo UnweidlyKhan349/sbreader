@@ -74,6 +74,9 @@
 {"rl": "Stuy EarthSpace", "r": null, "u": "https://scibowldb.com/tossup/5055","q":[
 {"i":96223,"s":"ess","f":"SA","qt":"tossup","n":13,"q":"Thousands of rivers drain the continental United States. These rivers primarily drain into which three bodies of water?","a":{"t":"GULF OF MEXICO, ATLANTIC OCEAN, PACIFIC OCEAN","ac":["GULF OF MEXICO, GULF OF ST. LAWRENCE, PACIFIC OCEAN","GULF OF MEXICO, ATLANTIC OCEAN, SEA OF CORTEZ","GULF OF MEXICO, ATLANTIC OCEAN, GULF OF CALIFORNIA"]},"x":"Also asked in NSB MS Regs, where it is played (question 76683)"}
 ]},
+{"rl": "Stuy EarthSpace", "r": null, "u": "https://scibowldb.com/tossup/5057","q":[
+{"i":95772,"s":"energy","f":"SA","qt":"tossup","n":15,"q":"What mountain has the highest point in the Western Hemisphere?","a":{"t":"Mt. Aconcagua","ac":["Aconcagua","Mount Aconcagua","Cerro Aconcagua"]},"x":"Energy trivia left out on December 13, 2026 (owner rule): bare geography fact highest peak"}
+]},
 {"rl": "Stuy EarthSpace", "r": null, "u": "https://scibowldb.com/bonus/5057","q":[
 {"i":96224,"s":"ess","f":"MC","qt":"bonus","n":16,"q":"Which of the following describes how sea ice is different from continental ice?","c":{"W":"Continental ice is denser than sea ice","X":"Sea ice is saline while continental ice is fresh","Y":"Sea ice floats on the water while continental ice sits on land","Z":"Sea ice is constantly changing while continental ice remains the same"},"a":{"t":"Sea ice floats on the water while continental ice sits on land","l":"Y"},"x":"Also asked in NSB MS Regs, where it is played (question 76684)"}
 ]},

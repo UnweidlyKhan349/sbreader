@@ -82,7 +82,9 @@
   --bs-btn-active-color: #fff; --bs-btn-active-bg: #375a7f; --bs-btn-active-border-color: #375a7f;
 }
 [data-bs-theme=dark] .card, [data-bs-theme=dark] .modal { --bs-card-bg: #222; --bs-modal-bg: #222; }
-[data-bs-theme=dark] .list-group { --bs-list-group-bg: transparent; --bs-list-group-active-bg: #375a7f; --bs-list-group-active-border-color: #375a7f; }
+/* List borders as QB Reader's night theme draws them, faint white rather
+   than grey (December 13, 2026). */
+[data-bs-theme=dark] .list-group { --bs-list-group-bg: rgba(34, 34, 34, .05); --bs-list-group-border-color: rgba(255, 255, 255, .125); --bs-list-group-active-bg: #375a7f; --bs-list-group-active-border-color: #375a7f; }
 [data-bs-theme=dark] .pagination { --bs-pagination-active-bg: #375a7f; --bs-pagination-active-border-color: #375a7f; }
 [data-bs-theme=dark] .form-check-input:checked { background-color: #375a7f; border-color: #375a7f; }
 /* A switch that's off has QB Reader's grey knob; one that's on keeps the
@@ -398,7 +400,10 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 
 /* Past questions under the current one. */
 /* As on QB Reader: some space, a rule, then the history. */
-.room-history { border-top: .5px solid var(--bs-border-color); margin-top: 1rem; padding-top: .5rem; }
+/* The line above the question: QB Reader's light grey in both themes
+   (it was the theme's border grey, bluish and dim in night mode, until
+   December 13, 2026). */
+.room-history { border-top: .5px solid #d3d3d3; margin-top: 1rem; padding-top: .5rem; }
 /* The question label links to the packet once the question is over. */
 /* Above the question: the statline keeps its one line, and the question's
    source sits at the right, bold and the size of the question as in
@@ -696,3 +701,14 @@ html.mp-direct #lobbyScreen { display: none !important; }
 [data-bs-theme=dark] .link-primary:hover, [data-bs-theme=dark] .link-primary:focus { color: var(--bs-link-hover-color) !important; text-decoration-color: var(--bs-link-hover-color) !important; }
 /* Grey outline buttons (Back). */
 [data-bs-theme=dark] .btn-outline-secondary { --bs-btn-color: var(--bs-secondary-color); }
+
+/* QB Reader's night colours for the coloured buttons (Go and Multiplayer
+   green, the subject buttons red, black text on them), cards, dialogs and
+   tabs, copied from its stylesheet on December 13, 2026. */
+[data-bs-theme=dark] .btn-success{--bs-btn-color: #000;--bs-btn-bg: #00bc8c;--bs-btn-border-color: #00bc8c;--bs-btn-hover-color: #000;--bs-btn-hover-bg: rgb(15%, 77.6666666667%, 61.6666666667%);--bs-btn-hover-border-color: rgb(10%, 76.3529411765%, 59.4117647059%);--bs-btn-focus-shadow-rgb: 0, 160, 119;--bs-btn-active-color: #000;--bs-btn-active-bg: rgb(20%, 78.9803921569%, 63.9215686275%);--bs-btn-active-border-color: rgb(10%, 76.3529411765%, 59.4117647059%);--bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);--bs-btn-disabled-color: #000;--bs-btn-disabled-bg: #00bc8c;--bs-btn-disabled-border-color: #00bc8c}
+[data-bs-theme=dark] .btn-info{--bs-btn-color: #000;--bs-btn-bg: #17a2b8;--bs-btn-border-color: #17a2b8;--bs-btn-hover-color: #000;--bs-btn-hover-bg: rgb(22.6666666667%, 69%, 76.3333333333%);--bs-btn-hover-border-color: rgb(18.1176470588%, 67.1764705882%, 74.9411764706%);--bs-btn-focus-shadow-rgb: 20, 138, 156;--bs-btn-active-color: #000;--bs-btn-active-bg: rgb(27.2156862745%, 70.8235294118%, 77.7254901961%);--bs-btn-active-border-color: rgb(18.1176470588%, 67.1764705882%, 74.9411764706%);--bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);--bs-btn-disabled-color: #000;--bs-btn-disabled-bg: #17a2b8;--bs-btn-disabled-border-color: #17a2b8}
+[data-bs-theme=dark] .btn-warning{--bs-btn-color: #000;--bs-btn-bg: #fd7e14;--bs-btn-border-color: #fd7e14;--bs-btn-hover-color: #000;--bs-btn-hover-bg: rgb(99.3333333333%, 57%, 21.6666666667%);--bs-btn-hover-border-color: rgb(99.2941176471%, 54.4705882353%, 17.0588235294%);--bs-btn-focus-shadow-rgb: 215, 107, 17;--bs-btn-active-color: #000;--bs-btn-active-bg: rgb(99.3725490196%, 59.5294117647%, 26.2745098039%);--bs-btn-active-border-color: rgb(99.2941176471%, 54.4705882353%, 17.0588235294%);--bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);--bs-btn-disabled-color: #000;--bs-btn-disabled-bg: #fd7e14;--bs-btn-disabled-border-color: #fd7e14}
+[data-bs-theme=dark] .btn-danger{--bs-btn-color: #000;--bs-btn-bg: #e74c3c;--bs-btn-border-color: #e74c3c;--bs-btn-hover-color: #000;--bs-btn-hover-bg: rgb(92%, 40.3333333333%, 35%);--bs-btn-hover-border-color: rgb(91.5294117647%, 36.8235294118%, 31.1764705882%);--bs-btn-focus-shadow-rgb: 196, 65, 51;--bs-btn-active-color: #000;--bs-btn-active-bg: rgb(92.4705882353%, 43.8431372549%, 38.8235294118%);--bs-btn-active-border-color: rgb(91.5294117647%, 36.8235294118%, 31.1764705882%);--bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);--bs-btn-disabled-color: #000;--bs-btn-disabled-bg: #e74c3c;--bs-btn-disabled-border-color: #e74c3c}
+[data-bs-theme=dark] .card{--bs-card-border-color: rgba(255, 255, 255, 0.125);--bs-card-cap-bg: rgba(255, 255, 255, 0.03);--bs-card-bg: #222222}
+[data-bs-theme=dark] .modal{--bs-modal-bg: #222222;--bs-modal-border-color: rgba(255, 255, 255, 0.2)}
+[data-bs-theme=dark] .nav-tabs{--bs-nav-tabs-border-color: rgba(255, 255, 255, 0.125);--bs-nav-tabs-link-hover-border-color: #495057 #495057 rgba(255, 255, 255, 0.125);--bs-nav-tabs-link-active-color: #f8f9fa;--bs-nav-tabs-link-active-bg: #222222;--bs-nav-tabs-link-active-border-color: #495057 #495057 #222222}

@@ -477,8 +477,6 @@
 {"i":89262,"s":"math","f":"SA","qt":"bonus","n":21,"q":"If perfect numbers, except 6, can be expressed by the sum of the cubes of an unbroken sequence of consecutive odd integers, what are the consecutive odd integers which, when cubed, give the perfect number 28?","a":{"t":"1^3 + 3^3","ac":["1 and 3","1, 3"]}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/tossup/3672","q":[
 {"i":89263,"s":"ess","f":"MC","qt":"tossup","n":22,"q":"Which of the following is responsible for the changing of the seasons in North America:","c":{"W":"the Earth's orbit is elliptical","X":"the Sun moves through space","Y":"the Earth's axis is not perpendicular to the ecliptic","Z":"the Earth's axis precesses"},"a":{"t":"the Earth's axis is not perpendicular to the ecliptic","l":"Y"}}]},
-{"rl":"Round 6","r":6,"u":"https://scibowldb.com/bonus/3672","q":[
-{"i":89264,"s":"energy","f":"MC","qt":"bonus","n":22,"q":"Which of the following most closely approximates the weight of a 1999 United States nickel:","c":{"W":"1.9 grams","X":"2.9 grams","Y":"5.9 grams","Z":"8.9 grams"},"a":{"t":"5.9 grams","l":"Y"}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/tossup/3673","q":[
 {"i":89265,"s":"chem","f":"MC","qt":"tossup","n":23,"q":"Which of the following is an example of a buffer system:","c":{"W":"H2CO3 and water","X":"H2CO3 and NaHCO3","Y":"NH3 and N2","Z":"NaCl and KCl"},"a":{"t":"H2CO3 and NaHCO3","l":"X"}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/bonus/3673","q":[
@@ -841,8 +839,6 @@
 {"i":89444,"s":"ess","f":"MC","qt":"bonus","n":14,"q":"Which of the following is an example of a metamorphic rock:","c":{"W":"gneiss","X":"granite","Y":"sandstone","Z":"limestone"},"a":{"t":"gneiss","l":"W"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3365","q":[
 {"i":89445,"s":"chem","f":"MC","qt":"tossup","n":15,"q":"As more of the water turns into ice, the temperature of the remaining liquid in a vessel:","c":{"W":"decreases","X":"can not be determined from the available information","Y":"increases","Z":"remains the same"},"a":{"t":"remains the same","l":"Z"}}]},
-{"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3365","q":[
-{"i":89446,"s":"energy","f":"SA","qt":"bonus","n":15,"q":"What were the two most valuable products derived from the tree Castanea americana?","a":{"t":"CHESTNUTS AND WOOD","ac":["FOOD AND WOOD","nuts and timber","chestnuts and timber"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3366","q":[
 {"i":89447,"s":"energy","f":"SA","qt":"tossup","n":16,"q":"There are several types of these systems commonly used in intranets designed to prevent unauthorized access by internet users to or from a private network:","a":{"t":"FIREWALL"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3366","q":[
@@ -1459,8 +1455,6 @@
 {"i":89756,"s":"ess","f":"MC","qt":"tossup","n":21,"q":"In general, a sand grain is too heavy to be picked up by the wind. However, it may be put into the air by this process:","c":{"W":"mass wasting","X":"siltation","Y":"frost heaving","Z":"saltation"},"a":{"t":"saltation","l":"Z"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3521","q":[
 {"i":89757,"s":"ess","f":"MC","qt":"bonus","n":21,"q":"Of the following choices, which cloud formations would indicate the most severe incoming weather:","c":{"W":"cumulonimbus","X":"mammatus","Y":"pyrocumulus","Z":"stratocumulus"},"a":{"t":"mammatus","l":"X"}}]},
-{"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3522","q":[
-{"i":89758,"s":"energy","f":"MC","qt":"tossup","n":22,"q":"Which of the following was introduced to the Americas from Africa:","c":{"W":"banana","X":"sweet potato","Y":"corn","Z":"lima bean"},"a":{"t":"banana","l":"W"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3522","q":[
 {"i":89759,"s":"bio","f":"SA","qt":"bonus","n":22,"q":"What person, from about 300 BC, and often referred to as the father of Greek Botany, wrote two treatises titled, “Inquiry” and “Causes”, which carefully categorized and described the characteristics of over 550 plants:","a":{"t":"THEOPHRASTUS"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3523","q":[

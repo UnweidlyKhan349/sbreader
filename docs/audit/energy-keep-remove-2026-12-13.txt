@@ -1,0 +1,410 @@
+# Energy keep or remove, December 13, 2026: the owner's marks (piles and single questions) and notes, then every other Energy question read under docs/audit/ENERGY-INSTRUCTIONS.md by a first reader and, for each proposed removal, a second reader.
+# The lab and machine-learning piles (449 questions) were kept whole as the owner marked them; 78 questions the owner marked keep were not read again.
+# id|set (or owner)|first reader|second reader|outcome
+49235|owner|||removed (owner)
+49586|owner|||removed (owner)
+77005|owner|||removed (owner)
+79286|owner|||removed (owner)
+81386|owner|||removed (owner)
+89264|owner|||removed (owner)
+91983|owner|||removed (owner)
+93200|owner|||removed (owner)
+113675|owner|||removed (owner)
+113676|owner|||removed (owner)
+113716|owner|||removed (owner)
+114567|owner|||removed (owner)
+118124|owner|||removed (owner)
+122282|owner|||removed (owner)
+125727|owner|||removed (owner)
+126094|owner|||removed (owner)
+126315|owner|||removed (owner)
+126338|owner|||removed (owner)
+19916|NESB (tournament, hs, 2010)|what year balloon pressure research, bare year fact|agree|removed
+20005|NESB (tournament, hs, 2010)|what year Franklin X-ray, bare year fact|agree|removed
+19666|NESB (tournament, hs, 2010)|rust-resistant iron country, random history|disagree history of technology, tournament|kept (dispute decided by hand)
+20054|NESB (tournament, hs, 2010)|Paleolithic age name, history with no science|disagree tournament, keep|removed (dispute decided by hand)
+19581|NESB (tournament, hs, 2010)|meaning of the word Zodiac, trivia|disagree astronomy term, tournament|kept (dispute decided by hand)
+19675|NESB (tournament, hs, 2010)|number of US time zones, bare geography|disagree tournament geography|kept (dispute decided by hand)
+20395|NESB (tournament, hs, 2010)|longest mountain range outside Alaska, bare geography|disagree tournament geography|kept (dispute decided by hand)
+20374|NESB (tournament, hs, 2010)|Gregorian calendar, history trivia|disagree history of science calendar|kept (dispute decided by hand)
+49400|CSUB (tournament, hs, 2010)|weight of a 2002 penny, random fact|agree|removed
+49816|CSUB (tournament, hs, 2010)|bare country domain fact like .za|agree|removed
+49700|CSUB (tournament, hs, 2010)|first person on the moon, plain history trivia|disagree space history, kept like Sputnik|kept (dispute decided by hand)
+49004|CSUB (tournament, hs, 2010)|pecks in a bushel, random fact|agree|removed
+49102|CSUB (tournament, hs, 2010)|beekeepers and smoke, random fact|agree|removed
+49137|CSUB (tournament, hs, 2010)|Margaret Mead, no science|disagree social science, not clearly removable|removed (dispute decided by hand)
+49202|CSUB (tournament, hs, 2010)|medical drug reference book, random fact|agree|removed
+49037|CSUB (tournament, hs, 2010)|caffeine in a cup of coffee, random fact|agree|removed
+49139|CSUB (tournament, hs, 2010)|Windows 98 minimum RAM, random fact|agree|removed
+49054|CSUB (tournament, hs, 2010)|Windows 98 freeze key combination, random fact|agree|removed
+49086|CSUB (tournament, hs, 2010)|archaeology and sociology prerequisite, no science|disagree thought-provoking question|kept (dispute decided by hand)
+49755|CSUB (tournament, hs, 2010)|tablespoon in fluid ounces, random fact|agree|removed
+49822|CSUB (tournament, hs, 2010)|long ton versus short ton, random fact|agree|removed
+49596|CSUB (tournament, hs, 2010)|fathoms from feet, random fact|agree|removed
+49486|CSUB (tournament, hs, 2010)|LYNX terminal program, random fact|agree|removed
+50276|CSUB (tournament, hs, 2010)|furlongs in a mile, random fact (CSUB)|agree|removed
+50373|CSUB (tournament, hs, 2010)|ounces in a troy pound, random fact (CSUB)|agree|removed
+50228|CSUB (tournament, hs, 2010)|obelisk definition, no science (CSUB)|agree|removed
+50153|CSUB (tournament, hs, 2010)|arboretum definition, random vocabulary (CSUB)|agree|removed
+50350|CSUB (tournament, hs, 2010)|endangered species list trivia (CSUB)|disagree ecology, keep|kept (dispute decided by hand)
+58490|NSB Regs (tournament, hs, 2018)|what year astronauts first landed on the Moon|agree|removed
+57717|NSB Regs (tournament, hs, 2018)|Roman numeral for 1776, nobody-cares fact|agree|removed
+71126|NSI 2023 (tournament, hs, 2022)|publication year of a textbook edition, nobody-cares fact|agree|removed
+71127|NSI 2023 (tournament, hs, 2022)|random trivia about 5-Hour Energy B12 percentage|agree|removed
+74784|NSB MS Regs (tournament, ms, 2018)|bare vocabulary prefix from a weak middle-school set|agree|removed
+74872|NSB MS Regs (tournament, ms, 2018)|bare vocabulary prefix from a weak middle-school set|agree|removed
+74969|NSB MS Regs (tournament, ms, 2018)|bare vocabulary prefix from a weak middle-school set|agree|removed
+75099|NSB MS Regs (tournament, ms, 2018)|bare time-zone geography fact from a weak set|agree|removed
+75538|NSB MS Regs (tournament, ms, 2018)|what an abbreviation stands for, weak set|agree|removed
+75539|NSB MS Regs (tournament, ms, 2018)|random trivia about elements named after planets|disagree chemistry element names|kept (dispute decided by hand)
+75689|NSB MS Regs (tournament, ms, 2018)|Greek alphabet letters, no science|agree|removed
+75701|NSB MS Regs (tournament, ms, 2018)|bare fact that named structures are dams|disagree energy infrastructure|kept (dispute decided by hand)
+75841|NSB MS Regs (tournament, ms, 2018)|length of a five dollar bill, random fact|agree|removed
+75925|NSB MS Regs (tournament, ms, 2018)|random coin diameter fact from a weak regional set|agree|removed
+79726|NSB MS Regs (tournament, ms, 2018)|what year was it first published, a year question|disagree climate science history|removed (dispute decided by hand)
+80024|NSB MS Regs (tournament, ms, 2018)|bare US geography fact|disagree earth science with boiling point|kept (dispute decided by hand)
+79956|NSB MS Regs (tournament, ms, 2018)|bare prime meridian fact|agree|removed
+79795|NSB MS Regs (tournament, ms, 2018)|bare definition of hypothesis (NSB MS), as the owner removed|agree|removed
+78689|NSB MS Regs (tournament, ms, 2018)|random 1900 World's Fair trivia|disagree energy technology|removed (dispute decided by hand)
+84395|NSB MS Regs (tournament, ms, 2018)|mass of a 2002 quarter, random fact|agree|removed
+84389|NSB MS Regs (tournament, ms, 2018)|Hawaiian god Pele, mythology with no science|agree|removed
+84483|NSB MS Regs (tournament, ms, 2018)|triceratops name, random trivia|agree|removed
+84377|NSB MS Regs (tournament, ms, 2018)|potato brought to Europe, history with no science|agree|removed
+81787|NSB MS Regs (tournament, ms, 2018)|which events share a decade, year-matching trivia|agree|removed
+81354|NSB MS Regs (tournament, ms, 2018)|prehistory ages ordering, history with no science|agree|removed
+88272|NSB Regionals 2002 Set B (tournament, hs, 2002)|how many yards in a rod, nobody-cares unit fact|agree|removed
+88515|NSB Regionals 2002 Set B (tournament, hs, 2002)|best wood for fence posts, random trivia|agree|removed
+88711|NSB Regionals 2002 Set B (tournament, hs, 2002)|mass of a 2002 quarter, same kind as the nickel weight|agree|removed
+89446|NSB Nationals 2005 (tournament, hs, 2005)|products of the American chestnut, random trivia|disagree biology/resource question, tournament|removed (dispute decided by hand)
+89758|NSB Nationals 2005 (tournament, hs, 2005)|crop introduced from Africa, history with no science|disagree tournament, doubtful|removed (dispute decided by hand)
+89833|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|what year Armstrong walked on the Moon, year question from 1990s set|agree|removed
+89906|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|what year was the last manned Moon flight, year question from 1990s set|agree|removed
+89963|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|year of first lunar landing, year question from 1990s set|agree|removed
+89977|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|year Pluto was discovered, year question from 1990s set|agree|removed
+90004|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|approximate year Galileo used a telescope with close choices, year question|agree|removed
+89972|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|local astronaut and a college space center, random local trivia|agree|removed
+90898|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|element named for the devil, random trivia from 1990s set|agree|removed
+91037|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|which second country Priestley worked in, random trivia from 1990s set|agree|removed
+91374|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|obsolete DOS wildcard trivia from a 1990s set|agree|removed
+91375|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|obsolete DOS key combination trivia|agree|removed
+91376|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|Unix ls versus DOS dir trivia|agree|removed
+91399|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|Unix cat versus DOS type trivia|agree|removed
+91400|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|DOS dir versus Unix ls trivia|agree|removed
+91458|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|obsolete DOS file extension order|agree|removed
+91460|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|obsolete DOS command trivia|agree|removed
+91510|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|obsolete DOS command trivia|agree|removed
+91436|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|obsolete BASIC to DOS command|agree|removed
+91368|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|obsolete PC graphics cards|agree|removed
+91502|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|obsolete PC hardware shopping trivia|agree|removed
+91522|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|OS/2 trivia|disagree computing concept|removed (dispute decided by hand)
+91566|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|IBM-PC boot section trivia|disagree computing concept|kept (dispute decided by hand)
+91348|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|FORTRAN card column trivia|agree|removed
+91455|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|COBOL column trivia|agree|removed
+91456|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|COBOL column trivia|agree|removed
+91494|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|floppy disk notch trivia|agree|removed
+91547|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|politics of the information superhighway|agree|removed
+91860|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|history trivia with no science|agree|removed
+91861|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|bare space history count|agree|removed
+91864|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|bare history trivia|disagree history of medicine|removed (dispute decided by hand)
+91868|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|printing press history with no science|agree|removed
+91877|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|bare prehistory term|agree|removed
+91929|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|random animal group name|agree|removed
+91933|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|random Galapagos name trivia|agree|removed
+91985|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|bonsai random fact|agree|removed
+92002|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|random chicle fact|agree|removed
+91981|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|random moon golf trivia|agree|removed
+91984|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|random tree trivia|agree|removed
+91837|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|random landfill fact|disagree environment/waste|removed (dispute decided by hand)
+91858|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|random fire statistic|agree|removed
+91964|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|bare definition of anthropology|agree|removed
+92029|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|random bald eagle fact|agree|removed
+91686|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|bare state geography|agree|removed
+91764|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|bare state geography|agree|removed
+91768|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|bare mountain range geography|agree|removed
+91767|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|bare mountain belt geography|agree|removed
+91727|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|bare geography term|agree|removed
+92022|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|bare inventor nickname|agree|removed
+91973|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|bare Nobel organization trivia|agree|removed
+92034|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|Nobel trivia with no science|agree|removed
+91927|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|bare birth year coincidence|agree|removed
+91891|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|bare prefix trivia|agree|removed
+92069|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|bare time zone count fact (1990s set)|agree|removed
+92070|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|what year first chain reaction|agree|removed
+92147|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|word-root trivia|agree|removed
+92266|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|birthday trivia about Newton|agree|removed
+93397|ScibowlDB HW (practice, hs, 2015)|what year Nobel prize|agree|removed
+94143|ScibowlDB HW (practice, hs, 2015)|random trivia about a singer's grandfather|agree|removed
+94793|ScibowlDB HW (practice, hs, 2015)|furlong unit trivia|agree|removed
+95772|2016 Question Exchange (practice, hs, 2016)|bare geography fact highest peak|agree|removed
+96426|Science Bowl Subject Sets 1991–93 (tournament, hs, 1993)|birth year trivia about Newton|agree|removed
+98756|Stuyvesant Question Bank (practice, hs, 2017)|random DNA forensics first trivia|agree|removed
+98757|Stuyvesant Question Bank (practice, hs, 2017)|random DNA forensics first trivia|agree|removed
+98758|Stuyvesant Question Bank (practice, hs, 2017)|random DNA forensics first trivia|agree|removed
+98759|Stuyvesant Question Bank (practice, hs, 2017)|random DNA forensics first trivia|agree|removed
+99344|Stuyvesant Question Bank (practice, hs, 2017)|first astronaut history trivia|agree|removed
+99468|Stuyvesant Question Bank (practice, hs, 2017)|bare geography prime meridian city|agree|removed
+99595|Stuyvesant Question Bank (practice, hs, 2017)|trivial unit namesake|agree|removed
+99596|Stuyvesant Question Bank (practice, hs, 2017)|trivial unit namesake|agree|removed
+99956|Stuyvesant Question Bank (practice, hs, 2017)|obscure math namesake trivia|agree|removed
+100521|Mira Loma Question Database (practice, hs, 2013)|unit conversion fact trivia|agree|removed
+100523|Mira Loma Question Database (practice, hs, 2013)|unit conversion fact trivia|agree|removed
+100524|Mira Loma Question Database (practice, hs, 2013)|unit conversion fact trivia|agree|removed
+100552|Mira Loma Question Database (practice, hs, 2013)|unit conversion fact trivia|agree|removed
+100751|Mira Loma Question Database (practice, hs, 2013)|what year Lamarck published|agree|removed
+100852|Mira Loma Question Database (practice, hs, 2013)|bare geography prime meridian city|agree|removed
+100863|Mira Loma Question Database (practice, hs, 2013)|Nobel categories trivia|agree|removed
+100864|Mira Loma Question Database (practice, hs, 2013)|Nobel winners 2009 trivia|agree|removed
+100933|Mira Loma Question Database (practice, hs, 2013)|random medical term|agree|removed
+100956|Mira Loma Question Database (practice, hs, 2013)|random instrument name|agree|removed
+101089|Mira Loma Question Database (practice, hs, 2013)|presidential anecdote no science|agree|removed
+101167|Mira Loma Question Database (practice, hs, 2013)|Nobel trivia|agree|removed
+101168|Mira Loma Question Database (practice, hs, 2013)|Nobel trivia|agree|removed
+101653|Mira Loma Question Database (practice, hs, 2013)|APUSH history cotton gin|agree|removed
+101717|Mira Loma Question Database (practice, hs, 2013)|bare geography highest point|agree|removed
+101766|Mira Loma Question Database (practice, hs, 2013)|bare geography lowest point|agree|removed
+101816|Mira Loma Question Database (practice, hs, 2013)|bare geography highest point|agree|removed
+101918|Mira Loma Question Database (practice, hs, 2013)|random fact countries not using SI|agree|removed
+102548|Mira Loma Question Database (practice, hs, 2013)|history no science Hippocratic oath|agree|removed
+104279|Mira Loma Question Database (practice, hs, 2013)|random count of science Nobel prizes|agree|removed
+104608|Mira Loma Question Database (practice, hs, 2013)|what a gross is, nobody-cares fact|agree|removed
+104790|Mira Loma Question Database (practice, hs, 2013)|ounces in a pound, random unit fact|agree|removed
+104792|Mira Loma Question Database (practice, hs, 2013)|fluid ounces in a gallon, random unit fact|agree|removed
+105229|Mira Loma Question Database (practice, hs, 2013)|unit hand and horses, random fact|agree|removed
+105841|Mira Loma Question Database (practice, hs, 2013)|what year trivia from a practice set|agree|removed
+105922|Mira Loma Question Database (practice, hs, 2013)|bare geography, state of Shiprock|agree|removed
+105951|Mira Loma Question Database (practice, hs, 2013)|history with no science, Herodotus naming delta|disagree naming of delta, geology term origin|removed (dispute decided by hand)
+106167|Mira Loma Question Database (practice, hs, 2013)|bare geography, country of a petrified forest|agree|removed
+106247|Mira Loma Question Database (practice, hs, 2013)|random weight of a gallon of seawater|agree|removed
+106248|Mira Loma Question Database (practice, hs, 2013)|number of time zones, random fact|agree|removed
+106260|Mira Loma Question Database (practice, hs, 2013)|what a.m. stands for, random|agree|removed
+106269|Mira Loma Question Database (practice, hs, 2013)|industrial history, reaper inventor, no science|agree|removed
+106270|Mira Loma Question Database (practice, hs, 2013)|history, machine gun inventor, no science|agree|removed
+106279|Mira Loma Question Database (practice, hs, 2013)|industrial history, flying shuttle, no science|agree|removed
+106280|Mira Loma Question Database (practice, hs, 2013)|industrial history, spinning mule, no science|agree|removed
+106296|Mira Loma Question Database (practice, hs, 2013)|industrial history, spinning frame, no science|agree|removed
+106311|Mira Loma Question Database (practice, hs, 2013)|bare geography, Lake Eyre|disagree Earth geography, doubt|removed (dispute decided by hand)
+106184|Mira Loma Question Database (practice, hs, 2013)|bare geography, river of the Dead Sea|agree|removed
+106348|Mira Loma Question Database (practice, hs, 2013)|Carl Jung, owner removed same topic|agree|removed
+106355|Mira Loma Question Database (practice, hs, 2013)|Hippocratic oath naming, no science|agree|removed
+106366|Mira Loma Question Database (practice, hs, 2013)|Surgeon General, non-science|agree|removed
+106379|Mira Loma Question Database (practice, hs, 2013)|Father of Numbers trivia|agree|removed
+106395|Mira Loma Question Database (practice, hs, 2013)|obscure metrology history, grave|disagree metrology history of science|removed (dispute decided by hand)
+106325|Mira Loma Question Database (practice, hs, 2013)|Nobel categories, random|agree|removed
+106935|Mira Loma Question Database (practice, hs, 2013)|bare geography, highest mountain in South America|agree|removed
+108846|Mira Loma Question Database (practice, hs, 2013)|bare geography, volcano in Iran|agree|removed
+108694|Mira Loma Question Database (practice, hs, 2013)|bare geography, Isthmus of Suez|agree|removed
+107352|Mira Loma Question Database (practice, hs, 2013)|obelus name, random|agree|removed
+107719|Mira Loma Question Database (practice, hs, 2013)|QED abbreviation, random|agree|removed
+108582|Mira Loma Question Database (practice, hs, 2013)|ISO currency metals, random|agree|removed
+108800|Mira Loma Question Database (practice, hs, 2013)|Shakespeare play for Uranus moons, random|agree|removed
+108375|Mira Loma Question Database (practice, hs, 2013)|cubit unit trivia|agree|removed
+107228|Mira Loma Question Database (practice, hs, 2013)|death cause, non-science|agree|removed
+109055|Mira Loma Question Database (practice, hs, 2013)|bismuth described in 1450, random history|agree|removed
+108323|Mira Loma Question Database (practice, hs, 2013)|most destructive US earthquake city, bare fact|disagree earthquake earth science|kept (dispute decided by hand)
+109025|Mira Loma Question Database (practice, hs, 2013)|most valuable metal, random|agree|removed
+109041|Mira Loma Question Database (practice, hs, 2013)|altimeter definition, trivial|agree|removed
+107355|Mira Loma Question Database (practice, hs, 2013)|company of Penzias and Wilson equipment, random|disagree history of science|removed (dispute decided by hand)
+106725|Mira Loma Question Database (practice, hs, 2013)|Blue Marble Apollo mission, random|disagree space history|removed (dispute decided by hand)
+106823|Mira Loma Question Database (practice, hs, 2013)|Earthrise photo, random|disagree space history|kept (dispute decided by hand)
+108897|Mira Loma Question Database (practice, hs, 2013)|windmill civilization, history with little science|disagree energy technology history|kept (dispute decided by hand)
+109949|Mira Loma Question Database (practice, hs, 2013)|etymology trivia of copper's Latin name|agree|removed
+109961|Mira Loma Question Database (practice, hs, 2013)|Windows run command trivia|agree|removed
+110644|Mira Loma Question Database (practice, hs, 2013)|history with no science (PLSS president)|agree|removed
+111532|Mira Loma Question Database (practice, hs, 2013)|random fact about a solar boat|agree|removed
+110734|Mira Loma Question Database (practice, hs, 2013)|bare geography of Madagascar|disagree geology content|kept (dispute decided by hand)
+110855|Mira Loma Question Database (practice, hs, 2013)|what year ENIAC turned on|agree|removed
+111512|Mira Loma Question Database (practice, hs, 2013)|what year Becquerel discovered effect|agree|removed
+111514|Mira Loma Question Database (practice, hs, 2013)|patent year trivia|agree|removed
+111509|Mira Loma Question Database (practice, hs, 2013)|what year Kyoto treaty trivia|agree|removed
+110847|Mira Loma Question Database (practice, hs, 2013)|CD-ROM capacity trivia|disagree computing fact|removed (dispute decided by hand)
+110634|Mira Loma Question Database (practice, hs, 2013)|file extension trivia|disagree computing fact|removed (dispute decided by hand)
+110866|Mira Loma Question Database (practice, hs, 2013)|word origin trivia|agree|removed
+110960|Mira Loma Question Database (practice, hs, 2013)|word origin trivia|agree|removed
+110316|Mira Loma Question Database (practice, hs, 2013)|Scientific Revolution naming|agree|removed
+111574|Mira Loma Question Database (practice, hs, 2013)|first streetlights city and date|agree|removed
+111564|Mira Loma Question Database (practice, hs, 2013)|random largest solar office building|agree|removed
+111934|Mira Loma Question Database (practice, hs, 2013)|diamond four Cs not science|agree|removed
+112184|Mira Loma Question Database (practice, hs, 2013)|history with no science|agree|removed
+112208|Mira Loma Question Database (practice, hs, 2013)|atlatl vocabulary trivia|agree|removed
+113473|Mira Loma Question Database (practice, hs, 2013)|what year seismoscope|agree|removed
+113482|Mira Loma Question Database (practice, hs, 2013)|bare state geography|agree|removed
+113484|Mira Loma Question Database (practice, hs, 2013)|random earthquake state counts|agree|removed
+113485|Mira Loma Question Database (practice, hs, 2013)|random earthquake state list|agree|removed
+113490|Mira Loma Question Database (practice, hs, 2013)|what year earthquake|agree|removed
+113677|Mira Loma Question Database (practice, hs, 2013)|Nobel Prize trivia|agree|removed
+113678|Mira Loma Question Database (practice, hs, 2013)|Nobel Peace Prize trivia|agree|removed
+113685|Mira Loma Question Database (practice, hs, 2013)|Da Vinci trivia|agree|removed
+113686|Mira Loma Question Database (practice, hs, 2013)|Da Vinci birthplace trivia|agree|removed
+113689|Mira Loma Question Database (practice, hs, 2013)|bare country fact|agree|removed
+113690|Mira Loma Question Database (practice, hs, 2013)|what year construction began|agree|removed
+112205|Mira Loma Question Database (practice, hs, 2013)|random weight fact|agree|removed
+113715|Mira Loma Question Database (practice, hs, 2013)|Descartes philosophy|agree|removed
+113924|Mira Loma Question Database (practice, hs, 2013)|first aid acronym not science|disagree practical first aid, doubt|removed (dispute decided by hand)
+114013|Mira Loma Question Database (practice, hs, 2013)|what year IUPAC founded|agree|removed
+114022|Mira Loma Question Database (practice, hs, 2013)|obscure OS release year|agree|removed
+114184|Mira Loma Question Database (practice, hs, 2013)|obscure term origin|agree|removed
+114238|Mira Loma Question Database (practice, hs, 2013)|Disney trivia|agree|removed
+114416|Mira Loma Question Database (practice, hs, 2013)|random space tourist trivia|agree|removed
+114476|Mira Loma Question Database (practice, hs, 2013)|fathers of physics trivia|agree|removed
+114500|Mira Loma Question Database (practice, hs, 2013)|father of biology trivia|agree|removed
+114549|Mira Loma Question Database (practice, hs, 2013)|Microsoft cofounder trivia|agree|removed
+114550|Mira Loma Question Database (practice, hs, 2013)|trivial Windows question|agree|removed
+114568|Mira Loma Question Database (practice, hs, 2013)|printing press|agree|removed
+114569|Mira Loma Question Database (practice, hs, 2013)|history with no science|agree|removed
+114575|Mira Loma Question Database (practice, hs, 2013)|birth year trivia|disagree history of science|removed (dispute decided by hand)
+114581|Mira Loma Question Database (practice, hs, 2013)|word origin trivia|agree|removed
+114586|Mira Loma Question Database (practice, hs, 2013)|obscure phone history trivia|disagree history of technology|removed (dispute decided by hand)
+114589|Mira Loma Question Database (practice, hs, 2013)|coin weight trivia|agree|removed
+114595|Mira Loma Question Database (practice, hs, 2013)|where first microscope trivia|disagree history of science|kept (dispute decided by hand)
+114557|Mira Loma Question Database (practice, hs, 2013)|Nobel Prize trivia|disagree history of science|kept (dispute decided by hand)
+114561|Mira Loma Question Database (practice, hs, 2013)|Nobel Prize trivia|agree|removed
+114562|Mira Loma Question Database (practice, hs, 2013)|Nobel Prize trivia|agree|removed
+114563|Mira Loma Question Database (practice, hs, 2013)|vague branches of chemistry|disagree chemistry question|removed (dispute decided by hand)
+115009|Mira Loma Question Database (practice, hs, 2013)|Nobel Prize trivia|agree|removed
+115020|Mira Loma Question Database (practice, hs, 2013)|Nobel medal trivia|agree|removed
+115039|Mira Loma Question Database (practice, hs, 2013)|first Japanese Nobel winner trivia|agree|removed
+115040|Mira Loma Question Database (practice, hs, 2013)|how many Nobel laureates declined|agree|removed
+115041|Mira Loma Question Database (practice, hs, 2013)|what year the Nobel started|agree|removed
+115465|Mira Loma Question Database (practice, hs, 2013)|count of Nobel prizes trivia|agree|removed
+115292|Mira Loma Question Database (practice, hs, 2013)|bare history fact English system|agree|removed
+115469|Mira Loma Question Database (practice, hs, 2013)|Paleolithic history no science|agree|removed
+115277|Mira Loma Question Database (practice, hs, 2013)|Newton birth century trivia|agree|removed
+115276|Mira Loma Question Database (practice, hs, 2013)|Newton professions trivia|agree|removed
+116220|Mira Loma Question Database (practice, hs, 2013)|random 2008 cancer statistic|agree|removed
+116221|Mira Loma Question Database (practice, hs, 2013)|random 2008 cancer statistic|agree|removed
+116228|Mira Loma Question Database (practice, hs, 2013)|Katrina deaths trivia|agree|removed
+115271|Mira Loma Question Database (practice, hs, 2013)|swine flu renaming trivia|agree|removed
+115466|Mira Loma Question Database (practice, hs, 2013)|bare time zone count|agree|removed
+117459|National Ocean Sciences Bowl (other, hs, 2018)|bare Great Lakes geography|agree|removed
+117452|National Ocean Sciences Bowl (other, hs, 2018)|acronym expansion SONAR|agree|removed
+117489|National Ocean Sciences Bowl (other, hs, 2018)|bare geography archipelago|agree|removed
+117537|National Ocean Sciences Bowl (other, hs, 2018)|bare geography Suez|agree|removed
+117593|National Ocean Sciences Bowl (other, hs, 2018)|what year trivia|agree|removed
+117624|National Ocean Sciences Bowl (other, hs, 2018)|bare geography Majorca|agree|removed
+117647|National Ocean Sciences Bowl (other, hs, 2018)|bare country fact|agree|removed
+117650|National Ocean Sciences Bowl (other, hs, 2018)|bare geography sea|agree|removed
+117680|National Ocean Sciences Bowl (other, hs, 2018)|bare geography strait|agree|removed
+117705|National Ocean Sciences Bowl (other, hs, 2018)|bare geography coast name|agree|removed
+117713|National Ocean Sciences Bowl (other, hs, 2018)|bare geography plateau|agree|removed
+117732|National Ocean Sciences Bowl (other, hs, 2018)|bare geography seamounts|agree|removed
+117751|National Ocean Sciences Bowl (other, hs, 2018)|bare geography islands|agree|removed
+117761|National Ocean Sciences Bowl (other, hs, 2018)|bare geography borders|agree|removed
+117773|National Ocean Sciences Bowl (other, hs, 2018)|which institution operates a ship|agree|removed
+117802|National Ocean Sciences Bowl (other, hs, 2018)|ship name translation trivia|agree|removed
+117864|National Ocean Sciences Bowl (other, hs, 2018)|city of hurricane center trivia|agree|removed
+117883|National Ocean Sciences Bowl (other, hs, 2018)|random percent statistic|agree|removed
+117892|National Ocean Sciences Bowl (other, hs, 2018)|bare geography strait|agree|removed
+117907|National Ocean Sciences Bowl (other, hs, 2018)|bare geography river|agree|removed
+117908|National Ocean Sciences Bowl (other, hs, 2018)|bare geography state coastline|agree|removed
+117911|National Ocean Sciences Bowl (other, hs, 2018)|trivial unit fact|disagree unit definition|kept (dispute decided by hand)
+117934|National Ocean Sciences Bowl (other, hs, 2018)|company trivia|agree|removed
+117939|National Ocean Sciences Bowl (other, hs, 2018)|bare geography Red Sea|agree|removed
+117940|National Ocean Sciences Bowl (other, hs, 2018)|what is surimi trivia|agree|removed
+117945|National Ocean Sciences Bowl (other, hs, 2018)|bare country fact|agree|removed
+117957|National Ocean Sciences Bowl (other, hs, 2018)|agency listing trivia|agree|removed
+117985|National Ocean Sciences Bowl (other, hs, 2018)|bare geography continents|agree|removed
+117987|National Ocean Sciences Bowl (other, hs, 2018)|bare geography nickname|agree|removed
+117989|National Ocean Sciences Bowl (other, hs, 2018)|bare geography strait|agree|removed
+117990|National Ocean Sciences Bowl (other, hs, 2018)|bare geography sea|agree|removed
+117789|National Ocean Sciences Bowl (other, hs, 2018)|when was first CTD year|agree|removed
+118068|CSUN Regional Practice Rounds (practice, hs, 1997)|random FORTRAN symbol trivia|agree|removed
+118683|scibowl.com Submissions (practice, hs, 2013)|history with little science|disagree polar science history|removed (dispute decided by hand)
+120741|scibowl.com Submissions (practice, hs, 2013)|random age trivia|agree|removed
+120825|scibowl.com Submissions (practice, hs, 2013)|date trivia|agree|removed
+120929|scibowl.com Submissions (practice, hs, 2013)|UN year trivia|agree|removed
+121060|scibowl.com Submissions (practice, hs, 2013)|first Indian astronaut trivia|agree|removed
+121067|scibowl.com Submissions (practice, hs, 2013)|moon name meaning trivia|agree|removed
+121073|scibowl.com Submissions (practice, hs, 2013)|random rover speed|agree|removed
+121405|scibowl.com Submissions (practice, hs, 2013)|bare country geography|agree|removed
+121509|scibowl.com Submissions (practice, hs, 2013)|bare Great Lakes list|agree|removed
+121939|scibowl.com Submissions (practice, hs, 2013)|flag planting politics trivia|agree|removed
+122115|scibowl.com Submissions (practice, hs, 2013)|local reservoir trivia|agree|removed
+122126|scibowl.com Submissions (practice, hs, 2013)|random space food trivia|agree|removed
+122127|scibowl.com Submissions (practice, hs, 2013)|word meaning trivia|agree|removed
+122138|scibowl.com Submissions (practice, hs, 2013)|mythology trivia|agree|removed
+122161|scibowl.com Submissions (practice, hs, 2013)|phobia word trivia|agree|removed
+122162|scibowl.com Submissions (practice, hs, 2013)|word meaning matching trivia|disagree botany and zoology subject matching, real science vocabulary|kept (dispute decided by hand)
+122208|scibowl.com Submissions (practice, hs, 2013)|legend history trivia|agree|removed
+122269|scibowl.com Submissions (practice, hs, 2013)|caffeine content trivia|agree|removed
+125232|Mira Loma Question Database (practice, hs, 2013)|Kelvin original name trivia|disagree history of science|kept (dispute decided by hand)
+125725|scibowl.com Submissions (practice, hs, 2013)|Greek alphabet letters trivia|agree|removed
+125824|scibowl.com Submissions (practice, hs, 2013)|what year trivia|agree|removed
+125853|scibowl.com Submissions (practice, hs, 2013)|space program year trivia|disagree space program fact, doubt|removed (dispute decided by hand)
+125860|scibowl.com Submissions (practice, hs, 2013)|Apollo astronaut names trivia|agree|removed
+125888|scibowl.com Submissions (practice, hs, 2013)|apricot origin trivia|agree|removed
+125937|scibowl.com Submissions (practice, hs, 2013)|what year eruption|agree|removed
+125946|scibowl.com Submissions (practice, hs, 2013)|location trivia|disagree astronomy facility, doubt|removed (dispute decided by hand)
+125950|scibowl.com Submissions (practice, hs, 2013)|random quarter trivia|agree|removed
+125968|scibowl.com Submissions (practice, hs, 2013)|what year trivia|agree|removed
+126030|scibowl.com Submissions (practice, hs, 2013)|bare geography fact|agree|removed
+126104|scibowl.com Submissions (practice, hs, 2013)|Exxon Valdez year|agree|removed
+126111|scibowl.com Submissions (practice, hs, 2013)|Titanic history trivia|agree|removed
+126118|scibowl.com Submissions (practice, hs, 2013)|bare history trivia|agree|removed
+126135|scibowl.com Submissions (practice, hs, 2013)|bare country fact|agree|removed
+126139|scibowl.com Submissions (practice, hs, 2013)|exploration history without science|agree|removed
+126144|scibowl.com Submissions (practice, hs, 2013)|what year question|agree|removed
+126145|scibowl.com Submissions (practice, hs, 2013)|random fact|agree|removed
+126162|scibowl.com Submissions (practice, hs, 2013)|what year question|agree|removed
+126164|scibowl.com Submissions (practice, hs, 2013)|what year question|agree|removed
+126171|scibowl.com Submissions (practice, hs, 2013)|random policy trivia|agree|removed
+126172|scibowl.com Submissions (practice, hs, 2013)|random trivia|agree|removed
+126173|scibowl.com Submissions (practice, hs, 2013)|history without science|agree|removed
+126175|scibowl.com Submissions (practice, hs, 2013)|what year question|agree|removed
+126445|scibowl.com Submissions (practice, hs, 2013)|what year question|agree|removed
+126176|scibowl.com Submissions (practice, hs, 2013)|random legal trivia|agree|removed
+126210|scibowl.com Submissions (practice, hs, 2013)|history without science|agree|removed
+126214|scibowl.com Submissions (practice, hs, 2013)|history trivia|agree|removed
+126224|scibowl.com Submissions (practice, hs, 2013)|bare geography fact|agree|removed
+126231|scibowl.com Submissions (practice, hs, 2013)|history without science|agree|removed
+126232|scibowl.com Submissions (practice, hs, 2013)|food trivia|agree|removed
+126236|scibowl.com Submissions (practice, hs, 2013)|naming trivia|agree|removed
+126239|scibowl.com Submissions (practice, hs, 2013)|random fact|agree|removed
+126244|scibowl.com Submissions (practice, hs, 2013)|literature trivia|agree|removed
+126250|scibowl.com Submissions (practice, hs, 2013)|random fact|agree|removed
+126251|scibowl.com Submissions (practice, hs, 2013)|random fact|agree|removed
+126253|scibowl.com Submissions (practice, hs, 2013)|bare geography fact|agree|removed
+126290|scibowl.com Submissions (practice, hs, 2013)|random legal trivia|agree|removed
+126300|scibowl.com Submissions (practice, hs, 2013)|program name trivia|agree|removed
+126301|scibowl.com Submissions (practice, hs, 2013)|what year question|agree|removed
+126306|scibowl.com Submissions (practice, hs, 2013)|history trivia|disagree history of oceanography|kept (dispute decided by hand)
+126182|scibowl.com Submissions (practice, hs, 2013)|history trivia|disagree history of oceanography|kept (dispute decided by hand)
+126320|scibowl.com Submissions (practice, hs, 2013)|history without science|agree|removed
+126321|scibowl.com Submissions (practice, hs, 2013)|history without science|agree|removed
+126326|scibowl.com Submissions (practice, hs, 2013)|history without science|agree|removed
+126339|scibowl.com Submissions (practice, hs, 2013)|history without science|disagree history of medicine and nutrition science|kept (dispute decided by hand)
+126341|scibowl.com Submissions (practice, hs, 2013)|what year question|agree|removed
+126342|scibowl.com Submissions (practice, hs, 2013)|bare geography fact|agree|removed
+126348|scibowl.com Submissions (practice, hs, 2013)|bare history trivia|agree|removed
+126382|scibowl.com Submissions (practice, hs, 2013)|aviation history trivia|agree|removed
+126385|scibowl.com Submissions (practice, hs, 2013)|random statistic|agree|removed
+126400|scibowl.com Submissions (practice, hs, 2013)|history trivia|disagree history of ocean science, doubt|removed (dispute decided by hand)
+126401|scibowl.com Submissions (practice, hs, 2013)|what year question|agree|removed
+126402|scibowl.com Submissions (practice, hs, 2013)|naming trivia|disagree history of science naming|kept (dispute decided by hand)
+126529|scibowl.com Submissions (practice, hs, 2013)|naming trivia|disagree history of science naming|kept (dispute decided by hand)
+126404|scibowl.com Submissions (practice, hs, 2013)|acronym only|agree|removed
+126510|scibowl.com Submissions (practice, hs, 2013)|acronym only|agree|removed
+126436|scibowl.com Submissions (practice, hs, 2013)|random fact|agree|removed
+126441|scibowl.com Submissions (practice, hs, 2013)|bare acronym|agree|removed
+126442|scibowl.com Submissions (practice, hs, 2013)|bare acronym|agree|removed
+126447|scibowl.com Submissions (practice, hs, 2013)|quote trivia|agree|removed
+126448|scibowl.com Submissions (practice, hs, 2013)|random fact|agree|removed
+126452|scibowl.com Submissions (practice, hs, 2013)|what year question|agree|removed
+126458|scibowl.com Submissions (practice, hs, 2013)|what year question|agree|removed
+126459|scibowl.com Submissions (practice, hs, 2013)|history trivia|agree|removed
+126465|scibowl.com Submissions (practice, hs, 2013)|random fact|agree|removed
+126481|scibowl.com Submissions (practice, hs, 2013)|random statistic|agree|removed
+126491|scibowl.com Submissions (practice, hs, 2013)|what year question|agree|removed
+126493|scibowl.com Submissions (practice, hs, 2013)|etymology trivia|agree|removed
+126524|scibowl.com Submissions (practice, hs, 2013)|history trivia|disagree history of ocean science|kept (dispute decided by hand)
+126526|scibowl.com Submissions (practice, hs, 2013)|what year question|agree|removed
+126534|scibowl.com Submissions (practice, hs, 2013)|random fact|agree|removed
+126536|scibowl.com Submissions (practice, hs, 2013)|history without science|agree|removed
+126537|scibowl.com Submissions (practice, hs, 2013)|history trivia|disagree history of technology invention|removed (dispute decided by hand)
+126547|scibowl.com Submissions (practice, hs, 2013)|random fact|agree|removed
+126548|scibowl.com Submissions (practice, hs, 2013)|history without science|agree|removed
+126168|scibowl.com Submissions (practice, hs, 2013)|bare abbreviation|agree|removed
+126473|scibowl.com Submissions (practice, hs, 2013)|random fact|agree|removed
+126208|scibowl.com Submissions (practice, hs, 2013)|random fact|agree|removed
+126093|scibowl.com Submissions (practice, hs, 2013)|random fact|agree|removed
+126227|scibowl.com Submissions (practice, hs, 2013)|random fact|agree|removed
+126228|scibowl.com Submissions (practice, hs, 2013)|random fact|agree|removed

@@ -450,3 +450,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Night mode: the navbar's Database menu has a visible border.
 - Multiplayer: going offline in the lobby shows the "Disconnected from server" dialog, which closes when the connection is back; the offline line no longer adds "(Play works offline)".
 - Home, Tips and About say in a line that, after one visit, Play, the Database and your starred questions work offline.
+- Energy: 380 questions of trivia without science are no longer played ("in what year" questions about incidental events, random facts like a nickel's weight, and history like who first rounded Africa), mostly from practice sets; they still show in the Set List. Energy now has 3,885 questions.
