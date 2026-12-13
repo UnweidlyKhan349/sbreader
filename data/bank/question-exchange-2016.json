@@ -62,7 +62,7 @@
 {"rl":"Aug 11 · Centennial","r":null,"u":"https://scibowldb.com/tossup/4593","q":[
 {"i":95051,"s":"phys","f":"MC","qt":"tossup","n":11,"q":"Which of the following is closest to the theoretical maximum efficiency of a wind turbine?","c":{"W":"40%","X":"50%","Y":"60%","Z":"70%"},"a":{"t":"60%","l":"Y"}}]},
 {"rl":"Aug 11 · Centennial","r":null,"u":"https://scibowldb.com/bonus/4593","q":[
-{"i":95052,"s":"phys","f":"SA","qt":"bonus","n":12,"q":"Name all of the following which are advantages of HVDC transmission systems over HVAC systems: I) They are easily converted between voltages. II) Less conductor material is required for the same distance and capacity. III) They can join unsynchronized AC power grids. IV) They have less loss than AC transmissions.","a":{"t":"II, III, and IV","ac":["all but I"]}}]},
+{"i":95052,"s":"energy","f":"SA","qt":"bonus","n":12,"q":"Name all of the following which are advantages of HVDC transmission systems over HVAC systems: I) They are easily converted between voltages. II) Less conductor material is required for the same distance and capacity. III) They can join unsynchronized AC power grids. IV) They have less loss than AC transmissions.","a":{"t":"II, III, and IV","ac":["all but I"]}}]},
 {"rl":"Aug 11 · Clements","r":null,"u":"https://scibowldb.com/tossup/4594","q":[
 {"i":96110,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"Identify by name or number all of the following three compounds that are common reducing agents 1) Lithium Aluminum Hydride 2) Ozone 3) Sodium Borohydride","a":{"t":"1 and 3"}}]},
 {"rl":"Aug 11 · Clements","r":null,"u":"https://scibowldb.com/bonus/4594","q":[
@@ -92,7 +92,7 @@
 {"rl":"Aug 11 · Granada Hills","r":null,"u":"https://scibowldb.com/tossup/4601","q":[
 {"i":95065,"s":"phys","f":"SA","qt":"tossup","n":3,"q":"Who won a Nobel Prize in 1938 in physics and is known for building the first nuclear reactor at the University of Chicago?","a":{"t":"ENRICO FERMI","ac":["FERMI"]}}]},
 {"rl":"Aug 11 · Granada Hills","r":null,"u":"https://scibowldb.com/bonus/4601","q":[
-{"i":96111,"s":"phys","f":"MC","qt":"bonus","n":4,"q":"Which of the following is NOT a type of nuclear reactor?","c":{"W":"Pressurized Water Reactor","X":"Boiling Water Reactor","Y":"Charged Ion Reactor","Z":"Breeder Reactor"},"a":{"t":"Charged Ion Reactor","l":"Y"}}]},
+{"i":96111,"s":"energy","f":"MC","qt":"bonus","n":4,"q":"Which of the following is NOT a type of nuclear reactor?","c":{"W":"Pressurized Water Reactor","X":"Boiling Water Reactor","Y":"Charged Ion Reactor","Z":"Breeder Reactor"},"a":{"t":"Charged Ion Reactor","l":"Y"}}]},
 {"rl":"Aug 11 · Granada Hills","r":null,"u":"https://scibowldb.com/tossup/4602","q":[
 {"i":95066,"s":"ess","f":"MC","qt":"tossup","n":5,"q":"How are shield volcanoes formed?","c":{"W":"Transform boundaries","X":"Subduction","Y":"Effusive eruptions","Z":"Collapsed stratovolcanoes"},"a":{"t":"Effusive eruptions","l":"Y"}}]},
 {"rl":"Aug 11 · Granada Hills","r":null,"u":"https://scibowldb.com/bonus/4602","q":[
@@ -294,7 +294,7 @@
 {"rl":"Aug 25 · Blair","r":null,"u":"https://scibowldb.com/bonus/4658","q":[
 {"i":95158,"s":"math","f":"SA","qt":"bonus","n":10,"q":"What is the maximum value of x^(1/x)?","a":{"t":"e^(1/e)","ac":["1.44"]}}]},
 {"rl":"Aug 25 · Blair","r":null,"u":"https://scibowldb.com/tossup/4659","q":[
-{"i":95159,"s":"bio","f":"SA","qt":"tossup","n":11,"q":"The DOE is creating new wind turbine blades whose shape are based on what plant?","a":{"t":"PALM TREES","ac":["PALM"]}}]},
+{"i":95159,"s":"energy","f":"SA","qt":"tossup","n":11,"q":"The DOE is creating new wind turbine blades whose shape are based on what plant?","a":{"t":"PALM TREES","ac":["PALM"]}}]},
 {"rl":"Aug 25 · Blair","r":null,"u":"https://scibowldb.com/bonus/4659","q":[
 {"i":95160,"s":"phys","f":"MC","qt":"bonus","n":12,"q":"What is the approximate maximum theoretical efficiency of a wind turbine?","c":{"W":"20%","X":"40%","Y":"60%","Z":"80%"},"a":{"t":"60%","l":"Y"}}]},
 {"rl":"Aug 25 · Clements","r":null,"u":"https://scibowldb.com/tossup/4660","q":[
@@ -318,7 +318,7 @@
 {"rl":"Aug 25 · Clements","r":null,"u":"https://scibowldb.com/bonus/4664","q":[
 {"i":95170,"s":"ess","f":"MC","qt":"bonus","n":10,"q":"Which of the following is related to a glacier?","c":{"W":"Caldera","X":"Ogive","Y":"Mountain","Z":"Rift Valley"},"a":{"t":"Ogive","l":"X"}}]},
 {"rl":"Aug 25 · Clements","r":null,"u":"https://scibowldb.com/tossup/4665","q":[
-{"i":95171,"s":"ess","f":"SA","qt":"tossup","n":11,"q":"What is the common term for the process which pumps water and other materials into the ground to release oil?","a":{"t":"FRACKING","ac":["HYDRAULIC FRACTURING"]}}]},
+{"i":95171,"s":"energy","f":"SA","qt":"tossup","n":11,"q":"What is the common term for the process which pumps water and other materials into the ground to release oil?","a":{"t":"FRACKING","ac":["HYDRAULIC FRACTURING"]}}]},
 {"rl":"Aug 25 · Clements","r":null,"u":"https://scibowldb.com/bonus/4665","q":[
 {"i":95172,"s":"phys","f":"SA","qt":"bonus","n":12,"q":"What is the common name for a lag in current generated by magnetism, which can be associated with power losses?","a":{"t":"Hysteresis","ac":["magnetic hysteresis"]}}]},
 {"rl":"Aug 25 · Granada Hills","r":null,"u":"https://scibowldb.com/tossup/4666","q":[
@@ -382,7 +382,7 @@
 {"rl":"Aug 25 · Oxford","r":null,"u":"https://scibowldb.com/bonus/4682","q":[
 {"i":95200,"s":"math","f":"SA","qt":"bonus","n":10,"q":"Find the maxima and minima of the quadratic equation 2x^2 + 4 = y","a":{"t":"MINIMUM 4, NO MAXIMUM","ac":["MINIMA = 4, MAXIMA DOES NOT EXIST"]}}]},
 {"rl":"Aug 25 · Oxford","r":null,"u":"https://scibowldb.com/tossup/4683","q":[
-{"i":95201,"s":"ess","f":"SA","qt":"tossup","n":11,"q":"Type of mining process in which a coal seam is relatively close to the surface. The coal seam removed is usually within 200 feet of the surface. What is it called?","a":{"t":"SURFACE MINING","ac":["STRIP MINING","OPEN-PIT MINING","surface mine","strip mine"]}}]},
+{"i":95201,"s":"energy","f":"SA","qt":"tossup","n":11,"q":"Type of mining process in which a coal seam is relatively close to the surface. The coal seam removed is usually within 200 feet of the surface. What is it called?","a":{"t":"SURFACE MINING","ac":["STRIP MINING","OPEN-PIT MINING","surface mine","strip mine"]}}]},
 {"rl":"Aug 25 · Oxford","r":null,"u":"https://scibowldb.com/bonus/4683","q":[
 {"i":95202,"s":"energy","f":"SA","qt":"bonus","n":12,"q":"In the United States, which state is the largest consumer of natural gas?","a":{"t":"Texas"}}]},
 {"rl":"Aug 25 · Palo Alto","r":null,"u":"https://scibowldb.com/tossup/4684","q":[
@@ -518,7 +518,7 @@
 {"rl":"Jul 14 · Blair","r":null,"u":"https://scibowldb.com/bonus/4721","q":[
 {"i":95261,"s":"ess","f":"MC","qt":"bonus","n":7,"q":"Where in the US would you most likely find grabens?","c":{"W":"The East Coast","X":"The Southwest","Y":"The Hawaiian Islands","Z":"The Great Lakes"},"a":{"t":"The Southwest","l":"X"}}]},
 {"rl":"Jul 14 · Blair","r":null,"u":"https://scibowldb.com/tossup/4722","q":[
-{"i":95262,"s":"phys","f":"SA","qt":"tossup","n":8,"q":"What type of hydroelectric plant does not require a dam to create energy because it uses the natural current of the river to create power.","a":{"t":"DIVERSION FACILITY","ac":["RUN-OF-RIVER","RUN-OF-THE-RIVER"]}}]},
+{"i":95262,"s":"energy","f":"SA","qt":"tossup","n":8,"q":"What type of hydroelectric plant does not require a dam to create energy because it uses the natural current of the river to create power.","a":{"t":"DIVERSION FACILITY","ac":["RUN-OF-RIVER","RUN-OF-THE-RIVER"]}}]},
 {"rl":"Jul 14 · Blair","r":null,"u":"https://scibowldb.com/bonus/4722","q":[
 {"i":95263,"s":"phys","f":"SA","qt":"bonus","n":9,"q":"What effect allows for the cooling of some materials through the use of a changing magnetic field?","a":{"t":"MAGNETOCALORIC EFFECT"}}]},
 {"rl":"Jul 14 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4723","q":[
@@ -632,7 +632,7 @@
 {"rl":"Jul 28 · WWP South","r":null,"u":"https://scibowldb.com/bonus/4754","q":[
 {"i":95314,"s":"phys","f":"SA","qt":"bonus","n":6,"q":"What are the two field components of an electromagnetic wave?","a":{"t":"ELECTRIC FIELD AND MAGNETIC FIELD"}}]},
 {"rl":"Jul 28 · WWP South","r":null,"u":"https://scibowldb.com/tossup/4755","q":[
-{"i":95315,"s":"phys","f":"SA","qt":"tossup","n":7,"q":"What is the name for the quantitative measure of wind energy available at any location calculated by the annual power available per square meter of area swept by turbine?","a":{"t":"Wind Power Density","ac":["wpd"]}}]},
+{"i":95315,"s":"energy","f":"SA","qt":"tossup","n":7,"q":"What is the name for the quantitative measure of wind energy available at any location calculated by the annual power available per square meter of area swept by turbine?","a":{"t":"Wind Power Density","ac":["wpd"]}}]},
 {"rl":"Jul 28 · WWP South","r":null,"u":"https://scibowldb.com/tossup/4756","q":[
 {"i":95316,"s":"phys","f":"MC","qt":"tossup","n":8,"q":"The human ear responds to frequencies in the range of 20 Hz to","c":{"W":"2,000 Hz","X":"20,000 Hz","Y":"200,000 Hz","Z":"2,000,000 Hz"},"a":{"t":"20,000 Hz","l":"X"}}]},
 {"rl":"Jul 28 · WWP South","r":null,"u":"https://scibowldb.com/bonus/4756","q":[
@@ -822,7 +822,7 @@
 {"rl":"Sep 1 · Centennial","r":null,"u":"https://scibowldb.com/bonus/4807","q":[
 {"i":95403,"s":"ess","f":"SA","qt":"bonus","n":9,"q":"What term describes the striations, found on the faces of a fault, caused by the movement of the fault?","a":{"t":"Slickensides"}}]},
 {"rl":"Sep 1 · Centennial","r":null,"u":"https://scibowldb.com/bonus/4808","q":[
-{"i":95404,"s":"phys","f":"MC","qt":"bonus","n":10,"q":"Which of the following appliances would be most likely to use a time-delay fuse?","c":{"W":"A fan","X":"An LED lamp","Y":"An incandescent lamp","Z":"A phone charger"},"a":{"t":"A fan","l":"W"}}]},
+{"i":95404,"s":"energy","f":"MC","qt":"bonus","n":10,"q":"Which of the following appliances would be most likely to use a time-delay fuse?","c":{"W":"A fan","X":"An LED lamp","Y":"An incandescent lamp","Z":"A phone charger"},"a":{"t":"A fan","l":"W"}}]},
 {"rl":"Sep 1 · Granada Hills","r":null,"u":"https://scibowldb.com/tossup/4809","q":[
 {"i":95405,"s":"chem","f":"MC","qt":"tossup","n":1,"q":"Vitamin B12, an essential nutrient for humans, contains which of the following elements?","c":{"W":"Cobalt","X":"Chromium","Y":"Copper","Z":"Zinc"},"a":{"t":"Cobalt","l":"W"}}]},
 {"rl":"Sep 1 · Granada Hills","r":null,"u":"https://scibowldb.com/bonus/4809","q":[
@@ -856,7 +856,7 @@
 {"rl":"Sep 1 · Mark Keppel","r":null,"u":"https://scibowldb.com/bonus/4817","q":[
 {"i":95420,"s":"math","f":"SA","qt":"bonus","n":6,"q":"Carla multiplies the IQR by 1.5, and then subtracts it from first quartile and adds it to the third quartile. What is Carla trying to find?","a":{"t":"OUTLIERS","ac":["OUTLIER","OUTLIER FENCES","BOUNDS FOR OUTLIERS"]}}]},
 {"rl":"Sep 1 · Mark Keppel","r":null,"u":"https://scibowldb.com/tossup/4818","q":[
-{"i":96145,"s":"ess","f":"MC","qt":"tossup","n":7,"q":"Which of the following sources of energy is not derived from the sun?","c":{"W":"Wind turbines","X":"Coal","Y":"Natural gas","Z":"Nuclear"},"a":{"t":"Nuclear","l":"Z"}}]},
+{"i":96145,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"Which of the following sources of energy is not derived from the sun?","c":{"W":"Wind turbines","X":"Coal","Y":"Natural gas","Z":"Nuclear"},"a":{"t":"Nuclear","l":"Z"}}]},
 {"rl":"Sep 1 · Mark Keppel","r":null,"u":"https://scibowldb.com/tossup/4819","q":[
 {"i":95421,"s":"ess","f":"SA","qt":"tossup","n":8,"q":"What NASA spacecraft entered orbit around Jupiter in 2016?","a":{"t":"JUNO","ac":["juno probe"]}}]},
 {"rl":"Sep 1 · Mark Keppel","r":null,"u":"https://scibowldb.com/tossup/4820","q":[
@@ -1034,7 +1034,7 @@
 {"rl":"Sep 22 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4871","q":[
 {"i":95496,"s":"energy","f":"MC","qt":"tossup","n":5,"q":"The acronym EAST, given to a magnetic fusion energy reactor located in China, stands for what?","c":{"W":"Energy Acquiring Subatomic Torus","X":"East Asian Superconducting Torus","Y":"Electron Accelerating Supersonic Titan","Z":"Experimental Advanced Superconducting Tokamak"},"a":{"t":"Experimental Advanced Superconducting Tokamak","l":"Z"}}]},
 {"rl":"Sep 22 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4871","q":[
-{"i":95497,"s":"phys","f":"SA","qt":"bonus","n":6,"q":"What is the name of the world’s largest tokamak that is currently under construction in France?","a":{"t":"International Thermonuclear Experimental Reactor","ac":["ITER"]}}]},
+{"i":95497,"s":"energy","f":"SA","qt":"bonus","n":6,"q":"What is the name of the world’s largest tokamak that is currently under construction in France?","a":{"t":"International Thermonuclear Experimental Reactor","ac":["ITER"]}}]},
 {"rl":"Sep 22 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4872","q":[
 {"i":95498,"s":"math","f":"SA","qt":"tossup","n":7,"q":"What is the derivative with respect to x of x^4 + 12x^2 + xy + z?","a":{"t":"4x^3 + 24x + y"}}]},
 {"rl":"Sep 22 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4872","q":[
@@ -1056,7 +1056,7 @@
 {"rl":"Sep 8 · Albany","r":null,"u":"https://scibowldb.com/bonus/4877","q":[
 {"i":95507,"s":"math","f":"MC","qt":"bonus","n":6,"q":"Which coordinate point satisfies the system of equations y=2x+7 and y=4x-3?","c":{"W":"(7,13)","X":"(11,29)","Y":"(-2,-11)","Z":"(5,17)"},"a":{"t":"(5,17)","l":"Z"}}]},
 {"rl":"Sep 8 · Albany","r":null,"u":"https://scibowldb.com/tossup/4878","q":[
-{"i":96161,"s":"phys","f":"MC","qt":"tossup","n":7,"q":"Which of the following is not a potential benefit of tidal power?","c":{"W":"Reliability","X":"Many possible profitable locations","Y":"Sustainability","Z":"Power"},"a":{"t":"Many possible profitable locations","l":"X"}}]},
+{"i":96161,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"Which of the following is not a potential benefit of tidal power?","c":{"W":"Reliability","X":"Many possible profitable locations","Y":"Sustainability","Z":"Power"},"a":{"t":"Many possible profitable locations","l":"X"}}]},
 {"rl":"Sep 8 · Albany","r":null,"u":"https://scibowldb.com/bonus/4878","q":[
 {"i":95508,"s":"energy","f":"MC","qt":"bonus","n":8,"q":"What is the largest tidal power plant in the world?","c":{"W":"Three Gorges Dam","X":"Itaipu Dam","Y":"Rance Tidal Power Station","Z":"Sihwa Lake Tidal Power Station"},"a":{"t":"Sihwa Lake Tidal Power Station","l":"Z"}}]},
 {"rl":"Sep 8 · Albany","r":null,"u":"https://scibowldb.com/tossup/4879","q":[
@@ -1094,7 +1094,7 @@
 {"rl":"Sep 8 · Palo Alto","r":null,"u":"https://scibowldb.com/bonus/4887","q":[
 {"i":95522,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"Besides calcium-rich plagioclase feldspar, what is a dominant mineral that helps compose mafic igneous rocks?","a":{"t":"PYROXENE","ac":["OLIVINE"]}}]},
 {"rl":"Sep 8 · Palo Alto","r":null,"u":"https://scibowldb.com/tossup/4888","q":[
-{"i":95523,"s":"phys","f":"MC","qt":"tossup","n":5,"q":"Which of the following geothermal plants can harvest energy from reservoirs at temperatures as low as 57°C?","c":{"W":"Dry steam power plants","X":"Flash steam power plants","Y":"Binary cycle power plant","Z":"Conduit power plants"},"a":{"t":"Binary cycle power plant","l":"Y"}}]},
+{"i":95523,"s":"energy","f":"MC","qt":"tossup","n":5,"q":"Which of the following geothermal plants can harvest energy from reservoirs at temperatures as low as 57°C?","c":{"W":"Dry steam power plants","X":"Flash steam power plants","Y":"Binary cycle power plant","Z":"Conduit power plants"},"a":{"t":"Binary cycle power plant","l":"Y"}}]},
 {"rl":"Sep 8 · Palo Alto","r":null,"u":"https://scibowldb.com/bonus/4888","q":[
 {"i":95524,"s":"phys","f":"MC","qt":"bonus","n":6,"q":"What is the half-life of the most common isotope of uranium found in nature, also used in nuclear power plants?","c":{"W":"8.2 billion years","X":"4.5 billion years","Y":"6.7 billion years","Z":"3.9 billion years"},"a":{"t":"4.5 billion years","l":"X"}}]},
 {"rl":"Sep 8 · Palo Alto","r":null,"u":"https://scibowldb.com/tossup/4889","q":[
@@ -1894,17 +1894,17 @@
 {"rl":"Stuy Energy","r":null,"u":"https://scibowldb.com/tossup/5116","q":[
 {"i":96243,"s":"energy","f":"MC","qt":"tossup","n":4,"q":"Which country generates the highest percentage of its energy from nuclear power?","c":{"W":"France","X":"China","Y":"Britain","Z":"Denmark"},"a":{"t":"France","l":"W"}}]},
 {"rl":"Stuy Energy","r":null,"u":"https://scibowldb.com/bonus/5116","q":[
-{"i":95864,"s":"chem","f":"SA","qt":"bonus","n":5,"q":"List the operating temperatures from lowest to highest of these types of fuel cells: 1) PEMFC, 2) PAFC, 3) MCFC, 4) SOFC","a":{"t":"1, 2, 3, 4","ac":["PEMFC, PAFC, MCFC, SOFC"],"rj":["4, 3, 2, 1"]}}]},
+{"i":95864,"s":"energy","f":"SA","qt":"bonus","n":5,"q":"List the operating temperatures from lowest to highest of these types of fuel cells: 1) PEMFC, 2) PAFC, 3) MCFC, 4) SOFC","a":{"t":"1, 2, 3, 4","ac":["PEMFC, PAFC, MCFC, SOFC"],"rj":["4, 3, 2, 1"]}}]},
 {"rl":"Stuy Energy","r":null,"u":"https://scibowldb.com/tossup/5117","q":[
 {"i":95865,"s":"chem","f":"MC","qt":"tossup","n":6,"q":"Which uranium oxide is most commonly used in light water reactors?","c":{"W":"uranium(IV) oxide","X":"uranium(V) oxide","Y":"uranium(VI) oxide","Z":"Yellowcake"},"a":{"t":"uranium(IV) oxide","l":"W"}}]},
 {"rl":"Stuy Energy","r":null,"u":"https://scibowldb.com/bonus/5117","q":[
 {"i":95866,"s":"phys","f":"MC","qt":"bonus","n":7,"q":"If a 1 kg mouse runs at 5 m/s, what is its approximate energy in electronvolts?","c":{"W":"4.8 × 10^-3","X":"2.9 × 10^15","Y":"7.8 × 10^19","Z":"4.4 × 10^22"},"a":{"t":"7.8 × 10^19","l":"Y"}}]},
 {"rl":"Stuy Energy","r":null,"u":"https://scibowldb.com/tossup/5119","q":[
-{"i":96246,"s":"ess","f":"MC","qt":"tossup","n":10,"q":"Using current technologies, which of the following sources of energy is nonrenewable?","c":{"W":"Geothermal","X":"Wind","Y":"Nuclear","Z":"Solar"},"a":{"t":"Nuclear","l":"Y"}}]},
+{"i":96246,"s":"energy","f":"MC","qt":"tossup","n":10,"q":"Using current technologies, which of the following sources of energy is nonrenewable?","c":{"W":"Geothermal","X":"Wind","Y":"Nuclear","Z":"Solar"},"a":{"t":"Nuclear","l":"Y"}}]},
 {"rl":"Stuy Energy","r":null,"u":"https://scibowldb.com/bonus/5119","q":[
-{"i":96247,"s":"ess","f":"MC","qt":"bonus","n":11,"q":"Which of the following is NOT a fossil fuel?","c":{"W":"Coal","X":"Petroleum","Y":"Natural gas","Z":"Uranium"},"a":{"t":"Uranium","l":"Z"}}]},
+{"i":96247,"s":"energy","f":"MC","qt":"bonus","n":11,"q":"Which of the following is NOT a fossil fuel?","c":{"W":"Coal","X":"Petroleum","Y":"Natural gas","Z":"Uranium"},"a":{"t":"Uranium","l":"Z"}}]},
 {"rl":"Stuy Energy","r":null,"u":"https://scibowldb.com/bonus/5120","q":[
-{"i":95867,"s":"phys","f":"SA","qt":"bonus","n":12,"q":"In a gasoline internal combustion engine, what is the name of the device that ignites the fuel?","a":{"t":"Spark plug"}}]},
+{"i":95867,"s":"energy","f":"SA","qt":"bonus","n":12,"q":"In a gasoline internal combustion engine, what is the name of the device that ignites the fuel?","a":{"t":"Spark plug"}}]},
 {"rl":"Stuy Energy","r":null,"u":"https://scibowldb.com/tossup/5121","q":[
 {"i":95868,"s":"energy","f":"SA","qt":"tossup","n":13,"q":"As of 2016, from what country did the US import the most coal?","a":{"t":"COLOMBIA"}}]},
 {"rl":"Stuy Energy","r":null,"u":"https://scibowldb.com/bonus/5121","q":[

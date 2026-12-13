@@ -561,3 +561,355 @@
 78905|other|chem|energy|fuel cell device operating voltage|disagree fuel cell voltage is electrochemistry taught in Atkins; not clearly better as energy|moved to energy (by hand: a fuel cell as a device is Energy (handoff rule))
 78862|other|chem|energy|fuel comparison, energy resources|agree|moved to energy
 78566|other|chem|energy|lab practice precision vs accuracy|agree|moved to energy
+# wave 4: chunks 46-60 (4,500 questions)
+78959|none|phys|energy|power plant steam cycle is energy technology|agree|moved to energy
+78974|none|phys|energy|HVDC power transmission is engineering and grid technology|agree|moved to energy
+78997|other|ess|energy|Secchi disk is a measuring instrument|agree|moved to energy
+79023|other|bio|energy|Pentagon biofuel policy and crop trivia|agree|moved to energy
+79056|none|ess|energy|hot springs as a geothermal energy resource|agree|moved to energy
+79057|none|phys|energy|solar panel performance factors are energy technology|agree|moved to energy
+79091|other|phys|energy|air conditioner EER is an engineering rating convention|agree|moved to energy
+79113|other|phys|energy|LED acronym is name trivia|agree|moved to energy
+79127|other|bio|energy|Brazil ethanol sugar source is energy resource trivia|agree|moved to energy
+79228|other|bio|energy|biomass as a renewable energy source|agree|moved to energy
+79229|other|phys|energy|ground source heat pump applications are energy technology|agree|moved to energy
+79244|other|chem|energy|E-85 fuel naming is energy fuel trivia|agree|moved to energy
+79245|other|chem|energy|fuel cell reactant gases as a device question|agree|moved to energy
+79267|other|chem|energy|syngas hydrogen for fuel cells is energy technology|agree|moved to energy
+79283|other|phys|energy|solar water heater collector efficiency is engineering|agree|moved to energy
+79322|other|phys|energy|BTU is a unit convention|agree|moved to energy
+79323|other|chem|energy|ethanol fuel blend percentages are fuel trivia|agree|moved to energy
+79380|other|bio|energy|corn ethanol production is energy resource trivia|agree|moved to energy
+79381|other|chem|energy|ethanol versus gasoline mileage is fuel trivia|agree|moved to energy
+79439|other|phys|energy|solar collector incident angle is engineering|agree|moved to energy
+79462|other|phys|energy|photovoltaic panel efficiency is energy technology|agree|moved to energy
+79463|other|phys|energy|pumped-storage hydropower plant is power plant technology|agree|moved to energy
+79521|none|phys|energy|which device a solar panel needs is technology|agree|moved to energy
+79541|other|phys|energy|who originated AC transmission is a name fact|agree|moved to energy
+79778|other|phys|energy|who favored AC is a name fact|agree|moved to energy
+79727|none|phys|energy|type of dam is engineering|agree|moved to energy
+79585|other|phys|energy|SEER of a heat pump is equipment trivia|agree|moved to energy
+79636|other|phys|energy|solar boilers and disinfectors are technology|agree|moved to energy
+79749|none|phys|energy|what solar dryers do is technology|agree|moved to energy
+79705|other|phys|energy|home appliance and three-phase power is applied technology|agree|moved to energy
+79787|other|phys|energy|geothermal power plant working fluid is energy resources|agree|moved to energy
+79980|other|ess|energy|environmental concerns of fracking is energy policy|agree|moved to energy
+79845|other|chem|energy|landfill gas as fuel is an energy resource|agree|moved to energy
+80043|other|chem|energy|fuel emissions comparison is energy resources|agree|moved to energy
+80033|other|phys|energy|water heater energy savings is applied energy efficiency|agree|moved to energy
+80008|other|phys|energy|battery safety device is technology|agree|moved to energy
+79897|other|ess|energy|longitude convention is geography|agree|moved to energy
+79956|other|ess|energy|prime meridian is a map convention|agree|moved to energy
+80010|other|phys|energy|which scientist did not study electricity is history of science|agree|moved to energy
+80060|other|ess|energy|solar irradiance terminology for solar power|agree|moved to energy
+80061|other|phys|energy|power plant machinery as technology|agree|moved to energy
+80086|other|ess|energy|why coal is a non-renewable energy resource|agree|moved to energy
+80100|other|phys|energy|computer hardware technology|agree|moved to energy
+80136|none|phys|energy|solar tracker technology|agree|moved to energy
+80076|other|phys|energy|acronym of an instrument|agree|moved to energy
+80195|other|chem|ess|star composition is astronomy|agree|moved to ess
+80205|other|chem|energy|battery technology|agree|moved to energy
+80206|other|phys|energy|phantom load is energy use and policy|agree|moved to energy
+80213|other|chem|energy|EV battery technology|agree|moved to energy
+80235|other|phys|energy|engine technology|agree|moved to energy
+80270|none|phys|energy|window rating convention in building engineering|agree|moved to energy
+80281|none|chem|energy|lab glassware practice|agree|moved to energy
+80287|none|phys|energy|lighting energy savings|agree|moved to energy
+80288|none|phys|energy|power electronics engineering|agree|moved to energy
+80323|other|phys|energy|power quality engineering|agree|moved to energy
+80324|other|phys|energy|ocean thermal energy conversion technology|agree|moved to energy
+80370|other|phys|energy|spacecraft technology|agree|moved to energy
+80439|other|ess|energy|natural gas resource|agree|moved to energy
+80487|other|chem|energy|fuel cell types as technology|agree|moved to energy
+80496|other|phys|energy|maximum power point tracking algorithm engineering|agree|moved to energy
+80498|other|chem|energy|lab equipment practice|agree|moved to energy
+80499|other|chem|energy|lab safety practice|agree|moved to energy
+80507|other|ess|energy|technology development|agree|moved to energy
+80508|other|phys|energy|medical equipment|agree|moved to energy
+80514|other|chem|energy|regenerative fuel cell system technology|agree|moved to energy
+80515|none|chem|energy|biofuel policy and technology|agree|moved to energy
+80539|other|chem|energy|lab safety practice|agree|moved to energy
+80554|other|phys|energy|who invented what trivia|agree|moved to energy
+80590|other|phys|energy|unit convention|agree|moved to energy
+80621|other|chem|energy|fuel comparison as energy resources|agree|moved to energy
+80626|none|bio|energy|biofuel feedstock trivia|agree|moved to energy
+80644|none|bio|energy|biofuel source from landfills is an energy resource|agree|moved to energy
+80685|other|ess|energy|wind farm siting is energy resources|agree|moved to energy
+80686|other|ess|energy|hydraulic fracturing fuel is energy resources|agree|moved to energy
+80738|other|ess|energy|tidal power as an energy source|agree|moved to energy
+80737|other|phys|energy|turbine as equipment in power generation|agree|moved to energy
+80701|other|phys|energy|transistor as a device is technology|agree|moved to energy
+80749|other|chem|energy|fuel cell advantages is energy technology|agree|moved to energy
+80757|other|chem|energy|fuel cell car gases is energy technology|agree|moved to energy
+80769|other|chem|energy|E10 gasoline blend is energy resources|agree|moved to energy
+80722|other|phys|energy|measurement as a convention is lab practice|agree|moved to energy
+80728|other|ess|energy|map projection is a convention|agree|moved to energy
+80842|none|ess|energy|geothermal energy resource by region|agree|moved to energy
+80860|none|ess|energy|natural gas as a resource, history trivia|agree|moved to energy
+80891|other|phys|energy|magnetron in microwave ovens is technology|agree|moved to energy
+80914|other|chem|energy|coal gasification is energy technology|agree|moved to energy
+80922|other|chem|energy|burette is lab equipment|agree|moved to energy
+80975|other|phys|energy|geothermal power plant operation|agree|moved to energy
+80989|other|phys|energy|breeder reactors are energy technology|agree|moved to energy
+81004|other|ess|energy|coal types by energy density are energy resources|agree|moved to energy
+81138|other|ess|energy|drilling oil is energy resources|agree|moved to energy
+81126|other|phys|energy|engine cycle in a gasoline engine is technology|agree|moved to energy
+81150|other|phys|energy|carburetor is a car part|agree|moved to energy
+81163|other|chem|energy|natural gas processing is energy resources|agree|moved to energy
+81164|other|chem|energy|natural gas odorant is energy resources|agree|moved to energy
+81074|other|ess|energy|non-renewable resources is energy resources|agree|moved to energy
+81174|other|phys|energy|MOX fuel in nuclear energy production|agree|moved to energy
+81145|other|math|energy|unit conversion convention|agree|moved to energy
+81226|other|chem|energy|propane usage for energy|agree|moved to energy
+81225|other|phys|energy|light bulb efficiency is technology|agree|moved to energy
+81212|other|chem|energy|CNG fuel emissions is energy technology|agree|moved to energy
+81234|other|chem|energy|fuel rating as a fuel property|agree|moved to energy
+81239|other|phys|energy|energy technology (OTEC)|agree|moved to energy
+81240|other|chem|energy|solar cooker device|agree|moved to energy
+81288|other|chem|energy|lab and fire safety practice|agree|moved to energy
+81289|other|phys|energy|metric prefix convention|agree|moved to energy
+81276|other|phys|energy|SI unit conventions|agree|moved to energy
+81292|other|phys|energy|power grid technology term|agree|moved to energy
+81300|other|ess|energy|map types as convention|agree|moved to energy
+81303|other|ess|energy|where power plants are located|agree|moved to energy
+81304|other|chem|energy|fuel history and technology|agree|moved to energy
+81310|other|phys|energy|solar resource measurement units|agree|moved to energy
+81311|other|chem|energy|lab equipment practice|agree|moved to energy
+81329|other|chem|energy|history of science trivia|agree|moved to energy
+81330|other|chem|energy|measurement convention in lab practice|agree|moved to energy
+81463|other|chem|energy|measurement convention in lab practice|agree|moved to energy
+81342|other|chem|energy|fire safety classification|agree|moved to energy
+81376|none|ess|energy|energy resource question|agree|moved to energy
+81387|none|phys|energy|temperature scale conversion convention|agree|moved to energy
+81665|other|phys|energy|temperature scale conversion convention|agree|moved to energy
+81405|none|ess|energy|weather alert convention|agree|moved to energy
+81440|other|chem|energy|vehicle type technology|agree|moved to energy
+81451|other|phys|energy|safety device technology|agree|moved to energy
+81507|other|phys|energy|technology of light bulb filament|agree|moved to energy
+81518|other|chem|energy|lab safety practice|agree|moved to energy
+81567|other|chem|energy|lab safety practice|agree|moved to energy
+81695|other|chem|energy|lab safety first aid|agree|moved to energy
+81701|other|bio|energy|dissection lab practice|agree|moved to energy
+81534|other|bio|energy|dissection tool lab practice|agree|moved to energy
+81582|other|chem|energy|lab equipment practice|agree|moved to energy
+81564|other|chem|energy|fuel policy and technology|agree|moved to energy
+81565|other|bio|energy|bioenergy resources|agree|moved to energy
+81629|other|bio|energy|biofuel resource trivia|agree|moved to energy
+81531|other|phys|energy|radio technology terms|agree|moved to energy
+81664|other|phys|energy|instrument as such|agree|moved to energy
+81730|other|phys|energy|energy technology|agree|moved to energy
+81782|none|phys|energy|power plant technology|agree|moved to energy
+81783|none|ess|energy|coal resource|agree|moved to energy
+81790|none|phys|energy|engine technology|agree|moved to energy
+81791|none|phys|energy|window technology|agree|moved to energy
+81805|none|ess|energy|natural gas resource geography|agree|moved to energy
+81824|none|chem|energy|safety label convention|agree|moved to energy
+81444|other|phys|energy|SI unit definition convention|agree|moved to energy
+81599|other|phys|energy|SI unit conventions|agree|moved to energy
+81523|other|phys|energy|metric prefix convention|agree|moved to energy
+81797|none|phys|energy|SI unit conventions|agree|moved to energy
+81753|other|chem|energy|fuel technology|agree|moved to energy
+81841|none|phys|energy|nuclear fuel recycling percentage is energy policy and resources|agree|moved to energy
+81852|none|phys|energy|centrifuge as enrichment device is technology|agree|moved to energy
+81889|other|phys|energy|transmission line voltages are engineering fact|agree|moved to energy
+81918|other|bio|energy|who popularized antiseptics is a name fact|agree|moved to energy
+81919|other|bio|energy|lab safety practice for soil samples|agree|moved to energy
+81947|other|phys|energy|micro-hydropower system efficiency is technology|agree|moved to energy
+81981|other|bio|energy|an instrument and what it measures|agree|moved to energy
+82010|other|bio|energy|lab technique with an inoculation loop|agree|moved to energy
+82011|none|bio|energy|lab equipment for cell culture|agree|moved to energy
+82021|other|bio|energy|chronology of discoveries is history of science|agree|moved to energy
+82022|other|chem|energy|clean coal technology is energy technology|agree|moved to energy
+82034|other|bio|energy|first aid practice|agree|moved to energy
+82044|other|phys|energy|accelerator facility trivia|agree|moved to energy
+82064|other|phys|energy|definition of the meter is a measurement convention|agree|moved to energy
+82096|other|chem|energy|which battery a vehicle uses is technology|agree|moved to energy
+82116|other|phys|energy|DOE lab uranium extraction for reactors is energy resources|agree|moved to energy
+82125|other|phys|energy|steam turbine efficiency is power plant technology|agree|moved to energy
+82173|none|phys|energy|which units are metric base units is a convention|agree|moved to energy
+82200|other|ess|energy|where coal mines are is geography of resources|agree|moved to energy
+82216|other|chem|energy|petroleum products is energy resources|agree|moved to energy
+82240|other|phys|energy|which accelerator found the Higgs is facility trivia|agree|moved to energy
+82245|other|bio|energy|biofuel feedstock crops is energy resources|agree|moved to energy
+82266|other|chem|energy|mercury emissions by fuel is energy and environment policy|agree|moved to energy
+82279|other|phys|energy|units commonly used for energy is a convention|agree|moved to energy
+82289|other|phys|energy|therm is a unit convention|agree|moved to energy
+82341|other|ess|energy|geothermal potential by US region is energy resources|agree|moved to energy
+82369|none|bio|energy|ethanol production crop is energy resources|agree|moved to energy
+82377|none|phys|energy|where a charge-coupled device is used is technology|agree|moved to energy
+82384|none|phys|energy|supercapacitor research lead-in; technology|agree|moved to energy
+82415|none|ess|energy|carbon sequestration term is energy and climate policy|agree|moved to energy
+82423|none|math|energy|plain metric unit conversion, a measurement convention|agree|moved to energy
+82489|none|math|energy|plain customary unit conversion, a measurement convention|agree|moved to energy
+82427|none|ess|energy|legal convention about territorial waters|agree|moved to energy
+82464|other|phys|energy|reactor operation as technology|agree|moved to energy
+82505|none|phys|energy|types of heat pump device, technology|agree|moved to energy
+82506|none|chem|energy|name of a device, fuel cell technology|agree|moved to energy
+82521|other|ess|energy|renewable versus nonrenewable energy resources|agree|moved to energy
+82602|other|phys|energy|solar panel siting for a power utility, energy policy and technology|agree|moved to energy
+82613|other|ess|energy|coal grades as an energy resource|agree|moved to energy
+82705|other|phys|energy|dehumidifier efficiency, engineering of a device|agree|moved to energy
+82753|other|phys|energy|spacecraft power device, technology|agree|moved to energy
+82884|other|ess|energy|fossil fuels from fracking, energy resources|agree|moved to energy
+82986|other|ess|energy|energy resource harvesting|agree|moved to energy
+82903|other|phys|energy|name of a lab user facility|agree|moved to energy
+83033|other|phys|energy|name of a lab user facility|agree|moved to energy
+83085|other|phys|energy|name of an accelerator facility|agree|moved to energy
+83023|other|phys|energy|reactor coolant, nuclear plant technology|agree|moved to energy
+82952|other|chem|energy|desalination as water technology|agree|moved to energy
+82930|other|ess|bio|tree line is ecology|agree|moved to bio
+83345|other|phys|energy|who invented the barometer: inventor-and-invention trivia|agree|moved to energy
+83534|other|phys|energy|wind turbine siting and design: energy technology|agree|moved to energy
+83542|other|chem|energy|choice of lab glassware: lab practice|agree|moved to energy
+83671|other|chem|energy|filter paper and funnel: lab practice|agree|moved to energy
+83720|other|chem|energy|pounds to grams conversion: unit convention|agree|moved to energy
+83237|other|phys|energy|Celsius to Fahrenheit conversion: unit convention|agree|moved to energy
+83892|other|phys|energy|general lab practice about scientific models, not one science|agree|moved to energy
+83997|other|chem|energy|lab practice: which glassware measures volume|agree|moved to energy
+84413|other|chem|energy|lab practice: which glassware is most accurate|agree|moved to energy
+84067|other|phys|energy|solar power plant technology: purpose of molten salt fluid|agree|moved to energy
+84132|other|chem|energy|unit convention: which quantity is dimensionless|agree|moved to energy
+83974|other|chem|energy|technology: battery type used in electric vehicles|agree|moved to energy
+83884|other|bio|energy|energy resource: which biofuel is made from corn and sugar cane|agree|moved to energy
+84015|other|chem|energy|energy resource: what biodiesel is made from|agree|moved to energy
+84377|other|bio|energy|history and trivia of a crop brought to Europe|agree|moved to energy
+84378|other|chem|energy|convention: karats of pure gold|agree|moved to energy
+84422|other|chem|energy|everyday consumer fact: where naphthalene is sold|agree|moved to energy
+84450|other|math|energy|everyday unit conversion of pints and ounces|agree|moved to energy
+84483|other|ess|energy|trivia: common name of a dinosaur from its Greek name|agree|moved to energy
+84484|other|phys|energy|technology: hydroelectric turbine|agree|moved to energy
+84464|other|phys|energy|technology and policy: nuclear power in submarines|agree|moved to energy
+84517|none|phys|energy|name trivia: first person with two Nobel Prizes|agree|moved to energy
+84528|none|chem|energy|technology: computer chip interconnect metal|agree|moved to energy
+84565|other|ess|energy|energy resources: which source is net-zero but not renewable|agree|moved to energy
+84577|other|phys|energy|grid operation term (brownout), power system engineering|agree|moved to energy
+84666|other|phys|energy|power plant capacity factor, energy engineering|agree|moved to energy
+84677|other|phys|energy|electric grid infrastructure, technology|agree|moved to energy
+84745|other|chem|energy|LNG production chain, industrial technology|agree|moved to energy
+84790|other|bio|energy|agrivoltaics crop layout, applied energy engineering|agree|moved to energy
+84813|other|phys|energy|HVAC vs HVDC transmission engineering|agree|moved to energy
+84858|other|chem|energy|waste-to-energy plant pollution control equipment|agree|moved to energy
+84881|other|ess|energy|OTEC technology statements|agree|moved to energy
+84893|other|bio|energy|biofuel generations, energy resources|agree|moved to energy
+84948|other|phys|energy|wind turbine engineering (yaw error)|agree|moved to energy
+85016|other|phys|energy|wind turbine design (rotor solidity)|agree|moved to energy
+85028|other|phys|energy|geothermal resource use cascade, energy engineering|agree|moved to energy
+85039|other|chem|energy|waste-to-energy plant residues|agree|moved to energy
+85040|other|phys|energy|hydroelectric turbine types, engineering|agree|moved to energy
+85115|other|chem|energy|hydrogen color classification, energy resources|agree|moved to energy
+85286|other|bio|energy|lab equipment practice (autoclave)|agree|moved to energy
+85287|other|chem|energy|lab practice (sterilizing glassware)|agree|moved to energy
+85722|other|phys|energy|commercial solar cell material is energy technology|agree|moved to energy
+85832|other|chem|energy|coke as a fuel for smelting is an energy resource fact|agree|moved to energy
+87532|none|phys|energy|OTEC viability is energy resources and technology|agree|moved to energy
+87515|other|phys|energy|comparing time unit prefixes is a unit convention|agree|moved to energy
+87686|other|phys|energy|reactor coolant is energy technology|agree|moved to energy
+88205|other|chem|energy|lab glassware practice|agree|moved to energy
+88256|other|phys|energy|unit conversion convention|agree|moved to energy
+88272|other|math|energy|old length unit convention|agree|moved to energy
+88319|other|phys|energy|unit convention (knots)|agree|moved to energy
+88320|other|bio|energy|microscope instrument practice|agree|moved to energy
+88333|other|chem|energy|everyday fact about tea|agree|moved to energy
+88381|other|ess|energy|who predicted Planet X is name trivia|agree|moved to energy
+88515|other|bio|energy|everyday woodworking fact|agree|moved to energy
+88530|other|phys|energy|CRT monitor technology|agree|moved to energy
+88598|other|chem|energy|lab glassware practice|agree|moved to energy
+88663|other|bio|energy|biography trivia|agree|moved to energy
+88674|other|phys|energy|lab balance practice|agree|moved to energy
+88711|other|phys|energy|everyday coin fact|agree|moved to energy
+88745|other|phys|energy|clock technology|agree|moved to energy
+88955|other|chem|energy|invention trivia|agree|moved to energy
+89102|other|bio|energy|history of science trivia|agree|moved to energy
+89150|other|phys|energy|engine engineering|agree|moved to energy
+89233|other|phys|energy|instrument as such|agree|moved to energy
+89249|other|chem|energy|metalworking technology|agree|moved to energy
+89299|other|chem|energy|lab pipette practice|agree|moved to energy
+89311|other|phys|energy|machine technology|agree|moved to energy
+89362|other|math|energy|old unit conventions|agree|moved to energy
+89397|other|chem|energy|historical glass grinding technology|agree|moved to energy
+89446|other|bio|energy|trade products trivia|agree|moved to energy
+89479|other|chem|energy|furnace materials technology|agree|moved to energy
+89495|other|chem|energy|bell casting technology|agree|moved to energy
+89510|other|chem|energy|metal finishing technology|agree|moved to energy
+89530|other|phys|energy|surveying instrument|agree|moved to energy
+89745|other|bio|energy|history of the pill trivia|agree|moved to energy
+89758|other|bio|energy|crop history trivia|agree|moved to energy
+89793|other|bio|energy|book title trivia about an author, not biology|agree|moved to energy
+91503|other|chem|energy|computer chip material as technology trivia|agree|moved to energy
+91863|other|energy|ess|tornado occurrence is weather and climate|agree|moved to ess
+91912|other|phys|energy|science of weights and measures is a measurement convention name|agree|moved to energy
+91941|other|chem|energy|power plant engineering techniques for flue gas|agree|moved to energy
+91947|other|phys|energy|electronic filter network is engineering|agree|moved to energy
+91948|other|phys|energy|flip-flop is computer hardware|agree|moved to energy
+91949|other|phys|energy|motor wiring is engineering practice|agree|moved to energy
+91929|other|bio|energy|collective noun trivia|agree|moved to energy
+91933|other|bio|energy|naming trivia about Galapagos|agree|moved to energy
+91985|other|bio|energy|bonsai is horticultural art trivia|agree|moved to energy
+91971|other|phys|energy|power plant engineering fact|agree|moved to energy
+91993|other|phys|energy|nuclear plant safety engineering|agree|moved to energy
+91995|other|phys|energy|reactor types in the US is engineering and energy resources|agree|moved to energy
+92002|other|bio|energy|product trivia|agree|moved to energy
+92014|other|phys|energy|radio band convention|agree|moved to energy
+92114|other|phys|energy|radio band convention|agree|moved to energy
+92105|other|phys|energy|radio band convention|agree|moved to energy
+92017|other|phys|energy|engine technology|agree|moved to energy
+92116|other|bio|energy|geography and environmental trivia|agree|moved to energy
+93209|other|phys|energy|rover power technology|agree|moved to energy
+95052|other|phys|energy|power transmission engineering|agree|moved to energy
+95159|other|bio|energy|DOE technology trivia|agree|moved to energy
+95171|other|ess|energy|extraction technology|agree|moved to energy
+95201|other|ess|energy|mining technology|agree|moved to energy
+95262|other|phys|energy|hydroelectric plant type|agree|moved to energy
+95315|other|phys|energy|wind resource engineering measure|agree|moved to energy
+95404|other|phys|energy|electrical appliance engineering|agree|moved to energy
+95497|other|phys|energy|fusion facility trivia|agree|moved to energy
+95523|other|phys|energy|geothermal plant technology|agree|moved to energy
+95864|other|chem|energy|fuel cell types as devices|agree|moved to energy
+92095|other|chem|energy|fuel cell device question|agree|moved to energy
+95867|other|phys|energy|engine part technology|agree|moved to energy
+91939|other|ess|energy|US regional coal geography|agree|moved to energy
+96111|other|phys|energy|reactor types as engineering technology|agree|moved to energy
+96145|other|ess|energy|energy resources|agree|moved to energy
+96161|other|phys|energy|tidal power as an energy resource|agree|moved to energy
+96246|other|ess|energy|energy resources renewable vs not|agree|moved to energy
+96247|other|ess|energy|fuel types as energy resources|agree|moved to energy
+96433|none|ess|energy|calendar convention|agree|moved to energy
+97584|other|phys|energy|wind turbine type is technology|agree|moved to energy
+97654|other|phys|energy|solar energy resource statements|agree|moved to energy
+97717|other|ess|energy|biomass as an energy resource|agree|moved to energy
+97814|other|phys|energy|which lab facility is trivia|agree|moved to energy
+97827|other|phys|energy|wind energy resource statements|agree|moved to energy
+97901|other|phys|energy|power plant policy and technology|agree|moved to energy
+97950|other|phys|energy|tidal energy technology|agree|moved to energy
+97964|other|phys|energy|solar energy resource statements|agree|moved to energy
+97999|other|ess|energy|space technology as such|agree|moved to energy
+98026|other|chem|energy|crude oil products and energy industry|agree|moved to energy
+98049|other|chem|energy|fuel policy|agree|moved to energy
+99587|other|phys|energy|power plant efficiency in practice|agree|moved to energy
+99589|other|phys|energy|power quality engineering|agree|moved to energy
+99594|other|phys|energy|reactor fuels as energy resources|agree|moved to energy
+99595|other|phys|energy|who a unit is named after|agree|moved to energy
+99596|other|phys|energy|who a unit is named after|agree|moved to energy
+99597|other|phys|energy|energy storage engineering|agree|moved to energy
+99606|other|ess|energy|coal types as energy resources|agree|moved to energy
+100502|other|phys|energy|photovoltaic technology|agree|moved to energy
+100516|other|phys|energy|lab practice accuracy vs precision|agree|moved to energy
+100521|other|math|energy|unit conversion convention|agree|moved to energy
+100523|other|math|energy|unit conversion convention|agree|moved to energy
+100524|other|math|energy|unit conversion convention|agree|moved to energy
+100552|other|math|energy|unit conversion convention|agree|moved to energy
+100554|other|bio|energy|history trivia|agree|moved to energy
+100556|other|ess|chem|state of matter|agree|moved to chem
+100667|other|chem|phys|unit definition|agree|moved to phys
+100670|other|phys|energy|history trivia of inventors|agree|moved to energy
+100713|other|phys|energy|history trivia of inventors|agree|moved to energy
+100689|other|chem|energy|inventor trivia|agree|moved to energy
+100701|other|chem|energy|history of discovery of elements|agree|moved to energy
+100869|other|phys|energy|who invented a device|agree|moved to energy
+100933|other|bio|energy|medical terminology trivia|agree|moved to energy
+100956|other|phys|energy|instrument name trivia|agree|moved to energy
+100879|other|math|energy|unit conversion convention|agree|moved to energy
+100880|other|math|energy|unit conversion convention|agree|moved to energy
+101088|none|phys|ess|structural geology|agree|moved to ess
+101115|other|phys|energy|power plant engineering|agree|moved to energy
+101119|other|phys|energy|unit conversion convention|agree|moved to energy
