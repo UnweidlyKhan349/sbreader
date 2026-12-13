@@ -913,3 +913,425 @@
 101088|none|phys|ess|structural geology|agree|moved to ess
 101115|other|phys|energy|power plant engineering|agree|moved to energy
 101119|other|phys|energy|unit conversion convention|agree|moved to energy
+# wave 5: chunks 61-73 (3,806 questions)
+101137|other|phys|energy|fusion reactor device as technology|agree|moved to energy
+101147|other|bio|energy|algae fuels versus fossil fuels is energy resources|agree|moved to energy
+101177|other|math|energy|computer storage units convention|agree|moved to energy
+101215|other|phys|energy|reactor type as power technology|agree|moved to energy
+101225|other|ess|energy|geothermal energy resource statements|agree|moved to energy
+101226|other|phys|energy|wind energy resource statements|agree|moved to energy
+101234|other|phys|energy|breeder reactors as energy technology|agree|moved to energy
+101235|other|ess|energy|hydroelectric power statements|agree|moved to energy
+101454|other|chem|energy|biodiesel fuel as energy resource|agree|moved to energy
+101466|other|ess|energy|mining technology|agree|moved to energy
+101503|other|ess|energy|electricity flow in the US grid is energy statistics|agree|moved to energy
+101524|other|bio|energy|biomass energy crops|agree|moved to energy
+101528|other|chem|energy|black liquor as energy source from wood|agree|moved to energy
+101533|other|ess|energy|geothermal industry convention|agree|moved to energy
+101535|other|bio|energy|ethanol fuel crops|agree|moved to energy
+101522|other|math|phys|Clausius inequality is thermodynamics not math|agree|moved to phys
+101612|other|chem|energy|power plant scrubber technology|agree|moved to energy
+101828|none|math|bio|rib anatomy not math|agree|moved to bio
+101832|none|math|bio|sarcomere anatomy not math|agree|moved to bio
+101941|other|ess|energy|which spacecraft is technology name|agree|moved to energy
+102013|other|ess|energy|which spacecraft is technology name|agree|moved to energy
+102054|other|ess|energy|hydroelectricity advantages|agree|moved to energy
+102129|other|math|energy|coordinate numbering convention|agree|moved to energy
+102248|other|phys|energy|tokamak device as technology|agree|moved to energy
+102297|other|phys|energy|who invented an instrument|agree|moved to energy
+102316|other|chem|energy|NFPA fire diamond safety convention|agree|moved to energy
+102317|other|chem|energy|NFPA fire diamond safety convention|agree|moved to energy
+102412|other|ess|energy|azimuth is a measurement convention|agree|moved to energy
+102424|other|ess|energy|bearing is a measurement convention|agree|moved to energy
+102425|other|phys|energy|map line terminology convention|agree|moved to energy
+102487|other|phys|ess|size of the visible universe is cosmology|agree|moved to ess
+102534|other|bio|energy|Nobel achievements trivia|agree|moved to energy
+102576|other|chem|energy|oil refinery products as energy resource|agree|moved to energy
+102587|other|ess|energy|ocean thermal energy conversion as energy technology|agree|moved to energy
+102608|other|ess|energy|mining technology|agree|moved to energy
+102743|other|phys|bio|water potential is plant biology|agree|moved to bio
+102845|other|chem|energy|biodiesel fuel as energy resource|agree|moved to energy
+102855|other|ess|energy|wind turbine instrument as technology|agree|moved to energy
+102955|other|ess|energy|which spacecraft is technology name|agree|moved to energy
+102956|other|ess|energy|Mars mission statistics trivia|agree|moved to energy
+103172|other|phys|energy|fuel of fast breeder reactors is a power plant and reactor design question|agree|moved to energy
+103202|other|chem|energy|choosing control rod material is reactor engineering|agree|moved to energy
+103328|none|ess|bio|concentration gradient in diffusion across cells is biology|agree|moved to bio
+103348|none|chem|bio|carotenoids as accessory photosynthetic pigments is biology|agree|moved to bio
+103412|none|phys|bio|standard metabolic rate of ectotherms is biology|agree|moved to bio
+103459|none|chem|bio|primary electron acceptors in chloroplast photosystems is biology|agree|moved to bio
+103525|none|chem|bio|forces holding DNA together is molecular biology|agree|moved to bio
+104051|none|phys|bio|photoreactivation repair of DNA is biology|agree|moved to bio
+104082|none|ess|bio|cline is a population biology term|agree|moved to bio
+104087|none|ess|bio|cellulose as the most abundant organic compound is biochemistry|agree|moved to bio
+104161|none|phys|bio|metabolic rate of animals is biology|agree|moved to bio
+104330|other|bio|energy|biogas as a fuel is an energy resource|agree|moved to energy
+104423|other|phys|energy|largest fission bomb yield is weapons trivia|agree|moved to energy
+104608|none|math|energy|a gross as 144 is a counting convention|agree|moved to energy
+104609|none|math|chem|moles and Avogadro number is chemistry|agree|moved to chem
+104635|none|ess|energy|fossil fuel types are energy resources|agree|moved to energy
+104637|none|bio|energy|biomass renewable energy from landfills is an energy resource|agree|moved to energy
+104828|none|phys|chem|dynamic equilibrium is chemical equilibrium|agree|moved to chem
+104850|none|phys|chem|crystal lattice is solid-state chemistry|agree|moved to chem
+104912|none|phys|chem|critical point of a gas is phase behavior in chemistry|agree|moved to chem
+105101|none|phys|chem|state function is thermodynamics from the chemistry text|agree|moved to chem
+105113|none|phys|chem|work in L atm on a gas is chemistry thermodynamics|agree|moved to chem
+105115|none|phys|chem|quantum number l is atomic structure|agree|moved to chem
+105125|none|phys|chem|calorimetry is chemistry thermochemistry|agree|moved to chem
+105108|none|ess|chem|phlogiston theory is the chemistry of combustion|agree|moved to chem
+105149|none|ess|phys|Leidenfrost effect is a heat-transfer physics phenomenon|agree|moved to phys
+105199|none|bio|chem|Chemist's table of elements, not biology|agree|moved to chem
+105209|none|ess|energy|energy resource deposit trivia|agree|moved to energy
+105219|other|phys|energy|measurement convention|agree|moved to energy
+105253|other|chem|energy|lab equipment practice|agree|moved to energy
+105264|other|chem|energy|lab sterilization practice|agree|moved to energy
+105388|other|phys|energy|accelerator facility trivia|agree|moved to energy
+105423|other|phys|energy|accelerator facility trivia|agree|moved to energy
+105722|other|chem|energy|fuel engineering|agree|moved to energy
+105723|other|chem|energy|engine engineering|agree|moved to energy
+105724|other|bio|energy|biofuel policy and technology|agree|moved to energy
+105736|other|chem|energy|octane rating conventions|agree|moved to energy
+105782|other|chem|energy|octane rating conventions|agree|moved to energy
+105742|other|bio|energy|biofuel technology|agree|moved to energy
+105743|other|chem|energy|biofuel technology|agree|moved to energy
+105744|other|chem|energy|biofuel technology|agree|moved to energy
+105746|other|bio|energy|biofuel technology|agree|moved to energy
+105747|other|bio|energy|biofuel technology|agree|moved to energy
+105749|other|chem|energy|biofuel technology|agree|moved to energy
+105762|other|chem|energy|clean coal technology|agree|moved to energy
+105769|other|ess|energy|energy resource|agree|moved to energy
+105772|other|ess|energy|power plant trivia|agree|moved to energy
+105783|other|phys|energy|collider detectors facility trivia|agree|moved to energy
+105799|other|chem|energy|biofuel technology|agree|moved to energy
+105804|other|phys|energy|wind turbine engineering|agree|moved to energy
+105805|other|phys|energy|geothermal plant types|agree|moved to energy
+105811|other|phys|energy|history of power engineering|agree|moved to energy
+105812|other|phys|energy|history of power engineering|agree|moved to energy
+105814|other|phys|energy|power generation technology|agree|moved to energy
+105817|other|math|phys|unit conversion not math|other energy unit conversion is a unit convention|moved to energy (by hand: a unit conversion is a convention (Energy rule))
+105818|other|phys|energy|unit name convention|agree|moved to energy
+105823|other|bio|energy|ethanol feedstock trivia|agree|moved to energy
+105824|other|chem|energy|fuel blend fact|agree|moved to energy
+105825|other|bio|energy|biofuel country trivia|agree|moved to energy
+105830|other|phys|energy|power plant engineering|agree|moved to energy
+105833|other|phys|energy|power plant types|agree|moved to energy
+105836|other|phys|energy|tidal plant engineering|agree|moved to energy
+105837|other|phys|energy|solar power technology|agree|moved to energy
+105842|other|phys|energy|solar power technology|agree|moved to energy
+105843|other|ess|energy|solar heating technology|agree|moved to energy
+105844|other|phys|energy|solar collector technology|agree|moved to energy
+105846|other|phys|energy|solar collector technology|agree|moved to energy
+105847|other|phys|energy|solar collector technology|agree|moved to energy
+105848|other|phys|energy|boiler technology|agree|moved to energy
+105850|other|ess|energy|energy resource|agree|moved to energy
+105870|other|phys|energy|weapon trivia|agree|moved to energy
+105895|other|phys|energy|energy technology|agree|moved to energy
+106092|other|chem|energy|biodiesel production|agree|moved to energy
+106104|other|ess|energy|uranium mining and fuel|agree|moved to energy
+106112|other|chem|energy|biomass energy technology|agree|moved to energy
+106113|other|phys|energy|power grid engineering|agree|moved to energy
+106122|other|phys|energy|nuclear fuel supply chain|agree|moved to energy
+106123|other|phys|energy|nuclear fuel supply chain|agree|moved to energy
+106132|other|chem|energy|biodiesel source|agree|moved to energy
+106133|other|chem|energy|biodiesel technology|agree|moved to energy
+106163|other|chem|energy|emission control technology|agree|moved to energy
+106177|other|ess|bio|blue whale is an animal|agree|moved to bio
+106178|other|ess|bio|blue whale is an animal|agree|moved to bio
+106222|other|chem|energy|name-only discovery fact|agree|moved to energy
+106231|other|bio|energy|types of microscopes as instruments|agree|moved to energy
+106232|other|bio|energy|who invented an instrument|agree|moved to energy
+106304|other|bio|energy|who invented an instrument|agree|moved to energy
+106247|other|phys|energy|unit conversion trivia|agree|moved to energy
+106248|other|ess|energy|time-zone convention|agree|moved to energy
+106249|other|math|energy|name-only history fact|agree|moved to energy
+106255|other|math|ess|salinity of seawater is oceanography|agree|moved to ess
+106254|other|phys|energy|acronym for an engineering rating|agree|moved to energy
+106299|other|phys|energy|who invented the transformer|agree|moved to energy
+106300|other|phys|energy|engine design and inventors|agree|moved to energy
+106303|other|phys|energy|invention of the jet engine|agree|moved to energy
+106316|other|chem|energy|nuclear reprocessing as energy technology and policy|agree|moved to energy
+106320|other|phys|energy|camera technology|agree|moved to energy
+106327|other|ess|energy|name of an ancient physician|agree|moved to energy
+106332|other|phys|energy|history trivia about the atomic bomb|agree|moved to energy
+106346|other|bio|energy|psychology (Pavlov conditioning) is not one of the sciences|agree|moved to energy
+106347|other|bio|energy|psychology conditioning|agree|moved to energy
+106359|other|phys|energy|cathode ray tube parts as technology|agree|moved to energy
+106383|other|ess|energy|orrery as a mechanical instrument|agree|moved to energy
+106384|other|ess|energy|alchemical symbol convention|agree|moved to energy
+106385|other|chem|energy|industrial smelting technology|agree|moved to energy
+106390|other|bio|energy|history of photography technology|agree|moved to energy
+106395|other|phys|energy|history of a unit standard|agree|moved to energy
+106468|other|ess|bio|aquatic biomes are ecology|agree|moved to bio
+106469|other|ess|bio|aquatic biomes are ecology|agree|moved to bio
+106471|other|ess|bio|wetland types are ecology|agree|moved to bio
+106480|other|chem|energy|lab glassware practice|agree|moved to energy
+106488|other|phys|energy|unit notation convention|agree|moved to energy
+106502|other|bio|chem|enantiomers are chemistry|agree|moved to chem
+106507|other|phys|energy|history of radio technology|agree|moved to energy
+106508|other|phys|energy|RFID technology|agree|moved to energy
+106518|other|phys|energy|measuring tool|agree|moved to energy
+106519|other|phys|energy|measuring tool|agree|moved to energy
+106521|other|chem|energy|coal pollution and energy resources|agree|moved to energy
+106566|other|chem|energy|fuel cell types compared as devices|agree|moved to energy
+106576|other|phys|energy|weapon design trivia|agree|moved to energy
+106602|other|chem|energy|which fuel cell type for a spacecraft is a device question|agree|moved to energy
+106625|other|phys|energy|power plant efficiency comparison|agree|moved to energy
+106647|other|phys|energy|power plant type|agree|moved to energy
+106669|other|chem|energy|power plant fuel practice|agree|moved to energy
+106672|other|phys|energy|nuclear fuel use statistic|agree|moved to energy
+106802|other|math|energy|time-keeping convention|agree|moved to energy
+106877|other|bio|energy|name-only Nobel trivia|agree|moved to energy
+106925|other|ess|energy|spacecraft failure trivia|agree|moved to energy
+107124|other|phys|energy|power plant type|agree|moved to energy
+107184|other|ess|energy|energy production method|agree|moved to energy
+107206|other|ess|energy|energy policy statistics|agree|moved to energy
+107228|other|bio|energy|public health statistics|agree|moved to energy
+107276|other|phys|energy|reactor use in ships is technology|agree|moved to energy
+107362|other|ess|energy|space program trivia|agree|moved to energy
+107440|other|ess|phys|radio wave propagation is physics|agree|moved to phys
+107474|other|phys|energy|mechanical device as technology|agree|moved to energy
+107539|other|ess|energy|wind power advantages are energy resources|agree|moved to energy
+107545|other|chem|energy|clean coal technology|agree|moved to energy
+107550|other|ess|energy|OTEC power system siting|agree|moved to energy
+107629|none|chem|energy|oil industry grading terms|agree|moved to energy
+107641|none|math|energy|oil barrel unit convention|agree|moved to energy
+107693|none|chem|math|variation is algebra|agree|moved to math
+107719|none|math|energy|Latin abbreviation trivia|agree|moved to energy
+107888|none|phys|math|linear relationship is algebra|agree|moved to math
+107968|other|ess|energy|renewable energy siting|agree|moved to energy
+108374|other|chem|energy|lab glassware practice|agree|moved to energy
+108375|other|math|energy|historical unit of length|agree|moved to energy
+108513|other|phys|energy|lamp invention|agree|moved to energy
+108582|other|chem|energy|currency code trivia|agree|moved to energy
+108897|other|ess|energy|windmill history trivia|agree|moved to energy
+108905|other|bio|energy|energy terminology not biology|agree|moved to energy
+108915|other|phys|energy|coal energy content statistic|agree|moved to energy
+108920|other|chem|energy|biomass energy resources|agree|moved to energy
+108974|other|ess|phys|sonic boom is physics|agree|moved to phys
+108998|other|chem|energy|coal conversion products as energy resources|agree|moved to energy
+109041|other|phys|energy|instrument use|agree|moved to energy
+109055|other|chem|energy|history of discovery trivia|agree|moved to energy
+109078|other|chem|energy|biofuel production statistic|agree|moved to energy
+109092|other|chem|energy|reactor type as technology|agree|moved to energy
+109105|other|chem|bio|Miller-Urey origin of life experiment|agree|moved to bio
+109178|other|chem|energy|fuel blend trivia|agree|moved to energy
+109181|other|phys|energy|geothermal plant types are energy resources|agree|moved to energy
+109183|other|bio|energy|biopower technology|agree|moved to energy
+109185|other|chem|energy|petroleum products trivia|agree|moved to energy
+109191|other|phys|energy|wind turbine engineering|agree|moved to energy
+109196|other|chem|energy|refinery process technology|agree|moved to energy
+109198|other|ess|energy|oil sands as an energy resource|agree|moved to energy
+109251|other|ess|energy|fracking as energy technology and policy|agree|moved to energy
+109253|other|bio|energy|biofuel classes are energy resources|agree|moved to energy
+109255|other|phys|energy|solar power facts|agree|moved to energy
+109256|other|phys|energy|solar inverter technology|agree|moved to energy
+109258|other|phys|energy|heliostat device|agree|moved to energy
+109313|other|phys|energy|uranium fuel cycle steps|agree|moved to energy
+109337|other|ess|energy|OTEC energy source|agree|moved to energy
+109424|other|phys|energy|geothermal plant engineering|agree|moved to energy
+109436|other|ess|energy|national energy consumption|agree|moved to energy
+109520|other|chem|energy|fuel comparison and policy|agree|moved to energy
+109570|other|chem|energy|power plant equipment|agree|moved to energy
+109600|other|phys|energy|solar power technology|agree|moved to energy
+109612|other|bio|energy|biofuel production device|agree|moved to energy
+109623|other|chem|energy|biodiesel emissions as fuel policy|agree|moved to energy
+109624|other|ess|energy|coal use statistics|agree|moved to energy
+109660|other|phys|energy|OTEC energy source|agree|moved to energy
+109661|other|ess|energy|tidal power technology|agree|moved to energy
+109685|other|ess|energy|mining method|agree|moved to energy
+109708|other|chem|energy|fuel production technology|agree|moved to energy
+109719|other|chem|energy|fuel cell device|agree|moved to energy
+109768|other|chem|energy|propane fuel facts|agree|moved to energy
+109794|other|chem|energy|ethanol fuel policy|agree|moved to energy
+109818|other|phys|energy|fuel cycle step|agree|moved to energy
+109819|other|chem|energy|fuel cycle order|agree|moved to energy
+109911|other|phys|energy|solar cell technology|agree|moved to energy
+109941|other|phys|energy|who invented an instrument|agree|moved to energy
+109943|other|chem|energy|acronym of an organization|agree|moved to energy
+109949|other|chem|energy|name origin trivia|agree|moved to energy
+110143|other|phys|energy|acronym of a technology|agree|moved to energy
+110152|other|bio|energy|name-only history fact|agree|moved to energy
+110153|other|bio|energy|name-only history fact|agree|moved to energy
+110173|other|energy|math|binary conversion|agree|moved to math
+110301|other|ess|chem|diffusion is a physical chemistry idea|agree|moved to chem
+110306|other|chem|energy|unit convention|agree|moved to energy
+110329|other|ess|energy|instrument design|agree|moved to energy
+110330|other|phys|energy|instrument|agree|moved to energy
+110393|other|ess|phys|fusion physics|agree|moved to phys
+110595|other|chem|energy|fuel cell device|agree|moved to energy
+110596|other|chem|energy|fuel cell device|disagree hydrogen at anode and oxygen at cathode is electrochemistry taught in Atkins|kept (by hand: which gas goes to the anode and cathode is electrochemistry)
+110823|other|ess|energy|hydroelectric power facts|agree|moved to energy
+110830|other|phys|energy|instrument|agree|moved to energy
+110834|other|chem|energy|lab equipment|agree|moved to energy
+110851|other|ess|energy|geography trivia|agree|moved to energy
+110866|other|chem|energy|word origin trivia|agree|moved to energy
+110905|other|ess|energy|natural gas sources|agree|moved to energy
+110906|other|ess|energy|natural gas facts|agree|moved to energy
+110918|other|chem|phys|photovoltaic cell physics|agree|moved to phys
+110975|other|phys|energy|power source efficiency comparison|agree|moved to energy
+110981|other|phys|energy|power plant operation|agree|moved to energy
+111011|other|chem|bio|ATP and enzymes are biology|agree|moved to bio
+111012|other|chem|bio|enzymes are biology|agree|moved to bio
+111329|none|chem|energy|which lab created elements is lab trivia|agree|moved to energy
+111491|none|phys|energy|solar cell efficiency is energy technology|agree|moved to energy
+111495|none|ess|energy|coal burned per kW is energy resources|agree|moved to energy
+111511|none|phys|energy|what power plants use is energy technology|agree|moved to energy
+111513|none|phys|energy|who invented the electric motor is an invention name|agree|moved to energy
+111514|none|phys|energy|first US patent is invention trivia|agree|moved to energy
+111523|none|chem|energy|biodiesel feedstock is an energy resource|agree|moved to energy
+111531|none|phys|energy|name trivia about Tesla|agree|moved to energy
+111532|none|ess|energy|solar boat is technology trivia|agree|moved to energy
+111543|none|phys|energy|power plant efficiency is energy technology|agree|moved to energy
+111549|none|chem|energy|rocket fuel is technology|agree|moved to energy
+111556|none|chem|energy|reactor coolant is power plant engineering|agree|moved to energy
+111558|none|ess|energy|fossil fuel drawback is energy policy|agree|moved to energy
+111559|none|phys|energy|fuel for nuclear power plants is energy resources|agree|moved to energy
+111560|none|phys|energy|solar tower is energy technology|agree|moved to energy
+111564|none|ess|energy|solar office building is trivia|agree|moved to energy
+111571|none|ess|energy|coal mining methods are energy resources|agree|moved to energy
+111607|none|phys|bio|diffusion across respiratory surfaces in animals is biology|agree|moved to bio
+111750|none|ess|bio|honeybee waggle dance is animal behavior|agree|moved to bio
+111905|other|ess|energy|how the US acquires geothermal energy is energy resources|agree|moved to energy
+112154|none|chem|math|group theory question|agree|moved to math
+112178|other|bio|energy|who created the vaccine is name trivia|agree|moved to energy
+112181|other|bio|energy|surgery history trivia|agree|moved to energy
+112217|other|ess|energy|space launch vehicle as technology|agree|moved to energy
+112305|other|chem|energy|biofuels and fuel policy|agree|moved to energy
+112306|other|phys|energy|wave energy converter devices|agree|moved to energy
+112354|none|phys|math|constant-rate decrease is a math problem|agree|moved to math
+112443|other|phys|energy|power plant generations|agree|moved to energy
+112444|other|phys|energy|reactor design as power technology|agree|moved to energy
+112451|other|chem|energy|ethanol fuel blends|agree|moved to energy
+112453|other|chem|energy|diesel fuel quality measures|agree|moved to energy
+112826|other|chem|energy|diesel fuel quality markers|agree|moved to energy
+112744|other|chem|energy|biodiesel versus petroleum fuel|agree|moved to energy
+112460|other|phys|energy|fusion project and agency|agree|moved to energy
+112475|other|phys|energy|geothermal power plant types|agree|moved to energy
+112488|other|ess|energy|energy return on drilling locations|agree|moved to energy
+112537|other|phys|energy|nuclear weapon design as technology|agree|moved to energy
+112548|other|chem|energy|coal liquefaction process as technology|agree|moved to energy
+112571|other|phys|energy|electrical code wire colors convention|agree|moved to energy
+112572|other|phys|energy|electrical code wire colors convention|agree|moved to energy
+112958|other|chem|energy|automobile device|agree|moved to energy
+112982|other|ess|energy|dam disadvantages as policy and engineering|agree|moved to energy
+113524|other|ess|energy|fossil fuels as energy resources|agree|moved to energy
+113540|other|ess|energy|renewable resources as energy resources|agree|moved to energy
+113641|other|chem|energy|coal cleaning technology|agree|moved to energy
+113642|other|phys|energy|nuclear fuel facility, energy industry|agree|moved to energy
+113661|other|ess|energy|nuclear waste storage policy|agree|moved to energy
+113679|other|chem|energy|lab equipment|agree|moved to energy
+113680|other|chem|energy|lab equipment|agree|moved to energy
+113683|other|phys|energy|metric system convention|agree|moved to energy
+113985|other|phys|energy|history of unit definitions|agree|moved to energy
+114021|other|phys|energy|metric prefix convention|agree|moved to energy
+114346|other|phys|energy|metric system convention|agree|moved to energy
+114368|other|phys|energy|metric prefix convention|agree|moved to energy
+114376|other|phys|energy|prefix symbol convention|agree|moved to energy
+114415|other|phys|energy|metric prefix convention|agree|moved to energy
+114555|other|phys|energy|metric prefix convention|agree|moved to energy
+114556|other|phys|energy|metric prefix convention|agree|moved to energy
+114435|other|phys|energy|symbol convention|agree|moved to energy
+113938|other|phys|energy|name-only Nobel fact|agree|moved to energy
+114344|other|phys|energy|name-only discovery|agree|moved to energy
+113695|other|phys|energy|name-only history|agree|moved to energy
+114036|other|chem|energy|technology use of a metal|agree|moved to energy
+114358|other|chem|energy|element naming trivia|agree|moved to energy
+114421|other|chem|energy|element naming trivia|agree|moved to energy
+114393|other|phys|energy|abbreviation trivia|agree|moved to energy
+114411|other|bio|energy|abbreviation trivia|agree|moved to energy
+114350|other|bio|energy|philosophy of science term|agree|moved to energy
+114557|other|bio|energy|name-only Nobel fact|agree|moved to energy
+114563|other|math|energy|general trivia|agree|moved to energy
+114581|other|chem|energy|history of the word atom|agree|moved to energy
+114587|other|ess|energy|history of binary notation|agree|moved to energy
+114595|other|bio|energy|history of invention|agree|moved to energy
+114547|other|math|energy|computer science|agree|moved to energy
+114347|none|ess|chem|element property|agree|moved to chem
+114348|other|math|energy|time and angle convention|agree|moved to energy
+114338|other|ess|phys|nuclear fission|agree|moved to phys
+114342|other|phys|energy|lab practice accuracy precision|agree|moved to energy
+114367|none|ess|energy|geography trivia|agree|moved to energy
+114390|none|math|ess|stellar evolution|agree|moved to ess
+114398|none|phys|ess|Earth density|agree|moved to ess
+114400|none|phys|ess|Sun fusion|agree|moved to ess
+114422|none|ess|energy|space mission history|agree|moved to energy
+114474|other|ess|energy|renewable energy resources|agree|moved to energy
+114771|other|phys|energy|nuclear fuel energy resource|agree|moved to energy
+114772|other|phys|energy|wind power energy resource|agree|moved to energy
+114816|other|phys|energy|wind power energy resource|agree|moved to energy
+114783|other|phys|energy|solar home energy technology|agree|moved to energy
+114795|other|ess|energy|coal mining technology|agree|moved to energy
+114955|none|phys|ess|astronomy and astrobiology|agree|moved to ess
+113924|other|bio|energy|first aid practice|agree|moved to energy
+114965|none|math|phys|newton to pound is a unit of force question|other energy unit conversion convention, not a physics idea|moved to energy (by hand: a unit conversion is a convention (Energy rule))
+115016|other|phys|energy|who invented a motor is inventor trivia|agree|moved to energy
+115017|other|phys|energy|Edison versus Tesla current war is history trivia|agree|moved to energy
+115018|other|phys|energy|Marconi first transatlantic radio is history trivia|agree|moved to energy
+115242|other|math|energy|Greek letter trivia|agree|moved to energy
+115288|other|phys|energy|Greek letter trivia|agree|moved to energy
+115271|other|bio|energy|agency renaming trivia|agree|moved to energy
+115283|other|math|energy|unit conversion convention|agree|moved to energy
+115284|other|math|energy|unit conversion convention|agree|moved to energy
+115285|other|chem|energy|lab equipment practice|agree|moved to energy
+115286|other|chem|energy|lab equipment practice|agree|moved to energy
+115331|other|chem|energy|history of the standard meter bar|agree|moved to energy
+115332|other|phys|energy|history of the definition of the meter|agree|moved to energy
+115466|other|ess|energy|time zone convention|agree|moved to energy
+116215|other|chem|energy|lab equipment practice|agree|moved to energy
+116244|other|ess|energy|hydropower resource and policy|agree|moved to energy
+116245|other|phys|energy|power plant engineering|agree|moved to energy
+116256|other|ess|energy|geothermal power plant engineering|agree|moved to energy
+116269|other|phys|math|geometry of circumference|agree|moved to math
+116284|other|chem|energy|biofuel energy resource|agree|moved to energy
+116297|other|ess|energy|coal mining energy resource|agree|moved to energy
+116309|other|phys|energy|reactor type and lab history is engineering|agree|moved to energy
+116320|other|ess|energy|natural gas supply policy|agree|moved to energy
+116321|other|chem|energy|propane as an energy resource|agree|moved to energy
+116340|other|chem|energy|biofuel energy resource|agree|moved to energy
+116341|other|chem|energy|power plant pollution equipment|agree|moved to energy
+116501|other|chem|energy|coal conversion energy resource|agree|moved to energy
+116525|other|ess|energy|coal mining term|agree|moved to energy
+116526|other|chem|energy|ethanol as engine fuel|agree|moved to energy
+116537|other|phys|energy|geothermal power plant types|agree|moved to energy
+116538|other|ess|energy|hydropower environmental impact|agree|moved to energy
+116572|other|phys|energy|ocean thermal power technology|agree|moved to energy
+116584|other|phys|energy|hydropower plants|agree|moved to energy
+116595|other|phys|energy|nuclear fuel supply chain|agree|moved to energy
+116631|other|chem|energy|propane as transportation fuel|agree|moved to energy
+116642|other|ess|energy|nuclear waste repository policy|agree|moved to energy
+116664|other|phys|energy|geothermal plant equipment|agree|moved to energy
+116677|other|chem|energy|ethanol biofuel|agree|moved to energy
+116778|other|phys|energy|solar power technology|agree|moved to energy
+116793|other|phys|energy|wind turbine designs|agree|moved to energy
+116808|other|ess|energy|uranium fuel cycle|agree|moved to energy
+116819|other|chem|energy|coal processing technology|agree|moved to energy
+116820|other|chem|energy|fuel cell technology|agree|moved to energy
+116836|other|bio|energy|biofuel energy resource|agree|moved to energy
+116837|other|ess|energy|clean coal technology|agree|moved to energy
+116991|other|ess|energy|clean coal technology|agree|moved to energy
+116848|other|phys|energy|jet engine technology|agree|moved to energy
+116894|other|phys|energy|reactor operation term|agree|moved to energy
+116929|other|ess|energy|energy resource location|agree|moved to energy
+116969|other|ess|energy|geothermal energy resource|agree|moved to energy
+116992|other|phys|energy|wind turbine design and inventor|agree|moved to energy
+117176|other|ess|energy|hydraulic fracturing is energy resource extraction technology|agree|moved to energy
+117217|other|phys|energy|nuclear reactor design generations are energy technology|agree|moved to energy
+117507|other|ess|energy|exclusive economic zone limit is a law and policy convention|agree|moved to energy
+117548|other|ess|energy|International Date Line is a calendar and time convention|agree|moved to energy
+117624|other|ess|energy|which sea an island lies in is geography trivia|agree|moved to energy
+117705|other|ess|energy|a coastline's other name is geography trivia|agree|moved to energy
+117751|other|ess|energy|islands and time zones difference is geography trivia|agree|moved to energy
+117848|other|ess|energy|flaw in Ptolemy's maps is map history trivia|agree|moved to energy
+117883|other|ess|energy|EEZ coverage is law and policy statistics|agree|moved to energy
+117892|other|ess|energy|name of a strait is geography trivia|agree|moved to energy
+117957|other|ess|energy|government agencies that publish nautical charts|agree|moved to energy
+117961|other|ess|energy|early map distortion is cartography history|agree|moved to energy
+118051|other|ess|energy|renewable versus nonrenewable energy resources|agree|moved to energy
+118052|other|ess|energy|energy production sources and the Sun|agree|moved to energy
+125089|other|phys|energy|solar cell technology and materials as devices, not a science idea|agree|moved to energy
+125272|other|chem|energy|plastic recycling codes and product uses are everyday technology trivia|agree|moved to energy
+125437|other|ess|energy|oil sands and refining are energy resources|agree|moved to energy
+125499|other|phys|energy|parts of a transistor are electronics technology|agree|moved to energy
+125899|other|chem|energy|ethanol fuel production and use is energy resources and policy|agree|moved to energy
+126144|other|ess|energy|year a particular iceberg calved is trivia|agree|moved to energy
+126407|other|ess|energy|which satellites carry altimeters is space technology trivia|agree|moved to energy
