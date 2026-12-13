@@ -315,11 +315,23 @@
     // Highlight the link for the current page (and its dropdown parent).
     // Pages are linked without ".html" ("solo", "./" for the home page);
     // either form of the address counts.
-    const bare = (p) => { p = (p || '').split(/[?#]/)[0].split('/').pop().toLowerCase().replace(/\.html$/, ''); return p === '' || p === '.' || p === 'index' ? 'index' : p; };
+    // A folder's address ("frequency-list/") counts as the folder's name, not
+    // the home page: until December 13, 2026 it read as the home page, so
+    // Database lit up there.
+    const bare = (p) => {
+      const path = (p || '').split(/[?#]/)[0];
+      const parts = path.split('/');
+      let last = parts.pop();
+      if (last === '' && parts.length && /[^/.]/.test(parts[parts.length - 1])) last = parts.pop();
+      last = last.toLowerCase().replace(/\.html$/, '');
+      return last === '' || last === '.' || last === 'index' ? 'index' : last;
+    };
     let page = bare(location.pathname);
     // A set's and a packet's pages belong to the Set List, the static
     // copies (/sets/<slug>/, /sets/<slug>/<n>) too.
     if (page === 'set' || page === 'packet' || /\/sets\/[^/]+\//.test(location.pathname)) page = 'set-list';
+    // Each subject's frequency list belongs to Frequency List.
+    if (/\/frequency-list\//.test(location.pathname)) page = 'frequency-list';
     document.querySelectorAll('#navbar-navigation a[href]').forEach((link) => {
       if (bare(link.getAttribute('href')) !== page) return;
       link.classList.add('active');

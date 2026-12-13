@@ -89,6 +89,9 @@
    white knob on blue. Menus have QB Reader's border. */
 [data-bs-theme=dark] .form-switch .form-check-input:not(:checked), [data-bs-theme=dark] .form-switch .form-check-input:not(:checked):not(:focus) { --bs-form-switch-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%236c757d'/%3e%3c/svg%3e"); }
 [data-bs-theme=dark] .dropdown-menu { --bs-dropdown-border-color: rgba(0, 0, 0, .175); --bs-dropdown-link-hover-bg: var(--bs-tertiary-bg); }
+/* The navbar's Database menu gets a visible edge in dark mode, where the
+   black one above disappears against the page (December 13, 2026). */
+[data-bs-theme=dark] #navbar-navigation .dropdown-menu { --bs-dropdown-border-color: rgba(255, 255, 255, .15); }
 
 /* Links aren't underlined, and hovering doesn't underline them either, as on
    QB Reader: only the colour changes. (Underline on hover removed on

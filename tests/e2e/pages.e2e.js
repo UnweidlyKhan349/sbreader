@@ -164,3 +164,30 @@ test('sets and packets have their own addresses, and the old set? and packet? ad
   }
   await ctx.close();
 });
+
+test('the navbar lights up only the current page: nothing on the home page, Frequency List on a subject list', async () => {
+  const ctx = await newContext(browser);
+  const page = await ctx.newPage();
+  const active = () => page.$$eval('#navbar-navigation .active', (els) => els.map((e) => e.textContent.trim()));
+  await page.goto(server.url, { waitUntil: 'load' });
+  assert.deepStrictEqual(await active(), []);
+  await page.goto(server.url + 'frequency-list/biology', { waitUntil: 'load' });
+  assert.deepStrictEqual(await active(), ['Database', 'Frequency List']);
+  await page.goto(server.url + 'solo', { waitUntil: 'load' });
+  assert.deepStrictEqual(await active(), ['Play']);
+  await ctx.close();
+});
+
+test('the Multiplayer lobby shows the Disconnected dialog when the connection drops, and closes it when it is back', async () => {
+  const ctx = await newContext(browser);
+  const page = await ctx.newPage();
+  await page.goto(server.url + 'multiplayer', { waitUntil: 'load' });
+  await page.waitForSelector('#permanentRoomList li');
+  await ctx.setOffline(true);
+  await page.waitForFunction(() => document.getElementById('alert-modal').classList.contains('show'));
+  assert.strictEqual(await page.textContent('#alert-modal-text'), 'Disconnected from server');
+  assert.match(await page.textContent('#activeSummary'), /^You're offline\. Multiplayer needs an internet connection\.$/);
+  await ctx.setOffline(false);
+  await page.waitForFunction(() => !document.getElementById('alert-modal').classList.contains('show'));
+  await ctx.close();
+});

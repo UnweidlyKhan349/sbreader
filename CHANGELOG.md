@@ -441,3 +441,12 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Multiplayer: changing your answer on one question, then on another, adds a new log line for the second instead of rewriting the first.
 - The Google site-verification file is gone from the site.
 - Subjects: a screen of the whole bank and two readings moved questions filed under the wrong subject (the isomers of butane were under Biology, ocean salinity under Chemistry, color blindness under Physics). A packet's printed science is kept whenever the question fits it, so in-between questions such as Kepler's third law stay where their packet put them; a second look moved 101 plain mislabels the first one had left (Olbers' paradox was under Physics, the first law of thermodynamics under Biology). Energy now has 3,026 questions.
+- Multiplayer: the lobby reads "Loading active players…" until the room counts arrive (it said "Counting active players…").
+- Random room and player names start with a describing word ("hummocky-stalagmite", "lunar-cyclone"), no longer with a noun ("ejecta-thermosphere").
+- Play: in Starred mode, the sidebar shows how many questions you've starred, and the count follows as you star or unstar.
+- Stats and Graphs: the tournaments picker, the start and end dates and "Download stats: CSV" are gone; answers count under the subject and set their questions have now, so questions moved to another subject no longer leave stale lines.
+- Starred Questions: the "Download this page" links (TXT, CSV, JSON) are gone.
+- The navbar no longer lights up Database on the home page (the Frequency List link was taken for the home page); a subject's frequency list lights up Frequency List.
+- Night mode: the navbar's Database menu has a visible border.
+- Multiplayer: going offline in the lobby shows the "Disconnected from server" dialog, which closes when the connection is back; the offline line no longer adds "(Play works offline)".
+- Home, Tips and About say in a line that, after one visit, Play, the Database and your starred questions work offline.

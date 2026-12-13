@@ -209,7 +209,7 @@
     // counts, and a line saying so, until the connection is back.
     if (typeof navigator !== 'undefined' && navigator.onLine === false) {
       paintRoomLists(null, null);
-      document.getElementById('activeSummary').textContent = "You're offline. Multiplayer needs an internet connection (Play works offline).";
+      document.getElementById('activeSummary').textContent = "You're offline. Multiplayer needs an internet connection.";
       return;
     }
     // Asked again while a request is out: once more when it's back, so a
@@ -244,8 +244,21 @@
     }
   }
 
-  window.addEventListener('online', () => { if (lobbyShowing()) renderRoomLists(true); });
-  window.addEventListener('offline', () => { if (lobbyShowing()) renderRoomLists(true); });
+  // Going offline in the lobby brings up the same "Disconnected from server"
+  // dialog a room shows (December 13, 2026); coming back closes it.
+  const LOBBY_OFFLINE_TEXT = 'Disconnected from server';
+  window.addEventListener('online', () => {
+    if (!lobbyShowing()) return;
+    const el = document.getElementById('alert-modal');
+    const text = document.getElementById('alert-modal-text');
+    if (el && el.classList.contains('show') && text && text.textContent === LOBBY_OFFLINE_TEXT) SBSite.hideModal(el);
+    renderRoomLists(true);
+  });
+  window.addEventListener('offline', () => {
+    if (!lobbyShowing()) return;
+    renderRoomLists(true);
+    SBSite.alert(LOBBY_OFFLINE_TEXT);
+  });
 
   // reg: SBRooms.list()'s answer; probe: the built-in rooms' counts asked
   // directly. Neither yet: the built-in rooms, without counts.
