@@ -1,0 +1,166 @@
+# Reading of every question whose packet printed no science (printed none or other), December 13, 2026 onward, wave by wave (chunks of 300 in id order). Every proposed move, its first reader's reason, the second reader's verdict and the outcome.
+# id|printed|filed|proposed|first reader|second reader|outcome
+# wave 1: chunks 1-15 (4,500 questions)
+1138|other|phys|energy|thorium versus uranium reactors is energy technology|agree|moved to energy
+1149|other|phys|energy|pumped-storage hydropower is an energy system|agree|moved to energy
+1182|other|bio|energy|which biomass is an energy source is energy resources|agree|moved to energy
+1216|other|phys|energy|how a solar power plant makes electricity is power plant technology|agree|moved to energy
+1229|other|phys|energy|which scientist did not contribute is history trivia|agree|moved to energy
+1260|other|chem|energy|fluidized bed combustion is power plant technology|agree|moved to energy
+1261|other|ess|energy|clean coal carbon storage is energy policy and technology|agree|moved to energy
+1285|other|chem|energy|components of fuel cells is a device question|agree|moved to energy
+1307|other|chem|energy|ethanol fuel blends are fuel policy trivia|agree|moved to energy
+1317|other|chem|energy|fuel cell types is a device question|agree|moved to energy
+1350|other|chem|energy|fuel cell efficiency is a device question|agree|moved to energy
+1370|other|chem|energy|battery types as technology|agree|moved to energy
+1392|other|chem|energy|California combustion method is technology and policy|agree|moved to energy
+1403|other|chem|energy|banned gasoline additive is policy trivia|agree|moved to energy
+1435|other|phys|energy|supercapacitor as a device|agree|moved to energy
+1436|other|phys|energy|supercapacitors versus batteries as devices|agree|moved to energy
+1481|other|phys|energy|wind turbine add-on devices is engineering|agree|moved to energy
+1491|other|phys|energy|reactor design advantages is engineering|agree|moved to energy
+1565|other|phys|energy|name of a lab accelerator facility is trivia|agree|moved to energy
+1573|other|phys|energy|microreactors at truck stops is energy technology|agree|moved to energy
+1574|other|phys|energy|microreactor fuel pellets is energy technology|agree|moved to energy
+1718|none|phys|energy|horsepower is a unit convention|agree|moved to energy
+1739|other|phys|energy|reactor types in the US is energy technology|agree|moved to energy
+1740|other|phys|energy|PWR versus BWR advantages is engineering|agree|moved to energy
+1749|other|phys|energy|which power source uses steam turbines is energy technology|agree|moved to energy
+1803|other|phys|energy|wind power energy conversion is energy resources|agree|moved to energy
+1804|other|phys|energy|types of wind turbines is engineering|agree|moved to energy
+1837|other|bio|energy|algae as fuel source is energy resources|agree|moved to energy
+1838|other|bio|energy|algae fuel disadvantage is energy resources|agree|moved to energy
+3375|other|chem|energy|battery replacing NiCd is technology|agree|moved to energy
+5171|other|phys|energy|commercial solar panel efficiency is energy technology|agree|moved to energy
+5643|other|chem|energy|PEM fuel cell limitations is a device question|agree|moved to energy
+5822|other|phys|energy|asks what electronic device a supercapacitor-like composite miniaturizes; a device question|agree|moved to energy
+9190|other|chem|energy|ethanol fuel blend emissions figure is energy policy trivia|agree|moved to energy
+10169|other|bio|energy|BLAST bioinformatics algorithm purpose, like Needleman-Wunsch already filed energy|agree|moved to energy
+10205|none|phys|energy|availability bias is cognitive bias not physics|agree|moved to energy
+10240|none|chem|energy|cryptographic attacks are computer science|agree|moved to energy
+10299|none|bio|math|confounding variable is statistics|agree|moved to math
+10371|none|math|energy|specification gaming is general reasoning not math|agree|moved to energy
+10539|none|math|energy|bounded rationality is economics and decision theory|agree|moved to energy
+10587|none|bio|energy|noncentral fallacy is a reasoning term not biology|agree|moved to energy
+10611|none|bio|energy|scope insensitivity is a cognitive bias not biology|agree|moved to energy
+10707|none|bio|energy|epistemology term not biology|agree|moved to energy
+10444|none|phys|bio|R0 of a virus is epidemiology|agree|moved to bio
+10359|none|ess|bio|human genetic diversity is genetics not earth science|agree|moved to bio
+10276|none|chem|energy|fossil fuel emissions comparison is energy resources|agree|moved to energy
+10360|none|phys|energy|power plant reactor type is energy technology|agree|moved to energy
+10636|none|phys|energy|molten salt reactor design is energy technology|agree|moved to energy
+10468|none|ess|energy|LNG transport hazard is energy resources and safety|agree|moved to energy
+10792|none|ess|energy|Gambler's fallacy is a reasoning-bias term, not Earth science|agree|moved to energy
+10903|none|energy|math|XOR is binary logic arithmetic|agree|moved to math
+11548|other|phys|energy|Asks about transistors as a chip component, technology|agree|moved to energy
+13488|other|phys|energy|name of a device (supercapacitor) as technology|agree|moved to energy
+14098|other|phys|energy|which circuit element underlies digital logic gates is electronics technology|agree|moved to energy
+14697|other|phys|energy|qubit as the unit of quantum computing is computer science|agree|moved to energy
+16097|none|bio|chem|chemical formula of a disaccharide is a chemistry question|agree|moved to chem
+17002|none|chem|ess|feldspar mineral composition is mineralogy|agree|moved to ess
+16345|other|chem|energy|photolithography as a semiconductor manufacturing technique is technology|agree|moved to energy
+17639|other|energy|math|two's complement range is binary arithmetic|agree|moved to math
+18619|other|ess|energy|which energy source depends on time of day is an energy resources question|agree|moved to energy
+19525|other|phys|energy|practical uses of solar energy is energy resources trivia|agree|moved to energy
+19528|other|chem|energy|computer monitor resolution is technology|agree|moved to energy
+19557|other|math|energy|MIDI add-on board is computer technology|agree|moved to energy
+19675|other|ess|energy|time zone count is a convention|agree|moved to energy
+19701|other|ess|phys|thermal conductivity of materials is physics|agree|moved to phys
+19774|other|chem|energy|which energy sources emit nitrogen oxides is energy resources|agree|moved to energy
+19825|none|bio|energy|IF-THEN-ELSE is computer programming|agree|moved to energy
+19931|none|ess|bio|chemosynthesis is a biology process|agree|moved to bio
+19976|other|ess|bio|coelacanth is a living fish species|agree|moved to bio
+20054|other|ess|energy|Paleolithic Age is history trivia|agree|moved to energy
+20060|other|math|energy|FORTRAN variable size is programming|agree|moved to energy
+20062|other|ess|bio|porcupine is an animal|agree|moved to bio
+20063|other|ess|bio|bees and honey is biology|agree|moved to bio
+20151|other|math|energy|ASCII ordering is computer science|agree|moved to energy
+20169|none|math|energy|map projections are a mapping convention|agree|moved to energy
+20183|none|phys|energy|diesel engine is technology|agree|moved to energy
+20317|other|phys|energy|naming convention for a prefix|agree|moved to energy
+20365|none|ess|energy|who applied for a telescope patent is invention trivia|agree|moved to energy
+20374|none|math|energy|calendar history is a convention not math|agree|moved to energy
+20388|none|ess|energy|unit of length history and convention|agree|moved to energy
+20389|none|chem|energy|name-only discoverer question|agree|moved to energy
+20395|none|ess|energy|geography trivia on a mountain range|agree|moved to energy
+20401|none|ess|energy|names of fossil discoverers is trivia|agree|moved to energy
+20406|none|phys|energy|history of a unit definition is a convention|agree|moved to energy
+20535|other|chem|energy|everyday products trivia|agree|moved to energy
+20627|other|phys|energy|devices and solar cell technology|agree|moved to energy
+20946|other|phys|energy|sensor device as technology|agree|moved to energy
+20933|other|chem|energy|natural gas as energy resource|agree|moved to energy
+21544|other|chem|energy|biofuel additive as energy resource|agree|moved to energy
+21943|other|bio|energy|compiler steps are computer science|agree|moved to energy
+21944|other|ess|energy|tree traversal is computer science|agree|moved to energy
+22037|other|bio|energy|Linux directories are computer science|agree|moved to energy
+22059|other|math|energy|processor latency is computer architecture|agree|moved to energy
+22097|other|math|energy|bash commands are computer science|agree|moved to energy
+22184|other|ess|energy|coal ranking as energy resource|agree|moved to energy
+22196|other|phys|energy|transistor as a device|agree|moved to energy
+22352|other|ess|energy|geothermal power plant efficiency is an energy resources question|agree|moved to energy
+22978|other|phys|energy|ampacity is an electrical engineering term|agree|moved to energy
+22979|other|chem|energy|which storage technology is a grid technology question|agree|moved to energy
+23041|none|bio|energy|s-risk is existential risk philosophy|agree|moved to energy
+23042|none|bio|energy|s-risk is existential risk philosophy|agree|moved to energy
+23065|none|phys|energy|utility monster is moral philosophy|agree|moved to energy
+23066|none|bio|energy|repugnant conclusion is moral philosophy|agree|moved to energy
+23102|none|ess|energy|inner alignment is AI safety|agree|moved to energy
+23148|none|math|energy|nonidentity problem is philosophy|agree|moved to energy
+23232|none|math|energy|planning fallacy is a cognitive bias|agree|moved to energy
+23233|none|ess|energy|outside view is a reasoning method|agree|moved to energy
+23257|none|ess|energy|bhangmeter is a weapons detection instrument|agree|moved to energy
+23305|none|bio|energy|embedded agents in AI alignment|agree|moved to energy
+23341|none|bio|energy|Solomonoff induction is AI theory|agree|moved to energy
+23388|none|bio|energy|moral philosophy|agree|moved to energy
+23460|none|phys|energy|weapon engineering component|agree|moved to energy
+23461|none|phys|energy|weapon engineering component|agree|moved to energy
+23497|none|math|energy|population ethics philosophy|agree|moved to energy
+23533|none|bio|energy|AI alignment terminology|agree|moved to energy
+23557|none|phys|ess|global warming of the atmosphere is climate|agree|moved to ess
+23724|none|bio|energy|grey goo is a speculative technology risk|agree|moved to energy
+23725|none|bio|energy|cryonics is a technology trivia question|agree|moved to energy
+23748|none|math|energy|orthogonality thesis is AI safety|agree|moved to energy
+23749|none|math|energy|instrumental convergence is AI safety|agree|moved to energy
+23772|none|ess|energy|global economic growth is economics trivia|agree|moved to energy
+23773|none|bio|energy|negative utilitarianism is philosophy|agree|moved to energy
+23796|none|ess|energy|Great Filter argument is philosophy of risk|agree|moved to energy
+23831|none|math|energy|satisficing utility function is AI and decision theory|agree|moved to energy
+23843|none|ess|energy|anthropic principle is philosophy|agree|moved to energy
+23938|none|math|energy|k-nearest neighbors is computer science|agree|moved to energy
+23985|none|ess|energy|interstellar travel obsolescence postulate is not astronomy|agree|moved to energy
+23973|none|phys|math|Markov process is probability|agree|moved to math
+24285|none|math|energy|demography trivia (UN definition of replacement fertility), not math|agree|moved to energy
+24393|none|bio|energy|induced demand in traffic is an economics and planning concept, not biology|agree|moved to energy
+26145|other|phys|energy|asks which method of energy generation the research applies to; energy resources|agree|moved to energy
+27062|other|phys|energy|name of the other LHC detector is a name-only fact|agree|moved to energy
+27738|other|phys|energy|obstacles to solar cell adoption is technology and energy policy not physics|agree|moved to energy
+28932|other|chem|energy|photolithography is a fabrication technology|agree|moved to energy
+29517|other|phys|energy|parts of a pressurized water reactor is power plant engineering|agree|moved to energy
+29309|other|phys|energy|tokamak plasma confinement shape is fusion reactor engineering|agree|moved to energy
+30972|other|phys|energy|solar cell silicon types as technology|agree|moved to energy
+31119|other|phys|energy|stellarator device for fusion power|agree|moved to energy
+31211|other|phys|energy|fusor as a device|agree|moved to energy
+31243|other|phys|energy|fusion reactor project and energy source|agree|moved to energy
+31276|other|ess|energy|Ogallala aquifer geography trivia|agree|moved to energy
+31465|other|phys|energy|fusion reactor designs as energy technology|agree|moved to energy
+31466|other|phys|energy|fusion device news trivia|agree|moved to energy
+31681|other|ess|energy|fracking consequences as energy policy|agree|moved to energy
+31682|other|ess|energy|renewable energy sources|agree|moved to energy
+31733|other|chem|energy|fuel cell products as a device question|agree|moved to energy
+31734|other|chem|energy|fuel cell membrane as a device question|agree|moved to energy
+31741|other|phys|energy|efficiency of energy conversion devices|agree|moved to energy
+31798|other|phys|energy|fusion rocket propulsion technology|agree|moved to energy
+31808|other|phys|energy|mirrors at solar power stations|agree|moved to energy
+33094|none|chem|energy|temperature scale used in the US as a convention|agree|moved to energy
+33130|none|bio|energy|ethanol crop as energy resource|agree|moved to energy
+33442|other|phys|energy|photovoltaic cells and solar energy generation|agree|moved to energy
+33693|other|phys|energy|which transistor type is the most widely used is device technology|agree|moved to energy
+34156|other|chem|energy|energy cost of recycled versus primary aluminum is an energy resources fact|agree|moved to energy
+34880|other|phys|energy|advantage of molten salt in a reactor is nuclear power technology|agree|moved to energy
+38439|other|chem|energy|which battery type shows the memory effect is device technology|agree|moved to energy
+38440|other|phys|energy|what generator type uses Pu-238 is power technology|agree|moved to energy
+38669|other|phys|energy|which classical logic gate is reversible is computer science|other math reversible means bijective, a logic question on binary inputs and outputs|moved to math (by hand: second reader; a reversible gate is a bijection on binary inputs, logic)
+39148|other|phys|energy|name of a semiconductor device (technology), not a physics idea|agree|moved to energy
+40062|other|chem|energy|asks only for the common lab instrument (lab practice)|agree|moved to energy
+40853|none|phys|energy|solar panels as energy equipment|agree|moved to energy
+40865|other|phys|energy|hydroelectric power as an energy resource|agree|moved to energy
