@@ -508,7 +508,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6735","q":[
 {"i":93295,"s":"phys","f":"MC","qt":"bonus","n":12,"q":"Inside a hollow spherical mass, as you go from the center to the surface, there is","c":{"W":"no gravitational force and no gravitational potential","X":"changing gravitational force and constant gravitational potential","Y":"no gravitational force and constant gravitational potential","Z":"constant gravitational force and changing gravitational potential"},"a":{"t":"no gravitational force and constant gravitational potential","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6736","q":[
-{"i":93296,"s":"phys","f":"MC","qt":"tossup","n":13,"q":"Which of the following substances displays the biggest greenhouse effect in the Earth’s atmosphere?","c":{"W":"carbon dioxide","X":"methane","Y":"water vapor","Z":"dinitrogen tetroxide"},"a":{"t":"water vapor","l":"Y"}}]},
+{"i":93296,"s":"ess","f":"MC","qt":"tossup","n":13,"q":"Which of the following substances displays the biggest greenhouse effect in the Earth’s atmosphere?","c":{"W":"carbon dioxide","X":"methane","Y":"water vapor","Z":"dinitrogen tetroxide"},"a":{"t":"water vapor","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6736","q":[
 {"i":93297,"s":"phys","f":"SA","qt":"bonus","n":14,"q":"The Earth radiates energy away primarily in what type of electromagnetic radiation?","a":{"t":"INFRARED","ac":["infrared light"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6737","q":[
@@ -534,7 +534,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6743","q":[
 {"i":93308,"s":"phys","f":"SA","qt":"tossup","n":25,"q":"Rank the de Broglie wavelengths of the following objects in increasing order by name: baseball moving at low speeds, electron moving at low speeds, electron moving at high speeds.","a":{"t":"BASEBALL MOVING AT LOW SPEEDS, ELECTRON MOVING AT HIGH SPEEDS, ELECTRON MOVING AT LOW SPEEDS"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6743","q":[
-{"i":93309,"s":"phys","f":"SA","qt":"bonus","n":26,"q":"What is the molar mass of heavy water?","a":{"t":"20 GRAMS PER MOLE","ac":["20","20 G/MOL"]}}]},
+{"i":93309,"s":"chem","f":"SA","qt":"bonus","n":26,"q":"What is the molar mass of heavy water?","a":{"t":"20 GRAMS PER MOLE","ac":["20","20 G/MOL"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6744","q":[
 {"i":93311,"s":"phys","f":"SA","qt":"bonus","n":28,"q":"Which of the following devices are considered solid-state? List them by name or number: I) transistor II) vacuum tube III) diode IV) LCD V) hard drive.","a":{"t":"I, III, AND IV","ac":["TRANSISTOR, DIODE, AND LCD","1, 3, 4"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6745","q":[
@@ -826,7 +826,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6819","q":[
 {"i":93450,"s":"phys","f":"SA","qt":"tossup","n":172,"q":"What is the name for the type of electromagnetic radiation emitted by a fast moving charge that is accelerated, typically by a magnetic field?","a":{"t":"SYNCHROTRON RADIATION","ac":["synchrotron emission"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6819","q":[
-{"i":93451,"s":"phys","f":"SA","qt":"bonus","n":173,"q":"What is the name of the paradox that questions the infinite size of the universe by hypothesizing that if this were the case, we would see a star in every single direction, so the night sky would be infinitely lit up by stars in all directions in the sky.","a":{"t":"OLBERS’ PARADOX"}}]},
+{"i":93451,"s":"ess","f":"SA","qt":"bonus","n":173,"q":"What is the name of the paradox that questions the infinite size of the universe by hypothesizing that if this were the case, we would see a star in every single direction, so the night sky would be infinitely lit up by stars in all directions in the sky.","a":{"t":"OLBERS’ PARADOX"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6820","q":[
 {"i":93452,"s":"phys","f":"MC","qt":"tossup","n":174,"q":"What physicist won the Nobel prize in 1902 along with Pieter Zeeman for their joint research into what would become known as the Zeeman effect?","c":{"W":"Hendrik Lorentz","X":"John Strutt","Y":"Joseph Thomson","Z":"Gabriel Lippmann"},"a":{"t":"Hendrik Lorentz","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6820","q":[
@@ -1466,7 +1466,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6987","q":[
 {"i":96338,"s":"phys","f":"SA","qt":"tossup","n":494,"q":"This is a set of individual Galvanic cells placed in series invented in 1800 and was the first electric battery.","a":{"t":"VOLTAIC PILE","ac":["volta's pile"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6987","q":[
-{"i":93759,"s":"phys","f":"MC","qt":"bonus","n":495,"q":"Aluminum foil batteries will produce some electricity, but are not made widely in part because they produce a significant amount of what when in operation?","c":{"W":"Nitrogen gas","X":"Hydrogen gas","Y":"Aluminum oxide","Z":"Ammonia"},"a":{"t":"Hydrogen gas","l":"X"}}]},
+{"i":93759,"s":"chem","f":"MC","qt":"bonus","n":495,"q":"Aluminum foil batteries will produce some electricity, but are not made widely in part because they produce a significant amount of what when in operation?","c":{"W":"Nitrogen gas","X":"Hydrogen gas","Y":"Aluminum oxide","Z":"Ammonia"},"a":{"t":"Hydrogen gas","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6988","q":[
 {"i":93760,"s":"phys","f":"SA","qt":"tossup","n":496,"q":"This is a term used in fluid dynamics to describe the angle between a reference line on a lifting body and the vector representing the relative motion between the lifting body and the fluid through which it is moving. What is this angle called?","a":{"t":"ANGLE OF ATTACK","ac":["aoa"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6988","q":[
@@ -2696,7 +2696,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7308","q":[
 {"i":96365,"s":"phys","f":"MC","qt":"bonus","n":1114,"q":"Which of the following is NOT true regarding emissivity?","c":{"W":"gray bodies always have an emissivity less than 1","X":"emissivity is independent of temperature","Y":"emissivity is dependent on wavelength","Z":"a mirror has low emissivity"},"a":{"t":"emissivity is independent of temperature","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7309","q":[
-{"i":94352,"s":"phys","f":"MC","qt":"tossup","n":1115,"q":"Pure deuterium oxide is better known as","c":{"W":"hard water","X":"soft water","Y":"drinking water","Z":"heavy water"},"a":{"t":"heavy water","l":"Z"}}]},
+{"i":94352,"s":"chem","f":"MC","qt":"tossup","n":1115,"q":"Pure deuterium oxide is better known as","c":{"W":"hard water","X":"soft water","Y":"drinking water","Z":"heavy water"},"a":{"t":"heavy water","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7309","q":[
 {"i":94353,"s":"phys","f":"SA","qt":"bonus","n":1116,"q":"Heavy water tanks contained at the Sudbury Neutrino Observatory in Ontario are used to observe solar neutrinos. Every now and then, when a neutrino passes through this water, it reacts to form what type of famously blue radiation?","a":{"t":"CHERENKOV RADIATION","ac":["cerenkov radiation","cherenkov light"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7310","q":[
@@ -3942,7 +3942,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7652","q":[
 {"i":94936,"s":"phys","f":"MC","qt":"tossup","n":1744,"q":"Who first identified plasma as \"radiant matter?\"","c":{"W":"Crookes","X":"Debye","Y":"Langmuir","Z":"Alfven"},"a":{"t":"Crookes","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7652","q":[
-{"i":94937,"s":"phys","f":"SA","qt":"bonus","n":1745,"q":"What is the region of the Earth’s magnetosphere consisting of low energy plasma?","a":{"t":"PLASMASPHERE","ac":["INNER MAGNETOSPHERE"]}}]},
+{"i":94937,"s":"ess","f":"SA","qt":"bonus","n":1745,"q":"What is the region of the Earth’s magnetosphere consisting of low energy plasma?","a":{"t":"PLASMASPHERE","ac":["INNER MAGNETOSPHERE"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7653","q":[
 {"i":94938,"s":"phys","f":"MC","qt":"tossup","n":1746,"q":"What scientist labeled resinous electricity as negative, thereby giving the electron a negative charge?","c":{"W":"Thomas Edison","X":"Benjamin Franklin","Y":"James Clerk Maxwell","Z":"Andre-Marie Ampere"},"a":{"t":"Benjamin Franklin","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7653","q":[

@@ -1522,11 +1522,11 @@
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5005","q":[
 {"i":95702,"s":"chem","f":"SA","qt":"bonus","n":79,"q":"Name all of the following properties that a superfluid exhibits: 1) extreme surface tension, 2) near-zero viscosity, 3) high electrical conductivity, 4) high thermal conductivity.","a":{"t":"2 AND 4","ac":["NEAR-ZERO VISCOSITY AND HIGH THERMAL CONDUCTIVITY"]}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5006","q":[
-{"i":95703,"s":"chem","f":"MC","qt":"tossup","n":80,"q":"Which type of nuclear reactor does not require a moderator?","c":{"W":"Light Water Reactor","X":"Heavy Water Reactor","Y":"Graphite Moderated Reactor","Z":"Fast Breeder Reactor"},"a":{"t":"Fast Breeder Reactor","l":"Z"}}]},
+{"i":95703,"s":"energy","f":"MC","qt":"tossup","n":80,"q":"Which type of nuclear reactor does not require a moderator?","c":{"W":"Light Water Reactor","X":"Heavy Water Reactor","Y":"Graphite Moderated Reactor","Z":"Fast Breeder Reactor"},"a":{"t":"Fast Breeder Reactor","l":"Z"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5006","q":[
 {"i":95704,"s":"chem","f":"SA","qt":"bonus","n":81,"q":"Name all of the following types of fuel cells that mainly use platinum catalysts: 1) PEMFC, 2) PAFC, 3) DMFC, 4) MCFC.","a":{"t":"1, 2 AND 3","ac":["PEMFC, PAFC AND DMFC"]}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5007","q":[
-{"i":95705,"s":"chem","f":"SA","qt":"tossup","n":82,"q":"Which form of coal has the highest percentage of carbon?","a":{"t":"anthracite","ac":["hard coal"]}}]},
+{"i":95705,"s":"ess","f":"SA","qt":"tossup","n":82,"q":"Which form of coal has the highest percentage of carbon?","a":{"t":"anthracite","ac":["hard coal"]}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5007","q":[
 {"i":96202,"s":"chem","f":"MC","qt":"bonus","n":83,"q":"Which of the following is a salt?","c":{"W":"Water","X":"Soap","Y":"Plastic","Z":"Rust"},"a":{"t":"Soap","l":"X"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5008","q":[
