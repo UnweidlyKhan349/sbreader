@@ -5,7 +5,7 @@
 {"i":55452,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55453,"m":3},
 {"i":55454,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55455,"m":5,"set":{"a.ac":["bombay blood group"]}},
+{"i":55455,"m":5,"set":{"a.ax":["bombay blood group"]}},
 {"i":55457,"m":7,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55458,"m":8},
 {"i":55459,"m":9},
@@ -13,32 +13,32 @@
 {"i":55461,"m":11},
 {"i":55462,"m":12},
 {"i":55463,"m":13,"set":{"q":"What is the units digit of 1^2020 + 2^2020 + 3^2020 + … + 9^2020?"}},
-{"i":55464,"m":14,"set":{"a.ac":["chromosome 21"]}},
+{"i":55464,"m":14,"set":{"a.ax":["chromosome 21"]}},
 {"i":55465,"m":15,"set":{"q":"Identify all of the following proteins that correspond correctly to the disorder caused when they are misfolded: 1) α-synuclein - Alzheimer’s; 2) β amyloid – Parkinson’s; 3) Huntingtin – Huntington’s."}},
-{"i":55466,"m":16,"set":{"a.t":"LINEAR; dsp^3","a.ac":["linear, sp3d"]}},
+{"i":55466,"m":16,"set":{"a.t":"LINEAR; dsp^3","a.ax":["linear, sp3d"]}},
 {"i":55467,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55468,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55469,"m":19},
 {"i":55470,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55471,"m":21,"set":{"a.ac":["120 kg*m^2"]}},
+{"i":55471,"m":21,"set":{"a.ax":["120 kg*m^2"]}},
 {"i":55472,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55473,"m":23,"set":{"q":"For two complementary angles α and β, if sin(α) + sin(β) = 1/3, what is sin^3(α) + sin^3(β)?"}},
-{"i":55474,"m":24,"set":{"a.ac":["EtBr"]}},
+{"i":55474,"m":24,"set":{"a.ax":["EtBr"]}},
 {"i":55475,"m":25},
 {"i":55476,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55477,"m":27,"set":{"q":"Identify all of the following three nickel four coordinate complexes that are tetrahedral: 1) Ni(CN)4^(2-); 2) Ni(CO)4; 3) NiCl4^(2-).","a.ac":["ni(co)4 and nicl4 2-"]}},
+{"i":55477,"m":27,"set":{"q":"Identify all of the following three nickel four coordinate complexes that are tetrahedral: 1) Ni(CN)4^(2-); 2) Ni(CO)4; 3) NiCl4^(2-).","a.ax":["ni(co)4 and nicl4 2-"]}},
 {"i":55478,"m":28},
 {"i":55479,"m":29,"set":{"c.Y":"√(rho)","c.Z":"1/√(rho)","a.t":"1/√(rho)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55480,"m":30},
 {"i":55481,"m":31},
-{"i":55482,"m":32,"set":{"a.t":"√2 / 2","a.ac":["1/√2","1/sqrt(2)"]}},
+{"i":55482,"m":32,"set":{"a.t":"√2 / 2","a.ax":["1/√2","1/sqrt(2)"]}},
 {"i":55483,"m":33},
 {"i":55484,"m":34},
 {"i":55485,"m":35},
 {"i":55486,"m":36,"set":{"q":"What is the formal charge on the nitrogen atom in the isocyanate anion NCO^(-)?"}},
 {"i":55487,"m":37},
-{"i":55488,"m":38,"set":{"a.ac":["dendritic pattern","dendritic drainage"]}},
-{"i":55489,"m":39,"set":{"a.ac":["proxima centauri, vela pulsar, sagittarius a*"]}},
+{"i":55488,"m":38,"set":{"a.ax":["dendritic pattern","dendritic drainage"]}},
+{"i":55489,"m":39,"set":{"a.ax":["proxima centauri, vela pulsar, sagittarius a*"]}},
 {"i":55490,"m":40},
 {"i":55491,"m":41},
 {"i":55492,"m":42},
@@ -46,7 +46,7 @@
 {"i":55494,"m":44,"set":{"a.t":"CETARTIODACTYLA"},"del":["a.ac"]},
 {"i":55495,"m":45},
 {"i":55496,"m":46,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55497,"m":47,"set":{"a.ac":["methyl ethanoate"]}},
+{"i":55497,"m":47,"set":{"a.ax":["methyl ethanoate"]}},
 {"i":55498,"m":48,"set":{"q":"What event occurred around 12,900 years ago as a result of the weakening of the Atlantic meridional overturning circulation, causing a reversal to glacial conditions?"}},
 {"i":55499,"m":49}],
 [
@@ -55,18 +55,18 @@
 {"i":55503,"m":3},
 {"i":55504,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55505,"m":5,"set":{"a.t":"NONE"}},
-{"i":55506,"m":6,"set":{"a.ac":["white dwarf star"]}},
+{"i":55506,"m":6,"set":{"a.ax":["white dwarf star"]}},
 {"i":55507,"m":7},
 {"i":55508,"m":8},
 {"i":55509,"m":9},
 {"i":55510,"m":10},
 {"i":55511,"m":11},
 {"i":55512,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55513,"m":13,"set":{"a.ac":["SHOTGUN SEQUENCING","WGS"]}},
+{"i":55513,"m":13,"set":{"a.ax":["WGS"]}},
 {"i":55514,"m":14},
 {"i":55515,"m":15},
 {"i":55516,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55517,"m":17,"set":{"a.t":"2 AND 3","a.ac":["2, 3"]}},
+{"i":55517,"m":17,"set":{"a.t":"2 AND 3","a.ax":["2, 3"]}},
 {"i":55519,"m":19,"set":{"a.t":"First row: 1, 3; Second row: 3, 1"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55520,"m":20},
 {"i":55521,"m":21},
@@ -80,7 +80,7 @@
 {"i":55529,"m":29},
 {"i":55530,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55531,"m":31,"set":{"q":"A pipe filled with water decreases in elevation by 10 meters, but does not change in the velocity of water in the pipe. If the initial pressure inside the pipe is 3 times 10^5 pascals, what is the pressure of the pipe at the decreased elevation in pascals? The density of water is 1000 kilograms per cubic meter and g equals 10 meters per second squared.","a.t":"4 × 10^5"}},
-{"i":55532,"m":32,"set":{"a.ac":["guanylate cyclase"]}},
+{"i":55532,"m":32,"set":{"a.ax":["guanylate cyclase"]}},
 {"i":55533,"m":33},
 {"i":55534,"m":34},
 {"i":55535,"m":35,"set":{"f":"MC","q":"Which of the following explains why hydrated iron 2+ cations complex more completely with cyanide ions than with chloride ions in aqueous solution?","c":true,"c.W":"Cyanide is a harder lewis base than chloride","c.X":"Cyanide accepts pi electrons while chloride donates pi electrons","c.Y":"Cyanide donates d electrons while chloride accepts d electrons","c.Z":"Cyanide is a poorer leaving group than chloride","a.t":"Cyanide accepts pi electrons while chloride donates pi electrons","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]},
@@ -91,7 +91,7 @@
 {"i":55540,"m":40},
 {"i":55541,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55542,"m":42},
-{"i":55543,"m":43,"set":{"a.ac":["plasmodium falciparum, anopheles"]}},
+{"i":55543,"m":43,"set":{"a.ax":["plasmodium falciparum, anopheles"]}},
 {"i":55544,"m":44},
 {"i":55545,"m":45,"set":{"q":"How many ^(13)C-NMR signals are observed in the spectrum of 3,5 dimethylaniline?"}},
 {"i":55546,"m":46,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -101,10 +101,10 @@
 [
 {"i":55550,"m":0},
 {"i":55551,"m":1},
-{"i":55552,"m":2,"set":{"a.ac":["charles, gay-lussac, boyle"]}},
+{"i":55552,"m":2,"set":{"a.ax":["charles, gay-lussac, boyle"]}},
 {"i":55553,"m":3},
-{"i":55554,"m":4,"set":{"a.ac":["ninety-two"]}},
-{"i":55555,"m":5,"set":{"a.ac":["animal, plant, animal, animal","animal plant animal animal"]}},
+{"i":55554,"m":4,"set":{"a.ax":["ninety-two"]}},
+{"i":55555,"m":5,"set":{"a.ax":["animal, plant, animal, animal","animal plant animal animal"]}},
 {"i":55556,"m":6,"set":{"q":"If a and b are the zeros of f(x) = x^2 + 17x + 20, find the value of a^2 + b^2."}},
 {"i":55557,"m":7,"set":{"q":"Find the derivative at x = 4 for the function f(x) = x^3 + 23x^2 + 56x + 4."}}],
 [
@@ -119,13 +119,13 @@
 {"i":55564,"m":16,"set":{"a.t":"√3"}},
 {"i":55565,"m":17}],
 [
-{"i":71440,"m":18,"set":{"a.ac":["20 g/kg","20 grams per kilogram"]}},
+{"i":71440,"m":18,"set":{"a.ax":["20 g/kg","20 grams per kilogram"]}},
 {"i":71441,"m":19}],
 [
 {"i":55567,"m":21},
 {"i":55568,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55569,"m":23},
-{"i":55570,"m":24,"set":{"a.ac":["precipitate reaction"]}},
+{"i":55570,"m":24,"set":{"a.ax":["precipitate reaction"]}},
 {"i":55571,"m":25},
 {"i":55572,"m":26},
 {"i":55573,"m":27}],
@@ -148,16 +148,16 @@
 {"i":55583,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55584,"m":40,"set":{"q":"The end of a square aluminium rod is placed near a heat source and is at a temperature of 60 degrees celsius. Given that the thermal conductivity of aluminium is 200 J/s*m*°C and the cross sectional area through which heat transfer occurs is 10 cm^2, what is the heat flow, in Joules per second to the nearest whole number, to a point on the rod 15 cm away from the end at a temperature of 55 degrees celsius?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55585,"m":41,"set":{"q":"α-decay will decrease the mass number by x and the atomic number by y. Find the product of x and y."}},
-{"i":55586,"m":42,"set":{"a.t":"Fission","a.ac":["Nuclear Fission","fission reaction"]}}],
+{"i":55586,"m":42,"set":{"a.t":"Fission","a.ax":["Nuclear Fission","fission reaction"]}}],
 [
 {"i":71445,"m":43,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":71446,"m":44,"set":{"a.ac":["wind fetch"]}}],
+{"i":71446,"m":44,"set":{"a.ax":["wind fetch"]}}],
 [
 {"i":55587,"m":45},
-{"i":55588,"m":46,"set":{"a.ac":["para, sym, para","psns, sns, psns"]}},
-{"i":55589,"m":48,"set":{"q":"Find all real solutions of x^3 - 4x^2 - 4x - 5 = 0.","a.ac":["x=5"]}}],
+{"i":55588,"m":46,"set":{"a.ax":["para, sym, para","psns, sns, psns"]}},
+{"i":55589,"m":48,"set":{"q":"Find all real solutions of x^3 - 4x^2 - 4x - 5 = 0.","a.ax":["x=5"]}}],
 [
-{"i":71447,"m":0,"set":{"a.t":"1/m","a.ac":["m^-1","inverse meters","per meter","inverse meter"],"a.rj":["Diopter"]},"sub":{"a":["t","ac","rj"]}}],
+{"i":71447,"m":0,"set":{"a.t":"1/m","a.ac":["m^-1"],"a.ax":["inverse meters","per meter","inverse meter"],"a.rj":["Diopter"]},"sub":{"a":["t","ac","ax","rj"]}}],
 [
 {"i":55590,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
@@ -200,7 +200,7 @@
 [
 {"i":71457,"m":22}],
 [
-{"i":55603,"m":23,"set":{"a.ac":["circle, line, cardioid","circle line cardioid"]}}],
+{"i":55603,"m":23,"set":{"a.ax":["circle, line, cardioid","circle line cardioid"]}}],
 [
 {"i":71458,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
@@ -234,7 +234,7 @@
 [
 {"i":55611,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":22,"q":"What is the molarity of the amount of hydrochloric acid that is present in one liter of water if the ph is 4?","a":true,"a.t":"1.0 × 10^-4","pg":13},"order":["s","f","qt","n","q","a","pg"]}],
 [
-{"i":71466,"m":38,"set":{"a.ac":["barycentre"]}}],
+{"i":71466,"m":38,"set":{"a.ax":["barycentre"]}}],
 [
 {"i":55612,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
@@ -248,7 +248,7 @@
 [
 {"i":71469,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":55615,"m":1,"set":{"a.t":"√3/3","a.ac":["1/sqrt(3)"]}},
+{"i":55615,"m":1,"set":{"a.t":"√3/3","a.ax":["1/sqrt(3)"]}},
 {"i":55616,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":2,"q":"A reaction between the two solutions A and B has a rate constant k of 1. If A increases from 2.0 to 4.0 moles while B is held constant, the reaction rate is doubled. If B increases from 2.0 to 4.0 moles while A is held constant, the reaction rate is quadrupled. What is the order of the reaction?","a":true,"a.t":"3","a.ac":["3rd order"],"pg":2},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":118106,"m":3,"set":{"q":"List the following supercontinents from oldest to newest: I) Laurentia; II) Laurasia; III) Gondwana."}}],
@@ -267,7 +267,7 @@
 [
 {"i":55620,"m":9}],
 [
-{"i":71473,"m":10,"set":{"a.ac":["5p orbital"]}}],
+{"i":71473,"m":10,"set":{"a.ax":["5p orbital"]}}],
 [
 {"i":55621,"m":11,"set":{"f":"SA"}}],
 [
@@ -278,7 +278,7 @@
 [
 {"i":71475,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":55624,"m":17,"set":{"a.ac":["atrium and osculum"]}}],
+{"i":55624,"m":17,"set":{"a.ax":["atrium and osculum"]}}],
 [
 {"i":71476,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
@@ -298,7 +298,7 @@
 [
 {"i":71480,"m":25,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":55629,"m":26,"set":{"a.ac":["double reciprocal plot"]}},
+{"i":55629,"m":26,"set":{"a.ax":["double reciprocal plot"]}},
 {"i":55630,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":16,"q":"Name the third generation quarks in order of increasing mass.","a":true,"a.t":"Bottom, Top","a.ac":["b, t"],"pg":9},"order":["s","f","qt","n","q","a","pg"]},
 {"i":125061,"m":28,"set":{"q":"How many unpaired electrons does an Fe^(3+) ion have?"},"del":["pg"],"order":["qt","n","s","f","q","a"]},
 {"i":55631,"m":29,"set":{"q":"How many total carbons are in the organic compound 1, 1-dichloro-3-ethyl-2,4 dimethylpentane?"}}],
@@ -314,7 +314,7 @@
 {"i":55634,"m":34}],
 [
 {"i":71483,"m":35},
-{"i":71484,"m":37,"set":{"a.ac":["2x"]}},
+{"i":71484,"m":37,"set":{"a.ax":["2x"]}},
 {"i":71485,"m":39}],
 [
 {"i":55637,"m":40,"set":{"a.t":"FUNNEL CLOUD"}}],
@@ -328,7 +328,7 @@
 {"i":55639,"m":44,"set":{"q":"Order the following steps in production of the receptor potential from first to occur to last to occur: I. Transducin activates the enzyme phosphodiesterase II. Na+ channels close when the cGMP detaches III. cis-retinal converted to trans-retinal, and rhodopsin is activated","a.t":"III, I, II"}},
 {"i":55635,"m":36,"set":{"f":"MC","n":null,"q":"Rounded to the nearest ten thousand, what is the distance between a satellite in a geosynchronous orbit and the center of the Earth?","c":true,"c.W":"10,000","c.X":"20,000","c.Y":"30,000","c.Z":"40,000","a.t":"40,000","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
-{"i":55640,"m":0,"set":{"a.ac":["lead-207","lead 207"]},"sub":{"a":["t","ac","rj"]}},
+{"i":55640,"m":0,"set":{"a.ax":["lead-207","lead 207"]},"sub":{"a":["t","ax","rj"]}},
 {"i":55641,"m":1},
 {"i":55642,"m":2},
 {"i":55643,"m":3},
@@ -337,19 +337,19 @@
 {"i":55646,"m":6},
 {"i":55647,"m":7,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55648,"m":8},
-{"i":55649,"m":9,"set":{"a.ac":["o-o, c-c, c=o"]}},
+{"i":55649,"m":9,"set":{"a.ax":["o-o, c-c, c=o"]}},
 {"i":55650,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55651,"m":11,"set":{"a.ac":["superconduction"]}},
+{"i":55651,"m":11,"set":{"a.ax":["superconduction"]}},
 {"i":55652,"m":12},
-{"i":55653,"m":13,"set":{"a.ac":["T. aquaticus"]}},
+{"i":55653,"m":13,"set":{"a.ax":["T. aquaticus"]}},
 {"i":55654,"m":14},
 {"i":55655,"m":15,"set":{"q":"An arithmetic sequence has first term x and xth term x^3 such that the common difference is 30. What is the 15th term in the sequence?","a.t":"425"}},
 {"i":55656,"m":16},
 {"i":55657,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55658,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55659,"m":19,"set":{"a.ac":["octahedron"]}},
+{"i":55659,"m":19,"set":{"a.ax":["octahedron"]}},
 {"i":55660,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55661,"m":21,"set":{"a.t":"1.3 × 10^3","a.ac":["1.3 x 10^3","1.3e3"]}},
+{"i":55661,"m":21,"set":{"a.t":"1.3 × 10^3","a.ax":["1.3 x 10^3","1.3e3"]}},
 {"i":55662,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55663,"m":23},
 {"i":55664,"m":24},
@@ -365,36 +365,36 @@
 {"i":55675,"m":35},
 {"i":55676,"m":36},
 {"i":55677,"m":37},
-{"i":55678,"m":38,"set":{"a.ac":["neutral hydrogen","h i"]},"sub":{"a":["t","ac","rj"]}},
+{"i":55678,"m":38,"set":{"a.ax":["neutral hydrogen","h i"]},"sub":{"a":["t","ax","rj"]}},
 {"i":55679,"m":39},
-{"i":55680,"m":40,"set":{"a.ac":["cerenkov radiation","cherenkov light"]}},
+{"i":55680,"m":40,"set":{"a.ax":["cerenkov radiation","cherenkov light"]}},
 {"i":55681,"m":41},
 {"i":55682,"m":42},
-{"i":55683,"m":43,"set":{"a.ac":["lh, gh"]}},
+{"i":55683,"m":43,"set":{"a.ax":["lh, gh"]}},
 {"i":55684,"m":44,"set":{"q":"What is the geometric mean of the solutions of the cubic equation 2x^3 + 3x^2 - 6x + 54 = 0?"}},
 {"i":55686,"m":46},
-{"i":55687,"m":47,"set":{"a.ac":["hammond-leffler postulate"]}},
-{"i":55688,"m":48,"set":{"a.ac":["neutron degeneracy"]}},
-{"i":55689,"m":49,"set":{"a.t":"2, 1, 3","a.ac":["rock avalanche, mudflow, slump","2 1 3"]}}],
+{"i":55687,"m":47,"set":{"a.ax":["hammond-leffler postulate"]}},
+{"i":55688,"m":48,"set":{"a.ax":["neutron degeneracy"]}},
+{"i":55689,"m":49,"set":{"a.t":"2, 1, 3","a.ax":["rock avalanche, mudflow, slump","2 1 3"]}}],
 [
-{"i":55690,"m":0,"set":{"a.t":"0","a.ac":["neutral"]}},
+{"i":55690,"m":0,"set":{"a.t":"0","a.ax":["neutral"]}},
 {"i":55691,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55692,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55693,"m":3,"set":{"a.ac":["cao and co2"]}},
+{"i":55693,"m":3,"set":{"a.ax":["cao and co2"]}},
 {"i":86017,"m":4},
 {"i":55694,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":86018,"m":7},
-{"i":55695,"m":8,"set":{"a.ac":["fMet","N-formylmethionine"]}},
+{"i":55695,"m":8,"set":{"a.ax":["fMet","N-formylmethionine"]}},
 {"i":55696,"m":9,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55697,"m":10},
 {"i":55698,"m":11,"set":{"q":"Tim accidentally drops his 1kg Earth Science textbook from the roof directly into his pool, which exerts an upwards force of 9.8N on the textbook. Which of the following best describes the velocity of the textbook, assuming it never hits the bottom of the pool?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55699,"m":12,"set":{"a.t":"Equal to the smaller container"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55700,"m":13,"set":{"f":"SA"}},
-{"i":55701,"m":14,"set":{"a.ac":["emission nebula, dark nebula, reflection nebula"]}},
+{"i":55701,"m":14,"set":{"a.ax":["emission nebula, dark nebula, reflection nebula"]}},
 {"i":55702,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":96056,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":9,"q":"Evaluate the definite integral from 0 to π/3 of sec x dx.","a":true,"a.t":"ln(2 + √3)","a.ac":["ln(2+root 3)"],"pg":8},"order":["s","f","qt","n","q","a","pg"]},
 {"i":55705,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55706,"m":19,"set":{"a.ac":["ginkgo"]},"sub":{"a":["t","ac","rj"]}},
+{"i":55706,"m":19,"set":{"a.ax":["ginkgo"]},"sub":{"a":["t","ax","rj"]}},
 {"i":55707,"m":20},
 {"i":55708,"m":21},
 {"i":55709,"m":22,"set":{"q":"Boron nitride forms what class of crystalline solid?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -416,15 +416,15 @@
 {"i":55724,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55725,"m":39},
 {"i":55726,"m":40},
-{"i":55727,"m":41,"set":{"a.ac":["1/2, strong force","1/2 and strong interaction","0.5, strong"]}},
+{"i":55727,"m":41,"set":{"a.ax":["1/2, strong force","1/2 and strong interaction","0.5, strong"]}},
 {"i":55728,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55729,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55730,"m":44,"set":{"a.ac":["coccolithophores and foraminifera"]}},
+{"i":55730,"m":44,"set":{"a.ax":["coccolithophores and foraminifera"]}},
 {"i":55731,"m":45,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55732,"m":46},
-{"i":55733,"m":47,"set":{"a.t":"sin(x) + tan(x)sec(x)","a.ac":["sin(x)+sin(x)sec^2(x)","sin(x)(1+sec^2(x))"]}},
+{"i":55733,"m":47,"set":{"a.t":"sin(x) + tan(x)sec(x)","a.ax":["sin(x)+sin(x)sec^2(x)","sin(x)(1+sec^2(x))"]}},
 {"i":55734,"m":48,"set":{"q":"Name all of the following amino acids that are purely ketogenic. I. Leucine II. Isoleucine III. Lysine IV. Tyrosine"}},
-{"i":55735,"m":49,"set":{"f":"SA","a.ac":["nissl substance","nissl granules","chromatophilic substance"]}}],
+{"i":55735,"m":49,"set":{"f":"SA","a.ax":["nissl substance","nissl granules","chromatophilic substance"]}}],
 [
 {"i":55736,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55737,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -435,7 +435,7 @@
 [
 {"i":71488,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":86019,"m":7,"set":{"a.ac":["law of ellipses"]}},
+{"i":86019,"m":7,"set":{"a.ax":["law of ellipses"]}},
 {"i":55742,"m":8},
 {"i":55743,"m":9},
 {"i":55744,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -446,7 +446,7 @@
 {"i":55749,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":118107,"m":16,"sub":{"a":["t","l"]}}],
 [
-{"i":71489,"m":17,"set":{"a.ac":["draco"]}}],
+{"i":71489,"m":17,"set":{"a.ax":["draco"]}}],
 [
 {"i":55750,"m":18},
 {"i":55751,"m":19,"set":{"a.t":"2√10"}},
@@ -457,15 +457,15 @@
 {"i":55757,"m":25}],
 [
 {"i":71490,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":71491,"m":27,"set":{"a.ac":["braided rivers"]}}],
+{"i":71491,"m":27,"set":{"a.ax":["braided rivers"]}}],
 [
-{"i":55758,"m":28,"set":{"a.ac":["work done"]}},
+{"i":55758,"m":28,"set":{"a.ax":["work done"]}},
 {"i":55759,"m":29},
-{"i":55760,"m":30,"set":{"s":"phys","a.ac":["work done"]}},
+{"i":55760,"m":30,"set":{"s":"phys","a.ax":["work done"]}},
 {"i":55761,"m":31,"set":{"s":"phys"}},
 {"i":55762,"m":32,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":125062,"m":33,"set":{"s":"phys","q":"Scientists at Brookhaven National Lab, Fermi, Lawrence Berkeley National Lab, and others around the world are building new focusing and kicker magnets for the LHC, which increase the chance of potential collisions. Which of the following terms describes the rate at which the particles are made to collide?"},"del":["pg"],"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}},
-{"i":55763,"m":34,"set":{"s":"phys","a.t":"Thermal Pollution","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":55763,"m":34,"set":{"a.t":"Thermal Pollution","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":55764,"m":35,"set":{"s":"ess"}}],
 [
 {"i":86020,"m":0},
@@ -475,19 +475,19 @@
 [
 {"i":55766,"m":3}],
 [
-{"i":71493,"m":4,"set":{"a.ac":["penicillin-binding protein","PBP","DD-transpeptidase"]}}],
+{"i":71493,"m":4,"set":{"a.ax":["penicillin-binding protein","PBP","DD-transpeptidase"]}}],
 [
 {"i":55767,"m":5,"set":{"q":"What is the term for specialized motor cells in leaves that are responsible for rapid contraction and loss of turgor pressure?"}}],
 [
 {"i":71494,"m":6,"set":{"q":"What is the indefinite integral of ln(x)?"}}],
 [
-{"i":55768,"m":7,"set":{"q":"What is the indefinite integral of cos^3(x)?","a.t":"sin(x) - sin^3(x)/3 + C","a.ac":["sin(x)-(1/3)sin^3(x)+C"]}}],
+{"i":55768,"m":7,"set":{"q":"What is the indefinite integral of cos^3(x)?","a.t":"sin(x) - sin^3(x)/3 + C","a.ax":["sin(x)-(1/3)sin^3(x)+C"]}}],
 [
-{"i":71495,"m":8,"set":{"a.ac":["0 J"]}}],
+{"i":71495,"m":8,"set":{"a.ax":["0 J"]}}],
 [
 {"i":86048,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":5,"q":"What is the integral of jerk with respect to time?","a":true,"a.t":"ACCELERATION","pg":2},"order":["s","f","qt","n","q","a","pg"]}],
 [
-{"i":71496,"m":9,"set":{"a.ac":["noncrystalline solids"]}}],
+{"i":71496,"m":9,"set":{"a.ax":["noncrystalline solids"]}}],
 [
 {"i":55769,"m":10}],
 [
@@ -495,11 +495,11 @@
 [
 {"i":55770,"m":12}],
 [
-{"i":71498,"m":13,"set":{"a.ac":["T. aquaticus"]}}],
+{"i":71498,"m":13,"set":{"a.ax":["T. aquaticus"]}}],
 [
 {"i":55771,"m":14,"set":{"a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
-{"i":71499,"m":15,"set":{"a.ac":["no planets"]}}],
+{"i":71499,"m":15,"set":{"a.ax":["no planets"]}}],
 [
 {"i":55772,"m":16}],
 [
@@ -507,7 +507,7 @@
 [
 {"i":55773,"m":18}],
 [
-{"i":71501,"m":19,"set":{"a.ac":["exothermic reaction","exothermic process"]}}],
+{"i":71501,"m":19,"set":{"a.ax":["exothermic reaction","exothermic process"]}}],
 [
 {"i":55774,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
@@ -515,28 +515,28 @@
 [
 {"i":55775,"m":22}],
 [
-{"i":71503,"m":23,"set":{"a.t":"Ubiquinone","a.ac":["Coenzyme Q","CoQ","coq10"]}}],
+{"i":71503,"m":23,"set":{"a.t":"Ubiquinone","a.ax":["Coenzyme Q","CoQ","coq10"]}}],
 [
 {"i":55776,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":71504,"m":25}],
 [
 {"i":55777,"m":26},
-{"i":55778,"m":28,"set":{"q":"What is the term for the relationship where a fungi lives within the leaf of a plant?","a.ac":["endophytic fungus"]}}],
+{"i":55778,"m":28,"set":{"q":"What is the term for the relationship where a fungi lives within the leaf of a plant?","a.ax":["endophytic fungus"]}}],
 [
-{"i":71505,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":16,"q":"Which group of biomolecules have a secondary structure consisting of alpha helices and beta sheets?","c":true,"c.W":"Nucleic acids","c.X":"Lipids","c.Y":"Carbohydrates","c.Z":"Proteins","a":true,"a.t":"Proteins","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
+{"i":71505,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":16,"q":"Which group of biomolecules have a secondary structure consisting of alpha helices and beta sheets?","c":true,"c.W":"Nucleic acids","c.X":"Lipids","c.Y":"Carbohydrates","c.Z":"Proteins","a":true,"a.t":"Proteins","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":55779,"m":29},
 {"i":86021,"m":30},
 {"i":55780,"m":31}],
 [
-{"i":71506,"m":32,"set":{"a.t":"Ca^(2+)","a.ac":["calcium","calcium ions"]}}],
+{"i":71506,"m":32,"set":{"a.t":"Ca^(2+)","a.ax":["calcium","calcium ions"]}}],
 [
-{"i":55781,"m":33,"set":{"a.t":"Pantothenate","a.ac":["vitamin b5","pantothenic acid","b5"]}}],
+{"i":55781,"m":33,"set":{"a.t":"Pantothenate","a.ax":["vitamin b5","pantothenic acid","b5"]}}],
 [
 {"i":71507,"m":34}],
 [
-{"i":55782,"m":35,"set":{"a.t":"3 ONLY","a.ac":["3","continental crust is isostatically adjusted higher than oceanic crust"]}},
+{"i":55782,"m":35,"set":{"a.t":"3 ONLY","a.ax":["3","continental crust is isostatically adjusted higher than oceanic crust"]}},
 {"i":86022,"m":36},
 {"i":55783,"m":37,"set":{"q":"An octahedral complex with a metal center M^(n+) has ammonia ligands, which are then substituted with water ligands. Taking the water ligands to be along the z axis and the ammonia ligands to lie in the xy plane, identify all orbitals that will increase in energy."}}],
 [
@@ -544,17 +544,17 @@
 [
 {"i":55784,"m":39}],
 [
-{"i":71509,"m":40,"set":{"a.ac":["no change","stays the same","unchanged"]}}],
+{"i":71509,"m":40,"set":{"a.ax":["no change","stays the same","unchanged"]}}],
 [
 {"i":55785,"m":41}],
 [
 {"i":71510,"m":42}],
 [
-{"i":55786,"m":43,"set":{"a.ac":["ischaemia"]}}],
+{"i":55786,"m":43,"set":{"a.ax":["ischaemia"]}}],
 [
 {"i":71511,"m":44}],
 [
-{"i":55787,"m":45,"set":{"a.ac":["f(z)=ze^z","z*e^z"]}}],
+{"i":55787,"m":45,"set":{"a.ax":["f(z)=ze^z","z*e^z"]}}],
 [
 {"i":71512,"m":46,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
@@ -566,18 +566,18 @@
 [
 {"i":71290,"m":2}],
 [
-{"i":55790,"m":3,"set":{"a.ac":["faraday's law of induction"]}}],
+{"i":55790,"m":3,"set":{"a.ax":["faraday's law of induction"]}}],
 [
 {"i":71291,"m":4}],
 [
 {"i":55791,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":3,"q":"Which of the following statements about sunspots is false?","c":true,"c.W":"Sunspots are believed to occur when the Sun’s tangled magnetic field rises through the surface","c.X":"Every 11 years, the sunspot cycle repeats with sunspots appearing in the same place on the Sun, compared to the previous cycle","c.Y":"Early in the sunspot cycle, sunspots appear at higher latitudes then move towards lower altitudes as the cycle progresses","c.Z":"Sunspots usually appear in groups","a":true,"a.t":"Every 11 years, the sunspot cycle repeats with sunspots appearing in the same place on the Sun, compared to the previous cycle","a.l":"X","pg":2},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
-{"i":71292,"m":5,"set":{"a.ac":["d cells","islet delta cells"]}}],
+{"i":71292,"m":5,"set":{"a.ax":["d cells","islet delta cells"]}}],
 [
 {"i":55792,"m":6}],
 [
 {"i":71293,"m":7,"set":{"a.t":"7.5"}},
-{"i":71294,"m":9,"set":{"a.ac":["R and C"]}}],
+{"i":71294,"m":9,"set":{"a.ax":["R and C"]}}],
 [
 {"i":55794,"m":10}],
 [
@@ -585,7 +585,7 @@
 {"i":71296,"m":12},
 {"i":71297,"m":13,"set":{"a.t":"sin(x)","a.l":"W"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":55795,"m":14,"set":{"a.t":"18","a.ac":["18pi","18π"]}}],
+{"i":55795,"m":14,"set":{"a.t":"18","a.ac":["18π"],"a.ax":["18pi"]}}],
 [
 {"i":71298,"m":15,"set":{"a.t":"Advection fog"}}],
 [
@@ -602,7 +602,7 @@
 [
 {"i":71302,"m":22}],
 [
-{"i":55800,"m":23,"set":{"a.ac":["left and right subclavian veins"]}}],
+{"i":55800,"m":23,"set":{"a.ax":["left and right subclavian veins"]}}],
 [
 {"i":71303,"m":24,"set":{"a.t":"750"}}],
 [
@@ -614,13 +614,13 @@
 [
 {"i":71305,"m":28},
 {"i":71306,"m":29},
-{"i":71307,"m":30,"set":{"a.ac":["mass, charge, spin"]}}],
+{"i":71307,"m":30,"set":{"a.ax":["mass, charge, spin"]}}],
 [
 {"i":55803,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":17,"q":"If a mouse on a large spinning disk is located at the axis that is spins around and walks towards the edge, name if each of the following values will change I. Angular Momentum of the Mouse-Disk System II. Angular Momentum of the Disk III. Angular Velocity of the Mouse IV. Tangential Acceleration of the bug","a":true,"a.t":"I. will not, II. will, III. will not, IV. will","pg":8},"order":["s","f","qt","n","q","a","pg"]}],
 [
-{"i":71308,"m":31,"set":{"a.ac":["QS"]}}],
+{"i":71308,"m":31,"set":{"a.ax":["QS"]}}],
 [
-{"i":55804,"m":32,"set":{"q":"Sean has shot commissar Ludwig, triggering his fight or flight system. Cortisol, secreted from Adrenal Gland, is released into the bloodstream and picked up by a heart signalling cell. The, this cell secretes a large amount of signalling molecules, communicating with its nearby cells to help increase heart rate. WHat are the two types of signalling involved in this process?","a.ac":["endocrine and paracrine","paracrine, endocrine"]}}],
+{"i":55804,"m":32,"set":{"q":"Sean has shot commissar Ludwig, triggering his fight or flight system. Cortisol, secreted from Adrenal Gland, is released into the bloodstream and picked up by a heart signalling cell. The, this cell secretes a large amount of signalling molecules, communicating with its nearby cells to help increase heart rate. WHat are the two types of signalling involved in this process?","a.ax":["endocrine and paracrine","paracrine, endocrine"]}}],
 [
 {"i":71309,"m":33}],
 [
@@ -628,11 +628,11 @@
 [
 {"i":71310,"m":35,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":86001,"m":37,"set":{"a.ac":["pillow basalt"]}},
+{"i":86001,"m":37,"set":{"a.ax":["pillow basalt"]}},
 {"i":55807,"m":38}],
 [
 {"i":71311,"m":39},
-{"i":71312,"m":40,"set":{"q":"What is the name of the two currents that combine to create the North Pacific current?","a.ac":["kuroshio and oyashio"]}}],
+{"i":71312,"m":40,"set":{"q":"What is the name of the two currents that combine to create the North Pacific current?","a.ax":["kuroshio and oyashio"]}}],
 [
 {"i":55808,"m":42,"set":{"q":"What is the name of the nucleoside that is used to create the 5’ cap for most eukaryotic mRNA transcripts?"}}],
 [
@@ -650,7 +650,7 @@
 [
 {"i":71317,"m":2}],
 [
-{"i":55812,"m":3,"set":{"a.ac":["26 base 8"]}}],
+{"i":55812,"m":3,"set":{"a.ax":["26 base 8"]}}],
 [
 {"i":71318,"m":4},
 {"i":71319,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":3,"q":"What is the name for the effect shown in which a superconductor will expel a magnetic field?","a":true,"a.t":"Meissner-Ochsenfeld effect","a.ac":["Meissner Effect"]},"order":["s","f","qt","n","q","a"]}],
@@ -658,15 +658,15 @@
 {"i":86002,"m":5},
 {"i":55813,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":71320,"m":7,"set":{"a.ac":["parkinson's disease","parkinsons disease"]}}],
+{"i":71320,"m":7,"set":{"a.ax":["parkinson's disease","parkinsons disease"]},"del":["a.ac"]}],
 [
-{"i":55814,"m":8,"set":{"a.ac":["glutamic acid"]}}],
+{"i":55814,"m":8,"set":{"a.ax":["glutamic acid"]}}],
 [
 {"i":71321,"m":9}],
 [
 {"i":55815,"m":10}],
 [
-{"i":71322,"m":11,"set":{"a.ac":["bipolar disorder","bipolar","manic depression"]}}],
+{"i":71322,"m":11,"set":{"a.ax":["bipolar disorder","bipolar","manic depression"]}}],
 [
 {"i":55816,"m":12}],
 [
@@ -693,19 +693,19 @@
 {"i":71328,"m":24,"set":{"q":"What scattering effect affects colloids with light?"}},
 {"i":71329,"m":26}],
 [
-{"i":55823,"m":27,"set":{"a.ac":["PKC"]}}],
+{"i":55823,"m":27,"set":{"a.ax":["PKC"]}}],
 [
-{"i":71330,"m":28,"set":{"a.ac":["aeolian"]}}],
+{"i":71330,"m":28,"set":{"a.ax":["aeolian"]}}],
 [
 {"i":55824,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":16,"q":"Name all of the following pairs of parent material transportation methods and names which are correct. 1) Gravity – Colluvial 2) Through Lakes – Lacustrine 3) By ice – glacial 4) Through Oceans – Alluvial","a":true,"a.t":"1, 2, 3","pg":7},"order":["s","f","qt","n","q","a","pg"]}],
 [
-{"i":71331,"m":29,"set":{"a.ac":["albinism"]}}],
+{"i":71331,"m":29,"set":{"a.ax":["albinism"]}}],
 [
-{"i":55825,"m":30,"set":{"a.ac":["serum albumin","human serum albumin"]}}],
+{"i":55825,"m":30,"set":{"a.ax":["serum albumin","human serum albumin"]}}],
 [
 {"i":71332,"m":31,"set":{"q":"A battery is created from the 2 half cells Fe^(3+)/Fe^(2+) and Ag/Ag^(+), with a standard cell potential of 1.57 V. When the hydrogen ion concentration is increased 10 fold, what is the new cell potential of the battery, assuming all other conditions remain constant?"}}],
 [
-{"i":55826,"m":32,"set":{"a.ac":["delta orbital"]}}],
+{"i":55826,"m":32,"set":{"a.ax":["delta orbital"]}}],
 [
 {"i":71333,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":19,"q":"What is sin^2(15)+cos^2(15)?","a":true,"a.t":"1"},"order":["s","f","qt","n","q","a"]}],
 [
@@ -714,41 +714,41 @@
 {"i":71334,"m":34}],
 [
 {"i":55828,"m":35},
-{"i":118103,"m":36,"set":{"q":"Evaluate (2 + 3i)/(3 + 2i).","a.t":"12/13 + (5/13)i","a.ac":["(12 + 5i)/13"],"pg":2}}],
+{"i":118103,"m":36,"set":{"q":"Evaluate (2 + 3i)/(3 + 2i).","a.t":"12/13 + (5/13)i","a.ax":["(12 + 5i)/13"],"pg":2}}],
 [
 {"i":71335,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":22,"q":"What is the velocity of the center of mass after a 50 kg object initially at rest explodes into 4 equal sized pieces each of which have no angular momentum around the axis?","a":true,"a.t":"0","a.ac":["0 m/s"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":55829,"m":38,"set":{"a.t":"ANGULAR MOMENTUM"}},
 {"i":125064,"m":39,"del":["pg"],"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":55830,"m":40},
-{"i":125065,"m":41,"set":{"a.t":"5/2 R","a.ac":["2.5R","2.5 R"]},"del":["pg"],"order":["qt","n","s","f","q","a"]}],
+{"i":125065,"m":41,"set":{"a.t":"5/2 R","a.ax":["2.5R","2.5 R"]},"del":["pg"],"order":["qt","n","s","f","q","a"]}],
 [
-{"i":71336,"m":43,"set":{"a.ac":["Hematopoietin","EPO"]}}],
+{"i":71336,"m":43,"set":{"a.ax":["EPO"]}}],
 [
-{"i":55832,"m":44,"set":{"a.ac":["CF"]}}],
+{"i":55832,"m":44,"set":{"a.ax":["CF"]}}],
 [
 {"i":55833,"m":1},
-{"i":55834,"m":3,"set":{"a.ac":["zeroth"]}},
+{"i":55834,"m":3,"set":{"a.ax":["zeroth"]}},
 {"i":55835,"m":4},
-{"i":55836,"m":6,"set":{"a.t":"NONE","a.ac":["none of them"]}},
+{"i":55836,"m":6,"set":{"a.t":"NONE","a.ax":["none of them"]}},
 {"i":55837,"m":8},
 {"i":55838,"m":10},
 {"i":55839,"m":12},
-{"i":55840,"m":14,"set":{"a.ac":["1:1"]}},
+{"i":55840,"m":14,"set":{"a.ax":["1:1"]}},
 {"i":55841,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":9,"q":"What formation occurs as large masses of granite are exposed and the upper layers sheet off in onion like layers?","a":true,"a.t":"Exfoliation dome","pg":5},"order":["s","f","qt","n","q","a","pg"]},
-{"i":55842,"m":17,"set":{"a.t":"x=5e^(−bt)","a.ac":["x(t)=5e^(-bt)"]}},
-{"i":55843,"m":19,"set":{"a.ac":["programmed cell death"]}},
-{"i":55844,"m":21,"set":{"a.ac":["sodium nitrite"]}},
-{"i":55845,"m":23,"set":{"a.ac":["33.4 kpa","3.34 × 10^4 pa"]}},
+{"i":55842,"m":17,"set":{"a.t":"x=5e^(−bt)","a.ax":["x(t)=5e^(-bt)"]}},
+{"i":55843,"m":19,"set":{"a.ax":["programmed cell death"]}},
+{"i":55844,"m":21,"set":{"a.ax":["sodium nitrite"]}},
+{"i":55845,"m":23,"set":{"a.ax":["33.4 kpa","3.34 × 10^4 pa"]}},
 {"i":55846,"m":24,"set":{"c.Z":"Environmental lapse rate is less than wet adiabatic lapse rate"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55847,"m":26},
 {"i":55848,"m":28},
 {"i":55849,"m":30,"set":{"q":"Identify all of the following three factors that would increase the C-N bond stretching frequency in the Fe(CN)6^(4-) ion: I. Oxidizing Fe(II) to Fe(III) with DDQ II. Substituting half the CN^(-) ligands with H2O ligands III. Replacing Fe(II) with Ni(II)"}},
-{"i":55850,"m":32,"set":{"a.t":"7.5 × 10^6 m/s","a.ac":["7500000 m/s"]}},
+{"i":55850,"m":32,"set":{"a.t":"7.5 × 10^6 m/s","a.ax":["7500000 m/s"]}},
 {"i":55851,"m":34},
-{"i":55852,"m":36,"set":{"a.ac":["t tauri"]}},
-{"i":55853,"m":38,"set":{"a.ac":["X chromosome and Xist gene"]}},
-{"i":55854,"m":40,"set":{"q":"In Fe3O4, the 4 O atoms are arranged in a face-centered cubic arrangement, while the Fe^(2+) and Fe^(3+) occupy tetrahedral and octahedral holes based on their size. What fraction of the octahedral holes are occupied in this structure?","a.t":"1/2","a.ac":["½","0.5"]}},
+{"i":55852,"m":36,"set":{"a.ax":["t tauri"]}},
+{"i":55853,"m":38,"set":{"a.ax":["X chromosome and Xist gene"]}},
+{"i":55854,"m":40,"set":{"q":"In Fe3O4, the 4 O atoms are arranged in a face-centered cubic arrangement, while the Fe^(2+) and Fe^(3+) occupy tetrahedral and octahedral holes based on their size. What fraction of the octahedral holes are occupied in this structure?","a.t":"1/2","a.ac":["½"],"a.ax":["0.5"]}},
 {"i":55855,"m":42},
 {"i":55856,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55857,"m":46,"set":{"q":"What is the sum of the cubes of the roots of the polynomial x^3 - 1 = 0?","a.t":"3"}}],
@@ -757,9 +757,9 @@
 [
 {"i":55858,"m":1,"set":{"q":"Jinwoo observes a lightning bolt where 30 coulombs of charge move through a potential difference of 1 × 10^8 volts, in 2.0 × 10^-2 seconds. What is the energy, in joules, released by the lightning bolt in the process?","a.t":"3 × 10^9 J"}}],
 [
-{"i":71338,"m":2,"set":{"a.ac":["statement 2 only"]}}],
+{"i":71338,"m":2,"set":{"a.ax":["statement 2 only"]}}],
 [
-{"i":55859,"m":3,"set":{"a.ac":["inflation, recombination, reionization"]}}],
+{"i":55859,"m":3,"set":{"a.ax":["inflation, recombination, reionization"]}}],
 [
 {"i":71339,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":3,"q":"Give the scientific name for the gram negative bacteria that is responsible for most peptic ulcers found within the human body.","a":true,"a.t":"Helicobacter Pylori","a.ac":["H. pylori"]},"order":["s","f","qt","n","q","a"]}],
 [
@@ -787,12 +787,12 @@
 {"i":71344,"m":17}],
 [
 {"i":55867,"m":18},
-{"i":96057,"m":19,"set":{"q":"Evaluate the integral of x^3 cos(x^4 + 2) dx.","a.t":"(1/4) sin(x^4 + 2) + C","a.ac":["sin(x^4 + 2)/4 + C"],"pg":10}},
+{"i":96057,"m":19,"set":{"q":"Evaluate the integral of x^3 cos(x^4 + 2) dx.","a.t":"(1/4) sin(x^4 + 2) + C","a.ax":["sin(x^4 + 2)/4 + C"],"pg":10}},
 {"i":55868,"m":20,"set":{"q":"What is the volume of the solid of revolution formed when f(x) = e^x is rotated around the y-axis on the interval [2,5]? Express your answer in terms of e and pi.","a.t":"8πe^5 − 2πe^2"}}],
 [
 {"i":71345,"m":21,"set":{"s":"bio","a.t":"Opsonization is an important method of antibody mediated antigen disposal that promotes phagocytosis"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":55869,"m":22,"set":{"s":"phys","c.X":"In a passive solar home, the whole house acts as a solar collector"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":55869,"m":22,"set":{"c.X":"In a passive solar home, the whole house acts as a solar collector"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":71346,"m":23}],
 [
@@ -804,9 +804,9 @@
 [
 {"i":71348,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":55872,"m":27,"set":{"a.t":"POMC","a.ac":["pro-opiomelanocortin","proopiomelanocortin"]}}],
+{"i":55872,"m":27,"set":{"a.t":"POMC","a.ax":["pro-opiomelanocortin","proopiomelanocortin"]}}],
 [
-{"i":71349,"m":28,"set":{"a.ac":["TMS","Si(CH3)4"]}}],
+{"i":71349,"m":28,"set":{"a.ax":["TMS","Si(CH3)4"]}}],
 [
 {"i":55873,"m":29},
 {"i":55874,"m":31,"set":{"q":"What is the area under the curve of the function x^2 e^(x^3) on the interval [2, 3]? Express your answer in terms of e.","a.t":"(1/3)e^27 − (1/3)e^8"}}],
@@ -835,9 +835,9 @@
 [
 {"i":71355,"m":43}],
 [
-{"i":55881,"m":44,"set":{"a.t":"172 meters","a.ac":["172","172 m"]}},
+{"i":55881,"m":44,"set":{"a.t":"172 meters","a.ax":["172","172 m"]}},
 {"i":55882,"m":45,"set":{"s":"chem"}},
-{"i":55883,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":25,"q":"What is the name of the combustion technology that uses limestone and air inside a boiler and cleans the coal as it burns?","a":true,"a.t":"Fluidized Bed Combustor","a.ac":["FBC","fluidized bed combustion","fluidised bed combustor"],"pg":12},"order":["s","f","qt","n","q","a","pg"]}],
+{"i":55883,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":25,"q":"What is the name of the combustion technology that uses limestone and air inside a boiler and cleans the coal as it burns?","a":true,"a.t":"Fluidized Bed Combustor","a.ac":["FBC","fluidized bed combustion","fluidised bed combustor"],"pg":12},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":71356,"m":0}],
 [
@@ -850,15 +850,15 @@
 {"i":71358,"m":4,"set":{"a.t":"II, III, I"}}],
 [
 {"i":55886,"m":5,"set":{"q":"Which of the following combinations of wavelength, λ, and amplitude, A, of an ocean wave would cause the wave to break?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55887,"m":7,"set":{"q":"Find the derivative of x^x","a.t":"x^x(ln(x) + 1)","a.ac":["x^x ln(x) + x^x"]}}],
+{"i":55887,"m":7,"set":{"q":"Find the derivative of x^x","a.t":"x^x(ln(x) + 1)","a.ax":["x^x ln(x) + x^x"]}}],
 [
 {"i":71359,"m":8}],
 [
 {"i":55888,"m":9}],
 [
-{"i":71360,"m":10,"set":{"a.ac":["helium nucleus"]}}],
+{"i":71360,"m":10,"set":{"a.ax":["helium nucleus"]}}],
 [
-{"i":55889,"m":11,"set":{"a.t":"640 N","a.ac":["640","640 newtons"]}}],
+{"i":55889,"m":11,"set":{"a.t":"640 N","a.ax":["640","640 newtons"]}}],
 [
 {"i":71361,"m":12,"set":{"a.t":"0"}}],
 [
@@ -866,18 +866,18 @@
 [
 {"i":71362,"m":14,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":55891,"m":15,"set":{"a.t":"II, I, III","a.ac":["bytownite, labradorite, albite","2 1 3"],"a.rj":["iii i ii"]}},
+{"i":55891,"m":15,"set":{"a.t":"II, I, III","a.ax":["bytownite, labradorite, albite","2 1 3"],"a.rj":["iii i ii"]}},
 {"i":55892,"m":17,"set":{"q":"Find minimum value of x^2 + 4y^2 given that x + y = 5;"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":71363,"m":18}],
 [
-{"i":55893,"m":19,"set":{"a.ac":["SCN","suprachiasmatic nucleus (SCN)"]}}],
+{"i":55893,"m":19,"set":{"a.ax":["suprachiasmatic nucleus (SCN)"]}}],
 [
 {"i":71364,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":55894,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":11,"q":"Jim and Tim work at the LHC and stumble upon a decay channel where two muons and two antimuons were produced. Which of the following particles could Jim and Tim have found the decay channel for?","c":true,"c.W":"Higgs boson","c.X":"W plus boson","c.Y":"W minus boson","c.Z":"Z boson","a":true,"a.t":"Higgs boson","a.l":"W","pg":6},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
-{"i":71365,"m":21,"set":{"a.ac":["isobutane, butane, 1-propanol"]}}],
+{"i":71365,"m":21,"set":{"a.ax":["isobutane, butane, 1-propanol"]}}],
 [
 {"i":55895,"m":22}],
 [
@@ -893,9 +893,9 @@
 [
 {"i":55898,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":15,"q":"Name all of the following parts of a child or adult brain that develop from the hindbrain in the embryo: I. Pons II. Cerebrum III. Cerebellum IV. Medulla Oblongata","a":true,"a.t":"I, III, IV (PONS, CEREBELLUM, MEDULLA OBLONGATA)","pg":8},"order":["s","f","qt","n","q","a","pg"]}],
 [
-{"i":71369,"m":28,"set":{"a.ac":["0.87c"]}}],
+{"i":71369,"m":28,"set":{"a.ax":["0.87c"]}}],
 [
-{"i":55899,"m":29,"set":{"a.ac":["einstein's equivalence principle"]}},
+{"i":55899,"m":29,"set":{"a.ax":["einstein's equivalence principle"]}},
 {"i":86005,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55900,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":17,"q":"Given that the heat of formation for one mole of NO2(g) is +33.9 kJ/mol and that the heat of formation for one mole of NO(g) is +90.4 kJ/mol, what is ΔH of the synthesis reaction between NO and O2 that produces 1 mole of NO2?","a":true,"a.t":"-56.5 kJ/mol","pg":9},"order":["s","f","qt","n","q","a","pg"]}],
 [
@@ -929,7 +929,7 @@
 [
 {"i":71377,"m":0}],
 [
-{"i":55909,"m":1,"set":{"a.ac":["u, d, s, c, b, t"]}},
+{"i":55909,"m":1,"set":{"a.ax":["u, d, s, c, b, t"]}},
 {"i":125072,"m":2,"del":["pg"],"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":55910,"m":3}],
 [
@@ -939,11 +939,11 @@
 [
 {"i":71379,"m":6,"set":{"c.W":"[-2π, 2π]","c.X":"[-π, π]","c.Y":"[-π/2, π/2]","c.Z":"[-π/4, π/4]"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":55912,"m":7,"set":{"a.t":"2 + √3","a.ac":["(√3 + 3)/(3 − √3)"]}}],
+{"i":55912,"m":7,"set":{"a.t":"2 + √3","a.ax":["(√3 + 3)/(3 − √3)"]}}],
 [
 {"i":71380,"m":8,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":55913,"m":9,"set":{"a.ac":["vascular cambium"]}},
+{"i":55913,"m":9,"set":{"a.ax":["vascular cambium"]}},
 {"i":86006,"m":10},
 {"i":55914,"m":11},
 {"i":86007,"m":12},
@@ -952,12 +952,12 @@
 {"i":71381,"m":14}],
 [
 {"i":55916,"m":15,"set":{"q":"The period of a binary system with stars A and B is 4 yrs, and the semimajor axis of the ellipse they form is 8 AU. Given that the mass of star A is .75 solar masses, what is the mass of star B?","a.t":"31.25"}},
-{"i":118104,"m":16,"set":{"q":"Differentiate y = x^(1/n) with respect to x.","a.t":"(1/n)x^((1 − n)/n)","a.ac":["(1/n)x^(1/n − 1)"]}},
+{"i":118104,"m":16,"set":{"q":"Differentiate y = x^(1/n) with respect to x.","a.t":"(1/n)x^((1 − n)/n)","a.ax":["(1/n)x^(1/n − 1)"]}},
 {"i":55917,"m":17}],
 [
 {"i":71382,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":10,"q":"When epinephrine binds with the membrane receptor, what is the second messenger produced from adenylyl cyclase that relays the signal to cause glycogen breakdown?","a":true,"a.t":"Cyclic AMP","a.ac":["3',5'-cyclic AMP"]},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":55918,"m":18,"set":{"a.t":"Protein Kinase C and Ca^(2+)","a.ac":["PKC and calcium","protein kinase C and calcium"]}}],
+{"i":55918,"m":18,"set":{"a.t":"Protein Kinase C and Ca^(2+)","a.ax":["PKC and calcium","protein kinase C and calcium"]}}],
 [
 {"i":71383,"m":19},
 {"i":71384,"m":21}],
@@ -976,7 +976,7 @@
 [
 {"i":71387,"m":-1,"set":{"s":"phys","f":"MC","qt":"tossup","n":16,"q":"Which of the following orders the 4 fundamental forces from weakest to strongest?","c":true,"c.W":"Gravity, Weak, Strong, Electromagnetic","c.X":"Weak, Gravity, Electromagnetic, Strong","c.Y":"Gravity, Weak, Electromagnetic, Strong","c.Z":"Gravity, Electromagnetic, Weak, Strong","a":true,"a.t":"Gravity, Weak, Electromagnetic, Strong","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":55924,"m":29,"set":{"a.ac":["124 m/h and 20 m/h","124, 20","124 and 20"]}},
+{"i":55924,"m":29,"set":{"a.ax":["124 m/h and 20 m/h","124, 20","124 and 20"]}},
 {"i":55925,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":17,"q":"How many sigma and pi bonds respectively are present within one molecule of 2-pentene?","a":true,"a.t":"14 sigma, 1 pi","a.ac":["14, 1"],"pg":9},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":71389,"m":31,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
@@ -994,7 +994,7 @@
 [
 {"i":71392,"m":37}],
 [
-{"i":55930,"m":38,"set":{"a.ac":["evaporation and melting","evaporation, melting"]}}],
+{"i":55930,"m":38,"set":{"a.ax":["evaporation and melting","evaporation, melting"]}}],
 [
 {"i":71393,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
@@ -1008,7 +1008,7 @@
 [
 {"i":71395,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":55934,"m":1,"set":{"q":"For a mixture between two metals A and B, a graph is plotted of the mole fraction of A versus temperature with the liquid curves for A and B and the solid curve for the alloy. All three of these curves intersect at a point where the mole fraction of A is 25%. Answer the following two questions: 1) What is the name for the common point of intersection where the alloy freezes at a uniform constant temperature? 2) If metal A has a molar mass of 60 grams per mole and metal B has a molar mass of 120 grams per mole, what is the mass percentage of metal A to the nearest whole number?","a.t":"1) Eutectic point; 2) 14%","a.ac":["eutectic, 14%"]}}],
+{"i":55934,"m":1,"set":{"q":"For a mixture between two metals A and B, a graph is plotted of the mole fraction of A versus temperature with the liquid curves for A and B and the solid curve for the alloy. All three of these curves intersect at a point where the mole fraction of A is 25%. Answer the following two questions: 1) What is the name for the common point of intersection where the alloy freezes at a uniform constant temperature? 2) If metal A has a molar mass of 60 grams per mole and metal B has a molar mass of 120 grams per mole, what is the mass percentage of metal A to the nearest whole number?","a.t":"1) Eutectic point; 2) 14%","a.ax":["eutectic, 14%"]}}],
 [
 {"i":71396,"m":2}],
 [
@@ -1038,21 +1038,21 @@
 [
 {"i":71402,"m":14}],
 [
-{"i":55942,"m":15,"set":{"a.t":"1 AND 3","a.ac":["1, 3","1 3","decreasing the length and increasing the principal quantum number"]}},
+{"i":55942,"m":15,"set":{"a.t":"1 AND 3","a.ax":["1, 3","1 3","decreasing the length and increasing the principal quantum number"]}},
 {"i":86010,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":10,"q":"Order the following 3 minerals in order of increasing hardness? 1. Diamond 2. Talc 3. Quartz","a":true,"a.t":"2, 3, 1","pg":6},"order":["s","f","qt","n","q","a","pg"]},
-{"i":55943,"m":16,"set":{"a.ac":["cyanite"]}}],
+{"i":55943,"m":16,"set":{"a.ax":["cyanite"]}}],
 [
 {"i":71403,"m":17,"set":{"q":"Identify all of the following species that can form intramolecular hydrogen bonds with other identical species: 1. NH4^+ 2. CH3F 3. HF"}},
 {"i":71404,"m":19}],
 [
 {"i":55945,"m":20}],
 [
-{"i":71405,"m":21,"set":{"a.ac":["tangent theta"]}},
+{"i":71405,"m":21,"set":{"a.ax":["tangent theta"]}},
 {"i":71406,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":55947,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":71407,"m":25,"set":{"a.ac":["polarity chrons"]}}],
+{"i":71407,"m":25,"set":{"a.ax":["polarity chrons"]}}],
 [
 {"i":55948,"m":26,"set":{"q":"What is the name of the long thin crystals that typically have an unusually large crystal size, as well as high concentration of valuable minerals?"}}],
 [
@@ -1064,7 +1064,7 @@
 {"i":86012,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55951,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":18,"q":"Answer the following 3 questions about an orbital with a principal quantum number of 3: 1. How many possible values for the azimuthal or angular momentum quantum number are there? 2. How many possible values for the magnetic quantum number are there? 3. What are all of the possible values for the spin quantum number?","a":true,"a.t":"3, 5, -½ and +½","pg":10},"order":["s","f","qt","n","q","a","pg"]}],
 [
-{"i":71409,"m":32,"set":{"q":"Oh no! Gideon has been separated from his one true love neo by a massive mountain that is impassable. Over time, Gideon and Neo’s populations genetically separated creating two separate species. Which type of speciation is this?","a.ac":["geographic speciation"]}}],
+{"i":71409,"m":32,"set":{"q":"Oh no! Gideon has been separated from his one true love neo by a massive mountain that is impassable. Over time, Gideon and Neo’s populations genetically separated creating two separate species. Which type of speciation is this?","a.ax":["geographic speciation"]}}],
 [
 {"i":55952,"m":33}],
 [
@@ -1080,7 +1080,7 @@
 [
 {"i":55955,"m":39}],
 [
-{"i":71413,"m":40,"set":{"a.ac":["10/e0"]}}],
+{"i":71413,"m":40,"set":{"a.ax":["10/e0"]}}],
 [
 {"i":55956,"m":41,"set":{"q":"Which of the following is equivalent to the permittivity of free space?","c":true,"c.W":"mu * c^2","c.X":"1/(mu*c^2)","c.Y":"1/(mu^2 * c^2)","c.Z":"1/√(mu*c)","a.t":"1/(mu*c^2)","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
@@ -1088,13 +1088,13 @@
 [
 {"i":55957,"m":43}],
 [
-{"i":71415,"m":44,"set":{"a.ac":["glaze ice"]}}],
+{"i":71415,"m":44,"set":{"a.ax":["glaze ice"]}}],
 [
-{"i":55958,"m":45,"set":{"a.ac":["nakaya snow crystal morphology diagram"]}}],
+{"i":55958,"m":45,"set":{"a.ax":["nakaya snow crystal morphology diagram"]}}],
 [
 {"i":71416,"m":0,"set":{"q":"Give the phenomena by which homologous chromosomes pair during meiosis before crossing over?"}}],
 [
-{"i":55959,"m":1,"set":{"a.t":"2 and 3","a.ac":["2, 3"]}}],
+{"i":55959,"m":1,"set":{"a.t":"2 and 3","a.ax":["2, 3"]}}],
 [
 {"i":71417,"m":2,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
@@ -1134,19 +1134,19 @@
 [
 {"i":71426,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":55969,"m":21,"set":{"a.ac":["muscle fiber","myocyte"]}}],
+{"i":55969,"m":21,"set":{"a.ax":["muscle fiber","myocyte"]}}],
 [
 {"i":71427,"m":22}],
 [
-{"i":55970,"m":23,"set":{"a.ac":["metasomatic metamorphism"]}}],
+{"i":55970,"m":23,"set":{"a.ax":["metasomatic metamorphism"]}}],
 [
 {"i":71428,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":55971,"m":25,"set":{"a.t":"2√3/3","a.ac":["2/sqrt(3)"]}}],
+{"i":55971,"m":25,"set":{"a.t":"2√3/3","a.ax":["2/sqrt(3)"]}}],
 [
 {"i":71429,"m":26}],
 [
-{"i":55972,"m":27,"set":{"a.ac":["0.2 rad/s"]}},
+{"i":55972,"m":27,"set":{"a.ax":["0.2 rad/s"]}},
 {"i":86013,"m":28,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55973,"m":29,"set":{"q":"The reversible oxidation of Ce^(3+) to Ce^(4+), with standard potential –1.7 V, is performed against a reference hydrogen electrode held at a pH of 0 with an applied potential difference that increases linearly with time. The absorbance of Ce^(4+) is monitored throughout the experiment with a spectrophotometer. Identify all of the following three statements that are true: I. The absorbance of the solution increases linearly with time II. The absorbance is maximal when the applied potential is 1.7 V III. The pH of the solution increases"}}],
 [
@@ -1159,13 +1159,13 @@
 [
 {"i":71432,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":55977,"m":37,"set":{"a.ac":["increasing temperature"]}}],
+{"i":55977,"m":37,"set":{"a.ax":["increasing temperature"]}}],
 [
 {"i":71433,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":20,"q":"Identify all of the following three models in which the HOMO-LUMO gap increases in energy with increasing principal quantum number: I. Bohr hydrogen atom II. 1-dimensional box III. Spherical potential well","a":true,"a.t":"II, III"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":55978,"m":38}],
 [
-{"i":71434,"m":39,"set":{"a.t":"NAD+","a.ac":["NAD","NAD plus","nicotinamide adenine dinucleotide"]},"sub":{"a":["t","ac","rj"]}}],
+{"i":71434,"m":39,"set":{"a.t":"NAD+","a.ax":["NAD","NAD plus","nicotinamide adenine dinucleotide"]},"sub":{"a":["t","ax","rj"]}}],
 [
 {"i":55979,"m":40}],
 [

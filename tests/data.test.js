@@ -45,7 +45,7 @@ test('every record has the fields and values the site expects', () => {
 // bank writes everything on one line (matrices as "first row 2, 3, 4, ...").
 test('no text field holds a control character', () => {
   const CONTROL = /[\u0000-\u001f]/;
-  const texts = (q) => [q.t, q.rl, q.q, ...Object.values(q.c || {}), q.a.t, ...(q.a.ac || []), ...(q.a.rj || [])];
+  const texts = (q) => [q.t, q.rl, q.q, ...Object.values(q.c || {}), q.a.t, ...(q.a.ac || []), ...(q.a.ax || []), ...(q.a.rj || [])];
   const found = check(raw, {
     'control character in text': (q) => texts(q).some((s) => typeof s === 'string' && CONTROL.test(s)),
   });

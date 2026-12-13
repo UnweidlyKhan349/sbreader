@@ -2204,7 +2204,7 @@
       // field, which is sometimes truncated in the source data - see
       // SBData.answerDisplayText.
       answerText: SBData.answerDisplayText(full), letter: full.answer.letter || null,
-      accept: full.answer.accept, reject: full.answer.reject,
+      accept: SBData.shownAccepts(full.answer), reject: full.answer.reject,
       // The packet link is sent with the answer, not with the question,
       // so nobody can open the packet before the answer is shown.
       sourceUrl: full.sourceUrl || null,

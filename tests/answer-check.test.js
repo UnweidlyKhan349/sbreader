@@ -450,7 +450,7 @@ test('long answers to many-part keys grade quickly', () => {
   const noise = Array.from({ length: 24 }, (_, i) => 'word' + i).join(' ');
   let slowest = 0;
   for (const q of keys) {
-    const question = { question: q.q, format: 'SA', choices: null, answer: { text: q.a.t, letter: null, accept: q.a.ac || [], reject: q.a.rj || [] } };
+    const question = { question: q.q, format: 'SA', choices: null, answer: { text: q.a.t, letter: null, accept: [...(q.a.ac || []), ...(q.a.ax || [])], reject: q.a.rj || [] } };
     const start = Date.now();
     checkAnswer(question, noise);
     slowest = Math.max(slowest, Date.now() - start);

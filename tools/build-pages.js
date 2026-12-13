@@ -58,7 +58,7 @@ function packetBody(t, p, n) {
       + `<div class="q-text">${escapeHtml(String(q.num || i + 1))}. ${SBData.readoutHTML(q)}</div>`
       + (q.visual ? figures(q) : '')
       + (q.choices ? `<div>${['W', 'X', 'Y', 'Z'].filter((L) => q.choices[L]).map((L) => `${L}) ${SBData.renderMathHTML(q.choices[L])}`).join('<br>')}</div>` : '')
-      + `<div>ANSWER: ${SBData.answerLineHTML(SBData.answerDisplayText(q), a.letter, a.accept, a.reject).replace(/^Answer: /, '')}</div>`
+      + `<div>ANSWER: ${SBData.answerLineHTML(SBData.answerDisplayText(q), a.letter, SBData.shownAccepts(a), a.reject).replace(/^Answer: /, '')}</div>`
       + '</div>';
   }).join('<hr>');
   return html;

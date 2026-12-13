@@ -59,7 +59,7 @@
 
   function historyCard(q, opts) {
     opts = opts || {};
-    const a = opts.answer || { text: SBData.answerDisplayText(q), letter: q.answer && q.answer.letter, accept: q.answer && q.answer.accept, reject: q.answer && q.answer.reject };
+    const a = opts.answer || { text: SBData.answerDisplayText(q), letter: q.answer && q.answer.letter, accept: SBData.shownAccepts(q.answer), reject: q.answer && q.answer.reject };
     const card = document.createElement('div');
     card.className = 'card my-2 history-card';
     card.dataset.qid = q.id;

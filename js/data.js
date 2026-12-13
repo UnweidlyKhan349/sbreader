@@ -361,6 +361,10 @@
     if (rejectList.length) s += ' <span class="do-not-accept">(DO NOT ACCEPT: ' + renderMathHTML(altListText(rejectList)) + ')</span>';
     return s;
   }
+  // The accept list an answer line shows: the packet's own (a question
+  // built elsewhere without the split shows its whole list).
+  function shownAccepts(answer) { return (answer && (answer.acceptShown || answer.accept)) || []; }
+  SBData.shownAccepts = shownAccepts;
   SBData.answerLineHTML = answerLineHTML;
   SBData.altListsHTML = altListsHTML;
   SBData.altListText = altListText;
@@ -633,7 +637,7 @@
   // reveal data instead, since their question copy has no answer.
   // answer: { text, letter, accept, reject, sourceUrl }; opts: { source }
   function answerBlock(q, answer, opts) {
-    answer = answer || { text: answerDisplayText(q), letter: q.answer.letter, accept: q.answer.accept, reject: q.answer.reject };
+    answer = answer || { text: answerDisplayText(q), letter: q.answer.letter, accept: shownAccepts(q.answer), reject: q.answer.reject };
     const wrap = document.createElement('div');
     const aText = document.createElement('div');
     aText.className = 'a-text';
@@ -854,7 +858,12 @@
         answer: {
           text: stripTrailingWatermark(stripAuthorTag(cleanText(q.a.t))),
           letter: q.a.l || null,
-          accept: (q.a.ac || []).map(cleanText),
+          // The packet's own ACCEPT list is shown ("acceptShown"); the
+          // grader also takes the alternates added later for typed answers
+          // (`ax`: GODEL for GÖDEL, 48 for 48.0 A), which the answer line
+          // leaves out (December 13, 2026).
+          accept: [...(q.a.ac || []), ...(q.a.ax || [])].map(cleanText),
+          acceptShown: (q.a.ac || []).map(cleanText),
           reject: (q.a.rj || []).map(cleanText),
         },
         sourceUrl: p.u ? p.u + packetAnchor(p.u, q.pg) : p.u,
