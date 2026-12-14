@@ -479,3 +479,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Multiplayer: when a room can't be opened or joined (or a link names a room that doesn't exist), the reason shows in a popup, as on QB Reader, instead of a small red line under the Go box.
 - Night: grey text (notes, placeholders, offline players) is a little lighter than QB Reader's, which was too faint to read comfortably.
 - Reporting a question: the "Question has been reported." popup closes by itself after 2 seconds, so it doesn't need a click.
+- Multiplayer: a vote kick that doesn't get enough votes in 90 seconds ends, and the room hears so; before, it stayed open for good, so a vote cast by mistake could never be taken back.
