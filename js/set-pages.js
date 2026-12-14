@@ -83,7 +83,7 @@
       }
       const a = q.answer || {};
       const ans = document.createElement('div');
-      ans.innerHTML = 'ANSWER: ' + SBData.answerLineHTML(SBData.answerDisplayText(q), a.letter, a.accept, a.reject).replace(/^Answer: /, '');
+      ans.innerHTML = 'ANSWER: ' + SBData.answerLineHTML(SBData.answerDisplayText(q), a.letter, SBData.shownAccepts(a), a.reject).replace(/^Answer: /, '');
       item.appendChild(ans);
       root.appendChild(item);
       if (i < p.questions.length - 1) root.appendChild(document.createElement('hr'));

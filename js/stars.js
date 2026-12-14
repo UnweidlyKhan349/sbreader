@@ -97,50 +97,7 @@
   });
 
   /* ---------------- Downloads ---------------- */
-  function download(name, text, mime) {
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([text], { type: mime + ';charset=utf-8' }));
-    a.download = name;
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-  }
-  const still = () => questions.filter((q) => SBData.bookmarks.isBookmarked(q.id));
-  const choiceLines = (q) => (q.choices ? ['W', 'X', 'Y', 'Z'].map((k) => `${k}) ${q.choices[k]}`) : []);
-  const answerText = (q) => (q.answer.letter ? q.answer.letter + ') ' : '') + q.answer.text;
-  const round = (q) => (SBData.roundLabelFor ? SBData.roundLabelFor(q) : '') || '';
-  function asText(list) {
-    return list.map((q) => [
-      [q.tournament, round(q), q.num ? (typeOf(q) === 'bonus' ? 'Bonus ' : 'Toss-up ') + q.num : ''].filter(Boolean).join(' | '),
-      `${typeOf(q) === 'bonus' ? 'BONUS' : 'TOSS-UP'} ${SBData.subjectLabel(q.subject)} ${SBData.FORMAT_LABELS[q.format] || q.format || ''}`.trim(),
-      q.question, ...choiceLines(q),
-      'ANSWER: ' + answerText(q)
-        + (q.answer.accept.length ? ` (also accept: ${q.answer.accept.join('; ')})` : '')
-        + (q.answer.reject.length ? ` (do not accept: ${q.answer.reject.join('; ')})` : ''),
-    ].join('\n')).join('\n\n') + '\n';
-  }
-  const cell = (v) => { v = v == null ? '' : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
-  function asCsv(list) {
-    const header = ['id', 'set', 'level', 'round', 'number', 'subject', 'type', 'format', 'question', 'W', 'X', 'Y', 'Z', 'answer', 'also_accept', 'do_not_accept', 'source'];
-    const lines = list.map((q) => [q.id, q.tournament, q.level, round(q), q.num, q.subject, typeOf(q), q.format, q.question,
-      ...['W', 'X', 'Y', 'Z'].map((k) => (q.choices ? q.choices[k] : '')), answerText(q), q.answer.accept.join('; '), q.answer.reject.join('; '), q.sourceUrl || ''].map(cell).join(','));
-    return [header.join(','), ...lines].join('\n') + '\n';
-  }
-  function asJson(list) {
-    return JSON.stringify({ questions: list.map((q) => ({
-      id: q.id, set: q.tournament, level: q.level, round: round(q), number: q.num, subject: q.subject, type: typeOf(q), format: q.format,
-      question: q.question, choices: q.choices, answer: q.answer, source: q.sourceUrl || null,
-    })) }, null, 2) + '\n';
-  }
-  const file = 'starred-questions';
-  [['txt', asText, 'text/plain'], ['csv', asCsv, 'text/csv'], ['json', asJson, 'application/json']].forEach(([ext, make, mime]) => {
-    const link = $('download-questions-' + ext);
-    const go = () => download(`${file}.${ext}`, make(still()), mime);
-    link.addEventListener('click', go);
-    link.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
-  });
-
+  // The page's TXT, CSV and JSON downloads were removed on December 13, 2026.
   load();
   // An account's stars arriving at login.
   window.addEventListener('sb-bookmarks-synced', load);

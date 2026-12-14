@@ -470,7 +470,7 @@ test('a wrong answer in the last second of the buzz window leaves the others at 
   await ctx.close();
 });
 
-test('the player popover moves with scrolling as QB Reader\'s (Popper) does: kept on screen below the navbar while its row shows, arrow on the row', async () => {
+test('the player popover moves with scrolling as QB Reader\'s (Popper) does: left of the row while it fits, then below it, scrolling away with the page', async () => {
   const ctx = await newContext(browser, { viewport: { width: 1300, height: 700 } });
   const a = await joinRoom(ctx, server.url, room());
   // Room to scroll.
@@ -478,25 +478,32 @@ test('the player popover moves with scrolling as QB Reader\'s (Popper) does: kep
   await a.locator('.mp-player-row.user-score').click();
   await a.waitForSelector('.custom-popover.show');
   const geo = () => a.evaluate(() => {
-    const p = document.querySelector('.custom-popover').getBoundingClientRect();
+    const el = document.querySelector('.custom-popover');
+    const p = el.getBoundingClientRect();
     const r = document.querySelector('.mp-player-row.user-score').getBoundingClientRect();
-    const arrow = document.querySelector('.custom-popover .popover-arrow').getBoundingClientRect();
-    const nav = document.getElementById('navbar').getBoundingClientRect().bottom;
-    return { pTop: p.top, pBottom: p.bottom, pRight: p.right, rTop: r.top, rBottom: r.bottom, rLeft: r.left, arrowMid: arrow.top + arrow.height / 2, nav };
+    const arrow = el.querySelector('.popover-arrow').getBoundingClientRect();
+    return { side: ['start', 'top', 'end', 'bottom'].find((k) => el.classList.contains('bs-popover-' + k)),
+      pTop: p.top, pRight: p.right, rTop: r.top, rBottom: r.bottom, rLeft: r.left, rRight: r.right,
+      arrowMidY: arrow.top + arrow.height / 2, arrowMidX: arrow.left + arrow.width / 2 };
   });
   const g0 = await geo();
+  assert.strictEqual(g0.side, 'start');
   assert.ok(g0.pRight <= g0.rLeft, 'to the left of the row');
-  // Scroll until the row is just under the navbar.
-  await a.evaluate((dy) => window.scrollBy(0, dy), g0.rTop - g0.nav - 10);
+  assert.ok(g0.arrowMidY >= g0.rTop && g0.arrowMidY <= g0.rBottom, 'the arrow points at the row');
+  // Scroll until the row is near the top: there's no room to its left any more (the popover
+  // would go off the top), so it goes below the row, arrow on the row.
+  await a.evaluate((dy) => window.scrollBy(0, dy), g0.rTop - 20);
   await a.waitForTimeout(150);
   const g1 = await geo();
-  assert.ok(g1.pTop >= g1.nav, `kept below the navbar (${g1.pTop} vs ${g1.nav})`);
-  assert.ok(g1.arrowMid >= g1.rTop && g1.arrowMid <= g1.rBottom, 'the arrow still points at the row');
-  // Scrolled well past: it goes off with the row.
+  assert.strictEqual(g1.side, 'bottom');
+  assert.ok(g1.pTop >= g1.rBottom, 'below the row');
+  assert.ok(g1.arrowMidX >= g1.rLeft && g1.arrowMidX <= g1.rRight, 'the arrow points at the row');
+  // Scrolled well past: it stays below the row and goes up with the page.
   await a.evaluate(() => window.scrollBy(0, 600));
   await a.waitForTimeout(150);
   const g2 = await geo();
-  assert.ok(g2.pTop < g2.nav && g2.arrowMid <= g2.rBottom, 'tethered: it goes up with the row, arrow still on it');
+  assert.strictEqual(g2.side, 'bottom', 'stays below once the row has gone');
+  assert.ok(Math.abs((g1.pTop - g2.pTop) - 600) < 2, `scrolls with the page (${g1.pTop} → ${g2.pTop})`);
   assert.deepStrictEqual(a.errors, []);
   await ctx.close();
 });

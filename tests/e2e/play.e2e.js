@@ -227,7 +227,7 @@ test('on a phone, a history card footer that wraps keeps "Source packet | Report
 test('q is listed among the shortcuts, and flips I was wrong / I was right in Play', async () => {
   const ctx = await newContext(browser);
   const page = await openPage(ctx, server.url + 'solo');
-  assert.match(await page.locator('body').innerText(), /q = Toggle Correct/);
+  assert.match(await page.locator('body').innerText(), /q = toggle correct/);
   await page.waitForFunction(() => /match your settings(?! so far)/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
   await page.keyboard.press('n');
   await page.waitForTimeout(600);

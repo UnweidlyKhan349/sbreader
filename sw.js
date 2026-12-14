@@ -27,7 +27,8 @@
      visited at all. (The first visit's own downloads happen before this
      worker is running, so they can't be kept as they arrive.) The bank is
      left out when the browser has been asked to save data, as the home
-     page's prefetch does; then Play saves it when it's opened.
+     page's prefetch does; then Play saves it when it's opened. The
+     questions' figures follow, on a fast connection only (saveFigures).
    - The libraries from the jsDelivr CDN (Bootstrap, PeerJS, supabase-js,
      Chart.js) have their exact version in the address, so they're cached
      the same way as stamped files.
@@ -325,7 +326,71 @@ async function saveSite(cache) {
   return true;
 }
 
+// The questions' figures (data/img/, about 27 MB) are saved too, but only on
+// a fast connection, and only after everything above: one at a time, at low
+// priority, so a question being played never waits on them (December 14,
+// 2026). Fast means the browser reports a 4G connection of 5 Mbit/s or more
+// without data saving; a browser that doesn't say (Safari, Firefox) is
+// judged by the first figures themselves, and the rest wait for another day
+// if those came in slower than that. A figure already saved isn't fetched
+// again; figures no question uses any more go.
+const FAST_MBPS = 5;
+function connectionSaysFast() {
+  const conn = self.navigator && self.navigator.connection;
+  if (!conn || conn.effectiveType === undefined) return null;
+  if (conn.saveData || conn.effectiveType !== '4g') return false;
+  return !(typeof conn.downlink === 'number' && conn.downlink > 0 && conn.downlink < FAST_MBPS);
+}
+async function figureFiles(cache, meta, scope) {
+  const out = new Set();
+  for (const f of bankFiles(meta, scope)) {
+    if (!/\/data\/bank\/(?!index|aliases)[^/]+\.json/.test(f)) continue;
+    const hit = await cached(cache, f);
+    if (!hit) continue;
+    try {
+      for (const p of await hit.json()) for (const q of p.q || []) for (const im of q.im || []) out.add(new URL('data/img/' + im.f, scope).href);
+    } catch (err) { /* a file that can't be read: its figures wait */ }
+  }
+  return [...out];
+}
+async function saveFigures(cache) {
+  const say = connectionSaysFast();
+  if (say === false) return false;
+  const scope = scopeUrl();
+  const metaRes = await cached(cache, new URL('data/meta.json', scope).href);
+  if (!metaRes) return false;
+  const meta = await metaRes.json();
+  const all = await figureFiles(cache, meta, scope);
+  if (!all.length) return false;
+  const keys = new Set((await cache.keys()).map((r) => r.url));
+  const todo = all.filter((f) => !keys.has(f));
+  let bytes = 0;
+  const started = Date.now();
+  for (let k = 0; k < todo.length; k++) {
+    // No word from the browser: after the first eight figures (or 2 MB),
+    // carry on only if they came at the fast speed.
+    if (say === null && (k === 8 || (bytes > 2e6 && k < 8))) {
+      const mbps = (bytes * 8) / 1e6 / Math.max((Date.now() - started) / 1000, 0.001);
+      if (mbps < FAST_MBPS) return false;
+    }
+    try {
+      const res = await fetch(todo[k], { priority: 'low' });
+      if (!res.ok || res.type !== 'basic') continue;
+      const body = await res.clone().arrayBuffer();
+      bytes += body.byteLength;
+      await cache.put(todo[k], res);
+    } catch (err) { return false; } // offline again: the rest wait
+  }
+  const now = new Set(all);
+  for (const req of await cache.keys()) {
+    const u = new URL(req.url);
+    if (ours(u) && u.pathname.includes('/data/img/') && !now.has(u.origin + u.pathname)) await cache.delete(req);
+  }
+  return true;
+}
+
 const MARKER = () => new URL('__sb-offline-saved', scopeUrl()).href;
+let figuresSavedFor = null; // the version whose figures are all saved
 let saving = null;
 let lastAsked = 0;
 let lastSavedUnversioned = 0;
@@ -347,18 +412,23 @@ async function saveForOffline(fresh) {
   if (!cache) return;
   const version = await deployedVersion();
   if (version === null) return; // offline
+  let siteSaved = false;
   if (version) {
     const saved = await cached(cache, MARKER());
-    if (saved && (await saved.text()) === version) return;
+    siteSaved = !!saved && (await saved.text()) === version;
   } else if (Date.now() - lastSavedUnversioned < 10 * 60 * 1000) {
     // A copy without version.json (a local server): every ten minutes.
-    return;
+    siteSaved = true;
   }
   try {
-    if (await saveSite(cache)) {
+    if (!siteSaved && await saveSite(cache)) {
       if (version) await cache.put(MARKER(), new Response(version));
       else lastSavedUnversioned = Date.now();
+      siteSaved = true;
     }
+    // Then the figures, if the connection is fast; left half done, they
+    // carry on at a later page load.
+    if (siteSaved && figuresSavedFor !== version && await saveFigures(cache)) figuresSavedFor = version;
   } catch (err) { /* tried again on a later page load */ }
 }
 

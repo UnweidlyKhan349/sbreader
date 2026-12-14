@@ -300,11 +300,14 @@ const cmds = {
       } else if (act === 'ac' || act === 'rj' || act === 'rmac') {
         if (r.f === 'MC') { fail('MC HAS NO LISTS'); continue; }
         const same = (x) => String(x).trim().toLowerCase() === val.trim().toLowerCase();
-        let ac = (r.a.ac || []).slice(), rj = (r.a.rj || []).slice();
-        if (act === 'ac') { if (ac.some(same) || same(r.a.t)) { done.add(l); continue; } ac.push(val.trim()); }
-        if (act === 'rj') { if (rj.some(same)) { done.add(l); continue; } if (same(r.a.t)) { fail('REJECT IS THE KEY'); continue; } rj.push(val.trim()); ac = ac.filter((x) => !same(x)); }
-        if (act === 'rmac') { if (!ac.some(same)) { fail('NOT IN ACCEPTS'); continue; } ac = ac.filter((x) => !same(x)); }
-        const o = { t: r.a.t }; if (r.a.l) o.l = r.a.l; if (ac.length) o.ac = ac; if (rj.length) o.rj = rj; r.a = o;
+        // ac: the packet's ACCEPT list, shown; ax: alternates the grader also
+        // takes, not shown (December 13, 2026). A reader's added alternate
+        // goes to ax, as the packet doesn't print it.
+        let ac = (r.a.ac || []).slice(), ax = (r.a.ax || []).slice(), rj = (r.a.rj || []).slice();
+        if (act === 'ac') { if (ac.some(same) || ax.some(same) || same(r.a.t)) { done.add(l); continue; } ax.push(val.trim()); }
+        if (act === 'rj') { if (rj.some(same)) { done.add(l); continue; } if (same(r.a.t)) { fail('REJECT IS THE KEY'); continue; } rj.push(val.trim()); ac = ac.filter((x) => !same(x)); ax = ax.filter((x) => !same(x)); }
+        if (act === 'rmac') { if (!ac.some(same) && !ax.some(same)) { fail('NOT IN ACCEPTS'); continue; } ac = ac.filter((x) => !same(x)); ax = ax.filter((x) => !same(x)); }
+        const o = { t: r.a.t }; if (r.a.l) o.l = r.a.l; if (ac.length) o.ac = ac; if (ax.length) o.ax = ax; if (rj.length) o.rj = rj; r.a = o;
       } else if (act === 'q') {
         const [x, y] = JSON.parse(val);
         // In the question, or else in the one choice that has it.

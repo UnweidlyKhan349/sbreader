@@ -132,6 +132,9 @@
 
   function goToRoom(href) {
     if (joining || myState.role) return;
+    // Offline nothing can be joined: the dialog again, instead of a room
+    // that only answers "Disconnected from server" (December 14, 2026).
+    if (typeof navigator !== 'undefined' && navigator.onLine === false) { SBSite.alert('Disconnected from server'); return; }
     try { history.pushState(null, '', href); } catch (e) { location.href = href; return; }
     if (!joinFromLink()) location.reload();
   }
@@ -209,7 +212,7 @@
     // counts, and a line saying so, until the connection is back.
     if (typeof navigator !== 'undefined' && navigator.onLine === false) {
       paintRoomLists(null, null);
-      document.getElementById('activeSummary').textContent = "You're offline. Multiplayer needs an internet connection (Play works offline).";
+      document.getElementById('activeSummary').textContent = "You're offline. Multiplayer needs an internet connection.";
       return;
     }
     // Asked again while a request is out: once more when it's back, so a
@@ -244,8 +247,21 @@
     }
   }
 
-  window.addEventListener('online', () => { if (lobbyShowing()) renderRoomLists(true); });
-  window.addEventListener('offline', () => { if (lobbyShowing()) renderRoomLists(true); });
+  // Going offline in the lobby brings up the same "Disconnected from server"
+  // dialog a room shows (December 13, 2026); coming back closes it.
+  const LOBBY_OFFLINE_TEXT = 'Disconnected from server';
+  window.addEventListener('online', () => {
+    if (!lobbyShowing()) return;
+    const el = document.getElementById('alert-modal');
+    const text = document.getElementById('alert-modal-text');
+    if (el && el.classList.contains('show') && text && text.textContent === LOBBY_OFFLINE_TEXT) SBSite.hideModal(el);
+    renderRoomLists(true);
+  });
+  window.addEventListener('offline', () => {
+    if (!lobbyShowing()) return;
+    renderRoomLists(true);
+    SBSite.alert(LOBBY_OFFLINE_TEXT);
+  });
 
   // reg: SBRooms.list()'s answer; probe: the built-in rooms' counts asked
   // directly. Neither yet: the built-in rooms, without counts.
@@ -644,23 +660,29 @@
   }
   // The round trip between this player's browser and that player's, as the
   // connection measures it (SBPeer's pings); on your own row, the round trip
-  // to whoever runs the game, which every buzz and answer goes through.
+  // to whoever runs the game, which every buzz and answer goes through (0 ms
+  // when that's you).
   function pingText(p) {
     if (!mesh || !p.id) return '-';
     if (p.id === myState.myId) {
-      if (myState.role === 'host') return 'you run the game';
+      if (myState.role === 'host') return '0 ms'; // the game runs in this browser
       const v = coordinatorId ? mesh.rtt(coordinatorId) : null;
       return v == null ? '-' : Math.round(v) + ' ms to the game';
     }
     const v = mesh.rtt(p.id);
     return v == null ? '-' : Math.round(v) + ' ms';
   }
-  // Where the popover goes, as Bootstrap's Popper places QB Reader's: to the
-  // left of the player (below it when there's no room on the left, as on a
-  // phone, or above it when there's no room below either). Scrolling moves it
-  // along: it stays on screen, between the navbar and the button bar, for as
-  // long as any of the player's row is, with its arrow on the row, and goes
-  // off with the row once that has scrolled away.
+  // Where the popover goes, as Bootstrap's Popper places QB Reader's. It sits
+  // on the page, not the screen, so scrolling carries it with the player's
+  // row and off the screen with it. It goes to the left of the row, centred
+  // on it, when it fits there inside the window; otherwise above, to the
+  // right or below, the first that fits (on a phone, and after the row has
+  // been scrolled near the top, that's below). When none fits, Popper's
+  // fallback picks the side, which keeps it below a row scrolled away. Above or
+  // below, it's slid sideways to stay inside the window, its arrow still on
+  // the row. (Until December 9, 2026 it was held on screen between the navbar
+  // and the button bar while any of the row showed, which QB Reader doesn't
+  // do.)
   function positionPlayerPopover(item) {
     item = item || (openStatsFor && document.querySelector(`#mpPlayerList [data-key="${CSS.escape(openStatsFor)}"]`));
     if (!item || !playerPopover || playerPopover.hidden) return;
@@ -668,34 +690,47 @@
     const w = playerPopover.offsetWidth;
     const h = playerPopover.offsetHeight;
     const arrow = playerPopover.querySelector('.popover-arrow');
-    const sx = window.scrollX; const sy = window.scrollY;
-    const nav = document.getElementById('navbar');
-    const bar = document.getElementById('buttons');
-    const viewTop = Math.max(0, nav ? nav.getBoundingClientRect().bottom : 0) + 4;
-    const viewBottom = Math.min(window.innerHeight, bar && bar.getClientRects().length ? bar.getBoundingClientRect().top : window.innerHeight) - 4;
-    const ARROW = 8; const EDGE = 8; // half the arrow; the corner it keeps clear of
+    const vw = document.documentElement.clientWidth;
+    const vh = window.innerHeight;
+    const GAP = 8; const ARROW = 8; const EDGE = 8; // Bootstrap's offset, half the arrow, the corner it keeps clear of
     const clamp = (v, lo, hi) => Math.min(Math.max(v, lo), Math.max(lo, hi));
-    const left = r.left >= w + 16;
-    let place = left ? 'start' : 'bottom';
-    if (!left && r.bottom + 8 + h > viewBottom && r.top - 8 - h >= viewTop) place = 'top';
-    playerPopover.classList.toggle('bs-popover-start', place === 'start');
-    playerPopover.classList.toggle('bs-popover-bottom', place === 'bottom');
-    playerPopover.classList.toggle('bs-popover-top', place === 'top');
-    if (place === 'start') {
-      // Centred on the row, kept inside the screen, but never so far that
-      // the arrow would leave the row.
-      let top = clamp(r.top + r.height / 2 - h / 2, viewTop, viewBottom - h);
-      top = clamp(top, r.top + ARROW - (h - EDGE - ARROW), r.bottom - ARROW - EDGE - ARROW);
-      playerPopover.style.left = (sx + r.left - w - 8) + 'px';
-      playerPopover.style.top = (sy + top) + 'px';
-      const mid = clamp(r.top + r.height / 2 - top, EDGE + ARROW, h - EDGE - ARROW);
+    // Each side's box, centred on the row, before any sliding.
+    const box = {
+      start: { x: r.left - GAP - w, y: r.top + r.height / 2 - h / 2 },
+      top: { x: r.left + r.width / 2 - w / 2, y: r.top - GAP - h },
+      end: { x: r.right + GAP, y: r.top + r.height / 2 - h / 2 },
+      bottom: { x: r.left + r.width / 2 - w / 2, y: r.bottom + GAP },
+    };
+    // Popper's checks for each side, in its order: room in that side's own
+    // direction, then at its first and second edge across (top and bottom
+    // for the left or right side, left and right for above or below).
+    const checks = (k, b) => {
+      const ahead = { start: b.x >= 0, top: b.y >= 0, end: b.x + w <= vw, bottom: b.y + h <= vh }[k];
+      return k === 'start' || k === 'end' ? [ahead, b.y >= 0, b.y + h <= vh] : [ahead, b.x >= 0, b.x + w <= vw];
+    };
+    const order = ['start', 'top', 'end', 'bottom'];
+    let place = 'start';
+    for (let n = 3; n > 0; n--) {
+      const k = order.find((o) => checks(o, box[o]).slice(0, n).every(Boolean));
+      if (k) { place = k; break; }
+    }
+    for (const k of order) playerPopover.classList.toggle('bs-popover-' + k, k === place);
+    let { x, y } = box[place];
+    if (place === 'start' || place === 'end') {
+      // slid up or down to stay in the window, but never so far that the
+      // arrow would leave the row
+      y = clamp(y, 0, vh - h);
+      y = clamp(y, r.top + ARROW - (h - EDGE - ARROW), r.bottom - ARROW - EDGE - ARROW);
+      const mid = clamp(r.top + r.height / 2 - y, EDGE + ARROW, h - EDGE - ARROW);
       arrow.style.left = ''; arrow.style.top = (mid - ARROW) + 'px';
     } else {
-      const x = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), document.documentElement.clientWidth - w - 8);
-      playerPopover.style.left = (sx + x) + 'px';
-      playerPopover.style.top = (sy + (place === 'top' ? r.top - 8 - h : r.bottom + 8)) + 'px';
-      arrow.style.top = ''; arrow.style.left = (r.left + r.width / 2 - x - ARROW) + 'px';
+      x = clamp(x, 0, vw - w);
+      x = clamp(x, r.left + ARROW - (w - EDGE - ARROW), r.right - ARROW - EDGE - ARROW);
+      const mid = clamp(r.left + r.width / 2 - x, EDGE + ARROW, w - EDGE - ARROW);
+      arrow.style.top = ''; arrow.style.left = (mid - ARROW) + 'px';
     }
+    playerPopover.style.left = (window.scrollX + x) + 'px';
+    playerPopover.style.top = (window.scrollY + y) + 'px';
   }
 
 
@@ -2172,7 +2207,7 @@
       // field, which is sometimes truncated in the source data - see
       // SBData.answerDisplayText.
       answerText: SBData.answerDisplayText(full), letter: full.answer.letter || null,
-      accept: full.answer.accept, reject: full.answer.reject,
+      accept: SBData.shownAccepts(full.answer), reject: full.answer.reject,
       // The packet link is sent with the answer, not with the question,
       // so nobody can open the packet before the answer is shown.
       sourceUrl: full.sourceUrl || null,
@@ -2369,13 +2404,17 @@
       recolorBuzzLine(playerId, correct); renderOverrideLinkSoon();
       // (Someone else's override changing this player's grade gets no line:
       // the colours and scores show it.)
-      // A player flipping their answer back and forth rewrites the line on
-      // top ("changed their answer to ...") rather than adding another.
+      // A player flipping their answer on this question back and forth
+      // rewrites the line on top ("changed their answer to ...") rather than
+      // adding another; a change on another question always gets its own
+      // line (until December 9, 2026 any of the player's lines on top was
+      // rewritten, whichever question it was about).
       if (!by || by === playerId) {
+        const key = `${playerId}:${game.index}`;
         const top = historyEl().firstElementChild;
         const li = logEvent(playerName(playerId), `changed their answer to ${correct ? 'correct' : 'incorrect'}`);
-        li.dataset.answerChange = playerId;
-        if (top && top.dataset.answerChange === playerId) top.remove();
+        li.dataset.answerChange = key;
+        if (top && top.dataset.answerChange === key) top.remove();
       }
     }
     else finishBuzzLine(playerId, playerName(playerId), correct, userText, close);
@@ -2450,11 +2489,12 @@
     });
     const by = msg.changes.find((c) => c.pid === msg.by);
     // The same player flipping the same earlier answer again rewrites the
-    // line on top rather than adding another.
+    // line on top rather than adding another; a different question gets a
+    // new line.
     if (by) {
       const key = `${by.pid}:${msg.idx}`;
       const top = historyEl().firstElementChild;
-      const li = logEvent(by.name || 'Player', `changed their answer on an earlier question to ${by.correct ? 'correct' : 'incorrect'}`);
+      const li = logEvent(by.name || 'Player', `changed their answer to ${by.correct ? 'correct' : 'incorrect'}`);
       li.dataset.pastAnswerChange = key;
       if (top && top.dataset.pastAnswerChange === key) top.remove();
     }
@@ -2558,7 +2598,8 @@
   let connectionTimer = null;
   let connectionLost = false;
   // While this player's connection is lost, buzzing, answering, starting,
-  // skipping, pausing and chat do nothing but show "Disconnected from
+  // skipping, pausing, chat and overriding one's own answer (since December
+  // 14, 2026) do nothing but show "Disconnected from
   // server" again, as on QB Reader, where nothing reaches the room until
   // the connection is back. Until December 6, 2026 they all worked: a
   // player cut off from everyone carries on the room from their own copy
@@ -3622,6 +3663,7 @@
     // to correct yet (see fullRenderFromState), and hostOverrideLastGrade()
     // enforces the same restrictions again on the host side for a message
     // sent straight over the wire.
+    if (cutOff()) return;
     if (myState.role === 'host') hostOverrideLastGrade(myState.myId);
     else if (client) client.send({ type: 'override' });
   }

@@ -431,3 +431,40 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Grading: a bare number no longer passes for a key where a function of x follows it, so `2` is wrong for dy/dx of sin² x (`2 sin x cos x`); a real unit after a number (`5 sec`, `12 cm`) can still be left off.
 - Grading: a bare number no longer passes for a key where the secant of x follows it, so `2` is wrong for `2 sec x`; `5 sec` (five seconds) still takes `5`.
 - Questions with pictures: all 601 were checked against their pictures. Two reaction schemes that showed as solid black and a Holliday-junction question that showed the wrong picture now show the right ones; 29 keys are corrected, 11 questions whose picture doesn't fit the key were taken out of play, and about 400 more correct answers are accepted.
+- Multiplayer: the player popover's ping on your own row reads "0 ms" when you run the game (it said "you run the game").
+- Multiplayer: the player popover moves with the page as QB Reader's does: beside the row while it fits, below it once the row nears the top, and scrolling away with the page rather than being held on screen.
+- Multiplayer: changing your answer on an earlier question logs "changed their answer to correct" (or incorrect), the same line as on the current question.
+- Grading: a bare number in the unit the question asks in is right for a key written with another prefix, so `5000` passes for `5 kJ` on "how many joules" and `0.0000405` for `40.5 μJ` on a question "in joules".
+- Play and Multiplayer: the shortcut list reads "q = toggle correct", in lowercase like the other lines.
+- The site no longer serves CLAUDE.md (the notes for coding agents) at sbreader.org/CLAUDE.md.
+- Play and Multiplayer: the question's label sets its parts apart with hyphens ("Trio Online Math Bowl 2026 - Round Robin 2 - Toss-up 13"), and Play's is the same size as Multiplayer's.
+- Multiplayer: changing your answer on one question, then on another, adds a new log line for the second instead of rewriting the first.
+- The Google site-verification file is gone from the site.
+- Subjects: a screen of the whole bank and two readings moved questions filed under the wrong subject (the isomers of butane were under Biology, ocean salinity under Chemistry, color blindness under Physics). A packet's printed science is kept whenever the question fits it, so in-between questions such as Kepler's third law stay where their packet put them; a second look moved 101 plain mislabels the first one had left (Olbers' paradox was under Physics, the first law of thermodynamics under Biology). Then every question whose packet printed no science was read: 1,326 moved, nearly all into Energy (power plants, fuel cells as devices, lab glassware, time zones and unit conversions had been under the science their words suggested). Energy now has 4,265 questions.
+- Multiplayer: the lobby reads "Loading active players…" until the room counts arrive (it said "Counting active players…").
+- Random room and player names start with a describing word ("hummocky-stalagmite", "lunar-cyclone"), no longer with a noun ("ejecta-thermosphere").
+- Play: in Starred mode, the sidebar shows how many questions you've starred, and the count follows as you star or unstar.
+- Stats and Graphs: the tournaments picker, the start and end dates and "Download stats: CSV" are gone; answers count under the subject and set their questions have now, so questions moved to another subject no longer leave stale lines.
+- Starred Questions: the "Download this page" links (TXT, CSV, JSON) are gone.
+- The navbar no longer lights up Database on the home page (the Frequency List link was taken for the home page); a subject's frequency list lights up Frequency List.
+- Night mode: the navbar's Database menu has a visible border.
+- Multiplayer: going offline in the lobby shows the "Disconnected from server" dialog, which closes when the connection is back; the offline line no longer adds "(Play works offline)".
+- Home, Tips and About say in a line that, after one visit, Play, the Database and your starred questions work offline.
+- Energy: 380 questions of trivia without science are no longer played ("in what year" questions about incidental events, random facts like a nickel's weight, and history like who first rounded Africa), mostly from practice sets; they still show in the Set List. Energy now has 3,885 questions.
+- Answer lines read "(ACCEPT: a, b)" and "(DO NOT ACCEPT: c)" as packets print them, with commas between the answers (semicolons when one has a comma of its own), instead of "(also accept: a; b)".
+- Night mode looks more like QB Reader's: the line above the question is light grey, the lobby's room lists and other lists have faint white borders, and green, red, orange and blue buttons, cards, dialogs and tabs take QB Reader's night colours.
+- Answer lines show the packet's own ACCEPT list; alternates added later so the grader takes typed forms (GODEL for GÖDEL, 1/s for inverse seconds) still count as right but are no longer listed.
+- On a fast connection the site also saves every question's picture for offline use, in the background after the questions, so playing isn't slowed.
+- Login and sign-up pages are no longer offered to search engines.
+- The offline line is gone from Tips; Home and About no longer say "after one visit".
+- The home page no longer mentions working offline; About still answers it.
+- Random names: the first word is always plainly an adjective ("solar-", "metallic-"), never a word that could be a noun ("submarine-isochron").
+- Multiplayer: offline, Go and the room links in the lobby show "Disconnected from server" instead of opening a room that can do nothing; overriding your own answer is held back while disconnected, like buzzing and chat.
+- Answer lines show 115 more of the packets' own alternates that had been written another way (EVANS-POLANYI for EVANS–POLANYI).
+- Night mode: Play's subject toggles use QB Reader's night red, with black text when on.
+- Subjects: 271 more questions about technology, fuels, household energy sums, unit conversions and trivia moved to Energy after a third reading of the Energy boundary.
+- Search: a packet that is another set's packet asked again names that packet's page as its canonical address and is left out of the sitemap, so Google no longer reports the pair as "Google chose different canonical than user".
+- Source links: 1,979 questions that linked a Google Doc, a Drive file or a Drive folder now link the same round's PDF on LeBot or oly.mehvix.com, opening at the question's page; 721 more that linked a whole Drive folder link the round's own file in it. Sets mostly on LeBot link their scibowl.live page as their source packets. LOST 3 HS RR 5 links its packet's new copy (the old one was deleted).
+- SBL Fall Round 1's Tossups 13 and 18 are back in that round (they were filed under Round 11 (Comp)).
+- Ten questions the packets print were missing and are added: six CLASH 2026 replacement questions, two DASONI 2 replacement bonuses and two of ESBOT 1's unnumbered extras.
+- LOST 2 Round 6's first tossup, lost from the scanned packet, is shown in its set page's packet; it isn't played, since two of its choices are correct.

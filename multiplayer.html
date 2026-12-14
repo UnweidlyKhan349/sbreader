@@ -20,8 +20,8 @@
 <meta property="og:url" content="https://sbreader.org/multiplayer" />
 <meta name="twitter:card" content="summary" />
 <link rel="stylesheet" href="css/bootstrap.min.css?v=8f8173cb2d" />
-<link rel="stylesheet" href="css/style.css?v=96fcbab18a" />
-<script src="js/site.js?v=c05794b698"></script>
+<link rel="stylesheet" href="css/style.css?v=0d132c94d4" />
+<script src="js/site.js?v=15fcb13d7a"></script>
 <link rel="preload" href="data/meta.json" as="fetch" crossorigin />
 <link rel="icon" href="favicon.ico" sizes="32x32" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -35,7 +35,7 @@
      nothing needs it until you join a room, so there it's fetched at low
      priority, behind the lobby's own files and the room list; a link
      straight into a room (?room= or ?lobby=) fetches it as Play does. -->
-<script src="js/data.js?v=46fe63561f"></script>
+<script src="js/data.js?v=3250b26ab3"></script>
 <script>if (!/[?&](room|lobby)=/.test(location.search)) SBData.load({ lowPriority: true });</script>
 <!-- A link straight into a room (?room= or ?lobby=) shows the room at once,
      with "Connecting…", instead of the lobby first. -->
@@ -94,7 +94,7 @@
   <p class="lead">Play Science Bowl in real time against other players.</p>
   <p>
     You can invite friends to join you by sharing the URL to your room.
-    <span id="activeSummary">Counting active players…</span>
+    <span id="activeSummary">Loading active players…</span>
   </p>
   <p class="mb-0 pb-2">Create/Join a Room:</p>
   <form id="roomForm">
@@ -199,7 +199,7 @@
             <span><kbd>p</kbd> = pause / resume</span><br>
             <span><kbd>k</kbd> = show/hide last question</span><br>
             <span><kbd>t</kbd> = star/unstar last question</span><br>
-            <span><kbd>q</kbd> = Toggle Correct</span><br>
+            <span><kbd>q</kbd> = toggle correct</span><br>
             <span><kbd>e</kbd> = show/hide settings</span><br>
           </p>
         </div>
@@ -258,10 +258,10 @@
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js" integrity="sha384-nlUQ8ZqCbvStErob+biJNzSgltf6urV3VGqhfIfzhmg9RXmpeRm76ELw0pYnKlTR" crossorigin="anonymous"></script>
-<script src="js/answer-check.js?v=e64a562415"></script>
+<script src="js/answer-check.js?v=486d8da068"></script>
 <script src="js/reveal.js?v=9bd421d9d9"></script>
 <script src="js/peer.js?v=7b6d96e910"></script>
-<script src="js/names.js?v=fe5419c561"></script>
+<script src="js/names.js?v=f39814a576"></script>
 <script src="js/mp-rules.js?v=5ebcec65a3"></script>
 <script src="js/config.js?v=d72942fd70"></script>
 <script src="js/account-core.js?v=aba60751ad"></script>
@@ -269,7 +269,7 @@
 <script src="js/reports.js?v=11b28451ea"></script>
 <script src="js/question-stats.js?v=8e8b07c891"></script>
 <script src="js/rooms.js?v=a1ec0af94d"></script>
-<script src="js/play-common.js?v=469d3fa0eb"></script>
-<script src="js/multiplayer.js?v=478d305a58"></script>
+<script src="js/play-common.js?v=3380e65430"></script>
+<script src="js/multiplayer.js?v=a314033024"></script>
 </body>
 </html>

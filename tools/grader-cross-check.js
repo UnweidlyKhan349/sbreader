@@ -23,8 +23,8 @@ function crossAccepts(step = 10) {
     }
     for (let i = 0; i < qs.length; i += step) {
       const q = qs[i];
-      const own = new Set([q.a.t, ...(q.a.ac || [])].map(normalize));
-      const question = { question: q.q, format: 'SA', choices: null, answer: { text: q.a.t, letter: null, accept: q.a.ac || [], reject: q.a.rj || [] } };
+      const own = new Set([q.a.t, ...(q.a.ac || []), ...(q.a.ax || [])].map(normalize));
+      const question = { question: q.q, format: 'SA', choices: null, answer: { text: q.a.t, letter: null, accept: [...(q.a.ac || []), ...(q.a.ax || [])], reject: q.a.rj || [] } };
       for (const d of [1, 7, 13]) {
         const other = qs[(i + d) % qs.length];
         if (other === q || own.has(normalize(other.a.t))) continue;

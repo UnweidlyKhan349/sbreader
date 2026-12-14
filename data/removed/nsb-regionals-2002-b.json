@@ -1,10 +1,16 @@
 [
+{"rl": "Round 2", "r": 2, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round2a1.pdf","q":[
+{"i":88272,"s":"energy","f":"SA","qt":"bonus","n":15,"q":"How many yards are in 1 rod?","a":{"t":"5.5"},"pg":8,"x":"Energy trivia left out on December 13, 2026 (owner rule): how many yards in a rod, nobody-cares unit fact"}
+]},
 {"rl": "Round 3", "r": 3, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round3a.pdf","q":[
 {"i":125629,"qt":"bonus","n":11,"s":"chem","f":"SA","q":"Which 3 Noble gases undergo no chemical reactions and form no known compounds?","a":{"t":"HELIUM, NEON, ARGON"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":125630,"qt":"bonus","n":16,"s":"energy","f":"MC","q":"What is the minimum amount of RAM required for the proper execution of Windows 2000 Professional:","c":{"W":"80 MB","X":"64 MB","Y":"40 MB","Z":"32 MB"},"a":{"t":"64 MB","l":"X"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "Round 4", "r": 4, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round4a1.pdf","q":[
 {"i":125631,"qt":"bonus","n":16,"s":"phys","f":"MC","q":"A logic chip that is just 20 nanometers wide would be about how many times wider than a single silicon atom?","c":{"W":"5","X":"50","Y":"200","Z":"500"},"a":{"t":"200","l":"Y"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Round 7", "r": 7, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round7a2.pdf","q":[
+{"i":88515,"s":"energy","f":"MC","qt":"tossup","n":15,"q":"Which of the following woods is most desirable for fence posts in wet environments:","c":{"W":"locust","X":"oak","Y":"alder","Z":"hickory"},"a":{"t":"locust","l":"W"},"pg":8,"x":"Energy trivia left out on December 13, 2026 (owner rule): best wood for fence posts, random trivia"}
 ]},
 {"rl": "Round 8", "r": 8, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round8a.pdf","q":[
 {"i":123517,"qt":"tossup","n":7,"s":"phys","f":"MC","q":"Electric appliances and tools are grounded in order to","c":{"W":"complete the electrical circuit","X":"prevent the overloading of circuits","Y":"balance the voltage in both lines","Z":"prevent surface static charge buildup"},"a":{"t":"prevent surface static charge buildup","l":"Z"},"x":"Also asked in Mira Loma Question Database, where it is played (question 101187)"}
@@ -13,6 +19,9 @@
 {"i":125635,"qt":"bonus","n":8,"s":"energy","f":"MC","q":"Which of the following best represents the data transmission speed of a USB port:","c":{"W":"128 kilobits per second","X":"480 megabits per second","Y":"650 megabits per second","Z":"12 megabits per second"},"a":{"t":"480 megabits per second","l":"X"},"x":"Dated: the answer has changed or may change"},
 {"i":125636,"qt":"bonus","n":16,"s":"energy","f":"MC","q":"When working optimally, which broadband connection to the internet provides the fastest download speeds:","c":{"W":"cable","X":"DSL","Y":"wireless satellite","Z":"MMDS"},"a":{"t":"MMDS","l":"Z"},"x":"Dated: the answer has changed or may change"},
 {"i":125637,"qt":"tossup","n":17,"s":"phys","f":"MC","q":"Which of the following colors of light has the SMALLEST angle of refraction in normal glass:","c":{"W":"violet","X":"green","Y":"orange","Z":"red"},"a":{"t":"red","l":"Z"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Round 11", "r": 11, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round11a.pdf","q":[
+{"i":88711,"s":"energy","f":"MC","qt":"bonus","n":15,"q":"The mass of a new 2002 USA quarter is about how many grams:","c":{"W":"3.0","X":"4.5","Y":"5.5","Z":"7.0"},"a":{"t":"5.5","l":"Y"},"pg":8,"x":"Energy trivia left out on December 13, 2026 (owner rule): mass of a 2002 quarter, same kind as the nickel weight"}
 ]},
 {"rl": "Round 13", "r": 13, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round13a.pdf","q":[
 {"i":125638,"qt":"bonus","n":2,"s":"chem","f":"SA","q":"Calculate the density, in grams per liter, of diatomic helium gas at 100 K and at a pressure of 2 atmospheres:","a":{"t":"2"},"x":"Built on a false premise: helium is monatomic, so the key holds only for a made-up diatomic helium gas."}

@@ -1,0 +1,121 @@
+# Printed-science re-read of December 13, 2026: screen hits still filed under their packet's printed science, read again under the stricter packet rule. Every proposed move, its first reader's reason, the second reader's verdict and the outcome.
+# id|printed|filed|proposed|first reader|second reader|outcome
+1144|phys|phys|ess|Hubble's constant is cosmology, plainly astronomy|agree|moved to ess
+1406|chem|chem|phys|superfluidity of liquid helium is condensed matter physics|agree|moved to phys
+1475|phys|phys|ess|stellar parallax distance in parsecs is astronomy|agree|moved to ess
+3325|phys|phys|ess|dark energy and accelerating expansion is cosmology|agree|moved to ess
+9458|phys|phys|ess|pulsar glitches are astronomy|agree|moved to ess
+9459|phys|phys|ess|discovery of pulsars is astronomy|agree|moved to ess
+12554|ess|ess|bio|counterillumination is animal camouflage biology|agree|kept (hand: deep-sea life fits the ocean-science packet)
+14826|phys|phys|ess|CMB dipole from the Local Group's motion is cosmology|agree|moved to ess
+20640|phys|phys|ess|early-universe chronology (nucleosynthesis, decoupling) is cosmology|agree|moved to ess
+31426|ess|ess|bio|ecological energy flow (GPP, respiration, trophic levels) is ecology|agree|moved to bio
+31236|chem|chem|bio|citric acid cycle in cellular respiration is cell biology|disagree Campbell cellular respiration, biochemistry fits chem|kept (decided by hand)
+39087|math|math|energy|Las Vegas vs Monte Carlo algorithms is computer science not math|agree|moved to energy
+61604|ess|ess|energy|NOAA strategic plan outcomes: agency and policy trivia, not tsunami science|agree|moved to energy
+64321|phys|phys|chem|isotope abundance of elements as isotope labels is chemistry|agree|moved to chem
+71267|phys|phys|math|Sturm-Liouville equations are a class of differential equations (math)|disagree mathematical physics of Schrodinger equation fits phys|kept (decided by hand)
+63501|phys|phys|ess|hydrostatic equilibrium in a star is stellar structure (astronomy)|disagree gravity vs pressure balance fits phys|kept (decided by hand)
+86255|phys|phys|ess|cosmological principle is cosmology, plainly Earth & Space not physics|agree|moved to ess
+86951|math|math|energy|maze-solving breadth-first search and queue is computer science, not math|agree|moved to energy
+89650|chem|chem|phys|ferromagnetism strength is plain magnetism, not chemistry|disagree magnetism types are in chemistry texts too|kept (decided by hand)
+90607|chem|chem|ess|stages of coal formation are geology|agree|moved to ess
+93309|phys|phys|chem|molar mass of heavy water is a chemistry calculation|agree|moved to chem
+93451|phys|phys|ess|Olbers' paradox is cosmology|agree|moved to ess
+93835|phys|phys|ess|Coriolis effect on winds around a low is meteorology|disagree Coriolis pseudo-force fits phys|kept (decided by hand)
+93296|phys|phys|ess|greenhouse effect of atmospheric gases is climate|agree|moved to ess
+93759|phys|phys|chem|aluminum battery chemistry and its gas product|agree|moved to chem
+94352|phys|phys|chem|deuterium oxide naming is chemistry|agree|moved to chem
+94937|phys|phys|ess|plasmasphere of the magnetosphere is space science|agree|moved to ess
+95705|chem|chem|ess|coal rank is geology|agree|moved to ess
+95703|chem|chem|energy|nuclear reactor types and moderators are power plant technology|agree|moved to energy
+97205|ess|ess|phys|Doppler effect in general is wave physics|agree|kept (hand: Doppler effect fits the Earth & Space packet (as decided Dec 9))
+98904|chem|chem|bio|glycolysis and NAD+ electron carriers are cell metabolism|disagree biochemistry of glycolysis fits chem|kept (decided by hand)
+98310|bio|bio|chem|acid-base titration arithmetic|agree|moved to chem
+98330|bio|bio|chem|pKa and ionization of a carboxylic acid|agree|moved to chem
+100227|phys|phys|chem|vapor pressure of liquids|agree|moved to chem
+100726|bio|bio|chem|Gibbs free energy formula|disagree Campbell teaches Gibbs free energy|kept (decided by hand)
+101259|phys|phys|ess|apparent brightness of stars and galaxies is astronomy|agree|kept (hand: flux fits the physics packet)
+101982|phys|phys|ess|magnetic declination is Earth's magnetic field and navigation|agree|moved to ess
+100242|phys|phys|ess|cosmic composition of dark energy and dark matter is cosmology|agree|moved to ess
+106805|phys|phys|ess|dark matter share of the universe is cosmology|agree|moved to ess
+109761|phys|phys|ess|forms of dark energy are cosmology|agree|moved to ess
+103730|bio|bio|chem|ethanol is an alcohol, an organic compound|agree|moved to chem
+104489|bio|bio|chem|Lewis structures and formula types are chemistry|agree|moved to chem
+104499|bio|bio|phys|units of heat|agree|moved to phys
+104502|bio|bio|phys|temperature as average kinetic energy|agree|moved to phys
+104545|bio|bio|phys|thermal energy as random kinetic energy|agree|moved to phys
+104569|bio|bio|phys|light as electromagnetic energy|agree|moved to phys
+108144|bio|bio|phys|first law of thermodynamics|agree|moved to phys
+109589|bio|bio|chem|sugar alcohols by NaBH4 reduction of carbonyls|agree|moved to chem
+107352|math|math|energy|name of a math symbol, convention trivia|agree|moved to energy
+115791|chem|chem|energy|only asks for a historical name (Georgius Agricola)|agree|moved to energy
+117460|chem|chem|ess|average ocean salinity is oceanography|agree|moved to ess
+117499|chem|chem|ess|conservative elements in seawater is oceanography|agree|moved to ess
+117513|chem|chem|ess|ocean with highest salinity is oceanography|agree|moved to ess
+117821|chem|chem|ess|average ocean salinity is oceanography|agree|moved to ess
+117550|chem|chem|ess|lysocline is marine geology|agree|moved to ess
+117637|chem|chem|ess|carbonate compensation depth is marine geology|agree|moved to ess
+117643|chem|chem|ess|evaporite minerals from a cut-off ocean is geology|agree|moved to ess
+117664|chem|chem|ess|conservative tracers of seawater is oceanography|agree|moved to ess
+117603|chem|chem|ess|deep versus surface ocean water is oceanography|agree|moved to ess
+117575|chem|chem|ess|black smoker hydrothermal vents are oceanography|agree|moved to ess
+117704|chem|chem|ess|open ocean depth profiles is oceanography|agree|moved to ess
+117760|chem|chem|ess|Arctic seawater salinity is oceanography|agree|moved to ess
+117796|chem|chem|ess|ocean uptake of atmospheric CO2 is climate|agree|moved to ess
+117790|chem|chem|ess|CO2 and warming climate feedback is climate|agree|moved to ess
+117807|chem|chem|ess|dating deep-ocean sediments is oceanography|agree|moved to ess
+117811|chem|chem|ess|organic matter sources in the ocean is oceanography|agree|moved to ess
+117678|chem|chem|ess|CO2 share of the atmosphere|agree|moved to ess
+117673|chem|chem|ess|satellite ocean color remote sensing|agree|moved to ess
+117434|bio|bio|chem|heat of vaporization is chemistry or physics not biology|agree|moved to chem
+117425|bio|bio|phys|specific heat definition is physics|agree|moved to phys
+117441|bio|bio|phys|heat needed to warm water is a physics calculation|agree|moved to phys
+117421|bio|bio|phys|definition of calorie is physics|agree|moved to phys
+117430|bio|bio|chem|molecular mass calculation|agree|moved to chem
+117431|bio|bio|chem|molarity calculation|agree|moved to chem
+117442|bio|bio|chem|molecular mass of glucose is a chemistry calculation|agree|moved to chem
+117446|bio|bio|chem|OH- concentration in neutral solution is chemistry|agree|moved to chem
+117447|bio|bio|chem|pH and OH- relations are chemistry|agree|moved to chem
+117419|bio|bio|chem|buffer composition is chemistry|agree|moved to chem
+117394|bio|bio|chem|colloid definition is chemistry|agree|moved to chem
+117443|bio|bio|chem|colloid definition is chemistry|agree|moved to chem
+117420|bio|bio|chem|partial charge symbol is chemistry|agree|moved to chem
+117841|bio|bio|ess|neritic zone is oceanography|agree|moved to ess
+117845|bio|bio|ess|sediment and seawater oxidation is oceanography|agree|moved to ess
+117854|chem|chem|ess|estuary salinity and turbidity maximum is oceanography|agree|moved to ess
+117868|chem|chem|ess|Gulf of Mexico hypoxic zones are oceanography|agree|moved to ess
+117880|chem|chem|ess|deep ocean circulation chemistry is oceanography|agree|moved to ess
+117895|chem|chem|ess|hydrothermal circulation through the ocean crust is Earth science|agree|moved to ess
+117951|chem|chem|ess|sources of new ocean nutrients is oceanography|agree|moved to ess
+117982|chem|chem|ess|estuarine turbidity maximum is oceanography|agree|moved to ess
+118400|bio|bio|ess|geologic eras and periods|agree|moved to ess
+118470|bio|bio|ess|marine sediment oozes|agree|moved to ess
+118884|bio|bio|ess|Triassic oceans|agree|moved to ess
+118891|bio|bio|ess|deep water circulation model is oceanography|agree|moved to ess
+118892|bio|bio|ess|Pacific bottom water masses|agree|moved to ess
+119001|chem|chem|phys|unit of power|agree|moved to phys
+119037|chem|chem|energy|abbreviation trivia|agree|moved to energy
+119121|chem|chem|phys|wave relation c = frequency times wavelength|agree|moved to phys
+119122|chem|chem|phys|standing wave nodes|agree|moved to phys
+119125|chem|chem|phys|wavelength of visible colors|agree|moved to phys
+119148|chem|chem|phys|wavelength of visible colors|agree|moved to phys
+119198|chem|chem|phys|Curie temperature of ferromagnets|agree|kept (hand: magnetism fits the chemistry packet)
+119212|chem|chem|phys|Newton's law of cooling|agree|moved to phys
+119239|chem|chem|phys|radio and TV wave wavelengths|agree|moved to phys
+119606|phys|phys|ess|cosmology baryogenesis|agree|moved to ess
+119991|phys|phys|chem|alkali metals|agree|moved to chem
+119992|phys|phys|chem|valence electrons of sodium|agree|moved to chem
+120094|phys|phys|chem|molar volume|agree|moved to chem
+120579|ess|ess|phys|graviton is particle physics|agree|moved to phys
+120611|ess|ess|phys|tokamak fusion|agree|moved to phys
+121012|ess|ess|energy|who discovered something about prisms, history name fact|other phys Newton on light and prisms is optics, not Earth science|moved to phys (second reader's subject, confirmed by hand)
+121013|ess|ess|phys|electromagnetic spectrum wavelengths|agree|kept (hand: EM spectrum fits the Earth & Space packet)
+121092|ess|ess|energy|who pioneered radio astronomy, history trivia|disagree radio astronomy pioneer is astronomy history in textbooks|kept (decided by hand)
+121127|ess|ess|phys|Compton scattering|agree|kept (hand: astrophysics effect fits the Earth & Space packet)
+121320|ess|ess|phys|wavelength range of visible light|agree|kept (hand: wavelengths of light fit the Earth & Space packet)
+121634|ess|ess|chem|freezing as an exothermic process|agree|moved to chem
+121689|ess|ess|bio|red tide organisms|disagree red tide is marine/ocean science, fits ess|kept (decided by hand)
+125170|ess|ess|bio|temperate broadleaf forest biome|agree|kept (hand: biomes fit the Earth & Space packet)
+125399|ess|ess|energy|who discovered Neptune, name fact|disagree Neptune discovery is taught in astronomy texts|kept (decided by hand)
+125423|phys|phys|ess|cosmology fate of the universe|agree|moved to ess

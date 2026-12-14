@@ -373,7 +373,7 @@ test('an answer on an earlier question can be claimed later: I was right on its 
   assert.strictEqual(await pastLink.innerText(), 'Toggle Correct');
   assert.strictEqual(await a.locator('#mpHistory .mp-past-override').count(), 0, 'only on your own answers');
   await pastLink.click();
-  await a.waitForFunction(() => /changed their answer on an earlier question to correct/.test(document.getElementById('mpHistory').textContent), null, { timeout: 10000 });
+  await a.waitForFunction(() => /changed their answer to correct/.test(document.getElementById('mpHistory').textContent), null, { timeout: 10000 });
   await waitScore(a, gName, 4);
   // zzzz was 0 (after the reading) or -4 (an interrupt); right, it's +4
   assert.strictEqual(Number(await scoreOf(a)), 4, 'the score follows');
@@ -383,8 +383,8 @@ test('an answer on an earlier question can be claimed later: I was right on its 
   await g.locator('#mpHistory .mp-past-override').click();
   await waitScore(a, gName, before);
   // Flipped back by the same player: the line is rewritten, not added to.
-  await a.waitForFunction(() => /changed their answer on an earlier question to incorrect/.test(document.getElementById('mpHistory').textContent), null, { timeout: 10000 });
-  const pastLines = await a.$$eval('#mpHistory li i', (xs) => xs.filter((x) => /changed their answer on an earlier question/.test(x.textContent)).length);
+  await a.waitForFunction(() => /changed their answer to incorrect/.test(document.getElementById('mpHistory').textContent), null, { timeout: 10000 });
+  const pastLines = await a.$$eval('#mpHistory li i', (xs) => xs.filter((x) => /changed their answer/.test(x.textContent)).length);
   assert.strictEqual(pastLines, 1, 'one line, edited');
   assert.strictEqual(await lineColour(a), 'red');
   assert.deepStrictEqual([...a.errors, ...g.errors], []);

@@ -1,6 +1,6 @@
 // stats.html: the logged-in account's stats, laid out as QB Reader's tossup
 // and bonus stats pages, with both on one page: the filter form
-// (js/user-stats.js), a CSV download, and tabs of tables by subject, format,
+// (js/user-stats.js), and tabs of tables by subject, format,
 // level and set, each with a Total row and columns that sort when clicked.
 // Science Bowl scoring in place of quizbowl's: 4 for a right answer, 0 for
 // a wrong one, -4 for a wrong interrupt. Best Buzz is your earliest right
@@ -181,12 +181,7 @@
   });
   openTab(tabs[0]);
 
-  /* ---------------- CSV ---------------- */
-  // Every answer, whatever the filters say, as on QB Reader.
-  const csv = $('download-stats-csv');
-  const saveCsv = () => SBUserStats.download('stats.csv', core.answersCsv(SBUserStats.all()), 'text/csv');
-  csv.addEventListener('click', saveCsv);
-  csv.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); saveCsv(); } });
+  // The "Download stats: CSV" link was removed on December 13, 2026.
 
   SBUserStats.init((rows) => {
     current = rows;

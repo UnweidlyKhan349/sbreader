@@ -331,10 +331,10 @@
   };
 
   // Builds the "Answer: ..." line's inner HTML, with any accept-list
-  // alternates folded inline as "(also accept: ...)" rather than shown as
+  // alternates folded inline as "(ACCEPT: ...)" rather than shown as
   // their own separate line - keeps the primary and alternate answers
   // visually tied together instead of reading as two unrelated facts.
-  // "Answer: X) LITHIUM-ION (also accept: Li-ion) (do not accept: LITHIUM)",
+  // "Answer: X) LITHIUM-ION (ACCEPT: Li-ion) (DO NOT ACCEPT: LITHIUM)",
   // all on one line.
   function answerLineHTML(mainText, letter, acceptList, rejectList) {
     // (In Multiplayer these arrive from another player's browser: anything
@@ -343,15 +343,31 @@
     acceptList = list(acceptList);
     rejectList = list(rejectList);
     let s = 'Answer: ' + (letter ? `${escapeHtml(letter)}) ` : '') + renderMathHTML(typeof mainText === 'string' ? mainText : '');
-    if (acceptList && acceptList.length) {
-      s += ' <span class="also-accept">(also accept: ' + renderMathHTML(acceptList.join('; ')) + ')</span>';
-    }
-    if (rejectList && rejectList.length) {
-      s += ' <span class="do-not-accept">(do not accept: ' + renderMathHTML(rejectList.join('; ')) + ')</span>';
-    }
+    return s + altListsHTML(acceptList, rejectList);
+  }
+  // " (ACCEPT: a, b) (DO NOT ACCEPT: c)", as packets print them (December
+  // 13, 2026; it read "(also accept: a; b)" before). The answers are set
+  // apart with commas, or with semicolons when one of them has a comma of
+  // its own ("1, 2 and 3; all three").
+  function altListText(list) {
+    return list.join(list.some((x) => x.includes(',')) ? '; ' : ', ');
+  }
+  function altListsHTML(acceptList, rejectList) {
+    const list = (x) => (Array.isArray(x) ? x.filter((v) => typeof v === 'string') : []);
+    acceptList = list(acceptList);
+    rejectList = list(rejectList);
+    let s = '';
+    if (acceptList.length) s += ' <span class="also-accept">(ACCEPT: ' + renderMathHTML(altListText(acceptList)) + ')</span>';
+    if (rejectList.length) s += ' <span class="do-not-accept">(DO NOT ACCEPT: ' + renderMathHTML(altListText(rejectList)) + ')</span>';
     return s;
   }
+  // The accept list an answer line shows: the packet's own (a question
+  // built elsewhere without the split shows its whole list).
+  function shownAccepts(answer) { return (answer && (answer.acceptShown || answer.accept)) || []; }
+  SBData.shownAccepts = shownAccepts;
   SBData.answerLineHTML = answerLineHTML;
+  SBData.altListsHTML = altListsHTML;
+  SBData.altListText = altListText;
   SBData.escapeHtml = escapeHtml;
 
   /* ---------------- Question cards (database, starred questions, session logs) ---------------- */
@@ -621,7 +637,7 @@
   // reveal data instead, since their question copy has no answer.
   // answer: { text, letter, accept, reject, sourceUrl }; opts: { source }
   function answerBlock(q, answer, opts) {
-    answer = answer || { text: answerDisplayText(q), letter: q.answer.letter, accept: q.answer.accept, reject: q.answer.reject };
+    answer = answer || { text: answerDisplayText(q), letter: q.answer.letter, accept: shownAccepts(q.answer), reject: q.answer.reject };
     const wrap = document.createElement('div');
     const aText = document.createElement('div');
     aText.className = 'a-text';
@@ -842,7 +858,12 @@
         answer: {
           text: stripTrailingWatermark(stripAuthorTag(cleanText(q.a.t))),
           letter: q.a.l || null,
-          accept: (q.a.ac || []).map(cleanText),
+          // The packet's own ACCEPT list is shown ("acceptShown"); the
+          // grader also takes the alternates added later for typed answers
+          // (`ax`: GODEL for GÖDEL, 48 for 48.0 A), which the answer line
+          // leaves out (December 13, 2026).
+          accept: [...(q.a.ac || []), ...(q.a.ax || [])].map(cleanText),
+          acceptShown: (q.a.ac || []).map(cleanText),
           reject: (q.a.rj || []).map(cleanText),
         },
         sourceUrl: p.u ? p.u + packetAnchor(p.u, q.pg) : p.u,
@@ -1549,15 +1570,17 @@
 
   // ---- Where a whole tournament comes from ----
   // Packets link their own source; the set page also links the tournament's
-  // packets as a whole, worked out from those links: a Google Drive folder a
-  // packet already points to, or the place most of its links point into: a
-  // tournament's ISOBowl page (its rounds' address without ?round=), the
-  // NSB's sample-question pages, a GitHub repository, a database the
-  // questions came from, the tournament's page on scibowl.live (for packets
-  // LeBot hosts), a folder that lists its files, or the one file that holds
-  // every packet. meta.json's `source` on a tournament overrides this. Null
-  // when the packets only live as separate files (then each packet's own
-  // link is listed instead).
+  // packets as a whole, worked out from those links: the place most of its
+  // links point into (a tournament's ISOBowl page (its rounds' address
+  // without ?round=), the NSB's sample-question pages, a GitHub repository,
+  // a database the questions came from, the tournament's page on
+  // scibowl.live, which lists every packet LeBot hosts as a PDF that opens
+  // straight away, or a folder that lists its files), else a Google Drive
+  // folder a packet points to (where the reader opens subfolders to find a
+  // round), else the one file that holds every packet. A Drive folder came
+  // first until December 14, 2026. meta.json's `source` on a tournament
+  // overrides this. Null when the packets only live as separate files (then
+  // each packet's own link is listed instead).
   const LISTED_FOLDER_HOSTS = new Set(['www.csun.edu']);
   // scibowl.live names a tournament's page after its LeBot folder: lower
   // case, spaces as hyphens, other punctuation dropped ("FE!M-2025" is
@@ -1595,8 +1618,6 @@
       counts.forEach((n, k) => { if (!best || n > counts.get(best)) best = k; });
       return best && counts.get(best) >= 0.7 * parsed.length ? best : null;
     };
-    const folder = parsed.find((u) => u.hostname === 'drive.google.com' && /^\/drive\/(?:u\/\d+\/)?folders\//.test(u.pathname));
-    if (folder) return folder.origin + folder.pathname;
     const iso = all((u) => (u.hostname.endsWith('isobowl.com') && /^\/premier\/tournaments\/[^/]+\/?$/.test(u.pathname) ? u.origin + u.pathname.replace(/\/$/, '') : null));
     if (iso) return iso;
     const nsb = all((u) => { const m = u.hostname === 'science.osti.gov' && u.pathname.match(/\/(HS|MS)-Sample-Questions\//i); return m ? `https://science.osti.gov/wdts/nsb/Regional-Competitions/Resources/${m[1].toUpperCase()}-Sample-Questions` : null; });
@@ -1612,6 +1633,8 @@
     if (lebot) return lebot;
     const dir = all((u) => (LISTED_FOLDER_HOSTS.has(u.hostname) ? u.origin + u.pathname.replace(/[^/]*$/, '') : null));
     if (dir) return dir;
+    const folder = parsed.find((u) => u.hostname === 'drive.google.com' && /^\/drive\/(?:u\/\d+\/)?folders\//.test(u.pathname));
+    if (folder) return folder.origin + folder.pathname;
     // One file that holds every packet (a single Google Doc or PDF).
     return all((u) => (u.hostname === 'speriphery.com' ? null : u.origin + u.pathname + (u.hostname.endsWith('isobowl.com') ? u.search : '')));
   };

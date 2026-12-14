@@ -155,12 +155,12 @@ const seedStats = () => {
   const row = (id, question_id, result, points, celerity, subject, qtype, tournament, mode, created_at) => ({ id, user_id: 'user-1', question_id, result, points, celerity, subject, qtype, format: 'SA', tournament, mode, created_at });
   const d = (n, h) => new Date(2026, 10, n, h || 12).toISOString();
   window.__db = { user_settings: [], bookmarks: [], answers: [
-    row(1, 101, 'correct', 4, 0.8, 'phys', 'tossup', 'MIT 2023', 'solo', d(1)),
-    row(2, 102, 'incorrect', -4, 0.5, 'phys', 'tossup', 'MIT 2023', 'mp', d(1, 13)),
-    row(3, 103, 'incorrect', 0, 0, 'bio', 'tossup', 'LOST 3 MS', 'solo', d(2)),
-    row(4, 104, 'skipped', 0, null, 'bio', 'tossup', 'LOST 3 MS', 'solo', d(2, 13)),
-    row(5, 105, 'correct', 4, 0.2, 'bio', 'tossup', 'LOST 3 MS', 'solo', d(3)),
-    row(6, 106, 'correct', 4, 0.9, 'bio', 'bonus', 'LOST 3 MS', 'solo', d(3, 13)),
+    row(1, 15671, 'correct', 4, 0.8, 'chem', 'tossup', 'MIT 2023', 'solo', d(1)),
+    row(2, 15673, 'incorrect', -4, 0.5, 'phys', 'tossup', 'MIT 2023', 'mp', d(1, 13)),
+    row(3, 97040, 'incorrect', 0, 0, 'bio', 'tossup', 'LOST 3 MS', 'solo', d(2)),
+    row(4, 97050, 'skipped', 0, null, 'bio', 'tossup', 'LOST 3 MS', 'solo', d(2, 13)),
+    row(5, 97060, 'correct', 4, 0.2, 'bio', 'tossup', 'LOST 3 MS', 'solo', d(3)),
+    row(6, 97051, 'correct', 4, 0.9, 'bio', 'bonus', 'LOST 3 MS', 'solo', d(3, 13)),
   ] };
 };
 const withStats = (url) => signedIn(url, { fn: (s) => { eval(s)(); }, arg: `(${seedStats})` });
@@ -169,6 +169,10 @@ const cells = (page, sel) => page.$$eval(sel, (els) => els.map((e) => e.textCont
 test('stats: a line per subject and a Total for tossups and bonuses together, filters, sorting', async () => {
   const { ctx, page } = await withStats('stats');
   await page.waitForSelector('#subject-stats tbody tr');
+  // The first answer was saved under Chemistry; its question is Physics in the
+  // bank now, and the tables follow the bank once its files are in.
+  await page.waitForFunction(() => !/Chemistry/.test(document.getElementById('subject-stats').textContent));
+  assert.strictEqual(await page.locator('#tournaments, #start-date, #end-date, #download-stats-csv').count(), 0);
   assert.deepStrictEqual(await cells(page, '#subject-stats thead th'), ['Subject', 'Heard', '4', '0', '-4', 'Celerity', 'Points', 'PPQ']);
   assert.deepStrictEqual(await cells(page, '#subject-stats tbody tr:nth-child(1) > *'), ['Biology', '4', '2', '1', '0', '0.550', '8', '2.00']);
   assert.deepStrictEqual(await cells(page, '#subject-stats tbody tr:nth-child(2) > *'), ['Physics', '2', '1', '0', '1', '0.800', '0', '0.00']);
@@ -184,13 +188,6 @@ test('stats: a line per subject and a Total for tossups and bonuses together, fi
   await page.uncheck('#include-multiplayer');
   assert.deepStrictEqual(await cells(page, '#subject-stats tfoot th'), ['Total', '5', '3', '1', '0', '0.633', '12', '2.40']);
   await page.check('#include-multiplayer');
-  // One tournament, from the picker (which lists the tournaments answered in).
-  assert.deepStrictEqual(await page.$$eval('#tournaments option', (o) => o.map((x) => x.value)), ['LOST 3 MS', 'MIT 2023']);
-  const pick = (names) => page.evaluate((v) => { const s = document.getElementById('tournaments'); s.setMultiValues(v); s.dispatchEvent(new Event('change')); }, names);
-  await pick(['MIT 2023']);
-  assert.deepStrictEqual(await cells(page, '#subject-stats tfoot th'), ['Total', '2', '1', '0', '1', '0.800', '0', '0.00']);
-  await pick([]);
-  assert.deepStrictEqual(await cells(page, '#subject-stats tfoot th'), ['Total', '6', '3', '1', '1', '0.633', '8', '1.33']);
   // The Set tab, sorted by name when its heading is clicked.
   await page.click('#set-tab');
   assert.strictEqual(await page.isVisible('#set-stats'), true);
@@ -202,12 +199,6 @@ test('stats: a line per subject and a Total for tossups and bonuses together, fi
   // Best Buzz: the right answer with the highest celerity.
   await page.click('#best-buzz-tab');
   await page.waitForFunction(() => /Celerity: 0\.900/.test(document.getElementById('best-buzz').textContent));
-  // The CSV holds every answer.
-  const [file] = await Promise.all([page.waitForEvent('download'), page.click('#download-stats-csv')]);
-  assert.strictEqual(file.suggestedFilename(), 'stats.csv');
-  const csv = fs.readFileSync(await file.path(), 'utf8').trim().split('\n');
-  assert.strictEqual(csv.length, 7);
-  assert.match(csv[1], /,106,LOST 3 MS,ms,bio,bonus,SA,false,correct,0\.9,4$/);
 
   // An old link to the bonus stats opens with only bonuses switched on.
   await page.goto(server.url + 'stats?type=bonus', { waitUntil: 'load' });
@@ -290,11 +281,7 @@ test('starred tossups and bonuses are listed together, and Clear unstars them al
   await page.waitForSelector('#question-list .q-card');
   assert.strictEqual(await page.locator('#question-list .q-card').count(), 3);
   assert.strictEqual(await page.textContent('#clear-starred'), 'Clear Starred Questions');
-  const [file] = await Promise.all([page.waitForEvent('download'), page.click('#download-questions-json')]);
-  assert.strictEqual(file.suggestedFilename(), 'starred-questions.json');
-  const saved = JSON.parse(fs.readFileSync(await file.path(), 'utf8')).questions;
-  assert.deepStrictEqual(saved.map((q) => q.id).sort((a, b) => a - b), all);
-  assert.deepStrictEqual(saved.map((q) => q.type).sort(), ['bonus', 'tossup', 'tossup']);
+  assert.strictEqual(await page.locator('#download-questions-json').count(), 0);
   await page.click('#clear-starred');
   await page.click('#confirm');
   await page.waitForFunction(() => /You have no starred questions/.test(document.getElementById('question-list').textContent));

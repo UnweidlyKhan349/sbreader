@@ -1,9 +1,15 @@
 // Shared by stats.html and graphs.html, as on QB Reader's user stats pages:
 // the account's answers and the filter form above the tables and charts
-// (tournaments, tossups / bonuses, multiplayer / singleplayer, start and end
-// date). Until November 29, 2026 the form had a level menu and a set name
-// box instead of the tournaments; it had a round slider from then until
-// December 1, 2026. Tossups and bonuses are on one page, since Science Bowl
+// (tossups / bonuses, multiplayer / singleplayer). Until November 29, 2026
+// the form had a level menu and a set name box; then a tournaments picker
+// (with a round slider until December 1), and start and end dates, both
+// removed on December 13, 2026.
+//
+// Each answer is saved with its question's subject, set, type and format as
+// they were then. Once the answers are in, the tournament files holding
+// their questions are loaded and those fields are taken from the bank as it
+// is now (December 13, 2026), so a question moved to another subject or a
+// renamed set counts where it is today, and the tables are drawn again. Tossups and bonuses are on one page, since Science Bowl
 // scores them alike here; the two switches show either alone. (An old
 // link's ?type=bonus or ?type=tossup opens with just that type on.)
 //
@@ -27,19 +33,12 @@
     });
   }
 
-  function pickedTournaments() {
-    const t = $('tournaments');
-    return t.getMultiValues ? t.getMultiValues() : [];
-  }
   function filters() {
     return {
       tossups: $('include-tossups').checked,
       bonuses: $('include-bonuses').checked,
-      tournaments: pickedTournaments(),
       mp: $('include-multiplayer').checked,
       solo: $('include-singleplayer').checked,
-      start: $('start-date').value,
-      end: $('end-date').value,
     };
   }
   function apply() {
@@ -61,19 +60,29 @@
       const tournaments = (meta && meta.tournaments) || [];
       // A question's level is its tournament's.
       const levelOf = new Map(tournaments.map((t) => [t.name, t.level || 'hs']));
-      // The tournaments you have answers in, A-Z, for the picker.
-      const answered = new Set(rows.map((r) => r.tournament).filter(Boolean));
-      const sel = $('tournaments');
-      sel.innerHTML = '';
-      tournaments.filter((t) => answered.has(t.name)).forEach((t) => { const o = document.createElement('option'); o.value = t.name; o.textContent = t.name; sel.appendChild(o); });
-      if (sel.refreshCustomDropdown) sel.refreshCustomDropdown();
       all = rows.map((r) => core.normalizeAnswer({ ...r, level: levelOf.get(r.tournament) || null }));
       $('statsError').hidden = true;
       apply();
+      syncWithBank(rows, levelOf);
     } catch (err) {
       $('statsError').textContent = 'Could not load your stats: ' + SBAccount.friendlyError(err);
       $('statsError').hidden = false;
     }
+  }
+
+  // The answers' subject, set, type and format from the bank as it is now.
+  async function syncWithBank(rows, levelOf) {
+    if (!rows.length || !SBData.loadIds) return;
+    try { await SBData.loadIds(rows.map((r) => r.question_id)); } catch (e) { return; }
+    const aliases = SBData.idAliases || {};
+    const byId = SBData.byId || new Map();
+    all = rows.map((r) => {
+      const q = byId.get(r.question_id) || byId.get(aliases[r.question_id]);
+      const now = q ? { subject: q.subject, tournament: q.tournament, qtype: q.qtype, format: q.format } : {};
+      const t = now.tournament || r.tournament;
+      return core.normalizeAnswer({ ...r, ...now, level: levelOf.get(t) || null });
+    });
+    apply();
   }
 
   function init(fn) {
@@ -81,10 +90,8 @@
     markNav();
     if (preset === 'bonus') $('include-tossups').checked = false;
     if (preset === 'tossup') $('include-bonuses').checked = false;
-    SBData.enhanceMultiSelect($('tournaments'), { noun: 'tournament' });
     $('form').addEventListener('submit', (e) => { e.preventDefault(); apply(); });
-    $('tournaments').addEventListener('change', apply);
-    ['include-tossups', 'include-bonuses', 'include-multiplayer', 'include-singleplayer', 'start-date', 'end-date'].forEach((id) => $(id).addEventListener('change', apply));
+    ['include-tossups', 'include-bonuses', 'include-multiplayer', 'include-singleplayer'].forEach((id) => $(id).addEventListener('change', apply));
     let shownFor;
     const show = (u) => {
       const id = u ? u.id : null;

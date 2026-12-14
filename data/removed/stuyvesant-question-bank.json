@@ -79,6 +79,14 @@
 {"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
 {"i":98296,"s":"bio","f":"SA","qt":"bonus","n":256,"q":"What does MRSA stand for?","a":{"t":"Methicillin-resistant Staphylococcus aureus"},"x":"Also asked in scibowl.com Submissions, where it is played (question 118763)"},
 {"i":98752,"s":"bio","f":"MC","qt":"tossup","n":259,"q":"Which of the following blood types has blood cells that possess antibodies for type A antigens?","c":{"W":"A","X":"AB","Y":"B","Z":"O"},"a":{"t":"B","l":"Y"},"x":"Both type B and type O blood carry anti-A antibodies, so two choices are correct."},
+{"i":98756,"s":"energy","f":"SA","qt":"tossup","n":263,"q":"What U.S. state was the first to use DNA to capture a serial rapist/murderer?","a":{"t":"Virginia"},"x":"Energy trivia left out on December 13, 2026 (owner rule): random DNA forensics first trivia"},
+{"i":98757,"s":"energy","f":"SA","qt":"bonus","n":263,"q":"Who was the first person in the United States to be executed for a murder conviction based on DNA evidence?","a":{"t":"Timothy Wilson Spencer","ac":["Spencer","Timothy Spencer","Southside Strangler\""]},"x":"Energy trivia left out on December 13, 2026 (owner rule): random DNA forensics first trivia"}
+]},
+{"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
+{"i":98758,"s":"energy","f":"SA","qt":"tossup","n":264,"q":"What state was the first to use DNA to exonerate an accused serial rapist/murderer?","a":{"t":"Virginia"},"pg":36,"x":"Energy trivia left out on December 13, 2026 (owner rule): random DNA forensics first trivia"},
+{"i":98759,"s":"energy","f":"SA","qt":"bonus","n":264,"q":"Who was the first person to be exonerated based on contradictory DNA evidence?","a":{"t":"David Vasquez"},"pg":36,"x":"Energy trivia left out on December 13, 2026 (owner rule): random DNA forensics first trivia"}
+]},
+{"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
 {"i":98529,"s":"bio","f":"SA","qt":"tossup","n":274,"q":"What is the powerhouse of the cell?","a":{"t":"Mitochondria!!!"},"x":"Also asked in this set, where it is played (question 98460)"}
 ]},
 {"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/pre-parsing/Questions.csv?plain=1","q":[
@@ -151,7 +159,8 @@
 ]},
 {"rl": "Earth and Space", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":99308,"s":"ess","f":"SA","qt":"bonus","n":23,"q":"How are winds named?","a":{"t":"By the direction they are coming in"},"pg":534,"x":"The answer is an explanation, not a short answer"},
-{"i":99311,"s":"ess","f":"SA","qt":"tossup","n":25,"q":"What determines a mineral's properties?","a":{"t":"The internal arrangement of its atoms"},"pg":582,"x":"asks for a definition or description, keyed with a phrase a player could word many ways"}
+{"i":99311,"s":"ess","f":"SA","qt":"tossup","n":25,"q":"What determines a mineral's properties?","a":{"t":"The internal arrangement of its atoms"},"pg":582,"x":"asks for a definition or description, keyed with a phrase a player could word many ways"},
+{"i":99344,"s":"energy","f":"SA","qt":"bonus","n":41,"q":"Who was the first American astronaut in space?","a":{"t":"Alan Shepard"},"pg":572,"x":"Energy trivia left out on December 13, 2026 (owner rule): first astronaut history trivia"}
 ]},
 {"rl": "Earth and Space", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
 {"i":99379,"s":"ess","f":"MC","qt":"tossup","n":65,"q":"Which of the following is a sedimentary rock:","c":{"W":"slate","X":"marble","Y":"basalt","Z":"sandstone"},"a":{"t":"sandstone","l":"Z"},"x":"Also asked in NSB Regs, where it is played (question 56006)"},
@@ -169,8 +178,17 @@
 {"i":99458,"s":"ess","f":"MC","qt":"bonus","n":120,"q":"Astronomers use cepheids principally as measures of what?","c":{"W":"size","X":"speed","Y":"chemical composition","Z":"distance"},"a":{"t":"distance","l":"Z"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 89960)"},
 {"i":99460,"s":"ess","f":"SA","qt":"bonus","n":121,"q":"The only supernova explosion in modern times visible in the sky to the naked eye became visible in which year?","a":{"t":"1987"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 89974)"}
 ]},
+{"rl": "Earth and Space", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
+{"i":99468,"s":"energy","f":"SA","qt":"bonus","n":129,"q":"Through what city does the prime meridian run through?","a":{"t":"Greenwich, England","ac":["Greenwich"]},"pg":573,"x":"Energy trivia left out on December 13, 2026 (owner rule): bare geography prime meridian city"}
+]},
 {"rl": "Energy", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
-{"i":99580,"s":"ess","f":"SA","qt":"bonus","n":1,"q":"Earth’s core is kept hot by the radioactive decay of several radioactive substances, including Uranium-235 and 238; name the other two heat-producing isotopes which are also significant contributors to the radioactive heat production of the Earth.","a":{"t":"POTASSIUM-40 AND THORIUM-232","rj":["POTASSIUM AND THORIUM"]},"x":"Also asked in NSB Regs, where it is played (question 59185)"},
+{"i":99580,"s":"ess","f":"SA","qt":"bonus","n":1,"q":"Earth’s core is kept hot by the radioactive decay of several radioactive substances, including Uranium-235 and 238; name the other two heat-producing isotopes which are also significant contributors to the radioactive heat production of the Earth.","a":{"t":"POTASSIUM-40 AND THORIUM-232","rj":["POTASSIUM AND THORIUM"]},"x":"Also asked in NSB Regs, where it is played (question 59185)"}
+]},
+{"rl": "Energy", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
+{"i":99595,"s":"energy","f":"SA","qt":"tossup","n":2,"q":"Who was the Joule named after?","a":{"t":"James Joule","ac":["Joule","James Prescott Joule"]},"pg":725,"x":"Energy trivia left out on December 13, 2026 (owner rule): trivial unit namesake"},
+{"i":99596,"s":"energy","f":"SA","qt":"bonus","n":2,"q":"Who was the watt named after?","a":{"t":"James Watt","ac":["Watt"]},"pg":725,"x":"Energy trivia left out on December 13, 2026 (owner rule): trivial unit namesake"}
+]},
+{"rl": "Energy", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
 {"i":99598,"s":"energy","f":"SA","qt":"bonus","n":3,"q":"Which country has the highest amount of solar power per capita?","a":{"t":"Germany"},"x":"Not science (practice-set rule)"},
 {"i":99581,"s":"phys","f":"SA","qt":"tossup","n":5,"q":"Used normally, a 150-watt, 120 volt light bulb requires how many amps of current?","a":{"t":"1.25 AMPS"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 92450)"},
 {"i":99582,"s":"phys","f":"SA","qt":"bonus","n":5,"q":"If 10 joules of energy are required to move 5 coulombs of charge between two points, the potential difference between the two points is equal to how many volts?","a":{"t":"2 VOLTS"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 92451)"},
@@ -260,7 +278,12 @@
 {"i":99800,"s":"math","f":"MC","qt":"tossup","n":142,"q":"A function with real coefficients with the zero 1 + 23i must have a multiplicity of at least?","c":{"W":"1","X":"23","Y":"4","Z":"2"},"a":{"t":"2","l":"Z"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":99807,"s":"math","f":"MC","qt":"tossup","n":148,"q":"What is the smallest positive 'taxicab' number?","c":{"W":"87","X":"91","Y":"95","Z":"100"},"a":{"t":"91","l":"X"},"x":"Smallest taxicab number is 1729 (or 2), and none of the choices is correct."},
 {"i":99936,"s":"math","f":"MC","qt":"bonus","n":150,"q":"What is d/dx tan x/sec x, in simplest form?","c":{"W":"sec^2 x - tan x","X":"sec^2 x - tan^2 x","Y":"sec^3 x - tan^2 x sec x","Z":"(sec x - tan x)^2"},"a":{"t":"sec^2 x - tan^2 x","l":"X"},"x":"d/dx(tan x/sec x) = d/dx(sin x) = cos x, which is not among the choices."},
-{"i":99941,"s":"math","f":"SA","qt":"tossup","n":154,"q":"An arithmetic progression has 10 terms. Find the maximum distance between any 2 terms if the minimum value for any term is 0 and the maximum is 100, inclusive.","a":{"t":"99"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
+{"i":99941,"s":"math","f":"SA","qt":"tossup","n":154,"q":"An arithmetic progression has 10 terms. Find the maximum distance between any 2 terms if the minimum value for any term is 0 and the maximum is 100, inclusive.","a":{"t":"99"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+]},
+{"rl": "Mathematics", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
+{"i":99956,"s":"energy","f":"SA","qt":"bonus","n":162,"q":"What is the full name of the man who invented the Power of a Point?","a":{"t":"Jacob Steiner"},"pg":965,"x":"Energy trivia left out on December 13, 2026 (owner rule): obscure math namesake trivia"}
+]},
+{"rl": "Mathematics", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
 {"i":99970,"s":"math","f":"SA","qt":"bonus","n":173,"q":"Find x if log[base 5](x) = -2.","a":{"t":"1/25","ac":[".04","0.04"]},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 92142)"},
 {"i":99978,"s":"math","f":"SA","qt":"bonus","n":177,"q":"A horizontal line splits a circle with the equation of x^2 + y^2 = 66, what is the equation of the line?","a":{"t":"y = 0"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":99825,"s":"math","f":"SA","qt":"bonus","n":181,"q":"Convert log base 4 of 53 into a base 10 expression:","a":{"t":"(log 53)/(log 4)","ac":["(log10 53)/(log10 4)"]},"x":"Also asked in NSB Regs, where it is played (question 57812)"},

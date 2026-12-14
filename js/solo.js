@@ -74,13 +74,20 @@
     setNextButtonMode(enoughLoaded() && !bankFailed ? 'start' : 'disabled');
   }
 
+  // Starring or unstarring a question changes the starred count.
+  SBData.bookmarks.onChange(() => { if (settings.mode === 'starred') updateMatchCount(); });
+
   function updateMatchCount(matches) {
     const el = document.getElementById('matchCount');
     // The sidebar shows before the question bank has arrived.
     if (!someLoaded()) { el.textContent = 'Loading questions…'; return; }
     const n = (matches || matchingQuestions()).length;
     if (settings.mode === 'starred') {
-      el.textContent = '';
+      // How many starred questions there are (December 13, 2026). Until the
+      // whole bank is in, the count of stars stands in for the questions
+      // found so far.
+      const total = bankComplete() ? n : Math.max(n, SBData.bookmarks.getAll().size);
+      el.textContent = total ? `${total.toLocaleString()} starred question${total === 1 ? '' : 's'}` : '';
       document.getElementById('starredInfo').textContent = n || !bankComplete() ? '' : 'No starred questions.';
     } else {
       const sofar = bankComplete() ? '' : ' so far (the rest are still loading)';
@@ -604,7 +611,7 @@
     const outcome = runtime.lastOutcome;
     // Just the answer line: how you did is on your answer's line in the
     // history below.
-    const html = `<p class="ans-line mb-1">ANSWER: ${SBData.answerLineHTML(SBData.answerDisplayText(q), q.answer.letter, q.answer.accept, q.answer.reject).replace(/^Answer: /, '')}</p>`;
+    const html = `<p class="ans-line mb-1">ANSWER: ${SBData.answerLineHTML(SBData.answerDisplayText(q), q.answer.letter, SBData.shownAccepts(q.answer), q.answer.reject).replace(/^Answer: /, '')}</p>`;
     parkOverride();
     box.innerHTML = html;
     // Once it's over, the label above the question links to the packet.
