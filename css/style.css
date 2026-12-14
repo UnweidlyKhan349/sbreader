@@ -41,10 +41,12 @@
 /* Night: qbreader's palette on top of Bootstrap's dark theme. Borders,
    slider tracks, menu hovers and links take QB Reader's night colours
    (November 29, 2026: borders were #444, links #6ea8fe turning lighter on
-   hover, the slider track #2d2d2d). Since December 14, 2026 grey text
-   (placeholders, notes, offline players) is QB Reader's #6c757d, not
-   Bootstrap's lighter 75% white, and table text is the body's #e0e0e0, not
-   pure white. */
+   hover, the slider track #2d2d2d). Grey text (placeholders, notes,
+   offline players) is #8f969d: darker than Bootstrap's 75% white, as on
+   QB Reader, but not QB's own #6c757d, which on this background is too
+   faint to read comfortably (3.4:1; #8f969d is 5.3:1, and 4.8:1 on a card
+   header). Table text is the body's #e0e0e0, not pure white. (From
+   earlier on December 14, 2026 grey text was QB's #6c757d.) */
 [data-bs-theme=dark] {
   color-scheme: dark;
   --bs-body-bg: #222;
@@ -53,8 +55,8 @@
   --bs-body-color-rgb: 224, 224, 224;
   --bs-emphasis-color: #e0e0e0;
   --bs-emphasis-color-rgb: 224, 224, 224;
-  --bs-secondary-color: #6c757d;
-  --bs-secondary-color-rgb: 108, 117, 125;
+  --bs-secondary-color: #8f969d;
+  --bs-secondary-color-rgb: 143, 150, 157;
   --bs-tertiary-color: rgba(224, 224, 224, .5);
   --bs-tertiary-color-rgb: 224, 224, 224;
   --bs-secondary-bg: #6c757d;
@@ -229,6 +231,7 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 .checkbox-menu-tools .form-control { background: #fff; color: #333; border-color: #ced4da; }
 .checkbox-menu-tools .btn-link { color: #0d6efd; }
 .checkbox-menu-empty { padding: 3px 10px; color: #6c757d; font-size: .875rem; }
+[data-bs-theme=dark] .checkbox-menu-empty { color: var(--bs-secondary-color); }
 /* Night: the same list in dark grey (QB Reader keeps it white). A ticked row
    is a dark lavender, lighter on hover, as the white list's lavender is. */
 [data-bs-theme=dark] .checkbox-menu { background-color: #2d2d2d !important; color-scheme: dark; --bs-dropdown-border-color: #555; }

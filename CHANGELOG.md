@@ -477,3 +477,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Multiplayer: no more 90-second wait between vote kicks; the Votekick button always reads Votekick.
 - Reporting a question: once it's sent the form closes and a popup says "Question has been reported.", as on QB Reader.
 - Multiplayer: when a room can't be opened or joined (or a link names a room that doesn't exist), the reason shows in a popup, as on QB Reader, instead of a small red line under the Go box.
+- Night: grey text (notes, placeholders, offline players) is a little lighter than QB Reader's, which was too faint to read comfortably.
+- Reporting a question: the "Question has been reported." popup closes by itself after 2 seconds, so it doesn't need a click.
