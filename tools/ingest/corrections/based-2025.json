@@ -236,7 +236,7 @@
 {"i":51873,"m":33,"set":{"c.X":"Rhabdomyolysis with widespread muscle breakdown and vertebral fractures from severe spasms","a.t":"Rhabdomyolysis with widespread muscle breakdown and vertebral fractures from severe spasms"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51874,"m":34,"set":{"a.t":"1 RADIAL NODE, 2 ANGULAR NODES","a.ax":["1 radial, 2 angular"]}},
 {"i":51875,"m":35},
-{"i":51876,"m":36,"set":{"a.ac":["MANHATTAN METRIC","TAXICAB GEOMETRY"],"a.ax":["MANHATTAN GEOMETRY","taxicab distance"]}},
+{"i":51876,"m":36,"set":{"a.ac":["MANHATTAN METRIC","TAXICAB GEOMETRY","MANHATTAN GEOMETRY"],"a.ax":["taxicab distance"]}},
 {"i":51877,"m":37,"set":{"q":"If f'(x)=floor(x), then what is f(7.5)-f(2.5)?"}},
 {"i":51878,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51879,"m":39},

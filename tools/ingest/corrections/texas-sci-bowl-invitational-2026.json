@@ -482,7 +482,7 @@
 [
 {"i":68278,"m":16,"set":{"q":"A long solid wire of radius R carries a steady current I uniformly distributed across its cross-section. What is the ratio between the magnitude of the magnetic field at a radius R/2 to that at a radius R at the surface of the wire?","c.W":"1/4","c.X":"1/2","a.t":"1/2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68279,"m":17,"set":{"q":"A parallel-plate capacitor with area A and separation d has half its area filled side-by-side with a dielectric of κ = 5 and the other half with air. Neglect fringing, what is the new capacitance in terms of the original capacitance C_0?","a.t":"3C_0"}},
-{"i":68280,"m":18,"set":{"a.ax":["TYPE 1B AND TYPE 1C","ib and ic"]},"del":["a.ac"]},
+{"i":68280,"m":18,"set":{"a.ac":["TYPE 1B AND TYPE 1C"],"a.ax":["ib and ic"]}},
 {"i":68281,"m":19},
 {"i":68282,"m":20},
 {"i":68283,"m":21,"set":{"q":"Identify all of the following three types of phospholipids that are found in the cell membrane of humans: 1) Phosphatidylethanolamine 2) Phosphatidylcholine 3) Phosphatidylserine"}},

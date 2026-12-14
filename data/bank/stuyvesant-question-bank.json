@@ -1731,7 +1731,7 @@
 {"i":99638,"s":"math","f":"SA","qt":"tossup","n":17,"q":"Completely expand (x-2y)^3","a":{"t":"x^3 − 6x^2y + 12xy^2 − 8y^3"},"pg":768},
 {"i":99639,"s":"math","f":"SA","qt":"bonus","n":17,"q":"What is the sums of all the terms in the seventh row of Pascal's triangle?","a":{"t":"128"},"pg":768},
 {"i":99643,"s":"math","f":"SA","qt":"bonus","n":19,"q":"Let f(x) = ax^7 + bx^3 + cx -5, where a,b, and c are real numbers. What is the value of f(7) if f(-7) = 8?","a":{"t":"-18"},"pg":769},
-{"i":99644,"s":"math","f":"SA","qt":"tossup","n":20,"q":"What is the limit as x approaches 0 of x^x?","a":{"t":"1","rj":["1"]},"pg":770},
+{"i":99644,"s":"math","f":"SA","qt":"tossup","n":20,"q":"What is the limit as x approaches 0 of x^x?","a":{"t":"1"},"pg":770},
 {"i":99645,"s":"math","f":"SA","qt":"bonus","n":20,"q":"Let f(x) be a function with no real roots. If f(3) = 4, then in what quadrants can f(x) be in?","a":{"t":"ALL FOUR QUADRANTS"},"pg":770},
 {"i":99646,"s":"math","f":"MC","qt":"tossup","n":21,"q":"What statistical average is most appropriate to use when the quantities being averaged when one or more of the quantities are not necessarily bounded?","c":{"W":"Geometric mean","X":"median","Y":"Harmonic mean","Z":"Arithmetic mean"},"a":{"t":"Harmonic mean","l":"Y"},"pg":792},
 {"i":99648,"s":"math","f":"MC","qt":"tossup","n":22,"q":"Which of the following expressions in x grows fastest?","c":{"W":"3^x [3 to the x]","X":"10(3/2)^x [10 times three halves to the x]","Y":"x^2 [x squared]","Z":"2^(2x) [2 to the 2x]"},"a":{"t":"2^(2x) [2 to the 2x]","l":"Z"},"pg":795},

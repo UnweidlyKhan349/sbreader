@@ -64,7 +64,7 @@
 [
 {"i":89056,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
 [
-{"i":89057,"m":0,"set":{"n":17,"a.ax":["C, H, O"]},"del":["a.ac"]}],
+{"i":89057,"m":0,"set":{"n":17,"a.ac":["C, H, O"]}}],
 [
 {"i":89058,"m":0,"set":{"n":18,"q":"What is the name for the physical constant with a value of 6.62 × 10^-27 erg seconds?","a.ax":["h"]}}],
 [
@@ -88,7 +88,7 @@
 [
 {"i":89068,"m":0,"set":{"n":23},"sub":{"a":["t","l"]}}],
 [
-{"i":89069,"m":0,"set":{"n":23,"a.ac":["ALCOHOL AND CARBON DIOXIDE"],"a.ax":["C2H5OH AND CO2","ethyl alcohol and carbon dioxide"]}}],
+{"i":89069,"m":0,"set":{"n":23,"a.ac":["ALCOHOL AND CARBON DIOXIDE","C2H5OH AND CO2"],"a.ax":["ethyl alcohol and carbon dioxide"]}}],
 [
 {"i":89070,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [

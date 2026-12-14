@@ -67,7 +67,7 @@
 {"i":47145,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":47146,"m":18},
 {"i":47147,"m":19,"set":{"q":"Two real numbers x,y exist such that xy = 2 and (2x+1)(2y+1) = 37. What is the sum of x and y?"}},
-{"i":47148,"m":20,"set":{"q":"Complex II of the electron transport chain binds to what electron carrier that is produced from the conversion of succinate to fumarate in the citric acid cycle?","a.ax":["FAD and FAD+"]},"del":["a.ac"],"sub":{"a":["t","ax","rj"]}},
+{"i":47148,"m":20,"set":{"q":"Complex II of the electron transport chain binds to what electron carrier that is produced from the conversion of succinate to fumarate in the citric acid cycle?","a.ac":["FAD and FAD+"]}},
 {"i":47149,"m":21},
 {"i":47150,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":47151,"m":23,"set":{"s":"bio"}},

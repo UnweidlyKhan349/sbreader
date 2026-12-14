@@ -364,7 +364,7 @@
 {"i":96819,"m":23,"set":{"a.t":"7393"},"order":["s","qt","n","f","q","a"]},
 {"i":96820,"m":24,"set":{"a.ax":["-10 box","Pribnow-Schaller box"]},"order":["s","qt","n","f","q","a"]},
 {"i":96821,"m":25,"set":{"q":"Permease, the enzyme used by e. coli to import lactose into the cell, is encoded by which of the following genes in the lac operon?"},"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
-{"i":96822,"m":26,"set":{"q":"Hundreds of papparatzi surround now world-famous Professor Chinicius while he standardizes a solution of sodium thiosulfate using a starch indicator. What ion forms a deep blue-black complex with starch and is reduced to iodide as thiosulfate is added?","a.ax":["I3^(-)"]},"del":["a.ac"],"order":["s","qt","n","f","q","a"]},
+{"i":96822,"m":26,"set":{"q":"Hundreds of papparatzi surround now world-famous Professor Chinicius while he standardizes a solution of sodium thiosulfate using a starch indicator. What ion forms a deep blue-black complex with starch and is reduced to iodide as thiosulfate is added?","a.ac":["I3^(-)"]},"order":["s","qt","n","f","q","a"]},
 {"i":96823,"m":27,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":96824,"m":28,"set":{"q":"Which of the following pairs of observations would most likely indicate that a planet is an Ultra-short period planet, or USP?"},"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":96825,"m":29,"del":["a.ac"],"order":["s","qt","n","f","q","a"]},
@@ -458,7 +458,7 @@
 {"i":96911,"m":34,"set":{"q":"Identify all of the following 3 statements that are accurate regarding the female gametophyte of an angiosperm: 1) The gametophyte is made up of 7 cells containing 8 total nuclei; 2) Antipodal cells undergo apoptosis before the double fertilization event in most angiosperms; 3) The two synergids secrete chemical attractants that guide the pollen tube towards the micropyle","a.t":"1, 2, 3"},"order":["s","qt","n","f","q","a"]},
 {"i":96912,"m":35,"order":["s","qt","n","f","q","a"]},
 {"i":96913,"m":36,"set":{"q":"While studying carbohydrate chemistry, Adam notices that D-glucose and D-galactose are a pair of diastereomers that differ in configuration at only one of their multiple chiral centers. What term describes this relationship between two monosaccharides?"},"order":["s","qt","n","f","q","a"]},
-{"i":96914,"m":37,"set":{"a.t":"PPDOT","a.ax":["p-p dot diagram"]},"del":["a.ac"],"order":["s","qt","n","f","q","a"]},
+{"i":96914,"m":37,"set":{"a.t":"PPDOT","a.ac":["p-p dot diagram"]},"order":["s","qt","n","f","q","a"]},
 {"i":96915,"m":38,"set":{"a.ax":["pratt isostasy","pratt hypothesis"]},"order":["s","qt","n","f","q","a"]}],
 [
 {"i":96916,"m":0,"set":{"q":"Unlike classical Boltzmann entropy, quantum Von Neumann entropy uses the density matrix to describe the statistical state of the quantized system. The Von Neumann entropy is defined as the negative trace of the density matrix times the natural log of the density matrix. This implies that the Von Neumann entropy is only dependent on what quantities, represented in the elements of the main diagonal of the density matrix, and equal to one when summed together?","a.ax":["state probabilities"]},"order":["s","qt","n","f","q","a"]},

@@ -460,3 +460,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - The home page no longer mentions working offline; About still answers it.
 - Random names: the first word is always plainly an adjective ("solar-", "metallic-"), never a word that could be a noun ("submarine-isochron").
 - Multiplayer: offline, Go and the room links in the lobby show "Disconnected from server" instead of opening a room that can do nothing; overriding your own answer is held back while disconnected, like buzzing and chat.
+- Answer lines show 115 more of the packets' own alternates that had been written another way (EVANS-POLANYI for EVANS–POLANYI).
+- Night mode: Play's subject toggles use QB Reader's night red, with black text when on.

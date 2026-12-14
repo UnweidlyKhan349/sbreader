@@ -558,7 +558,7 @@
 [
 {"i":95281,"m":0,"set":{"n":1,"a.ax":["top","t quark"]}}],
 [
-{"i":95282,"m":0,"set":{"n":2,"a.t":"W− BOSON","a.ax":["W−","W MINUS BOSON"]},"del":["a.ac"]}],
+{"i":95282,"m":0,"set":{"n":2,"a.t":"W− BOSON","a.ac":["W−"],"a.ax":["W MINUS BOSON"]}}],
 [
 {"i":95283,"m":0,"set":{"n":3,"q":"What is the hyperbolic cosine function cosh(x) expressed in terms of e?","a.t":"(e^(x) + e^(-x))/2","a.ac":["(e^(2x) + 1)/(2e^x)"]}}],
 [
@@ -2216,7 +2216,7 @@
 [
 {"i":96013,"m":0,"set":{"n":62,"c.W":"π/2","c.X":"π/3","c.Y":"π/6","c.Z":"π","a.t":"π/6"},"sub":{"a":["t","l"]}}],
 [
-{"i":96014,"m":0,"set":{"n":63,"a.t":"12 CM BEHIND THE MIRROR","a.ax":["−12 CM","virtual image 12 cm behind the mirror"]},"del":["a.ac"]}],
+{"i":96014,"m":0,"set":{"n":63,"a.t":"12 CM BEHIND THE MIRROR","a.ac":["−12 CM"],"a.ax":["virtual image 12 cm behind the mirror"]}}],
 [
 {"i":96015,"m":0,"set":{"n":64,"a.t":"−3√3·Gxy/a","a.ax":["−3√3 G x y / a"]}}],
 [

@@ -558,7 +558,7 @@
 {"rl":"Jul 14 · WWP South","r":null,"u":"https://scibowldb.com/tossup/4733","q":[
 {"i":95281,"s":"phys","f":"SA","qt":"tossup","n":1,"q":"Which flavor of quark has a mass of approximately 170 GeV/(c^2)?","a":{"t":"Top quark","ax":["top","t quark"]}}]},
 {"rl":"Jul 14 · WWP South","r":null,"u":"https://scibowldb.com/bonus/4733","q":[
-{"i":95282,"s":"phys","f":"SA","qt":"bonus","n":2,"q":"Which particle (that subsequently decays into an electron and an electron neutrino) does a down quark emit to decay into an up quark?","a":{"t":"W− BOSON","ax":["W−","W MINUS BOSON"]}}]},
+{"i":95282,"s":"phys","f":"SA","qt":"bonus","n":2,"q":"Which particle (that subsequently decays into an electron and an electron neutrino) does a down quark emit to decay into an up quark?","a":{"t":"W− BOSON","ac":["W−"],"ax":["W MINUS BOSON"]}}]},
 {"rl":"Jul 14 · WWP South","r":null,"u":"https://scibowldb.com/tossup/4734","q":[
 {"i":95283,"s":"math","f":"SA","qt":"tossup","n":3,"q":"What is the hyperbolic cosine function cosh(x) expressed in terms of e?","a":{"t":"(e^(x) + e^(-x))/2","ac":["(e^(2x) + 1)/(2e^x)"]}}]},
 {"rl":"Jul 14 · WWP South","r":null,"u":"https://scibowldb.com/bonus/4734","q":[
@@ -2216,7 +2216,7 @@
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5214","q":[
 {"i":96013,"s":"phys","f":"MC","qt":"tossup","n":62,"q":"What's the critical angle in radians when a ray passes from a medium with index of refraction of 1.4 to a medium with index of refraction of 0.7?","c":{"W":"π/2","X":"π/3","Y":"π/6","Z":"π"},"a":{"t":"π/6","l":"Y"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5214","q":[
-{"i":96014,"s":"phys","f":"SA","qt":"bonus","n":63,"q":"A concave spherical mirror has a focal length of 12 cm. If an object is placed 6 cm in front of it the image position is:","a":{"t":"12 CM BEHIND THE MIRROR","ax":["−12 CM","virtual image 12 cm behind the mirror"]}}]},
+{"i":96014,"s":"phys","f":"SA","qt":"bonus","n":63,"q":"A concave spherical mirror has a focal length of 12 cm. If an object is placed 6 cm in front of it the image position is:","a":{"t":"12 CM BEHIND THE MIRROR","ac":["−12 CM"],"ax":["virtual image 12 cm behind the mirror"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5215","q":[
 {"i":96015,"s":"phys","f":"SA","qt":"tossup","n":64,"q":"Given G as the gravitational constant and there exists an equilateral triangle with side length \"a\" and identical objects with mass of \"x\" what is the total gravitational potential energy of an object with mass \"y\" that is located at the center?","a":{"t":"−3√3·Gxy/a","ax":["−3√3 G x y / a"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5215","q":[

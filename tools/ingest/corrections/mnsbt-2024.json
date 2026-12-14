@@ -365,7 +365,7 @@
 {"i":48242,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48243,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":3,"q":"Which of the following choices does not consist of a planet and a small body population that they gravitationally dominate?","c":true,"c.W":"Jupiter, Greeks","c.X":"Earth, Minimoons","c.Y":"Saturn, Centaurs","c.Z":"Neptune, Plutinos","a":true,"a.t":"Saturn, Centaurs","a.l":"Y","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":48244,"m":5,"set":{"a.ax":["firefly luciferase"]}},
-{"i":48245,"m":6,"set":{"a.ax":["0.6"]}},
+{"i":48245,"m":6,"set":{"a.ac":["0.60","0.6"]}},
 {"i":48246,"m":7,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48247,"m":8,"set":{"a.t":"The invariant interval between an event on a lightcone and the present is constant"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48248,"m":9,"set":{"a.ax":["synproportionation"]},"sub":{"a":["t","ax","rj"]}},

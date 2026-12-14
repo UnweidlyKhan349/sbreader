@@ -48,7 +48,7 @@
 [
 {"i":5422,"m":0,"set":{"q":"Simplify the following expression: (3+5i)/(3 - 5i) + (3 - 5i)/(3+5i)"}},
 {"i":5423,"m":1},
-{"i":5424,"m":2,"set":{"a.ax":["0.1875"]},"del":["a.ac"]},
+{"i":5424,"m":2,"set":{"a.ac":["0.1875"]}},
 {"i":5425,"m":3},
 {"i":5426,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5427,"m":5,"set":{"q":"Jay is attempting to convert ketones into alkenes using the Wittig Reaction. Answer the following three questions regarding this reaction: 1) What is the general term for the molecule labeled 2? 2) How many members does the ring formed by the intermediate have? 3) True or False: If Jay would like the E alkene to predominate, he should use a resonance-stabilized form of molecule 2.","a.ax":["phosphorus ylide, four, true"],"im":[{"f":"dast1/5427.webp","w":1349,"h":328}]},"order":["s","f","qt","n","q","a","im","pg"]},
@@ -222,7 +222,7 @@
 {"i":5599,"m":40,"set":{"c.Y":"Aposematic coloration is exploited in Batesian mimicry but not in M üllerian mimicry","a.t":"Aposematic coloration is exploited in Batesian mimicry but not in M üllerian mimicry"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5600,"m":41,"set":{"a.t":"The cow regurgitates food from the reticulum and then chews and swallows the cud."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5601,"m":42,"set":{"s":"ess","a.ax":["tidal lock","tidally locked"]}},
-{"i":5602,"m":43,"set":{"s":"chem","a.ac":["PI INTERACTIONS"],"a.ax":["PI-PI STACKING","pi-pi interactions"]}},
+{"i":5602,"m":43,"set":{"s":"chem","a.ac":["PI INTERACTIONS","PI-PI STACKING"],"a.ax":["pi-pi interactions"]}},
 {"i":5603,"m":44,"set":{"a.t":"1,2,3"}},
 {"i":5604,"m":45}],
 [
@@ -270,7 +270,7 @@
 {"i":5647,"m":38,"set":{"q":"Poor hybridization in compounds may result in high p - character of orbitals used for bonds, resulting in approximately what bond angle, in degrees?"}},
 {"i":5648,"m":39,"set":{"a.t":"4,1,2,3"}},
 {"i":5649,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":5650,"m":41,"set":{"a.ac":["hco3"],"a.ax":["HCO3^-"],"pg":11}}],
+{"i":5650,"m":41,"set":{"a.ac":["hco3","HCO3^-"],"pg":11}}],
 [
 {"i":5651,"m":0},
 {"i":5652,"m":1,"set":{"q":"A charge of –2 microcoulombs is fixed in place at the origin of an infinite number line. Another charge of 1 microcoulomb is fixed in place at x equals 2. To the nearest tenth, find the sum of the x - values where a third charge could be placed so that it does not move."}},

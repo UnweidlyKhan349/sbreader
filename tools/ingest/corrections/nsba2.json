@@ -237,7 +237,7 @@
 {"i":22081,"m":2,"set":{"a.ax":["cultural eutrophication"]}},
 {"i":22082,"m":3,"set":{"a.t":"Nicotine binds acetylcholine receptors to primarily induce serotonin release in these neurons."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22083,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":22084,"m":5,"set":{"a.ax":["SiF6^(2-)","hexafluorosilicate","sif6^2-"]},"del":["a.ac"]},
+{"i":22084,"m":5,"set":{"a.ac":["SiF6^(2-)","sif6^2-"],"a.ax":["hexafluorosilicate"]}},
 {"i":22085,"m":6},
 {"i":22086,"m":7,"set":{"a.ax":["operation code"]}},
 {"i":22087,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

@@ -64,7 +64,7 @@
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3567","q":[
 {"i":89056,"s":"chem","f":"MC","qt":"tossup","n":17,"q":"Magnesium can exist as three naturally occurring isotopes. These isotopes would all have the same:","c":{"W":"atomic weight","X":"number of neutrons","Y":"number of protons","Z":"nucleus"},"a":{"t":"number of protons","l":"Y"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3567","q":[
-{"i":89057,"s":"chem","f":"SA","qt":"bonus","n":17,"q":"Carbohydrates are made of what three elements?","a":{"t":"CARBON, HYDROGEN, OXYGEN","ax":["C, H, O"]}}]},
+{"i":89057,"s":"chem","f":"SA","qt":"bonus","n":17,"q":"Carbohydrates are made of what three elements?","a":{"t":"CARBON, HYDROGEN, OXYGEN","ac":["C, H, O"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3568","q":[
 {"i":89058,"s":"phys","f":"SA","qt":"tossup","n":18,"q":"What is the name for the physical constant with a value of 6.62 × 10^-27 erg seconds?","a":{"t":"PLANCK’S CONSTANT","ax":["h"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3568","q":[
@@ -88,7 +88,7 @@
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3573","q":[
 {"i":89068,"s":"chem","f":"MC","qt":"tossup","n":23,"q":"In the chemistry lab, for safety reasons, when a concentrated acid is mixed with water:","c":{"W":"the water is always added to the acid","X":"the acid is always added to the water","Y":"these can only be mixed at cold temperatures","Z":"these can never be mixed"},"a":{"t":"the acid is always added to the water","l":"X"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3573","q":[
-{"i":89069,"s":"chem","f":"SA","qt":"bonus","n":23,"q":"What are the two most common end-products of alcoholic fermentation?","a":{"t":"ETHANOL AND CARBON DIOXIDE","ac":["ALCOHOL AND CARBON DIOXIDE"],"ax":["C2H5OH AND CO2","ethyl alcohol and carbon dioxide"]}}]},
+{"i":89069,"s":"chem","f":"SA","qt":"bonus","n":23,"q":"What are the two most common end-products of alcoholic fermentation?","a":{"t":"ETHANOL AND CARBON DIOXIDE","ac":["ALCOHOL AND CARBON DIOXIDE","C2H5OH AND CO2"],"ax":["ethyl alcohol and carbon dioxide"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3574","q":[
 {"i":89070,"s":"phys","f":"MC","qt":"tossup","n":24,"q":"When a person whirls a rock on the end of a string and maintains it in uniform circular motion, the force exerted on the rock is most accurately referred to as:","c":{"W":"centrifugal","X":"centripetal","Y":"rotational","Z":"center fleeing"},"a":{"t":"centripetal","l":"X"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3574","q":[

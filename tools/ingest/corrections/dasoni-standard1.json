@@ -454,7 +454,7 @@
 {"i":55129,"m":7},
 {"i":55130,"m":8,"set":{"q":"Akshansh is skiing down Mt. Rose and hits a circular bump with a radius of 90 meters. If he manages to not get any air time, what is the maximum speed he could have been going at, in meters per second and assuming g is 10 m/s^2?"}},
 {"i":55131,"m":9,"set":{"a.t":"To increase the charge stored in the capacitor for a given voltage"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55132,"m":10,"set":{"s":"bio","q":"Davidson HS A team members are studying molecular mechanisms of neurophysiology. The influx of which ion directly causes exocytosis of neurotransmittercontaining vesicles?","a.ax":["Ca”","Ca2+"]},"del":["a.ac"]},
+{"i":55132,"m":10,"set":{"s":"bio","q":"Davidson HS A team members are studying molecular mechanisms of neurophysiology. The influx of which ion directly causes exocytosis of neurotransmittercontaining vesicles?","a.ac":["Ca2+"],"a.ax":["Ca”"]}},
 {"i":55133,"m":11,"set":{"s":"ess","a.t":"They form from magma at high temperatures and low pressures"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55134,"m":12,"set":{"q":"SnoRNA is a special type of RNA that modifies premRNA by adding methyl groups. Where would you expect SnoRNA to be found?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55135,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

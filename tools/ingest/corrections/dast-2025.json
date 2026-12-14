@@ -129,7 +129,7 @@
 {"i":32733,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32734,"m":17,"set":{"a.t":"4.9 meters per second squared","a.ac":["4.9"]}},
 {"i":32736,"m":19,"set":{"q":"Which of the following is the Laplace transform of the function f of t equals e raised to the power of (4 times t).","c.W":"One over (s minus 4)","c.X":"One over (s minus 16)","c.Y":"One over (4 times s)","c.Z":"One over (16 times s)","a.t":"One over (s minus 4)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":32737,"m":20,"set":{"q":"What principle is commonly applied in physical organic chemistry in order to obtain the activation energy of a reaction and explains that, for closely-related reactions, there is a linear relationship between activation energy and enthalpy of reaction?","a.t":"BELL-EVANS-POLANYI PRINCIPLE","a.ax":["EVANS-POLANYI PRINCIPLE","BEP principle"]},"del":["a.ac"]},
+{"i":32737,"m":20,"set":{"q":"What principle is commonly applied in physical organic chemistry in order to obtain the activation energy of a reaction and explains that, for closely-related reactions, there is a linear relationship between activation energy and enthalpy of reaction?","a.t":"BELL-EVANS-POLANYI PRINCIPLE","a.ac":["EVANS-POLANYI PRINCIPLE"],"a.ax":["BEP principle"]}},
 {"i":32738,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":12,"q":"Which extrinsic salivary gland in humans possesses primarily mucous acini and produces a relatively viscous secretion?","a":true,"a.t":"SUBLINGUAL","a.rj":["SUBLINGUAL AND INTRINSIC"],"pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":32739,"m":21},
 {"i":32740,"m":22,"set":{"a.ax":["12:25","12 h 25 min"]}},

@@ -464,7 +464,7 @@
 {"i":12683,"m":9},
 {"i":12684,"m":10,"set":{"c.W":"Li – F","c.X":"Mg – O","c.Y":"Rb – Cl","c.Z":"Cs – F","a.t":"Cs – F"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12685,"m":11,"set":{"a.ax":["interstitial compound"]}},
-{"i":12686,"m":12,"set":{"a.ax":["π/2 rad","perpendicular"]},"del":["a.ac"]},
+{"i":12686,"m":12,"set":{"a.ac":["π/2 rad"],"a.ax":["perpendicular"]}},
 {"i":12687,"m":13,"set":{"c.W":"Heisenberg’s uncertainty principle"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12688,"m":14},
 {"i":12689,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

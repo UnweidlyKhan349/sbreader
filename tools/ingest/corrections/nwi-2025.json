@@ -351,7 +351,7 @@
 {"i":52596,"m":27},
 {"i":52597,"m":28,"set":{"a.ax":["Great Bear"]}},
 {"i":52598,"m":29},
-{"i":52599,"m":30,"set":{"s":"bio","a.ax":["PO4^(3-)"]},"del":["a.ac"]},
+{"i":52599,"m":30,"set":{"s":"bio","a.ac":["PO4^(3-)"]}},
 {"i":52600,"m":31,"set":{"s":"ess"}},
 {"i":52601,"m":32},
 {"i":52602,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":18,"q":"Despite being the causative agent of chickenpox, the varicellazoster virus is a herpesvirus rather than a poxvirus. Which of the following is not a similarity between herpesviruses and poxviruses?","c":true,"c.W":"Presence of an envelope","c.X":"Presence of double-stranded DNA","c.Y":"Both replicate in the cytoplasm","c.Z":"Both can cause diseases in humans","a":true,"a.t":"Both replicate in the cytoplasm","a.l":"Y","pg":10},"order":["s","f","qt","n","q","a","c","pg"]},

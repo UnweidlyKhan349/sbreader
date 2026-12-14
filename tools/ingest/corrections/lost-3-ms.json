@@ -104,7 +104,7 @@
 {"i":97131,"m":15,"set":{"q":"A new drug called Houwenazole has entered a cell. Where is its most likely destination to be detoxed?"},"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":97132,"m":16,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":97133,"m":17,"set":{"q":"Arrange the following 3 atoms by increasing ionization energy in their ground state: 1) Carbon; 2) Neon; 3) Hydrogen"},"order":["s","qt","n","f","q","a"]},
-{"i":97134,"m":18,"set":{"a.ax":["OCEANIC CONTINENTAL CONVERGENT","OCEANIC OCEANIC CONVERGENT"],"a.rj":["ANY OTHER TYPE OF CONVERGENT BOUNDARY BESIDES THE ONE ACCEPTED"]},"del":["a.ac"],"order":["s","qt","n","f","q","a"]},
+{"i":97134,"m":18,"set":{"a.ac":["OCEANIC CONTINENTAL CONVERGENT","OCEANIC OCEANIC CONVERGENT"],"a.rj":["ANY OTHER TYPE OF CONVERGENT BOUNDARY BESIDES THE ONE ACCEPTED"]},"order":["s","qt","n","f","q","a"]},
 {"i":97135,"m":19,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":97136,"m":20,"set":{"q":"Yinghan has two pendulum bobs of same length, one with mass 9 kg, and the other with mass 4 kg. He sets these pendulums into oscillation at small angles and notices that they have periods of T1 and T2 respectively. Which of the following is the ratio of T1 to T2?"},"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":97137,"m":21,"set":{"q":"Planet Sriman has a mass of M, and a radius of R. A ball is launched from the surface of planet sriman at 330 meters per second, and just barely escapes the planet's gravitational force. If Planet Azim has a mass of 8M, and a radius of R/2, then what how fast must the same ball be launched at for it to escape Planet Azim's gravitational attraction?"},"order":["s","qt","n","f","q","a"]},

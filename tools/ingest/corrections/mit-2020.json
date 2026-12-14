@@ -448,7 +448,7 @@
 {"i":14269,"m":2,"set":{"c.X":"7 / 3","c.Y":"8 / 3","a.t":"8 / 3"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14271,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14272,"m":5,"set":{"a.ax":["9x"]}},
-{"i":14273,"m":6,"set":{"a.ax":["P680+","P680 chlorophyll"]},"del":["a.ac"]},
+{"i":14273,"m":6,"set":{"a.ac":["P680+"],"a.ax":["P680 chlorophyll"]}},
 {"i":14274,"m":7},
 {"i":14275,"m":8,"set":{"s":"bio","q":"Researchers in the Littleton group at MIT are studying the synapses between neurons of Drosophila flies. Which of the following best describes how a chemical synapse operates?","c.X":"Calcium ions are released from the presynaptic dendrite and bind to the postsynaptic axon","c.Y":"Neurotransmitter is released from the presynaptic axon and binds to the postsynaptic dendrite","c.Z":"Calcium ions are released from the presynaptic axon and bind to the postsynaptic dendrite","a.t":"Neurotransmitter is released from the presynaptic axon and binds to the postsynaptic dendrite"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14276,"m":9,"set":{"s":"bio","q":"Researchers in the Littleton group at MIT specifically study the effects of mutations on neurons in Drosophila. By name or number, identify all of the following three mutations that would cause a gluatamatergic neuron to lose the ability to engage in long-term potentiation, but not excitatory transmission. 1) Loss-of-function mutation in AMPA receptor 2) Constitutive binding of Mg^(2+) to NMDA receptor 3) Loss of function mutation in the glutamate release pathway"}},

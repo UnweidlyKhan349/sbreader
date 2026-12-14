@@ -191,7 +191,7 @@
 {"i":42581,"m":27,"set":{"q":"Which of the following best describes the expected state of the Local Group approximately 500 billion years in the future?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68842,"m":28,"set":{"q":"Identify all of the following four types of expansion and compression steps that can be present in an ideal Carnot heat engine: 1) Adiabatic; 2) Isobaric; 3) Isochoric; 4) Isothermal."}},
 {"i":42583,"m":29,"set":{"a.t":"(√2/2)E","a.ax":["E/√2"]}},
-{"i":42584,"m":30,"set":{"q":"The primary electron acceptor in photosystem I transfers photoexcited electrons to what iron-sulfur protein that will reduce NADP+ to create NADPH?","a.ax":["Ferredoxin-NADP+ reductase"]},"del":["a.ac"]},
+{"i":42584,"m":30,"set":{"q":"The primary electron acceptor in photosystem I transfers photoexcited electrons to what iron-sulfur protein that will reduce NADP+ to create NADPH?","a.ac":["Ferredoxin-NADP+ reductase"]}},
 {"i":42585,"m":31,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42586,"m":32,"set":{"q":"A molecule has the formula C4H8 and contains a carbon-carbon double bond. Which of the following is capable of exhibiting cis-trans stereoisomerism?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68844,"m":33,"set":{"q":"Which of the following factors most significantly promotes an E2 mechanism over an SN2 mechanism in an organic reaction?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -233,7 +233,7 @@
 {"i":42612,"m":14,"set":{"q":"Which of the following is true regarding an air parcel with a temperature of 18°C at an altitude of 10 kilometers, given that the surface temperature is 26° C and the moist adiabatic lapse rate is 5° C per kilometer?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42613,"m":15},
 {"i":42614,"m":16},
-{"i":42615,"m":17,"set":{"a.ax":["8/5"]},"del":["a.ac"]}],
+{"i":42615,"m":17,"set":{"a.ac":["8/5"]}}],
 [
 {"i":42616,"m":616,"set":{"q":"Which of the following best describes a Grignard reagent?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [

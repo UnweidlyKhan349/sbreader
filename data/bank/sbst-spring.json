@@ -678,7 +678,7 @@
 {"i":27851,"s":"phys","f":"SA","qt":"bonus","n":8,"q":"When heated from 29 °C to 54 °C, a 2 meter long metal rod expands by 250 micrometers. Calculate the coefficient of volume expansion of the rod, giving your answer in scientific notation.","a":{"t":"1.5 × 10^-5/K","ax":["1.5 × 10^-5 /°C"]},"pg":4},
 {"i":27852,"s":"bio","f":"SA","qt":"tossup","n":9,"q":"What is the name for the instrument that determines diastolic and systolic pressures using an inflatable cuff?","a":{"t":"SPHYGMOMANOMETER"},"pg":5},
 {"i":27853,"s":"bio","f":"SA","qt":"bonus","n":9,"q":"What major plant hormone is synthesized in plastids through the terpenoid pathway?","a":{"t":"ABSCISIC ACID","ax":["aba"]},"pg":5},
-{"i":27854,"s":"ess","f":"SA","qt":"tossup","n":10,"q":"What is the second most common anion in seawater?","a":{"t":"SULFATE","ax":["SO4^(2-)","sulphate"]},"pg":5},
+{"i":27854,"s":"ess","f":"SA","qt":"tossup","n":10,"q":"What is the second most common anion in seawater?","a":{"t":"SULFATE","ac":["SO4^(2-)"],"ax":["sulphate"]},"pg":5},
 {"i":27855,"s":"ess","f":"SA","qt":"bonus","n":10,"q":"Identify all of the following four particles that are a significant constituent of primary cosmic rays: 1) Photon; 2) Proton; 3) Alpha particle; 4) Pion.","a":{"t":"2,3"},"pg":5},
 {"i":27856,"s":"math","f":"SA","qt":"tossup","n":11,"q":"A diagonal of a regular hexagon measures 6 cm. What is the ratio of the largest possible area of the hexagon to the smallest possible area of the hexagon?","a":{"t":"4/3"},"pg":6}]},
 {"rl":"Spring Tournament Round 9 FINAL","r":9,"u":"https://drive.google.com/file/d/1YATE1-4maUiReAB2gGt-KqnKDliKKh2L/view","q":[

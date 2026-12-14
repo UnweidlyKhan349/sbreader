@@ -284,7 +284,7 @@
 {"i":52921,"m":272},
 {"i":52922,"m":273,"set":{"q":"The shedding of the uterine lining during menstruation is most strongly linked to which of the following processes?","c":true,"c.W":"division of the second polar body","c.X":"cell cycle arrest of the fertilized egg","c.Y":"degeneration of the corpus luteum","c.Z":"preservation of the mature follicle","a.t":"degeneration of the corpus luteum","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":52923,"m":274,"set":{"q":"Identify all of the following four scientists who are correctly matched with their contributions to modern atomic theory. 1. J.J. Thompson, discovery of electrons 2. J.J. Thompson, plum pudding model 3. Niels Bohr, orbitals 4. Ernest Rutherford, structure of nucleus","a.t":"1, 2, 3, and 4"}},
-{"i":52924,"m":275,"set":{"a.ax":["LITHIUM, CALCIUM, STRONTIUM"]},"del":["a.ac"]},
+{"i":52924,"m":275,"set":{"a.ac":["LITHIUM, CALCIUM, STRONTIUM"]}},
 {"i":52925,"m":276,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":52926,"m":277,"set":{"a.ax":["Ørsted"]}},
 {"i":52927,"m":278,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -327,7 +327,7 @@
 {"i":52965,"m":316},
 {"i":52966,"m":317,"set":{"a.t":"(2ln2 + 1)/4","a.ax":["(ln(4) + 1)/4","ln(√2) + 1/4"]}}],
 [
-{"i":52967,"m":318,"set":{"a.ac":["260 over 280 ratio, 260/280 ratio, A260/A280 ratio, A260 over A280 ratio, A260 to A280 ratio"],"a.ax":["260/280","a260/a280","260 280 ratio"]},"sub":{"a":["t","ac","ax","rj"]}},
+{"i":52967,"m":318,"set":{"a.ac":["260 over 280 ratio, 260/280 ratio, A260/A280 ratio, A260 over A280 ratio, A260 to A280 ratio","260 280 ratio"],"a.ax":["260/280","a260/a280"]},"sub":{"a":["t","ac","ax","rj"]}},
 {"i":52968,"m":319,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":52969,"m":320},
 {"i":52970,"m":321},
