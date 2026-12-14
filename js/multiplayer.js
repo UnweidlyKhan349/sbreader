@@ -1359,6 +1359,9 @@
   }
 
   /* ---------------- Vote kicks (QB Reader's rules, SBMpRules) ---------------- */
+  // Said in a popup, as QB Reader does (December 14, 2026; until then a
+  // line in the room's history).
+  const VOTEKICK_NEEDS_CORRECT = "You can only vote kick once you've answered a question correctly.";
   const votekicks = new Map(); // target id -> { voters: Set, threshold }
   const lastVotekickBy = new Map(); // voter pid (or id) -> when they last started one
   function hostVotekick(voterId, targetId) {
@@ -1366,7 +1369,11 @@
     const target = hostPlayers.get(targetId);
     if (!voter || !target || voterId === targetId || isOwner(target)) return;
     const tell = (text) => { if (voterId === myState.myId) logEvent('You', text); else host.sendTo(voterId, { type: 'votekickRefused', text }); };
-    if (!(voter.correct > 0)) { tell('can only vote kick once you\'ve answered a question correctly'); return; }
+    if (!(voter.correct > 0)) {
+      if (voterId === myState.myId) SBSite.alert(VOTEKICK_NEEDS_CORRECT);
+      else host.sendTo(voterId, { type: 'votekickRefused', text: VOTEKICK_NEEDS_CORRECT, popup: true });
+      return;
+    }
     let vk = votekicks.get(targetId);
     if (!vk) {
       const key = voter.pid || voterId;
@@ -1440,7 +1447,7 @@
   }
   function requestVotekick(targetId) {
     const me = game.players.find((p) => p.id === myState.myId);
-    if (!me || !(me.correct > 0)) { logEvent('You', 'can only vote kick once you\'ve answered a question correctly'); return false; }
+    if (!me || !(me.correct > 0)) { SBSite.alert(VOTEKICK_NEEDS_CORRECT); return false; }
     if (myState.role === 'host') hostVotekick(myState.myId, targetId);
     else if (client) client.send({ type: 'votekick', targetId });
     return true;
@@ -3515,7 +3522,10 @@
       return;
     }
     if (msg.type === 'votekickRefused' || msg.type === 'notice') {
-      if (typeof msg.text === 'string') logEvent('You', msg.text.slice(0, 120));
+      if (typeof msg.text !== 'string') return;
+      // The one refusal that's a popup (QB Reader's): not yet a correct answer.
+      if (msg.type === 'votekickRefused' && msg.popup) SBSite.alert(msg.text.slice(0, 120));
+      else logEvent('You', msg.text.slice(0, 120));
       return;
     }
     if (msg.type === 'graded') {
