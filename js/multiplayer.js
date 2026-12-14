@@ -508,11 +508,6 @@
     const me = game.players.find((p) => p.id === myState.myId);
     return !!(me && me.owner);
   }
-  // Votekicks started from this page, by player key: when the 90-second
-  // cooldown ends, and whether one was started (the button then reads "VK",
-  // as on QB Reader).
-  const vkCooldown = new Map();
-  const VK_COOLDOWN_MS = 90 * 1000;
   function renderPlayerList(container) {
     // Your name as the room has it ("Henry 2" when another Henry got there
     // first) goes in the username box, unless you're typing in it.
@@ -540,7 +535,8 @@
       else if (!p.offline && p.id === game.buzzedPlayerId && game.phase === 'answering') item.classList.add('buzzed');
       // As on QB Reader, other online players get a small ▾ menu beside
       // their name, built as QB Reader builds it: Votekick (a yellow button;
-      // once used, "Cooldown" for 90 seconds, then "VK"), and, for a private
+      // QB Reader's 90-second cooldown, "Cooldown" then "VK", was removed on
+      // December 14, 2026), and, for a private
       // room's owner, Ban (a red one; offline players too). The owner has a
       // crown and can't be vote kicked.
       const others = p.id !== myState.myId;
@@ -548,10 +544,7 @@
       const ownerTools = amOwner() && roomIsPrivate() && others && !p.owner && (p.offline ? !!p.pid : !!p.id);
       const menu = [];
       if (canKick) {
-        const vk = vkCooldown.get(key);
-        const cooling = vk && vk.until > Date.now();
-        if (cooling) setTimeout(() => renderPlayerList(container), vk.until - Date.now() + 50);
-        menu.push(`<li><button type="button" class="btn btn-warning btn-sm mt-2 me-1 dropdown-item" data-votekick title="Initiate a votekick on an user. 90 second cooldown."${cooling ? ' disabled' : ''}>${cooling ? 'Cooldown' : vk ? 'VK' : 'Votekick'}</button></li>`);
+        menu.push('<li><button type="button" class="btn btn-warning btn-sm mt-2 me-1 dropdown-item" data-votekick title="Initiate a votekick on an user.">Votekick</button></li>');
       }
       if (ownerTools) menu.push('<li><button type="button" class="btn btn-danger btn-sm mt-2 me-1 dropdown-item" data-ban title="Ban an user. They can no longer join the room.">Ban</button></li>');
       item.innerHTML = `<div class="d-flex justify-content-between align-items-center">
@@ -578,11 +571,7 @@
             fn();
           });
         };
-        act('[data-votekick]', () => {
-          if (!requestVotekick(p.id)) return;
-          vkCooldown.set(key, { until: Date.now() + VK_COOLDOWN_MS });
-          renderPlayerList(container);
-        });
+        act('[data-votekick]', () => { requestVotekick(p.id); });
         act('[data-ban]', () => {
           SBSite.confirm(`Ban ${p.name} from this room? They won't be able to come back.`, { title: 'Ban player', ok: 'Ban', danger: true })
             .then((yes) => { if (yes) requestOwnerAction('ban', p); });
@@ -1363,23 +1352,20 @@
   // line in the room's history).
   const VOTEKICK_NEEDS_CORRECT = "You can only vote kick once you've answered a question correctly.";
   const votekicks = new Map(); // target id -> { voters: Set, threshold }
-  const lastVotekickBy = new Map(); // voter pid (or id) -> when they last started one
   function hostVotekick(voterId, targetId) {
     const voter = hostPlayers.get(voterId);
     const target = hostPlayers.get(targetId);
     if (!voter || !target || voterId === targetId || isOwner(target)) return;
-    const tell = (text) => { if (voterId === myState.myId) logEvent('You', text); else host.sendTo(voterId, { type: 'votekickRefused', text }); };
     if (!(voter.correct > 0)) {
       if (voterId === myState.myId) SBSite.alert(VOTEKICK_NEEDS_CORRECT);
       else host.sendTo(voterId, { type: 'votekickRefused', text: VOTEKICK_NEEDS_CORRECT, popup: true });
       return;
     }
     let vk = votekicks.get(targetId);
+    // Anyone who has answered correctly can start one, as often as they
+    // like (QB Reader's one every 90 seconds was removed on December 14,
+    // 2026); each player still votes once per vote kick.
     if (!vk) {
-      const key = voter.pid || voterId;
-      const wait = SBMpRules.VOTEKICK_COOLDOWN_MS - (Date.now() - (lastVotekickBy.get(key) || 0));
-      if (wait > 0) { tell(`can start another vote kick in ${Math.ceil(wait / 1000)} seconds`); return; }
-      lastVotekickBy.set(key, Date.now());
       vk = { voters: new Set([voterId]), threshold: SBMpRules.votekickThreshold(hostPlayers.size) };
       votekicks.set(targetId, vk);
       hostEvent(voterId, `started a vote kick against ${target.name} (1/${vk.threshold})`);

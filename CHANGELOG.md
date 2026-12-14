@@ -474,3 +474,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Multiplayer: the player popover is organized as QB Reader's: correct, incorrect and negs in grey circles with their numbers centred, then accuracy and celerity, each value at the right of its row; points stay on the player's row; ping last.
 - Night mode: pressed and focused states as QB Reader's: the blue button's focus ring in its own blue, a pressed list row darkens instead of flashing light grey, and a focused text box's border in its blue.
 - Multiplayer: trying to vote kick before answering a question correctly brings up a popup saying so, as on QB Reader, instead of a line in the room history.
+- Multiplayer: no more 90-second wait between vote kicks; the Votekick button always reads Votekick.
