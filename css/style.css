@@ -752,6 +752,14 @@ html.mp-direct #lobbyScreen { display: none !important; }
 [data-bs-theme=dark] .list-group { --bs-list-group-color: #e0e0e0; --bs-list-group-action-color: #dee2e6; --bs-list-group-action-hover-color: #dee2e6; --bs-list-group-action-active-color: #e0e0e0; }
 [data-bs-theme=dark] .btn-close { --bs-btn-close-color: #dee2e6; --bs-btn-close-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23dee2e6'%3e%3cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414'/%3e%3c/svg%3e"); filter: none; }
 [data-bs-theme=dark] .btn-light { --bs-btn-color: #000; --bs-btn-bg: #dee2e6; --bs-btn-border-color: #dee2e6; --bs-btn-hover-color: #000; --bs-btn-hover-bg: #e3e6ea; --bs-btn-hover-border-color: #e1e4e8; --bs-btn-active-color: #000; --bs-btn-active-bg: #e5e8eb; --bs-btn-active-border-color: #e1e4e8; --bs-btn-disabled-color: #000; --bs-btn-disabled-bg: #dee2e6; --bs-btn-disabled-border-color: #dee2e6; }
+/* Clicked and focused states as QB Reader's night theme (December 14,
+   2026): the blue button's focus ring in its own blue, a pressed list row
+   that darkens instead of turning light grey, and a focused text box's
+   border. (The keyboard focus ring on links, rows and menu items is the
+   browser's own, the same on both sites.) */
+[data-bs-theme=dark] .btn-primary { --bs-btn-focus-shadow-rgb: 85, 115, 146; }
+[data-bs-theme=dark] .list-group { --bs-list-group-action-active-bg: #343a40; }
+[data-bs-theme=dark] .form-control:focus { border-color: #739ac2; }
 /* Database's subject chips match Play's subject toggles (December 14, 2026). */
 [data-bs-theme=dark] .chip[data-subject] { --chip-color: #e74c3c; }
 [data-bs-theme=dark] .chip[data-subject].active, [data-bs-theme=dark] .chip[data-subject].active:hover { color: #000; }
