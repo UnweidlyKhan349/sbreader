@@ -457,3 +457,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - On a fast connection the site also saves every question's picture for offline use, in the background after the questions, so playing isn't slowed.
 - Login and sign-up pages are no longer offered to search engines.
 - The offline line is gone from Tips; Home and About no longer say "after one visit".
+- The home page no longer mentions working offline; About still answers it.
