@@ -508,11 +508,6 @@
     const me = game.players.find((p) => p.id === myState.myId);
     return !!(me && me.owner);
   }
-  // Votekicks started from this page, by player key: when the 90-second
-  // cooldown ends, and whether one was started (the button then reads "VK",
-  // as on QB Reader).
-  const vkCooldown = new Map();
-  const VK_COOLDOWN_MS = 90 * 1000;
   function renderPlayerList(container) {
     // Your name as the room has it ("Henry 2" when another Henry got there
     // first) goes in the username box, unless you're typing in it.
@@ -540,7 +535,8 @@
       else if (!p.offline && p.id === game.buzzedPlayerId && game.phase === 'answering') item.classList.add('buzzed');
       // As on QB Reader, other online players get a small ▾ menu beside
       // their name, built as QB Reader builds it: Votekick (a yellow button;
-      // once used, "Cooldown" for 90 seconds, then "VK"), and, for a private
+      // QB Reader's 90-second cooldown, "Cooldown" then "VK", was removed on
+      // December 14, 2026), and, for a private
       // room's owner, Ban (a red one; offline players too). The owner has a
       // crown and can't be vote kicked.
       const others = p.id !== myState.myId;
@@ -548,10 +544,7 @@
       const ownerTools = amOwner() && roomIsPrivate() && others && !p.owner && (p.offline ? !!p.pid : !!p.id);
       const menu = [];
       if (canKick) {
-        const vk = vkCooldown.get(key);
-        const cooling = vk && vk.until > Date.now();
-        if (cooling) setTimeout(() => renderPlayerList(container), vk.until - Date.now() + 50);
-        menu.push(`<li><button type="button" class="btn btn-warning btn-sm mt-2 me-1 dropdown-item" data-votekick title="Initiate a votekick on an user. 90 second cooldown."${cooling ? ' disabled' : ''}>${cooling ? 'Cooldown' : vk ? 'VK' : 'Votekick'}</button></li>`);
+        menu.push('<li><button type="button" class="btn btn-warning btn-sm mt-2 me-1 dropdown-item" data-votekick title="Initiate a votekick on an user.">Votekick</button></li>');
       }
       if (ownerTools) menu.push('<li><button type="button" class="btn btn-danger btn-sm mt-2 me-1 dropdown-item" data-ban title="Ban an user. They can no longer join the room.">Ban</button></li>');
       item.innerHTML = `<div class="d-flex justify-content-between align-items-center">
@@ -578,11 +571,7 @@
             fn();
           });
         };
-        act('[data-votekick]', () => {
-          if (!requestVotekick(p.id)) return;
-          vkCooldown.set(key, { until: Date.now() + VK_COOLDOWN_MS });
-          renderPlayerList(container);
-        });
+        act('[data-votekick]', () => { requestVotekick(p.id); });
         act('[data-ban]', () => {
           SBSite.confirm(`Ban ${p.name} from this room? They won't be able to come back.`, { title: 'Ban player', ok: 'Ban', danger: true })
             .then((yes) => { if (yes) requestOwnerAction('ban', p); });
@@ -644,13 +633,19 @@
       }, { passive: true, capture: true });
     }
     const heard = (p.correct || 0) + (p.incorrect || 0) + (p.negs || 0);
-    // As QB Reader's: each row a flex line, its number centred on the label.
-    const pill = (v) => `<span class="badge rounded-pill bg-secondary">${escapeHtml(String(v))}</span>`;
-    const plain = (v) => `<span>${escapeHtml(String(v))}</span>`;
+    // Organized as QB Reader's (December 14, 2026): the player's name on
+    // top, then the counts in grey pills and the rates as plain numbers,
+    // each value at the right of its row (float-end). Points aren't
+    // repeated here (they're on the player's row, as on QB Reader), nor is
+    // QB Reader's "Is Owner?" (the crown says so). Ping, which QB Reader
+    // doesn't show, comes last.
+    const pill = (v) => `<span class="float-end badge rounded-pill bg-secondary"><span class="badge-num">${escapeHtml(String(v))}</span></span>`;
+    const plain = (v) => `<span class="float-end">${escapeHtml(String(v))}</span>`;
     playerPopover.querySelector('.popover-header').textContent = p.name;
     playerPopover.querySelector('.popover-body').innerHTML = '<ul class="list-group list-group-flush">' + [
-      ['Points', pill(p.score)], ['Correct', pill(p.correct || 0)], ['Incorrect', pill(p.incorrect || 0)], ['Negs', pill(p.negs || 0)], ['Accuracy', plain(heard ? Math.round((100 * (p.correct || 0)) / heard) + '%' : '-')], ['Celerity', plain((p.celN ? 1 - p.celSum / p.celN : 0).toFixed(3))],
-    ].concat(p.offline ? [] : [['Ping', plain(pingText(p))]]).map(([k, v]) => `<li class="list-group-item d-flex justify-content-between align-items-center"><span>${k}</span>${v}</li>`).join('') + '</ul>';
+      ['Correct', pill(p.correct || 0)], ['Incorrect', pill(p.incorrect || 0)], ['Negs', pill(p.negs || 0)],
+      ['Accuracy', plain(heard ? Math.round((100 * (p.correct || 0)) / heard) + '%' : '-')], ['Celerity', plain((p.celN ? 1 - p.celSum / p.celN : 0).toFixed(3))],
+    ].concat(p.offline ? [] : [['Ping', plain(pingText(p))]]).map(([k, v]) => `<li class="list-group-item"><span>${k}</span>${v}</li>`).join('') + '</ul>';
     clearTimeout(popoverHideTimer);
     const appearing = playerPopover.hidden || !playerPopover.classList.contains('show');
     playerPopover.hidden = false;
@@ -1353,22 +1348,38 @@
   }
 
   /* ---------------- Vote kicks (QB Reader's rules, SBMpRules) ---------------- */
+  // Said in a popup, as QB Reader does (December 14, 2026; until then a
+  // line in the room's history).
+  const VOTEKICK_NEEDS_CORRECT = "You can only vote kick once you've answered a question correctly.";
   const votekicks = new Map(); // target id -> { voters: Set, threshold }
-  const lastVotekickBy = new Map(); // voter pid (or id) -> when they last started one
+  // A vote kick that hasn't got enough votes in 30 seconds ends, and the
+  // room hears so; a new one can then be started. (Until December 14, 2026
+  // one stayed open for good: a vote cast by mistake could never be undone
+  // and could add up with votes cast long after.)
+  // (The browser tests shorten it with window.__VOTEKICK_OPEN_MS.)
+  const VOTEKICK_OPEN_MS = window.__VOTEKICK_OPEN_MS > 0 ? window.__VOTEKICK_OPEN_MS : 30 * 1000;
   function hostVotekick(voterId, targetId) {
     const voter = hostPlayers.get(voterId);
     const target = hostPlayers.get(targetId);
     if (!voter || !target || voterId === targetId || isOwner(target)) return;
-    const tell = (text) => { if (voterId === myState.myId) logEvent('You', text); else host.sendTo(voterId, { type: 'votekickRefused', text }); };
-    if (!(voter.correct > 0)) { tell('can only vote kick once you\'ve answered a question correctly'); return; }
+    if (!(voter.correct > 0)) {
+      if (voterId === myState.myId) SBSite.alert(VOTEKICK_NEEDS_CORRECT);
+      else host.sendTo(voterId, { type: 'votekickRefused', text: VOTEKICK_NEEDS_CORRECT, popup: true });
+      return;
+    }
     let vk = votekicks.get(targetId);
+    // Anyone who has answered correctly can start one, as often as they
+    // like (QB Reader's one every 90 seconds was removed on December 14,
+    // 2026); each player still votes once per vote kick.
     if (!vk) {
-      const key = voter.pid || voterId;
-      const wait = SBMpRules.VOTEKICK_COOLDOWN_MS - (Date.now() - (lastVotekickBy.get(key) || 0));
-      if (wait > 0) { tell(`can start another vote kick in ${Math.ceil(wait / 1000)} seconds`); return; }
-      lastVotekickBy.set(key, Date.now());
       vk = { voters: new Set([voterId]), threshold: SBMpRules.votekickThreshold(hostPlayers.size) };
       votekicks.set(targetId, vk);
+      vk.timer = setTimeout(() => {
+        if (votekicks.get(targetId) !== vk) return;
+        votekicks.delete(targetId);
+        const still = hostPlayers.get(targetId);
+        if (still && myState.role === 'host') hostBroadcastChat('SYSTEM', still.name, `was not kicked: the vote kick ran out of time (${vk.voters.size}/${vk.threshold})`, true);
+      }, VOTEKICK_OPEN_MS);
       hostEvent(voterId, `started a vote kick against ${target.name} (1/${vk.threshold})`);
     } else {
       if (vk.voters.has(voterId)) return;
@@ -1379,6 +1390,8 @@
   }
   function hostKick(targetId) {
     const target = hostPlayers.get(targetId);
+    const vk = votekicks.get(targetId);
+    if (vk) clearTimeout(vk.timer);
     votekicks.delete(targetId);
     if (!target) return;
     const now = Date.now();
@@ -1434,7 +1447,7 @@
   }
   function requestVotekick(targetId) {
     const me = game.players.find((p) => p.id === myState.myId);
-    if (!me || !(me.correct > 0)) { logEvent('You', 'can only vote kick once you\'ve answered a question correctly'); return false; }
+    if (!me || !(me.correct > 0)) { SBSite.alert(VOTEKICK_NEEDS_CORRECT); return false; }
     if (myState.role === 'host') hostVotekick(myState.myId, targetId);
     else if (client) client.send({ type: 'votekick', targetId });
     return true;
@@ -3224,11 +3237,6 @@
   function lobbyFilters(lobby) {
     return { ...defaultFilters(true), subjects: new Set(lobby.subjects) };
   }
-  function setJoinStatus(text, isError) {
-    const el = document.getElementById('joinStatus');
-    el.textContent = text;
-    el.classList.toggle('status-error', !!isError);
-  }
   function sleep(ms) { return new Promise((r) => setTimeout(r, ms)); }
 
   // While connecting, the room is already on screen, saying so.
@@ -3240,7 +3248,9 @@
     q.textContent = text;
     ['mpNextBtn', 'mpBuzzBtn', 'mpPauseBtn'].forEach((id) => { document.getElementById(id).disabled = true; });
   }
-  // Couldn't get in: back to the lobby, with the reason.
+  // Couldn't get in: back to the lobby, with the reason in a popup, as QB
+  // Reader does. (Until December 14, 2026 it was a red line under the Go
+  // box, easy to miss.)
   function backToLobby(text) {
     myState.publicLobby = null;
     myState.roomName = '';
@@ -3251,7 +3261,7 @@
     document.getElementById('mpQDisplay').textContent = '';
     document.title = 'SBReader - Multiplayer';
     try { history.replaceState(null, '', location.pathname); } catch (e) { /* e.g. file:// */ }
-    setJoinStatus(text, true);
+    SBSite.alert(text);
     if (!lobbyRendered) { lobbyRendered = true; renderRoomLists(); } else { watchLobby(); renderRoomLists(true); }
   }
 
@@ -3259,7 +3269,6 @@
     if (joining || myState.role) return;
     joining = true;
     unwatchLobby();
-    setJoinStatus('');
     showConnecting(`Connecting to ${label}…`);
     document.title = `SBReader - Multiplayer - ${label}`;
     const infoFull = SBRooms.roomInfo(key);
@@ -3509,7 +3518,10 @@
       return;
     }
     if (msg.type === 'votekickRefused' || msg.type === 'notice') {
-      if (typeof msg.text === 'string') logEvent('You', msg.text.slice(0, 120));
+      if (typeof msg.text !== 'string') return;
+      // The one refusal that's a popup (QB Reader's): not yet a correct answer.
+      if (msg.type === 'votekickRefused' && msg.popup) SBSite.alert(msg.text.slice(0, 120));
+      else logEvent('You', msg.text.slice(0, 120));
       return;
     }
     if (msg.type === 'graded') {
@@ -4107,7 +4119,7 @@
     const lobbyKey = params.get('lobby') || permanentSlug;
     if (lobbyKey) {
       const lobby = SBMpRules.findPublicLobby(SBData.meta, lobbyKey);
-      if (!lobby) { document.documentElement.classList.remove('mp-direct'); setJoinStatus('That room doesn’t exist. Pick one below.', true); return false; }
+      if (!lobby) { document.documentElement.classList.remove('mp-direct'); SBSite.alert('That room doesn’t exist. Pick one below.'); return false; }
       joinPublicLobby(lobbyList.find((l) => l.key === lobby.key) || lobby);
       return true;
     }

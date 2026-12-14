@@ -470,3 +470,13 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - LOST 2 Round 6's first tossup, lost from the scanned packet, is shown in its set page's packet; it isn't played, since two of its choices are correct.
 - Night mode: Database's subject chips use QB Reader's night red, with black text when on, like Play's subject toggles.
 - Multiplayer: going offline while the lobby is still counting players keeps the "You're offline" line (a late count could replace it with "0 active players").
+- Night mode closer to QB Reader's: grey notes and placeholders in its #6c757d, table text #e0e0e0 like the rest of the page, a softer navbar divider, darker disabled boxes and label boxes, the player popover's header, Multiplayer's player rows and close buttons in its colours. Kept where QB Reader's is harder to see: the popover's edge, a select's arrow, the current page number, ticked boxes and a switch's knob.
+- Multiplayer: the player popover is organized as QB Reader's: correct, incorrect and negs in grey circles with their numbers centred, then accuracy and celerity, each value at the right of its row; points stay on the player's row; ping last.
+- Night mode: pressed and focused states as QB Reader's: the blue button's focus ring in its own blue, a pressed list row darkens instead of flashing light grey, and a focused text box's border in its blue.
+- Multiplayer: trying to vote kick before answering a question correctly brings up a popup saying so, as on QB Reader, instead of a line in the room history.
+- Multiplayer: no more 90-second wait between vote kicks; the Votekick button always reads Votekick.
+- Reporting a question: once it's sent the form closes and a popup says "Question has been reported.", as on QB Reader.
+- Multiplayer: when a room can't be opened or joined (or a link names a room that doesn't exist), the reason shows in a popup, as on QB Reader, instead of a small red line under the Go box.
+- Night: grey text (notes, placeholders, offline players) is a little lighter than QB Reader's, which was too faint to read comfortably.
+- Reporting a question: the "Question has been reported." popup closes by itself after 2 seconds, so it doesn't need a click.
+- Multiplayer: a vote kick that doesn't get enough votes in 30 seconds ends, and the room hears so; before, it stayed open for good, so a vote cast by mistake could never be taken back.

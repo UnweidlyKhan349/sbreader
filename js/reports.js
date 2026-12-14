@@ -12,6 +12,7 @@
     ['other', 'Something else'],
   ];
   const MAX_PER_PAGE = 10; // reports one page view may send
+  const REPORTED = 'Question has been reported.';
   const sent = new Set(); // question ids reported from this page
   let modal = null;
   let current = null;
@@ -88,9 +89,18 @@
       return;
     }
     sent.add(q.id);
-    // A thank-you in the form itself, which then closes on its own.
-    status('Thanks! Your report was sent.', 'success');
-    setTimeout(() => { if (current === q) SBSite.hideModal(modal); }, 1200);
+    // As QB Reader: the form closes and a popup says the report went in.
+    // Unlike QB Reader's, the popup also closes by itself after 2 seconds,
+    // so it needn't cost a click. (Until December 14, 2026 a thank-you
+    // showed in the form, which then closed on its own.) Problems still
+    // show in the form, to try again.
+    SBSite.hideModal(modal);
+    SBSite.alert(REPORTED);
+    const popup = document.getElementById('alert-modal');
+    setTimeout(() => {
+      // Only if it's still this popup, not one opened since.
+      if (popup.classList.contains('show') && popup.querySelector('#alert-modal-text').textContent === REPORTED) SBSite.hideModal(popup);
+    }, 2000);
   }
 
   // A "Report" link for a card footer.

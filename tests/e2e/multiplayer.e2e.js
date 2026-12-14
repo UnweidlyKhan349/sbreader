@@ -6,7 +6,7 @@
 // and the room's flow are in multiplayer-rooms.e2e.js (run alongside).
 const test = require('node:test');
 const assert = require('node:assert');
-const { chromium, startServer, newContext, joinRoom, untilReading } = require('./helpers');
+const { chromium, startServer, newContext, openPage, joinRoom, untilReading } = require('./helpers');
 
 let server; let browser;
 test.before(async () => { server = await startServer(); browser = await chromium.launch(); });
@@ -529,6 +529,49 @@ test('typing in the chat box is never a shortcut, also when a question starts mi
   assert.match(await a.locator('#mpHistory').innerText(), /hello there n s p k t q e/);
   await g.keyboard.press(' '); await g.waitForTimeout(500);
   assert.strictEqual(await g.locator('#mpAnswerRow').isVisible(), true, 'now Space buzzes');
+  assert.deepStrictEqual([...a.errors, ...g.errors], []);
+  await ctx.close();
+});
+
+test('a link to a room that doesn\'t exist says so in a popup, as QB Reader does, and leaves the lobby showing', async () => {
+  const ctx = await newContext(browser);
+  const page = await openPage(ctx, `${server.url}multiplayer?lobby=no-such-room`);
+  await page.waitForSelector('#alert-modal.show');
+  assert.match(await page.textContent('#alert-modal-text'), /That room doesn’t exist/);
+  await page.click('#alert-modal-close');
+  await page.waitForSelector('#alert-modal', { state: 'hidden' });
+  assert.ok(await page.isVisible('#lobbyScreen'));
+  assert.deepStrictEqual(page.errors, []);
+  await ctx.close();
+});
+
+test('a vote kick without enough votes runs out, the room hears so, and a new one can be started', async () => {
+  const ctx = await newContext(browser);
+  await ctx.addInitScript(() => { window.__VOTEKICK_OPEN_MS = 3000; }); // 30 seconds on the site
+  const r = room();
+  const a = await joinRoom(ctx, server.url, r);
+  const g = await joinRoom(ctx, server.url, r);
+  // g needs a correct answer to vote kick: a wrong one, overridden.
+  await a.locator('#mpNextBtn').click(); await untilReading(a, g); await a.waitForTimeout(800);
+  await g.locator('body').click({ position: { x: 400, y: 300 } });
+  await g.keyboard.press(' '); await g.waitForTimeout(400);
+  await g.keyboard.type('zzzz'); await g.keyboard.press('Enter'); await g.waitForTimeout(600);
+  await a.keyboard.press('s'); await a.waitForTimeout(1200);
+  await g.locator('#mpHistory .mp-inline-override').click(); await g.waitForTimeout(1000);
+  const aName = await a.evaluate(() => document.getElementById('mpUsername').value);
+  const votekick = async () => {
+    const row = g.locator('.mp-player-row:not(.user-score):visible', { hasText: aName }).first();
+    await row.locator('[data-sb-dropdown]').click();
+    await row.locator('[data-votekick]').click();
+  };
+  const count = (re) => g.evaluate((src) => (document.getElementById('mpHistory').textContent.match(new RegExp(src, 'g')) || []).length, re);
+  await votekick();
+  await g.waitForFunction(() => /started a vote kick against/.test(document.getElementById('mpHistory').textContent), null, { timeout: 5000 });
+  await g.waitForFunction(() => /was not kicked: the vote kick ran out of time \(1\/2\)/.test(document.getElementById('mpHistory').textContent), null, { timeout: 10000 });
+  // Before it ran out a second click did nothing; now it starts a new one.
+  await votekick();
+  await g.waitForFunction(() => (document.getElementById('mpHistory').textContent.match(/started a vote kick against/g) || []).length === 2, null, { timeout: 5000 });
+  assert.strictEqual(await count('has been vote kicked'), 0, 'nobody was kicked');
   assert.deepStrictEqual([...a.errors, ...g.errors], []);
   await ctx.close();
 });

@@ -41,13 +41,24 @@
 /* Night: qbreader's palette on top of Bootstrap's dark theme. Borders,
    slider tracks, menu hovers and links take QB Reader's night colours
    (November 29, 2026: borders were #444, links #6ea8fe turning lighter on
-   hover, the slider track #2d2d2d); headings stay white. */
+   hover, the slider track #2d2d2d). Grey text (placeholders, notes,
+   offline players) is #8f969d: darker than Bootstrap's 75% white, as on
+   QB Reader, but not QB's own #6c757d, which on this background is too
+   faint to read comfortably (3.4:1; #8f969d is 5.3:1, and 4.8:1 on a card
+   header). Table text is the body's #e0e0e0, not pure white. (From
+   earlier on December 14, 2026 grey text was QB's #6c757d.) */
 [data-bs-theme=dark] {
   color-scheme: dark;
   --bs-body-bg: #222;
   --bs-body-bg-rgb: 34, 34, 34;
   --bs-body-color: #e0e0e0;
   --bs-body-color-rgb: 224, 224, 224;
+  --bs-emphasis-color: #e0e0e0;
+  --bs-emphasis-color-rgb: 224, 224, 224;
+  --bs-secondary-color: #8f969d;
+  --bs-secondary-color-rgb: 143, 150, 157;
+  --bs-tertiary-color: rgba(224, 224, 224, .5);
+  --bs-tertiary-color-rgb: 224, 224, 224;
   --bs-secondary-bg: #6c757d;
   --bs-tertiary-bg: #2b3035;
   --bs-border-color: #6c757d;
@@ -220,6 +231,7 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 .checkbox-menu-tools .form-control { background: #fff; color: #333; border-color: #ced4da; }
 .checkbox-menu-tools .btn-link { color: #0d6efd; }
 .checkbox-menu-empty { padding: 3px 10px; color: #6c757d; font-size: .875rem; }
+[data-bs-theme=dark] .checkbox-menu-empty { color: var(--bs-secondary-color); }
 /* Night: the same list in dark grey (QB Reader keeps it white). A ticked row
    is a dark lavender, lighter on hover, as the white list's lavender is. */
 [data-bs-theme=dark] .checkbox-menu { background-color: #2d2d2d !important; color-scheme: dark; --bs-dropdown-border-color: #555; }
@@ -541,14 +553,6 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 }
 .round-range-label { margin-top: .25rem; }
 
-/* ---------------- Reveal tag badges (subject/format/qtype revealed in sequence) ---------------- */
-
-.small-note.status-error {
-  color: var(--bs-danger-text-emphasis); background: var(--bs-danger-bg-subtle);
-  border: var(--bs-border-width) solid var(--bs-danger-border-subtle); border-radius: var(--bs-border-radius);
-  padding: .5rem .75rem; display: inline-block;
-}
-
 /* ---------------- Subject toggles (SBPlay.subjectButtons) ---------------- */
 /* Each subject is an outline toggle in its own colour, filled when it's on,
    as QB Reader's category buttons are, two to a row in the sidebar. */
@@ -607,7 +611,15 @@ select:disabled { cursor: default; }
    (1030), so a row scrolled up under the navbar takes it out of sight. */
 .custom-popover { position: absolute; z-index: 1025; width: 250px; max-width: calc(100vw - 16px); --bs-popover-max-width: 100%; --bs-popover-body-padding-x: 0; --bs-popover-body-padding-y: 0; }
 .custom-popover .popover-arrow { position: absolute; }
-.custom-popover .list-group-item { background: transparent; }
+.custom-popover .list-group-item { background: transparent; display: flex; justify-content: space-between; align-items: center; }
+/* A count's number sits in the middle of its pill (Bootstrap's badge left
+   it high, December 14, 2026), and a one-digit count is a circle. The
+   number's box is trimmed to the digits themselves (text-box), so it's
+   centred whatever the device's font; where text-box isn't supported, a
+   small nudge down does nearly the same. */
+.custom-popover .badge { display: inline-flex; align-items: center; justify-content: center; min-width: 1.5em; height: 1.5em; padding: 0 .45em; line-height: 1; font-variant-numeric: tabular-nums; }
+.custom-popover .badge-num { display: block; text-box: trim-both cap alphabetic; }
+@supports not (text-box: trim-both cap alphabetic) { .custom-popover .badge-num { padding-top: .1em; } }
 
 /* As on QB Reader nothing is reserved for text still to come: a choice box
    only appears once its text starts, and everything below moves down as
@@ -718,6 +730,31 @@ html.mp-direct #lobbyScreen { display: none !important; }
 [data-bs-theme=dark] .btn-outline-danger{--bs-btn-color: #e74c3c;--bs-btn-border-color: #e74c3c;--bs-btn-hover-color: #000;--bs-btn-hover-bg: #e74c3c;--bs-btn-hover-border-color: #e74c3c;--bs-btn-focus-shadow-rgb: 231, 76, 60;--bs-btn-active-color: #000;--bs-btn-active-bg: #e74c3c;--bs-btn-active-border-color: #e74c3c;--bs-btn-disabled-color: #e74c3c;--bs-btn-disabled-bg: transparent;--bs-btn-disabled-border-color: #e74c3c}
 [data-bs-theme=dark] .btn-subject { --bs-btn-disabled-color: #e74c3c; --bs-btn-disabled-border-color: #e74c3c; --bs-btn-hover-bg: transparent; --bs-btn-hover-color: #e74c3c; --bs-btn-hover-border-color: #e74c3c; }
 [data-bs-theme=dark] .btn-subject:disabled.active { background-color: #e74c3c; border-color: #e74c3c; color: #000; }
+/* More of QB Reader's night colours (December 14, 2026): the navbar's
+   divider, disabled boxes, grey label boxes ("Page … of N"), the player
+   popover's header, list rows you can click (Multiplayer's players), close
+   buttons and the image viewer's light button. Kept on purpose where QB
+   Reader's is harder to see: the popover keeps its light edge (QB Reader's
+   dark one vanishes on the dark page), a select's arrow stays light (QB
+   Reader's #343a40 is barely visible), the current page number stays white
+   on blue (QB Reader's is black), ticked boxes keep the site's #375a7f (QB
+   Reader's are a brighter blue than its own buttons and switches) and a
+   switch that's on keeps its white knob. */
+[data-bs-theme=dark] .vr { background-color: rgba(255, 255, 255, .55); }
+[data-bs-theme=dark] .form-control:disabled { background-color: #343a40; }
+[data-bs-theme=dark] .input-group-text { background-color: #343a40; }
+[data-bs-theme=dark] .popover { --bs-popover-bg: #222; --bs-popover-header-bg: #2f2f2f; }
+[data-bs-theme=dark] .list-group { --bs-list-group-color: #e0e0e0; --bs-list-group-action-color: #dee2e6; --bs-list-group-action-hover-color: #dee2e6; --bs-list-group-action-active-color: #e0e0e0; }
+[data-bs-theme=dark] .btn-close { --bs-btn-close-color: #dee2e6; --bs-btn-close-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23dee2e6'%3e%3cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414'/%3e%3c/svg%3e"); filter: none; }
+[data-bs-theme=dark] .btn-light { --bs-btn-color: #000; --bs-btn-bg: #dee2e6; --bs-btn-border-color: #dee2e6; --bs-btn-hover-color: #000; --bs-btn-hover-bg: #e3e6ea; --bs-btn-hover-border-color: #e1e4e8; --bs-btn-active-color: #000; --bs-btn-active-bg: #e5e8eb; --bs-btn-active-border-color: #e1e4e8; --bs-btn-disabled-color: #000; --bs-btn-disabled-bg: #dee2e6; --bs-btn-disabled-border-color: #dee2e6; }
+/* Clicked and focused states as QB Reader's night theme (December 14,
+   2026): the blue button's focus ring in its own blue, a pressed list row
+   that darkens instead of turning light grey, and a focused text box's
+   border. (The keyboard focus ring on links, rows and menu items is the
+   browser's own, the same on both sites.) */
+[data-bs-theme=dark] .btn-primary { --bs-btn-focus-shadow-rgb: 85, 115, 146; }
+[data-bs-theme=dark] .list-group { --bs-list-group-action-active-bg: #343a40; }
+[data-bs-theme=dark] .form-control:focus { border-color: #739ac2; }
 /* Database's subject chips match Play's subject toggles (December 14, 2026). */
 [data-bs-theme=dark] .chip[data-subject] { --chip-color: #e74c3c; }
 [data-bs-theme=dark] .chip[data-subject].active, [data-bs-theme=dark] .chip[data-subject].active:hover { color: #000; }

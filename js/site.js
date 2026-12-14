@@ -119,8 +119,7 @@
   function hideModal(el) {
     el = el || openModalEl;
     // Only the dialog that's open: a late close of one already replaced
-    // (a report's thank-you closing itself) mustn't take the open one's
-    // backdrop away.
+    // mustn't take the open one's backdrop away.
     if (!el || el !== openModalEl) return;
     el.classList.remove('show');
     el.style.display = 'none';
