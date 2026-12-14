@@ -26590,3 +26590,4 @@
 118009|rmac|ccw; 2F(R2-R1)/(3*M*R1^2)
 126662|ac|statement I
 126654|rj|sqrt(6) only
+126664|rm|two choices are correct: prolyl hydroxylase is an Fe(II)- and 2-oxoglutarate-dependent dioxygenase that needs both Fe2+ (W, its metal cofactor) and ascorbate (Z, which keeps the iron reduced); textbooks list both as required

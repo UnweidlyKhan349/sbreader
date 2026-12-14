@@ -466,3 +466,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Search: a packet that is another set's packet asked again names that packet's page as its canonical address and is left out of the sitemap, so Google no longer reports the pair as "Google chose different canonical than user".
 - Source links: 833 questions that linked a Google Doc, a Drive folder or a Word file now link the round's PDF on LeBot (scibowl.live's files), at the question's page. Links to a tournament's own PDF, on Drive or not, are kept.
 - Ten questions the packets print were missing and are added: six CLASH 2026 replacement questions, two DASONI 2 replacement bonuses and two of ESBOT 1's unnumbered extras.
+- LOST 2 Round 6's first tossup, lost from the scanned packet, is shown in its set page's packet; it isn't played, since two of its choices are correct.
