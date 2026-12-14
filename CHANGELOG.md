@@ -454,3 +454,6 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Answer lines read "(ACCEPT: a, b)" and "(DO NOT ACCEPT: c)" as packets print them, with commas between the answers (semicolons when one has a comma of its own), instead of "(also accept: a; b)".
 - Night mode looks more like QB Reader's: the line above the question is light grey, the lobby's room lists and other lists have faint white borders, and green, red, orange and blue buttons, cards, dialogs and tabs take QB Reader's night colours.
 - Answer lines show the packet's own ACCEPT list; alternates added later so the grader takes typed forms (GODEL for GÖDEL, 1/s for inverse seconds) still count as right but are no longer listed.
+- On a fast connection the site also saves every question's picture for offline use, in the background after the questions, so playing isn't slowed.
+- Login and sign-up pages are no longer offered to search engines.
+- The offline line is gone from Tips; Home and About no longer say "after one visit".

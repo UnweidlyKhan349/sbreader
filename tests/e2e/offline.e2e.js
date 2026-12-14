@@ -55,6 +55,19 @@ async function visitAndSave(ctx, bankShare) {
 test('after one visit, the whole site works offline', async () => {
   const ctx = await workerContext();
   const page = await visitAndSave(ctx, 1);
+  // On a fast connection the figures follow: every one a question uses.
+  const figures = await page.evaluate(async () => {
+    const meta = await (await fetch('data/meta.json')).json();
+    const want = new Set();
+    for (const t of meta.tournaments) for (const p of await (await fetch('data/bank/' + t.slug + '.json?v=' + t.v)).json()) for (const q of p.q) for (const im of q.im || []) want.add(im.f);
+    return want.size;
+  });
+  const savedFigures = () => page.evaluate(async () => (await (await caches.open('sbreader-v1')).keys()).filter((r) => r.url.includes('/data/img/')).length);
+  const until = Date.now() + 120000;
+  while ((await savedFigures()) < figures) {
+    assert.ok(Date.now() < until, 'the figures were saved');
+    await page.waitForTimeout(500);
+  }
   await ctx.setOffline(true);
 
   // Every page opens.
