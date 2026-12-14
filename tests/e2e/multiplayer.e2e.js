@@ -6,7 +6,7 @@
 // and the room's flow are in multiplayer-rooms.e2e.js (run alongside).
 const test = require('node:test');
 const assert = require('node:assert');
-const { chromium, startServer, newContext, joinRoom, untilReading } = require('./helpers');
+const { chromium, startServer, newContext, openPage, joinRoom, untilReading } = require('./helpers');
 
 let server; let browser;
 test.before(async () => { server = await startServer(); browser = await chromium.launch(); });
@@ -530,5 +530,18 @@ test('typing in the chat box is never a shortcut, also when a question starts mi
   await g.keyboard.press(' '); await g.waitForTimeout(500);
   assert.strictEqual(await g.locator('#mpAnswerRow').isVisible(), true, 'now Space buzzes');
   assert.deepStrictEqual([...a.errors, ...g.errors], []);
+  await ctx.close();
+});
+
+test('a link to a room that doesn\'t exist says so in a popup, as QB Reader does, and leaves the lobby showing', async () => {
+  const ctx = await newContext(browser);
+  const page = await openPage(ctx, `${server.url}multiplayer?lobby=no-such-room`);
+  await page.waitForSelector('#alert-modal.show');
+  assert.match(await page.textContent('#alert-modal-text'), /That room doesn’t exist/);
+  assert.strictEqual(await page.textContent('#joinStatus'), '', 'no red line under the Go box as well');
+  await page.click('#alert-modal-close');
+  await page.waitForSelector('#alert-modal', { state: 'hidden' });
+  assert.ok(await page.isVisible('#lobbyScreen'));
+  assert.deepStrictEqual(page.errors, []);
   await ctx.close();
 });

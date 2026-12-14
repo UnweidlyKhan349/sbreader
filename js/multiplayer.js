@@ -3239,7 +3239,9 @@
     q.textContent = text;
     ['mpNextBtn', 'mpBuzzBtn', 'mpPauseBtn'].forEach((id) => { document.getElementById(id).disabled = true; });
   }
-  // Couldn't get in: back to the lobby, with the reason.
+  // Couldn't get in: back to the lobby, with the reason in a popup, as QB
+  // Reader does. (Until December 14, 2026 it was a red line under the Go
+  // box, easy to miss.)
   function backToLobby(text) {
     myState.publicLobby = null;
     myState.roomName = '';
@@ -3250,7 +3252,8 @@
     document.getElementById('mpQDisplay').textContent = '';
     document.title = 'SBReader - Multiplayer';
     try { history.replaceState(null, '', location.pathname); } catch (e) { /* e.g. file:// */ }
-    setJoinStatus(text, true);
+    setJoinStatus('');
+    SBSite.alert(text);
     if (!lobbyRendered) { lobbyRendered = true; renderRoomLists(); } else { watchLobby(); renderRoomLists(true); }
   }
 
@@ -4109,7 +4112,7 @@
     const lobbyKey = params.get('lobby') || permanentSlug;
     if (lobbyKey) {
       const lobby = SBMpRules.findPublicLobby(SBData.meta, lobbyKey);
-      if (!lobby) { document.documentElement.classList.remove('mp-direct'); setJoinStatus('That room doesn’t exist. Pick one below.', true); return false; }
+      if (!lobby) { document.documentElement.classList.remove('mp-direct'); SBSite.alert('That room doesn’t exist. Pick one below.'); return false; }
       joinPublicLobby(lobbyList.find((l) => l.key === lobby.key) || lobby);
       return true;
     }

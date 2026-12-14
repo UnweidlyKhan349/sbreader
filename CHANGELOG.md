@@ -475,3 +475,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Night mode: pressed and focused states as QB Reader's: the blue button's focus ring in its own blue, a pressed list row darkens instead of flashing light grey, and a focused text box's border in its blue.
 - Multiplayer: trying to vote kick before answering a question correctly brings up a popup saying so, as on QB Reader, instead of a line in the room history.
 - Multiplayer: no more 90-second wait between vote kicks; the Votekick button always reads Votekick.
+- Reporting a question: once it's sent the form closes and a popup says "Question has been reported.", as on QB Reader.
+- Multiplayer: when a room can't be opened or joined (or a link names a room that doesn't exist), the reason shows in a popup, as on QB Reader, instead of a small red line under the Go box.

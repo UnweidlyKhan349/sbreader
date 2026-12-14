@@ -423,7 +423,7 @@ test('Reset stats asks in a dialog on the page: Cancel keeps the answers, the re
   await ctx.close();
 });
 
-test('reporting a question thanks you in the form, which then closes, with no browser alert', async () => {
+test('reporting a question closes the form and says so in a popup, with no browser alert', async () => {
   const q = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'bank', 'lost-3-ms.json'), 'utf8'))[0].q[0].i;
   const { ctx, page } = await signedIn('stars', { fn: (ids) => { localStorage.setItem('sb_bookmarks_v1', JSON.stringify(ids)); }, arg: [q] });
   const popups = [];
@@ -432,8 +432,11 @@ test('reporting a question thanks you in the form, which then closes, with no br
   await page.click('#question-list .q-card .q-card-links a:text("Report")');
   await page.waitForSelector('#reportForm');
   await page.click('#reportSend');
-  await page.waitForFunction(() => /Thanks! Your report was sent\./.test(document.getElementById('reportStatus').textContent));
-  await page.waitForSelector('#reportForm', { state: 'hidden', timeout: 5000 });
+  await page.waitForSelector('#alert-modal.show');
+  assert.strictEqual(await page.textContent('#alert-modal-text'), 'Question has been reported.');
+  assert.ok(!(await page.isVisible('#reportForm')), 'the form closed');
+  await page.click('#alert-modal-close');
+  await page.waitForSelector('#alert-modal', { state: 'hidden' });
   assert.deepStrictEqual(await page.evaluate(() => __db.question_reports.map((r) => r.question_id)), [q]);
   assert.deepStrictEqual(popups, []);
   await ctx.close();

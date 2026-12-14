@@ -88,9 +88,11 @@
       return;
     }
     sent.add(q.id);
-    // A thank-you in the form itself, which then closes on its own.
-    status('Thanks! Your report was sent.', 'success');
-    setTimeout(() => { if (current === q) SBSite.hideModal(modal); }, 1200);
+    // As QB Reader: the form closes and a popup says the report went in.
+    // (Until December 14, 2026 a thank-you showed in the form, which then
+    // closed on its own.) Problems still show in the form, to try again.
+    SBSite.hideModal(modal);
+    SBSite.alert('Question has been reported.');
   }
 
   // A "Report" link for a card footer.
