@@ -553,14 +553,6 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 }
 .round-range-label { margin-top: .25rem; }
 
-/* ---------------- Reveal tag badges (subject/format/qtype revealed in sequence) ---------------- */
-
-.small-note.status-error {
-  color: var(--bs-danger-text-emphasis); background: var(--bs-danger-bg-subtle);
-  border: var(--bs-border-width) solid var(--bs-danger-border-subtle); border-radius: var(--bs-border-radius);
-  padding: .5rem .75rem; display: inline-block;
-}
-
 /* ---------------- Subject toggles (SBPlay.subjectButtons) ---------------- */
 /* Each subject is an outline toggle in its own colour, filled when it's on,
    as QB Reader's category buttons are, two to a row in the sidebar. */

@@ -3237,11 +3237,6 @@
   function lobbyFilters(lobby) {
     return { ...defaultFilters(true), subjects: new Set(lobby.subjects) };
   }
-  function setJoinStatus(text, isError) {
-    const el = document.getElementById('joinStatus');
-    el.textContent = text;
-    el.classList.toggle('status-error', !!isError);
-  }
   function sleep(ms) { return new Promise((r) => setTimeout(r, ms)); }
 
   // While connecting, the room is already on screen, saying so.
@@ -3266,7 +3261,6 @@
     document.getElementById('mpQDisplay').textContent = '';
     document.title = 'SBReader - Multiplayer';
     try { history.replaceState(null, '', location.pathname); } catch (e) { /* e.g. file:// */ }
-    setJoinStatus('');
     SBSite.alert(text);
     if (!lobbyRendered) { lobbyRendered = true; renderRoomLists(); } else { watchLobby(); renderRoomLists(true); }
   }
@@ -3275,7 +3269,6 @@
     if (joining || myState.role) return;
     joining = true;
     unwatchLobby();
-    setJoinStatus('');
     showConnecting(`Connecting to ${label}…`);
     document.title = `SBReader - Multiplayer - ${label}`;
     const infoFull = SBRooms.roomInfo(key);

@@ -538,7 +538,6 @@ test('a link to a room that doesn\'t exist says so in a popup, as QB Reader does
   const page = await openPage(ctx, `${server.url}multiplayer?lobby=no-such-room`);
   await page.waitForSelector('#alert-modal.show');
   assert.match(await page.textContent('#alert-modal-text'), /That room doesn’t exist/);
-  assert.strictEqual(await page.textContent('#joinStatus'), '', 'no red line under the Go box as well');
   await page.click('#alert-modal-close');
   await page.waitForSelector('#alert-modal', { state: 'hidden' });
   assert.ok(await page.isVisible('#lobbyScreen'));
