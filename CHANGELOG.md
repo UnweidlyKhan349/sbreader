@@ -464,5 +464,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Night mode: Play's subject toggles use QB Reader's night red, with black text when on.
 - Subjects: 271 more questions about technology, fuels, household energy sums, unit conversions and trivia moved to Energy after a third reading of the Energy boundary.
 - Search: a packet that is another set's packet asked again names that packet's page as its canonical address and is left out of the sitemap, so Google no longer reports the pair as "Google chose different canonical than user".
-- Source links: 2,024 questions that linked a Google Drive or Docs copy of their packet now link the same packet on LeBot (scibowl.live's files), at the question's page, and 39 set pages' "Source packets" link the set's scibowl.live page instead of a Drive folder.
+- Source links: 833 questions that linked a Google Doc, a Drive folder or a Word file now link the round's PDF on LeBot (scibowl.live's files), at the question's page. Links to a tournament's own PDF, on Drive or not, are kept.
 - Ten questions the packets print were missing and are added: six CLASH 2026 replacement questions, two DASONI 2 replacement bonuses and two of ESBOT 1's unnumbered extras.

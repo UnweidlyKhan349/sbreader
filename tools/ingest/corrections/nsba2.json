@@ -303,22 +303,26 @@
 {"i":70978,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":null,"q":"A point mass of 2 kilograms is attached to a spring with spring constant 20 Newtons per meter and mass 1.5 kilograms. What is the angular frequency of the spring’s oscillations to one significant figure?","a":true,"a.t":"3"},"order":["s","f","qt","n","q","a"]},
 {"i":70979,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":null,"q":"What formula, characteristic to a given medium, relates the angular frequency of an oscillation to the wavenumber, and is used to calculate group and phase velocity?","a":true,"a.t":"Dispersion relation","a.ac":["dispersion equation"]},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":70980,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":20,"q":"Bill Zhao makes a solution of n-propyl acetate in THF and adds in what he thought was two equivalents of a Grignard reagent. He later realizes that he only added 0.8 equivalents of the Grignard reagent. Identify all of the following three functional groups he expects to see after acid workup: 1) Alcohol; 2) Ketone; 3) Ester","a":true,"a.t":"ALL","pg":10},"order":["s","f","qt","n","q","a","pg"]},
+{"i":70980,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":20,"q":"Bill Zhao makes a solution of n-propyl acetate in THF and adds in what he thought was two equivalents of a Grignard reagent. He later realizes that he only added 0.8 equivalents of the Grignard reagent. Identify all of the following three functional groups he expects to see after acid workup: 1) Alcohol; 2) Ketone; 3) Ester","a":true,"a.t":"ALL"},"order":["s","f","qt","n","q","a"]}],
+[
 {"i":70981,"m":38,"set":{"q":"A certain subatomic particle has a lifetime of 4 × 10^-5 seconds when at rest. If the particle is traveling at a speed of 0.6c, how many meters can it travel before it decays, to one significant figure?","a.ax":["9e3","9 x 10^3"]}}],
 [
 {"i":70982,"m":18},
-{"i":70983,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":20,"q":"Sodium fluoride has a Ksp of 0.8 in solvent X. To one significant figure, how many grams of sodium are in 1 Liter of a completely saturated solution of solvent X?","a":true,"a.t":"20","pg":10},"order":["s","f","qt","n","q","a","pg"]},
+{"i":70983,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":20,"q":"Sodium fluoride has a Ksp of 0.8 in solvent X. To one significant figure, how many grams of sodium are in 1 Liter of a completely saturated solution of solvent X?","a":true,"a.t":"20"},"order":["s","f","qt","n","q","a"]}],
+[
 {"i":70984,"m":32,"set":{"q":"Let T be a linear transformation from C^2 to R^3. Assuming all vector spaces are expressed over the field R, what is the minimum possible nullity of T?"}}],
 [
 {"i":70985,"m":12,"set":{"q":"How many electrons occupy the t2g orbitals of the [CoF6]^(3-) complex?"}},
 {"i":70986,"m":29,"set":{"q":"A function f is defined as f(x) = ax^2 + 12x + 18. For what value of a do f(x) and f’(x) share a root?"}}],
 [
-{"i":70987,"m":4,"set":{"c.Y":"O(N log N) and O(N^2)","c.Z":"O(N^2) and O(N^2 log N)","a.t":"O(N log N) and O(N^2)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":70988,"m":7,"set":{"q":"Hey do you guys remember gradient descent from the last round? Okay we’re making it a computational bonus. Let f(x, y) = x^2 + y^2. Starting from the point (6, 8) and moving in the opposite direction of the gradient, what are the coordinates of the point obtained after moving a distance of 1 in the xy-plane?"}},
+{"i":70987,"m":4,"set":{"c.Y":"O(N log N) and O(N^2)","c.Z":"O(N^2) and O(N^2 log N)","a.t":"O(N log N) and O(N^2)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70988,"m":7,"set":{"q":"Hey do you guys remember gradient descent from the last round? Okay we’re making it a computational bonus. Let f(x, y) = x^2 + y^2. Starting from the point (6, 8) and moving in the opposite direction of the gradient, what are the coordinates of the point obtained after moving a distance of 1 in the xy-plane?"}}],
+[
 {"i":70989,"m":10,"set":{"a.t":"Adding heat to the bilayer."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70991,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":1,"q":"Peter and Vedang are walking along a roadcut in Oklahoma looking for crinoid fossils. Crinoids are passive suspension feeders who attach themselves to the sea bottom. What phylum do crinoids belong to?","a":true,"a.t":"ECHINODERMATA","a.ac":["echinoderms"],"pg":1},"order":["s","f","qt","n","q","a","pg"]},
-{"i":70992,"m":22,"set":{"a.ax":["0xFB","fb hex"]}},
+{"i":70991,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":1,"q":"Peter and Vedang are walking along a roadcut in Oklahoma looking for crinoid fossils. Crinoids are passive suspension feeders who attach themselves to the sea bottom. What phylum do crinoids belong to?","a":true,"a.t":"ECHINODERMATA","a.ac":["echinoderms"]},"order":["s","f","qt","n","q","a"]},
+{"i":70992,"m":22,"set":{"a.ax":["0xFB","fb hex"]}}],
+[
 {"i":85972,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":9,"q":"What character in a regular expression signifies that a given character must occur at least once, but may repeat in a matched string?","a":true,"a.t":"+","a.ac":["plus","plus sign"],"pg":4},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":96058,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":null,"q":"Given a sorted list of n integers, what is the best time complexity in classical computing when searching for a specific integer?","a":true,"a.t":"O(log n)","a.ac":["LOG N"]},"order":["s","f","qt","n","q","a"]},

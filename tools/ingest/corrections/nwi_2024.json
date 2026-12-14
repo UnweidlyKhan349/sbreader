@@ -43,8 +43,10 @@
 {"i":22795,"m":38,"set":{"a.t":"GIBBS FREE ENERGY"}},
 {"i":22796,"m":39,"set":{"q":"In kilogram meters squared, what is the moment of inertia of a uniform solid sphere with mass 1 kg and radius 50 cm?"}}],
 [
-{"i":22797,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":71021,"m":1},
+{"i":22797,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":71021,"m":1}],
+[
 {"i":22799,"m":2},
 {"i":22800,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22801,"m":4,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -104,8 +106,10 @@
 {"i":22854,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22855,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22856,"m":20,"set":{"a.ax":["2:30","14:30"]}},
-{"i":22857,"m":21,"set":{"q":"If x^(x^2) = 216, what is x^4?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":71026,"m":22,"set":{"q":"Which of the following is not a difference between monocots and dicots?","a.t":"Monocots usually have net-like veins while dicots usually have parallel veins"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":22857,"m":21,"set":{"q":"If x^(x^2) = 216, what is x^4?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":71026,"m":22,"set":{"q":"Which of the following is not a difference between monocots and dicots?","a.t":"Monocots usually have net-like veins while dicots usually have parallel veins"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":22858,"m":23,"set":{"a.t":"4,2,3,1"}},
 {"i":22859,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22860,"m":25},
@@ -143,8 +147,10 @@
 {"i":22889,"m":16,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22890,"m":17,"set":{"s":"bio"}},
 {"i":22891,"m":18},
-{"i":22892,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":71027,"m":20,"set":{"q":"How many factors does 202^4 have?","a.t":"25"}},
+{"i":22892,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":71027,"m":20,"set":{"q":"How many factors does 202^4 have?","a.t":"25"}}],
+[
 {"i":22894,"m":21,"set":{"q":"Josh is driving his Ferrari F8 a distance of 1200 miles. At first, he travels at a speed of 200 mph. After traveling 1/3 of the total distance, the windshield breaks, so he travels at 150 mph. After another 1/4 of the total distance, a wheel falls off, reducing his speed to 100 mph. How much time would Josh have saved, in hours, if he had taken his helicopter, which would have traveled at 200 mph the entire distance?"}},
 {"i":22895,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22896,"m":23,"set":{"a.ax":["B gene","gene B","B function"]}},
@@ -219,8 +225,10 @@
 {"i":22957,"m":7},
 {"i":22958,"m":8,"set":{"q":"In celebration of December, Arnold is writing the lyrics to his new Christmas song. If the amount of lyrics he writes on any given day is modeled by x^3/3 − 16x^2 + 192x + 25, with December 1st being x=1, on which day of December will Arnold write the most lyrics?","a.ax":["december 8","dec 8","8th"]},"sub":{"a":["t","ac","ax","rj"]}},
 {"i":22959,"m":9,"set":{"q":"What is the area of the ellipse with equation 4x^2 − 16x + 3 + 6y^2 + 12y − 2 = 3?","a.t":"2√6 π","a.ax":["2π√6"]}},
-{"i":22960,"m":10,"set":{"a.ax":["EGF"]},"sub":{"a":["t","ac","ax","rj"]}},
-{"i":71035,"m":11,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":22960,"m":10,"set":{"a.ax":["EGF"]},"sub":{"a":["t","ac","ax","rj"]}}],
+[
+{"i":71035,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":22962,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22963,"m":13,"set":{"a.ax":["auger process"]}},
 {"i":22964,"m":14,"set":{"a.t":"COMPROPORTIONATION"}},
@@ -259,8 +267,10 @@
 {"i":22994,"m":4,"set":{"s":"bio"}},
 {"i":22995,"m":5,"set":{"s":"bio","a.ax":["cryo-EM","cryoEM","cryo electron microscopy"]}},
 {"i":22996,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":22997,"m":7,"set":{"a.ax":["3 solar masses"]}},
-{"i":71038,"m":8,"set":{"q":"If a circle with equation x^2 + y^2 = 64 has the part in the third quadrant removed, and turned into a cone, which of the following would be its volume?","c.W":"12√7 π","c.X":"24√7 π","c.Y":"36√7 π","c.Z":"72√7 π","a.t":"24√7 π"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":22997,"m":7,"set":{"a.ax":["3 solar masses"]}}],
+[
+{"i":71038,"m":8,"set":{"q":"If a circle with equation x^2 + y^2 = 64 has the part in the third quadrant removed, and turned into a cone, which of the following would be its volume?","c.W":"12√7 π","c.X":"24√7 π","c.Y":"36√7 π","c.Z":"72√7 π","a.t":"24√7 π"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":22999,"m":9,"set":{"a.ax":["<-1,19,-26>","(-1,19,-26)"]}},
 {"i":23000,"m":10},
 {"i":23001,"m":11,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

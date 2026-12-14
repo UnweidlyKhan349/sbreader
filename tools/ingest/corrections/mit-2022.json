@@ -636,16 +636,18 @@
 {"i":69141,"m":42,"set":{"q":"In the Taylor series expansion of e^(3x) about x = 0, what is the coefficient of the x^3 term?"}},
 {"i":69142,"m":43,"set":{"q":"The non-integer solutions to x^6 = 64 are graphed on the complex plane. What is the area of the convex polygon formed by using the solutions as vertices?","a.t":"4√3","a.ax":["sqrt(48)"]}}],
 [
-{"i":69144,"m":14,"set":{"q":"What is the x-value of the vertex of the parabola x = 4y^2 + 16y − 26?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69144,"m":14,"set":{"q":"What is the x-value of the vertex of the parabola x = 4y^2 + 16y − 26?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69145,"m":15,"set":{"q":"Solve the following equation over the real numbers: 4^(x+1) = 9 · 2^x − 2.","a.ax":["x=1, x=-2"]}}],
 [
 {"i":69146,"m":329,"set":{"q":"Suppose f(x) = sin(x) + sin(x + 90°). What is the maximum value of f(x)?","a.t":"√2"}}],
 [
-{"i":69147,"m":7,"set":{"c.W":"2^50","c.X":"2^100","c.Y":"(50!)^2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69147,"m":7,"set":{"c.W":"2^50","c.X":"2^100","c.Y":"(50!)^2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69148,"m":14},
-{"i":69149,"m":15},
+{"i":69149,"m":15}],
+[
 {"i":69150,"m":24,"set":{"q":"What process allows for Strömgren spheres to maintain a constant radius when in equilibrium with ionizing photons?"}},
-{"i":69152,"m":35,"set":{"s":"phys","q":"Researchers in the Cao group are using Förster resonance energy transfer to study multichromophoric systems. Which of the following best describes the most significant limitation of using this technology?","c.Y":"The acceptor chromophore must be particularly bright, which is typically difficult to induce"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69152,"m":35,"set":{"s":"phys","q":"Researchers in the Cao group are using Förster resonance energy transfer to study multichromophoric systems. Which of the following best describes the most significant limitation of using this technology?","c.Y":"The acceptor chromophore must be particularly bright, which is typically difficult to induce"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
 {"i":69153,"m":41}],
 [
 {"i":69156,"m":2,"set":{"s":"bio","q":"The Boyer Lab at MIT also uses hiPSC-directed differentiation strategies in modeling the human heart. They were able to replicate a fetal disorder in which the right and left atria are connected via what hole?"}},
@@ -660,40 +662,46 @@
 {"i":69169,"m":3,"set":{"q":"A square loop of wire in the xy-plane has a side length of 2 centimeters and a resistance of 10^(−4) ohms. A uniform magnetic field starts at 0 teslas and increases uniformly over 2 seconds until it reaches a value of 3 teslas in the positive z direction. While the magnetic field is turning on, what is the magnitude of the induced current in the wire in amperes?"}},
 {"i":69170,"m":4,"set":{"s":"bio","q":"The Davis Lab at MIT is working on coupling pulselabeling with quantitative mass spectrometry, which can detect the synthesis and degradation rates of proteins. Protein degradation is known to be promoted by E3 ligases through the attachment of what molecule?"}},
 {"i":69172,"m":9},
-{"i":69174,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":69175,"m":31,"set":{"q":"Consider the reactions A ⇌ 2B and B ⇌ C. If the equilibrium constants for these reactions are 0.4 and 0.5, respectively, what is the equilibrium constant for the reaction 4C ⇌ 2A?"}},
-{"i":69176,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69174,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
+{"i":69175,"m":31,"set":{"q":"Consider the reactions A ⇌ 2B and B ⇌ C. If the equilibrium constants for these reactions are 0.4 and 0.5, respectively, what is the equilibrium constant for the reaction 4C ⇌ 2A?"}}],
+[
+{"i":69176,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69177,"m":43}],
 [
 {"i":69181,"m":43,"set":{"q":"What is the remainder when 5x^5 + 4x^4 + 3x^3 + 2x^2 + x is divided by x − 2?"}}],
 [
-{"i":69184,"m":18,"set":{"q":"Which of the following Köppen classification climates would be the most likely to have significant permafrost?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":69185,"m":25,"set":{"q":"What is the area of the region bounded by the x-axis and the conic with equation y = x^2 − 25?","a.ax":["166 2/3"]}},
-{"i":69187,"m":41,"set":{"q":"What is the units digit of 3^(3^(3^(3^3)))?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":69188,"m":42,"set":{"q":"A particle lies on the positive x-axis, and experiences a force of 7i +6k newtons. Which of the following could be the torque about the origin experienced by the particle?","c.Y":"10i +6k","c.Z":"-10i -6k"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":69184,"m":18,"set":{"q":"Which of the following Köppen classification climates would be the most likely to have significant permafrost?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":69185,"m":25,"set":{"q":"What is the area of the region bounded by the x-axis and the conic with equation y = x^2 − 25?","a.ax":["166 2/3"]}}],
+[
+{"i":69187,"m":41,"set":{"q":"What is the units digit of 3^(3^(3^(3^3)))?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":69188,"m":42,"set":{"q":"A particle lies on the positive x-axis, and experiences a force of 7i +6k newtons. Which of the following could be the torque about the origin experienced by the particle?","c.Y":"10i +6k","c.Z":"-10i -6k"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":69193,"m":4,"set":{"s":"bio","q":"Researchers in the Knouse Lab at MIT used a newly developed system to search for genes important to hepatocyte viability, and discovered that MHC genes involved with antigen presentation are especially essential. What does the term MHC stand for?"}},
-{"i":69194,"m":5,"set":{"s":"bio","q":"The Knouse Lab at MIT has recently developed genome-wide CRISPR screening in the mouse liver, which uses lentiviruses encoding one of the necessary components of the CRISPR-Cas9 system. What is this component that is the synthetic combination of crRNA and tracrRNA?"}},
-{"i":69196,"m":30,"set":{"q":"Given that the three pKa's of H3PO4 are 2, 7, and 12, which of the following is closest to the pH of a 1 molar solution of sodium dihydrogen phosphate?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69194,"m":5,"set":{"s":"bio","q":"The Knouse Lab at MIT has recently developed genome-wide CRISPR screening in the mouse liver, which uses lentiviruses encoding one of the necessary components of the CRISPR-Cas9 system. What is this component that is the synthetic combination of crRNA and tracrRNA?"}}],
+[
+{"i":69196,"m":30,"set":{"q":"Given that the three pKa's of H3PO4 are 2, 7, and 12, which of the following is closest to the pH of a 1 molar solution of sodium dihydrogen phosphate?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69197,"m":35},
 {"i":69198,"m":37,"set":{"q":"x^2 and y are inversely proportional values, and y^4 and z are directly proportional values. If when x = 2 and y = 3, z = 4, what is the value of z when x = 4?"}}],
 [
-{"i":69200,"m":6,"set":{"q":"An ellipse has a semimajor axis of length 10 and a semiminor axis of length 7. To the nearest integer, what is the distance between its two focal points?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":69202,"m":29,"set":{"q":"Which of the following best describes how slowtwitch oxidative skeletal muscle fibers differ from fast-twitch glycolytic skeletal muscle fibers?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":69200,"m":6,"set":{"q":"An ellipse has a semimajor axis of length 10 and a semiminor axis of length 7. To the nearest integer, what is the distance between its two focal points?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69202,"m":29,"set":{"q":"Which of the following best describes how slowtwitch oxidative skeletal muscle fibers differ from fast-twitch glycolytic skeletal muscle fibers?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":69205,"m":2,"set":{"q":"5-Dehydro-m-xylylene, also known as DMX, is an aromatic organic triradical with three unpaired electrons in three singly occupied molecular orbitals. In the ground state of DMX, one of these electrons has a spin state opposed to the other two, resulting in a low spin state with only one net unopposed spin. Which of the following physical laws is violated by the ground state of DMX?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":69206,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":69205,"m":2,"set":{"q":"5-Dehydro-m-xylylene, also known as DMX, is an aromatic organic triradical with three unpaired electrons in three singly occupied molecular orbitals. In the ground state of DMX, one of these electrons has a spin state opposed to the other two, resulting in a low spin state with only one net unopposed spin. Which of the following physical laws is violated by the ground state of DMX?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
+{"i":69206,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69207,"m":22,"set":{"q":"For an integer x, how many possible remainders can x^7 − (x − 1)^7 have when divided by 7?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":69209,"m":444,"set":{"q":"The standard reduction potential of Cr^(3+) to chromium metal is −0.7 volts, while the standard reduction potential of Cr^(3+) to Cr^(2+) is −0.4 volts. In volts, what is the standard reduction potential of Cr^(2+) to chromium metal?"}}],
 [
-{"i":69210,"m":4,"set":{"q":"At which of the following x-values is the curvature of the parabola y = x^2 − 2x + 3 the greatest?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":69210,"m":4,"set":{"q":"At which of the following x-values is the curvature of the parabola y = x^2 − 2x + 3 the greatest?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":69212,"m":3,"set":{"q":"Evidence that charophyte algaes are the closest living relatives of land plants comes from the fact that both share rosetteshaped structures of certain enzymes. These enzymes synthesize what compound?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":69215,"m":4,"set":{"q":"What is the eccentricity of the conic with equation y = x^2 − 25?"}}],
 [
-{"i":69216,"m":0,"set":{"q":"Catherine is studying the first-order photoisomerization of an alkene by plotting a graph of the logarithm of concentration of reactant against time. Which of the following must be true about Catherine’s graph as temperature is increased?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69216,"m":0,"set":{"q":"Catherine is studying the first-order photoisomerization of an alkene by plotting a graph of the logarithm of concentration of reactant against time. Which of the following must be true about Catherine’s graph as temperature is increased?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69217,"m":4}]
 ]

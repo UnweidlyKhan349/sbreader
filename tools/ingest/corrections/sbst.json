@@ -573,13 +573,13 @@
 {"i":69572,"m":19},
 {"i":69573,"m":25},
 {"i":69574,"m":41},
-{"i":69575,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":69575,"m":42,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":73681,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Which of the following adjectives best characterizes iPS cells?","c":true,"c.W":"Totipotent","c.X":"Pluripotent","c.Y":"Multipotent","c.Z":"Unipotent","a":true,"a.t":"Pluripotent","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":69576,"m":17,"set":{"s":"phys","f":"SA","a.ax":["ferroelectric materials"]}},
 {"i":69577,"m":35,"set":{"q":"What is the smallest value of x greater than 2 such that x^2 + 20x + 4 is divisible by 24?"}},
-{"i":73682,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":1,"q":"What is the lowest temperature spectral class that is capable of ionizing gas to emit visual wavelengths;","a":true,"a.t":"B","a.ac":["class b","b-type"],"pg":11},"order":["s","f","qt","n","q","a","pg"]}],
+{"i":73682,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":1,"q":"What is the lowest temperature spectral class that is capable of ionizing gas to emit visual wavelengths;","a":true,"a.t":"B","a.ac":["class b","b-type"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":69579,"m":39,"set":{"q":"The electric potential is given by V=xyz^3, where V is in volts and x, y, and z are in meters. What is the magnitude of the force on a particle of charge 3 coulombs at the position, (1,1,1)?","a.t":"3√11"}}],
 [
@@ -599,8 +599,7 @@
 [
 {"i":73691,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":3,"q":"Liouville's Theorem is analogous to what concept which states that microstates are equally accessible over long periods of time?","a":true,"a.t":"ERGODIC HYPOTHESIS"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":69584,"m":20,"set":{"q":"In one step of the proton-proton chain, two protons combine to form deuterium and what two leptons?","a.ax":["POSITRON AND NEUTRINO","e+ and neutrino"]},"del":["a.ac"]}],
-[
+{"i":69584,"m":20,"set":{"q":"In one step of the proton-proton chain, two protons combine to form deuterium and what two leptons?","a.ax":["POSITRON AND NEUTRINO","e+ and neutrino"]},"del":["a.ac"]},
 {"i":69585,"m":34,"set":{"s":"chem","q":"Researchers at Argonne National Lab are studying the spin-orbit coupling in single-walled carbon nanotubes. Identify all of the following three statements that are true of carbon nanotubes: 1) The carbon atoms are sp^2 hybridized; 2) They can be highly electrically conductive; 3) They can be highly thermally conductive."}},
 {"i":69586,"m":35,"set":{"s":"chem","f":"SA"}},
 {"i":69587,"m":45,"set":{"q":"A particle has a time-dependent displacement given by x(t) = t^3 + 2t^2 + t + 4, where x is in meters and t is in seconds. What is the magnitude of the particle’s acceleration at t = 3?"}}],
@@ -617,7 +616,7 @@
 {"i":69596,"m":1},
 {"i":69598,"m":9,"set":{"s":"chem","q":"Scientists at Argonne National Lab have recently formed a 2-dimensional diamond-like structure via compression of few-layer graphene samples. Identify all of the following three statements that are true about this diamond structure: 1) It was formed via compression under 4 to 6 megapascals; 2) The material conducts electricity well; 3) The material formed has a greater hardness than the graphene substrate."}},
 {"i":69599,"m":31},
-{"i":71541,"m":34,"set":{"pg":3}}],
+{"i":71541,"m":34}],
 [
 {"i":69600,"m":1,"set":{"s":"chem","q":"Researchers at Argonne national lab are looking into methods of making sodium-ion batteries more cost-efficient by finding low-cost anode materials. One such anode they are looking at is one made of what kinetically favored allotrope of phosphorus?"}},
 {"i":69602,"m":8,"set":{"s":"chem"}},
@@ -626,28 +625,28 @@
 {"i":69605,"m":333,"set":{"q":"The energy levels in the boron 4+ ion differ from those of hydrogen by what factor?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":69606,"m":12},
-{"i":69607,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69607,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69608,"m":18},
-{"i":69609,"m":22,"set":{"s":"ess","pg":3},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":69610,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":69613,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69609,"m":22,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69610,"m":29,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69613,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69614,"m":41,"set":{"a.ax":["radiolaria"]}},
 {"i":69615,"m":43,"set":{"a.t":"7"}}],
 [
 {"i":69616,"m":0},
-{"i":69617,"m":3,"set":{"q":"For the function f of x equals x^3 + 3x^2 – 24x + 12 on the domain of the closed interval from –3 to 4, at which of the following x values is the function at its global maximum?","a.t":"–3","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69617,"m":3,"set":{"q":"For the function f of x equals x^3 + 3x^2 – 24x + 12 on the domain of the closed interval from –3 to 4, at which of the following x values is the function at its global maximum?","a.t":"–3","a.l":"W"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69618,"m":8},
 {"i":69619,"m":13},
-{"i":69620,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69620,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69621,"m":17},
 {"i":69622,"m":27},
 {"i":69623,"m":40},
-{"i":69624,"m":43,"set":{"q":"Which of the following numbers cannot be a remainder when n^3 is divided by 13, given that n is a positive integer?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":69624,"m":43,"set":{"q":"Which of the following numbers cannot be a remainder when n^3 is divided by 13, given that n is a positive integer?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":69625,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69625,"m":5,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69626,"m":9,"set":{"s":"chem"}},
 {"i":69627,"m":10},
-{"i":69628,"m":12,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69628,"m":12,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69629,"m":25,"set":{"s":"chem"}},
 {"i":69630,"m":31,"set":{"a.t":"840/1681"}},
 {"i":69631,"m":32,"set":{"a.ax":["none"]}},
@@ -655,12 +654,12 @@
 {"i":71542,"m":28}],
 [
 {"i":69634,"m":12},
-{"i":69635,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69635,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69636,"m":19,"set":{"q":"What is the volume of the tetrahedron formed by the xy-plane, xzplane, yz-plane, and the plane 3x + 6y + 8z = 48?"}},
 {"i":69637,"m":31},
 {"i":69638,"m":32},
 {"i":69639,"m":34,"set":{"s":"chem","a.t":"ZINC BLENDE"}},
-{"i":69640,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69640,"m":37,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69641,"m":39},
 {"i":69642,"m":40,"set":{"a.ax":["corona"]}},
 {"i":71543,"m":28,"set":{"a.ax":["C triple bond C, C-H, O-H"]}}],
@@ -669,11 +668,11 @@
 [
 {"i":85495,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":null,"q":"What is lim_(x → 0) (x-sin x)/(x)","a":true,"a.t":"0"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":85496,"m":4,"set":{"n":null,"q":"Which of the following vectors is orthogonal to the vector 2 i - 4 k?","c.X":"-4i - 3j + 3k","c.Z":"-2i + 7j - k","a.t":"-2i + 7j - k"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":85496,"m":4,"set":{"n":null,"q":"Which of the following vectors is orthogonal to the vector 2 i - 4 k?","c.X":"-4i - 3j + 3k","c.Z":"-2i + 7j - k","a.t":"-2i + 7j - k"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":85497,"m":6,"set":{"n":null,"q":"Which of the following temperature and reagent choices best favor elimination over substitution when using 2-chloropropane as a substrate?","c":true,"c.W":"Low temperature, weak base","c.X":"Low temperature, strong base","c.Y":"High temperature, weak base","c.Z":"High temperature, strong base","a.t":"High temperature, strong base","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]}],
+{"i":85497,"m":6,"set":{"n":null,"q":"Which of the following temperature and reagent choices best favor elimination over substitution when using 2-chloropropane as a substrate?","c":true,"c.W":"Low temperature, weak base","c.X":"Low temperature, strong base","c.Y":"High temperature, weak base","c.Z":"High temperature, strong base","a.t":"High temperature, strong base","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":85502,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":null,"q":"Which of the following best describes the polar graph with equation r^2=2/(9sin^2θ+4cos^2θ)","c":true,"c.W":"A line","c.X":"An ellipse","c.Y":"A parabola","c.Z":"A vertical hyperbola","a":true,"a.t":"An ellipse","a.l":"X","pg":6},"order":["s","f","qt","n","q","a","c","pg"]}],
+{"i":85502,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":null,"q":"Which of the following best describes the polar graph with equation r^2=2/(9sin^2θ+4cos^2θ)","c":true,"c.W":"A line","c.X":"An ellipse","c.Y":"A parabola","c.Z":"A vertical hyperbola","a":true,"a.t":"An ellipse","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":85503,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":null,"q":"Order the following three events in Mars' history from MOST to LEAST recent to occur: 1) Formation of the Hellas basin; 2) Slow heat loss; 3) Rapid cooling due to axial tilt.","a":true,"a.t":"1, 3, 2"},"order":["s","f","qt","n","q","a"]}],
 [

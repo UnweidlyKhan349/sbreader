@@ -583,13 +583,15 @@
 [
 {"i":44902,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":7,"q":"Hafnium 178m2 is a candidate for experiments studying induced gamma emission, a controversial process which has the potential for use in nuclear weaponry. This process involves the fluorescent emission of gamma rays from a metastable atomic nucleus. What is the term given to these high-energy metastable states of atomic nuclei?","a":true,"a.t":"Nuclear isomers","a.ac":["isomers"],"pg":8},"order":["s","f","qt","n","q","a","pg"]}],
 [
-{"i":69717,"m":1,"set":{"q":"Use implicit differentiation to solve for dy/dx of x^2 + y^2 = r^2."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":69718,"m":11,"set":{"q":"Which of the following pieces of information does the r^2 value convey in the context of statistical models?","a.t":"The proportion of variation in the dependent variable that is predictable from the independent variables"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":69720,"m":25,"set":{"q":"What best describes the origin of deepfocus earthquakes found below usual crustal depths?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":69717,"m":1,"set":{"q":"Use implicit differentiation to solve for dy/dx of x^2 + y^2 = r^2."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":69718,"m":11,"set":{"q":"Which of the following pieces of information does the r^2 value convey in the context of statistical models?","a.t":"The proportion of variation in the dependent variable that is predictable from the independent variables"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69720,"m":25,"set":{"q":"What best describes the origin of deepfocus earthquakes found below usual crustal depths?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":69723,"m":360,"set":{"q":"Convert the Cartesian coordinates (4, 4√3) into polar coordinates.","a.t":"(8, π/3)"}}],
 [
-{"i":69725,"m":11,"set":{"q":"Triangle ABC has side AB with length 8, side AC with length 6√2, and angle A measuring 45 degrees. What is the tangent of angle B?"}},
+{"i":69725,"m":11,"set":{"q":"Triangle ABC has side AB with length 8, side AC with length 6√2, and angle A measuring 45 degrees. What is the tangent of angle B?"}}],
+[
 {"i":69726,"m":18,"set":{"q":"The J/Ψ meson is expected to melt beyond what temperature, the temperature at which all hadronic matter is expected to convert into quark matter?","a.ax":["Hagedorn temp"]}},
 {"i":69727,"m":19,"set":{"q":"A cloud of gas has an ideal gas equation given as p = ρRT/m where ρ is the constant density of the cloud and m is the individual mass of each gas molecule. The phase speed in the cloud would then be proportional to what power of temperature?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
@@ -599,12 +601,15 @@
 [
 {"i":69730,"m":440,"set":{"q":"How many ordered pairs of non-negative integers (a, b) satisfy 24a! = b!?"}}],
 [
-{"i":69731,"m":21,"set":{"q":"Peter wants to solve the integral from 0 to 1 of √(1 − x^2) dx by substituting x = sin(u) and dx = cos(u)du. Which of the following should be the bounds of the new integral?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69731,"m":21,"set":{"q":"Peter wants to solve the integral from 0 to 1 of √(1 − x^2) dx by substituting x = sin(u) and dx = cos(u)du. Which of the following should be the bounds of the new integral?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":69733,"m":30,"set":{"q":"What is the value of the sum from n = 0 to infinity of the alternating series (−π)^n/n!?","a.t":"e^(−π)","a.ax":["1/e^pi"],"a.rj":["e^π"]}},
-{"i":69734,"m":31,"set":{"q":"Trapezoid ABCD has point A at (0, 0), point B at (5, 8), point C at (9, 8), and point D at (16, 0). A line passing through the origin intersects CD at point E such that triangle ADE has half of the area of trapezoid ABCD. What is the x-coordinate of point E?"}},
+{"i":69734,"m":31,"set":{"q":"Trapezoid ABCD has point A at (0, 0), point B at (5, 8), point C at (9, 8), and point D at (16, 0). A line passing through the origin intersects CD at point E such that triangle ADE has half of the area of trapezoid ABCD. What is the x-coordinate of point E?"}}],
+[
 {"i":69735,"m":39,"set":{"q":"How many times more likely is a particle to be found in the second state than the first state if a wavefunction of the particle is given by (1/A^2)[(1/2)Ψ_1 + (√3/2)Ψ_2] where 1/A^2 is the normalization constant?"}}],
 [
-{"i":69736,"m":1,"set":{"q":"What is the slant asymptote of the equation y = (x^2 + 3x + 2)/(x − 2)?","a.t":"y = x + 5"}},
+{"i":69736,"m":1,"set":{"q":"What is the slant asymptote of the equation y = (x^2 + 3x + 2)/(x − 2)?","a.t":"y = x + 5"}}],
+[
 {"i":69737,"m":10,"set":{"q":"How many distinct positive divisors does 30^4 have?"}}],
 [
 {"i":69738,"m":10,"set":{"q":"What is the 10th derivative of x times e^x at x = 0?"}}],
@@ -613,15 +618,18 @@
 [
 {"i":69742,"m":2,"set":{"q":"Iodobenzene is reacted with magnesium in dimethylformamide at negative 78 Celsius for some time. The reaction is then allowed to warm up to room temperature, and the product is isolated via an acidic workup. What is the preferred IUPAC name of the final major product?"}},
 {"i":69743,"m":11,"set":{"q":"Solve the following equation for all x between 0 and π/2 inclusive: cos(2x) − 5 cos(x) + 3 = 0."}},
-{"i":69744,"m":12,"set":{"q":"Which of the following best describes octaazacubane, a hypothetical metastable compound with chemical formula N8?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69744,"m":12,"set":{"q":"Which of the following best describes octaazacubane, a hypothetical metastable compound with chemical formula N8?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":69745,"m":20,"set":{"q":"What is the value of the positive integer n such that (3 + 4i)/(3 + 4i + n) = 1/2 + (1/4)i?"}}],
 [
-{"i":69747,"m":18,"set":{"a.t":"The radius of curvature of the lens surface farther from the light source"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69747,"m":18,"set":{"a.t":"The radius of curvature of the lens surface farther from the light source"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
 {"i":69749,"m":21,"set":{"q":"Given the ordered set {1, 2, 3, 4}, a swap operation is defined as switching the first element with the third element, and a rotate operation rotates the set to the right (with the last term becoming the first term). Identify all of the following 4 permutations of this set that cannot be reached via these operations: 1) {4, 3, 2, 1}; 2) {3, 2, 4, 1}; 3) {2, 1, 3, 4}; 4) {3, 1, 4, 2}."}},
-{"i":69750,"m":22,"set":{"q":"When alpha pyrone, the lactone of cyclopentadienone, is treated with ultraviolet radiation, which of the following reactions occurs to convert the diene into a fused bicyclic system containing two four-membered rings?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69750,"m":22,"set":{"q":"When alpha pyrone, the lactone of cyclopentadienone, is treated with ultraviolet radiation, which of the following reactions occurs to convert the diene into a fused bicyclic system containing two four-membered rings?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69751,"m":33,"set":{"q":"Metal-carbonyl complexes are stabilized by a pibackbonding interaction from metal d-orbitals to a C-O pi star orbital. Identify all of the following three d-orbitals that are involved in pi-backbonding in Cr(CO)6: 1) d_xy; 2) d_(x^2 − y^2); 3) d_(z^2)."}}],
 [
-{"i":69754,"m":11,"set":{"q":"The point (x, y) lies on or above the two lines with equations 5x + 7y = 35 and 6x + 3y = 24. What is the smallest possible value of 5x + 4y?"}},
+{"i":69754,"m":11,"set":{"q":"The point (x, y) lies on or above the two lines with equations 5x + 7y = 35 and 6x + 3y = 24. What is the smallest possible value of 5x + 4y?"}}],
+[
 {"i":69755,"m":16,"set":{"q":"A peptide is composed of the sequence, from N to C terminus, Alanine-Valine-Lysine-Asparagine-Histidine-Serine-Lysine-Glutamine. How many acetylation sites are present on this peptide?"}}],
 [
 {"i":69758,"m":151,"set":{"q":"Which of the following describes the point (−2, 8) in the function y = x^3 + 6x^2 − 2x − 12?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
@@ -631,12 +639,13 @@
 {"i":69764,"m":283}],
 [
 {"i":69765,"m":9,"set":{"q":"A particle’s position on the x-axis is given by the equation x = t^3 − 27t + 4, where t is in seconds. At what values of t is its velocity equal to 0?","a.ax":["plus or minus 3"]}},
-{"i":69766,"m":19,"set":{"q":"Derek is moving at 0.8c in the y-direction and appears to be 2 meters tall in his frame of reference along the y-direction. To an observer, how tall does Derek appear, in meters?"}},
+{"i":69766,"m":19,"set":{"q":"Derek is moving at 0.8c in the y-direction and appears to be 2 meters tall in his frame of reference along the y-direction. To an observer, how tall does Derek appear, in meters?"}}],
+[
 {"i":69767,"m":30,"set":{"q":"What is the directrix of the parabola with equation y = 2x^2?","a.ax":["y=-0.125"]}}],
 [
-{"i":69770,"m":20,"set":{"q":"The equation x^2 + y^2 = r^2 is the general equation for describing a circle in a plane. What would be the resulting shape if the circle was projected onto all planes parallel to the original plane?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":69774,"m":29,"set":{"q":"An aircraft goes supersonic, forming a shockwave. What shape does the shockwave form as it approaches flat ground?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":69775,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":69770,"m":20,"set":{"q":"The equation x^2 + y^2 = r^2 is the general equation for describing a circle in a plane. What would be the resulting shape if the circle was projected onto all planes parallel to the original plane?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69774,"m":29,"set":{"q":"An aircraft goes supersonic, forming a shockwave. What shape does the shockwave form as it approaches flat ground?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69775,"m":31,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":69776,"m":0,"set":{"q":"Consider the Fibonacci sequence F defined as F_n = F_(n−1) + F_(n−2). Given that F_k ends with 0, which of the following can NOT be the units digit of F_(k+2)?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69777,"m":1,"set":{"q":"Which of the following should be the resulting out come of a hypothesis test if the p-value is greater than the originally determined significance level?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

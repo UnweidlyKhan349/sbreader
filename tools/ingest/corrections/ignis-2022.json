@@ -1,12 +1,16 @@
 [
 [
 {"i":10180,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":1,"q":"Monkeypox, smallpox, and cowpox all belong to the family of Poxviridae. Chickenpox, however, is not a true pox virus and is caused by which virus, which also causes shingles later in life?","a":true,"a.t":"Varicella zoster","a.ac":["V. zoster","VZV","human herpesvirus 3"],"a.rj":["Varicella","herpes zoster"],"pg":2},"order":["s","f","qt","n","q","a","pg"]},
-{"i":10181,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":1,"q":"Rank the following three continents in order of increasing estimated percent change in population from the present to 2050, according to the United Nations: 1) Africa; 2) Europe; 3) North America.","a":true,"a.t":"2,3,1","pg":2},"order":["s","f","qt","n","q","a","pg"]},
-{"i":70615,"m":0,"set":{"q":"Find both ordered pairs of positive integers (a, b) with a < b that satisfy a^2 + b^2 = 65.","a.t":"(1, 8) and (4, 7)"}},
+{"i":10181,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":1,"q":"Rank the following three continents in order of increasing estimated percent change in population from the present to 2050, according to the United Nations: 1) Africa; 2) Europe; 3) North America.","a":true,"a.t":"2,3,1","pg":2},"order":["s","f","qt","n","q","a","pg"]}],
+[
+{"i":70615,"m":0,"set":{"q":"Find both ordered pairs of positive integers (a, b) with a < b that satisfy a^2 + b^2 = 65.","a.t":"(1, 8) and (4, 7)"}}],
+[
 {"i":10183,"m":1},
 {"i":10184,"m":2,"set":{"q":"Order the following three gas-phase atoms by increasing amount of energy released upon addition of an electron: 1) Fluorine; 2) Chlorine; 3) Bromine.","a.t":"3,1,2"}},
-{"i":10185,"m":3,"set":{"q":"Two degenerate orbitals are each filled with one electron. Identify all of the following three values that can be the total spin of the degenerate orbital system: 1) 0; 2) + 1/2; 3) + 1."}},
-{"i":70616,"m":4,"set":{"q":"The Southern Oscillation Index, a measure of El Niño and La Niña periods, is based on a difference in what quantity across the Southern Pacific?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":10185,"m":3,"set":{"q":"Two degenerate orbitals are each filled with one electron. Identify all of the following three values that can be the total spin of the degenerate orbital system: 1) 0; 2) + 1/2; 3) + 1."}}],
+[
+{"i":70616,"m":4,"set":{"q":"The Southern Oscillation Index, a measure of El Niño and La Niña periods, is based on a difference in what quantity across the Southern Pacific?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":10187,"m":5,"set":{"a.ax":["rotational slide","rotational slump"]}},
 {"i":10188,"m":6,"set":{"a.ax":["intercalated disks","intercalated disk"]}},
 {"i":10189,"m":7},
@@ -37,8 +41,10 @@
 {"i":10214,"m":28},
 {"i":10215,"m":29,"set":{"a.ax":["Cerenkov radiation"]}},
 {"i":10216,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":19,"q":"HIV is a member of what family of viruses, which use reverse transcriptase to convert their single-stranded RNA genome to double-stranded DNA?","a":true,"a.t":"Retroviruses","a.ac":["Retroviridae"],"pg":20},"order":["s","f","qt","n","q","a","pg"]},
-{"i":10217,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":19,"q":"Which of the following utility functions would be closest to orthogonal to general human utility functions?","c":true,"c.W":"Maximizing human happiness","c.X":"Minimizing human happiness","c.Y":"Maximizing AI computing power","c.Z":"Minimizing number of actions taken","a":true,"a.t":"Maximizing AI computing power","a.l":"Y","pg":20},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":70617,"m":30,"set":{"q":"What is the limit as x approaches 0 of sin(x)/x?"}},
+{"i":10217,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":19,"q":"Which of the following utility functions would be closest to orthogonal to general human utility functions?","c":true,"c.W":"Maximizing human happiness","c.X":"Minimizing human happiness","c.Y":"Maximizing AI computing power","c.Z":"Minimizing number of actions taken","a":true,"a.t":"Maximizing AI computing power","a.l":"Y","pg":20},"order":["s","f","qt","n","q","a","c","pg"]}],
+[
+{"i":70617,"m":30,"set":{"q":"What is the limit as x approaches 0 of sin(x)/x?"}}],
+[
 {"i":10219,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":20,"q":"Evaluate ∫_0^1 e^x dx.","a":true,"a.t":"e − 1","pg":21},"order":["s","f","qt","n","q","a","pg"]},
 {"i":10220,"m":32,"set":{"a.t":"2,1,3"}},
 {"i":10221,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -137,9 +143,11 @@
 {"i":10309,"m":28,"set":{"a.ax":["regular reflection"]}},
 {"i":10310,"m":29,"set":{"a.ax":["50 kg*m^2"]}},
 {"i":10311,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":19,"q":"A neural network is often modeled purely in terms of its inputs and outputs, without regard for its internal workings. What is the commonly used term for this model in engineering?","a":true,"a.t":"Black box","a.ac":["black box model"],"pg":20},"order":["s","f","qt","n","q","a","pg"]},
-{"i":10312,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":19,"q":"Which of the following best explains why RNA viruses have a higher mutation rate than DNA viruses?","c":true,"c.W":"The RNA polymerase in most RNA viruses lacks proofreading ability","c.X":"Most RNA viruses have a shorter life cycle than DNA viruses","c.Y":"Most RNA viruses have a larger genome than DNA viruses","c.Z":"RNA viruses have a viral envelope that is permeable to mutagens","a":true,"a.t":"The RNA polymerase in most RNA viruses lacks proofreading ability","a.l":"W","pg":20},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":10312,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":19,"q":"Which of the following best explains why RNA viruses have a higher mutation rate than DNA viruses?","c":true,"c.W":"The RNA polymerase in most RNA viruses lacks proofreading ability","c.X":"Most RNA viruses have a shorter life cycle than DNA viruses","c.Y":"Most RNA viruses have a larger genome than DNA viruses","c.Z":"RNA viruses have a viral envelope that is permeable to mutagens","a":true,"a.t":"The RNA polymerase in most RNA viruses lacks proofreading ability","a.l":"W","pg":20},"order":["s","f","qt","n","q","a","c","pg"]}],
+[
 {"i":70622,"m":30,"set":{"q":"Caleb is on a grid at the point (0, 0) and wants to reach the point (2, 4). Every second, he can move either one unit right or one unit up. How many distinct paths can Caleb take to reach his destination?"}},
-{"i":70623,"m":31,"set":{"q":"Mark has an array of integers in the order [2, 3, 4, 5, 6, 1]. With each move, he can swap any two neighboring elements’ positions in the array. How many moves are needed for Mark to make the array sorted in descending order?"}},
+{"i":70623,"m":31,"set":{"q":"Mark has an array of integers in the order [2, 3, 4, 5, 6, 1]. With each move, he can swap any two neighboring elements’ positions in the array. How many moves are needed for Mark to make the array sorted in descending order?"}}],
+[
 {"i":10315,"m":32,"set":{"a.ax":["activation barrier"]}},
 {"i":10316,"m":33,"set":{"a.ax":["disphenoidal"]}},
 {"i":10317,"m":34},
@@ -151,16 +159,22 @@
 [
 {"i":44906,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":1,"q":"Identify all of the following four solar system moons that are believed to have subsurface liquid water deposits: 1) Enceladus; 2) Europa; 3) Ganymede; 4) Titan.","a":true,"a.t":"All","pg":2},"order":["s","f","qt","n","q","a","pg"]},
 {"i":10324,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":1,"q":"Many antibiotics have a beta-lactam ring in their structure. These antibiotics work by inhibiting the biosynthesis of what component of a bacterial cell?","a":true,"a.t":"Cell wall","a.ac":["Peptidoglycan"],"pg":2},"order":["s","f","qt","n","q","a","pg"]},
-{"i":10325,"m":0,"set":{"q":"How many petals does the graph of the rose have with the function r = 2 sin(4 θ) have?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":70624,"m":1,"set":{"q":"A shape is constructed by revolving the region bounded by y = √x, y = 0, and x = 4 around the x-axis. What is the volume of this shape?"}},
-{"i":10327,"m":2},
-{"i":70625,"m":3,"set":{"q":"Which of the following are the signs of ΔH and ΔS for a reaction that is spontaneous at all temperatures?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":10325,"m":0,"set":{"q":"How many petals does the graph of the rose have with the function r = 2 sin(4 θ) have?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70624,"m":1,"set":{"q":"A shape is constructed by revolving the region bounded by y = √x, y = 0, and x = 4 around the x-axis. What is the volume of this shape?"}}],
+[
+{"i":10327,"m":2}],
+[
+{"i":70625,"m":3,"set":{"q":"Which of the following are the signs of ΔH and ΔS for a reaction that is spontaneous at all temperatures?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":10329,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10330,"m":5},
 {"i":10331,"m":6,"set":{"q":"During which phase of the cell cycle does the nuclear membrane disintegrate?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10332,"m":7,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":10333,"m":8,"set":{"q":"What type of elastic scattering by the Coulomb potential occurs when alpha particles are fired at gold nuclei?"}},
-{"i":70626,"m":9,"set":{"q":"A particle’s position along x is given by the function x(t) = 5t^3 − 4t and its velocity is denoted as v(t). Identify all of the following three statements that are true about this particle: 1) There is work being done on the particle; 2) The particle is accelerating; 3) The speed at t = 2 is greater than at t = 1."}},
+{"i":10333,"m":8,"set":{"q":"What type of elastic scattering by the Coulomb potential occurs when alpha particles are fired at gold nuclei?"}}],
+[
+{"i":70626,"m":9,"set":{"q":"A particle’s position along x is given by the function x(t) = 5t^3 − 4t and its velocity is denoted as v(t). Identify all of the following three statements that are true about this particle: 1) There is work being done on the particle; 2) The particle is accelerating; 3) The speed at t = 2 is greater than at t = 1."}}],
+[
 {"i":10335,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":7,"q":"Ricin is a unique toxin because it is poisonous to eukaryotes, but not prokaryotes. What organelle, which is different in eukaryotes and prokaryotes, does ricin interfere with?","a":true,"a.t":"Ribosome","pg":8},"order":["s","f","qt","n","q","a","pg"]},
 {"i":10336,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":7,"q":"What astronomical phenomena, often caused by core-collapse supernovae, can result in increased levels of ground-based UV radiation and significant DNA damage?","a":true,"a.t":"Gamma-ray bursts","a.ac":["grb","grbs"],"pg":8},"order":["s","f","qt","n","q","a","pg"]},
 {"i":10337,"m":10},
@@ -221,13 +235,17 @@
 {"i":10389,"m":14},
 {"i":10390,"m":15,"set":{"q":"Betelgeuse is a very red star that is classified as M1, with a temperature around 3500 Kelvin. Identify all of the following three spectral lines that Betelgeuse would strongly exhibit: 1) Ionized helium; 2) Hydrogen; 3) Iron oxide."}},
 {"i":10391,"m":16,"set":{"a.ac":["ER","smooth ER"]}},
-{"i":10392,"m":17,"set":{"a.ax":["Apicomplexa"]}},
-{"i":70630,"m":18,"set":{"q":"The momentum versus position graph of a springblock system undergoing simple harmonic motion will take on which of the following shapes?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":10392,"m":17,"set":{"a.ax":["Apicomplexa"]}}],
+[
+{"i":70630,"m":18,"set":{"q":"The momentum versus position graph of a springblock system undergoing simple harmonic motion will take on which of the following shapes?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":10394,"m":19,"set":{"q":"To the nearest power of 10, what is the de Broglie wavelength of a particle with a mass of 3 × 10^-5 kg moving at a speed of 2 × 10^4 meters per second?","c.W":"10^-23","c.X":"10^-24","c.Y":"10^-33","c.Z":"10^-34","a.t":"10^-33"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10395,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":13,"q":"Tuberculosis and leprosy are both caused by what genus of bacteria?","a":true,"a.t":"Mycobacterium","pg":14},"order":["s","f","qt","n","q","a","pg"]},
 {"i":10396,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":13,"q":"In many nuclear reactions, Xenon-135 is added because it has a high neutron absorption cross-section. What is the likely function of Xenon-135?","c":true,"c.W":"Neutron howitzer","c.X":"Neutron moderator","c.Y":"Neutron source","c.Z":"Neutron poison","a":true,"a.t":"Neutron poison","a.l":"Z","pg":14},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":10397,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":70631,"m":21,"set":{"q":"Let a function f(n) be defined as the remainder when n is divided by the ceiling of n/2 . What is the sum of f(n) for all integers n between 1 and 30 inclusive?"}},
+{"i":10397,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70631,"m":21,"set":{"q":"Let a function f(n) be defined as the remainder when n is divided by the ceiling of n/2 . What is the sum of f(n) for all integers n between 1 and 30 inclusive?"}}],
+[
 {"i":10399,"m":22,"set":{"q":"A 0.1 molar solution containing which of the following ions should be used to selectively precipitate silver from a mixture of Ag^(+), Cu^(2+), Ba^(2+), and Li^(+) ions?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10400,"m":23,"set":{"q":"Given that the molar mass of calcium is 40 grams per mole and that of bromine is 80 grams per mole, how many grams of bromine are produced from the electrolysis of molten calcium bromide by a 9.6-ampere current for 1000 seconds?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10401,"m":24,"set":{"a.ax":["zinc blende","zns"]}},
@@ -385,8 +403,10 @@
 {"i":10550,"m":29},
 {"i":10551,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":19,"q":"What algorithm in machine learning is used to optimize a neural network by finding the local minimum of a loss function?","a":true,"a.t":"Gradient descent","pg":20},"order":["s","f","qt","n","q","a","pg"]},
 {"i":10552,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":19,"q":"The random forest classifier model is an example of what type of group-based learning in AI?","a":true,"a.t":"Ensemble learning","a.ac":["ensemble methods"],"pg":20},"order":["s","f","qt","n","q","a","pg"]},
-{"i":10553,"m":30},
-{"i":70642,"m":31,"set":{"q":"What is the derivative of x^x at x = e?","a.t":"2e^e"}},
+{"i":10553,"m":30}],
+[
+{"i":70642,"m":31,"set":{"q":"What is the derivative of x^x at x = e?","a.t":"2e^e"}}],
+[
 {"i":10555,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10556,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10557,"m":34,"set":{"q":"Identify all of the following three phenomena that can be created via recombination: 1) Cosmic background radiation; 2) Heavy neutral metals; 3) H-II regions."}},
@@ -410,9 +430,11 @@
 {"i":10573,"m":8,"set":{"a.ax":["negative one","negative 1"]}},
 {"i":44909,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":7,"q":"Efforts at controlling African Trypanosomiasis involve controlling the population of what fly that serves as its main vector?","a":true,"a.t":"Tsetse fly","a.ac":["tsetse flies"],"pg":8},"order":["s","f","qt","n","q","a","pg"]},
 {"i":10576,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":7,"q":"What term is used to describe the idea that as the number of trials in a random experiment increases, the average of the results of the trials will converge to the expected value?","a":true,"a.t":"Law of large numbers","a.ac":["LLN"],"pg":8},"order":["s","f","qt","n","q","a","pg"]},
-{"i":10577,"m":10,"set":{"q":"The first 2022 natural numbers are written, and the number 1 is erased. Any number that is either 4 or 7 greater than an erased number is also erased until no more numbers can be erased. What is the largest number that is not erased?"}},
+{"i":10577,"m":10,"set":{"q":"The first 2022 natural numbers are written, and the number 1 is erased. Any number that is either 4 or 7 greater than an erased number is also erased until no more numbers can be erased. What is the largest number that is not erased?"}}],
+[
 {"i":70643,"m":11,"set":{"q":"For a natural number n with 16 factors, n^3 can have at most how many factors?"}},
-{"i":70644,"m":12,"set":{"q":"How many normal modes of vibration does allene, C3H4, have?","a.t":"15","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70644,"m":12,"set":{"q":"How many normal modes of vibration does allene, C3H4, have?","a.t":"15","a.l":"W"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":10580,"m":13,"set":{"q":"Order the following four conformations of butane from most to least energetic: 1) Eclipsed; 2) Synperiplanar; 3) Gauche; 4) Antiperiplanar.","a.t":"2,1,3,4"}},
 {"i":10581,"m":14},
 {"i":10582,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -433,8 +455,10 @@
 {"i":10597,"m":28,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10598,"m":29,"set":{"c.W":"T · n","c.X":"T · √n","c.Y":"T/√n","c.Z":"T/n","a.t":"T/n"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10599,"m":-1,"set":{"s":"energy","f":"MC","qt":"tossup","n":19,"q":"Which of the following classes of tasks that forms part of the data mining process is designed to discover groups and structures in the data that are similar without using known structures in the data?","c":true,"c.W":"Clustering","c.X":"Classification","c.Y":"Regression","c.Z":"Summarization","a":true,"a.t":"Clustering","a.l":"W","pg":20},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":10600,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":19,"q":"Schistosomiasis is caused by parasitic trematodes whose life cycle depends on two hosts, one being humans. To what class of organisms does the other host belong?","a":true,"a.t":"Gastropoda","pg":20},"order":["s","f","qt","n","q","a","pg"]},
-{"i":70647,"m":30,"set":{"q":"What is the largest prime factor of 3^8 − 1?"}},
+{"i":10600,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":19,"q":"Schistosomiasis is caused by parasitic trematodes whose life cycle depends on two hosts, one being humans. To what class of organisms does the other host belong?","a":true,"a.t":"Gastropoda","pg":20},"order":["s","f","qt","n","q","a","pg"]}],
+[
+{"i":70647,"m":30,"set":{"q":"What is the largest prime factor of 3^8 − 1?"}}],
+[
 {"i":10602,"m":31,"set":{"q":"What is the remainder when 2^2023 is divided by 17?"}},
 {"i":10603,"m":32,"set":{"q":"What thermodynamic quantity represents the maximum work that can be performed in a system by non-expansion processes?"}},
 {"i":10604,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -458,11 +482,15 @@
 {"i":10621,"m":8,"set":{"q":"A rod measures a length of R from left to right and has a linear mass density function ρ(r) = 2r. How far from the left of the rod does the rod’s center of mass lie?","a.t":"2R/3"}},
 {"i":10622,"m":9},
 {"i":10623,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":7,"q":"When writing probabilities as an odds ratio, Bayes’ theorem states that, to update the odds of an event, the prior odds must be multiplied by what statistical parameter representing the relative chances of an observation happening in either prior possibility?","c":true,"c.W":"Log-odds ratio","c.X":"Significance threshold","c.Y":"Likelihood ratio","c.Z":"Likelihood function","a":true,"a.t":"Likelihood ratio","a.l":"Y","pg":8},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":10624,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":7,"q":"An implosion-type nuclear bomb uses what mechanism to reach critical mass?","c":true,"c.W":"Adding more fissile material to the core","c.X":"Increasing the nearby air pressure","c.Y":"Increasing the temperature of the fissile material","c.Z":"Compressing the fissile material using conventional explosives","a":true,"a.t":"Compressing the fissile material using conventional explosives","a.l":"Z","pg":8},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":70649,"m":10,"set":{"q":"The area and perimeter of a rectangle are the same. If the length of the diagonal is equal to 3√5, then what is the sum of the length and width of the rectangle?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":10624,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":7,"q":"An implosion-type nuclear bomb uses what mechanism to reach critical mass?","c":true,"c.W":"Adding more fissile material to the core","c.X":"Increasing the nearby air pressure","c.Y":"Increasing the temperature of the fissile material","c.Z":"Compressing the fissile material using conventional explosives","a":true,"a.t":"Compressing the fissile material using conventional explosives","a.l":"Z","pg":8},"order":["s","f","qt","n","q","a","c","pg"]}],
+[
+{"i":70649,"m":10,"set":{"q":"The area and perimeter of a rectangle are the same. If the length of the diagonal is equal to 3√5, then what is the sum of the length and width of the rectangle?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":10626,"m":11,"set":{"a.t":"331"}},
-{"i":10627,"m":12,"set":{"a.t":"3,2,1"}},
-{"i":70650,"m":13},
+{"i":10627,"m":12,"set":{"a.t":"3,2,1"}}],
+[
+{"i":70650,"m":13}],
+[
 {"i":10629,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10630,"m":15,"set":{"q":"A star, planet, and dust grain form an equilateral triangle with side lengths R at a particular moment. An observer is looking towards the dust grain in an effort to collect reflected starlight. What powers of R will the flux observed at the planet be observed as for direct-starlight and dust-reflected starlight, respectively?","a.ax":["-2, -4","-2 -4"]}},
 {"i":10631,"m":16,"set":{"a.t":"Nitric Oxide"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -478,13 +506,19 @@
 {"i":10641,"m":24,"set":{"a.ax":["drainage wind"]}},
 {"i":10642,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10643,"m":26,"set":{"q":"Erythromycin and tetracyclines function as antibiotics to inhibit bacteria by interfering with which of the following?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":10644,"m":27,"set":{"a.ax":["LGN","lateral geniculate body"]}},
-{"i":70651,"m":28,"set":{"q":"Two spaceships, moving at 0.5c and 0.25c with respect to a stationary observer, are traveling towards one another. An observer on the first ship sees that the spaceships are moving towards one another at what fraction of the speed of light?","a.ax":["2c/3","2/3 c"]}},
+{"i":10644,"m":27,"set":{"a.ax":["LGN","lateral geniculate body"]}}],
+[
+{"i":70651,"m":28,"set":{"q":"Two spaceships, moving at 0.5c and 0.25c with respect to a stationary observer, are traveling towards one another. An observer on the first ship sees that the spaceships are moving towards one another at what fraction of the speed of light?","a.ax":["2c/3","2/3 c"]}}],
+[
 {"i":10647,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":19,"q":"The Johnson & Johnson and AstraZeneca COVID-19 vaccines both use which technology to induce immunity to COVID-19?","c":true,"c.W":"Attenuated coronavirus","c.X":"Adenoviral vector","c.Y":"Inactivated coronavirus","c.Z":"Spike protein peptides","a":true,"a.t":"Adenoviral vector","a.l":"X","pg":20},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":10648,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":19,"q":"What distinguishes a feedforward neural network from a recurrent neural network?","c":true,"c.W":"Presence or absence of cycles","c.X":"Number of layers","c.Y":"Activation function used","c.Z":"Algorithm used in training","a":true,"a.t":"Presence or absence of cycles","a.l":"W","pg":20},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":70652,"m":30,"set":{"q":"What is the slope of the parabola with equation y = 3x^2 − 12x + 5 at the point (3, −4)?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":10650,"m":31,"set":{"a.ax":["<2,2,-5>","(2,2,-5)"]}},
-{"i":70653,"m":32,"set":{"q":"Order the following three compounds by increasing pKa: 1) C2H6; 2) C2H2; 3) CH3NH2.","pg":16}},
+{"i":10648,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":19,"q":"What distinguishes a feedforward neural network from a recurrent neural network?","c":true,"c.W":"Presence or absence of cycles","c.X":"Number of layers","c.Y":"Activation function used","c.Z":"Algorithm used in training","a":true,"a.t":"Presence or absence of cycles","a.l":"W","pg":20},"order":["s","f","qt","n","q","a","c","pg"]}],
+[
+{"i":70652,"m":30,"set":{"q":"What is the slope of the parabola with equation y = 3x^2 − 12x + 5 at the point (3, −4)?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
+{"i":10650,"m":31,"set":{"a.ax":["<2,2,-5>","(2,2,-5)"]}}],
+[
+{"i":70653,"m":32,"set":{"q":"Order the following three compounds by increasing pKa: 1) C2H6; 2) C2H2; 3) CH3NH2."}}],
+[
 {"i":10652,"m":33},
 {"i":10653,"m":34,"set":{"q":"Order the following three planets by increasing magnetic field strength: 1) Mercury; 2) Venus; 3) Earth.","a.t":"2,1,3"}},
 {"i":10654,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -503,8 +537,10 @@
 {"i":10666,"m":5},
 {"i":10667,"m":6,"set":{"q":"Jason is trying to find out how many guanine nucleotides are in a double-stranded genome of a virus. If the genome contains 40% adenine, what percentage of the genome is composed of guanine?"}},
 {"i":10668,"m":7},
-{"i":10669,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":70655,"m":9,"set":{"q":"On the x-axis, two stationary point charges of magnitude Q are placed at x = −1 and x = 1 with a free electron at the origin. Identify all of the following three arrangements that would create a stable equilibrium: 1) −Q at x = −1 and −Q at x = 1; 2) −Q at x = −1 and +Q at x = 1; 3) +Q at x = −1 and +Q at x = 1."}},
+{"i":10669,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70655,"m":9,"set":{"q":"On the x-axis, two stationary point charges of magnitude Q are placed at x = −1 and x = 1 with a free electron at the origin. Identify all of the following three arrangements that would create a stable equilibrium: 1) −Q at x = −1 and −Q at x = 1; 2) −Q at x = −1 and +Q at x = 1; 3) +Q at x = −1 and +Q at x = 1."}}],
+[
 {"i":10671,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":7,"q":"DDT in the environment has become a problem for organisms at the apex of the food chain. This is due to what process that concentrates toxins in higher-level predators?","a":true,"a.t":"Biomagnification","a.ac":["biological magnification"],"a.rj":["Bioaccumulation"],"pg":8},"order":["s","f","qt","n","q","a","pg"]},
 {"i":10672,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":7,"q":"Which of the following best explains why the overuse of antibiotics can make bacteria more dangerous?","c":true,"c.W":"Antibiotics force bacteria to evolve antibiotic resistance","c.X":"People who overuse antibiotics build tolerance to them","c.Y":"Antibiotics disrupt the human microbiome, increasing vulnerability to pathogens","c.Z":"Antibiotics create a false sense of security, causing doctors to ignore complications","a":true,"a.t":"Antibiotics force bacteria to evolve antibiotic resistance","a.l":"W","pg":8},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":10673,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -641,8 +677,10 @@
 {"i":10802,"m":39,"set":{"a.ax":["5 m/s","5 meters per second"]}}],
 [
 {"i":10803,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":1,"q":"A nuclear winter could be caused by the ejection of light-absorbing particles into what layer of the atmosphere, where they would have a longer lifetime than those near the surface?","a":true,"a.t":"Stratosphere","pg":2},"order":["s","f","qt","n","q","a","pg"]},
-{"i":10804,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":1,"q":"What term describes the hypothetical point at which technological growth becomes uncontrollable and irreversibly alters human civilization?","a":true,"a.t":"Technological singularity","a.ac":["Singularity"],"pg":2},"order":["s","f","qt","n","q","a","pg"]},
-{"i":70662,"m":0,"set":{"q":"The graph of the function y = 2x^2 + y^2 + 4x − 5y − 5 is an example of what conic section?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":10804,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":1,"q":"What term describes the hypothetical point at which technological growth becomes uncontrollable and irreversibly alters human civilization?","a":true,"a.t":"Technological singularity","a.ac":["Singularity"],"pg":2},"order":["s","f","qt","n","q","a","pg"]}],
+[
+{"i":70662,"m":0,"set":{"q":"The graph of the function y = 2x^2 + y^2 + 4x − 5y − 5 is an example of what conic section?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":10806,"m":1,"set":{"q":"Find all real solutions to the equation: 2√x + 3∜x − 2 = 0"}}],
 [
 {"i":70664,"m":202,"set":{"q":"The standard reduction potential of Fe^(3+) to iron metal is -0.04, while the standard reduction potential of Ni^(2+) to nickel metal is -0.23. For a standard galvanic cell with solutions of Fe^(3+) and Ni^(2+) in different compartments, what is the cell potential?"}}],
@@ -670,8 +708,10 @@
 {"i":10828,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":13,"q":"As the global effects of climate change continue to develop, the local climate of Western Europe is predicted to cool due to the disruption of what Atlantic ocean current?","a":true,"a.t":"Gulf stream","a.ac":["AMOC","Atlantic meridional overturning circulation"],"pg":14},"order":["s","f","qt","n","q","a","pg"]},
 {"i":10829,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10830,"m":21},
-{"i":10831,"m":22,"set":{"c.W":"2 NO2 → N2O4","c.X":"P4O10 + 6 H2O → 4 H3PO4","c.Y":"HCl + NaHCO3 → NaCl + H2O + CO2","c.Z":"2 H2O2 → 2 H2O + O2","a.t":"2 H2O2 → 2 H2O + O2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":70666,"m":23,"set":{"q":"A basic buffer is prepared using 10^(−3) moles of an acid with a pKa of 3 and 10^(−3) moles of the acid’s conjugate base. What is the pH of the buffer?"}},
+{"i":10831,"m":22,"set":{"c.W":"2 NO2 → N2O4","c.X":"P4O10 + 6 H2O → 4 H3PO4","c.Y":"HCl + NaHCO3 → NaCl + H2O + CO2","c.Z":"2 H2O2 → 2 H2O + O2","a.t":"2 H2O2 → 2 H2O + O2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70666,"m":23,"set":{"q":"A basic buffer is prepared using 10^(−3) moles of an acid with a pKa of 3 and 10^(−3) moles of the acid’s conjugate base. What is the pH of the buffer?"}}],
+[
 {"i":10833,"m":24},
 {"i":10834,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10835,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -728,8 +768,10 @@
 {"i":10885,"m":28,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10886,"m":29},
 {"i":10887,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":19,"q":"The mRNA-based vaccines used to combat COVID-19 encode which of the following parts of the virus?","c":true,"c.W":"Spike protein","c.X":"Capsid","c.Y":"Viral envelope","c.Z":"Viral genome","a":true,"a.t":"Spike protein","a.l":"W","pg":20},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":10888,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":19,"q":"Dolly the sheep was the first mammal to be cloned from what type of cell?","c":true,"c.W":"Gamete","c.X":"Germ cell","c.Y":"Stem cell","c.Z":"Somatic cell","a":true,"a.t":"Somatic cell","a.l":"Z","pg":20},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":70668,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":10888,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":19,"q":"Dolly the sheep was the first mammal to be cloned from what type of cell?","c":true,"c.W":"Gamete","c.X":"Germ cell","c.Y":"Stem cell","c.Z":"Somatic cell","a":true,"a.t":"Somatic cell","a.l":"Z","pg":20},"order":["s","f","qt","n","q","a","c","pg"]}],
+[
+{"i":70668,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":10890,"m":31,"set":{"q":"Kevin flips three fair coins. If he truthfully tells a stranger that at least two coins flipped heads, what is the probability that the unknown third coin also flipped heads?"}},
 {"i":10891,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10892,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

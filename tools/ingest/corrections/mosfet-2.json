@@ -513,18 +513,18 @@
 [
 {"i":71101,"m":4,"set":{"a.ax":["second","second order","2nd order"]}}],
 [
-{"i":71102,"m":26,"set":{"q":"Certain equations such as a^2 + b^2 = c^2 have infinitely many real solutions, but only integer solutions are of interest. What is the adjective which describes these equations?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":71102,"m":26,"set":{"q":"Certain equations such as a^2 + b^2 = c^2 have infinitely many real solutions, but only integer solutions are of interest. What is the adjective which describes these equations?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":71103,"m":38,"set":{"q":"Find the product of the roots of the polynomial 2x^2 + 5x + 8."}}],
 [
 {"i":71104,"m":27}],
 [
-{"i":71105,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":71105,"m":14,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":71106,"m":38}],
 [
-{"i":71107,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":71108,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":71107,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":71108,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":71109,"m":33,"set":{"q":"A force with equation F of t = 3t^2 - 4t + 1 acts on a particle from t = 0 to t = 5, where F is in newtons. If the particle has a mass of 10 kilograms, what is the final speed of the particle, in meters per second?"}}],
 [
 {"i":85484,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":null,"q":"Identify all of the following four quantities plotted along the axes of the Hertzsprung-Russell diagram: 1) Temperature; 2) Luminosity; 3) Mass; 4) Size.","a":true,"a.t":"1, 2"},"order":["s","f","qt","n","q","a"]}]

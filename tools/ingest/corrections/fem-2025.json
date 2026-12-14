@@ -78,8 +78,10 @@
 {"i":8584,"m":15,"set":{"q":"Select ALL of the following 3 statements that are TRUE about oogenesis: 1) The secondary oocyte is arrested at prophase II prior to fertilization 2) The first and second polar bodies have distinct ploidies 3) Each primary oocyte produces only one ovum"}},
 {"i":8585,"m":16,"set":{"q":"Dr. Mopuri is experimenting in his kitchen lab and is making a tropical potassium smoothie. He mixes potassium chromate in water which forms chromate and potassium ions. He accidentally spills extra potassium nitrate, adding even more potassium ions into the mixture. Which of the following statements is true with respect to the reaction quotient, Q compared to equilibrium constant, K for the dissolution of potassium chromate?","c.W":"Q is greater than K","c.X":"Q is less than K","c.Y":"Q is exactly equal to K","c.Z":"Q is approximately equal to K","a.t":"Q is greater than K"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8586,"m":17,"set":{"q":"Which of the following best explains why the electrophilic aromatic substitution of nitrobenzene with Br2 is slower than benzene itself?","a.t":"The nitro group strongly deactivates the benzene ring via M and I effects"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":53576,"m":18,"set":{"q":"Roshan throws an object of mass 2 kg in a constant gravitational field downwards of magnitude 10 N/kg. There is a constant wind force to the left of magnitude 20 N. At what acute angle, measured with respect to the horizontal and in degrees, must he throw the ball to maximize the distance between its landing point and its initial position?","a.t":"67.5°"}},
-{"i":71092,"m":19,"set":{"q":"A charged capacitor of capacitance 2F is connected in series with a 3Ω resistor. If the capacitor is then discharged, to the nearest tenth of a second how long does it take for the charge on the capacitor to drop to 50% of its initial value?"}},
+{"i":53576,"m":18,"set":{"q":"Roshan throws an object of mass 2 kg in a constant gravitational field downwards of magnitude 10 N/kg. There is a constant wind force to the left of magnitude 20 N. At what acute angle, measured with respect to the horizontal and in degrees, must he throw the ball to maximize the distance between its landing point and its initial position?","a.t":"67.5°"}}],
+[
+{"i":71092,"m":19,"set":{"q":"A charged capacitor of capacitance 2F is connected in series with a 3Ω resistor. If the capacitor is then discharged, to the nearest tenth of a second how long does it take for the charge on the capacitor to drop to 50% of its initial value?"}}],
+[
 {"i":8588,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":13,"q":"Which of the following best describes the composition and location of C-type asteroids?","c":true,"c.W":"Volatile-poor and in the inner edge of the asteroid belt","c.X":"Volatile-poor and in the outer edge of the asteroid belt","c.Y":"Volatile-rich and in the inner edge of the asteroid belt","c.Z":"Volatile-rich and in the outer edge of the asteroid belt","a":true,"a.t":"Volatile-rich and in the outer edge of the asteroid belt","a.l":"Z","pg":10},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8589,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":13,"q":"In the intermediate stages of the formation of Antarctic Bottom Water, Dense Shelf Water forms and sits on the continental shelf directly after brine rejection. Which of the following best describes how this Dense Shelf Water becomes Antarctic Bottom Water?","c":true,"c.W":"Dense Shelf Water flows downwards as a gravity-driven plume, entraining ambient water during descent","c.X":"Dense Shelf Water is transported offshore by Ekman Transport, sinking after it reaches netural buoyancy","c.Y":"Dense Shelf Water gradually warms on the shelf, increasing in buoyancy until it mixes uniformly into the deep ocean","c.Z":"A wedge of Dense Shelf Water is subducted below Circumpolar Deep Water, becoming modified from surface cooling","a":true,"a.t":"Dense Shelf Water flows downwards as a gravity-driven plume, entraining ambient water during descent","a.l":"W","pg":11},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":53577,"m":20,"set":{"a.ax":["(2,3,6)/7"]}},
@@ -109,8 +111,10 @@
 {"i":8612,"m":39,"set":{"q":"Researchers at Lawrence Berkeley National Labs are studying nucleic acid stricture. Select ALL of the following three amino acids that would disrupt the structure of alpha helices: 1) Tryptophan 2) Proline 3) Phenylalanine"}}],
 [
 {"i":8613,"m":0,"set":{"q":"Which of the following best explains why the enol forms of 1, 3-dicarbonyl compounds are highly stable?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":8614,"m":1,"set":{"q":"Dr. Sawicka is studying sodium benzoate, a food preservative present in many canned and packaged goods. Given that the pKa of benzoic acid is 4.2, what is the pH of a 1 M solution of sodium benzoate to one decimal place?"}},
-{"i":71094,"m":2,"set":{"q":"Advaith is standing on a hill with an incline of 40° to the horizontal and throws a ball. At what angle, measured with respect to the incline of the hill and in degrees, should he throw a ball to maximize the distance from him that it lands?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":8614,"m":1,"set":{"q":"Dr. Sawicka is studying sodium benzoate, a food preservative present in many canned and packaged goods. Given that the pKa of benzoic acid is 4.2, what is the pH of a 1 M solution of sodium benzoate to one decimal place?"}}],
+[
+{"i":71094,"m":2,"set":{"q":"Advaith is standing on a hill with an incline of 40° to the horizontal and throws a ball. At what angle, measured with respect to the incline of the hill and in degrees, should he throw a ball to maximize the distance from him that it lands?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":8616,"m":3,"set":{"q":"A spring is connected to the ceiling of a large box of mass 6 kg and a 3 kg mass hangs from it. The period of oscillation is T. In terms of T, which of the following is the period of oscillation if this system were put in free fall?","c.W":"T","c.X":"2T/3","c.Y":"T√6/3","c.Z":"T√2/2","a.t":"T√6/3"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8617,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":3,"q":"Which of the following statements is most accurate about the relationship between solar activity and locations of sunspots on the Sun?","c":true,"c.W":"Solar activity is a maximum when sunspots are concentrated at low latitudes","c.X":"Solar activity is a maximum when sunspots are concentrated at high latitudes","c.Y":"Solar activity is a minimum when sunspots are concentrated at low latitudes","c.Z":"Solar activity is a minimum when sunspots are concentrated at high latitudes","a":true,"a.t":"Solar activity is a minimum when sunspots are concentrated at low latitudes","a.l":"Y","pg":4},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8618,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":3,"q":"Identify all of the following three properties of glacial ice that increase with increasing age: 1) Hardness 2) Grain size 3) Albedo","a":true,"a.t":"1, 2","pg":4},"order":["s","f","qt","n","q","a","pg"]}],
@@ -208,8 +212,10 @@
 {"i":8701,"m":30},
 {"i":8702,"m":31},
 {"i":8703,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":8704,"m":33,"set":{"q":"Roshan shines a beam of light through a linear polarizer and notices that the outgoing light has an intensity of I. He then rotates the polarizer and observes that the intensity of outgoing light remains constant. Which of the following could the incoming light be? 1) Linearly polarized light 2) Circularly polarized light 3) Unpolarized light","a.t":"2, 3","a.ax":["circular and unpolarized"]}},
-{"i":71097,"m":34,"set":{"a.ax":["3"]}},
+{"i":8704,"m":33,"set":{"q":"Roshan shines a beam of light through a linear polarizer and notices that the outgoing light has an intensity of I. He then rotates the polarizer and observes that the intensity of outgoing light remains constant. Which of the following could the incoming light be? 1) Linearly polarized light 2) Circularly polarized light 3) Unpolarized light","a.t":"2, 3","a.ax":["circular and unpolarized"]}}],
+[
+{"i":71097,"m":34,"set":{"a.ax":["3"]}}],
+[
 {"i":8706,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":23,"q":"In stars, the first dredge-up, where fusion products are surfaced through convection, occurs between which two stellar stages?","c":true,"c.W":"Main sequence and red giant branch","c.X":"Red giant branch and horizontal branch","c.Y":"Horizontal branch and asymptotic giant branch","c.Z":"Asymptotic giant branch and white dwarf","a":true,"a.t":"Main sequence and red giant branch","a.l":"W","pg":19},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8707,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":23,"q":"Abhiraam is building a planet in his solar system simulation and needs help understanding factors designing an atmosphere. Identify all of the following three changes that would increase the rate of atmospheric escape on his planet: 1) Replacing all the protium in the atmosphere with deuterium 2) Increasing the semi-major axis of the planet’s orbit 3) Increasing the size of the planet","a":true,"a.t":"None","pg":20},"order":["s","f","qt","n","q","a","pg"]},
 {"i":8708,"m":35},
@@ -275,8 +281,10 @@
 {"i":8761,"m":3,"set":{"q":"A Wheatstone bridge is composed of two resistors on each side of an ammeter. The two resistors on one side have resistances of 4 ohms and 6 ohms. One resistor on the other side has a resistance of 24 ohms. What is the positive difference between the possible values of the resistance of the last resistor such that no current flows through the ammeter?","a.t":"20"}},
 {"i":8762,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":3,"q":"Lithification of which of the following dune types would result in cross-bedding that is the poorest paleowind indicator?","c":true,"c.W":"Barchan","c.X":"Transverse","c.Y":"Longitudinal","c.Z":"Parabolic","a":true,"a.t":"Longitudinal","a.l":"Y","pg":3},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8763,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":3,"q":"Identify all of the following four minerals that commonly exhibit hackly fracture: 1) Copper 2) Hematite 3) Pyrite 4) Sphalerite","a":true,"a.t":"1 only","pg":4},"order":["s","f","qt","n","q","a","pg"]},
-{"i":8764,"m":4,"set":{"a.t":"1, 2, 4"}},
-{"i":71099,"m":5,"set":{"q":"Compute the value of 1^1 + 2^2 + … + 8^8 + 9^9 + 10^10 modulo 8.","a.t":"5"}},
+{"i":8764,"m":4,"set":{"a.t":"1, 2, 4"}}],
+[
+{"i":71099,"m":5,"set":{"q":"Compute the value of 1^1 + 2^2 + … + 8^8 + 9^9 + 10^10 modulo 8.","a.t":"5"}}],
+[
 {"i":8766,"m":6,"set":{"a.t":"2, 1, 3"}},
 {"i":8767,"m":7,"set":{"q":"Advaith is conducting a genome-wide analysis of a population of yaks with 320 breeding males and 80 breeding females with a generation time of 1 year. If a neutral mutation occurs in an individual, how many years will pass, on average, before the mutation is fixed in the population?"}},
 {"i":8768,"m":8,"set":{"a.t":"1, 3, 2"}},
@@ -515,8 +523,10 @@
 {"i":8985,"m":3,"set":{"a.t":"9.8 N"}},
 {"i":8986,"m":4},
 {"i":8987,"m":5},
-{"i":53536,"m":6,"set":{"q":"What is the distance from the focus to the vertex of the parabola with equation y = 3x^2 + 4x + 9?","a.t":"1/12"}},
-{"i":71100,"m":7,"set":{"q":"How many 6-digit numbers are greater than 700,000 and have their digits in strictly descending order?","a.t":"203"}},
+{"i":53536,"m":6,"set":{"q":"What is the distance from the focus to the vertex of the parabola with equation y = 3x^2 + 4x + 9?","a.t":"1/12"}}],
+[
+{"i":71100,"m":7,"set":{"q":"How many 6-digit numbers are greater than 700,000 and have their digits in strictly descending order?","a.t":"203"}}],
+[
 {"i":8990,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":5,"q":"Identify all of the following three types of plate boundaries at which shallow-focus earthquakes frequently occur: 1) Transform; 2) Divergent; 3) Convergent","a":true,"a.t":"1, 2, 3","pg":4},"order":["s","f","qt","n","q","a","pg"]},
 {"i":8991,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":5,"q":"Which of the following minerals has the most similar internal crystal structure to hematite, which has chemical formula Fe2O3?","c":true,"c.W":"Pyrite","c.X":"Corundum","c.Y":"Magnetite","c.Z":"Quartz","a":true,"a.t":"Corundum","a.l":"X","pg":5},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8992,"m":8,"set":{"q":"A hexaploid wheat cultivar hybridizes with a diploid species to form a new tetraploid species of wheat. This is an example of what general process in which multiple genomes contribute to the formation of a new species?","a.ax":["allopolyploidization"]},"sub":{"a":["t","ax","rj"]}},
