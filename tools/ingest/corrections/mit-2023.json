@@ -594,15 +594,13 @@
 [
 {"i":70454,"m":314,"set":{"q":"What value does the fraction with numerator x^3 − 27 and denominator x − 3 approach as x approaches 3?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":70460,"m":14,"set":{"s":"chem","q":"Researchers at the Pentelute lab are investigating arylation of peptides through reaction of hexafluorobenzene with which of the following amino acids?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70460,"m":14,"set":{"s":"chem","q":"Researchers at the Pentelute lab are investigating arylation of peptides through reaction of hexafluorobenzene with which of the following amino acids?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70464,"m":40}],
 [
 {"i":70468,"m":26,"set":{"q":"An object’s position as a function of time is given by x(t) = −t^2 + 6t + 3. At what time is the object stationary?","a.ax":["3 s","3 seconds"]}}],
 [
-{"i":70469,"m":0,"set":{"q":"The roots of the function f(x) are −2, 3, and 4. What are the real roots of the function f(x^2)?","a.t":"−2, −√3, √3, 2","a.ax":["+-2, +-sqrt(3)"]}}],
-[
-{"i":70470,"m":2,"set":{"q":"Huckel’s rule is used to predict whether a molecule observes what property, which is the stabilization observed from a fully conjugated, closed-shell pi system?"}}],
-[
+{"i":70469,"m":0,"set":{"q":"The roots of the function f(x) are −2, 3, and 4. What are the real roots of the function f(x^2)?","a.t":"−2, −√3, √3, 2","a.ax":["+-2, +-sqrt(3)"]}},
+{"i":70470,"m":2,"set":{"q":"Huckel’s rule is used to predict whether a molecule observes what property, which is the stabilization observed from a fully conjugated, closed-shell pi system?"}},
 {"i":70471,"m":11},
 {"i":70472,"m":22,"set":{"s":"chem","q":"Researchers in the Suess lab at MIT are studying iron-sulfur clusters. Sulfur tends to cluster, and hence its most stable allotrope at STP has how many sulfur atoms?"}}],
 [
@@ -615,13 +613,12 @@
 {"i":70484,"m":57,"set":{"q":"The vector (a, a^2, 2) is orthogonal to the vector (a, a^2, −3). What is the largest possible real value of a?","a.t":"√2"}},
 {"i":70486,"m":64,"set":{"q":"For what value of a are the vectors aî + 2ĵ − 9k̂ and 3î − 4k̂ orthogonal?"}}],
 [
-{"i":70489,"m":12,"set":{"s":"phys","q":"Researchers in the Willard group are working on finetuning the properties of organic electronic devices, where these properties are often highly-dependent on what quasiparticle, which is the bound state of an electron and electron hole?"}}],
-[
+{"i":70489,"m":12,"set":{"s":"phys","q":"Researchers in the Willard group are working on finetuning the properties of organic electronic devices, where these properties are often highly-dependent on what quasiparticle, which is the bound state of an electron and electron hole?"}},
 {"i":70495,"m":44,"set":{"q":"Euler’s totient function counts the number of positive integers up to a given integer N that are relatively prime to N . Which of the following is the largest value that the Euler’s totient function attains over the first one hundred positive integers?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":70496,"m":92,"set":{"q":"What is the coefficient of x^2 y^2 in the expansion of (x + 3y)^4?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":70499,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70499,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":70501,"m":137,"set":{"q":"What are the coordinates of the point on the line y = 2x − 3 that is closest to the origin?","a.t":"(6/5, −3/5)"}}]
 ]

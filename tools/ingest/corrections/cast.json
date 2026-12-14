@@ -353,19 +353,20 @@
 {"i":5374,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":22,"q":"One of the final steps in the synthesis of cubane involves the Favorskii rearrangement of a bromoketone intermediate to form cubane carboxylic acid. What is the chemical formula of the bromoketone intermediate?","a":true,"a.t":"C9H7OBr","a.ac":["c9h7bro"],"pg":11},"order":["s","f","qt","n","q","a","pg"]},
 {"i":5375,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70669,"m":15,"set":{"q":"A reaction is spontaneous at low temperatures and nonspontaneous at high temperatures. Which of the following must be the signs of delta H and delta S, respectively?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70669,"m":15,"set":{"q":"A reaction is spontaneous at low temperatures and nonspontaneous at high temperatures. Which of the following must be the signs of delta H and delta S, respectively?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70670,"m":19,"set":{"f":"SA"}},
-{"i":70671,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70671,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
 {"i":73650,"m":28,"set":{"n":1,"q":"By name or number, identify all of the following 3 quantities of an inertial frame of reference which are necessarily zero: 1) Acceleration 2) Velocity 3) Total Energy","a.t":"1 only"}}],
 [
-{"i":70675,"m":37,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70675,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":73651,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":1,"q":"Order the following three kinds of plant ground tissue cells from GREATEST to LEAST cell wall thickness: 1) COLLENCHYMA 2) PARENCHYMA 3) SCLERENCHYMA","a":true,"a.t":"3, 1, 2"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":70676,"m":22,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70676,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70677,"m":27},
 {"i":70678,"m":32,"set":{"a.ax":["eastern blot"]}},
-{"i":70679,"m":36,"set":{"q":"A car's position is defined by x(t) = t^3 - 3t^2 + 8t - 9. How fast is the car accelerating at time t = 3?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70679,"m":36,"set":{"q":"A car's position is defined by x(t) = t^3 - 3t^2 + 8t - 9. How fast is the car accelerating at time t = 3?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":70680,"m":1}],
 [
@@ -388,9 +389,9 @@
 [
 {"i":70691,"m":7},
 {"i":70692,"m":9,"set":{"q":"The product of the factors of 12^4 can be written as 12^n, where n is a positive integer. What is the value of n?"}},
-{"i":70693,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70694,"m":17,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70695,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70693,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70694,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70695,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70696,"m":21,"set":{"q":"There are 30 different complex numbers z such that z^30 = 1. For how many of these is z^5 a real number?"}},
 {"i":70697,"m":32,"set":{"q":"What is the geometric mean of the roots of x^3 - 11x^2 + 34x - 27?"}},
 {"i":70698,"m":33,"set":{"q":"Let r1, r2, r3 be roots of the polynomial x^3 + 5x^2 - 4x + 9. What is the value of 1/r1 + 1/r2 + 1/r3?"}},
@@ -399,13 +400,15 @@
 {"i":70700,"m":5,"set":{"a.t":"1/5"}},
 {"i":70702,"m":29,"set":{"q":"The rotational inertia about the z-axis of a uniform rod of mass M and length L set along the x-axis, with one end on the origin, is ⅓*ML^2. What is the moment of inertia of a rod of mass 3 kg and length 4 meters about an axis parallel to the z-axis passing through the middle of the rod?","a.ax":["4 kg m^2"]}},
 {"i":70703,"m":31},
-{"i":70704,"m":45,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70704,"m":45,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":70706,"m":280,"set":{"q":"Given a_0 = 69 and a_n satisfies the recurrence a_(n+1) = √(−9 + 6a_n), what is the limit as n approaches infinity of a_n?"}},
 {"i":70707,"m":294,"set":{"q":"A gas cloud emits light at a frequency of 1.07 × 10^10 Hz. If the light is observed to have a frequency of 1.00 × 10^10 Hz from earth, how far away is the gas cloud, in megaparsecs to 1 significant figure?","a.ax":["3e2"]}}],
 [
-{"i":70708,"m":34,"set":{"a.ax":["chromosome 15"]}},
-{"i":70709,"m":40,"set":{"q":"What is the sum from i = 0 to 11 of (-1)^i* (11 choose i)"}},
+{"i":70708,"m":34,"set":{"a.ax":["chromosome 15"]}}],
+[
+{"i":70709,"m":40,"set":{"q":"What is the sum from i = 0 to 11 of (-1)^i* (11 choose i)"}}],
+[
 {"i":70710,"m":42,"set":{"a.ax":["128 times L"]}},
 {"i":70711,"m":43},
 {"i":70712,"m":44,"set":{"q":"What enzyme catalyses the 9th step of glycolysis, where 2-phosphoglycerate is dehydrated to form phosphoenolpyruvate?","a.ax":["phosphopyruvate hydratase"]}}],
@@ -418,7 +421,7 @@
 {"i":70718,"m":207,"set":{"q":"Para-aminoazobenzene has a π-π* transition of 4.8 electronvolts and a n-π* transition of 2.7 electronvolts. What color is it?"}}],
 [
 {"i":70719,"m":27,"set":{"q":"Evaluate the curl of the vector field F = x^2 î + (2y − 3y^2) ĵ + z k̂","a.ac":["ZERO","ZERO VECTOR","NULL","NULL VECTOR","0i+0j+0k"]}},
-{"i":70720,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":23,"q":"Answer the following two questions regarding this histology: 1. Identify what organ this is 2. What is the disease depicted?","a":true,"a.t":"PANCREAS, CHRONIC PANCREATITIS","im":[{"f":"cast/70720.webp","w":806,"h":807}]},"order":["s","f","qt","n","q","a","im"]}],
+{"i":70720,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":23,"q":"Answer the following two questions regarding this histology: 1. Identify what organ this is 2. What is the disease depicted?","a":true,"a.t":"PANCREAS, CHRONIC PANCREATITIS","pg":12,"im":[{"f":"cast/70720.webp","w":806,"h":807}]},"order":["s","f","qt","n","q","a","im","pg"]}],
 [
 {"i":73656,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":1,"q":"Identify all of the following three animal excrete which has nitrogenous waste in the form of ammonia: 1) Yellow Bitterns 2) Platyhelminthes 3) Toads","a":true,"a.t":"2 only"},"order":["s","f","qt","n","q","a"]}],
 [

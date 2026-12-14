@@ -895,15 +895,14 @@
 [
 {"i":69031,"m":349,"set":{"q":"Vector a has magnitude 20 and vector b has magnitude 25. If the magnitude of a · b is 400, what is the magnitude of a × b?"}}],
 [
-{"i":69033,"m":10,"set":{"q":"Which of the following reagents should be added to cyclohexene to produce an optically active diol as the major product?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":69033,"m":10,"set":{"q":"Which of the following reagents should be added to cyclohexene to produce an optically active diol as the major product?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69034,"m":11,"set":{"q":"The cone z = √(x^2 + y^2) is intersected by the plane z = 2x − 1. Which of the following best describes the curve of intersection?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":69035,"m":361,"set":{"q":"If x is a positive real number such that x + 1/x = 5, evaluate (x − 1/x)^2."}}],
 [
 {"i":69037,"m":41,"set":{"q":"When evaluated at x = 0, what is the derivative with respect to x of e^(x)(sin x + cos x)?"}}],
 [
-{"i":69039,"m":30,"set":{"s":"chem","q":"Researchers in the Freedman Group at MIT are using diamondanvil cells to create exotic phases of chemical compounds. These exotic phases lie on the extremes of which of the following directions on a standard pressure-temperature phase diagram?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":69039,"m":30,"set":{"s":"chem","q":"Researchers in the Freedman Group at MIT are using diamondanvil cells to create exotic phases of chemical compounds. These exotic phases lie on the extremes of which of the following directions on a standard pressure-temperature phase diagram?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":69040,"m":534,"set":{"q":"What is the smallest positive integer n such that 2^n · n is a multiple of 32?"}}],
 [
@@ -911,16 +910,15 @@
 [
 {"i":69043,"m":25,"set":{"a.t":"2√33","a.ax":["sqrt(132)"]}}],
 [
-{"i":69048,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":69051,"m":29,"set":{"q":"The polynomial x^4 − 2x^2 = a, where a is a real number, has n distinct real roots. What is the sum of all possible values of n?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69052,"m":30,"set":{"q":"Which of the following characteristics of a main-sequence star is negatively correlated with its surface temperature?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69048,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69051,"m":29,"set":{"q":"The polynomial x^4 − 2x^2 = a, where a is a real number, has n distinct real roots. What is the sum of all possible values of n?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69052,"m":30,"set":{"q":"Which of the following characteristics of a main-sequence star is negatively correlated with its surface temperature?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69054,"m":36},
 {"i":69055,"m":39,"set":{"q":"Identify all of the following three substituents on a carbocation that would destabilize the adjacent positive formal charge: 1) Phenyl; 2) Chloro; 3) Hydroxyl."}}],
 [
 {"i":69059,"m":13,"set":{"a.ax":["statements 1 and 3"]}},
-{"i":69060,"m":24},
+{"i":69060,"m":24}],
+[
 {"i":69063,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":69066,"m":7,"set":{"q":"Let f(x) = a^x + b^x, where a and b are positive integers. Given that f(1) = 9 and f(3) = 351, find the value of f(2)."}},
@@ -928,7 +926,8 @@
 {"i":69068,"m":15,"set":{"q":"Suppose a twice-differentiable function f satisfies f(0) = 0, f(1) = 10, and f″(x) ≥ 0 for all x ∈ [0, 1]. Identify all of the following three options that are possible values for f(0.5): 1) 2.5; 2) 5; 3) 7.5"}},
 {"i":69071,"m":44,"set":{"a.ax":["75 yards"]}}],
 [
-{"i":69073,"m":15,"set":{"q":"What is the largest prime factor of 2^8 + 8^2?"}},
+{"i":69073,"m":15,"set":{"q":"What is the largest prime factor of 2^8 + 8^2?"}}],
+[
 {"i":69074,"m":29}],
 [
 {"i":69077,"m":19,"set":{"q":"For a function f and all reals x, f(2x) = 2x^2 + 4x. What is f(1/2)?","a.ax":["1 1/8"]}}],
@@ -938,18 +937,19 @@
 {"i":69086,"m":254,"set":{"q":"What is the remainder when the polynomial 2x^4 − 3x^3 + 5x − 9 is divided by the monomial x − 2?"}},
 {"i":69088,"m":288,"set":{"q":"Mario travels along the x-axis. His momentum p(t) can be modeled as a function of time, where p(t) = −2t^3 + 9t^2 − 12t + 1. At what time t is the net force experienced by Mario most positive?"}}],
 [
-{"i":69090,"m":23,"set":{"q":"A large n-by-n-by-n cube is painted maroon on all faces and cut into n^3 unit cubes. If a unit cube is selected uniformly at random, what is the expected number of maroon faces on the unit cube?","c.W":"1/(6n^2)","c.X":"6/n^2","c.Y":"1/(6n)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69090,"m":23,"set":{"q":"A large n-by-n-by-n cube is painted maroon on all faces and cut into n^3 unit cubes. If a unit cube is selected uniformly at random, what is the expected number of maroon faces on the unit cube?","c.W":"1/(6n^2)","c.X":"6/n^2","c.Y":"1/(6n)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69091,"m":29},
-{"i":69092,"m":30,"set":{"q":"The equations y = e^(x) − 1 and y = x are graphed on the x-y plane. Which of the following is the number of intersection points between these two graphs?","a.t":"1","a.l":"X"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69092,"m":30,"set":{"q":"The equations y = e^(x) − 1 and y = x are graphed on the x-y plane. Which of the following is the number of intersection points between these two graphs?","a.t":"1","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69094,"m":48,"set":{"q":"A particle in one dimension moves in the potential U(x) = x^3 − 3x. How many equilibrium points does this system have?"}}],
 [
-{"i":69096,"m":9},
-{"i":69099,"m":22,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69096,"m":9}],
+[
+{"i":69099,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69101,"m":31,"set":{"q":"What is the minimum positive value of a such that the graph x + y = a does NOT pass through the region x^2 + y^2 < 2025?","a.t":"45√2","a.ax":["sqrt(4050)"]}}],
 [
 {"i":69103,"m":6}],
 [
-{"i":69119,"m":45,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":69119,"m":45,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":69123,"m":20},
 {"i":69124,"m":21}],

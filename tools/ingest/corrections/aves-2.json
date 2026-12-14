@@ -196,10 +196,8 @@
 {"i":36303,"m":29},
 {"i":36304,"m":30},
 {"i":36305,"m":31,"set":{"a.ax":["condensin 2"]}},
-{"i":36306,"m":32,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":36307,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":17,"q":"Evaluate the infinite sum 1/1 + 1/9 + 1/25 + ... which is the infinite sum of the reciprocal of the square of the odd integers, beginning at 1.","a":true,"a.t":"π^2/8","a.ac":["1/8 pi^2"]},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":36306,"m":32,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":36307,"m":33,"set":{"q":"Evaluate the infinite sum 1/1 + 1/9 + 1/25 + ... which is the infinite sum of the reciprocal of the square of the odd integers, beginning at 1.","a.t":"π^2/8","a.ac":["1/8 pi^2"]}},
 {"i":36308,"m":34,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":36309,"m":35},
 {"i":36310,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -220,16 +218,12 @@
 {"i":36324,"m":10},
 {"i":36325,"m":11},
 {"i":36326,"m":12},
-{"i":36327,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":36328,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":8,"q":"To produce a tertiary alcohol, phenyl magnesium chloride is reacted with acetone. Order the following three solvents by increasing yield of the desired product if used for this reaction: 1) Methanol 2) Tetrahydrofuran 3) Toluene","a":true,"a.t":"1, 3, 2"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":36327,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":36328,"m":14},
 {"i":36329,"m":15,"set":{"q":"Identify all of the following three reactions for which their gaseous byproduct is IR inactive: 1) Sandmeyer reaction 2) Olefin metathesis with terminal alkenes 3) Malonic ester synthesis"}},
 {"i":36330,"m":16},
-{"i":36331,"m":17,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":36332,"m":-1,"set":{"s":"phys","f":"MC","qt":"tossup","n":10,"q":"A particle of charge 3 × 10^-9 C and mass 6 × 10^-12 kilograms is being studied in a mass spectrometer. It first travels straight rightward with velocity 2 × 10^6 meters per second in a region with a magnetic field of strength 4 teslas directed out of the page and an electric field. It then exits the electric field and travels a semicircle of radius R. In meters, what is R, and in what direction must the electric field be directed, respectively?","c":true,"c.W":"1000, Up","c.X":"1000, Down","c.Y":"10000, Up","c.Z":"10000, Down","a":true,"a.t":"1000, Up","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":36331,"m":17,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":36332,"m":18,"set":{"q":"A particle of charge 3 × 10^-9 C and mass 6 × 10^-12 kilograms is being studied in a mass spectrometer. It first travels straight rightward with velocity 2 × 10^6 meters per second in a region with a magnetic field of strength 4 teslas directed out of the page and an electric field. It then exits the electric field and travels a semicircle of radius R. In meters, what is R, and in what direction must the electric field be directed, respectively?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":36333,"m":19},
 {"i":36334,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":36335,"m":21},
@@ -247,10 +241,8 @@
 {"i":36347,"m":33},
 {"i":36348,"m":34},
 {"i":36349,"m":35},
-{"i":36350,"m":36}],
-[
-{"i":36351,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":19,"q":"A spherical HI cloud of constant density is currently balanced at its Jean's mass. Instantaneously, the density is quadrupled and the average temperature is halved. Identify all of the following three scenarios that could likely occur: 1) The cloud expands 2) The cloud contracts 3) The cloud remains stable","a":true,"a.t":"2 only"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":36350,"m":36},
+{"i":36351,"m":37},
 {"i":36352,"m":38,"set":{"a.ax":["Yukawa interaction","Yukawa term"]}}],
 [
 {"i":36354,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -265,10 +257,8 @@
 {"i":36363,"m":12},
 {"i":36364,"m":13},
 {"i":36365,"m":14,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":36366,"m":15}],
-[
-{"i":36367,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":9,"q":"When attempting to observe the Kordylewski clouds from Earth, identify all of the following three phenomena which would obscure them: 1) Zodiacal light 2) Gegenschein 3) Airglow","a":true,"a.t":"All"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":36366,"m":15},
+{"i":36367,"m":16},
 {"i":36369,"m":18},
 {"i":36370,"m":20},
 {"i":36371,"m":22,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -280,10 +270,8 @@
 {"i":36377,"m":28},
 {"i":36378,"m":29,"set":{"a.ax":["0.65"]}},
 {"i":36379,"m":30},
-{"i":36380,"m":32,"set":{"a.ax":["barycentric coordinate system"]}}],
-[
-{"i":36381,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":18,"q":"As a result of Jahn-Teller distortion, the actual electronic structure of cyclobutadiene differs from the structure predicted by basic MO theory. Which of the following correctly describes the effect of the Jahn-Teller effect on cyclobutadiene?","c":true,"c.W":"Singlet ground state becomes triplet","c.X":"Triplet ground state becomes singlet","c.Y":"Singlet ground state becomes doublet","c.Z":"Doublet ground state becomes triplet","a":true,"a.t":"Triplet ground state becomes singlet","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":36380,"m":32,"set":{"a.ax":["barycentric coordinate system"]}},
+{"i":36381,"m":34,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":36382,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":36383,"m":38},
 {"i":36384,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
@@ -313,10 +301,8 @@
 {"i":36407,"m":31,"set":{"c.Z":"Cl^-"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":36408,"m":32},
 {"i":36409,"m":33},
-{"i":36410,"m":34}],
-[
-{"i":36411,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":18,"q":"E-but-2-ene and Z-but-2-ene are reactants in acid-catalyzed hydration. Which of the following best compares the structure and reactivity of the stereoisomers?","c":true,"c.W":"E-but-2-ene better resembles the transition state structure and is more reactive","c.X":"E-but-2-ene better resembles the transition state structure and is less reactive","c.Y":"Z-but-2-ene better resembles the transition state structure and is more reactive","c.Z":"Z-but-2-ene better resembles the transition state structure and is less reactive","a":true,"a.t":"Z-but-2-ene better resembles the transition state structure and is more reactive","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":36410,"m":34},
+{"i":36411,"m":35,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":36412,"m":36,"set":{"a.t":"Increases, increases"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":36413,"m":37,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":36414,"m":38},
@@ -454,10 +440,8 @@
 {"i":36543,"m":27},
 {"i":36544,"m":28,"set":{"a.ax":["Archimedes law"]}},
 {"i":36545,"m":29,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":36546,"m":30}],
-[
-{"i":36547,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":16,"q":"If one parent has the genotype AaBbCC and the other parent is homozygous recessive for all these genes, how many unique genotypes can occur among their offspring for these three traits?","a":true,"a.t":"4"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":36546,"m":30},
+{"i":36547,"m":31,"set":{"q":"If one parent has the genotype AaBbCC and the other parent is homozygous recessive for all these genes, how many unique genotypes can occur among their offspring for these three traits?"}},
 {"i":36548,"m":32},
 {"i":36549,"m":33},
 {"i":36550,"m":34,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

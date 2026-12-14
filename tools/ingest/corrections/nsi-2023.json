@@ -27,10 +27,8 @@
 {"i":42182,"m":20,"set":{"q":"What is the SI unit for luminous intensity?","a.ax":["cd"]}},
 {"i":42183,"m":21,"set":{"a.t":"1.6 × 10^-17"}},
 {"i":42184,"m":22,"set":{"s":"phys","q":"Scientists at Oak Ridge National Lab have developed The Material Plasma Exposure eXperiment, which is a next-generation linear plasma device that will support study of the way plasma will interact long term with the components of future fusion reactors. Which of the following is not a viable fuel for artificial fusion?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42185,"m":23,"set":{"s":"ess","a.ax":["CH4, Ne, CO2, Ar"]}}],
-[
-{"i":42186,"m":251,"set":{"q":"Based on the cisternal maturation model, what direction do vesicles in a Golgi apparatus mature?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":42185,"m":23,"set":{"s":"ess","a.ax":["CH4, Ne, CO2, Ar"]}},
+{"i":42186,"m":24,"set":{"q":"Based on the cisternal maturation model, what direction do vesicles in a Golgi apparatus mature?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42187,"m":25,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42188,"m":26,"set":{"q":"Approximately what percentage of water on Earth is freshwater?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42189,"m":27,"set":{"q":"By name or number give all of the following 3 statements that are true about S waves. 1) They travel faster than P waves 2) They are capable of traveling through the outer core but not the inner core 3) The ground oscillates parallel to the direction of the wave"}},
@@ -153,10 +151,8 @@
 {"i":42297,"m":25,"set":{"a.ax":["E. coli"]}},
 {"i":42298,"m":26,"set":{"q":"Chalk is which of the following types of sedimentary rock?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42299,"m":27,"set":{"a.ax":["coccolithophorids"]}},
-{"i":42300,"m":28,"set":{"q":"Given that one of the solutions to a quadratic equation is 3i+4, what is the quadratic in standard form?","a.t":"x^2 − 8x + 25","a.ax":["x^2-8x+25=0"]}}],
-[
-{"i":42301,"m":104,"set":{"q":"The diagonal of a cube is √27. Let A be the volume of the cube and B be the surface area of the cube. Compute the product AB."}}],
-[
+{"i":42300,"m":28,"set":{"q":"Given that one of the solutions to a quadratic equation is 3i+4, what is the quadratic in standard form?","a.t":"x^2 − 8x + 25","a.ax":["x^2-8x+25=0"]}},
+{"i":42301,"m":29,"set":{"q":"The diagonal of a cube is √27. Let A be the volume of the cube and B be the surface area of the cube. Compute the product AB."}},
 {"i":42302,"m":30,"set":{"q":"Which of the following types of unit cells has the most atoms per unit cell?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42303,"m":31,"set":{"q":"Determine the geometry of the coordination complex around the Cobalt atom in [Co(H2O)6]^(2+)."}},
 {"i":42304,"m":32,"set":{"a.ax":["pumped hydro","PSH"]}},
@@ -171,18 +167,14 @@
 {"i":42313,"m":3,"set":{"a.t":"ELECTROWINNING"},"del":["a.ac"]},
 {"i":42314,"m":4,"set":{"s":"bio","q":"Approximately how much heat is produced by normal human resting metabolism in watts?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42315,"m":5,"set":{"s":"phys","a.ax":["ICF","inertial fusion"]}},
-{"i":42316,"m":6,"set":{"q":"What is the term for when an exoplanet passes between its star and observer?","a.ax":["planetary transit"]}}],
-[
-{"i":42317,"m":120,"set":{"q":"Which of the following spectral classes is hotter than A-type stars?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":42316,"m":6,"set":{"q":"What is the term for when an exoplanet passes between its star and observer?","a.ax":["planetary transit"]}},
+{"i":42317,"m":7,"set":{"q":"Which of the following spectral classes is hotter than A-type stars?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42318,"m":8,"set":{"q":"How many inversions are present in the sequence 4, 5, 2, 1?"}},
 {"i":42319,"m":9},
 {"i":42320,"m":10,"set":{"q":"Given the reaction H2 + F2 yields 2HF at equilibrium, what could be expected to happen if the temperature of the system were to increase?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42321,"m":11,"set":{"a.ax":["paramagnetic","paramagnet"]}},
-{"i":42322,"m":12,"set":{"q":"A converging lens with a focal length of 20 cm is used to form an image of an object placed 40 cm in front of the lens. What is the magnification of the image?","a.ax":["m = -1"]}}],
-[
-{"i":42323,"m":126,"set":{"q":"In meters per second square, what is the magnitude of the maximum acceleration of a 2 kg block oscillating in simple harmonic motion on a horizontal table with an equation of motion of x(t)=4cos(2.5t+3)?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":42322,"m":12,"set":{"q":"A converging lens with a focal length of 20 cm is used to form an image of an object placed 40 cm in front of the lens. What is the magnification of the image?","a.ax":["m = -1"]}},
+{"i":42323,"m":13,"set":{"q":"In meters per second square, what is the magnitude of the maximum acceleration of a 2 kg block oscillating in simple harmonic motion on a horizontal table with an equation of motion of x(t)=4cos(2.5t+3)?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42324,"m":14,"set":{"q":"Despite being termed a second messenger, Ca^(2+) ions actually functions as a third cellular signal after its channels are activated by what molecule that results from the cleaving of phosphatidylinositol 4,5-bisphosphate?","a.ax":["inositol 1,4,5-trisphosphate"]}},
 {"i":42325,"m":15,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42326,"m":16,"set":{"q":"By name or number, order the following three mountain ranges from youngest to oldest: 1) Adirondacks 2) Andes 3) Himalayas","a.t":"3, 2, 1"}},

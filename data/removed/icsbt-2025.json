@@ -1,6 +1,6 @@
 [
-{"rl": "RR2", "r": 2, "u": "https://drive.google.com/file/d/1nup0XwLtNJdWtElCzEypolZbLQ0lc4s-/view","q":[
-{"i":68797,"s":"chem","f":"MC","qt":"tossup","n":9,"q":"The reactant concentration for some reaction at time t=1 is C. If the reaction is second order, what is the reactant concentration at time t=3?","a":{"t":"C/3","l":"W"},"c":{"W":"C/3","X":"C","Y":"3C","Z":"9C"},"x":"second-order concentration at t=3 depends on the rate constant, which is not given"}
+{"rl": "RR2", "r": 2, "u": "https://lebot.djiang.xyz/packets/ICSBT-2025/RR2.pdf","q":[
+{"i":68797,"s":"chem","f":"MC","qt":"tossup","n":9,"q":"The reactant concentration for some reaction at time t=1 is C. If the reaction is second order, what is the reactant concentration at time t=3?","a":{"t":"C/3","l":"W"},"c":{"W":"C/3","X":"C","Y":"3C","Z":"9C"},"x":"second-order concentration at t=3 depends on the rate constant, which is not given","pg":6}
 ]},
 {"rl": "DE4", "r": 7,"q":[
 {"i":68725,"s":"energy","f":"MC","qt":"bonus","n":6,"q":"Which of the following best describes the issue with selfattention?","a":{"t":"It has space complexity O(n2 )","l":"Z"},"c":{"W":"It has issues maintaining long-sequence dependencies","X":"It is hard to parallelize","Y":"It has time complexity O(n2 )","Z":"It has space complexity O(n2 )"},"x":"A repeat of a question kept elsewhere in the bank"}

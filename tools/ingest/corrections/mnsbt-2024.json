@@ -506,9 +506,8 @@
 {"i":48382,"m":43},
 {"i":48383,"m":44},
 {"i":48384,"m":45,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":48385,"m":46,"set":{"a.ax":["neutral current","neutral currents"]}}],
-[
-{"i":71516,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":13,"q":"The Laplace-Runge-Lenz or LRL vector is a conserved quantity in Keplerian orbits. At an arbitrary point in such an orbit, which of the following is accurate about the LRL vector’s direction?","c":true,"c.W":"Parallel to the major axis of the orbit","c.X":"Parallel to the minor axis of the orbit","c.Y":"Normal to the plane of the orbit","c.Z":"Pointing towards a focus of the orbit","a":true,"a.t":"Parallel to the major axis of the orbit","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
+{"i":48385,"m":46,"set":{"a.ax":["neutral current","neutral currents"]}},
+{"i":71516,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":13,"q":"The Laplace-Runge-Lenz or LRL vector is a conserved quantity in Keplerian orbits. At an arbitrary point in such an orbit, which of the following is accurate about the LRL vector’s direction?","c":true,"c.W":"Parallel to the major axis of the orbit","c.X":"Parallel to the minor axis of the orbit","c.Y":"Normal to the plane of the orbit","c.Z":"Pointing towards a focus of the orbit","a":true,"a.t":"Parallel to the major axis of the orbit","a.l":"W","pg":7},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
 {"i":48387,"m":1,"set":{"q":"A certain pericyclic reaction involves five components. Four of them are σ2s, π4a, σ4a, and π6s. Select all of the following which could be the fifth component: 1) σ2a 2) σ4a 3) π4s"}},
 {"i":48388,"m":2},

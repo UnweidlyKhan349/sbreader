@@ -25,10 +25,8 @@
 {"i":40312,"m":22,"set":{"s":"phys"}},
 {"i":40313,"m":23,"set":{"s":"ess"}},
 {"i":40314,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":40315,"m":25,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":40316,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":14,"q":"If the Ksp of a hypothetical salt AB2 is equal to 3.2 × 10^-2, then what is the molar solubility of the salt?","a":true,"a.t":"2 × 10^-1"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":40315,"m":25,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":40316,"m":26,"set":{"q":"If the Ksp of a hypothetical salt AB2 is equal to 3.2 × 10^-2, then what is the molar solubility of the salt?","a.t":"2 × 10^-1"}},
 {"i":40317,"m":27},
 {"i":40318,"m":28,"set":{"a.t":"14"}},
 {"i":40319,"m":29},
@@ -43,10 +41,8 @@
 {"i":40328,"m":38,"set":{"a.ax":["overvoltage"]}},
 {"i":40329,"m":39},
 {"i":40330,"m":40},
-{"i":40331,"m":41,"set":{"a.ax":["infrasonic"]}}],
-[
-{"i":40332,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":22,"q":"When filled with water, which container would have the greatest pressure difference between the bottom and the top?","c":true,"c.W":"A cylinder with radius R and height H","c.X":"A cylinder with radius R/2 and height 2H","c.Y":"A cone with radius 2R and height H","c.Z":"An inverted cone with radius R and height H","a":true,"a.t":"A cylinder with radius R/2 and height 2H","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":40331,"m":41,"set":{"a.ax":["infrasonic"]}},
+{"i":40332,"m":42,"set":{"q":"When filled with water, which container would have the greatest pressure difference between the bottom and the top?","c":true,"c.W":"A cylinder with radius R and height H","c.X":"A cylinder with radius R/2 and height 2H","c.Y":"A cone with radius 2R and height H","c.Z":"An inverted cone with radius R and height H","a.t":"A cylinder with radius R/2 and height 2H","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":40333,"m":43,"set":{"q":"Which of the following is the name of the seismic discontinuity that separates the upper and lower mantle?","c":true,"c.W":"Conrad","c.X":"Repitti","c.Y":"Gutenberg","c.Z":"Lehmann","a.t":"Repitti","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":40334,"m":44,"set":{"c.W":"It acts perpendicular to the direction of motion and the rotation axis","c.Y":"It acts toward low pressure at the equator","c.Z":"It is zero at the poles","a.t":"It acts perpendicular to the direction of motion and the rotation axis"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
@@ -105,10 +101,8 @@
 {"i":40386,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":40387,"m":8,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":40388,"m":9},
-{"i":40389,"m":10}],
-[
-{"i":40390,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":6,"q":"Rumi is looking to study actively dividing cells. Identify all of the following three microscopy techniques which she could use to do so: 1) Nomarski microscopy; 2) Confocal microscopy; 3) Stereomicroscopy","a":true,"a.t":"1 and 2"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":40389,"m":10},
+{"i":40390,"m":11,"set":{"q":"Rumi is looking to study actively dividing cells. Identify all of the following three microscopy techniques which she could use to do so: 1) Nomarski microscopy; 2) Confocal microscopy; 3) Stereomicroscopy"}},
 {"i":40391,"m":12},
 {"i":40392,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":40393,"m":14},
@@ -464,10 +458,8 @@
 {"i":40735,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":40736,"m":2,"set":{"q":"Which of the following is the correct electron configuration for the ground state of copper:","c":true,"c.W":"[Ar] 4s^2 3d^9","c.X":"[Ar] 4s^1 3d^10","c.Y":"[Ar] 4s^2 3d^10","c.Z":"[Ar] 4s^1 3d^9","a.t":"[Ar] 4s^1 3d^10","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":40737,"m":3},
-{"i":40738,"m":4,"set":{"a.ax":["1 1/5"]}}],
-[
-{"i":40739,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":3,"q":"What is 1 divided by the quantity (1 divided by log base 3 of 6 plus 1 divided by log base 8 of 6 plus 1 divided by log base 9 of 6)?","c":true,"c.W":"2","c.X":"3","c.Y":"½","c.Z":"⅓","a":true,"a.t":"⅓","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":40738,"m":4,"set":{"a.ax":["1 1/5"]}},
+{"i":40739,"m":5,"set":{"f":"MC","q":"What is 1 divided by the quantity (1 divided by log base 3 of 6 plus 1 divided by log base 8 of 6 plus 1 divided by log base 9 of 6)?","c":true,"c.W":"2","c.X":"3","c.Y":"½","c.Z":"⅓","a.t":"⅓","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":40740,"m":6,"set":{"q":"A loop is oriented such that it is parallel with the x-y axis. Which of the following correctly compares a point A at the center of the loop to a point B which is above point A on the z-axis?","c":true,"c.W":"Point A has a greater magnetic field strength","c.X":"Point B has a greater magnetic field strength","c.Y":"The difference in magnetic field strength depends on the distances and radius","c.Z":"The magnetic field strength is equivalent","a.t":"Point A has a greater magnetic field strength","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":40741,"m":7},
 {"i":40742,"m":8,"set":{"q":"Which of the following isotopes would be most helpful in dating rocks more than 3 billion years old with the highest accuracy?","c":true,"c.W":"Carbon-14","c.X":"Potassium-40","c.Y":"Uranium-238","c.Z":"Samarium-147","a.t":"Uranium-238","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},

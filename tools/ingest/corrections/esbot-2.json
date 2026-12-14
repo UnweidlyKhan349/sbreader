@@ -576,9 +576,9 @@
 [
 {"i":70933,"m":15,"set":{"q":"What is the integral from -3π to 4π of 2x − sin(x) dx?","a.t":"7π^2 + 2"}}],
 [
-{"i":70936,"m":23,"set":{"q":"Let a, b, and c be the roots of the polynomial x^3 − 7x^2 + 12x + 5. What is 1/a^2 + 1/b^2 + 1/c^2?","a.t":"214/25"}}],
+{"i":70936,"m":23,"set":{"q":"Let a, b, and c be the roots of the polynomial x^3 − 7x^2 + 12x + 5. What is 1/a^2 + 1/b^2 + 1/c^2?","a.t":"214/25"}},
+{"i":70937,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70937,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":70938,"m":36,"set":{"q":"Points A, B, C, and D lie on a circle in that order such that AB = 10, BC = 5, CD = 3 and DA = 9. What is the value of AC * BD?"}}],
 [
 {"i":70940,"m":16}],
@@ -586,10 +586,12 @@
 {"i":70942,"m":327,"set":{"q":"How many lattice points does the equation x^2 + y^2 = 169 pass through?"}},
 {"i":70943,"m":335,"set":{"q":"The function f(x) = ax^2 + bx + c with b ≠ 0 has at least one real root for all values of c. What is the value of a?"}}],
 [
-{"i":70944,"m":14,"set":{"q":"What is the integral from 0 to 16/3 of x minus the floor of x dx?"}},
+{"i":70944,"m":14,"set":{"q":"What is the integral from 0 to 16/3 of x minus the floor of x dx?"}}],
+[
 {"i":70945,"m":17}],
 [
-{"i":70947,"m":29,"set":{"q":"Sphere A has a volume of 36π cubic meters. If the radius of A is increased by 2 meters, by how many square meters does the surface area of A increase by?"}},
+{"i":70947,"m":29,"set":{"q":"Sphere A has a volume of 36π cubic meters. If the radius of A is increased by 2 meters, by how many square meters does the surface area of A increase by?"}}],
+[
 {"i":70949,"m":38,"set":{"q":"Two objects with equal mass M experience a gravitational force of G. If the mass of each of the two objects is doubled and the distance between them is tripled, what is the new gravitational force in terms of G?"}}],
 [
 {"i":70953,"m":74,"set":{"f":"MC","q":"When the expression 81^2 + 81^2 + 81^2 is written in the form (√3)^n, what is n?","c":true,"c.W":"9","c.X":"10","c.Y":"14","c.Z":"18","a.t":"18","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
@@ -598,7 +600,8 @@
 {"i":70955,"m":35,"set":{"q":"Order the integral from 1 to e of the following 3 functions from smallest to largest value: 1) x^x 2) x^e 3) e^x","a.ax":["x^x < x^e < e^x"]}},
 {"i":70956,"m":44,"set":{"q":"If the greatest common denominator of two positive numbers a and b is 5 and the least common multiple of a and b is 20, what is the least possible sum of a and b?"}}],
 [
-{"i":70957,"m":15,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70957,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
 {"i":70958,"m":16,"set":{"q":"Set A contains 5 elements. How many proper subsets of A are there?"}},
 {"i":70959,"m":32,"set":{"q":"Some matrix A is right multiplied by a 2 by 3 matrix B to produce a 4 by 3 matrix C. Which of the following options could be the dimensions of matrix A?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [

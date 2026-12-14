@@ -52,8 +52,7 @@
 {"i":13040,"m":5,"set":{"q":"Identify all of the following 3 molecules that have a tetrahedral molecular geometry: 1) NH4^(+); 2) NH3; 3) H2O.","a.ax":["ammonium"]}},
 {"i":13041,"m":6},
 {"i":13042,"m":7,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13043,"m":8}],
-[
+{"i":13043,"m":8},
 {"i":69218,"m":9,"set":{"q":"What is the largest positive integer k, where k^2 is a factor of 8! (factorial)?"}}],
 [
 {"i":69248,"m":9,"set":{"a.t":"(1 - 3√3/2, √3 + 3/2)","a.rj":["(1-3√3/2, √3/2+3/2)"]}}],
@@ -100,17 +99,14 @@
 {"i":13068,"m":33,"set":{"a.t":"1) sp^3d; 2) sp^3d^2; 3) sp^3"}},
 {"i":13069,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13070,"m":35},
-{"i":13071,"m":36,"set":{"a.ax":["salt content"]}}],
-[
+{"i":13071,"m":36,"set":{"a.ax":["salt content"]}},
 {"i":69220,"m":37,"set":{"a.ax":["tablemount"]}},
 {"i":69221,"m":38}],
 [
 {"i":69246,"m":38}],
 [
-{"i":13074,"m":39}],
-[
-{"i":69222,"m":40,"set":{"a.t":"1, 2, 3"}}],
-[
+{"i":13074,"m":39},
+{"i":69222,"m":40,"set":{"a.t":"1, 2, 3"}},
 {"i":13076,"m":41},
 {"i":13077,"m":42},
 {"i":13078,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -515,21 +511,15 @@
 {"i":13469,"m":25,"set":{"s":"chem"}},
 {"i":13470,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13471,"m":27,"set":{"a.t":"3,2,1"}},
-{"i":13472,"m":28}],
-[
-{"i":69270,"m":29,"set":{"q":"A theater has n^3 seats in the nth row. If the number of rows is 10, what is the total number of seats in the theater?"}}],
-[
+{"i":13472,"m":28},
+{"i":69270,"m":29,"set":{"q":"A theater has n^3 seats in the nth row. If the number of rows is 10, what is the total number of seats in the theater?"}},
 {"i":13474,"m":30,"set":{"a.t":"8 newtons per meter"}},
 {"i":13475,"m":31},
 {"i":13476,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13477,"m":33}],
-[
-{"i":69271,"m":34}],
-[
-{"i":13479,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69272,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":13477,"m":33},
+{"i":69271,"m":34},
+{"i":13479,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69272,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13481,"m":37},
 {"i":13482,"m":38},
 {"i":13483,"m":39,"set":{"q":"What is the definite integral from 0 to 10 of the quantity 3x^2 - 10x+3, dx?"}},
@@ -545,27 +535,21 @@
 {"i":13492,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13493,"m":3,"set":{"a.ax":["cliffs of dover"]}},
 {"i":13494,"m":4},
-{"i":13495,"m":5}],
-[
+{"i":13495,"m":5},
 {"i":69273,"m":6,"set":{"a.ax":["Svedberg units","Svedberg unit"]}},
-{"i":69274,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":69274,"m":7,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13498,"m":8},
 {"i":13499,"m":9,"set":{"a.ac":["1","2","3"]}},
 {"i":13500,"m":10},
 {"i":13501,"m":11},
-{"i":13502,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69275,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":13502,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69275,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13504,"m":14,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13505,"m":15,"set":{"s":"phys","a.ax":["supercooled liquid"]}},
 {"i":13506,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13507,"m":17},
-{"i":13508,"m":18}],
-[
-{"i":69277,"m":19,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":13508,"m":18},
+{"i":69277,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13510,"m":20,"set":{"c.X":"3 × 10^2 V/m","c.Y":"3 × 10^4 V/m","c.Z":"3 × 10^6 V/m","a.t":"3 × 10^6 V/m"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13511,"m":21},
 {"i":13512,"m":22,"set":{"a.ax":["newtonian reflector"]}},
@@ -575,32 +559,25 @@
 {"i":13516,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13517,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13518,"m":28,"set":{"q":"What is the value of (8+15i)(8 - 15i)?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13519,"m":29,"set":{"q":"What is the sum of all complex roots of the equation x^3 + x^2 - 14 x - 24 = 0?"}}],
-[
-{"i":69280,"m":30,"set":{"f":"SA"}}],
-[
+{"i":13519,"m":29,"set":{"q":"What is the sum of all complex roots of the equation x^3 + x^2 - 14 x - 24 = 0?"}},
+{"i":69280,"m":30,"set":{"f":"SA"}},
 {"i":13520,"m":31,"set":{"a.ax":["fermat's principle of least time","principle of least time"]}},
 {"i":13521,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13522,"m":33,"set":{"a.ax":["change in entropy"]}},
 {"i":13523,"m":34},
 {"i":13524,"m":35,"set":{"a.t":"3,1,2"}},
 {"i":13525,"m":36},
-{"i":13526,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69281,"m":38,"set":{"q":"What is the value of the second derivative of y(x) = 4x^3 - 6x + 9 at x=3?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":13526,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69281,"m":38,"set":{"q":"What is the value of the second derivative of y(x) = 4x^3 - 6x + 9 at x=3?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13528,"m":39,"set":{"f":"MC","q":"Which of the following is a root of the equation log_9(3x^2 – 4x) = log_3 x?","c":true,"c.W":"0","c.X":"1","c.Y":"2","c.Z":"3","a.t":"2","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":13529,"m":40},
 {"i":13530,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13531,"m":42,"set":{"a.t":"2,4,3,1","a.ax":["sigma, pi, pi star, sigma star"]}}],
-[
-{"i":69283,"m":43,"set":{"q":"Identify all of the following 3 compounds that have a non-zero bond order: 1) H2^(+); 2) He2^(2+); 3) B2"}}],
-[
+{"i":13531,"m":42,"set":{"a.t":"2,4,3,1","a.ax":["sigma, pi, pi star, sigma star"]}},
+{"i":69283,"m":43,"set":{"q":"Identify all of the following 3 compounds that have a non-zero bond order: 1) H2^(+); 2) He2^(2+); 3) B2"}},
 {"i":13533,"m":44,"set":{"s":"bio"}},
 {"i":13534,"m":45,"set":{"s":"bio","a.ax":["blue-green algae"]}}],
 [
-{"i":69284,"m":0,"set":{"f":"SA"}}],
-[
+{"i":69284,"m":0,"set":{"f":"SA"}},
 {"i":13535,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13536,"m":2},
 {"i":13537,"m":3,"set":{"a.t":"3,2,1,4","a.ax":["krakatoa, end of ice age, extinction of dinosaurs, breakup of pangea"]}},
@@ -623,21 +600,15 @@
 {"i":13555,"m":21},
 {"i":13556,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13557,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13558,"m":24,"set":{"s":"chem"}}],
-[
-{"i":69286,"m":25,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":13558,"m":24,"set":{"s":"chem"}},
+{"i":69286,"m":25,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13560,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13561,"m":27,"set":{"a.t":"NONE","a.ax":["none of them"]}},
-{"i":13562,"m":28,"set":{"q":"What is the y - intercept of the line that passes through the points (2,8) and (3, 17)?","a.ac":["(0, -10)"]}}],
-[
-{"i":69288,"m":29,"set":{"q":"What is the remainder when 4x^4 - 3x^3 + 17x - 16 is divided by x - 2?"}}],
-[
+{"i":13562,"m":28,"set":{"q":"What is the y - intercept of the line that passes through the points (2,8) and (3, 17)?","a.ac":["(0, -10)"]}},
+{"i":69288,"m":29,"set":{"q":"What is the remainder when 4x^4 - 3x^3 + 17x - 16 is divided by x - 2?"}},
 {"i":13564,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13565,"m":31}],
-[
-{"i":69289,"m":32,"set":{"q":"Order the following 3 atoms from shortest to longest half-life: 1) Tritium; 2) Carbon-14; 3) Uranium-238"}}],
-[
+{"i":13565,"m":31},
+{"i":69289,"m":32,"set":{"q":"Order the following 3 atoms from shortest to longest half-life: 1) Tritium; 2) Carbon-14; 3) Uranium-238"}},
 {"i":13567,"m":33},
 {"i":13568,"m":34},
 {"i":13569,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -646,10 +617,8 @@
 {"i":13572,"m":38},
 {"i":13573,"m":39},
 {"i":13574,"m":40},
-{"i":13575,"m":41}],
-[
-{"i":69290,"m":42}],
-[
+{"i":13575,"m":41},
+{"i":69290,"m":42},
 {"i":13577,"m":43},
 {"i":13578,"m":44,"set":{"s":"ess","a.ax":["dynamo theory"]}},
 {"i":13579,"m":45,"set":{"s":"phys","a.ax":["neutrino oscillation","neutrino oscillations"]}}],
@@ -658,11 +627,9 @@
 {"i":13581,"m":1},
 {"i":13582,"m":2,"set":{"a.ax":["orogenesis"]}},
 {"i":13583,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13584,"m":4,"set":{"a.t":"VALENCE BAND","a.ax":["valence","VB"]}}],
-[
+{"i":13584,"m":4,"set":{"a.t":"VALENCE BAND","a.ax":["valence","VB"]}},
 {"i":69291,"m":5},
-{"i":69292,"m":6,"set":{"a.ax":["PFK-1","phosphofructokinase-1"]}}],
-[
+{"i":69292,"m":6,"set":{"a.ax":["PFK-1","phosphofructokinase-1"]}},
 {"i":13587,"m":7,"set":{"f":"MC","q":"Which of the following best explains the difference between a nucleotide and a nucleoside:","c":true,"c.W":"Nucleotides have a nitrogenous base on carbon 1, while nucleosides do not","c.X":"Nucleotides have a phosphate group on carbon 5, while nucleosides do not","c.Y":"Nucleotides have a purine base on carbon 1, while nucleosides have pyrimidine base","c.Z":"Nucleotides have either purine or pyrimidine base on carbon 1, while nucleosides have neither","a.t":"Nucleotides have a phosphate group on carbon 5, while nucleosides do not","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":13588,"m":8},
 {"i":13589,"m":9},
@@ -688,17 +655,13 @@
 {"i":13609,"m":29},
 {"i":13610,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13611,"m":31,"set":{"a.t":"1,2,3"}},
-{"i":13612,"m":32}],
-[
-{"i":69293,"m":33,"set":{"q":"For the reaction: CuCl(s) + I^-(aq) is in equilibrium with CuI(s) + Cl^-(aq), what is the equilibrium constant? Given that the solubility constant for CuCl and CuI is 1.9 × 10^-7, and 5.1 × 10^-12 respectively.","c.W":"8.4 × 10^-2","c.X":"2.3 × 10^-6","c.Y":"3.7 × 10^4","c.Z":"4.4 × 10^14","a.t":"3.7 × 10^4"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":13612,"m":32},
+{"i":69293,"m":33,"set":{"q":"For the reaction: CuCl(s) + I^-(aq) is in equilibrium with CuI(s) + Cl^-(aq), what is the equilibrium constant? Given that the solubility constant for CuCl and CuI is 1.9 × 10^-7, and 5.1 × 10^-12 respectively.","c.W":"8.4 × 10^-2","c.X":"2.3 × 10^-6","c.Y":"3.7 × 10^4","c.Z":"4.4 × 10^14","a.t":"3.7 × 10^4"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13614,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13615,"m":35},
 {"i":13616,"m":36},
-{"i":13617,"m":37}],
-[
-{"i":69294,"m":38}],
-[
+{"i":13617,"m":37},
+{"i":69294,"m":38},
 {"i":13619,"m":39,"set":{"a.ax":["sqrt(780)"]}},
 {"i":13620,"m":40},
 {"i":13621,"m":41,"set":{"q":"When ATP loses both phosphates to produce AMP, what other molecule is created with formula P2O7^4-","a.ax":["PPi","diphosphate","inorganic pyrophosphate"]}},
@@ -729,17 +692,13 @@
 {"i":13645,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13646,"m":20,"set":{"a.ax":["third law"]}},
 {"i":13647,"m":21},
-{"i":13648,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69295,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":13648,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69295,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13650,"m":24,"set":{"s":"chem"}},
 {"i":13651,"m":25,"set":{"s":"chem"}},
 {"i":13652,"m":26,"set":{"c.X":"One chiral species dominates","c.Y":"Geometric isomers are in equal amounts","a.t":"One chiral species dominates"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13653,"m":27}],
-[
-{"i":69296,"m":28,"set":{"q":"What is the remainder when the polynomial 4x^4 - 3x^2 + 12x + 16 is divided by x + 1?"}}],
-[
+{"i":13653,"m":27},
+{"i":69296,"m":28,"set":{"q":"What is the remainder when the polynomial 4x^4 - 3x^2 + 12x + 16 is divided by x + 1?"}},
 {"i":13655,"m":29},
 {"i":13656,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13657,"m":31,"set":{"q":"In terms of the permittivity of free space, ε_0, what is the electric flux through a sphere with radius 100 meters entirely encompassing an insulating sphere of radius 3, with uniform charge density 3 coulumbs per cubic meter?","a.t":"108π/ε_0"}},
@@ -748,12 +707,10 @@
 {"i":13660,"m":34},
 {"i":13661,"m":35},
 {"i":13662,"m":36},
-{"i":13663,"m":37,"set":{"a.t":"1,2,4"}}],
-[
+{"i":13663,"m":37,"set":{"a.t":"1,2,4"}},
 {"i":69298,"m":38,"set":{"q":"What is the maximum value of the function f(x) = -3x^2 + 12x +17 over its entire domain?"}},
 {"i":69299,"m":39,"set":{"q":"What is the area enclosed by the graphs y = -x^2 + 3x + 2 and y = x + 2?","a.ax":["1 1/3"]}},
-{"i":69300,"m":40}],
-[
+{"i":69300,"m":40},
 {"i":13667,"m":41,"set":{"a.ax":["cranial nerve I","CN I"]}},
 {"i":13668,"m":42,"set":{"a.t":"3,2,1"}},
 {"i":13669,"m":43,"set":{"a.t":"1,2,3"}},
@@ -858,14 +815,10 @@
 {"i":13766,"m":3},
 {"i":13767,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13768,"m":5,"set":{"a.ax":["liquid ammonia"]}},
-{"i":13769,"m":6}],
-[
-{"i":69303,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":13771,"m":8,"set":{"q":"Out of fear for his security, Sanjay is looking to purchase NordVPN. The amount of money he has to pay can be measured by the function f(t) = sin(2 t) + 10. How many times from time t = 0 to t = 10 does Sanjay have the opportunity to pay the smallest amount possible?"}}],
-[
-{"i":69304,"m":9,"set":{"q":"What is the area between the curves y = x^4 and y = 2 - 2x - x^2 from x=0 to x=1?"}}],
-[
+{"i":13769,"m":6},
+{"i":69303,"m":7,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":13771,"m":8,"set":{"q":"Out of fear for his security, Sanjay is looking to purchase NordVPN. The amount of money he has to pay can be measured by the function f(t) = sin(2 t) + 10. How many times from time t = 0 to t = 10 does Sanjay have the opportunity to pay the smallest amount possible?"}},
+{"i":69304,"m":9,"set":{"q":"What is the area between the curves y = x^4 and y = 2 - 2x - x^2 from x=0 to x=1?"}},
 {"i":13773,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13774,"m":11},
 {"i":13775,"m":12,"set":{"a.ax":["6.5 light years"]}},
@@ -882,10 +835,8 @@
 {"i":13786,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13787,"m":24,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13788,"m":25,"set":{"s":"bio","a.t":"NADP+","a.ax":["NADP plus"]}},
-{"i":13789,"m":26,"set":{"a.t":"3,1,2"}}],
-[
-{"i":69305,"m":27,"set":{"a.t":"1) LDF; 2) -6","a.ac":["INVERSE 6"],"a.ax":["LONDON DISPERSION FORCES","VAN DER WAALS","INDUCED DIPOLES"]}}],
-[
+{"i":13789,"m":26,"set":{"a.t":"3,1,2"}},
+{"i":69305,"m":27,"set":{"a.t":"1) LDF; 2) -6","a.ac":["INVERSE 6"],"a.ax":["LONDON DISPERSION FORCES","VAN DER WAALS","INDUCED DIPOLES"]}},
 {"i":13790,"m":28},
 {"i":13791,"m":29},
 {"i":13792,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

@@ -4,7 +4,7 @@
 {"i":5834,"m":1},
 {"i":69392,"m":2}],
 [
-{"i":69393,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":2,"q":"Consider the following three step reaction: A produces C exothermically through transition state B C produces E endothermically through transition state D E produces G exothermically through transition state F Identify all of the transition states whose structures most closely resemble E.","a":true,"a.t":"D AND F"},"order":["s","f","qt","n","q","a"]}],
+{"i":69393,"m":3}],
 [
 {"i":5837,"m":4},
 {"i":5838,"m":5},
@@ -407,10 +407,8 @@
 {"i":69411,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":2,"q":"A refrigerator brings a material at 57°C to 2°C. Calculate the coefficient of performance for this refrigerator.","a":true,"a.t":"5"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":69412,"m":4,"set":{"q":"Like rivers, oceanic currents often meander, and said meanders can eventually become cut off. When this happens, a warm-core ring and a cold-core ring are formed. By name or number, identify all of the following three statements that are true about these structures: 1) Cold core rings can strengthen hurricanes 2) Warm core rings produced by the Gulf stream are often reabsorbed by the same current 3) Cold core rings are more easily detected by satellites than warm core rings"}},
-{"i":69413,"m":5,"set":{"a.ax":["1, 2, 3"]}}],
-[
-{"i":69414,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":4,"q":"Emmy speaks 20 languages, including English and Spanish. You only speak English and Spanish. Emmy comes in very tired, speaking a mix of two random languages she knows. What is the probability you understand at least one of those languages?","a":true,"a.t":"37/190"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":69413,"m":5,"set":{"a.ax":["1, 2, 3"]}},
+{"i":69414,"m":6},
 {"i":69415,"m":7,"set":{"a.t":"0.4"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69416,"m":8},
 {"i":69417,"m":9,"set":{"q":"Lightning strikes a tower. It then strikes another place. An infinitely resourceful alien tries to find a reference frame in which an observer would observe the two lightning strikes to occur at the same spatial location. However, he cannot do so without breaking the laws of physics. Name all of the following that could represent the relationship between the two lightning strikes. 1) Timelike 2) Spacelike 3) Lightlike"}},
@@ -426,10 +424,8 @@
 {"i":69427,"m":19,"set":{"a.t":"8"}},
 {"i":69428,"m":-1,"set":{"s":"phys","f":"MC","qt":"tossup","n":11,"q":"Which of the following is true about the Poincare recurrence theorem?","c":true,"c.W":"Every initial phase of a system must return to itself infinite times","c.X":"No system that returns to its initial state can be chaotic","c.Y":"A bounded region in physical space where energy is conserved always corresponds to a finite region in phase space","c.Z":"All parts of the phase volume have the same recurrence time","a":true,"a.t":"A bounded region in physical space where energy is conserved always corresponds to a finite region in phase space","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":69429,"m":21,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69441,"m":33,"set":{"a.ax":["Townsend avalanche"]}}],
-[
-{"i":69430,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":12,"q":"Davidson HS A Team members are studying PSR B1957+20, a tidally locked binary system consisting of a brown dwarf and a pulsar nicknamed the “black widow pulsar.” Which of the following best describes what will happen to this system in the future?","c":true,"c.W":"Due to its greater mass, the pulsar will accrete mass from the brown dwarf","c.X":"Due to tidal dragging, the two bodies are in a decaying orbit and will eventually collide","c.Y":"The radiation from the pulsar will ionize nearby gas clouds, eventually obscuring the system from view","c.Z":"Radiation from the pulsar will eventually strip the brown dwarf of all its gas","a":true,"a.t":"Radiation from the pulsar will eventually strip the brown dwarf of all its gas","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":69441,"m":33,"set":{"a.ax":["Townsend avalanche"]}},
+{"i":69430,"m":22,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69431,"m":23,"set":{"q":"Davidson HS A Team members are studying the Messinian Salinity Crisis, a period of time in the late Miocene where the Mediterranean Sea dried up due to closing of the strait of Gibraltar. By name or number, order the following three minerals from the last to the first to precipitate from evaporating seawater: 1) Calcite 2) Halite 3) Sylvite","a.ac":["SYLVITE, HALITE, CALCITE"]}},
 {"i":69432,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69433,"m":25,"set":{"q":"Identify all of the following three regions you would expect to find chondrocytes in the long bones of a 12-year-old boy: 1) Epiphysis 2) Diaphysis 3) Metaphysis"}},

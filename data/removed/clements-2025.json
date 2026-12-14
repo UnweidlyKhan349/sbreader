@@ -1,5 +1,5 @@
 [
-{"rl": "Clements RR 1", "r": 1, "u": "https://drive.google.com/drive/folders/1dnii3a8XzUXNGRi03W-uiIsr9IxfoelF","q":[
+{"rl": "Clements RR 1", "r": 1, "u": "https://drive.google.com/file/d/1Hc0_LpTF5HX1FMlXi4izimymaRp5NxO5/view","q":[
 {"i":38606,"s":"chem","f":"MC","qt":"bonus","n":20,"q":"A radioactive isotope of Francium-223 undergoes an alpha decay, a beta minus decay, another alpha decay, and another beta decay. What is the final daughter nucleus produced after this decay chain?","a":{"t":"Bismuth-211","l":"Y"},"c":{"W":"Radon-211","X":"Actinium-219","Y":"Bismuth-211","Z":"Astatine-219"},"x":"alpha beta alpha beta from Fr-223 gives At-215 which is not a choice"}
 ]},
 {"rl": "Clements DE 1", "r": 6, "u": "https://drive.google.com/file/d/1flS6xTeJ0ydPftyVpvy6WrfEsq7jsCnx/view","q":[

@@ -491,18 +491,17 @@
 [
 {"i":70995,"m":18,"set":{"a.t":"24"}}],
 [
-{"i":70996,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70996,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70997,"m":21},
-{"i":70998,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70998,"m":28,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70999,"m":11,"set":{"s":"chem","q":"A reaction follows the rate law Rate = k[A]^2. Identify all of the following three graphs whose slope is positive: 1) 1/[A] vs time 2) [A]^2 vs time 3) ln[A] vs time","a.t":"1 ONLY","a.ax":["1/[A] VS TIME"]}}],
-[
-{"i":71000,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70999,"m":11,"set":{"s":"chem","q":"A reaction follows the rate law Rate = k[A]^2. Identify all of the following three graphs whose slope is positive: 1) 1/[A] vs time 2) [A]^2 vs time 3) ln[A] vs time","a.t":"1 ONLY","a.ax":["1/[A] VS TIME"]}},
+{"i":71000,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":71001,"m":21},
 {"i":71002,"m":34,"set":{"s":"math"}},
 {"i":73645,"m":19,"set":{"n":1,"q":"Griffin discovers that 1+1=2. In excitement, he continues to write down additions, continuing with all the distinct additions adding up to 3, 4, …, 100. When he has finished, how many integers has he written down, assuming that a+b=c and b+a=c are distinct?","a.t":"14850"}}],
 [
-{"i":71003,"m":20,"set":{"a.t":"Current will stop flowing if the voltage drops below a certain limit"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":71003,"m":20,"set":{"a.t":"Current will stop flowing if the voltage drops below a certain limit"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":71004,"m":20,"set":{"a.t":"35 ± 1.3"}}],
 [
@@ -512,9 +511,8 @@
 [
 {"i":71009,"m":44}],
 [
-{"i":71010,"m":12,"set":{"a.ac":["SECONDARY PHLOEM, PRIMARY PHLOEM, PRIMARY XYLEM, SECONDARY XYLEM"]}},
-{"i":71011,"m":21,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":71010,"m":12,"set":{"q":"Akshansh discovers a plant where the locations of the primary and secondary xylem are swapped and the locations of the primary and secondary phloem are swapped. Order the following four tissues from outermost to innermost in this plant: 1) Primary xylem 2) Secondary xylem 3) Primary phloem 4) Secondary phloem","a.ac":["SECONDARY PHLOEM, PRIMARY PHLOEM, PRIMARY XYLEM, SECONDARY XYLEM"]}},
+{"i":71011,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":71012,"m":45,"set":{"q":"A photon has frequency 10^23 hertz in jelly, where its speed is √3/2 that in vacuum. How much energy, in joules and to two sig figs, does this photon have after it exits the jelly and enters vacuum?","a.t":"6.6 × 10^-11"}}],
 [
 {"i":71013,"m":14}],
@@ -525,7 +523,7 @@
 {"i":71016,"m":37,"set":{"a.ax":["PEPC"]}}],
 [
 {"i":71017,"m":20},
-{"i":71018,"m":35,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":71018,"m":35,"set":{"s":"ess","q":"Davidson HS B Team members are studying the object ESO 577-24. In the center of this object lies a white dwarf, the only remnant after a red giant ejects its outer layers. ESO 577-24 is an example of what type of object?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":85481,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is (1+i)^6?","a":true,"a.t":"-8i","a.ac":["0-8i"]},"order":["s","f","qt","n","q","a"]}],
 [

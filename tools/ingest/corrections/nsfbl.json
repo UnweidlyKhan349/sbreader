@@ -85,10 +85,8 @@
 {"i":41724,"m":29},
 {"i":41725,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41726,"m":31,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":45114,"m":32}],
-[
-{"i":45115,"m":124,"set":{"q":"Observe the square inscribed in the semicircle. If the area of the square is 20, then what is the area of the semicircle?","a.t":"25π/2","im":[{"f":"nsfbl/45115.webp","w":1292,"h":630}]}}],
-[
+{"i":45114,"m":32},
+{"i":45115,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":17,"q":"Observe the square inscribed in the semicircle. If the area of the square is 20, then what is the area of the semicircle?","a":true,"a.t":"25π/2","im":[{"f":"nsfbl/45115.webp","w":1292,"h":630}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":41727,"m":34,"set":{"s":"phys","a.ax":["QDs"]}},
 {"i":41728,"m":35,"set":{"s":"phys"}},
 {"i":41729,"m":36},
@@ -484,20 +482,16 @@
 [
 {"i":42081,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42082,"m":5},
-{"i":42083,"m":6}],
-[
-{"i":42084,"m":374,"set":{"q":"Order the following ions by increasing bond order: I. He^(2+) II. O2^(2-) III. N2^-"}}],
-[
+{"i":42083,"m":6},
+{"i":42084,"m":7,"set":{"q":"Order the following ions by increasing bond order: I. He^(2+) II. O2^(2-) III. N2^-"}},
 {"i":42085,"m":8,"set":{"q":"Which of the following hormones is NOT produced by the pancreas?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42086,"m":9,"set":{"a.ax":["diverticuli"]}},
 {"i":42087,"m":10,"set":{"c.Z":"Fuel cells typically have a working temperature above 1500 °C"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42088,"m":11,"set":{"s":"phys"}},
 {"i":42089,"m":12,"set":{"a.ax":["4:1","4 to 1"]},"sub":{"a":["t","ax","rj"]}},
 {"i":45141,"m":13,"set":{"a.t":"Titanium dioxide lines are strongest at lower temperatures than ionized calcium are"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42090,"m":14}],
-[
-{"i":42091,"m":382}],
-[
+{"i":42090,"m":14},
+{"i":42091,"m":15},
 {"i":42092,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":71136,"m":17},
 {"i":42094,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -568,10 +562,8 @@
 {"i":42151,"m":33,"set":{"q":"What are the first three terms of the Maclaurin series of e^x?","a.t":"1, x, x^2/2"}},
 {"i":42152,"m":34,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42153,"m":35,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42154,"m":36}],
-[
-{"i":42155,"m":37,"set":{"a.ax":["heterozygous","heterozygote"]}}],
-[
+{"i":42154,"m":36},
+{"i":42155,"m":37,"set":{"a.ax":["heterozygous","heterozygote"]}},
 {"i":42156,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42157,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":20,"q":"A 5 Amp current is used to electrolyze the following four molten chlorides: BeCl2, MgCl2, GaCl3, FeCl3. Deposition of 100 grams of which of the following metals will require the longest time?","c":true,"c.W":"Be","c.X":"Mg","c.Y":"Ga","c.Z":"Fe","a":true,"a.t":"Be","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":42158,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

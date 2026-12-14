@@ -97,16 +97,12 @@
 {"i":43637,"m":4,"set":{"a.t":"CARTILAGE","a.ac":["FIBROCARTILAGE"]}},
 {"i":43638,"m":5,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43640,"m":7},
-{"i":43641,"m":8,"set":{"a.t":"17/8","a.ax":["2.125","2 1/8"]}}],
-[
-{"i":43642,"m":166}],
-[
+{"i":43641,"m":8,"set":{"a.t":"17/8","a.ax":["2.125","2 1/8"]}},
+{"i":43642,"m":9},
 {"i":43643,"m":10,"set":{"f":"MC","q":"Which of the following is NOT a way to mitigate the danger of mass wasting?","c":true,"c.W":"Containing rock fall through man made structures","c.X":"Planting trees","c.Y":"Increasing the water content of sediment","c.Z":"Creating sections where the gradient is 0","a.t":"Increasing the water content of sediment","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":43644,"m":11,"set":{"s":"phys"}},
-{"i":43645,"m":12}],
-[
-{"i":43646,"m":170,"set":{"f":"SA","a.t":"t^1.5","a.ax":["t^(3/2)","t to the 3/2"]}}],
-[
+{"i":43645,"m":12},
+{"i":43646,"m":13,"set":{"f":"SA","a.t":"t^1.5","a.ax":["t^(3/2)","t to the 3/2"]}},
 {"i":43647,"m":14,"set":{"a.t":"CARTILAGE","a.ac":["FIBROCARTILAGE"]}},
 {"i":43648,"m":15,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43649,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -120,10 +116,8 @@
 {"i":43657,"m":25,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43658,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43659,"m":27},
-{"i":43660,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":43661,"m":186,"set":{"q":"The number p! has 540 factors, where p is a prime number. Compute the amount of factors that (p-1)! Has."}}],
-[
+{"i":43660,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":43661,"m":29,"set":{"q":"The number p! has 540 factors, where p is a prime number. Compute the amount of factors that (p-1)! Has."}},
 {"i":43662,"m":30},
 {"i":43663,"m":31,"set":{"c.Z":"Coronal holes"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43664,"m":32},
@@ -236,10 +230,8 @@
 {"i":43755,"m":4,"set":{"a.ax":["convective energy transport"]}},
 {"i":43756,"m":5,"set":{"a.ax":["astrometric binary system"]}},
 {"i":43757,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":43758,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":43759,"m":207,"set":{"q":"P. Aeruginosa has a thin peptidoglycan layer and can result in sepsis. What color would a sample of P. Aeruginosa be after having been stained with crystal violet and washed with iodine and ethanol?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":43758,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":43759,"m":8,"set":{"q":"P. Aeruginosa has a thin peptidoglycan layer and can result in sepsis. What color would a sample of P. Aeruginosa be after having been stained with crystal violet and washed with iodine and ethanol?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43760,"m":9,"set":{"c.X":"Fuchsine"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43761,"m":10,"set":{"a.t":"It is used for extraction of oil from oilseed."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43762,"m":11},
@@ -258,10 +250,8 @@
 {"i":43775,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43776,"m":25,"set":{"q":"What is the name of the chain of volcanoes that stretches from northern California into British Columbia in Canada?"}},
 {"i":43777,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":71155,"m":27,"set":{"q":"Two neutral hydrogen atoms are ten centimeters apart. Which of the following is NOT true of the system?","a.t":"The electromagnetic force will repel the hydrogen atoms","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":43778,"m":227,"set":{"c.Z":"UBE4B"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":71155,"m":27,"set":{"q":"Two neutral hydrogen atoms are ten centimeters apart. Which of the following is NOT true of the system?","a.t":"The electromagnetic force will repel the hydrogen atoms","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
+{"i":43778,"m":28,"set":{"c.Z":"UBE4B"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43779,"m":29,"set":{"a.ax":["F-box family","F-box"]}},
 {"i":45183,"m":30,"set":{"c.W":"molar heats of vaporization of components are nearly equal","c.X":"linear crystal growth rate depends on the degree of supersaturation","c.Y":"linear crystal growth rate does not depend on the crystal size","a.t":"linear crystal growth rate does not depend on the crystal size"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43780,"m":31},

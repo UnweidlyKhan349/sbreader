@@ -881,6 +881,7 @@
 {"i":26210,"m":21},
 {"i":26211,"m":22,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26212,"m":23,"set":{"s":"chem"}},
+{"i":70141,"m":24},
 {"i":26213,"m":25},
 {"i":26214,"m":26,"set":{"a.t":"Static friction between two surfaces can vary in magnitude over time"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26215,"m":27,"set":{"a.ac":["H BAR"],"a.rj":["PLANCK’S CONSTANT"]}},
@@ -890,6 +891,7 @@
 {"i":26219,"m":31},
 {"i":26220,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26221,"m":33,"set":{"q":"Rank the following three bonds in terms of increasing bond force constant: 1) Ethylene C – H bond; 2) Acetylene C – H bond; 3) Acetylene C – C bond.","a.t":"1,2,3"}},
+{"i":70142,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26222,"m":35},
 {"i":26223,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26224,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -1108,10 +1110,8 @@
 {"i":26581,"m":41,"set":{"q":"According to the ABC hypothesis, which floral whorl is produced when both A and B genes are inactivated?","a.t":"CARPELS"}},
 {"i":26582,"m":42,"set":{"q":"Identify all of the following three statements that are true of an Western blot: 1) It is mainly used to identify post translational modifications; 2) It mainly detects proteins rather than nucleic acids; 3) An SDS-page must be run before the blot is performed.","a.t":"2 AND 3"}}],
 [
-{"i":70141,"m":24},
-{"i":70142,"m":34,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70144,"m":26,"set":{"q":"Simplify the expression i^123.","a.rj":["i"]}}],
 [
-{"i":70144,"m":26,"set":{"q":"Simplify the expression i^123.","a.rj":["i"]}},
 {"i":70145,"m":27},
 {"i":70146,"m":29,"set":{"a.ax":["neutral hydrogen","hi"]}},
 {"i":70147,"m":39}],
@@ -1120,53 +1120,62 @@
 {"i":70151,"m":23}],
 [
 {"i":70153,"m":1,"set":{"q":"What is the minimum value of 2^n mod 2020 for any positive integer n?"}},
-{"i":70154,"m":2,"set":{"a.ax":["occlusion"]}},
-{"i":70155,"m":15,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70156,"m":19},
+{"i":70154,"m":2,"set":{"a.ax":["occlusion"]}}],
+[
+{"i":70155,"m":15,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
+{"i":70156,"m":19}],
+[
 {"i":70160,"m":37}],
 [
 {"i":70162,"m":4},
-{"i":70164,"m":12,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70164,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70165,"m":13},
 {"i":70166,"m":16,"set":{"a.t":"NEUTRON STAR","a.ax":["a neutron star","neutron stars"]}},
 {"i":70167,"m":36},
-{"i":70168,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70168,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70169,"m":45}],
 [
-{"i":70170,"m":0,"set":{"a.ax":["rhodophyta","rhodophytes"]}}],
-[
+{"i":70170,"m":0,"set":{"a.ax":["rhodophyta","rhodophytes"]}},
 {"i":70173,"m":7},
-{"i":70174,"m":8,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70174,"m":8,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70175,"m":11},
-{"i":70176,"m":14,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70176,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70177,"m":15},
 {"i":70178,"m":18},
 {"i":70179,"m":44}],
 [
-{"i":70181,"m":5},
-{"i":70182,"m":11,"set":{"q":"In the Lennard-Jones potential, the r^6 term is used to approximate the potential energy of what specific class of intermolecular interactions?","a.ax":["London dispersion forces","van der Waals"]}},
+{"i":70181,"m":5}],
+[
+{"i":70182,"m":11,"set":{"q":"In the Lennard-Jones potential, the r^6 term is used to approximate the potential energy of what specific class of intermolecular interactions?","a.ac":["DISPERSION FORCES"],"a.ax":["London dispersion forces","van der Waals"]}}],
+[
 {"i":70183,"m":13},
 {"i":70184,"m":21,"set":{"q":"If f(x) = x^3 – 3x^2 + 3x – 9, what is the derivative of the inverse of f at x = 0?"}},
 {"i":70185,"m":24},
-{"i":70186,"m":30,"set":{"q":"The position of a particle along the x-axis is described by the function x(t) = 3t^3 – 6t^2 + 18t + 14. Which of the following accurately describes the particle’s motion at time t = 2?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70186,"m":30,"set":{"q":"The position of a particle along the x-axis is described by the function x(t) = 3t^3 – 6t^2 + 18t + 14. Which of the following accurately describes the particle’s motion at time t = 2?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70187,"m":34}],
-[
-{"i":70188,"m":35,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70187,"m":34},
+{"i":70188,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":70189,"m":45}],
 [
-{"i":70191,"m":2},
-{"i":70192,"m":5},
-{"i":70193,"m":7,"set":{"a.t":"√6","a.ac":["SQUARE ROOT OF 6"]}},
-{"i":70194,"m":13},
-{"i":70195,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70196,"m":23},
-{"i":70197,"m":34,"set":{"a.ax":["reciprocal of heat capacity"]}},
-{"i":70198,"m":40},
-{"i":70199,"m":42,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70191,"m":2,"set":{"q":"Evaluate the expression sine of 15 degrees times the cosine of 15 degrees."}}],
 [
-{"i":70200,"m":40,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70192,"m":5,"set":{"f":"SA"},"del":["c","c.W","c.X","c.Y","c.Z","a.l"]}],
+[
+{"i":70193,"m":7,"set":{"q":"A volleyball on Earth and a golf ball on the moon are dropped from rest at the same height. Right before they reach the ground, they have the same kinetic energy. Given that the force of gravity on the moon’s surface is one sixth as strong as the force of gravity on the Earth’s surface, what is the ratio of the momentum of the golf ball to that of the volleyball right before they reach the ground?","a.t":"√6","a.ac":["SQUARE ROOT OF 6"]}}],
+[
+{"i":70194,"m":13}],
+[
+{"i":70195,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70196,"m":23}],
+[
+{"i":70197,"m":34,"set":{"a.ax":["reciprocal of heat capacity"]}}],
+[
+{"i":70198,"m":40,"set":{"q":"Identify all of the following depositional environments in which cross-bedding may develop: 1) Aeolian sand dunes; 2) Side bank of a meandering river; 3) Tidal flat."}},
+{"i":70199,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+[
+{"i":70200,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":85896,"m":9,"set":{"a.ax":["1) TEMPO; 2) ESR","1) tempo; 2) electron paramagnetic resonance"]},"del":["a.ac"]}],
 [
@@ -1281,9 +1290,9 @@
 {"i":26583,"m":43,"set":{"q":"In celestial mechanics, the effective potential is used to convert a two-body problem to a one-body one. It is defined as the sum of the potential energy and what other quantity?","a.t":"Angular kinetic energy"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26584,"m":44}],
 [
-{"i":70157,"m":25,"set":{"c.W":"The H – H bond strength decreases because tungsten donates electrons into the H – H sigma star orbital","c.X":"The H – H bond strength increases because tungsten donates electrons into the H – H sigma orbital","c.Y":"The H – H bond strength decreases because tungsten donates electrons into the H – H pi star orbital","c.Z":"The H – H bond strength increases because tungsten donates electrons into the H – H pi orbital","a.t":"The H – H bond strength decreases because tungsten donates electrons into the H – H sigma star orbital"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70157,"m":25,"set":{"c.W":"The H – H bond strength decreases because tungsten donates electrons into the H – H sigma star orbital","c.X":"The H – H bond strength increases because tungsten donates electrons into the H – H sigma orbital","c.Y":"The H – H bond strength decreases because tungsten donates electrons into the H – H pi star orbital","c.Z":"The H – H bond strength increases because tungsten donates electrons into the H – H pi orbital","a.t":"The H – H bond strength decreases because tungsten donates electrons into the H – H sigma star orbital"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70159,"m":35,"set":{"q":"What is the name for devices containing one p – n junction that convert light into electrical current?"}},
-{"i":70161,"m":41,"set":{"a.t":"Formation of carbon dioxide and hydrogen gas from water vapor and carbon monoxide"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70161,"m":41,"set":{"a.t":"Formation of carbon dioxide and hydrogen gas from water vapor and carbon monoxide"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":70172,"m":6,"set":{"q":"When a P-V - T surface is sketched for an ideal gas, what is the mathematical relationship between the two remaining variables along an isotherm on the surface?","a.ax":["inversely proportional"]}}],
 [
