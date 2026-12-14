@@ -458,3 +458,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Login and sign-up pages are no longer offered to search engines.
 - The offline line is gone from Tips; Home and About no longer say "after one visit".
 - The home page no longer mentions working offline; About still answers it.
+- Random names: the first word is always plainly an adjective ("solar-", "metallic-"), never a word that could be a noun ("submarine-isochron").
+- Multiplayer: offline, Go and the room links in the lobby show "Disconnected from server" instead of opening a room that can do nothing; overriding your own answer is held back while disconnected, like buzzing and chat.

@@ -135,14 +135,16 @@
   // Henyey), a word that only works inside its own term ("Chicken",
   // "Greatest", "Zero") and pieces of a word stay out. Nouns used as
   // describing words ("subduction", "ejecta", "transform") were dropped on
-  // December 13, 2026: "ejecta-thermosphere" read as two nouns.
-  const DESCRIBING = new Set(`amphoteric casparian columnar disruptive geostrophic hydrostatic inert infrared isostatic meso molecular nuclear magnetic orographic
-    orbital photoelectric quantum recessive relativistic sonic stabilizing thermal thermohaline tidal turbidity ultraviolet angular
-    oblique pyroclastic plinian phreatic alluvial parabolic barchanoid transverse longitudinal banded vesicular porphyritic
-    discontinuous metallic lunar globular zombie gravitational solar coronal asymptotic eclipsing spectroscopic luminous elliptical
-    lenticular spiral flocculent barred galactic planetary cosmic retrograde sidereal synodic neap annular zodiacal katabatic adiabatic
-    occluded antarctic amphidromic longshore baymouth continental submarine abyssal divergent convergent volcanic clastic biogenic
-    graded radiometric metamorphic accretionary crystalloblastic hummocky fluid`.split(/\s+/));
+  // December 13, 2026: "ejecta-thermosphere" read as two nouns. On December
+  // 14 so were words that can be nouns or verbs as well ("submarine",
+  // "quantum", "spiral", "fluid", "infrared", "eclipsing"): the first word
+  // is always plainly an adjective ("solar", "metallic", "gravitational").
+  const DESCRIBING = new Set(`amphoteric casparian columnar disruptive geostrophic hydrostatic inert isostatic molecular nuclear magnetic orographic orbital
+    photoelectric recessive relativistic sonic thermal thermohaline tidal angular oblique pyroclastic plinian phreatic alluvial
+    parabolic barchanoid transverse longitudinal banded vesicular porphyritic discontinuous metallic lunar globular gravitational solar
+    coronal asymptotic spectroscopic luminous elliptical lenticular flocculent barred galactic planetary cosmic retrograde sidereal
+    synodic annular zodiacal katabatic adiabatic occluded amphidromic longshore continental abyssal divergent convergent volcanic
+    clastic biogenic radiometric metamorphic accretionary crystalloblastic hummocky`.split(/\s+/));
   // The noun is a term of its own that names something particular (a
   // ventifact, graupel, a syzygy), never a word that could sit in any
   // sentence ("points", "body", "line", "zone"; December 1, 2026), nor an

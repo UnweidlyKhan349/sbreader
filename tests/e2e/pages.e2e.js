@@ -187,6 +187,12 @@ test('the Multiplayer lobby shows the Disconnected dialog when the connection dr
   await page.waitForFunction(() => document.getElementById('alert-modal').classList.contains('show'));
   assert.strictEqual(await page.textContent('#alert-modal-text'), 'Disconnected from server');
   assert.match(await page.textContent('#activeSummary'), /^You're offline\. Multiplayer needs an internet connection\.$/);
+  // Go while offline: the dialog again, still in the lobby.
+  await page.evaluate(() => SBSite.hideModal(document.getElementById('alert-modal')));
+  await page.waitForFunction(() => !document.getElementById('alert-modal').classList.contains('show'));
+  await page.click('#roomForm button[type=submit]');
+  await page.waitForFunction(() => document.getElementById('alert-modal').classList.contains('show'));
+  assert.doesNotMatch(page.url(), /room=/);
   await ctx.setOffline(false);
   await page.waitForFunction(() => !document.getElementById('alert-modal').classList.contains('show'));
   await ctx.close();

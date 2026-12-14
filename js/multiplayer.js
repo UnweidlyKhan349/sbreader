@@ -132,6 +132,9 @@
 
   function goToRoom(href) {
     if (joining || myState.role) return;
+    // Offline nothing can be joined: the dialog again, instead of a room
+    // that only answers "Disconnected from server" (December 14, 2026).
+    if (typeof navigator !== 'undefined' && navigator.onLine === false) { SBSite.alert('Disconnected from server'); return; }
     try { history.pushState(null, '', href); } catch (e) { location.href = href; return; }
     if (!joinFromLink()) location.reload();
   }
@@ -2595,7 +2598,8 @@
   let connectionTimer = null;
   let connectionLost = false;
   // While this player's connection is lost, buzzing, answering, starting,
-  // skipping, pausing and chat do nothing but show "Disconnected from
+  // skipping, pausing, chat and overriding one's own answer (since December
+  // 14, 2026) do nothing but show "Disconnected from
   // server" again, as on QB Reader, where nothing reaches the room until
   // the connection is back. Until December 6, 2026 they all worked: a
   // player cut off from everyone carries on the room from their own copy
@@ -3659,6 +3663,7 @@
     // to correct yet (see fullRenderFromState), and hostOverrideLastGrade()
     // enforces the same restrictions again on the host side for a message
     // sent straight over the wire.
+    if (cutOff()) return;
     if (myState.role === 'host') hostOverrideLastGrade(myState.myId);
     else if (client) client.send({ type: 'override' });
   }
