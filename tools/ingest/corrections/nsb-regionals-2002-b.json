@@ -28,7 +28,7 @@
 {"i":88218,"m":24},
 {"i":88219,"m":25,"sub":{"a":["t","l"]}},
 {"i":88220,"m":26,"sub":{"a":["t","l"]}},
-{"i":88221,"m":27,"set":{"s":"phys","a.ax":["-260.15","-260.2","-260 C"]}},
+{"i":88221,"m":27,"set":{"a.ax":["-260.15","-260.2","-260 C"]}},
 {"i":88222,"m":28,"set":{"s":"math"}},
 {"i":88223,"m":29,"set":{"q":"The file extension .MID usually means that the file can be opened by what type of program:"},"sub":{"a":["t","l"]}},
 {"i":88224,"m":30,"set":{"s":"math"}},

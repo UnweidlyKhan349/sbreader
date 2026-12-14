@@ -125,7 +125,7 @@
 {"i":17004,"m":26,"set":{"a.t":"11 / 9"}},
 {"i":17005,"m":27},
 {"i":17006,"m":28,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":17008,"m":31,"set":{"s":"phys"}},
+{"i":17008,"m":31},
 {"i":17009,"m":32,"set":{"q":"A star is observed with peak wavelength 300 nanometers. To one significant figure, what is its temperature in Kelvin?","a.ax":["1e4"]}},
 {"i":17010,"m":33,"set":{"a.ax":["25x","25 times"]}},
 {"i":17011,"m":34},

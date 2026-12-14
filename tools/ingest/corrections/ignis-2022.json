@@ -609,7 +609,7 @@
 {"i":10728,"m":17},
 {"i":10729,"m":18},
 {"i":10730,"m":19,"set":{"q":"A light ray traveling from water to air is positioned at the critical angle. At this angle, instead of partially reflecting and refracting, what phenomenon occurs when the light ray hits the air-water boundary?","a.ax":["TIR"]},"sub":{"a":["t","ax","rj"]}},
-{"i":10731,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":13,"q":"The bald eagle, peregrine falcon, and osprey’s population recovery since being placed on the endangered species list can be attributed to the 1972 ban of what chemical compound by the EPA?","a":true,"a.t":"DDT","a.ac":["dichlorodiphenyltrichloroethane"],"pg":14},"order":["s","f","qt","n","q","a","pg"]},
+{"i":10731,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":13,"q":"The bald eagle, peregrine falcon, and osprey’s population recovery since being placed on the endangered species list can be attributed to the 1972 ban of what chemical compound by the EPA?","a":true,"a.t":"DDT","a.ac":["dichlorodiphenyltrichloroethane"],"pg":14},"order":["s","f","qt","n","q","a","pg"]},
 {"i":10732,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":13,"q":"Which of the following best describes a nuclear fission reaction with a mass equal to its critical mass?","c":true,"c.W":"Inactive","c.X":"Exponentially decaying","c.Y":"Self-sustaining","c.Z":"Exponentially growing","a":true,"a.t":"Self-sustaining","a.l":"Y","pg":14},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":10733,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10734,"m":21},

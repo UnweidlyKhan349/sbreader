@@ -398,7 +398,7 @@
 {"i":97936,"m":32,"sub":{"a":["t","l"]}},
 {"i":97937,"m":33},
 {"i":97938,"m":34,"set":{"s":"bio"}},
-{"i":97939,"m":35,"set":{"s":"chem"}},
+{"i":97939,"m":35},
 {"i":97940,"m":36,"sub":{"a":["t","l"]}},
 {"i":97941,"m":37,"set":{"q":"At a certain temperature, the weak acid HCN has an acid dissociation constant in water equal to 2.0 × 10^-10. If a 2 molar solution of sodium cyanide was prepared, what is the pH of this solution, to one decimal place?"}},
 {"i":97942,"m":38},

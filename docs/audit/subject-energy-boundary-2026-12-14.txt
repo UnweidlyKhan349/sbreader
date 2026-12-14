@@ -1,0 +1,275 @@
+# Energy boundary, third reading (December 14, 2026)
+# Unprinted questions not in Energy whose words touch technology, resources, conventions or trivia: 1,881 read by a first reader, 287 proposed for Energy, each proposal checked by one to five second readers; disputes decided by hand.
+# id | from | to | reason
+1170 | phys | energy | wind turbine efficiency limit as technology
+1171 | phys | energy | wind turbine Betz limit as technology
+1480 | phys | energy | wind turbine power coefficient as technology
+1239 | phys | energy | electricity price cost calculation
+1750 | phys | energy | solar thermal power plant design
+5170 | phys | energy | device (rectifier) for power conversion
+10168 | math | energy | computer science algorithm for Go
+10731 | bio | energy | EPA policy ban trivia
+17008 | phys | energy | class of technologies (spintronics)
+20001 | bio | energy | industrial byproduct naming trivia
+20139 | chem | energy | refractory use in smelting engineering
+20376 | bio | energy | naming trivia
+20387 | chem | energy | naming trivia
+22185 | ess | energy | carbon capture technology for coal plants
+23113 | phys | energy | generator technology
+23114 | phys | energy | thermoelectric generator technology
+23412 | phys | energy | reactor type as technology
+23580 | phys | energy | reactor type as technology
+23581 | phys | energy | reactor proliferation policy
+24153 | phys | energy | reactor safety comparison
+34762 | chem | energy | natural gas processing industry
+40900 | chem | energy | fuel blend product (E15)
+41732 | chem | energy | battery types as devices
+48840 | phys | energy | unit conversion
+48919 | chem | energy | natural resource source of helium
+49804 | phys | energy | energy unit conversion
+52068 | chem | energy | gasoline additive product trivia
+52209 | chem | energy | lab practice error source
+56095 | phys | energy | unit conversion
+56192 | math | energy | unit conversion
+56219 | chem | energy | battery technology and regulation
+56242 | phys | energy | unit conversion
+56391 | phys | energy | unit conversion
+56491 | math | energy | unit conversion
+56685 | math | energy | unit conversion
+56837 | phys | energy | fuel use statistics for hot water
+56859 | phys | energy | coal use for lighting statistics
+56881 | phys | energy | appliance lighting power comparison
+56892 | phys | energy | water heater rating
+56893 | phys | energy | building insulation rating
+56956 | phys | energy | household electricity use
+56968 | phys | energy | electricity cost of appliance
+56976 | phys | energy | vehicle fuel energy use
+57000 | phys | energy | solar and battery storage losses
+57011 | phys | energy | heat pump appliance
+57032 | phys | energy | standby power statistics
+57201 | phys | energy | energy storage technology
+57389 | chem | energy | coal gasification technology
+57464 | chem | energy | oil refinery output
+57516 | chem | energy | battery technology comparison
+57540 | phys | energy | charger standby consumption
+57581 | math | energy | unit conversion
+57595 | math | energy | unit conversion
+57630 | chem | energy | coal pollutant and emissions policy
+57666 | phys | energy | unit conversion
+57667 | math | energy | unit conversion
+57680 | chem | energy | measurement practice with a battery
+57681 | math | energy | unit conversion
+57767 | phys | energy | unit conversion
+57781 | math | energy | petroleum use statistics
+58494 | phys | energy | battery as a device
+58495 | chem | energy | automobile battery type
+58575 | chem | energy | gasoline and engine efficiency
+58601 | bio | energy | bioplastics production technology
+58811 | ess | energy | methane hydrate as an energy resource
+58895 | chem | energy | natural gas as a resource
+58896 | chem | energy | natural gas storage and transport
+59504 | bio | energy | lab practice (wind tunnel)
+59970 | phys | energy | gas turbine cycle as engineering
+60254 | phys | energy | appliance technology (rectifiers)
+60388 | chem | energy | fuel product rating
+60711 | phys | energy | reactor coolants
+61131 | chem | energy | heating oil and diesel products
+61154 | phys | energy | furnace efficiency and cost
+61217 | chem | energy | fuel carbon intensity ranking
+61346 | phys | energy | solar cell technology research
+61601 | chem | energy | invention trivia (telegraph battery)
+61920 | phys | energy | reactor type
+61927 | phys | energy | nuclear power fuel choice
+62073 | phys | energy | lighting technology
+62148 | ess | energy | oil sands resource
+62156 | chem | energy | fuel rod cladding
+61472 | phys | energy | insulation materials
+62398 | chem | energy | battery type as a device
+62408 | phys | energy | HVAC device
+62453 | chem | energy | battery technology statements
+62534 | phys | energy | computer record trivia
+62628 | chem | energy | car battery type
+62649 | phys | energy | reactor moderator
+62942 | phys | energy | lighting technology
+62994 | chem | energy | biofuels
+63152 | chem | energy | fuel cell types
+63187 | chem | energy | battery anode material
+63214 | phys | energy | power plant rating convention
+63250 | phys | energy | lightbulb technologies
+63263 | phys | energy | fuel rod coating
+63397 | chem | energy | car battery type
+63451 | chem | energy | battery technology
+63496 | phys | energy | reactor moderator
+63546 | phys | energy | generator machine
+63634 | chem | energy | experimental battery
+63752 | phys | energy | ITER fusion reactor project
+63782 | phys | energy | reactor coolant
+63813 | phys | energy | reactor coolant
+63825 | chem | energy | biodiesel technology
+63849 | chem | energy | fuel additive ban policy
+64053 | chem | energy | ethanol fuel policy and pumps
+64216 | chem | energy | gasoline additive history
+64546 | chem | energy | clean coal combustor
+64647 | chem | energy | rechargeable battery technology
+64721 | chem | energy | fuel cell fuels
+64996 | ess | energy | energy resource classification
+65349 | chem | energy | nuclear fuel reprocessing
+65391 | chem | energy | fuel rod cladding
+65434 | chem | energy | battery manufacturing
+65809 | chem | energy | battery capacity units
+66216 | phys | energy | fuel rod cladding
+66361 | chem | energy | battery recycling and anode
+66706 | phys | energy | molten salt reactor design
+67058 | chem | energy | sodium-ion battery technology
+67372 | chem | energy | sodium-ion battery technology
+73215 | phys | energy | utility-pole transformer as a device name
+74748 | math | energy | unit conversion
+74776 | chem | energy | everyday use of a battery type
+74835 | math | energy | unit conversion
+74892 | math | energy | unit conversion and notation
+74934 | math | energy | unit conversion
+74977 | math | energy | unit conversion
+75206 | math | energy | unit conversion
+75914 | ess | energy | weather record trivia
+76037 | math | energy | unit conversion
+76044 | math | energy | unit conversion
+76090 | phys | energy | temperature scale conversion
+76091 | phys | energy | temperature scale conversion
+76099 | math | energy | unit conversion and notation
+77230 | phys | energy | electricity price statistics
+77355 | phys | energy | horsepower to watts unit conversion
+78483 | ess | energy | mining policy and reclamation term
+79686 | phys | energy | acronym trivia
+79982 | ess | energy | energy resource classification
+79989 | phys | energy | product conventions of battery sizes
+81426 | phys | energy | unit electricity is sold by
+80863 | math | energy | unit conversion
+81644 | math | energy | unit conversion
+88221 | phys | energy | unit conversion
+83945 | phys | energy | unit conversion
+87729 | math | energy | unit conversion
+80611 | chem | energy | fuel production trivia
+81057 | chem | energy | fuel rating scale
+83291 | chem | energy | fuel rating scale
+81253 | chem | energy | agency and disposal policy
+81914 | phys | energy | nuclear fuel resource and policy
+81915 | phys | energy | types of lightbulbs
+82416 | phys | energy | lightbulb efficiency ranking
+81959 | phys | energy | heating technology efficiency
+82215 | phys | energy | energy resources
+82477 | phys | energy | fuel energy comparison
+82558 | phys | energy | vehicle energy efficiency
+82564 | ess | energy | carbon storage and resource
+82781 | phys | energy | electricity cost calculation
+82844 | phys | energy | product trivia
+83429 | chem | energy | product use trivia
+81710 | chem | energy | biofuel production economics
+84576 | chem | energy | fossil fuel energy density comparison
+84801 | ess | energy | siting energy generation by location
+84892 | chem | energy | power plant operation
+85214 | ess | energy | energy resource classification
+91520 | phys | energy | materials trivia about disk drive read heads
+91880 | bio | energy | record trivia about animal age
+91946 | phys | energy | power plant conversion efficiency statistic
+91988 | chem | energy | form of reactor fuel as technology
+91991 | phys | energy | reactor coolant technology
+91996 | phys | energy | Oklo reactor significance trivia
+91998 | phys | energy | moderator in first reactor history and technology
+92026 | chem | energy | fuel resource trivia
+92031 | ess | energy | fossil fuel resource trivia
+92044 | chem | energy | power plant exhaust technology
+92094 | phys | energy | engine heat loss statistic
+92117 | chem | energy | EPA classification of gasoline component
+95051 | phys | energy | wind turbine efficiency limit as technology
+95088 | ess | energy | coal for home heating resource
+95120 | ess | energy | coal energy content resource
+95160 | phys | energy | wind turbine efficiency limit as technology
+95287 | phys | energy | ranking of engine and turbine efficiencies
+95862 | phys | energy | lighting appliance efficiency
+95876 | chem | energy | car battery type
+96248 | chem | energy | fuel resource emissions comparison
+97939 | chem | energy | nuclear fuel cycle steps as technology
+99599 | phys | energy | fuel energy resource ranking
+100549 | phys | energy | unit prefix convention
+101652 | chem | energy | history of first battery
+101765 | phys | energy | generator device naming
+102223 | ess | energy | coal energy resource
+102253 | phys | energy | wind turbine efficiency limit as technology
+102283 | phys | energy | fuel energy resource comparison
+102344 | phys | energy | reactor fuel product term
+103047 | phys | energy | car battery voltage
+103048 | phys | energy | lead acid battery charge level
+103066 | phys | energy | wind turbine efficiency limit as technology
+104596 | phys | energy | notation abbreviation
+104903 | chem | energy | gasoline additive history
+105173 | chem | energy | petroleum products uses
+105741 | chem | energy | fuel product
+105774 | ess | energy | power plant siting
+105775 | ess | energy | hydroelectric plants and emissions policy
+105797 | phys | energy | solar cell device
+105816 | phys | energy | unit conversion
+105839 | phys | energy | device materials
+105840 | phys | energy | device output
+105849 | phys | energy | unit conversion with fuels
+105853 | phys | energy | unit conversion
+105855 | phys | energy | unit conversion
+105857 | phys | energy | unit conversion
+105905 | phys | energy | imperial unit convention
+105906 | phys | energy | unit conversion
+106216 | bio | energy | fuel plant trivia
+106250 | math | energy | unit conversion
+106291 | chem | energy | history of first battery
+106380 | chem | energy | lab practice glassware
+106601 | chem | energy | biofuel comparison
+108567 | phys | energy | acronym expansion
+108903 | phys | energy | unit conversion
+108916 | chem | energy | coal use
+108919 | ess | energy | energy resource classification
+108921 | phys | energy | unit conversion
+109186 | ess | energy | fracking resource
+109195 | phys | energy | device materials
+109265 | phys | energy | reactor type technology
+109540 | phys | energy | reactor type technology
+109648 | phys | energy | reactor type technology
+109673 | phys | energy | engine technology
+110319 | chem | energy | everyday uses of an element
+110897 | phys | energy | electricity cost calculation
+111550 | phys | energy | unit conversion
+111567 | ess | energy | coal quality resource
+111573 | ess | energy | fossil fuels definition
+111892 | chem | energy | biodiesel product facts
+112838 | chem | energy | gasoline additive history
+112884 | phys | energy | temperature scale convention
+112934 | phys | energy | Curiosity RTG power source, space technology
+113029 | chem | energy | Li-ion battery electrode material, device
+113034 | phys | energy | radioisotope generator fuel, technology
+114035 | math | energy | plain unit conversion
+114089 | chem | energy | petroleum composition, energy resource
+114119 | chem | energy | Fischer-Tropsch fuel process, energy technology
+114120 | bio | energy | ABE fermentation history and process trivia
+114128 | bio | energy | bagasse as biofuel, energy resource
+114370 | phys | energy | SI unit abbreviation, notation convention
+114471 | chem | energy | natural gas, energy resource
+114473 | chem | energy | sweet vs sour crude, energy resource
+114538 | math | energy | name trivia, Plato
+114706 | ess | energy | coal types, energy resource
+114756 | chem | energy | ethanol as engine fuel, energy resource
+114767 | chem | energy | types of biofuel, energy resource
+114768 | chem | energy | biofuel products, energy resource
+116200 | chem | energy | gasoline octane rating, fuel
+116201 | chem | energy | gasoline octane rating, fuel
+116549 | chem | energy | octane rating definition, fuel
+116700 | chem | energy | syngas as synthetic fuel intermediate
+116792 | phys | energy | wind turbine limit, power technology
+117175 | chem | energy | Bergius coal liquefaction process, fuels
+117619 | ess | energy | geography trivia
+115870 | phys | energy | barometer instrument type
+125435 | chem | energy | diesel fuel cetane/octane, fuel
+57308 | math | energy | fuel cost policy arithmetic
+80296 | phys | energy | kilowatt-hour unit calculation
+80585 | phys | energy | kilowatt-hour unit calculation
+81005 | phys | energy | kilowatt-hour unit calculation
+113065 | chem | energy | reactor neutron poisons, reactor technology
+114840 | ess | energy | coal types, energy resource
+125260 | ess | energy | coal types, energy resource
+# Kept in their science after a dispute or by hand: 31651, 49650, 55446, 57366, 58859, 64699, 64826, 64924, 65041, 76019, 76625, 88222, 116205, 116461, 116462, 105860

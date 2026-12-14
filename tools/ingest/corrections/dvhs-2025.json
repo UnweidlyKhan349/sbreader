@@ -140,7 +140,7 @@
 {"i":40884,"m":15,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":40888,"m":19,"set":{"s":"chem"}},
 {"i":40898,"m":29},
-{"i":40900,"m":31,"set":{"s":"chem","a.ax":["ethyl alcohol"]}},
+{"i":40900,"m":31,"set":{"a.ax":["ethyl alcohol"]}},
 {"i":40904,"m":35,"set":{"q":"Which of the following is the correct range for the function f(x)=|x|?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":40905,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":19,"q":"What is the equation in slope intercept form of a line that passes through the points (2,4) and (3,5)?","a":true,"a.t":"y=x+2"},"order":["s","f","qt","n","q","a"]},
 {"i":40907,"m":37},

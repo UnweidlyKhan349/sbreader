@@ -326,7 +326,7 @@
 {"i":10165,"m":23,"set":{"q":"Before crossing over can occur between chromosomes, homologous chromosomes must be attached to each other. What zipper-like structure forms in early prophase I to hold the homologs tightly together?"}},
 {"i":10166,"m":24},
 {"i":10167,"m":25,"set":{"a.t":"1, 2, 3","a.ac":["All of them"]}},
-{"i":10168,"m":26,"set":{"s":"math","a.ax":["Monte Carlo simulation"]}},
+{"i":10168,"m":26,"set":{"a.ax":["Monte Carlo simulation"]}},
 {"i":10169,"m":27,"set":{"a.t":"Finding matches between a DNA sequence and DNA sequences in a database"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10171,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10172,"m":30,"set":{"a.t":"3,1,2"}},

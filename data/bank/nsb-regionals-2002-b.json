@@ -28,7 +28,7 @@
 {"i":88218,"s":"math","f":"SA","qt":"bonus","n":13,"q":"If y varies directly as x, and y = 42 when x = 30, find y if x = 45:","a":{"t":"63"},"pg":7},
 {"i":88219,"s":"ess","f":"MC","qt":"tossup","n":14,"q":"Which of the following types of moraines does NOT parallel ice flow:","c":{"W":"medial","X":"lateral","Y":"double lateral","Z":"end"},"a":{"t":"end","l":"Z"},"pg":7},
 {"i":88220,"s":"ess","f":"MC","qt":"bonus","n":14,"q":"The combination of lingering air and abundance of particulates and other pollutants in the air over cities produces what is commonly known as the:","c":{"W":"urban depletion area","X":"urban dust dome","Y":"urban frontal zone","Z":"urban overcast zone"},"a":{"t":"urban dust dome","l":"X"},"pg":7},
-{"i":88221,"s":"phys","f":"SA","qt":"tossup","n":15,"q":"Rounded to the nearest decimal place, convert 13 Kelvin into degrees Centigrade:","a":{"t":"-260","ax":["-260.15","-260.2","-260 C"]},"pg":8},
+{"i":88221,"s":"energy","f":"SA","qt":"tossup","n":15,"q":"Rounded to the nearest decimal place, convert 13 Kelvin into degrees Centigrade:","a":{"t":"-260","ax":["-260.15","-260.2","-260 C"]},"pg":8},
 {"i":88222,"s":"math","f":"SA","qt":"bonus","n":15,"q":"Express the number 9587.3 in proper scientific notation with the correct amount of significant figures:","a":{"t":"9.5873 × 10^3"},"pg":8},
 {"i":88223,"s":"energy","f":"MC","qt":"tossup","n":16,"q":"The file extension .MID usually means that the file can be opened by what type of program:","c":{"W":"text editor","X":"graphics","Y":"database","Z":"music"},"a":{"t":"music","l":"Z"},"pg":8},
 {"i":88224,"s":"math","f":"SA","qt":"bonus","n":16,"q":"The decimal number 15 is equivalent to what octal number?","a":{"t":"17"},"pg":8},

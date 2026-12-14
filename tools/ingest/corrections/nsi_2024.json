@@ -55,7 +55,7 @@
 {"i":22182,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22183,"m":20,"set":{"q":"A wedge of cheese shaped like a triangular prism is sublimating in layers such that the area of the prism’s 3in by 4in right triangular base remains unchanged, while its length decreases. If, when the cheese’s length is 7in, it is sublimating at a rate of 10 in^3/min, at what rate is the surface area of the cheese decreasing?","c.W":"7 in^2/min","c.X":"10 in^2/min","c.Y":"20 in^2/min","c.Z":"70 in^2/min","a.t":"20 in^2/min"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22184,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":22185,"m":22,"set":{"s":"ess","a.t":"Carbon Capture and Storage technology","a.ax":["CCS","carbon capture and sequestration"]}},
+{"i":22185,"m":22,"set":{"a.t":"Carbon Capture and Storage technology","a.ax":["CCS","carbon capture and sequestration"]}},
 {"i":22186,"m":23},
 {"i":22187,"m":24,"set":{"a.ax":["hemocoele","haemocoel"]}},
 {"i":22188,"m":25,"set":{"a.t":"4,3,2,1"}},

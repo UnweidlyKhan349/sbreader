@@ -60,7 +60,7 @@
 [
 {"i":95050,"m":0,"set":{"n":10,"a.t":"FROZEN ORBITS","a.ax":["FROZEN ORBIT"]}}],
 [
-{"i":95051,"m":0,"set":{"s":"phys","n":11},"sub":{"a":["t","l"]}}],
+{"i":95051,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
 {"i":95052,"m":0,"set":{"n":12}}],
 [
@@ -146,7 +146,7 @@
 [
 {"i":96115,"m":0,"set":{"n":10,"q":"In a normal distribution, approximately what percent of data falls within 2 standard deviations of the mean?","a.ac":["95"],"a.ax":["95.4%"]}}],
 [
-{"i":95088,"m":0,"set":{"s":"ess","n":11,"a.ax":["hard coal"]}}],
+{"i":95088,"m":0,"set":{"n":11,"a.ax":["hard coal"]}}],
 [
 {"i":95089,"m":0,"set":{"n":12,"a.t":"CLEAN AIR ACT","a.ax":["CAA"]}}],
 [
@@ -214,7 +214,7 @@
 [
 {"i":95119,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
-{"i":95120,"m":0,"set":{"s":"ess","n":4}}],
+{"i":95120,"m":0,"set":{"n":4}}],
 [
 {"i":95121,"m":0,"set":{"n":5,"c.Z":"Ordovician","a.t":"Ordovician","a.l":"Z"}}],
 [
@@ -296,7 +296,7 @@
 [
 {"i":95159,"m":0,"set":{"n":11,"a.ax":["PALM"]}}],
 [
-{"i":95160,"m":0,"set":{"s":"phys","n":12},"sub":{"a":["t","l"]}}],
+{"i":95160,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
 {"i":95161,"m":0,"set":{"n":1,"a.t":"1 ONLY","a.ax":["HE2","1"]}}],
 [
@@ -568,7 +568,7 @@
 [
 {"i":95286,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
-{"i":95287,"m":0,"set":{"s":"phys","n":7,"a.t":"INTERNAL COMBUSTION ENGINE, GAS TURBINE, STEAM TURBINE, HYDRO","a.ax":["internal combustion, gas turbine, steam turbine, hydro"]}}],
+{"i":95287,"m":0,"set":{"n":7,"a.t":"INTERNAL COMBUSTION ENGINE, GAS TURBINE, STEAM TURBINE, HYDRO","a.ax":["internal combustion, gas turbine, steam turbine, hydro"]}}],
 [
 {"i":95288,"m":0,"set":{"n":1,"a.ax":["coenocyte"]}}],
 [
@@ -1886,7 +1886,7 @@
 [
 {"i":95861,"m":0,"set":{"s":"ess","n":1,"a.t":"WATER VAPOR","a.ac":["WATER"],"a.ax":["H2O"]}}],
 [
-{"i":95862,"m":0,"set":{"s":"phys","n":2,"a.t":"1:9","a.l":"W"}}],
+{"i":95862,"m":0,"set":{"n":2,"a.t":"1:9","a.l":"W"}}],
 [
 {"i":95863,"m":0,"set":{"n":3,"q":"The arctic is estimated to hold what percent of the world’s undiscovered oil and natural gas reserves?"},"sub":{"a":["t","l"]}}],
 [
@@ -1916,11 +1916,11 @@
 [
 {"i":95873,"m":0,"set":{"s":"ess","n":18,"a.ax":["SYNTHETIC CRUDE","synthetic crude oil"]}}],
 [
-{"i":96248,"m":0,"set":{"s":"chem","n":19,"c.Z":"All of these produce the same amount of CO2"},"sub":{"a":["t","l"]}}],
+{"i":96248,"m":0,"set":{"n":19,"c.Z":"All of these produce the same amount of CO2"},"sub":{"a":["t","l"]}}],
 [
 {"i":95875,"m":0,"set":{"n":21,"a.t":"Pennsylvania","a.l":"W"}}],
 [
-{"i":95876,"m":0,"set":{"s":"chem","n":22},"sub":{"a":["t","l"]}}],
+{"i":95876,"m":0,"set":{"n":22},"sub":{"a":["t","l"]}}],
 [
 {"i":95877,"m":0,"set":{"n":1}}],
 [

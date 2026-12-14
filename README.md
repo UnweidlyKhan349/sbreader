@@ -16,12 +16,12 @@ Under the hood it's a static site (a searchable question database, a solo buzzer
 
 | Subject | Questions |
 |---|---|
-| Biology | 23,304 |
-| Earth & Space | 22,204 |
-| Physics | 20,437 |
-| Math | 17,138 |
-| Chemistry | 20,051 |
-| Energy | 3,885 |
+| Biology | 23,295 |
+| Earth & Space | 22,179 |
+| Physics | 20,311 |
+| Math | 17,113 |
+| Chemistry | 19,963 |
+| Energy | 4,158 |
 
 This README covers what the site does, how it's built, the data format, and how to run and test it. Where the questions came from and how they were cleaned is in [docs/data-history.md](docs/data-history.md), the per-tournament counts are in [docs/tournaments.md](docs/tournaments.md), and site changes are in [CHANGELOG.md](CHANGELOG.md).
 
