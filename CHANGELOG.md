@@ -470,3 +470,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - LOST 2 Round 6's first tossup, lost from the scanned packet, is shown in its set page's packet; it isn't played, since two of its choices are correct.
 - Night mode: Database's subject chips use QB Reader's night red, with black text when on, like Play's subject toggles.
 - Multiplayer: going offline while the lobby is still counting players keeps the "You're offline" line (a late count could replace it with "0 active players").
+- Night mode closer to QB Reader's: grey notes and placeholders in its #6c757d, table text #e0e0e0 like the rest of the page, a softer navbar divider, darker disabled boxes and label boxes, the player popover's header, Multiplayer's player rows and close buttons in its colours. Kept where QB Reader's is harder to see: the popover's edge, a select's arrow, the current page number, ticked boxes and a switch's knob.

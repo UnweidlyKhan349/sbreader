@@ -41,13 +41,22 @@
 /* Night: qbreader's palette on top of Bootstrap's dark theme. Borders,
    slider tracks, menu hovers and links take QB Reader's night colours
    (November 29, 2026: borders were #444, links #6ea8fe turning lighter on
-   hover, the slider track #2d2d2d); headings stay white. */
+   hover, the slider track #2d2d2d). Since December 14, 2026 grey text
+   (placeholders, notes, offline players) is QB Reader's #6c757d, not
+   Bootstrap's lighter 75% white, and table text is the body's #e0e0e0, not
+   pure white. */
 [data-bs-theme=dark] {
   color-scheme: dark;
   --bs-body-bg: #222;
   --bs-body-bg-rgb: 34, 34, 34;
   --bs-body-color: #e0e0e0;
   --bs-body-color-rgb: 224, 224, 224;
+  --bs-emphasis-color: #e0e0e0;
+  --bs-emphasis-color-rgb: 224, 224, 224;
+  --bs-secondary-color: #6c757d;
+  --bs-secondary-color-rgb: 108, 117, 125;
+  --bs-tertiary-color: rgba(224, 224, 224, .5);
+  --bs-tertiary-color-rgb: 224, 224, 224;
   --bs-secondary-bg: #6c757d;
   --bs-tertiary-bg: #2b3035;
   --bs-border-color: #6c757d;
@@ -718,6 +727,23 @@ html.mp-direct #lobbyScreen { display: none !important; }
 [data-bs-theme=dark] .btn-outline-danger{--bs-btn-color: #e74c3c;--bs-btn-border-color: #e74c3c;--bs-btn-hover-color: #000;--bs-btn-hover-bg: #e74c3c;--bs-btn-hover-border-color: #e74c3c;--bs-btn-focus-shadow-rgb: 231, 76, 60;--bs-btn-active-color: #000;--bs-btn-active-bg: #e74c3c;--bs-btn-active-border-color: #e74c3c;--bs-btn-disabled-color: #e74c3c;--bs-btn-disabled-bg: transparent;--bs-btn-disabled-border-color: #e74c3c}
 [data-bs-theme=dark] .btn-subject { --bs-btn-disabled-color: #e74c3c; --bs-btn-disabled-border-color: #e74c3c; --bs-btn-hover-bg: transparent; --bs-btn-hover-color: #e74c3c; --bs-btn-hover-border-color: #e74c3c; }
 [data-bs-theme=dark] .btn-subject:disabled.active { background-color: #e74c3c; border-color: #e74c3c; color: #000; }
+/* More of QB Reader's night colours (December 14, 2026): the navbar's
+   divider, disabled boxes, grey label boxes ("Page … of N"), the player
+   popover's header, list rows you can click (Multiplayer's players), close
+   buttons and the image viewer's light button. Kept on purpose where QB
+   Reader's is harder to see: the popover keeps its light edge (QB Reader's
+   dark one vanishes on the dark page), a select's arrow stays light (QB
+   Reader's #343a40 is barely visible), the current page number stays white
+   on blue (QB Reader's is black), ticked boxes keep the site's #375a7f (QB
+   Reader's are a brighter blue than its own buttons and switches) and a
+   switch that's on keeps its white knob. */
+[data-bs-theme=dark] .vr { background-color: rgba(255, 255, 255, .55); }
+[data-bs-theme=dark] .form-control:disabled { background-color: #343a40; }
+[data-bs-theme=dark] .input-group-text { background-color: #343a40; }
+[data-bs-theme=dark] .popover { --bs-popover-bg: #222; --bs-popover-header-bg: #2f2f2f; }
+[data-bs-theme=dark] .list-group { --bs-list-group-color: #e0e0e0; --bs-list-group-action-color: #dee2e6; --bs-list-group-action-hover-color: #dee2e6; --bs-list-group-action-active-color: #e0e0e0; }
+[data-bs-theme=dark] .btn-close { --bs-btn-close-color: #dee2e6; --bs-btn-close-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23dee2e6'%3e%3cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414'/%3e%3c/svg%3e"); filter: none; }
+[data-bs-theme=dark] .btn-light { --bs-btn-color: #000; --bs-btn-bg: #dee2e6; --bs-btn-border-color: #dee2e6; --bs-btn-hover-color: #000; --bs-btn-hover-bg: #e3e6ea; --bs-btn-hover-border-color: #e1e4e8; --bs-btn-active-color: #000; --bs-btn-active-bg: #e5e8eb; --bs-btn-active-border-color: #e1e4e8; --bs-btn-disabled-color: #000; --bs-btn-disabled-bg: #dee2e6; --bs-btn-disabled-border-color: #dee2e6; }
 /* Database's subject chips match Play's subject toggles (December 14, 2026). */
 [data-bs-theme=dark] .chip[data-subject] { --chip-color: #e74c3c; }
 [data-bs-theme=dark] .chip[data-subject].active, [data-bs-theme=dark] .chip[data-subject].active:hover { color: #000; }
