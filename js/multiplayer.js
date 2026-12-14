@@ -1352,12 +1352,12 @@
   // line in the room's history).
   const VOTEKICK_NEEDS_CORRECT = "You can only vote kick once you've answered a question correctly.";
   const votekicks = new Map(); // target id -> { voters: Set, threshold }
-  // A vote kick that hasn't got enough votes in 90 seconds ends, and the
+  // A vote kick that hasn't got enough votes in 30 seconds ends, and the
   // room hears so; a new one can then be started. (Until December 14, 2026
   // one stayed open for good: a vote cast by mistake could never be undone
   // and could add up with votes cast long after.)
   // (The browser tests shorten it with window.__VOTEKICK_OPEN_MS.)
-  const VOTEKICK_OPEN_MS = window.__VOTEKICK_OPEN_MS > 0 ? window.__VOTEKICK_OPEN_MS : 90 * 1000;
+  const VOTEKICK_OPEN_MS = window.__VOTEKICK_OPEN_MS > 0 ? window.__VOTEKICK_OPEN_MS : 30 * 1000;
   function hostVotekick(voterId, targetId) {
     const voter = hostPlayers.get(voterId);
     const target = hostPlayers.get(targetId);

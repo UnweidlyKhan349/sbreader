@@ -548,7 +548,7 @@ test('a link to a room that doesn\'t exist says so in a popup, as QB Reader does
 
 test('a vote kick without enough votes runs out, the room hears so, and a new one can be started', async () => {
   const ctx = await newContext(browser);
-  await ctx.addInitScript(() => { window.__VOTEKICK_OPEN_MS = 3000; }); // 90 seconds on the site
+  await ctx.addInitScript(() => { window.__VOTEKICK_OPEN_MS = 3000; }); // 30 seconds on the site
   const r = room();
   const a = await joinRoom(ctx, server.url, r);
   const g = await joinRoom(ctx, server.url, r);
