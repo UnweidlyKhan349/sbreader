@@ -143,10 +143,8 @@
 {"i":51787,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":24,"q":"Warren tries contacting aliens by blasting “Beam me up, Scotty” from his computer at full volume. If there were, theoretically, an alien civilization on a planet orbiting Alpha Centauri with advanced enough tools to pick up this particular signal, estimate the order of magnitude of the absolute value of the decibel level it would hear “Beam me up, Scotty” at.","a":true,"a.t":"3","pg":26},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":51788,"m":0,"set":{"q":"What is the value of (6^7 + 8! + 8^7) mod 7?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":51789,"m":1,"set":{"a.t":"e^3"}}],
-[
-{"i":74522,"m":3,"set":{"n":1,"c.W":"Diptera","c.X":"Hemiptera","c.Y":"Hymenoptera","c.Z":"Coleoptera","a.t":"Hemiptera","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":51789,"m":1,"set":{"a.t":"e^3"}},
+{"i":74522,"m":3,"set":{"n":1,"c.W":"Diptera","c.X":"Hemiptera","c.Y":"Hymenoptera","c.Z":"Coleoptera","a.t":"Hemiptera","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":51790,"m":2},
 {"i":51791,"m":4,"set":{"q":"A spectrochemical series lists ligands based on ligand field strength. By name or number, order the following four ligands from weakest to strongest ligand field strength: 1. NO2^- 2. H2O 3. CO 4. Cl^-"}},
 {"i":51792,"m":5,"set":{"a.t":"d_(x^2-y^2) AND d_(z^2)"}},
@@ -205,10 +203,8 @@
 {"i":51844,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":6,"q":"In chemical formulae, which two gases compose syngas, a starting point for the industrial production of many organic compounds?","c":true,"c.W":"CH4 and H2O","c.X":"CO2 and H2O","c.Y":"CO and H2","c.Z":"CH4 and O2","a":true,"a.t":"CO and H2","a.l":"Y","pg":8},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":51845,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":6,"q":"One limitation of a queue is that objects can only be added to the back and removed from the front. What other, more flexible data structure allows the removal and addition of objects at both ends?","a":true,"a.t":"DEQUE","a.ac":["DOUBLE-ENDED QUEUE"],"pg":8},"order":["s","f","qt","n","q","a","pg"]},
 {"i":51846,"m":10},
-{"i":51847,"m":11,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":71077,"m":12,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":51847,"m":11,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":71077,"m":12,"set":{"q":"In what layer of Earth's atmosphere is the Brewer-Dobson circulation located?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51849,"m":13,"set":{"a.ax":["table mountains"]}},
 {"i":51850,"m":14,"set":{"f":"SA"}},
 {"i":51851,"m":15},
@@ -242,21 +238,17 @@
 {"i":51879,"m":39},
 {"i":51880,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":24,"q":"Neutrinos from cosmic rays are known for being pretty fast. If such a neutrino raced against a photon in a one year drag race, estimate the order of magnitude of the distance this neutrino would lose to the photon by in meters.","a":true,"a.t":"-2","pg":26},"order":["s","f","qt","n","q","a","pg"]}],
 [
-{"i":51881,"m":0}],
-[
-{"i":74523,"m":-1,"set":{"s":"energy","f":"MC","qt":"tossup","n":1,"q":"What deep model architecture, created in 2017, is used by LLMs like ChatGPT?","c":true,"c.W":"Recurrent neural networks","c.X":"Transformers","c.Y":"Memory operation networks","c.Z":"Highway networks","a":true,"a.t":"Transformers","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
-{"i":71079,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":51881,"m":0},
+{"i":74523,"m":-1,"set":{"s":"energy","f":"MC","qt":"tossup","n":1,"q":"What deep model architecture, created in 2017, is used by LLMs like ChatGPT?","c":true,"c.W":"Recurrent neural networks","c.X":"Transformers","c.Y":"Memory operation networks","c.Z":"Highway networks","a":true,"a.t":"Transformers","a.l":"X","pg":12},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":71079,"m":1,"set":{"q":"Which theorem states that, for a particle performing one-dimensional motion with a very slowly changing potential, the area of the orbit calculated with an integral remains constant?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51883,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51884,"m":3,"set":{"q":"By name or number, list the following three molecules by increasing N-O bond length: 1. NO2^+ 2. NO2^- 3. NO"}},
 {"i":51885,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51886,"m":5,"set":{"a.t":"Type III, R-Selection"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51887,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":4,"q":"What type of electromagnetic radiation is released when an electron is deflected by the magnetic field of an atom, releasing significant energy in the conversion?","a":true,"a.t":"BREMSSTRAHLUNG RADIATION","a.ac":["BREMSSTRAHLUNG","braking radiation"],"pg":6},"order":["s","f","qt","n","q","a","pg"]},
 {"i":51888,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":4,"q":"Which of the following best explains why heavy water is used in favor of light water in nuclear reactors?","c":true,"c.W":"Heavy water has a larger neutron cross section than light water","c.X":"Heavy water evaporates at a lower rate than light water, allowing more reactor resilience","c.Y":"Heavy water slows neutrons down without absorbing them, leading to greater efficiency","c.Z":"Heavy water can react with neutrons, forming tritium which will decay for extra energy","a":true,"a.t":"Heavy water slows neutrons down without absorbing them, leading to greater efficiency","a.l":"Y","pg":6},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":51889,"m":6}],
-[
-{"i":71080,"m":7,"set":{"a.ax":["blue straggler stars"]}}],
-[
+{"i":51889,"m":6},
+{"i":71080,"m":7,"set":{"q":"Upon further observations, Max finds several more similar-sized blue stars in the center of his globular cluster. He also notes that these stars are much more luminous than expected and show a very blue hue. What term best describes the stars Max has found?","a.ax":["blue straggler stars"]}},
 {"i":51891,"m":8,"set":{"a.t":"The midpoints between the triangle's vertices and its circumcenter"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51893,"m":10,"set":{"a.t":"WNT/BETA-CATENIN SIGNALING PATHWAY","a.ax":["WNT SIGNALING PATHWAY","canonical wnt pathway"],"a.rj":["BETA-CATENIN SIGNALING only"]}},
 {"i":51894,"m":11},
@@ -526,10 +518,8 @@
 {"i":52149,"m":33},
 {"i":52150,"m":34},
 {"i":52151,"m":35},
-{"i":52152,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":71087,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":22,"q":"A solution has a hydroxide ion concentration of 2 × 10^-4. To one significant figure, what is the pH of this solution?","c":true,"c.W":"3","c.X":"4","c.Y":"10","c.Z":"11","a":true,"a.t":"10","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":52152,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":71087,"m":37,"set":{"q":"A solution has a hydroxide ion concentration of 2 × 10^-4. To one significant figure, what is the pH of this solution?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52154,"m":38},
 {"i":52155,"m":39},
 {"i":52156,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":24,"q":"Let Avocado's number be the average number of atoms in a single Hass avocado. Estimate the order of magnitude of Avocado's number.","a":true,"a.t":"25","pg":26},"order":["s","f","qt","n","q","a","pg"]}],
@@ -546,10 +536,8 @@
 {"i":52166,"m":9},
 {"i":52167,"m":10,"set":{"a.ax":["s. aureus","staph aureus"]}},
 {"i":52168,"m":11,"set":{"a.ax":["murein"]}},
-{"i":52169,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":71088,"m":13}],
-[
+{"i":52169,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":71088,"m":13,"set":{"q":"What feature, situated near the equator, consists of a semi-permanent low pressure region caused by the collision of trade winds, which results in clouds and frequent precipitation?"}},
 {"i":52171,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":8,"q":"Saratoga High School students continue their tour of Europe by learning about the Paris Climate Agreement, which aims to limit the extent of human CO2 emission. In addition to causing global warming, CO2 contributes to what environmental issue that arises when it dissolves in ocean water?","a":true,"a.t":"OCEAN ACIDIFICATION","pg":10},"order":["s","f","qt","n","q","a","pg"]},
 {"i":52172,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":8,"q":"Warren is observing a theoretical post-actinide element. What is its lowest principal energy level that can include a theoretical g orbital?","a":true,"a.t":"5","a.ac":["n = 5"],"pg":10},"order":["s","f","qt","n","q","a","pg"]},
 {"i":52173,"m":14,"set":{"a.ac":["NEUTRINO, ELECTRON, PROTON, NEUTRON"]}},
@@ -584,10 +572,8 @@
 {"i":52202,"m":39},
 {"i":52203,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":24,"q":"Arjun has some bubblegum made of teflon. If he stretches his bubblegum to be a single polymeric strand, then wraps it twice around the Earth's equator, estimate the mass of this strand to the nearest order of magnitude in grams.","a":true,"a.t":"-8","pg":26},"order":["s","f","qt","n","q","a","pg"]}],
 [
-{"i":52204,"m":0,"set":{"a.ax":["COR"]}}],
-[
-{"i":71090,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":1,"q":"If a particle with a mass to charge ratio of 4 × 10^-6 kilograms per coulomb is tracing out a circular path of radius 6 meters in a uniform magnetic field of 12 microteslas, what is its speed in meters per second?","a":true,"a.t":"18"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":52204,"m":0,"set":{"a.ax":["COR"]}},
+{"i":71090,"m":1,"set":{"q":"If a particle with a mass to charge ratio of 4 × 10^-6 kilograms per coulomb is tracing out a circular path of radius 6 meters in a uniform magnetic field of 12 microteslas, what is its speed in meters per second?"}},
 {"i":52206,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52207,"m":3},
 {"i":52208,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":3,"q":"Alex is hydrating blackberries, also known as washing them. If he has 25 moles of blackberries and 1000 moles of water, what is the hydrate number per mole of blackberry?","a":true,"a.t":"40","pg":5},"order":["s","f","qt","n","q","a","pg"]},

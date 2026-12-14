@@ -464,3 +464,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Night mode: Play's subject toggles use QB Reader's night red, with black text when on.
 - Subjects: 271 more questions about technology, fuels, household energy sums, unit conversions and trivia moved to Energy after a third reading of the Energy boundary.
 - Search: a packet that is another set's packet asked again names that packet's page as its canonical address and is left out of the sitemap, so Google no longer reports the pair as "Google chose different canonical than user".
+- Source links: 2,024 questions that linked a Google Drive or Docs copy of their packet now link the same packet on LeBot (scibowl.live's files), at the question's page, and 39 set pages' "Source packets" link the set's scibowl.live page instead of a Drive folder.

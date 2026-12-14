@@ -502,9 +502,10 @@
 {"i":70721,"m":19},
 {"i":70722,"m":22,"set":{"q":"During RNA processing, the pre-mRNA is modified in the 5' to 3' direction. Order the following three enzymes from first to last to modify the pre-mRNA: 1) Poly-A polymerase; 2) Guanine-7 methyltransferase; 3) snRNA.","a.t":"2, 3, 1"}}],
 [
-{"i":70724,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70725,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70728,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70724,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
+{"i":70725,"m":11,"set":{"q":"When the region bounded by the x-axis, y-axis, x = 4, and y = x^2 is rotated around the x-axis, a region is formed. What is the volume of this region?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70728,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70729,"m":26,"set":{"a.ax":["rotation velocity","rotational speed","rotation speed"]}},
 {"i":70730,"m":29,"set":{"q":"At an unknown temperature, the ion-product constant for water Kw equals 1.0 × 10^-15. What is the neutral pH value at this temperature to one decimal point?"}}],
 [
@@ -517,33 +518,32 @@
 [
 {"i":70741,"m":37,"set":{"a.t":"1 + √3","a.ac":["1 + root 3"]}}],
 [
-{"i":70742,"m":1},
+{"i":70742,"m":1,"set":{"q":"What is the seventh derivative of x^2 sin(x) evaluated at x = 0?"}},
 {"i":70743,"m":12,"set":{"a.ax":["axonal varicosities"]}}],
 [
-{"i":70745,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70746,"m":19,"set":{"a.t":"Negative; the transition state resembles the reactants more than the products"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70747,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70745,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70746,"m":19,"set":{"a.t":"Negative; the transition state resembles the reactants more than the products"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70747,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70749,"m":31,"set":{"a.ax":["4 and algebraic","4, algebraic"]}},
-{"i":70750,"m":33,"set":{"q":"In certain plants, a single large P-protein body called a forisome is formed that does not disperse. Identify all of the following four characteristics that the plant possessing a forisome could have: 1) Coleoptile in the seed; 2) Flagellated spores; 3) Vessel elements in the xylem; 4) Leghemoglobin in the root nodules."}}],
+{"i":70750,"m":33}],
 [
 {"i":70753,"m":15},
 {"i":70754,"m":19}],
 [
 {"i":70756,"m":8},
-{"i":70757,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70757,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":70759,"m":15}],
 [
 {"i":70761,"m":33}],
 [
-{"i":70763,"m":11},
-{"i":70765,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70763,"m":11,"set":{"q":"For how many positive integers n does n^2 have exactly 4 digits?"}},
+{"i":70765,"m":20,"set":{"q":"How many units must the parabola x^2 + 6x + 7 be shifted up so that it is tangent to the x-axis?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70766,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":6,"q":"Rohan expands the binomial (ax + b)^6 and notices that the sum of the coefficients of the polynomial is 64, where a and b are real numbers and x is the variable. Identify all of the following three possible ordered pairs (a, b) that satisfy this condition: 1) (2, 0); 2) (-1, 3); 3) (5, -3).","a":true,"a.t":"All of them"},"order":["s","f","qt","n","q","a"]}],
+{"i":70766,"m":10,"set":{"q":"Rohan expands the binomial (ax + b)^6 and notices that the sum of the coefficients of the polynomial is 64, where a and b are real numbers and x is the variable. Identify all of the following three possible ordered pairs (a, b) that satisfy this condition: 1) (2, 0); 2) (-1, 3); 3) (5, -3)."}},
+{"i":70767,"m":15,"set":{"q":"An elevator is accelerating upwards at 2 m/s^2. A person inside the elevator is standing on a bathroom scale, which reads 600 Newtons. Assuming that the acceleration due to gravity is 10 meters per second squared, what is the mass of the person?","a.ax":["50 kg"]}},
+{"i":70769,"m":28,"set":{"q":"Rohan built a galvanic cell in which the two half-cells both have a copper electrode, but the cells contain a solution with different Cu^(2+) concentrations. Which of the following best describes what would happen to the electrode in the half cell with the lower concentration of Cu^(2+)?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70770,"m":34,"set":{"a.t":"Positive x","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70767,"m":15,"set":{"a.ax":["50 kg"]}},
-{"i":70769,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70770,"m":34,"set":{"a.t":"Positive x","a.l":"W"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":85464,"m":11,"set":{"n":null,"q":"An isosceles trapezoid has bases of length 4 and 8. If a circle can be inscribed inside it, what is the radius of the circle?","c":true,"c.W":"√5","c.X":"2√2","c.Y":"3","c.Z":"2√3","a.t":"2√2","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}]
+{"i":85464,"m":11,"set":{"n":null,"q":"An isosceles trapezoid has bases of length 4 and 8. If a circle can be inscribed inside it, what is the radius of the circle?","c":true,"c.W":"√5","c.X":"2√2","c.Y":"3","c.Z":"2√3","a.t":"2√2","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]}]
 ]

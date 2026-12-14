@@ -529,9 +529,8 @@
 [
 {"i":69788,"m":7,"set":{"q":"Let vector u = i + 2j and vector v = 3i + j. What is the value of u + v?","a.t":"4i + 3j","a.ax":["(4, 3)","<4, 3>"]}},
 {"i":69790,"m":24,"set":{"q":"3 amps of current flows through a 20-ohm resistor. What is the voltage across the resistor?"}},
-{"i":69791,"m":31,"set":{"q":"How many times does the graph y = (x + 2)^2 (x + 3)^3 cross the line x = 0?","c":true,"c.W":"0","c.X":"1","c.Y":"3","c.Z":"5","a.t":"1","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":69792,"m":130,"set":{"q":"A medical student who is studying the integumentary system, would most likely be studying which of the following organs?","a.t":"Skin"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":69791,"m":31,"set":{"q":"How many times does the graph y = (x + 2)^2 (x + 3)^3 cross the line x = 0?","a.t":"1"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69792,"m":38,"set":{"q":"A medical student who is studying the integumentary system, would most likely be studying which of the following organs?","a.t":"Skin"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":73669,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What common disease that causes fevers is carried by plasmodium, a genus of protozoa transmitted by mosquitoes?","a":true,"a.t":"MALARIA"},"order":["s","f","qt","n","q","a"]},
 {"i":73670,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":2,"q":"What is the name given to the bonds that form between phosphate groups and hydroxyl groups that connect different nucleotides in a DNA strand?","a":true,"a.t":"PHOSPHODIESTER BONDS","a.ac":["phosphodiester linkages"]},"order":["s","f","qt","n","q","a"]},
@@ -546,41 +545,42 @@
 {"i":73679,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":11,"q":"A transformer has a secondary winding of 50 turns. It is connected to a 90-volt battery, and 30 volts are passed through the secondary winding. How many turns does the primary winding have?","a":true,"a.t":"150"},"order":["s","f","qt","n","q","a"]},
 {"i":73680,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":12,"q":"Which of the following immunoglobulins is produced for the response against allergens?","c":true,"c.W":"IgA","c.X":"IgD","c.Y":"IgE","c.Z":"IgG","a":true,"a.t":"IgE","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":69793,"m":0,"set":{"q":"A 4-kilogram particle has a momentum of 10 kilogram-meters per second. In joules, what is its kinetic energy?","c":true,"c.W":"6.25","c.X":"12.5","c.Y":"25","c.Z":"100","a.t":"12.5","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
+{"i":69793,"m":0,"set":{"q":"A 4-kilogram particle has a momentum of 10 kilogram-meters per second. In joules, what is its kinetic energy?","a.t":"12.5"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":69794,"m":465,"set":{"q":"Which of the following best describes Cordilleran -type mountain building?","a.t":"Volcanic island arcs and other pieces of crust accrete onto a continent"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":69795,"m":13,"set":{"q":"A circuit at steady-state contains a 6-volt battery, a 2-ohm resistor, and a 4-henry inductor in series. In joules, how much energy is stored in the inductor?"}},
-{"i":69796,"m":19,"set":{"q":"What is the largest integer value of n such that 3^n divides 100 factorial?","a.t":"48"}}],
-[
-{"i":69797,"m":482,"set":{"s":"phys","q":"Researchers at the Pierre Auger Observatory at the University of Chicago are studying high energy particles that shower down on Earth. What is the name of these high energy particles that travel near the speed of light and are often composed of protons and atomic nuclei?"}}],
+{"i":69796,"m":19,"set":{"q":"What is the largest integer value of n such that 3^n divides 100 factorial?","a.t":"48"}},
+{"i":69797,"m":22,"set":{"s":"phys","q":"Researchers at the Pierre Auger Observatory at the University of Chicago are studying high energy particles that shower down on Earth. What is the name of these high energy particles that travel near the speed of light and are often composed of protons and atomic nuclei?"}}],
 [
 {"i":69798,"m":0,"set":{"q":"In general relativity, what four-dimensional manifold is used to explain relativistic effects and is warped by very massive objects?","a.t":"SPACETIME"}},
 {"i":69799,"m":7,"set":{"q":"Find the x-coordinate of the point of inflection of the graph y = x^3 – 5x^2 + 6x + 2.","a.t":"5/3"}},
-{"i":69800,"m":18,"set":{"q":"f(x) is a continuous and differentiable function such that f(1) = 4 and f(6) = 5. According to the mean value theorem, which of the following values is guaranteed to be the derivative of f(x) with respect to x for some value of x between 1 and 6?","a.t":"0.2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69800,"m":18,"set":{"q":"f(x) is a continuous and differentiable function such that f(1) = 4 and f(6) = 5. According to the mean value theorem, which of the following values is guaranteed to be the derivative of f(x) with respect to x for some value of x between 1 and 6?","a.t":"0.2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69802,"m":42,"set":{"q":"If 2^x = 5, then what is the value of 2^(3x+1)?","a.t":"250"}}],
 [
 {"i":69805,"m":535,"set":{"q":"What is the definite integral from 0 to 2π of sin(x) – cos(x) with respect to x?","a.t":"0"}}],
 [
-{"i":69806,"m":33,"set":{"s":"bio","q":"Researchers at Iowa State University are studying the Shine-Dalgarno sequence, a binding site in prokaryotic ribosomes. The 70S prokaryotic ribosome is composed of what two other subunits?","a.t":"30S AND 50S"}},
-{"i":69807,"m":41,"set":{"q":"Suppose the number one-six-nine in base b is equal to 400 in base 10. What is the value of b?","c":true,"c.W":"15","c.X":"17","c.Y":"18","c.Z":"20","a.t":"17","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
+{"i":69806,"m":34,"set":{"s":"bio","q":"Researchers at Iowa State University are studying the Shine-Dalgarno sequence, a binding site in prokaryotic ribosomes. The 70S prokaryotic ribosome is composed of what two other subunits?","a.t":"30S AND 50S"}},
+{"i":69807,"m":42,"set":{"q":"Suppose the number one-six-nine in base b is equal to 400 in base 10. What is the value of b?","a.t":"17"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":73622,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":1,"q":"What is the limit as x approaches π/4 of (tan(x)-1)/(x - π/4)?","a":true,"a.t":"2"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":69810,"m":28,"set":{"q":"The Mid-Atlantic Ridge, the East Pacific Rise, and the East African Rift are all examples of what type of plate boundary?","a.t":"DIVERGENT","a.ax":["divergent boundaries","constructive boundary"]}},
-{"i":69811,"m":30,"set":{"q":"Which of the following points is exactly 5 units away from the line x = 3?","a.t":"(–2, –8)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69814,"m":44,"set":{"q":"Which of the following atomic subshells fits 2 electrons?","a.t":"4s"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":69811,"m":30,"set":{"q":"Which of the following points is exactly 5 units away from the line x = 3?","a.t":"(–2, –8)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69814,"m":44,"set":{"q":"Which of the following atomic subshells fits 2 electrons?","a.t":"4s"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":69815,"m":7,"set":{"q":"What is the discriminant of the quadratic x^2 + 4x + 5?","a.t":"–4"}},
 {"i":69816,"m":9,"set":{"q":"If the half-life of a sample of radioactive carbon-14 is 5,700 years, then how many grams of a 200 gram sample of carbon-14 will remain after 11,400 years?","a.t":"50"}},
 {"i":69818,"m":13,"set":{"q":"A 4-kilogram ball traveling at 2 meters per second collides head-on with a 7-kilogram ball, initially at rest. After the collision, the 4-kilogram ball is stationary. What is the final speed of the 7-kilogram ball?","a.t":"8/7 METERS PER SECOND","a.ax":["8/7"]}},
-{"i":69821,"m":31,"set":{"q":"What is the distance between the points (0, 3) and (6, –2)?","a.t":"√61","a.ax":["SQUARE ROOT OF 61"]}},
-{"i":69822,"m":32,"set":{"q":"What is the value of the angular momentum quantum number of an electron in the 3p orbital?","a.t":"1"}},
+{"i":69821,"m":31,"set":{"q":"What is the distance between the points (0, 3) and (6, –2)?","a.t":"√61","a.ax":["SQUARE ROOT OF 61"]}}],
+[
+{"i":69822,"m":32,"set":{"q":"What is the value of the angular momentum quantum number of an electron in the 3p orbital?","a.t":"1"}}],
+[
 {"i":69823,"m":42,"set":{"q":"How many two-digit numbers have two distinct digits?","a.t":"81"}}],
 [
 {"i":69825,"m":2,"set":{"q":"What hair-like projections on a paramecium allows it to move through its environment?","a.t":"CILIA"}},
-{"i":69826,"m":18,"set":{"q":"The complex number –3 + 2i lies in which of the following quadrants in the complex plane?","a.t":"Second"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69827,"m":20,"set":{"q":"A one-to-one solution of which of the following would NOT produce an effective buffer?","c":true,"c.W":"Ammonia and ammonium chloride","c.X":"Carbonic acid and sodium bicarbonate","c.Y":"Hydrofluoric acid and potassium fluoride","c.Z":"Perchloric acid and silver perchlorate","a.t":"Perchloric acid and silver perchlorate","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
+{"i":69826,"m":18,"set":{"q":"The complex number –3 + 2i lies in which of the following quadrants in the complex plane?","a.t":"Second"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69827,"m":20,"set":{"q":"A one-to-one solution of which of the following would NOT produce an effective buffer?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69828,"m":21,"set":{"q":"In a 3-liter container of hydrogen gas at 300 kelvin, the pressure is measured to be 1.2 atmospheres. If the volume of the container is expanded to 5 liters while the temperature stays the same, what would be the new pressure, in atmospheres, of the container?","a.t":"0.72"}},
 {"i":69829,"m":22,"set":{"s":"chem","q":"Researchers at UIUC are using acetone to simulate the water-repellant effects of cicada wings. What property describes substances that repel water?","a.t":"HYDROPHOBIC"}}],
 [
@@ -589,8 +589,8 @@
 {"i":69831,"m":12,"set":{"q":"What quantity equals the area under a curve on a P-V diagram?","a.t":"WORK","a.ax":["work done","work done by the gas"]}},
 {"i":69832,"m":42,"set":{"q":"A point has the coordinates (5, 3). It is reflected across the y-axis and translated 2 units up. What are the coordinates of the new point?","a.t":"(–5, 5)"}}],
 [
-{"i":69834,"m":13,"set":{"q":"The thermal resistance, or R-value, of an insulating material is a measure of how good of an insulator it is. It is defined as the thickness of a material divided by its thermal conductivity. Based on R-value, which of the following combinations would make for the best insulator?","c":true,"c.W":"Very thin rubber","c.X":"Very thick rubber","c.Y":"Very thin copper","c.Z":"Very thick copper","a.t":"Very thick rubber","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
-{"i":69835,"m":21,"set":{"q":"What is the molecular geometry of the compound XeF4?","a.t":"Square planar"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69834,"m":13,"set":{"q":"The thermal resistance, or R-value, of an insulating material is a measure of how good of an insulator it is. It is defined as the thickness of a material divided by its thermal conductivity. Based on R-value, which of the following combinations would make for the best insulator?","a.t":"Very thick rubber"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69835,"m":21,"set":{"q":"What is the molecular geometry of the compound XeF4?","a.t":"Square planar"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69838,"m":31,"set":{"q":"Sanjay rolls a fair six-sided die twice. What is the probability that the two rolls are different?","a.t":"5/6"}},
 {"i":69839,"m":43,"set":{"q":"A triangle has vertices at (1, 2), (5, –2), and (3, 3). What are the coordinates of the centroid of the triangle?","a.t":"(3, 1)"}}],
 [
@@ -602,17 +602,15 @@
 {"i":69845,"m":0,"set":{"q":"The G-string of a violin vibrates at a frequency of 200 hertz. What is the frequency of the 3rd overtone?","a.t":"800 HERTZ"}},
 {"i":69846,"m":1,"set":{"q":"A 5-kilogram particle’s position is described by the two equations x(t) = 3t^2 + 2t + 1 and y(t) = 4t^2 + 8t – 6. In newtons, what is the magnitude of the force acting on the particle at t = 1?","a.t":"50"}},
 {"i":69848,"m":14,"set":{"q":"Creutzfeldt-Jakob disease is caused by what type of infectious agent, which can induce the misfolding of proteins?","a.t":"PRION"}},
-{"i":69850,"m":20,"set":{"q":"In the titration curve of NH3 with HCl, which of the following points describes the point at which the concentration of NH3 is equal to the concentration of NH4^(+)?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69850,"m":20,"set":{"q":"In the titration curve of NH3 with HCl, which of the following points describes the point at which the concentration of NH3 is equal to the concentration of NH4^(+)?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69851,"m":21,"set":{"q":"Consider the exothermic gaseous phase reaction PCl3(g) + Cl2(g) → PCl5(g) in a container of fixed volume. Identify all of the following four changes that would increase the amount of PCl5 at equilibrium: 1) Increasing the temperature; 2) Adding a catalyst; 3) Adding an inert gas such as N2; 4) Increasing the volume.","a.t":"NONE"}}],
 [
 {"i":69852,"m":7,"set":{"q":"What is the decimal representation of the base-six numeral two-four-three-five?","a.t":"599"}},
 {"i":69853,"m":18,"set":{"q":"A fair six-sided die is rolled 10 times. What is the probability that every roll is different?","a.t":"0"}},
 {"i":69854,"m":20,"set":{"q":"What is the degree of unsaturation of the compound C6H6?","a.t":"4"}},
-{"i":69855,"m":21,"set":{"q":"If the reaction of N2 gas plus 3H2 gas is in equilibrium with 2NH3 gas, then the equilibrium constant of concentration is denoted Kc. Which of the following would be the expression for Kp?","c.W":"Kc times the quantity RT squared","c.X":"Kc","c.Y":"Kc divided by the quantity RT squared","c.Z":"Kc divided by the quantity RT cubed","a.t":"Kc divided by the quantity RT squared"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":69857,"m":407,"set":{"q":"Mice with a mutation of the ob gene were observed to develop obesity. This is because the ob gene codes for what hormone which is produced by adipose tissue, and functions in the regulation of appetite?","a.t":"LEPTIN"}}],
-[
-{"i":69858,"m":42,"set":{"q":"A piecewise function is defined by f(x) = x + 2 when x is less than or equal to 1, and f(x) = 2x – 1 when x is greater than 1. Which of the following statements best describes the limit as x approaches 1 of f(x)?","a.t":"It does not exist"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69855,"m":21,"set":{"q":"If the reaction of N2 gas plus 3H2 gas is in equilibrium with 2NH3 gas, then the equilibrium constant of concentration is denoted Kc. Which of the following would be the expression for Kp?","a.t":"Kc divided by the quantity RT squared"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69857,"m":39,"set":{"q":"Mice with a mutation of the ob gene were observed to develop obesity. This is because the ob gene codes for what hormone which is produced by adipose tissue, and functions in the regulation of appetite?","a.t":"LEPTIN"}},
+{"i":69858,"m":42,"set":{"q":"A piecewise function is defined by f(x) = x + 2 when x is less than or equal to 1, and f(x) = 2x – 1 when x is greater than 1. Which of the following statements best describes the limit as x approaches 1 of f(x)?","a.t":"It does not exist"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69859,"m":43,"set":{"q":"How many digits are in the base-3 representation of 9 to the 10th power?","a.t":"21"}}],
 [
 {"i":85498,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":null,"q":"In what phase of meiosis does crossing over take place?","a":true,"a.t":"Prophase 1","a.ac":["Prophase I"]},"order":["s","f","qt","n","q","a"]},

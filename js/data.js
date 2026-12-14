@@ -1570,15 +1570,17 @@
 
   // ---- Where a whole tournament comes from ----
   // Packets link their own source; the set page also links the tournament's
-  // packets as a whole, worked out from those links: a Google Drive folder a
-  // packet already points to, or the place most of its links point into: a
-  // tournament's ISOBowl page (its rounds' address without ?round=), the
-  // NSB's sample-question pages, a GitHub repository, a database the
-  // questions came from, the tournament's page on scibowl.live (for packets
-  // LeBot hosts), a folder that lists its files, or the one file that holds
-  // every packet. meta.json's `source` on a tournament overrides this. Null
-  // when the packets only live as separate files (then each packet's own
-  // link is listed instead).
+  // packets as a whole, worked out from those links: the place most of its
+  // links point into (a tournament's ISOBowl page (its rounds' address
+  // without ?round=), the NSB's sample-question pages, a GitHub repository,
+  // a database the questions came from, the tournament's page on
+  // scibowl.live (for packets LeBot hosts), a folder that lists its files),
+  // else a Google Drive folder a packet already points to, else the one
+  // file that holds every packet. Until December 14, 2026 a Drive folder came
+  // first, so a set mostly on LeBot linked a Drive folder; links off Drive
+  // are preferred, as they're the steadier copies. meta.json's `source` on a
+  // tournament overrides this. Null when the packets only live as separate
+  // files (then each packet's own link is listed instead).
   const LISTED_FOLDER_HOSTS = new Set(['www.csun.edu']);
   // scibowl.live names a tournament's page after its LeBot folder: lower
   // case, spaces as hyphens, other punctuation dropped ("FE!M-2025" is
@@ -1616,8 +1618,6 @@
       counts.forEach((n, k) => { if (!best || n > counts.get(best)) best = k; });
       return best && counts.get(best) >= 0.7 * parsed.length ? best : null;
     };
-    const folder = parsed.find((u) => u.hostname === 'drive.google.com' && /^\/drive\/(?:u\/\d+\/)?folders\//.test(u.pathname));
-    if (folder) return folder.origin + folder.pathname;
     const iso = all((u) => (u.hostname.endsWith('isobowl.com') && /^\/premier\/tournaments\/[^/]+\/?$/.test(u.pathname) ? u.origin + u.pathname.replace(/\/$/, '') : null));
     if (iso) return iso;
     const nsb = all((u) => { const m = u.hostname === 'science.osti.gov' && u.pathname.match(/\/(HS|MS)-Sample-Questions\//i); return m ? `https://science.osti.gov/wdts/nsb/Regional-Competitions/Resources/${m[1].toUpperCase()}-Sample-Questions` : null; });
@@ -1633,6 +1633,8 @@
     if (lebot) return lebot;
     const dir = all((u) => (LISTED_FOLDER_HOSTS.has(u.hostname) ? u.origin + u.pathname.replace(/[^/]*$/, '') : null));
     if (dir) return dir;
+    const folder = parsed.find((u) => u.hostname === 'drive.google.com' && /^\/drive\/(?:u\/\d+\/)?folders\//.test(u.pathname));
+    if (folder) return folder.origin + folder.pathname;
     // One file that holds every packet (a single Google Doc or PDF).
     return all((u) => (u.hostname === 'speriphery.com' ? null : u.origin + u.pathname + (u.hostname.endsWith('isobowl.com') ? u.search : '')));
   };

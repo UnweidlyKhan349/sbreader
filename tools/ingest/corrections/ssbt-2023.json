@@ -504,77 +504,75 @@
 [
 {"i":70201,"m":8,"set":{"a.ax":["elastic modulus","modulus of elasticity"]}},
 {"i":70202,"m":9,"set":{"q":"If a 65-kilogram man climbs from the bottom to the top of a vertical 8-meter pole in 13 seconds. Assuming g to be 10 m/s^2, what is the man’s average power output, in watts?"}},
-{"i":70203,"m":12},
-{"i":70204,"m":13},
-{"i":70205,"m":21,"set":{"s":"bio"}},
-{"i":70206,"m":23},
-{"i":70207,"m":32,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70208,"m":35},
-{"i":70209,"m":45,"set":{"s":"chem"}}],
+{"i":70203,"m":11,"set":{"q":"What is the greatest prime divisor of 56^2 - 55^2?"}},
+{"i":70204,"m":12},
+{"i":70205,"m":19,"set":{"s":"bio"}},
+{"i":70206,"m":21},
+{"i":70207,"m":30,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70208,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":18,"q":"Peter is studying the use of N-bromosuccinimide, also known as NBS, a common reagent but useful compound for donating a bromine radical in solution. NBS is used as a reagent in what reaction, known to directly compete against the ionic addition of bromine across a pi bond in the presence of diatomic bromine?","a":true,"a.t":"Bromination","pg":9},"order":["s","f","qt","n","q","a","pg"]},
+{"i":70209,"m":42,"set":{"s":"chem"}}],
 [
 {"i":70214,"m":19,"set":{"a.ax":["5/sqrt(119)","5/√119"]}},
-{"i":70215,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70215,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70216,"m":31,"set":{"q":"Consider the reaction in the Haber-Bosch process, N2 + 3H2 → 2NH3. Identify all of the following three changes that would shift the reaction to the right. 1. Addition of NH3, 2. Increase in pressure, 3. Increase in temperature"}}],
 [
 {"i":70217,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":20,"q":"How many perfect cube divisors does 12^22 have?","a":true,"a.t":"120"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":70218,"m":44}],
+{"i":70218,"m":44,"set":{"q":"Alzheimer's disease is mainly caused by the buildup of beta-amyloid plaques and what other general class of proteins?"}}],
 [
-{"i":70219,"m":7},
+{"i":70219,"m":7}],
+[
 {"i":70220,"m":11,"set":{"s":"phys"}},
-{"i":70221,"m":19,"set":{"q":"How many integer values of x satisfy |x^2 - 6| < 10?"}}],
-[
-{"i":70222,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":13,"q":"During glycolysis, dihydroxyacetone phosphate undergoes isomerization into what 3 carbon sugar, that is also a product of the Calvin-Benson Cycle?","a":true,"a.t":"G3P","a.ac":["GLYCERALDEHYDE-3-PHOSPHATE","GAP"]},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":70221,"m":19,"set":{"q":"How many integer values of x satisfy |x^2 - 6| < 10?"}},
+{"i":70222,"m":24,"set":{"q":"During glycolysis, dihydroxyacetone phosphate undergoes isomerization into what 3 carbon sugar, that is also a product of the Calvin-Benson Cycle?","a.ac":["GLYCERALDEHYDE-3-PHOSPHATE","GAP"]}},
 {"i":70223,"m":27},
-{"i":70225,"m":42},
+{"i":70225,"m":42,"set":{"q":"How many terms are in the simplified expansion of (x + y)^200?"}},
 {"i":70226,"m":43},
 {"i":70227,"m":44}],
 [
-{"i":70228,"m":6}],
-[
-{"i":70229,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":16,"q":"The Ka of carboxylic acid is 1 × 10^-5. If the concentration of the conjugate base is 10 times less than the concentration of carboxylic acid, then what is the pH of the solution?","a":true,"a.t":"4.0"},"order":["s","f","qt","n","q","a"]}],
+{"i":70228,"m":6,"set":{"q":"What is the slope of the tangent line of x^2 - 3x + 1 at x = 5?"}},
+{"i":70229,"m":29,"set":{"q":"The Ka of carboxylic acid is 1 × 10^-5. If the concentration of the conjugate base is 10 times less than the concentration of carboxylic acid, then what is the pH of the solution?"}}],
 [
 {"i":70230,"m":1},
-{"i":70231,"m":15},
-{"i":70232,"m":18},
-{"i":70233,"m":21,"set":{"s":"phys","a.ax":["energy gap"]}},
-{"i":70234,"m":23,"set":{"a.ax":["1/sqrt(3)"]}}],
+{"i":70231,"m":15,"set":{"q":"A gas giant orbits around a 2.0 solar mass star with a semi-major axis of 2 AU and a period of 4 years. To the nearest year, what would the period be if the gas giant had a semi-major axis of 4 AU?"}},
+{"i":70232,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":10,"q":"What is the area of an ellipse with semi-major axis 5 and semi-minor axis 3?","a":true,"a.t":"15π","pg":5},"order":["s","f","qt","n","q","a","pg"]},
+{"i":70233,"m":20,"set":{"s":"phys","a.ax":["energy gap"]}},
+{"i":70234,"m":22,"set":{"a.ax":["1/sqrt(3)"]}}],
 [
-{"i":70235,"m":15},
-{"i":70237,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70239,"m":43}],
+{"i":70235,"m":14},
+{"i":70237,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70239,"m":38}],
 [
 {"i":70240,"m":1,"set":{"a.ax":["atrioventricular bundle","AV bundle"]}},
 {"i":70241,"m":2},
-{"i":70242,"m":17},
-{"i":70243,"m":19},
-{"i":70244,"m":20,"set":{"s":"bio","a.ax":["brown fat","BAT"]}},
-{"i":70245,"m":28}],
+{"i":70242,"m":14},
+{"i":70243,"m":16},
+{"i":70244,"m":17,"set":{"s":"bio","a.ax":["brown fat","BAT"]}},
+{"i":70245,"m":25}],
 [
-{"i":70246,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70247,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":12,"q":"Identify the following complex, a resonance-stabilized intermediate commonly found during a nucleophilic attack on an aromatic compound.","a":true,"a.t":"Meisenheimer Complex","a.ac":["meisenheimer intermediate"],"im":[{"f":"ssbt-2023/70247.webp","w":802,"h":266}]},"order":["s","f","qt","n","q","a","im"]},
-{"i":70248,"m":25}],
+{"i":70246,"m":0,"set":{"q":"Which of the following situations would shift the oxygen-hemoglobin dissociation curve right?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70247,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":12,"q":"Identify the following complex, a resonance-stabilized intermediate commonly found during a nucleophilic attack on an aromatic compound.","a":true,"a.t":"Meisenheimer Complex","a.ac":["meisenheimer intermediate"],"pg":6,"im":[{"f":"ssbt-2023/70247.webp","w":802,"h":266}]},"order":["s","f","qt","n","q","a","im","pg"]},
+{"i":70248,"m":21}],
 [
 {"i":70250,"m":8},
-{"i":70251,"m":9}],
+{"i":70251,"m":9,"set":{"q":"If r and s are the roots of the polynomial x^2 - 5x - 15, what is the value of r^2 + s^2?"}}],
 [
 {"i":70252,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":7,"q":"What is the pH of a 0.1 molar solution of hydroiodic acid?","a":true,"a.t":"1"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":70253,"m":22,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70253,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70254,"m":33,"set":{"s":"phys","a.ax":["quantum superposition"]}},
-{"i":70255,"m":39},
+{"i":70255,"m":39,"set":{"q":"Assuming g is 10 m/s^2, what is the absolute difference in pressure in Pascals between the surface and a point 6 meters below the surface in a fluid with density 500 kg/m^3?"}},
 {"i":70256,"m":43}],
 [
-{"i":70257,"m":9,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70258,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70259,"m":42},
-{"i":70260,"m":44}],
+{"i":70257,"m":9,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70258,"m":18,"set":{"q":"What is the units digit of the number 3^81?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70259,"m":42,"set":{"q":"An equilateral triangle has area 9√3 in^2. What is the perimeter of the triangle in inches?"}},
+{"i":70260,"m":44,"set":{"q":"A 48 gram cube with uniform density and volume 64cm^3 is placed into a pool of water. What percent of the cube will be submerged at equilibrium?"}}],
 [
-{"i":70261,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70262,"m":19,"set":{"q":"What is the coefficient of the x^(4)y^9 term in the expansion of (2x+y)^13?"}},
-{"i":70263,"m":33,"set":{"s":"ess"}},
-{"i":70264,"m":43}],
+{"i":70261,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":10,"q":"Which of the following equations on the x-y plane has an x-intercept of -5 and a y-intercept of 2?","c":true,"c.W":"y = 5x + 10","c.X":"y = 2x + 10","c.Y":"5y = 3x - 15","c.Z":"5y = 2x + 10","a":true,"a.t":"5y = 2x + 10","a.l":"Z","pg":5},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":70262,"m":15,"set":{"q":"What is the coefficient of the x^(4)y^9 term in the expansion of (2x+y)^13?"}},
+{"i":70263,"m":28,"set":{"s":"ess"}},
+{"i":70264,"m":38,"set":{"q":"How many distinct real zeroes does the polynomial 3x^2 - 9x + 6 have?"}}],
 [
 {"i":86787,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":9,"q":"Which of the following diseases would most likely be associated with this pedigree?","c":true,"c.W":"Huntington’s Disease","c.X":"Tay-Sachs Disease","c.Y":"Hemophilia A","c.Z":"Cystic Fibrosis","a":true,"a.t":"Hemophilia A","a.l":"Y","pg":4,"im":[{"f":"ssbt-2023/86787.webp","w":676,"h":422}]},"order":["s","f","qt","n","q","a","c","im","pg"]}],
 [
@@ -582,5 +580,5 @@
 [
 {"i":86789,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":12,"q":"Using standard IUPAC nomenclature, correctly name the following compound","a":true,"a.t":"METHOXYBENZENE","a.ac":["1-METHOXYBENZENE"],"pg":6,"im":[{"f":"ssbt-2023/86789.webp","w":463,"h":377}]},"order":["s","f","qt","n","q","a","im","pg"]}],
 [
-{"i":70212,"m":34,"set":{"q":"In how many ways can 12 bananas be distributed to 6 children if exactly two children will have 1 banana and each child must have at least 1 banana?"}}]
+{"i":70212,"m":33,"set":{"q":"In how many ways can 12 bananas be distributed to 6 children if exactly two children will have 1 banana and each child must have at least 1 banana?"}}]
 ]

@@ -522,54 +522,62 @@
 [
 {"i":51615,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":23,"q":"What plant hormone is responsible for direct immune responses against biotrophic pathogens in plants, and is activated by the removal of a methyl group?","a":true,"a.t":"Salicylic acid","a.ac":["Methylsalicylic acid"],"pg":12},"order":["s","f","qt","n","q","a","pg"]}],
 [
-{"i":70825,"m":19},
-{"i":70826,"m":20,"set":{"f":"SA"}},
-{"i":70827,"m":22},
-{"i":70828,"m":29,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70829,"m":32},
-{"i":70832,"m":35}],
+{"i":70825,"m":19,"set":{"q":"Find the number of positive integers less than 100 that cannot be expressed as the product of two distinct positive integers greater than 1."}},
+{"i":70826,"m":20,"set":{"f":"SA","q":"From first to last, order the following structures based on the sequence in which electric signals pass through them during heart activation? 1) Purkinje Fibers 2) Sinoatrial Node 3) Bundle of His 4) Atrioventricular Node"}},
+{"i":70827,"m":22,"set":{"q":"Order the following feldspars from lowest to highest melting point. 1) Anorthite 2) Labradorite 3) Albite 4) Orthoclase","a.t":"4,3,2,1"}},
+{"i":70828,"m":29,"set":{"q":"The Hall Effect describes a phenomena where a potential difference is created in a resistor in the presence of an external magnetic and internal electric field. Which of the following statements is true of the Hall effect?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70829,"m":32,"set":{"q":"Find the smallest positive integer greater than 1 that is relatively prime to 2, 20, 202, and 2022."}},
+{"i":70832,"m":35,"set":{"q":"Order the following four planets in order of increasing density. 1) Jupiter 2) Saturn 3) Uranus 4) Neptune"}}],
 [
-{"i":70833,"m":7},
-{"i":70835,"m":19},
-{"i":70836,"m":20},
-{"i":70837,"m":28},
-{"i":70838,"m":36},
-{"i":70839,"m":38,"set":{"q":"Which of the following enzymes are incorrectly matched with their substrate I) Aromatase – testosterone II) Phospholipase C – phosphatidylinositol III) Separase – cohesin IV) Catalase – hydrogen peroxide"}},
-{"i":70840,"m":42,"set":{"f":"SA"}}],
+{"i":70833,"m":7}],
 [
-{"i":70842,"m":5},
-{"i":70843,"m":17},
-{"i":70844,"m":21,"set":{"f":"SA"}}],
+{"i":70835,"m":20,"set":{"q":"Identify all of the following three rock types that are commonly used to make paleoclimate observations: I) Petrified Wood II) Ice III) Travertine"}},
+{"i":70836,"m":21,"set":{"q":"Identify all that are true of the east pacific rise. I) It rifts faster on it’s eastern side II) It rifts faster than subduction occurs at the boundaries of the ring of fire, expanding the pacific ocean basin III) Rifting of the pacific plate can entirely account for the positions of the hawaii-emperor seamount chain"}}],
 [
-{"i":70846,"m":26},
+{"i":70837,"m":28}],
+[
+{"i":70838,"m":37,"set":{"n":10,"q":"Identify all of the following molecules have a measurable dipole moment in their lowest energy states: I) 1,2-Dichloroethane II) trans-1,3-Dichlorocyclobutane III) trans-1,4-Dichlorocyclohexane IV) 1,3-Dichlorocyclopentane"}},
+{"i":70839,"m":39,"set":{"q":"Which of the following enzymes are incorrectly matched with their substrate I) Aromatase – testosterone II) Phospholipase C – phosphatidylinositol III) Separase – cohesin IV) Catalase – hydrogen peroxide","a.t":"none"}},
+{"i":70840,"m":43,"set":{"f":"SA","q":"Rank all of the following 4 sections of the adult spine in increasing order of how many vertebrae they contain? 1) Sacrum 2) Cervical Spine 3) Thoracic Spine 4) Lumbar Spine"}}],
+[
+{"i":70842,"m":5,"set":{"q":"Identify all of the following quantities that are correctly paired with their conjugate quantities: I) Energy and time II) Temperature and heat III) Electric potential and charge density IV) Gravitational potential and mass density"}},
+{"i":70843,"m":17,"set":{"q":"Which of the following enzymes is incorrectly paired to its role in eukaryotic DNA replication I) DNA polymerase delta: synthesis of the leading strand II) DNA polymerase gamma: synthesis of the lagging strand III) DNA polymerase alpha: initiation of replication IV) DNA polymerase epsilon: replication of mitochondrial DNA"}},
+{"i":70844,"m":21,"set":{"f":"SA","q":"Identify all of the following that are true of solar insolation on earth. I) On average, insolation at the top of the atmosphere is higher than at the surface II) On average, insolation received at the ocean surface is lower than insolation received on land. III) For a given region at a given time of year, insolation received on days of colder weather should be lower than insolation received on days of warmer weather."}}],
+[
+{"i":70846,"m":26,"set":{"q":"Order the following rocks in order from highest to lowest elevation along a stream profile: 1) Breccia 2) Quartz Sandstone 3) Conglomerate 4) Arkose"}}],
+[
 {"i":70847,"m":38,"set":{"f":"SA"}}],
 [
-{"i":70848,"m":1,"set":{"q":"Identify all of the following atoms that have more neutrons than electrons: I) ^17O^(2-) II) ^53Cr^(7+) III) ^29Si^(4-)"}},
-{"i":70850,"m":11},
-{"i":70851,"m":13,"set":{"q":"Which of the following 4 reagent-catalyst pairs react with benzene to form an acidic compound? I) Chlorine gas – Iron Chloride II) Methyl Chloride – Aluminum Chloride III) Nitric Acid – Sulfuric Acid IV) Sulfur Trioxide – Sulfuric Acid"}},
+{"i":70848,"m":1,"set":{"q":"Identify all of the following atoms that have more neutrons than electrons: I) ^17O^(2-) II) ^53Cr^(7+) III) ^29Si^(4-)"}}],
+[
+{"i":70850,"m":11,"set":{"q":"Identify all of the following statements that are true of internal waves: I) Internal waves have higher amplitude than surface waves with the same energy II) Internal waves have lower frequency than surface waves with the same energy III) Internal waves tend to be most pronounced at 30° north."}},
+{"i":70851,"m":13,"set":{"q":"Which of the following 4 reagent-catalyst pairs react with benzene to form an acidic compound? I) Chlorine gas – Iron Chloride II) Methyl Chloride – Aluminum Chloride III) Nitric Acid – Sulfuric Acid IV) Sulfur Trioxide – Sulfuric Acid"}}],
+[
 {"i":70852,"m":17,"set":{"q":"Identify all of the following three points that would be in stable equilibrium under the potential function U(x) = 4x^3 - 3x^2 + 1: I) x = -0.5 II) x = 0 III) x = 0.5"}},
 {"i":70853,"m":28},
 {"i":70855,"m":37}],
 [
-{"i":70856,"m":17},
-{"i":70857,"m":41}],
+{"i":70856,"m":17,"set":{"q":"Order the following taxonomic classifications from least to most specific: 1) Chordata 2) Suidae 3) Artiodactyla 4) Sus"}},
+{"i":70857,"m":41,"set":{"q":"Order the following 4 elements from highest to lowest on the periodic table: 1) Potassium 2) Silicon 3) Barium 4) Indium"}}],
 [
-{"i":70858,"m":7},
-{"i":70859,"m":8}],
+{"i":70858,"m":7}],
+[
+{"i":70859,"m":8,"set":{"q":"Which process dominates precipitation formation in nimbostratus clouds?"}}],
 [
 {"i":70860,"m":100}],
 [
-{"i":70861,"m":22},
-{"i":70862,"m":23}],
+{"i":70861,"m":22,"set":{"q":"A normal distribution for the height, in inches, of aliens on Planet X shows a mean of 50 inches and a standard deviation of 6 inches. If an alien has a height of 41 inches, what is their z-score according to the normal distribution?"}},
+{"i":70862,"m":23,"set":{"q":"Rohit has 18 feet of fence to enclose an 18 square feet area of his backyard. Given that he must enclose 18 square feet, identify all of the following four shapes of areas in his back yard that he could enclose with the fence he has. I) Circle II) Hexagon III) Square IV) Equilateral Triangle"}}],
 [
 {"i":70863,"m":30,"set":{"q":"What is the value of the expression cos(14π/50)/sin(-11π/50)?"}},
 {"i":70864,"m":33,"set":{"q":"A block sits on a track with potential modeled by the function U(x) = 4 + (x - 2)^2. If the block begins at rest and moves from x = -2 to x = 1 under a constant 2 Newton friction force, what is its kinetic energy at x = 1?"}}],
 [
-{"i":70865,"m":1,"set":{"f":"SA"}},
-{"i":70866,"m":13}],
+{"i":70865,"m":1,"set":{"f":"SA"}}],
 [
-{"i":70867,"m":1},
-{"i":70868,"m":16}],
+{"i":70866,"m":13,"set":{"q":"Identify all of the following three quantities that have a positive value during isothermal expansion: I) Work done by the system II) Change in internal energy III) Heat added to the system"}}],
+[
+{"i":70867,"m":1,"set":{"q":"Identify all of the following conditions that would result in a Bohr shift of the hemoglobin-oxygen dissociation curve: I) Increased partial pressure of CO2 II) Increased partial pressure of O2 III) Increased concentration of 2,3 BPG in the blood IV) Increased concentration of lactic acid in the blood"}},
+{"i":70868,"m":17,"set":{"q":"Order the following gaseous molecules from highest to lowest velocity at 273 Kelvin: 1) Ammonia 2) Nitrogen 3) Oxygen 4) Carbon monoxide"}}],
 [
 {"i":70869,"m":2},
 {"i":70870,"m":6,"set":{"a.t":"2"}}],

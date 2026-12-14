@@ -578,51 +578,50 @@
 [
 {"i":51622,"m":24,"set":{"q":"What is the largest possible real domain of the following function: f(x) = sin(x)/ln(x)?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70502,"m":148,"set":{"q":"You have an unknown acid with pKa of 5. What is the pH of a 0.1 molar solution of this acid?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70503,"m":153,"set":{"s":"chem","q":"Researchers in the Jarillo-Herrero group at MIT have discovered that rotating adjacent sheets of graphene in a graphene lattice can change the electronic properties of the lattice. What is the main force that holds graphene sheets together?"}}],
+{"i":70502,"m":148,"set":{"q":"You have an unknown acid with pKa of 5. What is the pH of a 0.1 molar solution of this acid?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":70511,"m":41,"set":{"q":"Transcription factors can often be split into DNAbinding and activation domains. Scientists exploit this fact to study protein interactions in which of the following assays?","c.W":"ChIP-seq"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70503,"m":15,"set":{"s":"chem","q":"Researchers in the Jarillo-Herrero group at MIT have discovered that rotating adjacent sheets of graphene in a graphene lattice can change the electronic properties of the lattice. What is the main force that holds graphene sheets together?"}}],
+[
+{"i":70511,"m":41,"set":{"q":"Transcription factors can often be split into DNAbinding and activation domains. Scientists exploit this fact to study protein interactions in which of the following assays?","c.W":"ChIP-seq"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70512,"m":43,"set":{"q":"A particle moving in the xy-plane has Lagrangian L = ẋ^2 + ẏ^2 − αx. By name or number, identify all of the following three quantities that are conserved for this particle: 1) Energy 2) x component of momentum 3) y component of momentum","a.ax":["energy and y momentum"]}},
 {"i":70513,"m":44,"set":{"q":"Giving your answer in simplest radical form, rationalize the denominator of the following expression: 1/(∛7 − ∛2)","a.t":"(∛49 + ∛14 + ∛4)/5"}}],
 [
-{"i":70515,"m":34,"set":{"q":"How many nodal planes does the LUMO of hexatriene have?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70515,"m":34,"set":{"q":"How many nodal planes does the LUMO of hexatriene have?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70516,"m":45,"set":{"q":"You discover a square planar complex ML4, where M is a transition metal and L is a ligand. You find that the degeneracy of the d orbitals in increasing energy in the complex is 2, 1, 1, 1. Identify all of the following 3 classifications the ligand L can fall under: 1) sigma donor 2) pi donor 3) pi acceptor"}}],
 [
 {"i":70517,"m":3,"set":{"s":"bio","q":"Researchers in the Reddien group at MIT deployed singlecell RNA sequencing while investigating planarian regeneration. By name or number, identify all of the following four choices that explain why single-cell RNA sequencing in bacteria is more difficult than in mammals: 1) High coverage in RNA contigs 2) Lack of polyadenylated mRNA 3) Scarcity of total RNA 4) Low sensitivity with rRNA"}},
-{"i":70518,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70520,"m":25,"set":{"q":"For four vectors u1, u2, v1, and v2 in the first quadrant of the plane, even if u1 has a smaller slope than v1 and u2 has a smaller slope than v2, it is possible for the vector u1 + u2 to have a larger slope than the vector v1 + v2 . This innocent fact about vectors manifests in what real-world phenomenon?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70518,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70520,"m":25,"set":{"q":"For four vectors u1, u2, v1, and v2 in the first quadrant of the plane, even if u1 has a smaller slope than v1 and u2 has a smaller slope than v2, it is possible for the vector u1 + u2 to have a larger slope than the vector v1 + v2 . This innocent fact about vectors manifests in what real-world phenomenon?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70521,"m":42,"set":{"a.ax":["0x4C9"]}}],
 [
 {"i":70522,"m":26},
 {"i":70523,"m":27,"set":{"q":"Andrew is trying to ice skate through a circular loopde-loop with radius 2 meters. If there is no frictional energy loss in this loop, what is the minimum speed, in meters per second to the nearest integer, that Andrew needs at the beginning of the loop to clear it?"}},
-{"i":70524,"m":36,"set":{"a.ax":["Peierls instability"]}}],
+{"i":70524,"m":36,"set":{"a.ax":["Peierls instability"]}},
+{"i":70525,"m":40,"set":{"q":"The Banach-Tarski Paradox is a theorem stating that a sphere can be divided into finitely many pieces that can be rearranged to form two spheres of the same size. What somewhat controversial postulate commonly used in set theory is required to prove this theorem?","a.ax":["AC"]}},
+{"i":70527,"m":44,"set":{"q":"The Sunyaev-Zel’dovich effect, which is used by cosmologists to study the cosmic microwave background in galaxy clusters, is a result of which of the following physical phenomena?","c.X":"Bremsstrahlung"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70525,"m":592,"set":{"q":"The Banach-Tarski Paradox is a theorem stating that a sphere can be divided into finitely many pieces that can be rearranged to form two spheres of the same size. What somewhat controversial postulate commonly used in set theory is required to prove this theorem?","a.ax":["AC"]}},
-{"i":70527,"m":596,"set":{"q":"The Sunyaev-Zel’dovich effect, which is used by cosmologists to study the cosmic microwave background in galaxy clusters, is a result of which of the following physical phenomena?","c.X":"Bremsstrahlung"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":70530,"m":59,"set":{"s":"bio","q":"Researchers in the Voigt group at MIT are developing novel gene pathways to produce new molecules in bacteria. What is the name for a group of genes in bacteria under the same promoter?"}}],
+{"i":70530,"m":13,"set":{"s":"bio","q":"Researchers in the Voigt group at MIT are developing novel gene pathways to produce new molecules in bacteria. What is the name for a group of genes in bacteria under the same promoter?"}}],
 [
 {"i":70535,"m":13,"set":{"q":"How many structural isomers are there for the compound C5H12?"}}],
 [
 {"i":70540,"m":33,"set":{"q":"If a and b are positive integers satsisfying ab + 4 = 2a + 5b, how many possible values are there for the ordered pair (a, b)?"}},
 {"i":70541,"m":39}],
 [
-{"i":70542,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70542,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70543,"m":26,"set":{"s":"ess"}}],
 [
-{"i":70548,"m":463,"set":{"q":"Given that ammonia has a Kb of 2 × 10^-5, when equal volumes of an 0.4 molar ammonia solution and 0.4 molar HCl solution are reacted, to one significant figure, what is the pH of the resulting solution?","a.ax":["5.0"]}}],
-[
+{"i":70548,"m":3,"set":{"q":"Given that ammonia has a Kb of 2 × 10^-5, when equal volumes of an 0.4 molar ammonia solution and 0.4 molar HCl solution are reacted, to one significant figure, what is the pH of the resulting solution?","a.ax":["5.0"]}},
 {"i":70549,"m":26},
-{"i":70550,"m":28,"set":{"q":"Which of the following animals would exhibit a pulmocutaneous circuit?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70550,"m":28,"set":{"q":"Which of the following animals would exhibit a pulmocutaneous circuit?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70551,"m":187,"set":{"q":"Find the roots of the quartic equation x^4 + 2x^3 + 2x^2 + 2x + 1 = 0.","a.ax":["-1, +-i"]}},
-{"i":70552,"m":190,"set":{"q":"Antidepressant medications such as fluoxetine (Prozac) and sertraline (Zoloft) work by which of the following mechanisms?","c.Z":"Serotonin-norepinephrine reuptake inhibition"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70551,"m":187,"set":{"q":"Find the roots of the quartic equation x^4 + 2x^3 + 2x^2 + 2x + 1 = 0.","a.ax":["-1, +-i"]}}],
 [
-{"i":70554,"m":18}],
+{"i":70552,"m":6,"set":{"q":"Antidepressant medications such as fluoxetine (Prozac) and sertraline (Zoloft) work by which of the following mechanisms?","c.Z":"Serotonin-norepinephrine reuptake inhibition"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70554,"m":18,"set":{"pg":1}}],
 [
 {"i":70556,"m":9,"set":{"q":"What is the determinant of the following 3 by 3 matrix? [[2, 0, 0], [1, 5, 3], [2, 4, 1]]"}},
 {"i":70557,"m":12,"set":{"q":"What is the limit, as x approaches infinity, of 2^x/(3^x − 1)?"}},
-{"i":70558,"m":43,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70558,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":85336,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":null,"q":"Identify all of the following four minerals which are silicates: 1) Quartz; 2) Dolomite; 3) Gypsum; 4) Talc.","a":true,"a.t":"1, 4"},"order":["s","f","qt","n","q","a"]}],
 [

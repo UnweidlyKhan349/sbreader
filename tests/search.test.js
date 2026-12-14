@@ -91,7 +91,10 @@ test('a set page links its whole tournament where the packets point to one place
   assert.strictEqual(src('ncb-fall-2026'), 'https://isobowl.com/premier/tournaments/national-chemistry-bowl');
   assert.strictEqual(src('nsb-regs'), 'https://science.osti.gov/wdts/nsb/Regional-Competitions/Resources/HS-Sample-Questions');
   assert.match(src('clash-2026-hs'), /^https:\/\/drive\.google\.com\/drive\/folders\//);
-  assert.strictEqual(src('aves-2025'), 'https://drive.google.com/drive/folders/1-ZwTmmC0L-v4hjQGavnbOWIkecD2OxNv');
+  // A set mostly on LeBot links scibowl.live even where a few questions
+  // still link a Drive folder (a Drive folder came first until December 14, 2026).
+  assert.strictEqual(src('aves-2025'), 'https://www.scibowl.live/packets/aves-2025');
+  assert.strictEqual(src('mit-2025'), 'https://www.scibowl.live/packets/mit-2025');
   // Packets LeBot hosts: the tournament's page on scibowl.live, which lists them.
   assert.strictEqual(src('tjsbt-2025'), 'https://www.scibowl.live/packets/tjsbt-2025');
   assert.strictEqual(src('basis-peoria-rounds'), 'https://www.scibowl.live/packets/basis-peoria-rounds');

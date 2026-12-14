@@ -614,12 +614,11 @@
 [
 {"i":70578,"m":25}],
 [
-{"i":70580,"m":0}],
+{"i":70580,"m":0},
+{"i":70582,"m":17,"set":{"q":"A sample of ammonium nitrite is exposed to an oxygenated atmosphere. Given that the chemical formula of ammonium nitrite is NH4NO2, which of the following best describes what occurs next?","c.Y":"Ammonium nitrite decomposes into ammonia, nitrogen dioxide, and water vapor"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70585,"m":40,"set":{"q":"When potassium permanganate, KMnO4, is added to oxalic acid, H2C2O4, in acidic aqueous solution, a redox reaction occurs. Given that the permanganate ion is reduced to manganese (II) ions, Mn^(2+), and oxalic acid is oxidized to carbon dioxide, how many electrons are exchanged in the full balanced equation for this reaction?"}}],
 [
-{"i":70582,"m":293,"set":{"q":"A sample of ammonium nitrite is exposed to an oxygenated atmosphere. Given that the chemical formula of ammonium nitrite is NH4NO2, which of the following best describes what occurs next?","c.Y":"Ammonium nitrite decomposes into ammonia, nitrogen dioxide, and water vapor"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70585,"m":316,"set":{"q":"When potassium permanganate, KMnO4, is added to oxalic acid, H2C2O4, in acidic aqueous solution, a redox reaction occurs. Given that the permanganate ion is reduced to manganese (II) ions, Mn^(2+), and oxalic acid is oxidized to carbon dioxide, how many electrons are exchanged in the full balanced equation for this reaction?"}}],
-[
-{"i":70586,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70586,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":70587,"m":615,"set":{"q":"Given that the roots of the cubic polynomial x^3 + 2x + 1 are distinct, what is the sum of the reciprocals of the roots?"}},
 {"i":70588,"m":624,"set":{"q":"For the reaction 2 NO2 → N2O4, the rate constant of the forward reaction is 180 M^-1 s^-1 while the rate constant of the reverse reaction is 12 s^-1. What is the equilibrium constant of the reaction?","a.ax":["15 M^-1"]}}],
@@ -630,19 +629,19 @@
 {"i":70592,"m":16,"set":{"q":"What part of the human brain secretes Thyrotropinreleasing hormone, Corticotropin-releasing hormone, and Growth-hormone releasing hormone and is attached to the posterior pituitary via the infundibulum?"}},
 {"i":70593,"m":40}],
 [
-{"i":70597,"m":382,"set":{"q":"The central atom in the triiodide anion, I3^-, exhibits which of the following types of electron geometry?","a.t":"Trigonal bypyramidal"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70601,"m":405,"set":{"q":"The equilibrium constant for the reaction H2 + I2 → 2 HI is 64 at 330 K. When 1 atmosphere of hydrogen iodide gas is injected into a sealed container and allowed to reach equilibrium, what is the partial pressure of hydrogen gas to one significant figure and in atmospheres?"}}],
+{"i":70597,"m":382,"set":{"q":"The central atom in the triiodide anion, I3^-, exhibits which of the following types of electron geometry?","a.t":"Trigonal bypyramidal"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
+{"i":70601,"m":37,"set":{"q":"The equilibrium constant for the reaction H2 + I2 → 2 HI is 64 at 330 K. When 1 atmosphere of hydrogen iodide gas is injected into a sealed container and allowed to reach equilibrium, what is the partial pressure of hydrogen gas to one significant figure and in atmospheres?"}}],
 [
 {"i":70603,"m":166,"set":{"q":"How many times does the curve x = 3y^2 − 5y + 4 intersect the x- and y-axes, respectively?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":70605,"m":2,"set":{"s":"bio","q":"Researchers at the Rajbhandari Lab worked with Moderna scientists to study the N-formylation of certain amino acids in bacteria since it is involved in protein synthesis. In bacteria, N-formylation likely occurs most often on which amino acid?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70605,"m":2,"set":{"s":"bio","q":"Researchers at the Rajbhandari Lab worked with Moderna scientists to study the N-formylation of certain amino acids in bacteria since it is involved in protein synthesis. In bacteria, N-formylation likely occurs most often on which amino acid?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":70607,"m":198,"set":{"q":"What is the area bounded by the curve y = 1/(x^2 + 1), x = 1, x = −1 and the x-axis?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":70610,"m":43,"set":{"q":"Nita has two plants: a short-day plant and a longday plant, both with a critical length of 12 hours. She then grafts the long-day plant onto the short-day plant and exposes the plant to 10 hours of light followed by 14 hours of darkness. What parts of this grafted plant will flower?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70610,"m":43,"set":{"q":"Nita has two plants: a short-day plant and a longday plant, both with a critical length of 12 hours. She then grafts the long-day plant onto the short-day plant and exposes the plant to 10 hours of light followed by 14 hours of darkness. What parts of this grafted plant will flower?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70612,"m":553,"set":{"q":"To the nearest hundredth, what is cos(1/5)?"}}],
-[
+{"i":70612,"m":1,"set":{"q":"To the nearest hundredth, what is cos(1/5)?"}},
 {"i":70614,"m":44}],
 [
 {"i":86822,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Shown in the image is a diagram of a muon undergoing decay. Answer the following two questions about the diagram: 1) What is the general name of such diagrams used to compute quantum relativistic particle interactions? 2) This process can occur even though the intermediate W boson is more massive than the muon. What is the term for such a particle, which is not real but mediates the interaction temporarily?","a":true,"a.t":"1) Feynman diagram; 2) Virtual particle","a.ac":["feynman, virtual"],"pg":1,"im":[{"f":"mit-2024/86822.webp","w":766,"h":836}]},"order":["s","f","qt","n","q","a","im","pg"]},
@@ -673,7 +672,7 @@
 {"i":86845,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":11,"q":"The image shows a method commonly used to modify plasmids called around-the-horn replication. Identify all of the following that are true of this process: 1) Since the primers point in opposite directions; ligation is required to produce a circular product 2) This process can be used to both add and remove DNA from the plasmid 3) Without the use of specific restriction enzymes, this process will have low background","a":true,"a.t":"1 and 2","pg":10,"im":[{"f":"mit-2024/86845.webp","w":1367,"h":473}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":86846,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":19,"q":"In right triangle ABC, X and Y are the perpendicular feet of B and C to median AM, respectively. If XY = 14 and BC = 50, then what is AC?","a":true,"a.t":"40","pg":16,"im":[{"f":"mit-2024/86846.webp","w":1209,"h":772}]},"order":["s","f","qt","n","q","a","im","pg"]}],
 [
-{"i":70568,"m":11,"set":{"q":"Aryan is studying protists and he finds hydrogenosomes, which are reduced mitochondria that generate energy anaerobically. Which of the following protists could he be studying?","c.W":"Giardia intestinalis","c.X":"Trypanosoma chagas","c.Y":"Trichomonas vaginalis","c.Z":"Plasmodium falciparum"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70568,"m":11,"set":{"q":"Aryan is studying protists and he finds hydrogenosomes, which are reduced mitochondria that generate energy anaerobically. Which of the following protists could he be studying?","c.W":"Giardia intestinalis","c.X":"Trypanosoma chagas","c.Y":"Trichomonas vaginalis","c.Z":"Plasmodium falciparum"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70572,"m":456,"set":{"q":"Floral genes AGAMOUS and DE-FICIENS which have homeotic functions comparable to animal HOX (hawks) genes, are part of which gene family, named for a characteristic highly conserved sequence motif both genes contain?"}}]
+{"i":70572,"m":42,"set":{"q":"Floral genes AGAMOUS and DE-FICIENS which have homeotic functions comparable to animal HOX (hawks) genes, are part of which gene family, named for a characteristic highly conserved sequence motif both genes contain?"}}]
 ]

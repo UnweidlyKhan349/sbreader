@@ -4,20 +4,14 @@
 {"i":11225,"m":1,"set":{"a.t":"1/4"}},
 {"i":11226,"m":2},
 {"i":11227,"m":3},
-{"i":11228,"m":4,"set":{"a.ax":["TP53","p53 protein"]}}],
-[
-{"i":69931,"m":5,"set":{"q":"By name or number, give the respective epithelial cell types to the following three organs. Give both the layering and shape: 1) Inner portion of the mouth; 2) Villi of the Small intestine; 3) Kidney tubules."}}],
-[
+{"i":11228,"m":4,"set":{"a.ax":["TP53","p53 protein"]}},
+{"i":69931,"m":5,"set":{"q":"By name or number, give the respective epithelial cell types to the following three organs. Give both the layering and shape: 1) Inner portion of the mouth; 2) Villi of the Small intestine; 3) Kidney tubules."}},
 {"i":11229,"m":6,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11230,"m":7,"set":{"s":"chem","a.ax":["perovskite structure"]}},
-{"i":11231,"m":8,"set":{"a.ax":["CNO","carbon-nitrogen-oxygen cycle"]}}],
-[
-{"i":69932,"m":9,"set":{"c.X":"Star-formation pillars"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":11232,"m":10,"set":{"q":"What is the limit as x approaches 0 of the function f of x equals the fraction with numerator 2x+5 and denominator 3x^2?","a.ax":["positive infinity"]}}],
-[
-{"i":69933,"m":11,"set":{"q":"A circle has equation x^2 + y^2 - 6x + 4y - 1 = 0. What are the coordinates of the center of the circle and the radius of the circle, respectively?","a.t":"(3, -2); √14"}}],
-[
+{"i":11231,"m":8,"set":{"a.ax":["CNO","carbon-nitrogen-oxygen cycle"]}},
+{"i":69932,"m":9,"set":{"c.X":"Star-formation pillars"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":11232,"m":10,"set":{"q":"What is the limit as x approaches 0 of the function f of x equals the fraction with numerator 2x+5 and denominator 3x^2?","a.ax":["positive infinity"]}},
+{"i":69933,"m":11,"set":{"q":"A circle has equation x^2 + y^2 - 6x + 4y - 1 = 0. What are the coordinates of the center of the circle and the radius of the circle, respectively?","a.t":"(3, -2); √14"}},
 {"i":11234,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11235,"m":13},
 {"i":11236,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":8,"q":"Identify all of the following three particles that are fermionic: 1) Electron; 2) Photon; 3) Gluon.","a":true,"a.t":"1 ONLY","pg":4},"order":["s","f","qt","n","q","a","pg"]},
@@ -33,10 +27,8 @@
 {"i":11246,"m":23},
 {"i":11247,"m":24,"set":{"a.t":"2,3,1","a.ac":["NITRIC OXIDE, NITROGEN DIOXIDE, NITRATE"],"a.ax":["no, no2, no3-"]}},
 {"i":11248,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":11249,"m":26,"set":{"a.t":"2,3,1","a.ax":["mode, median, mean","2 3 1"]}}],
-[
-{"i":69934,"m":27,"set":{"c.X":"Type II","a.t":"Type II"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":11249,"m":26,"set":{"a.t":"2,3,1","a.ax":["mode, median, mean","2 3 1"]}},
+{"i":69934,"m":27,"set":{"c.X":"Type II","a.t":"Type II"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11250,"m":28,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11251,"m":29,"set":{"s":"ess","q":"Scientists at Idaho National Laboratory are working with NASA on the Perseverance Rover, part of the Mars 2020 mission. One of the rover’s functions is to map the topological features of Mars such as outflow channels and valley networks. What process most likely created these features?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11252,"m":30,"set":{"s":"chem","a.ax":["CO, H2","CO, H"]}},
@@ -46,10 +38,8 @@
 {"i":11256,"m":33},
 {"i":11258,"m":34},
 {"i":11259,"m":35},
-{"i":11260,"m":36}],
-[
-{"i":69935,"m":37,"set":{"c.Z":"Radicle","a.t":"Radicle"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":11260,"m":36},
+{"i":69935,"m":37,"set":{"c.Z":"Radicle","a.t":"Radicle"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11261,"m":38,"set":{"a.t":"Biomass always decreases as the trophic level increases in biomass pyramids"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11262,"m":39,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11263,"m":40,"set":{"s":"bio","a.ax":["pet","positron emission tomography"]}},
@@ -60,14 +50,11 @@
 {"i":11268,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11269,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":25,"q":"A mixture is prepared between ethanol and methanol in a 2 to 1 molar ratio. The vapor pressures of ethanol and methanol are 45 and 90 torr, respectively. What fraction of the vapor above the mixture is composed of ethanol vapor?","a":true,"a.t":"1/2","a.ac":["50%"],"pg":12},"order":["s","f","qt","n","q","a","pg"]}],
 [
-{"i":69936,"m":0,"set":{"q":"Expressing your answer in terms of time t, what is the power of a 2F capacitor at a given time if the current at any given time is 4t^2?","a.t":"(8/3)t^5"}}],
-[
+{"i":69936,"m":0,"set":{"q":"Expressing your answer in terms of time t, what is the power of a 2F capacitor at a given time if the current at any given time is 4t^2?","a.t":"(8/3)t^5"}},
 {"i":11271,"m":1,"set":{"q":"Ashish put some glowing dots on the moon which glow at 820 nm. If we want to see these dots from earth, which are 0.001 radians apart in our field of view, what diameter should we make the aperture of our telescope?"}},
 {"i":11272,"m":2},
-{"i":11273,"m":3,"set":{"a.t":"1 ONLY","a.ax":["Roses"]}}],
-[
-{"i":69937,"m":4,"set":{"c.Z":"Imine"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":11273,"m":3,"set":{"a.t":"1 ONLY","a.ax":["Roses"]}},
+{"i":69937,"m":4,"set":{"c.Z":"Imine"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11274,"m":5,"set":{"a.t":"3,2,1","a.ax":["iodide, chloride, fluoride"]}},
 {"i":11275,"m":6,"set":{"q":"An arithmetic sequence of positive integers has first term x and x th term x^3. If the common difference between terms is 30, what is the first term of the sequence?"}},
 {"i":11276,"m":7},
@@ -269,10 +256,9 @@
 [
 {"i":69940,"m":0,"set":{"a.ax":["uncertainty principle"]}},
 {"i":69941,"m":1},
-{"i":69942,"m":2,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69942,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69943,"m":3},
-{"i":69944,"m":4,"set":{"q":"What constant in the Arrhenius equation is used to relate the rate constant of a reaction to the activation energy of the reaction, and accounts for the frequency of collisions?","a.ax":["A factor","frequency factor","pre-exponential"]}}],
-[
+{"i":69944,"m":4,"set":{"q":"What constant in the Arrhenius equation is used to relate the rate constant of a reaction to the activation energy of the reaction, and accounts for the frequency of collisions?","a.ax":["A factor","frequency factor","pre-exponential"]}},
 {"i":11454,"m":5},
 {"i":11455,"m":6,"set":{"a.t":"3/8"}},
 {"i":11456,"m":7},
@@ -280,10 +266,8 @@
 {"i":11458,"m":9,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11459,"m":10,"set":{"s":"phys"}},
 {"i":11460,"m":11,"set":{"s":"bio","a.t":"BIOLOGICAL AUGMENTATION","a.rj":["BIOREMEDIATION"]}},
-{"i":11461,"m":12,"set":{"a.ax":["45 mJ"]}}],
-[
-{"i":69946,"m":13,"set":{"q":"Three quantum levels A, B, and C exist in a hydrogen atom in order of decreasing quantum number n. The wavelength of a photon emitted by a transition from A to C is 200 nanometers, while the wavelength of a photon emitted by a transition from A to B is 300 nanometers. What is the wavelength of a photon in nanometers emitted by a transition from B to C?"}}],
-[
+{"i":11461,"m":12,"set":{"a.ax":["45 mJ"]}},
+{"i":69946,"m":13,"set":{"q":"Three quantum levels A, B, and C exist in a hydrogen atom in order of decreasing quantum number n. The wavelength of a photon emitted by a transition from A to C is 200 nanometers, while the wavelength of a photon emitted by a transition from A to B is 300 nanometers. What is the wavelength of a photon in nanometers emitted by a transition from B to C?"}},
 {"i":11462,"m":14,"set":{"a.ax":["26S proteasome"]}},
 {"i":11463,"m":15,"set":{"a.ax":["pulmonary surfactant"]}},
 {"i":11464,"m":16,"set":{"a.t":"1,3,2"}},
@@ -323,10 +307,8 @@
 {"i":11497,"m":44}],
 [
 {"i":11498,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":11499,"m":1,"set":{"a.ax":["5-HT","5-hydroxytryptamine"]}}],
-[
-{"i":69950,"m":2,"set":{"q":"What is the coefficient of the x^(3)y^2 term in the binomial expansion of (2x + y)^5?"}}],
-[
+{"i":11499,"m":1,"set":{"a.ax":["5-HT","5-hydroxytryptamine"]}},
+{"i":69950,"m":2,"set":{"q":"What is the coefficient of the x^(3)y^2 term in the binomial expansion of (2x + y)^5?"}},
 {"i":11501,"m":3},
 {"i":11502,"m":4},
 {"i":11503,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -334,27 +316,21 @@
 {"i":11505,"m":7,"set":{"a.t":"Combined with the emission lines of other elements, it allows for precise identification of spectral class"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11506,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":5,"q":"Scientists at Brookhaven National Laboratory used electron microscopy to visualize what happens when phosphorus is exposed to oxygen at room temperature. Which thermodynamically stable allotrope of phosphorus did they use?","c":true,"c.W":"White","c.X":"Red","c.Y":"Black","c.Z":"Violet","a":true,"a.t":"Black","a.l":"Y","pg":3},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":11507,"m":8,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":11508,"m":9,"set":{"a.ax":["madelung"]}}],
-[
-{"i":69951,"m":200,"set":{"q":"The reduction potential for the Cu^(2+)/Cu couple is +0.34 volts, while the reduction potential for the Cu^(+)/Cu couple is +0.52 volts. To two significant figures, what is the reduction potential for the Cu^(2+)/Cu^(+) couple in volts?"}}],
-[
+{"i":11508,"m":9,"set":{"a.ax":["madelung"]}},
+{"i":69951,"m":10,"set":{"q":"The reduction potential for the Cu^(2+)/Cu couple is +0.34 volts, while the reduction potential for the Cu^(+)/Cu couple is +0.52 volts. To two significant figures, what is the reduction potential for the Cu^(2+)/Cu^(+) couple in volts?"}},
 {"i":11510,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":7,"q":"What is the term for a simple stimulus that triggers a fixed-action pattern, such as the aggressive behavior in male sticklebacks?","a":true,"a.t":"SIGN STIMULUS","pg":4},"order":["s","f","qt","n","q","a","pg"]},
 {"i":11511,"m":11,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11512,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":11513,"m":13}],
-[
-{"i":69952,"m":14,"set":{"c.W":"Clockwise"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":11513,"m":13},
+{"i":69952,"m":14,"set":{"c.W":"Clockwise"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11514,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11515,"m":16},
 {"i":11516,"m":17},
 {"i":11517,"m":18,"set":{"s":"bio"}},
 {"i":11518,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":11,"q":"Scientists at SLAC National Accelerator Laboratory used powerful laser impulses on an iron sample and discovered that iron can rearrange into different unit cell structures, such as hexagonal close packing at high enough temperatures. Identify all of the following three statements that are true about the hexagonal close packing structure of iron: 1) It contains tetrahedrally coordinated iron atoms; 2) It has a higher packing efficiency than face centered cubic packing; 3) It contains 4 iron atoms per unit cell.","a":true,"a.t":"NONE","a.ac":["no statements"],"pg":6},"order":["s","f","qt","n","q","a","pg"]},
 {"i":11519,"m":19,"set":{"c.W":"σ_2p","c.X":"σ_2p*","c.Y":"π_2p","c.Z":"π_2p*","a.t":"σ_2p*"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":11520,"m":20,"set":{"q":"For a reaction carried out over a wide range of temperatures, a graph is plotted of the natural log of the rate constant versus one over the temperature. In terms of the activation energy E_a, the pre-exponential factor A, and the universal gas constant R, what are the slope and y intercepts of the line produced, respectively?","c.W":"E_a/R and 1/A","c.X":"E_a/R and ln(A)","c.Y":"-E_a/R and 1/A","c.Z":"-E_a/R and ln(A)","a.t":"-E_a/R and ln(A)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69953,"m":21,"set":{"q":"Which of the following is not a part of the phylum Lycophyta?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":11520,"m":20,"set":{"q":"For a reaction carried out over a wide range of temperatures, a graph is plotted of the natural log of the rate constant versus one over the temperature. In terms of the activation energy E_a, the pre-exponential factor A, and the universal gas constant R, what are the slope and y intercepts of the line produced, respectively?","c.W":"E_a/R and 1/A","c.X":"E_a/R and ln(A)","c.Y":"-E_a/R and 1/A","c.Z":"-E_a/R and ln(A)","a.t":"-E_a/R and ln(A)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69953,"m":21,"set":{"q":"Which of the following is not a part of the phylum Lycophyta?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11521,"m":22},
 {"i":11522,"m":23,"set":{"a.t":"28"}},
 {"i":11523,"m":24,"set":{"q":"For two complementary angles α and β, if sin(α) + sin(β) = 1/3, what is sin^3(α) + sin^3(β)?"}},
@@ -370,19 +346,16 @@
 {"i":11533,"m":33,"set":{"a.t":"Loading protein onto the agarose medium"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11534,"m":34},
 {"i":11535,"m":35},
-{"i":11536,"m":36,"set":{"a.t":"1,2,3"}}],
-[
-{"i":69954,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":21,"q":"Light with varying wavelengths is shone on a metal with work function W. When the kinetic energy of the electrons emitted is plotted against the inverse of the wavelength of light, which of the following are the slope and y-intercept of the nonzero portion of the graph, respectively, in terms of planck’s constant h and the speed of light c?","c":true,"c.W":"hc, W/(hc)","c.X":"-hc, W/(hc)","c.Y":"hc, -W/(hc)","c.Z":"-hc, -W/(hc)","a":true,"a.t":"hc, -W/(hc)","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":11536,"m":36,"set":{"a.t":"1,2,3"}},
+{"i":69954,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":21,"q":"Light with varying wavelengths is shone on a metal with work function W. When the kinetic energy of the electrons emitted is plotted against the inverse of the wavelength of light, which of the following are the slope and y-intercept of the nonzero portion of the graph, respectively, in terms of planck’s constant h and the speed of light c?","c":true,"c.W":"hc, W/(hc)","c.X":"-hc, W/(hc)","c.Y":"hc, -W/(hc)","c.Z":"-hc, -W/(hc)","a":true,"a.t":"hc, -W/(hc)","a.l":"Y","pg":10},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":11537,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11538,"m":39},
 {"i":11539,"m":40,"set":{"s":"phys"}},
 {"i":11540,"m":41,"set":{"s":"bio","a.ax":["snurps"]}},
 {"i":11541,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11542,"m":43},
-{"i":11543,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69955,"m":45,"set":{"c.X":"Gas diffusion in fish gills"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":11543,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69955,"m":45,"set":{"c.X":"Gas diffusion in fish gills"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":11544,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11545,"m":1,"set":{"a.ax":["juan de fuca plate, cocos plate, nazca plate"]}},
@@ -395,23 +368,17 @@
 {"i":11552,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":5,"q":"A rectangle has dimensions of 6 by 12. What is the area of the largest triangle that can be entirely contained within the rectangle?","a":true,"a.t":"36","pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":11553,"m":8},
 {"i":11554,"m":9},
-{"i":11555,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69956,"m":11,"set":{"c.Z":"Pillow flow","a.t":"Pillow flow"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":11555,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69956,"m":11,"set":{"c.Z":"Pillow flow","a.t":"Pillow flow"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11556,"m":12},
 {"i":11557,"m":13,"set":{"a.ax":["0.7 s^-1","0.7 per second","0.7 /s"]}},
 {"i":11558,"m":14,"set":{"q":"Identify all of the following three statements that are true about diboron: 1) It is diamagnetic; 2) It has a bond order of 1; 3) The highest filled orbital is a σ_2p orbital."}},
-{"i":11559,"m":15,"set":{"s":"bio"}}],
-[
-{"i":69957,"m":16,"set":{"c.Y":"High efficiency"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":11559,"m":15,"set":{"s":"bio"}},
+{"i":69957,"m":16,"set":{"c.Y":"High efficiency"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11560,"m":17,"set":{"a.t":"8 d"}},
 {"i":11561,"m":18},
-{"i":11562,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69958,"m":438,"set":{"q":"For what value of k is the polynomial x^4 – kx^2 – 2x – 1 evenly divisible by x + 1?"}}],
-[
+{"i":11562,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69958,"m":20,"set":{"q":"For what value of k is the polynomial x^4 – kx^2 – 2x – 1 evenly divisible by x + 1?"}},
 {"i":11564,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11565,"m":22},
 {"i":11566,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -419,26 +386,18 @@
 {"i":11568,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":14,"q":"Which of the following acids has the lowest pKa?","c":true,"c.W":"Acetic acid","c.X":"Fluoroacetic acid","c.Y":"Chloroacetic acid","c.Z":"Bromoacetic acid","a":true,"a.t":"Fluoroacetic acid","a.l":"X","pg":7},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":11569,"m":25,"set":{"a.ax":["hyperconjugative stabilization","hyperconjugative effect"]}},
 {"i":11570,"m":26,"set":{"s":"ess","a.ax":["phreatic surface"]}},
-{"i":11571,"m":27,"set":{"s":"bio"}}],
-[
-{"i":69960,"m":28,"set":{"f":"SA"}}],
-[
-{"i":11572,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69961,"m":30,"set":{"q":"Determine the number of factors of 2020^2 that are multiples of 2020."}}],
-[
+{"i":11571,"m":27,"set":{"s":"bio"}},
+{"i":69960,"m":28,"set":{"f":"SA"}},
+{"i":11572,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69961,"m":30,"set":{"q":"Determine the number of factors of 2020^2 that are multiples of 2020."}},
 {"i":11574,"m":31},
-{"i":11575,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69962,"m":33,"set":{"q":"Which lobe of the brain is responsible for somatosensory processing?"}}],
-[
+{"i":11575,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69962,"m":33,"set":{"q":"Which lobe of the brain is responsible for somatosensory processing?"}},
 {"i":11576,"m":34},
 {"i":11577,"m":35},
 {"i":11578,"m":36},
-{"i":11579,"m":37}],
-[
-{"i":71513,"m":38,"set":{"s":"chem","c.X":"They have high surface area"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":11579,"m":37},
+{"i":71513,"m":38,"set":{"s":"chem","c.X":"They have high surface area"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11580,"m":39,"set":{"s":"ess"}},
 {"i":11581,"m":40},
 {"i":11582,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -466,17 +425,13 @@
 {"i":11600,"m":11},
 {"i":11601,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":7,"q":"A graph is plotted of the solubility of a hydrated salt at various temperatures. It is observed that at a certain temperature, the solubility of the salt sharply changes. Which of the following best explains why this happens?","c":true,"c.W":"The hydrated salt has more degrees of freedom","c.X":"Hydration of the salt favors dissolution of the salt to form solvation shells","c.Y":"Ionic forces between the cation and anion are disrupted in the hydrate","c.Z":"Hydrogen bonding stabilizes the hydrate in solution","a":true,"a.t":"The hydrated salt has more degrees of freedom","a.l":"W","pg":4},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":11602,"m":12,"set":{"q":"An alloy containing metals A and B in a 1 to 1 weight ratio is dissolved in strong acid to produce A^(+) and B^(2+) cations, and is then exhaustively electrolyzed such that A is deposited first. When a pure sample of A of the same mass as the alloy is electrolyzed with the same current, it takes half as long. What is the ratio of the molar mass of A to the molar mass of B?"}},
-{"i":11603,"m":13,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":71514,"m":14,"set":{"s":"bio","q":"Researchers at Lawrence Livermore National Lab have been studying the genome of many bacteriophages in the hopes of annotating them for their future use in biotech. The CRISPR system that defends bacteria from bacteriophage infection primarily utilizes what enzyme to cleave viral DNA?"}}],
-[
+{"i":11603,"m":13,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":71514,"m":14,"set":{"s":"bio","q":"Researchers at Lawrence Livermore National Lab have been studying the genome of many bacteriophages in the hopes of annotating them for their future use in biotech. The CRISPR system that defends bacteria from bacteriophage infection primarily utilizes what enzyme to cleave viral DNA?"}},
 {"i":11604,"m":15},
 {"i":11605,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":11606,"m":17}],
-[
-{"i":69964,"m":18,"set":{"q":"Find the sum of all values of x such that |1 – x| = 2 – |x|."}},
-{"i":69965,"m":19,"set":{"q":"Which of the following mechanisms would increase transcription?","a.t":"Inducer binding to a repressor in an inducible operon"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":11606,"m":17},
+{"i":69964,"m":18,"set":{"q":"Find the sum of all values of x such that |1 – x| = 2 – |x|.","pg":2}},
+{"i":69965,"m":19,"set":{"q":"Which of the following mechanisms would increase transcription?","a.t":"Inducer binding to a repressor in an inducible operon"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11608,"m":20},
 {"i":11609,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11610,"m":22},
@@ -487,10 +442,8 @@
 {"i":11615,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":15,"q":"What is the name for the apparent contradiction between quantum mechanics, which states that information must be conserved, and general relativity which predicts the loss of information from black holes?","a":true,"a.t":"INFORMATION PARADOX","pg":8},"order":["s","f","qt","n","q","a","pg"]},
 {"i":11616,"m":26},
 {"i":11617,"m":27,"set":{"c.W":"the sum from n = 1 to infinity of ln(n)/n","c.X":"the sum from n = 1 to infinity of sin(n)/n","c.Y":"the sum from n = 1 to infinity of √n/(n + 1)","c.Z":"the sum from n = 1 to infinity of n! e^(−n)","a.t":"the sum from n = 1 to infinity of sin(n)/n"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":11618,"m":28}],
-[
-{"i":69967,"m":29,"set":{"q":"Which of the following is NOT true about phytochromes in plants?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":11618,"m":28},
+{"i":69967,"m":29,"set":{"q":"Which of the following is NOT true about phytochromes in plants?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11619,"m":30,"set":{"a.ax":["Hox genes"]}},
 {"i":11620,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11621,"m":32},
@@ -500,30 +453,22 @@
 {"i":11625,"m":36,"set":{"s":"phys","a.ax":["cherenkov radiation","cherenkov"]},"sub":{"a":["t","ax","rj"]}},
 {"i":11626,"m":37,"set":{"a.ax":["t quark"]}},
 {"i":11627,"m":38},
-{"i":11628,"m":39}],
-[
-{"i":69968,"m":40,"set":{"q":"Find all solutions to the equation 4^x – 2^(x+1) – 8 = 0.","a.ax":["x=2"]}}],
-[
+{"i":11628,"m":39},
+{"i":69968,"m":40,"set":{"q":"Find all solutions to the equation 4^x – 2^(x+1) – 8 = 0.","a.ax":["x=2"]}},
 {"i":11630,"m":41},
 {"i":11631,"m":42},
-{"i":11632,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69969,"m":44,"set":{"q":"By name or number, identify all the following three places in a galaxy that Population I stars would be found in: 1) Bulge; 2) Disk; 3) Halo."}}],
-[
+{"i":11632,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69969,"m":44,"set":{"q":"By name or number, identify all the following three places in a galaxy that Population I stars would be found in: 1) Bulge; 2) Disk; 3) Halo."}},
 {"i":11633,"m":45,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11634,"m":46}],
 [
 {"i":11635,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11636,"m":1},
-{"i":11637,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69970,"m":147,"set":{"q":"Allen grows a plant belonging to the Cactaceae family. After measuring the pH of the central vacuole, he realizes that the pH decreases during the day and increases during the night. Identify all of the following three statements that are true of his plant: 1) It lacks photosystem II in its bundle-sheath cells; 2) It likely uses PEP carboxylase to fix CO2 during the day; 3) It likely possesses a high stomatal density."}}],
-[
+{"i":11637,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69970,"m":3,"set":{"q":"Allen grows a plant belonging to the Cactaceae family. After measuring the pH of the central vacuole, he realizes that the pH decreases during the day and increases during the night. Identify all of the following three statements that are true of his plant: 1) It lacks photosystem II in its bundle-sheath cells; 2) It likely uses PEP carboxylase to fix CO2 during the day; 3) It likely possesses a high stomatal density."}},
 {"i":11638,"m":4,"set":{"a.ax":["atropisomers"]}},
-{"i":11639,"m":5}],
-[
-{"i":69971,"m":6,"set":{"q":"A particle moving in the x-y plane has its velocity defined parametrically such that v_x(t) = 3t and v_y(t) = 4t. How far does the particle travel between the times t = 0 and t = 4?"}}],
-[
+{"i":11639,"m":5},
+{"i":69971,"m":6,"set":{"q":"A particle moving in the x-y plane has its velocity defined parametrically such that v_x(t) = 3t and v_y(t) = 4t. How far does the particle travel between the times t = 0 and t = 4?"}},
 {"i":11641,"m":7,"set":{"q":"Two real numbers are chosen independently and uniformly at random between 0 and 1. What is the probability that the two numbers differ by no more than 1/3?"}},
 {"i":11642,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":5,"q":"By name or number, identify all the following four groups of organisms that would form siliceous ooze: 1) Foraminifera; 2) Diatoms; 3) Radiolarians; 4) Coccolithophores.","a":true,"a.t":"2 AND 3","a.ac":["DIATOMS AND RADIOLARIANS"],"pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":11643,"m":8,"set":{"a.ax":["4 solar masses and 8 solar masses"]}},
@@ -535,10 +480,8 @@
 {"i":11650,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":9,"q":"Which of the following alkene addition reactions is NOT a syn addition?","c":true,"c.W":"Catalytic hydrogenation","c.X":"Oxymercuration","c.Y":"Hydroboration-oxidation","c.Z":"Osmium tetroxide dihydroxylation","a":true,"a.t":"Oxymercuration","a.l":"X","pg":5},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":11651,"m":15},
 {"i":11652,"m":16},
-{"i":11653,"m":17}],
-[
-{"i":69972,"m":18,"set":{"q":"What term is given to the icy core of the comet that releases dust to form the dust tail?","a.ax":["comet nucleus","nucleus of the comet"]}}],
-[
+{"i":11653,"m":17},
+{"i":69972,"m":18,"set":{"q":"What term is given to the icy core of the comet that releases dust to form the dust tail?","a.ax":["comet nucleus","nucleus of the comet"]}},
 {"i":11654,"m":19},
 {"i":11655,"m":20,"set":{"s":"bio","a.ax":["porphyrin","porphyrins"]}},
 {"i":11656,"m":21,"set":{"s":"bio","c.Z":"To determine the subcellular localization of the tagged proteins","a.t":"To determine the subcellular localization of the tagged proteins"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -546,19 +489,13 @@
 {"i":11658,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":13,"q":"By name or number, list all the combinations of colors that the two quarks in a pion could have: 1) Red, anti-green; 2) Green, blue; 3) Anti-green, anti-red.","a":true,"a.t":"NONE","pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":11659,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11660,"m":24},
-{"i":11661,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69973,"m":26,"set":{"q":"Order the following three elements in increasing third ionization energy: 1) Indium; 2) Calcium; 3) Chlorine."}}],
-[
-{"i":11662,"m":27,"set":{"q":"Express the complex number (1 + i)^(−6) in standard form.","a.ax":["0+i/8","(1/8)i"],"pg":7}}],
-[
-{"i":69975,"m":28}],
-[
+{"i":11661,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69973,"m":26,"set":{"q":"Order the following three elements in increasing third ionization energy: 1) Indium; 2) Calcium; 3) Chlorine."}},
+{"i":11662,"m":27,"set":{"q":"Express the complex number (1 + i)^(−6) in standard form.","a.ax":["0+i/8","(1/8)i"],"pg":7}},
+{"i":69975,"m":28},
 {"i":11664,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":11665,"m":30}],
-[
-{"i":69976,"m":31,"set":{"s":"phys","q":"Scientists at Fermi National Accelerator Laboratory constantly detect muons formed from cosmic rays as they collide with Earth’s atmosphere. However, the half-life calculated in laboratories is too short for these muons to reach Earth’s surface. What effect predicted by special relativity must be accounted for to predict these muons that survive longer than they should?"}}],
-[
+{"i":11665,"m":30},
+{"i":69976,"m":31,"set":{"s":"phys","q":"Scientists at Fermi National Accelerator Laboratory constantly detect muons formed from cosmic rays as they collide with Earth’s atmosphere. However, the half-life calculated in laboratories is too short for these muons to reach Earth’s surface. What effect predicted by special relativity must be accounted for to predict these muons that survive longer than they should?"}},
 {"i":11666,"m":32,"set":{"s":"phys"}},
 {"i":11667,"m":33},
 {"i":11668,"m":34},
@@ -572,8 +509,7 @@
 {"i":11676,"m":41,"set":{"a.ax":["sunlight zone"]}},
 {"i":11677,"m":42,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11678,"m":43,"set":{"s":"phys"}},
-{"i":11679,"m":44,"set":{"c.X":"x^2 - 8x + 3","c.Y":"x^3 - x^2 + x","c.Z":"e^x - x","a.t":"x^3 - x^2 + x"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
+{"i":11679,"m":44,"set":{"c.X":"x^2 - 8x + 3","c.Y":"x^3 - x^2 + x","c.Z":"e^x - x","a.t":"x^3 - x^2 + x"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69977,"m":45,"set":{"q":"A tank of water with density 1000 kg/m^3 is filled to a height of 15 meters. A hole is drilled in the side so that a jet of water streams out a horizontal distance d. In meters, what is the maximum possible value of d?"}}],
 [
 {"i":11681,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -600,10 +536,8 @@
 {"i":11703,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":12,"q":"An acidic solution of which the following oxidation states of vanadium would absorb the highest energy visible light?","c":true,"c.W":"+2","c.X":"+3","c.Y":"+4","c.Z":"+5","a":true,"a.t":"+5","a.l":"Z","pg":6},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":11704,"m":20,"set":{"a.ax":["12-6 potential"]}},
 {"i":11705,"m":21},
-{"i":11706,"m":22,"set":{"a.t":"3,1,2","a.ac":["RADIOLARIANS, CILIATES, PARABASALIDS"]}}],
-[
-{"i":69978,"m":23,"set":{"q":"If the operation * (star) is defined such that (a * b) = ab + a + b + 1, then find (2 * 3) * 4."}}],
-[
+{"i":11706,"m":22,"set":{"a.t":"3,1,2","a.ac":["RADIOLARIANS, CILIATES, PARABASALIDS"]}},
+{"i":69978,"m":23,"set":{"q":"If the operation * (star) is defined such that (a * b) = ab + a + b + 1, then find (2 * 3) * 4."}},
 {"i":11708,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":14,"q":"A group of scientists are studying the amount of water in a pond. They find that over the first 10 months, the amount of water increased by k % every month, while over the next 5 months, the amount of water decreased by k % every month. At the end of these 15 months, the amount of water in the pond was the same as when it started. Given k > 0, determine the value of k.","a":true,"a.t":"50√5 − 50","pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":11709,"m":24,"set":{"a.ax":["gyroscopic precession"]}},
 {"i":11710,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -612,10 +546,8 @@
 {"i":11713,"m":28,"set":{"s":"chem","a.ax":["hammond-leffler postulate"]}},
 {"i":11714,"m":29,"set":{"s":"bio"}},
 {"i":11715,"m":30,"set":{"a.t":"2,3,1"}},
-{"i":11716,"m":31}],
-[
-{"i":69979,"m":32,"set":{"q":"Which of the following are adaptations for preventing the spread of plant viruses?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":11716,"m":31},
+{"i":69979,"m":32,"set":{"q":"Which of the following are adaptations for preventing the spread of plant viruses?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11717,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11718,"m":34},
 {"i":11719,"m":35,"set":{"q":"What is the slope of the line tangent to the implicit curve e^x = 1 + tan(y) at x = 0?"}},
@@ -635,31 +567,22 @@
 {"i":11732,"m":2},
 {"i":11733,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11734,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":3,"q":"Scientists at Argonne National Laboratory are using electron paramagnetic resonance spectroscopy to detect metal centers in biological and organic complexes. Which of the following neutral metal centers would be silent in EPR spectroscopy?","c":true,"c.W":"Titanium","c.X":"Palladium","c.Y":"Nickel","c.Z":"Technetium","a":true,"a.t":"Palladium","a.l":"X","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":11735,"m":4,"set":{"s":"bio","a.t":"24 hours of darkness, followed by 24 hours of light, followed by 24 hours of darkness"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69980,"m":55}],
-[
-{"i":69981,"m":6,"set":{"q":"A uniformly charged ring with radius 3 meters and total charge of 12 coulombs is spinning with an angular velocity of 6 radians per second. What is the magnitude of the magnetic field at the very center in teslas and in scientific notation with two significant figures?","a.t":"2.4 × 10^-6"}}],
-[
+{"i":11735,"m":4,"set":{"s":"bio","a.t":"24 hours of darkness, followed by 24 hours of light, followed by 24 hours of darkness"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69980,"m":5},
+{"i":69981,"m":6,"set":{"q":"A uniformly charged ring with radius 3 meters and total charge of 12 coulombs is spinning with an angular velocity of 6 radians per second. What is the magnitude of the magnetic field at the very center in teslas and in scientific notation with two significant figures?","a.t":"2.4 × 10^-6"}},
 {"i":11737,"m":7},
 {"i":11738,"m":8},
 {"i":11739,"m":9,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":11740,"m":10}],
-[
-{"i":69982,"m":11,"set":{"q":"By name or number, place the following three minerals in order of decreasing silica content: 1) Pyroxene; 2) Orthoclase; 3) Biotite mica.","a.ac":["ORTHOCLASE, BIOTITE MICA, PYROXENE"]}}],
-[
+{"i":11740,"m":10},
+{"i":69982,"m":11,"set":{"q":"By name or number, place the following three minerals in order of decreasing silica content: 1) Pyroxene; 2) Orthoclase; 3) Biotite mica.","a.ac":["ORTHOCLASE, BIOTITE MICA, PYROXENE"]}},
 {"i":11741,"m":12,"set":{"a.t":"1,2,3"}},
 {"i":11742,"m":13,"set":{"q":"Which of the following functional groups, when analyzed using electrospray ionization mass spectrometry, most commonly produce a peak at M-18?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":11743,"m":14,"set":{"a.t":"A signal at 1700 inverse cm is replaced by two signals at 3300 inverse cm"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69983,"m":15,"set":{"s":"bio","q":"Scientists at Lawrence Berkeley National Labs have been studying the effects of climate change on soil bacteria productivity. Some soil bacteria can become pathogenic when entering plants via their shoots, however most of these bacteria possess PAMPs that are quickly detected by what universal innate immune receptors?"}}],
-[
+{"i":11743,"m":14,"set":{"a.t":"A signal at 1700 inverse cm is replaced by two signals at 3300 inverse cm"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69983,"m":15,"set":{"s":"bio","q":"Scientists at Lawrence Berkeley National Labs have been studying the effects of climate change on soil bacteria productivity. Some soil bacteria can become pathogenic when entering plants via their shoots, however most of these bacteria possess PAMPs that are quickly detected by what universal innate immune receptors?"}},
 {"i":11744,"m":16,"set":{"s":"bio"}},
 {"i":11745,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":11746,"m":18}],
-[
-{"i":69984,"m":19,"set":{"q":"Daniel and Sean are taking a geology exam, and the scores follow a normal distribution. Given that Daniel received a score of 88 with a z-score of 2, while Sean earned a score of 61 with a z-score of –1, what are the mean and standard deviation of scores, respectively?","a.t":"MEAN = 70, STANDARD DEVIATION = 9","a.ax":["mean 70, sd 9"]}}],
-[
+{"i":11746,"m":18},
+{"i":69984,"m":19,"set":{"q":"Daniel and Sean are taking a geology exam, and the scores follow a normal distribution. Given that Daniel received a score of 88 with a z-score of 2, while Sean earned a score of 61 with a z-score of –1, what are the mean and standard deviation of scores, respectively?","a.t":"MEAN = 70, STANDARD DEVIATION = 9","a.ax":["mean 70, sd 9"]}},
 {"i":11747,"m":20,"set":{"q":"Determine the number of ordered pairs of integers (x, y) such that x^2 – xy – y = 2."}},
 {"i":11748,"m":21},
 {"i":11749,"m":22},
@@ -667,29 +590,23 @@
 {"i":11751,"m":24},
 {"i":11752,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11753,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":11754,"m":27,"set":{"s":"phys"}}],
-[
-{"i":69986,"m":28,"set":{"s":"chem","q":"Researchers at the Linac Coherent Light Source at SLAC National Accelerator Facility have been using photon scattering anisotropy to model the kinetics of the UV induced disrotatory opening of 1,3 cyclohexadiene. The reaction motif that they are studying is commonly found in the synthesis of which human hormone?"}}],
-[
+{"i":11754,"m":27,"set":{"s":"phys"}},
+{"i":69986,"m":28,"set":{"s":"chem","q":"Researchers at the Linac Coherent Light Source at SLAC National Accelerator Facility have been using photon scattering anisotropy to model the kinetics of the UV induced disrotatory opening of 1,3 cyclohexadiene. The reaction motif that they are studying is commonly found in the synthesis of which human hormone?"}},
 {"i":11755,"m":29},
 {"i":11756,"m":30,"set":{"q":"By name or number, rank the following four particles in order of increasing mass: 1) Electron; 2) Electron-neutrino; 3) Higgs boson; 4) W-boson.","a.t":"2,1,4,3"}}],
 [
 {"i":69987,"m":31,"set":{"q":"Given that sin(x) − cos(x) = 1/3, compute the value of sin(2x)."}}],
 [
-{"i":11758,"m":32}],
-[
-{"i":69988,"m":33,"set":{"q":"Because not enough progesterone may be secreted to maintain a pregnancy, what other hormone is secreted by the cells surrounding the embryo that trigger progesterone secretion by the corpus luteum?"}}],
-[
+{"i":11758,"m":32},
+{"i":69988,"m":33,"set":{"q":"Because not enough progesterone may be secreted to maintain a pregnancy, what other hormone is secreted by the cells surrounding the embryo that trigger progesterone secretion by the corpus luteum?"}},
 {"i":11759,"m":34},
 {"i":11760,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11761,"m":36,"set":{"a.t":"2,1,3"}},
 {"i":11762,"m":37},
 {"i":11763,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":20,"q":"What is the ratio of the second half life to the first half life for a unimolecular reaction with an overall order of -1?","a":true,"a.t":"1/4","pg":10},"order":["s","f","qt","n","q","a","pg"]},
 {"i":11764,"m":38,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":11765,"m":39,"set":{"s":"chem"}}],
-[
-{"i":69989,"m":40,"set":{"c.Z":"-6"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":11765,"m":39,"set":{"s":"chem"}},
+{"i":69989,"m":40,"set":{"c.Z":"-6"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11766,"m":41,"set":{"a.ax":["charge-parity symmetry"]}},
 {"i":11767,"m":42,"set":{"a.t":"Its kernel consists of only the zero vector"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11768,"m":43},
@@ -704,10 +621,8 @@
 {"i":11776,"m":3,"set":{"a.t":"2^(1/6)"}},
 {"i":11777,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11778,"m":5},
-{"i":11779,"m":6,"set":{"s":"chem","a.t":"One titanium atom in the 2+ oxidation state, two titanium atoms in the 4+ oxidation state"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69990,"m":7,"set":{"s":"phys","q":"Researchers at Sandia National Lab discovered a mechanism to make iron in clays reactive under anaerobic conditions by scattering X-rays to determine the electron density of the clays. The scattering of X-rays inside a crystal by valence electrons can be modeled as what type of elastic scattering?"}}],
-[
+{"i":11779,"m":6,"set":{"s":"chem","a.t":"One titanium atom in the 2+ oxidation state, two titanium atoms in the 4+ oxidation state"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69990,"m":7,"set":{"s":"phys","q":"Researchers at Sandia National Lab discovered a mechanism to make iron in clays reactive under anaerobic conditions by scattering X-rays to determine the electron density of the clays. The scattering of X-rays inside a crystal by valence electrons can be modeled as what type of elastic scattering?"}},
 {"i":11780,"m":8},
 {"i":11781,"m":9},
 {"i":11782,"m":10,"set":{"q":"Solve the equation log_2(log_4 x) = log_4(log_2 x) for x."}},
@@ -725,40 +640,28 @@
 [
 {"i":69992,"m":22,"set":{"q":"Determine the smallest positive integer value of n such that n^2 + 1 is divisible by n + 2."}}],
 [
-{"i":11795,"m":23}],
-[
-{"i":69993,"m":24,"set":{"c.Z":"Sodium bisulfite","a.t":"Sodium bisulfite"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":11795,"m":23},
+{"i":69993,"m":24,"set":{"c.Z":"Sodium bisulfite","a.t":"Sodium bisulfite"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11796,"m":25,"set":{"q":"Although the complex ion CuF6^(4-) has an octahedral geometry according to crystal field theory, it is actually slightly elongated along the z axis due to Jahn-Teller distortions. Order the following three d orbitals in increasing energy in the actual structure of CuF6^(4-): 1) d_(z^2); 2) d_xy; 3) d_xz.","a.t":"3,2,1"}},
 {"i":11797,"m":26,"set":{"q":"A classical and quantum harmonic oscillator each oscillate between x = −L and x = L. Which of the following describes the probability distributions of the classical and quantum harmonic oscillators, respectively, at x = 0 in the first harmonic?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":11798,"m":27,"set":{"a.t":"kπ^2/12"}}],
-[
-{"i":69995,"m":28,"set":{"c.W":"10^-2 M, 10^-2 M","c.X":"10^-12 M, 10^-12 M","c.Y":"10^-5 M, 10^-11 M","c.Z":"10^-11 M, 10^-5 M","a.t":"10^-5 M, 10^-11 M"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":11798,"m":27,"set":{"a.t":"kπ^2/12"}},
+{"i":69995,"m":28,"set":{"c.W":"10^-2 M, 10^-2 M","c.X":"10^-12 M, 10^-12 M","c.Y":"10^-5 M, 10^-11 M","c.Z":"10^-11 M, 10^-5 M","a.t":"10^-5 M, 10^-11 M"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11799,"m":29},
-{"i":11801,"m":31,"set":{"s":"phys"}}],
-[
-{"i":69996,"m":32,"set":{"c.Z":"Widmanstätten patterns","a.t":"Widmanstätten patterns"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":11801,"m":31,"set":{"s":"phys"}},
+{"i":69996,"m":32,"set":{"c.Z":"Widmanstätten patterns","a.t":"Widmanstätten patterns"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11802,"m":33},
 {"i":11803,"m":34,"set":{"a.t":"3/4"}},
 {"i":11804,"m":35,"set":{"q":"Evaluate the line integral of x^2 ds along the line segment from (–1, 0) to (1, 2).","a.t":"2√2/3"}},
-{"i":11805,"m":36}],
-[
-{"i":69998,"m":37,"set":{"c.X":"Pi orbital of cyanide and sigma star orbital of formaldehyde","a.t":"Nonbonding orbital of cyanide and pi star orbital of formaldehyde"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":11805,"m":36},
+{"i":69998,"m":37,"set":{"c.X":"Pi orbital of cyanide and sigma star orbital of formaldehyde","a.t":"Nonbonding orbital of cyanide and pi star orbital of formaldehyde"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11806,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11807,"m":39},
-{"i":11808,"m":40}],
-[
-{"i":69999,"m":41,"set":{"c.Z":"It recruits the action of p53"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":11808,"m":40},
+{"i":69999,"m":41,"set":{"c.Z":"It recruits the action of p53"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11809,"m":42,"set":{"s":"bio","a.ax":["dinoflagellates","dinoflagellate","Dinophyta"]}},
 {"i":11810,"m":43,"set":{"s":"phys"}},
-{"i":11811,"m":44,"set":{"a.t":"Clouds of sulfuric acid obscure the surface of Venus from optical imaging","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":71515,"m":45,"set":{"q":"By name or number, identify all of the following three statements that are consequences of Walker circulation cells during the months of June to August: 1) Eastern North Atlantic basin exhibits cooler surface temperatures; 2) Eastern North Pacific basin exhibits cooler surface temperatures; 3) Eastern Indian Ocean basin exhibits cooler surface temperatures."}}],
-[
+{"i":11811,"m":44,"set":{"a.t":"Clouds of sulfuric acid obscure the surface of Venus from optical imaging","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":71515,"m":45,"set":{"q":"By name or number, identify all of the following three statements that are consequences of Walker circulation cells during the months of June to August: 1) Eastern North Atlantic basin exhibits cooler surface temperatures; 2) Eastern North Pacific basin exhibits cooler surface temperatures; 3) Eastern Indian Ocean basin exhibits cooler surface temperatures."}},
 {"i":11812,"m":46,"set":{"q":"Determine the sum of the squares of the roots of the polynomial x^2020 − 20x^2019 + 5."}},
 {"i":11813,"m":47},
 {"i":11814,"m":48},

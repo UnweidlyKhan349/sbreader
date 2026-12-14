@@ -391,16 +391,14 @@
 [
 {"i":71047,"m":30,"set":{"q":"What type of interference, commonly used by noisecancelling headphones, occurs when the resultant wave has a lesser amplitude than either of the interacting waves?"}}],
 [
-{"i":71048,"m":9,"set":{"a.ax":["(+-4, 0)"]}}],
+{"i":71048,"m":9,"set":{"a.ax":["(+-4, 0)"]}},
+{"i":71049,"m":40,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":71049,"m":362,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":71284,"m":32,"set":{"s":"ess","pg":4},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":71284,"m":32,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":71053,"m":17,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":71054,"m":37,"set":{"q":"Which of the following terms describes the wrinkleridge system commonly found on lunar maria?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":71055,"m":225,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":71053,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":71054,"m":37,"set":{"q":"Which of the following terms describes the wrinkleridge system commonly found on lunar maria?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":71055,"m":41,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":71056,"m":19},
 {"i":71057,"m":27},

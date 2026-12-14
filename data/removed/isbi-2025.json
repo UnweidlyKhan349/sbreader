@@ -101,8 +101,8 @@
 {"rl": "2025 ISBI SE2", "r": 5, "u": "https://lebot.djiang.xyz/packets/ISBI-2025/2025%20ISBI%20SE2.pdf","q":[
 {"i":11002,"s":"energy","f":"SA","qt":"tossup","n":16,"q":"Identify all of the following three machine learning models that use adversarial training I. GANs II. Actor-Critic models III. VAEs","a":{"t":"I and II"},"pg":8,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
-{"rl": "2025 ISBI SE3", "r": 6, "u": "https://docs.google.com/document/d/1CBVFy-8lcox5L0UntsK4C9tUJBplD5l26R64HBqzJW4/edit","q":[
-{"i":44250,"s":"chem","f":"MC","qt":"bonus","n":20,"q":"Acetic acid has a pKa of 4.76. If a buffer solution contains 0.2 M acetic acid and 0.3 M sodium acetate, what is the pH of the solution?","a":{"t":"5.06","l":"Y"},"c":{"W":"4.23","X":"4.78","Y":"5.06","Z":"5.49"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
-{"i":44253,"s":"ess","f":"SA","qt":"tossup","n":23,"q":"Zircon crystals are particularly useful in geologic dating due to their extremely old age. What are the two primary isotopes used in radiometrically dating zircon crystals?","a":{"t":"URANIUM-235 and LEAD-206","ac":["in any order"]},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"rl": "2025 ISBI SE3", "r": 6, "u": "https://lebot.djiang.xyz/packets/ISBI-2025/2025%20ISBI%20SE3.pdf","q":[
+{"i":44250,"s":"chem","f":"MC","qt":"bonus","n":20,"q":"Acetic acid has a pKa of 4.76. If a buffer solution contains 0.2 M acetic acid and 0.3 M sodium acetate, what is the pH of the solution?","a":{"t":"5.06","l":"Y"},"c":{"W":"4.23","X":"4.78","Y":"5.06","Z":"5.49"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":11},
+{"i":44253,"s":"ess","f":"SA","qt":"tossup","n":23,"q":"Zircon crystals are particularly useful in geologic dating due to their extremely old age. What are the two primary isotopes used in radiometrically dating zircon crystals?","a":{"t":"URANIUM-235 and LEAD-206","ac":["in any order"]},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":12}
 ]}
 ]

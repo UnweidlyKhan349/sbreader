@@ -431,11 +431,11 @@
 {"i":69650,"m":19,"set":{"q":"An object traveling under a constant acceleration of 8m/s^2 with an initial velocity of 8m/s. The object travels 60 meters after a certain amount of time. How long, in seconds, is the object in motion?"}},
 {"i":69652,"m":26,"set":{"a.t":"ANTHRACITE","a.ax":["anthracite coal"]}}],
 [
-{"i":69662,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":1,"q":"What is the inbreeding coefficient of Individual IV-1 in the pedigree below?","a":true,"a.t":"1/32","a.ac":["3.125%",".03125","(1/2)^5","2^-5"],"im":[{"f":"wsbt/69662.webp","w":646,"h":610}]},"order":["s","f","qt","n","q","a","im"]},
+{"i":69662,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":1,"q":"What is the inbreeding coefficient of Individual IV-1 in the pedigree below?","a":true,"a.t":"1/32","a.ac":["3.125%",".03125","(1/2)^5","2^-5"],"pg":2,"im":[{"f":"wsbt/69662.webp","w":646,"h":610}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":69663,"m":3,"set":{"a.ax":["semidiurnal tide","semidiurnal tides"]},"sub":{"a":["t","ax","rj"]}},
-{"i":69667,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":69667,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":69671,"m":15,"set":{"a.t":"Horsts bounded by two normal faults"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69671,"m":15,"set":{"a.t":"Horsts bounded by two normal faults","pg":3},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69675,"m":25,"set":{"q":"Alice is studying protein-induced membrane curvature. She finds that a variety of membrane proteins which cause membrane curvature contain a shared sequence of amino acids. What is the name of this protein structure, characterized by a conserved sequence of positively charged amino acid residues?"}}],
 [
 {"i":69683,"m":22,"set":{"s":"bio"}},
@@ -444,21 +444,20 @@
 [
 {"i":69690,"m":38,"set":{"a.t":"32","a.ax":["32x"]}}],
 [
-{"i":69695,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":20,"q":"Answer the following two questions about the picture: 1) What is the name for this volcanic formation commonly found in Hawaii? 2) Which of the three classifications of magma most likely produces these formations?","a":true,"a.t":"1) PELE’S HAIR; 2) BASALTIC","a.ac":["1) Peles hair; 2) basalt"],"im":[{"f":"wsbt/69695.webp","w":968,"h":547}]},"order":["s","f","qt","n","q","a","im"]},
+{"i":69695,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":20,"q":"Answer the following two questions about the picture: 1) What is the name for this volcanic formation commonly found in Hawaii? 2) Which of the three classifications of magma most likely produces these formations?","a":true,"a.t":"1) PELE’S HAIR; 2) BASALTIC","a.ac":["1) Peles hair; 2) basalt"],"pg":11,"im":[{"f":"wsbt/69695.webp","w":968,"h":547}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":69696,"m":40,"set":{"q":"If x ≡1 (mod 25) and x ≡ 3 (mod 4), what is the remainder when x is divided by 100?"}}],
 [
 {"i":69697,"m":278,"set":{"q":"Let f(x) = x − ⌊x⌋, i.e. the fractional part of x. For example, f(5.2) = 0.2. If y = 1 + √2, determine the value of y · f(y)."}}],
 [
 {"i":69700,"m":19},
-{"i":69703,"m":37,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":69703,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69705,"m":41,"set":{"q":"Find the exact solution to the equation x^x = 10 in terms of the Lambert W function.","a.t":"e^(W(ln(10)))","a.ax":["e^W(ln 10)"]}}],
 [
 {"i":69707,"m":16,"set":{"q":"Define a sequence with the following recurrence relation: x_(n+1) = (x_1)^(x_n) for n ≥ 1. For example, x_2 = x_1^(x_1) and x_3 = x_1^(x_1^(x_1)). If x_1 = √2, then evaluate lim_(n→∞) x_n"}},
 {"i":69709,"m":24,"set":{"a.ax":["atrioventricular bundle"]}},
 {"i":69711,"m":33}],
 [
-{"i":69713,"m":143,"set":{"q":"If line segment AB is 10 units long, define the locus of points L as all points P such that ∠APB ≥ 90°. Find the area of L.","a.t":"25π"}}],
-[
+{"i":69713,"m":5,"set":{"q":"If line segment AB is 10 units long, define the locus of points L as all points P such that ∠APB ≥ 90°. Find the area of L.","a.t":"25π"}},
 {"i":69714,"m":16,"set":{"q":"If e_1, e_2, e_3, and e_4 are the identity elements for addition, subtraction, multiplication, and division, then evaluate e_1 e_2 e_3 e_4"}},
 {"i":69715,"m":40,"set":{"f":"SA"}}],
 [

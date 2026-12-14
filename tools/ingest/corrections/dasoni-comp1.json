@@ -1,8 +1,7 @@
 [
 [
 {"i":5833,"m":0,"set":{"a.t":"Taxis is directed movement in response to a stimulus while kinesis is undirected"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":5834,"m":1}],
-[
+{"i":5834,"m":1},
 {"i":69392,"m":2}],
 [
 {"i":69393,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":2,"q":"Consider the following three step reaction: A produces C exothermically through transition state B C produces E endothermically through transition state D E produces G exothermically through transition state F Identify all of the transition states whose structures most closely resemble E.","a":true,"a.t":"D AND F"},"order":["s","f","qt","n","q","a"]}],
@@ -35,17 +34,13 @@
 {"i":5862,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5863,"m":30},
 {"i":5864,"m":31},
-{"i":5865,"m":32,"set":{"c.X":"To focus diverging x - rays","c.Z":"To make a cap for the cavity of a laser","a.t":"To focus diverging x - rays"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69394,"m":33,"set":{"q":"Name all of the following that are true of birefringence: 1) Deformation affects birefringence in plastics 2) Cubic crystals are often birefringent 3) Birefringent materials can be used to create waveplates"}}],
-[
+{"i":5865,"m":32,"set":{"c.X":"To focus diverging x - rays","c.Z":"To make a cap for the cavity of a laser","a.t":"To focus diverging x - rays"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69394,"m":33,"set":{"q":"Name all of the following that are true of birefringence: 1) Deformation affects birefringence in plastics 2) Cubic crystals are often birefringent 3) Birefringent materials can be used to create waveplates","a.t":"1 AND 3"}},
 {"i":5867,"m":34,"set":{"s":"bio"}},
 {"i":5868,"m":35,"set":{"s":"phys"}},
 {"i":5869,"m":36,"set":{"c.Z":"Voltage-gated sodium channels are primarily found at nodes of Ranvier"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":5870,"m":37}],
-[
-{"i":69396,"m":38}],
-[
+{"i":5870,"m":37},
+{"i":69396,"m":38},
 {"i":5873,"m":40},
 {"i":5874,"m":41},
 {"i":5875,"m":42},
@@ -54,10 +49,8 @@
 {"i":5878,"m":45,"set":{"q":"A hydrogen maser uses what spectral line as a frequency standard?","a.ax":["21 centimeter line","21-cm line","hydrogen line"]}}],
 [
 {"i":5879,"m":0},
-{"i":5880,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69397,"m":2,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":5880,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69397,"m":2,"set":{"q":"How many unpaired electrons would be found in the high-spin and low-spin complexes of an octahedral Co^(2+) ion, respectively?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5882,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5883,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5884,"m":5},
@@ -80,9 +73,9 @@
 {"i":5901,"m":22,"set":{"s":"math","q":"Davidson HS A Team members are studying types of graphs. They learn about null graphs – graphs with no edges – and complete graphs – graphs where every pair of vertices are connected by 1 edge. How many edges are in a complete - 9 graph?"}},
 {"i":52647,"m":23,"set":{"s":"ess","f":"SA","a.ac":["VEGA, OUR SUN, ALDEBARAN"]}}],
 [
-{"i":69398,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":13,"q":"In Drosophila, which of the following genotypes would be male?","c":true,"c.W":"X0","c.X":"XX","c.Y":"XXX","c.Z":"XXY","a":true,"a.t":"X0","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
-{"i":69399,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"Hymenoptera display a haplodiploidy sex determination system. Arrange the following three relationships in order of increasing coefficient of relatedness in Hymenoptera: 1) Males and the queen 2) Sister workers 3) Queen and her sons","a":true,"a.t":"3, 2, 1"},"order":["s","f","qt","n","q","a"]}],
+{"i":69398,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":13,"q":"In Drosophila, which of the following genotypes would be male?","c":true,"c.W":"X0","c.X":"XX","c.Y":"XXX","c.Z":"XXY","a":true,"a.t":"X0","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
 [
+{"i":69399,"m":25,"set":{"q":"Hymenoptera display a haplodiploidy sex determination system. Arrange the following three relationships in order of increasing coefficient of relatedness in Hymenoptera: 1) Males and the queen 2) Sister workers 3) Queen and her sons"}},
 {"i":5904,"m":26,"set":{"q":"Identify all of the following three reactions that would be anti-Markovnikov: 1) Reaction of an alkene with hydrogen bromide in the presence of a peroxide 2) Acid-catalyzed hydration 3) Hydroboration-oxidation"}},
 {"i":5905,"m":27},
 {"i":5906,"m":28},
@@ -118,10 +111,8 @@
 {"i":5927,"m":3},
 {"i":5928,"m":4,"set":{"a.ac":["TYPE 1B, TYPE 1C"],"a.ax":["1b and 1c"]}},
 {"i":5929,"m":5},
-{"i":5930,"m":6}],
-[
-{"i":69400,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":4,"q":"Ethan has seen Eratosthenes’ sieve, but misunderstands the point. He writes out every number from 1 to 50, and, starting from 2, crosses off every multiple of that number other than itself, and then goes on to the next number - 3, 4, 5, 6, and so on up to 50. He calls every number that has been crossed out exactly 6 times hextuple composite, because he is super sure they’re composite. How many hextuple composite numbers are there?","a":true,"a.t":"4"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":5930,"m":6},
+{"i":69400,"m":7},
 {"i":5932,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5933,"m":9},
 {"i":5934,"m":10,"set":{"s":"phys","a.ax":["charge screening"]}},
@@ -139,28 +130,22 @@
 {"i":5946,"m":22,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5947,"m":23,"set":{"s":"chem","a.ax":["fischer indolization"]}},
 {"i":5948,"m":24,"set":{"a.t":"After transferring the gel to a membrane, she forgot to block it"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":5949,"m":25,"set":{"c.W":"G α q activates phospholipase C","c.X":"The combination of increased intracellular calcium concentration and diacylglycerol activates protein kinase B","a.t":"The combination of increased intracellular calcium concentration and diacylglycerol activates protein kinase B"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69402,"m":26,"set":{"a.ax":["lanthanoid contraction"]}}],
-[
+{"i":5949,"m":25,"set":{"c.W":"G α q activates phospholipase C","c.X":"The combination of increased intracellular calcium concentration and diacylglycerol activates protein kinase B","a.t":"The combination of increased intracellular calcium concentration and diacylglycerol activates protein kinase B"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69402,"m":26,"set":{"a.ax":["lanthanoid contraction"]}},
 {"i":5951,"m":27,"set":{"a.ax":["heat","thermally"]}},
 {"i":5952,"m":28,"set":{"q":"Jonathan confirms the discovery of the first Thorne - Żytkow object, a type of neutron star formed by the merger of the core of a giant star and a neutron star that takes place inside the giant start itself. In order for the merger to not become a black hole, the combined mass of the original neutron star and the giant star’s core must not exceed what limit?","a.ax":["TOV mass limit"]}},
 {"i":5953,"m":29,"set":{"a.t":"Positive-phase ENSO weakens MJO, causing weaker South Asian monsoons"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5954,"m":30},
 {"i":5955,"m":31},
-{"i":5956,"m":32,"set":{"q":"Many physical constants are exactly the required values they need to be for life to develop in this universe. What principle states that this is not a mystery because if fundamental constants were not the value they are, we would not be here to observe th em?"}}],
-[
-{"i":69404,"m":33,"set":{"a.t":"2.6"}}],
-[
+{"i":5956,"m":32,"set":{"q":"Many physical constants are exactly the required values they need to be for life to develop in this universe. What principle states that this is not a mystery because if fundamental constants were not the value they are, we would not be here to observe th em?"}},
+{"i":69404,"m":33},
 {"i":5958,"m":34,"set":{"s":"ess","a.ax":["herbig haro","HH object","herbig-haro"]}},
 {"i":5959,"m":35,"set":{"s":"ess"}},
 {"i":5960,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5961,"m":37,"set":{"a.ac":["END DIASTOLIC VOLUME, STROKE VOLUME"]}},
 {"i":5962,"m":38},
-{"i":5963,"m":39,"set":{"q":"The Bartoli indole synthesis involves the reaction between a nitroarene and 3 equivalents of vinyl Grignard reagents. The first vinyl Grignard converts the nitro-group to a nitroso-group. The second facilitates a certain pericyclic reaction reminiscent of the Cope rearrangement. Including the number of components, the Cope rearrangement is an example of what general class of pericyclic?","a.t":"[3,3] - SIGMATROPIC REARRANGEMENT","a.ax":["[3,3] sigmatropic"]}}],
-[
-{"i":69406,"m":40,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":5963,"m":39,"set":{"q":"The Bartoli indole synthesis involves the reaction between a nitroarene and 3 equivalents of vinyl Grignard reagents. The first vinyl Grignard converts the nitro-group to a nitroso-group. The second facilitates a certain pericyclic reaction reminiscent of the Cope rearrangement. Including the number of components, the Cope rearrangement is an example of what general class of pericyclic?","a.t":"[3,3] - SIGMATROPIC REARRANGEMENT","a.ax":["[3,3] sigmatropic"]}},
+{"i":69406,"m":40,"set":{"q":"Jonathan is on vacation and spots an interesting-looking mineral. He texts a picture of it to Winston, who identifies it as stibnite. What does the presence of this mineral indicate about the geologic history of Jonathan’s location?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5965,"m":41,"set":{"a.t":"Weakening of the polar jet stream is closely associated with anomalously cold polar stratospheric temperatures"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5966,"m":42},
 {"i":5967,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -194,10 +179,8 @@
 {"i":5994,"m":24},
 {"i":5995,"m":25,"set":{"q":"A population of 1000 phoenixes has two alleles for feather color, red and blue. The two alleles are codominant, and phoenixes with one of each allele are purple. The phoenixes are being hunted by dragons and need to hide in fire, giving red phoenixes an advantage. If red phoenixes have a relative fitness of 1, purple phoenixes 0.6, and blue phoenixes 0.25, and if there are originally 300 red phoenixes, 500 purple phoenixes, and 200 blue phoenixes in the population, then as a fraction in simplest terms, what will the frequency of blue phoenixes be in the next generation if we assume that the population follows the Hardy-Weinberg model?"}},
 {"i":5996,"m":26,"set":{"a.ax":["jablonski energy diagram"]}},
-{"i":5997,"m":27,"set":{"a.ac":["HUND’S RULE OF MAXIMUM MULTIPLICITY","hund's rule of maximum multiplicity"]}}],
-[
-{"i":69408,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":5997,"m":27,"set":{"a.ac":["HUND’S RULE OF MAXIMUM MULTIPLICITY","hund's rule of maximum multiplicity"]}},
+{"i":69408,"m":28,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5999,"m":29,"set":{"a.t":"2,3,1","a.ac":["ENTISOLS, INCEPTISOLS, ALFISOLS"]}},
 {"i":6000,"m":30},
 {"i":6001,"m":31},
@@ -221,30 +204,22 @@
 {"i":6018,"m":2},
 {"i":6019,"m":3,"set":{"a.t":"2-METHYLCYCLOBUTANONE","a.ax":["2-methyl cyclobutanone"]}},
 {"i":6020,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":6021,"m":5,"set":{"f":"MC","q":"Pyramid Lake is an endorheic lake located east of Reno, Nevada. Near the lake, there are many calcium carbonate deposits near areas that would have been underwater thousands of years ago during the existence of the larger Lake Lahontan. Knowing that there is no geothermal heating in the Pyramid Lake area, what is the identity of those calcium carbonate deposits?","c":true,"c.W":"Travertine","c.X":"Oolite","c.Y":"Chalk","c.Z":"Tufa","a.t":"Tufa","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]}],
-[
-{"i":69454,"m":6,"set":{"a.t":"5√2","a.ax":["sqrt(50)"]}}],
-[
+{"i":6021,"m":5,"set":{"f":"MC","q":"Pyramid Lake is an endorheic lake located east of Reno, Nevada. Near the lake, there are many calcium carbonate deposits near areas that would have been underwater thousands of years ago during the existence of the larger Lake Lahontan. Knowing that there is no geothermal heating in the Pyramid Lake area, what is the identity of those calcium carbonate deposits?","c":true,"c.W":"Travertine","c.X":"Oolite","c.Y":"Chalk","c.Z":"Tufa","a.t":"Tufa","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":69454,"m":6,"set":{"a.t":"5√2","a.ax":["sqrt(50)"]}},
 {"i":6023,"m":7,"set":{"q":"How many integers n from 3 to 1000 inclusive are there such that the number of diagonals in an n - gon is a multiple of 10?"}},
 {"i":6024,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6025,"m":9,"set":{"q":"Griffin has stayed up all night and is now imagining things that break the laws of physics. He sees a slightly lubricated cantaloupe flying past him faster than the speed of light and draws its world line on a spacetime diagram from his own reference frame. If the angle between the world line and the time axis is 60 degrees, how fast was the cantaloupe going, in meters per second and to two sig figs?","a.t":"5.2 × 10^8"}},
 {"i":6026,"m":10,"set":{"s":"math","q":"Davidson HS A team members are studying Green’s theorem. What is the line integral of the vector field x^(4)i + y^(3)j over the curve C, where C is defined as the triangle in the xy-plane with vertices (0, 0), (0, 1), and (1, 0)?"}},
-{"i":6027,"m":11,"set":{"s":"chem"}}],
-[
-{"i":69455,"m":12}],
-[
+{"i":6027,"m":11,"set":{"s":"chem"}},
+{"i":69455,"m":12},
 {"i":6029,"m":13,"set":{"a.t":"2,1,3","a.ac":["OBLIGATE AEROBE, MICROAEROPHILE, OBLIGATE ANAEROBE"]}},
-{"i":6030,"m":14}],
-[
-{"i":69457,"m":15}],
-[
+{"i":6030,"m":14},
+{"i":69457,"m":15},
 {"i":6032,"m":16,"set":{"a.t":"Microplastics are hydrophilic and can serve as condensation nuclei"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6033,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6034,"m":18},
-{"i":6035,"m":19}],
-[
-{"i":69458,"m":20,"set":{"a.ax":["stress tensor and strain tensor"]}}],
-[
+{"i":6035,"m":19},
+{"i":69458,"m":20,"set":{"a.ax":["stress tensor and strain tensor"]}},
 {"i":6037,"m":21,"set":{"a.t":"2 and 3"}},
 {"i":6038,"m":22,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6039,"m":23,"set":{"s":"ess"}},
@@ -253,26 +228,20 @@
 {"i":6042,"m":26,"set":{"a.ax":["fe(co)5","pentacarbonyliron"]}},
 {"i":6043,"m":27,"set":{"a.t":"6,18"}},
 {"i":6044,"m":28,"set":{"a.ax":["CaTiO3","calcium titanate"]}},
-{"i":6045,"m":29}],
-[
-{"i":69459,"m":30,"set":{"a.t":"55000"}}],
-[
+{"i":6045,"m":29},
+{"i":69459,"m":30},
 {"i":6047,"m":31,"set":{"a.t":"2^(-1/3)"},"del":["a.ac"]},
 {"i":6048,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6049,"m":33,"set":{"a.ax":["principle of stationary action","hamilton's principle"]}},
 {"i":6050,"m":34,"set":{"s":"phys","a.ax":["cherenkov","cerenkov radiation","cherenkov light"]}},
 {"i":6051,"m":35,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6052,"m":36},
-{"i":6053,"m":37,"set":{"q":"While doing fieldwork, Audrey stumbles across a plant she doesn’t recognize. She notes that it has vascular tissue, its leaves are microphylls, and it has strobili. Based on these observations, what phylum does this plant most likely belong to?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69460,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":6053,"m":37,"set":{"q":"While doing fieldwork, Audrey stumbles across a plant she doesn’t recognize. She notes that it has vascular tissue, its leaves are microphylls, and it has strobili. Based on these observations, what phylum does this plant most likely belong to?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69460,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6055,"m":39,"set":{"a.ax":["cheletropic reaction","cheletropic"]}},
 {"i":6056,"m":40},
-{"i":6057,"m":41,"set":{"a.t":"Brine mining does not use toxic chemicals in the mining process"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69461,"m":42,"set":{"a.t":"4"}}],
-[
+{"i":6057,"m":41,"set":{"a.t":"Brine mining does not use toxic chemicals in the mining process"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69461,"m":42},
 {"i":6059,"m":43},
 {"i":6060,"m":44},
 {"i":6061,"m":45}],
@@ -293,10 +262,8 @@
 {"i":6073,"m":11,"set":{"s":"phys","a.ac":["INCREASING MASS, INCREASING VELOCITY"]}},
 {"i":6074,"m":12},
 {"i":6075,"m":13,"set":{"q":"Griffin is culturing a cell line and notices the cells are growing slowly. On a hunch, he runs an ELISA and finds that the cells are secreting interferon. Based on this information, the cell line is most likely infected by what type of pathogen?"}},
-{"i":6076,"m":14,"set":{"a.t":"ZWITTERION","a.ax":["dipolar ion"]}}],
-[
-{"i":69463,"m":15,"set":{"q":"Consider the following two-step mechanism for the gas-phase reaction of nitric oxide and bromine: Step 1) NO + Br2 yields NOBr2; Step 2) NOBr2 + NO yields 2 NOBr. If the first step is fast and reversible, what would the reaction order in NO and Br2 be, respectively?"}}],
-[
+{"i":6076,"m":14,"set":{"a.t":"ZWITTERION","a.ax":["dipolar ion"]}},
+{"i":69463,"m":15,"set":{"q":"Consider the following two-step mechanism for the gas-phase reaction of nitric oxide and bromine: Step 1) NO + Br2 yields NOBr2; Step 2) NOBr2 + NO yields 2 NOBr. If the first step is fast and reversible, what would the reaction order in NO and Br2 be, respectively?"}},
 {"i":6078,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6079,"m":17,"set":{"a.ax":["class C"]}},
 {"i":6080,"m":18},
@@ -317,10 +284,8 @@
 {"i":6095,"m":33,"set":{"c.Z":"The Biot-Savart law is a physical example of a line integral","a.t":"Induced currents always produce a magnetic field that opposes the original magnetic field"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6096,"m":34,"set":{"s":"chem","q":"Davidson MS A team members are studying acids and bases. If the K_a of benzoic acid is 6.3 × 10^-5, then to the nearest whole number, what is the pH at the half-equivalence point in the titration of benzoic acid with sodium hydroxide?"}},
 {"i":6097,"m":35,"set":{"s":"ess","a.rj":["albite, anorthite"]}},
-{"i":6098,"m":36,"set":{"a.t":"After the second DNA replicative cycle, half the DNA will be lighter"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69464,"m":37}],
-[
+{"i":6098,"m":36,"set":{"a.t":"After the second DNA replicative cycle, half the DNA will be lighter"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69464,"m":37},
 {"i":6100,"m":38,"set":{"a.t":"1,3,2","a.ac":["CHLOROACETIC ACID, FLUOROACETIC ACID, TRICHLOROACETIC ACID"]}},
 {"i":6101,"m":39,"set":{"q":"The water-gas shift reaction, in which carbon monoxide and water vapor are reacted to form carbon dioxide and hydrogen, is commonly used as part of more complex industrial syntheses, such as the Haber process. If the equilibrium constant K_p for this reaction is 2.1 × 10^-4, and the ratio of the partial pressures of carbon dioxide to carbon monoxide is 0.015, what ratio of the partial pressures of hydrogen gas to water vapor would indicate that the water-gas shift reaction is not a rate-limiting step in the Haber process?","a.ax":["1.4 × 10^-2"]},"del":["a.ac"]},
 {"i":6102,"m":40,"set":{"a.ax":["eddington luminosity"]}},
@@ -346,10 +311,8 @@
 {"i":6119,"m":11,"set":{"s":"math"}},
 {"i":6120,"m":12},
 {"i":6121,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":6122,"m":14,"set":{"a.ac":["SQUARE PLANAR, OCTAHEDRAL"]}}],
-[
-{"i":69466,"m":15}],
-[
+{"i":6122,"m":14,"set":{"a.ac":["SQUARE PLANAR, OCTAHEDRAL"]}},
+{"i":69466,"m":15,"set":{"q":"Sulfuric acid can dehydrate to create oleum, or H2S2O7. Oleum is an extremely strong acid due to S2O7^(2-)’s high stability. How many stable resonance structures does S2O7^(2-) have?"}},
 {"i":6124,"m":16},
 {"i":6125,"m":17,"set":{"a.ax":["tail disconnection event","comet tail disconnection"]}},
 {"i":6126,"m":18,"set":{"q":"How many distinct digits are in the base 5 representation of 1/3?"}},
@@ -361,30 +324,22 @@
 {"i":6132,"m":24,"set":{"q":"Arvind is investigating an uncharacterized protein. He performs RT-PCR and sees moderate expression of the mRNA encoding the protein in a cell line, but when he extracts protein and performs a western blot, he doesn’t detect any protein in the cells. He hypothesizes that they are targeted for degradation in proteasomes by the attachment of what small peptide upon translation?"}},
 {"i":6133,"m":25},
 {"i":6134,"m":26,"set":{"a.t":"255","a.ax":["2^8 - 1"]}},
-{"i":6135,"m":27,"set":{"q":"Identify all of the following three modifications to amino acids that would allow them to form disulfide bonds: 1) Demethylate methionine 2) Replacing the hydroxyl group in the side chain of serine with a thiol group 3) Replacing the primary amide side chain in asparagine with a thioester"}}],
-[
-{"i":69467,"m":28,"set":{"a.ax":["galactic cluster"]}}],
-[
+{"i":6135,"m":27,"set":{"q":"Identify all of the following three modifications to amino acids that would allow them to form disulfide bonds: 1) Demethylate methionine 2) Replacing the hydroxyl group in the side chain of serine with a thiol group 3) Replacing the primary amide side chain in asparagine with a thioester"}},
+{"i":69467,"m":28,"set":{"a.ax":["galactic cluster"]}},
 {"i":6137,"m":29,"set":{"a.t":"They are generally caused by increased levels of nitrates and sulfates"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6138,"m":30},
 {"i":6139,"m":31},
-{"i":6140,"m":32,"set":{"a.ax":["harmonic oscillator","qho"]},"sub":{"a":["t","ax","rj"]}}],
-[
-{"i":69468,"m":33,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":6140,"m":32,"set":{"a.ax":["harmonic oscillator","qho"]},"sub":{"a":["t","ax","rj"]}},
+{"i":69468,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6142,"m":34,"set":{"s":"phys","a.ax":["p"]}},
 {"i":6143,"m":35,"set":{"s":"ess","a.t":"Williamina Fleming","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6144,"m":36},
 {"i":6145,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":6146,"m":38,"set":{"a.ax":["chemical activity"]}}],
-[
-{"i":69469,"m":39,"set":{"q":"Consider the following gas-phase reaction at 1000 K: PCl5 → PCl3 + Cl2. To the nearest significant figure, by what factor is Kc multiplied by to yield Kp?"}}],
-[
+{"i":6146,"m":38,"set":{"a.ax":["chemical activity"]}},
+{"i":69469,"m":39},
 {"i":6148,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":6149,"m":41}],
-[
-{"i":69470,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":22,"q":"A sphenocorona is a polyhedron with 22 edges and 14 faces. How many vertices does it have?","a":true,"a.t":"10"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":6149,"m":41},
+{"i":69470,"m":42,"set":{"q":"A sphenocorona is a polyhedron with 22 edges and 14 faces. How many vertices does it have?"}},
 {"i":6151,"m":43,"set":{"q":"The volume of every conversation follows a sin(t*π/b)^2 pattern. A moment of awkward silence occurs when all conversations have a volume of zero. A room devolves into 5 side conversations at 8:00 am. The conversations have b values of 2, 3, 4, 6, and 11. When is the first moment of awkward silence?"}},
 {"i":6152,"m":44,"set":{"a.ax":["16x"]}},
 {"i":6153,"m":45,"set":{"a.ax":["5 x 10^5 Pa"]}}],
@@ -394,10 +349,8 @@
 [
 {"i":73644,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":1,"q":"If x + 2y = 11 and 2x - y = 12, find x^2 + y^2.","a":true,"a.t":"53"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":6156,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69471,"m":3,"set":{"q":"Which of the following statements is false about SN2 reactions?","c.Z":"Tertiary substrates do not undergo SN2 reactions"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":6156,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69471,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6158,"m":4,"set":{"a.ax":["lagrange point 2","sun-earth L2"]},"sub":{"a":["t","ax","rj"]}},
 {"i":6159,"m":5,"set":{"a.t":"3 ONLY","a.ax":["11"]}},
 {"i":6160,"m":6},
@@ -406,10 +359,8 @@
 {"i":6163,"m":9,"set":{"a.t":"2.4 × 10^-7"}},
 {"i":6164,"m":10,"set":{"s":"bio"}},
 {"i":6165,"m":11,"set":{"s":"chem","a.ax":["mofs","mof"]}},
-{"i":6166,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69472,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":6166,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69472,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6168,"m":14,"set":{"q":"Tertiary aliphatic carbocations are more stable than primary aliphatic carbocations. What phenomenon explains why this is so?"}},
 {"i":6169,"m":15,"set":{"a.t":"0, L/3, 2L/3, AND L","a.ax":["x = 0, l/3, 2l/3, l"]}},
 {"i":6170,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -421,10 +372,8 @@
 {"i":6176,"m":22,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6177,"m":23,"set":{"s":"phys","a.ax":["u and d"]}},
 {"i":6178,"m":24},
-{"i":6179,"m":25,"set":{"a.ax":["tRNA synthetases"]},"del":["a.ac"]}],
-[
-{"i":69473,"m":26}],
-[
+{"i":6179,"m":25,"set":{"a.ax":["tRNA synthetases"]},"del":["a.ac"]},
+{"i":69473,"m":26},
 {"i":6181,"m":27,"set":{"q":"Identify all of the following three solutions that you would expect to display a negative deviation from Raoult’s law: 1) Chloroform and benzene 2) Ethanol and methylcyclohexane 3) Hydrochloric acid and water"}},
 {"i":6182,"m":28,"set":{"a.t":"1,3,2","a.ax":["PLINIAN, STROMBOLIAN, HAWAIIAN"]}},
 {"i":6183,"m":29,"set":{"a.ax":["SOFAR","deep sound channel","sound fixing and ranging channel"]}},
@@ -439,9 +388,9 @@
 [
 {"i":69474,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":20,"q":"Tetraxenonogold(II) is a cation with the formula AuXe4^(2+). What is its molecular geometry?","a":true,"a.t":"SQUARE PLANAR"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":69475,"m":39},
-{"i":69476,"m":40,"set":{"a.ax":["0.063 arcsec"]}}],
+{"i":69475,"m":39}],
 [
+{"i":69476,"m":40,"set":{"a.ax":["0.063 arcsec"]}},
 {"i":6195,"m":41,"set":{"a.ax":["main-sequence turnoff","MS turnoff","main sequence turn off"]}},
 {"i":6196,"m":42},
 {"i":6197,"m":43},

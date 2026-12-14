@@ -440,57 +440,58 @@
 {"i":28351,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":28352,"m":39}],
 [
-{"i":44075,"m":26,"set":{"f":"MC","q":"How many ordered triples of positive integers (a,b,c) have the property that a*b*c = 2025?","c":true,"c.W":"60","c.X":"72","c.Y":"90","c.Z":"108","a.t":"90","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
+{"i":44075,"m":26,"set":{"f":"MC","q":"How many ordered triples of positive integers (a,b,c) have the property that a*b*c = 2025?","c":true,"c.W":"60","c.X":"72","c.Y":"90","c.Z":"108","a.t":"90","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
+[
 {"i":44076,"m":27}],
 [
-{"i":44077,"m":27,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":44077,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":44078,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":5,"q":"Arjun gave up biology and is now studying QED. To predict how electrons can repel each other, he uses Feynman diagrams. Since there are infinitely many possible interactions through virtual particles, we assign probabilities to each interaction. Each interaction vertex reduces the probability by approximately what factor?","a":true,"a.t":"1/137","a.ac":["FINE STRUCTURE CONSTANT","0.0073","alpha"]},"order":["s","f","qt","n","q","a"]},
-{"i":44079,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":5,"q":"A 1 kg mass is connected to a 10 N/m spring on a surface where the coefficients of static and kinetic friction are equal to 1. The mass is pulled a distance of 2 meters away from the spring’s equilibrium position. Assume g = 10 m/s^2. Which of the following describes the resulting motion?","c":true,"c.W":"Simple Harmonic","c.X":"Underdamped","c.Y":"Critically damped","c.Z":"Over damped","a":true,"a.t":"Critically damped","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
+{"i":44078,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":5,"q":"Arjun gave up biology and is now studying QED. To predict how electrons can repel each other, he uses Feynman diagrams. Since there are infinitely many possible interactions through virtual particles, we assign probabilities to each interaction. Each interaction vertex reduces the probability by approximately what factor?","a":true,"a.t":"1/137","a.ac":["FINE STRUCTURE CONSTANT","0.0073","alpha"],"pg":4},"order":["s","f","qt","n","q","a","pg"]},
+{"i":44079,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":5,"q":"A 1 kg mass is connected to a 10 N/m spring on a surface where the coefficients of static and kinetic friction are equal to 1. The mass is pulled a distance of 2 meters away from the spring’s equilibrium position. Assume g = 10 m/s^2. Which of the following describes the resulting motion?","c":true,"c.W":"Simple Harmonic","c.X":"Underdamped","c.Y":"Critically damped","c.Z":"Over damped","a":true,"a.t":"Critically damped","a.l":"Y","pg":4},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":44080,"m":11}],
 [
-{"i":44082,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":13,"q":"A particle is moving according to the equation r(t) = (t^2 +2)i + (t+6) j + (t^3+3)z. Calculate the centripetal acceleration of the particle at t=1. Give your answer in radical form, rational denominator is not necessary.","a":true,"a.t":"√(38/7)","a.ac":["√266/7"]},"order":["s","f","qt","n","q","a"]}],
+{"i":44082,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":13,"q":"A particle is moving according to the equation r(t) = (t^2 +2)i + (t+6) j + (t^3+3)z. Calculate the centripetal acceleration of the particle at t=1. Give your answer in radical form, rational denominator is not necessary.","a":true,"a.t":"√(38/7)","a.ac":["√266/7"],"pg":10},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":44083,"m":21,"set":{"f":"SA"}}],
 [
-{"i":70773,"m":7}],
+{"i":70773,"m":7,"set":{"pg":3}}],
 [
-{"i":70774,"m":22,"set":{"q":"For a given reaction, the line formed from graphing ln(Keq) vs 1/T is linear with positive slope. Which of the following statements must be true regarding this reaction?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":70775,"m":33,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70774,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70775,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70776,"m":38,"set":{"a.ax":["positive z"]}}],
 [
 {"i":70777,"m":9}],
 [
-{"i":70779,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":4,"q":"Two concentric similar ellipses have Major Axes of 10 and 5 respectively. What is the difference between the upper bound and lower bound of the area that lies inside the larger ellipse but outside the smaller ellipse?","a":true,"a.t":"75π"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":70779,"m":7,"set":{"q":"Two concentric similar ellipses have Major Axes of 10 and 5 respectively. What is the difference between the upper bound and lower bound of the area that lies inside the larger ellipse but outside the smaller ellipse?"}},
 {"i":70780,"m":19,"set":{"a.t":"(3/2 + √3, 3√3/2 -1)"}},
 {"i":70781,"m":23},
 {"i":70782,"m":36}],
 [
-{"i":70784,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70784,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+[
 {"i":70785,"m":20,"set":{"q":"The electric flux of a region is proportional to r^2. Identify all of the following 4 charge distributions that could describe this situation. 1) Point Charge 2) Infinite line 3) Infinite charged sheet"}}],
 [
-{"i":70786,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":10,"q":"A material has surface tension of 1000 N/m and has forms a bubble of radius of 1 meter. If the atmospheric pressure outside 100 kPa, what is the pressure inside the bubble?","a":true,"a.t":"104 kPa"},"order":["s","f","qt","n","q","a"]},
-{"i":70788,"m":19,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70786,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":10,"q":"A material has surface tension of 1000 N/m and has forms a bubble of radius of 1 meter. If the atmospheric pressure outside 100 kPa, what is the pressure inside the bubble?","a":true,"a.t":"104 kPa","pg":8},"order":["s","f","qt","n","q","a","pg"]},
+{"i":70788,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70789,"m":20,"set":{"a.ax":["proopiomelanocortin"]}},
-{"i":70790,"m":24},
-{"i":70792,"m":31,"set":{"q":"For element A, the reduction potential from A^(3+) to A^(+) is 0.6 volts, and the reduction potential from A^(+) to A is 0.3 volts. To one significant figure and in volts, what is the reduction potential for the reduction of A^(3+) to A?","a.t":"0.5"}},
-{"i":70794,"m":35,"set":{"a.ax":["tanh","hyperbolic tan"]},"sub":{"a":["t","ax","rj"]}}],
+{"i":70790,"m":24,"set":{"q":"In the balanced redox reaction between Fe^(2+) and Cr2O7^(2-) in acidic condition, what is the coefficient of the Fe^(2+) term?"}},
+{"i":70792,"m":31,"set":{"q":"For element A, the reduction potential from A^(3+) to A^(+) is 0.6 volts, and the reduction potential from A^(+) to A is 0.3 volts. To one significant figure and in volts, what is the reduction potential for the reduction of A^(3+) to A?"}},
+{"i":70794,"m":35,"set":{"q":"An object is accelerating at 10,000,000 m/s^2. The graph of his velocity over time graph follows the graph of what function?","a.ax":["tanh","hyperbolic tan"]},"sub":{"a":["t","ax","rj"]}}],
 [
 {"i":70795,"m":2},
-{"i":70797,"m":5,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70797,"m":5,"set":{"a.t":"The development of neurons without the accompanying development of glia and progenitor cells"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70798,"m":29,"set":{"a.ax":["synproportionation","symproportionation"]}},
-{"i":70800,"m":37,"set":{"a.t":"Hyperconjugation"}}],
+{"i":70800,"m":37}],
 [
-{"i":70801,"m":3},
-{"i":70802,"m":22,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70801,"m":3,"set":{"q":"For the lewis structure of the carbonate ion, CO3^(2-) how many lone pairs of electrons are present on the central atom?"}},
+{"i":70802,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70803,"m":31}],
 [
 {"i":70804,"m":5},
 {"i":70805,"m":9,"set":{"a.ax":["QS"]}},
 {"i":70806,"m":12,"set":{"a.ac":["End moraine","recessional moraine","lateral moraine","medial moraine","terminal moraine","ground moraine"],"a.ax":["glacial moraine"]}},
-{"i":70809,"m":16},
-{"i":70811,"m":22,"set":{"q":"Rank the following 3 galaxies by increasing mass: 1) Large Magellanic Cloud 2) Andromeda Galaxy 3) Milky Way","a.t":"1, 3, 2"}}],
+{"i":70809,"m":16,"set":{"q":"Assuming no air resistance and that g = 10 m/s^2, what is the maximum height reached by an object thrown with a velocity of 10 m/s straight up?"}},
+{"i":70811,"m":22,"set":{"a.t":"1, 3, 2"}}],
 [
 {"i":70813,"m":9,"set":{"q":"Identify all of the following quantities that are conserved in equilibrium: 1) Integral of torque with respect to time 2) Derivative of force with respect to time 3) Integral of force with respect to time","a.t":"1, 3"}}],
 [
@@ -502,7 +503,7 @@
 {"i":70818,"m":3},
 {"i":70819,"m":6},
 {"i":70820,"m":17,"set":{"a.t":"64/π"}},
-{"i":70821,"m":22,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":70821,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70822,"m":36}],
 [
 {"i":86809,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":12,"q":"The image below is a Hjulstrom curve, a graph used to determine the behavior of certain sediments in a stream with variable velocity. Answer the following two questions about the image below: 1) Two curves divide this graph into three regions, labeled A, B, and C. Identify the name of each region, A, B, and C, respectively, that characterizes the sediment behavior in that region. 2) This graph is divided into three regions by two curves, labeled 1 and 2. Identify the names of these curves, 1 and 2, respectively","a":true,"a.t":"1) A erosion, B deposition, C transportation; 2) 1 erosion velocity curve, 2 settling velocity curve","a.ac":["1) A erosion, B deposition, C transportation; 2) 1 erosion velocity curve, 2 deposition velocity curve","erosion, deposition, transportation, erosion velocity, settling velocity","a erosion b deposition c transport, 1 critical erosion velocity 2 fall velocity"],"pg":9,"im":[{"f":"scb-2025/86809.webp","w":960,"h":540}]},"order":["s","f","qt","n","q","a","im","pg"]}]
