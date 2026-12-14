@@ -26588,3 +26588,5 @@
 86740|q|["Z) Phenophthalein","Z) Phenolphthalein"]
 86782|rmac|singlet, -2.4 delta o
 118009|rmac|ccw; 2F(R2-R1)/(3*M*R1^2)
+126662|ac|statement I
+126654|rj|sqrt(6) only

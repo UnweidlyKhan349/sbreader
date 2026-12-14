@@ -26702,3 +26702,5 @@
 118015|rj|I) Einstein–Rosen bridge; II) 1, 3, 4, 2
 118032|rj|I) critical point, triple point; II) supercooling; III) supercritical fluid
 122993|rj|1) diode; 2) T/2
+126662|ac|statement I
+126654|rj|sqrt(6) only

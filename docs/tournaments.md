@@ -18,14 +18,14 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Cast 2021 | 397 | 1 | hs |
 | CCWT | 276 |  | hs |
 | CCWTWO | 313 |  | hs |
-| CLASH 2026 HS | 712 | 30 | hs |
+| CLASH 2026 HS | 718 | 30 | hs |
 | CLASH 2026 MS | 429 | 10 | ms |
 | Clements 2025 | 499 |  | hs |
 | CSBL | 653 | 6 | hs |
 | CSUB | 1,623 |  | hs |
 | CSUN Regional Practice Rounds | 23 |  | hs |
 | CUT 2026 | 625 |  | hs |
-| DASONI 2 | 644 | 27 | hs |
+| DASONI 2 | 646 | 27 | hs |
 | Dasoni Comp1 | 418 |  | hs |
 | Dasoni Standard1 | 509 |  | ms |
 | DAST 2 | 13 |  | hs |
@@ -36,7 +36,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Dvhs 2025 | 183 |  | hs |
 | Earth and Space Scrimmage 2024 | 248 |  | hs |
 | Earth and Space Scrimmage 2025 | 337 |  | hs |
-| ESBOT 1 | 558 |  | hs |
+| ESBOT 1 | 560 |  | hs |
 | ESBOT 2 | 589 | 30 | hs |
 | Evan Zhong Study Sets | 152 |  | hs |
 | Fall 2023 | 634 | 22 | hs |
@@ -119,4 +119,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 370 | 5 | hs |
 | WSBT | 453 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (115)** | **107,019** | **601** | |
+| **Total (115)** | **107,029** | **601** | |

@@ -67413,3 +67413,9 @@
 123099|not|64pi ;; 576pi/25
 123111|alt|dihedral group D6 ;; 6mm ;; C6v
 123111|not|D3 ;; C6
+126661|not|siRNA ;; antisense RNA interference
+126663|not|oxidative fibers ;; slow-twitch fibers
+126654|alt|+-sqrt(6) ;; sqrt(6), -sqrt(6) ;; plus or minus sqrt(6)
+126654|not|6 ;; sqrt(6) only
+126662|alt|I ;; statement I ;; 1
+126662|not|I and III ;; I and II
