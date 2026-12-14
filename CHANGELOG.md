@@ -463,3 +463,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Answer lines show 115 more of the packets' own alternates that had been written another way (EVANS-POLANYI for EVANS–POLANYI).
 - Night mode: Play's subject toggles use QB Reader's night red, with black text when on.
 - Subjects: 271 more questions about technology, fuels, household energy sums, unit conversions and trivia moved to Energy after a third reading of the Energy boundary.
+- Search: a packet that is another set's packet asked again names that packet's page as its canonical address and is left out of the sitemap, so Google no longer reports the pair as "Google chose different canonical than user".

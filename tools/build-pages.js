@@ -9,6 +9,8 @@
      sets/<slug>/index.html  the set's packets      -> /sets/<slug>/
      sets/<slug>/<n>.html    every question in a packet, with answers -> /sets/<slug>/<n>
      sitemap.xml             the main pages, then every set and packet
+                             (but a packet that is another set's packet asked
+                             again: see duplicateCanonicals)
 
    Each page is set.html / packet.html (which have <base href="/">: the site
    is served from the domain root) with the content already in the HTML and
@@ -81,12 +83,47 @@ function fillTemplate(template, { title, heading, description, urlPath, data, bo
   return out;
 }
 
+// A packet that is mostly another set's packet asked again (the same round
+// sent to two tournaments) shows the same questions as that packet's page.
+// Google then keeps one of the two and reported the other as "Google chose
+// different canonical than user" (seen December 14, 2026). So such a page
+// names the packet where most of its questions are played as its canonical
+// address, and only that one goes in the sitemap. "Most": at least half of
+// the page's questions are copies played on that one other page.
+// pages: [{ url, ids, removedIds }] -> Map(url -> canonical url of another page)
+function duplicateCanonicals(pages, aliases) {
+  const pageOf = new Map();
+  for (const pg of pages) for (const id of pg.ids) pageOf.set(id, pg.url);
+  const direct = new Map();
+  for (const pg of pages) {
+    const votes = new Map();
+    for (const id of pg.removedIds) {
+      const kept = aliases[id];
+      const other = kept != null ? pageOf.get(kept) : null;
+      if (other && other !== pg.url) votes.set(other, (votes.get(other) || 0) + 1);
+    }
+    const best = [...votes].sort((x, y) => y[1] - x[1])[0];
+    if (best && best[1] * 2 >= pg.ids.length + pg.removedIds.length) direct.set(pg.url, best[0]);
+  }
+  // Follow a chain to the page that is its own canonical (no loops).
+  const out = new Map();
+  for (const url of direct.keys()) {
+    let to = direct.get(url);
+    const seen = new Set([url]);
+    while (direct.has(to) && !seen.has(to)) { seen.add(to); to = direct.get(to); }
+    if (to !== url && !direct.has(to)) out.set(url, to);
+  }
+  return out;
+}
+
 function build(outDir) {
   const meta = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'meta.json'), 'utf8'));
+  const aliases = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'bank', 'aliases.json'), 'utf8'));
   SBData.meta = SBData.normalizeMeta(meta);
   const setTpl = fs.readFileSync(path.join(ROOT, 'set.html'), 'utf8');
   const packetTpl = fs.readFileSync(path.join(ROOT, 'packet.html'), 'utf8');
   const urls = [];
+  const packetPages = [];
   let pages = 0;
   for (const t of meta.tournaments) {
     const raw = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'bank', t.slug + '.json'), 'utf8'));
@@ -110,31 +147,41 @@ function build(outDir) {
     pages++;
     packets.forEach((p, i) => {
       const n = i + 1;
-      fs.writeFileSync(path.join(dir, n + '.html'), fillTemplate(packetTpl, {
-        title: `SBReader - ${t.name} ${p.label}`,
-        heading: `${t.name} ${p.label}`,
-        description: `${t.name} ${p.label}: ${p.questions.length} Science Bowl toss-ups and bonuses, with answers.`,
-        urlPath: `sets/${t.slug}/${n}`,
-        data: { set: t.slug, packet: n },
-        body: packetBody(t, p, n),
-      }));
-      urls.push(`sets/${t.slug}/${n}`);
-      pages++;
+      packetPages.push({
+        url: `sets/${t.slug}/${n}`,
+        file: path.join(dir, n + '.html'),
+        ids: p.questions.filter((q) => !q.removed).map((q) => q.id),
+        removedIds: p.questions.filter((q) => q.removed).map((q) => q.id),
+        page: {
+          title: `SBReader - ${t.name} ${p.label}`,
+          heading: `${t.name} ${p.label}`,
+          description: `${t.name} ${p.label}: ${p.questions.length} Science Bowl toss-ups and bonuses, with answers.`,
+          data: { set: t.slug, packet: n },
+          body: packetBody(t, p, n),
+        },
+      });
     });
+  }
+  const canonicals = duplicateCanonicals(packetPages, aliases);
+  for (const pg of packetPages) {
+    const canonical = canonicals.get(pg.url);
+    fs.writeFileSync(pg.file, fillTemplate(packetTpl, { ...pg.page, urlPath: canonical || pg.url }));
+    if (!canonical) urls.push(pg.url);
+    pages++;
   }
   // The sitemap: the main pages (from the repo's sitemap.xml), then these.
   const base = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
   const today = new Date().toISOString().slice(0, 10);
   const extra = urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod><priority>${u.endsWith('/') ? '0.5' : '0.4'}</priority></url>`).join('\n');
   fs.writeFileSync(path.join(outDir, 'sitemap.xml'), base.replace('</urlset>', extra + '\n</urlset>'));
-  return { pages, urls: urls.length };
+  return { pages, urls: urls.length, copies: canonicals.size };
 }
 
-module.exports = { build, fillTemplate };
+module.exports = { build, fillTemplate, duplicateCanonicals };
 
 if (require.main === module) {
   const outDir = process.argv[2];
   if (!outDir) { console.error('Usage: node tools/build-pages.js <siteDir>'); process.exit(1); }
   const r = build(path.resolve(outDir));
-  console.log(`Built ${r.pages} set and packet pages; the sitemap lists ${r.urls} of them.`);
+  console.log(`Built ${r.pages} set and packet pages; the sitemap lists ${r.urls} of them (${r.copies} packets asked again in another set point to that set's packet).`);
 }

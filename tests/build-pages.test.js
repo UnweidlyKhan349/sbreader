@@ -7,7 +7,7 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const vm = require('vm');
-const { build } = require('../tools/build-pages.js');
+const { build, duplicateCanonicals } = require('../tools/build-pages.js');
 
 // The pages are built one tournament after another; each set's packets must
 // also be numbered as the live set page numbers them (a sort order cached
@@ -31,6 +31,13 @@ test('every set and packet gets a page, listed in the sitemap, its packets numbe
     assert.match(packet, /ANSWER: /);
     const sitemap = fs.readFileSync(path.join(out, 'sitemap.xml'), 'utf8');
     assert.strictEqual((sitemap.match(/<loc>[^<]*\/sets\//g) || []).length, r.urls);
+    // DAST 2's first packet is DAST 1's first packet asked again: its page
+    // names DAST 1's as the canonical address and stays out of the sitemap.
+    const copy = fs.readFileSync(path.join(out, 'sets', 'dast-2', '1.html'), 'utf8');
+    assert.match(copy, /<link rel="canonical" href="https:\/\/sbreader\.org\/sets\/dast1\/1" \/>/);
+    assert.ok(!sitemap.includes('/sets/dast-2/1<'));
+    assert.ok(sitemap.includes('/sets/dast1/1<'));
+    assert.ok(r.copies > 0);
 
     const scripts = ['data.js', 'play-common.js'].map((f) => fs.readFileSync(path.join(root, 'js', f), 'utf8'));
     for (const t of meta.tournaments) {
@@ -52,4 +59,21 @@ test('every set and packet gets a page, listed in the sitemap, its packets numbe
   } finally {
     fs.rmSync(out, { recursive: true, force: true });
   }
+});
+
+// A packet points to another only when at least half its questions are
+// copies played there, and a chain ends at the page that is its own.
+test('duplicateCanonicals: mostly-copied packets point to where their questions are played', () => {
+  const pages = [
+    { url: 'a/1', ids: [1, 2, 3, 4], removedIds: [] },
+    { url: 'b/1', ids: [9], removedIds: [11, 12, 13] }, // 3 of 4 copied from a/1
+    { url: 'c/1', ids: [20, 21, 22], removedIds: [31] }, // 1 of 4: its own page
+    { url: 'd/1', ids: [], removedIds: [41, 42] }, // copies of b/1, which points on to a/1
+  ];
+  const aliases = { 11: 1, 12: 2, 13: 3, 31: 4, 41: 9, 42: 9 };
+  const out = duplicateCanonicals(pages, aliases);
+  assert.strictEqual(out.get('b/1'), 'a/1');
+  assert.strictEqual(out.has('c/1'), false);
+  assert.strictEqual(out.get('d/1'), 'a/1');
+  assert.strictEqual(out.has('a/1'), false);
 });
