@@ -718,3 +718,6 @@ html.mp-direct #lobbyScreen { display: none !important; }
 [data-bs-theme=dark] .btn-outline-danger{--bs-btn-color: #e74c3c;--bs-btn-border-color: #e74c3c;--bs-btn-hover-color: #000;--bs-btn-hover-bg: #e74c3c;--bs-btn-hover-border-color: #e74c3c;--bs-btn-focus-shadow-rgb: 231, 76, 60;--bs-btn-active-color: #000;--bs-btn-active-bg: #e74c3c;--bs-btn-active-border-color: #e74c3c;--bs-btn-disabled-color: #e74c3c;--bs-btn-disabled-bg: transparent;--bs-btn-disabled-border-color: #e74c3c}
 [data-bs-theme=dark] .btn-subject { --bs-btn-disabled-color: #e74c3c; --bs-btn-disabled-border-color: #e74c3c; --bs-btn-hover-bg: transparent; --bs-btn-hover-color: #e74c3c; --bs-btn-hover-border-color: #e74c3c; }
 [data-bs-theme=dark] .btn-subject:disabled.active { background-color: #e74c3c; border-color: #e74c3c; color: #000; }
+/* Database's subject chips match Play's subject toggles (December 14, 2026). */
+[data-bs-theme=dark] .chip[data-subject] { --chip-color: #e74c3c; }
+[data-bs-theme=dark] .chip[data-subject].active, [data-bs-theme=dark] .chip[data-subject].active:hover { color: #000; }

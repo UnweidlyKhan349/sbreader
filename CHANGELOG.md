@@ -468,3 +468,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - SBL Fall Round 1's Tossups 13 and 18 are back in that round (they were filed under Round 11 (Comp)).
 - Ten questions the packets print were missing and are added: six CLASH 2026 replacement questions, two DASONI 2 replacement bonuses and two of ESBOT 1's unnumbered extras.
 - LOST 2 Round 6's first tossup, lost from the scanned packet, is shown in its set page's packet; it isn't played, since two of its choices are correct.
+- Night mode: Database's subject chips use QB Reader's night red, with black text when on, like Play's subject toggles.
+- Multiplayer: going offline while the lobby is still counting players keeps the "You're offline" line (a late count could replace it with "0 active players").

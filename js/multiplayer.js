@@ -228,7 +228,9 @@
         // No room list: count the built-in rooms by asking each one.
         probe = await SBPeer.probeRooms(lobbyList.map((l) => l.peerId)).catch(() => new Map());
       }
-      if (lobbyShowing()) paintRoomLists(reg, probe);
+      // An answer that comes back after the connection dropped mustn't cover
+      // the offline line (it said "0 active players" until December 14, 2026).
+      if (lobbyShowing() && navigator.onLine !== false) paintRoomLists(reg, probe);
     } finally {
       roomListBusy = false;
     }
