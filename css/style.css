@@ -452,6 +452,8 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 
 .reveal-box { margin-top: .75rem; }
 .reveal-box .ans-line { font-weight: 700; margin-bottom: .25rem; }
+/* The "ANSWER:" label itself stays plain; only the answer is bold (December 16, 2026). */
+.reveal-box .ans-line .ans-label { font-weight: 400; }
 /* "(also accept: ...)" reads as part of the same answer statement, so it
    keeps the exact same color/weight/size as the "Answer: ..." text around
    it (inherit from the parent .ans-line/.a-text) instead of the old
@@ -492,7 +494,7 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 /* A buzz line keeps its Toggle Correct badge inside it however the line
    wraps on a phone. */
 .room-history li[data-buzz-player], .room-history li[data-buzz-q], #questionLog > li.answer-line { display: flow-root; }
-.room-history .mp-inline-override, .room-history .mp-past-override, .room-history .past-override, .room-history #overrideBtn { margin-left: .25rem; }
+.room-history .mp-inline-override, .room-history .mp-past-override, .room-history #overrideBtn { margin-left: .25rem; }
 /* Hidden rooms (empty ones, or "No public rooms." while there are rooms)
    are still in the list, so Bootstrap's sibling rule takes the top border
    and corners off whichever item shows first. Put them back on the first
@@ -595,7 +597,6 @@ select:disabled { cursor: default; }
 .ans-line.has-report > .ans-text { flex: 1 1 auto; min-width: 0; }
 .ans-line.has-report > .answer-report { flex: 0 0 auto; }
 /* A finished question's star, at the right of its "TOSS-UP Physics …" line. */
-.q-display .header-star { float: right; margin-left: .5rem; white-space: normal; }
 .history-card .q-text { margin-bottom: .25rem; }
 .history-card .choices { white-space: pre-wrap; }
 .history-card .q-figure { max-height: 300px; }

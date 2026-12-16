@@ -480,6 +480,17 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Night: grey text (notes, placeholders, offline players) is a little lighter than QB Reader's, which was too faint to read comfortably.
 - Reporting a question: the "Question has been reported." popup closes by itself after 2 seconds, so it doesn't need a click.
 - Multiplayer: a vote kick that doesn't get enough votes in 30 seconds ends, and the room hears so; before, it stayed open for good, so a vote cast by mistake could never be taken back.
+- Play and Multiplayer: once a question is over, "ANSWER:" is in plain type; only the answer after it is bold.
+- Play and Multiplayer: each word of a question shows exactly when it's due, as on QB Reader; it could show up to 16 ms late before. The reading speed was already the same as QB Reader's.
+- Play and Multiplayer: the question on screen no longer has a star once it's over; it gets one in the history when the next question starts. `T` stars the newest question in the history.
+- Play: Toggle Correct is only on the current question's answer, as on QB Reader; a past answer's line no longer has one.
+- Multiplayer: Toggle Correct stays only on your latest answer, as on QB Reader: it carries on through questions you don't answer and moves when you answer another. Older answers no longer have one, and the room refuses a request to toggle them.
+- Every page: while a dialog (Report, Stats, an alert) or a full-size figure is open, the page behind it no longer scrolls.
+- Every page, from the keyboard, as with Bootstrap's script on QB Reader: Tab stays inside an open dialog instead of reaching the page behind it, and closing a dialog puts focus back where it was. In a dropdown (Database ▾, the theme menu, a player's menu), ↓ and ↑ step through the items, Esc puts focus back on its toggle, and moving focus out of it closes it.
+- Dialogs fade in, sliding down a little, and fade out; the ☰ menu on a phone slides open and shut, as on QB Reader. Nothing moves when the device asks for reduced motion.
+- A question's figure can be reached with Tab and opened full size with Enter. Full size, Tab stays on its ✕, and closing it puts focus back on the figure.
+- An alert that only its OK button closes grows a little and back when you click outside it or press Esc, as on QB Reader, so it's clear it's still waiting.
+- Stats: ↑ and ↓ move between the tabs as ← and → do, and Home and End go to the first and last tab, as with Bootstrap's script.
 - Multiplayer: buzzing is fair whatever each player's connection. A buzz is judged by when it was pressed, not when it reached the player running the game, whose own buzz used to win every close race.
 - Multiplayer: the player popover no longer shows a ping, as on QB Reader.
 - Multiplayer: a malformed message from the player running the game is ignored instead of leaving the room stuck for everyone, even after that player had gone.

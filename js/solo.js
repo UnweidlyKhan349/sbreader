@@ -312,7 +312,7 @@
     Object.assign(session, { correct: 0, incorrect: 0, skipped: 0, points: 0, celeritySum: 0, celerityCount: 0 });
     // The answer on screen was counted before the clear: overriding it now
     // changes its grade, not the fresh counts.
-    played.forEach((o) => { o.uncounted = true; });
+    if (runtime.lastOutcome) runtime.lastOutcome.uncounted = true;
     updateCounters();
   }
 
@@ -359,7 +359,6 @@
     setPaused(false);
     cardPending();
     parkOverride();
-    addPastOverride(runtime.lastOutcome);
     hideSettingsOnPhone();
 
     session.index++;
@@ -538,7 +537,7 @@
     // the deciding one (the win, or the last wrong answer) were interrupts.
     const before = win ? runtime.attempts : runtime.attempts.slice(0, -1);
     Object.assign(outcome, {
-      q, serial: runtime.serial,
+      q,
       fraction: runtime.buzzFraction,
       earlierInterrupts: before.filter((a) => a.early).length,
     });
@@ -560,7 +559,6 @@
     runtime.pendingCard = { q, category, userText: outcome.userText || '' };
     // (the handle lets an override change this answer later)
     if (window.SBAccount) outcome.account = SBAccount.recordAnswer(q, category, 'solo', accountExtra(outcome));
-    if (outcome.attempted) played.push(outcome);
     // For the question's community stats: how it went (a question skipped
     // before it was read through wasn't heard, so it isn't counted).
     if (window.SBQuestionStats && (outcome.attempted || runtime.readingDone)) {
@@ -611,13 +609,12 @@
     const outcome = runtime.lastOutcome;
     // Just the answer line: how you did is on your answer's line in the
     // history below.
-    const html = `<p class="ans-line mb-1">ANSWER: ${SBData.answerLineHTML(SBData.answerDisplayText(q), q.answer.letter, SBData.shownAccepts(q.answer), q.answer.reject).replace(/^Answer: /, '')}</p>`;
+    const html = `<p class="ans-line mb-1"><span class="ans-label">ANSWER:</span> ${SBData.answerLineHTML(SBData.answerDisplayText(q), q.answer.letter, SBData.shownAccepts(q.answer), q.answer.reject).replace(/^Answer: /, '')}</p>`;
     parkOverride();
     box.innerHTML = html;
     // Once it's over, the label above the question links to the packet.
     SBPlay.linkQuestionInfo(document.getElementById('questionInfo'), q, q.sourceUrl);
     box.style.display = 'block';
-    SBPlay.headerStar(document.getElementById('qDisplay'), q.id, () => SBPlay.repaintStars(document.getElementById('questionLog'), q.id));
 
     // Toggle Correct (QB Reader's badge; "I was wrong" / "I was right"
     // links until December 1, 2026) flips the grade either way.
@@ -650,13 +647,13 @@
     resolveQuestion();
   }
 
-  // "I was wrong" / "I was right": flips a graded answer, this question's
-  // or any earlier one's (from the link on its line in the history). The
-  // counts, points and celerity follow (unless Clear stats came since), and
-  // so does your account's record of it; a flip to right is logged for the
-  // grader (SBReports), and the question's community stats follow too
-  // (SBQuestionStats changes a play already sent).
-  const played = []; // every graded answer this page has shown
+  // Toggle Correct: flips the current question's grade. The counts, points
+  // and celerity follow (unless Clear stats came since), and so does your
+  // account's record of it; a flip to right is logged for the grader
+  // (SBReports), and the question's community stats play, not sent until
+  // the next question starts, takes the new result. (Until December 16,
+  // 2026 an earlier question's answer could be flipped too, changing a play
+  // already sent; Multiplayer still can, on your latest answer.)
   function flipOutcome(o) {
     if (!o.uncounted) {
       session.points -= pointsFor(o);
@@ -667,7 +664,6 @@
     o.correct = !o.correct;
     if (!o.uncounted) session.points += pointsFor(o);
     updateCounters();
-    // (the community stats too: sent or not, the play's handle changes it)
     if (o.stats) o.stats.change(playResult(o), celerityOf(o));
     if (o.account) o.account.update(o.correct ? 'correct' : 'incorrect', accountExtra(o));
     if (o.correct && window.SBReports) SBReports.logOverride(o.q, o.userText, 'solo');
@@ -679,22 +675,9 @@
     if (runtime.pendingCard) runtime.pendingCard.category = o.correct ? 'correct' : 'incorrect';
     showReveal();
   }
-  // Once the next question starts, a past answer's line keeps its own
-  // "I was wrong" / "I was right" link.
-  function addPastOverride(o) {
-    if (!o || !o.attempted) return;
-    const line = [...document.querySelectorAll('#questionLog > li.answer-line')].find((li) => li.dataset.serial === String(o.serial));
-    if (!line || line.querySelector('.past-override')) return;
-    const link = document.createElement('a');
-    link.href = '#';
-    link.className = 'badge text-light bg-primary clickable past-override';
-    link.setAttribute('role', 'button');
-    link.textContent = 'Toggle Correct';
-    const paint = () => { paintAnswerLine(line, o.correct, o.close); };
-    link.addEventListener('click', (e) => { e.preventDefault(); link.blur(); flipOutcome(o); paint(); });
-    paint();
-    line.appendChild(link);
-  }
+  // Toggle Correct is only on the current question's answer, as on QB
+  // Reader: once the next question starts, a past answer's line has none
+  // (removed on December 16, 2026; each past line kept its own link before).
 
   // The button skips while a question is being read, goes on once it's
   // answered, starts a session before there is one, and waits while you
@@ -803,7 +786,7 @@
         case 'p': togglePause(); return;
         case 'e': toggleSidebar(); return;
         case 'k': SBPlay.toggleLatest(log); return;
-        case 't': SBPlay.starLatest(log, document.getElementById('qDisplay')); return;
+        case 't': SBPlay.starLatest(log); return;
         case 'q': overrideGrading(); return;
         default:
       }

@@ -169,13 +169,19 @@
     if (/best-buzz|recent/.test(btn.dataset.tab)) renderCards(btn.dataset.tab);
   }
   tabs.forEach((b) => b.addEventListener('click', () => openTab(b)));
-  // Left and right arrows move between tabs, as Bootstrap's do.
+  // The keys move between tabs as Bootstrap's do: → and ↓ to the next, ← and
+  // ↑ to the one before (round from the last to the first), Home and End to
+  // the first and the last. (Only ← and → until December 16, 2026.)
+  const TAB_STEP = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 };
   $('stats-tab').addEventListener('keydown', (e) => {
-    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (!(e.key in TAB_STEP) && e.key !== 'Home' && e.key !== 'End') return;
     const shown = tabs.filter((b) => !b.closest('li').hidden);
     const i = shown.indexOf(document.activeElement);
     if (i < 0) return;
-    const next = shown[(i + (e.key === 'ArrowRight' ? 1 : shown.length - 1)) % shown.length];
+    e.preventDefault(); // (the page doesn't scroll)
+    const n = shown.length;
+    const next = e.key === 'Home' ? shown[0] : e.key === 'End' ? shown[n - 1] : shown[(i + TAB_STEP[e.key] + n) % n];
     openTab(next);
     next.focus();
   });

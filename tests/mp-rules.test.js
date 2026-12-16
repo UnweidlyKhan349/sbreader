@@ -3,7 +3,7 @@ const assert = require('node:assert');
 const { loadCorpus } = require('./helpers');
 
 require('../js/mp-rules.js');
-const { cleanHostMessage, canOverrideOwn } = globalThis.SBMpRules;
+const { cleanHostMessage, canOverrideOwn, latestOwnAnswerIdx } = globalThis.SBMpRules;
 const { meta } = loadCorpus();
 
 test('messages that are not objects with a known type are dropped', () => {
@@ -62,6 +62,21 @@ test('settings are limited to known values and clamped', () => {
   assert.strictEqual(cleanHostMessage({ type: 'updateSettings', rate: -5 }, meta).rate, 0);
   assert.strictEqual(cleanHostMessage({ type: 'updateSettings', rate: 'fast' }, meta).rate, 50);
   assert.strictEqual(cleanHostMessage({ type: 'updateSettings', rate: 0 }, meta).rate, 0);
+});
+
+test('Toggle Correct is on your latest answer only: the newest logged question you answered', () => {
+  // The room's log is newest first.
+  const log = [
+    { idx: 5, attempts: [] },
+    { idx: 4, attempts: [{ pid: 'b', correct: true }] },
+    { idx: 3, attempts: [{ pid: 'a', correct: false }, { pid: 'b', correct: true }] },
+    { idx: 2, attempts: [{ pid: 'a', correct: false }] },
+  ];
+  assert.strictEqual(latestOwnAnswerIdx(log, 'a'), 3);
+  assert.strictEqual(latestOwnAnswerIdx(log, 'b'), 4);
+  assert.strictEqual(latestOwnAnswerIdx(log, 'c'), null);
+  assert.strictEqual(latestOwnAnswerIdx(null, 'a'), null);
+  assert.strictEqual(latestOwnAnswerIdx(log, null), null);
 });
 
 test('a player can override only their own grade, even after someone else was right', () => {

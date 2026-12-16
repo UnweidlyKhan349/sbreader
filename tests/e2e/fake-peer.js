@@ -11,6 +11,8 @@
 //   window.__DELAY_IN = (data) => ms   holds back messages reaching this tab
 //                               by that much more (a negative number drops
 //                               them), to time a test
+//   window.__sendAll(data)      sends a message over every open link from
+//                               this tab, as a tampered client could
 (function () {
   const bc = new BroadcastChannel('fakepeer');
   const local = new Map(); // id -> Peer in this tab
@@ -25,6 +27,7 @@
     }
     close() { if (!this.open) return; this.open = false; bc.postMessage({ t: 'close', cid: this.cid, to: this.peer }); this.emit('close'); }
   }
+  window.__sendAll = (d) => { for (const c of conns.values()) if (c.open) c.send(d); };
   const asks = new Map();
   // IDs this tab is still claiming: id -> { at, q }. As on the real broker,
   // only one of two claims on an ID can succeed, however close together:

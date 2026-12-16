@@ -17,7 +17,6 @@
    so it fires close to on time even in a background tab. */
 (function (global) {
   const DEFAULT_SPEED = 50;
-  const TICK_MS = 16;
   // ms per unit of word time at a reading speed (QB Reader's formula).
   // A saved or typed speed as a whole number from 0 to 100 (50 if unset).
   function normalizeSpeed(v) {
@@ -200,12 +199,22 @@
       completeTimer = setTimeout(() => { if (!stopped && !done) finish(); }, remainMs);
     }
 
+    // The next check is timed for when the next word is due, so each word
+    // shows on time, as QB Reader's do (December 16, 2026; it checked every
+    // 16 ms before, so a word could show up to 16 ms late). The position is
+    // still worked out from the clock, so a late timer only catches up.
+    function nextTick() {
+      const units = elapsedUnits();
+      const i = words.findIndex((w) => w.at > units);
+      const wait = i < 0 ? (totalUnits - units) * msUnit : (words[i].at - units) * msUnit;
+      tickTimer = setTimeout(tick, Math.max(1, Math.ceil(wait)));
+    }
     function tick() {
       if (stopped || done || paused) return;
       const units = elapsedUnits();
       if (units >= totalUnits) { finish(); return; }
       applyProgress(charsAt(units));
-      tickTimer = setTimeout(tick, TICK_MS);
+      nextTick();
     }
 
     // startUnits: start part-way through (a player joining a room mid-
@@ -216,7 +225,7 @@
     } else if (segments.length && words.length) {
       runStart = Date.now();
       applyProgress(charsAt(unitsBanked));
-      tickTimer = setTimeout(tick, TICK_MS);
+      nextTick();
       scheduleCompletion();
     } else {
       finish();
@@ -236,7 +245,7 @@
         if (done || stopped || !paused) return;
         paused = false;
         runStart = Date.now();
-        tickTimer = setTimeout(tick, TICK_MS);
+        nextTick();
         scheduleCompletion();
       },
       stop() {
@@ -279,7 +288,7 @@
         if (paused) return; // resume() picks up the new pace
         runStart = Date.now();
         clearTimers();
-        tickTimer = setTimeout(tick, TICK_MS);
+        nextTick();
         scheduleCompletion();
       },
     };
