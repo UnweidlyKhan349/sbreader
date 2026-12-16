@@ -490,3 +490,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Dialogs fade in, sliding down a little, and fade out; the ☰ menu on a phone slides open and shut, as on QB Reader. Nothing moves when the device asks for reduced motion.
 - A question's figure can be reached with Tab and opened full size with Enter. Full size, Tab stays on its ✕, and closing it puts focus back on the figure.
 - An alert that only its OK button closes grows a little and back when you click outside it or press Esc, as on QB Reader, so it's clear it's still waiting.
+- Stats: ↑ and ↓ move between the tabs as ← and → do, and Home and End go to the first and last tab, as with Bootstrap's script.

@@ -473,3 +473,27 @@ test('the console says when the database schema is behind, once asked per sessio
     await ctx.close();
   }
 });
+
+test('the Stats tabs move with the arrow keys, Home and End, as Bootstrap\'s do', async () => {
+  const { ctx, page } = await signedIn('stats');
+  await page.waitForSelector('#stats-tab .nav-link.active');
+  const shown = await page.$$eval('#stats-tab [data-tab]', (bs) => bs.filter((b) => !b.closest('li').hidden).map((b) => b.id));
+  assert.ok(shown.length >= 3, String(shown));
+  const active = () => page.evaluate(() => ({ tab: document.querySelector('#stats-tab .nav-link.active').id, focus: document.activeElement.id }));
+  await page.locator('#' + shown[0]).focus();
+  await page.keyboard.press('ArrowDown');
+  assert.deepStrictEqual(await active(), { tab: shown[1], focus: shown[1] });
+  await page.keyboard.press('ArrowRight');
+  assert.deepStrictEqual(await active(), { tab: shown[2], focus: shown[2] });
+  await page.keyboard.press('ArrowUp');
+  assert.deepStrictEqual(await active(), { tab: shown[1], focus: shown[1] });
+  await page.keyboard.press('End');
+  assert.deepStrictEqual(await active(), { tab: shown[shown.length - 1], focus: shown[shown.length - 1] });
+  await page.keyboard.press('ArrowRight');
+  assert.deepStrictEqual(await active(), { tab: shown[0], focus: shown[0] }, 'round to the first');
+  await page.keyboard.press('ArrowLeft');
+  assert.deepStrictEqual(await active(), { tab: shown[shown.length - 1], focus: shown[shown.length - 1] }, 'and back round to the last');
+  await page.keyboard.press('Home');
+  assert.deepStrictEqual(await active(), { tab: shown[0], focus: shown[0] });
+  await ctx.close();
+});
