@@ -65,12 +65,17 @@
     play: '<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393"/></svg>',
   };
 
+  // (A menu with its own way of closing, a checklist's, sets _sbClose.)
+  function closeDropdown(menu) {
+    if (typeof menu._sbClose === 'function') { menu._sbClose(); return; }
+    menu.classList.remove('show');
+    const toggle = menu.parentElement && menu.parentElement.querySelector('[data-sb-dropdown]');
+    if (toggle) toggle.setAttribute('aria-expanded', 'false');
+  }
   function closeAllDropdowns(except) {
     document.querySelectorAll('.dropdown-menu.show').forEach((menu) => {
       if (except && menu === except) return;
-      menu.classList.remove('show');
-      const toggle = menu.parentElement && menu.parentElement.querySelector('[data-sb-dropdown]');
-      if (toggle) toggle.setAttribute('aria-expanded', 'false');
+      closeDropdown(menu);
     });
   }
 
@@ -88,19 +93,45 @@
   }
 
   // A toggle with data-sb-dropdown opens the .dropdown-menu beside it; a
-  // click elsewhere or Esc closes it.
+  // click elsewhere or Esc closes it. From the keyboard, as with Bootstrap's
+  // script (December 16, 2026): ↓ and ↑ open it and step through its items
+  // (from the toggle, ↓ goes to the first and ↑ to the last), and Esc closes
+  // it and puts focus back on the toggle.
   function wireDropdown(toggle) {
     const menu = toggle.parentElement.querySelector('.dropdown-menu');
     if (!menu || toggle.dataset.sbWired) return;
     toggle.dataset.sbWired = '1';
     toggle.setAttribute('aria-expanded', 'false');
-    toggle.addEventListener('click', (e) => {
-      e.preventDefault();
-      e.stopPropagation();
-      const open = !menu.classList.contains('show');
+    const setOpen = (open) => {
       closeAllDropdowns(menu);
       menu.classList.toggle('show', open);
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    toggle.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      setOpen(!menu.classList.contains('show'));
+    });
+    toggle.parentElement.addEventListener('keydown', (e) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (e.key === 'Escape' && menu.classList.contains('show')) {
+        e.preventDefault();
+        setOpen(false);
+        toggle.focus();
+        return;
+      }
+      if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+      if (e.target.matches('input, textarea, select')) return;
+      e.preventDefault();
+      // (The arrows move through the menu only, not the page.)
+      e.stopPropagation();
+      if (!menu.classList.contains('show')) setOpen(true);
+      const items = [...menu.querySelectorAll('.dropdown-item')].filter((x) => !x.disabled && !x.classList.contains('disabled') && x.getClientRects().length);
+      if (!items.length) return;
+      const down = e.key === 'ArrowDown';
+      const i = items.indexOf(e.target.closest('.dropdown-item'));
+      const next = i < 0 ? items[down ? 0 : items.length - 1] : items[Math.max(0, Math.min(items.length - 1, i + (down ? 1 : -1)))];
+      next.focus();
     });
   }
 
@@ -116,36 +147,105 @@
   // dialog close it.
   let openModalEl = null;
   let backdrop = null;
-  function hideModal(el) {
+  // While a dialog is open the page behind it doesn't scroll, as with
+  // Bootstrap's own script (December 16, 2026; it scrolled before). The
+  // scrollbar's width is made up with padding, on the page and on bars
+  // fixed to the screen's edges, so nothing shifts sideways.
+  const FIXED_SEL = '.fixed-top, .fixed-bottom, .sticky-top';
+  // (Counted: a figure opened full size over a dialog locks it again.)
+  let scrollLocked = null;
+  let scrollLocks = 0;
+  function lockScroll() {
+    if (scrollLocks++) return;
+    const bar = Math.max(0, window.innerWidth - document.documentElement.clientWidth);
+    const els = [document.body, ...document.querySelectorAll(FIXED_SEL)];
+    scrollLocked = els.map((x) => [x, x.style.paddingRight]);
+    document.body.dataset.sbOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    if (bar) els.forEach((x) => { x.style.paddingRight = `${(parseFloat(getComputedStyle(x).paddingRight) || 0) + bar}px`; });
+  }
+  function unlockScroll() {
+    if (!scrollLocks || --scrollLocks || !scrollLocked) return;
+    scrollLocked.forEach(([x, pad]) => { x.style.paddingRight = pad; });
+    scrollLocked = null;
+    document.body.style.overflow = document.body.dataset.sbOverflow || '';
+    delete document.body.dataset.sbOverflow;
+  }
+  // Dialogs fade in while they slide down a little, and fade out again, as
+  // with Bootstrap's script on QB Reader (the .fade rules in Bootstrap's
+  // stylesheet; December 16, 2026: they appeared and went at once before).
+  // With reduced motion asked for, the stylesheet turns the motion off and
+  // they come and go at once.
+  const MODAL_FADE_MS = 300;
+  function reducedMotion() { return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches); }
+  // When a dialog closes, focus goes back to whatever had it before it
+  // opened (the Report link, the answer box), as with Bootstrap; a dialog
+  // that replaces another hands on the first one's.
+  let returnFocusTo = null;
+  function hide(el, replacing) {
     el = el || openModalEl;
     // Only the dialog that's open: a late close of one already replaced
     // mustn't take the open one's backdrop away.
     if (!el || el !== openModalEl) return;
-    el.classList.remove('show');
-    el.style.display = 'none';
-    el.setAttribute('aria-hidden', 'true');
-    if (backdrop) { backdrop.remove(); backdrop = null; }
-    document.body.classList.remove('modal-open');
     openModalEl = null;
+    el.classList.remove('show');
+    el.setAttribute('aria-hidden', 'true');
+    el.removeAttribute('aria-modal');
+    // (Not in the way of a click while it fades.)
+    el.style.pointerEvents = 'none';
+    const bd = backdrop;
+    backdrop = null;
+    if (bd) bd.classList.remove('show');
+    let finished = false;
+    const finish = () => {
+      if (finished) return;
+      finished = true;
+      clearTimeout(el._sbHideTimer);
+      el._sbHideTimer = null;
+      el._sbFinishHide = null;
+      if (el !== openModalEl) { el.style.display = 'none'; el.style.pointerEvents = ''; }
+      if (bd) bd.remove();
+      if (!openModalEl) document.body.classList.remove('modal-open');
+      unlockScroll();
+    };
+    el._sbFinishHide = finish;
+    if (reducedMotion()) finish(); else el._sbHideTimer = setTimeout(finish, MODAL_FADE_MS);
+    if (!replacing) {
+      const to = returnFocusTo;
+      returnFocusTo = null;
+      const here = document.activeElement;
+      // (Unless something else has been focused on purpose meanwhile.)
+      if (to && to !== document.body && to.isConnected && typeof to.focus === 'function' && (!here || here === document.body || el.contains(here))) to.focus({ preventScroll: true });
+    }
     el.dispatchEvent(new CustomEvent('sb-modal-hidden'));
   }
+  function hideModal(el) { hide(el, false); }
   function showModal(el) {
-    if (openModalEl) hideModal(openModalEl);
+    if (openModalEl) hide(openModalEl, true);
+    else returnFocusTo = document.activeElement;
+    // Shown again while still fading out: that fade ends here.
+    if (el._sbFinishHide) el._sbFinishHide();
     backdrop = document.createElement('div');
-    backdrop.className = 'modal-backdrop show';
+    backdrop.className = 'modal-backdrop fade';
     document.body.appendChild(backdrop);
+    el.classList.add('fade');
     el.style.display = 'block';
+    el.style.pointerEvents = '';
     el.removeAttribute('aria-hidden');
     el.setAttribute('aria-modal', 'true');
     el.setAttribute('role', 'dialog');
-    el.classList.add('show');
     document.body.classList.add('modal-open');
+    lockScroll();
     openModalEl = el;
+    void el.offsetHeight; // (so the fade starts from hidden)
+    el.classList.add('show');
+    backdrop.classList.add('show');
     if (!el.dataset.sbModalWired) {
       el.dataset.sbModalWired = '1';
       el.addEventListener('click', (e) => {
         // (A [data-sb-static] dialog closes only by its own buttons.)
-        if ((e.target === el && !el.hasAttribute('data-sb-static')) || e.target.closest('[data-sb-dismiss]')) hideModal(el);
+        if (e.target === el && el.hasAttribute('data-sb-static')) bump(el);
+        else if (e.target === el || e.target.closest('[data-sb-dismiss]')) hideModal(el);
       });
     }
     // As Bootstrap (and QB Reader) do: focus the dialog itself, not its
@@ -153,9 +253,38 @@
     if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1');
     el.focus({ preventScroll: true });
   }
+  // A dialog only its own buttons close (an alert) grows a little and back
+  // when clicked outside or sent Esc, to say it's still waiting, as with
+  // Bootstrap's script (.modal-static in Bootstrap's stylesheet; December
+  // 16, 2026: nothing happened before). Not with reduced motion.
+  function bump(el) {
+    if (reducedMotion() || el.classList.contains('modal-static')) return;
+    el.classList.add('modal-static');
+    setTimeout(() => el.classList.remove('modal-static'), MODAL_FADE_MS);
+  }
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && openModalEl && !openModalEl.hasAttribute('data-sb-static')) { e.stopPropagation(); hideModal(openModalEl); }
+    if (e.key !== 'Escape' || !openModalEl) return;
+    e.stopPropagation();
+    if (openModalEl.hasAttribute('data-sb-static')) bump(openModalEl); else hideModal(openModalEl);
   }, true);
+  // Tab stays inside an open dialog, as with Bootstrap: focus that leaves it
+  // goes back to its first control (its last, going backwards with
+  // Shift+Tab). Until December 16, 2026 Tab went on to the page behind it.
+  const FOCUSABLE = 'a[href], button, input, textarea, select, details, [tabindex], [contenteditable="true"]';
+  function focusables(root) {
+    return [...root.querySelectorAll(FOCUSABLE)].filter((x) => !x.disabled && !x.matches('[tabindex^="-"]') && x.getClientRects().length && getComputedStyle(x).visibility !== 'hidden');
+  }
+  let tabbingBack = false;
+  document.addEventListener('keydown', (e) => { if (e.key === 'Tab') tabbingBack = e.shiftKey; }, true);
+  document.addEventListener('focusin', (e) => {
+    const m = openModalEl;
+    if (!m || m.contains(e.target)) return;
+    // (A figure opened full size over the dialog keeps its own focus.)
+    if (e.target.closest && e.target.closest('#sbLightbox')) return;
+    const items = focusables(m);
+    const to = !items.length ? m : (tabbingBack ? items[items.length - 1] : items[0]);
+    to.focus({ preventScroll: true });
+  });
 
   // A message in a dialog on the page, as QB Reader's alert modal: centred,
   // the text and an OK button, closed only by OK (or Enter / Space on it;
@@ -221,7 +350,7 @@
     });
   }
 
-  window.SBSite = { wireDropdown, setTheme, showModal, hideModal, modalOpen: () => !!openModalEl, alert: showAlert, confirm: showConfirm };
+  window.SBSite = { wireDropdown, setTheme, showModal, hideModal, modalOpen: () => !!openModalEl, lockScroll, unlockScroll, alert: showAlert, confirm: showConfirm };
 
   // The service worker (sw.js, beside the pages) keeps the question bank and
   // the site's files cached for repeat visits; see sw.js. It sits next to
@@ -287,15 +416,43 @@
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') closeAllDropdowns();
     });
+    // A menu closes when focus moves out of it and its toggle (Tab past its
+    // last item), as with Bootstrap's script (December 16, 2026; it stayed
+    // open before).
+    document.addEventListener('focusin', (e) => {
+      document.querySelectorAll('.dropdown-menu.show').forEach((menu) => {
+        if (menu.parentElement && !menu.parentElement.contains(e.target)) closeDropdown(menu);
+      });
+    });
 
-    // Collapsed (phone-width) navbar.
+    // Collapsed (phone-width) navbar. It slides open and shut, as with
+    // Bootstrap's script on QB Reader (December 16, 2026; it snapped open
+    // before), at once when reduced motion is asked for.
     const toggler = document.querySelector('[data-sb-collapse]');
     if (toggler) {
       const target = document.getElementById(toggler.getAttribute('data-sb-collapse'));
+      let open = target.classList.contains('show');
+      let timer = null;
       toggler.addEventListener('click', () => {
-        const open = !target.classList.contains('show');
-        target.classList.toggle('show', open);
+        open = !open;
         toggler.setAttribute('aria-expanded', open ? 'true' : 'false');
+        if (timer) { clearTimeout(timer); timer = null; }
+        const finish = () => {
+          timer = null;
+          target.classList.remove('collapsing');
+          target.classList.add('collapse');
+          target.classList.toggle('show', open);
+          target.style.height = '';
+        };
+        if (reducedMotion()) { finish(); return; }
+        // Measured as it is now, mid-slide included.
+        const from = target.getBoundingClientRect().height;
+        target.classList.remove('collapse', 'show');
+        target.classList.add('collapsing');
+        target.style.height = from + 'px';
+        void target.offsetHeight;
+        target.style.height = open ? target.scrollHeight + 'px' : '0px';
+        timer = setTimeout(finish, 350);
       });
     }
 

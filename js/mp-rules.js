@@ -342,6 +342,17 @@
     return attempts.some((a) => a.playerId === playerId);
   }
 
+  // Which question a player's Toggle Correct is on: the newest one in the
+  // room's log (newest first) they answered, or null. As on QB Reader, only
+  // your latest answer can be toggled; it keeps its badge through questions
+  // you don't answer, and loses it when you answer another (December 16,
+  // 2026; every past answer kept one before).
+  function latestOwnAnswerIdx(log, pid) {
+    if (!pid || !Array.isArray(log)) return null;
+    const e = log.find((x) => x && typeof x.idx === 'number' && Array.isArray(x.attempts) && x.attempts.some((a) => a && a.pid === pid));
+    return e ? e.idx : null;
+  }
+
   // Public lobbies: rooms with a fixed, well-known code that anyone can join
   // from the lobby list. There's no server to keep them open: the first
   // player in opens one, and like any room it lasts as long as anyone is in
@@ -365,5 +376,5 @@
     return publicLobbies(meta).find((l) => l.key === k) || null;
   }
 
-  global.SBMpRules = { cleanOwnerProof, cleanChatId, votekickThreshold, isKicked, KICK_BAN_MS, cleanRoomName, roomPeerId, ROOM_PREFIX, cleanHostMessage, canOverrideOwn, cleanPid, stillOffline, lastRestart, coordinatorOrder, pickCoordinator, acceptsCoordinator, pickBestConnected, worthHandingOff, MAX_TERM_STEP, publicLobbies, findPublicLobby, lobbySlug, LIMITS, RATE_MIN, RATE_MAX, RATE_DEFAULT, readingSpeed };
+  global.SBMpRules = { cleanOwnerProof, cleanChatId, votekickThreshold, isKicked, KICK_BAN_MS, cleanRoomName, roomPeerId, ROOM_PREFIX, cleanHostMessage, canOverrideOwn, latestOwnAnswerIdx, cleanPid, stillOffline, lastRestart, coordinatorOrder, pickCoordinator, acceptsCoordinator, pickBestConnected, worthHandingOff, MAX_TERM_STEP, publicLobbies, findPublicLobby, lobbySlug, LIMITS, RATE_MIN, RATE_MAX, RATE_DEFAULT, readingSpeed };
 })(typeof window !== 'undefined' ? window : globalThis);

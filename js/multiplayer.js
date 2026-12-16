@@ -1044,11 +1044,17 @@
     myLine.appendChild(link);
   }
 
-  // Your answers on earlier questions keep a link too (see hostOverridePast).
+  // Your latest answer keeps its link once the question is over, until you
+  // answer another (see hostOverridePast, SBMpRules.latestOwnAnswerIdx);
+  // older answers have none, as on QB Reader.
   function renderPastOverrideLinks() {
     if (!myState.pid) return;
+    // An answer on the question being read is your latest: no past link.
+    if (game.phase !== 'reveal' && (game.attempts || []).some((a) => a.playerId === myState.myId)) return;
+    const latest = SBMpRules.latestOwnAnswerIdx(game.log, myState.pid);
     (game.log || []).forEach((entry) => {
       if (!entry || typeof entry.idx !== 'number' || !Array.isArray(entry.attempts)) return;
+      if (entry.idx !== latest) return;
       if (entry.idx === game.index && game.phase === 'reveal') return; // the current question's own link
       const mine = entry.attempts.filter((a) => a.pid === myState.pid).pop();
       if (!mine) return;
@@ -1074,14 +1080,12 @@
     const r = game.lastRevealData;
     if (!r) { box.style.display = 'none'; return; }
     let html = '';
-    html += `<p class="ans-line mb-1">ANSWER: ${SBData.answerLineHTML(r.answerText, r.letter, r.accept, r.reject).replace(/^Answer: /, '')}</p>`;
+    html += `<p class="ans-line mb-1"><span class="ans-label">ANSWER:</span> ${SBData.answerLineHTML(r.answerText, r.letter, r.accept, r.reject).replace(/^Answer: /, '')}</p>`;
     box.innerHTML = html;
     // Once it's over, the label above the question links to the packet.
     SBPlay.linkQuestionInfo(document.getElementById('mpQuestionInfo'), game.question, r.sourceUrl || null, labelOpts());
     box.style.display = 'block';
     if (revealCtl && !revealCtl.isDone()) revealCtl.skipToEnd();
-    const qid = game.question.id;
-    SBPlay.headerStar(document.getElementById('mpQDisplay'), qid, () => SBPlay.repaintStars(historyEl(), qid));
   }
 
   /* ================= CHAT ================= */
@@ -2177,6 +2181,9 @@
     const req = hostPlayers.get(connId);
     const pid = req && req.pid;
     if (!pid) return;
+    // Only your latest answer can be toggled (SBMpRules.latestOwnAnswerIdx),
+    // and not once you've answered the question being read.
+    if (SBMpRules.latestOwnAnswerIdx(game.log, pid) !== idx || hostGame.gradesByConn.has(connId)) return;
     const att = entry.attempts.filter((a) => a.pid === pid).pop();
     if (!att) return;
     const nowCorrect = !att.correct;
@@ -4182,7 +4189,7 @@
         case 'p': doTogglePause(); return;
         case 'e': toggleSidebar(); return;
         case 'k': SBPlay.toggleLatest(historyEl()); return;
-        case 't': SBPlay.starLatest(historyEl(), document.getElementById('mpQDisplay')); return;
+        case 't': SBPlay.starLatest(historyEl()); return;
         case 'q': doOverride(); return;
         case 'enter': case '/': e.preventDefault(); showChatRow(); return;
         default:

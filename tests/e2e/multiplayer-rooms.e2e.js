@@ -3,7 +3,7 @@
 // and joining from the lobby, join messages, and the end of a set.
 const test = require('node:test');
 const assert = require('node:assert');
-const { chromium, startServer, newContext, joinRoom, openPage, untilReading } = require('./helpers');
+const { chromium, startServer, newContext, joinRoom, openPage, untilReading, unfocus } = require('./helpers');
 
 let server; let browser;
 test.before(async () => { server = await startServer(); browser = await chromium.launch(); });
@@ -85,7 +85,7 @@ test('with Allow skips off, nobody can skip, the owner included', async () => {
   assert.strictEqual(await g.locator('#mpNextBtn').isDisabled(), true, 'others can\'t skip');
   assert.strictEqual(await a.locator('#mpNextBtn').isDisabled(), true, 'nor can the owner');
   for (const p of [g, a]) {
-    await p.locator('body').click({ position: { x: 400, y: 300 } });
+    await unfocus(p);
     await p.keyboard.press('s');
   }
   await g.waitForTimeout(600);
@@ -110,7 +110,7 @@ test('with rebuzzes off, a wrong answer locks the owner out too', async () => {
   await g.waitForFunction(() => /Incorrect/.test(document.getElementById('mpHistory').textContent), null, { timeout: 10000 });
   await a.waitForTimeout(400);
   assert.strictEqual(await a.locator('#mpBuzzBtn').isDisabled(), true, 'the owner can\'t buzz again');
-  await a.locator('body').click({ position: { x: 400, y: 300 } });
+  await unfocus(a);
   await a.keyboard.press(' ');
   await a.waitForTimeout(600);
   assert.ok(await a.locator('#mpAnswerRow').evaluate((x) => x.classList.contains('d-none')), 'space didn\'t buzz either');
@@ -175,7 +175,7 @@ test('a room record that failed to save is saved again, until it goes through', 
   assert.deepStrictEqual(saves[1], saves[0], 'with the same record');
   // Once it's saved, an unchanged record isn't sent again.
   const settled = saves.length;
-  await a.locator('body').click({ position: { x: 400, y: 300 } });
+  await unfocus(a);
   await a.waitForTimeout(5000);
   assert.strictEqual(saves.length, settled);
   assert.deepStrictEqual(a.errors, []);
@@ -356,12 +356,12 @@ test('an answer on an earlier question can be claimed later: I was right on its 
   const g = await strangerIn(ctx, server.url, r); // its own player ID
   const gName = await g.evaluate(() => document.getElementById('mpUsername').value);
   await a.locator('#mpNextBtn').click(); await untilReading(a, g); await a.waitForTimeout(800);
-  await g.locator('body').click({ position: { x: 400, y: 300 } });
+  await unfocus(g);
   await g.keyboard.press(' '); await g.waitForTimeout(400);
   await g.keyboard.type('zzzz'); await g.keyboard.press('Enter'); await g.waitForTimeout(600);
   await a.keyboard.press('s'); await a.waitForTimeout(1200);
   // On to the next question: the first is past.
-  await a.locator('body').click({ position: { x: 400, y: 300 } });
+  await unfocus(a);
   await a.keyboard.press('n'); await a.waitForTimeout(1200);
   const scoreOf = (p) => p.$$eval('.mp-player-row', (rows, n) => {
     const row = rows.find((x) => x.querySelector('span') && x.querySelector('span').textContent.trim() === n);
@@ -391,6 +391,42 @@ test('an answer on an earlier question can be claimed later: I was right on its 
   await ctx.close();
 });
 
+test('only your latest answer keeps Toggle Correct, as on QB Reader; the room refuses an older one', async () => {
+  const ctx = await newContext(browser);
+  const r = room();
+  const a = await joinRoom(ctx, server.url, r);
+  const g = await strangerIn(ctx, server.url, r);
+  const answerWrong = async () => {
+    await untilReading(a, g); await a.waitForTimeout(800);
+    await unfocus(g);
+    await g.keyboard.press(' '); await g.waitForTimeout(400);
+    await g.keyboard.type('zzzz'); await g.keyboard.press('Enter'); await g.waitForTimeout(600);
+    await a.keyboard.press('s'); await a.waitForTimeout(1200);
+  };
+  const next = async () => { await unfocus(a); await a.keyboard.press('n'); await a.waitForTimeout(1200); };
+  const links = () => g.$$eval('#mpHistory .mp-past-override, #mpHistory .mp-inline-override', (xs) => xs.map((x) => x.closest('li').dataset.buzzQ));
+  await a.locator('#mpNextBtn').click();
+  await answerWrong();
+  const first = await g.evaluate(() => String(document.querySelector('#mpHistory li[data-buzz-q]').dataset.buzzQ));
+  await next();
+  await answerWrong();
+  const second = await g.evaluate(() => String(document.querySelector('#mpHistory li[data-buzz-q]').dataset.buzzQ));
+  assert.notStrictEqual(first, second);
+  assert.deepStrictEqual(await links(), [second], 'the second answer has it; the first has lost it');
+  // A question you don't answer leaves it on your latest answer.
+  await next();
+  await a.keyboard.press('s'); await a.waitForTimeout(1200);
+  assert.deepStrictEqual(await links(), [second]);
+  // A message asking to toggle the older answer is refused by the room.
+  const score = () => a.$$eval('.mp-player-row .badge', (xs) => xs.map((x) => x.textContent).join(','));
+  const before = await score();
+  await g.evaluate((idx) => window.__sendAll({ type: 'overridePast', idx: Number(idx) }), first);
+  await a.waitForTimeout(1000);
+  assert.strictEqual(await score(), before);
+  assert.deepStrictEqual([...a.errors, ...g.errors], []);
+  await ctx.close();
+});
+
 test('"I was right" on an earlier question someone else got takes it from them (no penalty), and gives it back when undone', async () => {
   const ctx = await newContext(browser);
   const r = room();
@@ -398,7 +434,7 @@ test('"I was right" on an earlier question someone else got takes it from them (
   const g = await strangerIn(ctx, server.url, r);
   const [aName, gName] = [await myName(a), await myName(g)];
   await a.locator('#mpNextBtn').click(); await untilReading(a, g); await a.waitForTimeout(800);
-  await g.locator('body').click({ position: { x: 400, y: 300 } });
+  await unfocus(g);
   await g.keyboard.press(' '); await g.waitForTimeout(400);
   await g.keyboard.type('zzzz'); await g.keyboard.press('Enter'); await g.waitForTimeout(600);
   const reading = () => {
@@ -409,7 +445,7 @@ test('"I was right" on an earlier question someone else got takes it from them (
     return keys.size === 1 ? [...keys][0] : null;
   };
   await a.waitForFunction(reading, null, { timeout: 20000, polling: 250 });
-  await a.locator('body').click({ position: { x: 400, y: 300 } });
+  await unfocus(a);
   await a.keyboard.press(' '); await a.waitForTimeout(400);
   const answer = await a.evaluate(reading);
   await a.keyboard.type(answer); await a.keyboard.press('Enter'); await a.waitForTimeout(1000);
@@ -421,7 +457,7 @@ test('"I was right" on an earlier question someone else got takes it from them (
   const gBefore = await score(a, gName);
   assert.strictEqual(await score(a, aName), 4);
   // Next question: the first is past.
-  await a.locator('body').click({ position: { x: 400, y: 300 } });
+  await unfocus(a);
   await a.keyboard.press('n'); await a.waitForTimeout(1200);
   await g.waitForSelector('#mpHistory .mp-past-override', { timeout: 10000 });
   await g.locator('#mpHistory .mp-past-override').click();
@@ -467,7 +503,7 @@ test('a buzz during the reading is an Interrupt; changing the subjects again edi
   const a = await joinRoom(ctx, server.url, r);
   const g = await strangerIn(ctx, server.url, r);
   await a.locator('#mpNextBtn').click(); await untilReading(a, g); await a.waitForTimeout(800);
-  await g.locator('body').click({ position: { x: 400, y: 300 } });
+  await unfocus(g);
   await g.keyboard.press(' ');
   await a.waitForSelector('#live-buzz', { timeout: 10000 });
   assert.strictEqual(await a.locator('#live-buzz .badge').first().innerText(), 'Interrupt');

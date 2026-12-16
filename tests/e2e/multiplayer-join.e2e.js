@@ -5,7 +5,7 @@
 // settings are kept for the next time it opens.
 const test = require('node:test');
 const assert = require('node:assert');
-const { chromium, startServer, newContext, joinRoom } = require('./helpers');
+const { chromium, startServer, newContext, joinRoom, unfocus } = require('./helpers');
 
 let server; let browser;
 test.before(async () => { server = await startServer(); browser = await chromium.launch(); });
@@ -14,7 +14,7 @@ test.after(async () => { await browser.close(); await server.close(); });
 const room = () => 'e2e' + Math.random().toString(36).slice(2, 8);
 const timer = (p) => p.evaluate(() => document.getElementById('mpTimerFace').textContent + document.getElementById('mpTimerFraction').textContent);
 const paused = (p) => p.evaluate(() => document.getElementById('mpPauseBtn').getAttribute('aria-label') === 'Resume');
-const press = async (p, k) => { await p.locator('body').click({ position: { x: 400, y: 300 } }); await p.keyboard.press(k); await p.waitForTimeout(700); };
+const press = async (p, k) => { await unfocus(p); await p.keyboard.press(k); await p.waitForTimeout(700); };
 
 test('someone who comes in while the clock is paused sees the time left, not 0', async () => {
   const ctx = await newContext(browser);
@@ -290,7 +290,7 @@ async function roomAboutToHandOff(ctx, before) {
   return { a, g, b };
 }
 const roles = (ps) => Promise.all(ps.map((p) => p.evaluate(() => document.documentElement.dataset.mpRole)));
-const chat = async (p, text) => { await p.locator('body').click({ position: { x: 400, y: 300 } }); await p.keyboard.press('Enter'); await p.keyboard.type(text); await p.keyboard.press('Enter'); };
+const chat = async (p, text) => { await unfocus(p); await p.keyboard.press('Enter'); await p.keyboard.type(text); await p.keyboard.press('Enter'); };
 
 test('what players send while the game changes hands isn\'t lost', async () => {
   const ctx = await newContext(browser);

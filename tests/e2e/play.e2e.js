@@ -39,11 +39,10 @@ test('a question can be buzzed, graded and overridden', async () => {
   await page.keyboard.press('n');
   await page.waitForTimeout(400);
   assert.strictEqual(await page.locator('#questionLog > *').first().evaluate((x) => x.classList.contains('history-card')), true);
-  // The past line keeps its own link (not the current question's).
+  // Toggle Correct is only on the current question: the past line has none.
   const past = page.locator('#questionLog > li.answer-line').first();
-  assert.match(await past.innerText(), /^Correct definitely not the answer\s*Toggle Correct$/);
-  assert.strictEqual(await past.locator('#overrideBtn').count(), 0);
-  assert.strictEqual(await past.locator('.past-override').count(), 1);
+  assert.match(await past.innerText(), /^Correct definitely not the answer$/);
+  assert.strictEqual(await page.locator('#questionLog .badge:text-is("Toggle Correct")').count(), 0);
   assert.deepStrictEqual(page.errors, []);
   await ctx.close();
 });
@@ -64,14 +63,14 @@ test('history cards: k opens the latest, two quick clicks leave it closed, t sta
   await ctx.close();
 });
 
-test('t stars the question on screen once it is over, not the card below it', async () => {
+test('the question on screen has no star; t stars the newest card', async () => {
   const { ctx, page } = await freshPlay();
   for (const k of ['n', 's', 'n', 's']) { await page.keyboard.press(k); await page.waitForTimeout(400); }
   const stars = () => page.evaluate(() => JSON.parse(localStorage.getItem('sb_bookmarks_v1') || '[]'));
-  const shown = await page.locator('#qDisplay .header-star .star-question').getAttribute('data-qid');
+  assert.strictEqual(await page.locator('#qDisplay .star-question').count(), 0, 'no star on the question over but not yet in the history');
+  const card = await page.locator('#questionLog .history-card .star-question').first().getAttribute('data-qid');
   await page.keyboard.press('t');
-  assert.deepStrictEqual(await stars(), [Number(shown)]);
-  assert.strictEqual(await page.locator('#qDisplay .header-star .star-question').getAttribute('aria-pressed'), 'true');
+  assert.deepStrictEqual(await stars(), [Number(card)]);
   await page.keyboard.press('t');
   assert.deepStrictEqual(await stars(), []);
   await ctx.close();
@@ -258,16 +257,12 @@ test('n starts and goes on but never skips; s only skips', async () => {
   await press('n');
   assert.strictEqual(await mode(), 'skip', 'n does not skip a question being read');
   assert.strictEqual(await page.locator('#revealBox').isVisible(), false);
-  assert.strictEqual(await page.locator('#qDisplay .header-star').count(), 0, 'no star while the question is read');
   await press('s');
   assert.strictEqual(await mode(), 'next', 's skips');
   assert.match(await page.locator('#revealBox').innerText(), /ANSWER:/);
   // A skip is a question seen, not an incorrect one.
   assert.match(await page.locator('#statline').innerText(), /^0\/0 with 1 question seen \(0 pts/);
-  // Once it's over, the question's star sits at the right of its header line.
-  await page.locator('#qDisplay .header-star .star-question').click();
-  assert.strictEqual(await page.locator('#qDisplay .header-star .star-question').getAttribute('aria-pressed'), 'true');
-  await page.locator('#qDisplay .header-star .star-question').click();
+  assert.strictEqual(await page.locator('#qDisplay .star-question').count(), 0, 'no star on the question on screen');
   await press('s');
   assert.strictEqual(await mode(), 'next', 's does not start the next question');
   assert.strictEqual(await page.locator('#questionInfo').innerText(), first);
@@ -384,27 +379,19 @@ test('the Database\'s year slider: a press to the right of two handles sitting t
   await ctx.close();
 });
 
-test('a past question\'s answer keeps an I was right / I was wrong link that flips it and the counts', async () => {
+test('a past question\'s answer has no Toggle Correct, only the current one does', async () => {
   const { ctx, page } = await freshPlay();
-  const stats = () => page.locator('#statline').innerText();
   await page.keyboard.press('n'); await page.waitForTimeout(500);
   await page.keyboard.press(' ');
   await page.keyboard.type('zzzz not the answer');
   await page.keyboard.press('Enter');
   await page.waitForTimeout(400);
-  assert.match(await stats(), /^0\/1 /);
+  assert.strictEqual(await page.locator('#overrideBtn').isVisible(), true);
   await page.locator('body').click({ position: { x: 5, y: 300 } });
   await page.keyboard.press('n'); await page.waitForTimeout(400);
-  // The first question is past: its line has its own link.
   const line = page.locator('#questionLog > li.answer-line').first();
-  assert.strictEqual(await line.locator('.past-override').innerText(), 'Toggle Correct');
-  assert.strictEqual(await line.locator('#overrideBtn').count(), 0);
-  await line.locator('.past-override').click();
-  assert.match(await stats(), /^1\/0 /);
-  assert.match(await line.innerText(), /^Correct zzzz not the answer\s*Toggle Correct$/);
-  await line.locator('.past-override').click();
-  assert.match(await stats(), /^0\/1 /);
-  assert.ok(await line.locator('.badge.bg-danger').count() === 1);
+  assert.match(await line.innerText(), /^Incorrect zzzz not the answer$/);
+  assert.strictEqual(await page.locator('#overrideBtn').isVisible(), false);
   assert.deepStrictEqual(page.errors, []);
   await ctx.close();
 });
@@ -464,6 +451,150 @@ test('"Report" comes after the answer: a selection from the question to the answ
   assert.match(await select('#revealBox'), /ANSWER:[\s\S]*Report\s*$/, 'Report can be selected, after the answer');
   await page.keyboard.press('n'); await page.waitForTimeout(500);
   assert.strictEqual(await page.evaluate(() => getSelection().toString()), '', 'the selection is let go for the new question');
+  assert.deepStrictEqual(page.errors, []);
+  await ctx.close();
+});
+
+test('the page behind a dialog or a full-size figure does not scroll', async () => {
+  const { ctx, page } = await freshPlay();
+  await page.evaluate(() => { const d = document.createElement('div'); d.style.height = '3000px'; document.body.appendChild(d); window.scrollTo(0, 100); });
+  const y = () => page.evaluate(() => Math.round(window.scrollY));
+  await page.evaluate(() => SBSite.alert('hi'));
+  await page.mouse.move(300, 100); await page.mouse.wheel(0, 800); await page.waitForTimeout(400);
+  assert.strictEqual(await y(), 100, 'not while the dialog is open');
+  await page.locator('#alert-modal-close').click();
+  await page.waitForFunction(() => document.body.style.overflow === '', null, { timeout: 2000 }); // (once it has faded out)
+  await page.mouse.wheel(0, 300); await page.waitForTimeout(400);
+  assert.ok(await y() > 100, 'and again once it closes');
+  const before = await y();
+  await page.evaluate(() => SBData.openLightbox('data:image/gif;base64,R0lGODlhAQABAAAAACw=', 'x'));
+  await page.mouse.wheel(0, 500); await page.waitForTimeout(400);
+  assert.strictEqual(await y(), before, 'not while a figure is open');
+  await page.keyboard.press('Escape');
+  assert.strictEqual(await page.evaluate(() => document.body.style.overflow), '');
+  assert.deepStrictEqual(page.errors, []);
+  await ctx.close();
+});
+
+test('dialogs keep Tab inside and give focus back when they close; they fade in and out', async () => {
+  const { ctx, page } = await freshPlay();
+  const active = () => page.evaluate(() => { const a = document.activeElement; return a ? (a.id || a.className) : ''; });
+  const inModal = () => page.evaluate(() => !!(document.activeElement && document.activeElement.closest('#confirm-modal')));
+  await page.locator('#nextBtn').focus();
+  await page.evaluate(() => { SBSite.confirm('Sure?'); });
+  for (let i = 0; i < 8; i++) {
+    await page.keyboard.press('Tab');
+    const where = await page.evaluate(() => document.activeElement === document.body ? 'body' : (document.activeElement.closest('#confirm-modal') ? 'modal' : 'page'));
+    assert.notStrictEqual(where, 'page', 'Tab never reaches the page behind');
+  }
+  await page.keyboard.press('Shift+Tab');
+  assert.strictEqual(await inModal(), true);
+  await page.keyboard.press('Escape');
+  assert.strictEqual(await active(), 'nextBtn', 'focus is back where it was');
+  // It fades out, then is gone, backdrop and all.
+  assert.strictEqual(await page.evaluate(() => document.getElementById('confirm-modal').classList.contains('show')), false);
+  await page.waitForFunction(() => document.getElementById('confirm-modal').style.display === 'none' && !document.querySelector('.modal-backdrop'), null, { timeout: 2000 });
+  // A dialog shown again right away, before its fade is over, opens properly.
+  await page.evaluate(() => { SBSite.alert('one'); SBSite.hideModal(); SBSite.alert('two'); });
+  await page.waitForTimeout(500);
+  assert.strictEqual(await page.evaluate(() => getComputedStyle(document.getElementById('alert-modal')).display), 'block');
+  assert.strictEqual(await page.evaluate(() => document.querySelectorAll('.modal-backdrop').length), 1);
+  await page.locator('#alert-modal-close').click();
+  await page.waitForFunction(() => !document.querySelector('.modal-backdrop') && !document.body.classList.contains('modal-open') && document.body.style.overflow === '', null, { timeout: 2000 });
+  assert.deepStrictEqual(page.errors, []);
+  await ctx.close();
+});
+
+test('dropdowns from the keyboard: arrows step through the items, Esc gives focus back, Tab away closes them', async () => {
+  const { ctx, page } = await freshPlay();
+  const open = () => page.evaluate(() => !!document.querySelector('.navbar .dropdown-menu.show'));
+  const active = () => page.evaluate(() => document.activeElement.textContent.trim());
+  const toggle = page.locator('.navbar [data-sb-dropdown]').first(); // Database
+  const items = await toggle.evaluate((t) => [...t.parentElement.querySelectorAll('.dropdown-item')].map((x) => x.textContent.trim()));
+  const last = items[items.length - 1];
+  assert.ok(items.length >= 2, String(items));
+  await toggle.focus();
+  await page.keyboard.press('ArrowDown');
+  assert.strictEqual(await open(), true);
+  assert.strictEqual(await active(), items[0]);
+  await page.keyboard.press('ArrowDown');
+  assert.strictEqual(await active(), items[1]);
+  for (let i = 0; i < items.length; i++) await page.keyboard.press('ArrowDown');
+  assert.strictEqual(await active(), last, 'stops at the last item');
+  await page.keyboard.press('ArrowUp');
+  assert.strictEqual(await active(), items[items.length - 2]);
+  await page.keyboard.press('Escape');
+  assert.strictEqual(await open(), false);
+  assert.strictEqual(await active(), 'Database');
+  await page.keyboard.press('ArrowUp');
+  assert.strictEqual(await active(), last, 'from the toggle, ↑ goes to the last item');
+  for (let i = 0; i < 4; i++) await page.keyboard.press('Tab');
+  assert.strictEqual(await open(), false, 'closed once focus has left it');
+  assert.deepStrictEqual(page.errors, []);
+  await ctx.close();
+});
+
+test('the phone navbar slides open and shut', async () => {
+  const ctx = await newContext(browser, { viewport: { width: 400, height: 800 } });
+  const page = await openPage(ctx, server.url + 'about');
+  const nav = () => page.evaluate(() => { const t = document.querySelector('.navbar-collapse'); return { cls: t.className, h: t.getBoundingClientRect().height }; });
+  await page.locator('[data-sb-collapse]').click();
+  await page.waitForTimeout(100);
+  const mid = await nav();
+  assert.match(mid.cls, /collapsing/);
+  assert.ok(mid.h > 0, 'on its way open');
+  await page.waitForTimeout(500);
+  const full = await nav();
+  assert.match(full.cls, /\bcollapse show\b|\bshow\b/);
+  assert.ok(full.h > mid.h);
+  assert.strictEqual(await page.locator('[data-sb-collapse]').getAttribute('aria-expanded'), 'true');
+  await page.locator('[data-sb-collapse]').click();
+  await page.waitForTimeout(500);
+  assert.strictEqual((await nav()).h, 0);
+  assert.strictEqual(await page.locator('[data-sb-collapse]').getAttribute('aria-expanded'), 'false');
+  assert.deepStrictEqual(page.errors, []);
+  await ctx.close();
+});
+
+test('a full-size figure keeps Tab on its ✕ and gives focus back to the figure when it closes; Enter opens one', async () => {
+  const { ctx, page } = await freshPlay();
+  // A figure as the question panel shows one.
+  await page.evaluate(() => {
+    const q = SBData.questions.find((x) => x.images && x.images.length);
+    const strip = SBData.questionFigures(q);
+    strip.id = 'testFigures';
+    document.querySelector('main, body').prepend(strip);
+  });
+  const fig = page.locator('#testFigures img').first();
+  assert.strictEqual(await fig.getAttribute('tabindex'), '0');
+  await fig.focus();
+  await page.keyboard.press('Enter');
+  await page.waitForSelector('#sbLightbox');
+  for (let i = 0; i < 3; i++) await page.keyboard.press('Tab');
+  assert.strictEqual(await page.evaluate(() => document.activeElement.classList.contains('lightbox-close')), true, 'Tab stays on the ✕');
+  await page.keyboard.press('Escape');
+  assert.strictEqual(await page.locator('#sbLightbox').count(), 0);
+  assert.strictEqual(await page.evaluate(() => document.activeElement === document.querySelector('#testFigures img')), true, 'focus is back on the figure');
+  assert.strictEqual(await page.evaluate(() => document.body.style.overflow), '');
+  assert.deepStrictEqual(page.errors, []);
+  await ctx.close();
+});
+
+test('an alert clicked outside or sent Esc grows a little and back, and stays open', async () => {
+  const { ctx, page } = await freshPlay();
+  await page.evaluate(() => SBSite.alert('hi'));
+  await page.waitForTimeout(400);
+  const bumped = () => page.evaluate(() => document.getElementById('alert-modal').classList.contains('modal-static'));
+  await page.mouse.click(10, 10);
+  assert.strictEqual(await bumped(), true);
+  await page.waitForTimeout(500);
+  assert.strictEqual(await bumped(), false, 'and back');
+  await page.keyboard.press('Escape');
+  assert.strictEqual(await bumped(), true);
+  assert.strictEqual(await page.evaluate(() => SBSite.modalOpen()), true, 'still open');
+  await page.waitForTimeout(500);
+  await page.locator('#alert-modal-close').click();
+  assert.strictEqual(await page.evaluate(() => SBSite.modalOpen()), false);
   assert.deepStrictEqual(page.errors, []);
   await ctx.close();
 });
