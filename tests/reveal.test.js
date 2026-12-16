@@ -116,3 +116,17 @@ test('the buzz mark sits right after what had been read, for every word of a sam
   const q = questions[0];
   assert.strictEqual(SBData.buzzMarked(q, undefined).text, SBData.questionTextHTML(q));
 });
+
+test('nested and unbalanced groups render in one quick pass (December 16, 2026)', () => {
+  assert.strictEqual(render('2^(2^(2^2))'), '2<sup>2<sup>2<sup>2</sup></sup></sup>');
+  assert.strictEqual(render('e^{-x} and n^(1/ln(n))'), 'e<sup>-x</sup> and n<sup>1/ln(n)</sup>');
+  assert.strictEqual(render('x^(a{b)c}'), 'x<sup>a{b</sup>c}', 'a brace closed only outside the group is left as text');
+  assert.strictEqual(render('x^(1 + 2'), 'x^(1 + 2', 'never closed: left as typed');
+  // Thousands of groups, as only a hostile Multiplayer room could send:
+  // they used to overflow the stack (nested) or take seconds (unclosed).
+  const t0 = Date.now();
+  const deep = render('^('.repeat(20000) + 'x' + ')'.repeat(20000));
+  assert.strictEqual((deep.match(/<sup>/g) || []).length, 20000);
+  render('^{'.repeat(20000));
+  assert.ok(Date.now() - t0 < 1000, `${Date.now() - t0} ms`);
+});

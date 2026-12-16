@@ -175,28 +175,42 @@
     return (s == null ? '' : String(s)).replace(/[&<>"']/g, (c) => HTML_ESCAPES[c]);
   }
   // Parenthesized groups can nest ("2^(2^(2^2))", "n^(1/ln(n))"), which a
-  // single regex can't match, so they're found by paren counting and the
-  // inside is rendered recursively. An unbalanced group is left as text.
-  // LaTeX-style braces ("e^{-x}") are grouped the same way.
+  // single regex can't match, so each bracket is paired with its closing one
+  // by counting (round and curly brackets separately), and the groups are
+  // opened and closed in one pass. An unbalanced group is left as text.
+  // LaTeX-style braces ("e^{-x}") are grouped the same way. (It went into
+  // each group by calling itself until December 16, 2026: thousands of
+  // nested groups, which only a hostile Multiplayer room could send, ran out
+  // of stack, and thousands of unclosed ones took seconds.)
   const GROUP_CLOSE = { '(': ')', '{': '}' };
   function renderParenGroups(s) {
+    // closeAt[k]: where the bracket opened at k is closed (-1: never).
+    const closeAt = new Int32Array(s.length).fill(-1);
+    const open = { '(': [], '{': [] };
+    for (let k = 0; k < s.length; k++) {
+      const c = s[k];
+      if (c === '(' || c === '{') open[c].push(k);
+      else if (c === ')' || c === '}') {
+        const st = open[c === ')' ? '(' : '{'];
+        if (st.length) closeAt[st.pop()] = k;
+      }
+    }
     let out = '';
+    const groups = []; // the groups open here: { end, tag }
     let i = 0;
     while (i < s.length) {
+      const top = groups[groups.length - 1];
+      if (top && i === top.end) { out += `</${top.tag}>`; groups.pop(); i++; continue; }
       const c = s[i];
       const openCh = s[i + 1];
       if ((c === '^' || c === '_') && GROUP_CLOSE[openCh] && s[i - 1] !== c) {
-        const closeCh = GROUP_CLOSE[openCh];
-        let depth = 0;
-        let j = i + 1;
-        for (; j < s.length; j++) {
-          if (s[j] === openCh) depth++;
-          else if (s[j] === closeCh && --depth === 0) break;
-        }
-        if (j < s.length) {
+        const j = closeAt[i + 1];
+        // (A bracket closed only past the group it's in is unbalanced there.)
+        if (j > i && (!top || j < top.end)) {
           const tag = c === '^' ? 'sup' : 'sub';
-          out += `<${tag}>` + renderParenGroups(s.slice(i + 2, j)) + `</${tag}>`;
-          i = j + 1;
+          out += `<${tag}>`;
+          groups.push({ end: j, tag });
+          i += 2;
           continue;
         }
       }

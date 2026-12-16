@@ -480,3 +480,7 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Night: grey text (notes, placeholders, offline players) is a little lighter than QB Reader's, which was too faint to read comfortably.
 - Reporting a question: the "Question has been reported." popup closes by itself after 2 seconds, so it doesn't need a click.
 - Multiplayer: a vote kick that doesn't get enough votes in 30 seconds ends, and the room hears so; before, it stayed open for good, so a vote cast by mistake could never be taken back.
+- Multiplayer: buzzing is fair whatever each player's connection. A buzz is judged by when it was pressed, not when it reached the player running the game, whose own buzz used to win every close race.
+- Multiplayer: the player popover no longer shows a ping, as on QB Reader.
+- Multiplayer: a malformed message from the player running the game is ignored instead of leaving the room stuck for everyone, even after that player had gone.
+- Math with thousands of nested or unclosed brackets (which only a hostile Multiplayer room could send) shows at once instead of freezing or failing to show the question.

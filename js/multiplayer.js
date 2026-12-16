@@ -8,6 +8,14 @@
   // has been read through is never under this: a wrong answer given in the
   // last second still leaves the others time to buzz.
   const AFTER_BUZZ_MS = 5000;
+  // Fair buzzing (December 16, 2026): a buzz is judged by when it was
+  // pressed, not when it reached whoever runs the game. The question reaches
+  // a player half a round trip late and their buzz takes the other half to
+  // come back, so it was pressed about one round trip (their ping) before it
+  // arrived; whoever runs the game has none. Their own buzz used to win
+  // every close race. At most this much is allowed for, so a player who
+  // made their connection look slower would gain no more than this.
+  const MAX_BUZZ_LAG_MS = 350;
   const LETTERS = ['W', 'X', 'Y', 'Z'];
   const TYPING_THROTTLE_MS = 150;
   // Chat and events a newcomer gets on joining (with every finished question).
@@ -637,15 +645,16 @@
     // top, then the counts in grey pills and the rates as plain numbers,
     // each value at the right of its row (float-end). Points aren't
     // repeated here (they're on the player's row, as on QB Reader), nor is
-    // QB Reader's "Is Owner?" (the crown says so). Ping, which QB Reader
-    // doesn't show, comes last.
+    // QB Reader's "Is Owner?" (the crown says so). (A player's ping came
+    // last until December 16, 2026, when buzzing was made fair whatever the
+    // connection: see hostHandleBuzz. QB Reader doesn't show it either.)
     const pill = (v) => `<span class="float-end badge rounded-pill bg-secondary"><span class="badge-num">${escapeHtml(String(v))}</span></span>`;
     const plain = (v) => `<span class="float-end">${escapeHtml(String(v))}</span>`;
     playerPopover.querySelector('.popover-header').textContent = p.name;
     playerPopover.querySelector('.popover-body').innerHTML = '<ul class="list-group list-group-flush">' + [
       ['Correct', pill(p.correct || 0)], ['Incorrect', pill(p.incorrect || 0)], ['Negs', pill(p.negs || 0)],
       ['Accuracy', plain(heard ? Math.round((100 * (p.correct || 0)) / heard) + '%' : '-')], ['Celerity', plain((p.celN ? 1 - p.celSum / p.celN : 0).toFixed(3))],
-    ].concat(p.offline ? [] : [['Ping', plain(pingText(p))]]).map(([k, v]) => `<li class="list-group-item"><span>${k}</span>${v}</li>`).join('') + '</ul>';
+    ].map(([k, v]) => `<li class="list-group-item"><span>${k}</span>${v}</li>`).join('') + '</ul>';
     clearTimeout(popoverHideTimer);
     const appearing = playerPopover.hidden || !playerPopover.classList.contains('show');
     playerPopover.hidden = false;
@@ -654,20 +663,6 @@
       void playerPopover.offsetWidth; // start from transparent, then fade in
       playerPopover.classList.add('show');
     }
-  }
-  // The round trip between this player's browser and that player's, as the
-  // connection measures it (SBPeer's pings); on your own row, the round trip
-  // to whoever runs the game, which every buzz and answer goes through (0 ms
-  // when that's you).
-  function pingText(p) {
-    if (!mesh || !p.id) return '-';
-    if (p.id === myState.myId) {
-      if (myState.role === 'host') return '0 ms'; // the game runs in this browser
-      const v = coordinatorId ? mesh.rtt(coordinatorId) : null;
-      return v == null ? '-' : Math.round(v) + ' ms to the game';
-    }
-    const v = mesh.rtt(p.id);
-    return v == null ? '-' : Math.round(v) + ' ms';
   }
   // Where the popover goes, as Bootstrap's Popper places QB Reader's. It sits
   // on the page, not the screen, so scrolling carries it with the player's
@@ -1251,6 +1246,10 @@
     timerAnchorAt: null, timerRemainingAtAnchor: 0,
     paused: false, lastGrade: null, currentFull: null,
     buzzwindowRemainingMs: null,
+    // When the reading finished here, and when the time to buzz ran out
+    // (with the timer that ends the question once the slowest player's
+    // buzz could have arrived): see hostHandleBuzz.
+    readingEndedAt: null, closingAt: null, closingTimer: null,
     // Per-player grade record for the CURRENT question only (cleared each
     // new question) - connId -> { correct, delta, userText, buzzedDuringReading }.
     // Lets any player who buzzed this question override their OWN answer
@@ -1906,6 +1905,8 @@
     // someone joining later sees it in the same place among the chat.
     if (game.log[0] && !game.log[0].cardAt) game.log[0].cardAt = Date.now();
     hostGame.index++;
+    cancelBuzzRace();
+    hostGame.readingEndedAt = null;
     hostGame.buzzedConnId = null;
     hostGame.anyAttempt = false;
     hostGame.lockedOutIds = new Set();
@@ -1945,19 +1946,84 @@
   function hostStartBuzzWindow() {
     if (myState.role !== 'host' || hostGame.phase !== 'reading') return;
     hostGame.phase = 'buzzwindow';
+    hostGame.readingEndedAt = Date.now();
     host.broadcast({ type: 'phase', phase: 'buzzwindow' });
     applyPhaseLocal('buzzwindow');
     const full = hostGame.currentFull;
     let ms = full.qtype === 'bonus' ? BONUS_BUZZ_MS : TOSSUP_BUZZ_MS;
     // (After a wrong interrupt, the question read on to here.)
     if (hostGame.anyAttempt) ms = Math.max(ms, AFTER_BUZZ_MS);
-    hostRunTimer(ms, 'buzz', () => hostReveal());
+    hostRunTimer(ms, 'buzz', buzzWindowOver);
   }
 
+  // A player's lag: how long before their buzz reached this player it was
+  // pressed (their shortest recent round trip, see MAX_BUZZ_LAG_MS and
+  // SBPeer's minRtt). 0 for this player.
+  function buzzLag(id) {
+    if (id === myState.myId || !mesh) return 0;
+    const r = mesh.minRtt(id);
+    return typeof r === 'number' && r > 0 ? Math.min(r, MAX_BUZZ_LAG_MS) : 0;
+  }
+  // The longest lag among the players who could still buzz, but `except`:
+  // how long a buzz pressed now could take to get here.
+  function maxBuzzLag(except) {
+    let most = 0;
+    hostPlayers.forEach((p, id) => {
+      if (id !== except && !hostGame.lockedOutIds.has(id) && (id === myState.myId || (mesh && mesh.isUp(id)))) most = Math.max(most, buzzLag(id));
+    });
+    return most;
+  }
+  // The buzzes so far, before one is picked: { best, at, timer }, `at` the
+  // time the best one was pressed. Once the slowest player's buzz could no
+  // longer turn out to be earlier, the earliest one wins.
+  let buzzRace = null;
+  function cancelBuzzRace() {
+    if (buzzRace) clearTimeout(buzzRace.timer);
+    buzzRace = null;
+    clearTimeout(hostGame.closingTimer);
+    hostGame.closingTimer = null;
+    hostGame.closingAt = null;
+  }
   function hostHandleBuzz(connId) {
     if (hostGame.phase !== 'reading' && hostGame.phase !== 'buzzwindow') return;
+    if (hostGame.paused || hostGame.lockedOutIds.has(connId) || hostGame.buzzedConnId) return;
+    const at = Date.now() - buzzLag(connId);
+    // The time to buzz is up, and this one was pressed after it.
+    if (hostGame.closingAt != null && at >= hostGame.closingAt) return;
+    if (buzzRace) {
+      if (at >= buzzRace.at) return;
+      buzzRace.best = connId; buzzRace.at = at;
+    } else buzzRace = { best: connId, at, timer: null };
+    clearTimeout(buzzRace.timer);
+    const wait = buzzRace.at + maxBuzzLag(buzzRace.best) - Date.now();
+    if (wait > 0) buzzRace.timer = setTimeout(endBuzzRace, wait);
+    else endBuzzRace();
+  }
+  function endBuzzRace() {
+    const race = buzzRace;
+    cancelBuzzRace();
+    if (race) hostAcceptBuzz(race.best, race.at);
+  }
+  // The time to buzz ran out: buzzes pressed before then still count, so the
+  // answer waits for the slowest player's to arrive.
+  function buzzWindowOver() {
+    if (buzzRace) { endBuzzRace(); return; }
+    const wait = maxBuzzLag(null);
+    if (!wait) { hostReveal(); return; }
+    hostGame.closingAt = Date.now();
+    hostGame.closingTimer = setTimeout(() => {
+      hostGame.closingTimer = null;
+      if (buzzRace) endBuzzRace();
+      else if (hostGame.phase === 'buzzwindow') hostReveal();
+    }, wait);
+  }
+  // `at`: when the buzz was pressed (see hostHandleBuzz).
+  function hostAcceptBuzz(connId, at) {
+    if (hostGame.phase !== 'reading' && hostGame.phase !== 'buzzwindow') return;
     if (hostGame.lockedOutIds.has(connId) || hostGame.buzzedConnId) return;
-    hostGame.buzzedDuringReading = hostGame.phase === 'reading';
+    // During the reading, as the player saw it: the reading may have
+    // finished here since.
+    hostGame.buzzedDuringReading = hostGame.phase === 'reading' || (hostGame.readingEndedAt != null && at < hostGame.readingEndedAt);
     // If this buzz interrupted the buzz-in countdown (not the reading), bank
     // whatever time was left on it so a wrong answer can resume from there
     // instead of restarting the whole countdown from full duration.
@@ -1974,7 +2040,7 @@
     game.liveTypingText = ''; game.liveTypingFrom = null;
     const p = hostPlayers.get(connId);
     // Celerity: how much of the question had been read at this buzz.
-    const celerity = hostGame.buzzedDuringReading && revealCtl ? revealCtl.progress() : 1;
+    const celerity = hostGame.buzzedDuringReading && revealCtl ? revealCtl.progressAt(at) : 1;
     host.broadcast({ type: 'buzzAccepted', playerId: connId, playerName: p ? p.name : '?', celerity });
     applyBuzzLocal(connId, celerity);
     // If the answer timer runs out, submit whatever they'd typed so far
@@ -2053,7 +2119,7 @@
       // hostRunTimer) so picking up with, say, 12 of 20 seconds left shows a
       // partially-drained bar - the portion already spent before the first
       // buzz stays visibly "empty" - instead of rendering as a fresh full bar.
-      hostRunTimer(ms, 'buzz', () => hostReveal(), Math.max(fullDurationMs, ms));
+      hostRunTimer(ms, 'buzz', buzzWindowOver, Math.max(fullDurationMs, ms));
     }
   }
 
@@ -2215,6 +2281,7 @@
 
   function hostReveal() {
     clearHostTimer();
+    cancelBuzzRace();
     hostGame.phase = 'reveal';
     const full = hostGame.currentFull;
     const revealData = {
@@ -2314,6 +2381,8 @@
     if (hostGame.phase === 'lobby') return;
     hostGame.paused = !hostGame.paused;
     game.paused = hostGame.paused;
+    // Buzzes not yet decided are dropped: buzz again after the pause.
+    if (hostGame.paused && buzzRace) cancelBuzzRace();
     // Send the pause/resume flag itself before the tick below, so by the
     // time a client applies that tick it already knows whether to hold it
     // frozen or keep counting down from it.
@@ -2707,6 +2776,7 @@
   function followCoordinator(id, newTerm) {
     if (myState.role === 'host' && mesh) {
       clearHostTimer();
+      cancelBuzzRace();
       mesh.releaseDoor();
     }
     term = newTerm;
@@ -2930,7 +3000,7 @@
       if (!revealCtl || revealCtl.isDone()) hostStartBuzzWindow();
     } else if (hostGame.phase === 'buzzwindow') {
       const full = cur.qtype === 'bonus' ? BONUS_BUZZ_MS : TOSSUP_BUZZ_MS;
-      hostRunTimer(left('buzz') ?? full, 'buzz', () => hostReveal(), tick ? tick.totalMs : full);
+      hostRunTimer(left('buzz') ?? full, 'buzz', buzzWindowOver, tick ? tick.totalMs : full);
     } else if (hostGame.phase === 'answering') {
       const who = hostGame.buzzedConnId;
       if (who && hostPlayers.has(who)) hostRunTimer(left('answer') ?? ANSWER_MS, 'answer', () => answerTimeUp(who), ANSWER_MS);
@@ -3382,7 +3452,11 @@
     lobbyList = SBMpRules.publicLobbies(SBData.meta);
   }
 
-  function handleClientMessage(msg) {
+  function handleClientMessage(raw) {
+    // Whoever runs the game can be any player: only a cleaned copy of what
+    // they send is applied (see SBMpRules.cleanClientMessage).
+    const msg = SBMpRules.cleanClientMessage(raw, SBData.meta);
+    if (!msg) return;
     if (msg.type === 'handoff') { if (typeof msg.to === 'string' && msg.to) onHandoff(msg.to); return; }
     if (msg.type === 'lobby') {
       game.players = msg.players;
@@ -4005,7 +4079,7 @@
       if (activeFilterState.timer) {
         if (!hostGame.timer) {
           const full = hostGame.currentFull.qtype === 'bonus' ? BONUS_BUZZ_MS : TOSSUP_BUZZ_MS;
-          hostRunTimer(full, 'buzz', () => hostReveal());
+          hostRunTimer(full, 'buzz', buzzWindowOver);
         }
       } else if (hostGame.timer) {
         clearHostTimer();

@@ -138,6 +138,7 @@
     let runStart = null; // Date.now() when the current (unpaused) run started
     let tickTimer = null;
     let completeTimer = null;
+    let doneAt = null; // Date.now() when the reading finished on its own
 
     segments.forEach((s) => { s.el.textContent = ''; s._shown = 0; });
 
@@ -183,6 +184,7 @@
     function finish() {
       if (done) return;
       done = true;
+      if (!stopped) doneAt = Date.now();
       clearTimers();
       segments.forEach((s, i) => {
         if (s.html != null) s.el.innerHTML = s.html; else s.el.textContent = s.text;
@@ -251,6 +253,20 @@
       // heading (celerity is 1 minus this, as on QB Reader).
       progress() { return done || totalChars <= leadChars ? 1 : Math.max(0, shownChars - leadChars) / (totalChars - leadChars); },
       isPaused() { return paused; },
+      // How much was showing at an earlier moment (a Date.now() time), 0 to
+      // 1 as progress() is: how far into the question a player was when
+      // they buzzed, though their buzz reached whoever runs the game a
+      // moment later (see hostHandleBuzz in js/multiplayer.js).
+      progressAt(time) {
+        if (totalChars <= leadChars) return 1;
+        let units;
+        if (done) {
+          if (doneAt == null) return 1;
+          units = totalUnits - Math.max(0, doneAt - time) / msUnit;
+        } else if (paused || runStart == null) units = unitsBanked;
+        else units = unitsBanked + Math.max(0, time - runStart) / msUnit;
+        return Math.max(0, Math.min(1, (charsAt(units) - leadChars) / (totalChars - leadChars)));
+      },
       // How far the reading has got, in timing units (pass it back as
       // startUnits to resume another reveal of the same text there).
       units() { return done ? totalUnits : elapsedUnits(); },
