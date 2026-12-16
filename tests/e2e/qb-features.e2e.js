@@ -339,26 +339,3 @@ test('Database: Exact words finds whole words only, marks only them, and a wrong
   await ctx.close();
 });
 
-test('Play: I was right on an earlier question changes its community-stats play, already sent, by the key sent with it', async () => {
-  const { ctx, plays, changes } = await statsContext({ heard: 0 });
-  const page = await openPage(ctx, server.url + 'solo');
-  await page.waitForFunction(() => /match your settings(?! so far)/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
-  await page.keyboard.press('n'); await page.waitForTimeout(500);
-  await page.keyboard.press(' ');
-  await page.keyboard.type('zzzz not the answer');
-  await page.keyboard.press('Enter');
-  await page.waitForTimeout(300);
-  await page.locator('body').click({ position: { x: 5, y: 300 } });
-  await page.keyboard.press('n'); await page.waitForTimeout(800);
-  assert.strictEqual(plays.length, 1, 'the first play was sent when the next question started');
-  assert.match(plays[0].p_key, /^[0-9a-f]{36}$/, 'with its key');
-  assert.ok(['incorrect', 'neg'].includes(plays[0].p_result));
-  await page.locator('#questionLog .past-override').first().click();
-  await page.waitForTimeout(500);
-  assert.strictEqual(changes.length, 1);
-  assert.strictEqual(changes[0].p_key, plays[0].p_key);
-  assert.strictEqual(changes[0].p_result, 'correct');
-  assert.ok(typeof changes[0].p_celerity === 'number');
-  assert.deepStrictEqual(page.errors, []);
-  await ctx.close();
-});

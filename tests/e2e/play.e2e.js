@@ -39,11 +39,10 @@ test('a question can be buzzed, graded and overridden', async () => {
   await page.keyboard.press('n');
   await page.waitForTimeout(400);
   assert.strictEqual(await page.locator('#questionLog > *').first().evaluate((x) => x.classList.contains('history-card')), true);
-  // The past line keeps its own link (not the current question's).
+  // Toggle Correct is only on the current question: the past line has none.
   const past = page.locator('#questionLog > li.answer-line').first();
-  assert.match(await past.innerText(), /^Correct definitely not the answer\s*Toggle Correct$/);
-  assert.strictEqual(await past.locator('#overrideBtn').count(), 0);
-  assert.strictEqual(await past.locator('.past-override').count(), 1);
+  assert.match(await past.innerText(), /^Correct definitely not the answer$/);
+  assert.strictEqual(await page.locator('#questionLog .badge:text-is("Toggle Correct")').count(), 0);
   assert.deepStrictEqual(page.errors, []);
   await ctx.close();
 });
@@ -64,14 +63,14 @@ test('history cards: k opens the latest, two quick clicks leave it closed, t sta
   await ctx.close();
 });
 
-test('t stars the question on screen once it is over, not the card below it', async () => {
+test('the question on screen has no star; t stars the newest card', async () => {
   const { ctx, page } = await freshPlay();
   for (const k of ['n', 's', 'n', 's']) { await page.keyboard.press(k); await page.waitForTimeout(400); }
   const stars = () => page.evaluate(() => JSON.parse(localStorage.getItem('sb_bookmarks_v1') || '[]'));
-  const shown = await page.locator('#qDisplay .header-star .star-question').getAttribute('data-qid');
+  assert.strictEqual(await page.locator('#qDisplay .star-question').count(), 0, 'no star on the question over but not yet in the history');
+  const card = await page.locator('#questionLog .history-card .star-question').first().getAttribute('data-qid');
   await page.keyboard.press('t');
-  assert.deepStrictEqual(await stars(), [Number(shown)]);
-  assert.strictEqual(await page.locator('#qDisplay .header-star .star-question').getAttribute('aria-pressed'), 'true');
+  assert.deepStrictEqual(await stars(), [Number(card)]);
   await page.keyboard.press('t');
   assert.deepStrictEqual(await stars(), []);
   await ctx.close();
@@ -258,16 +257,12 @@ test('n starts and goes on but never skips; s only skips', async () => {
   await press('n');
   assert.strictEqual(await mode(), 'skip', 'n does not skip a question being read');
   assert.strictEqual(await page.locator('#revealBox').isVisible(), false);
-  assert.strictEqual(await page.locator('#qDisplay .header-star').count(), 0, 'no star while the question is read');
   await press('s');
   assert.strictEqual(await mode(), 'next', 's skips');
   assert.match(await page.locator('#revealBox').innerText(), /ANSWER:/);
   // A skip is a question seen, not an incorrect one.
   assert.match(await page.locator('#statline').innerText(), /^0\/0 with 1 question seen \(0 pts/);
-  // Once it's over, the question's star sits at the right of its header line.
-  await page.locator('#qDisplay .header-star .star-question').click();
-  assert.strictEqual(await page.locator('#qDisplay .header-star .star-question').getAttribute('aria-pressed'), 'true');
-  await page.locator('#qDisplay .header-star .star-question').click();
+  assert.strictEqual(await page.locator('#qDisplay .star-question').count(), 0, 'no star on the question on screen');
   await press('s');
   assert.strictEqual(await mode(), 'next', 's does not start the next question');
   assert.strictEqual(await page.locator('#questionInfo').innerText(), first);
@@ -384,27 +379,19 @@ test('the Database\'s year slider: a press to the right of two handles sitting t
   await ctx.close();
 });
 
-test('a past question\'s answer keeps an I was right / I was wrong link that flips it and the counts', async () => {
+test('a past question\'s answer has no Toggle Correct, only the current one does', async () => {
   const { ctx, page } = await freshPlay();
-  const stats = () => page.locator('#statline').innerText();
   await page.keyboard.press('n'); await page.waitForTimeout(500);
   await page.keyboard.press(' ');
   await page.keyboard.type('zzzz not the answer');
   await page.keyboard.press('Enter');
   await page.waitForTimeout(400);
-  assert.match(await stats(), /^0\/1 /);
+  assert.strictEqual(await page.locator('#overrideBtn').isVisible(), true);
   await page.locator('body').click({ position: { x: 5, y: 300 } });
   await page.keyboard.press('n'); await page.waitForTimeout(400);
-  // The first question is past: its line has its own link.
   const line = page.locator('#questionLog > li.answer-line').first();
-  assert.strictEqual(await line.locator('.past-override').innerText(), 'Toggle Correct');
-  assert.strictEqual(await line.locator('#overrideBtn').count(), 0);
-  await line.locator('.past-override').click();
-  assert.match(await stats(), /^1\/0 /);
-  assert.match(await line.innerText(), /^Correct zzzz not the answer\s*Toggle Correct$/);
-  await line.locator('.past-override').click();
-  assert.match(await stats(), /^0\/1 /);
-  assert.ok(await line.locator('.badge.bg-danger').count() === 1);
+  assert.match(await line.innerText(), /^Incorrect zzzz not the answer$/);
+  assert.strictEqual(await page.locator('#overrideBtn').isVisible(), false);
   assert.deepStrictEqual(page.errors, []);
   await ctx.close();
 });

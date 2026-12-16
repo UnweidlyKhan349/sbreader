@@ -359,7 +359,6 @@
     setPaused(false);
     cardPending();
     parkOverride();
-    addPastOverride(runtime.lastOutcome);
     hideSettingsOnPhone();
 
     session.index++;
@@ -617,7 +616,6 @@
     // Once it's over, the label above the question links to the packet.
     SBPlay.linkQuestionInfo(document.getElementById('questionInfo'), q, q.sourceUrl);
     box.style.display = 'block';
-    SBPlay.headerStar(document.getElementById('qDisplay'), q.id, () => SBPlay.repaintStars(document.getElementById('questionLog'), q.id));
 
     // Toggle Correct (QB Reader's badge; "I was wrong" / "I was right"
     // links until December 1, 2026) flips the grade either way.
@@ -679,22 +677,9 @@
     if (runtime.pendingCard) runtime.pendingCard.category = o.correct ? 'correct' : 'incorrect';
     showReveal();
   }
-  // Once the next question starts, a past answer's line keeps its own
-  // "I was wrong" / "I was right" link.
-  function addPastOverride(o) {
-    if (!o || !o.attempted) return;
-    const line = [...document.querySelectorAll('#questionLog > li.answer-line')].find((li) => li.dataset.serial === String(o.serial));
-    if (!line || line.querySelector('.past-override')) return;
-    const link = document.createElement('a');
-    link.href = '#';
-    link.className = 'badge text-light bg-primary clickable past-override';
-    link.setAttribute('role', 'button');
-    link.textContent = 'Toggle Correct';
-    const paint = () => { paintAnswerLine(line, o.correct, o.close); };
-    link.addEventListener('click', (e) => { e.preventDefault(); link.blur(); flipOutcome(o); paint(); });
-    paint();
-    line.appendChild(link);
-  }
+  // Toggle Correct is only on the current question's answer, as on QB
+  // Reader: once the next question starts, a past answer's line has none
+  // (removed on December 16, 2026; each past line kept its own link before).
 
   // The button skips while a question is being read, goes on once it's
   // answered, starts a session before there is one, and waits while you
@@ -803,7 +788,7 @@
         case 'p': togglePause(); return;
         case 'e': toggleSidebar(); return;
         case 'k': SBPlay.toggleLatest(log); return;
-        case 't': SBPlay.starLatest(log, document.getElementById('qDisplay')); return;
+        case 't': SBPlay.starLatest(log); return;
         case 'q': overrideGrading(); return;
         default:
       }

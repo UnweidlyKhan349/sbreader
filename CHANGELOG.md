@@ -482,3 +482,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Multiplayer: a vote kick that doesn't get enough votes in 30 seconds ends, and the room hears so; before, it stayed open for good, so a vote cast by mistake could never be taken back.
 - Play and Multiplayer: once a question is over, "ANSWER:" is in plain type; only the answer after it is bold.
 - Play and Multiplayer: each word of a question shows exactly when it's due, as on QB Reader; it could show up to 16 ms late before. The reading speed was already the same as QB Reader's.
+- Play and Multiplayer: the question on screen no longer has a star once it's over; it gets one in the history when the next question starts. `T` stars the newest question in the history.
+- Play: Toggle Correct is only on the current question's answer, as on QB Reader; a past answer's line no longer has one.

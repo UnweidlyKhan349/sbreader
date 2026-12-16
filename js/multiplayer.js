@@ -1080,8 +1080,6 @@
     SBPlay.linkQuestionInfo(document.getElementById('mpQuestionInfo'), game.question, r.sourceUrl || null, labelOpts());
     box.style.display = 'block';
     if (revealCtl && !revealCtl.isDone()) revealCtl.skipToEnd();
-    const qid = game.question.id;
-    SBPlay.headerStar(document.getElementById('mpQDisplay'), qid, () => SBPlay.repaintStars(historyEl(), qid));
   }
 
   /* ================= CHAT ================= */
@@ -4182,7 +4180,7 @@
         case 'p': doTogglePause(); return;
         case 'e': toggleSidebar(); return;
         case 'k': SBPlay.toggleLatest(historyEl()); return;
-        case 't': SBPlay.starLatest(historyEl(), document.getElementById('mpQDisplay')); return;
+        case 't': SBPlay.starLatest(historyEl()); return;
         case 'q': doOverride(); return;
         case 'enter': case '/': e.preventDefault(); showChatRow(); return;
         default:

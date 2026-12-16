@@ -167,31 +167,17 @@
   // k and t act on the newest card in a history list.
   function latestCard(list) { return list.querySelector('.history-card'); }
   function toggleLatest(list) { const c = latestCard(list); if (c) c.toggleOpen(); }
-  // t: the question on screen once it's over (its star by the header line),
-  // else the newest card.
-  function starLatest(list, displayEl) {
-    const current = displayEl && displayEl.querySelector('.header-star .star-question');
-    if (current) { current.click(); return; }
+  // t: the newest card. The question on screen has no star until it's in
+  // the history (its star by the header line was removed on December 16,
+  // 2026).
+  function starLatest(list) {
     const c = latestCard(list);
     if (c) c.querySelector('.star-question').click();
   }
   // Repaints every card's star for one question (it may be starred elsewhere).
   function repaintStars(list, qid) {
     list.querySelectorAll('.history-card').forEach((c) => { if (c.dataset.qid === String(qid) && c.paintStar) c.paintStar(); });
-    document.querySelectorAll('.header-star .star-question').forEach((a) => { if (a.dataset.qid === String(qid) && a.paint) a.paint(); });
   }
-  // Once a question is over, its star at the right of the "TOSS-UP Physics
-  // Multiple Choice" line. onChange(isBookmarked) lets the page repaint the
-  // question's card in the history.
-  function headerStar(displayEl, qid, onChange) {
-    displayEl.querySelectorAll('.header-star').forEach((el) => el.remove());
-    if (qid == null) return;
-    const wrap = document.createElement('span');
-    wrap.className = 'header-star';
-    wrap.appendChild(SBData.bookmarkButton(qid, onChange));
-    displayEl.prepend(wrap);
-  }
-
   /* ---------------- Question label ---------------- */
   // "AVES 2 RR 3 Toss-up 12" above the question ("... of 25" in a set). Once the question is over it links
   // to the packet (underlined, in the text colour) when there is one.
@@ -325,7 +311,7 @@
   }
 
   window.SBPlay = {
-    subjectButtons, packetSelect, historyCard, linkQuestionInfo, questionInfoLabel, toggleLatest, starLatest, repaintStars, headerStar, answerReportLink, addAnswerReport, releaseQuestionSelection, typingIn,
+    subjectButtons, packetSelect, historyCard, linkQuestionInfo, questionInfoLabel, toggleLatest, starLatest, repaintStars, answerReportLink, addAnswerReport, releaseQuestionSelection, typingIn,
     packetsOf, parsePacketNumbers,
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = window.SBPlay;
