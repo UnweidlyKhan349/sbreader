@@ -480,3 +480,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Night: grey text (notes, placeholders, offline players) is a little lighter than QB Reader's, which was too faint to read comfortably.
 - Reporting a question: the "Question has been reported." popup closes by itself after 2 seconds, so it doesn't need a click.
 - Multiplayer: a vote kick that doesn't get enough votes in 30 seconds ends, and the room hears so; before, it stayed open for good, so a vote cast by mistake could never be taken back.
+- Play and Multiplayer: once a question is over, "ANSWER:" is in plain type; only the answer after it is bold.
+- Play and Multiplayer: each word of a question shows exactly when it's due, as on QB Reader; it could show up to 16 ms late before. The reading speed was already the same as QB Reader's.

@@ -1074,7 +1074,7 @@
     const r = game.lastRevealData;
     if (!r) { box.style.display = 'none'; return; }
     let html = '';
-    html += `<p class="ans-line mb-1">ANSWER: ${SBData.answerLineHTML(r.answerText, r.letter, r.accept, r.reject).replace(/^Answer: /, '')}</p>`;
+    html += `<p class="ans-line mb-1"><span class="ans-label">ANSWER:</span> ${SBData.answerLineHTML(r.answerText, r.letter, r.accept, r.reject).replace(/^Answer: /, '')}</p>`;
     box.innerHTML = html;
     // Once it's over, the label above the question links to the packet.
     SBPlay.linkQuestionInfo(document.getElementById('mpQuestionInfo'), game.question, r.sourceUrl || null, labelOpts());

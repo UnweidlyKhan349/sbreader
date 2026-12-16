@@ -452,6 +452,8 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 
 .reveal-box { margin-top: .75rem; }
 .reveal-box .ans-line { font-weight: 700; margin-bottom: .25rem; }
+/* The "ANSWER:" label itself stays plain; only the answer is bold (December 16, 2026). */
+.reveal-box .ans-line .ans-label { font-weight: 400; }
 /* "(also accept: ...)" reads as part of the same answer statement, so it
    keeps the exact same color/weight/size as the "Answer: ..." text around
    it (inherit from the parent .ans-line/.a-text) instead of the old

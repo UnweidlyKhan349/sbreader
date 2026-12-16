@@ -611,7 +611,7 @@
     const outcome = runtime.lastOutcome;
     // Just the answer line: how you did is on your answer's line in the
     // history below.
-    const html = `<p class="ans-line mb-1">ANSWER: ${SBData.answerLineHTML(SBData.answerDisplayText(q), q.answer.letter, SBData.shownAccepts(q.answer), q.answer.reject).replace(/^Answer: /, '')}</p>`;
+    const html = `<p class="ans-line mb-1"><span class="ans-label">ANSWER:</span> ${SBData.answerLineHTML(SBData.answerDisplayText(q), q.answer.letter, SBData.shownAccepts(q.answer), q.answer.reject).replace(/^Answer: /, '')}</p>`;
     parkOverride();
     box.innerHTML = html;
     // Once it's over, the label above the question links to the packet.
