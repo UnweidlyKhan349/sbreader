@@ -1,6 +1,10 @@
 /* Refreshes each tournament's counts in data/meta.json from the bank:
-   count (questions), tossups, bonuses and packets (distinct round labels),
-   which the Set List shows, and the total. It also writes the number of
+   count (questions), tossups, bonuses and packets, which the Set List
+   shows, and the total. Packets are counted as the set's page lists them:
+   by the round label as shown (SBData.roundLabelFor), so two spellings of
+   one round ("Stanford DE 1" and "DE1") are one packet. (Until December 16,
+   2026 they were counted by the label as written, and the Set List said
+   21 packets for a set whose page listed 14.) It also writes the number of
    questions and tournaments into the home page (index.html, #tagline),
    which shows them without loading meta.json, and data/frequency.json,
    each subject's most frequent answers (SBData.frequencyList), so the
@@ -25,11 +29,11 @@ const FREQUENCY_LIMIT = 50;
 const { readBank } = require(path.join(ROOT, 'tools', 'bank.js'));
 const SBData = globalThis.SBData; // js/data.js, loaded by tools/bank.js
 
-function countsFor(packets) {
+function countsFor(packets, name) {
   const out = { count: 0, tossups: 0, bonuses: 0, packets: 0 };
   const labels = new Set();
   packets.forEach((p) => {
-    labels.add(p.rl || '');
+    labels.add(SBData.roundLabelFor({ tournament: name, roundLabel: p.rl, round: p.r }) || 'Unlabeled');
     p.q.forEach((q) => {
       out.count++;
       if (q.qt === 'tossup') out.tossups++;
@@ -58,7 +62,7 @@ function removedCount(slug) {
 function expectedMeta(meta) {
   const bank = new Map(readBank(meta).map((b) => [b.slug, b.packets]));
   const tournaments = meta.tournaments.map((t) => {
-    const out = { ...t, ...countsFor(bank.get(t.slug) || []), v: fileStamp(`data/bank/${t.slug}.json`) };
+    const out = { ...t, ...countsFor(bank.get(t.slug) || [], t.name), v: fileStamp(`data/bank/${t.slug}.json`) };
     delete out.removed; delete out.rv; delete out.all;
     const removed = removedCount(t.slug);
     if (removed) {
@@ -66,7 +70,7 @@ function expectedMeta(meta) {
       // What the set list shows: every question the packets have, played
       // or not (December 1, 2026).
       const rfile = path.join(ROOT, 'data', 'removed', t.slug + '.json');
-      const all = countsFor((bank.get(t.slug) || []).concat(JSON.parse(fs.readFileSync(rfile, 'utf8'))));
+      const all = countsFor((bank.get(t.slug) || []).concat(JSON.parse(fs.readFileSync(rfile, 'utf8'))), t.name);
       out.all = { packets: all.packets, tossups: all.tossups, bonuses: all.bonuses };
     }
     return out;

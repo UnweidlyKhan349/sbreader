@@ -484,3 +484,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Multiplayer: the player popover no longer shows a ping, as on QB Reader.
 - Multiplayer: a malformed message from the player running the game is ignored instead of leaving the room stuck for everyone, even after that player had gone.
 - Math with thousands of nested or unclosed brackets (which only a hostile Multiplayer room could send) shows at once instead of freezing or failing to show the question.
+- Set List: the packet counts of Stanford 2026, DVHS 2025, MOSFET 2024 and Mira Loma Question Database match their set pages. A round spelled two ways was counted twice, so the list promised packets that opened as "No such packet."
+- Packet pages: four questions that aren't played (CSBL 17, ESBOT 2 packets 11 and 13, ICSBT 3 packet 13) show their pictures again instead of a broken image.
