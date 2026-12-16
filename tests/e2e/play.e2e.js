@@ -555,3 +555,46 @@ test('the phone navbar slides open and shut', async () => {
   assert.deepStrictEqual(page.errors, []);
   await ctx.close();
 });
+
+test('a full-size figure keeps Tab on its ✕ and gives focus back to the figure when it closes; Enter opens one', async () => {
+  const { ctx, page } = await freshPlay();
+  // A figure as the question panel shows one.
+  await page.evaluate(() => {
+    const q = SBData.questions.find((x) => x.images && x.images.length);
+    const strip = SBData.questionFigures(q);
+    strip.id = 'testFigures';
+    document.querySelector('main, body').prepend(strip);
+  });
+  const fig = page.locator('#testFigures img').first();
+  assert.strictEqual(await fig.getAttribute('tabindex'), '0');
+  await fig.focus();
+  await page.keyboard.press('Enter');
+  await page.waitForSelector('#sbLightbox');
+  for (let i = 0; i < 3; i++) await page.keyboard.press('Tab');
+  assert.strictEqual(await page.evaluate(() => document.activeElement.classList.contains('lightbox-close')), true, 'Tab stays on the ✕');
+  await page.keyboard.press('Escape');
+  assert.strictEqual(await page.locator('#sbLightbox').count(), 0);
+  assert.strictEqual(await page.evaluate(() => document.activeElement === document.querySelector('#testFigures img')), true, 'focus is back on the figure');
+  assert.strictEqual(await page.evaluate(() => document.body.style.overflow), '');
+  assert.deepStrictEqual(page.errors, []);
+  await ctx.close();
+});
+
+test('an alert clicked outside or sent Esc grows a little and back, and stays open', async () => {
+  const { ctx, page } = await freshPlay();
+  await page.evaluate(() => SBSite.alert('hi'));
+  await page.waitForTimeout(400);
+  const bumped = () => page.evaluate(() => document.getElementById('alert-modal').classList.contains('modal-static'));
+  await page.mouse.click(10, 10);
+  assert.strictEqual(await bumped(), true);
+  await page.waitForTimeout(500);
+  assert.strictEqual(await bumped(), false, 'and back');
+  await page.keyboard.press('Escape');
+  assert.strictEqual(await bumped(), true);
+  assert.strictEqual(await page.evaluate(() => SBSite.modalOpen()), true, 'still open');
+  await page.waitForTimeout(500);
+  await page.locator('#alert-modal-close').click();
+  assert.strictEqual(await page.evaluate(() => SBSite.modalOpen()), false);
+  assert.deepStrictEqual(page.errors, []);
+  await ctx.close();
+});

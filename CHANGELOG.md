@@ -488,3 +488,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Every page: while a dialog (Report, Stats, an alert) or a full-size figure is open, the page behind it no longer scrolls.
 - Every page, from the keyboard, as with Bootstrap's script on QB Reader: Tab stays inside an open dialog instead of reaching the page behind it, and closing a dialog puts focus back where it was. In a dropdown (Database ▾, the theme menu, a player's menu), ↓ and ↑ step through the items, Esc puts focus back on its toggle, and moving focus out of it closes it.
 - Dialogs fade in, sliding down a little, and fade out; the ☰ menu on a phone slides open and shut, as on QB Reader. Nothing moves when the device asks for reduced motion.
+- A question's figure can be reached with Tab and opened full size with Enter. Full size, Tab stays on its ✕, and closing it puts focus back on the figure.
+- An alert that only its OK button closes grows a little and back when you click outside it or press Esc, as on QB Reader, so it's clear it's still waiting.

@@ -244,7 +244,8 @@
       el.dataset.sbModalWired = '1';
       el.addEventListener('click', (e) => {
         // (A [data-sb-static] dialog closes only by its own buttons.)
-        if ((e.target === el && !el.hasAttribute('data-sb-static')) || e.target.closest('[data-sb-dismiss]')) hideModal(el);
+        if (e.target === el && el.hasAttribute('data-sb-static')) bump(el);
+        else if (e.target === el || e.target.closest('[data-sb-dismiss]')) hideModal(el);
       });
     }
     // As Bootstrap (and QB Reader) do: focus the dialog itself, not its
@@ -252,8 +253,19 @@
     if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1');
     el.focus({ preventScroll: true });
   }
+  // A dialog only its own buttons close (an alert) grows a little and back
+  // when clicked outside or sent Esc, to say it's still waiting, as with
+  // Bootstrap's script (.modal-static in Bootstrap's stylesheet; December
+  // 16, 2026: nothing happened before). Not with reduced motion.
+  function bump(el) {
+    if (reducedMotion() || el.classList.contains('modal-static')) return;
+    el.classList.add('modal-static');
+    setTimeout(() => el.classList.remove('modal-static'), MODAL_FADE_MS);
+  }
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && openModalEl && !openModalEl.hasAttribute('data-sb-static')) { e.stopPropagation(); hideModal(openModalEl); }
+    if (e.key !== 'Escape' || !openModalEl) return;
+    e.stopPropagation();
+    if (openModalEl.hasAttribute('data-sb-static')) bump(openModalEl); else hideModal(openModalEl);
   }, true);
   // Tab stays inside an open dialog, as with Bootstrap: focus that leaves it
   // goes back to its first control (its last, going backwards with

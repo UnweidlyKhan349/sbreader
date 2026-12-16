@@ -6,7 +6,7 @@
 // and the room's flow are in multiplayer-rooms.e2e.js (run alongside).
 const test = require('node:test');
 const assert = require('node:assert');
-const { chromium, startServer, newContext, openPage, joinRoom, untilReading } = require('./helpers');
+const { chromium, startServer, newContext, openPage, joinRoom, untilReading, unfocus } = require('./helpers');
 
 let server; let browser;
 test.before(async () => { server = await startServer(); browser = await chromium.launch(); });
@@ -58,7 +58,7 @@ test('a wrong answer can be overridden, and taken back, on the buzz line', async
   const a = await joinRoom(ctx, server.url, r);
   const g = await joinRoom(ctx, server.url, r);
   await a.locator('#mpNextBtn').click(); await untilReading(a, g); await a.waitForTimeout(800);
-  await g.locator('body').click({ position: { x: 400, y: 300 } });
+  await unfocus(g);
   await g.keyboard.press(' '); await g.waitForTimeout(400);
   await g.keyboard.type('zzzz'); await g.keyboard.press('Enter'); await g.waitForTimeout(600);
   await a.keyboard.press('s'); await a.waitForTimeout(1200);
@@ -89,7 +89,7 @@ test('"I was right" after someone else was marked correct takes the question fro
   const g = await joinRoom(ctx, server.url, r);
   await a.locator('#mpNextBtn').click(); await untilReading(a, g); await a.waitForTimeout(800);
   // The guest interrupts and is wrong; the question reads on.
-  await g.locator('body').click({ position: { x: 400, y: 300 } });
+  await unfocus(g);
   await g.keyboard.press(' '); await g.waitForTimeout(400);
   await g.keyboard.type('zzzz'); await g.keyboard.press('Enter'); await g.waitForTimeout(600);
   // The other player buzzes and gives the key.
@@ -105,7 +105,7 @@ test('"I was right" after someone else was marked correct takes the question fro
     return keys.size === 1 ? [...keys][0] : null;
   };
   await a.waitForFunction(reading, null, { timeout: 20000, polling: 250 });
-  await a.locator('body').click({ position: { x: 400, y: 300 } });
+  await unfocus(a);
   await a.keyboard.press(' '); await a.waitForTimeout(400);
   const answer = await a.evaluate(reading);
   assert.ok(answer, 'the question being read was found');
@@ -140,7 +140,7 @@ test('chat shows the line as soon as the box opens, then the text as it is typed
   const r = room();
   const a = await joinRoom(ctx, server.url, r);
   const g = await joinRoom(ctx, server.url, r);
-  await g.locator('body').click({ position: { x: 400, y: 300 } });
+  await unfocus(g);
   await g.keyboard.press('Enter'); await g.waitForTimeout(500);
   assert.strictEqual(await a.locator('#mpHistory li.chat-live').count(), 1, 'the empty line shows');
   await g.keyboard.type('hello'); await g.waitForTimeout(500);
@@ -414,7 +414,7 @@ test('n starts and goes on but never skips; s only skips; the timer is at 0 afte
   const a = await joinRoom(ctx, server.url, r);
   const g = await joinRoom(ctx, server.url, r);
   const label = (p) => p.evaluate(() => document.getElementById('mpNextBtn').textContent);
-  const press = async (p, k) => { await p.locator('body').click({ position: { x: 400, y: 300 } }); await p.keyboard.press(k); await p.waitForTimeout(700); };
+  const press = async (p, k) => { await unfocus(p); await p.keyboard.press(k); await p.waitForTimeout(700); };
   const timer = (p) => p.evaluate(() => document.getElementById('mpTimerFace').textContent + document.getElementById('mpTimerFraction').textContent);
   await press(a, 's');
   assert.strictEqual(await label(a), 'Start', 's does not start the game');
@@ -460,7 +460,7 @@ test('a wrong answer in the last second of the buzz window leaves the others at 
   await a.locator('#mpNextBtn').click();
   // Read through: the buzz window is counting down.
   await a.waitForFunction(() => { const t = parseFloat(document.getElementById('mpTimerFace').textContent + document.getElementById('mpTimerFraction').textContent); return t > 0 && t < 3; }, null, { timeout: 60000, polling: 100 });
-  await g.locator('body').click({ position: { x: 400, y: 300 } });
+  await unfocus(g);
   await g.keyboard.press(' ');
   await g.waitForSelector('#mpAnswerInput:visible');
   await g.keyboard.type('zzzz'); await g.keyboard.press('Enter');
@@ -513,7 +513,7 @@ test('typing in the chat box is never a shortcut, also when a question starts mi
   const r = room();
   const a = await joinRoom(ctx, server.url, r);
   const g = await joinRoom(ctx, server.url, r);
-  await g.locator('body').click({ position: { x: 400, y: 300 } });
+  await unfocus(g);
   await g.keyboard.press('Enter'); await g.waitForTimeout(300);
   await g.keyboard.type('hello');
   // The other player starts a question while the guest is still typing.
@@ -553,7 +553,7 @@ test('a vote kick without enough votes runs out, the room hears so, and a new on
   const g = await joinRoom(ctx, server.url, r);
   // g needs a correct answer to vote kick: a wrong one, overridden.
   await a.locator('#mpNextBtn').click(); await untilReading(a, g); await a.waitForTimeout(800);
-  await g.locator('body').click({ position: { x: 400, y: 300 } });
+  await unfocus(g);
   await g.keyboard.press(' '); await g.waitForTimeout(400);
   await g.keyboard.type('zzzz'); await g.keyboard.press('Enter'); await g.waitForTimeout(600);
   await a.keyboard.press('s'); await a.waitForTimeout(1200);

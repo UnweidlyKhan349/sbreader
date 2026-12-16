@@ -312,7 +312,7 @@
     Object.assign(session, { correct: 0, incorrect: 0, skipped: 0, points: 0, celeritySum: 0, celerityCount: 0 });
     // The answer on screen was counted before the clear: overriding it now
     // changes its grade, not the fresh counts.
-    played.forEach((o) => { o.uncounted = true; });
+    if (runtime.lastOutcome) runtime.lastOutcome.uncounted = true;
     updateCounters();
   }
 
@@ -537,7 +537,7 @@
     // the deciding one (the win, or the last wrong answer) were interrupts.
     const before = win ? runtime.attempts : runtime.attempts.slice(0, -1);
     Object.assign(outcome, {
-      q, serial: runtime.serial,
+      q,
       fraction: runtime.buzzFraction,
       earlierInterrupts: before.filter((a) => a.early).length,
     });
@@ -559,7 +559,6 @@
     runtime.pendingCard = { q, category, userText: outcome.userText || '' };
     // (the handle lets an override change this answer later)
     if (window.SBAccount) outcome.account = SBAccount.recordAnswer(q, category, 'solo', accountExtra(outcome));
-    if (outcome.attempted) played.push(outcome);
     // For the question's community stats: how it went (a question skipped
     // before it was read through wasn't heard, so it isn't counted).
     if (window.SBQuestionStats && (outcome.attempted || runtime.readingDone)) {
@@ -648,13 +647,13 @@
     resolveQuestion();
   }
 
-  // "I was wrong" / "I was right": flips a graded answer, this question's
-  // or any earlier one's (from the link on its line in the history). The
-  // counts, points and celerity follow (unless Clear stats came since), and
-  // so does your account's record of it; a flip to right is logged for the
-  // grader (SBReports), and the question's community stats follow too
-  // (SBQuestionStats changes a play already sent).
-  const played = []; // every graded answer this page has shown
+  // Toggle Correct: flips the current question's grade. The counts, points
+  // and celerity follow (unless Clear stats came since), and so does your
+  // account's record of it; a flip to right is logged for the grader
+  // (SBReports), and the question's community stats play, not sent until
+  // the next question starts, takes the new result. (Until December 16,
+  // 2026 an earlier question's answer could be flipped too, changing a play
+  // already sent; Multiplayer still can, on your latest answer.)
   function flipOutcome(o) {
     if (!o.uncounted) {
       session.points -= pointsFor(o);
@@ -665,7 +664,6 @@
     o.correct = !o.correct;
     if (!o.uncounted) session.points += pointsFor(o);
     updateCounters();
-    // (the community stats too: sent or not, the play's handle changes it)
     if (o.stats) o.stats.change(playResult(o), celerityOf(o));
     if (o.account) o.account.update(o.correct ? 'correct' : 'incorrect', accountExtra(o));
     if (o.correct && window.SBReports) SBReports.logOverride(o.q, o.userText, 'solo');

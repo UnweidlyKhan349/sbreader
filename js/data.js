@@ -506,6 +506,11 @@
       img.className = 'q-figure';
       img.title = 'Click to enlarge';
       img.addEventListener('click', () => openLightbox(im.src, img.alt));
+      // Reachable with Tab, and Enter opens it, so the keyboard can enlarge a
+      // figure too, and focus has somewhere to come back to when it closes
+      // (December 16, 2026). Not Space: that's Buzz in Play and Multiplayer.
+      img.tabIndex = 0;
+      img.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); openLightbox(im.src, img.alt); } });
       // A figure that can't load (offline, and never shown on this device)
       // says so in its place, and is asked for again once the connection is
       // back.
@@ -535,7 +540,7 @@
   // button dismisses it.
   function openLightbox(src, alt) {
     const old = document.getElementById('sbLightbox');
-    if (old && old.sbDismiss) old.sbDismiss(); else if (old) old.remove();
+    if (old && old.sbDismiss) { old.sbReplaced = true; old.sbDismiss(); } else if (old) old.remove();
     const box = document.createElement('div');
     box.id = 'sbLightbox';
     box.className = 'lightbox';
@@ -550,24 +555,35 @@
     close.setAttribute('aria-label', 'Close');
     box.appendChild(img);
     box.appendChild(close);
-    // The page behind it doesn't scroll while it's open (December 16, 2026).
+    // The page behind it doesn't scroll while it's open, Tab stays on its ✕,
+    // and closing it puts focus back where it was, the figure that opened it
+    // (December 16, 2026), as a dialog does.
     const lock = window.SBSite && SBSite.lockScroll;
     let locked = false;
+    // (When one figure replaces another, the first one's place is kept.)
+    const back = old && old.sbBack ? old.sbBack : document.activeElement;
     function dismiss() {
       box.remove();
       document.removeEventListener('keydown', onKey, true);
+      document.removeEventListener('focusin', onFocus, true);
       if (locked) { locked = false; SBSite.unlockScroll(); }
+      if (box.sbReplaced) return;
+      const here = document.activeElement;
+      if (back && back !== document.body && back.isConnected && typeof back.focus === 'function' && (!here || here === document.body)) back.focus({ preventScroll: true });
     }
     // While it's open, keys belong to it: game shortcuts (Space to buzz,
     // N to skip) don't reach the page underneath.
     function onKey(e) {
-      if (e.key === 'Tab') return;
       e.stopPropagation();
+      if (e.key === 'Tab') { e.preventDefault(); close.focus(); return; }
       if (e.key === 'Escape') { e.preventDefault(); dismiss(); }
     }
+    function onFocus(e) { if (!box.contains(e.target)) close.focus(); }
     box.addEventListener('click', dismiss);
     document.addEventListener('keydown', onKey, true);
+    document.addEventListener('focusin', onFocus, true);
     box.sbDismiss = dismiss;
+    box.sbBack = back;
     document.body.appendChild(box);
     if (lock) { SBSite.lockScroll(); locked = true; }
     close.focus();
