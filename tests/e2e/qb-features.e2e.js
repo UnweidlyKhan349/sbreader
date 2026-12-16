@@ -193,7 +193,9 @@ test('a second alert or question opened over one answers the first, and waits fo
     const second = SBSite.confirm('b?');
     const firstAnswer = await first;
     document.getElementById('confirm-modal-ok').click();
-    return { whileOpen, after: log, firstAnswer, secondAnswer: await second, backdrops: document.querySelectorAll('.modal-backdrop').length, open: SBSite.modalOpen() };
+    const secondAnswer = await second;
+    await new Promise((res) => setTimeout(res, 500)); // (the fade out)
+    return { whileOpen, after: log, firstAnswer, secondAnswer, backdrops: document.querySelectorAll('.modal-backdrop').length, open: SBSite.modalOpen() };
   });
   assert.deepStrictEqual(r, { whileOpen: ['one'], after: ['one', 'two'], firstAnswer: false, secondAnswer: true, backdrops: 0, open: false });
   await ctx.close();

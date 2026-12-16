@@ -2105,6 +2105,8 @@
       caretBtn.classList.remove('show');
       labelBtn.setAttribute('aria-expanded', 'false');
     }
+    // (Closed this way too when focus moves out of it: SBSite's closeDropdown.)
+    menu._sbClose = closeMenu;
     const toggle = () => { if (isOpen()) closeMenu(); else openMenu(); };
     labelBtn.addEventListener('click', () => { labelBtn.blur(); toggle(); });
     caretBtn.addEventListener('click', () => { caretBtn.blur(); toggle(); });
