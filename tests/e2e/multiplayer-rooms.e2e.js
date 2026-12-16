@@ -391,6 +391,42 @@ test('an answer on an earlier question can be claimed later: I was right on its 
   await ctx.close();
 });
 
+test('only your latest answer keeps Toggle Correct, as on QB Reader; the room refuses an older one', async () => {
+  const ctx = await newContext(browser);
+  const r = room();
+  const a = await joinRoom(ctx, server.url, r);
+  const g = await strangerIn(ctx, server.url, r);
+  const answerWrong = async () => {
+    await untilReading(a, g); await a.waitForTimeout(800);
+    await g.locator('body').click({ position: { x: 400, y: 300 } });
+    await g.keyboard.press(' '); await g.waitForTimeout(400);
+    await g.keyboard.type('zzzz'); await g.keyboard.press('Enter'); await g.waitForTimeout(600);
+    await a.keyboard.press('s'); await a.waitForTimeout(1200);
+  };
+  const next = async () => { await a.locator('body').click({ position: { x: 400, y: 300 } }); await a.keyboard.press('n'); await a.waitForTimeout(1200); };
+  const links = () => g.$$eval('#mpHistory .mp-past-override, #mpHistory .mp-inline-override', (xs) => xs.map((x) => x.closest('li').dataset.buzzQ));
+  await a.locator('#mpNextBtn').click();
+  await answerWrong();
+  const first = await g.evaluate(() => String(document.querySelector('#mpHistory li[data-buzz-q]').dataset.buzzQ));
+  await next();
+  await answerWrong();
+  const second = await g.evaluate(() => String(document.querySelector('#mpHistory li[data-buzz-q]').dataset.buzzQ));
+  assert.notStrictEqual(first, second);
+  assert.deepStrictEqual(await links(), [second], 'the second answer has it; the first has lost it');
+  // A question you don't answer leaves it on your latest answer.
+  await next();
+  await a.keyboard.press('s'); await a.waitForTimeout(1200);
+  assert.deepStrictEqual(await links(), [second]);
+  // A message asking to toggle the older answer is refused by the room.
+  const score = () => a.$$eval('.mp-player-row .badge', (xs) => xs.map((x) => x.textContent).join(','));
+  const before = await score();
+  await g.evaluate((idx) => window.__sendAll({ type: 'overridePast', idx: Number(idx) }), first);
+  await a.waitForTimeout(1000);
+  assert.strictEqual(await score(), before);
+  assert.deepStrictEqual([...a.errors, ...g.errors], []);
+  await ctx.close();
+});
+
 test('"I was right" on an earlier question someone else got takes it from them (no penalty), and gives it back when undone', async () => {
   const ctx = await newContext(browser);
   const r = room();

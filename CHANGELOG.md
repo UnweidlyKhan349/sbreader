@@ -484,3 +484,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Play and Multiplayer: each word of a question shows exactly when it's due, as on QB Reader; it could show up to 16 ms late before. The reading speed was already the same as QB Reader's.
 - Play and Multiplayer: the question on screen no longer has a star once it's over; it gets one in the history when the next question starts. `T` stars the newest question in the history.
 - Play: Toggle Correct is only on the current question's answer, as on QB Reader; a past answer's line no longer has one.
+- Multiplayer: Toggle Correct stays only on your latest answer, as on QB Reader: it carries on through questions you don't answer and moves when you answer another. Older answers no longer have one, and the room refuses a request to toggle them.

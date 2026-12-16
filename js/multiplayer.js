@@ -1044,11 +1044,17 @@
     myLine.appendChild(link);
   }
 
-  // Your answers on earlier questions keep a link too (see hostOverridePast).
+  // Your latest answer keeps its link once the question is over, until you
+  // answer another (see hostOverridePast, SBMpRules.latestOwnAnswerIdx);
+  // older answers have none, as on QB Reader.
   function renderPastOverrideLinks() {
     if (!myState.pid) return;
+    // An answer on the question being read is your latest: no past link.
+    if (game.phase !== 'reveal' && (game.attempts || []).some((a) => a.playerId === myState.myId)) return;
+    const latest = SBMpRules.latestOwnAnswerIdx(game.log, myState.pid);
     (game.log || []).forEach((entry) => {
       if (!entry || typeof entry.idx !== 'number' || !Array.isArray(entry.attempts)) return;
+      if (entry.idx !== latest) return;
       if (entry.idx === game.index && game.phase === 'reveal') return; // the current question's own link
       const mine = entry.attempts.filter((a) => a.pid === myState.pid).pop();
       if (!mine) return;
@@ -2175,6 +2181,9 @@
     const req = hostPlayers.get(connId);
     const pid = req && req.pid;
     if (!pid) return;
+    // Only your latest answer can be toggled (SBMpRules.latestOwnAnswerIdx),
+    // and not once you've answered the question being read.
+    if (SBMpRules.latestOwnAnswerIdx(game.log, pid) !== idx || hostGame.gradesByConn.has(connId)) return;
     const att = entry.attempts.filter((a) => a.pid === pid).pop();
     if (!att) return;
     const nowCorrect = !att.correct;
