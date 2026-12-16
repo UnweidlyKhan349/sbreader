@@ -1,6 +1,17 @@
 # SB Reader
 
-Static Science Bowl practice site (https://sbreader.org): plain HTML/CSS/JS, no build step, no framework, no server of its own. PeerJS and supabase-js come from jsDelivr at pinned versions; Bootstrap's stylesheet is a copy in `css/bootstrap.min.css` (5.3.8). Multiplayer is peer to peer (PeerJS); accounts, room lists and stats use Supabase (`supabase/schema.sql`). The README is the full reference (features, grading rules, data format, deploying); read the section you need rather than all of it.
+Static Science Bowl practice site (https://sbreader.org): plain HTML/CSS/JS, no build step, no framework, no server of its own. PeerJS and supabase-js come from jsDelivr at pinned versions; Bootstrap's stylesheet is a copy in `css/bootstrap.min.css` (5.3.8). Multiplayer is peer to peer (PeerJS); accounts, room lists and stats use Supabase (`supabase/schema.sql`). The README is the full reference (features, grading rules, data format, deploying), and `docs/` holds the rest; see "Before any change" below.
+
+## Before any change
+
+The owner's rule (December 16, 2026): **consult the README and the documentation before every change**, code or data, however small, and before saying how something works. Behavior and policy are written down there, and a change that looks like an obvious fix can break a rule in a section you didn't read.
+
+- Grep the README and `docs/` for the feature, file, setting or kind of question you're touching (`grep -n -i '<term>' README.md docs/*.md docs/audit/*.md tools/ingest/README.md`) and read every section that comes up, not just the first.
+- Always read the README section for the page or feature you change (Pages and features, Keyboard shortcuts, Architecture, Accounts, Deploying …).
+- Grading (`js/answer-check.js`): read all of "Answer grading" in the README.
+- Questions or data: read the README's Data format, Visual questions, Inclusion and duplicate policy, Text and notation conventions and Known limitations, and "Project conventions and hard-won lessons" at the end of `docs/data-history.md`. Ingestion: also `tools/ingest/README.md` and `docs/audit/HANDOFF.md`.
+- Multiplayer: read the README's Multiplayer, Multiplayer networking and Multiplayer relay sections.
+- If the docs and the code disagree, find out which is right, fix the other, and tell the owner.
 
 ## Layout
 
