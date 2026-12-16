@@ -34,19 +34,9 @@
     const rounds = meta.rounds && meta.rounds.length ? meta.rounds : [1];
     return {
       subjects: new Set((meta.subjects || []).map(keyOf)),
-      qtypes: new Set(meta.qtypes || []),
-      formats: new Set(meta.formats || []),
-      levels: new Set(meta.levels || ['hs', 'ms']),
-      visuals: new Set(['visual', 'text']),
       tournaments: new Set((meta.tournaments || []).map((t) => t.slug)),
       maxRound: Math.max(1, ...rounds),
-      years: yearsOf(meta),
     };
-  }
-  // The first and last of the tournaments' years.
-  function yearsOf(meta) {
-    const ys = (meta.tournaments || []).map((t) => parseInt(String(t.date || '').slice(0, 4), 10)).filter((y) => y > 0);
-    return ys.length ? [Math.min(...ys), Math.max(...ys)] : null;
   }
 
   // announceRounds: the sender let go of the round slider; the room says what
@@ -282,15 +272,6 @@
         const hi = Math.round(clampNumber(msg.roundRange[1], 1, known.maxRound, known.maxRound));
         roundRange = [Math.min(lo, hi), Math.max(lo, hi)];
       }
-      // A year range within the bank's years; the whole span means no limit.
-      let yearRange = null;
-      if (known.years && Array.isArray(msg.yearRange) && msg.yearRange.length === 2) {
-        const [first, last] = known.years;
-        const lo = Math.round(clampNumber(msg.yearRange[0], first, last, first));
-        const hi = Math.round(clampNumber(msg.yearRange[1], first, last, last));
-        yearRange = [Math.min(lo, hi), Math.max(lo, hi)];
-        if (yearRange[0] === first && yearRange[1] === last) yearRange = null;
-      }
       return {
         type,
         // Questions are always random ones matching the filters. (Reading a
@@ -308,13 +289,18 @@
         // Lock room from new players (as on QB Reader): private rooms only.
         locked: msg.locked === true && msg.isPublic === false,
         subjects: knownValues(msg.subjects, known.subjects),
-        qtypes: knownValues(msg.qtypes, known.qtypes),
-        formats: knownValues(msg.formats, known.formats),
-        levels: knownValues(msg.levels, known.levels),
-        visuals: knownValues(msg.visuals, known.visuals),
+        // A room has no toss-up/bonus, format, level or visual filter, and
+        // no year range (its slider was removed on November 25, 2026). A
+        // message that still carries one (an older copy of the page, or a
+        // crafted one) is not taken: the room would be left with a filter
+        // nobody in it can see or clear.
+        qtypes: [],
+        formats: [],
+        levels: [],
+        visuals: [],
         tournaments: knownValues(msg.tournaments, known.tournaments),
         roundRange,
-        yearRange,
+        yearRange: null,
         includeUnlabeled: msg.includeUnlabeled !== false,
         rate: readingSpeed(msg.rate),
         // The sender's count of its own changes, echoed back so it can tell

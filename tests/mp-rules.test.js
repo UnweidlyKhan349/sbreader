@@ -51,9 +51,12 @@ test('settings are limited to known values and clamped', () => {
     rate: 1e9,
   }, meta);
   assert.deepStrictEqual(m.subjects, ['math']);
+  // A room has no toss-up/bonus, format, level or visual filter: a message
+  // carrying one is not taken, or it would be a filter nobody can see.
   assert.deepStrictEqual(m.qtypes, []);
-  assert.deepStrictEqual(m.formats, ['SA']);
-  assert.deepStrictEqual(m.visuals, ['visual']);
+  assert.deepStrictEqual(m.formats, []);
+  assert.deepStrictEqual(m.levels, []);
+  assert.deepStrictEqual(m.visuals, []);
   assert.deepStrictEqual(m.tournaments, [meta.tournaments[0].slug]);
   assert.deepStrictEqual(m.roundRange, [1, Math.max(...meta.rounds)]);
   assert.strictEqual(m.includeUnlabeled, true);
@@ -203,14 +206,10 @@ test('vote kicks: QB Reader threshold, message shape and 30-minute ban', () => {
   assert.strictEqual(isKicked(kicked, null, now), false);
 });
 
-test('a room\'s year range stays within the bank\'s years; the whole span means every year', () => {
-  const ys = meta.tournaments.map((t) => parseInt(String(t.date).slice(0, 4), 10));
-  const [first, last] = [Math.min(...ys), Math.max(...ys)];
+test('a year range sent to a room is dropped (the room has no year slider since November 25, 2026)', () => {
   const year = (yearRange) => cleanHostMessage({ type: 'updateSettings', yearRange }, meta).yearRange;
-  assert.deepStrictEqual(year([2015, 2020]), [2015, 2020]);
-  assert.deepStrictEqual(year([2020, 2015]), [2015, 2020], 'swapped ends are put in order');
-  assert.deepStrictEqual(year([1000, 2020]), [first, 2020], 'clamped to the first year');
-  assert.strictEqual(year([first, last]), null);
+  assert.strictEqual(year([2015, 2020]), null);
+  assert.strictEqual(year([2020, 2015]), null);
   assert.strictEqual(year('2015-2020'), null);
   assert.deepStrictEqual(cleanHostMessage({ type: 'announceYears', yearRange: [1, 2] }, meta), { type: 'announceYears' });
 });

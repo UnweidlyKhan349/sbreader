@@ -2213,7 +2213,7 @@
     {"rl":"DE12","r":12,"u":"https://lebot.djiang.xyz/packets/ESBOT%202/DE12.pdf","n":1},
     {"rl":"DE8","r":8,"u":"https://lebot.djiang.xyz/packets/ESBOT%202/DE8.pdf","n":1},
     {"rl":"DE9","r":9,"u":"https://lebot.djiang.xyz/packets/ESBOT%202/DE9.pdf","n":1},
-    {"rl":"DE6","r":6,"n":1}]},
+    {"rl":"DE6","r":6,"u":"https://lebot.djiang.xyz/packets/ESBOT%202/DE6.pdf","n":1}]},
   {"slug":"evan-zhong-study-sets","name":"Evan Zhong Study Sets","packets":[
     {"rl":"Acid-Base Equilibria (Evan Zhong J8)","r":null,"u":"https://github.com/evanzhong/sciencebowl/blob/master/scripts/ParseByFolder/source/Evan%20Zhong%20J8_%20Acid-Base%20Equilibria%20%5B35%5D.txt","n":28},
     {"rl":"The Nucleus (Evan Zhong J3)","r":null,"u":"https://github.com/evanzhong/sciencebowl/blob/master/scripts/ParseByFolder/source/Evan%20Zhong%20J3_%20The%20Nucleus%20%5B35%5D.txt","n":32},
