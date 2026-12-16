@@ -4096,5 +4096,7 @@
 [
 {"i":96302,"m":0,"set":{"n":14},"sub":{"a":["t","l"]}}],
 [
-{"i":96305,"m":0,"set":{"n":19},"sub":{"a":["t","l"]}}]
+{"i":96305,"m":0,"set":{"n":19},"sub":{"a":["t","l"]}}],
+[
+{"i":94780,"m":0,"set":{"n":1577,"a.t":"E = cB","a.ac":["THE ELECTRIC FIELD AMPLITUDE IS c TIMES THE MAGNETIC FIELD AMPLITUDE"],"a.ax":["E/B = c"]}}]
 ]

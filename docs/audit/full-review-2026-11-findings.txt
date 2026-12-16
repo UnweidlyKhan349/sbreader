@@ -67420,3 +67420,29 @@
 126662|alt|I ;; statement I ;; 1
 126662|not|I and III ;; I and II
 126664|rm||two choices are correct: prolyl hydroxylase is an Fe(II)- and 2-oxoglutarate-dependent dioxygenase that needs both Fe2+ (W, its metal cofactor) and ascorbate (Z, which keeps the iron reduced); textbooks list both as required
+117354|alt|polar, nonpolar ;; polar and nonpolar
+117354|not|nonpolar; polar ;; polar; polar
+102444|alt|same, decreases by 1, increases ;; stays the same, decreases by 1, increases
+117099|alt|low ;; low boiling point
+117099|not|high boiling point ;; high
+27698|alt|L/4, F ;; L/4 and F
+27698|not|L/2; F ;; L/4; F/4
+112836|alt|e^(log_6(x))/(x*ln(6)) ;; e^(log_6 x)/(x ln(6))
+113047|alt|x<=-2 or x>=2, x!=3 ;; |x|>=2, x!=3
+89604|alt|125 m; 50 m/s ;; 125; 50
+100109|alt|car; 10 ;; the car, ten times
+100109|not|the truck; 10 times ;; the car; 100 times
+112436|alt|20 m/s at 30 degrees east of north ;; 20 m/s at 60 degrees north of east
+107595|alt|H2SO4
+113365|alt|none ;; zero
+113365|not|8 ;; 2
+117534|alt|conductivity
+117720|alt|polar
+3181|alt|I is krypton at -50 C, II is krypton at 0 C, III is argon at 0 C ;; krypton at -50, krypton at 0, argon at 0
+3181|not|I is argon at 0 C, II is krypton at 0 C, III is krypton at -50 C
+8107|alt|y, w, x ;; 1y 2w 3x
+8107|not|1 is W, 2 is Y, 3 is X
+8015|alt|undulator c and w, free electron laser d and x
+8015|not|undulator d and x, free electron laser c and w
+87678|alt|three-jet event ;; electron positron annihilation to quark antiquark and gluon ;; e+e- to q qbar g
+87678|not|electron-positron annihilation into a quark-antiquark pair

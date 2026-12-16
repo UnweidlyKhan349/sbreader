@@ -4,7 +4,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 
 | Tournament | Questions | Visual | Level |
 |---|---|---|---|
-| 2016 Question Exchange | 1,143 |  | hs |
+| 2016 Question Exchange | 1,144 |  | hs |
 | 2026 Texas Science Bowl Invitational | 642 |  | hs |
 | AVES 2 | 575 | 17 | hs |
 | AVES 2025 | 519 |  | hs |
@@ -21,7 +21,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | CLASH 2026 HS | 718 | 30 | hs |
 | CLASH 2026 MS | 429 | 10 | ms |
 | Clements 2025 | 499 |  | hs |
-| CSBL | 653 | 6 | hs |
+| CSBL | 654 | 6 | hs |
 | CSUB | 1,623 |  | hs |
 | CSUN Regional Practice Rounds | 23 |  | hs |
 | CUT 2026 | 625 |  | hs |
@@ -37,15 +37,15 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Earth and Space Scrimmage 2024 | 248 |  | hs |
 | Earth and Space Scrimmage 2025 | 337 |  | hs |
 | ESBOT 1 | 560 |  | hs |
-| ESBOT 2 | 589 | 30 | hs |
-| Evan Zhong Study Sets | 152 |  | hs |
+| ESBOT 2 | 591 | 30 | hs |
+| Evan Zhong Study Sets | 153 |  | hs |
 | Fall 2023 | 634 | 22 | hs |
 | FE!M 2025 | 595 | 5 | hs |
 | GWHS Rounds | 772 |  | hs |
 | HSBT 2026 | 639 | 27 | hs |
 | ICSBT 2 | 544 | 5 | hs |
 | ICSBT 2025 | 452 |  | hs |
-| ICSBT 3 | 518 | 10 | hs |
+| ICSBT 3 | 519 | 10 | hs |
 | IGNIS 2022 | 717 |  | hs |
 | ISBI 2025 | 331 |  | hs |
 | ISBL 2024 | 289 |  | hs |
@@ -59,7 +59,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | LOST 3 MS | 484 | 18 | ms |
 | MEHS Rounds | 759 |  | hs |
 | MHS Rounds | 823 |  | hs |
-| Mira Loma Question Database | 15,412 |  | hs |
+| Mira Loma Question Database | 15,422 |  | hs |
 | MIT 2020 | 596 |  | hs |
 | MIT 2021 | 596 |  | hs |
 | MIT 2022 | 647 |  | hs |
@@ -74,14 +74,14 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | MOSFET 2024 | 601 |  | hs |
 | Mosfet1 | 587 |  | hs |
 | National Chemistry Bowl Fall 2026 | 425 |  | hs |
-| National Ocean Sciences Bowl | 486 |  | hs |
+| National Ocean Sciences Bowl | 492 |  | hs |
 | NCB 2026 | 284 |  | hs |
-| NESB | 987 |  | hs |
+| NESB | 988 |  | hs |
 | NNHS Rounds 2020-21 | 776 |  | hs |
-| NSB MS Regs | 11,423 |  | ms |
-| NSB Nationals 2005 | 783 |  | hs |
+| NSB MS Regs | 11,426 |  | ms |
+| NSB Nationals 2005 | 784 |  | hs |
 | NSB Regionals 2002 Set B | 832 |  | hs |
-| NSB Regs | 11,985 |  | hs |
+| NSB Regs | 11,986 |  | hs |
 | NSBA1 | 716 | 31 | hs |
 | NSBA2 | 314 |  | hs |
 | NSBA4 | 480 |  | hs |
@@ -100,14 +100,14 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | SBST (Spring) | 609 |  | hs |
 | SCB 2025 | 476 | 1 | hs |
 | scibowl.com Submissions | 3,956 |  | hs |
-| ScibowlDB HW | 2,049 |  | hs |
+| ScibowlDB HW | 2,050 |  | hs |
 | Science Bowl Subject Sets 1991–93 | 3,230 |  | hs |
 | SMH 2025 | 507 | 11 | hs |
 | SMH 2026 | 617 | 17 | hs |
 | SSBT 2023 | 549 | 9 | hs |
 | Stanford 2025 | 642 |  | hs |
 | Stanford 2026 | 643 |  | hs |
-| Stuyvesant Question Bank | 2,135 |  | hs |
+| Stuyvesant Question Bank | 2,138 |  | hs |
 | Summer 2019 | 117 |  | hs |
 | Texas Sci Bowl 2025 | 648 |  | hs |
 | THUMB 2025 | 205 |  | hs |
@@ -119,4 +119,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 370 | 5 | hs |
 | WSBT | 453 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (115)** | **107,029** | **601** | |
+| **Total (115)** | **107,061** | **601** | |

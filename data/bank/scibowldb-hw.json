@@ -4096,5 +4096,7 @@
 {"rl":"Energy","r":null,"u":"https://scibowldb.com/tossup/6459","q":[
 {"i":96302,"s":"energy","f":"MC","qt":"tossup","n":14,"q":"What country produces the most coal?","c":{"W":"Australia","X":"China","Y":"Russia","Z":"United States"},"a":{"t":"China","l":"X"}}]},
 {"rl":"Energy","r":null,"u":"https://scibowldb.com/bonus/6468","q":[
-{"i":96305,"s":"energy","f":"MC","qt":"bonus","n":19,"q":"What country generates the greatest share of its electricity from wind power?","c":{"W":"Denmark","X":"Spain","Y":"Germany","Z":"United States"},"a":{"t":"Denmark","l":"W"}}]}
+{"i":96305,"s":"energy","f":"MC","qt":"bonus","n":19,"q":"What country generates the greatest share of its electricity from wind power?","c":{"W":"Denmark","X":"Spain","Y":"Germany","Z":"United States"},"a":{"t":"Denmark","l":"W"}}]},
+{"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7560","q":[
+{"i":94780,"s":"phys","f":"SA","qt":"tossup","n":1577,"q":"How are the amplitudes of the electric field and the magnetic field in light related?","a":{"t":"E = cB","ac":["THE ELECTRIC FIELD AMPLITUDE IS c TIMES THE MAGNETIC FIELD AMPLITUDE"],"ax":["E/B = c"]}}]}
 ]

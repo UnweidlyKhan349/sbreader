@@ -92,9 +92,6 @@
 {"rl": "Stuy EarthSpace", "r": null, "u": "https://scibowldb.com/tossup/5078","q":[
 {"i":96239,"s":"ess","f":"SA","qt":"tossup","n":54,"q":"What star has the greatest apparent magnitude?","a":{"t":"SUN"},"x":"Also asked in NSB Regs, where it is played (question 56010)"}
 ]},
-{"rl": "Stuy EarthSpace", "r": null, "u": "https://scibowldb.com/bonus/5088","q":[
-{"i":95815,"s":"ess","f":"SA","qt":"bonus","n":75,"q":"What does the Schwarzschild radius of a body represent?","a":{"t":"THE RADIUS WITHIN WHICH THE BODY'S MASS WOULD HAVE TO BE COMPRESSED TO FORM A BLACK HOLE","ac":["EVENT HORIZON RADIUS","RADIUS AT WHICH ESCAPE VELOCITY EQUALS THE SPEED OF LIGHT"]},"x":"The answer is an explanation, not a short answer"}
-]},
 {"rl": "Stuy Energy", "r": null, "u": "https://scibowldb.com/tossup/5118","q":[
 {"i":96244,"s":"phys","f":"MC","qt":"tossup","n":8,"q":"A metal coin and a plastic coin are heated to the same temperature. The two coins have the same size and shape, are dropped into the same tub of cold water at the same time, and are left for 30 seconds. Which coin will have the lower temperature?","c":{"W":"Metal coin","X":"Plastic coin","Y":"Both coins will have the same temperature","Z":"Cannot be determined"},"a":{"t":"Metal coin","l":"W"},"x":"Also asked in NSB MS Regs, where it is played (question 76673)"}
 ]},

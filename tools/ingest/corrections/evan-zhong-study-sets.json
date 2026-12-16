@@ -68,6 +68,7 @@
 {"i":117350,"m":3,"sub":{"a":["t","l"]}},
 {"i":117351,"m":4,"set":{"s":"phys","q":"Which of the following is false?"},"sub":{"a":["t","l"]}},
 {"i":117352,"m":5,"set":{"q":"Which of the following is the least accurate?"},"sub":{"a":["t","l"]}},
+{"i":117354,"m":7,"set":{"a.t":"POLAR; NONPOLAR","a.ac":["WHETHER THEIR MOLECULES ARE POLAR OR NONPOLAR"],"a.ax":["in that order"]}},
 {"i":117355,"m":8,"set":{"q":"What is the molecular mass of glucose with the molecular formula of C6H12O6?"},"sub":{"a":["t","l"]}},
 {"i":117356,"m":9,"sub":{"a":["t","l"]}},
 {"i":117357,"m":10,"set":{"s":"chem"}},

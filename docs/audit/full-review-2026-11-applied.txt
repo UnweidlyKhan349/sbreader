@@ -26591,3 +26591,14 @@
 126662|ac|statement I
 126654|rj|sqrt(6) only
 126664|rm|two choices are correct: prolyl hydroxylase is an Fe(II)- and 2-oxoglutarate-dependent dioxygenase that needs both Fe2+ (W, its metal cofactor) and ascorbate (Z, which keeps the iron reduced); textbooks list both as required
+102444|ac|same, decreases by 1, increases
+117099|ac|low
+3181|ac|I is krypton at -50 C, II is krypton at 0 C, III is argon at 0 C
+3181|ac|krypton at -50, krypton at 0, argon at 0
+8107|ac|1y 2w 3x
+87678|ac|electron positron annihilation to quark antiquark and gluon
+87678|ac|e+e- to q qbar g
+8015|rj|undulator d and x, free electron laser c and w
+98945|rmac|2
+98945|rmac|4 only
+98945|ac|2 AND 4 ONLY

@@ -8,9 +8,6 @@
 {"rl": "Round 12", "r": 12, "u": "https://scibowldb.com/bonus/3408","q":[
 {"i":89532,"s":"energy","f":"MC","qt":"bonus","n":8,"q":"Which is NOT an example of a record-based data model used in database development:","c":{"W":"relational model","X":"semantic data model","Y":"hierarchical model","Z":"pyramidal model"},"a":{"t":"semantic data model","l":"X"},"x":"Both semantic data model and pyramidal model are not record-based models, so two choices fit"}
 ]},
-{"rl": "Round 13", "r": 13, "u": "https://scibowldb.com/bonus/3444","q":[
-{"i":89604,"s":"phys","f":"SA","qt":"bonus","n":19,"q":"Assume a gravitational acceleration of 10 meters per second squared and negligible air resistance: If a worker drops a tool off a high rise building and the tool strikes the ground in 5 seconds, what is the height of the building and what is the tool’s speed when it hits the ground?","a":{"t":"BUILDING HEIGHT IS 125 METERS AND THE SPEED OF THE TOOL IS 50 METERS PER SECOND"},"x":"The answer is an explanation, not a short answer"}
-]},
 {"rl": "Round 16", "r": 16, "u": "https://scibowldb.com/tossup/3522","q":[
 {"i":89758,"s":"energy","f":"MC","qt":"tossup","n":22,"q":"Which of the following was introduced to the Americas from Africa:","c":{"W":"banana","X":"sweet potato","Y":"corn","Z":"lima bean"},"a":{"t":"banana","l":"W"},"x":"Energy trivia left out on December 13, 2026 (owner rule): crop introduced from Africa, history with no science"}
 ]},

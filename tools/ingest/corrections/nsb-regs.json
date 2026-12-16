@@ -4745,6 +4745,7 @@
 {"i":60586,"m":17,"set":{"a.t":"5","a.ax":["+5","5 cal/mol k"]}},
 {"i":60587,"m":18,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":60589,"m":20,"set":{"q":"Which of the following is the value of lim_(x → 0) (|x|)/x?","pg":5},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":60588,"m":19,"set":{"a.t":"AXIAL TILT AND ELLIPTICAL ORBIT","a.ac":["EARTH IS TILTED AND EARTH HAS A ELLIPTICAL ORBIT"],"a.ax":["AXIAL TILT AND ECCENTRICITY","OBLIQUITY AND ECCENTRICITY","TILT AND ECCENTRIC ORBIT"]}},
 {"i":60590,"m":21},
 {"i":60591,"m":22,"set":{"a.t":"A method of energy generation from the thermal gradient of ocean waters"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":60592,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

@@ -2284,5 +2284,7 @@
 [
 {"i":96047,"m":0,"set":{"n":96,"q":"It is known that 28 g of a certain ideal gas occupy 22.4 liters at standard conditions. What volume, in liters, does 42 g of this gas occupy at standard conditions?","a.t":"33.6","a.ax":["33.6 LITERS"]}}],
 [
-{"i":96048,"m":0,"set":{"n":97,"q":"If the force of a non-linear spring is defined as F(x) = 3x^2+2x+5, what is the work done on the spring if it's stretched to 3 meters from equilibrium?"}}]
+{"i":96048,"m":0,"set":{"n":97,"q":"If the force of a non-linear spring is defined as F(x) = 3x^2+2x+5, what is the work done on the spring if it's stretched to 3 meters from equilibrium?"}}],
+[
+{"i":95815,"m":0,"set":{"n":75,"a.t":"RADIUS OF THE EVENT HORIZON","a.ac":["THE RADIUS WITHIN WHICH THE BODY'S MASS WOULD HAVE TO BE COMPRESSED TO FORM A BLACK HOLE"],"a.ax":["EVENT HORIZON","EVENT HORIZON RADIUS","RADIUS AT WHICH ESCAPE VELOCITY EQUALS THE SPEED OF LIGHT"]}}]
 ]

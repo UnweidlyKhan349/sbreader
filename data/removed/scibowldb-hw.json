@@ -89,9 +89,6 @@
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7552","q":[
 {"i":96399,"s":"phys","f":"MC","qt":"bonus","n":1562,"q":"The wave nature of electrons was EXPERIMENTALLY verified by:","c":{"W":"Einstein","X":"Davisson and Germer","Y":"Balmer","Z":"Bohr"},"a":{"t":"Davisson and Germer","l":"X"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 92733)"}
 ]},
-{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/7560","q":[
-{"i":94780,"s":"phys","f":"SA","qt":"tossup","n":1577,"q":"How are the amplitudes of the electric field and the magnetic field in light related?","a":{"t":"THE ELECTRIC FIELD AMPLITUDE IS c TIMES THE MAGNETIC FIELD AMPLITUDE","ac":["E = cB","E/B = c"]},"x":"The answer is an explanation, not a short answer"}
-]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/7567","q":[
 {"i":94793,"s":"energy","f":"MC","qt":"tossup","n":1590,"q":"How many feet in a furlong?","c":{"W":"660","X":"250","Y":"100","Z":"8"},"a":{"t":"660","l":"W"},"x":"Energy trivia left out on December 13, 2026 (owner rule): furlong unit trivia"}
 ]},

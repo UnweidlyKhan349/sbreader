@@ -1564,5 +1564,7 @@
 [
 {"i":89813,"m":0,"set":{"n":25,"a.t":"alpha particle"},"sub":{"a":["t","l"]}}],
 [
-{"i":89814,"m":0,"set":{"n":25,"a.t":"355 METERS PER SECOND","a.ax":["353","357"]},"del":["a.ac"]}]
+{"i":89814,"m":0,"set":{"n":25,"a.t":"355 METERS PER SECOND","a.ax":["353","357"]},"del":["a.ac"]}],
+[
+{"i":89604,"m":0,"set":{"n":19,"a.t":"125 METERS; 50 METERS PER SECOND","a.ac":["BUILDING HEIGHT IS 125 METERS AND THE SPEED OF THE TOOL IS 50 METERS PER SECOND"],"a.ax":["in that order"]}}]
 ]
