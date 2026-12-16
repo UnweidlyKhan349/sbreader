@@ -1,7 +1,9 @@
 """Refreshes the question counts written in prose: the README's headline
-(questions, visual questions and their images, links that open at the page)
+(questions, visual questions and their images, links that open at the page,
+questions with no round number)
 and subject table, and docs/tournaments.md's per-tournament question and
-visual counts and totals, from the bank. Run after removing questions (tools/keycheck.js apply does).
+visual counts and totals, from the bank. Run after any change to the bank (tools/keycheck.js apply does);
+tests/readme-counts.test.js fails until it has been run.
 
   python3 tools/doc-counts.py"""
 import json, glob, re, collections, os
@@ -13,7 +15,7 @@ for p in glob.glob('data/bank/*.json'):
     slug = p.split('/')[-1][:-5]
     for r in json.load(open(p)):
         for q in r['q']:
-            qs.append(q); per[slug] += 1
+            qs.append(dict(q, r=r['r'])); per[slug] += 1
             if q.get('im'): vis[slug] += 1
 c = collections.Counter(q['s'] for q in qs)
 n = len(qs)
@@ -27,6 +29,9 @@ assert k == 1
 nv = sum(vis.values()); ni = sum(len(q['im']) for q in qs if q.get('im'))
 s, k = re.subn(r'including \*\*[\d,]+ visual questions\*\* whose figures \([\d,]+ images\)',
                f'including **{fmt(nv)} visual questions** whose figures ({fmt(ni)} images)', s); assert k == 1
+nu = sum(q['r'] is None for q in qs)
+s, k = re.subn(r'\([\d,]+ questions have no round number\)', f'({fmt(nu)} questions have no round number)', s); assert k == 1
+s, k = re.subn(r'\*\*Rounds still unlabeled on purpose\*\* \([\d,]+ questions\)', f'**Rounds still unlabeled on purpose** ({fmt(nu)} questions)', s); assert k == 1
 s, k = re.subn(r'and [\d,]+ of those links open the packet', f'and {fmt(pg)} of those links open the packet', s); assert k == 1
 for name, key in (('Biology', 'bio'), ('Earth & Space', 'ess'), ('Physics', 'phys'), ('Math', 'math'), ('Chemistry', 'chem'), ('Energy', 'energy')):
     s, k = re.subn(r'^\| %s \| [\d,]+ \|$' % re.escape(name), f'| {name} | {fmt(c[key])} |', s, flags=re.M); assert k == 1, name
