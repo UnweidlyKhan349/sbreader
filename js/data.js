@@ -535,7 +535,7 @@
   // button dismisses it.
   function openLightbox(src, alt) {
     const old = document.getElementById('sbLightbox');
-    if (old) old.remove();
+    if (old && old.sbDismiss) old.sbDismiss(); else if (old) old.remove();
     const box = document.createElement('div');
     box.id = 'sbLightbox';
     box.className = 'lightbox';
@@ -550,9 +550,13 @@
     close.setAttribute('aria-label', 'Close');
     box.appendChild(img);
     box.appendChild(close);
+    // The page behind it doesn't scroll while it's open (December 16, 2026).
+    const lock = window.SBSite && SBSite.lockScroll;
+    let locked = false;
     function dismiss() {
       box.remove();
       document.removeEventListener('keydown', onKey, true);
+      if (locked) { locked = false; SBSite.unlockScroll(); }
     }
     // While it's open, keys belong to it: game shortcuts (Space to buzz,
     // N to skip) don't reach the page underneath.
@@ -563,7 +567,9 @@
     }
     box.addEventListener('click', dismiss);
     document.addEventListener('keydown', onKey, true);
+    box.sbDismiss = dismiss;
     document.body.appendChild(box);
+    if (lock) { SBSite.lockScroll(); locked = true; }
     close.focus();
   }
 

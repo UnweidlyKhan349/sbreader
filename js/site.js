@@ -116,6 +116,30 @@
   // dialog close it.
   let openModalEl = null;
   let backdrop = null;
+  // While a dialog is open the page behind it doesn't scroll, as with
+  // Bootstrap's own script (December 16, 2026; it scrolled before). The
+  // scrollbar's width is made up with padding, on the page and on bars
+  // fixed to the screen's edges, so nothing shifts sideways.
+  const FIXED_SEL = '.fixed-top, .fixed-bottom, .sticky-top';
+  // (Counted: a figure opened full size over a dialog locks it again.)
+  let scrollLocked = null;
+  let scrollLocks = 0;
+  function lockScroll() {
+    if (scrollLocks++) return;
+    const bar = Math.max(0, window.innerWidth - document.documentElement.clientWidth);
+    const els = [document.body, ...document.querySelectorAll(FIXED_SEL)];
+    scrollLocked = els.map((x) => [x, x.style.paddingRight]);
+    document.body.dataset.sbOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    if (bar) els.forEach((x) => { x.style.paddingRight = `${(parseFloat(getComputedStyle(x).paddingRight) || 0) + bar}px`; });
+  }
+  function unlockScroll() {
+    if (!scrollLocks || --scrollLocks || !scrollLocked) return;
+    scrollLocked.forEach(([x, pad]) => { x.style.paddingRight = pad; });
+    scrollLocked = null;
+    document.body.style.overflow = document.body.dataset.sbOverflow || '';
+    delete document.body.dataset.sbOverflow;
+  }
   function hideModal(el) {
     el = el || openModalEl;
     // Only the dialog that's open: a late close of one already replaced
@@ -126,6 +150,7 @@
     el.setAttribute('aria-hidden', 'true');
     if (backdrop) { backdrop.remove(); backdrop = null; }
     document.body.classList.remove('modal-open');
+    unlockScroll();
     openModalEl = null;
     el.dispatchEvent(new CustomEvent('sb-modal-hidden'));
   }
@@ -140,6 +165,7 @@
     el.setAttribute('role', 'dialog');
     el.classList.add('show');
     document.body.classList.add('modal-open');
+    lockScroll();
     openModalEl = el;
     if (!el.dataset.sbModalWired) {
       el.dataset.sbModalWired = '1';
@@ -221,7 +247,7 @@
     });
   }
 
-  window.SBSite = { wireDropdown, setTheme, showModal, hideModal, modalOpen: () => !!openModalEl, alert: showAlert, confirm: showConfirm };
+  window.SBSite = { wireDropdown, setTheme, showModal, hideModal, modalOpen: () => !!openModalEl, lockScroll, unlockScroll, alert: showAlert, confirm: showConfirm };
 
   // The service worker (sw.js, beside the pages) keeps the question bank and
   // the site's files cached for repeat visits; see sw.js. It sits next to

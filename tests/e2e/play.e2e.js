@@ -454,3 +454,23 @@ test('"Report" comes after the answer: a selection from the question to the answ
   assert.deepStrictEqual(page.errors, []);
   await ctx.close();
 });
+
+test('the page behind a dialog or a full-size figure does not scroll', async () => {
+  const { ctx, page } = await freshPlay();
+  await page.evaluate(() => { const d = document.createElement('div'); d.style.height = '3000px'; document.body.appendChild(d); window.scrollTo(0, 100); });
+  const y = () => page.evaluate(() => Math.round(window.scrollY));
+  await page.evaluate(() => SBSite.alert('hi'));
+  await page.mouse.move(300, 100); await page.mouse.wheel(0, 800); await page.waitForTimeout(400);
+  assert.strictEqual(await y(), 100, 'not while the dialog is open');
+  await page.locator('#alert-modal-close').click();
+  await page.mouse.wheel(0, 300); await page.waitForTimeout(400);
+  assert.ok(await y() > 100, 'and again once it closes');
+  const before = await y();
+  await page.evaluate(() => SBData.openLightbox('data:image/gif;base64,R0lGODlhAQABAAAAACw=', 'x'));
+  await page.mouse.wheel(0, 500); await page.waitForTimeout(400);
+  assert.strictEqual(await y(), before, 'not while a figure is open');
+  await page.keyboard.press('Escape');
+  assert.strictEqual(await page.evaluate(() => document.body.style.overflow), '');
+  assert.deepStrictEqual(page.errors, []);
+  await ctx.close();
+});
