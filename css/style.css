@@ -759,3 +759,10 @@ html.mp-direct #lobbyScreen { display: none !important; }
 /* Database's subject chips match Play's subject toggles (December 14, 2026). */
 [data-bs-theme=dark] .chip[data-subject] { --chip-color: #e74c3c; }
 [data-bs-theme=dark] .chip[data-subject].active, [data-bs-theme=dark] .chip[data-subject].active:hover { color: #000; }
+/* Account usernames have no length limit (since December 16, 2026; 24
+   characters before). In the navbar your name stays on one line, cut off
+   with "…" (the whole name shows on hover), and where a page writes it out
+   a long name wraps, even one with no spaces, instead of pushing the page
+   sideways. */
+#account-link { max-width: 14rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#welcomeLine, #username-1, #username-2 { overflow-wrap: anywhere; }

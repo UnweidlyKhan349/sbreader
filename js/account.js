@@ -108,7 +108,9 @@
     // Starred Questions and Log out
     slot.className = 'nav-item';
     slot.innerHTML = `<a class="nav-link" href="${pageUrl('account')}" id="account-link"></a>`;
-    slot.querySelector('a').textContent = displayName();
+    const link = slot.querySelector('a');
+    link.textContent = displayName();
+    link.title = displayName(); // the whole name, when it's cut off
   }
 
   /* ---------------- Sync ---------------- */
