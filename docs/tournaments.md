@@ -39,7 +39,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | ESBOT 1 | 560 |  | hs |
 | ESBOT 2 | 591 | 30 | hs |
 | Evan Zhong Study Sets | 153 |  | hs |
-| Fall 2023 | 634 | 22 | hs |
+| Fall 2023 | 634 | 21 | hs |
 | FE!M 2025 | 595 | 5 | hs |
 | GWHS Rounds | 772 |  | hs |
 | HSBT 2026 | 639 | 27 | hs |
@@ -54,9 +54,9 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Lexington HS 2020-21 | 773 |  | hs |
 | Lexscibowl 2021 | 17 |  | hs |
 | LOST 1 | 644 | 34 | hs |
-| LOST 2 | 597 | 46 | hs |
-| LOST 3 HS | 568 | 18 | hs |
-| LOST 3 MS | 484 | 18 | ms |
+| LOST 2 | 597 | 43 | hs |
+| LOST 3 HS | 568 | 17 | hs |
+| LOST 3 MS | 484 | 17 | ms |
 | MEHS Rounds | 759 |  | hs |
 | MHS Rounds | 823 |  | hs |
 | Mira Loma Question Database | 15,422 |  | hs |
@@ -65,7 +65,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | MIT 2022 | 647 |  | hs |
 | MIT 2023 | 594 |  | hs |
 | MIT 2024 | 642 | 25 | hs |
-| MIT 2025 | 947 | 36 | hs |
+| MIT 2025 | 947 | 35 | hs |
 | MIT 2026 | 946 | 34 | hs |
 | MIT MS Study Guides | 34 |  | ms |
 | MNSBT 2024 | 647 |  | hs |
@@ -95,7 +95,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Prometheus 2021 | 814 |  | hs |
 | Random | 765 |  | hs |
 | Random Stuff | 345 |  | hs |
-| SBL | 1,237 | 44 | hs |
+| SBL | 1,237 | 42 | hs |
 | SBST | 637 |  | hs |
 | SBST (Spring) | 609 |  | hs |
 | SCB 2025 | 476 | 1 | hs |
@@ -103,7 +103,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | ScibowlDB HW | 2,050 |  | hs |
 | Science Bowl Subject Sets 1991–93 | 3,230 |  | hs |
 | SMH 2025 | 507 | 11 | hs |
-| SMH 2026 | 617 | 17 | hs |
+| SMH 2026 | 617 | 16 | hs |
 | SSBT 2023 | 549 | 9 | hs |
 | Stanford 2025 | 642 |  | hs |
 | Stanford 2026 | 643 |  | hs |
@@ -117,6 +117,6 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | University Prep | 49 |  | hs |
 | Walton Rounds | 768 |  | hs |
 | WISC 2021 | 370 | 5 | hs |
-| WSBT | 453 | 23 | hs |
+| WSBT | 453 | 22 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (115)** | **107,061** | **601** | |
+| **Total (115)** | **107,061** | **594** | |

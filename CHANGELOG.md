@@ -491,6 +491,8 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - A question's figure can be reached with Tab and opened full size with Enter. Full size, Tab stays on its ✕, and closing it puts focus back on the figure.
 - An alert that only its OK button closes grows a little and back when you click outside it or press Esc, as on QB Reader, so it's clear it's still waiting.
 - Stats: ↑ and ↓ move between the tabs as ← and → do, and Home and End go to the first and last tab, as with Bootstrap's script.
+- Multiplayer: a room no longer takes a year range (or a toss-up/bonus, format, level or visual filter) from a player's settings change. The room has no control for any of them, so one sent by an older copy of the page became a filter nobody in the room could see or clear.
+- ESBOT 2 DE6 Bonus 11 (x + 1/x = 3) links its packet, at its page, like every other question; it was the one question with no source link.
 - Multiplayer: buzzing is fair whatever each player's connection. A buzz is judged by when it was pressed, not when it reached the player running the game, whose own buzz used to win every close race.
 - Multiplayer: the player popover no longer shows a ping, as on QB Reader.
 - Multiplayer: a malformed message from the player running the game is ignored instead of leaving the room stuck for everyone, even after that player had gone.

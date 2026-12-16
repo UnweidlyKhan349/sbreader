@@ -1,6 +1,17 @@
 # SB Reader
 
-Static Science Bowl practice site (https://sbreader.org): plain HTML/CSS/JS, no build step, no framework, no server of its own. PeerJS and supabase-js come from jsDelivr at pinned versions; Bootstrap's stylesheet is a copy in `css/bootstrap.min.css` (5.3.8). Multiplayer is peer to peer (PeerJS); accounts, room lists and stats use Supabase (`supabase/schema.sql`). The README is the full reference (features, grading rules, data format, deploying); read the section you need rather than all of it.
+Static Science Bowl practice site (https://sbreader.org): plain HTML/CSS/JS, no build step, no framework, no server of its own. PeerJS and supabase-js come from jsDelivr at pinned versions; Bootstrap's stylesheet is a copy in `css/bootstrap.min.css` (5.3.8). Multiplayer is peer to peer (PeerJS); accounts, room lists and stats use Supabase (`supabase/schema.sql`). The README is the full reference (features, grading rules, data format, deploying), and `docs/` holds the rest; see "Before any change" below.
+
+## Before any change
+
+The owner's rule (December 16, 2026): **consult the README and the documentation before every change**, code or data, however small, and before saying how something works. Behavior and policy are written down there, and a change that looks like an obvious fix can break a rule in a section you didn't read.
+
+- Grep the README and `docs/` for the feature, file, setting or kind of question you're touching (`grep -n -i '<term>' README.md docs/*.md docs/audit/*.md tools/ingest/README.md`) and read every section that comes up, not just the first.
+- Always read the README section for the page or feature you change (Pages and features, Keyboard shortcuts, Architecture, Accounts, Deploying …).
+- Grading (`js/answer-check.js`): read all of "Answer grading" in the README.
+- Questions or data: read the README's Data format, Visual questions, Inclusion and duplicate policy, Text and notation conventions and Known limitations, and "Project conventions and hard-won lessons" at the end of `docs/data-history.md`. Ingestion: also `tools/ingest/README.md` and `docs/audit/HANDOFF.md`.
+- Multiplayer: read the README's Multiplayer, Multiplayer networking and Multiplayer relay sections.
+- If the docs and the code disagree, find out which is right, fix the other, and tell the owner.
 
 ## Layout
 
@@ -19,12 +30,14 @@ Static Science Bowl practice site (https://sbreader.org): plain HTML/CSS/JS, no 
 - Syntax check, as CI does: `for f in js/*.js tests/*.js tests/e2e/*.js tools/*.js sw.js; do node --check "$f"; done`
 - After editing any file under `js/` or `css/`: `node tools/stamp-assets.js` (the `?v=` stamps in every page; a unit test fails otherwise).
 - After changing the bank or adding a tournament: `node tools/meta-counts.js` (counts and stamps in `meta.json`, the question and tournament counts on the home page, and `data/frequency.json`; `npm test` fails if any is stale).
+- Then `python3 tools/doc-counts.py` (the counts written in the README and `docs/tournaments.md`; `tests/readme-counts.test.js` fails if any is stale).
 - Local server: `python3 -m http.server 8000`.
 
 ## Conventions
 
 - Write comments, README and CHANGELOG entries in plain words about what the user sees and why, as the existing ones do. Date notes about removed behavior ("removed on November 22, 2026").
-- Every user-visible change gets a CHANGELOG line (newest last); data changes go in `docs/data-history.md`. Update the README section for the feature you change.
+- Every user-visible change gets a CHANGELOG line (newest last); data changes go in `docs/data-history.md`.
+- **Update the README in the same commit as every change** (the owner's rule, December 16, 2026). A change isn't done until the README says what the site now does: search it (`grep -n`) for the feature, file, setting, count or behavior you touched and fix every place that mentions it, not just the main section. When you remove or rename something, grep for its old name and update or date every mention ("removed on …"). New files go in the Architecture list. If nothing in the README needs to change, say so in your summary to the owner.
 - Use QB Reader's equivalent page as the guideline and keep behavior close to it unless told otherwise. Where SB Reader can do clearly better, or QB Reader's behavior is really a bug, do the better thing and say so.
 - New pages copy the shared `<head>` (analytics, icons, manifest, theme colors) and have exactly one `<h1>` (hidden with `visually-hidden` if the page shows no title); `tests/page-heads.test.js` checks both. Indexable pages go in `sitemap.xml`.
 - Multiplayer: whoever runs the game ("host"/coordinator) validates every message with `SBMpRules.cleanHostMessage`. Never trust a client's message.

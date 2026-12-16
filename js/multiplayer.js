@@ -1292,9 +1292,11 @@
       // Lock room from new players: a private room only (making the room
       // public unlocks it, as on QB Reader).
       locked: f.locked === true && f.isPublic === false,
-      subjects: new Set(f.subjects), qtypes: new Set(f.qtypes || []), formats: new Set(f.formats || []), levels: new Set(f.levels || []), visuals: new Set(f.visuals || []),
-      // (No year range: its slider was removed on November 25, 2026, so a
-      // range from an older copy or a room's saved settings is dropped.)
+      // (No toss-up/bonus, format, level or visual filter and no year range:
+      // a room has no control for them (the year slider was removed on
+      // November 25, 2026), so any kept in a room's saved settings by an
+      // older copy are dropped, as cleanHostMessage drops them from messages.)
+      subjects: new Set(f.subjects), qtypes: new Set(), formats: new Set(), levels: new Set(), visuals: new Set(),
       tournaments: new Set(f.tournaments || []), roundRange: f.roundRange || null, yearRange: null, includeUnlabeled: f.includeUnlabeled !== false,
     };
   }
