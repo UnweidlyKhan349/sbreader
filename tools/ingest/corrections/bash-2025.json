@@ -369,7 +369,7 @@
 {"i":47436,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":47437,"m":43,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":71149,"m":8,"set":{"q":"x and y are two odd integers. Identify all of the following three quantities that must be divisible by 4: 1) x^2 – y^2 2) x^2 + y^2 3) x^2 + 2xy + y^2"}},
-{"i":73636,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Edwin is studying the SN2 reaction between sodium hydroxide and chloromethane. Assuming the central carbon atom remains stationary, if the hydroxide attacks the carbon at 30 meters per second, then to one significant figure, at what speed is the chlorine atom ejected?","a":true,"a.t":"7","pg":13},"order":["s","f","qt","n","q","a","pg"]},
+{"i":73636,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Edwin is studying the SN2 reaction between sodium hydroxide and chloromethane. Assuming the central carbon atom remains stationary and the hydroxide's momentum passes entirely to the chlorine atom, if the hydroxide attacks the carbon at 30 meters per second, then to one significant figure, at what speed is the chlorine atom ejected?","a":true,"a.t":"10","a.ax":["10 m/s","1 x 10^1"],"pg":13},"order":["s","f","qt","n","q","a","pg"]},
 {"i":73637,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":2,"q":"How many positive integers n exist such that if a regular n-gon has its internal angles measured in arcseconds, the angles are all integers?","a":true,"a.t":"158","pg":24},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":47438,"m":0,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

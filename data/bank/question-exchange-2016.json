@@ -1120,7 +1120,7 @@
 {"rl":"Sep 8 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4894","q":[
 {"i":95534,"s":"energy","f":"MC","qt":"bonus","n":6,"q":"Approximately how many geothermal wells are located at The Geysers?","c":{"W":"150","X":"350","Y":"550","Z":"1000"},"a":{"t":"350","l":"X"}}]},
 {"rl":"Sep 8 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4895","q":[
-{"i":95535,"s":"ess","f":"SA","qt":"tossup","n":7,"q":"What term is used to describe the electromagnetic radiation with no discernible source left over from the early universe?","a":{"t":"COSMIC MICROWAVE BACKGROUND","ac":["COSMIC BACKGROUND RADIATION","COSMIC MICROWAVE RADIATION"],"ax":["CMB","cosmic microwave background radiation","cmbr","microwave background"]}}]},
+{"i":95535,"s":"ess","f":"SA","qt":"tossup","n":7,"q":"What term is used to describe the electromagnetic radiation with no discernible source that provides evidence of redshift?","a":{"t":"COSMIC MICROWAVE BACKGROUND","ac":["COSMIC BACKGROUND RADIATION","COSMIC MICROWAVE RADIATION"],"ax":["CMB","cosmic microwave background radiation","cmbr","microwave background"]}}]},
 {"rl":"Sep 8 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4896","q":[
 {"i":95536,"s":"phys","f":"SA","qt":"tossup","n":8,"q":"An object with a mass of 5 kg is dropped from a cliff. Just before touching the ground, it has a velocity of 10 m/s. Assuming gravitational acceleration as 10 m/s^2 and air resistance is negligible, what is the height of the cliff?","a":{"t":"5 meters"}}]},
 {"rl":"Sep 8 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4896","q":[
@@ -1360,7 +1360,7 @@
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4959","q":[
 {"i":95643,"s":"bio","f":"MC","qt":"tossup","n":95,"q":"In which fluid-filled cavity do organs develop in organisms such as earthworms?","c":{"W":"Ring","X":"Column","Y":"Coelom","Z":"Peritoneal cavity"},"a":{"t":"Coelom","l":"Y"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4959","q":[
-{"i":95644,"s":"bio","f":"SA","qt":"bonus","n":96,"q":"What is the specific name for the mode of straight-line movement that pythons and boas use?","a":{"t":"RECTILINEAR LOCOMOTION","ac":["RECTILINEAR MOTION"],"ax":["RECTILINEAR"]}}]},
+{"i":95644,"s":"bio","f":"SA","qt":"bonus","n":96,"q":"What is the specific name for the motion that pythons and boas undergo?","a":{"t":"RECTILINEAR LOCOMOTION","ac":["RECTILINEAR MOTION"],"ax":["RECTILINEAR","rectilinear movement","rectilinear crawling"]}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4960","q":[
 {"i":95645,"s":"bio","f":"MC","qt":"tossup","n":97,"q":"Which of the following refers to the fact that when we have experienced a conditioned stimulus by itself many times, it can be difficult to later condition to another stimulus?","c":{"W":"Blocking","X":"Dormant Inhibition","Y":"Extinction","Z":"Latent Inhibition"},"a":{"t":"Latent Inhibition","l":"Z"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4960","q":[

@@ -1120,7 +1120,7 @@
 [
 {"i":95534,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
-{"i":95535,"m":0,"set":{"n":7,"q":"What term is used to describe the electromagnetic radiation with no discernible source left over from the early universe?","a.t":"COSMIC MICROWAVE BACKGROUND","a.ac":["COSMIC BACKGROUND RADIATION","COSMIC MICROWAVE RADIATION"],"a.ax":["CMB","cosmic microwave background radiation","cmbr","microwave background"]}}],
+{"i":95535,"m":0,"set":{"n":7,"a.t":"COSMIC MICROWAVE BACKGROUND","a.ac":["COSMIC BACKGROUND RADIATION","COSMIC MICROWAVE RADIATION"],"a.ax":["CMB","cosmic microwave background radiation","cmbr","microwave background"]}}],
 [
 {"i":95536,"m":0,"set":{"n":8,"q":"An object with a mass of 5 kg is dropped from a cliff. Just before touching the ground, it has a velocity of 10 m/s. Assuming gravitational acceleration as 10 m/s^2 and air resistance is negligible, what is the height of the cliff?"}}],
 [
@@ -1360,7 +1360,7 @@
 [
 {"i":95643,"m":0,"set":{"n":95},"sub":{"a":["t","l"]}}],
 [
-{"i":95644,"m":0,"set":{"n":96,"q":"What is the specific name for the mode of straight-line movement that pythons and boas use?","a.t":"RECTILINEAR LOCOMOTION","a.ac":["RECTILINEAR MOTION"],"a.ax":["RECTILINEAR"]}}],
+{"i":95644,"m":0,"set":{"n":96,"a.t":"RECTILINEAR LOCOMOTION","a.ac":["RECTILINEAR MOTION"],"a.ax":["RECTILINEAR","rectilinear movement","rectilinear crawling"]}}],
 [
 {"i":95645,"m":0,"set":{"n":97},"sub":{"a":["t","l"]}}],
 [

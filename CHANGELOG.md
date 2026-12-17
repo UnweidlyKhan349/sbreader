@@ -514,3 +514,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - An open dropdown's button shows as pressed, as on QB Reader: the navbar's Database and theme buttons in full black, and a checklist's label (not its caret) with the dark outline.
 - 18 questions put back today that ask how a process or phenomenon happens (how a kettle lake forms, how a drift bottle works) are left out again: a player isn't expected to explain one.
 - Answers cut down to a short form show the packet's own answer again ("IT WILL FLOAT", "NEW LUMINOSITY IS L/4, FLUX DENSITY STAYS AS F"), with the short form still accepted: 311 questions.
+- 13 questions whose rewording was in doubt were settled after a second reading: seven have their packet's words back (the Uranus question keyed "observed by ancient astronomers" again, the walking question keyed 1.2 km), six had the wrong part fixed, and one with two right answers was taken out.

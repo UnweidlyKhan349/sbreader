@@ -1762,7 +1762,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7064","q":[
 {"i":96345,"s":"phys","f":"MC","qt":"bonus","n":645,"q":"Which of the following is NOT true?","c":{"W":"hadrons are classified into two groups: mesons and baryons","X":"mesons all have zero or integral spins","Y":"baryon means 'heavy' in Greek","Z":"the pion is the lightest baryon"},"a":{"t":"the pion is the lightest baryon","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7065","q":[
-{"i":93903,"s":"phys","f":"MC","qt":"tossup","n":646,"q":"This device, described by Hero of Alexandria in the first century AD, consists of a flask with two twisted protruding tubes. When water in the flask is boiled, the steam exits through the two tubes, creating torque that rotates the flask.","c":{"W":"torque heater","X":"Hero's engine","Y":"thermal carafe","Z":"phase steamer"},"a":{"t":"Hero's engine","l":"X"}}]},
+{"i":93903,"s":"phys","f":"MC","qt":"tossup","n":646,"q":"This device, described in the first century AD, consists of a flask with two twisted protruding tubes. When water in the flask is boiled, the steam exits through the two tubes, creating torque that rotates the flask.","c":{"W":"torque heater","X":"Hero's engine","Y":"thermal carafe","Z":"phase steamer"},"a":{"t":"Hero's engine","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7065","q":[
 {"i":93904,"s":"phys","f":"SA","qt":"bonus","n":647,"q":"If 1.00 × 10^2 calories of heat are added to a system, how many joules of heat are added?","a":{"t":"419 JOULES","ax":["419","418.6"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7066","q":[

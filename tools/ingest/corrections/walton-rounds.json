@@ -641,7 +641,7 @@
 {"i":31833,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31834,"m":38},
 {"i":31835,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":31836,"m":40,"set":{"q":"You start at your home and bicycle at 12 kmph. Half-way through your journey, your tire goes flat and you walk the rest of the way at 3 kmph. It took you a total of 30 minutes to get to your destination. What is the total distance you traveled, in kilometers and in decimal form?"}},
+{"i":31836,"m":40,"set":{"a.t":"1.2","a.ac":["1.2 KILOMETERS"]}},
 {"i":31837,"m":41},
 {"i":31838,"m":42,"set":{"a.ax":["12 m/s2"]}},
 {"i":31839,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

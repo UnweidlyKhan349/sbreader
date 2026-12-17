@@ -1762,7 +1762,7 @@
 [
 {"i":96345,"m":0,"set":{"n":645},"sub":{"a":["t","l"]}}],
 [
-{"i":93903,"m":0,"set":{"n":646,"q":"This device, described by Hero of Alexandria in the first century AD, consists of a flask with two twisted protruding tubes. When water in the flask is boiled, the steam exits through the two tubes, creating torque that rotates the flask."},"sub":{"a":["t","l"]}}],
+{"i":93903,"m":0,"set":{"n":646,"q":"This device, described in the first century AD, consists of a flask with two twisted protruding tubes. When water in the flask is boiled, the steam exits through the two tubes, creating torque that rotates the flask."},"sub":{"a":["t","l"]}}],
 [
 {"i":93904,"m":0,"set":{"n":647,"q":"If 1.00 × 10^2 calories of heat are added to a system, how many joules of heat are added?","a.ax":["419","418.6"]}}],
 [

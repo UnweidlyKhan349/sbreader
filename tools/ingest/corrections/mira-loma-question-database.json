@@ -1182,7 +1182,7 @@
 {"i":101721,"m":45,"set":{"q":"What is the shorthand electron configuration for zirconium","a.t":"[Kr] 5s^24d^2","a.ax":["[Kr] 4d2 5s2","[Kr]4d2 5s2"]}},
 {"i":101722,"m":46,"set":{"q":"What law of physics states that planets that are distant from the sun have longer orbitals than closer planets","a.t":"Kepler's Third Law of Planetary Motion","a.ax":["Kepler's third law","Kepler's 3rd law","law of periods"]}},
 {"i":101723,"m":47,"set":{"q":"If a lens has a flat section and a section curving in toward the flat section it is known as what"},"sub":{"a":["t","l"]}},
-{"i":101724,"m":48,"set":{"s":"energy","q":"Who discovered the planet Uranus in 1781?","a.t":"Sir William Herschel","a.l":"W"},"sub":{"a":["t","l"]}},
+{"i":101724,"m":48,"set":{"s":"energy","q":"Who first observed the planet Uranus?","c.Y":"Galileo Galilei","c.Z":"It was observed by ancient astronomers but not recognized as a planet","a.t":"It was observed by ancient astronomers but not recognized as a planet"},"sub":{"a":["t","l"]}},
 {"i":101725,"m":49,"set":{"q":"What is the name for proplanetary nebula close to the constellation Monoceros"}}],
 [
 {"i":101726,"m":0,"sub":{"a":["t","l"]}},
@@ -1277,7 +1277,6 @@
 {"i":101820,"m":45,"set":{"q":"What is the shorthand electron configuration for Rutherfordium","a.t":"[Rn] 7s^25f^146d^2","a.ax":["[Rn] 5f14 6d2 7s2","[Rn]5f14 6d2 7s2"]}},
 {"i":101821,"m":46,"set":{"q":"What law states that the rate of change of temperature of an object is proportional to the difference between its initial temperature and its ambient temperature","a.t":"Newton's Law of Cooling"}},
 {"i":101822,"m":47,"set":{"q":"A biconvex lens would radiate beams of light in which way"},"sub":{"a":["t","l"]}},
-{"i":101823,"m":48,"set":{"q":"What is the only planet in our solar system to rotate in a retrograde manner"},"sub":{"a":["t","l"]}},
 {"i":101824,"m":49,"set":{"q":"The Horsehead Nebula is a prime example of what type of nebula","a.ax":["dark nebulae"]}}],
 [
 {"i":101826,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What is the name for the structure that joins the two parietal bones in the midline?","a":true,"a.t":"sagittal suture"},"order":["s","f","qt","n","q","a"]},
@@ -15609,7 +15608,7 @@
 {"i":116831,"m":5},
 {"i":116832,"m":6},
 {"i":116833,"m":7,"sub":{"a":["t","l"]}},
-{"i":116834,"m":8,"set":{"q":"Given that gadolinium-145 is a nuclide that lies below the band of stability on a graph of atomic number vs. mass number, indicate, by name or number, all of the following 4 types of decay that it can be predicted to undergo: 1: electron capture 2: proton emission 3: beta-minus emission 4: bet-plus emission"}},
+{"i":116834,"m":8,"set":{"q":"Given that gadolinium-145 is a nuclide that lies below the band of stability on a graph of neutron number vs. atomic number, indicate, by name or number, all of the following 4 types of decay that it can be predicted to undergo: 1: electron capture; 2: proton emission; 3: beta-minus emission; 4: beta-plus emission","a.t":"1 AND 4","a.ac":["ELECTRON CAPTURE AND BETA-PLUS EMISSION"],"a.ax":["electron capture and positron emission"]}},
 {"i":116835,"m":9,"set":{"q":"Which of the following units of radiation, which is not commonly in use anymore, is defined to be 3.7 × 10^10 disintegrations per second, roughly equal to the decay of 1 gram of 226 Ra?"},"sub":{"a":["t","l"]}},
 {"i":116836,"m":10,"sub":{"a":["t","l"]}},
 {"i":116837,"m":11,"set":{"a.ax":["fluidized bed combustion"]}},

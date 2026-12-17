@@ -12,7 +12,7 @@ Counts:
 - Different from the packet since they were imported from speriphery.com or isobowl.com on September 27 or October 3, 2026 (their wording, not Claude's): **2**.
 - No packet text to compare, but the wording changed in this repository's history: **156**.
 
-Not listed here, because they change the answer, not the question: keys cut down to what a player says (rule 3, November 11 and December 16–17, 2026), wrong keys corrected (see `docs/data-history.md`), and accept lists.
+Not listed here, because they change the answer, not the question: keys cut down to what a player says (rule 3, November 11 and December 16–17, 2026; since the evening of December 17 the packet's sentence is the key again, with the short form as the first accept), wrong keys corrected (see `docs/data-history.md`), and accept lists.
 
 ## Reworded by Claude after the set was in the bank (355)
 
@@ -4023,3 +4023,26 @@ Each step is a commit that changed the question's words (same question, fewer th
   - 2026-10-15 1a6d514 Add visual bonuses: 340 questions with images, Visual filter, figure display and lightbox · new words: answer, following, questions, regarding, name, cells, primarily, composed
     - before: Shown on the image is a structure that regulates the production of insulin, glucagon, and somatostatin.
     - after: Shown on the image is a structure that regulates the production of insulin, glucagon, and somatostatin. Answer the following 2 questions regarding the image: 1) What is the name for this structure? 2) What cells is it primarily composed of?
+
+## Edge cases settled (December 17, 2026)
+
+26 rewordings a first reading left in doubt were each read beside the packet by a second reader, who wrote their own version where they thought one was needed. Changed only where the rewording wasn't needed (the packet's words come back) or the question was wrong as it stood (only the wrong part changes); `tools/edge-rewordings-2026-12-17.js`. A reviewer and a verifier then read the 13 changed questions and found no wrong key.
+
+| id | set | second reader | done |
+|---|---|---|---|
+| 95535 | 2016 QE | packet | packet's clue back ("provides evidence of redshift"); "left over from the early universe" was a different clue |
+| 95644 | 2016 QE | packet | packet back; "straight-line movement" gave "rectilinear" away |
+| 70813 | SCB 2025 | packet | "in equilibrium" dropped: it made item 2 constant too |
+| 90383, 90391 | 1991–93 | packet | the packet's three choices back, inline as in 90163 |
+| 101724 | Mira Loma | packet | "Who first observed the planet Uranus?" keyed Z again (Flamsteed catalogued it in 1690); "discovered in 1781" was a different question with a giveaway date |
+| 31836 | Walton | packet | "walked" back and the key corrected to 1.2 (it keyed the whole trip, 2.4) |
+| 54028 | LOST 2 | packet ("aggravating") | the packet itself prints "waranating"; "emanating" made no sense, "aggravating" fits the letters and the sentence |
+| 87679 | ICSBT 3 | own | "Besides carbon 3, to which numbered carbon …": the amide's nitrogen is bonded to both 3 and 4 (checked against the figure) |
+| 116834 | Mira Loma | own | "neutron number vs. atomic number" (on the packet's axes a proton-rich nuclide lies above the band), key 1 AND 4: Gd-145 emits no protons |
+| 93903 | ScibowlDB | own | Hero's name dropped from the stem (it gave choice X away); the first-century date stays |
+| 73636 | Bash 2025 | own | key 10 (the packet's 7 divides by Cl₂'s 71 g/mol); the question now says the momentum passes to the chlorine, which the packet's own working assumes |
+| 97027 | LOST 3 | own | only the false clause changed: the μ term is added to the relation; the Gibbs–Duhem equation isn't used "instead" |
+| 101823 | Mira Loma | own (replace the Uranus choice) | taken out: "the only planet to rotate in a retrograde manner" has two right answers among its choices (Venus and Uranus), and fixing it would mean inventing a choice |
+| 91192 | 1991–93 | own (restore four of the five choices) | kept: the short-answer form is fine and its accepts cover what players say |
+| 90791, 92802 | 1991–93 | packet | already the packet's text (the first reading had the wrong packet question for 90791) |
+| 38492, 97484, 103774, 105792, 106381, 115518, 14262, 96082, 106240 | various | keep | kept as they are |

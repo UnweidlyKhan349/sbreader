@@ -493,7 +493,7 @@
 {"i":70809,"s":"phys","f":"SA","qt":"tossup","n":10,"q":"Assuming no air resistance and that g = 10 m/s^2, what is the maximum height reached by an object thrown with a velocity of 10 m/s straight up?","a":{"t":"5 meters"},"pg":6},
 {"i":70811,"s":"ess","f":"SA","qt":"tossup","n":13,"q":"Rank the following 3 galaxies by increasing mass: 1) Large Magellanic Cloud 2) Andromeda Galaxy 3) Milky Way","a":{"t":"1, 3, 2"},"pg":8}]},
 {"rl":"SCB RR3","r":3,"u":"https://lebot.djiang.xyz/packets/SCB-2025/SCB%20RR3.pdf","q":[
-{"i":70813,"s":"phys","f":"SA","qt":"bonus","n":5,"q":"Identify all of the following quantities that are conserved in equilibrium: 1) Integral of torque with respect to time 2) Derivative of force with respect to time 3) Integral of force with respect to time","a":{"t":"1, 3"},"pg":4}]},
+{"i":70813,"s":"phys","f":"SA","qt":"bonus","n":5,"q":"Identify all of the following quantities that are conserved: 1) Integral of torque with respect to time; 2) Derivative of force with respect to time; 3) Integral of force with respect to time","a":{"t":"1, 3"},"pg":4}]},
 {"rl":"SCB RR4","r":4,"u":"https://lebot.djiang.xyz/packets/SCB-2025/SCB%20RR4.pdf","q":[
 {"i":70814,"s":"chem","f":"SA","qt":"bonus","n":7,"q":"Identify all of the following 3 species which are paramagnetic in its ground state: 1) CO 2) F2 3) He2","a":{"t":"NONE"},"pg":4},
 {"i":70815,"s":"math","f":"SA","qt":"tossup","n":9,"q":"What is the sum of the z-scores of the list of numbers 1, 2, 3, 6, 7, 8.","a":{"t":"0"},"pg":5},
