@@ -485,6 +485,8 @@ Every removed copy (4 and 5) is recorded in `data/bank/aliases.json`, so a star 
 
 Questions are read on screen, not heard, so the bank stores each one the way a player should see it. These rules were set by earlier cleanup passes (the history is in [docs/data-history.md](docs/data-history.md)). They apply to every packet, and every new scrape has to follow them too.
 
+**Where the wording differs from the packet.** Notation, spelling and the clean-ups below aside, a question keeps its packet's words. Where the bank's wording differs (a packet error corrected, such as SBST's "curl of the electric field" for Ampère's law; a dated fact reworded so it stays true; a set cleaned as it was first ingested; a site's own version imported from speriphery.com), it is listed, with the packet's text and the commit that changed it, in `docs/audit/rewritten-questions-2026-12-17.md` (December 17, 2026: 355 reworded after their set was in the bank, 495 different since their set was first ingested, 156 more whose packet text can't be read but whose wording changed in this repository).
+
 **Remove text meant for the moderator or the writer**
 - Pronunciation guides (`[my-OH-sis]`, `(pron: …)`, `Voigt (voyt)`) and spoken readings of math or formulas (`0.3939... [zero point three nine three nine repeating]`, `(read as: …)`) are removed. Where a reading was the only copy of the math, the math is written out instead.
 - Moderator prompts and reading aids go too: the 1991–93 sets' "Is it:" before the choices, spelled-out words and acronyms ("spelled A-B-R-A", "G-I-G-O"), "(short pause)", "Read slowly".

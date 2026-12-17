@@ -504,3 +504,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - 47 definition and "why" questions are played again ("What is the magnitude of a star?", "Why do most rocks sink in water?"): each has a short answer a player can say, and the packet's own wording is accepted too.
 - Grading: a numbered matching answer typed with each number run into its answer (`1y 2w 3x`, `1y2w3x`) is right, as `1 y 2 w 3 x` already was.
 - SBST and SBST (Spring) show each packet's actual questions: speriphery.com's rewordings and split-up bonuses were taken out, its visual bonuses are filed under their real number, and 12 visual bonuses whose pictures were never published are played in the packet's own words.
+- The questions whose wording differs from their packet are listed, with both texts, in docs/audit/rewritten-questions-2026-12-17.md.
