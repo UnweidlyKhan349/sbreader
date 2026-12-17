@@ -233,7 +233,7 @@
 {"i":32840,"m":11,"set":{"q":"Which of the following four chromosomal disorders are accurately matched? 1) Edward’s Syndrome – Monosomy 18 2) Patau’s Syndrome – Trisomy 13 3) Klinefelter’s Syndrome – XXY 4) Cri du Chat Syndrome – Insertion on chromosome 5"}},
 {"i":32841,"m":12,"set":{"a.ax":["bulimia"]}},
 {"i":32842,"m":13},
-{"i":32843,"m":14,"set":{"q":"All of the following terms correctly apply to rock Obsidian, except: [difficulty]"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":32843,"m":14,"set":{"q":"All of the following terms correctly apply to the rock obsidian, except:"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32844,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32845,"m":16,"set":{"a.ax":["betz limit"]}},
 {"i":32846,"m":17},

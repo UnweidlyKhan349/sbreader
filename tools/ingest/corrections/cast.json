@@ -172,6 +172,7 @@
 {"i":5169,"m":1,"set":{"a.ax":["24h50m"]}},
 {"i":5170,"m":2,"set":{"a.ax":["rectifier circuit"]}},
 {"i":5171,"m":3,"set":{"c.W":"5 - 10%","c.X":"10 - 15%","c.Y":"15 - 30%","c.Z":"30 - 50%","a.t":"15 - 30%","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":73654,"m":4,"set":{"c.Z":"Boils","a.t":"Kuru","a.l":"W"},"del":["pg"],"order":["s","f","qt","n","q","a","c"]},
 {"i":5172,"m":5},
 {"i":5174,"m":9,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5175,"m":10},
@@ -324,6 +325,7 @@
 {"i":5341,"m":2},
 {"i":5342,"m":3},
 {"i":5343,"m":4},
+{"i":85485,"m":5,"set":{"c.Z":"Citrine","a.t":"Rhodonite","a.l":"Y"},"del":["pg"],"order":["s","f","qt","n","q","a","c"]},
 {"i":5345,"m":8,"set":{"c.W":"HEX - A"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5346,"m":9},
 {"i":5347,"m":10},
@@ -343,6 +345,7 @@
 {"i":5363,"m":29,"set":{"a.t":"Soil that is saturated with water for 40 days a year, 50% clay, and 12% organic carbon"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5364,"m":31,"set":{"s":"chem","a.t":"1,2,3"}},
 {"i":5365,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":126676,"m":33,"set":{"a.t":"1) URIC ACID; 2) AMMONIA; 3) UREA","a.ac":["URIC ACID, AMMONIA, UREA"],"a.ax":["in that order"]},"del":["pg"]},
 {"i":5366,"m":35,"set":{"a.ax":["cpni(no)"]}},
 {"i":5367,"m":36,"set":{"a.t":"2 × 10^7 N"}},
 {"i":5368,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -357,11 +360,7 @@
 {"i":70670,"m":19,"set":{"f":"SA"}},
 {"i":70671,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":73650,"m":28,"set":{"n":1,"q":"By name or number, identify all of the following 3 quantities of an inertial frame of reference which are necessarily zero: 1) Acceleration 2) Velocity 3) Total Energy","a.t":"1 only"}}],
-[
 {"i":70675,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":73651,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":1,"q":"Order the following three kinds of plant ground tissue cells from GREATEST to LEAST cell wall thickness: 1) COLLENCHYMA 2) PARENCHYMA 3) SCLERENCHYMA","a":true,"a.t":"3, 1, 2"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":70676,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70677,"m":27},
@@ -377,15 +376,10 @@
 {"i":70685,"m":22},
 {"i":70686,"m":45,"set":{"q":"The element TWICE-ium has a molar mass of 100 and takes a simple cubic lattice. Given that TWICE-ium has an atomic radius of 100 picometers and assuming Avogadro’s number is 6 × 10^23, what is the density of TWICE-ium in grams per cubic centimeter, to 1 significant figure?"}}],
 [
-{"i":73652,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":1,"q":"Identify all of the following four rocks which are metamorphic: 1) Garnet Schist 2) Slate 3) Diorite 4) Quartzite","a":true,"a.t":"1 and 2 and 4"},"order":["s","f","qt","n","q","a"]},
-{"i":73653,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":2,"q":"Order the following four types of pancreatic hormones from EARLIEST to LATEST discovery of the respective cell which produces them. (it's the Greek alphabet but delta comes before gamma) 1) Somatostatin 2) Amylin 3) Ghrelin 4) Pancreatic polypeptide","a":true,"a.t":"2, 1, 4, 3"},"order":["s","f","qt","n","q","a"]}],
-[
 {"i":70687,"m":7,"set":{"f":"SA","a.t":"110"}},
 {"i":70688,"m":8},
 {"i":70689,"m":24,"set":{"q":"Researchers at Fermilab are building quantum computers. What is the fundamental informational unit used in quantum computers?","a.ax":["quantum bit","qbit"]}},
 {"i":70690,"m":45}],
-[
-{"i":73654,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Which of the following is an example of a prion-caused disease?","c":true,"c.W":"Kuru","c.X":"Gastritis","c.Y":"Achondroplasia","c.Z":"Boils","a":true,"a.t":"Kuru","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":70691,"m":7},
 {"i":70692,"m":9,"set":{"q":"The product of the factors of 12^4 can be written as 12^n, where n is a positive integer. What is the value of n?"}},
@@ -421,11 +415,5 @@
 {"i":70718,"m":207,"set":{"q":"Para-aminoazobenzene has a π-π* transition of 4.8 electronvolts and a n-π* transition of 2.7 electronvolts. What color is it?"}}],
 [
 {"i":70719,"m":27,"set":{"q":"Evaluate the curl of the vector field F = x^2 î + (2y − 3y^2) ĵ + z k̂","a.ac":["ZERO","ZERO VECTOR","NULL","NULL VECTOR","0i+0j+0k"]}},
-{"i":70720,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":23,"q":"Answer the following two questions regarding this histology: 1. Identify what organ this is 2. What is the disease depicted?","a":true,"a.t":"PANCREAS, CHRONIC PANCREATITIS","pg":12,"im":[{"f":"cast/70720.webp","w":806,"h":807}]},"order":["s","f","qt","n","q","a","im","pg"]}],
-[
-{"i":73656,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":1,"q":"Identify all of the following three animal excrete which has nitrogenous waste in the form of ammonia: 1) Yellow Bitterns 2) Platyhelminthes 3) Toads","a":true,"a.t":"2 only"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":85483,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":null,"q":"Let p(x) be a polynomial with roots x = 2 and x = 6. Of the following four integers, which are roots of p(x^2-x)? 1) -2; 2) -1; 3) 2; 4) 3.","a":true,"a.t":"1, 2, 3, 4","a.ac":["-2, -1, 2, 3"]},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":85485,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":null,"q":"Which of the following minerals does NOT have conchoidal fracture?","c":true,"c.W":"Chalcedony","c.X":"Amethyst","c.Y":"Rhodonite","c.Z":"Citrine","a":true,"a.t":"Rhodonite","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}]
+{"i":70720,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":23,"q":"Answer the following two questions regarding this histology: 1. Identify what organ this is 2. What is the disease depicted?","a":true,"a.t":"PANCREAS, CHRONIC PANCREATITIS","pg":12,"im":[{"f":"cast/70720.webp","w":806,"h":807}]},"order":["s","f","qt","n","q","a","im","pg"]}]
 ]

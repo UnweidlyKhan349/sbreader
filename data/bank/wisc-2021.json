@@ -1,10 +1,7 @@
 [
 {"rl":"Round 1","r":1,"u":"https://lebot.djiang.xyz/packets/WISC-2021/Round%201.pdf","q":[
 {"i":70068,"s":"phys","f":"SA","qt":"tossup","n":1,"q":"Object A is dropped off a cliff. Object B is thrown horizontally from the same height with an initial velocity of 4.6 m/s. After 3 seconds, how far apart are the two objects?","a":{"t":"13.8 METERS"},"pg":1},
-{"i":30406,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"A cannonball is launched at an angle of 15 degrees to hit an object 10 meters away. If the cannonball exactly hits its target, what was its initial velocity to the nearest meter per second?","a":{"t":"14"},"pg":1}]},
-{"rl":"Round 1","r":1,"u":"https://speriphery.com/query","q":[
-{"i":73692,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"Identify all of the following vitamins which are fat-soluble: 1) A 2) D 3) E 4) K","a":{"t":"All"}}]},
-{"rl":"Round 1","r":1,"u":"https://lebot.djiang.xyz/packets/WISC-2021/Round%201.pdf","q":[
+{"i":30406,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"A cannonball is launched at an angle of 15 degrees to hit an object 10 meters away. If the cannonball exactly hits its target, what was its initial velocity to the nearest meter per second?","a":{"t":"14"},"pg":1},
 {"i":30407,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"In what form of mimicry is the mimic just as harmful or unpalatable as the original species?","a":{"t":"MULLERIAN MIMICRY"},"pg":1},
 {"i":30408,"s":"bio","f":"MC","qt":"bonus","n":2,"q":"Which of the following groups of protists is most closely related to plants?","a":{"t":"Green Algae","l":"Y"},"c":{"W":"Euglenozoans","X":"Golden Algae","Y":"Green Algae","Z":"Brown Algae"},"pg":1},
 {"i":70070,"s":"ess","f":"MC","qt":"tossup","n":3,"q":"What is the most common gas in the atmosphere of Jupiter?","a":{"t":"Hydrogen","l":"W"},"c":{"W":"Hydrogen","X":"Nitrogen","Y":"Methane","Z":"Ammonia"},"pg":2},
@@ -153,10 +150,7 @@
 {"i":30542,"s":"chem","f":"SA","qt":"bonus","n":23,"q":"To the nearest whole number, how many grams of water are produced in the complete combustion of 8 grams of methane?","a":{"t":"18 GRAMS"},"pg":12}]},
 {"rl":"Round 4","r":4,"u":"https://lebot.djiang.xyz/packets/WISC-2021/Round%204.pdf","q":[
 {"i":30543,"s":"phys","f":"MC","qt":"tossup","n":1,"q":"Which of the following statements regarding objects in fluids is incorrect?","a":{"t":"An object completely submerged at a 10 meter depth experiences a lower buoyancy than the same object at a 1 meter depth.","l":"Y"},"c":{"W":"The buoyant force on the object depends on the density of the fluid.","X":"The buoyant force for the same object and fluid is smaller on the moon than on the earth.","Y":"An object completely submerged at a 10 meter depth experiences a lower buoyancy than the same object at a 1 meter depth.","Z":"The larger the volume of fluid an object displaces, the higher its buoyant force."},"pg":1},
-{"i":30544,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"A cube with uniform mass density and a mass of 8 kilograms is placed in water. What is the minimum side length of the cube, in meters, such that the cube floats?","a":{"t":"0.2 METERS"},"pg":1}]},
-{"rl":"Round 4","r":4,"u":"https://speriphery.com/query","q":[
-{"i":73693,"s":"ess","f":"SA","qt":"bonus","n":1,"q":"Identify all of the following four layers of the atmosphere which, as altitude increases, experience a decrease in temperature: 1) Trophosphere 2) Stratosphere 3) Mesosphere 4) Thermosphere","a":{"t":"1 and 3","ac":["troposphere and mesosphere"]}}]},
-{"rl":"Round 4","r":4,"u":"https://lebot.djiang.xyz/packets/WISC-2021/Round%204.pdf","q":[
+{"i":30544,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"A cube with uniform mass density and a mass of 8 kilograms is placed in water. What is the minimum side length of the cube, in meters, such that the cube floats?","a":{"t":"0.2 METERS"},"pg":1},
 {"i":30545,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"What term describes an individual that has both male and female reproductive systems?","a":{"t":"HERMAPHRODITE"},"pg":1},
 {"i":30546,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"Identify all of the following three cells that are originally synthesized by the bone marrow: 1) Neutrophils; 2) Monocytes; 3) Erythrocytes.","a":{"t":"ALL","ac":["NEUTROPHILS","MONOCYTES","ERYTHROCYTES"]},"pg":1},
 {"i":30547,"s":"ess","f":"SA","qt":"tossup","n":3,"q":"What barred spiral galaxy in the Virgo Supercluster is currently on a collision course with the Milky Way?","a":{"t":"ANDROMEDA GALAXY","ac":["M31","MESSIER 31","NGC 224"]},"pg":2},

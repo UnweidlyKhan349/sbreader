@@ -374,7 +374,5 @@
 {"i":53011,"s":"math","f":"SA","qt":"bonus","n":23,"q":"Compute the shortest distance between the graph of x^2+y^2=1 and y=√(45-6x)","a":{"t":"5"}},
 {"i":74521,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"One of the most common protocols for RNA extraction involves use of the TRIzol reagent. In this protocol, TRIzol serves which of the following functions?","a":{"t":"Lysing of the sample cells","l":"Z"},"c":{"W":"Elution of the RNA pellet","X":"Isolation of RNA in the aqueous phase","Y":"Denaturation of DNA","Z":"Lysing of the sample cells"}}]},
 {"rl":"RR4","r":4,"u":"https://docs.google.com/document/d/1NVRNr-nRXVQW6AefNX6r7MeJBYF2Tjc5p6SzFgllOz0/edit","q":[
-{"i":85443,"s":"chem","f":"SA","qt":"bonus","n":null,"q":"What is the FULL electron configuration of an atom of Rubidium in the ground state?","a":{"t":"1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 3d^10 4p^6 5s^1"}}]},
-{"rl":"RR5d","r":5,"u":"https://docs.google.com/document/d/1NVRNr-nRXVQW6AefNX6r7MeJBYF2Tjc5p6SzFgllOz0/edit","q":[
-{"i":85451,"s":"ess","f":"SA","qt":"bonus","n":null,"q":"A researcher flies with a pilot to study how temperature changes with altitude. As the plane passes through the troposphere, lower stratosphere, and finally upper stratosphere, match the following three options to how the temperature in each layer changes: 1) Increases; 2) Decreases; 3) Remains Constant.","a":{"t":"2, 3, 1"}}]}
+{"i":85443,"s":"chem","f":"SA","qt":"bonus","n":null,"q":"What is the FULL electron configuration of an atom of Rubidium in the ground state?","a":{"t":"1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 3d^10 4p^6 5s^1"}}]}
 ]

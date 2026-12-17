@@ -1496,7 +1496,7 @@
 {"i":57422,"m":11,"set":{"s":"ess","a.ac":["PORTLAND, NEW YORK CITY, BOISE, TUCSON"]}},
 {"i":57423,"m":12,"set":{"q":"A person with the genotype aaBbCcDd could produce how many different gamete genotypes?"}},
 {"i":57424,"m":13,"set":{"a.ac":["BRACHIAL, AXILLARY"]}},
-{"i":57425,"m":14,"set":{"q":"In an endothermic reaction, dinitrogen tetroxide decomposes to form nitric oxide. If the two substances were in equilibrium in a piston, identify all of the following three conditions that would lead to the generation of more nitrogen dioxide: 1) pressure is removed from the system; 2) the temperature of the reaction is increased; 3) more dinitrogen tetroxide is added to the system."}},
+{"i":57425,"m":14,"set":{"q":"In an endothermic reaction, dinitrogen tetroxide decomposes to form nitrogen dioxide. If the two substances were in equilibrium in a piston, identify all of the following three conditions that would lead to the generation of more nitrogen dioxide: 1) pressure is removed from the system; 2) the temperature of the reaction is increased; 3) more dinitrogen tetroxide is added to the system."}},
 {"i":57426,"m":15,"set":{"a.t":"2 × 10^(-6)"}},
 {"i":57427,"m":16,"set":{"q":"What are the coordinates of the center of the circle with equation: x^2 + y^2 - 4x + 6y = 0?"}},
 {"i":57428,"m":17,"set":{"q":"Providing your answer in slope-intercept form, what is the equation of the line that is normal to the graph of the function f(x) = 3x^2 - 5x at the point (1, -2)?"}},
@@ -9811,8 +9811,6 @@
 {"i":65542,"m":44,"set":{"a.ax":["C=O"],"pg":11}},
 {"i":65543,"m":45}],
 [
-{"i":74089,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":1,"q":"Identify all of the following four types of supernovae whose remnants generally create neutron stars: 1) Type Ia 2) Type Ib 3) Type Ic 4) Type II","a":true,"a.t":"2 and 3 and 4","a.ac":["ib, ic, ii"]},"order":["s","f","qt","n","q","a"]}],
-[
 {"i":65544,"m":0,"set":{"s":"phys","a.ax":["solenoid magnet"]}},
 {"i":65545,"m":1,"set":{"s":"bio"}},
 {"i":65546,"m":2},
@@ -12235,25 +12233,15 @@
 {"i":67913,"m":34,"set":{"a.ax":["32:1"]}},
 {"i":67914,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":85346,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is the units digit of 7 raised to the 99th power?","a":true,"a.t":"3"},"order":["s","f","qt","n","q","a"]}],
-[
 {"i":85348,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":null,"q":"As x→2, lim f(x)=8, lim g(x)=4, and lim h(x)=5. What is lim_(x→2)f(x)-g(x)× h(x)?","a":true,"a.t":"-12"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":85349,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"Let f(x) be a function with continuous derivative, with f(3) = 0 and f'(3) = 6. Compute lim_(x→0)(f(3+2x)+f(3-3x))/(x).","a":true,"a.t":"-6"},"order":["s","f","qt","n","q","a"]}],
-[
 {"i":85350,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":null,"q":"Solve the following equation for x: |x-2|=9.","a":true,"a.t":"11 and -7","a.ac":["-7 and 11"]},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":85351,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":null,"q":"If f(x)=√(x+6) and g(x)=√(x-6), which of the following intervals represents the domain of the function f(x)/g(x)?","c":true,"c.W":"x greater than -6","c.X":"x greater than or equal to -6","c.Y":"x greater than 6","c.Z":"x greater than or equal to 6","a":true,"a.t":"x greater than 6","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":85425,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is lim_(x→0)(sin^(2)(x)+sin(x^(2)))/(x^(2))","a":true,"a.t":"2"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":85428,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"If f(x) = ln(cos x), what is f'(π/3)?","a":true,"a.t":"–√3"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":85429,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"Evaluate ∫_0^(π/2)sin(3x)dx","a":true,"a.t":"1/3"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":85430,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"Evaluate the integral from x = -10 to 0 of √(100 - x^2)dx.","a":true,"a.t":"25π"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":85431,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":null,"q":"If the ∫_2^6 f(x) dx = 26, then what is ∫_2^6 (f(x) - 4) dx?","a":true,"a.t":"10"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":85492,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is ∫_2^(13^(1/3))x^2√(x^3-4)dx?","a":true,"a.t":"38/9"},"order":["s","f","qt","n","q","a"]}],
 [
@@ -12367,8 +12355,6 @@
 {"i":66709,"m":16,"set":{"s":"energy"}}],
 [
 {"i":67561,"m":6,"set":{"s":"energy"}}],
-[
-{"i":85347,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":null,"q":"Assuming a trophic efficiency of 10%, and expressing your answer as a fraction, what fraction of the energy available in primary producers will be available in the tertiary consumers?","a":true,"a.t":"1/1000"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":96466,"m":35,"set":{"a.t":"(√2 + √6)/4","a.ax":["(√6 + √2)/4"]}}],
 [

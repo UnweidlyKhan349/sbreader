@@ -513,6 +513,7 @@
 {"i":33776,"m":2},
 {"i":33777,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":33778,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":2,"q":"Identify all of the following 3 compounds that are considered electron carriers in the Krebs cycle: 1) NAD+; 2) O2; 3) FAD","a":true,"a.t":"1 AND 3","pg":2},"order":["s","f","qt","n","q","a","pg"]},
+{"i":73669,"m":4,"set":{"q":"What common disease that causes fevers is carried by plasmodium, a genus of protozoa transmitted by mosquitoes?"},"del":["pg"]},
 {"i":33779,"m":6,"set":{"q":"Identify all of the following 3 chromosomes that are inactivated in the formation of a Barr body: 1) 21; 2) X; 3) Y."}},
 {"i":33780,"m":7,"set":{"q":"Which two global-scale atmospheric circulation cells bound the subpolar jet stream?","a.t":"FERREL AND POLAR","a.ax":["ferrel and polar cells","polar and ferrel cells"]}},
 {"i":33781,"m":8,"set":{"q":"Identify all of the following three rocks that formed through slow cooling: 1) Basalt; 2) Gabbro; 3) Rhyolite"}},
@@ -532,7 +533,6 @@
 {"i":69791,"m":31,"set":{"q":"How many times does the graph y = (x + 2)^2 (x + 3)^3 cross the line x = 0?","a.t":"1"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69792,"m":38,"set":{"q":"A medical student who is studying the integumentary system, would most likely be studying which of the following organs?","a.t":"Skin"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":73669,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What common disease that causes fevers is carried by plasmodium, a genus of protozoa transmitted by mosquitoes?","a":true,"a.t":"MALARIA"},"order":["s","f","qt","n","q","a"]},
 {"i":73670,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":2,"q":"What is the name given to the bonds that form between phosphate groups and hydroxyl groups that connect different nucleotides in a DNA strand?","a":true,"a.t":"PHOSPHODIESTER BONDS","a.ac":["phosphodiester linkages"]},"order":["s","f","qt","n","q","a"]},
 {"i":73671,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":3,"q":"Which of the following gases does not obey the octet rule?","c":true,"c.W":"HF","c.X":"Ne","c.Y":"NO2","c.Z":"CH4","a":true,"a.t":"NO2","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":73672,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":4,"q":"The electric flux of a spherical surface about a point charge is equivalent to F. If the radius of the spherical surface is tripled, what is the new electric flux about the surface in terms of F?","a":true,"a.t":"F"},"order":["s","f","qt","n","q","a"]},
@@ -562,8 +562,6 @@
 [
 {"i":69806,"m":34,"set":{"s":"bio","q":"Researchers at Iowa State University are studying the Shine-Dalgarno sequence, a binding site in prokaryotic ribosomes. The 70S prokaryotic ribosome is composed of what two other subunits?","a.t":"30S AND 50S"}},
 {"i":69807,"m":42,"set":{"q":"Suppose the number one-six-nine in base b is equal to 400 in base 10. What is the value of b?","a.t":"17"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":73622,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":1,"q":"What is the limit as x approaches π/4 of (tan(x)-1)/(x - π/4)?","a":true,"a.t":"2"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":69810,"m":28,"set":{"q":"The Mid-Atlantic Ridge, the East Pacific Rise, and the East African Rift are all examples of what type of plate boundary?","a.t":"DIVERGENT","a.ax":["divergent boundaries","constructive boundary"]}},
 {"i":69811,"m":30,"set":{"q":"Which of the following points is exactly 5 units away from the line x = 3?","a.t":"(–2, –8)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

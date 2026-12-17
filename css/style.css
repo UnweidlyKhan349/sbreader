@@ -614,11 +614,13 @@ select:disabled { cursor: default; }
 .custom-popover .popover-arrow { position: absolute; }
 .custom-popover .list-group-item { background: transparent; display: flex; justify-content: space-between; align-items: center; }
 /* A count's number sits in the middle of its pill (Bootstrap's badge left
-   it high, December 14, 2026), and a one-digit count is a circle. The
+   it high, December 14, 2026). The pill is Bootstrap's own size, as on QB
+   Reader: 1em of text and .35em above and below (1.7em tall), .65em each
+   side. (From December 14 to 17, 2026 it was a smaller 1.5em circle.) The
    number's box is trimmed to the digits themselves (text-box), so it's
    centred whatever the device's font; where text-box isn't supported, a
    small nudge down does nearly the same. */
-.custom-popover .badge { display: inline-flex; align-items: center; justify-content: center; min-width: 1.5em; height: 1.5em; padding: 0 .45em; line-height: 1; font-variant-numeric: tabular-nums; }
+.custom-popover .badge { display: inline-flex; align-items: center; justify-content: center; height: 1.7em; padding: 0 .65em; line-height: 1; }
 .custom-popover .badge-num { display: block; text-box: trim-both cap alphabetic; }
 @supports not (text-box: trim-both cap alphabetic) { .custom-popover .badge-num { padding-top: .1em; } }
 

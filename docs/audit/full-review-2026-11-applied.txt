@@ -26650,3 +26650,201 @@
 126671|ac|katabatic; aabw
 126671|ac|katabatic; antarctic bottom water
 126668|rj|archegonium and antheridium; lignin; monilophyta
+# Longer-answer questions put back in play, speriphery questions moved to or replaced by their packets, and reworded questions put back to their packet wording (December 17, 2026)
+74086|ac|fenestra ovalis
+74086|ac|oval window membrane
+98196|ac|prevent reannealing
+98196|ac|keep the strands separated
+98449|ac|too cold
+98449|ac|temperature was too low
+98449|ac|it was too cold so they grew slowly
+98490|ac|sulfur oxides and nitrogen oxides
+104184|ac|polymerize
+104184|ac|they form fibers
+104184|ac|they polymerize
+117386|ac|hydrogen bonds have to be broken
+117386|ac|because of hydrogen bonding
+117426|ac|sweat doesnt evaporate as well
+117426|ac|less evaporation of sweat
+117898|ac|for their symbiotic algae
+117898|ac|zooxanthellae photosynthesize
+118301|ac|eukaryotes have a nucleus
+118301|ac|prokaryotes have no nucleus
+118301|ac|nucleus
+118302|ac|fungi have cell walls
+118583|ac|they have gills
+118583|ac|because they dont have lungs
+125867|ac|coating antigens to promote phagocytosis
+125867|ac|tagging pathogens for phagocytosis
+125885|ac|uncontrolled cell growth and division
+126160|ac|it turns back into a polyp
+126160|ac|reverts to polyp
+126248|ac|they regenerate
+126248|ac|each piece regrows
+126333|ac|sa to volume ratio
+126333|ac|surface area to volume
+126457|ac|rapid diversification of animals
+126513|ac|thermocline breaks down
+126513|ac|mixing brings up nutrients
+126539|ac|to generate lift
+126674|rm|Units are inconsistent: with R = 8 J/(mol K), 1 g/cm^3 and 16 atm, M = dRT/P is about 1500 g/mol, so the key 150 only comes from ignoring units
+85376|ac|no double bonds
+85942|ac|a) ether b) ethoxyethane
+96494|ac|dioxygen
+117919|ac|sinking cold surface water
+117919|ac|downwelling of surface water at the poles
+117919|ac|cold polar surface water sinks
+126185|ac|photosynthesis consumes co2
+126185|ac|removal of carbon dioxide by photosynthesis
+126195|ac|capsaicin is hydrophobic
+126195|ac|it does not dissolve in water
+126195|ac|capsaicin is fat soluble
+126218|ac|too dilute
+126218|ac|low concentration
+126218|ac|not enough gold per liter
+126485|ac|heat and slowly cool
+126485|ac|heat then cool slowly
+126485|ac|heating then slow cooling
+126673|ac|3, 1, 2, 4; phosphor
+126673|ac|led, cfl, halogen, incandescent; phosphors
+115004|ac|to return the value of a private member
+115004|ac|get a private variable
+125870|ac|blue has a shorter wavelength
+125870|ac|smaller wavelength
+126165|ac|absorbs waves and generates wave energy
+126165|ac|breakwater and wave power generator
+126174|ac|fishing
+126174|ac|fishing grounds
+126174|ac|cod fishing
+126307|ac|it comes from the gulf of mexico
+126307|ac|gulf of mexico
+111501|q|["What was an additional the significance","What was the significance"]
+126157|q|["unlike a perfect an ideal sine wave","unlike an ideal sine wave"]
+111496|ac|15 million k; 5800 k
+111501|ac|bending of starlight by gravity
+113414|ac|the plate moves over the hot spot
+113414|ac|the hot spot is stationary and the plate moves
+113414|ac|plate motion over a fixed hot spot
+117549|ac|westerly wind blows from the west, westward current flows to the west
+117562|ac|ice forms on top and insulates
+117615|ac|melting of buried glacial ice
+117615|ac|ice block left by a glacier melts
+117677|ac|precipitation and runoff exceed evaporation
+117679|ac|water has a higher heat capacity
+117698|ac|time for water to move from the surface to the deep ocean
+117698|ac|time for surface water to reach the deep ocean
+117747|ac|isostatic is land moving up or down, eustatic is sea level change
+117747|ac|isostatic is land level change, eustatic is ocean volume change
+117804|ac|temperature of a parcel brought adiabatically to the surface
+117804|ac|temperature if raised adiabatically to a reference pressure
+117927|ac|how much water went through the net
+117963|ac|yes, it detects infrared
+117963|ac|yes, the ocean emits infrared at night
+117963|ac|yes, infrared does not need sunlight
+120546|ac|stars fuse light elements into heavier ones
+121208|ac|when a rising parcel is cooler than its surroundings
+121208|ac|when rising air is denser than the surrounding air
+121325|ac|no definite shape
+121330|ac|formation of crystals as magma cools
+121330|ac|magma cools and solidifies
+125836|ac|sidereal is relative to the stars, synodic is relative to the sun
+125836|ac|sidereal 27.3 days, synodic 29.5 days
+125912|ac|it rotates faster at the equator
+125912|ac|25 days at the equator, 33 days at 75 degrees
+125993|ac|it rotates too slowly
+126021|ac|lunar year is about 11 days shorter
+126054|ac|eroded volcanic plug
+126054|ac|hardened magma in a vent exposed by erosion
+126068|ac|brown ovals because they are holes in the atmosphere
+126070|ac|gas rises in zones and sinks in belts
+126070|ac|zones are upwelling, belts are downwelling
+126070|ac|rising at zones, sinking at belts
+126097|ac|pressure raises the melting point
+126143|ac|a wave moving upstream with the incoming tide
+126143|ac|wall of water moving up a river with the rising tide
+126147|ac|spillers because they lose energy gradually
+126150|ac|waves still driven by the force that made them
+126157|ac|particles move faster at the crest than at the trough
+126177|ac|seeds clouds that block sunlight
+126177|ac|provides cloud condensation nuclei that increase cloud cover
+126184|ac|crust floating in equilibrium on the mantle
+126184|ac|buoyant balance of the crust on the mantle
+126189|ac|land erosion, sediment deposition, volcanic activity
+126189|ac|erosion and drowning, deposition, volcanism
+126189|ac|deposition, volcanism, tectonic movement
+126203|ac|gravity is stronger on the near side
+126238|ac|sand-filled fabric tubes that absorb wave energy
+126238|ac|sand-filled tubes that act as breakwaters
+126283|ac|light-colored minerals
+126283|ac|they emit white minerals like barite and silica
+126284|ac|abnormally large waves caused by constructive interference
+126284|ac|freak waves from constructive interference
+126287|ac|chain of extinct volcanoes over a hotspot
+126313|ac|respiration at depth uses oxygen and releases co2
+126314|ac|it is saltier and denser
+126373|ac|it bends sound
+126403|ac|mantle convection
+126403|ac|convection currents drive the plates
+126406|ac|inclined zones of earthquakes at subduction zones
+126406|ac|earthquake zones along subducting plates
+126412|ac|tropical at the equator, two subtropical at 30-40 n and s, arctic at 50 n, antarctic at 50 s
+126418|ac|magnetite aligns with earth's magnetic field
+126418|ac|magnetic minerals align with the magnetic field
+126070|rj|gas rises at belts and sinks at zones
+126496|ac|trapped
+126496|ac|they get trapped in the channel
+126496|ac|they are trapped and travel long distances
+126500|ac|frasch method
+126500|ac|frasch mining
+126508|ac|18.6 year nodal cycle
+126508|ac|18.6 year lunar cycle
+126508|ac|precession of the lunar nodes
+126516|ac|temperature and salinity
+126516|ac|driven by temperature and salinity differences
+126521|ac|unit of ozone
+126521|ac|measures total column ozone
+126521|ac|unit of ozone thickness
+126522|ac|rhumb lines are straight lines
+126522|ac|constant compass bearings are straight lines
+126522|ac|lines of constant heading are straight
+92410|ac|it can't fall through the hole
+92410|ac|a round lid can't fall in
+92410|ac|so the lid doesn't fall in
+96799|ac|100 square ft
+107137|ac|min at -1, max at 1
+85382|ac|1/9 times
+92678|ac|reduce glare
+92678|ac|cut glare
+96355|ac|two systems in thermal equilibrium with a third are in thermal equilibrium with each other
+96355|ac|if a and c are in thermal equilibrium and b and c are, then a and b are
+96478|ac|kirchhoff's junction law
+96478|ac|junction rule
+96478|ac|kirchoff's current law
+100311|ac|over a long time
+100311|ac|act for a long time
+100311|ac|long time interval
+100560|ac|action equals reaction
+111300|ac|heat required to raise 1 g by 1 degree celsius
+111300|ac|energy to raise one gram one degree
+111325|ac|time for half to decay
+111325|ac|time it takes for half of a substance to decay
+111325|ac|time for half of the atoms to decay
+111488|ac|solar irradiance at earth's distance
+111488|ac|1361 w/m^2
+111488|ac|power per unit area of sunlight at earth
+111490|ac|1000 watts per square meter, absorbed or reflected by the atmosphere
+111561|ac|average power / rated power
+111561|ac|actual output divided by maximum possible output
+111561|ac|average output over peak output
+111572|ac|useful energy out / energy in
+111572|ac|output energy divided by input energy
+111572|ac|useful output over input
+115339|ac|they were ultraviolet or infrared
+115339|ac|outside visible light
+126159|ac|light slows down
+126159|ac|light changes speed
+126675|ac|45 degrees, 9.8 meters
+126675|ac|A) 45 B) 9.8
+111572|rj|input over output
+117244|rmac|1. ARCTURUS: TOP LEFT, ANTARES: TOP LEFT, BELLATRIX: TOP RIGHT, BARBARD'S STAR: BOTTOM LEFT; 2.ARCTURUS: BOOTES, ANTARES: SCORPIUS, BELLATRIX: ORION, BARBARD'S STAR: OPHIUCHUS; 3. BIRTHLINE# Picture questions among them (December 17, 2026)
+97021|q|["What small GTPase is responsible","What GTPase is responsible"]

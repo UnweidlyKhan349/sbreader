@@ -44,10 +44,7 @@
 {"i":43592,"m":35,"set":{"a.t":"MAXWELL-BOLTZMANN DISTRIBUTION LAW","a.ax":["Maxwell-Boltzmann distribution","Maxwell-Boltzmann"]}}],
 [
 {"i":43593,"m":0},
-{"i":43594,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":73694,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":1,"q":"If a + b = 14 and 1/a + 1/b = 4, what is the value of a^2 + b^2?","a":true,"a.t":"189"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":43594,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43595,"m":2,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43596,"m":3,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43597,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

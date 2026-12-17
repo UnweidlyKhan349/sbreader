@@ -622,9 +622,5 @@
 [
 {"i":70556,"m":9,"set":{"q":"What is the determinant of the following 3 by 3 matrix? [[2, 0, 0], [1, 5, 3], [2, 4, 1]]"}},
 {"i":70557,"m":12,"set":{"q":"What is the limit, as x approaches infinity, of 2^x/(3^x − 1)?"}},
-{"i":70558,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":85336,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":null,"q":"Identify all of the following four minerals which are silicates: 1) Quartz; 2) Dolomite; 3) Gypsum; 4) Talc.","a":true,"a.t":"1, 4"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":85337,"m":35,"set":{"s":"phys","n":null,"a.t":"-2; Photolithography"}}]
+{"i":70558,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}]
 ]

@@ -2119,7 +2119,10 @@
       search.value = '';
       applySearch();
       menu.classList.add('show');
-      caretBtn.classList.add('show');
+      // While it's open the label button keeps its dark outline, as QB
+      // Reader's does (December 17, 2026; until then the caret had it and
+      // the label went back to light grey when the mouse left it).
+      labelBtn.classList.add('show');
       labelBtn.setAttribute('aria-expanded', 'true');
       // Opens to the left from the caret, as QB Reader's does; to the right
       // if there isn't room on the left.
@@ -2132,7 +2135,7 @@
     }
     function closeMenu() {
       menu.classList.remove('show');
-      caretBtn.classList.remove('show');
+      labelBtn.classList.remove('show');
       labelBtn.setAttribute('aria-expanded', 'false');
     }
     // (Closed this way too when focus moves out of it: SBSite's closeDropdown.)

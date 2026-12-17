@@ -525,7 +525,5 @@
 [
 {"i":71107,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":71108,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":71109,"m":33,"set":{"q":"A force with equation F of t = 3t^2 - 4t + 1 acts on a particle from t = 0 to t = 5, where F is in newtons. If the particle has a mass of 10 kilograms, what is the final speed of the particle, in meters per second?"}}],
-[
-{"i":85484,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":null,"q":"Identify all of the following four quantities plotted along the axes of the Hertzsprung-Russell diagram: 1) Temperature; 2) Luminosity; 3) Mass; 4) Size.","a":true,"a.t":"1, 2"},"order":["s","f","qt","n","q","a"]}]
+{"i":71109,"m":33,"set":{"q":"A force with equation F of t = 3t^2 - 4t + 1 acts on a particle from t = 0 to t = 5, where F is in newtons. If the particle has a mass of 10 kilograms, what is the final speed of the particle, in meters per second?"}}]
 ]

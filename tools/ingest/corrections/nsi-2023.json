@@ -220,7 +220,7 @@
 {"i":42365,"m":18},
 {"i":42366,"m":19},
 {"i":42367,"m":20,"set":{"q":"A block of mass 4 kg is connected to a horizontal spring with a spring constant of 900 N/m. The block is displaced by 0.3 meters and then released. Calculate the maximum velocity (in m/s^2) of the block as it oscillates back and forth."}},
-{"i":42368,"m":21,"set":{"q":"ANdrey drinks a can of Orange Fanta, oriented vertically, by puncturing a hole on the side of the can near the bottom. At some moment, the Fanta flies out of the hole and travels a distance d before hitting the ground. ANdrey decides, at that moment, to puncture the can again, producing a second hole halfway up the can. At the moment he makes the second hole, what is the new distance that the Fanta from the first hole will travel before hitting the ground? length of the can","c.Z":"Cannot be determined without knowing how high the can is above the ground relative to the"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":42368,"m":21,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42369,"m":22,"set":{"s":"bio","q":"Which of the following organisms has the slowest metabolism?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42370,"m":23,"set":{"a.ax":["S. Korea","Republic of Korea"]}},
 {"i":42371,"m":24,"set":{"q":"What 5-carbon ketose sugar is acted on by transketolase in the presence of Ribose-5-Phosphate to produce Glyceraldehyde-3-Phosphate, as well as a 7-carbon sugar?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

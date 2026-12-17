@@ -628,9 +628,5 @@
 [
 {"i":85465,"m":4,"set":{"n":null,"q":"Milikan’s oil drop experiment was used to deduce the negative charge of what subatomic particles?","a.t":"Electrons"}}],
 [
-{"i":85466,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is 2log_(10)(40)+log_(10)(5)-3log_(10)(2)?","a":true,"a.t":"3"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":85472,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":null,"q":"Real number a satisfies sin(a) = 12/13. What is the sum of the two possible values of sec(a)?","a":true,"a.t":"0"},"order":["s","f","qt","n","q","a"]}],
-[
 {"i":41523,"m":43,"set":{"q":"Which of the following numbers is NOT a prime factor of 2^16 - 1?","a.t":"11"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}]
 ]

@@ -1,6 +1,7 @@
 # Rule 3 removals re-read (December 16, 2026)
 # Every question left out as "an explanation, not a short answer" or "a definition or description", read again.
 # December 17, 2026: the owner ruled that a definition or "why" question is played when its answer can be said in a few words; 47 of the 48 marked DEFINITION-OR-WHY were put back (RESTORED-DEC-17).
+# Later on December 17, 2026 the ones still marked EXPLANATION were read again by the owner's line ("Explain longshore current" stays out, "L/4; F" is played): see docs/audit/long-answer-reread-2026-12-17.txt, which has the final verdict for each.
 # id | set | verdict | note
 
 3181 | csbl | RESTORED | 

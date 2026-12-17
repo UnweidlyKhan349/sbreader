@@ -8,14 +8,8 @@
 {"rl": "Aug 11 · Proof", "r": null, "u": "https://scibowldb.com/bonus/4634","q":[
 {"i":95114,"s":"math","f":"MC","qt":"bonus","n":10,"q":"Which of the following digits cannot be the last digit of a power of 4?","c":{"W":"4","X":"1","Y":"2","Z":"6"},"a":{"t":"2","l":"Y"},"x":"Powers of 4 end only in 4 or 6, so both 1 and 2 cannot be the last digit"}
 ]},
-{"rl": "Aug 11 · WWP South", "r": null, "u": "https://scibowldb.com/bonus/4647","q":[
-{"i":95138,"s":"energy","f":"SA","qt":"bonus","n":11,"q":"What is the difference between the reactor vessels of pressurized water reactor and a boiling water reactor?","a":{"t":"The water boils in the reactor vessel of a boiling water reactor while it doesn’t boil in the pressurized water reactor (the hot water generates steam in a steam vessel).","ac":["IN A BOILING WATER REACTOR THE WATER BOILS IN THE REACTOR VESSEL"]},"x":"The answer is an explanation, not a short answer"}
-]},
 {"rl": "Aug 25 · Palo Alto", "r": null, "u": "https://scibowldb.com/tossup/4687","q":[
 {"i":96125,"s":"phys","f":"SA","qt":"tossup","n":5,"q":"What is the SI unit for luminous intensity?","a":{"t":"CANDELA"},"x":"Also asked in NSB MS Regs, where it is played (question 87750)"}
-]},
-{"rl": "Jul 28 · WWP South", "r": null, "u": "https://scibowldb.com/bonus/4752","q":[
-{"i":95310,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"Why is it that no black dwarfs are expected to exist in the universe yet?","a":{"t":"The universe is too young for any to have cooled that far","ac":["WHITE DWARFS TAKE LONGER THAN THE AGE OF THE UNIVERSE TO COOL"]},"x":"The answer is an explanation, not a short answer"}
 ]},
 {"rl": "Sep 1 · Granada Hills", "r": null, "u": "https://scibowldb.com/tossup/4814","q":[
 {"i":95414,"s":"energy","f":"MC","qt":"tossup","n":11,"q":"Which country currently generates the most electricity through nuclear reactors?","c":{"W":"United States","X":"France","Y":"Ukraine","Z":"Finland"},"a":{"t":"United States","l":"W"},"x":"Dated: the answer has changed or may change"}
@@ -29,9 +23,6 @@
 {"rl": "Sep 15 · Princeton", "r": null, "u": "https://scibowldb.com/bonus/4856","q":[
 {"i":96154,"s":"energy","f":"SA","qt":"bonus","n":2,"q":"As of 2016, what country had the largest nuclear energy producing capacity?","a":{"t":"United States"},"x":"Dated: the answer has changed or may change"}
 ]},
-{"rl": "Sep 8 · Palo Alto", "r": null, "u": "https://scibowldb.com/bonus/4886","q":[
-{"i":95521,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"What is the difference between strains and sprains?","a":{"t":"Strains are stretching/tearing of muscles; sprains are stretching/tearing of ligaments"},"x":"The answer is an explanation, not a short answer"}
-]},
 {"rl": "Stuy Biology", "r": null, "u": "https://scibowldb.com/tossup/4932","q":[
 {"i":96176,"s":"bio","f":"SA","qt":"tossup","n":41,"q":"Which structural component of the cell cytoskeleton has alpha and beta subunits and is involved with intracellular transport?","a":{"t":"MICROTUBULES"},"x":"Also asked in NSB MS Regs, where it is played (question 76679)"}
 ]},
@@ -40,9 +31,6 @@
 ]},
 {"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/bonus/5014","q":[
 {"i":96206,"s":"chem","f":"SA","qt":"bonus","n":97,"q":"In the electrolysis of a copper chloride solution, what forms at the cathode and anode, respectively?","a":{"t":"COPPER; CHLORINE","ac":["CHLORINE GAS","Cl2"]},"x":"Also asked in NSB Regs, where it is played (question 56372)"}
-]},
-{"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/bonus/5015","q":[
-{"i":96208,"s":"chem","f":"SA","qt":"bonus","n":99,"q":"Why are oxygenates used as gasoline additives?","a":{"t":"they allow for more complete combustion"},"x":"The answer is an explanation, not a short answer"}
 ]},
 {"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/bonus/5016","q":[
 {"i":95717,"s":"chem","f":"SA","qt":"bonus","n":101,"q":"What are the 2 alkenes with the shortest carbon chains and lowest molecular weights?","a":{"t":"ETHYLENE; PROPYLENE","ac":["ETHENE","PROPENE"]},"x":"Also asked in NSB Regs, where it is played (question 56424)"}

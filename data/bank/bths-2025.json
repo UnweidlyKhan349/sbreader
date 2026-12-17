@@ -44,10 +44,7 @@
 {"i":43592,"s":"chem","f":"SA","qt":"bonus","n":21,"q":"What is the name of the law that describes the distribution of velocities of particles in an ideal gas?","a":{"t":"MAXWELL-BOLTZMANN DISTRIBUTION LAW","ax":["Maxwell-Boltzmann distribution","Maxwell-Boltzmann"]}}]},
 {"rl":"BTHS RR 2","r":2,"u":"https://drive.google.com/file/d/18sqgtDKvvpRdisqA4Ig3wtIYFpnKKIvo/view","q":[
 {"i":43593,"s":"math","f":"SA","qt":"tossup","n":1,"q":"What is the greatest common divisor of 2025 and 120?","a":{"t":"15"}},
-{"i":43594,"s":"math","f":"MC","qt":"bonus","n":1,"q":"Let x, y, and z be positive real numbers such that their product equals 8. What is the minimum possible value of 8x+y+z?","a":{"t":"12","l":"Y"},"c":{"W":"8","X":"10","Y":"12","Z":"16"}}]},
-{"rl":"BTHS RR 2","r":2,"u":"https://speriphery.com/query","q":[
-{"i":73694,"s":"math","f":"SA","qt":"bonus","n":1,"q":"If a + b = 14 and 1/a + 1/b = 4, what is the value of a^2 + b^2?","a":{"t":"189"}}]},
-{"rl":"BTHS RR 2","r":2,"u":"https://drive.google.com/file/d/18sqgtDKvvpRdisqA4Ig3wtIYFpnKKIvo/view","q":[
+{"i":43594,"s":"math","f":"MC","qt":"bonus","n":1,"q":"Let x, y, and z be positive real numbers such that their product equals 8. What is the minimum possible value of 8x+y+z?","a":{"t":"12","l":"Y"},"c":{"W":"8","X":"10","Y":"12","Z":"16"}},
 {"i":43595,"s":"ess","f":"MC","qt":"tossup","n":2,"q":"Major diversification began in which epoch of the Cenozoic era?","a":{"t":"Paleocene","l":"W"},"c":{"W":"Paleocene","X":"Eocene","Y":"Oligocene","Z":"Miocene"}},
 {"i":43596,"s":"ess","f":"MC","qt":"bonus","n":2,"q":"The relationship between a glacier’s accumulation and wastage is called which of the following?","a":{"t":"Glacial budget","l":"X"},"c":{"W":"Glacial gradient","X":"Glacial budget","Y":"Glacial erratic","Z":"Glacial surge"}},
 {"i":43597,"s":"phys","f":"MC","qt":"tossup","n":3,"q":"Which of the following statements is true regarding elastic collisions?","a":{"t":"Both momentum and kinetic energy are conserved","l":"Z"},"c":{"W":"Kinetic energy is conserved, but momentum is not","X":"Momentum is conserved, but kinetic energy is not","Y":"Neither momentum nor kinetic energy is conserved","Z":"Both momentum and kinetic energy are conserved"}},

@@ -70,7 +70,7 @@
     if (typeof menu._sbClose === 'function') { menu._sbClose(); return; }
     menu.classList.remove('show');
     const toggle = menu.parentElement && menu.parentElement.querySelector('[data-sb-dropdown]');
-    if (toggle) toggle.setAttribute('aria-expanded', 'false');
+    if (toggle) { toggle.setAttribute('aria-expanded', 'false'); toggle.classList.remove('show'); }
   }
   function closeAllDropdowns(except) {
     document.querySelectorAll('.dropdown-menu.show').forEach((menu) => {
@@ -105,6 +105,11 @@
     const setOpen = (open) => {
       closeAllDropdowns(menu);
       menu.classList.toggle('show', open);
+      // The open menu's toggle is marked too, as Bootstrap's script does, so
+      // a navbar toggle (Database, the theme button) shows in full black, or
+      // full white in Night, while its menu is open, as on QB Reader
+      // (December 17, 2026).
+      toggle.classList.toggle('show', open);
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     };
     toggle.addEventListener('click', (e) => {
@@ -150,8 +155,11 @@
   // While a dialog is open the page behind it doesn't scroll, as with
   // Bootstrap's own script (December 16, 2026; it scrolled before). The
   // scrollbar's width is made up with padding, on the page and on bars
-  // fixed to the screen's edges, so nothing shifts sideways.
-  const FIXED_SEL = '.fixed-top, .fixed-bottom, .sticky-top';
+  // fixed to the screen's edges, so nothing shifts sideways. The play
+  // pages' button bar (`position-fixed bottom-0`) is one of them: left out
+  // until December 17, 2026, it widened and the Buzz button at its right
+  // end moved sideways whenever a dialog opened.
+  const FIXED_SEL = '.fixed-top, .fixed-bottom, .sticky-top, .position-fixed';
   // (Counted: a figure opened full size over a dialog locks it again.)
   let scrollLocked = null;
   let scrollLocks = 0;

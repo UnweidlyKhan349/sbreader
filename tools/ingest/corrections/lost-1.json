@@ -595,7 +595,7 @@
 {"i":11752,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11753,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11754,"m":27,"set":{"s":"phys"}},
-{"i":69986,"m":28,"set":{"s":"chem","q":"Researchers at the Linac Coherent Light Source at SLAC National Accelerator Facility have been using photon scattering anisotropy to model the kinetics of the UV induced disrotatory opening of 1,3 cyclohexadiene. The reaction motif that they are studying is commonly found in the synthesis of which human hormone?"}},
+{"i":69986,"m":28,"set":{"s":"chem","q":"Researchers at the Linac Coherent Light Source at SLAC National Accelerator Facility have been using photon scattering anisotropy to model the kinetics of the UV induced conrotatory opening of 1,3-cyclohexadiene. The reaction motif that they are studying is commonly found in the synthesis of which human hormone?"}},
 {"i":11755,"m":29},
 {"i":11756,"m":30,"set":{"q":"By name or number, rank the following four particles in order of increasing mass: 1) Electron; 2) Electron-neutrino; 3) Higgs boson; 4) W-boson.","a.t":"2,1,4,3"}}],
 [

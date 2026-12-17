@@ -21,7 +21,14 @@ test('a second player joins and both see the same settings', async () => {
   const a = await joinRoom(ctx, server.url, r);
   const g = await joinRoom(ctx, server.url, r);
   await g.waitForFunction(() => document.querySelectorAll('.mp-player-row').length >= 2, null, { timeout: 20000 });
-  assert.match(await g.locator('#mpUsername').inputValue(), / 2$/, 'the second player with the same name is renamed, and sees it');
+  const renamed = await g.locator('#mpUsername').inputValue();
+  assert.match(renamed, / 2$/, 'the second player with the same name is renamed, and sees it');
+  // Deleting the " 2" asks for the taken name: nothing changes, and the box
+  // shows the name you still have (it was left without the 2).
+  await g.locator('#mpUsername').fill(renamed.replace(/ 2$/, ''));
+  await g.locator('#mpUsername').press('Enter');
+  await g.waitForTimeout(600);
+  assert.strictEqual(await g.locator('#mpUsername').inputValue(), renamed, 'the box shows the name you have');
   // An emptied username box gives a new random name, as on QB Reader.
   const before = await g.locator('#mpUsername').inputValue();
   await g.locator('#mpUsername').fill('');

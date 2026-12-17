@@ -1496,7 +1496,7 @@
 {"i":57422,"s":"ess","f":"SA","qt":"bonus","n":6,"q":"Rank the following four locations in terms of evaporative cooling effectiveness, from worst to best: 1) Portland, Oregon; 2) New York City, New York; 3) Tucson, Arizona; 4) Boise, Idaho.","a":{"t":"1, 2, 4, 3","ac":["PORTLAND, NEW YORK CITY, BOISE, TUCSON"]},"pg":3},
 {"i":57423,"s":"bio","f":"SA","qt":"tossup","n":7,"q":"A person with the genotype aaBbCcDd could produce how many different gamete genotypes?","a":{"t":"8"},"pg":4},
 {"i":57424,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"Name all of the following four arteries that are found in the human arm or hand: 1) tibial, 2) brachial, 3) deep plantar, 4) axillary.","a":{"t":"2, 4","ac":["BRACHIAL, AXILLARY"]},"pg":4},
-{"i":57425,"s":"chem","f":"SA","qt":"tossup","n":8,"q":"In an endothermic reaction, dinitrogen tetroxide decomposes to form nitric oxide. If the two substances were in equilibrium in a piston, identify all of the following three conditions that would lead to the generation of more nitrogen dioxide: 1) pressure is removed from the system; 2) the temperature of the reaction is increased; 3) more dinitrogen tetroxide is added to the system.","a":{"t":"ALL"},"pg":4},
+{"i":57425,"s":"chem","f":"SA","qt":"tossup","n":8,"q":"In an endothermic reaction, dinitrogen tetroxide decomposes to form nitrogen dioxide. If the two substances were in equilibrium in a piston, identify all of the following three conditions that would lead to the generation of more nitrogen dioxide: 1) pressure is removed from the system; 2) the temperature of the reaction is increased; 3) more dinitrogen tetroxide is added to the system.","a":{"t":"ALL"},"pg":4},
 {"i":57426,"s":"chem","f":"SA","qt":"bonus","n":8,"q":"Codeine is a powerful, naturally occurring opiate that is sometimes prescribed as a painkiller. If a codeine solution has a pH of 8.3, what is the solution hydroxide ion molarity to one significant figure?","a":{"t":"2 × 10^(-6)"},"pg":4},
 {"i":57427,"s":"math","f":"SA","qt":"tossup","n":9,"q":"What are the coordinates of the center of the circle with equation: x^2 + y^2 - 4x + 6y = 0?","a":{"t":"(2, -3)"},"pg":5},
 {"i":57428,"s":"math","f":"SA","qt":"bonus","n":9,"q":"Providing your answer in slope-intercept form, what is the equation of the line that is normal to the graph of the function f(x) = 3x^2 - 5x at the point (1, -2)?","a":{"t":"y = -x – 1"},"pg":5},
@@ -9810,8 +9810,6 @@
 {"i":65541,"s":"bio","f":"SA","qt":"bonus","n":22,"q":"What is the adjective for organisms that lay eggs that hatch outside the mother's body?","a":{"t":"OVIPAROUS"},"pg":11},
 {"i":65542,"s":"chem","f":"SA","qt":"tossup","n":23,"q":"Aldehydes and ketones have what functional group in common?","a":{"t":"CARBONYL","ax":["C=O"]},"pg":11},
 {"i":65543,"s":"chem","f":"SA","qt":"bonus","n":23,"q":"Identify all of the following three elements that are considered nonmetals: 1) Radon; 2) Europium; 3) Americium.","a":{"t":"1"},"pg":12}]},
-{"rl":"Set 13-14 · Round 2","r":2,"u":"https://speriphery.com/query","q":[
-{"i":74089,"s":"ess","f":"SA","qt":"bonus","n":1,"q":"Identify all of the following four types of supernovae whose remnants generally create neutron stars: 1) Type Ia 2) Type Ib 3) Type Ic 4) Type II","a":{"t":"2 and 3 and 4","ac":["ib, ic, ii"]}}]},
 {"rl":"Set 13-14 · Round 3","r":3,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-13/2019-NSB-HSR-Round-3A.pdf","q":[
 {"i":65544,"s":"phys","f":"SA","qt":"tossup","n":1,"q":"Scientists at Fermi National Accelerator Lab are upgrading the CMS detector in the LHC. The CMS detector includes a large magnet consisting of a coil wrapped into a tight helix that generates a uniform magnetic field within its coils. What is the general term for this type of magnet?","a":{"t":"SOLENOID","ax":["solenoid magnet"]},"pg":1},
 {"i":65545,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"Researchers at Pacific Northwest National Lab are studying purple sulfur bacteria, which perform photosynthesis. Unlike in plants, however, their photosynthesis overall reaction does not produce what gas?","a":{"t":"OXYGEN","ac":["O2"]},"pg":1},
@@ -12234,26 +12232,16 @@
 {"i":67912,"s":"math","f":"SA","qt":"bonus","n":17,"q":"Given that cosine of 16 equals –0.9577, and expressing your answer to two decimal places, what is the integral from 0 to 2 of x^3 sin x^4 dx?","a":{"t":"0.49"},"pg":17},
 {"i":67913,"s":"phys","f":"SA","qt":"tossup","n":18,"q":"An ideal monatomic gas is adiabatically compressed to one-eighth of its original volume. What is the ratio of the final pressure to the initial pressure?","a":{"t":"32","ac":["32 TO 1"],"ax":["32:1"]},"pg":18},
 {"i":67914,"s":"phys","f":"MC","qt":"bonus","n":18,"q":"A non-relativistic electron in a uniform magnetic field is moving in a circular orbit. Which of the following best describes how its orbital period changes if the kinetic energy of the electron is increased?","a":{"t":"Stays the same","l":"Y"},"c":{"W":"Increases","X":"Decreases","Y":"Stays the same","Z":"Depends on the direction of the magnetic field"},"pg":18}]},
-{"rl":"Set 15 · Round 3","r":3,"u":"https://speriphery.com/query","q":[
-{"i":85346,"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is the units digit of 7 raised to the 99th power?","a":{"t":"3"}}]},
 {"rl":"Set 15 · Round 4","r":4,"u":"https://speriphery.com/query","q":[
 {"i":85348,"s":"math","f":"SA","qt":"tossup","n":null,"q":"As x→2, lim f(x)=8, lim g(x)=4, and lim h(x)=5. What is lim_(x→2)f(x)-g(x)× h(x)?","a":{"t":"-12"}}]},
-{"rl":"Set 15 · Round 9","r":9,"u":"https://speriphery.com/query","q":[
-{"i":85349,"s":"math","f":"SA","qt":"bonus","n":null,"q":"Let f(x) be a function with continuous derivative, with f(3) = 0 and f'(3) = 6. Compute lim_(x→0)(f(3+2x)+f(3-3x))/(x).","a":{"t":"-6"}}]},
 {"rl":"Set 15 · Round 10","r":10,"u":"https://speriphery.com/query","q":[
 {"i":85350,"s":"math","f":"SA","qt":"tossup","n":null,"q":"Solve the following equation for x: |x-2|=9.","a":{"t":"11 and -7","ac":["-7 and 11"]}}]},
-{"rl":"Set 15 · Round 11","r":11,"u":"https://speriphery.com/query","q":[
-{"i":85351,"s":"math","f":"MC","qt":"tossup","n":null,"q":"If f(x)=√(x+6) and g(x)=√(x-6), which of the following intervals represents the domain of the function f(x)/g(x)?","a":{"t":"x greater than 6","l":"Y"},"c":{"W":"x greater than -6","X":"x greater than or equal to -6","Y":"x greater than 6","Z":"x greater than or equal to 6"}}]},
 {"rl":"Set 13-14 · Round 1","r":1,"u":"https://speriphery.com/query","q":[
 {"i":85425,"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is lim_(x→0)(sin^(2)(x)+sin(x^(2)))/(x^(2))","a":{"t":"2"}}]},
 {"rl":"Set 13-14 · Round 2","r":2,"u":"https://speriphery.com/query","q":[
 {"i":85428,"s":"math","f":"SA","qt":"bonus","n":null,"q":"If f(x) = ln(cos x), what is f'(π/3)?","a":{"t":"–√3"}}]},
 {"rl":"Set 13-14 · Round 4","r":4,"u":"https://speriphery.com/query","q":[
 {"i":85429,"s":"math","f":"SA","qt":"bonus","n":null,"q":"Evaluate ∫_0^(π/2)sin(3x)dx","a":{"t":"1/3"}}]},
-{"rl":"Set 13-14 · Round 7","r":7,"u":"https://speriphery.com/query","q":[
-{"i":85430,"s":"math","f":"SA","qt":"bonus","n":null,"q":"Evaluate the integral from x = -10 to 0 of √(100 - x^2)dx.","a":{"t":"25π"}}]},
-{"rl":"Set 13-14 · Round 13","r":13,"u":"https://speriphery.com/query","q":[
-{"i":85431,"s":"math","f":"SA","qt":"tossup","n":null,"q":"If the ∫_2^6 f(x) dx = 26, then what is ∫_2^6 (f(x) - 4) dx?","a":{"t":"10"}}]},
 {"rl":"Set 16 · Round 6","r":6,"u":"https://speriphery.com/query","q":[
 {"i":85492,"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is ∫_2^(13^(1/3))x^2√(x^3-4)dx?","a":{"t":"38/9"}}]},
 {"rl":"Set 16 · Round 10","r":10,"u":"https://speriphery.com/query","q":[
@@ -12367,8 +12355,6 @@
 {"i":66709,"s":"energy","f":"SA","qt":"tossup","n":9,"q":"In what ocean is the Sargasso Sea located?","a":{"t":"ATLANTIC"},"pg":5}]},
 {"rl":"Set 17 · Round 6","r":6,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-17/2022-HS-6.pdf","q":[
 {"i":67561,"s":"energy","f":"SA","qt":"tossup","n":4,"q":"What river has the largest drainage basin in the United States?","a":{"t":"MISSISSIPPI"},"pg":4}]},
-{"rl":"Set 15 · Round 3","r":3,"u":"https://speriphery.com/query","q":[
-{"i":85347,"s":"bio","f":"SA","qt":"bonus","n":null,"q":"Assuming a trophic efficiency of 10%, and expressing your answer as a fraction, what fraction of the energy available in primary producers will be available in the tertiary consumers?","a":{"t":"1/1000"}}]},
 {"rl":"Set 4 · Round 17","r":17,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-4/Round17.pdf","q":[
 {"i":96466,"s":"math","f":"SA","qt":"bonus","n":18,"q":"What is cosine of 15° in simplified radical form?","a":{"t":"(√2 + √6)/4","ax":["(√6 + √2)/4"]},"pg":9}]},
 {"rl":"Set 8 · Round 15","r":15,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-8/Round-15-A.pdf","q":[

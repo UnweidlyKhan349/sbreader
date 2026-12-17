@@ -505,3 +505,10 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Grading: a numbered matching answer typed with each number run into its answer (`1y 2w 3x`, `1y2w3x`) is right, as `1 y 2 w 3 x` already was.
 - SBST and SBST (Spring) show each packet's actual questions: speriphery.com's rewordings and split-up bonuses were taken out, its visual bonuses are filed under their real number, and 12 visual bonuses whose pictures were never published are played in the packet's own words.
 - The questions whose wording differs from their packet are listed, with both texts, in docs/audit/rewritten-questions-2026-12-17.md.
+- Multiplayer: the counts in a player's popover sit in pills the size of QB Reader's (they were smaller circles).
+- 177 more questions with a longer printed answer are played again (the difference between heat and temperature, how a kettle lake forms, why neutrons make good bombarding particles): each answer is one idea a player says in a few words. Questions that ask for a process of several steps ("Explain longshore current") stay out.
+- Other tournaments' questions from speriphery.com give way to their packets: rewordings of a packet question are replaced by the packet's own, and copies of one sit in the packet's slot.
+- 38 questions whose rewording made them worse have their packet's wording again (LOST 3's sodium peroxide in hot water, not cold; sliding blocks, not rolling), and 7 damaged rewordings were repaired.
+- Multiplayer: deleting the " 2" from your name when that name is taken leaves "Bob 2" in the box, the name you still have (the box showed "Bob").
+- Play and Multiplayer: opening a dialog no longer moves the Buzz button sideways on computers with a visible scrollbar.
+- An open dropdown's button shows as pressed, as on QB Reader: the navbar's Database and theme buttons in full black, and a checklist's label (not its caret) with the dark outline.

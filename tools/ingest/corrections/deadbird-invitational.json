@@ -404,9 +404,5 @@
 {"i":71057,"m":27},
 {"i":71058,"m":29}],
 [
-{"i":85423,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":null,"q":"What property of a fluid describes its resistance to flow?","a":true,"a.t":"VISCOSITY"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":85426,"m":29,"set":{"n":null}}],
-[
-{"i":85427,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":null,"q":"What is the name of the gland that is responsible for producing human tears?","a":true,"a.t":"LACHRYMAL GLAND","a.ac":["lacrimal gland","lacrimal","tear gland"]},"order":["s","f","qt","n","q","a"]}]
+{"i":85426,"m":29,"set":{"n":null}}]
 ]

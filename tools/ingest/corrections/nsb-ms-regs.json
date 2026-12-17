@@ -67,6 +67,7 @@
 {"i":72630,"m":17,"set":{"a.t":"2 and 3"}},
 {"i":72631,"m":18},
 {"i":72632,"m":19},
+{"i":85374,"m":20},
 {"i":72633,"m":21,"set":{"s":"chem"}},
 {"i":72634,"m":22},
 {"i":87716,"m":23},
@@ -76,8 +77,6 @@
 {"i":72638,"m":27},
 {"i":87717,"m":28,"del":["a.ac"]},
 {"i":72639,"m":29}],
-[
-{"i":85374,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":null,"q":"While Newton's first law deals with linear motion, spinning objects also have a tendency to remain spinning in the absence of external torques. This is due to the conservation of what quantity?","a":true,"a.t":"ANGULAR MOMENTUM","a.ac":["ROTATIONAL MOMENTUM","MOMENT OF MOMENTUM"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":72379,"m":0,"order":["s","f","qt","n","q","a","c"]},
 {"i":72380,"m":1,"set":{"a.ax":["RNA pol"]},"sub":{"a":["t","ac","ax","rj"]}},
@@ -191,10 +190,8 @@
 {"i":72662,"m":25,"order":["s","f","qt","n","q","a","c"]},
 {"i":85513,"m":26},
 {"i":72663,"m":27},
-{"i":72664,"m":28,"set":{"a.ax":["3 x 10^2","3e2"]}}],
-[
-{"i":85375,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":null,"q":"What is the product of the two radical expressions 6√2 and 7√2?","a":true,"a.t":"84"},"order":["s","f","qt","n","q","a"]},
-{"i":85376,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":null,"q":"How many double bonds are present in one molecule of butyl-amine?","a":true,"a.t":"0","a.ac":["none"]},"order":["s","f","qt","n","q","a"]}],
+{"i":72664,"m":28,"set":{"a.ax":["3 x 10^2","3e2"]}},
+{"i":85376,"m":29,"set":{"s":"chem","a.ac":["none"],"a.ax":["no double bonds"]}}],
 [
 {"i":72412,"m":0},
 {"i":72413,"m":1},
@@ -419,12 +416,11 @@
 {"i":85519,"m":22},
 {"i":85520,"m":23},
 {"i":72710,"m":24,"set":{"a.ax":["transverse wave"]},"sub":{"a":["t","ax","rj"]}},
+{"i":85377,"m":25,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c"]},
 {"i":72711,"m":26,"order":["s","f","qt","n","q","a","c"]},
 {"i":72712,"m":27,"order":["s","f","qt","n","q","a","c"]},
 {"i":72713,"m":28,"set":{"s":"chem","a.ac":["CO2"]}},
 {"i":72714,"m":29,"set":{"s":"chem","a.t":"1 and 2 and 4"}}],
-[
-{"i":85377,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":null,"q":"According to VSEPR theory, what is the molecular geometry of water?","c":true,"c.W":"Bent","c.X":"Linear","c.Y":"Tetrahedral","c.Z":"Trigonal planar","a":true,"a.t":"Bent","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":72468,"m":0},
 {"i":72469,"m":1},
@@ -530,6 +526,7 @@
 {"i":72731,"m":17},
 {"i":72732,"m":18,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c"]},
 {"i":72733,"m":19},
+{"i":85378,"m":20,"set":{"a.ac":["IR","infrared radiation","infrared light"]}},
 {"i":72734,"m":21,"set":{"a.ax":["jupiter trojans"]}},
 {"i":72735,"m":22,"set":{"s":"chem"}},
 {"i":72736,"m":23,"set":{"s":"bio"}},
@@ -539,8 +536,6 @@
 {"i":72739,"m":27},
 {"i":72740,"m":28},
 {"i":72741,"m":29}],
-[
-{"i":85378,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":null,"q":"The Spitzer Space Telescope operates at wavelengths between 3.6 and 160 microns. What region of the electromagnetic spectrum is this?","a":true,"a.t":"INFRARED","a.ac":["IR","infrared radiation","infrared light"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":85706,"m":0},
 {"i":72499,"m":1},
@@ -760,6 +755,7 @@
 {"i":72789,"m":17,"set":{"q":"Place the following three stages of a Sun-like main-sequence star’s evolution in chronological order: 1) Helium flash; 2) White dwarf; 3) Asymptotic giant branch","a.ax":["helium flash, asymptotic giant branch, white dwarf"]}},
 {"i":72790,"m":18,"set":{"s":"phys"}},
 {"i":72791,"m":19,"set":{"s":"chem"}},
+{"i":85379,"m":20},
 {"i":72792,"m":21},
 {"i":72793,"m":22},
 {"i":72794,"m":23},
@@ -767,10 +763,8 @@
 {"i":72796,"m":25},
 {"i":72797,"m":26,"order":["s","f","qt","n","q","a","c"]},
 {"i":72798,"m":27,"set":{"a.ax":["six hours"]}},
-{"i":72799,"m":28,"set":{"s":"chem","q":"Scientists at Pacific Northwest National Lab are developing sodium-ion batteries. Identify all of the following three statements that are true of these batteries: 1) Relative to lithium-ion batteries, they have a lower cost of raw materials 2) Relative to lead-acid batteries, they have a high energy density 3) Relative to lithium-ion batteries, they are much more efficient"}}],
-[
-{"i":85379,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":null,"q":"What enzyme secreted by the stomach is responsible for the first step of protein digestion?","a":true,"a.t":"PEPSIN","a.ac":["PEPSINOGEN"]},"order":["s","f","qt","n","q","a"]},
-{"i":85380,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":null,"q":"Scientists at the DIII-D National Fusion Facility are studying nuclear fusion. In what state of matter is the substance they are fusing?","a":true,"a.t":"PLASMA"},"order":["s","f","qt","n","q","a"]}],
+{"i":72799,"m":28,"set":{"s":"chem","q":"Scientists at Pacific Northwest National Lab are developing sodium-ion batteries. Identify all of the following three statements that are true of these batteries: 1) Relative to lithium-ion batteries, they have a lower cost of raw materials 2) Relative to lead-acid batteries, they have a high energy density 3) Relative to lithium-ion batteries, they are much more efficient"}},
+{"i":85380,"m":29,"set":{"s":"phys","q":"Scientists at the DIII-D National Fusion Facility are studying nuclear fusion. In what state of matter is the substance they are fusing?"}}],
 [
 {"i":73154,"m":0},
 {"i":73155,"m":1,"order":["s","f","qt","n","q","a","c"]},
@@ -830,6 +824,7 @@
 {"i":72808,"m":8,"order":["s","f","qt","n","q","a","c"]},
 {"i":72809,"m":9,"order":["s","f","qt","n","q","a","c"]},
 {"i":72810,"m":10},
+{"i":74684,"m":11,"set":{"q":"What is the largest integer n such that 7 to the n th power divides 50 factorial?"}},
 {"i":72811,"m":12,"set":{"s":"chem"}},
 {"i":72812,"m":13,"set":{"s":"chem","a.ax":["0.014 mmol"]}},
 {"i":72813,"m":14,"set":{"a.ax":["curie temp"]}},
@@ -848,8 +843,6 @@
 {"i":72825,"m":27,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c"]},
 {"i":72826,"m":28,"set":{"a.ac":["PO4^(3-)"],"a.ax":["phosphoryl group"]}},
 {"i":72827,"m":29,"set":{"a.t":"1 and 2 and 3"}}],
-[
-{"i":74684,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":16,"q":"What is the largest integer n such that 7 to the n th power divides 50 factorial?","a":true,"a.t":"8"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":72553,"m":0},
 {"i":72554,"m":1,"order":["s","f","qt","n","q","a","c"]},
@@ -942,6 +935,7 @@
 {"i":72832,"m":4,"set":{"s":"phys","a.ax":["insulating material"]}},
 {"i":72833,"m":5,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c"]},
 {"i":72834,"m":6},
+{"i":85381,"m":7},
 {"i":72835,"m":8},
 {"i":72836,"m":9},
 {"i":87723,"m":10,"set":{"s":"chem"}},
@@ -964,8 +958,6 @@
 {"i":72852,"m":27},
 {"i":85525,"m":28},
 {"i":72853,"m":29}],
-[
-{"i":85381,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":null,"q":"The primary pacemaker of the human heart is found in the wall of which of its chambers?","a":true,"a.t":"RIGHT ATRIUM"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":72583,"m":0,"set":{"a.ax":["caesium fluoride"]}},
 {"i":72584,"m":1,"set":{"a.t":"1 and 2 and 3"}},
@@ -1058,6 +1050,7 @@
 {"i":72859,"m":5},
 {"i":85526,"m":6},
 {"i":87724,"m":7},
+{"i":85382,"m":8,"set":{"a.ac":["one ninth","1/9th"],"a.ax":["1/9 times"]}},
 {"i":72860,"m":9,"set":{"a.ax":["-123 C"]}},
 {"i":72861,"m":10,"order":["s","f","qt","n","q","a","c"]},
 {"i":72862,"m":11,"set":{"a.t":"1 only"}},
@@ -1079,8 +1072,6 @@
 {"i":72878,"m":27},
 {"i":72879,"m":28},
 {"i":72880,"m":29,"set":{"s":"chem"}}],
-[
-{"i":85382,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":null,"q":"By what factor is the gravitational force between two objects multiplied if the distance between them is tripled?","a":true,"a.t":"1/9","a.ac":["one ninth","1/9th"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":73275,"m":0,"order":["s","f","qt","n","q","a","c"]},
 {"i":85561,"m":1,"order":["s","f","qt","n","q","a","c"]},

@@ -3,6 +3,9 @@
 {"i":1530,"s":"phys","f":"SA","qt":"bonus","n":9,"q":"A capacitor with a voltage of - sin(n) and a capacitor with a voltage of sin(- n)/(n - 1) are connected in series. What is the limit of the capacitance of the circuit as n approaches 0?","a":{"t":"1"},"pg":5,"x":"Voltages are given but capacitance is asked, so the question cannot be answered"},
 {"i":1533,"s":"ess","f":"MC","qt":"tossup","n":11,"q":"About how massive, in solar masses, is the smallest known black hole to date?","a":{"t":"5","l":"Y"},"c":{"W":"0.08","X":"1.4","Y":"5","Z":"4 million"},"pg":6,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
+{"rl": "Copy of Copy of RR—1", "r": 1, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20RR%E2%80%941.pdf","q":[
+{"i":126674,"s":"chem","f":"SA","qt":"bonus","n":14,"q":"Assuming R = 8, what is the molar mass of a gas with a density of 1 g/cm^3, temperature of 27 C, and pressure of 16 atm?","a":{"t":"150 g/mol"},"x":"Units are inconsistent: with R = 8 J/(mol K), 1 g/cm^3 and 16 atm, M = dRT/P is about 1500 g/mol, so the key 150 only comes from ignoring units"}
+]},
 {"rl": "Copy of Copy of RR—3", "r": 3, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20RR%E2%80%943.pdf","q":[
 {"i":1807,"s":"chem","f":"MC","qt":"tossup","n":20,"q":"Which of the following has the highest metallic character?","a":{"t":"Barium","l":"Z"},"c":{"W":"Calcium","X":"Rubidium","Y":"Strontium","Z":"Barium"},"pg":8,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},

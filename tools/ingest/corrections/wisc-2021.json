@@ -1,10 +1,7 @@
 [
 [
 {"i":70068,"m":0},
-{"i":30406,"m":1,"set":{"a.t":"14"}}],
-[
-{"i":73692,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":1,"q":"Identify all of the following vitamins which are fat-soluble: 1) A 2) D 3) E 4) K","a":true,"a.t":"All"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":30406,"m":1,"set":{"a.t":"14"}},
 {"i":30407,"m":2},
 {"i":30408,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70070,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -153,10 +150,7 @@
 {"i":30542,"m":45}],
 [
 {"i":30543,"m":0,"set":{"a.t":"An object completely submerged at a 10 meter depth experiences a lower buoyancy than the same object at a 1 meter depth."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":30544,"m":1}],
-[
-{"i":73693,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":1,"q":"Identify all of the following four layers of the atmosphere which, as altitude increases, experience a decrease in temperature: 1) Trophosphere 2) Stratosphere 3) Mesosphere 4) Thermosphere","a":true,"a.t":"1 and 3","a.ac":["troposphere and mesosphere"]},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":30544,"m":1},
 {"i":30545,"m":2},
 {"i":30546,"m":3},
 {"i":30547,"m":4},

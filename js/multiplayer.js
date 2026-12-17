@@ -4185,9 +4185,25 @@
       document.getElementById('mpUsername').value = name;
     }
     saveName(name);
+    // Asking for a name the room would make into the one you already have
+    // (you are "abc 2" because someone else is "abc", and you delete the 2)
+    // changes nothing, so no new player list comes back to refill the box:
+    // put your name back in it now (December 17, 2026; it stayed "abc").
+    const meNow = game.players.find((p) => p.id === myState.myId);
+    if (meNow && roomNameFor(name) === meNow.name) document.getElementById('mpUsername').value = meNow.name;
     if (myState.role === 'host') hostRenamePlayer(myState.myId, name);
     else if (client) client.send({ type: 'rename', name });
     setTimeout(beat, 500);
+  }
+  // The name the room would give you for the name you ask for: the same
+  // rule as uniqueName, from the player list the room last sent.
+  function roomNameFor(desired) {
+    const taken = new Set(game.players.filter((p) => p.id !== myState.myId).map((p) => p.name));
+    (game.departed || []).forEach((d) => taken.add(d.name));
+    if (!taken.has(desired)) return desired;
+    let n = 2;
+    while (taken.has(`${desired} ${n}`)) n++;
+    return `${desired} ${n}`;
   }
 
   // multiplayer.html?room=NAME (&private=true for a new private room) opens

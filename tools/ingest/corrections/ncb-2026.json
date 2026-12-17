@@ -11,7 +11,7 @@
 {"i":43799,"m":8,"set":{"a.t":"Sodium"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43800,"m":9,"set":{"q":"When 50 mL of an aqueous solution with an unknown concentration of KIO3 mixed with an excess of KI is titrated with 0.5 M sodium thiosulfate, it takes 25 mL of sodium thiosulfate solution to reach the endpoint. To one significant figure, what is the concentration of KIO3?","a.t":"0.04"}},
 {"i":43801,"m":10,"set":{"a.t":"1,3,4,2"}},
-{"i":43802,"m":11,"set":{"q":"By name or number, identify which of the following three compounds can be used to convert an acid chloride into an aldehyde: 1) Lithium aluminum Hydride 2) Lithium tri aluminum hydride 3) Sodium Borohydride","a.t":"2 only","a.ax":["lithium tri-tert-butoxyaluminum hydride"]}},
+{"i":43802,"m":11,"set":{"q":"By name or number, identify which of the following three compounds can be used to convert an acid chloride into an aldehyde: 1) Lithium aluminum hydride; 2) Lithium tri(tert-butoxy)aluminum hydride; 3) Sodium borohydride","a.t":"2 only","a.ax":["lithium tri-tert-butoxyaluminum hydride"]}},
 {"i":43803,"m":12,"set":{"a.t":"Phosphorus"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43804,"m":13,"set":{"a.t":"Production of ammonia"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43805,"m":14,"set":{"a.t":"the natural log of the number of microstates"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

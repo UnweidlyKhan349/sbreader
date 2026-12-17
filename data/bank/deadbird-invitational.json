@@ -403,10 +403,6 @@
 {"i":71056,"s":"math","f":"SA","qt":"bonus","n":10,"q":"The midpoint of a line AB on the coordinate plane is (1.5, 2). If the coordinates of A are (3, -4), what is the location of point B?","a":{"t":"(0, 8)"},"pg":5},
 {"i":71057,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"The K-Pg boundary event marked the end of what period, and the beginning of what period, respectively?","a":{"t":"CRETACEOUS, PALEOGENE"},"pg":7},
 {"i":71058,"s":"math","f":"SA","qt":"bonus","n":15,"q":"A six-sided die is unfairly weighted such that the probability of rolling a certain number is directly proportional to its square. What is the probability that a multiple of 3 will be rolled on this die?","a":{"t":"45/91"},"pg":8}]},
-{"rl":"DBHSST round 1","r":1,"u":"https://speriphery.com/query","q":[
-{"i":85423,"s":"phys","f":"SA","qt":"tossup","n":null,"q":"What property of a fluid describes its resistance to flow?","a":{"t":"VISCOSITY"}}]},
 {"rl":"DBHSST round 4","r":4,"u":"https://lebot.djiang.xyz/packets/Deadbird%20Invitational/DBHSST%20round%204.pdf","q":[
-{"i":85426,"s":"math","f":"SA","qt":"bonus","n":null,"q":"The graph of the equation y = x^2 - 4x + 3 is shifted 3 units to the right and 2 units up. What is the vertex of this new graph?","a":{"t":"(5, 1)"},"pg":8}]},
-{"rl":"DBHSST round 4","r":4,"u":"https://speriphery.com/query","q":[
-{"i":85427,"s":"bio","f":"SA","qt":"tossup","n":null,"q":"What is the name of the gland that is responsible for producing human tears?","a":{"t":"LACHRYMAL GLAND","ac":["lacrimal gland","lacrimal","tear gland"]}}]}
+{"i":85426,"s":"math","f":"SA","qt":"bonus","n":null,"q":"The graph of the equation y = x^2 - 4x + 3 is shifted 3 units to the right and 2 units up. What is the vertex of this new graph?","a":{"t":"(5, 1)"},"pg":8}]}
 ]

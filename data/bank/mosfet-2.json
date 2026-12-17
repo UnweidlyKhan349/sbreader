@@ -525,7 +525,5 @@
 {"rl":"Round 8","r":8,"u":"https://lebot.djiang.xyz/packets/MOSFET-2/Round%208.pdf","q":[
 {"i":71107,"s":"phys","f":"MC","qt":"tossup","n":11,"q":"Kirchhoff’s Loop Rule, which states that the sum of the voltages around a closed circuit must be zero, is a direct consequence of the conservation of which of the following quantities?","a":{"t":"Energy","l":"X"},"c":{"W":"Charge","X":"Energy","Y":"Momentum","Z":"Angular momentum"},"pg":10},
 {"i":71108,"s":"ess","f":"MC","qt":"tossup","n":16,"q":"Identifiable by its characteristic sheen, which of the following foliated metamorphic rocks is formed by the metamorphism of shale under intermediate pressures?","a":{"t":"Phyllite","l":"X"},"c":{"W":"Slate","X":"Phyllite","Y":"Gneiss","Z":"Migmatite"},"pg":14},
-{"i":71109,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"A force with equation F of t = 3t^2 - 4t + 1 acts on a particle from t = 0 to t = 5, where F is in newtons. If the particle has a mass of 10 kilograms, what is the final speed of the particle, in meters per second?","a":{"t":"8"},"pg":15}]},
-{"rl":"Round 2","r":2,"u":"https://speriphery.com/query","q":[
-{"i":85484,"s":"ess","f":"SA","qt":"tossup","n":null,"q":"Identify all of the following four quantities plotted along the axes of the Hertzsprung-Russell diagram: 1) Temperature; 2) Luminosity; 3) Mass; 4) Size.","a":{"t":"1, 2"}}]}
+{"i":71109,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"A force with equation F of t = 3t^2 - 4t + 1 acts on a particle from t = 0 to t = 5, where F is in newtons. If the particle has a mass of 10 kilograms, what is the final speed of the particle, in meters per second?","a":{"t":"8"},"pg":15}]}
 ]

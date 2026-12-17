@@ -513,6 +513,7 @@
 {"i":33776,"s":"phys","f":"SA","qt":"tossup","n":1,"q":"A satellite is orbiting a planet with an orbit speed of 10 kilometers per second, at a distance of 100 kilometers from the planet’s center. If the planet’s mass were suddenly doubled, and the satellite orbited at the same distance from the center, then to the nearest integer and in kilometers per second, what is the new orbiting velocity of the satellite?","a":{"t":"14"},"pg":1},
 {"i":33777,"s":"phys","f":"MC","qt":"bonus","n":1,"q":"Which of the following leptons has the greatest mass?","a":{"t":"Muon","l":"Y"},"c":{"W":"Electron","X":"Electron neutrino","Y":"Muon","Z":"Muon neutrino"},"pg":1},
 {"i":33778,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"Identify all of the following 3 compounds that are considered electron carriers in the Krebs cycle: 1) NAD+; 2) O2; 3) FAD","a":{"t":"1 AND 3"},"pg":2},
+{"i":73669,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"What common disease that causes fevers is carried by plasmodium, a genus of protozoa transmitted by mosquitoes?","a":{"t":"MALARIA"}},
 {"i":33779,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"Identify all of the following 3 chromosomes that are inactivated in the formation of a Barr body: 1) 21; 2) X; 3) Y.","a":{"t":"2 ONLY"},"pg":2},
 {"i":33780,"s":"ess","f":"SA","qt":"tossup","n":3,"q":"Which two global-scale atmospheric circulation cells bound the subpolar jet stream?","a":{"t":"FERREL AND POLAR","ax":["ferrel and polar cells","polar and ferrel cells"]},"pg":2},
 {"i":33781,"s":"ess","f":"SA","qt":"bonus","n":3,"q":"Identify all of the following three rocks that formed through slow cooling: 1) Basalt; 2) Gabbro; 3) Rhyolite","a":{"t":"2 ONLY"},"pg":2},
@@ -532,7 +533,6 @@
 {"i":69791,"s":"math","f":"MC","qt":"bonus","n":16,"q":"How many times does the graph y = (x + 2)^2 (x + 3)^3 cross the line x = 0?","a":{"t":"1","l":"X"},"c":{"W":"0","X":"1","Y":"3","Z":"5"},"pg":8},
 {"i":69792,"s":"bio","f":"MC","qt":"tossup","n":20,"q":"A medical student who is studying the integumentary system, would most likely be studying which of the following organs?","a":{"t":"Skin","l":"Z"},"c":{"W":"Pancreas","X":"Liver","Y":"Spleen","Z":"Skin"},"pg":10}]},
 {"rl":"MOSFET Round 1 (done)","r":1,"u":"https://speriphery.com/query","q":[
-{"i":73669,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What common disease that causes fevers is carried by plasmodium, a genus of protozoa transmitted by mosquitoes?","a":{"t":"MALARIA"}},
 {"i":73670,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"What is the name given to the bonds that form between phosphate groups and hydroxyl groups that connect different nucleotides in a DNA strand?","a":{"t":"PHOSPHODIESTER BONDS","ac":["phosphodiester linkages"]}},
 {"i":73671,"s":"chem","f":"MC","qt":"tossup","n":3,"q":"Which of the following gases does not obey the octet rule?","a":{"t":"NO2","l":"Y"},"c":{"W":"HF","X":"Ne","Y":"NO2","Z":"CH4"}},
 {"i":73672,"s":"phys","f":"SA","qt":"tossup","n":4,"q":"The electric flux of a spherical surface about a point charge is equivalent to F. If the radius of the spherical surface is tripled, what is the new electric flux about the surface in terms of F?","a":{"t":"F"}},
@@ -562,8 +562,6 @@
 {"rl":"MOSFET Round 12 (done)","r":12,"u":"https://lebot.djiang.xyz/packets/mosfet1/MOSFET%20Round%2012%20%28done%29.pdf","q":[
 {"i":69806,"s":"bio","f":"SA","qt":"tossup","n":18,"q":"Researchers at Iowa State University are studying the Shine-Dalgarno sequence, a binding site in prokaryotic ribosomes. The 70S prokaryotic ribosome is composed of what two other subunits?","a":{"t":"30S AND 50S"},"pg":9},
 {"i":69807,"s":"math","f":"MC","qt":"tossup","n":22,"q":"Suppose the number one-six-nine in base b is equal to 400 in base 10. What is the value of b?","a":{"t":"17","l":"X"},"c":{"W":"15","X":"17","Y":"18","Z":"20"},"pg":11}]},
-{"rl":"MOSFET Round 12 (done)","r":12,"u":"https://speriphery.com/query","q":[
-{"i":73622,"s":"math","f":"SA","qt":"bonus","n":1,"q":"What is the limit as x approaches π/4 of (tan(x)-1)/(x - π/4)?","a":{"t":"2"}}]},
 {"rl":"MOSFET Round 2 (done)","r":2,"u":"https://lebot.djiang.xyz/packets/mosfet1/MOSFET%20Round%202%20%28done%29.pdf","q":[
 {"i":69810,"s":"ess","f":"SA","qt":"tossup","n":15,"q":"The Mid-Atlantic Ridge, the East Pacific Rise, and the East African Rift are all examples of what type of plate boundary?","a":{"t":"DIVERGENT","ax":["divergent boundaries","constructive boundary"]},"pg":8},
 {"i":69811,"s":"math","f":"MC","qt":"tossup","n":16,"q":"Which of the following points is exactly 5 units away from the line x = 3?","a":{"t":"(–2, –8)","l":"W"},"c":{"W":"(–2, –8)","X":"(1, 8)","Y":"(0, 4)","Z":"(3, 4)"},"pg":8},
