@@ -37,6 +37,7 @@
 {"i":26667,"m":37,"set":{"q":"Rank the following 3 organic molecules in order of increasing melting point: 1) o -dibromobenzene; 2) p -dibromobenzene; 3) m -dibromobenzene.","a.t":"3,1,2"}},
 {"i":26668,"m":38},
 {"i":26670,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":126665,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":21,"q":"Shown in the image is a visual infrared overlay of the Egg Nebula. The nebula derives its brightness by scattering the light of nearby stars rather than having ionized gas particles. Answer the following two questions: 1) What type of nebula is it; 2) What is the lowest temperature spectral class that is capable of ionizing gas to emit visual wavelengths?","a":true,"a.t":"1) REFLECTION; 2) B","a.ac":["ANY B TYPE SPECTRAL CLASS"],"a.ax":["in that order","reflection nebula, b type"]},"order":["s","f","qt","n","q","a"]},
 {"i":26672,"m":42,"set":{"a.t":"3,1,2"}},
 {"i":26673,"m":43},
 {"i":26674,"m":44,"set":{"q":"Given that the integral from 0 to 10 of f of x dx is equal to 8, what is the value of the integral from 0 to 5 of 3 minus f of 2 x dx?"}}],
@@ -85,10 +86,6 @@
 {"i":26720,"m":44},
 {"i":26721,"m":45,"set":{"a.t":"1 AND 3"}}],
 [
-{"i":73683,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":1,"q":"Which of the following best describes the environment in which parabolic sand dunes form?","c":true,"c.W":"Strong winds, moderate vegetation, abundant sand","c.X":"Weak winds, no vegetation, abundant sand","c.Y":"Strong winds, moderate vegetation, limited sand","c.Z":"Weak winds, moderate vegetation, abundant sand","a":true,"a.t":"Strong winds, moderate vegetation, abundant sand","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":73684,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":2,"q":"The rabi cycle can be explained using what model which describes an atom interacting with a quantized mode?","a":true,"a.t":"JAYNES-CUMMINGS MODEL"},"order":["s","f","qt","n","q","a"]}],
-[
 {"i":26722,"m":0,"set":{"s":"phys","a.ax":["debye theory"]}},
 {"i":26724,"m":2},
 {"i":26725,"m":3,"set":{"a.ax":["h"]},"sub":{"a":["t","ax","rj"]}},
@@ -103,6 +100,7 @@
 {"i":26734,"m":12,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26735,"m":13,"set":{"s":"chem"}},
 {"i":26736,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":126666,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":8,"q":"Depicted in the image is a collapsed lung due to the presence of a hole in the chest wall but not in the lung. Answer the following two questions concerning this image: I. What term is given to this phenomena? II. Identify all of the following three quantities that increase when compared to a normal lung: 1) Intrapleural pressure; 2) Transpulmonary pressure; 3) Chest wall pressure.","a":true,"a.t":"I) PNEUMOTHORAX; II) 1 AND 3","a.ax":["in that order","pneumothorax; intrapleural pressure and chest wall pressure"]},"order":["s","f","qt","n","q","a"]},
 {"i":26738,"m":16},
 {"i":26740,"m":18},
 {"i":26741,"m":19,"set":{"q":"Given that glutamic acid has a pka values of 1.9 and 3.7 on its carboxyl group, and a pkb value of 4.4 on its amino group, what is the value of the isoelectric point?"}},
@@ -123,6 +121,7 @@
 {"i":26759,"m":37,"set":{"c.W":"As^(3+)","c.X":"Mg^(2+)","c.Y":"Zn^(2+)","c.Z":"Cd^(2+)","a.t":"Zn^(2+)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26760,"m":38,"set":{"a.ax":["60 j/k"]}},
 {"i":26762,"m":40,"set":{"a.ax":["nova","classical nova"]}},
+{"i":126667,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":21,"q":"Shown in the image is the second Friedmann equation, also known as the Friedmann acceleration equation. Answer the following three questions regarding this equation: 1) The lambda in the last term of the right-hand-side of this equation corresponds to what constant? 2) Rho in this equation stands for the volumetric mass density. The ratio of Rho to the critical density is known as the density parameter, symbolized by what Greek letter? 3) The a in the denominator of the left-hand side stands for what dimensionless factor that parametrizes the relative expansion of the universe?","a":true,"a.t":"1) COSMOLOGICAL CONSTANT; 2) OMEGA; 3) SCALE FACTOR","a.ax":["in that order","cosmological constant; capital omega; cosmic scale factor"]},"order":["s","f","qt","n","q","a"]},
 {"i":26764,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26765,"m":43},
 {"i":26766,"m":44},
@@ -131,6 +130,7 @@
 {"i":26768,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26769,"m":1},
 {"i":26770,"m":2},
+{"i":126668,"m":3,"set":{"q":"Shown in the image is a picture of a fern gametophyte that has been separated from its parent sporophyte. Answer the following three questions concerning the gametophyte: 1) What is the term for the male and female gametangia labeled A and B respectively; 2) The fern possesses xylem and phloem and in the Carboniferous period were able to grow hundreds of feet tall due to the presence of what complex organic polymer in the vascular tissue? 3) To what phyla of plants does this fern belong?","a.t":"1) ANTHERIDIUM AND ARCHEGONIUM; 2) LIGNIN; 3) MONILOPHYTA","a.ac":["1) ANTHERIDIA AND ARCHEGONIUM; 2) LIGNIN; 3) MONILOPHYTA"],"a.ax":["in that order","antheridium and archegonium; lignin; pterophyta"],"a.rj":["archegonium and antheridium; lignin; monilophyta"]},"del":["pg"]},
 {"i":26772,"m":4,"set":{"a.t":"2,3,1"}},
 {"i":26773,"m":5,"set":{"a.ax":["formate ion","HCOO-"]}},
 {"i":26774,"m":6,"set":{"s":"bio"}},
@@ -345,6 +345,7 @@
 {"i":26995,"m":1},
 {"i":26996,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26997,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":85496,"m":4,"set":{"q":"Which of the following vectors is orthogonal to the vector 2 i - 4 k?","c.X":"-4i - 3j + 3k","c.Z":"-2i + 7j - k","a.t":"-2i + 7j - k"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26998,"m":5},
 {"i":26999,"m":6},
 {"i":27000,"m":7,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -543,6 +544,7 @@
 {"i":27211,"m":3},
 {"i":27212,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":27213,"m":5},
+{"i":85497,"m":6,"set":{"q":"Which of the following temperature and reagent choices best favor elimination over substitution when using 2-chloropropane as a substrate?","c":true,"c.W":"Low temperature, weak base","c.X":"Low temperature, strong base","c.Y":"High temperature, weak base","c.Z":"High temperature, strong base","a.t":"High temperature, strong base","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":27214,"m":7},
 {"i":27215,"m":8,"set":{"s":"phys"}},
 {"i":27216,"m":9,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -561,6 +563,7 @@
 {"i":27231,"m":26,"set":{"a.ax":["coulomb potential barrier"]}},
 {"i":27232,"m":27,"set":{"q":"An electric dipole consists of two equal and opposite charges separated by a distance d. An electric field makes an angle of 30 degrees with respect to the line connecting the charges. If the magnitude of the electric field is doubled, and the charges are placed a distance 2 d from each other, by what factor does the torque on the dipole multiply?"}},
 {"i":27233,"m":29,"del":["a.ac"]},
+{"i":126669,"m":33,"del":["pg"]},
 {"i":27237,"m":35,"set":{"s":"ess"}},
 {"i":27238,"m":36},
 {"i":27239,"m":38},
@@ -575,29 +578,13 @@
 {"i":69574,"m":41},
 {"i":69575,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":73681,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Which of the following adjectives best characterizes iPS cells?","c":true,"c.W":"Totipotent","c.X":"Pluripotent","c.Y":"Multipotent","c.Z":"Unipotent","a":true,"a.t":"Pluripotent","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
-[
 {"i":69576,"m":17,"set":{"s":"phys","f":"SA","a.ax":["ferroelectric materials"]}},
-{"i":69577,"m":35,"set":{"q":"What is the smallest value of x greater than 2 such that x^2 + 20x + 4 is divisible by 24?"}},
-{"i":73682,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":1,"q":"What is the lowest temperature spectral class that is capable of ionizing gas to emit visual wavelengths;","a":true,"a.t":"B","a.ac":["class b","b-type"],"pg":11},"order":["s","f","qt","n","q","a","pg"]}],
+{"i":69577,"m":35,"set":{"q":"What is the smallest value of x greater than 2 such that x^2 + 20x + 4 is divisible by 24?"}}],
 [
 {"i":69579,"m":39,"set":{"q":"The electric potential is given by V=xyz^3, where V is in volts and x, y, and z are in meters. What is the magnitude of the force on a particle of charge 3 coulombs at the position, (1,1,1)?","a.t":"3√11"}}],
 [
-{"i":73685,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":1,"q":"What term is given to the phenomena of a collapsed lung due to the presence of a hole in the chest wall but not in the lung?","a":true,"a.t":"PNEUMOTHORAX","a.ac":["OPEN PNEUMOTHORAX"]},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":73686,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":2,"q":"Identify all of the following three quantities that increase when compared to a normal lung in a case of pneumothorax: 1) Intrapleural pressure 2) Transpulmonary pressure 3) Chest wall pressure","a":true,"a.t":"1 and 3"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":73687,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":3,"q":"In the Friedmann acceleration equation, lambda corresponds to what constant?","a":true,"a.t":"COSMOLOGICAL CONSTANT"},"order":["s","f","qt","n","q","a"]},
-{"i":73688,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":4,"q":"ρ in the Friedmann acceleration equation stands for the volumetric mass density. The ratio of ρ to the critical density is known as the density parameter, symbolized by what Greek letter?","a":true,"a.t":"Omega"},"order":["s","f","qt","n","q","a"]}],
-[
 {"i":69580,"m":9,"set":{"q":"How many thirteenth-order partial derivatives of x^(11)y^(11)z^11 are equal to zero?"}},
 {"i":69581,"m":43,"set":{"q":"What is the value of the double integral of the function x^(2)y taken over the region of space bounded by the x-axis, the line x = 1, and the line y = 2x?"}}],
-[
-{"i":73689,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":1,"q":"A fern possesses xylem and phloem and in the Carboniferous period were able to grow hundreds of feet tall due to the presence of what complex organic polymer in the vascular tissue?","a":true,"a.t":"LIGNIN"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":73690,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":2,"q":"What theorem in classical mechanics states that the area traced out by a simple harmonic oscillator in phase space is constant over time?","a":true,"a.t":"LIOUVILLE'S THEOREM"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":73691,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":3,"q":"Liouville's Theorem is analogous to what concept which states that microstates are equally accessible over long periods of time?","a":true,"a.t":"ERGODIC HYPOTHESIS"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":69584,"m":20,"set":{"q":"In one step of the proton-proton chain, two protons combine to form deuterium and what two leptons?","a.ax":["POSITRON AND NEUTRINO","e+ and neutrino"]},"del":["a.ac"]}],
 [
@@ -663,23 +650,7 @@
 {"i":69640,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69641,"m":39},
 {"i":69642,"m":40,"set":{"a.ax":["corona"]}},
-{"i":71543,"m":28,"set":{"a.ax":["C triple bond C, C-H, O-H"]}}],
-[
-{"i":85494,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is ∫_(-30)^(30)|x|dx?","a":true,"a.t":"900"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":85495,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":null,"q":"What is lim_(x → 0) (x-sin x)/(x)","a":true,"a.t":"0"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":85496,"m":4,"set":{"n":null,"q":"Which of the following vectors is orthogonal to the vector 2 i - 4 k?","c.X":"-4i - 3j + 3k","c.Z":"-2i + 7j - k","a.t":"-2i + 7j - k"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":85497,"m":6,"set":{"n":null,"q":"Which of the following temperature and reagent choices best favor elimination over substitution when using 2-chloropropane as a substrate?","c":true,"c.W":"Low temperature, weak base","c.X":"Low temperature, strong base","c.Y":"High temperature, weak base","c.Z":"High temperature, strong base","a.t":"High temperature, strong base","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]}],
-[
-{"i":85502,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":null,"q":"Which of the following best describes the polar graph with equation r^2=2/(9sin^2θ+4cos^2θ)","c":true,"c.W":"A line","c.X":"An ellipse","c.Y":"A parabola","c.Z":"A vertical hyperbola","a":true,"a.t":"An ellipse","a.l":"X","pg":6},"order":["s","f","qt","n","q","a","c","pg"]}],
-[
-{"i":85503,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":null,"q":"Order the following three events in Mars' history from MOST to LEAST recent to occur: 1) Formation of the Hellas basin; 2) Slow heat loss; 3) Rapid cooling due to axial tilt.","a":true,"a.t":"1, 3, 2"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":85504,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":null,"q":"What is 5^(14) mod 7?","a":true,"a.t":"4"},"order":["s","f","qt","n","q","a"]},
-{"i":85505,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":null,"q":"In the Friedmann acceleration equation, a(t) (sometimes just simply a) stands for what dimensionless factor that parametrizes the relative expansion of the universe","a":true,"a.t":"Scale factor","a.ac":["cosmic scale factor"]},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":71543,"m":28,"set":{"a.ax":["C triple bond C, C-H, O-H"]}},
 {"i":85990,"m":16},
 {"i":27234,"m":30}]
 ]

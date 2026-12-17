@@ -26637,3 +26637,16 @@
 119640|ac|entropy always increases
 111060|rj|dna is single-stranded; rna is double-stranded
 92608|rj|work is power per unit time
+
+# SBST and SBST (Spring) questions put back to their packet wording, or added from their packets (December 17, 2026)
+125699|ac|iaa
+125699|ac|indole-3-acetic acid
+125699|ac|indoleacetic acid
+125707|ac|apoptosis; tunel assay; blebs
+126666|ac|pneumothorax; intrapleural pressure and chest wall pressure
+126668|ac|antheridium and archegonium; lignin; pterophyta
+126665|ac|reflection nebula, b type
+126667|ac|cosmological constant; capital omega; cosmic scale factor
+126671|ac|katabatic; aabw
+126671|ac|katabatic; antarctic bottom water
+126668|rj|archegonium and antheridium; lignin; monilophyta

@@ -67520,3 +67520,26 @@
 113527|not|fusion
 119640|alt|entropy of an isolated system never decreases ;; entropy always increases ;; entropy increases
 119640|not|energy is conserved
+
+# SBST and SBST (Spring) questions put back to their packet wording, or added from their packets (December 17, 2026)
+125699|alt|iaa ;; indole-3-acetic acid ;; indoleacetic acid
+125699|not|cytokinin
+125707|alt|apoptosis, tunel, bleb ;; apoptosis; tunel assay; blebs ;; apoptosis, tunel, membrane bleb
+125707|not|necrosis; tunel; bleb ;; apoptosis; tunel
+126666|alt|pneumothorax; 1, 3 ;; pneumothorax, 1 and 3 ;; pneumothorax; intrapleural pressure and chest wall pressure
+126666|not|pneumothorax; 1 ;; pneumothorax; 2
+126668|alt|antheridia and archegonia; lignin; monilophyta ;; antheridium, archegonium, lignin, monilophyta ;; antheridium and archegonium; lignin; pterophyta
+126668|not|archegonium and antheridium; lignin; monilophyta ;; antheridium and archegonium; cellulose; monilophyta
+126672|alt|mop; pt ;; mop, platinum ;; mop; platinum
+126672|not|mop2; platinum ;; mop; palladium
+126665|alt|reflection nebula; b ;; reflection, b ;; reflection nebula, b type
+126665|not|reflection; o ;; emission; b
+126667|alt|cosmological constant, omega, scale factor ;; cosmological constant; capital omega; cosmic scale factor
+126667|not|hubble constant; omega; scale factor
+126671|alt|katabatic; aabw ;; katabatic winds, antarctic bottom water ;; katabatic; antarctic bottom water
+126671|not|anabatic; antarctic bottom water ;; katabatic; north atlantic deep water
+125701|alt|30; 72/17 ;; 30, 72/17
+125701|not|30
+125708|alt|12+12sqrt(2)+2sqrt(3) ;; 12+12sqrt2+2sqrt3 ;; 2(6+6sqrt2+sqrt3)
+125708|not|12+12sqrt2+sqrt3
+73628|alt|0.22 s ;; 0.22 seconds
