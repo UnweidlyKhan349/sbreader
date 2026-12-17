@@ -8,8 +8,14 @@
 {"rl": "Aug 11 · Proof", "r": null, "u": "https://scibowldb.com/bonus/4634","q":[
 {"i":95114,"s":"math","f":"MC","qt":"bonus","n":10,"q":"Which of the following digits cannot be the last digit of a power of 4?","c":{"W":"4","X":"1","Y":"2","Z":"6"},"a":{"t":"2","l":"Y"},"x":"Powers of 4 end only in 4 or 6, so both 1 and 2 cannot be the last digit"}
 ]},
+{"rl": "Aug 11 · WWP South", "r": null, "u": "https://scibowldb.com/bonus/4647","q":[
+{"i":95138,"s":"energy","f":"SA","qt":"bonus","n":11,"q":"What is the difference between the reactor vessels of pressurized water reactor and a boiling water reactor?","a":{"t":"The water boils in the reactor vessel of a boiling water reactor while it doesn’t boil in the pressurized water reactor (the hot water generates steam in a steam vessel).","ac":["WATER BOILS IN THE BWR REACTOR VESSEL BUT NOT IN THE PWR","IN A BOILING WATER REACTOR THE WATER BOILS IN THE REACTOR VESSEL"],"ax":["IN A BOILING WATER REACTOR THE WATER BOILS IN THE REACTOR VESSEL","PWR WATER IS PRESSURIZED SO IT DOES NOT BOIL; BWR WATER BOILS","BWR MAKES STEAM IN THE REACTOR VESSEL; PWR DOES NOT","WATER BOILS IN A BWR VESSEL BUT NOT IN A PWR VESSEL"]},"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): difference in words"}
+]},
 {"rl": "Aug 25 · Palo Alto", "r": null, "u": "https://scibowldb.com/tossup/4687","q":[
 {"i":96125,"s":"phys","f":"SA","qt":"tossup","n":5,"q":"What is the SI unit for luminous intensity?","a":{"t":"CANDELA"},"x":"Also asked in NSB MS Regs, where it is played (question 87750)"}
+]},
+{"rl": "Jul 28 · WWP South", "r": null, "u": "https://scibowldb.com/bonus/4752","q":[
+{"i":95310,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"Why is it that no black dwarfs are expected to exist in the universe yet?","a":{"t":"The universe is too young for any to have cooled that far","ac":["UNIVERSE IS TOO YOUNG","WHITE DWARFS TAKE LONGER THAN THE AGE OF THE UNIVERSE TO COOL"],"ax":["UNIVERSE IS NOT OLD ENOUGH","NOT ENOUGH TIME HAS PASSED","WHITE DWARFS HAVE NOT HAD ENOUGH TIME TO COOL","WHITE DWARFS TAKE LONGER THAN THE AGE OF THE UNIVERSE TO COOL"]},"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): why: reason (owner's example)"}
 ]},
 {"rl": "Sep 1 · Granada Hills", "r": null, "u": "https://scibowldb.com/tossup/4814","q":[
 {"i":95414,"s":"energy","f":"MC","qt":"tossup","n":11,"q":"Which country currently generates the most electricity through nuclear reactors?","c":{"W":"United States","X":"France","Y":"Ukraine","Z":"Finland"},"a":{"t":"United States","l":"W"},"x":"Dated: the answer has changed or may change"}
@@ -31,6 +37,9 @@
 ]},
 {"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/bonus/5014","q":[
 {"i":96206,"s":"chem","f":"SA","qt":"bonus","n":97,"q":"In the electrolysis of a copper chloride solution, what forms at the cathode and anode, respectively?","a":{"t":"COPPER; CHLORINE","ac":["CHLORINE GAS","Cl2"]},"x":"Also asked in NSB Regs, where it is played (question 56372)"}
+]},
+{"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/bonus/5015","q":[
+{"i":96208,"s":"chem","f":"SA","qt":"bonus","n":99,"q":"Why are oxygenates used as gasoline additives?","a":{"t":"they allow for more complete combustion","ac":["MORE COMPLETE COMBUSTION"],"ax":["BURN MORE COMPLETELY","MORE COMPLETE COMBUSTION OF FUEL","ADD OXYGEN SO FUEL BURNS COMPLETELY","REDUCE CARBON MONOXIDE EMISSIONS","complete combustion","makes fuel burn more completely","add oxygen for complete combustion"]},"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): why: reason"}
 ]},
 {"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/bonus/5016","q":[
 {"i":95717,"s":"chem","f":"SA","qt":"bonus","n":101,"q":"What are the 2 alkenes with the shortest carbon chains and lowest molecular weights?","a":{"t":"ETHYLENE; PROPYLENE","ac":["ETHENE","PROPENE"]},"x":"Also asked in NSB Regs, where it is played (question 56424)"}

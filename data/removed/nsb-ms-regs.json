@@ -98,6 +98,7 @@
 {"i":76964,"s":"bio","f":"MC","qt":"tossup","n":21,"q":"Transgenic animals carry the genes from other species in their DNA through a deliberate modification of their genome. Which of the following phrases does NOT reflect why transgenic animals are currently being produced in the United States?","a":{"t":"For the production of human food","l":"Y"},"c":{"W":"To have animal models for human diseases","X":"To test the purity of human proteins (such as human insulin) used as drugs","Y":"For the production of human food","Z":"Improving animal health or productivity"},"pg":11,"x":"Dated: the answer has changed or may change"}
 ]},
 {"rl": "Set 5 · Round 7", "r": 7, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round7.pdf","q":[
+{"i":77755,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"Why are there no human vaccines against bacteriophages?","a":{"t":"BACTERIOPHAGES DO NOT INFECT HUMANS","ac":["BACTERIOPHAGES ONLY INFECT PROKARYOTES"],"ax":["THEY DO NOT INFECT HUMANS","THEY ONLY INFECT BACTERIA","THEY INFECT BACTERIA","phages only infect bacteria","bacteriophages infect bacteria not humans"]},"pg":4,"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): why: reason"},
 {"i":125598,"qt":"tossup","n":26,"s":"energy","f":"SA","q":"What scientist received the Nobel Prize for perfecting a technique for refining uranium?","a":{"t":"MARIE CURIE"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "Set 8 · Round 7", "r": 7, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-7-A.pdf","q":[
@@ -132,6 +133,9 @@
 ]},
 {"rl": "Set 3 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-9C-MS.pdf","q":[
 {"i":85202,"s":"energy","f":"MC","qt":"tossup","n":15,"q":"Which of the following is NOT true:","a":{"t":"solar activity is currently at an 11-year cyclical high point","l":"Z"},"c":{"W":"a robotic spacecraft recently landed on the surface of a near-Earth asteroid","X":"a team of researchers plan to build a neutrino observatory at the bottom of the Mediterranean Sea","Y":"skin cancer is becoming more common and appearing at younger ages","Z":"solar activity is currently at an 11-year cyclical high point"},"pg":1,"x":"Time-dependent: \"recently landed\" and \"currently at an 11-year high\" were true only when written"}
+]},
+{"rl": "Set 4 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round9.pdf","q":[
+{"i":77031,"s":"phys","f":"SA","qt":"tossup","n":5,"q":"Why do most rocks sink in water?","a":{"t":"THEY ARE DENSER THAN THE WATER","ac":["THEY ARE DENSER THAN WATER","THEY WEIGH MORE THAN THE WATER THEY DISPLACE"],"ax":["DENSER THAN WATER","HIGHER DENSITY THAN WATER","THEY ARE MORE DENSE THAN WATER","DENSITY"]},"pg":3,"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): why: reason"}
 ]},
 {"rl": "Set 6 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-6/Round9.pdf","q":[
 {"i":78646,"s":"bio","f":"MC","qt":"bonus","n":23,"q":"Of the following, which is NOT considered a type of vascular tissue in plants?","a":{"t":"Sclerenchyma","l":"W"},"c":{"W":"Sclerenchyma","X":"Parenchyma","Y":"Xylem","Z":"Phloem"},"pg":12,"x":"Both sclerenchyma and parenchyma are ground tissues, not vascular tissue"}

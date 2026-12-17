@@ -505,7 +505,6 @@
 {"i":87495,"m":16},
 {"i":87496,"m":18,"set":{"a.ax":["nuclear spallation","spallation reaction"]}},
 {"i":87497,"m":20,"order":["s","f","qt","n","q","a","c"]},
-{"i":87678,"m":19,"set":{"q":"Name the process that the Feynman diagram shown describes.","a.t":"AN ELECTRON AND A POSITRON ANNIHILATE, PRODUCING A PHOTON THAT BECOMES A QUARK-ANTIQUARK PAIR, AFTER WHICH THE ANTIQUARK RADIATES A GLUON","a.ac":["ELECTRON-POSITRON ANNIHILATION INTO A QUARK-ANTIQUARK PAIR AND A GLUON"],"a.ax":["THREE-JET EVENT","electron positron annihilation to quark antiquark and gluon","e+e- to q qbar g"],"im":[{"f":"icsbt-3/87678.webp","w":557,"h":312}]}},
 {"i":87498,"m":21,"order":["s","f","qt","n","q","a","c"]},
 {"i":87499,"m":22},
 {"i":87500,"m":24},

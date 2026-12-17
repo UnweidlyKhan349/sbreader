@@ -50,6 +50,12 @@
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/6791","q":[
 {"i":93397,"s":"energy","f":"MC","qt":"bonus","n":119,"q":"Johannes Stark won a nobel prize for his discovery in which year?","c":{"W":"1914","X":"1919","Y":"1929","Z":"1942"},"a":{"t":"1919","l":"X"},"x":"Energy trivia left out on December 13, 2026 (owner rule): what year Nobel prize"}
 ]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/6967","q":[
+{"i":93723,"s":"phys","f":"SA","qt":"tossup","n":458,"q":"The Sun is a white star. Why does it appear yellow when seen from the Earth?","a":{"t":"RAYLEIGH SCATTERING REMOVES THE SHORTER (BLUE) WAVELENGTHS FROM ITS DIRECT LIGHT","ac":["RAYLEIGH SCATTERING","BLUE LIGHT IS SCATTERED"],"ax":["BLUE LIGHT IS SCATTERED AWAY","SCATTERING OF BLUE LIGHT","THE ATMOSPHERE SCATTERS BLUE LIGHT"]},"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): why: mechanism"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/6967","q":[
+{"i":93724,"s":"phys","f":"SA","qt":"bonus","n":459,"q":"Why does the Sun appear red as it grows closer to the horizon?","a":{"t":"ITS LIGHT CROSSES MORE AIR, SO MORE OF THE SHORTER WAVELENGTHS ARE SCATTERED AWAY","ac":["RAYLEIGH SCATTERING THROUGH MORE AIR","RAYLEIGH SCATTERING","MORE RAYLEIGH SCATTERING","MORE ATMOSPHERE SCATTERS THE SHORTER WAVELENGTHS"],"ax":["MORE ATMOSPHERE SCATTERS AWAY BLUE LIGHT","LIGHT PASSES THROUGH MORE ATMOSPHERE","MORE SCATTERING OF SHORT WAVELENGTHS","SCATTERING","more scattering of blue light"]},"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): why: mechanism"}
+]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/6994","q":[
 {"i":93772,"s":"phys","f":"SA","qt":"tossup","n":508,"q":"Time travel to the past is believed to be impossible because of the existence of temporal paradoxes. Describe the most famous of these paradoxes, the grandfather paradox.","a":{"t":"A TIME TRAVELER KILLS HIS GRANDFATHER, SO HE IS NEVER BORN AND COULD NOT GO BACK","ac":["IF A MAN WENT BACK IN TIME AND ACCIDENTALLY (OR NOT) KILLED HIS GRANDFATHER BEFORE MEETING HIS GRANDMOTHER, THEN HE WOULD HAVE NEVER BEEN CONCEIVED AND WOULD HAVE NEVER BEEN ABLE TO GO BACK IN TIME AND KILL HIS GRANDFATHER","A TIME TRAVELER WHO KILLS HIS GRANDFATHER WOULD NEVER BE BORN, SO COULD NOT GO BACK TO KILL HIM"],"ax":["GRANDFATHER PARADOX","KILLING YOUR GRANDFATHER IN THE PAST PREVENTS YOUR OWN BIRTH","IF YOU KILL YOUR GRANDFATHER BEFORE YOUR PARENT IS CONCEIVED YOU COULD NEVER EXIST TO TRAVEL BACK"]},"x":"Asks the player to explain a process or phenomenon (owner, December 17, 2026): Player must narrate a cause-and-effect chain to describe the paradox."}
 ]},
@@ -58,6 +64,9 @@
 ]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7112","q":[
 {"i":93990,"s":"phys","f":"MC","qt":"bonus","n":739,"q":"If Bob continues to tumble frictionlessly down a ramp with height 2.4 meters, what is his final speed at the bottom of the hill?","c":{"W":"4 M/S","X":"6 M/S","Y":"8 M/S","Z":"10 M/S"},"a":{"t":"8 M/S","l":"Y"},"x":"Refers to Bob from a previous question and gives no initial speed, so it cannot be answered alone"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7169","q":[
+{"i":96355,"s":"phys","f":"SA","qt":"bonus","n":847,"q":"State the Zeroth Law of Thermodynamics.","a":{"t":"IF TWO SYSTEMS ARE EACH IN THERMAL EQUILIBRIUM WITH A THIRD, THEY ARE IN THERMAL EQUILIBRIUM WITH EACH OTHER","ac":["SYSTEMS IN THERMAL EQUILIBRIUM WITH A THIRD SYSTEM ARE IN THERMAL EQUILIBRIUM WITH EACH OTHER"],"ax":["IF A AND B ARE EACH IN THERMAL EQUILIBRIUM WITH C, A AND B ARE IN THERMAL EQUILIBRIUM","THERMAL EQUILIBRIUM IS TRANSITIVE","two systems in thermal equilibrium with a third are in thermal equilibrium with each other","if a and c are in thermal equilibrium and b and c are, then a and b are"]},"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): long law statement; varied wording"}
 ]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7195","q":[
 {"i":94143,"s":"energy","f":"MC","qt":"bonus","n":897,"q":"Who is the grandfather of Olivia Newton John and a Nobel Physics laureate?","c":{"W":"Isaac Newton","X":"Max Born","Y":"Gilbert Lewis","Z":"Edwin Thall"},"a":{"t":"Max Born","l":"X"},"x":"Energy trivia left out on December 13, 2026 (owner rule): random trivia about a singer's grandfather"}
