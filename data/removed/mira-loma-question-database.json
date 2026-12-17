@@ -181,9 +181,6 @@
 {"rl": "All Topic Questions 5 · copy 2", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/pool/AllXTopicXQuestionsX5.round","q":[
 {"i":101825,"s":"math","f":"SA","qt":"bonus","n":12,"q":"Solve the following exponential equation 4x = (1/2)x-3","a":{"t":"x =1"},"pg":1,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
-{"rl": "AnishERSC_Week1Part2", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/AnishERSC_Week1Part2.doc","q":[
-{"i":101856,"s":"ess","f":"SA","qt":"tossup","n":6,"q":"In relation to streams, what does competence measure?","a":{"t":"Maximum particle size it can carry"},"x":"asks for a definition or description, keyed with a phrase a player could word many ways"}
-]},
 {"rl": "AnishMATH_Week1Part2 · copy 1", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/AnishMATH_Week1Part2.doc","q":[
 {"i":101895,"s":"math","f":"SA","qt":"tossup","n":1,"q":"When using polar coordinates, the generic graph of represents the graph of what?","a":{"t":"Conic Section"},"x":"Equation is missing from the question."},
 {"i":101897,"s":"math","f":"SA","qt":"tossup","n":3,"q":"What is x if log_x49 = 6.","a":{"t":"Cube root of 7"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
@@ -1153,8 +1150,7 @@
 {"i":111023,"s":"bio","f":"SA","qt":"tossup","n":6,"q":"What is the definition of genetics","a":{"t":"Science of heredity and variation in organisms"},"x":"asks for a definition or description, keyed with a phrase a player could word many ways"},
 {"i":111027,"s":"bio","f":"SA","qt":"tossup","n":8,"q":"How many major systems are there in the human body","a":{"t":"5 (nervous, respiratory, immune, endocrine, circulatory)"},"x":"Standard count is 11 organ systems; \"5\" depends on an unstated list and the key holds an explanation"},
 {"i":111041,"s":"bio","f":"SA","qt":"tossup","n":15,"q":"What is the definition of microbiology","a":{"t":"STUDY OF LIFE THAT IS TOO CANNOT BE SEEN BY HUMAN EYE"},"x":"The answer is an explanation, not a short answer"},
-{"i":111052,"s":"bio","f":"MC","qt":"bonus","n":20,"q":"How long ago is the earliest evidence of life we have","c":{"W":"1.2 million years","X":"2.5 million years","Y":"3.8 million years","Z":"5 million years"},"a":{"t":"3.8 million years","l":"Y"},"x":"All choices are in million years but earliest evidence of life is about 3.8 billion years old."},
-{"i":111060,"s":"bio","f":"SA","qt":"bonus","n":24,"q":"How does DNA physically differ from RNA","a":{"t":"DNA IS DOUBLE STRANDED; RNA IS SINGLE STRANDED"},"x":"The answer is an explanation, not a short answer"}
+{"i":111052,"s":"bio","f":"MC","qt":"bonus","n":20,"q":"How long ago is the earliest evidence of life we have","c":{"W":"1.2 million years","X":"2.5 million years","Y":"3.8 million years","Z":"5 million years"},"a":{"t":"3.8 million years","l":"Y"},"x":"All choices are in million years but earliest evidence of life is about 3.8 billion years old."}
 ]},
 {"rl": "Sci Bowl 12 #1", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/SciXBowlXXX12XX%231.docx","q":[
 {"i":109103,"s":"bio","f":"SA","qt":"tossup","n":14,"q":"A recent discovery at Mono Lake shows that bacteria that were once thought to need phosphorus to sustain growth, can now substitute what other element?","a":{"t":"ARSENIC"},"x":"the Mono Lake arsenic-life claim was refuted and the paper retracted, so the question rests on a false premise"}
@@ -1632,7 +1628,6 @@
 {"rl": "Science Bowl Questions 12-2-10", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/ScienceXBowlXQuestionsX12-2-10.docx","q":[
 {"i":113509,"s":"energy","f":"SA","qt":"bonus","n":2,"q":"What is the formula for work?","a":{"t":"Work = Force x Distance"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":113525,"s":"energy","f":"SA","qt":"bonus","n":10,"q":"Burning fossil fuels generates","a":{"t":"electricity"},"x":"incomplete question: burning fossil fuels also generates heat and CO2, so no single answer"},
-{"i":113527,"s":"phys","f":"SA","qt":"bonus","n":11,"q":"What happens to an atom in order to create nuclear energy?","a":{"t":"the nucleus is split into 2 smaller nuclei"},"x":"The answer is an explanation, not a short answer"},
 {"i":113528,"s":"energy","f":"MC","qt":"tossup","n":12,"q":"What percentage of oil is used in automobiles?","c":{"W":"22 %","X":"35 %","Y":"55 %","Z":"75 %"},"a":{"t":"55 %","l":"Y"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":113532,"s":"energy","f":"SA","qt":"bonus","n":14,"q":"What is the formula for power?","a":{"t":"Power = work done / time interval"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":113544,"s":"phys","f":"SA","qt":"tossup","n":21,"q":"What is gravitational potential energy","a":{"t":"potential energy due to elevated position"},"x":"asks for a definition or description, keyed with a phrase a player could word many ways"},
@@ -1698,7 +1693,6 @@
 {"i":114238,"s":"energy","f":"SA","qt":"bonus","n":23,"q":"What Disney cartoon character is named after a former planet?","a":{"t":"Pluto (the dog)"},"x":"Energy trivia left out on December 13, 2026 (owner rule): Disney trivia"}
 ]},
 {"rl": "Science Bowl Questions · 2012-12-04", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/archive/85.txt.mail","q":[
-{"i":114247,"s":"chem","f":"SA","qt":"tossup","n":5,"q":"What do Ruthenium, Rhodium, Palladium, Silver, Osmium, Iridium, Platinum and Gold have in common?","a":{"t":"They do not rust"},"x":"The answer is an explanation, not a short answer"},
 {"i":114253,"s":"chem","f":"MC","qt":"tossup","n":12,"q":"What type of atom has a mass of 58?","c":{"W":"Iron","X":"Copper","Y":"Nickel","Z":"Cobalt"},"a":{"t":"Cobalt","l":"Z"},"x":"Nickel (58.69) and cobalt (58.93) both have masses near 58, and Ni-58 is the common mass-58 isotope, so key cobalt is not defensible as unique."},
 {"i":114257,"s":"ess","f":"MC","qt":"tossup","n":16,"q":"Which is the largest known star that humans have found?","c":{"W":"NML Cygni","X":"Rigel","Y":"Betelgeuse","Z":"VY Canis Majoris"},"a":{"t":"NML Cygni","l":"W"},"x":"Largest known star is out of date and disputed; NML Cygni and VY Canis Majoris are no longer the accepted largest"}
 ]},
@@ -2342,9 +2336,6 @@
 {"rl": "bioqs2012", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/archive/316.txt.mail","q":[
 {"i":104184,"s":"bio","f":"SA","qt":"bonus","n":6,"q":"Within sickle cell anemia, what occurs between the afflicted proteins?","a":{"t":"THEY FORM CRYSTYLLIZING FIBERS"},"x":"The answer is an explanation, not a short answer"}
 ]},
-{"rl": "bioqs3", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/unparsed/bioqs3.doc","q":[
-{"i":104139,"s":"bio","f":"SA","qt":"bonus","n":8,"q":"Within spiders what is the function of the gonopore?","a":{"t":"IT SERVES AS AN EXIT FOR EGGS"},"x":"The answer is an explanation, not a short answer"}
-]},
 {"rl": "bowl_practice · copy 1", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/bowl_practice.docx","q":[
 {"i":104270,"s":"math","f":"SA","qt":"bonus","n":7,"q":"If water is poured into a conical cup of these dimensions at a rate of 1 cubic meter per four seconds, how fast is the radius of the base changing per minute, on average?","a":{"t":"3 meters per minute"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":104279,"s":"energy","f":"MC","qt":"tossup","n":12,"q":"Of the Nobel Prizes, how many are related to science?","c":{"W":"1","X":"2","Y":"3","Z":"4"},"a":{"t":"3","l":"Y"},"x":"Energy trivia left out on December 13, 2026 (owner rule): random count of science Nobel prizes"},
@@ -2657,8 +2648,7 @@
 {"rl": "science bowl · 2009-11-02", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/archive/411.txt.mail","q":[
 {"i":114877,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"What characteristic separates Animalia from the other kingdoms?","a":{"t":"eukaryotic, multicellular, no cell walls, or they are all motile"},"x":"The answer is an explanation, not a short answer"},
 {"i":114881,"s":"bio","f":"SA","qt":"bonus","n":9,"q":"What does the Cell Theory state?","a":{"t":"The cell is the fundamental unit of life"},"x":"The answer is an explanation, not a short answer"},
-{"i":114897,"s":"bio","f":"MC","qt":"bonus","n":18,"q":"Mult. Choice: Which of the following animals can clone itself?","c":{"W":"Sea Anemone","X":"cow","Y":"starfish","Z":"cat"},"a":{"t":"Sea Anemone","l":"W"},"x":"Both sea anemones and starfish can reproduce asexually by cloning."},
-{"i":114900,"s":"bio","f":"SA","qt":"tossup","n":20,"q":"What is the Guthrie Test?","a":{"t":"a medical test performed on newborn infants to detect phenylketonuria"},"x":"asks for a definition or description, keyed with a phrase a player could word many ways"}
+{"i":114897,"s":"bio","f":"MC","qt":"bonus","n":18,"q":"Mult. Choice: Which of the following animals can clone itself?","c":{"W":"Sea Anemone","X":"cow","Y":"starfish","Z":"cat"},"a":{"t":"Sea Anemone","l":"W"},"x":"Both sea anemones and starfish can reproduce asexually by cloning."}
 ]},
 {"rl": "science bowl · 2012-01-14", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/archive/215.txt.mail","q":[
 {"i":114904,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"What is the bond order of a nitrate ion?","a":{"t":"4/3"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},

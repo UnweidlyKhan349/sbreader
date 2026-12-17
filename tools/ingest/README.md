@@ -47,6 +47,8 @@ node tools/ingest/fetch.js --only <slug> && node tools/ingest/extract.js
 node tools/ingest/build.js --write-corrections --only <slug>
 ```
 
+`tools/keycheck.js apply` does this for the tournaments it changed (with `--only`, since December 17, 2026: it used to rebuild every tournament, which records the questions of any tournament whose packets aren't downloaded as kept whole).
+
 `--write-corrections` matches each question to its parsed record (same toss-up/bonus and number, else the closest wording), stores the differences, and checks that they rebuild the bank exactly before it finishes. A better parser means smaller corrections: after changing `parse.js`, rerun `--write-corrections` for every tournament and compare the report.
 
 ## What can't be fetched

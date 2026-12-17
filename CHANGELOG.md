@@ -501,3 +501,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Packet pages: four questions that aren't played (CSBL 17, ESBOT 2 packets 11 and 13, ICSBT 3 packet 13) show their pictures again instead of a broken image.
 - Accounts: a username can be any length (it was at most 24 characters), as on QB Reader. A long one is cut off with "…" in the navbar, with the whole name on hover, and wraps on the Account and home pages.
 - 33 questions are played again that had been left out only because their answer was written as a long sentence, though what they ask is a fact ("L/4; F", "53 AND 31", a figure's matching answer): among them four visual bonuses (CSBL, ESBOT 2, ICSBT 3) and SBST Spring's star bonus as its packet prints it.
+- 47 definition and "why" questions are played again ("What is the magnitude of a star?", "Why do most rocks sink in water?"): each has a short answer a player can say, and the packet's own wording is accepted too.
+- Grading: a numbered matching answer typed with each number run into its answer (`1y 2w 3x`, `1y2w3x`) is right, as `1 y 2 w 3 x` already was.

@@ -813,6 +813,17 @@ test('roman and arabic item numbers, and a numbered key answered in order withou
     assert.ok(isCorrect('1 VENUS, 2 MARS, 3 MERCURY', typed, { question: q }), typed);
   }
   assert.ok(!isCorrect('1 VENUS, 2 MARS, 3 MERCURY', 'mars, venus, mercury', { question: q }));
+  // each number run into its answer, as a player types fast (ESBOT 2's
+  // Fourier-series matching bonus, keyed 1) Y; 2) W; 3) X)
+  const qm = 'Which sets of Fourier coefficients match with functions 1, 2, and 3, respectively?';
+  for (const typed of ['1y 2w 3x', '1y, 2w, 3x', '1y2w3x', '1Y 2W 3X.']) {
+    assert.ok(isCorrect('1) Y; 2) W; 3) X', typed, { question: qm }), typed);
+  }
+  for (const typed of ['1y 2x 3w', '1w 2y 3x', '1y 2w', '1y 2w 3x 4z']) {
+    assert.ok(!isCorrect('1) Y; 2) W; 3) X', typed, { question: qm }), typed);
+  }
+  assert.ok(isCorrect('1 VENUS, 2 MARS, 3 MERCURY', '1venus 2mars 3mercury', { question: q }));
+  assert.ok(!isCorrect('1 VENUS, 2 MARS, 3 MERCURY', '1mars 2venus 3mercury', { question: q }));
 });
 
 test('what a keyboard lacks, typed in words or letters, reads as the symbol', () => {

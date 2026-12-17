@@ -50,12 +50,6 @@
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/6791","q":[
 {"i":93397,"s":"energy","f":"MC","qt":"bonus","n":119,"q":"Johannes Stark won a nobel prize for his discovery in which year?","c":{"W":"1914","X":"1919","Y":"1929","Z":"1942"},"a":{"t":"1919","l":"X"},"x":"Energy trivia left out on December 13, 2026 (owner rule): what year Nobel prize"}
 ]},
-{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/6967","q":[
-{"i":93723,"s":"phys","f":"SA","qt":"tossup","n":458,"q":"The Sun is a white star. Why does it appear yellow when seen from the Earth?","a":{"t":"RAYLEIGH SCATTERING REMOVES THE SHORTER (BLUE) WAVELENGTHS FROM ITS DIRECT LIGHT","ac":["RAYLEIGH SCATTERING","BLUE LIGHT IS SCATTERED"]},"x":"The answer is an explanation, not a short answer"}
-]},
-{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/6967","q":[
-{"i":93724,"s":"phys","f":"SA","qt":"bonus","n":459,"q":"Why does the Sun appear red as it grows closer to the horizon?","a":{"t":"ITS LIGHT CROSSES MORE AIR, SO MORE OF THE SHORTER WAVELENGTHS ARE SCATTERED AWAY","ac":["RAYLEIGH SCATTERING","MORE RAYLEIGH SCATTERING","MORE ATMOSPHERE SCATTERS THE SHORTER WAVELENGTHS"]},"x":"The answer is an explanation, not a short answer"}
-]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/6994","q":[
 {"i":93772,"s":"phys","f":"SA","qt":"tossup","n":508,"q":"Time travel to the past is believed to be impossible because of the existence of temporal paradoxes. Describe the most famous of these paradoxes, the grandfather paradox.","a":{"t":"IF A MAN WENT BACK IN TIME AND ACCIDENTALLY (OR NOT) KILLED HIS GRANDFATHER BEFORE MEETING HIS GRANDMOTHER, THEN HE WOULD HAVE NEVER BEEN CONCEIVED AND WOULD HAVE NEVER BEEN ABLE TO GO BACK IN TIME AND KILL HIS GRANDFATHER","ac":["A TIME TRAVELER WHO KILLS HIS GRANDFATHER WOULD NEVER BE BORN, SO COULD NOT GO BACK TO KILL HIM"]},"x":"The answer is an explanation, not a short answer"}
 ]},

@@ -77,6 +77,7 @@
 {"i":117361,"m":14,"set":{"s":"ess","q":"How were scientists able to measure previous CO2 levels?"},"sub":{"a":["t","l"]}},
 {"i":117362,"m":15,"sub":{"a":["t","l"]}},
 {"i":118085,"m":16,"set":{"c.W":"5 °C","c.X":"4 °C","c.Y":"Below 4 °C","c.Z":"Below 3 °C","a.t":"4 °C"},"sub":{"a":["t","l"]}},
+{"i":117363,"m":17,"set":{"a.t":"WATER MOLECULES SURROUNDING AN ION","a.ac":["Sphere of water molecules surrounding a dissolved ion","sphere of water molecules around an ion"],"a.ax":["SHELL OF WATER MOLECULES AROUND AN ION","WATER MOLECULES AROUND A DISSOLVED ION","LAYER OF WATER AROUND AN ION","SOLVATION SHELL","shell of water around an ion"]}},
 {"i":117364,"m":18,"set":{"q":"To the nearest whole number, what is the molecular mass of C6H12O6? In daltons","a.ax":["180 da","180 amu"]}},
 {"i":117365,"m":19,"sub":{"a":["t","l"]}},
 {"i":117366,"m":20,"sub":{"a":["t","l"]}},
@@ -132,6 +133,7 @@
 {"i":117415,"m":19},
 {"i":117416,"m":21,"set":{"q":"What are substances that minimize changes in the concentrations of H^+ and OH^- in a solution?","a.ax":["buffer solution","buffering agents"]}},
 {"i":117417,"m":22,"sub":{"a":["t","l"]}},
+{"i":117418,"m":23,"set":{"a.t":"MOLES OF SOLUTE PER LITER OF SOLUTION; MOLES OF SOLUTE PER KILOGRAM OF SOLVENT","a.ac":["Molarity is the number of moles of solute per liter of solution, molality is the number of moles of solute per kilogram of solvent"],"a.ax":["MOLES PER LITER; MOLES PER KILOGRAM","MOL/L; MOL/KG","in that order"]}},
 {"i":117419,"m":24,"set":{"s":"chem","q":"Most buffer solutions contain"},"sub":{"a":["t","l"]}}],
 [
 {"i":117420,"m":0,"set":{"s":"chem"},"sub":{"a":["t","l"]}},

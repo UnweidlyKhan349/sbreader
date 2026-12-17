@@ -3237,6 +3237,20 @@
     if (stripped.some((x) => !/[A-Z]/i.test(x))) return null;
     return { n: stripped.length, alts: stripped.map(partVariants), floating: [], ordered: true, noSlash: true };
   }
+  // The same answer typed with each number run into its answer ("1y 2w 3x",
+  // "1y,2w,3x", "1y2w3x" for "1) Y; 2) W; 3) X"): read as the answers alone,
+  // in order, but only when the numbers run 1, 2, 3 … one per part of the key.
+  function unglueLabels(typed, n) {
+    const re = /\(?([1-9])[).:\-–=]?\s*([A-Za-z]+(?:\s+[A-Za-z]+)*)[\s,;]*/gy;
+    if (!/^\s*\(?[1-9][).:\-–=]?[A-Za-z]/.test(typed)) return null;
+    const s = typed.trim().replace(/[.\s]+$/, '');
+    const parts = [];
+    let m;
+    re.lastIndex = 0;
+    while (re.lastIndex < s.length && (m = re.exec(s))) parts.push(m);
+    if (re.lastIndex !== s.length || parts.length !== n || parts.some((x, i) => +x[1] !== i + 1)) return null;
+    return parts.map((x) => x[2]).join(', ');
+  }
 
   // A key that is only roman item numerals ("I, III, II", "II ONLY", "I
   // AND III") read with digits, and the typed answer too, for a question
@@ -3278,7 +3292,13 @@
       return mathEquivalent(typed, k, q) || sameTuple(typed, k, q) || sameRomanList(typed, k, q)
         || samePlusMinus(typed, k) || sameIsotope(typed, k) || sameTrueFalse(typed, k, q) || sameRatio(typed, k, q)
         || sameOrdinal(typed, k) || sameJoined(typed, k) || sameAbbreviation(typed, k) || sameGenotype(typed, k, q)
-        || (() => { const spec = labelledKeySpec(k); return !!spec && checkMultiPart(typed, spec) === 'exact'; })();
+        || (() => {
+          const spec = labelledKeySpec(k);
+          if (!spec) return false;
+          if (checkMultiPart(typed, spec) === 'exact') return true;
+          const spaced = unglueLabels(typed, spec.n);
+          return !!spaced && checkMultiPart(spaced, spec) === 'exact';
+        })();
     };
     if (!keys.some(hit)) return close ? 'close' : false;
     // a "do not accept" form said another way is still not accepted

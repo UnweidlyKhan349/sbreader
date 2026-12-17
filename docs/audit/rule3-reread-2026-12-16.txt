@@ -1,5 +1,6 @@
 # Rule 3 removals re-read (December 16, 2026)
 # Every question left out as "an explanation, not a short answer" or "a definition or description", read again.
+# December 17, 2026: the owner ruled that a definition or "why" question is played when its answer can be said in a few words; 47 of the 48 marked DEFINITION-OR-WHY were put back (RESTORED-DEC-17).
 # id | set | verdict | note
 
 3181 | csbl | RESTORED | 
@@ -13,15 +14,15 @@
 125041 | evan-zhong-study-sets | EXPLANATION | the answer is a reason, process or description in a sentence
 117354 | evan-zhong-study-sets | RESTORED | 
 117359 | evan-zhong-study-sets | EXPLANATION | the answer is a reason, process or description in a sentence
-117363 | evan-zhong-study-sets | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+117363 | evan-zhong-study-sets | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 117386 | evan-zhong-study-sets | EXPLANATION | the answer is a reason, process or description in a sentence
 125042 | evan-zhong-study-sets | EXPLANATION | the answer is a reason, process or description in a sentence
-117418 | evan-zhong-study-sets | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+117418 | evan-zhong-study-sets | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 117423 | evan-zhong-study-sets | EXPLANATION | the answer is a reason, process or description in a sentence
 117426 | evan-zhong-study-sets | EXPLANATION | the answer is a reason, process or description in a sentence
 87678 | icsbt-3 | RESTORED | 
 100560 | mira-loma-question-database | EXPLANATION | the answer is a reason, process or description in a sentence
-101856 | mira-loma-question-database | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+101856 | mira-loma-question-database | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 102110 | mira-loma-question-database | UNUSABLE | text garbled (key lost)
 102442 | mira-loma-question-database | UNUSABLE | trick question with no measurable answer
 102444 | mira-loma-question-database | RESTORED | 
@@ -32,7 +33,7 @@
 111019 | mira-loma-question-database | EXPLANATION | the answer is a reason, process or description in a sentence
 111023 | mira-loma-question-database | EXPLANATION | the answer is a reason, process or description in a sentence
 111041 | mira-loma-question-database | EXPLANATION | the answer is a reason, process or description in a sentence
-111060 | mira-loma-question-database | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+111060 | mira-loma-question-database | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 109305 | mira-loma-question-database | RESTORED | 
 110372 | mira-loma-question-database | UNUSABLE | key is not the buoyant force (it is the apparent mass)
 111300 | mira-loma-question-database | EXPLANATION | the answer is a reason, process or description in a sentence
@@ -56,10 +57,10 @@
 113417 | mira-loma-question-database | UNUSABLE | two choices are the same (mafic)
 113477 | mira-loma-question-database | EXPLANATION | the answer is a reason, process or description in a sentence
 113493 | mira-loma-question-database | COPY | copy of Mira Loma 106551, now played
-113527 | mira-loma-question-database | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+113527 | mira-loma-question-database | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 113539 | mira-loma-question-database | RESTORED | 
 113544 | mira-loma-question-database | EXPLANATION | the answer is a reason, process or description in a sentence
-114247 | mira-loma-question-database | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+114247 | mira-loma-question-database | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 114341 | mira-loma-question-database | UNUSABLE | key wrong (Hawking radiation is not light escaping)
 112836 | mira-loma-question-database | RESTORED | 
 113047 | mira-loma-question-database | RESTORED | 
@@ -74,24 +75,24 @@
 117099 | mira-loma-question-database | RESTORED | 
 117120 | mira-loma-question-database | UNUSABLE | key is another question
 104184 | mira-loma-question-database | EXPLANATION | the answer is a reason, process or description in a sentence
-104139 | mira-loma-question-database | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+104139 | mira-loma-question-database | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 109490 | mira-loma-question-database | UNUSABLE | key is another question
 109983 | mira-loma-question-database | UNUSABLE | several questions run together
 114877 | mira-loma-question-database | EXPLANATION | the answer is a reason, process or description in a sentence
 114881 | mira-loma-question-database | EXPLANATION | the answer is a reason, process or description in a sentence
-114900 | mira-loma-question-database | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+114900 | mira-loma-question-database | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 115004 | mira-loma-question-database | EXPLANATION | the answer is a reason, process or description in a sentence
 19460 | nesb | RESTORED | 
 117470 | nosb | RESTORED | 
 117481 | nosb | EXPLANATION | the answer is a reason, process or description in a sentence
-117502 | nosb | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+117502 | nosb | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 117517 | nosb | EXPLANATION | the answer is a reason, process or description in a sentence
-117530 | nosb | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+117530 | nosb | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 117534 | nosb | RESTORED | 
 117549 | nosb | EXPLANATION | the answer is a reason, process or description in a sentence
 117562 | nosb | EXPLANATION | the answer is a reason, process or description in a sentence
-117573 | nosb | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
-117583 | nosb | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+117573 | nosb | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
+117583 | nosb | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 117611 | nosb | EXPLANATION | the answer is a reason, process or description in a sentence
 117615 | nosb | EXPLANATION | the answer is a reason, process or description in a sentence
 117646 | nosb | RESTORED | 
@@ -104,7 +105,7 @@
 117720 | nosb | RESTORED | 
 117724 | nosb | RESTORED | 
 117747 | nosb | EXPLANATION | the answer is a reason, process or description in a sentence
-117753 | nosb | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+117753 | nosb | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 117776 | nosb | EXPLANATION | the answer is a reason, process or description in a sentence
 117778 | nosb | EXPLANATION | the answer is a reason, process or description in a sentence
 117804 | nosb | EXPLANATION | the answer is a reason, process or description in a sentence
@@ -116,16 +117,16 @@
 117925 | nosb | EXPLANATION | the answer is a reason, process or description in a sentence
 117927 | nosb | EXPLANATION | the answer is a reason, process or description in a sentence
 117954 | nosb | EXPLANATION | the answer is a reason, process or description in a sentence
-117956 | nosb | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+117956 | nosb | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 117959 | nosb | RESTORED | 
 117963 | nosb | EXPLANATION | the answer is a reason, process or description in a sentence
 117964 | nosb | EXPLANATION | the answer is a reason, process or description in a sentence
 117965 | nosb | EXPLANATION | the answer is a reason, process or description in a sentence
 117983 | nosb | EXPLANATION | the answer is a reason, process or description in a sentence
 77683 | nsb-ms-regs | RESTORED | 
-77755 | nsb-ms-regs | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+77755 | nsb-ms-regs | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 77821 | nsb-ms-regs | RESTORED | 
-77031 | nsb-ms-regs | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+77031 | nsb-ms-regs | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 79441 | nsb-ms-regs | RESTORED | 
 89604 | nsb-nationals-2005 | RESTORED | 
 60588 | nsb-regs | RESTORED | 
@@ -136,20 +137,20 @@
 95815 | question-exchange-2016 | RESTORED | 
 27698 | sbst-spring | RESTORED | 
 120546 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
-120625 | scibowl-com-submissions | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
-120651 | scibowl-com-submissions | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
-120652 | scibowl-com-submissions | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
-120665 | scibowl-com-submissions | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+120625 | scibowl-com-submissions | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
+120651 | scibowl-com-submissions | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
+120652 | scibowl-com-submissions | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
+120665 | scibowl-com-submissions | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 120803 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 120809 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
-120826 | scibowl-com-submissions | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
-120938 | scibowl-com-submissions | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+120826 | scibowl-com-submissions | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
+120938 | scibowl-com-submissions | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 125836 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 125842 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 125886 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 125892 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 125912 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
-125964 | scibowl-com-submissions | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+125964 | scibowl-com-submissions | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 125993 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 125995 | scibowl-com-submissions | UNUSABLE | key wrong (fetch is the distance of open water the wind blows over)
 126010 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
@@ -163,9 +164,9 @@
 118251 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 118301 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 118302 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
-118413 | scibowl-com-submissions | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+118413 | scibowl-com-submissions | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 118521 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
-118537 | scibowl-com-submissions | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+118537 | scibowl-com-submissions | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 118583 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 118685 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 118824 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
@@ -179,7 +180,7 @@
 126110 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126234 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126249 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
-126263 | scibowl-com-submissions | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+126263 | scibowl-com-submissions | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 126267 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126268 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126293 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
@@ -192,11 +193,11 @@
 126455 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126456 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126457 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
-126495 | scibowl-com-submissions | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+126495 | scibowl-com-submissions | UNUSABLE | asks how the substance is produced too, which its packet doesn't answer (both readers, December 17, 2026)
 126513 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126522 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126539 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
-119232 | scibowl-com-submissions | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+119232 | scibowl-com-submissions | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 119557 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 119572 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126177 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
@@ -205,12 +206,12 @@
 126485 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126496 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126523 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
-121198 | scibowl-com-submissions | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+121198 | scibowl-com-submissions | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 121208 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 121325 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 121330 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
-121641 | scibowl-com-submissions | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
-121738 | scibowl-com-submissions | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+121641 | scibowl-com-submissions | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
+121738 | scibowl-com-submissions | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 125939 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126021 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126054 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
@@ -245,7 +246,7 @@
 126412 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126454 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126516 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
-119640 | scibowl-com-submissions | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+119640 | scibowl-com-submissions | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 124020 | scibowl-com-submissions | COPY | copy of NSB Nationals 2005 89604, now played
 125919 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126264 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
@@ -261,42 +262,42 @@
 126307 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126313 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126318 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
-126323 | scibowl-com-submissions | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+126323 | scibowl-com-submissions | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 126451 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126500 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126508 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
 126521 | scibowl-com-submissions | EXPLANATION | the answer is a reason, process or description in a sentence
-93723 | scibowldb-hw | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
-93724 | scibowldb-hw | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+93723 | scibowldb-hw | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
+93724 | scibowldb-hw | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 93772 | scibowldb-hw | EXPLANATION | the answer is a reason, process or description in a sentence
 96355 | scibowldb-hw | EXPLANATION | the answer is a reason, process or description in a sentence
 94233 | scibowldb-hw | EXPLANATION | the answer is a reason, process or description in a sentence
 94780 | scibowldb-hw | RESTORED | 
-90494 | science-bowl-subject-sets-1991-93 | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
-91918 | science-bowl-subject-sets-1991-93 | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+90494 | science-bowl-subject-sets-1991-93 | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
+91918 | science-bowl-subject-sets-1991-93 | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 92410 | science-bowl-subject-sets-1991-93 | EXPLANATION | the answer is a reason, process or description in a sentence
-92608 | science-bowl-subject-sets-1991-93 | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
-92669 | science-bowl-subject-sets-1991-93 | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+92608 | science-bowl-subject-sets-1991-93 | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
+92669 | science-bowl-subject-sets-1991-93 | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 92678 | science-bowl-subject-sets-1991-93 | EXPLANATION | the answer is a reason, process or description in a sentence
 98437 | stuyvesant-question-bank | EXPLANATION | the answer is a reason, process or description in a sentence
 98449 | stuyvesant-question-bank | EXPLANATION | the answer is a reason, process or description in a sentence
 98465 | stuyvesant-question-bank | UNUSABLE | key self-contradictory (virus, accept bacteria)
-98195 | stuyvesant-question-bank | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+98195 | stuyvesant-question-bank | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 98196 | stuyvesant-question-bank | EXPLANATION | the answer is a reason, process or description in a sentence
-98480 | stuyvesant-question-bank | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+98480 | stuyvesant-question-bank | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 98485 | stuyvesant-question-bank | EXPLANATION | the answer is a reason, process or description in a sentence
 98490 | stuyvesant-question-bank | EXPLANATION | the answer is a reason, process or description in a sentence
 98499 | stuyvesant-question-bank | EXPLANATION | the answer is a reason, process or description in a sentence
 98501 | stuyvesant-question-bank | RESTORED | 
 98519 | stuyvesant-question-bank | RESTORED | 
-98273 | stuyvesant-question-bank | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
-98327 | stuyvesant-question-bank | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
-99081 | stuyvesant-question-bank | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
-99275 | stuyvesant-question-bank | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+98273 | stuyvesant-question-bank | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
+98327 | stuyvesant-question-bank | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
+99081 | stuyvesant-question-bank | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
+99275 | stuyvesant-question-bank | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 99276 | stuyvesant-question-bank | EXPLANATION | the answer is a reason, process or description in a sentence
-99283 | stuyvesant-question-bank | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
-99308 | stuyvesant-question-bank | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
-99311 | stuyvesant-question-bank | DEFINITION-OR-WHY | answerable in a term or phrase, but asks why, how, a difference or a definition (README rule 3 keeps these out)
+99283 | stuyvesant-question-bank | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
+99308 | stuyvesant-question-bank | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
+99311 | stuyvesant-question-bank | RESTORED-DEC-17 | a definition or "why" answerable in a few words: played since December 17, 2026 (owner's ruling)
 99680 | stuyvesant-question-bank | EXPLANATION | the answer is a reason, process or description in a sentence
 100045 | stuyvesant-question-bank | UNUSABLE | key wrong (complementary angles have equal ranges)
 100109 | stuyvesant-question-bank | RESTORED | 

@@ -67446,3 +67446,77 @@
 8015|not|undulator d and x, free electron laser c and w
 87678|alt|three-jet event ;; electron positron annihilation to quark antiquark and gluon ;; e+e- to q qbar g
 87678|not|electron-positron annihilation into a quark-antiquark pair
+
+# Definition and "why" questions put back in play (December 17, 2026)
+77755|alt|they do not infect humans ;; phages only infect bacteria ;; bacteriophages infect bacteria not humans
+77755|not|bacteria are not harmful
+90494|alt|a filter in its mouth ;; filter-feeding structure ;; strainer
+91918|alt|bone loss ;; loss of bone mass ;; decrease in bone density
+91918|not|loss of muscle mass
+98195|alt|relieves supercoiling ;; relaxes supercoiled dna ;; relieves torsional strain in dna
+98273|alt|the dominant vegetation of a climax community ;; stable end stage vegetation ;; final stage of succession
+98327|alt|lower oxygen levels ;; less atmospheric oxygen ;; decreased oxygen
+98327|not|less carbon dioxide ;; lower temperatures
+98480|alt|classical conditioning ;; conditioning dogs to salivate at a bell ;; dogs salivating at the sound of a bell
+104139|alt|egg exit ;; genital opening ;; opening for laying eggs
+111060|alt|dna is double stranded and rna is single stranded ;; dna double-stranded rna single-stranded ;; double stranded vs single stranded
+111060|not|dna is single-stranded; rna is double-stranded
+114900|alt|test for pku ;; newborn screening for pku ;; pku test
+114900|not|test for cystic fibrosis
+117363|alt|water molecules around an ion ;; shell of water around an ion ;; solvation shell
+117418|alt|moles of solute per liter of solution and moles of solute per kilogram of solvent ;; moles per liter; moles per kilogram ;; mol/L; mol/kg
+117418|not|moles per kilogram; moles per liter
+117502|alt|tolerates a wide range of temperature ;; wide temperature tolerance ;; can tolerate a wide range of temperatures
+117502|not|tolerates a narrow range of temperatures
+118413|alt|diffusion of water through a semipermeable membrane ;; diffusion of water across a selectively permeable membrane ;; movement of water across a semipermeable membrane
+118537|alt|division of the cytoplasm ;; cytoplasmic division ;; splitting of the cytoplasm
+118537|not|division of the nucleus
+126263|alt|dose that kills half the population ;; median lethal dose ;; lethal dose for 50 percent
+126495|rm||two-part answer (substance plus how it is produced) cannot be said in a few words and checked
+99081|alt|increases across a period and decreases down a group ;; increases left to right and decreases down a group ;; increases left to right; decreases top to bottom
+99081|not|decreases left to right; increases top to bottom
+114247|alt|they are noble metals ;; noble metal ;; they are resistant to corrosion
+119232|alt|entropy always increases ;; entropy of an isolated system increases ;; the entropy of the universe is always increasing
+119232|not|energy is conserved
+126323|alt|is there life in the deep sea ;; whether life exists in the deep ocean ;; is there life in the deep ocean
+99275|alt|boundary between air masses ;; where two air masses meet ;; boundary between two air masses
+99283|alt|angle of sunlight ;; the angle at which sunlight hits the earth ;; angle of the sun's rays
+99308|alt|by the direction they blow from ;; by the direction they come from ;; by where they come from
+99308|not|by the direction they blow toward
+99311|alt|internal arrangement of its atoms ;; crystal structure ;; atomic structure
+101856|alt|maximum particle size ;; largest particle it can carry ;; the largest particle size it can carry
+101856|not|total amount of sediment it can carry
+117530|alt|narrow strip of land connecting two land masses ;; narrow land bridge between two landmasses ;; a narrow strip of land that connects two larger landmasses
+117530|not|narrow strip of water connecting two seas
+117573|alt|rov is tethered and auv is not ;; rov has a cable and auv does not ;; auv is untethered and rov is tethered
+117573|not|auv is tethered; rov is not
+117583|alt|sediments from land ;; land-derived sediments ;; sediments eroded from land
+117583|not|sediments from marine organisms
+117753|alt|the ocean is warming ;; ocean gains heat ;; heat is entering the ocean
+117753|not|the ocean is losing heat
+117956|alt|basalt has smaller crystals ;; gabbro has larger crystals ;; crystal size
+117956|not|gabbro is extrusive
+120625|alt|how bright it is ;; brightness of the star ;; a measure of its brightness
+120651|alt|the point where meteors appear to originate ;; point meteors seem to come from ;; the point from which meteors appear to come
+120652|alt|time between new moons ;; time between successive new moons ;; about 29.5 days
+120652|not|time between sunrises ;; 27.3 days
+120665|alt|an object passing in front of the sun ;; a planet passing in front of the sun ;; an object crossing the face of the sun
+120826|alt|solar energy per unit area at the top of the atmosphere ;; the amount of solar radiation reaching the top of earth's atmosphere ;; 1361 W/m^2
+120938|alt|how elongated an orbit is ;; how oval an orbit is ;; shape of orbit
+121198|alt|water vapor condenses on them ;; condensation nuclei ;; cloud condensation nuclei
+121641|alt|maximum particle size ;; largest particle it can carry ;; maximum size of particles the stream can transport
+121641|not|total sediment load
+121738|alt|blowing snow with no snow falling ;; wind blowing snow already on the ground ;; blizzard conditions without falling snow
+125964|alt|minimum distance before tidal forces tear a body apart ;; closest distance a moon can orbit without being torn apart ;; distance within which tidal forces break up a satellite
+77031|alt|they are denser than water ;; denser than water ;; higher density than water
+77031|not|they are heavier
+92608|alt|power is the rate of doing work ;; power is work divided by time ;; power = work/time
+92608|not|work is power per unit time
+92669|alt|net force is zero ;; they sum to zero ;; they are balanced
+92669|not|they are all equal
+93723|alt|scattering of blue light ;; the atmosphere scatters blue light ;; blue light is scattered away
+93724|alt|rayleigh scattering ;; light passes through more atmosphere ;; more scattering of blue light
+113527|alt|nuclear fission ;; fission ;; the nucleus is split
+113527|not|fusion
+119640|alt|entropy of an isolated system never decreases ;; entropy always increases ;; entropy increases
+119640|not|energy is conserved

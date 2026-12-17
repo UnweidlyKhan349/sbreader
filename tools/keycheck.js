@@ -287,6 +287,7 @@ const cmds = {
     const done = new Set(fs.existsSync(doneFile) ? fs.readFileSync(doneFile, 'utf8').split('\n') : []);
     const by = new Map(a.map((r) => [r.i, r]));
     const rm = new Map(); let n = 0, bad = 0;
+    const touched = new Set();   // the tournaments whose questions change
     for (const l of fs.readFileSync(fixes, 'utf8').split('\n')) {
       if (!l || l[0] === '#' || done.has(l)) continue;
       const i = l.indexOf('|'), j = l.indexOf('|', i + 1);
@@ -320,7 +321,7 @@ const cmds = {
           if (r.a.l === L) r.a.t = r.c[L];   // an MC key's text is its choice's
         }
       } else { fail('UNKNOWN ACTION'); continue; }
-      done.add(l); n++;
+      done.add(l); n++; touched.add(r.ts);
     }
     moveToRemoved(a.filter((r) => rm.has(r.i)).map((r) => ({ ...r, x: rm.get(r.i) })));
     a = a.filter((r) => !rm.has(r.i));
@@ -348,11 +349,17 @@ const cmds = {
     // The rebuild-from-sources record (tools/ingest/) follows the bank: its
     // packet list and each question's differences from its parsed source.
     // (Only with the sources downloaded, tools/ingest/fetch.js and extract.js:
-    // without them every question would be recorded as kept whole.)
-    if (fs.existsSync(path.join(ROOT, '.ingest', 'text'))) {
+    // without them every question would be recorded as kept whole. Only the
+    // tournaments this apply changed are rebuilt, since a checkout often has
+    // only some tournaments' packets downloaded: rebuilding the rest would
+    // record their questions as kept whole too. Fixed December 17, 2026.)
+    for (const p of pairs) { const r = by.get(+p.split('=')[0]); if (r) touched.add(r.ts); }
+    const only = [...touched].filter(Boolean).sort();
+    if (only.length && fs.existsSync(path.join(ROOT, '.ingest', 'text'))) {
       run('node', ['tools/ingest/sources.js']);
-      console.log(run('node', ['tools/ingest/build.js', '--write-corrections']).trim().split('\n').pop());
-    } else console.log('tools/ingest corrections not refreshed: run fetch.js and extract.js, then build.js --write-corrections');
+      console.log(run('node', ['tools/ingest/build.js', '--write-corrections', '--only', only.join(',')]).trim().split('\n').pop());
+      console.log(`  (fetch.js and extract.js --only ${only.join(',')} first, if those packets aren't downloaded)`);
+    } else if (only.length) console.log(`tools/ingest corrections not refreshed: run fetch.js and extract.js, then build.js --write-corrections --only ${only.join(',')}`);
     run('node', ['tools/stamp-assets.js']);
     try { run('npm', ['test', '--silent']); console.log('npm test: pass'); }
     catch (e) { console.log('npm test: FAILED - run `npm test` and fix before committing'); process.exitCode = 1; }

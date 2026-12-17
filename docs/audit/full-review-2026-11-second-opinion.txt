@@ -26713,3 +26713,38 @@
 87678|ac|electron positron annihilation to quark antiquark and gluon
 87678|ac|e+e- to q qbar g
 8015|rj|undulator d and x, free electron laser c and w
+
+# Definition and "why" questions put back in play (December 17, 2026)
+126495|rm|
+77755|ac|phages only infect bacteria
+77755|ac|bacteriophages infect bacteria not humans
+90494|ac|a filter in its mouth
+98195|ac|relieves torsional strain in dna
+98273|ac|stable end stage vegetation
+98327|ac|less atmospheric oxygen
+98327|ac|decreased oxygen
+98480|ac|conditioning dogs to salivate at a bell
+98480|ac|dogs salivating at the sound of a bell
+104139|ac|egg exit
+104139|ac|opening for laying eggs
+111060|ac|dna double-stranded rna single-stranded
+111060|ac|double stranded vs single stranded
+117363|ac|shell of water around an ion
+117502|ac|can tolerate a wide range of temperatures
+118413|ac|movement of water across a semipermeable membrane
+114247|ac|they are resistant to corrosion
+119232|ac|entropy always increases
+126323|ac|whether life exists in the deep ocean
+99283|ac|angle of sunlight
+99283|ac|the angle at which sunlight hits the earth
+101856|ac|the largest particle size it can carry
+117530|ac|a narrow strip of land that connects two larger landmasses
+120826|ac|the amount of solar radiation reaching the top of earth's atmosphere
+121738|ac|blizzard conditions without falling snow
+125964|ac|distance within which tidal forces break up a satellite
+92608|ac|power is work divided by time
+93724|ac|more scattering of blue light
+113527|ac|the nucleus is split
+119640|ac|entropy always increases
+111060|rj|dna is single-stranded; rna is double-stranded
+92608|rj|work is power per unit time
