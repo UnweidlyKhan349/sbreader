@@ -329,7 +329,7 @@
 {"i":96785,"m":29,"set":{"q":"During which of the following periods did the Western Interior seaway primarily exist in North America?"},"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":96786,"m":30,"set":{"a.ax":["twice","2x","doubles"]},"order":["s","qt","n","f","q","a"]},
 {"i":96787,"m":31,"set":{"q":"Which of the following cannot be a possible color state for gluons, disregarding normalization:"},"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
-{"i":96788,"m":32,"set":{"q":"Find all the positive rational roots of the polynomial 3x^4+13x^2-7x+6","a.ax":["NO POSITIVE RATIONAL ROOTS"]},"order":["s","qt","n","f","q","a"]},
+{"i":96788,"m":32,"set":{"q":"Find all the positive rational roots of the polynomial 3x^4+13x^2-7x+6","a.t":"THERE ARE NONE","a.ac":["NONE"],"a.ax":["NO POSITIVE RATIONAL ROOTS"]},"order":["s","qt","n","f","q","a"]},
 {"i":96789,"m":33,"order":["s","qt","n","f","q","a"]},
 {"i":96790,"m":34,"set":{"c.Z":"Neither excitatory or inhibitory"},"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":96791,"m":35,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},

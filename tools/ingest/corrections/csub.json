@@ -1561,7 +1561,7 @@
 {"i":50408,"m":389,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50059,"m":40},
 {"i":50109,"m":90},
-{"i":50159,"m":140,"set":{"a.t":"EQUAL","a.ac":["THEY ARE EQUAL","CONGRUENT","SAME LENGTH"],"a.ax":["EQUAL LENGTH"]}},
+{"i":50159,"m":140,"set":{"a.ac":["EQUAL","CONGRUENT","SAME LENGTH"],"a.ax":["EQUAL LENGTH"]}},
 {"i":50209,"m":190,"set":{"a.t":"PHANEROZOIC EON"}},
 {"i":50259,"m":240},
 {"i":50359,"m":340},

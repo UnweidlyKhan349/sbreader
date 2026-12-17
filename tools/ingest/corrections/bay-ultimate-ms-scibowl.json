@@ -475,7 +475,7 @@
 {"i":53392,"m":20,"set":{"a.ac":["Brownian movement"]}},
 {"i":53393,"m":21},
 {"i":53394,"m":22,"set":{"q":"Which of the following pairs of minerals can be metamorphosed into marble?","c":true,"c.W":"Quartz and Calcite","c.X":"Dolomite and Halite","c.Y":"Quartz and Halite","c.Z":"Dolomite and Calcite","a.t":"Dolomite and Calcite","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
-{"i":53395,"m":23,"set":{"a.t":"FLOAT","a.ac":["IT WILL FLOAT","FLOATS"]}},
+{"i":53395,"m":23,"set":{"a.t":"IT WILL FLOAT","a.ac":["FLOAT","FLOATS"]}},
 {"i":53396,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":16,"q":"Michelle needs to find a job, so she applies to 1 job each day. Every week, she notices that she gets rejected from 5 jobs and gets interviews from the rest. After the 17th interview, she accepts the job. To the nearest week, how long in weeks did it take her to find a job?","a":true,"a.t":"9"},"order":["s","f","qt","n","q","a"]},
 {"i":53397,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":16,"q":"Liam’s favorite number is 67, and he wishes to factorize it. What are the positive integer divisors of the number 67?","a":true,"a.t":"1 and 67"},"order":["s","f","qt","n","q","a"]},
 {"i":53398,"m":24},

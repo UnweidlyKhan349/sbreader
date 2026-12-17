@@ -1564,7 +1564,7 @@
 [
 {"i":93809,"m":0,"set":{"n":546},"sub":{"a":["t","l"]}}],
 [
-{"i":93810,"m":0,"set":{"n":547,"a.t":"256 TIMES","a.ac":["IT INCREASES BY A FACTOR OF 256"],"a.ax":["256"]}}],
+{"i":93810,"m":0,"set":{"n":547,"a.ac":["256 TIMES"],"a.ax":["256"]}}],
 [
 {"i":93811,"m":0,"set":{"n":548},"sub":{"a":["t","l"]}}],
 [
@@ -1602,7 +1602,7 @@
 [
 {"i":93828,"m":0,"set":{"n":565,"a.ax":["state quantity"]}}],
 [
-{"i":93829,"m":0,"set":{"n":566,"a.t":"ZERO","a.ac":["BOTH ARE STATIONARY"],"a.ax":["0","BOTH ZERO","STATIONARY","0 m/s","at rest"]}}],
+{"i":93829,"m":0,"set":{"n":566,"a.ac":["ZERO"],"a.ax":["0","BOTH ZERO","STATIONARY","0 m/s","at rest"]}}],
 [
 {"i":93830,"m":0,"set":{"n":567,"a.ax":["MOMENTUM AND KINETIC ENERGY"]}}],
 [
@@ -3382,7 +3382,7 @@
 [
 {"i":94678,"m":0,"set":{"n":1463,"c.Z":"Eötvös effect","a.t":"Eötvös effect"},"sub":{"a":["t","l"]}}],
 [
-{"i":94679,"m":0,"set":{"n":1464,"a.t":"SMALLER","a.ac":["IT WILL BE SMALLER"],"a.ax":["LESS","LOWER","DECREASES","it will be less","lower","it decreases"]}}],
+{"i":94679,"m":0,"set":{"n":1464,"a.ac":["SMALLER"],"a.ax":["LESS","LOWER","DECREASES","it will be less","lower","it decreases"]}}],
 [
 {"i":96388,"m":0,"set":{"n":1465},"sub":{"a":["t","l"]}}],
 [
@@ -4020,7 +4020,7 @@
 [
 {"i":94977,"m":0,"set":{"n":1787},"sub":{"a":["t","l"]}}],
 [
-{"i":94978,"m":0,"set":{"n":1788,"a.t":"LOW WORK FUNCTION","a.ax":["THEY HAVE A LOW WORK FUNCTION"]}}],
+{"i":94978,"m":0,"set":{"n":1788,"a.t":"THEY HAVE A LOW WORK FUNCTION","a.ax":["THEY HAVE A LOW WORK FUNCTION"],"a.ac":["LOW WORK FUNCTION"]}}],
 [
 {"i":94979,"m":0,"set":{"n":1789}}],
 [
@@ -4088,7 +4088,7 @@
 [
 {"i":95012,"m":0,"set":{"n":1822},"sub":{"a":["t","l"]}}],
 [
-{"i":95013,"m":0,"set":{"n":1823,"q":"What is the primary use of a diode?","a.t":"RECTIFICATION","a.ac":["TO RECTIFY AC TO DC"],"a.ax":["RECTIFY","AC TO DC","TO LET CURRENT FLOW IN ONLY ONE DIRECTION","to convert ac to dc","rectify","to allow current in one direction only"]}}],
+{"i":95013,"m":0,"set":{"n":1823,"q":"What is the primary use of a diode?","a.ac":["RECTIFICATION"],"a.ax":["RECTIFY","AC TO DC","TO LET CURRENT FLOW IN ONLY ONE DIRECTION","to convert ac to dc","rectify","to allow current in one direction only"]}}],
 [
 {"i":96300,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
@@ -4098,15 +4098,13 @@
 [
 {"i":96305,"m":0,"set":{"n":19},"sub":{"a":["t","l"]}}],
 [
-{"i":94780,"m":0,"set":{"n":1577,"a.t":"E = cB","a.ac":["THE ELECTRIC FIELD AMPLITUDE IS c TIMES THE MAGNETIC FIELD AMPLITUDE"],"a.ax":["E/B = c"]}}],
+{"i":94780,"m":0,"set":{"n":1577,"a.t":"THE ELECTRIC FIELD AMPLITUDE IS c TIMES THE MAGNETIC FIELD AMPLITUDE","a.ac":["E = cB"],"a.ax":["E/B = c"]}}],
 [
-{"i":93723,"m":0,"set":{"f":"SA","n":458,"q":"The Sun is a white star. Why does it appear yellow when seen from the Earth?","a.t":"RAYLEIGH SCATTERING","a.ac":["RAYLEIGH SCATTERING REMOVES THE SHORTER (BLUE) WAVELENGTHS FROM ITS DIRECT LIGHT","BLUE LIGHT IS SCATTERED"],"a.ax":["BLUE LIGHT IS SCATTERED AWAY","SCATTERING OF BLUE LIGHT","THE ATMOSPHERE SCATTERS BLUE LIGHT"]},"del":["c","c.W","c.X","c.Y","c.Z"]}],
+{"i":93723,"m":0,"set":{"f":"SA","n":458,"q":"The Sun is a white star. Why does it appear yellow when seen from the Earth?","a.t":"RAYLEIGH SCATTERING REMOVES THE SHORTER (BLUE) WAVELENGTHS FROM ITS DIRECT LIGHT","a.ac":["RAYLEIGH SCATTERING","BLUE LIGHT IS SCATTERED"],"a.ax":["BLUE LIGHT IS SCATTERED AWAY","SCATTERING OF BLUE LIGHT","THE ATMOSPHERE SCATTERS BLUE LIGHT"]},"del":["c","c.W","c.X","c.Y","c.Z"]}],
 [
-{"i":93724,"m":0,"set":{"f":"SA","n":459,"q":"Why does the Sun appear red as it grows closer to the horizon?","a.t":"RAYLEIGH SCATTERING THROUGH MORE AIR","a.ac":["ITS LIGHT CROSSES MORE AIR, SO MORE OF THE SHORTER WAVELENGTHS ARE SCATTERED AWAY","RAYLEIGH SCATTERING","MORE RAYLEIGH SCATTERING","MORE ATMOSPHERE SCATTERS THE SHORTER WAVELENGTHS"],"a.ax":["MORE ATMOSPHERE SCATTERS AWAY BLUE LIGHT","LIGHT PASSES THROUGH MORE ATMOSPHERE","MORE SCATTERING OF SHORT WAVELENGTHS","SCATTERING","more scattering of blue light"]},"del":["c","c.W","c.X","c.Y","c.Z"]}],
-[
-{"i":93772,"m":0,"set":{"n":508,"a.t":"A TIME TRAVELER KILLS HIS GRANDFATHER, SO HE IS NEVER BORN AND COULD NOT GO BACK","a.ac":["IF A MAN WENT BACK IN TIME AND ACCIDENTALLY (OR NOT) KILLED HIS GRANDFATHER BEFORE MEETING HIS GRANDMOTHER, THEN HE WOULD HAVE NEVER BEEN CONCEIVED AND WOULD HAVE NEVER BEEN ABLE TO GO BACK IN TIME AND KILL HIS GRANDFATHER","A TIME TRAVELER WHO KILLS HIS GRANDFATHER WOULD NEVER BE BORN, SO COULD NOT GO BACK TO KILL HIM"],"a.ax":["GRANDFATHER PARADOX","KILLING YOUR GRANDFATHER IN THE PAST PREVENTS YOUR OWN BIRTH","IF YOU KILL YOUR GRANDFATHER BEFORE YOUR PARENT IS CONCEIVED YOU COULD NEVER EXIST TO TRAVEL BACK"]}}],
+{"i":93724,"m":0,"set":{"f":"SA","n":459,"q":"Why does the Sun appear red as it grows closer to the horizon?","a.t":"ITS LIGHT CROSSES MORE AIR, SO MORE OF THE SHORTER WAVELENGTHS ARE SCATTERED AWAY","a.ac":["RAYLEIGH SCATTERING THROUGH MORE AIR","RAYLEIGH SCATTERING","MORE RAYLEIGH SCATTERING","MORE ATMOSPHERE SCATTERS THE SHORTER WAVELENGTHS"],"a.ax":["MORE ATMOSPHERE SCATTERS AWAY BLUE LIGHT","LIGHT PASSES THROUGH MORE ATMOSPHERE","MORE SCATTERING OF SHORT WAVELENGTHS","SCATTERING","more scattering of blue light"]},"del":["c","c.W","c.X","c.Y","c.Z"]}],
 [
 {"i":96355,"m":0,"set":{"n":847,"a.t":"IF TWO SYSTEMS ARE EACH IN THERMAL EQUILIBRIUM WITH A THIRD, THEY ARE IN THERMAL EQUILIBRIUM WITH EACH OTHER","a.ac":["SYSTEMS IN THERMAL EQUILIBRIUM WITH A THIRD SYSTEM ARE IN THERMAL EQUILIBRIUM WITH EACH OTHER"],"a.ax":["IF A AND B ARE EACH IN THERMAL EQUILIBRIUM WITH C, A AND B ARE IN THERMAL EQUILIBRIUM","THERMAL EQUILIBRIUM IS TRANSITIVE","two systems in thermal equilibrium with a third are in thermal equilibrium with each other","if a and c are in thermal equilibrium and b and c are, then a and b are"]}}],
 [
-{"i":94233,"m":0,"set":{"n":992,"a.t":"REFRACTORS USE LENSES; REFLECTORS USE MIRRORS","a.ac":["REFRACTING TELESCOPES USE ONLY LENSES, BUT REFLECTING TELESCOPES USE MIRRORS AND LENSES","REFRACTING TELESCOPES USE LENSES, REFLECTING TELESCOPES USE MIRRORS"],"a.ax":["LENSES VS MIRRORS","REFRACTING TELESCOPES USE LENSES, REFLECTING TELESCOPES USE MIRRORS","refracting uses lenses, reflecting uses mirrors","refractors lenses, reflectors mirrors"]}}]
+{"i":94233,"m":0,"set":{"n":992,"a.ac":["REFRACTORS USE LENSES; REFLECTORS USE MIRRORS","REFRACTING TELESCOPES USE LENSES, REFLECTING TELESCOPES USE MIRRORS"],"a.ax":["LENSES VS MIRRORS","REFRACTING TELESCOPES USE LENSES, REFLECTING TELESCOPES USE MIRRORS","refracting uses lenses, reflecting uses mirrors","refractors lenses, reflectors mirrors"]}}]
 ]

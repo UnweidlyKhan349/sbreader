@@ -1590,6 +1590,7 @@
 {"i":125466,"qt":"bonus","n":16,"s":"phys","f":"SA","q":"What causes buoyancy?","a":{"t":"Fluid displacement","ac":["Displacement"]},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "Science Bowl Questions 10-25-10", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/ScienceXBowlXQuestionsX10-25-10.docx","q":[
+{"i":113414,"s":"ess","f":"SA","qt":"bonus","n":3,"q":"Why are island chains formed over hot spots?","a":{"t":"THE PLATE MOVES OVER A STATIONARY HOT SPOT","ac":["magma continues to rise out of the Earth's crust while a plate moves over the hot spot"],"ax":["PLATE MOTION OVER THE HOT SPOT","THE HOT SPOT STAYS FIXED WHILE THE PLATE MOVES","THE PLATE MOVES WHILE MAGMA KEEPS RISING","the plate moves over the hot spot","the hot spot is stationary and the plate moves","plate motion over a fixed hot spot"]},"x":"Asks the player to explain a process or phenomenon (owner, December 17, 2026): Asks how island chains form: plate moving over a stationary hot spot"},
 {"i":113417,"s":"ess","f":"MC","qt":"tossup","n":5,"q":"If lava is between 52% and 45% silica, then it is called","c":{"W":"mafic","X":"falsic","Y":"melsic","Z":"mafic"},"a":{"t":"mafic","l":"Z"},"x":"The answer is an explanation, not a short answer"}
 ]},
 {"rl": "Science Bowl Questions 11-18-10", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/ScienceXBowlXQuestionsX11-18-10.docx","q":[

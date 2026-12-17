@@ -1561,7 +1561,7 @@
 {"i":50408,"s":"phys","f":"MC","qt":"bonus","n":20,"q":"What phenomenon is created by two tuning forks, side by side, emitting frequencies which differ by only a small amount?","a":{"t":"beats","l":"Z"},"c":{"W":"resonance","X":"interference","Y":"the Doppler effect","Z":"beats"},"pg":98},
 {"i":50059,"s":"chem","f":"SA","qt":"tossup","n":21,"q":"The relative electron-attracting or electron-donating effect exerted by a substituent as the result of electronegativity differences is known as this.","a":{"t":"INDUCTIVE EFFECT"},"pg":10},
 {"i":50109,"s":"energy","f":"SA","qt":"tossup","n":21,"q":"What is the name for the art and science of designing and building structures?","a":{"t":"ARCHITECTURE"},"pg":22},
-{"i":50159,"s":"math","f":"SA","qt":"tossup","n":21,"q":"If a triangle ABC is congruent to triangle XYZ, then state the relationship between side AB and side XY.","a":{"t":"EQUAL","ac":["THEY ARE EQUAL","CONGRUENT","SAME LENGTH"],"ax":["EQUAL LENGTH"]},"pg":35},
+{"i":50159,"s":"math","f":"SA","qt":"tossup","n":21,"q":"If a triangle ABC is congruent to triangle XYZ, then state the relationship between side AB and side XY.","a":{"t":"THEY ARE EQUAL","ac":["EQUAL","CONGRUENT","SAME LENGTH"],"ax":["EQUAL LENGTH"]},"pg":35},
 {"i":50209,"s":"ess","f":"SA","qt":"tossup","n":21,"q":"The eon in which we live is called the","a":{"t":"PHANEROZOIC EON"},"pg":48},
 {"i":50259,"s":"phys","f":"SA","qt":"tossup","n":21,"q":"A closed 2-liter container holds 3 moles of an ideal gas. If 200 Joules of heat is added, what is the change in internal energy of the system?","a":{"t":"200 JOULES"},"pg":60},
 {"i":50359,"s":"chem","f":"SA","qt":"tossup","n":21,"q":"What device is used to measure atmospheric pressure?","a":{"t":"BAROMETER"},"pg":86},

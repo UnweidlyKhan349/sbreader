@@ -427,7 +427,7 @@
 {"i":27695,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":27696,"m":43},
 {"i":27697,"m":44},
-{"i":27698,"m":45,"set":{"a.t":"L/4; F","a.ac":["NEW LUMINOSITY IS L/4, FLUX DENSITY STAYS AS F"],"a.ax":["in that order"]}}],
+{"i":27698,"m":45,"set":{"a.ac":["L/4; F"],"a.ax":["in that order"]}}],
 [
 {"i":27699,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":27700,"m":1,"set":{"f":"MC","q":"Which of the following is closest to a single lunar synodic day?","c":true,"c.W":"12 hours and 25 minutes","c.X":"24 hours","c.Y":"24 hours and 50 minutes","c.Z":"26 hours","a.t":"24 hours and 50 minutes","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"]},

@@ -50,6 +50,9 @@
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/6791","q":[
 {"i":93397,"s":"energy","f":"MC","qt":"bonus","n":119,"q":"Johannes Stark won a nobel prize for his discovery in which year?","c":{"W":"1914","X":"1919","Y":"1929","Z":"1942"},"a":{"t":"1919","l":"X"},"x":"Energy trivia left out on December 13, 2026 (owner rule): what year Nobel prize"}
 ]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/6994","q":[
+{"i":93772,"s":"phys","f":"SA","qt":"tossup","n":508,"q":"Time travel to the past is believed to be impossible because of the existence of temporal paradoxes. Describe the most famous of these paradoxes, the grandfather paradox.","a":{"t":"A TIME TRAVELER KILLS HIS GRANDFATHER, SO HE IS NEVER BORN AND COULD NOT GO BACK","ac":["IF A MAN WENT BACK IN TIME AND ACCIDENTALLY (OR NOT) KILLED HIS GRANDFATHER BEFORE MEETING HIS GRANDMOTHER, THEN HE WOULD HAVE NEVER BEEN CONCEIVED AND WOULD HAVE NEVER BEEN ABLE TO GO BACK IN TIME AND KILL HIS GRANDFATHER","A TIME TRAVELER WHO KILLS HIS GRANDFATHER WOULD NEVER BE BORN, SO COULD NOT GO BACK TO KILL HIM"],"ax":["GRANDFATHER PARADOX","KILLING YOUR GRANDFATHER IN THE PAST PREVENTS YOUR OWN BIRTH","IF YOU KILL YOUR GRANDFATHER BEFORE YOUR PARENT IS CONCEIVED YOU COULD NEVER EXIST TO TRAVEL BACK"]},"x":"Asks the player to explain a process or phenomenon (owner, December 17, 2026): Player must narrate a cause-and-effect chain to describe the paradox."}
+]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7088","q":[
 {"i":96349,"s":"phys","f":"MC","qt":"bonus","n":693,"q":"If materials become superconducting when cooled, any magnetic field will be expelled. This is called:","c":{"W":"diamagnetism","X":"repulsion","Y":"the Landow Effect","Z":"the Meissner effect"},"a":{"t":"the Meissner effect","l":"Z"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 92998)"}
 ]},

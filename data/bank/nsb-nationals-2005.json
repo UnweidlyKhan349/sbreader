@@ -92,7 +92,7 @@
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3574","q":[
 {"i":89070,"s":"phys","f":"MC","qt":"tossup","n":24,"q":"When a person whirls a rock on the end of a string and maintains it in uniform circular motion, the force exerted on the rock is most accurately referred to as:","c":{"W":"centrifugal","X":"centripetal","Y":"rotational","Z":"center fleeing"},"a":{"t":"centripetal","l":"X"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3574","q":[
-{"i":89071,"s":"phys","f":"SA","qt":"bonus","n":24,"q":"For two objects separated by a distance d, if the mass of one of the objects is doubled, what will happen to the gravitational attraction between them?","a":{"t":"DOUBLED","ac":["IT IS DOUBLED"],"ax":["DOUBLES","IT DOUBLES","2 TIMES","increases by a factor of 2"]}}]},
+{"i":89071,"s":"phys","f":"SA","qt":"bonus","n":24,"q":"For two objects separated by a distance d, if the mass of one of the objects is doubled, what will happen to the gravitational attraction between them?","a":{"t":"IT IS DOUBLED","ac":["DOUBLED"],"ax":["DOUBLES","IT DOUBLES","2 TIMES","increases by a factor of 2"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3575","q":[
 {"i":89072,"s":"bio","f":"SA","qt":"tossup","n":25,"q":"The biological term for programmed cell death is:","a":{"t":"APOPTOSIS"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3575","q":[
@@ -1566,5 +1566,5 @@
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3550","q":[
 {"i":89814,"s":"phys","f":"SA","qt":"bonus","n":25,"q":"What is the approximate speed of sound in air if the temperature of the air is 40 ° C?","a":{"t":"355 METERS PER SECOND","ax":["353","357"]}}]},
 {"rl":"Round 13","r":13,"u":"https://scibowldb.com/bonus/3444","q":[
-{"i":89604,"s":"phys","f":"SA","qt":"bonus","n":19,"q":"Assume a gravitational acceleration of 10 meters per second squared and negligible air resistance: If a worker drops a tool off a high rise building and the tool strikes the ground in 5 seconds, what is the height of the building and what is the tool’s speed when it hits the ground?","a":{"t":"125 METERS; 50 METERS PER SECOND","ac":["BUILDING HEIGHT IS 125 METERS AND THE SPEED OF THE TOOL IS 50 METERS PER SECOND"],"ax":["in that order"]}}]}
+{"i":89604,"s":"phys","f":"SA","qt":"bonus","n":19,"q":"Assume a gravitational acceleration of 10 meters per second squared and negligible air resistance: If a worker drops a tool off a high rise building and the tool strikes the ground in 5 seconds, what is the height of the building and what is the tool’s speed when it hits the ground?","a":{"t":"BUILDING HEIGHT IS 125 METERS AND THE SPEED OF THE TOOL IS 50 METERS PER SECOND","ac":["125 METERS; 50 METERS PER SECOND"],"ax":["in that order"]}}]}
 ]

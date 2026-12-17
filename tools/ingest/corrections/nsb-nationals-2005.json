@@ -92,7 +92,7 @@
 [
 {"i":89070,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
-{"i":89071,"m":0,"set":{"n":24,"a.t":"DOUBLED","a.ac":["IT IS DOUBLED"],"a.ax":["DOUBLES","IT DOUBLES","2 TIMES","increases by a factor of 2"]}}],
+{"i":89071,"m":0,"set":{"n":24,"a.ac":["DOUBLED"],"a.ax":["DOUBLES","IT DOUBLES","2 TIMES","increases by a factor of 2"]}}],
 [
 {"i":89072,"m":0,"set":{"n":25}}],
 [
@@ -1566,5 +1566,5 @@
 [
 {"i":89814,"m":0,"set":{"n":25,"a.t":"355 METERS PER SECOND","a.ax":["353","357"]},"del":["a.ac"]}],
 [
-{"i":89604,"m":0,"set":{"n":19,"a.t":"125 METERS; 50 METERS PER SECOND","a.ac":["BUILDING HEIGHT IS 125 METERS AND THE SPEED OF THE TOOL IS 50 METERS PER SECOND"],"a.ax":["in that order"]}}]
+{"i":89604,"m":0,"set":{"n":19,"a.t":"BUILDING HEIGHT IS 125 METERS AND THE SPEED OF THE TOOL IS 50 METERS PER SECOND","a.ac":["125 METERS; 50 METERS PER SECOND"],"a.ax":["in that order"]}}]
 ]

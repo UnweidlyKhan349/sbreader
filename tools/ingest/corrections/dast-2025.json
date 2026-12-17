@@ -436,7 +436,7 @@
 {"i":33053,"m":33},
 {"i":33054,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":33055,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":33056,"m":36,"set":{"a.t":"MASS","a.ac":["ITS MASS IN DALTONS"],"a.ax":["MOLECULAR MASS","MOLECULAR WEIGHT","its molecular weight","molecular mass"]}}],
+{"i":33056,"m":36,"set":{"a.ax":["MOLECULAR MASS","MOLECULAR WEIGHT","its molecular weight","molecular mass"]}}],
 [
 {"i":70387,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":7,"q":"Amide synthesis has reactants of an amine or an ammonia, a coupling agent, and what common chemical group?","a":true,"a.t":"Carboxylic Acid (COOH)","pg":4},"order":["s","f","qt","n","q","a","pg"]}],
 [

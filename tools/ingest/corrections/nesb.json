@@ -42,7 +42,7 @@
 {"i":19458,"m":41,"set":{"a.t":"30 percent."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19459,"m":42},
 {"i":19461,"m":44,"set":{"a.t":"WATER","a.ax":["THE SAME WATER","light water","ordinary water"]}},
-{"i":19460,"m":43,"set":{"a.t":"53 AND 31","a.ac":["THE WOMAN IS 53 YEARS OLD, THE DAUGHTER IS 31 YEARS OLD"],"a.ax":["WOMAN 53, DAUGHTER 31","in that order"]}},
+{"i":19460,"m":43,"set":{"a.t":"THE WOMAN IS 53 YEARS OLD, THE DAUGHTER IS 31 YEARS OLD","a.ac":["53 AND 31"],"a.ax":["WOMAN 53, DAUGHTER 31","in that order"]}},
 {"i":19462,"m":45,"set":{"a.t":"sliding friction to fluid friction."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19463,"m":46,"set":{"a.t":"BECQUEREL","a.ax":["henri becquerel"]}},
 {"i":19464,"m":47,"set":{"a.t":"hydrogen bonds between polar water molecules."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

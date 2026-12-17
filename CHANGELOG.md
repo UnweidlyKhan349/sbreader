@@ -512,3 +512,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Multiplayer: deleting the " 2" from your name when that name is taken leaves "Bob 2" in the box, the name you still have (the box showed "Bob").
 - Play and Multiplayer: opening a dialog no longer moves the Buzz button sideways on computers with a visible scrollbar.
 - An open dropdown's button shows as pressed, as on QB Reader: the navbar's Database and theme buttons in full black, and a checklist's label (not its caret) with the dark outline.
+- 18 questions put back today that ask how a process or phenomenon happens (how a kettle lake forms, how a drift bottle works) are left out again: a player isn't expected to explain one.
+- Answers cut down to a short form show the packet's own answer again ("IT WILL FLOAT", "NEW LUMINOSITY IS L/4, FLUX DENSITY STAYS AS F"), with the short form still accepted: 311 questions.
