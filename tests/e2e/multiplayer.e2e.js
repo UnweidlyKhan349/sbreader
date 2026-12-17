@@ -515,6 +515,38 @@ test('the player popover moves with scrolling as QB Reader\'s (Popper) does: lef
   await ctx.close();
 });
 
+test('another player\'s row looks the same when pointed at, pressed and clicked, and its stats open as the button goes down, as on QB Reader', async () => {
+  const ctx = await newContext(browser);
+  const r = room();
+  const a = await joinRoom(ctx, server.url, r);
+  await joinRoom(ctx, server.url, r);
+  const row = a.locator('#mpPlayerList .mp-player-row:not(.user-score)');
+  await row.waitFor();
+  const look = () => row.evaluate((el) => { const cs = getComputedStyle(el); return cs.backgroundColor + ' ' + cs.color; });
+  const open = () => a.evaluate(() => !!document.querySelector('.custom-popover.show'));
+  await a.mouse.move(1, 1);
+  const rest = await look();
+  const b = await row.boundingBox();
+  await a.mouse.move(b.x + 60, b.y + b.height / 2); await a.waitForTimeout(200);
+  assert.strictEqual(await look(), rest, 'pointing at it changes nothing');
+  await a.mouse.down(); await a.waitForTimeout(300);
+  assert.strictEqual(await look(), rest, 'pressing it changes nothing');
+  assert.strictEqual(await open(), true, 'the stats open as the button goes down');
+  await a.mouse.up(); await a.mouse.move(1, 1); await a.waitForTimeout(300);
+  assert.strictEqual(await look(), rest, 'nothing changes after the click');
+  await row.click(); await a.waitForTimeout(300);
+  assert.strictEqual(await open(), true, 'a second click leaves them open');
+  const pb = await a.locator('.custom-popover').boundingBox();
+  await a.mouse.click(pb.x + 20, pb.y + pb.height / 2); await a.waitForTimeout(300);
+  assert.strictEqual(await open(), false, 'a click on the popover closes it, as on QB Reader');
+  await row.focus(); await a.waitForTimeout(300);
+  assert.strictEqual(await open(), true, 'Tab onto a row opens its stats');
+  await a.keyboard.press('Tab'); await a.waitForTimeout(300);
+  assert.strictEqual(await open(), false, 'and Tab away closes them');
+  assert.deepStrictEqual(a.errors, []);
+  await ctx.close();
+});
+
 test('typing in the chat box is never a shortcut, also when a question starts mid-message: Space types a space, no buzz', async () => {
   const ctx = await newContext(browser);
   const r = room();

@@ -499,6 +499,7 @@
   let showOffline = false;
   try { showOffline = localStorage.getItem(OFFLINE_KEY) === '1'; } catch (e) { /* default off */ }
   let openStatsFor = null;
+  let repaintingPlayers = false;
   // The players who've left, as rows for the leaderboard.
   function offlineRows() {
     const now = Date.now();
@@ -525,6 +526,10 @@
     // Keep a player's Votekick menu open across repaints.
     const openMenu = container.querySelector('.dropdown-menu.show');
     const openMenuKey = openMenu ? openMenu.closest('[data-key]').dataset.key : null;
+    // The row whose stats are open has the focus (see below); the repaint
+    // replaces it, so the new row gets the focus back and the popover stays.
+    const focusedRow = document.activeElement && document.activeElement.matches && document.activeElement.matches('#mpPlayerList [data-key]') ? document.activeElement.dataset.key : null;
+    repaintingPlayers = true;
     container.innerHTML = '';
     // Hidden offline players aren't drawn at all (not just hidden), so the
     // first and last rows that show keep the list's border and corners.
@@ -535,7 +540,11 @@
       const item = document.createElement('div');
       item.tabIndex = 0;
       item.setAttribute('role', 'button');
-      item.className = 'list-group-item list-group-item-action clickable mp-player-row';
+      // A plain list item, as QB Reader's rows are: it doesn't turn grey
+      // when you point at it, press it or have just clicked it (until
+      // December 17, 2026 Bootstrap's list-group-item-action did that to
+      // every row but your own).
+      item.className = 'list-group-item clickable mp-player-row';
       if (p.offline) item.classList.add('offline');
       if (p.id === myState.myId) item.classList.add('user-score');
       const attempt = !p.offline && game.attempts.find((x) => x.playerId === p.id);
@@ -587,21 +596,25 @@
       }
       item.dataset.key = key;
       item.setAttribute('aria-haspopup', 'dialog');
-      const toggleStats = (e) => {
-        e.preventDefault();
-        e.stopPropagation();
-        openStatsFor = openStatsFor === key ? null : key;
-        renderPlayerPopover();
-      };
-      item.addEventListener('click', toggleStats);
-      item.addEventListener('keydown', (e) => { if ((e.key === 'Enter' || e.key === ' ') && e.target === item) toggleStats(e); });
+      // A player's stats open when their row gets the focus and close when it
+      // loses it, as QB Reader's popovers do (Bootstrap's "focus" trigger):
+      // they open as the mouse button goes down, not when it comes up; a
+      // second click on the row leaves them open; a click anywhere else,
+      // the popover included, or Tab away closes them, and Tab onto a row
+      // opens them. (Until December 17, 2026 they opened on the click and a
+      // second click closed them.)
+      item.addEventListener('focus', () => { openStatsFor = key; renderPlayerPopover(); });
+      item.addEventListener('blur', () => { if (!repaintingPlayers && openStatsFor === key) closePlayerPopover(); });
       container.appendChild(item);
+      if (focusedRow === key) item.focus({ preventScroll: true });
     });
+    repaintingPlayers = false;
     renderPlayerPopover();
   }
 
   // As on QB Reader: clicking a player opens a popover beside the list with
-  // their name and stats; clicking anywhere else (or Esc) closes it. It's
+  // their name and stats; clicking anywhere else closes it (Esc too, which
+  // QB Reader's doesn't). It's
   // repainted with the list, so the numbers stay live while it's open.
   // It fades in and out, as Bootstrap's popovers do on QB Reader (.fade, then
   // .show; the 0.15 s opacity transition is Bootstrap's own).
@@ -627,10 +640,13 @@
       playerPopover.hidden = true;
       playerPopover.setAttribute('role', 'dialog');
       playerPopover.innerHTML = '<div class="popover-arrow"></div><h3 class="popover-header"></h3><div class="popover-body"></div>';
-      playerPopover.addEventListener('click', (e) => e.stopPropagation());
       document.body.appendChild(playerPopover);
-      document.addEventListener('click', closePlayerPopover);
-      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && openStatsFor) closePlayerPopover(); });
+      document.addEventListener('keydown', (e) => {
+        if (e.key !== 'Escape' || !openStatsFor) return;
+        const row = document.activeElement;
+        closePlayerPopover();
+        if (row && row.matches && row.matches('#mpPlayerList [data-key]')) row.blur();
+      });
       window.addEventListener('resize', () => { if (openStatsFor) renderPlayerPopover(); });
       // Scrolling (the page, or anything inside it) moves it along with the
       // player, once a frame.
