@@ -236,7 +236,7 @@
 {"i":14055,"m":18,"set":{"a.ax":["A D E K"]}},
 {"i":14056,"m":19,"set":{"a.t":"1,2,3,4"}},
 {"i":14057,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":14058,"m":21,"set":{"a.t":"24 degrees"}},
+{"i":14058,"m":21,"set":{"a.ac":["24 degrees"],"a.ax":["24 c"]}},
 {"i":14059,"m":22},
 {"i":14061,"m":24},
 {"i":14062,"m":25,"set":{"c.Y":"The gravity of nearby stars causes the ecliptic to wobble, changing the orientation of the whole solar system"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

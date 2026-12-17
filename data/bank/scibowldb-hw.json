@@ -708,7 +708,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6789","q":[
 {"i":93392,"s":"phys","f":"MC","qt":"tossup","n":114,"q":"How many elementary leptons, including corresponding antiparticles, exist?","c":{"W":"3","X":"6","Y":"12","Z":"36"},"a":{"t":"12","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6789","q":[
-{"i":93393,"s":"phys","f":"SA","qt":"bonus","n":115,"q":"Not including antiparticles, what two particles make up the third generation leptons?","a":{"t":"TAU AND TAU NEUTRINO","ac":["TAU LEPTON AND TAU NEUTRINO"],"ax":["tauon and tau neutrino","tau and its neutrino"]}}]},
+{"i":93393,"s":"phys","f":"SA","qt":"bonus","n":115,"q":"Not including antiparticles, what two particles make up the third generation leptons?","a":{"t":"TAU LEPTON AND TAU NEUTRINO","ac":["TAU AND TAU NEUTRINO"],"ax":["tauon and tau neutrino","tau and its neutrino"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6790","q":[
 {"i":93394,"s":"phys","f":"SA","qt":"tossup","n":116,"q":"What law dictates the magnetic field produced by current?","a":{"t":"AMPÈRE'S LAW","ac":["AMPERE'S LAW"],"ax":["BIOT-SAVART LAW"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6790","q":[
@@ -1072,7 +1072,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6883","q":[
 {"i":93570,"s":"phys","f":"MC","qt":"tossup","n":297,"q":"Mr. Maine is trying to lift a 200 kg rock. He places a 5 meter lever between himself and the rock, and places a fulcrum one meter from the rock. What is the mechanical advantage of the lever?","c":{"W":"2","X":"4","Y":"6","Z":"8"},"a":{"t":"4","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6883","q":[
-{"i":93571,"s":"phys","f":"SA","qt":"bonus","n":298,"q":"Mr. Maine is trying to lift the rock in the previous question. If he puts the fulcrum of his lever between himself and the rock, what is the class of the lever?","a":{"t":"FIRST CLASS","ac":["CLASS ONE"],"ax":["CLASS 1","FIRST-CLASS LEVER"]}}]},
+{"i":93571,"s":"phys","f":"SA","qt":"bonus","n":298,"q":"Mr. Maine is trying to lift a rock with a lever. If he puts the fulcrum of his lever between himself and the rock, what is the class of the lever?","a":{"t":"CLASS ONE","ac":["FIRST CLASS"],"ax":["CLASS 1","FIRST-CLASS LEVER"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6884","q":[
 {"i":93572,"s":"phys","f":"MC","qt":"tossup","n":299,"q":"What is the equivalent resistance in a circuit containing four resistors in parallel of resistance 8 ohms, 8 ohms, 4 ohms, and 2 ohms?","c":{"W":"0.5 ohms","X":"1 ohm","Y":"2 ohms","Z":"4 ohms"},"a":{"t":"1 ohm","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6884","q":[
@@ -1158,7 +1158,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6904","q":[
 {"i":93613,"s":"phys","f":"SA","qt":"bonus","n":340,"q":"Servo motors receive input of PWM signals, used to determine motor axle position. What does PWM stand for?","a":{"t":"PULSE WIDTH MODULATION"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6905","q":[
-{"i":93614,"s":"phys","f":"SA","qt":"tossup","n":341,"q":"API gravity is a measure of the density of oils. What API gravity would water have?","a":{"t":"10","ac":["10 °API"],"ax":["10 DEGREES API","10 degrees"]}}]},
+{"i":93614,"s":"phys","f":"SA","qt":"tossup","n":341,"q":"API gravity is a measure of the density of oils. What API gravity would water have?","a":{"t":"10 °API","ac":["10"],"ax":["10 DEGREES API","10 degrees"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6905","q":[
 {"i":93615,"s":"phys","f":"SA","qt":"bonus","n":342,"q":"Give the formula for calculation of API gravity as a function of specific gravity.","a":{"t":"141.5/SG - 131.5","ax":["141.5/specific gravity-131.5"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6906","q":[
@@ -1390,9 +1390,9 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6966","q":[
 {"i":93721,"s":"phys","f":"SA","qt":"tossup","n":456,"q":"\"A hot solid object produces light with a continuous spectrum,\" is one of what physicist’s three laws of spectroscopy?","a":{"t":"GUSTAV KIRCHHOFF","ax":["KIRCHHOFF","gustav robert kirchhoff"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6966","q":[
-{"i":93722,"s":"phys","f":"SA","qt":"bonus","n":457,"q":"Kirchhoff's Junction Rule is equivalent to a statement of what conservation law?","a":{"t":"CONSERVATION OF CHARGE","ax":["THE LAW OF CONSERVATION OF ELECTRIC CHARGE","CHARGE CONSERVATION"]}}]},
+{"i":93722,"s":"phys","f":"SA","qt":"bonus","n":457,"q":"Kirchhoff's Junction Rule is equivalent to a statement of what conservation law?","a":{"t":"THE LAW OF CONSERVATION OF ELECTRICAL CHARGE","ac":["CONSERVATION OF CHARGE"],"ax":["THE LAW OF CONSERVATION OF ELECTRIC CHARGE","CHARGE CONSERVATION"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6968","q":[
-{"i":93725,"s":"phys","f":"SA","qt":"tossup","n":460,"q":"Who was awarded the first Nobel Prize in Physics, for his discovery of X-rays?","a":{"t":"WILHELM RÖNTGEN","ax":["ROENTGEN","RÖNTGEN","WILHELM CONRAD ROENTGEN","wilhelm roentgen"]}}]},
+{"i":93725,"s":"phys","f":"SA","qt":"tossup","n":460,"q":"Who was awarded the first Nobel Prize in Physics, for his discovery of X-rays?","a":{"t":"WILHELM CONRAD RÖNTGEN","ac":["WILHELM RÖNTGEN"],"ax":["ROENTGEN","RÖNTGEN","WILHELM CONRAD ROENTGEN","wilhelm roentgen"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6968","q":[
 {"i":93726,"s":"phys","f":"SA","qt":"bonus","n":461,"q":"X-rays from the range of 10 to 0.10 nanometers and 0.10 to 0.01 nanometers are known respectively as?","a":{"t":"SOFT AND HARD X-RAYS","ax":["SOFT, HARD","soft x-rays and hard x-rays"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6969","q":[
@@ -1686,7 +1686,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7045","q":[
 {"i":93869,"s":"phys","f":"MC","qt":"tossup","n":607,"q":"What is the current that flows across two weakly coupled superconductors that are separated by a very thin insulating barrier?","c":{"W":"Ginzburg current","X":"Josephson current","Y":"Landau current","Z":"Andreev current"},"a":{"t":"Josephson current","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7045","q":[
-{"i":93870,"s":"phys","f":"SA","qt":"bonus","n":608,"q":"The very sensitive instruments called SQUIDs make use of Josephson currents. What does the acronym stand for and what do they measure?","a":{"t":"SUPERCONDUCTING QUANTUM INTERFERENCE DEVICES; THEY MEASURE MAGNETIC FIELDS","ax":["SUPERCONDUCTING QUANTUM INTERFERENCE DEVICE, MAGNETIC FIELDS"]}}]},
+{"i":93870,"s":"phys","f":"SA","qt":"bonus","n":608,"q":"The very sensitive instruments called SQUIDs make use of Josephson currents. What does the acronym stand for and what do they measure?","a":{"t":"SUPERCONDUCTING QUANTUM INTERFERENCE DEVICES; MAGNETIC FIELDS","ac":["SUPERCONDUCTING QUANTUM INTERFERENCE DEVICES; THEY MEASURE MAGNETIC FIELDS"],"ax":["SUPERCONDUCTING QUANTUM INTERFERENCE DEVICE, MAGNETIC FIELDS"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7046","q":[
 {"i":96341,"s":"phys","f":"SA","qt":"tossup","n":609,"q":"What are the charge carriers in p-type semiconductors?","a":{"t":"HOLES","ax":["electron holes","positive holes"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7046","q":[
@@ -1932,7 +1932,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7108","q":[
 {"i":93983,"s":"phys","f":"SA","qt":"tossup","n":731,"q":"Bremsstrahlung is common in this phase of matter, due to the presence of free electrons that constantly collide with ions. What phase is it?","a":{"t":"PLASMA"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7108","q":[
-{"i":93984,"s":"phys","f":"SA","qt":"bonus","n":732,"q":"Although plasmas were named by Irving Langmuir, they were first identified in 1879 by this scientist, in an eponymous cathode ray tube. Who was he?","a":{"t":"WILLIAM CROOKES","ac":["SIR WILLIAM CROOKES"],"ax":["CROOKES"]}}]},
+{"i":93984,"s":"phys","f":"SA","qt":"bonus","n":732,"q":"Although plasmas were named by Irving Langmuir, they were first identified in 1879 by this scientist, in an eponymous cathode ray tube. Who was he?","a":{"t":"SIR WILLIAM CROOKES","ac":["WILLIAM CROOKES"],"ax":["CROOKES"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7109","q":[
 {"i":93985,"s":"phys","f":"MC","qt":"tossup","n":733,"q":"Ferromagnetic material does not smoothly align itself in the direction of a field, but instead small portions progressively align their individual magnetic dipoles with the field. This is called the:","c":{"W":"Curie effect","X":"Barkhausen effect","Y":"Neel effect","Z":"Gauss effect"},"a":{"t":"Barkhausen effect","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7110","q":[
@@ -2018,7 +2018,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7131","q":[
 {"i":94025,"s":"phys","f":"MC","qt":"tossup","n":775,"q":"Approximately how many Joules and calories are in a BTU?","c":{"W":"1055 Joules, 252.0 calories","X":"4.186 Joules, 25.2 calories","Y":"94.78 Joules, 39.68 calories","Z":"1055 Joules, 3.968 calories"},"a":{"t":"1055 Joules, 252.0 calories","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7131","q":[
-{"i":94026,"s":"phys","f":"SA","qt":"bonus","n":776,"q":"This British physicist demonstrated the equivalence between heat and other forms of energy with an experiment involving a thermal insulator in which water was spun by a paddle connected to weights on a pulley system. Who was he?","a":{"t":"JAMES PRESCOTT JOULE","ac":["JOULE"]}}]},
+{"i":94026,"s":"phys","f":"SA","qt":"bonus","n":776,"q":"This British physicist demonstrated the equivalence between heat and other forms of energy with an experiment involving a thermal insulator in which water was spun by a paddle connected to weights on a pulley system. Who was he?","a":{"t":"JOULE","ac":["JAMES PRESCOTT JOULE"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7132","q":[
 {"i":94027,"s":"phys","f":"MC","qt":"tossup","n":777,"q":"Two 5-Ohm resistors are connected in series to a 12 volt battery. What is the total power dissipated in the circuit?","c":{"W":"14.4 Watts","X":"28.8 Watts","Y":"33.6 Watts","Z":"56 Watts"},"a":{"t":"14.4 Watts","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7132","q":[
@@ -2038,7 +2038,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7136","q":[
 {"i":94035,"s":"phys","f":"SA","qt":"tossup","n":785,"q":"A 50 kg ball is shot from a cannon at 200 meters per second. What is its kinetic energy immediately after its release?","a":{"t":"1,000,000 JOULES","ac":["1 MEGAJOULE"],"ax":["10^6 JOULES"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7136","q":[
-{"i":94036,"s":"phys","f":"SA","qt":"bonus","n":786,"q":"A 500 kg weight is suspended at a height of 500 m. How much potential energy would it lose in falling to the ground?","a":{"t":"2,450,000 JOULES","ac":["2,500,000 JOULES","2.5 MEGAJOULES"],"ax":["2.45 MEGAJOULES"]}}]},
+{"i":94036,"s":"phys","f":"SA","qt":"bonus","n":786,"q":"A 500 kg weight is suspended at a height of 500 m. How much potential energy would it lose in falling to the ground?","a":{"t":"2,500,000 JOULES","ac":["2,450,000 JOULES","2.5 MEGAJOULES"],"ax":["2.45 MEGAJOULES"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7137","q":[
 {"i":94037,"s":"phys","f":"SA","qt":"tossup","n":787,"q":"A 2 kg mass is accelerated in a straight line from rest at 5 meters per second squared for 10 seconds. Jason calculated that its kinetic energy after the 10 seconds is 115 Joules. What was the magnitude of his error, in Joules?","a":{"t":"2385 JOULES","ax":["2385"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7137","q":[
@@ -2202,7 +2202,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7180","q":[
 {"i":94115,"s":"phys","f":"MC","qt":"tossup","n":868,"q":"This circuit law, in essence, restates the conservation of charge:","c":{"W":"Ohm's Law","X":"Joule's Law","Y":"Kirchhoff's Voltage Law","Z":"Kirchhoff's Current Law"},"a":{"t":"Kirchhoff's Current Law","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7180","q":[
-{"i":94116,"s":"phys","f":"SA","qt":"bonus","n":869,"q":"In circuits, current is usually shown to travel in the opposite direction of electron flow. What is the term for this type of flow?","a":{"t":"CONVENTIONAL CURRENT","ac":["CONVENTIONAL CURRENT FLOW"]}}]},
+{"i":94116,"s":"phys","f":"SA","qt":"bonus","n":869,"q":"In circuits, current is usually shown to travel in the opposite direction of electron flow. What is the term for this type of flow?","a":{"t":"CONVENTIONAL CURRENT FLOW","ac":["CONVENTIONAL CURRENT"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7181","q":[
 {"i":94117,"s":"phys","f":"MC","qt":"tossup","n":870,"q":"In Imperial units, what is the value for the acceleration due to gravity?","c":{"W":"5 meters per second squared","X":"16 feet per second squared","Y":"9.8 meters per second squared","Z":"32 feet per second squared"},"a":{"t":"32 feet per second squared","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7181","q":[
@@ -2244,7 +2244,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7191","q":[
 {"i":94135,"s":"phys","f":"MC","qt":"tossup","n":889,"q":"What term is most often used to describe the bending of light around a corner or the spreading out of light as it passes through narrow slits?","c":{"W":"refraction","X":"reflection","Y":"diffraction","Z":"polarization"},"a":{"t":"diffraction","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7191","q":[
-{"i":94136,"s":"phys","f":"SA","qt":"bonus","n":890,"q":"According to this theory, the laws of physics have the same form in all inertial reference frames and light propagates through empty space with a definite speed independent of the speed of the source or observer. What is the theory?","a":{"t":"SPECIAL RELATIVITY","ac":["EINSTEIN'S SPECIAL THEORY OF RELATIVITY"],"ax":["SPECIAL THEORY OF RELATIVITY"]}}]},
+{"i":94136,"s":"phys","f":"SA","qt":"bonus","n":890,"q":"According to this theory, the laws of physics have the same form in all inertial reference frames and light propagates through empty space with a definite speed independent of the speed of the source or observer. What is the theory?","a":{"t":"EINSTEIN'S SPECIAL THEORY OF RELATIVITY","ac":["SPECIAL RELATIVITY"],"ax":["SPECIAL THEORY OF RELATIVITY"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7192","q":[
 {"i":94137,"s":"phys","f":"MC","qt":"tossup","n":891,"q":"A spring hangs from a ceiling, initially at equilibrium. When a mass of 1.5 kg is attached to it, the spring stretches an additional 4.0 meters. What is the spring constant?","c":{"W":"3.0 N/m","X":"3.8 N/m","Y":"4.5 N/m","Z":"5.3 N/m"},"a":{"t":"3.8 N/m","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7192","q":[
@@ -2652,7 +2652,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7299","q":[
 {"i":94334,"s":"phys","f":"MC","qt":"tossup","n":1095,"q":"If a substance has specific heat c and molar mass M, its molar heat capacity is best given by","c":{"W":"c / M","X":"M / c","Y":"c * M","Z":"1/(c * M)"},"a":{"t":"c * M","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7299","q":[
-{"i":94335,"s":"phys","f":"SA","qt":"bonus","n":1096,"q":"This rule states that the heat capacity of an object depends primarily on how many atoms the object contains, and that two objects with the same number of atoms will have similar heat capacities. What is it?","a":{"t":"DULONG-PETIT LAW","ac":["RULE OF DULONG AND PETIT"],"ax":["LAW OF DULONG AND PETIT"]}}]},
+{"i":94335,"s":"phys","f":"SA","qt":"bonus","n":1096,"q":"This rule states that the heat capacity of an object depends primarily on how many atoms the object contains, and that two objects with the same number of atoms will have similar heat capacities. What is it?","a":{"t":"RULE OF DULONG AND PETIT","ac":["DULONG-PETIT LAW"],"ax":["LAW OF DULONG AND PETIT"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7300","q":[
 {"i":94336,"s":"phys","f":"SA","qt":"tossup","n":1097,"q":"When charging a 10-farad capacitor, a potential difference across the plates of 5 volts develops. How much work was done on the capacitor?","a":{"t":"125 JOULES","ax":["125"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7300","q":[
@@ -2858,7 +2858,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7354","q":[
 {"i":94434,"s":"phys","f":"SA","qt":"bonus","n":1198,"q":"What is the name of the group of equations that can describe all the interactions of electromagnetism?","a":{"t":"MAXWELL'S EQUATIONS"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7355","q":[
-{"i":94435,"s":"phys","f":"SA","qt":"bonus","n":1199,"q":"A pion with a charge of zero can be formed by which two different pairs of quarks?","a":{"t":"UP AND ANTI-UP, DOWN AND ANTI-DOWN","ac":["UP/UP ANTIQUARK AND DOWN/DOWN ANTIQUARK"]}}]},
+{"i":94435,"s":"phys","f":"SA","qt":"bonus","n":1199,"q":"A pion with a charge of zero can be formed by which two different pairs of quarks?","a":{"t":"UP/UP ANTIQUARK AND DOWN/DOWN ANTIQUARK","ac":["UP AND ANTI-UP, DOWN AND ANTI-DOWN"],"ax":["uubar and ddbar","u ubar and d dbar"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7356","q":[
 {"i":94436,"s":"phys","f":"SA","qt":"tossup","n":1200,"q":"What type of magnetism is caused by the aligning of electron spins, all of which contribute positively, and can result in permanent magnetism?","a":{"t":"FERROMAGNETISM"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7356","q":[
@@ -2882,7 +2882,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7361","q":[
 {"i":94445,"s":"phys","f":"MC","qt":"tossup","n":1210,"q":"Which of the following quantities can be measured in liter atmospheres?","c":{"W":"force","X":"energy","Y":"momentum","Z":"stress"},"a":{"t":"energy","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7361","q":[
-{"i":94446,"s":"phys","f":"SA","qt":"bonus","n":1211,"q":"What term is used for the coil that measures temperature in many thermostats, and variation in what physical property permits this device to function?","a":{"t":"BIMETALLIC STRIP; THERMAL EXPANSION","ac":["BIMETALLIC STRIP AND COEFFICIENT OF THERMAL EXPANSION"],"ax":["bimetal strip, thermal expansion"]}}]},
+{"i":94446,"s":"phys","f":"SA","qt":"bonus","n":1211,"q":"What term is used for the coil that measures temperature in many thermostats, and variation in what physical property permits this device to function?","a":{"t":"BIMETALLIC STRIP; COEFFICIENT OF THERMAL EXPANSION","ac":["BIMETALLIC STRIP; THERMAL EXPANSION","BIMETALLIC STRIP AND COEFFICIENT OF THERMAL EXPANSION"],"ax":["bimetal strip, thermal expansion"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7362","q":[
 {"i":94447,"s":"phys","f":"SA","qt":"tossup","n":1212,"q":"What form of hydrogen gas contains two bonded hydrogen atoms whose protons are spinning in antiparallel directions?","a":{"t":"PARAHYDROGEN"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7362","q":[
@@ -3144,7 +3144,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7430","q":[
 {"i":94569,"s":"phys","f":"SA","qt":"bonus","n":1343,"q":"Which scientist originated the idea of a simple machine and discovered the principle of mechanical advantage?","a":{"t":"ARCHIMEDES"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7431","q":[
-{"i":94570,"s":"phys","f":"SA","qt":"tossup","n":1344,"q":"What are the four fundamental forces in nature?","a":{"t":"GRAVITY, ELECTROMAGNETISM, STRONG FORCE, AND WEAK FORCE","ac":["GRAVITY, ELECTROMAGNETISM, STRONG, WEAK"],"ax":["gravitational, electromagnetic, strong nuclear, weak nuclear","strong, weak, electromagnetic, gravity"]}}]},
+{"i":94570,"s":"phys","f":"SA","qt":"tossup","n":1344,"q":"What are the four fundamental forces in nature?","a":{"t":"GRAVITY, ELECTROMAGNETISM, STRONG, WEAK","ac":["GRAVITY, ELECTROMAGNETISM, STRONG FORCE, AND WEAK FORCE"],"ax":["gravitational, electromagnetic, strong nuclear, weak nuclear","strong, weak, electromagnetic, gravity","strong, weak, electromagnetic, gravitational"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7431","q":[
 {"i":94571,"s":"phys","f":"MC","qt":"bonus","n":1345,"q":"Which force is defined as either attractive or repulsive and acts via the photon?","c":{"W":"STRONG","X":"WEAK","Y":"ELECTROMAGNETISM","Z":"GRAVITY"},"a":{"t":"ELECTROMAGNETISM","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7432","q":[
@@ -3174,7 +3174,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7439","q":[
 {"i":94583,"s":"phys","f":"SA","qt":"tossup","n":1358,"q":"The presence of what objects would cause there to be a net magnetic flux through a closed surface?","a":{"t":"MAGNETIC MONOPOLES","ax":["monopoles"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7439","q":[
-{"i":94584,"s":"phys","f":"SA","qt":"bonus","n":1359,"q":"A magnetic field is caused by which two sources?","a":{"t":"MOVING ELECTRIC CHARGES AND PARTICLES WITH INTRINSIC MAGNETIC MOMENTS","ax":["MOVING CHARGES AND MAGNETIC MOMENTS","CURRENTS AND INTRINSIC MAGNETIC MOMENTS"]}}]},
+{"i":94584,"s":"phys","f":"SA","qt":"bonus","n":1359,"q":"A magnetic field is caused by which two sources?","a":{"t":"MOVING ELECTRIC CHARGES AND PARTICLES WITH A NONZERO MAGNETIC MOMENT","ac":["MOVING ELECTRIC CHARGES AND PARTICLES WITH INTRINSIC MAGNETIC MOMENTS"],"ax":["MOVING CHARGES AND MAGNETIC MOMENTS","CURRENTS AND INTRINSIC MAGNETIC MOMENTS","moving charges and intrinsic magnetic moments"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7440","q":[
 {"i":94585,"s":"phys","f":"SA","qt":"bonus","n":1360,"q":"A particle with a charge of +3 Coulombs feels a force of 45 Newtons. If the particle is now replaced by a new particle with a charge of -7 Coulombs, what is the magnitude of the electrostatic force on the particle?","a":{"t":"105 NEWTONS","ax":["105"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7441","q":[
@@ -3272,13 +3272,13 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7467","q":[
 {"i":94629,"s":"phys","f":"SA","qt":"tossup","n":1408,"q":"What phenomenon describes the splitting of spectral lines of an emission spectrum into several polarized components when the radiation source is in a magnetic field?","a":{"t":"ZEEMAN EFFECT","ax":["zeeman splitting"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7467","q":[
-{"i":94630,"s":"phys","f":"SA","qt":"bonus","n":1409,"q":"Zeeman shared his Nobel prize in 1902 with whom?","a":{"t":"HENDRIK LORENTZ","ax":["LORENTZ","hendrik antoon lorentz","h. a. lorentz"]}}]},
+{"i":94630,"s":"phys","f":"SA","qt":"bonus","n":1409,"q":"Zeeman shared his Nobel prize in 1902 with whom?","a":{"t":"HENDRIK A. LORENTZ","ac":["HENDRIK LORENTZ"],"ax":["LORENTZ","hendrik antoon lorentz","h. a. lorentz"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7468","q":[
 {"i":94631,"s":"phys","f":"MC","qt":"tossup","n":1410,"q":"A point mass is traveling in uniform circular motion at a rate of 800 rotations per minute with a diameter of 10 meters. If the particle’s speed doubles but its centripetal acceleration remains the same, what is the new diameter of the circle?","c":{"W":"5 meters","X":"10 meters","Y":"20 meters","Z":"40 meters"},"a":{"t":"40 meters","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7468","q":[
 {"i":94632,"s":"phys","f":"MC","qt":"bonus","n":1411,"q":"A wheel is rotating with an initial angular velocity of 10.00 radians per second. The wheel experiences a brief period of acceleration and has a new angular velocity of 14.14 radians per second. If the wheel has rotated through an angle of 10 radians, what is the average angular acceleration of the wheel?","c":{"W":"1 radian per second per second","X":"5 radians per second per second","Y":"100 radians per second per second","Z":"200 radians per second per second"},"a":{"t":"5 radians per second per second","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7469","q":[
-{"i":94633,"s":"phys","f":"SA","qt":"tossup","n":1412,"q":"How many 10 Ohm resistors in parallel does it take to produce an effective resistance of 2 ohms?","a":{"t":"FIVE","ac":["FIVE RESISTORS"],"ax":["5"]}}]},
+{"i":94633,"s":"phys","f":"SA","qt":"tossup","n":1412,"q":"How many 10 Ohm resistors in parallel does it take to produce an effective resistance of 2 ohms?","a":{"t":"FIVE RESISTORS","ac":["FIVE"],"ax":["5"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7469","q":[
 {"i":94634,"s":"phys","f":"SA","qt":"bonus","n":1413,"q":"Five resistors of resistance 1, 2, 3, 4, and 5 kOhms are in parallel and are attached to a 9-volt battery. What is the steady state current running through the resistor with resistance 3 kOhms and through the entire circuit?","a":{"t":"3 MILLIAMPERES AND 20.55 MILLIAMPERES","ax":["3 mA AND 20.55 mA","0.003 A and 0.02055 A"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7470","q":[
@@ -3304,7 +3304,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7475","q":[
 {"i":94644,"s":"phys","f":"SA","qt":"bonus","n":1424,"q":"What is the third time derivative of momentum, assuming mass is constant, divided by mass?","a":{"t":"SNAP","ax":["JOUNCE"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7476","q":[
-{"i":94645,"s":"phys","f":"SA","qt":"bonus","n":1425,"q":"How is a material’s magnetic susceptibility related to its relative permeability?","a":{"t":"RELATIVE PERMEABILITY MINUS ONE","ac":["IT IS THE RELATIVE PERMEABILITY MINUS ONE"],"ax":["χ = μr - 1","susceptibility = relative permeability - 1","mu_r - 1","relative permeability - 1"]}}]},
+{"i":94645,"s":"phys","f":"SA","qt":"bonus","n":1425,"q":"How is a material’s magnetic susceptibility related to its relative permeability?","a":{"t":"IT IS THE RELATIVE PERMEABILITY MINUS ONE","ac":["RELATIVE PERMEABILITY MINUS ONE"],"ax":["χ = μr - 1","susceptibility = relative permeability - 1","mu_r - 1","relative permeability - 1","mu_r = 1 + chi"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7477","q":[
 {"i":94646,"s":"phys","f":"MC","qt":"tossup","n":1426,"q":"Points on a standing wave that experience no motion are called what?","c":{"W":"Nodes","X":"Antinodes","Y":"Fast points","Z":"Stopped points"},"a":{"t":"Nodes","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7477","q":[
@@ -3396,7 +3396,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7501","q":[
 {"i":94683,"s":"phys","f":"SA","qt":"bonus","n":1470,"q":"A 1-kg hollow sphere is rolling without slipping at a speed of 10 meters per second. What is the sphere’s total kinetic energy?","a":{"t":"500/6 JOULES","ax":["83.3 JOULES","250/3 JOULES","83.33 joules"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7502","q":[
-{"i":94684,"s":"phys","f":"SA","qt":"tossup","n":1471,"q":"What is the name for the angle of incidence at which light with a particular polarization is perfectly transmitted through a transparent dielectric surface with no reflection?","a":{"t":"BREWSTER'S ANGLE","ac":["BREWSTER ANGLE"],"ax":["POLARIZATION ANGLE","polarizing angle"]}}]},
+{"i":94684,"s":"phys","f":"SA","qt":"tossup","n":1471,"q":"What is the name for the angle of incidence at which light with a particular polarization is perfectly transmitted through a transparent dielectric surface with no reflection?","a":{"t":"BREWSTER ANGLE","ac":["BREWSTER'S ANGLE"],"ax":["POLARIZATION ANGLE","polarizing angle"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7502","q":[
 {"i":94685,"s":"phys","f":"MC","qt":"bonus","n":1472,"q":"For what invention did Shockley, Brattain, and Bardeen win the Nobel Prize?","c":{"W":"Polaroid","X":"Ferromagnet","Y":"Resistor","Z":"Transistor"},"a":{"t":"Transistor","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7503","q":[
@@ -3652,7 +3652,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7573","q":[
 {"i":94804,"s":"phys","f":"MC","qt":"tossup","n":1602,"q":"A muon is about how many times as massive as an electron?","c":{"W":"100","X":"200","Y":"300","Z":"400"},"a":{"t":"200","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7573","q":[
-{"i":94805,"s":"phys","f":"SA","qt":"bonus","n":1603,"q":"Who discovered the muon?","a":{"t":"CARL ANDERSON","ac":["CARL D. ANDERSON"],"ax":["ANDERSON","ANDERSON AND NEDDERMEYER"]}}]},
+{"i":94805,"s":"phys","f":"SA","qt":"bonus","n":1603,"q":"Who discovered the muon?","a":{"t":"CARL D. ANDERSON","ac":["CARL ANDERSON"],"ax":["ANDERSON","ANDERSON AND NEDDERMEYER"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7574","q":[
 {"i":94806,"s":"phys","f":"MC","qt":"tossup","n":1604,"q":"What are the SI units of the Poynting vector?","c":{"W":"Joules","X":"Joules per meter squared","Y":"Watts","Z":"Watts per meter squared"},"a":{"t":"Watts per meter squared","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7574","q":[
@@ -3680,7 +3680,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7581","q":[
 {"i":94817,"s":"phys","f":"MC","qt":"tossup","n":1617,"q":"Who was the first physicist, in the 16th century, given credit for work on ballistics determining that a 45° angle gives maximum distance?","c":{"W":"Newton","X":"Tartaglia","Y":"Guericke","Z":"Shell"},"a":{"t":"Tartaglia","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7581","q":[
-{"i":94818,"s":"phys","f":"SA","qt":"bonus","n":1618,"q":"Who is given credit for developing the first air pump?","a":{"t":"OTTO VON GUERICKE","ac":["otto guericke"],"ax":["GUERICKE","von guericke"]}}]},
+{"i":94818,"s":"phys","f":"SA","qt":"bonus","n":1618,"q":"Who is given credit for developing the first air pump?","a":{"t":"OTTO GUERICKE","ac":["OTTO VON GUERICKE"],"ax":["GUERICKE","von guericke"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7582","q":[
 {"i":94819,"s":"phys","f":"MC","qt":"tossup","n":1619,"q":"How is the energy E of a mechanical wave related to its amplitude A?","c":{"W":"E is proportional to A","X":"E is proportional to A squared","Y":"E is proportional to 1/A","Z":"E is proportional to 1/A squared"},"a":{"t":"E is proportional to A squared","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7582","q":[
@@ -3712,7 +3712,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7589","q":[
 {"i":94832,"s":"phys","f":"MC","qt":"tossup","n":1633,"q":"Who coined the phrase \"theory of relativity\"?","c":{"W":"Rutherford","X":"Einstein","Y":"Planck","Z":"Bohr"},"a":{"t":"Planck","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7589","q":[
-{"i":94833,"s":"energy","f":"SA","qt":"bonus","n":1634,"q":"Who is given credit for inventing the superheterodyne receiver?","a":{"t":"EDWIN ARMSTRONG","ax":["ARMSTRONG","edwin howard armstrong"]}}]},
+{"i":94833,"s":"energy","f":"SA","qt":"bonus","n":1634,"q":"Who is given credit for inventing the superheterodyne receiver?","a":{"t":"US ARMY MAJOR EDWIN ARMSTRONG","ac":["EDWIN ARMSTRONG"],"ax":["ARMSTRONG","edwin howard armstrong"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7590","q":[
 {"i":94834,"s":"energy","f":"SA","qt":"tossup","n":1635,"q":"Taser is an acronym for a fictional weapon. What does it stand for?","a":{"t":"THOMAS A. SWIFT'S ELECTRIC RIFLE"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7590","q":[
@@ -3754,7 +3754,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7601","q":[
 {"i":94852,"s":"phys","f":"MC","qt":"tossup","n":1654,"q":"How is the coefficient of performance of a refrigerator measured?","c":{"W":"Heat taken in over work","X":"Heat taken out over work","Y":"Work over heat taken in","Z":"Work over heat taken out"},"a":{"t":"Heat taken out over work","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7601","q":[
-{"i":94853,"s":"phys","f":"SA","qt":"bonus","n":1655,"q":"What is the theoretical (but fake) device that would take heat from a colder system and distribute it to a hotter system without performing any work?","a":{"t":"PERFECT REFRIGERATOR","ac":["WORKLESS REFRIGERATOR"]}}]},
+{"i":94853,"s":"phys","f":"SA","qt":"bonus","n":1655,"q":"What is the theoretical (but fake) device that would take heat from a colder system and distribute it to a hotter system without performing any work?","a":{"t":"WORKLESS REFRIGERATOR","ac":["PERFECT REFRIGERATOR"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7602","q":[
 {"i":94854,"s":"phys","f":"MC","qt":"tossup","n":1656,"q":"Which type of electromagnetic radiation contains the most energy?","c":{"W":"Visible Light","X":"Microwaves","Y":"Gamma Rays","Z":"X-Rays"},"a":{"t":"Gamma Rays","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7602","q":[
@@ -4012,7 +4012,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7673","q":[
 {"i":96412,"s":"phys","f":"MC","qt":"tossup","n":1783,"q":"The hyperbolic tangent of which quantity is defined as the ratio of the speed of an object to the speed of light?","c":{"W":"Rapidity","X":"Index of refraction","Y":"Lorentz factor","Z":"Scattering angle"},"a":{"t":"Rapidity","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7673","q":[
-{"i":94974,"s":"phys","f":"SA","qt":"bonus","n":1784,"q":"In special relativity, an elastic process is one where: I. Kinetic energy is conserved II. Rest energy is conserved III. Momentum is conserved IV. Mass is conserved","a":{"t":"ALL OF THEM","ax":["I, II, III, IV"]}}]},
+{"i":94974,"s":"phys","f":"SA","qt":"bonus","n":1784,"q":"In special relativity, an elastic process is one where: I. Kinetic energy is conserved II. Rest energy is conserved III. Momentum is conserved IV. Mass is conserved","a":{"t":"I, II, III, IV","ac":["ALL OF THEM"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7674","q":[
 {"i":94975,"s":"phys","f":"MC","qt":"tossup","n":1785,"q":"What phenomenon refers to the heat-induced flow of charge carriers from a surface or over a potential barrier?","c":{"W":"Heat flow","X":"Electrodynamic lava","Y":"Thermionic emission","Z":"Temperature gradient"},"a":{"t":"Thermionic emission","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7674","q":[

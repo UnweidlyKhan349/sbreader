@@ -280,7 +280,7 @@
 [
 {"i":95152,"m":0,"set":{"n":3}}],
 [
-{"i":95153,"m":0,"set":{"n":4,"a.t":"HELIUM","a.ax":["NITROGEN"]},"del":["a.ac"]}],
+{"i":95153,"m":0,"set":{"n":4,"a.ac":["HELIUM"],"a.ax":["NITROGEN"]}}],
 [
 {"i":95154,"m":0,"set":{"n":5},"sub":{"a":["t","l"]}}],
 [
@@ -298,7 +298,7 @@
 [
 {"i":95160,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
-{"i":95161,"m":0,"set":{"n":1,"a.t":"1 ONLY","a.ax":["HE2","1"]}}],
+{"i":95161,"m":0,"set":{"n":1,"a.ac":["1 ONLY"],"a.ax":["HE2","1"]}}],
 [
 {"i":95162,"m":0,"set":{"n":2,"q":"Which of the following theories provides a reasonably accurate prediction of aromaticity in hydrocarbons?"},"sub":{"a":["t","l"]}}],
 [
@@ -352,7 +352,7 @@
 [
 {"i":95186,"m":0,"set":{"n":3,"q":"What is the integral of cos(x) dx from 1/4 π to 0?","a.t":"-√2/2","a.ax":["-SQUARE ROOT OF 2 OVER 2","-0.707"],"a.rj":["√2/2"]}}],
 [
-{"i":95187,"m":0,"set":{"n":4,"q":"Categorize the following molecules according to the arrangement of electron pairs geometry: carbon dioxide, dihydrogen monoxide, and methane.","a.t":"LINEAR; TETRAHEDRAL; TETRAHEDRAL"}}],
+{"i":95187,"m":0,"set":{"n":4,"q":"Categorize the following molecules according to the arrangement of electron pairs geometry: carbon dioxide, dihydrogen monoxide, and methane.","a.t":"CARBON DIOXIDE IS LINEAR; DIHYDROGEN MONOXIDE IS TETRAHEDRAL; METHANE IS TETRAHEDRAL","a.ac":["LINEAR; TETRAHEDRAL; TETRAHEDRAL"]}}],
 [
 {"i":95188,"m":0,"set":{"n":5}}],
 [
@@ -730,7 +730,7 @@
 [
 {"i":95361,"m":0,"set":{"n":9}}],
 [
-{"i":95362,"m":0,"set":{"n":1,"a.t":"DISTANCE","a.ax":["DISTANCE TO NEARBY STARS","DISTANCE TO A CELESTIAL BODY","stellar distance","distance to stars","distances to stars"]}}],
+{"i":95362,"m":0,"set":{"n":1,"a.t":"the approximate distance of a celestial body from earth","a.ac":["DISTANCE"],"a.ax":["DISTANCE TO NEARBY STARS","DISTANCE TO A CELESTIAL BODY","stellar distance","distance to stars","distances to stars"]}}],
 [
 {"i":95363,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
@@ -738,7 +738,7 @@
 [
 {"i":95365,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
-{"i":95366,"m":0,"set":{"n":5,"a.t":"0","a.ax":["0 J","ZERO","NO CHANGE"]}}],
+{"i":95366,"m":0,"set":{"n":5,"a.t":"0 J","a.ac":["0"],"a.ax":["ZERO","NO CHANGE"]}}],
 [
 {"i":95367,"m":0,"set":{"n":6,"a.ax":["dihydric alcohol"]}}],
 [
@@ -898,7 +898,7 @@
 [
 {"i":95437,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
-{"i":95438,"m":0,"set":{"s":"phys","n":7,"a.t":"1000","a.ac":["1,000 JOULES"],"a.ax":["1000 J"]}}],
+{"i":95438,"m":0,"set":{"s":"phys","n":7,"a.ac":["1000","1,000 JOULES"],"a.ax":["1000 J"]}}],
 [
 {"i":95439,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
@@ -1120,7 +1120,7 @@
 [
 {"i":95534,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
-{"i":95535,"m":0,"set":{"n":7,"a.t":"COSMIC MICROWAVE BACKGROUND","a.ac":["COSMIC BACKGROUND RADIATION","COSMIC MICROWAVE RADIATION"],"a.ax":["CMB","cosmic microwave background radiation","cmbr","microwave background"]}}],
+{"i":95535,"m":0,"set":{"n":7,"a.ac":["COSMIC MICROWAVE BACKGROUND","COSMIC MICROWAVE RADIATION"],"a.ax":["CMB","cosmic microwave background radiation","cmbr","microwave background"]}}],
 [
 {"i":95536,"m":0,"set":{"n":8,"q":"An object with a mass of 5 kg is dropped from a cliff. Just before touching the ground, it has a velocity of 10 m/s. Assuming gravitational acceleration as 10 m/s^2 and air resistance is negligible, what is the height of the cliff?"}}],
 [
@@ -1264,7 +1264,7 @@
 [
 {"i":95596,"m":0,"set":{"n":47}}],
 [
-{"i":95597,"m":0,"set":{"n":48,"a.t":"18","a.ac":["18 MOLECULES OF ATP"]}}],
+{"i":95597,"m":0,"set":{"n":48,"a.ac":["18"]}}],
 [
 {"i":95598,"m":0,"set":{"n":49,"a.t":"NADPH","a.l":"W"}}],
 [
@@ -1328,7 +1328,7 @@
 [
 {"i":95627,"m":0,"set":{"n":79},"sub":{"a":["t","l"]}}],
 [
-{"i":95628,"m":0,"set":{"n":80,"a.t":"FOUR HAPLOID CELLS","a.ac":["FOUR MONOPLOID CELLS"],"a.ax":["FOUR SPERMATIDS","FOUR SPERM CELLS"]}}],
+{"i":95628,"m":0,"set":{"n":80,"a.ac":["FOUR HAPLOID CELLS"],"a.ax":["FOUR SPERMATIDS","FOUR SPERM CELLS","four haploid sperm"]}}],
 [
 {"i":95629,"m":0,"set":{"n":81,"a.t":"SIGNAL SEQUENCE","a.ac":["TARGETING SIGNAL","LEADER SEQUENCE"],"a.ax":["SIGNAL PEPTIDE"]}}],
 [
@@ -1336,7 +1336,7 @@
 [
 {"i":95631,"m":0,"set":{"n":83},"sub":{"a":["t","l"]}}],
 [
-{"i":95632,"m":0,"set":{"n":84,"a.t":"IN A RING","a.ax":["RING"]}}],
+{"i":95632,"m":0,"set":{"n":84,"a.t":"Arranged in a ring","a.ac":["IN A RING"],"a.ax":["RING","circle"]}}],
 [
 {"i":95633,"m":0,"set":{"n":85,"q":"Which of the following is a ground tissue with thick secondary cell walls reinforced with lignin?"},"sub":{"a":["t","l"]}}],
 [
@@ -1360,7 +1360,7 @@
 [
 {"i":95643,"m":0,"set":{"n":95},"sub":{"a":["t","l"]}}],
 [
-{"i":95644,"m":0,"set":{"n":96,"a.t":"RECTILINEAR LOCOMOTION","a.ac":["RECTILINEAR MOTION"],"a.ax":["RECTILINEAR","rectilinear movement","rectilinear crawling"]}}],
+{"i":95644,"m":0,"set":{"n":96,"a.ac":["RECTILINEAR LOCOMOTION"],"a.ax":["RECTILINEAR","rectilinear movement","rectilinear crawling"]}}],
 [
 {"i":95645,"m":0,"set":{"n":97},"sub":{"a":["t","l"]}}],
 [
@@ -1376,13 +1376,13 @@
 [
 {"i":95650,"m":0,"set":{"n":5,"q":"What is the name for the elements in Group 16?"}}],
 [
-{"i":95651,"m":0,"set":{"n":6,"a.t":"WATER AND CARBON DIOXIDE","a.ac":["H2O AND CO2","DIHYDROGEN MONOXIDE AND CARBON DIOXIDE"]}}],
+{"i":95651,"m":0,"set":{"n":6,"a.ac":["WATER AND CARBON DIOXIDE","H2O AND CO2"]}}],
 [
 {"i":96180,"m":0,"set":{"n":7,"a.t":"SCN^-"}}],
 [
 {"i":95652,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
-{"i":95653,"m":0,"set":{"n":9,"q":"What feature of a chemical species allows it to act as a ligand in a complex ion?","a.t":"A LONE PAIR OF ELECTRONS (IT IS A LEWIS BASE)","a.ax":["IT ACTS AS A LEWIS BASE","HAS A LONE PAIR"]},"del":["a.ac"]}],
+{"i":95653,"m":0,"set":{"n":9,"q":"What feature of a chemical species allows it to act as a ligand in a complex ion?","a.t":"It has a lone pair of electrons that can act as a Lewis base","a.ac":["A LONE PAIR OF ELECTRONS (IT IS A LEWIS BASE)"],"a.ax":["IT ACTS AS A LEWIS BASE","HAS A LONE PAIR","lone pair","lewis base"]}}],
 [
 {"i":95654,"m":0,"set":{"n":10,"c.W":"Cu^(2+)","c.X":"Ni^(2+)","c.Y":"Mn^(7+)","c.Z":"Zn^(2+)","a.t":"Zn^(2+)"},"sub":{"a":["t","l"]}}],
 [
@@ -1552,7 +1552,7 @@
 [
 {"i":95714,"m":0,"set":{"n":94,"c.Y":"HCl","c.Z":"CO2","a.t":"CO2"},"sub":{"a":["t","l"]}}],
 [
-{"i":95715,"m":0,"set":{"n":95,"q":"M represents some unknown element. When M2S3 is heated in air, it is converted to MO2. A 4.000g sample of M2S3 shows a decrease in mass of .277 g when it is heated in air. To the nearest whole number, what is the average atomic mass of M?","a.t":"184","a.ac":["184 G/MOL"]}}],
+{"i":95715,"m":0,"set":{"n":95,"q":"M represents some unknown element. When M2S3 is heated in air, it is converted to MO2. A 4.000g sample of M2S3 shows a decrease in mass of .277 g when it is heated in air. To the nearest whole number, what is the average atomic mass of M?","a.ac":["184"]}}],
 [
 {"i":96205,"m":0,"set":{"n":96,"a.ax":["equivalence","stoichiometric point"]}}],
 [
@@ -1606,7 +1606,7 @@
 [
 {"i":95735,"m":0,"set":{"n":130},"sub":{"a":["t","l"]}}],
 [
-{"i":95736,"m":0,"set":{"n":131,"a.t":"THREE-CENTER TWO-ELECTRON BOND","a.ax":["THREE-CENTER BOND","3C-2E BOND","BANANA BOND","3c2e bond"]}}],
+{"i":95736,"m":0,"set":{"n":131,"a.t":"three-center bond","a.ac":["THREE-CENTER TWO-ELECTRON BOND"],"a.ax":["3C-2E BOND","BANANA BOND","3c2e bond"]}}],
 [
 {"i":95737,"m":0,"set":{"n":132}}],
 [
@@ -1728,7 +1728,7 @@
 [
 {"i":95786,"m":0,"set":{"n":42},"sub":{"a":["t","l"]}}],
 [
-{"i":95787,"m":0,"set":{"n":43,"q":"By about 3000 AD, Errai (Gamma Cephei) will be closer to the north celestial pole than Polaris. What phenomenon is mostly responsible for this?","a.t":"PRECESSION","a.ac":["PRECESSION OF THE EQUINOXES"],"a.ax":["AXIAL PRECESSION","precession of earth's axis"]}}],
+{"i":95787,"m":0,"set":{"n":43,"q":"By about 3000 AD, Errai (Gamma Cephei) will be closer to the north celestial pole than Polaris. What phenomenon is mostly responsible for this?","a.ac":["PRECESSION"],"a.ax":["AXIAL PRECESSION","precession of earth's axis"]}}],
 [
 {"i":95788,"m":0,"set":{"n":44,"c.W":"Class A","c.X":"Class B","c.Y":"Class M","c.Z":"Class O","a.t":"Class O"},"sub":{"a":["t","l"]}}],
 [
@@ -1952,7 +1952,7 @@
 [
 {"i":95891,"m":0,"set":{"n":15,"q":"If z_1 = 3 − 4i and z_2 = 7 + i, find the absolute value of z_1 z_2 in simplest terms.","a.t":"25√2"}}],
 [
-{"i":95892,"m":0,"set":{"n":16,"q":"What is the inverse of the 2x2 matrix (row 1: 6 10), (row 2: 3 5)?","a.t":"NO INVERSE (THE DETERMINANT IS 0)","a.ax":["IT HAS NO INVERSE","DOES NOT EXIST"]}}],
+{"i":95892,"m":0,"set":{"n":16,"q":"What is the inverse of the 2x2 matrix (row 1: 6 10), (row 2: 3 5)?","a.t":"The matrix has no inverse","a.ac":["NO INVERSE (THE DETERMINANT IS 0)"],"a.ax":["IT HAS NO INVERSE","DOES NOT EXIST","singular","none","undefined"]}}],
 [
 {"i":95893,"m":0,"set":{"n":17,"q":"If θ is an angle such that sin(θ) < 0 and cos(θ) = 0, where in the coordinate plane is it located?","a.t":"Between the 3rd and 4th quadrants","a.l":"X"},"sub":{"a":["t","l"]}}],
 [
@@ -2102,7 +2102,7 @@
 [
 {"i":95961,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
-{"i":95962,"m":0,"set":{"n":3,"q":"An object with a magnetic moment of 83 N·m/T experiences what maximum torque, in N·m, when placed in an external magnetic field of 120 teslas?","a.t":"9960","a.ac":["9960 N·M"]}}],
+{"i":95962,"m":0,"set":{"n":3,"q":"An object with a magnetic moment of 83 N·m/T experiences what maximum torque, in N·m, when placed in an external magnetic field of 120 teslas?","a.t":"9960 N·m","a.ac":["9960"]}}],
 [
 {"i":95963,"m":0,"set":{"n":4,"q":"A certain capacitor, in series with a 720-Ω resistor, is being charged. At the end of 10 ms(milliseconds) its charge is half the final value. The capacitance is about:","c.W":"9.6 μF","c.X":"14 μF","c.Y":"20 μF","c.Z":"7.2 F","a.t":"20 μF"},"sub":{"a":["t","l"]}}],
 [
@@ -2110,7 +2110,7 @@
 [
 {"i":95965,"m":0,"set":{"n":6,"q":"Resistor 1 has twice the resistance of resistor 2. They are connected in parallel to a battery. The ratio of the thermal energy generation rate in 1 to that in 2 is:","a.ax":["0.5"],"a.rj":["2:1"]}}],
 [
-{"i":95966,"m":0,"set":{"n":7,"q":"What is the equivalent capacitance in microfarads of two capacitors connected in series, one with a capacitance of 4 microfarads and the other with a capacitance of 2 microfarads?","a.t":"4/3","a.ac":["4/3 MICROFARADS"],"a.ax":["1.33 MICROFARADS","1.3333"]}}],
+{"i":95966,"m":0,"set":{"n":7,"q":"What is the equivalent capacitance in microfarads of two capacitors connected in series, one with a capacitance of 4 microfarads and the other with a capacitance of 2 microfarads?","a.t":"4/3 microfarads","a.ac":["4/3"],"a.ax":["1.33 MICROFARADS","1.3333","1 1/3"]}}],
 [
 {"i":95967,"m":0,"set":{"n":8,"q":"What is the approximate capacitance, in farads, between two parallel plates of area 10 cm^2 separated by 1 meter in vacuum? Give your answer in scientific notation to two significant figures.","a.t":"8.9 × 10^-15","a.ax":["8.9 × 10^-15 F"]}}],
 [
@@ -2212,7 +2212,7 @@
 [
 {"i":96011,"m":0,"set":{"n":60,"q":"The Kondo effect describes this quantity's divergence at low temperatures. Strain gauges operate by detecting changes in this quantity, because it is proportional to length and inversely proportional to cross-sectional area. Its AC-circuit extension is the complex quantity impedance, and its inverse, measured in siemens, is the conductance. Equal to voltage divided by current, according to Ohm's law, it is high for insulators and low for conductors. Name this measure of how much an object opposes electric current.","a.ax":["electrical resistance"]}}],
 [
-{"i":96012,"m":0,"set":{"n":61,"q":"What's the emf in volts produced by an inductor with an inductance of 0.3 henry and a current with equation I(t) = 2t^2 + 2 after 3 seconds of operation?","a.t":"3.6","a.ac":["3.6 VOLTS"],"a.ax":["−3.6 V"]}}],
+{"i":96012,"m":0,"set":{"n":61,"q":"What's the emf in volts produced by an inductor with an inductance of 0.3 henry and a current with equation I(t) = 2t^2 + 2 after 3 seconds of operation?","a.ac":["3.6"],"a.ax":["−3.6 V"]}}],
 [
 {"i":96013,"m":0,"set":{"n":62,"c.W":"π/2","c.X":"π/3","c.Y":"π/6","c.Z":"π","a.t":"π/6"},"sub":{"a":["t","l"]}}],
 [
@@ -2236,7 +2236,7 @@
 [
 {"i":96023,"m":0,"set":{"n":72},"sub":{"a":["t","l"]}}],
 [
-{"i":96024,"m":0,"set":{"n":73,"q":"What is the torque in newton-meters acting on a disk with radius of 3 meters, mass of 5kg, and rotating with an angular acceleration of 10 rad/s^2?","a.t":"225","a.ac":["225 N·M"],"a.ax":["225 newton-meters"]}}],
+{"i":96024,"m":0,"set":{"n":73,"q":"What is the torque in newton-meters acting on a disk with radius of 3 meters, mass of 5kg, and rotating with an angular acceleration of 10 rad/s^2?","a.t":"225 N·m","a.ac":["225"],"a.ax":["225 newton-meters"]}}],
 [
 {"i":96025,"m":0,"set":{"n":74,"a.t":"4, 2, 1, 3","a.ax":["RADIO, YELLOW, BLUE, X-RAYS"],"a.rj":["3,1,2,4","1,2,3,4"]},"del":["a.ac"]}],
 [
@@ -2250,7 +2250,7 @@
 [
 {"i":96030,"m":0,"set":{"n":79},"sub":{"a":["t","l"]}}],
 [
-{"i":96031,"m":0,"set":{"n":80,"a.t":"100 RPM CLOCKWISE","a.ac":["100 REVOLUTIONS PER MINUTE CLOCKWISE"],"a.ax":["clockwise at 100 rpm"]}}],
+{"i":96031,"m":0,"set":{"n":80,"a.ac":["100 RPM CLOCKWISE"],"a.ax":["clockwise at 100 rpm","100 clockwise","100 rev/min clockwise"]}}],
 [
 {"i":96032,"m":0,"set":{"n":81,"q":"A diverging lens produces an image of a real object that is:","c.Z":"real, larger, and upright","a.t":"virtual, smaller, and upright","a.l":"W"}}],
 [
@@ -2286,7 +2286,7 @@
 [
 {"i":96048,"m":0,"set":{"n":97,"q":"If the force of a non-linear spring is defined as F(x) = 3x^2+2x+5, what is the work done on the spring if it's stretched to 3 meters from equilibrium?"}}],
 [
-{"i":95815,"m":0,"set":{"n":75,"a.t":"THE RADIUS WITHIN WHICH THE BODY'S MASS WOULD HAVE TO BE COMPRESSED TO FORM A BLACK HOLE","a.ac":["RADIUS OF THE EVENT HORIZON"],"a.ax":["EVENT HORIZON","EVENT HORIZON RADIUS","RADIUS AT WHICH ESCAPE VELOCITY EQUALS THE SPEED OF LIGHT"]}}],
+{"i":95815,"m":0,"set":{"n":75,"a.t":"The radius which, if all of the mass of the body were contained within it, the body would become a black hole","a.ac":["RADIUS OF THE EVENT HORIZON"],"a.ax":["THE RADIUS WITHIN WHICH THE BODY'S MASS WOULD HAVE TO BE COMPRESSED TO FORM A BLACK HOLE","EVENT HORIZON","EVENT HORIZON RADIUS","RADIUS AT WHICH ESCAPE VELOCITY EQUALS THE SPEED OF LIGHT"]}}],
 [
 {"i":95521,"m":0,"set":{"n":2,"a.ac":["STRAINS: MUSCLES; SPRAINS: LIGAMENTS"],"a.ax":["STRAIN IS A MUSCLE INJURY; SPRAIN IS A LIGAMENT INJURY","STRAINS INVOLVE MUSCLES AND SPRAINS INVOLVE LIGAMENTS","STRAINS ARE MUSCLES OR TENDONS; SPRAINS ARE LIGAMENTS","STRAINS ARE STRETCHED MUSCLES; SPRAINS ARE STRETCHED LIGAMENTS","strains are muscles, sprains are ligaments","strains affect muscles and sprains affect ligaments"]}}]
 ]

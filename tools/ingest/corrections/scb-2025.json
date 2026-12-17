@@ -385,7 +385,7 @@
 {"i":28289,"m":15},
 {"i":28291,"m":17,"set":{"a.t":"48√3"}},
 {"i":28292,"m":18,"set":{"a.ax":["monopole"]}},
-{"i":28293,"m":19,"set":{"q":"A circular wire of radius 1 is placed in a magnetic field of 2 milliteslas. Over a period of 5 seconds, the magnetic field uniformly decreases to 0. If the wire has a resistance of 5 ohms, what is the current in the wire in terms of pi during this period?","a.t":"8π × 10^-5 Amps","a.ax":["8pi e-5"]}},
+{"i":28293,"m":19,"set":{"q":"A circular wire of radius 1 meter is placed in a magnetic field of 2 milliteslas. Over a period of 5 seconds, the magnetic field uniformly decreases to 0. If the wire has a resistance of 5 ohms, what is the current in the wire in terms of pi during this period?","a.t":"8π × 10^-5","a.ac":["8π × 10^-5 Amps"],"a.ax":["8pi e-5"]}},
 {"i":28294,"m":20},
 {"i":28296,"m":23,"set":{"a.ax":["4:1"]}},
 {"i":28297,"m":24},

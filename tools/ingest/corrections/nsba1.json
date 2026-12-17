@@ -24,7 +24,7 @@
 {"i":21214,"m":7,"set":{"a.ac":["nitrate"]}},
 {"i":21216,"m":9,"set":{"a.t":"TCP"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":21217,"m":10,"set":{"s":"chem","a.t":"1) ZIMMERMAN TRAXLER; 2) SYN; 3) HYDROGEN","im":[{"f":"nsba1/21217-1.webp","w":620,"h":839},{"f":"nsba1/21217-2.webp","w":635,"h":397}]},"order":["s","f","qt","n","q","a","im","pg"]},
-{"i":21218,"m":11,"set":{"q":"A photon scatters off of a charged particle with a Compton wavelength of 2.4 × 10^-12 meters with a scattering angle of 120°. To two significant figures, what is the change in wavelength of the proton, in meters?","a.t":"3.6 × 10^-12 METERS"}},
+{"i":21218,"m":11,"set":{"q":"A photon scatters off of a charged particle with a Compton wavelength of 2.4 × 10^-12 meters with a scattering angle of 120°. To two significant figures, what is the change in wavelength of the photon, in meters?","a.t":"3.6 × 10^-12","a.ac":["3.6 × 10^-12 METERS"]}},
 {"i":21220,"m":12,"set":{"q":"Identify all of the following 4 bases in RNA that would dimerize when hit with UV light; 1) Adenine; 2) Cytosine; 3) Guanine; 4) Uracil.","a.t":"2 AND 4"}},
 {"i":21221,"m":14,"set":{"a.t":"14"}},
 {"i":21224,"m":15,"set":{"a.t":"3 AND 4"}},

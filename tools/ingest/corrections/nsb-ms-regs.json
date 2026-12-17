@@ -5736,7 +5736,7 @@
 {"i":78853,"m":5,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":78854,"m":7,"set":{"q":"Find the discriminant of the following equation, and then state the number of rational, irrational, and imaginary solutions, respectively: 6n^2 + n – 3 = 7 + 2n.","a.ax":["discriminant 241, 2 irrational"]}},
 {"i":78855,"m":8,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":78856,"m":9,"set":{"s":"chem","a.t":"AgNO3(aq) + NaCl(aq) → AgCl(s) + NaNO3(aq) [NOTE: AQ = AQUEOUS; S = SOLID]"}},
+{"i":78856,"m":9,"set":{"s":"chem"}},
 {"i":78857,"m":10,"set":{"q":"When a meteoroid passes through Earth's atmosphere, what is the term for the transient visible streak in the sky it leaves behind?","a.ac":["SHOOTING STAR, FALLING STAR"]}},
 {"i":78858,"m":11},
 {"i":78859,"m":12},

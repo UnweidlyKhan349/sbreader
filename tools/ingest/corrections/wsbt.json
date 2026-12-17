@@ -256,7 +256,7 @@
 {"i":31031,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":19,"q":"Alice notices that during Western Blotting, her sample lanes begin to greatly widen. Identify which of the following 4 choices CAN be attributed to this widening. 1) Excess Sodium Chloride during Gel Electrophoresis 2) Excess SDS detergent during Gel Electrophoresis 3) Excess Primary Antibody present during blotting 4) Excess Radioimmunoprecipitation (RIPA) buffer present","a":true,"a.t":"1, 2 AND 4","pg":11,"im":[{"f":"wsbt/31031.webp","w":962,"h":601}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":31033,"m":39,"set":{"a.t":"Low temperature, high density","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31034,"m":40,"set":{"a.t":"77","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":31035,"m":41,"set":{"q":"What is the antiderivative with respect to x of 1/(x^2 + 2x + 2)?","a.t":"arctan(x + 1) + C","a.ax":["atan(x+1)+C","tan^-1(x+1)+C"]},"del":["a.ac"]},
+{"i":31035,"m":41,"set":{"q":"What is the antiderivative with respect to x of 1/(x^2 + 2x + 2)?","a.ax":["atan(x+1)+C","tan^-1(x+1)+C","tan^-1(x+1)"]}},
 {"i":31036,"m":42,"set":{"a.ac":["Fermi level","band gap"]}},
 {"i":31037,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31038,"m":44,"set":{"a.t":"2 AND 3"}},

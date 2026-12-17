@@ -308,7 +308,7 @@
 {"i":6995,"m":36},
 {"i":6996,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":85845,"m":38},
-{"i":6998,"m":39,"set":{"a.t":"infinity, (ln(x))^2/2 + C","a.ax":["diverges, (ln(x))^2/2 + C","infinity and ln^2(x)/2 + C"]}},
+{"i":6998,"m":39,"set":{"a.t":"−infinity, (ln(x))^2/2 + C","a.ax":["diverges, (ln(x))^2/2 + C","−infinity and ln^2(x)/2 + C","negative infinity, (ln(x))^2/2 + C"]}},
 {"i":6999,"m":40},
 {"i":7000,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":7001,"m":42},

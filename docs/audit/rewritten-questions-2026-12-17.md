@@ -4046,3 +4046,14 @@ Each step is a commit that changed the question's words (same question, fewer th
 | 91192 | 1991–93 | own (restore four of the five choices) | kept: the short-answer form is fine and its accepts cover what players say |
 | 90791, 92802 | 1991–93 | packet | already the packet's text (the first reading had the wrong packet question for 90791) |
 | 38492, 97484, 103774, 105792, 106381, 115518, 14262, 96082, 106240 | various | keep | kept as they are |
+
+## Slips fixed in the answer-line audit (December 17, 2026)
+
+A reviewer and a verifier read the 143 questions whose key went back to the packet's answer line and fixed four slips in the question text, each only the words quoted:
+
+| id | tournament | was | now |
+|---|---|---|---|
+| 21218 | NSBA1 | change in wavelength of the proton | change in wavelength of the photon |
+| 20674 | NNHS Rounds 2020-21 | experiences a 25-newton force. | experiences a 25-newton force along its direction of motion. (the key, 6.4, holds only then) |
+| 28293 | SCB 2025 | A circular wire of radius 1 is placed | A circular wire of radius 1 meter is placed |
+| 93571 | ScibowlDB HW | Mr. Maine is trying to lift the rock in the previous question. | Mr. Maine is trying to lift a rock with a lever. |

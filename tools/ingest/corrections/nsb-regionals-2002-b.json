@@ -517,7 +517,7 @@
 {"i":88696,"m":14,"sub":{"a":["t","l"]}},
 {"i":88697,"m":15,"set":{"a.t":"the value it holds must be dynamically refreshed every few milliseconds"},"sub":{"a":["t","l"]}},
 {"i":88698,"m":16,"sub":{"a":["t","l"]}},
-{"i":88699,"m":17,"set":{"a.t":"1.2 NEWTONS","a.ac":["1.2"]}},
+{"i":88699,"m":17,"set":{"a.ac":["1.2 NEWTONS"]}},
 {"i":88700,"m":18,"set":{"a.ax":["frontal and parietal bones","parietal bones and frontal bone"]},"del":["a.ac"]},
 {"i":88701,"m":19,"sub":{"a":["t","l"]}},
 {"i":88702,"m":20,"set":{"a.t":"free radical vinyl polymerization from the monomer styrene"},"sub":{"a":["t","l"]}},

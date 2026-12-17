@@ -926,7 +926,7 @@
 [
 {"i":89490,"m":0,"set":{"n":12,"a.ax":["Earth's magnetosphere"]}}],
 [
-{"i":89491,"m":0,"set":{"n":13,"a.t":"-4π","a.ax":["-4π rad","-4π radians"]}}],
+{"i":89491,"m":0,"set":{"n":13,"a.t":"-4π rad","a.ac":["-4π"],"a.ax":["-4π radians"]}}],
 [
 {"i":89492,"m":0,"set":{"n":13,"q":"Find the x and y intersepts of the parabola y = 2x^2 and its inverse:","a.t":"(0, 0)"}}],
 [
