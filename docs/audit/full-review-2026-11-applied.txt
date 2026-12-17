@@ -26848,3 +26848,35 @@
 111572|rj|input over output
 117244|rmac|1. ARCTURUS: TOP LEFT, ANTARES: TOP LEFT, BELLATRIX: TOP RIGHT, BARBARD'S STAR: BOTTOM LEFT; 2.ARCTURUS: BOOTES, ANTARES: SCORPIUS, BELLATRIX: ORION, BARBARD'S STAR: OPHIUCHUS; 3. BIRTHLINE# Picture questions among them (December 17, 2026)
 97021|q|["What small GTPase is responsible","What GTPase is responsible"]
+# Fourteen of the longer-answer questions whose ids were still marked checked from before they were left out (December 17, 2026)
+95521|ac|strains are muscles, sprains are ligaments
+95521|ac|strains affect muscles and sprains affect ligaments
+111023|ac|study of inheritance
+111023|ac|science of heredity
+115522|ac|lowest resting body temperature
+115522|ac|body temperature at complete rest
+115522|ac|lowest body temperature during sleep
+117423|ac|temperature is average ke, heat is total ke
+118251|ac|crown of tentacles used for feeding
+118251|ac|ciliated tentacles around the mouth
+118251|ac|ring of ciliated tentacles for feeding
+96208|ac|complete combustion
+96208|ac|makes fuel burn more completely
+96208|ac|add oxygen for complete combustion
+111568|ac|turning coal into liquid fuel
+111568|ac|converting coal to liquid fuels
+111568|ac|coal to liquid fuel
+117776|ac|salinity is constant
+117776|ac|average ocean salinity stays constant
+117776|ac|salinity remains nearly constant
+121907|ac|solid; ferromagnesian silicates
+121907|ac|solid, magnesium iron silicate rock
+121911|ac|shallow seas over continents
+121911|ac|shallow seas covering continental interiors
+122091|ac|carried by ocean currents
+122091|ac|floats with surface currents
+122091|ac|it is carried by surface currents
+94233|ac|refracting uses lenses, reflecting uses mirrors
+94233|ac|refractors lenses, reflectors mirrors
+113544|ac|stored energy due to height
+113544|ac|energy due to position in a gravitational field

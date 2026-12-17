@@ -67791,3 +67791,26 @@
 96971|not|1, 2, 3 ;; e1
 97021|q|["What small GTPase is responsible","What GTPase is responsible"]|Dynamin is a large (about 100 kDa) GTPase, not a small GTPase.
 97021|not|dynein ;; caveolin
+
+# Fourteen of the longer-answer questions whose ids were still marked checked from before they were left out (December 17, 2026)
+95521|alt|strains are muscles, sprains are ligaments ;; strain muscle, sprain ligament ;; strains affect muscles and sprains affect ligaments
+95521|not|strains are ligaments, sprains are muscles ;; strains are tendons, sprains are muscles
+111023|alt|study of inheritance ;; science of heredity ;; the study of heredity
+115522|alt|lowest resting body temperature ;; body temperature at complete rest ;; lowest body temperature during sleep
+115522|not|average body temperature
+117423|alt|temperature is average kinetic energy, heat is total kinetic energy ;; temperature is average ke, heat is total ke ;; temperature average kinetic energy, heat total energy
+117423|not|temperature is total kinetic energy, heat is average kinetic energy
+118251|alt|crown of tentacles used for feeding ;; ciliated tentacles around the mouth ;; ring of ciliated tentacles for feeding
+96208|alt|complete combustion ;; makes fuel burn more completely ;; add oxygen for complete combustion
+111568|alt|turning coal into liquid fuel ;; converting coal to liquid fuels ;; coal to liquid fuel
+111568|not|coal gasification ;; turning coal into gas
+117776|alt|salinity is constant ;; average ocean salinity stays constant ;; salinity remains nearly constant
+119572|alt|ocean basins opening and closing ;; cycle of ocean basins opening and closing ;; opening and closing of oceans
+121907|alt|solid, iron-magnesium silicates ;; solid; ferromagnesian silicates ;; solid, magnesium iron silicate rock
+121907|not|liquid; magnesium-iron silicates ;; solid
+121911|alt|shallow seas over continents ;; shallow seas covering continental interiors ;; epeiric sea
+122091|alt|carried by ocean currents ;; floats with surface currents ;; it is carried by surface currents
+122091|not|drifts with deep currents
+94233|alt|refracting uses lenses, reflecting uses mirrors ;; refractors lenses, reflectors mirrors ;; refractor uses a lens and reflector uses a mirror
+94233|not|refractors use mirrors, reflectors use lenses
+113544|alt|potential energy due to height ;; stored energy due to height ;; energy due to position in a gravitational field

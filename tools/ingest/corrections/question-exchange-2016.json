@@ -2292,7 +2292,7 @@
 [
 {"i":95310,"m":0,"set":{"n":2,"a.t":"UNIVERSE IS TOO YOUNG","a.ac":["The universe is too young for any to have cooled that far","WHITE DWARFS TAKE LONGER THAN THE AGE OF THE UNIVERSE TO COOL"],"a.ax":["UNIVERSE IS NOT OLD ENOUGH","NOT ENOUGH TIME HAS PASSED","WHITE DWARFS HAVE NOT HAD ENOUGH TIME TO COOL","WHITE DWARFS TAKE LONGER THAN THE AGE OF THE UNIVERSE TO COOL"]}}],
 [
-{"i":95521,"m":0,"set":{"n":2,"a.t":"STRAINS: MUSCLES; SPRAINS: LIGAMENTS","a.ac":["Strains are stretching/tearing of muscles; sprains are stretching/tearing of ligaments"],"a.ax":["STRAIN IS A MUSCLE INJURY; SPRAIN IS A LIGAMENT INJURY","STRAINS INVOLVE MUSCLES AND SPRAINS INVOLVE LIGAMENTS","STRAINS ARE MUSCLES OR TENDONS; SPRAINS ARE LIGAMENTS","STRAINS ARE STRETCHED MUSCLES; SPRAINS ARE STRETCHED LIGAMENTS"]}}],
+{"i":95521,"m":0,"set":{"n":2,"a.t":"STRAINS: MUSCLES; SPRAINS: LIGAMENTS","a.ac":["Strains are stretching/tearing of muscles; sprains are stretching/tearing of ligaments"],"a.ax":["STRAIN IS A MUSCLE INJURY; SPRAIN IS A LIGAMENT INJURY","STRAINS INVOLVE MUSCLES AND SPRAINS INVOLVE LIGAMENTS","STRAINS ARE MUSCLES OR TENDONS; SPRAINS ARE LIGAMENTS","STRAINS ARE STRETCHED MUSCLES; SPRAINS ARE STRETCHED LIGAMENTS","strains are muscles, sprains are ligaments","strains affect muscles and sprains affect ligaments"]}}],
 [
-{"i":96208,"m":0,"set":{"n":99,"a.t":"MORE COMPLETE COMBUSTION","a.ac":["they allow for more complete combustion"],"a.ax":["BURN MORE COMPLETELY","MORE COMPLETE COMBUSTION OF FUEL","ADD OXYGEN SO FUEL BURNS COMPLETELY","REDUCE CARBON MONOXIDE EMISSIONS"]}}]
+{"i":96208,"m":0,"set":{"n":99,"a.t":"MORE COMPLETE COMBUSTION","a.ac":["they allow for more complete combustion"],"a.ax":["BURN MORE COMPLETELY","MORE COMPLETE COMBUSTION OF FUEL","ADD OXYGEN SO FUEL BURNS COMPLETELY","REDUCE CARBON MONOXIDE EMISSIONS","complete combustion","makes fuel burn more completely","add oxygen for complete combustion"]}}]
 ]

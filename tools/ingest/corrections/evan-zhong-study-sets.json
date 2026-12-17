@@ -148,7 +148,7 @@
 {"i":117420,"m":0,"set":{"s":"chem"},"sub":{"a":["t","l"]}},
 {"i":117421,"m":1,"set":{"s":"phys"},"sub":{"a":["t","l"]}},
 {"i":117422,"m":2,"set":{"a.ax":["1 and 2","1, 2","1,2"]}},
-{"i":117423,"m":3,"set":{"a.t":"TEMPERATURE IS AVERAGE KINETIC ENERGY; HEAT IS TOTAL KINETIC ENERGY","a.ac":["temperature= average kinetic energy: heat= total kinetic energy"],"a.ax":["TEMPERATURE = AVERAGE KINETIC ENERGY; HEAT = TOTAL KINETIC ENERGY","TEMPERATURE IS AVERAGE KINETIC ENERGY; HEAT IS TOTAL THERMAL ENERGY","TEMPERATURE IS AVERAGE KINETIC ENERGY; HEAT IS ENERGY TRANSFERRED BECAUSE OF A TEMPERATURE DIFFERENCE"]}},
+{"i":117423,"m":3,"set":{"a.t":"TEMPERATURE IS AVERAGE KINETIC ENERGY; HEAT IS TOTAL KINETIC ENERGY","a.ac":["temperature= average kinetic energy: heat= total kinetic energy"],"a.ax":["TEMPERATURE = AVERAGE KINETIC ENERGY; HEAT = TOTAL KINETIC ENERGY","TEMPERATURE IS AVERAGE KINETIC ENERGY; HEAT IS TOTAL THERMAL ENERGY","TEMPERATURE IS AVERAGE KINETIC ENERGY; HEAT IS ENERGY TRANSFERRED BECAUSE OF A TEMPERATURE DIFFERENCE","temperature is average ke, heat is total ke"]}},
 {"i":117424,"m":5,"sub":{"a":["t","l"]}},
 {"i":117425,"m":6,"set":{"s":"phys","q":"What is the name for the amount of heat required to raise a substance's temperature by 1 degree?"},"sub":{"a":["t","l"]}},
 {"i":117426,"m":7,"set":{"a.t":"SWEAT EVAPORATES MORE SLOWLY","a.ac":["Evaporation of your sweat is slowed down so evaporative cooling is delayed"],"a.ax":["LESS EVAPORATIVE COOLING","SWEAT CANNOT EVAPORATE AS EASILY","SLOWER EVAPORATION OF SWEAT","EVAPORATIVE COOLING IS REDUCED","sweat doesnt evaporate as well","less evaporation of sweat"]}},
