@@ -581,10 +581,7 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 /* Dropdown lists too (Play's mode list): clicking anywhere on one opens it. */
 select { cursor: pointer; }
 select:disabled { cursor: default; }
-/* Only the answer opens a card, as on QB Reader: the space between it and
-   the star isn't a button and shows the arrow. (Until December 17, 2026 the
-   whole header row opened it.) */
-.history-card .card-header-clickable { flex: 0 1 auto; min-width: 0; }
+.history-card .card-header-clickable { flex: 1; }
 .star-question { display: inline-flex; align-items: center; line-height: 1.5; }
 .star-question svg { display: block; }
 /* Small links get a bigger area to tap, at least 24 px each way, without

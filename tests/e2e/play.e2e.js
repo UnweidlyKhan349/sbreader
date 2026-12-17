@@ -59,13 +59,6 @@ test('history cards: k opens the latest, two quick clicks leave it closed, t sta
   const header = card.locator('.card-header-clickable');
   await header.click({ delay: 5 }); await header.click({ delay: 5 }); await page.waitForTimeout(600);
   assert.strictEqual(await open(), false, 'two quick clicks open then close it');
-  // Only the answer opens it, as on QB Reader: the empty space between the
-  // answer and the star shows the arrow and does nothing.
-  const hb = await card.locator('.card-header').boundingBox(); const tb = await header.boundingBox();
-  assert.ok(tb.width < hb.width / 2, 'the answer is only as wide as its text');
-  await page.mouse.click(hb.x + hb.width * 0.75, hb.y + hb.height / 2); await page.waitForTimeout(600);
-  assert.strictEqual(await open(), false, 'a click beside the answer leaves the card closed');
-  assert.strictEqual(await page.evaluate(([x, y]) => getComputedStyle(document.elementFromPoint(x, y)).cursor, [hb.x + hb.width * 0.75, hb.y + hb.height / 2]), 'auto');
   await page.keyboard.press('t');
   assert.strictEqual(await page.evaluate(() => JSON.parse(localStorage.getItem('sb_bookmarks_v1') || '[]').length), 1);
   await ctx.close();
