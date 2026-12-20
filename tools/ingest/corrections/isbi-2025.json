@@ -89,7 +89,7 @@
 {"i":10991,"m":7,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10992,"m":8},
 {"i":10993,"m":9,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":10994,"m":10,"set":{"s":"math"}},
+{"i":10994,"m":10,"set":{"s":"math","q":"Compute the Shannon entropy, in bits, of a coin with a 0.75 probability of flipping heads, taking log_2 3 to be 1.6"}},
 {"i":10995,"m":11,"set":{"q":"The potential energy of an object in joules as a function of position can be expressed as U(x) = 5x^2 - 10x + 3. In newtons, what is the force on the object at the point x = 2 meters?","a.ax":["-10 N","-10","negative 10 newtons"]}},
 {"i":10997,"m":13,"set":{"s":"phys","a.t":"It is possible to construct any quantum circuit with the CNOT gate and single qubit gates"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10998,"m":14,"set":{"a.ax":["denoising diffusion"]}}],
@@ -366,7 +366,7 @@
 {"i":68586,"m":21}],
 [
 {"i":68657,"m":1,"set":{"q":"The metropolis-hastings algorithm, meant to approximate sampling from complex probability distributions, works in the following way, starting from an initial state: First, propose a next state based on the current state. Then, accept or reject that state based on the value of the probability distribution at that state. Which of the following three choices are true of the metropolis-hastings algorithm? I. It is a markov process II. It is monte carlo III. It can be used to simulate langevin dynamics"}},
-{"i":68675,"m":4,"set":{"a.ax":["sqrt decomposition"]}}],
+{"i":68675,"m":4,"set":{"q":"What technique, involving the blocking of n-length arrays into √n sized chunks, allows for queries to run faster by a factor of √n?","a.ax":["sqrt decomposition"]}}],
 [
 {"i":10996,"m":12,"set":{"a.t":"2√10","a.ax":["sqrt(40)"]}}],
 [

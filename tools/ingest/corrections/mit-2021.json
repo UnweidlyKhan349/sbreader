@@ -32,7 +32,7 @@
 {"i":14433,"m":29,"set":{"q":"By name or number, identify all of the following three metals that would reduce aqueous Cu^(2+): 1) Iron 2) Silver 3) Zinc"}},
 {"i":14434,"m":30,"set":{"a.ax":["helium-4"]}},
 {"i":14435,"m":31},
-{"i":14436,"m":32,"set":{"q":"What is the sine of the arccosine of 1/5?","a.t":"2√6/5","a.ax":["sqrt(24)/5"],"pg":10}},
+{"i":14436,"m":32,"set":{"q":"What is sin(arccos(1/5))?","a.t":"2√6/5","a.ax":["sqrt(24)/5"],"pg":10}},
 {"i":14437,"m":33,"set":{"a.ac":["27 / 50"]}},
 {"i":14438,"m":34},
 {"i":14439,"m":35},

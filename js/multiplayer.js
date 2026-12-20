@@ -704,7 +704,10 @@
   // below, it's slid sideways to stay inside the window, its arrow still on
   // the row. (Until December 9, 2026 it was held on screen between the navbar
   // and the button bar while any of the row showed, which QB Reader doesn't
-  // do.)
+  // do.) QB Reader's navbar scrolls away with the page, so the top of its
+  // window is free; ours stays at the top, so the bottom of our navbar counts
+  // as the top of the window here. Otherwise the popover slid up under the
+  // navbar once the row was scrolled near it (until December 20, 2026).
   function positionPlayerPopover(item) {
     item = item || (openStatsFor && document.querySelector(`#mpPlayerList [data-key="${CSS.escape(openStatsFor)}"]`));
     if (!item || !playerPopover || playerPopover.hidden) return;
@@ -714,6 +717,8 @@
     const arrow = playerPopover.querySelector('.popover-arrow');
     const vw = document.documentElement.clientWidth;
     const vh = window.innerHeight;
+    const nav = document.getElementById('navbar');
+    const top0 = nav && getComputedStyle(nav).position === 'sticky' ? Math.max(0, nav.getBoundingClientRect().bottom) : 0;
     const GAP = 8; const ARROW = 8; const EDGE = 8; // Bootstrap's offset, half the arrow, the corner it keeps clear of
     const clamp = (v, lo, hi) => Math.min(Math.max(v, lo), Math.max(lo, hi));
     // Each side's box, centred on the row, before any sliding.
@@ -727,8 +732,8 @@
     // direction, then at its first and second edge across (top and bottom
     // for the left or right side, left and right for above or below).
     const checks = (k, b) => {
-      const ahead = { start: b.x >= 0, top: b.y >= 0, end: b.x + w <= vw, bottom: b.y + h <= vh }[k];
-      return k === 'start' || k === 'end' ? [ahead, b.y >= 0, b.y + h <= vh] : [ahead, b.x >= 0, b.x + w <= vw];
+      const ahead = { start: b.x >= 0, top: b.y >= top0, end: b.x + w <= vw, bottom: b.y + h <= vh }[k];
+      return k === 'start' || k === 'end' ? [ahead, b.y >= top0, b.y + h <= vh] : [ahead, b.x >= 0, b.x + w <= vw];
     };
     const order = ['start', 'top', 'end', 'bottom'];
     let place = 'start';
@@ -741,7 +746,7 @@
     if (place === 'start' || place === 'end') {
       // slid up or down to stay in the window, but never so far that the
       // arrow would leave the row
-      y = clamp(y, 0, vh - h);
+      y = clamp(y, top0, vh - h);
       y = clamp(y, r.top + ARROW - (h - EDGE - ARROW), r.bottom - ARROW - EDGE - ARROW);
       const mid = clamp(r.top + r.height / 2 - y, EDGE + ARROW, h - EDGE - ARROW);
       arrow.style.left = ''; arrow.style.top = (mid - ARROW) + 'px';

@@ -4057,3 +4057,10 @@ A reviewer and a verifier read the 143 questions whose key went back to the pack
 | 20674 | NNHS Rounds 2020-21 | experiences a 25-newton force. | experiences a 25-newton force along its direction of motion. (the key, 6.4, holds only then) |
 | 28293 | SCB 2025 | A circular wire of radius 1 is placed | A circular wire of radius 1 meter is placed |
 | 93571 | ScibowlDB HW | Mr. Maine is trying to lift the rock in the previous question. | Mr. Maine is trying to lift a rock with a lever. |
+
+## Reworded on the owner's reading (December 20, 2026)
+
+- **127008** moose-2026-ms · Double Elimination 3 · new words: integers
+  - packet: By name or number, rank the following numbers by increasing value: 1) The sum of all prime numbers less than 100; 2) The sum of all rational numbers less than 100; 3) The sum of all positive integers less than 100
+  - bank: … 2) The sum of all integers less than 100 …
+  - why: the sum of all rational numbers below 100 has no value at all; the owner read the item as the integers, whose sum is unbounded below, which is what the key 2, 1, 3 needs.

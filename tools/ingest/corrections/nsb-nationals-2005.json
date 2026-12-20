@@ -602,7 +602,7 @@
 [
 {"i":89326,"m":0,"set":{"n":4}}],
 [
-{"i":89327,"m":0,"set":{"n":5}}],
+{"i":89327,"m":0,"set":{"n":5,"q":"What is √256?"}}],
 [
 {"i":89328,"m":0,"set":{"n":5,"a.t":"11"}}],
 [
@@ -652,7 +652,7 @@
 [
 {"i":89351,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
 [
-{"i":89352,"m":0,"set":{"n":17,"a.ax":["Coulomb's law of electrostatics"]}}],
+{"i":89352,"m":0,"set":{"n":17,"q":"If F equals electric force, and q and q’ are the charges on two particles, the expression F is proportional to qq'/distance^2 is what law?","a.ax":["Coulomb's law of electrostatics"]}}],
 [
 {"i":89353,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
@@ -704,7 +704,7 @@
 [
 {"i":89377,"m":0,"set":{"n":5,"q":"How many degrees are there in π radians:"}}],
 [
-{"i":89378,"m":0,"set":{"n":5}}],
+{"i":89378,"m":0,"set":{"n":5,"q":"What is ∛729?"}}],
 [
 {"i":89379,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [

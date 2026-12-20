@@ -181,7 +181,7 @@
 {"i":1290,"s":"phys","f":"SA","qt":"tossup","n":21,"q":"What is the term for a repetitive up-and-down or back-and-forth linear motion?","a":{"t":"RECIPROCATING MOTION"},"pg":10},
 {"i":1291,"s":"phys","f":"SA","qt":"bonus","n":21,"q":"What rule can be used to find the angular momentum vector of a system?","a":{"t":"RIGHT-HAND RULE","ax":["right-hand grip rule"]},"pg":10},
 {"i":1292,"s":"math","f":"MC","qt":"tossup","n":22,"q":"Which of the following trigonometric identities is not correct?","a":{"t":"cos(2x) = cos^2(x) + sin^2(x)","l":"Z"},"c":{"W":"sin(x - y) = sin(x)cos(y) - cos(x)sin(y)","X":"cos(-x) = cos(x)","Y":"tan^2(x) + 1 = sec^2(x)","Z":"cos(2x) = cos^2(x) + sin^2(x)"},"pg":10},
-{"i":1293,"s":"math","f":"SA","qt":"bonus","n":22,"q":"What is the limit as x approaches infinity of the sum of the first x integers divided by x squared?","a":{"t":"0.5"},"pg":10},
+{"i":1293,"s":"math","f":"SA","qt":"bonus","n":22,"q":"What is the limit as x approaches infinity of the sum of the first x integers divided by x^2?","a":{"t":"0.5"},"pg":10},
 {"i":1294,"s":"ess","f":"MC","qt":"tossup","n":23,"q":"Which of the following stars is often nicknamed as the Garnet Star?","a":{"t":"Mu Cephei","l":"Z"},"c":{"W":"T Tauri","X":"Alpha Centauri","Y":"Alpha Cygni","Z":"Mu Cephei"},"pg":10},
 {"i":1295,"s":"ess","f":"SA","qt":"bonus","n":23,"q":"The star Alpha Cygni is also given what name?","a":{"t":"DENEB"},"pg":11}]},
 {"rl":"Copy of Copy of DE—5","r":9,"u":"https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%945.pdf","q":[

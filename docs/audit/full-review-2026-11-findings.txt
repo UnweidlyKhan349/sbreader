@@ -68011,3 +68011,6 @@
 127293|alt|Maxwells demon
 127339|alt|0.25 ;; 1 to 4
 127362|alt|selectron
+# MOOSE 2026 MS: the two questions put back on the owner's word (December 20, 2026)
+127008|alt|2 1 3 ;; 2,1,3 ;; 2 < 1 < 3
+127008|not|1, 2, 3 ;; 1, 3, 2

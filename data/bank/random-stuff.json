@@ -74,7 +74,7 @@
 {"i":24562,"s":"ess","f":"SA","qt":"bonus","n":21,"q":"Highest overall primary productivity occurs in which oceans?","a":{"t":"Midlatitude"},"pg":10},
 {"i":24563,"s":"chem","f":"SA","qt":"tossup","n":22,"q":"What is the pH for a solution of a .100 M solution of KOH?","a":{"t":"13"},"pg":10},
 {"i":24564,"s":"chem","f":"MC","qt":"bonus","n":22,"q":"Which of the following is an Arrhenius, Bronsted-Lowry, and Lewis Base?","a":{"t":"NaOH","l":"Z"},"c":{"W":"CN^-","X":"NH3","Y":"CO","Z":"NaOH"},"pg":10},
-{"i":24565,"s":"math","f":"SA","qt":"tossup","n":23,"q":"If the sine of theta is equal to 3/5, what is the cosine of theta + π/2?","a":{"t":"-3/5"},"pg":10},
+{"i":24565,"s":"math","f":"SA","qt":"tossup","n":23,"q":"If sin θ = 3/5, what is cos(θ + π/2)?","a":{"t":"-3/5"},"pg":10},
 {"i":24566,"s":"math","f":"MC","qt":"bonus","n":23,"q":"What is the value of sin[sin^-1(−4/5) − tan^-1(3/4)]?","a":{"t":"−1","l":"Z"},"c":{"W":"1/2","X":"1","Y":"−1/2","Z":"−1"},"pg":11},
 {"i":24567,"s":"ess","f":"MC","qt":"tossup","n":24,"q":"Researchers at Lawrence Berkeley National Laboratory investigated mechanisms around glacier retreating in the West Antarctic Ice Sheet. What conditions create a retreating glacier?","a":{"t":"Accumulation is less than wastage","l":"Y"},"c":{"W":"Accumulation is greater than wastage","X":"Accumulation is equal to wastage","Y":"Accumulation is less than wastage","Z":"There is no accumulation or wastage"},"pg":11},
 {"i":24568,"s":"ess","f":"SA","qt":"bonus","n":24,"q":"In their study, researchers discovered that the meltwater of a glacier may contribute to increased melting of the ice. This is an example of what kind of process?","a":{"t":"Positive Feedback Loop","ax":["positive feedback"]},"pg":11},

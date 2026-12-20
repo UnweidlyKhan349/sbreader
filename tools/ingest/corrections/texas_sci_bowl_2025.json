@@ -660,7 +660,7 @@
 {"i":35505,"m":21},
 {"i":35506,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35507,"m":23,"set":{"a.t":"The dielectric is sucked into the capacitor","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":35508,"m":24,"set":{"a.t":"2√10/3","a.ax":["sqrt(40)/3"]}},
+{"i":35508,"m":24,"set":{"q":"What is tan(arccos(3/7))?","a.t":"2√10/3","a.ax":["sqrt(40)/3"]}},
 {"i":35509,"m":25},
 {"i":35510,"m":26,"set":{"q":"By name or number, order the following 3 carboxylic acid derivatives by increasing electrophilicity: 1) Anhydride 2) Acid chloride 3) Ester","a.t":"3,1,2"}},
 {"i":35511,"m":27,"set":{"q":"Fe^(2+) ions are oxidized by potassium permanganate in acid under standard conditions, producing Mn^(2+) ions and Fe^(3+) ions. Which change will cause the greatest increase in cell potential for this reaction?","c.W":"Doubling the concentration of Fe^(2+)","c.X":"Tripling the concentration of MnO4^-","c.Y":"Halving the concentration of Mn^(2+)","c.Z":"Increasing the pH by one unit","a.t":"Doubling the concentration of Fe^(2+)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

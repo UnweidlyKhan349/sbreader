@@ -181,7 +181,7 @@
 {"i":1290,"m":40},
 {"i":1291,"m":41,"set":{"a.ax":["right-hand grip rule"]}},
 {"i":1292,"m":42,"set":{"c.Y":"tan^2(x) + 1 = sec^2(x)","c.Z":"cos(2x) = cos^2(x) + sin^2(x)","a.t":"cos(2x) = cos^2(x) + sin^2(x)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":1293,"m":43},
+{"i":1293,"m":43,"set":{"q":"What is the limit as x approaches infinity of the sum of the first x integers divided by x^2?"}},
 {"i":1294,"m":44,"set":{"f":"MC","q":"Which of the following stars is often nicknamed as the Garnet Star?","c":true,"c.W":"T Tauri","c.X":"Alpha Centauri","c.Y":"Alpha Cygni","c.Z":"Mu Cephei","a.t":"Mu Cephei","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":1295,"m":45,"set":{"n":23}}],
 [

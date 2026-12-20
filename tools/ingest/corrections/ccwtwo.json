@@ -40,7 +40,7 @@
 {"i":2858,"m":39,"set":{"s":"chem","a.t":"CLAUS PROCESS"}},
 {"i":2859,"m":40,"set":{"q":"The graph of 1/[A] vs time for a reaction is linear. What is the half life for this reaction?","a.t":"1/(k[A]_0)","a.ax":["1/(k[A]o)"]}},
 {"i":2860,"m":41,"set":{"q":"Find the pH of a solution with a [OH^-] of √10.","a.t":"14.5"}},
-{"i":2861,"m":42},
+{"i":2861,"m":42,"set":{"q":"To the nearest integer, calculate √36,000"}},
 {"i":2862,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":2863,"m":45,"set":{"a.ax":["chelicerates","chelicerate"]}}],
 [

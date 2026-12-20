@@ -602,7 +602,7 @@
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3704","q":[
 {"i":89326,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"What moon of Neptune orbits in a retrograde direction?","a":{"t":"TRITON","rj":["TITAN","a moon of Saturn"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3705","q":[
-{"i":89327,"s":"math","f":"SA","qt":"tossup","n":5,"q":"What is the square root of 256?","a":{"t":"16"}}]},
+{"i":89327,"s":"math","f":"SA","qt":"tossup","n":5,"q":"What is √256?","a":{"t":"16"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3705","q":[
 {"i":89328,"s":"math","f":"SA","qt":"bonus","n":5,"q":"A farmer wishes to make a straight barbed wire fence 80 feet long. He wants to have a fence post every 8 feet. How many fence posts does he need?","a":{"t":"11"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3706","q":[
@@ -652,7 +652,7 @@
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3717","q":[
 {"i":89351,"s":"phys","f":"MC","qt":"tossup","n":17,"q":"The atom’s nucleus is held together by which of the following:","c":{"W":"strong interactions of the quark and gluon constituents of the atom’s nucleus","X":"strong interactions of the quark and lepton constituents of the atom’s nucleus","Y":"weak interactions of the quark and lepton constituents of the atom’s nucleus","Z":"strong interactions of the lepton and gluon constituents of the atom’s nucleus"},"a":{"t":"strong interactions of the quark and gluon constituents of the atom’s nucleus","l":"W"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3717","q":[
-{"i":89352,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"If F equals electric force, and q and q’ are the charges on two particles, the expression F is proportional to q times q prime divided by distance squared is what law?","a":{"t":"COULOMB’S LAW","ax":["Coulomb's law of electrostatics"]}}]},
+{"i":89352,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"If F equals electric force, and q and q’ are the charges on two particles, the expression F is proportional to qq'/distance^2 is what law?","a":{"t":"COULOMB’S LAW","ax":["Coulomb's law of electrostatics"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3718","q":[
 {"i":89353,"s":"chem","f":"MC","qt":"tossup","n":18,"q":"Which of the following metals react violently with water to produce hydrogen gas:","c":{"W":"sodium","X":"zinc","Y":"platinum","Z":"silver"},"a":{"t":"sodium","l":"W"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3718","q":[
@@ -704,7 +704,7 @@
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3730","q":[
 {"i":89377,"s":"math","f":"SA","qt":"tossup","n":5,"q":"How many degrees are there in π radians:","a":{"t":"180°"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3730","q":[
-{"i":89378,"s":"math","f":"SA","qt":"bonus","n":5,"q":"What is the cube root of 729?","a":{"t":"9"}}]},
+{"i":89378,"s":"math","f":"SA","qt":"bonus","n":5,"q":"What is ∛729?","a":{"t":"9"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3731","q":[
 {"i":89379,"s":"ess","f":"MC","qt":"tossup","n":6,"q":"What is the name for a roughly circular coral reef enclosing a shallow lagoon:","c":{"W":"barrier reef","X":"fringing reef","Y":"shallow reef","Z":"atoll"},"a":{"t":"atoll","l":"Z"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3731","q":[

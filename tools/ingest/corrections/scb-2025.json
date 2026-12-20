@@ -35,7 +35,7 @@
 {"i":27916,"m":34,"del":["a.ac"]},
 {"i":27917,"m":35},
 {"i":27918,"m":36,"set":{"q":"How many ways are there to reorganize the letters of BONANZA spelled, B-O - N - A - N - Z – A?"}},
-{"i":27919,"m":37,"set":{"q":"How many solutions exist from the range 0 to 2π for the equation. Sine of (x) squared is equal to cosine of (x) squared?"}},
+{"i":27919,"m":37,"set":{"q":"How many solutions exist from the range 0 to 2π for the equation. sin^2(x) = cos^2(x)?"}},
 {"i":27921,"m":39,"set":{"q":"A sphere is placed at the end of a long ramp with an angle of 30 degrees. The sphere is launched at a velocity of 100 m/s at an angle of 60 degrees. Calculate the time between collisions with the sphere and the ramp.","a.t":"20/√3"}}],
 [
 {"i":27922,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -222,7 +222,7 @@
 {"i":28114,"m":36,"set":{"q":"A spaceship traveling at 0.8 c can resist projectiles of energies less than 24 × 10^16 J. An alien shoots a projectile with a mass of 1 kg. How fast does the alien have to shoot the projectile in terms of c?"}}],
 [
 {"i":28115,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":28116,"m":1,"set":{"a.t":"171/140"}},
+{"i":28116,"m":1,"set":{"q":"Given that sin α = 5/13 and sin β = 8/17 what is tan(α + β).","a.t":"171/140"}},
 {"i":28118,"m":3},
 {"i":28119,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":28121,"m":6},
@@ -427,7 +427,7 @@
 {"i":28337,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":28338,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":28339,"m":26},
-{"i":28340,"m":27},
+{"i":28340,"m":27,"set":{"q":"If log_2 x + log_4 x + log_16 x = 14 then what is x?"}},
 {"i":28341,"m":28},
 {"i":28342,"m":29,"set":{"a.t":"3.0 × 10^-18 J"}},
 {"i":28343,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

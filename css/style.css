@@ -101,10 +101,12 @@
 /* A switch that's off has QB Reader's grey knob; one that's on keeps the
    white knob on blue. Menus have QB Reader's border. */
 [data-bs-theme=dark] .form-switch .form-check-input:not(:checked), [data-bs-theme=dark] .form-switch .form-check-input:not(:checked):not(:focus) { --bs-form-switch-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%236c757d'/%3e%3c/svg%3e"); }
-[data-bs-theme=dark] .dropdown-menu { --bs-dropdown-border-color: rgba(0, 0, 0, .175); --bs-dropdown-link-hover-bg: var(--bs-tertiary-bg); }
-/* The navbar's Database menu gets a visible edge in dark mode, where the
-   black one above disappears against the page (December 13, 2026). */
-[data-bs-theme=dark] #navbar-navigation .dropdown-menu { --bs-dropdown-border-color: rgba(255, 255, 255, .15); }
+/* Every menu has a faint grey edge in Night, where a black one disappears
+   against the page: the navbar's Database menu since December 13, 2026, and
+   the theme menu, your name's menu and a player's Votekick menu since
+   December 20, 2026 (they had the black edge until then). The tournament
+   picker keeps its own grey border. */
+[data-bs-theme=dark] .dropdown-menu { --bs-dropdown-border-color: rgba(255, 255, 255, .15); --bs-dropdown-link-hover-bg: var(--bs-tertiary-bg); }
 
 /* Links aren't underlined, and hovering doesn't underline them either, as on
    QB Reader: only the colour changes. (Underline on hover removed on
@@ -488,6 +490,10 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 .mp-player-row .dropdown-toggle:active, .mp-player-row .dropdown-toggle.show { border-color: currentColor; }
 .mp-player-row .dropdown-menu { top: 100%; left: 0; margin-top: .125rem; }
 .mp-player-row .dropdown-menu.mp-menu-end { left: auto; right: 0; }
+/* Votekick and Ban carry QB Reader's mt-2, a gap meant to space the two
+   apart; above the first item it left twice the space at the top of the
+   menu as at the bottom, so the first item has none (December 20, 2026). */
+.mp-player-row .dropdown-menu li:first-child > .dropdown-item { margin-top: 0 !important; }
 .mp-player-row.user-score { background-color: var(--user-score-background); color: var(--bs-body-color); }
 .mp-player-row.offline { color: var(--bs-secondary-color); }
 :root { --user-score-background: #FFF9C4; }

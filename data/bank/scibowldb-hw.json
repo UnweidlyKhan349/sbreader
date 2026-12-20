@@ -316,7 +316,7 @@
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6488","q":[
 {"i":93211,"s":"math","f":"MC","qt":"bonus","n":3,"q":"The graph of r = 3sec(θ) is a:","c":{"W":"parabola","X":"circle","Y":"hyperbola","Z":"line"},"a":{"t":"line","l":"Z"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6493","q":[
-{"i":96308,"s":"math","f":"MC","qt":"bonus","n":4,"q":"What is the area of the region bounded by y equals x squared and y equals x?","c":{"W":"1","X":"1/6","Y":"1/2","Z":"6"},"a":{"t":"1/6","l":"X"}}]},
+{"i":96308,"s":"math","f":"MC","qt":"bonus","n":4,"q":"What is the area of the region bounded by y = x^2 and y = x?","c":{"W":"1","X":"1/6","Y":"1/2","Z":"6"},"a":{"t":"1/6","l":"X"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6494","q":[
 {"i":93212,"s":"math","f":"SA","qt":"tossup","n":5,"q":"The sum of all positive 3-digit ternary (base 3) numbers is equal to what ternary number?","a":{"t":"102200"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6494","q":[
@@ -390,7 +390,7 @@
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6606","q":[
 {"i":93241,"s":"math","f":"SA","qt":"bonus","n":41,"q":"What is the largest positive integer that divides both 65 and 91?","a":{"t":"13"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6607","q":[
-{"i":93242,"s":"math","f":"SA","qt":"tossup","n":42,"q":"Evaluate the square root of the quantity 6 times 7 times 8 times 9 plus 1.","a":{"t":"55"}}]},
+{"i":93242,"s":"math","f":"SA","qt":"tossup","n":42,"q":"Evaluate √(6 × 7 × 8 × 9 + 1).","a":{"t":"55"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6607","q":[
 {"i":93243,"s":"math","f":"SA","qt":"bonus","n":43,"q":"Given that x < 5, simplify √(x^2 - 10x + 25) as much as possible.","a":{"t":"-x + 5"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6608","q":[
@@ -418,7 +418,7 @@
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6613","q":[
 {"i":93255,"s":"math","f":"SA","qt":"bonus","n":55,"q":"Which invariant was used to show that there exist two polyhedra with the same volume, such that it was not possible to dissect one into finitely many pieces and rearrange the pieces into the other?","a":{"t":"Dehn invariant"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6640","q":[
-{"i":93256,"s":"math","f":"SA","qt":"bonus","n":56,"q":"Simplify the following, giving your answer in simplest radical form: the ninth root of x to the sixth power","a":{"t":"∛(x^2)","ac":["CUBE ROOT OF x^2"],"ax":["x^(2/3)"]}}]},
+{"i":93256,"s":"math","f":"SA","qt":"bonus","n":56,"q":"Simplify the following, giving your answer in simplest radical form: (x^6)^(1/9)","a":{"t":"∛(x^2)","ac":["CUBE ROOT OF x^2"],"ax":["x^(2/3)"]}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6641","q":[
 {"i":96316,"s":"math","f":"SA","qt":"bonus","n":57,"q":"Solve the following equation for all real values of x: x^2 - 2x - 8 = 0","a":{"t":"4 AND -2","ax":["x=4 or x=-2"]}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6643","q":[
@@ -438,7 +438,7 @@
 {"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6671","q":[
 {"i":93262,"s":"math","f":"SA","qt":"tossup","n":65,"q":"Find the sum of 1+2+4+...+64","a":{"t":"127"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6671","q":[
-{"i":93263,"s":"math","f":"MC","qt":"bonus","n":66,"q":"Evaluate the limit of sine of x over x as x approaches 0.","c":{"W":"Infinity","X":"Does Not Exist","Y":"Zero","Z":"One"},"a":{"t":"One","l":"Z"}}]},
+{"i":93263,"s":"math","f":"MC","qt":"bonus","n":66,"q":"Evaluate the limit of (sin x)/x as x approaches 0.","c":{"W":"Infinity","X":"Does Not Exist","Y":"Zero","Z":"One"},"a":{"t":"One","l":"Z"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6672","q":[
 {"i":93264,"s":"math","f":"SA","qt":"tossup","n":67,"q":"In the quaternion number system, the product ikjik is equal to what simplified value?","a":{"t":"-j"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6672","q":[
@@ -474,11 +474,11 @@
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6718","q":[
 {"i":93280,"s":"math","f":"MC","qt":"bonus","n":83,"q":"The area of a circle is the same as the area of a square with side 4. What is the circumference of the circle?","c":{"W":"8 / √π","X":"4√π","Y":"4 * π","Z":"8√π"},"a":{"t":"8√π","l":"Z"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6719","q":[
-{"i":93281,"s":"math","f":"MC","qt":"tossup","n":84,"q":"How many distinct roots does the equation x cubed minus 4 x squared plus 4x have?","c":{"W":"0","X":"1","Y":"2","Z":"3"},"a":{"t":"2","l":"Y"}}]},
+{"i":93281,"s":"math","f":"MC","qt":"tossup","n":84,"q":"How many distinct roots does the equation x^3 - 4x^2 + 4x have?","c":{"W":"0","X":"1","Y":"2","Z":"3"},"a":{"t":"2","l":"Y"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6719","q":[
 {"i":96319,"s":"math","f":"SA","qt":"bonus","n":85,"q":"Find the slope of the tangent line to the graph y = x^4-3x at x = 1.","a":{"t":"1"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6728","q":[
-{"i":93282,"s":"math","f":"MC","qt":"tossup","n":86,"q":"In which of the following intervals does the sine of 75 degrees lie in?","c":{"W":"0.5 to 0.625","X":"0.625 to 0.75","Y":"0.75 to 0.875","Z":"0.875 to 1"},"a":{"t":"0.875 to 1","l":"Z"}}]},
+{"i":93282,"s":"math","f":"MC","qt":"tossup","n":86,"q":"In which of the following intervals does sin 75° lie in?","c":{"W":"0.5 to 0.625","X":"0.625 to 0.75","Y":"0.75 to 0.875","Z":"0.875 to 1"},"a":{"t":"0.875 to 1","l":"Z"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6728","q":[
 {"i":93283,"s":"math","f":"SA","qt":"bonus","n":87,"q":"Which of the six basic trigonometric functions is the reciprocal of the sine?","a":{"t":"Cosecant"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6730","q":[
@@ -494,7 +494,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6732","q":[
 {"i":93289,"s":"phys","f":"MC","qt":"bonus","n":6,"q":"If you mix equal amounts of cyan and yellow paint, what color of paint is produced?","c":{"W":"white","X":"red","Y":"blue","Z":"green"},"a":{"t":"green","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6733","q":[
-{"i":93290,"s":"phys","f":"MC","qt":"tossup","n":7,"q":"The force of air resistance is related to the speed at which something is traveling through the air, but there is a different relationship depending on whether or not the speed is relatively low or high. Which of the following best gives the proportionalities for low and high speeds?","c":{"W":"low speeds to v, high speeds to the square root of v","X":"low speeds to square root of v, high speeds to v squared","Y":"low speeds to v, high speeds to v squared","Z":"low speeds to v squared, high speeds to v"},"a":{"t":"low speeds to v, high speeds to v squared","l":"Y"}}]},
+{"i":93290,"s":"phys","f":"MC","qt":"tossup","n":7,"q":"The force of air resistance is related to the speed at which something is traveling through the air, but there is a different relationship depending on whether or not the speed is relatively low or high. Which of the following best gives the proportionalities for low and high speeds?","c":{"W":"low speeds to v, high speeds to √v","X":"low speeds to √v, high speeds to v^2","Y":"low speeds to v, high speeds to v^2","Z":"low speeds to v^2, high speeds to v"},"a":{"t":"low speeds to v, high speeds to v^2","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6733","q":[
 {"i":93291,"s":"phys","f":"SA","qt":"bonus","n":8,"q":"When an object is falling, eventually it reaches its terminal velocity. When this happens, it experiences no acceleration, because what two forces balance?","a":{"t":"WEIGHT AND DRAG","ax":["GRAVITY AND AIR RESISTANCE","WEIGHT AND AIR RESISTANCE","GRAVITY AND DRAG","gravity and drag force","gravitational force and air resistance","weight and drag force"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6734","q":[
@@ -546,11 +546,11 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6747","q":[
 {"i":93315,"s":"phys","f":"MC","qt":"tossup","n":33,"q":"When light is reflected, it can be polarized to different amounts depending on the incoming angle and the refractive indexes. The angle for maximum polarization is known as","c":{"W":"shielding angle","X":"index angle","Y":"Fresnel’s angle","Z":"Brewster’s angle"},"a":{"t":"Brewster’s angle","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6747","q":[
-{"i":93316,"s":"phys","f":"SA","qt":"bonus","n":34,"q":"What is Brewster’s angle for light in a vacuum that is incident upon a material with an index of refraction of the square root of 3?","a":{"t":"60°","ac":["60"],"ax":["60 DEGREES","pi/3"]}}]},
+{"i":93316,"s":"phys","f":"SA","qt":"bonus","n":34,"q":"What is Brewster’s angle for light in a vacuum that is incident upon a material with an index of refraction of √3?","a":{"t":"60°","ac":["60"],"ax":["60 DEGREES","pi/3"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6748","q":[
 {"i":93317,"s":"phys","f":"MC","qt":"tossup","n":35,"q":"The direction of polarization of an electromagnetic ray is given based upon the direction of the","c":{"W":"electric field vector","X":"magnetic field vector","Y":"velocity vector","Z":"Poynting vector"},"a":{"t":"electric field vector","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6748","q":[
-{"i":93318,"s":"phys","f":"MC","qt":"bonus","n":36,"q":"When unpolarized light enters an ideal polarizer, the intensity of the light","c":{"W":"remains the same","X":"is reduced by a factor of the square root of 2","Y":"is reduced by a factor of the square root of 3","Z":"is reduced by a factor of 2"},"a":{"t":"is reduced by a factor of 2","l":"Z"}}]},
+{"i":93318,"s":"phys","f":"MC","qt":"bonus","n":36,"q":"When unpolarized light enters an ideal polarizer, the intensity of the light","c":{"W":"remains the same","X":"is reduced by a factor of √2","Y":"is reduced by a factor of √3","Z":"is reduced by a factor of 2"},"a":{"t":"is reduced by a factor of 2","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6749","q":[
 {"i":93319,"s":"phys","f":"SA","qt":"tossup","n":37,"q":"What is the quantum for vibrational energy?","a":{"t":"PHONON"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6749","q":[
@@ -2066,7 +2066,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7143","q":[
 {"i":94048,"s":"phys","f":"SA","qt":"tossup","n":799,"q":"In 1986, Heinrich Rohrer and Gerd Binnig shared the Nobel Prize in Physics for designing this microscope, which used electron tunneling to produce images with a resolution of two angstroms. What is it?","a":{"t":"SCANNING TUNNELING MICROSCOPE","ax":["STM","scanning tunnelling microscope"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7143","q":[
-{"i":94049,"s":"phys","f":"MC","qt":"bonus","n":800,"q":"Which of the following CANNOT be a set of allowed quantum numbers for an electron, given in the order n, l, m sub l, m sub s?","c":{"W":"1, 0, 0, 1/2","X":"5, 4, -4, -1/2","Y":"3, 2, 0, -1/2","Z":"4, 2, -3, 1/2"},"a":{"t":"4, 2, -3, 1/2","l":"Z"}}]},
+{"i":94049,"s":"phys","f":"MC","qt":"bonus","n":800,"q":"Which of the following CANNOT be a set of allowed quantum numbers for an electron, given in the order n, l, m_l, m_s?","c":{"W":"1, 0, 0, 1/2","X":"5, 4, -4, -1/2","Y":"3, 2, 0, -1/2","Z":"4, 2, -3, 1/2"},"a":{"t":"4, 2, -3, 1/2","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7144","q":[
 {"i":94050,"s":"phys","f":"SA","qt":"tossup","n":801,"q":"What term refers to a system whose state is path-dependent? A common example is the magnetization of a ferromagnetic domain.","a":{"t":"HYSTERESIS"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7144","q":[
@@ -2310,7 +2310,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7209","q":[
 {"i":94169,"s":"phys","f":"SA","qt":"bonus","n":923,"q":"A group of passengers have been traveling on a spaceship for 15 years, as measured by an observer at their origin. When they emerge, they have aged 10 years. Assuming that their speed was roughly constant throughout the trip, what was it? Your answer should be in terms of c, the speed of light.","a":{"t":"(√5/3)c","ax":["0.745c","√5/3 C","√5 * C / 3"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7210","q":[
-{"i":94170,"s":"phys","f":"SA","qt":"tossup","n":924,"q":"The reciprocal of the square root of the quantity mu naught times epsilon naught, where mu naught and epsilon naught are the permeability and permittivity of free space, respectively, is equal to what?","a":{"t":"THE SPEED OF LIGHT","ac":["C","3 × 10^8 M/S"],"ax":["speed of light in vacuum"]}}]},
+{"i":94170,"s":"phys","f":"SA","qt":"tossup","n":924,"q":"The reciprocal of √(μ_0 ε_0), where μ_0 and ε_0 are the permeability and permittivity of free space, respectively, is equal to what?","a":{"t":"THE SPEED OF LIGHT","ac":["C","3 × 10^8 M/S"],"ax":["speed of light in vacuum"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7210","q":[
 {"i":94171,"s":"phys","f":"MC","qt":"bonus","n":925,"q":"An observer is on a train moving west at nearly the speed of light with respect to the ground. Another observer, standing on the ground outside the train, sees two lightning bolts strike both ends of the train simultaneously. From the perspective of the man on the train, which of the following appears to be true?","c":{"W":"no lightning bolt struck the east end of the train","X":"the lightning bolt on the west end of the train struck first","Y":"the lightning bolt on the east end of the train struck first","Z":"the two lightning bolts struck simultaneously"},"a":{"t":"the lightning bolt on the west end of the train struck first","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7211","q":[
@@ -3682,9 +3682,9 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7581","q":[
 {"i":94818,"s":"phys","f":"SA","qt":"bonus","n":1618,"q":"Who is given credit for developing the first air pump?","a":{"t":"OTTO GUERICKE","ac":["OTTO VON GUERICKE"],"ax":["GUERICKE","von guericke"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7582","q":[
-{"i":94819,"s":"phys","f":"MC","qt":"tossup","n":1619,"q":"How is the energy E of a mechanical wave related to its amplitude A?","c":{"W":"E is proportional to A","X":"E is proportional to A squared","Y":"E is proportional to 1/A","Z":"E is proportional to 1/A squared"},"a":{"t":"E is proportional to A squared","l":"X"}}]},
+{"i":94819,"s":"phys","f":"MC","qt":"tossup","n":1619,"q":"How is the energy E of a mechanical wave related to its amplitude A?","c":{"W":"E is proportional to A","X":"E is proportional to A^2","Y":"E is proportional to 1/A","Z":"E is proportional to 1/A^2"},"a":{"t":"E is proportional to A^2","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7582","q":[
-{"i":94820,"s":"phys","f":"MC","qt":"bonus","n":1620,"q":"How is the energy E of a mechanical wave related to its frequency f?","c":{"W":"E is proportional to f","X":"E is proportional to f squared","Y":"E is proportional to 1/f","Z":"E is proportional to 1/f squared"},"a":{"t":"E is proportional to f squared","l":"X"}}]},
+{"i":94820,"s":"phys","f":"MC","qt":"bonus","n":1620,"q":"How is the energy E of a mechanical wave related to its frequency f?","c":{"W":"E is proportional to f","X":"E is proportional to f^2","Y":"E is proportional to 1/f","Z":"E is proportional to 1/f^2"},"a":{"t":"E is proportional to f^2","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7583","q":[
 {"i":94821,"s":"phys","f":"SA","qt":"tossup","n":1621,"q":"Which uncommon state of matter was recently discovered and involves cooling gases to such low temperatures that Quantum Mechanical effects take place on a macroscopic level?","a":{"t":"BOSE-EINSTEIN CONDENSATE","ax":["bose-einstein condensation"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7583","q":[

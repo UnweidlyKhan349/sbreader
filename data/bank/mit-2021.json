@@ -32,7 +32,7 @@
 {"i":14433,"s":"chem","f":"SA","qt":"bonus","n":15,"q":"By name or number, identify all of the following three metals that would reduce aqueous Cu^(2+): 1) Iron 2) Silver 3) Zinc","a":{"t":"1 and 3"},"pg":10},
 {"i":14434,"s":"phys","f":"SA","qt":"tossup","n":16,"q":"An alpha particle is the nucleus of what element?","a":{"t":"Helium","ax":["helium-4"]},"pg":10},
 {"i":14435,"s":"phys","f":"SA","qt":"bonus","n":16,"q":"Three identical resistors in parallel are connected in series to a fourth identical resistor. If the resistance of each resistor is 15 ohms, in ohms, what is the equivalent resistance of this entire arrangement?","a":{"t":"20 ohms"},"pg":10},
-{"i":14436,"s":"math","f":"SA","qt":"tossup","n":17,"q":"What is the sine of the arccosine of 1/5?","a":{"t":"2√6/5","ax":["sqrt(24)/5"]},"pg":10},
+{"i":14436,"s":"math","f":"SA","qt":"tossup","n":17,"q":"What is sin(arccos(1/5))?","a":{"t":"2√6/5","ax":["sqrt(24)/5"]},"pg":10},
 {"i":14437,"s":"math","f":"SA","qt":"bonus","n":17,"q":"Suppose that events A, B, and C all have probability 0.3. If events B and C are disjoint and event A is independent from both the other events, then what is the probability that exactly one of the events occurs?","a":{"t":"0.54","ac":["27 / 50"]},"pg":11},
 {"i":14438,"s":"bio","f":"SA","qt":"tossup","n":18,"q":"In sea urchins, depolarization caused by the fusion of a sperm nucleus with an egg cytoplasm acts as a fast block to what condition in which multiple sperm fuse with a single egg?","a":{"t":"Polyspermy"},"pg":11},
 {"i":14439,"s":"bio","f":"SA","qt":"bonus","n":18,"q":"By name or number, identify all of the following three terms that accurately describe humans: 1) Deuterostomes 2) Diploblasts 3) Holoblasts","a":{"t":"1 and 3"},"pg":11},

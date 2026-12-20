@@ -35,6 +35,8 @@ The owner's rule (December 16, 2026): **consult the README and the documentation
 
 ## Conventions
 
+- **Use your own judgment, and be transparent about it** (the owner's rule, December 20, 2026). Where the docs don't settle something (a question that looks wrong, a subject, an ambiguous request), decide for yourself, but always tell the owner what you saw, what you thought and what you did, in your summary, for every judgment call, however small. A question that is wrong with an easy, obvious fix is fixed, not just reported; anything less clear-cut is reported for the owner to decide.
+
 - Write comments, README and CHANGELOG entries in plain words about what the user sees and why, as the existing ones do. Date notes about removed behavior ("removed on November 22, 2026").
 - Every user-visible change gets a CHANGELOG line (newest last); data changes go in `docs/data-history.md`.
 - **Update the README in the same commit as every change** (the owner's rule, December 16, 2026). A change isn't done until the README says what the site now does: search it (`grep -n`) for the feature, file, setting, count or behavior you touched and fix every place that mentions it, not just the main section. When you remove or rename something, grep for its old name and update or date every mention ("removed on …"). New files go in the Architecture list. If nothing in the README needs to change, say so in your summary to the owner.

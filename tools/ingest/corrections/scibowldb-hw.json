@@ -316,7 +316,7 @@
 [
 {"i":93211,"m":0,"set":{"n":3,"q":"The graph of r = 3sec(θ) is a:"},"sub":{"a":["t","l"]}}],
 [
-{"i":96308,"m":0,"set":{"n":4,"q":"What is the area of the region bounded by y equals x squared and y equals x?"},"sub":{"a":["t","l"]}}],
+{"i":96308,"m":0,"set":{"n":4,"q":"What is the area of the region bounded by y = x^2 and y = x?"},"sub":{"a":["t","l"]}}],
 [
 {"i":93212,"m":0,"set":{"n":5,"a.t":"102200"}}],
 [
@@ -390,7 +390,7 @@
 [
 {"i":93241,"m":0,"set":{"n":41}}],
 [
-{"i":93242,"m":0,"set":{"n":42}}],
+{"i":93242,"m":0,"set":{"n":42,"q":"Evaluate √(6 × 7 × 8 × 9 + 1)."}}],
 [
 {"i":93243,"m":0,"set":{"n":43,"q":"Given that x < 5, simplify √(x^2 - 10x + 25) as much as possible.","a.t":"-x + 5"}}],
 [
@@ -418,7 +418,7 @@
 [
 {"i":93255,"m":0,"set":{"n":55}}],
 [
-{"i":93256,"m":0,"set":{"n":56,"a.t":"∛(x^2)","a.ac":["CUBE ROOT OF x^2"],"a.ax":["x^(2/3)"]}}],
+{"i":93256,"m":0,"set":{"n":56,"q":"Simplify the following, giving your answer in simplest radical form: (x^6)^(1/9)","a.t":"∛(x^2)","a.ac":["CUBE ROOT OF x^2"],"a.ax":["x^(2/3)"]}}],
 [
 {"i":96316,"m":0,"set":{"n":57,"q":"Solve the following equation for all real values of x: x^2 - 2x - 8 = 0","a.t":"4 AND -2","a.ax":["x=4 or x=-2"]}}],
 [
@@ -438,7 +438,7 @@
 [
 {"i":93262,"m":0,"set":{"n":65}}],
 [
-{"i":93263,"m":0,"set":{"n":66,"q":"Evaluate the limit of sine of x over x as x approaches 0."},"sub":{"a":["t","l"]}}],
+{"i":93263,"m":0,"set":{"n":66,"q":"Evaluate the limit of (sin x)/x as x approaches 0."},"sub":{"a":["t","l"]}}],
 [
 {"i":93264,"m":0,"set":{"n":67}}],
 [
@@ -474,11 +474,11 @@
 [
 {"i":93280,"m":0,"set":{"n":83,"c.W":"8 / √π","c.X":"4√π","c.Y":"4 * π","c.Z":"8√π","a.t":"8√π"},"sub":{"a":["t","l"]}}],
 [
-{"i":93281,"m":0,"set":{"n":84},"sub":{"a":["t","l"]}}],
+{"i":93281,"m":0,"set":{"n":84,"q":"How many distinct roots does the equation x^3 - 4x^2 + 4x have?"},"sub":{"a":["t","l"]}}],
 [
 {"i":96319,"m":0,"set":{"n":85,"q":"Find the slope of the tangent line to the graph y = x^4-3x at x = 1."}}],
 [
-{"i":93282,"m":0,"set":{"n":86},"sub":{"a":["t","l"]}}],
+{"i":93282,"m":0,"set":{"n":86,"q":"In which of the following intervals does sin 75° lie in?"},"sub":{"a":["t","l"]}}],
 [
 {"i":93283,"m":0,"set":{"n":87}}],
 [
@@ -494,7 +494,7 @@
 [
 {"i":93289,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
-{"i":93290,"m":0,"set":{"n":7},"sub":{"a":["t","l"]}}],
+{"i":93290,"m":0,"set":{"n":7,"c.W":"low speeds to v, high speeds to √v","c.X":"low speeds to √v, high speeds to v^2","c.Y":"low speeds to v, high speeds to v^2","c.Z":"low speeds to v^2, high speeds to v","a.t":"low speeds to v, high speeds to v^2"},"sub":{"a":["t","l"]}}],
 [
 {"i":93291,"m":0,"set":{"n":8,"a.t":"WEIGHT AND DRAG","a.ax":["GRAVITY AND AIR RESISTANCE","WEIGHT AND AIR RESISTANCE","GRAVITY AND DRAG","gravity and drag force","gravitational force and air resistance","weight and drag force"]}}],
 [
@@ -546,11 +546,11 @@
 [
 {"i":93315,"m":0,"set":{"n":33},"sub":{"a":["t","l"]}}],
 [
-{"i":93316,"m":0,"set":{"n":34,"q":"What is Brewster’s angle for light in a vacuum that is incident upon a material with an index of refraction of the square root of 3?","a.ac":["60"],"a.ax":["60 DEGREES","pi/3"]}}],
+{"i":93316,"m":0,"set":{"n":34,"q":"What is Brewster’s angle for light in a vacuum that is incident upon a material with an index of refraction of √3?","a.ac":["60"],"a.ax":["60 DEGREES","pi/3"]}}],
 [
 {"i":93317,"m":0,"set":{"n":35},"sub":{"a":["t","l"]}}],
 [
-{"i":93318,"m":0,"set":{"n":36,"c.X":"is reduced by a factor of the square root of 2","c.Y":"is reduced by a factor of the square root of 3"},"sub":{"a":["t","l"]}}],
+{"i":93318,"m":0,"set":{"n":36,"c.X":"is reduced by a factor of √2","c.Y":"is reduced by a factor of √3"},"sub":{"a":["t","l"]}}],
 [
 {"i":93319,"m":0,"set":{"n":37}}],
 [
@@ -2066,7 +2066,7 @@
 [
 {"i":94048,"m":0,"set":{"n":799,"q":"In 1986, Heinrich Rohrer and Gerd Binnig shared the Nobel Prize in Physics for designing this microscope, which used electron tunneling to produce images with a resolution of two angstroms. What is it?","a.ax":["STM","scanning tunnelling microscope"]}}],
 [
-{"i":94049,"m":0,"set":{"n":800},"sub":{"a":["t","l"]}}],
+{"i":94049,"m":0,"set":{"n":800,"q":"Which of the following CANNOT be a set of allowed quantum numbers for an electron, given in the order n, l, m_l, m_s?"},"sub":{"a":["t","l"]}}],
 [
 {"i":94050,"m":0,"set":{"n":801}}],
 [
@@ -2310,7 +2310,7 @@
 [
 {"i":94169,"m":0,"set":{"n":923,"a.t":"(√5/3)c","a.ax":["0.745c","√5/3 C","√5 * C / 3"]}}],
 [
-{"i":94170,"m":0,"set":{"n":924,"q":"The reciprocal of the square root of the quantity mu naught times epsilon naught, where mu naught and epsilon naught are the permeability and permittivity of free space, respectively, is equal to what?","a.ac":["C","3 × 10^8 M/S"],"a.ax":["speed of light in vacuum"]}}],
+{"i":94170,"m":0,"set":{"n":924,"q":"The reciprocal of √(μ_0 ε_0), where μ_0 and ε_0 are the permeability and permittivity of free space, respectively, is equal to what?","a.ac":["C","3 × 10^8 M/S"],"a.ax":["speed of light in vacuum"]}}],
 [
 {"i":94171,"m":0,"set":{"n":925},"sub":{"a":["t","l"]}}],
 [
@@ -3682,9 +3682,9 @@
 [
 {"i":94818,"m":0,"set":{"n":1618,"q":"Who is given credit for developing the first air pump?","a.ac":["OTTO VON GUERICKE"],"a.ax":["GUERICKE","von guericke"]}}],
 [
-{"i":94819,"m":0,"set":{"n":1619},"sub":{"a":["t","l"]}}],
+{"i":94819,"m":0,"set":{"n":1619,"c.X":"E is proportional to A^2","c.Z":"E is proportional to 1/A^2","a.t":"E is proportional to A^2"},"sub":{"a":["t","l"]}}],
 [
-{"i":94820,"m":0,"set":{"n":1620,"a.t":"E is proportional to f squared"},"sub":{"a":["t","l"]}}],
+{"i":94820,"m":0,"set":{"n":1620,"c.X":"E is proportional to f^2","c.Z":"E is proportional to 1/f^2","a.t":"E is proportional to f^2"},"sub":{"a":["t","l"]}}],
 [
 {"i":94821,"m":0,"set":{"n":1621,"a.ax":["bose-einstein condensation"]}}],
 [

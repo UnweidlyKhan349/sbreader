@@ -14,7 +14,7 @@
 {"i":10191,"m":9},
 {"i":10192,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":7,"q":"Sometimes, a model trained through machine learning models the noise in the training data as part of the model, degrading performance on new data. What is this phenomenon called?","a":true,"a.t":"Overfitting","a.ac":["overfit"],"pg":8},"order":["s","f","qt","n","q","a","pg"]},
 {"i":10193,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":7,"q":"Which paradigm in machine learning studies how computer programs can discover meaningful clusters in unlabeled data sets?","c":true,"c.W":"Q-learning","c.X":"Neural learning","c.Y":"Reinforcement learning","c.Z":"Unsupervised learning","a":true,"a.t":"Unsupervised learning","a.l":"Z","pg":8},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":10194,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":10194,"m":10,"set":{"q":"A number n is chosen such that √n cannot be simplified. Which of the following values could possibly be n?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10195,"m":11},
 {"i":10196,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10197,"m":13,"set":{"a.ax":["c4h10"]}},
@@ -115,7 +115,7 @@
 {"i":10287,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":7,"q":"Nuclear decay can be modeled as a reaction with which of the following orders?","c":true,"c.W":"Zeroth","c.X":"First","c.Y":"Second","c.Z":"Third","a":true,"a.t":"First","a.l":"X","pg":8},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":10288,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":7,"q":"What is the name of the common paradigm in machine learning which describes problems as agents interacting with an environment, trying to maximize their reward?","c":true,"c.W":"Supervised learning","c.X":"Unsupervised learning","c.Y":"Reinforcement learning","c.Z":"Inverse reinforcement learning","a":true,"a.t":"Reinforcement learning","a.l":"Y","pg":8},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":10289,"m":10},
-{"i":10290,"m":11}],
+{"i":10290,"m":11,"set":{"q":"Compute 11 × 12 + 13 × 14 - 11 × 14 - 12 × 13."}}],
 [
 {"i":70620,"m":92,"set":{"q":"The equilibrium constant for the reaction A + B → C is K. For the reaction 3 C → 3 A + 3 B, what is the equilibrium constant in terms of K?","a.t":"1/K^3"}}],
 [
@@ -502,7 +502,7 @@
 {"i":10659,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":1,"q":"Many scientists are afraid that climate change could lead to the runaway greenhouse effect, which is currently believed to be the reason that what planet no longer has water?","c":true,"c.W":"Mercury","c.X":"Venus","c.Y":"Mars","c.Z":"Neptune","a":true,"a.t":"Venus","a.l":"X","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":10660,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":1,"q":"A rapid intelligence explosion in the future could create what form of AI, which far surpasses humans in intelligence and most or all tasks?","a":true,"a.t":"Superintelligence","a.ac":["Superintelligent","ASI","superintelligent ai","artificial superintelligence"],"pg":2},"order":["s","f","qt","n","q","a","pg"]},
 {"i":10661,"m":0,"set":{"q":"Which of the following values of x is not part of the domain of the function f(x) equals the fraction with numerator x^2 − 4 and denominator x^2 + 4 x + 4?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":10662,"m":1,"set":{"q":"For a given function f(x), the quantity f(x) − f(x − 1) approaches infinity as x goes to infinity. Which of the following functions could be f(x)?","c.X":"x^2","c.Y":"log x","c.Z":"e^(−x)","a.t":"x^2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":10662,"m":1,"set":{"q":"For a given function f(x), f(x) − f(x − 1) approaches infinity as x goes to infinity. Which of the following functions could be f(x)?","c.X":"x^2","c.Y":"log x","c.Z":"e^(−x)","a.t":"x^2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10663,"m":2,"set":{"a.ax":["trigonal bipyramid"]}},
 {"i":10664,"m":3,"set":{"q":"In the reaction between lead nitrate and potassium sulfate, what two ions are considered spectator ions?","c.W":"Pb^(2+) and NO3^-","c.X":"Pb^(2+) and SO4^(2-)","c.Y":"K^+ and NO3^-","c.Z":"K^+ and SO4^(2-)","a.t":"K^+ and NO3^-"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10665,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

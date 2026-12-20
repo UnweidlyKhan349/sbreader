@@ -497,6 +497,18 @@ test('the player popover moves with scrolling as QB Reader\'s (Popper) does: lef
   assert.strictEqual(g0.side, 'start');
   assert.ok(g0.pRight <= g0.rLeft, 'to the left of the row');
   assert.ok(g0.arrowMidY >= g0.rTop && g0.arrowMidY <= g0.rBottom, 'the arrow points at the row');
+  // Our navbar stays at the top (QB Reader's scrolls away), so scrolling a few pixels at a
+  // time, the popover never slides up under it: it goes below the row first.
+  const navBottom = await a.evaluate(() => document.getElementById('navbar').getBoundingClientRect().bottom);
+  for (let y = 0, side = 'start'; side === 'start' && y < g0.rTop; y += 10) {
+    await a.evaluate(() => window.scrollBy(0, 10));
+    await a.waitForTimeout(30);
+    const g = await geo();
+    side = g.side;
+    if (g.side === 'start') assert.ok(g.pTop >= navBottom - 0.5, `not under the navbar (${g.pTop} < ${navBottom})`);
+  }
+  await a.evaluate(() => window.scrollTo(0, 0));
+  await a.waitForTimeout(150);
   // Scroll until the row is near the top: there's no room to its left any more (the popover
   // would go off the top), so it goes below the row, arrow on the row.
   await a.evaluate((dy) => window.scrollBy(0, dy), g0.rTop - 20);

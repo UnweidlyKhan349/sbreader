@@ -161,7 +161,7 @@
 {"i":16397,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16398,"m":25,"set":{"q":"Identify all of the following three sets that have a convergent sum: 1) The reciprocals of every positive integer that ends in the digit 9 2) The reciprocals of every positive integer that does not contain the digit 9 3) The reciprocals of every positive integer that begins in the digit 9"}},
 {"i":16399,"m":26,"set":{"s":"ess","q":"Astronomers from MIT and NASA successfully measured the spin of a supermassive blackhole. The spin of a blackhole is responsible for what distorting effect on the surrounding space-time?"}},
-{"i":16400,"m":27,"set":{"s":"phys","q":"Researchers at MIT are studying cataclysmic variables, which are binaries that orbit each other in under an hour. The rate of the decay of the radius of a binary system depends solely on the cataclysmic variables’ respective masses, the radius of the system, the speed of light in a vacuum c, the universal gravitational constant G, and a unitless constant. If the rate of decay of the binary system’s radius is proportional to G cubed, what power of the speed of light in a vacuum is the rate of radial decay proportional to?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":16400,"m":27,"set":{"s":"phys","q":"Researchers at MIT are studying cataclysmic variables, which are binaries that orbit each other in under an hour. The rate of the decay of the radius of a binary system depends solely on the cataclysmic variables’ respective masses, the radius of the system, the speed of light in a vacuum c, the universal gravitational constant G, and a unitless constant. If the rate of decay of the binary system’s radius is proportional to G^3, what power of the speed of light in a vacuum is the rate of radial decay proportional to?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16401,"m":28,"set":{"q":"Consider an ecosystem with rabbit and fox populations that follow Lotka-Volterra predator-prey dynamics. Identify all of the following three changes to the ecosystem that will NOT affect the long term equilibrium population of foxes, assuming no other changes to population sizes or growth parameters: 1) Removing half the rabbits and half the foxes from an ecosystem 2) Increasing the reproduction rate of the rabbits 3) Decreasing the life expectancy of the foxes"}},
 {"i":16403,"m":30,"set":{"q":"Ellie places two identical circular loops of counterclockwise current directly above each other such that their axes of symmetry coincide. Assuming that their separation l is much greater than their radii, which of the following choices best describes the direction and strength, respectively, of the force they exert on each other?","c.W":"Attractive, proportional to l^-3","c.X":"Attractive, proportional to l^-4","c.Y":"Repulsive, proportional to l^-3","c.Z":"Repulsive, proportional to l^-4","a.t":"Attractive, proportional to l^-4"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16404,"m":31,"set":{"a.t":"√(3k/m)"}},
@@ -294,7 +294,7 @@
 {"i":16548,"m":37,"set":{"q":"Identify all of the following three statements concerning action potentials in mammalian cells that are true: 1) The refractory period occurs when the cell is depolarized following the action potential 2) Voltage gated sodium channels remain open for longer than voltage gated potassium channels 3) The action potential’s amplitude varies based how fast the cell depolarizes."}},
 {"i":16549,"m":38},
 {"i":16550,"m":39},
-{"i":16551,"m":40,"set":{"q":"Find the limit as x approaches zero of the quantity sin(7 x) / sin(4 x).","a.t":"7/4"}},
+{"i":16551,"m":40,"set":{"q":"Find the limit as x approaches 0 of sin(7x)/sin(4x).","a.t":"7/4"}},
 {"i":16552,"m":41,"set":{"q":"Brian and Luke randomly, independently, and uniformly select two points A and B on unit circle O. Expressed as a fraction in simplest form, what is the probability that the area of triangle ABO is greater than √3/4?","a.t":"1/3"}},
 {"i":16553,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16554,"m":43,"set":{"q":"A solution of 10 milliliters of 1 molar acetic acid is titrated by a 1 molar solution of calcium hydroxide. Which of the following statements is not true?","c.Y":"The pH of the solution is moderately acidic after 2 milliliters of calcium hydroxide have been added","a.t":"The equivalence point has been reached after 10 milliliters of calcium hydroxide have been added"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -606,7 +606,7 @@
 {"i":16873,"m":41},
 {"i":16874,"m":42},
 {"i":16875,"m":43},
-{"i":16877,"m":45,"set":{"a.t":"√2"}}],
+{"i":16877,"m":45,"set":{"q":"Vigyan writes the sequence 1, 2, 2, 3, 3, 3, and so on, in which every positive integer k appears k times. Find the limit as n approaches infinity of the nth term of this sequence divided by √n.","a.t":"√2"}}],
 [
 {"i":51635,"m":43,"set":{"q":"A particle moves in the x − y plane with potential energy U = x^2 − y^2. At which of the following points is the particle at mechanical equilibrium?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [

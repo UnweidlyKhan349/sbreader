@@ -214,22 +214,25 @@ test('the Multiplayer lobby shows the Disconnected dialog when the connection dr
   await ctx.close();
 });
 
-test('the navbar\'s Database and theme buttons look the same while their menu is open (the owner\'s choice, December 20, 2026)', async () => {
+test('the navbar\'s Database and theme buttons show in full black (full white in Night) while their menu is open, as on QB Reader', async () => {
   const ctx = await newContext(browser);
   const page = await ctx.newPage();
   await page.setViewportSize({ width: 1280, height: 900 });
-  await page.goto(server.url + 'about', { waitUntil: 'networkidle' });
-  for (const sel of ['nav a.dropdown-toggle', '#bd-theme']) {
-    const t = page.locator(sel).first();
-    await page.mouse.move(1, 500); await page.waitForTimeout(200);
-    const rest = await t.evaluate((e) => getComputedStyle(e).color);
-    await t.click(); await page.mouse.move(1, 500); await page.waitForTimeout(300);
-    const open = await t.evaluate((e) => ({ color: getComputedStyle(e).color, show: e.classList.contains('show'), menu: e.parentElement.querySelector('.dropdown-menu').classList.contains('show') }));
-    assert.ok(open.menu, sel + ' menu opened');
-    assert.ok(!open.show, sel + ' not marked open');
-    assert.notStrictEqual(open.color, 'rgb(0, 0, 0)', sel + ' not full black');
-    assert.ok(open.color === rest || /0\.8\)$/.test(open.color), `${sel}: ${rest} -> ${open.color}`);
-    await page.keyboard.press('Escape');
+  for (const [theme, full] of [['light', 'rgb(0, 0, 0)'], ['dark', 'rgb(255, 255, 255)']]) {
+    await page.goto(server.url + 'about', { waitUntil: 'networkidle' });
+    await page.evaluate((t) => window.SBSite.setTheme(t), theme);
+    for (const sel of ['nav a.dropdown-toggle', '#bd-theme']) {
+      const t = page.locator(sel).first();
+      await page.mouse.move(1, 500); await page.waitForTimeout(200);
+      const rest = await t.evaluate((e) => getComputedStyle(e).color);
+      await t.click(); await page.mouse.move(1, 500); await page.waitForTimeout(300);
+      const open = await t.evaluate((e) => ({ color: getComputedStyle(e).color, show: e.classList.contains('show'), menu: e.parentElement.querySelector('.dropdown-menu').classList.contains('show') }));
+      assert.ok(open.menu, sel + ' menu opened');
+      assert.ok(open.show, sel + ' marked open');
+      assert.strictEqual(open.color, full, `${theme} ${sel}: ${rest} -> ${open.color}`);
+      assert.notStrictEqual(rest, full, sel + ' is not full colour at rest');
+      await page.keyboard.press('Escape');
+    }
   }
   await ctx.close();
 });

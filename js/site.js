@@ -105,12 +105,13 @@
     const setOpen = (open) => {
       closeAllDropdowns(menu);
       menu.classList.toggle('show', open);
-      // The open menu's toggle is marked too, as Bootstrap's script does
-      // (a player's Votekick arrow is outlined while its menu is open). Not
-      // the navbar's (Database, the theme button): from December 17 to 20,
-      // 2026 they turned full black, or full white in Night, while open, as
-      // on QB Reader, and the owner asked for that to be undone.
-      if (!toggle.closest('nav')) toggle.classList.toggle('show', open);
+      // The open menu's toggle is marked too, as Bootstrap's script does, so
+      // a navbar toggle (Database, the theme button) shows in full black, or
+      // full white in Night, while its menu is open, as on QB Reader (since
+      // December 17, 2026; for part of December 20 it didn't, after the
+      // owner's "they should stay fully dark" was misread as undoing it),
+      // and a player's Votekick arrow is outlined while its menu is open.
+      toggle.classList.toggle('show', open);
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     };
     toggle.addEventListener('click', (e) => {

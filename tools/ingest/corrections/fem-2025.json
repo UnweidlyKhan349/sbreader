@@ -589,7 +589,7 @@
 {"i":53549,"m":27,"set":{"q":"How many vibrational modes are present in the linear molecule carbon suboxide, with formula C3O2?"}},
 {"i":9054,"m":28},
 {"i":9055,"m":29,"set":{"a.t":"1023","a.ax":["2^10 - 1"]}},
-{"i":53550,"m":30,"set":{"a.t":"−34"}},
+{"i":53550,"m":30,"set":{"q":"The integral of f(x) from x = 1 to x = 7 is 4, and the integral of f(x) from x = −5 to x = 7 is 3. What is the integral from 1 to −5 of (2f(x) + 6)?","a.t":"−34"}},
 {"i":9057,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":20,"q":"Which of the following best explains why scientists have difficulty pinpointing the sources of cosmic rays?","c":true,"c.W":"Their sources emit them only during brief, unpredictable bursts","c.X":"They possess electric charge and are deflected by magnetic fields","c.Y":"Their paths are blurred by interactions with interstellar gas","c.Z":"They are blocked by Earth’s atmosphere","a":true,"a.t":"They possess electric charge and are deflected by magnetic fields","a.l":"X","pg":15},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":87002,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":20,"q":"Which of the following would likely be found in high abundance above the K-T boundary?","c":true,"c.W":"Zircons","c.X":"Tektites","c.Y":"Chalk","c.Z":"Iron nodules","a":true,"a.t":"Tektites","a.l":"X","pg":15},"order":["s","f","qt","n","q","a","c","pg"]}],
 [

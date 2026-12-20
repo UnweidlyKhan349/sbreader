@@ -78,7 +78,7 @@
 {"i":42226,"m":26,"set":{"q":"Which of the following is the predicted final fate of an O-type main sequence star, with mass 16 times that of the sun?","a.t":"Neutron Star Formation","a.l":"Y"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42227,"m":27},
 {"i":42228,"m":28,"set":{"q":"Given that a rectilinearly moving particle has position function 3t+4, what is its velocity at t = 7?"}},
-{"i":42229,"m":29},
+{"i":42229,"m":29,"set":{"q":"Which of the following 3 series converge as n approaches infinity? 1) Sum of 1/n, 2) Sum of 1/n^2, 3) Sum of (n^2 + 1)/(n^2 + 2)."}},
 {"i":42230,"m":30,"set":{"q":"Given that the electronegativity of bromine is 2.96 and the electronegativity of Hydrogen is 2.2, which of the following best describes the Br-H bond in a molecule of hydrogen bromide?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42231,"m":31,"set":{"a.t":"ARGON 4s^1 3d^5","a.ax":["Argon 3d^5 4s^1","[ar] 4s1 3d5","[ar]3d5 4s1"]},"del":["a.ac"]},
 {"i":42232,"m":32,"set":{"s":"phys","q":"Which type of radioactive decay would have the smallest effect on atomic mass?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

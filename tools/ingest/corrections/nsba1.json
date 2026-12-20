@@ -9,7 +9,7 @@
 {"i":21197,"m":12,"set":{"a.t":"NONE"}},
 {"i":21198,"m":13,"set":{"a.t":"√(21/20)"}},
 {"i":21199,"m":14,"set":{"q":"Identify all of the following three ions whose concentration in guard cells increases during stomatal opening: 1) H^(+); 2) K^(+); 3) Cl^(-)","a.t":"2 AND 3","a.ax":["potassium and chloride"]}},
-{"i":21200,"m":16,"set":{"q":"Identify all of the following 3 functions that are Lipschitz continuous on the nonnegative reals: 1) square root of x; 2) sine of x^2; 3) 1 over quantity x + 1.","a.t":"3 ONLY"}},
+{"i":21200,"m":16,"set":{"q":"Identify all of the following 3 functions that are Lipschitz continuous on the nonnegative reals: 1) √x; 2) sin(x^2); 3) 1/(x + 1).","a.t":"3 ONLY"}},
 {"i":21201,"m":17},
 {"i":21202,"m":18,"set":{"a.t":"Gypsum and magnesium"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":21204,"m":19,"set":{"a.t":"i"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -18,7 +18,7 @@
 {"i":21206,"m":0,"set":{"a.t":"WETTING"}},
 {"i":21207,"m":1,"set":{"a.t":"1 × 10^-4 SECONDS","a.ax":["1e-4 s","1e-4 seconds","0.0001 seconds"],"a.rj":["2e-4 s"]}},
 {"i":21209,"m":3,"set":{"q":"Identify all of the following 4 molecules that can act as a substrate for glycogen synthase: 1) UTP-Glucose; 2) Glucose 1-Phosphate; 3) CDP-Glucose; 4) UDP-Glucose","a.t":"4"}},
-{"i":21210,"m":4,"set":{"a.t":"0"}},
+{"i":21210,"m":4,"set":{"q":"How many integer values of n between 1 and 1000 inclusive satisfy the modular equation 6n ≡ 5 mod 12?","a.t":"0"}},
 {"i":21212,"m":6,"set":{"a.t":"An area where advection fog is occurring"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":21213,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":4,"q":"Because of inverse Compton scattering, the cosmic microwave background is distorted such that photons gain energy on average from colliding with electrons in galaxy clusters. What is the term for this effect?","a":true,"a.t":"SUNYAEV-ZELDOVICH EFFECT","a.ac":["SZ EFFECT","sze"],"pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":21214,"m":7,"set":{"a.ac":["nitrate"]}},
@@ -114,7 +114,7 @@
 {"i":21319,"m":14,"set":{"a.t":"Fewer action potentials, closer to the oval window"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":21320,"m":15,"set":{"a.t":"1) ZONE OF CELL DIVISION; 2) QUIESCENT CENTER","a.ax":["zone of cell division; QC"],"im":[{"f":"nsba1/21320.webp","w":1311,"h":932}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":21321,"m":16,"set":{"a.t":"16 OVER PI"}},
-{"i":21322,"m":17,"set":{"q":"The Pell numbers are defined by P sub 0 equals 0, P sub 1 equals 1, and P sub n equals 2 times P sub n - 1 plus P sub n - 2. As n approaches infinity, what is the limit of the ratio of P sub n+1 to P sub n?","a.t":"√2 + 1","a.ac":["ROOT 2 PLUS 1"]}},
+{"i":21322,"m":17,"set":{"q":"The Pell numbers are defined by P_0 = 0, P_1 = 1, and P_n = 2P_(n-1) + P_(n-2). As n approaches infinity, what is the limit of the ratio of P_(n+1) to P_n?","a.t":"√2 + 1","a.ac":["ROOT 2 PLUS 1"]}},
 {"i":21323,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":10,"q":"Order the following 3 clastic rock types in terms of increasing quartz to clay ratio: 1) Quartz arenite; 2) Greywacke; 3) Siltstone.","a":true,"a.t":"3,2,1","pg":6},"order":["s","f","qt","n","q","a","pg"]},
 {"i":21324,"m":19,"set":{"a.t":"The exo product is thermodynamically favored while the endo product is kinetically favored"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
@@ -191,7 +191,7 @@
 {"i":21404,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":13,"q":"Which of the following characterizes an electric field produced purely from static charges?","c":true,"c.W":"Curl-free","c.X":"Divergence-free","c.Y":"Rotational","c.Z":"Radial","a":true,"a.t":"Curl-free","a.l":"W","pg":6},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":21405,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":14,"q":"Identify all of the following 3 compounds that are 5 carbon sugars: 1) Dihydroxyacetone; 2) Galactose; 3) Ribulose.","a":true,"a.t":"3 ONLY","pg":6},"order":["s","f","qt","n","q","a","pg"]},
 {"i":21406,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":14,"q":"Which of the following is NOT true regarding miRNA?","c":true,"c.W":"miRNA binds to complementary mRNA sequences","c.X":"miRNA is in the RNA-Induced silencing complex","c.Y":"miRNA is double stranded","c.Z":"miRNA is vitally important in the regulation of ge ne expression","a":true,"a.t":"miRNA is double stranded","a.l":"Y","pg":6},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":21407,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":15,"q":"Evaluate 125 to the power of log_25(6).","a":true,"a.t":"6√6","a.ac":["6 ROOT 6"],"pg":7},"order":["s","f","qt","n","q","a","pg"]},
+{"i":21407,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":15,"q":"Evaluate 125^(log_25 6).","a":true,"a.t":"6√6","a.ac":["6 ROOT 6"],"pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":21408,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":15,"q":"Find the eigenvalues of the 2x2 matrix with first row 1, 4 and second row 3, 2.","a":true,"a.t":"–2 AND 5","pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":21409,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":16,"q":"What are the SI units of Hubble’s constant?","a":true,"a.t":"HERTZ","a.ac":["INVERSE SECONDS","1 OVER SECONDS","1/s","s^-1","per second"],"pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":21410,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":16,"q":"Which of the following best explains why the dust tail of a comet is often more curved than the gas tail?","c":true,"c.W":"The sun’s magnetic field causes the dust tail to accelerate perpendicular to its velocity","c.X":"The dust tail spirals due to increased radiation pressure from the sun","c.Y":"Dust particles are subject to lensing effects","c.Z":"Dust particles individually follow their own orbits","a":true,"a.t":"Dust particles individually follow their own orbits","a.l":"Z","pg":7},"order":["s","f","qt","n","q","a","c","pg"]},
@@ -208,7 +208,7 @@
 [
 {"i":21423,"m":0,"set":{"a.t":"94"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":21425,"m":1,"set":{"a.t":"1,3,2"}},
-{"i":21426,"m":2,"set":{"a.t":"1/52"}},
+{"i":21426,"m":2,"set":{"q":"What is the average value of the derivative of the function f(x) = ∛x with respect to x from x = 8 to x = 216?","a.t":"1/52"}},
 {"i":21427,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":3,"q":"What is the area of the region enclosed by the curve r = 3 + 2cos(theta)?","a":true,"a.t":"11π","a.ac":["11 PI"],"pg":2},"order":["s","f","qt","n","q","a","pg"]},
 {"i":21428,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":4,"q":"Rank the following 4 planets by increasing magnetic field strength: 1) Earth; 2) Mars; 3) Jupiter; 4) Saturn.","a":true,"a.t":"2,1,4,3","pg":2},"order":["s","f","qt","n","q","a","pg"]},
 {"i":21429,"m":3},
@@ -301,7 +301,7 @@
 {"i":21522,"m":-1,"set":{"s":"phys","f":"MC","qt":"tossup","n":7,"q":"Suppose that a region has a coefficient of static friction equal to its coefficient of kinetic friction. Which of the following best describes the shape of a graph of the applied force vs. the frictional force acting on the block?","c":true,"c.W":"Straight line with nonzero slope","c.X":"Horizontal straight line","c.Y":"Diagonal straight line, followed by horizontal line","c.Z":"Diagonal straight line, followed by vertical line","a":true,"a.t":"Diagonal straight line, followed by horizontal line","a.l":"Y","pg":3},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":21524,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":8,"q":"Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene differs. Which of the following best describes the relationship between the cytochrome c genes in humans and dogs?","c":true,"c.W":"Orthologous","c.X":"Paralagous","c.Y":"Homoplasy","c.Z":"Anaplasy","a":true,"a.t":"Orthologous","a.l":"W","pg":4},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":21525,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":8,"q":"The Ti plasmid is the most commonly used vector for introducing new genes into plant cells. This plasmid originates from what genus of bacteria?","a":true,"a.t":"AGROBACTERIUM","a.ac":["agrobacterium tumefaciens"],"pg":4},"order":["s","f","qt","n","q","a","pg"]},
-{"i":21526,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":9,"q":"In radians, what is the value of the inverse cotangent of the square root of 3?","a":true,"a.t":"π/6","pg":4},"order":["s","f","qt","n","q","a","pg"]},
+{"i":21526,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":9,"q":"In radians, what is the value of cot^(-1)(√3)?","a":true,"a.t":"π/6","pg":4},"order":["s","f","qt","n","q","a","pg"]},
 {"i":21527,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":9,"q":"A bug is situated at the origin of the Cartesian plane. Each minute, the bug randomly moves 1 unit left, right, up, or down with equal probability. What is the probability that the bug will be exactly one unit away from the origin after 3 minutes?","a":true,"a.t":"9/16","pg":4},"order":["s","f","qt","n","q","a","pg"]},
 {"i":21528,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":10,"q":"Order the following three features in increasing distance from the coastline. 1) Continental shelf; 2) Continental slope; 3) Continental rise.","a":true,"a.t":"1,2,3","pg":4},"order":["s","f","qt","n","q","a","pg"]},
 {"i":21529,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":10,"q":"A rapidly rotating star of 20 solar masses collapses such that it emits intense radiation and gas along its axis of rotation. What type of stellar explosion, which is the result of an extreme core-collapse scenario, would most likely be the result of this process?","a":true,"a.t":"HYPERNOVA","pg":5},"order":["s","f","qt","n","q","a","pg"]},
@@ -622,7 +622,7 @@
 {"i":68932,"m":6,"set":{"a.t":"BONINITE"}},
 {"i":68933,"m":10,"set":{"a.t":"Random garbage"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":68934,"m":13,"set":{"a.t":"15/π NEWTONS"}},
-{"i":68935,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":9,"q":"For integers n above 2, let f(n) be the ratio of the areas of the inscribed and circumscribed circles of a regular n-gon. For example, the image shows f(6) as the ratio of the area of the blue circle to that of the red circle. Compute the limit as n goes to infinity of n squared times quantity 1 minus f(n).","a":true,"a.t":"π^2","a.ac":["PI SQUARED"],"pg":6,"im":[{"f":"nsba1/68935.webp","w":1050,"h":1051}]},"order":["s","f","qt","n","q","a","im","pg"]}],
+{"i":68935,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":9,"q":"For integers n above 2, let f(n) be the ratio of the areas of the inscribed and circumscribed circles of a regular n-gon. For example, the image shows f(6) as the ratio of the area of the blue circle to that of the red circle. Compute the limit as n goes to infinity of n^2 (1 – f(n)).","a":true,"a.t":"π^2","a.ac":["PI SQUARED"],"pg":6,"im":[{"f":"nsba1/68935.webp","w":1050,"h":1051}]},"order":["s","f","qt","n","q","a","im","pg"]}],
 [
 {"i":68937,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":3,"q":"Alice and Bob each choose a random lattice point with x- and y-coordinates between 1 to 5, inclusive. Given that the two points are distinct, what is the probability that the distance between them is 1?","a":true,"a.t":"2/15","pg":2},"order":["s","f","qt","n","q","a","pg"]},
 {"i":68939,"m":14,"set":{"a.t":"7/18"}},
@@ -646,7 +646,7 @@
 {"i":71519,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":2,"q":"Which of the following organs replenishes its epithelial cells the most frequently?","c":true,"c.W":"Stomach","c.X":"Liver","c.Y":"Lungs","c.Z":"Kidney","a":true,"a.t":"Stomach","a.l":"W","pg":1},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
 {"i":68958,"m":11,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":68959,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":9,"q":"Which of the following series has a partial sum that is a Cauchy sequence?","c":true,"c.W":"a sub n equals 1","c.X":"a sub n equals n","c.Y":"a sub n equals quantity (-1) to the n","c.Z":"a sub n equals 1 over n squared","a":true,"a.t":"a sub n equals 1 over n squared","a.l":"Z","pg":5},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":68959,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":9,"q":"Which of the following series has a partial sum that is a Cauchy sequence?","c":true,"c.W":"a_n = 1","c.X":"a_n = n","c.Y":"a_n = (-1)^n","c.Z":"a_n = 1/n^2","a":true,"a.t":"a_n = 1/n^2","a.l":"Z","pg":5},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":71520,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":2,"q":"What is the DNA repair mechanism that CRISPR gene editing requires to insert synthetic genes, which is contrasted with non-homologous end joining?","a":true,"a.t":"HOMOLOGY DIRECTED REPAIR (HDR)","pg":1},"order":["s","f","qt","n","q","a","pg"]},
 {"i":71521,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":8,"q":"Rank the following four types of cells by increasing potency: 1) Mouse morula cell; 2) Mouse cheek cell; 3) Mouse cheek cell grown with Yamanaka factors over two months; 4) Mouse hematopoietic stem cell.","a":true,"a.t":"2, 4, 3, 1","pg":4},"order":["s","f","qt","n","q","a","pg"]}],
 [
@@ -675,7 +675,7 @@
 {"i":71525,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":7,"q":"What kind of orbital maneuver allows a rocket to move between two circular orbits by placing it in an intermediary elliptical orbit tangent to both?","a":true,"a.t":"HOHMANN TRANSFER ORBIT","a.ac":["HOHMANN TRANSFER","HOHMANN"],"pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":71526,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":18,"q":"Researchers at Lawrence Berkeley National Lab are studying the optimization of memory usage in computer programs. Which of the following processes would lead to stack overflow?","c":true,"c.W":"Null pointer","c.X":"Index out of bounds","c.Y":"Memory leak","c.Z":"Infinite recursion","a":true,"a.t":"Infinite recursion","a.l":"Z","pg":7},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
-{"i":68983,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":3,"q":"What is the area of the region enclosed by the x-axis, the curve y = square root of quantity 32 minus x^2, and y = 4?","a":true,"a.t":"8π + 16","a.ac":["8PI PLUS 16"],"pg":2},"order":["s","f","qt","n","q","a","pg"]},
+{"i":68983,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":3,"q":"What is the area of the region enclosed by the x-axis, the curve y = √(32 – x^2), and y = 4?","a":true,"a.t":"8π + 16","a.ac":["8PI PLUS 16"],"pg":2},"order":["s","f","qt","n","q","a","pg"]},
 {"i":68984,"m":7,"set":{"a.t":"HAMMOND’S POSTULATE"}},
 {"i":68985,"m":8,"set":{"q":"How many sp^2 hybridized nitrogen atoms are present in quinoline?"}}],
 [

@@ -196,7 +196,7 @@
 {"i":46557,"m":9,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46558,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46559,"m":11,"set":{"a.ax":["electron holes"]}},
-{"i":46560,"m":12,"set":{"q":"Given that log base 10 of 2 is 0.301, how many digits are in 2^36?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":46560,"m":12,"set":{"q":"Given that log_10 2 is 0.301, how many digits are in 2^36?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46561,"m":13},
 {"i":46562,"m":14,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46563,"m":15},

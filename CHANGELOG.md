@@ -528,4 +528,8 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Answer keys and choices that were still read out in words ("10 times the square root of 2", "3600 OVER 121", "3 times ten to the 5th") are written in notation (10√2, 3600/121, 3 × 10^5); the spoken form is still accepted.
 - Grading: leaving out a division sign is wrong ("h(2pi)" for h/(2π)), and an answer key written with superscripts (8π²) no longer accepts the answer without its power (8π).
 - Answer lines show the alternatives a packet prints the way the packet lists them: its first alternative as the answer and the others under "accept", in its order ("PSEUDOPODS (accept: PSEUDOPODIA)", "SPLEEN (accept: LIVER)").
-- Two new tournaments from isobowl.com: MOOSE 2026 MS (642 middle-school questions) and the first released round of the ISOBowl Invitational 2026 (48).
+- Two new tournaments from isobowl.com: MOOSE 2026 MS (644 middle-school questions) and the first released round of the ISOBowl Invitational 2026 (48).
+- The navbar's Database and theme buttons show in full black (full white in Night) again while their menu is open, as on QB Reader.
+- Menus in Night (the theme menu, your name's menu, a player's Votekick menu) have the faint grey edge the Database menu has, and the Votekick menu no longer has extra space above its first item.
+- Multiplayer: a player's popover no longer slides up under the navbar as you scroll the list toward the top; it moves below the player's row first.
+- Math read out in words in about 1,150 questions and answer choices is now written in notation ("the integral from 0 to 2 of the square root of …" reads ∫_0^2 √(…) dx).
