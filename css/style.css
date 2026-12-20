@@ -479,8 +479,15 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 /* ---------------- Multiplayer ---------------- */
 .mp-player-row { text-decoration: none; color: var(--bs-body-color); }
 /* The Votekick menu beside a player's name (QB Reader's caret toggle). */
-.mp-player-row .dropdown-toggle { color: inherit; border: 0; line-height: 1; }
+/* As on QB Reader, the arrow has a 1px border that shows, in the text
+   colour, only while it's pressed or its menu is open (until December 20,
+   2026 it had none). The menu opens under the arrow, from its left edge,
+   or ending at its right edge when there isn't room to the right, as
+   QB Reader's (Popper) does; until then it ran off the screen's edge. */
+.mp-player-row .dropdown-toggle { color: inherit; border: 1px solid transparent; line-height: 1; }
+.mp-player-row .dropdown-toggle:active, .mp-player-row .dropdown-toggle.show { border-color: currentColor; }
 .mp-player-row .dropdown-menu { top: 100%; left: 0; margin-top: .125rem; }
+.mp-player-row .dropdown-menu.mp-menu-end { left: auto; right: 0; }
 .mp-player-row.user-score { background-color: var(--user-score-background); color: var(--bs-body-color); }
 .mp-player-row.offline { color: var(--bs-secondary-color); }
 :root { --user-score-background: #FFF9C4; }

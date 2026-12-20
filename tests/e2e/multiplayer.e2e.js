@@ -614,3 +614,33 @@ test('a vote kick without enough votes runs out, the room hears so, and a new on
   assert.deepStrictEqual([...a.errors, ...g.errors], []);
   await ctx.close();
 });
+
+test('another player\'s ▾ arrow is outlined only while pressed or open, and its menu stays on screen, ending under the arrow, as on QB Reader', async () => {
+  const ctx = await newContext(browser);
+  const r = room();
+  const a = await joinRoom(ctx, server.url, r);
+  await joinRoom(ctx, server.url, r);
+  await a.setViewportSize({ width: 1280, height: 900 });
+  const toggle = a.locator('.mp-player-row:not(.user-score) [data-sb-dropdown]').first();
+  await toggle.waitFor({ timeout: 30000 });
+  const look = () => toggle.evaluate((t) => {
+    const m = t.parentElement.querySelector('.dropdown-menu');
+    const tr = t.getBoundingClientRect(), mr = m.getBoundingClientRect();
+    return { border: getComputedStyle(t).borderTopColor, text: getComputedStyle(t).color, open: m.classList.contains('show'), menuRight: Math.round(mr.right), toggleRight: Math.round(tr.right), gap: Math.round(mr.top - tr.bottom), vw: document.documentElement.clientWidth };
+  });
+  const rest = await look();
+  assert.strictEqual(rest.border, 'rgba(0, 0, 0, 0)', 'no border at rest');
+  await toggle.click(); await a.mouse.move(1, 400); await a.waitForTimeout(300);
+  const open = await look();
+  assert.ok(open.open, 'the menu opened');
+  assert.strictEqual(open.border, open.text, 'outlined in the text colour while open');
+  assert.ok(open.menuRight <= open.vw, `the menu fits on screen (${open.menuRight} > ${open.vw})`);
+  assert.strictEqual(open.menuRight, open.toggleRight, 'it ends under the arrow');
+  assert.strictEqual(open.gap, 2, '2px under the arrow');
+  await toggle.click(); await a.waitForTimeout(300);
+  const shut = await look();
+  assert.ok(!shut.open);
+  assert.strictEqual(shut.border, 'rgba(0, 0, 0, 0)', 'no border once closed, though it still has the focus');
+  assert.deepStrictEqual(a.errors, []);
+  await ctx.close();
+});

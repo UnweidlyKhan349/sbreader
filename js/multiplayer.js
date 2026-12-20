@@ -500,6 +500,16 @@
   try { showOffline = localStorage.getItem(OFFLINE_KEY) === '1'; } catch (e) { /* default off */ }
   let openStatsFor = null;
   let repaintingPlayers = false;
+  // A player's Votekick menu opens from the arrow's left edge, or ends at its
+  // right edge when it would run past the window's (QB Reader's Popper
+  // flips it the same way).
+  function placeRowMenu(menu) {
+    // 2px under the arrow itself (its box can be shorter than the line's)
+    const toggle = menu.parentElement.querySelector('.dropdown-toggle');
+    menu.style.top = (toggle.offsetTop + toggle.offsetHeight) + 'px';
+    menu.classList.remove('mp-menu-end');
+    if (menu.getBoundingClientRect().right > document.documentElement.clientWidth) menu.classList.add('mp-menu-end');
+  }
   // The players who've left, as rows for the leaderboard.
   function offlineRows() {
     const now = Date.now();
@@ -577,8 +587,9 @@
       if (menu.length) {
         const toggle = item.querySelector('[data-sb-dropdown]');
         SBSite.wireDropdown(toggle);
-        toggle.addEventListener('click', () => closePlayerPopover());
-        if (openMenuKey === key) { item.querySelector('.dropdown-menu').classList.add('show'); toggle.setAttribute('aria-expanded', 'true'); }
+        const ddMenu = item.querySelector('.dropdown-menu');
+        toggle.addEventListener('click', () => { closePlayerPopover(); if (ddMenu.classList.contains('show')) placeRowMenu(ddMenu); });
+        if (openMenuKey === key) { ddMenu.classList.add('show'); toggle.classList.add('show'); toggle.setAttribute('aria-expanded', 'true'); }
         const act = (sel, fn) => {
           const b = item.querySelector(sel);
           if (!b) return;
@@ -606,6 +617,8 @@
       item.addEventListener('focus', () => { openStatsFor = key; renderPlayerPopover(); });
       item.addEventListener('blur', () => { if (!repaintingPlayers && openStatsFor === key) closePlayerPopover(); });
       container.appendChild(item);
+      const openMenu = item.querySelector('.dropdown-menu.show');
+      if (openMenu) placeRowMenu(openMenu);
       if (focusedRow === key) item.focus({ preventScroll: true });
     });
     repaintingPlayers = false;

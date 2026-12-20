@@ -1340,3 +1340,14 @@ test('a number followed by the secant of x is not a number of seconds', () => {
   assert.ok(isCorrect('5 sec', '5 seconds'));
   assert.ok(isCorrect('30 SEC (ACCEPT: HALF A MINUTE)', '30'));
 });
+
+test('infinity keeps its sign, written as a symbol, a sign or a word (December 20, 2026)', () => {
+  for (const typed of ['-infinity', '−∞', '-∞', 'negative infinity', 'minus infinity', '-inf']) assert.ok(isCorrect('−infinity', typed), typed);
+  for (const typed of ['infinity', '∞', '+∞', 'positive infinity']) assert.ok(!isCorrect('−infinity', typed), typed);
+  for (const typed of ['infinity', '∞', '+infinity', 'positive infinity', 'inf']) assert.ok(isCorrect('infinity', typed), typed);
+  for (const typed of ['-infinity', '-∞', 'negative infinity']) assert.ok(!isCorrect('infinity', typed), typed);
+  assert.ok(isCorrect('(−∞, 3)', '(-infinity, 3)'));
+  assert.ok(!isCorrect('(−∞, 3)', '(∞, 3)'));
+  assert.ok(isCorrect('−infinity, (ln(x))^2/2 + C', '-infinity, (ln x)^2/2 + C'));
+  assert.ok(!isCorrect('−infinity, (ln(x))^2/2 + C', 'infinity, (ln x)^2/2 + C'));
+});

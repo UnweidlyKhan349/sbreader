@@ -72,6 +72,14 @@
       // "ω", "delta H" for "ΔH", "hbar", "infinity" (the text is in capitals
       // by now, so "ω" is "Ω"; a name can't tell Δ from δ, as when spoken)
       .replace(GREEK_RE, (c) => ' ' + GREEK_NAMES[c] + ' ')
+      // Infinity keeps its sign, whether written or said: "−∞", "-infinity",
+      // "negative infinity" and "minus infinity" are one answer, and not the
+      // same as "infinity", "+∞" or "positive infinity" (until December 20,
+      // 2026 the sign was dropped as punctuation, so "infinity" passed for
+      // "−infinity", and "negative infinity" was only close). A minus straight
+      // after a letter, digit or bracket is subtraction and is left alone.
+      .replace(/(^|[^A-Z0-9)\]])\s*(?:[-−–]|\bNEGATIVE\s|\bMINUS\s)\s*INFINITY\b/g, '$1 NEGINFINITY ')
+      .replace(/(^|[^A-Z0-9)\]])\s*(?:\+|\bPOSITIVE\s|\bPLUS\s)\s*INFINITY\b/g, '$1 INFINITY ')
       // spelled-out "square/cube root of X" (however the packet phrased the
       // answer key) collapses to the same "SQRT X"/"CBRT X" form a student
       // typing the shorthand would produce, so either way of writing it
@@ -3801,6 +3809,9 @@
     return null;
   }
   function checkAnswer(question, userInput) {
+    // A typed "∞" is read as the word "infinity", which every check knows
+    // (until December 20, 2026 "∞" was marked wrong for a key of "infinity").
+    if (typeof userInput === 'string' && userInput.includes('∞')) userInput = userInput.replace(/∞/g, ' infinity ').replace(/\s+/g, ' ').trim();
     const first = checkAnswerCore(question, userInput);
     if (first.correct || first.empty || !question || !question.answer || question.format === 'MC') return first;
     if (String(userInput || '').length > MAX_ANSWER_LENGTH) return first;
