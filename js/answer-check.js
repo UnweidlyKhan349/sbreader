@@ -1133,29 +1133,35 @@
   }
   // Small words are left alone (a 1-2 letter difference between short words
   // can flip to a totally different, wrong word - e.g. "RNA" vs "DNA" - so
-  // no tolerance there); tolerance grows slowly with word length.
+  // no tolerance there); tolerance grows slowly with word length. A
+  // four-letter word takes one slip ("irn", "zinx"; since December 20, 2026:
+  // a typo only ever makes an answer Close, never right).
   function typoTolerance(len) {
-    if (len <= 4) return 0;
+    if (len <= 3) return 0;
+    if (len === 4) return 1;
     if (len <= 7) return 1;
     if (len <= 12) return 2;
     return 3;
   }
+  // The number of slips between two words: a letter added, left out or
+  // changed, or two neighbouring letters swapped ("nuetron", "heluim",
+  // "thrid"), each one slip (a swap counted as two until December 20, 2026,
+  // so most swapped letters were simply wrong rather than Close).
   function levenshtein(a, b) {
     const m = a.length, n = b.length;
     if (m === 0) return n;
     if (n === 0) return m;
-    const dp = new Array(n + 1);
-    for (let j = 0; j <= n; j++) dp[j] = j;
+    const d = [];
+    for (let i = 0; i <= m; i++) { d.push(new Array(n + 1).fill(0)); d[i][0] = i; }
+    for (let j = 0; j <= n; j++) d[0][j] = j;
     for (let i = 1; i <= m; i++) {
-      let prev = dp[0];
-      dp[0] = i;
       for (let j = 1; j <= n; j++) {
-        const tmp = dp[j];
-        dp[j] = Math.min(dp[j] + 1, dp[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1));
-        prev = tmp;
+        const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+        d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + cost);
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
       }
     }
-    return dp[n];
+    return d[m][n];
   }
   // Word pairs one or two letters apart that name different things, so a
   // "typo" between them is really a different answer: HYPERTONIC/HYPOTONIC,

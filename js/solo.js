@@ -42,10 +42,12 @@
       includeUnlabeled: settings.includeUnlabeled !== false,
     });
   }
-  // The questions to read, in order: the starred questions or random
-  // questions matching the filters, mixed evenly across subjects.
+  // The questions to read, in order: the starred questions or the questions
+  // matching the filters, shuffled, so each is a random pick from all that
+  // match (until December 20, 2026 the subjects were dealt in turn, so Energy,
+  // a twentieth of the bank, came up as often as Math).
   function buildPool(matches) {
-    return SBData.stratifiedQueue(matches || matchingQuestions(), (q) => q.subject);
+    return SBData.shuffle(matches || matchingQuestions());
   }
 
   // Play needn't wait for the whole bank (8.7 MB, most of a minute on a

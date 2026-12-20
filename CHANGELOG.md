@@ -521,3 +521,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - The navbar's Database and theme buttons no longer turn full black (full white in Night) while their menu is open.
 - Multiplayer: another player's ▾ arrow is outlined while it's pressed or its menu is open, and the Votekick menu no longer runs off the screen's edge: it ends under the arrow, as on QB Reader.
 - Grading: infinity keeps its sign. "infinity" is no longer accepted for "−infinity" (or the other way round), "negative infinity" is right for "−∞" rather than only close, and a typed "∞" counts as "infinity".
+- Play and Multiplayer pick each question at random from every question that matches, instead of taking the subjects in turn: a subject now comes up as often as it has questions, so Energy is rare even with every subject on (Play and new rooms start with every subject on; General still starts with Energy off).
+- Grading: more small typos are marked Close instead of wrong: two letters swapped ("nuetron", "heluim", "nobel gases") and one slip in a four-letter word ("irn" for iron). A typo is still never marked right.

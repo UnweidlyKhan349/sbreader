@@ -1712,56 +1712,11 @@
   }
   SBData.shuffle = shuffle;
 
-  // Like shuffle(), but groups items by keyFn first and interleaves them by
-  // repeatedly picking a random *group* (not a random item) and taking a
-  // random item from within it. This gives every group roughly equal turns
-  // regardless of how many items it has, instead of a plain shuffle where a
-  // group with far more items dominates in proportion to its size. Once a
-  // group is exhausted it drops out, so only the smallest groups eventually
-  // run short.
-  function stratifiedShuffle(arr, keyFn) {
-    const groups = new Map();
-    arr.forEach((item) => {
-      const k = keyFn(item);
-      if (!groups.has(k)) groups.set(k, []);
-      groups.get(k).push(item);
-    });
-    const keys = [];
-    groups.forEach((list, k) => { groups.set(k, shuffle(list)); keys.push(k); });
-    const result = [];
-    while (keys.length) {
-      const idx = Math.floor(Math.random() * keys.length);
-      const k = keys[idx];
-      const list = groups.get(k);
-      result.push(list.pop());
-      if (list.length === 0) { keys.splice(idx, 1); groups.delete(k); }
-    }
-    return result;
-  }
-  SBData.stratifiedShuffle = stratifiedShuffle;
-
-  // Every item once, dealt round-robin across the groups (subjects): each
-  // round takes one item from every group still holding some, in a fresh
-  // random order, so the groups stay evenly mixed until the smaller ones
-  // run out. Nothing repeats: an earlier version refilled a group that ran
-  // out, so with 10 Math stars and 1 Biology star the Biology question came
-  // up five times and half the stars never did.
-  function stratifiedQueue(arr, keyFn) {
-    const groups = new Map();
-    arr.forEach((item) => {
-      const k = keyFn(item);
-      if (!groups.has(k)) groups.set(k, []);
-      groups.get(k).push(item);
-    });
-    const bags = [...groups.values()].map(shuffle);
-    const result = [];
-    while (bags.length) {
-      for (const bag of shuffle(bags)) result.push(bag.pop());
-      for (let i = bags.length - 1; i >= 0; i--) if (!bags[i].length) bags.splice(i, 1);
-    }
-    return result;
-  }
-  SBData.stratifiedQueue = stratifiedQueue;
+  // (stratifiedShuffle and stratifiedQueue, which dealt questions round-robin
+  // across the subjects so each subject came up as often as the others,
+  // were removed on December 20, 2026: Play and Multiplayer now draw each
+  // question at random from every question that matches, so a subject comes
+  // up as often as it has questions, and Energy is rare.)
 
   /* ---------------- Shared dual-handle round-range slider wiring ---------------- */
   // opts: { minInput, maxInput, fillEl, labelEl, maxRound, onChange(lo, hi) }

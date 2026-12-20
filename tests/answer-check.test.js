@@ -1351,3 +1351,15 @@ test('infinity keeps its sign, written as a symbol, a sign or a word (December 2
   assert.ok(isCorrect('−infinity, (ln(x))^2/2 + C', '-infinity, (ln x)^2/2 + C'));
   assert.ok(!isCorrect('−infinity, (ln(x))^2/2 + C', 'infinity, (ln x)^2/2 + C'));
 });
+
+test('a small typo is Close: two letters swapped, or one slip in a four-letter word (December 20, 2026)', () => {
+  for (const [key, typed] of [['NEUTRON', 'nuetron'], ['HELIUM', 'heluim'], ['ENTROPY', 'entorpy'], ['NOBLE GASES', 'nobel gases'], ["NEWTON'S THIRD LAW", 'newtons thrid law'], ['IRON', 'irn'], ['IRON', 'iorn'], ['ZINC', 'zinx']]) {
+    const g = grade(key, typed);
+    assert.ok(!g.correct && g.close, `${typed} for ${key}`);
+  }
+  // still wrong, not Close: three-letter words, contrasting terms, other answers
+  for (const [key, typed] of [['DNA', 'rna'], ['ATP', 'adp'], ['HYPERTONIC', 'hypotonic'], ['IRON', 'neon'], ['MEIOSIS', 'mitosis']]) {
+    const g = grade(key, typed);
+    assert.ok(!g.correct && !g.close, `${typed} for ${key}`);
+  }
+});

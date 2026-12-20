@@ -78,18 +78,19 @@
 
   /* ================= LOBBY ================= */
   // Filter toggles (the room settings in the sidebar use these).
-  // The questions for a set of room settings, in reading order: random
-  // questions matching the filters (mixed evenly across subjects).
+  // The questions for a set of room settings, in reading order: every
+  // question matching the filters, shuffled, so each is a random pick from
+  // all that match (until December 20, 2026 the subjects were dealt in turn).
   // pool: part of the bank (what has arrived so far) instead of all of it.
   function queueFor(values, pool) {
-    return SBData.stratifiedQueue(SBData.filterQuestions({
+    return SBData.shuffle(SBData.filterQuestions({
       pool,
       subjects: values.subjects,
       roundRange: values.roundRange,
       yearRange: values.yearRange,
       includeUnlabeled: values.includeUnlabeled !== false,
       tournaments: values.tournaments,
-    }), (q) => q.subject);
+    }));
   }
   // A new room's settings: every subject, random questions, timer on.
   function defaultFilters(isPublic) {
