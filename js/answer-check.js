@@ -798,6 +798,17 @@
     const parts = partSignConflict(a, b);
     if (parts !== null) return parts;
     const oa = operatorsOf(a), ob = operatorsOf(b);
+    // The same letters and numbers with the division left out: "h(2pi)" or
+    // "h 2 pi" (2πh) for h/(2π). A missing times sign is implied, a missing
+    // division sign never is (December 20, 2026).
+    // (Only for expressions in letters: a ratio written "4 : π" or "6 to 7",
+    // two bare numbers, and names such as "RV Sally Ride" for "R/V Sally
+    // Ride" are left alone.)
+    const bare = (s) => String(s).toLowerCase().replace(/π/g, 'pi').replace(/[^a-z0-9]/g, '');
+    const undivided = (oa.get('/') || 0) ? b : a;
+    if (!(oa.get('/') || 0) !== !(ob.get('/') || 0) && bare(a) && bare(a) === bare(b)
+      && /[a-z]/.test(bare(a)) && !/:|\bto\b/i.test(undivided)
+      && ![a, b].some((s) => /[A-Za-z]{3,}/.test(String(s).replace(/pi/gi, '')))) return true;
     if (!oa.size || !ob.size) return false;
     // Same numbers and letters, arranged into a different expression:
     // "x-y+z" for "x+y-z", "b/a" for "a/b" (counting symbols can't see it).
@@ -3871,6 +3882,18 @@
     // superscript digits typed straight ("18⁹", "x²") and "**" are exponents
     if (/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]|\*\*/.test(String(userInput || ''))) {
       userInput = String(userInput).replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g, (m) => '^(' + [...m].map((c) => SUPERSCRIPTS[c]).join('') + ')').replace(/\*\*/g, '^');
+    }
+    // ...and so are those in a key or accept (the bank writes ^, but a
+    // stray "8π²" in an accept list was read as "8π", which then took "8π"
+    // for 8π^2; December 20, 2026)
+    const SUP_RE = /[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]/;
+    if (question && question.answer && question.format !== 'MC') {
+      const a = question.answer;
+      const lists = [a.text, ...(a.accept || []), ...(a.reject || [])];
+      if (lists.some((k) => SUP_RE.test(String(k || '')))) {
+        const up = (k) => (k == null ? k : String(k).replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g, (m) => '^(' + [...m].map((c) => SUPERSCRIPTS[c]).join('') + ')'));
+        question = { ...question, answer: { ...a, text: up(a.text), accept: (a.accept || []).map(up), reject: (a.reject || []).map(up) } };
+      }
     }
     let result = checkWithAskedUnits(question, userInput, checkAnswerInner(question, userInput));
     if (question && question.answer && question.format !== 'MC') {

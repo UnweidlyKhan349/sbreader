@@ -128,7 +128,7 @@
 {"i":32732,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32733,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32734,"m":17,"set":{"a.t":"4.9 meters per second squared","a.ac":["4.9"]}},
-{"i":32736,"m":19,"set":{"q":"Which of the following is the Laplace transform of the function f of t equals e raised to the power of (4 times t).","c.W":"One over (s minus 4)","c.X":"One over (s minus 16)","c.Y":"One over (4 times s)","c.Z":"One over (16 times s)","a.t":"One over (s minus 4)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":32736,"m":19,"set":{"q":"Which of the following is the Laplace transform of the function f of t equals e raised to the power of (4 times t).","c.W":"1/(s - 4)","c.X":"1/(s - 16)","c.Y":"1/(4s)","c.Z":"1/(16s)","a.t":"1/(s - 4)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32737,"m":20,"set":{"q":"What principle is commonly applied in physical organic chemistry in order to obtain the activation energy of a reaction and explains that, for closely-related reactions, there is a linear relationship between activation energy and enthalpy of reaction?","a.t":"BELL-EVANS-POLANYI PRINCIPLE","a.ac":["EVANS-POLANYI PRINCIPLE"],"a.ax":["BEP principle"]}},
 {"i":32738,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":12,"q":"Which extrinsic salivary gland in humans possesses primarily mucous acini and produces a relatively viscous secretion?","a":true,"a.t":"SUBLINGUAL","a.rj":["SUBLINGUAL AND INTRINSIC"],"pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":32739,"m":21},
@@ -259,7 +259,7 @@
 {"i":32871,"m":3},
 {"i":32872,"m":4,"set":{"c.W":"1:1","c.X":"2:1","c.Y":"3:1","c.Z":"4:1"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32873,"m":5},
-{"i":32874,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":32874,"m":6,"set":{"c.W":"3 × 10^-38 meters","c.X":"7 × 10^-38 meters","c.Y":"8 × 10^-38 meters","c.Z":"10 × 10^-38 meters","a.t":"8 × 10^-38 meters"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32875,"m":7,"set":{"a.t":"2√10","a.ax":["sqrt(40)"]}},
 {"i":32876,"m":8},
 {"i":32877,"m":9},
@@ -436,7 +436,7 @@
 {"i":33053,"m":33},
 {"i":33054,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":33055,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":33056,"m":36,"set":{"a.ax":["MOLECULAR MASS","MOLECULAR WEIGHT","its molecular weight","molecular mass"]}}],
+{"i":33056,"m":36,"set":{"a.ax":["MOLECULAR MASS","MOLECULAR WEIGHT","its molecular weight"]}}],
 [
 {"i":70387,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":7,"q":"Amide synthesis has reactants of an amine or an ammonia, a coupling agent, and what common chemical group?","a":true,"a.t":"Carboxylic Acid (COOH)","pg":4},"order":["s","f","qt","n","q","a","pg"]}],
 [

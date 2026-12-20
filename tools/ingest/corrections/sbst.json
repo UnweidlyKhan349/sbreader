@@ -124,7 +124,7 @@
 {"i":126667,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":21,"q":"Shown in the image is the second Friedmann equation, also known as the Friedmann acceleration equation. Answer the following three questions regarding this equation: 1) The lambda in the last term of the right-hand-side of this equation corresponds to what constant? 2) Rho in this equation stands for the volumetric mass density. The ratio of Rho to the critical density is known as the density parameter, symbolized by what Greek letter? 3) The a in the denominator of the left-hand side stands for what dimensionless factor that parametrizes the relative expansion of the universe?","a":true,"a.t":"1) COSMOLOGICAL CONSTANT; 2) OMEGA; 3) SCALE FACTOR","a.ax":["in that order","cosmological constant; capital omega; cosmic scale factor"]},"order":["s","f","qt","n","q","a"]},
 {"i":26764,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26765,"m":43},
-{"i":26766,"m":44},
+{"i":26766,"m":44,"set":{"a.t":"π/5","a.ac":["PI OVER 5"]}},
 {"i":26767,"m":45,"set":{"a.t":"√e − 1","a.ac":["SQUARE ROOT OF e MINUS 1"]}}],
 [
 {"i":26768,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -137,7 +137,7 @@
 {"i":26776,"m":8,"set":{"a.t":"√3 - 1.5","a.ax":["sqrt(3)-3/2"]}},
 {"i":26778,"m":10},
 {"i":26780,"m":12},
-{"i":26781,"m":13,"set":{"q":"Using the spherical polar coordinate system, with r being the point’s distance away from the origin, theta being the angle the particular point projected onto the xy -plane makes with respect to the positive x -axis, and phi being the angle the point makes with respect to the positive z -axis, what is the polar equation describing the angular node of the 2p z orbital?","a.ax":["phi = pi/2","phi = 90 degrees"]}},
+{"i":26781,"m":13,"set":{"q":"Using the spherical polar coordinate system, with r being the point’s distance away from the origin, theta being the angle the particular point projected onto the xy -plane makes with respect to the positive x -axis, and phi being the angle the point makes with respect to the positive z -axis, what is the polar equation describing the angular node of the 2p z orbital?","a.t":"φ = π/2","a.ac":["PHI EQUALS PI OVER 2"],"a.ax":["phi = pi/2","phi = 90 degrees"]}},
 {"i":26782,"m":14,"set":{"q":"Under the assumptions of the Michaelis-Menten model, if the concentration of substrate is equal to two-thirds of the K_m, then in terms of V_max, what is the speed of the reaction?","a.t":"2/5"}},
 {"i":26784,"m":16},
 {"i":26785,"m":17},

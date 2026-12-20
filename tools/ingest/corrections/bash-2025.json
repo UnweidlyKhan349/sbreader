@@ -572,7 +572,7 @@
 {"i":47625,"m":22,"set":{"s":"bio","a.ax":["ran"]}},
 {"i":47626,"m":23},
 {"i":47627,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":47628,"m":25,"set":{"q":"Evan shines a beam of light through a solution of potassium permanganate. If the initial intensity of the light is 6 times 10^-3 Watts per meter squared, and the final intensity of the light is 3 times 10^-5 Watts per meter squared, then to one decimal place, what is the absorbance of the solution?","a.ax":["2.30"]}},
+{"i":47628,"m":25,"set":{"q":"Evan shines a beam of light through a solution of potassium permanganate. If the initial intensity of the light is 6 × 10^-3 Watts per meter squared, and the final intensity of the light is 3 × 10^-5 Watts per meter squared, then to one decimal place, what is the absorbance of the solution?","a.ax":["2.30"]}},
 {"i":47629,"m":26,"set":{"a.ax":["Debye Huckel theory"]}},
 {"i":47630,"m":27},
 {"i":47631,"m":29},

@@ -525,3 +525,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Grading: more small typos are marked Close instead of wrong: two letters swapped ("nuetron", "heluim", "nobel gases") and one slip in a four-letter word ("irn" for iron). A typo is still never marked right.
 - Set and packet pages show each question's subject as its packet prints it (General Science, Energy, Life Science, Astronomy …), even where Play and the Database file it under another subject.
 - Corrected a wrong answer key (a first-order half-life question now keyed NONE) and four slips in question text found by reading a random sample of the bank; a few more equivalent answers are accepted.
+- Answer keys and choices that were still read out in words ("10 times the square root of 2", "3600 OVER 121", "3 times ten to the 5th") are written in notation (10√2, 3600/121, 3 × 10^5); the spoken form is still accepted.
+- Grading: leaving out a division sign is wrong ("h(2pi)" for h/(2π)), and an answer key written with superscripts (8π²) no longer accepts the answer without its power (8π).

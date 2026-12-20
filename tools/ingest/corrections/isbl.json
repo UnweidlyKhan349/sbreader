@@ -175,7 +175,7 @@
 {"i":48708,"m":11,"set":{"n":null}},
 {"i":48709,"m":12,"set":{"n":null,"c.W":"5’ Cap","c.X":"3’ UTR"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48710,"m":13,"set":{"n":null,"q":"Brennan the cellular biologist wants to visualize regions in a plant cell using a dye that is only fluorescent in acidic environments. Identify all of the four following regions where you would expect to find fluorescence: I – Mitochondrial Matrix, II – Mitochondrial Intermembrane Space, III – Thylakoid Lumen, IV – Chloroplast Stroma"}},
-{"i":48711,"m":14,"set":{"n":null,"a.t":"5.0 × 10^-10"}},
+{"i":48711,"m":14,"set":{"n":null,"q":"A weak acid has a Ka value of 2.0 × 10^-5. What is the Kb value of its conjugate base?","a.t":"5.0 × 10^-10"}},
 {"i":48712,"m":15,"set":{"n":null}},
 {"i":48713,"m":16,"set":{"n":null}},
 {"i":48714,"m":17,"set":{"n":null}},

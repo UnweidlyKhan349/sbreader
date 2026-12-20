@@ -266,7 +266,7 @@
 [
 {"i":70114,"m":19,"set":{"q":"What is the sum of the coefficients of the polynomial (−5 + 3x)^9?","a.t":"−512"}},
 {"i":30653,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":30654,"m":21,"set":{"q":"What is the molar solubility, in moles per liter, of the salt AB2 if its K_sp is 3.2 × 10^-8?","a.t":"2 TIMES 10^-3","a.ax":["0.002"]}},
+{"i":30654,"m":21,"set":{"q":"What is the molar solubility, in moles per liter, of the salt AB2 if its K_sp is 3.2 × 10^-8?","a.t":"2 × 10^-3","a.ac":["2 TIMES 10^-3"],"a.ax":["0.002"]}},
 {"i":30655,"m":22,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30656,"m":23,"set":{"s":"ess","a.ax":["wbf process","bergeron-findeisen process"]}},
 {"i":30657,"m":24,"set":{"a.ax":["6 × 10^4 N"]}},

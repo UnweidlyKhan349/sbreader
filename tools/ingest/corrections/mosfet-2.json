@@ -169,7 +169,7 @@
 {"i":18627,"m":30,"set":{"a.t":"Peridotite"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18628,"m":31},
 {"i":18629,"m":32,"set":{"a.ax":["second power"]}},
-{"i":18630,"m":33,"set":{"a.ax":["2e2","2 x 10^2"]}},
+{"i":18630,"m":33,"set":{"q":"A photon is moving through a vacuum with a frequency of 1.5 × 10^6 hertz. To one significant figure, what is the photon’s wavelength, in meters?","a.ax":["2e2","2 x 10^2"]}},
 {"i":18631,"m":34,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18632,"m":35,"set":{"s":"ess","a.t":"3,1,2"}},
 {"i":18633,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -271,7 +271,7 @@
 {"i":18730,"m":42,"set":{"a.ax":["Ferrel circulation"]}},
 {"i":18731,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18732,"m":44},
-{"i":18733,"m":45,"set":{"a.t":"2 TIMES 10^5"}}],
+{"i":18733,"m":45,"set":{"a.t":"2 × 10^5","a.ac":["2 TIMES 10^5"]}}],
 [
 {"i":18734,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18735,"m":1},

@@ -479,7 +479,7 @@
 {"i":27745,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":27746,"m":1},
 {"i":27747,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":27748,"m":3,"set":{"q":"A pipe has water flowing at 10 m/s through a section with a radius of 14 centimeters. Farther down, the pipe narrows to a radius of 2 centimeters. In pascals, what is the difference in pressure to two significant figures and in scientific notation, between the two pipe sections, given that the density of water is 1000 kg/m^3?","a.t":"1.2 TIMES 10^8"}},
+{"i":27748,"m":3,"set":{"q":"A pipe has water flowing at 10 m/s through a section with a radius of 14 centimeters. Farther down, the pipe narrows to a radius of 2 centimeters. In pascals, what is the difference in pressure to two significant figures and in scientific notation, between the two pipe sections, given that the density of water is 1000 kg/m^3?","a.t":"1.2 × 10^8","a.ac":["1.2 TIMES 10^8"]}},
 {"i":27749,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70306,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":27751,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -519,7 +519,7 @@
 {"i":27784,"m":40,"set":{"q":"Responsible for generating almost all nuclei heavier than iron-56, the s - process and r - process function via the capture of what subatomic particle?","a.ax":["neutron capture"]}},
 {"i":27785,"m":41},
 {"i":27786,"m":42,"set":{"q":"What is the partial derivative with respect to y of 4 x^(6)y^4?","a.t":"16 x^6 y^3"}},
-{"i":27787,"m":43},
+{"i":27787,"m":43,"set":{"a.t":"63/1024","a.ac":["63 OVER 1024"]}},
 {"i":27788,"m":44,"set":{"c.W":"Acetone and chloroform experience more favorable interactions and form a minimum-boiling azeotrope","a.t":"Acetone and chloroform experience more favorable interactions and form a maximum-boiling azeotrope"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70312,"m":45,"set":{"q":"2,3-dichlorobutane is reacted with excess potassium tertbutoxide. Which of the following functional groups will form?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [

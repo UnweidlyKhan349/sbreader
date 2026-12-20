@@ -356,7 +356,7 @@
 {"i":51442,"m":11,"set":{"s":"bio"}},
 {"i":51443,"m":12,"set":{"q":"For the theoretical reaction A + 3B → 4C, what is the ratio of the rate of disappearance of A to the rate of appearance of C?"}},
 {"i":51444,"m":13},
-{"i":51445,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":51445,"m":14,"set":{"c.W":"25! · 26!/3","c.X":"26! · 27!/3","c.Y":"27! · 28!/3","c.Z":"28! · 29!/3","a.t":"26! · 27!/3"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51446,"m":15},
 {"i":51447,"m":16,"set":{"s":"chem"}},
 {"i":51448,"m":17,"set":{"s":"bio"}},

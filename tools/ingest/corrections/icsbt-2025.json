@@ -86,7 +86,7 @@
 {"i":9915,"m":14,"set":{"a.ax":["C, H, N, O"]}},
 {"i":9916,"m":15,"set":{"a.t":"DIISOBUTYLALUMINUM HYDRIDE","a.ac":["DIBAL-H"],"a.ax":["DIBAL","DIBAH","diisobutylaluminium hydride"]}},
 {"i":9917,"m":16},
-{"i":9918,"m":17},
+{"i":9918,"m":17,"set":{"a.t":"3600/121","a.ac":["3600 OVER 121"]}},
 {"i":9919,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9920,"m":19},
 {"i":9921,"m":20},

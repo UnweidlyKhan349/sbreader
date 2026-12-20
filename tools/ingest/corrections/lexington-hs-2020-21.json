@@ -79,7 +79,7 @@
 {"i":55528,"m":28},
 {"i":55529,"m":29},
 {"i":55530,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55531,"m":31,"set":{"q":"A pipe filled with water decreases in elevation by 10 meters, but does not change in the velocity of water in the pipe. If the initial pressure inside the pipe is 3 times 10^5 pascals, what is the pressure of the pipe at the decreased elevation in pascals? The density of water is 1000 kilograms per cubic meter and g equals 10 meters per second squared.","a.t":"4 × 10^5"}},
+{"i":55531,"m":31,"set":{"q":"A pipe filled with water decreases in elevation by 10 meters, but does not change in the velocity of water in the pipe. If the initial pressure inside the pipe is 3 × 10^5 pascals, what is the pressure of the pipe at the decreased elevation in pascals? The density of water is 1000 kilograms per cubic meter and g equals 10 meters per second squared.","a.t":"4 × 10^5"}},
 {"i":55532,"m":32,"set":{"a.ax":["guanylate cyclase"]}},
 {"i":55533,"m":33},
 {"i":55534,"m":34},

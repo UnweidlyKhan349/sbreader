@@ -71,7 +71,7 @@
 {"i":38360,"m":23},
 {"i":38361,"m":24},
 {"i":38362,"m":25,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":38363,"m":26},
+{"i":38363,"m":26,"set":{"q":"The rate constant k for the reaction between iodine monochloride and hydrogen gas is 1.63 × 10^(-6) inverse molar inverse seconds. What is the overall order of the reaction?"}},
 {"i":38364,"m":27},
 {"i":38365,"m":28},
 {"i":38367,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

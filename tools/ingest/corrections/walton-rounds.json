@@ -377,7 +377,7 @@
 {"i":31576,"m":2},
 {"i":31577,"m":3,"set":{"a.ax":["liquid metallic hydrogen"]}},
 {"i":31578,"m":4},
-{"i":85913,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":3,"q":"Giving your answer in scientific notation to one place after the decimal, find the entropy of a system, in joule/kelvin if Boltzmann’s constant is given as 1.4 times 10 to the negative 23rd joule/kelvin and if there are 20 microstates.","a":true,"a.t":"4.2 × 10^-23","pg":3},"order":["s","f","qt","n","q","a","pg"]},
+{"i":85913,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":3,"q":"Giving your answer in scientific notation to one place after the decimal, find the entropy of a system, in joule/kelvin if Boltzmann’s constant is given as 1.4 × 10^-23 joule/kelvin and if there are 20 microstates.","a":true,"a.t":"4.2 × 10^-23","pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":31580,"m":5},
 {"i":31581,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31582,"m":7},

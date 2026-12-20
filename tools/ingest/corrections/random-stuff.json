@@ -233,7 +233,7 @@
 {"i":24720,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":5,"q":"Silicate minerals are classified into seven main groups based on the shape of the silicate cation. Name all of the following which would be classified as having a chain structure: I) Quartz II) Mica III) Amphibole","a":true,"a.t":"III ONLY","pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":24721,"m":9,"set":{"q":"Evaluate the limit of (x^2 + 5x + 6)/(x^2 + 4x + 3) as x approaches −3."}},
 {"i":24722,"m":10},
-{"i":24723,"m":11,"set":{"a.t":"19.6","a.ax":["19.6 m/s^2","19.6 m/s²"]}},
+{"i":24723,"m":11,"set":{"a.t":"19.6","a.ax":["19.6 m/s^2"]}},
 {"i":24724,"m":12},
 {"i":24725,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24726,"m":14,"set":{"q":"Steven, as mentioned previously, wants to dissolve sodium chloride in benzene. Which of the following crown ethers best accomplishes this goal?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

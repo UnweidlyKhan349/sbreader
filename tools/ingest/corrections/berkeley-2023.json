@@ -510,7 +510,7 @@
 {"i":50920,"m":41,"set":{"a.t":"Dendritic cell","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":50921,"m":42},
 {"i":50922,"m":43},
-{"i":50923,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":50923,"m":44,"set":{"c.W":"100 ln(100)","c.X":"ln(100) - 100","c.Y":"100 ln(100) + 100","c.Z":"100 ln(100) - 100","a.t":"100 ln(100) - 100"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50924,"m":45}],
 [
 {"i":50925,"m":0,"set":{"q":"Which of the following systems produces an electric field with 1/r^3 dependence, where r is the distance from the center of the system?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

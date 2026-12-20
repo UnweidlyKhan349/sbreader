@@ -312,7 +312,7 @@
 {"i":3359,"m":12,"set":{"a.t":"I, IV","a.ax":["ATP, GTP"]}},
 {"i":3360,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69507,"m":14,"set":{"c.W":"L^2 · mol^-2 · s^-1","c.X":"L · mol^-1 · s^-1","c.Y":"s^-1","c.Z":"mol · L^-1 · s^-1","a.t":"L · mol^-1 · s^-1"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":69508,"m":15,"set":{"a.t":"Rate = k[NO]^2[H2] (Rate equals k times the concentration of NO squared times the concentration of H2)"}},
+{"i":69508,"m":15,"set":{"a.t":"Rate = k[NO]^2[H2]","a.ac":["Rate equals k times the concentration of NO squared times the concentration of H2"]}},
 {"i":3361,"m":16,"set":{"a.ac":["COSMIC MICROWAVE BACKGROUND","CMBR","CMB","BACKGROUND MICROWAVE RADIATION"],"a.rj":["MICROWAVE RADIATION"]}},
 {"i":69509,"m":17,"set":{"c.Y":"Weak Nuclear Force and Electromagnetic Force","a.t":"Weak Nuclear Force and Electromagnetic Force"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3362,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

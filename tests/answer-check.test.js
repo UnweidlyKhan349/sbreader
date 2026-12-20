@@ -1363,3 +1363,19 @@ test('a small typo is Close: two letters swapped, or one slip in a four-letter w
     assert.ok(!g.correct && !g.close, `${typed} for ${key}`);
   }
 });
+
+test('superscripts in a key are exponents, as typed ones are (December 20, 2026)', () => {
+  assert.ok(!isCorrect('8π²', '8π'));
+  assert.ok(!isCorrect('x²', 'x'));
+  for (const typed of ['8π^2', '8 pi^2', '8π²', '8 pi squared']) assert.ok(isCorrect('8π²', typed), typed);
+  assert.ok(isCorrect('19.6 m/s²', '19.6 m/s^2'));
+});
+
+test('a division sign left out makes an expression wrong (December 20, 2026)', () => {
+  for (const typed of ['h(2pi)', 'h 2 pi', 'h*(2π)']) assert.ok(!isCorrect('h/(2π)', typed), typed);
+  assert.ok(!isCorrect('x/y', 'xy'));
+  for (const typed of ['h/(2pi)', 'h/(2*pi)', 'h / (2 π)']) assert.ok(isCorrect('h/(2π)', typed), typed);
+  // a ratio written with a colon, and a missing times sign, are fine
+  assert.ok(isCorrect('4/π', '4 : π'));
+  assert.ok(isCorrect('1/(i*hbar)', '1/(i hbar)'));
+});
