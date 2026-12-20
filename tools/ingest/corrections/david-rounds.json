@@ -250,7 +250,7 @@
 {"i":6944,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6945,"m":24,"set":{"c.W":"Changing the resting length of the muscle","c.X":"Increasing stimulation frequency","c.Z":"Increasing the number of sarcomeres in series in the muscle","a.t":"Increasing the number of sarcomeres in series in the muscle"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6946,"m":25,"set":{"a.t":"1,3"}},
-{"i":6947,"m":26},
+{"i":6947,"m":26,"set":{"a.ax":["SECOND ORDER"]}},
 {"i":6948,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6949,"m":28},
 {"i":6950,"m":29},

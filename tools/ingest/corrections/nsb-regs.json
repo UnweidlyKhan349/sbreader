@@ -6497,7 +6497,7 @@
 {"i":62280,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":62281,"m":3,"set":{"q":"Tunicamycin is a drug produced by some bacteria. It is used as a tool by molecular biologists because it induces eukaryotic cells to arrest at the G1 checkpoint of the cell cycle. Using this information about tunicamycin and your knowledge of the cell cycle, which of the following would you expect to observe in a tunicamycin-arrested cell?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":62282,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":62283,"m":5,"set":{"s":"chem"}},
+{"i":62283,"m":5,"set":{"s":"chem","a.t":"NONE","a.ax":["NONE OF THEM"],"a.rj":["3"]},"del":["a.ac"]},
 {"i":62284,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":62285,"m":7},
 {"i":62286,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

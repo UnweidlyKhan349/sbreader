@@ -318,7 +318,7 @@
 {"i":12538,"m":1},
 {"i":12539,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12540,"m":3,"set":{"a.t":"LITHIUM, ALUMINUM","a.ac":["Li, Al"]}},
-{"i":12541,"m":4,"set":{"s":"bio","q":"Scientists at Oak Ridge National Lab have been using neutron-neutron scattering to reveal the behavior of cholesterol on membranes. In the lipid bilayer, cholesterol is found in abundance in lipid rafts. Which of the following statements regarding lipid rafts is NOT true?","a.t":"Lipid rafts are more loosely packed than the surrounding bilayer"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":12541,"m":4,"set":{"s":"bio","q":"Scientists at Oak Ridge National Lab have been using neutron scattering to reveal the behavior of cholesterol on membranes. In the lipid bilayer, cholesterol is found in abundance in lipid rafts. Which of the following statements regarding lipid rafts is NOT true?","a.t":"Lipid rafts are more loosely packed than the surrounding bilayer"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12542,"m":5,"set":{"s":"ess"}},
 {"i":12543,"m":6},
 {"i":12544,"m":7},

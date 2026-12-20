@@ -280,7 +280,7 @@
 [
 {"i":46029,"m":0},
 {"i":46030,"m":1,"set":{"a.ax":["Heisenberg representation"]}},
-{"i":46031,"m":2},
+{"i":46031,"m":2,"set":{"a.ax":["3:1"]}},
 {"i":86701,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":2,"q":"Shown in the image is a 3-dimensional surface. Answer the following three questions about this image: 1) What is the name of this figure? 2) Which of the following equations could represent this figure? W) z = x^2 - y^2 X) z^2 = x^2 - y^2 Y) x^2 + y^2 - z^2 = 1 Z) x^2 + y^2 - z = 1 3) What shapes are the vertical cross sections of this figure?","a":true,"a.t":"1) Hyperbolic paraboloid; 2) W) z = x^2 - y^2; 3) Parabolas","im":[{"f":"clash-2026-hs/86701.webp","w":638,"h":592}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":46032,"m":4,"set":{"a.ax":["Yamanaka transcription factors","OSKM"]}},
 {"i":46033,"m":5,"set":{"a.ax":["seismonasty"]}},

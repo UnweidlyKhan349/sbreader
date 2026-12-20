@@ -1,0 +1,26 @@
+# Random accuracy sample, December 17-20, 2026
+# 300 played questions drawn at random from the whole bank (3 chunks of 100); 197 were read (chunk 1 stopped after 67).
+# Each was checked for a wrong key, a wrong fact in the question, and answers the grader should take or refuse.
+# Findings (id|action|value|why), as applied on December 20, 2026:
+118892|a|North Atlantic Deep Water and Antarctic Bottom Water|the key misspells Antarctic as "Antartic"
+71303|q|["applied on the car by the breaks","applied on the car by the brakes"]|"breaks" should be "brakes"
+62283|a|NONE|first-order half-life is ln2/k, independent of concentration, and increasing k shortens it, so none of the three increase it
+68370|q|["a stream is undergoes piracy","a stream undergoes piracy"]|Typo: stray "is" before "undergoes".
+12541|q|["using neutron-neutron scattering","using neutron scattering"]|The technique used to study membranes is neutron scattering; neutron-neutron scattering is a nuclear-physics process.
+104904|q|["a measure of the solubility of an acid","a measure of the strength of an acid"]|Ka measures how strongly an acid dissociates, not its solubility.
+# Accepts added after reading each suggestion (the rest of the readers' alternates were judged not equivalent or left to the grader):
+62283|ac|NONE OF THEM
+118892|ac|NADW AND AABW
+104904|ac|ACIDITY CONSTANT
+52406|ac|HYDROSKELETON
+88860|ac|CAVERNS
+6947|ac|SECOND ORDER
+46031|ac|3:1
+111330|ac|DALTON
+52321|ac|NONE
+111485|ac|NEWTON
+31331|ac|DISMUTATION
+51424|ac|TOV LIMIT
+44357|ac|RAYLEIGH-JEANS APPROXIMATION
+# Ids read:
+444 1371 1440 2557 5147 5560 6108 6947 7007 8076 8212 8467 10029 10044 10460 10970 10994 12541 12947 14379 15493 18788 18960 20400 20556 20649 21269 21663 22908 23117 23357 23428 24551 24593 25149 25552 26199 26894 27176 27545 27602 27969 28127 29188 29562 30728 30950 31028 31331 35107 35120 35261 36547 37810 38423 40534 42205 42247 44357 44864 44917 45193 46026 46031 46043 46408 46766 47495 47876 47924 49539 49601 51367 51424 52271 52321 52406 52786 52949 53187 53191 53243 53246 53595 53655 55835 56153 56485 57736 58462 58519 59080 59551 60360 60602 60604 60610 61729 61916 62283 62570 63364 63492 65356 65419 65468 68370 68765 71303 71312 71559 73223 75128 75775 76632 77277 77413 77546 77616 78660 78694 79180 79223 79425 80015 80767 81361 81862 81985 82939 83321 83615 84102 85376 85501 85849 85942 87200 87548 87606 88261 88860 89051 89552 89580 90035 90635 90708 92197 92198 93384 94370 94850 95130 95568 96937 98281 98286 100419 100427 100471 101489 101506 101923 102232 102530 103210 103340 103357 103774 104624 104904 105329 106430 107002 107704 108507 109730 110304 111330 111485 111531 113353 114335 114336 115243 115371 116359 117240 118263 118892 120345 120618 120647 121157 122315 126193 

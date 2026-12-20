@@ -470,7 +470,7 @@
 {"i":55799,"m":21,"set":{"a.t":"5"}},
 {"i":71302,"m":22},
 {"i":55800,"m":23,"set":{"a.ax":["left and right subclavian veins"]}},
-{"i":71303,"m":24,"set":{"a.t":"750"}},
+{"i":71303,"m":24,"set":{"q":"A 1500 kg car with initial velocity 15 m/s takes 30 seconds to come to a stop. What is the magnitude of force applied on the car by the brakes, in Newtons?","a.t":"750"}},
 {"i":55801,"m":25},
 {"i":71304,"m":26,"set":{"a.t":"2.5"}},
 {"i":55802,"m":27,"set":{"a.t":"40%-60%"}},

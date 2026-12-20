@@ -508,7 +508,7 @@
 {"i":68367,"m":6,"set":{"c.W":"2/7","c.X":"5/12","c.Y":"7/12","c.Z":"5/7","a.t":"5/7"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68368,"m":7,"set":{"q":"A disk of mass M and radius R spinning at angular velocity ω_0 is dropped onto a rough horizontal surface. After the disk begins rolling without slipping, in terms of R and ω_0, what is its final linear speed?","a.t":"(1/3)Rω_0","a.ax":["R*omega_0/3"]}},
 {"i":68369,"m":8,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68370,"m":9},
+{"i":68370,"m":9,"set":{"q":"Identify all of the following three qualities that would increase the likelihood that a stream undergoes piracy by a neighboring stream: 1) The neighboring stream has a higher discharge 2) The neighboring stream has a steeper gradient 3) The neighboring stream has a higher base level."}},
 {"i":68371,"m":10},
 {"i":68372,"m":11,"set":{"a.ax":["pulmonary surfactant"]}},
 {"i":68373,"m":12,"set":{"q":"What name is given to the ratio of radiative relaxation events over the total of all relaxation processes for a fluorophore?","a.ax":["fluorescence quantum yield"]}},
