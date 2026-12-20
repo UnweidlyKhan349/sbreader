@@ -185,6 +185,7 @@ const cmds = {
             }
           }
         } else {
+          if (m[2] === 's') { const to = m[3].split('|')[0].trim().toLowerCase(); if (!SUBJECTS.has(to) || to === q.subject) continue; }
           let want = 'rm', why = m[3];
           if (m[2] === 'q') { const k = m[3].lastIndexOf(']|'); want = 'q=' + (k >= 0 ? m[3].slice(0, k + 1) : m[3]); why = k >= 0 ? m[3].slice(k + 2) : ''; }
           else if (m[2] === 'a' || m[2] === 's') { const k = m[3].indexOf('|'); want = m[2] + '=' + (k >= 0 ? m[3].slice(0, k) : m[3]).trim(); why = k >= 0 ? m[3].slice(k + 1) : ''; }
@@ -214,7 +215,9 @@ const cmds = {
       const F = new Map(), typed = new Map();
       for (const l of fs.readFileSync(vin, 'utf8').split('\n')) {
         const p = l.split(' | ');
-        if (p[0] === 'F') { const m = l.match(/ \| FINDING: (.*?) \| WHY: (.*)$/); F.set(+p[1], { want: m ? m[1] : '', why: m ? m[2].replace(/\|/g, '/').trim() : '', line: l, seen: false }); }
+        // A question can have a subject move beside a key or text finding, so
+        // each id holds its findings in order.
+        if (p[0] === 'F') { const m = l.match(/ \| FINDING: (.*?) \| WHY: (.*)$/); if (!F.has(+p[1])) F.set(+p[1], []); F.get(+p[1]).push({ want: m ? m[1] : '', why: m ? m[2].replace(/\|/g, '/').trim() : '', line: l, seen: false }); }
         if (p[0] === 'A' || p[0] === 'N') {
           const t = l.slice(l.lastIndexOf(' | TYPED: ') + 10).split(';;').map((x) => x.trim()).filter(Boolean);
           const key = p[0] + p[1]; typed.set(key, (typed.get(key) || []).concat(t));
@@ -226,12 +229,16 @@ const cmds = {
       const isList = (l) => /^\d+\|(?:ac|rj)\|/.test(l.trim());
       const keyChanged = new Set(), settled = new Set();
       for (const l of [...vlines.filter((x) => !isList(x)), ...vlines.filter(isList)]) {
-        const m = l.trim().match(/^(\d+)\|(a|rm|q|s|drop|rmac|ac|rj)\|(.*)$/);
+        const m = l.trim().match(/^(\d+)\|(a|rm|q|s|keep|drop|rmac|ac|rj)\|(.*)$/);
         if (!m) { if (l.trim()) c.bad++; continue; }
         const id = +m[1], act = m[2], val = m[3].trim(), q = by.get(id);
         if (!q) { c.bad++; continue; }
         let fix = null;
-        if ((act === 'ac' || act === 'rj') && F.has(id) && /^(?:a=|rm)/.test(F.get(id).want) && !settled.has(id)) { c.held = (c.held || 0) + 1; continue; }
+        // The finding this decision answers: a subject move for `s` (agreed) or `keep` (the
+        // subject stays), otherwise the first open key, removal or text finding.
+        const open = (F.get(id) || []).filter((x) => !x.seen);
+        const pick = () => (act === 's' || act === 'keep' ? open.find((x) => x.want.startsWith('s=')) : open.find((x) => !x.want.startsWith('s=')));
+        if ((act === 'ac' || act === 'rj') && (F.get(id) || []).some((x) => /^(?:a=|rm)/.test(x.want)) && !settled.has(id)) { c.held = (c.held || 0) + 1; continue; }
         if (act === 'ac' || act === 'rj') {
           const list = typed.get((act === 'ac' ? 'A' : 'N') + id) || [];
           const hit = list.find((t) => t === val) || list.find((t) => norm(t) === norm(val));
@@ -241,11 +248,13 @@ const cmds = {
           const hit = (q.answer.accept || []).find((t) => norm(t) === norm(val));
           if (!hit) { c.bad++; continue; }
           fix = `${id}|rmac|${hit}`; c.rmac++;
-          if (F.has(id)) F.get(id).seen = true;
+          const f = open.find((x) => !x.want.startsWith('s='));
+          if (f) f.seen = true;
         } else {
-          const f = F.get(id);
+          const f = pick();
           if (!f) { disp.push(`NEW (verifier only) ${l.trim()} || ${line(q)}`); c.disputed++; continue; }
           f.seen = true;
+          if (act === 'keep') { c.dropped++; continue; }
           if (act === 'drop') { c.dropped++; if (!/\bALSO\b|accept/i.test(f.line.split(' | WHY: ')[1] || '')) settled.add(id); continue; }
           const wantAct = f.want === 'rm' ? 'rm' : f.want[0];
           const wantVal = f.want === 'rm' ? '' : f.want.slice(2);
@@ -280,7 +289,7 @@ const cmds = {
         }
         if (fix && !have.has(fix)) { out.push(fix); have.add(fix); }
       }
-      for (const [, f] of F) if (!f.seen) c.unanswered++;
+      for (const [, fs_] of F) for (const f of fs_) if (!f.seen) c.unanswered++;
     }
     if (out.length) fs.appendFileSync(fixes, out.join('\n') + '\n');
     if (disp.length) fs.appendFileSync(disputed, disp.join('\n') + '\n');
