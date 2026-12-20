@@ -13,7 +13,10 @@
    A tournament with questions that aren't played (data/removed/<slug>.json:
    in its set list, never played) also gets `all`, the Set List's packets,
    toss-ups and bonuses counting every question, `removed`, how many, and `rv`, the
-   file's stamp; one with none has neither.
+   file's stamp; one with none has neither. One whose packets print a
+   subject other than the bank's for some questions
+   (data/packet-subjects/<slug>.json, tools/packet-subjects.js) gets `ps`,
+   that file's stamp.
 
      node tools/meta-counts.js            rewrite data/meta.json
      node tools/meta-counts.js --check    exit 1 if anything is out of date */
@@ -63,7 +66,7 @@ function expectedMeta(meta) {
   const bank = new Map(readBank(meta).map((b) => [b.slug, b.packets]));
   const tournaments = meta.tournaments.map((t) => {
     const out = { ...t, ...countsFor(bank.get(t.slug) || [], t.name), v: fileStamp(`data/bank/${t.slug}.json`) };
-    delete out.removed; delete out.rv; delete out.all;
+    delete out.removed; delete out.rv; delete out.all; delete out.ps;
     const removed = removedCount(t.slug);
     if (removed) {
       out.removed = removed; out.rv = fileStamp(`data/removed/${t.slug}.json`);
@@ -73,6 +76,9 @@ function expectedMeta(meta) {
       const all = countsFor((bank.get(t.slug) || []).concat(JSON.parse(fs.readFileSync(rfile, 'utf8'))), t.name);
       out.all = { packets: all.packets, tossups: all.tossups, bonuses: all.bonuses };
     }
+    // The subjects its packets print where the bank files a question
+    // under another (tools/packet-subjects.js), for the set pages.
+    if (fs.existsSync(path.join(ROOT, 'data', 'packet-subjects', t.slug + '.json'))) out.ps = fileStamp(`data/packet-subjects/${t.slug}.json`);
     return out;
   });
   return {
@@ -122,7 +128,7 @@ if (require.main === module) {
   const text = fs.readFileSync(META, 'utf8');
   const meta = JSON.parse(text);
   const next = expectedMeta(meta);
-  const stale = meta.tournaments.filter((t, i) => ['count', 'tossups', 'bonuses', 'packets', 'v', 'removed', 'rv'].some((k) => t[k] !== next.tournaments[i][k]) || JSON.stringify(t.all) !== JSON.stringify(next.tournaments[i].all));
+  const stale = meta.tournaments.filter((t, i) => ['count', 'tossups', 'bonuses', 'packets', 'v', 'removed', 'rv', 'ps'].some((k) => t[k] !== next.tournaments[i][k]) || JSON.stringify(t.all) !== JSON.stringify(next.tournaments[i].all));
   if (meta.bankIndex !== next.bankIndex) stale.push({ slug: 'index.json' });
   if (meta.bankAliases !== next.bankAliases) stale.push({ slug: 'aliases.json' });
   if (meta.totalQuestions !== next.totalQuestions) stale.push({ slug: 'totalQuestions' });

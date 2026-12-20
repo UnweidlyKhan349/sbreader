@@ -466,9 +466,12 @@
   SBData.questionTextHTML = questionTextHTML;
 
   // The header line alone ("TOSS-UP Physics Short Answer" and a newline).
+  // On the set and packet pages a question carries packetSubject, the
+  // subject its packet prints when the bank files it under another
+  // (SBData.loadPacketSubjects), and the header shows that.
   function readoutHeaderHTML(q) {
     const kind = isVisualBonus(q) ? 'VISUAL BONUS' : q.qtype === 'bonus' ? 'BONUS' : 'TOSS-UP';
-    return `<span class="fw-semibold">${kind}</span> ${escapeHtml(subjectLabel(q.subject))} <i>${escapeHtml(FORMAT_LABELS[q.format] || q.format || '')}</i>\n`;
+    return `<span class="fw-semibold">${kind}</span> ${escapeHtml(q.packetSubject || subjectLabel(q.subject))} <i>${escapeHtml(FORMAT_LABELS[q.format] || q.format || '')}</i>\n`;
   }
   SBData.readoutHeaderHTML = readoutHeaderHTML;
   function readoutHTML(q) {
@@ -1123,6 +1126,21 @@
     return expandTournament(t, packets).map((q) => Object.assign(q, { removed: reasons.get(q.id) || 'Not played' }));
   }
   SBData.expandRemoved = expandRemoved;
+
+  // The subjects a tournament's packets print where the bank files a
+  // question under another one (data/packet-subjects/<slug>.json, written by
+  // tools/packet-subjects.js; December 20, 2026), set on each question as
+  // packetSubject, for the set and packet pages, which follow the packets.
+  // Play, Multiplayer and the Database show the bank's subject. Offline and
+  // not saved, the questions keep the bank's subject.
+  SBData.applyPacketSubjects = function (questions, labels) {
+    questions.forEach((q) => { if (labels && labels[q.id]) q.packetSubject = labels[q.id]; });
+    return questions;
+  };
+  SBData.loadPacketSubjects = function (t) {
+    if (!t || !t.ps) return Promise.resolve({});
+    return fetchJson('data/packet-subjects/' + t.slug + '.json?v=' + t.ps).then((x) => x || {}, () => ({}));
+  };
 
   SBData.loadSet = function (slug) {
     return SBData.loadMeta().then((meta) => {

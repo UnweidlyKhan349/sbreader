@@ -6,6 +6,10 @@
 // (data/removed/, SBData.loadRemoved) too, shown and counted like the rest
 // (until December 1, 2026 they were dimmed, with why, in a column of their
 // own).
+// Each question's header names the subject its packet prints, even where
+// the bank files it under another (data/packet-subjects/; December 20,
+// 2026): a question the packet printed as General Science reads General
+// Science here, and Biology in Play.
 // The deployed site has a page at each of those addresses, built by
 // tools/build-pages.js from set.html and packet.html, with the content
 // already in the HTML (for search engines) and data-set / data-packet on
@@ -90,9 +94,11 @@
     });
   }
 
-  SBData.loadSet(slug).then((t) => (t ? SBData.loadRemoved(t).then((removed) => [t, removed]) : [null])).then(([t, removed]) => {
+  SBData.loadSet(slug).then((t) => (t ? Promise.all([t, SBData.loadRemoved(t), SBData.loadPacketSubjects(t)]) : [null])).then(([t, removed, printed]) => {
     if (!t) { fail('No set with that name.'); return; }
     const packets = SBPlay.packetsOf(t.slug, removed);
+    // Each question's subject as its packet prints it (December 20, 2026).
+    packets.forEach((p) => SBData.applyPacketSubjects(p.questions, printed));
     if (isPacket) renderPacket(t, packets, packetNum);
     else renderSet(t, packets);
   }).catch((err) => fail(SBData.loadErrorText(err)));

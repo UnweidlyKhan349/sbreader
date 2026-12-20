@@ -29,7 +29,7 @@ As of November 25, 2026 (106,366 questions, every source fetched): **45.0%** com
 | `corrections/<slug>.json` | One line per question, per packet, in bank order: `{"i": id, "m": parsed record (-1: none), "set": {field: value}, "del": [field], "order": [...]}`. Fields are top-level keys, or `a.t`, `a.l`, `a.ac`, `a.rj`, `c.W` … `c.Z`. |
 | `fetch.js` | Step 1. How each kind of link is fetched is in its header comment. |
 | `extract.js` | Step 2. |
-| `parse.js` | Packet text, and isobowl's and scibowldb's structured records, to question records. |
+| `parse.js` | Packet text, and isobowl's and scibowldb's structured records, to question records. Each record also has `ps`, the subject label as the packet prints it ("GENERAL SCIENCE", "BIOL"), which the bank doesn't take (`build.js` copies only the question fields) and `tools/packet-subjects.js` reads for the set pages. |
 | `build.js` | Step 3: matching, corrections, rebuilding, the report. |
 | `lib/` | Shared paths, a small zip reader for Office files, and a reader for old binary Word files (`doc.js`). |
 

@@ -132,6 +132,10 @@ function build(outDir) {
     const removedFile = path.join(ROOT, 'data', 'removed', t.slug + '.json');
     const removed = fs.existsSync(removedFile) ? SBData.expandRemoved(t, JSON.parse(fs.readFileSync(removedFile, 'utf8'))) : [];
     const packets = SBPlay.packetsOf(t.slug, removed);
+    // The subjects the packets print (as js/set-pages.js shows them).
+    const printedFile = path.join(ROOT, 'data', 'packet-subjects', t.slug + '.json');
+    const printed = fs.existsSync(printedFile) ? JSON.parse(fs.readFileSync(printedFile, 'utf8')) : {};
+    packets.forEach((p) => SBData.applyPacketSubjects(p.questions, printed));
     const dir = path.join(outDir, 'sets', t.slug);
     fs.mkdirSync(dir, { recursive: true });
     const level = t.level === 'ms' ? 'middle school' : 'high school';

@@ -151,6 +151,7 @@ function parsePacketText(text, opts = {}) {
     stem = stem.replace(/^[ \t]*[-–—:][ \t]*/, '');
     const rec = { qt, n: h.n != null ? h.n : counts[qt], s: subjectKey(h.subject) || 'energy', f, q: clean(stem.replace(/\f/g, ' ')), a: parseAnswer(answer, c) };
     if (c) rec.c = c;
+    rec.ps = h.subject;
     if (opts.pages) rec.pg = (src.slice(0, h.numAt).match(/\f/g) || []).length + 1;
     if (opts.lines) rec.pg = src.slice(0, h.numAt).split('\n').length;
     out.push(rec);
@@ -194,6 +195,7 @@ function parseIsobowl(data) {
         if (x.correctChoice) { rec.a.l = x.correctChoice; rec.a.t = rec.c[x.correctChoice] || rec.a.t; }
       }
       if (x.accept) rec.a.ac = String(x.accept).split(/\s*;\s*/).map((y) => clean(latexToText(y))).filter(Boolean);
+      if (x.subject) rec.ps = String(x.subject).replace(/_/g, ' ');
       if (x.doNotAccept) rec.a.rj = String(x.doNotAccept).split(/\s*;\s*/).map((y) => clean(latexToText(y))).filter(Boolean);
       return rec;
     });
@@ -218,6 +220,7 @@ function parseScibowldb(data) {
       }
       const rec = { qt, s: subjectKey(x.category) || 'energy', f: mc ? 'MC' : 'SA', q: clean(q), a: parseAnswer(String(x[qt + '_answer'] || ''), c) };
       if (c) rec.c = c;
+      if (x.category) rec.ps = String(x.category);
       out.set(`${qt}/${x.id}`, rec);
     }
   }
@@ -243,6 +246,7 @@ function parseJsonList(list) {
       rec.c = { W: clean(x.W), X: clean(x.X), Y: clean(x.Y), Z: clean(x.Z) };
       if (x.letter) rec.a.l = String(x.letter).toUpperCase();
     }
+    if (x.subject) rec.ps = String(x.subject);
     return rec;
   });
 }
