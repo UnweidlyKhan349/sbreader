@@ -12,7 +12,8 @@
      node tools/keycheck.js done   <dir> <n> [n...]       mark chunk n's ids as checked
 
    Files in <dir>: in_<n>.txt (one question per line), out_<n>.txt (an agent's
-   findings), fixes.txt (id|action|value, edited by hand as needed),
+   findings, subject moves `id|s|bio` included since December 20, 2026),
+   fixes.txt (id|action|value, edited by hand as needed),
    fixes.done (lines already applied). */
 const fs = require('fs');
 const path = require('path');
@@ -22,6 +23,7 @@ const ROOT = path.join(__dirname, '..');
 const CHECKED = path.join(ROOT, 'docs', 'audit', 'checked-ids.txt');
 const SCHOOL = new Set(['mira-loma-question-database', 'stuyvesant-question-bank', 'tycho-practice-rounds', 'evan-zhong-study-sets']);
 const pad = (n) => String(n).padStart(3, '0');
+const SUBJECTS = new Set(['bio', 'chem', 'phys', 'math', 'ess', 'energy']);
 
 function corpus() {
   const { loadCorpus } = require(path.join(ROOT, 'tests', 'helpers.js'));
@@ -114,12 +116,18 @@ const cmds = {
       if (!fs.existsSync(f)) { console.log('no findings file for chunk', n); continue; }
       for (const l of fs.readFileSync(f, 'utf8').split('\n')) {
         if (!l.trim()) continue;
-        const m = l.match(/^(\d+)\|(a|rm|q)\|(.*)$/);
+        const m = l.match(/^(\d+)\|(a|rm|q|s)\|(.*)$/);
         if (!m) { reject('BAD LINE', l); continue; }
         const id = +m[1], act = m[2], q = by.get(id);
         if (!q) { reject('NO SUCH ID', l); continue; }
         let fix;
         if (act === 'rm') fix = `${id}|rm|`;
+        else if (act === 's') {
+          const to = m[3].split('|')[0].trim().toLowerCase();
+          if (!SUBJECTS.has(to)) { reject('NOT A SUBJECT', l); continue; }
+          if (to === q.subject) { reject('SAME SUBJECT', l); continue; }
+          fix = `${id}|s|${to}`;
+        }
         else if (act === 'q') {
           const k = m[3].lastIndexOf(']|');
           let arr; try { arr = JSON.parse(k >= 0 ? m[3].slice(0, k + 1) : m[3]); } catch (e) { reject('BAD JSON', l); continue; }
@@ -163,7 +171,7 @@ const cmds = {
       const F = [], A = new Map(), N = [];
       const also = (q) => ((q.answer.accept || []).length ? ' | ALSO: ' + q.answer.accept.join('; ') : ' | ALSO: (none)');
       for (const l of fs.readFileSync(f, 'utf8').split('\n')) {
-        const m = l.match(/^(\d+)\|(a|rm|q|alt|not)\|(.*)$/);
+        const m = l.match(/^(\d+)\|(a|rm|q|s|alt|not)\|(.*)$/);
         if (!m) continue;
         const q = by.get(+m[1]);
         if (!q) continue;
@@ -179,7 +187,7 @@ const cmds = {
         } else {
           let want = 'rm', why = m[3];
           if (m[2] === 'q') { const k = m[3].lastIndexOf(']|'); want = 'q=' + (k >= 0 ? m[3].slice(0, k + 1) : m[3]); why = k >= 0 ? m[3].slice(k + 2) : ''; }
-          else if (m[2] === 'a') { const k = m[3].indexOf('|'); want = 'a=' + (k >= 0 ? m[3].slice(0, k) : m[3]); why = k >= 0 ? m[3].slice(k + 1) : ''; }
+          else if (m[2] === 'a' || m[2] === 's') { const k = m[3].indexOf('|'); want = m[2] + '=' + (k >= 0 ? m[3].slice(0, k) : m[3]).trim(); why = k >= 0 ? m[3].slice(k + 1) : ''; }
           else why = m[3].replace(/^\|/, '');
           F.push(`F | ${line(q).replace('ALSO ACCEPTED:', 'ALSO:')} | FINDING: ${want} | WHY: ${why}`);
         }
@@ -218,7 +226,7 @@ const cmds = {
       const isList = (l) => /^\d+\|(?:ac|rj)\|/.test(l.trim());
       const keyChanged = new Set(), settled = new Set();
       for (const l of [...vlines.filter((x) => !isList(x)), ...vlines.filter(isList)]) {
-        const m = l.trim().match(/^(\d+)\|(a|rm|q|drop|rmac|ac|rj)\|(.*)$/);
+        const m = l.trim().match(/^(\d+)\|(a|rm|q|s|drop|rmac|ac|rj)\|(.*)$/);
         if (!m) { if (l.trim()) c.bad++; continue; }
         const id = +m[1], act = m[2], val = m[3].trim(), q = by.get(id);
         if (!q) { c.bad++; continue; }
@@ -255,6 +263,9 @@ const cmds = {
             let x, y; try { x = JSON.parse(val); y = JSON.parse(wantVal); } catch (e) { agree = false; }
             agree = agree && Array.isArray(x) && Array.isArray(y) && x.length === 2 && x[0] === y[0] && norm(x[1]) === norm(y[1]) && q.question.includes(x[0]);
             if (agree) fix = `${id}|q|${JSON.stringify(y)}`;
+          } else if (agree && act === 's') {
+            agree = val.toLowerCase() === wantVal.trim().toLowerCase() && SUBJECTS.has(val.toLowerCase()) && val.toLowerCase() !== q.subject;
+            if (agree) fix = `${id}|s|${val.toLowerCase()}`;
           } else if (agree) fix = `${id}|rm|${f.why}`;
           // both readers say the question is wrong but not how to fix it: it goes
           if (!agree && (act === 'a' || act === 'rm') && (wantAct === 'a' || wantAct === 'rm')) {
@@ -277,6 +288,7 @@ const cmds = {
   },
 
   // fixes.txt lines: id|rm|<why>   id|a|<new key or MC letter>   id|q|["old","new"] (in the question, or a choice)   id|ac|<extra accepted answer>
+  // id|s|<subject> (filed there through tools/subject-apply.js, which keeps data/subject-overrides.json in step)
   // A removed question isn't deleted: it moves to its tournament's
   // data/removed/<slug>.json with the reason (`x`), so the set list keeps it.
   apply(dir) {
@@ -286,7 +298,7 @@ const cmds = {
     let a = JSON.parse(fs.readFileSync(flat, 'utf8'));
     const done = new Set(fs.existsSync(doneFile) ? fs.readFileSync(doneFile, 'utf8').split('\n') : []);
     const by = new Map(a.map((r) => [r.i, r]));
-    const rm = new Map(); let n = 0, bad = 0;
+    const rm = new Map(); const moves = []; let n = 0, bad = 0;
     const touched = new Set();   // the tournaments whose questions change
     for (const l of fs.readFileSync(fixes, 'utf8').split('\n')) {
       if (!l || l[0] === '#' || done.has(l)) continue;
@@ -295,7 +307,10 @@ const cmds = {
       const fail = (why) => { bad++; console.log(why, l.slice(0, 140)); };
       if (!r) { fail('MISSING'); continue; }
       if (act === 'rm') rm.set(id, val.trim() || 'Wrong or unusable: a wrong key, broken text or no single right answer');
-      else if (act === 'a') {
+      else if (act === 's') {
+        if (!SUBJECTS.has(val.trim())) { fail('NOT A SUBJECT'); continue; }
+        moves.push({ id, to: val.trim() });
+      } else if (act === 'a') {
         if (r.f === 'MC') { if (!/^[WXYZ]$/.test(val) || !r.c[val]) { fail('BAD MC KEY'); continue; } r.a = { t: r.c[val], l: val }; }
         else { const o = { t: val }; if (r.a.rj) o.rj = r.a.rj; r.a = o; }   // old alternates went with the old key
       } else if (act === 'ac' || act === 'rj' || act === 'rmac') {
@@ -329,6 +344,13 @@ const cmds = {
     fs.writeFileSync(doneFile, [...done].join('\n'));
     console.log(`applied ${n} (removed ${rm.size}), could not apply ${bad}; bank is ${a.length}`);
     run('node', ['tools/bank.js', 'pack', flat]);
+    const live = moves.filter((mv) => !rm.has(mv.id));
+    if (live.length) {
+      const mf = path.join(dir, 'subject-moves.json');
+      fs.writeFileSync(mf, JSON.stringify(live));
+      console.log('subjects:', run('node', ['tools/subject-apply.js', mf]).trim());
+      run('node', ['tools/bank.js', 'unpack', flat]);   // the flat copy below must carry the new subjects
+    }
     console.log(run('python3', ['tools/keycheck_sync.py']).trim());
     // A repaired practice-set question can become a word-for-word copy: remove it, with an alias to the kept one.
     const pairs = copies();

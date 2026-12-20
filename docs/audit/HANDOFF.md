@@ -90,7 +90,9 @@ Since December 8, 2026, every ingestion gets this full audit before it is finish
 1. Ingest as usual (`tools/ingest/`, `docs/audit/INGEST-INSTRUCTIONS.md`), then `node tools/keycheck.js status` to see the new unchecked questions.
 2. Cut them into chunks in a fresh scratch directory (`node tools/keycheck.js chunks <dir> all 300`) and run them through the waves above: reviewer, `verify`, verifier, `collect`, read `disputed.txt`, `apply`, `done`.
 3. Visual questions too: the reviewer and the verifier open each question's image (`data/img/…`, listed in the record's `im`) and read the question with it, checking that the picture is there, is the right one, and that the key matches what it shows.
-4. Add the wave to the trail files and a sentence to the ingestion's entry in `docs/data-history.md` (questions read, removed, keys fixed, accepts added).
+4. Subjects too (since December 20, 2026, the owner's rule): the reviewer checks each question's subject and proposes a move with an `id|s|SUBJECT|reason` line, the verifier agrees with `id|s|SUBJECT` or drops it, and `apply` files the question there through `tools/subject-apply.js`, which writes the `"printed→filed"` override when the packet printed another science. A reputable tournament's printed science (isobowl.com's, MIT's, Stanford's, the DOE's) is trusted unless the question is unmistakably another science.
+5. Easy, obvious fixes are made, not left out: a wrong key with one clear right answer is corrected (`a`), a slip in the wording repaired (`q`).
+6. Add the wave to the trail files and a sentence to the ingestion's entry in `docs/data-history.md` (questions read, removed, keys fixed, accepts added, subjects moved), and tell the owner every judgment call: each subject move, each key changed on a reader's reasoning, each question left as it was although a reader doubted it.
 
 ## Repo rules
 
