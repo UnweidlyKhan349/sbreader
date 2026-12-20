@@ -67814,3 +67814,200 @@
 94233|alt|refracting uses lenses, reflecting uses mirrors ;; refractors lenses, reflectors mirrors ;; refractor uses a lens and reflector uses a mirror
 94233|not|refractors use mirrors, reflectors use lenses
 113544|alt|potential energy due to height ;; stored energy due to height ;; energy due to position in a gravitational field
+# MOOSE 2026 MS and ISOBowl Invitational 2026 Round Robin 1, new from isobowl.com (December 20, 2026)
+126688|alt|chloroplasts
+126690|alt|ribosomes
+126690|not|endoplasmic reticulum ;; mitochondria
+126702|alt|central dogma of molecular biology
+126703|not|1, 2, 3 ;; 2
+126749|alt|O2 ;; oxygen gas
+126780|alt|cancers
+126862|alt|galactose and glucose
+126862|not|glucose and fructose ;; glucose
+126863|alt|bilateral symmetry
+126863|not|radial
+126886|alt|cell walls
+126896|alt|keystone
+126898|alt|invasive
+126920|alt|plasmid
+126933|alt|CO2
+126954|not|spores
+126966|not|seed
+126988|alt|Fe
+126988|not|copper
+127000|not|commensalism ;; parasitism
+127024|alt|rod cells
+127024|not|cones
+127025|not|Batesian
+127036|alt|SR
+127070|alt|CH4
+127070|not|carbon dioxide ;; methanol
+127082|not|biennial ;; perennial
+127128|alt|mitochondrial DNA ;; mtDNA
+127128|not|nuclear DNA
+127209|alt|transmembrane proteins
+127218|alt|the rumen
+127231|alt|zero ;; 0%
+127231|not|0.25 ;; 0.5
+127323|not|11
+127334|alt|fimbria
+127346|alt|HGT
+126680|alt|mol
+126681|alt|electrons
+126689|alt|C
+126693|alt|combustion reaction
+126704|alt|one
+126727|not|sodium sulfite ;; sodium sulfide
+126735|alt|ductile
+126762|alt|neutrons
+126809|alt|precipitate ;; precipitation reaction
+126809|not|dissolution
+126826|alt|hydrogen sulfide gas
+126826|not|sulfur dioxide
+126842|alt|18 degrees Fahrenheit ;; 18 F
+126842|not|50 ;; 33
+126864|alt|Ea
+126864|not|free energy
+126876|alt|3
+126876|not|5.0 ;; 2.0
+126889|alt|Kekule ;; Friedrich August Kekule
+126923|alt|metalloid ;; semimetals
+126946|alt|41.2 g
+126981|alt|gas pressure
+126981|not|temperature
+126797|alt|2 x 10^24 ;; 2e24
+127010|alt|1 ;; plus 1
+127010|not|-1
+127014|alt|0.5 L
+127027|alt|sp2
+127027|not|sp3 ;; sp
+127038|alt|+1 ;; plus 1
+127049|alt|Paschen series
+127049|not|Balmer ;; Lyman
+127073|alt|see-saw ;; seesaw geometry
+127073|not|square planar ;; tetrahedral
+127085|alt|Le Chatelier ;; Le Chatelier's
+127094|alt|retarder ;; negative catalyst
+127094|not|catalyst
+127107|not|109
+127118|alt|chlorine ;; Cl2 gas
+127118|not|sodium
+127127|alt|O
+127127|not|hydrogen
+127131|alt|third law
+127131|not|second law of thermodynamics
+127149|alt|Maillard
+127173|alt|methane
+127223|alt|alcohol
+127245|alt|300 g/mol
+127256|alt|Tollens reagent ;; Tollens
+127268|alt|overvoltage
+127290|not|Fermi surface
+127303|alt|1.3 x 10^-5 ;; 1.3e-5
+127324|alt|negative 2 ;; -2
+127324|not|2 ;; -1
+127337|alt|5/2 ;; 5 to 2
+127337|not|2:5
+127360|alt|chelation
+126993|alt|96 J/K
+126701|alt|base 2 ;; binary
+126701|not|10 ;; 16
+126700|not|1024
+126747|alt|quantum bit ;; qbit
+126839|alt|vibe coding
+126931|alt|bitflip ;; single event upset
+126977|alt|transistors
+127022|alt|FIFO queue
+127022|not|stack
+127207|alt|kalman
+127344|alt|prefix sums ;; prefix sum array ;; cumulative sum
+127344|not|suffix sum
+127226|a|Red dwarfs|Bottom right of the HR diagram is cool dim M-type red dwarfs; brown dwarfs and K-type stars are wrong accepts
+126697|alt|AU ;; astronomical units
+126721|alt|accumulation zone ;; zone of net accumulation
+126721|not|zone of ablation
+126776|alt|spring tides
+126776|not|neap tide
+126800|alt|Na+ ;; sodium ion
+126800|not|chloride ;; magnesium
+126834|alt|nickel and iron ;; Fe and Ni
+126834|not|iron ;; nickel
+126914|alt|Coriolis ;; Coriolis force effect
+126914|not|Ekman transport
+126951|alt|binary star ;; binary system
+126989|alt|iceberg calving ;; ice calving
+127006|alt|pahoehoe lava
+127006|not|aa
+127052|alt|shepherd satellite ;; shepherding moon
+127076|not|100
+127110|alt|Wien's displacement law ;; Wien displacement law
+127110|not|Stefan-Boltzmann law ;; Planck's law
+127122|alt|geodynamo ;; dynamo
+127144|alt|Roche's limit ;; Roche radius
+127144|not|Hill sphere ;; Roche lobe
+127157|alt|latent heat of condensation
+127157|not|sensible heat
+127203|not|gabbro ;; basalt
+127227|alt|beryllium 8 ;; 8Be
+127237|alt|ring galaxy
+127282|alt|paternoster lake ;; paternoster
+127282|not|tarn
+127294|alt|bajadas
+127295|alt|dredge-up
+127306|alt|frame-dragging ;; Lense-Thirring
+127328|alt|embryonic stage
+126699|alt|commutative property ;; commutative
+126733|not|96
+126745|not|5.6 ;; 5
+126769|alt|80pi ;; 80 pi
+126778|alt|2, 7 ;; x=2, x=7 ;; 7 and 2
+126779|alt|1.25
+126790|not|3/11
+126895|alt|4sqrt(3) ;; 4*sqrt(3) ;; 4 root 3
+126928|alt|9/25
+127067|alt|sqrt(43) ;; sqrt 43
+127204|alt|infinite ;; infinity
+127204|not|pi
+127216|alt|0.6
+127216|not|5/13 ;; 4/5
+127238|alt|0.5
+127253|alt|28.8 percent ;; 36/125
+127262|not|1/4 ;; 1/2
+127275|alt|0.333
+127275|not|1/2
+127320|alt|2sqrt(3289)/23 ;; sqrt(13156)/23
+127354|not|4
+126695|alt|gravitational force ;; gravitation
+126713|alt|Newton's third law ;; third law of motion ;; action-reaction
+126713|not|Newton's 2nd law ;; Newton's 1st law
+126718|alt|aerodynamic lift
+126798|alt|springs ;; a spring
+126810|alt|alpha, beta, gamma ;; 1 2 3
+126811|not|constructive interference ;; resonance
+126845|alt|Ohm's law ;; V=IR ;; Ohms law
+126866|alt|force and momentum ;; momentum and force
+126867|alt|momentum change ;; change of momentum
+126912|alt|general theory of relativity ;; GR
+126936|alt|law of refraction ;; Snell
+126937|alt|young's modulus ;; youngs modulus ;; modulus of elasticity
+126937|not|bulk modulus ;; shear modulus
+126942|not|superfluidity
+126958|alt|brownian movement
+126965|alt|cerenkov radiation ;; cherenkov effect
+126982|alt|microwave, infrared, ultraviolet
+127029|alt|4sqrt(5) ;; 4*sqrt(5) ;; 8.94
+127050|alt|TIR ;; total internal reflection
+127051|alt|10pi ;; 31.4
+127063|alt|uncertainty principle ;; heisenberg uncertainty principle
+127172|alt|Faraday's law of induction ;; Faraday law
+127172|not|Lenz's Law ;; Ampere's Law
+127200|alt|Lagrangian points ;; L points
+127212|alt|Gauss's law for magnetism ;; Gauss law for magnetism
+127224|alt|Re
+127264|alt|scotch tape ;; scotch tape method
+127270|not|Peltier effect ;; Hall effect
+127271|alt|omega/17 ;; w/17
+127286|alt|Hohmann transfer orbit
+127293|alt|Maxwells demon
+127339|alt|0.25 ;; 1 to 4
+127362|alt|selectron

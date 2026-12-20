@@ -1,0 +1,6 @@
+[
+{"rl":"Double Elimination 1","r":6,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=6","q":[
+{"i":126930,"s":"energy","f":"MC","qt":"tossup","n":12,"q":"In which of the following languages was the recent Claude-assisted proof of the Riemann Hypothesis written?","a":{"t":"Lean","l":"Z"},"c":{"W":"Javascript","X":"Python","Y":"Markdown","Z":"Lean"},"x":"Answer depends on when it was written (\"recent\" proof) and rests on a claimed event that cannot be verified."}]},
+{"rl":"Double Elimination 3","r":8,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=8","q":[
+{"i":127008,"s":"math","f":"SA","qt":"tossup","n":5,"q":"By name or number, rank the following numbers by increasing value: 1) The sum of all prime numbers less than 100; 2) The sum of all rational numbers less than 100; 3) The sum of all positive integers less than 100","a":{"t":"2, 1, 3"},"x":"Key is not well defined: the sum of all rational numbers less than 100 diverges (no finite value), so the ranking 2, 1, 3 depends on an informal reading."}]}
+]

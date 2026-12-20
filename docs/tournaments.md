@@ -49,6 +49,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | IGNIS 2022 | 717 |  | hs |
 | ISBI 2025 | 331 |  | hs |
 | ISBL 2024 | 289 |  | hs |
+| ISOBowl Invitational 2026 | 48 |  | hs |
 | LADWP 2023 | 37 |  | hs |
 | Lexington Biology Bowl 2026 | 440 |  | hs |
 | Lexington HS 2020-21 | 773 |  | hs |
@@ -70,6 +71,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | MIT MS Study Guides | 34 |  | ms |
 | MNSBT 2024 | 647 |  | hs |
 | MOOSE 2021 | 407 |  | ms |
+| MOOSE 2026 MS | 642 |  | ms |
 | MOSFET 2 | 504 |  | hs |
 | MOSFET 2024 | 599 |  | hs |
 | Mosfet1 | 586 |  | hs |
@@ -119,4 +121,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 368 | 5 | hs |
 | WSBT | 453 | 22 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (115)** | **107,026** | **593** | |
+| **Total (117)** | **107,716** | **593** | |

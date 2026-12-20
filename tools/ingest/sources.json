@@ -2489,6 +2489,8 @@
     {"rl":"Replacements SE2","r":5,"u":"https://oly.mehvix.com/pdfs/scibowl/ISBL/ALL%20Replacements.pdf","n":8},
     {"rl":"Replacements SE3","r":6,"u":"https://oly.mehvix.com/pdfs/scibowl/ISBL/ALL%20Replacements.pdf","n":8},
     {"rl":"Replacement","r":null,"u":"https://oly.mehvix.com/pdfs/scibowl/ISBL/ALL%20Replacements.pdf","n":3}]},
+  {"slug":"isobowl-invitational-2026","name":"ISOBowl Invitational 2026","packets":[
+    {"rl":"Round Robin 1","r":1,"u":"https://isobowl.com/premier/tournaments/isobowl-invitational-tournament?round=1","n":48}]},
   {"slug":"ladwp-2023","name":"LADWP 2023","packets":[
     {"rl":"Finals (reconstructed)","r":null,"u":"https://speriphery.com/query","n":37}]},
   {"slug":"lexington-biology-bowl-2026","name":"Lexington Biology Bowl 2026","packets":[
@@ -3516,6 +3518,21 @@
     {"rl":"Round 7","r":7,"u":"https://speriphery.com/query","n":8},
     {"rl":"Round 8","r":8,"u":"https://speriphery.com/query","n":7},
     {"rl":"Round 9","r":9,"u":"https://speriphery.com/query","n":4}]},
+  {"slug":"moose-2026-ms","name":"MOOSE 2026 MS","packets":[
+    {"rl":"Round Robin 1","r":1,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=1","n":46},
+    {"rl":"Round Robin 2","r":2,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=2","n":46},
+    {"rl":"Round Robin 3","r":3,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=3","n":46},
+    {"rl":"Round Robin 4","r":4,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=4","n":46},
+    {"rl":"Round Robin 5","r":5,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=5","n":46},
+    {"rl":"Double Elimination 1","r":6,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=6","n":45},
+    {"rl":"Double Elimination 2","r":7,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=7","n":46},
+    {"rl":"Double Elimination 3","r":8,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=8","n":45},
+    {"rl":"Double Elimination 4","r":9,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=9","n":46},
+    {"rl":"Double Elimination 5","r":10,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=10","n":46},
+    {"rl":"Double Elimination 6","r":11,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=11","n":46},
+    {"rl":"Double Elimination 7","r":12,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=12","n":46},
+    {"rl":"Double Elimination 8","r":13,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=13","n":46},
+    {"rl":"Double Elimination 9","r":14,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=14","n":46}]},
   {"slug":"mosfet-2","name":"MOSFET 2","packets":[
     {"rl":"Round 1","r":1,"u":"https://lebot.djiang.xyz/packets/MOSFET-2/Round%201.pdf","n":44},
     {"rl":"Round 10","r":10,"u":"https://lebot.djiang.xyz/packets/MOSFET-2/Round%2010.pdf","n":45},

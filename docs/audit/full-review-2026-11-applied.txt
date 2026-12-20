@@ -26879,4 +26879,62 @@
 94233|ac|refracting uses lenses, reflecting uses mirrors
 94233|ac|refractors lenses, reflectors mirrors
 113544|ac|stored energy due to height
-113544|ac|energy due to position in a gravitational field
+113544|ac|energy due to position in a gravitational field# MOOSE 2026 MS and ISOBowl Invitational 2026 Round Robin 1, new from isobowl.com (December 20, 2026)
+126702|ac|central dogma of molecular biology
+126749|ac|oxygen gas
+127036|ac|SR
+127128|ac|mtDNA
+127346|ac|HGT
+126680|ac|mol
+126809|ac|precipitation reaction
+126826|ac|hydrogen sulfide gas
+126842|ac|18 F
+126864|ac|Ea
+126876|ac|3
+126889|ac|Friedrich August Kekule
+127073|ac|seesaw geometry
+127131|ac|third law
+127256|ac|Tollens
+127268|ac|overvoltage
+126701|ac|base 2
+126747|ac|quantum bit
+126747|ac|qbit
+127022|ac|FIFO queue
+127207|ac|kalman
+127344|ac|prefix sum array
+127337|rj|2:5
+127226|rmac|K-type
+126697|ac|AU
+126721|ac|zone of net accumulation
+126800|ac|sodium ion
+126951|ac|binary star
+126951|ac|binary system
+126989|ac|iceberg calving
+126989|ac|ice calving
+127052|ac|shepherd satellite
+127052|ac|shepherding moon
+127110|ac|Wien's displacement law
+127110|ac|Wien displacement law
+127157|ac|latent heat of condensation
+126699|ac|commutative property
+126699|ac|commutative
+127204|ac|infinite
+127320|ac|sqrt(13156)/23
+126695|ac|gravitational force
+126695|ac|gravitation
+126713|ac|third law of motion
+126718|ac|aerodynamic lift
+126867|ac|momentum change
+126867|ac|change of momentum
+126912|ac|GR
+126936|ac|law of refraction
+126958|ac|brownian movement
+126965|ac|cerenkov radiation
+126965|ac|cherenkov effect
+126982|ac|microwave, infrared, ultraviolet
+127063|ac|uncertainty principle
+127172|ac|Faraday's law of induction
+127200|ac|Lagrangian points
+127224|ac|Re
+127271|ac|w/17
+127286|ac|Hohmann transfer orbit
