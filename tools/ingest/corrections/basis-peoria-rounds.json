@@ -82,7 +82,7 @@
 {"i":1193,"m":32},
 {"i":1194,"m":33,"set":{"s":"chem","a.t":"4, 3, 1, 2","a.ac":["Argon, Oxygen, Nitrogen, Carbon"]}},
 {"i":1195,"m":34,"set":{"s":"chem"}},
-{"i":1196,"m":35,"set":{"a.t":"Sliding Filament Model","a.ax":["Sliding Filament Theory"]}},
+{"i":1196,"m":35,"set":{"a.t":"Sliding Filament Model","a.ac":["Sliding Filament Theory"]}},
 {"i":1197,"m":36,"set":{"q":"Order the following events in the order that they occur during the muscle contraction process. (1) Calcium ions bind to troponin. (2) Acetylcholine is released into the sarcolemma and binds to receptors. (3) Action potential travels down T-tubules to the sarcoplasmic reticulum, triggering the release of calcium ions. (4) Myosin heads attach to actin and perform a power stroke. (5) Sodium ion channels open, creating an action potential in the sarcolemma.","a.t":"2,5,3,1,4"}},
 {"i":1198,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1199,"m":38},

@@ -38,7 +38,7 @@
 {"i":97071,"m":35,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":97072,"m":36,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":97073,"m":37,"order":["s","qt","n","f","q","a"]},
-{"i":97074,"m":38,"set":{"q":"Though they can fuse deuterium, what failed, substellar objects lack the ability to fuse hydrogen in their cores?","a.t":"BROWN DWARF"},"del":["a.ac"],"order":["s","qt","n","f","q","a"]},
+{"i":97074,"m":38,"set":{"q":"Though they can fuse deuterium, what failed, substellar objects lack the ability to fuse hydrogen in their cores?"},"order":["s","qt","n","f","q","a"]},
 {"i":97075,"m":39,"order":["s","qt","n","f","q","a"]},
 {"i":118049,"m":40,"order":["s","qt","n","f","q","a"]},
 {"i":118050,"m":41,"order":["s","qt","n","f","q","a"]}],
@@ -131,7 +131,7 @@
 [
 {"i":97156,"m":0,"set":{"a.t":"440","a.ax":["440 HZ","440 HERTZ"]},"order":["s","qt","n","f","q","a"]},
 {"i":97157,"m":1,"set":{"q":"A block of mass 2 kilograms is attached to a spring with a spring constant of 50 Newtons per meter. What is the maximum velocity achieved by the block when the spring is stretched 50 centimeters from its equilibrium position, and left to oscillate, in meters per second?"},"order":["s","qt","n","f","q","a"]},
-{"i":97158,"m":2,"set":{"q":"What theorem, which was originally proven in 1976 through the use of computers and given a more efficient proof in 1997, states that every planar graph can be colored using at most 4 colors, where no two adjacent regions are colored the same?","a.t":"4 COLOR THEOREM"},"del":["a.ac"],"order":["s","qt","n","f","q","a"]},
+{"i":97158,"m":2,"set":{"q":"What theorem, which was originally proven in 1976 through the use of computers and given a more efficient proof in 1997, states that every planar graph can be colored using at most 4 colors, where no two adjacent regions are colored the same?"},"order":["s","qt","n","f","q","a"]},
 {"i":97159,"m":3,"set":{"c.W":"3^6","c.X":"4^5","c.Y":"5^4","c.Z":"6^3","a.t":"4^5"},"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":97160,"m":4,"set":{"q":"What DNA amplification technique, often utilizing Taq polymerase, can rapidly make millions of copies of a specific segment of DNA through its steps of denaturation, extension, and annealing?"},"order":["s","qt","n","f","q","a"]},
 {"i":97161,"m":5,"order":["s","qt","n","f","q","a"]},

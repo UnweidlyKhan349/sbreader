@@ -808,7 +808,7 @@
 {"i":49670,"m":100,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49720,"m":150,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49770,"m":200,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":49820,"m":250,"set":{"a.t":"BETA SHEET","a.ax":["BETA PLEATED SHEET"]}},
+{"i":49820,"m":250,"set":{"a.t":"BETA SHEET","a.ac":["BETA PLEATED SHEET"]}},
 {"i":49870,"m":300,"set":{"a.t":"Cl2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49920,"m":350,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49969,"m":399},

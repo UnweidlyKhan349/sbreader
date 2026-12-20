@@ -1340,7 +1340,7 @@
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4954","q":[
 {"i":95633,"s":"bio","f":"MC","qt":"tossup","n":85,"q":"Which of the following is a ground tissue with thick secondary cell walls reinforced with lignin?","c":{"W":"Collenchyma","X":"Parenchyma","Y":"Cleochyma","Z":"Sclerenchyma"},"a":{"t":"Sclerenchyma","l":"Z"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4954","q":[
-{"i":95634,"s":"bio","f":"SA","qt":"bonus","n":86,"q":"What anatomical structure is a projection of the cell membrane used for phagocytosis?","a":{"t":"PSEUDOPODIA","ax":["PSEUDOPODS","PSEUDOPOD"]}}]},
+{"i":95634,"s":"bio","f":"SA","qt":"bonus","n":86,"q":"What anatomical structure is a projection of the cell membrane used for phagocytosis?","a":{"t":"PSEUDOPODS","ac":["PSEUDOPODIA"],"ax":["PSEUDOPOD"]}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4955","q":[
 {"i":95635,"s":"bio","f":"MC","qt":"tossup","n":87,"q":"Which of the following is a neurotransmitter important for the functioning of myofilaments?","c":{"W":"Dopamine","X":"Acetylcholine","Y":"Serotonin","Z":"Acetaminophen"},"a":{"t":"Acetylcholine","l":"X"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4955","q":[

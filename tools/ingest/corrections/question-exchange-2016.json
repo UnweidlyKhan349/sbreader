@@ -1340,7 +1340,7 @@
 [
 {"i":95633,"m":0,"set":{"n":85,"q":"Which of the following is a ground tissue with thick secondary cell walls reinforced with lignin?"},"sub":{"a":["t","l"]}}],
 [
-{"i":95634,"m":0,"set":{"n":86,"a.t":"PSEUDOPODIA","a.ax":["PSEUDOPODS","PSEUDOPOD"]}}],
+{"i":95634,"m":0,"set":{"n":86,"a.t":"PSEUDOPODS","a.ac":["PSEUDOPODIA"],"a.ax":["PSEUDOPOD"]}}],
 [
 {"i":95635,"m":0,"set":{"n":87},"sub":{"a":["t","l"]}}],
 [

@@ -419,7 +419,7 @@
 {"i":88171,"m":12,"set":{"a.ax":["Bailar twist mechanism"]}},
 {"i":88172,"m":13},
 {"i":88173,"m":14},
-{"i":88174,"m":15,"set":{"q":"Abhinav is studying another compound that fluoresces at 500 nm and phosphoresces at 600 nm. The compound fluoresces with a rate constant of 100 s^(-1), undergoes internal conversion to the ground state at 50 s^(-1), and undergoes intersystem crossing to the triplet state at 50 s^(-1). The triplet state phosphoresces with a rate constant of 1 s^(-1) and is quenched by a species of concentration 0.1 M with a quenching rate constant of 90 M^(-1) s^(-1). What are the quantum yields, respectively, of fluorescence and phosphorescence?","a.t":"0.5 and 0.025","a.ax":["1/2 and 1/40","50% and 2.5%"]}},
+{"i":88174,"m":15,"set":{"q":"Abhinav is studying another compound that fluoresces at 500 nm and phosphoresces at 600 nm. The compound fluoresces with a rate constant of 100 s^(-1), undergoes internal conversion to the ground state at 50 s^(-1), and undergoes intersystem crossing to the triplet state at 50 s^(-1). The triplet state phosphoresces with a rate constant of 1 s^(-1) and is quenched by a species of concentration 0.1 M with a quenching rate constant of 90 M^(-1) s^(-1). What are the quantum yields, respectively, of fluorescence and phosphorescence?","a.t":"0.5 and 0.025","a.ac":["1/2 and 1/40"],"a.ax":["50% and 2.5%"]}},
 {"i":88175,"m":16,"set":{"a.ax":["saddle point azeotrope"]}},
 {"i":88176,"m":17},
 {"i":88177,"m":18},
