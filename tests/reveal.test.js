@@ -60,12 +60,46 @@ test('the reveal shows whole words, across segments and tags', () => {
   const { words, totalUnits } = schedule([{ html }, { text: 'x y' }]);
   const ends = words.map((w) => w.end);
   const visible = 'TOSS-UP Math Short Answer\nWhat is 3t2?';
-  assert.deepStrictEqual(ends.slice(0, 7).map((e) => visible.slice(0, e).split(/\s+/).pop()), ['TOSS-UP', 'Math', 'Short', 'Answer', 'What', 'is', '3t2?']);
-  assert.deepStrictEqual(ends.slice(7), [visible.length + 1, visible.length + 3]);
+  // (3t^2 is math notation, read a character at a time: 3, t, 2.)
+  assert.deepStrictEqual(ends.slice(0, 9).map((e) => visible.slice(0, e).split(/\s+/).pop()), ['TOSS-UP', 'Math', 'Short', 'Answer', 'What', 'is', '3', '3t', '3t2?']);
+  assert.deepStrictEqual(ends.slice(9), [visible.length + 1, visible.length + 3]);
   assert.strictEqual(words[0].at, 0);
   assert.ok(totalUnits > words[words.length - 1].at);
   // A tag with attributes is a tag, not visible text.
   assert.strictEqual(visibleTruncate(html, 3), '<span class="fw-semibold">TOS</span>');
+});
+
+// Math notation is read a character at a time (December 21, 2026); a plain
+// number, percent or decimal, or a name that only looks like math, is one word.
+const { isNotation } = require('../js/reveal.js');
+const steps = (s) => {
+  const html = render(s);
+  const text = html.replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+  let prev = 0;
+  return schedule([{ html }]).words.map((w) => { const piece = text.slice(prev, w.end).trim(); prev = w.end; return piece; });
+};
+
+test('math notation reads one character at a time, a number in it as one word', () => {
+  assert.deepStrictEqual(steps('What is ∫_0^2 √(2x−x^2)dx?'), ['What', 'is', '∫', '0', '2', '√', '(', '2', 'x', '−', 'x', '2', ')', 'd', 'x?']);
+  assert.deepStrictEqual(steps('c = 2.998×10^8 m/s.'), ['c', '=', '2.998', '×', '10', '8', 'm', '/', 's.']);
+  assert.deepStrictEqual(steps('f(1), 1/2 and (0,0)'), ['f', '(', '1', '),', '1', '/', '2', 'and', '(', '0', ',', '0', ')']);
+  assert.deepStrictEqual(steps('H2SO4 and x-1'), ['H', '2', 'S', 'O', '4', 'and', 'x', '-', '1']);
+  // A character takes a one-letter word's time; the punctuation after the
+  // formula counts on its last character, as it would on a word.
+  const units = schedule([{ html: render('x^2, y') }]);
+  assert.deepStrictEqual(units.words.map((w) => w.at), [0, 1, 3.5]);
+});
+
+test('plain numbers and names that only look like math are still one word', () => {
+  for (const w of ['12', '45%', '3.14,', '1,000', '-5', '−3.5', '25°C', '1)', '(2)', 'SN2', 'C4', 'p53', 'Uranium-238', 'COVID-19',
+    'iron(III)', 'NO(g)', '2nd', '21st', 'and/or', 'is/are', 'kJ/mol', 'NAD+', 'C++', '3D', 'word']) {
+    assert.strictEqual(isNotation(w, null), false, w);
+  }
+  for (const w of ['2x', '0.6c', 'x-1', 'n+1', '1/2', 'dy/dx', 'm/s', 'f(x)', 'sin(2x)', '(0,0)', '2:1', 'x=0', '√2', '2π', '{1,']) {
+    assert.strictEqual(isNotation(w, null), true, w);
+  }
+  // A superscript or subscript makes it notation ("x" with its raised 2).
+  assert.strictEqual(isNotation('x2', [0, 1]), true);
 });
 
 // Best Buzz marks where a buzz fell: the mark has to sit exactly after the

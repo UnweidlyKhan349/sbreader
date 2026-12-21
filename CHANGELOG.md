@@ -537,3 +537,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - The navbar scrolls away with the page, as QB Reader's does, instead of staying at the top of the window.
 - Multiplayer: the ▾ arrow beside another player's name has QB Reader's tall rounded outline when pressed or open, instead of a small circle.
 - Set and packet pages show the questions in their packets' wording again, where math was written in notation on December 20 for Play, Multiplayer and the Database.
+- Math notation is read one character at a time (∫, 0, 2, √, (, 2, x, …), as it would be spoken, instead of as one short word; numbers, percents and decimals still read as one word.
