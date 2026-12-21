@@ -116,6 +116,7 @@ alter table public.mp_players enable row level security;
 -- it public or private. The tables can't be read or written directly any
 -- more; the site calls the three functions below, which:
 --   mp_list()        lists public rooms (never private ones) with counts
+--   mp_totals()      active players and rooms, private ones included (below)
 --   mp_roster(room)  a room's players, by its exact name (no secrets)
 --   mp_heartbeat(..) adds or updates this browser's own row; the server
 --                    sets last_seen, and a room's "permanent" flag follows
@@ -335,6 +336,20 @@ language sql stable security definer set search_path = public as $$
   where r.is_public and mp_room_live(r)
   group by r.name, r.is_public, r.is_permanent;
 $$;
+-- The lobby's "N active players in M active rooms" counts every room,
+-- private ones too (since December 21, 2026; before, only the listed
+-- rooms): the players online now, and the rooms with at least one of them.
+-- Only the two numbers come back, never a private room's name.
+create or replace function public.mp_totals()
+returns table (players integer, rooms integer)
+language sql stable security definer set search_path = public as $$
+  select count(p.pid)::integer, count(distinct p.room)::integer
+  from mp_rooms r join mp_players p on p.room = r.name and mp_player_live(p)
+    and not coalesce((r.ban_times ->> p.pid)::bigint > (extract(epoch from now()) * 1000)::bigint - 1800000, false)
+  where mp_room_live(r) and p.last_seen > now() - interval '90 seconds';
+$$;
+revoke all on function public.mp_totals() from public;
+grant execute on function public.mp_totals() to anon, authenticated;
 -- Room settings were kept on mp_rooms for a day (November 15, 2026), and so
 -- went at the daily reset: what that column holds moves to mp_room_settings.
 do $$
@@ -605,7 +620,7 @@ grant execute on function public.question_stats(integer) to anon, authenticated;
 create or replace function public.sb_schema_version()
 returns integer
 language sql immutable as $$
-  select 20261124;
+  select 20261221;
 $$;
 revoke all on function public.sb_schema_version() from public;
 grant execute on function public.sb_schema_version() to anon, authenticated;

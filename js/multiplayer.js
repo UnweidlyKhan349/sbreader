@@ -3140,13 +3140,16 @@
   let admitted = false;
   // What the last heartbeat said about the room being listed (null: none
   // since entering it), so open lobbies hear when this player comes into a
-  // listed room, or it's made public or private (SBRooms.announce).
+  // room, or it's made public or private (SBRooms.announce). A private
+  // room's newcomer is announced too (since December 21, 2026), as the
+  // lobby's active players and rooms count private rooms; the message
+  // carries nothing, so nothing about the room gets out.
   let beatPublic = null;
   function beat() {
     if (!myState.role || !admitted) return;
     const me = game.players.find((p) => p.id === myState.myId) || { name: myState.myName, score: 0 };
     const isPublic = myState.publicLobby ? true : roomSetting('isPublic', true);
-    const announce = beatPublic === null ? isPublic : beatPublic !== isPublic;
+    const announce = beatPublic === null || beatPublic !== isPublic;
     beatPublic = isPublic;
     SBRooms.heartbeat(roomKey(), {
       isPublic,
@@ -3165,8 +3168,9 @@
     if (!myState.role || leftRoomList) return;
     if (heartbeatTimer) { clearInterval(heartbeatTimer); heartbeatTimer = null; }
     clearTimeout(beatTimer);
-    const listed = !!myState.publicLobby || roomSetting('isPublic', true) !== false;
-    leftRoomList = SBRooms.leave(roomKey(), myState.pid, listed).catch(() => {});
+    // Open lobbies hear of it whether or not the room is listed: their
+    // active counts include private rooms.
+    leftRoomList = SBRooms.leave(roomKey(), myState.pid, true).catch(() => {});
   }
   function startHeartbeat() {
     leftRoomList = null;

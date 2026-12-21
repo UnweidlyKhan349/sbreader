@@ -57,11 +57,14 @@
     }
   }
 
-  function summarize(rows) {
+  // totals: mp_totals's { players, rooms } over every room, private ones
+  // included (since December 21, 2026); without it (a project that hasn't
+  // run the latest schema), the listed rooms' counts, as before.
+  function summarize(rows, totals) {
     return {
       rooms: rows,
-      activePlayers: rows.reduce((n, r) => n + r.online, 0),
-      activeRooms: rows.filter((r) => r.online > 0).length,
+      activePlayers: totals ? totals.players | 0 : rows.reduce((n, r) => n + r.online, 0),
+      activeRooms: totals ? totals.rooms | 0 : rows.filter((r) => r.online > 0).length,
     };
   }
 
@@ -75,10 +78,11 @@
   }
   async function fetchList() {
     if (!enabled) return null;
-    const { data, error } = await rpc('mp_list');
+    const [{ data, error }, totals] = await Promise.all([rpc('mp_list'), rpc('mp_totals')]);
     if (!error) {
       const rows = (data || []).map((r) => ({ ...r, players: r.players | 0, online: r.online | 0 }));
-      return summarize(rows);
+      const t = !totals.error && Array.isArray(totals.data) && totals.data[0];
+      return summarize(rows, t || null);
     }
     if (!error.missing) return null;
     // A project from before the November 2026 schema: the tables directly.
@@ -97,7 +101,9 @@
       if (now - Date.parse(p.last_seen) < ONLINE_MS) t.online++;
       counts.set(p.room, t);
     });
-    return summarize((rooms || []).filter((r) => r.is_public).map((r) => ({ ...r, ...(counts.get(r.name) || { players: 0, online: 0 }) })));
+    const live = [...counts.values()].filter((t) => t.online > 0);
+    return summarize((rooms || []).filter((r) => r.is_public).map((r) => ({ ...r, ...(counts.get(r.name) || { players: 0, online: 0 }) })),
+      { players: live.reduce((n, t) => n + t.online, 0), rooms: live.length });
   }
 
   const BASE_COLS = 'pid, username, score, correct, incorrect, last_seen';
@@ -218,7 +224,8 @@
   // lobby): they stop counting as online now, not 90 seconds after their
   // last heartbeat. keepalive lets it finish while the page unloads. A
   // project without mp_leave just waits out the 90 seconds.
-  // tell: the room is listed, so open lobbies hear of it too.
+  // tell: open lobbies hear of it too (every room, since their active
+  // counts include private ones).
   function leave(roomKey, pid, tell) {
     if (!enabled || !roomKey || !pid) return Promise.resolve();
     const done = rpc('mp_leave', { p_room: roomKey, p_pid: pid, p_secret: mySecret() }, true).then(() => {});
