@@ -540,7 +540,8 @@ test('another player\'s row looks the same when pointed at, pressed and clicked,
   assert.strictEqual(await open(), true, 'the stats open as the button goes down');
   await a.mouse.up(); await a.mouse.move(1, 1); await a.waitForTimeout(300);
   assert.strictEqual(await look(), rest, 'nothing changes after the click');
-  await row.click(); await a.waitForTimeout(300);
+  // (on the name, not the row's middle, where a long guest name puts the ▾ arrow)
+  await row.click({ position: { x: 20, y: b.height / 2 } }); await a.waitForTimeout(300);
   assert.strictEqual(await open(), true, 'a second click leaves them open');
   const pb = await a.locator('.custom-popover').boundingBox();
   await a.mouse.click(pb.x + 20, pb.y + pb.height / 2); await a.waitForTimeout(300);
@@ -632,7 +633,7 @@ test('another player\'s ▾ arrow is outlined only while pressed or open, in QB 
   const look = () => toggle.evaluate((t) => {
     const m = t.parentElement.querySelector('.dropdown-menu');
     const tr = t.getBoundingClientRect(), mr = m.getBoundingClientRect();
-    return { border: getComputedStyle(t).borderTopColor, text: getComputedStyle(t).color, open: m.classList.contains('show'), menuRight: Math.round(mr.right), toggleRight: Math.round(tr.right), gap: Math.round(mr.top - tr.bottom), vw: document.documentElement.clientWidth };
+    return { border: getComputedStyle(t).borderTopColor, text: getComputedStyle(t).color, open: m.classList.contains('show'), menuLeft: Math.round(mr.left), menuRight: Math.round(mr.right), menuWidth: Math.round(mr.width), toggleLeft: Math.round(tr.left), toggleRight: Math.round(tr.right), gap: Math.round(mr.top - tr.bottom), vw: document.documentElement.clientWidth };
   });
   const rest = await look();
   assert.strictEqual(rest.border, 'rgba(0, 0, 0, 0)', 'no border at rest');
@@ -644,7 +645,9 @@ test('another player\'s ▾ arrow is outlined only while pressed or open, in QB 
   assert.ok(open.open, 'the menu opened');
   assert.strictEqual(open.border, open.text, 'outlined in the text colour while open');
   assert.ok(open.menuRight <= open.vw, `the menu fits on screen (${open.menuRight} > ${open.vw})`);
-  assert.strictEqual(open.menuRight, open.toggleRight, 'it ends under the arrow');
+  // A guest name can be short enough for the menu to fit to the right of the arrow.
+  if (open.toggleLeft + open.menuWidth > open.vw) assert.strictEqual(open.menuRight, open.toggleRight, 'it ends under the arrow');
+  else assert.strictEqual(open.menuLeft, open.toggleLeft, 'it opens from the arrow\'s left edge');
   assert.strictEqual(open.gap, 2, '2px under the arrow');
   await toggle.click(); await a.waitForTimeout(300);
   const shut = await look();
