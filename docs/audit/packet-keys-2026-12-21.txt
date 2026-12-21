@@ -1,0 +1,1684 @@
+Questions whose set and packet page shows an answer that Play, Multiplayer and the Database do not take as right (December 21, 2026).
+The set pages show the packet's answer; the bank has the corrected one, or a fuller or differently written one.
+tournament | question id | the packet's answer | the answer Play grades
+
+aves-2025 | 260 | 11/8 | 11/16
+aves-2025 | 268 | None of them | 1, 2, 3
+aves-2025 | 70770 | X) Negative x | W) Positive x
+aves-2025 | 85464 | W) √5 | X) 2√2
+based-2025 | 51718 | X) Benzene and toluene | Z) Acetone and DMSO
+based-2025 | 51746 | 3, 2, 1, 4 | 3, 2, 4, 1
+based-2025 | 51961 | 2, 3, AND 4 | 1, 2, AND 3
+based-2025 | 51972 | 3, 1, 2 | 3, 2, 1
+based-2025 | 52001 | 1, 1/3, AND 2/9 | 1/4, 1/12, AND 1/18
+based-2025 | 52007 | D4h | Oh
+based-2025 | 52027 | 1, 3, 2 | 3, 1, 2
+based-2025 | 52143 | SIGN STIMULUS | CONDITIONED STIMULUS
+bash-2025 | 47196 | 2sqrt(2)/3 | 2√2/3
+bash-2025 | 47457 | ⅓ | 3/10
+bash-2025 | 47556 | SQRT(6)/4 | √6/4
+bash-2025 | 47624 | ALL | 1 AND 3
+bash-2025 | 47680 | 1 AND 2 | 2 ONLY
+bash-2025 | 47681 | W) A paternally derived gene that inhibits the cell cycle | X) A maternally derived gene that inhibits the cell cycle
+basis-peoria-rounds | 1147 | X) Bottom-left | Y) Bottom-right
+basis-peoria-rounds | 1223 | 3 | 1/3
+basis-peoria-rounds | 1225 | F(X) = -LN(COS(X)) | -ln(cos(x))
+basis-peoria-rounds | 1226 | 2.5*10^5 | 2.5 × 10^4
+basis-peoria-rounds | 1239 | 3.036 cents (~3 cents) | 6 cents
+basis-peoria-rounds | 1416 | Immunoglobulin A (IgA), Immunoglobulin D (IgD), Immunoglobulin E (IgE) | Immunoglobulin A, Immunoglobulin D, Immunoglobulin E, Immunoglobulin G, Immunoglobulin M
+basis-peoria-rounds | 1420 | Y) Solid Rod | X) Solid Sphere
+basis-peoria-rounds | 1464 | 40 | 10√2
+basis-peoria-rounds | 1580 | ½ | 1
+basis-peoria-rounds | 87522 | SOLID, SOLID | 1) LIQUID; 2) SOLID
+bay-ultimate-ms-scibowl | 53054 | 2, 3 | 3
+bay-ultimate-ms-scibowl | 53195 | X) n = 10, l = 0, m_l = 0 | Y) n = 1, l = 1, m_l = 1
+bay-ultimate-ms-scibowl | 53203 | W) Endoderm | X) Mesoderm
+bay-ultimate-ms-scibowl | 53330 | Fluid | GAS
+bay-ultimate-ms-scibowl | 53399 | 10 | 10,000
+berkeley-2023 | 50564 | 2x times the natural log of x^5 + 5x | 2x ln(x^5) + 5x
+berkeley-2023 | 50575 | Sine of 120 degrees | sin 120°
+berkeley-2023 | 50923 | 100 times the natural log of 100 minus 100 | 100 ln(100)-100
+berkeley-2023 | 50930 | 2 ONLY | NONE
+brooklyn-tech-invitational | 52660 | X) Low pressure and high temperature | W) High pressure and low temperature
+brooklyn-tech-invitational | 52701 | √2 h | (√2/2)h
+brooklyn-tech-invitational | 52721 | 125/384 | 125/324
+brooklyn-tech-invitational | 52771 | 3MgCl2 + 2FePO4 → 3Mg3(PO4)2 + 2FeCl3 | 3MgCl2 + 2FePO4 → Mg3(PO4)2 + 2FeCl3
+brooklyn-tech-invitational | 52845 | 2 and 3 | 1, 2, 3, AND 4
+brooklyn-tech-invitational | 52884 | Bremsstrahlung | Synchrotron radiation
+brooklyn-tech-invitational | 52954 | 4 | 13
+bths-2025 | 43581 | 0.33 MOLES | 0.165 MOLES
+bths-2025 | 43627 | 20 seconds and 43.2 Meters | 20 SECONDS AND 120 METERS
+bths-2025 | 43708 | 9+4sqrt5 | 9 + 4√5
+bths-2025 | 43719 | None of them | 3
+bths-2025 | 43771 | W) heat and mass | Z) heat, momentum and mass
+cast | 5025 | C78H13O65 | C78H132O66
+cast | 5059 | 9 | 214
+cast | 5082 | 2 | 0
+cast | 5150 | 9K | (577+408*sqrt(2))K, about 1154K
+cast | 5171 | X) 10-15% | Y) 15-30%
+cast | 5194 | 480 | 489
+cast | 5222 | GLOMEROMYCOTA | BASIDIOMYCOTA
+cast | 5237 | 7/M | 14/(3M)
+cast | 5286 | Y) 1.6 | X) 1.5
+cast | 5367 | 2*10^6 N | 2 × 10^7 N
+cast | 5373 | Z) 7 | Y) 5
+cast | 70687 | 120 | 110
+cast | 70700 | 1 | 1/5
+ccwt | 2611 | X) Obscurin | Y) Dystrophin
+ccwt | 2617 | 1 AND 3 | 1, 2 AND 3
+ccwt | 2624 | X) Hydrothermal Enrichment | Z) Secondary Replacement
+ccwt | 2627 | 2 AND 3 | 2 ONLY
+ccwt | 2645 | ALL | 1 and 3
+ccwt | 2647 | -0.3 volts | 6.9 volts
+ccwt | 2689 | 126 | 504
+ccwt | 2695 | 7 | 6
+ccwt | 2724 | 1, 2, 3 | 1,3,2
+ccwt | 2790 | 1 ONLY | 2 ONLY
+ccwt | 2800 | 2.5 T IN THE POSITIVE X DIRECTION | 25
+ccwt | 2818 | 2 | 8
+ccwtwo | 2851 | 3 ONLY | 1
+ccwtwo | 2860 | 13.5 | 14.5
+ccwtwo | 3053 | 490 | 500
+ccwtwo | 3070 | -LN|CSC(X)+COT(X)|+C | -LN(ABS(CSC X + COT X)) + C
+ccwtwo | 87533 | Z) L^3/(mol^3·s) | Y) L^2/(mol^2·s)
+ccwtwo | 87535 | 50 | 25
+clash-2026-hs | 45825 | -20/7 cm | -20/3 cm
+clash-2026-hs | 45847 | 2sqrt(6/5) | 2√(6/5)
+clash-2026-hs | 45874 | 1 and 3 | 1 ONLY
+clash-2026-hs | 45911 | 2 only | 3 only
+clash-2026-hs | 45920 | Z) Counterclockwise, then clockwise | Y) Clockwise, then counterclockwise
+clash-2026-hs | 45976 | Hyperbolic sine of x | sinh x
+clash-2026-hs | 86704 | I) EGTA; II) 6; III) 12 | 1) EGTA; 2) 8; 3) 16
+clash-2026-hs | 86710 | I) -1; II) pi/4 | 1) -1; 2) π/4
+clements-2025 | 38453 | MONOCYTES | LYMPHOCYTES
+clements-2025 | 38464 | ALL | 1 and 2
+clements-2025 | 38508 | ALL | 1, 2, 3
+clements-2025 | 38544 | 2 * SQRT(2) / 3 | 2√2 / 3
+clements-2025 | 38547 | X) Polar protic solvent, weak nucleophile, and low temperature | Z) Polar protic solvent, weak nucleophile, and high temperature
+clements-2025 | 38688 | 7/6 | 6/7
+clements-2025 | 38740 | 5/SQRT(3) | 5/√3
+clements-2025 | 38790 | 0.02 | 0.009
+csbl | 3145 | I AND II | I ONLY
+csbl | 3239 | Z) transfer RNA | W) ribosomal RNA
+csbl | 3327 | NONE (First proposed by Abraham Ortelius in 1596, and Richter Scale measures amplitude of an earthquake) | I ONLY
+csbl | 3330 | 4.44 | 50/9
+csbl | 3357 | Sqrt(3)/2 | √3/2
+csbl | 69500 | ALL | I and II
+csbl | 86741 | WHEATSTONE BRIDGE, 15 KILOOHMS | 1) Wheatstone bridge; 2) 15
+csub | 49076 | NITROUS OXIDE | DINITROGEN MONOXIDE
+csub | 49145 | PURE WATER, DRY WOOD, STEEL, ALUMINUM | DRY WOOD, PURE WATER, STEEL, ALUMINUM
+csub | 49177 | X) a graft verses host response | Z) Burkett’s lymphoma
+csub | 49231 | Y) a parabola | Z) a hyperbola
+csub | 49492 | 2N AND 2S | 1N AND 2S
+csub | 49542 | 0.17 | 0.16
+csub | 49566 | 4N AND 4S | 2N AND 4S
+csub | 49762 | 31 | 63
+csub | 50000 | BURDEN | OVERBURDEN
+csub | 50138 | INTEGRATED SERVICES DIGITAL DOMAIN | INTEGRATED SERVICES DIGITAL NETWORK
+csub | 50266 | SIERRA NEVADA | ROCKY MOUNTAINS
+csub | 50390 | SIERRA NEVADA | ROCKY MOUNTAINS
+cut-2026 | 37969 | none | 1 only
+cut-2026 | 38224 | Y) 3 | Z) 9
+dasoni-2 | 38832 | 2, 3, 1 | 2 1 3
+dasoni-2 | 39323 | G is proportional to the natural log of K | G is proportional to ln K
+dasoni-comp1 | 5888 | sqrt(3)/2 T | 2/√3 T
+dasoni-comp1 | 5921 | 6e | 3e ln 3
+dasoni-comp1 | 6019 | CYCLOBUTANONE | 2-METHYLCYCLOBUTANONE
+dasoni-comp1 | 6047 | Cube root of 2 | 2^(-1/3)
+dasoni-comp1 | 6143 | W) Annie Jump Cannon | Y) Williamina Fleming
+dasoni-comp1 | 6184 | 50 | 80
+dasoni-comp1 | 6187 | rg/2 | 5r/2
+dasoni-comp1 | 6189 | 1/36 | √3/36
+dasoni-comp1 | 6199 | 29.8 | 37.3
+dasoni-standard1 | 54702 | 5 | 3
+dasoni-standard1 | 54750 | MERIDIONAL | ZONAL
+dasoni-standard1 | 54769 | 1 ONLY | 1 AND 4
+dasoni-standard1 | 54795 | 9,600u0 | 0.96μ_0
+dasoni-standard1 | 54807 | 0.67 | 0.63
+dasoni-standard1 | 54817 | 6.4 * 10^-5 | 6.3 × 10^-5
+dasoni-standard1 | 54829 | 6 | 25.5
+dasoni-standard1 | 54908 | Sine of quantity pi minus B end quantity plus cosine of B | sin(π-B) + cos B
+dasoni-standard1 | 54911 | ALL | 1 AND 2
+dasoni-standard1 | 54945 | X) -2 | Z) 2
+dasoni-standard1 | 54960 | 6 | 2/3
+dasoni-standard1 | 54981 | Y) Three to two | W) Three to one
+dasoni-standard1 | 55079 | N equals 3, L equals 3, M sub L equals -2 | N = 3, L = 3, M_L = -2
+dast-2 | 39451 | sqrt(1/(3-2O)) | √(1/(3-2O))
+dast-2 | 39710 | sqrt(10)/2 | √10/2
+dast-2 | 39829 | 12.2 TIMES 10 TO THE NEGATIVE 8 | 6.1 × 10^-6
+dast-2025 | 32635 | 1 & 2 Only | 2 ONLY
+dast-2025 | 32684 | 3 | 1, 2 AND 4
+dast-2025 | 32715 | 24,500, 24,500 N | 29,400 N
+dast-2025 | 32736 | One over (s minus 4) | 1/(s-4)
+dast-2025 | 32745 | 60 | 22.5
+dast-2025 | 32774 | Frequency and Intensity, 1 and 4 | Frequency, 1 only
+dast-2025 | 32803 | 980, 980 J | 490 J
+dast-2025 | 32874 | 8 times 10 raised to the power of negative 38 meters | 8 × 10^-38 meters
+dast-2025 | 32937 | 2048/15π | 128π/3
+dast-2025 | 32945 | MEIOSIS, KARYOGAMY, GERMINATION, PLASMOGAMY (3, 2, 1, 4) | 3,1,4,2
+dast-2025 | 32951 | 3, 1, 4, 2 | 3, 1, 2, 4
+dast-2025 | 32964 | Y) Two-tailed with 90% equivalent confidence | Z) Two-tailed with 95% equivalent confidence
+dast-2025 | 32982 | 5, 5 N | 60 N
+dast-2025 | 33006 | CELLULAR SLIME MOLDS | PLASMODIAL SLIME MOLDS
+dast-2025 | 33010 | 80 | 330
+dast1 | 5413 | n = 1, L = 0, m sub s = –1 | n = 1, L = 0, m_s = -1
+dast1 | 5472 | 0.003 | 3000
+dast1 | 5522 | 3 times 10 to the – 8 | 3 × 10^-8
+dast1 | 5540 | 3, 2, 1 | 2,3,1
+dast1 | 5550 | 26 | 24
+dast1 | 5608 | –198 | -48
+dast1 | 5610 | METHYLSALICYLIC ACID | METHYL SALICYLATE
+dast1 | 5631 | 5 NEWTONS | 6.25 N
+dast1 | 5734 | 7R/4 | 49R/20
+dast1 | 5779 | NONE | 1 ONLY
+dast1 | 5788 | –2 i plus 4 j minus 6 k | -2i + 4j-6k
+dast1 | 5803 | d z squared has an angular wavefunction that is completely real, while the other d-orbitals have partly imaginary wavefunctions | d_(z^2) has an angular wavefunction that is completely real, while the other d-orbitals have partly imaginary wavefunctions
+dast1 | 5807 | 1 ONLY | 2 AND 4
+david-rounds | 6709 | 0.01 | 1.00
+david-rounds | 6713 | –2 | 12
+david-rounds | 6758 | 1/2sqrt(b) | 1/(2√b)
+david-rounds | 6794 | 24 | 4 OHMS
+david-rounds | 6803 | 5.7 | 4.0
+david-rounds | 6851 | 5*10^9m | 5 × 10^6 m
+david-rounds | 6940 | E TO THE MINUS 2 | (1-e^-2)/2
+david-rounds | 6976 | X) 2 | Y) 3
+deadbird-invitational | 7140 | Z) Littoral | W) Neritic
+deadbird-invitational | 7200 | 1 AND 3 ONLY | 1 ONLY
+deadbird-invitational | 7299 | 4, 0, negative 3, 1/2 | 4, 0, -3, 1/2
+earth-and-space-scrimmage-2024 | 44536 | 3 only | 2 and 3
+earth-and-space-scrimmage-2024 | 44538 | 100 | 173
+earth-and-space-scrimmage-2025 | 44829 | Y) Absolute Stability | W) Absolute Instability
+earth-and-space-scrimmage-2025 | 44856 | 3, 2, 1 | 2, 1, 3
+esbot-1 | 51066 | sqrt(3)/2 | √3/2
+esbot-1 | 51149 | Archenteron | BLASTOPORE
+esbot-1 | 51154 | 0.4 Newtons | 0.8 Newtons
+esbot-1 | 51174 | 0.4 Newtons | 0.8 Newtons
+esbot-1 | 51300 | 20 pascals | 40 pascals
+esbot-1 | 51329 | 5 | 3
+esbot-1 | 51341 | 2L / 3c2 | 2L/(3c)
+esbot-1 | 51353 | 19.5 in | 0.5 in
+esbot-1 | 51382 | 6 | 3
+esbot-1 | 51424 | Tollman-Oppenheimer-Volkoff limit, TOV limit | Tolman-Oppenheimer-Volkoff limit
+esbot-1 | 51445 | 26 factorial times 27 factorial divided by 3 | 26! · 27!/3
+esbot-1 | 51572 | 4, 2, 3, 1 | 3, 4, 2, 1
+esbot-1 | 51580 | 150 | 152
+esbot-1 | 70870 | 5 | 2
+esbot-2 | 7954 | X) The largest stress is oriented parallel to the vertical | Z) The largest stress is oriented perpendicular to the direction strike and the vertical
+esbot-2 | 8012 | 8 + 3√2 | 24 + 3√2
+esbot-2 | 8044 | 1) FCC; 2) 2.1 and 4.3 | 1) FCC; 2) 0.0 AND 6.7
+esbot-2 | 8045 | All | I AND III
+esbot-2 | 8058 | Interleukin 2 | INTERFERON GAMMA
+esbot-2 | 8071 | 1, 2, 3 | 3,2,1
+esbot-2 | 8090 | 1, 3, 2 | 3,2,1
+esbot-2 | 8094 | II, III, and IV | II and III
+esbot-2 | 8095 | Thyroid | 1) Thyroid; 2) Follicles
+esbot-2 | 8117 | 1, 2, 3 | 3,2,1
+esbot-2 | 8159 | I, III | I ONLY
+esbot-2 | 8171 | 4 Joules | 4.8 Joules
+esbot-2 | 8236 | 3, 1, 2 | 3,2,1
+esbot-2 | 8240 | 4 | 3
+esbot-2 | 8259 | II and III | III ONLY
+esbot-2 | 8270 | 3/c | 15/(4c)
+esbot-2 | 8271 | 60 Joules | 0.06 Joules
+esbot-2 | 8339 | -0.42 | 0.42
+esbot-2 | 8354 | I, II, III | I, II
+esbot-2 | 70925 | 17 | 3
+esbot-2 | 70936 | –1 | 214/25
+esbot-2 | 86791 | 1) Mira; 2) Dredge-ups | 1) Mira, 2) Kappa mechanism
+esbot-2 | 86802 | Y; -10 | Y; -9
+evan-zhong-study-sets | 117320 | Y) U-236 | Z) U-233
+evan-zhong-study-sets | 117338 | Y) Lise Meitner | X) Lord Rutherford
+evan-zhong-study-sets | 117349 | all | NONE
+evan-zhong-study-sets | 117432 | Nitrogen dioxide and Sulfur dioxide | SULFURIC ACID AND NITRIC ACID
+evan-zhong-study-sets | 117438 | Z) can form hydrogen bonds | W) relatively high vapor pressure
+fall-2023 | 40002 | 1 – LESS THAN, 2 – GREATER THAN, 3 – LESS THAN | 1 – LESS THAN, 2 – GREATER THAN, 3 – GREATER THAN
+fem-2025 | 8523 | Y) 109.5° | Z) 112.5°
+fem-2025 | 8560 | Z) Trimethylamine | X) Ammonia
+fem-2025 | 8599 | 2 | 3
+fem-2025 | 8604 | 132 | 1,2,3
+fem-2025 | 8622 | Z) Soil temperature | W) Atmospheric humidity
+fem-2025 | 8646 | 24 | 12
+fem-2025 | 8654 | 3/4 | 1/4
+fem-2025 | 8680 | 7 | 9
+fem-2025 | 8862 | 56 | 57
+fem-2025 | 8865 | X) Positive above the inversion temperature, negative below the inversion temperature | Y) Negative above the inversion temperature, positive below the inversion temperature
+fem-2025 | 53576 | 22.5∘ | 67.5°
+fem-2025 | 53612 | 13 | 1
+fem-2025 | 86909 | 1) 90; 2) Photochemically; 3) 6 | 1) 110; 2) Photochemically; 3) 6
+gwhs-rounds | 9116 | 5 cosine of theta | 5 cos θ
+gwhs-rounds | 9149 | 1 | 0.4
+gwhs-rounds | 9155 | COMPETITIVE | UNCOMPETITIVE
+gwhs-rounds | 9163 | 3 | 9
+gwhs-rounds | 9247 | √3 | 3^(1/4)
+gwhs-rounds | 9251 | 8 | DOES NOT EXIST
+gwhs-rounds | 9256 | SOUND BARRIER | SONIC BOOM
+gwhs-rounds | 9257 | 1.26 * 10^10 | 1.26 × 10^11 V
+gwhs-rounds | 9302 | NONE | 4
+gwhs-rounds | 9314 | 1, 3, 4 | 1,3
+gwhs-rounds | 9318 | √125 | ∜125
+gwhs-rounds | 9333 | 3X/8 | 3X/4
+gwhs-rounds | 9348 | NONE OF THEM | 3
+gwhs-rounds | 9389 | 6 − 3√2 | 40/21
+gwhs-rounds | 9400 | Radius to the Negative Fourth Power | Radius^-4
+gwhs-rounds | 9437 | 8/3 | 40/21
+gwhs-rounds | 9498 | CLIMATE CHANGE, DECOMPOSING VEGETATION, VOLCANOES, CARS | 2, 3, 4
+gwhs-rounds | 9662 | VOLTAGE: 2K | 4K
+gwhs-rounds | 9704 | Y) 2 | Z) 4
+gwhs-rounds | 9769 | 1, 2, 3 | 1,3,4
+gwhs-rounds | 9812 | RED, BLUE, GREEN IN ANY ORDER | RED, GREEN, BLUE
+gwhs-rounds | 87521 | 0.5 DIOPTERS | 50 DIOPTERS
+hsbt-2026 | 84829 | 4, 1, 3, 2 | 1, 4, 2, 3
+hsbt-2026 | 84900 | sqrt(67)/2 | √67/2
+hsbt-2026 | 84938 | 7 | 14
+hsbt-2026 | 84963 | Atrial block | AV BLOCK
+hsbt-2026 | 85099 | Geometric atrophy | GEOGRAPHIC ATROPHY
+hsbt-2026 | 87659 | 1: Min: 0, Max: 4, 2: 2/3, 3: 3/4 | I) MAXIMUM 4, MINIMUM 0; II) 2/3; III) 3/4
+hsbt-2026 | 87665 | I) Koniocellular, Parvocellular, Magnocellular; II) Parsol RGC (Parsol cells), Midget RGC (Midget cells) | I) KONIOCELLULAR, PARVOCELLULAR, MAGNOCELLULAR; II) MIDGET CELLS, PARASOL CELLS
+hsbt-2026 | 87671 | W) Current source in series with resistor | X) Current source in parallel with resistor
+hsbt-2026 | 87672 | Z) Absolute instability | Y) Conditional instability
+hsbt-2026 | 97532 | 2, 1, 3 | 3, 1, 2
+icsbt-2 | 40307 | 80 | 160
+icsbt-2 | 40309 | 22 | 14/3
+icsbt-2 | 40320 | 20 | 16.8
+icsbt-2 | 40325 | X) Roundworm | Z) Velvet worm
+icsbt-2 | 40424 | Y) Combustion of methane | Z) Evaporation of ethanol
+icsbt-2 | 40502 | X) 4.1 | Y) 5.3
+icsbt-2 | 40621 | 22 | 14/3
+icsbt-2 | 40632 | 20 | 16.8
+icsbt-2 | 40664 | 480 | 960
+icsbt-2 | 40684 | e to the power of x times sine x plus e to the power of x times cosine x | e^x sin(x) + e^x cos(x)
+icsbt-2 | 40693 | 0 | -2
+icsbt-2 | 40787 | None | ALL
+icsbt-2025 | 9835 | Monocline | Homocline
+icsbt-2025 | 9838 | 2,3 | 3 ONLY
+icsbt-2025 | 9839 | 2, 4, 1, 3 | 2,4,3,1
+icsbt-2025 | 9840 | 0 | 3
+icsbt-2025 | 9872 | 2, 4 | 2
+icsbt-2025 | 9911 | 5 | 1.22
+icsbt-2025 | 9913 | 3 1 2 | 1 3 2
+icsbt-2025 | 9924 | 1/4 | 1/2
+icsbt-2025 | 9926 | 2, 1, 3 | 1,2,3
+icsbt-2025 | 9929 | Disulfide, disulfide bridge, SS-bridgepage | Disulfide
+icsbt-2025 | 9950 | 3 only | None
+icsbt-2025 | 9994 | Y) Thallium | Z) Sodium
+icsbt-2025 | 10021 | 2 ONLY | 3 ONLY
+icsbt-2025 | 10153 | 0.5 | 2
+icsbt-2025 | 68746 | F of x IS continuous and IS differentiable | F(x) IS continuous and IS differentiable
+icsbt-3 | 87200 | 675 | 1125
+icsbt-3 | 87221 | 20 | 26
+icsbt-3 | 87336 | Walther's inversion | Walden inversion
+icsbt-3 | 87380 | 55/216 | 55/72
+icsbt-3 | 87674 | Liesegang rings | 1) LIESEGANG RINGS; 2) X; 3) Y (OSTWALD RIPENING)
+icsbt-3 | 87676 | Background eclipsing binary | 1) BACKGROUND ECLIPSING BINARY; 2) X; 3) Y (2%)
+ignis-2022 | 10254 | 42 | 36
+ignis-2022 | 10409 | 6 | 7
+ignis-2022 | 10422 | 1/6 | 4/15
+ignis-2022 | 10626 | 330 | 331
+ignis-2022 | 10639 | 2, 3, 1 | 3, 2, 1
+ignis-2022 | 70644 | X) 16 | W) 15
+isbi-2025 | 10934 | I only | I and II
+isbl | 48646 | 50 COULOMBS | 2 COULOMBS
+isobowl-invitational-2026 | 127348 | Y) Toluene | W) Alumina
+lexington-hs-2020-21 | 55482 | sqrt(2) / 2 | √2 / 2
+lexington-hs-2020-21 | 55505 | 2 ONLY | NONE
+lexington-hs-2020-21 | 55517 | NONE | 2 AND 3
+lexington-hs-2020-21 | 55535 | W) Cyanide is a harder lewis base than chloride | X) Cyanide accepts pi electrons while chloride donates pi electrons
+lexington-hs-2020-21 | 55576 | 13/21 | 65/153
+lexington-hs-2020-21 | 55615 | (root3)/3 | √3/3
+lexington-hs-2020-21 | 55637 | Scud Cloud | FUNNEL CLOUD
+lexington-hs-2020-21 | 55655 | 75 | 425
+lexington-hs-2020-21 | 55674 | 640 | 560
+lexington-hs-2020-21 | 55689 | 3, 1, 2 | 2, 1, 3
+lexington-hs-2020-21 | 55713 | sqrt(6)/2 | √2/2
+lexington-hs-2020-21 | 55738 | 1s^2 2s^2 2p^6 3s^2 3p^6 4s^1 3d^5 | 1s^2 2s^2 2p^6 3s^2 3p^6 4s^1 3d^10
+lexington-hs-2020-21 | 55753 | 86 | 94
+lexington-hs-2020-21 | 55782 | ALL | 3 ONLY
+lexington-hs-2020-21 | 55802 | 45% - 55% | 40%-60%
+lexington-hs-2020-21 | 55829 | Torque | ANGULAR MOMENTUM
+lexington-hs-2020-21 | 55836 | I only | NONE
+lexington-hs-2020-21 | 55854 | ¼ | 1/2
+lexington-hs-2020-21 | 55872 | ACTH | POMC
+lexington-hs-2020-21 | 55881 | 3 meters | 172 meters
+lexington-hs-2020-21 | 55889 | 20 N | 640 N
+lexington-hs-2020-21 | 55902 | 9 | 3
+lexington-hs-2020-21 | 55916 | .25 | 31.25
+lexington-hs-2020-21 | 55922 | 13/6 | 13/4
+lexington-hs-2020-21 | 55937 | 2/3 | 11/18
+lexington-hs-2020-21 | 55942 | 3 only | 1 AND 3
+lexington-hs-2020-21 | 55959 | 2 | 2 and 3
+lexington-hs-2020-21 | 55961 | i+j+k | (−2i + j + k)/√6
+lexington-hs-2020-21 | 55966 | 16/25 | 2/5 + (2/5)ln(5/2)
+lexington-hs-2020-21 | 55981 | 1728π | 864π
+lexington-hs-2020-21 | 71297 | Z) -cos(x) | W) sin(x)
+lexington-hs-2020-21 | 71298 | Radiation fog | Advection fog
+lexington-hs-2020-21 | 71304 | 1.25 | 2.5
+lexington-hs-2020-21 | 71314 | Ferredoxin | NADP+
+lexington-hs-2020-21 | 71340 | All | 2 AND 3
+lexington-hs-2020-21 | 71342 | M to the -⅓ power | M^(-1/3)
+lexington-hs-2020-21 | 71361 | 14 | 0
+lexington-hs-2020-21 | 71397 | 500 Megahertz | 200 Megahertz
+lexington-hs-2020-21 | 71418 | 2sqrt(61)/61 | 10√61/61
+lexington-hs-2020-21 | 71459 | 20m | 5m
+lexington-hs-2020-21 | 71460 | Radon | XENON
+lexington-hs-2020-21 | 87536 | 765 | 279
+lexington-hs-2020-21 | 125065 | 1.5R | 5/2 R
+lexington-hs-2020-21 | 125074 | II, III, I | O2, N2, F2
+lost-1 | 11249 | 2, 1, 3 | 2,3,1
+lost-1 | 11274 | 2, 3, 1 | 3,2,1
+lost-1 | 11277 | 2, 1, 3 | 1,2,3
+lost-1 | 11294 | 1) VECTOR BOSON, 2) FERMION, 3) FERMION, 4) VECTOR BOSON | 1) SCALAR BOSON, 2) FERMION, 3) FERMION, 4) VECTOR BOSON
+lost-1 | 11306 | 1/3 | √2/3
+lost-1 | 11312 | 504 | 360
+lost-1 | 11328 | 3, 2, 1 | 1,3,2
+lost-1 | 11522 | 32 | 28
+lost-1 | 11811 | X) Venus’s cloud layer is more stable than Earth’s | Z) Clouds of sulfuric acid obscure the surface of Venus from optical imaging
+lost-1 | 69938 | 2 | 4
+lost-1 | 87540 | I) 1 = 4; 2 = 2; 3 = 1; II) 3, 2, 1; 3) OBDUCTION | 1) PERIDOTITE 4, SHEETED DIKES 2, PILLOW BASALTS 1; 2) 3, 2, 1; 3) OBDUCTION
+lost-1 | 87547 | I. a) 1 b) 3 c) 2; II. DIAPIR; III. B | 1) DECOMPRESSION 1, FRICTIONAL 3, FLUX 2; 2) DIAPIR; 3) B
+lost-1 | 87557 | 1) ACE II RECEPTOR; 2) W) SSRNA | 1) ACE2 RECEPTOR; 2) W) ssRNA
+lost-1 | 87561 | I) S IS ANGULAR AND NONCONFORMITY; R IS DISCONFORMITY; II) G, H | 1) S IS AN ANGULAR UNCONFORMITY AND A NONCONFORMITY; R IS AN ANGULAR UNCONFORMITY AND A NONCONFORMITY; 2) G, H, I, F, J, K
+lost-3-hs | 96795 | NONE | 0
+lost-3-hs | 96819 | 581 | 7393
+lost-3-hs | 96906 | 3, 2, 1 | 1, 2, 3
+lost-3-hs | 96979 | arctan (114 37) | -arctan(114/37)
+lost-3-hs | 96988 | 67 | 68
+lost-3-ms | 97258 | 11 | 12
+lost-3-ms | 97385 | 3 ONLY | 2, 3
+lost-3-ms | 97425 | 1 AND 2 | 1, 2, 3
+lost-3-ms | 97502 | 1 ONLY | 1, 3
+lost-3-ms | 97507 | CUBE ROOT OF 2 TIMES E | ∛2 E
+mehs-rounds | 12267 | 1 AND 3 | 3 ONLY
+mehs-rounds | 12275 | 1.2 TIMES 10 TO THE NEGATIVE 4 | 1.2 × 10^-4
+mehs-rounds | 12277 | 50/49 | 40/39
+mehs-rounds | 12293 | 5/12 | 12/5
+mehs-rounds | 12305 | 12 KILOAMPERES | 120 KILOAMPERES
+mehs-rounds | 12316 | W) It will rise closer to the sea surface | X) It will fall towards the sea floor
+mehs-rounds | 12345 | PSEUDOCOELOM | COELOM
+mehs-rounds | 12351 | 26 LITERS | 26 CUBIC METERS
+mehs-rounds | 12356 | 11,000 | 35,833
+mehs-rounds | 12409 | 31.5 | 171/2
+mehs-rounds | 12417 | 40 | 3
+mehs-rounds | 12429 | NEGATIVE 54X OVER Y TO THE FIFTH | -54x/y^5
+mehs-rounds | 12431 | 2 AND 4 ONLY | 2 ONLY
+mehs-rounds | 12443 | 3.46 TIMES 10 TO THE NEGATIVE 17 | 3.46 × 10^-17
+mehs-rounds | 12447 | 7.4 MILLIVOLTS | 7.4 KILOVOLTS
+mehs-rounds | 12457 | 3, 4, 1, 2 | 2,1,4,3
+mehs-rounds | 12465 | 0.3 | 2.3
+mehs-rounds | 12474 | SQUARE ROOT OF 2 MINUS ROOT, 2 ALL OVER 2, (SQRT(2-SQRT(2))/2) | √(2-√2)/2
+mehs-rounds | 12485 | W) Real upright image | Y) Virtual upright image
+mehs-rounds | 12491 | 300 | 3000
+mehs-rounds | 12494 | 7 | 4
+mehs-rounds | 12499 | The quantity (x minus 2) to the negative 2 thirds power | (x-2)^(-2/3)
+mehs-rounds | 12520 | NEGATIVE 64 OVER 3 | 8
+mehs-rounds | 12521 | X) UV spectroscopy | W) Infrared spectroscopy
+mehs-rounds | 12529 | Negative 1 over 3 | -1/3
+mehs-rounds | 12567 | X) Converts ethanol to a more reactive nucleophile | Y) Converts propanoic acid to a more reactive electrophile
+mehs-rounds | 12572 | EPIPHYSIS | DIAPHYSIS
+mehs-rounds | 12575 | pi times the integral of x squared dx | π ∫ x^2 dx
+mehs-rounds | 12578 | 5 | 6
+mehs-rounds | 12602 | 6 PI TIMES THE QUANTITY 3 MINUS THE SQUARE ROOT OF 5 | 6π(3−√5)
+mehs-rounds | 12611 | 1 (-1 TO 2) | 3
+mehs-rounds | 12642 | X) Acetyl-CoA joins with oxaloacetate to form citrate | Y) Glucose is converted to pyruvic acid
+mehs-rounds | 12656 | 24 | 23
+mehs-rounds | 12657 | 19 | 39
+mehs-rounds | 12666 | Y) –2 and 12 | Z) –12 and 2
+mehs-rounds | 12667 | 10/21 | 1/5
+mehs-rounds | 12671 | 1 2 3 ONLY | 1 2 4
+mehs-rounds | 12731 | 2, 3, 4 | 2,3
+mehs-rounds | 12761 | 6.4 * 10 ^ 8 | 6.4 × 10^7
+mehs-rounds | 12769 | 2 ONLY | 2 AND 3
+mehs-rounds | 12787 | 22 | 23
+mehs-rounds | 12807 | 6 JOULES | 61 JOULES
+mehs-rounds | 12823 | 1.01 KILOJOULES | 1.008 KILOJOULES
+mehs-rounds | 12824 | 14 | 12
+mehs-rounds | 12843 | 7 TIMES 10 TO THE NEGATIVE 4 | 7 × 10^-4
+mehs-rounds | 12866 | 2 minus 26i | 2-26i
+mehs-rounds | 12930 | 21 | 17
+mehs-rounds | 12940 | 11 | 9
+mehs-rounds | 12946 | 72 | 24
+mehs-rounds | 12960 | Z) Decrease the resistance of the circuit | X) Increase the resistance of the circuit
+mehs-rounds | 12972 | 1 ONLY | 3 ONLY
+mhs-rounds | 13059 | 1 AND 2 | 3 ONLY
+mhs-rounds | 13146 | 1.1 | 0.6
+mhs-rounds | 13152 | 2 ONLY | 1 AND 2
+mhs-rounds | 13228 | 40π^2 | 160π^2
+mhs-rounds | 13353 | SQRT(2)/4 | √2/4
+mhs-rounds | 13373 | 500 m/s | 158 m/s
+mhs-rounds | 13400 | 1, 3, 2 | 1 AND 3
+mhs-rounds | 13403 | 2, 3, 1 | 2,1,3
+mhs-rounds | 13406 | 3 ONLY | 2 AND 3
+mhs-rounds | 13455 | 200 Kelvin | 450 Kelvin
+mhs-rounds | 13474 | 8 Newtons | 8 newtons per meter
+mhs-rounds | 13531 | 1, 3, 2, 4 | 2,4,3,1
+mhs-rounds | 13561 | 3 ONLY | NONE
+mhs-rounds | 13718 | 2000 | 318 Hz
+mhs-rounds | 69305 | 1) LDF (VAN DER WAALS, INDUCED DIPOLES) 2) -6 OR INVERSE 6 | 1) LDF; 2) -6
+mira-loma-question-database | 100492 | N-type layer; electrons | P-type layer; holes
+mira-loma-question-database | 100493 | Arsenic; Electron holes | Boron; Electron holes
+mira-loma-question-database | 100502 | W) Copper indium gallium selenide | Y) Gallium arsenide
+mira-loma-question-database | 100534 | (they just have to choose 5 from the following list!) hydrogen, oxygen, nitrogen, chlorine, fluorine, bromine, iodine, sulfur, or phosphorus | ANY 5 OF: hydrogen, oxygen, nitrogen, chlorine, fluorine, bromine, iodine, sulfur, phosphorus
+mira-loma-question-database | 100536 | Robert Boyle | Antoine Lavoisier
+mira-loma-question-database | 100583 | W) passive phase between 2 active phases | X) active phase during DNA replication and many other processes occur
+mira-loma-question-database | 100599 | W) hemoglobin | Z) collagen
+mira-loma-question-database | 100601 | W) pentose sugar | Z) inorganic base
+mira-loma-question-database | 100602 | coding | transcription
+mira-loma-question-database | 100690 | NEGATIVE 8 | -9
+mira-loma-question-database | 100766 | 116 | 117 grams
+mira-loma-question-database | 100782 | Fe+3, N+3, C-4 | Fe +3, C +2, N -3
+mira-loma-question-database | 100860 | LIMESTONE | Shale
+mira-loma-question-database | 100879 | 0.283km | 0.00283 km
+mira-loma-question-database | 100928 | -2cos(2x) | sin^2(x) + C
+mira-loma-question-database | 100938 | Gamma = sqrt(1 - v^2/c^2) | Gamma = 1/√(1-v^2/c^2)
+mira-loma-question-database | 101001 | PAPILLARY LAYER | RETICULAR LAYER
+mira-loma-question-database | 101147 | 3) It is a relatively cost efficient fuel source | 2) It is a relatively cost efficient fuel source
+mira-loma-question-database | 101188 | 140 | 120 V
+mira-loma-question-database | 101203 | 2, 3 | 2, 4
+mira-loma-question-database | 101216 | Xenon poisoning, Iodine pit, xenon pit, reactor slagging | Xenon poisoning
+mira-loma-question-database | 101380 | 24 | 64
+mira-loma-question-database | 101513 | I, II AND IV | I, II, III AND IV
+mira-loma-question-database | 101610 | 2 sqroot (6) | 2√6
+mira-loma-question-database | 101620 | Y) 0.61 | W) 0.21
+mira-loma-question-database | 101627 | George Lyell | CHARLES LYELL
+mira-loma-question-database | 101636 | e^x – 3 = y | y = e^(x − 3)
+mira-loma-question-database | 101638 | Z) Stratocumulus | Y) Altocumulus
+mira-loma-question-database | 101688 | Y) Altostratus | X) Cirrocumulus
+mira-loma-question-database | 101693 | [Ar] 4s^2 3d^9 | [Ar] 4s^13d^10
+mira-loma-question-database | 101743 | [Kr] 5s^2 3d^5 | [Kr] 5s^24d^5
+mira-loma-question-database | 101758 | Enthalpy | Entropy
+mira-loma-question-database | 101771 | Kepler’s Second Law of Planetary Motion | Kepler's First Law of Planetary Motion
+mira-loma-question-database | 101809 | Red Supergiant | SUBGIANT (HD 140283)
+mira-loma-question-database | 101814 | Z) Secant | X) Chord
+mira-loma-question-database | 101877 | Frost Wedging | PLEISTOCENE
+mira-loma-question-database | 101967 | 8 | 42
+mira-loma-question-database | 101971 | 133 Hz | 114 Hz
+mira-loma-question-database | 101973 | Quintessence | DARK ENERGY
+mira-loma-question-database | 102057 | 9.8 PASCALS | 9800 PASCALS
+mira-loma-question-database | 102076 | 1. DNA, 2. RNA, 3. RNA | 1. DNA, 2. DNA, 3. DNA
+mira-loma-question-database | 102080 | 0 | 1
+mira-loma-question-database | 102107 | Y) Adiabatic molar heat capacity | X) Isothermal molar heat capacity
+mira-loma-question-database | 102108 | 3R AND 4R | 7R/2 AND 9R/2
+mira-loma-question-database | 102134 | HADRONS, LEPTONS, AND BOSONS | QUARKS, LEPTONS, AND BOSONS
+mira-loma-question-database | 102199 | X) 2 | Y) 3
+mira-loma-question-database | 102201 | X) Conversion of 1 molecule of pyruvate to 1 molecule of lactate in fermentation | Y) Elongation of the peptide chain by 1 amino acid in translation by a ribosome
+mira-loma-question-database | 102204 | III, IV | III ONLY
+mira-loma-question-database | 102222 | Thigmotropism | Thigmonasty
+mira-loma-question-database | 102228 | Y) NAD^(+) | Z) Pyruvate
+mira-loma-question-database | 102231 | 31 (Hertz) | 16 (Hertz)
+mira-loma-question-database | 102255 | Helper T-cell | B cell
+mira-loma-question-database | 102547 | INFINITY | 0
+mira-loma-question-database | 102584 | 4 M/S | 28/11 M/S
+mira-loma-question-database | 102634 | ALL OF THEM | 1 AND 2
+mira-loma-question-database | 102645 | 42 | 33
+mira-loma-question-database | 102661 | PERIGEE | PERIAPSIS
+mira-loma-question-database | 102680 | 20 METERS PER SECOND | 20√2 METERS PER SECOND
+mira-loma-question-database | 102694 | I HAVE NO CLUE | 2-CHLOROPROPANE
+mira-loma-question-database | 102710 | W) The proportion of heat that goes into work | Y) The ratio of isobaric to isochoric molar heat capacities
+mira-loma-question-database | 102737 | (1) X, W, Y (2) (a) Right (b) Bohr Effect (c) Protons | 1) RIGHT; 2) BOHR EFFECT; 3) PROTONS
+mira-loma-question-database | 102756 | I: SP3D; II: SINGLE-BONDED X HAS 3, DOUBLE-BONDED X HAS 2, AND Y HAS 3 (NOT NECESSARY TO MENTION “SINGLE-BONDED” OR “DOUBLE BONDED”) | I: SP^3; II: SINGLE-BONDED X HAS 3, DOUBLE-BONDED X HAS 2, AND Y HAS 3
+mira-loma-question-database | 102774 | APPARENT MAGNITUDE | APPARENT MAGNITUDE AND FLUX
+mira-loma-question-database | 102784 | X) Europe | W) Asia
+mira-loma-question-database | 102786 | 15 SIGMA, 3 PI | 16 SIGMA, 3 PI
+mira-loma-question-database | 102797 | (1) ½ (2) 3 (3) Vertical | (1) 2 (2) 3 (3) Vertical
+mira-loma-question-database | 102819 | W) Individual molecules only move vertically | Y) Individual molecules move both horizontally and vertically
+mira-loma-question-database | 102880 | (1) (a) Meiosis II (b) Meiosis I (c) Anaphase I (2) (a) Anaphase I (b) Anaphase II | 1) MEIOSIS II; 2) MEIOSIS I; 3) ANAPHASE I; 4) ANAPHASE I; 5) ANAPHASE I
+mira-loma-question-database | 102896 | X) SN2 nucleophilic substitution | Y) Electrophilic aromatic substitution
+mira-loma-question-database | 102899 | 5 | -5
+mira-loma-question-database | 102908 | ANTIBONDING PI ORBITAL | ANTIBONDING ORBITAL
+mira-loma-question-database | 102946 | 0.5 milliohms | 0.5 ohms
+mira-loma-question-database | 102993 | mutually exclusive | independent
+mira-loma-question-database | 103050 | 1 and 2 | 1, 2, AND 3
+mira-loma-question-database | 103083 | 0.9 kJ/K | 0.1 kJ/K
+mira-loma-question-database | 103109 | none of them | ALL OF THEM
+mira-loma-question-database | 103134 | sqrt(3)/2 + i/2 | √3/2 + i/2
+mira-loma-question-database | 103166 | B/16 | B/4
+mira-loma-question-database | 103176 | Lorentz transformation | Quantum chromodynamics
+mira-loma-question-database | 103192 | 6 * 10^-3 J | 1.2 × 10^-2 J
+mira-loma-question-database | 103219 | 21,600 J | 43,200 J
+mira-loma-question-database | 103312 | 9 plus 0 | 9 + 0
+mira-loma-question-database | 103656 | PHOTOAUTOTROPHS AND CHEMOHETEROTROPHS (1st AND 2nd) | PHOTOAUTOTROPHS AND CHEMOAUTOTROPHS (1ST AND 2ND)
+mira-loma-question-database | 103671 | Z) Embryophytes | Y) Charophytes
+mira-loma-question-database | 103743 | 3 | 4
+mira-loma-question-database | 103764 | 2 | 1 AND 2
+mira-loma-question-database | 103780 | W) Incomplete Dominance | Y) Recessive
+mira-loma-question-database | 103806 | Z) Arsenic | W) Aluminum
+mira-loma-question-database | 103807 | I, II, III | II, III
+mira-loma-question-database | 103808 | W) Orchidaceae | X) Asteraceae
+mira-loma-question-database | 103809 | 334 KJ/K | 336 KJ/K
+mira-loma-question-database | 103812 | X) Thiocyanate ion | Z) Ozone molecule
+mira-loma-question-database | 103820 | Z) Increase histamine concentration in blood | Y) Repress the stimulation of protein kinase C
+mira-loma-question-database | 103896 | Y) Proline occupies the space for the backbone of the helix | Z) Proline's R group is connected to its backbone
+mira-loma-question-database | 103909 | Z) Carbon-oxygen | X) Carbon-hydrogen
+mira-loma-question-database | 103931 | TAIL BONE, JAW BONE, SHOULDER or SHOULDER BLADE | TAIL BONE, JAW BONE, COLLARBONE
+mira-loma-question-database | 103987 | Y) There are 46 chromatids in meiosis I | W) They have different number of chromosomes in the parent cell before division begins
+mira-loma-question-database | 104033 | X) Towards the heart | W) Away from the heart
+mira-loma-question-database | 104248 | ZERO | -10
+mira-loma-question-database | 104269 | 15 cubic meters | 15π CUBIC METERS
+mira-loma-question-database | 104275 | 4000N/s | 500 N·s
+mira-loma-question-database | 104361 | 5 | 3
+mira-loma-question-database | 104369 | 20 | 12π
+mira-loma-question-database | 104373 | ONE HALF | 1/3
+mira-loma-question-database | 104384 | 5500 | 5050
+mira-loma-question-database | 104390 | 1 and 2 | 2
+mira-loma-question-database | 104391 | 360 | 15
+mira-loma-question-database | 104422 | 4/9 | 1/4
+mira-loma-question-database | 104462 | Anode: 2Cl-(aq) -> Cl2(g) + 2e-; Cathode: 2Na+ + 2e- -> 2Na(s) | Anode: 2Cl^(-)(l) -> Cl2(g) + 2e^(-); Cathode: 2Na^(+)(l) + 2e^(-) -> 2Na(l)
+mira-loma-question-database | 104566 | By veins | XYLEM
+mira-loma-question-database | 104655 | Y) Nitrogen | Z) Iodine
+mira-loma-question-database | 104748 | 14 orbitals | 14 electrons
+mira-loma-question-database | 104756 | X) f-block | Z) p-block
+mira-loma-question-database | 104784 | 40 degrees Fahrenheit | 50 degrees Fahrenheit
+mira-loma-question-database | 104802 | 15000 Joules | 16,000 Joules
+mira-loma-question-database | 104932 | 589,690 | 589,590
+mira-loma-question-database | 104934 | C2H5O | C2H6O
+mira-loma-question-database | 104937 | 2 | 22
+mira-loma-question-database | 104945 | Trioxide | Trioxygen
+mira-loma-question-database | 104952 | 2. 96 | 3.16
+mira-loma-question-database | 104953 | 2.02 | 2.05
+mira-loma-question-database | 105059 | [Ar] 4s^2 3d^9 | [Ar] 4s^1 3d^10
+mira-loma-question-database | 105217 | Z) All have the same attraction | Y) A 10,000 kilogram object 1 kilometer away
+mira-loma-question-database | 105245 | 1, 3 AND 4 | 3 AND 4
+mira-loma-question-database | 105286 | 15/10816 | 15/676
+mira-loma-question-database | 105517 | I_(A)/I_(B)= (2.5)^3 = 15.6 ± 2.0 | 15.8
+mira-loma-question-database | 105559 | W) At large radii, the gravitational attraction between two bodies becomes arbitrarily weak | Y) There is a threshold at which the electrostatic interaction between two bodies becomes extremely small at extremely small radii
+mira-loma-question-database | 105561 | Z) 215 | X) 171
+mira-loma-question-database | 105569 | Z) S waves cannot pass through the Earth's inner core | Y) P waves cannot pass through the Earth's outer core
+mira-loma-question-database | 105665 | QUARTZ | FELDSPAR
+mira-loma-question-database | 105672 | X) Transgression | W) Orogeny
+mira-loma-question-database | 105729 | 2.5k | 3k
+mira-loma-question-database | 105760 | CHINA, UNITED STATES, INDIA, AUSTRALIA | AUSTRALIA, UNITED STATES, INDIA, CHINA
+mira-loma-question-database | 105776 | CHINA, UNITED STATES, CANADA, BRAZIL | UNITED STATES, CANADA, BRAZIL, CHINA
+mira-loma-question-database | 105796 | 2 | 3
+mira-loma-question-database | 105836 | Hydrogen sulfide | Dam
+mira-loma-question-database | 105857 | 0.07 | 0.063
+mira-loma-question-database | 105886 | 1000 | 31,600
+mira-loma-question-database | 106046 | DUODENUM | JEJUNUM
+mira-loma-question-database | 106116 | 64π | 16π
+mira-loma-question-database | 106154 | pleitotrophy | Epistasis
+mira-loma-question-database | 106156 | 12100/4 = 3025 | 3025
+mira-loma-question-database | 106361 | ANTON VON LEEUWENHOEK | ROBERT HOOKE
+mira-loma-question-database | 106370 | Z) Robert Millikan | W) Niels Bohr
+mira-loma-question-database | 106381 | ENRICO FERMI | ALBERT EINSTEIN
+mira-loma-question-database | 106593 | 1: + 2: + 3: – | 1: – 2: + 3: –
+mira-loma-question-database | 106607 | spd4 | spd4, pd5
+mira-loma-question-database | 106701 | Y) Real and larger than the object | X) Virtual and smaller than the object
+mira-loma-question-database | 106798 | Y: +2/3 | +2/3
+mira-loma-question-database | 106813 | W) Triton | Z) Europa
+mira-loma-question-database | 106814 | Z) Over 92 | X) 46
+mira-loma-question-database | 106829 | W) Magnesium chloride | Z) Glyceraldehyde-3-phosphate
+mira-loma-question-database | 106998 | Z) BF3 | Y) NH3
+mira-loma-question-database | 107031 | 100 centimeter | 98 CENTIMETERS
+mira-loma-question-database | 107160 | ENHANCED FUJITA INTENSITY SCALE | FUJITA SCALE
+mira-loma-question-database | 107170 | 0.4 OHMS | 0.83 OHMS
+mira-loma-question-database | 107177 | 1 AND 3 | 1 AND 2
+mira-loma-question-database | 107206 | PETROLEUM, COAL, NATURAL GAS | PETROLEUM, NATURAL GAS, COAL
+mira-loma-question-database | 107312 | TOWARDS THE RIGHT | TOWARDS THE LEFT
+mira-loma-question-database | 107456 | 0.05 mol | 0.025 mol
+mira-loma-question-database | 107522 | 20 meters squared | 12 meters squared
+mira-loma-question-database | 107537 | 10 kilograms | 5 kilograms
+mira-loma-question-database | 107624 | K^+ | Ca^2+
+mira-loma-question-database | 107644 | RIBULOSE-5-PHOSPHATE | RUBISCO
+mira-loma-question-database | 107670 | SQ. ROOT TWO | sec(x)
+mira-loma-question-database | 107820 | 1.80 x 10^9 | 1.80 × 10^10
+mira-loma-question-database | 107878 | 96 | 86
+mira-loma-question-database | 107920 | X) Boron | Z) Carbon
+mira-loma-question-database | 107938 | X) 4 units | Z) 6 units
+mira-loma-question-database | 107954 | a^4-2a^2b^2+b^4 | (a + b)^2(a − b)^2
+mira-loma-question-database | 107962 | W) Older | X) Younger
+mira-loma-question-database | 107975 | None | 2 AND 3
+mira-loma-question-database | 107987 | Ailuridae | Ailurus
+mira-loma-question-database | 107995 | I, III | I, II, IV
+mira-loma-question-database | 108012 | 2π | π
+mira-loma-question-database | 108026 | W) 0 | Z) 1
+mira-loma-question-database | 108065 | 18°C | 25°C
+mira-loma-question-database | 108071 | √(129) | 7
+mira-loma-question-database | 108137 | W) Covalently to phospholipids | Z) Non-covalently to protruding portions of integral membrane proteins
+mira-loma-question-database | 108152 | Z) Energy transformation; phosphorylation | W) Metabolism; digestion of lipids by pepsin
+mira-loma-question-database | 108156 | 6, 6, 3, 3, 4, 4 | 6, 6, 3, 3, 3, 3
+mira-loma-question-database | 108203 | 3, 3, 4 | 3, 3, 5
+mira-loma-question-database | 108263 | Y) 88 | W) 90
+mira-loma-question-database | 108275 | 250 JOULES | 250 CALORIES
+mira-loma-question-database | 108370 | Aluminum, molybdenum, tungsten | Beryllium, molybdenum, tungsten
+mira-loma-question-database | 108377 | 30 | -31
+mira-loma-question-database | 108386 | 2 AMNIONS, 1 CHORION | 1 AMNION, 1 CHORION
+mira-loma-question-database | 108427 | 1 | 1/4
+mira-loma-question-database | 108503 | sp^3d | sp^2
+mira-loma-question-database | 108763 | Z) Exocytosis | W) Endocytosis
+mira-loma-question-database | 108855 | 1 and 4 OR Calcium and Sodium | 3 and 4
+mira-loma-question-database | 108869 | 1 and 4 | 2 and 3
+mira-loma-question-database | 108885 | '1, 2, 3, and 4' OR 'All of them' | 1, 2, 3, and 4
+mira-loma-question-database | 108888 | W) 0 or 180 degrees | Y) 90 or 270 degrees
+mira-loma-question-database | 108915 | X) 100 Watt hours | Y) 1000 Watt hours
+mira-loma-question-database | 108920 | '1, 4, and 5' OR 'All but 2 and 3' | 1, 4, and 5
+mira-loma-question-database | 108952 | 1 and 2 OR Triacylglycerols and Adipocytes | 1
+mira-loma-question-database | 108962 | 25 BASE 16 | 27 BASE 16
+mira-loma-question-database | 108973 | 122 JOULES | 126 JOULES
+mira-loma-question-database | 108978 | '1, 2, and 5' OR 'Basalt, Diabase, and Paridotite' | 1, 2, and 5
+mira-loma-question-database | 108979 | EIGHTEEN THIRTEENTHS G/ML OR ONE AND FIVE THIRTEENTHS G/ML | 26/19 g/mL
+mira-loma-question-database | 109006 | QUARK, ATOM, MOLECULE, ORGANELLE, CELL, TISSUE, ORGAN, ORGAN SYSTEM, ORGANISM | ORGANISM, ORGAN SYSTEM, ORGAN, TISSUE, CELL, ORGANELLE, MOLECULE, ATOM
+mira-loma-question-database | 109054 | -1/2 | 1/2
+mira-loma-question-database | 109070 | Ununpentium | MOSCOVIUM
+mira-loma-question-database | 109227 | 1, 3 and 4 | 2
+mira-loma-question-database | 109269 | SCHIST | SLATE
+mira-loma-question-database | 109293 | 490 Hz – 510 Hz | 500 Hz to 512 Hz
+mira-loma-question-database | 109355 | Y) Neutron Star | W) White Dwarf
+mira-loma-question-database | 109369 | 1296π/5 OR 813.9 | 1296π/5
+mira-loma-question-database | 109517 | ALL EXCEPT BASALT | QUARTZ, TOPAZ, ROCHELLE SALT
+mira-loma-question-database | 109528 | Iscoceles | Equilateral
+mira-loma-question-database | 109553 | 0 | 1
+mira-loma-question-database | 109555 | Y) mr/(v^2 B) | X) mv/(Br)
+mira-loma-question-database | 109556 | X) clockwise if the magnitude of the magnetic field is increasing. | W) clockwise if the magnitude of the magnetic field is decreasing.
+mira-loma-question-database | 109595 | 2 and 3 | 1 and 3
+mira-loma-question-database | 109641 | 34.3 N | 34 N
+mira-loma-question-database | 109670 | The integral from negative pi over two to pi over two of cos(x) dx | ∫_(-π/2)^(π/2) cos(x) dx
+mira-loma-question-database | 109851 | 237 kJ/mol | -165 kJ/mol
+mira-loma-question-database | 109868 | Y) 15% | X) 20%
+mira-loma-question-database | 109872 | 25 J | 12.5 J
+mira-loma-question-database | 110015 | BLASTOCYST | TROPHOBLAST
+mira-loma-question-database | 110052 | CHLORINE | CHLORIDE ION (Cl^-)
+mira-loma-question-database | 110139 | 50 mL | 91 mL
+mira-loma-question-database | 110176 | AMERICAN STANDARD CODE FOR INFORMATION EXCHANGE | AMERICAN STANDARD CODE FOR INFORMATION INTERCHANGE
+mira-loma-question-database | 110183 | CELLULOSE | STARCH
+mira-loma-question-database | 110249 | METAPHASE | PROPHASE
+mira-loma-question-database | 110296 | Y) Coal | X) Natural Gas
+mira-loma-question-database | 110327 | ACIDIC | BASIC
+mira-loma-question-database | 110334 | i) E/sqrt{3} II) E*SQRT{3} III) Lab Frame: E/C, Frame A: E/ (SQRT{3}c), Frame B: SQRT{3}E/C | i) E/√3 II) E*√3 III) Lab Frame: E/C, Frame A: E/ (√3c), Frame B: √3E/C
+mira-loma-question-database | 110351 | 2013x*EXP(-X)-EXP(-X) | 2013e^(-x) − xe^(-x)
+mira-loma-question-database | 110356 | 2, Oxygen | 12, ON THE OXYGEN ATOMS
+mira-loma-question-database | 110358 | Downwards | Forward (eastward)
+mira-loma-question-database | 110361 | X) Arecibo Observatory, Puerto Rico | Z) Guizhou, China
+mira-loma-question-database | 110418 | 11 | 3
+mira-loma-question-database | 110521 | '1, 2, and 4' OR 'All but 3' | 1, 2, and 4
+mira-loma-question-database | 110575 | X) 0.5 M H3PO4 | W) 1 M H2SO4
+mira-loma-question-database | 110623 | Scavengers | HETEROTROPHS
+mira-loma-question-database | 110635 | 10100111001 | 539
+mira-loma-question-database | 110645 | 0 degrees longitude | Meridian (any line of longitude)
+mira-loma-question-database | 110650 | PROTOZOANS | PROKARYOTES
+mira-loma-question-database | 110651 | 374.67 K | 374.82 K
+mira-loma-question-database | 110681 | '1, 2, 3, and 4' OR 'All of them' | 1, 2, 3, and 4
+mira-loma-question-database | 110720 | 11 | 21
+mira-loma-question-database | 110721 | '4, 1, 5, 2, 3' OR 'Heartwood, Sapwood, Vascular cambrium, Secondary phloem, Periderm.' | 4, 1, 5, 2, 3
+mira-loma-question-database | 110743 | 62.5 mJ | 62.5 μJ
+mira-loma-question-database | 110747 | 1 and 4 | 1, 2, and 4
+mira-loma-question-database | 110749 | CONFORMER, REGULATOR, REGULATOR, REGULATOR, REGULATOR | REGULATOR, CONFORMER, CONFORMER, CONFORMER, CONFORMER
+mira-loma-question-database | 110759 | 21/72 | 7/24
+mira-loma-question-database | 110771 | 40 J/(mol*K) | 32.3 J/(mol*K)
+mira-loma-question-database | 110785 | 6/45 | 2/15
+mira-loma-question-database | 110787 | 10 meters / second^2 | 50 N
+mira-loma-question-database | 110798 | 30% | 49%
+mira-loma-question-database | 110799 | 20 radians/second | 79,995 radians/second
+mira-loma-question-database | 110804 | MESOPELAGIC, ABYSSOPELAGIC, LITTORAL, BATHYAL (1, 4, 3, 2) | LITTORAL, MESOPELAGIC, BATHYAL, ABYSSOPELAGIC (3, 1, 2, 4)
+mira-loma-question-database | 110809 | 20 Hz (because sqrt(k/m)) | 20 rad/s
+mira-loma-question-database | 110810 | 6.25 J (first find k using F=-kx then find U using U=.5kx2) | 625 J
+mira-loma-question-database | 110818 | 1, 2 | 1 only
+mira-loma-question-database | 110901 | 22 atm | 2 atm
+mira-loma-question-database | 110912 | 140 JxK^-1 | -140 JxK^-1
+mira-loma-question-database | 110964 | LEONHARD EULER | Carl Friedrich Gauss
+mira-loma-question-database | 110969 | 2500 calories | 2500 kilocalories
+mira-loma-question-database | 110979 | 1.5 root 2 (root of 4.5) | 3
+mira-loma-question-database | 111006 | 1/ (2.5)^2 or 0.2 | 0.16
+mira-loma-question-database | 111013 | STUDY OF LIFE; LIVING ORGANISMS, ETC | STUDY OF LIFE
+mira-loma-question-database | 111042 | ANTON VON LEEUWENHOEK | ANTONIE VAN LEEUWENHOEK
+mira-loma-question-database | 111043 | CEREBRUM, CEREBELLUM, SPINAL CORD | CEREBRUM, CEREBELLUM, BRAIN STEM
+mira-loma-question-database | 111094 | NISSL CELLS | NISSL BODIES
+mira-loma-question-database | 111143 | HYDROXYL, CARBONYL, CARBOXYL, PHOSPHATE, SULFHYDRYL | HYDROXYL, CARBONYL, CARBOXYL, AMINO, SULFHYDRYL, PHOSPHATE
+mira-loma-question-database | 111387 | 5 BILLION YEARS | 4.6 BILLION YEARS
+mira-loma-question-database | 111388 | BIG BANG THEORY | NEBULAR HYPOTHESIS
+mira-loma-question-database | 111396 | THEORY OF CONTINENTAL DRIFT | PLATE TECTONICS
+mira-loma-question-database | 111874 | STANDARD ENTHALPY OF FUSION OF WATER, STANDARD ENTHALPY | FUSION, VAPORIZATION, SUBLIMATION, O-H BOND ENTHALPY
+mira-loma-question-database | 111926 | Z) No possibility of life | Y) Only simple organisms
+mira-loma-question-database | 111997 | Z) Mars | Y) Venus
+mira-loma-question-database | 112112 | - i + j + k | -i-j + k
+mira-loma-question-database | 112161 | 1 and 3 | 2 and 3
+mira-loma-question-database | 112235 | Z) 2 | X) 3
+mira-loma-question-database | 112307 | 900 | 850 JOULES
+mira-loma-question-database | 112381 | 1 meter | 1.25 meters
+mira-loma-question-database | 112406 | 2 m | 1 m
+mira-loma-question-database | 112438 | 1, 2, 3 | 1 and 2
+mira-loma-question-database | 112450 | 2500 Joules | 25,000 Joules
+mira-loma-question-database | 112474 | 45°, 90°, 135°, 270° | 45°, 90°, 135°, 225°, 270°, 315°
+mira-loma-question-database | 112485 | 180° | 60°, 180°, 300°
+mira-loma-question-database | 112486 | 30°, 90°, 270°, 330° | 30°, 90°, 150°, 210°, 270°, 330°
+mira-loma-question-database | 112489 | sun, alpha centauri, beta centauri, Barnard's star, wolf 359 | sun, alpha centauri, Barnard's star, wolf 359, beta centauri
+mira-loma-question-database | 112494 | 1 meter | 1.25 meters
+mira-loma-question-database | 112513 | Z) Jack's linear velocity is greater than Jane's | W) Jane's centripetal acceleration is greater than Jack's
+mira-loma-question-database | 112524 | 3 | 2
+mira-loma-question-database | 112570 | x = π/3 + πk | x = π/3 + πk, x = 2π/3 + πk
+mira-loma-question-database | 112576 | 0.0001/h m/s | 10,000h m/s
+mira-loma-question-database | 112587 | 36 times | 9 times
+mira-loma-question-database | 112588 | Y) the mounting helps focus starlight to improve the light-collecting ability of the telescope | X) the mounting must be able to move to compensate for the rotation of earth
+mira-loma-question-database | 112596 | 0.8 N | 8 N
+mira-loma-question-database | 112649 | -1, 0, 1 | -1, 1
+mira-loma-question-database | 112666 | Z) heat flows from the surrounds into the system | X) the entropy of the surroundings must increase
+mira-loma-question-database | 112677 | 25 N | 25 J
+mira-loma-question-database | 112679 | sqrt (3/2) | (9/4, 3/2)
+mira-loma-question-database | 112709 | W) Gram-positive bacteria are able to retain the crystal violet stain because of their thick peptidoglycan walls | Z) lipidoglycan is present in Gram positive bacteria
+mira-loma-question-database | 112716 | 3 | 12
+mira-loma-question-database | 112726 | W) 0 kg | X) 1 kg
+mira-loma-question-database | 112736 | LARGE SYNOPTIC SKY TELESCOPE | LARGE SYNOPTIC SURVEY TELESCOPE
+mira-loma-question-database | 112738 | 1 m, VIRTUAL | 20 m, VIRTUAL
+mira-loma-question-database | 112767 | 'MURICA | UNITED STATES
+mira-loma-question-database | 112782 | 2 only | 3 only
+mira-loma-question-database | 112795 | 25 N | 50 N
+mira-loma-question-database | 112854 | W) 1/6th T | Y) 6 T
+mira-loma-question-database | 112871 | 1/2 (lnx) squared plus c | (ln x)^2/2 + C
+mira-loma-question-database | 112876 | 1. reducing 2. reducing 3. oxidizing 4. oxidizing | 1. reducing 2. reducing 3. oxidizing 4. reducing
+mira-loma-question-database | 112896 | e^4 + E / 2 | π(e^4 − e)/2
+mira-loma-question-database | 112902 | 0.33 meters | 0.67 meters
+mira-loma-question-database | 112917 | Y) closed | W) open
+mira-loma-question-database | 112922 | asphalt, diesel, kerosene, gasoline | gasoline, kerosene, diesel, asphalt
+mira-loma-question-database | 112926 | sqrt (4/3gh) | √(4/3gh)
+mira-loma-question-database | 112984 | 2.8 x 10^5 pascals | 1.2 × 10^5 pascals
+mira-loma-question-database | 113003 | solar forcing | orbital forcing
+mira-loma-question-database | 113005 | limit as n approaches infinity of e over n + 1 is less than one | limit as n approaches infinity of e/(n + 1) < 1
+mira-loma-question-database | 113009 | Z) liquid into supercritical fluid | Y) gas into supercritical fluid
+mira-loma-question-database | 113048 | X) 0.5 Newton, positive z-axis | Z) 0.5 Newton, negative z-axis
+mira-loma-question-database | 113074 | 3 4 1 2 | 2 1 4 3
+mira-loma-question-database | 113101 | 1 and 3 | 2 only
+mira-loma-question-database | 113118 | 2 and 3 | 2 only
+mira-loma-question-database | 113123 | 4h prime of 1 | 4h'(1)
+mira-loma-question-database | 113128 | 2 and 4 | 2 and 3
+mira-loma-question-database | 113167 | 13 | 12
+mira-loma-question-database | 113210 | 2 + sqrt (3) | 2
+mira-loma-question-database | 113214 | 1 and 3 | 1, 2 and 3
+mira-loma-question-database | 113223 | 1 only | none of them
+mira-loma-question-database | 113240 | e sub g | e_g
+mira-loma-question-database | 113368 | 119 cents | 118 cents
+mira-loma-question-database | 113393 | 90 000 000 000 grams OR 9 X 10^10 grams | 9 × 10^13 joules
+mira-loma-question-database | 113395 | 29 Joules | 12,000 Joules
+mira-loma-question-database | 113399 | 2 400 000 grams OR 2 400 kilograms | 0.6 grams
+mira-loma-question-database | 113464 | the preshock | the foreshock
+mira-loma-question-database | 113526 | X) nuclear energy | W) electromagnetic energy
+mira-loma-question-database | 113536 | 48,871.00 joules | 48,817.00 joules
+mira-loma-question-database | 113547 | 400 J | 4000 J
+mira-loma-question-database | 113549 | 6.5 meters | 0.65 meters
+mira-loma-question-database | 113930 | NEWTON METERS SQUARED PER COULOMBS SQUARED | N·m^2/C^2
+mira-loma-question-database | 113975 | 50 METERS | 5 METERS
+mira-loma-question-database | 113981 | 3 TIMES THE CUBE-ROOT OF 3 | 3∛3
+mira-loma-question-database | 113982 | THE SQUARE-ROOT OF 37 meters | √37 meters
+mira-loma-question-database | 114039 | Trigonal planar | tetrahedral
+mira-loma-question-database | 114047 | 51, 53, 59, 61, 67 | 53, 59, 61, 67
+mira-loma-question-database | 114098 | Trigonal Planar, Tetrahedral, Trigonal Bipyramidal | TRIGONAL PLANAR, TRIGONAL PYRAMIDAL, T-SHAPED
+mira-loma-question-database | 114296 | 1, 2, 3, 4 or all of them | 1, 4
+mira-loma-question-database | 114313 | Graviton | Graviton, photon, meson
+mira-loma-question-database | 114314 | 3/17 | 1/5
+mira-loma-question-database | 114321 | 5.1 x 10 ^ 7 | 5.1 × 10^8
+mira-loma-question-database | 114427 | BEAUFORT SCALE | SAFFIR-SIMPSON SCALE
+mira-loma-question-database | 114466 | Y) fossils are rarely found | X) fossils are not found at all
+mira-loma-question-database | 114548 | 8192 | 1024
+mira-loma-question-database | 114565 | Z) tornado | X) earthquake
+mira-loma-question-database | 114641 | PUMICE | OBSIDIAN
+mira-loma-question-database | 114691 | X) It will be negative. | Y) It will be positive.
+mira-loma-question-database | 114694 | 1/3 ohms | 30/31 ohms
+mira-loma-question-database | 114708 | 1320 Hertz | 1760 Hertz
+mira-loma-question-database | 114722 | 640 meters | 1120 meters
+mira-loma-question-database | 114729 | 1 AU OFF THE MOON | 1 AU FROM THE STAR
+mira-loma-question-database | 114847 | MEAN: 6, MEDIAN: 5, MODE: 2 | MEAN: 41/7, MEDIAN: 5, MODE: 2
+mira-loma-question-database | 114986 | 2 | 0
+mira-loma-question-database | 115024 | OPEN SYSTEMS INTERCONNECT | OPEN SYSTEMS INTERCONNECTION
+mira-loma-question-database | 115043 | Trichophycus Pedum | Treptichnus pedum
+mira-loma-question-database | 115055 | Z) Mars 3, USSR | W) Sojourner, USA
+mira-loma-question-database | 115063 | 2 only OR Capricornus | 2 and 4
+mira-loma-question-database | 115132 | 3 and 4 | 3
+mira-loma-question-database | 115198 | Y) They are found between glucose molecules | X) They link alpha and beta forms
+mira-loma-question-database | 115302 | MARS, JUPITER, SATURN, URANUS, NEPTUNE | MERCURY AND VENUS
+mira-loma-question-database | 115313 | Y) Circle | X) Hyperbola
+mira-loma-question-database | 115315 | 20 WATTS | 500 WATTS
+mira-loma-question-database | 115329 | SQRT(1/2)+SQRT(1/2)i | √(1/2)+√(1/2)i
+mira-loma-question-database | 115341 | PYRAMIDALIS | STAPEDIUS
+mira-loma-question-database | 115406 | 1:2 | 2:1
+mira-loma-question-database | 115449 | Z) Decreases and then increases | X) Decreases
+mira-loma-question-database | 115455 | X) 40 Newtons | Y) 80 Newtons
+mira-loma-question-database | 115494 | Chromosome 4 | HTT
+mira-loma-question-database | 115509 | prion | VIROID
+mira-loma-question-database | 115592 | Z) {1,4} | X) {2,3,5,6,8}
+mira-loma-question-database | 115642 | x=-1 | x = 1, x = -2
+mira-loma-question-database | 115779 | Y) 3s/5p | Z) 3s/5j
+mira-loma-question-database | 115804 | The mole, Avagadro’s Number | The mole
+mira-loma-question-database | 115820 | Sn^(2+) → Sn^(4+) (+ 4e^-) | Sn^(2+) → Sn^(4+) + 2e^(-)
+mira-loma-question-database | 115821 | 20 million Pascals, 20 Megapascals | 2 × 10^13 Pascals
+mira-loma-question-database | 115845 | 4 Joules | 4.05 × 10^5 J
+mira-loma-question-database | 115877 | X) Type Ib | W) Type Ia
+mira-loma-question-database | 115994 | Equilibrium Constant | 1
+mira-loma-question-database | 116242 | 18.3 RADIANS | 30.9 RADIANS
+mira-loma-question-database | 116248 | 140 DEGREES | 260 DEGREES
+mira-loma-question-database | 116297 | 1 AND 2 | 1 ONLY
+mira-loma-question-database | 116323 | 1 AND 3 | 2 AND 3
+mira-loma-question-database | 116329 | Z) aerobic respiration | W) degradation
+mira-loma-question-database | 116404 | X) gnathostomes are vertebrates that have jaws | Y) tetrapods are gnathostomes that have a terrestrially adapted egg
+mira-loma-question-database | 116432 | Z) deuteranomalous trichromats use too much blue in matching a shade of cyan with a mixture of blue and green | X) dichromats are missing two visual pigments
+mira-loma-question-database | 116433 | 48 SQUARE UNITS | 22 SQUARE UNITS
+mira-loma-question-database | 116559 | 1.00 g | 0.500 g
+mira-loma-question-database | 116571 | SUPERCRITICAL MASS | CRITICAL MASS
+mira-loma-question-database | 116591 | 0.5 | 1.5
+mira-loma-question-database | 116646 | -27 | -3√3
+mira-loma-question-database | 116834 | 1, 2, AND 4 | 1 AND 4
+mira-loma-question-database | 116901 | 40 | 37
+mira-loma-question-database | 116903 | -8200 kJ | -8300 kJ
+mira-loma-question-database | 116962 | 1 x 10^5 | 1 × 10^3
+mira-loma-question-database | 117000 | 2π | π^2/2
+mira-loma-question-database | 117082 | 7 SQUARE ROOT 10 SECONDS | 7√2 seconds
+mira-loma-question-database | 117224 | 2.0 x 10^6 | 1.9 × 10^6
+mira-loma-question-database | 117250 | y = 2 | x = -3
+mira-loma-question-database | 117258 | 1, 2, and 4 | 1, 3, and 4
+mira-loma-question-database | 125089 | X) Light-absorbing dyes (DSSC) | Z) Cadmium telluride
+mira-loma-question-database | 125090 | X) the process by which the cell takes up a substance by osmosis | W) the process by which the cell takes up a substance by surrounding it with the membrane
+mira-loma-question-database | 125109 | DICHROMATE ION (Cr2O7 2-); 2H+ + 2CrO4 2- == Cr2O7 2- + H2O | DICHROMATE ION (Cr2O7^(2-)); 2H^+ + 2CrO4^(2-) → Cr2O7^(2-) + H2O
+mira-loma-question-database | 125226 | Amine | ACID
+mira-loma-question-database | 125227 | Diethyl ether | METHYLAMINE
+mira-loma-question-database | 125315 | Z. 1/51 | 1/52
+mira-loma-question-database | 125371 | CONJUGATE ACID= NH4^+, CONJUGATE BASE= OH^- | 1) NH4^+; 2) OH^-
+mira-loma-question-database | 125439 | X) 4% | W) 1%
+mira-loma-question-database | 125461 | Y) e^-x | X) e^(1-x)
+mira-loma-question-database | 125510 | X) x = √6 sin(u) | Z) x = √6 sec(u)
+mit-2020 | 13935 | W) 4.8 | Z) 7.4
+mit-2020 | 14023 | 4, 3, 2, 1 | 1,2,3,4
+mit-2020 | 14363 | 2 only | 1 and 3
+mit-2021 | 14478 | 1 and 2 | 2 ONLY
+mit-2021 | 14483 | 1 and 2 | 2 only
+mit-2021 | 14750 | None of them | 3 ONLY
+mit-2021 | 14785 | X) 0.3 | Y) 0.5
+mit-2021 | 14958 | 10 coulombs | 10 coulombs/ε_0
+mit-2021 | 14996 | 60,000 pascals | 6,000 pascals
+mit-2021 | 51626 | 1 and 3 | 2 and 3
+mit-2022 | 15069 | 1, 2, 3 | 1 and 2
+mit-2022 | 15071 | Z) 1-nitro-2-propene | X) Nitroethene
+mit-2022 | 15211 | W) The star has an exoplanet with a retrograde orbit | X) The star has an exoplanet with a prograde orbit
+mit-2022 | 15267 | 1/4 | 1/8
+mit-2022 | 15421 | 50 | 40
+mit-2022 | 15531 | 8000 | 300
+mit-2022 | 15624 | 3, 2, 1 | 2,1,3
+mit-2022 | 69167 | 33 | 35
+mit-2023 | 15718 | 3, 2, 1 | 1, 2, 3
+mit-2023 | 15762 | Z) g/4 | Y) g/2
+mit-2023 | 15776 | 1 × 10^6 | 5 × 10^4
+mit-2023 | 15802 | 13π | (10 + 4√13)π
+mit-2023 | 15859 | W) Location of HII regions | X) Location of HI regions
+mit-2023 | 15966 | 1 and 2 | 2 only
+mit-2023 | 16137 | X) 2 boxes of volume 1 liter, each with ln(2) moles of gas | W) 2 boxes of volume 1 liter, each with 1 mole of gas
+mit-2023 | 16182 | Y) Its velocity is the group velocity and can exceed the speed of light | W) Its velocity is the phase velocity and can exceed the speed of light
+mit-2023 | 16222 | 10^3 | 10^6
+mit-2024 | 16507 | Z) The Hessian of potential energy has only negative eigenvalues | Y) The Hessian of potential energy has only positive eigenvalues
+mit-2024 | 16516 | X) X-linked recessive | W) X-linked dominant
+mit-2024 | 16645 | Y) Between T and 2 T | W) Less than T
+mit-2024 | 16680 | All | 1 AND 2
+mit-2024 | 16742 | 0.1 | 0.09
+mit-2024 | 16771 | Y) Equatorial mount | W) Altazimuth mount
+mit-2024 | 16853 | 11 | 19
+mit-2024 | 16871 | 3, 2, 1 | 1,3,2
+mit-2025 | 16975 | Y) Root nodule | X) Petiole
+mit-2025 | 16983 | Y) Lower, higher | Z) Lower, lower
+mit-2025 | 17067 | 2 AND 3 | 3 ONLY
+mit-2025 | 17241 | 1, 3, 2 | 1,2,3
+mit-2025 | 17676 | X) Steep slope, humid climate | Z) Gentle slope, humid climate
+mit-2025 | 17792 | ATLANTIC MERIDIONAL OCEAN CURRENTS | ATLANTIC MERIDIONAL OVERTURNING CIRCULATION
+mit-2025 | 17793 | -180 | 200
+mit-2025 | 17816 | 3, 1, 2002 | 3, 1, 2
+mit-2025 | 69092 | Y) 2 | X) 1
+mit-2025 | 86870 | C AND D | 3, 4
+mit-2025 | 86873 | 1) +2; 2) B ONLY | I) +2; II) 2
+mit-2025 | 86878 | 1) (0,0), (0,100), (90,10), (150,0) IN ANY ORDER; 2) SPECIES B | 1) (0,0), (0,100), (90,10), (150,0); 2) SPECIES B
+mit-2026 | 122973 | Sine of cosine of x | sin(cos x)
+mnsbt-2024 | 47893 | 2, 1, 3 | 2, 3, 1
+mnsbt-2024 | 48147 | 7 | 49
+mnsbt-2024 | 48213 | 2sqrt(3)/3 | 4
+mnsbt-2024 | 48239 | 3U | 3.5U
+mnsbt-2024 | 48326 | R/5 | R/√13
+mnsbt-2024 | 48346 | 2/3 | 3/2
+mnsbt-2024 | 48349 | 1, 2, 4 | 2, 4
+mnsbt-2024 | 48389 | 5 | 21/4
+mnsbt-2024 | 48395 | 3 ONLY | 2 AND 3
+mnsbt-2024 | 48405 | 1: ALL; 2: 2 AND 3 | 1) 1 AND 2; 2) 2 AND 3
+mnsbt-2024 | 48408 | π/8 | π/4
+mnsbt-2024 | 48428 | ½ | 1/3
+mnsbt-2024 | 48455 | 1: -2; 2: 2 | 1: 2; 2: 2
+mnsbt-2024 | 48469 | 1620 | 2040
+mnsbt-2024 | 48479 | 1/5 | 1/10
+mnsbt-2024 | 48485 | 1 ONLY | 1 AND 3
+mnsbt-2024 | 48489 | 12.5 | 17.5
+mnsbt-2024 | 48508 | DIRICHLET BOUNDARY CONDITION | CAUCHY BOUNDARY CONDITION
+mnsbt-2024 | 48514 | THIRD ADIABATIC INVARIANT | FIRST ADIABATIC INVARIANT
+mnsbt-2024 | 48518 | 1 AND 3 | NONE
+moose-2026-ms | 127206 | 1, 2, 4 | 1, 2
+mosfet-2 | 18539 | 5 SQRT(2) | 5√2
+mosfet-2 | 18568 | W) NH3 | X) H2O2
+mosfet-2 | 18586 | O of n log n | O(n log n)
+mosfet-2 | 18773 | SQRT (15) / 8 | √15/8
+mosfet-2 | 18888 | The value of K sub w remains constant at all temperatures | The value of K_w remains constant at all temperatures
+mosfet-2024 | 41176 | 9 * sqrt(3) / 2 | 9√3 / 2
+mosfet-2024 | 41204 | 8/15 | 4/7
+mosfet-2024 | 41405 | X) 20 | Y) 30
+mosfet-2024 | 41424 | 8 | 32/3
+mosfet-2024 | 41606 | 32/243 | 31/243
+mosfet-2024 | 41628 | 2 ONLY | 1 AND 2
+mosfet-2024 | 71122 | X) 0.5 molal sodium phosphate | W) 0.4 molal sulfuric acid
+mosfet1 | 33388 | 2, 1, 3 | 1,2,3
+mosfet1 | 69855 | Kc divided by the quantity RT squared | Kc/(RT)^2
+ncb-2026 | 43910 | 4 | 6
+ncb-2026 | 43974 | Oscillator strength | Quantum yield
+ncb-fall-2026 | 88000 | 1, 3 | 1, 2, 3
+ncb-fall-2026 | 88060 | 3, 2, 1 | 3, 1, 2
+ncb-fall-2026 | 88174 | 0.5, 1/2; 0.025, 1/40 | 0.5 and 0.025
+nesb | 19521 | Y) engine’s force is greater than the frictional force. | Z) engine’s force is equal to the frictional force.
+nesb | 19523 | Z) is a function of a solute on a given solvent. | Y) is independent of the solute used in making the solution.
+nesb | 19583 | Z) collecting tubule. | Y) Bowman’s capsule.
+nesb | 19673 | A divided by d | A/d
+nesb | 19741 | 8 | 10
+nesb | 19905 | PITUITARY GLAND | HYPOTHALAMUS
+nesb | 20060 | 16 | 8
+nesb | 20362 | LUCIFERASE | LUCIFERIN
+nesb | 20395 | SIERRA NEVADA | ROCKY MOUNTAINS
+nnhs-rounds | 20656 | 8 | 22
+nnhs-rounds | 20696 | -1/3 DIOPTERS | -3/2 DIOPTERS
+nnhs-rounds | 20701 | n over the natural log of n | n/ln n
+nnhs-rounds | 20712 | 12 | -12
+nnhs-rounds | 20757 | W) -30 | Z) 30
+nnhs-rounds | 20768 | Y) 0.7 | Z) 0.8
+nnhs-rounds | 20798 | 1000 VOLTS PER METER | 100 N/C
+nnhs-rounds | 20830 | CATHETER | STENT
+nnhs-rounds | 20896 | 4√3 - 6 | 8√3/3-4
+nnhs-rounds | 20908 | √3 | -√3
+nnhs-rounds | 20994 | Y) 50 | X) 40
+nnhs-rounds | 21118 | Z) The satellite’s total energy increases by 1 joule | X) The satellite gains 1 joule of potential energy
+nnhs-rounds | 87642 | 3700 PASCALS | 3.7 × 10^6 PASCALS
+nsb-ms-regs | 73493 | 10,278 | 10,269
+nsb-ms-regs | 75018 | ALL | RADIO WAVES; X-RAYS; VISIBLE LIGHT
+nsb-ms-regs | 75138 | JELLYFISH; CORALS | ALL
+nsb-ms-regs | 75704 | Y) .99 | X) 0.92
+nsb-ms-regs | 75873 | 12 | 16
+nsb-ms-regs | 75891 | -10xy – 4x + 6y | -8xy-4x + 6y
+nsb-ms-regs | 76100 | LOBSTER | NEMATODE, LOBSTER
+nsb-ms-regs | 76185 | W) north | Y) east
+nsb-ms-regs | 76198 | Z) 1 day | Y) 1 hour
+nsb-ms-regs | 76377 | y = -4x + 6 | y = -4x + 9
+nsb-ms-regs | 77047 | S times R is less than 0 | S · R is less than 0
+nsb-ms-regs | 78005 | CHLOROPHYLL | AUXIN
+nsb-ms-regs | 78062 | KAlSi2O2 | KAlSi3O8
+nsb-ms-regs | 78178 | Z) Adherent junctions | Y) Tight junctions
+nsb-ms-regs | 78179 | ACTINOMYCETES, CHILOPODA, ISOPODA, PELECYPODA | ACTINOMYCETES, CHILOPODA, ISOPODA
+nsb-ms-regs | 78944 | 3/216 | 1/72
+nsb-ms-regs | 79002 | W) Barchan | X) Transverse
+nsb-ms-regs | 79035 | Y) There are infinitely many such values of b | X) There is exactly one such value of b
+nsb-ms-regs | 79420 | HARMFUL ALGAE (or ALGAL) BLOOM | HARMFUL ALGAL BLOOM
+nsb-ms-regs | 80652 | CONTINENTAL DRIFT | PLATE TECTONICS
+nsb-ms-regs | 80806 | W) Oceanic coastal regions | Y) Bases of mountain streams
+nsb-ms-regs | 81170 | 1, 3, AND 4 | 1, 2, AND 4
+nsb-ms-regs | 81328 | HUBBLE | JAMES WEBB SPACE TELESCOPE
+nsb-ms-regs | 81647 | X) Hydropower | Y) Biomass
+nsb-ms-regs | 81924 | Z) Peat | Y) Anthracite
+nsb-ms-regs | 82288 | W) Hydroelectric | Y) Wind turbines
+nsb-ms-regs | 83349 | 3 times ten to the 5th | 3 × 10^5
+nsb-ms-regs | 84496 | 1000 | 900
+nsb-ms-regs | 85695 | W) Carbon monoxide | X) Carbon dioxide
+nsb-nationals-2005 | 89285 | W) to prevent damage to the read/write heads on the hard drive | X) to speed up access to files
+nsb-nationals-2005 | 89542 | 1/3 sqrt(15) | 1/3√15
+nsb-nationals-2005 | 89603 | Z) high critical angle and high index of refraction | W) low critical angle and high index of refraction
+nsb-nationals-2005 | 89626 | 1/sqrt(x^2 + 1) | 1/√(x^2 + 1)
+nsb-nationals-2005 | 89653 | W) holoblastic cleavage | X) meroblastic cleavage
+nsb-nationals-2005 | 89683 | Y) electrical insulator | W) electrical semiconductor
+nsb-regionals-2002-b | 88378 | 33 | 34
+nsb-regionals-2002-b | 88492 | X) scanning electron microscopy | Z) transmission electron microscopy
+nsb-regionals-2002-b | 88543 | W) midnight | Y) sunset
+nsb-regionals-2002-b | 88584 | TRANSDUCTION | TRANSFORMATION
+nsb-regionals-2002-b | 88627 | –65 AND –67 | 65 AND 67
+nsb-regionals-2002-b | 88882 | wavelength equals Planck’s constant over the quantity mass times velocity | wavelength equals Planck’s constant/(mass × velocity)
+nsb-regionals-2002-b | 88885 | X) an ester | Y) an alcohol
+nsb-regionals-2002-b | 89017 | X) Culex | Y) Aedes
+nsb-regionals-2002-b | 89022 | 24.6 | 49.2
+nsb-regs | 56029 | LARGEST = Rb^+ | Rb^+; Li^+
+nsb-regs | 56380 | R divided by 2 | R/2
+nsb-regs | 56392 | the Sun has an apparent magnitude of about negative 12 | the Sun has an apparent magnitude of about -12
+nsb-regs | 56614 | X) microscale | W) mesoscale
+nsb-regs | 56628 | OXIDIZED = Zn; REDUCED = Cu | Zinc; Copper
+nsb-regs | 56676 | MATRIX | INTERMEMBRANE SPACE
+nsb-regs | 56768 | 200 | 193
+nsb-regs | 56817 | HYDROGEN; HELIUM; CARBON | OXYGEN; HELIUM; HYDROGEN
+nsb-regs | 56847 | W) Amphibolite | Y) Schist
+nsb-regs | 56959 | 1) 2, 2) 3, 3) 2, 4) 5 | 1) 2, 2) 4, 3) 2, 4) 5
+nsb-regs | 57187 | 0.89 | 0.65
+nsb-regs | 57487 | 1, 2, 3, 4 | 1, 2, 4, 3
+nsb-regs | 58074 | X) descending limb of the loop of Henle | Y) proximal convoluted tubule
+nsb-regs | 58681 | W) Crust | X) Mantle
+nsb-regs | 58810 | X) Coal | W) Natural gas
+nsb-regs | 58881 | ULNAR | RADIAL
+nsb-regs | 58948 | Y) Cluster | X) Stratified random
+nsb-regs | 58977 | x = 25 | 25
+nsb-regs | 59046 | IgA | IgG
+nsb-regs | 59259 | CENTER | THE OUTER EDGE
+nsb-regs | 59382 | 25 | 0.025
+nsb-regs | 59384 | FORWARD FOR t < 2 AND BACKWARD FOR t > 2 | [t < 2]; [t > 2]
+nsb-regs | 59474 | Y) Eurasia | X) Central and South America
+nsb-regs | 59518 | PECCARIES, CAMELS, AND GOATS | PECCARIES, CAMELS, GOATS, AND BISON
+nsb-regs | 59590 | REVERSE | NORMAL
+nsb-regs | 59672 | PSEUDOCOELOM | COELOM
+nsb-regs | 59749 | 3 | -3
+nsb-regs | 59773 | BORON, ALUMINUM, BERYLLIUM | BORON AND ALUMINUM
+nsb-regs | 59804 | MANGANESE, MAGNESIUM, AND SELENIUM | MANGANESE AND SELENIUM
+nsb-regs | 59964 | 70 | 20
+nsb-regs | 59989 | Increasing the voltage by a factor of the square root of 2 | Increasing the voltage by a factor of √2
+nsb-regs | 60273 | W) Fluorine | Z) Chlorine
+nsb-regs | 60374 | 0.5 | 0.75
+nsb-regs | 60379 | 5 | -5
+nsb-regs | 60421 | W) Where DNA replication begins, found on the DNA template | X) Where transcription begins, found on the DNA
+nsb-regs | 60475 | Sine of 41° | sin 41°
+nsb-regs | 60502 | 3.2 | 4.2
+nsb-regs | 60584 | 10 | 5
+nsb-regs | 60898 | INVERSE SQUARE | INVERSE SQUARE ROOT
+nsb-regs | 60953 | 4 | 2
+nsb-regs | 61065 | 4 | 6
+nsb-regs | 61191 | W) Gaseous diffusion | X) Gaseous centrifugation
+nsb-regs | 61514 | DOPPLER EFFECT | DOPPLER EFFECT AND HEISENBERG UNCERTAINTY PRINCIPLE
+nsb-regs | 61768 | 1, 2, AND 3 | 1 AND 2
+nsb-regs | 61934 | PSEUDOCOELOM | COELOM
+nsb-regs | 62154 | 7300 | 8500
+nsb-regs | 62283 | 3 | NONE
+nsb-regs | 62434 | a star b = the fraction with numerator a + b and denominator a times b | a star b = (a + b)/(ab)
+nsb-regs | 62465 | 54 times the square root of 3 | 54√3
+nsb-regs | 62558 | 13 times the square root of 2 | 13√2
+nsb-regs | 62760 | Two-thirds to the nth power | (2/3)^n
+nsb-regs | 62952 | 3 times the square root of 5 | 3√5
+nsb-regs | 63054 | SQUARE ROOT OF 2 OVER 2 | (√2)/2
+nsb-regs | 63061 | One-fourth the cosine of 2 theta | (1/4) cos 2θ
+nsb-regs | 63076 | EMPIRICAL FORMULA: SiO4, CHARGE: 4- | SiO4; 4^-
+nsb-regs | 63093 | 2 times the square root of 13 | 2√13
+nsb-regs | 63104 | 1, 2, 3 | 1, 3
+nsb-regs | 63681 | 1 AND 3 | 3
+nsb-regs | 63797 | 16 sine of 18° | 16 sin 18°
+nsb-regs | 63847 | SQUARE ROOT OF 3 and NEGATIVE SQUARE ROOT OF 3 | √3 AND -√3
+nsb-regs | 64001 | 1) sp3; 2) d2sp3; 3) sp2 | sp^3; d^2sp^3, sp^3d^2; sp^2
+nsb-regs | 64353 | 961 | 1000
+nsb-regs | 64387 | 30 | 29
+nsb-regs | 64408 | The fraction with numerator x squared and denominator 5 minus x | x^2/(5-x)
+nsb-regs | 64419 | 5 | 20
+nsb-regs | 64431 | 1 | 1 AND 2
+nsb-regs | 64462 | X) Benzoic acid | W) Benzene
+nsb-regs | 64681 | SQUARE ROOT 2 OVER 2 | (√2)/2
+nsb-regs | 64854 | Tangent theta | tan θ
+nsb-regs | 64986 | 1, 3, 2 | 1, 2, 3
+nsb-regs | 65054 | W) 1 | X) 15
+nsb-regs | 65421 | ALL | 1 AND 3
+nsb-regs | 66092 | 1, 3 | ALL
+nsb-regs | 66186 | TRIGONAL BIPYRAMIDAL AND SQUARE BIPYRAMIDAL | TRIGONAL BIPYRAMIDAL AND SQUARE PYRAMIDAL
+nsb-regs | 66519 | ALL | 2
+nsb-regs | 66697 | x greater than 6 | x > 6
+nsb-regs | 67550 | 1, 2, 3 | 2, 1, 3
+nsb-regs | 67577 | 26 | 21√3
+nsb-regs | 67612 | Z) An oligotrophic lake | W) A nutrient-rich, eutrophic lake
+nsb-regs | 67650 | 1 | 2
+nsba1 | 21198 | ROOT 5 OVER 2 | √(21/20)
+nsba1 | 21205 | 2, 3, 1 | 3,2,1
+nsba1 | 21207 | 2 * 10^-4 | 1 × 10^-4 SECONDS
+nsba1 | 21227 | 1/6 | 2/3
+nsba1 | 21230 | ALL | 1 AND 2
+nsba1 | 21327 | 2 SQRT 17 | 16√17
+nsba1 | 21365 | 5/14 | 14/5
+nsba1 | 21464 | W) Voltage leads current by 90° | X) Voltage lags current by 90°
+nsba1 | 21503 | 4 | 16
+nsba1 | 21720 | 2, 1, 3 | 3,1,2
+nsba1 | 21806 | Z) Down and to the right | Y) Down and to the left
+nsba1 | 21813 | FERREDOXIN | NADP+
+nsba1 | 21829 | 3, 1, 2 | 1,3,2
+nsba1 | 21832 | ALL | 1 AND 2
+nsba1 | 68959 | a sub n equals 1 over n squared | a_n = 1/n^2
+nsba2 | 21854 | 0.7 | 10/7
+nsba2 | 22097 | All | 1 AND 3
+nsba2 | 22116 | 3 | 0.25
+nsba4 | 72371 | 1, 3 | 1 ONLY
+nsba4 | 72376 | 1, 3 | 3 only
+nsba4 | 74662 | 3, 4, 1, 2 | 3 and 4 and 2 and 1
+nsfbl | 41712 | IN FRONT OF THE MIRROR, 24 | BEHIND THE MIRROR, 4.8
+nsfbl | 41854 | I ONLY | NONE
+nsfbl | 42134 | 2.5 × 10^6 | 6.25 × 10^4
+nsfbl | 42145 | CHLORITE AND HYPOCHLORITE | CHLORIDE AND HYPOCHLORITE
+nsi_2024 | 22144 | X) trifluoromethane | Z) sulfur hexafluoride
+nsi_2024 | 22188 | 4, 3, 1, 2 | 4,3,2,1
+nsi_2024 | 22216 | 3,2,1,4 | 4,1,2,3
+nsi_2024 | 22218 | 84 | 1568
+nsi_2024 | 22226 | -9.3 | 9.3
+nsi_2024 | 22231 | X) The reactivity would increase | Y) The reactivity would remain constant
+nsi_2024 | 22235 | -200 JOULES | 200 JOULES
+nsi_2024 | 22238 | Y) Bajada | W) Tombolo
+nsi_2024 | 22251 | 2300 | 1180
+nsi_2024 | 22264 | √(2)/2 meters | 1
+nsi_2024 | 22332 | W) Increase the concentration of Cu^(2+) | Y) Increase the concentration of Pt^(2+)
+nsi_2024 | 22336 | 231 Hz | 198 Hz
+nsi_2024 | 22371 | 30 cm | 6 cm
+nsi-2023 | 42226 | W) Black Hole Formation | Y) Neutron Star Formation
+nsi-2023 | 42260 | TOKAMAK | INERTIAL CONFINEMENT FUSION
+nsi-2023 | 42313 | LEACHING | ELECTROWINNING
+nsi-2023 | 42326 | 1, 2, 3 | 3, 2, 1
+nsi-2023 | 42347 | 1.76 kg·m/s | 9.29 × 10^8 kg·m/s
+nsi-2023 | 42391 | W) 27 | Y) 48
+nsi-2023 | 42408 | 1 AND 2 | 2
+nwi_2024 | 22782 | 1 AND 3 | 1 ONLY
+nwi_2024 | 22794 | 3, 1, 2 | 3, 2, 1
+nwi_2024 | 22795 | HELMHOLTZ FREE ENERGY | GIBBS FREE ENERGY
+nwi_2024 | 22884 | 1 AND 3 | 1, 2 AND 3
+nwi_2024 | 71027 | 255 | 25
+nwi-2025 | 52309 | 1 AND 2 | 3
+nwi-2025 | 52362 | 105 | 91
+nwi-2025 | 52419 | 2, 1, 3 | 2, 3, 1
+nwi-2025 | 52432 | 4 | 2
+nwi-2025 | 52454 | 840 | 839
+nwi-2025 | 52472 | 264/4165 | 132/4165
+nwi-2025 | 52511 | X) Formation of epoxides from halohydrins | Y) Dihydroxylation of alkenes
+nwi-2025 | 52536 | 3 only | NONE
+nwi-2025 | 52641 | 50 | 0.05
+nwi-2025 | 52646 | 12/25 | 156/625
+olympus-2022 | 23936 | 1 only | None
+olympus-2022 | 24115 | 12.5 | 25
+olympus-2022 | 24116 | Y) 6 × 10^-2 | W) 6 × 10^-4
+olympus-2022 | 24126 | All | 1 AND 2
+olympus-2022 | 24186 | 5 | 9
+olympus-2022 | 24439 | Cosmological constant problem | COSMOLOGICAL CONSTANT
+pohaku-2024 | 46970 | LIGNIN | CELLULOSE
+pohaku-2024 | 46985 | -$0.80 | $0.20
+pohaku-2024 | 46995 | 56 WAYS | 120 WAYS
+prometheus-2021 | 23171 | 3Rln3 | 0
+prometheus-2021 | 23178 | East | West
+prometheus-2021 | 23363 | -9.6 | 8
+prometheus-2021 | 23373 | 5; 1 | 7; 1/8192
+prometheus-2021 | 23459 | 2400 | 1200
+prometheus-2021 | 23475 | 1, 3, and 4 | 1 ONLY
+prometheus-2021 | 23561 | 9 | 5
+prometheus-2021 | 23692 | 2, 1, 3 | 2,3,1
+prometheus-2021 | 23729 | All | 2 and 3
+question-exchange-2016 | 95069 | 6 m/s | 2 M/S NORTH
+question-exchange-2016 | 95078 | X) The change in volume is positive, and the change in work done by the gas is negative. | W) The change in volume is positive, and the change in work done by the gas is positive.
+question-exchange-2016 | 95124 | (m / b) ln(20) | (m/a) ln 20
+question-exchange-2016 | 95170 | Y) Mountain | X) Ogive
+question-exchange-2016 | 95183 | 1.556 | 0.064
+question-exchange-2016 | 95186 | SQUARE ROOT OF 2 OVER 2 | -√2/2
+question-exchange-2016 | 95198 | South at 2 m/s | SOUTH AT 3.3 M/S
+question-exchange-2016 | 95199 | Limit does not exist | 0
+question-exchange-2016 | 95206 | 14 | 13
+question-exchange-2016 | 95213 | ferns, horsetails, club mosses | HORSETAILS
+question-exchange-2016 | 95243 | x = ½ + 2/π | x = 2/π − 1/2
+question-exchange-2016 | 95298 | Two of either Earth, Titan, or Pluto | ANY 2 OF: EARTH, TITAN, PLUTO, TRITON
+question-exchange-2016 | 95309 | Neutron Star | WHITE DWARF
+question-exchange-2016 | 95317 | Ultrasonic | 20,000 HZ
+question-exchange-2016 | 95325 | 0.4 | 1.74
+question-exchange-2016 | 95337 | 20 rad/s | 21.7
+question-exchange-2016 | 95341 | (y1 - 3) = ¾ * (x1 + 2) | y − 3 = ±(3/4)(x + 2)
+question-exchange-2016 | 95383 | Ga, Ni, Fe, Co | GADOLINIUM, NICKEL, IRON, COBALT
+question-exchange-2016 | 95430 | Y) Coal | W) Wind and Solar
+question-exchange-2016 | 95555 | X) United States | W) China
+question-exchange-2016 | 95591 | Peptidoglycan | TEICHOIC ACID
+question-exchange-2016 | 95647 | Y) sp^3d^3 | X) sp^3d^2
+question-exchange-2016 | 95670 | W) Fe | X) Ca
+question-exchange-2016 | 95685 | Hydrogen | HELIUM
+question-exchange-2016 | 95689 | A standard Hydrogen Electrode | SALT BRIDGE
+question-exchange-2016 | 95697 | 0.37 | 3.65
+question-exchange-2016 | 95704 | 1 and 3 | 1, 2 AND 3
+question-exchange-2016 | 95708 | Phenylalanine, Tyrosine, Tiyptophan | PHENYLALANINE
+question-exchange-2016 | 95793 | Gravitational disturbance by Jupiter prevented sufficient accretion of matter | JUPITER'S GRAVITY DISTURBED THE REGION AND PREVENTED ACCRETION
+question-exchange-2016 | 95814 | W) 1 year | X) 11 years
+question-exchange-2016 | 95893 | Y) Between the 1st and 4th quadrants | X) Between the 3rd and 4th quadrants
+question-exchange-2016 | 95914 | Z) There is not enough information to determine an answer | X) 0
+question-exchange-2016 | 95916 | (1/(sqrt2)) + (1/(sqrt2))i | √2/2 + (√2/2)i
+question-exchange-2016 | 95921 | Ln (abs(sec x + tan x)) + C | ln|sec x + tan x| + C
+question-exchange-2016 | 95937 | 56 (its 8C3) | 21
+question-exchange-2016 | 95964 | Z) It does not have a specific name | Y) The time constant
+question-exchange-2016 | 95985 | W) 84 | Y) 86
+question-exchange-2016 | 95991 | 48 micro Coulombs, 4.8 x 10A(-5) Coulombs | 48 MICROCOULOMBS
+question-exchange-2016 | 96015 | - G*(xy) 3*sqrt(3)/a | −3√3·Gxy/a
+question-exchange-2016 | 96026 | Y) 2.3 V | X) 0.6 V
+question-exchange-2016 | 96036 | 9.0 * 10^7 | 4.9 × 10^-7
+question-exchange-2016 | 96038 | X) second harmonic | Y) third harmonic
+question-exchange-2016 | 96129 | W) 4f | Z) 7s
+question-exchange-2016 | 96131 | ln(sec(2x))/2 | ln|sec(2x)|/2 + C
+question-exchange-2016 | 96141 | 25 Fermat prime: 2^2^n + 1, 3+5+17 = 25 | 25
+random | 34125 | X) Agulhas | Y) Mozambique
+random | 34175 | Y) the charge on each capacitor plate will decay at a faster rate | W) the current in the circuit will decay at a slower rate
+random | 34230 | 36π | 4√3 π
+random | 34310 | 4.5 A | 10/9 A
+random | 34311 | X) ω is less than 1/√(LC) | Z) ω is greater than 1/√(LC)
+random | 34342 | √2 | 2
+random | 34345 | 2, 4, 1, 3 | 4,2,1,3
+random | 34349 | Red Tides | DINOFLAGELLATES
+random | 34382 | √2 + i√2 and - √2 - i√2 | 2 + 2i and -2-2i (2√2 cis π/4 and 2√2 cis 5π/4)
+random | 34392 | 2 and 3 | 1 ONLY
+random | 34394 | sqrt(475/2π) | (475/(2π))^(1/3)
+random | 34400 | 4r | r
+random | 34402 | -E/2 | E/2
+random | 34414 | 3.1 x 10^36 ħ^2 | 1.5 × 10^36 ħ^2
+random | 34444 | TRIPLE RESPONSE | THIGMOMORPHOGENESIS
+random | 34479 | t = 2 AND t = 3/2 | t = 2 AND t = 2/3
+random | 34505 | 432 | 108√3
+random | 34509 | 54 | 108
+random | 34551 | 3 ONLY | 2 AND 3
+random | 34554 | 2 ONLY | 1 AND 2
+random | 34575 | W) All of the current will flow through the capacitor. | Y) Current will flow through both the capacitor and the resistor.
+random | 34613 | 114/169 | 8A/CC
+random | 34631 | 6√2+2√17+2√5 | 2√17+√13+√61
+random | 34642 | 5 MILLIMETERS | 2.5 MILLIMETERS
+random | 34723 | 100 grams per mole | 400 grams per mole
+random | 34784 | Y = I + IX (OR: Y = IX + I) | y = (i − 1)x + i
+random | 87528 | Y) Hybrid Breakdown | W) Mechanical
+random-stuff | 24469 | 2 and 3 | 2 ONLY
+random-stuff | 24486 | All | 1 AND 3
+random-stuff | 24490 | 0 | -sinh(1)
+random-stuff | 24572 | Y) Spontaneous at high temperatures | X) Spontaneous at low temperatures
+random-stuff | 24591 | +6 | +5
+random-stuff | 24651 | 1 is Saturn and 2 is Mars OR Saturn moves the slowest across the night sky while | 1) Saturn; 2) Mercury
+random-stuff | 24659 | The telescope gathered 16 times more light that the eye | The telescope gathered 16 times more light than the eye
+random-stuff | 24674 | IRON | CHROMIUM
+random-stuff | 24728 | I, III, IV | I, II, III, IV
+random-stuff | 24730 | SOLAR WIND | RADIATION PRESSURE
+random-stuff | 24829 | OXALOSUCCINATE | ISOCITRATE
+random-stuff | 24833 | 1280 | 420
+sbl | 25022 | 1) GIBBS PHASE RULE; 2) X - NEMATIC, Y - SMECTIC | 1) GIBBS PHASE RULE; 2) X IS NEMATIC, Y IS SMECTIC
+sbl | 25125 | 1 AND 2 | 2 ONLY
+sbl | 25127 | 2, 3, 1 | 2,1,3
+sbl | 25131 | 32/27 | 32/5
+sbl | 25139 | 2 AND 3 | 3 ONLY
+sbl | 25249 | ALL OF THEM | 1 AND 2
+sbl | 25260 | SELENIUM | IRON
+sbl | 25275 | 2, 3, 1 | 3,2,1
+sbl | 25295 | ALL | 1 AND 2
+sbl | 25347 | E | 2
+sbl | 25425 | 250 ROOT 2 | 250√3
+sbl | 25471 | 250 | 0
+sbl | 25515 | SPECTROSCOPIC PARALLAX | HUBBLE'S LAW
+sbl | 25888 | ALCOHOL | ALKENE
+sbl | 25955 | x is greater than or equal to –4 and less than or equal to 4 | -4 ≤ x ≤ 4
+sbl | 25962 | ALL | 2 AND 3
+sbl | 26450 | x is greater than or equal to –4 and less than or equal to 4 | -4 ≤ x ≤ 4
+sbl | 26500 | 32/27 | 32/5
+sbl | 26548 | SIGMA STAR | PI STAR
+sbl | 26549 | 2, 1, 3 | 2,3,1
+sbl | 26552 | TETANY | TETANUS
+sbl | 70166 | PULSARS | NEUTRON STAR
+sbl | 87604 | 1) 0; 2) Cl- | 1) 0; 2) HClO2
+sbl | 87615 | 1 PLUS ROOT 11 | 1 + √11
+sbl | 87627 | 1 PLUS ROOT 11 | 1 + √11
+sbst | 26632 | -4 | 4
+sbst | 26646 | 2, 3, 1 | 3, 2, 1
+sbst | 26672 | 1, 3, 2 | 3,1,2
+sbst | 26704 | ALL | 1 AND 3
+sbst | 26706 | 2, 3, 1 | 2,1,3
+sbst | 26721 | 1 AND 2 | 1 AND 3
+sbst | 26788 | 1 over the quantity s squared plus 1 | 1/(s^2 + 1)
+sbst | 26829 | 4 TIMES THE SQUARE ROOT OF 2 | 4√2
+sbst | 26837 | 2 TIMES THE SQUARE ROOT OF 195 | 2√195
+sbst | 26877 | 2 AND 3 | 1 ONLY
+sbst | 26887 | 1, 2, 3 | 2,1,3
+sbst | 26917 | x is greater than 0 and less than or equal to 3 | 0 < x ≤ 3
+sbst | 26961 | 10800 | 9800
+sbst | 26974 | 1 AND 2 | 1 ONLY
+sbst | 26984 | Cosine of t | cos t
+sbst | 27013 | 1, 2, 3 | 3,2,1
+sbst | 27112 | y = the absolute value of the quantity x minus 10 | y = |x-10|
+sbst | 27160 | 1 AND 3 | 2 AND 3
+sbst | 27179 | ALL | 1 AND 3
+sbst | 69615 | 9 | 7
+sbst | 69617 | X) –4 | W) –3
+sbst | 69630 | 24/49 | 840/1681
+sbst | 69639 | DIAMOND CUBIC | ZINC BLENDE
+sbst-spring | 27292 | 2, 1, 3 | 1,2,3
+sbst-spring | 27302 | 4.8 BILLION | 7.1 BILLION
+sbst-spring | 27319 | X) Low pH, high calcium ion concentration | Y) High pH, low calcium ion concentration
+sbst-spring | 27357 | 2 AND 3 | 2 ONLY
+sbst-spring | 27523 | Y) 30 degrees north | Z) 60 degrees north
+sbst-spring | 27582 | –3.7 | -11.2
+sbst-spring | 27583 | 1000 | 500
+sbst-spring | 27584 | 144000/π | 24000/π
+sbst-spring | 27649 | 1 ONLY | 1 AND 4
+sbst-spring | 27774 | 2, 1, 3 | 1,2,3
+sbst-spring | 70291 | 1 AND 2 | 1 ONLY
+scb-2025 | 27921 | 20/sqrt(3) | 20/√3
+scb-2025 | 27927 | 3, 1, 2 | 3,2,1
+scb-2025 | 27993 | 163/52 | 107/26
+scb-2025 | 28018 | 1 and 2 only | 1 only
+scb-2025 | 28049 | 4(sqrt2)/3 | 4√2/3
+scb-2025 | 28061 | 652 N/m | 462 N/m
+scb-2025 | 28079 | X) 0.5 | Y) 0.75
+scb-2025 | 28106 | 2 | 4/3
+scb-2025 | 28116 | 6 | 171/140
+scb-2025 | 28145 | 231 | 2,1,3
+scb-2025 | 28333 | X) Hyperventilation and decreased partial pressure of carbon dioxide in the blood. | Y) Hypoventilation and increased partial pressure of carbon dioxide in the blood.
+scibowl-com-submissions | 118151 | X) schwann cells | Y) nodes of Ranvier
+scibowl-com-submissions | 118170 | Ether | Ester
+scibowl-com-submissions | 118209 | Z) Digest foreign substances | W) Package and store proteins for secretion
+scibowl-com-submissions | 118270 | W) Smooth muscle | Y) Skeletal muscle
+scibowl-com-submissions | 118299 | W) 1 | X) 2
+scibowl-com-submissions | 118307 | X) Atheroscleroase | Y) LDL Receptor proteins
+scibowl-com-submissions | 118316 | X) Positive Thermotaxis | Z) Negative Phototaxis.
+scibowl-com-submissions | 118350 | Thomas Engelmann | Theodor Engelmann
+scibowl-com-submissions | 118358 | cellulase, beta amylase | Cellulase
+scibowl-com-submissions | 118393 | pluripotent | Multipotent
+scibowl-com-submissions | 118398 | The rumen | Cecum
+scibowl-com-submissions | 118522 | Y) Cerebrum | Z) Cerebellum
+scibowl-com-submissions | 118533 | 1/8 | 3/16
+scibowl-com-submissions | 118547 | W) statolith | Y) amyloplast
+scibowl-com-submissions | 118585 | Skeletal muscle, Smooth muscle, Cardiac muscle | Skeletal, smooth and cardiac; skeletal and cardiac are striated
+scibowl-com-submissions | 118616 | Y) Bacteria, Ribosome, Virus, Prion | X) Bacteria, Virus, Ribosome, Prion
+scibowl-com-submissions | 118676 | Ribosomes, lipids, proteins, viruses, bacteria | Lipids, proteins, ribosomes, viruses, bacteria
+scibowl-com-submissions | 118738 | Z) Synaptonemal complex | Y) Kinetochores
+scibowl-com-submissions | 118762 | Z) Albert Sabin | X) Alexander Fleming
+scibowl-com-submissions | 118813 | K, P, C, O, F, G, S | Species, genus, family, order, class, phylum, kingdom
+scibowl-com-submissions | 118958 | Z) hollow sphere, whose rotation axis is through its center | X) hoop, whose rotation axis is through its center
+scibowl-com-submissions | 118990 | Nitrogen (N2), Carbon monoxide (CO), Water (H2O), Oxygen (O2) | Nitrogen, carbon dioxide, water and oxygen
+scibowl-com-submissions | 118999 | octahedral, trigonal bipyramidal | Trigonal bipyramidal
+scibowl-com-submissions | 119231 | Cr, Cu | Au, Cr, Cu
+scibowl-com-submissions | 119237 | X) Covalent bond | W) Hydrogen bond
+scibowl-com-submissions | 119253 | 1s1 2s1 | 1s2 2s1
+scibowl-com-submissions | 119262 | W) Bent | X) Trigonal planar
+scibowl-com-submissions | 119298 | HNO | H2N2O2
+scibowl-com-submissions | 119329 | Z) Trigonal-pyramidal | Y) Tetrahedral
+scibowl-com-submissions | 119527 | X) C2H6 | Z) CH4
+scibowl-com-submissions | 119570 | Poles | Subtropics
+scibowl-com-submissions | 119589 | 5 km | 1 km north
+scibowl-com-submissions | 119620 | 10 m | 2.5 m
+scibowl-com-submissions | 119623 | 20 m/sec^2 | 40 m/sec^2
+scibowl-com-submissions | 119685 | 3 N/m | 1200 N/m
+scibowl-com-submissions | 119705 | .0004 N | 4 × 10^-5 N
+scibowl-com-submissions | 119736 | W) wavelength | X) frequency
+scibowl-com-submissions | 119753 | 4 seconds | ∛16 seconds
+scibowl-com-submissions | 119803 | 1 | 4
+scibowl-com-submissions | 119913 | X) Thermodynamic | W) Isolated
+scibowl-com-submissions | 119931 | Z) 0 only in 1 plane between the two planes | Y) 0 in the entire space between the two planes
+scibowl-com-submissions | 119939 | X) 5000 kg | W) 1000 kg
+scibowl-com-submissions | 119942 | KE = 0 joules | KE = 0 J, PE = 160 J
+scibowl-com-submissions | 120001 | 1.6 × 10^-17 N | –1.6 × 10^-16 N
+scibowl-com-submissions | 120025 | Y) 100 | X) 50
+scibowl-com-submissions | 120095 | 64 | 81
+scibowl-com-submissions | 120117 | 3/32 | 57/64
+scibowl-com-submissions | 120118 | 2.8 | 1.7
+scibowl-com-submissions | 120171 | 4 | 8
+scibowl-com-submissions | 120210 | 256 | 340
+scibowl-com-submissions | 120268 | 1 | 0
+scibowl-com-submissions | 120306 | infinity miles per hour (but hes Chuck Norris...) | IMPOSSIBLE
+scibowl-com-submissions | 120320 | 950 | 900
+scibowl-com-submissions | 120324 | Saturday | Tuesday
+scibowl-com-submissions | 120341 | Expected value: 60 | Expected value 60, standard deviation 29
+scibowl-com-submissions | 120352 | 23/36 | 23/18
+scibowl-com-submissions | 120357 | 75 pie | 90π
+scibowl-com-submissions | 120378 | 359 | 179 degrees
+scibowl-com-submissions | 120400 | y = -1/(x+1) | y = 1/(1 − x)
+scibowl-com-submissions | 120413 | 1600 decimeters | 1600 square decimeters
+scibowl-com-submissions | 120423 | 11 | 7
+scibowl-com-submissions | 120480 | Y) a horizontal line | W) a circle
+scibowl-com-submissions | 120588 | X) 22 years | W) 11 years
+scibowl-com-submissions | 120591 | Planetary nebula | White dwarf
+scibowl-com-submissions | 120609 | Cepheus | Capricornus
+scibowl-com-submissions | 120663 | Mars | Mercury
+scibowl-com-submissions | 120669 | Mars | Mercury
+scibowl-com-submissions | 120672 | When Mars is at perihelion | WHEN MERCURY IS NEAR PERIHELION
+scibowl-com-submissions | 120676 | Hydrogen, Helium, iron, Nickel, Sulfur | Hydrogen, helium, iron, sulfur, nickel
+scibowl-com-submissions | 120695 | Z) Carbon dioxide | X) Ammonia
+scibowl-com-submissions | 120760 | Grand unified theory | Theory of everything
+scibowl-com-submissions | 120771 | X) Greatest Western Elongation | W) Greatest Eastern Elongation
+scibowl-com-submissions | 120805 | W) Faster than | Y) Slower than
+scibowl-com-submissions | 120884 | Uranus | Jupiter
+scibowl-com-submissions | 120909 | John Babtist Riccioli | Giovanni Battista Riccioli
+scibowl-com-submissions | 120955 | 4th | 5th
+scibowl-com-submissions | 121056 | Venus, Mars, Uranus | None of them
+scibowl-com-submissions | 121168 | Epicenter | Focus
+scibowl-com-submissions | 121236 | eon, era, epoch, period | eon, era, period, epoch
+scibowl-com-submissions | 121242 | Y) facets | X) faces
+scibowl-com-submissions | 121396 | Y) African | Z) North American
+scibowl-com-submissions | 121398 | Quartz | Feldspar
+scibowl-com-submissions | 121420 | Richter Scale | Modified Mercalli intensity scale
+scibowl-com-submissions | 121442 | Primary and secondary waves | Body waves and surface waves
+scibowl-com-submissions | 121543 | Y) wind | X) running water
+scibowl-com-submissions | 121557 | Hydrometer | Hygrometer
+scibowl-com-submissions | 121608 | Y) Plate tectonics | Z) Glaciation
+scibowl-com-submissions | 121658 | freeze-thaw erosion | Frost wedging
+scibowl-com-submissions | 121673 | Z) reverse fault | W) normal fault
+scibowl-com-submissions | 121690 | Y) 70% | Z) 80%
+scibowl-com-submissions | 121694 | 26.5˚ | 73.5˚
+scibowl-com-submissions | 121842 | Pacific, African, Eurasian, North American, Antarctic, South American, Australian | Pacific, North American, Eurasian, African, Antarctic, Australian, South American
+scibowl-com-submissions | 121904 | 70% | 84%
+scibowl-com-submissions | 122146 | X) femto | Z) peta
+scibowl-com-submissions | 122171 | Y) Gradian | Z) Gradient
+scibowl-com-submissions | 122179 | Z) Conductor, Conductor | X) Insulator, Conductor
+scibowl-com-submissions | 125731 | the square root of 169 | √169
+scibowl-com-submissions | 125755 | Y) constructive interference | X) carotenoids
+scibowl-com-submissions | 125871 | X) 10 times | W) 5 times
+scibowl-com-submissions | 125907 | 1230 | 1200
+scibowl-com-submissions | 125910 | S. America, Africa, Australia, Antarctica | ANY 2 OF: SOUTH AMERICA, AFRICA, AUSTRALIA, ANTARCTICA
+scibowl-com-submissions | 125933 | anthropocene | Holocene
+scibowl-com-submissions | 125938 | Fatty Acids | Hydrogen sulfide
+scibowl-com-submissions | 125953 | Z) rotation speed | W) temperature
+scibowl-com-submissions | 125981 | X) gas clouds | W) stars and neutron stars
+scibowl-com-submissions | 126344 | Z) 9 | W) 6
+scibowl-com-submissions | 126389 | CnH2n-2, where n is an integer (it is supposed to be in subscript) | CnH2n-2
+scibowl-com-submissions | 126405 | International Geophysics Year | International Geophysical Year AND 1957-1958
+scibowl-com-submissions | 126535 | Fertilizer dumped from the Mississippi River | FERTILIZER RUNOFF
+scibowl-com-submissions | 126545 | Z) sea urchins | X) coral
+scibowldb-hw | 93165 | Liver | SKIN
+scibowldb-hw | 93212 | 10220 | 102200
+scibowldb-hw | 93269 | 5 | 7
+scibowldb-hw | 93367 | 15 METERS PER SECOND | 7.5 METERS PER SECOND
+scibowldb-hw | 93399 | -4K | 4k
+scibowldb-hw | 93457 | X) parallel to the plane of incidence | W) perpendicular to the plane of incidence
+scibowldb-hw | 93476 | X) 0, positive | Y) 0, negative
+scibowldb-hw | 93672 | AN ELECTRON MOVING PARALLEL TO AN ELECTRIC FIELD; AN ELECTRON MOVING PERPENDICULAR TO AN ELECTRIC FIELD; AN ELECTRON MOVING PERPENDICULAR TO A MAGNETIC FIELD (1, 2, 4) | AN ELECTRON MOVING PARALLEL TO A MAGNETIC FIELD
+scibowldb-hw | 93674 | Y) 5 | X) 3
+scibowldb-hw | 93736 | HANS GEORG DEHMEL | HANS DEHMELT
+scibowldb-hw | 93791 | 3.3 CM BEHIND THE LENS | 10 CM BEHIND THE LENS
+scibowldb-hw | 93807 | Z) he measured the elementary charge of the electron | Y) he measured the mass of the electron
+scibowldb-hw | 93820 | HALL EFFECT | MOTIONAL EMF
+scibowldb-hw | 93841 | 40,000 VOLTS | -40,000 VOLTS
+scibowldb-hw | 93930 | ARMAND H.L. FIZEAU | HIPPOLYTE FIZEAU
+scibowldb-hw | 93938 | V * SQRT (2H / G) | v√(2h/g)
+scibowldb-hw | 94034 | Z) all of the above are common moderators | Y) boron
+scibowldb-hw | 94169 | SQRT(5) * C / 3 | (√5/3)c
+scibowldb-hw | 94200 | Z) none of the above | X) Compton repulsion effect
+scibowldb-hw | 94212 | 20 VOLTS | -20 VOLTS
+scibowldb-hw | 94232 | 3.1 * 10^15 HZ | 3.1 × 10^15 RADIANS PER SECOND
+scibowldb-hw | 94257 | PAUL DIRAC AND DEMETRI SKOBELTSYN (CARL ANDERSON DISCOVERED) | PAUL DIRAC AND CARL ANDERSON
+scibowldb-hw | 94304 | 3G/R | 15g/4
+scibowldb-hw | 94341 | 2 X 10^-6 | 5 × 10^5 TIMES
+scibowldb-hw | 94462 | 20RAD3 METERS | 20√3 METERS
+scibowldb-hw | 94535 | 2 AND 3 | 1
+scibowldb-hw | 94587 | "BLACK SMOKERS" (HOTTER), "WHITE SMOKERS" (COOLER) | BLACK SMOKERS AND WHITE SMOKERS
+scibowldb-hw | 94595 | 100 AMPERE | 10 AMPERES
+scibowldb-hw | 94597 | 920,000 OHMS (ALSO: 9.2 * 10^5 OHMS) | 92,000 OHMS
+scibowldb-hw | 94622 | 1 | 2 AND 3
+scibowldb-hw | 94634 | 3 MILLI OHMS AND 1233/60 AMPERES | 3 MILLIAMPERES AND 20.55 MILLIAMPERES
+scibowldb-hw | 94656 | Y) 0.1 Amps | X) 0.01 Amps
+scibowldb-hw | 94658 | 40 MSEC | 40 M/S
+scibowldb-hw | 94671 | 50,000 WATTS | 1.58 × 10^5 WATTS
+scibowldb-hw | 94694 | 6 METERS, 8 /(2 PI) HERTZ, 2 PI/8 SECOND | 6 METERS, 4/π HERTZ, π/4 SECONDS
+scibowldb-hw | 94701 | TWICE | 1/√2
+scibowldb-hw | 94707 | H/K | h/λ
+scibowldb-hw | 94723 | 1/6 M | 0.2 M/S
+scibowldb-hw | 94725 | SQ ROOT OF THE QUANTITY 2GM/R | √(2GM/r)
+scibowldb-hw | 94764 | 860KJ | 180 KJ
+scibowldb-hw | 94780 | THE AMPLITUDE OF THE ELECTRIC FIELD TIMES THE SPEED OF LIGHT IS EQUAL TO THE MAGNETIC FIELD | THE ELECTRIC FIELD AMPLITUDE IS c TIMES THE MAGNETIC FIELD AMPLITUDE
+scibowldb-hw | 94787 | 314 AMPERE | 785 AMPERES
+scibowldb-hw | 94844 | Y) is the same as before | W) has decreased
+scibowldb-hw | 94862 | 0.5 FT^3 | 0.5 CUBIC METERS
+scibowldb-hw | 94887 | Y) 125% | W) 50%
+scibowldb-hw | 94905 | CU AND NA | FE AND NI
+scibowldb-hw | 94922 | W) Group velocity | X) Phase velocity
+scibowldb-hw | 94923 | 2 X 10^-7 METERS PER SECOND | 4 × 10^-8 METERS PER SECOND
+scibowldb-hw | 94925 | 180 NEWTON | 480 NEWTONS
+scibowldb-hw | 94978 | BECAUSE HEXABORIDES HAVE A LOW WORK FUNCTION | THEY HAVE A LOW WORK FUNCTION
+scibowldb-hw | 96386 | PI OVER THREE RADIANS PER SCOND | π/3 RADIANS PER SECOND
+science-bowl-subject-sets-1991-93 | 89831 | PLUTO | MERCURY
+science-bowl-subject-sets-1991-93 | 89874 | PLUTO | MERCURY
+science-bowl-subject-sets-1991-93 | 90040 | MARS | VENUS
+science-bowl-subject-sets-1991-93 | 90088 | Z) The corona | W) The core
+science-bowl-subject-sets-1991-93 | 90170 | W) type A | X) type B
+science-bowl-subject-sets-1991-93 | 90206 | W) medullary cavity | X) cancellous bone
+science-bowl-subject-sets-1991-93 | 90237 | Z) MSH – melanocytes | X) ACTH – anterior pituitary
+science-bowl-subject-sets-1991-93 | 90281 | CO2 (CARBON DIOXIDE) AND H2O (WATER) | CARBON DIOXIDE AND WATER
+science-bowl-subject-sets-1991-93 | 90340 | Able to fix nitrogen or with bacteria can fix nitrogen | NITROGEN FIXATION
+science-bowl-subject-sets-1991-93 | 90484 | X) Mullerian mimicry | W) Batesian mimicry
+science-bowl-subject-sets-1991-93 | 90633 | C10H8 | C5H4
+science-bowl-subject-sets-1991-93 | 90791 | Y) C | W) Ba
+science-bowl-subject-sets-1991-93 | 90830 | SPIN QUANTUM NUMBER | ANGULAR MOMENTUM QUANTUM NUMBER
+science-bowl-subject-sets-1991-93 | 90834 | WILLIAM ROENTGEN | WILHELM ROENTGEN
+science-bowl-subject-sets-1991-93 | 90843 | IT REMAINS THE SAME | IT INCREASES
+science-bowl-subject-sets-1991-93 | 90981 | 180 DEGREES | 109.5 DEGREES
+science-bowl-subject-sets-1991-93 | 90988 | Z) 10^-14 cubic centimeters per molecule per second | X) 10^-8 cubic centimeters per molecule per second
+science-bowl-subject-sets-1991-93 | 91074 | W) FeTiO2 | Y) SiO2
+science-bowl-subject-sets-1991-93 | 91344 | 4 | 5
+science-bowl-subject-sets-1991-93 | 91424 | W) Univac | Z) Eniac
+science-bowl-subject-sets-1991-93 | 91469 | Y) monitor | Z) keyboard
+science-bowl-subject-sets-1991-93 | 91637 | W) zinc | Y) iron
+science-bowl-subject-sets-1991-93 | 91652 | W) overthrust fault | X) reverse fault
+science-bowl-subject-sets-1991-93 | 91689 | MOUNT McKINLEY, ALASKA, U.S.A | DENALI (MOUNT McKINLEY), ALASKA
+science-bowl-subject-sets-1991-93 | 91717 | W) Pangaea | Y) Gondwanaland
+science-bowl-subject-sets-1991-93 | 91801 | Y) 8.5 | Z) 9.5
+science-bowl-subject-sets-1991-93 | 91831 | 66 AND 1/2 DEGREES or 66 AND 1/2 DEGREES NORTH | 66 1/2 DEGREES
+science-bowl-subject-sets-1991-93 | 92008 | 9-1/2 MINUTES | 8.3 MINUTES
+science-bowl-subject-sets-1991-93 | 92017 | COMPRESSION; IGNITION; POWER; EXHAUST | INTAKE, COMPRESSION, POWER, EXHAUST
+science-bowl-subject-sets-1991-93 | 92142 | 1/25 or.04 | 1/25
+science-bowl-subject-sets-1991-93 | 92255 | 12i | 10i
+science-bowl-subject-sets-1991-93 | 92409 | ONE THIRD | 2/3
+science-bowl-subject-sets-1991-93 | 92457 | A divided by d | A/d
+science-bowl-subject-sets-1991-93 | 92465 | 8/3 METER or 2.66 METERS IN FRONT OF THE MIRROR | 8/3 METERS IN FRONT OF THE MIRROR
+science-bowl-subject-sets-1991-93 | 92720 | (PRINCE LOUIS-VICTOR) De BROGLIE | LOUIS DE BROGLIE
+science-bowl-subject-sets-1991-93 | 92721 | (JOHN) BARDEEN, (LEON N.) COOPER, (J. ROBERT) SCHRIEFFER | BARDEEN, COOPER, AND SCHRIEFFER
+science-bowl-subject-sets-1991-93 | 92739 | JAMES H. LAND | EDWIN H. LAND
+science-bowl-subject-sets-1991-93 | 92852 | WAVELENGTH = 1/2 L | WAVELENGTH = L/2
+science-bowl-subject-sets-1991-93 | 92866 | (C. D.) ANDERSON | CARL D. ANDERSON
+science-bowl-subject-sets-1991-93 | 92924 | Negative 40 degrees | -40 degrees
+science-bowl-subject-sets-1991-93 | 92986 | 11.7 MINUTES | 10.1 MINUTES
+science-bowl-subject-sets-1991-93 | 93020 | IRON (FE); COBALT (CO); NICKEL (NI); GADOLINIUM (GD) | IRON, COBALT, AND NICKEL
+science-bowl-subject-sets-1991-93 | 93044 | Z) linearly with charge and inversely with distance | Y) linearly with charge and inversely with distance squared
+science-bowl-subject-sets-1991-93 | 96419 | 1 (SGN means sign, returns a +1 if A > 0) | -1
+science-bowl-subject-sets-1991-93 | 126606 | X) always negative | Z) either positive or negative depending upon the situation
+smh-2025 | 28600 | 1) 3 2) B only | I) 3; II) 2
+smh-2025 | 28621 | 1) Io, Europa, Ganymede; 2) 2^(4/3) or 2*cbrt2 | 1) Ganymede, Europa, Io; 2) 2^(4/3)
+smh-2025 | 28671 | Plus or minus 2/3 | ±2/3
+smh-2025 | 28675 | 2,1,3 | 1,2,3
+smh-2025 | 28728 | Y) Carbon dioxide | W) Water
+smh-2025 | 28778 | 151/900 | 1/6
+smh-2025 | 70363 | x of t = A cosine of Bt | x(t) = A cos(Bt)
+smh-2026 | 86097 | Maxwell-Boltzman distribution | Maxwell-Boltzmann distribution
+smh-2026 | 86191 | 5sqrt(3)/4 | 5√3/4
+smh-2026 | 86417 | sqrt(5) and sqrt(5)/2 | √5 and √5/2
+smh-2026 | 86457 | 1 times 10 to the negative 7 | 1 × 10^-7
+smh-2026 | 86462 | 10^-67 | 10^-70
+smh-2026 | 86625 | sqrt(3)/3 | √3/3
+smh-2026 | 86662 | 16 | 2.4
+smh-2026 | 86663 | 1 | 1, 3
+smh-2026 | 86664 | 132 | 1, 2, 3
+smh-2026 | 86665 | 1/2 | 1/4
+smh-2026 | 86666 | x^2*sin(x) - 2x*cos(x) + 2sin(x) + C | x^2*sin(x) + 2x*cos(x)-2sin(x) + C
+smh-2026 | 86669 | W) The east coast is adjacent to a western boundary current, which causes greater sedimentation | X) The east coast is a passive, submergent shoreline, making the continental shelf more conducive to deposition
+smh-2026 | 86671 | 1 nm | 1 micrometer
+smh-2026 | 86672 | 123 | 1, 3, 2
+smh-2026 | 86673 | 1, 3 | 3 only
+smh-2026 | 86676 | Z) 1080i scans less than 720p, because i scans half the screen at once, whereas p scans the entire screen at once | W) 1080i scans more than 720p, because 1080 is greater than 720
+smh-2026 | 86677 | 64 | 8
+ssbt-2023 | 28896 | 3 ONLY | 2 AND 3
+ssbt-2023 | 28920 | sqrt(2GM/r) (escape velocity) | √(2GM/r)
+ssbt-2023 | 28932 | (UV-NIL) Ultraviolet Nanoimprint Lithography | PHOTOLITHOGRAPHY
+ssbt-2023 | 28936 | 50 mm | 0.5 mm
+ssbt-2023 | 28940 | 0.85 | 0.97
+ssbt-2023 | 29021 | 2, 1, 3 | 3,1,2
+ssbt-2023 | 29058 | 1 AND 2 | 1 ONLY
+ssbt-2023 | 29090 | ALL | 1 AND 2
+ssbt-2023 | 29191 | BORON-7 | LITHIUM-7
+ssbt-2023 | 29257 | 4sqrt465 | √1615/4
+ssbt-2023 | 29269 | 14 | 12
+ssbt-2023 | 29382 | 1/16 | 1/32
+stanford_2025 | 29685 | 1 and 2 | 1 only
+stanford_2025 | 29690 | 21 | 15
+stanford_2025 | 29723 | 2 and 3 | ALL
+stanford_2025 | 29827 | X) W Virginis stars | W) White dwarves
+stanford_2025 | 29832 | 1, 3, 2 | 2,3,1
+stanford_2025 | 29876 | 2 | 1/3
+stanford_2025 | 29936 | Y) Potassium | Z) Barium
+stanford_2025 | 70060 | X) Less than ΔS | Y) The same as ΔS
+stanford-2026 | 42523 | 2.8 | 2.9
+stanford-2026 | 68829 | 1000 | 40
+stanford-2026 | 68839 | O of N squared | O(N^2)
+stanford-2026 | 68866 | X) trans-1,2-Dimethylcyclohexane | Y) all-cis-1,2,3-Trimethylcyclohexane
+stanford-2026 | 68877 | 108 | 102
+texas_sci_bowl_2025 | 34951 | 25 | 24
+texas_sci_bowl_2025 | 34958 | 1 and 3 only | 3 ONLY
+texas_sci_bowl_2025 | 35081 | None | 1 only
+texas_sci_bowl_2025 | 35083 | 2 | √5/5
+texas_sci_bowl_2025 | 35085 | 19 AU | 39 AU
+texas_sci_bowl_2025 | 35086 | 2500 | 2600
+texas_sci_bowl_2025 | 35097 | 2L | L/2
+texas_sci_bowl_2025 | 35114 | 3, 1, 2 | 2,1,3
+texas_sci_bowl_2025 | 35425 | 450 | 0.45
+texas_sci_bowl_2025 | 35443 | 2, 1, 3 | 2,3,1
+texas_sci_bowl_2025 | 35507 | X) The dielectric is expelled from the capacitor | W) The dielectric is sucked into the capacitor
+texas_sci_bowl_2025 | 35533 | 1/4 | 5/13
+texas_sci_bowl_2025 | 69865 | 20î | 20î + 10ĵ
+texas-sci-bowl-invitational-2026 | 68002 | 40 | 8 × 10^-6
+texas-sci-bowl-invitational-2026 | 68003 | Carbon Compensation Depth | CARBONATE COMPENSATION DEPTH
+texas-sci-bowl-invitational-2026 | 68018 | 3.8 | 3.7
+texas-sci-bowl-invitational-2026 | 68122 | W) Under constant temperature | Y) Under constant pressure
+texas-sci-bowl-invitational-2026 | 68227 | 1 | 2
+texas-sci-bowl-invitational-2026 | 68246 | 1,2,3 | 2,1,3
+texas-sci-bowl-invitational-2026 | 68293 | 294 | 147
+texas-sci-bowl-invitational-2026 | 68354 | 1 and 3 | 2 only
+texas-sci-bowl-invitational-2026 | 68452 | X) 4 e-, disrotatory | W) 4 e-, conrotatory
+texas-sci-bowl-invitational-2026 | 96444 | 1 is 8, 2 is 78, 3 is 48 | 1) 8; 2) 78; 3) 48
+thumb-2025 | 47845 | sqrt(g/R) | √(g/R)
+tjsbt-2025 | 45277 | W) G1 | X) G2
+tjsbt-2025 | 45368 | Y) They uses sieve cells as their primary phloem constituent | Z) In arid climates they develop bright red flowers, while in tropical climates they develop bright blue flowers
+tjsbt-2025 | 45461 | 3 | 4
+tjsbt-2025 | 45476 | Y) I/2 | X) I
+tjsbt-2025 | 45534 | All | 1 and 3
+tjsbt-2025 | 45649 | Asymptotic freedom | Color confinement
+tjsbt-2025 | 45678 | 3.2 g | 0.32 g
+trio-online-math-bowl-2026 | 71572 | a times b | ab
+trio-online-math-bowl-2026 | 71614 | negative cosine of 2a over 2 | -cos(2a)/2
+trio-online-math-bowl-2026 | 71657 | the quantity a minus 1 times e^a + C | (a-1)e^a + C
+trio-online-math-bowl-2026 | 71812 | Z) 4 | Y) 3
+trio-online-math-bowl-2026 | 71835 | 5/2 + 6√2 | 5/3 + 6√2
+trio-online-math-bowl-2026 | 71948 | 5/9 | 626
+trio-online-math-bowl-2026 | 71998 | SUM OF SQUARES NOTATION | CHINESE DUMBASS NOTATION
+trio-online-math-bowl-2026 | 86931 | 2 TO 1 | 1 to 2
+tycho-practice-rounds | 97563 | W) Global increase in the oxygen-18 to oxygen-16 ratio in ice cores | Y) Global increase in degree of unsaturation of biologically-derived alkenones
+tycho-practice-rounds | 97665 | X) 7 m/s | Z) 20 m/s
+tycho-practice-rounds | 97805 | X) The reaction is spontaneous at all temperatures | Y) The reaction consumes more gas molecules than it produces
+tycho-practice-rounds | 97853 | 1 ONLY | 1 AND 2
+tycho-practice-rounds | 97892 | X) Final volume is between 6 and 9 liters | Z) Final volume is greater than 9 liters
+tycho-practice-rounds | 97913 | 1 AND 3 | 3 ONLY
+tycho-practice-rounds | 97935 | Z) Negative infinity | X) 1
+tycho-practice-rounds | 97967 | 1 AND 4 | 1 ONLY
+tycho-practice-rounds | 98006 | 2. ISOPROPYL BROMIDE, 3. ISOPROPYL TRIFLATE, 1. T-BUTYL TRIFLATE | 2. ISOPROPYL CHLORIDE, 3. ISOPROPYL TRIFLATE, 1. t-BUTYL TRIFLATE
+walton-rounds | 31245 | 129 | 64
+walton-rounds | 31246 | 1,2,3 (ALL) | 2,3
+walton-rounds | 31262 | 36 | 18
+walton-rounds | 31264 | 0.8 | 0.2
+walton-rounds | 31391 | -squareroot(3)/2 | -√3/2
+walton-rounds | 31404 | 49/6 METERS | 196/15 METERS
+walton-rounds | 31471 | ALL | 2, 3 AND 4
+walton-rounds | 31484 | PI | 0
+walton-rounds | 31539 | 2X^3 | -2X^3
+walton-rounds | 31635 | X) -50 m/s | W) -45 m/s
+walton-rounds | 31753 | SPIN QUANTUM NUMBER | MAGNETIC QUANTUM NUMBER
+walton-rounds | 31836 | 2.4 | 1.2
+walton-rounds | 31853 | X) Foucault Pendulum | W) Torsional Pendulum
+walton-rounds | 31878 | SPEED OF LIGHT (C) | 35c/37
+walton-rounds | 31928 | ORDIVICIAN, CAMBRIAN | CAMBRIAN, ORDOVICIAN
+walton-rounds | 31930 | 252 m/s | 6300 m/s
+walton-rounds | 87526 | 195 JOULES | −307 JOULES
+wisc-2021 | 30522 | Z) Real, inverted, and larger than the object | Y) Virtual, upright, and larger than the object
+wisc-2021 | 30558 | Y) Vascular bundles arranged in a ring surrounding the pith | X) A vascular cylinder with a core of parenchyma surrounded by a ring of xylem and phloem
+wsbt | 30810 | 1 | 0.5
+wsbt | 30842 | sqrt(17)/3 | √17/3
+wsbt | 30843 | 8 | 18
+wsbt | 30856 | 5.0 x 10^4 | 2.5 × 10^4
+wsbt | 30913 | 2 ONLY | 1 ONLY
+wsbt | 30943 | 3 2 1 | 3 1 2
+wsbt | 30963 | 2 AND 3 | NONE
+wsbt | 30995 | ISLETS (ISLANDS) OF LANGERHAN and BETA CELLS | 1) Islets of Langerhans; 2) Beta cells
+wsbt | 31004 | Jellium; uniform/homogenous electron gas | Jellium
+wsbt | 31018 | NONE | ALL
+wsbt | 31033 | Z) High temperature, low density | W) Low temperature, high density
+wsbt | 31038 | 1 and 4 | 2 AND 3
+wsbt | 31049 | 2 ONLY | 1 ONLY
+wsbt | 31056 | |z − 1| < 1 | |z| < 1
+wsbt | 31059 | 75 | 60
+wsbt | 31070 | 30 N/kg | 304
+wsbt | 31072 | 2 AND 3 | 1 AND 2
+wsbt | 31115 | t=1.5 and t=2 | t=2/3 and t=2
+wsbt | 31158 | 1 2 3 | 1, 2, 3, 4
+wsbt | 31173 | sqrt(k/m) | √(2k/m)
+wsbt | 31208 | sqrt(3)/3 h | √3h/3
+wsbt | 31218 | sqrt(3)/3 | √3h/3
+wsbt | 69695 | a) PELE’S HAIR; b) BASALTIC | 1) PELE’S HAIR; 2) BASALTIC
+wsbt | 86813 | a) B (HORIZON); b) HARDPAN | 1) B (HORIZON); 2) HARDPAN

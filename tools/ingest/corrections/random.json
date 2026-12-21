@@ -303,7 +303,7 @@
 {"i":34425,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":34426,"m":45,"set":{"q":"Consider two satellites A and B of the same mass that travel in circular orbits around a massive planet. Given that the orbit radius of satellite A is greater than that of satellite B, indicate all of the following three statements that are true, ignoring the gravitational attraction between the two satellites: 1) the magnitude of the angular momentum of satellite A about the planet is greater than that of satellite B 2) the magnitude of the linear momentum of satellite A is greater than that of satellite B 3) the kinetic energy of satellite A is greater than that of satellite B"}},
 {"i":34427,"m":46,"set":{"s":"phys","q":"Researchers at Idaho National lab are developing a fission surface power system for lunar power applications. What is the power of this system if the rover starts with 5 × 10^2 kg of plutonium which is linearly depleted until there is none left after 5 × 10^10 seconds.","a.t":"9 × 10^8","a.ax":["watts"]}},
-{"i":34428,"m":47,"set":{"s":"chem","a.t":"6","a.ax":["r^6","sixth power"]}}],
+{"i":34428,"m":47,"set":{"s":"chem","a.ax":["6","r^-6","r^6","sixth power"]}}],
 [
 {"i":34429,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":34430,"m":1},

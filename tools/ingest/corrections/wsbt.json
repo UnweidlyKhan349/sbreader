@@ -172,7 +172,7 @@
 {"i":30943,"m":39,"set":{"a.t":"3 1 2"}},
 {"i":30944,"m":40,"set":{"q":"What is the value of cosh^2(10e) − sinh^2(10e)?","a.t":"1"}},
 {"i":30945,"m":41,"set":{"a.t":"1/5"}},
-{"i":30946,"m":42,"set":{"q":"The coefficient of volume expansion of water is 210 × 10^-6 K^-1 at 20° C. If the density of water at 20° C is 1 g/mL, then to one significant figure and in g/mL, by much does the density of water change when it is heated to 21° C?","a.t":"0.0002","a.ax":["2e-4","2 × 10^-4"]},"sub":{"a":["t","ax","rj"]}},
+{"i":30946,"m":42,"set":{"q":"The coefficient of volume expansion of water is 210 × 10^-6 K^-1 at 20° C. If the density of water at 20° C is 1 g/mL, then to one significant figure and in g/mL, by much does the density of water change when it is heated to 21° C?","a.t":"-0.0002","a.ax":["0.0002","-2 × 10^-4","2 × 10^-4"]},"sub":{"a":["t","ax","rj"]}},
 {"i":30947,"m":43,"set":{"q":"The difference in length is constant with temperature between a rod of silver, which has a coefficient of linear expansion of 18 × 10^-6 K^-1, and another rod of tungsten, which has a coefficient of linear expansion 4.5 × 10^-6 K^-1. The sum of the length of the two rods is 15 m, what is the length of the silver rod?","a.t":"3","a.ax":["3 meters"]}},
 {"i":30948,"m":44},
 {"i":30949,"m":45}],

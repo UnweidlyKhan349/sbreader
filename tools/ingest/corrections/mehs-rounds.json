@@ -177,7 +177,7 @@
 {"i":12394,"m":39,"set":{"q":"Calculate the limit of the function u(x) = tan 2x/(x cos x) at the value x = 0?"}},
 {"i":12395,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12397,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":12398,"m":43,"set":{"a.t":"3"}},
+{"i":12398,"m":43},
 {"i":12399,"m":44}],
 [
 {"i":12400,"m":0},

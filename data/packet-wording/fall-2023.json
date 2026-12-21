@@ -6,6 +6,7 @@
 "39937":{"q":"A one metric ton car is suspended on springs with a total spring constant of 1 times 10 to the power of 7 newtons per meter. What damping coefficient in kilograms per second would the system need to critically damp the car’s oscillations?"},
 "39938":{"q":"A particle is constrained to move in the x dimension and is subjected to a force field F of x equals x^3 – 7x^2 + 8x – 2. For what value of x is the particle in stable equilibrium?"},
 "39962":{"t":"5 TIMES 10 TO THE POWER OF NEGATIVE 4 DIVIDED BY PI","ac":["5e-4/pi","(5*10^-4)/pi"]},
+"40002":{"t":"1 – LESS THAN, 2 – GREATER THAN, 3 – LESS THAN"},
 "40018":{"q":"The number 2023 is equal to 68 squared minus 51 squared. What is the sum of all divisors of 2023?"},
 "40039":{"q":"Let f of x be a differentiable function such that f of –2 equals –4 and f of 2 equals 8. The Mean Value Theorem guarantees that the derivative of f obtains what value between –2 and 2?"},
 "40119":{"q":"Find all values of x that satisfy the following equation: the quantity x + 1 cubed equals the quantity x – 1 times the quantity x + 2 times the quantity x + 3."},

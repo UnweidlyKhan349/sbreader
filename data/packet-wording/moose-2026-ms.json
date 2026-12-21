@@ -1,5 +1,6 @@
 {
 "126680":{"q":"On his avocado farm, Liam has been working very hard and now has roughly 6.022 times 10 to the 23 avocados. In chemistry, what unit is used to represent 6.022 times 10 to the 23 of something?"},
+"126804":{"q":"Naman is measuring the amount of water he needs to dissolve 0.3 moles of NaCl. He measures that he needs about 0.48060 liters [READ AS: zero point four eight zero six zero]. How many significant figures are in his measurement?"},
 "126929":{"q":"Which of the following best describes the function \"sine of x\"?"},
 "126952":{"q":"In the binomial expansion of (3x+2)^3, what is the coefficient of the x squared term?"},
 "126962":{"q":"What is the units digit of the number 7 to the power of 2026?"},
@@ -7,6 +8,7 @@
 "126986":{"q":"Which of the following is equal to i to the power of 2027?"},
 "127008":{"q":"By name or number, rank the following numbers by increasing value: 1) The sum of all prime numbers less than 100; 2) The sum of all rational numbers less than 100; 3) The sum of all positive integers less than 100"},
 "127045":{"q":"What is the coefficient of the x cubed term in the product of the following two quadratic polynomials: x^2 + 4x - 8 and 3x^2 - 5x - 1?"},
+"127206":{"t":"1, 2, 4"},
 "127238":{"q":"Evaluate the limit as x approaches zero of the quantity 1 minus cosine of x all divided by x squared."},
 "127308":{"q":"What value of x satisfies the equation log base 2 of x plus log base 4 of x equals 6?"}
 }

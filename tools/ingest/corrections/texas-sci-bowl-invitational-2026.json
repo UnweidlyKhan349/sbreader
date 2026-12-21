@@ -418,7 +418,7 @@
 {"i":68290,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68291,"m":29},
 {"i":68292,"m":30,"set":{"q":"Longhorns have three possible coat colors under incomplete dominance: chestnut, roan, and white, where roan is the heterozygote form. The chestnut allele frequency is 0.7 and the white allele frequency is 0.3. Assuming Hardy-Weinberg equilibrium in a longhorn population of 500, how many roan longhorns are there?"}},
-{"i":68293,"m":31,"set":{"q":"Approximately 8% of men in a population are red-green colorblind. How many women are expected to be carriers for red-green colorblindness in this population of 2000? Round to the nearest whole number.","a.ax":["147"]}},
+{"i":68293,"m":31,"set":{"q":"Approximately 8% of men in a population are red-green colorblind. How many women are expected to be carriers for red-green colorblindness in this population of 2000? Round to the nearest whole number.","a.t":"147"}},
 {"i":68294,"m":32,"set":{"q":"Order the following 3 organic solvents by increasing boiling point. 1) Dichloromethane 2) Chloroform 3) Carbon tetrachloride"}},
 {"i":68295,"m":33,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68296,"m":34,"set":{"c.X":"2/π^2","c.Y":"1/π"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

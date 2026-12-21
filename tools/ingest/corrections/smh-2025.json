@@ -284,7 +284,7 @@
 {"i":28645,"m":2,"set":{"c.X":"sp^2","c.Y":"sp^3"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":28646,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":2,"q":"What is the systematic name of the chemical compound with formula Fe2(SO3)3?","a":true,"a.t":"Iron(III) sulfite","a.ac":["Ferric sulfite"],"pg":2},"order":["s","f","qt","n","q","a","pg"]},
 {"i":28647,"m":3,"set":{"a.ax":["terminal speed"]}},
-{"i":28648,"m":4,"set":{"q":"Two charged particles, both with charge +Q, are held a distance d apart on the x - axis and exert a force F on each other. If one of the particles is replaced by a charged particle with charge -3Q, and the distance between the two charges is increased to 2d, what is the new force exerted by the particles on each other in terms of F?","a.t":"3F/4","a.ax":["3F/4 attractive"]}},
+{"i":28648,"m":4,"set":{"q":"Two charged particles, both with charge +Q, are held a distance d apart on the x - axis and exert a force F on each other. If one of the particles is replaced by a charged particle with charge -3Q, and the distance between the two charges is increased to 2d, what is the new force exerted by the particles on each other in terms of F?","a.ax":["3F/4","3F/4 attractive"]}},
 {"i":28649,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":28650,"m":6},
 {"i":28651,"m":7},

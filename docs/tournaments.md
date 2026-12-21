@@ -60,7 +60,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | LOST 3 MS | 484 | 17 | ms |
 | MEHS Rounds | 759 |  | hs |
 | MHS Rounds | 823 |  | hs |
-| Mira Loma Question Database | 15,429 |  | hs |
+| Mira Loma Question Database | 15,428 |  | hs |
 | MIT 2020 | 594 |  | hs |
 | MIT 2021 | 596 |  | hs |
 | MIT 2022 | 647 |  | hs |
@@ -101,7 +101,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | SBST | 625 |  | hs |
 | SBST (Spring) | 603 |  | hs |
 | SCB 2025 | 476 | 1 | hs |
-| scibowl.com Submissions | 3,964 |  | hs |
+| scibowl.com Submissions | 3,963 |  | hs |
 | ScibowlDB HW | 2,051 |  | hs |
 | Science Bowl Subject Sets 1991–93 | 3,232 |  | hs |
 | SMH 2025 | 506 | 11 | hs |
@@ -121,4 +121,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 368 | 5 | hs |
 | WSBT | 453 | 22 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (117)** | **107,718** | **593** | |
+| **Total (117)** | **107,716** | **593** | |

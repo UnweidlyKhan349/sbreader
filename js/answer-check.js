@@ -608,10 +608,13 @@
       .replace(/\^\s*\(?\s*[+\-−–]?\d+\s*\)?|[²³]/g, '').replace(/\([^)]*\)\s*$/, '');
     if (/\d/.test(after)) return false;
     if (!/^[A-Z][A-Z0-9'./^*\-]*$/.test(tail[0]) || MATH_WORDS.has(tail[0]) || NOT_A_UNIT_TAIL.test(tail[0])) return false;
+    // "90 x^3", "40 pi^2", "20 e^2", "6 xy", "2 root pi": a variable, a
+    // constant or a root, not a unit (December 21, 2026)
+    if (/^(?:(?:[XYZE]|PI|XY)\^.*|X?Y|Z|ROOT)$/.test(tail[0]) && !(tail[0] === 'ROOT' && tail.length === 1)) return false;
     if (/^SEC(?:\^\d+)?$/.test(tail[0]) && tail.length > 1 && /^(?:[A-Z]|THETA|Θ|PHI)$/.test(tail[1])) return false;
     // "1000 TIMES" or "4 TIMES AS FAST" is an answer; "24 TIMES THE
     // PERMITTIVITY ..." or "2 TIMES 10 TO THE 8TH" is more math
-    if (tail[0] === 'TIMES' && tail.length > 1 && (/^\d|^\.\d/.test(tail[1]) || ['THE', 'SQUARE', 'CUBE', 'PI', 'SQRT', 'A', 'AN'].includes(tail[1]))) return false;
+    if (tail[0] === 'TIMES' && tail.length > 1 && (/^\d|^\.\d/.test(tail[1]) || ['THE', 'SQUARE', 'CUBE', 'PI', 'SQRT', 'A', 'AN', 'EPSILON', 'ROOT'].includes(tail[1]) || (tail.length === 2 && /^[A-Z]$/.test(tail[1])))) return false;
     return !tail.some((w) => SIGN_WORDS.has(w.replace(/[^A-Z]/g, '')));
   }
   function numsEqualAsSet(a, b) {
@@ -3841,6 +3844,7 @@
     }
     const second = secondChance(question, typeof userInput === 'string' ? userInput.trim().replace(/(\S)\s*\.+$/, '$1') : userInput);
     if (!second) return first;
+    if (second.correct && sizeConflict(String(userInput || ''), [question.answer.text, ...(question.answer.accept || [])].filter(Boolean))) return first;
     // (a Close from the first look isn't lowered by the second)
     return second.correct || !first.close ? second : first;
   }
@@ -3875,8 +3879,24 @@
       if (keys.length && keys.every((k) => /±/.test(k)) && !/±/.test(typed) && !keys.some((k) => samePlusMinus(typed, k))) {
         return { correct: false, matched: null, rejected: false, close: true };
       }
+      if (sizeConflict(typed, keys)) return { correct: false, matched: null, rejected: false };
     }
     return graded;
+  }
+  // The right number with the unit's prefix lost: "3700 pascals" where the
+  // key is 3.7 x 10^6 PASCALS and 3,700 KILOPASCALS is accepted, "4 J" for
+  // 4.05 x 10^5 J with "4 atm m^3" accepted. True when the typed answer is a
+  // number with an SI unit, some form of the key has that unit too, and none
+  // of those is within 10% of it (December 21, 2026).
+  function sizeConflict(typed, keys) {
+    const tq = siQuantity(typed);
+    if (!tq || !tq.base) return false;
+    const same = keys.map(siQuantity).filter((k) => k && k.base === tq.base);
+    if (!same.length) return false;
+    const near = (x, y) => Math.abs(x - y) <= 0.1 * Math.max(Math.abs(x), Math.abs(y));
+    // "50 ML" for 50 mL: a capital M is milli as often as mega
+    const factors = Math.abs(tq.factor - 1e6) < 1 || Math.abs(tq.factor - 1e-3) < 1e-9 ? [1e6, 1e-3] : [tq.factor];
+    return !same.some((k) => factors.some((f) => near(Math.abs(tq.raw * f), Math.abs(k.value))));
   }
   function gradeTypedInner(question, userInput) {
     // superscript digits typed straight ("18⁹", "x²") and "**" are exponents

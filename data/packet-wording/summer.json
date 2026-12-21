@@ -1,7 +1,9 @@
 {
 "30077":{"q":"Given the radius of Earth as 6.4 × 10^6 meters and the permittivity of free space as 8.9 × 10^-12 farads per meter, find the capacitance of the Earth to one significant figure. Express your answer in farads using scientific notation."},
+"30096":{"t":"Emsleyan/Mertensian mimicry"},
 "30103":{"q":"There exists a time-energy uncertainty relation which states that the product of the uncertainties of energy and time must be greater than or equal to Planck’s constant. Particles that exist long enough to satisfy the time-energy uncertainty relation are called real particles, while those that do not are called virtual particles. Given that the mass of a charged pion is 2.5 × 10^-28 kilograms, what is the minimum lifetime in seconds for the pion to be considered a real particle? Express your answer in scientific notation to one significant figure."},
 "30111":{"q":"Did you know that polonium is named after poland? uwu! Which of the following is NOT true of polonium?"},
 "30131":{"q":"If two parents of a child are carriers for an autosomal dominant disease, what is the probability that their child is a carrier as well? Express your answer as a reduced fraction."},
+"30136":{"t":"sqrt(2)"},
 "30197":{"q":"If the charge stored in a 10 farad capacitor is equal to 2000J then what will the electric potential across the capacitor be in Volts?"}
 }

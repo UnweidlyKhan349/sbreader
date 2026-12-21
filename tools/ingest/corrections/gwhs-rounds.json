@@ -187,7 +187,7 @@
 {"i":9271,"m":43,"set":{"q":"What is the value of i^(-15)?","a.rj":["-i"]}},
 {"i":9272,"m":44,"set":{"q":"Find the length of the latus rectum of the graph defined by 4 y^2 = x − 16.","a.t":"1/4","a.ax":["0.25"]}}],
 [
-{"i":9273,"m":0,"set":{"a.t":"2","a.ac":["INVERSE-SQUARE LAW","-2"],"a.ax":["1/r^2"]}},
+{"i":9273,"m":0,"set":{"a.ax":["INVERSE-SQUARE LAW","1/r^2"]},"del":["a.ac"]},
 {"i":9274,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9275,"m":2,"set":{"s":"phys","c.W":"W, Z^+, Z^-","c.X":"W, Z, Z^-","c.Y":"W^+, W^-, Z","a.t":"W^+, W^-, Z"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9276,"m":3,"set":{"s":"phys","a.t":"PARALLEL TO THE BEAM DIRECTION AND ANTIPARALLEL TO THE BEAM DIRECTION","a.ax":["PARALLEL AND ANTIPARALLEL"]}},
@@ -762,7 +762,7 @@
 {"i":9804,"m":16},
 {"i":9805,"m":17,"set":{"q":"Muons have an average life of 2.2 × 10^-6 seconds in their reference frame, and the distance light travels in 2.0 × 10^-6 seconds is 600 m. If muons travel at a speed of 0.9 c how far do they travel in the reference frame of an observer to the nearest 100 m?"}},
 {"i":9806,"m":18,"set":{"q":"If a 10 g piece of magnesium at 20°C, c = 1.0 J/g°C, is placed in 5 g of vegetable oil at 0°C, c = 2.0 J/g°C, what is the equilibrium temperature of the solution, in degrees celsius?","a.t":"10°C"}},
-{"i":9807,"m":19,"set":{"q":"If the enthalpy of dissociation of NH4NO3 is 25 kJ/mol, what is the temperature change of the solution when 1 mole of NH4NO3 is dissolved in 1 kg of a solution with a specific heat capacity of 12.5 J/g°C?","a.t":"2°C"},"del":["a.rj"]},
+{"i":9807,"m":19,"set":{"q":"If the enthalpy of dissociation of NH4NO3 is 25 kJ/mol, what is the temperature change of the solution when 1 mole of NH4NO3 is dissolved in 1 kg of a solution with a specific heat capacity of 12.5 J/g°C?","a.t":"-2°C"},"del":["a.rj"]},
 {"i":9808,"m":20},
 {"i":9809,"m":21},
 {"i":9810,"m":22},

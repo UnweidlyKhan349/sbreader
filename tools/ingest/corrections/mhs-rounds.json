@@ -633,7 +633,7 @@
 {"i":13587,"m":7,"set":{"f":"MC","q":"Which of the following best explains the difference between a nucleotide and a nucleoside:","c":true,"c.W":"Nucleotides have a nitrogenous base on carbon 1, while nucleosides do not","c.X":"Nucleotides have a phosphate group on carbon 5, while nucleosides do not","c.Y":"Nucleotides have a purine base on carbon 1, while nucleosides have pyrimidine base","c.Z":"Nucleotides have either purine or pyrimidine base on carbon 1, while nucleosides have neither","a.t":"Nucleotides have a phosphate group on carbon 5, while nucleosides do not","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":13588,"m":8},
 {"i":13589,"m":9},
-{"i":13590,"m":10,"set":{"a.t":"40","a.ac":["-40"]}},
+{"i":13590,"m":10},
 {"i":13591,"m":11},
 {"i":13592,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13593,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -717,7 +717,7 @@
 {"i":13670,"m":44,"set":{"s":"chem"}},
 {"i":13671,"m":45,"set":{"s":"chem","q":"Researchers at Argonne national lab are studying high spin and low spin iron complexes in the general form of [Fe(X)6]^(2+), where X is the coordinating ligand. Which of the following ligands would most likely lead to a low spin iron complex?","c.W":"O2^(-)","c.Y":"I^-","c.Z":"CN^-","a.t":"CN^-"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":13672,"m":0,"set":{"a.t":"50"}},
+{"i":13672,"m":0},
 {"i":13673,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13674,"m":2,"set":{"a.ax":["nicolas steno","niels stensen"]}},
 {"i":13675,"m":3},

@@ -595,7 +595,7 @@
 [
 {"i":70949,"m":38,"set":{"q":"Two objects with equal mass M experience a gravitational force of G. If the mass of each of the two objects is doubled and the distance between them is tripled, what is the new gravitational force in terms of G?"}}],
 [
-{"i":70953,"m":74,"set":{"f":"MC","q":"When the expression 81^2 + 81^2 + 81^2 is written in the form (√3)^n, what is n?","c":true,"c.W":"9","c.X":"10","c.Y":"14","c.Z":"18","a.t":"18","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
+{"i":70953,"m":258,"set":{"q":"When the expression 81^2 + 81^2 + 81^2 is written in the form (√3)^n, what is n?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":70954,"m":29,"set":{"q":"Consider the number F, which is equal to [2 0 2 3 base 4]. How many base 2 numbers T end with the digit 0 and satisfy the inequality 0 < T < F?"}},
 {"i":70955,"m":35,"set":{"q":"Order the integral from 1 to e of the following 3 functions from smallest to largest value: 1) x^x 2) x^e 3) e^x","a.ax":["x^x < x^e < e^x"]}},

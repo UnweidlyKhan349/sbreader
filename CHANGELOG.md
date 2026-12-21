@@ -540,3 +540,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Math notation is read one character at a time (∫, 0, 2, √, (, 2, x, …), as it would be spoken, instead of as one short word; numbers, percents and decimals still read as one word.
 - Multiplayer: "N active players in M active rooms" counts private rooms and their players too (re-run `supabase/schema.sql` for this).
 - Set and packet pages show every question as its packet prints it (spelling typos and extraction damage aside), not only where math was written in notation; the packet errors this brings back are listed in `docs/audit/packet-text-2026-12-21.md`.
+- Set and packet pages show each packet's own answer line (key, letter and accept notes), its pronunciation guides and its "Is it:" prompts, with only obvious typos, formatting and lost symbols repaired. Where a packet's answer is wrong, Play, Multiplayer and the Database keep the corrected one.
+- Grading: the number in front of a variable, √ or π no longer passes for the whole answer (`90` for `90 x^3`), and a number with a unit has to be the right size in that unit (`3700 pascals` is wrong for `3.7 × 10^6 PASCALS`).

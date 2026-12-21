@@ -251,7 +251,7 @@
 {"i":42397,"m":13,"set":{"q":"Identify all of the following radial potential energy functions that can form closed elliptical orbits: 1) U = −1/r; 2) U = r^2; 3) U = −1/r^2"}},
 {"i":42398,"m":14,"set":{"q":"Halichoerus grypus, commonly known as the grey seal, belongs to the monophyletic clade pinnipedia. By name or number, which of the following 3 species that are also pinnipeds. 1. New Zealand fur seal, 2. Walrus, 3. Steller sea lion"}},
 {"i":42399,"m":15,"set":{"a.ac":["INDOLE-3-ACETIC ACID","IAA","3-IAA"]}},
-{"i":42400,"m":16,"set":{"a.t":"1"}},
+{"i":42400,"m":16},
 {"i":42401,"m":17,"set":{"a.ax":["p waves, love waves, rayleigh waves"]}},
 {"i":42402,"m":18},
 {"i":42403,"m":19,"set":{"a.t":"π/2 - ⅔"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

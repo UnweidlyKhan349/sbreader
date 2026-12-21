@@ -129,6 +129,10 @@
     return fixSpacedApostrophes(fixSpacedHyphens(stripPronunciation(s)));
   }
 
+  // The same for the packet's own wording (applyPacketWording), whose
+  // pronunciation guides are shown.
+  const packetText = (s) => fixSpacedApostrophes(fixSpacedHyphens(s || '')).trim();
+
   // There's no real LaTeX markup anywhere in the bank (no \frac, \sqrt or
   // similar commands; the "$" signs that appear are prices). What questions DO
   // sometimes have is plain-text "^" and "_" exponent/subscript notation
@@ -1142,19 +1146,21 @@
   // pages, which always show the packet's wording (data/packet-wording/
   // <slug>.json, written by tools/packet-wording.js; December 21, 2026).
   // Each entry holds only what differs: q (the question), c (the choices),
-  // t (the key), ac (the accepts shown) and rj (the rejects). The set pages'
-  // question objects are their own, so Play and the Database never see it.
+  // l (the key's letter), t (the key), ac (the accepts shown) and rj (the
+  // rejects). The set pages' question objects are their own, so Play and the
+  // Database never see it.
   SBData.applyPacketWording = function (questions, wording) {
     if (!wording) return;
     questions.forEach((q) => {
       const w = wording[q.id];
       if (!w) return;
-      if (w.q != null) q.question = cleanText(w.q);
-      if (w.c) q.choices = { W: cleanText(w.c.W), X: cleanText(w.c.X), Y: cleanText(w.c.Y), Z: cleanText(w.c.Z) };
+      if (w.q != null) q.question = packetText(w.q);
+      if (w.c) q.choices = { W: packetText(w.c.W), X: packetText(w.c.X), Y: packetText(w.c.Y), Z: packetText(w.c.Z) };
       const a = { ...q.answer };
-      if (w.t != null) a.text = stripTrailingWatermark(stripAuthorTag(cleanText(w.t)));
-      if (w.ac) a.acceptShown = w.ac.map(cleanText);
-      if (w.rj) a.reject = w.rj.map(cleanText);
+      if (w.l) { a.letter = w.l; a.text = q.choices ? q.choices[w.l] : a.text; }
+      if (w.t != null) a.text = stripTrailingWatermark(stripAuthorTag(packetText(w.t)));
+      if (w.ac) a.acceptShown = w.ac.map(packetText);
+      if (w.rj) a.reject = w.rj.map(packetText);
       q.answer = a;
     });
   };

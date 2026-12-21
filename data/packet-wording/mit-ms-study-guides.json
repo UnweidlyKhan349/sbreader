@@ -1,5 +1,7 @@
 {
+"96072":{"t":"2025 (Trick: when some number x5 is squared, the product is x(x+1)25)"},
 "96082":{"q":"How many edges are there in a regular prism with 16 sides?"},
+"96083":{"t":"2 only","ac":[]},
 "96088":{"q":"Mendel wants to run a dihybrid cross on pea plants! He is looking at the phenotypes of two traits: pea color and pea texture. Assume that the green color is dominant to the yellow color and the round texture is dominant to a wrinkly texture. What is the proportion of the offspring that will have yellow round peas?"},
 "96091":{"q":"Which of the following base pairs does not occur in RNA sequences?","c":{"W":"Adenine","X":"Guanine","Y":"Cytosine","Z":"thiamine"}},
 "96095":{"q":"What is the name of the reaction plants have to the relative lengths of lightness and darkness?"},

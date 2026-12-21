@@ -21,9 +21,10 @@
    compares the last commit with the working copy instead
    (tools/keycheck.js apply runs it so).
 
-   Each file is { "<id>": { "q": text, "c": { W, X, Y, Z }, "t": key,
-   "ac": [shown accepts], "rj": [rejects] } }, each field only when it
-   differs. */
+   Each file is { "<id>": { "q": text, "c": { W, X, Y, Z }, "l": key letter,
+   "t": key, "ac": [shown accepts], "rj": [rejects] } }, each field only when
+   it differs. A multiple-choice key is shown as its letter's choice, so an
+   entry with "l" needs no "t". */
 const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
@@ -51,7 +52,7 @@ function questionsAt(rev) {
   return out;
 }
 // The fields the set pages show.
-const shown = (r) => ({ q: r.q, c: r.c || null, t: r.a && r.a.t, ac: (r.a && r.a.ac) || [], rj: (r.a && r.a.rj) || [] });
+const shown = (r) => ({ q: r.q, c: r.c || null, l: (r.a && r.a.l) || null, t: r.a && r.a.t, ac: (r.a && r.a.ac) || [], rj: (r.a && r.a.rj) || [] });
 
 function readAll() {
   const all = new Map();
@@ -103,6 +104,7 @@ function check() {
       if (!cur) { bad.push(`${slug} ${id}: no such question`); continue; }
       if (cur.slug !== slug) bad.push(`${slug} ${id}: the question is in ${cur.slug}`);
       const is = shown(cur.rec);
+      if (e.l && !(is.c && is.c[e.l])) bad.push(`${slug} ${id}: l names no choice`);
       for (const k of Object.keys(e)) if (same(e[k], is[k])) bad.push(`${slug} ${id}: ${k} is the same as the bank's`);
     }
   }

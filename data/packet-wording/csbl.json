@@ -1,9 +1,27 @@
 {
+"3145":{"t":"I AND II"},
 "3211":{"q":"Scientists at Argonne National Lab are researching systems that can efficiently convert carbon dioxide into ethanol. The reverse combustion of 3CO2 and 3H2O yields one molecule of ethanol and how many molecules of O2?"},
+"3239":{"l":"Z"},
+"3266":{"t":"F(t) = 40t","ac":[]},
+"3270":{"q":"A typical precursor messenger RNA (pre-mRNA) that is spliced contains regions of exons and introns. Which portion of spliced pre-mRNAs is excised out?"},
+"3275":{"t":"III AND IV (Fluorite = 4; Calcite = 3; Gypsum = 2; Orthoclase = 6; Apatite = 5)"},
+"3323":{"t":"IV, II, III, I (ALPHA, BETA, X-RAY, GAMMA)"},
+"3327":{"t":"NONE (First proposed by Abraham Ortelius in 1596, and Richter Scale measures amplitude of an earthquake)"},
+"3330":{"t":"4.44","ac":["40/9"]},
 "3334":{"q":"The three proteins translated from the polycistronic lac operon mRNA are Thiogalactoside transacetylase, Lactose permease, and Beta-Galactosidase. Answer the following 2 questions about these 3 proteins: 1) Which of these three proteins is responsible for splitting lactose into monosaccharides? II. What are the identities of the monosaccharides produced by the lactose metabolism?"},
+"3344":{"t":"3 (NEGATIVE CONTROL, POSITIVE CONTROL, AND EXPERIMENTAL)"},
+"3355":{"t":"II, III, I (PROTON-PROTON CHAIN, CNO CYCLE, TRIPLE-ALPHA PROCESS)"},
+"3357":{"t":"Sqrt(3)/2"},
+"3359":{"t":"I, IV (ATP, GTP)"},
+"3371":{"t":"I, III, II (O HORIZON, E HORIZON, B HORIZON)"},
 "3401":{"q":"An ant wants to walk from the bottom corner of a cube to the corner farthest away. Given that the volume of the cube is sqrt(125) cm^3, in centimeters, what is the shortest distance that he can walk?"},
+"3411":{"t":"2,4,3,1 (G, F, A, O)"},
+"3415":{"t":"II, III, and IV (LIZARDS, GEESE, AND LAND SNAILS)"},
 "55300":{"q":"What is the observed frequency from a source emitting sound at 300 Hz and moving at 0.5c towards you? Give your answer to two significant figures."},
 "55314":{"q":"El niño and la nina are different phases of what overall cycle?"},
+"69500":{"t":"ALL"},
 "69507":{"c":{"W":"L^2 · mol^-2 · s^-1","X":"L * mol^-1 * s^-1","Y":"s^-1","Z":"mol · L^-1 · s^-1"}},
-"69508":{"t":"Rate = k[NO]^2[H2] (Rate equals k times the concentration of NO squared times the concentration of H2)","ac":[]}
+"69508":{"t":"Rate = k[NO]^2[H2] (Rate equals k times the concentration of NO squared times the concentration of H2)","ac":[]},
+"69559":{"q":"What is the magnitude of (1 + 2i)^8 [the quantity 1 plus 2i to the eighth power]?"},
+"86741":{"t":"WHEATSTONE BRIDGE, 15 KILOOHMS","ac":[]}
 }

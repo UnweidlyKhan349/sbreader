@@ -1,3 +1,25 @@
 {
-"72058":{"q":"Given that the natural logarithm of 3 is approximately 1.099, and the natural logarithm of 10 is approximately 2.303, how many digits does 3 to the power of 46 have?"}
+"72031":{"t":"0"},
+"72034":{"t":"0"},
+"72051":{"t":"1"},
+"72058":{"q":"Given that the natural logarithm of 3 is approximately 1.099, and the natural logarithm of 10 is approximately 2.303, how many digits does 3 to the power of 46 have?"},
+"72075":{"t":"2"},
+"72079":{"t":"3"},
+"72217":{"t":"1"},
+"72262":{"t":"1"},
+"72285":{"t":"2"},
+"72301":{"t":"2"},
+"72335":{"t":"3"},
+"72371":{"t":"1, 3"},
+"72376":{"t":"1, 3"},
+"74606":{"t":"2"},
+"74612":{"t":"1"},
+"74614":{"t":"1"},
+"74620":{"t":"2"},
+"74626":{"t":"3"},
+"74655":{"t":"1"},
+"74658":{"t":"1"},
+"74662":{"t":"3, 4, 1, 2","ac":[],"rj":[]},
+"74677":{"t":"3"},
+"85795":{"t":"(4\\sqrt 2)/(π)"}
 }

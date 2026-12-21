@@ -1,11 +1,25 @@
 {
 "5021":{"q":"IC 1101, the largest currently known galaxy, is an example of what type of galaxy?"},
+"5025":{"t":"C78H13O65"},
+"5059":{"t":"9"},
+"5082":{"t":"2"},
+"5150":{"t":"9K"},
 "5158":{"q":"Triangle ABC has an area of 17. Side AB has a length of 5, and side BC has a length of 8. What is the sine of angle B?"},
 "5164":{"q":"A ball is dropped from a height h, and it hits the ground with velocity v sub h. If a ball is dropped from a height h, and another ball is thrown from the ground with initial velocity v sub h, at which height will the balls hit each other?"},
+"5171":{"l":"X"},
+"5179":{"t":"Uranium Hexafluoride (UF6)"},
+"5194":{"t":"480"},
+"5222":{"t":"GLOMEROMYCOTA"},
+"5237":{"t":"7/M"},
 "5246":{"q":"What is the new geologic period currently being proposed to describe the period of which humans have had significant impact on the Earth?"},
-"5286":{"q":"Which of the following is closest to the value of X given that half of the particles in a sample of gas are moving at a speed between 0 and X times the square root of the quantity RT over M?"},
+"5286":{"q":"Which of the following is closest to the value of X given that half of the particles in a sample of gas are moving at a speed between 0 and X times the square root of the quantity RT over M?","l":"Y"},
 "5321":{"q":"What is the derivative with respect to x of the integral from the square root of x to x^2 of t dt?"},
 "5323":{"q":"As air in the Hadley Cells moves poleward, it cools and gains a strong eastward proponent. This can be attributed to the Coriolis effect and the conservation of what?"},
+"5367":{"t":"2*10^6 N"},
+"5373":{"l":"Z"},
 "70681":{"q":"What outer region of the solar system is the source of long-source comets?"},
-"70718":{"q":"Para-aminoazobenzene has a pi-pi* transition of 4.8 electronvolts and a n-pi* transition of 2.7 electronvolts. What color is it?"}
+"70687":{"t":"120"},
+"70700":{"t":"1"},
+"70718":{"q":"Para-aminoazobenzene has a pi-pi* transition of 4.8 electronvolts and a n-pi* transition of 2.7 electronvolts. What color is it?"},
+"126676":{"t":"URIC ACID, AMMONIA, UREA","ac":[]}
 }

@@ -1379,3 +1379,19 @@ test('a division sign left out makes an expression wrong (December 20, 2026)', (
   assert.ok(isCorrect('4/π', '4 : π'));
   assert.ok(isCorrect('1/(i*hbar)', '1/(i hbar)'));
 });
+
+test('the number in front of a variable, or of √ or π, is not the answer (December 21, 2026)', () => {
+  assert.ok(!isCorrect('90 x^3', '90'));
+  assert.ok(!isCorrect('2 root pi', '2'));
+  assert.ok(isCorrect('90 x^3', '90x^3'));
+  // a real unit can still be left off
+  assert.ok(isCorrect('90 METERS', '90'));
+});
+
+test('a number with a unit has to be the right size in that unit (December 21, 2026)', () => {
+  const kpa = { accept: ['3,700 KILOPASCALS'] };
+  assert.ok(!isCorrect('3.7 × 10^6 PASCALS', '3700 pascals', kpa));
+  for (const typed of ['3700 kPa', '3,700 kilopascals', '3.7 x 10^6 pascals', '3700000 Pa']) assert.ok(isCorrect('3.7 × 10^6 PASCALS', typed, kpa), typed);
+  assert.ok(!isCorrect('4.05 × 10^5 J', '4 J'));
+  assert.ok(isCorrect('4.05 × 10^5 J', '405 kJ'));
+});

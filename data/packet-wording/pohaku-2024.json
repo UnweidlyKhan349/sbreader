@@ -1,6 +1,14 @@
 {
+"46892":{"q":"If f(x) = 2x+1 (f of x is 2x plus 1), what is f(f(2)) (f of f of 2)?"},
+"46939":{"q":"A ball is launched such that its height is given by the equation y(t) = -5t^2+45t+5 (y of t equals negative five t squared plus forty five t plus five). What is the minimum height on the interval from t = 1 to t = 5."},
+"46970":{"t":"LIGNIN"},
 "46972":{"q":"What is the tangent of 60 degrees?"},
+"46985":{"t":"-$0.80","rj":[]},
+"46995":{"t":"56 WAYS"},
 "47049":{"q":"What SI prefix is used to represent a multiple of 10 to the 12th power of the base unit?"},
+"47052":{"q":"Find the value of n that makes the four-digit number 223n (two two three n) divisible by 11, where n is the units digit of the number."},
+"47053":{"q":"If f(x)=x^3-3x^2+4 (f of x equals x cubed minus three x squared plus four) models the number of children in a park at a given time x hours after noon for x > 0 (x is greater than 0), then in hours, at what time will there be no children in the park?"},
 "47061":{"q":"Researchers at SLAC National Accelerator Lab are working to understand the nature of gluons. To the nearest integer and in mega electron volts over c squared, what is the mass of a gluon?"},
-"47076":{"q":"Convert the polar point, (6, pi/6) to rectangular coordinates."}
+"47065":{"q":"What is the sum of the reciprocals of the roots of the equation 2x^2 + 7x - 9 = 0 (two x squared plus seven x minus nine equals 0)?"},
+"47076":{"q":"Convert the polar point, (6, pi/6) to rectangular coordinates.","t":"(3sqrt3, 3)"}
 }

@@ -146,7 +146,7 @@
 {"i":6847,"m":7},
 {"i":6848,"m":8,"set":{"a.ax":["(1/2)^6"]}},
 {"i":6849,"m":9,"set":{"q":"Identify all of the following three series that converge: 1) The sum from n=1 to infinity of the fraction with numerator 1 and denominator n 2) The sum from n = 1 to infinity of the fraction with numerator 1 and denominator n + 3^n 3) The sum of n = 1 to infinity of the fraction with numerator 1 and denominator n! (factorial)"}},
-{"i":6850,"m":10,"set":{"a.t":"53 N"}},
+{"i":6850,"m":10},
 {"i":6851,"m":11,"set":{"q":"A particle with mass 10 micrograms and charge of 10 micro coulombs is accelerated to a velocity of 3 × 10^6 m/s. It then enters into a uniform magnetic field of 600 microteslas at an angle of 90 degrees to the field. Expressing your answer in meters and in scientific notation, what is the radius of the path the electron follows?","a.t":"5 × 10^6 m","a.rj":["5 × 10^9 m"]}},
 {"i":6852,"m":12},
 {"i":6853,"m":13,"set":{"a.ax":["milankovitch","milutin milankovitch"]}},

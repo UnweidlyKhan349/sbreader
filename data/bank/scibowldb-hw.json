@@ -1628,7 +1628,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7029","q":[
 {"i":93840,"s":"phys","f":"MC","qt":"tossup","n":578,"q":"A proton is released from rest between the plates of a parallel-plate capacitor. As it travels, the proton's electric potential:","c":{"W":"increases","X":"decreases","Y":"stays the same","Z":"increases and then decreases"},"a":{"t":"decreases","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7029","q":[
-{"i":93841,"s":"phys","f":"SA","qt":"bonus","n":579,"q":"If a proton, with charge 1.6 × 10^-19 Coulombs, travels for 0.50 meters in the direction of an electric field with magnitude 80,000 Newtons per Coulomb, what is the change in its voltage?","a":{"t":"-40,000 VOLTS","ac":["40,000 VOLTS"],"ax":["A DECREASE OF 40,000 VOLTS"]}}]},
+{"i":93841,"s":"phys","f":"SA","qt":"bonus","n":579,"q":"If a proton, with charge 1.6 × 10^-19 Coulombs, travels for 0.50 meters in the direction of an electric field with magnitude 80,000 Newtons per Coulomb, what is the change in its voltage?","a":{"t":"-40,000 VOLTS","ax":["A DECREASE OF 40,000 VOLTS"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7030","q":[
 {"i":93842,"s":"phys","f":"SA","qt":"tossup","n":580,"q":"What is the potential energy in Joules of a spring stretched 20 meters from its equilibrium position, if it has a spring constant of 8 N/m?","a":{"t":"1600 JOULES","ax":["1600"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7030","q":[
@@ -2396,7 +2396,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7232","q":[
 {"i":94211,"s":"phys","f":"MC","qt":"tossup","n":966,"q":"A positive charge is uniformly distributed throughout the volume of an insulating sphere with radius X. Let R be the distance from a point to the center of the sphere. If R is less than X, then:","c":{"W":"the electric field is inversely proportional to R","X":"the electric field is directly proportional to R","Y":"the electric field is directly proportional to R^2","Z":"the electric field squared is directly proportional to R"},"a":{"t":"the electric field is directly proportional to R","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7232","q":[
-{"i":94212,"s":"phys","f":"SA","qt":"bonus","n":967,"q":"A 3 millicoulomb charge is moved 4 meters along a uniform electric field of 5 Newtons per Coulomb. What is its change in voltage?","a":{"t":"-20 VOLTS","ac":["20 VOLTS"],"ax":["A DECREASE OF 20 VOLTS"]}}]},
+{"i":94212,"s":"phys","f":"SA","qt":"bonus","n":967,"q":"A 3 millicoulomb charge is moved 4 meters along a uniform electric field of 5 Newtons per Coulomb. What is its change in voltage?","a":{"t":"-20 VOLTS","ax":["A DECREASE OF 20 VOLTS"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7233","q":[
 {"i":94213,"s":"phys","f":"MC","qt":"tossup","n":968,"q":"A thin convex lens with focal length 2 cm is placed right next to another thin convex lens with focal length 2 cm. What is the combined focal length?","c":{"W":"0 cm","X":"1 cm","Y":"2 cm","Z":"4 cm"},"a":{"t":"1 cm","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7233","q":[

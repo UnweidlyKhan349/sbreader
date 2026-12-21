@@ -2,6 +2,14 @@
 "47713":{"q":"The release of cytochrome c oxidase from the mitochondria into the cytoplasm of the cell is one trigger which can cause what process, known as the programmed death of a cell?"},
 "47714":{"q":"What is the 10th derivative of the cosine of 2x?"},
 "47747":{"q":"The square root of 3 equals 5 in which of the following prime modulo?"},
+"47755":{"q":"In the branched alkane 2,2-dimethyloctane, how many hydrogen atoms are there in total? (ENFORCE STALLS)"},
+"47762":{"q":"How many edges does a regular icosahedron [ai·kow·suh·hee·druhn] with 12 vertices and 20 faces have?"},
+"47784":{"t":"NADH or NAD^+","ac":[]},
+"47785":{"q":"Compute the integral from x=-5 to x= 5 of the function f(x)=sin(4x)+x^3+5x (f of x equals the sine of open parenthesis four x close parenthesis, plus x cubed, plus five x)"},
+"47803":{"t":"Ethylene or Ethene"},
+"47823":{"q":"In the CRISPR-cas system, the single-guide RNA is composed by joining a segment of crRNA (c-r-R-N-A) with what other RNA segment?"},
+"47829":{"t":"pi/3"},
 "47833":{"c":{"W":"pi/4","X":"pi/3","Y":"pi/2","Z":"pi"}},
+"47845":{"t":"sqrt(g/R)"},
 "47886":{"q":"Fully unabbreviate TAE in TAE buffer, the one used to run gels."}
 }

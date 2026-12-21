@@ -1,6 +1,11 @@
 {
+"48551":{"t":"0.25 (moles per liter OR molar)"},
 "48553":{"c":{"W":"Sqrt(2)/2","X":"-Sqrt(2)/2","Y":"1","Z":"-1"}},
+"48593":{"t":"PI/6","ac":[]},
 "48612":{"q":"What name is given to the famous mixture of nitric acid and sulfuric acid, capable of dissolving gold?"},
+"48623":{"q":"What is the value of sin(30°)^2 + cos(30°)^2 [sin squared 30 degrees plus cosin squared 30 degrees] in simplest radical form?"},
+"48646":{"t":"50 COULOMBS"},
+"48654":{"q":"A circle is tangent to the lines y = 7 and y = -9. If its center lies on the line y = 3x + 4, what is the equation of the circle in standard (x - a)^2 + (y - b)^2 = c form [x minus a squared plus y minus b squared equals c]?"},
 "48664":{"q":"What is the area between the curves y = x^2 and y = sqrt(x)?"},
 "48711":{"q":"A weak acid has a Ka value of 2.0 times 10 to the -5. What is the Kb value of its conjugate base?"},
 "48721":{"q":"Which of the following best describes the relationship between 1,4-heptadiene and 4,7-heptadiene?"},

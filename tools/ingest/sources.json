@@ -3054,7 +3054,7 @@
     {"rl":"Science Bowl Earth Science PDF","r":null,"u":"https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/ScienceXBowlXEarthXScienceXPDF.pdf","n":47},
     {"rl":"science bowl earth science questions","r":null,"u":"https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/scienceXbowlXearthXscienceXquestions.docx","n":47},
     {"rl":"Science Bowl ENERGY Questions - Satyaprit Das - Nov 19th","r":null,"u":"https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/unparsed/ScienceXBowlXENERGYXQuestionsX-XSatyapritXDasX-XNovX19th.doc","n":23},
-    {"rl":"Science Bowl ENERGY Questions - Satyaprit Das - Nov 26th - 2010","r":null,"u":"https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/unparsed/ScienceXBowlXENERGYXQuestionsX-XSatyapritXDasX-XNovX26thX-X2010.doc","n":32},
+    {"rl":"Science Bowl ENERGY Questions - Satyaprit Das - Nov 26th - 2010","r":null,"u":"https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/unparsed/ScienceXBowlXENERGYXQuestionsX-XSatyapritXDasX-XNovX26thX-X2010.doc","n":31},
     {"rl":"science bowl full round 1","r":null,"u":"https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/scienceXbowlXfullXroundX1.docx","n":42},
     {"rl":"Science bowl full round 2","r":null,"u":"https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/ScienceXbowlXfullXroundX2.docx","n":41},
     {"rl":"science bowl full round 3","r":null,"u":"https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/scienceXbowlXfullXroundX3.docx","n":40},
@@ -5664,7 +5664,7 @@
     {"rl":"SCB RR5","r":5,"u":"https://lebot.djiang.xyz/packets/SCB-2025/SCB%20RR5.pdf","n":6},
     {"rl":"SCB DE7","r":12,"u":"https://lebot.djiang.xyz/packets/SCB-2025/SCB%20DE7.pdf","n":1}]},
   {"slug":"scibowl-com-submissions","name":"scibowl.com Submissions","packets":[
-    {"rl":"Biology","r":null,"u":"https://github.com/whaatt/Blurt/blob/35fec18af19878fa75b802cbe3fb271a01f650b4/questions.json","n":798},
+    {"rl":"Biology","r":null,"u":"https://github.com/whaatt/Blurt/blob/35fec18af19878fa75b802cbe3fb271a01f650b4/questions.json","n":797},
     {"rl":"Chemistry","r":null,"u":"https://github.com/whaatt/Blurt/blob/35fec18af19878fa75b802cbe3fb271a01f650b4/questions.json","n":549},
     {"rl":"Physics","r":null,"u":"https://github.com/whaatt/Blurt/blob/35fec18af19878fa75b802cbe3fb271a01f650b4/questions.json","n":483},
     {"rl":"Math","r":null,"u":"https://github.com/whaatt/Blurt/blob/35fec18af19878fa75b802cbe3fb271a01f650b4/questions.json","n":449},

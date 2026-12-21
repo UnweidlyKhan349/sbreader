@@ -1628,7 +1628,7 @@
 [
 {"i":93840,"m":0,"set":{"n":578},"sub":{"a":["t","l"]}}],
 [
-{"i":93841,"m":0,"set":{"n":579,"q":"If a proton, with charge 1.6 × 10^-19 Coulombs, travels for 0.50 meters in the direction of an electric field with magnitude 80,000 Newtons per Coulomb, what is the change in its voltage?","a.t":"-40,000 VOLTS","a.ac":["40,000 VOLTS"],"a.ax":["A DECREASE OF 40,000 VOLTS"]}}],
+{"i":93841,"m":0,"set":{"n":579,"q":"If a proton, with charge 1.6 × 10^-19 Coulombs, travels for 0.50 meters in the direction of an electric field with magnitude 80,000 Newtons per Coulomb, what is the change in its voltage?","a.t":"-40,000 VOLTS","a.ax":["A DECREASE OF 40,000 VOLTS"]}}],
 [
 {"i":93842,"m":0,"set":{"n":580,"a.ax":["1600"]}}],
 [
@@ -2396,7 +2396,7 @@
 [
 {"i":94211,"m":0,"set":{"n":966},"sub":{"a":["t","l"]}}],
 [
-{"i":94212,"m":0,"set":{"n":967,"a.t":"-20 VOLTS","a.ac":["20 VOLTS"],"a.ax":["A DECREASE OF 20 VOLTS"]}}],
+{"i":94212,"m":0,"set":{"n":967,"a.t":"-20 VOLTS","a.ax":["A DECREASE OF 20 VOLTS"]}}],
 [
 {"i":94213,"m":0,"set":{"n":968},"sub":{"a":["t","l"]}}],
 [

@@ -36,6 +36,7 @@ The owner's rule (December 16, 2026): **consult the README and the documentation
 ## Conventions
 
 - **Use your own judgment, and be transparent about it** (the owner's rule, December 20, 2026). Where the docs don't settle something (a question that looks wrong, a subject, an ambiguous request), decide for yourself, but always tell the owner what you saw, what you thought and what you did, in your summary, for every judgment call, however small. A question that is wrong with an easy, obvious fix is fixed, not just reported; anything less clear-cut is reported for the owner to decide.
+- **A corrected key doesn't keep the old one** (the owner's rule, December 21, 2026): when you change a question's answer, don't leave the previous answer as an accept if it is obviously wrong.
 
 - Write comments, README and CHANGELOG entries in plain words about what the user sees and why, as the existing ones do. Date notes about removed behavior ("removed on November 22, 2026").
 - Every user-visible change gets a CHANGELOG line (newest last); data changes go in `docs/data-history.md`.
@@ -44,6 +45,6 @@ The owner's rule (December 16, 2026): **consult the README and the documentation
 - New pages copy the shared `<head>` (analytics, icons, manifest, theme colors) and have exactly one `<h1>` (hidden with `visually-hidden` if the page shows no title); `tests/page-heads.test.js` checks both. Indexable pages go in `sitemap.xml`.
 - Multiplayer: whoever runs the game ("host"/coordinator) validates every message with `SBMpRules.cleanHostMessage`. Never trust a client's message.
 - Don't hand-edit `?v=` stamps or `meta.json` counts; use the tools above.
-- The set and packet pages always show the packet's wording (the owner's rule, December 21, 2026). After a commit that changes any question's words (text, choices, key or shown accepts), run `node tools/packet-wording.js record <commit>`, then `node tools/meta-counts.js`, and commit the result (`tools/keycheck.js apply` does it for its own repairs).
+- The set and packet pages always show the packet's wording, answer line included, with only minimal changes (obvious typos, formatting, missing symbols) where the question couldn't be read otherwise (the owner's rule, December 21, 2026). After a commit that changes any question's words (text, choices, key or shown accepts), run `node tools/packet-wording.js record <commit>`, then `node tools/meta-counts.js`, and commit the result (`tools/keycheck.js apply` does it for its own repairs).
 - Every ingestion (a new tournament, more packets, any batch of questions) gets a full audit before the work is done: every new question, visual ones with their pictures, read by a reviewer and a verifier as in `docs/audit/HANDOFF.md` ("New ingestions"). `node tools/keycheck.js status` must show nothing unchecked.
 - Deploys happen from `main` only, after CI passes (`.github/workflows/deploy.yml`). Don't push to `main` unless asked.

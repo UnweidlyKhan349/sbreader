@@ -1,7 +1,14 @@
 {
-"37885":{"c":{"W":"sigma","X":"pi","Y":"sigma star","Z":"pi star"}},
+"37836":{"q":"In mice, coat color is controlled by two genes. Gene A determines pigment production, where A [big A] allows pigment and a is a recessive loss-of-function allele causing albinism. Gene B determines pigment pattern, but its effects are only visible if pigment is produced. A cross is performed between two heterogeneous mice. What fraction of the offspring will be albino due to the recessive epistatic genotype?"},
+"37885":{"c":{"W":"sigma","X":"pi","Y":"sigma star","Z":"pi star"},"q":"Which of the following is the HOMO of a He2^(+) ion [read: diatomic helium plus 1 ion]?"},
+"37912":{"t":"2sqrt2/pi"},
+"37969":{"t":"none"},
 "38011":{"q":"What is the value of x if log base x of 16 = 2?"},
 "38035":{"q":"If the area of a rectangle is 36, which of the following is the maximum possible perimeter of the rectangle?"},
+"38108":{"q":"What are the zeroes of the function f(x) = x^3 – 4x^2 [f of x equals x cubed minus 4 x squared]?"},
+"38215":{"q":"Which of the following is the period of the function y = sin(2πx) [y equals sin of quantity 2π x]?"},
+"38224":{"l":"Y"},
 "38260":{"q":"A longitudinal wave travels through a solid rod. The rod has a Young’s modulus of 4 times 10^9 pascals and a density of 1000 kilograms per cubic meter. In meters per second, what is the speed of the wave?"},
-"38263":{"q":"Which of the following is the value of i raised to the 2026 power?"}
+"38263":{"q":"Which of the following is the value of i raised to the 2026 power?"},
+"38276":{"q":"What is the limit as x approaches 0 of the function sin(x)/x [sine of x over x]?"}
 }

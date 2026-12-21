@@ -4,6 +4,8 @@ The owner: "for set and packet pages mean exactly the packet text. however, if t
 
 Every question whose shown wording differs from its parsed packet was compared word for word (`.ingest/` packets, through the `m` links in `tools/ingest/corrections/`), and every difference was read by a reviewer, who chose the packet's words, the shown words (damage from extraction repaired: split or joined words, lost superscripts, page headers, run-in choices, pronunciation guides, moderator prompts; or a spelling typo fixed) or a cleaned packet text. Questions whose packet can't be read (scans, speriphery.com rows) were decided from their history in this repository, taking the first-ingested wording where a later commit reworded it. The result is in `data/packet-wording/`.
 
+The answer lines followed the same day; the questions whose set page shows an answer Play doesn't take are in `packet-keys-2026-12-21.txt`.
+
 ## Packet errors the set pages now show
 
 The bank (Play, Multiplayer, Database) keeps its corrected wording for all of these; only the set and packet pages show the packet as printed. Each line: question id, what the reviewer saw.
@@ -968,6 +970,8 @@ The bank (Play, Multiplayer, Database) keeps its corrected wording for all of th
 ## Questions linked to the wrong packet question
 
 The reviewer found that the packet text linked to these (the `m` in `tools/ingest/corrections/`) is a different question, so the shown wording was kept on the set pages. The links are worth checking.
+
+Later on December 21, 2026 the links were checked: 222 in 7 tournaments' corrections files pointed at the wrong packet question and now point at the right one, and the set pages follow it. Four have no question of their own in the parsed packet (39908, 89856, 92247, 92386) and keep the shown wording. The lists below are as the reviewer left them.
 
 ### 2016 Question Exchange
 

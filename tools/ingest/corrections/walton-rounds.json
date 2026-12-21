@@ -445,7 +445,7 @@
 {"i":31644,"m":22,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31645,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31646,"m":24},
-{"i":31647,"m":25,"set":{"a.t":"3500 J"},"del":["a.ac"]},
+{"i":31647,"m":25,"set":{"a.ax":["3500 J"]},"del":["a.ac"]},
 {"i":31648,"m":26,"set":{"q":"A object’s velocity can be described by the vector (3t^2 + 2t, t^3). Calculate the speed of the object at t = 2.","a.t":"8√5"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31649,"m":27},
 {"i":31650,"m":28},

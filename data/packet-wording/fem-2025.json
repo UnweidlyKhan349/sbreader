@@ -1,7 +1,21 @@
 {
+"8523":{"l":"Y"},
+"8560":{"l":"Z"},
 "8582":{"q":"Find the maximum value of the function f(x) = 2cos(x) + 3cos(x + pi/3)."},
+"8599":{"t":"2"},
+"8604":{"t":"132"},
+"8622":{"l":"Z"},
+"8646":{"t":"24"},
+"8654":{"t":"3/4"},
 "8667":{"c":{"W":"It curves away from both cut banks and point bars","X":"It curves away from cut banks and curves towards point bars","Y":"It curves towards cut banks and curves away from point bars","Z":"It curves away from both cut banks and point bars"}},
+"8680":{"t":"7"},
 "8699":{"q":"What is the area bounded by the curves y = sqrt(16 − x^2) and y = |x| − 4?"},
+"8862":{"t":"56"},
+"8865":{"l":"X"},
+"9084":{"t":"2/pi","ac":["y = 2/pi"]},
 "53550":{"q":"The integral of f(x) from x = 1 to x = 7 is 4, and the integral of f(x) from x = −5 to x = 7 is 3. What is the integral from 1 to −5 of the quantity 2f(x) + 6?"},
-"53617":{"q":"For a positive integer n, what function of n yields the smallest positive integer n such that a^(n) ≡ 1 (mod m) for every integer a coprime to n?"}
+"53576":{"t":"22.5∘"},
+"53612":{"t":"13"},
+"53617":{"q":"For a positive integer n, what function of n yields the smallest positive integer n such that a^(n) ≡ 1 (mod m) for every integer a coprime to n?"},
+"86909":{"t":"1) 90; 2) Photochemically; 3) 6","ac":["UV light","Radiation"],"rj":[]}
 }

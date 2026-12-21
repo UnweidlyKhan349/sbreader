@@ -544,7 +544,7 @@
 {"i":20939,"s":"ess","f":"MC","qt":"tossup","n":15,"q":"In which of the following parts of an HR diagram would one expect to find white dwarfs?","a":{"t":"Bottom left","l":"Y"},"c":{"W":"Top left","X":"Top right","Y":"Bottom left","Z":"Bottom right"},"pg":8},
 {"i":20940,"s":"ess","f":"SA","qt":"bonus","n":15,"q":"What kind of trace fossil consists of the petrified remains of dung and is often used to analyze the diet of extinct species?","a":{"t":"COPROLITE"},"pg":8},
 {"i":20941,"s":"math","f":"MC","qt":"tossup","n":16,"q":"Which of the following equations is equivalent to the polar equation r = 3sin(θ)?","a":{"t":"x^2 + y^2 = 3y","l":"Z"},"c":{"W":"x = 3","X":"y = 3","Y":"x^2 + y^2 = 3x","Z":"x^2 + y^2 = 3y"},"pg":8},
-{"i":20942,"s":"math","f":"SA","qt":"bonus","n":16,"q":"In radians, what is the phase shift of sin(x) + cos(x)?","a":{"t":"π/4"},"pg":8},
+{"i":20942,"s":"math","f":"SA","qt":"bonus","n":16,"q":"In radians, what is the phase shift of sin(x) + cos(x)?","a":{"t":"-π/4"},"pg":8},
 {"i":20943,"s":"chem","f":"SA","qt":"tossup","n":17,"q":"What is the acid anhydride of nitric acid?","a":{"t":"N2O5","ac":["DINITROGEN PENTOXIDE"]},"pg":9},
 {"i":20944,"s":"chem","f":"MC","qt":"bonus","n":17,"q":"Which of the following compounds is most likely to experience the leveling effect in water?","a":{"t":"H2N^-","l":"X"},"c":{"W":"H3O^+","X":"H2N^-","Y":"H2S","Z":"O^(2-)"},"pg":9},
 {"i":20945,"s":"chem","f":"MC","qt":"tossup","n":18,"q":"Researchers at Ames National Lab are studying magnetic topological semimetals at the Center for the Advancement of Topological Semimetals. Which of the following elements is a semimetal?","a":{"t":"Arsenic","l":"Z"},"c":{"W":"Aluminum","X":"Phosphorous","Y":"Cadmium","Z":"Arsenic"},"pg":9},
