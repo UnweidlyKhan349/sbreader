@@ -13,13 +13,16 @@
 "50617":{"q":"Solve the following equation for y when x is 2: 5x + 3 times the quantity y + 2 = 2."},
 "50618":{"q":"Identify all of the following three functions that are odd about the origin: 1) e to the power x^2; 2) Sine of the quantity x^3; 3) Cosine of x."},
 "50754":{"q":"Scientists in the Neumark Group at UC Berkeley study how molecular beams scatter off liquid jets. The density function for the proportion of the species that scatters at a given angle from the jet is equal to the cosine of theta times what factor?"},
+"50784":{"q":"Over the course of geologic history, durations of time have existed in which there was a high production of biomatter. Name the period in the Mesozoic Era during which most extensive coal deposits were created."},
 "50805":{"q":"What is the derivative of the function f(x) = 1 over the quantity 3x^2 with respect to x evaluated at x = 3?"},
 "50806":{"q":"What is the length of the arc formed between the hour and minute hand at 4:20 for a clock whose radius is one over pi?"},
+"50830":{"q":"In meters, what is the speed of sound in a medium with a bulk modulus of 16 gigapascals and a density of 1 gram per cubic centimeter?"},
 "50838":{"q":"Two integers a and b are independently selected from the set of integers between –5 and 5, inclusive, with replacement. What is the probability that the quantity a plus b cubed equals a cubed plus b cubed?"},
 "50864":{"q":"The quantity m plus the square root of n times the quantity m minus the square root of n equals 2023. Given that m and n are positive integers, what is the smallest possible value of m plus n?"},
 "50886":{"q":"Given a clock with radius r whose hour hand has length r over 2 and minute hand has length r over the square root of 2, what is the distance between the tips of the hour and minute hands at 4:30?"},
 "50901":{"q":"In the integers mod 13, what is 5 times 5 + 9?"},
 "50923":{"q":"Using Stirling’s approximation and the natural log simplification, what is the approximation for the natural log of 100 factorial?","c":{"W":"100 times the natural log of 100","X":"The natural log of 100 minus 100","Y":"100 times the natural log of 100 plus 100","Z":"100 times the natural log of 100 minus 100"},"t":"100 times the natural log of 100 minus 100"},
+"50942":{"q":"How many stereoisomers exist of the coordination compound with formula Pt-NH3-four-Cl-Br-two-plus?"},
 "51003":{"q":"If the dispersion relation of a wave is given by the function omega of k equals the sine of k, then what is the phase velocity at k = π/2?"},
 "51060":{"q":"Let f(x) denote the floor function, which returns the greatest integer less than or equal to x. What is the smallest positive number x such that f of the quantity x squared, f of the quantity x times f of x, and the quantity f of x squared are all different integers?"}
 }

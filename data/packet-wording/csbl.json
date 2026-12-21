@@ -1,3 +1,9 @@
 {
+"3211":{"q":"Scientists at Argonne National Lab are researching systems that can efficiently convert carbon dioxide into ethanol. The reverse combustion of 3CO2 and 3H2O yields one molecule of ethanol and how many molecules of O2?"},
+"3334":{"q":"The three proteins translated from the polycistronic lac operon mRNA are Thiogalactoside transacetylase, Lactose permease, and Beta-Galactosidase. Answer the following 2 questions about these 3 proteins: 1) Which of these three proteins is responsible for splitting lactose into monosaccharides? II. What are the identities of the monosaccharides produced by the lactose metabolism?"},
+"3401":{"q":"An ant wants to walk from the bottom corner of a cube to the corner farthest away. Given that the volume of the cube is sqrt(125) cm^3, in centimeters, what is the shortest distance that he can walk?"},
+"55300":{"q":"What is the observed frequency from a source emitting sound at 300 Hz and moving at 0.5c towards you? Give your answer to two significant figures."},
+"55314":{"q":"El niño and la nina are different phases of what overall cycle?"},
+"69507":{"c":{"W":"L^2 · mol^-2 · s^-1","X":"L * mol^-1 * s^-1","Y":"s^-1","Z":"mol · L^-1 · s^-1"}},
 "69508":{"t":"Rate = k[NO]^2[H2] (Rate equals k times the concentration of NO squared times the concentration of H2)","ac":[]}
 }

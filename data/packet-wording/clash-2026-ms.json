@@ -1,3 +1,6 @@
 {
-"46560":{"q":"Given that log base 10 of 2 is 0.301, how many digits are in 2^36?"}
+"46386":{"q":"Nihar cuts a hole 4 meters below the top of a 5-meter tall barrel of water, open to the atmosphere, using g as 10 meters per second squared?"},
+"46387":{"q":"An isosceles triangle with sides of length 1, 1, and sqrt(3) is inscribed inside of a circle. In degrees, what is the measure of the minor arc intercepted by one of the two base angles?"},
+"46560":{"q":"Given that log base 10 of 2 is 0.301, how many digits are in 2^36?"},
+"46742":{"q":"Which of the following expressions is equivalent to sin(pi/3)*cos(pi/4)+cos(pi/3)*sin(pi/4).","c":{"W":"sin(pi/7)","X":"cos(pi/7)","Y":"sin(7π/12)","Z":"cos(7π/12)"}}
 }

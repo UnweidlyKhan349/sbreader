@@ -1,12 +1,16 @@
 {
 "5839":{"q":"What is the indefinite integral of the function secant of x end quantity times tangent of x?"},
+"5852":{"q":"What is (1 + i*sqrt(3))^8?"},
 "5898":{"q":"What is the area of the region between the curves y equals x squared and y equals four minus three x squared?"},
 "5909":{"q":"What is the limit as x approaches 0 of (cosine of quantity 2x end quantity minus one) divided by x squared?"},
 "5921":{"q":"What is the area under the curve y = ln x from x equals e to x equals 3e?"},
 "5955":{"q":"Determine the least prime factor of the quantity two to the 2019th power end quantity minus one."},
 "5966":{"q":"What is the sum from i=0 to i=2021 of 8 to the power of 4i, taken mod 9?"},
 "6000":{"q":"What is log base 9 of 240, rounded to one decimal place?"},
+"6025":{"q":"Griffin has stayed up all night and is now imagining things that break the laws of physics. He sees a slightly lubricated cantaloupe flying past him faster than the speed of light and draws its world line on a spacetime diagram from his own reference frame. If the angle between the world line and the x-axis is 60 degrees, how fast was the cantaloupe going, in meters per second and to two sig figs?"},
 "6080":{"q":"What is the slope of the line tangent to the curve y equals x squared minus 2x plus 8 at the point 4 comma 16?"},
 "6127":{"q":"What is the positive difference between the arithmetic and geometric mean of the zeros of the polynomial x cubed minus 21 x squared plus 84 x minus 64?"},
-"6199":{"q":"Current passes through a 250 millihenry inductor at a rate given by two t cubed minus one half t squared plus four t minus seventeen amperes. What is the magnitude of the voltage drop across this inductor, at time t = 5 in volts and to the nearest decimal place?"}
+"6151":{"q":"The volume of every conversation follows a sin(t*pi/b)^2 pattern. A moment of awkward silence occurs when all conversations have a volume of zero. A room devolves into 5 side conversations at 8:00 am. The conversations have b values of 2, 3, 4, 6, and 11. When is the first moment of awkward silence?"},
+"6199":{"q":"Current passes through a 250 millihenry inductor at a rate given by two t cubed minus one half t squared plus four t minus seventeen amperes. What is the magnitude of the voltage drop across this inductor, at time t = 5 in volts and to the nearest decimal place?"},
+"69463":{"q":"Consider the following two-step mechanism for the gas-phase reaction of nitric oxide and bromine: 1) NO + Br2 yields NOBr2 2) NOBr2 + NO yields 2 NOBr. If the first step is fast and reversible, what would the reaction order in NO and Br2 be, respectively?"}
 }

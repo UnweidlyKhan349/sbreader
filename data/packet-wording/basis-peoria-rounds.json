@@ -1,3 +1,26 @@
 {
-"1293":{"q":"What is the limit as x approaches infinity of the sum of the first x integers divided by x squared?"}
+"1146":{"q":"What is the z - score of a value of 99 in a normally distributed dataset with median 73 and standard deviation 7. Give your answer as a decimal to two decimal places."},
+"1189":{"q":"At what temperature does the average of the temperature in degrees Celsius and degrees Kelvin equal the temperature in degrees Fahrenheit? Give your answer in degrees Celsius."},
+"1212":{"q":"Find the area of a regular hexagon with a side length of 2. Give your answer in simplest radical form."},
+"1293":{"q":"What is the limit as x approaches infinity of the sum of the first x integers divided by x squared?"},
+"1322":{"q":"Quantum dots are three dimensional clusters of semiconducting materials. They are often found to emit light and change the light they emit based on their diameter. One quantum dot has been used for tagging to cell membranes and contains a type II-IV, n-type semiconductor. Give the chemical formula for this common quantum dot."},
+"1332":{"q":"HIV specifically targets CD4 cells within the body, which are also known as helper T cells. Acquired Immunodeficiency Syndrome (AIDS) is diagnosed when the CD4 cell count drops below how many cells per cubic milliliter."},
+"1357":{"q":"A certain galaxy cluster has a redshift z = 0.01. Assuming Hubble’s constant to be 70 km/s/Mpc, what is the distance to the cluster in megaparsecs? Answer with two significant figures and assume that the cluster has no peculiar motion."},
+"1441":{"q":"Find the fluidic pressure at a depth of 10m, in a fluid of density 1000 kg/m^3, assuming g=9.8. Give your answer in kilopascals."},
+"1453":{"q":"Calculate the buoyant force on an object that displaces 3 cubic meters in a fluid of density 1200 kg/m^3 assuming g=10. Give your answer in kiloNewtons."},
+"1475":{"q":"Find the distance in parsecs of an object experiencing a parallax angle of 300 milliarcseconds. Give your answer as a fraction."},
+"1517":{"q":"This expression of quantum mechanics was devised between 1925 and 1927 by Niels Bohr and Werner Heisenberg. What is the term for this interpretation, named after the Dutch city in which it was developed?"},
+"1525":{"q":"Contrary to its counterparts, this type of virus uses reverse transcriptase to convert its RNA to DNA and embed its genetic material into the host cell. Common examples of this virus include HIV and Corona Viruses. What is the name of this type of virus?"},
+"1552":{"q":"A flywheel for a single piston engine rotates at an average speed of 1500 RPM. During half a rotation the flywheel has to absorb 2000 J of energy. If the maximum permissible speed fluctuation is ± 60 RPM, what is the minimum rotational inertia of the flywheel in kilograms? Assume there is no friction and give your answer to two decimal places."},
+"1725":{"q":"What is the geometric mean of 8 and 10? Simplify your answer."},
+"1726":{"q":"Find the average of the arithmetic mean and geometric mean for the following three numbers 5, 8, 25. Give your answer as an improper fraction in lowest terms."},
+"1767":{"q":"Convert 300 degrees to radians. Give your answer in terms of pi."},
+"1768":{"q":"In a circle of area 16, what is the degree measure in radians of a sector of area 10? Give your answer in terms of pi."},
+"1812":{"q":"Find the surface area of a cylinder with radius 5 and height 6. Give your answer in terms of pi."},
+"74085":{"q":"Calculate the freezing point of a 3 molal solution of calcium chloride. Assuming Kf is 1.9. Give your answer in Celsius."},
+"85943":{"q":"Answer the following questions about benzene. A) How many pi electrons are in benzene? B) What is the bond order of the C-C bonds in benzene?"},
+"85944":{"q":"Answer the following questions about dimers. A) In diborane, what special type of bond is found in the center of the molecule? B) What compound of aluminum and chlorine commonly dimerizes? C) What pericyclic organic reaction is the mechanism for dimerization of cyclopentadiene?"},
+"85946":{"q":"Answer the following questions about pericyclic reactions. A) What type of cycloaddition is a Diels-Alder reaction? B) How many pi bonds are formed in a sigmatropic rearrangement? C) What is the name of the [3,3] sigmatropic rearrangement often found in aryl, allylic ethers?"},
+"87522":{"q":"Answer these questions about the types of colloids. 1) An emulsion is a mixture of two substances in what state of matter? 2) A sol is an immersion of what state of matter in a liquid?"},
+"87691":{"q":"Answer the following questions about organic chemistry. 1) What is the term for a cyclic ether, formed by the Baeyer-Villiger oxidation of a cyclic ketone? 2) What order of carbocation has the highest migratory aptitude? 3) The Baeyer-Villiger oxidation of ketones forms what functional group?"}
 }

@@ -1,7 +1,18 @@
 {
+"86081":{"q":"The anterior pituitary’s release of ADH increases water reabsorption in the collecting duct by stimulating the insertion of what type of channels?"},
 "86118":{"q":"Given that the log base 10 of 2 is 0.301, and the log base 10 of 3 is 0.477. How many digits are in 6^20?"},
+"86146":{"q":"Deciding to go for a walk after too many hours of math, Patrick hears a crunch after stepping on a beetle. Which nitrogen-containing polysaccharide, which forms arthropod cell walls, is responsible for this sound?"},
+"86150":{"q":"What is sin(pi/4) + cos(pi/4) + tan(pi/4)?"},
 "86245":{"q":"What is 95 times 94?"},
+"86289":{"q":"Let a function f(x) = sin(x) - sin(x - pi/10) be defined from x = 0 to x = 2π. For what value of x is f(x) maximized?"},
+"86360":{"q":"Under the tensile forces of a heartbeat, adjacent cardiac muscle cells do not separate from one another because they are joined together by cell junction?"},
+"86361":{"q":"Hemidesmosomes are structures shaped similarly to desmosomes that allow epithelial cells to the basal lamina. What transmembrane proteins are responsible for adhering cells to the extracellular matrix this way?"},
 "86373":{"q":"Charles has a wire square with side lengths one meter in the x-y plane, with a one ohm resistor on one of the sides. If the magnetic field in the region is always along the z axis, and varies according to B equals cosine of t, then what is the magnitude of the current through the loop at t equals pi over two?"},
+"86435":{"q":"Jake loves to add children to his basement. Similarly, when multiple waves meet at a point, the individual displacements can be added to yield the final wave shape. What law explains this phenomenon?"},
 "86457":{"c":{"W":"1 times 10 to the negative 6","X":"pi times 10 to the negative 6","Y":"1 times 10 to the negative 7","Z":"pi times 10 to the negative 7"},"t":"1 times 10 to the negative 7"},
-"86556":{"q":"What is the smallest integer n such that 27 base n times 23 base n has the last digit 0 in base n?"}
+"86556":{"q":"What is the smallest integer n such that 27 base n times 23 base n has the last digit 0 in base n?"},
+"86573":{"q":"Consider a matrix A with dimensions 5x3. If A were to be multiplied by its transform, which of the following would be the dimensions of the resulting matrix?"},
+"86661":{"q":"The formation of a Jake can be represented by the following equation: 3 children(g) + 1 touch(g) → 1 Jake(g). If the Kc of this reaction is 10 at 300 K, then which of the following is the value of Kp to one significant figure? Use R = 0.0821 L·atm/(mol·K)."},
+"86668":{"q":"An inductor is connected in series to a resistor, battery, and open switch. At time t = 0 seconds, the switch is closed, which causes current to flow. At time t = 5 seconds, the current through the inductor is 2 amperes. In amperes, what is the current through the inductor at t = 10 seconds?"},
+"86912":{"q":"Shown in the image are four members of a family of polyhedra, characterized by two parallel direct copies of an n-sided polygon, connected by an alternating band of 2n triangles. Answer the following two questions: 1) What is the name of this family of polyhedra? 2) Which of these polyhedra could prisms be attached to to create a regular icosahedron?"}
 }

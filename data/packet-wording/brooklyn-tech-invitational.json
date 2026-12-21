@@ -1,3 +1,9 @@
 {
-"52963":{"t":"NEGATIVE 1/3e","ac":[]}
+"52754":{"c":{"W":"sqrt2","X":"sqrt3","Y":"2","Z":"sqrt5"}},
+"52786":{"q":"Cocaine has a neutral tertiary amine group with a pKa of 5.6. What is the pKa of cocaine's conjugate acid in an aqueous solution at 25° Celsius?"},
+"52820":{"q":"What is the limit as t approaches 0 of (tan(x) − sin(x))/t^3?"},
+"52836":{"q":"Order the following four irrational numbers from least to greatest. 1. Golden ratio 2. sqrt3 3. π/2 4. 1+ln(2)"},
+"52934":{"q":"N2O is in equilibrium with N2O4 in a transparent cylinder fitted with a piston. Identify all of the following three changes that would increase the number of N2O molecules in the cylinder: 1) Depressing the piston 2) Increasing the temperature 3) Adding nitrogen gas"},
+"52963":{"t":"NEGATIVE 1/3e","ac":[]},
+"53011":{"q":"Compute the shortest distance between the graph of x^2+y^2=1 and y=sqrt(45-6x)"}
 }

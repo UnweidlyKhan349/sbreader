@@ -1,6 +1,10 @@
 {
+"55479":{"c":{"W":"rho","X":"1/rho","Y":"sqrt(rho)","Z":"1/sqrt(rho)"}},
 "55493":{"q":"Evaluate the integral of x times e to the power of negative x between 0 and positive infinity."},
 "55531":{"q":"A pipe filled with water decreases in elevation by 10 meters, but does not change in the velocity of water in the pipe. If the initial pressure inside the pipe is 3 times 10^5 pascals, what is the pressure of the pipe at the decreased elevation in pascals? The density of water is 1000 kilograms per cubic meter and g equals 10 meters per second squared."},
+"55818":{"c":{"W":"CeF","X":"CeCl","Y":"CeBr","Z":"CeI"}},
+"55827":{"q":"What is the name of the theorem that states that every number can be expressed as a sum of 2 fibonacci numbers?"},
+"55846":{"c":{"W":"Environmental lapse rate is greater than dry adiabatic lapse rate","X":"Environmental lapse rate is less than dry adiabatic lapse rate","Y":"Environmental lapse rate is greater than wet adiabatic lapse rate","Z":"Environmental lapse rate is less than dry adiabatic lapse rate"}},
 "71342":{"c":{"W":"M to the 3rd power","X":"M","Y":"M to the ⅓ power","Z":"M to the -⅓ power"},"t":"M to the -⅓ power"},
 "71354":{"q":"In a right triangle with legs a and b, a is greater than b. Which of the following is equivalent to the cosine of the inverse tangent of a over b?"}
 }

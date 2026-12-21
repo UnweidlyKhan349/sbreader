@@ -1,5 +1,9 @@
 {
 "2557":{"q":"What is the average value of 3sin(2x) on the closed interval from 0 to pi over 2?"},
+"2558":{"q":"If a car weighing 5 kilograms that is moving at 14 meters per second on a frictionless surface elastically collides with a 2 kilogram stationary car what is the resultant final velocity of both objects in meters per second?"},
+"2569":{"q":"Let G represent the universal gravitational constant. What is the kinetic energy of a satellite of mass m that orbits the Earth, of mass M, in a circular orbit of radius R? Express your answer in terms of the given variables."},
+"2618":{"q":"Suppose there is a wire carrying a current going to the top of the page. Point A is on the page and to the left of the current. What is the direction of the current at point A?"},
 "2810":{"q":"Consider a cube with length L in which point charges of charge Q are placed on each vertex. The electrical potential energy of the configuration can be represented as a fraction with numerator a times k times Q-squared and denominator L, where k is Coulomb’s constant and a is a constant. What is the value of a?"},
+"2812":{"q":"Provide the balanced net ionic equation for the reaction of potassium dichromate with iron(II) sulfate in acidic conditions. You may disregard states of matter in your answer."},
 "2818":{"q":"When the roots to the equation the quantity the fraction with numerator x minus root-2 and denominator 2 close quantity to the fourth power equals -1 is graphed on the complex plane, the 4 points form a square. Find the area of the square."}
 }

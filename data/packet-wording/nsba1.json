@@ -1,13 +1,20 @@
 {
 "21200":{"q":"Identify all of the following 3 functions that are Lipschitz continuous on the nonnegative reals: 1) square root of x; 2) sine of x^2; 3) 1 over quantity x + 1."},
 "21210":{"q":"How many integer values of n between 1 and 1000 inclusive satisfy the modular equation 6 times n is equivalent to 5 mod 12?"},
+"21218":{"q":"A photon scatters off of a charged particle with a Compton wavelength of 2.4 × 10^-12 meters with a scattering angle of 120°. To two significant figures, what is the change in wavelength of the proton, in meters?"},
+"21236":{"q":"Given that aspartic acid has pKa values of 1.9 and 3.5 on its carboxyl groups, and a pKb value of 4.4 on its amino group, what is the value of the isoelectronic point?"},
+"21296":{"q":"Researchers like to pee. The production of the sugars for nucleotides from ribose - 5-phosphate are created by what pathway that starts with Glucose - 6-Phosphate?"},
 "21322":{"q":"The Pell numbers are defined by P sub 0 equals 0, P sub 1 equals 1, and P sub n equals 2 times P sub n - 1 plus P sub n - 2. As n approaches infinity, what is the limit of the ratio of P sub n+1 to P sub n?"},
+"21361":{"q":"The image shows the M-sigma relation, an empirical correlation between the value of sigma for a galactic bulge and the mass of the supermassive black hole at its center. Answer the following two questions about the image: 1) What quantity is represented by sigma, which is usually calculated after repeatedly measuring Doppler shifts for different objects in the galactic bulge? 2) What similar empirical law exists between the value of sigma and the mass of an elliptical galaxy?"},
 "21407":{"q":"Evaluate 125 to the power of log_25(6)."},
 "21426":{"q":"What is the average value of the derivative of the function f(x) = cube root of x with respect to x from x = 8 to x = 216?"},
+"21447":{"q":"Identify all of the following 3 diseases that are caused by you: 1) Rheumatoid arthritis; 2) Celiac Disease; 3) Lyme Disease"},
 "21526":{"q":"In radians, what is the value of the inverse cotangent of the square root of 3?"},
 "68931":{"t":"3 MINUS 2LN(2)","ac":["3-2ln2","3-2ln(2)","3-ln4"]},
 "68935":{"q":"For integers n above 2, let f(n) be the ratio of the areas of the inscribed and circumscribed circles of a regular n-gon. For example, the image shows f(6) as the ratio of the area of the blue circle to that of the red circle. Compute the limit as n goes to infinity of n squared times quantity 1 minus f(n).","t":"PI SQUARED","ac":["π^2"]},
+"68946":{"q":"Suppose that you declare an const int array in java called x, which is initialized to a length of 10 and contains all 0s. Identify all of the following four operations on x that are valid: 1) Changing the value of the first element to 5; 2) Copying the values of another int array of length 10 into x; 3) Reassigning x to a new int array of length 5; 4) Reassigning x to a new int array of length 10."},
 "68959":{"c":{"W":"a sub n equals 1","X":"a sub n equals n","Y":"a sub n equals quantity (-1) to the n","Z":"a sub n equals 1 over n squared"},"t":"a sub n equals 1 over n squared"},
+"68982":{"q":"What are the cylindrical coordinates of the point whose spherical coordinates are (1, -1, pi/6)?"},
 "68983":{"q":"What is the area of the region enclosed by the x-axis, the curve y = square root of quantity 32 minus x^2, and y = 4?"},
 "71518":{"q":"To one significant figure and in scientific notation, what is the radius of the innermost stable circular orbit of a massive particle around a nonrotating black hole with mass 9 times 10 to the 24th kilograms?","t":"4 TIMES 10 TO THE NEGATIVE 2","ac":[]}
 }

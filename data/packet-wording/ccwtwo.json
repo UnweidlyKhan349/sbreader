@@ -1,3 +1,12 @@
 {
-"2861":{"q":"To the nearest integer, calculate the square root of 36,000"}
+"2860":{"q":"Find the pH of a solution with a [OH^-] of sqrt(10)."},
+"2861":{"q":"To the nearest integer, calculate the square root of 36,000"},
+"2874":{"q":"The MicroBooNE experiment at SLAC National Accelerator Lab has found evidence that sterile neutrinos may not be necessary to explain prior anomalous data. Sterile neutrinos would differ from active neutrinos in what property?"},
+"2883":{"q":"What is the average value of sin^3(x)*cos^2(x) from x=0 to 2*pi?"},
+"2895":{"q":"Suppose a normalized bell curve is centered at the origin with a standard deviation of 5. What is the integral of the curve from x= -10 to x=10? Give your answer to 2 significant figures."},
+"2905":{"q":"What is the capacitance of a spherical capacitor with outer radius 6 meters and inner radius 4 meters? Give your answer to 1 significant figure in scientific notation."},
+"2970":{"q":"What phenomenon occurs between the three innermost Galilean moons in which their orbits around the sun become more elliptical?"},
+"3025":{"q":"What is the only optically active isomer of C4H9Cl? Give your answer in IUPAC nomenclature."},
+"3069":{"q":"How many quadrilaterals have three sides of lengths 3, 4, and 5?"},
+"124964":{"q":"A ball bounces 2/3 of the distance between its peak and the ground each time it bounces. If it begins at a height of 10000 meters above the ground, which of the following is closest to its maximum distance above the ground in terms of r after 5 bounces?"}
 }

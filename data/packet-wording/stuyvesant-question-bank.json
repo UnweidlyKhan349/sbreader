@@ -1,7 +1,17 @@
 {
+"98067":{"c":{"W":"The disappearance of many male worker bees","X":"The death of the queen bee","Y":"The destruction of the honey produced by bees","Z":"The destruction of the structure of a bee hive"}},
+"98418":{"q":"Choose all of the following that differentiate glucose and cellulose: I) their alpha/beta glucose configuration II) branching III) ability to be metabolized by the human digestive system"},
+"98501":{"q":"What diffuses through the ATP synthase in the process of photosynthesis?"},
+"98519":{"q":"In which two process of cellular does carbon dioxide released?"},
+"98534":{"c":{"W":"The 3' end of the growing strand is cleaved","X":"After splicing, exons are rejoined to make a final mRNA transcript","Y":"Exons, non-coding regions, are removed via splicing","Z":"A poly-A tail is added to the 5' end"}},
+"98732":{"q":"Complete the analogy: RBC is to hematopoietin as platelet is to"},
+"98999":{"q":"Which element is the more electronegative?"},
+"99224":{"q":"Which of these is not an amorphous solid?"},
+"99714":{"q":"Who was the famous German mathematician that invented Set Theory and effectively proved the unaccountableness of the reals?"},
 "99724":{"t":"15pi","ac":[]},
 "99746":{"q":"What is the solution for square root of the quantity x+5 equals x+3"},
 "99747":{"q":"In a certain language of a certain people of a certain world, to frack a number is to find the average of the number and its square. For example, the frack of 2 is 3 since it is the average of 2 and 2 squared. what is the frack of 100?"},
+"99782":{"q":"Given a circle centered at 1,2 what is the slope of a tangent line which passes through the point (3,3)"},
 "99810":{"t":"-x^2/y^2 (negative x squared over y squared)","ac":[]},
 "99847":{"q":"What is the square root of 2 (to the nearest tenths)?"},
 "99848":{"q":"What is the equation of a circle with circumference 6pi that is positioned 3 points above the x axis and 4 points before the y axis?"},
@@ -12,7 +22,9 @@
 "99991":{"t":"2pi","ac":[]},
 "100028":{"q":"What is 27^1/3 (27 raised to the one-third power)"},
 "100032":{"q":"Solve for x in the equation: log base 2 of 64 = x"},
+"100209":{"q":"The curvature of a concave spherical mirror is 50 cm^-1. How far away from the mirror does an object need to be placed as to not create an image?"},
 "100304":{"t":"5 times 10^(-2) Farads","ac":["0.05 F","0.05 farads"]},
 "100351":{"c":{"W":"A/d squared","X":"A times d","Y":"A divided by d","Z":"d divided by A"}},
-"100373":{"q":"For x greater than or equal to zero and less than or equal to 2 pi, sin x and cos x are both decreasing on the intervals","c":{"W":"(0, pi/2)","X":"(pi/2, pi)","Y":"(pi, 3 pi / 2)","Z":"(3 pi / 2, 2 pi)"},"t":"(pi/2, pi)"}
+"100373":{"q":"For x greater than or equal to zero and less than or equal to 2 pi, sin x and cos x are both decreasing on the intervals","c":{"W":"(0, pi/2)","X":"(pi/2, pi)","Y":"(pi, 3 pi / 2)","Z":"(3 pi / 2, 2 pi)"},"t":"(pi/2, pi)"},
+"100382":{"q":"A projectile of mass 0.50kg is fired with an initial speed of 10 m/s at an angle of 60 degrees above the horizontal. The potential energy of the projectile-Earth system (relative potential energy when the projectile is at ground level) is"}
 }

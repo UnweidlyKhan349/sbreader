@@ -1,9 +1,14 @@
 {
 "23869":{"q":"Evaluate the double integral with the outer bound from 0 to 1 and the inner bound from y to y + 2 of the quantity 4 x − 3 y, dx, dy."},
+"23875":{"q":"Because of the presence of gamma carboxyglutamate residues on fibrin, blood clotting cannot occur without the presence of which ion?"},
 "23903":{"q":"Let A be a 50 × 50 matrix such that A squared is equal to 0. What is the largest possible rank of A?"},
+"24012":{"q":"How many positive numbers with each digit greater than 3 are divisible by 8?"},
 "24119":{"q":"In right triangle ABC with angle C equal to 90 degrees, 2 times the cosine of A is equal to 3 times the cosine of B. What is the cosine of A?"},
+"24143":{"q":"Which of the following relations between hyperbolic trig functions and regular trig functions is correct?"},
 "24144":{"q":"Evaluate the integral from 0 to infinity of e to the negative x minus e to the quantity negative 5 x, all over x, dx."},
 "24323":{"q":"What is the limit as x approaches infinity of the quantity (x^2 + 2x + 1)/(x^2 − 1)?"},
+"24417":{"q":"In thermonuclear weapons, the secondary fission core is usually composed of lithium deuteride because it can form tritium when bombarded with neutrons. The resulting tritium and deuterium can undergo fission reactions to create what nuclear isotope?"},
 "69738":{"q":"What is the 10th derivative of x times e^x at x = 0?"},
-"69742":{"q":"Iodobenzene is reacted with magnesium in dimethylformamide at negative 78 Celsius for some time. The reaction is then allowed to warm up to room temperature, and the product is isolated via an acidic workup. What is the preferred IUPAC name of the final major product?"}
+"69742":{"q":"Iodobenzene is reacted with magnesium in dimethylformamide at negative 78 Celsius for some time. The reaction is then allowed to warm up to room temperature, and the product is isolated via an acidic workup. What is the preferred IUPAC name of the final major product?"},
+"69782":{"q":"If f is an injective function, and g is a surjective function, then identify all of the following three properties that the composition g of f will necessarily possess: 1) Injectivity; 2) Surjectivity; 3) Bijectivity."}
 }

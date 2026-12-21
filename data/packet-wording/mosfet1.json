@@ -1,9 +1,12 @@
 {
 "33347":{"q":"In modulo 13, what is 5 times 6?"},
+"33370":{"q":"What is the limit as x approaches pi/4 of the fraction with numerator tan(x) – 1 and denominator x – pi/4?"},
 "33394":{"q":"Given that log base 10 of 2 equals 0.30 and the log base ten of 3 equals 0.48, find the value of log base 10 of 45 to the nearest hundredth."},
 "33472":{"c":{"W":"x^2 – 3","X":"cos(x)","Y":"–x^5","Z":"e to the power of x"}},
 "33564":{"q":"How many digits does 10 to the 2020th power have?"},
+"33689":{"q":"A 4th degree polynomial has integer coefficients, and two of its roots are 3 + sqrt(2) and 4 – sqrt(7). What is the sum of the roots of this polynomial?"},
 "33701":{"q":"What is the derivative of x^2 times the sine of x at x = π?"},
 "69855":{"c":{"W":"Kc times the quantity RT squared","X":"Kc","Y":"Kc divided by the quantity RT squared","Z":"Kc divided by the quantity RT cubed"},"t":"Kc divided by the quantity RT squared"},
-"69859":{"q":"How many digits are in the base-3 representation of 9 to the 10th power?"}
+"69859":{"q":"How many digits are in the base-3 representation of 9 to the 10th power?"},
+"73669":{"q":"What common disease that causes fevers is carried by plasmodium, a genus of algae transmitted by mosquitoes?"}
 }

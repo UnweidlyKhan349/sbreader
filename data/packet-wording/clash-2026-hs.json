@@ -1,9 +1,17 @@
 {
+"45776":{"q":"When a plant closes its stomata, the movement of which of the following ions is most directly responsible for the osmotic movement of water into the guard cells?"},
 "45803":{"q":"What is the maximum value of the derivative of the sine of x across all real values of x?"},
 "45826":{"q":"The integral of f of x on the interval from 2 to 4 is 8. If g(x) = f(2x), what is the integral from 1 to 2 of 2 + 3g(x) in respect to x?"},
 "45860":{"q":"What is the indefinite integral of the natural log of x in respect to x?"},
+"45899":{"q":"Unlike magnetite, hematite is antiferromagnetic. However, hematite is sometimes a magnetic moment due to spin structures in the material being tilted by a small angle about their axis rather than being exactly co-parallel. What is the name of this phenomenon?"},
+"45965":{"c":{"W":"n/ln(n), n^2/(2ln(n))","X":"n/ln(n), n^3/(ln(n^2))","Y":"ln(n)/sqrt(n), n^2/(2ln(n))","Z":"ln(n)/sqrt(n), n^3/(ln(n^2))"}},
 "45976":{"q":"What is the derivative of the hyperbolic cosine of x?","c":{"W":"Hyperbolic sine of x","X":"Negative hyperbolic sine of x","Y":"Hyperbolic cosecant of x","Z":"Negative hyperbolic cosecant of x"},"t":"Hyperbolic sine of x"},
+"45997":{"q":"A block is sitting on the top of a frictionless sphere that is upside down. As the block slides down the sphere, it reaches a point where it slides off and loses contact with the sphere. What is the value of the cosine of the angle with the horizontal at the point where the block loses contact with the sphere?"},
 "45998":{"q":"What is the derivative of f of x at x = π/2, if f of x equals the integral from 0 to t^2 of sin(√x) in respect to x?"},
+"46008":{"q":"Identify all of the following 3 expressions that must always be even for an integer n: 1) n*floor(sqrt(n)) 2) n^2*(3n^2 + 1)/2 3) n^3 + n"},
+"46035":{"c":{"W":"h-bar","X":"sqrt(2) h-bar","Y":"sqrt(6) h-bar","Z":"2sqrt(3) h-bar"}},
+"46047":{"c":{"W":"F","X":"sqrt(2)F","Y":"3F/2","Z":"2F"}},
 "46227":{"q":"If f(0) = 2 and f(4) = 4, on which of the following intervals is f of x guaranteed to be 3?"},
-"46246":{"q":"Evaluate the derivative of x times the cosine of x at x equals 0."}
+"46246":{"q":"Evaluate the derivative of x times the cosine of x at x equals 0."},
+"46322":{"q":"Which of the following properly describes the number 3 - sqrt(2)?"}
 }

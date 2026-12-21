@@ -1,6 +1,9 @@
 {
+"35":{"q":"If an object in front of a lens has an object distance of 12 cm and an image distance of 30 cm, what is the radius of curvature of the lens in centimeters, rounded to the nearest whole number?"},
 "61":{"q":"What is the argument, in radians, of the complex number 2 to the power of the quantity i times π?"},
+"71":{"q":"When the polar curve given by r = sqrt(1/cos(2theta)) is graphed, it resembles what conic?"},
 "85":{"q":"In a certain medium, light travels at a speed of 1.73 times 10^8 meters per second and in a second medium, light travels at a speed of 1 times 10^8 meters per second. At what angle in degrees, to the nearest integer, must light of a particular polarization be incident for it to be perfectly transmitted with no reflection to go from the first medium to the second medium?"},
+"96":{"q":"The Sloan Great Wall is the largest structure known in the universe. This structure is made up of voids and what long narrow structures constituted by superclusters?"},
 "145":{"q":"A charged conducting sphere is surrounded by a conducting shell with negligible thickness. The radius of the sphere is 1 meter, and the radius of the shell is 2 meters. The electric field strength at the point halfway between the outer surface of the sphere and the inner surface of the shell is measured to be 8 times 10^9 directed outwards in volts per meter. What is the charge on the inner surface of the shell?"},
 "150":{"q":"Consider the function f(x) which is equal to the sum from n = 1 to infinity of x to the power of n divided by n. Which of the following is the value of the derivative of f at x = 1/3?"},
 "180":{"q":"What is the name of the function, that when evaluated at k, is equal to the sum from n = 1 to infinity of 1 over n to the power of k?"},
@@ -11,6 +14,7 @@
 "224":{"q":"Rohan the fish uses his superfish abilities to look at a moving proton in the water he lives in as it passes by. He notices that the proton is giving off a blue glow. Assuming the speed of light is 3.0 times 10^8 meters per second, identify all of the following four speeds that the proton could be traveling at: 1) 2 times 10^8 meters per second; 2) 2.5 times 10^8 meters per second; 3) 2.9 times 10^8 meters per second; 4) 3.0 times 10^8 meters per second."},
 "254":{"t":"7 times 10^-10","ac":[]},
 "288":{"q":"The solutions to x to the power of 2024 equals 2 are plotted on the complex plane. What is the area of the circle that goes through all these solutions, to the nearest hundredth?"},
+"298":{"q":"Consider complex numbers a, b, and c such that a is equal to e^(i * pi), b is equal to e^(i * pi/2), and c is equal to e^(i * pi/4). Rohan plots a, b, and c on the complex plane and creates a triangle with the vertices being these points. What is the real part of the complex number that represents the orthocenter of the triangle?"},
 "443":{"q":"The K_sp of a compound with formula AB, where A and B are elements, is 9 times 10^-8. Which of the following is closest to the molar solubility of A?","c":{"W":"6 times 10^-8","X":"2 times 10^-6","Y":"3 times 10^-4","Z":"4 times 10^-2"},"t":"3 times 10^-4"},
 "496":{"q":"At what angle theta in the interval from 0 to pi is the function sin of theta times cosine of theta maximized?"},
 "70749":{"q":"Answer the following 2 questions about Galois conjugates. 1) How many Galois conjugates does the square root of 2 plus the square root of 3 have? 2) What adjective describes a number with a finite number of Galois conjugates?"}

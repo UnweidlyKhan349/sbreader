@@ -1,4 +1,7 @@
 {
 "68110":{"q":"If the log base 12 of 2 is 0.279, and the log base 12 of 5 is 0.648, to 3 decimal places, what is the log base 12 of 30?"},
-"68140":{"q":"The energy of a radio wave with frequency ten to the power of 6 Hertz is increased by a factor of one trillion. What type of electromagnetic wave is the new wave?"}
+"68140":{"q":"The energy of a radio wave with frequency ten to the power of 6 Hertz is increased by a factor of one trillion. What type of electromagnetic wave is the new wave?"},
+"68413":{"q":"Nathan prepares a cobalt hexacarbonyl complex that is determined to be a tripotassium salt. Which of these descriptors apply?"},
+"96444":{"q":"A 7-segment display is often used in digital clocks to display time. Assuming that a configuration refers to one of the 128 possible ways to light up the display, answer the following questions regarding this image. 1: What digit uses the most segments in this display? 2) How many configurations have a prime number of lit segments? 3) If neither reflections nor rotations are unique, how many distinct configurations exist on the display?"},
+"96460":{"q":"What is the largest integer k such that 7^k divides 2026 choose 67"}
 }

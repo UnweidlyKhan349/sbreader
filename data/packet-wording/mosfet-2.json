@@ -1,8 +1,10 @@
 {
 "18475":{"q":"What is the greatest integer that is less than or equal to the square root of 500?"},
+"18579":{"q":"Which of the following choices describes the domain of the function log(-sqrt(4 - x) + 3)?"},
 "18586":{"c":{"W":"O of n","X":"O of n squared","Y":"O of n log n","Z":"O of n factorial"},"t":"O of n log n"},
 "18630":{"q":"A photon is moving through a vacuum with a frequency of 1.5 times 10 to the 6 hertz. To one significant figure, what is the photon’s wavelength, in meters?"},
 "18656":{"q":"What is the units digit of 3 to the 10th power?"},
+"18714":{"c":{"W":"3 − 4i","X":"root 23 − 2i","Y":"root 5 + 2 root 5 i","Z":"−4 + 3i"}},
 "18733":{"t":"2 TIMES 10^5","ac":[]},
 "18760":{"q":"Given that the function f of x has a zero at x = 6, at what x-value must 2 + f of x have a zero?"},
 "18761":{"q":"Many of the largest known prime numbers may be expressed in the form 2 to the n minus 1, where n is some integer. What is the name for this type of prime number?"},

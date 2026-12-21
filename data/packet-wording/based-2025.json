@@ -1,4 +1,11 @@
 {
 "51666":{"q":"By name or number, select all of the three following sets of quantum numbers that would be allowed for an electron in an atom of cobalt. 1. n equals 4, l equals 2, m sub l equals 2, s equals 1/2. 2. n equals 3, l equals 3, m sub l equals 1, s equals -1/2. 3. n equals 3, l equals 1, m sub l equals -1, s equals 1."},
-"51817":{"q":"By name or number, list all of the following three series that converge: 1. The sum from n=1 to infinity of (1-n)/square root of n 2. The sum from n=1 to infinity of 1/n! 3. The sum from n=1 to infinity of log(n)/n"}
+"51676":{"q":"To overcome his fear of bees, Max decides to spend a day in a beehive. While in the hive, he notices a lack of worker bees. What phenomenon, which is currently threatening honeybee populations across the world, involves the sudden disappearance of male bees from a colony, while the queen, brood, and food stores are left behind?"},
+"51732":{"q":"What are the two distinct bond angles in a molecule of PF5?"},
+"51765":{"c":{"W":"π","X":"Natural log of 2","Y":"Square root of 2","Z":"e"}},
+"51817":{"q":"By name or number, list all of the following three series that converge: 1. The sum from n=1 to infinity of (1-n)/square root of n 2. The sum from n=1 to infinity of 1/n! 3. The sum from n=1 to infinity of log(n)/n"},
+"51831":{"c":{"W":"s(t) = -ln(t)","X":"s(t) = t^3 + t^2","Y":"s(t) = -2^(-t)","Z":"s(t) = sqrt(1-t)"}},
+"51942":{"c":{"W":"y = +/- sqrt(2x)","X":"y = 2ln(x)","Y":"y = +/- 2/sqrt(x)","Z":"y = +/- 2sqrt(ln|x|)"}},
+"52094":{"q":"A satellite orbits a certain planet at an altitude equal to the radius of the planet at a velocity v. If the planet's radius is doubled and so is the satellite's orbital altitude relative to the planet surface and planet's density remains the same, what is its new velocity, in terms of v?"},
+"52142":{"q":"Oh no! Arjun has broken into hives after eating a suspiciously nut-shaped nut- Which neurotransmitter is likely responsible for his allergic reaction?"}
 }

@@ -539,3 +539,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Set and packet pages show the questions in their packets' wording again, where math was written in notation on December 20 for Play, Multiplayer and the Database.
 - Math notation is read one character at a time (∫, 0, 2, √, (, 2, x, …), as it would be spoken, instead of as one short word; numbers, percents and decimals still read as one word.
 - Multiplayer: "N active players in M active rooms" counts private rooms and their players too (re-run `supabase/schema.sql` for this).
+- Set and packet pages show every question as its packet prints it (spelling typos and extraction damage aside), not only where math was written in notation; the packet errors this brings back are listed in `docs/audit/packet-text-2026-12-21.md`.

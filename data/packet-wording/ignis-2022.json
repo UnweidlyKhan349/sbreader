@@ -1,5 +1,9 @@
 {
 "10194":{"q":"A number n is chosen such that the square root of n cannot be simplified. Which of the following values could possibly be n?"},
+"10283":{"q":"What enzyme is responsible for cleaving pre-miRNA hairpins into mature pre-miRNAs?"},
 "10290":{"q":"Compute 11 times 12 plus 13 times 14 minus 11 times 14 minus 12 times 13."},
-"10662":{"q":"For a given function f(x), the quantity f(x) − f(x − 1) approaches infinity as x goes to infinity. Which of the following functions could be f(x)?"}
+"10662":{"q":"For a given function f(x), the quantity f(x) − f(x − 1) approaches infinity as x goes to infinity. Which of the following functions could be f(x)?"},
+"10730":{"q":"A light ray traveling from air to water is positioned at the critical angle. At this angle, instead of partially reflecting and refracting, what phenomenon occurs when the light ray hits the air-water boundary?"},
+"70659":{"c":{"W":"pi/3","X":"2π/3","Y":"pi","Z":"2π"}},
+"70666":{"q":"A basic buffer is prepared using 10^(−3) moles of an acid with a pKa of 3 and 10^(−3) moles of the acid’s conjugate acid. What is the pH of the buffer?"}
 }

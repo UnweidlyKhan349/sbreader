@@ -1,3 +1,9 @@
 {
-"22900":{"q":"Given that a microwave has a wavelength of 30 cm, and assuming the speed of light to be 3 times 10 to the 8th meters per second, in gigahertz, what is the frequency of the wave?"}
+"22796":{"q":"In kilograms per meter squared, what is the moment of inertia of a uniform solid sphere with mass 1 kg and radius 50 cm?"},
+"22821":{"q":"A spring is connected to a wall and experiences an 80 N force. It stretches 0.25 meters. Determine the spring constant in newton-meters"},
+"22900":{"q":"Given that a microwave has a wavelength of 30 cm, and assuming the speed of light to be 3 times 10 to the 8th meters per second, in gigahertz, what is the frequency of the wave?"},
+"22932":{"q":"What is an equation of the line tangent to the equation y= = (x^2 + 5x + 6)/(x − 3) at x = 1?"},
+"22951":{"q":"You are in a spaceship and you throw a tennis ball. It takes 2.4 seconds for the ball to hit a tennis racket from the instant you throw the ball and when it hits the tennis racket is 2.4 seconds. Another spaceship is traveling at a speed 4/5 of the speed of light from your frame of reference. from the frame of reference of the other ship, to the nearest tenth of a second, how long does it take for the ball to hit the racket?"},
+"22973":{"c":{"W":"Wearing earplugs so as to not hear your Science Bowl team’s criticisms","X":"Having to do push-ups when you get a toss-up wrong","Y":"Getting yelled at when you fail to attend Science Bowl practice","Z":"Getting your water privileges taken away when you can’t answer questions correctly"}},
+"23004":{"c":{"W":"[Co(CN)6]^(4-) (hexacyanocobaltate 2)","X":"[Co(H2O)6]^(2+) (hexaaquacobalt 2)","Y":"[Co(OH)6]^(3-) (hexahydroxycobalt 3)","Z":"[Fe(SCN)6]^(3-) (iron 3 hexathiocyanate)"}}
 }

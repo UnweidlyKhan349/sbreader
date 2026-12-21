@@ -1,8 +1,12 @@
 {
 "38805":{"c":{"W":"sine of x","X":"x squared","Y":"natural log of x","Z":"cotangent of x"},"t":"natural log of x"},
+"38812":{"q":"The half-life of the second-order reaction 2A goes to B is 0.02 seconds when the concentration of A is 1 mole per liter. What is the half-life of this reaction in seconds when the concentration of A is 0.4 moles per liter?"},
+"38825":{"q":"How many petals are in the graph of the polar rose with equation r = 4 times sine of the quantity 4 theta?"},
+"39016":{"q":"What theorem states that every self-intersecting curve in the two dimensional plane separates the plane into an interior and an exterior?"},
 "39026":{"q":"To three significant figures, what is the square root of 7?"},
 "39065":{"q":"With an exact value equal to the fifth root of 100, which constant is used to find the relationship between stellar magnitude and brightness?"},
 "39213":{"q":"Identify all of the following functions that are even: 1) cosine of x 2) cotangent of x 3) cosecant of x"},
+"39248":{"c":{"W":"the square root of 2","X":"the cube root of 3","Y":"the fourth root of 4","Z":"the fifth root of 5"}},
 "39304":{"q":"What is the coefficient of the x to the fourth term in the Taylor series expansion of tangent of x about x=0?"},
 "39323":{"c":{"W":"G is proportional to K","X":"G is proportional to 1 over K","Y":"G is proportional to the natural log of K","Z":"G is proportional to 1 over the natural log of K"},"t":"G is proportional to the natural log of K"},
 "39367":{"q":"What group consists of just one element A such that A times A equals A?"}

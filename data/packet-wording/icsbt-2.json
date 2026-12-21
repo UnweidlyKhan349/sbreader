@@ -3,6 +3,7 @@
 "40350":{"q":"What is the remainder when x squared plus 4 x plus 7 is divided by x minus 3?"},
 "40362":{"q":"Evaluate the integral of 3 x squared minus 2x from 1 to 3."},
 "40375":{"q":"What is the sum of the infinite series of terms starting from n equals 1 in the form n over 3 to the power of n?"},
+"40477":{"q":"Anurag the geologist studying is a sample of moon rock. He mistakenly identifies the rock as “anorthosite” since he thinks it is from the lunar highlands, before he is corrected by his friends, who say that the rock is from the lunar maria. Identify all of the following 3 minerals that would be present in higher concentrations in rock taken from the lunar maria compared to that of the lunar highlands: 1) Pyroxene; 2) Ilmenite; 3) Alkali feldspars"},
 "40497":{"q":"Let z be a complex number and f of z equals z squared plus c, where c is also a complex number. What is the maximum absolute value of c for which the sequence zero, f of zero, f of f of zero, et cetera, remains bounded?"},
 "40498":{"q":"Evaluate the definite integral, from x equals zero to x equals 1, of the function x squared, over the square root of the quantity 1 - x^2, dx."},
 "40509":{"q":"Let f of x be a cubic polynomial with positive integer roots. If f of x equals x cubed, minus 12 x squared, plus b times x, minus 30, which of the following is NOT a root of f?"},

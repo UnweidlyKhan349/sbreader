@@ -1,5 +1,14 @@
 {
 "88258":{"q":"What is the name for the measure of memory or storage capacity that is equal to 2 to the 40th power bytes or, in decimal, approximately a thousand gigabytes?"},
+"88506":{"q":"In the Bragg equation which is conventionally written as, nλ = 2d sin φ, which of the following is the correct description of the angle phi:"},
+"88551":{"q":"What is the name for the high-speed serial bus developed by Apple and Texas Instruments that allows for the connection of multiple devices, supports hot-swapping, and transfers data at rates of up to 400 million bytes per second:"},
+"88604":{"q":"Rutherford discovered that x-rays were produced by:"},
+"88620":{"q":"In 1885, Johann Balmer derived the formula for the 4 spectral lines of what element?"},
 "88658":{"q":"The sine of θ is positive if the angle terminates in what two Quadrants of the Cartesian coordinate system?"},
-"88882":{"c":{"W":"wavelength equals Planck’s constant over the quantity mass times velocity","X":"wavelength equals mass times velocity over Planck’s constant","Y":"energy equals Planck’s constant times frequency","Z":"Planck’s constant equals mass times the speed of light over the frequency"},"t":"wavelength equals Planck’s constant over the quantity mass times velocity"}
+"88868":{"q":"Which one of the following 5 intermediates of the citric acid cycle is considered a 6 carbon intermediate: citric acid, oxaloacetic acid, succinic acid, alpha ketoglutaric acid, fumaric acid"},
+"88882":{"c":{"W":"wavelength equals Planck’s constant over the quantity mass times velocity","X":"wavelength equals mass times velocity over Planck’s constant","Y":"energy equals Planck’s constant times frequency","Z":"Planck’s constant equals mass times the speed of light over the frequency"},"t":"wavelength equals Planck’s constant over the quantity mass times velocity"},
+"88914":{"q":"What term, coined by Mendel, delineates the variant form of a gene?"},
+"88948":{"q":"Which two elements did Chadwick primarily produce when he bombarded N-14 with alpha particles in the first artificial transmutation of atoms?"},
+"89021":{"q":"A monosaccharide unit containing a ketone functional group is to a ketose as a monosaccharide unit containing a glucose is to what?"},
+"125633":{"q":"Which of the following polymers is the first man-made polymer:"}
 }

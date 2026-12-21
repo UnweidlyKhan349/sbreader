@@ -1,5 +1,9 @@
 {
 "27919":{"q":"How many solutions exist from the range 0 to 2π for the equation. Sine of (x) squared is equal to cosine of (x) squared?"},
+"27921":{"q":"A sphere is placed at the end of a long ramp with an angle of 30 degrees. The sphere is launched at a velocity of 100 m/s at an angle of 60 degrees. Calculate the time between collisions with the sphere and the ramp. Use g=10 m/s2 and give your answer in terms of radicals."},
+"28017":{"q":"A mass m is moving to the right at velocity v. Another mass of 4m is moving to the left at velocity 2v. If the 2 masses collide, what will be the final speed and direction of the lighter mass?"},
 "28116":{"q":"Given that sine of alpha = 5/13 and sine of beta = 8/17 what is tangent of alpha plus beta."},
+"28274":{"q":"The PQ interval on an ECG is caused by a delay between the depolarization of the atria, and that of the ventricles. What structure within the intraventricular septum is responsible for this delay of about 0.1 seconds in humans?"},
+"28293":{"q":"A circular wire of radius 1 is placed in a magnetic field of 2 milliteslas. Over a period of 5 seconds, the magnetic field uniformly decreases to 0. If the wire has a resistance of 5 ohms, what is the current in the wire in terms of pi during this period?"},
 "28340":{"q":"If the log base 2 of x plus the log base 4 of x plus the log base 16 of x equals 14 then what is x?"}
 }

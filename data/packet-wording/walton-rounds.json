@@ -1,7 +1,15 @@
 {
-"31307":{"q":"What value of x yields the minimum possible value of the following expression |x - 1| + 2|x - 2| +…+ 19|x - 19| (the sum of all n times the absolute value of quantity x minus n for n equals 1 to 19)"},
+"31307":{"q":"What value of x yields the maximum possible value of the following expression |x - 1| + 2|x - 2| +…+ 19|x - 19| (the sum of all n times the absolute value of quantity x minus n for n equals 1 to 19)"},
+"31426":{"q":"Given that GPP is 2 kilojoules and the energy available at the secondary consumer level is 15 joules, what is the amount consumed by the producers for cellular respiration? Express your answer in Joules"},
+"31481":{"q":"Assuming that the integral containing all the variables and excluding all the constants in the Biot-Savart law evaluates to 1, what is the value of the magnetic field in Teslas? Express your answer in terms of the constants in the equation."},
+"31507":{"q":"What is the area of a triangle with side lengths 15,16, and 17? Express your answer in simplest radical form."},
 "31521":{"q":"To the nearest whole and in seconds, what is the half life at 5 seconds of a first-order reaction with rate constant equal to 6.9 times 10 to the negative third power inverse seconds and initial concentration of the rate determining reactant .4 molar?"},
+"31556":{"q":"In the infinite square well model, what is the zero-point energy of a particle in a one-dimensional box? Give your answer in terms of planck's constant, the mass of the particle, and the width of the well."},
+"31592":{"c":{"W":"The limit as n approaches infinity of quantity 1 plus 1/n raised to the n-th power.","X":"The limit as n approaches infinity of the difference between the n-th harmonic number and the natural log of n","Y":"the sum from n is equal to zero to infinity of 1 over n factorial","Z":"The limit as n approaches infinity of the fraction with numerator n and denominator the n-th root of quantity n factorial"}},
+"31617":{"q":"Find the value of the local minima of the function 18tan^(2)(θ) + 2tan^(2)(pi/2 - θ)"},
 "31678":{"q":"What is value of the fraction with numerator 1 - cos^(2)x and denominator cos^(2)x, when x equals 45 degrees?"},
 "31871":{"q":"What is 999 times 1001?"},
+"31946":{"q":"A photon has a frequency of 1.00 × 10^14 Hz. To the nearest hundredth decimal place, how many joules of energy does the photon have? Give your answer in scientific notation."},
+"85911":{"q":"What is the area of an equilateral hexagon with side length 4?"},
 "85913":{"q":"Giving your answer in scientific notation to one place after the decimal, find the entropy of a system, in joule/kelvin if Boltzmann’s constant is given as 1.4 times 10 to the negative 23rd joule/kelvin and if there are 20 microstates."}
 }

@@ -1,4 +1,11 @@
 {
+"43555":{"q":"Out of the following three options, name all the solution(s) that satisfy cos(2x) + sin(x) = 0 I. pi/2 II. 4π/3 III. 11π/6"},
 "43573":{"q":"The square root of 154 lies between the consecutive integers A and B. What is the sum of A and B?"},
-"43604":{"q":"If a + b equals 14 and the sum of the reciprocals of a and b is 4, what is the value of a squared plus b squared?"}
+"43604":{"q":"If a + b equals 14 and the sum of the reciprocals of a and b is 4, what is the value of a squared plus b squared?"},
+"43651":{"q":"Cholecystokinin, or CCK, is an enzyme that aids in the digestion of fats and proteins by stimulating the pancreas and gallbladder. Which part of the digestive system secretes CCK?"},
+"43708":{"q":"Given that the golden ratio equals (1+sqrt(5))/2, compute the golden ratio raised to the 6th power."},
+"43725":{"c":{"W":"x^3","X":"sqrt(3-x^2)","Y":"3^x","Z":"log_3(x)"}},
+"43726":{"c":{"W":"3sqrt3","X":"6","Y":"3sqrt5","Z":"3sqrt6"}},
+"43763":{"c":{"W":"7/(3π)","X":"13/(5π)","Y":"21/(4π)","Z":"7/(pi)"}},
+"85339":{"c":{"W":"Gluon, spiral line","X":"W plus boson, wavy line","Y":"W minus boson, spiral line","Z":"Z boson, wavy line"}}
 }

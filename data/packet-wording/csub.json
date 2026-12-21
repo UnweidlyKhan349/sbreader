@@ -1,10 +1,18 @@
 {
 "49055":{"q":"What is a measure of memory or storage capacity that is 2 to the 50th power bytes or, in decimal, approximately a thousand terabytes?"},
+"49256":{"c":{"W":"yaw","X":"stall","Y":"roll","Z":"stall"}},
 "49281":{"q":"The sine of theta is negative if the angle terminates in what two Quadrants of the Cartesian coordinate system?"},
+"49282":{"q":"To the nearest whole number, calculate the maximum height that could be attained for the following equation, where height at time t is given by the equation: Y = 3t^2 – 3t + 15"},
+"49351":{"c":{"W":"xy^2 = a(a − x)","X":"x^2y^2 = a(a − x)","Y":"xy^2 = a^2(a − x)","Z":"xy = a^2(a − x)^2"}},
+"49404":{"q":"C2H4Br2 is the only product of a reaction between ethane and bromine. The reaction is:"},
 "49583":{"q":"Find the inverse function for f of x = 2x + 5."},
+"49593":{"q":"Of the nine known planets in our solar system, the innermost is Mercury. When compared to the other planets in the system, Mercury has the:"},
 "49622":{"q":"Using radian measure, the cosine of π is"},
+"49635":{"q":"The elements Flourine, Chlorine, Bromine, Iodine, and Antimony are called"},
+"49740":{"q":"In the sixteenth century, Pope Gregory VIII ordered calendar reform to more precisely measure the leap year cycle. Therefore, the year 3000"},
 "49838":{"q":"All numbers of the form a + ib, where a and b are real numbers and i is the square root of -1 are called"},
+"50185":{"q":"What was the name of the electronic computing machine designed by Alan Turing for use in breaking complex coding schemes employed by the Germans during World War II?"},
 "50193":{"q":"Find the smallest value in the domain of the function f(x) = square root of the quantity 2x - 5"},
-"50310":{"c":{"W":"natural log of (x + y)","X":"natural log of (xy)","Y":"natural log of (x - y)","Z":"none of the above"},"t":"natural log of (xy)"},
+"50310":{"c":{"W":"natural log of (x + y)","X":"natural log of (xy)","Y":"natural log of (x - y)","Z":"none of the above"},"t":"natural log of (xy)","q":"Using natural logarithms, the combination natural log of x plus the natural log of y equals"},
 "50343":{"q":"Find the value of log base 2 of 1."}
 }

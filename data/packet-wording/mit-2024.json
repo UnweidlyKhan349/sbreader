@@ -1,5 +1,9 @@
 {
+"16252":{"q":"What amino acid, a metabolic product of cysteine, is encoded by the RNA triplet AUG?"},
+"16384":{"q":"Aryan is studying protists and he finds hydrogenosomes, which are reduced mitochondria that generate energy anaerobically. Which of the following protists could he be studying?"},
 "16400":{"q":"Researchers at MIT are studying cataclysmic variables, which are binaries that orbit each other in under an hour. The rate of the decay of the radius of a binary system depends solely on the cataclysmic variables’ respective masses, the radius of the system, the speed of light in a vacuum c, the universal gravitational constant G, and a unitless constant. If the rate of decay of the binary system’s radius is proportional to G cubed, what power of the speed of light in a vacuum is the rate of radial decay proportional to?"},
+"16401":{"q":"Consider an ecosystem with rabbit and fox populations that follow Lotka-Volterra predator-prey dynamics. Identify all of the following three changes to the ecosystem that will NOT affect the long term equilibrium population of foxes, assuming no other changes to population sizes or growth parameters: 1) Removing half the rabbits and half the wolves from an ecosystem 2) Increasing the reproduction rate of the rabbits 3) Decreasing the life expectancy of the foxes"},
 "16551":{"q":"Find the limit as x approaches zero of the quantity sin(7 x) / sin(4 x)."},
-"16877":{"q":"Vigyan writes the sequence 1, 2, 2, 3, 3, 3, and so on, in which every positive integer k appears k times. Find the limit as n approaches infinity of the nth term of this sequence divided by the square root of n."}
+"16877":{"q":"Vigyan writes the sequence 1, 2, 2, 3, 3, 3, and so on, in which every positive integer k appears k times. Find the limit as n approaches infinity of the nth term of this sequence divided by the square root of n."},
+"70572":{"q":"Floral genes AGAMOUS and DEFICIENS which have homeotic functions comparable to animal HOX (hawks) genes, are part of which gene family, named for a characteristic highly conserved sequence motif both genes contain?"}
 }

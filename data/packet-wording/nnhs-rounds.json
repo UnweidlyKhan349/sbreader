@@ -1,9 +1,16 @@
 {
 "20415":{"q":"What is the equation of the horizontal asymptote of the function f of x equals the fraction with numerator 4 x cubed plus 6 x squared minus 9 and denominator x cubed plus 10 x squared minus 5?"},
+"20575":{"c":{"W":"Normal","X":"Transverse","Y":"Reverse","Z":"Convergent"}},
 "20611":{"q":"Which of the following is equal to the partial derivative with respect to x of the function f of x comma y equals sine of the quantity xy plus cosine of the quantity xy at the point (1, 2)?"},
 "20646":{"q":"If r and s are the distinct roots of the polynomial x^2 – 42 x + 217, then what value of x satisfies the equation 1 divided by the quantity x – r plus 1 divided by the quantity x – s equals 0?"},
+"20674":{"q":"A 2-kilogram particle travels at 0.6 times the speed of light and experiences a 25-newton force. To two significant figures, what is the acceleration of the particle?"},
+"20682":{"q":"Identify all of the following three statements that are true about the Haber-Bosch process: 1) It is the principle method of generating nitric acid; 2) At high temperatures, the reaction equilibrium is shifted towards the products; 3) The catalyst typically requires an sulfur-based promotor."},
 "20701":{"c":{"W":"n","X":"n over the natural log of n","Y":"n over the natural log of the natural log of n","Z":"the natural log of n over n"},"t":"n over the natural log of n"},
+"20721":{"q":"Which of the following terms describes an indehiscent fruit that is formed from two fused carpels and splits on both sides at maturity?"},
 "20729":{"q":"In megaelectronvolts, what is the kinetic energy of an electron with mass 0.5 megaelectronvolts per c squared moving at 0.6 times the speed of light?"},
+"20768":{"q":"A spiral galaxy is classified as E4. Which of the following is closest to its eccentricity?"},
 "20826":{"q":"Evaluate the indefinite integral of 2 times the square root of the quantity 1 – x^2 d x."},
-"20895":{"q":"Consider the following statement: if n is an integer, then the square root of n is also an integer. Which of the following values of n would disprove this statement?"}
+"20895":{"q":"Consider the following statement: if n is an integer, then the square root of n is also an integer. Which of the following values of n would disprove this statement?"},
+"21008":{"q":"Only two planets in the solar system experience retrograde motion, Venus and Uranus. Both planets likely experienced what event, resulting in this kind of motion?"},
+"21083":{"q":"Scientists at Brookhaven National Lab are studying the use of electron shuttle proteins in the construction of plant cell walls. They found that the shuttle proteins delivered electrons to help synthesize the H, G, and S subtypes of what rigid protein?"}
 }

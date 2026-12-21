@@ -1,9 +1,17 @@
 {
-"19442":{"q":"If the log base x of 81 equals 6, then x is equal to"},
+"19442":{"q":"If the log base x of 81 equals 6, then x is equal to","c":{"W":"3","X":"9","Y":"1/3","Z":"the cube root of 9."}},
+"19544":{"c":{"W":"square root of 2","X":"square root of 3","Y":"1","Z":"2"}},
 "19561":{"q":"What is the value of the sine of 60 degrees divided by one half of the cosine of 30 degrees?"},
 "19586":{"q":"What is the square root of 12 1/4?"},
 "19606":{"q":"The position of a particle with respect to time is given by the equation: x equals t cubed plus 2, where x is in feet and t is in seconds. What is the acceleration, in feet per second squared, of the particle at a time of 2 seconds?"},
 "19645":{"c":{"W":"zero.","X":"uniform inside the sphere and equal to the electric potential on the surface of the sphere.","Y":"smaller than the electric potential outside the sphere.","Z":"varying as one over r squared."}},
 "19673":{"c":{"W":"A divided by d squared","X":"A times d","Y":"A divided by d","Z":"d divided by A"},"t":"A divided by d"},
-"85965":{"q":"In the conic section A squared plus B squared − 4A + 2B = 0, which line is an axis of symmetry?"}
+"19884":{"q":"What is the next term in the following geometric progression 0, 2, 6, 12, 20?"},
+"19902":{"q":"Name the satellite that was launched 40 years ago, in March 1958 and is still orbiting the Earth."},
+"20000":{"c":{"W":"photovoltaics.","X":"relativity.","Y":"time and matter.","Z":"high energy physics."}},
+"20190":{"q":"What is the name of the island in the Caribbean that was recently devastated by the Soufriere Hills volcano?"},
+"20285":{"q":"What are large mineral grades in a porphyritic igneous rock called?"},
+"20312":{"c":{"W":"mutualism.","X":"parasitism.","Y":"commensalism.","Z":"parasitism."}},
+"85965":{"q":"In the conic section A squared plus B squared − 4A + 2B = 0, which line is an axis of symmetry?"},
+"96433":{"q":"In the sixteenth century, Pope Gregory VIII ordered calendar reform to more precisely measure the leap year cycle. Therefore, the year 2000"}
 }

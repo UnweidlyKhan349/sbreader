@@ -1,8 +1,10 @@
 {
 "21924":{"q":"Given that 101 to the 2023rd power has 4055 digits, then to the nearest 5 digits, how many digits does 1001 to the 2023rd power have?"},
+"22011":{"q":"The fluorite crystal structure has a unit cell with 4 cations occupying the normal positions in a body centered cubic structure, and 8 anions occupying holes in the structure. What percent of the occupied holes are octahedral?"},
 "22052":{"q":"Let N equal 30 to the power of 2023. What is the ratio of N to the Euler totient function of N?"},
 "22064":{"q":"Let f of x be a continuous and differentiable function such that f of 0 equals 0, f of 1 equals 6, f prime of 0 equals 2, and f prime of 1 equals 10. What is the integral from 0 to 1 of f of x times f prime of x dx?"},
 "22089":{"q":"What is the tens digit of 11 to the 42nd power?"},
 "22114":{"q":"A car initially at x = 0 starts driving in the positive x direction at t = 0 with a speed equal to the natural log of quantity 1 plus t. How long does it take for the car to reach x = 1?"},
-"22125":{"q":"If x + 1/x equals 10, what is x^2 + 1/x^2?"}
+"22125":{"q":"If x + 1/x equals 10, what is x^2 + 1/x^2?"},
+"70988":{"q":"Hey do you guys remember gradient descent from the last round? Okay we’re making it a computational bonus. Let f(x,y) equal x^2 + y^2. Starting from the point (6, 8) and moving in the opposite direction of the gradient, what are the coordinates of the point obtained after moving a distance of 1 in the xy-plane?"}
 }

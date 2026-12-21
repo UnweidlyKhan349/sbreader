@@ -1,0 +1,7 @@
+{
+"30894":{"q":"Researchers observe that the semimajor axes of small asteroids are affected when radiated by the Sun, as the object re-radiates thermal protons, generating thrust. What is the name of this effect?"},
+"31069":{"q":"Euler is making macaroni in a macaroni competition. After t seconds have elapsed, Euler will have created ∫_1^t 1/x dx pounds of macaroni. Furthermore, after t seconds have elapsed, Euler’s opponent will have made ∑_(x=1)^t 1/x pounds of macaroni. To the nearest tenth, how much more macaroni will Euler have made than his opponent as t approaches infinity?"},
+"31148":{"q":"Evaluate the following expression: lim_(x→∞) ∑_(n=x)^(2x) 1/n"},
+"31198":{"c":{"W":"Chlorine and tert butyl are equatorial","X":"Chlorine is equatorial and tert butyl is axial","Y":"Chlorine is axial and tert butyl is equatorial","Z":"Chlorine and tert butyl are equatorial"}},
+"69697":{"q":"Let f(x) be equal to x−⌊ − ⌊x⌋, i.e. the fractional part of x. For example, f(5.2) = 0.2. If y = 1 + √2, determine the value of y · f(y)."}
+}

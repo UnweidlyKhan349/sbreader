@@ -1,5 +1,6 @@
 {
 "41810":{"q":"What is the integral from 1 to infinity of the quantity x * e^(−x^2) dx?"},
 "41935":{"q":"Adrian is observing the radioactive decay of Uranium-238. If he starts with 100 grams and ends with 12.5 grams in 9 seconds and given that the natural log of 2 is 0.693, what is the rate constant of this reaction to three significant figures?"},
-"41994":{"q":"If f is a continuous function such that the definite integral from 4 to 12 of f of x dx equals 16, what is the average value of f on the closed interval from 4 to 12?"}
+"41994":{"q":"If f is a continuous function such that the definite integral from 4 to 12 of f of x dx equals 16, what is the average value of f on the closed interval from 4 to 12?"},
+"42122":{"q":"Adrian is trying to react nitrous oxide with oxygen gas to produce nitrogen dioxide. He knows beforehand that the standard enthalpy of formation of nitrous oxide is 90 kJ/mol. Given that the standard enthalpy of the reaction is -114 kJ/mol, what is the standard enthalpy of formation of nitrogen dioxide, in kilojoules/mole?"}
 }

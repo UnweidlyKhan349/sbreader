@@ -1,13 +1,23 @@
 {
 "38344":{"q":"Let f be a function defined by f of x = -1 + the absolute value of x. How many distinct real roots does the function f of f of f of x have, where f is applied 3 times?"},
+"38359":{"c":{"W":"log n","X":"n/log n over log n","Y":"Cube root n","Z":"Square root n"}},
 "38363":{"q":"The rate constant k for the reaction between iodine monochloride and hydrogen gas is 1.63 times 10^(-6) inverse molar inverse seconds. What is the overall order of the reaction?"},
+"38400":{"c":{"W":"1 normal mode, sqrt(15) radians/sec","X":"2 normal modes, sqrt(15) radians/sec and sqrt(30) radians/sec","Y":"3 normal modes, sqrt(15) radians/sec, sqrt(30) radians/sec, and sqrt(45) radians/sec","Z":"2 normal modes, sqrt(15) radians/sec and sqrt(45) radians/sec"}},
+"38413":{"q":"Evaluate the integral from 0 to pi/2 of sine squared x * cosine x dx."},
 "38425":{"q":"What is the maximum integer n such that 11 to the power of n divides 3 to the power of 55 minus 1?"},
+"38447":{"q":"Determine the limit as x approaches 0 of the fraction with numerator natural log of left parenthesis x+1 right parenthesis and denominator 2 times sine x."},
 "38448":{"q":"Using the MacLaurin series for sine of x to obtain an approximation for the sine of 1 radian, determine the sine of 1 radian to 3 significant figures."},
 "38458":{"q":"A standing wave on a string is formed by the superposition of two traveling waves moving in opposite directions: “y one of x and t equals three sine of k x minus omega t” and “y two of x and t equals cosine of k x plus omega t.” What is the amplitude of the resulting wave?"},
 "38459":{"q":"A positive integer n has the property that n squared divides n factorial. Which of the following could be the value of n?"},
+"38492":{"q":"Two loops of wire, each carrying current I, separated by a distance d much smaller than their radius feel a force F between them. If the loops are moved to a distance 2d, what is the new force between them?"},
+"38493":{"c":{"W":"4","X":"2*sqrt(5)","Y":"5","Z":"sqrt(30)"}},
+"38539":{"q":"For some positive integer n, Andrew conjectures the following identity: x + y + z) to the power of n is equivalent to x to the power of n plus y to the power of n plus z to the power of n, mod n. If this is true for all integers x, y, and z, which of the following is a possible value of n?"},
 "38540":{"q":"Fernandez finds a polynomial function f of x with real coefficients. After trying to factor this function for a few moments, he finds that it is irreducible over the real numbers. Which of the following could be the degree of f? 1) 1; 2) 2; 3) 3; 4) 4."},
+"38584":{"q":"A rod is sliding down a wall so that the top of the rod never loses contact with the wall and the bottom never loses contact with the floor. At an instant in time, the rod makes a thirty degree angle with the ground. If the top of the rod is moving down with a speed v, at what speed is the bottom of the rod moving in terms of v?","c":{"W":"v","X":"v * sqrt(2)","Y":"v / sqrt(2)","Z":"v * sqrt(3)"}},
 "38597":{"q":"What is 73 times 83?"},
+"38643":{"q":"What is the phase shift of the function four cosine (pi over six x plus four pi) minus three?"},
 "38644":{"q":"What value of x satisfies the equation 27 to the power of quantity six minus x equals nine to the power of quantity x minus one?"},
 "38678":{"q":"What is the remainder when 2 to the power of 104 is divided by 37?"},
-"38710":{"q":"The potential energy of a charged spherical conductor of radius R carrying total charge Q can be expressed as Q squared divided by (A times epsilon naught R), where A is a constant. What is A?"}
+"38710":{"q":"The potential energy of a charged spherical conductor of radius R carrying total charge Q can be expressed as Q squared divided by (A times epsilon naught R), where A is a constant. What is A?"},
+"38721":{"c":{"W":"v/2","X":"v","Y":"2v","Z":"v/sqrt(2)"}}
 }

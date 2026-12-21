@@ -1,8 +1,17 @@
 {
+"34122":{"q":"Find the slope of the line tangent to the graph with equation x^2 y + 6y^2 = 21 at the point (1,3)."},
+"34237":{"q":"Daniel has eight letter tiles which spell the word KOREABOO. If he randomly arranges the eight tiles in a random order, what is the probability that the arrangement spells KOREABOO correctly? Express your answer as a common fraction."},
+"34273":{"q":"The scolex is the posterior tip of the animals classified in the subphylum Cestoda. Which phylum does this fall under?"},
+"34357":{"c":{"W":"Tryptophan high lactose low","X":"Tryptophan low lactose low","Y":"Tryptophan high lactose high","Z":"Tryptophan high lactose low"}},
+"34359":{"q":"For how many integer values of a does x^2 - ax + 9 have two distinct real roots?"},
 "34436":{"q":"Find the derivative of x to the x power with respect to x when x = e."},
 "34463":{"q":"What is the unit digit of 4 to the 358th power?"},
 "34469":{"q":"If sine theta equals the square root of 2 over 2 and cotangent theta equals the negative square root of 3, then in what quadrant does theta lie?"},
 "34494":{"q":"In integers mod 6, what is 11 times 3?"},
+"34523":{"q":"The altitude of a right triangle splits the hypotenuse into two segments of lengths 1 and 3. In degrees, what is the smallest angle of the triangle?"},
 "34553":{"q":"The infinite series defined as the sum from n equals 1 to infinity of one over the quantity n times cosine n is which of the following?"},
-"34554":{"q":"Identify all of the following three logarithms that are NOT defined for real numbers: 1) Log base –2 of –8; 2) Log base 10 of 0; 3) Natural log of 1."}
+"34554":{"q":"Identify all of the following three logarithms that are NOT defined for real numbers: 1) Log base –2 of –8; 2) Log base 10 of 0; 3) Natural log of 1."},
+"34555":{"q":"When soap is used to clean grease, the hydrophobic tails of soap molecules enter blobs of grease while their hydrophobic tails remain facing outward. What is the name for the structure formed by this process?"},
+"34595":{"q":"A 5 kg solid uniform disk is released from rest at the top of a 6 m long ramp with a 30° incline. In joules, what is the rotational kinetic energy of the hoop at the bottom of the ramp?"},
+"34755":{"q":"What hemorrhagic fever named after a river in the Republic of the Congo, is known for its high mortality rate and widespread symptoms?"}
 }
