@@ -12,7 +12,7 @@
 {"i":34121,"m":10},
 {"i":34122,"m":11,"set":{"q":"Find the slope of the line tangent to the graph with equation x^2 y + 6y^2 = 57 at the point (1,3).","a.t":"-6/37"}},
 {"i":34123,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":34124,"m":13,"set":{"a.t":"N-formylmethionine, peptidoglycan, lipopolysaccharide, uncapped RNA, no poly-A tail","a.ac":["peptidoglycan, lipopolysaccharide, N-formylmethionine"]}},
+{"i":34124,"m":13,"set":{"a.t":"N-formylmethionine, peptidoglycan, lipopolysaccharide, uncapped RNA, no poly-A tail","a.ac":["peptidoglycan, lipopolysaccharide, N-formylmethionine"],"a.ax":["ANY 3 OF: N-FORMYLMETHIONINE, PEPTIDOGLYCAN, LIPOPOLYSACCHARIDE (LPS), UNCAPPED RNA, NO POLY-A TAIL, FLAGELLIN, CPG DNA (UNMETHYLATED CPG DNA)"]}},
 {"i":34125,"m":14,"set":{"a.t":"Mozambique","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":34126,"m":15},
 {"i":34127,"m":16,"set":{"a.t":"Nichrome","a.ax":["Nickel-chrome","nickel chromium","nickel-chromium"]}},

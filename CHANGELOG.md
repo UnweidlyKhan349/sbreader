@@ -533,3 +533,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Menus in Night (the theme menu, your name's menu, a player's Votekick menu) have the faint grey edge the Database menu has, and the Votekick menu no longer has extra space above its first item.
 - Multiplayer: a player's popover no longer slides up under the navbar as you scroll the list toward the top; it moves below the player's row first.
 - Math read out in words in about 1,150 questions and answer choices is now written in notation ("the integral from 0 to 2 of the square root of …" reads ∫_0^2 √(…) dx).
+- Six "name any four"-style questions that print the whole list now take any four (or two, three, five) of the listed items, instead of wanting all of them.

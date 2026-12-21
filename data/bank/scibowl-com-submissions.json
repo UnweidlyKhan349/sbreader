@@ -3535,7 +3535,7 @@
 {"i":121879,"s":"ess","f":"MC","qt":"tossup","n":47,"q":"When wave-cut benches become uplifted, they create: ?","c":{"W":"Marine terraces","X":"Coves","Y":"Emerging beaches","Z":"Ancient beaches"},"a":{"t":"Marine terraces","l":"W"}},
 {"i":121880,"s":"ess","f":"SA","qt":"bonus","n":48,"q":"What is created when the tops of sea arches crumble?","a":{"t":"Sea stacks"}},
 {"i":121882,"s":"ess","f":"SA","qt":"tossup","n":49,"q":"What is the name given to a hydrothermal vent that exceeds 350°C and emit black water?","a":{"t":"Black smokers"}},
-{"i":121883,"s":"ess","f":"SA","qt":"bonus","n":50,"q":"Black smokers release metal sulfides. Give three possible metals that are emitted?","a":{"t":"Lead, iron, nickel, copper, zinc","ax":["iron, copper, zinc","lead, zinc, copper"]}},
+{"i":121883,"s":"ess","f":"SA","qt":"bonus","n":50,"q":"Black smokers release metal sulfides. Give three possible metals that are emitted?","a":{"t":"Lead, iron, nickel, copper, zinc","ax":["iron, copper, zinc","lead, zinc, copper","ANY 3 OF: LEAD, IRON, NICKEL, COPPER, ZINC"]}},
 {"i":121884,"s":"ess","f":"MC","qt":"tossup","n":51,"q":"The Pacific Ocean makes up what percent of all of Earth’s oceans?","c":{"W":"28%","X":"35%","Y":"43%","Z":"50%"},"a":{"t":"50%","l":"Z"}},
 {"i":121885,"s":"energy","f":"SA","qt":"bonus","n":52,"q":"About how many kilometers is the deepest trench of the sea and how many kilometers is the tallest mountain of the land?","a":{"t":"11, 9","ax":["11 km and 9 km"]}},
 {"i":121886,"s":"ess","f":"MC","qt":"tossup","n":53,"q":"Over time, trenches: ?","c":{"W":"Are stationary","X":"Move seaward","Y":"Move landward","Z":"Will either move landward or seaward depending on depending on the features of continent"},"a":{"t":"Move seaward","l":"X"}},

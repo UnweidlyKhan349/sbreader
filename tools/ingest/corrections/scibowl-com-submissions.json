@@ -3535,7 +3535,7 @@
 {"i":121879,"m":5298,"set":{"s":"ess","n":47,"q":"When wave-cut benches become uplifted, they create: ?"}},
 {"i":121880,"m":5299,"set":{"s":"ess","n":48}},
 {"i":121882,"m":5318,"set":{"s":"ess","n":49}},
-{"i":121883,"m":5319,"set":{"s":"ess","n":50,"a.t":"Lead, iron, nickel, copper, zinc","a.ax":["iron, copper, zinc","lead, zinc, copper"]}},
+{"i":121883,"m":5319,"set":{"s":"ess","n":50,"a.t":"Lead, iron, nickel, copper, zinc","a.ax":["iron, copper, zinc","lead, zinc, copper","ANY 3 OF: LEAD, IRON, NICKEL, COPPER, ZINC"]}},
 {"i":121884,"m":5328,"set":{"s":"ess","n":51,"q":"The Pacific Ocean makes up what percent of all of Earth’s oceans?"}},
 {"i":121885,"m":5329,"set":{"n":52,"a.ax":["11 km and 9 km"]}},
 {"i":121886,"m":5330,"set":{"s":"ess","n":53,"q":"Over time, trenches: ?"}},
