@@ -454,7 +454,7 @@
 {"i":90270,"s":"bio","f":"MC","qt":"tossup","n":173,"q":"Of the following, which is a basic need of all living things?","c":{"W":"oxygen gas","X":"light","Y":"hydrogen gas","Z":"water"},"a":{"t":"water","l":"Z"},"pg":35},
 {"i":90271,"s":"bio","f":"MC","qt":"tossup","n":174,"q":"A botanist is most likely to study:","c":{"W":"Monerans","X":"Protistans","Y":"Fungi","Z":"Virions"},"a":{"t":"Fungi","l":"Y"},"pg":35},
 {"i":90272,"s":"bio","f":"MC","qt":"tossup","n":175,"q":"A virus must do what to reproduce?","c":{"W":"form a latent virus","X":"undergo transformation","Y":"infect a cell","Z":"conjugate"},"a":{"t":"infect a cell","l":"Y"},"pg":35},
-{"i":90273,"s":"bio","f":"MC","qt":"tossup","n":176,"q":"The chromosomes of a eukaryotic cell are located i the:","c":{"W":"mitochondria","X":"nucleus","Y":"ribosome","Z":"endoplasma"},"a":{"t":"nucleus","l":"X"},"pg":36},
+{"i":90273,"s":"bio","f":"MC","qt":"tossup","n":176,"q":"The chromosomes of a eukaryotic cell are located in the:","c":{"W":"mitochondria","X":"nucleus","Y":"ribosome","Z":"endoplasma"},"a":{"t":"nucleus","l":"X"},"pg":36},
 {"i":90274,"s":"bio","f":"MC","qt":"tossup","n":177,"q":"Which of the following is an example of symbiosis?","c":{"W":"lichen","X":"slime mold","Y":"amoeba","Z":"moss"},"a":{"t":"lichen","l":"W"},"pg":36},
 {"i":90275,"s":"bio","f":"MC","qt":"tossup","n":178,"q":"Oxygen enters the body of a grasshopper through:","c":{"W":"gills","X":"spinnerets","Y":"spiracles","Z":"book lungs"},"a":{"t":"spiracles","l":"Y"},"pg":36},
 {"i":90276,"s":"bio","f":"MC","qt":"tossup","n":179,"q":"A heart with a single atrium and single ventricle is a characteristic of adult:","c":{"W":"amphibians","X":"arthropods","Y":"birds","Z":"fish"},"a":{"t":"fish","l":"Z"},"pg":36},

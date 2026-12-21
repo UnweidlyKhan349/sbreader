@@ -354,7 +354,7 @@
 {"i":45161,"m":11,"set":{"q":"The Dulong-Petit law states that molar heat capacities are constant and equal for all solid elements. This model strongly deviates from reality at low temperatures due to which of the following reasons?","a.t":"Maxwell-Boltzmann statistics does not consider energy quantization"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45162,"m":12,"set":{"c.W":"Gradual cooling of a magma chamber with oscilating change in melt temperature","a.t":"Injection of a more calcium-rich magma into the chamber during crystal growth"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68868,"m":13,"set":{"q":"If Earth’s outer core were partially solidified such that P-wave speeds within it increased significantly, how would the angular width of the P-wave shadow zone change?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68869,"m":14,"set":{"s":"phys","q":"Astronomers at UCLA recently conducted an experiment searching for a hypothetical fifth fundamental force. A potential fifth force is often expressed as a modification to the gravitational force that takes what form, −αr expressed as a potential proportional to e r?"}},
+{"i":68869,"m":14,"set":{"s":"phys","q":"Astronomers at UCLA recently conducted an experiment searching for a hypothetical fifth fundamental force. A potential fifth force is often expressed as a modification to the gravitational force that takes what form, expressed as a potential proportional to e^(−αr)/r?"}},
 {"i":42745,"m":15,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42746,"m":16},
 {"i":42747,"m":17,"set":{"a.t":"2√13"}},
