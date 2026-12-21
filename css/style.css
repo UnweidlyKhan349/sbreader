@@ -128,7 +128,11 @@ sup { top: -0.5em; }
 sub { top: 0.25em; }
 
 /* ---------------- Navbar (qbreader look) ---------------- */
-#navbar { background-color: var(--navbar-bg); position: sticky; top: 0; z-index: 1030; }
+/* The navbar scrolls away with the page, as QB Reader's does (since
+   December 21, 2026; from November 4 it stayed at the top of the window,
+   where it hid the player popover in Multiplayer once the list was scrolled
+   up to it). Its z-index keeps its open menus above the page. */
+#navbar { background-color: var(--navbar-bg); position: relative; z-index: 1030; }
 [data-bs-theme=dark] #navbar {
   --bs-navbar-color: rgba(255, 255, 255, .55);
   --bs-navbar-hover-color: rgba(255, 255, 255, .75);
@@ -486,7 +490,10 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
    2026 it had none). The menu opens under the arrow, from its left edge,
    or ending at its right edge when there isn't room to the right, as
    QB Reader's (Popper) does; until then it ran off the screen's edge. */
-.mp-player-row .dropdown-toggle { color: inherit; border: 1px solid transparent; line-height: 1; }
+/* Its box is Bootstrap's button height, 26 px tall by 18 wide, so the
+   border is QB Reader's tall rounded outline (until December 21, 2026 a
+   line-height of 1 made it an 18 px square that looked like a circle). */
+.mp-player-row .dropdown-toggle { color: inherit; border: 1px solid transparent; }
 .mp-player-row .dropdown-toggle:active, .mp-player-row .dropdown-toggle.show { border-color: currentColor; }
 .mp-player-row .dropdown-menu { top: 100%; left: 0; margin-top: .125rem; }
 .mp-player-row .dropdown-menu.mp-menu-end { left: auto; right: 0; }
@@ -618,8 +625,7 @@ select:disabled { cursor: default; }
 .history-card .card-footer-links { float: none !important; margin-left: auto; white-space: nowrap; }
 
 /* Player popover (Multiplayer), as QB Reader's: 250 px wide, the stats list
-   edge to edge. Drawn over the button bar (1020) but under the sticky navbar
-   (1030), so a row scrolled up under the navbar takes it out of sight. */
+   edge to edge. Drawn over the button bar (1020). */
 .custom-popover { position: absolute; z-index: 1025; width: 250px; max-width: calc(100vw - 16px); --bs-popover-max-width: 100%; --bs-popover-body-padding-x: 0; --bs-popover-body-padding-y: 0; }
 .custom-popover .popover-arrow { position: absolute; }
 .custom-popover .list-group-item { background: transparent; display: flex; justify-content: space-between; align-items: center; }

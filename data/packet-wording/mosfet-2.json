@@ -1,0 +1,15 @@
+{
+"18475":{"q":"What is the greatest integer that is less than or equal to the square root of 500?"},
+"18586":{"c":{"W":"O of n","X":"O of n squared","Y":"O of n log n","Z":"O of n factorial"},"t":"O of n log n"},
+"18630":{"q":"A photon is moving through a vacuum with a frequency of 1.5 times 10 to the 6 hertz. To one significant figure, what is the photon’s wavelength, in meters?"},
+"18656":{"q":"What is the units digit of 3 to the 10th power?"},
+"18733":{"t":"2 TIMES 10^5","ac":[]},
+"18760":{"q":"Given that the function f of x has a zero at x = 6, at what x-value must 2 + f of x have a zero?"},
+"18761":{"q":"Many of the largest known prime numbers may be expressed in the form 2 to the n minus 1, where n is some integer. What is the name for this type of prime number?"},
+"18774":{"q":"Which of the following quantities is NOT present in the expression of the acidity constant, K sub a, for acetic acid?"},
+"18817":{"q":"If log base x of y equals 4 and log base y of z equals 3, what is the value of log base x of z?"},
+"18858":{"q":"A particle with charge negative 2 coulombs is initially at rest before being moved by an outside force through a potential difference of negative 50 volts. In joules, what is the magnitude of the work done on the particle by the force?"},
+"18888":{"q":"Which of the following statements is NOT true regarding the autoprotolysis constant of water, K sub w?","c":{"W":"In the full expression of K sub w, the denominator is equal to 1","X":"The value of K sub w remains constant at all temperatures","Y":"The product of K sub a and K sub b values in a conjugate acid-base pair is equal to K sub w","Z":"Increasing the hydroxide ion concentration does not alter the value of K sub w"},"t":"The value of K sub w remains constant at all temperatures"},
+"18948":{"q":"If the potential energy of a certain particle has formula U of x = 3 sine of x + 2 cosine of x, what is the force acting on the particle at x = π/2?"},
+"44305":{"q":"Circle A is translated 2 units to the right and 1 unit down, producing circle B with equation quantity x - 4 squared + quantity y - 2 squared = 12. What are the coordinates of the center of circle A?"}
+}

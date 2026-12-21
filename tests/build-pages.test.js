@@ -38,6 +38,12 @@ test('every set and packet gets a page, listed in the sitemap, its packets numbe
     assert.ok(!sitemap.includes('/sets/dast-2/1<'));
     assert.ok(sitemap.includes('/sets/dast1/1<'));
     assert.ok(r.copies > 0);
+    // The set and packet pages show the packet's wording where the bank
+    // changed the words (data/packet-wording/): BASH 2025's integral toss-up
+    // reads as the packet printed it, not in the notation Play shows.
+    const bash = fs.readdirSync(path.join(out, 'sets', 'bash-2025')).map((f) => fs.readFileSync(path.join(out, 'sets', 'bash-2025', f), 'utf8')).join('');
+    assert.ok(bash.includes('What is the integral from 0 to 2 of the square root of (2x minus x'), 'the packet\'s wording');
+    assert.ok(!bash.includes('What is ∫'), 'not the bank\'s notation');
 
     const scripts = ['data.js', 'play-common.js'].map((f) => fs.readFileSync(path.join(root, 'js', f), 'utf8'));
     for (const t of meta.tournaments) {

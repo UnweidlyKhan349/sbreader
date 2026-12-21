@@ -1,0 +1,22 @@
+{
+"71572":{"c":{"W":"a plus b","X":"a times b","Y":"a minus b","Z":"2^(a+b)"},"t":"a times b"},
+"71607":{"q":"Evaluate 7!!, given that the double factorial of n is equal to n times n-2 times n-4 times ..., ending at either 2 or 1."},
+"71614":{"c":{"W":"sin of 2a over 2","X":"cosine of 2a over 2","Y":"negative sin of 2a over 2","Z":"negative cosine of 2a over 2"},"t":"negative cosine of 2a over 2"},
+"71645":{"c":{"W":"n","X":"n^2","Y":"2^n","Z":"n times 2^n"}},
+"71657":{"q":"The integral of the quantity a e^a da is equal to which of the following?","c":{"W":"the quantity a minus 1 times e^a + C","X":"a times e^a + C","Y":"the quantity a plus 1 times e^a + C","Z":"the quantity a plus 2 times e^a + C"},"t":"the quantity a minus 1 times e^a + C"},
+"71700":{"q":"A number is said to be almost-prime if it can be written in the form p times q, where p and q are prime numbers. Identify all of the following four numbers that are almost-prime: 1) 115; 2) 116; 3) 117; 4) 118"},
+"71716":{"q":"Given an integer n, which of the following could not be the remainder of n to the power of 11 upon division by 23?"},
+"71717":{"q":"For all integers less than 10,000, find the largest positive integer that minimizes totient of n over n."},
+"71766":{"q":"What is the sum from n=0 to 49 of the floor of the quantity 67.9 + n/50?"},
+"71788":{"q":"What is the highest power of 3 that divides the quantity 31^81 - 4^81?"},
+"71793":{"q":"Consider the power series in x where the nth term is x to the power of n divided by n factorial. What is the sum of the coefficient of the odd powers of x?"},
+"71874":{"q":"Find the value of the surface integral along a sphere centered at the origin of radius 2 of the quantity x^2+2y^2+3z^2"},
+"71893":{"q":"Jason chooses two individuals uniformly at random. Given that individuals' heights are normally distributed with a mean of 150cm and a standard deviation of 1cm, the probability that he chooses one individual between 49 and 50 cm, and one individual between 250 and 251 cm, is P. Which of the following is closest to log base 10 of the absolute value of the natural log of P?"},
+"71901":{"q":"What sequence of polynomials, satisfying the recurrence relation P_(n+1)(x) = 2x P_n(x) - P_(n-1)(x), is used to express the cosine of n theta in terms of the cosine of theta?"},
+"71910":{"q":"Evaluate the integral from 0 to infinity of the quantity with numerator x to the power of negative natural log of x and denominator x."},
+"71926":{"q":"What criterion for polynomial irreducibility states that if there exists a prime p dividing every coefficient except the leading coefficient, while p squared does not divide the constant term, then the polynomial is irreducible over the rationals?"},
+"71933":{"q":"Consider the series defined as the sum from i=1 to n of the quantity 1/(sin(i)i^k). What is the behavior of this series in the limit as n tends to infinity?"},
+"71954":{"q":"Which of the following is the floor of 3.73205 to the power of 4?"},
+"72001":{"q":"Identify all of the following three Jacobi symbols that are positive: 1) 14 over 15; 2) 104 over 105; 3) 2 over 15"},
+"85606":{"q":"If the line tangent to the graph of the differentiable function f of x at the point (4, 2) passes through the point (12, 11), then what is the value of the derivative of f of x when x = 4?"}
+}

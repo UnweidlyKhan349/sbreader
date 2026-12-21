@@ -1,0 +1,10 @@
+{
+"97535":{"q":"Evaluate the limit as x approaches infinity of x times the quantity negative 1 plus e to the 1 over x."},
+"97566":{"c":{"W":"Orbits that have eccentricities greater than 1 are hyperbolas","X":"Hyperbolic orbits have negative energy","Y":"The potential energy for a circular orbit is equal to the negative 2 times the kinetic energy","Z":"All such orbits occur in a single plane"}},
+"97571":{"q":"To three decimal places, what is the square root of 1.012?"},
+"97613":{"c":{"W":"Electric force increases linearly until the boundary, and upon leaving the region it decays as 1/r","X":"Electric force increases linearly until the boundary, and upon leaving the region it decays as 1/r squared","Y":"Electric force increases quadratically until the boundary, and upon leaving the region it decays as 1/r","Z":"Electric force increases quadratically until the boundary, and upon leaving the region it decays as 1/r squared"},"t":"Electric force increases linearly until the boundary, and upon leaving the region it decays as 1/r squared"},
+"97723":{"q":"Let a-sub-n be the number of trailing zeros at the end of n-factorial. What is the limit as n tends to infinity of the fraction a-sub-n over n?"},
+"97757":{"q":"Let n be equal to 55 to the power 77 minus 77 to the power 55. What is n mod 10?"},
+"97934":{"q":"What is the value of the integral with lower bound e^(-3) and upper bound e^(-2) of 1 over the quantity x times the log(x), end quantity, dx?"},
+"97996":{"q":"Consider the probability of rolling two primes on two 20-sided dice. When this probability is expressed as p over q for p and q co-prime integers, what is p + q?"}
+}

@@ -136,6 +136,9 @@ function build(outDir) {
     const printedFile = path.join(ROOT, 'data', 'packet-subjects', t.slug + '.json');
     const printed = fs.existsSync(printedFile) ? JSON.parse(fs.readFileSync(printedFile, 'utf8')) : {};
     packets.forEach((p) => SBData.applyPacketSubjects(p.questions, printed));
+    // And the packets' wording where the bank changed a question's words.
+    const wordingFile = path.join(ROOT, 'data', 'packet-wording', t.slug + '.json');
+    if (fs.existsSync(wordingFile)) packets.forEach((p) => SBData.applyPacketWording(p.questions, JSON.parse(fs.readFileSync(wordingFile, 'utf8'))));
     const dir = path.join(outDir, 'sets', t.slug);
     fs.mkdirSync(dir, { recursive: true });
     const level = t.level === 'ms' ? 'middle school' : 'high school';

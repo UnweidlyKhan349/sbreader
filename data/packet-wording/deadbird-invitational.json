@@ -1,0 +1,23 @@
+{
+"7008":{"q":"What are the solutions for the equation x squared minus x equals 0?"},
+"7108":{"q":"A bumper car is initially moving at a velocity of positive 5 meters per second when it collides with another bumper car of velocity negative 9 meters per second. If the two cars are of equal mass and stick together after collision, what is the velocity, in meters per second, of the two cars after collision?"},
+"7146":{"q":"What is the coefficient of the x squared y cubed term in the binomial expansion of the quantity 2x plus y to the 5th power?"},
+"7162":{"q":"What is the area of a circle which can be modeled by the graph x squared plus y squared + 4x - 8y = 16?"},
+"7180":{"q":"How many real roots does the function f of x equals 2 x squared plus 6 x minus 4 have?"},
+"7189":{"q":"Identify all of the following three statements that are true regarding the nitrate ion: 1) It is the conjugate base of a weak acid; 2) The central nitrogen atom is bonded with 2 oxygen atoms; 3) The nitrate ion carries a minus 1 charge."},
+"7191":{"q":"Simplify the following expression: log base 4 of 32 plus log base 3 of 27 plus log base 2 of 4."},
+"7196":{"q":"What is the area of an ellipse defined by the equation x^2 over 49 + y^2 over 64 equals 1?"},
+"7242":{"q":"What are the possible values of x given that the determinant of the matrix with first row 6 minus x comma 3 and second row 2 comma 4 is 0?"},
+"7252":{"q":"In simplest radical form, calculate the sine of 75 degrees."},
+"7261":{"q":"What are the lines of symmetry of the hyperbola with equation x^2 over 16 minus y^2 over 36 = 1?"},
+"7270":{"q":"Given the function f of x equals 2x cubed plus 8, what is the value of f inverse of 136?"},
+"7280":{"q":"Which of the following expressions can be used to find the slope of a tangent line at any value c for the function f of c equals c squared?","c":{"W":"C squared","X":"2 C","Y":"C cubed over 3","Z":"0"},"t":"2 C"},
+"7281":{"q":"A gambler is offered to play a game where he receives two raised to the k minus one dollars if it takes k coin flips for the first tail to appear. If the price of the game should be equal to the game’s expected value, how much should it cost to play the game?"},
+"7287":{"q":"What is the area between the curves y = 2x and y = x squared?"},
+"7299":{"c":{"W":"4, 0, negative 3, 1/2","X":"2, 1, 1, negative 1/2","Y":"1, 0, 0, negative 1/2","Z":"3, 2, 0, 1/2"},"t":"4, 0, negative 3, 1/2"},
+"7324":{"q":"Identify all of the following 3 ions that carry a minus 1 charge: 1) Bicarbonate; 2) Phosphate; 3) Acetate."},
+"7327":{"q":"If theta is an angle such that the sine of theta is negative 5/13 and theta is between π and 3π/2 radians, what is the value of secant of theta?","t":"NEGATIVE 13/12","ac":[]},
+"7332":{"c":{"W":"Vertical asymptote at x = negative 2 and no horizontal asymptote","X":"Vertical asymptote at x = negative 2 and horizontal asymptote at y = 0","Y":"Vertical asymptote at x = 2 and no horizontal asymptote","Z":"Vertical asymptote at x = 2 and horizontal asymptote at y = 0"}},
+"7333":{"q":"What is the units digit of 7 to the 55th power times 8 to the 34th power?"},
+"71048":{"q":"What are the coordinates of the vertices of the hyperbola with equation x^2 over 16 minus y^2 over 25 equals 1?"}
+}

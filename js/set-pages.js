@@ -94,11 +94,13 @@
     });
   }
 
-  SBData.loadSet(slug).then((t) => (t ? Promise.all([t, SBData.loadRemoved(t), SBData.loadPacketSubjects(t)]) : [null])).then(([t, removed, printed]) => {
+  SBData.loadSet(slug).then((t) => (t ? Promise.all([t, SBData.loadRemoved(t), SBData.loadPacketSubjects(t), SBData.loadPacketWording(t)]) : [null])).then(([t, removed, printed, wording]) => {
     if (!t) { fail('No set with that name.'); return; }
     const packets = SBPlay.packetsOf(t.slug, removed);
     // Each question's subject as its packet prints it (December 20, 2026).
     packets.forEach((p) => SBData.applyPacketSubjects(p.questions, printed));
+    // And its wording, where the bank changed the words (December 21, 2026).
+    packets.forEach((p) => SBData.applyPacketWording(p.questions, wording));
     if (isPacket) renderPacket(t, packets, packetNum);
     else renderSet(t, packets);
   }).catch((err) => fail(SBData.loadErrorText(err)));

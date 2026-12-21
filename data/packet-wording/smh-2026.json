@@ -1,0 +1,7 @@
+{
+"86118":{"q":"Given that the log base 10 of 2 is 0.301, and the log base 10 of 3 is 0.477. How many digits are in 6^20?"},
+"86245":{"q":"What is 95 times 94?"},
+"86373":{"q":"Charles has a wire square with side lengths one meter in the x-y plane, with a one ohm resistor on one of the sides. If the magnetic field in the region is always along the z axis, and varies according to B equals cosine of t, then what is the magnitude of the current through the loop at t equals pi over two?"},
+"86457":{"c":{"W":"1 times 10 to the negative 6","X":"pi times 10 to the negative 6","Y":"1 times 10 to the negative 7","Z":"pi times 10 to the negative 7"},"t":"1 times 10 to the negative 7"},
+"86556":{"q":"What is the smallest integer n such that 27 base n times 23 base n has the last digit 0 in base n?"}
+}

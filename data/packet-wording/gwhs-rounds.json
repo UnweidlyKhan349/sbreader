@@ -1,0 +1,11 @@
+{
+"9104":{"q":"What is the period of the equation y equals tangent of x?"},
+"9105":{"q":"Order the following 3 functions of x from least to greatest at π/3: 1) x, 2) tangent of x, 3) sine of x"},
+"9116":{"q":"Simplify √(25 - x^2) for x = 5 sine of theta in the range of 0 to π/2.","c":{"W":"sine of theta","X":"5 cosine of theta","Y":"5 secant of theta","Z":"25 tangent of theta"},"t":"5 cosine of theta"},
+"9262":{"q":"What is the remainder when x^3 − 3 x^2 + 4 x − 2 is divided by the quantity x − 3?"},
+"9325":{"q":"Let the period of sine of 3x be A and let the period of cosine of 1/15x be B. What is 15A + 10B in terms of pi."},
+"9353":{"q":"A force of 4 + 4 sine of t is applied to a block of mass 4 kg. This force acts on the block from t = 0 to t = π. Ignoring friction and air resistance, find the instantaneous speed of the block after the time interval."},
+"9400":{"c":{"W":"Radius to the Fourth Power","X":"Radius to the First Power","Y":"Radius to the Negative First Power","Z":"Radius to the Negative Fourth Power"},"t":"Radius to the Negative Fourth Power"},
+"9417":{"q":"The energy levels of the quantum harmonic oscillator are equal to the reduced planck constant times omega times the quantity n plus what constant?"},
+"9651":{"q":"Evaluate in simplest radical form e^(πi/6) where i is the square root of negative 1."}
+}

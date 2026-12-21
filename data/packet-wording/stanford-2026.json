@@ -1,0 +1,7 @@
+{
+"42438":{"q":"What is the value of the cube root of the fraction with numerator 33^3 + 44^3 + 55^3 and denominator 11^3?"},
+"42456":{"q":"Carbon-14 with concentration C decays into nitrogen-14 with concentration N via first-order kinetics. Identify all of the following three quantities that will result in a linear graph when graphed against time: 1) Natural log of C; 2) Natural log of N; 3) C over N."},
+"42717":{"q":"What is the value of the product of log base 32 of 36 and log base 6 of 2?"},
+"42908":{"q":"Scientists at Stanford’s Hadly Lab have determined that populations at carrying capacity oscillate according to the function sine of x times cosine of x. What is the derivative of this function at x equals pi?"},
+"68839":{"c":{"W":"O of one","X":"O of N","Y":"O of N squared","Z":"O of log N"},"t":"O of N squared"}
+}

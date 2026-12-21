@@ -1,0 +1,5 @@
+{
+"30629":{"q":"If log base x of b is equal to 20 and log base x of a is 10, then what is the value of log base b of a?"},
+"30654":{"t":"2 TIMES 10^-3","ac":[]},
+"30710":{"q":"There are an infinite number of boxes labeled 1, 2, 3, and so on. There are two balls that are each independently placed in the boxes. Let k be the label of a box. The probability that you will place a ball in a given box is equal to 2 raised to the power of negative k. What is the probability that the two balls are placed in different boxes?"}
+}

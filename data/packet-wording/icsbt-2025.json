@@ -1,0 +1,13 @@
+{
+"9834":{"q":"Find the hundreds digit of 11 to the power of 2024."},
+"9878":{"q":"Which of the following approximations will be the closest to the actual value of the area under the curve for the function f of x equals (x plus 1) cubed from x = 0 to x = 1?"},
+"9899":{"q":"Rank the following three numbers from least to greatest: 1) Two to the power of thirty 2) Three to the power of twenty 3) Ten to the power of nine"},
+"9906":{"q":"What is log base 2 of 6 times log base 3 of 8 times log base 36 of 81?"},
+"9907":{"q":"A probability density function has a domain from 0 to infinity and is defined by the function e to the power of the quantity c times x, where c is a constant. What is the value of c?"},
+"9918":{"t":"3600 OVER 121","ac":[]},
+"9967":{"q":"If e^4 is approximately 54.6, which of the following is closest to e^2 multiplied by hyperbolic cosine of two?"},
+"10032":{"q":"Clark the frog realizes that the total amount of lily pads he has over time follows the function t cubed plus 4 times t squared plus 16 times t plus 64. How many lily pads did Clark gain from t = 1 to t = 4?"},
+"10037":{"q":"A circular plasmid has 210 base pairs but its most stable orientation in space has a writhe of negative 5. Which of the following is CLOSEST to the superhelix density of this plasmid?"},
+"10039":{"q":"Evaluate the definite integral from zero to pi of the sum from n equals zero to infinity of the quantity sin(x·2^n)/2^n."},
+"68746":{"q":"Let f of x be equal to x^2 sin(1/x) when x is nonzero and zero otherwise. Which of the following is TRUE of f of x at x=0?","c":{"W":"F of x is NOT continuous and IS differentiable","X":"F of x is NOT continuous and is NOT differentiable","Y":"F of x IS continuous and IS differentiable","Z":"F of x IS continuous and is NOT differentiable"},"t":"F of x IS continuous and IS differentiable"}
+}

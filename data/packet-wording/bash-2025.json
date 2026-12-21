@@ -1,0 +1,14 @@
+{
+"47093":{"q":"If the repeating decimal 0.0454545…, where the 45 is repeating, is written as a over b, where a and b are positive integers, what is the smallest possible sum of a and b?"},
+"47204":{"q":"If the log base 2 of x + the log base 4 of x + the log base 8 of x is 11, then what is x?"},
+"47292":{"q":"What is the limit as x approaches 0 of the sine of x over the quantity 3x?"},
+"47315":{"q":"The set of solutions to the equation floor of x + floor of the quantity 2x is equal to 10 can be written as an interval. What is the length of the interval?"},
+"47326":{"q":"The hyperfactorial of n is 1 to the power of 1 times 2 to the power of 2 all the way till n to the power of n. How many trailing zeros are at the end of the factorial of the hyperfactorial of 3?"},
+"47423":{"q":"What is the integral from 0 to 2 of the square root of (2x minus x^2) dx?"},
+"47565":{"q":"Consider a closed interval [a,b] over which a function is differentiable. What variant of the Intermediate Value Theorem says that for each c between f prime of a and f prime of b, there exists an x between a and b such that f prime of x is equal to c?"},
+"47577":{"q":"Consider the function f from the set S to itself such that for any two x and y in the set S, f of the quantity x + y is equal to f of x plus f of y. Identify all of the following sets S for which the function must be linear: 1) Real numbers 2) Complex numbers 3) Rational numbers"},
+"47586":{"q":"The Riemann zeta function at an input s is defined to be the sum from n = 1 to infinity of 1/n to the power of s. It is known that zeta of 1 diverges and zeta of 2 is equal to pi squared over 6. However, the function at 3 doesn't have a closed form and is instead known as what constant?"},
+"47604":{"q":"The sequence a is defined such that a sub 0 is 2, a sub 1 is 5, and a sub n is 5 times a sub quantity n - 1 minus 6 times a sub quantity n - 2 for n at least 2. What is the remainder when a sub 1000 is divided by 100?"},
+"47628":{"q":"Evan shines a beam of light through a solution of potassium permanganate. If the initial intensity of the light is 6 times 10^-3 Watts per meter squared, and the final intensity of the light is 3 times 10^-5 Watts per meter squared, then to one decimal place, what is the absorbance of the solution?"},
+"73640":{"q":"The Titius-Bode law states that the orbital radius of solar system planets in astronomical units is 0.4 + k times 2^n, for some constant k and where n equals 0 for Venus and increments by 1 for each additional planet. According to the Titius-Bode law, what is the sum of the orbital radii of every planet that contains metallic hydrogen?"}
+}

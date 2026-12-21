@@ -1,0 +1,10 @@
+{
+"122357":{"q":"Given that log base 7 of 5 is approximately 0.827 and log base 7 of 4 is approximately 0.712, then to the nearest hundredth, what is the value of log base 7 of 10?"},
+"122771":{"q":"Identify all of the following three functions of x that integrate to 0 on the interval from 0 to π: 1) Cube of cosine of x 2) Cube of sine of x 3) Cosine of x times square of sine of x"},
+"122784":{"c":{"W":"A squared","X":"A","Y":"Log of A","Z":"One over A"},"t":"One over A"},
+"122945":{"q":"Alex chooses a real number uniformly at random between 0 and 9, and raises it to the 9th power. Bob chooses a real number uniformly at random between 0 and 9 to the 9th power. What is the ratio of Bob’s expected value to Alex’s expected value?"},
+"122973":{"c":{"W":"Sine of sine of x","X":"Sine of cosine of x","Y":"Cosine of sine of x","Z":"Cosine of cosine of x"},"t":"Sine of cosine of x"},
+"123033":{"q":"What is the product of all primes p such that p divides the quantity 5^p + 7^p?"},
+"123166":{"q":"A force on a particle varies with position according to F(x) = x^2, where force is in newtons and position is in meters. In joules, what is the magnitude of the work done by the force as the particle moves from x equals 0 to x equals 3?"},
+"123205":{"q":"Which of the following choices correctly gives the number of values of x for which the function e^x − x equals zero?"}
+}

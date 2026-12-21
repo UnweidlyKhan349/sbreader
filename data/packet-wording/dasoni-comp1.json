@@ -1,0 +1,12 @@
+{
+"5839":{"q":"What is the indefinite integral of the function secant of x end quantity times tangent of x?"},
+"5898":{"q":"What is the area of the region between the curves y equals x squared and y equals four minus three x squared?"},
+"5909":{"q":"What is the limit as x approaches 0 of (cosine of quantity 2x end quantity minus one) divided by x squared?"},
+"5921":{"q":"What is the area under the curve y = ln x from x equals e to x equals 3e?"},
+"5955":{"q":"Determine the least prime factor of the quantity two to the 2019th power end quantity minus one."},
+"5966":{"q":"What is the sum from i=0 to i=2021 of 8 to the power of 4i, taken mod 9?"},
+"6000":{"q":"What is log base 9 of 240, rounded to one decimal place?"},
+"6080":{"q":"What is the slope of the line tangent to the curve y equals x squared minus 2x plus 8 at the point 4 comma 16?"},
+"6127":{"q":"What is the positive difference between the arithmetic and geometric mean of the zeros of the polynomial x cubed minus 21 x squared plus 84 x minus 64?"},
+"6199":{"q":"Current passes through a 250 millihenry inductor at a rate given by two t cubed minus one half t squared plus four t minus seventeen amperes. What is the magnitude of the voltage drop across this inductor, at time t = 5 in volts and to the nearest decimal place?"}
+}

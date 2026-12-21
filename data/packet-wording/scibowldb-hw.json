@@ -1,0 +1,15 @@
+{
+"93242":{"q":"Evaluate the square root of the quantity 6 times 7 times 8 times 9 plus 1."},
+"93256":{"q":"Simplify the following, giving your answer in simplest radical form: the ninth root of x to the sixth power"},
+"93263":{"q":"Evaluate the limit of sine of x over x as x approaches 0."},
+"93281":{"q":"How many distinct roots does the equation x cubed minus 4 x squared plus 4x have?"},
+"93282":{"q":"In which of the following intervals does the sine of 75 degrees lie in?"},
+"93290":{"c":{"W":"low speeds to v, high speeds to the square root of v","X":"low speeds to square root of v, high speeds to v squared","Y":"low speeds to v, high speeds to v squared","Z":"low speeds to v squared, high speeds to v"},"t":"low speeds to v, high speeds to v squared"},
+"93316":{"q":"What is Brewster’s angle for light in a vacuum that is incident upon a material with an index of refraction of the square root of 3?"},
+"93318":{"c":{"W":"remains the same","X":"is reduced by a factor of the square root of 2","Y":"is reduced by a factor of the square root of 3","Z":"is reduced by a factor of 2"}},
+"94049":{"q":"Which of the following CANNOT be a set of allowed quantum numbers for an electron, given in the order n, l, m sub l, m sub s?"},
+"94170":{"q":"The reciprocal of the square root of the quantity mu naught times epsilon naught, where mu naught and epsilon naught are the permeability and permittivity of free space, respectively, is equal to what?"},
+"94819":{"c":{"W":"E is proportional to A","X":"E is proportional to A squared","Y":"E is proportional to 1/A","Z":"E is proportional to 1/A squared"},"t":"E is proportional to A squared"},
+"94820":{"c":{"W":"E is proportional to f","X":"E is proportional to f squared","Y":"E is proportional to 1/f","Z":"E is proportional to 1/f squared"},"t":"E is proportional to f squared"},
+"96308":{"q":"What is the area of the region bounded by y equals x squared and y equals x?"}
+}

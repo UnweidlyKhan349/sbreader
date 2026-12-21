@@ -1,0 +1,20 @@
+{
+"54708":{"q":"What is the product of the real solutions to the equation x to the power of quantity x squared minus 7x plus twelve end quantity equals 1?"},
+"54763":{"q":"What is the sum of the squares of the roots of the equation x cubed minus four x squared minus eleven x plus thirty equals 0?"},
+"54795":{"q":"A pair of nested solenoids is constructed, where the outer solenoid has 12 turns and the inner solenoid has 200 turns over a length of 1 meter. The radius of the inner solenoid is 2 divided by the quantity square root of pi end quantity centimeters. In Henries and in terms of μ_0, what is the mutual inductance of this pair?"},
+"54851":{"q":"Boya the Bug is traveling across the coordinate plane at x equals 42t plus 8 and y equals negative 56t minus 12, where t is in seconds. What is his speed in units per second?"},
+"54893":{"q":"What is the slope of the line tangent to the graph x squared plus y squared equals twenty-five at the point four comma three?"},
+"54908":{"q":"Davidson MS A team members are studying trigonometric identities. Which of the following expressions is equal to sine of B plus cosine of B?","c":{"W":"Negative sine of quantity pi minus B end quantity plus cosine B","X":"Sine of quantity pi minus B end quantity plus cosine of B","Y":"Sine of B plus sine of quantity B minus pi halves end quantity","Z":"Sine of B minus sine of quantity B plus pi halves end quantity"},"t":"Sine of quantity pi minus B end quantity plus cosine of B"},
+"54916":{"q":"What is the distance between the focus and directrix of a parabola with equation x equals negative three y squared plus y?"},
+"54951":{"q":"Arvind rides a unicycle with a frictionless around a banked turn at constant speed. He manages to stay on the road when the tangent of the bank angle is equal to omega. He tries this again, except this time going 50% faster on a turn with three times the radius and on a planet with three times as much gravity as Earth. What is the tangent of the new bank angle required for Arvind to stay on the road, in terms of omega?"},
+"55027":{"q":"What is (4 to the power of log base 2 of 27) to the power of log base 9 of 7?"},
+"55036":{"q":"What is the area of the region bounded by the lines y equals 0, x equals 0, x equals 4, and y equals x plus 2?"},
+"55049":{"q":"Given that a perfect number is any number n whose factors sum to 2 times n, which of the following numbers is perfect?"},
+"55072":{"q":"What is sixty four raised to the power of quantity log base twenty seven of nine end quantity?"},
+"55079":{"c":{"W":"N equals 4, L equals 2, M sub L equals 1","X":"N equals 5, L equals 1, M sub L equals -1","Y":"N equals 2, L equals 0, M sub L equals 0","Z":"N equals 3, L equals 3, M sub L equals -2"},"t":"N equals 3, L equals 3, M sub L equals -2"},
+"55095":{"q":"What is the quantity one plus i end quantity raised to the sixth power?"},
+"55121":{"q":"Given the speed of light as three times ten to the eighth meters per second, what is the frequency in Hertz, to two significant figures and in scientific notation, of an orange photon with a wavelength of 6.0 times ten to the second power nanometers?"},
+"55129":{"q":"Suppose that x and y are complex numbers such that x plus y equals 20 and x times y equals 5. Determine the value of one over x plus one over y."},
+"55164":{"q":"If x plus 2y equals 11 and 2x minus y equals 12, find x squared plus y squared."},
+"71002":{"q":"Davidson MS A Team members are learning about sin and cosine. How many angles between 0 and 5π have cosine of theta equal to twice sine of theta?"}
+}

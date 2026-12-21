@@ -1,0 +1,7 @@
+{
+"31307":{"q":"What value of x yields the minimum possible value of the following expression |x - 1| + 2|x - 2| +…+ 19|x - 19| (the sum of all n times the absolute value of quantity x minus n for n equals 1 to 19)"},
+"31521":{"q":"To the nearest whole and in seconds, what is the half life at 5 seconds of a first-order reaction with rate constant equal to 6.9 times 10 to the negative third power inverse seconds and initial concentration of the rate determining reactant .4 molar?"},
+"31678":{"q":"What is value of the fraction with numerator 1 - cos^(2)x and denominator cos^(2)x, when x equals 45 degrees?"},
+"31871":{"q":"What is 999 times 1001?"},
+"85913":{"q":"Giving your answer in scientific notation to one place after the decimal, find the entropy of a system, in joule/kelvin if Boltzmann’s constant is given as 1.4 times 10 to the negative 23rd joule/kelvin and if there are 20 microstates."}
+}

@@ -1,0 +1,5 @@
+{
+"16400":{"q":"Researchers at MIT are studying cataclysmic variables, which are binaries that orbit each other in under an hour. The rate of the decay of the radius of a binary system depends solely on the cataclysmic variables’ respective masses, the radius of the system, the speed of light in a vacuum c, the universal gravitational constant G, and a unitless constant. If the rate of decay of the binary system’s radius is proportional to G cubed, what power of the speed of light in a vacuum is the rate of radial decay proportional to?"},
+"16551":{"q":"Find the limit as x approaches zero of the quantity sin(7 x) / sin(4 x)."},
+"16877":{"q":"Vigyan writes the sequence 1, 2, 2, 3, 3, 3, and so on, in which every positive integer k appears k times. Find the limit as n approaches infinity of the nth term of this sequence divided by the square root of n."}
+}

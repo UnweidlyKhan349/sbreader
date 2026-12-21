@@ -497,16 +497,10 @@ test('the player popover moves with scrolling as QB Reader\'s (Popper) does: lef
   assert.strictEqual(g0.side, 'start');
   assert.ok(g0.pRight <= g0.rLeft, 'to the left of the row');
   assert.ok(g0.arrowMidY >= g0.rTop && g0.arrowMidY <= g0.rBottom, 'the arrow points at the row');
-  // Our navbar stays at the top (QB Reader's scrolls away), so scrolling a few pixels at a
-  // time, the popover never slides up under it: it goes below the row first.
-  const navBottom = await a.evaluate(() => document.getElementById('navbar').getBoundingClientRect().bottom);
-  for (let y = 0, side = 'start'; side === 'start' && y < g0.rTop; y += 10) {
-    await a.evaluate(() => window.scrollBy(0, 10));
-    await a.waitForTimeout(30);
-    const g = await geo();
-    side = g.side;
-    if (g.side === 'start') assert.ok(g.pTop >= navBottom - 0.5, `not under the navbar (${g.pTop} < ${navBottom})`);
-  }
+  // The navbar scrolls away with the page, as QB Reader's does, so it never covers the popover.
+  await a.evaluate((dy) => window.scrollBy(0, dy), g0.rTop);
+  await a.waitForTimeout(100);
+  assert.ok(await a.evaluate(() => document.getElementById('navbar').getBoundingClientRect().bottom <= 0), 'the navbar has scrolled away');
   await a.evaluate(() => window.scrollTo(0, 0));
   await a.waitForTimeout(150);
   // Scroll until the row is near the top: there's no room to its left any more (the popover
@@ -627,7 +621,7 @@ test('a vote kick without enough votes runs out, the room hears so, and a new on
   await ctx.close();
 });
 
-test('another player\'s ▾ arrow is outlined only while pressed or open, and its menu stays on screen, ending under the arrow, as on QB Reader', async () => {
+test('another player\'s ▾ arrow is outlined only while pressed or open, in QB Reader\'s tall rounded box, and its menu stays on screen, ending under the arrow, as on QB Reader', async () => {
   const ctx = await newContext(browser);
   const r = room();
   const a = await joinRoom(ctx, server.url, r);
@@ -642,6 +636,9 @@ test('another player\'s ▾ arrow is outlined only while pressed or open, and it
   });
   const rest = await look();
   assert.strictEqual(rest.border, 'rgba(0, 0, 0, 0)', 'no border at rest');
+  // QB Reader's outline is a tall rounded box, 18 by 26 px (Bootstrap's button height), not a circle.
+  const size = await toggle.evaluate((t) => { const r = t.getBoundingClientRect(); return [Math.round(r.width), Math.round(r.height)]; });
+  assert.deepStrictEqual(size, [18, 26], 'the arrow\'s box is 18 x 26 px');
   await toggle.click(); await a.mouse.move(1, 400); await a.waitForTimeout(300);
   const open = await look();
   assert.ok(open.open, 'the menu opened');

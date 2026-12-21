@@ -375,6 +375,9 @@ const cmds = {
       run('node', ['tools/bank.js', 'pack', flat]);
       console.log(run('python3', ['tools/keycheck_sync.py', ...pairs]).trim());
     }
+    // A question whose words changed keeps its packet's wording for the set
+    // pages (data/packet-wording/; December 21, 2026).
+    console.log(run('node', ['tools/packet-wording.js', 'record', '--uncommitted']).trim());
     run('node', ['tools/meta-counts.js']);
     console.log(run('python3', ['tools/doc-counts.py']).trim());
     // The rebuild-from-sources record (tools/ingest/) follows the bank: its

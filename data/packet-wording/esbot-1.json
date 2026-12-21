@@ -1,0 +1,7 @@
+{
+"51099":{"q":"What is the value of the summation from n equals 0 to infinity of 2 to the power of n divided by n factorial? Express your answer to the nearest whole number."},
+"51366":{"q":"Sukrith writes the numbers from 1 to 5 on a whiteboard. Every minute, he chooses two numbers a and b, erases them, and writes the square root of a^2 + b^2 in their place. He continues doing this until there is only 1 number left on the board. What is the maximum possible value of this number?"},
+"51387":{"q":"Consider four real numbers x, y, a, and b such that x is less than a and Y is less than b. Identify all of the following 4 inequalities that must be true: I) x+y is less than a+b II) x-y is less than a+b III) x times y is less than a times b IV) x to the power of y is less than a to the power of b"},
+"51445":{"c":{"W":"25 factorial times 26 factorial divided by 3","X":"26 factorial times 27 factorial divided by 3","Y":"27 factorial times 28 factorial divided by 3","Z":"28 factorial times 29 factorial divided by 3"},"t":"26 factorial times 27 factorial divided by 3"},
+"51538":{"q":"What is the value of the fraction with numerator 2 to the power of 1001 plus 2 to the power of 1004 and denominator 2 to the power of 1002 minus 2 to the power of 1004?"}
+}

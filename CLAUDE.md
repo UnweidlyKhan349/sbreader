@@ -44,5 +44,6 @@ The owner's rule (December 16, 2026): **consult the README and the documentation
 - New pages copy the shared `<head>` (analytics, icons, manifest, theme colors) and have exactly one `<h1>` (hidden with `visually-hidden` if the page shows no title); `tests/page-heads.test.js` checks both. Indexable pages go in `sitemap.xml`.
 - Multiplayer: whoever runs the game ("host"/coordinator) validates every message with `SBMpRules.cleanHostMessage`. Never trust a client's message.
 - Don't hand-edit `?v=` stamps or `meta.json` counts; use the tools above.
+- The set and packet pages always show the packet's wording (the owner's rule, December 21, 2026). After a commit that changes any question's words (text, choices, key or shown accepts), run `node tools/packet-wording.js record <commit>`, then `node tools/meta-counts.js`, and commit the result (`tools/keycheck.js apply` does it for its own repairs).
 - Every ingestion (a new tournament, more packets, any batch of questions) gets a full audit before the work is done: every new question, visual ones with their pictures, read by a reviewer and a verifier as in `docs/audit/HANDOFF.md` ("New ingestions"). `node tools/keycheck.js status` must show nothing unchecked.
 - Deploys happen from `main` only, after CI passes (`.github/workflows/deploy.yml`). Don't push to `main` unless asked.

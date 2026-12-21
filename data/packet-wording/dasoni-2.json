@@ -1,0 +1,9 @@
+{
+"38805":{"c":{"W":"sine of x","X":"x squared","Y":"natural log of x","Z":"cotangent of x"},"t":"natural log of x"},
+"39026":{"q":"To three significant figures, what is the square root of 7?"},
+"39065":{"q":"With an exact value equal to the fifth root of 100, which constant is used to find the relationship between stellar magnitude and brightness?"},
+"39213":{"q":"Identify all of the following functions that are even: 1) cosine of x 2) cotangent of x 3) cosecant of x"},
+"39304":{"q":"What is the coefficient of the x to the fourth term in the Taylor series expansion of tangent of x about x=0?"},
+"39323":{"c":{"W":"G is proportional to K","X":"G is proportional to 1 over K","Y":"G is proportional to the natural log of K","Z":"G is proportional to 1 over the natural log of K"},"t":"G is proportional to the natural log of K"},
+"39367":{"q":"What group consists of just one element A such that A times A equals A?"}
+}

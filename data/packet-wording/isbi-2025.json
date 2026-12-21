@@ -1,0 +1,4 @@
+{
+"10994":{"q":"Compute the Shannon entropy, in bits, of a coin with a 0.75 probability of flipping heads, taking log base 2 of 3 to be 1.6"},
+"68675":{"q":"What technique, involving the blocking of n-length arrays into square-root-n sized chunks, allows for queries to run faster by a factor of the square root of n?"}
+}

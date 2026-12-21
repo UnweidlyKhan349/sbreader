@@ -534,3 +534,6 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Multiplayer: a player's popover no longer slides up under the navbar as you scroll the list toward the top; it moves below the player's row first.
 - Math read out in words in about 1,150 questions and answer choices is now written in notation ("the integral from 0 to 2 of the square root of …" reads ∫_0^2 √(…) dx).
 - Six "name any four"-style questions that print the whole list now take any four (or two, three, five) of the listed items, instead of wanting all of them.
+- The navbar scrolls away with the page, as QB Reader's does, instead of staying at the top of the window.
+- Multiplayer: the ▾ arrow beside another player's name has QB Reader's tall rounded outline when pressed or open, instead of a small circle.
+- Set and packet pages show the questions in their packets' wording again, where math was written in notation on December 20 for Play, Multiplayer and the Database.

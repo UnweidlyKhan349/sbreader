@@ -1,0 +1,9 @@
+{
+"45803":{"q":"What is the maximum value of the derivative of the sine of x across all real values of x?"},
+"45826":{"q":"The integral of f of x on the interval from 2 to 4 is 8. If g(x) = f(2x), what is the integral from 1 to 2 of 2 + 3g(x) in respect to x?"},
+"45860":{"q":"What is the indefinite integral of the natural log of x in respect to x?"},
+"45976":{"q":"What is the derivative of the hyperbolic cosine of x?","c":{"W":"Hyperbolic sine of x","X":"Negative hyperbolic sine of x","Y":"Hyperbolic cosecant of x","Z":"Negative hyperbolic cosecant of x"},"t":"Hyperbolic sine of x"},
+"45998":{"q":"What is the derivative of f of x at x = π/2, if f of x equals the integral from 0 to t^2 of sin(√x) in respect to x?"},
+"46227":{"q":"If f(0) = 2 and f(4) = 4, on which of the following intervals is f of x guaranteed to be 3?"},
+"46246":{"q":"Evaluate the derivative of x times the cosine of x at x equals 0."}
+}

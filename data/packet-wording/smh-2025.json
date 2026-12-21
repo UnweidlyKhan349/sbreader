@@ -1,0 +1,14 @@
+{
+"28376":{"q":"Which of the following is closest to the pH of a solution with a 1 times 10^-9 molar concentration of sodium hydroxide?"},
+"28382":{"q":"How many digits does 20 raised to the 24th power have?"},
+"28592":{"t":"1.1 times 10^-6","ac":[]},
+"28623":{"q":"To the nearest tenth, which of the following is closest to the integral from 0 to 2 of e to the power of -1/2 x^2 dx?"},
+"28629":{"q":"An infinitely large sheet far from any gravitational influence has a uniform charge density of 18 nanocoulombs per square meter. In seconds to one significant figure, how long does it take for a charge of negative 1 coulomb and mass 1 kilogram initially 5 meters above the sheet to hit the sheet?"},
+"28671":{"q":"Which of the following are the slopes of the asymptotes of the hyperbola y squared over 4 - x squared over 9 = 1?","c":{"W":"Plus or minus 3/2","X":"Plus or minus 2/3","Y":"Plus or minus 2","Z":"Plus or minus 3"},"t":"Plus or minus 2/3"},
+"28741":{"q":"If sine of theta is equal to 1/3, then compute cosine to the fourth power of theta.."},
+"28759":{"q":"Define the piecewise function f of x such that if x = 0, f of x = 0, and if x is nonzero, then f(x) = |x|/x. What is the integral from -14 to 34 of f(x) dx?"},
+"70339":{"q":"A force given by the vector 9i plus 5j minus 6k moves a particle along the displacement vector 4i minus j minus 3k. What is the work done by the force on the particle?"},
+"70362":{"q":"A twice-differentiable function f of x has f of 0 equals 20 and f of 20 equals 220. Which of the following values must f prime of x take in the interval from 0 to 20?"},
+"70363":{"c":{"W":"x of t = A","X":"x of t = At + B","Y":"x of t = At squared + Bt + C","Z":"x of t = A cosine of Bt"},"t":"x of t = A cosine of Bt"},
+"70380":{"q":"Working in one-dimensional space, Phoebe places a point charge with charge 1 coulomb at the origin and another point charge with charge 4 coulombs at x equals 6. At which of the following values of x could a charge be placed such that it does not accelerate?"}
+}

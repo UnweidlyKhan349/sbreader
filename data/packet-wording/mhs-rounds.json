@@ -1,0 +1,18 @@
+{
+"13043":{"q":"How many digits does 2 to the 30th power have?"},
+"13089":{"q":"What is tangent of 30 degrees times sine of 60 degrees?"},
+"13090":{"q":"Identify all of the following that are true of the function sine of 1 over x: 1) It is continuous; 2) Its second derivative approaches zero as x approaches infinity; 3) It is positive for most of its domain"},
+"13163":{"q":"What is the sine of arccosine of 1/2?"},
+"13237":{"q":"A rectangle with a uniform mass distribution has a length of 2 meters and a height of 2 times the square root of 3 meters. What is the maximum angle, in degrees, the rectangle can be tilted with respect to the horizontal such that it does not fall on its longer side?"},
+"13255":{"q":"Which of the following functions is a valid solution to the differential equation y times y prime equals x?"},
+"13300":{"q":"Which of the following is a valid integrating factor for the differential equation sine of x times y prime + cosine of x times y equals 4 x?"},
+"13452":{"q":"Which of the following is true of the graphs of x squared and e to the power of x?"},
+"13453":{"q":"The sum of the roots of a quadratic equation is 10. If the product of the roots is 24, find the quadratic equation with x squared coefficient of 1."},
+"13483":{"q":"What is the definite integral from 0 to 10 of the quantity 3x^2 - 10x+3, dx?"},
+"13499":{"q":"Identify all of the following numbers that are irrational. 1) Square root of 2; 2) Log of 50; 3) Square root of 6"},
+"13598":{"q":"What is the limit as x approaches 0 of the fraction with numerator cosine of x and denominator 2 minus e to the x?"},
+"13608":{"q":"What is 125 squared?"},
+"13609":{"q":"What are the last two digits of 12 times 7 to the 2020th power?"},
+"13781":{"q":"Which of the following best describes the domain of the function f of x equals the square root of quantity x + 2 divided by the square root of quantity 9 - x^2?"},
+"69230":{"q":"Identify all of the following three functions that have an increasing second derivative over its entire domain: 1) e to the negative x; 2) cosine of x squared; 3) The quantity x squared + 1, cubed."}
+}

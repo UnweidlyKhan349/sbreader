@@ -16,6 +16,8 @@
    file's stamp; one with none has neither. One whose packets print a
    subject other than the bank's for some questions
    (data/packet-subjects/<slug>.json, tools/packet-subjects.js) gets `ps`,
+   that file's stamp. One with questions whose words the bank changed
+   (data/packet-wording/<slug>.json, tools/packet-wording.js) gets `pw`,
    that file's stamp.
 
      node tools/meta-counts.js            rewrite data/meta.json
@@ -66,7 +68,7 @@ function expectedMeta(meta) {
   const bank = new Map(readBank(meta).map((b) => [b.slug, b.packets]));
   const tournaments = meta.tournaments.map((t) => {
     const out = { ...t, ...countsFor(bank.get(t.slug) || [], t.name), v: fileStamp(`data/bank/${t.slug}.json`) };
-    delete out.removed; delete out.rv; delete out.all; delete out.ps;
+    delete out.removed; delete out.rv; delete out.all; delete out.ps; delete out.pw;
     const removed = removedCount(t.slug);
     if (removed) {
       out.removed = removed; out.rv = fileStamp(`data/removed/${t.slug}.json`);
@@ -79,6 +81,9 @@ function expectedMeta(meta) {
     // The subjects its packets print where the bank files a question
     // under another (tools/packet-subjects.js), for the set pages.
     if (fs.existsSync(path.join(ROOT, 'data', 'packet-subjects', t.slug + '.json'))) out.ps = fileStamp(`data/packet-subjects/${t.slug}.json`);
+    // The packet's wording where the bank changed a question's words
+    // (tools/packet-wording.js), for the set pages.
+    if (fs.existsSync(path.join(ROOT, 'data', 'packet-wording', t.slug + '.json'))) out.pw = fileStamp(`data/packet-wording/${t.slug}.json`);
     return out;
   });
   return {

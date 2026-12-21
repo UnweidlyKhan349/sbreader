@@ -1137,6 +1137,31 @@
     questions.forEach((q) => { if (labels && labels[q.id]) q.packetSubject = labels[q.id]; });
     return questions;
   };
+  // The packet's wording where the bank changed a question's words (its
+  // math written in notation, a slip reworded), for the set and packet
+  // pages, which always show the packet's wording (data/packet-wording/
+  // <slug>.json, written by tools/packet-wording.js; December 21, 2026).
+  // Each entry holds only what differs: q (the question), c (the choices),
+  // t (the key), ac (the accepts shown) and rj (the rejects). The set pages'
+  // question objects are their own, so Play and the Database never see it.
+  SBData.applyPacketWording = function (questions, wording) {
+    if (!wording) return;
+    questions.forEach((q) => {
+      const w = wording[q.id];
+      if (!w) return;
+      if (w.q != null) q.question = cleanText(w.q);
+      if (w.c) q.choices = { W: cleanText(w.c.W), X: cleanText(w.c.X), Y: cleanText(w.c.Y), Z: cleanText(w.c.Z) };
+      const a = { ...q.answer };
+      if (w.t != null) a.text = stripTrailingWatermark(stripAuthorTag(cleanText(w.t)));
+      if (w.ac) a.acceptShown = w.ac.map(cleanText);
+      if (w.rj) a.reject = w.rj.map(cleanText);
+      q.answer = a;
+    });
+  };
+  SBData.loadPacketWording = function (t) {
+    if (!t || !t.pw) return Promise.resolve({});
+    return fetchJson('data/packet-wording/' + t.slug + '.json?v=' + t.pw).then((x) => x || {}, () => ({}));
+  };
   SBData.loadPacketSubjects = function (t) {
     if (!t || !t.ps) return Promise.resolve({});
     return fetchJson('data/packet-subjects/' + t.slug + '.json?v=' + t.ps).then((x) => x || {}, () => ({}));
