@@ -390,6 +390,10 @@ const cmds = {
       run('node', ['tools/ingest/sources.js']);
       console.log(run('node', ['tools/ingest/build.js', '--write-corrections', '--only', only.join(',')]).trim().split('\n').pop());
       console.log(`  (fetch.js and extract.js --only ${only.join(',')} first, if those packets aren't downloaded)`);
+      // The subjects the packets print, for the set pages, follow the bank's
+      // (a question moved or removed); then meta.json stamps them.
+      console.log(run('node', ['tools/packet-subjects.js']).trim());
+      run('node', ['tools/meta-counts.js']);
     } else if (only.length) console.log(`tools/ingest corrections not refreshed: run fetch.js and extract.js, then build.js --write-corrections --only ${only.join(',')}`);
     run('node', ['tools/stamp-assets.js']);
     try { run('npm', ['test', '--silent']); console.log('npm test: pass'); }
