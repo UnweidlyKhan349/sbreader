@@ -6,9 +6,6 @@
 {"rl": "Copy of Copy of DE—3", "r": 7, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%943.pdf","q":[
 {"i":1234,"s":"phys","f":"MC","qt":"bonus","n":15,"q":"A block of wood floats at a certain level in a pail of water in a stationary elevator. Which of the following is not true about the block?","a":{"t":"It would float higher in the water if the elevator began to move at a constant speed upward","l":"Z"},"c":{"W":"It would sink lower in the water if the elevator accelerated upward","X":"It would float higher in the water if the elevator accelerated downward","Y":"It is acted on by a force equal and opposite to the weight of the displaced water","Z":"It would float higher in the water if the elevator began to move at a constant speed upward"},"pg":8,"x":"Floating depth is independent of g so W, X and Z are all untrue"}
 ]},
-{"rl": "Copy of Copy of DE—8", "r": 8, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%948.pdf","q":[
-{"i":1432,"s":"math","f":"SA","qt":"bonus","n":4,"q":"Use Bayes Theorem to","a":{"t":"50%"},"x":"A repeat of a question kept elsewhere in the bank","pg":3}
-]},
 {"rl": "Copy of Copy of DE—5", "r": 9, "u": "https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%945.pdf","q":[
 {"i":1306,"s":"chem","f":"MC","qt":"tossup","n":6,"q":"Which of the following is an emission of E10 fuel?","a":{"t":"Ozone","l":"Y"},"c":{"W":"Carbon Dioxide","X":"Ethane","Y":"Ozone","Z":"Methane"},"pg":3,"x":"CO2 is clearly an emission of E10 too, and ozone is formed rather than emitted"}
 ]},

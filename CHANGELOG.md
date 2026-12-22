@@ -547,3 +547,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - 969 more questions to play: questions left out as wrong, unreadable or copies are back with a fix (a wrong key corrected, a missing word, formula or symbol put back), and two picture questions from Mira Loma's packets are new. 33 went out: practice-set copies, 111508 and 114400.
 - Every question, played or not, now has a link to its source: 775 unplayed ones had none. About 2,500 more links open their packet at the question's page.
 - About 100 questions still read math aloud or kept a leftover "Is it" or reading guide; they are written like the rest now.
+- 38 more questions to play: ones left out as dated, not science or a repeat, reworded so their answer holds ("theorized for decades but not detected until 2012" for the Higgs boson).

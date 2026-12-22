@@ -848,6 +848,13 @@ The readers noted 666 packet errors the pages now show as printed (a wrong fact,
 - *A picture question without its picture keeps the packet's words*: the ones brought back today had been reworded, and have them again.
 - *Different on purpose*: copies (rule 5) and Energy trivia (rule 8) are judged more strictly in practice sets, as the README says.
 
+**The rest of the left-out questions read (December 22, 2026).** The owner asked how many questions are left out and whether all had been read against the newer rules. The re-reads earlier that day had passed over four groups: 142 "Dated", 69 "Not science", 22 joke questions and 15 "A repeat of a question kept elsewhere". All were read, and 38 are played again (`node tools/restore-fixed-2026-12-22.js restore-dated-2026-12-22.json`, each fix in that file). 6,767 stay out.
+- *Dated, worded so the answer holds (20)*: "has not yet been detected" is "was theorized for decades but not detected until 2012" (125643); the Superconducting Super Collider's four questions say it was canceled in 1993; bacteria belong to Monera "in the five-kingdom system"; hydrogen has 3 isotopes that "occur naturally"; Pluto's orbit overlaps "the orbit of which planet" (126553, keyed NEPTUNE); quarks came in 5 flavors "before the top quark was discovered in 1995". 125828 (about 18 earthquakes a year of magnitude 7 to 8) needed no change.
+- *"Not science", which rules 6 and 7 keep under Energy (9)*: 74804, 79266, 97517, 97528, 106506, 110853, 111554 and 114414 (Laika, now "the first animal to orbit the Earth"), and 112885. Ten more were copies in a practice set and now say so.
+- *"A repeat" in other words (9 of 15)*: only word-for-word mass copies and practice-set copies go (rules 4 and 5), so tournament questions that merely resemble another are back: 1432, 1869, 3696, 11842, 39703, 39817, 39819, 68681, 68684, with the fix their twin already had. Three stay out for another reason, now given (3586, 12119, 12156), two are practice-set copies, and one is a joke.
+- *Wrong reasons put right*: eight questions filed as "Not science" were really wrong or had no single right answer (101211, 105057, 30196 …).
+- *Left as the owner decided*: the 380 Energy trivia questions (rule 8). The other 122 dated questions ask for a share, a ranking, a price or a "current" holder that has changed or will.
+
 ## Project conventions and hard-won lessons
 
 - **Never trust file or folder names.** The FE!M 2025 Drive file "DE1.pdf" was internally "Round 6". The Moose folder held DAST files (its copies were later merged away in the duplicate audit). Lexington's "Round 8.pdf" carried a leftover "[ROUND 3]" header. Always confirm by content.

@@ -23,5 +23,7 @@
 {"i":12195,"m":21},
 {"i":12203,"m":30,"set":{"s":"chem","a.t":"1,2,3"}},
 {"i":12206,"m":33},
-{"i":12207,"m":34,"set":{"a.ax":["cp-"]}}]
+{"i":12207,"m":34,"set":{"a.ax":["cp-"]}}],
+[
+{"i":11842,"m":26,"set":{"q":"A 50 milliliter sample of phosphoric acid is fully neutralized by 30 mL of 3 molar sodium hydroxide. What is the molarity of the sample of the phosphoric acid?","a.t":"0.6"}}]
 ]

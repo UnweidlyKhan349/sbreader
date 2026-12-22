@@ -255,5 +255,7 @@
 {"i":43787,"m":36,"set":{"a.ax":["V"]}},
 {"i":43788,"m":37,"set":{"a.ax":["L-cysteine"]}},
 {"i":43789,"m":38,"set":{"q":"What is the name of the formula used for estimating the number of civilisations in the Milky Way capable of radio communication at a given instant?"}},
-{"i":43790,"m":39}]
+{"i":43790,"m":39}],
+[
+{"i":1869,"m":9,"set":{"q":"A seismometer 120 degrees away from an earthquake's epicenter will not detect any direct P waves. What process causes this to occur?"}}]
 ]

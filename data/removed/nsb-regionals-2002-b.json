@@ -21,7 +21,6 @@
 {"i":125640,"qt":"bonus","n":22,"s":"energy","f":"SA","q":"What are the five countries that currently produce the greatest amount of nuclear electric energy?","a":{"t":"USA, FRANCE, JAPAN, GERMANY AND RUSSIA"},"x":"Dated: the answer has changed or may change","pg":11}
 ]},
 {"rl": "Round 17", "r": 17, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round17a.pdf","q":[
-{"i":125643,"qt":"tossup","n":1,"s":"phys","f":"MC","q":"Which of the following particles has not yet been detected but is generally theorized to exist:","c":{"W":"fermionic hadrons","X":"gluons","Y":"Higgs boson","Z":"mesons"},"a":{"t":"Higgs boson","l":"Y"},"x":"Dated: the answer has changed or may change"},
 {"i":125644,"qt":"bonus","n":15,"s":"energy","f":"SA","q":"Order the following 4 countries from the lowest to the highest in energy consumption per capita in 1999: Russia, China, Japan, Germany","a":{"t":"CHINA, GERMANY, JAPAN, RUSSIA"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":8}
 ]}
 ]

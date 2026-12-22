@@ -23,5 +23,7 @@
 {"i":12195,"s":"bio","f":"SA","qt":"bonus","n":11,"q":"Chemically speaking, a phytochrome consists of a chromophore. The chromophore of plants is phytochromobilin and the chromophore of cyanobacteria is phycocyanobilin. What chromophore do red algae use?","a":{"t":"PHYCOCYANOBILIN"},"pg":6},
 {"i":12203,"s":"chem","f":"SA","qt":"tossup","n":16,"q":"Researchers at Oak Ridge National Lab are studying spectroscopic methods for analyzing chemical mixtures. By name or number, order the following 3 Carbon-hydrogen stretchings in terms of increasing IR wavenumber: 1) Alkane; 2) Alkene; 3) Alkyne.","a":{"t":"1,2,3"},"pg":8},
 {"i":12206,"s":"bio","f":"SA","qt":"bonus","n":17,"q":"Identify the forms of nitrogenous waste each of the following three animals excrete: 1) Yellow Bitterns; 2) Platyhelminthes; 3) Toads.","a":{"t":"URIC ACID, AMMONIA, UREA"},"pg":9},
-{"i":12207,"s":"chem","f":"SA","qt":"tossup","n":18,"q":"Ferrocene consists of a central iron cation sandwiched between two molecules of what anion?","a":{"t":"CYCLOPENTADIENYL ANION","ac":["CYCLOPENTADIENIDE"],"ax":["cp-"]},"pg":9}]}
+{"i":12207,"s":"chem","f":"SA","qt":"tossup","n":18,"q":"Ferrocene consists of a central iron cation sandwiched between two molecules of what anion?","a":{"t":"CYCLOPENTADIENYL ANION","ac":["CYCLOPENTADIENIDE"],"ax":["cp-"]},"pg":9}]},
+{"rl":"Round 1","r":1,"u":"https://lebot.djiang.xyz/packets/LexSciBowl/Round%201.pdf","q":[
+{"i":11842,"s":"chem","f":"SA","qt":"bonus","n":14,"q":"A 50 milliliter sample of phosphoric acid is fully neutralized by 30 mL of 3 molar sodium hydroxide. What is the molarity of the sample of the phosphoric acid?","a":{"t":"0.6"},"pg":7}]}
 ]

@@ -684,5 +684,7 @@
 {"i":55347,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":22,"q":"What is the magnitude of 1i+2j+10k?","a":true,"a.t":"√105","pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":55348,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":22,"q":"What is the cross product of 3i with i+j?","a":true,"a.t":"3k","pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":55349,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":23,"q":"Binary star systems exist because two stars are mutually orbiting around what center, a property of their system?","a":true,"a.t":"BARYCENTER","a.ac":["center of mass","barycentre","centre of mass"],"pg":7},"order":["s","f","qt","n","q","a","pg"]},
-{"i":55350,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":23,"q":"The Type 1a “Champagne Supernova” was exceptional because it resulted from a binary system including a massive white dwarf that exceeded what limit?","a":true,"a.t":"CHANDRASEKHAR LIMIT","a.ac":["chandrasekhar mass","chandrasekar limit"],"pg":7},"order":["s","f","qt","n","q","a","pg"]}]
+{"i":55350,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":23,"q":"The Type 1a “Champagne Supernova” was exceptional because it resulted from a binary system including a massive white dwarf that exceeded what limit?","a":true,"a.t":"CHANDRASEKHAR LIMIT","a.ac":["chandrasekhar mass","chandrasekar limit"],"pg":7},"order":["s","f","qt","n","q","a","pg"]}],
+[
+{"i":3696,"m":9,"set":{"q":"The SI definition of Kelvin was defined until 2019 by setting which of the following properties of water equal to a fixed value?","a.t":"TRIPLE POINT"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}]
 ]

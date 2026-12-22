@@ -30,7 +30,7 @@
 {"i":96297,"s":"phys","f":"MC","qt":"tossup","n":5,"q":"What is the theoretical limit of the efficiency of a single-crystal single-junction cell in a photovoltaic system?","c":{"W":"9 percent","X":"29 percent","Y":"79 percent","Z":"99 percent"},"a":{"t":"29 percent","l":"X"},"x":"Also asked in NESB, where it is played (question 19620)"}
 ]},
 {"rl": "Energy", "r": null, "u": "https://scibowldb.com/tossup/6455","q":[
-{"i":96299,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"What state in the United States has the most nuclear power plants?","c":{"W":"New York","X":"Illinois","Y":"Pennsylvania","Z":"South Carolina"},"a":{"t":"Illinois","l":"X"},"x":"Not science (practice-set rule)"}
+{"i":96299,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"What state in the United States has the most nuclear power plants?","c":{"W":"New York","X":"Illinois","Y":"Pennsylvania","Z":"South Carolina"},"a":{"t":"Illinois","l":"X"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 91999)"}
 ]},
 {"rl": "Energy", "r": null, "u": "https://scibowldb.com/bonus/6455","q":[
 {"i":93201,"s":"energy","f":"MC","qt":"bonus","n":8,"q":"What percent of U.S. electricity is generated from nuclear power?","c":{"W":"5%","X":"10%","Y":"20%","Z":"45%"},"a":{"t":"20%","l":"Y"},"x":"Dated: the answer has changed or may change"}

@@ -7,6 +7,11 @@
 
      node tools/restore-fixed-2026-12-22.js
 
+   and for the second batch, the questions left out as dated, "not science"
+   or a repeat, read later the same day:
+
+     node tools/restore-fixed-2026-12-22.js restore-dated-2026-12-22.json
+
    tools/restore-fixed-2026-12-22.json holds what changes:
      restore  id -> the fields that differ from the removed record (`q` the
               question, `c` the choices, `a` the whole answer, `s` the
@@ -29,7 +34,7 @@ const wording = require('./packet-wording.js');
 const ROOT = path.join(__dirname, '..');
 const REMOVED = path.join(ROOT, 'data', 'removed');
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
-const { restore, add, copies, reasons } = readJson(path.join(__dirname, 'restore-fixed-2026-12-22.json'));
+const { restore, add, copies, reasons } = readJson(path.join(__dirname, process.argv[2] || 'restore-fixed-2026-12-22.json'));
 const meta = readJson(path.join(ROOT, 'data', 'meta.json'));
 const nameOf = new Map(meta.tournaments.map((t) => [t.slug, t.name]));
 
@@ -105,6 +110,7 @@ for (const rec of back) {
   if (rec.c && !before.get(rec.i).c) { delete entry.q; delete entry.c; delete entry.l; delete have.q; }
   if (have.al != null) for (const k of ['l', 't', 'ac', 'rj']) delete entry[k];
   const now = { ...entry, ...have };
+  for (const k of Object.keys(now)) if (JSON.stringify(now[k]) === JSON.stringify(is[k])) delete now[k];
   if (Object.keys(now).length) all.get(rec.ts)[rec.i] = now; else delete all.get(rec.ts)[rec.i];
 }
 // These held another tournament's question of the same shape, not the

@@ -793,5 +793,7 @@
 {"i":1856,"s":"math","f":"MC","qt":"tossup","n":22,"q":"What is the most common sum of the top numbers on four fair dice?","a":{"t":"14","l":"Y"},"c":{"W":"10","X":"11","Y":"14","Z":"21"},"pg":10},
 {"i":1857,"s":"math","f":"MC","qt":"bonus","n":22,"q":"Consider a dartboard made of 20 equally sized sectors, labeled with the numbers 1 through 20. A dart is thrown randomly at the board. What is the chance that it hits a sector numbered with a prime number, as a fraction reduced to lowest terms?","a":{"t":"2/5","l":"X"},"c":{"W":"1/2","X":"2/5","Y":"3/10","Z":"1/4"},"pg":10},
 {"i":1858,"s":"ess","f":"SA","qt":"tossup","n":23,"q":"What is the term for a mountain that is formed by the glacial weathering of the rocks around it?","a":{"t":"HORN","ax":["glacial horn","pyramidal peak","horn peak"]},"pg":10},
-{"i":1859,"s":"ess","f":"SA","qt":"bonus","n":23,"q":"What type of moraine was deposited at the terminus of a glacier?","a":{"t":"END MORAINE","ac":["terminal moraine"]},"pg":11}]}
+{"i":1859,"s":"ess","f":"SA","qt":"bonus","n":23,"q":"What type of moraine was deposited at the terminus of a glacier?","a":{"t":"END MORAINE","ac":["terminal moraine"]},"pg":11}]},
+{"rl":"Copy of Copy of DE—8","r":8,"u":"https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%948.pdf","q":[
+{"i":1432,"s":"math","f":"SA","qt":"bonus","n":4,"q":"Use Bayes Theorem to answer the following scenario. The Art Competition has entries from three painters: Pam, Pia and Pablo. Pam put in 15 paintings, 4% of her works have won First Prize. Pia put in 5 paintings, 6% of her works have won First Prize. Pablo put in 10 paintings, 3% of his works have won First Prize. What is the chance that Pam wins first place?","a":{"t":"50%"},"pg":3}]}
 ]

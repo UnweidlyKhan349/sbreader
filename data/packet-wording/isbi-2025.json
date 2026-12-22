@@ -385,8 +385,8 @@
 "68678":{"al":"Y) 2 [RE]"},
 "68679":{"al":"Y) 1/2 [RE]"},
 "68680":{"al":"W) LOWER pKa CORRESPONDS TO A WEAKER CONJUGATE BASE [EC]"},
-"68681":{"al":"Y) 5.06 [EC]"},
+"68681":{"c":{"W":"4.23","X":"4.78","Y":"5.06","Z":"5.49"},"al":"Y) 5.06 [EC]"},
 "68683":{"c":{"W":"Succinate Dehydrogenase","X":"Aconitase [ay-con-itase]","Y":"Fumarase [few-muh-race]","Z":"Citrate Synthase"}},
-"68684":{"al":"URANIUM-235 and LEAD-206 (order doesn’t matter, numbers do) [RE]"},
+"68684":{"q":"Zircon crystals are particularly useful in geologic dating due to their extremely old age. What are the two primary isotopes used in radiometrically dating zircon crystals?","al":"URANIUM-235 and LEAD-206 (order doesn’t matter, numbers do) [RE]"},
 "68685":{"al":"GROUNDING LINE [RE]"}
 }

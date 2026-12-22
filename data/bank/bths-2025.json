@@ -255,5 +255,7 @@
 {"i":43787,"s":"bio","f":"SA","qt":"tossup","n":20,"q":"In sickle cell anemia, what amino acid replaces glutamic acid at the sixth position of the beta-chain?","a":{"t":"VALINE","ax":["V"]}},
 {"i":43788,"s":"bio","f":"SA","qt":"bonus","n":20,"q":"All of the essential amino acids are in the s-configuration except which one?","a":{"t":"CYSTEINE","ax":["L-cysteine"]}},
 {"i":43789,"s":"ess","f":"SA","qt":"tossup","n":21,"q":"What is the name of the formula used for estimating the number of civilisations in the Milky Way capable of radio communication at a given instant?","a":{"t":"Drake Equation"}},
-{"i":43790,"s":"ess","f":"SA","qt":"bonus","n":21,"q":"What is the name of the supernova remnant designated Messier 1 and is in the constellation Taurus?","a":{"t":"Crab Nebula","ac":["M1","NGC 1952","Taurus A"]}}]}
+{"i":43790,"s":"ess","f":"SA","qt":"bonus","n":21,"q":"What is the name of the supernova remnant designated Messier 1 and is in the constellation Taurus?","a":{"t":"Crab Nebula","ac":["M1","NGC 1952","Taurus A"]}}]},
+{"rl":"2025 BTHS Fall Invitational Packet Release","r":null,"u":"https://lebot.djiang.xyz/packets/BTHS-2025/2025%20BTHS%20Fall%20Invitational%20Packet%20Release.pdf","q":[
+{"i":1869,"s":"ess","f":"SA","qt":"bonus","n":5,"q":"A seismometer 120 degrees away from an earthquake's epicenter will not detect any direct P waves. What process causes this to occur?","a":{"t":"Refraction"},"pg":3}]}
 ]

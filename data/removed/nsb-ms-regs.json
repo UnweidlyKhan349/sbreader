@@ -27,8 +27,7 @@
 {"i":82115,"s":"energy","f":"MC","qt":"tossup","n":11,"q":"Which of the following is closest to the percentage of the electricity in the United States that is generated from wind?","a":{"t":"4","l":"W"},"c":{"W":"4","X":"10","Y":"16","Z":"22"},"pg":6,"x":"Dated: the answer has changed or may change"}
 ]},
 {"rl": "Set 1 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round03.pdf","q":[
-{"i":74784,"s":"energy","f":"MC","qt":"tossup","n":3,"q":"Which of the following does the prefix \"ambi\" mean, as in the word ambidextrous:","a":{"t":"both","l":"X"},"c":{"W":"equal","X":"both","Y":"neither","Z":"always"},"pg":2,"x":"Energy trivia left out on December 13, 2026 (owner rule): bare vocabulary prefix from a weak middle-school set"},
-{"i":74804,"s":"energy","f":"SA","qt":"bonus","n":13,"q":"What state in the U.S. has the largest continuous system of mangroves in the world?","a":{"t":"FLORIDA"},"pg":7,"x":"Not science (place-name geography or minor history)"}
+{"i":74784,"s":"energy","f":"MC","qt":"tossup","n":3,"q":"Which of the following does the prefix \"ambi\" mean, as in the word ambidextrous:","a":{"t":"both","l":"X"},"c":{"W":"equal","X":"both","Y":"neither","Z":"always"},"pg":2,"x":"Energy trivia left out on December 13, 2026 (owner rule): bare vocabulary prefix from a weak middle-school set"}
 ]},
 {"rl": "Set 10 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-10/3A_MS_Reg_2016.pdf","q":[
 {"i":81386,"s":"energy","f":"SA","qt":"tossup","n":8,"q":"If you were to design an experiment to see how high a ball bounces in response to the height from which it is dropped, what would be your independent variable?","a":{"t":"HEIGHT FROM WHICH IT IS DROPPED","ac":["drop height","height of drop"],"rj":["HEIGHT"]},"pg":4,"x":"Energy trivia left out on December 13, 2026 (owner rule): marked remove by the owner"}
@@ -50,9 +49,6 @@
 ]},
 {"rl": "Set 2 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-2/sample_questions_r5.pdf","q":[
 {"i":75689,"s":"energy","f":"SA","qt":"tossup","n":9,"q":"In order from the beginning, what are the first 5 letters of the Greek alphabet?","a":{"t":"alpha, beta, gamma, delta, epsilon"},"pg":5,"x":"Energy trivia left out on December 13, 2026 (owner rule): Greek alphabet letters, no science"}
-]},
-{"rl": "Set 7 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-7/MS_Round-5.pdf","q":[
-{"i":79266,"s":"energy","f":"SA","qt":"tossup","n":16,"q":"What state leads the U.S. in crude oil production and accounts for about one quarter of total U.S. production?","a":{"t":"TEXAS"},"pg":8,"x":"Not science (trivia)"}
 ]},
 {"rl": "Set 8 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-5-A.pdf","q":[
 {"i":79956,"s":"energy","f":"SA","qt":"tossup","n":4,"q":"The prime meridian is the line of what degree longitude?","a":{"t":"0","ac":["0 DEGREES LONGITUDE"]},"pg":2,"x":"Energy trivia left out on December 13, 2026 (owner rule): bare prime meridian fact"}
