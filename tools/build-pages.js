@@ -55,12 +55,11 @@ function packetBody(t, p, n) {
   let html = heading(`Packet ${n} (${escapeHtml(p.label)}) of <a href="sets/${encodeURIComponent(t.slug)}/">${escapeHtml(t.name)}</a>:`)
     + SBData.packetSourceHTML(p);
   html += p.questions.map((q, i) => {
-    const a = q.answer || {};
     return '<div class="packet-question">'
-      + `<div class="q-text">${escapeHtml(String(q.num || i + 1))}. ${SBData.readoutHTML(q)}</div>`
+      + `<div class="q-text">${escapeHtml(String(q.num || i + 1))}. ${SBData.packetReadoutHTML(q)}</div>`
       + (q.visual ? figures(q) : '')
-      + (q.choices ? `<div>${['W', 'X', 'Y', 'Z'].filter((L) => q.choices[L]).map((L) => `${L}) ${SBData.renderMathHTML(q.choices[L])}`).join('<br>')}</div>` : '')
-      + `<div>ANSWER: ${SBData.answerLineHTML(SBData.answerDisplayText(q), a.letter, SBData.shownAccepts(a), a.reject).replace(/^Answer: /, '')}</div>`
+      + (q.choices ? `<div>${SBData.packetChoicesHTML(q)}</div>` : '')
+      + `<div>${SBData.packetAnswerHTML(q)}</div>`
       + '</div>';
   }).join('<hr>');
   return html;
@@ -136,7 +135,7 @@ function build(outDir) {
     const printedFile = path.join(ROOT, 'data', 'packet-subjects', t.slug + '.json');
     const printed = fs.existsSync(printedFile) ? JSON.parse(fs.readFileSync(printedFile, 'utf8')) : {};
     packets.forEach((p) => SBData.applyPacketSubjects(p.questions, printed));
-    // And the packets' wording where the bank changed a question's words.
+    // And the packets' wording.
     const wordingFile = path.join(ROOT, 'data', 'packet-wording', t.slug + '.json');
     if (fs.existsSync(wordingFile)) packets.forEach((p) => SBData.applyPacketWording(p.questions, JSON.parse(fs.readFileSync(wordingFile, 'utf8'))));
     const dir = path.join(outDir, 'sets', t.slug);

@@ -514,10 +514,8 @@
 [
 {"i":70214,"m":19,"set":{"a.ax":["5/sqrt(119)","5/√119"]}},
 {"i":70215,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":70216,"m":31,"set":{"q":"Consider the reaction in the Haber-Bosch process, N2 + 3H2 → 2NH3. Identify all of the following three changes that would shift the reaction to the right. 1. Addition of NH3, 2. Increase in pressure, 3. Increase in temperature"}}],
-[
-{"i":70217,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":20,"q":"How many perfect cube divisors does 12^22 have?","a":true,"a.t":"120"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":70216,"m":31,"set":{"q":"Consider the reaction in the Haber-Bosch process, N2 + 3H2 → 2NH3. Identify all of the following three changes that would shift the reaction to the right. 1. Addition of NH3, 2. Increase in pressure, 3. Increase in temperature"}},
+{"i":70217,"m":39,"set":{"q":"How many perfect cube divisors does 12^22 have?"}},
 {"i":70218,"m":44,"set":{"q":"Alzheimer's disease is mainly caused by the buildup of beta-amyloid plaques and what other general class of proteins?"}}],
 [
 {"i":70219,"m":7}],
@@ -555,10 +553,8 @@
 {"i":70248,"m":21}],
 [
 {"i":70250,"m":8},
-{"i":70251,"m":9,"set":{"q":"If r and s are the roots of the polynomial x^2 - 5x - 15, what is the value of r^2 + s^2?"}}],
-[
-{"i":70252,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":7,"q":"What is the pH of a 0.1 molar solution of hydroiodic acid?","a":true,"a.t":"1"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":70251,"m":9,"set":{"q":"If r and s are the roots of the polynomial x^2 - 5x - 15, what is the value of r^2 + s^2?"}},
+{"i":70252,"m":12,"set":{"q":"What is the pH of a 0.1 molar solution of hydroiodic acid?"}},
 {"i":70253,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70254,"m":33,"set":{"s":"phys","a.ax":["quantum superposition"]}},
 {"i":70255,"m":39,"set":{"q":"Assuming g is 10 m/s^2, what is the absolute difference in pressure in Pascals between the surface and a point 6 meters below the surface in a fluid with density 500 kg/m^3?"}},

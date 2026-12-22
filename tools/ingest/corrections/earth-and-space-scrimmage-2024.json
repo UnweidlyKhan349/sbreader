@@ -21,17 +21,13 @@
 {"i":44324,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":19,"q":"What relationship is used to calculate the distance to galaxies by comparing their rotational velocity and absolute magnitude?","a":true,"a.t":"Tully-Fisher relation"},"order":["s","f","qt","n","q","a"]},
 {"i":44325,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":44326,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":1,"q":"The circular restricted three-body problem involves two primary bodies that orbit circularly about their common center of mass and a third body that has negligible mass. At how many points in this system does the net force on the third body equal zero?","a":true,"a.t":"5"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":44327,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":2,"q":"Atira, Apollo, and Amor are all types of which of the following sub-planetary bodies?","c":true,"c.W":"Asteroids","c.X":"Comets","c.Y":"Dwarf planets","c.Z":"Moons","a":true,"a.t":"Asteroids","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":44326,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":1,"q":"The circular restricted three-body problem involves two primary bodies that orbit circularly about their common center of mass and a third body that has negligible mass. At how many points in this system does the net force on the third body equal zero?","a":true,"a.t":"5"},"order":["s","f","qt","n","q","a"]},
+{"i":44327,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":2,"q":"Atira, Apollo, and Amor are all types of which of the following sub-planetary bodies?","c":true,"c.W":"Asteroids","c.X":"Comets","c.Y":"Dwarf planets","c.Z":"Moons","a":true,"a.t":"Asteroids","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":44328,"m":0},
 {"i":44329,"m":1,"set":{"a.ac":["Basal sliding","anything with “basal”"]}},
 {"i":44330,"m":2},
-{"i":44331,"m":3}],
-[
-{"i":44332,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":8,"q":"A Hubble classification of S0 denotes what type of galaxy, which possesses elements of both elliptical and spiral galaxies?","a":true,"a.t":"Lenticular"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":44331,"m":3},
+{"i":44332,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":8,"q":"A Hubble classification of S0 denotes what type of galaxy, which possesses elements of both elliptical and spiral galaxies?","a":true,"a.t":"Lenticular"},"order":["s","f","qt","n","q","a"]},
 {"i":44333,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":44334,"m":5},
 {"i":44335,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -72,10 +68,8 @@
 {"i":44367,"m":0},
 {"i":44368,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":4,"q":"Order the following three gases in terms of increasing concentration in Venus’s atmosphere: 1) Nitrogen; 2) Carbon dioxide; 3) Sulfur dioxide.","a":true,"a.t":"3, 1, 2"},"order":["s","f","qt","n","q","a"]},
 {"i":44369,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":44370,"m":2,"set":{"a.ax":["darcy's equation"]}}],
-[
-{"i":44371,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":7,"q":"Identify all of the following three epochs of the early universe in which the electromagnetic and weak forces were unified: 1) Planck epoch; 2) Inflation; 3) Recombination.","a":true,"a.t":"1 and 2"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":44370,"m":2,"set":{"a.ax":["darcy's equation"]}},
+{"i":44371,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":7,"q":"Identify all of the following three epochs of the early universe in which the electromagnetic and weak forces were unified: 1) Planck epoch; 2) Inflation; 3) Recombination.","a":true,"a.t":"1 and 2"},"order":["s","f","qt","n","q","a"]},
 {"i":44372,"m":3},
 {"i":44373,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":9,"q":"For a satellite orbiting Earth, what is the ratio of the kinetic energy needed to maintain a stable orbit around the planet to the minimum kinetic energy needed to escape the planet’s gravity entirely?","a":true,"a.t":"1:2","a.ac":["0.5"],"a.rj":["2:1"]},"order":["s","f","qt","n","q","a"]},
 {"i":44374,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -98,10 +92,8 @@
 {"i":44390,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":6,"q":"Two stars have a difference in apparent magnitude of 10. If they have the same absolute magnitude, what is the ratio between the distance from the larger star to the distance from the smaller star?","a":true,"a.t":"100:1","a.ac":["100"]},"order":["s","f","qt","n","q","a"]},
 {"i":44391,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":7,"q":"In white dwarfs, gravitational collapse does not occur due to the presence of what balancing force?","a":true,"a.t":"Electron degeneracy","a.ac":["electron degeneracy pressure"]},"order":["s","f","qt","n","q","a"]},
 {"i":44392,"m":2,"set":{"a.ax":["effluent stream"]}},
-{"i":44393,"m":3,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":44394,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":10,"q":"What metamorphic facies is best characterized by a mineral assemblage composed of albite, epidote, and chlorite?","a":true,"a.t":"Greenschist"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":44393,"m":3,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":44394,"m":4},
 {"i":44395,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":11,"q":"Which of the following best explains why stars with masses greater than 2.5 solar masses rarely undergo a helium flash?","c":true,"c.W":"Larger stars fuse via the CNO cycle instead of the triple-alpha process","c.X":"Larger stars evolve too slowly to reach the helium flash stage","c.Y":"Larger stars lack helium in the core due to strong convection cycles","c.Z":"Larger stars burn helium before developing a degenerate core","a":true,"a.t":"Larger stars burn helium before developing a degenerate core","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":44396,"m":5},
 {"i":44397,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -186,10 +178,8 @@
 {"i":44473,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":5,"q":"A planet travels in a circular orbit around a star. If the star’s mass is suddenly halved, which of the following best describes the new path of the planet?","c":true,"c.W":"Circular","c.X":"Elliptical","c.Y":"Parabolic","c.Z":"Hyperbolic","a":true,"a.t":"Parabolic","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":44474,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":5,"q":"Large asteroid collisions are thought to have created what families of asteroids, which are grouped together because they share similar proper orbital elements like their eccentricity and semimajor axis?","a":true,"a.t":"Hirayama families"},"order":["s","f","qt","n","q","a"]},
 {"i":44475,"m":6,"set":{"a.ax":["dolerite"]}},
-{"i":44476,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":44477,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":7,"q":"Carl the frog hops into a gossan deposit. When mining out this deposit, he encounters a pyrite layer above the water table. Which of the following minerals should Carl NOT expect to find below the water table of this gossan deposit?","c":true,"c.W":"Goethite","c.X":"Bornite","c.Y":"Chalcopyrite","c.Z":"Marcasite","a":true,"a.t":"Goethite","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":44476,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":44477,"m":8,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":44478,"m":9},
 {"i":44479,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":8,"q":"Order the following three layers of Jupiter’s atmosphere from highest to lowest elevation: 1) Ammonium ice; 2) Ammonium hydrosulfide ice; 3) Water ice.","a":true,"a.t":"1, 2, 3"},"order":["s","f","qt","n","q","a"]},
 {"i":44480,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":8,"q":"A spacecraft travels 4 light-years at 0.8 times the speed of light from Earth to Alpha Centauri. How long, in years, would the journey appear to take to someone onboard the spacecraft?","a":true,"a.t":"3"},"order":["s","f","qt","n","q","a"]},
@@ -197,7 +187,7 @@
 {"i":44482,"m":11},
 {"i":44483,"m":12,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":44484,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":44485,"m":2,"set":{"n":11,"q":"Which of the following statements is INCORRECT regarding Martian terrain?","c.W":"The Martian surface is primarily composed of tholeiitic basalt","c.X":"Dark streaks are common along steep crater slopes","c.Y":"The dark southern plains are likely the remnants of a large impact crater","c.Z":"Valles Marineris formed due to the thickening of the Tharsis Bulge","a.t":"The dark southern plains are likely the remnants of a large impact crater","a.l":"Y"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":44485,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":11,"q":"Which of the following statements is INCORRECT regarding Martian terrain?","c":true,"c.W":"The Martian surface is primarily composed of tholeiitic basalt","c.X":"Dark streaks are common along steep crater slopes","c.Y":"The dark southern plains are likely the remnants of a large impact crater","c.Z":"Valles Marineris formed due to the thickening of the Tharsis Bulge","a":true,"a.t":"The dark southern plains are likely the remnants of a large impact crater","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":44486,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":11,"q":"Which of the following statements is INCORRECT regarding gamma-ray bursts?","c":true,"c.W":"The majority of gamma-ray bursts are classified as long gamma-ray bursts","c.X":"Collapse along a star’s equatorial region due to differential rotation can create gamma-ray bursts","c.Y":"Long gamma-ray bursts are most commonly formed by star collapse or star formation","c.Z":"Short gamma-ray bursts produce the strongest radiation afterglows","a":true,"a.t":"Short gamma-ray bursts produce the strongest radiation afterglows","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":44487,"m":14},
 {"i":44488,"m":15,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -227,10 +217,8 @@
 {"i":44512,"m":11},
 {"i":44513,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":10,"q":"What theorem states that all black hole solutions of the Einstein-Maxwell equations can be defined solely by their mass, charge, and angular momentum?","a":true,"a.t":"No-hair theorem"},"order":["s","f","qt","n","q","a"]},
 {"i":44514,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":10,"q":"Identify all of the following three statements that are TRUE regarding stellar types: 1) O-type stars have the lowest average temperature; 2) A-type stars typically have the strongest Balmer lines; 3) G-type stars typically have strong ionized calcium lines.","a":true,"a.t":"2 and 3"},"order":["s","f","qt","n","q","a"]},
-{"i":44515,"m":12,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":44516,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":11,"q":"Order the following three layers of the Bouma sequence in terms of increasing depth from the surface: 1) Planar-laminated sandstone; 2) Ungraded mudstone 3) Ripple-laminated sandstone.","a":true,"a.t":"2, 3, 1"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":44515,"m":12,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":44516,"m":13},
 {"i":44517,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":12,"q":"What class of organic polymer-like molecules, formed from various atmospheric reactions, are responsible for the reddish coloring of Titan’s atmosphere and the surfaces of Europa and Pluto?","a":true,"a.t":"Tholins"},"order":["s","f","qt","n","q","a"]},
 {"i":44518,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":12,"q":"In hexahedrite iron meteorites, shock-induced deformation of kamacite crystals can create what characteristic surface features?","a":true,"a.t":"Neumann lines","a.ac":["Neumann bands"]},"order":["s","f","qt","n","q","a"]},
 {"i":44519,"m":14},

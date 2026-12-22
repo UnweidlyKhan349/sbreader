@@ -577,9 +577,8 @@
 {"i":51621,"s":"math","f":"MC","qt":"bonus","n":6,"q":"Which of the following points is a critical point of the function f(x, y) = x^2 + y^2 + 3x + 6y?","a":{"t":"(−3/2, −3)","l":"Z"},"c":{"W":"(1, 2)","X":"(−1, −2)","Y":"(3/2, 3)","Z":"(−3/2, −3)"},"pg":6}]},
 {"rl":"round11","r":11,"u":"https://lebot.djiang.xyz/packets/MIT-2020/round11.pdf","q":[
 {"i":51622,"s":"math","f":"MC","qt":"tossup","n":13,"q":"What is the largest possible real domain of the following function: f(x) = sin(x)/ln(x)?","a":{"t":"(0, 1) ∪ (1, ∞)","l":"Z"},"c":{"W":"(−∞, ∞)","X":"(0, ∞)","Y":"(1, ∞)","Z":"(0, 1) ∪ (1, ∞)"},"pg":13}]},
-{"rl":"round1","r":1,"u":"https://drive.google.com/drive/folders/15dr9C2tDSBGW0M-oJDU8qrxg0qpZ22MR","q":[
-{"i":70502,"s":"chem","f":"MC","qt":"tossup","n":6,"q":"You have an unknown acid with pKa of 5. What is the pH of a 0.1 molar solution of this acid?","a":{"t":"3","l":"Y"},"c":{"W":"1","X":"2","Y":"3","Z":"4"}}]},
 {"rl":"round1","r":1,"u":"https://lebot.djiang.xyz/packets/MIT-2020/round1.pdf","q":[
+{"i":70502,"s":"chem","f":"MC","qt":"tossup","n":6,"q":"You have an unknown acid with pKa of 5. What is the pH of a 0.1 molar solution of this acid?","a":{"t":"3","l":"Y"},"c":{"W":"1","X":"2","Y":"3","Z":"4"},"pg":5},
 {"i":70503,"s":"chem","f":"SA","qt":"bonus","n":8,"q":"Researchers in the Jarillo-Herrero group at MIT have discovered that rotating adjacent sheets of graphene in a graphene lattice can change the electronic properties of the lattice. What is the main force that holds graphene sheets together?","a":{"t":"Van der Waals","ac":["London dispersion"]},"pg":7}]},
 {"rl":"round10","r":10,"u":"https://lebot.djiang.xyz/packets/MIT-2020/round10.pdf","q":[
 {"i":70511,"s":"bio","f":"MC","qt":"bonus","n":21,"q":"Transcription factors can often be split into DNAbinding and activation domains. Scientists exploit this fact to study protein interactions in which of the following assays?","a":{"t":"Yeast two-hybrid","l":"Y"},"c":{"W":"ChIP-seq","X":"Proximity ligation","Y":"Yeast two-hybrid","Z":"Phage display"},"pg":18},
@@ -613,9 +612,8 @@
 {"i":70548,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"Given that ammonia has a Kb of 2 × 10^-5, when equal volumes of an 0.4 molar ammonia solution and 0.4 molar HCl solution are reacted, to one significant figure, what is the pH of the resulting solution?","a":{"t":"5","ax":["5.0"]},"pg":2},
 {"i":70549,"s":"math","f":"SA","qt":"tossup","n":14,"q":"What is the slope of a line with y-intercept of 3 that goes through the point (4, 1)?","a":{"t":"−1/2"},"pg":11},
 {"i":70550,"s":"bio","f":"MC","qt":"tossup","n":15,"q":"Which of the following animals would exhibit a pulmocutaneous circuit?","a":{"t":"Amphibians","l":"Z"},"c":{"W":"Mammals","X":"Reptiles","Y":"Birds","Z":"Amphibians"},"pg":11}]},
-{"rl":"round8","r":8,"u":"https://drive.google.com/drive/folders/15dr9C2tDSBGW0M-oJDU8qrxg0qpZ22MR","q":[
-{"i":70551,"s":"math","f":"SA","qt":"bonus","n":2,"q":"Find the roots of the quartic equation x^4 + 2x^3 + 2x^2 + 2x + 1 = 0.","a":{"t":"−1, i, −i","ax":["-1, +-i"]}}]},
 {"rl":"round8","r":8,"u":"https://lebot.djiang.xyz/packets/MIT-2020/round8.pdf","q":[
+{"i":70551,"s":"math","f":"SA","qt":"bonus","n":2,"q":"Find the roots of the quartic equation x^4 + 2x^3 + 2x^2 + 2x + 1 = 0.","a":{"t":"−1, i, −i","ax":["-1, +-i"]},"pg":2},
 {"i":70552,"s":"bio","f":"MC","qt":"tossup","n":4,"q":"Antidepressant medications such as fluoxetine (Prozac) and sertraline (Zoloft) work by which of the following mechanisms?","a":{"t":"Selective serotonin reuptake inhibition","l":"Y"},"c":{"W":"Monoamine oxidase inhibition","X":"N-methyl-D-aspartate receptor antagonism","Y":"Selective serotonin reuptake inhibition","Z":"Serotonin-norepinephrine reuptake inhibition"},"pg":3}]},
 {"rl":"round8","r":8,"u":"https://drive.google.com/file/d/1QisSQa4_8syc_3gkvSUIDXKkZ0hVi9wQ/view","q":[
 {"i":70554,"s":"math","f":"SA","qt":"tossup","n":10,"q":"What is the limit, as x approaches 0, of cos(x)/(x + 1)?","a":{"t":"1"}}]},

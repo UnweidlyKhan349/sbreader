@@ -368,9 +368,8 @@
 {"i":70679,"s":"phys","f":"MC","qt":"tossup","n":19,"q":"A car's position is defined by x(t) = t^3 - 3t^2 + 8t - 9. How fast is the car accelerating at time t = 3?","a":{"t":"12","l":"W"},"c":{"W":"12","X":"15","Y":"17","Z":"20"},"pg":10}]},
 {"rl":"Round 4","r":4,"u":"https://drive.google.com/file/d/1kXSA134o21vw0KLKoRAFXE6kYW6tPW3T/view","q":[
 {"i":70680,"s":"math","f":"SA","qt":"bonus","n":1,"q":"Evaluate the integral from -π/2 to π/2 of sin(|x|).","a":{"t":"2"}}]},
-{"rl":"Round 4","r":4,"u":"https://drive.google.com/drive/folders/1Kdss_MJHBrtIOfvzkrA7aPzyPtSaa6lr","q":[
-{"i":70681,"s":"ess","f":"SA","qt":"tossup","n":2,"q":"What outer region of the solar system is the source of long-period comets?","a":{"t":"OORT CLOUD","ac":["ÖPIK-OORT CLOUD"]}}]},
 {"rl":"Round 4","r":4,"u":"https://lebot.djiang.xyz/packets/Cast/Round%204.pdf","q":[
+{"i":70681,"s":"ess","f":"SA","qt":"tossup","n":2,"q":"What outer region of the solar system is the source of long-period comets?","a":{"t":"OORT CLOUD","ac":["ÖPIK-OORT CLOUD"]},"pg":1},
 {"i":70682,"s":"math","f":"SA","qt":"tossup","n":7,"q":"How many distinct complex roots of the equation x^64 - x^32 = 0 are there?","a":{"t":"33"},"pg":4},
 {"i":70683,"s":"math","f":"SA","qt":"bonus","n":7,"q":"Centennial High School’s football team has a record of 12-24. After Brandon joins the team, they have a 75% chance of winning. What is the probability that the team will win at least 2 of the next 5 games?","a":{"t":"63/64"},"pg":4},
 {"i":70685,"s":"phys","f":"SA","qt":"tossup","n":12,"q":"If a particle with mass 1 kg is at the point (0,0) on the xy-plane, moving in the positive x direction with velocity 10 meters per second, and it feels a force with magnitude 5 Newtons in the positive y direction, what will be its position after 10 seconds?","a":{"t":"(100, 250)"},"pg":6},
@@ -395,10 +394,9 @@
 {"i":70702,"s":"phys","f":"SA","qt":"bonus","n":15,"q":"The rotational inertia about the z-axis of a uniform rod of mass M and length L set along the x-axis, with one end on the origin, is ⅓*ML^2. What is the moment of inertia of a rod of mass 3 kg and length 4 meters about an axis parallel to the z-axis passing through the middle of the rod?","a":{"t":"4","ax":["4 kg m^2"]},"pg":8},
 {"i":70703,"s":"math","f":"SA","qt":"bonus","n":16,"q":"How many edges must be removed from K6, the complete graph on six vertices to leave a graph without any copies of K4, the complete graph on four vertices?","a":{"t":"3"},"pg":8},
 {"i":70704,"s":"ess","f":"MC","qt":"bonus","n":23,"q":"Due to the high penetration of x-rays, the Chandra X- Ray Observatory makes use of which of the following types of mirrors?","a":{"t":"Parabolic","l":"X"},"c":{"W":"Spherical","X":"Parabolic","Y":"Hyperbolic","Z":"Planar"},"pg":12}]},
-{"rl":"Round 8","r":8,"u":"https://drive.google.com/drive/folders/1Kdss_MJHBrtIOfvzkrA7aPzyPtSaa6lr","q":[
-{"i":70706,"s":"math","f":"SA","qt":"bonus","n":3,"q":"Given a_0 = 69 and a_n satisfies the recurrence a_(n+1) = √(−9 + 6a_n), what is the limit as n approaches infinity of a_n?","a":{"t":"3"}},
-{"i":70707,"s":"ess","f":"SA","qt":"bonus","n":10,"q":"A gas cloud emits light at a frequency of 1.07 × 10^10 Hz. If the light is observed to have a frequency of 1.00 × 10^10 Hz from earth, how far away is the gas cloud, in megaparsecs to 1 significant figure?","a":{"t":"300","ax":["3e2"]}}]},
 {"rl":"Round 8","r":8,"u":"https://lebot.djiang.xyz/packets/Cast/Round%208.pdf","q":[
+{"i":70706,"s":"math","f":"SA","qt":"bonus","n":3,"q":"Given a_0 = 69 and a_n satisfies the recurrence a_(n+1) = √(−9 + 6a_n), what is the limit as n approaches infinity of a_n?","a":{"t":"3"},"pg":2},
+{"i":70707,"s":"ess","f":"SA","qt":"bonus","n":10,"q":"A gas cloud emits light at a frequency of 1.07 × 10^10 Hz. If the light is observed to have a frequency of 1.00 × 10^10 Hz from earth, how far away is the gas cloud, in megaparsecs to 1 significant figure?","a":{"t":"300","ax":["3e2"]},"pg":5},
 {"i":70708,"s":"bio","f":"SA","qt":"tossup","n":18,"q":"What chromosome can the mutation causing Prader-Willi Syndrome be located on?","a":{"t":"15","ax":["chromosome 15"]},"pg":9}]},
 {"rl":"Round 8","r":8,"u":"https://drive.google.com/file/d/1l8qQ1nDMqTZU63fzjyQgo9uWAu--9Aj5/view","q":[
 {"i":70709,"s":"math","f":"SA","qt":"tossup","n":21,"q":"What is the sum from i = 0 to 11 of (-1)^i* (11 choose i)","a":{"t":"0"}}]},
@@ -410,10 +408,8 @@
 {"i":70714,"s":"bio","f":"SA","qt":"tossup","n":4,"q":"Researchers at Argonne National Laboratory are studying deextinction. What was the first ever species to be made de-extinct through stem cells?","a":{"t":"PYRENEAN IBEX"},"pg":2},
 {"i":70715,"s":"bio","f":"SA","qt":"bonus","n":4,"q":"Research at Lawrence Livermore National Laboratory are studying the applications of HeLa cells. What new species was proposed to encompass HeLa cells due to their “immortality” and hypertriploid chromosome number?","a":{"t":"HELACYTON GARTLERI"},"pg":2},
 {"i":70716,"s":"chem","f":"SA","qt":"tossup","n":10,"q":"Researchers at the University of Chicago are researching the creation of carbon-carbon bonds. Reacting a grignard reagent with acetaldehyde will yield what kind of alcohol?","a":{"t":"SECONDARY"},"pg":5},
-{"i":70717,"s":"bio","f":"SA","qt":"tossup","n":11,"q":"What two proteins from a class of transcription-translation negative-feedback loop blue-light receptors regulate circadian rhythms in mammals independent of light?","a":{"t":"CRY1, CRY2"},"pg":6}]},
-{"rl":"Round 9","r":9,"u":"https://drive.google.com/drive/folders/1Kdss_MJHBrtIOfvzkrA7aPzyPtSaa6lr","q":[
-{"i":70718,"s":"chem","f":"SA","qt":"bonus","n":12,"q":"Para-aminoazobenzene has a π-π* transition of 4.8 electronvolts and a n-π* transition of 2.7 electronvolts. What color is it?","a":{"t":"YELLOW"}}]},
-{"rl":"Round 9","r":9,"u":"https://lebot.djiang.xyz/packets/Cast/Round%209.pdf","q":[
+{"i":70717,"s":"bio","f":"SA","qt":"tossup","n":11,"q":"What two proteins from a class of transcription-translation negative-feedback loop blue-light receptors regulate circadian rhythms in mammals independent of light?","a":{"t":"CRY1, CRY2"},"pg":6},
+{"i":70718,"s":"chem","f":"SA","qt":"bonus","n":12,"q":"Para-aminoazobenzene has a π-π* transition of 4.8 electronvolts and a n-π* transition of 2.7 electronvolts. What color is it?","a":{"t":"YELLOW"},"pg":6},
 {"i":70719,"s":"math","f":"SA","qt":"bonus","n":14,"q":"Evaluate the curl of the vector field F = x^2 î + (2y − 3y^2) ĵ + z k̂","a":{"t":"(0,0,0)","ac":["ZERO","ZERO VECTOR","NULL","NULL VECTOR","0i+0j+0k"]},"pg":7},
 {"i":70720,"s":"bio","f":"SA","qt":"bonus","n":23,"q":"Answer the following two questions regarding this histology: 1. Identify what organ this is 2. What is the disease depicted?","a":{"t":"PANCREAS, CHRONIC PANCREATITIS"},"im":[{"f":"cast/70720.webp","w":806,"h":807}],"pg":12}]}
 ]

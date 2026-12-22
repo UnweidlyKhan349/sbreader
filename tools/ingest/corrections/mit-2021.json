@@ -345,10 +345,8 @@
 {"i":14737,"m":13},
 {"i":14738,"m":14},
 {"i":14739,"m":15,"set":{"a.t":"3,2,1"}},
-{"i":14740,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":70901,"m":431,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":14740,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70901,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14742,"m":18,"set":{"s":"bio","q":"The Li group at MIT takes a quantitative approach to studying cell biology. In order to determine the position of a specific complex on mRNA, they use the antibotic Puromycin to halt translation. What intracellular complex does Puromycin inhibit?"}},
 {"i":14743,"m":19,"set":{"s":"bio","a.ax":["transcription initiation","initiation of transcription"]}},
 {"i":14744,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

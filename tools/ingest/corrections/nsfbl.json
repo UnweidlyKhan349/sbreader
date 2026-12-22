@@ -49,7 +49,7 @@
 {"i":41692,"m":43},
 {"i":41693,"m":44,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":71133,"m":548,"set":{"q":"Let x(t) = cos(t) and y(t) = sin(t). What is dy/dx?","a.ax":["-cos(t)/sin(t)"]}}],
+{"i":71133,"m":44,"set":{"q":"Let x(t) = cos(t) and y(t) = sin(t). What is dy/dx?","a.ax":["-cos(t)/sin(t)"]}}],
 [
 {"i":41694,"m":45,"set":{"a.ax":["core helium flash"]}}],
 [
@@ -306,10 +306,8 @@
 {"i":41924,"m":16,"set":{"q":"Identify all of the following four laws that are considered exact laws rather than approximate laws by Noether’s theorem: I. Conservation of mass-energy II. Conservation of weak isospin III. Conservation of color charge IV. Conservation of flavor"}},
 {"i":41925,"m":17,"set":{"q":"Which of the following decibel values is closest to a sound intensity of 10 W/m^2, or the point where humans begin to feel pain?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41926,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":41927,"m":19,"set":{"a.ax":["2.512","10^0.4"]}}],
-[
-{"i":41928,"m":249,"set":{"q":"What is log_3(8) * log_8(243)?"}}],
-[
+{"i":41927,"m":19,"set":{"a.ax":["2.512","10^0.4"]}},
+{"i":41928,"m":20,"set":{"q":"What is log_3(8) * log_8(243)?"}},
 {"i":41929,"m":21,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41930,"m":22,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41931,"m":23,"set":{"s":"phys"}},
@@ -476,10 +474,8 @@
 [
 {"i":42077,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42078,"m":1,"set":{"a.ac":["L1"],"a.ax":["inner lagrangian point","lagrange point 1"],"a.rj":["LAGRANGE POINT"]}},
-{"i":42079,"m":2,"set":{"q":"What is the maximum possible number of negative roots in the equation 3x^5 + 5x^4 − 2x^3 + 7x^2 + 9x + 3?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":42080,"m":370,"set":{"q":"Solve (−√3 + i)^6."}}],
-[
+{"i":42079,"m":2,"set":{"q":"What is the maximum possible number of negative roots in the equation 3x^5 + 5x^4 − 2x^3 + 7x^2 + 9x + 3?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":42080,"m":3,"set":{"q":"Solve (−√3 + i)^6."}},
 {"i":42081,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42082,"m":5},
 {"i":42083,"m":6},
@@ -511,10 +507,8 @@
 {"i":42107,"m":32},
 {"i":42108,"m":33,"set":{"q":"Light of wavelength 500 pm is scattered by atoms in a crystalline solid, undergoing constructive interference. If planes of atoms in the solid have an interplanar distance of 250 pm, in degrees, what is the angle of incidence for a diffraction order of 1?"}},
 {"i":42109,"m":34,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42110,"m":35,"set":{"a.t":"1,2,3","a.ac":["ALL"]}}],
-[
-{"i":71137,"m":403,"set":{"q":"What is the exact derivative of 7^(e^x)?","a.t":"ln(7) · e^x · 7^(e^x)"}}],
-[
+{"i":42110,"m":35,"set":{"a.t":"1,2,3","a.ac":["ALL"]}},
+{"i":71137,"m":36,"set":{"q":"What is the exact derivative of 7^(e^x)?","a.t":"ln(7) · e^x · 7^(e^x)"}},
 {"i":42111,"m":37,"set":{"q":"How many perfect cubes divide the expression 3! * 5!","a.t":"2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42112,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42113,"m":39,"set":{"a.ax":["OSKM"]}},
@@ -532,10 +526,8 @@
 {"i":42124,"m":4},
 {"i":42125,"m":5,"set":{"q":"Which of the following quasiparticles does not result from spin-charge separation?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42126,"m":6,"del":["a.ac"]},
-{"i":42127,"m":7}],
-[
-{"i":71138,"m":8,"set":{"q":"Evaluate the limit as x goes to infinity of x^2/e^x"}}],
-[
+{"i":42127,"m":7},
+{"i":71138,"m":8,"set":{"q":"Evaluate the limit as x goes to infinity of x^2/e^x"}},
 {"i":42128,"m":9,"set":{"a.t":"1/35"}},
 {"i":42129,"m":10,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42130,"m":11,"set":{"s":"phys","q":"Researchers at Argonne National Laboratories are using nitrogen-vacancy centers and its spin properties to increase the sensitivity of various techniques. Which of the following techniques would not utilize NV centers?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -568,10 +560,8 @@
 {"i":42157,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":20,"q":"A 5 Amp current is used to electrolyze the following four molten chlorides: BeCl2, MgCl2, GaCl3, FeCl3. Deposition of 100 grams of which of the following metals will require the longest time?","c":true,"c.W":"Be","c.X":"Mg","c.Y":"Ga","c.Z":"Fe","a":true,"a.t":"Be","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":42158,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42159,"m":40,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":45144,"m":41}],
-[
-{"i":45145,"m":88,"set":{"q":"Observe the following light curve: This is the light curve of which of the following?","c.W":"RR Lyrae variable star","c.X":"Cepheid variable star","c.Y":"Mira variable star","c.Z":"Eclipsing binary star system","a.t":"Mira variable star","a.l":"Y","im":[{"f":"nsfbl/45145.webp","w":1361,"h":888}]},"order":["s","f","qt","n","q","a","c","im"],"sub":{"a":["t","l"]}}],
-[
+{"i":45144,"m":41},
+{"i":45145,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":22,"q":"Observe the following light curve: This is the light curve of which of the following?","c":true,"c.W":"RR Lyrae variable star","c.X":"Cepheid variable star","c.Y":"Mira variable star","c.Z":"Eclipsing binary star system","a":true,"a.t":"Mira variable star","a.l":"Y","im":[{"f":"nsfbl/45145.webp","w":1361,"h":888}]},"order":["s","f","qt","n","q","a","c","im"]},
 {"i":42160,"m":43},
 {"i":42161,"m":44,"set":{"q":"A square and circle have the same area. What is the ratio of the side length of the square to the radius of the circle?","c.W":"2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}]
 ]

@@ -324,8 +324,8 @@
 {"rl": "CSBL_Round_2", "r": 2,"q":[
 {"i":69485,"s":"math","f":"SA","qt":"bonus","n":5,"q":"If 0 ≤ θ ≤ π and cos(θ) = sin(θ), what is θ? π","a":{"t":"4 RADIANS"},"x":"A repeat of a question kept elsewhere in the bank"}
 ]},
-{"rl": "CSBL_Round_5", "r": 5, "u": "https://drive.google.com/drive/folders/1L7iFkKdPA65qulB_iQQoBN_k3u82hlu_","q":[
-{"i":69525,"s":"chem","f":"MC","qt":"tossup","n":14,"q":"Which of the following sets of n, l, ml, and ms, respectively, is degenerate?","a":{"t":"4, 4, 3, 1","l":"Y"},"c":{"W":"3, 1, 0, -1","X":"2, 1, 0, -1","Y":"4, 4, 3, 1","Z":"6, 2, -1, -1"},"x":"every option has an invalid ms and the question asks which set is degenerate, which is meaningless"}
+{"rl": "CSBL_Round_5", "r": 5, "u": "https://lebot.djiang.xyz/packets/CSBL/CSBL_Round_5.pdf","q":[
+{"i":69525,"s":"chem","f":"MC","qt":"tossup","n":14,"q":"Which of the following sets of n, l, ml, and ms, respectively, is degenerate?","a":{"t":"4, 4, 3, 1","l":"Y"},"c":{"W":"3, 1, 0, -1","X":"2, 1, 0, -1","Y":"4, 4, 3, 1","Z":"6, 2, -1, -1"},"x":"every option has an invalid ms and the question asks which set is degenerate, which is meaningless","pg":8}
 ]},
 {"rl": "CSBL_Round_6", "r": 6, "u": "https://lebot.djiang.xyz/packets/CSBL/CSBL_Round_6.pdf","q":[
 {"i":3431,"s":"math","f":"SA","qt":"tossup","n":5,"q":"Giving your","a":{"t":"5x + 12y = 169","ac":["5,12"],"rj":["ACCEPT 12y + 5x = 169, do not accept any other form"]},"x":"Unreadable after conversion (the formatting pass)"}

@@ -12234,7 +12234,7 @@
 [
 {"i":85348,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":null,"q":"As x→2, lim f(x)=8, lim g(x)=4, and lim h(x)=5. What is lim_(x→2)f(x)-g(x)× h(x)?","a":true,"a.t":"-12"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":85350,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":null,"q":"Solve the following equation for x: |x-2|=9.","a":true,"a.t":"11 and -7","a.ac":["-7 and 11"]},"order":["s","f","qt","n","q","a"]}],
+{"i":85350,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":null,"q":"Solve the following equation for x: |x-2|=9.","a":true,"a.t":"11 and -7","a.ac":["-7 and 11"],"pg":5},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":85425,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is lim_(x→0)(sin^(2)(x)+sin(x^(2)))/(x^(2))","a":true,"a.t":"2"},"order":["s","f","qt","n","q","a"]}],
 [

@@ -1,9 +1,18 @@
 {
-"39447":{"q":"Find the distance between the planes x minus 3y plus 3z equals 8 and 2x minus 6y plus 6z equals 2.","t":"(7 sqrt 19)/19"},
-"39451":{"t":"sqrt(1/(3-2O))"},
-"39632":{"q":"Give the expression for the indefinite integral of 2x times the sine of (x squared) times the cosine of (x squared) dx."},
-"39710":{"t":"sqrt(10)/2"},
+"39435":{"q":"Identify all of the following four statements that are TRUE concerning phonons, excitations of lattice energy. 1) The Einstein Model assumes that all vibrational nodes of a solid have the same frequency 2) The Debye [duh-BAI] model is a more accurate representation of phonons. 3) The heat capacitance of a 3D solid saturates to 3R at high temperatures. 4) The low temperature result of an Einstein solid is known as the Dulong-Petit [doo-long-pe-TEET] Rule."},
+"39447":{"q":"Find the distance between the planes x minus 3y plus 3z equals 8 and 2x minus 6y plus 6z equals 2.","al":"(7 sqrt 19)/19 [7 times the square root of 19 over 19]"},
+"39451":{"al":"sqrt(1/(3-2O)) [the square root of the fraction with numerator one and denominator three minus two O]"},
+"39461":{"q":"Which of the following is NOT a property that magnetic monopoles [MAU-no-poles] would have if they were allowed to exist in the universe?","c":{"W":"Positive monopoles would attract negative charges.","X":"The magnetic field from a monopole would vary to the distance to the -1","Y":"The divergence of the magnetic field produced would equal the density of magnetic charge times mu [MYOO] naught.","Z":"The magnetic charge of the monopoles would have units of Webers [WEB-uhr]."},"al":"X) THE MAGNETIC FIELD FROM A MONOPOLE WOULD VARY TO THE DISTANCE TO THE -1."},
+"39632":{"q":"Give the expression for the indefinite integral of 2x times the sine of open parenthesis x squared close parenthesis times the cosine of open parenthesis x squared close parenthesis dx."},
+"39710":{"al":"sqrt(10)/2"},
+"39752":{"q":"What is the indefinite integral of sine of x times the square root of open parentheses 1 plus tangent of x squared close parentheses with respect to x?","al":"-ln(|cos(x)|) + C (ACCEPT: -ln(cos(x)) + C)"},
 "39761":{"q":"If f of x, y equals x squared times y, what is the partial derivative with respect to x of the partial derivative with respect to y of f plus the partial derivative with respect to y of the partial derivative with respect to x of f?"},
-"39803":{"q":"Line l can be parameterized as x equals 2 t, y equals 3 t plus 2, and z equals –5 t plus 8. In simplest radical form, what is the distance between the points on the line where t equals 3 and where t equals 5?","t":"2 sqrt(38)"},
-"39829":{"t":"12.2 TIMES 10 TO THE NEGATIVE 8"}
+"39803":{"q":"Line l can be parameterized as x equals 2 t, y equals 3 t plus 2, and z equals –5 t plus 8. In simplest radical form, what is the distance between the points on the line where t equals 3 and where t equals 5?","al":"2 sqrt(38)"},
+"39821":{"q":"Let F be a 3-D vector field such that F(x, y, z) = (y + z)i + (x - z)j + (y - x)k [F of x, y, z equals open parenthesis, y plus z, closed parenthesis times i, plus open parenthesis, x minus z, closed parenthesis times j, plus open parenthesis, y minus x, closed parenthesis times k]. Find the curl of F.","al":"2i + 2j + 0k"},
+"39829":{"al":"12.2 TIMES 10 TO THE NEGATIVE 8"},
+"123398":{"q":"Jay is attempting to convert ketones into alkenes using the Wittig [WITT-ig] Reaction. Answer the following three questions regarding this reaction: 1) What is the general term for the molecule labeled 2?; 2) How many members does the ring formed by the intermediate have?; 3) True or False: If Jay would like the E alkene to predominate, he should use a resonance-stabilized form of molecule 2."},
+"123399":{"q":"Shown in this image is the galaxy Cygnus [SIG-nis] A. Answer the following questions about this image: 1) What part of the electromagnetic spectrum was this image taken in?; 2) According to the Hubble morphological classification, to what class does this galaxy belong?; 3) What process is responsible for the emission seen in the image at the very center of the galaxy?","al":"1) RADIO 2) ELLIPTICALS 3) SYNCHROTRON RADIATION"},
+"123400":{"al":"1) A IS RF (RADIO FREQUENCY) SQUID, B IS DC SQUID; 2) JOSEPHSON JUNCTION"},
+"123401":{"q":"Shown in the image is the 3C-like protease, the main protease found in coronaviruses, and its active site makeup. In the active site, cysteine [SIS-teen] 145 and histidine [HISS-ti-deen] 41 make up a catalytic dyad [DAI-ad] . Answer the following questions regarding this enzyme: 1) Identify the structural motif labelled a; 2) Which of the following three amino acid substitutions would most likely not impact enzymatic activity: 1) Cys145 to Arg145; 2) Leu141 to Asp141; 3) Ala191 to Val191"},
+"123405":{"al":"1) LAKE-EFFECT SNOW 2) EAST 3) 1 AND 3 ONLY"}
 }

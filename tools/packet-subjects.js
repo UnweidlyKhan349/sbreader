@@ -1,28 +1,30 @@
 #!/usr/bin/env node
-/* The subject each question's packet prints, where the bank files it under
-   another one, for the set and packet pages (December 20, 2026: the owner
-   asked that the set list follow the packets, so a question the bank moved
-   from the packet's "General Science" to Biology still reads "General
-   Science" there). Play, Multiplayer and the Database keep the bank's
-   subject, which their filters use.
+/* The subject each question's packet prints, for the set and packet pages
+   (December 20, 2026: the owner asked that the set list follow the packets,
+   so a question the bank moved from the packet's "General Science" to
+   Biology still reads "General Science" there). Since December 22, 2026 it's
+   exactly as printed ("BIOLOGY", "ERSC-91", "Longtermism", "Math [SE]"), as
+   everything else on those pages; before that, abbreviations were written
+   out and capitals changed. Play, Multiplayer and the Database keep the
+   bank's subject, which their filters use.
 
      node tools/packet-subjects.js           write data/packet-subjects/<slug>.json
      node tools/packet-subjects.js --check   exit 1 if any file is out of date
 
    Each file is { "<question id>": "<printed subject>" }, only for questions
-   whose printed subject, as shown, differs from the bank's subject label
+   whose printed subject differs from the bank's subject label
    (SBData.subjectLabel). A tournament with none has no file. Afterwards run
    node tools/meta-counts.js, which stamps each file in data/meta.json (`ps`).
 
    Where it reads the printed subject: the label the ingest parser read in
-   front of the question in its packet (parsed records' `ps`, matched to the
-   bank through tools/ingest/corrections/), for played questions and the
-   ones in data/removed/. Where there is no parsed record (a question kept
-   whole in the corrections, a speriphery contribution, a packet whose text
-   isn't saved), the subject recorded in data/source-subjects.json, when it
-   names one of the five sciences ("other" doesn't say which name the packet
-   printed, so those keep the bank's subject). Needs the ingest sources in
-   .ingest/ (or $SB_INGEST_DIR; tools/ingest/README.md); without them it stops. */
+   front of the question in its packet (`raw.s`, parsed records matched to
+   the bank through tools/ingest/corrections/), for played questions and the
+   ones in data/removed/; without a parsed record, the packet's own text
+   (tools/packet-find.js). Failing both, the subject recorded in
+   data/source-subjects.json, when it names one of the five sciences
+   ("other" doesn't say which name the packet printed, so those keep the
+   bank's subject). Needs the ingest sources in .ingest/ (or $SB_INGEST_DIR;
+   tools/ingest/README.md); without them it stops. */
 const fs = require('fs');
 const path = require('path');
 
@@ -32,24 +34,24 @@ globalThis.window = globalThis;
 require(path.join(ROOT, 'js', 'data.js'));
 const SBData = globalThis.SBData;
 
-// Abbreviations and spellings packets use, written out as the site names the
-// subject; anything else is shown as printed, in title case.
-const NAMES = {
-  BIO: 'Biology', BIOL: 'Biology', BIOLOGY: 'Biology',
-  CHEM: 'Chemistry', CHEMISTRY: 'Chemistry',
-  PHYS: 'Physics', PHYSICS: 'Physics',
-  MATH: 'Math', MATHEMATICS: 'Math',
-  'EARTH AND SPACE': 'Earth & Space', 'EARTH & SPACE': 'Earth & Space',
-  'EARTH AND SPACE SCIENCE': 'Earth & Space', 'EARTH & SPACE SCIENCE': 'Earth & Space',
-  'EARTH AND SPACE SCIENCES': 'Earth & Space', 'EARTH & SPACE SCIENCES': 'Earth & Space', ESS: 'Earth & Space',
-  ASTR: 'Astronomy', ERSC: 'Earth Science', EART: 'Earth Science', EARTH: 'Earth Science',
-  ENER: 'Energy', ENERGY: 'Energy', GENR: 'General Science', COMP: 'Computer Science',
+// Misspelled and cut-off subjects, put right (the packet pages' only kind of
+// change to what's printed); null for a heading that names no subject.
+const SLIPS = {
+  CHEMSITRY: 'CHEMISTRY', CHMISTRY: 'CHEMISTRY', MISTRY: 'CHEMISTRY', CHEMESTRY: 'CHEMISTRY', CHEMISTY: 'CHEMISTRY', CHESMITRY: 'CHEMISTRY',
+  PHYISCS: 'PHYSICS', 'PHYSICS-': 'PHYSICS', HYS: 'PHYS', BIOLIOGY: 'BIOLOGY', BIology: 'Biology', IOL: 'BIOL', ERCS: 'ERSC', ASRONOMY: 'ASTRONOMY',
+  'GENEAL SCIENCE': 'GENERAL SCIENCE', 'EARTH AND PACE SCIENCE': 'EARTH AND SPACE SCIENCE', 'EATH AND SPACE SCIENCE': 'EARTH AND SPACE SCIENCE',
+  'EARTHAND SPACE': 'EARTH AND SPACE', 'Earth &Space Science': 'Earth & Space Science', 'MATH Math': 'MATH', ions: null,
 };
+// The printed subject as the page shows it: without the "Toss up" or
+// "Bonus" printed beside it (the page says that itself) and an empty "[]".
 function shown(raw) {
-  const w = String(raw || '').toUpperCase().replace(/_/g, ' ').replace(/-\d+$/, '').replace(/\s+/g, ' ').trim();
-  if (!w) return null;
-  if (NAMES[w]) return NAMES[w];
-  return w.toLowerCase().replace(/\b[a-z]/g, (c) => c.toUpperCase()).replace(/\bAnd\b/g, 'and');
+  let w = String(raw || '').replace(/\s+/g, ' ').replace(/\s*\[\s*\]/g, '')
+    .replace(/^MS FINALS\b|^Visual Bonus\s*[-–—]\s*/i, '').replace(/\b(?:toss[- ]?up|bonus|lightning round)\b(?:\s+short\b)?/gi, '').trim();
+  // "FIELD ASTR-93", "HYS-91": the last code on a line that ran together
+  const code = w.match(/([A-Z]{3,4})-(9\d)$/);
+  if (code) w = `${{ HYS: 'PHYS', RSC: 'ERSC' }[code[1]] || code[1]}-${code[2]}`;
+  if (w in SLIPS) w = SLIPS[w];
+  return w || null;
 }
 
 function expected() {
@@ -58,6 +60,13 @@ function expected() {
     ingest = { build: require('./ingest/build.js'), common: require('./ingest/lib/common') };
   } catch (e) { throw new Error('tools/ingest could not be loaded: ' + e.message); }
   const { parsedFor, match } = ingest.build;
+  const { find } = require('./packet-find');
+  // what the packet prints over a question: its parsed record's, or its text's
+  const printedFor = (q, u, rec) => {
+    if (rec) return rec.raw ? rec.raw.s || rec.ps : rec.ps;
+    const hit = u ? find(q, u, null, q.q, q.c) : null;
+    return hit && !hit.unsure ? hit.s : null;
+  };
   const { readJson, CORRECTIONS } = ingest.common;
   const meta = readJson(path.join(ROOT, 'data', 'meta.json'));
   const sources = readJson(path.join(ROOT, 'data', 'source-subjects.json'));
@@ -80,7 +89,7 @@ function expected() {
       if (!parsed.length && [...entries.values()].some((e) => e.m >= 0)) missing++;
       p.q.forEach((q) => {
         const e = entries.get(q.i);
-        note(q, e && e.m >= 0 && parsed[e.m] ? parsed[e.m].ps : null);
+        note(q, printedFor(q, p.u, e && e.m >= 0 ? parsed[e.m] : null));
       });
     });
     const removedFile = path.join(ROOT, 'data', 'removed', t.slug + '.json');
@@ -88,7 +97,7 @@ function expected() {
       readJson(removedFile).forEach((p) => {
         const parsed = parsedFor(p.u);
         const hit = match(p.q, parsed);
-        p.q.forEach((q, k) => note(q, hit[k] >= 0 ? parsed[hit[k]].ps : null));
+        p.q.forEach((q, k) => note(q, printedFor(q, p.u, hit[k] >= 0 ? parsed[hit[k]] : null)));
       });
     }
     const ids = Object.keys(labels).sort((a, b) => a - b);
@@ -117,7 +126,7 @@ function main() {
   have.forEach((f) => { if (!want.has(f.replace(/\.json$/, ''))) fs.unlinkSync(path.join(OUT, f)); });
   let n = 0;
   want.forEach((body, slug) => { fs.writeFileSync(path.join(OUT, slug + '.json'), body); n += body.split('\n').length - 3; });
-  console.log(`Wrote ${want.size} files: ${n} questions whose packet prints another subject.`);
+  console.log(`Wrote ${want.size} files: ${n} questions whose packet prints its subject in other words.`);
 }
 
 module.exports = { shown };

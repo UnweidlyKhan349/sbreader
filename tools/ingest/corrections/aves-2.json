@@ -30,10 +30,8 @@
 {"i":36144,"m":29,"set":{"a.ax":["4:1","4 to 1"]}},
 {"i":36145,"m":30},
 {"i":36146,"m":31,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":36147,"m":32,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":36148,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":17,"q":"Find the indefinite integral of 4x/(1 + x^2) with respect to x.","a":true,"a.t":"2 ln(1 + x^2) + C"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":36147,"m":32,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":36148,"m":33,"set":{"q":"Find the indefinite integral of 4x/(1 + x^2) with respect to x."}},
 {"i":36149,"m":34,"set":{"a.ax":["lanthanoid contraction"]}},
 {"i":36150,"m":35},
 {"i":36151,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -414,10 +412,8 @@
 {"i":36519,"m":3},
 {"i":36520,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":36521,"m":5,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":36522,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":36523,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":4,"q":"If a distant star exhibits a parallax of 1/100 arcminutes, to the nearest whole number, how far away is it in parsecs?","a":true,"a.t":"2"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":36522,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":36523,"m":7},
 {"i":36524,"m":8},
 {"i":36525,"m":9,"set":{"a.ax":["2:1"]}},
 {"i":36526,"m":10},

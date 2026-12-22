@@ -323,10 +323,8 @@
 {"i":44865,"m":0},
 {"i":44866,"m":1},
 {"i":44867,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":3,"q":"A Sersic profile plots the intensity of a galaxy against the distance from its center, with a high Sersic index corresponding to a steeper decay profile near the center of the galaxy. Which of the following types of galaxies generally exhibits the highest Sersic index?","c":true,"c.W":"Massive elliptical galaxy","c.X":"Low mass elliptical galaxy","c.Y":"Massive spiral galaxy","c.Z":"Low mass spiral galaxy","a":true,"a.t":"Massive elliptical galaxy","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
-{"i":44868,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":3,"q":"Arrange the following components from innermost to outermost of a rotating black hole: 1) Corotating photon sphere 2) Counterrotating photon sphere 3) Ergosphere","a":true,"a.t":"3, 1, 2"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":44869,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":4,"q":"The D’’ layer is located closest to which of the following seismic discontinuities?","c":true,"c.W":"Repetti","c.X":"Moho","c.Y":"Lehmann","c.Z":"Gutenberg","a":true,"a.t":"Gutenberg","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":44868,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":3,"q":"Arrange the following components from innermost to outermost of a rotating black hole: 1) Corotating photon sphere 2) Counterrotating photon sphere 3) Ergosphere","a":true,"a.t":"3, 1, 2"},"order":["s","f","qt","n","q","a"]},
+{"i":44869,"m":2,"set":{"q":"The D’’ layer is located closest to which of the following seismic discontinuities?","c":true,"c.W":"Repetti","c.X":"Moho","c.Y":"Lehmann","c.Z":"Gutenberg","a.t":"Gutenberg","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":44870,"m":3},
 {"i":44871,"m":4,"set":{"q":"Tonalite can be distinguished from granite by an abundance in which of the following minerals instead of alkali feldspar?","c":true,"c.W":"Augite","c.X":"Plagioclase","c.Y":"Quartz","c.Z":"Zircon","a.t":"Plagioclase","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":44872,"m":5},

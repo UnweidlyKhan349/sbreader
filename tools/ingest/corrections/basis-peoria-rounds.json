@@ -652,10 +652,8 @@
 {"i":1731,"m":2},
 {"i":1732,"m":3,"set":{"a.ax":["group 5A","15"]}},
 {"i":1733,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":1734,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":3,"q":"Which of the following is not a unit of electrical power?","c":true,"c.W":"Volt-Coulomb per second","c.X":"Kilojoule per hour","c.Y":"Ampere-volt","c.Z":"Watt-hour","a":true,"a.t":"Watt-hour","a.l":"Z","pg":3},"order":["s","f","qt","n","q","a","c","pg"]}],
-[
-{"i":73847,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":3,"q":"What thermodynamic potential represents the maximum amount of reversible work a system can do at constant temperature and pressure?","a":true,"a.t":"GIBBS FREE ENERGY","a.ac":["gibbs energy"]},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":1734,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":3,"q":"Which of the following is not a unit of electrical power?","c":true,"c.W":"Volt-Coulomb per second","c.X":"Kilojoule per hour","c.Y":"Ampere-volt","c.Z":"Watt-hour","a":true,"a.t":"Watt-hour","a.l":"Z","pg":3},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":73847,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":3,"q":"What thermodynamic potential represents the maximum amount of reversible work a system can do at constant temperature and pressure?","a":true,"a.t":"GIBBS FREE ENERGY","a.ac":["gibbs energy"],"pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":1735,"m":5},
 {"i":1736,"m":6},
 {"i":1737,"m":7},

@@ -71,17 +71,15 @@
 {"i":5899,"m":20,"set":{"a.ax":["r^-3"]}},
 {"i":5900,"m":21},
 {"i":5901,"m":22,"set":{"s":"math","q":"Davidson HS A Team members are studying types of graphs. They learn about null graphs – graphs with no edges – and complete graphs – graphs where every pair of vertices are connected by 1 edge. How many edges are in a complete - 9 graph?"}},
-{"i":52647,"m":23,"set":{"s":"ess","f":"SA","a.ac":["VEGA, OUR SUN, ALDEBARAN"]}}],
-[
-{"i":69398,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":13,"q":"In Drosophila, which of the following genotypes would be male?","c":true,"c.W":"X0","c.X":"XX","c.Y":"XXX","c.Z":"XXY","a":true,"a.t":"X0","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":52647,"m":23,"set":{"s":"ess","f":"SA","a.ac":["VEGA, OUR SUN, ALDEBARAN"]}},
+{"i":69398,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69399,"m":25,"set":{"q":"Hymenoptera display a haplodiploidy sex determination system. Arrange the following three relationships in order of increasing coefficient of relatedness in Hymenoptera: 1) Males and the queen 2) Sister workers 3) Queen and her sons"}},
 {"i":5904,"m":26,"set":{"q":"Identify all of the following three reactions that would be anti-Markovnikov: 1) Reaction of an alkene with hydrogen bromide in the presence of a peroxide 2) Acid-catalyzed hydration 3) Hydroboration-oxidation"}},
 {"i":5905,"m":27},
 {"i":5906,"m":28},
 {"i":5907,"m":29,"set":{"q":"A few days before the DASONI tournament, Emmy got a notification from QuakeFeed that there had been a magnitude 6.6 earthquake about 50 kilometers off the west coast of Cyprus. Which of the following best describes the likely origin of this earthquake?","a.t":"Buildup of stress along the Anatolian-African convergent boundary"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5908,"m":30},
-{"i":5909,"m":31,"set":{"q":"What is the limit as x approaches 0 of (cos 2x - 1)/x^2?"}},
+{"i":5909,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":16,"q":"What is the limit as x approaches 0 of (cos 2x - 1)/x^2?","a":true,"a.t":"-2","pg":9},"order":["s","f","qt","n","q","a","pg"]},
 {"i":5910,"m":32,"set":{"a.ax":["mhd"]}},
 {"i":5911,"m":33,"set":{"q":"Whispering gallery waves can follow concave surfaces using resonance. The sound intensity of whispering gallery waves is proportional to what power of distance?","a.ax":["r^-1","1/r"]}},
 {"i":5912,"m":34,"set":{"s":"ess","c.X":"Europium is most stable in its +3 oxidation state and can replace ions like Fe^(3+) in common igneous minerals","a.t":"Europium has a relatively stable +2 oxidation state and can replace elements like Calcium in common igneous minerals"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -248,10 +246,8 @@
 [
 {"i":6062,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6063,"m":1},
-{"i":6064,"m":2,"set":{"a.t":"Aldehydes have at least one hydrogen substituent"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69462,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":2,"q":"The reaction of an aldehyde with a primary Grignard reagent produces which of the following?","c":true,"c.W":"Primary alcohol","c.X":"Secondary alcohol","c.Y":"Tertiary alcohol","c.Z":"Quaternary alcohol","a":true,"a.t":"Secondary alcohol","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":6064,"m":2,"set":{"a.t":"Aldehydes have at least one hydrogen substituent"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69462,"m":3,"set":{"q":"The reaction of an aldehyde with a primary Grignard reagent produces which of the following?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6066,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6067,"m":5,"set":{"a.ax":["phreatic"]}},
 {"i":6068,"m":6},
@@ -384,9 +380,8 @@
 {"i":6188,"m":34,"set":{"s":"math","q":"Davidson MS A Team members are studying things they really shouldn’t be and are now running from the cops in a pair of elevators, going down a 19 story building. The elevators are wired by an eccentric Davidson alum, and each elevator has a - 1, a - 2, and -3 button. The two elevators can take turns pressing a button, and both elevators will move down by that many floors. The elevator that pushes the button to land at the ground gets to go free, while the other drops to the center of the earth. What should Davidson students push first to get to escape?"}},
 {"i":6189,"m":35,"set":{"s":"phys","a.t":"√3/36"}},
 {"i":6190,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":6191,"m":37,"set":{"q":"Which of the following families of viruses would have a genome that obeys Chargaff’s rules?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69474,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":20,"q":"Tetraxenonogold(II) is a cation with the formula AuXe4^(2+). What is its molecular geometry?","a":true,"a.t":"SQUARE PLANAR"},"order":["s","f","qt","n","q","a"]}],
+{"i":6191,"m":37,"set":{"q":"Which of the following families of viruses would have a genome that obeys Chargaff’s rules?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69474,"m":38,"set":{"q":"Tetraxenonogold(II) is a cation with the formula AuXe4^(2+). What is its molecular geometry?"}}],
 [
 {"i":69475,"m":39}],
 [
@@ -402,10 +397,8 @@
 {"i":73649,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":1,"q":"An electron moves at 3.2 × 10^-13 m/s perpendicular to a magnetic field with magnitude of 9.11 × 10^-22 Teslas. What is the radius of the orbit that the electron travels in, in meters and to one significant figure?","a":true,"a.t":"2 × 10^-3","a.ac":["0.002"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":71261,"m":1,"set":{"q":"Identify all of the following three statements that are true about boundaries between biomes: 1. Predation rates are typically lower on the boundaries between biomes than in the interior of biomes 2. The boundary between biomes can harbor more species diversity than the communities on either side of the boundary 3. Riparian zones are ecotones"}},
-{"i":69410,"m":2,"set":{"a.t":"D∞h","a.ax":["Dinfh"]}}],
-[
-{"i":69411,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":2,"q":"A refrigerator brings a material at 57°C to 2°C. Calculate the coefficient of performance for this refrigerator.","a":true,"a.t":"5"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":69410,"m":2,"set":{"a.t":"D∞h","a.ax":["Dinfh"]}},
+{"i":69411,"m":3,"set":{"q":"A refrigerator brings a material at 57°C to 2°C. Calculate the coefficient of performance for this refrigerator."}},
 {"i":69412,"m":4,"set":{"q":"Like rivers, oceanic currents often meander, and said meanders can eventually become cut off. When this happens, a warm-core ring and a cold-core ring are formed. By name or number, identify all of the following three statements that are true about these structures: 1) Cold core rings can strengthen hurricanes 2) Warm core rings produced by the Gulf stream are often reabsorbed by the same current 3) Cold core rings are more easily detected by satellites than warm core rings"}},
 {"i":69413,"m":5,"set":{"a.ax":["1, 2, 3"]}},
 {"i":69414,"m":6},

@@ -1,6 +1,6 @@
 // data/packet-subjects/<slug>.json (tools/packet-subjects.js): the subject a
-// question's packet prints where the bank files it under another, which the
-// set and packet pages show.
+// question's packet prints, as printed, where the bank's name for it
+// differs, which the set and packet pages show.
 const test = require('node:test');
 const assert = require('node:assert');
 const fs = require('fs');
@@ -53,4 +53,10 @@ test('the set pages show the printed subject; Play shows the bank\'s', () => {
   assert.match(SBData.readoutHeaderHTML(q), /Biology/);
   SBData.applyPacketSubjects([Object.assign(q, { id: 7 })], { 7: 'General Science' });
   assert.match(SBData.readoutHeaderHTML(q), /General Science/);
+});
+
+test('a printed subject is kept as printed, but for slips and the "Toss up" beside it', () => {
+  const { shown } = require('../tools/packet-subjects');
+  const cases = { 'ERSC-91': 'ERSC-91', BIOLOGY: 'BIOLOGY', Longtermism: 'Longtermism', 'Math [SE]': 'Math [SE]', 'Physics []': 'Physics', CHEMSITRY: 'CHEMISTRY', 'Math toss up': 'Math', 'HYS-91': 'PHYS-91', BONUS: null, Tossup: null };
+  for (const [raw, want] of Object.entries(cases)) assert.strictEqual(shown(raw), want, raw);
 });

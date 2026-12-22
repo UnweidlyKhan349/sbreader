@@ -14,10 +14,8 @@
 {"i":39752,"m":7,"set":{"q":"What is the indefinite integral of sine of x times the square root of (1 plus tangent of x squared) with respect to x?","a.t":"-ln(|cos(x)|) + C"}},
 {"i":39761,"m":16,"set":{"q":"If f(x, y) = x^2 y, what is the partial derivative with respect to x of the partial derivative with respect to y of f plus the partial derivative with respect to y of the partial derivative with respect to x of f?"}}],
 [
-{"i":39803,"m":12,"set":{"q":"Line l can be parameterized as x = 2t, y = 3t + 2, and z = -5t + 8. In simplest radical form, what is the distance between the points on the line where t = 3 and where t = 5?","a.t":"2√38"}}],
-[
-{"i":39821,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":16,"q":"Let F be a 3-D vector field such that F(x, y, z) = (y + z)i + (x - z)j + (y - x)k. Find the curl of F.","a":true,"a.t":"2i + 2j + 0k","a.ac":["<2, 2, 0>","(2, 2, 0)","2i + 2j"]},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":39803,"m":12,"set":{"q":"Line l can be parameterized as x = 2t, y = 3t + 2, and z = -5t + 8. In simplest radical form, what is the distance between the points on the line where t = 3 and where t = 5?","a.t":"2√38"}},
+{"i":39821,"m":31,"set":{"q":"Let F be a 3-D vector field such that F(x, y, z) = (y + z)i + (x - z)j + (y - x)k. Find the curl of F.","a.ac":["<2, 2, 0>","(2, 2, 0)","2i + 2j"]}},
 {"i":39823,"m":33},
 {"i":39829,"m":39,"set":{"a.t":"6.1 × 10^-6"}}]
 ]

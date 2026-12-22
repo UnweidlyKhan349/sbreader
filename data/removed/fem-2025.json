@@ -10,10 +10,8 @@
 ]},
 {"rl": "Round 4", "r": 4, "u": "https://lebot.djiang.xyz/packets/FE%21M-2025/RR4.pdf","q":[
 {"i":53543,"s":"math","f":"SA","qt":"bonus","n":4,"q":"Gabriel’s horn is formed by revolving the graph of y = 1/x for x ≥ 1 around the x-axis. What is the volume of Gabriel’s horn?","a":{"t":"π"},"x":"Also asked in this set, where it is played (question 9027)","pg":4},
-{"i":53545,"s":"bio","f":"MC","qt":"bonus","n":11,"q":"After conducting a bulk RNA-seq experiment, Arjun is analyzing the sequence composition of his reads. Which of the following noncoding RNA types is not encoded by the genome?","a":{"t":"siRNA","l":"W"},"c":{"W":"siRNA","X":"miRNA","Y":"piRNA","Z":"snRNA"},"x":"Also asked in this set, where it is played (question 9041)","pg":9}
-]},
-{"rl": "Round 4", "r": 4, "u": "https://drive.google.com/drive/folders/1pbjCAO25spaXxLma6yZDt5tWcXVRtzgT","q":[
-{"i":53546,"s":"math","f":"SA","qt":"bonus","n":14,"q":"How many ways are there to insert the operations + and − in between the numbers 1, 2, 3, … 2027, in that order, so that the resulting sum is even?","a":{"t":"2^2026"},"x":"Also asked in this set, where it is played (question 9047)"}
+{"i":53545,"s":"bio","f":"MC","qt":"bonus","n":11,"q":"After conducting a bulk RNA-seq experiment, Arjun is analyzing the sequence composition of his reads. Which of the following noncoding RNA types is not encoded by the genome?","a":{"t":"siRNA","l":"W"},"c":{"W":"siRNA","X":"miRNA","Y":"piRNA","Z":"snRNA"},"x":"Also asked in this set, where it is played (question 9041)","pg":9},
+{"i":53546,"s":"math","f":"SA","qt":"bonus","n":14,"q":"How many ways are there to insert the operations + and − in between the numbers 1, 2, 3, … 2027, in that order, so that the resulting sum is even?","a":{"t":"2^2026"},"x":"Also asked in this set, where it is played (question 9047)","pg":11}
 ]},
 {"rl": "Round 5", "r": 5, "u": "https://lebot.djiang.xyz/packets/FE%21M-2025/RR5.pdf","q":[
 {"i":53551,"s":"chem","f":"MC","qt":"bonus","n":3,"q":"Alex is titrating hydrofluoric acid with sodium hydroxide. Given that the K_b of the fluoride ion is approximately 1.5 × 10^-11, which of the following is closest to the pH at the equivalence point?","a":{"t":"8","l":"X"},"c":{"W":"7.5","X":"8","Y":"8.5","Z":"9"},"x":"Also asked in this set, where it is played (question 9063)","pg":4},
@@ -31,10 +29,8 @@
 {"i":8663,"s":"chem","f":"MC","qt":"tossup","n":1,"q":"Which of the following functional groups is found in the product formed when pyrrolidine reacts with formaldehyde in an acidic solution?","a":{"t":"Enamine","l":"W"},"c":{"W":"Enamine","X":"Imine","Y":"Amine","Z":"Amide"},"pg":2,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "Round 9", "r": 9, "u": "https://lebot.djiang.xyz/packets/FE%21M-2025/DE4.pdf","q":[
-{"i":53593,"s":"phys","f":"SA","qt":"bonus","n":12,"q":"The charge passing through an inductor with inductance 10 H can be modeled by the function Q(t) = 8t^3 + 6t^2 + 2. In volts, what is the voltage across the inductor at time t = 0.25 seconds?","a":{"t":"45"},"x":"Also asked in this set, where it is played (question 8686)","pg":12}
-]},
-{"rl": "Round 9", "r": 9, "u": "https://drive.google.com/drive/folders/1pbjCAO25spaXxLma6yZDt5tWcXVRtzgT","q":[
-{"i":53598,"s":"math","f":"SA","qt":"bonus","n":19,"q":"What is the area bounded by the curves y = √(16 − x^2) and y = |x| − 4?","a":{"t":"8π + 16"},"x":"Also asked in this set, where it is played (question 8699)"}
+{"i":53593,"s":"phys","f":"SA","qt":"bonus","n":12,"q":"The charge passing through an inductor with inductance 10 H can be modeled by the function Q(t) = 8t^3 + 6t^2 + 2. In volts, what is the voltage across the inductor at time t = 0.25 seconds?","a":{"t":"45"},"x":"Also asked in this set, where it is played (question 8686)","pg":12},
+{"i":53598,"s":"math","f":"SA","qt":"bonus","n":19,"q":"What is the area bounded by the curves y = √(16 − x^2) and y = |x| − 4?","a":{"t":"8π + 16"},"x":"Also asked in this set, where it is played (question 8699)","pg":17}
 ]},
 {"rl": "Round 10", "r": 10, "u": "https://lebot.djiang.xyz/packets/FE%21M-2025/DE5.pdf","q":[
 {"i":53602,"s":"math","f":"SA","qt":"bonus","n":9,"q":"Let z_1 and z_2 be two twelfth roots of unity. What is the minimum possible distance between z_1 and z_2 in the complex plane?","a":{"t":"(√6 − √2)/2"},"x":"Also asked in this set, where it is played (question 8729)","pg":8}
@@ -42,8 +38,8 @@
 {"rl": "DE6", "r": 11, "u": "https://lebot.djiang.xyz/packets/FE%21M-2025/DE6.pdf","q":[
 {"i":8776,"s":"bio","f":"SA","qt":"tossup","n":10,"q":"Australian lungfishes primarily rely on their gills for gas exchange. Consequently, when their pond habitats dry up during the summer, they enter what specific state of low metabolic rate?","a":{"t":"Estivation","rj":["Torpor, Hibernation"]},"pg":8,"x":"Australian lungfish rely on gills and do not estivate, so the premise and answer conflict"}
 ]},
-{"rl": "Round 11", "r": 11, "u": "https://drive.google.com/drive/folders/1pbjCAO25spaXxLma6yZDt5tWcXVRtzgT","q":[
-{"i":53608,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"[18]-annulene is a very weird compound when viewed under a ^(1)H NMR spectrum. The inside hydrogens have a chemical shift of -2.9 ppm, while those on the outside have a shift of 9.28 ppm. This is due to what effect?","a":{"t":"Ring currents","ac":["Anisotropy effects","aromatic ring current"]},"x":"Also asked in this set, where it is played (question 8758)"}
+{"rl": "Round 11", "r": 11, "u": "https://lebot.djiang.xyz/packets/FE%21M-2025/DE6.pdf","q":[
+{"i":53608,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"[18]-annulene is a very weird compound when viewed under a ^(1)H NMR spectrum. The inside hydrogens have a chemical shift of -2.9 ppm, while those on the outside have a shift of 9.28 ppm. This is due to what effect?","a":{"t":"Ring currents","ac":["Anisotropy effects","aromatic ring current"]},"x":"Also asked in this set, where it is played (question 8758)","pg":2}
 ]},
 {"rl": "Round 12", "r": 12, "u": "https://lebot.djiang.xyz/packets/FE%21M-2025/DE7.pdf","q":[
 {"i":53613,"s":"phys","f":"SA","qt":"tossup","n":2,"q":"A deep-water wave has angular frequency described by ω = √k, where ω is the angular frequency and k is the wavenumber. What is the ratio of group velocity to phase velocity for this wave?","a":{"t":"1/2"},"x":"Also asked in this set, where it is played (question 8809)","pg":3}

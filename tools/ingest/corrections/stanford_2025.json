@@ -1,9 +1,7 @@
 [
 [
-{"i":29425,"m":0,"set":{"a.ax":["helium nucleus","helium-4 nucleus"]}}],
-[
-{"i":70050,"m":277,"set":{"q":"A reaction with positive values for both ΔH and ΔS best fits which of the following descriptions?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":29425,"m":0,"set":{"a.ax":["helium nucleus","helium-4 nucleus"]}},
+{"i":70050,"m":1,"set":{"q":"A reaction with positive values for both ΔH and ΔS best fits which of the following descriptions?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70051,"m":2},
 {"i":29428,"m":3,"set":{"q":"Compute the sum of the infinite geometric series with first term 1 and second term − 1/3.","a.t":"3/4","a.ax":["0.75"]}},
 {"i":29429,"m":4},
@@ -160,10 +158,8 @@
 {"i":29576,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29577,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29578,"m":15},
-{"i":70004,"m":16,"set":{"q":"Find the remainder when the polynomial 4x^2 − 9x + 5 is divided by x − 3."}}],
-[
-{"i":70005,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":9,"q":"Evaluate lim_(x→0+) x log x.","a":true,"a.t":"0"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":70004,"m":16,"set":{"q":"Find the remainder when the polynomial 4x^2 − 9x + 5 is divided by x − 3."}},
+{"i":70005,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":9,"q":"Evaluate lim_(x→0+) x log x.","a":true,"a.t":"0","pg":10},"order":["s","f","qt","n","q","a","pg"]},
 {"i":29581,"m":18,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29582,"m":19,"set":{"s":"bio","q":"Scientists in the Ricci Lab at Stanford are studying the fluidity of the phospholipid bilayer. Identify all of the following three statements that are true regarding membrane fluidity: 1) Cod living in the Arctic Ocean have membranes with more unsaturated hydrocarbon tails; 2) Saturated lipids increase membrane viscosity; 3) Cholesterol acts as a fluidity buffer in the cell membrane of plants."}},
 {"i":29583,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -208,10 +204,8 @@
 {"i":29621,"m":12,"set":{"a.ac":["Polyadeny-lation"],"a.ax":["AAUAAA","polyA signal","poly-A signal"]}},
 {"i":29622,"m":13,"set":{"a.t":"Cytochrome a3 remains reduced while cytochrome b remains oxidized"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29623,"m":14},
-{"i":29624,"m":15}],
-[
-{"i":70011,"m":476,"set":{"q":"Given a weak polyprotic acid H2A with pKa1 and pKa2 equal to 3 and 7, respectively, what is the pH of a buffer system with equal parts HA^(–) and A^(2–)?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":29624,"m":15},
+{"i":70011,"m":16,"set":{"q":"Given a weak polyprotic acid H2A with pKa1 and pKa2 equal to 3 and 7, respectively, what is the pH of a buffer system with equal parts HA^(–) and A^(2–)?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29626,"m":17},
 {"i":29627,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29628,"m":19,"set":{"q":"Let X_k be drawn independently from a normal distribution with mean k and standard deviation k. What are the mean and standard deviation, respectively, of X_2 + X_3 − X_6?"}},
@@ -236,19 +230,15 @@
 {"i":29647,"m":38,"set":{"c.W":"1/R^2","c.Z":"R^2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29648,"m":39,"set":{"q":"Anurag is flying through space in his ellipsoid-shaped spaceship. The semi-major axis of the ship in the direction of travel has length 50 meters, and the semi-minor axes perpendicular to the direction of travel have equal lengths of 40 meters. Meanwhile, an inertial observer observes that Anurag’s spaceship is shaped like a perfect sphere. In terms of c, at what speed is Anurag observed to be moving?","a.t":"(3/5)c"}},
 {"i":29649,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29650,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":70014,"m":502,"set":{"q":"Let a sequence be defined by d_1 = 1 and d_(n+1) = 2d_n + n^2 for n greater than or equal to 1. Which of the following is the value of d_4?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":29650,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70014,"m":42,"set":{"q":"Let a sequence be defined by d_1 = 1 and d_(n+1) = 2d_n + n^2 for n greater than or equal to 1. Which of the following is the value of d_4?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29652,"m":43,"set":{"q":"Evaluate the integral from 0 to √π of x sin(x^2) dx.","pg":22}},
 {"i":29653,"m":44,"set":{"q":"The decomposition of nitrous acid is an example of what type of redox reaction, in which one chemical is both oxidized and reduced?","a.ax":["dismutation"]}},
 {"i":29654,"m":45,"set":{"q":"Which of the following statements is true regarding the geometry of nitric acid?","c.W":"The oxygen in the oxygen-hydrogen bond is sp^3 hybridized","c.Z":"One resonance structure includes the central nitrogen being sp^3 hybridized","a.t":"The whole molecule is planar within a few degrees"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":29655,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29656,"m":1,"set":{"q":"Order the following four 0.1 molar solutions in water from lowest to highest pH: 1) Acetic acid; 2) Trichloroacetic acid; 3) Butanoic acid; 4) Trifluoroacetic acid.","a.t":"4,2,1,3"}}],
-[
-{"i":70016,"m":94,"set":{"q":"What is the sum of i^(5k) for all positive integers k less than or equal to 2025, where i = √(−1)?"}}],
-[
+{"i":29656,"m":1,"set":{"q":"Order the following four 0.1 molar solutions in water from lowest to highest pH: 1) Acetic acid; 2) Trichloroacetic acid; 3) Butanoic acid; 4) Trifluoroacetic acid.","a.t":"4,2,1,3"}},
+{"i":70016,"m":2,"set":{"q":"What is the sum of i^(5k) for all positive integers k less than or equal to 2025, where i = √(−1)?"}},
 {"i":29658,"m":3,"set":{"a.t":"4/25","a.ax":["0.16","16%"]}},
 {"i":29659,"m":4,"set":{"a.t":"− K","a.ax":["negative K"],"a.rj":["K"]}},
 {"i":29660,"m":5,"set":{"q":"An ideal superconducting ring of area A, initially in the non-superconducting phase, is placed in the xy -plane. A magnetic field of magnitude B is turned on in the + z direction. The temperature is then lowered so that the ring becomes a superconductor before the magnetic field is turned off. Which of the following is the resulting current and magnetic flux through the loop?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -344,10 +334,8 @@
 {"i":29748,"m":1},
 {"i":29749,"m":2,"set":{"q":"When the frequency of a wave in an enclosed basin is equal to its resonant frequency, a standing wave can form with an amplitude as large as a few meters. What term is given to these standing waves?"}},
 {"i":29750,"m":3,"set":{"q":"The distance between the 500 and 1000 millibar pressure surfaces is an important value in meteorology. This is because larger distances between these surfaces correspond to which of the following atmospheric conditions?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29751,"m":4}],
-[
-{"i":70025,"m":557,"set":{"q":"How many (possibly empty) subsets of {1, 2, 3, 4, 5} have no two consecutive numbers?"}}],
-[
+{"i":29751,"m":4},
+{"i":70025,"m":5,"set":{"q":"How many (possibly empty) subsets of {1, 2, 3, 4, 5} have no two consecutive numbers?"}},
 {"i":29753,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29754,"m":7,"set":{"q":"Identify all of the following four statements that must be true of an inductor in a circuit if its voltage V(t) and current I(t) are to remain finite: 1) V must be continuous; 2) V must be differentiable; 3) I must be continuous; 4) I must be differentiable."}},
 {"i":29755,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -436,10 +424,8 @@
 {"i":29837,"m":44,"set":{"a.t":"2√3"}},
 {"i":29838,"m":45,"set":{"q":"Identify all of the following three statements that are true of the roots of the polynomial x^4 + 4 x^3 + 6 x^2 + 4 x − 1: 1) There are exactly 2 real roots; 2) All roots have absolute value at most 2; 3) Exactly one root has a positive real part."}}],
 [
-{"i":29839,"m":0,"set":{"q":"What is the expected sum of a randomly chosen nonempty subset of { 1, 2, 3, 4 }?","a.t":"16/3"}}],
-[
-{"i":70034,"m":415,"set":{"q":"A function F(x, y) = (x^(3)y, 2x − 3y) has gradient function g(x, y) = (P(x, y), Q(x, y)). What is the value of ∂P/∂y − ∂Q/∂x?"}}],
-[
+{"i":29839,"m":0,"set":{"q":"What is the expected sum of a randomly chosen nonempty subset of { 1, 2, 3, 4 }?","a.t":"16/3"}},
+{"i":70034,"m":1,"set":{"q":"A function F(x, y) = (x^(3)y, 2x − 3y) has gradient function g(x, y) = (P(x, y), Q(x, y)). What is the value of ∂P/∂y − ∂Q/∂x?"}},
 {"i":29841,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29842,"m":3},
 {"i":29843,"m":4,"set":{"q":"In order to synthesize polymers of 1-alkenes like LDPE or HDPE, a special catalyst needs to be used in order to control the stereochemical outcome of the monomer sidechains. What is the name of this class of catalysts?"}},

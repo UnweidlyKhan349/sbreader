@@ -6,10 +6,11 @@
 // (data/removed/, SBData.loadRemoved) too, shown and counted like the rest
 // (until December 1, 2026 they were dimmed, with why, in a column of their
 // own).
-// Each question's header names the subject its packet prints, even where
-// the bank files it under another (data/packet-subjects/; December 20,
-// 2026): a question the packet printed as General Science reads General
-// Science here, and Biology in Play.
+// Everything about a question reads as its packet prints it: the subject
+// (data/packet-subjects/; "GENERAL SCIENCE" here, Biology in Play), the
+// question, the choices and the answer line with its notes and writer's tag
+// (data/packet-wording/), with only typos and the file's damage repaired
+// (December 20 to 22, 2026).
 // The deployed site has a page at each of those addresses, built by
 // tools/build-pages.js from set.html and packet.html, with the content
 // already in the HTML (for search engines) and data-set / data-packet on
@@ -77,17 +78,16 @@
       item.className = 'packet-question';
       const text = document.createElement('div');
       text.className = 'q-text';
-      text.innerHTML = `${escapeHtml(String(q.num || i + 1))}. ` + SBData.readoutHTML(q);
+      text.innerHTML = `${escapeHtml(String(q.num || i + 1))}. ` + SBData.packetReadoutHTML(q);
       item.appendChild(text);
       if (q.visual) item.appendChild(SBData.questionFigures(q));
       if (q.choices) {
         const ch = document.createElement('div');
-        ch.innerHTML = ['W', 'X', 'Y', 'Z'].filter((L) => q.choices[L]).map((L) => `${L}) ${SBData.renderMathHTML(q.choices[L])}`).join('<br>');
+        ch.innerHTML = SBData.packetChoicesHTML(q);
         item.appendChild(ch);
       }
-      const a = q.answer || {};
       const ans = document.createElement('div');
-      ans.innerHTML = 'ANSWER: ' + SBData.answerLineHTML(SBData.answerDisplayText(q), a.letter, SBData.shownAccepts(a), a.reject).replace(/^Answer: /, '');
+      ans.innerHTML = SBData.packetAnswerHTML(q);
       item.appendChild(ans);
       root.appendChild(item);
       if (i < p.questions.length - 1) root.appendChild(document.createElement('hr'));
@@ -99,7 +99,7 @@
     const packets = SBPlay.packetsOf(t.slug, removed);
     // Each question's subject as its packet prints it (December 20, 2026).
     packets.forEach((p) => SBData.applyPacketSubjects(p.questions, printed));
-    // And its wording, where the bank changed the words (December 21, 2026).
+    // And its wording (December 21, 2026).
     packets.forEach((p) => SBData.applyPacketWording(p.questions, wording));
     if (isPacket) renderPacket(t, packets, packetNum);
     else renderSet(t, packets);

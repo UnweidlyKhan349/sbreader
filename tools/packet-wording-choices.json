@@ -1,0 +1,8 @@
+{
+ "note": "Decisions made by hand for tools/packet-wording.js merge. same: the packet asks this question in other words, so the page shows the packet's. packet: a word one or two letters off that is the packet's own, not a spelling slip ('WESTERN' where the bank has 'eastern'). shown: keep what the page shows (the packet's text there is damaged). answer: the packet's answer line is used outright, where merging it with the key would repeat a unit or a formula. stray: the packet's answer line belongs to another question (pasted there by the writer), so the page keeps the key it has.",
+ "same": [125057, 90022, 91166, 126571, 93071, 123408, 12080, 126155, 124876, 124889, 124886, 124913, 125915, 124897, 126132, 125943, 124871, 115009, 125322, 125087, 125835, 124931, 118094, 126607, 91111, 125840, 126649, 126080, 126088, 123278, 123318, 123351, 124713, 97649, 124248, 123548, 88536],
+ "packet": [5231, 12063, 125098, 101618, 101668, 27732, 70358, 47260, 11549, 24178, 34628, 25287, 44745, 42038, 110320, 97649],
+ "shown": [39004, 71811, 87260, 85789, 101608, 44941, 105281, 105282, 110989, 107852, 102567, 106520, 110988, 125542, 38569, 52620, 92152, 106530, 109898, 11617, 12473, 2688, 125822, 122977, 57791, 34173, 125068, 17730, 123513, 96253, 126558, 126025, 29874, 34277, 30605, 85058, 87512, 44215, 102994, 73605, 85795, 85783, 85798, 71630, 85659, 85669, 73619, 116093],
+ "stray": [68770, 103188, 114046, 110853, 95812, 96000, 96032, 96037, 94877, 103245, 107768, 126658, 125321],
+ "answer": [99615, 99670, 99676, 100119, 100120, 100135]
+}

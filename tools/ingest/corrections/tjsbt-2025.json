@@ -483,7 +483,7 @@
 {"i":45657,"m":16},
 {"i":45658,"m":17},
 {"i":45659,"m":18,"set":{"q":"By name or number, identify all of the following 3 sets that have the same cardinality as the set of natural numbers: 1. The set of prime numbers 2. The set of subsets of natural numbers 3. The set points in 3D space with integer coordinates"}},
-{"i":86991,"m":19,"set":{"q":"Given that the sum from n = 1 to infinity of 1/n^2 equals π^2/6, compute the sum from n = 0 to infinity of 1/(2n + 1)^2.","a.t":"π^2/8","pg":5}},
+{"i":86991,"m":19,"set":{"q":"Given that the sum from n = 1 to infinity of 1/n^2 equals π^2/6, compute the sum from n = 0 to infinity of 1/(2n + 1)^2.","a.t":"π^2/8"}},
 {"i":45660,"m":20,"set":{"q":"A particle is acted upon by a central attractive force with magnitude F(r)= -1/(r^3), where r is the particle’s distance from the center. Which of the following answer choices best describes the particle’s orbit around the center?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":86992,"m":21,"set":{"a.t":"(3/5)L"}},
 {"i":45661,"m":22,"set":{"s":"phys"}},

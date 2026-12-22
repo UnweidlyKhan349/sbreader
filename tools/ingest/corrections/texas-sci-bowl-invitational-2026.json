@@ -7,10 +7,8 @@
 {"i":67919,"m":4},
 {"i":67920,"m":5},
 {"i":67921,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":67922,"m":7}],
-[
-{"i":67923,"m":248,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":67922,"m":7},
+{"i":67923,"m":8,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":67924,"m":9},
 {"i":67925,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":67926,"m":11,"set":{"q":"If the membrane potential is equal to the equilibrium potential for K^(+), what is the net movement of K^(+) across the membrane","a.ax":["no net movement"]}},
@@ -30,10 +28,8 @@
 {"i":67940,"m":25,"set":{"c.W":"1/2","c.X":"1/3","c.Y":"1/4","c.Z":"1/5","a.t":"1/4"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":67941,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":67942,"m":27,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":67943,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":67944,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":15,"q":"Identify all of the following statements that are true about strike-slip faults. 1) They are formed as a result of compressional stress 2) They are found at transform boundaries 3) Their movement is primarily horizontal along the fault plane","a":true,"a.t":"2,3"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":67943,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":67944,"m":29},
 {"i":67945,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":67946,"m":31},
 {"i":67947,"m":32,"set":{"q":"Fluorene (with two \"e\"s) and Fluorenone are similar organic compounds, with the exception that fluorenone has a ketone functional group. Which statement identifies which compound dissolves more readily in water and why?","a.t":"Fluorenone, it is more polar"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -66,14 +62,10 @@
 {"i":67973,"m":18},
 {"i":67974,"m":19,"set":{"a.ax":["125 yr"]}},
 {"i":67975,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":67976,"m":21,"set":{"a.ax":["ten percent"]}}],
-[
-{"i":67977,"m":402}],
-[
-{"i":67978,"m":23,"set":{"q":"Which of the following is an example of a substitutional alloy?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":67979,"m":404,"set":{"q":"What is 0.3939... as a fraction?","a.t":"13/33"}}],
-[
+{"i":67976,"m":21,"set":{"a.ax":["ten percent"]}},
+{"i":67977,"m":22},
+{"i":67978,"m":23,"set":{"q":"Which of the following is an example of a substitutional alloy?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":67979,"m":24,"set":{"q":"What is 0.3939... as a fraction?","a.t":"13/33"}},
 {"i":67980,"m":25,"set":{"c.W":"4/11","c.X":"2/3","c.Y":"9/11","c.Z":"19/20","a.t":"9/11"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":67981,"m":26},
 {"i":67982,"m":27},
@@ -82,16 +74,13 @@
 {"i":67985,"m":30},
 {"i":67986,"m":31},
 {"i":67987,"m":32},
-{"i":67988,"m":33}],
-[
-{"i":67989,"m":414,"set":{"q":"What is 12^12 (mod 11)?"}}],
-[
+{"i":67988,"m":33},
+{"i":67989,"m":34,"set":{"q":"What is 12^12 (mod 11)?"}},
 {"i":67990,"m":35,"set":{"q":"What is the least common multiple of 6^2 and 9^2?"}},
 {"i":67991,"m":36},
 {"i":67992,"m":37,"set":{"q":"A 5 kilogram block is placed on top of a vertical spring with a spring constant of 400 Newtons per meter. Thai wants to compress this by a distance x such that when the block is released and reaches max height h, the distance from h to x is 1 meter. If g = 10m/s^2, how many centimeters would you need to compress the spring?"}},
-{"i":67993,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":67994,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":20,"q":"Identify all of the following statements that are true about the silicate group. 1) They are the most abundant group of minerals on Earth 2) A silicate can have up to 4 bridging oxygens 3) The fundamental building block of a silicate is SiO2","a":true,"a.t":"1, 2"},"order":["s","f","qt","n","q","a"]}],
+{"i":67993,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":67994,"m":39}],
 [
 {"i":67995,"m":0},
 {"i":67996,"m":1},
@@ -166,10 +155,8 @@
 {"i":68066,"m":31,"set":{"a.ac":["mate copying","non-independent mate choice"]}},
 {"i":68067,"m":32},
 {"i":68068,"m":33},
-{"i":68069,"m":34}],
-[
-{"i":68070,"m":455}],
-[
+{"i":68069,"m":34},
+{"i":68070,"m":35},
 {"i":68071,"m":36,"set":{"q":"When two waves interact with each other, their amplitudes may line up and cancel each other out. What is this phenomenon called?"}},
 {"i":68072,"m":37},
 {"i":68073,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -188,10 +175,8 @@
 {"i":68085,"m":10},
 {"i":68086,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68087,"m":12,"set":{"a.ax":["azeotropic mixture"]}},
-{"i":68088,"m":13,"set":{"q":"When 64 grams of methane are completely combusted, to the nearest integer, how many grams of carbon dioxide are produced?"}}],
-[
-{"i":68089,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":8,"q":"What is 7^15 (mod 50)?","a":true,"a.t":"43"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":68088,"m":13,"set":{"q":"When 64 grams of methane are completely combusted, to the nearest integer, how many grams of carbon dioxide are produced?"}},
+{"i":68089,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":8,"q":"What is 7^15 (mod 50)?","a":true,"a.t":"43"},"order":["s","f","qt","n","q","a"]},
 {"i":68090,"m":15,"set":{"q":"A coffee shop is trying to determine the optimal price of their coffee. They know that if the price is P, the number of cups sold will be 1200 − 200P . If the average cost to produce 1 cup of coffee is $1.50, what price of coffee will produce the highest total profit?","a.ax":["3.75 dollars"]}},
 {"i":68091,"m":16},
 {"i":68092,"m":17},
@@ -222,10 +207,8 @@
 {"i":68116,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68117,"m":2,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68118,"m":3},
-{"i":68119,"m":4}],
-[
-{"i":68120,"m":155,"set":{"q":"What is the cross product of i + j and k?"}}],
-[
+{"i":68119,"m":4},
+{"i":68120,"m":5,"set":{"q":"What is the cross product of i + j and k?"}},
 {"i":68121,"m":6,"set":{"q":"The angular position of a point 50 centimeters away from the center of a rotating disc is given by θ(t) = t^4, where t is time in seconds. What is the translational velocity, in meters per second, of the point at t = 2 seconds?"}},
 {"i":68122,"m":7,"set":{"a.t":"Under constant pressure","a.l":"Y"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68123,"m":8,"set":{"q":"What type of waves are formed when polar air moves towards the equator while tropical air moves toward the poles, typically associated with the jetstream?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -234,10 +217,8 @@
 {"i":68126,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68127,"m":12},
 {"i":68128,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68129,"m":14,"set":{"q":"An event has a 1 in 10,000 probability of occuring any given year. Which of the following is closest to the probability that it occurs at least once over 10,000 years?","c.W":"1 − 2/e","c.X":"1 − 1/e","c.Y":"1 − 1/(2e)","a.t":"1 − 1/e"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":96458,"m":165,"set":{"q":"What is the largest prime number p such that √(17p + 625) is an integer?"}}],
-[
+{"i":68129,"m":14,"set":{"q":"An event has a 1 in 10,000 probability of occuring any given year. Which of the following is closest to the probability that it occurs at least once over 10,000 years?","c.W":"1 − 2/e","c.X":"1 − 1/e","c.Y":"1 − 1/(2e)","a.t":"1 − 1/e"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":96458,"m":15,"set":{"q":"What is the largest prime number p such that √(17p + 625) is an integer?"}},
 {"i":68130,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68131,"m":17},
 {"i":68132,"m":18},
@@ -346,10 +327,8 @@
 {"i":68234,"m":20,"set":{"q":"Vasopressin primarily increases the activity of aquaporin in what parts of the nephron?","a.t":"Collecting duct","a.ac":["distal tubule"]}},
 {"i":68235,"m":21},
 {"i":68236,"m":22,"set":{"q":"Order the following functional groups from smallest to largest ^1H chemical shift 1) Ethylene 2) Acetylene 3) Benzene"}},
-{"i":68237,"m":23,"set":{"c.W":"CH3^+","c.X":"(CH3)3C^+","c.Y":"CH2CHCH2^+","c.Z":"C6H5CH2^+","a.t":"C6H5CH2^+"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":68238,"m":524,"set":{"q":"Let f(x) = (1/2)x^2 − 1. How many real solutions exist to the equation f(f(x)) = 0?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":68237,"m":23,"set":{"c.W":"CH3^+","c.X":"(CH3)3C^+","c.Y":"CH2CHCH2^+","c.Z":"C6H5CH2^+","a.t":"C6H5CH2^+"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":68238,"m":24,"set":{"q":"Let f(x) = (1/2)x^2 − 1. How many real solutions exist to the equation f(f(x)) = 0?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68239,"m":25},
 {"i":68240,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68241,"m":27},
@@ -358,10 +337,8 @@
 {"i":68244,"m":30},
 {"i":68245,"m":31,"set":{"a.t":"1 and 3"}},
 {"i":68246,"m":32,"set":{"a.t":"2,1,3","a.rj":["3,1,2"]}},
-{"i":68247,"m":33}],
-[
-{"i":68248,"m":534,"set":{"q":"Let f(x) = 3x^3 − 8x^2 + 4x − 1. Which of the following best describes the graph y = f(x) at x = 1?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":68247,"m":33},
+{"i":68248,"m":34,"set":{"q":"Let f(x) = 3x^3 − 8x^2 + 4x − 1. Which of the following best describes the graph y = f(x) at x = 1?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68249,"m":35},
 {"i":68250,"m":36,"set":{"q":"A string fixed at both ends has fundamental frequency f . If the tension is quadrupled and the length is doubled with unchanged linear density, in units of f, what is the new fundamental frequency?","c.W":"f/2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68251,"m":37},
@@ -369,25 +346,19 @@
 {"i":68254,"m":40,"set":{"q":"What triskelion protein coats vesicles during receptor-mediated endocytosis and promotes membrane curvature for vesicle formation?"}},
 {"i":68255,"m":41,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68256,"m":42,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68257,"m":43,"set":{"q":"The pink hexaaquacobalt (II) complex is in equilibrium with the blue tetrachlorocobaltate (II) ion. Addition of which of the following reagents will cause the blue hue of solution to intensify? 1) Calcium chloride 2) Acetone 3) Silver nitrate"}}],
-[
-{"i":68258,"m":544,"set":{"q":"Let z be a complex number. If ∥z∥ = 2 and ∥z − 1∥ = √3, what is ∥z + 1∥?","c.W":"√3","c.X":"√5","c.Y":"√7","a.t":"√7"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":68257,"m":43,"set":{"q":"The pink hexaaquacobalt (II) complex is in equilibrium with the blue tetrachlorocobaltate (II) ion. Addition of which of the following reagents will cause the blue hue of solution to intensify? 1) Calcium chloride 2) Acetone 3) Silver nitrate"}},
+{"i":68258,"m":44,"set":{"q":"Let z be a complex number. If ∥z∥ = 2 and ∥z − 1∥ = √3, what is ∥z + 1∥?","c.W":"√3","c.X":"√5","c.Y":"√7","a.t":"√7"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68259,"m":45,"set":{"q":"Aidan flips 8 coins simultaneously. What is the probability that there are more heads than tails?","a.t":"93/256"}},
-{"i":68260,"m":46,"set":{"q":"Light of wavelength 310nm shines on a metal with work function 2.5eV. Using hc = 1240eV · nm, what is the resulting stopping potential in volts?"}}],
-[
-{"i":68261,"m":547}],
-[
+{"i":68260,"m":46,"set":{"q":"Light of wavelength 310nm shines on a metal with work function 2.5eV. Using hc = 1240eV · nm, what is the resulting stopping potential in volts?"}},
+{"i":68261,"m":47},
 {"i":68262,"m":48,"set":{"a.ax":["braided river"]}},
 {"i":68263,"m":49,"set":{"q":"Identify all of the following three properties that one would expect to observe at a passive continental margin: 1) Shallow continental slope 2) Thick sediment beds 3) Trench"}}],
 [
 {"i":68264,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68265,"m":1,"set":{"a.ax":["kinetoplast DNA"]}},
 {"i":68266,"m":2,"set":{"q":"Order the following 3 molecules by increasing number of hydrogen donors. 1) Ammonia 2) Water 3) Hydrogen fluoride"}},
-{"i":68267,"m":3}],
-[
-{"i":96459,"m":424,"set":{"q":"If 25!/(23! + x!) = 24, what is the value of x?","a.t":"24"}}],
-[
+{"i":68267,"m":3},
+{"i":96459,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":3,"q":"If 25!/(23! + x!) = 24, what is the value of x?","a":true,"a.t":"24"},"order":["s","f","qt","n","q","a"]},
 {"i":68268,"m":5},
 {"i":68269,"m":6,"set":{"c.W":"0°","c.X":"60°","c.Y":"90°","c.Z":"180°","a.t":"90°"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68270,"m":7,"set":{"q":"A flywheel with moment of inertia I = 0.50 kg · m^2 rotates at 2.0 rev/s. A constant opposing torque of magnitude 1.0 N · m is applied until it stops. To two significant figures, how many revolutions does it make before stopping?"}},
@@ -397,20 +368,16 @@
 {"i":68274,"m":11,"set":{"a.t":"3"}},
 {"i":68275,"m":12,"set":{"q":"How many vibrational modes are present in cyclopropane?"}},
 {"i":68276,"m":13},
-{"i":68277,"m":14}],
-[
-{"i":96460,"m":295,"set":{"q":"What is the largest integer k such that 7^k divides the binomial coefficient (2026 choose 67)?"}}],
-[
+{"i":68277,"m":14},
+{"i":96460,"m":15,"set":{"q":"What is the largest integer k such that 7^k divides the binomial coefficient (2026 choose 67)?"}},
 {"i":68278,"m":16,"set":{"q":"A long solid wire of radius R carries a steady current I uniformly distributed across its cross-section. What is the ratio between the magnitude of the magnetic field at a radius R/2 to that at a radius R at the surface of the wire?","c.W":"1/4","c.X":"1/2","a.t":"1/2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68279,"m":17,"set":{"q":"A parallel-plate capacitor with area A and separation d has half its area filled side-by-side with a dielectric of κ = 5 and the other half with air. Neglect fringing, what is the new capacitance in terms of the original capacitance C_0?","a.t":"3C_0"}},
 {"i":68280,"m":18,"set":{"a.ac":["TYPE 1B AND TYPE 1C"],"a.ax":["ib and ic"]}},
 {"i":68281,"m":19},
 {"i":68282,"m":20},
 {"i":68283,"m":21,"set":{"q":"Identify all of the following three types of phospholipids that are found in the cell membrane of humans: 1) Phosphatidylethanolamine 2) Phosphatidylcholine 3) Phosphatidylserine"}},
-{"i":68284,"m":22,"set":{"a.ax":["desiccant","drying reagent"]}}],
-[
-{"i":68285,"m":303,"set":{"a.t":"Michael Addition","a.ax":["conjugate addition"]}}],
-[
+{"i":68284,"m":22,"set":{"a.ax":["desiccant","drying reagent"]}},
+{"i":68285,"m":23,"set":{"a.t":"Michael Addition","a.ax":["conjugate addition"]}},
 {"i":68286,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68287,"m":25,"set":{"q":"2026 has exactly 4 factors. Let X be the smallest positive integer with 2026 factors. Which of the following is the closest to log_10 (X)?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68288,"m":26,"set":{"q":"In a double-slit experiment, the fringe spacing on the screen is Δy. If the slit separation is doubled and the screen distance is tripled, while the wavelength is fixed, by what factor is the fringe spacing multiplied by?","c.W":"1/6","c.X":"1/2","c.Y":"3/2","a.t":"3/2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -422,11 +389,9 @@
 {"i":68294,"m":32,"set":{"q":"Order the following 3 organic solvents by increasing boiling point. 1) Dichloromethane 2) Chloroform 3) Carbon tetrachloride"}},
 {"i":68295,"m":33,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68296,"m":34,"set":{"c.X":"2/π^2","c.Y":"1/π"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68297,"m":35}],
-[
-{"i":68298,"m":316,"set":{"q":"An ideal gas undergoes an isothermal expansion. Which best describes the change in its internal energy ΔU?","a.t":"Zero"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68299,"m":317,"set":{"q":"A monatomic ideal gas with γ = 5/3 is initially at temperature 300 K. It undergoes an adiabatic compression that doubles its pressure. In kelvins (K) to the nearest multiple of 100, what is the final temperature of the gas?"}}],
-[
+{"i":68297,"m":35},
+{"i":68298,"m":36,"set":{"q":"An ideal gas undergoes an isothermal expansion. Which best describes the change in its internal energy ΔU?","a.t":"Zero"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":68299,"m":37,"set":{"q":"A monatomic ideal gas with γ = 5/3 is initially at temperature 300 K. It undergoes an adiabatic compression that doubles its pressure. In kelvins (K) to the nearest multiple of 100, what is the final temperature of the gas?"}},
 {"i":68300,"m":38,"set":{"a.t":"It has strong rotational emission at typical molecular cloud temperatures"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68301,"m":39},
 {"i":68302,"m":40,"set":{"q":"PYY is secreted from what section of the small intestine characterized by villi and abundant goblet cells, aiding in nutrient absorption and mucus secretion?"}},
@@ -434,20 +399,16 @@
 {"i":68304,"m":42,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68305,"m":43},
 {"i":68306,"m":44},
-{"i":68307,"m":45}],
-[
-{"i":68308,"m":326,"set":{"q":"In Compton scattering of photons from stationary electrons, what is the maximum possible wavelength shift Δλ_max in terms of the electron Compton wavelength λ_C?","c.W":"0λ_C","c.X":"1λ_C","c.Y":"2λ_C","c.Z":"4λ_C","a.t":"2λ_C"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":68307,"m":45},
+{"i":68308,"m":46,"set":{"q":"In Compton scattering of photons from stationary electrons, what is the maximum possible wavelength shift Δλ_max in terms of the electron Compton wavelength λ_C?","c.W":"0λ_C","c.X":"1λ_C","c.Y":"2λ_C","c.Z":"4λ_C","a.t":"2λ_C"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68309,"m":47,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68310,"m":48},
 {"i":68311,"m":49,"set":{"a.ax":["langmuir circulation cells","langmuir cells"]}}],
 [
 {"i":68312,"m":0,"set":{"q":"There are two regulatory mechanisms for the trp operon: one involving the trp repressor and the other involving the trpL sequence. Which of the following combinations of trp regulation occur when tryptophan levels are high?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68313,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68314,"m":2,"set":{"q":"At the Hsu Lab, Sam is working on an organic synthesis but gets a percent yield fo 500% after isolating his product. The 1H-NMR reveals that his sample is heavily contaminated with water. Which of the following solvents is most suitable for azeotropic removal of water?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":68315,"m":53,"set":{"q":"The Soai reaction, which proceeds by the following scheme, autocatalytically converts pyrimidine-5-carbaldehyde into an enantioenriched, chiral alcohol. What family of functions describes its concentration as a function of time?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":68314,"m":2,"set":{"q":"At the Hsu Lab, Sam is working on an organic synthesis but gets a percent yield fo 500% after isolating his product. The 1H-NMR reveals that his sample is heavily contaminated with water. Which of the following solvents is most suitable for azeotropic removal of water?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":68315,"m":3,"set":{"q":"The Soai reaction, which proceeds by the following scheme, autocatalytically converts pyrimidine-5-carbaldehyde into an enantioenriched, chiral alcohol. What family of functions describes its concentration as a function of time?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68316,"m":4,"set":{"a.ac":["Gram-Schmidt"],"a.ax":["Gram-Schmidt Algorithm"]}},
 {"i":68317,"m":5,"set":{"q":"Let R be the annulus centered at the origin with radii of 3 and 5. What is the integral of √(x^2 + y^2) on this region?","c.W":"184π/3","c.X":"196π/3","c.Y":"200π/3","c.Z":"212π/3","a.t":"196π/3"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68318,"m":6,"set":{"a.t":"√(3g/L)"}},
@@ -457,10 +418,8 @@
 {"i":68322,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68323,"m":11},
 {"i":68324,"m":12,"set":{"c.W":"1H","c.X":"13C","c.Y":"15N","c.Z":"19F","a.t":"15N"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68325,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":68326,"m":64,"set":{"q":"What is the remainder when 7^38 is divided by 13?"}}],
-[
+{"i":68325,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":68326,"m":14,"set":{"q":"What is the remainder when 7^38 is divided by 13?"}},
 {"i":68327,"m":15,"set":{"q":"How many lattice points are strictly in the interior of the region defined by |x| + |2y| ≤ 10?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68328,"m":16,"set":{"c.W":"q′ = −q R/a at b = R^2/a","c.X":"q′ = −q a/R at b = R^2/a","c.Y":"q′ = +q R/a at b = R^2/a","c.Z":"q′ = −q R/a at b = a^2/R","a.t":"q′ = −q R/a at b = R^2/a"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68329,"m":17,"set":{"a.t":"F = k q^2Ra/(a^2 − R^2)^2","a.ax":["kq^2Ra/(a^2-R^2)^2"]}},
@@ -501,10 +460,8 @@
 {"i":68363,"m":1},
 {"i":68364,"m":2},
 {"i":68365,"m":3,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68366,"m":4}],
-[
-{"i":96052,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":3,"q":"What is ∫_0^(π/2) 1/(1 + tan x)?","a":true,"a.t":"π/4"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":68366,"m":4},
+{"i":96052,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":3,"q":"What is ∫_0^(π/2) 1/(1 + tan x)?","a":true,"a.t":"π/4"},"order":["s","f","qt","n","q","a"]},
 {"i":68367,"m":6,"set":{"c.W":"2/7","c.X":"5/12","c.Y":"7/12","c.Z":"5/7","a.t":"5/7"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68368,"m":7,"set":{"q":"A disk of mass M and radius R spinning at angular velocity ω_0 is dropped onto a rough horizontal surface. After the disk begins rolling without slipping, in terms of R and ω_0, what is its final linear speed?","a.t":"(1/3)Rω_0","a.ax":["R*omega_0/3"]}},
 {"i":68369,"m":8,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -523,10 +480,8 @@
 {"i":68382,"m":21,"set":{"q":"A man who is a balanced carrier of the 14-21 Robertsonian translocation marries a healthy woman. What is the probability their first two children will have trisomies and their third child will be a balanced carrier?"}},
 {"i":68383,"m":22,"set":{"q":"How many molecules participate in the rate-determining step of a typical SN1 reaction?"}},
 {"i":68384,"m":23},
-{"i":68385,"m":24,"set":{"q":"What is the alternating sum of reciprocals of odd integers beginning with 1 − 1/3 + 1/5 − ...?","a.t":"π/4"}}],
-[
-{"i":96461,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":13,"q":"Evaluate the infinite series Σ_(n=1)^∞ (−1)^(n+1)/n^2.","c":true,"c.W":"(ln 2)^2","c.X":"(ln 2)^2/2","c.Y":"π^2/8","c.Z":"π^2/12","a":true,"a.t":"π^2/12","a.l":"Z"},"order":["s","f","qt","n","q","c","a"]}],
-[
+{"i":68385,"m":24,"set":{"q":"What is the alternating sum of reciprocals of odd integers beginning with 1 − 1/3 + 1/5 − ...?","a.t":"π/4"}},
+{"i":96461,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":13,"q":"Evaluate the infinite series Σ_(n=1)^∞ (−1)^(n+1)/n^2.","c":true,"c.W":"(ln 2)^2","c.X":"(ln 2)^2/2","c.Y":"π^2/8","c.Z":"π^2/12","a":true,"a.t":"π^2/12","a.l":"Z"},"order":["s","f","qt","n","q","c","a"]},
 {"i":68386,"m":26,"set":{"q":"A wave has dispersion relation ω = Ak^2 where A is a constant. What is the ratio of the group velocity to the phase velocity?","c.W":"1/2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68387,"m":27,"set":{"c.W":"T ∼ ℏ^2n^(2/3)/(mk_B)","c.X":"T ∼ mk_B/(ℏ^2n^(2/3))","c.Y":"T ∼ ℏn^(1/3)/(mk_B)","c.Z":"T ∼ k_B/(ℏ^2mn^(2/3))","a.t":"T ∼ ℏ^2n^(2/3)/(mk_B)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68388,"m":28},
@@ -536,11 +491,9 @@
 {"i":68392,"m":32,"set":{"q":"In the Van der Waals modification of the ideal gas law, what physical phenomenon does the term an^2/V^2 correct for?","a.ac":["attractive/repulsive forces","IMFs"]}},
 {"i":68393,"m":33},
 {"i":68394,"m":34},
-{"i":68395,"m":35,"set":{"q":"Alice and Bob both flip 4 fair coins. What is the probability that they both get the exact same number of heads?","a.t":"35/128"}}],
-[
+{"i":68395,"m":35,"set":{"q":"Alice and Bob both flip 4 fair coins. What is the probability that they both get the exact same number of heads?","a.t":"35/128"}},
 {"i":68396,"m":36,"set":{"q":"A 3D nonrelativistic ideal Fermi gas at T = 0 has total energy U and volume V. In terms of the energy density u = U/V, what is its pressure?","c.W":"u/3","c.X":"2u/3","c.Y":"2u/5","c.Z":"5u/2","a.t":"2u/3"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68397,"m":37,"set":{"q":"For a spin-1/2 3D ideal Fermi gas of number density n = N/V at T = 0, the filled Fermi sphere satisfies n = k_F^3/(3π^2). In terms of n, m, and ℏ, what is the Fermi energy E_F?","a.t":"E_F = (ℏ^2/2m)(3π^2n)^(2/3)","a.ax":["(ℏ^2(3π^2)^(2/3)/2m) n^(2/3)","(hbar^2/2m)(3pi^2 n)^(2/3)"]}}],
-[
+{"i":68397,"m":37,"set":{"q":"For a spin-1/2 3D ideal Fermi gas of number density n = N/V at T = 0, the filled Fermi sphere satisfies n = k_F^3/(3π^2). In terms of n, m, and ℏ, what is the Fermi energy E_F?","a.t":"E_F = (ℏ^2/2m)(3π^2n)^(2/3)","a.ax":["(ℏ^2(3π^2)^(2/3)/2m) n^(2/3)","(hbar^2/2m)(3pi^2 n)^(2/3)"]}},
 {"i":68398,"m":38,"set":{"q":"Crater saturation equilibrium is the state in which a surface is so heavily cratered that new impacts tend to erase older craters at roughly the same rate they form. Order the following three moons from least close to most close to crater saturation equilibrium: 1) Titan 2) Enceladus 3) Mimas","a.ac":["ENCLEADUS, TITAN, MIMAS"]}},
 {"i":68399,"m":39,"set":{"a.ac":["1","2","3"]}},
 {"i":68400,"m":40,"set":{"q":"During plant development and in response to wounding or pathogen attack, plants deposit a β-1,3-linked glucose polymer at plasmodesmata and phloem sieve plates to regulate intercellular transport. What is the name of this carbohydrate?"}},
@@ -555,10 +508,8 @@
 {"i":68409,"m":49}],
 [
 {"i":68410,"m":0},
-{"i":68411,"m":1,"set":{"q":"A patient presents to your emergency department with diabetic ketoacidosis (DKA). They have fruity smelling breath with every exhale. In order, what causes the fruit smelling breath, and what causes the acidosis?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":68412,"m":602,"set":{"q":"In the Suzuki coupling, what functional group is coupled to aryl halides, forming a sp^2-sp^2 carbon-carbon bond?"}}],
-[
+{"i":68411,"m":1,"set":{"q":"A patient presents to your emergency department with diabetic ketoacidosis (DKA). They have fruity smelling breath with every exhale. In order, what causes the fruit smelling breath, and what causes the acidosis?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":68412,"m":2,"set":{"q":"In the Suzuki coupling, what functional group is coupled to aryl halides, forming a sp^2-sp^2 carbon-carbon bond?"}},
 {"i":68413,"m":3,"set":{"q":"Nathan prepares a cobalt hexacyanide complex that is determined to be a tripotassium salt. Which of these descriptors apply?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68414,"m":4,"set":{"q":"Given that 100! ≈ 9.3 × 10^157, which is closest to the number of derangements of the integers from 1 to 100 inclusive?","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":68415,"m":5},
@@ -570,10 +521,8 @@
 {"i":68422,"m":12},
 {"i":68423,"m":13},
 {"i":68424,"m":14},
-{"i":68425,"m":15}],
-[
-{"i":68426,"m":616,"set":{"q":"At a boundary between two linear dielectric materials with no free surface charge, which of the following must be continuous across the boundary? 1) The tangential component of E 2) The normal component of E 3) The normal component of D","a.ax":["tangential E and normal D"]}}],
-[
+{"i":68425,"m":15},
+{"i":68426,"m":16,"set":{"q":"At a boundary between two linear dielectric materials with no free surface charge, which of the following must be continuous across the boundary? 1) The tangential component of E 2) The normal component of E 3) The normal component of D","a.ax":["tangential E and normal D"]}},
 {"i":68427,"m":17,"set":{"q":"A cylindrical capacitor has inner radius a, outer radius b, and length L ≫ b. A cylindrical dielectric shell with constant κ fills the region from radius a to radius c, where a < c < b. Express the capacitance in terms of ε_0, κ, a, b, c, and L.","a.t":"2πε_0L/((1/κ) ln(c/a) + ln(b/c))"}},
 {"i":68428,"m":18},
 {"i":68429,"m":19},
@@ -590,10 +539,8 @@
 {"i":68440,"m":31},
 {"i":68441,"m":32,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68442,"m":33,"set":{"q":"Ben prepares iron coordination complexes with sulfido (S^(2−)) and hydroxo (OH^−) ligands. According to Hard-Soft Acid-Base theory, which ligands are most likely to form insoluble Fe(II) and Fe(III) salts, respectively?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68443,"m":34,"set":{"q":"When multiplying 2 n × n matrices using the Strassen algorithm, the time complexity can best be described as O(n^α). To the nearest hundredth, what is the value of α?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":68444,"m":635,"set":{"q":"Identify all of the solutions to the following ODE: y′′′ − 4y′′ + 5y′ − 2y = 0 1) 3xe^x 2) 4e^x + 5e^(2x) 3) xe^(2x)"}}],
-[
+{"i":68443,"m":34,"set":{"q":"When multiplying 2 n × n matrices using the Strassen algorithm, the time complexity can best be described as O(n^α). To the nearest hundredth, what is the value of α?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":68444,"m":35,"set":{"q":"Identify all of the solutions to the following ODE: y′′′ − 4y′′ + 5y′ − 2y = 0 1) 3xe^x 2) 4e^x + 5e^(2x) 3) xe^(2x)"}},
 {"i":68445,"m":36,"set":{"q":"A quantum harmonic oscillator is in its first excited state. Using the raising and lowering operators, what is the expectation value of x^2 in terms of ℏ, m, and ω?","c.W":"ℏ/(2mω)","c.X":"ℏ/(mω)","c.Y":"3ℏ/(2mω)","c.Z":"2ℏ/(mω)","a.t":"3ℏ/(2mω)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68446,"m":37,"set":{"q":"A 3D cubical cavity supports standing-wave modes labeled by nonnegative integers (n_x, n_y, n_z), not all zero. If n_x, n_y, and n_z can each be 0, 1, 2, or 3, how many distinct mode triplets are possible?"}},
 {"i":68447,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -613,10 +560,8 @@
 {"i":68460,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68461,"m":2,"set":{"q":"The Evans Method and Guoy balance are chemical techniques to measure what quantity, which is proportional to the number of unpaired d-electrons?"}},
 {"i":68462,"m":3,"set":{"q":"What is the symmetry operation that results from applying a C_2 rotation 67 times, followed by inversion 41 times?","a.t":"σ_h","a.ax":["horizontal mirror plane"]}},
-{"i":68463,"m":4,"set":{"q":"Order the following numbers in order of increasing value: 1) log_2 10; 2) π; 3) √12"}}],
-[
-{"i":96444,"m":335,"set":{"q":"A 7-segment display is often used in digital clocks to display time. Assuming that a configuration refers to one of the 128 possible ways to light up the display, answer the following three questions: 1) What digit uses the most segments in this display? 2) How many configurations have a prime number of lit segments? 3) If neither reflections nor rotations are unique, how many distinct configurations exist on the display?","a.t":"1) 8; 2) 78; 3) 48"}}],
-[
+{"i":68463,"m":4,"set":{"q":"Order the following numbers in order of increasing value: 1) log_2 10; 2) π; 3) √12"}},
+{"i":96444,"m":5,"set":{"q":"A 7-segment display is often used in digital clocks to display time. Assuming that a configuration refers to one of the 128 possible ways to light up the display, answer the following three questions: 1) What digit uses the most segments in this display? 2) How many configurations have a prime number of lit segments? 3) If neither reflections nor rotations are unique, how many distinct configurations exist on the display?","a.t":"1) 8; 2) 78; 3) 48"}},
 {"i":96050,"m":6,"set":{"c.W":"√(GM/(2a))","c.X":"√(GM/a)","c.Y":"√(2GM/a)"},"sub":{"a":["t","l"]}},
 {"i":68465,"m":7,"set":{"q":"A bead of mass m slides without friction on a circular hoop of radius R rotating about a vertical diameter with constant angular velocity ω. At what angle θ from the bottom of the hoop (measured from center) is there a stable equilibrium for ω > √(g/R)?","a.t":"θ = cos^(-1)(g/(Rω^2))","a.ax":["arccos(g/(R omega^2))"]}},
 {"i":68466,"m":8,"set":{"q":"Given the following sequence of rock from bottom to top in a column: Limestone, Sandstone, Limestone, Sandstone, Shale, which of the following sequences of events most likely occurred?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -624,11 +569,9 @@
 {"i":68468,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68469,"m":11,"set":{"q":"A population of flowers contains blue, yellow, and red as its possible phenotypes. When crossing true-breeding blue flowers with true-breeding yellow flowers, you only get red flowers as the F1 generation. When crossing the F1 red flowers amongst themselves, you get 80 blue offspring, 60 yellow offspring, and 180 red offspring. Which of the following statements is true?","c.X":"Crossing the resultant blue offspring with each other produces only blue offspring","a.t":"Crossing the resultant blue offspring with each other produces only blue offspring"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68470,"m":12,"set":{"q":"Which of the following are true of Helmholtz and Gibbs Free Energy? 1) The integrated formulas require only pressure to be held constant 2) Entropy is a natural variable in both differential identities 3) The magnitude of Helmholtz Free Energy is identically larger than the magnitude of Gibbs Free Energy"}},
-{"i":68471,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":68472,"m":344,"set":{"q":"Let A be the set {1, 2, 3, 4, 5}. Let f: A → A be a function. How many functions f(x) satisfy f(f(f(x))) = x for all x in A?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68473,"m":345,"set":{"q":"Let f(x) equal the number of integers k such that C(x, k) is odd. What is the maximum value of f(x) when x is an integer between 1 and 2026, inclusive?"}}],
-[
+{"i":68471,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":68472,"m":14,"set":{"q":"Let A be the set {1, 2, 3, 4, 5}. Let f: A → A be a function. How many functions f(x) satisfy f(f(f(x))) = x for all x in A?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":68473,"m":15,"set":{"q":"Let f(x) equal the number of integers k such that C(x, k) is odd. What is the maximum value of f(x) when x is an integer between 1 and 2026, inclusive?"}},
 {"i":68474,"m":16,"set":{"q":"Consider the Ampère-Maxwell law. Taking the divergence of both sides and using Gauss’s law, what must be true for the equation to be self-consistent?","c.W":"∇ · J = 0","c.X":"∇ · J + ∂ρ/∂t = 0","c.Y":"∇ · E = 0","c.Z":"∂ρ/∂t = 0","a.t":"∇ · J + ∂ρ/∂t = 0"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68475,"m":17,"set":{"a.t":"E = (μ_0Nr/2L)(dI/dt)"}},
 {"i":68476,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -645,10 +588,8 @@
 {"i":68488,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68489,"m":31,"set":{"q":"Vishal buys unbloomed poinsettias, a short-day plant, for his significant other on Christmas. When he presents them to her, he wants the poinsettias to be fully bloomed in beautiful red colors. If he buys them at 1:00 AM and his date is at 10:00 PM, what combinations of light and darkness would be appropriate for his goal? 1) Keep in the darkness until 10:00 AM, then keep in white light until his date 2) Keep in the darkness until 2:00 PM, then keep in white light until his date 3) Keep in the darkness until 10:00 AM, 680 nanometer light flash, keep in darkness again until 2:00 PM, then keep in white light until his date","a.t":"2"}},
 {"i":68490,"m":32},
-{"i":68491,"m":33,"set":{"q":"Which of the following statements are consistent with nucleophile trajectory in the Felkin-Anh model? 1) Sodium hydride approaches towards the small substituent 2) Organolithiums may approach towards the medium or large substituent 3) Organolithiums can increase DR by transition state chelation"}}],
-[
-{"i":96462,"m":364,"set":{"q":"Compute Γ(7/2).","a.t":"15√π/8","a.ax":["15/8 √π","(15/8)√π"]}}],
-[
+{"i":68491,"m":33,"set":{"q":"Which of the following statements are consistent with nucleophile trajectory in the Felkin-Anh model? 1) Sodium hydride approaches towards the small substituent 2) Organolithiums may approach towards the medium or large substituent 3) Organolithiums can increase DR by transition state chelation"}},
+{"i":96462,"m":34,"set":{"q":"Compute Γ(7/2).","a.t":"15√π/8","a.ax":["15/8 √π","(15/8)√π"]}},
 {"i":68492,"m":35,"set":{"q":"Let T be a regular tetrahedron with side length 4, and let X be the centroid of the tetrahedron. Let V be the region inside T that is closer to X than any of the 4 vertices of T . What is the ratio of the volume of V to the volume of T?","a.t":"101/128"}},
 {"i":68493,"m":36,"set":{"q":"At low temperatures, the heat capacity of a metal has the form C = γT + αT^3, what particle contributes to the linear term?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68494,"m":37,"set":{"q":"A photon gas (blackbody radiation) has energy density u = aT^4. In terms of a and T, what is its entropy density s?","a.t":"(4/3)aT^3"}},
@@ -657,10 +598,8 @@
 {"i":68497,"m":40},
 {"i":68498,"m":41},
 {"i":68499,"m":42},
-{"i":68500,"m":43,"set":{"q":"Diazocines are a class of photoswitchable, bridged azobenzenes. In the ground state, the Z-boat isomer is favored. Upon excitation with UV light, which metastable conformer is most stable?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":96051,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":23,"q":"Let x = e^(2iπ/9). What is ∏_(k=0)^8 (2 − x^k)?","a":true,"a.t":"511"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":68500,"m":43,"set":{"q":"Diazocines are a class of photoswitchable, bridged azobenzenes. In the ground state, the Z-boat isomer is favored. Upon excitation with UV light, which metastable conformer is most stable?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":96051,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":23,"q":"Let x = e^(2iπ/9). What is ∏_(k=0)^8 (2 − x^k)?","a":true,"a.t":"511"},"order":["s","f","qt","n","q","a"]},
 {"i":68501,"m":45,"set":{"a.t":"√5"}},
 {"i":68502,"m":46,"set":{"q":"A photon of energy E collides head-on with an electron at rest. After the collision, the electron moves in the original photon direction. What is the minimum photon energy E for this to be kinematically possible?","c.W":"(1/2)m_ec^2","c.X":"m_ec^2","c.Y":"2m_ec^2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68503,"m":47,"set":{"q":"Two photons each have energy E and their directions of travel make a 60° angle with each other. What is the invariant mass M of the two-photon system in terms of E and c?","a.t":"M = E/c^2"}},
@@ -679,10 +618,8 @@
 {"i":68515,"m":10,"set":{"a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":68516,"m":11,"set":{"q":"Which of the following answer choices best describes the effect that a rapid increase in the NADH/NAD+ ratio in the mitochondrial matrix would have on the Citric Acid Cycle?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68517,"m":12,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68518,"m":13}],
-[
-{"i":68519,"m":564,"set":{"q":"What is Σ_(n=0)^∞ C_n/4^n, where C_n is the nth Catalan number?"}}],
-[
+{"i":68518,"m":13},
+{"i":68519,"m":14,"set":{"q":"What is Σ_(n=0)^∞ C_n/4^n, where C_n is the nth Catalan number?"}},
 {"i":68520,"m":15},
 {"i":68521,"m":16,"set":{"q":"In some inertial frame, uniform fields satisfy E ⊥ B and E > cB. One can boost parallel to E × B to reach a frame where B′ = 0. What is the magnitude of the electric field in that frame?","c.X":"√(E^2 − c^2B^2)","c.Y":"(E^2 − c^2B^2)/E","c.Z":"√(E^2 + c^2B^2)","a.t":"√(E^2 − c^2B^2)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68522,"m":17,"set":{"a.t":"v^2/c^2","a.ax":["β^2"]}},
@@ -692,10 +629,8 @@
 {"i":68526,"m":21},
 {"i":68527,"m":22},
 {"i":68528,"m":23,"set":{"q":"Molecular oxygen can be inserted into gold hydride complexes by a radical chain mechanism. What order is the reaction in the gold complex, and in which solvent would it proceed most quickly?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68529,"m":24,"set":{"q":"Consider the series 1 − 1/2 + 1/3 − 1/4 + .... According to the Riemann Rearrangement Theorem, which of the following three sums can be possible values of this series, when the series is rearranged? 1) ln 2 2) π/2 3) π/3"}}],
-[
-{"i":68530,"m":575,"set":{"q":"In the equation x^3 ≡ 1 (mod 2401), how many integer solutions exist between 0 and 2400 inclusive?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":68529,"m":24,"set":{"q":"Consider the series 1 − 1/2 + 1/3 − 1/4 + .... According to the Riemann Rearrangement Theorem, which of the following three sums can be possible values of this series, when the series is rearranged? 1) ln 2 2) π/2 3) π/3"}},
+{"i":68530,"m":25,"set":{"q":"In the equation x^3 ≡ 1 (mod 2401), how many integer solutions exist between 0 and 2400 inclusive?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68531,"m":26,"set":{"a.ax":["Routh reduction"]}},
 {"i":68532,"m":27,"set":{"q":"A torque-free rigid body has principal moments I_1 < I_2 < I_3. If it spins primarily about the axis with moment I_2 with small perturbations, the perturbation amplitude evolves as e^(σt) where σ^2 is proportional to:","c.W":"(I_3 − I_2)(I_2 − I_1), so σ is real","c.X":"(I_3 − I_2)(I_1 − I_2), so σ is imaginary","c.Y":"(I_1 − I_3)^2, so σ is imaginary","c.Z":"(I_2 − I_1)(I_2 − I_3), so σ is imaginary","a.t":"(I_3 − I_2)(I_2 − I_1), so σ is real"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68533,"m":28,"set":{"c.X":"The jet stream is migrating northward, which strengthens Rossby wave formation.","c.Z":"The jet stream is migrating southward, which strengthens Rossby wave formation.","a.t":"The jet stream is migrating northward, which strengthens Rossby wave formation."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -716,10 +651,8 @@
 {"i":68548,"m":43,"set":{"q":"How many 1H NMR signals with integration 3 are expected for DMF?"}},
 {"i":68549,"m":44,"set":{"q":"What theorem states that two quadratic forms over ℚ are equivalent over ℚ if and only if they are equivalent over ℝ and over ℚ_p for every prime p?","a.t":"Hasse–Minkowski Theorem","a.ax":["local–global principle","Hasse principle for quadratic forms"]}},
 {"i":68550,"m":45,"set":{"a.t":"√(5 + 2√3)"}},
-{"i":68551,"m":46,"set":{"q":"In terms of r_s, at what distance does the escape velocity from a non-rotating black hole equal c/2?","c.W":"(7/4)r_s","c.X":"(8/3)r_s","c.Y":"(9/2)r_s","c.Z":"4r_s","a.t":"4r_s"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":68552,"m":597,"set":{"q":"In Schwarzschild spacetime, light emitted at radius r_e and received at infinity has gravitational redshift 1 + z = 1/√(1 − 2GM/(r_e c^2)). If a photon is received at infinity with half the emission frequency, what is r_e?","a.t":"8GM/(3c^2)","a.ax":["8GM/3c^2"]}}],
-[
+{"i":68551,"m":46,"set":{"q":"In terms of r_s, at what distance does the escape velocity from a non-rotating black hole equal c/2?","c.W":"(7/4)r_s","c.X":"(8/3)r_s","c.Y":"(9/2)r_s","c.Z":"4r_s","a.t":"4r_s"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":68552,"m":47,"set":{"q":"In Schwarzschild spacetime, light emitted at radius r_e and received at infinity has gravitational redshift 1 + z = 1/√(1 − 2GM/(r_e c^2)). If a photon is received at infinity with half the emission frequency, what is r_e?","a.t":"8GM/(3c^2)","a.ax":["8GM/3c^2"]}},
 {"i":68553,"m":48,"set":{"q":"Order the following three feedback mechanisms in increasing order of time taken for the effects of the cycle to be significantly felt: 1) Carbonate-silicate weathering 2) Cloud feedback 3) Water vapor feedback."}},
 {"i":68554,"m":49}]
 ]

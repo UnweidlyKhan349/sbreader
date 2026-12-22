@@ -492,8 +492,7 @@
 {"i":70342,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":15,"q":"How many 3-digit positive integers have the product of their digits equal to 24?","a":true,"a.t":"21","pg":10},"order":["s","f","qt","n","q","a","pg"]},
 {"i":70343,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70344,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"For how many distinct integers x is (x^2-7x+11)^(x^2-2x) equal to 1?","a":true,"a.t":"4"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":70344,"m":9,"set":{"q":"For how many distinct integers x is (x^2-7x+11)^(x^2-2x) equal to 1?"}},
 {"i":70345,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70346,"m":20,"set":{"a.ax":["madreporite plate","sieve plate"]}},
 {"i":70347,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],

@@ -578,8 +578,7 @@
 [
 {"i":51622,"m":24,"set":{"q":"What is the largest possible real domain of the following function: f(x) = sin(x)/ln(x)?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70502,"m":148,"set":{"q":"You have an unknown acid with pKa of 5. What is the pH of a 0.1 molar solution of this acid?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":70502,"m":10,"set":{"q":"You have an unknown acid with pKa of 5. What is the pH of a 0.1 molar solution of this acid?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70503,"m":15,"set":{"s":"chem","q":"Researchers in the Jarillo-Herrero group at MIT have discovered that rotating adjacent sheets of graphene in a graphene lattice can change the electronic properties of the lattice. What is the main force that holds graphene sheets together?"}}],
 [
 {"i":70511,"m":41,"set":{"q":"Transcription factors can often be split into DNAbinding and activation domains. Scientists exploit this fact to study protein interactions in which of the following assays?","c.W":"ChIP-seq"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -614,8 +613,7 @@
 {"i":70549,"m":26},
 {"i":70550,"m":28,"set":{"q":"Which of the following animals would exhibit a pulmocutaneous circuit?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70551,"m":187,"set":{"q":"Find the roots of the quartic equation x^4 + 2x^3 + 2x^2 + 2x + 1 = 0.","a.ax":["-1, +-i"]}}],
-[
+{"i":70551,"m":3,"set":{"q":"Find the roots of the quartic equation x^4 + 2x^3 + 2x^2 + 2x + 1 = 0.","a.ax":["-1, +-i"]}},
 {"i":70552,"m":6,"set":{"q":"Antidepressant medications such as fluoxetine (Prozac) and sertraline (Zoloft) work by which of the following mechanisms?","c.Z":"Serotonin-norepinephrine reuptake inhibition"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":70554,"m":18}],

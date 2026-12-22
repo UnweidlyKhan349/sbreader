@@ -536,10 +536,8 @@
 {"i":27800,"m":10,"set":{"s":"phys"}},
 {"i":27801,"m":11,"set":{"s":"ess","a.t":"1,3"}},
 {"i":27802,"m":12,"set":{"q":"At what x value is the Mean Value Theorem satisfied when applied to f(x) = 10 x^2 – 2 x + 1 across the interval x = 0 to x = 8?"}},
-{"i":27803,"m":13,"set":{"q":"The double factorial is similar to the factorial, but is defined as the product of every other integer. For example, 7!! = 7 × 5 × 3 × 1. How many trailing zeros does 2020!! have?"}}],
-[
-{"i":70314,"m":474,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":27803,"m":13,"set":{"q":"The double factorial is similar to the factorial, but is defined as the product of every other integer. For example, 7!! = 7 × 5 × 3 × 1. How many trailing zeros does 2020!! have?"}},
+{"i":70314,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":27805,"m":15,"set":{"a.t":"2,4,3,1"}},
 {"i":27806,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":27807,"m":17,"set":{"q":"A train is headed directly towards an observer with an initial velocity of 360 m/s. As the bell on the train rings for the first time, it begins decelerating at 18 m/s^2. The bell rings a total of four times with a uniform spacing of 1 second. Assuming the speed of sound to be 343 m/s, order the four bell rings from FIRST to reach the observer to the last, using 1 for the first ring, 2 for the second ring, and so on.","a.t":"2,1,3,4"}},
@@ -556,10 +554,8 @@
 {"i":27818,"m":28,"set":{"a.t":"2 R ln 3"}},
 {"i":27819,"m":29,"set":{"c.Y":"λ √2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":27820,"m":30},
-{"i":70316,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":70317,"m":492,"set":{"q":"Which of the following classes of carbocations is the least stable?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":70316,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70317,"m":32,"set":{"q":"Which of the following classes of carbocations is the least stable?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":27823,"m":33},
 {"i":27824,"m":34,"set":{"s":"ess","a.ac":["K - 40"]}},
 {"i":27825,"m":35,"set":{"s":"chem","a.t":"1,2"}},

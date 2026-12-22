@@ -1,7 +1,7 @@
 [
 [
 {"i":52251,"m":0},
-{"i":96463,"m":1,"set":{"q":"Given that a = 3i − 4j, b = 7i − 3j and c = −2i + 5j, what is the value of a · (3b − 2c)?","a.t":"151","pg":11}},
+{"i":96463,"m":1,"set":{"q":"Given that a = 3i − 4j, b = 7i − 3j and c = −2i + 5j, what is the value of a · (3b − 2c)?","a.t":"151"}},
 {"i":52252,"m":2},
 {"i":52253,"m":3},
 {"i":52254,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":3,"q":"Researchers at SLAC are attempting to use the LUX-ZEPLIN detector to observe WIMPs, potential candidates for dark matter. Identify all of the following three forces that WIMPs are thought to interact with: 1) Electromagnetic force; 2) Weak force; 3) Gravity.","a":true,"a.t":"2 AND 3","pg":2},"order":["s","f","qt","n","q","a","pg"]},

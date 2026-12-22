@@ -8,10 +8,8 @@
 {"i":22762,"m":5,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22763,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22764,"m":7},
-{"i":22765,"m":8,"set":{"q":"Vincent goes to the store and buys 72 watermelons. He gives 1/6 of the watermelons to his friend Aryeh and then gives 20% of the remaining watermelons to his other friend James. How many watermelons does he have left for himself?"}}],
-[
-{"i":71019,"m":49,"set":{"q":"Find the equation of the slant asymptote of (x^2 + 4x + 7)/(x + 3)."}}],
-[
+{"i":22765,"m":8,"set":{"q":"Vincent goes to the store and buys 72 watermelons. He gives 1/6 of the watermelons to his friend Aryeh and then gives 20% of the remaining watermelons to his other friend James. How many watermelons does he have left for himself?"}},
+{"i":71019,"m":9,"set":{"q":"Find the equation of the slant asymptote of (x^2 + 4x + 7)/(x + 3)."}},
 {"i":22767,"m":10},
 {"i":22768,"m":11},
 {"i":22769,"m":12},
@@ -158,10 +156,8 @@
 {"i":22902,"m":29,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22903,"m":30,"set":{"a.t":"The first minerals in the continuous branch are sodium rich while the later minerals are calcium rich"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22904,"m":31,"set":{"a.t":"4,3,1,2"}},
-{"i":22905,"m":32}],
-[
-{"i":71028,"m":153,"set":{"f":"SA","q":"If log_5(2) = 0.43 and log_5(3) = 0.68, find log_12(25), as a fraction in simplest form?"}}],
-[
+{"i":22905,"m":32},
+{"i":71028,"m":33,"set":{"f":"SA","q":"If log_5(2) = 0.43 and log_5(3) = 0.68, find log_12(25), as a fraction in simplest form?"},"del":["pg"]},
 {"i":22906,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22907,"m":35,"set":{"a.ax":["G6PD","G6PDH"]}},
 {"i":22908,"m":36,"set":{"s":"phys","a.ax":["carnot limit","carnot cycle efficiency"]}},
@@ -201,10 +197,8 @@
 {"i":45187,"m":29,"set":{"s":"ess","q":"In hydrocarbon traps, caprocks are responsible for ensuring that hydrocarbons do not migrate to the surface. Which of the following characteristics of a rock would make for the best possible caprock?","c":true,"c.W":"Low permeability, low porosity","c.X":"Low permeability, high porosity","c.Y":"High permeability, low porosity","c.Z":"High permeability, high porosity","a.t":"Low permeability, low porosity","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":22940,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22941,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":22942,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":71031,"m":193,"set":{"q":"If y ≥ x/2 + 7 and x ≥ y/2 + 7, find the minimum value of x + y."}}],
-[
+{"i":22942,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":71031,"m":33,"set":{"q":"If y ≥ x/2 + 7 and x ≥ y/2 + 7, find the minimum value of x + y."}},
 {"i":22944,"m":34},
 {"i":22945,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22947,"m":37},
@@ -230,10 +224,8 @@
 {"i":22966,"m":16,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22967,"m":17,"set":{"s":"bio","q":"One of the many applications of technetium-99m is its usage in imaging conditions of the thyroid gland because uptake of technetium-99m is correlated with uptake of radioactive iodine. By name or number, identify all of the following three conditions in which uptake of radioactive iodine would increase: 1) Hashimoto’s thyroiditis, 2) Grave’s disease, 3) Jod-Basedow hyperthyroidism"}},
 {"i":22968,"m":18,"set":{"q":"A Type Iax supernova would have a progenitor and remnant of, respectively, which of the following?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":22969,"m":19}],
-[
-{"i":71036,"m":220,"set":{"q":"If the roots of the quadratic 2x^2 − 9x + 5 are all increased by 3, what is the sum of the coefficients of the old and new quadratic?"}}],
-[
+{"i":22969,"m":19},
+{"i":71036,"m":20,"set":{"q":"If the roots of the quadratic 2x^2 − 9x + 5 are all increased by 3, what is the sum of the coefficients of the old and new quadratic?"}},
 {"i":22971,"m":21,"set":{"q":"How many trailing zeroes are in C(400, 130)?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22972,"m":22},
 {"i":22973,"m":23,"set":{"c.Z":"Getting your water privileges taken away when you can’t","a.t":"Wearing earplugs so as to not hear your Science Bowl team’s criticisms"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

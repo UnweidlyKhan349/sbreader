@@ -115,10 +115,8 @@
 {"i":10287,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":7,"q":"Nuclear decay can be modeled as a reaction with which of the following orders?","c":true,"c.W":"Zeroth","c.X":"First","c.Y":"Second","c.Z":"Third","a":true,"a.t":"First","a.l":"X","pg":8},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":10288,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":7,"q":"What is the name of the common paradigm in machine learning which describes problems as agents interacting with an environment, trying to maximize their reward?","c":true,"c.W":"Supervised learning","c.X":"Unsupervised learning","c.Y":"Reinforcement learning","c.Z":"Inverse reinforcement learning","a":true,"a.t":"Reinforcement learning","a.l":"Y","pg":8},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":10289,"m":10},
-{"i":10290,"m":11,"set":{"q":"Compute 11 × 12 + 13 × 14 - 11 × 14 - 12 × 13."}}],
-[
-{"i":70620,"m":92,"set":{"q":"The equilibrium constant for the reaction A + B → C is K. For the reaction 3 C → 3 A + 3 B, what is the equilibrium constant in terms of K?","a.t":"1/K^3"}}],
-[
+{"i":10290,"m":11,"set":{"q":"Compute 11 × 12 + 13 × 14 - 11 × 14 - 12 × 13."}},
+{"i":70620,"m":12,"set":{"q":"The equilibrium constant for the reaction A + B → C is K. For the reaction 3 C → 3 A + 3 B, what is the equilibrium constant in terms of K?","a.t":"1/K^3"}},
 {"i":70621,"m":13},
 {"i":10293,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10294,"m":15,"set":{"c.Z":"The less massive star heats up more rapidly due to the Kelvin-Helmholtz mechanism","a.t":"The more massive star transfers mass to the younger star while it is evolving"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -214,10 +212,8 @@
 {"i":10382,"m":9,"set":{"c.Z":"Relative velocities of two objects can be summed to find total individual velocities","a.t":"Relative velocities of two objects can be summed to find total individual velocities"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10383,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":7,"q":"Order the following three types of UV radiation in order of least to most damaging to viruses: 1) UV-A; 2) UV-B; 3) UV-C.","a":true,"a.t":"1,2,3","pg":8},"order":["s","f","qt","n","q","a","pg"]},
 {"i":10384,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":7,"q":"Many terrorist organizations have attempted to create strains of the bubonic plague for use on civilian populations. This plague is caused by which bacterial organism?","a":true,"a.t":"Yersinia pestis","a.ac":["Y. pestis"],"pg":8},"order":["s","f","qt","n","q","a","pg"]},
-{"i":10385,"m":10,"set":{"q":"A polynomial function goes towards negative infinity as x approaches negative infinity, and goes towards positive infinity as x approaches positive infinity. Which of the following cannot be the degree of the polynomial?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":70629,"m":11,"set":{"q":"What is the limit of n ln(1 + 1/n) as n goes to infinity?"}}],
-[
+{"i":10385,"m":10,"set":{"q":"A polynomial function goes towards negative infinity as x approaches negative infinity, and goes towards positive infinity as x approaches positive infinity. Which of the following cannot be the degree of the polynomial?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70629,"m":11,"set":{"q":"What is the limit of n ln(1 + 1/n) as n goes to infinity?"}},
 {"i":10387,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10388,"m":13,"set":{"a.ax":["KI3"]}},
 {"i":10389,"m":14},
@@ -372,10 +368,8 @@
 {"i":10537,"m":18,"set":{"q":"A ray of light is incident upon a medium at the Brewster angle. Which of the following represents the ratio of the reflection coefficient over the transmission coefficient of the light ray?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10538,"m":19},
 {"i":10539,"m":-1,"set":{"s":"energy","f":"MC","qt":"tossup","n":13,"q":"Which of the following is closest to the concept of bounded rationality?","c":true,"c.W":"Rational behavior for humans relies largely on heuristics and imperfect decisions","c.X":"No individual is capable of making fully rational decisions","c.Y":"Any fully irrational decision can be reversed to give a fully rational decision","c.Z":"Any given individual makes both rational and irrational decisions","a":true,"a.t":"Rational behavior for humans relies largely on heuristics and imperfect decisions","a.l":"W","pg":14},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":10540,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":13,"q":"Radioactive isotopes above the belt of stability on the nuclide chart will tend to undergo which of the following types of decay?","c":true,"c.W":"Alpha","c.X":"Beta plus","c.Y":"Beta minus","c.Z":"Gamma","a":true,"a.t":"Beta minus","a.l":"Y","pg":14},"order":["s","f","qt","n","q","a","c","pg"]}],
-[
-{"i":70639,"m":180,"set":{"q":"For a vector-valued function, if the Hessian Matrix of the critical point (1, 3) has a determinant equal to -3, then what type of point is (1, 3)?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":10540,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":13,"q":"Radioactive isotopes above the belt of stability on the nuclide chart will tend to undergo which of the following types of decay?","c":true,"c.W":"Alpha","c.X":"Beta plus","c.Y":"Beta minus","c.Z":"Gamma","a":true,"a.t":"Beta minus","a.l":"Y","pg":14},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":70639,"m":20,"set":{"q":"For a vector-valued function, if the Hessian Matrix of the critical point (1, 3) has a determinant equal to -3, then what type of point is (1, 3)?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70640,"m":21,"set":{"q":"A function is given as f(x) = a − √(a^2 + x^2) where a is a constant. Using a first-order Maclaurin series approximation, compute the value of f(√2).","a.t":"−1/a"}},
 {"i":10543,"m":22,"set":{"a.ax":["dismutation"]}},
 {"i":10544,"m":23},
@@ -490,7 +484,7 @@
 {"i":10648,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":19,"q":"What distinguishes a feedforward neural network from a recurrent neural network?","c":true,"c.W":"Presence or absence of cycles","c.X":"Number of layers","c.Y":"Activation function used","c.Z":"Algorithm used in training","a":true,"a.t":"Presence or absence of cycles","a.l":"W","pg":20},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":70652,"m":30,"set":{"q":"What is the slope of the parabola with equation y = 3x^2 − 12x + 5 at the point (3, −4)?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10650,"m":31,"set":{"a.ax":["<2,2,-5>","(2,2,-5)"]}},
-{"i":70653,"m":32,"set":{"q":"Order the following three compounds by increasing pKa: 1) C2H6; 2) C2H2; 3) CH3NH2.","pg":16}},
+{"i":70653,"m":32,"set":{"q":"Order the following three compounds by increasing pKa: 1) C2H6; 2) C2H2; 3) CH3NH2."}},
 {"i":10652,"m":33},
 {"i":10653,"m":34,"set":{"q":"Order the following three planets by increasing magnetic field strength: 1) Mercury; 2) Venus; 3) Earth.","a.t":"2,1,3"}},
 {"i":10654,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -649,10 +643,8 @@
 {"i":10803,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":1,"q":"A nuclear winter could be caused by the ejection of light-absorbing particles into what layer of the atmosphere, where they would have a longer lifetime than those near the surface?","a":true,"a.t":"Stratosphere","pg":2},"order":["s","f","qt","n","q","a","pg"]},
 {"i":10804,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":1,"q":"What term describes the hypothetical point at which technological growth becomes uncontrollable and irreversibly alters human civilization?","a":true,"a.t":"Technological singularity","a.ac":["Singularity"],"pg":2},"order":["s","f","qt","n","q","a","pg"]},
 {"i":70662,"m":0,"set":{"q":"The graph of the function y = 2x^2 + y^2 + 4x − 5y − 5 is an example of what conic section?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":10806,"m":1,"set":{"q":"Find all real solutions to the equation: 2√x + 3∜x − 2 = 0"}}],
-[
-{"i":70664,"m":202,"set":{"q":"The standard reduction potential of Fe^(3+) to iron metal is -0.04, while the standard reduction potential of Ni^(2+) to nickel metal is -0.23. For a standard galvanic cell with solutions of Fe^(3+) and Ni^(2+) in different compartments, what is the cell potential?"}}],
-[
+{"i":10806,"m":1,"set":{"q":"Find all real solutions to the equation: 2√x + 3∜x − 2 = 0"}},
+{"i":70664,"m":2,"set":{"q":"The standard reduction potential of Fe^(3+) to iron metal is -0.04, while the standard reduction potential of Ni^(2+) to nickel metal is -0.23. For a standard galvanic cell with solutions of Fe^(3+) and Ni^(2+) in different compartments, what is the cell potential?"}},
 {"i":10808,"m":3,"set":{"a.t":"1,2,3"}},
 {"i":10809,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10810,"m":5,"set":{"q":"Identify all of the following three unconformities that commonly only involve sedimentary rocks: 1) Angular unconformity; 2) Nonconformity; 3) Disconformity."}},

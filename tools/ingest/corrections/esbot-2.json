@@ -557,23 +557,21 @@
 [
 {"i":51620,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70918,"m":13,"set":{"q":"Consider an element of the permutation group P5 that maps the sequence 1, 2, 3, 4, 5 to the sequence 4, 5, 3, 2, 1. What is the order of this element?"}}],
-[
-{"i":70919,"m":532,"set":{"q":"If M, A, T, and H are positive integers such that M^2 + A^2 = 74 and T^2 + H^2 = 41, what is the value of M + A + T + H?"}}],
-[
+{"i":70918,"m":13,"set":{"q":"Consider an element of the permutation group P5 that maps the sequence 1, 2, 3, 4, 5 to the sequence 4, 5, 3, 2, 1. What is the order of this element?"}},
+{"i":70919,"m":30,"set":{"q":"If M, A, T, and H are positive integers such that M^2 + A^2 = 74 and T^2 + H^2 = 41, what is the value of M + A + T + H?"}},
 {"i":70920,"m":31,"set":{"q":"Let a two digit number AB be nice if the sum of the product of the digits and the sum of the digits of the number is equal to the number. What is the sum of all nice numbers?"}}],
 [
-{"i":70922,"m":102,"set":{"q":"What is the least positive integer n such that √(2023 · n) is an integer?"}}],
+{"i":70922,"m":10,"set":{"q":"What is the least positive integer n such that √(2023 · n) is an integer?"}}],
 [
 {"i":70923,"m":6,"set":{"q":"The function f from the integers to the integers satisfies f(x + y) = f(x) + f(y). Which of the following integers is a possible value of f(6)?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":70925,"m":493,"set":{"q":"A 2 x 2 matrix, A, can be diagonalized as PDP^(-1) where P has entries [2 3 1 2] and D has entries [2 0 0 1]. What is the sum of the eigenvalues of the matrix A?","a.t":"3"}}],
+{"i":70925,"m":34,"set":{"q":"A 2 x 2 matrix, A, can be diagonalized as PDP^(-1) where P has entries [2 3 1 2] and D has entries [2 0 0 1]. What is the sum of the eigenvalues of the matrix A?","a.t":"3"}}],
 [
-{"i":70926,"m":373,"set":{"q":"If the expression sin(x) cos(x) = 2/5, what is the value of (sin(x) + cos(x))^2?"}}],
+{"i":70926,"m":6,"set":{"q":"If the expression sin(x) cos(x) = 2/5, what is the value of (sin(x) + cos(x))^2?"}}],
 [
 {"i":70928,"m":44,"set":{"q":"The inner product of two arbitrary complex numbers w and v is equal to 1 + 2i. What is the inner product of 2v and 2w?"}}],
 [
-{"i":70932,"m":422,"set":{"q":"How many positive integers x exist such that 1080/6^x is an integer?"}}],
+{"i":70932,"m":9,"set":{"q":"How many positive integers x exist such that 1080/6^x is an integer?"}}],
 [
 {"i":70933,"m":15,"set":{"q":"What is the integral from -3π to 4π of 2x − sin(x) dx?","a.t":"7π^2 + 2"}}],
 [
@@ -584,8 +582,8 @@
 [
 {"i":70940,"m":16}],
 [
-{"i":70942,"m":327,"set":{"q":"How many lattice points does the equation x^2 + y^2 = 169 pass through?"}},
-{"i":70943,"m":335,"set":{"q":"The function f(x) = ax^2 + bx + c with b ≠ 0 has at least one real root for all values of c. What is the value of a?"}}],
+{"i":70942,"m":5,"set":{"q":"How many lattice points does the equation x^2 + y^2 = 169 pass through?"}},
+{"i":70943,"m":13,"set":{"q":"The function f(x) = ax^2 + bx + c with b ≠ 0 has at least one real root for all values of c. What is the value of a?"},"del":["pg"]}],
 [
 {"i":70944,"m":14,"set":{"q":"What is the integral from 0 to 16/3 of x minus the floor of x dx?"}}],
 [
@@ -595,7 +593,7 @@
 [
 {"i":70949,"m":38,"set":{"q":"Two objects with equal mass M experience a gravitational force of G. If the mass of each of the two objects is doubled and the distance between them is tripled, what is the new gravitational force in terms of G?"}}],
 [
-{"i":70953,"m":258,"set":{"q":"When the expression 81^2 + 81^2 + 81^2 is written in the form (√3)^n, what is n?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70953,"m":28,"set":{"q":"When the expression 81^2 + 81^2 + 81^2 is written in the form (√3)^n, what is n?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":70954,"m":29,"set":{"q":"Consider the number F, which is equal to [2 0 2 3 base 4]. How many base 2 numbers T end with the digit 0 and satisfy the inequality 0 < T < F?"}},
 {"i":70955,"m":35,"set":{"q":"Order the integral from 1 to e of the following 3 functions from smallest to largest value: 1) x^x 2) x^e 3) e^x","a.ax":["x^x < x^e < e^x"]}},
@@ -606,7 +604,7 @@
 {"i":70958,"m":16,"set":{"q":"Set A contains 5 elements. How many proper subsets of A are there?"}},
 {"i":70959,"m":32,"set":{"q":"Some matrix A is right multiplied by a 2 by 3 matrix B to produce a 4 by 3 matrix C. Which of the following options could be the dimensions of matrix A?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":70960,"m":318,"set":{"q":"Let f(x) = x^3 − 6x^2 + 9x − 3. What is the value of the product of the values of the three roots of f divided by the sum of the values of the three roots?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70960,"m":42,"set":{"q":"Let f(x) = x^3 − 6x^2 + 9x − 3. What is the value of the product of the values of the three roots of f divided by the sum of the values of the three roots?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":85852,"m":21,"set":{"q":"Which of the following functions could represent reactant concentration as a function of time for a reaction governed by the rate law rate = k√[A]?","c.W":"C = 3e^(−4t)","c.X":"C = 4/(2t + 5)","c.Y":"C = (3 − 2t)^2","c.Z":"C = 1/(3t + 1)^2","a.t":"C = (3 − 2t)^2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [

@@ -261,7 +261,7 @@
 {"i":71068,"s":"chem","f":"MC","qt":"bonus","n":2,"q":"The reaction 2NO2⇌N2O4 is an exothermic process taking place in a closed 2L flask. Which of the following changes will shift the equilibrium to the left?","a":{"t":"Increasing the temperature","l":"W"},"c":{"W":"Increasing the temperature","X":"Decreasing the temperature","Y":"Adding more NO2 to the flask","Z":"Increasing the pressure"},"pg":2}]},
 {"rl":"NSI2_RR2","r":2,"u":"https://lebot.djiang.xyz/packets/NSI_2024/NSI2_RR2.pdf","q":[
 {"i":71070,"s":"math","f":"SA","qt":"bonus","n":17,"q":"What is the coordinates of the hole of the graph f(x)= (2x^2-18) / (x-3)","a":{"t":"(3, 12)"},"pg":10}]},
-{"rl":"NSI2_RR3","r":3,"u":"https://drive.google.com/drive/folders/1KAH631IbDu9Nwo6EhMdSzDPDAj3hTN6B","q":[
+{"rl":"NSI2_RR3","r":3,"u":"https://lebot.djiang.xyz/packets/NSI_2024/NSI2_RR3.pdf","q":[
 {"i":71071,"s":"math","f":"SA","qt":"bonus","n":5,"q":"What is ∑_(n=0)^∞ 3(1/4)^n?","a":{"t":"4"}}]},
 {"rl":"NSI2_SE1","r":4,"u":"https://lebot.djiang.xyz/packets/NSI_2024/NSI2_SE1.pdf","q":[
 {"i":71072,"s":"math","f":"SA","qt":"bonus","n":5,"q":"What is the equation of the slant asymptote of f(x) = (x^3 − x^2 + x + 1)/(x^2 + 3x − 1)?","a":{"t":"y = x-4"},"pg":3}]},

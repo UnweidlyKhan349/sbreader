@@ -2095,7 +2095,7 @@
 {"i":95957,"s":"math","f":"SA","qt":"tossup","n":89,"q":"What is the value of (sin^4 x + 2cos^2 x sin^2 x + cos^4 x)^2?","a":{"t":"1"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5177","q":[
 {"i":95959,"s":"math","f":"SA","qt":"bonus","n":91,"q":"In triangle ABC, AB=14, AC=13, and BC=15. Let the incenter be I. Compute CI in simplest radical form.","a":{"t":"√65"}}]},
-{"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5127","q":[
+{"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5129","q":[
 {"i":124937,"qt":"tossup","n":93,"s":"math","f":"MC","q":"Simplify (sin 15 cos 75 - cos 15 sin 75)/(cos 15 cos 75 + sin 15 sin 75).","c":{"W":"-√3","X":"1/2","Y":"-1/2","Z":"(√6 - √2)/2"},"a":{"t":"-√3","l":"W"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5178","q":[
 {"i":95960,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Maxwell’s equations are to electric and magnetic fields as [ ] equation is to the wave function for a particle.","a":{"t":"SCHRÖDINGER EQUATION","ac":["SCHRODINGER'S"],"ax":["SCHRODINGER EQUATION"]}}]},

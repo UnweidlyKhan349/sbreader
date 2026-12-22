@@ -129,10 +129,8 @@
 {"i":30523,"m":26},
 {"i":70093,"m":27,"set":{"c.W":"Chytrids"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30525,"m":28,"set":{"q":"What type of galaxy, denoted S0, is considered to be an intermediate between spiral and elliptical galaxies?","pg":7},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":30526,"m":29}],
-[
-{"i":70094,"m":168,"set":{"q":"How far is each focus of the ellipse x^2/16 + y^2/25 = 1 located from the center?"}}],
-[
+{"i":30526,"m":29},
+{"i":70094,"m":30,"set":{"q":"How far is each focus of the ellipse x^2/16 + y^2/25 = 1 located from the center?"}},
 {"i":70095,"m":31,"set":{"q":"Which of the following statements is incorrect about the hyperbola x^2/25 − y^2/144 = 1?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30529,"m":32},
 {"i":30530,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

@@ -563,7 +563,7 @@
 {"i":16830,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16831,"m":45,"set":{"q":"A continuous function f(x) defined on the positive real numbers satisfies 2f(x) + f(1/x) = x for all values of x. Find f(2).","a.t":"7/6"}}],
 [
-{"i":16832,"m":0,"set":{"q":"Let z equal √3 − i. What is z^3?","a.t":"−8i","a.ax":["0-8i"],"pg":2},"sub":{"a":["t","ax","rj"]}},
+{"i":16832,"m":0,"set":{"q":"Let z equal √3 − i. What is z^3?","a.t":"−8i","a.ax":["0-8i"]},"sub":{"a":["t","ax","rj"]}},
 {"i":16834,"m":2,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16835,"m":3,"set":{"s":"chem","a.ax":["c-13 and n-14"]}},
 {"i":16836,"m":4,"set":{"a.ax":["1/r^3"]}},
@@ -618,27 +618,22 @@
 {"i":70582,"m":17,"set":{"q":"A sample of ammonium nitrite is exposed to an oxygenated atmosphere. Given that the chemical formula of ammonium nitrite is NH4NO2, which of the following best describes what occurs next?","c.Y":"Ammonium nitrite decomposes into ammonia, nitrogen dioxide, and water vapor"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70585,"m":40,"set":{"q":"When potassium permanganate, KMnO4, is added to oxalic acid, H2C2O4, in acidic aqueous solution, a redox reaction occurs. Given that the permanganate ion is reduced to manganese (II) ions, Mn^(2+), and oxalic acid is oxidized to carbon dioxide, how many electrons are exchanged in the full balanced equation for this reaction?"}}],
 [
-{"i":70586,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":70587,"m":615,"set":{"q":"Given that the roots of the cubic polynomial x^3 + 2x + 1 are distinct, what is the sum of the reciprocals of the roots?"}},
-{"i":70588,"m":624,"set":{"q":"For the reaction 2 NO2 → N2O4, the rate constant of the forward reaction is 180 M^-1 s^-1 while the rate constant of the reverse reaction is 12 s^-1. What is the equilibrium constant of the reaction?","a.ax":["15 M^-1"]}}],
-[
+{"i":70586,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70587,"m":17,"set":{"q":"Given that the roots of the cubic polynomial x^3 + 2x + 1 are distinct, what is the sum of the reciprocals of the roots?"}},
+{"i":70588,"m":26,"set":{"q":"For the reaction 2 NO2 → N2O4, the rate constant of the forward reaction is 180 M^-1 s^-1 while the rate constant of the reverse reaction is 12 s^-1. What is the equilibrium constant of the reaction?","a.ax":["15 M^-1"]}},
 {"i":70589,"m":28},
 {"i":70590,"m":30}],
 [
 {"i":70592,"m":16,"set":{"q":"What part of the human brain secretes Thyrotropinreleasing hormone, Corticotropin-releasing hormone, and Growth-hormone releasing hormone and is attached to the posterior pituitary via the infundibulum?"}},
 {"i":70593,"m":40}],
 [
-{"i":70597,"m":382,"set":{"q":"The central atom in the triiodide anion, I3^-, exhibits which of the following types of electron geometry?","a.t":"Trigonal bypyramidal"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":70597,"m":14,"set":{"q":"The central atom in the triiodide anion, I3^-, exhibits which of the following types of electron geometry?","a.t":"Trigonal bypyramidal"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70601,"m":37,"set":{"q":"The equilibrium constant for the reaction H2 + I2 → 2 HI is 64 at 330 K. When 1 atmosphere of hydrogen iodide gas is injected into a sealed container and allowed to reach equilibrium, what is the partial pressure of hydrogen gas to one significant figure and in atmospheres?"}}],
 [
-{"i":70603,"m":166,"set":{"q":"How many times does the curve x = 3y^2 − 5y + 4 intersect the x- and y-axes, respectively?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70603,"m":28,"set":{"q":"How many times does the curve x = 3y^2 − 5y + 4 intersect the x- and y-axes, respectively?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70605,"m":2,"set":{"s":"bio","q":"Researchers at the Rajbhandari Lab worked with Moderna scientists to study the N-formylation of certain amino acids in bacteria since it is involved in protein synthesis. In bacteria, N-formylation likely occurs most often on which amino acid?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":70607,"m":198,"set":{"q":"What is the area bounded by the curve y = 1/(x^2 + 1), x = 1, x = −1 and the x-axis?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":70605,"m":2,"set":{"s":"bio","q":"Researchers at the Rajbhandari Lab worked with Moderna scientists to study the N-formylation of certain amino acids in bacteria since it is involved in protein synthesis. In bacteria, N-formylation likely occurs most often on which amino acid?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70607,"m":14,"set":{"q":"What is the area bounded by the curve y = 1/(x^2 + 1), x = 1, x = −1 and the x-axis?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70610,"m":43,"set":{"q":"Nita has two plants: a short-day plant and a longday plant, both with a critical length of 12 hours. She then grafts the long-day plant onto the short-day plant and exposes the plant to 10 hours of light followed by 14 hours of darkness. What parts of this grafted plant will flower?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":70612,"m":1,"set":{"q":"To the nearest hundredth, what is cos(1/5)?"}},

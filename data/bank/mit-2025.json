@@ -890,21 +890,17 @@
 {"i":51638,"s":"math","f":"SA","qt":"bonus","n":15,"q":"The point (3, 4, 8) is reflected over the line x = y = z. What are the coordinates of the new point?","a":{"t":"(7, 6, 2)"},"pg":9}]},
 {"rl":"Round 12","r":12,"u":"https://lebot.djiang.xyz/packets/MIT-2025/Round%2012.pdf","q":[
 {"i":51639,"s":"math","f":"MC","qt":"tossup","n":17,"q":"Last year, competitors complained that math multiple choice answers favored certain letters over others, rather than being uniformly random. Which of the following statistical tests should the writers use to test this hypothesis?","a":{"t":"Chi-squared test","l":"Y"},"c":{"W":"One-tailed z test","X":"Two-tailed z test","Y":"Chi-squared test","Z":"Paired t test"},"pg":10}]},
-{"rl":"Round 1","r":1,"u":"https://drive.google.com/drive/folders/1QqJU4NRSQ0FDYJXQaMVGqLhllj7CgNB7","q":[
-{"i":69027,"s":"math","f":"SA","qt":"tossup","n":4,"q":"Half of 16^16 can be expressed as 2 raised to what power?","a":{"t":"63"}}]},
-{"rl":"Round 10","r":10,"u":"https://drive.google.com/drive/folders/1QqJU4NRSQ0FDYJXQaMVGqLhllj7CgNB7","q":[
-{"i":69031,"s":"math","f":"SA","qt":"tossup","n":1,"q":"Vector a has magnitude 20 and vector b has magnitude 25. If the magnitude of a · b is 400, what is the magnitude of a × b?","a":{"t":"300"}}]},
+{"rl":"Round 1","r":1,"u":"https://lebot.djiang.xyz/packets/MIT-2025/Round%201.pdf","q":[
+{"i":69027,"s":"math","f":"SA","qt":"tossup","n":4,"q":"Half of 16^16 can be expressed as 2 raised to what power?","a":{"t":"63"},"pg":3}]},
 {"rl":"Round 10","r":10,"u":"https://lebot.djiang.xyz/packets/MIT-2025/Round%2010.pdf","q":[
+{"i":69031,"s":"math","f":"SA","qt":"tossup","n":1,"q":"Vector a has magnitude 20 and vector b has magnitude 25. If the magnitude of a · b is 400, what is the magnitude of a × b?","a":{"t":"300"},"pg":1},
 {"i":69033,"s":"chem","f":"MC","qt":"bonus","n":6,"q":"Which of the following reagents should be added to cyclohexene to produce an optically active diol as the major product?","a":{"t":"Acidified peroxy acid","l":"W"},"c":{"W":"Acidified peroxy acid","X":"Catalytic osmium tetroxide","Y":"Basified potassium permanganate","Z":"Ozone with dimethyl sulfide"},"pg":5},
-{"i":69034,"s":"math","f":"MC","qt":"tossup","n":7,"q":"The cone z = √(x^2 + y^2) is intersected by the plane z = 2x − 1. Which of the following best describes the curve of intersection?","a":{"t":"Hyperbola","l":"W"},"c":{"W":"Hyperbola","X":"Parabola","Y":"Ellipse","Z":"Degenerate"},"pg":5}]},
-{"rl":"Round 10","r":10,"u":"https://drive.google.com/drive/folders/1QqJU4NRSQ0FDYJXQaMVGqLhllj7CgNB7","q":[
-{"i":69035,"s":"math","f":"SA","qt":"bonus","n":7,"q":"If x is a positive real number such that x + 1/x = 5, evaluate (x − 1/x)^2.","a":{"t":"21"}}]},
-{"rl":"Round 10","r":10,"u":"https://lebot.djiang.xyz/packets/MIT-2025/Round%2010.pdf","q":[
+{"i":69034,"s":"math","f":"MC","qt":"tossup","n":7,"q":"The cone z = √(x^2 + y^2) is intersected by the plane z = 2x − 1. Which of the following best describes the curve of intersection?","a":{"t":"Hyperbola","l":"W"},"c":{"W":"Hyperbola","X":"Parabola","Y":"Ellipse","Z":"Degenerate"},"pg":5},
+{"i":69035,"s":"math","f":"SA","qt":"bonus","n":7,"q":"If x is a positive real number such that x + 1/x = 5, evaluate (x − 1/x)^2.","a":{"t":"21"},"pg":5},
 {"i":69037,"s":"math","f":"SA","qt":"tossup","n":22,"q":"When evaluated at x = 0, what is the derivative with respect to x of e^(x)(sin x + cos x)?","a":{"t":"2"},"pg":13}]},
 {"rl":"Round 11","r":11,"u":"https://lebot.djiang.xyz/packets/MIT-2025/Round%2011.pdf","q":[
-{"i":69039,"s":"chem","f":"MC","qt":"tossup","n":16,"q":"Researchers in the Freedman Group at MIT are using diamondanvil cells to create exotic phases of chemical compounds. These exotic phases lie on the extremes of which of the following directions on a standard pressure-temperature phase diagram?","a":{"t":"Top","l":"Y"},"c":{"W":"Left","X":"Right","Y":"Top","Z":"Bottom"},"pg":10}]},
-{"rl":"Round 11","r":11,"u":"https://drive.google.com/drive/folders/1QqJU4NRSQ0FDYJXQaMVGqLhllj7CgNB7","q":[
-{"i":69040,"s":"math","f":"SA","qt":"tossup","n":19,"q":"What is the smallest positive integer n such that 2^n · n is a multiple of 32?","a":{"t":"4"}}]},
+{"i":69039,"s":"chem","f":"MC","qt":"tossup","n":16,"q":"Researchers in the Freedman Group at MIT are using diamondanvil cells to create exotic phases of chemical compounds. These exotic phases lie on the extremes of which of the following directions on a standard pressure-temperature phase diagram?","a":{"t":"Top","l":"Y"},"c":{"W":"Left","X":"Right","Y":"Top","Z":"Bottom"},"pg":10},
+{"i":69040,"s":"math","f":"SA","qt":"tossup","n":19,"q":"What is the smallest positive integer n such that 2^n · n is a multiple of 32?","a":{"t":"4"},"pg":11}]},
 {"rl":"Round 12","r":12,"u":"https://drive.google.com/file/d/1RMwQoiYpxPYcxPxMT-TZWm5VscbTD3EL/view","q":[
 {"i":69042,"s":"math","f":"SA","qt":"bonus","n":19,"q":"If the five by five matrix M has a determinant of 3, what is the determinant of the matrix 2M?","a":{"t":"96"}}]},
 {"rl":"Round 13","r":13,"u":"https://lebot.djiang.xyz/packets/MIT-2025/Round%2013.pdf","q":[
@@ -929,13 +925,13 @@
 {"i":69073,"s":"math","f":"SA","qt":"bonus","n":8,"q":"What is the largest prime factor of 2^8 + 8^2?","a":{"t":"5"}}]},
 {"rl":"Round 2","r":2,"u":"https://lebot.djiang.xyz/packets/MIT-2025/Round%202.pdf","q":[
 {"i":69074,"s":"chem","f":"SA","qt":"bonus","n":15,"q":"If the energy difference between the n = 3 and n = 2 levels in a hydrogen atom is 1.9 electron-volts, then to two significant figures and in electron-volts, what is the energy difference between the n = 3 and n = 2 levels in a He^+ cation?","a":{"t":"7.6"},"pg":8}]},
-{"rl":"Round 3","r":3,"u":"https://drive.google.com/drive/folders/1QqJU4NRSQ0FDYJXQaMVGqLhllj7CgNB7","q":[
-{"i":69077,"s":"math","f":"SA","qt":"bonus","n":10,"q":"For a function f and all reals x, f(2x) = 2x^2 + 4x. What is f(1/2)?","a":{"t":"9/8","ax":["1 1/8"]}}]},
+{"rl":"Round 3","r":3,"u":"https://lebot.djiang.xyz/packets/MIT-2025/Round%203.pdf","q":[
+{"i":69077,"s":"math","f":"SA","qt":"bonus","n":10,"q":"For a function f and all reals x, f(2x) = 2x^2 + 4x. What is f(1/2)?","a":{"t":"9/8","ax":["1 1/8"]},"pg":6}]},
 {"rl":"Round 4","r":4,"u":"https://lebot.djiang.xyz/packets/MIT-2025/Round%204.pdf","q":[
 {"i":69081,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"Abigail is frolicking the Infinite Corridor according to the one-dimensional position function x(t) = √t. Identify all of the following three properties of Abigail’s motion that remain constant over time: 1) Velocity; 2) Acceleration; 3) Kinetic energy.","a":{"t":"NONE"},"pg":11}]},
-{"rl":"Round 5","r":5,"u":"https://drive.google.com/drive/folders/1QqJU4NRSQ0FDYJXQaMVGqLhllj7CgNB7","q":[
-{"i":69086,"s":"math","f":"SA","qt":"bonus","n":3,"q":"What is the remainder when the polynomial 2x^4 − 3x^3 + 5x − 9 is divided by the monomial x − 2?","a":{"t":"9"}},
-{"i":69088,"s":"phys","f":"SA","qt":"bonus","n":20,"q":"Mario travels along the x-axis. His momentum p(t) can be modeled as a function of time, where p(t) = −2t^3 + 9t^2 − 12t + 1. At what time t is the net force experienced by Mario most positive?","a":{"t":"3/2","ac":["1.5"]}}]},
+{"rl":"Round 5","r":5,"u":"https://lebot.djiang.xyz/packets/MIT-2025/Round%205.pdf","q":[
+{"i":69086,"s":"math","f":"SA","qt":"bonus","n":3,"q":"What is the remainder when the polynomial 2x^4 − 3x^3 + 5x − 9 is divided by the monomial x − 2?","a":{"t":"9"},"pg":2},
+{"i":69088,"s":"phys","f":"SA","qt":"bonus","n":20,"q":"Mario travels along the x-axis. His momentum p(t) can be modeled as a function of time, where p(t) = −2t^3 + 9t^2 − 12t + 1. At what time t is the net force experienced by Mario most positive?","a":{"t":"3/2","ac":["1.5"]},"pg":12}]},
 {"rl":"Round 6","r":6,"u":"https://lebot.djiang.xyz/packets/MIT-2025/Round%206.pdf","q":[
 {"i":69090,"s":"math","f":"MC","qt":"bonus","n":12,"q":"A large n-by-n-by-n cube is painted maroon on all faces and cut into n^3 unit cubes. If a unit cube is selected uniformly at random, what is the expected number of maroon faces on the unit cube?","a":{"t":"6/n","l":"Z"},"c":{"W":"1/(6n^2)","X":"6/n^2","Y":"1/(6n)","Z":"6/n"},"pg":7},
 {"i":69091,"s":"chem","f":"SA","qt":"bonus","n":15,"q":"Rank the following three real gases by increasing a constant according to the Van der Waals equation: 1) Argon; 2) Chlorine; 3) Carbon dioxide.","a":{"t":"1, 3, 2"},"pg":9},

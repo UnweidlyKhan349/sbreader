@@ -652,10 +652,8 @@
 {"i":1731,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"How many valence electrons does argon have?","a":{"t":"8"},"pg":2},
 {"i":1732,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"What group of the periodic table includes elements with 5 valence electrons and includes Arsenic?","a":{"t":"Group 15","ax":["group 5A","15"]},"pg":2},
 {"i":1733,"s":"phys","f":"MC","qt":"tossup","n":3,"q":"The slope of a work over time graph is equal to what quantity?","a":{"t":"Power","l":"W"},"c":{"W":"Power","X":"Force","Y":"Acceleration","Z":"Momentum"},"pg":2},
-{"i":1734,"s":"phys","f":"MC","qt":"bonus","n":3,"q":"Which of the following is not a unit of electrical power?","a":{"t":"Watt-hour","l":"Z"},"c":{"W":"Volt-Coulomb per second","X":"Kilojoule per hour","Y":"Ampere-volt","Z":"Watt-hour"},"pg":3}]},
-{"rl":"Copy of Copy of RR—2","r":2,"u":"https://speriphery.com/query","q":[
-{"i":73847,"s":"chem","f":"SA","qt":"bonus","n":3,"q":"What thermodynamic potential represents the maximum amount of reversible work a system can do at constant temperature and pressure?","a":{"t":"GIBBS FREE ENERGY","ac":["gibbs energy"]}}]},
-{"rl":"Copy of Copy of RR—2","r":2,"u":"https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20RR%E2%80%942.pdf","q":[
+{"i":1734,"s":"phys","f":"MC","qt":"bonus","n":3,"q":"Which of the following is not a unit of electrical power?","a":{"t":"Watt-hour","l":"Z"},"c":{"W":"Volt-Coulomb per second","X":"Kilojoule per hour","Y":"Ampere-volt","Z":"Watt-hour"},"pg":3},
+{"i":73847,"s":"chem","f":"SA","qt":"bonus","n":3,"q":"What thermodynamic potential represents the maximum amount of reversible work a system can do at constant temperature and pressure?","a":{"t":"GIBBS FREE ENERGY","ac":["gibbs energy"]},"pg":7},
 {"i":1735,"s":"math","f":"SA","qt":"tossup","n":4,"q":"Give the expression for the surface area to volume ratio of a sphere with radius r.","a":{"t":"3/r"},"pg":3},
 {"i":1736,"s":"math","f":"SA","qt":"bonus","n":4,"q":"What is the volume of a sphere with a radius of 3? Round to the nearest ten.","a":{"t":"110"},"pg":3},
 {"i":1737,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"The Cassini space probe found large plumes of water erupting from the South Pole of what moon of Saturn?","a":{"t":"ENCELADUS"},"pg":3},

@@ -86,10 +86,8 @@
 {"i":43633,"m":41,"set":{"q":"What is the derivative of e^(x^2)?","a.ac":["2xe^(x^2)"]}}],
 [
 {"i":43634,"m":0},
-{"i":43635,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":45179,"m":159,"set":{"a.t":"The electric field can be zero on the x axis at finite points not between the charges."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":43635,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":45179,"m":2,"set":{"a.t":"The electric field can be zero on the x axis at finite points not between the charges."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43636,"m":3,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43637,"m":4,"set":{"a.t":"CARTILAGE","a.ac":["FIBROCARTILAGE"]}},
 {"i":43638,"m":5,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -130,10 +128,8 @@
 {"i":85339,"m":23,"set":{"n":null,"c.Y":"W minus boson, wavy line","a.t":"W minus boson, wavy line","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":43674,"m":0,"set":{"a.ax":["2:1"]}},
-{"i":43675,"m":1,"set":{"a.ac":["EFE","field equations","Einstein’s equations"]}}],
-[
-{"i":43676,"m":2}],
-[
+{"i":43675,"m":1,"set":{"a.ac":["EFE","field equations","Einstein’s equations"]}},
+{"i":43676,"m":2},
 {"i":43677,"m":3,"set":{"a.ax":["2, 3, 4","ALL BUT 1"]}},
 {"i":43678,"m":4},
 {"i":43679,"m":5,"set":{"c.Y":"Silver ions are reduced","c.Z":"Silver ions are oxidized","a.t":"Silver ions are reduced"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -167,10 +163,8 @@
 {"i":43704,"m":32},
 {"i":43705,"m":33,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43706,"m":34},
-{"i":43707,"m":35,"set":{"c.W":"[-7,4]","a.t":"[-23,29]","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":43708,"m":36,"set":{"q":"Given that the golden ratio equals (1+√5)/2, compute the golden ratio raised to the 6th power.","a.t":"9 + 4√5","a.rj":["9-4√5"]}}],
-[
+{"i":43707,"m":35,"set":{"c.W":"[-7,4]","a.t":"[-23,29]","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
+{"i":43708,"m":36,"set":{"q":"Given that the golden ratio equals (1+√5)/2, compute the golden ratio raised to the 6th power.","a.t":"9 + 4√5","a.rj":["9-4√5"]}},
 {"i":43709,"m":37,"set":{"s":"energy"}},
 {"i":43710,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43711,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -216,8 +210,7 @@
 {"i":43746,"m":35},
 {"i":43747,"m":36,"set":{"a.ax":["atomic hydrogen"]}},
 {"i":43748,"m":37,"set":{"a.ac":["chromatic distortion","color fringing","spherochromatism","purple fringing"]}},
-{"i":43749,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":21,"q":"Which of the following types of organisms are not classified as embryophytes?","c":true,"c.W":"Algae","c.X":"Ferns","c.Y":"Mosses","c.Z":"Trees","a":true,"a.t":"Algae","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":43749,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":21,"q":"Which of the following types of organisms are not classified as embryophytes?","c":true,"c.W":"Algae","c.X":"Ferns","c.Y":"Mosses","c.Z":"Trees","a":true,"a.t":"Algae","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":43750,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":21,"q":"Some mammals are classified as eutherian. In eutherian mammals, what organ is developed in the uterus of a pregnant female?","a":true,"a.t":"PLACENTA","a.ac":["PLACENTAE"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":43751,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

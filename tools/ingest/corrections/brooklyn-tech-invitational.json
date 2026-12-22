@@ -137,8 +137,7 @@
 {"i":52780,"m":131,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":52781,"m":132,"set":{"a.ax":["parabola","a parabola"]}},
 {"i":52782,"m":133},
-{"i":52783,"m":134}],
-[
+{"i":52783,"m":134},
 {"i":74091,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":1,"q":"EVIL King Henry really wants to have a boy. He will have five children, each with an equal chance of being a boy or a girl. What are the chances he will have exactly one boy?","a":true,"a.t":"5/32"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":52784,"m":135,"set":{"q":"By name or number, identify all of the following five clades that did NOT come about during the Cambrian explosion. 1. Eutherians 2. Tunicates 3. Reptiles 4. Gastropods 5. Crustaceans"}},

@@ -563,10 +563,8 @@
 [
 {"i":70858,"m":7}],
 [
-{"i":70859,"m":8,"set":{"q":"Which process dominates precipitation formation in nimbostratus clouds?"}}],
-[
-{"i":70860,"m":100}],
-[
+{"i":70859,"m":8,"set":{"q":"Which process dominates precipitation formation in nimbostratus clouds?"}},
+{"i":70860,"m":9,"set":{"q":"What is the name of the type of moraine that is formed when two glaciers come together?"}},
 {"i":70861,"m":22,"set":{"q":"A normal distribution for the height, in inches, of aliens on Planet X shows a mean of 50 inches and a standard deviation of 6 inches. If an alien has a height of 41 inches, what is their z-score according to the normal distribution?"}},
 {"i":70862,"m":23,"set":{"q":"Rohit has 18 feet of fence to enclose an 18 square feet area of his backyard. Given that he must enclose 18 square feet, identify all of the following four shapes of areas in his back yard that he could enclose with the fence he has. I) Circle II) Hexagon III) Square IV) Equilateral Triangle"}}],
 [

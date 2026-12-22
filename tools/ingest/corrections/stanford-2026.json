@@ -7,10 +7,8 @@
 {"i":42424,"m":4,"set":{"a.ax":["retinaldehyde"]},"sub":{"a":["t","ax","rj"]}},
 {"i":45152,"m":5,"set":{"q":"Gene A and Gene B have a recombination frequency of 50%. Which of the following must be true?","c.Z":"A dihybrid testcross yields roughly equal frequencies of parental and recombinant genotypes","a.t":"A dihybrid testcross yields roughly equal frequencies of parental and recombinant genotypes"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68818,"m":6,"set":{"s":"bio","q":"Researchers at Stanford’s Barnes Lab are engineering broadly neutralizing antibodies against HIV. Which of the following refers to the specific part of an antigen that an antibody binds to?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68819,"m":7,"set":{"s":"phys","q":"Scientists at Stanford’s Irwin Lab are using a socalled dark matter radio intended to resonate at frequencies produced by magnetic field oscillations created by dark matter. Which of the following circuit types is this dark matter radio most analogous to?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":42427,"m":192,"set":{"q":"If 3x − 4y = 5, what is the value of 2^(3x)/2^(4y)?"}}],
-[
+{"i":68819,"m":7,"set":{"s":"phys","q":"Scientists at Stanford’s Irwin Lab are using a socalled dark matter radio intended to resonate at frequencies produced by magnetic field oscillations created by dark matter. Which of the following circuit types is this dark matter radio most analogous to?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":42427,"m":8,"set":{"q":"If 3x − 4y = 5, what is the value of 2^(3x)/2^(4y)?"}},
 {"i":42428,"m":9},
 {"i":42429,"m":10,"set":{"a.ax":["helium core flash","core helium flash"]}},
 {"i":42430,"m":11,"set":{"a.ax":["6.25 solar luminosities"]}},
@@ -21,7 +19,7 @@
 {"i":42435,"m":16},
 {"i":42436,"m":17},
 {"i":68821,"m":18,"set":{"q":"Consider the matrix with first row two comma negative six and second row three comma k. What value of k will make this matrix not invertible?"}},
-{"i":42438,"m":19,"set":{"q":"What is the value of ∛((33^3 + 44^3 + 55^3)/11^3)?"}},
+{"i":42438,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":10,"q":"What is the value of ∛((33^3 + 44^3 + 55^3)/11^3)?","a":true,"a.t":"6"},"order":["s","f","qt","n","q","a"]},
 {"i":42439,"m":20},
 {"i":42440,"m":21,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42441,"m":22,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -68,11 +66,9 @@
 {"i":42479,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42480,"m":17,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42481,"m":18,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68828,"m":19,"set":{"s":"phys","q":"Scientists at the Johns Hopkins Sing Lab are studying the atmospheric composition of exoplanets. Order the following planets in increasing gravitational field strength: 1) Planet with mass M and radius R/2; 2) Planet with mass 2M and radius R; 3) Planet with mass M/4 and radius 4R."}}],
-[
-{"i":42483,"m":250,"set":{"q":"If f(x) = x + 2^x, what is f (f(2))?"}},
-{"i":68829,"m":251,"set":{"q":"What is the sum of the coefficients of the polynomial (x + 4) (x + 7) when it is expanded?","a.t":"40"}}],
-[
+{"i":68828,"m":19,"set":{"s":"phys","q":"Scientists at the Johns Hopkins Sing Lab are studying the atmospheric composition of exoplanets. Order the following planets in increasing gravitational field strength: 1) Planet with mass M and radius R/2; 2) Planet with mass 2M and radius R; 3) Planet with mass M/4 and radius 4R."}},
+{"i":42483,"m":20,"set":{"q":"If f(x) = x + 2^x, what is f (f(2))?"}},
+{"i":68829,"m":21,"set":{"q":"What is the sum of the coefficients of the polynomial (x + 4) (x + 7) when it is expanded?","a.t":"40"}},
 {"i":42485,"m":22},
 {"i":42486,"m":23,"set":{"q":"A suspension of Staphylococcus bacteria is treated with lysozyme. In which of the following osmolarity conditions would there be the greatest bacterial death after treatment?","c.Z":"Hypertonic and hypotonic conditions will have equal death rates, but higher"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42487,"m":24,"set":{"a.ax":["photoelectric work function"]}},
@@ -196,10 +192,8 @@
 {"i":42599,"m":1,"set":{"q":"The Huronian Glaciation was a 300-million-year period during which the entirety of Earth was buried under glaciers. Which of the following most likely triggered the Huronian Glaciation?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42600,"m":2,"set":{"q":"A reversible reaction, A goes to B has forward rate constant of 0.8 inverse seconds, and reverse rate constant of 0.2 inverse seconds. If the system is allowed to reach equilibrium, what fraction of the molecules will be present as B?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42601,"m":3},
-{"i":42602,"m":4,"set":{"q":"If two integers x and y satisfy x + y = 2 and 2^(xy) = 1, what is xy?"}}],
-[
-{"i":42603,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":3,"q":"What is lim_(x→2) (x^6 − 64)/(x^2 − 4)?","a":true,"a.t":"48"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":42602,"m":4,"set":{"q":"If two integers x and y satisfy x + y = 2 and 2^(xy) = 1, what is xy?"}},
+{"i":42603,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":3,"q":"What is lim_(x→2) (x^6 − 64)/(x^2 − 4)?","a":true,"a.t":"48"},"order":["s","f","qt","n","q","a"]},
 {"i":42604,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68847,"m":7,"set":{"q":"Which of the following amino acids, once incorporated into the middle of a polypeptide, is unable to donate a hydrogen bond from its backbone?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42606,"m":8,"set":{"s":"phys"}},
@@ -337,19 +331,16 @@
 {"i":45160,"m":44,"set":{"c.Y":"Mercury’s early magnetic field caused it to attract more iron during its formation.","a.t":"The Sun’s magnetic field helped enrich the inner solar system with iron."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42732,"m":45}],
 [
-{"i":42733,"m":368,"set":{"q":"The three Pauli matrices satisfy σ_x σ_y = Aσ_z, where A is a scalar constant. What is A?"}}],
-[
+{"i":42733,"m":0,"set":{"q":"The three Pauli matrices satisfy σ_x σ_y = Aσ_z, where A is a scalar constant. What is A?"}},
 {"i":42734,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42735,"m":2,"set":{"s":"bio","q":"Scientists at Johns Hopkins University’s Barrick Lab are studying the thermodynamics of transmembrane protein folding. When a transmembrane protein folds into an organized structure with its hydrophobic residues buried in the interior, how do the entropies of the protein and the surrounding water molecules change, respectively?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42736,"m":3,"set":{"q":"Researchers at the Stanford Institute for Human- Centered Artificial Intelligence are determining new ways to deconstruct model activations into individual vectors representing human-interpretable concepts. Their methods improve upon what common type of neural network used for this purpose, which learns compressed representations of data by enforcing that very few neurons activate at any given point?","a.ax":["SAE"]}},
 {"i":42737,"m":4,"set":{"a.ac":["Dihydropyridine channels","DHP channels"],"a.ax":["L-type calcium channels","L-type voltage-gated calcium channels"],"a.rj":["Dihydropyridine receptors"]}},
 {"i":42738,"m":5},
 {"i":42739,"m":6,"set":{"q":"Ryan is studying four large, uniform clouds of ionized hydrogen in deep space. Each cloud has the same radius and initial density. Which of the following clouds would be most resistant to gravitational collapse?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42740,"m":7,"set":{"a.ac":["4 × 10^7"]}}],
-[
-{"i":42741,"m":376,"set":{"q":"The solid R is defined in spherical coordinates by 2 ≤ ρ ≤ 3. What is the volume of this solid?","a.t":"76π/3"}},
-{"i":68867,"m":377,"set":{"q":"What is ∫_0^(π/4) sec x tan x dx when expressed in simplest form?","a.t":"√2 − 1"}}],
-[
+{"i":42740,"m":7,"set":{"a.ac":["4 × 10^7"]}},
+{"i":42741,"m":8,"set":{"q":"The solid R is defined in spherical coordinates by 2 ≤ ρ ≤ 3. What is the volume of this solid?","a.t":"76π/3"}},
+{"i":68867,"m":9,"set":{"q":"What is ∫_0^(π/4) sec x tan x dx when expressed in simplest form?","a.t":"√2 − 1"}},
 {"i":42742,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45161,"m":11,"set":{"q":"The Dulong-Petit law states that molar heat capacities are constant and equal for all solid elements. This model strongly deviates from reality at low temperatures due to which of the following reasons?","a.t":"Maxwell-Boltzmann statistics does not consider energy quantization"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45162,"m":12,"set":{"c.W":"Gradual cooling of a magma chamber with oscilating change in melt temperature","a.t":"Injection of a more calcium-rich magma into the chamber during crystal growth"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -537,10 +528,8 @@
 {"i":42911,"m":7},
 {"i":42912,"m":8,"set":{"a.ax":["same","unchanged"]}},
 {"i":42913,"m":9},
-{"i":42914,"m":10,"set":{"a.ax":["keystone"]}}],
-[
-{"i":42915,"m":471,"set":{"c.W":"Acetylcholine binding to a receptor on skeletal muscle"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":42914,"m":10,"set":{"a.ax":["keystone"]}},
+{"i":42915,"m":11,"set":{"c.W":"Acetylcholine binding to a receptor on skeletal muscle"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42916,"m":12,"set":{"q":"After heating a sample to increase solubility, Ben cools it gently so the dissolved solute does not immediately precipitate, even though the concentration now exceeds the equilibrium solubility at that temperature. What term best describes this solution?","a.ax":["supersaturated solution"]}},
 {"i":42917,"m":13,"set":{"a.ax":["n-n, c=c, c-o"]}},
 {"i":42918,"m":14,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -638,10 +627,8 @@
 {"i":43007,"m":12,"set":{"q":"When a few individuals become isolated from a larger population, the smaller group may establish a new population whose gene pool differs from the source population. What term best describes this phenomenon?","a.ax":["founder","founder event"]}},
 {"i":43008,"m":13},
 {"i":68918,"m":14,"set":{"q":"The magnetic field within an ideal solenoid is proportional to distance from its central axis raised to what power?"}},
-{"i":43010,"m":15}],
-[
-{"i":43011,"m":108,"set":{"q":"Let f(x) be a continuous function on the closed interval from 0 to 1. If ∫_0^1 f(x) dx = 5, then which of the following is equal to ∫_0^1 f(x + 2) dx?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":43010,"m":15},
+{"i":43011,"m":16,"set":{"q":"Let f(x) be a continuous function on the closed interval from 0 to 1. If ∫_0^1 f(x) dx = 5, then which of the following is equal to ∫_0^1 f(x + 2) dx?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43012,"m":17},
 {"i":68919,"m":18,"set":{"s":"phys","q":"Scientists at UCLA’s Wang Lab are studying superconductors. What effect describes the expulsion of magnetic flux from a material as it enters the superconducting state?","a.ax":["Meissner-Ochsenfeld effect"]}},
 {"i":43014,"m":19,"set":{"s":"bio"}},

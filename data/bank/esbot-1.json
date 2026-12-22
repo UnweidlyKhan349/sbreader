@@ -563,10 +563,8 @@
 {"rl":"RR 2","r":2,"u":"https://drive.google.com/file/d/16BzTTd7VM7kiDGUFv2oGDHHyKvaJIpW3/view","q":[
 {"i":70858,"s":"phys","f":"SA","qt":"bonus","n":4,"q":"Identify all of the following four temperature scales that are absolute temperature scales: I) Rømer II) Rankine III) Kelvin IV) Centigrade","a":{"t":"II and III"}}]},
 {"rl":"RR 2","r":2,"u":"https://lebot.djiang.xyz/packets/ESBOT%201/RR%202.pdf","q":[
-{"i":70859,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"Which process dominates precipitation formation in nimbostratus clouds?","a":{"t":"Collision Coalescence Process"},"pg":3}]},
-{"rl":"RR 2","r":2,"u":"https://drive.google.com/drive/folders/1VXztUyuVroqyolRnZGCD3GeSff1BDkmn","q":[
-{"i":70860,"s":"ess","f":"SA","qt":"bonus","n":5,"q":"What is the name of the type of moraine that is formed when two glaciers come together?","a":{"t":"Medial Moraine"}}]},
-{"rl":"RR 2","r":2,"u":"https://lebot.djiang.xyz/packets/ESBOT%201/RR%202.pdf","q":[
+{"i":70859,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"Which process dominates precipitation formation in nimbostratus clouds?","a":{"t":"Collision Coalescence Process"},"pg":3},
+{"i":70860,"s":"ess","f":"SA","qt":"bonus","n":5,"q":"What is the name of the type of moraine that is formed when two glaciers come together?","a":{"t":"Medial Moraine"},"pg":3},
 {"i":70861,"s":"math","f":"SA","qt":"tossup","n":12,"q":"A normal distribution for the height, in inches, of aliens on Planet X shows a mean of 50 inches and a standard deviation of 6 inches. If an alien has a height of 41 inches, what is their z-score according to the normal distribution?","a":{"t":"-1.5"},"pg":6},
 {"i":70862,"s":"math","f":"SA","qt":"bonus","n":12,"q":"Rohit has 18 feet of fence to enclose an 18 square feet area of his backyard. Given that he must enclose 18 square feet, identify all of the following four shapes of areas in his back yard that he could enclose with the fence he has. I) Circle II) Hexagon III) Square IV) Equilateral Triangle","a":{"t":"I, II and III"},"pg":6}]},
 {"rl":"RR 3","r":3,"u":"https://lebot.djiang.xyz/packets/ESBOT%201/RR%203.pdf","q":[

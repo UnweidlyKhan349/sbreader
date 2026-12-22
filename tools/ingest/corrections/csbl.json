@@ -208,13 +208,11 @@
 {"i":3285,"m":16,"set":{"q":"What is the acceleration in the x-direction of a projectile launched at an angle of 30° with initial velocity 20 m/s?","a.ax":["0 m/s^2"]}},
 {"i":3286,"m":17,"set":{"q":"A projectile is launched off the ground at a 45 degree angle with initial velocity 15 m/s. Assuming g = 10 m/s^2, how far does it travel horizontally?"}},
 {"i":3287,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":10,"q":"The Chandrasekhar Limit is the Upper Limit for the mass of which of the following?","c":true,"c.W":"Neutron Star","c.X":"Main Sequence Star","c.Y":"Brown Dwarf","c.Z":"White Dwarf","a":true,"a.t":"White Dwarf","a.l":"Z","pg":5},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":69486,"m":18,"set":{"c.X":"Top Right to Bottom Left"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69487,"m":237,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":69486,"m":18,"set":{"c.X":"Top Right to Bottom Left"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69487,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3288,"m":20,"set":{"q":"Which of the following is NOT true of the parabola y = x^2 - 5x + 6?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":69489,"m":239,"set":{"q":"Identify all of the following limits that go to 0. I. lim_(x→∞) (x/e^x) II. lim_(x→0) (x) III. lim_(x→0) (ln(x))"}}],
+{"i":69489,"m":21,"set":{"q":"Identify all of the following limits that go to 0. I. lim_(x→∞) (x/e^x) II. lim_(x→0) (x) III. lim_(x→0) (ln(x))"}}],
 [
 {"i":3289,"m":22,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3290,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -253,10 +251,8 @@
 {"i":69493,"m":6,"set":{"c.Y":"Supercooled cloud or fog droplets that freeze upon contact"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":3318,"m":7},
-{"i":69494,"m":8,"set":{"q":"What is the ordered pair of the point of intersection of the functions f(x) = (x − 1)^2 and g(x) = 2x − 3?","a.ax":["x=2, y=1"],"a.rj":["(1, 2)"]}}],
-[
-{"i":69495,"m":315,"set":{"q":"What is the area of the region enclosed by the line y = 3x + 1, the line x = 3, and the x- and y-axes?"}}],
-[
+{"i":69494,"m":8,"set":{"q":"What is the ordered pair of the point of intersection of the functions f(x) = (x − 1)^2 and g(x) = 2x − 3?","a.ax":["x=2, y=1"],"a.rj":["(1, 2)"]}},
+{"i":69495,"m":9,"set":{"q":"What is the area of the region enclosed by the line y = 3x + 1, the line x = 3, and the x- and y-axes?"}},
 {"i":3320,"m":10,"set":{"s":"bio"}},
 {"i":3321,"m":11,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3322,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -282,8 +278,7 @@
 [
 {"i":69498,"m":30,"set":{"q":"What is the exact value of tan(15°)?","a.t":"2 − √3"}}],
 [
-{"i":69499,"m":337,"set":{"q":"Expressing the answer as (√a + √b)/c, what is the exact value of sin(75°)?","a.t":"(√2 + √6)/4","a.ax":["(√6 + √2)/4"]}}],
-[
+{"i":69499,"m":31,"set":{"q":"Expressing the answer as (√a + √b)/c, what is the exact value of sin(75°)?","a.t":"(√2 + √6)/4","a.ax":["(√6 + √2)/4"]}},
 {"i":3342,"m":32,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3343,"m":33,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69500,"m":34,"set":{"f":"SA","a.t":"I and II"}},
@@ -329,10 +324,8 @@
 {"i":3370,"m":29,"set":{"a.t":"8 kg · m^2","a.ax":["8"]}},
 {"i":3371,"m":30,"set":{"a.t":"I, III, II","a.ax":["O HORIZON, E HORIZON, B HORIZON"]}},
 {"i":3372,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":16,"q":"A yazoo tributary forms when a tributary stream cannot enter a river because levees block the way, forcing the tributary to flow parallel to the river. The yazoo tributary is often found with what type of landform, which is formed when water cannot flow up the levee into the river?","a":true,"a.t":"BACK SWAMP","a.ac":["backswamps"],"pg":10},"order":["s","f","qt","n","q","a","pg"]},
-{"i":69514,"m":31,"set":{"q":"What is the maximum value of the function f(x) = -(x-4)^2 + 5?"}}],
-[
-{"i":69515,"m":510,"set":{"q":"The function g(x) = ⅕ (x^5) + ½ (x^4) - x^3 + 27 has how many local maxima and minima?"}}],
-[
+{"i":69514,"m":31,"set":{"q":"What is the maximum value of the function f(x) = -(x-4)^2 + 5?"}},
+{"i":69515,"m":32,"set":{"q":"The function g(x) = ⅕ (x^5) + ½ (x^4) - x^3 + 27 has how many local maxima and minima?"}},
 {"i":3375,"m":33,"set":{"a.ax":["nimh","ni-mh"]}},
 {"i":3376,"m":34,"set":{"s":"ess"}},
 {"i":3377,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

@@ -2,10 +2,8 @@
 [
 {"i":45771,"m":0,"set":{"s":"energy","a.ax":["Betz limit","Betz's limit"]}},
 {"i":45772,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":45773,"m":2}],
-[
-{"i":45774,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":2,"q":"For the differential equation dy/dx = 3x^2*y, find the particular solution such that y(0) = 1.","a":true,"a.t":"y = e^(x^3)"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":45773,"m":2},
+{"i":45774,"m":3,"set":{"q":"For the differential equation dy/dx = 3x^2*y, find the particular solution such that y(0) = 1."}},
 {"i":45775,"m":4},
 {"i":45776,"m":5,"set":{"q":"When a plant closes its stomata, the movement of which of the following ions is most directly responsible for the osmotic movement of water out of the guard cells?","c.W":"Ca^(2+)","c.X":"Mg^(2+)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45777,"m":6,"set":{"q":"According to the de Broglie relation, a person with which of the following weights would have the smallest wavelength, assuming that each person’s speed is the same?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -58,7 +56,7 @@
 {"i":45823,"m":9},
 {"i":45824,"m":10,"set":{"q":"A lead weight of mass M and volume V is placed on a scale balance with a styrofoam block of mass 21M/20 and volume 5V. When the scale is placed in a vacuum, Lucas notices that the scale tips towards the styrofoam block. However, when the scale is placed in air, Lucas notices that the scale tips towards the lead weight instead of the styrofoam block. What force, which acted upon the styrofoam block in air, caused this discrepancy?","a.ax":["buoyancy","upthrust"]}},
 {"i":45825,"m":11,"set":{"a.t":"-20/3 cm","a.ax":["-20/3"]},"sub":{"a":["t","ax","rj"]}},
-{"i":45826,"m":12,"set":{"q":"∫_2^4 f(x) dx is 8. If g(x) = f(2x), what is ∫_1^2 (2 + 3g(x)) dx?"}},
+{"i":45826,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":7,"q":"∫_2^4 f(x) dx is 8. If g(x) = f(2x), what is ∫_1^2 (2 + 3g(x)) dx?","a":true,"a.t":"14"},"order":["s","f","qt","n","q","a"]},
 {"i":45827,"m":13},
 {"i":45828,"m":14,"set":{"a.ax":["double reciprocal plot"]}},
 {"i":45829,"m":15,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -93,7 +91,7 @@
 {"i":45857,"m":0},
 {"i":45858,"m":1},
 {"i":45859,"m":2},
-{"i":45860,"m":3,"set":{"q":"What is ∫ ln x dx?"}},
+{"i":45860,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":2,"q":"What is ∫ ln x dx?","a":true,"a.t":"x*ln(x) - x + C"},"order":["s","f","qt","n","q","a"]},
 {"i":45861,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45862,"m":5,"set":{"q":"Peptidoglycan is composed of repeating units of N-Acetylglucosamine and what other compound?"}},
 {"i":45863,"m":6,"set":{"a.ax":["T"]}},
@@ -111,10 +109,8 @@
 {"i":45875,"m":18},
 {"i":45876,"m":19,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45877,"m":20,"set":{"a.ax":["confinement","quark confinement"]}},
-{"i":45878,"m":21}],
-[
-{"i":45879,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":12,"q":"What is the definite integral of 3x^2 + 2x + 1 in respect to x on the interval from 0 to 2?","a":true,"a.t":"14"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":45878,"m":21},
+{"i":45879,"m":22,"set":{"q":"What is the definite integral of 3x^2 + 2x + 1 in respect to x on the interval from 0 to 2?"}},
 {"i":45880,"m":23,"set":{"q":"What is the equation for the slant asymptote of the rational equation with numerator 3x^2 + x - 6 and denominator x - 3?"}},
 {"i":45881,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45882,"m":25},
@@ -124,10 +120,8 @@
 {"i":45886,"m":29,"set":{"a.ax":["ergoregion"]}},
 {"i":45887,"m":30,"set":{"a.ax":["Majorana particle"]}},
 {"i":45888,"m":31,"set":{"q":"Four particles, each with charge +Q are placed in a square with sides of length L. The electric potential energy of this system can be written in the form A*k*Q^2/L, where A is a number and k is Coulomb's constant. What is the value of A?","a.t":"4 + √2"}},
-{"i":45889,"m":32,"set":{"a.ax":["4x6","4 by 6 matrix"]}}],
-[
-{"i":45890,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":17,"q":"If f(x) = 3x^3 - 6, what is the derivative of the inverse of f of x at x = 18?","a":true,"a.t":"1/36"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":45889,"m":32,"set":{"a.ax":["4x6","4 by 6 matrix"]}},
+{"i":45890,"m":33,"set":{"q":"If f(x) = 3x^3 - 6, what is the derivative of the inverse of f of x at x = 18?"}},
 {"i":45891,"m":34,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45892,"m":35},
 {"i":45893,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -140,10 +134,8 @@
 [
 {"i":45900,"m":0},
 {"i":45901,"m":1,"set":{"a.ax":["Kelvin's theorem"]}},
-{"i":45902,"m":2}],
-[
-{"i":45903,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":2,"q":"Find the orthogonal projection of the vector 4i + 2j onto the vector i + j.","a":true,"a.t":"3i + 3j","a.ac":["<3,3>","(3,3)"]},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":45902,"m":2},
+{"i":45903,"m":3,"set":{"q":"Find the orthogonal projection of the vector 4i + 2j onto the vector i + j.","a.ac":["<3,3>","(3,3)"]}},
 {"i":45904,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45905,"m":5},
 {"i":45906,"m":6},
@@ -186,10 +178,8 @@
 [
 {"i":45943,"m":0,"set":{"a.ax":["canonical partition function"]}},
 {"i":45944,"m":1},
-{"i":45945,"m":2,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":45946,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":2,"q":"Evaluate the definite integral from 0 to 2π of cos^2(x) in respect to x.","a":true,"a.t":"π"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":45945,"m":2,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":45946,"m":3,"set":{"q":"Evaluate the definite integral from 0 to 2π of cos^2(x) in respect to x.","a.t":"π"}},
 {"i":45947,"m":4,"set":{"a.ax":["Kranz"]}},
 {"i":45948,"m":5},
 {"i":45949,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -198,10 +188,8 @@
 {"i":45952,"m":9,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45953,"m":10,"set":{"q":"In AC circuit theory, we often use complex numbers of the form Ae^(j*phi) in order to represent sinusoidal signals such as current or voltage. What is this form of numbers called?"}},
 {"i":45954,"m":11,"set":{"a.ax":["Shapiro delay","Shapiro effect"]}},
-{"i":45955,"m":12,"set":{"q":"Two random real numbers x and y are chosen on the interval from 0 to 1. If 3x + y > 1 and x + 3y > 1, what is the probability that x is larger than y?"}}],
-[
-{"i":45956,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":7,"q":"What is dy/dx for the equation 3xy^2 + 2^x = 1?","a":true,"a.t":"-(3y^2 + 2^x*ln(2))/(6xy)"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":45955,"m":12,"set":{"q":"Two random real numbers x and y are chosen on the interval from 0 to 1. If 3x + y > 1 and x + 3y > 1, what is the probability that x is larger than y?"}},
+{"i":45956,"m":13,"set":{"q":"What is dy/dx for the equation 3xy^2 + 2^x = 1?"}},
 {"i":45957,"m":14,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45958,"m":15},
 {"i":45959,"m":16},
@@ -243,10 +231,8 @@
 {"i":45994,"m":8,"set":{"a.ax":["ptygmatic folding"]}},
 {"i":45995,"m":9,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45996,"m":10},
-{"i":45997,"m":11,"set":{"q":"A block is sitting on the top of a frictionless sphere that is upside down. As the block slides down the sphere, it reaches a point where it slides off and loses contact with the sphere. What is the value of the cosine of the angle with the vertical at the point where the block loses contact with the sphere?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":45998,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":7,"q":"What is the derivative of f(x) at x = π/2, if f(x) equals ∫_0^(t^2) sin(√x) dx?","a":true,"a.t":"π"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":45997,"m":11,"set":{"q":"A block is sitting on the top of a frictionless sphere that is upside down. As the block slides down the sphere, it reaches a point where it slides off and loses contact with the sphere. What is the value of the cosine of the angle with the vertical at the point where the block loses contact with the sphere?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":45998,"m":12,"set":{"q":"What is the derivative of f(x) at x = π/2, if f(x) equals ∫_0^(t^2) sin(√x) dx?","a.t":"π"}},
 {"i":45999,"m":13,"set":{"a.ax":["king's property"]}},
 {"i":46000,"m":14},
 {"i":46001,"m":15},
@@ -289,10 +275,8 @@
 {"i":46036,"m":8},
 {"i":46037,"m":9,"set":{"a.t":"Strömgren sphere","a.ax":["stromgren sphere"]}},
 {"i":46038,"m":10,"set":{"c.X":"Extremely light particles with a large de Broglie wavelengths","a.t":"Extremely light particles with a large de Broglie wavelengths"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46039,"m":11}],
-[
-{"i":46040,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":7,"q":"Let S(n) denote the sum of the digits of the integer n. If S(n) = 2026, find the minimum possible value of S(n+2026).","c":true,"c.W":"0","c.X":"1","c.Y":"2","c.Z":"3","a":true,"a.t":"2","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":46039,"m":11},
+{"i":46040,"m":12,"set":{"q":"Let S(n) denote the sum of the digits of the integer n. If S(n) = 2026, find the minimum possible value of S(n+2026)."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46041,"m":13},
 {"i":46042,"m":14,"set":{"a.ax":["opsonisation"]}},
 {"i":46043,"m":15},
@@ -301,10 +285,8 @@
 {"i":46046,"m":18},
 {"i":86702,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":10,"q":"Shown in the image are locations of the Sun at a certain time in the day taken pictured throughout the course of a year. Answer the following three questions about this image: 1) What is the name of this shape? 2) What 2 factors cause the Sun to move in this way throughout the year rather than remaining stationary? 3) Changing which of the factors mentioned in part II to be 0 would result in the shape becoming a straight line?","a":true,"a.t":"1) Analemma; 2) Eccentricity and obliquity; 3) Obliquity","a.ac":["Eccentricity and axial tilt","analemma, eccentricity and axial tilt, axial tilt"],"im":[{"f":"clash-2026-hs/86702.webp","w":652,"h":538}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":46047,"m":20,"set":{"c.X":"√2F"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46048,"m":21,"set":{"a.t":"4π × 10^-7","a.ax":["4pi e-7"]}}],
-[
-{"i":46049,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":12,"q":"Evaluate the indefinite integral of x^2*e^x in respect to x.","a":true,"a.t":"x^2*e^x - 2x*e^x + 2e^x + C"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":46048,"m":21,"set":{"a.t":"4π × 10^-7","a.ax":["4pi e-7"]}},
+{"i":46049,"m":22,"set":{"q":"Evaluate the indefinite integral of x^2*e^x in respect to x."}},
 {"i":46050,"m":23},
 {"i":46051,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46052,"m":25,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -400,10 +382,8 @@
 {"i":46128,"m":29,"set":{"a.ax":["pair instability supernova, low metallicity","pair-instability, low metallicity"]}},
 {"i":46129,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":86717,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":16,"q":"Shown in the image is the flow of certain cloud patterns in the sky. Answer the following 2 questions about this image: 1) What is the name of this pattern of vortices, where a flow of a fluid past an obstacle leads to a repeating, alternating pattern of swirling vortices? 2) Which of the following correctly describes the range of Reynolds numbers that are commonly accepted to form this pattern? W) Less than 10 X) Larger than 10 Y) Less than 90 Z) Larger than 90","a":true,"a.t":"1) Karman vortex street; 2) Z) Larger than 90","a.ac":["von karman vortex street, Z","karman vortices, Z"],"im":[{"f":"clash-2026-hs/86717.webp","w":898,"h":434}]},"order":["s","f","qt","n","q","a","im"]},
-{"i":46130,"m":32,"set":{"a.ax":["6 mod 11","11n+6"]}}],
-[
-{"i":46131,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":17,"q":"Evaluate the integral from 0 to 1 of x^6 * (1-x)^3 in respect to x.","a":true,"a.t":"1/840"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":46130,"m":32,"set":{"a.ax":["6 mod 11","11n+6"]}},
+{"i":46131,"m":33,"set":{"q":"Evaluate the integral from 0 to 1 of x^6 * (1-x)^3 in respect to x."}},
 {"i":46132,"m":34},
 {"i":86718,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":18,"q":"Shown in the image is a diagram of the optic pathway. Answer the following 3 questions about the optic pathway and its defects: 1) Identify the structure labeled A, which is located in the thalamus and serves as a processing center for signals arriving from the optic tract. 2) Identify the structure labeled B, which carries visual information from structure A to Brodmann area 17 in the occipital lobe. 3) After Nihar accidentally cuts structure B while giving Varyan a lobotomy, he notices that Varyan loses vision in the left half of both of his eyes, except for a small visual field in the center where he retains perfect vision. What is the name for this phenomenon, the opposite of a central scotoma?","a":true,"a.t":"1) Lateral geniculate nucleus; 2) Geniculocalcarine tract; 3) Macular sparing","a.ac":["Optic radiation","LGN; geniculocalcarine radiation; macular sparing"],"im":[{"f":"clash-2026-hs/86718.webp","w":446,"h":688}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":46133,"m":36,"set":{"a.ax":["Marcus inverted region","inverted regime"]}},
@@ -416,10 +396,8 @@
 [
 {"i":46138,"m":0},
 {"i":86721,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Shown in the image is a toy. Ziang has made this toy from a metal hoop and three beads, each of masses 1 kilogram, 1 kilogram, and 2 kilograms, connected by three ideal springs, each with spring constants of 2 newtons per meter, as shown in the diagram. Answer the following two questions about this image: 1) How many normal modes does the toy have? 2) What are all of the normal mode angular frequencies, in radians per second?","a":true,"a.t":"1) 3; 2) 0, 2, and √6","im":[{"f":"clash-2026-hs/86721.webp","w":878,"h":572}]},"order":["s","f","qt","n","q","a","im"]},
-{"i":46139,"m":2}],
-[
-{"i":46140,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":2,"q":"Let Fn be the nth fibonacci number, where F1 = 0, F2 = 1, …. To one significant figure, what is the smallest n such that Fn has at least 1000 digits?","a":true,"a.t":"5000"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":46139,"m":2},
+{"i":46140,"m":3,"set":{"q":"Let Fn be the nth fibonacci number, where F1 = 0, F2 = 1, …. To one significant figure, what is the smallest n such that Fn has at least 1000 digits?"}},
 {"i":46141,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46142,"m":5,"set":{"a.ax":["trimethylamine oxide"]}},
 {"i":46143,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -437,10 +415,8 @@
 {"i":46153,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":86724,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":10,"q":"Shown in the image is a diagram of a black hole. Answer the following three questions about this image: 1) In many cases, the black hole is a Kerr black hole, which extracts rotational energy to power its relativistic jets. This occurs through what mechanism, based on frame-dragging? 2) When the active galactic nucleus is face-on, do we usually see a broad or narrow line region? 3) If the jet is in the observer's line of sight for a radio-loud active galaxy, what kind of active galactic nuclei would we face?","a":true,"a.t":"1) Blandford-Znajek mechanism; 2) Broad; 3) Blazar","a.ac":["blandford-znajek process, broad, blazar"],"im":[{"f":"clash-2026-hs/86724.webp","w":712,"h":682}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":46154,"m":20,"set":{"a.ax":["energy-momentum tensor"]}},
-{"i":46155,"m":21}],
-[
-{"i":46156,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":12,"q":"What is the maximum possible rank of a 14x14 matrix with a determinant of 0?","a":true,"a.t":"13"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":46155,"m":21},
+{"i":46156,"m":22,"set":{"q":"What is the maximum possible rank of a 14x14 matrix with a determinant of 0?"}},
 {"i":46157,"m":23},
 {"i":46158,"m":24,"set":{"q":"What molecules, characterized by 34 amino acid long tandem repeats, are secreted by Xanthomonas bacteria into plant cells to manipulate host plant gene expression to facilitate infection?"}},
 {"i":86725,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"Shown in the image is a brain sample. Simon eats brains and is examining his next snack. Looking at the images of the sample of layer IV of V1 of the brain, identify the name of the streak of myelinated axons marked by the arrows","a":true,"a.t":"Line of Gennari","a.ac":["Stria of Gennari","stripe of Gennari","band of Gennari"],"im":[{"f":"clash-2026-hs/86725.webp","w":1248,"h":596}]},"order":["s","f","qt","n","q","a","im"]},
@@ -449,10 +425,8 @@
 {"i":46161,"m":28,"set":{"a.ax":["LRL vector","runge-lenz vector"]}},
 {"i":46162,"m":29,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46163,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":86726,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":16,"q":"Shown in the image is a circuit setup. Varyan attaches 3 resistors in the configuration as seen in the image. Answer the following two questions about the image: 1) In ohms, what is the equivalent resistance between points X and Y? 2) What would be the time constant of the circuit if the center resistor was replaced with a 6 henry inductor?","a":true,"a.t":"1) 2; 2) 2","im":[{"f":"clash-2026-hs/86726.webp","w":1190,"h":250}]},"order":["s","f","qt","n","q","a","im"]}],
-[
-{"i":46164,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":17,"q":"What is the maximum number of 2x4x1 blocks that can fully fit in a 3x3x6 prism?","a":true,"a.t":"4"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":86726,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":16,"q":"Shown in the image is a circuit setup. Varyan attaches 3 resistors in the configuration as seen in the image. Answer the following two questions about the image: 1) In ohms, what is the equivalent resistance between points X and Y? 2) What would be the time constant of the circuit if the center resistor was replaced with a 6 henry inductor?","a":true,"a.t":"1) 2; 2) 2","im":[{"f":"clash-2026-hs/86726.webp","w":1190,"h":250}]},"order":["s","f","qt","n","q","a","im"]},
+{"i":46164,"m":32,"set":{"q":"What is the maximum number of 2x4x1 blocks that can fully fit in a 3x3x6 prism?"}},
 {"i":46165,"m":33,"set":{"q":"A random variable X has moment generating function M(t) = exp(2(e^t - 1)) for all real t. What are the expected value, variance, and third central moment of X, respectively?"}},
 {"i":46166,"m":34},
 {"i":86727,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":18,"q":"Shown in the image is a rudimentary plasmid. Varyan is studying bacteria. By editing the rudimentary plasmid shown, Varyan wants to make this bacteria more susceptible to antibiotics. What are the two 5 prime to 3 prime restriction site sequences that Varyan's restriction enzymes should target to remove a gene in a way that would help accomplish his goal?","a":true,"a.t":"GGATCC, AAGCTT","im":[{"f":"clash-2026-hs/86727.webp","w":814,"h":620}]},"order":["s","f","qt","n","q","a","im"]},
@@ -512,19 +486,15 @@
 {"i":46215,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46216,"m":2},
 {"i":46217,"m":3},
-{"i":46218,"m":4,"set":{"c.W":"Chordata","c.X":"Cnidaria","c.Y":"Mollusca","c.Z":"Echinodermata"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":46219,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":3,"q":"What organelle, found in the cnidocyte cells of jellyfish, launches the venomous barb that delivers a jellyfish sting?","a":true,"a.t":"Nematocyst","a.ac":["cnidocyst"]},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":46218,"m":4,"set":{"c.W":"Chordata","c.X":"Cnidaria","c.Y":"Mollusca","c.Z":"Echinodermata"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":46219,"m":5,"set":{"q":"What organelle, found in the cnidocyte cells of jellyfish, launches the venomous barb that delivers a jellyfish sting?","a.ac":["cnidocyst"]}},
 {"i":46220,"m":6},
 {"i":46221,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46222,"m":8,"set":{"a.ax":["capillary zone"]}},
 {"i":46223,"m":9,"set":{"a.ax":["pop iii"]}},
 {"i":46224,"m":10,"set":{"a.ax":["terminal speed"]}},
-{"i":46225,"m":11,"set":{"a.ax":["gamma","Lorentz gamma"]}}],
-[
-{"i":46226,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":7,"q":"At what value(s) of x does the function y = (x^2 - 6x + 5)/(x^2 - 25) have a vertical asymptote?","c":true,"c.W":"-5","c.X":"5","c.Y":"-5 and 5","c.Z":"Neither -5 nor 5","a":true,"a.t":"-5","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":46225,"m":11,"set":{"a.ax":["gamma","Lorentz gamma"]}},
+{"i":46226,"m":12,"set":{"q":"At what value(s) of x does the function y = (x^2 - 6x + 5)/(x^2 - 25) have a vertical asymptote?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46227,"m":13,"set":{"q":"If f(0) = 2 and f(4) = 4, on which of the following intervals is f(x) guaranteed to be 3?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46228,"m":14,"set":{"a.ax":["transposable elements","jumping genes"]}},
 {"i":46229,"m":15,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -533,10 +503,8 @@
 {"i":46232,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46233,"m":19},
 {"i":46234,"m":20},
-{"i":46235,"m":21}],
-[
-{"i":46236,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":12,"q":"Sanjay has written out the polynomial 2x^3 - 14x^2 + 6x - 3. What is the sum of all roots of this polynomial?","a":true,"a.t":"7"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":46235,"m":21},
+{"i":46236,"m":22,"set":{"q":"Sanjay has written out the polynomial 2x^3 - 14x^2 + 6x - 3. What is the sum of all roots of this polynomial?"}},
 {"i":46237,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46238,"m":24},
 {"i":46239,"m":25,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -579,10 +547,8 @@
 {"i":46275,"m":18,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46276,"m":19,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46277,"m":20},
-{"i":46278,"m":21,"set":{"a.ax":["Michelson interferometer"]}}],
-[
-{"i":46279,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":12,"q":"Evaluate the derivative of sin^2(x) at x = π/12.","a":true,"a.t":"1/2"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":46278,"m":21,"set":{"a.ax":["Michelson interferometer"]}},
+{"i":46279,"m":22,"set":{"q":"Evaluate the derivative of sin^2(x) at x = π/12."}},
 {"i":46280,"m":23},
 {"i":46281,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46282,"m":25,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -635,10 +601,8 @@
 {"i":46328,"m":28,"set":{"a.ax":["core helium flash","he flash"]}},
 {"i":46329,"m":29,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46330,"m":30},
-{"i":46331,"m":31}],
-[
-{"i":46332,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":17,"q":"Evaluate the limit of sin(5x)/(2x) as x approaches 0.","a":true,"a.t":"5/2"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":46331,"m":31},
+{"i":46332,"m":32,"set":{"q":"Evaluate the limit of sin(5x)/(2x) as x approaches 0."}},
 {"i":46333,"m":33},
 {"i":46334,"m":34,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46335,"m":35,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -661,10 +625,8 @@
 {"i":46351,"m":8},
 {"i":46352,"m":9,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46353,"m":10},
-{"i":46354,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":46355,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":7,"q":"What is the limit of |x - 6|/(x - 6) as x approaches 6?","c":true,"c.W":"-1","c.X":"0","c.Y":"1","c.Z":"Does not exist","a":true,"a.t":"Does not exist","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":46354,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":46355,"m":12,"set":{"q":"What is the limit of |x - 6|/(x - 6) as x approaches 6?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46356,"m":13},
 {"i":46357,"m":14,"set":{"a.ax":["carbamide"]}},
 {"i":46358,"m":15,"set":{"q":"The gene afei52 has 4 exons and 3 introns. What is the total number of possible polypeptides that can be generated from afei52 through alternative splicing?"}},

@@ -189,10 +189,8 @@
 [
 {"i":43976,"m":0,"set":{"a.t":"Gas","a.ax":["gaseous","gas phase"]}},
 {"i":43977,"m":1,"set":{"a.t":"Amphoteric"}},
-{"i":43978,"m":2,"set":{"q":"By name or number, identify all of the following 3 interactions that are present in Chloroform: 1. Hydrogen Bonding 2. London Dispersion Forces 3. Dipole-Dipole Interactions","a.t":"2,3"}}],
-[
-{"i":43979,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":4,"q":"What is the value of ΔG° for a reaction when K=1?","a":true,"a.t":"0"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":43978,"m":2,"set":{"q":"By name or number, identify all of the following 3 interactions that are present in Chloroform: 1. Hydrogen Bonding 2. London Dispersion Forces 3. Dipole-Dipole Interactions","a.t":"2,3"}},
+{"i":43979,"m":3,"set":{"q":"What is the value of ΔG° for a reaction when K=1?","a.t":"0"}},
 {"i":43980,"m":4,"set":{"a.t":"Enantiomers only exist for chiral molecules"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43981,"m":5,"set":{"a.t":"Spontaneous for all temperatures"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43982,"m":6,"set":{"a.t":"Resonance","a.ax":["resonance structures"]}},

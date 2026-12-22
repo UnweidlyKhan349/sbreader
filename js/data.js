@@ -363,6 +363,19 @@
     let s = 'Answer: ' + (letter ? `${escapeHtml(letter)}) ` : '') + renderMathHTML(typeof mainText === 'string' ? mainText : '');
     return s + altListsHTML(acceptList, rejectList);
   }
+  // A question on a set or packet page, after its header: the choices with
+  // the letters the packet prints (a) b) c) d) in some), and the answer line
+  // exactly as the packet prints it, writer's tag and notes included, where
+  // the packet could be read (December 22, 2026); else as Play shows it.
+  // js/set-pages.js and tools/build-pages.js both use these.
+  SBData.packetChoicesHTML = function (q) {
+    const letters = ['W', 'X', 'Y', 'Z'];
+    return letters.map((L, k) => (q.choices[L] ? `${escapeHtml((q.choiceLetters || letters)[k])}) ${renderMathHTML(q.choices[L])}` : '')).filter(Boolean).join('<br>');
+  };
+  SBData.packetAnswerHTML = function (q) {
+    const a = q.answer || {};
+    return 'ANSWER: ' + (a.line != null ? renderMathHTML(a.line) : answerLineHTML(answerDisplayText(q), a.letter, shownAccepts(a), a.reject).replace(/^Answer: /, ''));
+  };
   // " (ACCEPT: a, b) (DO NOT ACCEPT: c)", as packets print them (December
   // 13, 2026; it read "(also accept: a; b)" before). The answers are set
   // apart with commas, or with semicolons when one of them has a comma of
@@ -430,7 +443,9 @@
     }
     return depth;
   }
-  function splitNumberedStatements(text) {
+  // keepPunctuation: the packet pages break the lines but keep the ";" or
+  // "and" printed between the statements (December 22, 2026).
+  function splitNumberedStatements(text, keepPunctuation) {
     if (!text || !/[).]/.test(text)) return text;
     const keep = [];
     MARKER_STYLES.forEach((style) => {
@@ -457,7 +472,7 @@
     keep.forEach((mk) => {
       if (mk.at < from) return; // overlaps a marker already used
       let before = text.slice(from, mk.at).replace(/\s+$/, '');
-      before = before.replace(/[\s;,]*\b(?:and|or)$/i, '').replace(/[;,:]$/, '').replace(/\s+$/, '');
+      if (!keepPunctuation) before = before.replace(/[\s;,]*\b(?:and|or)$/i, '').replace(/[;,:]$/, '').replace(/\s+$/, '');
       out += before + (before || out ? '\n' : '');
       from = mk.at;
     });
@@ -483,6 +498,8 @@
   }
 
   SBData.readoutHTML = readoutHTML;
+  // The same on a set or packet page, its punctuation as printed.
+  SBData.packetReadoutHTML = (q) => readoutHeaderHTML(q) + renderMathHTML(splitNumberedStatements(q.question || '', true));
   function qtypeTagClass(q) { return 'tag qtype-' + q.qtype + (isVisualBonus(q) ? ' visual' : ''); }
   SBData.qtypeLabel = qtypeLabel;
   SBData.qtypeTagClass = qtypeTagClass;
@@ -1131,8 +1148,8 @@
   }
   SBData.expandRemoved = expandRemoved;
 
-  // The subjects a tournament's packets print where the bank files a
-  // question under another one (data/packet-subjects/<slug>.json, written by
+  // The subjects a tournament's packets print, as printed ("ERSC-91"),
+  // where the bank's name for it differs (data/packet-subjects/<slug>.json, written by
   // tools/packet-subjects.js; December 20, 2026), set on each question as
   // packetSubject, for the set and packet pages, which follow the packets.
   // Play, Multiplayer and the Database show the bank's subject. Offline and
@@ -1145,9 +1162,12 @@
   // math written in notation, a slip reworded), for the set and packet
   // pages, which always show the packet's wording (data/packet-wording/
   // <slug>.json, written by tools/packet-wording.js; December 21, 2026).
+  // Since December 22, 2026 it's everything the packet prints, for every
+  // question whose packet could be read: writers' tags, notes, capitals.
   // Each entry holds only what differs: q (the question), c (the choices),
-  // l (the key's letter), t (the key), ac (the accepts shown) and rj (the
-  // rejects). The set pages' question objects are their own, so Play and the
+  // cl (the choices' printed letters, "abcd"), al (the whole answer line), or
+  // without al l (the key's letter), t (the key), ac (the accepts shown) and
+  // rj (the rejects). The set pages' question objects are their own, so Play and the
   // Database never see it.
   SBData.applyPacketWording = function (questions, wording) {
     if (!wording) return;
@@ -1156,7 +1176,9 @@
       if (!w) return;
       if (w.q != null) q.question = packetText(w.q);
       if (w.c) q.choices = { W: packetText(w.c.W), X: packetText(w.c.X), Y: packetText(w.c.Y), Z: packetText(w.c.Z) };
+      if (w.cl) q.choiceLetters = w.cl;
       const a = { ...q.answer };
+      if (w.al != null) a.line = w.al;
       if (w.l) { a.letter = w.l; a.text = q.choices ? q.choices[w.l] : a.text; }
       if (w.t != null) a.text = stripTrailingWatermark(stripAuthorTag(packetText(w.t)));
       if (w.ac) a.acceptShown = w.ac.map(packetText);

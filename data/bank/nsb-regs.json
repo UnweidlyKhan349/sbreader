@@ -12233,8 +12233,8 @@
 {"i":67914,"s":"phys","f":"MC","qt":"bonus","n":18,"q":"A non-relativistic electron in a uniform magnetic field is moving in a circular orbit. Which of the following best describes how its orbital period changes if the kinetic energy of the electron is increased?","a":{"t":"Stays the same","l":"Y"},"c":{"W":"Increases","X":"Decreases","Y":"Stays the same","Z":"Depends on the direction of the magnetic field"},"pg":18}]},
 {"rl":"Set 15 · Round 4","r":4,"u":"https://speriphery.com/query","q":[
 {"i":85348,"s":"math","f":"SA","qt":"tossup","n":null,"q":"As x→2, lim f(x)=8, lim g(x)=4, and lim h(x)=5. What is lim_(x→2)f(x)-g(x)× h(x)?","a":{"t":"-12"}}]},
-{"rl":"Set 15 · Round 10","r":10,"u":"https://speriphery.com/query","q":[
-{"i":85350,"s":"math","f":"SA","qt":"tossup","n":null,"q":"Solve the following equation for x: |x-2|=9.","a":{"t":"11 and -7","ac":["-7 and 11"]}}]},
+{"rl":"Set 15 · Round 10","r":10,"u":"https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-15/2020-HS-Rd10.pdf","q":[
+{"i":85350,"s":"math","f":"SA","qt":"tossup","n":null,"q":"Solve the following equation for x: |x-2|=9.","a":{"t":"11 and -7","ac":["-7 and 11"]},"pg":5}]},
 {"rl":"Set 13-14 · Round 1","r":1,"u":"https://speriphery.com/query","q":[
 {"i":85425,"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is lim_(x→0)(sin^(2)(x)+sin(x^(2)))/(x^(2))","a":{"t":"2"}}]},
 {"rl":"Set 13-14 · Round 2","r":2,"u":"https://speriphery.com/query","q":[

@@ -2096,7 +2096,7 @@
 [
 {"i":95959,"m":0,"set":{"n":91,"q":"In triangle ABC, AB=14, AC=13, and BC=15. Let the incenter be I. Compute CI in simplest radical form.","a.t":"√65"}}],
 [
-{"i":124937,"m":0,"set":{"f":"MC","qt":"tossup","n":93,"q":"Simplify (sin 15 cos 75 - cos 15 sin 75)/(cos 15 cos 75 + sin 15 sin 75).","c":true,"c.W":"-√3","c.X":"1/2","c.Y":"-1/2","c.Z":"(√6 - √2)/2","a.t":"-√3","a.l":"W"},"order":["qt","n","s","f","q","c","a"]}],
+{"i":124937,"m":0,"set":{"n":93,"q":"Simplify (sin 15 cos 75 - cos 15 sin 75)/(cos 15 cos 75 + sin 15 sin 75).","c.W":"-√3","c.Z":"(√6 - √2)/2","a.t":"-√3"},"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}}],
 [
 {"i":95960,"m":0,"set":{"n":1,"a.t":"SCHRÖDINGER EQUATION","a.ac":["SCHRODINGER'S"],"a.ax":["SCHRODINGER EQUATION"]}}],
 [

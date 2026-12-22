@@ -118,10 +118,8 @@
 {"i":38408,"m":25},
 {"i":38409,"m":26},
 {"i":38410,"m":27},
-{"i":38411,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":38413,"m":76,"set":{"q":"Evaluate the integral from 0 to π/2 of sine squared x * cosine x dx."}}],
-[
+{"i":38411,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":38413,"m":30,"set":{"q":"Evaluate the integral from 0 to π/2 of sine squared x * cosine x dx."}},
 {"i":38414,"m":31},
 {"i":38415,"m":32,"set":{"a.ax":["Benioff zone"]}},
 {"i":38416,"m":33,"set":{"a.ax":["dip angle"]}},
@@ -155,10 +153,8 @@
 {"i":38443,"m":14},
 {"i":38444,"m":15},
 {"i":38445,"m":16,"set":{"a.ax":["no materials"]}},
-{"i":38446,"m":17,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":38447,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":10,"q":"Determine the limit as x approaches 0 of ln(x + 1)/(2 sin x).","a":true,"a.t":"1/2","a.ac":[".5","0.5"]},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":38446,"m":17,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":38447,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":10,"q":"Determine the limit as x approaches 0 of ln(x + 1)/(2 sin x).","a":true,"a.t":"1/2","a.ac":[".5","0.5"]},"order":["s","f","qt","n","q","a"]},
 {"i":38448,"m":19,"set":{"q":"Using the MacLaurin series for sin x to obtain an approximation for sin(1 radian), determine sin(1 radian) to 3 significant figures."}},
 {"i":38449,"m":20},
 {"i":38450,"m":21,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -279,8 +275,7 @@
 {"i":38565,"m":44,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":38566,"m":45,"set":{"a.ax":["magmatic stoping"]}}],
 [
-{"i":38567,"m":92,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":38567,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":38568,"m":1},
 {"i":38569,"m":2,"set":{"q":"For an exothermic reaction, which of the following best describes the effect of increasing the temperature on the forward and reverse reactions?","c":true,"c.W":"The forward rate increases while the reverse rate decreases.","c.X":"The reverse rate increases while the forward rate decreases.","c.Y":"Both the forward and reverse rates increase, but the forward rate increases more than the reverse rate.","c.Z":"Both the forward and reverse rates increase, but the reverse rate increases more than the forward rate.","a.t":"Both the forward and reverse rates increase, but the reverse rate increases more than the forward rate.","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":38570,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":2,"q":"Ms. Zuber mixes together 25 mL of 0.2 M carbonate ion and 20 mL of 0.5 M bicarbonate ion. If she titrates this solution with 1.2 M HCl, what titrant volume does she need to use to reach the final equivalence point of her titration?","c":true,"c.W":"10 mL HCl","c.X":"12.5 mL HCl","c.Y":"16.7 mL HCl","c.Z":"20 mL HCl","a":true,"a.t":"16.7 mL HCl","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
@@ -288,13 +283,10 @@
 {"i":38572,"m":4},
 {"i":38573,"m":5,"set":{"q":"Rix graphs the equation y = x^2 + 2x + 4. If Rix shifts his graph 4 units to the left and then 2 units to the right, what is the vertex of his resulting parabola?"}},
 {"i":38574,"m":6},
-{"i":38575,"m":7,"set":{"a.ax":["adiabatic decompression melting","pressure release melting"]}}],
-[
-{"i":38576,"m":100}],
-[
-{"i":38577,"m":10,"set":{"q":"Scientists at Oak Ridge National Laboratory are studying machine learning. What widely used type of machine learning has models learn from unlabeled data without human input?","a.t":"UNSUPERVISED LEARNING"},"del":["a.ac"]},
-{"i":38578,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":6,"q":"Scientists at Oak Ridge National Laboratory are studying neural networks. Neural networks can be represented as what general type of mathematical object consisting of edges and weighted nodes?","a":true,"a.t":"GRAPHS"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":38575,"m":7,"set":{"a.ax":["adiabatic decompression melting","pressure release melting"]}},
+{"i":38576,"m":8},
+{"i":38577,"m":9,"del":["a.ac"]},
+{"i":38578,"m":10,"set":{"s":"math"}},
 {"i":38579,"m":11},
 {"i":38580,"m":12},
 {"i":38581,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -312,10 +304,8 @@
 {"i":38593,"m":25},
 {"i":38594,"m":26,"set":{"q":"Which of the following species exhibits the strongest paramagnetic behavior at room temperature, assuming ideal gas behavior and negligible spin-orbit coupling?","c":true,"c.W":"O2","c.X":"Cr^(3+)","c.Y":"Fe^(2+)","c.Z":"Mn^(2+)","a.t":"Mn^(2+)","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":38595,"m":27},
-{"i":38596,"m":28,"set":{"c.Z":"FA-FB"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":38597,"m":121,"set":{"q":"What is 73 × 83?"}}],
-[
+{"i":38596,"m":28,"set":{"c.Z":"FA-FB"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":38597,"m":29,"set":{"q":"What is 73 × 83?"}},
 {"i":38598,"m":30},
 {"i":38599,"m":31,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":38600,"m":32},
@@ -323,10 +313,8 @@
 {"i":38602,"m":34,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":38603,"m":35,"set":{"q":"Which of these is NOT a requirement for Hardy-Weinberg equilibrium?","c":true,"c.W":"Large population","c.X":"Gene flow","c.Y":"No mutations","c.Z":"No sexual selection","a.t":"Gene flow","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":38604,"m":36},
-{"i":38605,"m":37,"set":{"c.X":"1s^2 2s^1","c.Y":"1s^2 2s^2 2p^6","c.Z":"1s^2 2s^2 2p^6 3s^1","a.t":"1s^2 2s^2 2p^6 3s^1"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":38607,"m":131,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":38605,"m":37,"set":{"c.X":"1s^2 2s^1","c.Y":"1s^2 2s^2 2p^6","c.Z":"1s^2 2s^2 2p^6 3s^1","a.t":"1s^2 2s^2 2p^6 3s^1"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":38607,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":38608,"m":40},
 {"i":38609,"m":41},
 {"i":38610,"m":42},
@@ -362,10 +350,8 @@
 {"i":38639,"m":26},
 {"i":38640,"m":27},
 {"i":38641,"m":28,"set":{"c.W":"μ^− → e^− + ν + ν̄ (negative muon to electron, neutrino, and antineutrino)","c.X":"μ^− → e^− + γ (negative muon to electron and photon)","c.Y":"μ^+ → e^+ + ν + ν̄ (positive muon to positron, neutrino, and antineutrino)","c.Z":"π^+ → μ^+ + ν_μ (positive pion to positive muon and muon neutrino)","a.t":"μ^− → e^− + γ (negative muon to electron and photon)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":38642,"m":29,"set":{"a.ac":["STRONG, ELECTROMAGNETIC, WEAK"]}}],
-[
-{"i":38643,"m":351,"set":{"q":"What is the phase shift of the function four cosine (π over six x plus four π) minus three?","a.ax":["24 units left"]}}],
-[
+{"i":38642,"m":29,"set":{"a.ac":["STRONG, ELECTROMAGNETIC, WEAK"]}},
+{"i":38643,"m":30,"set":{"q":"What is the phase shift of the function four cosine (π over six x plus four π) minus three?","a.ax":["24 units left"]}},
 {"i":38644,"m":31,"set":{"q":"What value of x satisfies the equation 27^(6 - x) = 9^(x - 1)?"}},
 {"i":38645,"m":32},
 {"i":38646,"m":33},
@@ -406,10 +392,8 @@
 {"i":38680,"m":21},
 {"i":38681,"m":22,"set":{"s":"phys"}},
 {"i":38682,"m":23,"set":{"s":"phys"}},
-{"i":38683,"m":24,"set":{"c.Z":"Acetylcholine","a.t":"Glycine","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":38684,"m":25,"set":{"a.ax":["l-tyrosine"]}}],
-[
+{"i":38683,"m":24,"set":{"c.Z":"Acetylcholine","a.t":"Glycine","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
+{"i":38684,"m":25,"set":{"a.ax":["l-tyrosine"]}},
 {"i":38685,"m":26},
 {"i":38686,"m":27,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":38687,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
