@@ -285,7 +285,22 @@
     return [...root.querySelectorAll(FOCUSABLE)].filter((x) => !x.disabled && !x.matches('[tabindex^="-"]') && x.getClientRects().length && getComputedStyle(x).visibility !== 'hidden');
   }
   let tabbingBack = false;
-  document.addEventListener('keydown', (e) => { if (e.key === 'Tab') tabbingBack = e.shiftKey; }, true);
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Tab') return;
+    tabbingBack = e.shiftKey;
+    // Past the last control (or, with Shift+Tab, before the first) Tab goes
+    // round to the other end here. Left to the browser, Firefox moved on to
+    // the page behind whatever focusin said below (December 22, 2026).
+    const m = openModalEl;
+    if (!m || e.ctrlKey || e.altKey || e.metaKey) return;
+    const at = document.activeElement;
+    if (at && at.closest && at.closest('#sbLightbox')) return;
+    const items = focusables(m);
+    const end = tabbingBack ? items[0] : items[items.length - 1];
+    if (m.contains(at) && items.length && at !== end && !(tabbingBack && at === m)) return;
+    e.preventDefault();
+    (!items.length ? m : (tabbingBack ? items[items.length - 1] : items[0])).focus({ preventScroll: true });
+  }, true);
   document.addEventListener('focusin', (e) => {
     const m = openModalEl;
     if (!m || m.contains(e.target)) return;

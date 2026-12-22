@@ -485,8 +485,9 @@ test('dialogs keep Tab inside and give focus back when they close; they fade in 
   await page.evaluate(() => { SBSite.confirm('Sure?'); });
   for (let i = 0; i < 8; i++) {
     await page.keyboard.press('Tab');
-    const where = await page.evaluate(() => document.activeElement === document.body ? 'body' : (document.activeElement.closest('#confirm-modal') ? 'modal' : 'page'));
-    assert.notStrictEqual(where, 'page', 'Tab never reaches the page behind');
+    // (Not even the browser's own stop between the last control and the
+    // first: from there Firefox went on to the page behind.)
+    assert.strictEqual(await inModal(), true, 'Tab never leaves the dialog');
   }
   await page.keyboard.press('Shift+Tab');
   assert.strictEqual(await inModal(), true);

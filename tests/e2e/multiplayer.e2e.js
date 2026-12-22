@@ -347,6 +347,7 @@ test('when the coordinator leaves, the others agree on a new one and play on', a
   const a = await joinRoom(ctx, server.url, r);
   const b = await joinRoom(ctx, server.url, r);
   const c = await joinRoom(ctx, server.url, r);
+  const first = await a.locator('#mpUsername').inputValue();
   await a.close(); // the first player, who opened the room, coordinates
   await b.waitForTimeout(4000);
   await b.locator('#mpNextBtn').click();
@@ -354,6 +355,31 @@ test('when the coordinator leaves, the others agree on a new one and play on', a
   await b.waitForTimeout(2500);
   assert.ok(await q(b) > 0, 'the new coordinator started a question');
   assert.ok(await q(c) > 0, 'and the other player follows it');
+  // The history says the first player left, once, as it does for anyone.
+  for (const p of [b, c]) {
+    assert.strictEqual(await p.evaluate((n) => document.getElementById('mpHistory').innerText.split(`${n} left the game`).length - 1, first), 1);
+  }
+  await ctx.close();
+});
+
+test('the coordinator going to another page takes nobody else with them: everyone left follows the new one', async () => {
+  const ctx = await newContext(browser);
+  const r = room();
+  const a = await joinRoom(ctx, server.url, r);
+  const others = [await joinRoom(ctx, server.url, r), await joinRoom(ctx, server.url, r), await joinRoom(ctx, server.url, r)];
+  const first = await a.locator('#mpUsername').inputValue();
+  // (Its page says goodbye and closes its links one by one; closing the tab,
+  // as in the test above, doesn't run that here.)
+  await a.goto(server.url + 'about', { waitUntil: 'load' });
+  for (const p of others) await p.waitForFunction(() => /left the game/.test(document.getElementById('mpHistory').innerText), null, { timeout: 10000 });
+  await others[0].waitForTimeout(500);
+  for (const p of others) {
+    assert.deepStrictEqual(await p.evaluate(() => document.getElementById('mpHistory').innerText.split('\n').filter((l) => /left the game/.test(l))), [first + ' left the game']);
+    assert.strictEqual(await p.locator('#mpPlayerList .mp-player-row').count(), 3);
+  }
+  await others[0].locator('#mpNextBtn').click();
+  await untilReading(...others);
+  for (const p of others) assert.deepStrictEqual(p.errors, []);
   await ctx.close();
 });
 

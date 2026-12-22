@@ -25,7 +25,9 @@
       const m = { t: 'data', cid: this.cid, to: this.peer, d: JSON.parse(JSON.stringify(d)) };
       if (window.__SLOW_MS) setTimeout(() => bc.postMessage(m), window.__SLOW_MS); else bc.postMessage(m);
     }
-    close() { if (!this.open) return; this.open = false; bc.postMessage({ t: 'close', cid: this.cid, to: this.peer }); this.emit('close'); }
+    // (What the other end had already sent still arrives for a moment, as on
+    // a real link.)
+    close() { if (!this.open) return; this.open = false; this.closing = true; setTimeout(() => { this.closing = false; }, 300); bc.postMessage({ t: 'close', cid: this.cid, to: this.peer }); this.emit('close'); }
   }
   window.__sendAll = (d) => { for (const c of conns.values()) if (c.open) c.send(d); };
   const asks = new Map();
@@ -59,7 +61,7 @@
     if (m.t === 'accept') { const c = conns.get(m.cid); if (c && !c.open) { c.accepted = true; c.open = true; c.emit('open'); } return; }
     if (m.t === 'data') {
       const c = conns.get(m.cid);
-      if (c && c.me === m.to && c.open) {
+      if (c && c.me === m.to && (c.open || c.closing)) {
         const extra = typeof window.__DELAY_IN === 'function' ? Number(window.__DELAY_IN(m.d)) || 0 : 0;
         if (extra < 0) return; // dropped
         const wait = (window.__LAG_MS || 0) + (window.__SLOW_MS || 0) + extra;
@@ -105,8 +107,11 @@
       setTimeout(() => { if (!c.accepted && !c.slow) this.emit('error', { type: 'peer-unavailable', message: 'Could not connect to peer ' + to }); }, 400);
       return c;
     }
+    // As PeerJS does, a peer that goes closes its links, one after another,
+    // each telling its own page too.
     destroy() {
       this.destroyed = true;
+      for (const c of [...conns.values()]) if (c.me === this.id) c.close();
       if (local.get(this.id) === this) local.delete(this.id);
       if (claiming.get(this.id) && claiming.get(this.id).q === this.claimQ) claiming.delete(this.id);
     }

@@ -2997,12 +2997,13 @@
     stopClientTickLoop();
 
     // Players: whoever's still connected stays; anyone else has left.
+    const gone = [];
     hostPlayers.clear();
     departedPlayers.clear();
     (game.departed || []).forEach((d) => { if (d && d.pid) departedPlayers.set(d.pid, { ...d }); });
     game.players.forEach((p) => {
       if (isUp(p.id)) hostPlayers.set(p.id, { id: p.id, name: p.name, score: p.score, correct: p.correct || 0, incorrect: p.incorrect || 0, celSum: p.celSum || 0, celN: p.celN || 0, negs: p.negs || 0, connId: p.id, pid: p.pid || null, owner: !!p.owner });
-      else if (p.pid) markOffline(p);
+      else if (p.id !== mesh.id) { gone.push(p.name); if (p.pid) markOffline(p); }
     });
     if (!hostPlayers.has(mesh.id)) addPlayer(mesh.id, myState.myName, myState.pid);
     memberInfo.forEach((info, id) => { if (isUp(id) && !hostPlayers.has(id)) addPlayer(id, info.name, info.pid); });
@@ -3053,6 +3054,9 @@
       else buzzedPlayerGone(who);
     }
     broadcastLobby();
+    // The player who was running the game left like anyone else: say so
+    // (until December 22, 2026 only the others' leaving got its line).
+    gone.forEach((name) => hostBroadcastChat('SYSTEM', name, 'left the game', true));
     keepDoor();
   }
 

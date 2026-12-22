@@ -558,3 +558,6 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Answers in the wrong order no longer pass: a ranking typed as names (`quartz, topaz, fluorite, calcite` for the opposite order), a point's coordinates swapped (`1, 5` for (5, 1)), other lists of numbers asked for in order, and one item number for a whole ranking (`3` for `2, 1, 3`).
 - 34 questions accepted an answer their packet says not to accept; the packet's word counts now.
 - About 200 questions from Mira Loma's and Tycho's packets had lost the numbers of their lists, or had them stuck to the words before, while the answer was "2 and 3". The numbers are back, here and on the packet pages.
+- Firefox: Tab stays inside an open dialog, as in other browsers. It went on to the page behind it.
+- Multiplayer: the room's history says "Bob left the game" also when Bob was the player whose browser ran the game. Only the others' leaving was mentioned.
+- Multiplayer: when the player whose browser ran the game left a room of three or more, one of the others could be stuck on the old question while the rest played on, and the history could name the wrong player as having left. Everyone now follows whoever takes over.

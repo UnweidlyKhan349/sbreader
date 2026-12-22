@@ -222,6 +222,12 @@
     const conns = new Map();
     let self;
     let door = null;
+    // Set as this player leaves (leave() below): their page runs on for a
+    // moment while its links close one by one, and none of that is someone
+    // else leaving. (Until December 22, 2026 a leaving coordinator told the
+    // last player still linked that the others had left, and that player then
+    // wouldn't follow the one who took over, and was stuck.)
+    let leaving = false;
     // Failed connects come back as errors on the peer, naming the ID.
     const pending = new Map(); // peer ID -> reject
     try {
@@ -417,12 +423,15 @@
         gone = true;
         if (conns.get(id) !== conn) return; // replaced by a newer link
         conns.delete(id);
+        if (leaving) return;
         if (onLeave) onLeave(id, !!graceful);
         if (conns.size === 0) setTimeout(checkLost, graceful ? 0 : LOST_AFTER_MS);
       };
       const heard = watchConn(conn, () => drop(false));
       conn.on('data', (data) => {
         if (heard(data)) return;
+        // (Nothing more from someone who has said goodbye, nor to a page on its way out.)
+        if (gone || leaving) return;
         if (data && data.type === BYE) { drop(true); try { conn.close(); } catch (e) { /* gone */ } return; }
         if (onMessage) onMessage(id, data);
       });
@@ -606,6 +615,7 @@
       minRtt: (id) => { const c = conns.get(id); return c && c.rttSamples && c.rttSamples.length ? Math.min(...c.rttSamples) : null; },
       memberIds: () => [...conns.keys()],
       leave() {
+        leaving = true;
         for (const c of conns.values()) { try { if (c.open) c.send({ type: BYE }); } catch (e) { /* going */ } }
         releaseDoor();
         setTimeout(closeRelay, 300); // let the goodbyes out first
