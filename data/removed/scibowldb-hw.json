@@ -50,9 +50,6 @@
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/6791","q":[
 {"i":93397,"s":"energy","f":"MC","qt":"bonus","n":119,"q":"Johannes Stark won a nobel prize for his discovery in which year?","c":{"W":"1914","X":"1919","Y":"1929","Z":"1942"},"a":{"t":"1919","l":"X"},"x":"Energy trivia left out on December 13, 2026 (owner rule): what year Nobel prize"}
 ]},
-{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/6967","q":[
-{"i":93723,"s":"phys","f":"SA","qt":"tossup","n":458,"q":"The Sun is a white star. Why does it appear yellow when seen from the Earth?","a":{"t":"RAYLEIGH SCATTERING REMOVES THE SHORTER (BLUE) WAVELENGTHS FROM ITS DIRECT LIGHT","ac":["RAYLEIGH SCATTERING","BLUE LIGHT IS SCATTERED"],"ax":["BLUE LIGHT IS SCATTERED AWAY","SCATTERING OF BLUE LIGHT","THE ATMOSPHERE SCATTERS BLUE LIGHT"]},"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): why: mechanism"}
-]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/6967","q":[
 {"i":93724,"s":"phys","f":"SA","qt":"bonus","n":459,"q":"Why does the Sun appear red as it grows closer to the horizon?","a":{"t":"ITS LIGHT CROSSES MORE AIR, SO MORE OF THE SHORTER WAVELENGTHS ARE SCATTERED AWAY","ac":["RAYLEIGH SCATTERING THROUGH MORE AIR","RAYLEIGH SCATTERING","MORE RAYLEIGH SCATTERING","MORE ATMOSPHERE SCATTERS THE SHORTER WAVELENGTHS"],"ax":["MORE ATMOSPHERE SCATTERS AWAY BLUE LIGHT","LIGHT PASSES THROUGH MORE ATMOSPHERE","MORE SCATTERING OF SHORT WAVELENGTHS","SCATTERING","more scattering of blue light"]},"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): why: mechanism"}
 ]},

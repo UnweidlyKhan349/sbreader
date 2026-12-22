@@ -385,7 +385,7 @@
 {"i":9452,"m":10,"set":{"q":"Caused by mechanical weathering, what features are created when slabs of an exposed mass of igneous rock start to peel away, leaving behind a rounded hill-like landform?"}},
 {"i":9453,"m":11,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9454,"m":12,"set":{"s":"bio","a.t":"It can produce oxygen and hydrogen simultaneously."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":9455,"m":13,"set":{"s":"bio"}},
+{"i":9455,"m":13,"set":{"s":"bio","a.ax":["OXYGEN PRODUCTION","IT PRODUCES OXYGEN","oxygen"]}},
 {"i":9456,"m":14},
 {"i":9457,"m":15,"set":{"a.t":"Posterior","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9458,"m":16,"set":{"s":"ess","a.ax":["pulsar glitch","spin glitch"]}},

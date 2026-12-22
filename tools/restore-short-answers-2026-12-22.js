@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Puts back into play 14 questions left out as "an explanation" or "not
+/* Puts back into play 13 questions left out as "an explanation" or "not
    something a player can answer" whose answer is a term, a number or one
    short standard phrase. The owner's line, from grading the last questions
    (December 21, 2026): "one term answers are ok, but long why/explanation
@@ -26,7 +26,6 @@ const FIX = {
   99275: {},                                     // front: boundary between two air masses
   102110: { q: 'Find the square root of the complex number 2 + 2√3 i in a + bi form.', t: '√3 + i', ax: ['-√3 - i', '±(√3 + i)'] },
   102442: { ax: ['DOES NOT EXIST', 'THERE IS NO WAVELENGTH', 'THERE IS NO SOUND WAVE', 'UNDEFINED', 'SOUND CANNOT TRAVEL IN A VACUUM', 'NONE'] },
-  104646: { q: 'In the reaction 2Ca(s) + O2(g) → 2CaO(s), identify the reducing agent and the oxidizing agent.', ax: ['CALCIUM; OXYGEN', 'CALCIUM AND OXYGEN', 'REDUCING AGENT: CALCIUM; OXIDIZING AGENT: OXYGEN', 'Ca; O2'] },
   109490: { q: 'Find the slant height of a cone with its area of base 25π and height 12.', t: '13' },   // the next question had run into the key
   117470: { ax: ['LONG', 'SHALLOW WATER WAVE', 'SHALLOW WATER'] },
   117502: {},                                    // eurythermal
@@ -47,6 +46,7 @@ const REASON = {
   111816: FUSED,
   117120: FUSED,
   113417: 'Wrong or unusable: a wrong key, broken text or no single right answer',   // two choices are "mafic"
+  104646: 'Also asked in this set, where it is played (question 104692)',
   111554: 'Not science (place-name geography or minor history)',
 };
 

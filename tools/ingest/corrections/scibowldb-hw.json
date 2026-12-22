@@ -1392,6 +1392,8 @@
 [
 {"i":93722,"m":0,"set":{"n":457,"a.ac":["CONSERVATION OF CHARGE"],"a.ax":["THE LAW OF CONSERVATION OF ELECTRIC CHARGE","CHARGE CONSERVATION"]}}],
 [
+{"i":93723,"m":0,"set":{"f":"SA","n":458,"q":"The Sun is a white star. Why does it appear yellow when seen from the Earth?","a.t":"RAYLEIGH SCATTERING REMOVES THE SHORTER (BLUE) WAVELENGTHS FROM ITS DIRECT LIGHT","a.ac":["RAYLEIGH SCATTERING","BLUE LIGHT IS SCATTERED"],"a.ax":["BLUE LIGHT IS SCATTERED AWAY","SCATTERING OF BLUE LIGHT","THE ATMOSPHERE SCATTERS BLUE LIGHT"]},"del":["c","c.W","c.X","c.Y","c.Z"]}],
+[
 {"i":93725,"m":0,"set":{"n":460,"q":"Who was awarded the first Nobel Prize in Physics, for his discovery of X-rays?","a.t":"WILHELM CONRAD RÖNTGEN","a.ac":["WILHELM RÖNTGEN"],"a.ax":["ROENTGEN","RÖNTGEN","WILHELM CONRAD ROENTGEN","wilhelm roentgen"]}}],
 [
 {"i":93726,"m":0,"set":{"n":461,"a.ax":["SOFT, HARD","soft x-rays and hard x-rays"]}}],

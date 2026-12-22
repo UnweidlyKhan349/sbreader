@@ -169,15 +169,16 @@ test('sets and packets have their own addresses, and the old set? and packet? ad
 // even where the bank files it under another (December 20, 2026): NSB
 // Regionals set 1 round 1 prints toss-up 5 as Earth Science and toss-up 6 as
 // General Science, which the bank files under Earth & Space and Chemistry.
+// Exactly as printed, capitals included (December 22, 2026).
 test('a packet page shows the subjects the packet prints', async () => {
   const ctx = await newContext(browser);
   const page = await ctx.newPage();
   await page.goto(server.url + 'sets/nsb-regs/1', { waitUntil: 'networkidle' });
   await page.waitForSelector('.packet-question');
   const heads = await page.$$eval('.packet-question .q-text', (els) => els.map((e) => e.textContent.split('\n')[0]));
-  assert.match(heads[8], /^5\. TOSS-UP Earth Science Short Answer|^5\. TOSS-UP Earth Science Multiple Choice/, heads[8]);
-  assert.match(heads[10], /^6\. TOSS-UP General Science /, heads[10]);
-  assert.match(heads[0], /^1\. TOSS-UP Biology /, heads[0]);
+  assert.match(heads[8], /^5\. TOSS-UP EARTH SCIENCE (Short Answer|Multiple Choice)/, heads[8]);
+  assert.match(heads[10], /^6\. TOSS-UP GENERAL SCIENCE /, heads[10]);
+  assert.match(heads[0], /^1\. TOSS-UP BIOLOGY /, heads[0]);
   await ctx.close();
 });
 
