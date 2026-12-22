@@ -552,8 +552,7 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - After an update, the copy of the site kept for offline use is updated right away, even while figures are still being saved.
 - Multiplayer: a private room's owner keeps the crown when their computer's clock is wrong.
 - Opening a Database search link no longer freezes a slow phone for several seconds.
-- Windows' high-contrast mode shows which subjects, filters and switches are on, and the sliders. With the browser's text enlarged, the Database and Play fit the page.
-- Screen readers can skip to a page's content, and the player list in a room is read as a group of players. Pages that need JavaScript say so when it's off.
+- Pages that need JavaScript say so when it's off.
 - Room heartbeats stay quick however many players are listed, and saved settings have a size limit (re-run `supabase/schema.sql` for this).
 - Four questions showed raw code or stray marks in their math (`8\sqrt{2}`, `10 ^ 15`); they are written properly now.
 - Answers in the wrong order no longer pass: a ranking typed as names (`quartz, topaz, fluorite, calcite` for the opposite order), a point's coordinates swapped (`1, 5` for (5, 1)), other lists of numbers asked for in order, and one item number for a whole ranking (`3` for `2, 1, 3`).

@@ -38,17 +38,6 @@ test('every page has the shared head tags', () => {
   assert.deepStrictEqual(missing, []);
 });
 
-// A screen reader can jump past the navbar to the page's own content
-// (added December 22, 2026).
-test('every page keeps its content, title included, in one <main> after the navbar', () => {
-  const wrong = pages.filter((f) => {
-    const s = fs.readFileSync(path.join(ROOT, f), 'utf8');
-    const [nav, open, h1, close] = [s.indexOf('</nav>'), s.indexOf('<main>'), s.indexOf('<h1'), s.indexOf('</main>')];
-    return s.split('<main>').length !== 2 || !(nav < open && open < close) || (h1 >= 0 && !(open < h1 && h1 < close));
-  });
-  assert.deepStrictEqual(wrong, []);
-});
-
 test('every indexable page has a description, a canonical address and link-preview tags', () => {
   const missing = [];
   // set.html and packet.html are templates: their canonical is the static page (js/set-pages.js).
