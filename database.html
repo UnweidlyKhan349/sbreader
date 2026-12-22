@@ -20,8 +20,8 @@
 <meta property="og:url" content="https://sbreader.org/database" />
 <meta name="twitter:card" content="summary" />
 <link rel="stylesheet" href="css/bootstrap.min.css?v=8f8173cb2d" />
-<link rel="stylesheet" href="css/style.css?v=a96ab896e8" />
-<script src="js/site.js?v=41ce05f502"></script>
+<link rel="stylesheet" href="css/style.css?v=53951af78a" />
+<script src="js/site.js?v=6b1ee3f29c"></script>
 <link rel="preload" href="data/meta.json" as="fetch" crossorigin />
 <link rel="icon" href="favicon.ico" sizes="32x32" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -32,7 +32,7 @@
 <meta name="theme-color" content="#333333" media="(prefers-color-scheme: dark)" />
 <!-- Loaded here rather than at the end of <body> so the question bank starts
      downloading at once, while the rest of the page loads. -->
-<script src="js/data.js?v=bdd98b8852"></script>
+<script src="js/data.js?v=0b0e710b69"></script>
 <script>SBData.load();</script>
 </head>
 <body>
@@ -77,6 +77,8 @@
     </div>
   </div>
 </nav>
+<main>
+<noscript><p class="container-xl mt-3">This page needs JavaScript, which is turned off in this browser.</p></noscript>
 <h1 class="visually-hidden" id="pageHeading">Database</h1>
 
 <div class="container-xl mt-3 mb-5">
@@ -171,8 +173,9 @@
   <div id="results"></div>
   <nav id="pagination" aria-label="Result pages"></nav>
 </div>
+</main>
 
-<script src="js/database.js?v=d4f94eeb95"></script>
+<script src="js/database.js?v=5bec6dd022"></script>
 <script src="js/config.js?v=d72942fd70"></script>
 <script src="js/account-core.js?v=aba60751ad"></script>
 <script src="js/account.js?v=fa11bc8849"></script>

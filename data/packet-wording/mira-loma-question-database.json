@@ -7244,6 +7244,7 @@
 "116090":{"c":{"W":"He","X":"Ar","Y":"Xe","Z":"All deviate equally."},"al":"Y"},
 "116091":{"al":"W"},
 "116092":{"al":"Z"},
+"116093":{"c":{"W":"H3PO4\\H2PO4^(-)","X":"H2CO3\\HCO3^(-)","Y":"HNO3\\NO3^(-)","Z":".H2C2O4\\HC2O4^(-)"},"t":"H2CO3\\HCO3^(-)"},
 "116094":{"c":{"W":"H_2","X":"CO_2","Y":"KCl","Z":"CH_2O"},"al":"Y"},
 "116095":{"q":"The layer of graphite are held together by:","al":"Y"},
 "116096":{"q":"The approximate O-S-O bond angle in SO_2 is which of the following?","al":"Y"},

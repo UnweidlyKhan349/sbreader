@@ -37,7 +37,12 @@
     location.replace(!old ? 'set-list' : isPacket && n > 0 ? packetHref(old, n) : setHref(old));
     return;
   }
+  // The deployed page comes with its content (tools/build-pages.js). When
+  // something can't be downloaded, that stays as it is, rather than an error
+  // or the bank's wording in its place (since December 22, 2026).
+  const built = !!root.querySelector('table, .packet-question');
   function fail(text) {
+    if (built) return;
     root.innerHTML = `<p>${escapeHtml(text)}</p><p><a href="set-list">Back to all sets</a></p>`;
   }
   // The page's main heading, for screen readers (it isn't shown): the set's
@@ -96,6 +101,7 @@
 
   SBData.loadSet(slug).then((t) => (t ? Promise.all([t, SBData.loadRemoved(t), SBData.loadPacketSubjects(t), SBData.loadPacketWording(t)]) : [null])).then(([t, removed, printed, wording]) => {
     if (!t) { fail('No set with that name.'); return; }
+    if (built && (removed.failed || !printed || !wording)) return;
     const packets = SBPlay.packetsOf(t.slug, removed);
     // Each question's subject as its packet prints it (December 20, 2026).
     packets.forEach((p) => SBData.applyPacketSubjects(p.questions, printed));

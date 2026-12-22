@@ -367,6 +367,7 @@ async function saveFigures(cache) {
   let bytes = 0;
   const started = Date.now();
   for (let k = 0; k < todo.length; k++) {
+    if (again) return false; // the new version's pages first
     // No word from the browser: after the first eight figures (or 2 MB),
     // carry on only if they came at the fast speed.
     if (say === null && (k === 8 || (bytes > 2e6 && k < 8))) {
@@ -394,6 +395,8 @@ let figuresSavedFor = null; // the version whose figures are all saved
 let saving = null;
 let lastAsked = 0;
 let lastSavedUnversioned = 0;
+let lastVersion = ''; // the version last found on the server
+let again = false; // a newer version was seen while still saving
 
 async function deployedVersion() {
   try {
@@ -412,6 +415,7 @@ async function saveForOffline(fresh) {
   if (!cache) return;
   const version = await deployedVersion();
   if (version === null) return; // offline
+  lastVersion = version;
   let siteSaved = false;
   if (version) {
     const saved = await cached(cache, MARKER());
@@ -434,6 +438,17 @@ async function saveForOffline(fresh) {
 
 self.addEventListener('message', (event) => {
   if (!event.data || event.data.type !== 'sb-save-offline') return;
-  if (!saving) saving = saveForOffline(!!event.data.fresh).finally(() => { saving = null; });
+  // A page of another version than the one last checked means a deploy, so
+  // it's looked at now. Seen in the middle of a save (the figures take a
+  // while), it's saved right after (since December 22, 2026; it used to wait
+  // for a later visit).
+  const fresh = !!event.data.fresh || !!(lastVersion && event.data.version && event.data.version !== lastVersion);
+  if (saving) again = again || fresh;
+  else {
+    saving = (async () => {
+      let now = fresh;
+      do { again = false; await saveForOffline(now); now = true; } while (again);
+    })().finally(() => { saving = null; });
+  }
   if (event.waitUntil) event.waitUntil(saving);
 });

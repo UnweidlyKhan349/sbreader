@@ -548,3 +548,11 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Every question, played or not, now has a link to its source: 775 unplayed ones had none. About 2,500 more links open their packet at the question's page.
 - About 100 questions still read math aloud or kept a leftover "Is it" or reading guide; they are written like the rest now.
 - 38 more questions to play: ones left out as dated, not science or a repeat, reworded so their answer holds ("theorized for decades but not detected until 2012" for the Higgs boson).
+- If one tournament's questions can't be downloaded, Play and the Database carry on with the others and say so, instead of not working at all; a download that fails is tried again twice.
+- After an update, the copy of the site kept for offline use is updated right away, even while figures are still being saved.
+- Multiplayer: a private room's owner keeps the crown when their computer's clock is wrong.
+- Opening a Database search link no longer freezes a slow phone for several seconds.
+- Windows' high-contrast mode shows which subjects, filters and switches are on, and the sliders. With the browser's text enlarged, the Database and Play fit the page.
+- Screen readers can skip to a page's content, and the player list in a room is read as a group of players. Pages that need JavaScript say so when it's off.
+- Room heartbeats stay quick however many players are listed, and saved settings have a size limit (re-run `supabase/schema.sql` for this).
+- Four questions showed raw code or stray marks in their math (`8\sqrt{2}`, `10 ^ 15`); they are written properly now.

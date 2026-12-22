@@ -15268,7 +15268,7 @@
 {"i":116090,"m":3,"set":{"n":4,"c.Z":"All deviate equally"},"sub":{"a":["t","l"]}},
 {"i":116091,"m":4,"set":{"n":4},"sub":{"a":["t","l"]}},
 {"i":116092,"m":5,"set":{"n":5},"sub":{"a":["t","l"]}},
-{"i":116093,"m":6,"set":{"n":5,"c.W":"H3PO4\\H2PO4^(-)","c.X":"H2CO3\\HCO3^(-)","c.Y":"HNO3\\NO3^(-)","c.Z":".H2C2O4\\HC2O4^(-)","a.t":"H2CO3\\HCO3^(-)"},"sub":{"a":["t","l"]}},
+{"i":116093,"m":6,"set":{"n":5,"c.W":"H3PO4/H2PO4^(-)","c.X":"H2CO3/HCO3^(-)","c.Y":"HNO3/NO3^(-)","c.Z":"H2C2O4/HC2O4^(-)","a.t":"H2CO3/HCO3^(-)"},"sub":{"a":["t","l"]}},
 {"i":116094,"m":9,"set":{"q":"Which of the following is expected to have the largest dipole moment?","c.W":"H2","c.X":"CO2","c.Y":"KCl","c.Z":"CH2O","a.t":"KCl"},"sub":{"a":["t","l"]}},
 {"i":116095,"m":8,"set":{"n":6,"q":"The layer of graphite are held together by"},"sub":{"a":["t","l"]}},
 {"i":116096,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":7,"q":"The approximate O-S-O bond angle in SO2 is which of the following?","c":true,"c.W":"90","c.X":"105","c.Y":"120","c.Z":"180","a":true,"a.t":"120","a.l":"Y"},"order":["s","f","qt","n","q","c","a"]},

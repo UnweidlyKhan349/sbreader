@@ -248,3 +248,29 @@ test('a save cut short by the connection keeps what it had and deletes nothing',
   assert.ok(w.cache.store.has(ORIGIN + '/js/old.js?v=1'));
   assert.ok(![...w.cache.store.keys()].some((k) => k.includes('__sb')), 'not marked as saved, so the next page load tries again');
 });
+
+// Added December 22, 2026: the ask was dropped while the figures were still
+// being saved, so the offline copy stayed a version behind.
+test('a new version seen in the middle of a save is saved right after it', async () => {
+  const listed = JSON.parse(SOURCE.match(/const PAGES = (\[[^\]]*\]);/)[1].replace(/'/g, '"'));
+  const site = {};
+  const deploy = (v) => {
+    site[ORIGIN + '/version.json'] = JSON.stringify({ version: v });
+    for (const p of listed) site[new URL(p, ORIGIN + '/').href] = `${v}<link rel="preload" href="/data/meta.json" />`;
+    site[ORIGIN + '/data/meta.json'] = JSON.stringify({ tournaments: [] });
+  };
+  deploy('one');
+  const w = offlineWorker(site);
+  const ask = (data) => { const waited = []; w.listeners.message({ data: { type: 'sb-save-offline', ...data }, waitUntil: (p) => waited.push(p) }); return Promise.all(waited); };
+  await ask({ version: 'one' });
+  assert.match(w.cache.store.get(ORIGIN + '/solo'), /^one/);
+  deploy('two');
+  const first = ask({ fresh: true, version: 'one' });
+  deploy('three');
+  await Promise.all([first, ask({ fresh: true, version: 'two' })]);
+  assert.match(w.cache.store.get(ORIGIN + '/solo'), /^three/);
+  // Within a minute of the last check, a page of a newer version is enough.
+  deploy('four');
+  await ask({ version: 'four' });
+  assert.match(w.cache.store.get(ORIGIN + '/solo'), /^four/);
+});

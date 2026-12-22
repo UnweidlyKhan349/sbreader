@@ -20,8 +20,8 @@
 <meta property="og:url" content="https://sbreader.org/multiplayer" />
 <meta name="twitter:card" content="summary" />
 <link rel="stylesheet" href="css/bootstrap.min.css?v=8f8173cb2d" />
-<link rel="stylesheet" href="css/style.css?v=a96ab896e8" />
-<script src="js/site.js?v=41ce05f502"></script>
+<link rel="stylesheet" href="css/style.css?v=53951af78a" />
+<script src="js/site.js?v=6b1ee3f29c"></script>
 <link rel="preload" href="data/meta.json" as="fetch" crossorigin />
 <link rel="icon" href="favicon.ico" sizes="32x32" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -35,7 +35,7 @@
      nothing needs it until you join a room, so there it's fetched at low
      priority, behind the lobby's own files and the room list; a link
      straight into a room (?room= or ?lobby=) fetches it as Play does. -->
-<script src="js/data.js?v=bdd98b8852"></script>
+<script src="js/data.js?v=0b0e710b69"></script>
 <script>if (!/[?&](room|lobby)=/.test(location.search)) SBData.load({ lowPriority: true });</script>
 <!-- A link straight into a room (?room= or ?lobby=) shows the room at once,
      with "Connecting…", instead of the lobby first. -->
@@ -87,6 +87,8 @@
     </div>
   </div>
 </nav>
+<main>
+<noscript><p class="container-xl mt-3">This page needs JavaScript, which is turned off in this browser.</p></noscript>
 <h1 class="visually-hidden" id="pageHeading">Multiplayer</h1>
 
 <!-- ============== LOBBY ============== -->
@@ -131,7 +133,7 @@
         <input class="form-check-input" id="toggleOfflinePlayers" type="checkbox" role="switch" />
         <label class="form-check-label" for="toggleOfflinePlayers">Show offline players</label>
       </div>
-      <ul class="list-group" id="mpPlayerList"></ul>
+      <div class="list-group" id="mpPlayerList" role="group" aria-label="Players"></div>
       <hr>
       <div class="input-group mb-2">
         <span class="input-group-text" title="Username" aria-hidden="true">
@@ -255,6 +257,7 @@
     </div>
   </div>
 </div>
+</main>
 
 <script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js" integrity="sha384-nlUQ8ZqCbvStErob+biJNzSgltf6urV3VGqhfIfzhmg9RXmpeRm76ELw0pYnKlTR" crossorigin="anonymous"></script>
 <script src="js/answer-check.js?v=b7876de008"></script>
@@ -269,6 +272,6 @@
 <script src="js/question-stats.js?v=8e8b07c891"></script>
 <script src="js/rooms.js?v=3e17ac435a"></script>
 <script src="js/play-common.js?v=fe39d6ee10"></script>
-<script src="js/multiplayer.js?v=b2d2333543"></script>
+<script src="js/multiplayer.js?v=b1eee9a17d"></script>
 </body>
 </html>

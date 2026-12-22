@@ -68,7 +68,7 @@
   --bs-link-color-rgb: 102, 153, 255;
   --bs-link-hover-color: #527acc;
   --bs-link-hover-color-rgb: 82, 122, 204;
-  --bs-code-color: #d63384;
+  --bs-code-color: #e685b5; /* Bootstrap's own for dark; #d63384 was hard to read on Night's grey */
   --warn: #e8b445;
   --math: #8c68cd;
   --phys: #d7559a;
@@ -285,6 +285,14 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
   .filter-chip-groups .chip { padding: .375rem .4rem; font-size: .9375rem; }
 }
 .filter-chip-groups .chip-row { flex-wrap: nowrap; }
+/* With the browser's text enlarged (an em here is that text size, so these
+   never match at the usual one), one pair per row, wrapping when even that
+   doesn't fit; the page scrolled sideways (December 22, 2026). */
+@media (min-width: 1200px) and (max-width: 74.99em), (min-width: 992px) and (max-width: 61.99em), (min-width: 576px) and (max-width: 35.99em), (max-width: 19.99em) {
+  .filter-chip-groups { grid-template-columns: 1fr; }
+  .filter-chip-groups .chip-row { flex-wrap: wrap; }
+  #subjectChips { grid-template-columns: repeat(auto-fit, minmax(9em, 1fr)); }
+}
 .filter-chip-groups .chip { flex: 1 1 0; justify-content: center; text-align: center; white-space: nowrap; }
 .chip.active { background: var(--chip-color); border-color: var(--chip-color); color: #fff; }
 /* A box that's on keeps its colour on hover: only clicking changes it.
@@ -705,8 +713,10 @@ html.mp-direct #lobbyScreen { display: none !important; }
 @media (max-width: 575.98px) { .chart-box { height: 220px; } }
 
 /* Phones: Play's statline and the question's source each on a line of
-   their own, rather than both squeezed into half the width. */
-@media (max-width: 575.98px) {
+   their own, rather than both squeezed into half the width. (35.99875em is
+   575.98px at the usual text size, and wider when the browser's text is
+   enlarged, where the two no longer fit side by side either.) */
+@media (max-width: 35.99875em) {
   .statline-row { flex-direction: column; }
   .statline-row #questionMetadata { padding-left: 0 !important; text-align: left !important; }
   .statline-row #statline { white-space: normal; }
@@ -784,3 +794,21 @@ html.mp-direct #lobbyScreen { display: none !important; }
    sideways. */
 #account-link { max-width: 14rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #welcomeLine, #username-1, #username-2 { overflow-wrap: anywhere; }
+
+/* Windows' high-contrast mode replaces every background and border color, so
+   nothing showed which subjects, filters and switches were on, and the
+   sliders vanished (December 22, 2026). What's on takes the system's
+   highlight color, and the sliders its text color. */
+@media (forced-colors: active) {
+  .btn-subject.active, .btn-subject:disabled.active, .chip.active, .page-item.active .page-link, .dropdown-item.active, .form-check-input:checked {
+    forced-color-adjust: none; background-color: Highlight; border-color: Highlight; color: HighlightText;
+  }
+  input[type="range"]::-webkit-slider-runnable-track { border: 1px solid CanvasText; }
+  input[type="range"]::-webkit-slider-thumb { forced-color-adjust: none; background: CanvasText; }
+  input[type="range"]::-moz-range-track { border: 1px solid CanvasText; }
+  input[type="range"]::-moz-range-thumb { forced-color-adjust: none; background: CanvasText; }
+  .dual-slider input[type="range"]::-webkit-slider-runnable-track { border: 0; }
+  .dual-slider input[type="range"]::-moz-range-track { border: 0; }
+  .dual-slider .track { border: 1px solid CanvasText; }
+  .btn:focus-visible, .chip:focus-visible, .form-control:focus, .form-select:focus, .form-check-input:focus-visible { outline: 2px solid Highlight; outline-offset: 2px; }
+}

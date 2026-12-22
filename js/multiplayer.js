@@ -1507,6 +1507,11 @@
   const ECDSA = { name: 'ECDSA', namedCurve: 'P-256' };
   const SIGN = { name: 'ECDSA', hash: 'SHA-256' };
   const PROOF_MAX_AGE_MS = 60 * 1000;
+  // How far the room's clock is ahead of this computer's (ms), from the reply
+  // that let us in: the owner signs the room's time. A computer whose clock
+  // was over a minute off used to lose the crown (until December 22, 2026).
+  let roomClockAhead = 0;
+  function setRoomClock(info) { roomClockAhead = info && Number.isFinite(info.now) ? info.now - Date.now() : 0; }
   let ownerKeyPromise = null;
   // This browser's key: { pub: 'x.y' (base64url), priv: CryptoKey }, or
   // null without WebCrypto. create: make one if there's none yet.
@@ -1546,7 +1551,7 @@
   async function ownerProof() {
     const k = await myOwnerKey(false);
     if (!k || !mesh || !mesh.id) return null;
-    const ts = Date.now();
+    const ts = Date.now() + roomClockAhead;
     const text = `${roomKey()}|${mesh.id}|${ts}`;
     try {
       const sig = await crypto.subtle.sign(SIGN, k.priv, new TextEncoder().encode(text));
@@ -2754,7 +2759,7 @@
           const text = document.getElementById('alert-modal-text');
           if (el && el.classList.contains('show') && text && text.textContent === DISCONNECTED_TEXT) SBSite.hideModal(el);
         },
-        doorInfo: () => ({ players: game.players.length, coordinator: coordinatorId, term }),
+        doorInfo: () => ({ players: game.players.length, coordinator: coordinatorId, term, now: Date.now() }),
       });
       // (Once: a connection that failed and is made again keeps this one.)
       if (!connectionTimer) connectionTimer = setInterval(connectionTick, HANDOFF_CHECK_MS);
@@ -3090,6 +3095,7 @@
     }
   }
   function rejoinRoom(info) {
+    setRoomClock(info);
     followCoordinator(info.coordinator, typeof info.term === 'number' ? info.term : term);
     sendJoin(myState.myName);
   }
@@ -3302,6 +3308,7 @@
     let joinMsgReady;
     const joinMsg = new Promise((r) => { joinMsgReady = r; });
     const info = await mesh.join(roomId, { hint, onLateLink: (id) => joinMsg.then((m) => { if (mesh) mesh.send(id, m); }) });
+    setRoomClock(info);
     if (!info.coordinator || !isUp(info.coordinator)) {
       throw new Error('Could not connect to the players in that room. Try again, or try a different network.');
     }

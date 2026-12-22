@@ -447,3 +447,41 @@ test('removed questions: their own tournament, an id the bank does not use, a re
   for (const t of meta.tournaments) if (t.removed && !fs.existsSync(path.join(dir, t.slug + '.json'))) bad('meta.json counts removed questions with no file', t.slug);
   assert.deepStrictEqual(found, {});
 });
+
+// One tournament's file refused or damaged leaves the rest playable (added
+// December 22, 2026; it used to stop Play and the Database altogether).
+test('a tournament whose file fails is left out and named; only when all fail does the load fail', async () => {
+  // a copy of the page's script with nothing loaded yet
+  const loadScripts = () => {
+    const file = require.resolve('../js/data.js');
+    const keep = globalThis.SBData;
+    delete require.cache[file];
+    delete globalThis.SBData;
+    require(file);
+    const fresh = globalThis.SBData;
+    globalThis.SBData = keep;
+    return fresh;
+  };
+  const meta = { tournaments: [{ name: 'A', slug: 'a' }, { name: 'B', slug: 'b' }, { name: 'C', slug: 'c' }], subjects: [], qtypes: [] };
+  const packet = (i) => [{ rl: 'R1', r: 1, u: '', q: [{ i, s: 'bio', f: 'SA', qt: 'tossup', n: 1, q: 'Q?', a: { t: 'x' } }] }];
+  const run = async (answers) => {
+    const SBData = loadScripts();
+    const saved = global.fetch;
+    global.fetch = async (url) => {
+      if (/meta\.json/.test(url)) return { ok: true, json: async () => JSON.parse(JSON.stringify(meta)) };
+      const how = answers[url.match(/bank\/(\w+)\.json/)[1]];
+      if (how === 'offline') throw new TypeError('Failed to fetch');
+      if (typeof how === 'number') return { ok: false, status: how };
+      return { ok: true, json: async () => { if (how === 'damaged') throw new SyntaxError('cut short'); return how; } };
+    };
+    try { return await SBData.load(); } finally { global.fetch = saved; }
+  };
+  for (const bad of [404, 503, 'damaged']) {
+    const d = await run({ a: packet(1), b: bad, c: packet(3) });
+    assert.deepStrictEqual(d.questions.map((q) => q.id), [1, 3], String(bad));
+    assert.strictEqual(d.missingText(), ". 1 tournament couldn't be loaded (refresh to try again)");
+  }
+  const off = await run({ a: packet(1), b: 'offline', c: 'offline' });
+  assert.match(off.missingText(), /2 tournaments aren't saved on this device/);
+  await assert.rejects(run({ a: 500, b: 500, c: 500 }), /HTTP 500/);
+});

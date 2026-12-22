@@ -996,15 +996,26 @@
 
   // A file that couldn't be fetched at all (no connection, and not saved on
   // this device) fails with err.offline set; one the server refused, with
-  // its HTTP status.
-  function fetchJson(url, init) {
+  // its HTTP status. A dropped connection, a busy server (429, 5xx) or a file
+  // that came back cut short is asked for again, half a second and then a
+  // second and a half later (since December 22, 2026).
+  const RETRY_MS = [500, 1500];
+  function fetchJson(url, init, tries = 0) {
     return fetch(url, init).catch((cause) => {
       const err = new Error(`${url}: ${cause && cause.message ? cause.message : 'no connection'}`);
       err.offline = true;
       throw err;
     }).then((r) => {
-      if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`);
-      return r.json();
+      if (!r.ok) {
+        const err = new Error(`${url}: HTTP ${r.status}`);
+        err.final = r.status < 500 && r.status !== 429;
+        throw err;
+      }
+      return r.json().catch(() => { throw new Error(`${url} came back damaged. Check your connection and refresh the page.`); });
+    }).catch((err) => {
+      const known = err.offline && typeof navigator !== 'undefined' && navigator.onLine === false;
+      if (err.final || known || tries >= RETRY_MS.length || typeof window === 'undefined') throw err;
+      return new Promise((r) => setTimeout(r, RETRY_MS[tries])).then(() => fetchJson(url, init, tries + 1));
     });
   }
 
@@ -1013,6 +1024,7 @@
   SBData.missingText = function () {
     const n = (SBData.missing || []).length;
     if (!n) return '';
+    if (SBData.missingRefused) return `. ${n} tournament${n === 1 ? '' : 's'} couldn't be loaded (refresh to try again)`;
     return `. ${n} tournament${n === 1 ? " isn't" : "s aren't"} saved on this device (reconnect and refresh to add ${n === 1 ? 'it' : 'them'})`;
   };
 
@@ -1097,19 +1109,22 @@
       })]));
     // A tournament whose file couldn't be fetched at all (offline, and the
     // download was cut short the last time) is left out, so the page works
-    // with what's saved: SBData.missing names them. Only when none arrived,
-    // or the server refused one, does the load fail.
+    // with what's saved: SBData.missing names them. So is one the server
+    // refused or sent damaged (since December 22, 2026; until then one bad
+    // file of 117 stopped Play and the Database altogether). Only when none
+    // arrived does the load fail.
     const missing = [];
-    let offlineErr = null;
+    let firstErr = null, refused = false;
     return Promise.all(tournaments.map((t) => fetched.get(t.slug).catch((err) => {
-      if (!err.offline) throw err;
+      if (!err.offline) refused = true;
       missing.push(t);
-      offlineErr = err;
+      firstErr = firstErr || err;
       return null;
     })))
       .then((parts) => {
-        if (missing.length && missing.length === tournaments.length) throw offlineErr;
+        if (missing.length && missing.length === tournaments.length) throw firstErr;
         SBData.missing = missing;
+        SBData.missingRefused = refused;
         parts = parts.filter(Boolean);
         SBData.questions = [].concat(...parts);
         SBData.byId = new Map(SBData.questions.map((q) => [q.id, q]));
@@ -1137,9 +1152,10 @@
   // a tournament with none.
   SBData.loadRemoved = function (t) {
     if (!t || !t.removed) return Promise.resolve([]);
-    // (offline and not saved: the set list shows what is played)
+    // (offline and not saved: the set list shows what is played; `failed`
+    // says so, for a built page, which keeps what it has)
     return fetchJson('data/removed/' + t.slug + '.json' + (t.rv ? '?v=' + t.rv : ''))
-      .then((packets) => expandRemoved(t, packets), () => []);
+      .then((packets) => expandRemoved(t, packets), () => Object.assign([], { failed: true }));
   };
   function expandRemoved(t, packets) {
     const reasons = new Map();
@@ -1188,11 +1204,11 @@
   };
   SBData.loadPacketWording = function (t) {
     if (!t || !t.pw) return Promise.resolve({});
-    return fetchJson('data/packet-wording/' + t.slug + '.json?v=' + t.pw).then((x) => x || {}, () => ({}));
+    return fetchJson('data/packet-wording/' + t.slug + '.json?v=' + t.pw).then((x) => x || {}, () => null);
   };
   SBData.loadPacketSubjects = function (t) {
     if (!t || !t.ps) return Promise.resolve({});
-    return fetchJson('data/packet-subjects/' + t.slug + '.json?v=' + t.ps).then((x) => x || {}, () => ({}));
+    return fetchJson('data/packet-subjects/' + t.slug + '.json?v=' + t.ps).then((x) => x || {}, () => null);
   };
 
   SBData.loadSet = function (slug) {
@@ -1625,6 +1641,25 @@
       if (i < qs.length) idle(step);
     };
     idle(step);
+  };
+
+  // The same, for a search about to be made (a search link opened): resolves
+  // once every question's text is built, in slices of about 30 ms with a
+  // pause after each, so the page can still be scrolled and typed in. (In
+  // one go it froze a slow phone for about 5 seconds, until December 22, 2026.)
+  SBData.searchReady = function (type) {
+    const qs = SBData.questions || [];
+    let i = 0;
+    return new Promise((resolve) => {
+      const step = () => {
+        const until = performance.now() + 30;
+        while (i < qs.length && performance.now() < until) {
+          for (const end = Math.min(qs.length, i + 50); i < end; i++) searchText(qs[i], type);
+        }
+        if (i < qs.length) setTimeout(step); else resolve();
+      };
+      step();
+    });
   };
 
   function toSetOrNull(v) {

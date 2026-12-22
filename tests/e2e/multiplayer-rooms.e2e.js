@@ -228,6 +228,12 @@ test('the owner gets the crown back on returning, from whoever runs the room by 
   await a.close(); // g carries the room on
   await g.waitForFunction(() => document.querySelectorAll('.mp-player-row:not(.offline)').length === 1, null, { timeout: 20000 });
   const back = await ctx.newPage(); // the owner's browser (its key is still stored)
+  // Its clock is an hour slow: the room's time is what's signed (the crown
+  // was lost when the clocks were over a minute apart until December 22, 2026).
+  await back.addInitScript(() => {
+    const D = Date;
+    window.Date = class extends D { constructor(...x) { if (x.length) super(...x); else super(D.now() - 3600000); } static now() { return D.now() - 3600000; } };
+  });
   await back.goto(`${server.url}multiplayer?room=${r}`, { waitUntil: 'networkidle' });
   await g.waitForFunction(() => document.querySelector('.mp-player-row:not(.offline) .mp-crown'), null, { timeout: 20000 });
   assert.deepStrictEqual(await crowned(g), [aName]);

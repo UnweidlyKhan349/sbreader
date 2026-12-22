@@ -75,7 +75,8 @@
       const explicit = typeof id === 'string';
       this.id = explicit ? id : 'p' + Math.random().toString(36).slice(2, 10);
       const q = Math.random().toString(36).slice(2);
-      const at = Date.now();
+      // (Not Date.now(): a test can set one tab's clock wrong.)
+      const at = performance.timeOrigin + performance.now();
       let taken = false; asks.set(q, () => { taken = true; });
       claiming.set(this.id, { at, q });
       this.claimQ = q;

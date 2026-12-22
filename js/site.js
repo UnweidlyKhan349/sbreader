@@ -372,7 +372,7 @@
   const saveForOffline = (fresh) => {
     if (!worker || navigator.onLine === false) return;
     navigator.serviceWorker.ready.then((reg) => {
-      if (reg.active) reg.active.postMessage({ type: 'sb-save-offline', fresh: !!fresh });
+      if (reg.active) reg.active.postMessage({ type: 'sb-save-offline', fresh: !!fresh, version: (document.querySelector('meta[name="sb-version"]') || {}).content || '' });
     }).catch(() => {});
   };
   if (worker) {

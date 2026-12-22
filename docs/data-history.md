@@ -855,6 +855,10 @@ The readers noted 666 packet errors the pages now show as printed (a wrong fact,
 - *Wrong reasons put right*: eight questions filed as "Not science" were really wrong or had no single right answer (101211, 105057, 30196 …).
 - *Left as the owner decided*: the 380 Energy trivia questions (rule 8). The other 122 dated questions ask for a share, a ranking, a price or a "current" holder that has changed or will.
 
+### Raw code left in math (December 22, 2026)
+
+Every played question's text, choices, key, accepts and rejects were rendered as the site shows them and searched for code that came through (LaTeX commands, `$`, braces, carets, tags, entities, control and garbled characters). Four had some: 120134's key was `8\sqrt{2}` (now 8√2), 119492's `6.022 * 10 ^ 23` (6.022 × 10^23), 122146 asked about `10 ^ 15` (10^15), and 116093's buffer pairs had backslashes for slashes and a stray full stop. 119534's caret stands before a blank to fill in, and stays.
+
 ## Project conventions and hard-won lessons
 
 - **Never trust file or folder names.** The FE!M 2025 Drive file "DE1.pdf" was internally "Round 6". The Moose folder held DAST files (its copies were later merged away in the duplicate audit). Lexington's "Round 8.pdf" carried a leftover "[ROUND 3]" header. Always confirm by content.
