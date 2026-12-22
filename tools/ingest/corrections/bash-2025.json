@@ -463,7 +463,7 @@
 {"i":47523,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":47524,"m":42},
 {"i":47525,"m":43,"set":{"s":"bio"}},
-{"i":73640,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":1,"q":"The Titius-Bode law states that the orbital radius of solar system planets in astronomical units is 0.4 + k · 2^n, for some constant k and where n equals 0 for Venus and increments by 1 for each additional planet. According to the Titius-Bode law, what is the sum of the orbital radii of every planet that contains metallic hydrogen?","a":true,"a.t":"15.2","pg":13},"order":["s","f","qt","n","q","a","pg"]},
+{"i":73640,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":1,"q":"The Titius-Bode law states that the orbital radius of solar system planets in astronomical units is 0.4 + k · 2^n, for some constant k and where n = 0 for Venus and increments by 1 for each additional planet. According to the Titius-Bode law, what is the sum of the orbital radii of every planet that contains metallic hydrogen?","a":true,"a.t":"15.2","pg":13},"order":["s","f","qt","n","q","a","pg"]},
 {"i":73641,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":2,"q":"What property of analytes in solution is the reason why the graph of a cyclic voltammetry experiment is a loop instead of a one-to-one function?","a":true,"a.t":"HYSTERESIS","pg":24},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":47526,"m":0},
@@ -502,6 +502,7 @@
 {"i":47559,"m":33},
 {"i":47560,"m":34},
 {"i":47562,"m":36,"set":{"a.ax":["black and red","black, red"]}},
+{"i":47561,"m":35,"set":{"c.X":"Ammonia","a.t":"Ammonia"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":47563,"m":37},
 {"i":47564,"m":38},
 {"i":47565,"m":39,"set":{"q":"Consider a closed interval [a,b] over which a function is differentiable. What variant of the Intermediate Value Theorem says that for each c between f'(a) and f'(b), there exists an x between a and b such that f'(x) is equal to c?"}},

@@ -521,7 +521,7 @@
 [
 {"i":71016,"m":37,"set":{"a.ax":["PEPC"]}}],
 [
-{"i":71017,"m":20},
+{"i":71017,"m":20,"set":{"q":"A lubricated cantaloupe starts at rest and slides across a floor, experiencing an acceleration, in meters per second squared, of 2t at time t. How far, in meters, does the cantaloupe travel between time t = 0 and t = 3?"}},
 {"i":71018,"m":35,"set":{"s":"ess","q":"Davidson HS B Team members are studying the object ESO 577-24. In the center of this object lies a white dwarf, the only remnant after a red giant ejects its outer layers. ESO 577-24 is an example of what type of object?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":85481,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is (1+i)^6?","a":true,"a.t":"-8i","a.ac":["0-8i"]},"order":["s","f","qt","n","q","a"]}],

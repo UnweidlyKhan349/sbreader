@@ -95,6 +95,7 @@
 {"i":16327,"m":45,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":16329,"m":1},
+{"i":16328,"m":0,"set":{"q":"The radius of a white dwarf is proportional to mass raised to which of the following powers?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16330,"m":2,"set":{"c.W":"1/2","c.Y":"√2","a.t":"√2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16331,"m":3,"set":{"c.W":"I/2","c.X":"I/√2","a.t":"I/2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16332,"m":4,"set":{"q":"How many unique signals are in sodium cyclopentadienide’s carbon-13 NMR spectrum?"}},
@@ -472,6 +473,7 @@
 {"i":16735,"m":40},
 {"i":16736,"m":41,"set":{"q":"Which of the following indicies would be the most appropriate to use in quantifying vegetation levels in a temperate rainforest?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16738,"m":43},
+{"i":16737,"m":42,"set":{"q":"Which of the following pairs of coordinates and coordinate systems is equivalent to the cartesian coordinate point (−2, 2, √6)?","c.W":"Cylindrical, (2, 3 π/4, √6)","c.X":"Cylindrical, (2√2, π/4, √6)","c.Y":"Spherical, (√14, π/4, π/3)","c.Z":"Spherical, (√14, 3π/4, arccos(√(3/7)))","a.t":"Spherical, (√14, 3π/4, arccos(√(3/7)))"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16739,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16740,"m":45}],
 [
@@ -517,6 +519,7 @@
 {"i":16781,"m":40,"set":{"q":"Which of the following expressions is a factor of the expression a^210 + b^210?","c.W":"a^2 + b^2","c.X":"a^3 + b^3","c.Y":"a^5 + b^5","c.Z":"a^7 + b^7","a.t":"a^2 + b^2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16783,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16784,"m":44,"set":{"c.X":"Gibberellins","c.Y":"Strigolactones","c.Z":"Brassinosteroids"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70604,"m":41,"set":{"q":"The point at which the quadratic ax^2 + bx + c is closest to the origin is the point (1/2, −1/4). What is the slope of the tangent line to the quadratic at this point?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16785,"m":45,"set":{"q":"Tenz is studying reaction time and notices that, following the administration of caffeine to his bloodstream, his reaction time DECREASES. Caffeine’s mechanism of action involves it acting as a competitive inhibitor of the receptor for what substance in the brain that causes drowsiness?"}}],
 [
 {"i":16786,"m":0,"set":{"q":"While falling through the atmosphere at terminal velocity, Timurag drops a ball with a higher terminal velocity than himself. Which of the following best describes the acceleration of the ball in Timurag’s reference frame right after he drops it and after a long time, respectively?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

@@ -10,8 +10,5 @@
 ]},
 {"rl": "Round 11", "r": 11, "u": "https://speriphery.com/query","q":[
 {"i":74452,"s":"bio","f":"MC","qt":"bonus","n":12,"q":"Based on the following four descriptions of insect orders, identify the insect that does not undergo complete metamorphosis?","a":{"t":"Utilize the ZW sex determination system","l":"W"},"c":{"W":"Utilize the ZW sex determination system","X":"Have long probosci specialized in feeding","Y":"Are the most species-rich order","Z":"Have halteres which are a second pair of modified wings for balancing"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
-]},
-{"rl": "Round 12", "r": 12, "u": "https://speriphery.com/query","q":[
-{"i":74518,"s":"bio","f":"SA","qt":"tossup","n":23,"q":"Identify all of the following three groups of bacteria that lack peptidoglycan: 1) Mycoplasma 2) Chlamydia 3) Cyanobacteria","a":{"t":"2 only"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]}
 ]

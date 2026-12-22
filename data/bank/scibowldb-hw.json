@@ -199,14 +199,10 @@
 {"i":93164,"s":"bio","f":"MC","qt":"tossup","n":35,"q":"The muscle which is under involuntary control is:","c":{"W":"striated","X":"smooth","Y":"skeletal","Z":"fatty"},"a":{"t":"smooth","l":"X"}}]},
 {"rl":"Biology","r":null,"u":"https://scibowldb.com/tossup/5882","q":[
 {"i":96279,"s":"bio","f":"MC","qt":"tossup","n":36,"q":"Which of the following refers to the development of viable individuals from unfertilized eggs?","c":{"W":"self-fertilization","X":"hermaphroditic reproduction","Y":"parthenogenesis","Z":"none of the above"},"a":{"t":"parthenogenesis","l":"Y"}}]},
-{"rl":"Biology","r":null,"u":"https://scibowldb.com/tossup/5892","q":[
-{"i":93165,"s":"bio","f":"SA","qt":"tossup","n":37,"q":"This organ is a thick multi-layered structure which is richly endowed with blood vessels. It is also the largest organ of the body","a":{"t":"SKIN"}}]},
 {"rl":"Biology","r":null,"u":"https://scibowldb.com/bonus/5904","q":[
 {"i":96280,"s":"bio","f":"MC","qt":"bonus","n":38,"q":"Thickness and toughness of plant walls are increased by deposition within the original cellulose wall, of a substance known as lignin. The process of deposition is called:","c":{"W":"Sclerenchymacia","X":"Lignification","Y":"Scleridia","Z":"no choice"},"a":{"t":"Lignification","l":"X"}}]},
 {"rl":"Biology","r":null,"u":"https://scibowldb.com/bonus/5909","q":[
 {"i":96281,"s":"bio","f":"MC","qt":"bonus","n":39,"q":"The group containing the most primitive living vascular plants has only two living genera. This group is named:","c":{"W":"arthropoda","X":"psilophyta","Y":"bryophyta","Z":"no choice"},"a":{"t":"psilophyta","l":"X"}}]},
-{"rl":"Biology","r":null,"u":"https://scibowldb.com/bonus/5913","q":[
-{"i":93166,"s":"bio","f":"MC","qt":"bonus","n":40,"q":"What is the name of the blood vessels to the legs?","c":{"W":"mesenteric","X":"coronary","Y":"renal","Z":"iliac"},"a":{"t":"iliac","l":"Z"}}]},
 {"rl":"Biology","r":null,"u":"https://scibowldb.com/tossup/5953","q":[
 {"i":93168,"s":"bio","f":"MC","qt":"tossup","n":42,"q":"Barbara McClintock won the 1983 Nobel Prize in Medicine for her discovery of which of the following?","c":{"W":"Telomeres","X":"Vancomycin","Y":"Transposons","Z":"Philadelphia Chromosome"},"a":{"t":"Transposons","l":"Y"}}]},
 {"rl":"Biology","r":null,"u":"https://scibowldb.com/bonus/5953","q":[
@@ -251,8 +247,6 @@
 {"i":96287,"s":"ess","f":"MC","qt":"bonus","n":3,"q":"Which of the following is not a speleothem?","c":{"W":"Stalactite","X":"Stalagmite","Y":"Helictite","Z":"Precipitate"},"a":{"t":"Precipitate","l":"Z"}}]},
 {"rl":"Earth Science","r":null,"u":"https://scibowldb.com/bonus/6371","q":[
 {"i":96288,"s":"ess","f":"MC","qt":"bonus","n":4,"q":"Which region of the electro-magnetic spectrum will cause sunburns?","c":{"W":"ultraviolet","X":"infrared","Y":"visible","Z":"blue"},"a":{"t":"ultraviolet","l":"W"}}]},
-{"rl":"Earth Science","r":null,"u":"https://scibowldb.com/tossup/6395","q":[
-{"i":96289,"s":"ess","f":"MC","qt":"tossup","n":5,"q":"Iceland is least likely to have","c":{"W":"a fissure eruption","X":"a lava plateau","Y":"an explosive eruption","Z":"a shield volcano"},"a":{"t":"an explosive eruption","l":"Y"}}]},
 {"rl":"Earth Science","r":null,"u":"https://scibowldb.com/tossup/6397","q":[
 {"i":93185,"s":"ess","f":"SA","qt":"tossup","n":6,"q":"Order the following noble gases in order of highest to lowest abundance in Earth's atmosphere: helium, argon, neon, xenon.","a":{"t":"ARGON, NEON, HELIUM, XENON","ax":["Ar, Ne, He, Xe"]}}]},
 {"rl":"Earth Science","r":null,"u":"https://scibowldb.com/bonus/6397","q":[
@@ -367,8 +361,6 @@
 {"i":93234,"s":"math","f":"SA","qt":"tossup","n":29,"q":"Factor the following expression as completely as possible: x^3 - y^3","a":{"t":"(x - y)(x^2 + xy + y^2)"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6572","q":[
 {"i":93235,"s":"math","f":"SA","qt":"tossup","n":30,"q":"Convert 2π radians into degrees.","a":{"t":"360","ax":["360 DEGREES"]}}]},
-{"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6575","q":[
-{"i":93236,"s":"math","f":"MC","qt":"tossup","n":31,"q":"Which of the following is the expression that defines the hyperbolic sine function:","c":{"W":"(e^x - e^(-x)) / 2","X":"(e^x + e^(-x)) / 2","Y":"2 / (e^x + e^(-x))","Z":"2 / (e^x - e^(-x))"},"a":{"t":"(e^x - e^(-x)) / 2","l":"W"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6577","q":[
 {"i":96311,"s":"math","f":"SA","qt":"bonus","n":32,"q":"Convert the angle, 18°18'36\" to degrees, to the second decimal place:","a":{"t":"18.31"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6579","q":[
@@ -3140,7 +3132,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7428","q":[
 {"i":94567,"s":"phys","f":"MC","qt":"bonus","n":1340,"q":"A perfect black body radiation was first postulated by:","c":{"W":"Gustav Kirchhoff","X":"James Maxwell","Y":"Josiah Gibbs","Z":"Carl Gauss"},"a":{"t":"Gustav Kirchhoff","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7429","q":[
-{"i":94568,"s":"phys","f":"SA","qt":"tossup","n":1341,"q":"How much power in Watts is needed to raise a 150-kilogram object upwards at a constant velocity of 3.5 meters per second? Assume that g equals 10 meters per second squared.","a":{"t":"5250 WATTS","ax":["5250"]}}]},
+{"i":94568,"s":"phys","f":"SA","qt":"tossup","n":1341,"q":"How much power in Watts is needed to raise a 150-kilogram object upwards at a constant velocity of 3.5 meters per second? Assume that g = 10 meters per second squared.","a":{"t":"5250 WATTS","ax":["5250"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7429","q":[
 {"i":96376,"s":"phys","f":"SA","qt":"bonus","n":1342,"q":"Name the three types of neutrinos.","a":{"t":"ELECTRON NEUTRINO, TAU NEUTRINO, MUON NEUTRINO","ax":["electron, muon, tau","electron, muon and tau neutrinos"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7430","q":[
@@ -4102,5 +4094,13 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7560","q":[
 {"i":94780,"s":"phys","f":"SA","qt":"tossup","n":1577,"q":"How are the amplitudes of the electric field and the magnetic field in light related?","a":{"t":"THE ELECTRIC FIELD AMPLITUDE IS c TIMES THE MAGNETIC FIELD AMPLITUDE","ac":["E = cB"],"ax":["E/B = c"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7245","q":[
-{"i":94233,"s":"phys","f":"SA","qt":"bonus","n":992,"q":"What is the main difference between refracting and reflecting telescopes?","a":{"t":"REFRACTING TELESCOPES USE ONLY LENSES, BUT REFLECTING TELESCOPES USE MIRRORS AND LENSES","ac":["REFRACTORS USE LENSES; REFLECTORS USE MIRRORS","REFRACTING TELESCOPES USE LENSES, REFLECTING TELESCOPES USE MIRRORS"],"ax":["LENSES VS MIRRORS","REFRACTING TELESCOPES USE LENSES, REFLECTING TELESCOPES USE MIRRORS","refracting uses lenses, reflecting uses mirrors","refractors lenses, reflectors mirrors"]}}]}
+{"i":94233,"s":"phys","f":"SA","qt":"bonus","n":992,"q":"What is the main difference between refracting and reflecting telescopes?","a":{"t":"REFRACTING TELESCOPES USE ONLY LENSES, BUT REFLECTING TELESCOPES USE MIRRORS AND LENSES","ac":["REFRACTORS USE LENSES; REFLECTORS USE MIRRORS","REFRACTING TELESCOPES USE LENSES, REFLECTING TELESCOPES USE MIRRORS"],"ax":["LENSES VS MIRRORS","REFRACTING TELESCOPES USE LENSES, REFLECTING TELESCOPES USE MIRRORS","refracting uses lenses, reflecting uses mirrors","refractors lenses, reflectors mirrors"]}}]},
+{"rl":"Earth Science","r":null,"u":"https://scibowldb.com/tossup/6441","q":[
+{"i":96295,"s":"ess","f":"MC","qt":"tossup","n":23,"q":"All of the following are examples of chemically precipitated sedimentary rock except:","c":{"W":"limestone","X":"sandstone","Y":"dolomite","Z":"rock salt"},"a":{"t":"sandstone","l":"X"}}]},
+{"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6744","q":[
+{"i":93310,"s":"phys","f":"MC","qt":"tossup","n":27,"q":"Which of the following is an example of secondary storage in most modern computers?","c":{"W":"RAM","X":"hard drives","Y":"DRAM","Z":"CPU registers"},"a":{"t":"hard drives","l":"X"}}]},
+{"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7112","q":[
+{"i":93990,"s":"phys","f":"MC","qt":"bonus","n":739,"q":"Bob is tumbling at 4 m/s when he starts down a frictionless ramp with a height of 2.4 meters. Using g = 10 m/s^2, what is his final speed at the bottom of the ramp?","c":{"W":"4 M/S","X":"6 M/S","Y":"8 M/S","Z":"10 M/S"},"a":{"t":"8 M/S","l":"Y"}}]},
+{"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7376","q":[
+{"i":94473,"s":"phys","f":"MC","qt":"bonus","n":1240,"q":"A 10 m plank is moving lengthwise at 0.8 times the speed of light past a stationary observer. What is the plank’s length according to the observer?","c":{"W":"3 m","X":"6 m","Y":"9 m","Z":"10 m"},"a":{"t":"6 m","l":"X"}}]}
 ]

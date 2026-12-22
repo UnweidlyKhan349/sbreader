@@ -11,7 +11,8 @@
 [
 {"i":39710,"m":11,"set":{"a.t":"√10/2"}}],
 [
-{"i":39752,"m":7,"set":{"q":"What is the indefinite integral of sine of x times the square root of (1 plus tangent of x squared) with respect to x?","a.t":"-ln(|cos(x)|) + C"}},
+{"i":39752,"m":7,"set":{"q":"What is ∫ sin(x) √(1 + tan^2(x)) dx?","a.t":"-ln(|cos(x)|) + C"}},
+{"i":39753,"m":8,"set":{"q":"Which of the following actions will double the gravitational binding energy of a spherical planet?","c":true,"c.W":"Doubling its mass","c.X":"Doubling its radius","c.Y":"Halving its mass","c.Z":"Halving its radius","a.t":"Halving its radius","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":39761,"m":16,"set":{"q":"If f(x, y) = x^2 y, what is the partial derivative with respect to x of the partial derivative with respect to y of f plus the partial derivative with respect to y of the partial derivative with respect to x of f?"}}],
 [
 {"i":39803,"m":12,"set":{"q":"Line l can be parameterized as x = 2t, y = 3t + 2, and z = -5t + 8. In simplest radical form, what is the distance between the points on the line where t = 3 and where t = 5?","a.t":"2√38"}},

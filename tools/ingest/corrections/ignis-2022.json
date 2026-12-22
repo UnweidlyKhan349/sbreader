@@ -342,7 +342,8 @@
 {"i":10510,"m":35,"set":{"q":"Scientists are interested in detecting gravitational waves because, unlike light, they can transmit information from before what period of the universe when hydrogen atoms first formed?"}},
 {"i":10511,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10512,"m":37},
-{"i":10513,"m":38,"set":{"q":"With every bounce, a ball loses 1/3 of its total velocity. If the ball was dropped at from a height of 9 meters, how high will it go after the first bounce?"}}],
+{"i":10513,"m":38,"set":{"q":"With every bounce, a ball loses 1/3 of its total velocity. If the ball was dropped at from a height of 9 meters, how high will it go after the first bounce?"}},
+{"i":10514,"m":39,"set":{"q":"What is the average intensity of a light beam with a Poynting vector given by 4 cos^2(x) sin^2(x) x̂?","a.t":"1/2"}}],
 [
 {"i":44908,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":1,"q":"El Niño events reduce hurricane formation in the Atlantic by increasing which of the following atmospheric phenomena?","c":true,"c.W":"Thermal instability","c.X":"Thermal stratification","c.Y":"Vorticity","c.Z":"Wind shear","a":true,"a.t":"Wind shear","a.l":"Z","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":10517,"m":0,"set":{"q":"Find the derivative of min(sin x, cos x, tan x) at the point x = π/6.","a.t":"√3/2"}},
@@ -407,6 +408,7 @@
 {"i":10572,"m":7},
 {"i":10573,"m":8,"set":{"a.ax":["negative one","negative 1"]}},
 {"i":44909,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":7,"q":"Efforts at controlling African Trypanosomiasis involve controlling the population of what fly that serves as its main vector?","a":true,"a.t":"Tsetse fly","a.ac":["tsetse flies"],"pg":8},"order":["s","f","qt","n","q","a","pg"]},
+{"i":10574,"m":9,"set":{"c.W":"(16√3 − 24)/3","c.X":"32√3/3","c.Y":"16√5/5","c.Z":"32√5/5","a.t":"(16√3 − 24)/3"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10576,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":7,"q":"What term is used to describe the idea that as the number of trials in a random experiment increases, the average of the results of the trials will converge to the expected value?","a":true,"a.t":"Law of large numbers","a.ac":["LLN"],"pg":8},"order":["s","f","qt","n","q","a","pg"]},
 {"i":10577,"m":10,"set":{"q":"The first 2022 natural numbers are written, and the number 1 is erased. Any number that is either 4 or 7 greater than an erased number is also erased until no more numbers can be erased. What is the largest number that is not erased?"}},
 {"i":70643,"m":11,"set":{"q":"For a natural number n with 16 factors, n^3 can have at most how many factors?"}},

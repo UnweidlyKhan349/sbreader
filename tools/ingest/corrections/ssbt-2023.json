@@ -243,6 +243,7 @@
 {"i":29144,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29145,"m":38,"set":{"a.t":"2,3,1"}},
 {"i":29147,"m":40},
+{"i":29146,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":21,"q":"Without stereo configuration, name the pictured compound using standard IUPAC nomenclature.","a":true,"a.t":"3-CHLORO-4-METHYL-2-PENTENE","a.ax":["3-CHLORO-4-METHYLPENT-2-ENE"],"pg":10,"im":[{"f":"ssbt-2023/29146.webp","w":560,"h":500}]},"order":["s","f","qt","n","q","a","pg","im"]},
 {"i":29148,"m":41},
 {"i":29149,"m":42},
 {"i":29150,"m":43}],
@@ -313,7 +314,7 @@
 {"i":29221,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29222,"m":22,"set":{"a.ax":["synchronous rotation","tidal lock"]}},
 {"i":29223,"m":23,"set":{"c.W":"Type I Seyfert galaxies have stronger x - ray emission than Type II Seyfert galaxies"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29224,"m":24,"set":{"q":"A binary operator called star is defined such that for any a and b, a star b equals ab/(a - b). What is the value of 5 star (4 star 3) as a fraction?"}},
+{"i":29224,"m":24,"set":{"q":"A binary operator called star is defined such that for any a and b, a star b = ab/(a − b). What is the value of 5 star (4 star 3) as a fraction?"}},
 {"i":29226,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29227,"m":27},
 {"i":29228,"m":28,"set":{"s":"ess","f":"MC","q":"Researchers at Harvard University are studying the effects of climate change on the rates of evolution in reptiles prior to the end-Permian extinction, where which of the following events occurred?","c":true,"c.W":"Volcanic eruption","c.X":"Ocean anoxia","c.Y":"Asteroid impact","c.Z":"Gamma ray burst","a.t":"Volcanic eruption","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"]},
@@ -574,7 +575,8 @@
 [
 {"i":86788,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":21,"q":"Using the diagram above, calculate the inbreeding coefficient of Individual IV-1, assuming that the common ancestor has an inbreeding coefficient of 0","a":true,"a.t":"1/32","a.ac":["3.125%","(1/2)^5"],"pg":10,"im":[{"f":"ssbt-2023/86788.webp","w":806,"h":814}]},"order":["s","f","qt","n","q","a","im","pg"]}],
 [
-{"i":86789,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":12,"q":"Using standard IUPAC nomenclature, correctly name the following compound","a":true,"a.t":"METHOXYBENZENE","a.ac":["1-METHOXYBENZENE"],"pg":6,"im":[{"f":"ssbt-2023/86789.webp","w":463,"h":377}]},"order":["s","f","qt","n","q","a","im","pg"]}],
+{"i":86789,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":12,"q":"Using standard IUPAC nomenclature, correctly name the following compound","a":true,"a.t":"METHOXYBENZENE","a.ac":["1-METHOXYBENZENE"],"pg":6,"im":[{"f":"ssbt-2023/86789.webp","w":463,"h":377}]},"order":["s","f","qt","n","q","a","im","pg"]},
+{"i":29241,"m":40,"set":{"c.W":"A crown ether can bind a cation inside its ring","a.t":"Acidic cleavage of an ether in the presence of a strong acid produces two alcohols"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":70212,"m":33,"set":{"q":"In how many ways can 12 bananas be distributed to 6 children if exactly two children will have 1 banana and each child must have at least 1 banana?"}}]
 ]

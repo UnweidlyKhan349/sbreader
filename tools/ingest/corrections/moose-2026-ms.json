@@ -379,7 +379,7 @@
 {"i":127046,"m":0},
 {"i":127047,"m":1,"order":["s","f","qt","n","q","a","c"]},
 {"i":127048,"m":2},
-{"i":127049,"m":3},
+{"i":127049,"m":3,"set":{"q":"What series of spectral lines is formed when electrons of the ground state hydrogen atom with n greater than 3 jump to the n = 3 energy level?"}},
 {"i":127050,"m":4},
 {"i":127051,"m":5},
 {"i":127052,"m":6,"set":{"a.ax":["shepherd satellite","shepherding moon"]}},

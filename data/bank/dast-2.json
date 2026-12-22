@@ -11,7 +11,8 @@
 {"rl":"DAST Round 7","r":7,"u":"https://docs.google.com/document/d/1GyXw3JYX2jr9vuXnGsCdlHd3ck4GjXxTeV5NTBONrlE/edit","q":[
 {"i":39710,"s":"math","f":"SA","qt":"bonus","n":6,"q":"A rectangle ABCD with AB and CD equal to 3 and BC and AD equal to 2, has point E on AB that is one unit away from point A, point F on AB that is one unit away from point B, and point G on AD that is one unit away from point A. What is the circumradius of the triangle EFG?","a":{"t":"√10/2"}}]},
 {"rl":"DAST Round 8","r":8,"u":"https://docs.google.com/document/d/1ZxuUkXXR2HTOugw2xI_Mk9LGpAi5hvixqwvkmbPzpK8/edit","q":[
-{"i":39752,"s":"math","f":"SA","qt":"bonus","n":4,"q":"What is the indefinite integral of sine of x times the square root of (1 plus tangent of x squared) with respect to x?","a":{"t":"-ln(|cos(x)|) + C"}},
+{"i":39752,"s":"math","f":"SA","qt":"bonus","n":4,"q":"What is ∫ sin(x) √(1 + tan^2(x)) dx?","a":{"t":"-ln(|cos(x)|) + C"}},
+{"i":39753,"s":"phys","f":"MC","qt":"tossup","n":5,"q":"Which of the following actions will double the gravitational binding energy of a spherical planet?","a":{"t":"Halving its radius","l":"Z"},"c":{"W":"Doubling its mass","X":"Doubling its radius","Y":"Halving its mass","Z":"Halving its radius"}},
 {"i":39761,"s":"math","f":"SA","qt":"tossup","n":9,"q":"If f(x, y) = x^2 y, what is the partial derivative with respect to x of the partial derivative with respect to y of f plus the partial derivative with respect to y of the partial derivative with respect to x of f?","a":{"t":"4x"}}]},
 {"rl":"DAST Round 9","r":9,"u":"https://docs.google.com/document/d/1oBfExvRMIFWD2F-Gc7dlR3D-Y1Kuym8o61ZOOmAKz7E/edit","q":[
 {"i":39803,"s":"math","f":"SA","qt":"tossup","n":7,"q":"Line l can be parameterized as x = 2t, y = 3t + 2, and z = -5t + 8. In simplest radical form, what is the distance between the points on the line where t = 3 and where t = 5?","a":{"t":"2√38"}},

@@ -200,13 +200,9 @@
 [
 {"i":96279,"m":0,"set":{"n":36},"sub":{"a":["t","l"]}}],
 [
-{"i":93165,"m":0,"set":{"n":37,"a.t":"SKIN"}}],
-[
 {"i":96280,"m":0,"set":{"n":38},"sub":{"a":["t","l"]}}],
 [
 {"i":96281,"m":0,"set":{"n":39},"sub":{"a":["t","l"]}}],
-[
-{"i":93166,"m":0,"set":{"n":40},"sub":{"a":["t","l"]}}],
 [
 {"i":93168,"m":0,"set":{"n":42},"sub":{"a":["t","l"]}}],
 [
@@ -251,8 +247,6 @@
 {"i":96287,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
 {"i":96288,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
-[
-{"i":96289,"m":0,"set":{"n":5},"sub":{"a":["t","l"]}}],
 [
 {"i":93185,"m":0,"set":{"n":6,"q":"Order the following noble gases in order of highest to lowest abundance in Earth's atmosphere: helium, argon, neon, xenon.","a.t":"ARGON, NEON, HELIUM, XENON","a.ax":["Ar, Ne, He, Xe"]}}],
 [
@@ -367,8 +361,6 @@
 {"i":93234,"m":0,"set":{"n":29,"q":"Factor the following expression as completely as possible: x^3 - y^3","a.t":"(x - y)(x^2 + xy + y^2)"}}],
 [
 {"i":93235,"m":0,"set":{"n":30,"q":"Convert 2π radians into degrees.","a.ax":["360 DEGREES"]}}],
-[
-{"i":93236,"m":0,"set":{"n":31,"c.W":"(e^x - e^(-x)) / 2","c.X":"(e^x + e^(-x)) / 2","c.Y":"2 / (e^x + e^(-x))","c.Z":"2 / (e^x - e^(-x))","a.t":"(e^x - e^(-x)) / 2"},"sub":{"a":["t","l"]}}],
 [
 {"i":96311,"m":0,"set":{"n":32}}],
 [
@@ -3140,7 +3132,7 @@
 [
 {"i":94567,"m":0,"set":{"n":1340,"c.W":"Gustav Kirchhoff","a.t":"Gustav Kirchhoff"},"sub":{"a":["t","l"]}}],
 [
-{"i":94568,"m":0,"set":{"n":1341,"a.ax":["5250"]}}],
+{"i":94568,"m":0,"set":{"n":1341,"q":"How much power in Watts is needed to raise a 150-kilogram object upwards at a constant velocity of 3.5 meters per second? Assume that g = 10 meters per second squared.","a.ax":["5250"]}}],
 [
 {"i":96376,"m":0,"set":{"n":1342,"a.ax":["electron, muon, tau","electron, muon and tau neutrinos"]}}],
 [
@@ -4102,5 +4094,13 @@
 [
 {"i":94780,"m":0,"set":{"n":1577,"a.t":"THE ELECTRIC FIELD AMPLITUDE IS c TIMES THE MAGNETIC FIELD AMPLITUDE","a.ac":["E = cB"],"a.ax":["E/B = c"]}}],
 [
-{"i":94233,"m":0,"set":{"n":992,"a.ac":["REFRACTORS USE LENSES; REFLECTORS USE MIRRORS","REFRACTING TELESCOPES USE LENSES, REFLECTING TELESCOPES USE MIRRORS"],"a.ax":["LENSES VS MIRRORS","REFRACTING TELESCOPES USE LENSES, REFLECTING TELESCOPES USE MIRRORS","refracting uses lenses, reflecting uses mirrors","refractors lenses, reflectors mirrors"]}}]
+{"i":94233,"m":0,"set":{"n":992,"a.ac":["REFRACTORS USE LENSES; REFLECTORS USE MIRRORS","REFRACTING TELESCOPES USE LENSES, REFLECTING TELESCOPES USE MIRRORS"],"a.ax":["LENSES VS MIRRORS","REFRACTING TELESCOPES USE LENSES, REFLECTING TELESCOPES USE MIRRORS","refracting uses lenses, reflecting uses mirrors","refractors lenses, reflectors mirrors"]}}],
+[
+{"i":96295,"m":0,"set":{"n":23,"c.Z":"rock salt"},"sub":{"a":["t","l"]}}],
+[
+{"i":93310,"m":0,"set":{"n":27,"c.Z":"CPU registers"},"sub":{"a":["t","l"]}}],
+[
+{"i":93990,"m":0,"set":{"n":739,"q":"Bob is tumbling at 4 m/s when he starts down a frictionless ramp with a height of 2.4 meters. Using g = 10 m/s^2, what is his final speed at the bottom of the ramp?"},"sub":{"a":["t","l"]}}],
+[
+{"i":94473,"m":0,"set":{"n":1240,"q":"A 10 m plank is moving lengthwise at 0.8 times the speed of light past a stationary observer. What is the plank’s length according to the observer?"},"sub":{"a":["t","l"]}}]
 ]

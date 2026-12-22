@@ -1994,7 +1994,7 @@
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5148","q":[
 {"i":95911,"s":"math","f":"SA","qt":"bonus","n":38,"q":"Solve the following linear system of equations in 3 variables: 2x + y + 4z = 9; -x + 2y + 5z = -11; 5x + 3y + 3z = -4","a":{"t":"x = 4, y = −11, z = 3","ax":["(4, −11, 3)"]}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5149","q":[
-{"i":95912,"s":"math","f":"MC","qt":"tossup","n":39,"q":"To test products, there is a test that identifies 95% of defective products as defective, but also labels 10% of all working products as defective. If 85% of the products made are not defective, approximately what percentage of the products the test labels defective are actually defective?","c":{"W":"39%","X":"84%","Y":"67%","Z":"42%"},"a":{"t":"67%","l":"Y"}}]},
+{"i":95912,"s":"math","f":"MC","qt":"tossup","n":39,"q":"To test products, there is a test that identifies 95% of defective products as defective, but also labels 10% of all working products as defective. If 85% of the products made are not defective, approximately what percentage of the products the test labels defective are actually defective?","c":{"W":"39%","X":"84%","Y":"63%","Z":"42%"},"a":{"t":"63%","l":"Y"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5149","q":[
 {"i":95913,"s":"math","f":"SA","qt":"bonus","n":40,"q":"Compute the surface area of a cylinder with radius 8 and height 2","a":{"t":"160π"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5150","q":[
@@ -2288,5 +2288,9 @@
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5088","q":[
 {"i":95815,"s":"ess","f":"SA","qt":"bonus","n":75,"q":"What does the Schwarzschild radius of a body represent?","a":{"t":"The radius which, if all of the mass of the body were contained within it, the body would become a black hole","ac":["RADIUS OF THE EVENT HORIZON"],"ax":["THE RADIUS WITHIN WHICH THE BODY'S MASS WOULD HAVE TO BE COMPRESSED TO FORM A BLACK HOLE","EVENT HORIZON","EVENT HORIZON RADIUS","RADIUS AT WHICH ESCAPE VELOCITY EQUALS THE SPEED OF LIGHT"]}}]},
 {"rl":"Sep 8 · Palo Alto","r":null,"u":"https://scibowldb.com/bonus/4886","q":[
-{"i":95521,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"What is the difference between strains and sprains?","a":{"t":"Strains are stretching/tearing of muscles; sprains are stretching/tearing of ligaments","ac":["STRAINS: MUSCLES; SPRAINS: LIGAMENTS"],"ax":["STRAIN IS A MUSCLE INJURY; SPRAIN IS A LIGAMENT INJURY","STRAINS INVOLVE MUSCLES AND SPRAINS INVOLVE LIGAMENTS","STRAINS ARE MUSCLES OR TENDONS; SPRAINS ARE LIGAMENTS","STRAINS ARE STRETCHED MUSCLES; SPRAINS ARE STRETCHED LIGAMENTS","strains are muscles, sprains are ligaments","strains affect muscles and sprains affect ligaments"]}}]}
+{"i":95521,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"What is the difference between strains and sprains?","a":{"t":"Strains are stretching/tearing of muscles; sprains are stretching/tearing of ligaments","ac":["STRAINS: MUSCLES; SPRAINS: LIGAMENTS"],"ax":["STRAIN IS A MUSCLE INJURY; SPRAIN IS A LIGAMENT INJURY","STRAINS INVOLVE MUSCLES AND SPRAINS INVOLVE LIGAMENTS","STRAINS ARE MUSCLES OR TENDONS; SPRAINS ARE LIGAMENTS","STRAINS ARE STRETCHED MUSCLES; SPRAINS ARE STRETCHED LIGAMENTS","strains are muscles, sprains are ligaments","strains affect muscles and sprains affect ligaments"]}}]},
+{"rl":"Aug 11 · Proof","r":null,"u":"https://scibowldb.com/bonus/4634","q":[
+{"i":95114,"s":"math","f":"MC","qt":"bonus","n":10,"q":"Which of the following digits cannot be the last digit of a nonnegative integer power of 4?","c":{"W":"4","X":"1","Y":"2","Z":"6"},"a":{"t":"2","l":"Y"}}]},
+{"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5177","q":[
+{"i":95958,"s":"math","f":"SA","qt":"tossup","n":90,"q":"In Triangle ABC the angle bisector of A intersects BC at D. Given AB=9, AC=21, and DB=6, compute DC.","a":{"t":"14"}}]}
 ]

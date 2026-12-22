@@ -92,19 +92,20 @@
 {"i":5919,"m":41},
 {"i":5920,"m":42},
 {"i":5921,"m":43,"set":{"q":"What is the area under the curve y = ln x from x = e to x = 3e?","a.t":"3e ln 3"}},
-{"i":5922,"m":44,"set":{"c.Z":"Coulomb’s Law","a.t":"Larmor formula"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":5922,"m":44,"set":{"c.Z":"Coulomb’s Law","a.t":"Larmor formula"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":5923,"m":45,"set":{"q":"Name all of the following three isotopes that could form a Bose-Einstein condensate. 1) Rubidium-87 2) Helium-3 3) Sodium-23","a.t":"1 AND 3"}}],
 [
 {"i":5924,"m":0,"set":{"a.t":"2,3,1","a.ac":["GLOBULAR, HEART, TORPEDO"]}}],
 [
-{"i":73646,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":1,"q":"Which of the following adjectives best describes a triangle with side lengths 29, 40, and 51?","c":true,"c.W":"Acute","c.X":"Right","c.Y":"Obtuse","c.Z":"Impossible","a":true,"a.t":"Obtuse","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
+{"i":73646,"m":6,"set":{"n":1,"a.t":"Obtuse"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":5925,"m":1}],
 [
-{"i":73647,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":1,"q":"Audrey and Evan each have 1 liter of unobtanium, and they decide to play a game with it. On each round, Audrey gives half of her unobtanium to Evan, then Evan gives half of his unobtanium to Audrey. After 30 rounds, how much unobtanium does Audrey have? Express your answer to the nearest milliliter.","a":true,"a.t":"1333"},"order":["s","f","qt","n","q","a"]}],
+{"i":73647,"m":7,"set":{"n":1,"a.t":"1333"}}],
 [
 {"i":5926,"m":2,"set":{"c.Z":"Cyclobutadiene","a.t":"Cyclobutadiene"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":73648,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":2,"q":"A spherical marble of volume 36*π fits inside a box in the shape of a cube. What is the smallest possible volume of that box?","a":true,"a.t":"216"},"order":["s","f","qt","n","q","a"]}],
+{"i":73648,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":2,"q":"A spherical marble of volume 36*π fits inside a box in the shape of a cube. What is the smallest possible volume of that box?","a":true,"a.t":"216","pg":14},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":5927,"m":3},
 {"i":5928,"m":4,"set":{"a.ac":["TYPE 1B, TYPE 1C"],"a.ax":["1b and 1c"]}},
@@ -394,7 +395,7 @@
 [
 {"i":69409,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":73649,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":1,"q":"An electron moves at 3.2 × 10^-13 m/s perpendicular to a magnetic field with magnitude of 9.11 × 10^-22 Teslas. What is the radius of the orbit that the electron travels in, in meters and to one significant figure?","a":true,"a.t":"2 × 10^-3","a.ac":["0.002"]},"order":["s","f","qt","n","q","a"]}],
+{"i":73649,"m":20,"set":{"n":1,"q":"An electron moves at 3.2 × 10^-13 m/s perpendicular to a magnetic field with magnitude of 9.11 × 10^-22 Teslas. What is the radius of the orbit that the electron travels in, in meters and to one significant figure?","a.t":"2 × 10^-3","a.ac":["0.002"]}}],
 [
 {"i":71261,"m":1,"set":{"q":"Identify all of the following three statements that are true about boundaries between biomes: 1. Predation rates are typically lower on the boundaries between biomes than in the interior of biomes 2. The boundary between biomes can harbor more species diversity than the communities on either side of the boundary 3. Riparian zones are ecotones"}},
 {"i":69410,"m":2,"set":{"a.t":"D∞h","a.ax":["Dinfh"]}},

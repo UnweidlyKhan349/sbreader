@@ -10,6 +10,7 @@
 {"i":52655,"m":7,"set":{"a.t":"√13"}},
 {"i":52656,"m":8,"set":{"a.ax":["compressional wave"]}},
 {"i":52658,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":52657,"m":9,"set":{"q":"A seismometer 120 degrees away from an earthquake's epicenter will not detect any direct P waves. What process causes this to occur?"}},
 {"i":52659,"m":11,"set":{"a.ax":["1 in 128"]}},
 {"i":52660,"m":12,"set":{"a.t":"High pressure and low temperature","a.l":"W"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":52661,"m":13,"set":{"q":"Identify all of the following 4 molecules that are INSOLUBLE in water. 1. Sodium Chloride 2. Ammonium Hydroxide 3. Barium Sulfate 4. Iron (II) Nitrate"}},
@@ -138,7 +139,7 @@
 {"i":52781,"m":132,"set":{"a.ax":["parabola","a parabola"]}},
 {"i":52782,"m":133},
 {"i":52783,"m":134},
-{"i":74091,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":1,"q":"EVIL King Henry really wants to have a boy. He will have five children, each with an equal chance of being a boy or a girl. What are the chances he will have exactly one boy?","a":true,"a.t":"5/32"},"order":["s","f","qt","n","q","a"]}],
+{"i":74091,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":1,"q":"King Henry really wants to have a boy. He will have five children, each with an equal chance of being a boy or a girl. What are the chances he will have exactly one boy?","a":true,"a.t":"5/32"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":52784,"m":135,"set":{"q":"By name or number, identify all of the following five clades that did NOT come about during the Cambrian explosion. 1. Eutherians 2. Tunicates 3. Reptiles 4. Gastropods 5. Crustaceans"}},
 {"i":52785,"m":136},

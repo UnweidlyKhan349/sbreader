@@ -119,6 +119,10 @@ function merge(report, only, from) {
   const readJson = (f) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null);
   const hand = readJson(path.join(ROOT, 'tools', 'packet-wording-choices.json'));
   const LETTERS = ['W', 'X', 'Y', 'Z'];
+  // the words written out by hand, last (null: the bank's own)
+  const byHand = (q, e) => {
+    for (const [k, v] of Object.entries((hand.text || {})[q.i] || {})) if (v == null || same(v, shown(q)[k])) delete e[k]; else e[k] = v;
+  };
   const all = readAll();
   // Always from words nobody has merged yet: merging what a merge wrote
   // would put its tags and notes in twice.
@@ -159,7 +163,7 @@ function merge(report, only, from) {
       const shownC = w.c || q.c;
       const kind = compared ? 'played' : 'other';
       const raw = u && !hand.shown.includes(q.i) ? find(q, u, rec, shownQ, shownC, hand.same.includes(q.i)) : null;
-      if (!raw) { tally(kind + ': no packet text'); continue; }
+      if (!raw) { tally(kind + ': no packet text'); if ((hand.text || {})[q.i]) byHand(q, entries[q.i] = { ...w }); continue; }
       if (raw.unsure) {
         tally(kind + ': unsure'); log.push([q.i, t.slug, 'UNSURE', shownQ, raw.q]); continue;
       }
@@ -179,6 +183,11 @@ function merge(report, only, from) {
         const m = LETTERS.map((L) => mergeText(shownC[L], raw.c[L], opts));
         LETTERS.forEach((L, k) => { c[L] = tidy(m[k].text); note(L, m[k].left); });
         if (raw.cl) e.cl = raw.cl;
+      } else if (!c && raw.c && hand.same.includes(q.i) && LETTERS.every((L) => raw.c[L])) {
+        // the bank asks for short what the packet prints with choices
+        c = {};
+        LETTERS.forEach((L) => { c[L] = tidy(raw.c[L]); });
+        if (raw.cl) e.cl = raw.cl;
       }
       if (c && !same(c, q.c)) e.c = c;
       const letter = w.l || (q.a && q.a.l);
@@ -195,6 +204,7 @@ function merge(report, only, from) {
         if (e.al === own && !(q.a.rj || []).length) delete e.al;
       } else for (const k of ['l', 't', 'ac', 'rj']) if (w[k] != null) e[k] = w[k];
       if (raw.s) subjects[q.i] = raw.s;
+      byHand(q, e);
       entries[q.i] = e;
       if (!Object.keys(e).length) delete entries[q.i];
     }
@@ -217,7 +227,7 @@ function check() {
       if (cur.slug !== slug) bad.push(`${slug} ${id}: the question is in ${cur.slug}`);
       const is = shown(cur.rec);
       if (e.l && !(is.c && is.c[e.l])) bad.push(`${slug} ${id}: l names no choice`);
-      if (e.cl && (!is.c || e.cl.length !== 4)) bad.push(`${slug} ${id}: cl without choices`);
+      if (e.cl && (!(e.c || is.c) || e.cl.length !== 4)) bad.push(`${slug} ${id}: cl without choices`);
       if (e.al != null && (typeof e.al !== 'string' || !e.al.trim())) bad.push(`${slug} ${id}: al is empty`);
       for (const k of ['q', 'c', 'l', 't', 'ac', 'rj']) if (k in e && same(e[k], is[k])) bad.push(`${slug} ${id}: ${k} is the same as the bank's`);
     }
@@ -226,9 +236,13 @@ function check() {
   console.log('data/packet-wording/ is consistent with the bank.');
 }
 
-const [cmd, arg, ...rest] = process.argv.slice(2);
-const opt = (name) => (rest.includes(name) ? rest[rest.indexOf(name) + 1] : null);
-if (cmd === 'record') record(arg);
-else if (cmd === 'merge') merge(arg, opt('--only') ? opt('--only').split(',') : null, opt('--from'));
-else if (cmd === '--check') check();
-else { console.log(fs.readFileSync(__filename, 'utf8').split('*/')[0].slice(3)); process.exit(1); }
+if (require.main === module) {
+  const [cmd, arg, ...rest] = process.argv.slice(2);
+  const opt = (name) => (rest.includes(name) ? rest[rest.indexOf(name) + 1] : null);
+  if (cmd === 'record') record(arg);
+  else if (cmd === 'merge') merge(arg, opt('--only') ? opt('--only').split(',') : null, opt('--from'));
+  else if (cmd === '--check') check();
+  else { console.log(fs.readFileSync(__filename, 'utf8').split('*/')[0].slice(3)); process.exit(1); }
+}
+
+module.exports = { shown, readAll, writeAll };

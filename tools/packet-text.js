@@ -170,6 +170,21 @@ function packetWins(s, p, junk, { own, given } = {}) {
   if (/[\^√_]/.test(s) && !/sqrt|root|[A-Za-z]{4}/i.test(p)) return false;
   return /[A-Za-z]{2}/.test(p) || /[A-Za-z]{3}/.test(s);
 }
+// The text with its square brackets and "(read as: …)" guides taken out.
+function withoutGuides(s) {
+  let out = '';
+  for (let i = 0; i < s.length; i++) {
+    if (s[i] === '[' || (s[i] === '(' && /^\(\s*(?:read|pron|say|open|close)/i.test(s.slice(i, i + 12)))) {
+      const close = s[i] === '[' ? ']' : ')';
+      let depth = 0, e = i;
+      for (; e < s.length; e++) { if (s[e] === s[i]) depth++; else if (s[e] === close && !--depth) break; }
+      i = e;
+      continue;
+    }
+    out += s[i];
+  }
+  return out;
+}
 const PARENS = /\b(?:open|close|closed|left|right) parenthes[ie]s\b,?/gi;
 
 // A question's text or one choice. compared: a person has already read this
@@ -181,7 +196,8 @@ function mergeText(shown, packet, { compared = true, junk, own, given } = {}) {
   if (!packet) return { text: shown, left: [] };
   if (key(packet).length < key(shown).length * 1.05 + 1 && verbatim(shown, packet)) return { text: clean(packet, shown), left: [] };
   // "open parenthesis x plus y close parenthesis", shown as (x plus y)
-  const plain = packet.replace(/\[[^\]]*\]/g, '');
+  // (words inside a reading guide, "(read as: open parenthesis …)", aren't it)
+  const plain = withoutGuides(packet);
   const said = plain.match(PARENS) || [];
   if (said.length && !PARENS.test(shown.replace(/\[[^\]]*\]/g, '')) && (shown.match(/[()]/g) || []).length === said.length) {
     let k = 0;

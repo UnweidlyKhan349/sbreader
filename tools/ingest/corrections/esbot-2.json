@@ -124,6 +124,7 @@
 {"i":8066,"m":4,"set":{"s":"phys","a.ax":["pinch effect","pinch force"]}},
 {"i":8069,"m":7,"set":{"q":"What is the value of cos(2π/7) + cos(6π/7) + cos(10π/7)??","a.t":"-1/2"}},
 {"i":8071,"m":9,"set":{"a.t":"3,2,1"}},
+{"i":8070,"m":8,"set":{"c.X":"111 [one one one]","a.t":"111 [one one one]"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8072,"m":10,"set":{"a.ax":["TPP riboswitch"]}},
 {"i":8074,"m":12,"set":{"a.ax":["2-propynyl","prop-2-ynyl"]}},
 {"i":8075,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":7,"q":"The phenalenyl radical is shown on the left, along with four possible molecular orbital diagrams of the conjugated pi system. Answer the following 2 questions about the phenalenyl radical: 1) How many non-bonding electrons are in the phenalenyl radical? 2) By letter, identify the most correct molecular orbital diagram for the phenalenyl radical","a":true,"a.t":"1) 1; 2) Z","pg":6,"im":[{"f":"esbot-2/8075.webp","w":807,"h":455}]},"order":["s","f","qt","n","q","a","im","pg"]},
@@ -150,6 +151,7 @@
 {"i":8100,"m":38},
 {"i":8101,"m":39,"set":{"q":"What set of differential equations models predator-prey dynamics under the assumption that predator consumption of prey is directly proportional to prey population, creating oscillating population curves?","a.ax":["Lotka-Volterra equations"]}},
 {"i":8103,"m":41,"set":{"a.ax":["LRL vector","Laplace vector"]}},
+{"i":8102,"m":40,"set":{"a.t":"2"}},
 {"i":8104,"m":42,"set":{"s":"bio","q":"Researchers at Sandia National Laboratory are studying Fragile X syndrome and the genetic mutation that causes it. Fragile X syndrome is caused by too many repeats of what three nucleic acid sequence?"}},
 {"i":8105,"m":43,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
@@ -324,6 +326,7 @@
 {"i":8283,"m":39,"set":{"a.t":"Brunner's glands"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8284,"m":40},
 {"i":8286,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":8285,"m":41,"set":{"c.W":"e^(−z)/(z^2 + 40)","c.X":"z/(z^2 + z + 1)","c.Y":"1/(z + 8)","c.Z":"sin(z^2)","a.t":"z/(z^2 + z + 1)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8287,"m":43,"set":{"q":"Identify all of the following 3 atomic weights that could NOT be formed by nucleosynthesis after the Big Bang: I) 6 amu II) 7 amu III) 8 amu"}},
 {"i":8288,"m":44,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8289,"m":45,"set":{"s":"ess","a.ax":["sw"]}}],

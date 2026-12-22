@@ -139,7 +139,7 @@
 "71845":{"al":"1, 3"},
 "71846":{"q":"What is the value of sec(arctan(sin(arccos(3/5))))? [secant of arctangent of sin of arccosine of 3/5]"},
 "71858":{"al":"THE PRIME NUMBERS THAT ARE 3 MODULO 4"},
-"71859":{"al":"2, 3"},
+"71859":{"al":"2, 3","q":"Identify all of the following four functions that are multiplicative: 1) f of n equals two times the square-free component of n; 2) f of n equals the product over each prime dividing n, of the multiplicity of that prime; 3) f of n equals the sum of cubes of square-free divisors; 4) f of n equals the sum of cubes of all divisors that are prime"},
 "71862":{"al":"12√2"},
 "71865":{"q":"When solving an inequality, if a function is not uniformly concave or convex across its entire domain, Jensen's inequality may fail. In these cases, it may sometimes be possible to still prove that f(x) ≥ f(a) + f'(a)(x-a) [f of x is greater than or equal to f of a plus f prime of a times the quantity x minus a] for all positive integers x, where a is the mean of all inputs. What is the name for this technique?"},
 "71868":{"al":"2"},

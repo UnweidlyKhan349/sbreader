@@ -681,6 +681,7 @@
 {"i":17615,"m":39,"set":{"s":"math"}},
 {"i":17616,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":17618,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":17617,"m":41,"set":{"q":"Identify all of the following three places where one could find portal systems in the human body: 1) Median eminence of infundibulum; 2) Liver; 3) Circle of willis in the brain."}},
 {"i":17619,"m":43},
 {"i":17620,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":17621,"m":45,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

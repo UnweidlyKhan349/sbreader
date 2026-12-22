@@ -5,8 +5,7 @@
 {"i":49596,"s":"energy","f":"SA","qt":"bonus","n":13,"q":"To obtain fathoms, one would divide feet by what number?","a":{"t":"6"},"pg":6,"x":"Energy trivia left out on December 13, 2026 (owner rule): fathoms from feet, random fact"},
 {"i":49755,"s":"energy","f":"MC","qt":"bonus","n":18,"q":"One tablespoon, which is equivalent to three teaspoons, is also equivalent to","a":{"t":"1/2 fluid ounce","l":"X"},"c":{"W":"1/6 fluid ounce","X":"1/2 fluid ounce","Y":"1 fluid ounce","Z":"2 fluid ounce"},"pg":44,"x":"Energy trivia left out on December 13, 2026 (owner rule): tablespoon in fluid ounces, random fact"},
 {"i":49816,"s":"energy","f":"SA","qt":"tossup","n":24,"q":"What country is referred to by the domain name extension.de?","a":{"t":"GERMANY"},"pg":59,"x":"Energy trivia left out on December 13, 2026 (owner rule): bare country domain fact like .za"},
-{"i":124974,"qt":"tossup","n":26,"s":"energy","f":"SA","q":"What is the name of the space probe that provided a close-up look at three asteroids in 1998 as they crossed Earth's orbit?","a":{"t":"CLEMENTINE"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
-{"i":124975,"qt":"tossup","n":27,"s":"energy","f":"MC","q":"Which of the following is not a valid integer constant?","c":{"W":"521","X":"-32.0","Y":"5,621","Z":"-0"},"a":{"t":"-32.0","l":"X"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"i":124974,"qt":"tossup","n":26,"s":"energy","f":"SA","q":"What is the name of the space probe that provided a close-up look at three asteroids in 1998 as they crossed Earth's orbit?","a":{"t":"CLEMENTINE"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":50}
 ]},
 {"rl": "round05", "r": 5, "u": "https://lebot.djiang.xyz/packets/CSUB/rround05.pdf","q":[
 {"i":49004,"s":"energy","f":"SA","qt":"bonus","n":15,"q":"How many pecks are in a bushel?","a":{"t":"4"},"pg":8,"x":"Energy trivia left out on December 13, 2026 (owner rule): pecks in a bushel, random fact"},
@@ -36,13 +35,9 @@
 {"i":49235,"s":"energy","f":"SA","qt":"tossup","n":7,"q":"What scientist and student of Freud devoted a great deal of study to mythology, religion, alchemy, and astronomy, to form his theory of personality?","a":{"t":"CARL JUNG","ac":["JUNG"]},"pg":4,"x":"Energy trivia left out on December 13, 2026 (owner rule): marked remove by the owner"}
 ]},
 {"rl": "round14", "r": 14, "u": "https://lebot.djiang.xyz/packets/CSUB/rround14.pdf","q":[
-{"i":49384,"s":"chem","f":"MC","qt":"bonus","n":7,"q":"Cellophane is which of the following polymers:","a":{"t":"cellulose acetate","l":"Z"},"c":{"W":"cellulose arylate","X":"nitrocellulose","Y":"colloidon cellulose","Z":"cellulose acetate"},"pg":4,"x":"Cellophane is regenerated cellulose (viscose); none of the choices is correct"},
 {"i":49400,"s":"energy","f":"MC","qt":"bonus","n":15,"q":"A new 2002 USA penny weighs about how many grams:","a":{"t":"2.5","l":"Z"},"c":{"W":"0.5","X":"1.0","Y":"1.5","Z":"2.5"},"pg":8,"x":"Energy trivia left out on December 13, 2026 (owner rule): weight of a 2002 penny, random fact"}
 ]},
 {"rl": "round16", "r": 16, "u": "https://lebot.djiang.xyz/packets/CSUB/rround16.pdf","q":[
 {"i":49486,"s":"energy","f":"MC","qt":"bonus","n":8,"q":"Popular in the early 1990’s, LYNX was a terminal program used primarily for:","a":{"t":"Web surfing","l":"Z"},"c":{"W":"text editing","X":"E-mail","Y":"Telnet","Z":"Web surfing"},"pg":4,"x":"Energy trivia left out on December 13, 2026 (owner rule): LYNX terminal program, random fact"}
-]},
-{"rl": "round17", "r": 17, "u": "https://lebot.djiang.xyz/packets/CSUB/rround17.pdf","q":[
-{"i":49553,"s":"bio","f":"MC","qt":"tossup","n":17,"q":"Which of the following is well-suited for staining nuclear material and most bacterial outer surfaces:","a":{"t":"eosin","l":"Y"},"c":{"W":"methylene blue","X":"crystal violet","Y":"eosin","Z":"safranin"},"pg":9,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]}
 ]

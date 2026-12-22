@@ -393,6 +393,7 @@
 {"i":87385,"m":21},
 {"i":87386,"m":22,"order":["s","f","qt","n","q","a","c"]},
 {"i":87387,"m":24,"order":["s","f","qt","n","q","a","c"]},
+{"i":125058,"m":23,"set":{"q":"According to MO theory, what are the bond orders of PF5?","c.X":"Axial 1/2, Equatorial 1","a.t":"Axial 1/2, Equatorial 1"},"order":["qt","n","s","f","q","c","a"]},
 {"i":87388,"m":25},
 {"i":87389,"m":26},
 {"i":87390,"m":27},

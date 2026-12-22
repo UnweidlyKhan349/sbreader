@@ -498,7 +498,7 @@
 "71014":{"al":"LONDON DISPERSION (ACCEPT: VAN DER WAALS) [GKD]"},
 "71015":{"al":"2 [GKD]"},
 "71016":{"al":"PEP CARBOXYLASE [GKD]"},
-"71017":{"al":"9 [AC]"},
+"71017":{"al":"9 [AC]","q":"A lubricated cantaloupe starts at rest and slides across a floor, experiencing an acceleration, in meters per second squared, of 2t at time t. How far, in meters, does the cantaloupe travel between time t equals 0 and t equals 3?"},
 "71018":{"q":"Davidson HS B Team members are studying the object ESO 577-24 [E-S-O five seventy seven twenty-four]. In the center of this object lies a white dwarf, the only remnant after a red giant ejects its outer layers. ESO 577-24 is an example of what type of object?","c":{"W":"Planetary nebula","X":"Herbig Haro [HER-big HAIR-oh] Object","Y":"Supernova remnant","Z":"Absorption nebula"},"al":"W) PLANETARY NEBULA [EB]"},
 "73645":{"al":"14850 [AKa]"},
 "96428":{"q":"An electron moves at 3.2 × 10^-13 m/s perpendicular to a magnetic field with magnitude of 9.11 × 10^-22 Teslas. What is the radius of the orbit that the electron travels in, in meters and to one significant figure?","al":"2 * 10^-3 [AC]"},

@@ -7,6 +7,7 @@
 "22144":{"al":"X) trifluoromethane"},
 "22145":{"c":{"W":"ꞌAylóꞌchaxnim (eye-lo-chack-nim)","X":"Apollo","Y":"Aten (ah-tin)","Z":"Amor"}},
 "22150":{"al":"laser interferometry (accept: interferometry)"},
+"22157":{"q":"A rocket is launched vertically upward from the ground with an initial velocity of 230 m/s. Assuming g equals 10 m/s^2, calculate the maximum height (in meters) it will reach before falling back to the ground."},
 "22161":{"al":"X) CO-IMMUNOPRECIPITATION"},
 "22165":{"q":"Which of the following is a property of benzene","al":"W) TENDS TO UNDERGO SUBSTITUTION REACTIONS RATHER THAN ADDITION REACTIONS"},
 "22170":{"al":"Work Function (Accept: Ionization Energy)"},
@@ -18,6 +19,7 @@
 "22209":{"al":"X) There is no significant change in gene expression due to the drugs"},
 "22216":{"al":"3,2,1,4"},
 "22218":{"al":"84"},
+"22220":{"c":{"W":"The total area under the curve is 1","X":"It is bell shaped","Y":"It is symmetric about the median","Z":"95% of the data lies between 2 standard deviations from the mean"},"t":"It is symmetric about the median"},
 "22225":{"al":"Pulsar (Accept: Neutron Star, Do not accept: Other types of Neutron Stars)"},
 "22226":{"al":"-9.3"},
 "22230":{"al":"11π/2 (accept 5.5π)"},
@@ -45,7 +47,6 @@
 "22321":{"q":"Firn (pronounced: feern) has what percentage of its composition made up of air?"},
 "22322":{"al":"attrition (do not accept abrasion)"},
 "22324":{"al":"9.6 x 10^-15 N"},
-"22326":{"q":"What is the value of ( + )3? 2 i 2"},
 "22329":{"al":"Short tandem repeats (STRs) (ACCEPT: microsatellite expansions)"},
 "22332":{"al":"W) INCREASE THE CONCENTRATION OF Cu^(2+)"},
 "22336":{"al":"231 Hz"},
@@ -59,5 +60,6 @@
 "22374":{"q":"Scientists at Niskayuna Newtons Lab are researching the various layers of the earth. What is the approximate depth of the Earth’s D'’ (d double prime) layer?"},
 "45190":{"al":"Z"},
 "71060":{"q":"If a multivariate function is defined as f(x, y) = 4sin^2(x)cos(y), evaluate ∇f(x, y) (READ AS: the gradient of f(x, y))"},
-"71072":{"q":"What is the equation of the slant asymptote of f(x) = (x^3 − x^2 + x + 1)/(x^2 + 3x − 1)? (Read as Numerator is open parentheses x3 - x2 + x + 1 close parenthesis, and denominator is open parenthesis x2 + 3x - 1 close parenthesis)"}
+"71072":{"q":"What is the equation of the slant asymptote of f(x) = (x^3 − x^2 + x + 1)/(x^2 + 3x − 1)? (Read as Numerator is open parentheses x3 - x2 + x + 1 close parenthesis, and denominator is open parenthesis x2 + 3x - 1 close parenthesis)"},
+"71074":{"q":"Firn (pronounced: feern) has what percentage of its composition made up of air?"}
 }

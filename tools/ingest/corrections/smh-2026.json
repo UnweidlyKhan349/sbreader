@@ -313,7 +313,8 @@
 {"i":86378,"m":40,"set":{"a.t":"2, 3, 1"}},
 {"i":86379,"m":41,"set":{"a.t":"1, 2"}},
 {"i":86380,"m":42,"set":{"a.t":"Self-supervised learning","a.ac":["SSL"]}},
-{"i":86381,"m":43,"set":{"a.ax":["SQL injection attack","sqli"]}}],
+{"i":86381,"m":43,"set":{"a.ax":["SQL injection attack","sqli"]}},
+{"i":126617,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":23,"q":"What is the value of the sum from n = 1 to infinity of 1/(n(n + 2))?","a":true,"a.t":"3/4"},"order":["qt","n","s","f","q","a"]}],
 [
 {"i":86382,"m":0,"set":{"q":"Which of the following proteins of the phototransduction pathway possesses intrinsic GTPase activity?","c":true,"c.W":"cGMP phosphodiesterase","c.X":"Rhodopsin Kinase","c.Y":"Guanylyl cyclase","c.Z":"Transducin","a.t":"Transducin","a.l":"Z"}},
 {"i":86383,"m":1,"set":{"a.ax":["intercostal muscles"]}},

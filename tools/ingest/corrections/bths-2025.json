@@ -65,6 +65,7 @@
 {"i":43612,"m":19,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43613,"m":20,"set":{"q":"Find the radius and center, respectively, of the circle with the equation x^2+y^2 -12x+4y + 15 = 0"}},
 {"i":43615,"m":22,"set":{"q":"Which problem in astronomy conflicts the assumption of an infinite number of stars with the darkness of the night sky, implying the universe had a beginning?"}},
+{"i":43614,"m":21,"set":{"q":"In a class of 9 students, how many different ways can a teacher split the students into 3 groups of 3, with each group assigned a different project?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43616,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43617,"m":24,"set":{"q":"Which of the following is not a scalar?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45178,"m":25,"set":{"a.t":"It is equal to the work done by an external force to bring them to their current positions"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

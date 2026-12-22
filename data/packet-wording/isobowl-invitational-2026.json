@@ -18,5 +18,5 @@
 "127361":{"al":"2"},
 "127365":{"al":"GRAPHITE"},
 "127368":{"al":"IDEMPOTENT"},
-"127369":{"q":"How many strings of length 8 with each character being 0 or 1 are matched by the regular expression open parenthesis 0|11 (READ: open parenthesis zero, vertical line, one one close parenthesis asterisk) close parenthesis*?","al":"34"}
+"127369":{"q":"How many strings of length 8 with each character being 0 or 1 are matched by the regular expression (0|11)* (READ: open parenthesis zero, vertical line, one one close parenthesis asterisk)?","al":"34"}
 }

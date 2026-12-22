@@ -2,6 +2,7 @@
 "52649":{"q":"Order the following 4 taxonomic levels from broadest to most specific. 1. Class 2. Phylum (read as: fye-lum) 3. Genus 4. Order"},
 "52654":{"q":"Compute the sum of the squares of the roots of x^2 - 2x + 3 (read as: x squared minus 2x plus 3)"},
 "52655":{"al":"sqrt13"},
+"52657":{"q":"A seismometer on the opposite side of the Earth of an earthquake will not detect any p-waves. What process causes this to occur?"},
 "52659":{"q":"Two organisms both have alleles AaBbCcDd (read as: capital A, lowercase a, capital B, lowercase b, etc.) for traits A, B, C, and D. Assuming each organism will pass on exactly one allele for each trait, what is the probability that their first offspring will have alleles AaBBccDD? (read as: capital A, lowercase a, capital B, capital B, etc.)"},
 "52660":{"al":"X) Low pressure and high temperature"},
 "52670":{"q":"The reaction Mg2O3 (s) → Mg (s) + O2 (g) (Read as: Solid Magnesium Oxide yields Solid Magnesium and Gaseous Oxygen) is an example of which type of chemical reaction?"},
@@ -24,7 +25,7 @@
 "52738":{"al":"2 (its prime lol)"},
 "52743":{"al":"Total internal reflection (DO NOT ACCEPT: Reflection)"},
 "52744":{"al":"36/pi"},
-"52745":{"q":"Name all of the following three values of r that would cause r^n to diverge as n approaches infinity. 1. r = -⅔ 2. r = ⅘ + open parentheses ⅕ * i (read as: r equals 4 over 5 plus open parentheses 1 over 5 times i closed parentheses) closed parentheses 3. r = 6/7 - open parentheses 4/7 * i (read as: r equals 6 over 7 minus open parentheses 4 over 7 times i closed parentheses) closed parentheses"},
+"52745":{"q":"Name all of the following three values of r that would cause r^n to diverge as n approaches infinity. 1. r = -⅔ 2. r = ⅘ + (⅕ * i) (read as: r equals 4 over 5 plus open parentheses 1 over 5 times i closed parentheses) 3. r = 6/7 - (4/7 * i) (read as: r equals 6 over 7 minus open parentheses 4 over 7 times i closed parentheses)"},
 "52749":{"q":"The somatosensory cortex is involved in proprioception (read as: pro-pree-oh-cep-shun) and the processing of sensory input. In which of the following lobes of the brain is the somatosensory cortex found?","c":{"W":"frontal","X":"parietal (read as: per-rye-uh-tull)","Y":"temporal","Z":"occipital (read as: ock-sip-it-ull)"},"al":"X) parietal"},
 "52754":{"c":{"W":"sqrt2","X":"sqrt3","Y":"2","Z":"sqrt5"}},
 "52759":{"c":{"W":"Sinoatrial node","X":"Bundle of His","Y":"Atrioventricular node","Z":"Purkinje (read as: per-KIN-jee) fibers"}},
@@ -131,7 +132,6 @@
 "53009":{"q":"Rounded to the nearest tenth, what is the approximate de Broglie (de-BROY) wavelength, in nanometers, of an electron accelerated from rest through a potential difference of 150 volts?"},
 "53011":{"q":"Compute the shortest distance between the graph of x^2+y^2=1 and y=sqrt(45-6x)"},
 "74090":{"c":{"W":"It provides the same reaction pathway with a lower activation energy.","X":"It provides an alternate pathway with a higher activation energy.","Y":"It provides an alternate pathway with a lower activation energy.","Z":"It provides the same reaction pathway with a higher activation energy."}},
-"74091":{"q":"swer King Henry really wants to have a boy. He will have five children, each with an equal chance of being a boy or a girl. What are the chances he will have exactly one boy?"},
 "74521":{"c":{"W":"Elution of the RNA pellet","X":"Isolation of RNA in the aqueous phase","Y":"Denaturation of DNA","Z":"Lysing of the sample cells \\"},"al":"Z) Lysing of the sample cells"},
 "85443":{"al":"1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 3d^10 4p^6 5s^1 (DO NOT ACCEPT: [Kr] 5s1)"}
 }

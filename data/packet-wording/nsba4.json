@@ -235,7 +235,7 @@
 "85764":{"al":"High temperature, low pH"},
 "85765":{"q":"How many real solutions does the equation |x-10|^2 = x (read as: the square of the absolute value of the quantity x minus 10 equals x) have?"},
 "85767":{"q":"A two-level quantum system with energy eigenstates labeled 0 and 1 is in a superposition described by 3|0⟩ - 2i|1⟩ (read as: three times ket zero minus two i times ket 1). If the particle's energy is measured, what is the probability that state 0 is observed?"},
-"85768":{"al":"89/2 (ACCEPT: 44.5 or 44 1/2)"},
+"85768":{"al":"89/2 (ACCEPT: 44.5 or 44 1/2)","q":"What is the sum from n equals 1 to 89 of sine squared of n degrees?"},
 "85772":{"al":"Energy"},
 "85773":{"q":"Identify all of the following three data structures that support first-in first-out behavior: 1) Deque 2) Queue; 3) Stack"},
 "85775":{"al":"Callisto"},

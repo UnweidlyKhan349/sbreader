@@ -186,6 +186,7 @@
 {"i":53191,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":10,"q":"By name or number, rank the following 3 sets by increasing cardinality. 1. The integer factors of the numbers 83, 160 2. All real numbers 3. All integers less than 60","a":true,"a.t":"1, 3, 2"},"order":["s","f","qt","n","q","a"]},
 {"i":53192,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53194,"m":18},
+{"i":53193,"m":17,"set":{"c.W":"Cnidaria"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53195,"m":19,"set":{"a.t":"n = 1, l = 1, m_l = 1","a.l":"Y"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53196,"m":20,"set":{"q":"Rank the following particles by increasing spin: 1. Graviton 2. Higgs boson 3. Photon"}},
 {"i":53197,"m":21,"set":{"a.ac":["Young's experiment","double slit experiment"]}},

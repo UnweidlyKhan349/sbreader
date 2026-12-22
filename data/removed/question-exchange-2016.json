@@ -5,9 +5,6 @@
 {"rl": "Aug 11 · Princeton", "r": null, "u": "https://scibowldb.com/bonus/4627","q":[
 {"i":96120,"s":"bio","f":"SA","qt":"bonus","n":8,"q":"From what vitamin is the electron carrier FAD derived?","a":{"t":"RIBOFLAVIN","ac":["VITAMIN B2"]},"x":"Also asked in NSB Regs, where it is played (question 56621)"}
 ]},
-{"rl": "Aug 11 · Proof", "r": null, "u": "https://scibowldb.com/bonus/4634","q":[
-{"i":95114,"s":"math","f":"MC","qt":"bonus","n":10,"q":"Which of the following digits cannot be the last digit of a power of 4?","c":{"W":"4","X":"1","Y":"2","Z":"6"},"a":{"t":"2","l":"Y"},"x":"Powers of 4 end only in 4 or 6, so both 1 and 2 cannot be the last digit"}
-]},
 {"rl": "Aug 11 · WWP South", "r": null, "u": "https://scibowldb.com/bonus/4647","q":[
 {"i":95138,"s":"energy","f":"SA","qt":"bonus","n":11,"q":"What is the difference between the reactor vessels of pressurized water reactor and a boiling water reactor?","a":{"t":"The water boils in the reactor vessel of a boiling water reactor while it doesn’t boil in the pressurized water reactor (the hot water generates steam in a steam vessel).","ac":["WATER BOILS IN THE BWR REACTOR VESSEL BUT NOT IN THE PWR","IN A BOILING WATER REACTOR THE WATER BOILS IN THE REACTOR VESSEL"],"ax":["IN A BOILING WATER REACTOR THE WATER BOILS IN THE REACTOR VESSEL","PWR WATER IS PRESSURIZED SO IT DOES NOT BOIL; BWR WATER BOILS","BWR MAKES STEAM IN THE REACTOR VESSEL; PWR DOES NOT","WATER BOILS IN A BWR VESSEL BUT NOT IN A PWR VESSEL"]},"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): difference in words"}
 ]},
@@ -106,9 +103,6 @@
 ]},
 {"rl": "Stuy Math", "r": null, "u": "https://scibowldb.com/tossup/5161","q":[
 {"i":96253,"s":"math","f":"SA","qt":"tossup","n":62,"q":"What is the volume of a sphere of radius \"R\"?","a":{"t":"(4/3)πR^3","ac":["4/3 π R^3"]},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 92126)"}
-]},
-{"rl": "Stuy Math", "r": null, "u": "https://scibowldb.com/tossup/5177","q":[
-{"i":95958,"s":"math","f":"SA","qt":"tossup","n":90,"q":"In Triangle ABC the angle bisector of A intersects BC at D. Given AB=9, AC=21, and DB=15, compute DC.","a":{"t":"35"},"x":"Sides 9 and 21 cannot meet BC = 15+35 = 50 so the triangle does not exist"}
 ]},
 {"rl": "Stuy Math", "r": null, "u": "https://scibowldb.com/tossup/5156","q":[
 {"i":123262,"qt":"tossup","n":92,"s":"math","f":"MC","q":"Given two attempts, what is the probability in a ratio of getting a multiple choice question correct, if there are 5 choices?","c":{"W":"1:3","X":"1:4","Y":"2:3","Z":"2:4"},"a":{"t":"2:3","l":"Y"},"x":"Also asked in Stuyvesant Question Bank, where it is played (question 99682)"}

@@ -214,6 +214,7 @@
 {"i":44508,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":7,"q":"Star A and Star B follow circular orbits in a binary star system. It is observed that Star A has a distance of 2 AU from the barycenter while Star B has a distance of 6 AU from the barycenter. Given that the orbital period of this binary star system is 4 years, what are the masses of Star A and Star B in solar masses, respectively?","a":true,"a.t":"24 and 8","a.ac":["24 and 8 solar masses"]},"order":["s","f","qt","n","q","a"]},
 {"i":44509,"m":8,"set":{"a.ax":["klippen"]}},
 {"i":44511,"m":10},
+{"i":44510,"m":9,"set":{"q":"A hypothetical river forms the shape of the letter “Z” when viewed from above, running along the top side, a diagonal, and the bottom side of a square. To two significant figures, what is the river’s sinuosity?"}},
 {"i":44512,"m":11},
 {"i":44513,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":10,"q":"What theorem states that all black hole solutions of the Einstein-Maxwell equations can be defined solely by their mass, charge, and angular momentum?","a":true,"a.t":"No-hair theorem"},"order":["s","f","qt","n","q","a"]},
 {"i":44514,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":10,"q":"Identify all of the following three statements that are TRUE regarding stellar types: 1) O-type stars have the lowest average temperature; 2) A-type stars typically have the strongest Balmer lines; 3) G-type stars typically have strong ionized calcium lines.","a":true,"a.t":"2 and 3"},"order":["s","f","qt","n","q","a"]},

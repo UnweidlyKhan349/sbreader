@@ -177,6 +177,7 @@
 {"i":35062,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35063,"m":32},
 {"i":45198,"m":34,"set":{"f":"SA","q":"In an analogous reaction to cyclic acetal formation, a ketone can be converted to a dithioacetal. Deprotonation of this dithioacetal reverses the electrophilic carbonyl to a nucleophilic thioacyl anion. What term describes this polarity reversal?"}},
+{"i":35064,"m":33,"set":{"q":"Aprameya connects a 12 Ohm resistor, 4 Farad capacitor, and 9 Henry inductor in series to a 6 Volt AC source. To two significant figures, what angular frequency maximizes the current amplitude through the resistor?"}},
 {"i":35065,"m":35},
 {"i":35066,"m":36},
 {"i":35067,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

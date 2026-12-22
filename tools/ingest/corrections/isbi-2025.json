@@ -70,7 +70,7 @@
 {"i":10971,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":14,"q":"Which of the following gases has the highest rate of effusion under identical conditions, according to Graham’s Law?","c":true,"c.W":"Oxygen","c.X":"Carbon dioxide","c.Y":"Nitrogen","c.Z":"Helium","a":true,"a.t":"Helium","a.l":"Z","pg":8},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":10972,"m":15,"set":{"c.X":"Volume decreases as pressure increases","c.Y":"Pressure is inversely proportional to temperature","c.Z":"Volume is directly proportional to pressure","a.t":"Volume decreases as pressure increases"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10973,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":10974,"m":17,"set":{"a.t":"POLYNOMIAL","a.ac":["POLYNOMIAL TIME"]}},
+{"i":10974,"m":17,"set":{"q":"A famous millennium prize problem is whether P = NP. What does the P stand for?","a.t":"POLYNOMIAL","a.ac":["POLYNOMIAL TIME"]}},
 {"i":10975,"m":18},
 {"i":10976,"m":19,"set":{"a.ax":["h"]}},
 {"i":10977,"m":20},
@@ -98,6 +98,7 @@
 {"i":11000,"m":2,"set":{"s":"math"}},
 {"i":11001,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11003,"m":5,"set":{"a.t":"The best topological sort algorithms operate in log-linear time"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":11002,"m":4,"set":{"a.t":"I ONLY"}},
 {"i":11004,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":22,"q":"Google's PageRank assigns weights to webpages based on the weights of their connections, updates the weights for the links between the webpages based on this, and repeats many times. PageRank can be re-expressed as which of the following?","c":true,"c.W":"Solving a differential equation","c.X":"Finding the determinant of a matrix","c.Y":"Finding the roots of a polynomial","c.Z":"Finding the eigenvalues of a matrix","a":true,"a.t":"Finding the eigenvalues of a matrix","a.l":"Z","pg":12},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":11005,"m":6}],
 [
@@ -106,6 +107,7 @@
 {"i":11009,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11010,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":16,"q":"OpenAI's o1 model is able to reason step-by-step using what mechanism, involving reinforcement learning and self-prompting?","a":true,"a.t":"CoT","a.ac":["Chain-Of-Thought"],"pg":9},"order":["s","f","qt","n","q","a","pg"]},
 {"i":11012,"m":-1,"set":{"s":"energy","f":"MC","qt":"tossup","n":22,"q":"Which of the following best describes the function of a graph attention layer, or GAT?","c":true,"c.W":"Nodes iteratively update features through message passing","c.X":"A convolution is run in the graph spectral domain","c.Y":"Nodes attend to all other nodes","c.Z":"Nodes attend to their neighbors","a":true,"a.t":"Nodes attend to their neighbors","a.l":"Z","pg":12},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":44250,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":20,"q":"Acetic acid has a pKa of 4.76. If a buffer solution contains 0.2 M acetic acid and 0.3 M sodium acetate, what is the pH of the solution?","c":true,"c.W":"4.23","c.X":"4.78","c.Y":"4.94","c.Z":"5.49","a":true,"a.t":"4.94","a.l":"Y","pg":11},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":11013,"m":5}],
 [
 {"i":44084,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":3,"q":"Identify all of the following four macromolecule classes that contain significant amounts of sulfur: I. Proteins; II. Carbohydrates; III. Lipids; IV. Nucleic Acids","a":true,"a.t":"I only","pg":2},"order":["s","f","qt","n","q","a","pg"]},
@@ -281,6 +283,7 @@
 {"i":44251,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":21,"q":"Identify all of the following three processes that significantly rely on calcium ions: I. Skeletal muscle contraction; II. Cortical reaction; III. Long-term potentiation","a":true,"a.t":"ALL","pg":11},"order":["s","f","qt","n","q","a","pg"]},
 {"i":44252,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":21,"q":"Which enzyme is the only enzyme present in both the citric acid cycle and the electron transport chain?","c":true,"c.W":"Succinate Dehydrogenase","c.X":"Aconitase","c.Y":"Fumarase","c.Z":"Citrate Synthase","a":true,"a.t":"Succinate Dehydrogenase","a.l":"W","pg":11},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":44254,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":23,"q":"Underwater curtains are being proposed as a climate change prevention method by preventing the upwelling of warm water underneath glaciers. Warm water upwelling is particularly dangerous because it pushes what line on a glacier back, significantly decreasing its structural stability?","a":true,"a.t":"GROUNDING LINE","pg":12},"order":["s","f","qt","n","q","a","pg"]},
+{"i":44253,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":23,"q":"Zircon crystals are particularly useful in geologic dating due to their extremely old age. What are the two primary parent isotopes used in radiometrically dating zircon crystals?","a":true,"a.t":"URANIUM-235 and URANIUM-238","pg":12},"order":["s","f","qt","n","q","a","pg"]},
 {"i":44255,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":24,"q":"What is the closest integer to (2 + √2)^2?","a":true,"a.t":"12","pg":13},"order":["s","f","qt","n","q","a","pg"]},
 {"i":44256,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":24,"q":"What is the expected number of times you have to flip a coin to get 2 heads in a row?","a":true,"a.t":"6","pg":13},"order":["s","f","qt","n","q","a","pg"]}],
 [

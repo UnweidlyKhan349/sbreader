@@ -374,7 +374,7 @@
 {"i":49145,"m":21,"set":{"a.t":"DRY WOOD, PURE WATER, STEEL, ALUMINUM"}},
 {"i":49146,"m":22},
 {"i":49147,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":95017,"m":24,"set":{"q":"An angle measures π/4 radians. In radians and degrees, how much is half the angle?","a.t":"π/8 AND 22.5°","a.ax":["π/8 RADIANS AND 22.5 DEGREES"]},"del":["pg"]},
+{"i":95017,"m":24,"set":{"q":"An angle measures π/4 radians. In radians and degrees, how much is half the angle?","a.t":"π/8 AND 22.5°","a.ax":["π/8 RADIANS AND 22.5 DEGREES"]}},
 {"i":49148,"m":25},
 {"i":49149,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49150,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -617,6 +617,7 @@
 {"i":49382,"m":11},
 {"i":49383,"m":12,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49385,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":49384,"m":13,"set":{"s":"chem","c.Z":"regenerated cellulose","a.t":"regenerated cellulose"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49386,"m":15,"set":{"a.ax":["network interface controller"]}},
 {"i":49387,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49388,"m":17},
@@ -786,6 +787,7 @@
 {"i":49551,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49552,"m":31,"set":{"c.Z":"link"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49554,"m":33,"set":{"a.ax":["oxaloacetate, citrate, alpha-ketoglutarate, succinyl-CoA"]}},
+{"i":49553,"m":32,"set":{"q":"Which of the following is NOT well-suited for staining nuclear material and most bacterial outer surfaces:"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49555,"m":34,"set":{"q":"What principle, enunciated in 1927, was to that date the most direct challenge to the deterministic nature of the universe?","a.t":"HEISENBERG'S UNCERTAINTY PRINCIPLE"},"del":["a.ac"]},
 {"i":49556,"m":35,"set":{"a.ac":["URANIUM-238, URANIUM-235, THORIUM-232"],"a.ax":["U238, U235, Th232"]}},
 {"i":49557,"m":36},
@@ -1093,7 +1095,7 @@
 {"i":49902,"m":332,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49951,"m":381,"set":{"a.t":"convection of gas in the region under the photosphere"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50001,"m":431},
-{"i":85952,"m":32,"set":{"q":"Heat is:"},"del":["pg"],"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":85952,"m":32,"set":{"q":"Heat is:"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49603,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49653,"m":83,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49703,"m":133},
@@ -1244,7 +1246,8 @@
 {"i":49869,"m":299},
 {"i":49919,"m":349,"set":{"a.t":"PAHOEHOE","a.ax":["pahoehoe lava"]}},
 {"i":49968,"m":398,"set":{"s":"ess","a.ax":["fjord"]}},
-{"i":50018,"m":448,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":50018,"m":448,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":124975,"m":264,"set":{"n":27,"c.Y":"5621","c.Z":"-0","a.t":"-32.0"},"order":["qt","n","s","f","q","c","a","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":50019,"m":0},
 {"i":50069,"m":50,"set":{"f":"SA","a.ax":["stoichiometric coefficient"]}},
@@ -1639,5 +1642,5 @@
 {"i":50318,"m":299,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50368,"m":349,"set":{"c.Z":"electric shock"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50418,"m":399,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":124976,"m":310,"set":{"n":26,"a.t":"AVOGADRO","a.ax":["Avogadro's hypothesis","Avogadro's law"]},"del":["pg"],"order":["qt","n","s","f","q","a"]}]
+{"i":124976,"m":310,"set":{"n":26,"a.t":"AVOGADRO","a.ax":["Avogadro's hypothesis","Avogadro's law"]},"order":["qt","n","s","f","q","a","pg"]}]
 ]

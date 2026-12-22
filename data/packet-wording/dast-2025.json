@@ -67,6 +67,7 @@
 "32731":{"al":"PHENOCRYSTS [SP]"},
 "32732":{"al":"Z [SP]"},
 "32734":{"al":"4.9, 4.9 meters per second squared."},
+"32735":{"c":{"W":"Poisson bracket","X":"Laplace transformation","Y":"Fourier transform","Z":"Partial differential decomposition"}},
 "32736":{"q":"Which of the following is the Laplace transform of the function f of t equals e raised to the power of open parentheses, 4 times t, close parentheses.","c":{"W":"One over open parenthesis s minus 4 close parenthesis","X":"One over open parenthesis s minus 16 close parenthesis","Y":"One over open parenthesis 4 times s close parenthesis","Z":"One over open parenthesis 16 times s close parenthesis"}},
 "32737":{"al":"BELL–EVANS–POLANYI PRINCIPLE (ACCEPT: EVANS–POLANYI PRINCIPLE)"},
 "32738":{"al":"SUBLINGUAL (DO NOT ACCEPT: SUBLINGUAL AND INTRINSIC)"},
@@ -92,6 +93,7 @@
 "32774":{"al":"Frequency and Intensity, 1 and 4"},
 "32776":{"c":{"W":"Osmophiles - high osmotic pressure","X":"Piezophiles - low temperature","Y":"Xerophiles - low humidity","Z":"Radiophiles - high radiation"},"al":"X) PIEZOPHILES - LOW TEMPERATURE"},
 "32779":{"al":"X) 12 HOURS [SP]"},
+"32781":{"q":"How many sigma and pi bonds, respectively, are there in the chemical compound C6H10?","t":"14 Sigma bonds, 2 pi bonds"},
 "32782":{"q":"What is the period of the function f of x equals cosine of 3 times x plus sine of 6 times x?","al":"2pi/3"},
 "32783":{"al":"Gradient"},
 "32784":{"q":"A new species arises as an allopolyploid from humans and chimpanzees, who have a diploid chromosome number of 46 and 48. What is the diploid number for the human-chimpanzee?"},
@@ -147,7 +149,7 @@
 "32897":{"al":"GRAVITY [SP]"},
 "32900":{"q":"The cross product of the two vectors open parenthesis, a comma 2 comma 0, close parenthesis and open parenthesis, 8 comma a comma 0 close parenthesis is the null vector. What is the product of all possible values of a?"},
 "32904":{"al":"1 AND 3 (SUCCINYL-COA AND OXALOACETATE)"},
-"32909":{"al":"-0.5 Hz (1/s)"},
+"32909":{"al":"-0.5 Hz (1/s)","q":"In a first order reaction, the concentration of reactant A at t = 0 seconds is 1 molar. At t = 2 seconds, the concentration of A is 2.7 molar. What is the value of rate constant with appropriate units to the nearest 10th?"},
 "32911":{"al":"c or Speed of Light"},
 "32914":{"q":"Which of the following drainage patterns is often formed where water drains from all directions into a central basin","al":"W) CENTRIPETAL [SP]"},
 "32915":{"al":"Z) WOLF-RAYET [SP]"},
@@ -210,7 +212,7 @@
 "33010":{"q":"The efficiency of a Carnot Engine changes from 40% to 60%. How much does the temperature of the source change when temperature of heat sink is 123 celsius rounded to the nearest 10 degrees","al":"80"},
 "33013":{"al":"POISEUILLE’S LAW (Accept: Hagen-Poiseuille's Equation)"},
 "33014":{"al":"ROOT CAP, CORTEX, PERICYCLE, STELE (3, 4, 1, 2)"},
-"33018":{"q":"What is the volume of the solid obtained by rotating the graph of y equals 2 over x plus 1 around the x-axis?","al":"4pi"},
+"33018":{"q":"What is the volume of the solid obtained by rotating the graph of y equals 2 over (x plus 1) around the x-axis?","al":"4pi"},
 "33019":{"al":"1+sqrt2"},
 "33020":{"al":"Z) WIND [SP]"},
 "33021":{"al":"Halocline [SP]"},
@@ -253,5 +255,6 @@
 "70438":{"al":"INSTABILITY STRIP [SP]"},
 "70440":{"al":"1/(M*s) (read as: 1 over molar seconds, or inverse molar times inverse seconds, etc) (Accept: Hz/M or any other equivalent unit)"},
 "70441":{"al":"Rate-determining Step"},
-"123406":{"q":"The Tolman–Oppenheimer–Volkoff limit, or TOV limit, denotes the maximum mass a cold, non-rotating neutron star can have. One of the steps in calculating the TOV limit is finding the pressure needed to resist gravity. What theorem relates the average total kinetic energy of a system of particles bound by gravity to its potential energy, which finds the pressure needed to resist gravity?","al":"VIRIAL THEOREM [SP]"}
+"123406":{"q":"The Tolman–Oppenheimer–Volkoff limit, or TOV limit, denotes the maximum mass a cold, non-rotating neutron star can have. One of the steps in calculating the TOV limit is finding the pressure needed to resist gravity. What theorem relates the average total kinetic energy of a system of particles bound by gravity to its potential energy, which finds the pressure needed to resist gravity?","al":"VIRIAL THEOREM [SP]"},
+"125033":{"c":{"W":"Flame cells - freshwater flatworm","X":"Malpighian Tubules - black widow","Y":"Nephridia - earthworms","Z":"Antennal gland - grass shrimp"},"t":"Malpighian Tubules - black widow"}
 }

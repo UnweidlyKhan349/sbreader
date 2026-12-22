@@ -50,7 +50,7 @@
 {"i":8562,"m":39,"set":{"a.t":"4√5"}},
 {"i":8563,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":25,"q":"On an isobaric map, contour lines connect points with an equal value of what quantity?","a":true,"a.t":"Elevation","a.ac":["Height"],"pg":19},"order":["s","f","qt","n","q","a","pg"]},
 {"i":8564,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":25,"q":"Order the following variable stars by decreasing average pulsation period: 1) RR Lyrae 2) Cepheid 3) Mira","a":true,"a.t":"3, 2, 1","pg":20},"order":["s","f","qt","n","q","a","pg"]},
-{"i":125046,"m":14,"set":{"n":26,"q":"The point (2, 3, 4) is rotated 90 degrees counterclockwise in the yz-plane, and then reflected across the y-axis. What are the coordinates of the resulting point?","a.t":"(-2, -4, -3)"},"del":["pg"],"order":["qt","n","s","f","q","a"]}],
+{"i":125046,"m":14,"set":{"n":26,"q":"The point (2, 3, 4) is rotated 90 degrees counterclockwise in the yz-plane, and then reflected across the y-axis. What are the coordinates of the resulting point?","a.t":"(-2, -4, -3)"},"order":["qt","n","s","f","q","a","pg"]}],
 [
 {"i":53572,"m":0,"set":{"q":"The IR spectrum of SnCl2 exhibits absorptions at 352, 334, and 120 cm^(−1) . What shape does this data suggest for the molecule?"}},
 {"i":8566,"m":1,"set":{"q":"Which of the following reaction mechanisms is observed in the reaction between benzene and chlorine gas in the presence of a ferric chloride catalyst?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -154,6 +154,7 @@
 {"i":8662,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":8664,"m":1,"set":{"q":"Which of the following four options correctly identifies the highest occupied d orbital in the square planar complex Pt(CN)4^(2−)?","c.W":"d_(z^2)","c.X":"d_(x^2−y^2)","c.Y":"d_xy","c.Z":"d_xz","a.t":"d_xy"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":8663,"m":0,"set":{"q":"Which of the following functional groups is found in the product formed when pyrrolidine reacts with cyclohexanone in an acidic solution?","c.Y":"Acetal"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":53590,"m":2,"set":{"q":"A particle moving in 3D space experiences simple harmonic motion in the x, y, and z directions. If the oscillations in all three directions are perfectly in phase, which of the following best describes the shape of the particle’s trajectory?","a.t":"Linear"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8666,"m":3,"set":{"q":"Advai, who weighs 50 kg, stands at one end of a 90 meter long boat of mass 100 kg in a lake. He starts running at a speed of 8 m/s with respect to still water towards the opposite end of the boat. Assuming drag is negligible, how many seconds does it take him to fall off the edge of the boat?","a.t":"7.5"}},
 {"i":8667,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":3,"q":"Which of the following best describes the shape of the thalweg in a meandering river?","c":true,"c.W":"It curves away from both cut banks and point bars","c.X":"It curves away from cut banks and curves towards point bars","c.Y":"It curves towards cut banks and curves away from point bars","c.Z":"It curves towards both cut banks and point bars","a":true,"a.t":"It curves towards cut banks and curves away from point bars","a.l":"Y","pg":4},"order":["s","f","qt","n","q","a","c","pg"]},
@@ -274,6 +275,7 @@
 {"i":8774,"m":12,"set":{"q":"What is the derivative with respect to x of the integral from x to x^2 of ln t dt at x = e?","a.t":"4e − 1"}},
 {"i":53610,"m":13,"set":{"q":"The Mandelbrot set consists of all complex numbers c such that the sequence obtained by repeatedly applying the transformation f(z) = z^2 + c to the number 0 remains bounded. Select ALL of the following numbers that are contained in the Mandelbrot set: 1) 1 2) i 3) -2 4) − 3/4","a.t":"2, 3, 4","a.ax":["i, -2, and -3/4"]}},
 {"i":53611,"m":15,"set":{"f":"SA","q":"While performing an ELISA, Selena accidentally adds betamercaptoethanol to an antibody solution. If she runs a Western blot on this sample, which of the following will be observed? 1) 2 bands of equal intensity 2) 3 bands of equal intensity 3) 2 bands of different intensity 4) 3 bands of different intensity","a.t":"2 bands of equal intensity"}},
+{"i":8776,"m":14,"set":{"q":"African lungfishes live in ponds that can dry up during the summer. When this happens, they enter what specific state of low metabolic rate?"},"del":["a.rj"]},
 {"i":8777,"m":16,"set":{"a.ax":["alpha-nitropyrrole"]}},
 {"i":8778,"m":17,"set":{"q":"When benzyl alcohol is reacted with hydrochloric acid, triphenylphosphine, and diethyl azodicarboxylate, what is the resulting product?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8779,"m":18,"set":{"a.t":"2, 3, 1"}},
@@ -402,7 +404,9 @@
 {"i":8896,"m":34,"set":{"q":"An object is dropped from rest at a very high height h ≫ R, where R is the radius of the Earth. Which of the following is closest to the ratio of the time it takes to hit the ground to the period of a circular orbit at that same height?","c.W":"1/4","c.X":"1/2","c.Y":"√2/4","c.Z":"√2/8","a.t":"√2/8"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8897,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":23,"q":"Identify all of the following four attributes that accurately describe cold-core rings: 1) Warm 2) Shallow 3) Rotating clockwise 4) Zone of downwelling","a":true,"a.t":"None","pg":19},"order":["s","f","qt","n","q","a","pg"]},
 {"i":8898,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":23,"q":"Order the following three lava types by increasing average viscosity: 1) Carbonatitic 2) Kimberlitic 3) Basaltic","a":true,"a.t":"1, 2, 3","pg":20},"order":["s","f","qt","n","q","a","pg"]},
+{"i":53625,"m":35,"set":{"c.X":"65","a.t":"65"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8901,"m":37,"set":{"q":"Activation-induced cytidine deaminase is responsible for immunoglobulin class switching in plasma cells. Production of which of the following isotypes would be unaffected under AID knockout?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":8900,"m":36,"set":{"c.Y":"Double torus","a.t":"Torus"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8902,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":25,"q":"Advaith uses a cell-free system to synthesize a peptide with sequence MOP-URI. Answer the following two questions about this peptide: 1) Identify all of the following three NMR techniques that may be used to study the structure of this peptide: 1) ^(77)Se-NMR 2) ^(31)P-NMR 3) ^(33)S-NMR 2) Which of the following modifications can this peptide undergo? W) Methylation X) Ubiquitination Y) Phosphorylation Z) Glycosylation","a":true,"a.t":"1) 1 and 3; 2) W) Methylation","pg":22},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":8903,"m":0,"set":{"a.t":"Malpighian Tubules"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -469,6 +473,7 @@
 {"i":8961,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":10,"q":"While analyzing the chemical composition of a particular igneous rock, Advai finds that it contains 0.3% P2O5. The presence of what mineral is most likely responsible for this chemical signature?","a":true,"a.t":"Apatite","pg":9},"order":["s","f","qt","n","q","a","pg"]},
 {"i":8962,"m":16},
 {"i":8964,"m":18,"set":{"a.t":"30"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":8963,"m":17,"set":{"c.Y":"30","a.t":"30"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8965,"m":19,"set":{"q":"A ball is thrown upward from the top of a 20.0 m high building with an initial speed of 15.0 m/s. How long does it take to hit the ground in seconds, assuming g = 10 m/s^2?","a.t":"4"}},
 {"i":8966,"m":20,"set":{"q":"Which of the following molecules is least stable under standard conditions?","c.W":"BF3","c.X":"NF3","c.Y":"PF5","c.Z":"NF5","a.t":"NF5"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8967,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":13,"q":"Which of the following would not adopt a linear molecular geometry as predicted by VSEPR theory?","c":true,"c.W":"Hydrogen cyanide","c.X":"Carbon dioxide","c.Y":"Water","c.Z":"Nitrogen gas","a":true,"a.t":"Water","a.l":"Y","pg":12},"order":["s","f","qt","n","q","a","c","pg"]},

@@ -332,7 +332,7 @@
 {"i":42732,"m":45}],
 [
 {"i":42733,"m":0,"set":{"q":"The three Pauli matrices satisfy σ_x σ_y = Aσ_z, where A is a scalar constant. What is A?"}},
-{"i":42734,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":42734,"m":1,"set":{"q":"A system is described by the Lagrangian ẋ^2 + ẏ^2 + αx + βy^2, where α and β are positive constants. Which of the following shapes describes the movement of a particle within this system?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42735,"m":2,"set":{"s":"bio","q":"Scientists at Johns Hopkins University’s Barrick Lab are studying the thermodynamics of transmembrane protein folding. When a transmembrane protein folds into an organized structure with its hydrophobic residues buried in the interior, how do the entropies of the protein and the surrounding water molecules change, respectively?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42736,"m":3,"set":{"q":"Researchers at the Stanford Institute for Human- Centered Artificial Intelligence are determining new ways to deconstruct model activations into individual vectors representing human-interpretable concepts. Their methods improve upon what common type of neural network used for this purpose, which learns compressed representations of data by enforcing that very few neurons activate at any given point?","a.ax":["SAE"]}},
 {"i":42737,"m":4,"set":{"a.ac":["Dihydropyridine channels","DHP channels"],"a.ax":["L-type calcium channels","L-type voltage-gated calcium channels"],"a.rj":["Dihydropyridine receptors"]}},
@@ -351,6 +351,7 @@
 {"i":42747,"m":17,"set":{"a.t":"2√13"}},
 {"i":42748,"m":18},
 {"i":42750,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":42749,"m":19,"set":{"c.W":"Silver chloride"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42751,"m":21,"set":{"a.t":"M^(4/5)"}},
 {"i":42752,"m":22,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42753,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

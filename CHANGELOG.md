@@ -544,3 +544,6 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Grading: the number in front of a variable, √ or π no longer passes for the whole answer (`90` for `90 x^3`), and a number with a unit has to be the right size in that unit (`3700 pascals` is wrong for `3.7 × 10^6 PASCALS`).
 - Set and packet pages show each packet's whole text, for played and unplayed questions: its subject, choice letters and answer line exactly as printed, with writers' tags, notes and solutions. Only obvious typos, formatting and lost symbols are repaired.
 - 1,402 packet links that opened a whole folder, an unreadable file or the wrong page now open the packet at the question.
+- 969 more questions to play: questions left out as wrong, unreadable or copies are back with a fix (a wrong key corrected, a missing word, formula or symbol put back), and two picture questions from Mira Loma's packets are new. 33 went out: practice-set copies, 111508 and 114400.
+- Every question, played or not, now has a link to its source: 775 unplayed ones had none. About 2,500 more links open their packet at the question's page.
+- About 100 questions still read math aloud or kept a leftover "Is it" or reading guide; they are written like the rest now.

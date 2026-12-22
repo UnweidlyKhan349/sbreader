@@ -132,7 +132,7 @@
 "48690":{"al":"W) HIGH AMP CONCENTRATION"},
 "48691":{"al":"I, II [AE]"},
 "48692":{"al":"I, III, II [AE]"},
-"48693":{"al":"X) x^3 + 8 [RE]"},
+"48693":{"al":"X) x^3 + 8 [RE]","c":{"W":"x^2 + 4","X":"x^3 + 8","Y":"x^4 + 16","Z":"x^5 + 32"}},
 "48694":{"al":"1523 [RE]"},
 "48695":{"al":"CHERENKOV RADIATION [RE]"},
 "48696":{"al":"Y) NEGATIVE Z, 1000 [RE]"},
@@ -261,6 +261,6 @@
 "71139":{"al":"1/5 [RE]"},
 "71140":{"al":"Y) LARGE ISLAND, ClOSE TO THE MAINLAND"},
 "71141":{"q":"Brennan has a rare disorder in which his pancreas is no longer able to produce enzymes. Identify all of the four following macromolecules which would have impaired digestion: I - Carbohydrates, II - Proteins, III - Nucleic Acids, IV - Fats"},
-"125060":{"al":"MARS, JUPITER [AE]"},
+"125060":{"al":"MARS, JUPITER [AE]","q":"The gravitational influence of what two planets cause the Kirkwood Gaps?"},
 "126648":{"al":"W) HNO4 [RE]"}
 }

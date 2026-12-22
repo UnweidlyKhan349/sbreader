@@ -216,6 +216,7 @@
 {"i":87974,"m":15},
 {"i":87975,"m":16,"set":{"a.t":"H2S2O7","a.ax":["H2SO4.SO3"]}},
 {"i":87976,"m":18},
+{"i":125556,"m":17,"set":{"c.Y":"The reaction between hydrogen gas and chlorine gas to form gaseous hydrogen chloride","c.Z":"The reaction between nitrogen gas and oxygen gas to form nitrogen dioxide","a.t":"The reaction between nitrogen gas and oxygen gas to form nitrogen dioxide"},"order":["qt","n","s","f","q","c","a"]},
 {"i":87977,"m":19},
 {"i":87978,"m":20},
 {"i":87979,"m":21,"set":{"c.W":"t_2g^4 e_g^0","c.X":"t_2g^4 e_g^1","c.Y":"t_2g^4 e_g^2","c.Z":"t_2g^4 e_g^3","a.t":"t_2g^4 e_g^0"}},
@@ -268,6 +269,7 @@
 [
 {"i":88025,"m":0},
 {"i":88026,"m":2,"set":{"a.ax":["1,1-elimination"]}},
+{"i":125558,"m":1,"set":{"q":"The energy of the dipole-dipole interaction between two molecules held in fixed orientations is proportional to the distance between the molecules raised to what power?"},"order":["qt","n","s","f","q","c","a"]},
 {"i":88027,"m":3,"set":{"a.ax":["HCHO"]}},
 {"i":88028,"m":4},
 {"i":88029,"m":5},

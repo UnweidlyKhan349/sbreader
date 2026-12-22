@@ -122,6 +122,10 @@ def packet_key(r):
 def write_removed(ts, recs):
     """One tournament's removed file, in the bank's layout: packets (rl, r, u)
     holding their questions under q, one question a line."""
+    path = os.path.join(ROOT, 'data/removed', ts + '.json')
+    if not recs:  # every question is played again: no file
+        if os.path.exists(path): os.remove(path)
+        return
     recs = sorted(recs, key=packet_key)
     packets = []
     for r in recs:
@@ -136,7 +140,6 @@ def write_removed(ts, recs):
         lines.append(',\n'.join(json.dumps(q, ensure_ascii=False, separators=(',', ':')) for q in qs))
         lines.append(']}' + (',' if pi < len(packets) - 1 else ''))
     lines.append(']')
-    path = os.path.join(ROOT, 'data/removed', ts + '.json')
     open(path, 'w').write('\n'.join(lines) + '\n')
     json.load(open(path))
 

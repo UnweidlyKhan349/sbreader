@@ -109,7 +109,7 @@
 "26972":{"al":"Y) IT IS GREATER THAN THE MOLAR HEAT CAPACITY OF WATER"},
 "26973":{"q":"Rank the following four molecules in terms of increasing dipole moment: 1) Ammonia; 2) Water; 3) Hydrofluoric acid."},
 "26974":{"al":"1 AND 2"},
-"26980":{"q":"Which of the following phyla does NOT belong to the clade lophotrochozoa [low-pho-troh-show-ZOH-uh]?","al":"W) ARTHROPODA"},
+"26980":{"q":"Which of the following phyla does NOT belong to the clade lophotrochozoa [low-pho-troh-show-ZOH-uh]?","al":"W) ARTHROPODA","c":{"W":"Arthropoda","X":"Mollusca","Y":"Nematoda","Z":"Platyhelminthes"}},
 "26984":{"c":{"W":"Sine of t","X":"Cosine of t","Y":"Tangent of t","Z":"Secant of t"},"al":"X) COSINE OF t"},
 "26987":{"c":{"W":"Coronal gas","X":"Molecular clouds","Y":"HI [H-one] regions","Z":"Intercloud medium"},"al":"X) MOLECULAR CLOUDS"},
 "26989":{"al":"W) K IS GREATER THAN 1 AND DELTA G IS LESS THAN 0"},

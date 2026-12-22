@@ -379,7 +379,7 @@
 {"i":127046,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"Where in the cell does glycolysis, the first stage of aerobic respiration, occur?","a":{"t":"Cytoplasm","ac":["Cytosol"]}},
 {"i":127047,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"The process of crossing over is most likely to occur in which of the following types of cells?","a":{"t":"Oocyte","l":"W"},"c":{"W":"Oocyte","X":"Hepatocyte","Y":"Skin cell","Z":"Muscle cell"}},
 {"i":127048,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"What is the azimuthal, or angular momentum, quantum number of the outermost electron of the sodium ion?","a":{"t":"1"}},
-{"i":127049,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"What series of spectral lines is formed when electrons of the ground state hydrogen atom with n greater than 3 jump to the n equals 3 energy level?","a":{"t":"Paschen"}},
+{"i":127049,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"What series of spectral lines is formed when electrons of the ground state hydrogen atom with n greater than 3 jump to the n = 3 energy level?","a":{"t":"Paschen"}},
 {"i":127050,"s":"phys","f":"SA","qt":"tossup","n":3,"q":"Beyond the critical angle, light can no longer refract, instead creating what specific phenomenon?","a":{"t":"Total Internal Reflection","rj":["Reflection"]}},
 {"i":127051,"s":"phys","f":"SA","qt":"bonus","n":3,"q":"A car is moving such that its tires are rotating at 600 rpm. If the car's tires have a 50 cm radius, then in meters per second, what is the velocity of the car?","a":{"t":"10π"}},
 {"i":127052,"s":"ess","f":"SA","qt":"tossup","n":4,"q":"What is the term for a moon that clears out a path in its planet's rings due to its gravitational influence?","a":{"t":"Shepherd moon","ax":["shepherd satellite","shepherding moon"]}},

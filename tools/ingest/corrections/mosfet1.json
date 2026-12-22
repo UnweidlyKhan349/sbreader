@@ -463,7 +463,7 @@
 {"i":33721,"m":39,"set":{"q":"Identify all of the following three statements which are true regarding the plant hormone ethylene: 1) It mediates the triple response; 2) It increases the activity of proton pumps in the plasma membrane; 3) It induces the ripening of fruits.","a.t":"1 AND 3"}},
 {"i":33722,"m":40,"set":{"q":"Which of the following statements is true about neutron stars?","a.t":"Hydrostatic equilibrium is achieved in neutron stars through degeneracy pressure"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":33723,"m":41,"set":{"q":"What is the most common name given to the gap between Saturn’s A and B Rings?","a.t":"CASSINI DIVISION","a.ax":["cassini gap"]}},
-{"i":33724,"m":42,"set":{"q":"In triangle ABC, angle A equals 30 degrees, angle B equals 70 degrees, and angle C equals 80 degrees. Which of the following sides of the triangle is the longest?","a.t":"AB"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":33724,"m":42,"set":{"q":"In triangle ABC, angle A = 30 degrees, angle B = 70 degrees, and angle C = 80 degrees. Which of the following sides of the triangle is the longest?","a.t":"AB"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":33725,"m":43,"set":{"q":"For an angle x in the first quadrant, sin(x) equals 0.6. What is tan(x)?","a.t":"3/4"}},
 {"i":33726,"m":44,"set":{"q":"Which of the following elements violates the Aufbau principle?","a.t":"Chromium"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":33727,"m":45,"set":{"q":"Which of the following anions is the most polarizable?","c.W":"F -","c.X":"Cl -","c.Y":"Br -","c.Z":"I -","a.t":"I -"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],

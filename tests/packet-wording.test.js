@@ -43,6 +43,8 @@ test('merging a packet keeps its tags, guides and capitals, and the repaired sym
   const { mergeText, mergeAnswer } = require('../tools/packet-text');
   const text = (a, b, o) => mergeText(a, b, o).text;
   assert.strictEqual(text('What is x^2 + 1?', 'What is x2 + 1 [read: x squared plus 1]?'), 'What is x^2 + 1 [read: x squared plus 1]?');
+  // "open parenthesis" inside a reading guide isn't the formula's own
+  assert.strictEqual(text('Expand (x + 1)^2.', 'Expand (x + 1)^2 (read as: open parenthesis x plus 1 close parenthesis squared).').includes('open parenthesis x + 1'), false);
   assert.strictEqual(text('Which acid is this?', 'which ACID is this? (AK)', { compared: false }), 'which ACID is this? (AK)');
   const line = (t, p, o = {}) => mergeAnswer({ text: t, lists: o.lists || [], mc: !!o.mc }, p, o).text;
   assert.strictEqual(line('LITHIUM', 'LITHIUM (ACCEPT: Li) [QG]'), 'LITHIUM (ACCEPT: Li) [QG]');

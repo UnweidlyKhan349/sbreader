@@ -576,7 +576,8 @@
 {"i":15607,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15608,"m":1,"set":{"q":"By name or number, rank the following 4 intrusive igneous rocks by increasing silica content: 1) Gabbro 2) Granite 3) Diorite 4) Peridotite","a.t":"4,1,3,2"}},
 {"i":15609,"m":2,"set":{"a.ax":["no statements"]}},
-{"i":15610,"m":3}],
+{"i":15610,"m":3},
+{"i":15611,"m":4,"set":{"c.Z":"5 − 15i","a.t":"5 − 15i"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":15612,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15613,"m":2,"set":{"a.ax":["first power","1st power"]}},

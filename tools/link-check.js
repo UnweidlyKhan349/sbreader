@@ -6,6 +6,7 @@
      node tools/link-check.js --write            fix what has a sure answer
      node tools/link-check.js --only <slug>,...  only these tournaments
      node tools/link-check.js --urls             ask each site whether its link opens
+     node tools/link-check.js --ocr              read the scanned PDFs first (tesseract; about a minute)
 
    It reads the downloaded packets in .ingest/ (tools/ingest/fetch.js, then
    extract.js). A question is looked for by its own words and by its
@@ -13,8 +14,11 @@
      - "not in its file": under 45% of the pieces are there. Short math
        questions whose formula the file garbles land here too, so --write
        moves one only to another file of the same round that does hold it;
+     - "no page": the link opens the PDF (or text file) at its start, though
+       the question's place in it is known;
      - "wrong page": another page of the PDF holds much more of it;
      - "wrong line": the line a GitHub link opens is not the question's;
+     - "no link": the question has none; a file of the same round holds it;
      - "folder": the link opens a Drive folder, a search page or a
        repository's front page, and a file of the same round holds it.
    MOVED below lists the links that were moved by hand.
@@ -22,6 +26,7 @@
    tools/meta-counts.js and npm test. */
 const fs = require('fs');
 const path = require('path');
+const { execFile } = require('child_process');
 const { ROOT, RAW, TEXT, hash, sourceKind, pool } = require('./ingest/lib/common');
 const { unpack, pack } = require('./bank.js');
 const { writeRemoved } = require('./source-links.js');
@@ -72,12 +77,36 @@ const isMail = (u) => /\.mail$/.test(bare(u));
 // A place to look for a packet rather than the packet.
 const isLoose = (u) => CLOSED.has(bare(u)) || ['drive-folder', 'speriphery'].includes(sourceKind(bare(u))) || /^https:\/\/github\.com\/[^/]+\/[^/]+\/?$/.test(bare(u));
 
+// What tesseract reads in a scanned PDF. Only for finding a question's page:
+// the words are too rough to show, so nothing else reads this folder.
+const OCR = path.join(path.dirname(RAW), 'ocr');
+const isScan = (u) => {
+  const t = path.join(TEXT, hash(u) + '.txt');
+  return isPdf(u) && fs.existsSync(path.join(RAW, hash(u) + '.bin')) && (!fs.existsSync(t) || skel(fs.readFileSync(t, 'utf8')).length < 200 || /\/CSBL\/Round_(7|8|9|10)%20/.test(u));
+};
+async function ocr(records) {
+  const scans = [...new Set(records.map((r) => bare(r.u)))].filter((u) => isScan(u) && !fs.existsSync(path.join(OCR, hash(u) + '.txt')));
+  fs.mkdirSync(OCR, { recursive: true });
+  const run = (cmd, args) => new Promise((ok, no) => execFile(cmd, args, { maxBuffer: 1 << 28, env: { ...process.env, OMP_THREAD_LIMIT: '1' } }, (e, out) => (e ? no(e) : ok(out))));
+  await pool(scans, 4, async (u) => {
+    const dir = fs.mkdtempSync(path.join(OCR, 'pages-'));
+    await run('pdftoppm', ['-r', '150', '-gray', '-png', path.join(RAW, hash(u) + '.bin'), path.join(dir, 'p')]);
+    const pages = [];
+    for (const p of fs.readdirSync(dir).sort((a, b) => a.match(/\d+/)[0] - b.match(/\d+/)[0])) pages.push(await run('tesseract', [path.join(dir, p), '-', '--psm', '4']));
+    fs.writeFileSync(path.join(OCR, hash(u) + '.txt'), pages.map((p) => p.replace(/\f/g, '')).join('\f'));
+    fs.rmSync(dir, { recursive: true });
+  });
+  console.log(`${scans.length} scanned PDFs read.`);
+}
+
 const cache = new Map();
 function fileText(url) {
   const u = bare(url);
   if (!cache.has(u)) {
     const f = path.join(TEXT, hash(u) + '.txt');
     let text = isFile(u) && fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '';
+    const scan = path.join(OCR, hash(u) + '.txt');
+    if (isScan(u) && fs.existsSync(scan)) text = fs.readFileSync(scan, 'utf8');
     // Microsoft Works files, which extract.js doesn't read, hold their text as is.
     const raw = path.join(RAW, hash(u) + '.bin');
     if (/\.wps$/.test(u) && fs.existsSync(raw)) text = fs.readFileSync(raw, 'latin1');
@@ -110,6 +139,8 @@ function lineOf(skels, file) {
   }
   return 0;
 }
+// A question's words, as the bank has them and as its packet does.
+const skelsOf = (r, wording) => [...new Set([r.q, wording].filter(Boolean).flatMap((t) => [skel(t.replace(/\[[^\]]*\]/g, '')), skel(t)]))].filter(Boolean);
 function placeIn(url, skels) {
   const f = fileText(url);
   if (!f) return undefined;
@@ -145,10 +176,15 @@ function check(only) {
   }
   const out = [];
   for (const r of all) {
-    const skels = [...new Set([r.q, wording.get(r.i)].filter(Boolean).flatMap((t) => [skel(t.replace(/\[[^\]]*\]/g, '')), skel(t)]))].filter(Boolean);
+    const skels = skelsOf(r, wording.get(r.i));
     const say = (what, u, pg) => out.push({ i: r.i, ts: r.ts, rl: r.rl, removed: r.file === 'removed', from: r.u, fromPg: r.pg, what, u, pg, q: r.q });
     if (ENTRY[r.i] && !String(r.u).endsWith('/' + ENTRY[r.i])) { say('wrong entry', 'https://scibowldb.com/' + ENTRY[r.i]); continue; }
-    if (!r.u) continue;
+    if (!r.u) {
+      const near = [...(rounds.get(r.ts + '|' + r.rl) || new Map()).keys()]
+        .map((u) => ({ u, s: fileText(u) ? best(skels, fileText(u).sk) : 0 })).sort((a, b) => b.s - a.s)[0];
+      if (near && near.s >= 0.6) say('no link', near.u, placeIn(near.u, skels)); else say('no link');
+      continue;
+    }
     if (MOVED[bare(r.u)]) {
       const to = MOVED[bare(r.u)];
       const f = fileText(to);
@@ -178,6 +214,12 @@ function check(only) {
       continue;
     }
     if (RIGHT.has(r.i)) continue;
+    if (!r.pg && ((file.pages && file.pages.length > 1) || isLine(r.u))) {
+      const at = file.pages ? pageOf(skels, file) : { page: lineOf(skels, file), share: 1 };
+      // Page 1 and line 1 are where the link opens anyway.
+      if (at.page > 1 && at.share >= 0.6) say('no page', r.u, at.page);
+      continue;
+    }
     if (file.pages && r.pg && file.pages.length > 1) {
       const p = pageOf(skels, file);
       const here = best(skels, (file.pages[r.pg - 1] || '') + (file.pages[r.pg] || ''));
@@ -235,6 +277,10 @@ async function urls(records) {
 async function main() {
   const args = process.argv.slice(2);
   const only = args.includes('--only') ? new Set(args[args.indexOf('--only') + 1].split(',')) : null;
+  if (args.includes('--ocr')) {
+    const removed = fs.readdirSync(path.join(ROOT, 'data', 'removed')).map((f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'removed', f), 'utf8'))).filter(Array.isArray).flat();
+    await ocr([...unpack(), ...removed].filter((r) => r.u));
+  }
   const { bank, removed, out } = check(only);
   const sum = {};
   out.forEach((o) => { const k = o.what + (o.u ? ', to move' : ''); sum[k] = (sum[k] || 0) + 1; });
@@ -246,4 +292,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
-module.exports = { check, MOVED };
+module.exports = { check, MOVED, placeIn, skelsOf };

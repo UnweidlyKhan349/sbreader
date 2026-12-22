@@ -145,6 +145,7 @@
 {"i":41229,"m":9,"set":{"a.t":"Time between bounces stays constant"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41230,"m":10,"set":{"s":"ess","a.t":"NONCONFORMITY"}},
 {"i":41232,"m":12,"set":{"a.t":"All"}},
+{"i":41231,"m":11,"set":{"s":"phys","q":"Researchers at UW Madison are studying supersymmetric string theories, specifically M theory. One drawback to this theory is that it can only explain quantum gravity in a universe with 11 dimensions. Researchers have attempted to explain this apparent discrepancy with our universe by conjecturing that the extra dimensions are curled up in our universe, in what theoretical structures?","a.t":"CALABI-YAU MANIFOLDS","a.ax":["CALABI-YAU","CALABI-YAU SPACES"]},"del":["a.ac"]},
 {"i":41233,"m":13,"set":{"a.t":"1, 3, 4"}},
 {"i":41234,"m":15,"set":{"a.t":"Negative ΔS"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41235,"m":17,"set":{"a.t":"Eclipsing binary","a.l":"Y"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

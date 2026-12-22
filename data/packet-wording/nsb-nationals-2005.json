@@ -301,7 +301,7 @@
 "89529":{"al":"CARL JUNG (ACCEPT: JUNG) (pronounced: Young)"},
 "89530":{"al":"X) THEODOLITE"},
 "89531":{"al":"Y) WEB SERVER"},
-"89532":{"al":"X) SEMANTIC DATA MODEL"},
+"89532":{"al":"X) SEMANTIC DATA MODEL","c":{"W":"relational model","X":"semantic data model","Y":"hierarchical model","Z":"pyramidal model"}},
 "89533":{"al":"Y) IT IS DOUBLED"},
 "89534":{"al":"20 METERS (Solution: 1=wave speed/f; 100/5=20)"},
 "89535":{"al":"Z) HALOGENS"},

@@ -382,7 +382,7 @@
 {"i":71856,"m":10,"set":{"a.ax":["ravi transformation"]}},
 {"i":71857,"m":11},
 {"i":71858,"m":12,"order":["s","f","qt","n","q","a","c"]},
-{"i":71859,"m":13,"set":{"a.t":"2 and 3"}},
+{"i":71859,"m":13,"set":{"q":"Identify all of the following four functions that are multiplicative: 1) f(n) = two times the square-free component of n; 2) f(n) = the product over each prime dividing n, of the multiplicity of that prime; 3) f(n) = the sum of cubes of square-free divisors; 4) f(n) = the sum of cubes of all divisors that are prime","a.t":"2 and 3"}},
 {"i":71860,"m":14},
 {"i":71861,"m":15},
 {"i":71862,"m":16,"order":["s","f","qt","n","q","a","c"]},

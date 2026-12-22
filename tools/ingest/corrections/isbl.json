@@ -38,7 +38,8 @@
 {"i":48573,"m":33,"set":{"n":null}},
 {"i":48574,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":null,"q":"How many proper subsets are there in a set with 5 distinct elements?","c":true,"c.W":"32","c.X":"31","c.Y":"30","c.Z":"29","a":true,"a.t":"31","a.l":"X","pg":10},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":48575,"m":34,"set":{"n":null,"a.ax":["Doppler shift","Doppler frequency shift"]}},
-{"i":48576,"m":35,"set":{"n":null},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":48576,"m":35,"set":{"n":null},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":125060,"m":27,"set":{"q":"The gravitational influence of what planet causes the Kirkwood Gaps?","a.t":"JUPITER"},"order":["qt","n","s","f","q","a","pg"]}],
 [
 {"i":48577,"m":0,"set":{"n":null},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48578,"m":1,"set":{"n":null},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -159,7 +160,9 @@
 {"i":48692,"m":33,"set":{"n":null}},
 {"i":48694,"m":35,"set":{"n":null}},
 {"i":48695,"m":36,"set":{"n":null,"a.ax":["Cherenkov effect","Cerenkov radiation"]}},
-{"i":48696,"m":37,"set":{"n":null,"q":"A particle of charge -2 coulombs travels at 100 m/s in the positive x-direction. If a 5 Tesla magnetic field is set up in the positive y direction, what is the magnitude and direction of the resulting magnetic force is newtons?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":48696,"m":37,"set":{"n":null,"q":"A particle of charge -2 coulombs travels at 100 m/s in the positive x-direction. If a 5 Tesla magnetic field is set up in the positive y direction, what is the magnitude and direction of the resulting magnetic force is newtons?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":126648,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":13,"q":"Which of the following oxyacids would you expect to be the strongest?","c":true,"c.W":"HNO","c.X":"HNO2","c.Y":"HNO3","c.Z":"HNO4","a":true,"a.t":"HNO3","a.l":"Y","pg":6},"order":["qt","n","s","f","q","c","a","pg"]},
+{"i":48693,"m":34,"set":{"n":null,"c.Z":"x^5 − 32"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":48697,"m":0,"set":{"n":null}},
 {"i":48698,"m":1,"set":{"n":null},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
