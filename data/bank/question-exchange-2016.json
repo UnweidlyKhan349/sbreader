@@ -348,7 +348,7 @@
 {"rl":"Aug 25 · Mark Keppel","r":null,"u":"https://scibowldb.com/tossup/4672","q":[
 {"i":95184,"s":"phys","f":"MC","qt":"tossup","n":1,"q":"What is the kinetic energy of a 5 gram ball traveling 10 m/s?","c":{"W":"0.25 Joules","X":"2.5 Joules","Y":"25 Joules","Z":"250 Joules"},"a":{"t":"0.25 Joules","l":"W"}}]},
 {"rl":"Aug 25 · Mark Keppel","r":null,"u":"https://scibowldb.com/bonus/4672","q":[
-{"i":95185,"s":"phys","f":"SA","qt":"bonus","n":2,"q":"As a ball is falling down from the top of a tower, its gravitational potential energy is transferred into what other type of energy, besides kinetic energy?","a":{"t":"THERMAL ENERGY","ax":["heat energy"],"rj":["HEAT"]}}]},
+{"i":95185,"s":"phys","f":"SA","qt":"bonus","n":2,"q":"As a ball is falling down from the top of a tower, its gravitational potential energy is transferred into what other type of energy, besides kinetic energy?","a":{"t":"THERMAL ENERGY","rj":["HEAT"]}}]},
 {"rl":"Aug 25 · Mark Keppel","r":null,"u":"https://scibowldb.com/tossup/4673","q":[
 {"i":95186,"s":"math","f":"SA","qt":"tossup","n":3,"q":"What is the integral of cos(x) dx from 1/4 π to 0?","a":{"t":"-√2/2","ax":["-SQUARE ROOT OF 2 OVER 2","-0.707"],"rj":["√2/2"]}}]},
 {"rl":"Aug 25 · Mark Keppel","r":null,"u":"https://scibowldb.com/bonus/4674","q":[

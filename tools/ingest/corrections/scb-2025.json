@@ -296,7 +296,7 @@
 {"i":28193,"m":38}],
 [
 {"i":28194,"m":0},
-{"i":28195,"m":1,"set":{"a.ax":["parsimony"]},"sub":{"a":["t","ax","rj"]}},
+{"i":28195,"m":1},
 {"i":28196,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":28197,"m":3,"set":{"a.t":"3,1,2"}},
 {"i":28198,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":2,"q":"Which of the following soil horizons is characterized by the presence of partially decayed organic matter near the surface?","c":true,"c.W":"B","c.X":"A","c.Y":"E","c.Z":"O","a":true,"a.t":"O","a.l":"Z","pg":3},"order":["s","f","qt","n","q","a","c","pg"]},

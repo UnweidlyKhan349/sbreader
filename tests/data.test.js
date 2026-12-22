@@ -19,6 +19,32 @@ function check(rows, problems) {
   return found;
 }
 
+// An answer can't be both accepted and refused. 34 questions had one until
+// December 22, 2026: an alternate added later that the packet refuses.
+test('no answer is on both the accept and the do-not-accept list', () => {
+  const { checkAnswer } = globalThis.SBAnswer || (require('../js/answer-check.js'), globalThis.SBAnswer);
+  const norm = (x) => String(x).toLowerCase().replace(/[\s"()]/g, '');
+  const byId = new Map(loadCorpus().questions.map((q) => [String(q.id), q]));
+  const both = [], taken = [];
+  for (const r of raw) {
+    if (!r.a.rj) continue;
+    const refused = new Set(r.a.rj.map(norm));
+    if ([...(r.a.ac || []), ...(r.a.ax || [])].some((x) => refused.has(norm(x)))) both.push(r.i);
+    for (const x of r.a.rj) if (byId.has(String(r.i)) && checkAnswer(byId.get(String(r.i)), x).correct) taken.push(`${r.i}: ${x}`);
+  }
+  assert.deepStrictEqual(both, []);
+  assert.deepStrictEqual(taken, []);
+});
+
+// Word's automatic list numbers are lost when a packet is read as text, and
+// typed ones can end up stuck to the item before. The answer ("2 and 3") then
+// points at nothing. (About 200 of Mira Loma's and Tycho's were fixed on
+// December 22, 2026.)
+test('list numbers are not stuck to the item before them', () => {
+  const stuck = raw.filter((r) => /(?:^|[\s.:?!])1[.:]\s*[A-Z][^.:]*[a-z)]2[.:]\s+[A-Z]/.test(r.q)).map((r) => r.i);
+  assert.deepStrictEqual(stuck, []);
+});
+
 test('every record has the fields and values the site expects', () => {
   const tournaments = new Map(meta.tournaments.map((t) => [t.slug, t]));
   const found = check(raw, {

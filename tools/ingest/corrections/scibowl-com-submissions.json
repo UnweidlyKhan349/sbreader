@@ -1712,7 +1712,7 @@
 {"i":119920,"m":4427,"set":{"n":314,"a.t":"wave–particle duality"}},
 {"i":119887,"m":4264,"set":{"n":313,"q":"Sisyphus is rolling a 50 kg boulder up a 30 degree ramp that has no rolling resistance. Using g = 10 m/s^2, if he rolls the boulder up the ramp at a constant speed of 4 m/s, what is his power at any moment on the ramp?","c.W":"1000 Watts","c.X":"1250 Watts","c.Y":"1500 Watts","c.Z":"2000 Watts","a.t":"1000 Watts"}},
 {"i":119921,"m":4622,"set":{"n":315}},
-{"i":119922,"m":4623,"set":{"n":316,"a.t":"2","a.ax":["2 meters per second"],"a.rj":["2 meters per second"]}},
+{"i":119922,"m":4623,"set":{"n":316,"a.t":"2","a.rj":["2 meters per second"]}},
 {"i":119924,"m":4631,"set":{"n":317,"q":"_____ is the phenomenon characterized by the complete absence of magnetic permeability."}},
 {"i":119925,"m":4641,"set":{"n":318}},
 {"i":119926,"m":4642,"set":{"n":319}},

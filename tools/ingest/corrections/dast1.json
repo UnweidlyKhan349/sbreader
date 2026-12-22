@@ -440,7 +440,7 @@
 {"i":5816,"m":29,"set":{"q":"Which of the following statements regarding the acid-catalyzed ring-opening of epoxides is false?","c.W":"Nucleophiles will preferentially attack a primary carbon over a tertiary carbon","a.t":"Nucleophiles will preferentially attack a primary carbon over a tertiary carbon"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5822,"m":35,"set":{"a.ax":["supercap","ultracapacitor"]}},
 {"i":5823,"m":36},
-{"i":5825,"m":38,"set":{"a.ax":["brachistochrone curve","cycloid","a cycloid"]},"sub":{"a":["t","ax","rj"]}},
+{"i":5825,"m":38,"set":{"a.ax":["brachistochrone curve"]},"sub":{"a":["t","ax","rj"]}},
 {"i":5827,"m":40,"set":{"q":"Let a and b be three-dimensional vectors, where (3 a + 2 b) x (−4a - 7b) = ka x b, where k is a scalar. What is the value of k?"}},
 {"i":5829,"m":42,"set":{"a.ax":["n-formyl"]}},
 {"i":5824,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

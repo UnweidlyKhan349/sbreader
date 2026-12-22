@@ -3004,7 +3004,7 @@
 [
 {"i":96372,"m":0,"set":{"n":1276},"sub":{"a":["t","l"]}}],
 [
-{"i":94507,"m":0,"set":{"n":1277,"a.t":"3","a.ac":["BOSONS"],"a.ax":["3: bosons"]}}],
+{"i":94507,"m":0,"set":{"n":1277,"q":"By name or number, name all of the following types of elementary particles that are not subject to the Pauli Exclusion Principle: 1: Quarks, 2: Leptons, 3: Bosons","a.t":"3","a.ac":["BOSONS"],"a.ax":["3: bosons"]}}],
 [
 {"i":94508,"m":0,"set":{"n":1278},"sub":{"a":["t","l"]}}],
 [

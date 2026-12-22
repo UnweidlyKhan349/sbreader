@@ -859,6 +859,15 @@ The readers noted 666 packet errors the pages now show as printed (a wrong fact,
 
 Every played question's text, choices, key, accepts and rejects were rendered as the site shows them and searched for code that came through (LaTeX commands, `$`, braces, carets, tags, entities, control and garbled characters). Four had some: 120134's key was `8\sqrt{2}` (now 8√2), 119492's `6.022 * 10 ^ 23` (6.022 × 10^23), 122146 asked about `10 ^ 15` (10^15), and 116093's buffer pairs had backslashes for slashes and a stray full stop. 119534's caret stands before a blank to fill in, and stays.
 
+### Lists that had lost their numbers, and answers both accepted and refused (December 22, 2026)
+
+Found by grading every list answer of the bank in the wrong order, for the second stress test.
+
+- **Lost list numbers**: 207 questions, all but four from Mira Loma's and Tycho's packets. Word numbers a list by itself, and that number isn't part of the text, so "1) Mesosphere 2) Stratosphere …" was read as "Mesosphere Stratosphere …" while the answer stayed "4, 2, 1, 3". About two thirds got their numbers back from the line breaks in the packet's text ("1) …; 2) …", Roman numerals where the answer uses them). The others had the numbers stuck to the words before ("Quartz2: Topaz3:") and only got a space. The set and packet pages show the numbers too, since the packet prints them (a formatting fix). Five left-out questions were fixed the same way.
+- *Mended along the way*: 97644's missing arrow and Δ signs (ΔS and ΔG, from the question's sense), 109793's sums (Σ had come through as E), 109473's quantum numbers (−1, 0, 1), 109732's function ((sin x)/x^2, whose list number 1 had joined the exponent), 97853's and 113011's ion charges, and the spelling of 113656's compounds.
+- **A copy**: with its numbers readable, 109562 turned out to be 109317 word for word, so it is left out with an alias.
+- **Accepted and refused**: 34 questions listed an alternate that their packet says not to accept ("a cycloid", "littoral drift", "heat energy" …). The alternates had been added in the November review, with no reason noted, so the packet wins and they are gone. 57581's refused "107" was a flattened 10^7 and is gone too. 10841 keeps 63: its packet prints it, and it is right on a 24-hour clock. `tests/data.test.js` now fails if an answer is on both lists, if a refused answer is graded right, or if a list number is stuck to a word.
+
 ## Project conventions and hard-won lessons
 
 - **Never trust file or folder names.** The FE!M 2025 Drive file "DE1.pdf" was internally "Round 6". The Moose folder held DAST files (its copies were later merged away in the duplicate audit). Lexington's "Round 8.pdf" carried a leftover "[ROUND 3]" header. Always confirm by content.

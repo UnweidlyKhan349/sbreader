@@ -348,7 +348,7 @@
 [
 {"i":95184,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
-{"i":95185,"m":0,"set":{"n":2,"a.ax":["heat energy"]},"sub":{"a":["t","ax","rj"]}}],
+{"i":95185,"m":0,"set":{"n":2}}],
 [
 {"i":95186,"m":0,"set":{"n":3,"q":"What is the integral of cos(x) dx from 1/4 π to 0?","a.t":"-√2/2","a.ax":["-SQUARE ROOT OF 2 OVER 2","-0.707"],"a.rj":["√2/2"]}}],
 [

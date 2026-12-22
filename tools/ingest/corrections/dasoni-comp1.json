@@ -401,7 +401,7 @@
 {"i":69410,"m":2,"set":{"a.t":"D∞h","a.ax":["Dinfh"]}},
 {"i":69411,"m":3,"set":{"q":"A refrigerator brings a material at 57°C to 2°C. Calculate the coefficient of performance for this refrigerator."}},
 {"i":69412,"m":4,"set":{"q":"Like rivers, oceanic currents often meander, and said meanders can eventually become cut off. When this happens, a warm-core ring and a cold-core ring are formed. By name or number, identify all of the following three statements that are true about these structures: 1) Cold core rings can strengthen hurricanes 2) Warm core rings produced by the Gulf stream are often reabsorbed by the same current 3) Cold core rings are more easily detected by satellites than warm core rings"}},
-{"i":69413,"m":5,"set":{"a.ax":["1, 2, 3"]}},
+{"i":69413,"m":5,"set":{"q":"By name or number, identify all of the following conditions that could lead to the production of amphiboles: 1) Contact metamorphism of dolomitic limestone; 2) Alteration of pyroxene; 3) Low-temperature, high-pressure metamorphism of gabbro","a.ax":["1, 2, 3"]}},
 {"i":69414,"m":6},
 {"i":69415,"m":7,"set":{"a.t":"0.4"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69416,"m":8},

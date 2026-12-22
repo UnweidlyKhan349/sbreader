@@ -228,7 +228,7 @@
 {"i":52867,"m":218,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":52868,"m":219},
 {"i":52869,"m":220,"set":{"q":"FAD+ converts the amino acid tryptophan to which of the following B vitamins?","c":true,"c.W":"cobalamin","c.X":"thiamine","c.Y":"riboflavin","c.Z":"niacin","a.t":"niacin","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
-{"i":52870,"m":221,"set":{"a.ac":["vitamin B9, folacin","vitamin b9"],"a.ax":["folic acid"]},"sub":{"a":["t","ac","ax","rj"]}},
+{"i":52870,"m":221,"set":{"a.ac":["vitamin B9, folacin","vitamin b9"]}},
 {"i":52871,"m":222},
 {"i":52872,"m":223,"set":{"q":"A penguin is thrown vertically upward. Consider two equal intervals of DISPLACEMENT: one from position 0 to position 1, and one from position 1 to position 2, which is higher up. During which interval is the change in velocity the greatest?","c":true,"c.W":"The change in velocity during both intervals is the same","c.X":"From position 0 to position 1","c.Y":"From position 1 to position 2","c.Z":"Depends on the initial velocity","a.t":"From position 1 to position 2","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":52873,"m":224},

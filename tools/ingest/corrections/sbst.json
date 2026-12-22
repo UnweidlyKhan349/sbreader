@@ -558,7 +558,7 @@
 {"i":27222,"m":17,"set":{"q":"A straight infinite wire carrying a current of I amperes is placed pointing in the z - direction, and a particle is placed at the point (5, 12) in the xy-plane. The magnitude of the magnetic field at the point is equal to 10 teslas. If the particle is moved in the positive x - direction by 11 meters, what is the magnetic field in teslas at the new location?"}},
 {"i":27223,"m":18},
 {"i":27225,"m":20,"set":{"a.t":"PANCREAS"}},
-{"i":27226,"m":21,"set":{"a.ax":["guanosine"]},"sub":{"a":["t","ax","rj"]}},
+{"i":27226,"m":21},
 {"i":27227,"m":22,"set":{"s":"chem"}},
 {"i":27228,"m":23,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":27229,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

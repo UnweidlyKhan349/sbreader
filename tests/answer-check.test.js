@@ -1015,6 +1015,40 @@ test('an order or range note in the accept list is read, never taken as an answe
   for (const x of ['ANY 2 OF: EARTH, TITAN, PLUTO', 'ANY CHLOROPHYLL', 'ANY CARBONATE ROCK, CALCITE, OR DOLOMITE']) assert.ok(!globalThis.SBAnswer.isNote(x), x);
 });
 
+test('a ranking typed as names, and numbers whose places matter, are held to their order', () => {
+  const rows = [
+    // [question, key, extra, right answers, wrong answers]
+    ["Order the following 4 minerals from lowest to highest absolute hardness. 1: Quartz 2: Topaz 3: Fluorite 4: Calcite", '4, 3, 1, 2', {},
+      ['4, 3, 1, 2', '4312', 'calcite, fluorite, quartz, topaz'], ['quartz, topaz, fluorite, calcite', '1, 2, 3, 4']],
+    ['Order the following 4 objects from the smallest to the largest: the diameter of a DNA molecule, a Rickettsia, a ribosome, a methionine molecule',
+      'A METHIONINE MOLECULE, THE DIAMETER OF A DNA MOLECULE, A RIBOSOME, A RICKETTSIA', {},
+      ['methionine molecule, diameter of a dna molecule, ribosome, rickettsia'], ['a ribosome, a methionine molecule, a rickettsia, the diameter of a dna molecule']],
+    ['Order the following three types of photosynthesis by decreasing efficiency: 1. C4 2. CAM 3. C3', '2, 1, 3', { accept: ['CAM, C4, C3'] }, ['2, 1, 3', '213', 'cam, c4, c3'], ['3', '1', 'c4, cam, c3']],
+    ['What is the point of intersection of the two lines?', '(5, 1)', {}, ['(5, 1)', '5, 1', '5,1'], ['1, 5', '(1, 5)']],
+    ['What are all possible points of intersection?', '(4, 6) AND (-1, -4)', {}, ['(4,6) and (-1,-4)', '(-1,-4), (4,6)'], ['(6,4) and (-4,-1)', '(4,-1) and (6,-4)']],
+    ['Find the cross product of the two vectors.', '<-1, 2, -2>', {}, ['<-1, 2, -2>', '-1, 2, -2'], ['<2, -1, -2>', '-2, 2, -1']],
+    ['How many unpaired electrons are in the high-spin and low-spin complexes of the ion, respectively?', '3, 1', {}, ['3, 1', '3 and 1'], ['1, 3', '1 and 3']],
+    ['What is the metric signature?', '(8, 1)', { accept: ['(1, 8)'] }, ['8, 1', '(1, 8)', '1, 8'], []],
+    ['What are the independent and dependent variables, respectively, in a study of the height of trees and the amount of water?', 'Amount of water, height of trees', {},
+      ['amount of water, height of trees'], ['height of trees, amount of water']],
+    // items that say which they are can still come in any order
+    ['Find the mean and the standard deviation, respectively, of 2X + 3.', 'MEAN = 17, STANDARD DEVIATION = 10', {},
+      ['mean = 17, standard deviation = 10', 'standard deviation = 10, mean = 17'], ['10 and 17']],
+    // and so can a set
+    ['What are the eigenvalues of the matrix?', '-2, 5', {}, ['-2, 5', '5, -2'], []],
+    ['Denote which cell types LH and FSH act on, respectively.', 'LH – Leydig, FSH – Sertoli', {}, ['LH – Leydig, FSH – Sertoli', 'FSH – Sertoli, LH – Leydig'], []],
+    // even when its question says "respectively", "coordinates" or "matrix"
+    ['Two systems, A and B, are kept at T1 and T2, respectively. Identify all of the following three systems that are internally reversible. 1) System A; 2) System B; 3) Both', '1 AND 2', {}, ['1 and 2', '2, 1'], ['1 and 3']],
+    ['Identify all of the following three statements that are true in polar coordinates: 1) One thing; 2) Two things; 3) Three things', '1 AND 2', {}, ['2, 1'], []],
+    ['Identify all of the following proteins found in the extracellular matrix: 1) Elastin; 2) Albumin; 3) Fibronectin', '1, 3', {}, ['3, 1'], ['1, 2']],
+    ['Identify all of the following that are true. 1) A thing; 2) Another thing; 3) A third thing', '1 AND 3', {}, ['1 and 3', '3, 1'], ['1 and 2']],
+  ];
+  for (const [question, key, extra, right, wrong] of rows) {
+    for (const typed of right) assert.ok(isCorrect(key, typed, { question, ...extra }), `${typed} for ${key}`);
+    for (const typed of wrong) assert.ok(!isCorrect(key, typed, { question, ...extra }), `${typed} for ${key}`);
+  }
+});
+
 test('a word in brackets at the start of a key can be left off', () => {
   for (const [key, typed] of [['(Richard) Feynman', 'feynman'], ['(NUCLEAR) FUSION', 'fusion'], ['(ULTRA) LUMINOUS INFRARED', 'luminous infrared'],
     ['(glacial) erratics', 'erratics'], ['(NUCLEAR) FUSION', 'nuclear fusion']]) assert.ok(isCorrect(key, typed), `${typed} for ${key}`);

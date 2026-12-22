@@ -3004,7 +3004,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7395","q":[
 {"i":96372,"s":"phys","f":"MC","qt":"tossup","n":1276,"q":"Which of the following is not true about neutrinos?","c":{"W":"they are affected by weak interaction","X":"they have a spin of 1/2","Y":"they have zero charge","Z":"they have zero mass"},"a":{"t":"they have zero mass","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7395","q":[
-{"i":94507,"s":"phys","f":"SA","qt":"bonus","n":1277,"q":"By name or number, name all of the following types of elementary particles that are not subject to the Pauli Exclusion Principle: 1:Quarks, 2: Leptons, 3: Bosons","a":{"t":"3","ac":["BOSONS"],"ax":["3: bosons"]}}]},
+{"i":94507,"s":"phys","f":"SA","qt":"bonus","n":1277,"q":"By name or number, name all of the following types of elementary particles that are not subject to the Pauli Exclusion Principle: 1: Quarks, 2: Leptons, 3: Bosons","a":{"t":"3","ac":["BOSONS"],"ax":["3: bosons"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7396","q":[
 {"i":94508,"s":"phys","f":"MC","qt":"tossup","n":1278,"q":"Which of the following is the appropriate units for Entropy?","c":{"W":"Coulombs per Kelvin","X":"Calories per Joules","Y":"Kilograms per Joules","Z":"Joules per Kelvin"},"a":{"t":"Joules per Kelvin","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7396","q":[

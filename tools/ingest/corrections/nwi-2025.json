@@ -158,7 +158,7 @@
 {"i":52403,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52404,"m":32,"set":{"a.ax":["current-carrying capacity"]}},
 {"i":52405,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":52406,"m":34,"set":{"a.ac":["HYDROSTATIC"],"a.ax":["HYDROSKELETON"],"a.rj":["HYDRO SKELETON","STATIC SKELETON"]}},
+{"i":52406,"m":34,"set":{"a.ac":["HYDROSTATIC"],"a.rj":["HYDRO SKELETON","STATIC SKELETON"]}},
 {"i":52407,"m":35,"set":{"f":"MC","q":"The CRISPR system of genome editing has been modeled after the defense mechanisms of bacteria against which of the following viruses?","c":true,"c.W":"Human Immunodeficiency Virus","c.X":"Bacteriophages","c.Y":"H5N1","c.Z":"Parainfluenza","a.t":"Bacteriophages","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":52408,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52409,"m":37,"set":{"q":"Which of the following conditions would result in the greatest cell potential for a galvanic cell based on the reaction Cu^(2+)(aq)+Zn(s) → Zn^(2+)(aq)+Cu(s)?","c.W":"[Cu^(2+)] = 1M, [Zn^(2+)] = 1M","c.X":"[Cu^(2+)] = 3M, [Zn^(2+)] = 1M","c.Y":"[Cu^(2+)] = 1M, [Zn^(2+)] = 3M","c.Z":"[Cu^(2+)] = 3M, [Zn^(2+)] = 3M","a.t":"[Cu^(2+)] = 3M, [Zn^(2+)] = 1M"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

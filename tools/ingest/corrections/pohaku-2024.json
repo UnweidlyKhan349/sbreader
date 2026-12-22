@@ -319,7 +319,7 @@
 {"i":47072,"m":33,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":47073,"m":34,"set":{"s":"phys","a.ax":["pair annihilation","matter-antimatter annihilation"]}},
 {"i":47074,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":47075,"m":36,"set":{"q":"Identify all of the following three enzymes that would be found on the leading strand during E. coli DNA replication: Single stranded binding protein RNA primase DNA polymerase III"}},
+{"i":47075,"m":36,"set":{"q":"Identify all of the following three enzymes that would be found on the leading strand during E. coli DNA replication: 1) Single stranded binding protein; 2) RNA primase; 3) DNA polymerase III"}},
 {"i":47076,"m":37,"set":{"q":"Convert the polar point, (6, π/6) to rectangular coordinates.","a.t":"(3√3, 3)"}},
 {"i":47077,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":20,"q":"Evaluate (5+3i)^2 in terms of a+bi?","a":true,"a.t":"16+30i","pg":10},"order":["s","f","qt","n","q","a","pg"]},
 {"i":47078,"m":39,"set":{"a.t":"SAGITTARIUS A*","a.ax":["sagittarius a star","sgr a*"]}},

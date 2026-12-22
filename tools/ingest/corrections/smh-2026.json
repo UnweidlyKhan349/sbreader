@@ -541,7 +541,7 @@
 {"i":86677,"m":4,"set":{"a.t":"8"}},
 {"i":86590,"m":5,"set":{"f":"MC","q":"Points A and B are chosen uniformly and independently on the line segment connecting the origin and (1,0). Point C is chosen uniformly at random in the unit square with the bottom left corner at the origin. What is the probability that angle ACB is obtuse?","c":true,"c.W":"1/12","c.X":"π/36","c.Y":"1/16","c.Z":"π/48","a.t":"π/48","a.l":"Z"}},
 {"i":86591,"m":6,"set":{"a.ax":["lj potential","12-6 potential"]}},
-{"i":86592,"m":7,"set":{"a.ax":["octahedral and tetrahedral"],"a.rj":["Octahedral and tetrahedral"]},"sub":{"a":["t","ax","rj"]}},
+{"i":86592,"m":7,"set":{"a.rj":["Octahedral and tetrahedral"]}},
 {"i":86593,"m":8,"set":{"a.t":"1, 2"}},
 {"i":86594,"m":9,"set":{"a.t":"Hypsometric curve","a.ac":["Hypsometric"],"a.ax":["hypsographic curve","hypsographic"]}},
 {"i":86595,"m":10,"set":{"q":"Arrange the following 3 conditions by increasing likelihood to be passed from father to daughter if the mom is a carrier 1. Leber’s hereditary optic neuropathy 2. Fragile X syndrome 3. Red-green colorblindness","a.t":"1, 3, 2"}},

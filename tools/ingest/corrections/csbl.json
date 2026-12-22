@@ -473,7 +473,7 @@
 {"i":3494,"m":25,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69544,"m":26,"set":{"s":"bio","c.W":"RNA-Seq"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3495,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3496,"m":28,"set":{"a.ax":["calcium","ca2+","calcium ions"]},"sub":{"a":["t","ax","rj"]}},
+{"i":3496,"m":28,"set":{"a.ax":["ca2+","calcium ions"]},"sub":{"a":["t","ax","rj"]}},
 {"i":3497,"m":29,"set":{"a.ax":["statement 2"]}},
 {"i":3498,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":20,"q":"Given that the pKa of hydrofluoric acid is 3.1, what is the pH of a solution where 1 L of 3 M sodium hydroxide is titrated with 11 L of 3 M hydrofluoric acid.","a":true,"a.t":"2.1","pg":12},"order":["s","f","qt","n","q","a","pg"]},
 {"i":3499,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

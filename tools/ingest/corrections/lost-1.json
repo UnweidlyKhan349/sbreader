@@ -384,7 +384,7 @@
 {"i":11564,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11565,"m":22},
 {"i":11566,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":11567,"m":24,"set":{"a.ax":["longshore drift","littoral drift"]},"sub":{"a":["t","ax","rj"]}},
+{"i":11567,"m":24},
 {"i":11568,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":14,"q":"Which of the following acids has the lowest pKa?","c":true,"c.W":"Acetic acid","c.X":"Fluoroacetic acid","c.Y":"Chloroacetic acid","c.Z":"Bromoacetic acid","a":true,"a.t":"Fluoroacetic acid","a.l":"X","pg":7},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":11569,"m":25,"set":{"a.ax":["hyperconjugative stabilization","hyperconjugative effect"]}},
 {"i":11570,"m":26,"set":{"s":"ess","a.ax":["phreatic surface"]}},

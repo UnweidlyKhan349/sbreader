@@ -210,7 +210,8 @@
   // set-selection question - order is the whole point of a ranking answer.
   function isRankingQuestion(questionText) {
     if (!questionText) return false;
-    const t = questionText;
+    // ("place it into the order Testudine" names an order of animals)
+    const t = String(questionText).replace(/\bthe order (?=[A-Z][a-z]{4,})/g, 'the ');
     if (/\b(order|rank|arrange)\b(?:[^.?!]{0,20}\b(the following|these|below)\b)/i.test(t)
       || /\bin order (from|of)\b[^.?!]{0,60}\bto\b/i.test(t)
       || /\bfrom\b[^.?!]{0,30}\bto\b[^.?!]{0,10}\b(order|arrange|rank)\b/i.test(t)) return true;
@@ -236,6 +237,8 @@
       || /\bin\s+(increasing|decreasing|ascending|descending|chronological|sequential|reverse)\s+order\b/i.test(s)
       || /\bin\s+order\s+of\s+(increasing|decreasing|ascending|descending)\b/i.test(s)
       || /\b(order|rank|arrange|sort)\s+them\b/i.test(s)
+      // "Give the three most abundant elements ..., ordered from most to least"
+      || /\bordered\s+(?:from|by)\b/i.test(s)
       || /\bchronologically\b|\bfrom (earliest|oldest|first|youngest|latest|newest|most recent)\b[^.?!]{0,40}\bto\b/i.test(s)
       // "List the following ... from hottest to coolest", "order ... from
       // superior to inferior", "the order, from thinnest to thickest", and
@@ -1990,9 +1993,15 @@
   function selfLabelled(questionText, items) {
     const qWords = new Set(tokenize(questionText).flatMap((w) => [w, w.replace(/S$/, '')]));
     const toks = items.map((t) => tokenize(t));
-    return toks.every((ws, i) => ws.length >= 2 && ws.some((w) => w.length >= 3 && !/\d/.test(w)
+    const abbr = (w) => /^[A-Z]{2}$/.test(w) && new RegExp(`(?<![A-Za-z])${w}(?![A-Za-z])`).test(questionText); // "LH and FSH"
+    return toks.every((ws, i) => ws.length >= 2 && ws.some((w) => (w.length >= 3 || abbr(w)) && !/\d/.test(w)
       && (qWords.has(w) || qWords.has(w.replace(/S$/, '')))
-      && toks.every((o, j) => j === i || !o.includes(w))));
+      && toks.every((o, j) => j === i || !o.includes(w)))
+      // (things only named in the question, "amount of water, height of
+      // trees" for the independent and dependent variables, don't say which is
+      // which; a value or a change does: "mean = 17", "sulfur decreases")
+      && ws.some((w) => !qWords.has(w) || /\d/.test(w)
+        || /^(?:INCREAS|DECREAS|RIS|FALL|HIGH|LOW|GREAT|LESS|MORE|FAST|SLOW|POSITIV|NEGATIV|SAME|REMAIN|STAY|CONSTANT|UNCHANGED)/.test(w)));
   }
   function labelledListSpecs(question) {
     const items = listItems(question.answer.text);
@@ -2357,7 +2366,10 @@
       // LOW, AZORES HIGH" for "what low and high pressure systems,
       // respectively") say which is which, so typed whole they can come in
       // any order; a bare "stokes drag, sand" can't
-      if (m !== 'exact' && items && selfLabelled(question.question, items)) {
+      // (never in a ranking: the question lists every item there, so the
+      // names don't say where each one goes. Until December 22, 2026 this
+      // let any order of the names through)
+      if (m !== 'exact' && items && !isRankingQuestion(question.question) && selfLabelled(question.question, items)) {
         m = betterMatch(m, checkMultiPart(raw, { n: items.length, alts: items.map((x) => [x]), floating: [], ordered: false, noSlash: true }));
       }
       if (m === 'exact') return { correct: true, matched: 'lenient', rejected: false };
@@ -2946,11 +2958,20 @@
     for (const [re, to] of ABBR_SAME_NAME) n = n.replace(re, to);
     return n;
   }
-  function sameAbbreviation(typed, key) {
+  function sameAbbreviation(typed, key, question) {
     // only when one side has an abbreviation in it, and neither is math
     if (!ABBR_TEST.test(normalize(typed) + ' ' + normalize(key)) || /[\d=<>+*/^]/.test(String(typed) + key)) return false;
     const a = abbrCanon(typed), b = abbrCanon(key);
-    return a === b || lenientWordMatch(a, b) === 'exact';
+    if (a === b) return true;
+    // Items asked for in an order are compared each in its place (until
+    // December 22, 2026 a ranking with "ATP" or "LED" in it took any order).
+    const parts = answerParts(key);
+    const items = parts || listItems(key);
+    if (question && items && (parts ? partsAreOrdered(question, parts, (question.answer && question.answer.notes) || []) : listIsOrdered(question))) {
+      const same = (x, y) => abbrCanon(x) === abbrCanon(y) || lenientWordMatch(abbrCanon(x), abbrCanon(y)) === 'exact';
+      return separatorCuts(String(typed), items.length, true).some((segs) => segs.every((x, i) => same(x, items[i])));
+    }
+    return lenientWordMatch(a, b) === 'exact';
   }
   // An element's symbol for its name, when the key is the element; the
   // name for the symbol, unless the question asks for the symbol (then Close).
@@ -3246,6 +3267,83 @@
     return !!(t && k && k.open && k.parts.length === 2 && t.parts.length === 2 && (t.open !== k.open || t.close !== k.close));
   }
 
+  // ---- Numbers whose places matter ----
+  // A point, vector or interval ("(5, 1)", "<-1, 2, -2>") and a list that
+  // answers one thing after another (coefficients of an equation, "how many
+  // hexagons, pentagons and vertices", a ranking by item number) are wrong
+  // in another order. The number checks above compare lists as sets, so
+  // until December 22, 2026 "1, 5" passed for the point (5, 1).
+  const PLACED_NUMBERS_RE = new RegExp([
+    '\\bcoefficients\\b[^.?!]*\\b(?:balanc|equation|reaction)', '\\bbalance\\b', '\\bleft to right\\b', '\\bin (?:the )?order(?:,| of)', '\\bin order,',
+    '\\b(?:in|for|of) each of the following\\b', '\\beach of the following\\b[^.?!]*\\bby the number\\b', "\\bpascal(?:['’]?s)? triangle\\b", '\\binverse\\b[^.?!]*\\bmatrix\\b', '\\binvert\\b[^.?!]*\\bmatrix\\b', '\\bstarting with the first row\\b',
+    '(?<!\\b[xyz][ -])\\bcoordinates (?:of|for)\\b', '\\bcross product\\b[^.?!]*\\bvector\\b|\\bvector\\b[^.?!]*\\bcross product\\b|^[^.?!]*\\bwhat is the cross product\\b',
+    '\\b(?:cylindrical|spherical|polar|rectangular|cartesian) coordinates\\b', '\\bhow many\\b[^.?!]*,? and\\b[^.?!]*\\b(?:are|does|do|is|did)\\b',
+    '\\bvalues of [a-z](?:, [a-z])*,? and [a-z]\\b',
+  ].join('|'), 'i');
+  function placedItem(text) {
+    const t = String(text).trim().toUpperCase().replace(/Π/g, 'π').replace(/^(?:NEGATIVE|MINUS)\s+/, '-').replace(/[−–‐]/g, '-')
+      .replace(/\s*(?:°|DEGREES?)$/, '').replace(/^\+(?=[\d.])/, '').replace(/INFINITY|INF\b/g, '∞').replace(/\s+/g, '');
+    return /^-?[\d.,]+$/.test(t) ? canonNumber(t) : t;
+  }
+  // The key's or typed answer's values in the order written, as groups: one
+  // per bracket ("(2, 0) and (-2, 0)"), or one for a bare list.
+  function placedGroups(text) {
+    const s = String(text == null ? '' : text).trim();
+    const split = (t) => {
+      let parts = t.split(/\s*[,;]\s*(?:and\s+)?|\s+and\s+/i).map((x) => x.trim()).filter(Boolean);
+      if (parts.length === 1 && /^[+\-−–]?[\d./]+(?:\s+[+\-−–]?[\d./]+)+$/.test(parts[0])) parts = parts[0].split(/\s+/);
+      return parts.map(placedItem);
+    };
+    const BRACKET = /[([<⟨]([^()[\]<>⟨⟩]*,[^()[\]<>⟨⟩]*)[)\]>⟩]/g;
+    if (s.replace(BRACKET, ' ').replace(/\b(?:and|or)\b|[u∪,;\s]/gi, '') === '') {
+      const groups = [...s.matchAll(BRACKET)].map((m) => split(m[1]));
+      if (groups.length && groups.every((g) => g.length >= 2)) return { groups, bracketed: true };
+    }
+    const bare = split(s.replace(/^[([<⟨]([^()[\]<>⟨⟩]*)[)\]>⟩]$/, '$1'));
+    return bare.length >= 2 ? { groups: [bare], bracketed: false } : null;
+  }
+  // The typed answer holds exactly a key's values, but in other places, and
+  // no key or accept takes them as typed.
+  function placesConflict(question, typed) {
+    const t = placedGroups(typed);
+    if (!t) return false;
+    const flat = t.groups.flat();
+    const isNum = (x) => /\d|π/.test(x) && /^[\d.\/√π()^+-]+$/.test(x);
+    const sorted = [...flat].sort().join('|');
+    const q = question.question || '';
+    const notes = (question.answer && question.answer.notes) || [];
+    if (notes.some((n) => /\b(EITHER|ANY)\s+ORDER/i.test(n))) return false;
+    const ranked = isRankingQuestion(q);
+    // (a set stays a set, whatever else its question says: "identify all of
+    // the following … respectively", the eigenvalues of a matrix)
+    const aSet = !ranked && (/\b(?:identify|select|name|list|give|choose|state|indicate|denote|find)\b[^.?!:]*\ball\b/i.test(q)
+      || /\bwhich of the following\b[^.?!:]*\bare\b/i.test(q) || /\beigenvalues?\b/i.test(q));
+    const listOrdered = !aSet && (listIsOrdered(question) || PLACED_NUMBERS_RE.test(q));
+    let conflict = false, free = false, brackets = false;
+    for (const key of [question.answer.text, ...(question.answer.accept || [])]) {
+      const k = placedGroups(key);
+      if (!k) continue;
+      const kf = k.groups.flat();
+      if (kf.length !== flat.length || [...kf].sort().join('|') !== sorted) continue;
+      if (kf.join('|') === flat.join('|')) return false;
+      if (!k.bracketed) {
+        if (!listOrdered || !(ranked || flat.every(isNum))) free = true;
+        else conflict = true;
+        continue;
+      }
+      if (!kf.some((x) => /[\d∞]/.test(x))) return false;
+      // several points or intervals can be named in any order, each kept whole
+      const n = k.groups[0].length;
+      if (k.groups.length > 1 && k.groups.every((g) => g.length === n)) {
+        const cut = [];
+        for (let i = 0; i < flat.length; i += n) cut.push(flat.slice(i, i + n).join('|'));
+        if (cut.sort().join(' ') === k.groups.map((g) => g.join('|')).sort().join(' ')) return false;
+      }
+      brackets = true;
+    }
+    return brackets || (conflict && !free);
+  }
+
   // A key that numbers its answers ("1 VENUS, 2 MARS, 3 MERCURY", "I)
   // ADENINE; II) GUANINE") answered in that order without the numbers:
   // "venus, mars, mercury".
@@ -3319,7 +3417,7 @@
       if (ec === 'exact') return true;
       return mathEquivalent(typed, k, q) || sameTuple(typed, k, q) || sameRomanList(typed, k, q)
         || samePlusMinus(typed, k) || sameIsotope(typed, k) || sameTrueFalse(typed, k, q) || sameRatio(typed, k, q)
-        || sameOrdinal(typed, k) || sameJoined(typed, k) || sameAbbreviation(typed, k) || sameGenotype(typed, k, q)
+        || sameOrdinal(typed, k) || sameJoined(typed, k) || sameAbbreviation(typed, k, question) || sameGenotype(typed, k, q)
         || (() => {
           const spec = labelledKeySpec(k);
           if (!spec) return false;
@@ -3828,7 +3926,19 @@
     }
     return null;
   }
+  // One item number for a key that names several ("3" for "2, 1, 3"). A digit
+  // of an accept's formulas ("CAM, C4, C3") let it through until December 22, 2026.
+  function loneItemNumber(question, typed) {
+    const one = String(typed == null ? '' : typed).trim().match(/^\(?([1-9])[).]?$/);
+    if (!one || !/^\s*[1-9](?:\s*(?:,|and|&|,\s*and)\s*[1-9])+\s*$/i.test(question.answer.text)) return false;
+    return !(question.answer.accept || []).some((x) => String(x).trim().replace(/\s+only$/i, '') === one[1]);
+  }
   function checkAnswer(question, userInput) {
+    const result = checkAnswerInOrder(question, userInput);
+    if (!result.correct || !question || !question.answer || question.format === 'MC') return result;
+    return placesConflict(question, userInput) || loneItemNumber(question, userInput) ? { correct: false, matched: null, rejected: false } : result;
+  }
+  function checkAnswerInOrder(question, userInput) {
     // A typed "∞" is read as the word "infinity", which every check knows
     // (until December 20, 2026 "∞" was marked wrong for a key of "infinity").
     if (typeof userInput === 'string' && userInput.includes('∞')) userInput = userInput.replace(/∞/g, ' infinity ').replace(/\s+/g, ' ').trim();
