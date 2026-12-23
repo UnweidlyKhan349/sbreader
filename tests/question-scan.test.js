@@ -29,14 +29,15 @@ test('a "do not accept" that is itself the right answer is taken (the owner, Dec
     [64789, '2i-2'], [64789, '2i – 2'], [64789, '-2+2i'], [45033, 'i+7'], [78429, 'y=-x/5+0.7'], [73570, '-1/√3'],
     [63575, '1x10^-3'], [3336, '20 8/10'], [2710, '14,641'], [80486, 'gross primary productivity'], [81333, '1st law of thermodynamics'],
     [55386, 'Ca'], [83896, 'little bear'], [38890, 'tetrahedron'], [68212, 'end-cretaceous'],
+    [53431, 'curie'], [77782, 'curie'], [125598, 'curie'], [106734, 'schwann'], [106851, 'milankovic'],
   ]) assert.ok(right(id, typed), `${id} should take ${typed}`);
-  for (const [id, typed] of [[64789, '2-2i'], [83896, 'little dipper'], [66600, 'nonpolar'], [45033, '7-i']]) assert.ok(!right(id, typed), `${id} should not take ${typed}`);
+  for (const [id, typed] of [[64789, '2-2i'], [83896, 'little dipper'], [66600, 'nonpolar'], [45033, '7-i'], [125598, 'pierre curie'], [99871, 'descartes']]) assert.ok(!right(id, typed), `${id} should not take ${typed}`);
 });
 
 test('an answer the packet rightly refuses is not taken', () => {
   for (const [id, typed] of [
     [66295, 'formylmethionine'], [61936, 'I2'], [63523, 'conditioning'], [61255, 'recessive'], [66634, 'cytoplasm'], [67885, 'neat'],
     [42422, "lenz's law"], [35264, "bernoulli's equation"], [52818, 'root'], [95525, '300000'], [42060, '1'], [25965, '3'],
-    [17789, 'sponge'], [83664, 'chordate'], [95884, 'ln(4)-ln(2)'], [125598, 'curie'],
+    [17789, 'sponge'], [83664, 'chordate'], [95884, 'ln(4)-ln(2)'],
   ]) assert.ok(!right(id, typed), `${id} should not take ${typed}`);
 });

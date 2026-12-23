@@ -578,3 +578,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - `2i - 2` is right for –2 + 2i, and 41 other questions take an answer their packet refused although it is right (`i + 7` for 7 + i, `1st law of thermodynamics` for conservation of energy, `Ca` for Ca^(2+)).
 - About 20 questions no longer take an answer their packet rightly refuses (`formylmethionine` for methionine, `Lenz's law` for Faraday's law, `cytoplasm` for the nucleus).
 - Every question was scanned for slips: about 950 had spelling mistakes, lost hyphens or lost exponents mended ("Schwarschild", "electronpositron", "m/s2").
+- `Curie` is enough for Marie Curie on every question that asks for her, even where the packet wants the full name.
