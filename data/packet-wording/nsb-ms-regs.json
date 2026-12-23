@@ -2118,7 +2118,7 @@
 "77233":{"c":{"W":"200","X":"(-16)^2 (read as: open parenthesis negative 16 close parenthesis squared)","Y":"14^2 (read as: 14 squared)","Z":"(120/8)^2 (read as: open parentheis120 over 8 close parenthesis squared)"},"al":"Y) 14^2"},
 "77234":{"q":"The radius of the Earth is approximately 6.4 × 10^6 meters (read as: 6.4 times 10 to the sixth). Giving your answer in scientific notation with one significant digit, what is the surface area of Earth in square meters?"},
 "77235":{"q":"In which kingdom could you find an eukaryotic (read as: yuh- KEHR-ee-ōetik) heterotroph with cell walls?","al":"FUNGI OR PROTISTA"},
-"77236":{"al":"W) IT IS A FUNGUS *[NOTE: SLIME MOLDS WERE ORIGINALLY CLASSIFIED AS A FUNGUS BUT HAVE BEEN RECLASSIFIED. SEE: http://www.ucmp.berkeley.edu/protista/slimemolds.html]"},
+"77236":{"c":{"W":"It is a fungus*","X":"It can move","Y":"It lacks chitin in its cell walls","Z":"It ingests food"},"al":"W) IT IS A FUNGUS *[NOTE: SLIME MOLDS WERE ORIGINALLY CLASSIFIED AS A FUNGUS BUT HAVE BEEN RECLASSIFIED. SEE: http://www.ucmp.berkeley.edu/protista/slimemolds.html]"},
 "77237":{"al":"Y) BATTERY BANK"},
 "77238":{"al":"X) TO REGULATE THE AMOUNT OF POWER THAT GOES INTO ENERGY STORAGE FOR LATER USE"},
 "77239":{"al":"W) TITAN"},
