@@ -238,7 +238,7 @@
 "96706":{"al":"X) BELOW THE VERTICAL MIDPOINT [AI]"},
 "96707":{"q":"A mass of 1 kilogram is attached to the end of a spring with spring constant k=4, while the other end of the spring is attached to the origin. If at equilibrium, the mass lies at the point (5, 0) [five comma zero], and the mass is then stretched to the point (10, 0) and released, then what is its kinetic energy at x=8?","al":"32 JOULES [AI]"},
 "96708":{"al":"15 [AR]"},
-"96709":{"q":"Which of the following techniques would be most useful for solving the indefinite integral of 1/(x^2+2x+2) [one over the quantity x squared plus 2x plus 2] with respect to x?","c":{"W":"Partial Fraction Decomposition","X":"Trigonometric Substitution","Y":"Feynman’s Technique","Z":"U-substitution"},"al":"Z) U-SUBSTITUTION [AR]"},
+"96709":{"c":{"W":"Partial Fraction Decomposition","X":"Trigonometric Substitution","Y":"Feynman’s Technique","Z":"U-substitution"},"q":"Which of the following techniques would be most useful for solving the indefinite integral of 1/(x^2+2x+2) [one over the quantity x squared plus 2x plus 2] with respect to x?","al":"Z) U-SUBSTITUTION [AR]"},
 "96710":{"q":"Order the following 3 phyla by increasing number of germ layers: 1) Echinodermata 2) Cnidaria 3) Porifera","al":"3, 2, 1 [SZ]"},
 "96711":{"al":"THIGMOMORPHOGENESIS (DO NOT ACCEPT: THIGMOTROPISM, THIGMONASTY) [SZ]"},
 "96712":{"al":"MAILLARD REACTION [EL]"},

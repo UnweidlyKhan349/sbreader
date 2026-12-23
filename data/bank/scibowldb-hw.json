@@ -138,7 +138,7 @@
 {"rl":"Biology","r":null,"u":"https://scibowldb.com/tossup/5764","q":[
 {"i":93139,"s":"bio","f":"MC","qt":"tossup","n":5,"q":"In which of the following parts of a vascular plant cell is cellulose produced?","c":{"W":"Plasma membrane","X":"Rough ER","Y":"Smooth ER","Z":"Golgi apparatus"},"a":{"t":"Plasma membrane","l":"W"}}]},
 {"rl":"Biology","r":null,"u":"https://scibowldb.com/bonus/5764","q":[
-{"i":93140,"s":"bio","f":"MC","qt":"bonus","n":6,"q":"What enzyme is important to the body because of its ability to use oxidative phosphorylation to resupply ATP with energy.","c":{"W":"GTP Oxygenlase","X":"ubiquitin","Y":"ATP Synthase","Z":"ATP Ligase"},"a":{"t":"ATP Synthase","l":"Y"}}]},
+{"i":93140,"s":"bio","f":"MC","qt":"bonus","n":6,"q":"What enzyme is important to the body because of its ability to use oxidative phosphorylation to resupply ATP with energy.","c":{"W":"GTP Oxygenase","X":"ubiquitin","Y":"ATP Synthase","Z":"ATP Ligase"},"a":{"t":"ATP Synthase","l":"Y"}}]},
 {"rl":"Biology","r":null,"u":"https://scibowldb.com/tossup/5765","q":[
 {"i":93141,"s":"bio","f":"MC","qt":"tossup","n":7,"q":"What is the primary reason for the great abundance of fish along the Peruvian coast?","c":{"W":"upwelling","X":"warm water temperatures","Y":"long shore currents","Z":"sea mounts"},"a":{"t":"upwelling","l":"W"}}]},
 {"rl":"Biology","r":null,"u":"https://scibowldb.com/bonus/5765","q":[
@@ -3550,11 +3550,11 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7546","q":[
 {"i":94756,"s":"phys","f":"SA","qt":"bonus","n":1551,"q":"The neutrino detector at the Homestake Gold Mine near Lead, South Dakota, functions on the basis that neutrinos interact with Chlorine-37 atoms to produce what?","a":{"t":"ARGON-37","ac":["RADIOACTIVE ARGON-37"],"ax":["ARGON","ar-37"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7547","q":[
-{"i":94757,"s":"phys","f":"MC","qt":"tossup","n":1552,"q":"The law that states that symmetries correspond to conserved quantities and vice-versa is called","c":{"W":"Einstein’s Conjecture","X":"Noether’s Theorem","Y":"Reimann’s Hypothesis","Z":"Penrose’s Theory"},"a":{"t":"Noether’s Theorem","l":"X"}}]},
+{"i":94757,"s":"phys","f":"MC","qt":"tossup","n":1552,"q":"The law that states that symmetries correspond to conserved quantities and vice-versa is called","c":{"W":"Einstein’s Conjecture","X":"Noether’s Theorem","Y":"Riemann’s Hypothesis","Z":"Penrose’s Theory"},"a":{"t":"Noether’s Theorem","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7547","q":[
 {"i":94758,"s":"phys","f":"SA","qt":"bonus","n":1553,"q":"Electric charge, lepton number, hypercharge, weak hypercharge, flavor, and color conservation all stem from invariance under what type of transformation?","a":{"t":"GAUGE TRANSFORMATIONS","ac":["GAUGE TRANSFORM"],"ax":["GAUGE INVARIANCE","gauge symmetry","local gauge transformations"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7548","q":[
-{"i":94759,"s":"phys","f":"MC","qt":"tossup","n":1554,"q":"Fermionic condensates are rare because","c":{"W":"most particles are bosons","X":"fermions have unstable bound states","Y":"fermions form bosonic cooper pairs due to pauli exclusion","Z":"fermions react strongly and destabalize the condensate"},"a":{"t":"fermions form bosonic cooper pairs due to pauli exclusion","l":"Y"}}]},
+{"i":94759,"s":"phys","f":"MC","qt":"tossup","n":1554,"q":"Fermionic condensates are rare because","c":{"W":"most particles are bosons","X":"fermions have unstable bound states","Y":"fermions form bosonic cooper pairs due to pauli exclusion","Z":"fermions react strongly and destabilize the condensate"},"a":{"t":"fermions form bosonic cooper pairs due to pauli exclusion","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7548","q":[
 {"i":94760,"s":"phys","f":"MC","qt":"bonus","n":1555,"q":"Cooper pairs have been observably bound by","c":{"W":"phonons","X":"photons","Y":"gluons","Z":"plasmons"},"a":{"t":"phonons","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7549","q":[
@@ -3764,7 +3764,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7605","q":[
 {"i":94860,"s":"phys","f":"MC","qt":"tossup","n":1662,"q":"Which of the following pairings is least correct?","c":{"W":"strong nuclear force: very strong: short range","X":"weak nuclear force: very weak: long range","Y":"electromagnetism: strong:long range","Z":"gravity: weak : long range"},"a":{"t":"weak nuclear force: very weak: long range","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7605","q":[
-{"i":96405,"s":"phys","f":"MC","qt":"bonus","n":1663,"q":"Which of the following is not a consequence of general relativity?","c":{"W":"Time goes more slowly in higher gravitational fields.","X":"Orbits precess in a way unexpected in Newton's theory of gravity.","Y":"Rays of light always move in a straight line iregardless of a gravitational field.","Z":"Frame-dragging, in which a rotating mass \"drags along\" the space time around it."},"a":{"t":"Rays of light always move in a straight line iregardless of a gravitational field.","l":"Y"}}]},
+{"i":96405,"s":"phys","f":"MC","qt":"bonus","n":1663,"q":"Which of the following is not a consequence of general relativity?","c":{"W":"Time goes more slowly in higher gravitational fields.","X":"Orbits precess in a way unexpected in Newton's theory of gravity.","Y":"Rays of light always move in a straight line regardless of a gravitational field.","Z":"Frame-dragging, in which a rotating mass \"drags along\" the space time around it."},"a":{"t":"Rays of light always move in a straight line regardless of a gravitational field.","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7607","q":[
 {"i":94861,"s":"phys","f":"MC","qt":"tossup","n":1664,"q":"An object has a density of 0.50Kg/m^3 and a mass of 10.0Kg . Assuming g=10.0m/s^2 What is the buoyant force in newtons when it is placed in water?","c":{"W":"100","X":"200","Y":"0.5","Z":"500"},"a":{"t":"100","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7607","q":[

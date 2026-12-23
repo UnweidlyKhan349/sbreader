@@ -634,7 +634,7 @@
 "71189":{"al":"Raphides [NB] PLANT 14"},
 "71190":{"al":"Glucagon-like peptide-1 (ACCEPT: GLP-1) [NB] ANAT 12"},
 "71191":{"al":"Elaioplasts [NB] PLANT 16"},
-"71192":{"c":{"W":"Archaeopteryx [read: ahr-kee-OP-tuh-riks]","X":"Tiktaalik","Y":"Australopithacus","Z":"Quetzalcoatlus [read: KWET-sahl-koh-AT-lus]"},"al":"X) Tiktaalik [NB] TAX 14"},
+"71192":{"c":{"W":"Archaeopteryx [read: ahr-kee-OP-tuh-riks]","X":"Tiktaalik","Y":"Australopithecus","Z":"Quetzalcoatlus [read: KWET-sahl-koh-AT-lus]"},"al":"X) Tiktaalik [NB] TAX 14"},
 "71193":{"al":"Ganoine (ACCEPT: Ganoin) [NB] ANAT 18"},
 "71194":{"al":"W) Scotopsin [NB] ANAT 15"},
 "71195":{"al":"Histidine [SZ] BCHEM 17"},

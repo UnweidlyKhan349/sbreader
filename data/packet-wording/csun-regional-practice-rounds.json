@@ -113,7 +113,7 @@
 "123390":{"cl":"abcd","al":"C -- THEY POSSESS BILATERAL SYMMETRY"},
 "123391":{"q":"Vegetable oil is made into margarine through:","cl":"abcd","c":{"W":"halogenation","X":"partial hydrogenation","Y":"methylation","Z":"oxidation"},"al":"B -- PARTIAL HYDROGENATION"},
 "123393":{"cl":"abcd","c":{"W":"2 meters","X":"4 meters","Y":"6 meters","Z":"8 meters."},"al":"B -- 4 METERS"},
-"123394":{"q":"A square matrix that has all zeros below the main diagonal is called:","cl":"abcd","c":{"W":"upper triangular","X":"singular","Y":"lower triangular","Z":"invertable"},"al":"A -- UPPER TRIANGULAR"},
+"123394":{"c":{"W":"upper triangular","X":"singular","Y":"lower triangular","Z":"invertible"},"q":"A square matrix that has all zeros below the main diagonal is called:","cl":"abcd","al":"A -- UPPER TRIANGULAR"},
 "123397":{"cl":"abcd","al":"D -- SULFUR"},
 "124978":{"cl":"abcd","al":"C -- TEMPERATURE","c":{"W":"friction","X":"internal energy","Y":"temperature","Z":"potential energy"}},
 "124979":{"cl":"abcd","al":"B -- THE UNIVERSE WILL BE AT THE SAME TEMPERATURE EVERYWHERE."},

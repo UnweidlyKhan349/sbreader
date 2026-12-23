@@ -340,7 +340,7 @@
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3637","q":[
 {"i":89194,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"Who’s book, titled “Concerning the Revolutions of Celestial Spheres”, is considered to mark the birth of modern astronomy?","a":{"t":"COPERNICUS","ax":["Nicolaus Copernicus"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3638","q":[
-{"i":89195,"s":"math","f":"MC","qt":"tossup","n":13,"q":"Which of the following mathematicians is responsible for the Cartesian plane that is also known as the rectangular coordinate system:","c":{"W":"Pythagoroas","X":"Rene Descartes","Y":"Kirk Godel","Z":"Fredric Gauss"},"a":{"t":"Rene Descartes","l":"X"}}]},
+{"i":89195,"s":"math","f":"MC","qt":"tossup","n":13,"q":"Which of the following mathematicians is responsible for the Cartesian plane that is also known as the rectangular coordinate system:","c":{"W":"Pythagoras","X":"Rene Descartes","Y":"Kirk Godel","Z":"Fredric Gauss"},"a":{"t":"Rene Descartes","l":"X"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3638","q":[
 {"i":89196,"s":"math","f":"SA","qt":"bonus","n":13,"q":"The imaginary unit i is numerically defined as what?","a":{"t":"√(-1)","ac":["i^2 = -1"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3639","q":[
@@ -562,7 +562,7 @@
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3694","q":[
 {"i":89306,"s":"chem","f":"SA","qt":"bonus","n":19,"q":"To the nearest whole number, convert 0.300 atmosphere into millimeters of mercury, or torr:","a":{"t":"228 MILLIMETERS OF MERCURY","ax":["228 TORR","228 mmhg","228 mm hg"]}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3695","q":[
-{"i":89307,"s":"ess","f":"MC","qt":"tossup","n":20,"q":"What is the term for the amount of energy released from each square meter of an object’s surface each second:","c":{"W":"energy flux","X":"Pascal’s Law","Y":"Boltzman’s Equation","Z":"Kelvin’s Law"},"a":{"t":"energy flux","l":"W"}}]},
+{"i":89307,"s":"ess","f":"MC","qt":"tossup","n":20,"q":"What is the term for the amount of energy released from each square meter of an object’s surface each second:","c":{"W":"energy flux","X":"Pascal’s Law","Y":"Boltzmann’s Equation","Z":"Kelvin’s Law"},"a":{"t":"energy flux","l":"W"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3695","q":[
 {"i":89308,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"When a superior planet is at quadrature in reference to the Earth, what is its elongation in degrees?","a":{"t":"90°"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3696","q":[
@@ -666,7 +666,7 @@
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3720","q":[
 {"i":89358,"s":"math","f":"SA","qt":"bonus","n":20,"q":"If you start with 1 bacterium and double the number every 15 minutes, how many bacteria will you have at the end of 3 hours and 45 minutes?","a":{"t":"32,768","ax":["2^15"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3721","q":[
-{"i":89359,"s":"ess","f":"MC","qt":"tossup","n":21,"q":"The ability of rock or soil to transmit water is called its:","c":{"W":"permeability","X":"porosity","Y":"viscosity","Z":"wetability"},"a":{"t":"permeability","l":"W"}}]},
+{"i":89359,"s":"ess","f":"MC","qt":"tossup","n":21,"q":"The ability of rock or soil to transmit water is called its:","c":{"W":"permeability","X":"porosity","Y":"viscosity","Z":"wettability"},"a":{"t":"permeability","l":"W"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3721","q":[
 {"i":89360,"s":"ess","f":"SA","qt":"bonus","n":21,"q":"Order the following minerals from the hardest to the softest: Topaz; Corundum; Quartz; Fluorite","a":{"t":"CORUNDUM; TOPAZ; QUARTZ; FLUORITE"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3722","q":[
@@ -834,7 +834,7 @@
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3363","q":[
 {"i":89442,"s":"math","f":"SA","qt":"bonus","n":13,"q":"What is the greatest common divisor for the numbers 102 and 30?","a":{"t":"6"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3364","q":[
-{"i":89443,"s":"ess","f":"MC","qt":"tossup","n":14,"q":"Which of the following minerals best illustrates the property of cleavage:","c":{"W":"quartz","X":"chrysotite","Y":"pyrite","Z":"mica"},"a":{"t":"mica","l":"Z"}}]},
+{"i":89443,"s":"ess","f":"MC","qt":"tossup","n":14,"q":"Which of the following minerals best illustrates the property of cleavage:","c":{"W":"quartz","X":"chrysotile","Y":"pyrite","Z":"mica"},"a":{"t":"mica","l":"Z"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3364","q":[
 {"i":89444,"s":"ess","f":"MC","qt":"bonus","n":14,"q":"Which of the following is an example of a metamorphic rock:","c":{"W":"gneiss","X":"granite","Y":"sandstone","Z":"limestone"},"a":{"t":"gneiss","l":"W"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3365","q":[
@@ -854,7 +854,7 @@
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3369","q":[
 {"i":89454,"s":"bio","f":"SA","qt":"bonus","n":19,"q":"Which white blood cell is typically known as the body’s first line of defense:","a":{"t":"NEUTROPHIL","ac":["POLYMORPHONUCLEAR LEUKOCYTE","PMN"],"ax":["polymorphonuclear neutrophil"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3370","q":[
-{"i":89455,"s":"ess","f":"MC","qt":"tossup","n":20,"q":"What is the astronomical term for the successive dimming of light as it moves through space:","c":{"W":"interstellar extinction","X":"refraction","Y":"rarefraction","Z":"blotting"},"a":{"t":"interstellar extinction","l":"W"}}]},
+{"i":89455,"s":"ess","f":"MC","qt":"tossup","n":20,"q":"What is the astronomical term for the successive dimming of light as it moves through space:","c":{"W":"interstellar extinction","X":"refraction","Y":"rarefaction","Z":"blotting"},"a":{"t":"interstellar extinction","l":"W"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3370","q":[
 {"i":89456,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"What is the constant called that is the average flux of the Sun’s energy arriving at the Earth:","a":{"t":"SOLAR CONSTANT"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3371","q":[
@@ -928,9 +928,9 @@
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3388","q":[
 {"i":89491,"s":"math","f":"SA","qt":"tossup","n":13,"q":"Convert -720° into radians:","a":{"t":"-4π rad","ac":["-4π"],"ax":["-4π radians"]}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3388","q":[
-{"i":89492,"s":"math","f":"SA","qt":"bonus","n":13,"q":"Find the x and y intersepts of the parabola y = 2x^2 and its inverse:","a":{"t":"(0, 0)"}}]},
+{"i":89492,"s":"math","f":"SA","qt":"bonus","n":13,"q":"Find the x and y intercepts of the parabola y = 2x^2 and its inverse:","a":{"t":"(0, 0)"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3389","q":[
-{"i":89493,"s":"ess","f":"MC","qt":"tossup","n":14,"q":"The first sedimentary rocks were laid down some 3.7 billion years ago in what era:","c":{"W":"Precambrian","X":"Cambrian","Y":"Paleozoic","Z":"Phenerozoic"},"a":{"t":"Precambrian","l":"W"}}]},
+{"i":89493,"s":"ess","f":"MC","qt":"tossup","n":14,"q":"The first sedimentary rocks were laid down some 3.7 billion years ago in what era:","c":{"W":"Precambrian","X":"Cambrian","Y":"Paleozoic","Z":"Phanerozoic"},"a":{"t":"Precambrian","l":"W"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3389","q":[
 {"i":89494,"s":"ess","f":"MC","qt":"bonus","n":14,"q":"The supercontinent Pangea started to break apart into our present day continents approximately how many million years ago:","c":{"W":"100","X":"200","Y":"300","Z":"400"},"a":{"t":"200","l":"X"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3390","q":[
@@ -942,13 +942,13 @@
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3391","q":[
 {"i":89498,"s":"energy","f":"MC","qt":"bonus","n":16,"q":"Which of the following shows a superclass-subclass relation:","c":{"W":"holiday – Labor Day","X":"Labor day – holiday","Y":"car – wheel","Z":"wheel – car"},"a":{"t":"holiday – Labor Day","l":"W"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3392","q":[
-{"i":89499,"s":"phys","f":"MC","qt":"tossup","n":17,"q":"When marchers break step while crossing a bridge, they do so to avoid a possible bridge collapse, which is based mostly on this physical concept:","c":{"W":"isostacy","X":"inertia","Y":"resonance","Z":"chaos"},"a":{"t":"resonance","l":"Y"}}]},
+{"i":89499,"s":"phys","f":"MC","qt":"tossup","n":17,"q":"When marchers break step while crossing a bridge, they do so to avoid a possible bridge collapse, which is based mostly on this physical concept:","c":{"W":"isostasy","X":"inertia","Y":"resonance","Z":"chaos"},"a":{"t":"resonance","l":"Y"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3392","q":[
 {"i":89500,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"The electromagnetic force is carried by this familiar boson:","a":{"t":"PHOTON"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3393","q":[
 {"i":89501,"s":"bio","f":"MC","qt":"tossup","n":18,"q":"In plants, stomata are made up of which of the following:","c":{"W":"guard cells and collenchyma cells","X":"collenchyma cells and parenchyma cells","Y":"parenchyma cells and stomatal pores","Z":"guard cells and stomatal pores"},"a":{"t":"guard cells and stomatal pores","l":"Z"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3393","q":[
-{"i":89502,"s":"bio","f":"MC","qt":"bonus","n":18,"q":"Which of the following is NOT true:","c":{"W":"sperm and egg contribute equal amounts of genetic information to the zygote","X":"in the first meiotic division a polar body is formed","Y":"in deuterastomes, the blastopore forms the anus","Z":"most angiosperms and vertebrates are diploid"},"a":{"t":"sperm and egg contribute equal amounts of genetic information to the zygote","l":"W"}}]},
+{"i":89502,"s":"bio","f":"MC","qt":"bonus","n":18,"q":"Which of the following is NOT true:","c":{"W":"sperm and egg contribute equal amounts of genetic information to the zygote","X":"in the first meiotic division a polar body is formed","Y":"in deuterostomes, the blastopore forms the anus","Z":"most angiosperms and vertebrates are diploid"},"a":{"t":"sperm and egg contribute equal amounts of genetic information to the zygote","l":"W"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3394","q":[
 {"i":89503,"s":"chem","f":"MC","qt":"tossup","n":19,"q":"In the compound n-pentane, the n stands for:","c":{"W":"normal","X":"nano","Y":"nitro","Z":"non-isomer"},"a":{"t":"normal","l":"W"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3394","q":[
@@ -1004,7 +1004,7 @@
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3407","q":[
 {"i":89529,"s":"energy","f":"SA","qt":"tossup","n":7,"q":"What famous psychologist’s theory of personality introduced the concepts of race memory and the collective unconscious?","a":{"t":"CARL JUNG","ac":["JUNG"],"ax":["carl gustav jung"]}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3407","q":[
-{"i":89530,"s":"energy","f":"MC","qt":"bonus","n":7,"q":"What optical instrument is an essential tool used for a number of purposes in surveying, navigation, and meteorology:","c":{"W":"wallastone prism","X":"theodolite","Y":"immerect","Z":"two way parralax meter"},"a":{"t":"theodolite","l":"X"}}]},
+{"i":89530,"s":"energy","f":"MC","qt":"bonus","n":7,"q":"What optical instrument is an essential tool used for a number of purposes in surveying, navigation, and meteorology:","c":{"W":"wallastone prism","X":"theodolite","Y":"immerect","Z":"two way parallax meter"},"a":{"t":"theodolite","l":"X"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3408","q":[
 {"i":89531,"s":"energy","f":"MC","qt":"tossup","n":8,"q":"A computer that delivers web pages is called a:","c":{"W":"web site","X":"web page","Y":"web server","Z":"web master"},"a":{"t":"web server","l":"Y"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3409","q":[
@@ -1016,7 +1016,7 @@
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3410","q":[
 {"i":89536,"s":"chem","f":"SA","qt":"bonus","n":10,"q":"You have added 750 milliliters of water to a flask containing 250 milliliters of a 20% salt solution. What is the final salt concentration in percent?","a":{"t":"5%"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3411","q":[
-{"i":89537,"s":"bio","f":"MC","qt":"tossup","n":11,"q":"Which of the following does NOT occur in mitosis:","c":{"W":"cytokinesis","X":"sets of sister chromatids line up singly","Y":"sister chomatids separate as the centromere divides","Z":"synapses"},"a":{"t":"synapses","l":"Z"}}]},
+{"i":89537,"s":"bio","f":"MC","qt":"tossup","n":11,"q":"Which of the following does NOT occur in mitosis:","c":{"W":"cytokinesis","X":"sets of sister chromatids line up singly","Y":"sister chromatids separate as the centromere divides","Z":"synapses"},"a":{"t":"synapses","l":"Z"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3411","q":[
 {"i":89538,"s":"bio","f":"MC","qt":"bonus","n":11,"q":"CAM plants are:","c":{"W":"a variation of C4 plants which allows them to fix carbon only at night","X":"a variation of C3 plants allowing for more efficient use of water","Y":"a type of C3 plant adapted to the tropical rain forest","Z":"a type of plant found in the Kamchaka peninsula which use hydrogen sulfide as its proton donor"},"a":{"t":"a variation of C4 plants which allows them to fix carbon only at night","l":"W"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3412","q":[
@@ -1182,7 +1182,7 @@
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3452","q":[
 {"i":89620,"s":"phys","f":"MC","qt":"bonus","n":2,"q":"Which of the following is true concerning objects moving down an inclined plane:","c":{"W":"a solid cylinder will roll faster than a hollow cylinder regardless of the mass or outer diameter of either cylinder","X":"a hollow cylinder will roll faster than a solid cylinder regardless of the mass or outer diameter of either cylinder","Y":"a solid cylinder will roll at the same rate as a hollow cylinder regardless of the mass or outer diameter of either cylinder","Z":"a solid cylinder will roll slower than a hollow cylinder of twice the mass and outer diameter of the solid cylinder"},"a":{"t":"a solid cylinder will roll faster than a hollow cylinder regardless of the mass or outer diameter of either cylinder","l":"W"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3453","q":[
-{"i":89621,"s":"bio","f":"MC","qt":"tossup","n":3,"q":"The propagation of an action potential down a myelinated nerve occurs by which of the following methods:","c":{"W":"synaptic transmission","X":"initiation and regeneration","Y":"saltatory conduction","Z":"absolute propagatio"},"a":{"t":"saltatory conduction","l":"Y"}}]},
+{"i":89621,"s":"bio","f":"MC","qt":"tossup","n":3,"q":"The propagation of an action potential down a myelinated nerve occurs by which of the following methods:","c":{"W":"synaptic transmission","X":"initiation and regeneration","Y":"saltatory conduction","Z":"absolute propagation"},"a":{"t":"saltatory conduction","l":"Y"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3453","q":[
 {"i":89622,"s":"bio","f":"MC","qt":"bonus","n":3,"q":"The Frank Starling Law depends most directly on which of the following:","c":{"W":"the ability of cardiac sarcoplasmic reticula to sense sarcomere distension","X":"the ability of the action potential to be lowered as the heart is filled with more blood","Y":"optimal sarcomere length for strength of contraction","Z":"retrograde pulmonic stenosis"},"a":{"t":"optimal sarcomere length for strength of contraction","l":"Y"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3454","q":[

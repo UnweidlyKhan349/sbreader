@@ -120,7 +120,7 @@
 {"rl":"Aug 11 · Mark Keppel","r":null,"u":"https://scibowldb.com/tossup/4609","q":[
 {"i":95076,"s":"ess","f":"MC","qt":"tossup","n":6,"q":"About how long does it take for the moon to rotate about its axis?","c":{"W":"365 days","X":"1 week","Y":"30 days","Z":"24 hours"},"a":{"t":"30 days","l":"Y"}}]},
 {"rl":"Aug 11 · Mark Keppel","r":null,"u":"https://scibowldb.com/bonus/4609","q":[
-{"i":95077,"s":"ess","f":"MC","qt":"bonus","n":7,"q":"According to recent theories, which planet collided with the Earth to form the Moon?","c":{"W":"Gaia","X":"Ares","Y":"Gamede","Z":"Theia"},"a":{"t":"Theia","l":"Z"}}]},
+{"i":95077,"s":"ess","f":"MC","qt":"bonus","n":7,"q":"According to recent theories, which planet collided with the Earth to form the Moon?","c":{"W":"Gaia","X":"Ares","Y":"Ganymede","Z":"Theia"},"a":{"t":"Theia","l":"Z"}}]},
 {"rl":"Aug 11 · Mark Keppel","r":null,"u":"https://scibowldb.com/tossup/4611","q":[
 {"i":95078,"s":"phys","f":"MC","qt":"tossup","n":8,"q":"Consider a movable piston with gas particles in its cylinder. If the pressure inside the cylinder is greater than the pressure outside of it, then:","c":{"W":"The change in volume is positive, and the change in work done by the gas is positive.","X":"The change in volume is positive, and the change in work done by the gas is negative.","Y":"The change in volume is negative, and the change in work done by the gas is positive.","Z":"The change in volume is negative, and the change in work done by the gas is negative."},"a":{"t":"The change in volume is positive, and the change in work done by the gas is positive.","l":"W"}}]},
 {"rl":"Aug 11 · Mark Keppel","r":null,"u":"https://scibowldb.com/bonus/4611","q":[
@@ -402,7 +402,7 @@
 {"rl":"Aug 25 · Palo Alto","r":null,"u":"https://scibowldb.com/tossup/4689","q":[
 {"i":95210,"s":"ess","f":"SA","qt":"tossup","n":9,"q":"In the Northern Hemisphere, what direction do hurricanes rotate?","a":{"t":"COUNTERCLOCKWISE","ax":["ccw","anticlockwise"]}}]},
 {"rl":"Aug 25 · Palo Alto","r":null,"u":"https://scibowldb.com/bonus/4689","q":[
-{"i":95211,"s":"ess","f":"MC","qt":"bonus","n":10,"q":"What is the name of winds that flow parallel to isobars because of a balance between the Coriolis Force and Pressure Gradient Force?","c":{"W":"Trade Winds","X":"Equatrophic Winds","Y":"Isotrophic Winds","Z":"Geostrophic Winds"},"a":{"t":"Geostrophic Winds","l":"Z"}}]},
+{"i":95211,"s":"ess","f":"MC","qt":"bonus","n":10,"q":"What is the name of winds that flow parallel to isobars because of a balance between the Coriolis Force and Pressure Gradient Force?","c":{"W":"Trade Winds","X":"Equatrophic Winds","Y":"Isotropic Winds","Z":"Geostrophic Winds"},"a":{"t":"Geostrophic Winds","l":"Z"}}]},
 {"rl":"Aug 25 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4690","q":[
 {"i":95212,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"To what plant division are members of the genus Marchantia classified?","c":{"W":"Bryophyta","X":"Pteridophyta","Y":"Gnetophyta","Z":"Magnoliophyta"},"a":{"t":"Bryophyta","l":"W"}}]},
 {"rl":"Aug 25 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4690","q":[
@@ -1098,7 +1098,7 @@
 {"rl":"Sep 8 · Palo Alto","r":null,"u":"https://scibowldb.com/bonus/4888","q":[
 {"i":95524,"s":"phys","f":"MC","qt":"bonus","n":6,"q":"What is the half-life of the most common isotope of uranium found in nature, also used in nuclear power plants?","c":{"W":"8.2 billion years","X":"4.5 billion years","Y":"6.7 billion years","Z":"3.9 billion years"},"a":{"t":"4.5 billion years","l":"X"}}]},
 {"rl":"Sep 8 · Palo Alto","r":null,"u":"https://scibowldb.com/tossup/4889","q":[
-{"i":95525,"s":"phys","f":"SA","qt":"tossup","n":7,"q":"What is the value of the speed of light in km/s, with 2 significant figures?","a":{"t":"3.0 × 10^5","ax":["300000"],"rj":["3 × 10^5 or 300000"]}}]},
+{"i":95525,"s":"phys","f":"SA","qt":"tossup","n":7,"q":"What is the value of the speed of light in km/s, with 2 significant figures?","a":{"t":"3.0 × 10^5","rj":["3 × 10^5","300000"]}}]},
 {"rl":"Sep 8 · Palo Alto","r":null,"u":"https://scibowldb.com/bonus/4889","q":[
 {"i":95526,"s":"phys","f":"SA","qt":"bonus","n":8,"q":"If spaceship A and spaceship B pass each other going in opposite directions at 3/5 of the speed of light, at what speed does spaceship B appear to be going, to an observer in spaceship A?","a":{"t":"15/17 c","ac":["15/17"],"ax":["0.88c","0.882c"]}}]},
 {"rl":"Sep 8 · Palo Alto","r":null,"u":"https://scibowldb.com/tossup/4890","q":[
@@ -1504,7 +1504,7 @@
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5000","q":[
 {"i":95693,"s":"chem","f":"MC","qt":"bonus","n":70,"q":"Which of the following molecules is a saturated hydrocarbon?","c":{"W":"C2H4","X":"C3H8","Y":"CH3OH","Z":"C4H6"},"a":{"t":"C3H8","l":"X"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5001","q":[
-{"i":95694,"s":"chem","f":"MC","qt":"tossup","n":71,"q":"A tetrahedral molecule, XY4 would be formed if X were using the orbital hybridization:","c":{"W":"p2","X":"s2","Y":"sp^2","Z":"sp^3"},"a":{"t":"sp^3","l":"Z"}}]},
+{"i":95694,"s":"chem","f":"MC","qt":"tossup","n":71,"q":"A tetrahedral molecule, XY4 would be formed if X were using the orbital hybridization:","c":{"W":"p^2","X":"s^2","Y":"sp^2","Z":"sp^3"},"a":{"t":"sp^3","l":"Z"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5001","q":[
 {"i":95695,"s":"chem","f":"MC","qt":"bonus","n":72,"q":"How does a Bronsted-Lowry acid differ from its conjugate base?","c":{"W":"The acid has one more proton.","X":"The acid has one less proton.","Y":"The acid has one more electron.","Z":"The acid has one less electron."},"a":{"t":"The acid has one more proton.","l":"W"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5002","q":[
@@ -1936,7 +1936,7 @@
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5130","q":[
 {"i":95883,"s":"math","f":"MC","qt":"bonus","n":7,"q":"The z-score for Shantanu's physics test grade was found to be 0.375. If he scored a 94 on the test, and the standard deviation was 8, what was the mean test score on the physics test?","c":{"W":"91","X":"95","Y":"92","Z":"98"},"a":{"t":"91","l":"W"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5131","q":[
-{"i":95884,"s":"math","f":"SA","qt":"tossup","n":8,"q":"In simplest terms, find the value of the limit as x approaches 0 of (4^x − 2^x)/x","a":{"t":"ln(2)","ac":["ln 2"],"ax":["ln(4) − ln(2)"]}}]},
+{"i":95884,"s":"math","f":"SA","qt":"tossup","n":8,"q":"In simplest terms, find the value of the limit as x approaches 0 of (4^x − 2^x)/x","a":{"t":"ln(2)","ac":["ln 2"],"rj":["ln(4) - ln(2)"]}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5131","q":[
 {"i":95885,"s":"math","f":"SA","qt":"bonus","n":9,"q":"How many real solutions for x does the equation x = ln(x) + 2 have?","a":{"t":"2"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5132","q":[

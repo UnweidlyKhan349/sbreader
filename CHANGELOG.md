@@ -575,3 +575,6 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Right answers are no longer refused for how they are typed. Every question was tested with right answers in every usual form, and these now pass: `10 ohms` for 10 Ω, `+/-2/3` for ±2/3, `6 1/4` for 25/4, `negative two`, `101,325`, `ii and iii`, `everything but 2`, `3 < 1 < 2` for a ranking, an item written out in full, and an answer with a question mark after it.
 - British spellings (`sulphur`, `colour`, `oesophagus`) are right, not Close.
 - About 5,000 questions take another name for their answer that other questions with the same answer already took (`stratocone` for stratovolcano, `h-bonding` for hydrogen bonds), and 102 questions whose packet lists several accepted answers now take each of them.
+- `2i - 2` is right for –2 + 2i, and 41 other questions take an answer their packet refused although it is right (`i + 7` for 7 + i, `1st law of thermodynamics` for conservation of energy, `Ca` for Ca^(2+)).
+- About 20 questions no longer take an answer their packet rightly refuses (`formylmethionine` for methionine, `Lenz's law` for Faraday's law, `cytoplasm` for the nucleus).
+- Every question was scanned for slips: about 950 had spelling mistakes, lost hyphens or lost exponents mended ("Schwarschild", "electronpositron", "m/s2").

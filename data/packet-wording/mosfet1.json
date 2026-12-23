@@ -552,7 +552,7 @@
 "69838":{"q":"[6] Sanjay rolls a fair six-sided die twice. What is the probability that the two rolls are different?","al":"5/6 [Combo, GW]"},
 "69839":{"q":"[6] A triangle has vertices at (1, 2), (5, –2), and (3, 3). What are the coordinates of the centroid of the triangle?","al":"(3, 1) [Geometry, GW]"},
 "69840":{"q":"[7] How many joules are in 10 watt-hours?","al":"36000 [Misc, GW]"},
-"69841":{"q":"[7] In a population of 100 organisms in Hardy-Weinburg equilibrium, 36 organisms are homozygous recessive for a certain trait. How many organisms are heterozygous for this trait?","al":"48 [Genetics, GW]"},
+"69841":{"q":"[7] In a population of 100 organisms in Hardy-Weinberg equilibrium, 36 organisms are homozygous recessive for a certain trait. How many organisms are heterozygous for this trait?","al":"48 [Genetics, GW]"},
 "69842":{"q":"[7] What is the second derivative of x^2 – x with respect to x?","al":"2 [Calculus, SS]"},
 "69843":{"q":"[7] A 150-gram block, which is initially at rest, experiences an impulse of 3 newton-seconds. What is the velocity of the block after the impulse?","al":"20 METERS PER SECOND [Mech, GW]"},
 "69845":{"q":"[8] The G-string of a violin vibrates at a frequency of 200 hertz. What is the frequency of the 3rd overtone?","al":"800 HERTZ [Mech, SS]"},

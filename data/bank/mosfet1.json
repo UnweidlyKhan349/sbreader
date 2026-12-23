@@ -589,7 +589,7 @@
 {"i":69839,"s":"math","f":"SA","qt":"bonus","n":22,"q":"A triangle has vertices at (1, 2), (5, –2), and (3, 3). What are the coordinates of the centroid of the triangle?","a":{"t":"(3, 1)"},"pg":11}]},
 {"rl":"MOSFET Round 7 (done)","r":7,"u":"https://lebot.djiang.xyz/packets/mosfet1/MOSFET%20Round%207%20%28done%29.pdf","q":[
 {"i":69840,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"How many joules are in 10 watt-hours?","a":{"t":"36000"},"pg":1},
-{"i":69841,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"In a population of 100 organisms in Hardy-Weinburg equilibrium, 36 organisms are homozygous recessive for a certain trait. How many organisms are heterozygous for this trait?","a":{"t":"48"},"pg":1},
+{"i":69841,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"In a population of 100 organisms in Hardy-Weinberg equilibrium, 36 organisms are homozygous recessive for a certain trait. How many organisms are heterozygous for this trait?","a":{"t":"48"},"pg":1},
 {"i":69842,"s":"math","f":"SA","qt":"tossup","n":10,"q":"What is the second derivative of x^2 – x with respect to x?","a":{"t":"2"},"pg":5},
 {"i":69843,"s":"phys","f":"SA","qt":"tossup","n":19,"q":"A 150-gram block, which is initially at rest, experiences an impulse of 3 newton-seconds. What is the velocity of the block after the impulse?","a":{"t":"20 METERS PER SECOND"},"pg":10}]},
 {"rl":"MOSFET Round 8 (done)","r":8,"u":"https://lebot.djiang.xyz/packets/mosfet1/MOSFET%20Round%208%20%28done%29.pdf","q":[

@@ -625,7 +625,7 @@
 {"i":71123,"s":"ess","f":"MC","qt":"bonus","n":null,"q":"Sediments in which of the following depositional environments are least well sorted?","a":{"t":"Glacial Till","l":"Z"},"c":{"W":"Continental Shelf","X":"Sand Dune","Y":"Lake","Z":"Glacial Till"}},
 {"i":71124,"s":"math","f":"MC","qt":"bonus","n":null,"q":"Which of the following is not a zero of the equation y = x^3 - 7x^2 - x + 7?","a":{"t":"-7","l":"Z"},"c":{"W":"1","X":"7","Y":"-1","Z":"-7"}}]},
 {"rl":"MOSFET Round 1","r":1,"u":"https://drive.google.com/file/d/1ryTkhwi8mjGtbcNTN_J12R4Tcaqr3UEb/view","q":[
-{"i":85465,"s":"chem","f":"SA","qt":"tossup","n":null,"q":"Milikan’s oil drop experiment was used to deduce the negative charge of what subatomic particles?","a":{"t":"Electrons","ax":["e-"]}}]},
+{"i":85465,"s":"chem","f":"SA","qt":"tossup","n":null,"q":"Millikan’s oil drop experiment was used to deduce the negative charge of what subatomic particles?","a":{"t":"Electrons","ax":["e-"]}}]},
 {"rl":"MOSFET Round 7","r":7,"u":"https://drive.google.com/file/d/1py81jojVwWsV4wiqVrShZcU-JGqq6GBR/view","q":[
 {"i":41523,"s":"math","f":"MC","qt":"bonus","n":22,"q":"Which of the following numbers is NOT a prime factor of 2^16 - 1?","a":{"t":"11","l":"Y"},"c":{"W":"3","X":"5","Y":"11","Z":"17"}}]}
 ]

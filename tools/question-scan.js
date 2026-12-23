@@ -1,0 +1,53 @@
+#!/usr/bin/env node
+/* Looks through every played question for slips a script can see (added
+   December 23, 2026, after a read of the whole bank for the owner):
+
+     node tools/question-scan.js [slug …]   list what it finds (every set
+                                            when none is named); exit 1 if any
+
+   1. a known misspelling (tools/misspellings.json, about 800 words that packets
+      had wrong; add the ones a reader finds) in the question, choices or key;
+   2. two choices that read the same;
+   3. a question that ends "??", or starts with "Multiple Choice";
+   4. an accept or reject entry that starts with "or".
+
+   npm test runs it on the whole bank. A distractor misspelled on purpose
+   (its right spelling is another choice) goes in ON_PURPOSE. */
+const path = require('path');
+const ROOT = path.join(__dirname, '..');
+const WORDS = require('./misspellings.json');
+
+// Misspelled on purpose, or a word that only looks misspelled there.
+const ON_PURPOSE = new Set([121165, 97155, 95652]);
+
+function scan(questions) {
+  const found = [];
+  for (const q of questions) {
+    const say = (what) => found.push({ id: q.id, set: q.tSlug, what });
+    const choices = Object.values(q.choices || {});
+    if (!ON_PURPOSE.has(q.id)) {
+      for (const text of [q.question, q.answer.text, ...choices]) {
+        for (const w of String(text || '').match(/(?<![A-Za-zÀ-ɏ])[A-Za-z]{4,}(?![A-Za-zÀ-ɏ])/g) || []) {
+          const k = w.toLowerCase();
+          if (Object.hasOwn(WORDS, k)) say(`"${w}" → ${WORDS[k]}`);
+        }
+      }
+    }
+    if (new Set(choices.map((c) => String(c).trim())).size < choices.length) say('two choices are the same: ' + choices.join(' / '));
+    if (/\?\?\s*$/.test(q.question)) say('ends "??"');
+    if (/^Multiple (Choice|Choic|Chioce)\b/i.test(q.question)) say('starts with the question type');
+    for (const s of [...(q.answer.accept || []), ...(q.answer.reject || [])]) if (/^or\s/i.test(String(s))) say(`list entry "${s}"`);
+  }
+  return found;
+}
+
+if (require.main === module) {
+  const { loadCorpus } = require(path.join(ROOT, 'tests/helpers.js'));
+  const only = new Set(process.argv.slice(2));
+  const qs = loadCorpus().questions.filter((q) => !only.size || only.has(q.tSlug));
+  const found = scan(qs);
+  for (const f of found) console.log(`${f.id} [${f.set}] ${f.what}`);
+  console.log(`${qs.length} questions, ${found.length} to look at`);
+  process.exitCode = found.length ? 1 : 0;
+}
+module.exports = { scan };

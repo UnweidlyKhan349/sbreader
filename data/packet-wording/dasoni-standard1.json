@@ -14,7 +14,7 @@
 "54693":{"c":{"W":"Phosphodiester [foss-foe-die-ES-ter]","X":"Glycosidic [gly-kuh-SIH-dic]","Y":"Peptide","Z":"Ether"},"al":"W) PHOSPHODIESTER [GKD]"},
 "54694":{"q":"Phosphofructokinase [foss-foe-FROOK-toe-KYE-nase] is an enzyme involved in glycolysis. When ATP levels are high, ATP binds to a site on phosphofructokinase other than the active site, inhibiting it. What is the term for this type of enzymatic regulation?","al":"ALLOSTERY (ACCEPT: ALLOSTERIC) [GKD]"},
 "54695":{"al":"2, 3, 1 (ACCEPT: SULFURIC ACID, AMMONIUM, WATER) [GKD["},
-"54696":{"q":"The Haber process is the gas-phase reaction between nitrogen and hydrogen to form ammonia. Using Le Chatlier’s [luh SHAT-lee-AY’s] principle, identify all of the following four changes that would shift the reaction towards the products, given that the reaction is exothermic: 1) Adding catalyst 2) Increasing temperature 3) Increasing pressure 4) Adding nitrogen gas","al":"3 AND 4 (ACCEPT INCREASING PRESSURE, ADDING NITROGEN GAS) [GKD]"},
+"54696":{"q":"The Haber process is the gas-phase reaction between nitrogen and hydrogen to form ammonia. Using Le Chatelier’s [luh SHAT-lee-AY’s] principle, identify all of the following four changes that would shift the reaction towards the products, given that the reaction is exothermic: 1) Adding catalyst 2) Increasing temperature 3) Increasing pressure 4) Adding nitrogen gas","al":"3 AND 4 (ACCEPT INCREASING PRESSURE, ADDING NITROGEN GAS) [GKD]"},
 "54697":{"al":"X) BOTTOM RIGHT [EB]"},
 "54698":{"al":"2, 1, 4, 3 (ACCEPT: END OF THE DEVONIAN, BREAKUP OF PANGEA, THE KT EXTINCTION, THE YOUNGER DRYAS) [EB]"},
 "54700":{"al":"240 [AKa]"},

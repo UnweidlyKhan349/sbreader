@@ -167,7 +167,7 @@
 "22023":{"q":"When reading a mass spectra for a purified compound, Coby notices a peak with an m/z [m to z] ratio two units higher than the molecular ion peak, and both peaks have roughly equal relative abundance. This suggests the presence of what atom in the compound?","al":"Y) BROMINE [JH]"},
 "22024":{"al":"2,3,4,1 [JH]"},
 "22025":{"al":"HALTING PROBLEM [JH]"},
-"22026":{"c":{"W":"A [a-star]","X":"Nearest Neighbor Search","Y":"Djikstra’s [DYKE-straws]","Z":"Bellman-Ford"},"al":"X) Nearest Neighbor Search [DJ]"},
+"22026":{"c":{"W":"A [a-star]","X":"Nearest Neighbor Search","Y":"Dijkstra’s [DYKE-straws]","Z":"Bellman-Ford"},"al":"X) Nearest Neighbor Search [DJ]"},
 "22027":{"al":"X) LEVEE [PB]"},
 "22028":{"al":"FROST LINE (ACCEPT: SNOW LINE, ICE LINE) [PB]"},
 "22029":{"al":"Y) 6 SQRT 5 - 6 [JH]"},
