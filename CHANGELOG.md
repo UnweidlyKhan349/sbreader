@@ -572,3 +572,6 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Short answers: a changed sign, slash or percent is wrong and a missing one is Close (`x - 5` or `x 5` for `x + 5`, `1%` for 10%), and so is an answer with one item too many (`Altair, Deneb, Vega` for Altair and Deneb).
 - Questions that want one answer for each item ("the color of each of the following: 1) … 2) …"), or an order in other words ("in what order do …"), no longer take the answers in any order, 132 questions.
 - Saying the question back is no longer right: `GPS` for what GPS stands for, `Rb` for the element with that symbol, `15/8` for 15/8 as a decimal.
+- Right answers are no longer refused for how they are typed. Every question was tested with right answers in every usual form, and these now pass: `10 ohms` for 10 Ω, `+/-2/3` for ±2/3, `6 1/4` for 25/4, `negative two`, `101,325`, `ii and iii`, `everything but 2`, `3 < 1 < 2` for a ranking, an item written out in full, and an answer with a question mark after it.
+- British spellings (`sulphur`, `colour`, `oesophagus`) are right, not Close.
+- About 5,000 questions take another name for their answer that other questions with the same answer already took (`stratocone` for stratovolcano, `h-bonding` for hydrogen bonds), and 102 questions whose packet lists several accepted answers now take each of them.

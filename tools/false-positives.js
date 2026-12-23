@@ -4,7 +4,9 @@
    wrong answers"). Wrong answers are made on purpose, so anything listed is
    either a false positive or the same answer said another way; read each.
 
-     node tools/false-positives.js <check>[,<check>…] [--shard i/n] [--out file]
+     node tools/false-positives.js <check>[,<check>…] [--shard i/n] [--only slug,…] [--ids 1,2,…] [--out file]
+
+   After an ingestion run both scans on the new sets: node tools/answer-scan.js <slug>.
 
    Checks:
      sets      "identify all": every wrong combination of the items, by
@@ -32,6 +34,8 @@ const args = process.argv.slice(2);
 const opt = (n) => { const i = args.indexOf(n); return i < 0 ? null : args.splice(i, 2)[1]; };
 const [shard, shards] = (opt('--shard') || '0/1').split('/').map(Number);
 const outFile = opt('--out');
+const only = opt('--only'), ids = opt('--ids');
+const onlySet = only && new Set(only.split(',')), idSet = ids && new Set(ids.split(','));
 const checks = new Set((args[0] || 'sets,orders,mc,pieces,changed,others').split(','));
 const { questions } = loadCorpus();
 
@@ -210,6 +214,6 @@ function checkOne(q, at) {
 const place = new Map();
 for (const s of bySet.values()) s.forEach((q, i) => place.set(q, i));
 const t0 = Date.now();
-questions.forEach((q, i) => { if (i % shards === shard) checkOne(q, place.get(q) || 0); });
+questions.filter((q) => (!onlySet || onlySet.has(q.tSlug)) && (!idSet || idSet.has(String(q.id)))).forEach((q, i) => { if (i % shards === shard) checkOne(q, place.get(q) || 0); });
 if (outFile) fs.writeFileSync(path.resolve(outFile), lines.join('\n') + '\n'); else console.log(lines.join('\n'));
 console.error(`${typedCount} wrong answers typed, ${lines.length} taken, ${Math.round((Date.now() - t0) / 1000)} s`);

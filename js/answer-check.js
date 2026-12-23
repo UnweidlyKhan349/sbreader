@@ -7,9 +7,22 @@
    - packet ACCEPT / DO NOT ACCEPT alternates
 */
 (function (global) {
-  function normalize(s) {
-    if (s == null) return '';
-    return String(s)
+  // One answer is compared with every key, accept and reject, and each text is
+  // normalized many times over: the last ones are kept.
+  const remembered = (fn, most) => {
+    let kept = new Map();
+    return (text) => {
+      if (kept.has(text)) return kept.get(text);
+      const out = fn(text);
+      if (kept.size >= most) kept = new Map();
+      kept.set(text, out);
+      return out;
+    };
+  };
+  const normalizedText = remembered(normalizeOnce, 3000);
+  function normalize(s) { return s == null ? '' : normalizedText(String(s)); }
+  function normalizeOnce(s) {
+    return s
       // accents are dropped, so "schrodinger" is "SCHRÖDINGER" and "huckel"
       // "HÜCKEL" (the accented letter used to be cut out as punctuation)
       .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
@@ -2280,6 +2293,8 @@
       } else if (c === '-') {
         if (sign) must = MARK_RIGHT_SPACED_RE.test(right) || (!words.length && right !== '');
         else if (charge) must = right ? words.length === 0 : /(?:^|[^A-Za-z])[A-Za-z]{1,3}[\d()\s]*$|[\d)\]]$/.test(left);
+        // "H-TS" in a formula, not the hyphen of a name
+        else if (tightLeft && tightRight && !words.length && /[=^()]/.test(s) && /(?:^|[^A-Za-z])[A-Za-zΑ-ω]{1,2}$|[)\]]$/.test(left) && /^[A-Za-zΑ-ω]{1,3}(?![A-Za-z])/.test(right)) must = true;
         else if (tightLeft && tightRight) must = MARK_LEFT_RE.test(left) && MARK_RIGHT_RE.test(right) && !(/[a-z]{3}$/i.test(left) && /^[a-z]{3}/i.test(right)) && (words.length === 0 || /[\d)]$/.test(left) && /^[\d(]/.test(right));
         else must = MARK_LEFT_SPACED_RE.test(left) && MARK_RIGHT_SPACED_RE.test(right);
       } else if (c === '/') {
@@ -2532,14 +2547,17 @@
       const variableTail = (k) => {
         const m = String(k).match(/^\s*[+\-−–]?[\d.,]+\s*([A-Za-z])(?![A-Za-z])/);
         if (!m) return false;
+        // ("1a" is a type, never one ampere)
+        if (/^\s*\d+a(?![A-Za-z])/.test(k)) return true;
         // the letter on its own in the question, not as a unit after a
         // number ("12 m/s") or inside a unit ("m/s")
-        const re = new RegExp('(^|[^A-Za-z/])' + m[1] + '(?![A-Za-z/])', 'gi');
+        // (nor the article "A", nor "to the nearest K")
+        const re = /a/i.test(m[1]) ? /(^|[^A-Za-z/])(?:A(?![A-Za-z/]|\s+[a-z\d])|a(?=\s*[+\-−*^=()\],|]))/g : new RegExp('(^|[^A-Za-z/])' + m[1] + '(?![A-Za-z/])', 'gi');
         const qt = question.question || '';
         let hit;
         while ((hit = re.exec(qt))) {
           const before = qt.slice(0, hit.index + hit[1].length);
-          if (!/\d\s*$/.test(before)) return true;
+          if (!/(?:\d|\bnearest)\s*$/.test(before)) return true;
         }
         return false;
       };
@@ -2730,10 +2748,10 @@
     ['MILLISIEVERTS?', 'MSV'], ['SIEVERTS?', 'SV'], ['RADIANS?', 'RAD'],
   ];
   const UNIT_SYMBOLS = new Set(UNIT_NAMES.map(([, s]) => s));
-  function unitSymbol(word) {
+  const unitSymbol = remembered((word) => {
     for (const [n, s] of UNIT_NAMES) if (new RegExp('^(?:' + n + ')$').test(word)) return s;
     return UNIT_SYMBOLS.has(word) ? word : null;
-  }
+  }, 3000);
   // After a number, rewrite the run of unit words that follows ("JOULES PER
   // MOLE", "METERS PER SECOND SQUARED", "M/S^2") into symbols ("J/MOL",
   // "M/S^2"); anything else ends the run.
@@ -4412,6 +4430,9 @@
       if (all.some((k) => k === `.${n}`) && !all.some((k) => new RegExp(`(?:^|[^\\d.])${n}(?![\\d.])`).test(k))) return true;
     }
     if (!some) return false;
+    // "+ .7x" for + 7x
+    const texts = [question.answer.text, ...(question.answer.accept || [])].map(String);
+    if ((String(typed).match(/(?<![\w.)])\.\d+[A-Za-z(√]/g) || []).some((x) => texts.some((k) => new RegExp(`(?<![\\d.])${x.slice(1).replace(/\W$/, '\\$&')}`, 'i').test(k)) && !texts.some((k) => k.toLowerCase().includes(x.toLowerCase())))) return true;
     // ".18" for 18 (the point was read as the end of a sentence)
     const alone = numberValue(String(typed).trim());
     if (alone != null) {
@@ -4495,7 +4516,9 @@
     if (!mine.length || mine.some((w) => !/^[A-Z]{3,}$/.test(w))) return null;
     const asked = new Set(words(q));
     if (!mine.every((w) => asked.has(w)) || mine.every((w) => ECHO_NUMBERS.test(w))) return null;
-    if (keys.some((k) => /[;,=]|\band\b/i.test(k)) || detectItemCount(q)) return null;
+    // (but not for two names in one accept, each also there on its own)
+    const lump = (k) => k !== String(question.answer.text) && !/\band\b/i.test(k) && k.split(/\s*[;,]\s*/).some((x) => keys.includes(x));
+    if (keys.some((k) => /[;,=]|\band\b/i.test(k) && !lump(k)) || detectItemCount(q)) return null;
     // (one of the choices it offers: "a plane mirror, a concave spherical
     // mirror or a convex one")
     const choices = q.match(/[^.?!:]*\bor\b[^.?!]*|:[^?]*[,;][^?]*/gi) || [];
@@ -4507,8 +4530,15 @@
     // only the kind of thing asked for ("speed" for the speed of light)
     const kinds = new Set([...askedKindWords(q)].map((w) => w.replace(/S$/, '')));
     if (mine.every((w) => kinds.has(w))) return 'close';
+    // the answer and the kind it is ("smooth muscle" for SMOOTH)
+    const noKind = mine.filter((w) => !kinds.has(w));
+    if (noKind.length < mine.length && keys.some((k) => keyVariants(k).some((v) => { const h = words(v); return !/^A\s\S+$/.test(v) && h.length === noKind.length && h.every((w) => noKind.includes(w)); }))) return null;
+    // (a name made of the question's own words, "law of equal areas" on "What
+    // law says … equal areas …?", has to be given with its "law")
+    const main = words(question.answer.text);
     const kindOnlyLeft = keys.some((k) => keyVariants(k).some((v) => {
       const have = words(v);
+      if (k !== String(question.answer.text) && !main.some((w) => mine.includes(w)) && have.some((w) => /^(?:LAW|PRINCIPLE|THEORY|CLOUD)$/.test(w))) return false;
       const at = have.indexOf(mine[0]);
       if (at < 0 || !mine.every((w, i) => have[at + i] === w)) return false;
       const left = have.filter((w, i) => i < at || i >= at + mine.length);
@@ -4573,7 +4603,169 @@
     return bad;
   }
 
+  // British spellings read as American ones, on both sides.
+  const BRITISH = [[/sulph/g, 'sulf'], [/aluminium/g, 'aluminum'], [/caesium/g, 'cesium'], [/(col|tum|vap|behavi|od|fav|lab|hum|harb|flav|arm)our/g, '$1or'], [/mould/g, 'mold'],
+    [/fibre/g, 'fiber'], [/centre/g, 'center'], [/metre/g, 'meter'], [/litre/g, 'liter'], [/\bhaem\b/g, 'heme'], [/haem/g, 'hem'], [/aemi(?=a|c)/g, 'emi'], [/oestr/g, 'estr'], [/oesoph/g, 'esoph'],
+    [/oedema/g, 'edema'], [/palaeo/g, 'paleo'], [/faec/g, 'fec'], [/foet/g, 'fet'], [/paed/g, 'ped'], [/coeliac/g, 'celiac'], [/rrhoea/g, 'rrhea'], [/caec/g, 'cec'], [/aetio/g, 'etio'],
+    [/\bgrey/g, 'gray'], [/artefact/g, 'artifact'], [/analogue/g, 'analog'], [/\bameba/g, 'amoeba'], [/([a-z]{3})is(ations?|ed|ing|able|ability)\b/g, '$1iz$2'], [/([a-z]{3})yse(d|s)?\b/g, '$1yze$2'],
+    // (the eon only: "archaean" is also one of the Archaea)
+    [/archaean(?=\s+eon|.*(?:proterozo|phanerozo|hade))/g, 'archean'], [/(?<=(?:proterozo|phanerozo|hade).*)archaean/g, 'archean'], [/ll(ed|ing)\b/g, 'l$1']];
+  const american = (t) => BRITISH.reduce((x, [re, to]) => x.replace(re, to), String(t).toLowerCase());
+  // Text compared letter for letter, however its symbols are typed.
+  const plainTyping = (t) => String(t).replace(/[α-ωΑ-Ωħℏ]/g, (c) => GREEK_NAMES[c.toUpperCase()] || c).replace(VULGAR_RE, (m, digit, f) => (digit || '') + VULGAR[f]).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/√/g, 'sqrt').replace(/sqrt\s*\(([\w.]+)\)/g, 'sqrt$1')
+    .replace(/π/g, 'pi').replace(/[−–—]/g, '-').replace(/×/g, 'x').replace(/·/g, '*').replace(/≤/g, '<=').replace(/≥/g, '>=').replace(/°/g, 'degrees').replace(/['’‘"“”]/g, '')
+    .replace(/(?:plus\s+or\s+minus|\+\s*\/?\s*-)\s*(?=[\da-z(])/g, '±').replace(/\u2126/g, 'omega').replace(/(\d)\s*(?:omega|ohms?)$/, '$1ohm')
+    .replace(/(^|[^\d.])0\.(?=\d)/g, '$1.').replace(/\s+/g, '');
+  // An answer that is nothing but items of the question, each written out in
+  // full (with its number or not): their numbers, in the order given. Every
+  // item is there to be read, so a sign, a comma or a digit inside one is
+  // no reason to doubt it.
+  function itemsWrittenOut(question, typed) {
+    const count = detectItemCount(question.question);
+    if (!count || /^[\s\d,;.&]*(?:and[\s\d]*)*$/i.test(typed) && (typed.match(/\d+/g) || []).every((x) => +x <= count)) return null;
+    const items = (extractItemTexts(question.question, count) || []).map((x) => plainTyping(x.replace(/[;,.?\s]+(?:(?:and|or)\s*)?$/i, '')));
+    if (items.length !== count || items.some((x) => !x) || new Set(items).size !== count) return null;
+    // ("2/3" is a fraction, not the items 2 and 3; and where the key is an
+    // item's own words, "2 bands", they are compared as words)
+    if (/^\d\s*\/\s*\d$/.test(typed.trim()) && !items.includes(plainTyping(typed))) return null;
+    if (items.some((x) => /^\d./.test(x) && x === plainTyping(question.answer.text))) return null;
+    let rest = plainTyping(typed).replace(/[.?]$/, '');
+    const got = [];
+    while (rest) {
+      const at = (x) => items.map((item, i) => [item, i]).filter(([item]) => x.startsWith(item) && /^$|^[,;&<>/]|^and|^then/.test(x.slice(item.length))).sort((a, b) => b[0].length - a[0].length)[0];
+      const label = rest.match(/^\(?([1-9]|viii|vii|vi|iv|v|iii|ii|i)[).:]/);
+      let hit = at(rest);
+      if (!hit && label) {
+        rest = rest.slice(label[0].length);
+        hit = at(rest);
+        if (hit && String(hit[1] + 1) !== label[1] && ROMAN[label[1].toUpperCase()] !== hit[1] + 1) return null;
+      }
+      if (!hit || got.includes(hit[1] + 1)) return null;
+      got.push(hit[1] + 1);
+      rest = rest.slice(hit[0].length).replace(/^[,;&<>/]+/, '');
+      // (not the "and" of "Andromeda")
+      if (!at(rest) && !/^\(?[1-9ivx]+[).:]/.test(rest)) rest = rest.replace(/^(?:and|then)+/, '');
+    }
+    return got.length ? got.join(', ') : null;
+  }
+  const DOWNWARD_RE = /\bdecreas|\bdescend|\b(?:most|highest|greatest|largest|biggest|longest|strongest|heaviest|hottest|fastest|farthest|furthest|high|large)\b[^.?]{0,60}\bto\s+(?:the\s+)?(?:least|lowest|smallest|shortest|weakest|lightest|coldest|coolest|slowest|closest|nearest|low|small)\b/i;
+  // The same answer in plainer writing, one reading per way of putting it.
+  // Each is graded by every rule, so none makes a wrong answer right.
+  const keyIsLaw = (k) => /^\s*(?:the\s+)?(?:law|principle|theory)\s+of\s/i.test(k);
+  const wordsOfQuestion = (t, q) => {
+    const words = (x) => normalize(x).split(' ').map((w) => w.replace(/E?S$/, ''));
+    const asked = new Set(words(q));
+    return words(t).every((w) => asked.has(w) || /^(?:AN?|THE|OF)$/.test(w));
+  };
+  function otherReadings(question, typed) {
+    const out = [];
+    const q = question.question || '';
+    const keys = [question.answer.text, ...(question.answer.accept || [])].map(String);
+    const t = String(typed).trim().replace(/(\S)[\s.?]+$/, '$1').replace(/^(?:is\s+it|would\s+it\s+be|could\s+it\s+be|it\s+is|it['’]?s)\s+/i, '');
+    const add = (x, asked) => { if (x && (asked || x !== typed)) out.push([asked || question, x]); };
+    add(t);
+    if (question.format === 'MC') {
+      // the choice letter for letter, its symbols typed as a keyboard has
+      // them ("90 degrees", "f/sqrt(2)", "sigma_2p"), with its letter or not
+      const spelled = (x) => plainTyping(String(x).trim().replace(/[.]$/, ''));
+      const letters = Object.keys(question.choices || {});
+      const m = t.match(/^\(?([WXYZ])\)?[.:]?\s+(\S.*)$/i);
+      const is = (x) => { const l = letters.filter((k) => spelled(question.choices[k]) === spelled(x)); return l.length === 1 ? l[0] : null; };
+      const L = is(t) || (m && is(m[2]) === m[1].toUpperCase() ? m[1].toUpperCase() : null) || is(String(typed).trim().replace(/(\S)[\s.?]+$/, '$1'));
+      if (L) add(L);
+      return out;
+    }
+    // "i, ii, and iii"
+    if (/^(?:i{1,3}|iv|vi{0,3})(?:(?:\s*[,;&]\s*|\s+)(?:and\s+)?(?:i{1,3}|iv|vi{0,3}))+$/i.test(t) && detectItemCount(q)) add(t.toUpperCase().match(/VI{0,3}|IV|I{1,3}/g).map((x) => ROMAN[x]).join(', '));
+    // "four R" for 4R
+    const four = t.match(/^(-|negative\s+|minus\s+)?([a-z]+)\s+(?=[A-Za-z(])/i);
+    if (four && SPELLED_NUMBERS.indexOf(four[2].toUpperCase()) > 1 && keys.some((k) => /^[-−–]?\d+[A-Za-z(]/.test(k))) add(`${four[1] ? '-' : ''}${SPELLED_NUMBERS.indexOf(four[2].toUpperCase())}${t.slice(four[0].length)}`);
+    const named = itemsWrittenOut(question, String(typed).trim()) || itemsWrittenOut(question, t);
+    if (named) add(named);
+    // numbers: "negative 8", ".2" and "0.2", "1.6 times 10 to the -9"
+    const NUMBER = SPELLED_NUMBERS.join('|').toLowerCase();
+    const said = t.replace(new RegExp(`(^|[\\s,;(=])((?:negative|minus)\\s+)?(${NUMBER})(?=\\s+(?:thousand|million|billion|trillion|percent)\\b)`, 'gi'), (m, a, neg, w) => a + (neg || '') + SPELLED_NUMBERS.indexOf(w.toUpperCase()))
+      .replace(new RegExp(`(^|[\\s,;(=])(?:negative|minus)\\s+(${NUMBER})\\b`, 'gi'), (m, a, w) => a + '-' + SPELLED_NUMBERS.indexOf(w.toUpperCase()))
+      .replace(/(^|[\s,;(=])(?:negative|minus)\s+(?=[\d.])/gi, '$1-')
+      .replace(/\s*(?:times|x|\*|×)\s*(?:10|ten)\s+to\s+the\s+(?:(negative|minus)\s+|([-−–])\s*)?(\d+|first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|one|two|three|four|five|six|seven|eight|nine|ten)(?:st|nd|rd|th)?(?:\s+power)?\b/gi,
+        (m, w, d, n) => { const N = n.toUpperCase(); const v = /\d/.test(n) ? n : ORDINAL_WORDS[N] || SPELLED_NUMBERS.indexOf(N); return ` x 10^${w || d ? '-' : ''}${v}`; });
+    add(said);
+    if (/(^|[^\d.])\.\d/.test(said)) add(said.replace(/(^|[^\d.])\.(?=\d)/g, '$10.'));
+    if (/(^|[^\d.])0\.\d/.test(said) && keys.some((k) => /(^|[^\d.])\.\d/.test(k))) add(said.replace(/(^|[^\d.])0\.(?=\d)/g, '$1.'));
+    // "101,325 pascals" for 101325
+    const comma = t.match(/^-?\d{1,3}(?:,\d{3})+(?![\d,])/);
+    if (comma && keys.some((k) => k.startsWith(comma[0].replace(/,/g, '')))) add(t.replace(comma[0], comma[0].replace(/,/g, '')));
+    // "6 1/4" for 25/4 or 6.25, "24½" for 49/2
+    const mixed = t.replace(VULGAR_RE, (m, digit, f) => `${digit ? digit + ' ' : ''}${VULGAR[f]}`).match(/^(-?)\s*(\d{1,4})\s+(\d{1,3})\/(\d{1,3})(?![\d/])(.*)$/);
+    // (not where the form is what the question asks for)
+    if (mixed && +mixed[3] < +mixed[4] && !/[\d]/.test(mixed[5]) && !/\bimproper\b|\b(?:as|in|to|into) (?:an? )?(?:\w+ )?(?:decimal|fraction)/i.test(q)) {
+      const top = +mixed[2] * +mixed[4] + +mixed[3], value = top / +mixed[4];
+      add(`${mixed[1]}${top}/${mixed[4]}${mixed[5]}`);
+      if (Number.isInteger(value * 1000)) add(`${mixed[1]}${value}${mixed[5]}`);
+    }
+    // "+/- 2/3", "plus or minus 2/3" for ±2/3
+    if (/plus\s+or\s+minus|\+\s*\/?\s*-/i.test(t) && keys.some((k) => /±/.test(k))) add(t.replace(/(?:plus\s+or\s+minus|\+\s*\/?\s*-)\s*/gi, '±'));
+    // "50 x sqrt(3)" for 50 × √3
+    if (/\d\s*x\s*(?:sqrt|√|[A-Za-z]{3})/i.test(t) && keys.some((k) => /\d\s*×\s*(?:√|sqrt|[A-Za-z]{3})/i.test(k))) add(t.replace(/(\d)\s*x\s*(?=sqrt|√|[A-Za-z]{3})/gi, '$1 × '));
+    // "force x distance"
+    if (/[A-Za-z]{2,}\s+x\s+[A-Za-z]{2,}/i.test(t) && keys.some((k) => /×/.test(k))) add(t.replace(/([A-Za-z]{2,}\s+)x(?=\s+[A-Za-z]{2,})/gi, '$1×'));
+    // "everything but 2"
+    if (/^(?:everything|all\s+of\s+them|all)\s+(?:but|except|besides|except\s+for)\s/i.test(t)) add(t.replace(/^(?:everything|all\s+of\s+them|all)\s+(?:but|except\s+for|except|besides)\s+/i, 'all but '));
+    // a ranking with "<" or ">", in the direction the question asks for
+    if (/[<>]/.test(t) && isRankingQuestion(q) && !/<.*>|>.*</.test(t) && /</.test(t) !== DOWNWARD_RE.test(q)) add(t.replace(/\s*[<>]\s*/g, ', '));
+    // "Mercury/Venus" for a list of two
+    if (/[A-Za-z]/.test(t) && !/[,;]/.test(t) && !keys.some((k) => /\//.test(k)) && t.split('/').length > 1 && t.split('/').every((x) => /^\s*(?:[A-Za-z][A-Za-z' .-]{2,}|(?:[A-Z][a-z]?\d*)+)\s*$/.test(x))
+      && keys.some((k) => /[,;]|\band\b/i.test(k))) add(t.replace(/\s*\/\s*/g, ', '));
+    // "3/5/4/1/2" for a list of three or more item numbers
+    if (/^\s*[1-9](?:\s*\/\s*[1-9]){2,}\s*$/.test(t) && detectItemCount(q)) add(t.replace(/\s*\/\s*/g, ', '));
+    // "Ca+2" and "Ca++" for Ca^(2+)
+    const ion = t.match(/^([A-Za-z]{1,2})\s*(?:([+-])\s*(\d)|(\+\+|--))$/);
+    if (ion && keys.some((k) => /[+\-−–]\)?\s*$|\^\(?\d*[+\-−–]/.test(k))) add(`${ion[1]}^(${ion[3] || 2}${(ion[2] || ion[4])[0]})`);
+    // "conservation of angular momentum" for the law of it
+    const kind = keys.map((k) => (k.match(/^(?:the\s+)?((?:law|principle|theory)\s+of(?:\s+the)?)\s/i) || [])[1]).find(Boolean);
+    if (kind && /\s/.test(t) && new RegExp(`\\b${kind.split(/\s/)[0]}`, 'i').test(q) && (keyIsLaw(question.answer.text) || !wordsOfQuestion(t, q))) add(`${kind} ${t}`);
+    // a key that gives its items and their numbers, "f, d, p, s (4, 3, 2, 1)"
+    const both = keys.map((k) => k.match(/^([^()]*[A-Za-z][^()]*?)\s*\(\s*([1-9](?:[\s,]+[1-9])+)\s*\)$/)).find(Boolean);
+    const turned = keys.map((k) => k.match(/^([1-9](?:\s*,\s*[1-9])+)\s*\([^()]*\)$/)).find(Boolean);
+    if (turned) add(t, { ...question, answer: { ...question.answer, text: turned[1] } });
+    if (both) add(t, { ...question, answer: { ...question.answer, text: both[1] } });
+    const us = american(t), keysUs = keys.map(american);
+    if (us !== t.toLowerCase() || keysUs.some((k, i) => k !== keys[i].toLowerCase())) {
+      const a = question.answer;
+      add(us, { ...question, question: american(q), answer: { ...a, text: american(a.text), accept: (a.accept || []).map((k) => american(k)), reject: (a.reject || []).map((k) => american(k)) } });
+    }
+    return out;
+  }
   function checkAnswer(question, userInput) {
+    // (a question mark, as if asking the moderator)
+    if (typeof userInput === 'string') userInput = userInput.replace(/(\S)\s*\?+\s*$/, '$1').replace(/^\s*\$\s*([-−–])\s*(?=[\d.])/, '$1$');
+    // ("1" for type 1a)
+    const digits = question && question.answer && question.format !== 'MC' && String(userInput).match(/^\s*(\d+)\s*(?:only)?\s*$/i);
+    if (digits && (question.answer.accept || []).some((k) => String(k) === digits[1] + 'a') && !/\d/.test(question.answer.text)) return { correct: false, matched: null, rejected: false };
+    // ("√-3" where the key has √3)
+    const under = question && question.answer && question.format !== 'MC' && String(userInput).match(/(?:√|sqrt)\s*[-−–]\s*(\d+)/i);
+    if (under) {
+      const keys = [question.answer.text, ...(question.answer.accept || [])].map(String);
+      if (keys.some((k) => new RegExp(`(?:√|sqrt)\\s*\\(?\\s*${under[1]}(?!\\d)`, 'i').test(k)) && !keys.some((k) => /(?:√|sqrt)\s*\(?\s*[-−–]/i.test(k))) return { correct: false, matched: null, rejected: false };
+    }
+    // (an article is no answer: "a" for TYPE IA)
+    if (question && question.answer && /^\s*(?:an?|the|of|and|or)\s*$/i.test(String(userInput)) && question.format !== 'MC' && !/[1-9IVX][).:]\s*A\b/.test(question.question || '') && ![question.answer.text, ...(question.answer.accept || [])].some((k) => String(k).trim().toLowerCase() === String(userInput).trim().toLowerCase())) return { correct: false, matched: null, rejected: false };
+    const first = checkAnswerOnce(question, userInput);
+    // ("-sqrt(7)" for −√7, where √7 is refused: the key as a keyboard types it)
+    if (first.rejected && question.format !== 'MC' && [question.answer.text, ...(question.answer.accept || [])].some((k) => plainTyping(k) === plainTyping(userInput))) return { correct: true, matched: 'lenient', rejected: false };
+    // ("negative two" for -2, where "two" is refused, and "II I III" where another order is)
+    const signed = first.rejected && question.format !== 'MC' && (/^(?:negative|minus)\s/i.test(userInput) || (/^[IV]+(?:[\s,]+[IV]+)+$/i.test(userInput) && isRankingQuestion(question.question)));
+    if (first.correct || (first.rejected && !signed) || first.empty || !question || !question.answer || !question.answer.text || String(userInput == null ? '' : userInput).trim().length > MAX_ANSWER_LENGTH) return first;
+    let best = first;
+    for (const [q, t] of otherReadings(question, userInput)) {
+      const again = checkAnswerOnce(q, t);
+      if (again.correct) return again;
+      if (again.rejected) return again;
+      if (again.close && !best.close && !signed) best = again;
+    }
+    return best;
+  }
+  function checkAnswerOnce(question, userInput) {
     let result = checkAnswerInOrder(question, userInput);
     // "2T over root 3" and "1 / [A]" are 2T/√3 and 1/[A]
     if (!result.correct && !result.rejected && question && question.format !== 'MC' && /\s\/|\/\s|\bover\b/i.test(userInput || '')) {
@@ -4704,6 +4896,8 @@
     const t = up(typed);
     if (!t || /[+\-−–]\s*$/.test(String(typed))) return false;
     const all = [question.answer.text, ...(question.answer.accept || [])].map(up);
+    // (the A of "140 A" is amps)
+    if (/^[\d.\s]+$/.test(t)) return false;
     return !all.includes(t) && all.some((k) => k.startsWith(t + ' ') && /^(?:MAJOR|MINOR|PLUS|MINUS|A|POSITIVE|NEGATIVE)$/.test(k.slice(t.length + 1)));
   }
   function checkAnswerInOrder(question, userInput) {

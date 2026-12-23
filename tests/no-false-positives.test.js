@@ -203,3 +203,27 @@ test('no accept of a number is only its unit, and none is a fragment', () => {
   }
   assert.deepStrictEqual(bad, []);
 });
+
+test('reading an answer again in plainer writing lets nothing wrong in', () => {
+  wrong(sa('x^2', 'Simplify x^0.8 · x^1.2.'), 'x+2');
+  wrong(sa('sp^3', 'What is the hybridization of the carbon atoms?'), 'sp-3');
+  right(sa('Ca^(2+)', 'What ion does calcium form?'), 'Ca+2');
+  wrong(sa('2, 3', 'Select all of the following four numbers that are prime: 1) 1; 2) 2; 3) 3; 4) 4'), '2/3');
+  wrong(sa('5a^4b', 'What is the second term in the binomial expansion of (a+ b)^5?'), '5');
+  wrong(sa('59/18', 'Change the following mixed number into an improper fraction: 3 5/18'), '3 5/18');
+  wrong(sa('W = 14 and L = 28'), 'W / 14 and L = 28');
+  wrong(sa('TYPE IA', 'What type of supernova is it?', ['1a']), 'a');
+  wrong(sa('ARCHAEA', 'What domain are methanogens in?', ['archaeans']), 'archean');
+  wrong(sa('(1/2)e^(2x) + 7x + C', 'What is the integral of e^(2x) + 7?'), '(1/2)e^(2x) + 0.7x + C');
+  wrong(sa('2π-2√3'), '2π-2√-3');
+  wrong(sa('$0.45', 'What is his average profit?'), '$-0.45');
+  wrong(sa('TYPE IA', 'What type of supernova is a standard candle?', ['1a']), '1');
+  // a name made of the question's own words needs its "law"
+  const areas = sa("KEPLER'S SECOND LAW", 'Which law states that a line from a planet to the Sun sweeps out equal areas in equal times?', ['law of equal areas']);
+  wrong(areas, 'equal areas');
+  right(areas, 'law of equal areas');
+  // a minus between capitals in a formula, taken for the hyphen of a name
+  wrong(sa('P LN(P)-P'), 'P LN(P)P');
+  wrong(sa('ΔG = ΔH-TΔS'), 'ΔG = ΔHTΔS');
+  right(sa('ΔG = ΔH-TΔS'), 'delta G = delta H - T delta S');
+});
