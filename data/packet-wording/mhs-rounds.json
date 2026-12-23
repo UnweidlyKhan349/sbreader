@@ -191,7 +191,7 @@
 "13484":{"c":{"W":"Excretory waste is expelled","X":"DNA is replicated","Y":"The cell splits into two.","Z":"The cell elongates"},"al":"X) DNA IS REPLICATED"},
 "13486":{"al":"Y) SILICON DIOXIDE"},
 "13487":{"q":"Identify all of the following 3 choices that are considered a type of colloid: 1) Emulsion; 2 )Aerosol; 3) Ligand"},
-"13499":{"q":"Identify all of the following numbers that are irrational. 1) Square root of 2; 2) Log of 50; 3) Square root of 6"},
+"13499":{"ac":["1","2","3"],"q":"Identify all of the following numbers that are irrational. 1) Square root of 2; 2) Log of 50; 3) Square root of 6"},
 "13502":{"c":{"W":"Atoll","X":"Guyot (Pronounced Gee-oh)","Y":"Barrier Reef","Z":"Seamount"},"al":"Y) BARRIER REEF"},
 "13506":{"q":"In a cross between two BbCc (pronounced: “Big B little b, Big C little c) parents, where big B is black fur, and big C is straight fur, which of the following will be the fraction of offspring with black coat color and straight fur."},
 "13513":{"al":"Z) WESTWARD"},

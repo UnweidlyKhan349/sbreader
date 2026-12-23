@@ -3989,7 +3989,7 @@
 "80309":{"al":"1:2 (ACCEPT: ½ OR 0.5)"},
 "80312":{"q":"The Paleocene-Eocene [PAY-lee-uh-seen EE-uh-seen] Thermal Maximum (PETM) was an event marked by major changes on Earth that occurred about 55 million years ago. Which of the following is NOT true of the PETM?","c":{"W":"Global temperature rose by about 6°C","X":"Carbonate deposits in the world’s oceans dissolved","Y":"Greenhouse gases such as CO2 were much lower","Z":"Deep-sea extinctions of marine organisms occurred"},"al":"Y) GREENHOUSE GASES SUCH AS CO2 WERE MUCH LOWER"},
 "80313":{"al":"Z) UPWELLING"},
-"80314":{"q":"Geological time charts use Latin or Greek for naming. What is the English translation of the Greek term “Mesozoic”?"},
+"80314":{"ac":["MEDIUM or BETWEEN for MIDDLE, ANIMALS or LIVING BEINGS for LIFE"],"q":"Geological time charts use Latin or Greek for naming. What is the English translation of the Greek term “Mesozoic”?"},
 "80315":{"al":"W) HALOGEN"},
 "80316":{"q":"In the jungle, Curious George is swinging from a vine between two trees, like a pendulum [PEN-juh-luhm], and in a surprisingly regular fashion. Given that the time he takes to swing from one tree to another is 1.5 seconds, assuming no energy is lost from air drag or friction, what is the period if we assume that George is a harmonic oscillator?"},
 "80319":{"al":"W) TEMPERATURE OF THE SAND"},

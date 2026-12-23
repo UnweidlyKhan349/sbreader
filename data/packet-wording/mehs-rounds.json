@@ -270,6 +270,7 @@
 "12776":{"al":"X) GASEOUS BUTANE"},
 "12779":{"al":"Y) DECREASE BY A FACTOR OF 2"},
 "12780":{"al":"X) GIBBERELLINS"},
+"12781":{"ac":["1","2","3"]},
 "12782":{"al":"X) NERITIC"},
 "12783":{"al":"X) EYEWALL"},
 "12786":{"al":"Z) THE FLUID FLOWING MUST HAVE A LAMINAR FLOW"},
