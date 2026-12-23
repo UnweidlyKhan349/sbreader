@@ -2507,7 +2507,7 @@
 {"i":92303,"m":179,"set":{"n":66,"q":"A child is counting the change in her piggy bank. She is amazed to find that she has an equal number of nickels, dimes, and quarters. If she has $6 altogether, how many coins does she have?","a.ax":["45"]}},
 {"i":92304,"m":180,"set":{"n":67},"sub":{"a":["t","l"]}},
 {"i":92305,"m":181,"set":{"n":68}},
-{"i":92306,"m":182,"set":{"n":69,"q":"Jim lives 4 miles directly north of the train station. Barbara lives directly west of the station. If the straightline distance between Barbara and Jim's house is 2 miles less than the distance walking by the train station, how far west of the train station does Barbara live?","a.ax":["3"]}},
+{"i":92306,"m":182,"set":{"n":69,"q":"Jim lives 4 miles directly north of the train station. Barbara lives directly west of the station. If the straight line distance between Barbara and Jim's house is 2 miles less than the distance walking by the train station, how far west of the train station does Barbara live?","a.ax":["3"]}},
 {"i":92307,"m":183,"set":{"n":70,"q":"Find the slope of the equation y = x^2 + 5x + 4 at x = 0."}},
 {"i":92308,"m":184,"set":{"s":"energy","n":71},"sub":{"a":["t","l"]}}],
 [

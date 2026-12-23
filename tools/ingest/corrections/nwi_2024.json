@@ -120,7 +120,7 @@
 {"i":22869,"m":35,"set":{"q":"Prolyl isomerase is an enzyme that accelerates the cis- and trans-isomerization of peptide bonds preceding proline residues, thus regulating the folding and unfolding of proteins at site of the proline residues. What is the name of the class of proteins to which prolyl isomerase belongs, responsible for regulating the folding and unfolding of proteins?"}},
 {"i":22870,"m":36},
 {"i":22871,"m":37},
-{"i":22872,"m":38},
+{"i":22872,"m":38,"set":{"q":"What term is used to describe the form of asexual reproduction, commonly occurring in invertebrates but also occurring in vertebrates when populations are low, where an egg develops without being fertilized?"}},
 {"i":22873,"m":39,"set":{"a.t":"In the Z-W system, the ovum determines the sex of the offspring, while in the X-Y system, the sperm determines the sex of the offspring"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":22874,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

@@ -1850,7 +1850,7 @@
 "92293":{"q":"The sum of any three consecutive odd numbers is evenly divisible by which of the following numbers? Be certain to list all correct answers.","al":"X -- 3","c":{"W":"2","X":"3","Y":"4","Z":"5 e) 6"},"cl":"wxyz"},
 "92297":{"al":"4 : π"},
 "92304":{"cl":"wxyz","al":"Y -- 15"},
-"92306":{"q":"Jim lives 4 miles directly north of the train station Barbara lives directly west of the station. If the straightline distance between Barbara and Jim's house is 2 miles less than the distance walking by the train station, how far west of the train station does Barbara live?"},
+"92306":{"q":"Jim lives 4 miles directly north of the train station Barbara lives directly west of the station. If the straight line distance between Barbara and Jim's house is 2 miles less than the distance walking by the train station, how far west of the train station does Barbara live?"},
 "92308":{"cl":"wxyz","al":"X -- EUCLID"},
 "92310":{"al":"x squared + y squared = 36"},
 "92311":{"q":"In an x-y rectangular coordinate system, the equation y = x squared is which of the following?","cl":"wxyz","al":"Y -- A PARABOLA"},

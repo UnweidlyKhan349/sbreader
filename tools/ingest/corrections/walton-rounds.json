@@ -90,7 +90,7 @@
 {"i":31300,"m":37,"set":{"a.t":"Total internal reflection occurs when light moves from a lighter optical medium to a denser one."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31301,"m":38},
 {"i":31303,"m":40,"set":{"q":"In triangle ABC, if (a+b+c)(a - b+c) = 3ac, find angle B.","a.t":"π/3 RADIANS","a.ac":["60 DEGREES","PI/3 RADIANS"]}},
-{"i":31302,"m":39,"set":{"c.W":"Its third derivative is - sin(x)","c.X":"The fourth term in its Taylor series expansion is - x^6/6!","c.Y":"cos(π/2+x) = - cos(x)","c.Z":"It is symmetrical about the origin","a.t":"The fourth term in its Taylor series expansion is - x^6/6!"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":31302,"m":39,"set":{"c.Y":"cos(π/2+x) = -cos(x)","c.Z":"It is symmetrical about the origin"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31304,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31305,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":23,"q":"The Andes mountain is created by convergence of two plates. Name each plate and its type.","a":true,"a.t":"SOUTH AMERICAN-CONTINENTAL AND NAZCA-OCEANIC","pg":12},"order":["s","f","qt","n","q","a","pg"]}],
 [
@@ -411,7 +411,7 @@
 {"i":31607,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31606,"m":30,"set":{"c.W":"8.7 N","a.t":"8.7 N"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31608,"m":32,"set":{"f":"MC","q":"Herceptin is a chemotherapy drug used to block HER2, which is often overexpressed in around 20% of breast cancer tumors. HER2 is an example of which of the following kinds of cellular receptors?","c":true,"c.W":"G Protein Coupled Receptors","c.X":"Receptor Tyrosine Kinases","c.Y":"Janus Kinases","c.Z":"Ligand Gated Ion Channels","a.t":"Receptor Tyrosine Kinases","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":31609,"m":33,"set":{"a.t":"Germination will fail to occur."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":31609,"m":33,"set":{"c.Y":"Germination will have a 3/8 probability of occurring.","c.Z":"Germination will have a 5/8 probability of occurring.","a.t":"Germination will fail to occur."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31610,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31611,"m":35,"set":{"q":"In this process small ice crystals in clouds collect the available water vapor and grow in size, then water droplets release more water vapor to reach equilibrium which is again collected by ice crystals. What is this process by which precipitation can for m in very cold, high altitude clouds?","a.t":"BERGERON PROCESS","a.ac":["wegener-bergeron-findeisen process"],"a.ax":["WEGENER -","FINDEISEN","bergeron-findeisen process"]}},
 {"i":31613,"m":37,"set":{"a.t":"2,3,1"}},

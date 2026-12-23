@@ -461,7 +461,7 @@
 {"i":42064,"m":31,"set":{"a.ax":["upslope wind"]}},
 {"i":42065,"m":32},
 {"i":42067,"m":34,"set":{"s":"phys"}},
-{"i":42066,"m":33,"set":{"f":"MC","q":"Given positive integers m and n, with m < n, which of the following statements is TRUE about m and n?","c":true,"c.W":"0 ≤ √mn ≤ m","c.X":"1 ≤ √mn ≤ m","c.Y":"m ≤ √mn ≤ n","c.Z":"n ≤ √mn ≤ mn","a.t":"m ≤ √mn ≤ n","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
+{"i":42066,"m":33,"set":{"f":"MC","q":"Given positive integers m and n, with m < n, which of the following statements is TRUE about m and n?","c":true,"c.W":"0 ≤ √(mn) ≤ m","c.X":"1 ≤ √(mn) ≤ m","c.Y":"m ≤ √(mn) ≤ n","c.Z":"n ≤ √(mn) ≤ mn","a.t":"m ≤ √(mn) ≤ n","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":42068,"m":35,"set":{"s":"phys","a.ax":["e+","antielectron"]}},
 {"i":42069,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42070,"m":37,"set":{"a.ax":["genomic imprinting","imprinting"]}},

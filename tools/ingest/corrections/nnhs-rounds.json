@@ -17,7 +17,7 @@
 {"i":20423,"m":14},
 {"i":20424,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":20425,"m":16},
-{"i":20426,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":20426,"m":17,"set":{"c.W":"Naturally occurring"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":20427,"m":18},
 {"i":20428,"m":19,"set":{"q":"What are the roots of the polynomial 2 x^2 + 3 x – 2?"}},
 {"i":20429,"m":20},

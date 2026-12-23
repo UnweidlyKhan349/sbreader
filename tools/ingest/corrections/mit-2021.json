@@ -315,7 +315,7 @@
 {"i":14709,"m":30,"set":{"q":"How many cotyledons does the seed of a tulip exhibit?","pg":10},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14710,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14711,"m":32,"set":{"a.t":"3,1,2"}},
-{"i":14712,"m":33,"set":{"q":"What is the name of the semiarid climate region characterized by grassland plains without trees occuring in temperate climates?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":14712,"m":33,"set":{"q":"What is the name of the semiarid climate region characterized by grassland plains without trees occurring in temperate climates?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14713,"m":34,"set":{"s":"chem"}},
 {"i":14714,"m":35,"set":{"s":"chem","a.ax":["sp hybridized"]}},
 {"i":14715,"m":36,"set":{"a.ax":["myelin sheath"]}},

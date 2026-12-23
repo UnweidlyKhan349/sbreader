@@ -43,7 +43,7 @@
 "55594":{"q":"What is the type of summation that occurs when two EPSPs cross a single synapses in rapid succession"},
 "55598":{"al":"12pi"},
 "55610":{"al":"nRln(271/100) = 8.314 J/K"},
-"55611":{"q":"What is the molarity of the amount of hydrochloric acid that is present in one liter of water if the ph is 4","al":"1.0 * 10^-4"},
+"55611":{"q":"What is the molarity of the amount of hydrochloric acid that is present in one liter of water if the pH is 4","al":"1.0 * 10^-4"},
 "55615":{"al":"(root3)/3"},
 "55616":{"al":"3 (Accept: 3rd order)"},
 "55623":{"q":"What is ∫ e^(x+e^x) dx (Read as: The indefinite integral of e to the power of the quantity x plus e to the power of x end quantity dx)","al":"e^(e^x) + C (Do not accept ee^x"},

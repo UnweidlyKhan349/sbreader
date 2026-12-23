@@ -73,9 +73,9 @@
 {"i":117352,"m":5,"set":{"q":"Which of the following is the least accurate?"},"sub":{"a":["t","l"]}},
 {"i":117354,"m":7,"set":{"a.t":"WHETHER THEIR MOLECULES ARE POLAR OR NONPOLAR","a.ac":["POLAR; NONPOLAR"],"a.ax":["in that order"]}},
 {"i":117355,"m":8,"set":{"q":"What is the molecular mass of glucose with the molecular formula of C6H12O6?"},"sub":{"a":["t","l"]}},
-{"i":117356,"m":9,"sub":{"a":["t","l"]}},
+{"i":117356,"m":9,"set":{"c.W":"rain with a pH of 5.3","c.X":"Snow with a pH of 5","c.Y":"fog with a pH of 4.2","c.Z":"Mist with a pH of 5.1","a.t":"rain with a pH of 5.3"},"sub":{"a":["t","l"]}},
 {"i":117357,"m":10,"set":{"s":"chem"}},
-{"i":117358,"m":11,"set":{"s":"chem","q":"If solution A has a ph of 2 and another, solution B has a ph of 5, how much higher is the H^+ concentration?"},"sub":{"a":["t","l"]}},
+{"i":117358,"m":11,"set":{"s":"chem","q":"If solution A has a pH of 2 and another, solution B has a pH of 5, how much higher is the H^+ concentration?"},"sub":{"a":["t","l"]}},
 {"i":117360,"m":13,"set":{"f":"SA","q":"What do buffers do to prevent change in pH?","a.t":"THEY EITHER DONATE OR TAKE HYDROGEN IONS","a.ax":["donate or accept hydrogen ions","accept or donate hydrogen ions"]}},
 {"i":117361,"m":14,"set":{"s":"ess","q":"How were scientists able to measure previous CO2 levels?"},"sub":{"a":["t","l"]}},
 {"i":117362,"m":15,"sub":{"a":["t","l"]}},
@@ -116,7 +116,7 @@
 {"i":117396,"m":11},
 {"i":118087,"m":12,"sub":{"a":["t","l"]}},
 {"i":117397,"m":13},
-{"i":117398,"m":14,"sub":{"a":["t","l"]}}],
+{"i":117398,"m":14,"set":{"c.X":"a pH of 4 is 100 times more acidic than a pH of 6"},"sub":{"a":["t","l"]}}],
 [
 {"i":117399,"m":0,"sub":{"a":["t","l"]}},
 {"i":117400,"m":1,"set":{"s":"chem","a.t":"6.0221 × 10^23"}},
@@ -132,7 +132,7 @@
 {"i":117410,"m":14,"sub":{"a":["t","l"]}},
 {"i":117411,"m":15,"set":{"a.ax":["1000","1000 times","10^3"]}},
 {"i":117412,"m":16,"set":{"c.Z":"Fresh cow's milk"},"sub":{"a":["t","l"]}},
-{"i":117413,"m":17,"set":{"q":"In any aqueous solution at 25°C, the product of the H^+ and OH^- concentrations is constant at"},"sub":{"a":["t","l"]}},
+{"i":117413,"m":17,"set":{"q":"In any aqueous solution at 25°C, the product of the H^+ and OH^- concentrations is constant at","c.W":"10^-13","c.X":"10^-14","c.Y":"10^-15","c.Z":"10^-16","a.t":"10^-14"},"sub":{"a":["t","l"]}},
 {"i":117414,"m":18,"set":{"q":"The pH of a solution is defined as"},"sub":{"a":["t","l"]}},
 {"i":117415,"m":19},
 {"i":117416,"m":21,"set":{"q":"What are substances that minimize changes in the concentrations of H^+ and OH^- in a solution?","a.ax":["buffer solution","buffering agents"]}},
@@ -165,6 +165,6 @@
 {"i":117443,"m":10,"set":{"s":"chem","a.ax":["colloidal suspension"]}},
 {"i":117444,"m":11,"sub":{"a":["t","l"]}},
 {"i":117445,"m":12},
-{"i":117446,"m":13,"set":{"s":"chem","c.W":"1 × 10^-14"},"sub":{"a":["t","l"]}},
+{"i":117446,"m":13,"set":{"s":"chem","c.W":"1 × 10^-14","c.Y":"1 × 10^-7","a.t":"1 × 10^-7"},"sub":{"a":["t","l"]}},
 {"i":117447,"m":14,"set":{"s":"chem","c.X":"The product of the concentration of OH-and H^+ is always equal to 1 × 10^-14"},"sub":{"a":["t","l"]}}]
 ]

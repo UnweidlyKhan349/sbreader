@@ -165,7 +165,7 @@
 "42060":{"al":"+1 (DO NOT ACCEPT: 1 or -1)"},
 "42062":{"al":"5/4 (SOLUTION: L = 1 √1 − v2 c2 )"},
 "42063":{"al":"Z) TALC"},
-"42066":{"c":{"W":"0 ≤ √mn ≤ n","X":"1 ≤ √mn ≤ n","Y":"m ≤ √mn ≤ n","Z":"√m ≤ √mn ≤ n"}},
+"42066":{"c":{"W":"0 ≤ √(mn) ≤ n","X":"1 ≤ √(mn) ≤ n","Y":"m ≤ √(mn) ≤ n","Z":"√m ≤ √(mn) ≤ n"}},
 "42069":{"al":"X) POTASSIUM"},
 "42071":{"al":"W) RAMAN SCATTERING"},
 "42073":{"al":"Z) MAGNETIC FIELD REVERSAL"},

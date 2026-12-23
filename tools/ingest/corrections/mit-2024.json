@@ -97,7 +97,7 @@
 {"i":16329,"m":1},
 {"i":16328,"m":0,"set":{"q":"The radius of a white dwarf is proportional to mass raised to which of the following powers?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16330,"m":2,"set":{"c.W":"1/2","c.Y":"√2","a.t":"√2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":16331,"m":3,"set":{"c.W":"I/2","c.X":"I/√2","a.t":"I/2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":16331,"m":3,"set":{"q":"A flat isosceles right triangle has a moment of inertia I with respect to one of its legs. What is its moment of inertia with respect to its hypotenuse?","c.W":"I/2","c.X":"I/√2","a.t":"I/2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16332,"m":4,"set":{"q":"How many unique signals are in sodium cyclopentadienide’s carbon-13 NMR spectrum?"}},
 {"i":16333,"m":5,"set":{"q":"Tim is trying to determine the molar heat of dissolution of ammonium chloride through coffee cup calorimetry. Identify all of the following three errors that would lead to an overestimate in the molar heat of dissolution of ammonium chloride: 1) The thermometer used to measure temperatures consistently underreported the true temperature by 1 degree celsius 2) The ammonium chloride sample tested was contaminated by table salt 3) Exactly 10% of the water in the calorimeter evaporated before the ammonium chloride was added"}},
 {"i":16334,"m":6,"set":{"a.t":"3,2,1"}},
@@ -344,7 +344,7 @@
 {"i":16599,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16600,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16601,"m":44,"set":{"a.ax":["3-alpha process"]}},
-{"i":16602,"m":45,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":16602,"m":45,"set":{"q":"At which of the following locations would regional metamorphism most likely be occurring?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":16603,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16604,"m":1,"set":{"q":"A 50 kilogram astronaut in space launches a large 15 kilogram toy baby at 18 meters per second toward another astronaut. If the astronauts are initially at rest and separated by a distance of 30 meters, in meters, how far apart are they when the second astronaut receives the baby?"}},

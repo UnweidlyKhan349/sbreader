@@ -26,7 +26,7 @@
 "16326":{"q":"In base 7, the five digit number 2024 x (read: two zero two four x) is a multiple of 8. What is the value of the digit x?"},
 "16328":{"q":"The volume of a white dwarf is proportional to mass raised to which of the following powers?","c":{"W":"−1 / 2","X":"−1 / 3","Y":"1 / 3","Z":"1 / 2"},"t":"−1 / 3"},
 "16330":{"al":"Y)"},
-"16331":{"q":"A flat isoceles right triangle has a moment of inertia I (read: i) with respect to one of its legs. What is its moment of inertia with respect to its hypotenuse?","c":{"W":"I/2 (read: i divided by 2)","X":"I/√2 (read: i divided by the square root of 2)","Y":"I (read: i)","Z":"2I (read: 2 times i)"}},
+"16331":{"q":"A flat isosceles right triangle has a moment of inertia I (read: i) with respect to one of its legs. What is its moment of inertia with respect to its hypotenuse?","c":{"W":"I/2 (read: i divided by 2)","X":"I/√2 (read: i divided by the square root of 2)","Y":"I (read: i)","Z":"2I (read: 2 times i)"}},
 "16338":{"q":"How many real values of x satisfy cos(sin x) = 0 (read: the cosine of the sine of x equals zero)?"},
 "16339":{"q":"Polynomial x^3 + 4 x + 1 (read: x cubed plus 4 x plus 1) has 3 roots a, b, c. When two is subtracted from each root, what is the product of these 3 resulting numbers?"},
 "16340":{"q":"Identify all of the following three clades of organisms for which it is appropriate to apply the biological species concept to its members: 1) Proteobacteria 2) Mammalia 3) Ascomycota (ASS-co-my-co-ta)"},

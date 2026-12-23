@@ -17,7 +17,7 @@
 {"i":20423,"s":"bio","f":"SA","qt":"tossup","n":8,"q":"What type of covalent bond is formed between two monosaccharides in a dehydration reaction?","a":{"t":"GLYCOSIDIC BOND","ac":["GLYCOSIDIC LINKAGE"]},"pg":4},
 {"i":20424,"s":"bio","f":"MC","qt":"bonus","n":8,"q":"Which of the following nucleotide bases is NOT a pyrimidine?","a":{"t":"Guanine","l":"X"},"c":{"W":"Cytosine","X":"Guanine","Y":"Thymine","Z":"Uracil"},"pg":4},
 {"i":20425,"s":"ess","f":"SA","qt":"tossup","n":9,"q":"What is the name of the shadow zone that only allows observers to see a partial solar eclipse?","a":{"t":"PENUMBRA"},"pg":5},
-{"i":20426,"s":"ess","f":"MC","qt":"bonus","n":9,"q":"Which of the following is NOT a characteristic of most minerals?","a":{"t":"Organic","l":"Y"},"c":{"W":"Naturally occuring","X":"Crystalline","Y":"Organic","Z":"Specific chemical composition"},"pg":5},
+{"i":20426,"s":"ess","f":"MC","qt":"bonus","n":9,"q":"Which of the following is NOT a characteristic of most minerals?","a":{"t":"Organic","l":"Y"},"c":{"W":"Naturally occurring","X":"Crystalline","Y":"Organic","Z":"Specific chemical composition"},"pg":5},
 {"i":20427,"s":"math","f":"SA","qt":"tossup","n":10,"q":"A drawer contains three blue socks, eight white socks, and two green socks. How many socks must be pulled out of the drawer, without replacement, to guarantee a pair of socks of the same color?","a":{"t":"4"},"pg":5},
 {"i":20428,"s":"math","f":"SA","qt":"bonus","n":10,"q":"What are the roots of the polynomial 2 x^2 + 3 x – 2?","a":{"t":"–2 AND 1/2"},"pg":5},
 {"i":20429,"s":"chem","f":"SA","qt":"tossup","n":11,"q":"What is the oxidation number of phosphorus in P4?","a":{"t":"0"},"pg":6},

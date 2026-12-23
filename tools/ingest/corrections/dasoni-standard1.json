@@ -265,7 +265,7 @@
 [
 {"i":54942,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":54943,"m":1,"set":{"a.ax":["2:1"]}},
-{"i":54944,"m":2},
+{"i":54944,"m":2,"set":{"q":"For a particle in a one-dimensional box, identify all of the following three factors that, when increased, would increase the energy of the particle: 1) Length of the box 2) Mass of the particle 3) Principal quantum number"}},
 {"i":54945,"m":3,"set":{"a.t":"2","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":54946,"m":4,"del":["a.ac"]},
 {"i":54947,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

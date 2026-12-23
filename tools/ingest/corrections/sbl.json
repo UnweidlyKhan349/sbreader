@@ -31,7 +31,7 @@
 {"i":24990,"m":38,"set":{"q":"While most of the Earth’s internal heat is generated from radioactive decay, the internal heat of Jupiter and Saturn is generated mostly through what mechanism?","a.ax":["Kelvin-Helmholtz contraction"]}},
 {"i":24992,"m":40,"set":{"q":"Rank the following 3 salts from smallest to largest K sp in water: 1) AgI; 2) HgI2; 3) CrI3"}},
 {"i":24993,"m":41,"set":{"a.ax":["S, 16 electrons"],"im":[{"f":"sbl/24993.webp","w":1004,"h":366}]},"order":["s","f","qt","n","q","a","im","pg"]},
-{"i":24994,"m":42,"set":{"q":"Occuring in salmon, what form of reproductive life history involves a massive number of offspring being produced in a single event?","a.t":"SEMELPARITY","a.ax":["semelparous"]}},
+{"i":24994,"m":42,"set":{"q":"Occurring in salmon, what form of reproductive life history involves a massive number of offspring being produced in a single event?","a.t":"SEMELPARITY","a.ax":["semelparous"]}},
 {"i":24995,"m":44,"set":{"q":"Which of the following particles is currently believed to be elementary?","a.t":"Muon"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24996,"m":45,"set":{"q":"Polarized light with polarization vector n = 3i - 4j is incident on a polarizing filter oriented parallel to 2i + j. What is the ratio of the intensity of the transmitted light to the initial intensity?","a.t":"4/125"}}],
 [
@@ -536,7 +536,7 @@
 {"i":25676,"m":35,"set":{"s":"chem"}},
 {"i":25677,"m":36,"set":{"s":"phys"}},
 {"i":25678,"m":37,"set":{"a.ax":["pseudocoel"]}},
-{"i":25679,"m":38},
+{"i":25679,"m":38,"set":{"q":"What general term is used to describe the asexual reproduction of plants occurring without fertilization?"}},
 {"i":25680,"m":39},
 {"i":25681,"m":40},
 {"i":25682,"m":41},
