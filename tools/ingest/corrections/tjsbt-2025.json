@@ -204,6 +204,7 @@
 {"i":45390,"m":13,"set":{"q":"By name or number, order the following 3 plant tissue types by their relative flexibility, from most to least flexible: 1. Parenchyma 2. Sclerenchyma 3. Collenchyma"}},
 {"i":45391,"m":14,"set":{"q":"Which of the following is the best reason for why dimethyl ether has a lower boiling point than ethanol?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":45393,"m":16},
+{"i":45392,"m":15,"set":{"q":"By name or number, rank the following 3 compounds in order of increasing Lewis acidity toward a chloride ion. 1. AlF3 2. AlCl3 3. AlBr3","a.t":"1, 2, 3"}},
 {"i":45394,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":45395,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":45396,"m":19,"set":{"q":"What is the coefficient of the x^(3)y term in the expansion of (2x+3y)^4?"}},

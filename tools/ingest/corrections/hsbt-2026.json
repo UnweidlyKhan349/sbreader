@@ -539,6 +539,7 @@
 {"i":85081,"m":32,"set":{"s":"math"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":85082,"m":33,"set":{"a.ax":["second indirect effect","cloud lifetime effect"]}},
 {"i":85084,"m":35,"set":{"n":20,"c.Y":"HA: Surface glycoprotein recognition/endocytosis facilitation, NA: Releases newly formed virions","a.t":"HA: Surface glycoprotein recognition/endocytosis facilitation, NA: Releases newly formed virions"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":85083,"m":34,"set":{"q":"The Yamanaka factors are four genes that together can induce pluripotency. Which one of them is a well-known proto-oncogene that later recipes left out to lower the risk of tumors?","a.t":"c-MYC","a.ax":["MYC"]}},
 {"i":85085,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":85086,"m":37,"set":{"n":21,"a.ax":["0.5"]}},
 {"i":85087,"m":38},

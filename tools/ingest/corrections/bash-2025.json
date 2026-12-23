@@ -519,6 +519,7 @@
 {"i":47573,"m":3},
 {"i":47574,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":47575,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":73659,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":3,"q":"Ritwik has a spring with spring constant 4 Newtons per meter. He places a mass of 1 kilogram on the spring, stretches it 4 meters from its resting state and lets it oscillate. He wants to estimate its position at t = 1 second with a Maclaurin series of the position function, with an error of at most 0.5 meters. What is the lowest degree of Maclaurin series he can use?","a":true,"a.t":"4","pg":27},"order":["s","f","qt","n","q","a","pg"]},
 {"i":47576,"m":7,"set":{"q":"If the total orbital angular momentum of an electron is √30 times the reduced Planck’s constant, then which of the following options is not a possible value for the z-component of the orbital angular momentum?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":47577,"m":8,"set":{"q":"Consider the function f from the set S to itself such that for any two x and y in the set S, f(x + y) = f(x) + f(y). Identify all of the following sets S for which the function must be linear: 1) Real numbers 2) Complex numbers 3) Rational numbers"}},
 {"i":47578,"m":9,"set":{"q":"Students at Montgomery Blair are computing factorials. To the nearest ten, what is the logarithm base 10 of 272!?"}},

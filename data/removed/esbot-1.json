@@ -1,8 +1,0 @@
-[
-{"rl": "RR 3", "r": 3, "u": "https://lebot.djiang.xyz/packets/ESBOT%201/RR%203.pdf","q":[
-{"i":51492,"s":"phys","f":"SA","qt":"bonus","n":8,"q":"Thanush puts on Nikhil’s glasses. His glasses have convex lenses of focal length 3 cm. Thanush looks at a book of length 30 cm. In centimeters, how long does the book appear to him through Nikhil’s glasses?","a":{"t":"10/3"},"pg":4,"x":"no distance from the lens to the book is given, so the image length cannot be found"}
-]},
-{"rl": "DE 10", "r": 10, "u": "https://lebot.djiang.xyz/packets/ESBOT%201/DE%2010.pdf","q":[
-{"i":51281,"s":"ess","f":"MC","qt":"bonus","n":22,"q":"The galaxy EGSY8p7 has a redshift of 8.7. Which of the following is closest to its velocity in kilometers per second with respect to the Earth?","a":{"t":"2.6 × 10^6 km/s","l":"W"},"c":{"W":"2.6 × 10^6 km/s","X":"6.1 × 10^6 km/s","Y":"2.6 × 10^9 km/s","Z":"6.1 × 10^9 km/s"},"pg":11,"x":"Redshift 8.7 gives 0.98c (about 2.9e5 km/s) relativistically; the keyed 2.6e6 km/s exceeds c."}
-]}
-]

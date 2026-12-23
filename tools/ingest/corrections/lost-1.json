@@ -299,6 +299,7 @@
 {"i":11486,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11487,"m":34},
 {"i":11489,"m":36,"set":{"a.ax":["2^(1/2)"]}},
+{"i":11488,"m":35,"set":{"q":"Three isomers A, B, and C isomerize through the cyclic mechanism A to B to C to A. If the enthalpies of reaction of A to B and of B to C are -6 and +8 kilojoules per mole, what is the enthalpy of reaction of C to A in kilojoules per mole?"}},
 {"i":11490,"m":37,"set":{"q":"What is the remainder when 2^2020 + 3^2020 is divided by 5?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":11491,"m":38},
 {"i":11492,"m":39},

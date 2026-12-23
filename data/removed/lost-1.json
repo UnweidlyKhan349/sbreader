@@ -1,5 +1,0 @@
-[
-{"rl": "LOST Round 2-unlocked", "r": 2, "u": "https://lebot.djiang.xyz/packets/LOST%201/LOST%20Round%202-unlocked.pdf","q":[
-{"i":11488,"s":"chem","f":"SA","qt":"tossup","n":21,"q":"Three isomers A, B, and C isomerize through the cyclic mechanism A to B to C to A. If the enthalpies of formation of A and B are -6 and +8 kilojoules per mole, what is the enthalpy of formation of C in kilojoules per mole?","a":{"t":"2"},"pg":9,"x":"Enthalpies around a cycle always sum to zero, so the enthalpy of formation of C cannot be determined from A and B"}
-]}
-]

@@ -4,6 +4,8 @@ The bank (`data/bank/`) can be rebuilt from the repository: the source packets a
 
 The original ingestion scripts (2025–2026) ran in a scratch directory and were never committed, so this is a new pipeline written in November 2026. It doesn't replay how each question was first ingested. It reads the same sources, and everything the sources alone don't give is recorded as a correction, question by question. That covers keys fixed by hand, notation evened out, questions merged, reworded or recategorized (see [docs/data-history.md](../../docs/data-history.md)), plus the ids and anything the parser gets wrong. The report says how much of the bank comes straight from the sources.
 
+**Wrong questions: try to fix them first** (the owner's rule, December 23, 2026): a question the pipeline reads wrong or garbled isn't left out until it has been read beside its original packet and a repair of its words, choices or key has been tried. See the README's Inclusion and duplicate policy, rule 1.
+
 ## Steps
 
 Needs Node 18+, `pdftotext` (poppler-utils: `apt-get install poppler-utils`) and network access. Downloads go to `.ingest/` (git-ignored, about 800 MB; the first fetch takes 20–30 minutes).

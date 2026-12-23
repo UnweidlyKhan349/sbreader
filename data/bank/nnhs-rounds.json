@@ -664,6 +664,7 @@
 {"i":21051,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"What immune cells secrete histamine and circulate through the bloodstream?","a":{"t":"BASOPHILS"},"pg":1},
 {"i":21052,"s":"ess","f":"SA","qt":"tossup","n":3,"q":"What is the term for seamounts that are weathered down until they become submerged and flat-topped?","a":{"t":"GUYOTS"},"pg":2},
 {"i":21054,"s":"math","f":"MC","qt":"tossup","n":4,"q":"Which of the following equations represents a cardioid?","a":{"t":"r = 4 – 4sin(θ)","l":"Y"},"c":{"W":"r = 2","X":"r = 3 + 2cos(θ)","Y":"r = 4 – 4sin(θ)","Z":"r = 1 + 5sin(θ)"},"pg":2},
+{"i":21053,"s":"ess","f":"SA","qt":"bonus","n":3,"q":"In late August, the Sun is seen against what constellation of the zodiac?","a":{"t":"LEO"},"pg":2},
 {"i":21055,"s":"math","f":"SA","qt":"bonus","n":4,"q":"A marble factory adds a red mark to every other marble, a blue mark to every third marble, and a green mark to every fifth marble. After the factory produces 600 marbles, how many marbles will have both a red and a blue mark, but no green mark?","a":{"t":"80"},"pg":2},
 {"i":21056,"s":"chem","f":"MC","qt":"tossup","n":5,"q":"In aqueous solution, chloride will form a precipitate with which of the following cations?","a":{"t":"Pb^(2+)","l":"Z"},"c":{"W":"Cu^(2+)","X":"Zn^(2+)","Y":"Ni^(3+)","Z":"Pb^(2+)"},"pg":3},
 {"i":21057,"s":"chem","f":"SA","qt":"bonus","n":5,"q":"What is the name of a cyclic ether with a three membered ring that is highly reactive due to its high ring strain?","a":{"t":"EPOXIDE","ax":["oxirane"]},"pg":3},

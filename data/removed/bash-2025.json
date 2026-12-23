@@ -1,5 +1,0 @@
-[
-{"rl": "DE7", "r": 12, "u": "https://lebot.djiang.xyz/packets/bash-2025/DE7.pdf","q":[
-{"i":73659,"s":"phys","f":"SA","qt":"bonus","n":3,"q":"Ritwik has a spring with spring constant 4 Newtons per meter. He places a mass of 1 kilogram on the spring and stretches it 4 meters from its resting state. He then lets it oscillate and wants to measure its position at t = 4. He uses a Maclaurin Series expansion of the position function and wants to estimate it with an error of at most 0.5. What degree Maclaurin series does he need to use for this?","a":{"t":"4"},"x":"Key 4 is far too low; the Taylor remainder bound for 4cos(2t) at t = 4 needs a degree above 20","pg":27}
-]}
-]

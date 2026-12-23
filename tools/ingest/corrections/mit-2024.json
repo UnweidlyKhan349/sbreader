@@ -454,6 +454,7 @@
 {"i":16714,"m":19,"set":{"a.ax":["E ring","the E ring"]}},
 {"i":16715,"m":20},
 {"i":16717,"m":22,"set":{"q":"In special relativity, transformations between reference frames are calculated via the Lorentz transformation. What similar transformation in classical mechanics provides a close approximation to Lorentzian relativity at nonrelativistic speeds?","a.t":"Galilean","a.ax":["Galilean transformation","Galilean transform"]}},
+{"i":70600,"m":21,"set":{"q":"One of the roots of the cubic polynomial x^3 + 2√a x^2 + bx − 2 is −1 − √2. If a is a perfect square and b is an integer, what is the value of a?"}},
 {"i":16718,"m":23},
 {"i":16719,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16720,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

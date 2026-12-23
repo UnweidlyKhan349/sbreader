@@ -1,9 +1,0 @@
-[
-{"rl": "Tesla - 2 (1)", "r": 1, "u": "https://lebot.djiang.xyz/packets/CCWT/Tesla%20-%202%20%281%29.pdf","q":[
-{"i":2685,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"Which of the following statements about important angles in structural geology is true? 1) true dip is always greater than apparent dip; 2) trend is equal to strike if the ground surface is parallel to the horizontal plane; 3) plunge is measured along the limb of a fold","a":{"t":"1,2,3","ac":["ALL"]},"pg":6,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
-]},
-{"rl": "shittier kids - 2", "r": 2, "u": "https://lebot.djiang.xyz/packets/CCWT/shittier%20kids%20-%202.pdf","q":[
-{"i":2783,"s":"math","f":"SA","qt":"tossup","n":2,"q":"Giving your","a":{"t":"lnx x − x","ac":["if moderator is gay then he/she can choose to be annoying about +c"]},"x":"Unreadable after conversion (the formatting pass)"},
-{"i":2784,"s":"math","f":"SA","qt":"bonus","n":2,"q":"Giving your","a":{"t":"lnx x 2 − x 4 1 2","ac":["same thing about +c"]},"x":"Unreadable after conversion (the formatting pass)"}
-]}
-]

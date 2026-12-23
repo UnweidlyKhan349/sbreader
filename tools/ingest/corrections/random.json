@@ -32,6 +32,7 @@
 {"i":34140,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":15,"q":"Which of the following elements are present in feldspar? I. Al II. C III. Fe","a":true,"a.t":"I only","pg":8},"order":["s","f","qt","n","q","a","pg"]},
 {"i":34141,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":34143,"m":29,"set":{"s":"chem","q":"What is the change in Gibbs free energy for the vaporization of water at 100° C?","a.ax":["0 J","0 kJ"]}},
+{"i":34142,"m":28,"set":{"q":"A cell reaction is the sum of a reduction with a standard reduction potential of +0.90 V and the reverse of a half-reaction with a standard reduction potential of −0.30 V. What is the E° for the entire reaction, in volts?","a.t":"+1.20"}},
 {"i":34144,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":17,"q":"State whether the following processes increases or decreases the free energy of the system I. hydrogen reacting with oxygen II. battery charging III. burning natural gas IV. boiling water at room temperature","a":true,"a.t":"I. decrease II. increase III. decrease IV. increase","a.ac":["decrease, increase, decrease, increase"],"pg":9},"order":["s","f","qt","n","q","a","pg"]},
 {"i":34145,"m":30},
 {"i":34146,"m":31},
@@ -208,6 +209,7 @@
 {"i":34346,"m":13,"set":{"q":"What is the name for the group of monoclinic ores of manganese with moh’s hardness between 5 and 6 that includes Romanechite?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":34347,"m":14,"set":{"q":"What is the remainder when 4^2020 +4^2019 +4^2018 +...+4^2 +4^1 is divided by 3?"}},
 {"i":34349,"m":16,"set":{"q":"What protist is characteristic of the red tides that occur in the gulf of mexico?","a.t":"DINOFLAGELLATES"}},
+{"i":34348,"m":15,"set":{"q":"If cos(α) + cos(β) = 2/3 and cos(α)cos(β) = −5/18, what is the value of cos^3(α) + cos^3(β)?"}},
 {"i":34350,"m":17,"set":{"a.ax":["heterokonts","Stramenopila"]}},
 {"i":34351,"m":18,"set":{"q":"A ball is dropped from a very tall cliff. If it falls a distance of d meters in the first 5 seconds, what is the total distance in terms of d that it falls 15 seconds after it is first dropped?","a.t":"9 d","a.ax":["9 times d"]}},
 {"i":34352,"m":19,"set":{"q":"Which of the following quasiparticles is associated with the vibrations of atoms in a crystal lattice?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -243,6 +245,7 @@
 {"i":34380,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":25,"q":"An atwood machine is built from a massless pulley with a massless rope holding two masses of 5 and 10 kilograms at each end. What is the magnitude of the force of tension in the rope as a fraction in terms of g?","a":true,"a.t":"20g/3 newtons","a.ac":["20g/3","(20/3)g"],"pg":12},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":34382,"m":1,"set":{"a.t":"2 + 2i and -2 - 2i (2√2 cis π/4 and 2√2 cis 5π/4)","a.ax":["2sqrt(2) cis pi/4 and 2sqrt(2) cis 5pi/4"]}},
+{"i":34381,"m":0,"set":{"q":"What is the remainder when 25^3 is divided by 7?"},"del":["pg"]},
 {"i":34383,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":34384,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":34385,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -477,7 +480,8 @@
 {"i":34606,"m":42,"set":{"q":"Find the sin of the arccosine of 1/4."}},
 {"i":34607,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":24,"q":"Find the sum of the reciprocals of the factors of 72.","a":true,"a.t":"65/24","pg":8},"order":["s","f","qt","n","q","a","pg"]},
 {"i":34608,"m":44,"set":{"q":"Arrange the following 4 by increasing pkA. 1) Water 2) n-butanol 3) Diethyl ether 4) Hydrogen peroxide"}},
-{"i":34609,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":25,"q":"Which of the following is false concerning the Williamson ether synthesis?","c":true,"c.W":"The alkoxide attacks the electrophile in a transition state that is pentacoordinate","c.X":"The alcohol is deprotonated to form an alkoxide ion","c.Y":"Increasing the concentration of alcohol and base would increase the rate of reaction","c.Z":"The electrophile in the reaction is a carbocation","a":true,"a.t":"The electrophile in the reaction is a carbocation","a.l":"Z","pg":8},"order":["s","f","qt","n","q","a","c","pg"]}],
+{"i":34609,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":25,"q":"Which of the following is false concerning the Williamson ether synthesis?","c":true,"c.W":"The alkoxide attacks the electrophile in a transition state that is pentacoordinate","c.X":"The alcohol is deprotonated to form an alkoxide ion","c.Y":"Increasing the concentration of alcohol and base would increase the rate of reaction","c.Z":"The electrophile in the reaction is a carbocation","a":true,"a.t":"The electrophile in the reaction is a carbocation","a.l":"Z","pg":8},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":34566,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":null,"q":"Speaker A emits sound waves equally in all directions, with no losses. What is the ratio of the pressure amplitude of the sound wave 0.5 m from the speaker to that 1 m from it?","a":true,"a.t":"2"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":34610,"m":0},
 {"i":34611,"m":1},

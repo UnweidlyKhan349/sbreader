@@ -77,7 +77,7 @@
 "10983":{"al":"INDUCTOR [RE]"},
 "10984":{"al":"W) 3:2 [RE]"},
 "10985":{"al":"LATENT SPACE (Accept: FEATURE SPACE, EMBEDDING SPACE) [MS]"},
-"10986":{"c":{"W":"O(n) [O of n]","X":"O(n^2) [O of n squared]","Y":"O(n log n) [O of n log n]","Z":"O(n^2 log n) [O of n squared log n]"},"al":"Z) O(n^2 log n) [MS]"},
+"10986":{"q":"Edwin designs an algorithm that takes as input a list of numbers of length n and outputs a list of every possible sum of those numbers, with no duplicates. What is the minimum possible time complexity of this algorithm?","c":{"W":"O(n) [O of n]","X":"O(n^2) [O of n squared]","Y":"O(n log n) [O of n log n]","Z":"O(n^2 log n) [O of n squared log n]"},"al":"Z) O(n^2 log n) [MS]"},
 "10987":{"al":"6 [ChatGPT/AE]"},
 "10988":{"al":"X) THE FIRST DERIVATIVE OF POTENTIAL ENERGY IS 0, AND THE SECOND DERIVATIVE IS NEGATIVE [AE]"},
 "10989":{"al":"X) HASH [MS]"},

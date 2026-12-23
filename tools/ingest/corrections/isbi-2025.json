@@ -83,6 +83,7 @@
 {"i":10984,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10985,"m":2},
 {"i":10987,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":7,"q":"A charged particle moves in a circular path in a uniform magnetic field. If the particle’s mass is doubled and its velocity is tripled, by what factor does the path’s radius change?","a":true,"a.t":"6","a.ac":["6 times","multiplied by 6","increases by a factor of 6"],"pg":4},"order":["s","f","qt","n","q","a","pg"]},
+{"i":10986,"m":3,"set":{"q":"Edwin's algorithm takes a list of n numbers, adds up every pair of them, and then sorts all the sums with merge sort to remove duplicates. What is the time complexity of this algorithm?","c.W":"O(n)","c.X":"O(n^2)","c.Y":"O(n log n)","c.Z":"O(n^2 log n)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10988,"m":4,"set":{"a.t":"The first derivative of potential energy is 0, and the second derivative is negative"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10989,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10990,"m":6},

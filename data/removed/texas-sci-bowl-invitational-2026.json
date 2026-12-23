@@ -1,11 +1,5 @@
 [
-{"rl": "Swiss 3", "r": 3, "u": "https://drive.google.com/file/d/1BHllxnT9jL96hAB0dfovGloJEoZ2iLLH/view","q":[
-{"i":68021,"s":"phys","f":"SA","qt":"tossup","n":14,"q":"The current through a wire is doubled. Which of the following stay constant? 1) Magnetic field strength around the wire 2) Drift speed of electrons through the wire 3) Electric flux through a cross section of wire","a":{"t":"3 only"},"x":"Wire E field is J/sigma so doubling the current doubles E and the flux through a cross section; nothing listed stays constant"}
-]},
 {"rl": "Double Elimination 7", "r": 12, "u": "https://drive.google.com/file/d/1vCuE47c8Ws4JjZYUlSLmdULe4VKWpW5I/view","q":[
 {"i":124946,"qt":"bonus","n":15,"s":"ess","f":"SA","q":"Your bonus will be visual. Consider the images of two rocks shown in front of you. Given that these rocks are different forms of sandstone, answer the following two questions regarding the images: 1. Which rock is more likely to form in high energy environments? 2. Which rock is more likely to be used as a material in heavy construction?","a":{"t":"1) ROCK TWO; 2) ROCK ONE"},"x":"Needs a figure the packet does not have, or a joke question"}
-]},
-{"rl": "Finals 1", "r": 13, "u": "https://drive.google.com/file/d/1TsSNmXS6Tcxj3D0xWjUTf5aRM2-_JAf_/view","q":[
-{"i":124943,"qt":"bonus","n":25,"s":"ess","f":"SA","q":"Your bonus will be visual. Consider the following profile of the beach face. Answer the following two questions regarding the image: 1. Identify which profile, top or bottom, is representative of the beach face in the winter. 2. Suppose an atmospheric ridge aloft persists for days offshore of the beach. Would that push the beach towards the top or bottom profile?","a":{"t":"1) BOTTOM; 2) TOP"},"x":"Needs a figure the packet does not have, or a joke question"}
 ]}
 ]

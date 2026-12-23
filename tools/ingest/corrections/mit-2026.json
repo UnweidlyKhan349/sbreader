@@ -586,6 +586,7 @@
 {"i":122884,"m":22,"sub":{"a":["t","l"]}},
 {"i":122885,"m":23},
 {"i":122887,"m":25},
+{"i":122886,"m":24,"set":{"q":"In which of the following regions of the H-R diagram would a star’s core metallicity increase the most over time?","a.t":"Horizontal branch","a.l":"Y"},"sub":{"a":["t","l"]}},
 {"i":122888,"m":26,"set":{"q":"A particle of mass m is constrained onto a circular track of radius R and accelerated to relativistic speeds. Anurag forgets the formula for relativistic force, so he simply calculates the centripetal force as mv^2/R, where v is the instantaneous velocity of the particle. Which of the following correctly describes how Anurag’s incorrect equation compares to the true centripetal force as velocity changes?"},"sub":{"a":["t","l"]}},
 {"i":122889,"m":27},
 {"i":122890,"m":28,"set":{"a.ax":["quantum mechanical tunneling"]}},

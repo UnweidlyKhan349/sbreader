@@ -207,6 +207,7 @@
 {"i":51279,"m":41,"set":{"q":"In paramecium the codons UAA and UAG no longer code for termination. What amino acid do they code for instead.?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51280,"m":42},
 {"i":51282,"m":44,"set":{"q":"Many thermodynamic processes can be described easily by identifying quantities that remain constant throughout them, and many of these constant quantities can be written in the form PV^n. Order the following 3 processes from lowest to highest values of constant n: 1) Isothermal 2) Isentropic 3) Isobaric"}},
+{"i":51281,"m":43,"set":{"q":"The galaxy EGSY8p7 has a redshift of 8.7. By the relativistic Doppler formula, which of the following is closest to its velocity in kilometers per second with respect to the Earth?","c.W":"2.9 × 10^5 km/s","c.X":"6.1 × 10^6 km/s","c.Y":"2.6 × 10^9 km/s","c.Z":"6.1 × 10^9 km/s","a.t":"2.9 × 10^5 km/s"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51283,"m":45,"set":{"q":"Thanush is playing golf with a golf ball of mass 0.05 kg. He hits the ball so that it is launched at a 45 degree angle and travels a distance of 160 meters. The golf club is in contact with the ball for 0.3 seconds. To two significant figures, what is the average force on the ball during the collision (in newtons)?","a.ax":["6.7 N","6.7 newtons"]}}],
 [
 {"i":51284,"m":0},
@@ -405,6 +406,7 @@
 {"i":51490,"m":13},
 {"i":51491,"m":14,"set":{"a.ax":["gravity and tension"]}},
 {"i":51493,"m":16,"set":{"a.ax":["phellogen"]}},
+{"i":51492,"m":15,"set":{"q":"Thanush puts on Nikhil’s glasses. His glasses have convex lenses of focal length 3 cm. Thanush holds a book 30 cm long at a distance of 30 cm from a lens. In centimeters, how long is the image of the book that the lens forms?"}},
 {"i":51494,"m":17,"set":{"q":"Identify all of the following 4 cells not correctly matched with what they produce: 1) Beta cells – insulin 2) Delta cells – somatostatin 3) Epsilon cells – ghrelin 4) Alpha cells – glucagon"}},
 {"i":51495,"m":18},
 {"i":51496,"m":19,"set":{"q":"If x^3 - 9x^2 + 5x - 30 has distinct roots a, b, and c, what is the value of the expression 1 - a - b - c?"}},

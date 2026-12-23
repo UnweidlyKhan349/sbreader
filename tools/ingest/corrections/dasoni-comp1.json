@@ -42,6 +42,7 @@
 {"i":5870,"m":37},
 {"i":69396,"m":38},
 {"i":5873,"m":40},
+{"i":5872,"m":39,"set":{"q":"Treating it as an ideal gas with no vibrational motion, and to the nearest 2 significant figures, calculate the amount of energy in Joules required to heat 1 mole of carbon tetrachloride gas from 600 K to 800 K at constant pressure.","a.t":"6,700 JOULES"}},
 {"i":5874,"m":41},
 {"i":5875,"m":42},
 {"i":5876,"m":43},

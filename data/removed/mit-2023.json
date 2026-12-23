@@ -1,8 +1,0 @@
-[
-{"rl": "Round 6", "r": 6, "u": "https://lebot.djiang.xyz/packets/MIT-2023/Round%206.pdf","q":[
-{"i":16056,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"Identify all of the following three variables that you would expect to decrease significantly as you go deeper into the ocean off the coast of Antarctica: 1) Temperature 2) Salinity 3) Density","a":{"t":"2 and 3"},"pg":2,"x":"Salinity and density increase with depth near Antarctica, so the key is wrong and no clear correct answer is given"}
-]},
-{"rl": "Round 12", "r": 12, "u": "https://lebot.djiang.xyz/packets/MIT-2023/Round%2012.pdf","q":[
-{"i":70456,"s":"phys","f":"SA","qt":"tossup","n":16,"q":"Material A has a magnetic susceptibility of −2 and Material B has a magnetic susceptibility of 3. If bricks of both materials are placed in a magnetic field with constant strength everywhere, what is the ratio of the magnitude of the magnetization inside brick A to the magnitude of the magnetization inside brick B?","a":{"t":"1/4"},"x":"M = chi H gives 2/3 (or 8/3 for constant B); the key 1/4 matches neither reading","pg":14}
-]}
-]

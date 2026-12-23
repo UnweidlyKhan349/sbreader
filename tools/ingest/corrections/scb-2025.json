@@ -479,6 +479,7 @@
 {"i":70789,"m":20,"set":{"a.ax":["proopiomelanocortin"]}},
 {"i":70790,"m":24,"set":{"q":"In the balanced redox reaction between Fe^(2+) and Cr2O7^(2-) in acidic condition, what is the coefficient of the Fe^(2+) term?"}},
 {"i":70792,"m":31,"set":{"q":"For element A, the reduction potential from A^(3+) to A^(+) is 0.6 volts, and the reduction potential from A^(+) to A is 0.3 volts. To one significant figure and in volts, what is the reduction potential for the reduction of A^(3+) to A?"}},
+{"i":70793,"m":33,"set":{"q":"Type II-P supernovae have a light curve that plateaus out for a few months before decreasing in brightness. This plateau is caused by the recombination of ions of what element?","a.t":"HYDROGEN"}},
 {"i":70794,"m":35,"set":{"q":"An object is accelerating at 10,000,000 m/s^2. The graph of his velocity over time graph follows the graph of what function?","a.ax":["tanh","hyperbolic tan"]},"sub":{"a":["t","ax","rj"]}}],
 [
 {"i":70795,"m":2},

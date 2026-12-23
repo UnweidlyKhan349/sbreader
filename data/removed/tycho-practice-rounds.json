@@ -4,8 +4,7 @@
 ]},
 {"rl": "Assorted Questions Mid-LateDE", "r": null, "u": "https://github.com/OutplayedApps/tychoDB/blob/master/docx%20files%20input/Assorted%20Questions%20Mid-LateDE.docx","q":[
 {"i":97585,"s":"ess","f":"MC","qt":"tossup","n":2,"q":"Which of the following is the lifetime of M dwarfs on the main sequence?","c":{"W":"Less than 100 million years","X":"Between 100 million and 1 billion years","Y":"Between 1 billion and 10 billion years","Z":"Longer than a Hubble time"},"a":{"t":"Longer than a Hubble time","l":"Z"},"x":"Also asked in NSB Regs, where it is played (question 57533)"},
-{"i":97586,"s":"ess","f":"SA","qt":"tossup","n":3,"q":"By number, identify all of the following four statements that are true when comparing basaltic rock to granitic rock, 1) basaltic rock is composed of more magnesium and iron; 2) basaltic rock is more common in continental crust; 3) basaltic rock is more dense; 4) basaltic rock is formed from magma with a lower viscosity and lower gas content.","a":{"t":"1, 3, 4"},"x":"Also asked in NSB Regs, where it is played (question 57546)"},
-{"i":126627,"qt":"tossup","n":46,"s":"math","f":"SA","q":"Give, by name or number, all of the following three infinite summations that converge. 1. 2. 3.","a":{"t":"2 AND 3"},"x":"Unreadable after conversion"}
+{"i":97586,"s":"ess","f":"SA","qt":"tossup","n":3,"q":"By number, identify all of the following four statements that are true when comparing basaltic rock to granitic rock, 1) basaltic rock is composed of more magnesium and iron; 2) basaltic rock is more common in continental crust; 3) basaltic rock is more dense; 4) basaltic rock is formed from magma with a lower viscosity and lower gas content.","a":{"t":"1, 3, 4"},"x":"Also asked in NSB Regs, where it is played (question 57546)"}
 ]},
 {"rl": "Assorted Questions RR-EarlyDE", "r": null, "u": "https://github.com/OutplayedApps/tychoDB/blob/master/docx%20files%20input/Assorted%20Questions%20RR-EarlyDE.docx","q":[
 {"i":126629,"qt":"tossup","n":1,"s":"math","f":"SA","q":"Providing your answer in simplest form, what is sec(11π/6)?","a":{"t":"2√3/3"},"x":"Also asked in NSB Regs, where it is played (question 85595)"},
@@ -34,7 +33,6 @@
 ]},
 {"rl": "Easier Round 2017", "r": null, "u": "https://github.com/OutplayedApps/tychoDB/blob/master/docx%20files%20input/Easier_Round_2017.docx","q":[
 {"i":97758,"s":"phys","f":"SA","qt":"tossup","n":2,"q":"A 9 volt battery is connected to a 9 ohm resistor. The current flowing through this circuit is found to be 0.9 amperes. Neglecting the resistance of the wires, what is the internal resistance of the battery in ohms?","a":{"t":"1"},"x":"Also asked in NSB Regs, where it is played (question 57363)"},
-{"i":97779,"s":"math","f":"SA","qt":"tossup","n":13,"q":"Indicate all of the following three functions that have at least one complex zero: 1. f(x) = e to the x; 2. f(x) = secant of x; 3. f(x) = 10.","a":{"t":"1 AND 2"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":97803,"s":"phys","f":"SA","qt":"bonus","n":25,"q":"What nanoscale semiconductor particles, which confine electrons, have bulk properties, like color, that depend on particle size?","a":{"t":"QUANTUM DOTS"},"x":"Also asked in this set, where it is played (question 97557)"}
 ]},
 {"rl": "Hard Round 2017", "r": null, "u": "https://github.com/OutplayedApps/tychoDB/blob/master/docx%20files%20input/Hard%20Round%202017.docx","q":[

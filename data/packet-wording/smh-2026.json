@@ -603,7 +603,7 @@
 "86915":{"al":"1) cloud iridescence; 2) Z [KO]"},
 "86916":{"al":"1) W) Estrogen; 2) Corpus luteum; 3) Estrone [JR]"},
 "86917":{"q":"Shown in the image is a current 3A flowing through a wire consisting of a semicircular arc of radius 2 meters, centered at point P, as shown. In Teslas, what is the magnitude and direction of the magnetic field at point P? You may use the permeability of free space mu_0.","al":"3mu_0/8; into the page [AL]"},
-"86918":{"al":"1) 2nd degree AV block; 2) Y) Adenosine; 3) PR Interval [JR]"},
+"86918":{"q":"Shown in the image is an EKG diagram. Answer the following 3 questions about this image 1. What is the specific name for this condition? 2. Administration of which of the following drugs would most likely exacerbate symptoms? W) Atropine X) Epinephrine Y) Adenosine Z) Albuterol 3. In this condition, what region on an EKG diagram is prolonged?","al":"1) 2nd degree AV block; 2) Y) Adenosine; 3) PR Interval [JR]"},
 "86919":{"al":"1) -6,000; 2) 500 [CH]"},
 "86920":{"al":"1) radiosonde; 2) W [KO]"},
 "86921":{"al":"1) VDJ Recombination; 2) T-Cell Receptor Excision Circles (TRECs); 3) Adenosine Deaminase (ADA) [JR]"},

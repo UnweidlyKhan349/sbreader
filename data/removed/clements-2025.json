@@ -1,8 +1,0 @@
-[
-{"rl": "Clements DE 1", "r": 6, "u": "https://drive.google.com/file/d/1flS6xTeJ0ydPftyVpvy6WrfEsq7jsCnx/view","q":[
-{"i":38303,"s":"bio","f":"SA","qt":"tossup","n":7,"q":"What are the two main types of cells involved in CAM photosynthesis?","a":{"t":"MESOPHYLL AND VACUOLAR"},"x":"CAM separates CO2 fixation and the Calvin cycle in time within one cell type, so there is no mesophyll-and-vacuolar cell pair"}
-]},
-{"rl": "Clements DE 2", "r": 7, "u": "https://drive.google.com/file/d/1VBkviqw3cWMPcoiXIY45HDpJqAgG9fkc/view","q":[
-{"i":38366,"s":"phys","f":"MC","qt":"bonus","n":15,"q":"If a high-energy proton collides with a deuteron in a particle accelerator, which of the following sets of particles is most likely to be produced in the reaction?","a":{"t":"Proton, proton, neutron, and positive pion","l":"Y"},"c":{"W":"Proton, neutron, and positive pion","X":"Sigma baryon, neutral pion, and photon","Y":"Proton, proton, neutron, and positive pion","Z":"Lambda baryon, positive kaon, and negative meson"},"x":"no choice conserves charge and baryon number for p + d (charge 2, baryon number 3); Y has charge 3 and W has baryon number 2"}
-]}
-]

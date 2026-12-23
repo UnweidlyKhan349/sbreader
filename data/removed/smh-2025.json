@@ -1,17 +1,11 @@
 [
-{"rl": "2024 SMH Invitational Cup - RR2", "r": 2, "u": "https://lebot.djiang.xyz/packets/SMH-2025/2024%20SMH%20Invitational%20Cup%20-%20RR2.pdf","q":[
-{"i":28692,"s":"math","f":"SA","qt":"bonus","n":5,"q":"Giving your","a":{"t":"2x + y = 19","ac":["9,1"]},"x":"Unreadable after conversion (the formatting pass)","pg":3}
-]},
 {"rl": "2024 SMH Invitational Cup - DE2", "r": 6, "u": "https://lebot.djiang.xyz/packets/SMH-2025/2024%20SMH%20Invitational%20Cup%20-%20DE2.pdf","q":[
 {"i":70336,"s":"phys","f":"SA","qt":"bonus","n":8,"q":"Dan graphs an ohmic material's I-V characteristic by plotting current on the y - axis and voltage on the x - axis. What physical quantity is the slope of this graph?","a":{"t":"Electrical Conductance","ac":["conductance"]},"x":"Also asked in this set, where it is played (question 28407)","pg":5},
-{"i":28427,"s":"phys","f":"SA","qt":"bonus","n":18,"q":"Short","a":{"t":"49"},"x":"Unreadable after conversion (the formatting pass)"}
+{"i":28427,"s":"phys","f":"SA","qt":"bonus","n":18,"q":"A force given by the vector 9i + 5j − 6k moves a particle along the displacement vector 4i − j − 3k. What is the work done by the force on the particle?","a":{"t":"49"},"x":"Also asked in this set, where it is played (question 70339)"}
 ]},
 {"rl": "Replacement", "r": 10, "u": "https://lebot.djiang.xyz/packets/SMH-2025/2024%20SMH%20Invitational%20Cup%20-%20Replacements.pdf","q":[
 {"i":70383,"s":"ess","f":"MC","qt":"tossup","n":1,"q":"In which layer of the atmosphere is most gamma and x - ray radiation absorbed?","a":{"t":"Thermosphere","l":"Z"},"c":{"W":"Troposphere","X":"Stratosphere","Y":"Mesosphere","Z":"Thermosphere"},"x":"Also asked in this set, where it is played (question 28848)","pg":4},
 {"i":70382,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Peter is pulling rocks up a 8-meter long inclined plane set at 30 degrees above the horizontal. In watts and to one significant figure, how much average power must Peter exert to move a 2 kilogram rock from the bottom to the top of the slope in 10 seconds?","a":{"t":"8"},"x":"Also asked in this set, where it is played (question 28847)","pg":4}
-]},
-{"rl": "2024 SMH Invitational Cup - Finals 1_", "r": 12, "u": "https://lebot.djiang.xyz/packets/SMH-2025/2024%20SMH%20Invitational%20Cup%20-%20Finals%201_.pdf","q":[
-{"i":28594,"s":"ess","f":"MC","qt":"bonus","n":4,"q":"A region of air has an environmental lapse rate E, a dry adiabatic lapse rate D, and an air parcel that is X degrees warmer than its surroundings. Which of the following equations gives the lifting condensation level, the altitude at which clouds start to form?","a":{"t":"X/(E - D)","l":"Z"},"c":{"W":"(D-E)/X","X":"(E - D)/X","Y":"X/(D-E)","Z":"X/(E - D)"},"pg":3,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "2024 SMH Invitational Cup - boss battle", "r": null, "u": "https://lebot.djiang.xyz/packets/SMH-2025/2024%20SMH%20Invitational%20Cup%20-%20boss%20battle.pdf","q":[
 {"i":28849,"s":"math","f":"SA","qt":"tossup","n":1,"q":"Start counting the number of words after this word. How many words are in this sentence, starting after the phrase “this word” and ending here?","a":{"t":"16"},"x":"Needs a figure the packet does not have, or a joke question","pg":2},

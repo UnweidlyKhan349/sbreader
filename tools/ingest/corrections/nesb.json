@@ -334,6 +334,7 @@
 {"i":19745,"m":29,"set":{"a.t":"arms that rotate in circles."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19746,"m":30,"set":{"a.t":"Voyager II"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19748,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":19747,"m":31,"set":{"q":"Pluto is not counted as one of the planets because","c.W":"it has not cleared the neighborhood around its orbit","c.X":"it is not round","c.Y":"it does not orbit the Sun","c.Z":"it has no moons","a.t":"it has not cleared the neighborhood around its orbit"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19749,"m":33,"set":{"a.t":"20 meters"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19750,"m":34,"set":{"a.t":"coefficient for each reactant."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19751,"m":35,"set":{"a.t":"actual yield to expected yield."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

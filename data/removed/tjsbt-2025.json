@@ -1,5 +1,0 @@
-[
-{"rl": "round robin 5", "r": 5, "u": "https://lebot.djiang.xyz/packets/tjsbt-2025/round%20robin%205.pdf","q":[
-{"i":45392,"s":"chem","f":"SA","qt":"bonus","n":8,"q":"By name or number, rank the following 3 compounds in order of increasing electrophilicity. 1. AlF3 2. AlCl3 3. AlBr3","a":{"t":"3, 2, 1"},"pg":9,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
-]}
-]

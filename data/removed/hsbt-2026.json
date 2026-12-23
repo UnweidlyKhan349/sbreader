@@ -4,8 +4,5 @@
 ]},
 {"rl": "Round Robin 4", "r": 4, "u": "https://drive.google.com/file/d/1tdJkuDP2XwLns3GiWYoD42J0G5srmmIM/view","q":[
 {"i":84712,"s":"energy","f":"SA","qt":"bonus","n":12,"q":"Rank the following three sectors of energy use in the US by increasing share of total energy in 2025: 1) Transportation; 2) Industrial manufacturing and agriculture; 3) Residential and commercial.","a":{"t":"3, 2, 1"},"x":"Dated: the answer has changed or may change"}
-]},
-{"rl": "Double Elimination 7", "r": 12, "u": "https://drive.google.com/file/d/1rOnrVsXVVv0r23lMA4YrbY7gNd6f2Kg2/view","q":[
-{"i":85083,"s":"bio","f":"SA","qt":"tossup","n":20,"q":"Yamanaka factors is the minimal effective combination of genes that can induce pluripotency, select, by name or number, all of the following that are oncogenetic Yamanaka factors: 1) Oct4; 2) Sox2; 3) Klf4.","a":{"t":"None"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]}
 ]

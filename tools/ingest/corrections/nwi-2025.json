@@ -166,6 +166,7 @@
 [
 {"i":52410,"m":0,"set":{"q":"Which of the following is equivalent to !(x>y & y<=0)?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52412,"m":2,"set":{"f":"MC","q":"An asteroid traveling around the Sun has a perihelion of 2 AU and an aphelion of 4 AU. What is the ratio of the asteroid's speed at perihelion to its speed at aphelion?","c":true,"c.W":"1/4","c.X":"1/2","c.Y":"2","c.Z":"4","a.t":"2","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":52411,"m":1,"set":{"q":"What is the area, in square units, of the quadrilateral whose vertices are, in order, (5,7), (7,-2), (-6,0) and (-5,6)?","a.t":"86"},"del":["a.ac"]},
 {"i":52413,"m":3,"set":{"f":"MC","q":"Which of the following temperatures is closest to the maximum temperature, in Kelvin, at which a star's peak wavelength of emission will still be in the visible spectrum?","c":true,"c.W":"8,000","c.X":"16,000","c.Y":"32,000","c.Z":"64,000","a.t":"8,000","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":52414,"m":4,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52448,"m":33,"set":{"s":"bio"}},
@@ -209,6 +210,7 @@
 {"i":52451,"m":2,"set":{"a.t":"NEGATIVE FEEDBACK; INSULIN – BETA CELLS; GLUCAGON – ALPHA CELLS"}},
 {"i":52452,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":2,"q":"Which of the following processes is NOT involved with the maturation of pre-mRNA before it becomes mature mRNA?","c":true,"c.W":"Addition of a 5 prime cap","c.X":"Splicing of introns","c.Y":"Addition of a poly A tail","c.Z":"Methylation of cytosine bases","a":true,"a.t":"Methylation of cytosine bases","a.l":"Z","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":52454,"m":4,"set":{"a.t":"839"}},
+{"i":52453,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":3,"q":"If 68x^2 has 90 factors, what is the greatest number of factors that 136x^3 can have?","a":true,"a.t":"224","pg":2},"order":["s","f","qt","n","q","a","pg"]},
 {"i":52455,"m":5,"set":{"q":"In terms of the reduced planck constant, ħ, what is the angular momentum of an electron in the 3d_(x^2-y^2) orbital?"}},
 {"i":52456,"m":6,"set":{"q":"The atomic radius of aluminum is 143pm. If aluminum crystallizes in a face centered cubic structure, what is the side length of the unit cell?"}},
 {"i":52457,"m":7},
@@ -260,6 +262,7 @@
 {"i":52502,"m":11,"set":{"q":"A current loop rotates in a uniform magnetic field of magnitude 7.5 × 10^-3 teslas. The loop has an area of 4 × 10^-3 square meters. The angle between the area vector and the magnetic field changes from 0 degrees to 180 degrees in 2.0 seconds. In volts and to 1 significant figure, what is the magnitude of the average induced EMF in the loop?","a.t":"3 × 10^-5","a.ax":["0.00003"]}},
 {"i":52503,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52505,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":52504,"m":13,"set":{"q":"Solve the following equation for all values between 0 and 2π: 3cos(x) + 3sin(x/2) − 3 = 0"}},
 {"i":52506,"m":15},
 {"i":52507,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":11,"q":"Scientists at Sandia National Lab are studying the formation of aerosols in the troposphere via Criegee intermediates, carbonyl oxides with one positive and one negative charge center. Criegee intermediates are examples of what type of molecules, which contain an equal number of positively and negatively charged functional groups?","a":true,"a.t":"Zwitterions","pg":6},"order":["s","f","qt","n","q","a","pg"]},
 {"i":52508,"m":16,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

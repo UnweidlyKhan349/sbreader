@@ -113,6 +113,7 @@
 "52954":{"q":"The balanced chemical equation for the reaction of oxygen and propane is: C3H8(g) + 5O2(g) → 3CO2(g) + 4H2O(g) (read as: two C3H8 gaseous and five O2 gaseous yield three CO2 gaseous and four H2O gaseous). If 16 grams of O2 react with excess C3H8, to the nearest gram, how many grams of CO2 will be formed?","al":"4"},
 "52956":{"al":"0.5h (ACCEPT: ½ of h or h/2)"},
 "52958":{"q":"Consider the differential equation y''-8y'+15y=45 (read as: y double prime minus 8y prime plus 15y equals 45). This equation has a non-constant solution of the form y=e^(kx)+c (read as: e raised to the kx, plus c), where k and c are constants. Find the minimum value of k+c."},
+"52960":{"q":"Dr. Brickman in New York City notices Star Lemma and finds the declination of Lemma to be -55.3 degrees, and right ascension 23 hours. The coordinates of New York City are 40.7 degrees north and 74.1 degrees west. Assuming that it is noon, calculate the altitude of Star Lemma in degrees.","t":"75.4 degrees"},
 "52961":{"q":"What animal phylum is the only major phylum that does not fall under the clade Eumetazoa (read as: you-met-uh-zoh-uh), on account of having diverged first from the common ancestor of all animals?"},
 "52963":{"al":"NEGATIVE 1/3e (DO NOT ACCEPT: 1/3e)"},
 "52964":{"al":"Reduced Planck constant (ACCEPT: h-bar; DO NOT ACCEPT: Planck(’s) constant)"},

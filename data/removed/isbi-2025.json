@@ -92,8 +92,5 @@
 {"i":68682,"s":"bio","f":"SA","qt":"tossup","n":21,"q":"Identify all of the following three processes that significantly rely on calcium ions: I. Skeletal muscle contraction; II. Cortical reaction; III. Long-term potentiation","a":{"t":"ALL"},"x":"Also asked in this set, where it is played (question 44251)","pg":11},
 {"i":68683,"s":"bio","f":"MC","qt":"bonus","n":21,"q":"Which enzyme is the only enzyme present in both the citric acid cycle and the electron transport chain?","a":{"t":"Succinate Dehydrogenase","l":"W"},"c":{"W":"Succinate Dehydrogenase","X":"Aconitase","Y":"Fumarase","Z":"Citrate Synthase"},"x":"Also asked in this set, where it is played (question 44252)","pg":11},
 {"i":68685,"s":"ess","f":"SA","qt":"bonus","n":23,"q":"Underwater curtains are being proposed as a climate change prevention method by preventing the upwelling of warm water underneath glaciers. Warm water upwelling is particularly dangerous because it pushes what line on a glacier back, significantly decreasing its structural stability?","a":{"t":"GROUNDING LINE"},"x":"Also asked in this set, where it is played (question 44254)","pg":12}
-]},
-{"rl": "2025 ISBI SE1", "r": 4, "u": "https://lebot.djiang.xyz/packets/ISBI-2025/2025%20ISBI%20SE1.pdf","q":[
-{"i":10986,"s":"energy","f":"MC","qt":"bonus","n":4,"q":"Edwin designs an algorithm that takes as input a list of numbers of length n and outputs a list of every possible sum of those numbers, with no duplicates. What is the minimum possible time complexity of this algorithm?","a":{"t":"O(n^2 log n)","l":"Z"},"c":{"W":"O(n)","X":"O(n^2)","Y":"O(n log n)","Z":"O(n^2 log n)"},"pg":2,"x":"all subset sums can number 2^n so no listed polynomial bound is correct"}
 ]}
 ]

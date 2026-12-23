@@ -12,6 +12,11 @@
 
      node tools/restore-fixed-2026-12-22.js restore-dated-2026-12-22.json
 
+   and for the ones still out after that, each read again beside its packet on
+   December 23, 2026:
+
+     node tools/restore-fixed-2026-12-22.js restore-again-2026-12-23.json
+
    tools/restore-fixed-2026-12-22.json holds what changes:
      restore  id -> the fields that differ from the removed record (`q` the
               question, `c` the choices, `a` the whole answer, `s` the
@@ -107,7 +112,11 @@ for (const rec of back) {
   const entry = {};
   for (const k of Object.keys(was)) if (JSON.stringify(was[k]) !== JSON.stringify(is[k])) entry[k] = was[k];
   // choices that ran into the question are set out as choices on the page too
-  if (rec.c && !before.get(rec.i).c) { delete entry.q; delete entry.c; delete entry.l; delete have.q; }
+  // (where the packet gives none at all, c stays null and the page shows none)
+  if (rec.c && !before.get(rec.i).c) {
+    delete entry.l;
+    if (Object.values(rec.c).every((x) => was.q.includes(x))) { delete entry.q; delete entry.c; delete have.q; }
+  }
   if (have.al != null) for (const k of ['l', 't', 'ac', 'rj']) delete entry[k];
   const now = { ...entry, ...have };
   for (const k of Object.keys(now)) if (JSON.stringify(now[k]) === JSON.stringify(is[k])) delete now[k];

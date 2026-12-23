@@ -227,6 +227,7 @@
 {"i":53231,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":10,"q":"By name or number, order these data types from smallest to largest size. 1. Char 2. Double 3. Integer 4. Long Double","a":true,"a.t":"1, 3, 2, 4"},"order":["s","f","qt","n","q","a"]},
 {"i":53232,"m":16},
 {"i":53234,"m":18,"set":{"q":"Select all of the following that are not colligative properties of solutions. 1. Boiling point 2. Boiling point elevation 3. Change in enthalpy 4. Vapor pressure lowering"}},
+{"i":53233,"m":17,"set":{"q":"Jonathan is walking his pet fish, when he stumbles upon a mutant Liam flower. This flower is missing petals and sepals, and only one class of gene is not working. According to the ABC hypothesis, which class is it?","a.t":"A"}},
 {"i":53235,"m":19,"set":{"f":"MC","q":"Researchers in Yash's basement are attempting to make a battery using vinegar as the electrolyte. Which of the following materials could be used as the cathode?","c":true,"c.W":"Zinc","c.X":"Magnesium","c.Y":"Aluminum","c.Z":"Copper","a.t":"Copper","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53236,"m":20,"set":{"a.ac":["r^-4","negative fourth power"]}},
 {"i":53237,"m":21,"set":{"q":"Liam the moon is orbiting Lucas the planet, and causes tidal forces to occur on Lucas. If the distance between them doubles, then by what factor do the tidal forces on Lucas change?","c":true,"c.W":"⅛","c.X":"½","c.Y":"2","c.Z":"8","a.t":"⅛","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},

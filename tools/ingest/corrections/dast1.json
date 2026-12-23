@@ -78,6 +78,7 @@
 {"i":5455,"m":33,"set":{"q":"A recursive sequence defined as a_n = 3a_(n-1) − 2a_(n-2) has first terms a_1 = 1 and a_2 = 3. What is the fourteenth term of this sequence?"}},
 {"i":5456,"m":34,"set":{"s":"phys","q":"Researchers at the Department of Energy’s DIII - D National Fusion Facility have discovered new properties of plasmas by studying what magnetic field oscillations propagated throughout plasmas that give rise to phenomena such as the auroras?","a.ax":["alfven","alfvenic waves"]}},
 {"i":5460,"m":38},
+{"i":5459,"m":37,"set":{"q":"The electric potential is given by V(x, y, z) = xyz^2 − z ln y. What is the electric field at the point (3, 1, 1)?","a.t":"−i − 2j − 6k","a.ax":["(-1, -2, -6)","<-1, -2, -6>"]}},
 {"i":5461,"m":39},
 {"i":5462,"m":40,"set":{"a.t":"Nitration of toluene strongly favors the ortho form because the intermediate has a resonance structure that exhibits a positive charge adjacent to the methyl group"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5463,"m":42,"set":{"a.t":"A valley formed when a tributary glacier’s floor hangs over where it merges with the main glacier."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

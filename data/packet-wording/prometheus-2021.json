@@ -338,6 +338,7 @@
 "23730":{"q":"Order the following three minerals from first to last to crystallize from a body of magma: 1) Biotite [BI-uh-tite]; 2) Muscovite [MUS-kuh-vite]; 3) Olivine."},
 "23732":{"q":"Order the following three steps of a polymerase chain reaction by increasing temperature at which they are carried out: 1) Denaturation; 2) Annealing [uh-NEE-ling]; 3) Extension."},
 "23733":{"c":{"W":"Nucleariids [NEW-klee-AIR-ee-ids]","X":"Choanoflagellates [ko-AN-uh-FLA-juh-lits]","Y":"Apicomplexans [AY-pi-come-PLEX-ins]","Z":"Entamoebas [EN-tuh-MEE-buhs]"},"al":"X) Choanoflagellates"},
+"23736":{"q":"What is the current largest non-sparse natural language processing model in existence?"},
 "23740":{"q":"Given that the enthalpy of combustion of graphite is -393 kJ/mol [kilojoules per mole], and the enthalpy of combustion of diamond is -396 kJ/mol, then in kJ/mol, what is the change in enthalpy for the reaction of graphite yields diamond?"},
 "23741":{"q":"How many radial and angular nodes respectively does the wavefunction of an electron in a hydrogenic [HI-druh-JEN-ik] 4s orbital have?"},
 "23744":{"c":{"W":"Pneumatophore [new-MA-duh-for]","X":"Rhizome [RYE-zome]","Y":"Stolon","Z":"Tuber"},"al":"W) Pneumatophore"},

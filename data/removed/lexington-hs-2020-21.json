@@ -1,22 +1,11 @@
 [
-{"rl": "Round 3", "r": 3, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%203.pdf","q":[
-{"i":55566,"s":"phys","f":"SA","qt":"tossup","n":11,"q":"For a charge moving with a constant velocity away from a viewer’s perspective, in what direction will the magnetic force vector and magnetic field vector point, respectively?","a":{"t":"UPWARD AND LEFTWARD"},"pg":6,"x":"Directions cannot be determined without sign of charge and field direction or a figure"}
-]},
 {"rl": "Round 4", "r": 4, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%204.pdf","q":[
 {"i":55600,"s":"phys","f":"SA","qt":"bonus","n":11,"q":"Question Type Your bonus question goes here.","a":{"t":"The correct answer"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":7}
-]},
-{"rl": "Round 6", "r": 6, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%206.pdf","q":[
-{"i":55685,"s":"math","f":"SA","qt":"bonus","n":23,"q":"Alex is playing pokemon go on a 4 by 4 coordinate grid. He starts at (2,2), and can then take random one unit steps in any of the four cardinal directions. What is the probability that he will catch an oshawott at one of the four vertices of the grid in at most six steps?","a":{"t":"3/128"},"pg":12,"x":"Key 3/128 is below the chance of reaching a corner in exactly 4 steps (3/32) under any reading of the grid."}
 ]},
 {"rl": "Round 8", "r": 8, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%208.pdf","q":[
 {"i":55752,"s":"math","f":"SA","qt":"tossup","n":11,"q":"friends are solving the following problem where each person will give an","a":{"t":"to this question and they are the only individuals answering this question"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":6}
 ]},
 {"rl": "Round 11", "r": 11, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2011.pdf","q":[
-{"i":125063,"qt":"bonus","n":9,"s":"phys","f":"SA","q":"If Winston Churchill likes to make speeches at 1000000 kHz, and his microphone dies, which of the following frequencies should he talk at to make money","a":{"t":""},"x":"A joke question","pg":4},
-{"i":55822,"s":"chem","f":"SA","qt":"bonus","n":14,"q":"A gas phase carbon atom with atomic mass 12 amu at its average speed at a temperature T elastically collides rightwards with a gas phase oxygen atom of mass 16 amu moving towards it, also at its average speed. In terms of the gas constant R and the temperature T, what is the speed of the center of mass of the system after the collision?","a":{"t":"(3√(RT/12)+4√(RT/16))/7"},"pg":6,"x":"Key uses the wrong sign for the oncoming atom and sqrt(RT/M) as the average speed, which is not correct"}
-]},
-{"rl": "Round 13", "r": 13, "u": "https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2013.pdf","q":[
-{"i":125070,"qt":"tossup","n":5,"s":"math","f":"SA","q":"Expressing your answer as a fraction, what is the derivative of the function f(x) = (3x)√x + 4?","a":{"t":"(3 + 12x)/2"},"x":"Unreadable after conversion","pg":2},
-{"i":125071,"qt":"tossup","n":17,"s":"math","f":"SA","q":"The derivative of the inverse function of 9 ln(3x) can be expressed as a/(b + ln(c)). What is a+b+c?","a":{"t":"13"},"x":"Unreadable after conversion","pg":8}
+{"i":125063,"qt":"bonus","n":9,"s":"phys","f":"SA","q":"If Winston Churchill likes to make speeches at 1000000 kHz, and his microphone dies, which of the following frequencies should he talk at to make money","a":{"t":""},"x":"A joke question","pg":4}
 ]}
 ]

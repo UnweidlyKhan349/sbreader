@@ -2,9 +2,6 @@
 {"rl": "Set 2 · Round 1", "r": 1, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-2/sample_questions_r1.pdf","q":[
 {"i":75538,"s":"energy","f":"SA","qt":"tossup","n":10,"q":"Engineers in the USA often report pressure in PSI's. What does the abbreviation PSI stand for?","a":{"t":"POUNDS per SQUARE INCH","ac":["pound-force per square inch"]},"pg":5,"x":"Energy trivia left out on December 13, 2026 (owner rule): what an abbreviation stands for, weak set"}
 ]},
-{"rl": "Set 4 · Round 1", "r": 1, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round1.pdf","q":[
-{"i":76653,"s":"bio","f":"SA","qt":"tossup","n":8,"q":"In a symbiotic relationship, what is the minimum number of organisms that benefits from the relationship?","a":{"t":"0"},"pg":4,"x":"In every symbiotic relationship (mutualism, commensalism, parasitism) at least one partner benefits"}
-]},
 {"rl": "Set 5 · Round 1", "r": 1, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round1.pdf","q":[
 {"i":77479,"s":"energy","f":"SA","qt":"bonus","n":14,"q":"Which U.S. state will have the first wave-power farm?","a":{"t":"OREGON"},"pg":7,"x":"Not science (place-name geography or minor history)"}
 ]},
@@ -41,9 +38,6 @@
 {"rl": "Set 8 · Round 4", "r": 4, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-4-A.pdf","q":[
 {"i":79920,"s":"energy","f":"SA","qt":"bonus","n":8,"q":"Of the approximately 12% of U.S. electricity production that comes from renewable resources, which source makes up 50-60% of this production?","a":{"t":"HYDROPOWER"},"pg":4,"x":"Not science (trivia)"}
 ]},
-{"rl": "Sample Rounds · Round Robin 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Rounds/rr5_for_web.pdf","q":[
-{"i":84425,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"Order the following from the most to the least as sources for electrical power produced in the United States: nuclear, hydroelectric, coal","a":{"t":"COAL, NUCLEAR, HYDROELECTRIC"},"pg":1,"x":"Nuclear has out-generated coal in the US since 2020 (out of date)"}
-]},
 {"rl": "Set 1 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round05.pdf","q":[
 {"i":74872,"s":"energy","f":"MC","qt":"tossup","n":1,"q":"Which of the following does the prefix \"photo\" mean, as in the word photometer:","a":{"t":"light","l":"X"},"c":{"W":"record","X":"light","Y":"measure","Z":"expose"},"pg":1,"x":"Energy trivia left out on December 13, 2026 (owner rule): bare vocabulary prefix from a weak middle-school set"}
 ]},
@@ -55,9 +49,6 @@
 ]},
 {"rl": "Set 9 · Round 5", "r": 5, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-9/RegionalMS_5A.pdf","q":[
 {"i":80720,"s":"energy","f":"MC","qt":"tossup","n":8,"q":"Approximately what percent of global energy production currently comes from renewable sources?","a":{"t":"16%","l":"Y"},"c":{"W":"1%","X":"5%","Y":"16%","Z":"20%"},"pg":4,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
-]},
-{"rl": "Set 1 · Round 6", "r": 6, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round06.pdf","q":[
-{"i":74946,"s":"bio","f":"SA","qt":"bonus","n":16,"q":"Name all of the following 4 plants that have male and female flowers on the same plant: apple tree; tomato; maple tree; pumpkin","a":{"t":"ALL"},"pg":8,"x":"Apple and tomato have perfect flowers, so \"all\" is wrong and no single clear answer remains"}
 ]},
 {"rl": "Set 7 · Round 6", "r": 6, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-7/MS_Round-6.pdf","q":[
 {"i":79286,"s":"energy","f":"MC","qt":"tossup","n":1,"q":"Numerous individuals contributed to the development of the scientific method, and thus modern science. Which of the following scientists placed an emphasis on mathematics, drew upon the writings of Muslim scientists, and described a repeating cycle of observations, hypothesis generation, experiments, and independent verification?","a":{"t":"Roger Bacon","l":"Y"},"c":{"W":"Aristotle","X":"John Dalton","Y":"Roger Bacon","Z":"Robert Boyle"},"pg":1,"x":"Energy trivia left out on December 13, 2026 (owner rule): marked remove by the owner"}
@@ -72,23 +63,14 @@
 {"i":76964,"s":"bio","f":"MC","qt":"tossup","n":21,"q":"Transgenic animals carry the genes from other species in their DNA through a deliberate modification of their genome. Which of the following phrases does NOT reflect why transgenic animals are currently being produced in the United States?","a":{"t":"For the production of human food","l":"Y"},"c":{"W":"To have animal models for human diseases","X":"To test the purity of human proteins (such as human insulin) used as drugs","Y":"For the production of human food","Z":"Improving animal health or productivity"},"pg":11,"x":"Dated: the answer has changed or may change"}
 ]},
 {"rl": "Set 5 · Round 7", "r": 7, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round7.pdf","q":[
-{"i":77755,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"Why are there no human vaccines against bacteriophages?","a":{"t":"BACTERIOPHAGES DO NOT INFECT HUMANS","ac":["BACTERIOPHAGES ONLY INFECT PROKARYOTES"],"ax":["THEY DO NOT INFECT HUMANS","THEY ONLY INFECT BACTERIA","THEY INFECT BACTERIA","phages only infect bacteria","bacteriophages infect bacteria not humans"]},"pg":4,"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): why: reason"},
-{"i":125598,"qt":"tossup","n":26,"s":"energy","f":"SA","q":"What scientist received the Nobel Prize for perfecting a technique for refining uranium?","a":{"t":"MARIE CURIE"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":11}
-]},
-{"rl": "Set 8 · Round 7", "r": 7, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-7-A.pdf","q":[
-{"i":80069,"s":"phys","f":"MC","qt":"bonus","n":16,"q":"A 100 watt light bulb is on for 10 hours in the U.S. What is the average approximate cost in electricity for that one hour?","a":{"t":"$.10","l":"X"},"c":{"W":"$.02","X":"$.10","Y":"$.25","Z":"$.50"},"pg":8,"x":"One hour of a 100 watt bulb is 0.1 kilowatt hours, about 1 to 2 cents, so $.02 is closest."}
+{"i":77755,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"Why are there no human vaccines against bacteriophages?","a":{"t":"BACTERIOPHAGES DO NOT INFECT HUMANS","ac":["BACTERIOPHAGES ONLY INFECT PROKARYOTES"],"ax":["THEY DO NOT INFECT HUMANS","THEY ONLY INFECT BACTERIA","THEY INFECT BACTERIA","phages only infect bacteria","bacteriophages infect bacteria not humans"]},"pg":4,"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): why: reason"}
 ]},
 {"rl": "Set 2 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-2/sample_questions_r8.pdf","q":[
-{"i":75826,"s":"energy","f":"MC","qt":"tossup","n":10,"q":"Which of the following is the most common cause of deaths in American women between the ages of 20 and 40?","a":{"t":"breast cancer","l":"X"},"c":{"W":"AIDS","X":"breast cancer","Y":"colon cancer","Z":"heart attacks"},"pg":5,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
-{"i":75841,"s":"energy","f":"MC","qt":"bonus","n":17,"q":"Which of the following is closest to the length of a U.S. five dollar bill?","a":{"t":"16 cm","l":"Y"},"c":{"W":"6 cm","X":"12 cm","Y":"16 cm","Z":"22 cm"},"pg":9,"x":"Energy trivia left out on December 13, 2026 (owner rule): length of a five dollar bill, random fact"},
-{"i":75843,"s":"energy","f":"SA","qt":"bonus","n":18,"q":"Order the following from the least used energy source to produce electricity in the U.S.A. to the most: hydroelectricity, oil, coal, nuclear","a":{"t":"HYDROELECTRICITY, OIL, NUCLEAR, COAL"},"pg":9,"x":"Oil supplies about 1 to 3 percent of US electricity, less than hydro at about 7 percent"}
+{"i":75841,"s":"energy","f":"MC","qt":"bonus","n":17,"q":"Which of the following is closest to the length of a U.S. five dollar bill?","a":{"t":"16 cm","l":"Y"},"c":{"W":"6 cm","X":"12 cm","Y":"16 cm","Z":"22 cm"},"pg":9,"x":"Energy trivia left out on December 13, 2026 (owner rule): length of a five dollar bill, random fact"}
 ]},
 {"rl": "Set 4 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round8.pdf","q":[
 {"i":77005,"s":"energy","f":"SA","qt":"tossup","n":17,"q":"One of the first steps in the scientific method is hypothesis formulation. What is the hypothesis?","a":{"t":"A PREDICTION OF THE OUTCOME","ac":["EDUCATED GUESS"]},"pg":9,"x":"Energy trivia left out on December 13, 2026 (owner rule): marked remove by the owner"},
 {"i":118124,"s":"energy","f":"SA","qt":"bonus","n":17,"q":"As part of the scientific method, scientists frequently repeat other scientists' experiments. By name or number, which of the following factors would never be a reason to repeat another scientist's experiment: 1) to collect more data to prove the hypothesis was true; 2) to validate the initial results; 3) to gain a deeper understanding of the problem; 4) to satisfy one's curiosity.","a":{"t":"TO COLLECT MORE DATA TO PROVE THE HYPOTHESIS WAS TRUE","ac":["1","number 1"]},"pg":9,"x":"Energy trivia left out on December 13, 2026 (owner rule): marked remove by the owner"}
-]},
-{"rl": "Set 9 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-9/RegionalMS_8A.pdf","q":[
-{"i":80846,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"During which of the following situations will sundogs be visible?","a":{"t":"Solar eclipse","l":"W"},"c":{"W":"Solar eclipse","X":"Lunar eclipse","Y":"Full moon","Z":"Aphelion"},"pg":2,"x":"Sundogs need the Sun in view, so both solar eclipse and aphelion could be right"}
 ]},
 {"rl": "Set 1 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round09.pdf","q":[
 {"i":75099,"s":"energy","f":"SA","qt":"tossup","n":22,"q":"What is the name for the time zone immediately east of the Eastern Time Zone?","a":{"t":"ATLANTIC TIME ZONE","ac":["ATLANTIC","ast"]},"pg":11,"x":"Energy trivia left out on December 13, 2026 (owner rule): bare time-zone geography fact from a weak set"}
@@ -102,21 +84,8 @@
 {"rl": "Set 4 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round9.pdf","q":[
 {"i":77031,"s":"phys","f":"SA","qt":"tossup","n":5,"q":"Why do most rocks sink in water?","a":{"t":"THEY ARE DENSER THAN THE WATER","ac":["THEY ARE DENSER THAN WATER","THEY WEIGH MORE THAN THE WATER THEY DISPLACE"],"ax":["DENSER THAN WATER","HIGHER DENSITY THAN WATER","THEY ARE MORE DENSE THAN WATER","DENSITY"]},"pg":3,"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): why: reason"}
 ]},
-{"rl": "Set 6 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-6/Round9.pdf","q":[
-{"i":78646,"s":"bio","f":"MC","qt":"bonus","n":23,"q":"Of the following, which is NOT considered a type of vascular tissue in plants?","a":{"t":"Sclerenchyma","l":"W"},"c":{"W":"Sclerenchyma","X":"Parenchyma","Y":"Xylem","Z":"Phloem"},"pg":12,"x":"Both sclerenchyma and parenchyma are ground tissues, not vascular tissue"}
-]},
-{"rl": "Set 8 · Round 9", "r": 9, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-9-A.pdf","q":[
-{"i":80162,"s":"ess","f":"SA","qt":"bonus","n":17,"q":"Rank the following mountain chains from shortest to longest: Andes, Himalayas, Trans-Arctic, Urals.","a":{"t":"URALS, TRANS-ARCTIC, HIMALAYAS, ANDES"},"pg":9,"x":"No chain called Trans-Arctic exists and the Urals and Himalayas are about equal in length, so the order is not reliable"}
-]},
-{"rl": "Set 1 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round10.pdf","q":[
-{"i":125570,"qt":"bonus","n":25,"s":"math","f":"SA","q":"Find the following product and give your answer to the first decimal place: 2 5 3 3 5","a":{"t":"0.6"},"x":"Unreadable after conversion","pg":13}
-]},
 {"rl": "Set 2 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-2/sample_questions_r10.pdf","q":[
 {"i":75925,"s":"energy","f":"MC","qt":"bonus","n":13,"q":"Which of the following U.S. year 2001 coins is closest in diameter to 2 cm?","a":{"t":"a penny","l":"Z"},"c":{"W":"a dollar","X":"a quarter","Y":"a dime","Z":"a penny"},"pg":7,"x":"Energy trivia left out on December 13, 2026 (owner rule): random coin diameter fact from a weak regional set"}
-]},
-{"rl": "Set 4 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round10.pdf","q":[
-{"i":77093,"s":"chem","f":"MC","qt":"bonus","n":11,"q":"The secret to the prevention of oxidation is to provide a layer of protection between the exposed material and the air. Which of the following is NOT an example of a process used to prevent oxidation?","a":{"t":"Anodizing aluminum","l":"W"},"c":{"W":"Anodizing aluminum","X":"Waxing a car","Y":"Putting lemon juice on exposed fruit","Z":"Spraying paint on metal objects"},"pg":6,"x":"Anodizing builds a protective oxide layer on aluminum so it does prevent corrosion; no choice is clearly the one that is not an example"},
-{"i":77104,"s":"bio","f":"SA","qt":"tossup","n":17,"q":"The dinosaur known as a Brontosaurus since 1879 is correctly referred to by what name?","a":{"t":"APATOSAURUS"},"pg":9,"x":"Brontosaurus was restored as a valid genus in 2015, so the key is out of date."}
 ]},
 {"rl": "Set 6 · Round 10", "r": 10, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-6/Round10.pdf","q":[
 {"i":78689,"s":"energy","f":"MC","qt":"tossup","n":20,"q":"The first public demonstration of vegetable-oil-based diesel fuel took place at the 1900 World's Fair. What type of oil was used?","a":{"t":"Peanut","l":"Y"},"c":{"W":"Corn","X":"Sunflower","Y":"Peanut","Z":"Canola"},"pg":10,"x":"Energy trivia left out on December 13, 2026 (owner rule): random 1900 World's Fair trivia"}
@@ -136,32 +105,11 @@
 {"rl": "Set 10 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-10/12A_MS_Reg_2016.pdf","q":[
 {"i":81787,"s":"energy","f":"MC","qt":"bonus","n":6,"q":"Which of the following pairs of events occurred in the same decade?","a":{"t":"Whitney invented the cotton gin and Jenner discovered a smallpox vaccine","l":"W"},"c":{"W":"Whitney invented the cotton gin and Jenner discovered a smallpox vaccine","X":"A Jarvik artificial heart was successfully implanted in a human and the first satellite capable of data transmission went into orbit","Y":"Dubois discovered Java man in Indonesia and Hall discovered the two moons of Mars","Z":"Eastman invented the box camera and Curie discovered radium"},"pg":3,"x":"Energy trivia left out on December 13, 2026 (owner rule): which events share a decade, year-matching trivia"}
 ]},
-{"rl": "Set 3 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-12C-MS.pdf","q":[
-{"i":125585,"qt":"tossup","n":11,"s":"math","f":"SA","q":"Remove all negative exponents and simplify the following expression: x z y x 4 4 4 3 0 −","a":{"t":"3"},"x":"Unreadable after conversion","pg":6}
-]},
-{"rl": "Set 4 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round12.pdf","q":[
-{"i":77177,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"What is the only ice sheet that does not affect sea level change?","a":{"t":"ANTARCTIC ICE SHEET"},"pg":3,"x":"The Antarctic ice sheet sits on land and strongly affects sea level; floating Arctic sea ice does not"}
-]},
-{"rl": "Set 8 · Round 12", "r": 12, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-8/Round-12-A.pdf","q":[
-{"i":80266,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Which of the following species thrives in a mangrove?","a":{"t":"Alligators","l":"Z"},"c":{"W":"Blue crabs","X":"Sea turtles","Y":"Sea horses","Z":"Alligators"},"pg":1,"x":"Seahorses (and blue crabs) also live in mangroves, so more than one choice is correct."}
-]},
-{"rl": "Set 1 · Round 13", "r": 13, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round13.pdf","q":[
-{"i":125573,"qt":"tossup","n":23,"s":"math","f":"SA","q":"Multiply the following 2 radicals, giving your answer as a whole number: (5 4)(5 2)","a":{"t":"40"},"x":"Unreadable after conversion","pg":12}
-]},
-{"rl": "Set 4 · Round 13", "r": 13, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round13.pdf","q":[
-{"i":125595,"qt":"tossup","n":18,"s":"math","f":"SA","q":"What is the largest integer smaller than?","a":{"t":"12"},"x":"Unreadable after conversion","pg":9}
-]},
 {"rl": "Set 5 · Round 13", "r": 13, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round13.pdf","q":[
 {"i":78052,"s":"bio","f":"SA","qt":"bonus","n":10,"q":"By name or number, identify all of the following five seafood choices that are currently being overfished or caught or farmed in ways that harm other marine life or the environment: 1) Atlantic cod, 2) squid, 3) red snapper, 4) farmed mussels, 5) wild oysters.","a":{"t":"ATLANTIC COD AND RED SNAPPER","ac":["1 AND 3"]},"pg":5,"x":"Dated: the answer has changed or may change"}
 ]},
-{"rl": "Set 1 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-1/m_round14.pdf","q":[
-{"i":125575,"qt":"bonus","n":11,"s":"math","f":"SA","q":"Find the product of 2 5x times x 5, giving your answer in its simplest radical form for all positive values of x:","a":{"t":"x"},"x":"Unreadable after conversion","pg":6}
-]},
 {"rl": "Set 10 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-10/14A_MS_Reg_2016.pdf","q":[
 {"i":81901,"s":"energy","f":"MC","qt":"bonus","n":18,"q":"According to the EPA, which of the following is closest to the percentage of U.S. greenhouse gas emissions in 2009 that resulted from the provision of food?","a":{"t":"13","l":"Y"},"c":{"W":"1","X":"7","Y":"13","Z":"19"},"pg":9,"x":"Dated: the answer has changed or may change"}
-]},
-{"rl": "Set 3 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-3/Round-14C-MS.pdf","q":[
-{"i":125587,"qt":"bonus","n":24,"s":"math","f":"SA","q":"In simplest terms, give the 6th term of the geometric sequence whose second term is –3 and whose third term is 2 3:","a":{"t":"–"},"x":"Unreadable after conversion","pg":12}
 ]},
 {"rl": "Set 5 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round14.pdf","q":[
 {"i":78114,"s":"energy","f":"SA","qt":"bonus","n":18,"q":"By name or number, rank the following five renewable energy sources in order from least to greatest according to their contribution to U.S. energy production in 2009: 1) geothermal, 2) biofuels, 3) wind, 4) hydropower, 5) solar.","a":{"t":"SOLAR, GEOTHERMAL, WIND, BIOFUELS, HYDROPOWER","ac":["5, 1, 3, 2, 4"]},"pg":9,"x":"Dated: the answer has changed or may change"}
@@ -178,13 +126,7 @@
 {"rl": "Set 5 · Round 16", "r": 16, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-5/Round16.pdf","q":[
 {"i":78220,"s":"energy","f":"SA","qt":"bonus","n":24,"q":"As of 2009, name the two countries that have the highest oil production in barrels of oil per day.","a":{"t":"RUSSIA AND SAUDI ARABIA"},"pg":12,"x":"Dated: the answer has changed or may change"}
 ]},
-{"rl": "Set 4 · Round 17", "r": 17, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Set-4/Round17.pdf","q":[
-{"i":125596,"qt":"bonus","n":20,"s":"math","f":"SA","q":"Find the reference angle to angle A =","a":{"t":""},"x":"Unreadable after conversion","pg":10}
-]},
 {"rl": "Sample Rounds · Double Elimination 1", "r": null, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Rounds/de1_for_web.pdf","q":[
 {"i":84483,"s":"energy","f":"SA","qt":"tossup","n":11,"q":"What is the common name for the dinosaur from the Cretaceous Period whose name in Greek means 'three horned face'?","a":{"t":"TRICERATOPS"},"pg":6,"x":"Energy trivia left out on December 13, 2026 (owner rule): triceratops name, random trivia"}
-]},
-{"rl": "Sample Rounds · Double Elimination 3", "r": null, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/MS-Sample-Questions/Sample-Rounds/de3_for_web.pdf","q":[
-{"i":84520,"s":"ess","f":"MC","qt":"tossup","n":7,"q":"Pluto is the farthest planet from the sun during most, but not all, of its 249-year orbit. For about 20 years, what planet is actually the farthest from the Sun?","a":{"t":"Neptune","l":"W"},"c":{"W":"Neptune","X":"Uranus","Y":"Saturn","Z":"Jupiter"},"pg":4,"x":"Treats Pluto as a planet; out of date"}
 ]}
 ]

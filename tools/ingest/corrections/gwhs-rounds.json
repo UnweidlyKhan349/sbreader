@@ -49,6 +49,7 @@
 [
 {"i":9142,"m":0,"set":{"a.ax":["statement 1","first statement"]}},
 {"i":9144,"m":2,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":9143,"m":1,"set":{"q":"A lens made of a material with index of refraction 2.2 has a focal length of f in water, and a focal length of r in a medium with index of refraction 1.66. The ratio of f/r is closest to which of the following?","a.t":"1/2","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":118090,"m":3,"set":{"s":"bio","q":"Researchers are studying how the growth of lignocellulosic material in poplar trees is regulated. Which of the following best explains why regulating the growth of this type of biomass may be beneficial to energy production?","c.X":"By increasing the production of lignin, the bioenergy can be more easily extracted.","a.t":"By decreasing the production of lignin, the bioenergy can be more easily extracted."},"sub":{"a":["t","l"]}},
 {"i":9145,"m":4},
 {"i":9146,"m":5},
@@ -263,6 +264,7 @@
 {"i":9343,"m":26,"set":{"s":"bio","a.t":"Kinks in unsaturated phospholipid tails allow for the cell membrane to maintain fluidity at lower temperatures."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":85865,"m":27,"set":{"s":"phys","q":"To understand how autoxidation works, the researchers did experiments involving mass spectrometry, which measures the charge to mass ratio of ions. The 1989 Nobel Prize in Physics was awarded for what specific technique, known for its uses in mass spectrometry, characterized by the use of both electric magnetic fields to capture charged particles?","a.ax":["ion trapping","ion trap method"]}},
 {"i":85866,"m":28,"set":{"f":"SA","a.ax":["3c/4"]}},
+{"i":9344,"m":29,"set":{"f":"MC","q":"A ball moving at v meters per second collides elastically with an identical ball at rest. After the collision, one ball travels at 9 meters per second and the other at 12 meters per second. What was the initial speed of the ball, v?","c":true,"c.W":"15 meters per second","c.X":"√117 meters per second","c.Y":"21 meters per second","c.Z":"√333 meters per second","a.t":"15 meters per second","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":9346,"m":31,"set":{"a.ax":["16x"]}},
 {"i":9345,"m":30,"set":{"q":"Assume a star has an apparent magnitude of 5. Given that log(2) is .30, how far away is an observer from the star, in parsecs, if the absolute magnitude is 3.5?","a.t":"20"}},
 {"i":9347,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

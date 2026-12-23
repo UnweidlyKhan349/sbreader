@@ -170,8 +170,9 @@
 "88182":{"al":"DECREASES, INCREASES"},
 "88187":{"al":"BOTTOM LEFT"},
 "125554":{"q":"Raney Nickel and Lindlar's Catalyst are both examples of what general type of catalyst that has lowered chemical activity due to the presence of another substance?"},
-"125555":{"al":"EQUATORIAL, AXIAL"},
+"125555":{"q":"Which of the following describes the conformation of the ethyl and chloride groups respectively in 1-ethyl-3-chlorocyclohexane?","al":"EQUATORIAL, AXIAL"},
 "125556":{"c":{"W":"The reaction between hydrogen gas and iodine gas to form gaseous hydrogen iodide","X":"The reaction between carbon monoxide and water to form carbon dioxide and hydrogen","Y":"The reaction between hydrogen gas and oxygen gas to form gaseous hydrogen peroxide","Z":"the reaction between nitrogen gas and oxygen gas to form nitrogen dioxide"},"al":"THE REACTION BETWEEN NITROGEN GAS AND OXYGEN GAS TO FORM NITROGEN DIOXIDE"},
+"125557":{"q":"By name or number, identify all of the following three quantities which will increase when going down the halogens: 1) oxidation potential; 2) tendency to disproportionate; 3) solubility of silver halide","t":"0"},
 "125558":{"q":"The Dipole-Dipole Force between two molecules is proportional to the distance between the molecules raised to what power?","al":"-3"},
-"125559":{"al":"DECREASE, INCREASE"}
+"125559":{"q":"Consider the esterification reaction between benzoic acid and phenol to form an ester. How does the ring activation of benzoic acid and phenol change respectively after the reaction?","c":{"W":"increase, increase","X":"increase, decrease","Y":"decrease, increase","Z":"decrease, decrease"},"al":"DECREASE, INCREASE"}
 }

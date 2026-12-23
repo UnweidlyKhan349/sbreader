@@ -289,7 +289,7 @@
 "69274":{"al":"X) THEY HAVE 2 RINGS IN THEIR BASAL BODY FOR FLAGELLA STRUCTURE."},
 "69275":{"c":{"W":"A’a (Pronounced ah-ah)","X":"Andesitic","Y":"Rhyolitic","Z":"Pahoehoe (Pronounced Pa-hoy-hoy, please be mature about this one)"},"al":"Z) Pahoehoe"},
 "69286":{"al":"W) GADOLINIUM"},
-"69301":{"al":"Y) NEITHER PARENTS WERE HOMOZYGOUS"},
+"69301":{"c":{"W":"One of the parents had the recessive gene.","X":"One of the parents had both the dominant and recessive gene.","Y":"Neither parents were homozygous","Z":"Gene linkage must have occurred."},"al":"Y) NEITHER PARENTS WERE HOMOZYGOUS"},
 "69303":{"al":"Y) GGCC AND CCGG"},
 "69305":{"al":"1) LDF (VAN DER WAALS, INDUCED DIPOLES) 2) -6 OR INVERSE 6."},
 "85961":{"al":"Y) REDUCTION"},

@@ -1429,3 +1429,28 @@ test('a number with a unit has to be the right size in that unit (December 21, 2
   assert.ok(!isCorrect('4.05 × 10^5 J', '4 J'));
   assert.ok(isCorrect('4.05 × 10^5 J', '405 kJ'));
 });
+
+test('"Name any four of the six quarks" takes four, though the key lists all six', () => {
+  const quarks = 'Name any four of the six quarks.', q = 'UP, DOWN, CHARM, STRANGE, TOP, BOTTOM';
+  for (const typed of ['up, down, top, bottom', 'strange charm bottom up', 'up, down, charm, strange, top, bottom']) assert.ok(isCorrect(q, typed, { question: quarks }), typed);
+  for (const typed of ['up, down, top', 'up, down, top, photon', 'up, up, down, top']) assert.ok(!isCorrect(q, typed, { question: quarks }), typed);
+  assert.ok(isCorrect('Three of: HYDROXYL, CARBONYL, CARBOXYL, AMINO, PHOSPHATE', 'hydroxyl, amino, phosphate', { question: 'Name three of the six most common functional groups.' }));
+  // in their order where the question asks for one
+  const gases = 'From the lowest to the highest atomic number, give the full names of 4 noble gases:', g = 'HELIUM; NEON; ARGON; KRYPTON; XENON; RADON';
+  assert.ok(isCorrect(g, 'neon, argon, krypton, radon', { question: gases }));
+  assert.ok(!isCorrect(g, 'argon, neon, krypton, radon', { question: gases }));
+  // never "the three", which wants them all
+  assert.ok(!isCorrect('COPPER, SILVER, GOLD', 'copper, silver', { question: 'Name the two coinage metals and gold.' }));
+});
+
+test('one extreme to the other is an order, whatever the verb', () => {
+  for (const [question, key, wrong] of [
+    ['Give the following 4 components of a root from innermost to outermost: 1) Pericycle 2) Endodermis 3) Xylem 4) Cortex', '3, 1, 2, 4', '3, 2, 1, 4'],
+    ['List the following 4 by coolest to hottest. 1) Lightning; 2) Core; 3) Photosphere; 4) Corona', '2,3,1,4', '1, 2, 3, 4'],
+    ['Organize the following four snow types according to increasing insulating effect: 1) a; 2) b; 3) c; 4) d.', '2, 1, 4, 3', '1, 2, 3, 4'],
+    ['What are the 3 general layers of the Sun\'s atmosphere from INNERMOST to OUTERMOST?', 'PHOTOSPHERE; CHROMOSPHERE; CORONA', 'corona, chromosphere, photosphere'],
+  ]) {
+    assert.ok(isCorrect(key, key.toLowerCase(), { question }), question);
+    assert.ok(!isCorrect(key, wrong, { question }), `${wrong} for ${key}`);
+  }
+});

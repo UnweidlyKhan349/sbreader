@@ -79,6 +79,7 @@
 {"i":42237,"m":37,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":42239,"m":1,"set":{"a.ax":["Bernoulli's equation","Bernoulli's law"]}},
+{"i":42238,"m":0,"set":{"q":"Which of the following factors does not affect the flow rate of a fluid through a horizontal pipe?","c.Z":"Mass of the pipe","a.t":"Mass of the pipe"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42240,"m":2,"set":{"q":"Which of the following quantities is always not unitless?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42241,"m":3},
 {"i":42242,"m":4,"set":{"s":"math","q":"Mr. Edgar is using an AI detector tool to determine if students are using ChatGPT to write essays. His AI detector tool detects all students who are using ChatGPT, but also tends to label human-written essays as AI written. What terms best describe Mr. Edgar’s AI detector tool?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -153,6 +154,7 @@
 [
 {"i":42310,"m":0,"set":{"q":"A wire of length 2m has a cross sectional area of 0.05m^2 and a resistance of 30 ohms. In ohm-meters, what is the resistivity of the wire?","a.ax":["0.75 ohm-meters","0.75 Ω·m"]}},
 {"i":42312,"m":2,"set":{"q":"Which of the following terms is used to describe stereoisomers produced by rotation around sigma bonds, whose interconversion, by rotation around a single bond, between conformations is restricted by an energy barrier?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":42311,"m":1,"set":{"q":"ANdrey has a juicy balloon where the balloon itself is in the shape of a rigid thin hollow cylinder with mass 1 kg and radius r. His balloon is filled to the brim with juice of total mass 8kg. Assume that the outer surface of the balloon has friction while the inner surface is frictionless. If ANdrey releases the balloon from rest at the top of a slope with height 4m, in meters per second, what will be the speed of the balloon at the bottom of the slope? Express your answer as a fraction in simplest form and assume gravity to be 9.8 meters per second squared."}},
 {"i":42313,"m":3,"set":{"a.t":"ELECTROWINNING"},"del":["a.ac"]},
 {"i":42314,"m":4,"set":{"s":"bio","q":"Approximately how much heat is produced by normal human resting metabolism in watts?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42315,"m":5,"set":{"s":"phys","a.ax":["ICF","inertial fusion"]}},
@@ -235,6 +237,7 @@
 {"i":42390,"m":6},
 {"i":42391,"m":7,"set":{"a.t":"48","a.l":"Y"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42393,"m":9},
+{"i":42392,"m":8,"set":{"q":"Two perpendicular chords of a circle share an endpoint and have lengths of 10 and 15. Which of the following is closest to the radius of the circle?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42394,"m":10},
 {"i":42395,"m":11,"set":{"a.ax":["nitroso group"]}},
 {"i":42396,"m":12,"set":{"a.ax":["64 times"]}},
@@ -263,7 +266,8 @@
 {"i":42419,"m":37}],
 [
 {"i":45146,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":45147,"m":27,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":45147,"m":27,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":125647,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":21,"q":"What is the name given to the torus-shaped magnetic plasma confinement device used in many nuclear fusion experiments?","a":true,"a.t":"TOKAMAK"},"order":["qt","n","s","f","q","a"]}],
 [
 {"i":45148,"m":0,"set":{"a.t":"The magnetic field is perpendicular to the plane formed by the electric field and the velocity."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45149,"m":24,"set":{"q":"Which of the following is the best explanation as to why Gram-positive bacteria are generally more susceptible to antibiotics?","a.t":"Gram-positive bacteria lack an additional cell membrane that Gram-negative bacteria have."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],

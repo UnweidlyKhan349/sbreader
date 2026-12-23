@@ -32,7 +32,8 @@
    then node tools/meta-counts.js. With --uncommitted it compares the last
    commit with the working copy instead (tools/keycheck.js apply runs it so).
 
-   Each file is { "<id>": { "q": text, "c": { W, X, Y, Z }, "cl": the
+   Each file is { "<id>": { "q": text, "c": { W, X, Y, Z } (null
+   if the packet gives no choices and the bank's question has some), "cl": the
    choices' printed letters ("abcd"), "al": the whole answer line as printed,
    or, where the packet couldn't be read, "l": key letter, "t": key, "ac":
    [shown accepts], "rj": [rejects] } }, each field only when it differs. A
@@ -226,7 +227,7 @@ function check() {
       if (!cur) { bad.push(`${slug} ${id}: no such question`); continue; }
       if (cur.slug !== slug) bad.push(`${slug} ${id}: the question is in ${cur.slug}`);
       const is = shown(cur.rec);
-      if (e.l && !(is.c && is.c[e.l])) bad.push(`${slug} ${id}: l names no choice`);
+      if (e.l && !(e.c || is.c || {})[e.l]) bad.push(`${slug} ${id}: l names no choice`);
       if (e.cl && (!(e.c || is.c) || e.cl.length !== 4)) bad.push(`${slug} ${id}: cl without choices`);
       if (e.al != null && (typeof e.al !== 'string' || !e.al.trim())) bad.push(`${slug} ${id}: al is empty`);
       for (const k of ['q', 'c', 'l', 't', 'ac', 'rj']) if (k in e && same(e[k], is[k])) bad.push(`${slug} ${id}: ${k} is the same as the bank's`);

@@ -34,7 +34,7 @@
 "8582":{"q":"Find the maximum value of the function f(x) = 2cos(x) + 3cos(x + pi/3) (read: two cosine of x plus 3 cosine of quantity x plus pi over 3)."},
 "8588":{"al":"Z) Volatile-rich and in the outer edge of the asteroid belt [RoA]"},
 "8594":{"q":"A non-electrolyte solute with molar mass of 180 g/mol is dissolved to make 1.0 L of aqueous solution with osmotic pressure equal to 2.46 atm at −27° C. Assuming that the ideal gas constant is 0.08 L·atm/(mol·K) (read: liter atmospheres per mole kelvin), and rounding your answer to the nearest whole gram, what is the approximate mass of the solute?"},
-"8597":{"al":"1, 3, 2 [AS]"},
+"8597":{"q":"Order the following three compact objects by increasing slope of the thermocline in their crusts: 1) Black dwarf 2) Neutron star 3) White dwarf","al":"1, 3, 2 [AS]"},
 "8598":{"al":"W) The Moon’s orbital plane is tilted only 5.1° relative to the ecliptic rather than aligning with the Earth’s equator [AS]"},
 "8599":{"al":"2"},
 "8601":{"al":"Z) trp [TS]"},
@@ -498,5 +498,5 @@
 "86911":{"al":"1) N-butyllithium; 2) Tetramer; 3) X) TMEDA [AA]"},
 "87002":{"al":"X) Tektites [AS]"},
 "125046":{"al":"(−2, −4, −3) [AdM] 6 FE!M 2025 Round 6"},
-"125047":{"q":"Shown in the image are the first two steps of a possible route to the synthesis of tolmetin. In this synthesis, N-methylpyrrole reacts with Me2NH, formaldehyde, and acetic anhydride in Step 1. Answer the following two questions about this synthesis: 1) What is the name of the type of reaction shown in Step 1? 2) Given that Step 2 is a Vilsmeier-Haack reaction, and that two of the reagents are POCl3 and base what is the third reagent? W) 4-methyl-N,N-dimethylbenzamide X) 3-methyl-N,N-dimethylbenzamide Y) 4-ethyl-N,N-dimethylbenzamide Z) 3-ethyl-N,N-dimethylbenzamide","al":"unknown [TS]"}
+"125047":{"q":"Shown in the image are the first two steps of a possible route to the synthesis of tolmetin. In this synthesis, N-methylpyrrole reacts with Me2NH, formaldehyde, and acetic anhydride in Step 1. Answer the following two questions about this synthesis: 1) What is the name of the type of reaction shown in Step 1? 2) Given that Step 2 is a Vilsmeier-Haack reaction, and that two of the reagents are POCl3 and base, what is the third reagent? W) 4-methyl-N,N-dimethylbenzamide X) 3-methyl-N,N-dimethylbenzamide Y) 4-ethyl-N,N-dimethylbenzamide Z) 3-ethyl-N,N-dimethylbenzamide","al":"unknown [TS]"}
 }

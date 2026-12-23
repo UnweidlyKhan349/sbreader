@@ -664,6 +664,7 @@
 {"i":21051,"m":3},
 {"i":21052,"m":4},
 {"i":21054,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":21053,"m":5,"set":{"q":"In late August, the Sun is seen against what constellation of the zodiac?","a.t":"LEO"}},
 {"i":21055,"m":7},
 {"i":21056,"m":8,"set":{"c.W":"Cu^(2+)","c.X":"Zn^(2+)","c.Y":"Ni^(3+)","c.Z":"Pb^(2+)","a.t":"Pb^(2+)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":21057,"m":9,"set":{"a.ax":["oxirane"]}},

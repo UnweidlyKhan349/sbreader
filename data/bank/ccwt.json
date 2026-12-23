@@ -144,6 +144,7 @@
 {"i":2683,"s":"bio","f":"MC","qt":"bonus","n":11,"q":"The first step of the Calvin cycle, catalyzed by Rubisco, forms what molecule?","a":{"t":"3-Phosphoglycerate","l":"X"},"c":{"W":"1,5-Bisphosphate","X":"3-Phosphoglycerate","Y":"1,3-Bisphosphoglycerate","Z":"Glyceraldehyde 3-Phosphate"},"pg":6},
 {"i":2684,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"Which of the following minerals cannot be mined as a source of copper?","a":{"t":"Pentlandite","l":"Z"},"c":{"W":"Chalcopyrite","X":"Azurite","Y":"Bornite","Z":"Pentlandite"},"pg":6},
 {"i":2686,"s":"phys","f":"SA","qt":"tossup","n":13,"q":"When a free neutron decays into a proton via beta minus decay, what particle mediates the flavor change from the down quark into an up quark?","a":{"t":"W − BOSON","ax":["W-"]},"pg":7},
+{"i":2685,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"Identify all of the following three statements about important angles in structural geology that are true: 1) True dip is always at least as great as apparent dip; 2) Strike is perpendicular to the direction of true dip; 3) Plunge is measured along the hinge line of a fold.","a":{"t":"ALL","ax":["1, 2, 3"]},"pg":6},
 {"i":2687,"s":"phys","f":"SA","qt":"bonus","n":13,"q":"A particular planet has mass 7.0 × 10^23 kg and a radius of 2.0 × 10^6 m. What is the escape velocity, in meters per second, on this planet? Take G to be 7 × 10^-11 N·m^2·kg^-2","a":{"t":"7,000 m/s","ax":["7000"]},"pg":7},
 {"i":2688,"s":"math","f":"MC","qt":"tossup","n":14,"q":"Which of the following is equivalent to cosh(2x)?","a":{"t":"1 + 2sinh^2(x)","l":"X"},"c":{"W":"sinh^2(2x)","X":"1 + 2sinh^2(x)","Y":"2sinh(x)cosh(x)","Z":"sinh^2(x)"},"pg":7},
 {"i":2689,"s":"math","f":"SA","qt":"bonus","n":13,"q":"What is the sum of the values in the matrix that results from the multiplication of a 2 by 3 matrix with all values being 6 and a 3 by 2 matrix with all values being 7?","a":{"t":"504"},"pg":7},
@@ -280,12 +281,12 @@
 {"i":2819,"s":"bio","f":"SA","qt":"tossup","n":20,"q":"What is the genus and species of insect with four chromosomes that was used as a test subject by TH Morgan?","a":{"t":"Drosophila melanogaster","ac":["D. melanogaster"]},"pg":10},
 {"i":2820,"s":"bio","f":"MC","qt":"bonus","n":20,"q":"Which of the following terms best describes large chromosomes with over a thousand strands formed by repeated DNA replication without cell division, often found in Drosophila salivary glands?","a":{"t":"Polytene chromosome","l":"W"},"c":{"W":"Polytene chromosome","X":"Multiploid chromosome","Y":"Polyploid chromosome","Z":"Drosophila chromosome"},"pg":10}]},
 {"rl":"Bamiters+Editers - 3","r":3,"u":"https://lebot.djiang.xyz/packets/CCWT/Bamiters%2BEditers%20-%203.pdf","q":[
-{"i":85826,"s":"math","f":"SA","qt":"bonus","n":13,"q":"How many digits does 2^32 have?","a":{"t":"10"},"pg":7}]},
-{"rl":"Kids - 2","r":2,"u":"https://lebot.djiang.xyz/packets/CCWT/shittier%20kids%20-%202.pdf","q":[
-{"i":85827,"s":"math","f":"SA","qt":"tossup","n":2,"q":"Giving your answer in terms of x, evaluate the indefinite integral of ln x.","a":{"t":"x ln x − x"},"pg":1}]},
-{"rl":"Bamiters+Editers - 3","r":3,"u":"https://lebot.djiang.xyz/packets/CCWT/Bamiters%2BEditers%20-%203.pdf","q":[
+{"i":85826,"s":"math","f":"SA","qt":"bonus","n":13,"q":"How many digits does 2^32 have?","a":{"t":"10"},"pg":7},
 {"i":85983,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"Giving your answer in millivolts, what is the equilibrium potential for sodium ions inside a neuron at 37°C if the intracellular concentration is 5 millimolar and the extracellular concentration is 50 millimolar?","a":{"t":"+61 mV"},"pg":1},
 {"i":85984,"s":"math","f":"SA","qt":"tossup","n":3,"q":"Giving your answer in terms of x, what is the derivative of cos^3(x) with respect to x?","a":{"t":"−3 sin(x) cos^2(x)","ax":["-3sin(x)cos(x)^2"]},"pg":2}]},
 {"rl":"Editors - 2","r":2,"u":"https://lebot.djiang.xyz/packets/CCWT/mike%20oxlong%2Beditors%20-%202.pdf","q":[
-{"i":2775,"s":"phys","f":"SA","qt":"tossup","n":18,"q":"For a lens of focal length 20 cm, what will be the image distance, in centimeters, for an object 30 cm from the lens? Assume the thickness of the lens is negligible.","a":{"t":"60"},"pg":9}]}
+{"i":2775,"s":"phys","f":"SA","qt":"tossup","n":18,"q":"For a lens of focal length 20 cm, what will be the image distance, in centimeters, for an object 30 cm from the lens? Assume the thickness of the lens is negligible.","a":{"t":"60"},"pg":9}]},
+{"rl":"shittier kids - 2","r":2,"u":"https://lebot.djiang.xyz/packets/CCWT/shittier%20kids%20-%202.pdf","q":[
+{"i":85827,"s":"math","f":"SA","qt":"tossup","n":2,"q":"Giving your answer in terms of x, evaluate the indefinite integral of ln x.","a":{"t":"x ln x − x"},"pg":1},
+{"i":2784,"s":"math","f":"SA","qt":"bonus","n":2,"q":"Giving your answer in terms of x, evaluate the indefinite integral of x ln x.","a":{"t":"(x^2 ln x)/2 − x^2/4 + C","ax":["(x^2 ln x)/2 - x^2/4","x^2/4 (2 ln x - 1)"]}}]}
 ]

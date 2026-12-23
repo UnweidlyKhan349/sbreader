@@ -86,7 +86,7 @@
 "30193":{"al":"1/2 (Chris)"},
 "30194":{"al":"4 (David)"},
 "30195":{"al":"X) AZIMUTHAL (Ben)"},
-"30196":{"al":"W) WATER, 1000 TORR (Chris)"},
+"30196":{"c":{"W":"water, 1000 torr","X":"mercury, 0.0017 torr","Y":"ethanol, 58.9 torr","Z":"ethane, 7095 torr"},"al":"W) WATER, 1000 TORR (Chris)"},
 "30197":{"q":"If the charge stored in a 10 farad capacitor is equal to 2000J then what will the electric potential across the capacitor be in Volts?","al":"20 VOLTS (Ben)"},
 "30198":{"al":"40.5 μJ (David)"},
 "30199":{"al":"Z) 3 (David)"},

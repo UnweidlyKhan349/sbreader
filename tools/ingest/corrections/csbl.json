@@ -72,6 +72,7 @@
 {"i":3154,"m":21,"set":{"s":"ess"}},
 {"i":3155,"m":22,"set":{"s":"ess","q":"Researchers at Lawrence Berkeley National Laboratory are studying the hydrological cycle and its energy applications. A point of study is the difference between types of aquifers. What type of aquifer has impermeable layers both above and below it?"}},
 {"i":3157,"m":24},
+{"i":3156,"m":23,"set":{"q":"Which of the following plant hormones promotes fruit ripening?","c.Y":"Strigolactones","a.t":"Abscisic Acid","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3158,"m":25,"set":{"c.Z":"2-Methyl-2-Propanol"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3159,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3160,"m":27},
@@ -370,6 +371,7 @@
 {"i":3405,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69524,"m":24,"set":{"f":"SA","q":"Bacterial conjugation also requires the use of cytoplasmic connectors called sex pili. The gene necessary for the production of sex pilus is found on the F-Plasmid. Identify ALL of the following THREE central dogma processes that are NOT needed for bacterial conjugation and the transfer of DNA: I. DNA Replication II. Transcription III. Translation"}},
 {"i":3407,"m":26},
+{"i":69525,"m":25,"set":{"q":"Which of the following sets of n, l, ml, and ms, respectively, is allowed for an electron in an atom?","c.W":"3, 1, 2, +1/2","c.X":"2, 2, 0, -1/2","c.Y":"4, 3, 3, +1/2","c.Z":"6, 2, -3, -1/2","a.t":"4, 3, 3, +1/2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3408,"m":27,"set":{"q":"If a 5 kg object is falling through a fluid, with its drag force modeled linearly as F = −bv, where b is a positive constant, and reaches a terminal velocity of 10 m/s, what is the value b?"}},
 {"i":3409,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":15,"q":"The Navier-Stokes equations, which describe the dynamics of fluids, are directly derived from which of the following laws?","c":true,"c.W":"Hooke’s Law","c.X":"Newton’s Laws of Motion","c.Y":"Pascal’s Law","c.Z":"Bernoulli’s Law","a":true,"a.t":"Newton’s Laws of Motion","a.l":"X","pg":9},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":3410,"m":28},
@@ -397,6 +399,7 @@
 {"i":3428,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3429,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":4,"q":"What type of cooling, characterized by the conservation of heat, primarily causes cloud formation?","a":true,"a.t":"ADIABATIC","pg":2},"order":["s","f","qt","n","q","a","pg"]},
 {"i":3430,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":4,"q":"Identify all of the following storm scales that use damage as a way to categorize storms: I. Saffir-Simpson II. Enhanced Fujita III. Modified Mercalli","a":true,"a.t":"II ONLY","pg":3},"order":["s","f","qt","n","q","a","pg"]},
+{"i":124971,"m":6,"set":{"q":"Giving your answer in standard form, what is the equation of the line tangent to x^2 + y^2 = 169 at the point (5, 12)?"},"del":["a.ac"],"order":["qt","n","s","f","q","a","pg"]},
 {"i":69531,"m":7,"set":{"q":"How many points with integer coordinates are in the interior of the circle whose equation is given by x^2 + y^2 = 13?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3433,"m":8,"set":{"s":"phys"}},
 {"i":3434,"m":9,"set":{"s":"bio"}},
@@ -433,8 +436,7 @@
 {"i":69537,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":22,"q":"Identify ALL of the following cycles that are Milankovitch cycles: I. Eccentricity II. Obliquity III. Precession","a":true,"a.t":"ALL","pg":11},"order":["s","f","qt","n","q","a","pg"]},
 {"i":3460,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":22,"q":"Which of the following is closest to a lunar synodic day?","c":true,"c.W":"12 hours","c.X":"12 hours and 25 minutes","c.Y":"24 hours","c.Z":"24 hours and 50 minutes","a":true,"a.t":"24 hours and 50 minutes","a.l":"Z","pg":12},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":3461,"m":36,"set":{"q":"What is the derivative with respect to x of f(x) = sin(x)/tan(x)","a.t":"−sin(x)"}},
-{"i":3462,"m":37,"set":{"q":"What is the radius of a circle inscribed in a triangle with side lengths of 13, 15, and 18?","a.t":"20√23/23","a.ax":["20/sqrt(23)"]}},
-{"i":124971,"m":6,"set":{"n":24,"q":"Giving your answer in standard form, what is the equation of the line tangent to x^2 + y^2 = 169 at the point (5, 12)?"},"del":["a.ac"],"order":["qt","n","s","f","q","a","pg"]}],
+{"i":3462,"m":37,"set":{"q":"What is the radius of a circle inscribed in a triangle with side lengths of 13, 15, and 18?","a.t":"20√23/23","a.ax":["20/sqrt(23)"]}}],
 [
 {"i":3463,"m":0,"set":{"c.X":"1/2","c.Y":"2/3"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3464,"m":1},
@@ -492,7 +494,8 @@
 {"i":3551,"m":1},
 {"i":3562,"m":12,"set":{"s":"bio"}},
 {"i":69546,"m":29},
-{"i":3583,"m":34,"set":{"a.ax":["lacrimal gland"]}}],
+{"i":3583,"m":34,"set":{"a.ax":["lacrimal gland"]}},
+{"i":3586,"m":37,"set":{"c.W":"Fewer than one in a hundred stars are members of binary star systems","c.X":"Kepler’s third law can be used to determine the total mass of a binary star system","a.t":"Kepler’s third law can be used to determine the total mass of a binary star system","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":3751,"m":18,"set":{"q":"Evaluate 11^2 - 8^2."}}],
 [

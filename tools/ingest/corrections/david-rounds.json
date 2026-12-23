@@ -227,6 +227,7 @@
 {"i":6922,"m":45}],
 [
 {"i":6924,"m":1,"set":{"q":"What is the maximal angle of an incline, in degrees, such that a box on the incline doesn’t slip given that the coefficient of static friction is √3/3?"}},
+{"i":6923,"m":0,"set":{"q":"Approximately how many times greater is the mass-to-charge ratio of a helium-4 ion with charge +1 than that of a hydrogen-1 ion with charge +1?","a.t":"4","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6925,"m":2},
 {"i":6926,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6927,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

@@ -3,9 +3,6 @@
 {"i":6705,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"The function is the function for a particle's position in m at a given time in seconds. What would the units have to be for a and b respectively?","a":{"t":"and"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
 {"i":6712,"s":"math","f":"SA","qt":"tossup","n":5,"q":"Completely factor the following polynomial:","a":{"t":"(Do not accept: 2","ac":["x+2"]},"x":"Unreadable after conversion (the formatting pass)","pg":3}
 ]},
-{"rl": "MHS_Round_5_4_10_20 (1)", "r": 1, "u": "https://lebot.djiang.xyz/packets/David%20Rounds/MHS_Round_5_4_10_20%20%281%29.pdf","q":[
-{"i":6923,"s":"phys","f":"MC","qt":"tossup","n":1,"q":"Approximately how many times greater is the electric field due to a Helium atom with charge +1 than a Hydrogen atom with charge +1?","a":{"t":"8","l":"Y"},"c":{"W":"2","X":"4","Y":"8","Z":"16"},"pg":1,"x":"Equal +1 charges give equal fields; no choice is justified"}
-]},
 {"rl": "Middleton 2", "r": 2, "u": "https://lebot.djiang.xyz/packets/David%20Rounds/Middleton%202.pdf","q":[
 {"i":7003,"s":"chem","f":"MC","qt":"tossup","n":23,"q":"In lab, you use a 5.00 mL volumetric pipet, a 25.00 mL volumetric flask, and a 250 mL beaker to measure out solutions to make a series of dilutions. The number of significant figures you need in the concentration of the final solution is:","a":{"t":"3","l":"Y"},"c":{"W":"1","X":"2","Y":"3","Z":"4"},"pg":12,"x":"Also asked in this set, where it is played (question 6976)"}
 ]},

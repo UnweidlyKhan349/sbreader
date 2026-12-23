@@ -77,9 +77,6 @@
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7458","q":[
 {"i":96381,"s":"phys","f":"MC","qt":"bonus","n":1393,"q":"The area under the velocity-time curve between two time intervals","c":{"W":"is the displacement","X":"is the velocity","Y":"is the acceleration","Z":"has no physical significance"},"a":{"t":"is the displacement","l":"W"},"x":"Also asked in CSUB, where it is played (question 50218)"}
 ]},
-{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7520","q":[
-{"i":94719,"s":"phys","f":"SA","qt":"bonus","n":1506,"q":"How long is this projectile in the air, to 1 decimal place (taking g = 10 m/s^2)?","a":{"t":"2.0 SECONDS","ac":["2.0","2"]},"x":"Refers to \"this projectile\" from the previous question; no data given"}
-]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7552","q":[
 {"i":96399,"s":"phys","f":"MC","qt":"bonus","n":1562,"q":"The wave nature of electrons was EXPERIMENTALLY verified by:","c":{"W":"Einstein","X":"Davisson and Germer","Y":"Balmer","Z":"Bohr"},"a":{"t":"Davisson and Germer","l":"X"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 92733)"}
 ]},

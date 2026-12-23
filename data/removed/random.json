@@ -1,11 +1,7 @@
 [
 {"rl": "Lexington Round 1", "r": 1, "u": "https://lebot.djiang.xyz/packets/random/Lexington%20Round%201.pdf","q":[
 {"i":34338,"s":"bio","f":"MC","qt":"tossup","n":3,"q":"Which of the following fungi causes ergotism in some plants?","a":{"t":"Claviceps Purpurea","l":"W"},"c":{"W":"Claviceps Purpurea","X":"Cryphonectria Parasitica","Y":"Fusarium Circinatum","Z":"Rhizopus Stolonifer"},"pg":1,"x":"Also asked in Lexington HS 2020-21, where it is played"},
-{"i":34339,"s":"bio","f":"SA","qt":"bonus","n":3,"q":"What is the term for the relationship where a fungi lives within the leaf of a plant?","a":{"t":"Endophyte","ac":["endophytic fungus"]},"pg":2,"x":"Also asked in Lexington HS 2020-21, where it is played (question 55778)"},
-{"i":34348,"s":"math","f":"SA","qt":"bonus","n":8,"q":"If cos(α) + cos(β) = 2/3, what is the value of cos^3(α) + cos^3(β)?","a":{"t":"23/27"},"pg":4,"x":"cos^3(a)+cos^3(b) is not determined by cos(a)+cos(b)=2/3 alone"}
-]},
-{"rl": "Mira_21-22_Round1", "r": 1, "u": "https://lebot.djiang.xyz/packets/random/Mira_21-22_Round1.pdf","q":[
-{"i":34381,"s":"math","f":"SA","qt":"tossup","n":1,"q":"Short","a":{"t":"1"},"x":"Unreadable after conversion (the formatting pass)"}
+{"i":34339,"s":"bio","f":"SA","qt":"bonus","n":3,"q":"What is the term for the relationship where a fungi lives within the leaf of a plant?","a":{"t":"Endophyte","ac":["endophytic fungus"]},"pg":2,"x":"Also asked in Lexington HS 2020-21, where it is played (question 55778)"}
 ]},
 {"rl": "NHS 2019-2020 Indiv. Round 1", "r": 1, "u": "https://lebot.djiang.xyz/packets/random/NHS%202019-2020%20Indiv.%20Round%201.pdf","q":[
 {"i":34470,"s":"math","f":"SA","qt":"bonus","n":23,"q":"A right triangle has side lengths of 5, 12, and 13. What is the length of the altitude perpendicular to the hypotenuse?","a":{"t":"60/13"},"pg":12,"x":"Also asked in IGNIS 2022, where it is played (question 10195)"}
@@ -69,16 +65,12 @@
 {"i":34615,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"Which of the following is the best-proposed explanation for the presence of lobate scarps on the surface of Mercury?","a":{"t":"Mercury’s core began to cool, leading to an overall contraction of the planet","l":"X"},"c":{"W":"Reverse faults on Mercury led to an uplifting of Mercury’s crust","X":"Mercury’s core began to cool, leading to an overall contraction of the planet","Y":"Tectonic plate collisions in Mercury led to crustal uplifting","Z":"Divergence of tectonic plates led to the creation of rifts in Mercury’s crust"},"pg":2,"x":"Also asked in NSBA1, where it is played (question 21275)"},
 {"i":34639,"s":"ess","f":"SA","qt":"tossup","n":17,"q":"When a star starts burning hydrogen in its core, it begins its life on the main sequence of the HR diagram. What is the name given to this point where the star first appears on the main sequence?","a":{"t":"ZERO AGE MAIN SEQUENCE","ac":["ZAMS"]},"pg":10,"x":"Also asked in NSBA1, where it is played (question 21284)"}
 ]},
-{"rl": "2016-12-14_AnkaJoshuaSophia", "r": 14, "u": "https://lebot.djiang.xyz/packets/random/2016-12-14_AnkaJoshuaSophia.pdf","q":[
-{"i":34142,"s":"chem","f":"SA","qt":"bonus","n":16,"q":"A redox reaction can be separated into the sum of three different reactions: two oxidations and a reduction. If the standard reduction potentials are +0.50 V and -0.30 V and +0.90 V, what is the E° for the entire reaction?","a":{"t":"+1.60 V"},"pg":8,"x":"Question does not say which is the reduction and no sum of the given potentials gives +1.60 V"}
-]},
 {"rl": "Constantine Round", "r": null, "u": "https://lebot.djiang.xyz/packets/random/Constantine%20Round.pdf","q":[
 {"i":34211,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"Calcium carbide reacts with water to form calcium hydroxide and what gas?","a":{"t":"Ethyne","ac":["acetylene"]},"pg":1,"x":"Also asked in NCB 2026, where it is played (question 44070)"},
 {"i":125657,"qt":"bonus","n":5,"s":"ess","f":"SA","q":"What is the name for the region on the HR diagram where Cepheid and RR Lyrae variable stars lie?","a":{"t":"INSTABILITY STRIP","ac":["cepheid instability strip"]},"x":"Also asked in ISBL 2024, where it is played (question 48627)","pg":3}
 ]},
 {"rl": "NoHo Packet", "r": null, "u": "https://lebot.djiang.xyz/packets/random/NoHo%20Packet.pdf","q":[
-{"i":34592,"s":"ess","f":"SA","qt":"tossup","n":17,"q":"What emission line in the radio wavelength is used to observe clouds of interstellar gas of neutral hydrogen?","a":{"t":"21 cm","ac":["hydrogen line"]},"pg":5,"x":"Also asked in ICSBT 2025, where it is played (question 9912)"},
-{"i":34566,"s":"phys","f":"SA","qt":"bonus","n":null,"q":". Speaker A emits sound waves in all directions. I surround speaker A with a huge muffler shaped like a hollowed out sphere, with inner radius 0.5 m and outer radius 1 m. The muffler is made so that the total energy of all points a distance d from the speaker is inversely proportional to the square of d. The ratio of the pressure amplitude of the sound wave at the inner radius of the muffler to the outer radius is what?","a":{"t":"1/4 4."},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
+{"i":34592,"s":"ess","f":"SA","qt":"tossup","n":17,"q":"What emission line in the radio wavelength is used to observe clouds of interstellar gas of neutral hydrogen?","a":{"t":"21 cm","ac":["hydrogen line"]},"pg":5,"x":"Also asked in ICSBT 2025, where it is played (question 9912)"}
 ]},
 {"rl": "seta", "r": null, "u": "https://lebot.djiang.xyz/packets/random/seta.pdf","q":[
 {"i":34749,"s":"energy","f":"MC","qt":"tossup","n":4,"q":"Approximately what percentage of energy produced within the United States comes from the burning of coal?","a":{"t":"40%","l":"W"},"c":{"W":"40%","X":"50%","Y":"60%","Z":"70%"},"pg":2,"x":"Coal supplies roughly 10-20% of US energy or electricity today, so none of the choices is correct and the figure is out of date"}

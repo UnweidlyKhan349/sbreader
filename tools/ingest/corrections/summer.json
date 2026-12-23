@@ -112,6 +112,7 @@
 {"i":30194,"m":35,"set":{"a.t":"4"}},
 {"i":30195,"m":36,"set":{"a.t":"azimuthal"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30197,"m":38,"set":{"q":"If the energy stored in a 10 farad capacitor is equal to 2000J then what will the electric potential across the capacitor be in Volts?","a.t":"20 VOLTS"}},
+{"i":30196,"m":37,"set":{"c.Z":"diethyl ether, 537 torr","a.t":"water, 1000 torr"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30198,"m":39,"set":{"a.t":"40.5 μJ","a.ax":["40.5 uJ","40.5 microjoules"]}},
 {"i":30199,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":20,"q":"For how many integer values of n is 100*(2/3)^n the value of an integer?","c":true,"c.W":"Infinitely many","c.X":"0","c.Y":"2","c.Z":"3","a":true,"a.t":"3","a.l":"Z","pg":11},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":30200,"m":41,"set":{"n":20,"a.t":"2","a.ax":["2 cubic meters","2 m3"]}},

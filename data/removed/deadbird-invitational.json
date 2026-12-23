@@ -1,6 +1,5 @@
 [
 {"rl": "DBHSST round 4", "r": 4, "u": "https://lebot.djiang.xyz/packets/Deadbird%20Invitational/DBHSST%20round%204.pdf","q":[
-{"i":7176,"s":"bio","f":"SA","qt":"tossup","n":18,"q":"What is the name of the gland that is responsible for producing human tears?","a":{"t":"LACHRYMAL GLAND","ac":["lacrimal gland"]},"x":"Also asked in CSBL, where it is played (question 3583)","pg":9},
-{"i":7179,"s":"ess","f":"MC","qt":"bonus","n":19,"q":"Which of the following statements regarding binary star systems is true?","a":{"t":"More than half of all stars are members of binary star systems","l":"W"},"c":{"W":"More than half of all stars are members of binary star systems","X":"Kepler’s third law of orbital motion can be used to determine the mass of extrasolar binaries","Y":"Binary stars that orbit so close to each other that they are not visible individually are called visual binary systems","Z":"A light curve graph is often used by astronomers to predict the age of an eclipsing binary system"},"pg":10,"x":"both W and X are true statements (Kepler's third law gives binary masses), so no single answer"}
+{"i":7176,"s":"bio","f":"SA","qt":"tossup","n":18,"q":"What is the name of the gland that is responsible for producing human tears?","a":{"t":"LACHRYMAL GLAND","ac":["lacrimal gland"]},"x":"Also asked in CSBL, where it is played (question 3583)","pg":9}
 ]}
 ]

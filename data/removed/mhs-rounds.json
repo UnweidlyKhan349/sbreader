@@ -1,7 +1,4 @@
 [
-{"rl": "Copy of MHS Set 2 Round 7", "r": 7, "u": "https://lebot.djiang.xyz/packets/MHS%20Rounds/Copy%20of%20MHS%20Set%202%20Round%207.pdf","q":[
-{"i":69301,"s":"bio","f":"MC","qt":"tossup","n":9,"q":"Two true-breeding pea plants for pea color are crossed. Given that 100% of the offspring are yellow, which of the following must be true?","a":{"t":"NEITHER PARENTS WERE HOMOZYGOUS","l":"Y"},"c":{"W":"One of the parents had the recessive gene.","X":"One of the parents had both the dominant and recessive gene.","Y":"Neither parents were homozygous","Z":"Gene linkage must have occurred."},"x":"No choice is right: true-breeding plants are homozygous","pg":5}
-]},
 {"rl": "Copy of MHS Set 2 Round 14", "r": 14, "u": "https://lebot.djiang.xyz/packets/MHS%20Rounds/Copy%20of%20MHS%20Set%202%20Round%2014.pdf","q":[
 {"i":13288,"s":"chem","f":"SA","qt":"bonus","n":14,"q":"I’m too lazy to think of another question, so uh, tell the person next to you that you love them and then pass go for 10 points.","a":{"t":"NEG 5"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":7}
 ]}

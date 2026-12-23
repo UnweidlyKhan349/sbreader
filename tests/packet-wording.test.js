@@ -51,3 +51,12 @@ test('merging a packet keeps its tags, guides and capitals, and the repaired sym
   assert.strictEqual(line('Fertilization', 'Y--FERTILIZATION', { mc: true }), 'Y--FERTILIZATION');
   assert.strictEqual(line('4x^3', '4x3 [RG]'), '4x^3 [RG]');
 });
+
+test("a set page shows no choices where the packet's question has none (December 23, 2026)", () => {
+  const { SBData } = globalThis;
+  const q = { id: 1, format: 'MC', question: 'Which of these is it?', choices: { W: 'a', X: 'b', Y: 'c', Z: 'd' }, answer: { letter: 'X', text: 'b' } };
+  SBData.applyPacketWording([q], { 1: { q: 'What is it?', c: null, t: 'B' } });
+  assert.strictEqual(q.choices, null);
+  assert.strictEqual(q.format, 'SA');
+  assert.strictEqual(SBData.packetAnswerHTML(q), 'ANSWER: B');
+});

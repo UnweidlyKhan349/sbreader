@@ -250,6 +250,12 @@
       // (a word that says where in the order, not "extract from seawater to
       // build")
       || /(?:^|[.?!:,]\s*)name\b[^.?!]{0,100}\bfrom\s+(?:the\s+)?(?:[a-z]+est|[a-z]*most|most|least|outside|inside|top|bottom|first|last|closes)\b[^.?!]{0,40}\bto\b/i.test(s)
+      // "List the following five by coolest to hottest", "give the following
+      // from innermost to outermost", "compare ..., from slowest to fastest":
+      // one extreme to the other, whatever the verb
+      || /\b(?:from|by)\s+(?:the\s+)?(?:[a-z]+est|[a-z]*most|most|least)\b[^.?!]{0,40}\bto\s+(?:the\s+)?(?:[a-z]+est|[a-z]*most|most|least)\b/i.test(s)
+      || /\borgani[sz]e\b[^.?!]{0,100}\b(?:from|by|according to)\s+(?:lowest|highest|increasing|decreasing)\b/i.test(s)
+      || /\border\b[^.?!]{0,100}\bsequentially\b/i.test(s)
       // "rank how fast ...", "rank the fundamental forces ..." (never the
       // noun: "taxonomic rank", "the rank of A")
       || /\brank\s+(?:how|the|these|them|which|each|in|by|from|according)\b/i.test(s);
@@ -1693,6 +1699,22 @@
     // a parenthetical in a listed item is another name for it ("HEXAHEDRON (CUBE)")
     return { n, alts: items.map((it) => [...partVariants(it), ...[...it.matchAll(/\(([^()]+)\)/g)].map((m) => m[1].trim())]) };
   }
+  // The same where only the question says so: "Name any four of the six
+  // quarks", keyed with all six as the packet prints them (since December 23,
+  // 2026; four of the six used to be wrong). Never "name the four ...".
+  function anyOfAsked(questionText, key) {
+    if (!questionText || !key || anyOfSpec(key)) return null;
+    const N = '(two|three|four|five|six|[2-6])\\b(?![.,/^]?\\d)';
+    const asked = String(questionText).match(new RegExp('\\b(?:name|list|give)\\b[^.?!:]{0,40}?\\bany\\s+' + N, 'i'))
+      || String(questionText).match(new RegExp('\\b(?:name|list|give)\\s+(?:the\\s+(?:full\\s+)?names\\s+of\\s+)?' + N + '(?!\\s+(?:of\\s+)?(?:the\\s+)?following\\b)', 'i'));
+    if (!asked) return null;
+    const n = NUMBER_WORDS[asked[1].toUpperCase()] || +asked[1];
+    const list = key.replace(/^[^,;:]*\bof\b[^,;:]*:\s*/i, '').replace(/^\(\s*\w+ of\s*\)\s*/i, '');
+    const sep = /;/.test(list) ? /\s*;\s*(?:and\/or\s+|and\s+|or\s+)?/i : /\s*,\s*(?:and\/or\s+|and\s+|or\s+)?(?![^()]*\))/i;
+    const items = list.split(sep).map((x) => x.trim().replace(/\.$/, '')).filter((x) => normalize(x) && !/^etc\b/i.test(x));
+    if (items.length <= n || items.some((x) => /^\W*\d+\W*$/.test(x))) return null;
+    return { n, ordered: isRankingQuestion(questionText), alts: items.map((it) => [...partVariants(it), ...[...it.matchAll(/\(([^()]+)\)/g)].map((m) => m[1].trim())]) };
+  }
   // Every typed item names a different listed one, and there are at least n.
   function checkAnyOf(raw, spec) {
     const parts = spec.alts.length;
@@ -1709,8 +1731,14 @@
       .concat(separatorCuts(raw, spec.n, true));
     for (const segs of tries) {
       if (segs.length < spec.n || segs.length > parts) continue;
+      if (spec.ordered) {
+        let k = 0;
+        if (segs.every((seg) => { while (k < parts && !ok(seg, k, false)) k++; return k++ < parts; })) return true;
+        continue;
+      }
       if (assignPieces(segs.length, parts, false, (i, k) => ok(segs[i], k, false))) return true;
     }
+    if (spec.ordered) return false;
     return bestWordCut(typedWords(raw), spec.n, parts, false, (text, k) => ok(text, k, true)) > 0;
   }
 
@@ -2129,7 +2157,7 @@
     // ---- "Name any N of these" keys: any N distinct listed items pass ----
     if (question.format !== 'MC') {
       for (const k of [ans.text, ...(ans.accept || [])]) {
-        const spec = anyOfSpec(k);
+        const spec = anyOfSpec(k) || (k === ans.text ? anyOfAsked(question.question, k) : null);
         if (spec && checkAnyOf(raw, spec)) return { correct: true, matched: k === ans.text ? 'main' : 'accept', rejected: false };
       }
     }
@@ -3278,7 +3306,7 @@
     '\\b(?:in|for|of) each of the following\\b', '\\beach of the following\\b[^.?!]*\\bby the number\\b', "\\bpascal(?:['’]?s)? triangle\\b", '\\binverse\\b[^.?!]*\\bmatrix\\b', '\\binvert\\b[^.?!]*\\bmatrix\\b', '\\bstarting with the first row\\b',
     '(?<!\\b[xyz][ -])\\bcoordinates (?:of|for)\\b', '\\bcross product\\b[^.?!]*\\bvector\\b|\\bvector\\b[^.?!]*\\bcross product\\b|^[^.?!]*\\bwhat is the cross product\\b',
     '\\b(?:cylindrical|spherical|polar|rectangular|cartesian) coordinates\\b', '\\bhow many\\b[^.?!]*,? and\\b[^.?!]*\\b(?:are|does|do|is|did)\\b',
-    '\\bvalues of [a-z](?:, [a-z])*,? and [a-z]\\b',
+    '\\bvalues of [a-z](?:, [a-z])*,? and [a-z]\\b', '\\bproperly match\\b', '\\boutput of\\b[^.?!]*\\broutine\\b',
   ].join('|'), 'i');
   function placedItem(text) {
     const t = String(text).trim().toUpperCase().replace(/Π/g, 'π').replace(/^(?:NEGATIVE|MINUS)\s+/, '-').replace(/[−–‐]/g, '-')

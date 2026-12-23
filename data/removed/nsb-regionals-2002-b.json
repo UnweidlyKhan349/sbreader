@@ -3,7 +3,6 @@
 {"i":88272,"s":"energy","f":"SA","qt":"bonus","n":15,"q":"How many yards are in 1 rod?","a":{"t":"5.5"},"pg":8,"x":"Energy trivia left out on December 13, 2026 (owner rule): how many yards in a rod, nobody-cares unit fact"}
 ]},
 {"rl": "Round 3", "r": 3, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round3a.pdf","q":[
-{"i":125629,"qt":"bonus","n":11,"s":"chem","f":"SA","q":"Which 3 Noble gases undergo no chemical reactions and form no known compounds?","a":{"t":"HELIUM, NEON, ARGON"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":6},
 {"i":125630,"qt":"bonus","n":16,"s":"energy","f":"MC","q":"What is the minimum amount of RAM required for the proper execution of Windows 2000 Professional:","c":{"W":"80 MB","X":"64 MB","Y":"40 MB","Z":"32 MB"},"a":{"t":"64 MB","l":"X"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":8}
 ]},
 {"rl": "Round 7", "r": 7, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round7a2.pdf","q":[
@@ -17,7 +16,6 @@
 {"i":88711,"s":"energy","f":"MC","qt":"bonus","n":15,"q":"The mass of a new 2002 USA quarter is about how many grams:","c":{"W":"3.0","X":"4.5","Y":"5.5","Z":"7.0"},"a":{"t":"5.5","l":"Y"},"pg":8,"x":"Energy trivia left out on December 13, 2026 (owner rule): mass of a 2002 quarter, same kind as the nickel weight"}
 ]},
 {"rl": "Round 15", "r": 15, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round15a.pdf","q":[
-{"i":125639,"qt":"bonus","n":15,"s":"bio","f":"MC","q":"A termite is best classified in which trophic level:","c":{"W":"herbivore","X":"omnivore","Y":"primary detritivore","Z":"secondary detritivore"},"a":{"t":"herbivore","l":"W"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":8},
 {"i":125640,"qt":"bonus","n":22,"s":"energy","f":"SA","q":"What are the five countries that currently produce the greatest amount of nuclear electric energy?","a":{"t":"USA, FRANCE, JAPAN, GERMANY AND RUSSIA"},"x":"Dated: the answer has changed or may change","pg":11}
 ]},
 {"rl": "Round 17", "r": 17, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round17a.pdf","q":[

@@ -233,6 +233,7 @@
 {"i":44526,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":44527,"m":2,"set":{"a.ax":["glens law","glen's law"]}},
 {"i":44529,"m":4},
+{"i":44528,"m":3,"set":{"q":"A parcel of air has a specific humidity of 4 grams per kilogram. In grams per kilogram and at STP, what is the air parcel’s mixing ratio?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":44530,"m":5},
 {"i":44531,"m":6},
 {"i":44532,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

@@ -472,6 +472,7 @@
 {"i":24339,"m":14,"set":{"a.t":"2,1,3"}},
 {"i":24340,"m":15},
 {"i":24342,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":24341,"m":16,"set":{"c.W":"Citric acid cycle","a.t":"Citric acid cycle"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24343,"m":18,"set":{"a.ax":["Zeeman splitting"]}},
 {"i":24345,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":13,"q":"African sleeping sickness, or trypanosomiasis, is a deadly disease in Africa that can cause high fever and death, and is difficult to deal with because the causative agent is a protozoan. What species of fly serves as the vector for African sleeping sickness?","a":true,"a.t":"Tsetse fly","a.ac":["glossina"],"pg":14},"order":["s","f","qt","n","q","a","pg"]},
 {"i":24346,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":13,"q":"As classical computer designs approach physical limits, companies are looking towards quantum computing for further technological advances. Quantum qubits store information differently from classical bits by using what fundamental quantum principle?","a":true,"a.t":"Superposition","pg":14},"order":["s","f","qt","n","q","a","pg"]},

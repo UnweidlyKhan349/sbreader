@@ -36,6 +36,7 @@ The owner's rule (December 16, 2026): **consult the README and the documentation
 ## Conventions
 
 - **Use your own judgment, and be transparent about it** (the owner's rule, December 20, 2026). Where the docs don't settle something (a question that looks wrong, a subject, an ambiguous request), decide for yourself, but always tell the owner what you saw, what you thought and what you did, in your summary, for every judgment call, however small. A question that is wrong with an easy, obvious fix is fixed, not just reported; anything less clear-cut is reported for the owner to decide.
+- **Wrong questions: try to fix them first** (the owner's rule, December 23, 2026): a question that is wrong, garbled or missing something is left out only after a real attempt to repair it. Read it beside its original packet (the page image, the picture, the questions around it), then mend the words, the choices or the key, or ask in words for the same fact its lost picture showed. The packet pages keep the packet's own words. Only what has no sound fix stays out, with the reason in its `x`.
 - **A corrected key doesn't keep the old one** (the owner's rule, December 21, 2026): when you change a question's answer, don't leave the previous answer as an accept if it is obviously wrong.
 
 - Write comments, README and CHANGELOG entries in plain words about what the user sees and why, as the existing ones do. Date notes about removed behavior ("removed on November 22, 2026").

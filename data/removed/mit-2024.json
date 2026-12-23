@@ -1,5 +1,0 @@
-[
-{"rl": "2024_MIT_Science_Bowl_Round_6", "r": 6, "u": "https://lebot.djiang.xyz/packets/MIT-2024/2024_MIT_Science_Bowl_Round_6.pdf","q":[
-{"i":70600,"s":"math","f":"SA","qt":"bonus","n":11,"q":"One of the roots of the cubic polynomial x^3 + 2√a x^2 + bx − 2 is −1 − √2. If both a and b are integers, what is the value of a?","a":{"t":"4"},"x":"Both a=4 (b=3) and a=8 (b=7) give integer a, b with root -1-sqrt(2), so no single answer","pg":8}
-]}
-]

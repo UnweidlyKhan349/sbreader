@@ -1,8 +1,0 @@
-[
-{"rl": "NCB DE 1", "r": 6, "u": "https://docs.google.com/document/d/1lf3_BMKBcAaL4SbhW9q6pUdnDUq1uGWGEepSvhHioY0/edit","q":[
-{"i":43812,"s":"chem","f":"SA","qt":"bonus","n":11,"q":"A certain cobalt(II) complex is paramagnetic and has three unpaired electrons. Is this complex more likely to be in a tetrahedral or octahedral geometry, assuming a weak-field ligand?","a":{"t":"Tetrahedral"},"x":"High-spin octahedral and tetrahedral Co(II) both have three unpaired electrons so the geometry is not determined"}
-]},
-{"rl": "NCB DE 6", "r": 11, "u": "https://docs.google.com/document/d/1Ao30W_u_Dc0sLNb300kVh6CA-3r82Qj-0XFCOxAglYs/edit","q":[
-{"i":125561,"qt":"bonus","n":8,"s":"chem","f":"SA","q":"Shown above is the graph obtained when plotting the magnetic susceptibility versus the temperature for three different materials. Answer the following 2 questions about the graph above: 1) Identify a, b and c as either ferromagnetic, antiferromagnetic, paramagnetic, or diamagnetic; 2) Identify the name for the labeled temperatures y and z.","a":{"t":"1) a is antiferromagnetic, b is paramagnetic, c is ferromagnetic; 2) y is the Néel temperature and z is the Curie temperature"},"x":"Needs a figure the packet does not have, or a joke question"}
-]}
-]

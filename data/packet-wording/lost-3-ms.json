@@ -487,5 +487,5 @@
 "118059":{"al":"Y) BOOLEAN [AI]"},
 "118060":{"al":"RANDOM FOREST [AI]"},
 "125082":{"q":"Which of the following devices is contained within a Secchi [SEK-ee] disk?","c":{"W":"Spectrophotometer","X":"Refractometer","Y":"CTD meter","Z":"Nephelometer [neh-feh-LOM-eh-ter]"},"al":"Z) NEPHELOMETER [AR]"},
-"125083":{"al":"(15√5 + 15)/4 [VS]"}
+"125083":{"q":"A cone of height 12 and radius 9 has food at a point halfway up the side. Azim the ant is on the base, on the opposite side of the cone. What is the minimum distance Azim must travel to reach it?","al":"(15√5 + 15)/4 [VS]"}
 }

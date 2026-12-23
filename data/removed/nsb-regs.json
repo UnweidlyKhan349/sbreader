@@ -8,9 +8,6 @@
 {"rl": "Set 8 · Round 2", "r": 2, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-8/Round-2-A.pdf","q":[
 {"i":61619,"s":"energy","f":"SA","qt":"bonus","n":12,"q":"Order the following four sources of energy from least to greatest in terms of the percentage share of total electricity generation in the United States: 1) coal; 2) nuclear; 3) petroleum; 4) hydropower.","a":{"t":"3, 4, 2, 1","ac":["PETROLEUM, HYDROPOWER, NUCLEAR, COAL"]},"pg":6,"x":"Dated: the answer has changed or may change"}
 ]},
-{"rl": "Set 5 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-5/Round3.pdf","q":[
-{"i":59373,"s":"energy","f":"SA","qt":"tossup","n":19,"q":"Tidal energy is difficult to practically harness because the difference between high tide and low tide needs to be at least 16 feet. What country is the largest producer of electricity from tidal energy?","a":{"t":"FRANCE"},"pg":10,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
-]},
 {"rl": "Set 7 · Round 3", "r": 3, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-3.pdf","q":[
 {"i":60862,"s":"energy","f":"MC","qt":"bonus","n":24,"q":"A DOE geothermal research project has established the effectiveness of enhanced geothermal systems (EGS) for utilizing geothermal energy for the generation of electricity. Using this approach, which of the following percentages of total U.S. current generating capacity could be generated with EGS?","a":{"t":"50%","l":"Z"},"c":{"W":"5%","X":"15%","Y":"25%","Z":"50%"},"pg":12,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
@@ -39,9 +36,6 @@
 {"rl": "Set 14 · Round 8", "r": 8, "u": "https://isobowl.com/premier/tournaments/nsb-high-school-sample-set-3-2026-04-29-3?round=8","q":[
 {"i":85811,"s":"bio","f":"SA","qt":"tossup","n":11,"q":"How many different human codons code for methionine?","a":{"t":"ONE"},"x":"Also asked in this set, where it is played (question 65794)"}
 ]},
-{"rl": "Set 16 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-16/Set-8-HS-2021.pdf","q":[
-{"i":67286,"s":"bio","f":"SA","qt":"bonus","n":10,"q":"Identify all of the following three plant hormones that would generally result in stem elongation when applied to a plant: 1) Ethylene; 2) Auxins; 3) Gibberellins.","a":{"t":"ALL (yes, ethylene really is a correct answer)"},"pg":10,"x":"Moderator note left in key; the answer is just ALL"}
-]},
 {"rl": "Set 7 · Round 8", "r": 8, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-7/ROUND-8.pdf","q":[
 {"i":61109,"s":"energy","f":"SA","qt":"bonus","n":24,"q":"Rank the following four sources of U.S. primary energy production in 2011 from greatest to least: 1) coal, 2) solar, 3) natural gas, 4) crude oil.","a":{"t":"3, 1, 4, 2","ac":["NATURAL GAS, COAL, CRUDE OIL, SOLAR"]},"pg":12,"x":"Dated: the answer has changed or may change"}
 ]},
@@ -67,23 +61,9 @@
 {"i":63727,"s":"energy","f":"MC","qt":"bonus","n":12,"q":"Which of the following countries currently has a full ban on incandescent light bulbs?","a":{"t":"Argentina","l":"Y"},"c":{"W":"United States","X":"Australia","Y":"Argentina","Z":"Italy"},"pg":6,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "Set 11 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-11/HS_14A.pdf","q":[
-{"i":64498,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"Why is solar power underutilized in American households?","a":{"t":"It increases the price of a home by about 5-10%","l":"W"},"c":{"W":"It increases the price of a home by about 5-10%","X":"North America is mostly cloudy","Y":"Solar technology is currently not very effective","Z":"Solar cells are not effective in cold climates"},"pg":4,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
-{"i":64522,"s":"chem","f":"SA","qt":"tossup","n":19,"q":"Acetylene has a pKa of 25, while hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts, one in how many molecules of acetylene would be deprotonated?","a":{"t":"9","ac":["10^9"]},"pg":10,"x":"Equimolar mixing with K=1e-9 gives x/c about 3e-5, one in 10^4.5, not 10^9"}
-]},
-{"rl": "Set 4 · Round 14", "r": 14, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-4/Round14.pdf","q":[
-{"i":59045,"s":"ess","f":"SA","qt":"bonus","n":3,"q":"If where you live, the sun rises at 75° northeast on the horizon, in May, and the solar altitude is less than 90° at the equinox, in which hemisphere do you live?","a":{"t":"NORTHERN HEMISPHERE"},"pg":2,"x":"In May the Sun rises north of east in both hemispheres, and noon altitude below 90 degrees only rules out the equator, so no single hemisphere follows."}
-]},
-{"rl": "Set 2 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-2/round15.pdf","q":[
-{"i":57539,"s":"phys","f":"SA","qt":"tossup","n":17,"q":"Besides length, what is the primary characteristic that determines line losses in electricity transmission?","a":{"t":"FREQUENCY"},"pg":9,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
-{"i":57551,"s":"chem","f":"MC","qt":"tossup","n":23,"q":"Members of which of the following series, such as plutonium, are generally used in the nuclear energy field?","a":{"t":"K","l":"Z"},"c":{"W":"C","X":"F","Y":"J","Z":"K"},"pg":12,"x":"the answer depends on a series/table labelled C, F, J, K that is not shown"}
+{"i":64498,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"Why is solar power underutilized in American households?","a":{"t":"It increases the price of a home by about 5-10%","l":"W"},"c":{"W":"It increases the price of a home by about 5-10%","X":"North America is mostly cloudy","Y":"Solar technology is currently not very effective","Z":"Solar cells are not effective in cold climates"},"pg":4,"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
 ]},
 {"rl": "Set 3 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-3/Round-15C.pdf","q":[
 {"i":58294,"s":"ess","f":"SA","qt":"tossup","n":21,"q":"In what region of the electromagnetic spectrum is a supernova most commonly detected?","a":{"t":"ULTRAVIOLET","ac":["UV"]},"pg":11,"x":"Dated: the answer has changed or may change"}
-]},
-{"rl": "Set 4 · Round 15", "r": 15, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-4/Round15.pdf","q":[
-{"i":59114,"s":"ess","f":"SA","qt":"tossup","n":13,"q":"Besides Earth, what is the only other planet in our solar system known to have water ice on its surface?","a":{"t":"MARS"},"pg":7,"x":"Mercury also has water ice on its surface in permanently shadowed polar craters, so Mars is not the only other planet."}
-]},
-{"rl": "Set 12 · Round 16", "r": 16, "u": "https://science.osti.gov/-/media/wdts/nsb/pdf/HS-Sample-Questions/Sample-Set-12/2018-HSRound-16.pdf","q":[
-{"i":65390,"s":"phys","f":"MC","qt":"tossup","n":16,"q":"Researchers at SLAC developed a microscopic rake that enables better mixing of deposited materials on surfaces, resulting in more efficient solar cells. Which of the following solar cells benefit from this invention?","a":{"t":"Polymer cell","l":"W"},"c":{"W":"Polymer cell","X":"Thin-film cell","Y":"Wafer cell","Z":"Organic cell"},"pg":8,"x":"Polymer cells and organic cells are the same class, so W and Z are both correct"}
 ]}
 ]

@@ -1568,5 +1568,7 @@
 [
 {"i":89604,"m":0,"set":{"n":19,"a.t":"BUILDING HEIGHT IS 125 METERS AND THE SPEED OF THE TOOL IS 50 METERS PER SECOND","a.ac":["125 METERS; 50 METERS PER SECOND"],"a.ax":["in that order"]}}],
 [
-{"i":89532,"m":0,"set":{"n":8,"c.Z":"network model"},"sub":{"a":["t","l"]}}]
+{"i":89532,"m":0,"set":{"n":8,"c.Z":"network model"},"sub":{"a":["t","l"]}}],
+[
+{"i":89773,"m":0,"set":{"n":4,"q":"What nickname was given to the sheet of galaxies, hundreds of millions of light-years long, that Margaret Geller and John Huchra discovered in 1989?"}}]
 ]

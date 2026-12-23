@@ -462,6 +462,7 @@
 {"i":48337,"m":0},
 {"i":48338,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48340,"m":3},
+{"i":48339,"m":2,"set":{"q":"Consider five irrational constants a, b, c, d, and e that are not multiples of each other. Let G(x) be the sum of cos(ax), cos(bx), cos(cx), cos(dx), and cos(ex). How many peaks does the Fourier transform of G have at positive frequencies?"}},
 {"i":48341,"m":4},
 {"i":48342,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48343,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -510,6 +511,7 @@
 {"i":71516,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":13,"q":"The Laplace-Runge-Lenz or LRL vector is a conserved quantity in Keplerian orbits. At an arbitrary point in such an orbit, which of the following is accurate about the LRL vector’s direction?","c":true,"c.W":"Parallel to the major axis of the orbit","c.X":"Parallel to the minor axis of the orbit","c.Y":"Normal to the plane of the orbit","c.Z":"Pointing towards a focus of the orbit","a":true,"a.t":"Parallel to the major axis of the orbit","a.l":"W","pg":7},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
 {"i":48387,"m":1,"set":{"q":"A certain pericyclic reaction involves five components. Four of them are σ2s, π4a, σ4a, and π6s. Select all of the following which could be the fifth component: 1) σ2a 2) σ4a 3) π4s"}},
+{"i":48386,"m":0,"set":{"q":"The Laporte selection rule forbids centrosymmetric d-d transitions. However, some octahedral complexes are able to get around this by undergoing Jahn-Teller distortion. Which of the following octahedral complexes would be expected to distort because its t2g orbitals are unevenly filled?","c.W":"CoCl6^(3-)","c.X":"NiCl6^(4-)","c.Y":"FeCl6^(3-)","c.Z":"Fe(CN)6^(4-)","a.t":"CoCl6^(3-)","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48388,"m":2},
 {"i":48389,"m":3,"set":{"a.t":"21/4"}},
 {"i":48390,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -582,6 +584,7 @@
 {"i":48456,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48457,"m":20,"set":{"q":"Anurag is attempting to determine the identity of a mystery organic compound A. IR spectroscopy of compound A shows a single sharp peak at 1715 cm^-1. Proton NMR with peak integration shows 10 hydrogen atoms; a 5-hydrogen multiplet at 7.5 Hz, a 2-hydrogen singlet at 3.8 Hz, and a 3-hydrogen singlet at 2.2 Hz. Given that this mystery compound has chemical formula C9H10O, answer the following two questions about compound A: 1) What is the name for compound A? 2) In the reductive amination of compound A, what cyanide-containing reagent should he use that can react with the iminium intermediate but not with the original carbonyl?","a.t":"1) PHENYLACETONE; 2) NaBH3CN","a.ax":["SODIUM CYANOBOROHYDRIDE","1-phenyl-2-propanone and NaBH3CN"]}},
 {"i":48459,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":12,"q":"The numbers 1 through 64 are written in a circle. Jason crosses out every other number starting with 2. When he goes through the circle once, he reverses, crossing out every other number starting with 64. If he repeats this process, what is the last number that will remain?","a":true,"a.t":"43","pg":7},"order":["s","f","qt","n","q","a","pg"]},
+{"i":48458,"m":21,"set":{"q":"What is the maximum number of intersections between two non-congruent ellipses?","a.t":"4"}},
 {"i":48460,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48461,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48462,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

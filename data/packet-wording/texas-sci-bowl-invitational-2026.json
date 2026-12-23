@@ -27,6 +27,7 @@
 "68014":{"al":"Kappa-mechanism (accept Eddington Valve)"},
 "68017":{"al":"X"},
 "68018":{"q":"Let the K_a of acetic acid be 1.8 × 10^-5 [one point eight times ten to the negative five], and the base-10 log of 1.8 be 0.255. A buffer is created with 0.1 M acetic acid and 0.01 M sodium acetate. To two significant digits, what is the pH of the buffer?","al":"3.8"},
+"68021":{"q":"The current through a wire is doubled. Which of the following stay constant? 1) Magnetic field strength around the wire 2) Drift speed of electrons through the wire 3) Electric flux through a cross section of wire","t":"3 only"},
 "68035":{"al":"W"},
 "68037":{"c":{"W":"S^(2−) [S two minus]","X":"Cl^−","Y":"K^+","Z":"Ca^(2+)"}},
 "68042":{"al":"X) 1.4"},
@@ -238,6 +239,6 @@
 "96460":{"q":"What is the largest integer k such that 7^k divides 2026 choose 67"},
 "96461":{"q":"Evaluate the infinite series Σ_(n=1)^∞ (−1)^(n+1)/n^2. [the sum from n=1 to n=infinity of the fraction with numerator quantity negative one to the power of n+1 and denominator n squared]","c":{"W":"(ln 2)^2 [the square of ln 2]","X":"(ln 2)^2/2 [half of the square of ln 2]","Y":"π^2/8","Z":"π^2/12"}},
 "96462":{"q":"Compute Γ(7/2) [gamma of 7 halves]."},
-"124943":{"al":"1) is bottom, 2) is top"},
+"124943":{"q":"Your bonus will be visual. Consider the following profile of the beach face. Answer the following two questions regarding the image: 1. Identify which profile, top or bottom, is representative of the beach face in the winter. 2. Suppose an atmospheric ridge aloft persists for days offshore of the beach. Would that push the beach towards the top or bottom profile?","al":"1) is bottom, 2) is top"},
 "124946":{"q":"Your bonus will be visual. Consider the images of two rocks shown in front of you. Given that these rocks are different forms of sandstone, answer the following two questions regarding the images: 1. Which rock, is more likely to form in high energy environments? 2. Which rock is more likely to be used as a material in heavy construction?","al":"1) is Rock two, 2) is Rock one"}
 }

@@ -162,7 +162,7 @@
 "7176":{"al":"LACHRYMAL [NR] GLAND"},
 "7177":{"al":"Z) AUXIN [DB]"},
 "7178":{"al":"PRECESSION [NR]"},
-"7179":{"al":"W) MORE THAN HALF OF ALL STARS ARE MEMBERS OF BINARY STAR SYSTEMS [DB]"},
+"7179":{"c":{"W":"More than half of all stars are members of binary star systems","X":"Kepler’s third law of orbital motion can be used to determine the mass of extrasolar binaries","Y":"Binary stars that orbit so close to each other that they are not visible individually are called visual binary systems","Z":"A light curve graph is often used by astronomers to predict the age of an eclipsing binary system"},"al":"W) MORE THAN HALF OF ALL STARS ARE MEMBERS OF BINARY STAR SYSTEMS [DB]"},
 "7180":{"q":"How many real roots does the function f of x equals 2 x squared plus 6 x minus 4 have?","al":"Y) 2 [NR]"},
 "7181":{"al":"APOTHEM [NR]"},
 "7182":{"al":"1 [CD]"},

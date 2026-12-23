@@ -28,8 +28,5 @@
 {"i":70645,"s":"math","f":"SA","qt":"tossup","n":14,"q":"If two of the roots of the cubic polynomial x^3 + ax^2 + bx + c = 0 are 1 and -1, then what is the value of b?","a":{"t":"-1"},"x":"Also asked in this set, where it is played (question 10589)","pg":15},
 {"i":10590,"s":"math","f":"SA","qt":"bonus","n":14,"q":"What is the partial derivative with respect to y of y ln (xyz)?","a":{"t":"ln(xyz) + 1"},"x":"Also asked in this set, where it is played (question 70646)","pg":15},
 {"i":70648,"s":"math","f":"SA","qt":"bonus","n":20,"q":"What is the remainder when 2^2023 is divided by 17?","a":{"t":"9"},"x":"Also asked in this set, where it is played (question 10602)","pg":21}
-]},
-{"rl": "Ignis_DE9", "r": 14, "u": "https://lebot.djiang.xyz/packets/IGNIS%202022/Ignis_DE9.pdf","q":[
-{"i":10646,"s":"phys","f":"SA","qt":"bonus","n":18,"q":"A four kilogram ball of radius 0.25 meters is attached to one end of a string, while the other end of the string is connected to the top of a five meter pole. What is the moment of inertia of the ball about the pole, in kilogram meters squared?","a":{"t":"1.1"},"pg":19,"x":"The string length (distance of the ball from the pole) is not given, so the moment of inertia cannot be found"}
 ]}
 ]

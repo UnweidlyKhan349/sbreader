@@ -282,7 +282,7 @@
 "19744":{"al":"Y--BABOONS"},
 "19745":{"al":"Z--ARMS THAT ROTATE IN CIRCLES."},
 "19746":{"al":"Y--VOYAGER II"},
-"19747":{"c":{"W":"it may have been a moon of Neptune that escaped.","X":"it formed near Earth and moved outward.","Y":"it is too close to the inner planets.","Z":"none of the above"},"al":"W--IT MAY HAVE BEEN A MOON OF NEPTUNE THAT ESCAPED."},
+"19747":{"q":"Pluto is different from the other outer planets because","c":{"W":"it may have been a moon of Neptune that escaped.","X":"it formed near Earth and moved outward.","Y":"it is too close to the inner planets.","Z":"none of the above"},"al":"W--IT MAY HAVE BEEN A MOON OF NEPTUNE THAT ESCAPED."},
 "19748":{"al":"W--INCREASES"},
 "19749":{"al":"X--20 METERS"},
 "19750":{"al":"W--COEFFICIENT FOR EACH REACTANT."},

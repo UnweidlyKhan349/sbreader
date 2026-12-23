@@ -1,12 +1,6 @@
 [
-{"rl": "RR8", "r": 8, "u": "https://lebot.djiang.xyz/packets/NSBA1/RR8.pdf","q":[
-{"i":21771,"s":"phys","f":"SA","qt":"bonus","n":7,"q":"In a coaxial cable, the inner conductor has radius 1 meter and the outer conductor has radius 2 meters, and they have currents of 5 and 4 amperes, respectively. If both currents have the same direction, then what is the ratio of the strength of the magnetic field outside the cable to that between the two conductors?","a":{"t":"7/5"},"pg":3,"x":"Ratio of fields outside to between the conductors depends on the distances chosen, and 7/5 does not match the enclosed-current ratio 9/5"}
-]},
 {"rl": "RR10", "r": 10, "u": "https://lebot.djiang.xyz/packets/NSBA1/RR10.pdf","q":[
 {"i":21459,"s":"math","f":"SA","qt":"bonus","n":21,"q":"Congratulations! You successfully dealt with David’s bullshit. For 10 points, what is 17 + 44?","a":{"t":"61"},"pg":9,"x":"profanity in a joke filler line, not a real question"}
-]},
-{"rl": "RR11", "r": 11, "u": "https://lebot.djiang.xyz/packets/NSBA1/RR11.pdf","q":[
-{"i":21466,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"Identify all of the following 3 bacteria that would cause the release of interferons when infecting a human cell: 1) E coli; 2) M tuberculosis; 3) H Pylori.","a":{"t":"NONE"},"pg":1,"x":"Intracellular bacteria such as M tuberculosis do induce interferons, so NONE is not defensible."}
 ]},
 {"rl": "NSBA Combine", "r": 18, "u": "https://lebot.djiang.xyz/packets/NSBA1/NSBA%20Combine.pdf","q":[
 {"i":68936,"s":"math","f":"SA","qt":"tossup","n":null,"q":"What is the sum of the roots of the polynomial 4x^3 – 6x^2 + 9x + 17?","a":{"t":"3/2","ac":["1.5"]},"x":"Also asked in this set, where it is played (question 21261)","pg":5}
