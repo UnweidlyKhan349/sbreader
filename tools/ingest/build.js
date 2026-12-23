@@ -87,11 +87,28 @@ function similarity(a, b) {
   return n / Math.max(x.size, y.size);
 }
 // Bank questions of one packet -> index of the parsed record each comes from (or -1).
-function match(questions, parsed) {
+// `prev` (optional) holds each question's record from the corrections already
+// written: it's kept while that record is still the same kind (tossup or
+// bonus) and has the same number in the packet, or shares some wording or
+// the answer with the question, so a
+// question reworded in the bank (spoken math written in notation, December
+// 20, 2026) stays linked to its packet instead of being matched afresh by its
+// new wording, which lost or mixed up 95 links.
+function match(questions, parsed, prev) {
   const used = new Set();
   const out = questions.map(() => -1);
   if (parsed.length === 1 && questions.length === 1) return [0];
+  const answer = (x) => String((x.a && x.a.t) || '').toLowerCase().replace(/[^a-z0-9]+/g, '');
+  if (prev) {
+    questions.forEach((q, i) => {
+      const j = prev[i];
+      const p = j >= 0 ? parsed[j] : null;
+      if (!p || used.has(j) || p.qt !== q.qt) return;
+      if ((q.n != null && p.n === q.n) || similarity(q.q, p.q) >= 0.15 || (answer(q) && answer(q) === answer(p))) { out[i] = j; used.add(j); }
+    });
+  }
   questions.forEach((q, i) => {
+    if (out[i] >= 0) return;
     const same = parsed.map((p, j) => j).filter((j) => !used.has(j) && parsed[j].qt === q.qt && parsed[j].n === q.n && q.n != null);
     const best = same.sort((a, b) => similarity(q.q, parsed[b].q) - similarity(q.q, parsed[a].q))[0];
     if (best != null && similarity(q.q, parsed[best].q) >= 0.3) { out[i] = best; used.add(best); }
@@ -208,9 +225,11 @@ function main() {
     for (const t of sources) {
       const packets = current.get(t.slug);
       if (!packets || packets.length !== t.packets.length) throw new Error(`${t.slug}: sources.json is out of date (run node tools/ingest/sources.js)`);
+      const old = fs.existsSync(correctionsFile(t.slug)) ? readJson(correctionsFile(t.slug)) : null;
       const entries = packets.map((p, j) => {
         const parsed = parsedFor(t.packets[j].u).map((x, index) => ({ ...x, index }));
-        const m = match(p.q, parsed);
+        const before = old && old[j] ? new Map(old[j].map((e) => [e.i, e.m])) : null;
+        const m = match(p.q, parsed, before && p.q.map((q) => (before.has(q.i) ? before.get(q.i) : -1)));
         return p.q.map((q, k) => {
           const parsedRec = m[k] >= 0 ? parsed[m[k]] : null;
           const e = correction(q, parsedRec);

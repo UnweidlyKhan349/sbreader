@@ -21,12 +21,13 @@
 {"i":22148,"m":20},
 {"i":22150,"m":22,"set":{"s":"phys"}},
 {"i":22151,"m":24,"set":{"a.t":"It inhibits ATP production by binding to cytochromes in the mitochondrial electron transport chain"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":22149,"m":21,"set":{"q":"A positive integer x has exactly two distinct prime factors, neither of which is 3, 7, or 11. If 7x^2 has 70 factors, how many factors does 99x^3 have?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22152,"m":25,"set":{"a.ax":["etbr"]}},
 {"i":22153,"m":26,"set":{"c.W":"CoCl6^(3-)","c.X":"Co(H2O)6^(3-)","c.Y":"Co(CN)6^(4-)","c.Z":"Co(NH3)6^(3+)","a.t":"CoCl6^(3-)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22154,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22155,"m":28},
 {"i":22156,"m":29,"set":{"a.ax":["900 m"]}},
-{"i":22157,"m":30},
+{"i":22157,"m":30,"set":{"q":"A rocket is launched vertically upward from the ground with an initial velocity of 230 m/s. Assuming g = 10 m/s^2, calculate the maximum height (in meters) it will reach before falling back to the ground."}},
 {"i":22158,"m":31},
 {"i":22159,"m":32},
 {"i":22160,"m":33},
@@ -91,6 +92,7 @@
 {"i":22218,"m":20,"set":{"a.t":"1568"}},
 {"i":22219,"m":22,"set":{"s":"chem"}},
 {"i":22221,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":22220,"m":23,"set":{"s":"math","f":"MC","q":"Researchers are looking at the Fox-Wolfram Moment of jet production in relativistic heavy ion collisions and finding that these jets result in a normally distributed output. Which of the following is NOT a property of the standard normal distribution:","c":true,"c.W":"The total area under the curve is 1","c.X":"It is bell shaped","c.Y":"It has a mean of 1","c.Z":"95% of the data lies between 2 standard deviations from the mean","a.t":"It has a mean of 1","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":22222,"m":25,"set":{"a.ax":["hydrogen bonding","h bonds"]}},
 {"i":22223,"m":26},
 {"i":22224,"m":27,"set":{"a.ax":["boltzmann constant and avogadro constant","kb and na"]}},
@@ -106,7 +108,7 @@
 {"i":22233,"m":0},
 {"i":22234,"m":1},
 {"i":22235,"m":2,"set":{"a.t":"200 JOULES"}},
-{"i":22236,"m":3,"set":{"q":"What is the standard reduction potential of an electrochemical cell with copper anode and silver cathode if the standard reduction potential of Cu^(2+) to Cu is 0.34 V and the standard reduction potential of Ag^+ to Ag is 0.80 V?","a.t":"0.46"}},
+{"i":22236,"m":3,"set":{"q":"What is the standard reduction potential of an electrochemical cell with copper anode and silver cathode if the standard reduction potential of Cu^(2+) to Cu is 0.34 V and the standard reduction potential of Ag^+ to Ag is 0.80 V?","a.ac":["0.46"]}},
 {"i":22237,"m":4,"set":{"a.ax":["listric fault"]}},
 {"i":22238,"m":5,"set":{"a.t":"Tombolo","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22239,"m":6},
@@ -142,7 +144,7 @@
 {"i":22269,"m":0},
 {"i":22270,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22271,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":22272,"m":3,"set":{"a.t":"7/2"}},
+{"i":22272,"m":3,"set":{"a.ac":["7/2"]}},
 {"i":22273,"m":4,"set":{"a.t":"24°"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22274,"m":5,"set":{"a.ax":["sungrazing comets","sungrazing comet"]}},
 {"i":22275,"m":6},
@@ -216,6 +218,7 @@
 {"i":22344,"m":3},
 {"i":22345,"m":4,"set":{"a.ax":["critical angle of repose"]}},
 {"i":22347,"m":6,"set":{"c.W":"10^-43 seconds","c.X":"10^-24 seconds","c.Y":"10^-12 seconds","c.Z":"10^-3 seconds","a.t":"10^-12 seconds"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":22346,"m":5,"set":{"q":"To two significant figures, what is the incident stellar flux, in watts per square meter, of a star of 5 solar luminosities at a distance of 9.8 × 10^10 meters, given that the Sun's luminosity is 3.8 × 10^26 watts?","a.t":"16,000"}},
 {"i":22348,"m":7},
 {"i":22349,"m":8,"set":{"q":"If an ellipse has equation (x−2)^2/144 + (y−3)^2/25 = 1, what is the distance between its two foci?","c.W":"2√17","c.X":"2√119","c.Y":"4√17","c.Z":"4√119","a.t":"2√119","pg":2},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22350,"m":9,"set":{"q":"The rate at which Oscar types his words in his codeforces contest at time t minutes after starting can be modeled by the equation R(t) = 30πsin^(3)(πt) + 1. If Oscar begins programming with zero words typed, how many words will be present after 3 minutes?"}},
@@ -268,5 +271,7 @@
 [
 {"i":71075,"m":21,"set":{"q":"What is the value of (√2 + i√2)^3?","a.t":"−4√2 + 4√2 i","a.ax":["-4√2 + 4i√2"]}}],
 [
-{"i":126640,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":19,"q":"What is the sum from n = 0 to infinity of 3(1/4)^n?","a":true,"a.t":"4"},"order":["qt","n","s","f","q","a"]}]
+{"i":126640,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":19,"q":"What is the sum from n = 0 to infinity of 3(1/4)^n?","a":true,"a.t":"4","pg":3},"order":["qt","n","s","f","q","a","pg"]}],
+[
+{"i":22326,"m":21,"set":{"q":"What is the value of (√2 + i√2)^3?","a.t":"−4√2 + 4√2 i","a.ax":["4√2 (−1 + i)"]}}]
 ]

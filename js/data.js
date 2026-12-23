@@ -129,6 +129,10 @@
     return fixSpacedApostrophes(fixSpacedHyphens(stripPronunciation(s)));
   }
 
+  // The same for the packet's own wording (applyPacketWording), whose
+  // pronunciation guides are shown.
+  const packetText = (s) => fixSpacedApostrophes(fixSpacedHyphens(s || '')).trim();
+
   // There's no real LaTeX markup anywhere in the bank (no \frac, \sqrt or
   // similar commands; the "$" signs that appear are prices). What questions DO
   // sometimes have is plain-text "^" and "_" exponent/subscript notation
@@ -175,28 +179,42 @@
     return (s == null ? '' : String(s)).replace(/[&<>"']/g, (c) => HTML_ESCAPES[c]);
   }
   // Parenthesized groups can nest ("2^(2^(2^2))", "n^(1/ln(n))"), which a
-  // single regex can't match, so they're found by paren counting and the
-  // inside is rendered recursively. An unbalanced group is left as text.
-  // LaTeX-style braces ("e^{-x}") are grouped the same way.
+  // single regex can't match, so each bracket is paired with its closing one
+  // by counting (round and curly brackets separately), and the groups are
+  // opened and closed in one pass. An unbalanced group is left as text.
+  // LaTeX-style braces ("e^{-x}") are grouped the same way. (It went into
+  // each group by calling itself until December 16, 2026: thousands of
+  // nested groups, which only a hostile Multiplayer room could send, ran out
+  // of stack, and thousands of unclosed ones took seconds.)
   const GROUP_CLOSE = { '(': ')', '{': '}' };
   function renderParenGroups(s) {
+    // closeAt[k]: where the bracket opened at k is closed (-1: never).
+    const closeAt = new Int32Array(s.length).fill(-1);
+    const open = { '(': [], '{': [] };
+    for (let k = 0; k < s.length; k++) {
+      const c = s[k];
+      if (c === '(' || c === '{') open[c].push(k);
+      else if (c === ')' || c === '}') {
+        const st = open[c === ')' ? '(' : '{'];
+        if (st.length) closeAt[st.pop()] = k;
+      }
+    }
     let out = '';
+    const groups = []; // the groups open here: { end, tag }
     let i = 0;
     while (i < s.length) {
+      const top = groups[groups.length - 1];
+      if (top && i === top.end) { out += `</${top.tag}>`; groups.pop(); i++; continue; }
       const c = s[i];
       const openCh = s[i + 1];
       if ((c === '^' || c === '_') && GROUP_CLOSE[openCh] && s[i - 1] !== c) {
-        const closeCh = GROUP_CLOSE[openCh];
-        let depth = 0;
-        let j = i + 1;
-        for (; j < s.length; j++) {
-          if (s[j] === openCh) depth++;
-          else if (s[j] === closeCh && --depth === 0) break;
-        }
-        if (j < s.length) {
+        const j = closeAt[i + 1];
+        // (A bracket closed only past the group it's in is unbalanced there.)
+        if (j > i && (!top || j < top.end)) {
           const tag = c === '^' ? 'sup' : 'sub';
-          out += `<${tag}>` + renderParenGroups(s.slice(i + 2, j)) + `</${tag}>`;
-          i = j + 1;
+          out += `<${tag}>`;
+          groups.push({ end: j, tag });
+          i += 2;
           continue;
         }
       }
@@ -345,6 +363,19 @@
     let s = 'Answer: ' + (letter ? `${escapeHtml(letter)}) ` : '') + renderMathHTML(typeof mainText === 'string' ? mainText : '');
     return s + altListsHTML(acceptList, rejectList);
   }
+  // A question on a set or packet page, after its header: the choices with
+  // the letters the packet prints (a) b) c) d) in some), and the answer line
+  // exactly as the packet prints it, writer's tag and notes included, where
+  // the packet could be read (December 22, 2026); else as Play shows it.
+  // js/set-pages.js and tools/build-pages.js both use these.
+  SBData.packetChoicesHTML = function (q) {
+    const letters = ['W', 'X', 'Y', 'Z'];
+    return letters.map((L, k) => (q.choices[L] ? `${escapeHtml((q.choiceLetters || letters)[k])}) ${renderMathHTML(q.choices[L])}` : '')).filter(Boolean).join('<br>');
+  };
+  SBData.packetAnswerHTML = function (q) {
+    const a = q.answer || {};
+    return 'ANSWER: ' + (a.line != null ? renderMathHTML(a.line) : answerLineHTML(answerDisplayText(q), a.letter, shownAccepts(a), a.reject).replace(/^Answer: /, ''));
+  };
   // " (ACCEPT: a, b) (DO NOT ACCEPT: c)", as packets print them (December
   // 13, 2026; it read "(also accept: a; b)" before). The answers are set
   // apart with commas, or with semicolons when one of them has a comma of
@@ -412,7 +443,9 @@
     }
     return depth;
   }
-  function splitNumberedStatements(text) {
+  // keepPunctuation: the packet pages break the lines but keep the ";" or
+  // "and" printed between the statements (December 22, 2026).
+  function splitNumberedStatements(text, keepPunctuation) {
     if (!text || !/[).]/.test(text)) return text;
     const keep = [];
     MARKER_STYLES.forEach((style) => {
@@ -439,7 +472,7 @@
     keep.forEach((mk) => {
       if (mk.at < from) return; // overlaps a marker already used
       let before = text.slice(from, mk.at).replace(/\s+$/, '');
-      before = before.replace(/[\s;,]*\b(?:and|or)$/i, '').replace(/[;,:]$/, '').replace(/\s+$/, '');
+      if (!keepPunctuation) before = before.replace(/[\s;,]*\b(?:and|or)$/i, '').replace(/[;,:]$/, '').replace(/\s+$/, '');
       out += before + (before || out ? '\n' : '');
       from = mk.at;
     });
@@ -452,9 +485,12 @@
   SBData.questionTextHTML = questionTextHTML;
 
   // The header line alone ("TOSS-UP Physics Short Answer" and a newline).
+  // On the set and packet pages a question carries packetSubject, the
+  // subject its packet prints when the bank files it under another
+  // (SBData.loadPacketSubjects), and the header shows that.
   function readoutHeaderHTML(q) {
     const kind = isVisualBonus(q) ? 'VISUAL BONUS' : q.qtype === 'bonus' ? 'BONUS' : 'TOSS-UP';
-    return `<span class="fw-semibold">${kind}</span> ${escapeHtml(subjectLabel(q.subject))} <i>${escapeHtml(FORMAT_LABELS[q.format] || q.format || '')}</i>\n`;
+    return `<span class="fw-semibold">${kind}</span> ${escapeHtml(q.packetSubject || subjectLabel(q.subject))} <i>${escapeHtml(FORMAT_LABELS[q.format] || q.format || '')}</i>\n`;
   }
   SBData.readoutHeaderHTML = readoutHeaderHTML;
   function readoutHTML(q) {
@@ -462,6 +498,8 @@
   }
 
   SBData.readoutHTML = readoutHTML;
+  // The same on a set or packet page, its punctuation as printed.
+  SBData.packetReadoutHTML = (q) => readoutHeaderHTML(q) + renderMathHTML(splitNumberedStatements(q.question || '', true));
   function qtypeTagClass(q) { return 'tag qtype-' + q.qtype + (isVisualBonus(q) ? ' visual' : ''); }
   SBData.qtypeLabel = qtypeLabel;
   SBData.qtypeTagClass = qtypeTagClass;
@@ -958,15 +996,26 @@
 
   // A file that couldn't be fetched at all (no connection, and not saved on
   // this device) fails with err.offline set; one the server refused, with
-  // its HTTP status.
-  function fetchJson(url, init) {
+  // its HTTP status. A dropped connection, a busy server (429, 5xx) or a file
+  // that came back cut short is asked for again, half a second and then a
+  // second and a half later (since December 22, 2026).
+  const RETRY_MS = [500, 1500];
+  function fetchJson(url, init, tries = 0) {
     return fetch(url, init).catch((cause) => {
       const err = new Error(`${url}: ${cause && cause.message ? cause.message : 'no connection'}`);
       err.offline = true;
       throw err;
     }).then((r) => {
-      if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`);
-      return r.json();
+      if (!r.ok) {
+        const err = new Error(`${url}: HTTP ${r.status}`);
+        err.final = r.status < 500 && r.status !== 429;
+        throw err;
+      }
+      return r.json().catch(() => { throw new Error(`${url} came back damaged. Check your connection and refresh the page.`); });
+    }).catch((err) => {
+      const known = err.offline && typeof navigator !== 'undefined' && navigator.onLine === false;
+      if (err.final || known || tries >= RETRY_MS.length || typeof window === 'undefined') throw err;
+      return new Promise((r) => setTimeout(r, RETRY_MS[tries])).then(() => fetchJson(url, init, tries + 1));
     });
   }
 
@@ -975,6 +1024,7 @@
   SBData.missingText = function () {
     const n = (SBData.missing || []).length;
     if (!n) return '';
+    if (SBData.missingRefused) return `. ${n} tournament${n === 1 ? '' : 's'} couldn't be loaded (refresh to try again)`;
     return `. ${n} tournament${n === 1 ? " isn't" : "s aren't"} saved on this device (reconnect and refresh to add ${n === 1 ? 'it' : 'them'})`;
   };
 
@@ -1059,19 +1109,22 @@
       })]));
     // A tournament whose file couldn't be fetched at all (offline, and the
     // download was cut short the last time) is left out, so the page works
-    // with what's saved: SBData.missing names them. Only when none arrived,
-    // or the server refused one, does the load fail.
+    // with what's saved: SBData.missing names them. So is one the server
+    // refused or sent damaged (since December 22, 2026; until then one bad
+    // file of 117 stopped Play and the Database altogether). Only when none
+    // arrived does the load fail.
     const missing = [];
-    let offlineErr = null;
+    let firstErr = null, refused = false;
     return Promise.all(tournaments.map((t) => fetched.get(t.slug).catch((err) => {
-      if (!err.offline) throw err;
+      if (!err.offline) refused = true;
       missing.push(t);
-      offlineErr = err;
+      firstErr = firstErr || err;
       return null;
     })))
       .then((parts) => {
-        if (missing.length && missing.length === tournaments.length) throw offlineErr;
+        if (missing.length && missing.length === tournaments.length) throw firstErr;
         SBData.missing = missing;
+        SBData.missingRefused = refused;
         parts = parts.filter(Boolean);
         SBData.questions = [].concat(...parts);
         SBData.byId = new Map(SBData.questions.map((q) => [q.id, q]));
@@ -1099,9 +1152,10 @@
   // a tournament with none.
   SBData.loadRemoved = function (t) {
     if (!t || !t.removed) return Promise.resolve([]);
-    // (offline and not saved: the set list shows what is played)
+    // (offline and not saved: the set list shows what is played; `failed`
+    // says so, for a built page, which keeps what it has)
     return fetchJson('data/removed/' + t.slug + '.json' + (t.rv ? '?v=' + t.rv : ''))
-      .then((packets) => expandRemoved(t, packets), () => []);
+      .then((packets) => expandRemoved(t, packets), () => Object.assign([], { failed: true }));
   };
   function expandRemoved(t, packets) {
     const reasons = new Map();
@@ -1109,6 +1163,58 @@
     return expandTournament(t, packets).map((q) => Object.assign(q, { removed: reasons.get(q.id) || 'Not played' }));
   }
   SBData.expandRemoved = expandRemoved;
+
+  // The subjects a tournament's packets print, as printed ("ERSC-91"),
+  // where the bank's name for it differs (data/packet-subjects/<slug>.json, written by
+  // tools/packet-subjects.js; December 20, 2026), set on each question as
+  // packetSubject, for the set and packet pages, which follow the packets.
+  // Play, Multiplayer and the Database show the bank's subject. Offline and
+  // not saved, the questions keep the bank's subject.
+  SBData.applyPacketSubjects = function (questions, labels) {
+    questions.forEach((q) => { if (labels && labels[q.id]) q.packetSubject = labels[q.id]; });
+    return questions;
+  };
+  // The packet's wording where the bank changed a question's words (its
+  // math written in notation, a slip reworded), for the set and packet
+  // pages, which always show the packet's wording (data/packet-wording/
+  // <slug>.json, written by tools/packet-wording.js; December 21, 2026).
+  // Since December 22, 2026 it's everything the packet prints, for every
+  // question whose packet could be read: writers' tags, notes, capitals.
+  // Each entry holds only what differs: q (the question), c (the choices, or
+  // null if the packet gives none), cl (the choices' printed letters, "abcd"),
+  // al (the whole answer line), or without al l (the key's letter), t (the
+  // key), ac (the accepts shown) and rj (the rejects). The set pages' question objects are their own, so Play and the
+  // Database never see it.
+  SBData.applyPacketWording = function (questions, wording) {
+    if (!wording) return;
+    questions.forEach((q) => {
+      const w = wording[q.id];
+      if (!w) return;
+      if (w.q != null) q.question = packetText(w.q);
+      // c is null where the bank's question has choices the packet's doesn't.
+      if (w.c !== undefined) {
+        q.choices = w.c && { W: packetText(w.c.W), X: packetText(w.c.X), Y: packetText(w.c.Y), Z: packetText(w.c.Z) };
+        q.format = w.c ? 'MC' : 'SA';
+      }
+      if (w.cl) q.choiceLetters = w.cl;
+      const a = { ...q.answer };
+      if (!q.choices) delete a.letter;
+      if (w.al != null) a.line = w.al;
+      if (w.l) { a.letter = w.l; a.text = q.choices ? q.choices[w.l] : a.text; }
+      if (w.t != null) a.text = stripTrailingWatermark(stripAuthorTag(packetText(w.t)));
+      if (w.ac) a.acceptShown = w.ac.map(packetText);
+      if (w.rj) a.reject = w.rj.map(packetText);
+      q.answer = a;
+    });
+  };
+  SBData.loadPacketWording = function (t) {
+    if (!t || !t.pw) return Promise.resolve({});
+    return fetchJson('data/packet-wording/' + t.slug + '.json?v=' + t.pw).then((x) => x || {}, () => null);
+  };
+  SBData.loadPacketSubjects = function (t) {
+    if (!t || !t.ps) return Promise.resolve({});
+    return fetchJson('data/packet-subjects/' + t.slug + '.json?v=' + t.ps).then((x) => x || {}, () => null);
+  };
 
   SBData.loadSet = function (slug) {
     return SBData.loadMeta().then((meta) => {
@@ -1542,6 +1648,25 @@
     idle(step);
   };
 
+  // The same, for a search about to be made (a search link opened): resolves
+  // once every question's text is built, in slices of about 30 ms with a
+  // pause after each, so the page can still be scrolled and typed in. (In
+  // one go it froze a slow phone for about 5 seconds, until December 22, 2026.)
+  SBData.searchReady = function (type) {
+    const qs = SBData.questions || [];
+    let i = 0;
+    return new Promise((resolve) => {
+      const step = () => {
+        const until = performance.now() + 30;
+        while (i < qs.length && performance.now() < until) {
+          for (const end = Math.min(qs.length, i + 50); i < end; i++) searchText(qs[i], type);
+        }
+        if (i < qs.length) setTimeout(step); else resolve();
+      };
+      step();
+    });
+  };
+
   function toSetOrNull(v) {
     if (!v) return null;
     if (v instanceof Set) return v.size ? v : null;
@@ -1698,56 +1823,11 @@
   }
   SBData.shuffle = shuffle;
 
-  // Like shuffle(), but groups items by keyFn first and interleaves them by
-  // repeatedly picking a random *group* (not a random item) and taking a
-  // random item from within it. This gives every group roughly equal turns
-  // regardless of how many items it has, instead of a plain shuffle where a
-  // group with far more items dominates in proportion to its size. Once a
-  // group is exhausted it drops out, so only the smallest groups eventually
-  // run short.
-  function stratifiedShuffle(arr, keyFn) {
-    const groups = new Map();
-    arr.forEach((item) => {
-      const k = keyFn(item);
-      if (!groups.has(k)) groups.set(k, []);
-      groups.get(k).push(item);
-    });
-    const keys = [];
-    groups.forEach((list, k) => { groups.set(k, shuffle(list)); keys.push(k); });
-    const result = [];
-    while (keys.length) {
-      const idx = Math.floor(Math.random() * keys.length);
-      const k = keys[idx];
-      const list = groups.get(k);
-      result.push(list.pop());
-      if (list.length === 0) { keys.splice(idx, 1); groups.delete(k); }
-    }
-    return result;
-  }
-  SBData.stratifiedShuffle = stratifiedShuffle;
-
-  // Every item once, dealt round-robin across the groups (subjects): each
-  // round takes one item from every group still holding some, in a fresh
-  // random order, so the groups stay evenly mixed until the smaller ones
-  // run out. Nothing repeats: an earlier version refilled a group that ran
-  // out, so with 10 Math stars and 1 Biology star the Biology question came
-  // up five times and half the stars never did.
-  function stratifiedQueue(arr, keyFn) {
-    const groups = new Map();
-    arr.forEach((item) => {
-      const k = keyFn(item);
-      if (!groups.has(k)) groups.set(k, []);
-      groups.get(k).push(item);
-    });
-    const bags = [...groups.values()].map(shuffle);
-    const result = [];
-    while (bags.length) {
-      for (const bag of shuffle(bags)) result.push(bag.pop());
-      for (let i = bags.length - 1; i >= 0; i--) if (!bags[i].length) bags.splice(i, 1);
-    }
-    return result;
-  }
-  SBData.stratifiedQueue = stratifiedQueue;
+  // (stratifiedShuffle and stratifiedQueue, which dealt questions round-robin
+  // across the subjects so each subject came up as often as the others,
+  // were removed on December 20, 2026: Play and Multiplayer now draw each
+  // question at random from every question that matches, so a subject comes
+  // up as often as it has questions, and Energy is rare.)
 
   /* ---------------- Shared dual-handle round-range slider wiring ---------------- */
   // opts: { minInput, maxInput, fillEl, labelEl, maxRound, onChange(lo, hi) }
@@ -2105,7 +2185,10 @@
       search.value = '';
       applySearch();
       menu.classList.add('show');
-      caretBtn.classList.add('show');
+      // While it's open the label button keeps its dark outline, as QB
+      // Reader's does (December 17, 2026; until then the caret had it and
+      // the label went back to light grey when the mouse left it).
+      labelBtn.classList.add('show');
       labelBtn.setAttribute('aria-expanded', 'true');
       // Opens to the left from the caret, as QB Reader's does; to the right
       // if there isn't room on the left.
@@ -2118,7 +2201,7 @@
     }
     function closeMenu() {
       menu.classList.remove('show');
-      caretBtn.classList.remove('show');
+      labelBtn.classList.remove('show');
       labelBtn.setAttribute('aria-expanded', 'false');
     }
     // (Closed this way too when focus moves out of it: SBSite's closeDropdown.)

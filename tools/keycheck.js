@@ -12,7 +12,8 @@
      node tools/keycheck.js done   <dir> <n> [n...]       mark chunk n's ids as checked
 
    Files in <dir>: in_<n>.txt (one question per line), out_<n>.txt (an agent's
-   findings), fixes.txt (id|action|value, edited by hand as needed),
+   findings, subject moves `id|s|bio` included since December 20, 2026),
+   fixes.txt (id|action|value, edited by hand as needed),
    fixes.done (lines already applied). */
 const fs = require('fs');
 const path = require('path');
@@ -22,6 +23,7 @@ const ROOT = path.join(__dirname, '..');
 const CHECKED = path.join(ROOT, 'docs', 'audit', 'checked-ids.txt');
 const SCHOOL = new Set(['mira-loma-question-database', 'stuyvesant-question-bank', 'tycho-practice-rounds', 'evan-zhong-study-sets']);
 const pad = (n) => String(n).padStart(3, '0');
+const SUBJECTS = new Set(['bio', 'chem', 'phys', 'math', 'ess', 'energy']);
 
 function corpus() {
   const { loadCorpus } = require(path.join(ROOT, 'tests', 'helpers.js'));
@@ -114,12 +116,18 @@ const cmds = {
       if (!fs.existsSync(f)) { console.log('no findings file for chunk', n); continue; }
       for (const l of fs.readFileSync(f, 'utf8').split('\n')) {
         if (!l.trim()) continue;
-        const m = l.match(/^(\d+)\|(a|rm|q)\|(.*)$/);
+        const m = l.match(/^(\d+)\|(a|rm|q|s)\|(.*)$/);
         if (!m) { reject('BAD LINE', l); continue; }
         const id = +m[1], act = m[2], q = by.get(id);
         if (!q) { reject('NO SUCH ID', l); continue; }
         let fix;
         if (act === 'rm') fix = `${id}|rm|`;
+        else if (act === 's') {
+          const to = m[3].split('|')[0].trim().toLowerCase();
+          if (!SUBJECTS.has(to)) { reject('NOT A SUBJECT', l); continue; }
+          if (to === q.subject) { reject('SAME SUBJECT', l); continue; }
+          fix = `${id}|s|${to}`;
+        }
         else if (act === 'q') {
           const k = m[3].lastIndexOf(']|');
           let arr; try { arr = JSON.parse(k >= 0 ? m[3].slice(0, k + 1) : m[3]); } catch (e) { reject('BAD JSON', l); continue; }
@@ -163,7 +171,7 @@ const cmds = {
       const F = [], A = new Map(), N = [];
       const also = (q) => ((q.answer.accept || []).length ? ' | ALSO: ' + q.answer.accept.join('; ') : ' | ALSO: (none)');
       for (const l of fs.readFileSync(f, 'utf8').split('\n')) {
-        const m = l.match(/^(\d+)\|(a|rm|q|alt|not)\|(.*)$/);
+        const m = l.match(/^(\d+)\|(a|rm|q|s|alt|not)\|(.*)$/);
         if (!m) continue;
         const q = by.get(+m[1]);
         if (!q) continue;
@@ -177,9 +185,10 @@ const cmds = {
             }
           }
         } else {
+          if (m[2] === 's') { const to = m[3].split('|')[0].trim().toLowerCase(); if (!SUBJECTS.has(to) || to === q.subject) continue; }
           let want = 'rm', why = m[3];
           if (m[2] === 'q') { const k = m[3].lastIndexOf(']|'); want = 'q=' + (k >= 0 ? m[3].slice(0, k + 1) : m[3]); why = k >= 0 ? m[3].slice(k + 2) : ''; }
-          else if (m[2] === 'a') { const k = m[3].indexOf('|'); want = 'a=' + (k >= 0 ? m[3].slice(0, k) : m[3]); why = k >= 0 ? m[3].slice(k + 1) : ''; }
+          else if (m[2] === 'a' || m[2] === 's') { const k = m[3].indexOf('|'); want = m[2] + '=' + (k >= 0 ? m[3].slice(0, k) : m[3]).trim(); why = k >= 0 ? m[3].slice(k + 1) : ''; }
           else why = m[3].replace(/^\|/, '');
           F.push(`F | ${line(q).replace('ALSO ACCEPTED:', 'ALSO:')} | FINDING: ${want} | WHY: ${why}`);
         }
@@ -206,7 +215,9 @@ const cmds = {
       const F = new Map(), typed = new Map();
       for (const l of fs.readFileSync(vin, 'utf8').split('\n')) {
         const p = l.split(' | ');
-        if (p[0] === 'F') { const m = l.match(/ \| FINDING: (.*?) \| WHY: (.*)$/); F.set(+p[1], { want: m ? m[1] : '', why: m ? m[2].replace(/\|/g, '/').trim() : '', line: l, seen: false }); }
+        // A question can have a subject move beside a key or text finding, so
+        // each id holds its findings in order.
+        if (p[0] === 'F') { const m = l.match(/ \| FINDING: (.*?) \| WHY: (.*)$/); if (!F.has(+p[1])) F.set(+p[1], []); F.get(+p[1]).push({ want: m ? m[1] : '', why: m ? m[2].replace(/\|/g, '/').trim() : '', line: l, seen: false }); }
         if (p[0] === 'A' || p[0] === 'N') {
           const t = l.slice(l.lastIndexOf(' | TYPED: ') + 10).split(';;').map((x) => x.trim()).filter(Boolean);
           const key = p[0] + p[1]; typed.set(key, (typed.get(key) || []).concat(t));
@@ -218,12 +229,16 @@ const cmds = {
       const isList = (l) => /^\d+\|(?:ac|rj)\|/.test(l.trim());
       const keyChanged = new Set(), settled = new Set();
       for (const l of [...vlines.filter((x) => !isList(x)), ...vlines.filter(isList)]) {
-        const m = l.trim().match(/^(\d+)\|(a|rm|q|drop|rmac|ac|rj)\|(.*)$/);
+        const m = l.trim().match(/^(\d+)\|(a|rm|q|s|keep|drop|rmac|ac|rj)\|(.*)$/);
         if (!m) { if (l.trim()) c.bad++; continue; }
         const id = +m[1], act = m[2], val = m[3].trim(), q = by.get(id);
         if (!q) { c.bad++; continue; }
         let fix = null;
-        if ((act === 'ac' || act === 'rj') && F.has(id) && /^(?:a=|rm)/.test(F.get(id).want) && !settled.has(id)) { c.held = (c.held || 0) + 1; continue; }
+        // The finding this decision answers: a subject move for `s` (agreed) or `keep` (the
+        // subject stays), otherwise the first open key, removal or text finding.
+        const open = (F.get(id) || []).filter((x) => !x.seen);
+        const pick = () => (act === 's' || act === 'keep' ? open.find((x) => x.want.startsWith('s=')) : open.find((x) => !x.want.startsWith('s=')));
+        if ((act === 'ac' || act === 'rj') && (F.get(id) || []).some((x) => /^(?:a=|rm)/.test(x.want)) && !settled.has(id)) { c.held = (c.held || 0) + 1; continue; }
         if (act === 'ac' || act === 'rj') {
           const list = typed.get((act === 'ac' ? 'A' : 'N') + id) || [];
           const hit = list.find((t) => t === val) || list.find((t) => norm(t) === norm(val));
@@ -233,11 +248,13 @@ const cmds = {
           const hit = (q.answer.accept || []).find((t) => norm(t) === norm(val));
           if (!hit) { c.bad++; continue; }
           fix = `${id}|rmac|${hit}`; c.rmac++;
-          if (F.has(id)) F.get(id).seen = true;
+          const f = open.find((x) => !x.want.startsWith('s='));
+          if (f) f.seen = true;
         } else {
-          const f = F.get(id);
+          const f = pick();
           if (!f) { disp.push(`NEW (verifier only) ${l.trim()} || ${line(q)}`); c.disputed++; continue; }
           f.seen = true;
+          if (act === 'keep') { c.dropped++; continue; }
           if (act === 'drop') { c.dropped++; if (!/\bALSO\b|accept/i.test(f.line.split(' | WHY: ')[1] || '')) settled.add(id); continue; }
           const wantAct = f.want === 'rm' ? 'rm' : f.want[0];
           const wantVal = f.want === 'rm' ? '' : f.want.slice(2);
@@ -255,6 +272,9 @@ const cmds = {
             let x, y; try { x = JSON.parse(val); y = JSON.parse(wantVal); } catch (e) { agree = false; }
             agree = agree && Array.isArray(x) && Array.isArray(y) && x.length === 2 && x[0] === y[0] && norm(x[1]) === norm(y[1]) && q.question.includes(x[0]);
             if (agree) fix = `${id}|q|${JSON.stringify(y)}`;
+          } else if (agree && act === 's') {
+            agree = val.toLowerCase() === wantVal.trim().toLowerCase() && SUBJECTS.has(val.toLowerCase()) && val.toLowerCase() !== q.subject;
+            if (agree) fix = `${id}|s|${val.toLowerCase()}`;
           } else if (agree) fix = `${id}|rm|${f.why}`;
           // both readers say the question is wrong but not how to fix it: it goes
           if (!agree && (act === 'a' || act === 'rm') && (wantAct === 'a' || wantAct === 'rm')) {
@@ -269,7 +289,7 @@ const cmds = {
         }
         if (fix && !have.has(fix)) { out.push(fix); have.add(fix); }
       }
-      for (const [, f] of F) if (!f.seen) c.unanswered++;
+      for (const [, fs_] of F) for (const f of fs_) if (!f.seen) c.unanswered++;
     }
     if (out.length) fs.appendFileSync(fixes, out.join('\n') + '\n');
     if (disp.length) fs.appendFileSync(disputed, disp.join('\n') + '\n');
@@ -277,6 +297,7 @@ const cmds = {
   },
 
   // fixes.txt lines: id|rm|<why>   id|a|<new key or MC letter>   id|q|["old","new"] (in the question, or a choice)   id|ac|<extra accepted answer>
+  // id|s|<subject> (filed there through tools/subject-apply.js, which keeps data/subject-overrides.json in step)
   // A removed question isn't deleted: it moves to its tournament's
   // data/removed/<slug>.json with the reason (`x`), so the set list keeps it.
   apply(dir) {
@@ -286,7 +307,8 @@ const cmds = {
     let a = JSON.parse(fs.readFileSync(flat, 'utf8'));
     const done = new Set(fs.existsSync(doneFile) ? fs.readFileSync(doneFile, 'utf8').split('\n') : []);
     const by = new Map(a.map((r) => [r.i, r]));
-    const rm = new Map(); let n = 0, bad = 0;
+    const rm = new Map(); const moves = []; let n = 0, bad = 0;
+    const touched = new Set();   // the tournaments whose questions change
     for (const l of fs.readFileSync(fixes, 'utf8').split('\n')) {
       if (!l || l[0] === '#' || done.has(l)) continue;
       const i = l.indexOf('|'), j = l.indexOf('|', i + 1);
@@ -294,7 +316,10 @@ const cmds = {
       const fail = (why) => { bad++; console.log(why, l.slice(0, 140)); };
       if (!r) { fail('MISSING'); continue; }
       if (act === 'rm') rm.set(id, val.trim() || 'Wrong or unusable: a wrong key, broken text or no single right answer');
-      else if (act === 'a') {
+      else if (act === 's') {
+        if (!SUBJECTS.has(val.trim())) { fail('NOT A SUBJECT'); continue; }
+        moves.push({ id, to: val.trim() });
+      } else if (act === 'a') {
         if (r.f === 'MC') { if (!/^[WXYZ]$/.test(val) || !r.c[val]) { fail('BAD MC KEY'); continue; } r.a = { t: r.c[val], l: val }; }
         else { const o = { t: val }; if (r.a.rj) o.rj = r.a.rj; r.a = o; }   // old alternates went with the old key
       } else if (act === 'ac' || act === 'rj' || act === 'rmac') {
@@ -320,7 +345,7 @@ const cmds = {
           if (r.a.l === L) r.a.t = r.c[L];   // an MC key's text is its choice's
         }
       } else { fail('UNKNOWN ACTION'); continue; }
-      done.add(l); n++;
+      done.add(l); n++; touched.add(r.ts);
     }
     moveToRemoved(a.filter((r) => rm.has(r.i)).map((r) => ({ ...r, x: rm.get(r.i) })));
     a = a.filter((r) => !rm.has(r.i));
@@ -328,6 +353,13 @@ const cmds = {
     fs.writeFileSync(doneFile, [...done].join('\n'));
     console.log(`applied ${n} (removed ${rm.size}), could not apply ${bad}; bank is ${a.length}`);
     run('node', ['tools/bank.js', 'pack', flat]);
+    const live = moves.filter((mv) => !rm.has(mv.id));
+    if (live.length) {
+      const mf = path.join(dir, 'subject-moves.json');
+      fs.writeFileSync(mf, JSON.stringify(live));
+      console.log('subjects:', run('node', ['tools/subject-apply.js', mf]).trim());
+      run('node', ['tools/bank.js', 'unpack', flat]);   // the flat copy below must carry the new subjects
+    }
     console.log(run('python3', ['tools/keycheck_sync.py']).trim());
     // A repaired practice-set question can become a word-for-word copy: remove it, with an alias to the kept one.
     const pairs = copies();
@@ -343,16 +375,29 @@ const cmds = {
       run('node', ['tools/bank.js', 'pack', flat]);
       console.log(run('python3', ['tools/keycheck_sync.py', ...pairs]).trim());
     }
+    // A question whose words changed keeps its packet's wording for the set
+    // pages (data/packet-wording/; December 21, 2026).
+    console.log(run('node', ['tools/packet-wording.js', 'record', '--uncommitted']).trim());
     run('node', ['tools/meta-counts.js']);
     console.log(run('python3', ['tools/doc-counts.py']).trim());
     // The rebuild-from-sources record (tools/ingest/) follows the bank: its
     // packet list and each question's differences from its parsed source.
     // (Only with the sources downloaded, tools/ingest/fetch.js and extract.js:
-    // without them every question would be recorded as kept whole.)
-    if (fs.existsSync(path.join(ROOT, '.ingest', 'text'))) {
+    // without them every question would be recorded as kept whole. Only the
+    // tournaments this apply changed are rebuilt, since a checkout often has
+    // only some tournaments' packets downloaded: rebuilding the rest would
+    // record their questions as kept whole too. Fixed December 17, 2026.)
+    for (const p of pairs) { const r = by.get(+p.split('=')[0]); if (r) touched.add(r.ts); }
+    const only = [...touched].filter(Boolean).sort();
+    if (only.length && fs.existsSync(path.join(ROOT, '.ingest', 'text'))) {
       run('node', ['tools/ingest/sources.js']);
-      console.log(run('node', ['tools/ingest/build.js', '--write-corrections']).trim().split('\n').pop());
-    } else console.log('tools/ingest corrections not refreshed: run fetch.js and extract.js, then build.js --write-corrections');
+      console.log(run('node', ['tools/ingest/build.js', '--write-corrections', '--only', only.join(',')]).trim().split('\n').pop());
+      console.log(`  (fetch.js and extract.js --only ${only.join(',')} first, if those packets aren't downloaded)`);
+      // The subjects the packets print, for the set pages, follow the bank's
+      // (a question moved or removed); then meta.json stamps them.
+      console.log(run('node', ['tools/packet-subjects.js']).trim());
+      run('node', ['tools/meta-counts.js']);
+    } else if (only.length) console.log(`tools/ingest corrections not refreshed: run fetch.js and extract.js, then build.js --write-corrections --only ${only.join(',')}`);
     run('node', ['tools/stamp-assets.js']);
     try { run('npm', ['test', '--silent']); console.log('npm test: pass'); }
     catch (e) { console.log('npm test: FAILED - run `npm test` and fix before committing'); process.exitCode = 1; }

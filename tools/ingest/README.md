@@ -4,6 +4,8 @@ The bank (`data/bank/`) can be rebuilt from the repository: the source packets a
 
 The original ingestion scripts (2025–2026) ran in a scratch directory and were never committed, so this is a new pipeline written in November 2026. It doesn't replay how each question was first ingested. It reads the same sources, and everything the sources alone don't give is recorded as a correction, question by question. That covers keys fixed by hand, notation evened out, questions merged, reworded or recategorized (see [docs/data-history.md](../../docs/data-history.md)), plus the ids and anything the parser gets wrong. The report says how much of the bank comes straight from the sources.
 
+**Wrong questions: try to fix them first** (the owner's rule, December 23, 2026): a question the pipeline reads wrong or garbled isn't left out until it has been read beside its original packet and a repair of its words, choices or key has been tried. See the README's Inclusion and duplicate policy, rule 1.
+
 ## Steps
 
 Needs Node 18+, `pdftotext` (poppler-utils: `apt-get install poppler-utils`) and network access. Downloads go to `.ingest/` (git-ignored, about 800 MB; the first fetch takes 20–30 minutes).
@@ -29,7 +31,7 @@ As of November 25, 2026 (106,366 questions, every source fetched): **45.0%** com
 | `corrections/<slug>.json` | One line per question, per packet, in bank order: `{"i": id, "m": parsed record (-1: none), "set": {field: value}, "del": [field], "order": [...]}`. Fields are top-level keys, or `a.t`, `a.l`, `a.ac`, `a.rj`, `c.W` … `c.Z`. |
 | `fetch.js` | Step 1. How each kind of link is fetched is in its header comment. |
 | `extract.js` | Step 2. |
-| `parse.js` | Packet text, and isobowl's and scibowldb's structured records, to question records. |
+| `parse.js` | Packet text, and isobowl's and scibowldb's structured records, to question records. Each record also has `ps`, the subject label as the packet prints it ("GENERAL SCIENCE", "BIOL"), which the bank doesn't take (`build.js` copies only the question fields) and `tools/packet-subjects.js` reads for the set pages, and `raw`, the question exactly as the file prints it (`{s, q, a, note, c, cl}`: subject, text, answer line, what's under it, choices and their letters), which `tools/packet-wording.js merge` reads for them. |
 | `build.js` | Step 3: matching, corrections, rebuilding, the report. |
 | `lib/` | Shared paths, a small zip reader for Office files, and a reader for old binary Word files (`doc.js`). |
 
@@ -47,7 +49,18 @@ node tools/ingest/fetch.js --only <slug> && node tools/ingest/extract.js
 node tools/ingest/build.js --write-corrections --only <slug>
 ```
 
-`--write-corrections` matches each question to its parsed record (same toss-up/bonus and number, else the closest wording), stores the differences, and checks that they rebuild the bank exactly before it finishes. A better parser means smaller corrections: after changing `parse.js`, rerun `--write-corrections` for every tournament and compare the report.
+For a new tournament, then write what its set and packet pages show, and check its links:
+
+```bash
+node tools/packet-wording.js merge report.json --only <slug>   # read the report: every place the words differ
+node tools/packet-subjects.js
+node tools/link-check.js --only <slug>                         # --write fixes the sure ones, --urls tries each address
+node tools/meta-counts.js
+```
+
+`tools/keycheck.js apply` writes the corrections for the tournaments it changed (with `--only`, since December 17, 2026: it used to rebuild every tournament, which records the questions of any tournament whose packets aren't downloaded as kept whole).
+
+`--write-corrections` matches each question to its parsed record (the record its corrections already name, while that's still the same toss-up/bonus with the same number, some shared wording or the same answer; else same toss-up/bonus and number, else the closest wording; since December 20, 2026, when writing 1,146 questions' spoken math in notation had cut or mixed up 95 links to their packets), stores the differences, and checks that they rebuild the bank exactly before it finishes. A better parser means smaller corrections: after changing `parse.js`, rerun `--write-corrections` for every tournament and compare the report.
 
 ## What can't be fetched
 

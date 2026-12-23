@@ -11,10 +11,8 @@
 {"i":46392,"m":8,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":86733,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":5,"q":"Shown in the figure is the cross-sectional area of a glacier. Answer the following two questions about this image: 1) What is the name of the location represented by the line with label A, the separation between the zone of ablation and the zone of accumulation? 2) Order the following 3 types of glacial ice by increasing air content: 1) Neve 2) Firn 3) Snow","a":true,"a.t":"1) Equilibrium line; 2) 2, 1, 3","a.ac":["equilibrium line altitude, 2,1,3"],"a.rj":["equilibrium line, 3 1 2"],"im":[{"f":"clash-2026-ms/86733.webp","w":1242,"h":572}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":46393,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46394,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":46395,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":7,"q":"What is (2 + i)(3 - 2i)?","a":true,"a.t":"8 - i"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":46394,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":46395,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":7,"q":"What is (2 + i)(3 - 2i)?","a":true,"a.t":"8 - i"},"order":["s","f","qt","n","q","a"]},
 {"i":86734,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":7,"q":"Shown in the image is an example of a 2-dimensional random walk, where any random orthogonal direction is taken at a time. Answer the following two questions about random walks: 1) Which of the following correctly describes the probability of returning to the origin on a random walk? W) You will always return to the origin on both 2- and 3-dimensional walks X) You will always return to the origin on a 2- but not 3-dimensional walk Y) You will always return to the origin on a 3- but not 2-dimensional walk Z) You will never return to the origin on both 2- and 3-dimensional walks 2) The distribution of probabilities of landing on a square after some number of moves follows a proportionality based on what other common mathematical structure?","a":true,"a.t":"1) X) You will always return to the origin on a 2- but not 3-dimensional walk; 2) Pascal's triangle","a.ac":["1) X; 2) Pascals triangle"],"im":[{"f":"clash-2026-ms/86734.webp","w":738,"h":778}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":46396,"m":14,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":86735,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":8,"q":"Shown in the image is a graph taken from a common set of first-order differential equations used in ecology. Using the graph, answer the following three questions about this image: 1) Identify the name of the differential equations used to create the graph. 2) Identify what quantity is represented by the blue solid line. 3) Identify what quantity is represented by the yellow dotted line","a":true,"a.t":"1) Lotka-Volterra; 2) Prey population; 3) Predator population","a.ac":["Prey population density","Prey population size","Predator population density","Predator population size","Lotka-Volterra equations; prey; predator"],"im":[{"f":"clash-2026-ms/86735.webp","w":1176,"h":930}]},"order":["s","f","qt","n","q","a","im"]},
@@ -24,10 +22,8 @@
 {"i":46400,"m":19,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46401,"m":20,"set":{"s":"energy"}},
 {"i":86736,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":11,"q":"Shown in the image is a pulley-and-mass system, with 2 blocks of mass M1 and M2, and a length S between the block of mass M1 and the pulley. Assuming no friction, answer the following two questions about this image: 1) Which of the following correctly describes the relation between M1 and M2 if the block of mass M2 is accelerating downward? W) M2 is larger than M1 X) M2 is equal to M1 Y) M2 is less than M1 Z) M2 is larger than, equal to, or less than M1 2) If M1 is 5 kilograms, and the block of mass M1 is accelerating down at 3 meters per second squared, calculate the magnitude of the work done by gravity on the block with mass M1 in terms of S as it travels to the pulley","a":true,"a.t":"1) Z) M2 is larger than, equal to, or less than M1; 2) 0","a.ac":["Z, 0 J"],"im":[{"f":"clash-2026-ms/86736.webp","w":994,"h":604}]},"order":["s","f","qt","n","q","a","im"]},
-{"i":46402,"m":22}],
-[
-{"i":46403,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":12,"q":"What is the remainder when 96! is divided by 97?","a":true,"a.t":"96"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":46402,"m":22},
+{"i":46403,"m":23,"set":{"q":"What is the remainder when 96! is divided by 97?"}},
 {"i":46404,"m":24},
 {"i":86737,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":13,"q":"Shown in the image is a karyotype of a baby with a specific chromosomal condition. Answer the following two questions about this karyotype: 1) What is the name of this condition? 2) Identify all of the following 3 specific phases of meiosis in which an error that occurred could have led to this condition: 1) Anaphase I 2) Prophase II 3) Anaphase II","a":true,"a.t":"1) Edward's syndrome; 2) 1 and 3","a.ac":["Trisomy 18"],"im":[{"f":"clash-2026-ms/86737.webp","w":1144,"h":856}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":46405,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -59,10 +55,8 @@
 {"i":46427,"m":8,"set":{"s":"energy"}},
 {"i":46428,"m":9,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46429,"m":10},
-{"i":46430,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":46431,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":7,"q":"What is 102 base 7 in base 10?","c":true,"c.W":"9","c.X":"51","c.Y":"99","c.Z":"102","a":true,"a.t":"51","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":46430,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":46431,"m":12,"set":{"q":"What is 102 base 7 in base 10?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46432,"m":13},
 {"i":46433,"m":14},
 {"i":46434,"m":15,"set":{"a.ax":["calvin-benson cycle","calvin benson cycle"]}},
@@ -115,10 +109,8 @@
 {"i":46480,"m":18},
 {"i":46481,"m":19,"set":{"a.ax":["M31"]}},
 {"i":46482,"m":20},
-{"i":46483,"m":21}],
-[
-{"i":46484,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":12,"q":"24 is what percent of 8?","a":true,"a.t":"300"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":46483,"m":21},
+{"i":46484,"m":22},
 {"i":46485,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46486,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46487,"m":25},
@@ -196,19 +188,18 @@
 {"i":46557,"m":9,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46558,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46559,"m":11,"set":{"a.ax":["electron holes"]}},
-{"i":46560,"m":12,"set":{"q":"Given that log base 10 of 2 is 0.301, how many digits are in 2^36?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":46560,"m":12,"set":{"q":"Given that log_10 2 is 0.301, how many digits are in 2^36?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46561,"m":13},
 {"i":46562,"m":14,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46563,"m":15},
 {"i":46564,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46565,"m":17},
 {"i":46566,"m":19,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":124968,"m":18,"set":{"c.W":"Oceanic-oceanic transform","c.Z":"Oceanic-continental divergent","a.t":"Oceanic-continental convergent","a.l":"X"},"order":["qt","n","s","f","q","c","a"]},
 {"i":46567,"m":20},
 {"i":46568,"m":21,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46569,"m":22,"set":{"q":"If A star B equals A times B minus 1, what is the value of 3 star (4 star 5)?"}}],
-[
-{"i":46570,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":12,"q":"Let f(x) = (x-2)^2 + 5 and g(x) = √x. What is f(g(4)) - g(f(4))?","a":true,"a.t":"2"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":46569,"m":22,"set":{"q":"If A star B = A × B − 1, what is the value of 3 star (4 star 5)?"}},
+{"i":46570,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":12,"q":"Let f(x) = (x-2)^2 + 5 and g(x) = √x. What is f(g(4)) - g(f(4))?","a":true,"a.t":"2"},"order":["s","f","qt","n","q","a"]},
 {"i":46571,"m":24},
 {"i":46572,"m":25,"set":{"a.ax":["central dogma of molecular biology"]}},
 {"i":46573,"m":26},
@@ -217,10 +208,8 @@
 {"i":46576,"m":29},
 {"i":46577,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46578,"m":31,"set":{"a.ax":["20 m/s"]}},
-{"i":46579,"m":32}],
-[
-{"i":46580,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":17,"q":"What is the period of the function f(x) = 2 sin(π/3*x + 4)?","c":true,"c.W":"π/2","c.X":"3","c.Y":"π","c.Z":"6","a":true,"a.t":"6","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":46579,"m":32},
+{"i":46580,"m":33,"set":{"q":"What is the period of the function f(x) = 2 sin(π/3*x + 4)?","c.W":"π/2","c.Y":"π"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46581,"m":34,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46582,"m":35,"set":{"c.W":"Mg^(2+)","c.X":"Fe^(2+)","c.Y":"Mn^(2+)","c.Z":"Zn^(2+)","a.t":"Mg^(2+)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46583,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -232,10 +221,8 @@
 {"i":46589,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":21,"q":"At the compensation depth, the pressure beneath mountain and normal crust are the same because of isostasy. Isostasy is an application of what physical principle?","a":true,"a.t":"Archimedes"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":46590,"m":0},
-{"i":46591,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":46592,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":2,"q":"At what x-coordinate does the function f(x) = 2x^2 - 8x + 6 reach a minimum?","a":true,"a.t":"2"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":46591,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":46592,"m":2,"set":{"q":"At what x-coordinate does the function f(x) = 2x^2 - 8x + 6 reach a minimum?"}},
 {"i":46593,"m":3,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46594,"m":4,"set":{"a.ax":["molecular oxygen"]}},
 {"i":46595,"m":5},
@@ -254,10 +241,8 @@
 {"i":46608,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46609,"m":19,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46610,"m":20},
-{"i":46611,"m":21}],
-[
-{"i":46612,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":12,"q":"The equation 6x^2 = 7y^2 + 41 is an example of which of the following conic sections?","c":true,"c.W":"Circle","c.X":"Ellipse","c.Y":"Hyperbola","c.Z":"Parabola","a":true,"a.t":"Hyperbola","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":46611,"m":21},
+{"i":46612,"m":22,"set":{"q":"The equation 6x^2 = 7y^2 + 41 is an example of which of the following conic sections?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46613,"m":23},
 {"i":46614,"m":24},
 {"i":46615,"m":25,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -267,10 +252,8 @@
 {"i":46619,"m":29,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46620,"m":30,"set":{"a.ax":["140 m/s"]}},
 {"i":46621,"m":31,"set":{"a.ax":["32 kg m^2"]}},
-{"i":46622,"m":32}],
-[
-{"i":46623,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":17,"q":"Which of the following is equivalent to e^(i*π/6)?","c":true,"c.W":"1/2 + i*√3/2","c.X":"1/2 - i*√3/2","c.Y":"√3/2 + i/2","c.Z":"√3/2 - i/2","a":true,"a.t":"√3/2 + i/2","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":46622,"m":32},
+{"i":46623,"m":33,"set":{"q":"Which of the following is equivalent to e^(i*π/6)?","c.W":"1/2 + i*√3/2","c.X":"1/2 - i*√3/2","c.Y":"√3/2 + i/2","c.Z":"√3/2 - i/2","a.t":"√3/2 + i/2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46624,"m":34,"set":{"a.ax":["termination codons"]}},
 {"i":46625,"m":35,"set":{"a.ax":["phalanx"]}},
 {"i":46626,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -297,10 +280,8 @@
 {"i":46646,"m":13},
 {"i":46647,"m":14,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46648,"m":15},
-{"i":46649,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":46650,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":9,"q":"Given that the Ka of acetic acid is 1.8 × 10^-5, what is the pH of 0.1 molar acetic acid to one significant figure?","c":true,"c.W":"2","c.X":"3","c.Y":"4","c.Z":"5","a":true,"a.t":"3","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":46649,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":46650,"m":17,"set":{"q":"Given that the Ka of acetic acid is 1.8 × 10^-5, what is the pH of 0.1 molar acetic acid to one significant figure?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46651,"m":18},
 {"i":46652,"m":19,"set":{"a.ax":["b horizon"]}},
 {"i":46653,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -372,10 +353,8 @@
 {"i":46718,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":21,"q":"If described using mineralogy terms, what type of luster would the cornea have?","a":true,"a.t":"Vitreous","a.ac":["Glassy"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":46719,"m":0,"set":{"a.ax":["quantum mechanical tunneling","barrier penetration"]}},
-{"i":46720,"m":1,"set":{"a.t":"8√3"}}],
-[
-{"i":46721,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":2,"q":"In line segment AB, point A has coordinates (3, -2), and the midpoint of AB has coordinates (-9, 4). What are the coordinates of B?","c":true,"c.W":"(-3, 1)","c.X":"(-6, 2)","c.Y":"(-21, 10)","c.Z":"(-27, -8)","a":true,"a.t":"(-21, 10)","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":46720,"m":1,"set":{"a.t":"8√3"}},
+{"i":46721,"m":2,"set":{"q":"In line segment AB, point A has coordinates (3, -2), and the midpoint of AB has coordinates (-9, 4). What are the coordinates of B?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46722,"m":3,"set":{"a.ax":["360 dollars"]}},
 {"i":46723,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46724,"m":5},
@@ -385,10 +364,8 @@
 {"i":46728,"m":9},
 {"i":46729,"m":10,"set":{"a.ax":["first power"]}},
 {"i":46730,"m":11},
-{"i":46731,"m":12,"set":{"q":"What are the dimensions of a matrix with 6 entries and first row 4, -2?","a.ax":["3x2","3 x 2","3 rows by 2 columns"],"a.rj":["2 by 3"]}}],
-[
-{"i":46732,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":7,"q":"What is the set of solutions to the inequality √(x - 6) < 3?","c":true,"c.W":"[6, 15]","c.X":"(6, 15]","c.Y":"[6, 15)","c.Z":"(6, 15)","a":true,"a.t":"[6, 15)","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":46731,"m":12,"set":{"q":"What are the dimensions of a matrix with 6 entries and first row 4, -2?","a.ax":["3x2","3 x 2","3 rows by 2 columns"],"a.rj":["2 by 3"]}},
+{"i":46732,"m":13,"set":{"q":"What is the set of solutions to the inequality √(x - 6) < 3?","c.W":"[6, 15]","c.X":"(6, 15]","c.Y":"[6, 15)","c.Z":"(6, 15)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46733,"m":14,"set":{"a.ax":["triploid endosperm"]}},
 {"i":46734,"m":15,"set":{"q":"In contrast to Osteichthyes that have bony skeletons, what class of fishes includes sharks and rays and possesses skeletons made of cartilage?","a.ac":["cartilaginous fishes","chondrichthyans"]}},
 {"i":46735,"m":16,"set":{"a.ax":["azeotropic mixture","minimum boiling azeotrope"]}},

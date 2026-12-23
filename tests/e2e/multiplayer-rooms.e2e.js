@@ -228,6 +228,12 @@ test('the owner gets the crown back on returning, from whoever runs the room by 
   await a.close(); // g carries the room on
   await g.waitForFunction(() => document.querySelectorAll('.mp-player-row:not(.offline)').length === 1, null, { timeout: 20000 });
   const back = await ctx.newPage(); // the owner's browser (its key is still stored)
+  // Its clock is an hour slow: the room's time is what's signed (the crown
+  // was lost when the clocks were over a minute apart until December 22, 2026).
+  await back.addInitScript(() => {
+    const D = Date;
+    window.Date = class extends D { constructor(...x) { if (x.length) super(...x); else super(D.now() - 3600000); } static now() { return D.now() - 3600000; } };
+  });
   await back.goto(`${server.url}multiplayer?room=${r}`, { waitUntil: 'networkidle' });
   await g.waitForFunction(() => document.querySelector('.mp-player-row:not(.offline) .mp-crown'), null, { timeout: 20000 });
   assert.deepStrictEqual(await crowned(g), [aName]);
@@ -682,6 +688,8 @@ test('the lobby\'s list updates live: a room shows up, goes private and empties 
       isPublic.forEach((pub, name) => { if (pub && !rooms.has(name)) rooms.set(name, 0); });
       return ok([...rooms].filter(([name]) => isPublic.get(name)).map(([name, n]) => ({ name, is_public: true, is_permanent: false, players: n, online: n })));
     }
+    // Active players and rooms, private ones included.
+    if (/\/rpc\/mp_totals/.test(url)) return ok([{ players: online.size, rooms: new Set([...online.keys()].map((k) => k.split('|')[0])).size }]);
     if (/\/rpc\/mp_room$|\/rpc\/mp_saved_settings|\/rpc\/mp_set_room/.test(url)) return ok(null);
     return route.abort();
   });
@@ -696,9 +704,17 @@ test('the lobby\'s list updates live: a room shows up, goes private and empties 
   const a = await joinRoom(ctx, server.url, r);
   await lobby.waitForSelector(link(r), quick);
   assert.strictEqual(await lobby.textContent('#activeSummary'), 'There is 1 active player in 1 active room.');
-  // Made private: off the list.
+  // Made private: off the list, but its player and the room still count
+  // as active (since December 21, 2026).
   await a.locator('label[for=mpTogglePublic]').click();
   await lobby.waitForSelector(link(r), { ...quick, state: 'detached' });
+  assert.strictEqual(await lobby.textContent('#activeSummary'), 'There is 1 active player in 1 active room.');
+  // Someone opens a private room: never listed, but counted at once.
+  const p = await joinRoom(ctx, server.url, `${room()}&private=true`);
+  await lobby.waitForFunction(() => document.getElementById('activeSummary').textContent === 'There are 2 active players in 2 active rooms.', null, quick);
+  await p.evaluate(() => window.dispatchEvent(new PageTransitionEvent('pagehide')));
+  await lobby.waitForFunction(() => document.getElementById('activeSummary').textContent === 'There is 1 active player in 1 active room.', null, quick);
+  await p.close();
   // Public again, then they leave: the room stays (empty), and nobody's online.
   await a.locator('label[for=mpTogglePublic]').click();
   await lobby.waitForSelector(link(r), quick);

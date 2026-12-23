@@ -5,6 +5,7 @@
 {"i":118063,"m":3,"set":{"q":"Once erythrocytes enter the blood in humans, it is estimated that they have an average lifetime of how many days?","c":true,"c.W":"10 days","c.X":"50 days","c.Y":"120 days","c.Z":"200 days","a.t":"120 days","a.l":"Y"}},
 {"i":118064,"m":5,"set":{"q":"What is the wavelength in millimeters of a sound wave whose frequency is 35 KILOHERTZ? Assume the speed of sound is 350 METERS PER SECOND.","c":true,"c.W":"100 millimeters","c.X":"1,000 millimeters","c.Y":"10 millimeters","c.Z":"1 millimeter","a.t":"10 millimeters","a.l":"Y"}},
 {"i":118065,"m":7,"set":{"q":"Absorption into the nucleus of an electron from the K shell is called \"electron capture\". When this happens to Ar-37, the product is:","c":true,"c.W":"Cl-37","c.X":"Cl-38","c.Y":"K-37","c.Z":"K-38","a.t":"Cl-37","a.l":"W"}},
+{"i":124978,"m":16,"set":{"q":"The energy of molecular motion in a gas appears in the form of:","c":true,"c.W":"friction","c.X":"nuclear energy","c.Y":"temperature","c.Z":"potential energy","a.t":"temperature","a.l":"Y"},"order":["qt","n","s","f","q","c","a"]},
 {"i":118066,"m":34},
 {"i":118067,"m":36,"set":{"q":"Which of the following pairs of German scientists discovered the atomic fission of uranium and set the stage for the nuclear age?","c":true,"c.W":"Hahn and Strassman","c.X":"Nernst and Planck","c.Y":"Ostwald and Heisenberg","c.Z":"Bohr and Einstein","a.t":"Hahn and Strassman","a.l":"W"}},
 {"i":118069,"m":42,"set":{"q":"When a wound occurs in humans, the platelets in the blood activate what substance which starts the clotting process?","c":true,"c.W":"adenosine","c.X":"histamine","c.Y":"lecithin","c.Z":"thrombin","a.t":"thrombin","a.l":"Z"}},
@@ -14,6 +15,7 @@
 {"i":118072,"m":34,"set":{"q":"In geological studies, arkose gets its reddish color from which of the following minerals?","c":true,"c.W":"orthoclase","c.X":"calcite","c.Y":"aragonite","c.Z":"quartz","a.t":"orthoclase","a.l":"W"}},
 {"i":124999,"m":42,"set":{"q":"In which of the following is the \"octet rule\" violated?","c":true,"c.W":"carbon dioxide","c.X":"ammonium ion","c.Y":"sulfate ion","c.Z":"nitrogen dioxide","a.t":"nitrogen dioxide","a.l":"Z"},"order":["qt","n","s","f","q","c","a"]}],
 [
+{"i":125006,"m":10,"set":{"q":"Which type of muscle has cells joined by intercalated discs into a functional syncytium?","c":true,"c.W":"skeletal","c.X":"cardiac","c.Y":"smooth","c.Z":"all of the above","a.t":"cardiac","a.l":"X"},"order":["qt","n","s","f","q","c","a"]},
 {"i":118073,"m":16,"set":{"q":"How is the atmospheric pressure of Mars as compared to the atmospheric pressure of the earth?","c":true,"c.W":"about the same as the earth's","c.X":"about 1/10th that of the earth's","c.Y":"about 1/200th that of the earth's","c.Z":"half as much as that of the earth's","a.t":"about 1/200th that of the earth's","a.l":"Y"}},
 {"i":118074,"m":21,"set":{"a.t":"C10H8"}},
 {"i":118075,"m":24,"set":{"q":"Which of these pairs is always found in granites?","c":true,"c.W":"muscovite and calcite","c.X":"quartz and orthoclase","c.Y":"hornblende and talc","c.Z":"augite and magnetite","a.t":"quartz and orthoclase","a.l":"X"}},

@@ -20,8 +20,8 @@
 <meta property="og:url" content="https://sbreader.org/multiplayer" />
 <meta name="twitter:card" content="summary" />
 <link rel="stylesheet" href="css/bootstrap.min.css?v=8f8173cb2d" />
-<link rel="stylesheet" href="css/style.css?v=43fcf31b3a" />
-<script src="js/site.js?v=01bcc94e12"></script>
+<link rel="stylesheet" href="css/style.css?v=a96ab896e8" />
+<script src="js/site.js?v=213801e8c2"></script>
 <link rel="preload" href="data/meta.json" as="fetch" crossorigin />
 <link rel="icon" href="favicon.ico" sizes="32x32" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -35,7 +35,7 @@
      nothing needs it until you join a room, so there it's fetched at low
      priority, behind the lobby's own files and the room list; a link
      straight into a room (?room= or ?lobby=) fetches it as Play does. -->
-<script src="js/data.js?v=0cfbf6de1b"></script>
+<script src="js/data.js?v=44d1e597bb"></script>
 <script>if (!/[?&](room|lobby)=/.test(location.search)) SBData.load({ lowPriority: true });</script>
 <!-- A link straight into a room (?room= or ?lobby=) shows the room at once,
      with "Connecting…", instead of the lobby first. -->
@@ -87,6 +87,7 @@
     </div>
   </div>
 </nav>
+<noscript><p class="container-xl mt-3">This page needs JavaScript, which is turned off in this browser.</p></noscript>
 <h1 class="visually-hidden" id="pageHeading">Multiplayer</h1>
 
 <!-- ============== LOBBY ============== -->
@@ -257,18 +258,18 @@
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js" integrity="sha384-nlUQ8ZqCbvStErob+biJNzSgltf6urV3VGqhfIfzhmg9RXmpeRm76ELw0pYnKlTR" crossorigin="anonymous"></script>
-<script src="js/answer-check.js?v=486d8da068"></script>
-<script src="js/reveal.js?v=385845fbfb"></script>
-<script src="js/peer.js?v=7b6d96e910"></script>
+<script src="js/answer-check.js?v=d1d0fb75a6"></script>
+<script src="js/reveal.js?v=3138bc564e"></script>
+<script src="js/peer.js?v=3a6e540d99"></script>
 <script src="js/names.js?v=f39814a576"></script>
-<script src="js/mp-rules.js?v=357a152600"></script>
+<script src="js/mp-rules.js?v=a9e53d6643"></script>
 <script src="js/config.js?v=d72942fd70"></script>
 <script src="js/account-core.js?v=aba60751ad"></script>
-<script src="js/account.js?v=7a5a8615d9"></script>
+<script src="js/account.js?v=fa11bc8849"></script>
 <script src="js/reports.js?v=2291585d93"></script>
 <script src="js/question-stats.js?v=8e8b07c891"></script>
-<script src="js/rooms.js?v=a1ec0af94d"></script>
+<script src="js/rooms.js?v=3e17ac435a"></script>
 <script src="js/play-common.js?v=fe39d6ee10"></script>
-<script src="js/multiplayer.js?v=647a7ad238"></script>
+<script src="js/multiplayer.js?v=976fb42392"></script>
 </body>
 </html>

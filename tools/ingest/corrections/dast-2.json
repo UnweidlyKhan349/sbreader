@@ -3,21 +3,23 @@
 {"i":39390,"m":7}],
 [
 {"i":39435,"m":7,"set":{"q":"Identify all of the following four statements that are TRUE concerning phonons, excitations of lattice energy. 1) The Einstein Model assumes that all vibrational nodes of a solid have the same frequency 2) The Debye model is a more accurate representation of phonons. 3) The heat capacitance of a 3D solid saturates to 3R at high temperatures. 4) The low temperature result of an Einstein solid is known as the Dulong-Petit Rule."}},
-{"i":39447,"m":21,"set":{"a.t":"7√19/19","a.ax":["7/sqrt(19)","7/√19"]}},
+{"i":39447,"m":21,"set":{"q":"Find the distance between the planes x - 3y + 3z = 8 and 2x - 6y + 6z = 2.","a.t":"7√19/19","a.ax":["7/sqrt(19)","7/√19"]}},
 {"i":39451,"m":25,"set":{"a.t":"√(1/(3-2O))","a.ax":["1/sqrt(3-2O)","(3-2O)^(-1/2)"]}},
 {"i":39461,"m":36,"set":{"q":"Which of the following is NOT a property that magnetic monopoles would have if they were allowed to exist in the universe?","c":true,"c.W":"Positive monopoles would attract negative charges","c.X":"The magnetic field from a monopole would vary to the distance to the -1","c.Y":"The divergence of the magnetic field produced would equal the density of magnetic charge times mu naught","c.Z":"The magnetic charge of the monopoles would have units of Webers","a.t":"The magnetic field from a monopole would vary to the distance to the -1","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":39632,"m":25,"set":{"q":"Give the expression for the indefinite integral of 2x times the sine of (x squared) times the cosine of (x squared) dx.","a.t":"(1/2)sin^2(x^2) + C"}}],
+{"i":39632,"m":25,"set":{"q":"Give the expression for ∫ 2x sin(x^2) cos(x^2) dx.","a.t":"(1/2)sin^2(x^2) + C"}}],
 [
-{"i":39710,"m":11,"set":{"a.t":"√10/2"}}],
+{"i":39710,"m":11,"set":{"a.t":"√10/2"}},
+{"i":39703,"m":4,"set":{"q":"Which of the following cells has the highest surface area to volume ratio?","c":true,"c.W":"Streptococcus","c.X":"Simple cuboidal epithelial cell","c.Y":"Neuron","c.Z":"Pseudostratified columnar cell","a.t":"STREPTOCOCCUS","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":39752,"m":7,"set":{"q":"What is the indefinite integral of sine of x times the square root of (1 plus tangent of x squared) with respect to x?","a.t":"-ln(|cos(x)|) + C"}},
-{"i":39761,"m":16}],
+{"i":39752,"m":7,"set":{"q":"What is ∫ sin(x) √(1 + tan^2(x)) dx?","a.t":"-ln(|cos(x)|) + C"}},
+{"i":39753,"m":8,"set":{"q":"Which of the following actions will double the gravitational binding energy of a spherical planet?","c":true,"c.W":"Doubling its mass","c.X":"Doubling its radius","c.Y":"Halving its mass","c.Z":"Halving its radius","a.t":"Halving its radius","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
+{"i":39761,"m":16,"set":{"q":"If f(x, y) = x^2 y, what is the partial derivative with respect to x of the partial derivative with respect to y of f plus the partial derivative with respect to y of the partial derivative with respect to x of f?"}}],
 [
-{"i":39803,"m":12,"set":{"a.t":"2√38"}}],
-[
-{"i":39821,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":16,"q":"Let F be a 3-D vector field such that F(x, y, z) = (y + z)i + (x - z)j + (y - x)k. Find the curl of F.","a":true,"a.t":"2i + 2j + 0k","a.ac":["<2, 2, 0>","(2, 2, 0)","2i + 2j"]},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":39803,"m":12,"set":{"q":"Line l can be parameterized as x = 2t, y = 3t + 2, and z = -5t + 8. In simplest radical form, what is the distance between the points on the line where t = 3 and where t = 5?","a.t":"2√38"}},
+{"i":39817,"m":27,"set":{"q":"Which of the following statements regarding hemoglobin oxygen dissociation curves is incorrect?","c":true,"c.W":"High CO2 concentrations lead to a right-shifted curve","c.X":"High 2,3-BPG concentrations lead to a right-shifted curve","c.Y":"Use of Fetal Hemoglobin leads to a right-shifted curve","c.Z":"High temperature leads to a right-shifted curve","a.t":"USE OF FETAL HEMOGLOBIN LEADS TO A RIGHT-SHIFTED CURVE","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
+{"i":39819,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":15,"q":"Which of the following statements regarding the acid-catalyzed ring-opening of epoxides is false?","c":true,"c.W":"Nucleophiles will preferentially attack a secondary carbon over a primary carbon","c.X":"When water is the nucleophile, sulfuric acid is a commonly used catalyst","c.Y":"The mechanism proceeds first through proton transfer and then via a nucleophilic substitution","c.Z":"There is stereochemical inversion about chiral centers","a":true,"a.t":"NUCLEOPHILES WILL PREFERENTIALLY ATTACK A SECONDARY CARBON OVER A PRIMARY CARBON","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
+{"i":39821,"m":31,"set":{"q":"Let F be a 3-D vector field such that F(x, y, z) = (y + z)i + (x - z)j + (y - x)k. Find the curl of F.","a.ac":["<2, 2, 0>","(2, 2, 0)","2i + 2j"]}},
 {"i":39823,"m":33},
 {"i":39829,"m":39,"set":{"a.t":"6.1 × 10^-6"}}]
 ]

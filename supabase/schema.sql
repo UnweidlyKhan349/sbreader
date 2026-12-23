@@ -42,6 +42,16 @@ create table if not exists public.user_settings (
   updated_at timestamptz not null default now()
 );
 
+-- How big one row may be (added December 22, 2026), so one account can't fill
+-- the project's storage. The site's own rows are far smaller. Rows saved
+-- before are left alone (not valid).
+alter table public.user_settings drop constraint if exists user_settings_size;
+alter table public.user_settings add constraint user_settings_size check (octet_length(data::text) <= 100000) not valid;
+alter table public.answers drop constraint if exists answers_size;
+alter table public.answers add constraint answers_size check (
+  char_length(coalesce(subject, '')) <= 40 and char_length(coalesce(qtype, '')) <= 40
+  and char_length(coalesce(format, '')) <= 40 and char_length(coalesce(tournament, '')) <= 200) not valid;
+
 alter table public.bookmarks enable row level security;
 alter table public.answers enable row level security;
 alter table public.user_settings enable row level security;
@@ -116,6 +126,7 @@ alter table public.mp_players enable row level security;
 -- it public or private. The tables can't be read or written directly any
 -- more; the site calls the three functions below, which:
 --   mp_list()        lists public rooms (never private ones) with counts
+--   mp_totals()      active players and rooms, private ones included (below)
 --   mp_roster(room)  a room's players, by its exact name (no secrets)
 --   mp_heartbeat(..) adds or updates this browser's own row; the server
 --                    sets last_seen, and a room's "permanent" flag follows
@@ -158,24 +169,20 @@ language sql stable set search_path = public as $$
   select (date_trunc('day', (now() at time zone 'UTC') - interval '8 hours') + interval '8 hours') at time zone 'UTC';
 $$;
 
-create or replace function public.mp_player_live(p public.mp_players)
-returns boolean
-language sql stable set search_path = public as $$
-  select p.last_seen >= mp_last_restart();
-$$;
-
-create or replace function public.mp_room_live(r public.mp_rooms)
-returns boolean
-language sql stable set search_path = public as $$
-  select r.is_permanent or r.updated_at >= mp_last_restart();
-$$;
+-- (Until December 22, 2026 two more functions asked this of one row at a
+-- time: mp_player_live and mp_room_live.)
+drop function if exists public.mp_player_live(public.mp_players);
+drop function if exists public.mp_room_live(public.mp_rooms);
 
 create or replace function public.mp_sweep()
 returns void
 language sql security definer set search_path = public as $$
-  delete from mp_rooms r where not mp_room_live(r);
-  delete from mp_players p where not mp_player_live(p);
-  delete from mp_room_settings s where s.saved_at < mp_last_restart();
+  -- (The time of the last restart is worked out once and the index on it
+  -- used, not once per row, since December 22, 2026: every heartbeat runs
+  -- this, and with a few thousand players it took tens of milliseconds.)
+  delete from mp_rooms where not is_permanent and updated_at < (select mp_last_restart());
+  delete from mp_players where last_seen < (select mp_last_restart());
+  delete from mp_room_settings where saved_at < (select mp_last_restart());
 $$;
 
 create or replace function public.mp_list()
@@ -184,8 +191,8 @@ language sql stable security definer set search_path = public as $$
   select r.name, r.is_public, r.is_permanent,
          count(p.pid)::integer,
          count(p.pid) filter (where p.last_seen > now() - interval '90 seconds')::integer
-  from mp_rooms r left join mp_players p on p.room = r.name and mp_player_live(p)
-  where r.is_public and mp_room_live(r)
+  from mp_rooms r left join mp_players p on p.room = r.name and p.last_seen >= (select mp_last_restart())
+  where r.is_public and (r.is_permanent or r.updated_at >= (select mp_last_restart()))
   group by r.name, r.is_public, r.is_permanent;
 $$;
 
@@ -197,7 +204,7 @@ returns table (pid text, username text, score integer, correct integer, incorrec
 language sql stable security definer set search_path = public as $$
   select p.pid, p.username, p.score, p.correct, p.incorrect, p.negs, p.cel_sum, p.cel_n, p.last_seen
   from mp_players p join mp_rooms r on r.name = p.room
-  where p.room = p_room and mp_room_live(r) and mp_player_live(p);
+  where p.room = p_room and (r.is_permanent or r.updated_at >= (select mp_last_restart())) and p.last_seen >= (select mp_last_restart());
 $$;
 
 -- The built-in rooms, by name (General and one per subject but Energy; see
@@ -275,8 +282,9 @@ begin
 end;
 $$;
 
-revoke all on function public.mp_last_restart(), public.mp_player_live(public.mp_players),
-  public.mp_room_live(public.mp_rooms), public.mp_sweep() from public;
+-- (From anon and authenticated by name too: Supabase gives both every new
+-- function by default.)
+revoke all on function public.mp_last_restart(), public.mp_sweep() from public, anon, authenticated;
 revoke all on function public.mp_list(), public.mp_roster(text),
   public.mp_heartbeat(text, boolean, text, text, text, integer, integer, integer, integer, real, integer, text) from public;
 grant execute on function public.mp_list(), public.mp_roster(text),
@@ -330,11 +338,25 @@ language sql stable security definer set search_path = public as $$
   select r.name, r.is_public, r.is_permanent,
          count(p.pid)::integer,
          count(p.pid) filter (where p.last_seen > now() - interval '90 seconds')::integer
-  from mp_rooms r left join mp_players p on p.room = r.name and mp_player_live(p)
+  from mp_rooms r left join mp_players p on p.room = r.name and p.last_seen >= (select mp_last_restart())
     and not coalesce((r.ban_times ->> p.pid)::bigint > (extract(epoch from now()) * 1000)::bigint - 1800000, false)
-  where r.is_public and mp_room_live(r)
+  where r.is_public and (r.is_permanent or r.updated_at >= (select mp_last_restart()))
   group by r.name, r.is_public, r.is_permanent;
 $$;
+-- The lobby's "N active players in M active rooms" counts every room,
+-- private ones too (since December 21, 2026; before, only the listed
+-- rooms): the players online now, and the rooms with at least one of them.
+-- Only the two numbers come back, never a private room's name.
+create or replace function public.mp_totals()
+returns table (players integer, rooms integer)
+language sql stable security definer set search_path = public as $$
+  select count(p.pid)::integer, count(distinct p.room)::integer
+  from mp_rooms r join mp_players p on p.room = r.name and p.last_seen >= (select mp_last_restart())
+    and not coalesce((r.ban_times ->> p.pid)::bigint > (extract(epoch from now()) * 1000)::bigint - 1800000, false)
+  where (r.is_permanent or r.updated_at >= (select mp_last_restart())) and p.last_seen > now() - interval '90 seconds';
+$$;
+revoke all on function public.mp_totals() from public;
+grant execute on function public.mp_totals() to anon, authenticated;
 -- Room settings were kept on mp_rooms for a day (November 15, 2026), and so
 -- went at the daily reset: what that column holds moves to mp_room_settings.
 do $$
@@ -363,8 +385,8 @@ language sql stable security definer set search_path = public as $$
         'pid', p.pid, 'username', p.username, 'score', p.score, 'correct', p.correct, 'incorrect', p.incorrect,
         'negs', p.negs, 'cel_sum', p.cel_sum, 'cel_n', p.cel_n, 'last_seen', p.last_seen,
         'peer', case when p.last_seen > now() - interval '90 seconds' then p.peer end))
-      from mp_players p where p.room = r.name and mp_player_live(p)), '[]'::jsonb))
-  from mp_rooms r where r.name = p_room and mp_room_live(r);
+      from mp_players p where p.room = r.name and p.last_seen >= (select mp_last_restart())), '[]'::jsonb))
+  from mp_rooms r where r.name = p_room and (r.is_permanent or r.updated_at >= (select mp_last_restart()));
 $$;
 
 create or replace function public.mp_set_room(
@@ -436,7 +458,7 @@ begin
   if p_secret is null or char_length(p_secret) not between 16 and 128 then
     raise exception 'bad secret';
   end if;
-  if p_room is null or p_room !~ '^[a-z0-9-]{1,32}$' then
+  if p_room is null or p_room !~ '^[a-z0-9-]{1,32}$' or p_room like 'pub-%' then
     return false;
   end if;
   if p_settings is null or jsonb_typeof(p_settings) <> 'object' or octet_length(p_settings::text) > 8000 then
@@ -605,7 +627,7 @@ grant execute on function public.question_stats(integer) to anon, authenticated;
 create or replace function public.sb_schema_version()
 returns integer
 language sql immutable as $$
-  select 20261124;
+  select 20261221;
 $$;
 revoke all on function public.sb_schema_version() from public;
 grant execute on function public.sb_schema_version() to anon, authenticated;

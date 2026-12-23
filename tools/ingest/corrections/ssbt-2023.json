@@ -116,7 +116,7 @@
 {"i":29002,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29003,"m":36,"set":{"a.ax":["cepheid instability strip"]}},
 {"i":29004,"m":37,"set":{"a.t":"Air is sinking and surface air pressure at those latitudes is high"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29005,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":29005,"m":38,"set":{"q":"Which of the following is a property of the number of factors of any perfect square greater than 17^2?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29007,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29008,"m":41},
 {"i":29009,"m":42,"set":{"c.W":"Mg^(2+)","c.X":"F^-","c.Y":"O^(2-)","c.Z":"Al^(3+)","a.t":"Al^(3+)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -137,6 +137,7 @@
 {"i":29026,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29027,"m":14,"set":{"a.ax":["2.5x"]}},
 {"i":29029,"m":16},
+{"i":29028,"m":15,"set":{"q":"A 10 kilogram satellite 300 km away from a planet’s center has a circular orbit with an orbital period of 1 hour. Which of the following is closest to the magnitude of the gravitational force between the planet and the satellite in Newtons?","c.W":"10","a.t":"10"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29030,"m":17},
 {"i":29031,"m":18},
 {"i":29033,"m":20},
@@ -181,7 +182,7 @@
 {"i":29077,"m":18,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29078,"m":19,"set":{"s":"bio"}},
 {"i":29079,"m":20},
-{"i":29080,"m":21,"set":{"q":"A 100kg skydiver drops from a stationary helicopter 800 meters above the surface of the Earth. However, the skydiver has forgotten his parachute and arrives at the Earth’s surface at a speed of 40 m/s after falling for 1 minute. Assuming g is 10 m/s^2, in Joules, how much work is done on the skydiver by air resistance?","a.t":"720000","a.ax":["7.2 x 10^5 J"]}},
+{"i":29080,"m":21,"set":{"q":"A 100kg skydiver drops from a stationary helicopter 800 meters above the surface of the Earth. However, the skydiver has forgotten his parachute and arrives at the Earth’s surface at a speed of 40 m/s after falling for 1 minute. Assuming g is 10 m/s^2, in Joules, how much work is done on the skydiver by air resistance?","a.ax":["-7.2 x 10^5 J"]}},
 {"i":29081,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29082,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":12,"q":"By name or number, identify all of the following three quantities that are typically higher for a rhyolitic magma than a basaltic magma: 1) Temperature; 2) Gas content; 3) Viscosity.","a":true,"a.t":"2 AND 3","pg":6},"order":["s","f","qt","n","q","a","pg"]},
 {"i":29083,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -243,6 +244,7 @@
 {"i":29144,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29145,"m":38,"set":{"a.t":"2,3,1"}},
 {"i":29147,"m":40},
+{"i":29146,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":21,"q":"Without stereo configuration, name the pictured compound using standard IUPAC nomenclature.","a":true,"a.t":"3-CHLORO-4-METHYL-2-PENTENE","a.ax":["3-CHLORO-4-METHYLPENT-2-ENE"],"pg":10,"im":[{"f":"ssbt-2023/29146.webp","w":560,"h":500}]},"order":["s","f","qt","n","q","a","pg","im"]},
 {"i":29148,"m":41},
 {"i":29149,"m":42},
 {"i":29150,"m":43}],
@@ -284,7 +286,7 @@
 {"i":29186,"m":31},
 {"i":29188,"m":33,"set":{"q":"Identify all of the following three enzymes that are involved in protein folding: 1) Hsp70 family proteins; 2) Protein disulfide isomerase; 3) Peptide prolyl cis-trans isomerase."}},
 {"i":29189,"m":34,"set":{"q":"What is the partial derivative of 24x^(2)y^5 with respect to x?","a.t":"48xy^5","a.ax":["48*x*y^5"]}},
-{"i":29190,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":29190,"m":35,"set":{"q":"Positive real numbers x and y exist such that log_x y = log_y x. Which of the following best describes the graph plotting all solutions for x and y?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29191,"m":36,"set":{"a.t":"LITHIUM-7"}},
 {"i":29192,"m":37,"set":{"q":"Which of the following is the reaction that occurs in the first elementary step of the reaction between 2-bromo-2-methyl - butane and sodium cyanide?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29193,"m":-1,"set":{"s":"phys","f":"MC","qt":"tossup","n":22,"q":"Which of the following is the most accurate description of the subatomic particle known as a meson?","c":true,"c.W":"Mesons consist of a quark-antiquark pair interacting with the strong force","c.X":"Pentaquarks are examples of mesons","c.Y":"The meson is a heavier cousin of the electron","c.Z":"Mesons only interact via the strong force","a":true,"a.t":"Mesons consist of a quark-antiquark pair interacting with the strong force","a.l":"W","pg":10},"order":["s","f","qt","n","q","a","c","pg"]},
@@ -313,7 +315,7 @@
 {"i":29221,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29222,"m":22,"set":{"a.ax":["synchronous rotation","tidal lock"]}},
 {"i":29223,"m":23,"set":{"c.W":"Type I Seyfert galaxies have stronger x - ray emission than Type II Seyfert galaxies"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29224,"m":24,"set":{"q":"A binary operator called star is defined such that for any a and b, a star b equals ab/(a - b). What is the value of 5 star (4 star 3) as a fraction?"}},
+{"i":29224,"m":24,"set":{"q":"A binary operator called star is defined such that for any a and b, a star b = ab/(a − b). What is the value of 5 star (4 star 3) as a fraction?"}},
 {"i":29226,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29227,"m":27},
 {"i":29228,"m":28,"set":{"s":"ess","f":"MC","q":"Researchers at Harvard University are studying the effects of climate change on the rates of evolution in reptiles prior to the end-Permian extinction, where which of the following events occurred?","c":true,"c.W":"Volcanic eruption","c.X":"Ocean anoxia","c.Y":"Asteroid impact","c.Z":"Gamma ray burst","a.t":"Volcanic eruption","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"]},
@@ -332,7 +334,7 @@
 [
 {"i":29243,"m":1},
 {"i":29244,"m":2},
-{"i":29245,"m":3,"set":{"q":"There exists positive integers a and b such that log base a of b squared equals (log_a b)^2 - 3. What is the sum of the possible values of log base a of b?"}},
+{"i":29245,"m":3,"set":{"q":"There exists positive integers a and b such that log base a of b squared equals (log_a b)^2 - 3. What is the sum of the possible values of log_a b?"}},
 {"i":29246,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":3,"q":"Through what 2 particles are most of the energy from a star like our sun released?","a":true,"a.t":"PHOTON, NEUTRINO","pg":2},"order":["s","f","qt","n","q","a","pg"]},
 {"i":29247,"m":4,"set":{"a.t":"32/5 m/s","a.ax":["6.4","32/5"]}},
 {"i":29248,"m":5,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -345,7 +347,7 @@
 {"i":29255,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":7,"q":"The relationship between bees and flowering plants is an example of what type of mutualism?","c":true,"c.W":"Obligate Mutualism","c.X":"Facultative Mutualism","c.Y":"Trophic Mutualism","c.Z":"Defensive Mutualism","a":true,"a.t":"Facultative Mutualism","a.l":"X","pg":4},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":29256,"m":12},
 {"i":29257,"m":13,"set":{"a.t":"√1615/4"}},
-{"i":29258,"m":14,"set":{"q":"Two current carrying wires running antiparallel to each other are a perpendicular distance d from one another. If the current in one of the wires switches direction, and the distance between them triples, by what factor does the force due to one wire on an other get multiplied by?","a.t":"1/3"}},
+{"i":29258,"m":14,"set":{"q":"Two current carrying wires running antiparallel to each other are a perpendicular distance d from one another. If the current in one of the wires switches direction, and the distance between them triples, by what factor does the force due to one wire on an other get multiplied by?"}},
 {"i":29259,"m":15,"set":{"a.t":"√15/4"}},
 {"i":29260,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":10,"q":"Photoprotection is a natural process that enables plants to cope with damaging excess absorbed light energy in full sunlight. What mechanism best describes when plants in full sunlight dissipate potentially damaging excess absorbed light energy as heat?","a":true,"a.t":"Nonphotochemical Quenching","a.ac":["NPQ"],"pg":5},"order":["s","f","qt","n","q","a","pg"]},
 {"i":29261,"m":16,"set":{"s":"phys","q":"An international research team led by the University of Göttingen has, for the first time, observed the build-up of a physical phenomenon that plays a role in the conversion of sunlight into electrical energy in 2D materials. The scientists succeeded in making Dark Moiré interlayer excitons visible and also in explaining their formation using quantum mechanics. What two particles compose an exciton?","a.ax":["electron and hole","an electron and a hole"]},"del":["a.rj"]},
@@ -469,6 +471,7 @@
 {"i":29388,"m":8,"set":{"s":"ess"}},
 {"i":29389,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":6,"q":"The time constant of an RC circuit represents the time it takes to charge a capacitor to what percent of full capacity, rounded to the nearest integer?","a":true,"a.t":"63%","pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":29391,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":29390,"m":9,"set":{"q":"A resistor and an uncharged capacitor are in parallel with each other, and are connected through a switch and a second resistor to a battery. Which of the following is true about the current through the parallel resistor and capacitor immediately after the switch is closed?","a.t":"It flows only through the capacitor","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29392,"m":11},
 {"i":29393,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":8,"q":"Which of the following actions is not controlled by the sympathetic nervous system?","c":true,"c.W":"Constricting pupils","c.X":"Accelerating heart activity","c.Y":"Inhibition of the pancreas","c.Z":"Release of glucose from the liver","a":true,"a.t":"Constricting pupils","a.l":"W","pg":4},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":29394,"m":12},
@@ -514,10 +517,8 @@
 [
 {"i":70214,"m":19,"set":{"a.ax":["5/sqrt(119)","5/√119"]}},
 {"i":70215,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":70216,"m":31,"set":{"q":"Consider the reaction in the Haber-Bosch process, N2 + 3H2 → 2NH3. Identify all of the following three changes that would shift the reaction to the right. 1. Addition of NH3, 2. Increase in pressure, 3. Increase in temperature"}}],
-[
-{"i":70217,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":20,"q":"How many perfect cube divisors does 12^22 have?","a":true,"a.t":"120"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":70216,"m":31,"set":{"q":"Consider the reaction in the Haber-Bosch process, N2 + 3H2 → 2NH3. Identify all of the following three changes that would shift the reaction to the right. 1. Addition of NH3, 2. Increase in pressure, 3. Increase in temperature"}},
+{"i":70217,"m":39,"set":{"q":"How many perfect cube divisors does 12^22 have?"}},
 {"i":70218,"m":44,"set":{"q":"Alzheimer's disease is mainly caused by the buildup of beta-amyloid plaques and what other general class of proteins?"}}],
 [
 {"i":70219,"m":7}],
@@ -555,10 +556,8 @@
 {"i":70248,"m":21}],
 [
 {"i":70250,"m":8},
-{"i":70251,"m":9,"set":{"q":"If r and s are the roots of the polynomial x^2 - 5x - 15, what is the value of r^2 + s^2?"}}],
-[
-{"i":70252,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":7,"q":"What is the pH of a 0.1 molar solution of hydroiodic acid?","a":true,"a.t":"1"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":70251,"m":9,"set":{"q":"If r and s are the roots of the polynomial x^2 - 5x - 15, what is the value of r^2 + s^2?"}},
+{"i":70252,"m":12,"set":{"q":"What is the pH of a 0.1 molar solution of hydroiodic acid?"}},
 {"i":70253,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70254,"m":33,"set":{"s":"phys","a.ax":["quantum superposition"]}},
 {"i":70255,"m":39,"set":{"q":"Assuming g is 10 m/s^2, what is the absolute difference in pressure in Pascals between the surface and a point 6 meters below the surface in a fluid with density 500 kg/m^3?"}},
@@ -578,7 +577,8 @@
 [
 {"i":86788,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":21,"q":"Using the diagram above, calculate the inbreeding coefficient of Individual IV-1, assuming that the common ancestor has an inbreeding coefficient of 0","a":true,"a.t":"1/32","a.ac":["3.125%","(1/2)^5"],"pg":10,"im":[{"f":"ssbt-2023/86788.webp","w":806,"h":814}]},"order":["s","f","qt","n","q","a","im","pg"]}],
 [
-{"i":86789,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":12,"q":"Using standard IUPAC nomenclature, correctly name the following compound","a":true,"a.t":"METHOXYBENZENE","a.ac":["1-METHOXYBENZENE"],"pg":6,"im":[{"f":"ssbt-2023/86789.webp","w":463,"h":377}]},"order":["s","f","qt","n","q","a","im","pg"]}],
+{"i":86789,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":12,"q":"Using standard IUPAC nomenclature, correctly name the following compound","a":true,"a.t":"METHOXYBENZENE","a.ac":["1-METHOXYBENZENE"],"pg":6,"im":[{"f":"ssbt-2023/86789.webp","w":463,"h":377}]},"order":["s","f","qt","n","q","a","im","pg"]},
+{"i":29241,"m":40,"set":{"c.W":"A crown ether can bind a cation inside its ring","a.t":"Acidic cleavage of an ether in the presence of a strong acid produces two alcohols"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":70212,"m":33,"set":{"q":"In how many ways can 12 bananas be distributed to 6 children if exactly two children will have 1 banana and each child must have at least 1 banana?"}}]
 ]

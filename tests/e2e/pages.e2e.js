@@ -165,6 +165,23 @@ test('sets and packets have their own addresses, and the old set? and packet? ad
   await ctx.close();
 });
 
+// A packet's page names each question's subject as the packet prints it,
+// even where the bank files it under another (December 20, 2026): NSB
+// Regionals set 1 round 1 prints toss-up 5 as Earth Science and toss-up 6 as
+// General Science, which the bank files under Earth & Space and Chemistry.
+// Exactly as printed, capitals included (December 22, 2026).
+test('a packet page shows the subjects the packet prints', async () => {
+  const ctx = await newContext(browser);
+  const page = await ctx.newPage();
+  await page.goto(server.url + 'sets/nsb-regs/1', { waitUntil: 'networkidle' });
+  await page.waitForSelector('.packet-question');
+  const heads = await page.$$eval('.packet-question .q-text', (els) => els.map((e) => e.textContent.split('\n')[0]));
+  assert.match(heads[8], /^5\. TOSS-UP EARTH SCIENCE (Short Answer|Multiple Choice)/, heads[8]);
+  assert.match(heads[10], /^6\. TOSS-UP GENERAL SCIENCE /, heads[10]);
+  assert.match(heads[0], /^1\. TOSS-UP BIOLOGY /, heads[0]);
+  await ctx.close();
+});
+
 test('the navbar lights up only the current page: nothing on the home page, Frequency List on a subject list', async () => {
   const ctx = await newContext(browser);
   const page = await ctx.newPage();
@@ -195,5 +212,28 @@ test('the Multiplayer lobby shows the Disconnected dialog when the connection dr
   assert.doesNotMatch(page.url(), /room=/);
   await ctx.setOffline(false);
   await page.waitForFunction(() => !document.getElementById('alert-modal').classList.contains('show'));
+  await ctx.close();
+});
+
+test('the navbar\'s Database and theme buttons show in full black (full white in Night) while their menu is open, as on QB Reader', async () => {
+  const ctx = await newContext(browser);
+  const page = await ctx.newPage();
+  await page.setViewportSize({ width: 1280, height: 900 });
+  for (const [theme, full] of [['light', 'rgb(0, 0, 0)'], ['dark', 'rgb(255, 255, 255)']]) {
+    await page.goto(server.url + 'about', { waitUntil: 'networkidle' });
+    await page.evaluate((t) => window.SBSite.setTheme(t), theme);
+    for (const sel of ['nav a.dropdown-toggle', '#bd-theme']) {
+      const t = page.locator(sel).first();
+      await page.mouse.move(1, 500); await page.waitForTimeout(200);
+      const rest = await t.evaluate((e) => getComputedStyle(e).color);
+      await t.click(); await page.mouse.move(1, 500); await page.waitForTimeout(300);
+      const open = await t.evaluate((e) => ({ color: getComputedStyle(e).color, show: e.classList.contains('show'), menu: e.parentElement.querySelector('.dropdown-menu').classList.contains('show') }));
+      assert.ok(open.menu, sel + ' menu opened');
+      assert.ok(open.show, sel + ' marked open');
+      assert.strictEqual(open.color, full, `${theme} ${sel}: ${rest} -> ${open.color}`);
+      assert.notStrictEqual(rest, full, sel + ' is not full colour at rest');
+      await page.keyboard.press('Escape');
+    }
+  }
   await ctx.close();
 });

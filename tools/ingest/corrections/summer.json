@@ -11,6 +11,7 @@
 {"i":30076,"m":8,"set":{"a.t":"magnetic susceptibility"}},
 {"i":30077,"m":9,"set":{"q":"Given the radius of Earth as 6.4 × 10^6 meters and the permittivity of free space as 8.9 × 10^-12 farads per meter, find the capacitance of the Earth to one significant figure.","a.t":"7 × 10^-4"}},
 {"i":30079,"m":11},
+{"i":30078,"m":10,"set":{"c.Z":"The determinant of A is zero","a.t":"The determinant of A is zero"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30080,"m":12,"set":{"a.t":"3,1,2,4"}},
 {"i":30081,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30082,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -89,7 +90,7 @@
 {"i":30164,"m":5,"set":{"a.t":"ACETATE","a.ax":["Adam M"]}},
 {"i":30165,"m":6,"set":{"a.t":"INCOMPLETE DOMINANCE"}},
 {"i":30166,"m":7,"set":{"a.t":"Plasmolyzed","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":30167,"m":8,"set":{"a.t":"3/4"}},
+{"i":30167,"m":8,"set":{"q":"Compute ∑_(n=1)^∞ n/3^n.","a.t":"3/4"}},
 {"i":30168,"m":9,"set":{"q":"Give by name or number all of the following 3 series that are convergent, given that for all series, n varies across all positive integers: 1) 1/n^2 2) 1/n 3) 1/nln(n)","a.t":"1 ONLY"}},
 {"i":30169,"m":10,"set":{"a.t":"Adamantine"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30170,"m":11,"set":{"a.t":"Pearls"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -111,6 +112,7 @@
 {"i":30194,"m":35,"set":{"a.t":"4"}},
 {"i":30195,"m":36,"set":{"a.t":"azimuthal"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30197,"m":38,"set":{"q":"If the energy stored in a 10 farad capacitor is equal to 2000J then what will the electric potential across the capacitor be in Volts?","a.t":"20 VOLTS"}},
+{"i":30196,"m":37,"set":{"c.Z":"diethyl ether, 537 torr","a.t":"water, 1000 torr"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30198,"m":39,"set":{"a.t":"40.5 μJ","a.ax":["40.5 uJ","40.5 microjoules"]}},
 {"i":30199,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":20,"q":"For how many integer values of n is 100*(2/3)^n the value of an integer?","c":true,"c.W":"Infinitely many","c.X":"0","c.Y":"2","c.Z":"3","a":true,"a.t":"3","a.l":"Z","pg":11},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":30200,"m":41,"set":{"n":20,"a.t":"2","a.ax":["2 cubic meters","2 m3"]}},
@@ -118,7 +120,8 @@
 {"i":30203,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":20,"q":"What is the most stable cycloalkane and what conformation of said cycloalkane is the most stable?","a":true,"a.t":"Cyclohexane and Chair Conformation","a.ac":["cyclohexane, chair","cyclohexane and chair"],"pg":11},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":85900,"m":23},
-{"i":85901,"m":45,"set":{"f":"SA","n":null,"a.t":"Water","a.ax":["H2O"]}}],
+{"i":85901,"m":45,"set":{"f":"SA","n":null,"a.t":"Water","a.ax":["H2O"]}},
+{"i":126621,"m":51,"set":{"c.Z":"Fourth Contact"},"order":["qt","n","s","f","q","c","a","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":85902,"m":15,"set":{"f":"SA"}}]
 ]

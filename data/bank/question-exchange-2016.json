@@ -14,7 +14,7 @@
 {"rl":"Aug 11 · Albany","r":null,"u":"https://scibowldb.com/tossup/4580","q":[
 {"i":95027,"s":"math","f":"SA","qt":"tossup","n":7,"q":"A polygon with 50 sides would have how many diagonals?","a":{"t":"1175"}}]},
 {"rl":"Aug 11 · Albany","r":null,"u":"https://scibowldb.com/bonus/4580","q":[
-{"i":95028,"s":"math","f":"SA","qt":"bonus","n":8,"q":"Find the units digit of 9 to the 2015 minus 3 to the 2015.","a":{"t":"2"}}]},
+{"i":95028,"s":"math","f":"SA","qt":"bonus","n":8,"q":"Find the units digit of 9^2015 - 3^2015.","a":{"t":"2"}}]},
 {"rl":"Aug 11 · Albany","r":null,"u":"https://scibowldb.com/tossup/4581","q":[
 {"i":95029,"s":"chem","f":"SA","qt":"tossup","n":9,"q":"What three gases make up synthesis gas or syngas?","a":{"t":"carbon dioxide, carbon monoxide, hydrogen","ax":["co2, co, h2","h2, co, co2"]}}]},
 {"rl":"Aug 11 · Blair","r":null,"u":"https://scibowldb.com/tossup/4582","q":[
@@ -132,7 +132,7 @@
 {"rl":"Aug 11 · Oxford","r":null,"u":"https://scibowldb.com/tossup/4613","q":[
 {"i":95082,"s":"chem","f":"SA","qt":"tossup","n":3,"q":"The volume of a fixed amount of gas at constant pressure is directly proportional to the Kelvin temperature. What is this law also known as?","a":{"t":"CHARLES'S LAW","ac":["CHARLES' LAW","CHARLES LAW"]}}]},
 {"rl":"Aug 11 · Oxford","r":null,"u":"https://scibowldb.com/bonus/4613","q":[
-{"i":95083,"s":"chem","f":"SA","qt":"bonus","n":4,"q":"When the pressure exerted by escaping molecules equals that exerted by molecules of the atmosphere, what happens in a liquid?","a":{"t":"BOILS","ac":["IT BEGINS TO BOIL"],"ax":["IT BOILS","BOILING"]}}]},
+{"i":95083,"s":"chem","f":"SA","qt":"bonus","n":4,"q":"When the pressure exerted by escaping molecules equals that exerted by molecules of the atmosphere, what happens in a liquid?","a":{"t":"IT BEGINS TO BOIL","ac":["BOILS"],"ax":["IT BOILS","BOILING"]}}]},
 {"rl":"Aug 11 · Oxford","r":null,"u":"https://scibowldb.com/tossup/4614","q":[
 {"i":95084,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"What is the unit used to measure the ozone layer?","a":{"t":"Dobson Unit","ax":["du"]}}]},
 {"rl":"Aug 11 · Oxford","r":null,"u":"https://scibowldb.com/bonus/4614","q":[
@@ -280,7 +280,7 @@
 {"rl":"Aug 25 · Blair","r":null,"u":"https://scibowldb.com/tossup/4655","q":[
 {"i":95152,"s":"chem","f":"SA","qt":"tossup","n":3,"q":"What is the hydrogen deficiency in the molecule 3-bromobenzaldehyde?","a":{"t":"5"}}]},
 {"rl":"Aug 25 · Blair","r":null,"u":"https://scibowldb.com/bonus/4655","q":[
-{"i":95153,"s":"chem","f":"SA","qt":"bonus","n":4,"q":"What gas is most commonly used in the mobile phase of gas chromatography?","a":{"t":"HELIUM","ax":["NITROGEN"]}}]},
+{"i":95153,"s":"chem","f":"SA","qt":"bonus","n":4,"q":"What gas is most commonly used in the mobile phase of gas chromatography?","a":{"t":"HELIUM GAS","ac":["HELIUM"],"ax":["NITROGEN"]}}]},
 {"rl":"Aug 25 · Blair","r":null,"u":"https://scibowldb.com/tossup/4656","q":[
 {"i":95154,"s":"phys","f":"MC","qt":"tossup","n":5,"q":"Which of the following is characterized by the inelastic scattering of a photon?","c":{"W":"Raman scattering","X":"Rayleigh scattering","Y":"Rutherford scattering","Z":"Thomson scattering"},"a":{"t":"Raman scattering","l":"W"}}]},
 {"rl":"Aug 25 · Blair","r":null,"u":"https://scibowldb.com/bonus/4656","q":[
@@ -298,7 +298,7 @@
 {"rl":"Aug 25 · Blair","r":null,"u":"https://scibowldb.com/bonus/4659","q":[
 {"i":95160,"s":"energy","f":"MC","qt":"bonus","n":12,"q":"What is the approximate maximum theoretical efficiency of a wind turbine?","c":{"W":"20%","X":"40%","Y":"60%","Z":"80%"},"a":{"t":"60%","l":"Y"}}]},
 {"rl":"Aug 25 · Clements","r":null,"u":"https://scibowldb.com/tossup/4660","q":[
-{"i":95161,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"According to Molecular orbital theory which of the following are unstable 1) He2 2) H2 3) Li2","a":{"t":"1 ONLY","ax":["HE2","1"]}}]},
+{"i":95161,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"According to Molecular orbital theory which of the following are unstable 1) He2 2) H2 3) Li2","a":{"t":"1) He2","ac":["1 ONLY"],"ax":["HE2","1"]}}]},
 {"rl":"Aug 25 · Clements","r":null,"u":"https://scibowldb.com/bonus/4660","q":[
 {"i":95162,"s":"chem","f":"MC","qt":"bonus","n":2,"q":"Which of the following theories provides a reasonably accurate prediction of aromaticity in hydrocarbons?","c":{"W":"Lewis' rule","X":"Huckel's rule","Y":"Diels Rule","Z":"Dewar's rule"},"a":{"t":"Huckel's rule","l":"X"}}]},
 {"rl":"Aug 25 · Clements","r":null,"u":"https://scibowldb.com/tossup/4661","q":[
@@ -348,11 +348,11 @@
 {"rl":"Aug 25 · Mark Keppel","r":null,"u":"https://scibowldb.com/tossup/4672","q":[
 {"i":95184,"s":"phys","f":"MC","qt":"tossup","n":1,"q":"What is the kinetic energy of a 5 gram ball traveling 10 m/s?","c":{"W":"0.25 Joules","X":"2.5 Joules","Y":"25 Joules","Z":"250 Joules"},"a":{"t":"0.25 Joules","l":"W"}}]},
 {"rl":"Aug 25 · Mark Keppel","r":null,"u":"https://scibowldb.com/bonus/4672","q":[
-{"i":95185,"s":"phys","f":"SA","qt":"bonus","n":2,"q":"As a ball is falling down from the top of a tower, its gravitational potential energy is transferred into what other type of energy, besides kinetic energy?","a":{"t":"THERMAL ENERGY","ax":["heat energy"],"rj":["HEAT"]}}]},
+{"i":95185,"s":"phys","f":"SA","qt":"bonus","n":2,"q":"As a ball is falling down from the top of a tower, its gravitational potential energy is transferred into what other type of energy, besides kinetic energy?","a":{"t":"THERMAL ENERGY","rj":["HEAT"]}}]},
 {"rl":"Aug 25 · Mark Keppel","r":null,"u":"https://scibowldb.com/tossup/4673","q":[
 {"i":95186,"s":"math","f":"SA","qt":"tossup","n":3,"q":"What is the integral of cos(x) dx from 1/4 π to 0?","a":{"t":"-√2/2","ax":["-SQUARE ROOT OF 2 OVER 2","-0.707"],"rj":["√2/2"]}}]},
 {"rl":"Aug 25 · Mark Keppel","r":null,"u":"https://scibowldb.com/bonus/4674","q":[
-{"i":95187,"s":"chem","f":"SA","qt":"bonus","n":4,"q":"Categorize the following molecules according to the arrangement of electron pairs geometry: carbon dioxide, dihydrogen monoxide, and methane.","a":{"t":"LINEAR; TETRAHEDRAL; TETRAHEDRAL"}}]},
+{"i":95187,"s":"chem","f":"SA","qt":"bonus","n":4,"q":"Categorize the following molecules according to the arrangement of electron pairs geometry: carbon dioxide, dihydrogen monoxide, and methane.","a":{"t":"CARBON DIOXIDE IS LINEAR; DIHYDROGEN MONOXIDE IS TETRAHEDRAL; METHANE IS TETRAHEDRAL","ac":["LINEAR; TETRAHEDRAL; TETRAHEDRAL"]}}]},
 {"rl":"Aug 25 · Mark Keppel","r":null,"u":"https://scibowldb.com/tossup/4675","q":[
 {"i":95188,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"Astronomers were very ecstatic when LIGO announced its discovery of these types of waves on February 11, 2016. What are these special waves called?","a":{"t":"GRAVITATIONAL WAVES"}}]},
 {"rl":"Aug 25 · Mark Keppel","r":null,"u":"https://scibowldb.com/bonus/4675","q":[
@@ -374,7 +374,7 @@
 {"rl":"Aug 25 · Oxford","r":null,"u":"https://scibowldb.com/bonus/4680","q":[
 {"i":95197,"s":"chem","f":"SA","qt":"bonus","n":6,"q":"An organic compound exhibiting a positive, or clockwise, rotation is known as what?","a":{"t":"DEXTROROTATORY","ax":["dextrorotary"]}}]},
 {"rl":"Aug 25 · Oxford","r":null,"u":"https://scibowldb.com/tossup/4681","q":[
-{"i":96124,"s":"phys","f":"SA","qt":"tossup","n":7,"q":"What is the charge and mass of a photon?","a":{"t":"ZERO","ac":["BOTH ARE ZERO"],"ax":["0","BOTH ZERO","both zero","zero and zero","0 and 0"]}}]},
+{"i":96124,"s":"phys","f":"SA","qt":"tossup","n":7,"q":"What is the charge and mass of a photon?","a":{"t":"BOTH ARE ZERO","ac":["ZERO"],"ax":["0","BOTH ZERO","zero and zero","0 and 0"]}}]},
 {"rl":"Aug 25 · Oxford","r":null,"u":"https://scibowldb.com/bonus/4681","q":[
 {"i":95198,"s":"phys","f":"SA","qt":"bonus","n":8,"q":"A football player running south at 10 m/s and weighing 100 kg collides with another football player running north at 10 m/s weighing 50 kg. Assuming this is an inelastic collision, in which direction do the players move and at what speed?","a":{"t":"SOUTH AT 3.3 M/S","ax":["10/3 M/S SOUTH","3.3 M/S SOUTH","3.33 m/s south","south at 10/3 m/s"]}}]},
 {"rl":"Aug 25 · Oxford","r":null,"u":"https://scibowldb.com/tossup/4682","q":[
@@ -666,7 +666,7 @@
 {"rl":"Jun 16 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4764","q":[
 {"i":95331,"s":"math","f":"MC","qt":"tossup","n":5,"q":"What is the cosecant of π over 6 radians?","c":{"W":"2","X":"0","Y":"1","Z":"½"},"a":{"t":"2","l":"W"}}]},
 {"rl":"Jun 16 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4764","q":[
-{"i":95332,"s":"math","f":"SA","qt":"bonus","n":6,"q":"Rationalizing the denominator, what is the sine of 105 degrees?","a":{"t":"(√6 + √2) / 4","ax":["(√2 + √6)/4"]}}]},
+{"i":95332,"s":"math","f":"SA","qt":"bonus","n":6,"q":"Rationalizing the denominator, what is sin 105°?","a":{"t":"(√6 + √2) / 4","ax":["(√2 + √6)/4"]}}]},
 {"rl":"Jun 16 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4765","q":[
 {"i":96138,"s":"chem","f":"MC","qt":"tossup","n":7,"q":"What is the most common name for the scattering of light by particles in a colloid or fine suspension?","c":{"W":"Rayleigh scattering","X":"flocculation","Y":"Tyndall effect","Z":"Mie scattering"},"a":{"t":"Tyndall effect","l":"Y"}}]},
 {"rl":"Jun 16 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4765","q":[
@@ -730,7 +730,7 @@
 {"rl":"Jun 30 · Blair","r":null,"u":"https://scibowldb.com/bonus/4781","q":[
 {"i":95361,"s":"math","f":"SA","qt":"bonus","n":9,"q":"Find the eigenvalue(s) of the 2 by 2 matrix with first row [1, 2] and second row [6, 2].","a":{"t":"-2, 5"}}]},
 {"rl":"Jun 30 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4782","q":[
-{"i":95362,"s":"ess","f":"SA","qt":"tossup","n":1,"q":"What is parallax used to measure?","a":{"t":"DISTANCE","ax":["DISTANCE TO NEARBY STARS","DISTANCE TO A CELESTIAL BODY","stellar distance","distance to stars","distances to stars"]}}]},
+{"i":95362,"s":"ess","f":"SA","qt":"tossup","n":1,"q":"What is parallax used to measure?","a":{"t":"the approximate distance of a celestial body from earth","ac":["DISTANCE"],"ax":["DISTANCE TO NEARBY STARS","DISTANCE TO A CELESTIAL BODY","stellar distance","distance to stars","distances to stars"]}}]},
 {"rl":"Jun 30 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4782","q":[
 {"i":95363,"s":"ess","f":"MC","qt":"bonus","n":2,"q":"In celsius, what is the temperature of the Corona of the Sun?","c":{"W":"500","X":"1,000","Y":"100,000","Z":"greater than 1,000,000"},"a":{"t":"greater than 1,000,000","l":"Z"}}]},
 {"rl":"Jun 30 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4783","q":[
@@ -738,7 +738,7 @@
 {"rl":"Jun 30 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4784","q":[
 {"i":95365,"s":"phys","f":"MC","qt":"tossup","n":4,"q":"Which of the following thermodynamic processes is not part of the Carnot cycle?","c":{"W":"Isothermal expansion","X":"Isothermal compression","Y":"Isobaric expansion","Z":"Adiabatic compression"},"a":{"t":"Isobaric expansion","l":"Y"}}]},
 {"rl":"Jun 30 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4784","q":[
-{"i":95366,"s":"phys","f":"SA","qt":"bonus","n":5,"q":"An ideal gas is contained in an insulating cylindrical container. The initial volume is 3 L, the initial pressure is 1 atm, and the initial temperature is 27°C. The gas is then compressed isothermally to a volume of 1 L. What is the change in internal energy of the gas?","a":{"t":"0","ax":["0 J","ZERO","NO CHANGE"]}}]},
+{"i":95366,"s":"phys","f":"SA","qt":"bonus","n":5,"q":"An ideal gas is contained in an insulating cylindrical container. The initial volume is 3 L, the initial pressure is 1 atm, and the initial temperature is 27°C. The gas is then compressed isothermally to a volume of 1 L. What is the change in internal energy of the gas?","a":{"t":"0 J","ac":["0"],"ax":["ZERO","NO CHANGE"]}}]},
 {"rl":"Jun 30 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4785","q":[
 {"i":95367,"s":"chem","f":"SA","qt":"tossup","n":6,"q":"A compound with two -OH groups is called a","a":{"t":"Diol","ax":["dihydric alcohol"]}}]},
 {"rl":"Jun 30 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4785","q":[
@@ -832,7 +832,7 @@
 {"rl":"Sep 1 · Granada Hills","r":null,"u":"https://scibowldb.com/bonus/4810","q":[
 {"i":95408,"s":"bio","f":"SA","qt":"bonus","n":4,"q":"What is the theory that explains the origin of eukaryotic cells from prokaryotes called?","a":{"t":"ENDOSYMBIOTIC THEORY","ax":["endosymbiosis","endosymbiont theory","endosymbiosis theory"]}}]},
 {"rl":"Sep 1 · Granada Hills","r":null,"u":"https://scibowldb.com/tossup/4811","q":[
-{"i":95409,"s":"math","f":"SA","qt":"tossup","n":5,"q":"If x and y are distinct prime integers, the product of x cubed and y squared has how many whole number factors?","a":{"t":"12"}}]},
+{"i":95409,"s":"math","f":"SA","qt":"tossup","n":5,"q":"If x and y are distinct prime integers, the product of x^3 and y^2 has how many whole number factors?","a":{"t":"12"}}]},
 {"rl":"Sep 1 · Granada Hills","r":null,"u":"https://scibowldb.com/bonus/4811","q":[
 {"i":95410,"s":"math","f":"SA","qt":"bonus","n":6,"q":"If f(x) = 12 - 3x, what is f(2x/5) when x = 1/3, to the nearest tenth?","a":{"t":"11.6"}}]},
 {"rl":"Sep 1 · Granada Hills","r":null,"u":"https://scibowldb.com/tossup/4812","q":[
@@ -898,7 +898,7 @@
 {"rl":"Sep 1 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4829","q":[
 {"i":95437,"s":"chem","f":"MC","qt":"bonus","n":6,"q":"Which of the following, when placed in water, will act as a conductor of electric current?","c":{"W":"H2","X":"PbSO4","Y":"NaCl","Z":"PbCO3"},"a":{"t":"NaCl","l":"Y"}}]},
 {"rl":"Sep 1 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4830","q":[
-{"i":95438,"s":"phys","f":"SA","qt":"tossup","n":7,"q":"To the nearest thousand, how many joules are in one British Thermal Unit?","a":{"t":"1000","ac":["1,000 JOULES"],"ax":["1000 J"]}}]},
+{"i":95438,"s":"phys","f":"SA","qt":"tossup","n":7,"q":"To the nearest thousand, how many joules are in one British Thermal Unit?","a":{"t":"1000 joules","ac":["1000","1,000 JOULES"],"ax":["1000 J"]}}]},
 {"rl":"Sep 1 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4830","q":[
 {"i":95439,"s":"energy","f":"MC","qt":"bonus","n":8,"q":"Which of the following countries has the largest known oil reserves?","c":{"W":"United States","X":"Venezuela","Y":"Saudi Arabia","Z":"Russia"},"a":{"t":"Venezuela","l":"X"}}]},
 {"rl":"Sep 1 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4831","q":[
@@ -1120,7 +1120,7 @@
 {"rl":"Sep 8 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4894","q":[
 {"i":95534,"s":"energy","f":"MC","qt":"bonus","n":6,"q":"Approximately how many geothermal wells are located at The Geysers?","c":{"W":"150","X":"350","Y":"550","Z":"1000"},"a":{"t":"350","l":"X"}}]},
 {"rl":"Sep 8 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4895","q":[
-{"i":95535,"s":"ess","f":"SA","qt":"tossup","n":7,"q":"What term is used to describe the electromagnetic radiation with no discernible source left over from the early universe?","a":{"t":"COSMIC MICROWAVE BACKGROUND","ac":["COSMIC BACKGROUND RADIATION","COSMIC MICROWAVE RADIATION"],"ax":["CMB","cosmic microwave background radiation","cmbr","microwave background"]}}]},
+{"i":95535,"s":"ess","f":"SA","qt":"tossup","n":7,"q":"What term is used to describe the electromagnetic radiation with no discernible source that provides evidence of redshift?","a":{"t":"cosmic background radiation","ac":["COSMIC MICROWAVE BACKGROUND","COSMIC MICROWAVE RADIATION"],"ax":["CMB","cosmic microwave background radiation","cmbr","microwave background"]}}]},
 {"rl":"Sep 8 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4896","q":[
 {"i":95536,"s":"phys","f":"SA","qt":"tossup","n":8,"q":"An object with a mass of 5 kg is dropped from a cliff. Just before touching the ground, it has a velocity of 10 m/s. Assuming gravitational acceleration as 10 m/s^2 and air resistance is negligible, what is the height of the cliff?","a":{"t":"5 meters"}}]},
 {"rl":"Sep 8 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4896","q":[
@@ -1264,7 +1264,7 @@
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4935","q":[
 {"i":95596,"s":"bio","f":"SA","qt":"tossup","n":47,"q":"How many turns of the Calvin Cycle are needed to make 1 glucose molecule?","a":{"t":"6"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4935","q":[
-{"i":95597,"s":"bio","f":"SA","qt":"bonus","n":48,"q":"How many molecules of ATP are required to make a glucose molecule in the Calvin Cycle?","a":{"t":"18","ac":["18 MOLECULES OF ATP"]}}]},
+{"i":95597,"s":"bio","f":"SA","qt":"bonus","n":48,"q":"How many molecules of ATP are required to make a glucose molecule in the Calvin Cycle?","a":{"t":"18 molecules of ATP","ac":["18"]}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4936","q":[
 {"i":95598,"s":"bio","f":"MC","qt":"tossup","n":49,"q":"A product of noncyclic photophosphorylation is","c":{"W":"NADPH","X":"water","Y":"carbon dioxide","Z":"ADP"},"a":{"t":"NADPH","l":"W"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4936","q":[
@@ -1328,7 +1328,7 @@
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4951","q":[
 {"i":95627,"s":"bio","f":"MC","qt":"tossup","n":79,"q":"In living cells, chemical processes, such as synthesis, all require the action of","c":{"W":"specialized antibiotics","X":"hormones","Y":"salts","Z":"biological catalysts"},"a":{"t":"biological catalysts","l":"Z"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4951","q":[
-{"i":95628,"s":"bio","f":"SA","qt":"bonus","n":80,"q":"The process of meiotic cell division in a human male usually forms what?","a":{"t":"FOUR HAPLOID CELLS","ac":["FOUR MONOPLOID CELLS"],"ax":["FOUR SPERMATIDS","FOUR SPERM CELLS"]}}]},
+{"i":95628,"s":"bio","f":"SA","qt":"bonus","n":80,"q":"The process of meiotic cell division in a human male usually forms what?","a":{"t":"Four monoploid cells","ac":["FOUR HAPLOID CELLS"],"ax":["FOUR SPERMATIDS","FOUR SPERM CELLS","four haploid sperm"]}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4952","q":[
 {"i":95629,"s":"bio","f":"SA","qt":"tossup","n":81,"q":"What sequence on the mRNA of specific proteins determines whether or not the ribosome translating the mRNA will be bound to the rough endoplasmic reticulum?","a":{"t":"SIGNAL SEQUENCE","ac":["TARGETING SIGNAL","LEADER SEQUENCE"],"ax":["SIGNAL PEPTIDE"]}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4952","q":[
@@ -1336,11 +1336,11 @@
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4953","q":[
 {"i":95631,"s":"bio","f":"MC","qt":"tossup","n":83,"q":"What structure is present in cilia and flagella?","c":{"W":"9+0","X":"9+1","Y":"9+2","Z":"9+3"},"a":{"t":"9+2","l":"Y"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4953","q":[
-{"i":95632,"s":"bio","f":"SA","qt":"bonus","n":84,"q":"Dicots feature vascular bundles arranged in what formation within the stem?","a":{"t":"IN A RING","ax":["RING"]}}]},
+{"i":95632,"s":"bio","f":"SA","qt":"bonus","n":84,"q":"Dicots feature vascular bundles arranged in what formation within the stem?","a":{"t":"Arranged in a ring","ac":["IN A RING"],"ax":["RING","circle"]}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4954","q":[
 {"i":95633,"s":"bio","f":"MC","qt":"tossup","n":85,"q":"Which of the following is a ground tissue with thick secondary cell walls reinforced with lignin?","c":{"W":"Collenchyma","X":"Parenchyma","Y":"Cleochyma","Z":"Sclerenchyma"},"a":{"t":"Sclerenchyma","l":"Z"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4954","q":[
-{"i":95634,"s":"bio","f":"SA","qt":"bonus","n":86,"q":"What anatomical structure is a projection of the cell membrane used for phagocytosis?","a":{"t":"PSEUDOPODIA","ax":["PSEUDOPODS","PSEUDOPOD"]}}]},
+{"i":95634,"s":"bio","f":"SA","qt":"bonus","n":86,"q":"What anatomical structure is a projection of the cell membrane used for phagocytosis?","a":{"t":"PSEUDOPODS","ac":["PSEUDOPODIA"],"ax":["PSEUDOPOD"]}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4955","q":[
 {"i":95635,"s":"bio","f":"MC","qt":"tossup","n":87,"q":"Which of the following is a neurotransmitter important for the functioning of myofilaments?","c":{"W":"Dopamine","X":"Acetylcholine","Y":"Serotonin","Z":"Acetaminophen"},"a":{"t":"Acetylcholine","l":"X"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4955","q":[
@@ -1360,7 +1360,7 @@
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4959","q":[
 {"i":95643,"s":"bio","f":"MC","qt":"tossup","n":95,"q":"In which fluid-filled cavity do organs develop in organisms such as earthworms?","c":{"W":"Ring","X":"Column","Y":"Coelom","Z":"Peritoneal cavity"},"a":{"t":"Coelom","l":"Y"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4959","q":[
-{"i":95644,"s":"bio","f":"SA","qt":"bonus","n":96,"q":"What is the specific name for the mode of straight-line movement that pythons and boas use?","a":{"t":"RECTILINEAR LOCOMOTION","ac":["RECTILINEAR MOTION"],"ax":["RECTILINEAR"]}}]},
+{"i":95644,"s":"bio","f":"SA","qt":"bonus","n":96,"q":"What is the specific name for the motion that pythons and boas undergo?","a":{"t":"Rectilinear Motion","ac":["RECTILINEAR LOCOMOTION"],"ax":["RECTILINEAR","rectilinear movement","rectilinear crawling"]}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4960","q":[
 {"i":95645,"s":"bio","f":"MC","qt":"tossup","n":97,"q":"Which of the following refers to the fact that when we have experienced a conditioned stimulus by itself many times, it can be difficult to later condition to another stimulus?","c":{"W":"Blocking","X":"Dormant Inhibition","Y":"Extinction","Z":"Latent Inhibition"},"a":{"t":"Latent Inhibition","l":"Z"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4960","q":[
@@ -1376,13 +1376,13 @@
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/4963","q":[
 {"i":95650,"s":"chem","f":"SA","qt":"tossup","n":5,"q":"What is the name for the elements in Group 16?","a":{"t":"Chalcogens","ac":["Chalcogen","Oxygen Family"]}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/4963","q":[
-{"i":95651,"s":"chem","f":"SA","qt":"bonus","n":6,"q":"When Carbonic acid is created, it always decomposes into:","a":{"t":"WATER AND CARBON DIOXIDE","ac":["H2O AND CO2","DIHYDROGEN MONOXIDE AND CARBON DIOXIDE"]}}]},
+{"i":95651,"s":"chem","f":"SA","qt":"bonus","n":6,"q":"When Carbonic acid is created, it always decomposes into:","a":{"t":"Dihydrogen Monoxide and Carbon Dioxide","ac":["WATER AND CARBON DIOXIDE","H2O AND CO2"]}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/4964","q":[
 {"i":96180,"s":"chem","f":"SA","qt":"tossup","n":7,"q":"What is the chemical formula of Thiocyanate?","a":{"t":"SCN^-"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/4964","q":[
 {"i":95652,"s":"chem","f":"MC","qt":"bonus","n":8,"q":"Which of the following is the name of an isotope of Hydrogen?","c":{"W":"Protium","X":"Hydronium","Y":"Kydronium","Z":"Zirconium"},"a":{"t":"Protium","l":"W"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/4965","q":[
-{"i":95653,"s":"chem","f":"SA","qt":"tossup","n":9,"q":"What feature of a chemical species allows it to act as a ligand in a complex ion?","a":{"t":"A LONE PAIR OF ELECTRONS (IT IS A LEWIS BASE)","ax":["IT ACTS AS A LEWIS BASE","HAS A LONE PAIR"]}}]},
+{"i":95653,"s":"chem","f":"SA","qt":"tossup","n":9,"q":"What feature of a chemical species allows it to act as a ligand in a complex ion?","a":{"t":"It has a lone pair of electrons that can act as a Lewis base","ac":["A LONE PAIR OF ELECTRONS (IT IS A LEWIS BASE)"],"ax":["IT ACTS AS A LEWIS BASE","HAS A LONE PAIR","lone pair","lewis base"]}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/4965","q":[
 {"i":95654,"s":"chem","f":"MC","qt":"bonus","n":10,"q":"Which of the following ionic solutions is colorless?","c":{"W":"Cu^(2+)","X":"Ni^(2+)","Y":"Mn^(7+)","Z":"Zn^(2+)"},"a":{"t":"Zn^(2+)","l":"Z"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/4966","q":[
@@ -1552,7 +1552,7 @@
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5013","q":[
 {"i":95714,"s":"chem","f":"MC","qt":"tossup","n":94,"q":"Which of the following is a nonpolar molecule with polar bonds?","c":{"W":"F2","X":"CHF3","Y":"HCl","Z":"CO2"},"a":{"t":"CO2","l":"Z"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5013","q":[
-{"i":95715,"s":"chem","f":"SA","qt":"bonus","n":95,"q":"M represents some unknown element. When M2S3 is heated in air, it is converted to MO2. A 4.000g sample of M2S3 shows a decrease in mass of .277 g when it is heated in air. To the nearest whole number, what is the average atomic mass of M?","a":{"t":"184","ac":["184 G/MOL"]}}]},
+{"i":95715,"s":"chem","f":"SA","qt":"bonus","n":95,"q":"M represents some unknown element. When M2S3 is heated in air, it is converted to MO2. A 4.000g sample of M2S3 shows a decrease in mass of .277 g when it is heated in air. To the nearest whole number, what is the average atomic mass of M?","a":{"t":"184 g/mol","ac":["184"]}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5014","q":[
 {"i":96205,"s":"chem","f":"SA","qt":"tossup","n":96,"q":"What is the theoretical end of a titration?","a":{"t":"equivalence point","ax":["equivalence","stoichiometric point"]}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5015","q":[
@@ -1606,7 +1606,7 @@
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5033","q":[
 {"i":95735,"s":"chem","f":"MC","qt":"tossup","n":130,"q":"Which of the following, when added to hydrofluoric acid, would decrease its acidity?","c":{"W":"sodium fluoride","X":"ammonium nitrate","Y":"acetic acid","Z":"sodium nitrate"},"a":{"t":"sodium fluoride","l":"W"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5033","q":[
-{"i":95736,"s":"chem","f":"SA","qt":"bonus","n":131,"q":"What is the name of the type of relatively unstable bonding found in many electron deficient compounds, such as BeH2?","a":{"t":"THREE-CENTER TWO-ELECTRON BOND","ax":["THREE-CENTER BOND","3C-2E BOND","BANANA BOND","3c2e bond"]}}]},
+{"i":95736,"s":"chem","f":"SA","qt":"bonus","n":131,"q":"What is the name of the type of relatively unstable bonding found in many electron deficient compounds, such as BeH2?","a":{"t":"three-center bond","ac":["THREE-CENTER TWO-ELECTRON BOND"],"ax":["3C-2E BOND","BANANA BOND","3c2e bond"]}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5034","q":[
 {"i":95737,"s":"chem","f":"SA","qt":"tossup","n":132,"q":"Which nitrogen hydride is the most stable?","a":{"t":"ammonia"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5034","q":[
@@ -1728,7 +1728,7 @@
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5071","q":[
 {"i":95786,"s":"ess","f":"MC","qt":"tossup","n":42,"q":"In which constellation is the closest Cepheid variable to Earth?","c":{"W":"Ursa Minor","X":"Lyra","Y":"Carina","Z":"Sagittarius"},"a":{"t":"Ursa Minor","l":"W"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5071","q":[
-{"i":95787,"s":"ess","f":"SA","qt":"bonus","n":43,"q":"By about 3000 AD, Errai (Gamma Cephei) will be closer to the north celestial pole than Polaris. What phenomenon is mostly responsible for this?","a":{"t":"PRECESSION","ac":["PRECESSION OF THE EQUINOXES"],"ax":["AXIAL PRECESSION","precession of earth's axis"]}}]},
+{"i":95787,"s":"ess","f":"SA","qt":"bonus","n":43,"q":"By about 3000 AD, Errai (Gamma Cephei) will be closer to the north celestial pole than Polaris. What phenomenon is mostly responsible for this?","a":{"t":"Precession of the equinoxes","ac":["PRECESSION"],"ax":["AXIAL PRECESSION","precession of earth's axis"]}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5072","q":[
 {"i":95788,"s":"ess","f":"MC","qt":"tossup","n":44,"q":"What star class is used to characterize the hottest stars?","c":{"W":"Class A","X":"Class B","Y":"Class M","Z":"Class O"},"a":{"t":"Class O","l":"Z"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5072","q":[
@@ -1946,13 +1946,13 @@
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5133","q":[
 {"i":95888,"s":"math","f":"MC","qt":"tossup","n":12,"q":"Compute 3C1+4C2+5C3+6C4+7C5.","c":{"W":"55","X":"336","Y":"240","Z":"56"},"a":{"t":"55","l":"W"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5133","q":[
-{"i":95889,"s":"math","f":"SA","qt":"bonus","n":13,"q":"Compute the square root of 5476","a":{"t":"74"}}]},
+{"i":95889,"s":"math","f":"SA","qt":"bonus","n":13,"q":"Compute √5476","a":{"t":"74"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5134","q":[
 {"i":95890,"s":"math","f":"SA","qt":"tossup","n":14,"q":"If n is a positive integer, what is the smallest value of n such that n! + 1 is a perfect square?","a":{"t":"4"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5134","q":[
 {"i":95891,"s":"math","f":"SA","qt":"bonus","n":15,"q":"If z_1 = 3 − 4i and z_2 = 7 + i, find the absolute value of z_1 z_2 in simplest terms.","a":{"t":"25√2"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5135","q":[
-{"i":95892,"s":"math","f":"SA","qt":"tossup","n":16,"q":"What is the inverse of the 2x2 matrix (row 1: 6 10), (row 2: 3 5)?","a":{"t":"NO INVERSE (THE DETERMINANT IS 0)","ax":["IT HAS NO INVERSE","DOES NOT EXIST"]}}]},
+{"i":95892,"s":"math","f":"SA","qt":"tossup","n":16,"q":"What is the inverse of the 2x2 matrix (row 1: 6 10), (row 2: 3 5)?","a":{"t":"The matrix has no inverse","ac":["NO INVERSE (THE DETERMINANT IS 0)"],"ax":["IT HAS NO INVERSE","DOES NOT EXIST","singular","none","undefined"]}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5136","q":[
 {"i":95893,"s":"math","f":"MC","qt":"tossup","n":17,"q":"If θ is an angle such that sin(θ) < 0 and cos(θ) = 0, where in the coordinate plane is it located?","c":{"W":"Between the 2nd and 3rd quadrants","X":"Between the 3rd and 4th quadrants","Y":"Between the 1st and 4th quadrants","Z":"Between the 1st and 2nd quadrants"},"a":{"t":"Between the 3rd and 4th quadrants","l":"X"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5136","q":[
@@ -1960,7 +1960,7 @@
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5137","q":[
 {"i":95895,"s":"math","f":"MC","qt":"tossup","n":19,"q":"Given the equation of a conic section, y^2/16 − x^2/25 = 1, what is the length of the conjugate axis?","c":{"W":"16","X":"8","Y":"10","Z":"25"},"a":{"t":"10","l":"Y"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5137","q":[
-{"i":95896,"s":"math","f":"MC","qt":"bonus","n":20,"q":"Compute log base 2 of 2048^2","c":{"W":"20","X":"22","Y":"24","Z":"26"},"a":{"t":"22","l":"X"}}]},
+{"i":95896,"s":"math","f":"MC","qt":"bonus","n":20,"q":"Compute log_2(2048^2)","c":{"W":"20","X":"22","Y":"24","Z":"26"},"a":{"t":"22","l":"X"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5138","q":[
 {"i":95897,"s":"math","f":"MC","qt":"tossup","n":21,"q":"Which of the following cannot be the root of a polynomial with rational coefficients?","c":{"W":"5*i + 6","X":"phi -1/2, where phi is the golden ratio","Y":"√(3+i)","Z":"6 - π*i"},"a":{"t":"6 - π*i","l":"Z"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5138","q":[
@@ -1994,7 +1994,7 @@
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5148","q":[
 {"i":95911,"s":"math","f":"SA","qt":"bonus","n":38,"q":"Solve the following linear system of equations in 3 variables: 2x + y + 4z = 9; -x + 2y + 5z = -11; 5x + 3y + 3z = -4","a":{"t":"x = 4, y = −11, z = 3","ax":["(4, −11, 3)"]}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5149","q":[
-{"i":95912,"s":"math","f":"MC","qt":"tossup","n":39,"q":"To test products, there is a test that identifies 95% of defective products as defective, but also labels 10% of all working products as defective. If 85% of the products made are not defective, approximately what percentage of the products the test labels defective are actually defective?","c":{"W":"39%","X":"84%","Y":"67%","Z":"42%"},"a":{"t":"67%","l":"Y"}}]},
+{"i":95912,"s":"math","f":"MC","qt":"tossup","n":39,"q":"To test products, there is a test that identifies 95% of defective products as defective, but also labels 10% of all working products as defective. If 85% of the products made are not defective, approximately what percentage of the products the test labels defective are actually defective?","c":{"W":"39%","X":"84%","Y":"63%","Z":"42%"},"a":{"t":"63%","l":"Y"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5149","q":[
 {"i":95913,"s":"math","f":"SA","qt":"bonus","n":40,"q":"Compute the surface area of a cylinder with radius 8 and height 2","a":{"t":"160π"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5150","q":[
@@ -2004,11 +2004,11 @@
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5151","q":[
 {"i":95915,"s":"math","f":"SA","qt":"tossup","n":43,"q":"How many vertices does a dodecahedron have?","a":{"t":"20"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5151","q":[
-{"i":95916,"s":"math","f":"SA","qt":"bonus","n":44,"q":"In a+bi form, what is the square root of i (give the answer with positive imaginary part)?","a":{"t":"√2/2 + (√2/2)i","ax":["1/√2 + i/√2"]}}]},
+{"i":95916,"s":"math","f":"SA","qt":"bonus","n":44,"q":"In a+bi form, what is √i (give the answer with positive imaginary part)?","a":{"t":"√2/2 + (√2/2)i","ax":["1/√2 + i/√2"]}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5152","q":[
 {"i":95917,"s":"math","f":"SA","qt":"tossup","n":45,"q":"What is 11 base 5 in base 2?","a":{"t":"110"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5152","q":[
-{"i":95918,"s":"math","f":"SA","qt":"bonus","n":46,"q":"If log base 10 of x is 100, what is log base 100 of x?","a":{"t":"50"}}]},
+{"i":95918,"s":"math","f":"SA","qt":"bonus","n":46,"q":"If log_10 x is 100, what is log_100 x?","a":{"t":"50"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5153","q":[
 {"i":95919,"s":"math","f":"SA","qt":"tossup","n":47,"q":"What is the sum of the infinite geometric series whose first term is 1 and fourth term is 1/64?","a":{"t":"4/3"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5153","q":[
@@ -2092,17 +2092,17 @@
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5175","q":[
 {"i":95956,"s":"math","f":"SA","qt":"bonus","n":88,"q":"In a circle O, diameter AB is drawn. Chord CD intersects AB at P. If CP =3, DP =6, AP =x, and BP =x+4, compute the radius of the circle.","a":{"t":"√22"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5176","q":[
-{"i":95957,"s":"math","f":"SA","qt":"tossup","n":89,"q":"What is the value of the quantity (sin^4 x + 2cos^2 x sin^2 x + cos^4 x)^2?","a":{"t":"1"}}]},
+{"i":95957,"s":"math","f":"SA","qt":"tossup","n":89,"q":"What is the value of (sin^4 x + 2cos^2 x sin^2 x + cos^4 x)^2?","a":{"t":"1"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5177","q":[
 {"i":95959,"s":"math","f":"SA","qt":"bonus","n":91,"q":"In triangle ABC, AB=14, AC=13, and BC=15. Let the incenter be I. Compute CI in simplest radical form.","a":{"t":"√65"}}]},
-{"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5127","q":[
+{"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5129","q":[
 {"i":124937,"qt":"tossup","n":93,"s":"math","f":"MC","q":"Simplify (sin 15 cos 75 - cos 15 sin 75)/(cos 15 cos 75 + sin 15 sin 75).","c":{"W":"-√3","X":"1/2","Y":"-1/2","Z":"(√6 - √2)/2"},"a":{"t":"-√3","l":"W"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5178","q":[
 {"i":95960,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Maxwell’s equations are to electric and magnetic fields as [ ] equation is to the wave function for a particle.","a":{"t":"SCHRÖDINGER EQUATION","ac":["SCHRODINGER'S"],"ax":["SCHRODINGER EQUATION"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5179","q":[
 {"i":95961,"s":"phys","f":"MC","qt":"tossup","n":2,"q":"A non-relativistic free electron has kinetic energy K. If its wavelength doubles, what is its kinetic energy in terms of K?","c":{"W":"4K","X":"K/4","Y":"K","Z":"K/2"},"a":{"t":"K/4","l":"X"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5179","q":[
-{"i":95962,"s":"phys","f":"SA","qt":"bonus","n":3,"q":"An object with a magnetic moment of 83 N·m/T experiences what maximum torque, in N·m, when placed in an external magnetic field of 120 teslas?","a":{"t":"9960","ac":["9960 N·M"]}}]},
+{"i":95962,"s":"phys","f":"SA","qt":"bonus","n":3,"q":"An object with a magnetic moment of 83 N·m/T experiences what maximum torque, in N·m, when placed in an external magnetic field of 120 teslas?","a":{"t":"9960 N·m","ac":["9960"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5180","q":[
 {"i":95963,"s":"phys","f":"MC","qt":"bonus","n":4,"q":"A certain capacitor, in series with a 720-Ω resistor, is being charged. At the end of 10 ms(milliseconds) its charge is half the final value. The capacitance is about:","c":{"W":"9.6 μF","X":"14 μF","Y":"20 μF","Z":"7.2 F"},"a":{"t":"20 μF","l":"Y"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5181","q":[
@@ -2110,7 +2110,7 @@
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5181","q":[
 {"i":95965,"s":"phys","f":"SA","qt":"bonus","n":6,"q":"Resistor 1 has twice the resistance of resistor 2. They are connected in parallel to a battery. The ratio of the thermal energy generation rate in 1 to that in 2 is:","a":{"t":"1:2","ax":["0.5"],"rj":["2:1"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5182","q":[
-{"i":95966,"s":"phys","f":"SA","qt":"tossup","n":7,"q":"What is the equivalent capacitance in microfarads of two capacitors connected in series, one with a capacitance of 4 microfarads and the other with a capacitance of 2 microfarads?","a":{"t":"4/3","ac":["4/3 MICROFARADS"],"ax":["1.33 MICROFARADS","1.3333"]}}]},
+{"i":95966,"s":"phys","f":"SA","qt":"tossup","n":7,"q":"What is the equivalent capacitance in microfarads of two capacitors connected in series, one with a capacitance of 4 microfarads and the other with a capacitance of 2 microfarads?","a":{"t":"4/3 microfarads","ac":["4/3"],"ax":["1.33 MICROFARADS","1.3333","1 1/3"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5182","q":[
 {"i":95967,"s":"phys","f":"SA","qt":"bonus","n":8,"q":"What is the approximate capacitance, in farads, between two parallel plates of area 10 cm^2 separated by 1 meter in vacuum? Give your answer in scientific notation to two significant figures.","a":{"t":"8.9 × 10^-15","ax":["8.9 × 10^-15 F"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5183","q":[
@@ -2212,7 +2212,7 @@
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5213","q":[
 {"i":96011,"s":"phys","f":"SA","qt":"tossup","n":60,"q":"The Kondo effect describes this quantity's divergence at low temperatures. Strain gauges operate by detecting changes in this quantity, because it is proportional to length and inversely proportional to cross-sectional area. Its AC-circuit extension is the complex quantity impedance, and its inverse, measured in siemens, is the conductance. Equal to voltage divided by current, according to Ohm's law, it is high for insulators and low for conductors. Name this measure of how much an object opposes electric current.","a":{"t":"Resistance","ax":["electrical resistance"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5213","q":[
-{"i":96012,"s":"phys","f":"SA","qt":"bonus","n":61,"q":"What's the emf in volts produced by an inductor with an inductance of 0.3 henry and a current with equation I(t) = 2t^2 + 2 after 3 seconds of operation?","a":{"t":"3.6","ac":["3.6 VOLTS"],"ax":["−3.6 V"]}}]},
+{"i":96012,"s":"phys","f":"SA","qt":"bonus","n":61,"q":"What's the emf in volts produced by an inductor with an inductance of 0.3 henry and a current with equation I(t) = 2t^2 + 2 after 3 seconds of operation?","a":{"t":"3.6 volts","ac":["3.6"],"ax":["−3.6 V"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5214","q":[
 {"i":96013,"s":"phys","f":"MC","qt":"tossup","n":62,"q":"What's the critical angle in radians when a ray passes from a medium with index of refraction of 1.4 to a medium with index of refraction of 0.7?","c":{"W":"π/2","X":"π/3","Y":"π/6","Z":"π"},"a":{"t":"π/6","l":"Y"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5214","q":[
@@ -2226,7 +2226,7 @@
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5216","q":[
 {"i":96018,"s":"phys","f":"SA","qt":"bonus","n":67,"q":"A boat floating in fresh water displaces 16,000 N of water. How many newtons of saltwater would it displace if it floats in saltwater of specific gravity 1.17?","a":{"t":"16,000"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5217","q":[
-{"i":96019,"s":"phys","f":"SA","qt":"tossup","n":68,"q":"The quantity epsilon naught multiplied by the time derivative of electric flux represents what quantity in the Maxwell-Ampere equation?","a":{"t":"Displacement current"}}]},
+{"i":96019,"s":"phys","f":"SA","qt":"tossup","n":68,"q":"The quantity ε_0 multiplied by the time derivative of electric flux represents what quantity in the Maxwell-Ampere equation?","a":{"t":"Displacement current"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5218","q":[
 {"i":96020,"s":"phys","f":"SA","qt":"tossup","n":69,"q":"In a spherical shell with radius of 2 meters a magnetic field with strength of 2 teslas passes through. What is the net magnetic flux?","a":{"t":"0","ax":["0 wb","0 weber"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5218","q":[
@@ -2236,7 +2236,7 @@
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5219","q":[
 {"i":96023,"s":"phys","f":"MC","qt":"bonus","n":72,"q":"At the same instant that a 0.50-kg ball is dropped from 25m above Earth, a second ball, with a mass of 0.25 kg, is thrown straight upward from Earth’s surface with an initial speed of 15m/s. They move along nearby lines and pass each other without colliding. At the end of 2.0 s the height above Earth’s surface of the center of mass of the two-ball system is:","c":{"W":"3.0m","X":"5.0m","Y":"6.5m","Z":"7.1m"},"a":{"t":"7.1m","l":"Z"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5220","q":[
-{"i":96024,"s":"phys","f":"SA","qt":"tossup","n":73,"q":"What is the torque in newton-meters acting on a disk with radius of 3 meters, mass of 5kg, and rotating with an angular acceleration of 10 rad/s^2?","a":{"t":"225","ac":["225 N·M"],"ax":["225 newton-meters"]}}]},
+{"i":96024,"s":"phys","f":"SA","qt":"tossup","n":73,"q":"What is the torque in newton-meters acting on a disk with radius of 3 meters, mass of 5kg, and rotating with an angular acceleration of 10 rad/s^2?","a":{"t":"225 N·m","ac":["225"],"ax":["225 newton-meters"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5221","q":[
 {"i":96025,"s":"phys","f":"SA","qt":"tossup","n":74,"q":"Rank following electromagnetic radiations according to the energies of their photons, from least to greatest: 1. blue light 2. yellow light 3. x rays 4. radio waves","a":{"t":"4, 2, 1, 3","ax":["RADIO, YELLOW, BLUE, X-RAYS"],"rj":["3,1,2,4","1,2,3,4"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5221","q":[
@@ -2250,7 +2250,7 @@
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5223","q":[
 {"i":96030,"s":"phys","f":"MC","qt":"bonus","n":79,"q":"Which of the following is the major contributor to an atom's mass?","c":{"W":"the weak force","X":"the strong force","Y":"quarks","Z":"the higgs boson"},"a":{"t":"the strong force","l":"X"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5224","q":[
-{"i":96031,"s":"phys","f":"SA","qt":"tossup","n":80,"q":"A gear with 40 teeth turns clockwise at 200 revolutions per minute. This gear is driving another gear with 20 teeth, which in turn is driving another gear with 80 teeth. How fast is the third gear going, and in what direction?","a":{"t":"100 RPM CLOCKWISE","ac":["100 REVOLUTIONS PER MINUTE CLOCKWISE"],"ax":["clockwise at 100 rpm"]}}]},
+{"i":96031,"s":"phys","f":"SA","qt":"tossup","n":80,"q":"A gear with 40 teeth turns clockwise at 200 revolutions per minute. This gear is driving another gear with 20 teeth, which in turn is driving another gear with 80 teeth. How fast is the third gear going, and in what direction?","a":{"t":"100 revolutions per minute clockwise","ac":["100 RPM CLOCKWISE"],"ax":["clockwise at 100 rpm","100 clockwise","100 rev/min clockwise"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5224","q":[
 {"i":96032,"s":"phys","f":"MC","qt":"bonus","n":81,"q":"A diverging lens produces an image of a real object that is:","c":{"W":"virtual, smaller, and upright","X":"virtual, larger, and upright","Y":"real, smaller, and upside down","Z":"real, larger, and upright"},"a":{"t":"virtual, smaller, and upright","l":"W"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5225","q":[
@@ -2284,5 +2284,13 @@
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5233","q":[
 {"i":96047,"s":"phys","f":"SA","qt":"tossup","n":96,"q":"It is known that 28 g of a certain ideal gas occupy 22.4 liters at standard conditions. What volume, in liters, does 42 g of this gas occupy at standard conditions?","a":{"t":"33.6","ax":["33.6 LITERS"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5233","q":[
-{"i":96048,"s":"phys","f":"SA","qt":"bonus","n":97,"q":"If the force of a non-linear spring is defined as F(x) = 3x^2+2x+5, what is the work done on the spring if it's stretched to 3 meters from equilibrium?","a":{"t":"51 J"}}]}
+{"i":96048,"s":"phys","f":"SA","qt":"bonus","n":97,"q":"If the force of a non-linear spring is defined as F(x) = 3x^2+2x+5, what is the work done on the spring if it's stretched to 3 meters from equilibrium?","a":{"t":"51 J"}}]},
+{"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5088","q":[
+{"i":95815,"s":"ess","f":"SA","qt":"bonus","n":75,"q":"What does the Schwarzschild radius of a body represent?","a":{"t":"The radius which, if all of the mass of the body were contained within it, the body would become a black hole","ac":["RADIUS OF THE EVENT HORIZON"],"ax":["THE RADIUS WITHIN WHICH THE BODY'S MASS WOULD HAVE TO BE COMPRESSED TO FORM A BLACK HOLE","EVENT HORIZON","EVENT HORIZON RADIUS","RADIUS AT WHICH ESCAPE VELOCITY EQUALS THE SPEED OF LIGHT"]}}]},
+{"rl":"Sep 8 · Palo Alto","r":null,"u":"https://scibowldb.com/bonus/4886","q":[
+{"i":95521,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"What is the difference between strains and sprains?","a":{"t":"Strains are stretching/tearing of muscles; sprains are stretching/tearing of ligaments","ac":["STRAINS: MUSCLES; SPRAINS: LIGAMENTS"],"ax":["STRAIN IS A MUSCLE INJURY; SPRAIN IS A LIGAMENT INJURY","STRAINS INVOLVE MUSCLES AND SPRAINS INVOLVE LIGAMENTS","STRAINS ARE MUSCLES OR TENDONS; SPRAINS ARE LIGAMENTS","STRAINS ARE STRETCHED MUSCLES; SPRAINS ARE STRETCHED LIGAMENTS","strains are muscles, sprains are ligaments","strains affect muscles and sprains affect ligaments"]}}]},
+{"rl":"Aug 11 · Proof","r":null,"u":"https://scibowldb.com/bonus/4634","q":[
+{"i":95114,"s":"math","f":"MC","qt":"bonus","n":10,"q":"Which of the following digits cannot be the last digit of a nonnegative integer power of 4?","c":{"W":"4","X":"1","Y":"2","Z":"6"},"a":{"t":"2","l":"Y"}}]},
+{"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5177","q":[
+{"i":95958,"s":"math","f":"SA","qt":"tossup","n":90,"q":"In Triangle ABC the angle bisector of A intersects BC at D. Given AB=9, AC=21, and DB=6, compute DC.","a":{"t":"14"}}]}
 ]

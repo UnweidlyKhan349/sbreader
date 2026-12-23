@@ -49,7 +49,7 @@
 {"i":41692,"m":43},
 {"i":41693,"m":44,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":71133,"m":548,"set":{"q":"Let x(t) = cos(t) and y(t) = sin(t). What is dy/dx?","a.ax":["-cos(t)/sin(t)"]}}],
+{"i":71133,"m":44,"set":{"q":"Let x(t) = cos(t) and y(t) = sin(t). What is dy/dx?","a.ax":["-cos(t)/sin(t)"]}}],
 [
 {"i":41694,"m":45,"set":{"a.ax":["core helium flash"]}}],
 [
@@ -179,7 +179,7 @@
 {"i":41808,"m":30,"set":{"q":"Rank the following four components of the interstellar medium in terms of temperature from lowest to highest: I. H-I region II. H-II region III. Coronal gas IV. Molecular clouds","a.ax":["molecular clouds, H-I, H-II, coronal gas"]}},
 {"i":45122,"m":31,"set":{"a.t":"AGB stars will move onto the horizontal branch after the leaving the AGB"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41809,"m":32,"set":{"c.W":"dP/dt = kt","c.X":"dP/dt = kP","c.Y":"dP/dt = kP(1 − P)","c.Z":"dP/dt = kP(1 − t)","a.t":"dP/dt = kP(1 − P)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":41810,"m":33,"set":{"q":"What is the integral from 1 to infinity of the quantity x * e^(−x^2) dx?","c.W":"1/(2e)","c.X":"1/e","a.t":"1/(2e)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":41810,"m":33,"set":{"q":"What is ∫_1^∞ x · e^(−x^2) dx?","c.W":"1/(2e)","c.X":"1/e","a.t":"1/(2e)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41811,"m":34,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41812,"m":35,"set":{"s":"ess"}},
 {"i":41813,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -306,17 +306,15 @@
 {"i":41924,"m":16,"set":{"q":"Identify all of the following four laws that are considered exact laws rather than approximate laws by Noether’s theorem: I. Conservation of mass-energy II. Conservation of weak isospin III. Conservation of color charge IV. Conservation of flavor"}},
 {"i":41925,"m":17,"set":{"q":"Which of the following decibel values is closest to a sound intensity of 10 W/m^2, or the point where humans begin to feel pain?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41926,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":41927,"m":19,"set":{"a.ax":["2.512","10^0.4"]}}],
-[
-{"i":41928,"m":249,"set":{"q":"What is log_3(8) * log_8(243)?"}}],
-[
+{"i":41927,"m":19,"set":{"a.ax":["2.512","10^0.4"]}},
+{"i":41928,"m":20,"set":{"q":"What is log_3(8) * log_8(243)?"}},
 {"i":41929,"m":21,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41930,"m":22,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41931,"m":23,"set":{"s":"phys"}},
 {"i":41932,"m":24},
 {"i":41933,"m":25,"set":{"q":"During the citric acid cycle, what type of enzyme is responsible for catalyzing the reduction of NAD^(+) to form NADH?"}},
 {"i":41934,"m":26},
-{"i":41935,"m":27,"set":{"a.ax":["0.231 s^-1"]}},
+{"i":41935,"m":27,"set":{"q":"Adrian is observing the radioactive decay of Uranium-238. If he starts with 100 grams and ends with 12.5 grams in 9 seconds and given that ln 2 is 0.693, what is the rate constant of this reaction to three significant figures?","a.ax":["0.231 s^-1"]}},
 {"i":41936,"m":28,"set":{"a.ax":["bulk elastic modulus"]}},
 {"i":41937,"m":29,"set":{"q":"Two balls, one of mass 3 kg initially moving in the positive X direction at 2 m/s, and the other of mass 5 kg initially moving in the negative X direction at 10 m/s, collide. Given that the final velocities of the balls are -13 m/s and -1 m/s, answer the following two questions about this scenario: 1) Is this collision perfectly elastic, partially inelastic, or perfectly inelastic? 2) What is the change in kinetic energy of the two ball system throughout the scenario?","a.t":"1) Perfectly elastic; 2) 0","a.ax":["elastic, 0 J","elastic and 0"]}},
 {"i":41938,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -343,6 +341,7 @@
 {"i":41957,"m":4,"set":{"a.ax":["0.45 m and 0.3 m"]}},
 {"i":41958,"m":5,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41960,"m":7,"set":{"f":"MC","q":"Across which of the following geologic epochs did the Antarctic ice sheet form?","c":true,"c.W":"Paleocene-Eocene","c.X":"Eocene-Oligocene","c.Y":"Oligocene-Miocene","c.Z":"Miocene-Pliocene","a.t":"Eocene-Oligocene","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
+{"i":41959,"m":6,"set":{"q":"Arin has just invented time travel! He’s decided to go back to the Last Glacial Maximum, 18,000 years ago. Identify all of the following four modern day locations where he would expect to find glaciation: I. Mexico City, Mexico II. New Delhi, India III. Edinburgh, Scotland IV. Pretoria, South Africa"}},
 {"i":41961,"m":8,"set":{"q":"Given the Polynomial P(x) = ax^3 + bx^2 + cx + d, Identify all of the following statements that are always true regarding this polynomial: I. The sum of the roots is equal to −c/a II. The product of the roots is equal to −d/a III. There can be no real roots to this function"}},
 {"i":41962,"m":9},
 {"i":41963,"m":10,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -378,7 +377,7 @@
 {"i":45132,"m":41,"set":{"a.t":"Increases outside the sphere and remains constant within the sphere"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41992,"m":42},
 {"i":41993,"m":43},
-{"i":41994,"m":44},
+{"i":41994,"m":44,"set":{"q":"If f is a continuous function such that ∫_4^12 f(x) dx = 16, what is the average value of f on the closed interval from 4 to 12?"}},
 {"i":71135,"m":45,"set":{"q":"Solve the following improper integral: ∫_1^∞ 1/x^2 dx"}},
 {"i":41980,"m":29}],
 [
@@ -424,6 +423,7 @@
 {"i":45136,"m":38,"set":{"a.t":"Natural Log of Rate Constant Versus Reciprocal of Temperature"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42030,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42032,"m":41,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":42031,"m":40,"set":{"q":"A pulley, a solid disk with a mass of 2 kg and a radius of 1 meter, has a 2 kg mass and 5 kg mass connected to each other by a string. Assuming gravity to be 10 meters per second-squared, what is the acceleration of the masses?","a.t":"3.75"}},
 {"i":42033,"m":42,"set":{"q":"Order the following four layers of an ophiolite from DEEPEST to UPPERMOST: I. Sheeted dike complex II. Basaltic pillow lava III. Deep sea sediment IV. Gabbro layer"}},
 {"i":42034,"m":43},
 {"i":42035,"m":44,"set":{"q":"Suppose that 4^a = 11, 11^b = 18, 18^c = 25, and 25^d = 32. What is the product of a, b, c, and d?","a.ac":["2.5","2 ½"]}}],
@@ -462,6 +462,7 @@
 {"i":42064,"m":31,"set":{"a.ax":["upslope wind"]}},
 {"i":42065,"m":32},
 {"i":42067,"m":34,"set":{"s":"phys"}},
+{"i":42066,"m":33,"set":{"f":"MC","q":"Given positive integers m and n, with m < n, which of the following statements is TRUE about m and n?","c":true,"c.W":"0 ≤ √(mn) ≤ m","c.X":"1 ≤ √(mn) ≤ m","c.Y":"m ≤ √(mn) ≤ n","c.Z":"n ≤ √(mn) ≤ mn","a.t":"m ≤ √(mn) ≤ n","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":42068,"m":35,"set":{"s":"phys","a.ax":["e+","antielectron"]}},
 {"i":42069,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42070,"m":37,"set":{"a.ax":["genomic imprinting","imprinting"]}},
@@ -476,10 +477,8 @@
 [
 {"i":42077,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42078,"m":1,"set":{"a.ac":["L1"],"a.ax":["inner lagrangian point","lagrange point 1"],"a.rj":["LAGRANGE POINT"]}},
-{"i":42079,"m":2,"set":{"q":"What is the maximum possible number of negative roots in the equation 3x^5 + 5x^4 − 2x^3 + 7x^2 + 9x + 3?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":42080,"m":370,"set":{"q":"Solve (−√3 + i)^6."}}],
-[
+{"i":42079,"m":2,"set":{"q":"What is the maximum possible number of negative roots in the equation 3x^5 + 5x^4 − 2x^3 + 7x^2 + 9x + 3?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":42080,"m":3,"set":{"q":"Solve (−√3 + i)^6."}},
 {"i":42081,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42082,"m":5},
 {"i":42083,"m":6},
@@ -511,10 +510,8 @@
 {"i":42107,"m":32},
 {"i":42108,"m":33,"set":{"q":"Light of wavelength 500 pm is scattered by atoms in a crystalline solid, undergoing constructive interference. If planes of atoms in the solid have an interplanar distance of 250 pm, in degrees, what is the angle of incidence for a diffraction order of 1?"}},
 {"i":42109,"m":34,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42110,"m":35,"set":{"a.t":"1,2,3","a.ac":["ALL"]}}],
-[
-{"i":71137,"m":403,"set":{"q":"What is the exact derivative of 7^(e^x)?","a.t":"ln(7) · e^x · 7^(e^x)"}}],
-[
+{"i":42110,"m":35,"set":{"a.t":"1,2,3","a.ac":["ALL"]}},
+{"i":71137,"m":36,"set":{"q":"What is the exact derivative of 7^(e^x)?","a.t":"ln(7) · e^x · 7^(e^x)"}},
 {"i":42111,"m":37,"set":{"q":"How many perfect cubes divide the expression 3! * 5!","a.t":"2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42112,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42113,"m":39,"set":{"a.ax":["OSKM"]}},
@@ -532,10 +529,8 @@
 {"i":42124,"m":4},
 {"i":42125,"m":5,"set":{"q":"Which of the following quasiparticles does not result from spin-charge separation?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42126,"m":6,"del":["a.ac"]},
-{"i":42127,"m":7}],
-[
-{"i":71138,"m":8,"set":{"q":"Evaluate the limit as x goes to infinity of x^2/e^x"}}],
-[
+{"i":42127,"m":7},
+{"i":71138,"m":8,"set":{"q":"Evaluate the limit as x goes to infinity of x^2/e^x"}},
 {"i":42128,"m":9,"set":{"a.t":"1/35"}},
 {"i":42129,"m":10,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42130,"m":11,"set":{"s":"phys","q":"Researchers at Argonne National Laboratories are using nitrogen-vacancy centers and its spin properties to increase the sensitivity of various techniques. Which of the following techniques would not utilize NV centers?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -544,6 +539,7 @@
 {"i":42133,"m":14,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42134,"m":15,"set":{"q":"You are given the following two sets of reactions: A ⇌ B, K = 4; B ⇌ C, K = 1 × 10^-3. Giving your answer in scientific notation, what is the equilibrium constant of 2C ⇌ 2A?","a.t":"6.25 × 10^4"}},
 {"i":42136,"m":17},
+{"i":42135,"m":16,"set":{"q":"Which of the following particles DOES NOT have a neutrino as a possible decay product?","c.W":"Electron","a.t":"Electron","a.l":"W"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42137,"m":18},
 {"i":42138,"m":19},
 {"i":42139,"m":20,"set":{"q":"A parabola of the form y = x^2 + bx + c passes through the points (1, 6) and (-1, 6). Which of the following is equal to c?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -568,10 +564,8 @@
 {"i":42157,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":20,"q":"A 5 Amp current is used to electrolyze the following four molten chlorides: BeCl2, MgCl2, GaCl3, FeCl3. Deposition of 100 grams of which of the following metals will require the longest time?","c":true,"c.W":"Be","c.X":"Mg","c.Y":"Ga","c.Z":"Fe","a":true,"a.t":"Be","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":42158,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42159,"m":40,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":45144,"m":41}],
-[
-{"i":45145,"m":88,"set":{"q":"Observe the following light curve: This is the light curve of which of the following?","c.W":"RR Lyrae variable star","c.X":"Cepheid variable star","c.Y":"Mira variable star","c.Z":"Eclipsing binary star system","a.t":"Mira variable star","a.l":"Y","im":[{"f":"nsfbl/45145.webp","w":1361,"h":888}]},"order":["s","f","qt","n","q","a","c","im"],"sub":{"a":["t","l"]}}],
-[
+{"i":45144,"m":41},
+{"i":45145,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":22,"q":"Observe the following light curve: This is the light curve of which of the following?","c":true,"c.W":"RR Lyrae variable star","c.X":"Cepheid variable star","c.Y":"Mira variable star","c.Z":"Eclipsing binary star system","a":true,"a.t":"Mira variable star","a.l":"Y","im":[{"f":"nsfbl/45145.webp","w":1361,"h":888}]},"order":["s","f","qt","n","q","a","c","im"]},
 {"i":42160,"m":43},
 {"i":42161,"m":44,"set":{"q":"A square and circle have the same area. What is the ratio of the side length of the square to the radius of the circle?","c.W":"2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}]
 ]

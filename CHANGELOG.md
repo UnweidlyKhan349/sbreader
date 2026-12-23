@@ -493,3 +493,76 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Stats: ↑ and ↓ move between the tabs as ← and → do, and Home and End go to the first and last tab, as with Bootstrap's script.
 - Multiplayer: a room no longer takes a year range (or a toss-up/bonus, format, level or visual filter) from a player's settings change. The room has no control for any of them, so one sent by an older copy of the page became a filter nobody in the room could see or clear.
 - ESBOT 2 DE6 Bonus 11 (x + 1/x = 3) links its packet, at its page, like every other question; it was the one question with no source link.
+- Multiplayer: buzzing is fair whatever each player's connection. A buzz is judged by when it was pressed, not when it reached the player running the game, whose own buzz used to win every close race.
+- Multiplayer: the player popover no longer shows a ping, as on QB Reader.
+- Multiplayer: a malformed message from the player running the game is ignored instead of leaving the room stuck for everyone, even after that player had gone.
+- Math with thousands of nested or unclosed brackets (which only a hostile Multiplayer room could send) shows at once instead of freezing or failing to show the question.
+- Set List: the packet counts of Stanford 2026, DVHS 2025, MOSFET 2024 and Mira Loma Question Database match their set pages. A round spelled two ways was counted twice, so the list promised packets that opened as "No such packet."
+- Packet pages: four questions that aren't played (CSBL 17, ESBOT 2 packets 11 and 13, ICSBT 3 packet 13) show their pictures again instead of a broken image.
+- Accounts: a username can be any length (it was at most 24 characters), as on QB Reader. A long one is cut off with "…" in the navbar, with the whole name on hover, and wraps on the Account and home pages.
+- 33 questions are played again that had been left out only because their answer was written as a long sentence, though what they ask is a fact ("L/4; F", "53 AND 31", a figure's matching answer): among them four visual bonuses (CSBL, ESBOT 2, ICSBT 3) and SBST Spring's star bonus as its packet prints it.
+- 47 definition and "why" questions are played again ("What is the magnitude of a star?", "Why do most rocks sink in water?"): each has a short answer a player can say, and the packet's own wording is accepted too.
+- Grading: a numbered matching answer typed with each number run into its answer (`1y 2w 3x`, `1y2w3x`) is right, as `1 y 2 w 3 x` already was.
+- SBST and SBST (Spring) show each packet's actual questions: speriphery.com's rewordings and split-up bonuses were taken out, its visual bonuses are filed under their real number, and 12 visual bonuses whose pictures were never published are played in the packet's own words.
+- The questions whose wording differs from their packet are listed, with both texts, in docs/audit/rewritten-questions-2026-12-17.md.
+- Multiplayer: the counts in a player's popover sit in pills the size of QB Reader's (they were smaller circles).
+- 177 more questions with a longer printed answer are played again (the difference between heat and temperature, how a kettle lake forms, why neutrons make good bombarding particles): each answer is one idea a player says in a few words. Questions that ask for a process of several steps ("Explain longshore current") stay out.
+- Other tournaments' questions from speriphery.com give way to their packets: rewordings of a packet question are replaced by the packet's own, and copies of one sit in the packet's slot.
+- 38 questions whose rewording made them worse have their packet's wording again (LOST 3's sodium peroxide in hot water, not cold; sliding blocks, not rolling), and 7 damaged rewordings were repaired.
+- Multiplayer: deleting the " 2" from your name when that name is taken leaves "Bob 2" in the box, the name you still have (the box showed "Bob").
+- Play and Multiplayer: opening a dialog no longer moves the Buzz button sideways on computers with a visible scrollbar.
+- An open dropdown's button shows as pressed, as on QB Reader: the navbar's Database and theme buttons in full black, and a checklist's label (not its caret) with the dark outline.
+- 18 questions put back today that ask how a process or phenomenon happens (how a kettle lake forms, how a drift bottle works) are left out again: a player isn't expected to explain one.
+- Answers cut down to a short form show the packet's own answer again ("IT WILL FLOAT", "NEW LUMINOSITY IS L/4, FLUX DENSITY STAYS AS F"), with the short form still accepted: 311 questions.
+- 13 questions whose rewording was in doubt were settled after a second reading: seven have their packet's words back (the Uranus question keyed "observed by ancient astronomers" again, the walking question keyed 1.2 km), six had the wrong part fixed, and one with two right answers was taken out.
+- Multiplayer: other players' rows no longer turn grey when you point at them, press them or click them, as on QB Reader. A player's stats open as the mouse button goes down and stay open when you click the row again; a click anywhere else, the popover included, closes them, as on QB Reader.
+- 185 "why", "explain" and definition questions put back this week are left out again: their answers are reasons or definitions in words that a player can't realistically give or a grader can't judge. 54 whose answer is a term, a formula, an outcome or a matching stay.
+- Answers show their packet's answer line where the key had dropped words the packet prints: units ("10 METERS PER SECOND"), the sentence around the answer ("THE CURRENT IS ZERO"), labels ("CATHODE = COPPER; ANODE = CHLORINE") and full names ("SIR WILLIAM CROOKES"), with the old answer still accepted: 141 questions. Two that couldn't be answered on their own ("this penicillin", the cause of moonquakes) are left out.
+- The navbar's Database and theme buttons no longer turn full black (full white in Night) while their menu is open.
+- Multiplayer: another player's ▾ arrow is outlined while it's pressed or its menu is open, and the Votekick menu no longer runs off the screen's edge: it ends under the arrow, as on QB Reader.
+- Grading: infinity keeps its sign. "infinity" is no longer accepted for "−infinity" (or the other way round), "negative infinity" is right for "−∞" rather than only close, and a typed "∞" counts as "infinity".
+- Play and Multiplayer pick each question at random from every question that matches, instead of taking the subjects in turn: a subject now comes up as often as it has questions, so Energy is rare even with every subject on (Play and new rooms start with every subject on; General still starts with Energy off).
+- Grading: more small typos are marked Close instead of wrong: two letters swapped ("nuetron", "heluim", "nobel gases") and one slip in a four-letter word ("irn" for iron). A typo is still never marked right.
+- Set and packet pages show each question's subject as its packet prints it (General Science, Energy, Life Science, Astronomy …), even where Play and the Database file it under another subject.
+- Corrected a wrong answer key (a first-order half-life question now keyed NONE) and four slips in question text found by reading a random sample of the bank; a few more equivalent answers are accepted.
+- Answer keys and choices that were still read out in words ("10 times the square root of 2", "3600 OVER 121", "3 times ten to the 5th") are written in notation (10√2, 3600/121, 3 × 10^5); the spoken form is still accepted.
+- Grading: leaving out a division sign is wrong ("h(2pi)" for h/(2π)), and an answer key written with superscripts (8π²) no longer accepts the answer without its power (8π).
+- Answer lines show the alternatives a packet prints the way the packet lists them: its first alternative as the answer and the others under "accept", in its order ("PSEUDOPODS (accept: PSEUDOPODIA)", "SPLEEN (accept: LIVER)").
+- Two new tournaments from isobowl.com: MOOSE 2026 MS (644 middle-school questions) and the first released round of the ISOBowl Invitational 2026 (48).
+- The navbar's Database and theme buttons show in full black (full white in Night) again while their menu is open, as on QB Reader.
+- Menus in Night (the theme menu, your name's menu, a player's Votekick menu) have the faint grey edge the Database menu has, and the Votekick menu no longer has extra space above its first item.
+- Multiplayer: a player's popover no longer slides up under the navbar as you scroll the list toward the top; it moves below the player's row first.
+- Math read out in words in about 1,150 questions and answer choices is now written in notation ("the integral from 0 to 2 of the square root of …" reads ∫_0^2 √(…) dx).
+- Six "name any four"-style questions that print the whole list now take any four (or two, three, five) of the listed items, instead of wanting all of them.
+- The navbar scrolls away with the page, as QB Reader's does, instead of staying at the top of the window.
+- Multiplayer: the ▾ arrow beside another player's name has QB Reader's tall rounded outline when pressed or open, instead of a small circle.
+- Set and packet pages show the questions in their packets' wording again, where math was written in notation on December 20 for Play, Multiplayer and the Database.
+- Math notation is read one character at a time (∫, 0, 2, √, (, 2, x, …), as it would be spoken, instead of as one short word; numbers, percents and decimals still read as one word.
+- Multiplayer: "N active players in M active rooms" counts private rooms and their players too (re-run `supabase/schema.sql` for this).
+- Set and packet pages show every question as its packet prints it (spelling typos and extraction damage aside), not only where math was written in notation; the packet errors this brings back are listed in `docs/audit/packet-text-2026-12-21.md`.
+- Set and packet pages show each packet's own answer line (key, letter and accept notes), its pronunciation guides and its "Is it:" prompts, with only obvious typos, formatting and lost symbols repaired. Where a packet's answer is wrong, Play, Multiplayer and the Database keep the corrected one.
+- Grading: the number in front of a variable, √ or π no longer passes for the whole answer (`90` for `90 x^3`), and a number with a unit has to be the right size in that unit (`3700 pascals` is wrong for `3.7 × 10^6 PASCALS`).
+- Set and packet pages show each packet's whole text, for played and unplayed questions: its subject, choice letters and answer line exactly as printed, with writers' tags, notes and solutions. Only obvious typos, formatting and lost symbols are repaired.
+- 1,402 packet links that opened a whole folder, an unreadable file or the wrong page now open the packet at the question.
+- 969 more questions to play: questions left out as wrong, unreadable or copies are back with a fix (a wrong key corrected, a missing word, formula or symbol put back), and two picture questions from Mira Loma's packets are new. 33 went out: practice-set copies, 111508 and 114400.
+- Every question, played or not, now has a link to its source: 775 unplayed ones had none. About 2,500 more links open their packet at the question's page.
+- About 100 questions still read math aloud or kept a leftover "Is it" or reading guide; they are written like the rest now.
+- 38 more questions to play: ones left out as dated, not science or a repeat, reworded so their answer holds ("theorized for decades but not detected until 2012" for the Higgs boson).
+- If one tournament's questions can't be downloaded, Play and the Database carry on with the others and say so, instead of not working at all; a download that fails is tried again twice.
+- After an update, the copy of the site kept for offline use is updated right away, even while figures are still being saved.
+- Multiplayer: a private room's owner keeps the crown when their computer's clock is wrong.
+- Opening a Database search link no longer freezes a slow phone for several seconds.
+- Pages that need JavaScript say so when it's off.
+- Room heartbeats stay quick however many players are listed, and saved settings have a size limit (re-run `supabase/schema.sql` for this).
+- Four questions showed raw code or stray marks in their math (`8\sqrt{2}`, `10 ^ 15`); they are written properly now.
+- Answers in the wrong order no longer pass: a ranking typed as names (`quartz, topaz, fluorite, calcite` for the opposite order), a point's coordinates swapped (`1, 5` for (5, 1)), other lists of numbers asked for in order, and one item number for a whole ranking (`3` for `2, 1, 3`).
+- 34 questions accepted an answer their packet says not to accept; the packet's word counts now.
+- About 200 questions from Mira Loma's and Tycho's packets had lost the numbers of their lists, or had them stuck to the words before, while the answer was "2 and 3". The numbers are back, here and on the packet pages.
+- Firefox: Tab stays inside an open dialog, as in other browsers. It went on to the page behind it.
+- Multiplayer: the room's history says "Bob left the game" also when Bob was the player whose browser ran the game. Only the others' leaving was mentioned.
+- Multiplayer: when the player whose browser ran the game left a room of three or more, one of the others could be stuck on the old question while the rest played on, and the history could name the wrong player as having left. Everyone now follows whoever takes over.
+- The questions brought back on December 22 were read a second time. One had a wrong key (25021, the bifluoride ion), three had two right choices, one had a wrong fact and one didn't say how to round; all are fixed. Nine more questions take right answers they refused, such as "sec x + C" and "TOV limit".
+- About 100 questions had a plain misspelling ("equillibrium", "occuring", "principle quantum number") or a lost superscript. They are fixed, here and on the packet pages.
+- 919 more questions to play. Every question still left out as wrong was read again beside its packet, and these had a fix: a wrong key worked out, a lost number, formula or choice put back, a second right choice replaced. The set and packet pages still show what the packets print.
+- "Name any four of the six quarks" takes any four, and about 35 questions like it no longer want the whole list.
+- Questions that ask for an order in other words ("list … by coolest to hottest", "from innermost to outermost") no longer take the items in any order, about 30 questions.

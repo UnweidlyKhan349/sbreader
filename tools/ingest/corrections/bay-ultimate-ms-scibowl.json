@@ -9,15 +9,11 @@
 {"i":53018,"m":6,"set":{"q":"Which of the following rocks is classified as igneous?","c":true,"c.W":"Limestone","c.X":"Shale","c.Y":"Basalt","c.Z":"Chert","a.t":"Basalt","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53019,"m":7},
 {"i":53020,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":5,"q":"Which of the following is equal to the expression: 3 log(6) - log(8)?","c":true,"c.W":"log(9/8)","c.X":"log(10)","c.Y":"log(27)","c.Z":"log(208)","a":true,"a.t":"log(27)","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
-{"i":53021,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"An AP Physics 1 class has 67 students, but AP Physics 2 only has 65 seats available in the class. In how many ways can 65 students be chosen at random from AP Physics 1 to attend AP Physics 2?","a":true,"a.t":"2211"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":53022,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":6,"q":"Which of the following are names for models of enzymatic activity? 1. Fluid mosaic 2. Lock and key 3. Induced fit","a":true,"a.t":"2 and 3","a.ac":["lock and key and induced fit"]},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53021,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"An AP Physics 1 class has 67 students, but AP Physics 2 only has 65 seats available in the class. In how many ways can 65 students be chosen at random from AP Physics 1 to attend AP Physics 2?","a":true,"a.t":"2211"},"order":["s","f","qt","n","q","a"]},
+{"i":53022,"m":8,"set":{"q":"Which of the following are names for models of enzymatic activity? 1. Fluid mosaic 2. Lock and key 3. Induced fit","a.ac":["lock and key and induced fit"]}},
 {"i":53023,"m":9,"set":{"a.ac":["hardy weinberg","hardy-weinberg","HWE"]}},
-{"i":53024,"m":10,"set":{"q":"Which of the following elements has the highest ionization energy?","c":true,"c.W":"Lithium","c.X":"Sodium","c.Y":"Potassium","c.Z":"Rubidium","a.t":"Lithium","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":53025,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":7,"q":"Identify all of the following 4 atoms which violate the Aufbau principle. 1. Titanium 2. Chromium 3. Copper 4. Zinc","a":true,"a.t":"2, 3"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53024,"m":10,"set":{"q":"Which of the following elements has the highest ionization energy?","c":true,"c.W":"Lithium","c.X":"Sodium","c.Y":"Potassium","c.Z":"Rubidium","a.t":"Lithium","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
+{"i":53025,"m":11,"set":{"q":"Identify all of the following 4 atoms which violate the Aufbau principle. 1. Titanium 2. Chromium 3. Copper 4. Zinc"}},
 {"i":53026,"m":12,"set":{"a.ac":["Elastic Modulus","modulus of elasticity"]}},
 {"i":53027,"m":13,"set":{"q":"Which of the following best describes the difference between transverse and longitudinal waves?","c":true,"c.W":"Transverse waves require a medium while longitudinal waves don't","c.X":"Longitudinal waves require a medium while transverse waves don't","c.Y":"Transverse waves oscillate parallel to the wave while longitudinal waves oscillate perpendicular to the wave","c.Z":"Longitudinal waves oscillate parallel to the wave while transverse waves oscillate perpendicular to the wave","a.t":"Longitudinal waves oscillate parallel to the wave while transverse waves oscillate perpendicular to the wave","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53028,"m":14,"set":{"q":"What is the mineral name for the gemstone citrine, which has chemical formula SiO2?","c":true,"c.W":"Chrysoberyl","c.X":"Quartz","c.Y":"Garnet","c.Z":"Zircon","a.t":"Quartz","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
@@ -29,29 +25,20 @@
 {"i":53034,"m":18},
 {"i":53035,"m":19,"set":{"q":"Which of the following best characterizes electron capture decay?","c":true,"c.W":"An electron is added to an orbital of an atom","c.X":"An electron is destroyed","c.Y":"An electron and a neutron combine to form an antiproton","c.Z":"An electron and a proton combine to form a neutron","a.t":"An electron and a proton combine to form a neutron","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53036,"m":20,"set":{"q":"Ammeters and Voltmeters both consist of a resistor and which of the following circuit elements?","c":true,"c.W":"Galvanometer","c.X":"Inductor","c.Y":"Capacitor","c.Z":"Switch","a.t":"Galvanometer","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
-{"i":53037,"m":21}],
-[
-{"i":53038,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":14,"q":"Order the following four planets by increasing density. 1. Mercury 2. Venus 3. Mars 4. Jupiter","a":true,"a.t":"4, 3, 2, 1"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53037,"m":21},
+{"i":53038,"m":22,"set":{"q":"Order the following four planets by increasing density. 1. Mercury 2. Venus 3. Mars 4. Jupiter"}},
 {"i":53039,"m":23,"set":{"q":"Liam is superior to Stefan since Liam is a tournament director while Stefan is a moderator. However, what does the term superior mean in astronomy?","c":true,"c.W":"Planets with orbits closer to the Sun than Earth","c.X":"Planets with orbits further from the Sun than Earth","c.Y":"Planets that have a higher surface temperature than Earth","c.Z":"Planets that have a lower surface temperature than Earth","a.t":"Planets with orbits further from the Sun than Earth","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
-{"i":53040,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":15,"q":"By name or number, order the following numbers from lowest to highest. 1. 3^5 2. 4^4 3. 5^3","a":true,"a.t":"3, 1, 2"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":53041,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":15,"q":"By name or number, identify which of the following are equal to 0. 1. 56 mod 7 2. The number of primes between 90 and 96 inclusive 3. Floor of -0.4","a":true,"a.t":"1 and 2"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":53042,"m":24,"set":{"a.ac":["mycorrhiza","mycorrhizal association"]}}],
-[
-{"i":53043,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":16,"q":"What is the largest protein in the human body?","a":true,"a.t":"Titin","a.ac":["connectin"]},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":53044,"m":26,"set":{"q":"Order the following 3 diatomic molecules by increasing bond enthalpy: 1. N2 2. O2 3. Cl2"}}],
-[
-{"i":53045,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":17,"q":"Identify all of the following atomic models that represent electrons as points in space. 1. Plum pudding model 2. Bohr model 3. Quantum mechanical model","a":true,"a.t":"1, 2"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53040,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":15,"q":"By name or number, order the following numbers from lowest to highest. 1. 3^5 2. 4^4 3. 5^3","a":true,"a.t":"3, 1, 2"},"order":["s","f","qt","n","q","a"]},
+{"i":53041,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":15,"q":"By name or number, identify which of the following are equal to 0. 1. 56 mod 7 2. The number of primes between 90 and 96 inclusive 3. Floor of -0.4","a":true,"a.t":"1 and 2"},"order":["s","f","qt","n","q","a"]},
+{"i":53042,"m":24,"set":{"a.ac":["mycorrhiza","mycorrhizal association"]}},
+{"i":53043,"m":25},
+{"i":53044,"m":26,"set":{"q":"Order the following 3 diatomic molecules by increasing bond enthalpy: 1. N2 2. O2 3. Cl2"}},
+{"i":53045,"m":27,"set":{"q":"Identify all of the following atomic models that represent electrons as points in space. 1. Plum pudding model 2. Bohr model 3. Quantum mechanical model"}},
 {"i":53046,"m":28,"set":{"q":"Yash has managed to balance a pen on its cap so that it stands upright. Which of the following best describes the equilibrium of this pen?","c":true,"c.W":"Stable","c.X":"Unstable","c.Y":"Neutral","c.Z":"Dynamic","a.t":"Unstable","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53047,"m":29},
 {"i":53048,"m":30},
 {"i":53049,"m":31,"set":{"a.ac":["Hubble-Lemaitre law"]}},
-{"i":53050,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":20,"q":"Lucas is practicing science bowl and is trying to reach exactly 68 points. If each question can either offer +14 or -4 points, what is the minimum number of questions he needs to achieve this score if he starts at 0 points?","a":true,"a.t":"10"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53050,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":20,"q":"Lucas is practicing science bowl and is trying to reach exactly 68 points. If each question can either offer +14 or -4 points, what is the minimum number of questions he needs to achieve this score if he starts at 0 points?","a":true,"a.t":"10"},"order":["s","f","qt","n","q","a"]},
 {"i":53051,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":20,"q":"Find the point (x, y) that satisfies the two equations: y = 2x - 5 and y = x^2 - 4.","a":true,"a.t":"(1, -3)"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":53052,"m":0},
@@ -66,15 +53,11 @@
 {"i":53061,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":5,"q":"Students are writing a computer program to store the masses and volumes of various samples. Which of the following data types would store the density of a given sample?","c":true,"c.W":"Double","c.X":"Integer","c.Y":"Long","c.Z":"String","a":true,"a.t":"Double","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53062,"m":8,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53063,"m":9},
-{"i":53064,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":53065,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":7,"q":"The electrolysis of water produces which of the following diatomic gases? 1. Hydrogen 2. Helium 3. Nitrogen 4. Oxygen","a":true,"a.t":"1, 4"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53064,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":53065,"m":11,"set":{"q":"The electrolysis of water produces which of the following diatomic gases? 1. Hydrogen 2. Helium 3. Nitrogen 4. Oxygen"}},
 {"i":53066,"m":12,"set":{"a.ac":["monopole"]}},
-{"i":53067,"m":13}],
-[
-{"i":53068,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":9,"q":"What is the intrusive equivalent of andesite?","a":true,"a.t":"Diorite"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53067,"m":13},
+{"i":53068,"m":14},
 {"i":53069,"m":15},
 {"i":53070,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":10,"q":"Which of the following best describes the roots of the polynomial x^3 + x^2 + x + 1?","c":true,"c.W":"0 real; 3 complex","c.X":"1 real; 2 complex","c.Y":"2 real; 1 complex","c.Z":"3 real; 0 complex","a":true,"a.t":"1 real; 2 complex","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53071,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":10,"q":"Order the following three sorting algorithms by increasing worst-case time complexity. 1. Selection Sort 2. Merge Sort 3. Bogosort","a":true,"a.t":"2, 1, 3"},"order":["s","f","qt","n","q","a"]},
@@ -90,16 +73,12 @@
 {"i":53081,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":15,"q":"The mean weight of all of the BUMS staff is roughly 130 pounds. Liam is particularly heavy and weighs 155 pounds. If the standard deviation of the weights is 10 pounds, what is the z-score of Liam's weight?","a":true,"a.t":"2.5"},"order":["s","f","qt","n","q","a"]},
 {"i":53082,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53083,"m":25,"set":{"c.X":"After many years of a bell being rung at lunchtime, Liam begins salivating whenever he hears a bell"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":53084,"m":26}],
-[
-{"i":53085,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":17,"q":"Select all of the three following quantities that catalysts lower. 1. Equilibrium constant 2. Rate of consumption of reactants 3. Activation energy","a":true,"a.t":"3 only"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53084,"m":26},
+{"i":53085,"m":27,"set":{"q":"Select all of the three following quantities that catalysts lower. 1. Equilibrium constant 2. Rate of consumption of reactants 3. Activation energy"}},
 {"i":53086,"m":28},
 {"i":53087,"m":29,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":53088,"m":30,"set":{"q":"What property of a star determines its position on the main sequence of the Hertzsprung–Russell diagram?","c":true,"c.W":"Surface temperature","c.X":"Core temperature","c.Y":"Luminosity","c.Z":"Mass","a.t":"Mass","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":53089,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":19,"q":"What seismic wave has the highest velocity?","a":true,"a.t":"P wave","a.ac":["primary wave","pressure wave"]},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53088,"m":30,"set":{"q":"What property of a star determines its position on the main sequence of the Hertzsprung–Russell diagram?","c":true,"c.W":"Surface temperature","c.X":"Core temperature","c.Y":"Luminosity","c.Z":"Mass","a.t":"Mass","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
+{"i":53089,"m":31,"set":{"a.ac":["primary wave","pressure wave"]}},
 {"i":53090,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":20,"q":"Aaron is spelled a-a-r-o-n. If he has all of these letters printed out, ignoring capitalization, what is the probability that any random arrangement of these letters spell Aaron?","a":true,"a.t":"1/60"},"order":["s","f","qt","n","q","a"]},
 {"i":53091,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":20,"q":"In Clash Royale, 1 elixir is generated roughly every 3 seconds. If a game has 2 minutes of 1x elixir production, 2 minutes of 2x elixir production, and 1 minute of 3x elixir production, how much elixir is produced in total?","a":true,"a.t":"180"},"order":["s","f","qt","n","q","a"]}],
 [
@@ -112,71 +91,51 @@
 {"i":53098,"m":6},
 {"i":53099,"m":7,"set":{"q":"Which of the following atmosphere layers do comets burn up in?","c":true,"c.W":"Troposphere","c.X":"Stratosphere","c.Y":"Mesosphere","c.Z":"Thermosphere","a.t":"Mesosphere","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53100,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":5,"q":"A point (2, 3) is first reflected across the line y = x, then reflected across the y-axis, then moved two units to the left. What is the final position of this point?","a":true,"a.t":"(-5, 2)"},"order":["s","f","qt","n","q","a"]},
-{"i":53101,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"By name or number, identify which of the following 4 lines lies have at least some part of it inside a circle? 1. Diameter 2. Chord 3. Tangent 4. Secant","a":true,"a.t":"1, 2, 4"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":53102,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":6,"q":"Which of the following is NOT true of viruses?","c":true,"c.W":"Viruses can live on their own","c.X":"Many viruses have circular chromosomes","c.Y":"Viruses are enclosed by a protein coat","c.Z":"Viruses possess the ability to evolve quickly","a":true,"a.t":"Viruses can live on their own","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":53101,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"By name or number, identify which of the following 4 lines lies have at least some part of it inside a circle? 1. Diameter 2. Chord 3. Tangent 4. Secant","a":true,"a.t":"1, 2, 4"},"order":["s","f","qt","n","q","a"]},
+{"i":53102,"m":8,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53103,"m":9,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53104,"m":10},
 {"i":53105,"m":11,"set":{"q":"On the NFPA 704 Safety diamond, which describes various hazards associated with working with particular chemicals, what does the yellow square correspond to?","c":true,"c.W":"Safety","c.X":"Reactivity","c.Y":"Flammability","c.Z":"Specific Hazards","a.t":"Reactivity","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53106,"m":12,"set":{"a.ac":["Doppler shift"]}},
 {"i":53107,"m":13},
-{"i":53108,"m":14}],
-[
-{"i":53109,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":9,"q":"Which of the following is NOT a unit of distance?","c":true,"c.W":"Light-year","c.X":"Astronomical Unit","c.Y":"Parsecs","c.Z":"Arcminute","a":true,"a.t":"Arcminute","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":53108,"m":14},
+{"i":53109,"m":15,"set":{"q":"Which of the following is NOT a unit of distance?","c":true,"c.W":"Light-year","c.X":"Astronomical Unit","c.Y":"Parsecs","c.Z":"Arcminute","a.t":"Arcminute","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53110,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":10,"q":"In a group of 10 people, 8 play Clash Royale and 6 play Brawl Stars. Given that these two are independent, if a random person chosen plays Clash Royale, what is the probability that they don't play Brawl Stars?","a":true,"a.t":"0.4","a.ac":["⅖, 4/10"]},"order":["s","f","qt","n","q","a"]},
 {"i":53111,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":10,"q":"Ann has 720 credits that she could use to spend on League of Legends skins. She wants 10 skins, with a legendary skin costing 100 credits while an epic skin costs 60 credits. If she spends all her credits, how many epic skins will she have?","a":true,"a.t":"7"},"order":["s","f","qt","n","q","a"]},
 {"i":53112,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":53113,"m":17,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":53114,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":12,"q":"By name or number, rank the following 4 intermolecular forces by increasing strength. 1. Ion-dipole 2. Dipole-dipole 3. Hydrogen bonds 4. London dispersion forces","a":true,"a.t":"4, 2, 3, 1"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53113,"m":17,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":53114,"m":18,"set":{"q":"By name or number, rank the following 4 intermolecular forces by increasing strength. 1. Ion-dipole 2. Dipole-dipole 3. Hydrogen bonds 4. London dispersion forces"}},
 {"i":53115,"m":19,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":53116,"m":20,"set":{"f":"SA","a.ac":["adiabatic process"]}}],
-[
-{"i":53117,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":13,"q":"Rank the following forces from weakest to strongest at very short distances. 1. Weak nuclear force 2. Strong nuclear force 3. Electromagnetic force 4. Gravitational force","a":true,"a.t":"4, 1, 3, 2","a.ac":["gravity, weak, electromagnetic, strong"]},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53116,"m":20,"set":{"f":"SA","a.ac":["adiabatic process"]}},
+{"i":53117,"m":21,"set":{"q":"Rank the following forces from weakest to strongest at very short distances. 1. Weak nuclear force 2. Strong nuclear force 3. Electromagnetic force 4. Gravitational force","a.ac":["gravity, weak, electromagnetic, strong"]}},
 {"i":53118,"m":22,"set":{"q":"Which of the following is closest to the thickness of Saturn's rings?","c":true,"c.W":"1 meter","c.X":"10 meters","c.Y":"1 kilometer","c.Z":"100 kilometers","a.t":"10 meters","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53119,"m":23,"set":{"f":"MC","q":"Proteus, Thalassa, and Triton are moons of which planet?","c":true,"c.W":"Jupiter","c.X":"Saturn","c.Y":"Uranus","c.Z":"Neptune","a.t":"Neptune","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53120,"m":-1,"set":{"s":"energy","f":"MC","qt":"tossup","n":15,"q":"What is the class of algorithms that always choose the option that offers the greatest immediate benefit?","c":true,"c.W":"Prefix sum algorithm","c.X":"Greedy algorithm","c.Y":"Suffix sum algorithm","c.Z":"Binary sort algorithm","a":true,"a.t":"Greedy algorithm","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53121,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":15,"q":"What is the base 2 number 101000101110 expressed in hexadecimal?","a":true,"a.t":"A2E","a.ac":["0xA2E"]},"order":["s","f","qt","n","q","a"]},
 {"i":53122,"m":24},
 {"i":53123,"m":25,"set":{"q":"Huntington's disease is caused by many repeats of which of the following four nucleotides? 1. Adenine 2. Cytosine 3. Guanine 4. Thymine","a.ac":["cag"]}},
-{"i":53124,"m":26}],
-[
-{"i":53125,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":17,"q":"Select all the following 3 statements about glass that are true at room temperature. 1. It is a crystalline solid 2. It is an amorphous solid 3. It is very malleable","a":true,"a.t":"2 only"},"order":["s","f","qt","n","q","a"]},
-{"i":53126,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":18,"q":"By name or number, identify which of the following are fermions. 1. Photon 2. Electron 3. Neutron","a":true,"a.t":"2, 3"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53124,"m":26},
+{"i":53125,"m":27,"set":{"q":"Select all the following 3 statements about glass that are true at room temperature. 1. It is a crystalline solid 2. It is an amorphous solid 3. It is very malleable"}},
+{"i":53126,"m":28,"set":{"q":"By name or number, identify which of the following are fermions. 1. Photon 2. Electron 3. Neutron","a.t":"2, 3"}},
 {"i":53127,"m":29,"set":{"q":"By name or number, identify all of the following that are products of a beta-minus decay. 1. Electron 2. Positron 3. Neutrino","a.rj":["1 and 3, neutrinos and antineutrinos are different"]}},
 {"i":53128,"m":30,"set":{"a.ac":["orogenesis"]}},
-{"i":53129,"m":31}],
-[
-{"i":53130,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":20,"q":"Which of the following trigonometric functions has a period of 2π and evaluates to -1 when x=π?","c":true,"c.W":"Cosecant","c.X":"Tangent","c.Y":"Sine","c.Z":"Cosine","a":true,"a.t":"Cosine","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":53129,"m":31},
+{"i":53130,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":20,"q":"Which of the following trigonometric functions has a period of 2π and evaluates to -1 when x=π?","c":true,"c.W":"Cosecant","c.X":"Tangent","c.Y":"Sine","c.Z":"Cosine","a":true,"a.t":"Cosine","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53131,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":20,"q":"If Stefan orders 4 cigarettes initially and then orders 5 times the number of cigarettes for each subsequent order, how many orders will it take for him to reach 500 cigarettes in one order?","a":true,"a.t":"4"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":53132,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53133,"m":1,"set":{"a.ac":["r selection","r-selection"]}},
-{"i":53134,"m":2}],
-[
-{"i":53135,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":2,"q":"Order the following three acids given their concentrations by increasing pH. 1. 0.1M hydrochloric acid 2. 1M sulfuric acid 3. 0.1M acetic acid","a":true,"a.t":"2, 1, 3"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53134,"m":2},
+{"i":53135,"m":3,"set":{"q":"Order the following three acids given their concentrations by increasing pH. 1. 0.1M hydrochloric acid 2. 1M sulfuric acid 3. 0.1M acetic acid"}},
 {"i":53136,"m":4,"set":{"q":"The temperature of a gas is directly proportional to what characteristic of the gas particles?","c":true,"c.W":"Speed","c.X":"Momentum","c.Y":"Average kinetic energy","c.Z":"Density","a.t":"Average kinetic energy","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53137,"m":5,"set":{"f":"MC","q":"A ball is thrown fast enough into a pool from above so that it touches the bottom. Which of the following best describes the buoyant force the ball experiences from the moment it touches the water to the moment it hits the bottom?","c":true,"c.W":"Always increases","c.X":"Remains constant","c.Y":"Increases, then remains constant","c.Z":"Increases, then decreases","a.t":"Increases, then remains constant","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53138,"m":6},
-{"i":53139,"m":7}],
-[
-{"i":53140,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":5,"q":"Given a function f(x) = x^2 + 5, what is f inverse of 69?","a":true,"a.t":"Undefined"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":53141,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":5,"q":"Which is true regarding a distribution that is heavily skewed to the right?","c":true,"c.W":"The mean is greater than the median","c.X":"The median is greater than the mean","c.Y":"The median and mean are roughly equal","c.Z":"The mean and the median have no fixed relationship","a":true,"a.t":"The mean is greater than the median","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":53142,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":6,"q":"Select all of the following three taxa that are not phyla. 1. Chordata 2. Brachiopoda 3. Fungi","a":true,"a.t":"3 only"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":53143,"m":9,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":53144,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":7,"q":"Select all of the following four acids that are polyprotic. 1. Sulfuric acid 2. Nitric acid 3. Hydrochloric acid 4. Acetic acid","a":true,"a.t":"1 only"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53139,"m":7},
+{"i":53140,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":5,"q":"Given a function f(x) = x^2 + 5, what is f inverse of 69?","a":true,"a.t":"Undefined"},"order":["s","f","qt","n","q","a"]},
+{"i":53141,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":5,"q":"Which is true regarding a distribution that is heavily skewed to the right?","c":true,"c.W":"The mean is greater than the median","c.X":"The median is greater than the mean","c.Y":"The median and mean are roughly equal","c.Z":"The mean and the median have no fixed relationship","a":true,"a.t":"The mean is greater than the median","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
+{"i":53142,"m":8,"set":{"q":"Select all of the following three taxa that are not phyla. 1. Chordata 2. Brachiopoda 3. Fungi"}},
+{"i":53143,"m":9,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":53144,"m":10,"set":{"q":"Select all of the following four acids that are polyprotic. 1. Sulfuric acid 2. Nitric acid 3. Hydrochloric acid 4. Acetic acid"}},
 {"i":53145,"m":11},
 {"i":53146,"m":12,"set":{"a.ac":["vector product"]}},
 {"i":53147,"m":13},
@@ -202,7 +161,7 @@
 {"i":53167,"m":29,"set":{"c.Y":"1/√3","c.Z":"1/√2","a.t":"1/√3"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53168,"m":30},
 {"i":53169,"m":31,"set":{"a.ac":["accretion disc"]}},
-{"i":53170,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":20,"q":"The sine of 53° is equivalent to which of the following?","c":true,"c.W":"sin(-53 degrees)","c.X":"sin(356 degrees)","c.Y":"cos(47 degrees)","c.Z":"cos(397 degrees)","a":true,"a.t":"cos(397 degrees)","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
+{"i":53170,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":20,"q":"sin 53° is equivalent to which of the following?","c":true,"c.W":"sin(-53°)","c.X":"sin(356°)","c.Y":"cos(47°)","c.Z":"cos(397°)","a":true,"a.t":"cos(397°)","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53171,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":20,"q":"Order the following three numbers by increasing number of factors. 1. 20 2. 24 3. 36","a":true,"a.t":"1, 2, 3"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":53172,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -212,10 +171,8 @@
 {"i":53176,"m":4},
 {"i":53177,"m":5,"set":{"a.t":"3.0 × 10^8","a.ac":["300000000"]}},
 {"i":53178,"m":6,"set":{"q":"The Alvarez Hypothesis was validated when the Chicxulub impact crater was discovered, providing evidence for an impact which caused a mass extinction. Which of the following mass extinctions killed off the greatest percentage of species?","c":true,"c.W":"Late Ordovician","c.X":"Permian-Triassic","c.Y":"Triassic-Jurassic","c.Z":"Cretaceous-Paleogene","a.t":"Permian-Triassic","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
-{"i":53179,"m":7}],
-[
-{"i":53180,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":5,"q":"Solve the expression 17^2 - 9^2.","a":true,"a.t":"208"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53179,"m":7},
+{"i":53180,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":5,"q":"Solve the expression 17^2 - 9^2.","a":true,"a.t":"208"},"order":["s","f","qt","n","q","a"]},
 {"i":53181,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"A triangle has sides of length 4, 6, 8. What is its area?","a":true,"a.t":"√135","a.ac":["3sqrt(15)"]},"order":["s","f","qt","n","q","a"]},
 {"i":53182,"m":8,"set":{"q":"Order the following molecules in the chronological time they affect a bolus of food. 1. Pepsin 2. Salivary amylase 3. Trypsin"}},
 {"i":53183,"m":9,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -225,22 +182,17 @@
 {"i":53187,"m":13,"set":{"a.ac":["parabola","paraboloid"]}},
 {"i":53188,"m":14},
 {"i":53189,"m":15},
-{"i":53190,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":10,"q":"What theorem makes it easy to find the roots and powers of a complex number by converting it into its polar form?","a":true,"a.t":"De Moivre’s Theorem","a.ac":["De Moivre’s law","de moivre's formula"]},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":53191,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":10,"q":"By name or number, rank the following 3 sets by increasing cardinality. 1. The integer factors of the numbers 83, 160 2. All real numbers 3. All integers less than 60","a":true,"a.t":"1, 3, 2"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53190,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":10,"q":"What theorem makes it easy to find the roots and powers of a complex number by converting it into its polar form?","a":true,"a.t":"De Moivre’s Theorem","a.ac":["De Moivre’s law","de moivre's formula"]},"order":["s","f","qt","n","q","a"]},
+{"i":53191,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":10,"q":"By name or number, rank the following 3 sets by increasing cardinality. 1. The integer factors of the numbers 83, 160 2. All real numbers 3. All integers less than 60","a":true,"a.t":"1, 3, 2"},"order":["s","f","qt","n","q","a"]},
 {"i":53192,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53194,"m":18},
-{"i":53195,"m":19,"set":{"a.t":"n = 1, l = 1, m_l = 1","a.l":"Y"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":53196,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":13,"q":"Rank the following particles by increasing spin: 1. Graviton 2. Higgs boson 3. Photon","a":true,"a.t":"2, 3, 1"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53193,"m":17,"set":{"c.W":"Cnidaria"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":53195,"m":19,"set":{"a.t":"n = 1, l = 1, m_l = 1","a.l":"Y"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":53196,"m":20,"set":{"q":"Rank the following particles by increasing spin: 1. Graviton 2. Higgs boson 3. Photon"}},
 {"i":53197,"m":21,"set":{"a.ac":["Young's experiment","double slit experiment"]}},
 {"i":53198,"m":22,"set":{"q":"Which of the following telescopes is mainly used to image galaxies and nebulae?","c":true,"c.W":"Chandra","c.X":"Hubble","c.Y":"TESS","c.Z":"James Webb","a.t":"James Webb","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
-{"i":53199,"m":23,"set":{"f":"MC","q":"Which of the following supernovae would you most likely expect a gamma ray burst to come from?","c":true,"c.W":"Type 1A","c.X":"Type 1B","c.Y":"Type 1C","c.Z":"Type 2A","a.t":"Type 1C","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":53200,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":15,"q":"Select all of the following four data structures that are linear. 1. Array 2. Stack 3. Map 4. Tree","a":true,"a.t":"1, 2"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53199,"m":23,"set":{"f":"MC","q":"Which of the following supernovae would you most likely expect a gamma ray burst to come from?","c":true,"c.W":"Type 1A","c.X":"Type 1B","c.Y":"Type 1C","c.Z":"Type 2A","a.t":"Type 1C","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
+{"i":53200,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":15,"q":"Select all of the following four data structures that are linear. 1. Array 2. Stack 3. Map 4. Tree","a":true,"a.t":"1, 2"},"order":["s","f","qt","n","q","a"]},
 {"i":53201,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":15,"q":"What is the time complexity of accessing a value by a key using a hash-map?","c":true,"c.W":"O(1)","c.X":"O(n)","c.Y":"O(n^2)","c.Z":"O(n log n)","a":true,"a.t":"O(1)","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53202,"m":24},
 {"i":53203,"m":25,"set":{"a.t":"Mesoderm","a.l":"X"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -269,52 +221,41 @@
 {"i":53225,"m":11,"set":{"q":"By name or number, identify all of the following three qualities of molecular phosgene, COCl2 that are true. 1. The central C atom has sp^3 hybridization. 2. The O is singly-bound to C in its most stable form. 3. The molecule displays tetrahedral molecular geometry."}},
 {"i":53226,"m":12},
 {"i":53227,"m":13,"set":{"q":"A piano's lowest key has a frequency of 32 Hz and its highest key has a frequency of 4,096 Hz. How many octaves does this piano have?","c":true,"c.W":"5","c.X":"6","c.Y":"7","c.Z":"8","a.t":"7","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
-{"i":53228,"m":14}],
-[
-{"i":53229,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":9,"q":"Identify all of the following factors that decrease as a river gets closer to its mouth. 1. Flow velocity 2. Channel roughness 3. Channel size 4. Channel slope","a":true,"a.t":"2, 4"},"order":["s","f","qt","n","q","a"]},
+{"i":53228,"m":14},
+{"i":53229,"m":15,"set":{"q":"Identify all of the following factors that decrease as a river gets closer to its mouth. 1. Flow velocity 2. Channel roughness 3. Channel size 4. Channel slope"}},
 {"i":53230,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":10,"q":"By name or number, identify which of the following are platonic solids? 1. Tetrahedron 2. Sphere 3. Dodecahedron 4. Square Pyramid","a":true,"a.t":"1, 3"},"order":["s","f","qt","n","q","a"]},
-{"i":53231,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":10,"q":"By name or number, order these data types from smallest to largest size. 1. Char 2. Double 3. Integer 4. Long Double","a":true,"a.t":"1, 3, 2, 4"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":53232,"m":16}],
-[
-{"i":53234,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":12,"q":"Select all of the following that are not colligative properties of solutions. 1. Boiling point 2. Boiling point elevation 3. Change in enthalpy 4. Vapor pressure lowering","a":true,"a.t":"1, 3"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53231,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":10,"q":"By name or number, order these data types from smallest to largest size. 1. Char 2. Double 3. Integer 4. Long Double","a":true,"a.t":"1, 3, 2, 4"},"order":["s","f","qt","n","q","a"]},
+{"i":53232,"m":16},
+{"i":53234,"m":18,"set":{"q":"Select all of the following that are not colligative properties of solutions. 1. Boiling point 2. Boiling point elevation 3. Change in enthalpy 4. Vapor pressure lowering"}},
+{"i":53233,"m":17,"set":{"q":"Jonathan is walking his pet fish, when he stumbles upon a mutant Liam flower. This flower is missing petals and sepals, and only one class of gene is not working. According to the ABC hypothesis, which class is it?","a.t":"A"}},
 {"i":53235,"m":19,"set":{"f":"MC","q":"Researchers in Yash's basement are attempting to make a battery using vinegar as the electrolyte. Which of the following materials could be used as the cathode?","c":true,"c.W":"Zinc","c.X":"Magnesium","c.Y":"Aluminum","c.Z":"Copper","a.t":"Copper","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53236,"m":20,"set":{"a.ac":["r^-4","negative fourth power"]}},
 {"i":53237,"m":21,"set":{"q":"Liam the moon is orbiting Lucas the planet, and causes tidal forces to occur on Lucas. If the distance between them doubles, then by what factor do the tidal forces on Lucas change?","c":true,"c.W":"⅛","c.X":"½","c.Y":"2","c.Z":"8","a.t":"⅛","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53238,"m":22,"set":{"q":"The Bekenstein-Hawking Entropy says that the entropy of a black hole is directly proportional to which of its features?","c":true,"c.W":"Surface Area","c.X":"Volume","c.Y":"Temperature","c.Z":"Mass","a.t":"Surface Area","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53239,"m":23},
 {"i":53240,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":15,"q":"Which of the following best describes a derivative?","c":true,"c.W":"The value of a function at a certain point","c.X":"The instantaneous rate of change of a function at a certain point","c.Y":"The area under a curve between two different points","c.Z":"The average value of a function between two different points","a":true,"a.t":"The instantaneous rate of change of a function at a certain point","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
-{"i":53241,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":15,"q":"Liam wants to buy Drake albums from someone who has an interesting offer. His offer is that the cost of the nth number album is equal to n cubed. If Liam wants to buy all 8 of his albums, in dollars, how much will this cost?","a":true,"a.t":"1296"},"order":["s","f","qt","n","q","a"]},
+{"i":53241,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":15,"q":"Liam wants to buy Drake albums from someone who has an interesting offer. His offer is that the cost of the nth number album is equal to n^3. If Liam wants to buy all 8 of his albums, in dollars, how much will this cost?","a":true,"a.t":"1296"},"order":["s","f","qt","n","q","a"]},
 {"i":53242,"m":24},
 {"i":53243,"m":25},
-{"i":53244,"m":26,"set":{"q":"What types of bonds primarily make up the compound beryllium chloride?","c":true,"c.W":"Ionic","c.X":"Metallic","c.Y":"Nonpolar covalent","c.Z":"Polar covalent","a.t":"Polar covalent","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":53245,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":17,"q":"Select all of the following four terms that could apply to ammonia. 1. Lewis base 2. Arrhenius base 3. Bronsted-Lowry base 4. Bronsted-Lowry acid","a":true,"a.t":"1, 3"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53244,"m":26,"set":{"q":"What types of bonds primarily make up the compound beryllium chloride?","c":true,"c.W":"Ionic","c.X":"Metallic","c.Y":"Nonpolar covalent","c.Z":"Polar covalent","a.t":"Polar covalent","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
+{"i":53245,"m":27,"set":{"q":"Select all of the following four terms that could apply to ammonia. 1. Lewis base 2. Arrhenius base 3. Bronsted-Lowry base 4. Bronsted-Lowry acid"}},
 {"i":53246,"m":28,"set":{"q":"Select all of the following three properties of a parallel plate capacitor that will determine its capacitance. 1. Plate Area 2. Plate Material 3. Plate Separation Distance"}},
-{"i":53247,"m":29,"set":{"q":"A convex mirror has a radius of curvature of 16 centimeters. An object is placed 16 centimeters away from the mirror. What is the ratio of the height of the object to the height of the image?","c":true,"c.W":"1/9","c.X":"⅓","c.Y":"3","c.Z":"9","a.t":"3","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":53248,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":19,"q":"Which of the following stars is NOT Class G?","c":true,"c.W":"The Sun","c.X":"Alpha Centauri A","c.Y":"Betelguese","c.Z":"47 Ursae Majoris","a":true,"a.t":"Betelguese","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
-{"i":53249,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":19,"q":"Which of the following three tectonic plates are not correctly matched up with their location on the globe? 1. Juan de Fuca, Pacific Ocean 2. Nazca, Atlantic Ocean 3. Australian, Atlantic Ocean","a":true,"a.t":"2, 3"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53247,"m":29,"set":{"q":"A convex mirror has a radius of curvature of 16 centimeters. An object is placed 16 centimeters away from the mirror. What is the ratio of the height of the object to the height of the image?","c":true,"c.W":"1/9","c.X":"⅓","c.Y":"3","c.Z":"9","a.t":"3","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
+{"i":53248,"m":30,"set":{"q":"Which of the following stars is NOT Class G?","c":true,"c.W":"The Sun","c.X":"Alpha Centauri A","c.Y":"Betelguese","c.Z":"47 Ursae Majoris","a.t":"Betelguese","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
+{"i":53249,"m":31,"set":{"q":"Which of the following three tectonic plates are not correctly matched up with their location on the globe? 1. Juan de Fuca, Pacific Ocean 2. Nazca, Atlantic Ocean 3. Australian, Atlantic Ocean"}},
 {"i":53250,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":20,"q":"In which of the following methods of proof does one prove that a statement P(n) is true for all natural numbers n, as well as a base case?","c":true,"c.W":"Induction","c.X":"Deduction","c.Y":"Reduction","c.Z":"Contradiction","a":true,"a.t":"Induction","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53251,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":20,"q":"Which of the following sequences are monotonic across the positive integers?","c":true,"c.W":"n^2","c.X":"(-n)^e","c.Y":"sin(n)","c.Z":"tan(n)","a":true,"a.t":"n^2","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":53252,"m":0},
 {"i":53253,"m":1},
 {"i":53254,"m":2},
-{"i":53255,"m":3}],
-[
-{"i":53256,"m":-1,"set":{"s":"phys","f":"MC","qt":"tossup","n":3,"q":"What are the units for inductance?","c":true,"c.W":"Tesla","c.X":"Sievert","c.Y":"Henry","c.Z":"Siemen","a":true,"a.t":"Henry","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":53255,"m":3},
+{"i":53256,"m":4,"set":{"q":"What are the units for inductance?","c":true,"c.W":"Tesla","c.X":"Sievert","c.Y":"Henry","c.Z":"Siemen","a.t":"Henry","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53257,"m":5,"set":{"f":"MC","q":"Snell's Law is a result of what principle, that says light takes the path of least time when travelling between two points?","c":true,"c.W":"Young's Principle","c.X":"Fresnel's Principle","c.Y":"Huygens’ Principle","c.Z":"Fermat's Principle","a.t":"Fermat's Principle","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53258,"m":6},
 {"i":53259,"m":7,"set":{"a.ac":["lensing","gravitational lens"]},"sub":{"a":["t","ac","rj"]}},
-{"i":53260,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":5,"q":"If Liam constructs a 95% confidence interval of the average height of BISV students, what p-value would Liam require to safely conclude the average height of all students is above a certain value?","c":true,"c.W":"0.03","c.X":"0.1","c.Y":"0.05","c.Z":"0.025","a":true,"a.t":"0.025","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":53261,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"Multiply the 2 binary numbers: 10111 and 11100.","a":true,"a.t":"1010000100"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53260,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":5,"q":"If Liam constructs a 95% confidence interval of the average height of BISV students, what p-value would Liam require to safely conclude the average height of all students is above a certain value?","c":true,"c.W":"0.03","c.X":"0.1","c.Y":"0.05","c.Z":"0.025","a":true,"a.t":"0.025","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
+{"i":53261,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"Multiply the 2 binary numbers: 10111 and 11100.","a":true,"a.t":"1010000100"},"order":["s","f","qt","n","q","a"]},
 {"i":53262,"m":8},
 {"i":53263,"m":9},
 {"i":53264,"m":10},
@@ -323,16 +264,12 @@
 {"i":53267,"m":13,"set":{"q":"3 objects that have the same mass and radius on the same ramp are released at the same time. By name or number, rank how fast it takes them to roll to the bottom of the ramp from shortest to longest. 1. Solid Disk 2. Solid Sphere 3. Hollow Sphere"}},
 {"i":53268,"m":14},
 {"i":53269,"m":15,"set":{"a.ac":["kappa opacity mechanism"]}},
-{"i":53270,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":10,"q":"Which of the following is equivalent to the expression tan(x)*cos^2(x)*csc(x)?","c":true,"c.W":"sin(x)","c.X":"cos(x)","c.Y":"csc(x)","c.Z":"sec(x)","a":true,"a.t":"cos(x)","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":53271,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":10,"q":"Select all of the following popular scenarios in which greedy algorithms fail. 1. The coin change problem on pre-decimal British pounds 2. Traveling Salesman Problem 3. The coin change problem on the Euro","a":true,"a.t":"1 and 2"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53270,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":10,"q":"Which of the following is equivalent to the expression tan(x)*cos^2(x)*csc(x)?","c":true,"c.W":"sin(x)","c.X":"cos(x)","c.Y":"csc(x)","c.Z":"sec(x)","a":true,"a.t":"cos(x)","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
+{"i":53271,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":10,"q":"Select all of the following popular scenarios in which greedy algorithms fail. 1. The coin change problem on pre-decimal British pounds 2. Traveling Salesman Problem 3. The coin change problem on the Euro","a":true,"a.t":"1 and 2"},"order":["s","f","qt","n","q","a"]},
 {"i":53272,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53273,"m":17,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":53274,"m":18,"set":{"a.ac":["Henderson-Hasselbalch","Henderson Hasselbalch equation"]}}],
-[
-{"i":53275,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":12,"q":"By name or number, select all from the following four solutions that make effective buffers. 1. 0.1 moles NH3, 0.1 moles NH4^+ 2. 0.1 moles H2SO4, 0.1 moles SO4^(2-) 3. 0.1 moles NH3, 0.05 moles HCl 4. 0.1 moles HF, 0.1 moles F^-","a":true,"a.t":"1, 3, 4"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53274,"m":18,"set":{"a.ac":["Henderson-Hasselbalch","Henderson Hasselbalch equation"]}},
+{"i":53275,"m":19,"set":{"q":"By name or number, select all from the following four solutions that make effective buffers. 1. 0.1 moles NH3, 0.1 moles NH4^+ 2. 0.1 moles H2SO4, 0.1 moles SO4^(2-) 3. 0.1 moles NH3, 0.05 moles HCl 4. 0.1 moles HF, 0.1 moles F^-"}},
 {"i":53276,"m":20,"set":{"q":"An object is placed at 1.5f away from a diverging lens, where f is its focal length. By name or number, select the following statements that are true about the created image. 1. The image is virtual 2. The image is inverted 3. The image is enlarged"}},
 {"i":53277,"m":21,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53278,"m":22,"set":{"a.ac":["pahoehoe and a'a","aa and pahoehoe"]}},
@@ -355,10 +292,8 @@
 {"i":53294,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53295,"m":5,"set":{"a.ac":["Hamilton's principle","principle of stationary action"]}},
 {"i":53296,"m":6},
-{"i":53297,"m":7,"set":{"a.ac":["Lambda Cold Dark Matter","LCDM"]}}],
-[
-{"i":53298,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":5,"q":"Solve the following expression: lim h->0 ((3+h)^2 - 3^2)/h.","a":true,"a.t":"6"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53297,"m":7,"set":{"a.ac":["Lambda Cold Dark Matter","LCDM"]}},
+{"i":53298,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":5,"q":"Solve the following expression: lim h->0 ((3+h)^2 - 3^2)/h.","a":true,"a.t":"6"},"order":["s","f","qt","n","q","a"]},
 {"i":53299,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"An ice cream cone is made up of a cone connected to a hemisphere. If the radius of the hemisphere is 3 and the height of the cone is 8, in terms of pi, what is the volume of this ice cream cone?","a":true,"a.t":"42π"},"order":["s","f","qt","n","q","a"]},
 {"i":53300,"m":8,"set":{"q":"Some believe that Adolf Hitler had a singular black, shriveled testicle, but the truth agreed upon by scientists and historians alike is that his right testicle remained undescended. What is the name of this condition?","c":true,"c.W":"Androgen insensitivity syndrome","c.X":"Achondroplasia","c.Y":"Irritable bowel syndrome","c.Z":"Cryptorchidism","a.t":"Cryptorchidism","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53301,"m":9,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -377,10 +312,8 @@
 {"i":53314,"m":20,"set":{"a.ac":["second","second order"]}},
 {"i":53315,"m":21},
 {"i":53316,"m":22},
-{"i":53317,"m":23}],
-[
-{"i":53318,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":15,"q":"Rank the following five operations in order of increasing time complexity: 1. Accessing an element in an array 2. Binary search 3. Linear search 4. Heap Sort 5. Bubble Sort","a":true,"a.t":"1, 2, 3, 4, 5"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53317,"m":23},
+{"i":53318,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":15,"q":"Rank the following five operations in order of increasing time complexity: 1. Accessing an element in an array 2. Binary search 3. Linear search 4. Heap Sort 5. Bubble Sort","a":true,"a.t":"1, 2, 3, 4, 5"},"order":["s","f","qt","n","q","a"]},
 {"i":53319,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":15,"q":"What is the term for the statistical anomaly where a trend disappears and sometimes reverses when broken down into subpopulations?","a":true,"a.t":"Simpson’s paradox"},"order":["s","f","qt","n","q","a"]},
 {"i":53320,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53321,"m":25,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -398,10 +331,8 @@
 {"i":53332,"m":4,"set":{"a.ac":["FBD"]},"sub":{"a":["t","ac","rj"]}},
 {"i":53333,"m":5},
 {"i":53334,"m":6},
-{"i":53335,"m":7,"set":{"q":"Which of the following planets has a diameter closest to that of Venus?","c":true,"c.W":"Mercury","c.X":"Earth","c.Y":"Jupiter","c.Z":"Neptune","a.t":"Earth","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":53336,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":5,"q":"Evaluate the following expression: 10 - 4 * 2.","a":true,"a.t":"2"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53335,"m":7,"set":{"q":"Which of the following planets has a diameter closest to that of Venus?","c":true,"c.W":"Mercury","c.X":"Earth","c.Y":"Jupiter","c.Z":"Neptune","a.t":"Earth","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
+{"i":53336,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":5,"q":"Evaluate the following expression: 10 - 4 * 2.","a":true,"a.t":"2"},"order":["s","f","qt","n","q","a"]},
 {"i":53337,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"Larry is growing cells such that they double every hour. After 3 hours, he now has 64 cells. How many cells did he start with?","a":true,"a.t":"8"},"order":["s","f","qt","n","q","a"]},
 {"i":53338,"m":8,"set":{"q":"Which of the following organs of the digestive system receives food first when eating?","c":true,"c.W":"Esophagus","c.X":"Small intestine","c.Y":"Stomach","c.Z":"Mouth","a.t":"Mouth","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53339,"m":9,"set":{"q":"Naman the organism is back in business after suffering an identity crisis. However, he suddenly realizes that he is a prokaryote, and is actually a cell himself. Identify all of the following domains of life that are composed solely of prokaryotic organisms. 1. Bacteria 2. Archea 3. Eukarya"}},
@@ -409,24 +340,18 @@
 {"i":53341,"m":11},
 {"i":53342,"m":12},
 {"i":53343,"m":13,"set":{"q":"Which scientist is most associated with developing quantum theory in the early 1900s?","c":true,"c.W":"Albert Einstein","c.X":"Isaac Newton","c.Y":"Stephen Hawking","c.Z":"Max Planck","a.t":"Max Planck","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
-{"i":53344,"m":14}],
-[
-{"i":53345,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":9,"q":"Order the following three continents by increasing land area. 1. North America 2. Asia 3. Oceania","a":true,"a.t":"3, 1, 2"},"order":["s","f","qt","n","q","a"]},
+{"i":53344,"m":14},
+{"i":53345,"m":15,"set":{"q":"Order the following three continents by increasing land area. 1. North America 2. Asia 3. Oceania"}},
 {"i":53346,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":10,"q":"What is the least common multiple of 4 and 6?","a":true,"a.t":"12"},"order":["s","f","qt","n","q","a"]},
-{"i":53347,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":10,"q":"How many radians are in the unit circle?","a":true,"a.t":"2π"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":53348,"m":16,"set":{"q":"Lucas is a new plant, and is still learning about how to survive. He feels hungry and realizes that he wants to produce some glucose in order to make ATP in the future. What process in plants converts light energy into glucose?","c":true,"c.W":"Glycolysis","c.X":"Calvin Cycle","c.Y":"Cell Cycle","c.Z":"Photosynthesis","a.t":"Photosynthesis","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":53349,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":12,"q":"What is the largest organ of the human body?","a":true,"a.t":"Skin"},"order":["s","f","qt","n","q","a"]},
-{"i":53350,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":13,"q":"What is the base SI unit for the mass of an object?","a":true,"a.t":"Kilogram","a.ac":["kg"]},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53347,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":10,"q":"How many radians are in the unit circle?","a":true,"a.t":"2π"},"order":["s","f","qt","n","q","a"]},
+{"i":53348,"m":16,"set":{"q":"Lucas is a new plant, and is still learning about how to survive. He feels hungry and realizes that he wants to produce some glucose in order to make ATP in the future. What process in plants converts light energy into glucose?","c":true,"c.W":"Glycolysis","c.X":"Calvin Cycle","c.Y":"Cell Cycle","c.Z":"Photosynthesis","a.t":"Photosynthesis","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
+{"i":53349,"m":17},
+{"i":53350,"m":18,"set":{"a.ac":["kg"]}},
 {"i":53351,"m":19,"set":{"q":"Which of the following best describes an ionic bond?","c":true,"c.W":"Electrons are shared between 2 atoms","c.X":"Electrons are removed from 2 atoms","c.Y":"Electrons are donated from one atom to another","c.Z":"Electrons leave the atoms, creating a sea of electrons","a.t":"Electrons are donated from one atom to another","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53352,"m":20},
 {"i":53353,"m":21},
-{"i":53354,"m":22}],
-[
-{"i":53355,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":15,"q":"Which of the following is not a phase of the Moon?","c":true,"c.W":"Waxing crescent","c.X":"First quarter","c.Y":"Second quarter","c.Z":"Third quarter","a":true,"a.t":"Second quarter","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":53354,"m":22},
+{"i":53355,"m":23,"set":{"q":"Which of the following is not a phase of the Moon?","c":true,"c.W":"Waxing crescent","c.X":"First quarter","c.Y":"Second quarter","c.Z":"Third quarter","a.t":"Second quarter","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53356,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":16,"q":"Kiran is struggling in math class, because the only number he knows is 67. To help him, the teacher tells him to practice identifying perfect squares. Select all of the following four numbers that are perfect squares. 1. 25 2. 50 3. 75 4. 100","a":true,"a.t":"1 and 4"},"order":["s","f","qt","n","q","a"]},
 {"i":53357,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":16,"q":"Ayden is stuck in a snowstorm and now travels 40% slower than when the weather was good. If his normal commute to school was 15 minutes, what is his new commute time, in minutes?","a":true,"a.t":"25"},"order":["s","f","qt","n","q","a"]},
 {"i":53358,"m":24},
@@ -444,15 +369,11 @@
 {"i":53369,"m":1},
 {"i":53370,"m":2,"set":{"q":"Liam’s new favorite restaurant is Chicken Meets Rice, where he has become addicted to the curry they have to offer. Unfortunately, he finds that the curry also makes him fart. He further finds that there is an inverse relationship between the volume of his fart and the pressure that it exerts. Which of the following gas laws relates volume to pressure?","c":true,"c.W":"Charles' Law","c.X":"Boyle’s Law","c.Y":"Dalton's Law","c.Z":"Gay-Lussac’s Law","a.t":"Boyle’s Law","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53371,"m":3,"set":{"q":"Which of the following is closest to the number of nitrogen atoms present in 1 mole of nitrogen gas?","c":true,"c.W":"6.022 × 10^22","c.X":"3.011 × 10^23","c.Y":"6.022 × 10^23","c.Z":"1.204 × 10^24","a.t":"1.204 × 10^24","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
-{"i":53372,"m":4}],
-[
-{"i":53373,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":3,"q":"By name or number, rank the following scientists, from least to most nobel prizes won. 1. Albert Einstein 2. Marie Curie 3. Isaac Newton","a":true,"a.t":"3, 1, 2"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53372,"m":4},
+{"i":53373,"m":5,"set":{"q":"By name or number, rank the following scientists, from least to most nobel prizes won. 1. Albert Einstein 2. Marie Curie 3. Isaac Newton"}},
 {"i":53374,"m":6,"set":{"q":"According to Kepler's laws, which of the following shapes do all planetary orbits possess?","c":true,"c.W":"Circular","c.X":"Elliptical","c.Y":"Parabolic","c.Z":"Hyperbolic","a.t":"Elliptical","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
-{"i":53375,"m":7}],
-[
-{"i":53376,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":5,"q":"Evaluate the following expression: e^(2 ln 5).","a":true,"a.t":"25"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53375,"m":7},
+{"i":53376,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":5,"q":"Evaluate the following expression: e^(2 ln 5).","a":true,"a.t":"25"},"order":["s","f","qt","n","q","a"]},
 {"i":53377,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"Ollie, Kevyn, Jon, and Naor must stand in line to get a fresh cup of coffee. How many different ways can they stand in a line?","a":true,"a.t":"24"},"order":["s","f","qt","n","q","a"]},
 {"i":53378,"m":8,"set":{"q":"Lucas the organelle is involved in the transportation of materials from inside the cell to outside the cell. Which of the following organelles could Lucas not be?","c":true,"c.W":"Vesicle","c.X":"Golgi apparatus","c.Y":"Cell membrane","c.Z":"Chloroplast","a.t":"Chloroplast","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53379,"m":9,"set":{"q":"Aliens come to Earth and dissect a human to understand its body. Where would the aliens need to look around to find the thyroid gland?","c":true,"c.W":"The neck","c.X":"The chest","c.Y":"The abdomen","c.Z":"The brain","a.t":"The neck","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
@@ -461,21 +382,17 @@
 {"i":53382,"m":12},
 {"i":53383,"m":13},
 {"i":53384,"m":14,"set":{"a.ac":["Olympus"]}},
-{"i":53385,"m":15,"set":{"a.ac":["Oort"]}}],
-[
+{"i":53385,"m":15,"set":{"a.ac":["Oort"]}},
 {"i":53386,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":10,"q":"1 Byte is equal to how many Bits?","a":true,"a.t":"8"},"order":["s","f","qt","n","q","a"]},
-{"i":53387,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":10,"q":"Which law states that the negation of (A AND B) is logically equivalent to the negation of A OR the negation of B?","a":true,"a.t":"DeMorgan’s Law","a.ac":["de morgan's laws"]},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":53388,"m":16,"set":{"q":"Kiran is a world-famous botanist who needs to buy lots of lamps in order to help grow plants for his next exhibition. Which of the following lamp-light colors would be worst?","c":true,"c.W":"Purple","c.X":"Red","c.Y":"Green","c.Z":"Blue","a.t":"Green","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":53389,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":12,"q":"Order the following taxonomic groups from most broad to most specific. 1. Phylum 2. Class 3. Genus 4. Order","a":true,"a.t":"1, 2, 4, 3"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53387,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":10,"q":"Which law states that the negation of (A AND B) is logically equivalent to the negation of A OR the negation of B?","a":true,"a.t":"DeMorgan’s Law","a.ac":["de morgan's laws"]},"order":["s","f","qt","n","q","a"]},
+{"i":53388,"m":16,"set":{"q":"Kiran is a world-famous botanist who needs to buy lots of lamps in order to help grow plants for his next exhibition. Which of the following lamp-light colors would be worst?","c":true,"c.W":"Purple","c.X":"Red","c.Y":"Green","c.Z":"Blue","a.t":"Green","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
+{"i":53389,"m":17,"set":{"q":"Order the following taxonomic groups from most broad to most specific. 1. Phylum 2. Class 3. Genus 4. Order"}},
 {"i":53390,"m":18},
 {"i":53391,"m":19,"set":{"q":"What is the relationship between the sizes of sodium and its cation?","c":true,"c.W":"The cation is larger","c.X":"The cation is smaller","c.Y":"The cation is the same size","c.Z":"The relationship depends on the isotope of sodium","a.t":"The cation is smaller","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53392,"m":20,"set":{"a.ac":["Brownian movement"]}},
 {"i":53393,"m":21},
 {"i":53394,"m":22,"set":{"q":"Which of the following pairs of minerals can be metamorphosed into marble?","c":true,"c.W":"Quartz and Calcite","c.X":"Dolomite and Halite","c.Y":"Quartz and Halite","c.Z":"Dolomite and Calcite","a.t":"Dolomite and Calcite","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
-{"i":53395,"m":23,"set":{"a.t":"FLOAT","a.ac":["IT WILL FLOAT","FLOATS"]}},
+{"i":53395,"m":23,"set":{"a.t":"IT WILL FLOAT","a.ac":["FLOAT","FLOATS"]}},
 {"i":53396,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":16,"q":"Michelle needs to find a job, so she applies to 1 job each day. Every week, she notices that she gets rejected from 5 jobs and gets interviews from the rest. After the 17th interview, she accepts the job. To the nearest week, how long in weeks did it take her to find a job?","a":true,"a.t":"9"},"order":["s","f","qt","n","q","a"]},
 {"i":53397,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":16,"q":"Liam’s favorite number is 67, and he wishes to factorize it. What are the positive integer divisors of the number 67?","a":true,"a.t":"1 and 67"},"order":["s","f","qt","n","q","a"]},
 {"i":53398,"m":24},
@@ -486,7 +403,7 @@
 {"i":53403,"m":29,"set":{"q":"A ball is launched from a cannon at an angle of 30 degrees to the horizontal and lands on the ground 100 meters from the cannon. If another ball is placed in the cannon, which of the following three launch angles would result in the second ball traveling farther than the first once it hits the ground? 1. 29.5 2. 30.5 3. 31.5"}},
 {"i":53404,"m":30,"set":{"q":"Order the following three layers of the atmosphere by increasing distance from Earth's surface. 1. Mesosphere 2. Thermosphere 3. Troposphere"}},
 {"i":53405,"m":31},
-{"i":53406,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":21,"q":"Kiran is once again struggling with math, but has learned perfect squares. This time, his teacher assigns him square root practice. Which of the following is the closest to the square root of 50?","c":true,"c.W":"9","c.X":"8","c.Y":"7","c.Z":"6","a":true,"a.t":"7","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
+{"i":53406,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":21,"q":"Kiran is once again struggling with math, but has learned perfect squares. This time, his teacher assigns him square root practice. Which of the following is the closest to √50?","c":true,"c.W":"9","c.X":"8","c.Y":"7","c.Z":"6","a":true,"a.t":"7","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53407,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":21,"q":"Find the values of x for when the polynomial x^2 - 2x - 8 equals 0.","a":true,"a.t":"-2 and 4","a.ac":["x=-2, 4"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":53408,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -496,19 +413,13 @@
 {"i":53412,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53413,"m":5,"set":{"f":"MC","q":"Newton's 3rd Law says that forces always come in pairs. Which of the following best describes the reactionary force to the Earth's gravity pulling on Naman?","c":true,"c.W":"The Earth exerting a normal force on Naman","c.X":"Naman exerting a normal force on the Earth","c.Y":"Naman's gravity pulling on the Earth","c.Z":"None of the above","a.t":"Naman's gravity pulling on the Earth","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53414,"m":6},
-{"i":53415,"m":7}],
-[
-{"i":53416,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":5,"q":"6! * 7! is equal to which of the following?","c":true,"c.W":"8!","c.X":"10!","c.Y":"13!","c.Z":"42!","a":true,"a.t":"10!","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":53415,"m":7},
+{"i":53416,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":5,"q":"6! * 7! is equal to which of the following?","c":true,"c.W":"8!","c.X":"10!","c.Y":"13!","c.Z":"42!","a":true,"a.t":"10!","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53417,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"A triangle has an area of 36 square centimeters and a height of 60 millimeters. In centimeters, what is the length of its base?","a":true,"a.t":"12"},"order":["s","f","qt","n","q","a"]},
-{"i":53418,"m":8}],
-[
-{"i":53419,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":6,"q":"Identify all of the following classes of compounds that are types of lipids: 1. Steroids 2. Sphingolipids 3. Phospholipids","a":true,"a.t":"1, 2, 3"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":53420,"m":10}],
-[
-{"i":53421,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":7,"q":"What type of reaction is the following: 2NO + O2 -> 2NO2?","a":true,"a.t":"Synthesis"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53418,"m":8},
+{"i":53419,"m":9,"set":{"q":"Identify all of the following classes of compounds that are types of lipids: 1. Steroids 2. Sphingolipids 3. Phospholipids"}},
+{"i":53420,"m":10},
+{"i":53421,"m":11},
 {"i":53422,"m":12,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53423,"m":13,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53424,"m":14},
@@ -522,10 +433,8 @@
 {"i":53432,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53433,"m":21,"set":{"q":"Rank the following four objects in terms by increasing momentum. 1. A 9 kilogram ball rolling at 5 meters per second 2. A parked car 3. A 50 kg person crawling at 1 meter per second 4. A 5 gram grenade fragment traveling at 1000 meters per second"}},
 {"i":53434,"m":22},
-{"i":53435,"m":23}],
-[
-{"i":53436,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":16,"q":"What is the remainder when 95 is divided by 6?","a":true,"a.t":"5"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53435,"m":23},
+{"i":53436,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":16,"q":"What is the remainder when 95 is divided by 6?","a":true,"a.t":"5"},"order":["s","f","qt","n","q","a"]},
 {"i":53437,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":16,"q":"What is the radius of a circle with the equation: x^2 + (y-2)^2 + 1 = 10?","a":true,"a.t":"3"},"order":["s","f","qt","n","q","a"]},
 {"i":53438,"m":24},
 {"i":53439,"m":25,"set":{"a.ac":["RNAP"]}},
@@ -534,10 +443,8 @@
 {"i":53442,"m":28,"set":{"q":"By name or number, rank the following types of radiation by increasing penetration power. 1. Alpha 2. Beta 3. Gamma"}},
 {"i":53443,"m":29},
 {"i":53444,"m":30,"set":{"a.ac":["nitrogen gas"]}},
-{"i":53445,"m":31,"set":{"q":"Which of the following continents does not border the ring of fire?","c":true,"c.W":"North America","c.X":"South America","c.Y":"Africa","c.Z":"Asia","a.t":"Africa","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":53446,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":21,"q":"What is the order of the polynomial 2x^3 - 4x + x^7 - 3?","a":true,"a.t":"7"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53445,"m":31,"set":{"q":"Which of the following continents does not border the ring of fire?","c":true,"c.W":"North America","c.X":"South America","c.Y":"Africa","c.Z":"Asia","a.t":"Africa","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
+{"i":53446,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":21,"q":"What is the order of the polynomial 2x^3 - 4x + x^7 - 3?","a":true,"a.t":"7"},"order":["s","f","qt","n","q","a"]},
 {"i":53447,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":21,"q":"What is the base 10 number 55 represented in base 8?","a":true,"a.t":"67"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":53448,"m":0,"set":{"q":"Kiran is a bacteria living in Liam-land, where every organism eats too much and is constantly farting. Assuming that farts in Liam-land are composed of 100% methane, and that Kiran is thriving in this environment, which of the following types of organisms could Kiran be?","c":true,"c.W":"Thermophile","c.X":"Extremophile","c.Y":"Halophile","c.Z":"Methanophile","a.t":"Methanophile","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
@@ -548,24 +455,18 @@
 {"i":53453,"m":5,"set":{"a.ac":["escape speed"]}},
 {"i":53454,"m":6,"set":{"q":"Yash owns a fertilizer company and has accidentally dumped a large amount of fertilizer in a lake. Which of the following is likely to occur in the lake?","c":true,"c.W":"Lower water temperature","c.X":"Reduced nutrient concentration","c.Y":"Algal blooms","c.Z":"Increased oxygen levels","a.t":"Algal blooms","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53455,"m":7,"set":{"q":"What is the last stage of coral reef development around a subsiding volcanic island?","c":true,"c.W":"Barrier Reef","c.X":"Fringing Reef","c.Y":"Circular Reef","c.Z":"Atoll","a.t":"Atoll","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
-{"i":53456,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":5,"q":"By name or number, identify which of the following are true regarding operations. 1. Multiplying two negatives always results in a positive 2. Dividing two positives always results in a number greater than 1 3. Squaring an integer always results in an even number","a":true,"a.t":"1 only"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":53457,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"In simplest form, what is 36/5 divided by 3/10?","a":true,"a.t":"24"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":53458,"m":8,"set":{"q":"Which of the following is not one of the major classes of macromolecules?","c":true,"c.W":"Nucleic Acids","c.X":"Proteins","c.Y":"Fatty Acids","c.Z":"Carbohydrates","a.t":"Fatty Acids","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":53459,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":6,"q":"By name or number, order the following 4 phases of mitosis in chronological order. 1. Anaphase 2. Metaphase 3. Telophase 4. Prophase","a":true,"a.t":"4, 2, 1, 3"},"order":["s","f","qt","n","q","a"]},
-{"i":53460,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":7,"q":"By name or number, select all of the following four statements that are true of compounds formed by metallic bonds. 1. Their valence electrons flow around easily in a sea of electrons 2. They are brittle 3. They only conduct in solution 4. They are ductile","a":true,"a.t":"1 and 4"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53456,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":5,"q":"By name or number, identify which of the following are true regarding operations. 1. Multiplying two negatives always results in a positive 2. Dividing two positives always results in a number greater than 1 3. Squaring an integer always results in an even number","a":true,"a.t":"1 only"},"order":["s","f","qt","n","q","a"]},
+{"i":53457,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"In simplest form, what is 36/5 divided by 3/10?","a":true,"a.t":"24"},"order":["s","f","qt","n","q","a"]},
+{"i":53458,"m":8,"set":{"q":"Which of the following is not one of the major classes of macromolecules?","c":true,"c.W":"Nucleic Acids","c.X":"Proteins","c.Y":"Fatty Acids","c.Z":"Carbohydrates","a.t":"Fatty Acids","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
+{"i":53459,"m":9,"set":{"q":"By name or number, order the following 4 phases of mitosis in chronological order. 1. Anaphase 2. Metaphase 3. Telophase 4. Prophase"}},
+{"i":53460,"m":10,"set":{"q":"By name or number, select all of the following four statements that are true of compounds formed by metallic bonds. 1. Their valence electrons flow around easily in a sea of electrons 2. They are brittle 3. They only conduct in solution 4. They are ductile"}},
 {"i":53461,"m":11},
 {"i":53462,"m":12},
 {"i":53463,"m":13},
 {"i":53464,"m":14},
 {"i":53465,"m":15},
-{"i":53466,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":10,"q":"In degrees, what is the interior angle of a regular dodecagon?","a":true,"a.t":"150"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":53467,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":10,"q":"By name or number, order the following 4 number sets from smallest to largest. 1. Real 2. Whole 3. Natural 4. Complex","a":true,"a.t":"3, 2, 1, 4"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53466,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":10,"q":"In degrees, what is the interior angle of a regular dodecagon?","a":true,"a.t":"150"},"order":["s","f","qt","n","q","a"]},
+{"i":53467,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":10,"q":"By name or number, order the following 4 number sets from smallest to largest. 1. Real 2. Whole 3. Natural 4. Complex","a":true,"a.t":"3, 2, 1, 4"},"order":["s","f","qt","n","q","a"]},
 {"i":53468,"m":16},
 {"i":53469,"m":17},
 {"i":53470,"m":18,"set":{"q":"Which of the following 1-cubic centimeter samples of the following elements has the greatest mass?","c":true,"c.W":"Sodium","c.X":"Chlorine","c.Y":"Osmium","c.Z":"Gold","a.t":"Osmium","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
@@ -588,14 +489,10 @@
 {"i":53487,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":21,"q":"What is the equation of the line going through the points (-1,-1) and (3, 7)?","a":true,"a.t":"y=2x+1"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":53488,"m":0,"set":{"a.ac":["biosonar"]}},
-{"i":53489,"m":1}],
-[
-{"i":53490,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":2,"q":"What is the molecular geometry of H2O?","a":true,"a.t":"Bent"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":53491,"m":3,"set":{"q":"Which of the following titrations always has an equivalence point at a pH of 7?","c":true,"c.W":"Strong base-strong acid","c.X":"Weak base-strong acid","c.Y":"Strong base-weak acid","c.Z":"Weak base-weak acid","a.t":"Strong base-strong acid","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":53492,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":3,"q":"Jon varies the angle at which he shines light on a certain medium. At some angle, the light no longer refracts but begins to reflect. What is the name of this angle?","a":true,"a.t":"Critical Angle"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53489,"m":1},
+{"i":53490,"m":2},
+{"i":53491,"m":3,"set":{"q":"Which of the following titrations always has an equivalence point at a pH of 7?","c":true,"c.W":"Strong base-strong acid","c.X":"Weak base-strong acid","c.Y":"Strong base-weak acid","c.Z":"Weak base-weak acid","a.t":"Strong base-strong acid","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
+{"i":53492,"m":4,"set":{"q":"Jon varies the angle at which he shines light on a certain medium. At some angle, the light no longer refracts but begins to reflect. What is the name of this angle?"}},
 {"i":53493,"m":5,"set":{"q":"A block of mass 5 kilograms is at rest along a frictionless table. If a force of 20 Newtons is exerted on the block, how long will it take, in seconds, to reach a velocity of 12 meters per second?","c":true,"c.W":"1","c.X":"3","c.Y":"4","c.Z":"6","a.t":"3","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53494,"m":6,"set":{"q":"Which of the following radioactive isotopes should you use to date a specimen that is 30,000 years old?","c":true,"c.W":"Carbon-14","c.X":"Potassium-40","c.Y":"Uranium-238","c.Z":"Rubidium-87","a.t":"Carbon-14","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53495,"m":7},
@@ -603,17 +500,13 @@
 {"i":53497,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"Stephen A. Smith famously said that James Harden was \"averaging 40\", with 40 being his points per game. In his first four games, he scored 61, 57, 20, and 31 points. How many points did he score in his 5th game?","a":true,"a.t":"31"},"order":["s","f","qt","n","q","a"]},
 {"i":53498,"m":8,"set":{"q":"Which of the following best describes the structure of a lipid?","c":true,"c.W":"Hydrophobic head, hydrophobic tail","c.X":"Hydrophobic head, hydrophilic tail","c.Y":"Hydrophilic head, hydrophobic tail","c.Z":"Hydrophilic head, hydrophilic tail","a.t":"Hydrophilic head, hydrophobic tail","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53499,"m":9},
-{"i":53500,"m":10}],
-[
-{"i":53501,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":7,"q":"By name or number, choose all of the following that are solutions. 1. Brine 2. Sand 3. Bronze 4. Salt","a":true,"a.t":"1 and 3"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53500,"m":10},
+{"i":53501,"m":11,"set":{"q":"By name or number, choose all of the following that are solutions. 1. Brine 2. Sand 3. Bronze 4. Salt"}},
 {"i":53502,"m":12},
 {"i":53503,"m":13,"set":{"a.ac":["1.25","5:4","5 to 4"]}},
 {"i":53504,"m":14,"set":{"q":"Which of the following ocean features is the deepest?","c":true,"c.W":"Continental Shelf","c.X":"Abyssal plain","c.Y":"Deep ocean trench","c.Z":"Mid-ocean ridge","a.t":"Deep ocean trench","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
-{"i":53505,"m":15,"set":{"q":"Which term in astronomy refers to a very rapidly spinning, magnetized neutron star that emits a beam of electromagnetic radiation?","c":true,"c.W":"Supernova","c.X":"Pulsar","c.Y":"Quasar","c.Z":"Magnetar","a.t":"Pulsar","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":53506,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":10,"q":"What is the supplement of the angle 67°?","a":true,"a.t":"113°"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53505,"m":15,"set":{"q":"Which term in astronomy refers to a very rapidly spinning, magnetized neutron star that emits a beam of electromagnetic radiation?","c":true,"c.W":"Supernova","c.X":"Pulsar","c.Y":"Quasar","c.Z":"Magnetar","a.t":"Pulsar","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
+{"i":53506,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":10,"q":"What is the supplement of the angle 67°?","a":true,"a.t":"113°"},"order":["s","f","qt","n","q","a"]},
 {"i":53507,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":10,"q":"In its simplest form, what is the fraction representing the decimal 0.51 all repeating?","a":true,"a.t":"17/33"},"order":["s","f","qt","n","q","a"]},
 {"i":53508,"m":16,"set":{"q":"Which of the following adjectives is used to describe the evolution of one species into many?","c":true,"c.W":"Convergent evolution","c.X":"Divergent evolution","c.Y":"Artificial selection","c.Z":"Genetic drift","a.t":"Divergent evolution","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53509,"m":17,"set":{"q":"Naman and Aaron both have the superhuman gene and have 3 kids: 2 boys and 1 girl. All 3 of their children have the superhuman gene. Which of the following 4 modes of inheritance could the superhuman gene be? 1. Autosomal Recessive 2. Autosomal Dominant 3. X-linked Recessive 4. Y-linked"}},
@@ -621,23 +514,17 @@
 {"i":53511,"m":19,"set":{"q":"Which of the following compounds reacts violently with water upon contact?","c":true,"c.W":"Sodium chloride","c.X":"Sodium hypochlorite","c.Y":"Sodium hydroxide","c.Z":"Sodium metal","a.t":"Sodium metal","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53512,"m":20},
 {"i":53513,"m":21,"set":{"a.ac":["Anti-electron","e+"]}},
-{"i":53514,"m":22,"set":{"q":"What is the name for the outermost layer of the sun, which is seen as a halo during eclipses?","c":true,"c.W":"Photosphere","c.X":"Corona","c.Y":"Core","c.Z":"Radiative zone","a.t":"Corona","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":53515,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":15,"q":"Order the following four planets by increasing distance from the Kuiper Belt. 1. Uranus 2. Earth 3. Mercury 4. Jupiter","a":true,"a.t":"1, 4, 2, 3"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53514,"m":22,"set":{"q":"What is the name for the outermost layer of the sun, which is seen as a halo during eclipses?","c":true,"c.W":"Photosphere","c.X":"Corona","c.Y":"Core","c.Z":"Radiative zone","a.t":"Corona","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
+{"i":53515,"m":23,"set":{"q":"Order the following four planets by increasing distance from the Kuiper Belt. 1. Uranus 2. Earth 3. Mercury 4. Jupiter"}},
 {"i":53516,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":16,"q":"Lucas plays Monopoly, a game where you roll 2 fair 6-sided dice to determine the number of spaces you move. He rolls the dice one after another, with the two rolls being independent from one another. Given that his first die rolled a 5, what is the probability that his second die will roll a 6?","a":true,"a.t":"1/6"},"order":["s","f","qt","n","q","a"]},
 {"i":53517,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":16,"q":"A bag contains 6 marbles: 3 blue, 2 red, and 1 green. In the spirit of the holidays, Lucas wants to pull one green and one red marble in any order. What is the probability he does this if he draws without replacement?","a":true,"a.t":"2/15"},"order":["s","f","qt","n","q","a"]},
-{"i":53518,"m":24,"set":{"a.ac":["co2 and h2o","carbon dioxide and water"]}}],
-[
-{"i":53519,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":17,"q":"Identify all of the following steps of cellular respiration that do NOT require oxygen. 1. Glycolysis 2. Krebs cycle 3. Oxidative phosphorylation","a":true,"a.t":"1 only"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53518,"m":24,"set":{"a.ac":["co2 and h2o","carbon dioxide and water"]}},
+{"i":53519,"m":25,"set":{"q":"Identify all of the following steps of cellular respiration that do NOT require oxygen. 1. Glycolysis 2. Krebs cycle 3. Oxidative phosphorylation"}},
 {"i":53520,"m":26},
 {"i":53521,"m":27,"set":{"q":"Liam is attempting to obtain a sample of diamond. Which of the following elements could he subject to high temperatures and pressures to create diamond?","c":true,"c.W":"Nitrogen","c.X":"Nickel","c.Y":"Hydrogen","c.Z":"Carbon","a.t":"Carbon","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53522,"m":28,"set":{"q":"Freja winds up to throw a bola by swinging it around in the air. A bola can be modeled as a mass at the end of a rope. The tension, which points inward, acts as what force on the mass's circular journey?","c":true,"c.W":"Centripetal","c.X":"Centrifugal","c.Y":"Coriolis","c.Z":"Euler","a.t":"Centripetal","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
-{"i":53523,"m":29,"set":{"q":"Ignoring air resistance, by name or number, which of the following are true regarding a particle in projectile motion on level ground? 1. The particle will have a maximum range when fired at 45 degrees above the horizontal 2. The horizontal component of the particle's velocity is constant 3. The particle reaches its maximum height halfway through its flight"}}],
-[
-{"i":53524,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":20,"q":"Order the following three layers of the sun from increasing distance from its center. 1. Chromosphere 2. Corona 3. Convective Zone.","a":true,"a.t":"3, 1, 2"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":53523,"m":29,"set":{"q":"Ignoring air resistance, by name or number, which of the following are true regarding a particle in projectile motion on level ground? 1. The particle will have a maximum range when fired at 45 degrees above the horizontal 2. The horizontal component of the particle's velocity is constant 3. The particle reaches its maximum height halfway through its flight"}},
+{"i":53524,"m":30,"set":{"q":"Order the following three layers of the sun from increasing distance from its center. 1. Chromosphere 2. Corona 3. Convective Zone."}},
 {"i":53525,"m":31,"set":{"a.ac":["water vapor","water vapour"]}},
 {"i":53526,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":21,"q":"Find all the solutions to x in this equation: |x - 5| - 4 = 4.","a":true,"a.t":"-3 and 13","a.ac":["x=-3, 13"]},"order":["s","f","qt","n","q","a"]},
 {"i":53527,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":21,"q":"What is the term used to quantify the variation in a sample, calculated by taking the square root of the variance?","a":true,"a.t":"Standard Deviation","a.ac":["sd","std dev"]},"order":["s","f","qt","n","q","a"]}],

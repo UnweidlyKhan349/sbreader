@@ -156,6 +156,26 @@ test('Database: the search is in the address, which brings it back; Back goes to
   await ctx.close();
 });
 
+// Set and packet pages show the packet's wording; the Database searches and
+// shows the wording Play uses (the owner's rule, December 22, 2026).
+test('Database: search finds and shows the edited question Play uses, not the packet page\'s wording', async () => {
+  const ctx = await newContext(browser);
+  const loaded = (p) => p.waitForFunction(() => /seconds\)/.test(document.getElementById('resultCount').textContent), null, { timeout: 60000 });
+  const find = async (query) => {
+    const page = await openPage(ctx, server.url + 'database?ignoreWordOrder=false&query=' + encodeURIComponent(query));
+    await loaded(page);
+    const cards = await page.locator('#results .q-card').allInnerTexts();
+    assert.deepStrictEqual(page.errors, []);
+    await page.close();
+    return cards;
+  };
+  const edited = await find('theorized for decades but not detected until 2012');
+  assert.strictEqual(edited.length, 1);
+  assert.match(edited[0], /theorized for decades but not detected until 2012/);
+  assert.deepStrictEqual(await find('not yet been detected but is generally theorized'), []);
+  await ctx.close();
+});
+
 test('Login: the eye shows the password and turns into a crossed-out eye, which hides it again', async () => {
   const ctx = await newContext(browser);
   const page = await openPage(ctx, server.url + 'login');

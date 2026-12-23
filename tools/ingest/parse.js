@@ -61,6 +61,14 @@ function clean(s) {
     .trim();
 }
 
+// The packet's own words, nothing taken out (reading guides, writers' tags and
+// notes included): only line breaks and runs of spaces are evened out. Each
+// record has them as `raw` ({ q, c, a, note, tag }) for the set and packet
+// pages (tools/packet-wording.js); build.js doesn't copy it.
+function asPrinted(s) {
+  return String(s == null ? '' : s).replace(/[\f\u00a0]/g, ' ').replace(/[\u{1D400}-\u{1D7FF}]/gu, (ch) => ch.normalize('NFKC')).replace(/\s+/g, ' ').trim();
+}
+
 // "ANSWER: Z) DECREASES, DECREASES (ACCEPT: ...) (DO NOT ACCEPT: ...)"
 function parseAnswer(raw, choices) {
   // The author's tag and anything after it on the line (topic codes,
@@ -98,7 +106,7 @@ function parsePacketText(text, opts = {}) {
   while ((m = header.exec(src))) {
     const n = m[4] || m[3];
     const numAt = m.index + (n ? m[0].indexOf(n, m[1].length) : m[1].length);
-    hits.push({ at: m.index + m[1].length, numAt, end: header.lastIndex, kind: m[2] || m[5], n: n ? +n : null, subject: m[6], format: m[7] });
+    hits.push({ at: m.index + m[1].length, numAt, end: header.lastIndex, kind: m[2] || m[5], n: n ? +n : null, subject: m[6], format: m[7], printed: asPrinted(m[0].slice(m[0].lastIndexOf(m[6]), m[0].lastIndexOf(m[7]))).replace(/[\s\-–—:;,]+$/, '') });
   }
   // A file with no TOSS-UP / BONUS lines at all (a subject set) is all toss-ups.
   const anyMarks = /^[ \t\f]*(TOSS[- ]?UP|BONUS)\b/im.test(src);
@@ -124,33 +132,55 @@ function parsePacketText(text, opts = {}) {
     const ansAt = body.search(/\n?[ \t]*ANSWER\s*:/i);
     let stem = ansAt >= 0 ? body.slice(0, ansAt) : body;
     let answer = ansAt >= 0 ? body.slice(ansAt) : '';
+    let note = '';
     // The answer is its line, and the lines after it while a bracket is
     // still open (a long accept list); a page footer or the next heading
     // after it isn't part of it.
     {
       const lines = answer.replace(/^\n/, '').split('\n');
       let a = lines[0];
+      let used = 1;
       for (let k = 1; k < lines.length && /^[ \t]*$/.test(lines[k]) === false; k++) {
         const open = (a.match(/\(/g) || []).length - (a.match(/\)/g) || []).length;
         if (open <= 0) break;
         a += ' ' + lines[k];
+        used = k + 1;
       }
+      note = a.includes('\f') ? '' : lines.slice(used).join('\n').replace(/\f[\s\S]*$/, '');
       answer = a.replace(/\f[\s\S]*$/, '');
     }
     const f = /MULTIPLE/i.test(h.format) ? 'MC' : 'SA';
     let c = null;
+    let rawC = null;
     if (f === 'MC') {
       // W) ... X) ... (OSTI's sets write w) x) y) z)), each at a line's start.
       const cm = stem.match(/(?:^|\n)[ \t]*\(?[Ww][).][ \t]*([\s\S]*?)\n[ \t]*\(?[Xx][).][ \t]*([\s\S]*?)\n[ \t]*\(?[Yy][).][ \t]*([\s\S]*?)\n[ \t]*\(?[Zz][).][ \t]*([\s\S]*)$/)
         || stem.match(/(?:^|\s)W[).]\s*([\s\S]*?)\s+X[).]\s*([\s\S]*?)\s+Y[).]\s*([\s\S]*?)\s+Z[).]\s*([\s\S]*)$/);
       if (cm) {
         c = { W: clean(cm[1]), X: clean(cm[2]), Y: clean(cm[3]), Z: clean(cm[4]) };
+        rawC = { W: asPrinted(cm[1]), X: asPrinted(cm[2]), Y: asPrinted(cm[3]), Z: asPrinted(cm[4]) };
         stem = stem.slice(0, cm.index);
       }
     }
     stem = stem.replace(/^[ \t]*[-–—:][ \t]*/, '');
     const rec = { qt, n: h.n != null ? h.n : counts[qt], s: subjectKey(h.subject) || 'energy', f, q: clean(stem.replace(/\f/g, ' ')), a: parseAnswer(answer, c) };
     if (c) rec.c = c;
+    rec.ps = h.subject;
+    // Choices some packets letter a) to d), or in lower case: `cl` has the
+    // printed letters.
+    let cl = null;
+    if (f === 'MC' && rawC) { const w = body.match(/(?:^|\n)[ \t]*\(?([Ww])[).]/); if (w && w[1] === 'w') cl = 'wxyz'; }
+    if (f === 'MC' && !rawC) {
+      const am = stem.match(/(?:^|\s)\(?([aA])[).]\s*([\s\S]*?)\s+\(?[bB][).]\s*([\s\S]*?)\s+\(?[cC][).]\s*([\s\S]*?)\s+\(?[dD][).]\s*([\s\S]*)$/);
+      if (am) {
+        rawC = { W: asPrinted(am[2]), X: asPrinted(am[3]), Y: asPrinted(am[4]), Z: asPrinted(am[5]) };
+        cl = am[1] === 'a' ? 'abcd' : 'ABCD';
+        stem = stem.slice(0, am.index);
+      }
+    }
+    rec.raw = { s: h.printed, q: asPrinted(stem), a: asPrinted(answer.replace(/^\s*ANSWER\s*:?\s*/i, '')), note: note.trim() };
+    if (rawC) rec.raw.c = rawC;
+    if (cl) rec.raw.cl = cl;
     if (opts.pages) rec.pg = (src.slice(0, h.numAt).match(/\f/g) || []).length + 1;
     if (opts.lines) rec.pg = src.slice(0, h.numAt).split('\n').length;
     out.push(rec);
@@ -194,6 +224,9 @@ function parseIsobowl(data) {
         if (x.correctChoice) { rec.a.l = x.correctChoice; rec.a.t = rec.c[x.correctChoice] || rec.a.t; }
       }
       if (x.accept) rec.a.ac = String(x.accept).split(/\s*;\s*/).map((y) => clean(latexToText(y))).filter(Boolean);
+      if (x.subject) rec.ps = String(x.subject).replace(/_/g, ' ');
+      rec.raw = { q: asPrinted(latexToText(x.questionText)), a: asPrinted(latexToText(x.answerText)), items: x.possibleChoices ? asPrinted(latexToText(x.possibleChoices)) : '', accept: asPrinted(latexToText(x.accept)), reject: asPrinted(latexToText(x.doNotAccept)), note: '' };
+      if (mc) rec.raw.c = { W: asPrinted(latexToText(x.choiceW)), X: asPrinted(latexToText(x.choiceX)), Y: asPrinted(latexToText(x.choiceY)), Z: asPrinted(latexToText(x.choiceZ)) };
       if (x.doNotAccept) rec.a.rj = String(x.doNotAccept).split(/\s*;\s*/).map((y) => clean(latexToText(y))).filter(Boolean);
       return rec;
     });
@@ -212,12 +245,16 @@ function parseScibowldb(data) {
       const mc = /multiple/i.test(x[qt + '_format'] || '');
       let q = String(text);
       let c = null;
+      let rawC = null;
       if (mc) {
         const cm = q.match(/^([\s\S]*?)\s*W[).]\s*([\s\S]*?)\s*X[).]\s*([\s\S]*?)\s*Y[).]\s*([\s\S]*?)\s*Z[).]\s*([\s\S]*)$/);
-        if (cm) { q = cm[1]; c = { W: clean(cm[2]), X: clean(cm[3]), Y: clean(cm[4]), Z: clean(cm[5]) }; }
+        if (cm) { q = cm[1]; c = { W: clean(cm[2]), X: clean(cm[3]), Y: clean(cm[4]), Z: clean(cm[5]) }; rawC = { W: asPrinted(cm[2]), X: asPrinted(cm[3]), Y: asPrinted(cm[4]), Z: asPrinted(cm[5]) }; }
       }
       const rec = { qt, s: subjectKey(x.category) || 'energy', f: mc ? 'MC' : 'SA', q: clean(q), a: parseAnswer(String(x[qt + '_answer'] || ''), c) };
       if (c) rec.c = c;
+      rec.raw = { q: asPrinted(q), a: asPrinted(String(x[qt + '_answer'] || '').replace(/^\s*ANSWER\s*:?\s*/i, '')), note: '' };
+      if (rawC) rec.raw.c = rawC;
+      if (x.category) rec.ps = String(x.category);
       out.set(`${qt}/${x.id}`, rec);
     }
   }
@@ -243,6 +280,9 @@ function parseJsonList(list) {
       rec.c = { W: clean(x.W), X: clean(x.X), Y: clean(x.Y), Z: clean(x.Z) };
       if (x.letter) rec.a.l = String(x.letter).toUpperCase();
     }
+    if (x.subject) rec.ps = String(x.subject);
+    rec.raw = { q: asPrinted(x.question), a: asPrinted(x.answer), note: '' };
+    if (mc) rec.raw.c = { W: asPrinted(x.W), X: asPrinted(x.X), Y: asPrinted(x.Y), Z: asPrinted(x.Z) };
     return rec;
   });
 }

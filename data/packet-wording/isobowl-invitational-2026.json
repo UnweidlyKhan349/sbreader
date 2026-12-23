@@ -1,0 +1,22 @@
+{
+"127322":{"al":"BEHAVIORAL ISOLATION"},
+"127326":{"al":"LARGER"},
+"127330":{"al":"6e^3"},
+"127331":{"al":"THE MATRIX WITH FIRST ROW: 1, -1; SECOND ROW 0, 1"},
+"127332":{"q":"Array lookups are O(1) (READ: O of 1) in C++, meaning an array can jump directly to its 500th element without reading the first four hundred ninety-nine elements. What makes this possible?","al":"THE ELEMENTS ARE STORED CONTIGUOUSLY, ENABLING ADDRESS ARITHMETIC"},
+"127333":{"al":"TRAINING ON DAYS LATER THAN VALIDATION DAYS LEAKED THE FUTURE"},
+"127334":{"al":"fimbriae (ACCEPT: fimbria; pili)"},
+"127335":{"q":"An enzyme has V_max of 100 micromoles per minute and a K_m (READ: K sub m) of 5 millimolar. After adding a pure noncompetitive inhibitor the V_max decreases to 25 micromoles per minute. What is the new K_m?"},
+"127336":{"al":"INFRARED SPECTROSCOPY"},
+"127337":{"q":"MnO_4^(-) and I^(-) react to form I_2 and Mn^(2+) in acidic solution. What is the ratio of the moles of I_2 formed to the moles of Mn^(2+) in the balanced redox reaction?","al":"5:2"},
+"127340":{"al":"MAGNETITE"},
+"127348":{"al":"TOLUENE"},
+"127353":{"al":"GRACE"},
+"127356":{"al":"POST"},
+"127357":{"al":"PRODUCE A COMPILATION ERROR"},
+"127358":{"q":"In enzyme kinetics, what term describes an enzyme inhibitor that binds only to the enzyme-substrate complex and not to the free enzyme, decreasing both V_(max) and K_m proportionally?"},
+"127361":{"al":"2"},
+"127365":{"al":"GRAPHITE"},
+"127368":{"al":"IDEMPOTENT"},
+"127369":{"q":"How many strings of length 8 with each character being 0 or 1 are matched by the regular expression (0|11)* (READ: open parenthesis zero, vertical line, one one close parenthesis asterisk)?","al":"34"}
+}

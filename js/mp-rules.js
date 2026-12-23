@@ -328,6 +328,215 @@
     return attempts.some((a) => a.playerId === playerId);
   }
 
+  /* cleanClientMessage: what whoever runs the game (the coordinator) sends
+     the other players. Any player can come to run the game (the next in
+     line takes over at once), so the others take a cleaned copy too: known
+     type, every field of the type it should be, strings cut to length,
+     lists cut to size, entries of the wrong shape dropped. A malformed
+     message used to be applied as it came, and one with, say, a player list
+     that wasn't a list, or a phase that doesn't exist, left the room stuck
+     for everyone, even after its sender had gone (fixed on December 16,
+     2026). Returns the cleaned copy, or null when it should be ignored. */
+  const PHASES = new Set(['lobby', 'reading', 'buzzwindow', 'answering', 'reveal']);
+  const TICK_KINDS = new Set(['buzz', 'answer']);
+  const CATEGORIES = new Set(['correct', 'incorrect', 'skipped']);
+  const CLIENT_LIMITS = { id: 80, name: 40, question: 20000, choice: 2000, answer: 4000, list: 500, log: 5000, players: 200 };
+  const isObj = (v) => !!v && typeof v === 'object' && !Array.isArray(v);
+  const num = (v, lo, hi, fb) => (typeof v === 'number' && Number.isFinite(v) ? Math.min(hi, Math.max(lo, v)) : fb);
+  const count = (v) => Math.round(num(v, 0, 1e7, 0));
+  const strOrNull = (v, max) => (typeof v === 'string' ? v.slice(0, max) : null);
+  const idOf = (v) => (typeof v === 'string' && v && v.length <= CLIENT_LIMITS.id ? v : null);
+  const list = (v, max, clean) => (Array.isArray(v) ? v.slice(0, max).map(clean).filter((x) => x != null) : []);
+  const strings = (v, max, len) => list(v, max, (x) => (typeof x === 'string' ? x.slice(0, len) : null));
+  const smallNum = (v) => (typeof v === 'number' && Number.isFinite(v) ? v : typeof v === 'string' && v.length <= 20 ? v : null);
+
+  function cleanPlayer(p, needId) {
+    if (!isObj(p)) return null;
+    const id = idOf(p.id);
+    if (needId && !id) return null;
+    const out = {
+      id, name: str(p.name, CLIENT_LIMITS.name) || 'Player', score: Math.round(num(p.score, -1e7, 1e7, 0)),
+      correct: count(p.correct), incorrect: count(p.incorrect), negs: count(p.negs), celN: count(p.celN), celSum: num(p.celSum, 0, 1e7, 0),
+      pid: cleanPid(p.pid) || null, owner: p.owner === true,
+    };
+    if (idOf(p.connId)) out.connId = p.connId;
+    if (typeof p.leftAt === 'number' && Number.isFinite(p.leftAt)) out.leftAt = p.leftAt;
+    if (p.offline === true) out.offline = true;
+    return out;
+  }
+  function cleanImage(im) {
+    return isObj(im) && typeof im.src === 'string' && im.src.length <= 300 ? { src: im.src, w: num(im.w, 0, 10000, 0), h: num(im.h, 0, 10000, 0) } : null;
+  }
+  // A question as the coordinator sends it (its sanitizeQuestion: no answer).
+  function cleanQuestion(q) {
+    if (!isObj(q) || typeof q.question !== 'string') return null;
+    const choices = isObj(q.choices)
+      ? { W: str(q.choices.W, CLIENT_LIMITS.choice), X: str(q.choices.X, CLIENT_LIMITS.choice), Y: str(q.choices.Y, CLIENT_LIMITS.choice), Z: str(q.choices.Z, CLIENT_LIMITS.choice) }
+      : null;
+    return {
+      id: typeof q.id === 'number' && Number.isFinite(q.id) ? q.id : typeof q.id === 'string' ? q.id.slice(0, CLIENT_LIMITS.id) : null,
+      tournament: str(q.tournament, 200), roundLabel: strOrNull(q.roundLabel, 100), round: smallNum(q.round), num: smallNum(q.num),
+      subject: str(q.subject, 40), format: str(q.format, 40), qtype: q.qtype === 'bonus' ? 'bonus' : 'tossup', level: str(q.level, 40),
+      question: q.question.slice(0, CLIENT_LIMITS.question), visual: q.visual === true, images: list(q.images, 10, cleanImage),
+      packetSize: typeof q.packetSize === 'number' && Number.isFinite(q.packetSize) ? q.packetSize : undefined,
+      choices,
+    };
+  }
+  // The answer shown at the end of a question.
+  function cleanReveal(r) {
+    if (!isObj(r)) return null;
+    return {
+      answerText: str(r.answerText, CLIENT_LIMITS.answer), letter: strOrNull(r.letter, 4),
+      accept: strings(r.accept, 50, CLIENT_LIMITS.answer), reject: strings(r.reject, 50, CLIENT_LIMITS.answer),
+      sourceUrl: strOrNull(r.sourceUrl, 500),
+    };
+  }
+  // A buzz (on the question being read, or kept with a finished one).
+  function cleanAttempt(a) {
+    if (!isObj(a)) return null;
+    const out = {
+      playerId: idOf(a.playerId), pid: cleanPid(a.pid) || null, playerName: str(a.playerName, CLIENT_LIMITS.name),
+      userText: str(a.userText, LIMITS.answer), correct: a.correct === true, close: a.close === true, at: num(a.at, 0, 1e15, 0),
+      early: a.early === true, celerity: num(a.celerity, 0, 1, 1), displacedBy: cleanPid(a.displacedBy) || null,
+    };
+    if (typeof a.delta === 'number' && Number.isFinite(a.delta)) out.delta = a.delta;
+    return out;
+  }
+  const lockOf = (v) => (typeof v === 'string' && v.length <= CLIENT_LIMITS.id ? v : false);
+  // A finished question in the room's log.
+  function cleanLogEntry(e) {
+    if (!isObj(e)) return null;
+    const question = cleanQuestion(e.question);
+    if (!question) return null;
+    const out = {
+      question, answer: cleanReveal(e.answer) || cleanReveal({}), category: CATEGORIES.has(e.category) ? e.category : 'skipped',
+      answeredBy: strOrNull(e.answeredBy, CLIENT_LIMITS.name), userText: strOrNull(e.userText, LIMITS.answer),
+      attempts: list(e.attempts, 100, cleanAttempt), idx: Math.round(num(e.idx, -1, 1e6, -1)), overrideLocked: lockOf(e.overrideLocked),
+      at: num(e.at, 0, 1e15, 0),
+    };
+    if (typeof e.cardAt === 'number' && Number.isFinite(e.cardAt)) out.cardAt = e.cardAt;
+    return out;
+  }
+  function cleanChatEntry(c) {
+    if (!isObj(c) || typeof c.text !== 'string') return null;
+    const out = { from: idOf(c.from), name: str(c.name, CLIENT_LIMITS.name), text: c.text.slice(0, LIMITS.chat), ts: num(c.ts, 0, 1e15, 0) };
+    if (c.system === true) out.system = true;
+    const cid = cleanChatId(c.cid);
+    if (cid) out.cid = cid;
+    if (typeof c.kind === 'string' && /^[a-z]{1,20}$/.test(c.kind)) out.kind = c.kind;
+    if (idOf(c.by)) out.by = c.by;
+    if (c.replace === true) out.replace = true;
+    return out;
+  }
+  const cleanScores = (v) => list(v, CLIENT_LIMITS.players, (s) => (isObj(s) && idOf(s.id) ? { id: s.id, score: Math.round(num(s.score, -1e7, 1e7, 0)) } : null));
+  const cleanIds = (v) => list(v, CLIENT_LIMITS.players, idOf);
+  function cleanCounts(c) {
+    return isObj(c) ? { correct: count(c.correct), incorrect: count(c.incorrect), negs: count(c.negs), celSum: num(c.celSum, 0, 1e7, 0), celN: count(c.celN) } : null;
+  }
+  function cleanTick(t) {
+    if (!isObj(t)) return null;
+    return { remainingMs: num(t.remainingMs, 0, 600000, 0), totalMs: num(t.totalMs, 1, 600000, 1), kind: TICK_KINDS.has(t.kind) ? t.kind : 'buzz' };
+  }
+  // The room's settings: the same rules as a player's request to change them.
+  function cleanSettings(s, meta) {
+    if (!isObj(s) || !meta) return null;
+    const out = cleanHostMessage({ ...s, type: 'updateSettings' }, meta);
+    delete out.type; delete out.seq;
+    return out;
+  }
+  function cleanLobby(msg) {
+    const out = { type: 'lobby', players: list(msg.players, CLIENT_LIMITS.players, (p) => cleanPlayer(p, true)), departed: list(msg.departed, CLIENT_LIMITS.players, (p) => cleanPlayer(p, false)) };
+    if (Array.isArray(msg.kicked)) out.kicked = list(msg.kicked, CLIENT_LIMITS.list, (k) => (isObj(k) && cleanPid(k.pid) && typeof k.at === 'number' && Number.isFinite(k.at) ? { pid: k.pid, at: k.at } : null));
+    if ('ownerKey' in msg) out.ownerKey = typeof msg.ownerKey === 'string' && msg.ownerKey.length <= 250 ? msg.ownerKey : null;
+    if (Array.isArray(msg.banned)) {
+      out.banned = list(msg.banned, CLIENT_LIMITS.list, (x) => cleanPid(x) || null);
+      out.bannedAt = {};
+      if (isObj(msg.bannedAt)) out.banned.forEach((pid) => { const t = msg.bannedAt[pid]; if (typeof t === 'number' && Number.isFinite(t)) out.bannedAt[pid] = t; });
+    }
+    if (typeof msg.roomCode === 'string') out.roomCode = msg.roomCode.slice(0, 80);
+    return out;
+  }
+  function cleanClientMessage(msg, meta) {
+    if (!isObj(msg) || typeof msg.type !== 'string') return null;
+    const { type } = msg;
+    switch (type) {
+      case 'handoff': return idOf(msg.to) ? { type, to: msg.to } : null;
+      case 'lobby': return cleanLobby(msg);
+      case 'sync': {
+        const out = {
+          type, index: Math.round(num(msg.index, -1, 1e6, -1)), total: Math.round(num(msg.total, 0, 1e6, 0)), question: cleanQuestion(msg.question),
+          phase: PHASES.has(msg.phase) ? msg.phase : 'lobby', buzzedPlayerId: idOf(msg.buzzedPlayerId), lockedOut: cleanIds(msg.lockedOut),
+          scores: cleanScores(msg.scores), log: list(msg.log, CLIENT_LIMITS.log, cleanLogEntry),
+          // (None from a coordinator on an older copy: the log says.)
+          asked: Array.isArray(msg.asked) ? list(msg.asked, 100000, (x) => ((typeof x === 'number' && Number.isFinite(x)) || (typeof x === 'string' && x.length <= CLIENT_LIMITS.id) ? x : null)) : undefined,
+          paused: msg.paused === true, rate: readingSpeed(msg.rate), settings: cleanSettings(msg.settings, meta),
+          lastRevealData: cleanReveal(msg.lastRevealData),
+          lastGrade: isObj(msg.lastGrade) ? { playerId: idOf(msg.lastGrade.playerId), correct: msg.lastGrade.correct === true, userText: str(msg.lastGrade.userText, LIMITS.answer) } : null,
+          attempts: list(msg.attempts, 100, cleanAttempt), overrideLocked: lockOf(msg.overrideLocked),
+          chat: list(msg.chat, CLIENT_LIMITS.list, cleanChatEntry), tick: cleanTick(msg.tick),
+          readUnits: typeof msg.readUnits === 'number' && Number.isFinite(msg.readUnits) && msg.readUnits >= 0 ? msg.readUnits : null,
+        };
+        // Nothing to read without a question: back before the first one.
+        if (!out.question && out.phase !== 'lobby') { out.phase = 'lobby'; out.index = -1; }
+        return out;
+      }
+      case 'question': {
+        const question = cleanQuestion(msg.question);
+        return question ? { type, index: Math.round(num(msg.index, 0, 1e6, 0)), total: Math.round(num(msg.total, 0, 1e6, 0)), question, rate: readingSpeed(msg.rate) } : null;
+      }
+      case 'phase': {
+        if (!PHASES.has(msg.phase)) return null;
+        const out = { type, phase: msg.phase };
+        if (Array.isArray(msg.lockedOut)) out.lockedOut = cleanIds(msg.lockedOut);
+        return out;
+      }
+      case 'buzzAccepted': return idOf(msg.playerId) ? { type, playerId: msg.playerId, playerName: str(msg.playerName, CLIENT_LIMITS.name), celerity: num(msg.celerity, 0, 1, 1) } : null;
+      case 'typing': {
+        if (!idOf(msg.playerId)) return null;
+        const out = { type, playerId: msg.playerId, text: str(msg.text, LIMITS.answer) };
+        if (Number.isSafeInteger(msg.seq) && msg.seq > 0) out.seq = msg.seq;
+        return out;
+      }
+      case 'chat': { const entry = cleanChatEntry(msg.entry); return entry ? { type, entry } : null; }
+      case 'kicked': return idOf(msg.playerId) ? { type, playerId: msg.playerId, banned: msg.banned === true, rejoin: msg.rejoin === true } : null;
+      case 'refused': return idOf(msg.playerId) ? { type, playerId: msg.playerId, reason: str(msg.reason, 200) } : null;
+      case 'votekickRefused': case 'notice': return typeof msg.text === 'string' ? { type, text: msg.text.slice(0, 120), popup: msg.popup === true } : null;
+      case 'graded': {
+        if (!idOf(msg.playerId)) return null;
+        const out = {
+          type, playerId: msg.playerId, correct: msg.correct === true, delta: num(msg.delta, -100, 100, 0), userText: str(msg.userText, LIMITS.answer),
+          scores: cleanScores(msg.scores), close: msg.close === true, counts: cleanCounts(msg.counts),
+        };
+        if (msg.override === true) out.override = true;
+        if ('overrideLocked' in msg) out.overrideLocked = lockOf(msg.overrideLocked);
+        if (idOf(msg.by)) out.by = msg.by;
+        return out;
+      }
+      case 'reveal': {
+        const out = { type, ...cleanReveal(msg) };
+        if (msg.logEntry != null) { const e = cleanLogEntry(msg.logEntry); if (e) out.logEntry = e; }
+        return out;
+      }
+      case 'pastGraded': {
+        if (typeof msg.idx !== 'number' || !Number.isInteger(msg.idx)) return null;
+        return {
+          type, idx: msg.idx, by: cleanPid(msg.by) || null, entry: cleanLogEntry(msg.entry),
+          changes: list(msg.changes, 100, (c) => (isObj(c) ? { pid: cleanPid(c.pid) || null, name: str(c.name, CLIENT_LIMITS.name), correct: c.correct === true, points: num(c.points, -100, 100, 0), celerity: num(c.celerity, 0, 1, 1) } : null)),
+        };
+      }
+      case 'logUpdate': return { type, log: list(msg.log, CLIENT_LIMITS.log, cleanLogEntry) };
+      case 'tick': return { type, ...cleanTick(msg) };
+      case 'pauseState': return { type, paused: msg.paused === true };
+      case 'endOfQuestions': return { type, mode: msg.mode === 'set' ? 'set' : 'random' };
+      case 'settingsState': {
+        const out = cleanSettings(msg, meta);
+        if (!out) return null;
+        return { type, ...out, by: idOf(msg.by), seq: Number.isSafeInteger(msg.seq) && msg.seq >= 0 ? msg.seq : 0 };
+      }
+      default: return null;
+    }
+  }
+
   // Which question a player's Toggle Correct is on: the newest one in the
   // room's log (newest first) they answered, or null. As on QB Reader, only
   // your latest answer can be toggled; it keeps its badge through questions
@@ -362,5 +571,5 @@
     return publicLobbies(meta).find((l) => l.key === k) || null;
   }
 
-  global.SBMpRules = { cleanOwnerProof, cleanChatId, votekickThreshold, isKicked, KICK_BAN_MS, cleanRoomName, roomPeerId, ROOM_PREFIX, cleanHostMessage, canOverrideOwn, latestOwnAnswerIdx, cleanPid, stillOffline, lastRestart, coordinatorOrder, pickCoordinator, acceptsCoordinator, pickBestConnected, worthHandingOff, MAX_TERM_STEP, publicLobbies, findPublicLobby, lobbySlug, LIMITS, RATE_MIN, RATE_MAX, RATE_DEFAULT, readingSpeed };
+  global.SBMpRules = { cleanOwnerProof, cleanChatId, votekickThreshold, isKicked, KICK_BAN_MS, cleanRoomName, roomPeerId, ROOM_PREFIX, cleanHostMessage, cleanClientMessage, canOverrideOwn, latestOwnAnswerIdx, cleanPid, stillOffline, lastRestart, coordinatorOrder, pickCoordinator, acceptsCoordinator, pickBestConnected, worthHandingOff, MAX_TERM_STEP, publicLobbies, findPublicLobby, lobbySlug, LIMITS, RATE_MIN, RATE_MAX, RATE_DEFAULT, readingSpeed };
 })(typeof window !== 'undefined' ? window : globalThis);

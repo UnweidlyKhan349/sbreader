@@ -19,7 +19,7 @@
 {"i":51663,"m":-1,"set":{"s":"energy","f":"MC","qt":"tossup","n":9,"q":"Which of the following best describes the type of operation that neural networks employ for the forward pass of data through layers?","c":true,"c.W":"Matrix multiplication","c.X":"Differentiation","c.Y":"Integration","c.Z":"Regression","a":true,"a.t":"Matrix multiplication","a.l":"W","pg":11},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":51664,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":9,"q":"Which of the following programming languages is an interpreted language?","c":true,"c.W":"Python","c.X":"Java","c.Y":"C++","c.Z":"HTML","a":true,"a.t":"Python","a.l":"W","pg":11},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":51665,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":51666,"m":15},
+{"i":51666,"m":15,"set":{"q":"By name or number, select all of the three following sets of quantum numbers that would be allowed for an electron in an atom of cobalt. 1. n = 4, l = 2, m_l = 2, s = 1/2. 2. n = 3, l = 3, m_l = 1, s = -1/2. 3. n = 3, l = 1, m_l = -1, s = 1."}},
 {"i":51667,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51668,"m":17},
 {"i":51669,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -65,6 +65,7 @@
 {"i":51708,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51709,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51711,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":9,"q":"Warren is training a neural network. Which of the following best describes the relationship between training time and model accuracy given a small training dataset?","c":true,"c.W":"Increases logistically","c.X":"Increases linearly","c.Y":"Increases, then decreases","c.Z":"Increases, then sinusoidal","a":true,"a.t":"Increases, then decreases","a.l":"Y","pg":11},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":51710,"m":-1,"set":{"s":"phys","f":"MC","qt":"tossup","n":9,"q":"Students at Saratoga High School are taking a field trip to Fermi National Accelerator Laboratory, also known as Fermilab. Which of the following fundamental particles was NOT discovered at Fermilab?","c":true,"c.W":"Bottom quark","c.X":"Top quark","c.Y":"Tau neutrino","c.Z":"Higgs boson","a":true,"a.t":"Higgs boson","a.l":"Z","pg":11},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":51712,"m":14},
 {"i":51713,"m":15},
 {"i":51714,"m":16},
@@ -123,6 +124,7 @@
 {"i":51766,"m":21},
 {"i":51767,"m":-1,"set":{"s":"energy","f":"MC","qt":"tossup","n":14,"q":"Which of the following would NOT be considered a divide and conquer algorithm?","c":true,"c.W":"Binary search","c.X":"Quicksort","c.Y":"Fast fourier transform","c.Z":"Selection sort","a":true,"a.t":"Selection sort","a.l":"Z","pg":16},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":51769,"m":22},
+{"i":51768,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":14,"q":"Benzene is added to a solution of concentrated nitric and sulfuric acids. By name or number, order the following three dinitro products of this reaction from greatest to least yield: 1. Ortho-dinitrobenzene 2. Meta-dinitrobenzene 3. Para-dinitrobenzene","a":true,"a.t":"2, 1, 3","pg":16},"order":["s","f","qt","n","q","a","pg"]},
 {"i":51770,"m":23},
 {"i":51771,"m":24},
 {"i":51772,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -172,7 +174,7 @@
 {"i":51814,"m":23},
 {"i":51815,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":15,"q":"Max is exploring the generalization of the factorial, the gamma function. What is the value of the gamma function evaluated at one half?","a":true,"a.t":"√π","pg":17},"order":["s","f","qt","n","q","a","pg"]},
 {"i":51816,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":15,"q":"Max is examining the wave nature of light and performs a double slit diffraction experiment. He shines light with a wavelength of 600 nanometers through double slits onto a detector located 5 meters behind the slits and observes an interference pattern. If the distance between the slits is 3 centimeters, then, in meters, what is the distance between the central fringe and first order bright fringes, to one significant figure?","a":true,"a.t":"1 × 10^-4","a.ac":["0.0001"],"pg":17},"order":["s","f","qt","n","q","a","pg"]},
-{"i":51817,"m":24},
+{"i":51817,"m":24,"set":{"q":"By name or number, list all of the following three series that converge: 1. ∑_(n=1)^∞ (1-n)/√n 2. ∑_(n=1)^∞ 1/n! 3. ∑_(n=1)^∞ log(n)/n"}},
 {"i":51818,"m":25},
 {"i":51819,"m":26,"set":{"a.ax":["seeding"]}},
 {"i":51820,"m":27,"set":{"a.ax":["ERC","concentric eyewall cycle"]}},
@@ -251,6 +253,7 @@
 {"i":71080,"m":7,"set":{"q":"Upon further observations, Max finds several more similar-sized blue stars in the center of his globular cluster. He also notes that these stars are much more luminous than expected and show a very blue hue. What term best describes the stars Max has found?","a.ax":["blue straggler stars"]}},
 {"i":51891,"m":8,"set":{"a.t":"The midpoints between the triangle's vertices and its circumcenter"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51893,"m":10,"set":{"a.t":"WNT/BETA-CATENIN SIGNALING PATHWAY","a.ax":["WNT SIGNALING PATHWAY","canonical wnt pathway"],"a.rj":["BETA-CATENIN SIGNALING only"]}},
+{"i":51892,"m":9,"set":{"q":"A parametric curve is defined by the equations y = 2cos(t) and x = sin(t). What is the slope of the tangent line to this curve at the point where x = 1/2 and y is positive?","a.t":"-2√3/3","a.ax":["-2/√3"]}},
 {"i":51894,"m":11},
 {"i":51895,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51896,"m":13,"set":{"a.ax":["chaos","chaotic motion","chaotic behavior"]}},
@@ -286,6 +289,7 @@
 {"i":51926,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":24,"q":"Alex and Ethan typically talk about hurricane nonsense in the hidden #hurricaners channel in the BASED Discord server. Estimate, in Watts and to the nearest order of magnitude, the energy generated by the winds in a typical category 3 hurricane.","a":true,"a.t":"12","pg":26},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":51928,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":51927,"m":0,"set":{"c.Z":"Curl of the divergence of a vector field","a.t":"Curl of the divergence of a vector field"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51929,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":2,"q":"Which of the following crown ethers would best chelate a sodium ion?","c":true,"c.W":"12 crown 4","c.X":"15 crown 5","c.Y":"18 crown 6","c.Z":"21 crown 7","a":true,"a.t":"15 crown 5","a.l":"X","pg":4},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":51930,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":2,"q":"For a phase diagram of a single-component system at equilibrium, how many degrees of freedom are there for the triple point?","a":true,"a.t":"0","pg":4},"order":["s","f","qt","n","q","a","pg"]},
 {"i":51931,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -620,5 +624,5 @@
 {"i":52249,"m":39,"set":{"q":"For how many different whole number values of n is n^2-3n+2 a prime number?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52250,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":24,"q":"An anonymous SHS student, for some reason, has a 2 Terabyte “homework” folder on his laptop, and wants to use fiber optics cables to download this folder onto another computer. Estimate the order of magnitude, in bytes per second, of the commercial average fiber optic data download speed.","a":true,"a.t":"10","pg":26},"order":["s","f","qt","n","q","a","pg"]}],
 [
-{"i":126637,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":25,"q":"What is the value of ∫_(-π/2)^(π/2) x^3 cos(x) dx?","a":true,"a.t":"0"},"order":["qt","n","s","f","q","a"]}]
+{"i":126637,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":25,"q":"What is the value of ∫_(-π/2)^(π/2) x^3 cos(x) dx?","a":true,"a.t":"0","pg":19},"order":["qt","n","s","f","q","a","pg"]}]
 ]

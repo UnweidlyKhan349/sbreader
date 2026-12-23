@@ -254,3 +254,65 @@ test('a join says whether it came from the lobby\'s list; only a private room ca
   assert.strictEqual(cleanHostMessage({ ...base, locked: true }, meta).locked, false, 'no isPublic: public');
   assert.strictEqual(cleanHostMessage({ ...base, isPublic: false, locked: 'yes' }, meta).locked, false);
 });
+
+// What whoever runs the game sends the other players (December 16, 2026):
+// any player can come to run it, so these are cleaned too.
+const { cleanClientMessage } = globalThis.SBMpRules;
+const sampleQuestion = { id: 12, tournament: 'lost-3-hs', roundLabel: 'Round 1', round: 1, num: 3, subject: 'chem', format: 'SA', qtype: 'tossup', level: 'hs', question: 'What is 2+2?', visual: false, images: [], packetSize: 25, choices: null };
+
+test('a player list that is not a list of players leaves the room working', () => {
+  for (const players of ['x', null, 5, {}, [null, 5, 'x', {}, { id: 7 }]]) {
+    assert.deepStrictEqual(cleanClientMessage({ type: 'lobby', players }, meta).players, [], JSON.stringify(players));
+  }
+  const p = cleanClientMessage({ type: 'lobby', players: [{ id: 'abc', name: 'Sam', score: 8, correct: 2, connId: 'abc', pid: 'pid-12345678', owner: true, evil: '<x>' }] }, meta).players[0];
+  assert.deepStrictEqual(p, { id: 'abc', name: 'Sam', score: 8, correct: 2, incorrect: 0, negs: 0, celN: 0, celSum: 0, pid: 'pid-12345678', owner: true, connId: 'abc' });
+});
+
+test('a phase that does not exist, or a question that is not one, is ignored', () => {
+  assert.strictEqual(cleanClientMessage({ type: 'phase', phase: 'bogus' }, meta), null);
+  assert.deepStrictEqual(cleanClientMessage({ type: 'phase', phase: 'reading', lockedOut: ['a', 5, null] }, meta), { type: 'phase', phase: 'reading', lockedOut: ['a'] });
+  for (const question of [null, 'str', { question: 7 }]) assert.strictEqual(cleanClientMessage({ type: 'question', question }, meta), null);
+  for (const type of ['hack', '__proto__', 'constructor']) assert.strictEqual(cleanClientMessage({ type }, meta), null);
+});
+
+test('an empty or malformed sync puts the player back before the first question', () => {
+  const s = cleanClientMessage({ type: 'sync' }, meta);
+  assert.strictEqual(s.phase, 'lobby');
+  assert.strictEqual(s.question, null);
+  for (const k of ['log', 'chat', 'attempts', 'scores', 'lockedOut']) assert.deepStrictEqual(s[k], [], k);
+  assert.strictEqual(s.asked, undefined, 'no list of asked questions: the player takes it from the log');
+  const bad = cleanClientMessage({ type: 'sync', phase: 'reading', question: 'x', log: 5, chat: 'x', attempts: {}, lockedOut: 7 }, meta);
+  assert.strictEqual(bad.phase, 'lobby', 'reading with no question');
+});
+
+test('a well-formed sync keeps what the player needs', () => {
+  const log = [{ question: sampleQuestion, answer: { answerText: '4', letter: null, accept: ['four'], reject: [], sourceUrl: null }, category: 'correct', answeredBy: 'Sam', userText: '4', attempts: [{ playerId: 'abc', pid: null, playerName: 'Sam', userText: '4', correct: true, close: false, at: 5, early: true, celerity: 0.5, displacedBy: null }], idx: 0, overrideLocked: false, at: 9, cardAt: 10 }];
+  const s = cleanClientMessage({ type: 'sync', index: 1, total: 9, question: sampleQuestion, phase: 'reading', buzzedPlayerId: null, lockedOut: [], scores: [{ id: 'abc', score: 4 }], log, asked: [12, 13], paused: false, rate: 60, chat: [{ from: 'abc', name: 'Sam', text: 'hi', ts: 3 }], tick: { remainingMs: 500, totalMs: 5000, kind: 'buzz' }, readUnits: 12.5 }, meta);
+  assert.deepStrictEqual(s.question, sampleQuestion);
+  assert.deepStrictEqual(s.log, log);
+  assert.deepStrictEqual(s.chat, [{ from: 'abc', name: 'Sam', text: 'hi', ts: 3 }]);
+  assert.deepStrictEqual([s.phase, s.index, s.total, s.rate, s.readUnits], ['reading', 1, 9, 60, 12.5]);
+  assert.deepStrictEqual(s.tick, { remainingMs: 500, totalMs: 5000, kind: 'buzz' });
+});
+
+test('strings and lists from the coordinator are cut to size', () => {
+  const q = cleanClientMessage({ type: 'question', question: { ...sampleQuestion, question: 'x'.repeat(100000), images: Array(50).fill({ src: 'data/img/a.webp', w: 1, h: 1 }) } }, meta).question;
+  assert.strictEqual(q.question.length, 20000);
+  assert.strictEqual(q.images.length, 10);
+  assert.strictEqual(cleanClientMessage({ type: 'chat', entry: { text: 'x'.repeat(5000) } }, meta).entry.text.length, 300);
+  assert.strictEqual(cleanClientMessage({ type: 'lobby', players: Array(1000).fill({ id: 'a' }) }, meta).players.length, 200);
+  assert.strictEqual(cleanClientMessage({ type: 'notice', text: 'x'.repeat(500) }, meta).text.length, 120);
+});
+
+test('cleanClientMessage never throws, and its output is plain data', () => {
+  let seed = 11; const rnd = () => (seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648;
+  const values = [undefined, null, NaN, Infinity, -1, 0, 1.5, 1e300, '', 'x', '<img src=x onerror=1>', true, [], [null], [1, 'a'], {}, { id: 'a' }, { question: 'q' }, 'x'.repeat(50000)];
+  const types = ['lobby', 'sync', 'question', 'phase', 'buzzAccepted', 'typing', 'chat', 'kicked', 'refused', 'notice', 'votekickRefused', 'graded', 'reveal', 'pastGraded', 'logUpdate', 'tick', 'pauseState', 'endOfQuestions', 'settingsState', 'handoff'];
+  const keys = ['players', 'departed', 'kicked', 'banned', 'bannedAt', 'ownerKey', 'question', 'phase', 'log', 'chat', 'attempts', 'scores', 'lockedOut', 'asked', 'settings', 'tick', 'lastRevealData', 'lastGrade', 'entry', 'changes', 'logEntry', 'playerId', 'text', 'seq', 'counts', 'subjects', 'roundRange', 'to', 'idx', 'remainingMs'];
+  for (let i = 0; i < 20000; i++) {
+    const msg = { type: types[Math.floor(rnd() * types.length)] };
+    keys.forEach((k) => { if (rnd() < 0.3) msg[k] = values[Math.floor(rnd() * values.length)]; });
+    const out = cleanClientMessage(msg, meta);
+    if (out) assert.doesNotThrow(() => JSON.stringify(out));
+  }
+});

@@ -19,6 +19,32 @@ function check(rows, problems) {
   return found;
 }
 
+// An answer can't be both accepted and refused. 34 questions had one until
+// December 22, 2026: an alternate added later that the packet refuses.
+test('no answer is on both the accept and the do-not-accept list', () => {
+  const { checkAnswer } = globalThis.SBAnswer || (require('../js/answer-check.js'), globalThis.SBAnswer);
+  const norm = (x) => String(x).toLowerCase().replace(/[\s"()]/g, '');
+  const byId = new Map(loadCorpus().questions.map((q) => [String(q.id), q]));
+  const both = [], taken = [];
+  for (const r of raw) {
+    if (!r.a.rj) continue;
+    const refused = new Set(r.a.rj.map(norm));
+    if ([...(r.a.ac || []), ...(r.a.ax || [])].some((x) => refused.has(norm(x)))) both.push(r.i);
+    for (const x of r.a.rj) if (byId.has(String(r.i)) && checkAnswer(byId.get(String(r.i)), x).correct) taken.push(`${r.i}: ${x}`);
+  }
+  assert.deepStrictEqual(both, []);
+  assert.deepStrictEqual(taken, []);
+});
+
+// Word's automatic list numbers are lost when a packet is read as text, and
+// typed ones can end up stuck to the item before. The answer ("2 and 3") then
+// points at nothing. (About 200 of Mira Loma's and Tycho's were fixed on
+// December 22, 2026.)
+test('list numbers are not stuck to the item before them', () => {
+  const stuck = raw.filter((r) => /(?:^|[\s.:?!])1[.:]\s*[A-Z][^.:]*[a-z)]2[.:]\s+[A-Z]/.test(r.q)).map((r) => r.i);
+  assert.deepStrictEqual(stuck, []);
+});
+
 test('every record has the fields and values the site expects', () => {
   const tournaments = new Map(meta.tournaments.map((t) => [t.slug, t]));
   const found = check(raw, {
@@ -94,10 +120,17 @@ test('every visual question\'s images exist, and every image file is used', () =
     }
   }
   // a removed question keeps its pictures: the set and packet pages show it
+  // (until December 16, 2026 a missing one was passed over here, and four
+  // packet pages showed a broken picture)
   const removedDir = path.join(ROOT, 'data/removed');
   for (const f of fs.existsSync(removedDir) ? fs.readdirSync(removedDir) : []) {
     for (const pk of JSON.parse(fs.readFileSync(path.join(removedDir, f), 'utf8'))) {
-      for (const q of pk.q || []) for (const im of q.im || []) if (fs.existsSync(path.join(imgDir, im.f))) used.add(im.f);
+      for (const q of pk.q || []) {
+        for (const im of q.im || []) {
+          if (fs.existsSync(path.join(imgDir, im.f))) used.add(im.f);
+          else problems.push(`${q.i} (removed): missing ${im.f}`);
+        }
+      }
     }
   }
   const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.relative(imgDir, path.join(d, e.name))]));
@@ -331,19 +364,16 @@ test('the label names the toss-up or bonus, and the packet size only when asked'
   assert.strictEqual(SBData.sourceLabelFor(q, ' / '), 'BASED 2025 / Round Robin 1 / Bonus 10');
 });
 
-// Play's queues (Random and Starred): subjects dealt in turn, every question
-// once, however unevenly the subjects are filled.
-test('stratifiedQueue deals each question once, subjects mixed', () => {
+// Play's and Multiplayer's queues: a plain shuffle of every matching
+// question (December 20, 2026), so subjects come up in proportion.
+test('shuffle keeps every question once and leaves the list alone', () => {
   const { SBData } = globalThis;
-  const items = [...Array(10).keys()].map((i) => ({ id: i, s: 'math' })).concat([{ id: 99, s: 'bio' }, { id: 98, s: 'chem' }]);
-  for (let run = 0; run < 50; run++) {
-    const q = SBData.stratifiedQueue(items, (x) => x.s);
-    assert.strictEqual(q.length, items.length);
-    assert.strictEqual(new Set(q.map((x) => x.id)).size, items.length, 'no repeats');
-    // The first round has one of each subject.
-    assert.deepStrictEqual(new Set(q.slice(0, 3).map((x) => x.s)), new Set(['math', 'bio', 'chem']));
-  }
-  assert.deepStrictEqual(SBData.stratifiedQueue([], (x) => x.s), []);
+  const items = [...Array(12).keys()].map((i) => ({ id: i }));
+  const q = SBData.shuffle(items);
+  assert.strictEqual(q.length, items.length);
+  assert.strictEqual(new Set(q.map((x) => x.id)).size, items.length, 'no repeats');
+  assert.deepStrictEqual(items.map((x) => x.id), [...Array(12).keys()], 'the list passed in is unchanged');
+  assert.deepStrictEqual(SBData.shuffle([]), []);
 });
 
 test('a practice set holds no word-for-word copy of a tournament question or of another practice-set question', () => {
@@ -442,4 +472,42 @@ test('removed questions: their own tournament, an id the bank does not use, a re
   }
   for (const t of meta.tournaments) if (t.removed && !fs.existsSync(path.join(dir, t.slug + '.json'))) bad('meta.json counts removed questions with no file', t.slug);
   assert.deepStrictEqual(found, {});
+});
+
+// One tournament's file refused or damaged leaves the rest playable (added
+// December 22, 2026; it used to stop Play and the Database altogether).
+test('a tournament whose file fails is left out and named; only when all fail does the load fail', async () => {
+  // a copy of the page's script with nothing loaded yet
+  const loadScripts = () => {
+    const file = require.resolve('../js/data.js');
+    const keep = globalThis.SBData;
+    delete require.cache[file];
+    delete globalThis.SBData;
+    require(file);
+    const fresh = globalThis.SBData;
+    globalThis.SBData = keep;
+    return fresh;
+  };
+  const meta = { tournaments: [{ name: 'A', slug: 'a' }, { name: 'B', slug: 'b' }, { name: 'C', slug: 'c' }], subjects: [], qtypes: [] };
+  const packet = (i) => [{ rl: 'R1', r: 1, u: '', q: [{ i, s: 'bio', f: 'SA', qt: 'tossup', n: 1, q: 'Q?', a: { t: 'x' } }] }];
+  const run = async (answers) => {
+    const SBData = loadScripts();
+    const saved = global.fetch;
+    global.fetch = async (url) => {
+      if (/meta\.json/.test(url)) return { ok: true, json: async () => JSON.parse(JSON.stringify(meta)) };
+      const how = answers[url.match(/bank\/(\w+)\.json/)[1]];
+      if (how === 'offline') throw new TypeError('Failed to fetch');
+      if (typeof how === 'number') return { ok: false, status: how };
+      return { ok: true, json: async () => { if (how === 'damaged') throw new SyntaxError('cut short'); return how; } };
+    };
+    try { return await SBData.load(); } finally { global.fetch = saved; }
+  };
+  for (const bad of [404, 503, 'damaged']) {
+    const d = await run({ a: packet(1), b: bad, c: packet(3) });
+    assert.deepStrictEqual(d.questions.map((q) => q.id), [1, 3], String(bad));
+    assert.strictEqual(d.missingText(), ". 1 tournament couldn't be loaded (refresh to try again)");
+  }
+  const off = await run({ a: packet(1), b: 'offline', c: 'offline' });
+  assert.match(off.missingText(), /2 tournaments aren't saved on this device/);
+  await assert.rejects(run({ a: 500, b: 500, c: 500 }), /HTTP 500/);
 });

@@ -92,7 +92,7 @@
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3574","q":[
 {"i":89070,"s":"phys","f":"MC","qt":"tossup","n":24,"q":"When a person whirls a rock on the end of a string and maintains it in uniform circular motion, the force exerted on the rock is most accurately referred to as:","c":{"W":"centrifugal","X":"centripetal","Y":"rotational","Z":"center fleeing"},"a":{"t":"centripetal","l":"X"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3574","q":[
-{"i":89071,"s":"phys","f":"SA","qt":"bonus","n":24,"q":"For two objects separated by a distance d, if the mass of one of the objects is doubled, what will happen to the gravitational attraction between them?","a":{"t":"DOUBLED","ac":["IT IS DOUBLED"],"ax":["DOUBLES","IT DOUBLES","2 TIMES","increases by a factor of 2"]}}]},
+{"i":89071,"s":"phys","f":"SA","qt":"bonus","n":24,"q":"For two objects separated by a distance d, if the mass of one of the objects is doubled, what will happen to the gravitational attraction between them?","a":{"t":"IT IS DOUBLED","ac":["DOUBLED"],"ax":["DOUBLES","IT DOUBLES","2 TIMES","increases by a factor of 2"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3575","q":[
 {"i":89072,"s":"bio","f":"SA","qt":"tossup","n":25,"q":"The biological term for programmed cell death is:","a":{"t":"APOPTOSIS"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3575","q":[
@@ -602,7 +602,7 @@
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3704","q":[
 {"i":89326,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"What moon of Neptune orbits in a retrograde direction?","a":{"t":"TRITON","rj":["TITAN","a moon of Saturn"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3705","q":[
-{"i":89327,"s":"math","f":"SA","qt":"tossup","n":5,"q":"What is the square root of 256?","a":{"t":"16"}}]},
+{"i":89327,"s":"math","f":"SA","qt":"tossup","n":5,"q":"What is √256?","a":{"t":"16"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3705","q":[
 {"i":89328,"s":"math","f":"SA","qt":"bonus","n":5,"q":"A farmer wishes to make a straight barbed wire fence 80 feet long. He wants to have a fence post every 8 feet. How many fence posts does he need?","a":{"t":"11"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3706","q":[
@@ -652,7 +652,7 @@
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3717","q":[
 {"i":89351,"s":"phys","f":"MC","qt":"tossup","n":17,"q":"The atom’s nucleus is held together by which of the following:","c":{"W":"strong interactions of the quark and gluon constituents of the atom’s nucleus","X":"strong interactions of the quark and lepton constituents of the atom’s nucleus","Y":"weak interactions of the quark and lepton constituents of the atom’s nucleus","Z":"strong interactions of the lepton and gluon constituents of the atom’s nucleus"},"a":{"t":"strong interactions of the quark and gluon constituents of the atom’s nucleus","l":"W"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3717","q":[
-{"i":89352,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"If F equals electric force, and q and q’ are the charges on two particles, the expression F is proportional to q times q prime divided by distance squared is what law?","a":{"t":"COULOMB’S LAW","ax":["Coulomb's law of electrostatics"]}}]},
+{"i":89352,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"If F equals electric force, and q and q’ are the charges on two particles, the expression F is proportional to qq'/distance^2 is what law?","a":{"t":"COULOMB’S LAW","ax":["Coulomb's law of electrostatics"]}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3718","q":[
 {"i":89353,"s":"chem","f":"MC","qt":"tossup","n":18,"q":"Which of the following metals react violently with water to produce hydrogen gas:","c":{"W":"sodium","X":"zinc","Y":"platinum","Z":"silver"},"a":{"t":"sodium","l":"W"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3718","q":[
@@ -704,7 +704,7 @@
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3730","q":[
 {"i":89377,"s":"math","f":"SA","qt":"tossup","n":5,"q":"How many degrees are there in π radians:","a":{"t":"180°"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3730","q":[
-{"i":89378,"s":"math","f":"SA","qt":"bonus","n":5,"q":"What is the cube root of 729?","a":{"t":"9"}}]},
+{"i":89378,"s":"math","f":"SA","qt":"bonus","n":5,"q":"What is ∛729?","a":{"t":"9"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3731","q":[
 {"i":89379,"s":"ess","f":"MC","qt":"tossup","n":6,"q":"What is the name for a roughly circular coral reef enclosing a shallow lagoon:","c":{"W":"barrier reef","X":"fringing reef","Y":"shallow reef","Z":"atoll"},"a":{"t":"atoll","l":"Z"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3731","q":[
@@ -926,7 +926,7 @@
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3387","q":[
 {"i":89490,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"What is the region around the Earth occupied by the Earth’s magnetic field:","a":{"t":"MAGNETOSPHERE","ax":["Earth's magnetosphere"]}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3388","q":[
-{"i":89491,"s":"math","f":"SA","qt":"tossup","n":13,"q":"Convert -720° into radians:","a":{"t":"-4π","ax":["-4π rad","-4π radians"]}}]},
+{"i":89491,"s":"math","f":"SA","qt":"tossup","n":13,"q":"Convert -720° into radians:","a":{"t":"-4π rad","ac":["-4π"],"ax":["-4π radians"]}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3388","q":[
 {"i":89492,"s":"math","f":"SA","qt":"bonus","n":13,"q":"Find the x and y intersepts of the parabola y = 2x^2 and its inverse:","a":{"t":"(0, 0)"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3389","q":[
@@ -1564,5 +1564,11 @@
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3550","q":[
 {"i":89813,"s":"phys","f":"MC","qt":"tossup","n":25,"q":"Assuming each of the following are traveling at the same velocity, which will have the smallest DeBroglie wavelength:","c":{"W":"alpha particle","X":"beta-minus particle","Y":"beta-plus particle","Z":"proton"},"a":{"t":"alpha particle","l":"W"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3550","q":[
-{"i":89814,"s":"phys","f":"SA","qt":"bonus","n":25,"q":"What is the approximate speed of sound in air if the temperature of the air is 40 ° C?","a":{"t":"355 METERS PER SECOND","ax":["353","357"]}}]}
+{"i":89814,"s":"phys","f":"SA","qt":"bonus","n":25,"q":"What is the approximate speed of sound in air if the temperature of the air is 40 ° C?","a":{"t":"355 METERS PER SECOND","ax":["353","357"]}}]},
+{"rl":"Round 13","r":13,"u":"https://scibowldb.com/bonus/3444","q":[
+{"i":89604,"s":"phys","f":"SA","qt":"bonus","n":19,"q":"Assume a gravitational acceleration of 10 meters per second squared and negligible air resistance: If a worker drops a tool off a high rise building and the tool strikes the ground in 5 seconds, what is the height of the building and what is the tool’s speed when it hits the ground?","a":{"t":"BUILDING HEIGHT IS 125 METERS AND THE SPEED OF THE TOOL IS 50 METERS PER SECOND","ac":["125 METERS; 50 METERS PER SECOND"],"ax":["in that order"]}}]},
+{"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3408","q":[
+{"i":89532,"s":"energy","f":"MC","qt":"bonus","n":8,"q":"Which is NOT an example of a record-based data model used in database development:","c":{"W":"relational model","X":"semantic data model","Y":"hierarchical model","Z":"network model"},"a":{"t":"semantic data model","l":"X"}}]},
+{"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3529","q":[
+{"i":89773,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"What nickname was given to the sheet of galaxies, hundreds of millions of light-years long, that Margaret Geller and John Huchra discovered in 1989?","a":{"t":"THE GREAT WALL"}}]}
 ]

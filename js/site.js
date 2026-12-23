@@ -70,7 +70,7 @@
     if (typeof menu._sbClose === 'function') { menu._sbClose(); return; }
     menu.classList.remove('show');
     const toggle = menu.parentElement && menu.parentElement.querySelector('[data-sb-dropdown]');
-    if (toggle) toggle.setAttribute('aria-expanded', 'false');
+    if (toggle) { toggle.setAttribute('aria-expanded', 'false'); toggle.classList.remove('show'); }
   }
   function closeAllDropdowns(except) {
     document.querySelectorAll('.dropdown-menu.show').forEach((menu) => {
@@ -105,6 +105,13 @@
     const setOpen = (open) => {
       closeAllDropdowns(menu);
       menu.classList.toggle('show', open);
+      // The open menu's toggle is marked too, as Bootstrap's script does, so
+      // a navbar toggle (Database, the theme button) shows in full black, or
+      // full white in Night, while its menu is open, as on QB Reader (since
+      // December 17, 2026; for part of December 20 it didn't, after the
+      // owner's "they should stay fully dark" was misread as undoing it),
+      // and a player's Votekick arrow is outlined while its menu is open.
+      toggle.classList.toggle('show', open);
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     };
     toggle.addEventListener('click', (e) => {
@@ -150,8 +157,11 @@
   // While a dialog is open the page behind it doesn't scroll, as with
   // Bootstrap's own script (December 16, 2026; it scrolled before). The
   // scrollbar's width is made up with padding, on the page and on bars
-  // fixed to the screen's edges, so nothing shifts sideways.
-  const FIXED_SEL = '.fixed-top, .fixed-bottom, .sticky-top';
+  // fixed to the screen's edges, so nothing shifts sideways. The play
+  // pages' button bar (`position-fixed bottom-0`) is one of them: left out
+  // until December 17, 2026, it widened and the Buzz button at its right
+  // end moved sideways whenever a dialog opened.
+  const FIXED_SEL = '.fixed-top, .fixed-bottom, .sticky-top, .position-fixed';
   // (Counted: a figure opened full size over a dialog locks it again.)
   let scrollLocked = null;
   let scrollLocks = 0;
@@ -275,7 +285,22 @@
     return [...root.querySelectorAll(FOCUSABLE)].filter((x) => !x.disabled && !x.matches('[tabindex^="-"]') && x.getClientRects().length && getComputedStyle(x).visibility !== 'hidden');
   }
   let tabbingBack = false;
-  document.addEventListener('keydown', (e) => { if (e.key === 'Tab') tabbingBack = e.shiftKey; }, true);
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Tab') return;
+    tabbingBack = e.shiftKey;
+    // Past the last control (or, with Shift+Tab, before the first) Tab goes
+    // round to the other end here. Left to the browser, Firefox moved on to
+    // the page behind whatever focusin said below (December 22, 2026).
+    const m = openModalEl;
+    if (!m || e.ctrlKey || e.altKey || e.metaKey) return;
+    const at = document.activeElement;
+    if (at && at.closest && at.closest('#sbLightbox')) return;
+    const items = focusables(m);
+    const end = tabbingBack ? items[0] : items[items.length - 1];
+    if (m.contains(at) && items.length && at !== end && !(tabbingBack && at === m)) return;
+    e.preventDefault();
+    (!items.length ? m : (tabbingBack ? items[items.length - 1] : items[0])).focus({ preventScroll: true });
+  }, true);
   document.addEventListener('focusin', (e) => {
     const m = openModalEl;
     if (!m || m.contains(e.target)) return;
@@ -362,7 +387,7 @@
   const saveForOffline = (fresh) => {
     if (!worker || navigator.onLine === false) return;
     navigator.serviceWorker.ready.then((reg) => {
-      if (reg.active) reg.active.postMessage({ type: 'sb-save-offline', fresh: !!fresh });
+      if (reg.active) reg.active.postMessage({ type: 'sb-save-offline', fresh: !!fresh, version: (document.querySelector('meta[name="sb-version"]') || {}).content || '' });
     }).catch(() => {});
   };
   if (worker) {

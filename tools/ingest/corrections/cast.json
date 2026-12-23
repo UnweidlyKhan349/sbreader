@@ -26,6 +26,7 @@
 {"i":5014,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5015,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5017,"m":27,"set":{"a.t":"A vector which points directly towards the center of mass"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":5016,"m":26,"set":{"q":"A 50 milliliter sample of phosphoric acid is fully neutralized by 30 mL of 3 molar sodium hydroxide. What is the molarity of the sample of the phosphoric acid?","a.t":"0.6"}},
 {"i":5018,"m":28},
 {"i":5019,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5020,"m":30,"set":{"a.rj":["y = -1/3x + 25/3, y - 8 = -1/3"]}},
@@ -77,6 +78,7 @@
 {"i":5066,"m":32},
 {"i":5067,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5069,"m":35,"set":{"s":"phys"}},
+{"i":5068,"m":34,"set":{"s":"phys","c.X":"Change in enthalpy","c.Z":"Net heat added","a.t":"Net heat added"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5070,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5072,"m":38,"set":{"c.X":"The cannon ball will eventually experience 0 gravitational force exerted by Earth"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5073,"m":39,"set":{"a.ax":["n"]}},
@@ -92,8 +94,8 @@
 {"i":5082,"m":2,"set":{"q":"According to Descartes’ Rule of Signs, what is the minimum possible number of negative roots to the polynomial 4x^4 - 5x^3 + 6x^2 + 4x + 1?","a.t":"0"}},
 {"i":5083,"m":3},
 {"i":5084,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":5085,"m":6,"set":{"s":"phys","a.t":"TORQUE EQUALS MOMENT OF INERTIA TIMES ANGULAR ACCELERATION","a.ax":["TAU EQUALS I TIMES ALPHA","torque = i alpha","tau = i alpha","net torque equals moment of inertia times angular acceleration"]}},
-{"i":5086,"m":7,"set":{"s":"phys"}},
+{"i":5085,"m":6,"set":{"s":"phys","a.t":"TORQUE EQUALS MOMENT OF INERTIA TIMES ANGULAR ACCELERATION","a.ax":["TAU EQUALS I TIMES ALPHA","torque = i alpha","tau = i alpha","net torque equals moment of inertia times angular acceleration","torque = moment of inertia times angular acceleration","torque = moment of inertia * angular acceleration"]}},
+{"i":5086,"m":7,"set":{"s":"phys","q":"Researchers at the University of Colorado are studying conservation of angular momentum in lasers. By name or number, identify all of the following four equations that are equivalent to conservation of angular momentum: 1) τ = 0; 2) J = 0; 3) dτ/dt = 0; 4) dJ/dt = 0."}},
 {"i":5087,"m":8},
 {"i":5088,"m":9},
 {"i":5089,"m":10,"set":{"a.ax":["disphenoidal"]}},
@@ -158,13 +160,13 @@
 {"i":5155,"m":32},
 {"i":5156,"m":34},
 {"i":5157,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":5158,"m":36},
+{"i":5158,"m":36,"set":{"q":"Triangle ABC has an area of 17. Side AB has a length of 5, and side BC has a length of 8. What is sin B?"}},
 {"i":5159,"m":37},
 {"i":5160,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5161,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5162,"m":40,"set":{"a.t":"THERMOGENIN","a.ax":["ucp1","uncoupling protein 1"],"a.rj":["UNCOUPLING PROTEIN"]}},
 {"i":5163,"m":41},
-{"i":5164,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":5164,"m":42,"set":{"q":"A ball is dropped from a height h, and it hits the ground with velocity v_h. If a ball is dropped from a height h, and another ball is thrown from the ground with initial velocity v_h, at which height will the balls hit each other?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5165,"m":43,"set":{"a.ax":["160 pounds","160 lbs","160 lb"]}},
 {"i":5166,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
@@ -172,8 +174,10 @@
 {"i":5169,"m":1,"set":{"a.ax":["24h50m"]}},
 {"i":5170,"m":2,"set":{"a.ax":["rectifier circuit"]}},
 {"i":5171,"m":3,"set":{"c.W":"5 - 10%","c.X":"10 - 15%","c.Y":"15 - 30%","c.Z":"30 - 50%","a.t":"15 - 30%","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":73654,"m":4,"set":{"c.Z":"Boils","a.t":"Kuru","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":5172,"m":5},
 {"i":5174,"m":9,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":124953,"m":6,"set":{"q":"Which of the following solutions will show a negative deviation from Raoult's Law?","c.Z":"Benzene and acetone","a.t":"Chloroform and acetone","a.l":"W"},"order":["qt","n","s","f","q","c","a","pg"]},
 {"i":5175,"m":10},
 {"i":5176,"m":11},
 {"i":5177,"m":12},
@@ -273,9 +277,10 @@
 {"i":5280,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5281,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5283,"m":35,"set":{"s":"ess"}},
+{"i":5282,"m":34,"set":{"s":"phys","q":"Researchers at Idaho National Labs are studying how to implement solar energy in the US. By name or number, order the following 3 layers of a solar panel from furthest from the sunlight to closest to it: 1) N-type silicon; 2) P-type silicon; 3) Antireflective coating.","a.t":"2, 1, 3"}},
 {"i":5284,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5285,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":5286,"m":39,"set":{"a.t":"1.5","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":5286,"m":39,"set":{"q":"Which of the following is closest to the value of X given that half of the particles in a sample of gas are moving at a speed between 0 and X√(RT/M)?","a.t":"1.5","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5287,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5288,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5289,"m":42},
@@ -305,8 +310,9 @@
 {"i":5316,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5317,"m":24},
 {"i":5319,"m":26,"set":{"q":"By name or number, identify all of the following 4 quantities can an ammeter and a voltmeter connected in series correctly measure: 1) Current through a circuit element inserted in series with the ammeter and voltmeter; 2) Current through a circuit element inserted in parallel with the ammeter and voltmeter; 3) Voltage through a circuit element inserted in series with the ammeter and voltmeter; 4) Voltage through a circuit element inserted in parallel with the ammeter and voltmeter."}},
+{"i":5318,"m":25,"set":{"q":"A compound with chemical formula C10H12 has two rings and three carbon-carbon double bonds. Hot acidic potassium permanganate cleaves every double bond, turning each molecule into two molecules of a single organic product that contains one ketone and two carboxylic acids. What is the chemical formula of this product?","a.t":"C5H6O5"}},
 {"i":5320,"m":27,"set":{"q":"The current moving through a wire is given by the equation I(t) = 4e^(-2t). How much charge, in Coulombs, passes through a cross section of the wire between time t = 0 and t = infinity?"}},
-{"i":5321,"m":28,"set":{"a.t":"2x^3 − 1/2"}},
+{"i":5321,"m":28,"set":{"q":"What is the derivative with respect to x of ∫_(√x)^(x^2) t dt?","a.t":"2x^3 − 1/2"}},
 {"i":5322,"m":29},
 {"i":5323,"m":30,"set":{"q":"As air in the Hadley Cells moves poleward, it cools and gains a strong eastward component. This can be attributed to the Coriolis effect and the conservation of what?"}},
 {"i":5324,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -321,9 +327,11 @@
 {"i":5338,"m":45}],
 [
 {"i":5340,"m":1,"set":{"a.ax":["dirac particles","dirac neutrinos"]}},
+{"i":5339,"m":0,"set":{"q":"After working hard in your laboratory, you have successfully created the world's first decaquark, composed of 8 up quarks and 2 up antiquarks. What is the third component of the isospin of your new particle?"}},
 {"i":5341,"m":2},
 {"i":5342,"m":3},
 {"i":5343,"m":4},
+{"i":85485,"m":5,"set":{"c.Z":"Citrine","a.t":"Rhodonite","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":5345,"m":8,"set":{"c.W":"HEX - A"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5346,"m":9},
 {"i":5347,"m":10},
@@ -343,11 +351,13 @@
 {"i":5363,"m":29,"set":{"a.t":"Soil that is saturated with water for 40 days a year, 50% clay, and 12% organic carbon"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5364,"m":31,"set":{"s":"chem","a.t":"1,2,3"}},
 {"i":5365,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":126676,"m":33,"set":{"a.t":"1) URIC ACID; 2) AMMONIA; 3) UREA","a.ac":["URIC ACID, AMMONIA, UREA"],"a.ax":["in that order"]}},
 {"i":5366,"m":35,"set":{"a.ax":["cpni(no)"]}},
 {"i":5367,"m":36,"set":{"a.t":"2 × 10^7 N"}},
 {"i":5368,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5369,"m":38,"set":{"q":"Anurag has a perfectly spherical Tootsie Roll Pop, consisting of an inner Tootsie Roll center of radius 1/2 cm, surrounded by a candy shell which has width 1/2 cm as well, combining to make a sphere of radius 1 cm. If every time Anurag licks the Tootsie Roll Pop, he eats 7π/720 cubic centimeters of shell, then how many licks does it take for Anurag to completely consume the candy shell, and get to the Tootsie Roll center of the Tootsie Pop?"}},
 {"i":5371,"m":40,"set":{"a.ax":["wr stars"]}},
+{"i":5370,"m":39,"set":{"q":"Anurag has finally made it to the taffy Tootsie Roll center, a sphere with radius 1/2 cm, and now he wants to eat it too! When Anurag eats, he always eats in a very weird manner, which continually decreases the radius of the sphere. Unfortunately, eating all that taffy slows him down, such that when the radius of the sphere is r, he eats r^2/(r - 1)^2 cubic centimeters of taffy per second. How long, in seconds, will it take for Anurag to eat the entire center?","a.t":"7π/6"}},
 {"i":5372,"m":41},
 {"i":5373,"m":42,"set":{"a.t":"5","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5374,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":22,"q":"One of the final steps in the synthesis of cubane involves the Favorskii rearrangement of a bromoketone intermediate to form cubane carboxylic acid. What is the chemical formula of the bromoketone intermediate?","a":true,"a.t":"C9H7OBr","a.ac":["c9h7bro"],"pg":11},"order":["s","f","qt","n","q","a","pg"]},
@@ -357,11 +367,7 @@
 {"i":70670,"m":19,"set":{"f":"SA"}},
 {"i":70671,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":73650,"m":28,"set":{"n":1,"q":"By name or number, identify all of the following 3 quantities of an inertial frame of reference which are necessarily zero: 1) Acceleration 2) Velocity 3) Total Energy","a.t":"1 only"}}],
-[
 {"i":70675,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":73651,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":1,"q":"Order the following three kinds of plant ground tissue cells from GREATEST to LEAST cell wall thickness: 1) COLLENCHYMA 2) PARENCHYMA 3) SCLERENCHYMA","a":true,"a.t":"3, 1, 2"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":70676,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70677,"m":27},
@@ -370,22 +376,16 @@
 [
 {"i":70680,"m":1}],
 [
-{"i":70681,"m":231,"set":{"q":"What outer region of the solar system is the source of long-period comets?"}}],
-[
+{"i":70681,"m":2,"set":{"q":"What outer region of the solar system is the source of long-period comets?"}},
 {"i":70682,"m":12,"set":{"q":"How many distinct complex roots of the equation x^64 - x^32 = 0 are there?"}},
 {"i":70683,"m":13},
 {"i":70685,"m":22},
 {"i":70686,"m":45,"set":{"q":"The element TWICE-ium has a molar mass of 100 and takes a simple cubic lattice. Given that TWICE-ium has an atomic radius of 100 picometers and assuming Avogadro’s number is 6 × 10^23, what is the density of TWICE-ium in grams per cubic centimeter, to 1 significant figure?"}}],
 [
-{"i":73652,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":1,"q":"Identify all of the following four rocks which are metamorphic: 1) Garnet Schist 2) Slate 3) Diorite 4) Quartzite","a":true,"a.t":"1 and 2 and 4"},"order":["s","f","qt","n","q","a"]},
-{"i":73653,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":2,"q":"Order the following four types of pancreatic hormones from EARLIEST to LATEST discovery of the respective cell which produces them. (it's the Greek alphabet but delta comes before gamma) 1) Somatostatin 2) Amylin 3) Ghrelin 4) Pancreatic polypeptide","a":true,"a.t":"2, 1, 4, 3"},"order":["s","f","qt","n","q","a"]}],
-[
 {"i":70687,"m":7,"set":{"f":"SA","a.t":"110"}},
 {"i":70688,"m":8},
 {"i":70689,"m":24,"set":{"q":"Researchers at Fermilab are building quantum computers. What is the fundamental informational unit used in quantum computers?","a.ax":["quantum bit","qbit"]}},
 {"i":70690,"m":45}],
-[
-{"i":73654,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Which of the following is an example of a prion-caused disease?","c":true,"c.W":"Kuru","c.X":"Gastritis","c.Y":"Achondroplasia","c.Z":"Boils","a":true,"a.t":"Kuru","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":70691,"m":7},
 {"i":70692,"m":9,"set":{"q":"The product of the factors of 12^4 can be written as 12^n, where n is a positive integer. What is the value of n?"}},
@@ -402,9 +402,8 @@
 {"i":70703,"m":31},
 {"i":70704,"m":45,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70706,"m":280,"set":{"q":"Given a_0 = 69 and a_n satisfies the recurrence a_(n+1) = √(−9 + 6a_n), what is the limit as n approaches infinity of a_n?"}},
-{"i":70707,"m":294,"set":{"q":"A gas cloud emits light at a frequency of 1.07 × 10^10 Hz. If the light is observed to have a frequency of 1.00 × 10^10 Hz from earth, how far away is the gas cloud, in megaparsecs to 1 significant figure?","a.ax":["3e2"]}}],
-[
+{"i":70706,"m":5,"set":{"q":"Given a_0 = 69 and a_n satisfies the recurrence a_(n+1) = √(−9 + 6a_n), what is the limit as n approaches infinity of a_n?"}},
+{"i":70707,"m":19,"set":{"q":"A gas cloud emits light at a frequency of 1.07 × 10^10 Hz. If the light is observed to have a frequency of 1.00 × 10^10 Hz from earth, how far away is the gas cloud, in megaparsecs to 1 significant figure?","a.ax":["3e2"]}},
 {"i":70708,"m":34,"set":{"a.ax":["chromosome 15"]}}],
 [
 {"i":70709,"m":40,"set":{"q":"What is the sum from i = 0 to 11 of (-1)^i* (11 choose i)"}}],
@@ -416,16 +415,8 @@
 {"i":70714,"m":6,"set":{"s":"bio","q":"Researchers at Argonne National Laboratory are studying deextinction. What was the first ever species to be made de-extinct through stem cells?"}},
 {"i":70715,"m":7,"set":{"s":"bio","f":"SA"}},
 {"i":70716,"m":18,"set":{"s":"chem","f":"SA"}},
-{"i":70717,"m":20}],
-[
-{"i":70718,"m":207,"set":{"q":"Para-aminoazobenzene has a π-π* transition of 4.8 electronvolts and a n-π* transition of 2.7 electronvolts. What color is it?"}}],
-[
+{"i":70717,"m":20},
+{"i":70718,"m":23,"set":{"q":"Para-aminoazobenzene has a π-π* transition of 4.8 electronvolts and a n-π* transition of 2.7 electronvolts. What color is it?"}},
 {"i":70719,"m":27,"set":{"q":"Evaluate the curl of the vector field F = x^2 î + (2y − 3y^2) ĵ + z k̂","a.ac":["ZERO","ZERO VECTOR","NULL","NULL VECTOR","0i+0j+0k"]}},
-{"i":70720,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":23,"q":"Answer the following two questions regarding this histology: 1. Identify what organ this is 2. What is the disease depicted?","a":true,"a.t":"PANCREAS, CHRONIC PANCREATITIS","pg":12,"im":[{"f":"cast/70720.webp","w":806,"h":807}]},"order":["s","f","qt","n","q","a","im","pg"]}],
-[
-{"i":73656,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":1,"q":"Identify all of the following three animal excrete which has nitrogenous waste in the form of ammonia: 1) Yellow Bitterns 2) Platyhelminthes 3) Toads","a":true,"a.t":"2 only"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":85483,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":null,"q":"Let p(x) be a polynomial with roots x = 2 and x = 6. Of the following four integers, which are roots of p(x^2-x)? 1) -2; 2) -1; 3) 2; 4) 3.","a":true,"a.t":"1, 2, 3, 4","a.ac":["-2, -1, 2, 3"]},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":85485,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":null,"q":"Which of the following minerals does NOT have conchoidal fracture?","c":true,"c.W":"Chalcedony","c.X":"Amethyst","c.Y":"Rhodonite","c.Z":"Citrine","a":true,"a.t":"Rhodonite","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}]
+{"i":70720,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":23,"q":"Answer the following two questions regarding this histology: 1. Identify what organ this is 2. What is the disease depicted?","a":true,"a.t":"PANCREAS, CHRONIC PANCREATITIS","pg":12,"im":[{"f":"cast/70720.webp","w":806,"h":807}]},"order":["s","f","qt","n","q","a","im","pg"]}]
 ]

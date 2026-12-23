@@ -19,7 +19,7 @@
 {"i":34908,"m":16,"set":{"c.W":"Beaufort scale","c.X":"Fujita scale","c.Y":"Saffir-Simpson scale","c.Z":"Modified Mercalli scale"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":34909,"m":17,"set":{"a.t":"Its orbit has not been cleared of other similar mass objects"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":34910,"m":18},
-{"i":34911,"m":19,"set":{"a.t":"Charles’s"}},
+{"i":34911,"m":19,"set":{"a.ac":["Charles’s"]}},
 {"i":34912,"m":20},
 {"i":34913,"m":21},
 {"i":34914,"m":22},
@@ -78,10 +78,8 @@
 {"i":34966,"m":34},
 {"i":34967,"m":35,"set":{"a.t":"Charge and Spin","a.ax":["charge and angular momentum","electric charge and angular momentum"]}},
 {"i":34968,"m":36,"set":{"a.ax":["leaves"]}},
-{"i":34969,"m":37,"set":{"q":"Shreyas introduces a large variety of single guide RNAs into a population of mouse cells that all express Cas9. After a few generations, he notices that some sgRNAs are highly enriched in the population. These sgRNAs could possibly be complementary to genes coding for which of the following proteins?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69866,"m":637,"set":{"q":"What is the slope of the intersection chord of the two circles given by the equations x^2 + y^2 + 4x − 6y = 0 and x^2 + y^2 − 4x − 2y = 4?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":34969,"m":37,"set":{"q":"Shreyas introduces a large variety of single guide RNAs into a population of mouse cells that all express Cas9. After a few generations, he notices that some sgRNAs are highly enriched in the population. These sgRNAs could possibly be complementary to genes coding for which of the following proteins?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69866,"m":38,"set":{"q":"What is the slope of the intersection chord of the two circles given by the equations x^2 + y^2 + 4x − 6y = 0 and x^2 + y^2 − 4x − 2y = 4?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69867,"m":39,"set":{"q":"Which postulate, proven by Chebyshev, states that for every positive integer n greater than 1, there exists a prime number strictly between n and 2n?","a.ax":["Bertrand-Chebyshev theorem"]}},
 {"i":34972,"m":40,"set":{"a.t":"Principal Axis Theorem","a.ax":["principal axes theorem"]}},
 {"i":34973,"m":41,"set":{"q":"Krutharth is trying to make circularly polarized light. He passes linearly polarized light with intensity I through two ideal quarter wave-plates oriented 30 degrees and 45 degrees with respect to the original polarization of the light. What is the intensity of the resulting light wave?"}},
@@ -109,10 +107,8 @@
 {"i":34993,"m":12,"set":{"a.t":"1,3,2"}},
 {"i":34994,"m":13,"set":{"a.t":"A carbon-carbon double bond is replaced with a carbon-oxygen double bond"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":34995,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":34996,"m":15,"set":{"q":"Identify all of the following statements that are true regarding cells in Langmuir circulation: 1) Windrows form at the convergence of two Langmuir cells 2) Adjacent Langmuir cells rotate in opposite directions 3) The rotation of Langmuir cells is perpendicular to the wind direction"}}],
-[
-{"i":69871,"m":285,"set":{"q":"What is the limit of the quantity (1 − cos(x))/sin(x) as x approaches 0?","c.Z":"√2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":34996,"m":15,"set":{"q":"Identify all of the following statements that are true regarding cells in Langmuir circulation: 1) Windrows form at the convergence of two Langmuir cells 2) Adjacent Langmuir cells rotate in opposite directions 3) The rotation of Langmuir cells is perpendicular to the wind direction"}},
+{"i":69871,"m":16,"set":{"q":"What is the limit of the quantity (1 − cos(x))/sin(x) as x approaches 0?","c.Z":"√2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":34998,"m":17,"set":{"q":"What is the slope of the tangent line at (3, 1) to the curve x^3 + y^3 = 28?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69872,"m":18,"set":{"q":"Research has shown that cultivating endomycorrhizae -forming fungi in soil can inhibit the growth of parasitic plants like Dodder, likely because pathways regulating arbuscular growth can also inhibit the growth of what root-like structure involved in host-toparasite nutrient transfer?"}},
 {"i":35000,"m":19,"set":{"q":"Aryan is studying the clutch size of Carolina Chickadees, a species of bird, in a stable pine forest. The parental generation in his experiment produces an average of 4 eggs per mating pair. The following generations mate randomly, not necessarily within their generation. The females in the F1 generations produce an average of 2 eggs, and the females in the F2 generation produce an average of 4 eggs. Which of the following is most likely true about the clutch size trait?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -122,10 +118,8 @@
 {"i":35004,"m":23,"set":{"a.t":"3,1,2"}},
 {"i":35005,"m":24,"set":{"q":"Compared to Population II stars, Population I stars have a smaller value for which of the following quantities?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35006,"m":25},
-{"i":35007,"m":26,"set":{"c.W":"x^(1/3) + x^(2/3)","c.X":"√(x^2 − 1)","c.Y":"sin(⌊x⌋)","c.Z":"x + 1/x","a.t":"x^(1/3) + x^(2/3)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69873,"m":296,"set":{"q":"What is the curvature of the parabola 3x^2 + 4x at its vertex?"}}],
-[
+{"i":35007,"m":26,"set":{"c.W":"x^(1/3) + x^(2/3)","c.X":"√(x^2 − 1)","c.Y":"sin(⌊x⌋)","c.Z":"x + 1/x","a.t":"x^(1/3) + x^(2/3)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69873,"m":27,"set":{"q":"What is the curvature of the parabola 3x^2 + 4x at its vertex?"}},
 {"i":35009,"m":28,"set":{"q":"Yale is conducting an indirect ELISA test and has a monoclonal primary antibody that binds to his antigen of interest. Which of the following properties would be most desired in an effective secondary antibody?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35010,"m":29,"set":{"q":"Which beta 1,3-glucan polymer is found in cell plates during cytokinesis and plays a major role in controlling the size-exclusion limit of plasmodesmata?"}},
 {"i":35011,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -183,6 +177,7 @@
 {"i":35062,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35063,"m":32},
 {"i":45198,"m":34,"set":{"f":"SA","q":"In an analogous reaction to cyclic acetal formation, a ketone can be converted to a dithioacetal. Deprotonation of this dithioacetal reverses the electrophilic carbonyl to a nucleophilic thioacyl anion. What term describes this polarity reversal?"}},
+{"i":35064,"m":33,"set":{"q":"Aprameya connects a 12 Ohm resistor, 4 Farad capacitor, and 9 Henry inductor in series to a 6 Volt AC source. To two significant figures, what angular frequency maximizes the current amplitude through the resistor?"}},
 {"i":35065,"m":35},
 {"i":35066,"m":36},
 {"i":35067,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -281,10 +276,8 @@
 {"i":35158,"m":28,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35159,"m":29,"set":{"q":"The reaction conversion of reactant A to product P proceeds through the Lindemann mechanism. Identify all of the following three statements that are true about this reaction: 1) The reaction is first-order at low concentrations of A and second-order at high concentrations of A 2) The rate constant for the forward reaction of the first elementary step, k_1, is larger than the rate constant for the reverse reaction of the first elementary step, k_(-1) 3) The rate constant for the reverse reaction of the first elementary step, k_(-1), is larger than the rate constant for the second step, k_2","a.t":"3"}},
 {"i":35160,"m":30},
-{"i":35161,"m":31}],
-[
-{"i":69889,"m":441,"set":{"q":"What is the minimum possible value of the expression x^2/4 + 4x/y^3 + 8y^3/x^3, where x and y are positive real numbers?"}}],
-[
+{"i":35161,"m":31},
+{"i":69889,"m":32,"set":{"q":"What is the minimum possible value of the expression x^2/4 + 4x/y^3 + 8y^3/x^3, where x and y are positive real numbers?"}},
 {"i":35163,"m":33,"set":{"q":"Let P(x) be the monic polynomial of minimum degree with integer coefficients that has ∛3 + ∛4 as a root. Find P(0)."}},
 {"i":35164,"m":34},
 {"i":35165,"m":35,"set":{"q":"Alex has a coordinate plane with index of refraction at point (x, y) given by n = y^k. For what two values of k will any light ray originating at the origin either trace out a straight line or a (possibly inverted) catenary curve?"}},
@@ -428,8 +421,7 @@
 {"i":35295,"m":38},
 {"i":35296,"m":39,"set":{"q":"Rank the following 3 elements in increasing electron affinity: 1) Fluorine 2) Chlorine 3) Bromine","a.t":"3,1,2"}}],
 [
-{"i":69902,"m":559,"set":{"q":"For a reaction with the rate law Rate = k[NO]^2[Cl], what is the overall order of the reaction?"}}],
-[
+{"i":69902,"m":0,"set":{"q":"For a reaction with the rate law Rate = k[NO]^2[Cl], what is the overall order of the reaction?"}},
 {"i":35298,"m":1,"set":{"a.t":"Propanoic Acid"}},
 {"i":35299,"m":2,"set":{"a.t":"An even number greater than 2 that cannot be written as the sum of 2 primes."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35300,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -511,10 +503,8 @@
 {"i":35371,"m":35},
 {"i":35372,"m":36},
 {"i":35373,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":35374,"m":38,"set":{"pg":11}}],
-[
-{"i":69911,"m":498,"set":{"q":"Order the following three brain meninges in order from outermost to innermost: 1) Arachnoid mater 2) Pia mater 3) Dura mater"}}],
-[
+{"i":35374,"m":38,"set":{"pg":11}},
+{"i":69911,"m":39,"set":{"q":"Order the following three brain meninges in order from outermost to innermost: 1) Arachnoid mater 2) Pia mater 3) Dura mater"}},
 {"i":35376,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35377,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35378,"m":42},
@@ -561,10 +551,8 @@
 {"i":35416,"m":32},
 {"i":35417,"m":33,"set":{"q":"Which of the following best describes cortical rotation in amphibian development?","a.t":"The grey crescent forms opposite to the sperm entry point, indicating the future dorsal side of the embryo."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35418,"m":34},
-{"i":35419,"m":35,"set":{"q":"Rank the following compounds in increasing basicity. 1) Sodium acetylide 2) Sodium methoxide 3) Sodium hydride","a.t":"2,1,3"}}],
-[
-{"i":69918,"m":205,"set":{"q":"Let f(x) be a cubic polynomial. What is the positive difference between the degrees of f(f(f(x))) and (f(x))^3?"}}],
-[
+{"i":35419,"m":35,"set":{"q":"Rank the following compounds in increasing basicity. 1) Sodium acetylide 2) Sodium methoxide 3) Sodium hydride","a.t":"2,1,3"}},
+{"i":69918,"m":36,"set":{"q":"Let f(x) be a cubic polynomial. What is the positive difference between the degrees of f(f(f(x))) and (f(x))^3?"}},
 {"i":35421,"m":37,"set":{"q":"The Manhattan distance between 2 points in 2D space is defined as the sum of the positive difference of the x values and the positive difference of the y values. If a random point is selected in 2D space, what is the expected value of the Manhattan distance to the closest lattice point?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35422,"m":38,"set":{"q":"Which of the following types of volcanoes are most prevalent on Venus?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35423,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -596,10 +584,8 @@
 {"i":35446,"m":12},
 {"i":35447,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35448,"m":14,"set":{"q":"Which of the following substituents placed para to a phenol will reduce its p K a?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":35449,"m":15,"set":{"a.t":"A white powder forms on the right side of the tube"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69922,"m":235,"set":{"q":"Let x be some real number larger than 3. If log_3(x) = x/9, find x."}}],
-[
+{"i":35449,"m":15,"set":{"a.t":"A white powder forms on the right side of the tube"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69922,"m":16,"set":{"q":"Let x be some real number larger than 3. If log_3(x) = x/9, find x."}},
 {"i":35451,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":9,"q":"If log_3(4) × log_16(x) = 3, what is x?","a":true,"a.t":"729","pg":6},"order":["s","f","qt","n","q","a","pg"]},
 {"i":35452,"m":18,"set":{"q":"Order the following three organisms based on increasing time spent in the haploid phase of its sexual life cycle: 1) Baker’s yeast 2) Desert kangaroo rat 3) Dandelion","a.t":"2,3,1"}},
 {"i":35453,"m":19,"set":{"q":"Researchers from Brown University are studying protein-nucleic acid interactions. Using a novel software called BindCompare, researchers can identify proteins that bind to similar nucleic acid sequences. Which of the following procedures would provide the most relevant data for this software?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -608,10 +594,8 @@
 {"i":35456,"m":22,"set":{"pg":2},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35457,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35458,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":69924,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69925,"m":245,"set":{"q":"Let f(x) be a continuous function with f(1) = 3 and f(3) = 7. Which of the following values must f take on the open interval (1, 3)?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":69924,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69925,"m":26,"set":{"q":"Let f(x) be a continuous function with f(1) = 3 and f(3) = 7. Which of the following values must f take on the open interval (1, 3)?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35461,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35462,"m":28,"set":{"a.t":"3,1,2"}},
 {"i":35463,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -660,7 +644,7 @@
 {"i":35505,"m":21},
 {"i":35506,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35507,"m":23,"set":{"a.t":"The dielectric is sucked into the capacitor","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":35508,"m":24,"set":{"a.t":"2√10/3","a.ax":["sqrt(40)/3"]}},
+{"i":35508,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":13,"q":"What is tan(arccos(3/7))?","a":true,"a.t":"2√10/3","a.ax":["sqrt(40)/3"],"pg":8},"order":["s","f","qt","n","q","a","pg"]},
 {"i":35509,"m":25},
 {"i":35510,"m":26,"set":{"q":"By name or number, order the following 3 carboxylic acid derivatives by increasing electrophilicity: 1) Anhydride 2) Acid chloride 3) Ester","a.t":"3,1,2"}},
 {"i":35511,"m":27,"set":{"q":"Fe^(2+) ions are oxidized by potassium permanganate in acid under standard conditions, producing Mn^(2+) ions and Fe^(3+) ions. Which change will cause the greatest increase in cell potential for this reaction?","c.W":"Doubling the concentration of Fe^(2+)","c.X":"Tripling the concentration of MnO4^-","c.Y":"Halving the concentration of Mn^(2+)","c.Z":"Increasing the pH by one unit","a.t":"Doubling the concentration of Fe^(2+)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

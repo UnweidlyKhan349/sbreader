@@ -92,7 +92,7 @@
 [
 {"i":89070,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
-{"i":89071,"m":0,"set":{"n":24,"a.t":"DOUBLED","a.ac":["IT IS DOUBLED"],"a.ax":["DOUBLES","IT DOUBLES","2 TIMES","increases by a factor of 2"]}}],
+{"i":89071,"m":0,"set":{"n":24,"a.ac":["DOUBLED"],"a.ax":["DOUBLES","IT DOUBLES","2 TIMES","increases by a factor of 2"]}}],
 [
 {"i":89072,"m":0,"set":{"n":25}}],
 [
@@ -602,7 +602,7 @@
 [
 {"i":89326,"m":0,"set":{"n":4}}],
 [
-{"i":89327,"m":0,"set":{"n":5}}],
+{"i":89327,"m":0,"set":{"n":5,"q":"What is √256?"}}],
 [
 {"i":89328,"m":0,"set":{"n":5,"a.t":"11"}}],
 [
@@ -652,7 +652,7 @@
 [
 {"i":89351,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
 [
-{"i":89352,"m":0,"set":{"n":17,"a.ax":["Coulomb's law of electrostatics"]}}],
+{"i":89352,"m":0,"set":{"n":17,"q":"If F equals electric force, and q and q’ are the charges on two particles, the expression F is proportional to qq'/distance^2 is what law?","a.ax":["Coulomb's law of electrostatics"]}}],
 [
 {"i":89353,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
@@ -704,7 +704,7 @@
 [
 {"i":89377,"m":0,"set":{"n":5,"q":"How many degrees are there in π radians:"}}],
 [
-{"i":89378,"m":0,"set":{"n":5}}],
+{"i":89378,"m":0,"set":{"n":5,"q":"What is ∛729?"}}],
 [
 {"i":89379,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
@@ -926,7 +926,7 @@
 [
 {"i":89490,"m":0,"set":{"n":12,"a.ax":["Earth's magnetosphere"]}}],
 [
-{"i":89491,"m":0,"set":{"n":13,"a.t":"-4π","a.ax":["-4π rad","-4π radians"]}}],
+{"i":89491,"m":0,"set":{"n":13,"a.t":"-4π rad","a.ac":["-4π"],"a.ax":["-4π radians"]}}],
 [
 {"i":89492,"m":0,"set":{"n":13,"q":"Find the x and y intersepts of the parabola y = 2x^2 and its inverse:","a.t":"(0, 0)"}}],
 [
@@ -1564,5 +1564,11 @@
 [
 {"i":89813,"m":0,"set":{"n":25,"a.t":"alpha particle"},"sub":{"a":["t","l"]}}],
 [
-{"i":89814,"m":0,"set":{"n":25,"a.t":"355 METERS PER SECOND","a.ax":["353","357"]},"del":["a.ac"]}]
+{"i":89814,"m":0,"set":{"n":25,"a.t":"355 METERS PER SECOND","a.ax":["353","357"]},"del":["a.ac"]}],
+[
+{"i":89604,"m":0,"set":{"n":19,"a.t":"BUILDING HEIGHT IS 125 METERS AND THE SPEED OF THE TOOL IS 50 METERS PER SECOND","a.ac":["125 METERS; 50 METERS PER SECOND"],"a.ax":["in that order"]}}],
+[
+{"i":89532,"m":0,"set":{"n":8,"c.Z":"network model"},"sub":{"a":["t","l"]}}],
+[
+{"i":89773,"m":0,"set":{"n":4,"q":"What nickname was given to the sheet of galaxies, hundreds of millions of light-years long, that Margaret Geller and John Huchra discovered in 1989?"}}]
 ]

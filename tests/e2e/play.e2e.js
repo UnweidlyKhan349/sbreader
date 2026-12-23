@@ -1,7 +1,8 @@
 // Play in a real browser: reading, buzzing, grading and the override, the
 // history cards (k, t, quick double clicks), t on the question on screen,
 // settings not kept across visits (but the reading speed), Space buzzing without opening a
-// focused card, Clear all filters, and Clear stats.
+// focused card, Clear all filters, Clear stats, and a dialog that leaves the
+// Buzz button where it was.
 const test = require('node:test');
 const assert = require('node:assert');
 const { chromium, startServer, newContext, openPage } = require('./helpers');
@@ -484,8 +485,9 @@ test('dialogs keep Tab inside and give focus back when they close; they fade in 
   await page.evaluate(() => { SBSite.confirm('Sure?'); });
   for (let i = 0; i < 8; i++) {
     await page.keyboard.press('Tab');
-    const where = await page.evaluate(() => document.activeElement === document.body ? 'body' : (document.activeElement.closest('#confirm-modal') ? 'modal' : 'page'));
-    assert.notStrictEqual(where, 'page', 'Tab never reaches the page behind');
+    // (Not even the browser's own stop between the last control and the
+    // first: from there Firefox went on to the page behind.)
+    assert.strictEqual(await inModal(), true, 'Tab never leaves the dialog');
   }
   await page.keyboard.press('Shift+Tab');
   assert.strictEqual(await inModal(), true);
@@ -597,4 +599,24 @@ test('an alert clicked outside or sent Esc grows a little and back, and stays op
   assert.strictEqual(await page.evaluate(() => SBSite.modalOpen()), false);
   assert.deepStrictEqual(page.errors, []);
   await ctx.close();
+});
+
+// A dialog hides the page's scrollbar; the button bar fixed to the bottom of
+// the screen is padded by the scrollbar's width like the page, so the Buzz
+// button at its right end stays put (it moved sideways until December 17,
+// 2026). Headless Chromium hides scrollbars unless told not to.
+test('opening a dialog doesn\'t move the Buzz button', async () => {
+  const shown = await chromium.launch({ ignoreDefaultArgs: ['--hide-scrollbars'] });
+  try {
+    const ctx = await newContext(shown);
+    const page = await openPage(ctx, server.url + 'solo');
+    await page.evaluate(() => { const d = document.createElement('div'); d.style.height = '3000px'; document.body.appendChild(d); });
+    const x = () => page.evaluate(() => document.getElementById('buzzBtn').getBoundingClientRect().x);
+    assert.ok(await page.evaluate(() => window.innerWidth > document.documentElement.clientWidth), 'the page has a scrollbar');
+    const before = await x();
+    await page.evaluate(() => SBSite.alert('test'));
+    await page.waitForSelector('.modal.show');
+    assert.strictEqual(await x(), before);
+    await ctx.close();
+  } finally { await shown.close(); }
 });

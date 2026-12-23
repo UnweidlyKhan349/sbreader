@@ -13,7 +13,7 @@
 {"i":2554,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":2555,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":2556,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":2557,"m":15,"set":{"a.t":"6/π"}},
+{"i":2557,"m":15,"set":{"q":"What is the average value of 3sin(2x) on the closed interval from 0 to π/2?","a.t":"6/π"}},
 {"i":2558,"m":16,"set":{"q":"If a car weighing 5 kilograms that is moving at 14 meters per second on a frictionless surface inelastically collides with a 2 kilogram stationary car what is the resultant final velocity of both objects in meters per second?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":2559,"m":17},
 {"i":2560,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -144,6 +144,7 @@
 {"i":2683,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":2684,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":2686,"m":24,"set":{"a.t":"W − BOSON","a.ax":["W-"]}},
+{"i":2685,"m":23,"set":{"q":"Identify all of the following three statements about important angles in structural geology that are true: 1) True dip is always at least as great as apparent dip; 2) Strike is perpendicular to the direction of true dip; 3) Plunge is measured along the hinge line of a fold.","a.t":"ALL","a.ax":["1, 2, 3"]},"del":["a.ac"]},
 {"i":2687,"m":25,"set":{"q":"A particular planet has mass 7.0 × 10^23 kg and a radius of 2.0 × 10^6 m. What is the escape velocity, in meters per second, on this planet? Take G to be 7 × 10^-11 N·m^2·kg^-2","a.ax":["7000"]}},
 {"i":2688,"m":26,"set":{"q":"Which of the following is equivalent to cosh(2x)?","c.W":"sinh^2(2x)","c.X":"1 + 2sinh^2(x)","c.Y":"2sinh(x)cosh(x)","c.Z":"sinh^2(x)","a.t":"1 + 2sinh^2(x)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":2689,"m":27,"set":{"a.t":"504"}},
@@ -179,7 +180,7 @@
 {"i":2717,"m":16},
 {"i":2718,"m":17,"set":{"a.ax":["0"]}},
 {"i":2719,"m":18},
-{"i":2720,"m":19,"set":{"q":"Compute the sum from n equals 1 to 2020 of the fraction with numerator 1 and denominator n^2 + n."}},
+{"i":2720,"m":19,"set":{"q":"Compute ∑_(n=1)^2020 1/(n^2 + n)."}},
 {"i":2721,"m":20,"set":{"q":"The angle between two ideal polarizers is 60°. By what factor does the intensity of the light passing through the two polarizers multiplied if the angle is changed to 30°?"}},
 {"i":2722,"m":21,"set":{"a.t":"√2"}},
 {"i":2723,"m":22},
@@ -194,6 +195,7 @@
 {"i":2732,"m":31,"set":{"a.t":"3,1,2"}},
 {"i":2733,"m":32,"set":{"a.ax":["dipolar ion"]}},
 {"i":2735,"m":34,"set":{"a.ax":["Fe AND S","iron and sulphur"]}},
+{"i":2734,"m":33,"set":{"q":"From smallest to largest binding energy, the photoelectron spectroscopy spectrum of a neutral element has peaks of amplitudes 4 units, 2 units, 2 units. What element is this?"}},
 {"i":2736,"m":35,"set":{"a.t":"1, 5, 3, 4, 2"}},
 {"i":2737,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":2738,"m":37,"set":{"a.ax":["chromite ore","FeCr2O4"]}},
@@ -218,6 +220,7 @@
 {"i":2756,"m":15},
 {"i":2757,"m":16},
 {"i":2759,"m":18,"set":{"a.t":"3) Fluorine-Fluorine, 2) Fluorine-Bromine, 4) Bromine-Iodine, 1) Iodine-Iodine","a.ax":["3,2,4,1","F-F, F-Br, Br-I, I-I"]}},
+{"i":2758,"m":17,"set":{"q":"Which of the following is NOT associated with El Niño:"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":2760,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":2761,"m":20},
 {"i":2762,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -266,7 +269,7 @@
 {"i":2807,"m":26},
 {"i":2808,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":2809,"m":28},
-{"i":2810,"m":29,"set":{"a.t":"12 + 6√2 + 4/√3"}},
+{"i":2810,"m":29,"set":{"q":"Consider a cube with length L in which point charges of charge Q are placed on each vertex. The electrical potential energy of the configuration can be represented as a fraction with numerator akQ^2 and denominator L, where k is Coulomb’s constant and a is a constant. What is the value of a?","a.t":"12 + 6√2 + 4/√3"}},
 {"i":2811,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":2812,"m":31,"set":{"q":"Provide the balanced net ionic equation for the reaction of potassium dichromate with iron(II) sulfate in acidic conditions.","a.t":"6 Fe^(2+) + Cr2O7^(2-) + 14 H^(+) → 6 Fe^(3+) + 2 Cr^(3+) + 7 H2O"}},
 {"i":2813,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -274,16 +277,16 @@
 {"i":2815,"m":34,"set":{"a.t":"0,1,2,3,4"}},
 {"i":2816,"m":35,"set":{"c.Z":"P orbitals contribute more to bonding with increasing principal number","a.t":"An atomic orbital with principal number n and azimuthal number L has n-L radial nodes","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":2817,"m":36,"set":{"q":"Karan sleeps from 6 AM to 3 PM. However, Karan forgot to write questions for his Science Bowl round, which is due at 3 PM, so he sets an alarm for every 30 minutes starting from 12 PM up to 2 PM. Every time the alarm goes off, Karan has a 1/2 chance of waking up. What is the probability that Phillip is forced to write all of the questions because Karan doesn’t wake up?"}},
-{"i":2818,"m":37,"set":{"a.t":"8"}},
+{"i":2818,"m":37,"set":{"q":"When the roots to the equation ((x - √2)/2)^4 = -1 is graphed on the complex plane, the 4 points form a square. Find the area of the square.","a.t":"8"}},
 {"i":2819,"m":38},
 {"i":2820,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":85826,"m":25,"set":{"q":"How many digits does 2^32 have?"}}],
-[
-{"i":85827,"m":2,"set":{"q":"Giving your answer in terms of x, evaluate the indefinite integral of ln x.","a.t":"x ln x − x"}}],
-[
+{"i":85826,"m":25,"set":{"q":"How many digits does 2^32 have?"}},
 {"i":85983,"m":3},
 {"i":85984,"m":4,"set":{"q":"Giving your answer in terms of x, what is the derivative of cos^3(x) with respect to x?","a.t":"−3 sin(x) cos^2(x)","a.ax":["-3sin(x)cos(x)^2"]}}],
 [
-{"i":2775,"m":34}]
+{"i":2775,"m":34}],
+[
+{"i":85827,"m":2,"set":{"q":"Giving your answer in terms of x, evaluate the indefinite integral of ln x.","a.t":"x ln x − x"}},
+{"i":2784,"m":3,"set":{"q":"Giving your answer in terms of x, evaluate the indefinite integral of x ln x.","a.t":"(x^2 ln x)/2 − x^2/4 + C","a.ax":["(x^2 ln x)/2 - x^2/4","x^2/4 (2 ln x - 1)"]},"del":["pg"]}]
 ]

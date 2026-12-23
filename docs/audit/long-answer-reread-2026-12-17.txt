@@ -1,0 +1,504 @@
+# The 272 questions still left out under rule 3 with a long key, read again by the owner's line of December 17, 2026:
+# a question stays out only when its answer is an explanation of several steps ("Explain longshore current");
+# one idea, a name, a value or a short phrase is played ("L/4; F"). Read by a reviewer, then a verifier.
+# id | first reader | verifier | final | note (the first reader's, or why it stays out)
+
+55752 | BROKEN | AGREE | OUT | Garbled fragment; the question and key are cut-off text from a different problem
+92410 | PLAY | AGREE | PLAY | One idea: can't fall through
+92678 | PLAY | AGREE | PLAY | One idea: reduce glare
+93772 | PLAY | AGREE | PLAY | One-sentence statement of a well-known paradox
+94233 | PLAY | AGREE | PLAY | One-line difference
+95138 | PLAY | AGREE | PLAY | One-line difference: whether water boils in the vessel
+95310 | PLAY | AGREE | PLAY | One-idea why: too young
+95521 | PLAY | AGREE | PLAY | One-line difference: muscle vs ligament
+96208 | PLAY | AGREE | PLAY | One-idea why: more complete combustion
+96355 | PLAY | AGREE | PLAY | A law in its usual words
+98196 | PLAY | AGREE | PLAY | One-phrase function
+98437 | PLAY | AGREE | PLAY | Two-word answer: gas exchange
+98449 | PLAY | AGREE | PLAY | One idea: too cold for optimal growth
+98485 | PLAY | AGREE | PLAY | One idea: outcompete natives
+98490 | PLAY | AGREE | PLAY | Short answer: SO2 and NOx
+98499 | PLAY | AGREE | PLAY | One idea: DNA damage/mutation
+99276 | PLAY | AGREE | PLAY | One-line answer
+99418 | PLAY | AGREE | PLAY | One idea: seasonal shift in solar heating
+99680 | BROKEN | AGREE | OUT | Key is wrong in general: SA = dV/dr holds only for a sphere (or a cube by half-side), not for "a solid"
+99859 | BROKEN | AGREE | OUT | Key is wrong: derivatives of sin(e^x) produce many terms (powers e^(kx)), not cos(e^x)*(e^x)^451
+100237 | BROKEN | AGREE | OUT | Key is wrong: muon decay also produces a muon neutrino (mu- -> e- + anti-nu_e + nu_mu)
+100311 | PLAY | AGREE | PLAY | One idea: long time interval
+100482 | BROKEN | AGREE | OUT | Key is wrong: r = sin(theta) is a circle of radius 1/2 centered at (0, 1/2), with horizontal tangents at y = 0 and y = 1 and vertical tangents at x = ±1/2, not at sqrt(2)/2
+100560 | PLAY | AGREE | PLAY | A law stated in its usual words
+102072 | BROKEN | AGREE | OUT | Needs the galaxy picture, which is not there ("the galaxy shown"); key also doesn't say Large or Small Magellanic Cloud
+102771 | BROKEN | AGREE | OUT | Key is wrong: sec x = tan x requires sin x = 1, where cos x = 0 and both are undefined, so there are no solutions; pi/4 and 5pi/4 do not satisfy it
+102800 | BROKEN | AGREE | OUT | Needs the picture of molecules W, X, Y, which is not there
+102843 | BROKEN | AGREE | OUT | Needs the star picture, which is not there; key's "Coronae Australis" is a constellation name, not a star name (R Coronae Australis)
+102857 | BROKEN | AGREE | OUT | Needs the diagram (W, X, Y, A, B), which is not there; key is also wrong that atrial natriuretic peptide triggers the renin-angiotensin-aldosterone system (ANP inhibits it)
+102859 | BROKEN | AGREE | OUT | Needs the stress-strain curve picture with points 1-4, which is not there
+104184 | PLAY | AGREE | PLAY | Short phrase: hemoglobin forms fibers
+104224 | BROKEN | AGREE | OUT | Needs the drainage-pattern diagram A-D, which is not there
+104226 | BROKEN | AGREE | OUT | Needs the picture of the object to identify, which is not there
+104230 | BROKEN | AGREE | OUT | Needs the colored brain picture, which is not there
+104242 | BROKEN | AGREE | OUT | Needs the reaction picture, which is not there
+104284 | BROKEN | AGREE | OUT | Joke question with a nonsense setup and key ("3 (ouch, that's pretty selective.)")
+104664 | PLAY | AGREE | PLAY | Number answer; S = kP with P = 1 atm at STP, key is correct
+105255 | BROKEN | AGREE | OUT | Needs the picture of A-D, which is not there; key is cut off (D and part 2 missing)
+105328 | BROKEN | AGREE | OUT | Says 4 bulbs but lists 3, and the key orders them least to most efficient, the reverse of what is asked
+105333 | BROKEN | AGREE | OUT | Key is wrong: d/dx log(3x) is 1/x (natural log) or 1/(x ln 10), not ln 3 / x
+106019 | BROKEN | AGREE | OUT | Unit mix-up: says 15 mph but the key (9775) treats it as 15 m/s; 15 mph is slower than 10 m/s, so the setup contradicts the key
+106529 | BROKEN | AGREE | OUT | Key is wrong: integrating the second derivative gives f'(x) + C = (-x^(-2) - 3x^(-4) + 4x^(-5))/220 + C; the key's first term and sign are wrong and it has no constant
+107137 | PLAY | AGREE | PLAY | Short answer; f' = 15x^2(1 - x^2) confirms min at -1, max at 1, none at 0, so the key is correct
+107795 | BROKEN | AGREE | OUT | Needs graphs 1 and 2, which are not there; part 1 of the text is cut off and the key has no answer to part 3
+107806 | BROKEN | AGREE | OUT | Needs the picture with the colored dots, which is not there; key names only two colors for three angles
+107891 | BROKEN | AGREE | OUT | Garbled dump of dozens of quiz items run together; not a single question
+108049 | BROKEN | AGREE | OUT | Key is wrong: a definite integral has no + C, and the value is 24 ln 48 - 2 ln 4 - 22 + e^24 - e^2, not 13 + e^2 + e^24
+108986 | BROKEN | AGREE | OUT | Nonsense question: enthalpy and entropy of a moving weight at 2 K are not defined by the data; not a real science question
+109019 | BROKEN | AGREE | OUT | Needs the matrix, which is not there
+109378 | BROKEN | AGREE | OUT | Needs the reaction picture (A, B), which is not there
+109510 | BROKEN | AGREE | OUT | Needs the graphs, which are not there; part 1 of the text is missing
+109519 | BROKEN | AGREE | OUT | Key has no answer for part 1 (the Lagrange remainder formula is missing)
+109537 | BROKEN | AGREE | OUT | Marked "Visual" and needs the picture, which is not there; part 3 has no single answer (the Vela pulsar emits radio, optical, X-ray and gamma rays)
+109542 | BROKEN | AGREE | OUT | Needs the embryo picture, which is not there
+109566 | BROKEN | AGREE | OUT | Needs the picture of the compounds and the two questions, which are not there
+109867 | BROKEN | AGREE | OUT | Key is wrong: x = -1 gives -1 + 2 + 1 = 2, not 0, so it is not a root
+109913 | BROKEN | AGREE | OUT | Key is wrong: the second derivative of sqrt(x^2 - 2x) is -1/(x^2 - 2x)^(3/2); the key has (x - 1)/2 instead of (x - 1)^2 in the numerator
+111019 | PLAY | AGREE | PLAY | A theory stated in its usual words
+111023 | PLAY | AGREE | PLAY | Short standard definition
+111041 | PLAY | AGREE | PLAY | Short standard definition
+111300 | PLAY | AGREE | PLAY | Short standard definition
+111314 | PLAY | AGREE | PLAY | Short phrase: bonds and lone pairs
+111325 | PLAY | AGREE | PLAY | Short standard definition
+111326 | BROKEN | AGREE | OUT | No single right answer: asks for "typical properties" with no number, so any partial list of nonmetal properties could be right or incomplete
+111488 | PLAY | AGREE | PLAY | Short definition or the standard value
+111490 | PLAY | AGREE | PLAY | A number and a short phrase (absorbed and reflected)
+111496 | PLAY | AGREE | PLAY | Two approximate temperatures; key is close to the accepted values (photosphere is about 10,000 °F)
+111501 | PLAY | AGREE | PLAY | One fact: first eclipse test of general relativity
+111507 | BROKEN | AGREE | OUT | The "why" has several valid answers (long lifetime, largest emissions) and the key's figures (100,000 years for 63%, 7 years for methane) are garbled and doubtful
+111545 | PLAY | DISAGREE | OUT | Dated: the key ("When built, they will be able to carry charge much longer") describes batteries not yet built, and "better than Li-ion" is a judgment that has changed since.
+111546 | PLAY | AGREE | OUT | its key is garbled ("Advanced metal, literally breath oxygen")
+111555 | PLAY | AGREE | PLAY | Short phrase
+111561 | PLAY | AGREE | PLAY | Short definition (a ratio)
+111562 | BROKEN | AGREE | OUT | Opinion and dated: "at the moment" biggest disadvantage of solar has no single right answer (cost has since fallen; intermittency is now the usual answer)
+111563 | PLAY | AGREE | PLAY | One-idea why: best sites go first
+111565 | PLAY | DISAGREE | OUT | Dated: "proposing to build" the world's largest solar plant is a news item whose answer has changed.
+111568 | PLAY | AGREE | PLAY | Short standard definition
+111572 | PLAY | AGREE | PLAY | Short formula-like definition
+112294 | BROKEN | AGREE | OUT | Garbled question: "the integral of log base 3, where the product is 5" does not state a problem
+113414 | PLAY | AGREE | PLAY | One-idea why: the plate moves over a fixed hot spot
+113477 | BROKEN | AGREE | OUT | Ambiguous term: "tidal wave" is widely used for a tsunami (caused by earthquakes), so a player's correct reading would be marked wrong against the tides key
+113544 | PLAY | AGREE | PLAY | Short definition or formula
+114719 | BROKEN | AGREE | OUT | Needs the lettered skull picture, which is not there
+114861 | BROKEN | AGREE | OUT | Two questions run together (malaria protist plus a cyclohexane set) and the picture is missing
+114877 | BROKEN | AGREE | OUT | Key accepts "eukaryotic" and "multicellular", which plants and fungi share, and "all motile", which is false (sponges); only "no cell walls" separates Animalia
+114881 | PLAY | AGREE | PLAY | A standard statement of the theory, stated in its usual words
+115004 | PLAY | AGREE | PLAY | Short phrase answer
+115339 | PLAY | AGREE | PLAY | One fact: outside the visible spectrum
+115454 | PLAY | AGREE | PLAY | One-line difference: wider geographic spread
+115477 | PLAY | DISAGREE | OUT | Multiple choice with the four choices run into the question text without letters (and the key keeps a stray "y)").
+115487 | BROKEN | AGREE | OUT | Key is wrong: it is copied from the stem-cell question ("a cell that can infinitely replicate")
+115504 | BROKEN | AGREE | OUT | Key is wrong: it is copied from the stem-cell question ("a cell that can infinitely replicate")
+115522 | PLAY | AGREE | PLAY | Short standard definition
+116017 | BROKEN | AGREE | OUT | The integral's limits are missing ("the above integral"), and the key gives two different values
+117013 | BROKEN | AGREE | OUT | Question is cut off: the differential equation y' = ... is missing
+117149 | BROKEN | AGREE | OUT | Needs the circuit schematic, which is not there (part 2 and the balance ratio in part 3 depend on it)
+117181 | PLAY | AGREE | PLAY | Three one-word answers; the photograph is not needed to answer
+117226 | BROKEN | AGREE | OUT | Needs the circuit picture, which is not there
+117244 | PLAY | AGREE | PLAY | One term; the packet key also carries the answers of a neighboring question, but its part 3 (birthline) answers this one
+117267 | BROKEN | AGREE | OUT | Needs the picture of A-D, which is not there; key also skips the numbering for part 2
+117304 | PLAY | AGREE | PLAY | A choice plus a one-idea reason (stronger conjugate base)
+117311 | PLAY | AGREE | PLAY | One-idea answer: indicator endpoint should match the equivalence point
+117315 | PLAY | AGREE | PLAY | Short definitional difference a moderator can check: isotopes share Z, a nuclide is one specific nucleus
+117359 | PLAY | AGREE | PLAY | One-idea why: keep blood pH from changing
+117386 | PLAY | AGREE | PLAY | One-idea why: hydrogen bonds
+117423 | PLAY | AGREE | PLAY | Standard one-line contrast: average vs total kinetic energy
+117426 | PLAY | AGREE | PLAY | One-idea why: sweat evaporates more slowly
+117481 | PLAY | AGREE | PLAY | One-idea answer: pressure, not depth
+117517 | PLAY | AGREE | PLAY | One-idea why: not enough wave action
+117549 | PLAY | AGREE | PLAY | One-line difference (from vs to)
+117562 | PLAY | AGREE | PLAY | Players answer "ice floats on top and insulates the water"; a checkable short statement
+117611 | PLAY | AGREE | PLAY | One-idea why: calcium carbonate skeletons are harder to form
+117615 | PLAY | AGREE | PLAY | Short phrase: melting of buried glacial ice
+117677 | PLAY | AGREE | PLAY | Short definition: net gain of freshwater
+117679 | PLAY | AGREE | PLAY | One-idea why: specific heat
+117698 | PLAY | AGREE | PLAY | Short definition with one clear idea
+117709 | KEEP-OUT | AGREE | OUT | Key is a four-step mechanism (trade winds, opposite Ekman deflection in each hemisphere, divergence, upwelling), like the longshore current example
+117715 | PLAY | AGREE | PLAY | Either of two short reasons in the key
+117719 | KEEP-OUT | AGREE | OUT | Key is a multi-step mechanism (tides push a salt wedge upriver under river outflow, suspending or flocculating sediment) with no single short answer
+117747 | PLAY | AGREE | PLAY | One-line difference: land vs ocean
+117776 | PLAY | AGREE | PLAY | Short phrase: constant mean salinity
+117778 | PLAY | AGREE | PLAY | Two short facts: no shell vs pen
+117804 | PLAY | AGREE | PLAY | Standard textbook definition with one key idea (adiabatic, to the surface)
+117898 | PLAY | AGREE | PLAY | One-idea why: symbiotic zooxanthellae photosynthesize
+117902 | PLAY | AGREE | PLAY | Short phrase answers in the key
+117906 | PLAY | AGREE | PLAY | Accept any two of a short list
+117912 | PLAY | AGREE | PLAY | Short phrase: less gas or less bulk
+117919 | PLAY | AGREE | PLAY | One-idea answer: sinking cold high-latitude surface water
+117925 | PLAY | AGREE | PLAY | Either of two short answers
+117927 | PLAY | AGREE | PLAY | Short purpose phrase
+117954 | PLAY | DISAGREE | OUT | Dated: asks about "present-day" moored buoy observatories, so the answer depends on the technology when it was written.
+117963 | PLAY | AGREE | PLAY | Yes plus a one-idea reason (infrared)
+117964 | PLAY | AGREE | PLAY | Accept any two of a short list
+117965 | PLAY | AGREE | PLAY | One-idea why: nutrients
+117983 | PLAY | AGREE | PLAY | Two short items, the owner's own example
+118251 | PLAY | AGREE | PLAY | Short phrase: crown of ciliated feeding tentacles
+118301 | PLAY | AGREE | PLAY | One fact: nucleus
+118302 | PLAY | AGREE | PLAY | One fact: cell wall
+118521 | PLAY | AGREE | PLAY | One fact: longer vocal cords
+118583 | PLAY | AGREE | PLAY | One fact: no lungs
+118685 | PLAY | AGREE | PLAY | One-idea why: ice absorbs the red
+118824 | PLAY | AGREE | PLAY | Short phrase: tail undulation
+118974 | PLAY | AGREE | PLAY | Short definition phrase
+119557 | PLAY | AGREE | PLAY | One-idea why: deep water forms at high latitudes
+119572 | PLAY | AGREE | PLAY | Short phrase: opening and closing of oceans
+120546 | PLAY | AGREE | PLAY | Short phrase: fusion in stars
+120803 | PLAY | AGREE | PLAY | One-line difference: dark vs light
+120809 | PLAY | AGREE | PLAY | One-idea why: mostly liquid
+121208 | PLAY | AGREE | PLAY | One-line condition a moderator can check
+121325 | PLAY | AGREE | PLAY | Short answer: lacks symmetry/regular shape
+121330 | PLAY | AGREE | PLAY | Short definition: magma cools into solid crystals
+121907 | PLAY | AGREE | PLAY | Two short facts: solid, Mg-Fe silicates
+121911 | PLAY | AGREE | PLAY | Short definition: shallow seas over continents
+122091 | PLAY | AGREE | PLAY | Key is one short idea: drifts with surface currents
+125038 | PLAY | AGREE | PLAY | "Difference between X and Y" with a one-line answer: neutralization reaches pH ~7, a buffer holds pH constant
+125041 | PLAY | AGREE | PLAY | One-idea why: neutrons have no charge
+125042 | KEEP-OUT | AGREE | OUT | Multi-step mechanism (evaporation at leaf, hydrogen bonds pulling the water column up to the roots); an open "explain how" paragraph
+125043 | PLAY | AGREE | PLAY | "Name two" from a short list of standard facts; a moderator can judge any two
+125044 | PLAY | AGREE | PLAY | "Name two" from a short list of standard effects; a moderator can judge any two
+125051 | BROKEN | AGREE | OUT | Key is wrong for the text: with D = 2C = 4B = 8A as written, momentum gives 128/15 m/s to the left; 13/15 only comes out if A is the heaviest. Also only three positions for four blocks
+125166 | BROKEN | AGREE | OUT | Key is wrong: pepsin is irreversibly denatured near neutral pH (about 7-8), before the N terminus deprotonates (about pH 9), so the order is C terminus, denaturation, N terminus
+125289 | PLAY | AGREE | PLAY | Short list; the main sequence OBAFGKM is the usual answer, key adds the older R, N, S classes, both accepted
+125815 | BROKEN | AGREE | OUT | Premise is false: helium is monatomic, not "diatomic He2"; with real helium (2 mol) the fractions are 0.6, 0.2, 0.2, not the key's 0.7, 0.2, 0.1
+125836 | PLAY | AGREE | PLAY | One-line difference: orbit vs phases
+125842 | PLAY | AGREE | PLAY | One-line difference: seasonal vs permanent
+125862 | BROKEN | AGREE | OUT | "Stellar paradox" is not a term; the key defines stellar parallax, so the question text is wrong
+125866 | KEEP-OUT | AGREE | OUT | T cells have several roles (helpers, killers, regulators); the key is a vague sentence and a player's answer could take countless forms a grader could not judge
+125867 | PLAY | AGREE | PLAY | Standard one-line definition
+125870 | PLAY | AGREE | PLAY | One idea: shorter wavelength
+125883 | PLAY | AGREE | PLAY | One idea: sufferers bend over
+125885 | PLAY | AGREE | PLAY | Short phrase: uncontrolled cell growth
+125886 | PLAY | AGREE | PLAY | Two short observations
+125892 | BROKEN | AGREE | OUT | Open-ended with no defined answer: it doesn't say how many effects are wanted, the key is a vague list (power surges, radio interference, aurora), and the effects aren't on "life"
+125912 | PLAY | AGREE | PLAY | Short comparison: faster at the equator (25 vs 33 days)
+125919 | PLAY | AGREE | PLAY | One-line difference
+125939 | PLAY | AGREE | PLAY | One idea: the fourth satellite supplies the time
+125940 | PLAY | AGREE | PLAY | Asks for one advantage; durability is keyed and other true advantages accepted
+125971 | PLAY | AGREE | OUT | a process (how reverse osmosis works)
+125993 | PLAY | AGREE | PLAY | One-idea why: slow rotation
+126010 | BROKEN | AGREE | OUT | Key is reversed: Population I stars are the metal-rich ones; Population II stars have fewer elements heavier than helium
+126013 | BROKEN | AGREE | OUT | No single right answer: the key (all but Antarctica) is right for living reptiles, but fossil reptiles (dinosaurs, plesiosaurs, mosasaurs) have been found in Antarctica, so "have been found on" also fits all seven
+126021 | PLAY | AGREE | PLAY | One idea: lunar year is shorter
+126024 | PLAY | AGREE | PLAY | Short answer: water and salt loss, dehydration
+126052 | BROKEN | AGREE | OUT | "4 primary elements" isn't well defined and the key leaves out oxygen (in carbon monoxide and silicate dust), which is more abundant than silicon
+126054 | PLAY | AGREE | PLAY | Short definition with one checkable idea
+126060 | PLAY | AGREE | PLAY | Either of NASA's two stated goals, each a short phrase
+126068 | PLAY | AGREE | PLAY | Choice plus a one-idea reason
+126069 | PLAY | AGREE | PLAY | Two short reasons
+126070 | PLAY | AGREE | PLAY | One-idea answer: rising vs sinking
+126073 | BROKEN | AGREE | OUT | Key mixes systems: rotation 3 with vibration 1 fits no molecule (a diatomic has 2 rotational, a nonlinear one 3N-6 vibrational)
+126087 | PLAY | AGREE | PLAY | Short answer (heat/friction); the 38-degree figure is odd but doesn't change the answer
+126097 | PLAY | AGREE | PLAY | One word: pressure
+126103 | BROKEN | AGREE | OUT | The "why" has no settled answer (beach cusp origin is debated: edge waves, swash self-organization); keying longshore transport is doubtful
+126106 | PLAY | AGREE | PLAY | Short definition phrase
+126110 | PLAY | AGREE | PLAY | One-idea answer: counterillumination
+126123 | PLAY | AGREE | PLAY | Short phrase: named for the Saturn rockets
+126143 | PLAY | AGREE | PLAY | Short definition
+126147 | PLAY | AGREE | PLAY | One choice plus one-idea reason
+126150 | PLAY | AGREE | PLAY | Short term definition: one idea
+126155 | BROKEN | AGREE | OUT | Key is wrong: the first hydrothermal vents were found in 1977 at the Galapagos Rift
+126157 | PLAY | AGREE | PLAY | Short keyed phrase
+126159 | PLAY | AGREE | PLAY | One idea: change in speed
+126160 | PLAY | AGREE | PLAY | One idea: reverts to polyp
+126165 | PLAY | AGREE | PLAY | Two short purposes
+126167 | BROKEN | AGREE | OUT | Not science: a nautical idiom (rule 8 trivia)
+126174 | PLAY | AGREE | PLAY | Short answer: fishing rights/EEZ (ocean policy)
+126177 | PLAY | AGREE | PLAY | One-idea answer: more clouds block sunlight
+126180 | BROKEN | AGREE | OUT | Key says andesite is "made of basalt and granite", which is wrong (it is an intermediate volcanic rock from subduction-zone melting); the boundary part is fine
+126184 | PLAY | AGREE | PLAY | Standard one-line definition
+126185 | PLAY | AGREE | PLAY | One idea: photosynthesis uses up CO2, so pH rises
+126189 | PLAY | AGREE | PLAY | Short list: any three of the four processes
+126195 | PLAY | AGREE | PLAY | One idea: insoluble in water
+126203 | PLAY | AGREE | PLAY | One-idea why: tidal forces
+126206 | BROKEN | AGREE | OUT | Key text is garbled ("simplify the betweens the ocean") and the "why is it studied" half has no single answer
+126213 | BROKEN | AGREE | OUT | Key omits sea-surface height, TOPEX/POSEIDON's main measurement, and lists phenomena (El Nino, PDO) instead; no single right set of four
+126215 | BROKEN | AGREE | OUT | No standard list of "six types" of aquaculture; the key is one source's list
+126218 | PLAY | AGREE | PLAY | One idea: too dilute, so extraction costs more than the gold
+126233 | PLAY | AGREE | PLAY | One fact: tetrodotoxin
+126234 | PLAY | AGREE | OUT | its key misstates the use (the crabs' blood is used to test for bacterial toxins)
+126238 | PLAY | AGREE | PLAY | Short what-it-is plus one-idea function
+126248 | PLAY | AGREE | PLAY | One word: regeneration
+126249 | BROKEN | AGREE | OUT | Vague, barely science: no single right answer (the key's "precautions mean it eventually falls off" is one of many possible responses)
+126264 | KEEP-OUT | AGREE | OUT | Physics "why" argument (gravity's tangential component vs radial tension) a player could word countless ways; "constant velocity" is also trivially impossible in any circle
+126267 | PLAY | AGREE | OUT | a process (cloning by nuclear transfer)
+126268 | PLAY | AGREE | PLAY | Two short parts: what it is, what it's for
+126270 | BROKEN | AGREE | OUT | The compounds are in the key and the question names none, so there is nothing to give colors for (should be purple, yellow, orange)
+126279 | BROKEN | AGREE | OUT | Key is wrong: a double pendulum is a pendulum hanging from the end of another, not two side-by-side pendulums in anti-phase
+126283 | PLAY | AGREE | PLAY | One idea: light-colored minerals
+126284 | PLAY | AGREE | PLAY | Two short parts
+126287 | PLAY | AGREE | PLAY | Short term definition: a hotspot volcano chain
+126293 | PLAY | AGREE | PLAY | Two short traits
+126302 | PLAY | AGREE | PLAY | Name plus its expansion (experiment ran Feb 1999, published 2000)
+126307 | PLAY | AGREE | PLAY | One idea: comes from the Gulf of Mexico
+126313 | PLAY | AGREE | PLAY | One-line answer
+126314 | PLAY | AGREE | PLAY | One idea: salinity makes it dense
+126318 | BROKEN | AGREE | OUT | "The hole" is never named, and the premise is wrong: the ozone hole is largest in the Antarctic spring (Sept-Oct), not winter
+126333 | PLAY | AGREE | PLAY | One-idea why: surface area to volume ratio
+126335 | KEEP-OUT | AGREE | OUT | An "explain how" mechanism (part of the wave slows in shallow water, the rest catches up, the crest bends) like the longshore-current example
+126336 | KEEP-OUT | AGREE | OUT | Open "describe" with several valid methods (tracers, T-S characteristics, floats, current meters); a grader can't judge the wording
+126345 | BROKEN | AGREE | OUT | Premise is wrong: graupel is smaller than hail (a few mm vs 5 mm and up), and the key does not answer "larger"
+126373 | PLAY | AGREE | PLAY | One-idea why: it reflects or bends sonar
+126374 | PLAY | AGREE | PLAY | Short definition phrase
+126384 | PLAY | AGREE | PLAY | One-line difference: identical vs different
+126393 | BROKEN | AGREE | OUT | Choices missing and the key lists all four phases; spring tides occur only at new and full moon (quarters give neap tides)
+126403 | PLAY | AGREE | PLAY | One idea: convection as the driver
+126406 | PLAY | AGREE | PLAY | Short definition
+126408 | PLAY | AGREE | OUT | a process of several steps (how a tidal dam makes power)
+126409 | PLAY | AGREE | PLAY | One fact: fish kills
+126412 | PLAY | AGREE | PLAY | A list of names with latitudes
+126413 | BROKEN | AGREE | OUT | Depends on the color legend of one particular TIROS map that isn't shown; no single right answer
+126418 | PLAY | AGREE | PLAY | One idea despite "explain": magnetite aligns with the field
+126432 | BROKEN | AGREE | OUT | Statements missing, and the keyed "non-conservative" is wrong: the electrostatic force is conservative
+126451 | BROKEN | AGREE | OUT | Not science: Titanic history (rule 8 trivia)
+126453 | PLAY | AGREE | PLAY | One-idea why: nutrients brought up
+126454 | PLAY | AGREE | OUT | a principle explained in a sentence (continuity of flow)
+126455 | PLAY | AGREE | PLAY | One-idea why: few nutrients, no mixing
+126456 | PLAY | AGREE | PLAY | One-idea why: less dense, less viscous water
+126457 | PLAY | AGREE | PLAY | Short phrase: sudden appearance of many phyla
+126469 | BROKEN | AGREE | OUT | Term is ambiguous: "gravity wave" properly means a fluid wave restored by gravity, while the key describes a gravitational wave
+126476 | PLAY | AGREE | PLAY | Typical one-phrase answer: latent heat
+126485 | PLAY | AGREE | PLAY | Short two-word answer: heat, then slow cooling
+126496 | PLAY | AGREE | PLAY | One idea: the sound is trapped in the channel
+126500 | PLAY | AGREE | PLAY | Has a one-term answer (Frasch process)
+126508 | PLAY | AGREE | PLAY | One fact: the 18.6-year cycle
+126513 | PLAY | AGREE | PLAY | One-idea cause: thermocline breakdown and mixing of nutrients
+126516 | PLAY | AGREE | PLAY | One idea: temperature and salinity
+126519 | BROKEN | AGREE | OUT | Key's "the US is the only country using TEDs" is wrong; many countries require them (e.g. Australia, Mexico, Brazil)
+126521 | PLAY | AGREE | PLAY | Short definition
+126522 | PLAY | AGREE | PLAY | One fact: rhumb lines are straight
+126523 | BROKEN | AGREE | OUT | Uniqueness claim does not hold: other vents (e.g. Menez Gwen, about 850 m) are shallower than Lucky Strike's 1700 m; no single right answer to "what is unique"
+126527 | PLAY | AGREE | PLAY | Accept any two of the five listed
+126539 | PLAY | AGREE | PLAY | One word: lift
+
+# Process and phenomenon questions (owner's ruling, December 17, 2026): the 224 questions put back on December 17 sorted by two readers on their own.
+# id | reader A | reader B | final (OUT = left out again)
+95138 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+95310 | KEEP-FACT | KEEP-FACT | PLAYED
+95521 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+96208 | KEEP-FACT | KEEP-FACT | PLAYED
+125038 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+117304 | KEEP-FACT | KEEP-FACT | PLAYED
+117311 | KEEP-FACT | KEEP-FACT | PLAYED
+117315 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+125041 | KEEP-FACT | KEEP-FACT | PLAYED
+117359 | KEEP-FACT | KEEP-FACT | PLAYED
+117363 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+117386 | KEEP-FACT | KEEP-FACT | PLAYED
+125043 | KEEP-FACT | KEEP-FACT | PLAYED
+125044 | KEEP-FACT | KEEP-FACT | PLAYED
+117418 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+117423 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+117426 | KEEP-FACT | KEEP-FACT | PLAYED
+100560 | KEEP-FACT | KEEP-FACT | PLAYED
+101856 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+104139 | KEEP-FACT | KEEP-FACT | PLAYED
+104184 | KEEP-FACT | KEEP-FACT | PLAYED
+104664 | KEEP-FACT | KEEP-FACT | PLAYED
+125289 | KEEP-FACT | KEEP-FACT | PLAYED
+111019 | KEEP-FACT | KEEP-FACT | PLAYED
+111023 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+111041 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+111060 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+111300 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+111314 | KEEP-FACT | KEEP-FACT | PLAYED
+111325 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+111488 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+111490 | KEEP-FACT | KEEP-FACT | PLAYED
+111496 | KEEP-FACT | KEEP-FACT | PLAYED
+111501 | KEEP-FACT | KEEP-FACT | PLAYED
+111555 | KEEP-FACT | KEEP-FACT | PLAYED
+111561 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+111563 | KEEP-FACT | KEEP-FACT | PLAYED
+111568 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+111572 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+113414 | OUT-PROCESS | OUT-PROCESS | OUT
+113527 | KEEP-FACT | KEEP-FACT | PLAYED
+113544 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+114247 | KEEP-FACT | KEEP-FACT | PLAYED
+114881 | KEEP-FACT | KEEP-FACT | PLAYED
+114900 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+115004 | KEEP-FACT | KEEP-FACT | PLAYED
+115339 | KEEP-FACT | KEEP-FACT | PLAYED
+115454 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+115522 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+117181 | KEEP-FACT | KEEP-FACT | PLAYED
+117244 | KEEP-FACT | KEEP-FACT | PLAYED
+107137 | KEEP-FACT | KEEP-FACT | PLAYED
+117481 | KEEP-FACT | KEEP-FACT | PLAYED
+117502 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+117517 | KEEP-FACT | KEEP-FACT | PLAYED
+117530 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+117549 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+117562 | OUT-PROCESS | OUT-PROCESS | OUT
+117573 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+117583 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+117611 | KEEP-FACT | KEEP-FACT | PLAYED
+117615 | OUT-PROCESS | OUT-PROCESS | OUT
+117677 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+117679 | KEEP-FACT | KEEP-FACT | PLAYED
+117698 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+117715 | KEEP-FACT | KEEP-FACT | PLAYED
+117747 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+117753 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+117776 | KEEP-FACT | KEEP-FACT | PLAYED
+117778 | KEEP-FACT | KEEP-FACT | PLAYED
+117804 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+117898 | KEEP-FACT | KEEP-FACT | PLAYED
+117902 | KEEP-FACT | KEEP-FACT | PLAYED
+117906 | KEEP-FACT | KEEP-FACT | PLAYED
+117912 | KEEP-FACT | KEEP-FACT | PLAYED
+117919 | OUT-PROCESS | OUT-PROCESS | OUT
+117925 | KEEP-FACT | KEEP-FACT | PLAYED
+117927 | KEEP-FACT | KEEP-FACT | PLAYED
+117956 | KEEP-DEFINITION | KEEP-FACT | PLAYED
+117963 | KEEP-FACT | KEEP-FACT | PLAYED
+117964 | KEEP-FACT | KEEP-FACT | PLAYED
+117965 | KEEP-FACT | KEEP-FACT | PLAYED
+117983 | KEEP-FACT | KEEP-FACT | PLAYED
+77031 | KEEP-FACT | KEEP-FACT | PLAYED
+77755 | KEEP-FACT | KEEP-FACT | PLAYED
+118251 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+118301 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+118302 | KEEP-FACT | KEEP-FACT | PLAYED
+118413 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+118521 | KEEP-FACT | KEEP-FACT | PLAYED
+118537 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+118583 | KEEP-FACT | KEEP-FACT | PLAYED
+118685 | BORDERLINE | KEEP-FACT | PLAYED
+118824 | KEEP-FACT | KEEP-FACT | PLAYED
+118974 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+125867 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+125885 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+126024 | KEEP-FACT | BORDERLINE | PLAYED
+126106 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+126110 | OUT-PROCESS | OUT-PROCESS | OUT
+126268 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+126263 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+126374 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+126293 | KEEP-FACT | KEEP-FACT | PLAYED
+126333 | KEEP-FACT | KEEP-FACT | PLAYED
+126373 | KEEP-FACT | KEEP-FACT | PLAYED
+126384 | KEEP-FACT | KEEP-FACT | PLAYED
+126409 | KEEP-FACT | KEEP-FACT | PLAYED
+126453 | OUT-PROCESS | OUT-PROCESS | OUT
+126455 | KEEP-FACT | BORDERLINE | PLAYED
+126513 | BORDERLINE | OUT-PROCESS | OUT
+126456 | KEEP-FACT | KEEP-FACT | PLAYED
+126457 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+126522 | KEEP-FACT | KEEP-FACT | PLAYED
+126539 | KEEP-FACT | KEEP-FACT | PLAYED
+119232 | KEEP-FACT | KEEP-FACT | PLAYED
+119557 | BORDERLINE | OUT-PROCESS | OUT
+119572 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+126177 | OUT-PROCESS | OUT-PROCESS | OUT
+126185 | KEEP-FACT | KEEP-FACT | PLAYED
+126218 | KEEP-FACT | KEEP-FACT | PLAYED
+126485 | OUT-PROCESS | OUT-PROCESS | OUT
+126496 | KEEP-FACT | KEEP-FACT | PLAYED
+119640 | KEEP-FACT | KEEP-FACT | PLAYED
+125919 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+120546 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+120625 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+120651 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+120652 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+120665 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+120803 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+120809 | KEEP-FACT | KEEP-FACT | PLAYED
+120826 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+120938 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+125836 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+125842 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+125886 | KEEP-FACT | KEEP-FACT | PLAYED
+125912 | KEEP-FACT | KEEP-FACT | PLAYED
+125964 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+125993 | KEEP-FACT | KEEP-FACT | PLAYED
+126060 | KEEP-FACT | KEEP-FACT | PLAYED
+126068 | KEEP-FACT | KEEP-FACT | PLAYED
+126070 | BORDERLINE | BORDERLINE | OUT
+126069 | KEEP-FACT | KEEP-FACT | PLAYED
+126087 | KEEP-FACT | KEEP-FACT | PLAYED
+126123 | KEEP-FACT | KEEP-FACT | PLAYED
+126203 | OUT-PROCESS | OUT-PROCESS | OUT
+121198 | KEEP-FACT | KEEP-FACT | PLAYED
+121208 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+121325 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+121330 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+121641 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+121738 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+125939 | OUT-PROCESS | OUT-PROCESS | OUT
+126021 | KEEP-FACT | KEEP-FACT | PLAYED
+126054 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+126097 | KEEP-FACT | KEEP-FACT | PLAYED
+126476 | KEEP-FACT | KEEP-FACT | PLAYED
+121907 | KEEP-FACT | KEEP-FACT | PLAYED
+121911 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+126160 | OUT-PROCESS | OUT-PROCESS | OUT
+126184 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+122091 | OUT-PROCESS | OUT-PROCESS | OUT
+126143 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+126150 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+126147 | KEEP-FACT | KEEP-FACT | PLAYED
+126189 | KEEP-FACT | KEEP-FACT | PLAYED
+126238 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+126284 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+126314 | KEEP-FACT | KEEP-FACT | PLAYED
+126403 | KEEP-FACT | KEEP-FACT | PLAYED
+126406 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+126412 | KEEP-FACT | KEEP-FACT | PLAYED
+126516 | KEEP-FACT | KEEP-FACT | PLAYED
+125870 | KEEP-FACT | KEEP-FACT | PLAYED
+125883 | KEEP-FACT | KEEP-FACT | PLAYED
+125940 | KEEP-FACT | KEEP-FACT | PLAYED
+126195 | KEEP-FACT | KEEP-FACT | PLAYED
+126287 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+126418 | KEEP-FACT | KEEP-FACT | PLAYED
+126157 | KEEP-FACT | KEEP-FACT | PLAYED
+126159 | KEEP-FACT | KEEP-FACT | PLAYED
+126165 | KEEP-FACT | KEEP-FACT | PLAYED
+126174 | KEEP-FACT | KEEP-FACT | PLAYED
+126233 | KEEP-FACT | KEEP-FACT | PLAYED
+126248 | KEEP-FACT | KEEP-FACT | PLAYED
+126283 | KEEP-FACT | KEEP-FACT | PLAYED
+126302 | KEEP-FACT | KEEP-FACT | PLAYED
+126307 | KEEP-FACT | KEEP-FACT | PLAYED
+126313 | KEEP-FACT | KEEP-FACT | PLAYED
+126323 | KEEP-FACT | KEEP-FACT | PLAYED
+126500 | KEEP-FACT | KEEP-FACT | PLAYED
+126508 | KEEP-FACT | KEEP-FACT | PLAYED
+126521 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+126527 | KEEP-FACT | KEEP-FACT | PLAYED
+93723 | KEEP-FACT | KEEP-FACT | PLAYED
+93724 | KEEP-FACT | KEEP-FACT | PLAYED
+93772 | BORDERLINE | OUT-PROCESS | OUT
+96355 | KEEP-FACT | KEEP-FACT | PLAYED
+94233 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+90494 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+91918 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+92410 | KEEP-FACT | KEEP-FACT | PLAYED
+92608 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+92669 | KEEP-FACT | KEEP-FACT | PLAYED
+92678 | KEEP-FACT | KEEP-FACT | PLAYED
+98437 | KEEP-FACT | KEEP-FACT | PLAYED
+98449 | KEEP-FACT | KEEP-FACT | PLAYED
+98195 | KEEP-FACT | KEEP-FACT | PLAYED
+98196 | KEEP-FACT | KEEP-FACT | PLAYED
+98273 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+98485 | KEEP-FACT | KEEP-FACT | PLAYED
+98499 | OUT-PROCESS | OUT-PROCESS | OUT
+98480 | KEEP-FACT | KEEP-FACT | PLAYED
+98490 | KEEP-FACT | KEEP-FACT | PLAYED
+98327 | KEEP-FACT | KEEP-FACT | PLAYED
+99081 | KEEP-FACT | KEEP-FACT | PLAYED
+99275 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+99276 | OUT-PROCESS | OUT-PROCESS | OUT
+99283 | KEEP-DEFINITION | KEEP-DEFINITION | PLAYED
+99308 | KEEP-FACT | KEEP-FACT | PLAYED
+99311 | KEEP-FACT | KEEP-FACT | PLAYED
+100311 | KEEP-FACT | KEEP-FACT | PLAYED
+99418 | KEEP-FACT | KEEP-FACT | PLAYED

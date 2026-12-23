@@ -261,7 +261,7 @@
 {"i":15281,"m":11,"set":{"a.t":"N-Formylmethionine","a.ac":["Formylmethionine","fMet","HCO-Met","For-Met"]}},
 {"i":15282,"m":12},
 {"i":15283,"m":13,"set":{"q":"Magma intrudes into a karstic region and many dikes form in the limestone bedrock. What rock would the limestone bedrock metamorphose into in the aureole of the magma?"}},
-{"i":15284,"m":14},
+{"i":15284,"m":14,"set":{"q":"What is the floor of √420?"}},
 {"i":15285,"m":15,"set":{"a.t":"49√3 / 2"}},
 {"i":15286,"m":16},
 {"i":15287,"m":17,"set":{"a.ax":["pi seconds","pi s"]}},
@@ -576,7 +576,8 @@
 {"i":15607,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15608,"m":1,"set":{"q":"By name or number, rank the following 4 intrusive igneous rocks by increasing silica content: 1) Gabbro 2) Granite 3) Diorite 4) Peridotite","a.t":"4,1,3,2"}},
 {"i":15609,"m":2,"set":{"a.ax":["no statements"]}},
-{"i":15610,"m":3}],
+{"i":15610,"m":3},
+{"i":15611,"m":4,"set":{"c.Z":"5 − 15i","a.t":"5 − 15i"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":15612,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15613,"m":2,"set":{"a.ax":["first power","1st power"]}},
@@ -595,7 +596,7 @@
 {"i":15625,"m":1,"set":{"a.t":"1,3,2"}},
 {"i":15626,"m":2,"set":{"q":"Leon has discovered three new particle decay processes, S, W, and E, which occur through the strong, weak, and electromagnetic forces respectively. Unfortunately, after he prints out his data, he accidentally mixes up his papers, and can only see that the half-lives of the three processes are 10^-23 seconds, 10^-17 seconds, and 10^-8 seconds. Identify which half-life corresponds to which decay process.","a.t":"S: 10^-23 seconds, W: 10^-8 seconds, E: 10^-17 seconds","a.ax":["S: 10^-23 seconds, E: 10^-17 seconds, W: 10^-8 seconds","s=1e-23, w=1e-8, e=1e-17"]}},
 {"i":15627,"m":3,"set":{"a.t":"3,2,1","a.ax":["exons, introns, transposable elements"]}},
-{"i":15628,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":15628,"m":4,"set":{"q":"How many digits are in the base-10 representation of 40^100?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":15630,"m":1,"set":{"a.t":"3,1,2"}},
 {"i":15631,"m":2,"set":{"q":"In 1935, Einstein, Podolsky, and Rosen pointed out their famous paradox that quantum mechanics is nonlocal, and suggested that a hidden-variable theory could heal this nonlocality. However, what result in 1964 showed that quantum mechanics is inconsistent with any local hidden-variable theory?"}},
@@ -620,8 +621,7 @@
 [
 {"i":51633,"m":0,"set":{"f":"SA","q":"By name or number, identify all of the following three homonuclear diatomic species that have a higher ionization energy than their neutral parent atom: 1) He2^+ 2) N2^+ 3) F2^+"}}],
 [
-{"i":69127,"m":355,"set":{"q":"If log_2 log_3 log_4 x = 0, then what is the value of x?"}}],
-[
+{"i":69127,"m":3,"set":{"q":"If log_2 log_3 log_4 x = 0, then what is the value of x?"}},
 {"i":69128,"m":4,"set":{"s":"bio","q":"The Gehring Lab at MIT is studying gene imprinting in the endosperm, a plant structure that typically has which of the following polyploidys?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69129,"m":6,"set":{"q":"Which of the following interactions found in the tertiary structure of proteins is the strongest?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69130,"m":11,"set":{"q":"Two cylinders are similar with a 1 to 2 ratio; the dimensions of one cylinder are exactly twice the dimensions of the other. Anka pours the same amount of water into each cylinder, and neither overflows. What is the ratio of the water pressure at the bottom of the larger cylinder to the water pressure at the bottom of the smaller cylinder?"}},
@@ -637,9 +637,8 @@
 {"i":69142,"m":43,"set":{"q":"The non-integer solutions to x^6 = 64 are graphed on the complex plane. What is the area of the convex polygon formed by using the solutions as vertices?","a.t":"4√3","a.ax":["sqrt(48)"]}}],
 [
 {"i":69144,"m":14,"set":{"q":"What is the x-value of the vertex of the parabola x = 4y^2 + 16y − 26?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":69145,"m":15,"set":{"q":"Solve the following equation over the real numbers: 4^(x+1) = 9 · 2^x − 2.","a.ax":["x=1, x=-2"]}}],
-[
-{"i":69146,"m":329,"set":{"q":"Suppose f(x) = sin(x) + sin(x + 90°). What is the maximum value of f(x)?","a.t":"√2"}}],
+{"i":69145,"m":15,"set":{"q":"Solve the following equation over the real numbers: 4^(x+1) = 9 · 2^x − 2.","a.ax":["x=1, x=-2"]}},
+{"i":69146,"m":28,"set":{"q":"Suppose f(x) = sin(x) + sin(x + 90°). What is the maximum value of f(x)?","a.t":"√2"}}],
 [
 {"i":69147,"m":7,"set":{"c.W":"2^50","c.X":"2^100","c.Y":"(50!)^2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69148,"m":14},
@@ -652,9 +651,8 @@
 {"i":69156,"m":2,"set":{"s":"bio","q":"The Boyer Lab at MIT also uses hiPSC-directed differentiation strategies in modeling the human heart. They were able to replicate a fetal disorder in which the right and left atria are connected via what hole?"}},
 {"i":69160,"m":13,"set":{"q":"What is the sum of all integer values of x such that x^3 + 8 is the square of a prime?"}},
 {"i":69165,"m":43,"set":{"q":"Water has a surface tension of approximately 10^(−2) newtons per meter. The Eotvos number is a dimensionless quantity characterizing the ratio of the significance of gravity to that of surface tension in a specific situation, and surface tension appears in the formula raised to the −1. To the nearest power of 10, what is the Eotvos number of a spherical water droplet near the surface of Earth with a radius of 1 millimeter?"},"del":["a.ac"]},
-{"i":69166,"m":12}],
-[
-{"i":69167,"m":83,"set":{"q":"How many ways are there to color the cells of a 3 × 3 square grid each red or blue such that no two blue cells touch along an edge or corner?","a.t":"35"}}],
+{"i":69166,"m":12},
+{"i":69167,"m":37,"set":{"q":"How many ways are there to color the cells of a 3 × 3 square grid each red or blue such that no two blue cells touch along an edge or corner?","a.t":"35"}}],
 [
 {"i":69168,"m":3,"set":{"q":"What is the area bounded by the parabolas y = 4 − x^2 and y = x^2 − 4?"}}],
 [
@@ -663,7 +661,7 @@
 {"i":69172,"m":9},
 {"i":69174,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69175,"m":31,"set":{"q":"Consider the reactions A ⇌ 2B and B ⇌ C. If the equilibrium constants for these reactions are 0.4 and 0.5, respectively, what is the equilibrium constant for the reaction 4C ⇌ 2A?"}},
-{"i":69176,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69176,"m":39,"set":{"q":"On the x-axis, a -2 coulomb charge is placed at x = 2 meters, and a positive 1 coulomb charge is placed at the origin. At how many points on the x-axis can a positive 1 coulomb charge be placed, such that it experiences no net force?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69177,"m":43}],
 [
 {"i":69181,"m":43,"set":{"q":"What is the remainder when 5x^5 + 4x^4 + 3x^3 + 2x^2 + x is divided by x − 2?"}}],
@@ -687,7 +685,7 @@
 [
 {"i":69207,"m":22,"set":{"q":"For an integer x, how many possible remainders can x^7 − (x − 1)^7 have when divided by 7?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":69209,"m":444,"set":{"q":"The standard reduction potential of Cr^(3+) to chromium metal is −0.7 volts, while the standard reduction potential of Cr^(3+) to Cr^(2+) is −0.4 volts. In volts, what is the standard reduction potential of Cr^(2+) to chromium metal?"}}],
+{"i":69209,"m":0,"set":{"q":"The standard reduction potential of Cr^(3+) to chromium metal is −0.7 volts, while the standard reduction potential of Cr^(3+) to Cr^(2+) is −0.4 volts. In volts, what is the standard reduction potential of Cr^(2+) to chromium metal?"}}],
 [
 {"i":69210,"m":4,"set":{"q":"At which of the following x-values is the curvature of the parabola y = x^2 − 2x + 3 the greatest?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [

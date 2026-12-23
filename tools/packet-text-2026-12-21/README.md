@@ -1,0 +1,3 @@
+One-off scripts of December 21, 2026, kept as a record of how `data/packet-wording/` got the packets' answer lines and reading guides (see `docs/data-history.md`). They read a flat copy of the bank (`node tools/bank.js unpack`) saved as `flat2.json` in the folder above, and the parsed packets in `.ingest/`.
+
+In order: `rem.js` scores each question's link to its packet record and looks for a better one; `lm.js` keeps the sure links; `scan2.js` lists every key that differs; `cls2.js` sorts the differences; `dec.js` holds the decisions made on reading them; `wr.js` writes the answer lines; `tx.js` and `grp.js` find reading guides missing from the question text and `ins.js` puts them back; `audit.js` writes `docs/audit/packet-keys-2026-12-21.txt`.

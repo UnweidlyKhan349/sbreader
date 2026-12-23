@@ -21,7 +21,14 @@ test('a second player joins and both see the same settings', async () => {
   const a = await joinRoom(ctx, server.url, r);
   const g = await joinRoom(ctx, server.url, r);
   await g.waitForFunction(() => document.querySelectorAll('.mp-player-row').length >= 2, null, { timeout: 20000 });
-  assert.match(await g.locator('#mpUsername').inputValue(), / 2$/, 'the second player with the same name is renamed, and sees it');
+  const renamed = await g.locator('#mpUsername').inputValue();
+  assert.match(renamed, / 2$/, 'the second player with the same name is renamed, and sees it');
+  // Deleting the " 2" asks for the taken name: nothing changes, and the box
+  // shows the name you still have (it was left without the 2).
+  await g.locator('#mpUsername').fill(renamed.replace(/ 2$/, ''));
+  await g.locator('#mpUsername').press('Enter');
+  await g.waitForTimeout(600);
+  assert.strictEqual(await g.locator('#mpUsername').inputValue(), renamed, 'the box shows the name you have');
   // An emptied username box gives a new random name, as on QB Reader.
   const before = await g.locator('#mpUsername').inputValue();
   await g.locator('#mpUsername').fill('');
@@ -340,6 +347,7 @@ test('when the coordinator leaves, the others agree on a new one and play on', a
   const a = await joinRoom(ctx, server.url, r);
   const b = await joinRoom(ctx, server.url, r);
   const c = await joinRoom(ctx, server.url, r);
+  const first = await a.locator('#mpUsername').inputValue();
   await a.close(); // the first player, who opened the room, coordinates
   await b.waitForTimeout(4000);
   await b.locator('#mpNextBtn').click();
@@ -347,6 +355,31 @@ test('when the coordinator leaves, the others agree on a new one and play on', a
   await b.waitForTimeout(2500);
   assert.ok(await q(b) > 0, 'the new coordinator started a question');
   assert.ok(await q(c) > 0, 'and the other player follows it');
+  // The history says the first player left, once, as it does for anyone.
+  for (const p of [b, c]) {
+    assert.strictEqual(await p.evaluate((n) => document.getElementById('mpHistory').innerText.split(`${n} left the game`).length - 1, first), 1);
+  }
+  await ctx.close();
+});
+
+test('the coordinator going to another page takes nobody else with them: everyone left follows the new one', async () => {
+  const ctx = await newContext(browser);
+  const r = room();
+  const a = await joinRoom(ctx, server.url, r);
+  const others = [await joinRoom(ctx, server.url, r), await joinRoom(ctx, server.url, r), await joinRoom(ctx, server.url, r)];
+  const first = await a.locator('#mpUsername').inputValue();
+  // (Its page says goodbye and closes its links one by one; closing the tab,
+  // as in the test above, doesn't run that here.)
+  await a.goto(server.url + 'about', { waitUntil: 'load' });
+  for (const p of others) await p.waitForFunction(() => /left the game/.test(document.getElementById('mpHistory').innerText), null, { timeout: 10000 });
+  await others[0].waitForTimeout(500);
+  for (const p of others) {
+    assert.deepStrictEqual(await p.evaluate(() => document.getElementById('mpHistory').innerText.split('\n').filter((l) => /left the game/.test(l))), [first + ' left the game']);
+    assert.strictEqual(await p.locator('#mpPlayerList .mp-player-row').count(), 3);
+  }
+  await others[0].locator('#mpNextBtn').click();
+  await untilReading(...others);
+  for (const p of others) assert.deepStrictEqual(p.errors, []);
   await ctx.close();
 });
 
@@ -490,6 +523,12 @@ test('the player popover moves with scrolling as QB Reader\'s (Popper) does: lef
   assert.strictEqual(g0.side, 'start');
   assert.ok(g0.pRight <= g0.rLeft, 'to the left of the row');
   assert.ok(g0.arrowMidY >= g0.rTop && g0.arrowMidY <= g0.rBottom, 'the arrow points at the row');
+  // The navbar scrolls away with the page, as QB Reader's does, so it never covers the popover.
+  await a.evaluate((dy) => window.scrollBy(0, dy), g0.rTop);
+  await a.waitForTimeout(100);
+  assert.ok(await a.evaluate(() => document.getElementById('navbar').getBoundingClientRect().bottom <= 0), 'the navbar has scrolled away');
+  await a.evaluate(() => window.scrollTo(0, 0));
+  await a.waitForTimeout(150);
   // Scroll until the row is near the top: there's no room to its left any more (the popover
   // would go off the top), so it goes below the row, arrow on the row.
   await a.evaluate((dy) => window.scrollBy(0, dy), g0.rTop - 20);
@@ -504,6 +543,39 @@ test('the player popover moves with scrolling as QB Reader\'s (Popper) does: lef
   const g2 = await geo();
   assert.strictEqual(g2.side, 'bottom', 'stays below once the row has gone');
   assert.ok(Math.abs((g1.pTop - g2.pTop) - 600) < 2, `scrolls with the page (${g1.pTop} → ${g2.pTop})`);
+  assert.deepStrictEqual(a.errors, []);
+  await ctx.close();
+});
+
+test('another player\'s row looks the same when pointed at, pressed and clicked, and its stats open as the button goes down, as on QB Reader', async () => {
+  const ctx = await newContext(browser);
+  const r = room();
+  const a = await joinRoom(ctx, server.url, r);
+  await joinRoom(ctx, server.url, r);
+  const row = a.locator('#mpPlayerList .mp-player-row:not(.user-score)');
+  await row.waitFor();
+  const look = () => row.evaluate((el) => { const cs = getComputedStyle(el); return cs.backgroundColor + ' ' + cs.color; });
+  const open = () => a.evaluate(() => !!document.querySelector('.custom-popover.show'));
+  await a.mouse.move(1, 1);
+  const rest = await look();
+  const b = await row.boundingBox();
+  await a.mouse.move(b.x + 60, b.y + b.height / 2); await a.waitForTimeout(200);
+  assert.strictEqual(await look(), rest, 'pointing at it changes nothing');
+  await a.mouse.down(); await a.waitForTimeout(300);
+  assert.strictEqual(await look(), rest, 'pressing it changes nothing');
+  assert.strictEqual(await open(), true, 'the stats open as the button goes down');
+  await a.mouse.up(); await a.mouse.move(1, 1); await a.waitForTimeout(300);
+  assert.strictEqual(await look(), rest, 'nothing changes after the click');
+  // (on the name, not the row's middle, where a long guest name puts the ▾ arrow)
+  await row.click({ position: { x: 20, y: b.height / 2 } }); await a.waitForTimeout(300);
+  assert.strictEqual(await open(), true, 'a second click leaves them open');
+  const pb = await a.locator('.custom-popover').boundingBox();
+  await a.mouse.click(pb.x + 20, pb.y + pb.height / 2); await a.waitForTimeout(300);
+  assert.strictEqual(await open(), false, 'a click on the popover closes it, as on QB Reader');
+  await row.focus(); await a.waitForTimeout(300);
+  assert.strictEqual(await open(), true, 'Tab onto a row opens its stats');
+  await a.keyboard.press('Tab'); await a.waitForTimeout(300);
+  assert.strictEqual(await open(), false, 'and Tab away closes them');
   assert.deepStrictEqual(a.errors, []);
   await ctx.close();
 });
@@ -573,5 +645,40 @@ test('a vote kick without enough votes runs out, the room hears so, and a new on
   await g.waitForFunction(() => (document.getElementById('mpHistory').textContent.match(/started a vote kick against/g) || []).length === 2, null, { timeout: 5000 });
   assert.strictEqual(await count('has been vote kicked'), 0, 'nobody was kicked');
   assert.deepStrictEqual([...a.errors, ...g.errors], []);
+  await ctx.close();
+});
+
+test('another player\'s ▾ arrow is outlined only while pressed or open, in QB Reader\'s tall rounded box, and its menu stays on screen, ending under the arrow, as on QB Reader', async () => {
+  const ctx = await newContext(browser);
+  const r = room();
+  const a = await joinRoom(ctx, server.url, r);
+  await joinRoom(ctx, server.url, r);
+  await a.setViewportSize({ width: 1280, height: 900 });
+  const toggle = a.locator('.mp-player-row:not(.user-score) [data-sb-dropdown]').first();
+  await toggle.waitFor({ timeout: 30000 });
+  const look = () => toggle.evaluate((t) => {
+    const m = t.parentElement.querySelector('.dropdown-menu');
+    const tr = t.getBoundingClientRect(), mr = m.getBoundingClientRect();
+    return { border: getComputedStyle(t).borderTopColor, text: getComputedStyle(t).color, open: m.classList.contains('show'), menuLeft: Math.round(mr.left), menuRight: Math.round(mr.right), menuWidth: Math.round(mr.width), toggleLeft: Math.round(tr.left), toggleRight: Math.round(tr.right), gap: Math.round(mr.top - tr.bottom), vw: document.documentElement.clientWidth };
+  });
+  const rest = await look();
+  assert.strictEqual(rest.border, 'rgba(0, 0, 0, 0)', 'no border at rest');
+  // QB Reader's outline is a tall rounded box, 18 by 26 px (Bootstrap's button height), not a circle.
+  const size = await toggle.evaluate((t) => { const r = t.getBoundingClientRect(); return [Math.round(r.width), Math.round(r.height)]; });
+  assert.deepStrictEqual(size, [18, 26], 'the arrow\'s box is 18 x 26 px');
+  await toggle.click(); await a.mouse.move(1, 400); await a.waitForTimeout(300);
+  const open = await look();
+  assert.ok(open.open, 'the menu opened');
+  assert.strictEqual(open.border, open.text, 'outlined in the text colour while open');
+  assert.ok(open.menuRight <= open.vw, `the menu fits on screen (${open.menuRight} > ${open.vw})`);
+  // A guest name can be short enough for the menu to fit to the right of the arrow.
+  if (open.toggleLeft + open.menuWidth > open.vw) assert.strictEqual(open.menuRight, open.toggleRight, 'it ends under the arrow');
+  else assert.strictEqual(open.menuLeft, open.toggleLeft, 'it opens from the arrow\'s left edge');
+  assert.strictEqual(open.gap, 2, '2px under the arrow');
+  await toggle.click(); await a.waitForTimeout(300);
+  const shut = await look();
+  assert.ok(!shut.open);
+  assert.strictEqual(shut.border, 'rgba(0, 0, 0, 0)', 'no border once closed, though it still has the focus');
+  assert.deepStrictEqual(a.errors, []);
   await ctx.close();
 });

@@ -24,7 +24,7 @@
 {"i":23866,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":13,"q":"Which of the following groups of asteroids has the highest number of potentially hazardous objects?","c":true,"c.W":"Apollo asteroids","c.X":"Hilda asteroids","c.Y":"Trojans","c.Z":"Plutinos","a":true,"a.t":"Apollo asteroids","a.l":"W","pg":14},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":23867,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":13,"q":"In a thermonuclear weapon, the tamper on the primary and the secondary cores are a dense layer used to delay explosion of the fissioning core before all the fuel has been used up. This requires a dense, inert material that can also reflect neutrons. These tampers are usually made of what radioactive isotope, which is lacking in clean bomb tampers?","a":true,"a.t":"Uranium-238","pg":14},"order":["s","f","qt","n","q","a","pg"]},
 {"i":23868,"m":20,"set":{"q":"Order the following three functions from lowest to highest growth rate in their big O notation: 1) n^(log(n)); 2) n^2 log(n); 3) n^(2.5).","a.t":"2,3,1"}},
-{"i":23869,"m":21,"set":{"q":"Evaluate the double integral with the outer bound from 0 to 1 and the inner bound from y to y + 2 of the quantity 4 x − 3 y, dx, dy."}},
+{"i":23869,"m":21,"set":{"q":"Evaluate the double integral with the outer bound from 0 to 1 and the inner bound from y to y + 2 of (4x − 3y), dx, dy."}},
 {"i":23870,"m":22,"set":{"q":"What is the molecular geometry of the metal center in nickel tetracarbonyl?","a.ax":["tetrahedron"]}},
 {"i":23871,"m":23,"set":{"q":"The equilibrium between the dissolution and precipitation of an ionic compound with chemical formula AB in water is necessarily shifted toward dissolution by which of the following changes?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23872,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -57,7 +57,7 @@
 {"i":23899,"m":8},
 {"i":23900,"m":9,"set":{"a.ax":["U"]}},
 {"i":23901,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":7,"q":"Scientists are concerned that the effects of ice sheet melt are slowly shutting down what system of ocean currents in the Atlantic, responsible for forming the North Atlantic Deep Water?","a":true,"a.t":"Atlantic meridional overturning circulation","a.ac":["AMOC"],"pg":8},"order":["s","f","qt","n","q","a","pg"]},
-{"i":23903,"m":10,"set":{"q":"Let A be a 50 × 50 matrix such that A squared is equal to 0. What is the largest possible rank of A?"}},
+{"i":23903,"m":10,"set":{"q":"Let A be a 50 × 50 matrix such that A^2 = 0. What is the largest possible rank of A?"}},
 {"i":23905,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23906,"m":13},
 {"i":23907,"m":14,"set":{"q":"Type II-P supernovae undergo silicon burning right before becoming a supernova, and have peculiar light curves due to the radioactive decay of cobalt-56 to iron-56. Which isotope, which is the endpoint of the silicon burning process, does the cobalt in the star originate from?"}},
@@ -257,7 +257,7 @@
 {"i":24116,"m":29,"set":{"c.W":"6 × 10^-4","c.X":"6 × 10^-3","c.Y":"6 × 10^-2","c.Z":"6 × 10^-1","a.t":"6 × 10^-4","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24117,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":19,"q":"The first artificial neural networks used which function, also commonly used in modeling population dynamics, as an activation function?","a":true,"a.t":"Sigmoid function","a.ac":["Logistic function"],"pg":20},"order":["s","f","qt","n","q","a","pg"]},
 {"i":24118,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":19,"q":"Identify all of the following three statements that are true regarding the Atlantic Meridional Overturning Circulation: 1) Global warming will likely strengthen the AMOC; 2) Weakening of the AMOC will lead to cooler temperatures in Europe; 3) The AMOC shuts down during the winter.","a":true,"a.t":"2 only","pg":20},"order":["s","f","qt","n","q","a","pg"]},
-{"i":24119,"m":30,"set":{"q":"In right triangle ABC with angle C equal to 90 degrees, 2 times the cosine of A is equal to 3 times the cosine of B. What is the cosine of A?","c.W":"2√13/13","c.X":"√10/5","c.Y":"√15/5","c.Z":"3√13/13","a.t":"3√13/13"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":24119,"m":30,"set":{"q":"In right triangle ABC with angle C equal to 90 degrees, 2 cos A = 3 cos B. What is cos A?","c.W":"2√13/13","c.X":"√10/5","c.Y":"√15/5","c.Z":"3√13/13","a.t":"3√13/13"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24120,"m":31,"set":{"q":"What are the last 2 digits of the number 3^2023?"}},
 {"i":24121,"m":32,"set":{"q":"Order the following three gas-phase anions by increasing first ionization energy: 1) F^(–); 2) Na^(–); 3) Mg^(–).","a.t":"3,2,1"}},
 {"i":24122,"m":33,"set":{"q":"Order the following three 0.1 molal aqueous solutions from most negative to most positive free energy of vaporization: 1) Ethanol; 2) NaCl; 3) Formic acid.","a.t":"1,3,2"}},
@@ -283,7 +283,7 @@
 {"i":24141,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":7,"q":"Which of the following families of viruses is not a cause of viral hemorrhagic fevers?","c":true,"c.W":"Filoviridae","c.X":"Flaviviridae","c.Y":"Arenaviridae","c.Z":"Paramyxoviridae","a":true,"a.t":"Paramyxoviridae","a.l":"Z","pg":8},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":24142,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":7,"q":"Many viruses are known to be associated with cancer due to their genetic alterations. Which of the following virus is definitely not responsible for such cancer-causing alterations?","c":true,"c.W":"HPV","c.X":"HTLV-1","c.Y":"Epstein-Barr","c.Z":"Orthopoxvirus","a":true,"a.t":"Orthopoxvirus","a.l":"Z","pg":8},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":24143,"m":10,"set":{"q":"Which of the following relations between hyperbolic trig functions and regular trig functions is incorrect?","c.W":"sinh(x) = −i sin(ix)","c.Z":"csch(x) = i csc(ix)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":24144,"m":11,"set":{"q":"Evaluate the integral from 0 to infinity of e to the negative x minus e to the quantity negative 5 x, all over x, dx.","a.t":"ln 5"}},
+{"i":24144,"m":11,"set":{"q":"Evaluate ∫_0^∞ (e^(-x) – e^(-5x))/x dx.","a.t":"ln 5"}},
 {"i":24145,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24146,"m":13,"set":{"a.t":"3/4","a.ax":["75%"]}},
 {"i":24147,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -295,6 +295,7 @@
 {"i":24154,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":13,"q":"Which is NOT one reason that the logistic loss function is more commonly used in optimizing linear classifiers than the zero-one loss function?","c":true,"c.W":"Minimizing 0-1 training error is NP-hard","c.X":"The logistic loss solution is unaffected by differences in the relative size of each category in the training data","c.Y":"In many cases, infinitely many lines minimize 0-1 training error","c.Z":"0-1 error does not allow the classifier to convey a degree of confidence in its classification","a":true,"a.t":"The logistic loss solution is unaffected by differences in the relative size of each category in the training data","a.l":"X","pg":14},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":24155,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24159,"m":24,"set":{"q":"Identify all of the following three statements regarding ocean waves that are true: 1) Waves of different wavelengths in deep water are dispersive; 2) Waves of the same wavelength in deep water are dispersive; 3) Waves of different wavelengths in shallow water are non-dispersive."}},
+{"i":24158,"m":23,"set":{"q":"A 1.0 mole sample of a diatomic ideal gas is expanded isothermally from 5 liters to 15 liters against an external pressure of 2 bars. To one significant figure and in joules per kelvin, what is the change in entropy of the ideal gas?","a.t":"9"},"del":["a.ac"]},
 {"i":24160,"m":25,"set":{"q":"If a plate subducts at a 30 degree angle, around how many kilometers from the trench would you expect subduction-associated volcanism to begin?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24161,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24162,"m":27,"set":{"q":"The height of plants is affected by polygenic inheritance, for which there are an unknown number of genes involved, each with two alleles. Damon breeds a true breeding plant of height 10 inches and a true breeding plant of height 22 inches and obtains an F1 generation of all height 15.5 inches. He then self-crosses the F1 generation and obtains a ratio of 1:4:6:4:1 plants of varying heights. What proportion of the F2 generation is expected to be 15.5 inches tall?"}},
@@ -455,7 +456,7 @@
 {"i":24320,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":24321,"m":-1,"set":{"s":"energy","f":"MC","qt":"tossup","n":1,"q":"What type of structure is used in machine learning to allow models to draw conclusions based on past data?","c":true,"c.W":"Argument map","c.X":"Decision tree","c.Y":"Dendrogram","c.Z":"Radial tree","a":true,"a.t":"Decision tree","a.l":"X","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":24323,"m":0,"set":{"q":"What is the limit as x approaches infinity of the quantity (x^2 + 2x + 1)/(x^2 − 1)?"}},
+{"i":24323,"m":0,"set":{"q":"What is the limit as x approaches infinity of (x^2 + 2x + 1)/(x^2 − 1)?"}},
 {"i":24324,"m":1,"set":{"q":"A square triangular number is a triangular number which is also a perfect square. 0 and 1 are the first two square triangular numbers, respectively. What number is the third square triangular number?"}},
 {"i":24325,"m":2,"set":{"a.ax":["supercritical","supercritical phase"]}},
 {"i":24327,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -471,6 +472,7 @@
 {"i":24339,"m":14,"set":{"a.t":"2,1,3"}},
 {"i":24340,"m":15},
 {"i":24342,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":24341,"m":16,"set":{"c.W":"Citric acid cycle","a.t":"Citric acid cycle"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24343,"m":18,"set":{"a.ax":["Zeeman splitting"]}},
 {"i":24345,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":13,"q":"African sleeping sickness, or trypanosomiasis, is a deadly disease in Africa that can cause high fever and death, and is difficult to deal with because the causative agent is a protozoan. What species of fly serves as the vector for African sleeping sickness?","a":true,"a.t":"Tsetse fly","a.ac":["glossina"],"pg":14},"order":["s","f","qt","n","q","a","pg"]},
 {"i":24346,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":13,"q":"As classical computer designs approach physical limits, companies are looking towards quantum computing for further technological advances. Quantum qubits store information differently from classical bits by using what fundamental quantum principle?","a":true,"a.t":"Superposition","pg":14},"order":["s","f","qt","n","q","a","pg"]},
@@ -512,6 +514,7 @@
 {"i":24383,"m":10,"set":{"q":"Which of the following values of x satisfies the equation 3^x = 2?","c.W":"ln(2)/ln(3)","c.X":"ln(3)/ln(2)","a.t":"ln(2)/ln(3)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24384,"m":11},
 {"i":24386,"m":13,"set":{"q":"When potassium is combusted in the ambient atmosphere, what compound is predominantly formed?"}},
+{"i":24385,"m":12,"set":{"c.W":"The particle’s energy decreases in every collision","c.Y":"The particle’s speed changes between collisions","a.t":"The direction of the particle’s motion only changes following collisions"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24387,"m":14,"set":{"q":"Millisecond pulsars spin extremely fast, at rates of up to around 600 times a second. What process is thought to be responsible for the fast rotation of millisecond pulsars, as opposed to other types of pulsars?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24388,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24389,"m":16},
@@ -587,18 +590,14 @@
 {"i":69718,"m":11,"set":{"q":"Which of the following pieces of information does the r^2 value convey in the context of statistical models?","a.t":"The proportion of variation in the dependent variable that is predictable from the independent variables"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69720,"m":25,"set":{"q":"What best describes the origin of deepfocus earthquakes found below usual crustal depths?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":69723,"m":360,"set":{"q":"Convert the Cartesian coordinates (4, 4√3) into polar coordinates.","a.t":"(8, π/3)"}}],
-[
+{"i":69723,"m":0,"set":{"q":"Convert the Cartesian coordinates (4, 4√3) into polar coordinates.","a.t":"(8, π/3)"}},
 {"i":69725,"m":11,"set":{"q":"Triangle ABC has side AB with length 8, side AC with length 6√2, and angle A measuring 45 degrees. What is the tangent of angle B?"}},
 {"i":69726,"m":18,"set":{"q":"The J/Ψ meson is expected to melt beyond what temperature, the temperature at which all hadronic matter is expected to convert into quark matter?","a.ax":["Hagedorn temp"]}},
-{"i":69727,"m":19,"set":{"q":"A cloud of gas has an ideal gas equation given as p = ρRT/m where ρ is the constant density of the cloud and m is the individual mass of each gas molecule. The phase speed in the cloud would then be proportional to what power of temperature?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69728,"m":383,"set":{"q":"The ring-opening reaction of an epoxide with which of the following ions has the lowest equilibrium constant?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":69727,"m":19,"set":{"q":"A cloud of gas has an ideal gas equation given as p = ρRT/m where ρ is the constant density of the cloud and m is the individual mass of each gas molecule. The phase speed in the cloud would then be proportional to what power of temperature?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69728,"m":23,"set":{"q":"The ring-opening reaction of an epoxide with which of the following ions has the lowest equilibrium constant?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69729,"m":31,"set":{"a.t":"32 sec^2(4x) tan(4x)","a.ax":["32 sec(4x)^2 tan(4x)","32tan(4x)/cos^2(4x)"]}}],
 [
-{"i":69730,"m":440,"set":{"q":"How many ordered pairs of non-negative integers (a, b) satisfy 24a! = b!?"}}],
-[
+{"i":69730,"m":0,"set":{"q":"How many ordered pairs of non-negative integers (a, b) satisfy 24a! = b!?"}},
 {"i":69731,"m":21,"set":{"q":"Peter wants to solve the integral from 0 to 1 of √(1 − x^2) dx by substituting x = sin(u) and dx = cos(u)du. Which of the following should be the bounds of the new integral?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69733,"m":30,"set":{"q":"What is the value of the sum from n = 0 to infinity of the alternating series (−π)^n/n!?","a.t":"e^(−π)","a.ax":["1/e^pi"],"a.rj":["e^π"]}},
 {"i":69734,"m":31,"set":{"q":"Trapezoid ABCD has point A at (0, 0), point B at (5, 8), point C at (9, 8), and point D at (16, 0). A line passing through the origin intersects CD at point E such that triangle ADE has half of the area of trapezoid ABCD. What is the x-coordinate of point E?"}},
@@ -607,11 +606,11 @@
 {"i":69736,"m":1,"set":{"q":"What is the slant asymptote of the equation y = (x^2 + 3x + 2)/(x − 2)?","a.t":"y = x + 5"}},
 {"i":69737,"m":10,"set":{"q":"How many distinct positive divisors does 30^4 have?"}}],
 [
-{"i":69738,"m":10,"set":{"q":"What is the 10th derivative of x times e^x at x = 0?"}}],
+{"i":69738,"m":10,"set":{"q":"What is the 10th derivative of x · e^x at x = 0?"}}],
 [
-{"i":69739,"m":51,"set":{"q":"How many pairs of positive integers (a, b) satisfy a^2 − b^2 = 2023?"}}],
+{"i":69739,"m":11,"set":{"q":"How many pairs of positive integers (a, b) satisfy a^2 − b^2 = 2023?"}}],
 [
-{"i":69742,"m":2,"set":{"q":"Iodobenzene is reacted with magnesium in dimethylformamide at negative 78 Celsius for some time. The reaction is then allowed to warm up to room temperature, and the product is isolated via an acidic workup. What is the preferred IUPAC name of the final major product?"}},
+{"i":69742,"m":2,"set":{"q":"Iodobenzene is reacted with magnesium in dimethylformamide at -78 Celsius for some time. The reaction is then allowed to warm up to room temperature, and the product is isolated via an acidic workup. What is the preferred IUPAC name of the final major product?"}},
 {"i":69743,"m":11,"set":{"q":"Solve the following equation for all x between 0 and π/2 inclusive: cos(2x) − 5 cos(x) + 3 = 0."}},
 {"i":69744,"m":12,"set":{"q":"Which of the following best describes octaazacubane, a hypothetical metastable compound with chemical formula N8?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69745,"m":20,"set":{"q":"What is the value of the positive integer n such that (3 + 4i)/(3 + 4i + n) = 1/2 + (1/4)i?"}}],
@@ -624,12 +623,11 @@
 {"i":69754,"m":11,"set":{"q":"The point (x, y) lies on or above the two lines with equations 5x + 7y = 35 and 6x + 3y = 24. What is the smallest possible value of 5x + 4y?"}},
 {"i":69755,"m":16,"set":{"q":"A peptide is composed of the sequence, from N to C terminus, Alanine-Valine-Lysine-Asparagine-Histidine-Serine-Lysine-Glutamine. How many acetylation sites are present on this peptide?"}}],
 [
-{"i":69758,"m":151,"set":{"q":"Which of the following describes the point (−2, 8) in the function y = x^3 + 6x^2 − 2x − 12?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":69758,"m":31,"set":{"q":"Which of the following describes the point (−2, 8) in the function y = x^3 + 6x^2 − 2x − 12?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":69759,"m":7,"set":{"q":"Derek is studying amino acids and does phenolchloroform extraction on a solution of amino acids, which separates them by polarity. Identify all of the following three amino acids that would be found in higher concentration in the phenol portion than the chloroform portion: 1) Arginine; 2) Serine; 3) Glutamine"}}],
 [
-{"i":69764,"m":283}],
-[
+{"i":69764,"m":3},
 {"i":69765,"m":9,"set":{"q":"A particle’s position on the x-axis is given by the equation x = t^3 − 27t + 4, where t is in seconds. At what values of t is its velocity equal to 0?","a.ax":["plus or minus 3"]}},
 {"i":69766,"m":19,"set":{"q":"Derek is moving at 0.8c in the y-direction and appears to be 2 meters tall in his frame of reference along the y-direction. To an observer, how tall does Derek appear, in meters?"}},
 {"i":69767,"m":30,"set":{"q":"What is the directrix of the parabola with equation y = 2x^2?","a.ax":["y=-0.125"]}}],

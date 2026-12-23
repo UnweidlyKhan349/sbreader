@@ -35,7 +35,7 @@
 {"i":72055,"m":41},
 {"i":72056,"m":42},
 {"i":72057,"m":43,"order":["s","f","qt","n","q","a","c"]},
-{"i":72058,"m":44},
+{"i":72058,"m":44,"set":{"q":"Given that ln 3 is approximately 1.099, and ln 10 is approximately 2.303, how many digits does 3^46 have?"}},
 {"i":72059,"m":45},
 {"i":74606,"m":10,"set":{"a.t":"2 only"}},
 {"i":74607,"m":11,"order":["s","f","qt","n","q","a","c"]},
@@ -463,7 +463,7 @@
 [
 {"i":85766,"m":2},
 {"i":85767,"m":17,"set":{"q":"A two-level quantum system with energy eigenstates labeled 0 and 1 is in a superposition described by 3|0⟩ - 2i|1⟩. If the particle's energy is measured, what is the probability that state 0 is observed?"}},
-{"i":85768,"m":33,"set":{"a.ac":["44.5","44 1/2"]}},
+{"i":85768,"m":33,"set":{"q":"What is ∑_(n=1)^89 sin^2(n°)?","a.ac":["44.5","44 1/2"]}},
 {"i":85769,"m":45}],
 [
 {"i":85770,"m":13},

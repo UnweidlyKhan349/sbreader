@@ -67,6 +67,7 @@
 {"i":8001,"m":25},
 {"i":8002,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8004,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":8003,"m":29,"set":{"s":"bio","f":"MC","q":"Scientists at Brookhaven National Lab are studying the extent to which cancer cell ATP production uses the citric acid cycle. Which of the following reactions that refill the citric acid cycle uses a carboxylase that needs biotin?","c":true,"c.W":"Aspartate to malate","c.X":"Adenyl Succinate to fumarate","c.Y":"Pyruvate to oxaloacetate","c.Z":"Glutamate to alpha ketoglutarate","a.t":"Pyruvate to oxaloacetate","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":8005,"m":31},
 {"i":8006,"m":32},
 {"i":8007,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":17,"q":"The provided diagram shows the photoelectron spectroscopy results after analyzing water. Answer the following 2 questions about the diagram: 1) According to molecular orbital theory, how many nonbonding electrons are there in a water molecule? 2) What types of electron transitions are responsible for the fine structure peaks in the MO2 and MO3 orbitals?","a":true,"a.t":"2; Vibrational","pg":16,"im":[{"f":"esbot-2/8007.webp","w":762,"h":422}]},"order":["s","f","qt","n","q","a","im","pg"]},
@@ -76,6 +77,7 @@
 {"i":8012,"m":38,"set":{"a.t":"24 + 3√2","a.rj":["8+3sqrt(2)"]}},
 {"i":8014,"m":40,"set":{"a.ax":["roc","receiver operating characteristic","roc graph"]}},
 {"i":8016,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":22,"q":"Which of the following can be used as a good predictor of the mass of a supermassive black hole at the center of a spiral galaxy?","c":true,"c.W":"Mass of the Galaxy","c.X":"Luminosity of the galaxy","c.Y":"Velocity dispersion of the galactic bulge","c.Z":"Velocity dispersion of the galactic halo","a":true,"a.t":"Velocity dispersion of the galactic bulge","a.l":"Y","pg":21},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":8015,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":21,"q":"Scientists at SLAC National Accelerator Facility are using the LINAC coherent light source to study the physics of photon interaction. Two of the most common methods of high energy photon production are undulators and free electron lasers. Using the given image and assuming [N e] is number of electrons and [N p] is the number of poles, provide the letters of the formula and the emission spectra for both undulators and free electron lasers","a":true,"a.t":"UNDULATOR IS C AND W, FREE ELECTRON LASER IS D AND X","a.ac":["UNDULATOR: C AND W; FREE ELECTRON LASER: D AND X"],"a.ax":["C AND W; D AND X","in that order"],"a.rj":["undulator d and x, free electron laser c and w"],"pg":20,"im":[{"f":"esbot-2/8015.webp","w":926,"h":521}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":8017,"m":43,"set":{"a.ax":["IC scattering"]},"sub":{"a":["t","ax","rj"]}},
 {"i":8018,"m":44},
 {"i":8019,"m":45,"set":{"a.t":"3,4,1,2"}}],
@@ -121,8 +123,10 @@
 {"i":8064,"m":2,"set":{"a.ac":["Lorentz-Dirac Force"],"a.ax":["Abraham-Lorentz-Dirac force","radiation reaction force"],"a.rj":["Lorentz Force"]}},
 {"i":8065,"m":3},
 {"i":8066,"m":4,"set":{"s":"phys","a.ax":["pinch effect","pinch force"]}},
+{"i":125036,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":3,"q":"On the iron catalyst of the Haber process, the slowest step is the breaking of the bond in which of the two reactants?","a":true,"a.t":"NITROGEN","a.ax":["N2"],"pg":3},"order":["qt","n","s","f","q","a","pg"]},
 {"i":8069,"m":7,"set":{"q":"What is the value of cos(2π/7) + cos(6π/7) + cos(10π/7)??","a.t":"-1/2"}},
 {"i":8071,"m":9,"set":{"a.t":"3,2,1"}},
+{"i":8070,"m":8,"set":{"c.X":"111 [one one one]","a.t":"111 [one one one]"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8072,"m":10,"set":{"a.ax":["TPP riboswitch"]}},
 {"i":8074,"m":12,"set":{"a.ax":["2-propynyl","prop-2-ynyl"]}},
 {"i":8075,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":7,"q":"The phenalenyl radical is shown on the left, along with four possible molecular orbital diagrams of the conjugated pi system. Answer the following 2 questions about the phenalenyl radical: 1) How many non-bonding electrons are in the phenalenyl radical? 2) By letter, identify the most correct molecular orbital diagram for the phenalenyl radical","a":true,"a.t":"1) 1; 2) Z","pg":6,"im":[{"f":"esbot-2/8075.webp","w":807,"h":455}]},"order":["s","f","qt","n","q","a","im","pg"]},
@@ -149,6 +153,7 @@
 {"i":8100,"m":38},
 {"i":8101,"m":39,"set":{"q":"What set of differential equations models predator-prey dynamics under the assumption that predator consumption of prey is directly proportional to prey population, creating oscillating population curves?","a.ax":["Lotka-Volterra equations"]}},
 {"i":8103,"m":41,"set":{"a.ax":["LRL vector","Laplace vector"]}},
+{"i":8102,"m":40,"set":{"a.t":"2"}},
 {"i":8104,"m":42,"set":{"s":"bio","q":"Researchers at Sandia National Laboratory are studying Fragile X syndrome and the genetic mutation that causes it. Fragile X syndrome is caused by too many repeats of what three nucleic acid sequence?"}},
 {"i":8105,"m":43,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
@@ -323,6 +328,7 @@
 {"i":8283,"m":39,"set":{"a.t":"Brunner's glands"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8284,"m":40},
 {"i":8286,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":8285,"m":41,"set":{"c.W":"e^(−z)/(z^2 + 40)","c.X":"z/(z^2 + z + 1)","c.Y":"1/(z + 8)","c.Z":"sin(z^2)","a.t":"z/(z^2 + z + 1)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8287,"m":43,"set":{"q":"Identify all of the following 3 atomic weights that could NOT be formed by nucleosynthesis after the Big Bang: I) 6 amu II) 7 amu III) 8 amu"}},
 {"i":8288,"m":44,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8289,"m":45,"set":{"s":"ess","a.ax":["sw"]}}],
@@ -556,23 +562,21 @@
 [
 {"i":51620,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70918,"m":13,"set":{"q":"Consider an element of the permutation group P5 that maps the sequence 1, 2, 3, 4, 5 to the sequence 4, 5, 3, 2, 1. What is the order of this element?"}}],
-[
-{"i":70919,"m":532,"set":{"q":"If M, A, T, and H are positive integers such that M^2 + A^2 = 74 and T^2 + H^2 = 41, what is the value of M + A + T + H?"}}],
-[
+{"i":70918,"m":13,"set":{"q":"Consider an element of the permutation group P5 that maps the sequence 1, 2, 3, 4, 5 to the sequence 4, 5, 3, 2, 1. What is the order of this element?"}},
+{"i":70919,"m":30,"set":{"q":"If M, A, T, and H are positive integers such that M^2 + A^2 = 74 and T^2 + H^2 = 41, what is the value of M + A + T + H?"}},
 {"i":70920,"m":31,"set":{"q":"Let a two digit number AB be nice if the sum of the product of the digits and the sum of the digits of the number is equal to the number. What is the sum of all nice numbers?"}}],
 [
-{"i":70922,"m":102,"set":{"q":"What is the least positive integer n such that √(2023 · n) is an integer?"}}],
+{"i":70922,"m":10,"set":{"q":"What is the least positive integer n such that √(2023 · n) is an integer?"}}],
 [
 {"i":70923,"m":6,"set":{"q":"The function f from the integers to the integers satisfies f(x + y) = f(x) + f(y). Which of the following integers is a possible value of f(6)?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":70925,"m":493,"set":{"q":"A 2 x 2 matrix, A, can be diagonalized as PDP^(-1) where P has entries [2 3 1 2] and D has entries [2 0 0 1]. What is the sum of the eigenvalues of the matrix A?","a.t":"3"}}],
+{"i":70925,"m":34,"set":{"q":"A 2 x 2 matrix, A, can be diagonalized as PDP^(-1) where P has entries [2 3 1 2] and D has entries [2 0 0 1]. What is the sum of the eigenvalues of the matrix A?","a.t":"3"}}],
 [
-{"i":70926,"m":373,"set":{"q":"If the expression sin(x) cos(x) = 2/5, what is the value of (sin(x) + cos(x))^2?"}}],
+{"i":70926,"m":6,"set":{"q":"If the expression sin(x) cos(x) = 2/5, what is the value of (sin(x) + cos(x))^2?"}}],
 [
 {"i":70928,"m":44,"set":{"q":"The inner product of two arbitrary complex numbers w and v is equal to 1 + 2i. What is the inner product of 2v and 2w?"}}],
 [
-{"i":70932,"m":422,"set":{"q":"How many positive integers x exist such that 1080/6^x is an integer?"}}],
+{"i":70932,"m":9,"set":{"q":"How many positive integers x exist such that 1080/6^x is an integer?"}}],
 [
 {"i":70933,"m":15,"set":{"q":"What is the integral from -3π to 4π of 2x − sin(x) dx?","a.t":"7π^2 + 2"}}],
 [
@@ -583,8 +587,8 @@
 [
 {"i":70940,"m":16}],
 [
-{"i":70942,"m":327,"set":{"q":"How many lattice points does the equation x^2 + y^2 = 169 pass through?"}},
-{"i":70943,"m":335,"set":{"q":"The function f(x) = ax^2 + bx + c with b ≠ 0 has at least one real root for all values of c. What is the value of a?"}}],
+{"i":70942,"m":5,"set":{"q":"How many lattice points does the equation x^2 + y^2 = 169 pass through?"}},
+{"i":70943,"m":13,"set":{"q":"The function f(x) = ax^2 + bx + c with b ≠ 0 has at least one real root for all values of c. What is the value of a?"},"del":["pg"]}],
 [
 {"i":70944,"m":14,"set":{"q":"What is the integral from 0 to 16/3 of x minus the floor of x dx?"}}],
 [
@@ -594,7 +598,7 @@
 [
 {"i":70949,"m":38,"set":{"q":"Two objects with equal mass M experience a gravitational force of G. If the mass of each of the two objects is doubled and the distance between them is tripled, what is the new gravitational force in terms of G?"}}],
 [
-{"i":70953,"m":74,"set":{"f":"MC","q":"When the expression 81^2 + 81^2 + 81^2 is written in the form (√3)^n, what is n?","c":true,"c.W":"9","c.X":"10","c.Y":"14","c.Z":"18","a.t":"18","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
+{"i":70953,"m":28,"set":{"q":"When the expression 81^2 + 81^2 + 81^2 is written in the form (√3)^n, what is n?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":70954,"m":29,"set":{"q":"Consider the number F, which is equal to [2 0 2 3 base 4]. How many base 2 numbers T end with the digit 0 and satisfy the inequality 0 < T < F?"}},
 {"i":70955,"m":35,"set":{"q":"Order the integral from 1 to e of the following 3 functions from smallest to largest value: 1) x^x 2) x^e 3) e^x","a.ax":["x^x < x^e < e^x"]}},
@@ -605,7 +609,7 @@
 {"i":70958,"m":16,"set":{"q":"Set A contains 5 elements. How many proper subsets of A are there?"}},
 {"i":70959,"m":32,"set":{"q":"Some matrix A is right multiplied by a 2 by 3 matrix B to produce a 4 by 3 matrix C. Which of the following options could be the dimensions of matrix A?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":70960,"m":318,"set":{"q":"Let f(x) = x^3 − 6x^2 + 9x − 3. What is the value of the product of the values of the three roots of f divided by the sum of the values of the three roots?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":70960,"m":42,"set":{"q":"Let f(x) = x^3 − 6x^2 + 9x − 3. What is the value of the product of the values of the three roots of f divided by the sum of the values of the three roots?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":85852,"m":21,"set":{"q":"Which of the following functions could represent reactant concentration as a function of time for a reaction governed by the rate law rate = k√[A]?","c.W":"C = 3e^(−4t)","c.X":"C = 4/(2t + 5)","c.Y":"C = (3 − 2t)^2","c.Z":"C = 1/(3t + 1)^2","a.t":"C = (3 − 2t)^2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
@@ -628,7 +632,9 @@
 {"i":86802,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":8,"q":"Shown below is a PV diagram describing the state of one mole of gas as it goes through a thermodynamic cycle from A to B to C. Answer the following two questions about the diagram: 1) Which of the TS diagrams on the right correctly corresponds to the given PV diagram? 2) What is the entropy change of the system as it moves from point A to point B to the nearest Joule per Kelvin?","a":true,"a.t":"Y; -9","pg":7,"im":[{"f":"esbot-2/86802.webp","w":936,"h":524}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":86803,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":9,"q":"Pictured is a map of the milky way galaxy. Answer the following two questions about the figure: A) At the center of the milky way galaxy lies a supermassive black hole which is most likely increasing in mass despite the effect of hawking radiation. Hawking radiation is proportional to what power of the mass of a black hole? B) Identify all of the following constellations which are visible by an observer on the earth looking in the direction marked by the arrow. I) Sagittarius II) Andromeda III) Orion","a":true,"a.t":"–1; I only","a.ac":["-1, sagittarius"],"pg":8,"im":[{"f":"esbot-2/86803.webp","w":651,"h":651}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":86804,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":10,"q":"Shown below is the catalytic reaction cycle of a certain reaction. Answer the following three questions about this cycle. 1) What reaction is shown in this cycle? 2) What are the full names of the three main steps labeled OA, TM, and RE? 3) Which of these three main steps is the kinetically slowest step?","a":true,"a.t":"1) Suzuki coupling; 2) Oxidative Addition, Transmetalation, Reductive Elimination; 3) TM (transmetalation)","a.ac":["suzuki-miyaura coupling, oxidative addition, transmetalation, reductive elimination, tm","suzuki, oxidative addition, transmetallation, reductive elimination, transmetalation"],"pg":9,"im":[{"f":"esbot-2/86804.webp","w":924,"h":819}]},"order":["s","f","qt","n","q","a","im","pg"]},
-{"i":86805,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":12,"q":"Pictured below is an AFM diagram commonly used to graph a melt’s evolution over time. Answer the following two questions about the figure. A) Order the three points, A, B and C on the diagram from least to greatest degree of evolution for a tholeiitic basalt B) Assuming the melt starts with a typical concentration of rare earth metals, at which of the points would the melt have the greatest concentration of lanthanum?","a":true,"a.t":"1) CAB; 2) B","pg":11,"im":[{"f":"esbot-2/86805.webp","w":819,"h":642}]},"order":["s","f","qt","n","q","a","im","pg"]}],
+{"i":86805,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":12,"q":"Pictured below is an AFM diagram commonly used to graph a melt’s evolution over time. Answer the following two questions about the figure. A) Order the three points, A, B and C on the diagram from least to greatest degree of evolution for a tholeiitic basalt B) Assuming the melt starts with a typical concentration of rare earth metals, at which of the points would the melt have the greatest concentration of lanthanum?","a":true,"a.t":"1) CAB; 2) B","pg":11,"im":[{"f":"esbot-2/86805.webp","w":819,"h":642}]},"order":["s","f","qt","n","q","a","im","pg"]},
+{"i":8107,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":23,"q":"The given image shows three odd functions with a period of 2 and the first 8 coefficients of their sine Fourier series. Which sets of Fourier coefficients match with functions 1, 2, and 3, respectively?","a":true,"a.t":"1 IS Y, 2 IS W, 3 IS X","a.ac":["1) Y; 2) W; 3) X"],"a.ax":["1y 2w 3x"],"pg":19,"im":[{"f":"esbot-2/8107.webp","w":1012,"h":570}]},"order":["s","f","qt","n","q","a","im","pg"]},
+{"i":125037,"m":11,"set":{"n":24,"q":"In dragons, scale color (R), eye color (Y), and wing size (L) are all controlled by genes on the 2nd chromosome. Red scales are dominant to white scales, yellow eyes are dominant to blue eyes, and long wings are dominant to short wings. A true breeding blue eyes white dragon with long wings is crossed with a true breeding yellow eyes red dragon with short wings. An offspring from the F1 generation is crossed with a dragon recessive for all traits, producing the results shown below. Answer the following three questions about the results. A) What are the two recombinant genotypes produced from a double crossover? B) What is the recombination frequency between genes Y and L? C) What is the order of the genes on the chromosome? Genotype Frequency: RYl 754, ryL 749, RYL 136, ryl 142, Ryl 97, rYL 96, RyL 13, rYl 13. Total: 2000","a.t":"A) RyL, rYl; B) 23.55%; C) Y, R, L"},"order":["qt","n","s","f","q","a","pg"]}],
 [
 {"i":8049,"m":30,"set":{"a.ax":["roc","receiver operating characteristic","roc graph"]}}],
 [

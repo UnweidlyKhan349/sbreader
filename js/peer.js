@@ -110,6 +110,8 @@
   // player isn't dropped for that alone.
   const ICE_GRACE_MS = 3000;
   const PING_MS = 5000;
+  // Round trips kept per link for minRtt (the last half minute's).
+  const RTT_SAMPLES = 6;
   const SILENCE_MS = 75000;
   const PING = '__ping';
   // A ping carries the time it was sent; the other side sends it straight
@@ -150,7 +152,12 @@
       }
       if (data.type === PONG) {
         const rtt = typeof data.t === 'number' ? Date.now() - data.t : -1;
-        if (rtt >= 0 && rtt < 60000) conn.rtt = conn.rtt == null ? rtt : Math.round(conn.rtt * 0.7 + rtt * 0.3);
+        if (rtt >= 0 && rtt < 60000) {
+          conn.rtt = conn.rtt == null ? rtt : Math.round(conn.rtt * 0.7 + rtt * 0.3);
+          // The last few, for minRtt.
+          (conn.rttSamples = conn.rttSamples || []).push(rtt);
+          if (conn.rttSamples.length > RTT_SAMPLES) conn.rttSamples.shift();
+        }
         return true;
       }
       return false;
@@ -215,6 +222,12 @@
     const conns = new Map();
     let self;
     let door = null;
+    // Set as this player leaves (leave() below): their page runs on for a
+    // moment while its links close one by one, and none of that is someone
+    // else leaving. (Until December 22, 2026 a leaving coordinator told the
+    // last player still linked that the others had left, and that player then
+    // wouldn't follow the one who took over, and was stuck.)
+    let leaving = false;
     // Failed connects come back as errors on the peer, naming the ID.
     const pending = new Map(); // peer ID -> reject
     try {
@@ -222,7 +235,7 @@
     } catch (err) {
       const failure = Promise.reject(err);
       failure.catch(() => {});
-      return { ready: failure, id: null, join: () => failure, claimDoor: () => failure, releaseDoor() {}, holdsDoor: () => false, send() {}, broadcast() {}, isUp: () => false, rtt: () => null, memberIds: () => [], connectTo: () => failure, leave() {} };
+      return { ready: failure, id: null, join: () => failure, claimDoor: () => failure, releaseDoor() {}, holdsDoor: () => false, send() {}, broadcast() {}, isUp: () => false, rtt: () => null, minRtt: () => null, memberIds: () => [], connectTo: () => failure, leave() {} };
     }
     // Open on the connection service, and (in parallel, briefly) the TURN
     // logins, before the first connection to anyone.
@@ -410,12 +423,15 @@
         gone = true;
         if (conns.get(id) !== conn) return; // replaced by a newer link
         conns.delete(id);
+        if (leaving) return;
         if (onLeave) onLeave(id, !!graceful);
         if (conns.size === 0) setTimeout(checkLost, graceful ? 0 : LOST_AFTER_MS);
       };
       const heard = watchConn(conn, () => drop(false));
       conn.on('data', (data) => {
         if (heard(data)) return;
+        // (Nothing more from someone who has said goodbye, nor to a page on its way out.)
+        if (gone || leaving) return;
         if (data && data.type === BYE) { drop(true); try { conn.close(); } catch (e) { /* gone */ } return; }
         if (onMessage) onMessage(id, data);
       });
@@ -593,8 +609,13 @@
       // Round-trip time to that player in ms (averaged over the pings), or
       // null while unknown.
       rtt: (id) => { const c = conns.get(id); return c && typeof c.rtt === 'number' ? c.rtt : null; },
+      // The shortest of the link's last few round trips: the network's own
+      // delay, without the moments either browser was busy (which only ever
+      // add to a round trip). Fair buzzing allows for it (js/multiplayer.js).
+      minRtt: (id) => { const c = conns.get(id); return c && c.rttSamples && c.rttSamples.length ? Math.min(...c.rttSamples) : null; },
       memberIds: () => [...conns.keys()],
       leave() {
+        leaving = true;
         for (const c of conns.values()) { try { if (c.open) c.send({ type: BYE }); } catch (e) { /* going */ } }
         releaseDoor();
         setTimeout(closeRelay, 300); // let the goodbyes out first

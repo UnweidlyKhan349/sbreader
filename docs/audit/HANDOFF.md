@@ -90,12 +90,14 @@ Since December 8, 2026, every ingestion gets this full audit before it is finish
 1. Ingest as usual (`tools/ingest/`, `docs/audit/INGEST-INSTRUCTIONS.md`), then `node tools/keycheck.js status` to see the new unchecked questions.
 2. Cut them into chunks in a fresh scratch directory (`node tools/keycheck.js chunks <dir> all 300`) and run them through the waves above: reviewer, `verify`, verifier, `collect`, read `disputed.txt`, `apply`, `done`.
 3. Visual questions too: the reviewer and the verifier open each question's image (`data/img/…`, listed in the record's `im`) and read the question with it, checking that the picture is there, is the right one, and that the key matches what it shows.
-4. Add the wave to the trail files and a sentence to the ingestion's entry in `docs/data-history.md` (questions read, removed, keys fixed, accepts added).
+4. Subjects too (since December 20, 2026, the owner's rule): the reviewer checks each question's subject and proposes a move with an `id|s|SUBJECT|reason` line, the verifier agrees with `id|s|SUBJECT` or drops it, and `apply` files the question there through `tools/subject-apply.js`, which writes the `"printed→filed"` override when the packet printed another science. A reputable tournament's printed science (isobowl.com's, MIT's, Stanford's, the DOE's) is trusted unless the question is unmistakably another science.
+5. **Wrong questions: try to fix them first** (the owner's rule, December 23, 2026): no question is dropped as wrong until its original packet has been read (page image, picture, the questions around it) and a repair of its words, choices or key has been tried. Say in its `x` what makes a repair impossible. Easy, obvious fixes are made, not left out: a wrong key with one clear right answer is corrected (`a`), a slip in the wording repaired (`q`). A corrected key does not keep the old answer as an accept when that is obviously wrong (the owner's rule, December 21, 2026).
+6. Add the wave to the trail files and a sentence to the ingestion's entry in `docs/data-history.md` (questions read, removed, keys fixed, accepts added, subjects moved), and tell the owner every judgment call: each subject move, each key changed on a reader's reasoning, each question left as it was although a reader doubted it.
 
 ## Repo rules
 
 - Work on the given branch only. No model names in commits, PRs or code.
 - Never edit `data/bank/` by hand; use `tools/keycheck.js apply` or `tools/bank.js unpack`/`pack`.
 - Never hand-edit `meta.json` counts; `tools/meta-counts.js` rebuilds them.
-- The README's inclusion rules apply to anything touched: place-name geography, minor history, dated facts and (in practice sets) non-science are removed, not repaired.
-- Visual questions are skipped: a subagent can't see the figure.
+- The README's inclusion rules apply to anything touched ("Inclusion and duplicate policy"). Dated facts are removed, not repaired. Place-name geography, minor history and non-science are no longer removed for that reason (rules 6 and 7, since November 24, 2026): they stay under Energy, except the Energy trivia rule 8 leaves out. (Until December 20, 2026 this line still said they were removed.)
+- Visual questions are read with their pictures (step 3 under New ingestions). (Until December 20, 2026 this line still said they were skipped.)

@@ -125,9 +125,9 @@
 {"i":40843,"s":"ess","f":"MC","qt":"tossup","n":11,"q":"What planet is known as the Earth’s twin?","a":{"t":"venus","l":"W"},"c":{"W":"venus","X":"mars","Y":"mercury","Z":"pluto"},"pg":4},
 {"i":40845,"s":"math","f":"MC","qt":"tossup","n":12,"q":"Which of the following fractions is the smallest?","a":{"t":"1/9","l":"Z"},"c":{"W":"1/6","X":"1/7","Y":"1/8","Z":"1/9"},"pg":4},
 {"i":40853,"s":"energy","f":"SA","qt":"tossup","n":16,"q":"What type of alternative energy equipment uses the power of the sun to generate electricity?","a":{"t":"Solar panels","ax":["PV panels"]},"pg":5},
-{"i":40855,"s":"ess","f":"MC","qt":"tossup","n":17,"q":"What types of rock form from lava cooling?","a":{"t":"igneous","l":"W"},"c":{"W":"igneous","X":"sedimentary","Y":"metamorphic","Z":"magma"},"pg":1},
+{"i":40855,"s":"ess","f":"MC","qt":"tossup","n":17,"q":"What types of rock form from lava cooling?","a":{"t":"igneous","l":"W"},"c":{"W":"igneous","X":"sedimentary","Y":"metamorphic","Z":"magma"},"pg":6},
 {"i":40859,"s":"phys","f":"SA","qt":"tossup","n":19,"q":"What is the equivalent resistance of three resistors of 3, 7 and 25 ohms connected in series?","a":{"t":"35"},"pg":6},
-{"i":40863,"s":"bio","f":"MC","qt":"tossup","n":21,"q":"Which of the following scientists came up with the law of evolution by natural selection?","a":{"t":"Charles Darwin","l":"Y"},"c":{"W":"James Watson","X":"Gregor Mendel","Y":"Charles Darwin","Z":"Francis Crick"},"pg":1},
+{"i":40863,"s":"bio","f":"MC","qt":"tossup","n":21,"q":"Which of the following scientists came up with the law of evolution by natural selection?","a":{"t":"Charles Darwin","l":"Y"},"c":{"W":"James Watson","X":"Gregor Mendel","Y":"Charles Darwin","Z":"Francis Crick"},"pg":7},
 {"i":40865,"s":"energy","f":"MC","qt":"tossup","n":22,"q":"In which of the following types of alternative energy would you expect electricity to be harvested from water stored behind a dam?","a":{"t":"hydroelectric","l":"Y"},"c":{"W":"wind","X":"solar","Y":"hydroelectric","Z":"nuclear"},"pg":7},
 {"i":40867,"s":"ess","f":"MC","qt":"tossup","n":23,"q":"Which of the following is an instrument used to measure air pressure?","a":{"t":"barometer","l":"Z"},"c":{"W":"anemometer","X":"psychrometer","Y":"thermometer","Z":"barometer"},"pg":8}]},
 {"rl":"Dvhs Round 2","r":2,"u":"https://lebot.djiang.xyz/packets/dvhs-2025/DV%202025%20Round%202.pdf","q":[
@@ -144,7 +144,7 @@
 {"i":40904,"s":"math","f":"MC","qt":"tossup","n":19,"q":"Which of the following is the correct range for the function f(x)=|x|?","a":{"t":"all real numbers greater than or equal to 0","l":"Y"},"c":{"W":"all real numbers","X":"all real numbers greater than 0","Y":"all real numbers greater than or equal to 0","Z":"no solution"},"pg":6},
 {"i":40905,"s":"math","f":"SA","qt":"bonus","n":19,"q":"What is the equation in slope intercept form of a line that passes through the points (2,4) and (3,5)?","a":{"t":"y=x+2"},"pg":7},
 {"i":40907,"s":"phys","f":"SA","qt":"bonus","n":20,"q":"Of the following types of waves identify all that are considered transverse waves: 1) sound 2) electromagnetic 3) P-waves","a":{"t":"2 only"},"pg":7},
-{"i":40908,"s":"chem","f":"MC","qt":"tossup","n":21,"q":"Which of the following is a chemical change?","a":{"t":"fireworks exploding","l":"Z"},"c":{"W":"cracking an egg","X":"melting ice","Y":"crushing a can","Z":"fireworks exploding"},"pg":1}]},
+{"i":40908,"s":"chem","f":"MC","qt":"tossup","n":21,"q":"Which of the following is a chemical change?","a":{"t":"fireworks exploding","l":"Z"},"c":{"W":"cracking an egg","X":"melting ice","Y":"crushing a can","Z":"fireworks exploding"},"pg":7}]},
 {"rl":"Dvhs Bio Supplemental","r":null,"u":"https://lebot.djiang.xyz/packets/dvhs-2025/Bio%20Supplemental.pdf","q":[
 {"i":40915,"s":"bio","f":"MC","qt":"bonus","n":19,"q":"Soham is one of the highest performing Biology students at Dougherty Valley High School. What part of his brain is he most likely using to obtain high test scores on his exams?","a":{"t":"cerebrum","l":"Y"},"c":{"W":"cerebellum","X":"medulla oblongata","Y":"cerebrum","Z":"gluteus maximus"},"pg":1},
 {"i":40916,"s":"bio","f":"MC","qt":"tossup","n":19,"q":"Which of the following phyla contains sea urchin and star fish?","a":{"t":"echinodermata","l":"X"},"c":{"W":"annelida","X":"echinodermata","Y":"porifera","Z":"cnideria"},"pg":1},
@@ -197,9 +197,8 @@
 {"rl":"Dvhs Round 8","r":8,"u":"https://lebot.djiang.xyz/packets/dvhs-2025/Round%208%20Supplemental.pdf","q":[
 {"i":41075,"s":"ess","f":"MC","qt":"bonus","n":21,"q":"Which part of the US experiences diurnal tides?","a":{"t":"Gulf of Mexico","l":"Y"},"c":{"W":"East Coast","X":"West coast","Y":"Gulf of Mexico","Z":"no part of the US"},"pg":1}]},
 {"rl":"DV 2025 Round 2","r":2,"u":"https://lebot.djiang.xyz/packets/dvhs-2025/DV%202025%20Round%202.pdf","q":[
-{"i":45081,"s":"bio","f":"MC","qt":"bonus","n":16,"q":"Which of the following would describe what happens when an animal cell is placed in a hypotonic solution?","a":{"t":"it will burst","l":"Z"},"c":{"W":"it will shrivel","X":"it will plasmolyze","Y":"it will become turgid","Z":"it will burst"},"pg":6}]},
-{"rl":"DV 2025 Round 2","r":2,"u":"https://drive.google.com/drive/folders/1Lhh-LG0yCRYQiQO5dat6eZWUadAxoTWA","q":[
-{"i":71147,"s":"math","f":"SA","qt":"tossup","n":7,"q":"What number is 150% of 20?","a":{"t":"30"}}]},
+{"i":45081,"s":"bio","f":"MC","qt":"bonus","n":16,"q":"Which of the following would describe what happens when an animal cell is placed in a hypotonic solution?","a":{"t":"it will burst","l":"Z"},"c":{"W":"it will shrivel","X":"it will plasmolyze","Y":"it will become turgid","Z":"it will burst"},"pg":6},
+{"i":71147,"s":"math","f":"SA","qt":"tossup","n":7,"q":"What number is 150% of 20?","a":{"t":"30"},"pg":3}]},
 {"rl":"Bio Supplemental","r":null,"u":"https://lebot.djiang.xyz/packets/dvhs-2025/Bio%20Supplemental.pdf","q":[
 {"i":96108,"s":"bio","f":"MC","qt":"tossup","n":19,"q":"Which of the following tools is used by scientists to replicate many copies of the same DNA fragment?","c":{"W":"Gel electrophoresis","X":"Sanger sequencing","Y":"Western blotting","Z":"Polymerase chain reaction"},"a":{"t":"Polymerase chain reaction","l":"Z"},"pg":4}]}
 ]

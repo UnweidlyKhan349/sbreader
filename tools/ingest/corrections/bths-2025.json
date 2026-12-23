@@ -22,7 +22,7 @@
 {"i":43570,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":10,"q":"Which of the following RNA codons signals a ribosome to stop protein translation?","c":true,"c.W":"UUC","c.X":"UGU","c.Y":"AGU","c.Z":"UAA","a":true,"a.t":"UAA","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":43571,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43572,"m":17},
-{"i":43573,"m":18},
+{"i":43573,"m":18,"set":{"q":"√154 lies between the consecutive integers A and B. What is the sum of A and B?"}},
 {"i":43574,"m":19},
 {"i":43575,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43576,"m":21},
@@ -44,10 +44,7 @@
 {"i":43592,"m":35,"set":{"a.t":"MAXWELL-BOLTZMANN DISTRIBUTION LAW","a.ax":["Maxwell-Boltzmann distribution","Maxwell-Boltzmann"]}}],
 [
 {"i":43593,"m":0},
-{"i":43594,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":73694,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":1,"q":"If a + b = 14 and 1/a + 1/b = 4, what is the value of a^2 + b^2?","a":true,"a.t":"189"},"order":["s","f","qt","n","q","a"]}],
-[
+{"i":43594,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43595,"m":2,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43596,"m":3,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43597,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -57,7 +54,7 @@
 {"i":43601,"m":8,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43602,"m":9,"set":{"f":"SA","a.ax":["Graham's law of effusion"]}},
 {"i":43603,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":43604,"m":11},
+{"i":43604,"m":11,"set":{"q":"If a + b = 14 and the sum of the reciprocals of a and b is 4, what is the value of a^2 + b^2?"}},
 {"i":43605,"m":12,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43606,"m":13},
 {"i":43607,"m":14,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -68,6 +65,7 @@
 {"i":43612,"m":19,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43613,"m":20,"set":{"q":"Find the radius and center, respectively, of the circle with the equation x^2+y^2 -12x+4y + 15 = 0"}},
 {"i":43615,"m":22,"set":{"q":"Which problem in astronomy conflicts the assumption of an infinite number of stars with the darkness of the night sky, implying the universe had a beginning?"}},
+{"i":43614,"m":21,"set":{"q":"In a class of 9 students, how many different ways can a teacher split the students into 3 groups of 3, with each group assigned a different project?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43616,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43617,"m":24,"set":{"q":"Which of the following is not a scalar?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45178,"m":25,"set":{"a.t":"It is equal to the work done by an external force to bring them to their current positions"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -89,10 +87,8 @@
 {"i":43633,"m":41,"set":{"q":"What is the derivative of e^(x^2)?","a.ac":["2xe^(x^2)"]}}],
 [
 {"i":43634,"m":0},
-{"i":43635,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
-{"i":45179,"m":159,"set":{"a.t":"The electric field can be zero on the x axis at finite points not between the charges."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":43635,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":45179,"m":2,"set":{"a.t":"The electric field can be zero on the x axis at finite points not between the charges."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43636,"m":3,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43637,"m":4,"set":{"a.t":"CARTILAGE","a.ac":["FIBROCARTILAGE"]}},
 {"i":43638,"m":5,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -133,10 +129,8 @@
 {"i":85339,"m":23,"set":{"n":null,"c.Y":"W minus boson, wavy line","a.t":"W minus boson, wavy line","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":43674,"m":0,"set":{"a.ax":["2:1"]}},
-{"i":43675,"m":1,"set":{"a.ac":["EFE","field equations","Einstein’s equations"]}}],
-[
-{"i":43676,"m":2}],
-[
+{"i":43675,"m":1,"set":{"a.ac":["EFE","field equations","Einstein’s equations"]}},
+{"i":43676,"m":2},
 {"i":43677,"m":3,"set":{"a.ax":["2, 3, 4","ALL BUT 1"]}},
 {"i":43678,"m":4},
 {"i":43679,"m":5,"set":{"c.Y":"Silver ions are reduced","c.Z":"Silver ions are oxidized","a.t":"Silver ions are reduced"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -170,10 +164,8 @@
 {"i":43704,"m":32},
 {"i":43705,"m":33,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43706,"m":34},
-{"i":43707,"m":35,"set":{"c.W":"[-7,4]","a.t":"[-23,29]","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
-[
-{"i":43708,"m":36,"set":{"q":"Given that the golden ratio equals (1+√5)/2, compute the golden ratio raised to the 6th power.","a.t":"9 + 4√5","a.rj":["9-4√5"]}}],
-[
+{"i":43707,"m":35,"set":{"c.W":"[-7,4]","a.t":"[-23,29]","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
+{"i":43708,"m":36,"set":{"q":"Given that the golden ratio equals (1+√5)/2, compute the golden ratio raised to the 6th power.","a.t":"9 + 4√5","a.rj":["9-4√5"]}},
 {"i":43709,"m":37,"set":{"s":"energy"}},
 {"i":43710,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43711,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -219,8 +211,7 @@
 {"i":43746,"m":35},
 {"i":43747,"m":36,"set":{"a.ax":["atomic hydrogen"]}},
 {"i":43748,"m":37,"set":{"a.ac":["chromatic distortion","color fringing","spherochromatism","purple fringing"]}},
-{"i":43749,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":21,"q":"Which of the following types of organisms are not classified as embryophytes?","c":true,"c.W":"Algae","c.X":"Ferns","c.Y":"Mosses","c.Z":"Trees","a":true,"a.t":"Algae","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
-[
+{"i":43749,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":21,"q":"Which of the following types of organisms are not classified as embryophytes?","c":true,"c.W":"Algae","c.X":"Ferns","c.Y":"Mosses","c.Z":"Trees","a":true,"a.t":"Algae","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":43750,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":21,"q":"Some mammals are classified as eutherian. In eutherian mammals, what organ is developed in the uterus of a pregnant female?","a":true,"a.t":"PLACENTA","a.ac":["PLACENTAE"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":43751,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -264,5 +255,7 @@
 {"i":43787,"m":36,"set":{"a.ax":["V"]}},
 {"i":43788,"m":37,"set":{"a.ax":["L-cysteine"]}},
 {"i":43789,"m":38,"set":{"q":"What is the name of the formula used for estimating the number of civilisations in the Milky Way capable of radio communication at a given instant?"}},
-{"i":43790,"m":39}]
+{"i":43790,"m":39}],
+[
+{"i":1869,"m":9,"set":{"q":"A seismometer 120 degrees away from an earthquake's epicenter will not detect any direct P waves. What process causes this to occur?"}}]
 ]

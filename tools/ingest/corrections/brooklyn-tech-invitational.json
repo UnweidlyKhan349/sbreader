@@ -10,6 +10,7 @@
 {"i":52655,"m":7,"set":{"a.t":"√13"}},
 {"i":52656,"m":8,"set":{"a.ax":["compressional wave"]}},
 {"i":52658,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":52657,"m":9,"set":{"q":"A seismometer 120 degrees away from an earthquake's epicenter will not detect any direct P waves. What process causes this to occur?"}},
 {"i":52659,"m":11,"set":{"a.ax":["1 in 128"]}},
 {"i":52660,"m":12,"set":{"a.t":"High pressure and low temperature","a.l":"W"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":52661,"m":13,"set":{"q":"Identify all of the following 4 molecules that are INSOLUBLE in water. 1. Sodium Chloride 2. Ammonium Hydroxide 3. Barium Sulfate 4. Iron (II) Nitrate"}},
@@ -137,9 +138,8 @@
 {"i":52780,"m":131,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":52781,"m":132,"set":{"a.ax":["parabola","a parabola"]}},
 {"i":52782,"m":133},
-{"i":52783,"m":134}],
-[
-{"i":74091,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":1,"q":"EVIL King Henry really wants to have a boy. He will have five children, each with an equal chance of being a boy or a girl. What are the chances he will have exactly one boy?","a":true,"a.t":"5/32"},"order":["s","f","qt","n","q","a"]}],
+{"i":52783,"m":134},
+{"i":74091,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":1,"q":"King Henry really wants to have a boy. He will have five children, each with an equal chance of being a boy or a girl. What are the chances he will have exactly one boy?","a":true,"a.t":"5/32"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":52784,"m":135,"set":{"q":"By name or number, identify all of the following five clades that did NOT come about during the Cambrian explosion. 1. Eutherians 2. Tunicates 3. Reptiles 4. Gastropods 5. Crustaceans"}},
 {"i":52785,"m":136},
@@ -228,7 +228,7 @@
 {"i":52867,"m":218,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":52868,"m":219},
 {"i":52869,"m":220,"set":{"q":"FAD+ converts the amino acid tryptophan to which of the following B vitamins?","c":true,"c.W":"cobalamin","c.X":"thiamine","c.Y":"riboflavin","c.Z":"niacin","a.t":"niacin","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
-{"i":52870,"m":221,"set":{"a.ac":["vitamin B9, folacin","vitamin b9"],"a.ax":["folic acid"]},"sub":{"a":["t","ac","ax","rj"]}},
+{"i":52870,"m":221,"set":{"a.ac":["vitamin B9, folacin","vitamin b9"]}},
 {"i":52871,"m":222},
 {"i":52872,"m":223,"set":{"q":"A penguin is thrown vertically upward. Consider two equal intervals of DISPLACEMENT: one from position 0 to position 1, and one from position 1 to position 2, which is higher up. During which interval is the change in velocity the greatest?","c":true,"c.W":"The change in velocity during both intervals is the same","c.X":"From position 0 to position 1","c.Y":"From position 1 to position 2","c.Z":"Depends on the initial velocity","a.t":"From position 1 to position 2","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":52873,"m":224},
@@ -321,8 +321,9 @@
 {"i":52958,"m":309},
 {"i":52959,"m":310,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":52961,"m":312},
+{"i":52960,"m":311,"set":{"q":"Dr. Brickman in New York City notices Star Lemma in a catalog and finds the declination of Lemma to be -55.3 degrees. The latitude of New York City is 40.7 degrees north. In degrees, what is the greatest altitude Star Lemma ever reaches there, with a negative number meaning below the horizon?","a.t":"-6"}},
 {"i":52962,"m":313,"set":{"a.ax":["choanoflagellida"]}},
-{"i":52963,"m":314,"set":{"a.ax":["-1/3 e","-1/3","-e/3"]},"sub":{"a":["t","ax","rj"]}},
+{"i":52963,"m":314,"set":{"a.t":"-1/3 e","a.ac":["NEGATIVE 1/3e"],"a.ax":["-1/3","-e/3"]},"sub":{"a":["t","ac","ax","rj"]}},
 {"i":52964,"m":315,"set":{"a.t":"Reduced Planck constant","a.ac":["h-bar"],"a.rj":["Planck’s constant"]}},
 {"i":52965,"m":316},
 {"i":52966,"m":317,"set":{"a.t":"(2ln2 + 1)/4","a.ax":["(ln(4) + 1)/4","ln(√2) + 1/4"]}}],
@@ -374,7 +375,5 @@
 {"i":53011,"m":363,"set":{"q":"Compute the shortest distance between the graph of x^2+y^2=1 and y=√(45-6x)"}},
 {"i":74521,"m":358,"set":{"n":1,"c.Z":"Lysing of the sample cells"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":85443,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":null,"q":"What is the FULL electron configuration of an atom of Rubidium in the ground state?","a":true,"a.t":"1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 3d^10 4p^6 5s^1"},"order":["s","f","qt","n","q","a"]}],
-[
-{"i":85451,"m":337,"set":{"n":null,"q":"A researcher flies with a pilot to study how temperature changes with altitude. As the plane passes through the troposphere, lower stratosphere, and finally upper stratosphere, match the following three options to how the temperature in each layer changes: 1) Increases; 2) Decreases; 3) Remains Constant.","a.t":"2, 3, 1"},"del":["a.rj"]}]
+{"i":85443,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":null,"q":"What is the FULL electron configuration of an atom of Rubidium in the ground state?","a":true,"a.t":"1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 3d^10 4p^6 5s^1"},"order":["s","f","qt","n","q","a"]}]
 ]

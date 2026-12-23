@@ -200,13 +200,9 @@
 [
 {"i":96279,"m":0,"set":{"n":36},"sub":{"a":["t","l"]}}],
 [
-{"i":93165,"m":0,"set":{"n":37,"a.t":"SKIN"}}],
-[
 {"i":96280,"m":0,"set":{"n":38},"sub":{"a":["t","l"]}}],
 [
 {"i":96281,"m":0,"set":{"n":39},"sub":{"a":["t","l"]}}],
-[
-{"i":93166,"m":0,"set":{"n":40},"sub":{"a":["t","l"]}}],
 [
 {"i":93168,"m":0,"set":{"n":42},"sub":{"a":["t","l"]}}],
 [
@@ -251,8 +247,6 @@
 {"i":96287,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
 {"i":96288,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
-[
-{"i":96289,"m":0,"set":{"n":5},"sub":{"a":["t","l"]}}],
 [
 {"i":93185,"m":0,"set":{"n":6,"q":"Order the following noble gases in order of highest to lowest abundance in Earth's atmosphere: helium, argon, neon, xenon.","a.t":"ARGON, NEON, HELIUM, XENON","a.ax":["Ar, Ne, He, Xe"]}}],
 [
@@ -316,7 +310,7 @@
 [
 {"i":93211,"m":0,"set":{"n":3,"q":"The graph of r = 3sec(θ) is a:"},"sub":{"a":["t","l"]}}],
 [
-{"i":96308,"m":0,"set":{"n":4,"q":"What is the area of the region bounded by y equals x squared and y equals x?"},"sub":{"a":["t","l"]}}],
+{"i":96308,"m":0,"set":{"n":4,"q":"What is the area of the region bounded by y = x^2 and y = x?"},"sub":{"a":["t","l"]}}],
 [
 {"i":93212,"m":0,"set":{"n":5,"a.t":"102200"}}],
 [
@@ -368,8 +362,6 @@
 [
 {"i":93235,"m":0,"set":{"n":30,"q":"Convert 2π radians into degrees.","a.ax":["360 DEGREES"]}}],
 [
-{"i":93236,"m":0,"set":{"n":31,"c.W":"(e^x - e^(-x)) / 2","c.X":"(e^x + e^(-x)) / 2","c.Y":"2 / (e^x + e^(-x))","c.Z":"2 / (e^x - e^(-x))","a.t":"(e^x - e^(-x)) / 2"},"sub":{"a":["t","l"]}}],
-[
 {"i":96311,"m":0,"set":{"n":32}}],
 [
 {"i":96312,"m":0,"set":{"n":33,"q":"Simplify the following fractional radicand to an expression that has the lowest whole number radicand: 1296^(1/4)"}}],
@@ -390,7 +382,7 @@
 [
 {"i":93241,"m":0,"set":{"n":41}}],
 [
-{"i":93242,"m":0,"set":{"n":42}}],
+{"i":93242,"m":0,"set":{"n":42,"q":"Evaluate √(6 × 7 × 8 × 9 + 1)."}}],
 [
 {"i":93243,"m":0,"set":{"n":43,"q":"Given that x < 5, simplify √(x^2 - 10x + 25) as much as possible.","a.t":"-x + 5"}}],
 [
@@ -418,7 +410,7 @@
 [
 {"i":93255,"m":0,"set":{"n":55}}],
 [
-{"i":93256,"m":0,"set":{"n":56,"a.t":"∛(x^2)","a.ac":["CUBE ROOT OF x^2"],"a.ax":["x^(2/3)"]}}],
+{"i":93256,"m":0,"set":{"n":56,"q":"Simplify the following, giving your answer in simplest radical form: (x^6)^(1/9)","a.t":"∛(x^2)","a.ac":["CUBE ROOT OF x^2"],"a.ax":["x^(2/3)"]}}],
 [
 {"i":96316,"m":0,"set":{"n":57,"q":"Solve the following equation for all real values of x: x^2 - 2x - 8 = 0","a.t":"4 AND -2","a.ax":["x=4 or x=-2"]}}],
 [
@@ -438,7 +430,7 @@
 [
 {"i":93262,"m":0,"set":{"n":65}}],
 [
-{"i":93263,"m":0,"set":{"n":66,"q":"Evaluate the limit of sine of x over x as x approaches 0."},"sub":{"a":["t","l"]}}],
+{"i":93263,"m":0,"set":{"n":66,"q":"Evaluate the limit of (sin x)/x as x approaches 0."},"sub":{"a":["t","l"]}}],
 [
 {"i":93264,"m":0,"set":{"n":67}}],
 [
@@ -474,11 +466,11 @@
 [
 {"i":93280,"m":0,"set":{"n":83,"c.W":"8 / √π","c.X":"4√π","c.Y":"4 * π","c.Z":"8√π","a.t":"8√π"},"sub":{"a":["t","l"]}}],
 [
-{"i":93281,"m":0,"set":{"n":84},"sub":{"a":["t","l"]}}],
+{"i":93281,"m":0,"set":{"n":84,"q":"How many distinct roots does the equation x^3 - 4x^2 + 4x have?"},"sub":{"a":["t","l"]}}],
 [
 {"i":96319,"m":0,"set":{"n":85,"q":"Find the slope of the tangent line to the graph y = x^4-3x at x = 1."}}],
 [
-{"i":93282,"m":0,"set":{"n":86},"sub":{"a":["t","l"]}}],
+{"i":93282,"m":0,"set":{"n":86,"q":"In which of the following intervals does sin 75° lie in?"},"sub":{"a":["t","l"]}}],
 [
 {"i":93283,"m":0,"set":{"n":87}}],
 [
@@ -494,7 +486,7 @@
 [
 {"i":93289,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
-{"i":93290,"m":0,"set":{"n":7},"sub":{"a":["t","l"]}}],
+{"i":93290,"m":0,"set":{"n":7,"c.W":"low speeds to v, high speeds to √v","c.X":"low speeds to √v, high speeds to v^2","c.Y":"low speeds to v, high speeds to v^2","c.Z":"low speeds to v^2, high speeds to v","a.t":"low speeds to v, high speeds to v^2"},"sub":{"a":["t","l"]}}],
 [
 {"i":93291,"m":0,"set":{"n":8,"a.t":"WEIGHT AND DRAG","a.ax":["GRAVITY AND AIR RESISTANCE","WEIGHT AND AIR RESISTANCE","GRAVITY AND DRAG","gravity and drag force","gravitational force and air resistance","weight and drag force"]}}],
 [
@@ -546,11 +538,11 @@
 [
 {"i":93315,"m":0,"set":{"n":33},"sub":{"a":["t","l"]}}],
 [
-{"i":93316,"m":0,"set":{"n":34,"q":"What is Brewster’s angle for light in a vacuum that is incident upon a material with an index of refraction of the square root of 3?","a.ac":["60"],"a.ax":["60 DEGREES","pi/3"]}}],
+{"i":93316,"m":0,"set":{"n":34,"q":"What is Brewster’s angle for light in a vacuum that is incident upon a material with an index of refraction of √3?","a.ac":["60"],"a.ax":["60 DEGREES","pi/3"]}}],
 [
 {"i":93317,"m":0,"set":{"n":35},"sub":{"a":["t","l"]}}],
 [
-{"i":93318,"m":0,"set":{"n":36,"c.X":"is reduced by a factor of the square root of 2","c.Y":"is reduced by a factor of the square root of 3"},"sub":{"a":["t","l"]}}],
+{"i":93318,"m":0,"set":{"n":36,"c.X":"is reduced by a factor of √2","c.Y":"is reduced by a factor of √3"},"sub":{"a":["t","l"]}}],
 [
 {"i":93319,"m":0,"set":{"n":37}}],
 [
@@ -708,7 +700,7 @@
 [
 {"i":93392,"m":0,"set":{"n":114},"sub":{"a":["t","l"]}}],
 [
-{"i":93393,"m":0,"set":{"n":115,"a.t":"TAU AND TAU NEUTRINO","a.ac":["TAU LEPTON AND TAU NEUTRINO"],"a.ax":["tauon and tau neutrino","tau and its neutrino"]}}],
+{"i":93393,"m":0,"set":{"n":115,"a.ac":["TAU AND TAU NEUTRINO"],"a.ax":["tauon and tau neutrino","tau and its neutrino"]}}],
 [
 {"i":93394,"m":0,"set":{"n":116,"a.t":"AMPÈRE'S LAW","a.ac":["AMPERE'S LAW"],"a.ax":["BIOT-SAVART LAW"]}}],
 [
@@ -1072,7 +1064,7 @@
 [
 {"i":93570,"m":0,"set":{"n":297},"sub":{"a":["t","l"]}}],
 [
-{"i":93571,"m":0,"set":{"n":298,"a.t":"FIRST CLASS","a.ac":["CLASS ONE"],"a.ax":["CLASS 1","FIRST-CLASS LEVER"]}}],
+{"i":93571,"m":0,"set":{"n":298,"q":"Mr. Maine is trying to lift a rock with a lever. If he puts the fulcrum of his lever between himself and the rock, what is the class of the lever?","a.ac":["FIRST CLASS"],"a.ax":["CLASS 1","FIRST-CLASS LEVER"]}}],
 [
 {"i":93572,"m":0,"set":{"n":299},"sub":{"a":["t","l"]}}],
 [
@@ -1158,7 +1150,7 @@
 [
 {"i":93613,"m":0,"set":{"n":340}}],
 [
-{"i":93614,"m":0,"set":{"n":341,"a.t":"10","a.ac":["10 °API"],"a.ax":["10 DEGREES API","10 degrees"]}}],
+{"i":93614,"m":0,"set":{"n":341,"a.ac":["10"],"a.ax":["10 DEGREES API","10 degrees"]}}],
 [
 {"i":93615,"m":0,"set":{"n":342,"a.t":"141.5/SG - 131.5","a.ax":["141.5/specific gravity-131.5"]}}],
 [
@@ -1356,7 +1348,7 @@
 [
 {"i":93704,"m":0,"set":{"n":439},"sub":{"a":["t","l"]}}],
 [
-{"i":93705,"m":0,"set":{"n":440,"a.t":"2 AND 4","a.ax":["NON-VISCOUS AND INCOMPRESSIBLE","2, 4","inviscid and incompressible"]}}],
+{"i":93705,"m":0,"set":{"n":440,"a.t":"2 AND 4","a.ac":["NON-VISCOUS AND INCOMPRESSIBLE"],"a.ax":["2, 4","inviscid and incompressible"]}}],
 [
 {"i":93706,"m":0,"set":{"n":441,"a.t":"It must change linearly along the path."},"sub":{"a":["t","l"]}}],
 [
@@ -1390,9 +1382,11 @@
 [
 {"i":93721,"m":0,"set":{"n":456,"a.ax":["KIRCHHOFF","gustav robert kirchhoff"]}}],
 [
-{"i":93722,"m":0,"set":{"n":457,"a.t":"CONSERVATION OF CHARGE","a.ax":["THE LAW OF CONSERVATION OF ELECTRIC CHARGE","CHARGE CONSERVATION"]}}],
+{"i":93722,"m":0,"set":{"n":457,"a.ac":["CONSERVATION OF CHARGE"],"a.ax":["THE LAW OF CONSERVATION OF ELECTRIC CHARGE","CHARGE CONSERVATION"]}}],
 [
-{"i":93725,"m":0,"set":{"n":460,"q":"Who was awarded the first Nobel Prize in Physics, for his discovery of X-rays?","a.t":"WILHELM RÖNTGEN","a.ax":["ROENTGEN","RÖNTGEN","WILHELM CONRAD ROENTGEN","wilhelm roentgen"]}}],
+{"i":93723,"m":0,"set":{"f":"SA","n":458,"q":"The Sun is a white star. Why does it appear yellow when seen from the Earth?","a.t":"RAYLEIGH SCATTERING REMOVES THE SHORTER (BLUE) WAVELENGTHS FROM ITS DIRECT LIGHT","a.ac":["RAYLEIGH SCATTERING","BLUE LIGHT IS SCATTERED"],"a.ax":["BLUE LIGHT IS SCATTERED AWAY","SCATTERING OF BLUE LIGHT","THE ATMOSPHERE SCATTERS BLUE LIGHT"]},"del":["c","c.W","c.X","c.Y","c.Z"]}],
+[
+{"i":93725,"m":0,"set":{"n":460,"q":"Who was awarded the first Nobel Prize in Physics, for his discovery of X-rays?","a.t":"WILHELM CONRAD RÖNTGEN","a.ac":["WILHELM RÖNTGEN"],"a.ax":["ROENTGEN","RÖNTGEN","WILHELM CONRAD ROENTGEN","wilhelm roentgen"]}}],
 [
 {"i":93726,"m":0,"set":{"n":461,"a.ax":["SOFT, HARD","soft x-rays and hard x-rays"]}}],
 [
@@ -1564,7 +1558,7 @@
 [
 {"i":93809,"m":0,"set":{"n":546},"sub":{"a":["t","l"]}}],
 [
-{"i":93810,"m":0,"set":{"n":547,"a.t":"256 TIMES","a.ac":["IT INCREASES BY A FACTOR OF 256"],"a.ax":["256"]}}],
+{"i":93810,"m":0,"set":{"n":547,"a.ac":["256 TIMES"],"a.ax":["256"]}}],
 [
 {"i":93811,"m":0,"set":{"n":548},"sub":{"a":["t","l"]}}],
 [
@@ -1602,7 +1596,7 @@
 [
 {"i":93828,"m":0,"set":{"n":565,"a.ax":["state quantity"]}}],
 [
-{"i":93829,"m":0,"set":{"n":566,"a.t":"ZERO","a.ac":["BOTH ARE STATIONARY"],"a.ax":["0","BOTH ZERO","STATIONARY","0 m/s","at rest"]}}],
+{"i":93829,"m":0,"set":{"n":566,"a.ac":["ZERO"],"a.ax":["0","BOTH ZERO","STATIONARY","0 m/s","at rest"]}}],
 [
 {"i":93830,"m":0,"set":{"n":567,"a.ax":["MOMENTUM AND KINETIC ENERGY"]}}],
 [
@@ -1628,7 +1622,7 @@
 [
 {"i":93840,"m":0,"set":{"n":578},"sub":{"a":["t","l"]}}],
 [
-{"i":93841,"m":0,"set":{"n":579,"q":"If a proton, with charge 1.6 × 10^-19 Coulombs, travels for 0.50 meters in the direction of an electric field with magnitude 80,000 Newtons per Coulomb, what is the change in its voltage?","a.t":"-40,000 VOLTS","a.ac":["40,000 VOLTS"],"a.ax":["A DECREASE OF 40,000 VOLTS"]}}],
+{"i":93841,"m":0,"set":{"n":579,"q":"If a proton, with charge 1.6 × 10^-19 Coulombs, travels for 0.50 meters in the direction of an electric field with magnitude 80,000 Newtons per Coulomb, what is the change in its voltage?","a.t":"-40,000 VOLTS","a.ax":["A DECREASE OF 40,000 VOLTS"]}}],
 [
 {"i":93842,"m":0,"set":{"n":580,"a.ax":["1600"]}}],
 [
@@ -1686,7 +1680,7 @@
 [
 {"i":93869,"m":0,"set":{"n":607},"sub":{"a":["t","l"]}}],
 [
-{"i":93870,"m":0,"set":{"n":608,"a.t":"SUPERCONDUCTING QUANTUM INTERFERENCE DEVICES; THEY MEASURE MAGNETIC FIELDS","a.ax":["SUPERCONDUCTING QUANTUM INTERFERENCE DEVICE, MAGNETIC FIELDS"]}}],
+{"i":93870,"m":0,"set":{"n":608,"a.t":"SUPERCONDUCTING QUANTUM INTERFERENCE DEVICES; MAGNETIC FIELDS","a.ac":["SUPERCONDUCTING QUANTUM INTERFERENCE DEVICES; THEY MEASURE MAGNETIC FIELDS"],"a.ax":["SUPERCONDUCTING QUANTUM INTERFERENCE DEVICE, MAGNETIC FIELDS"]}}],
 [
 {"i":96341,"m":0,"set":{"n":609,"a.ax":["electron holes","positive holes"]}}],
 [
@@ -1762,7 +1756,7 @@
 [
 {"i":96345,"m":0,"set":{"n":645},"sub":{"a":["t","l"]}}],
 [
-{"i":93903,"m":0,"set":{"n":646,"q":"This device, described by Hero of Alexandria in the first century AD, consists of a flask with two twisted protruding tubes. When water in the flask is boiled, the steam exits through the two tubes, creating torque that rotates the flask."},"sub":{"a":["t","l"]}}],
+{"i":93903,"m":0,"set":{"n":646,"q":"This device, described in the first century AD, consists of a flask with two twisted protruding tubes. When water in the flask is boiled, the steam exits through the two tubes, creating torque that rotates the flask."},"sub":{"a":["t","l"]}}],
 [
 {"i":93904,"m":0,"set":{"n":647,"q":"If 1.00 × 10^2 calories of heat are added to a system, how many joules of heat are added?","a.ax":["419","418.6"]}}],
 [
@@ -1932,7 +1926,7 @@
 [
 {"i":93983,"m":0,"set":{"n":731,"q":"Bremsstrahlung is common in this phase of matter, due to the presence of free electrons that constantly collide with ions. What phase is it?"}}],
 [
-{"i":93984,"m":0,"set":{"n":732,"q":"Although plasmas were named by Irving Langmuir, they were first identified in 1879 by this scientist, in an eponymous cathode ray tube. Who was he?","a.t":"WILLIAM CROOKES","a.ac":["SIR WILLIAM CROOKES"],"a.ax":["CROOKES"]}}],
+{"i":93984,"m":0,"set":{"n":732,"q":"Although plasmas were named by Irving Langmuir, they were first identified in 1879 by this scientist, in an eponymous cathode ray tube. Who was he?","a.ac":["WILLIAM CROOKES"],"a.ax":["CROOKES"]}}],
 [
 {"i":93985,"m":0,"set":{"n":733},"sub":{"a":["t","l"]}}],
 [
@@ -2018,7 +2012,7 @@
 [
 {"i":94025,"m":0,"set":{"n":775},"sub":{"a":["t","l"]}}],
 [
-{"i":94026,"m":0,"set":{"n":776,"q":"This British physicist demonstrated the equivalence between heat and other forms of energy with an experiment involving a thermal insulator in which water was spun by a paddle connected to weights on a pulley system. Who was he?","a.t":"JAMES PRESCOTT JOULE","a.ac":["JOULE"]}}],
+{"i":94026,"m":0,"set":{"n":776,"q":"This British physicist demonstrated the equivalence between heat and other forms of energy with an experiment involving a thermal insulator in which water was spun by a paddle connected to weights on a pulley system. Who was he?","a.ac":["JAMES PRESCOTT JOULE"]}}],
 [
 {"i":94027,"m":0,"set":{"n":777},"sub":{"a":["t","l"]}}],
 [
@@ -2038,7 +2032,7 @@
 [
 {"i":94035,"m":0,"set":{"n":785,"a.ax":["10^6 JOULES"]}}],
 [
-{"i":94036,"m":0,"set":{"n":786,"a.t":"2,450,000 JOULES","a.ac":["2,500,000 JOULES","2.5 MEGAJOULES"],"a.ax":["2.45 MEGAJOULES"]}}],
+{"i":94036,"m":0,"set":{"n":786,"a.ac":["2,450,000 JOULES","2.5 MEGAJOULES"],"a.ax":["2.45 MEGAJOULES"]}}],
 [
 {"i":94037,"m":0,"set":{"n":787,"a.ax":["2385"]}}],
 [
@@ -2066,7 +2060,7 @@
 [
 {"i":94048,"m":0,"set":{"n":799,"q":"In 1986, Heinrich Rohrer and Gerd Binnig shared the Nobel Prize in Physics for designing this microscope, which used electron tunneling to produce images with a resolution of two angstroms. What is it?","a.ax":["STM","scanning tunnelling microscope"]}}],
 [
-{"i":94049,"m":0,"set":{"n":800},"sub":{"a":["t","l"]}}],
+{"i":94049,"m":0,"set":{"n":800,"q":"Which of the following CANNOT be a set of allowed quantum numbers for an electron, given in the order n, l, m_l, m_s?"},"sub":{"a":["t","l"]}}],
 [
 {"i":94050,"m":0,"set":{"n":801}}],
 [
@@ -2202,7 +2196,7 @@
 [
 {"i":94115,"m":0,"set":{"n":868},"sub":{"a":["t","l"]}}],
 [
-{"i":94116,"m":0,"set":{"n":869,"a.t":"CONVENTIONAL CURRENT","a.ac":["CONVENTIONAL CURRENT FLOW"]}}],
+{"i":94116,"m":0,"set":{"n":869,"a.ac":["CONVENTIONAL CURRENT"]}}],
 [
 {"i":94117,"m":0,"set":{"n":870},"sub":{"a":["t","l"]}}],
 [
@@ -2244,7 +2238,7 @@
 [
 {"i":94135,"m":0,"set":{"n":889},"sub":{"a":["t","l"]}}],
 [
-{"i":94136,"m":0,"set":{"n":890,"q":"According to this theory, the laws of physics have the same form in all inertial reference frames and light propagates through empty space with a definite speed independent of the speed of the source or observer. What is the theory?","a.t":"SPECIAL RELATIVITY","a.ac":["EINSTEIN'S SPECIAL THEORY OF RELATIVITY"],"a.ax":["SPECIAL THEORY OF RELATIVITY"]}}],
+{"i":94136,"m":0,"set":{"n":890,"q":"According to this theory, the laws of physics have the same form in all inertial reference frames and light propagates through empty space with a definite speed independent of the speed of the source or observer. What is the theory?","a.ac":["SPECIAL RELATIVITY"],"a.ax":["SPECIAL THEORY OF RELATIVITY"]}}],
 [
 {"i":94137,"m":0,"set":{"n":891},"sub":{"a":["t","l"]}}],
 [
@@ -2310,7 +2304,7 @@
 [
 {"i":94169,"m":0,"set":{"n":923,"a.t":"(√5/3)c","a.ax":["0.745c","√5/3 C","√5 * C / 3"]}}],
 [
-{"i":94170,"m":0,"set":{"n":924,"q":"The reciprocal of the square root of the quantity mu naught times epsilon naught, where mu naught and epsilon naught are the permeability and permittivity of free space, respectively, is equal to what?","a.ac":["C","3 × 10^8 M/S"],"a.ax":["speed of light in vacuum"]}}],
+{"i":94170,"m":0,"set":{"n":924,"q":"The reciprocal of √(μ_0 ε_0), where μ_0 and ε_0 are the permeability and permittivity of free space, respectively, is equal to what?","a.ac":["C","3 × 10^8 M/S"],"a.ax":["speed of light in vacuum"]}}],
 [
 {"i":94171,"m":0,"set":{"n":925},"sub":{"a":["t","l"]}}],
 [
@@ -2396,7 +2390,7 @@
 [
 {"i":94211,"m":0,"set":{"n":966},"sub":{"a":["t","l"]}}],
 [
-{"i":94212,"m":0,"set":{"n":967,"a.t":"-20 VOLTS","a.ac":["20 VOLTS"],"a.ax":["A DECREASE OF 20 VOLTS"]}}],
+{"i":94212,"m":0,"set":{"n":967,"a.t":"-20 VOLTS","a.ax":["A DECREASE OF 20 VOLTS"]}}],
 [
 {"i":94213,"m":0,"set":{"n":968},"sub":{"a":["t","l"]}}],
 [
@@ -2652,7 +2646,7 @@
 [
 {"i":94334,"m":0,"set":{"n":1095,"c.Z":"1/(c * M)"},"sub":{"a":["t","l"]}}],
 [
-{"i":94335,"m":0,"set":{"n":1096,"q":"This rule states that the heat capacity of an object depends primarily on how many atoms the object contains, and that two objects with the same number of atoms will have similar heat capacities. What is it?","a.t":"DULONG-PETIT LAW","a.ac":["RULE OF DULONG AND PETIT"],"a.ax":["LAW OF DULONG AND PETIT"]}}],
+{"i":94335,"m":0,"set":{"n":1096,"q":"This rule states that the heat capacity of an object depends primarily on how many atoms the object contains, and that two objects with the same number of atoms will have similar heat capacities. What is it?","a.ac":["DULONG-PETIT LAW"],"a.ax":["LAW OF DULONG AND PETIT"]}}],
 [
 {"i":94336,"m":0,"set":{"n":1097,"a.ax":["125"]}}],
 [
@@ -2858,7 +2852,7 @@
 [
 {"i":94434,"m":0,"set":{"n":1198,"a.t":"MAXWELL'S EQUATIONS"}}],
 [
-{"i":94435,"m":0,"set":{"n":1199,"q":"A pion with a charge of zero can be formed by which two different pairs of quarks?","a.t":"UP AND ANTI-UP, DOWN AND ANTI-DOWN","a.ac":["UP/UP ANTIQUARK AND DOWN/DOWN ANTIQUARK"]}}],
+{"i":94435,"m":0,"set":{"n":1199,"q":"A pion with a charge of zero can be formed by which two different pairs of quarks?","a.ac":["UP AND ANTI-UP, DOWN AND ANTI-DOWN"],"a.ax":["uubar and ddbar","u ubar and d dbar"]}}],
 [
 {"i":94436,"m":0,"set":{"n":1200}}],
 [
@@ -2882,7 +2876,7 @@
 [
 {"i":94445,"m":0,"set":{"n":1210},"sub":{"a":["t","l"]}}],
 [
-{"i":94446,"m":0,"set":{"n":1211,"a.t":"BIMETALLIC STRIP; THERMAL EXPANSION","a.ac":["BIMETALLIC STRIP AND COEFFICIENT OF THERMAL EXPANSION"],"a.ax":["bimetal strip, thermal expansion"]}}],
+{"i":94446,"m":0,"set":{"n":1211,"a.t":"BIMETALLIC STRIP; COEFFICIENT OF THERMAL EXPANSION","a.ac":["BIMETALLIC STRIP; THERMAL EXPANSION","BIMETALLIC STRIP AND COEFFICIENT OF THERMAL EXPANSION"],"a.ax":["bimetal strip, thermal expansion"]}}],
 [
 {"i":94447,"m":0,"set":{"n":1212}}],
 [
@@ -3010,7 +3004,7 @@
 [
 {"i":96372,"m":0,"set":{"n":1276},"sub":{"a":["t","l"]}}],
 [
-{"i":94507,"m":0,"set":{"n":1277,"a.t":"3","a.ac":["BOSONS"],"a.ax":["3: bosons"]}}],
+{"i":94507,"m":0,"set":{"n":1277,"q":"By name or number, name all of the following types of elementary particles that are not subject to the Pauli Exclusion Principle: 1: Quarks, 2: Leptons, 3: Bosons","a.t":"3","a.ac":["BOSONS"],"a.ax":["3: bosons"]}}],
 [
 {"i":94508,"m":0,"set":{"n":1278},"sub":{"a":["t","l"]}}],
 [
@@ -3138,13 +3132,13 @@
 [
 {"i":94567,"m":0,"set":{"n":1340,"c.W":"Gustav Kirchhoff","a.t":"Gustav Kirchhoff"},"sub":{"a":["t","l"]}}],
 [
-{"i":94568,"m":0,"set":{"n":1341,"a.ax":["5250"]}}],
+{"i":94568,"m":0,"set":{"n":1341,"q":"How much power in Watts is needed to raise a 150-kilogram object upwards at a constant velocity of 3.5 meters per second? Assume that g = 10 meters per second squared.","a.ax":["5250"]}}],
 [
 {"i":96376,"m":0,"set":{"n":1342,"a.ax":["electron, muon, tau","electron, muon and tau neutrinos"]}}],
 [
 {"i":94569,"m":0,"set":{"n":1343,"a.t":"ARCHIMEDES"}}],
 [
-{"i":94570,"m":0,"set":{"n":1344,"a.t":"GRAVITY, ELECTROMAGNETISM, STRONG FORCE, AND WEAK FORCE","a.ac":["GRAVITY, ELECTROMAGNETISM, STRONG, WEAK"],"a.ax":["gravitational, electromagnetic, strong nuclear, weak nuclear","strong, weak, electromagnetic, gravity"]}}],
+{"i":94570,"m":0,"set":{"n":1344,"a.ac":["GRAVITY, ELECTROMAGNETISM, STRONG FORCE, AND WEAK FORCE"],"a.ax":["gravitational, electromagnetic, strong nuclear, weak nuclear","strong, weak, electromagnetic, gravity","strong, weak, electromagnetic, gravitational"]}}],
 [
 {"i":94571,"m":0,"set":{"n":1345},"sub":{"a":["t","l"]}}],
 [
@@ -3174,7 +3168,7 @@
 [
 {"i":94583,"m":0,"set":{"n":1358,"q":"The presence of what objects would cause there to be a net magnetic flux through a closed surface?","a.ax":["monopoles"]}}],
 [
-{"i":94584,"m":0,"set":{"n":1359,"q":"A magnetic field is caused by which two sources?","a.t":"MOVING ELECTRIC CHARGES AND PARTICLES WITH INTRINSIC MAGNETIC MOMENTS","a.ax":["MOVING CHARGES AND MAGNETIC MOMENTS","CURRENTS AND INTRINSIC MAGNETIC MOMENTS"]}}],
+{"i":94584,"m":0,"set":{"n":1359,"q":"A magnetic field is caused by which two sources?","a.t":"MOVING ELECTRIC CHARGES AND PARTICLES WITH A NONZERO MAGNETIC MOMENT","a.ac":["MOVING ELECTRIC CHARGES AND PARTICLES WITH INTRINSIC MAGNETIC MOMENTS"],"a.ax":["MOVING CHARGES AND MAGNETIC MOMENTS","CURRENTS AND INTRINSIC MAGNETIC MOMENTS","moving charges and intrinsic magnetic moments"]}}],
 [
 {"i":94585,"m":0,"set":{"n":1360,"a.t":"105 NEWTONS","a.ax":["105"]}}],
 [
@@ -3272,13 +3266,13 @@
 [
 {"i":94629,"m":0,"set":{"n":1408,"q":"What phenomenon describes the splitting of spectral lines of an emission spectrum into several polarized components when the radiation source is in a magnetic field?","a.ax":["zeeman splitting"]}}],
 [
-{"i":94630,"m":0,"set":{"n":1409,"q":"Zeeman shared his Nobel prize in 1902 with whom?","a.t":"HENDRIK LORENTZ","a.ax":["LORENTZ","hendrik antoon lorentz","h. a. lorentz"]}}],
+{"i":94630,"m":0,"set":{"n":1409,"q":"Zeeman shared his Nobel prize in 1902 with whom?","a.t":"HENDRIK A. LORENTZ","a.ac":["HENDRIK LORENTZ"],"a.ax":["LORENTZ","hendrik antoon lorentz","h. a. lorentz"]}}],
 [
 {"i":94631,"m":0,"set":{"n":1410},"sub":{"a":["t","l"]}}],
 [
 {"i":94632,"m":0,"set":{"f":"MC","n":1411,"q":"A wheel is rotating with an initial angular velocity of 10.00 radians per second. The wheel experiences a brief period of acceleration and has a new angular velocity of 14.14 radians per second. If the wheel has rotated through an angle of 10 radians, what is the average angular acceleration of the wheel?","c":true,"c.W":"1 radian per second per second","c.X":"5 radians per second per second","c.Y":"100 radians per second per second","c.Z":"200 radians per second per second","a.t":"5 radians per second per second","a.l":"X"}}],
 [
-{"i":94633,"m":0,"set":{"n":1412,"a.t":"FIVE","a.ac":["FIVE RESISTORS"],"a.ax":["5"]}}],
+{"i":94633,"m":0,"set":{"n":1412,"a.ac":["FIVE"],"a.ax":["5"]}}],
 [
 {"i":94634,"m":0,"set":{"n":1413,"a.t":"3 MILLIAMPERES AND 20.55 MILLIAMPERES","a.ax":["3 mA AND 20.55 mA","0.003 A and 0.02055 A"]}}],
 [
@@ -3304,7 +3298,7 @@
 [
 {"i":94644,"m":0,"set":{"n":1424,"a.t":"SNAP","a.ax":["JOUNCE"]}}],
 [
-{"i":94645,"m":0,"set":{"n":1425,"a.t":"RELATIVE PERMEABILITY MINUS ONE","a.ac":["IT IS THE RELATIVE PERMEABILITY MINUS ONE"],"a.ax":["χ = μr - 1","susceptibility = relative permeability - 1","mu_r - 1","relative permeability - 1"]}}],
+{"i":94645,"m":0,"set":{"n":1425,"a.ac":["RELATIVE PERMEABILITY MINUS ONE"],"a.ax":["χ = μr - 1","susceptibility = relative permeability - 1","mu_r - 1","relative permeability - 1","mu_r = 1 + chi"]}}],
 [
 {"i":94646,"m":0,"set":{"n":1426},"sub":{"a":["t","l"]}}],
 [
@@ -3382,7 +3376,7 @@
 [
 {"i":94678,"m":0,"set":{"n":1463,"c.Z":"Eötvös effect","a.t":"Eötvös effect"},"sub":{"a":["t","l"]}}],
 [
-{"i":94679,"m":0,"set":{"n":1464,"a.t":"SMALLER","a.ac":["IT WILL BE SMALLER"],"a.ax":["LESS","LOWER","DECREASES","it will be less","lower","it decreases"]}}],
+{"i":94679,"m":0,"set":{"n":1464,"a.ac":["SMALLER"],"a.ax":["LESS","LOWER","DECREASES","it will be less","it decreases"]}}],
 [
 {"i":96388,"m":0,"set":{"n":1465},"sub":{"a":["t","l"]}}],
 [
@@ -3396,7 +3390,7 @@
 [
 {"i":94683,"m":0,"set":{"n":1470,"a.t":"500/6 JOULES","a.ax":["83.3 JOULES","250/3 JOULES","83.33 joules"]}}],
 [
-{"i":94684,"m":0,"set":{"n":1471,"a.t":"BREWSTER'S ANGLE","a.ac":["BREWSTER ANGLE"],"a.ax":["POLARIZATION ANGLE","polarizing angle"]}}],
+{"i":94684,"m":0,"set":{"n":1471,"a.ac":["BREWSTER'S ANGLE"],"a.ax":["POLARIZATION ANGLE","polarizing angle"]}}],
 [
 {"i":94685,"m":0,"set":{"n":1472},"sub":{"a":["t","l"]}}],
 [
@@ -3652,7 +3646,7 @@
 [
 {"i":94804,"m":0,"set":{"n":1602},"sub":{"a":["t","l"]}}],
 [
-{"i":94805,"m":0,"set":{"n":1603,"q":"Who discovered the muon?","a.t":"CARL ANDERSON","a.ac":["CARL D. ANDERSON"],"a.ax":["ANDERSON","ANDERSON AND NEDDERMEYER"]}}],
+{"i":94805,"m":0,"set":{"n":1603,"q":"Who discovered the muon?","a.t":"CARL D. ANDERSON","a.ac":["CARL ANDERSON"],"a.ax":["ANDERSON","ANDERSON AND NEDDERMEYER"]}}],
 [
 {"i":94806,"m":0,"set":{"n":1604},"sub":{"a":["t","l"]}}],
 [
@@ -3680,11 +3674,11 @@
 [
 {"i":94817,"m":0,"set":{"n":1617,"q":"Who was the first physicist, in the 16th century, given credit for work on ballistics determining that a 45° angle gives maximum distance?"},"sub":{"a":["t","l"]}}],
 [
-{"i":94818,"m":0,"set":{"n":1618,"q":"Who is given credit for developing the first air pump?","a.t":"OTTO VON GUERICKE","a.ac":["otto guericke"],"a.ax":["GUERICKE","von guericke"]}}],
+{"i":94818,"m":0,"set":{"n":1618,"q":"Who is given credit for developing the first air pump?","a.ac":["OTTO VON GUERICKE"],"a.ax":["GUERICKE","von guericke"]}}],
 [
-{"i":94819,"m":0,"set":{"n":1619},"sub":{"a":["t","l"]}}],
+{"i":94819,"m":0,"set":{"n":1619,"c.X":"E is proportional to A^2","c.Z":"E is proportional to 1/A^2","a.t":"E is proportional to A^2"},"sub":{"a":["t","l"]}}],
 [
-{"i":94820,"m":0,"set":{"n":1620,"a.t":"E is proportional to f squared"},"sub":{"a":["t","l"]}}],
+{"i":94820,"m":0,"set":{"n":1620,"c.X":"E is proportional to f^2","c.Z":"E is proportional to 1/f^2","a.t":"E is proportional to f^2"},"sub":{"a":["t","l"]}}],
 [
 {"i":94821,"m":0,"set":{"n":1621,"a.ax":["bose-einstein condensation"]}}],
 [
@@ -3712,7 +3706,7 @@
 [
 {"i":94832,"m":0,"set":{"n":1633,"q":"Who coined the phrase \"theory of relativity\"?","c.Y":"Planck","a.t":"Planck"},"sub":{"a":["t","l"]}}],
 [
-{"i":94833,"m":0,"set":{"s":"energy","n":1634,"q":"Who is given credit for inventing the superheterodyne receiver?","a.t":"EDWIN ARMSTRONG","a.ax":["ARMSTRONG","edwin howard armstrong"]}}],
+{"i":94833,"m":0,"set":{"s":"energy","n":1634,"q":"Who is given credit for inventing the superheterodyne receiver?","a.ac":["EDWIN ARMSTRONG"],"a.ax":["ARMSTRONG","edwin howard armstrong"]}}],
 [
 {"i":94834,"m":0,"set":{"s":"energy","n":1635,"q":"Taser is an acronym for a fictional weapon. What does it stand for?","a.t":"THOMAS A. SWIFT'S ELECTRIC RIFLE"}}],
 [
@@ -3754,7 +3748,7 @@
 [
 {"i":94852,"m":0,"set":{"n":1654},"sub":{"a":["t","l"]}}],
 [
-{"i":94853,"m":0,"set":{"n":1655,"a.t":"PERFECT REFRIGERATOR","a.ac":["WORKLESS REFRIGERATOR"]}}],
+{"i":94853,"m":0,"set":{"n":1655,"a.ac":["PERFECT REFRIGERATOR"]}}],
 [
 {"i":94854,"m":0,"set":{"n":1656},"sub":{"a":["t","l"]}}],
 [
@@ -4012,7 +4006,7 @@
 [
 {"i":96412,"m":0,"set":{"n":1783,"q":"The hyperbolic tangent of which quantity is defined as the ratio of the speed of an object to the speed of light?"},"sub":{"a":["t","l"]}}],
 [
-{"i":94974,"m":0,"set":{"n":1784,"a.t":"ALL OF THEM","a.ax":["I, II, III, IV"]}}],
+{"i":94974,"m":0,"set":{"n":1784,"a.t":"I, II, III, IV","a.ac":["ALL OF THEM"]}}],
 [
 {"i":94975,"m":0,"set":{"n":1785},"sub":{"a":["t","l"]}}],
 [
@@ -4020,7 +4014,7 @@
 [
 {"i":94977,"m":0,"set":{"n":1787},"sub":{"a":["t","l"]}}],
 [
-{"i":94978,"m":0,"set":{"n":1788,"a.t":"LOW WORK FUNCTION","a.ax":["THEY HAVE A LOW WORK FUNCTION"]}}],
+{"i":94978,"m":0,"set":{"n":1788,"a.t":"THEY HAVE A LOW WORK FUNCTION","a.ac":["LOW WORK FUNCTION"]}}],
 [
 {"i":94979,"m":0,"set":{"n":1789}}],
 [
@@ -4088,7 +4082,7 @@
 [
 {"i":95012,"m":0,"set":{"n":1822},"sub":{"a":["t","l"]}}],
 [
-{"i":95013,"m":0,"set":{"n":1823,"q":"What is the primary use of a diode?","a.t":"RECTIFICATION","a.ac":["TO RECTIFY AC TO DC"],"a.ax":["RECTIFY","AC TO DC","TO LET CURRENT FLOW IN ONLY ONE DIRECTION","to convert ac to dc","rectify","to allow current in one direction only"]}}],
+{"i":95013,"m":0,"set":{"n":1823,"q":"What is the primary use of a diode?","a.ac":["RECTIFICATION"],"a.ax":["RECTIFY","AC TO DC","TO LET CURRENT FLOW IN ONLY ONE DIRECTION","to convert ac to dc","to allow current in one direction only"]}}],
 [
 {"i":96300,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
@@ -4096,5 +4090,19 @@
 [
 {"i":96302,"m":0,"set":{"n":14},"sub":{"a":["t","l"]}}],
 [
-{"i":96305,"m":0,"set":{"n":19},"sub":{"a":["t","l"]}}]
+{"i":96305,"m":0,"set":{"n":19},"sub":{"a":["t","l"]}}],
+[
+{"i":94780,"m":0,"set":{"n":1577,"a.t":"THE ELECTRIC FIELD AMPLITUDE IS c TIMES THE MAGNETIC FIELD AMPLITUDE","a.ac":["E = cB"],"a.ax":["E/B = c"]}}],
+[
+{"i":94233,"m":0,"set":{"n":992,"a.ac":["REFRACTORS USE LENSES; REFLECTORS USE MIRRORS","REFRACTING TELESCOPES USE LENSES, REFLECTING TELESCOPES USE MIRRORS"],"a.ax":["LENSES VS MIRRORS","REFRACTING TELESCOPES USE LENSES, REFLECTING TELESCOPES USE MIRRORS","refracting uses lenses, reflecting uses mirrors","refractors lenses, reflectors mirrors"]}}],
+[
+{"i":96295,"m":0,"set":{"n":23,"c.Z":"rock salt"},"sub":{"a":["t","l"]}}],
+[
+{"i":93310,"m":0,"set":{"s":"energy","n":27,"c.Z":"CPU registers"},"sub":{"a":["t","l"]}}],
+[
+{"i":93990,"m":0,"set":{"n":739,"q":"Bob is tumbling at 4 m/s when he starts down a frictionless ramp with a height of 2.4 meters. Using g = 10 m/s^2, what is his final speed at the bottom of the ramp?"},"sub":{"a":["t","l"]}}],
+[
+{"i":94473,"m":0,"set":{"n":1240,"q":"A 10 m plank is moving lengthwise at 0.8 times the speed of light past a stationary observer. What is the plank’s length according to the observer?"},"sub":{"a":["t","l"]}}],
+[
+{"i":94719,"m":0,"set":{"n":1506,"q":"A projectile is launched from level ground at 20 meters per second, at an angle of 30 degrees above the horizontal. In seconds and to 1 decimal place, how long is it in the air (taking g = 10 m/s^2)?","a.t":"2.0","a.ax":["2"]}}]
 ]

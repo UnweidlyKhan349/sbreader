@@ -8,6 +8,14 @@
   // has been read through is never under this: a wrong answer given in the
   // last second still leaves the others time to buzz.
   const AFTER_BUZZ_MS = 5000;
+  // Fair buzzing (December 16, 2026): a buzz is judged by when it was
+  // pressed, not when it reached whoever runs the game. The question reaches
+  // a player half a round trip late and their buzz takes the other half to
+  // come back, so it was pressed about one round trip (their ping) before it
+  // arrived; whoever runs the game has none. Their own buzz used to win
+  // every close race. At most this much is allowed for, so a player who
+  // made their connection look slower would gain no more than this.
+  const MAX_BUZZ_LAG_MS = 350;
   const LETTERS = ['W', 'X', 'Y', 'Z'];
   const TYPING_THROTTLE_MS = 150;
   // Chat and events a newcomer gets on joining (with every finished question).
@@ -70,18 +78,19 @@
 
   /* ================= LOBBY ================= */
   // Filter toggles (the room settings in the sidebar use these).
-  // The questions for a set of room settings, in reading order: random
-  // questions matching the filters (mixed evenly across subjects).
+  // The questions for a set of room settings, in reading order: every
+  // question matching the filters, shuffled, so each is a random pick from
+  // all that match (until December 20, 2026 the subjects were dealt in turn).
   // pool: part of the bank (what has arrived so far) instead of all of it.
   function queueFor(values, pool) {
-    return SBData.stratifiedQueue(SBData.filterQuestions({
+    return SBData.shuffle(SBData.filterQuestions({
       pool,
       subjects: values.subjects,
       roundRange: values.roundRange,
       yearRange: values.yearRange,
       includeUnlabeled: values.includeUnlabeled !== false,
       tournaments: values.tournaments,
-    }), (q) => q.subject);
+    }));
   }
   // A new room's settings: every subject, random questions, timer on.
   function defaultFilters(isPublic) {
@@ -491,6 +500,17 @@
   let showOffline = false;
   try { showOffline = localStorage.getItem(OFFLINE_KEY) === '1'; } catch (e) { /* default off */ }
   let openStatsFor = null;
+  let repaintingPlayers = false;
+  // A player's Votekick menu opens from the arrow's left edge, or ends at its
+  // right edge when it would run past the window's (QB Reader's Popper
+  // flips it the same way).
+  function placeRowMenu(menu) {
+    // 2px under the arrow itself (its box can be shorter than the line's)
+    const toggle = menu.parentElement.querySelector('.dropdown-toggle');
+    menu.style.top = (toggle.offsetTop + toggle.offsetHeight) + 'px';
+    menu.classList.remove('mp-menu-end');
+    if (menu.getBoundingClientRect().right > document.documentElement.clientWidth) menu.classList.add('mp-menu-end');
+  }
   // The players who've left, as rows for the leaderboard.
   function offlineRows() {
     const now = Date.now();
@@ -517,6 +537,10 @@
     // Keep a player's Votekick menu open across repaints.
     const openMenu = container.querySelector('.dropdown-menu.show');
     const openMenuKey = openMenu ? openMenu.closest('[data-key]').dataset.key : null;
+    // The row whose stats are open has the focus (see below); the repaint
+    // replaces it, so the new row gets the focus back and the popover stays.
+    const focusedRow = document.activeElement && document.activeElement.matches && document.activeElement.matches('#mpPlayerList [data-key]') ? document.activeElement.dataset.key : null;
+    repaintingPlayers = true;
     container.innerHTML = '';
     // Hidden offline players aren't drawn at all (not just hidden), so the
     // first and last rows that show keep the list's border and corners.
@@ -527,7 +551,11 @@
       const item = document.createElement('div');
       item.tabIndex = 0;
       item.setAttribute('role', 'button');
-      item.className = 'list-group-item list-group-item-action clickable mp-player-row';
+      // A plain list item, as QB Reader's rows are: it doesn't turn grey
+      // when you point at it, press it or have just clicked it (until
+      // December 17, 2026 Bootstrap's list-group-item-action did that to
+      // every row but your own).
+      item.className = 'list-group-item clickable mp-player-row';
       if (p.offline) item.classList.add('offline');
       if (p.id === myState.myId) item.classList.add('user-score');
       const attempt = !p.offline && game.attempts.find((x) => x.playerId === p.id);
@@ -560,8 +588,9 @@
       if (menu.length) {
         const toggle = item.querySelector('[data-sb-dropdown]');
         SBSite.wireDropdown(toggle);
-        toggle.addEventListener('click', () => closePlayerPopover());
-        if (openMenuKey === key) { item.querySelector('.dropdown-menu').classList.add('show'); toggle.setAttribute('aria-expanded', 'true'); }
+        const ddMenu = item.querySelector('.dropdown-menu');
+        toggle.addEventListener('click', () => { closePlayerPopover(); if (ddMenu.classList.contains('show')) placeRowMenu(ddMenu); });
+        if (openMenuKey === key) { ddMenu.classList.add('show'); toggle.classList.add('show'); toggle.setAttribute('aria-expanded', 'true'); }
         const act = (sel, fn) => {
           const b = item.querySelector(sel);
           if (!b) return;
@@ -579,21 +608,27 @@
       }
       item.dataset.key = key;
       item.setAttribute('aria-haspopup', 'dialog');
-      const toggleStats = (e) => {
-        e.preventDefault();
-        e.stopPropagation();
-        openStatsFor = openStatsFor === key ? null : key;
-        renderPlayerPopover();
-      };
-      item.addEventListener('click', toggleStats);
-      item.addEventListener('keydown', (e) => { if ((e.key === 'Enter' || e.key === ' ') && e.target === item) toggleStats(e); });
+      // A player's stats open when their row gets the focus and close when it
+      // loses it, as QB Reader's popovers do (Bootstrap's "focus" trigger):
+      // they open as the mouse button goes down, not when it comes up; a
+      // second click on the row leaves them open; a click anywhere else,
+      // the popover included, or Tab away closes them, and Tab onto a row
+      // opens them. (Until December 17, 2026 they opened on the click and a
+      // second click closed them.)
+      item.addEventListener('focus', () => { openStatsFor = key; renderPlayerPopover(); });
+      item.addEventListener('blur', () => { if (!repaintingPlayers && openStatsFor === key) closePlayerPopover(); });
       container.appendChild(item);
+      const openMenu = item.querySelector('.dropdown-menu.show');
+      if (openMenu) placeRowMenu(openMenu);
+      if (focusedRow === key) item.focus({ preventScroll: true });
     });
+    repaintingPlayers = false;
     renderPlayerPopover();
   }
 
   // As on QB Reader: clicking a player opens a popover beside the list with
-  // their name and stats; clicking anywhere else (or Esc) closes it. It's
+  // their name and stats; clicking anywhere else closes it (Esc too, which
+  // QB Reader's doesn't). It's
   // repainted with the list, so the numbers stay live while it's open.
   // It fades in and out, as Bootstrap's popovers do on QB Reader (.fade, then
   // .show; the 0.15 s opacity transition is Bootstrap's own).
@@ -619,10 +654,13 @@
       playerPopover.hidden = true;
       playerPopover.setAttribute('role', 'dialog');
       playerPopover.innerHTML = '<div class="popover-arrow"></div><h3 class="popover-header"></h3><div class="popover-body"></div>';
-      playerPopover.addEventListener('click', (e) => e.stopPropagation());
       document.body.appendChild(playerPopover);
-      document.addEventListener('click', closePlayerPopover);
-      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && openStatsFor) closePlayerPopover(); });
+      document.addEventListener('keydown', (e) => {
+        if (e.key !== 'Escape' || !openStatsFor) return;
+        const row = document.activeElement;
+        closePlayerPopover();
+        if (row && row.matches && row.matches('#mpPlayerList [data-key]')) row.blur();
+      });
       window.addEventListener('resize', () => { if (openStatsFor) renderPlayerPopover(); });
       // Scrolling (the page, or anything inside it) moves it along with the
       // player, once a frame.
@@ -637,15 +675,16 @@
     // top, then the counts in grey pills and the rates as plain numbers,
     // each value at the right of its row (float-end). Points aren't
     // repeated here (they're on the player's row, as on QB Reader), nor is
-    // QB Reader's "Is Owner?" (the crown says so). Ping, which QB Reader
-    // doesn't show, comes last.
+    // QB Reader's "Is Owner?" (the crown says so). (A player's ping came
+    // last until December 16, 2026, when buzzing was made fair whatever the
+    // connection: see hostHandleBuzz. QB Reader doesn't show it either.)
     const pill = (v) => `<span class="float-end badge rounded-pill bg-secondary"><span class="badge-num">${escapeHtml(String(v))}</span></span>`;
     const plain = (v) => `<span class="float-end">${escapeHtml(String(v))}</span>`;
     playerPopover.querySelector('.popover-header').textContent = p.name;
     playerPopover.querySelector('.popover-body').innerHTML = '<ul class="list-group list-group-flush">' + [
       ['Correct', pill(p.correct || 0)], ['Incorrect', pill(p.incorrect || 0)], ['Negs', pill(p.negs || 0)],
       ['Accuracy', plain(heard ? Math.round((100 * (p.correct || 0)) / heard) + '%' : '-')], ['Celerity', plain((p.celN ? 1 - p.celSum / p.celN : 0).toFixed(3))],
-    ].concat(p.offline ? [] : [['Ping', plain(pingText(p))]]).map(([k, v]) => `<li class="list-group-item"><span>${k}</span>${v}</li>`).join('') + '</ul>';
+    ].map(([k, v]) => `<li class="list-group-item"><span>${k}</span>${v}</li>`).join('') + '</ul>';
     clearTimeout(popoverHideTimer);
     const appearing = playerPopover.hidden || !playerPopover.classList.contains('show');
     playerPopover.hidden = false;
@@ -654,20 +693,6 @@
       void playerPopover.offsetWidth; // start from transparent, then fade in
       playerPopover.classList.add('show');
     }
-  }
-  // The round trip between this player's browser and that player's, as the
-  // connection measures it (SBPeer's pings); on your own row, the round trip
-  // to whoever runs the game, which every buzz and answer goes through (0 ms
-  // when that's you).
-  function pingText(p) {
-    if (!mesh || !p.id) return '-';
-    if (p.id === myState.myId) {
-      if (myState.role === 'host') return '0 ms'; // the game runs in this browser
-      const v = coordinatorId ? mesh.rtt(coordinatorId) : null;
-      return v == null ? '-' : Math.round(v) + ' ms to the game';
-    }
-    const v = mesh.rtt(p.id);
-    return v == null ? '-' : Math.round(v) + ' ms';
   }
   // Where the popover goes, as Bootstrap's Popper places QB Reader's. It sits
   // on the page, not the screen, so scrolling carries it with the player's
@@ -679,7 +704,9 @@
   // below, it's slid sideways to stay inside the window, its arrow still on
   // the row. (Until December 9, 2026 it was held on screen between the navbar
   // and the button bar while any of the row showed, which QB Reader doesn't
-  // do.)
+  // do.) Nothing covers it at the top of the window: the navbar scrolls
+  // away with the page, as QB Reader's does (since December 21, 2026; while
+  // ours stayed at the top, the popover slid up under it).
   function positionPlayerPopover(item) {
     item = item || (openStatsFor && document.querySelector(`#mpPlayerList [data-key="${CSS.escape(openStatsFor)}"]`));
     if (!item || !playerPopover || playerPopover.hidden) return;
@@ -1255,6 +1282,10 @@
     timerAnchorAt: null, timerRemainingAtAnchor: 0,
     paused: false, lastGrade: null, currentFull: null,
     buzzwindowRemainingMs: null,
+    // When the reading finished here, and when the time to buzz ran out
+    // (with the timer that ends the question once the slowest player's
+    // buzz could have arrived): see hostHandleBuzz.
+    readingEndedAt: null, closingAt: null, closingTimer: null,
     // Per-player grade record for the CURRENT question only (cleared each
     // new question) - connId -> { correct, delta, userText, buzzedDuringReading }.
     // Lets any player who buzzed this question override their OWN answer
@@ -1476,6 +1507,11 @@
   const ECDSA = { name: 'ECDSA', namedCurve: 'P-256' };
   const SIGN = { name: 'ECDSA', hash: 'SHA-256' };
   const PROOF_MAX_AGE_MS = 60 * 1000;
+  // How far the room's clock is ahead of this computer's (ms), from the reply
+  // that let us in: the owner signs the room's time. A computer whose clock
+  // was over a minute off used to lose the crown (until December 22, 2026).
+  let roomClockAhead = 0;
+  function setRoomClock(info) { roomClockAhead = info && Number.isFinite(info.now) ? info.now - Date.now() : 0; }
   let ownerKeyPromise = null;
   // This browser's key: { pub: 'x.y' (base64url), priv: CryptoKey }, or
   // null without WebCrypto. create: make one if there's none yet.
@@ -1515,7 +1551,7 @@
   async function ownerProof() {
     const k = await myOwnerKey(false);
     if (!k || !mesh || !mesh.id) return null;
-    const ts = Date.now();
+    const ts = Date.now() + roomClockAhead;
     const text = `${roomKey()}|${mesh.id}|${ts}`;
     try {
       const sig = await crypto.subtle.sign(SIGN, k.priv, new TextEncoder().encode(text));
@@ -1912,6 +1948,8 @@
     // someone joining later sees it in the same place among the chat.
     if (game.log[0] && !game.log[0].cardAt) game.log[0].cardAt = Date.now();
     hostGame.index++;
+    cancelBuzzRace();
+    hostGame.readingEndedAt = null;
     hostGame.buzzedConnId = null;
     hostGame.anyAttempt = false;
     hostGame.lockedOutIds = new Set();
@@ -1951,19 +1989,84 @@
   function hostStartBuzzWindow() {
     if (myState.role !== 'host' || hostGame.phase !== 'reading') return;
     hostGame.phase = 'buzzwindow';
+    hostGame.readingEndedAt = Date.now();
     host.broadcast({ type: 'phase', phase: 'buzzwindow' });
     applyPhaseLocal('buzzwindow');
     const full = hostGame.currentFull;
     let ms = full.qtype === 'bonus' ? BONUS_BUZZ_MS : TOSSUP_BUZZ_MS;
     // (After a wrong interrupt, the question read on to here.)
     if (hostGame.anyAttempt) ms = Math.max(ms, AFTER_BUZZ_MS);
-    hostRunTimer(ms, 'buzz', () => hostReveal());
+    hostRunTimer(ms, 'buzz', buzzWindowOver);
   }
 
+  // A player's lag: how long before their buzz reached this player it was
+  // pressed (their shortest recent round trip, see MAX_BUZZ_LAG_MS and
+  // SBPeer's minRtt). 0 for this player.
+  function buzzLag(id) {
+    if (id === myState.myId || !mesh) return 0;
+    const r = mesh.minRtt(id);
+    return typeof r === 'number' && r > 0 ? Math.min(r, MAX_BUZZ_LAG_MS) : 0;
+  }
+  // The longest lag among the players who could still buzz, but `except`:
+  // how long a buzz pressed now could take to get here.
+  function maxBuzzLag(except) {
+    let most = 0;
+    hostPlayers.forEach((p, id) => {
+      if (id !== except && !hostGame.lockedOutIds.has(id) && (id === myState.myId || (mesh && mesh.isUp(id)))) most = Math.max(most, buzzLag(id));
+    });
+    return most;
+  }
+  // The buzzes so far, before one is picked: { best, at, timer }, `at` the
+  // time the best one was pressed. Once the slowest player's buzz could no
+  // longer turn out to be earlier, the earliest one wins.
+  let buzzRace = null;
+  function cancelBuzzRace() {
+    if (buzzRace) clearTimeout(buzzRace.timer);
+    buzzRace = null;
+    clearTimeout(hostGame.closingTimer);
+    hostGame.closingTimer = null;
+    hostGame.closingAt = null;
+  }
   function hostHandleBuzz(connId) {
     if (hostGame.phase !== 'reading' && hostGame.phase !== 'buzzwindow') return;
+    if (hostGame.paused || hostGame.lockedOutIds.has(connId) || hostGame.buzzedConnId) return;
+    const at = Date.now() - buzzLag(connId);
+    // The time to buzz is up, and this one was pressed after it.
+    if (hostGame.closingAt != null && at >= hostGame.closingAt) return;
+    if (buzzRace) {
+      if (at >= buzzRace.at) return;
+      buzzRace.best = connId; buzzRace.at = at;
+    } else buzzRace = { best: connId, at, timer: null };
+    clearTimeout(buzzRace.timer);
+    const wait = buzzRace.at + maxBuzzLag(buzzRace.best) - Date.now();
+    if (wait > 0) buzzRace.timer = setTimeout(endBuzzRace, wait);
+    else endBuzzRace();
+  }
+  function endBuzzRace() {
+    const race = buzzRace;
+    cancelBuzzRace();
+    if (race) hostAcceptBuzz(race.best, race.at);
+  }
+  // The time to buzz ran out: buzzes pressed before then still count, so the
+  // answer waits for the slowest player's to arrive.
+  function buzzWindowOver() {
+    if (buzzRace) { endBuzzRace(); return; }
+    const wait = maxBuzzLag(null);
+    if (!wait) { hostReveal(); return; }
+    hostGame.closingAt = Date.now();
+    hostGame.closingTimer = setTimeout(() => {
+      hostGame.closingTimer = null;
+      if (buzzRace) endBuzzRace();
+      else if (hostGame.phase === 'buzzwindow') hostReveal();
+    }, wait);
+  }
+  // `at`: when the buzz was pressed (see hostHandleBuzz).
+  function hostAcceptBuzz(connId, at) {
+    if (hostGame.phase !== 'reading' && hostGame.phase !== 'buzzwindow') return;
     if (hostGame.lockedOutIds.has(connId) || hostGame.buzzedConnId) return;
-    hostGame.buzzedDuringReading = hostGame.phase === 'reading';
+    // During the reading, as the player saw it: the reading may have
+    // finished here since.
+    hostGame.buzzedDuringReading = hostGame.phase === 'reading' || (hostGame.readingEndedAt != null && at < hostGame.readingEndedAt);
     // If this buzz interrupted the buzz-in countdown (not the reading), bank
     // whatever time was left on it so a wrong answer can resume from there
     // instead of restarting the whole countdown from full duration.
@@ -1980,7 +2083,7 @@
     game.liveTypingText = ''; game.liveTypingFrom = null;
     const p = hostPlayers.get(connId);
     // Celerity: how much of the question had been read at this buzz.
-    const celerity = hostGame.buzzedDuringReading && revealCtl ? revealCtl.progress() : 1;
+    const celerity = hostGame.buzzedDuringReading && revealCtl ? revealCtl.progressAt(at) : 1;
     host.broadcast({ type: 'buzzAccepted', playerId: connId, playerName: p ? p.name : '?', celerity });
     applyBuzzLocal(connId, celerity);
     // If the answer timer runs out, submit whatever they'd typed so far
@@ -2059,7 +2162,7 @@
       // hostRunTimer) so picking up with, say, 12 of 20 seconds left shows a
       // partially-drained bar - the portion already spent before the first
       // buzz stays visibly "empty" - instead of rendering as a fresh full bar.
-      hostRunTimer(ms, 'buzz', () => hostReveal(), Math.max(fullDurationMs, ms));
+      hostRunTimer(ms, 'buzz', buzzWindowOver, Math.max(fullDurationMs, ms));
     }
   }
 
@@ -2224,6 +2327,7 @@
 
   function hostReveal() {
     clearHostTimer();
+    cancelBuzzRace();
     hostGame.phase = 'reveal';
     const full = hostGame.currentFull;
     const revealData = {
@@ -2323,6 +2427,8 @@
     if (hostGame.phase === 'lobby') return;
     hostGame.paused = !hostGame.paused;
     game.paused = hostGame.paused;
+    // Buzzes not yet decided are dropped: buzz again after the pause.
+    if (hostGame.paused && buzzRace) cancelBuzzRace();
     // Send the pause/resume flag itself before the tick below, so by the
     // time a client applies that tick it already knows whether to hold it
     // frozen or keep counting down from it.
@@ -2653,7 +2759,7 @@
           const text = document.getElementById('alert-modal-text');
           if (el && el.classList.contains('show') && text && text.textContent === DISCONNECTED_TEXT) SBSite.hideModal(el);
         },
-        doorInfo: () => ({ players: game.players.length, coordinator: coordinatorId, term }),
+        doorInfo: () => ({ players: game.players.length, coordinator: coordinatorId, term, now: Date.now() }),
       });
       // (Once: a connection that failed and is made again keeps this one.)
       if (!connectionTimer) connectionTimer = setInterval(connectionTick, HANDOFF_CHECK_MS);
@@ -2716,6 +2822,7 @@
   function followCoordinator(id, newTerm) {
     if (myState.role === 'host' && mesh) {
       clearHostTimer();
+      cancelBuzzRace();
       mesh.releaseDoor();
     }
     term = newTerm;
@@ -2890,12 +2997,13 @@
     stopClientTickLoop();
 
     // Players: whoever's still connected stays; anyone else has left.
+    const gone = [];
     hostPlayers.clear();
     departedPlayers.clear();
     (game.departed || []).forEach((d) => { if (d && d.pid) departedPlayers.set(d.pid, { ...d }); });
     game.players.forEach((p) => {
       if (isUp(p.id)) hostPlayers.set(p.id, { id: p.id, name: p.name, score: p.score, correct: p.correct || 0, incorrect: p.incorrect || 0, celSum: p.celSum || 0, celN: p.celN || 0, negs: p.negs || 0, connId: p.id, pid: p.pid || null, owner: !!p.owner });
-      else if (p.pid) markOffline(p);
+      else if (p.id !== mesh.id) { gone.push(p.name); if (p.pid) markOffline(p); }
     });
     if (!hostPlayers.has(mesh.id)) addPlayer(mesh.id, myState.myName, myState.pid);
     memberInfo.forEach((info, id) => { if (isUp(id) && !hostPlayers.has(id)) addPlayer(id, info.name, info.pid); });
@@ -2939,13 +3047,16 @@
       if (!revealCtl || revealCtl.isDone()) hostStartBuzzWindow();
     } else if (hostGame.phase === 'buzzwindow') {
       const full = cur.qtype === 'bonus' ? BONUS_BUZZ_MS : TOSSUP_BUZZ_MS;
-      hostRunTimer(left('buzz') ?? full, 'buzz', () => hostReveal(), tick ? tick.totalMs : full);
+      hostRunTimer(left('buzz') ?? full, 'buzz', buzzWindowOver, tick ? tick.totalMs : full);
     } else if (hostGame.phase === 'answering') {
       const who = hostGame.buzzedConnId;
       if (who && hostPlayers.has(who)) hostRunTimer(left('answer') ?? ANSWER_MS, 'answer', () => answerTimeUp(who), ANSWER_MS);
       else buzzedPlayerGone(who);
     }
     broadcastLobby();
+    // The player who was running the game left like anyone else: say so
+    // (until December 22, 2026 only the others' leaving got its line).
+    gone.forEach((name) => hostBroadcastChat('SYSTEM', name, 'left the game', true));
     keepDoor();
   }
 
@@ -2988,6 +3099,7 @@
     }
   }
   function rejoinRoom(info) {
+    setRoomClock(info);
     followCoordinator(info.coordinator, typeof info.term === 'number' ? info.term : term);
     sendJoin(myState.myName);
   }
@@ -3038,13 +3150,16 @@
   let admitted = false;
   // What the last heartbeat said about the room being listed (null: none
   // since entering it), so open lobbies hear when this player comes into a
-  // listed room, or it's made public or private (SBRooms.announce).
+  // room, or it's made public or private (SBRooms.announce). A private
+  // room's newcomer is announced too (since December 21, 2026), as the
+  // lobby's active players and rooms count private rooms; the message
+  // carries nothing, so nothing about the room gets out.
   let beatPublic = null;
   function beat() {
     if (!myState.role || !admitted) return;
     const me = game.players.find((p) => p.id === myState.myId) || { name: myState.myName, score: 0 };
     const isPublic = myState.publicLobby ? true : roomSetting('isPublic', true);
-    const announce = beatPublic === null ? isPublic : beatPublic !== isPublic;
+    const announce = beatPublic === null || beatPublic !== isPublic;
     beatPublic = isPublic;
     SBRooms.heartbeat(roomKey(), {
       isPublic,
@@ -3063,8 +3178,9 @@
     if (!myState.role || leftRoomList) return;
     if (heartbeatTimer) { clearInterval(heartbeatTimer); heartbeatTimer = null; }
     clearTimeout(beatTimer);
-    const listed = !!myState.publicLobby || roomSetting('isPublic', true) !== false;
-    leftRoomList = SBRooms.leave(roomKey(), myState.pid, listed).catch(() => {});
+    // Open lobbies hear of it whether or not the room is listed: their
+    // active counts include private rooms.
+    leftRoomList = SBRooms.leave(roomKey(), myState.pid, true).catch(() => {});
   }
   function startHeartbeat() {
     leftRoomList = null;
@@ -3196,6 +3312,7 @@
     let joinMsgReady;
     const joinMsg = new Promise((r) => { joinMsgReady = r; });
     const info = await mesh.join(roomId, { hint, onLateLink: (id) => joinMsg.then((m) => { if (mesh) mesh.send(id, m); }) });
+    setRoomClock(info);
     if (!info.coordinator || !isUp(info.coordinator)) {
       throw new Error('Could not connect to the players in that room. Try again, or try a different network.');
     }
@@ -3391,7 +3508,11 @@
     lobbyList = SBMpRules.publicLobbies(SBData.meta);
   }
 
-  function handleClientMessage(msg) {
+  function handleClientMessage(raw) {
+    // Whoever runs the game can be any player: only a cleaned copy of what
+    // they send is applied (see SBMpRules.cleanClientMessage).
+    const msg = SBMpRules.cleanClientMessage(raw, SBData.meta);
+    if (!msg) return;
     if (msg.type === 'handoff') { if (typeof msg.to === 'string' && msg.to) onHandoff(msg.to); return; }
     if (msg.type === 'lobby') {
       game.players = msg.players;
@@ -4014,7 +4135,7 @@
       if (activeFilterState.timer) {
         if (!hostGame.timer) {
           const full = hostGame.currentFull.qtype === 'bonus' ? BONUS_BUZZ_MS : TOSSUP_BUZZ_MS;
-          hostRunTimer(full, 'buzz', () => hostReveal());
+          hostRunTimer(full, 'buzz', buzzWindowOver);
         }
       } else if (hostGame.timer) {
         clearHostTimer();
@@ -4111,9 +4232,25 @@
       document.getElementById('mpUsername').value = name;
     }
     saveName(name);
+    // Asking for a name the room would make into the one you already have
+    // (you are "abc 2" because someone else is "abc", and you delete the 2)
+    // changes nothing, so no new player list comes back to refill the box:
+    // put your name back in it now (December 17, 2026; it stayed "abc").
+    const meNow = game.players.find((p) => p.id === myState.myId);
+    if (meNow && roomNameFor(name) === meNow.name) document.getElementById('mpUsername').value = meNow.name;
     if (myState.role === 'host') hostRenamePlayer(myState.myId, name);
     else if (client) client.send({ type: 'rename', name });
     setTimeout(beat, 500);
+  }
+  // The name the room would give you for the name you ask for: the same
+  // rule as uniqueName, from the player list the room last sent.
+  function roomNameFor(desired) {
+    const taken = new Set(game.players.filter((p) => p.id !== myState.myId).map((p) => p.name));
+    (game.departed || []).forEach((d) => taken.add(d.name));
+    if (!taken.has(desired)) return desired;
+    let n = 2;
+    while (taken.has(`${desired} ${n}`)) n++;
+    return `${desired} ${n}`;
   }
 
   // multiplayer.html?room=NAME (&private=true for a new private room) opens

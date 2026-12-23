@@ -442,7 +442,7 @@ test('reporting a question closes the form and says so in a popup that closes by
 });
 
 test('the console says when the database schema is behind, once asked per session', async () => {
-  for (const [answer, want] of [[{ status: 200, body: '20261124' }, null], [{ status: 200, body: '20261101' }, /out of date \(version 20261101/], [{ status: 404, body: '{"code":"PGRST202"}' }, /older than this site/]]) {
+  for (const [answer, want] of [[{ status: 200, body: '20261221' }, null], [{ status: 200, body: '20261101' }, /out of date \(version 20261101/], [{ status: 404, body: '{"code":"PGRST202"}' }, /older than this site/]]) {
     const ctx = await browser.newContext({ serviceWorkers: 'block' });
     await routeCdn(ctx);
     let asked = 0;

@@ -221,10 +221,13 @@
       // Back and Forward go through the searches made.
       window.addEventListener('popstate', () => { applyAddress(); historyMode = 'none'; render(); });
 
-      ready = true;
-      historyMode = 'replace';
-      render();
-      SBData.prepareSearch();
+      // (Anything typed or picked meanwhile is in `state` by then.)
+      return (state.search && !state.exactAnswer ? SBData.searchReady(state.searchType) : Promise.resolve()).then(() => {
+        ready = true;
+        historyMode = 'replace';
+        render();
+        SBData.prepareSearch();
+      });
     }).catch((err) => {
       document.getElementById('resultCount').textContent = SBData.loadErrorText(err);
     });

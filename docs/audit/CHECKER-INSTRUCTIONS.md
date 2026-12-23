@@ -1,9 +1,10 @@
 # Question, key and grading check for Science Bowl questions
 
-You are reviewing a chunk of Science Bowl questions for a practice website. On the site a player sees the question, buzzes, and **types** an answer on a phone or computer keyboard. A program then grades what they typed against the answer key, the way a Science Bowl moderator would judge a spoken answer. Your review has two jobs:
+You are reviewing a chunk of Science Bowl questions for a practice website. On the site a player sees the question, buzzes, and **types** an answer on a phone or computer keyboard. A program then grades what they typed against the answer key, the way a Science Bowl moderator would judge a spoken answer. Your review has three jobs:
 
-1. find questions whose **key or text is wrong**;
-2. say **what a real player would type** for each short-answer question, so the grading can be tested.
+1. find questions whose **key or text is wrong**, and give the fix when it is easy and obvious;
+2. say **what a real player would type** for each short-answer question, so the grading can be tested;
+3. check each question's **subject** (since December 20, 2026: the owner asked that everyone who reads a question also settles its subject).
 
 ## Input
 
@@ -25,11 +26,13 @@ Flag a question ONLY when you are confident of one of these:
 
 1. **Wrong key**: the keyed answer is factually or mathematically wrong and you know the right one. For MC, the right answer must be one of the four choices.
 2. **No right answer**: MC where no choice is correct or more than one clearly is; SA with no single answer or not enough information.
-3. **Unusable**: text cut off or garbled so it cannot be answered, a reference to a figure/graph/list/"previous question" that is not there, or a key that does not answer the question asked. Also an SA question that asks for an explanation or a definition and is keyed with a sentence or a description a player could word many ways ("What is the magnitude of a star?" keyed "A measure of the star's brightness"; "Why …?"; "Describe …"); flag it `rm`. A definition with only one wording ("the study of arachnids") is fine.
+3. **Unusable**: text cut off or garbled so it cannot be answered, a reference to a figure/graph/list/"previous question" that is not there, or a key that does not answer the question asked. Also an SA question whose answer is a real explanation, a process or a description that cannot be said in a few words and checked ("Describe …", "Explain how …", a reason that takes a sentence or more), such as "Explain longshore current" answered "waves come in at an angle, the backwash runs straight back down the beach, …" (the owner's example, December 17, 2026); flag it `rm`. A question with a longer printed answer that a player would still say in a few words stays: the SBST question about a star shrinking to half its radius, answered "L/4; F", is a typical Science Bowl answer. A question that asks how a process or phenomenon happens is also out, even with a short answer: "How is a kettle lake formed?" (the melting of a buried block of glacial ice), how a cold front forms, how a drift bottle works (the owner's ruling, December 17, 2026). A definition, "why" or "difference" question stays only if a player can realistically give the answer in a few words and the answer is unambiguous to grade: a term, a formula, an outcome or a matching ("What is the magnitude of a star?", brightness; "How are work and power related?", power is work per unit time). A reason, however short ("Why are there no black dwarfs yet?", the universe is too young; "Why are neutrons used as bombarding particles?", they are uncharged), or a definition in words (the difference between heat and temperature) is out; flag it `rm` (owner's ruling, December 17, 2026). For such a question, the key is the packet's printed answer and the short answer a player says is its first accept (the owner's rule, December 17, 2026); check that the short answer is there, and use `alt` for the other ways a player would say it.
 4. **Out of date**: the answer depended on when it was written and is no longer true ("how many moons are known", "the most recent …", Pluto as a planet).
 5. **Text error with one obvious repair** in the question or in the key: a lost exponent, a wrong word ("sulfur" where phosphorus is meant), a misspelled answer, a moderator note or explanation left inside the key ("CARBON (accept: C)", "4/5 Solution: draw a triangle"), an "ALSO ACCEPTED" entry that is actually a wrong answer.
 
-Do NOT flag style, capitalisation, awkward wording, missing question marks, or answers that are correct but could be more complete. When in doubt, do not flag.
+A question that is wrong with an easy, obvious fix is fixed, not removed (the owner's rule, December 20, 2026): give the right key (`a`) or the repair (`q`), and use `rm` only when there is no single obvious fix. Don't keep the wrong key as an accept (the owner's rule, December 21, 2026). For "why" and definition questions the test is whether someone could reasonably give the answer word for word in an actual Science Bowl match: one term, above all a science term, is generally fine; a long explanation is not. Questions from a reputable tournament (isobowl.com's ISOBowl and MOOSE, MIT, Stanford, HSBT, the DOE's sets) are usually right, including recent science you may not know about (a recent Claude-assisted proof of the Riemann hypothesis, written in Lean, is real): trust them somewhat, and flag one only when you are sure, with the working.
+
+Do NOT flag style, capitalisation, awkward wording, missing question marks, or answers that are correct but could be more complete. When in doubt, do not flag. Wherever you had to use judgment (two readings, a fact you are not sure of), say so in the reason, so the owner can be told.
 
 ### Job 2: what a player would type (short-answer questions only; skip MC)
 
@@ -40,6 +43,14 @@ Picture a good high-school Science Bowl player typing fast. For each SA question
   - Skip the line entirely if the key is the only natural thing to type and it has no notable alternate (many numbers and single terms).
 - **`not`**: up to 2 answers a player might plausibly type that look or sound like the key but **a moderator would mark wrong**: half of a two-part answer, the contrasting term (`hypotonic` for `HYPERTONIC`, `mitosis` for `MEIOSIS`), the right number with the wrong sign, power of ten or unit, a less specific answer (`acid` for `ACETIC ACID`), a near-identical name of a different thing (`nitrite`/`nitrate`). Give these for about one question in three, where a real near-miss exists.
 
+### Job 3: subject
+
+The site's subjects are `bio`, `chem`, `phys`, `math`, `ess` (Earth and Space) and `energy`, the catch-all for what isn't one of the five sciences. The rule is in the README ("A question's subject matches what its packet prints", and the Energy rules 6–8 of the Inclusion and duplicate policy):
+
+- The packet's science is kept whenever the question fits it at all, including questions between two sciences (Kepler's third law in a physics packet, gas laws in a chemistry one). Propose a move only when the question is plainly another science (Olbers' paradox filed under Physics, Hund's rule under Biology, ocean salinity under Chemistry). For a reputable tournament, trust its printed science even more: move it only when it is unmistakably wrong.
+- `energy` holds geography and minor history, non-science (laws, agencies, companies, products, acronyms), computer science (programming, algorithms, hardware), the scientific method, questions that need two subjects about equally, and real energy science and technology. A question filed under `energy` that plainly tests one of the five sciences moves to it; one filed under a science that is really trivia, geography or computer science moves to `energy`.
+- When you aren't sure, leave it.
+
 ## Output
 
 Write with the Write tool to the output file named in your task. One item per line, pipe-separated, nothing else in the file (no header, no markdown, no blank lines). Do not put `|` inside a field.
@@ -49,6 +60,7 @@ id|a|CORRECT ANSWER|reason                 wrong key, short answer (short, in th
 id|a|LETTER|reason                         wrong key, multiple choice (W, X, Y or Z)
 id|rm||reason                              remove the question
 id|q|["exact old text","new text"]|reason  repair question text (old text copied exactly from the question; JSON array)
+id|s|SUBJECT|reason                       file under another subject (bio, chem, phys, math, ess or energy)
 id|alt|answer one ;; answer two ;; answer three
 id|not|wrong one ;; wrong two
 ```
@@ -57,4 +69,4 @@ Reasons are one short sentence stating the fact or the working ("3 half-lives le
 
 A question may have several lines (for example an `alt` line and a `not` line). If a question's key is wrong, give the `a` line and base its `alt`/`not` lines on the corrected answer.
 
-When done, reply with just: the number of lines you read, and how many `a`/`rm`/`q` findings, `alt` lines and `not` lines you wrote.
+When done, reply with just: the number of lines you read, and how many `a`/`rm`/`q` findings, `s` moves, `alt` lines and `not` lines you wrote.

@@ -65,10 +65,8 @@
 {"i":23088,"m":9,"set":{"q":"Identify of the following three factors that would affect the terminal velocity of a ball thrown off of a plane: 1) Temperature of the air; 2) Mass of the ball; 3) Density of air."}},
 {"i":23089,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":7,"q":"The phrase communicable disease originates from the use of what public health process that involves identifying persons exposed to a disease?","a":true,"a.t":"Contact tracing","a.rj":["Quarantine"],"pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":23090,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":7,"q":"Which of these is NOT considered major evidence that the 1889 Russian Flu was caused by a zoonotic coronavirus?","c":true,"c.W":"Long-term neurological symptoms","c.X":"A common cold coronavirus diverged from a bovine coronavirus around 1890","c.Y":"Symptoms included loss of taste and smell","c.Z":"It was less severe than typical influenza pandemics","a":true,"a.t":"It was less severe than typical influenza pandemics","a.l":"Z","pg":7},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":69312,"m":10,"set":{"q":"Let x be the least real number greater than 1 such that cos(x) = cos(x^2), where the arguments are in degrees. What is x rounded to the nearest integer?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69313,"m":451,"set":{"q":"The graph with the equation −x^2/4 − y^2 = z − 3 is an example of what three-dimensional shape?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":69312,"m":10,"set":{"q":"Let x be the least real number greater than 1 such that cos(x) = cos(x^2), where the arguments are in degrees. What is x rounded to the nearest integer?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69313,"m":11,"set":{"q":"The graph with the equation −x^2/4 − y^2 = z − 3 is an example of what three-dimensional shape?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23093,"m":12},
 {"i":23094,"m":13},
 {"i":23095,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -101,7 +99,7 @@
 {"i":69317,"m":37,"set":{"q":"When a woody plant is injured, parenchymal cells in the heartwood produce outgrowth that partially block xylem vessels. What is the term for this process?"}},
 {"i":23122,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23123,"m":39,"set":{"q":"At higher temperatures, Einstein’s relation for heat capacity of solids approaches a constant value in accordance with which heat capacity relation?","a.t":"Dulong -Petit Law"}},
-{"i":125654,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":25,"q":"What is lim_(x→0) (sin x - x)/x^3?","a":true,"a.t":"-1/6"},"order":["qt","n","s","f","q","a"]}],
+{"i":125654,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":25,"q":"What is lim_(x→0) (sin x - x)/x^3?","a":true,"a.t":"-1/6","pg":2},"order":["qt","n","s","f","q","a","pg"]}],
 [
 {"i":23124,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What is the most virulent disease caused by a filovirus?","a":true,"a.t":"Ebola virus disease","a.ac":["Ebola","EVD"],"pg":1},"order":["s","f","qt","n","q","a","pg"]},
 {"i":23125,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Which factor regarding the spread of viruses did NOT present an obstacle to containing the 2014 Ebola virus disease outbreak?","c":true,"c.W":"Located in West Africa, rather than equatorial Africa","c.X":"Located in large cities, rather than rural villages","c.Y":"Spread amongst migrant workers, rather than native-born workers","c.Z":"Spread across porous borders, rather than secured borders","a":true,"a.t":"Spread amongst migrant workers, rather than native-born workers","a.l":"Y","pg":1},"order":["s","f","qt","n","q","a","c","pg"]},
@@ -116,10 +114,8 @@
 {"i":23134,"m":8},
 {"i":23135,"m":9,"set":{"q":"The wavefunctions of bosons have what special property that maximizes degeneracy in the lowest energy state?","a.ax":["symmetric","symmetrical"]}},
 {"i":23136,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":7,"q":"Some Cold-War era aircraft used vacuum tube avionics to increase resilience to what specific effect of nuclear weapons?","a":true,"a.t":"Nuclear electromagnetic pulse","a.ac":["electromagnetic pulse","EMP"],"pg":7},"order":["s","f","qt","n","q","a","pg"]},
-{"i":23137,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":7,"q":"The effect of a nuclear electromagnetic pulse would be similar to the effect of which large-scale solar phenomenon?","a":true,"a.t":"Coronal mass ejection","pg":7},"order":["s","f","qt","n","q","a","pg"]}],
-[
-{"i":69318,"m":490,"set":{"q":"Given the following two statements: p =⇒ q and q =⇒ r, then what law allows for the conclusion p =⇒ r?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":23137,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":7,"q":"The effect of a nuclear electromagnetic pulse would be similar to the effect of which large-scale solar phenomenon?","a":true,"a.t":"Coronal mass ejection","pg":7},"order":["s","f","qt","n","q","a","pg"]},
+{"i":69318,"m":10,"set":{"q":"Given the following two statements: p =⇒ q and q =⇒ r, then what law allows for the conclusion p =⇒ r?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23139,"m":11,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23140,"m":12,"set":{"a.ax":["laughing gas"],"pg":8}},
 {"i":23141,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -165,6 +161,7 @@
 {"i":69322,"m":6,"set":{"q":"Increased sympathetic input to contractile cardiomyocytes would most likely cause which of the following effects?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23181,"m":7,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23183,"m":9},
+{"i":23182,"m":8,"set":{"c.X":"Entropy decreases in the adiabatic expansion into vacuum","a.t":"Entropy decreases in the adiabatic expansion into vacuum"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23184,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":7,"q":"In terms of their target, HSP90 inhibitors are an example of which type of antiviral drug?","a":true,"a.t":"Chaperone protein inhibitors","a.ac":["chaperone inhibitors"],"pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":23185,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":7,"q":"Which of the following factors is a great disadvantage of using chaperone protein inhibitors as antiviral drugs?","c":true,"c.W":"Potential damage to human host cells","c.X":"Discoveries require research into protein folding","c.Y":"Studies are difficult to perform under controlled conditions","c.Z":"Potential contribution to antiviral resistance","a":true,"a.t":"Potential damage to human host cells","a.l":"W","pg":7},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":69323,"m":10,"set":{"q":"Let f(x) be the real polynomial with least degree and leading coefficient 1 that has −1 − 2i as one of its roots. What is f(1)?"}},
@@ -203,10 +200,8 @@
 {"i":23219,"m":39,"set":{"q":"An object with charge 1 coulomb and mass 1 kg initially at rest is in a magnetic field of 4 Teslas perpendicular to its velocity. A changing electric field given by the function 12 t^2 + 2 is applied parallel to the direction of motion. After 3 seconds, what force does the magnetic field exert on the charge?","a.ax":["456 N","456 newtons"]}}],
 [
 {"i":23220,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What is the name for ingredients in a vaccine that can increase the body’s immune response to a vaccination dose?","a":true,"a.t":"Adjuvants","pg":1},"order":["s","f","qt","n","q","a","pg"]},
-{"i":23221,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":1,"q":"Which class of adjuvant binds to immune receptors to increase their sensitivity to antigens?","a":true,"a.t":"TLR ligands","pg":1},"order":["s","f","qt","n","q","a","pg"]}],
-[
-{"i":69327,"m":280,"set":{"q":"How many values of theta in the interval 0 < θ < 2π satisfy the equation 1 − 2 sin θ + 5 cos 2θ = 0?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":23221,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":1,"q":"Which class of adjuvant binds to immune receptors to increase their sensitivity to antigens?","a":true,"a.t":"TLR ligands","pg":1},"order":["s","f","qt","n","q","a","pg"]},
+{"i":69327,"m":0,"set":{"q":"How many values of theta in the interval 0 < θ < 2π satisfy the equation 1 − 2 sin θ + 5 cos 2θ = 0?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23223,"m":1,"set":{"q":"Peter nearly drops his 6 inch by 3 inch phone, causing it to spin wildly in his hands. If the phone’s center never moves, what is the maximum possible volume his phone could have swept out while it spun?","a.t":"45π√5/2"}},
 {"i":69328,"m":2,"set":{"q":"An ionic inorganic chloride has the empirical formula MCl2. An atomic force microscopy study of this substance indicates the presense of MCl4^(–) anions. Which the following is the most likely identity of M?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23225,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -238,6 +233,7 @@
 {"i":23251,"m":25,"set":{"q":"During the Archean, more active convection meant that oceanic crust was not fully cooled before subducting and so should have been too buoyant to subduct. This increased buoyancy is thought to be counteracted by the increased prevalence of what dense rock in Archean oceanic crust?"}},
 {"i":23252,"m":26,"set":{"q":"When a ligand binds to a receptor, there is an entropic barrier to binding due to the loss of degrees of freedom. In the simplest case where the ligand binds extremely tightly to the receptor, how many total degrees of freedom are lost from the ligand-receptor system?"}},
 {"i":23254,"m":28},
+{"i":23253,"m":27,"set":{"q":"Identify all of the following four signaling molecules that have the net effect of decreasing the amount of sodium left in the filtrate: 1) Atrial natriuretic peptide; 2) Aldosterone; 3) Brain natriuretic peptide; 4) Angiotensin II."}},
 {"i":23255,"m":29,"set":{"a.ax":["1.5 times"]}},
 {"i":69331,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":19,"q":"What type of radiometer is used by reconaissance satellites to track the presence and yield of nuclear tests?","a":true,"a.t":"Bhangmeter","pg":19},"order":["s","f","qt","n","q","a","pg"]},
 {"i":23257,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":19,"q":"A bhangmeter uses which effect of a nuclear explosion to verify that an increase in light is indeed from a nuclear explosion?","c":true,"c.W":"Seismic activity from shockwaves","c.X":"Double flash","c.Y":"Gamma radiation emission","c.Z":"Mushroom cloud","a":true,"a.t":"Double flash","a.l":"X","pg":19},"order":["s","f","qt","n","q","a","c","pg"]},
@@ -311,15 +307,11 @@
 {"i":23323,"m":5,"set":{"a.t":"3,1,2","a.ax":["squall line bow echo comma echo"]}},
 {"i":23324,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23325,"m":7},
-{"i":23326,"m":8,"set":{"q":"What is the product of the number of stable equilibrium positions for a set of 5 charges and the number of Lagrange points for a system of 3 equal charges at the vertices of an equilateral triangle?"}}],
-[
-{"i":69339,"m":529,"set":{"q":"The Lagrangian of a one-dimensional system with a single mass m is given by L(x, ẋ, t) = e^(at) m(ẋ^2 − bx^2)/2. Which of the following general examples of physical systems best describes this system?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":23326,"m":8,"set":{"q":"What is the product of the number of stable equilibrium positions for a set of 5 charges and the number of Lagrange points for a system of 3 equal charges at the vertices of an equilateral triangle?"}},
+{"i":69339,"m":9,"set":{"q":"The Lagrangian of a one-dimensional system with a single mass m is given by L(x, ẋ, t) = e^(at) m(ẋ^2 − bx^2)/2. Which of the following general examples of physical systems best describes this system?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23328,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":7,"q":"Russian false advertising campaigns referred to the AstraZeneca vaccine as a monkey vaccine due to its use of what vaccine technology to deliver DNA to cells?","a":true,"a.t":"Chimpanzee adenovirus vector","a.ac":["chimpanzee adenovirus","chimp adenovirus"],"pg":7},"order":["s","f","qt","n","q","a","pg"]},
-{"i":23329,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":7,"q":"Adenoviral vectors have been studied as an avenue for rapid vaccine development in the event of a health emergency. Which of the following is NOT a major advantage of adenoviral vector vaccines over subunit vaccines?","c":true,"c.W":"Lower reactivity to pre-existing antibodies","c.X":"Greater scale testing for past pandemics","c.Y":"Can directly elicit T-cell responses","c.Z":"Ability to be genetically modified","a":true,"a.t":"Greater scale testing for past pandemics","a.l":"X","pg":7},"order":["s","f","qt","n","q","a","c","pg"]}],
-[
-{"i":69340,"m":530,"set":{"q":"The Taylor series for ln (e + x) converges for which of the following intervals?","c.W":"(−e, ∞)","c.X":"(−e, e)","c.Y":"[−e, e)","c.Z":"(−e, e]","a.t":"(−e, e]"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
-[
+{"i":23329,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":7,"q":"Adenoviral vectors have been studied as an avenue for rapid vaccine development in the event of a health emergency. Which of the following is NOT a major advantage of adenoviral vector vaccines over subunit vaccines?","c":true,"c.W":"Lower reactivity to pre-existing antibodies","c.X":"Greater scale testing for past pandemics","c.Y":"Can directly elicit T-cell responses","c.Z":"Ability to be genetically modified","a":true,"a.t":"Greater scale testing for past pandemics","a.l":"X","pg":7},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":69340,"m":10,"set":{"q":"The Taylor series for ln (e + x) converges for which of the following intervals?","c.W":"(−e, ∞)","c.X":"(−e, e)","c.Y":"[−e, e)","c.Z":"(−e, e]","a.t":"(−e, e]"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23331,"m":11,"set":{"q":"Determine dy/dx when F(x, y) = sin y − xy = 0.","a.t":"y/(cos(y) − x)","pg":7}},
 {"i":23332,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23333,"m":13,"set":{"q":"Which of the following reactions generally occurs the fastest?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -328,6 +320,7 @@
 {"i":23336,"m":16,"set":{"q":"When RuBisCO binds oxygen instead of carbon dioxide, the subsequent reaction between RuBP and oxygen results in the production of 3-phosphoglycerate and what other molecule?","a.ax":["2-phosphoglycolate","phosphoglycolic acid"]}},
 {"i":23337,"m":17,"set":{"q":"What is the name for the network of small blood vessels that supply the walls of larger blood vessels such as the aorta?"}},
 {"i":23339,"m":19,"set":{"a.ax":["n = 3"]}},
+{"i":23338,"m":18,"set":{"q":"What is the name given to the quantum mechanical operator defined by −iħ∇?"}},
 {"i":23340,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":13,"q":"What theoretical model of reinforcement learning involves the use of Bayesian updating of computable environmental models to model actions?","a":true,"a.t":"AIXI","pg":13},"order":["s","f","qt","n","q","a","pg"]},
 {"i":23341,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":13,"q":"This process of Bayesian updating of computable hypotheses is known by what name?","a":true,"a.t":"Solomonoff induction","pg":13},"order":["s","f","qt","n","q","a","pg"]},
 {"i":69342,"m":20,"set":{"q":"Which of the following is closest to the value of 100 × e^(1/100)?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -361,6 +354,7 @@
 {"i":23367,"m":1,"set":{"a.ax":["heteroscedasticity","heteroskedasticity","heteroskedastic"]}},
 {"i":23368,"m":2,"set":{"q":"Order the following 3 d-orbitals in order of increasing splitting in a linear complex, assuming that the ligands coordinate along the z-axis: 1) dz^2; 2) dxy; 3) dxz.","a.t":"2,3,1"}},
 {"i":23370,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":23369,"m":3,"set":{"q":"Which of the following is a possible equation for a nodal surface of the highest energy d orbital in the complex NiCl4^(2–), in accordance with the conventional axis labeling of three dimensional space?","c.X":"x − y = 0","c.Y":"x + y = 0","c.Z":"x^2 = 1","a.t":"x = 0","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23371,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23372,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23373,"m":7,"set":{"a.t":"7; 1/8192"}},
@@ -506,10 +500,8 @@
 {"i":23507,"m":39,"set":{"q":"A solenoid has a magnetic field given by B = 4μ_0(x^2 + y^2) and a volume magnetic susceptibility, X where X = 10. At the point (2, 3), what is the magnetization inside of the solenoid?","a.t":"520/11"}}],
 [
 {"i":23508,"m":-1,"set":{"s":"energy","f":"MC","qt":"tossup","n":1,"q":"Which of the following existential risks is commonly considered to pose the greatest threat to the global food supply chain?","c":true,"c.W":"Asteroid impacts","c.X":"Supervolcano eruptions","c.Y":"Nuclear wars","c.Z":"Natural pandemics","a":true,"a.t":"Nuclear wars","a.l":"Y","pg":1},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":23509,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":1,"q":"“Nuclear winter” is a major contributor to the existential risk from nuclear war. What is hypothesized to be the primary cause of crop failures due to a “nuclear winter?”","c":true,"c.W":"Obstruction of sunlight by stratospheric smoke","c.X":"Radiation damage to seeds and seedlings","c.Y":"Disruption of prevailing winds by plumes of heat","c.Z":"Damage to root systems by shockwaves","a":true,"a.t":"Obstruction of sunlight by stratospheric smoke","a.l":"W","pg":1},"order":["s","f","qt","n","q","a","c","pg"]}],
-[
-{"i":69363,"m":0,"set":{"q":"How many times does the function y = e^sin x intersect the x-axis?","a.ax":["never"]}}],
-[
+{"i":23509,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":1,"q":"“Nuclear winter” is a major contributor to the existential risk from nuclear war. What is hypothesized to be the primary cause of crop failures due to a “nuclear winter?”","c":true,"c.W":"Obstruction of sunlight by stratospheric smoke","c.X":"Radiation damage to seeds and seedlings","c.Y":"Disruption of prevailing winds by plumes of heat","c.Z":"Damage to root systems by shockwaves","a":true,"a.t":"Obstruction of sunlight by stratospheric smoke","a.l":"W","pg":1},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":69363,"m":0,"set":{"q":"How many times does the function y = e^sin x intersect the x-axis?","a.ax":["never"]}},
 {"i":23511,"m":1,"set":{"c.W":"50^99","c.X":"99^50","c.Z":"2^500","a.t":"50^99"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23512,"m":2},
 {"i":23513,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -520,10 +512,8 @@
 {"i":23518,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23519,"m":9,"set":{"c.W":"1/10","c.X":"1/5"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23520,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":7,"q":"The Earth’s climate is greatly affected by the ability of land to reflect light back into space. What is the technical term for this property?","c":true,"c.W":"Luminosity","c.X":"Irradiance","c.Y":"Absorptivity","c.Z":"Albedo","a":true,"a.t":"Albedo","a.l":"Z","pg":7},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":23521,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":7,"q":"Reductions in albedo over Earth can accelerate climate change. Which of the following processes is a major contributor to reduced albedo?","c":true,"c.W":"Improper disposal of wastewater","c.X":"Destruction of rainforest","c.Y":"Melting of sea ice","c.Z":"Erosion of farmland","a":true,"a.t":"Melting of sea ice","a.l":"Y","pg":7},"order":["s","f","qt","n","q","a","c","pg"]}],
-[
-{"i":69364,"m":10,"set":{"q":"What is the value of log_300 3 to one significant figure?"}}],
-[
+{"i":23521,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":7,"q":"Reductions in albedo over Earth can accelerate climate change. Which of the following processes is a major contributor to reduced albedo?","c":true,"c.W":"Improper disposal of wastewater","c.X":"Destruction of rainforest","c.Y":"Melting of sea ice","c.Z":"Erosion of farmland","a":true,"a.t":"Melting of sea ice","a.l":"Y","pg":7},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":69364,"m":10,"set":{"q":"What is the value of log_300 3 to one significant figure?"}},
 {"i":23523,"m":11,"set":{"c.W":"10^-5","c.X":"10^-7","c.Y":"10^-9","c.Z":"10^-11","a.t":"10^-11"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23524,"m":12,"set":{"q":"A substance does not dissolve at room temperature, but is able to dissolve when heated to 100 degrees Celsius. Which of the following is true about the identity of this substance?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23525,"m":13,"set":{"q":"Identify all of the following three basic types of hydrocarbons that can exhibit cis-trans isomerism: 1) Alkane; 2) Alkene; 3) Alkyne."}},
@@ -556,9 +546,8 @@
 {"i":23552,"m":36},
 {"i":23553,"m":37},
 {"i":23554,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":23555,"m":39,"set":{"a.ax":["anticlockwise"]}}],
-[
-{"i":85475,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":null,"q":"Which of the following is the technical term for the ability of land to reflect light back into space?","c":true,"c.W":"Luminosity","c.X":"Irradiance","c.Y":"Absorptivity","c.Z":"Albedo","a":true,"a.t":"Albedo","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
+{"i":23555,"m":39,"set":{"a.ax":["anticlockwise"]}},
+{"i":85475,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":null,"q":"Which of the following is the technical term for the ability of land to reflect light back into space?","c":true,"c.W":"Luminosity","c.X":"Irradiance","c.Y":"Absorptivity","c.Z":"Albedo","a":true,"a.t":"Albedo","a.l":"Z","pg":7},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
 {"i":23556,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":1,"q":"Which of the following properties does NOT contribute to the global warming potential of carbon dioxide in Earth’s atmosphere?","c":true,"c.W":"Long atmospheric lifetime","c.X":"High prevalence","c.Y":"Absorption of infrared light","c.Z":"Increased Rayleigh scattering","a":true,"a.t":"Increased Rayleigh scattering","a.l":"Z","pg":1},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":23557,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":1,"q":"To the nearest degree Celsius, how much has the atmosphere warmed on average since the beginning of the twentieth century?","a":true,"a.t":"1 degree","pg":1},"order":["s","f","qt","n","q","a","pg"]},
@@ -606,14 +595,13 @@
 {"i":23599,"m":35},
 {"i":23600,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23601,"m":37,"set":{"q":"Identify all of the following three amino acids which can form disulfide bridges: 1) Cysteine; 2) Methionine; 3) Valine."}},
-{"i":23602,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":23602,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":23603,"m":39,"set":{"q":"Which of the following is not true about the common fictitious forces?","c.X":"In the Northern Hemisphere, the Coriolis force deflects moving objects to their right","c.Z":"The horizontal deflection due to the Coriolis force is greatest close to the equator","a.t":"The horizontal deflection due to the Coriolis force is greatest close to the equator"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":23604,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":1,"q":"Seismic tomography below the Yellowstone su-pervolcano shows a vertical region of low seismic wave velocity, indicating the presence of what feature in the mantle?","a":true,"a.t":"Mantle plume","a.ac":["plume"],"pg":1},"order":["s","f","qt","n","q","a","pg"]},
 {"i":23605,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":1,"q":"Which of the following global catastrophic risks would a supervolcano eruption most closely resemble?","c":true,"c.W":"Nuclear fallout","c.X":"Global pandemic","c.Y":"Asteroid impact","c.Z":"Runaway climate change","a":true,"a.t":"Asteroid impact","a.l":"Y","pg":1},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":23606,"m":0,"set":{"q":"What is the sum from n = 1 to infinity of 3/10^n?","a.t":"1/3","pg":1}}],
-[
-{"i":69371,"m":361,"set":{"q":"Consider the function f(x) = sin(x) − sec(x) + tan(x). What is the difference in value between f(0) and f(π)?"}}],
-[
+{"i":23606,"m":0,"set":{"q":"What is the sum from n = 1 to infinity of 3/10^n?","a.t":"1/3","pg":1}},
+{"i":69371,"m":1,"set":{"q":"Consider the function f(x) = sin(x) − sec(x) + tan(x). What is the difference in value between f(0) and f(π)?"}},
 {"i":23608,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23609,"m":3},
 {"i":23610,"m":4,"set":{"q":"Which of the following types of unconformity would most likely be found above an eroded batholith?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -636,10 +624,8 @@
 {"i":23627,"m":19},
 {"i":23628,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":13,"q":"Which field within AI began with work on perceptron models and includes all computer algorithms that can improve through experience?","a":true,"a.t":"Machine learning","a.ac":["ml"],"pg":13},"order":["s","f","qt","n","q","a","pg"]},
 {"i":23629,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":13,"q":"Which type of machine learning algorithm involves simulating a circuit made up of numerical nodes, with connections between them determining their influence on each other?","a":true,"a.t":"Neural network","a.ac":["neural net","artificial neural network","ann"],"pg":13},"order":["s","f","qt","n","q","a","pg"]},
-{"i":69372,"m":20,"set":{"q":"If (x^2)! ends with at least eight zeroes, what is the lowest possible integer value that x can be?"}}],
-[
-{"i":69373,"m":381,"set":{"q":"What is the value of ∑_(n=0)^30 sin^2(3n) if the angle measures are to be taken in degrees?"}}],
-[
+{"i":69372,"m":20,"set":{"q":"If (x^2)! ends with at least eight zeroes, what is the lowest possible integer value that x can be?"}},
+{"i":69373,"m":21,"set":{"q":"What is the value of ∑_(n=0)^30 sin^2(3n) if the angle measures are to be taken in degrees?"}},
 {"i":23632,"m":22,"set":{"c.W":"F –","c.X":"Fe 2+","c.Y":"Zn 2+","c.Z":"Ag +","a.t":"Ag +"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23633,"m":23,"set":{"a.ax":["beta plus"]}},
 {"i":23634,"m":24},
@@ -674,7 +660,7 @@
 {"i":23662,"m":8,"set":{"q":"Which of the following statements is TRUE regarding the magnetic force exerted on a particle moving perpedicularly to a magnetic field?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23663,"m":9,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23664,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":7,"q":"Livestock farming practices contribute to humanity’s risk from natural pandemics, since many diseases originate from animals living in poor conditions in proximity to humans. Which of the following diseases did NOT first infect humans via an animal source?","c":true,"c.W":"HIV","c.X":"Ebola","c.Y":"Cholera","c.Z":"Influenza","a":true,"a.t":"Cholera","a.l":"Y","pg":7},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":23665,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":7,"q":"Although anthrax is a naturally occuring disease, it is commonly used for bioterrorism because it is extremely deadly. Which of the following factors contributes to anthrax’s extremely high mortality rate?","c":true,"c.W":"No available vaccine","c.X":"Produces toxins that linger once the bacterium is gone","c.Y":"Efficient spread via human contact","c.Z":"Antibiotics are generally ineffective","a":true,"a.t":"Produces toxins that linger once the bacterium is gone","a.l":"X","pg":7},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":23665,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":7,"q":"Although anthrax is a naturally occurring disease, it is commonly used for bioterrorism because it is extremely deadly. Which of the following factors contributes to anthrax’s extremely high mortality rate?","c":true,"c.W":"No available vaccine","c.X":"Produces toxins that linger once the bacterium is gone","c.Y":"Efficient spread via human contact","c.Z":"Antibiotics are generally ineffective","a":true,"a.t":"Produces toxins that linger once the bacterium is gone","a.l":"X","pg":7},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":23666,"m":10},
 {"i":23667,"m":11,"set":{"q":"A unit square is drawn on a coordinate plane with its center at the origin and sides parallel to the axes. A random point (x, y) is chosen from the interior of the square. Expressing your answer as a fraction in simplest terms, what is the probability that |x −y| < .2?","a.t":"9/25"}},
 {"i":23668,"m":12},
@@ -712,10 +698,8 @@
 [
 {"i":23700,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":1,"q":"Climate scientists use prehistoric atmosphere samples to learn about the history of Earth’s climate. What climate proxies are primarily used to collect information about prehistoric atmospheres?","a":true,"a.t":"Ice cores","pg":1},"order":["s","f","qt","n","q","a","pg"]},
 {"i":23701,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":1,"q":"If large amounts of permafrost were to melt, the greenhouse gases trapped inside could trigger catastrophic runaway climate change. Which is the primary greenhouse gas involved in this effect?","a":true,"a.t":"Methane","pg":1},"order":["s","f","qt","n","q","a","pg"]},
-{"i":23702,"m":0}],
-[
-{"i":69377,"m":121,"set":{"q":"Evaluate the following definite integral: ∫_(-1)^1 x^3 cos x dx"}}],
-[
+{"i":23702,"m":0},
+{"i":69377,"m":1,"set":{"q":"Evaluate the following definite integral: ∫_(-1)^1 x^3 cos x dx"}},
 {"i":23704,"m":2,"set":{"q":"Order the following three liquids in order of increasing vapor pressure at room temperature: 1) Water; 2) Benzene; 3) Ethanol.","a.t":"1,3,2"}},
 {"i":69378,"m":3,"set":{"q":"In a certain reaction, ΔH is positive and ΔS is negative. Which of the following must be true of the reaction’s ΔG value and its spontaneity, respectively?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69379,"m":4,"set":{"q":"Which of the following climate changedriven processes would create a change in albedo that results in a negative feedback loop?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -749,16 +733,15 @@
 {"i":23734,"m":28,"set":{"q":"A person spinning on a rotating disk drops an apple from their outstretched hand. Identify all of the following three quantities that are conserved in this situation: 1) Kinetic energy of the system; 2) Angular momentum of the system; 3) Linear momentum of the apple."}},
 {"i":23735,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23737,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":19,"q":"What term describes the ability of machines to perform several tasks on different processors at once?","a":true,"a.t":"Parallelization","pg":19},"order":["s","f","qt","n","q","a","pg"]},
+{"i":23736,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":19,"q":"What natural language processing model, with 175 billion parameters, was the largest non-sparse one in existence when OpenAI introduced it in 2020?","a":true,"a.t":"GPT-3","pg":19},"order":["s","f","qt","n","q","a","pg"]},
 {"i":23738,"m":30,"set":{"q":"Express the following as the log of a single quantity: log 120 − log 108 + log 144.","a.t":"log 160"}},
 {"i":23739,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23740,"m":32},
 {"i":23741,"m":33,"set":{"a.ax":["3 radial and 0 angular"]}},
 {"i":23742,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23743,"m":35,"set":{"q":"A common method for detecting exoplanets is to observe slight Doppler shifts in the star’s light due to the gravitational pull of the planet. Which of the following planet types would be easiest to detect using this method?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":23744,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
-[
-{"i":69380,"m":157,"set":{"q":"What is the term given to mycorrhizae which contain hyphae that puncture the cell wall of plant roots, and are enclosed by an infolded plasma membrane?"}}],
-[
+{"i":23744,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69380,"m":37,"set":{"q":"What is the term given to mycorrhizae which contain hyphae that puncture the cell wall of plant roots, and are enclosed by an infolded plasma membrane?"}},
 {"i":23746,"m":38},
 {"i":23747,"m":39,"set":{"a.t":"1,3,2"}}],
 [
@@ -783,10 +766,8 @@
 {"i":23764,"m":12,"set":{"a.ax":["building up principle"]}},
 {"i":23765,"m":13,"set":{"q":"When the natural logarithm of a reaction’s equilibrium constant is plotted against one over temperature, what is the slope of the line, in terms of the reaction enthalpy H, reaction entropy S, and ideal gas constant R?","a.t":"− H R","a.ax":["-H/R","-ΔH/R"]}},
 {"i":23766,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":69384,"m":15,"set":{"q":"Identify all of the following three Milankovitch cycles that could change the date of perihelion: 1) Eccentricity; 2) Obliquity; 3) Apsidal precession."}}],
-[
-{"i":69385,"m":656,"set":{"q":"Trypanosoma brucei, the organism which causes sleeping sickness, belongs to what group of flagellated protists, which are named due to the presence of an organelle containing a large mass of DNA?","a.ax":["kinetoplastids"]}}],
-[
+{"i":69384,"m":15,"set":{"q":"Identify all of the following three Milankovitch cycles that could change the date of perihelion: 1) Eccentricity; 2) Obliquity; 3) Apsidal precession."}},
+{"i":69385,"m":16,"set":{"q":"Trypanosoma brucei, the organism which causes sleeping sickness, belongs to what group of flagellated protists, which are named due to the presence of an organelle containing a large mass of DNA?","a.ax":["kinetoplastids"]}},
 {"i":23769,"m":17,"set":{"a.t":"3,4,1,2"}},
 {"i":23770,"m":18,"set":{"a.t":"√6","a.ax":["6^(1/2)"]}},
 {"i":23771,"m":19,"set":{"q":"In an alternate universe, if the permeability constant of free space were to change while the permativity constant remains the same, which of the following would change?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

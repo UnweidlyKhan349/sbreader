@@ -67420,3 +67420,597 @@
 126662|alt|I ;; statement I ;; 1
 126662|not|I and III ;; I and II
 126664|rm||two choices are correct: prolyl hydroxylase is an Fe(II)- and 2-oxoglutarate-dependent dioxygenase that needs both Fe2+ (W, its metal cofactor) and ascorbate (Z, which keeps the iron reduced); textbooks list both as required
+117354|alt|polar, nonpolar ;; polar and nonpolar
+117354|not|nonpolar; polar ;; polar; polar
+102444|alt|same, decreases by 1, increases ;; stays the same, decreases by 1, increases
+117099|alt|low ;; low boiling point
+117099|not|high boiling point ;; high
+27698|alt|L/4, F ;; L/4 and F
+27698|not|L/2; F ;; L/4; F/4
+112836|alt|e^(log_6(x))/(x*ln(6)) ;; e^(log_6 x)/(x ln(6))
+113047|alt|x<=-2 or x>=2, x!=3 ;; |x|>=2, x!=3
+89604|alt|125 m; 50 m/s ;; 125; 50
+100109|alt|car; 10 ;; the car, ten times
+100109|not|the truck; 10 times ;; the car; 100 times
+112436|alt|20 m/s at 30 degrees east of north ;; 20 m/s at 60 degrees north of east
+107595|alt|H2SO4
+113365|alt|none ;; zero
+113365|not|8 ;; 2
+117534|alt|conductivity
+117720|alt|polar
+3181|alt|I is krypton at -50 C, II is krypton at 0 C, III is argon at 0 C ;; krypton at -50, krypton at 0, argon at 0
+3181|not|I is argon at 0 C, II is krypton at 0 C, III is krypton at -50 C
+8107|alt|y, w, x ;; 1y 2w 3x
+8107|not|1 is W, 2 is Y, 3 is X
+8015|alt|undulator c and w, free electron laser d and x
+8015|not|undulator d and x, free electron laser c and w
+87678|alt|three-jet event ;; electron positron annihilation to quark antiquark and gluon ;; e+e- to q qbar g
+87678|not|electron-positron annihilation into a quark-antiquark pair
+
+# Definition and "why" questions put back in play (December 17, 2026)
+77755|alt|they do not infect humans ;; phages only infect bacteria ;; bacteriophages infect bacteria not humans
+77755|not|bacteria are not harmful
+90494|alt|a filter in its mouth ;; filter-feeding structure ;; strainer
+91918|alt|bone loss ;; loss of bone mass ;; decrease in bone density
+91918|not|loss of muscle mass
+98195|alt|relieves supercoiling ;; relaxes supercoiled dna ;; relieves torsional strain in dna
+98273|alt|the dominant vegetation of a climax community ;; stable end stage vegetation ;; final stage of succession
+98327|alt|lower oxygen levels ;; less atmospheric oxygen ;; decreased oxygen
+98327|not|less carbon dioxide ;; lower temperatures
+98480|alt|classical conditioning ;; conditioning dogs to salivate at a bell ;; dogs salivating at the sound of a bell
+104139|alt|egg exit ;; genital opening ;; opening for laying eggs
+111060|alt|dna is double stranded and rna is single stranded ;; dna double-stranded rna single-stranded ;; double stranded vs single stranded
+111060|not|dna is single-stranded; rna is double-stranded
+114900|alt|test for pku ;; newborn screening for pku ;; pku test
+114900|not|test for cystic fibrosis
+117363|alt|water molecules around an ion ;; shell of water around an ion ;; solvation shell
+117418|alt|moles of solute per liter of solution and moles of solute per kilogram of solvent ;; moles per liter; moles per kilogram ;; mol/L; mol/kg
+117418|not|moles per kilogram; moles per liter
+117502|alt|tolerates a wide range of temperature ;; wide temperature tolerance ;; can tolerate a wide range of temperatures
+117502|not|tolerates a narrow range of temperatures
+118413|alt|diffusion of water through a semipermeable membrane ;; diffusion of water across a selectively permeable membrane ;; movement of water across a semipermeable membrane
+118537|alt|division of the cytoplasm ;; cytoplasmic division ;; splitting of the cytoplasm
+118537|not|division of the nucleus
+126263|alt|dose that kills half the population ;; median lethal dose ;; lethal dose for 50 percent
+126495|rm||two-part answer (substance plus how it is produced) cannot be said in a few words and checked
+99081|alt|increases across a period and decreases down a group ;; increases left to right and decreases down a group ;; increases left to right; decreases top to bottom
+99081|not|decreases left to right; increases top to bottom
+114247|alt|they are noble metals ;; noble metal ;; they are resistant to corrosion
+119232|alt|entropy always increases ;; entropy of an isolated system increases ;; the entropy of the universe is always increasing
+119232|not|energy is conserved
+126323|alt|is there life in the deep sea ;; whether life exists in the deep ocean ;; is there life in the deep ocean
+99275|alt|boundary between air masses ;; where two air masses meet ;; boundary between two air masses
+99283|alt|angle of sunlight ;; the angle at which sunlight hits the earth ;; angle of the sun's rays
+99308|alt|by the direction they blow from ;; by the direction they come from ;; by where they come from
+99308|not|by the direction they blow toward
+99311|alt|internal arrangement of its atoms ;; crystal structure ;; atomic structure
+101856|alt|maximum particle size ;; largest particle it can carry ;; the largest particle size it can carry
+101856|not|total amount of sediment it can carry
+117530|alt|narrow strip of land connecting two land masses ;; narrow land bridge between two landmasses ;; a narrow strip of land that connects two larger landmasses
+117530|not|narrow strip of water connecting two seas
+117573|alt|rov is tethered and auv is not ;; rov has a cable and auv does not ;; auv is untethered and rov is tethered
+117573|not|auv is tethered; rov is not
+117583|alt|sediments from land ;; land-derived sediments ;; sediments eroded from land
+117583|not|sediments from marine organisms
+117753|alt|the ocean is warming ;; ocean gains heat ;; heat is entering the ocean
+117753|not|the ocean is losing heat
+117956|alt|basalt has smaller crystals ;; gabbro has larger crystals ;; crystal size
+117956|not|gabbro is extrusive
+120625|alt|how bright it is ;; brightness of the star ;; a measure of its brightness
+120651|alt|the point where meteors appear to originate ;; point meteors seem to come from ;; the point from which meteors appear to come
+120652|alt|time between new moons ;; time between successive new moons ;; about 29.5 days
+120652|not|time between sunrises ;; 27.3 days
+120665|alt|an object passing in front of the sun ;; a planet passing in front of the sun ;; an object crossing the face of the sun
+120826|alt|solar energy per unit area at the top of the atmosphere ;; the amount of solar radiation reaching the top of earth's atmosphere ;; 1361 W/m^2
+120938|alt|how elongated an orbit is ;; how oval an orbit is ;; shape of orbit
+121198|alt|water vapor condenses on them ;; condensation nuclei ;; cloud condensation nuclei
+121641|alt|maximum particle size ;; largest particle it can carry ;; maximum size of particles the stream can transport
+121641|not|total sediment load
+121738|alt|blowing snow with no snow falling ;; wind blowing snow already on the ground ;; blizzard conditions without falling snow
+125964|alt|minimum distance before tidal forces tear a body apart ;; closest distance a moon can orbit without being torn apart ;; distance within which tidal forces break up a satellite
+77031|alt|they are denser than water ;; denser than water ;; higher density than water
+77031|not|they are heavier
+92608|alt|power is the rate of doing work ;; power is work divided by time ;; power = work/time
+92608|not|work is power per unit time
+92669|alt|net force is zero ;; they sum to zero ;; they are balanced
+92669|not|they are all equal
+93723|alt|scattering of blue light ;; the atmosphere scatters blue light ;; blue light is scattered away
+93724|alt|rayleigh scattering ;; light passes through more atmosphere ;; more scattering of blue light
+113527|alt|nuclear fission ;; fission ;; the nucleus is split
+113527|not|fusion
+119640|alt|entropy of an isolated system never decreases ;; entropy always increases ;; entropy increases
+119640|not|energy is conserved
+
+# SBST and SBST (Spring) questions put back to their packet wording, or added from their packets (December 17, 2026)
+125699|alt|iaa ;; indole-3-acetic acid ;; indoleacetic acid
+125699|not|cytokinin
+125707|alt|apoptosis, tunel, bleb ;; apoptosis; tunel assay; blebs ;; apoptosis, tunel, membrane bleb
+125707|not|necrosis; tunel; bleb ;; apoptosis; tunel
+126666|alt|pneumothorax; 1, 3 ;; pneumothorax, 1 and 3 ;; pneumothorax; intrapleural pressure and chest wall pressure
+126666|not|pneumothorax; 1 ;; pneumothorax; 2
+126668|alt|antheridia and archegonia; lignin; monilophyta ;; antheridium, archegonium, lignin, monilophyta ;; antheridium and archegonium; lignin; pterophyta
+126668|not|archegonium and antheridium; lignin; monilophyta ;; antheridium and archegonium; cellulose; monilophyta
+126672|alt|mop; pt ;; mop, platinum ;; mop; platinum
+126672|not|mop2; platinum ;; mop; palladium
+126665|alt|reflection nebula; b ;; reflection, b ;; reflection nebula, b type
+126665|not|reflection; o ;; emission; b
+126667|alt|cosmological constant, omega, scale factor ;; cosmological constant; capital omega; cosmic scale factor
+126667|not|hubble constant; omega; scale factor
+126671|alt|katabatic; aabw ;; katabatic winds, antarctic bottom water ;; katabatic; antarctic bottom water
+126671|not|anabatic; antarctic bottom water ;; katabatic; north atlantic deep water
+125701|alt|30; 72/17 ;; 30, 72/17
+125701|not|30
+125708|alt|12+12sqrt(2)+2sqrt(3) ;; 12+12sqrt2+2sqrt3 ;; 2(6+6sqrt2+sqrt3)
+125708|not|12+12sqrt2+sqrt3
+73628|alt|0.22 s ;; 0.22 seconds
+
+# Longer-answer questions put back in play, speriphery questions moved to or replaced by their packets, and reworded questions put back to their packet wording (December 17, 2026)
+26301|alt|adenosine triphosphate
+26301|not|adp ;; amp
+74086|alt|fenestra ovalis ;; oval window membrane
+74086|not|round window
+74087|alt|grana ;; a granum
+74087|not|stroma ;; thylakoid
+85381|alt|the right atrium ;; ra
+85381|not|left atrium ;; right ventricle
+97510|not|osteomalacia ;; osteopenia
+98196|alt|prevent reannealing ;; keep the strands separated ;; stabilize single stranded dna
+98449|a|TEMPERATURE TOO LOW|key carries an explanation in parentheses; the answer is that 25 C is too cold (E. coli grows best at 37 C)
+98449|alt|too cold ;; temperature was too low ;; it was too cold so they grew slowly
+98490|alt|so2 and no2 ;; sulfur dioxide and nitrogen dioxide ;; sulfur oxides and nitrogen oxides
+104184|alt|polymerize ;; they form fibers ;; they polymerize
+117181|alt|gigantism, ghrelin, acromegaly ;; gigantism; ghrelin; acromegaly ;; 1 gigantism 2 ghrelin 3 acromegaly
+117181|not|acromegaly, ghrelin, gigantism ;; gigantism, leptin, acromegaly
+117386|alt|hydrogen bonds have to be broken ;; because of hydrogen bonding
+117426|alt|sweat doesnt evaporate as well ;; less evaporation of sweat
+117898|alt|for their symbiotic algae ;; zooxanthellae photosynthesize
+118301|alt|eukaryotes have a nucleus ;; prokaryotes have no nucleus ;; nucleus
+118302|alt|cell wall ;; fungi have cell walls
+118583|alt|they have gills ;; because they dont have lungs
+118974|not|polyploidy ;; mutation
+125867|alt|coating antigens to promote phagocytosis ;; tagging pathogens for phagocytosis
+125885|alt|uncontrolled cell division ;; uncontrolled cell growth and division
+126024|alt|dehydration ;; severe diarrhea
+126110|alt|counterillumination ;; counter illumination ;; counter-illumination
+126160|alt|transdifferentiation ;; it turns back into a polyp ;; reverts to polyp
+126248|alt|starfish regenerate ;; they regenerate ;; each piece regrows
+126333|alt|surface area to volume ratio ;; sa to volume ratio ;; surface area to volume
+126333|not|small surface area to volume ratio
+126384|alt|mitosis identical, meiosis different ;; mitosis same, meiosis different
+126384|not|mitosis different, meiosis identical
+126457|alt|rapid diversification of animals ;; sudden appearance of most animal phyla
+126513|alt|thermocline breaks down ;; fall turnover ;; mixing brings up nutrients
+126539|alt|to provide lift ;; to generate lift
+126539|not|thrust ;; drag
+117315|rm||"Explain the difference" between nuclide and isotope needs two sentence-length definitions that cannot be checked as a short typed answer
+125038|rm||Describing the difference between neutralization and buffering takes two descriptive clauses (and the key's "pH about 7" is not generally true), not a short checkable answer
+126674|rm||Units are inconsistent: with R = 8 J/(mol K), 1 g/cm^3 and 16 atm, M = dRT/P is about 1500 g/mol, so the key 150 only comes from ignoring units
+43802|alt|2 ;; lithium tri-tert-butoxyaluminum hydride
+43802|not|1 and 2 ;; 1, 2
+57425|alt|1, 2, 3 ;; all three ;; 1, 2 and 3
+57425|not|1 and 2 ;; 2 only
+69986|alt|vitamin d ;; 1,25-dihydroxyvitamin d ;; vitamin d3
+73845|alt|1 ;; oxygen
+73845|not|1 and 2 ;; 1, 2
+74085|not|17.1 ;; -5.7
+85376|alt|zero ;; no double bonds
+85942|alt|ether, diethyl ether ;; a) ether b) ethoxyethane
+85942|not|ester, ethyl acetate
+96494|alt|oxygen ;; dioxygen
+96494|not|hydrogen ;; hydrogen peroxide
+96558|alt|2 only
+97073|not|oxidation
+104664|alt|6.8e-4 m ;; 6.8 x 10^-4 ;; 6.8*10^-4 mol/l
+104664|not|6.8 x 10^4
+117304|not|hc2h3o2 ;; acetic acid
+117919|alt|sinking cold surface water ;; downwelling of surface water at the poles ;; cold polar surface water sinks
+117964|not|photosynthesis and diffusion from the atmosphere ;; photosynthesis
+117983|not|photosynthesis
+126185|alt|photosynthesis consumes co2 ;; removal of carbon dioxide by photosynthesis
+126195|alt|capsaicin is hydrophobic ;; it does not dissolve in water ;; capsaicin is fat soluble
+126218|alt|too dilute ;; low concentration ;; not enough gold per liter
+126485|alt|heat and slowly cool ;; heat then cool slowly ;; heating then slow cooling
+126485|not|heat then quench ;; heat and cool quickly
+126673|alt|3, 1, 2, 4; phosphor ;; a) 3 1 2 4 b) phosphors ;; led, cfl, halogen, incandescent; phosphors
+126673|not|3, 1, 2, 4; mercury ;; 1, 3, 2, 4; phosphors
+96508|alt|compiled language
+96508|not|interpreted
+115004|alt|to return the value of a private member ;; get a private variable
+115004|not|set a private variable ;; modify a private variable
+125870|alt|blue has a shorter wavelength ;; smaller wavelength
+125870|not|longer wavelength ;; higher frequency
+125919|not|volatile memory keeps data without power
+126165|alt|absorbs waves and generates wave energy ;; breakwater and wave power generator
+126174|alt|fishing ;; fishing grounds ;; cod fishing
+126307|alt|it comes from the gulf of mexico ;; gulf of mexico
+97374|alt|cirrus, altocumulus, nimbostratus ;; 2 1 3
+97374|not|3, 1, 2 ;; 2, 3, 1
+99276|not|warm air advances over cold air
+111496|alt|15 million k; 5800 k ;; 15 million c; 5500 c ;; 27 million f; 10000 f
+111496|not|27 million f ;; 15 million k
+111501|q|["What was an additional the significance","What was the significance"]|stray words "an additional" left in the question
+111501|alt|tested general relativity ;; confirmed general relativity ;; bending of starlight by gravity
+113414|alt|the plate moves over the hot spot ;; the hot spot is stationary and the plate moves ;; plate motion over a fixed hot spot
+113414|not|the hot spot moves
+117244|a|BIRTHLINE|ALSO ACCEPTED holds answers to other questions (Arcturus/Antares/Bellatrix HR positions and constellations, numbered "1." "2." "3."); remove them
+117244|alt|stellar birthline ;; birth line
+117244|not|zero age main sequence ;; hayashi track
+117481|alt|it measures pressure not depth ;; it measures pressure ;; depth is calculated from pressure
+117481|not|it measures conductivity
+117517|alt|insufficient wave action ;; waves are too small ;; weak waves
+117549|alt|westerly wind blows from the west, westward current flows to the west ;; wind moves east, current moves west
+117549|not|both move west ;; wind blows to the west, current flows from the west
+117562|alt|ice floats and insulates the water below ;; ice insulates the water below ;; ice forms on top and insulates
+117615|alt|a buried block of glacial ice melts ;; melting of buried glacial ice ;; ice block left by a glacier melts
+117615|not|glacial erosion
+117677|alt|precipitation and runoff exceed evaporation ;; more freshwater input than evaporation ;; net gain of fresh water
+117677|not|net loss of freshwater ;; evaporation exceeds precipitation
+117679|alt|water has a higher heat capacity ;; higher specific heat of water ;; water has higher specific heat than air
+117698|alt|time for water to move from the surface to the deep ocean ;; time for surface water to reach the deep ocean
+117747|alt|isostatic is land moving up or down, eustatic is sea level change ;; isostatic is land level change, eustatic is ocean volume change
+117747|not|isostatic is sea level change, eustatic is land level change
+117804|alt|temperature of a parcel brought adiabatically to the surface ;; temperature if raised adiabatically to a reference pressure
+117804|not|in situ temperature
+117902|alt|does not need air ;; no combustion ;; does not need oxygen
+117912|alt|uses less gas ;; less bulky ;; smaller tanks
+117927|alt|volume of water filtered ;; how much water went through the net ;; distance the net was towed
+117963|alt|yes, it detects infrared ;; yes, the ocean emits infrared at night ;; yes, infrared does not need sunlight
+117963|not|no, it needs sunlight ;; yes, it uses visible light
+119557|alt|deep water forms at high latitudes ;; it comes from less saline high-latitude water
+120546|alt|fusion in stars ;; formation of elements in stars by fusion ;; stars fuse light elements into heavier ones
+120546|not|big bang nucleosynthesis
+120803|alt|belts are dark and zones are light ;; belts are dark bands, zones are light bands
+120803|not|belts are light, zones are dark
+120809|alt|it is mostly liquid ;; mostly liquid hydrogen ;; mostly liquid and metallic hydrogen
+120809|not|it is mostly solid
+121208|alt|when a rising parcel is cooler than its surroundings ;; when rising air is denser than the surrounding air
+121208|not|when rising air is warmer than the surrounding air
+121325|alt|no definite shape ;; not spiral or elliptical ;; asymmetric
+121330|alt|when magma cools and forms crystals ;; formation of crystals as magma cools ;; magma cools and solidifies
+125289|alt|obafgkm ;; o b a f g k m
+125289|not|mkgfabo
+125836|alt|sidereal is relative to the stars, synodic is relative to the sun ;; sidereal is one orbit, synodic is one cycle of phases ;; sidereal 27.3 days, synodic 29.5 days
+125836|not|sidereal is one cycle of phases, synodic is one orbit
+125842|alt|seasonal cap is temporary, residual cap is permanent ;; seasonal cap changes with the seasons, residual cap stays all year
+125842|not|seasonal cap is permanent, residual cap is temporary
+125886|alt|the sun and stars appear to circle earth; earth feels stationary ;; stars appear to revolve around earth; we don't feel earth moving
+125912|alt|it rotates faster at the equator ;; 25 days at the equator, 33 days at 75 degrees ;; higher latitudes rotate more slowly
+125912|not|75 degrees north rotates faster ;; they rotate at the same rate
+125939|alt|timing ;; to correct the receiver clock error ;; to determine the time
+125993|alt|slow rotation ;; it rotates too slowly ;; it spins too slowly
+125993|not|it rotates too fast
+126021|alt|lunar year is shorter than solar year ;; 12 lunar months are about 354 days ;; lunar year is about 11 days shorter
+126021|not|lunar year is longer than the solar year
+126054|alt|volcanic plug exposed by erosion ;; eroded volcanic plug ;; hardened magma in a vent exposed by erosion
+126068|alt|brown, they are holes in the clouds ;; brown, we see deeper warmer layers ;; brown ovals because they are holes in the atmosphere
+126068|not|white ovals ;; brown
+126069|alt|faster rotation and more internal heat ;; rapid rotation and internal heat
+126069|not|faster rotation
+126070|alt|gas rises in zones and sinks in belts ;; zones are upwelling, belts are downwelling ;; rising at zones, sinking at belts
+126070|not|gas rises at belts and sinks at zones
+126087|alt|heat ;; atmospheric friction ;; it burns up
+126097|alt|high pressure ;; pressure raises the melting point
+126143|alt|a wave moving upstream with the incoming tide ;; wall of water moving up a river with the rising tide
+126147|alt|spillers because they lose energy gradually ;; spilling breakers; they lose energy gradually
+126147|not|plungers ;; spillers
+126150|alt|waves still driven by the force that made them ;; waves maintained by a continuing disturbing force
+126150|not|free waves
+126157|q|["unlike a perfect an ideal sine wave","unlike an ideal sine wave"]|doubled article "a perfect an ideal"
+126157|alt|crests are sharper than the troughs ;; particles move faster at the crest than at the trough
+126177|alt|seeds clouds that block sunlight ;; provides cloud condensation nuclei that increase cloud cover ;; increases cloud cover
+126184|alt|crust floating in equilibrium on the mantle ;; buoyant balance of the crust on the mantle ;; lithosphere floating in equilibrium on the asthenosphere
+126189|alt|land erosion, sediment deposition, volcanic activity ;; erosion and drowning, deposition, volcanism ;; deposition, volcanism, tectonic movement
+126189|not|wave erosion, marine deposition, biological activity
+126203|alt|tidal forces ;; gravity is stronger on the near side ;; difference in gravity across the object
+126203|not|gravity is too strong
+126238|alt|sand-filled fabric tubes that absorb wave energy ;; sand-filled tubes that act as breakwaters
+126283|alt|light-colored minerals ;; their plumes are light-colored ;; they emit white minerals like barite and silica
+126283|not|they emit iron sulfide minerals ;; they emit steam
+126284|alt|abnormally large waves caused by constructive interference ;; freak waves from constructive interference
+126284|not|tsunami ;; destructive interference
+126287|alt|hotspot track ;; chain of extinct volcanoes over a hotspot ;; hotspot seamount chain
+126302|alt|soiree, southern ocean iron release experiment
+126302|not|soiree ;; sofex
+126313|alt|photosynthesis at the surface, respiration at depth ;; respiration at depth uses oxygen and releases co2
+126313|not|photosynthesis at depth
+126314|alt|higher salinity makes it denser ;; it is saltier and denser ;; high salinity
+126314|not|it is warmer ;; it is less dense
+126373|alt|it reflects sonar ;; it bends sound ;; submarines can hide below it from sonar
+126403|alt|mantle convection ;; convection currents drive the plates
+126403|not|seafloor spreading at ridges
+126406|alt|inclined zones of earthquakes at subduction zones ;; earthquake zones along subducting plates
+126412|alt|tropical at the equator, two subtropical at 30-40 n and s, arctic at 50 n, antarctic at 50 s
+126418|alt|magnetite aligns with earth's magnetic field ;; it becomes magnetized in the direction of earth's field ;; magnetic minerals align with the magnetic field
+126418|not|it solidifies ;; it melts
+126476|alt|latent heat ;; latent heat of condensation ;; condensation releases latent heat
+126476|not|latent heat of evaporation
+126496|alt|trapped ;; they get trapped in the channel ;; they are trapped and travel long distances
+126496|not|they are absorbed
+126500|alt|frasch ;; frasch method ;; frasch mining
+126508|alt|18.6 year nodal cycle ;; 18.6 year lunar cycle ;; precession of the lunar nodes
+126508|not|metonic cycle
+126516|alt|temperature and salinity ;; driven by temperature and salinity differences ;; density differences from temperature and salinity
+126521|alt|unit of ozone ;; measures total column ozone ;; unit of ozone thickness
+126522|alt|rhumb lines are straight lines ;; constant compass bearings are straight lines ;; lines of constant heading are straight
+126522|not|it preserves area
+126677|alt|condensation, evapotranspiration, evaporation ;; 1 3 5 ;; 5, 3, 1
+126677|not|1, 2, 3, 5 ;; 1, 5
+85372|alt|(y+3x)/(y+x) ;; (3x+y)/(x+y)
+92410|alt|it can't fall through the hole ;; a round lid can't fall in ;; so the lid doesn't fall in
+96799|alt|100 ;; 100 square ft ;; 100 ft2
+107137|alt|min at -1, max at 1 ;; minimum at x=-1 and maximum at x=1 ;; relative min at x = -1, relative max at x = 1
+107137|not|max at -1, min at 1 ;; -1, 0, 1
+74084|alt|(0,3,0) ;; 0, 3, 0
+85374|not|momentum ;; linear momentum
+85382|alt|one ninth ;; 1/9 times
+85382|not|1/3 ;; 9
+92678|alt|reduce glare ;; cut glare ;; glare
+93772|rm||"Describe" question whose answer is a full sentence explaining the paradox, not a few words a grader can check
+96355|alt|two systems in thermal equilibrium with a third are in thermal equilibrium with each other ;; thermal equilibrium is transitive ;; if a and c are in thermal equilibrium and b and c are, then a and b are
+96478|alt|kirchhoff's junction law ;; junction rule ;; kirchoff's current law
+96478|not|kirchhoff's loop rule ;; kirchhoff's voltage law
+96541|alt|60 ;; 60°
+96550|alt|antimony, arsenic ;; 1 and 2 ;; arsenic and antimony
+96550|not|1, 2, 3 ;; 3
+96594|alt|3.7 m/s
+96594|not|2.3
+96636|alt|majorana
+96637|alt|orientation ;; object orientation
+96637|not|3, 4 ;; 1, 3
+96677|alt|5.0 x 10^-27 ;; 5.0e-27 ;; 5.0*10^-27 kg*m/s
+96677|not|5.0 x 10^27 ;; 5.0 x 10^-36
+96696|alt|brewster angle ;; brewster ;; polarizing angle
+96696|not|critical angle
+96937|alt|1 2 3 ;; 1, 2, and 3
+96937|not|1, 2, 3, 4 ;; 1, 2
+97137|alt|1320 ;; 1320 m/s ;; 1320 meters per second
+97137|not|660 ;; 2640
+97236|alt|boson
+97236|not|fermions ;; gauge bosons
+97427|alt|120 ;; 120 hz ;; 1.2 x 10^2
+97427|not|60
+100311|alt|over a long time ;; act for a long time ;; long time interval
+100560|alt|every action has an equal and opposite reaction ;; equal and opposite reaction ;; action equals reaction
+100560|not|f=ma
+111300|alt|heat required to raise 1 g by 1 degree celsius ;; heat capacity per unit mass ;; energy to raise one gram one degree
+111300|not|heat capacity ;; latent heat
+111325|alt|time for half to decay ;; time it takes for half of a substance to decay ;; time for half of the atoms to decay
+111488|alt|solar irradiance at earth's distance ;; 1361 w/m^2 ;; power per unit area of sunlight at earth
+111490|alt|1000 w/m^2, absorbed and reflected ;; about 1 kw/m^2; absorbed and scattered by the atmosphere ;; 1000 watts per square meter, absorbed or reflected by the atmosphere
+111490|not|1361 w/m^2
+111561|alt|average power / rated power ;; actual output divided by maximum possible output ;; average output over peak output
+111572|alt|useful energy out / energy in ;; output energy divided by input energy ;; useful output over input
+111572|not|input over output
+115339|alt|uv and ir ;; they were ultraviolet or infrared ;; outside visible light
+126159|alt|light slows down ;; change in speed ;; light changes speed
+126159|not|light speeds up in water
+126675|alt|45, 9.8 ;; 45 degrees, 9.8 meters ;; A) 45 B) 9.8
+126675|not|45 degrees ;; 45, 4.9
+# Picture questions among them (December 17, 2026)
+96971|alt|x ;; 1 and 3 ;; phenylalanine and tyrosine
+96971|not|1, 2, 3 ;; e1
+97021|q|["What small GTPase is responsible","What GTPase is responsible"]|Dynamin is a large (about 100 kDa) GTPase, not a small GTPase.
+97021|not|dynein ;; caveolin
+
+# Fourteen of the longer-answer questions whose ids were still marked checked from before they were left out (December 17, 2026)
+95521|alt|strains are muscles, sprains are ligaments ;; strain muscle, sprain ligament ;; strains affect muscles and sprains affect ligaments
+95521|not|strains are ligaments, sprains are muscles ;; strains are tendons, sprains are muscles
+111023|alt|study of inheritance ;; science of heredity ;; the study of heredity
+115522|alt|lowest resting body temperature ;; body temperature at complete rest ;; lowest body temperature during sleep
+115522|not|average body temperature
+117423|alt|temperature is average kinetic energy, heat is total kinetic energy ;; temperature is average ke, heat is total ke ;; temperature average kinetic energy, heat total energy
+117423|not|temperature is total kinetic energy, heat is average kinetic energy
+118251|alt|crown of tentacles used for feeding ;; ciliated tentacles around the mouth ;; ring of ciliated tentacles for feeding
+96208|alt|complete combustion ;; makes fuel burn more completely ;; add oxygen for complete combustion
+111568|alt|turning coal into liquid fuel ;; converting coal to liquid fuels ;; coal to liquid fuel
+111568|not|coal gasification ;; turning coal into gas
+117776|alt|salinity is constant ;; average ocean salinity stays constant ;; salinity remains nearly constant
+119572|alt|ocean basins opening and closing ;; cycle of ocean basins opening and closing ;; opening and closing of oceans
+121907|alt|solid, iron-magnesium silicates ;; solid; ferromagnesian silicates ;; solid, magnesium iron silicate rock
+121907|not|liquid; magnesium-iron silicates ;; solid
+121911|alt|shallow seas over continents ;; shallow seas covering continental interiors ;; epeiric sea
+122091|alt|carried by ocean currents ;; floats with surface currents ;; it is carried by surface currents
+122091|not|drifts with deep currents
+94233|alt|refracting uses lenses, reflecting uses mirrors ;; refractors lenses, reflectors mirrors ;; refractor uses a lens and reflector uses a mirror
+94233|not|refractors use mirrors, reflectors use lenses
+113544|alt|potential energy due to height ;; stored energy due to height ;; energy due to position in a gravitational field
+# MOOSE 2026 MS and ISOBowl Invitational 2026 Round Robin 1, new from isobowl.com (December 20, 2026)
+126688|alt|chloroplasts
+126690|alt|ribosomes
+126690|not|endoplasmic reticulum ;; mitochondria
+126702|alt|central dogma of molecular biology
+126703|not|1, 2, 3 ;; 2
+126749|alt|O2 ;; oxygen gas
+126780|alt|cancers
+126862|alt|galactose and glucose
+126862|not|glucose and fructose ;; glucose
+126863|alt|bilateral symmetry
+126863|not|radial
+126886|alt|cell walls
+126896|alt|keystone
+126898|alt|invasive
+126920|alt|plasmid
+126933|alt|CO2
+126954|not|spores
+126966|not|seed
+126988|alt|Fe
+126988|not|copper
+127000|not|commensalism ;; parasitism
+127024|alt|rod cells
+127024|not|cones
+127025|not|Batesian
+127036|alt|SR
+127070|alt|CH4
+127070|not|carbon dioxide ;; methanol
+127082|not|biennial ;; perennial
+127128|alt|mitochondrial DNA ;; mtDNA
+127128|not|nuclear DNA
+127209|alt|transmembrane proteins
+127218|alt|the rumen
+127231|alt|zero ;; 0%
+127231|not|0.25 ;; 0.5
+127323|not|11
+127334|alt|fimbria
+127346|alt|HGT
+126680|alt|mol
+126681|alt|electrons
+126689|alt|C
+126693|alt|combustion reaction
+126704|alt|one
+126727|not|sodium sulfite ;; sodium sulfide
+126735|alt|ductile
+126762|alt|neutrons
+126809|alt|precipitate ;; precipitation reaction
+126809|not|dissolution
+126826|alt|hydrogen sulfide gas
+126826|not|sulfur dioxide
+126842|alt|18 degrees Fahrenheit ;; 18 F
+126842|not|50 ;; 33
+126864|alt|Ea
+126864|not|free energy
+126876|alt|3
+126876|not|5.0 ;; 2.0
+126889|alt|Kekule ;; Friedrich August Kekule
+126923|alt|metalloid ;; semimetals
+126946|alt|41.2 g
+126981|alt|gas pressure
+126981|not|temperature
+126797|alt|2 x 10^24 ;; 2e24
+127010|alt|1 ;; plus 1
+127010|not|-1
+127014|alt|0.5 L
+127027|alt|sp2
+127027|not|sp3 ;; sp
+127038|alt|+1 ;; plus 1
+127049|alt|Paschen series
+127049|not|Balmer ;; Lyman
+127073|alt|see-saw ;; seesaw geometry
+127073|not|square planar ;; tetrahedral
+127085|alt|Le Chatelier ;; Le Chatelier's
+127094|alt|retarder ;; negative catalyst
+127094|not|catalyst
+127107|not|109
+127118|alt|chlorine ;; Cl2 gas
+127118|not|sodium
+127127|alt|O
+127127|not|hydrogen
+127131|alt|third law
+127131|not|second law of thermodynamics
+127149|alt|Maillard
+127173|alt|methane
+127223|alt|alcohol
+127245|alt|300 g/mol
+127256|alt|Tollens reagent ;; Tollens
+127268|alt|overvoltage
+127290|not|Fermi surface
+127303|alt|1.3 x 10^-5 ;; 1.3e-5
+127324|alt|negative 2 ;; -2
+127324|not|2 ;; -1
+127337|alt|5/2 ;; 5 to 2
+127337|not|2:5
+127360|alt|chelation
+126993|alt|96 J/K
+126701|alt|base 2 ;; binary
+126701|not|10 ;; 16
+126700|not|1024
+126747|alt|quantum bit ;; qbit
+126839|alt|vibe coding
+126931|alt|bitflip ;; single event upset
+126977|alt|transistors
+127022|alt|FIFO queue
+127022|not|stack
+127207|alt|kalman
+127344|alt|prefix sums ;; prefix sum array ;; cumulative sum
+127344|not|suffix sum
+127226|a|Red dwarfs|Bottom right of the HR diagram is cool dim M-type red dwarfs; brown dwarfs and K-type stars are wrong accepts
+126697|alt|AU ;; astronomical units
+126721|alt|accumulation zone ;; zone of net accumulation
+126721|not|zone of ablation
+126776|alt|spring tides
+126776|not|neap tide
+126800|alt|Na+ ;; sodium ion
+126800|not|chloride ;; magnesium
+126834|alt|nickel and iron ;; Fe and Ni
+126834|not|iron ;; nickel
+126914|alt|Coriolis ;; Coriolis force effect
+126914|not|Ekman transport
+126951|alt|binary star ;; binary system
+126989|alt|iceberg calving ;; ice calving
+127006|alt|pahoehoe lava
+127006|not|aa
+127052|alt|shepherd satellite ;; shepherding moon
+127076|not|100
+127110|alt|Wien's displacement law ;; Wien displacement law
+127110|not|Stefan-Boltzmann law ;; Planck's law
+127122|alt|geodynamo ;; dynamo
+127144|alt|Roche's limit ;; Roche radius
+127144|not|Hill sphere ;; Roche lobe
+127157|alt|latent heat of condensation
+127157|not|sensible heat
+127203|not|gabbro ;; basalt
+127227|alt|beryllium 8 ;; 8Be
+127237|alt|ring galaxy
+127282|alt|paternoster lake ;; paternoster
+127282|not|tarn
+127294|alt|bajadas
+127295|alt|dredge-up
+127306|alt|frame-dragging ;; Lense-Thirring
+127328|alt|embryonic stage
+126699|alt|commutative property ;; commutative
+126733|not|96
+126745|not|5.6 ;; 5
+126769|alt|80pi ;; 80 pi
+126778|alt|2, 7 ;; x=2, x=7 ;; 7 and 2
+126779|alt|1.25
+126790|not|3/11
+126895|alt|4sqrt(3) ;; 4*sqrt(3) ;; 4 root 3
+126928|alt|9/25
+127067|alt|sqrt(43) ;; sqrt 43
+127204|alt|infinite ;; infinity
+127204|not|pi
+127216|alt|0.6
+127216|not|5/13 ;; 4/5
+127238|alt|0.5
+127253|alt|28.8 percent ;; 36/125
+127262|not|1/4 ;; 1/2
+127275|alt|0.333
+127275|not|1/2
+127320|alt|2sqrt(3289)/23 ;; sqrt(13156)/23
+127354|not|4
+126695|alt|gravitational force ;; gravitation
+126713|alt|Newton's third law ;; third law of motion ;; action-reaction
+126713|not|Newton's 2nd law ;; Newton's 1st law
+126718|alt|aerodynamic lift
+126798|alt|springs ;; a spring
+126810|alt|alpha, beta, gamma ;; 1 2 3
+126811|not|constructive interference ;; resonance
+126845|alt|Ohm's law ;; V=IR ;; Ohms law
+126866|alt|force and momentum ;; momentum and force
+126867|alt|momentum change ;; change of momentum
+126912|alt|general theory of relativity ;; GR
+126936|alt|law of refraction ;; Snell
+126937|alt|young's modulus ;; youngs modulus ;; modulus of elasticity
+126937|not|bulk modulus ;; shear modulus
+126942|not|superfluidity
+126958|alt|brownian movement
+126965|alt|cerenkov radiation ;; cherenkov effect
+126982|alt|microwave, infrared, ultraviolet
+127029|alt|4sqrt(5) ;; 4*sqrt(5) ;; 8.94
+127050|alt|TIR ;; total internal reflection
+127051|alt|10pi ;; 31.4
+127063|alt|uncertainty principle ;; heisenberg uncertainty principle
+127172|alt|Faraday's law of induction ;; Faraday law
+127172|not|Lenz's Law ;; Ampere's Law
+127200|alt|Lagrangian points ;; L points
+127212|alt|Gauss's law for magnetism ;; Gauss law for magnetism
+127224|alt|Re
+127264|alt|scotch tape ;; scotch tape method
+127270|not|Peltier effect ;; Hall effect
+127271|alt|omega/17 ;; w/17
+127286|alt|Hohmann transfer orbit
+127293|alt|Maxwells demon
+127339|alt|0.25 ;; 1 to 4
+127362|alt|selectron
+# MOOSE 2026 MS: the two questions put back on the owner's word (December 20, 2026)
+127008|alt|2 1 3 ;; 2,1,3 ;; 2 < 1 < 3
+127008|not|1, 2, 3 ;; 1, 3, 2

@@ -6,6 +6,11 @@
 // (data/removed/, SBData.loadRemoved) too, shown and counted like the rest
 // (until December 1, 2026 they were dimmed, with why, in a column of their
 // own).
+// Everything about a question reads as its packet prints it: the subject
+// (data/packet-subjects/; "GENERAL SCIENCE" here, Biology in Play), the
+// question, the choices and the answer line with its notes and writer's tag
+// (data/packet-wording/), with only typos and the file's damage repaired
+// (December 20 to 22, 2026).
 // The deployed site has a page at each of those addresses, built by
 // tools/build-pages.js from set.html and packet.html, with the content
 // already in the HTML (for search engines) and data-set / data-packet on
@@ -32,7 +37,12 @@
     location.replace(!old ? 'set-list' : isPacket && n > 0 ? packetHref(old, n) : setHref(old));
     return;
   }
+  // The deployed page comes with its content (tools/build-pages.js). When
+  // something can't be downloaded, that stays as it is, rather than an error
+  // or the bank's wording in its place (since December 22, 2026).
+  const built = !!root.querySelector('table, .packet-question');
   function fail(text) {
+    if (built) return;
     root.innerHTML = `<p>${escapeHtml(text)}</p><p><a href="set-list">Back to all sets</a></p>`;
   }
   // The page's main heading, for screen readers (it isn't shown): the set's
@@ -73,26 +83,30 @@
       item.className = 'packet-question';
       const text = document.createElement('div');
       text.className = 'q-text';
-      text.innerHTML = `${escapeHtml(String(q.num || i + 1))}. ` + SBData.readoutHTML(q);
+      text.innerHTML = `${escapeHtml(String(q.num || i + 1))}. ` + SBData.packetReadoutHTML(q);
       item.appendChild(text);
       if (q.visual) item.appendChild(SBData.questionFigures(q));
       if (q.choices) {
         const ch = document.createElement('div');
-        ch.innerHTML = ['W', 'X', 'Y', 'Z'].filter((L) => q.choices[L]).map((L) => `${L}) ${SBData.renderMathHTML(q.choices[L])}`).join('<br>');
+        ch.innerHTML = SBData.packetChoicesHTML(q);
         item.appendChild(ch);
       }
-      const a = q.answer || {};
       const ans = document.createElement('div');
-      ans.innerHTML = 'ANSWER: ' + SBData.answerLineHTML(SBData.answerDisplayText(q), a.letter, SBData.shownAccepts(a), a.reject).replace(/^Answer: /, '');
+      ans.innerHTML = SBData.packetAnswerHTML(q);
       item.appendChild(ans);
       root.appendChild(item);
       if (i < p.questions.length - 1) root.appendChild(document.createElement('hr'));
     });
   }
 
-  SBData.loadSet(slug).then((t) => (t ? SBData.loadRemoved(t).then((removed) => [t, removed]) : [null])).then(([t, removed]) => {
+  SBData.loadSet(slug).then((t) => (t ? Promise.all([t, SBData.loadRemoved(t), SBData.loadPacketSubjects(t), SBData.loadPacketWording(t)]) : [null])).then(([t, removed, printed, wording]) => {
     if (!t) { fail('No set with that name.'); return; }
+    if (built && (removed.failed || !printed || !wording)) return;
     const packets = SBPlay.packetsOf(t.slug, removed);
+    // Each question's subject as its packet prints it (December 20, 2026).
+    packets.forEach((p) => SBData.applyPacketSubjects(p.questions, printed));
+    // And its wording (December 21, 2026).
+    packets.forEach((p) => SBData.applyPacketWording(p.questions, wording));
     if (isPacket) renderPacket(t, packets, packetNum);
     else renderSet(t, packets);
   }).catch((err) => fail(SBData.loadErrorText(err)));

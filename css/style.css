@@ -101,10 +101,12 @@
 /* A switch that's off has QB Reader's grey knob; one that's on keeps the
    white knob on blue. Menus have QB Reader's border. */
 [data-bs-theme=dark] .form-switch .form-check-input:not(:checked), [data-bs-theme=dark] .form-switch .form-check-input:not(:checked):not(:focus) { --bs-form-switch-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%236c757d'/%3e%3c/svg%3e"); }
-[data-bs-theme=dark] .dropdown-menu { --bs-dropdown-border-color: rgba(0, 0, 0, .175); --bs-dropdown-link-hover-bg: var(--bs-tertiary-bg); }
-/* The navbar's Database menu gets a visible edge in dark mode, where the
-   black one above disappears against the page (December 13, 2026). */
-[data-bs-theme=dark] #navbar-navigation .dropdown-menu { --bs-dropdown-border-color: rgba(255, 255, 255, .15); }
+/* Every menu has a faint grey edge in Night, where a black one disappears
+   against the page: the navbar's Database menu since December 13, 2026, and
+   the theme menu, your name's menu and a player's Votekick menu since
+   December 20, 2026 (they had the black edge until then). The tournament
+   picker keeps its own grey border. */
+[data-bs-theme=dark] .dropdown-menu { --bs-dropdown-border-color: rgba(255, 255, 255, .15); --bs-dropdown-link-hover-bg: var(--bs-tertiary-bg); }
 
 /* Links aren't underlined, and hovering doesn't underline them either, as on
    QB Reader: only the colour changes. (Underline on hover removed on
@@ -126,7 +128,11 @@ sup { top: -0.5em; }
 sub { top: 0.25em; }
 
 /* ---------------- Navbar (qbreader look) ---------------- */
-#navbar { background-color: var(--navbar-bg); position: sticky; top: 0; z-index: 1030; }
+/* The navbar scrolls away with the page, as QB Reader's does (since
+   December 21, 2026; from November 4 it stayed at the top of the window,
+   where it hid the player popover in Multiplayer once the list was scrolled
+   up to it). Its z-index keeps its open menus above the page. */
+#navbar { background-color: var(--navbar-bg); position: relative; z-index: 1030; }
 [data-bs-theme=dark] #navbar {
   --bs-navbar-color: rgba(255, 255, 255, .55);
   --bs-navbar-hover-color: rgba(255, 255, 255, .75);
@@ -479,12 +485,23 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 /* ---------------- Multiplayer ---------------- */
 .mp-player-row { text-decoration: none; color: var(--bs-body-color); }
 /* The Votekick menu beside a player's name (QB Reader's caret toggle). */
-.mp-player-row .dropdown-toggle { color: inherit; border: 0; line-height: 1; }
+/* As on QB Reader, the arrow has a 1px border that shows, in the text
+   colour, only while it's pressed or its menu is open (until December 20,
+   2026 it had none). The menu opens under the arrow, from its left edge,
+   or ending at its right edge when there isn't room to the right, as
+   QB Reader's (Popper) does; until then it ran off the screen's edge. */
+/* Its box is Bootstrap's button height, 26 px tall by 18 wide, so the
+   border is QB Reader's tall rounded outline (until December 21, 2026 a
+   line-height of 1 made it an 18 px square that looked like a circle). */
+.mp-player-row .dropdown-toggle { color: inherit; border: 1px solid transparent; }
+.mp-player-row .dropdown-toggle:active, .mp-player-row .dropdown-toggle.show { border-color: currentColor; }
 .mp-player-row .dropdown-menu { top: 100%; left: 0; margin-top: .125rem; }
-.mp-player-row.user-score,
-.mp-player-row.user-score:hover, .mp-player-row.user-score:focus, .mp-player-row.user-score:active {
-  background-color: var(--user-score-background); color: var(--bs-body-color);
-}
+.mp-player-row .dropdown-menu.mp-menu-end { left: auto; right: 0; }
+/* Votekick and Ban carry QB Reader's mt-2, a gap meant to space the two
+   apart; above the first item it left twice the space at the top of the
+   menu as at the bottom, so the first item has none (December 20, 2026). */
+.mp-player-row .dropdown-menu li:first-child > .dropdown-item { margin-top: 0 !important; }
+.mp-player-row.user-score { background-color: var(--user-score-background); color: var(--bs-body-color); }
 .mp-player-row.offline { color: var(--bs-secondary-color); }
 :root { --user-score-background: #FFF9C4; }
 [data-bs-theme=dark] { --user-score-background: #4A90E2; }
@@ -608,17 +625,18 @@ select:disabled { cursor: default; }
 .history-card .card-footer-links { float: none !important; margin-left: auto; white-space: nowrap; }
 
 /* Player popover (Multiplayer), as QB Reader's: 250 px wide, the stats list
-   edge to edge. Drawn over the button bar (1020) but under the sticky navbar
-   (1030), so a row scrolled up under the navbar takes it out of sight. */
+   edge to edge. Drawn over the button bar (1020). */
 .custom-popover { position: absolute; z-index: 1025; width: 250px; max-width: calc(100vw - 16px); --bs-popover-max-width: 100%; --bs-popover-body-padding-x: 0; --bs-popover-body-padding-y: 0; }
 .custom-popover .popover-arrow { position: absolute; }
 .custom-popover .list-group-item { background: transparent; display: flex; justify-content: space-between; align-items: center; }
 /* A count's number sits in the middle of its pill (Bootstrap's badge left
-   it high, December 14, 2026), and a one-digit count is a circle. The
+   it high, December 14, 2026). The pill is Bootstrap's own size, as on QB
+   Reader: 1em of text and .35em above and below (1.7em tall), .65em each
+   side. (From December 14 to 17, 2026 it was a smaller 1.5em circle.) The
    number's box is trimmed to the digits themselves (text-box), so it's
    centred whatever the device's font; where text-box isn't supported, a
    small nudge down does nearly the same. */
-.custom-popover .badge { display: inline-flex; align-items: center; justify-content: center; min-width: 1.5em; height: 1.5em; padding: 0 .45em; line-height: 1; font-variant-numeric: tabular-nums; }
+.custom-popover .badge { display: inline-flex; align-items: center; justify-content: center; height: 1.7em; padding: 0 .65em; line-height: 1; }
 .custom-popover .badge-num { display: block; text-box: trim-both cap alphabetic; }
 @supports not (text-box: trim-both cap alphabetic) { .custom-popover .badge-num { padding-top: .1em; } }
 
@@ -759,3 +777,10 @@ html.mp-direct #lobbyScreen { display: none !important; }
 /* Database's subject chips match Play's subject toggles (December 14, 2026). */
 [data-bs-theme=dark] .chip[data-subject] { --chip-color: #e74c3c; }
 [data-bs-theme=dark] .chip[data-subject].active, [data-bs-theme=dark] .chip[data-subject].active:hover { color: #000; }
+/* Account usernames have no length limit (since December 16, 2026; 24
+   characters before). In the navbar your name stays on one line, cut off
+   with "…" (the whole name shows on hover), and where a page writes it out
+   a long name wraps, even one with no spaces, instead of pushing the page
+   sideways. */
+#account-link { max-width: 14rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#welcomeLine, #username-1, #username-2 { overflow-wrap: anywhere; }

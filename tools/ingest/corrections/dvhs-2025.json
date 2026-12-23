@@ -125,9 +125,9 @@
 {"i":40843,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":40845,"m":22,"set":{"q":"Which of the following fractions is the smallest?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":40853,"m":30,"set":{"q":"What type of alternative energy equipment uses the power of the sun to generate electricity?","a.ax":["PV panels"]}},
-{"i":40855,"m":32,"set":{"q":"What types of rock form from lava cooling?","pg":1},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":40855,"m":32,"set":{"q":"What types of rock form from lava cooling?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":40859,"m":36,"set":{"q":"What is the equivalent resistance of three resistors of 3, 7 and 25 ohms connected in series?"}},
-{"i":40863,"m":40,"set":{"q":"Which of the following scientists came up with the law of evolution by natural selection?","pg":1},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":40863,"m":40,"set":{"q":"Which of the following scientists came up with the law of evolution by natural selection?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":40865,"m":42,"set":{"q":"In which of the following types of alternative energy would you expect electricity to be harvested from water stored behind a dam?","c.Z":"nuclear"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":40867,"m":44,"set":{"q":"Which of the following is an instrument used to measure air pressure?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
@@ -144,7 +144,7 @@
 {"i":40904,"m":35,"set":{"q":"Which of the following is the correct range for the function f(x)=|x|?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":40905,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":19,"q":"What is the equation in slope intercept form of a line that passes through the points (2,4) and (3,5)?","a":true,"a.t":"y=x+2","pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":40907,"m":37},
-{"i":40908,"m":38,"set":{"q":"Which of the following is a chemical change?","c.X":"melting ice","pg":1},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":40908,"m":38,"set":{"q":"Which of the following is a chemical change?","c.X":"melting ice"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":40915,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":40916,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -197,9 +197,8 @@
 [
 {"i":41075,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":21,"q":"Which part of the US experiences diurnal tides?","c":true,"c.W":"East Coast","c.X":"West coast","c.Y":"Gulf of Mexico","c.Z":"no part of the US","a":true,"a.t":"Gulf of Mexico","a.l":"Y","pg":1},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
-{"i":45081,"m":30,"set":{"q":"Which of the following would describe what happens when an animal cell is placed in a hypotonic solution?","c":true,"c.W":"it will shrivel","c.X":"it will plasmolyze","c.Y":"it will become turgid","c.Z":"it will burst","a.t":"it will burst","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]}],
-[
-{"i":71147,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":7,"q":"What number is 150% of 20?","a":true,"a.t":"30"},"order":["s","f","qt","n","q","a"]}],
+{"i":45081,"m":30,"set":{"q":"Which of the following would describe what happens when an animal cell is placed in a hypotonic solution?","c":true,"c.W":"it will shrivel","c.X":"it will plasmolyze","c.Y":"it will become turgid","c.Z":"it will burst","a.t":"it will burst","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":71147,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":7,"q":"What number is 150% of 20?","a":true,"a.t":"30","pg":3},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":96108,"m":15,"set":{"c.W":"Gel electrophoresis","c.X":"Sanger sequencing","c.Y":"Western blotting","c.Z":"Polymerase chain reaction","a.t":"Polymerase chain reaction","a.l":"Z"}}]
 ]

@@ -813,6 +813,17 @@ test('roman and arabic item numbers, and a numbered key answered in order withou
     assert.ok(isCorrect('1 VENUS, 2 MARS, 3 MERCURY', typed, { question: q }), typed);
   }
   assert.ok(!isCorrect('1 VENUS, 2 MARS, 3 MERCURY', 'mars, venus, mercury', { question: q }));
+  // each number run into its answer, as a player types fast (ESBOT 2's
+  // Fourier-series matching bonus, keyed 1) Y; 2) W; 3) X)
+  const qm = 'Which sets of Fourier coefficients match with functions 1, 2, and 3, respectively?';
+  for (const typed of ['1y 2w 3x', '1y, 2w, 3x', '1y2w3x', '1Y 2W 3X.']) {
+    assert.ok(isCorrect('1) Y; 2) W; 3) X', typed, { question: qm }), typed);
+  }
+  for (const typed of ['1y 2x 3w', '1w 2y 3x', '1y 2w', '1y 2w 3x 4z']) {
+    assert.ok(!isCorrect('1) Y; 2) W; 3) X', typed, { question: qm }), typed);
+  }
+  assert.ok(isCorrect('1 VENUS, 2 MARS, 3 MERCURY', '1venus 2mars 3mercury', { question: q }));
+  assert.ok(!isCorrect('1 VENUS, 2 MARS, 3 MERCURY', '1mars 2venus 3mercury', { question: q }));
 });
 
 test('what a keyboard lacks, typed in words or letters, reads as the symbol', () => {
@@ -1002,6 +1013,40 @@ test('an order or range note in the accept list is read, never taken as an answe
   }
   // a "name any N" key and a class named as the answer are answers, not notes
   for (const x of ['ANY 2 OF: EARTH, TITAN, PLUTO', 'ANY CHLOROPHYLL', 'ANY CARBONATE ROCK, CALCITE, OR DOLOMITE']) assert.ok(!globalThis.SBAnswer.isNote(x), x);
+});
+
+test('a ranking typed as names, and numbers whose places matter, are held to their order', () => {
+  const rows = [
+    // [question, key, extra, right answers, wrong answers]
+    ["Order the following 4 minerals from lowest to highest absolute hardness. 1: Quartz 2: Topaz 3: Fluorite 4: Calcite", '4, 3, 1, 2', {},
+      ['4, 3, 1, 2', '4312', 'calcite, fluorite, quartz, topaz'], ['quartz, topaz, fluorite, calcite', '1, 2, 3, 4']],
+    ['Order the following 4 objects from the smallest to the largest: the diameter of a DNA molecule, a Rickettsia, a ribosome, a methionine molecule',
+      'A METHIONINE MOLECULE, THE DIAMETER OF A DNA MOLECULE, A RIBOSOME, A RICKETTSIA', {},
+      ['methionine molecule, diameter of a dna molecule, ribosome, rickettsia'], ['a ribosome, a methionine molecule, a rickettsia, the diameter of a dna molecule']],
+    ['Order the following three types of photosynthesis by decreasing efficiency: 1. C4 2. CAM 3. C3', '2, 1, 3', { accept: ['CAM, C4, C3'] }, ['2, 1, 3', '213', 'cam, c4, c3'], ['3', '1', 'c4, cam, c3']],
+    ['What is the point of intersection of the two lines?', '(5, 1)', {}, ['(5, 1)', '5, 1', '5,1'], ['1, 5', '(1, 5)']],
+    ['What are all possible points of intersection?', '(4, 6) AND (-1, -4)', {}, ['(4,6) and (-1,-4)', '(-1,-4), (4,6)'], ['(6,4) and (-4,-1)', '(4,-1) and (6,-4)']],
+    ['Find the cross product of the two vectors.', '<-1, 2, -2>', {}, ['<-1, 2, -2>', '-1, 2, -2'], ['<2, -1, -2>', '-2, 2, -1']],
+    ['How many unpaired electrons are in the high-spin and low-spin complexes of the ion, respectively?', '3, 1', {}, ['3, 1', '3 and 1'], ['1, 3', '1 and 3']],
+    ['What is the metric signature?', '(8, 1)', { accept: ['(1, 8)'] }, ['8, 1', '(1, 8)', '1, 8'], []],
+    ['What are the independent and dependent variables, respectively, in a study of the height of trees and the amount of water?', 'Amount of water, height of trees', {},
+      ['amount of water, height of trees'], ['height of trees, amount of water']],
+    // items that say which they are can still come in any order
+    ['Find the mean and the standard deviation, respectively, of 2X + 3.', 'MEAN = 17, STANDARD DEVIATION = 10', {},
+      ['mean = 17, standard deviation = 10', 'standard deviation = 10, mean = 17'], ['10 and 17']],
+    // and so can a set
+    ['What are the eigenvalues of the matrix?', '-2, 5', {}, ['-2, 5', '5, -2'], []],
+    ['Denote which cell types LH and FSH act on, respectively.', 'LH – Leydig, FSH – Sertoli', {}, ['LH – Leydig, FSH – Sertoli', 'FSH – Sertoli, LH – Leydig'], []],
+    // even when its question says "respectively", "coordinates" or "matrix"
+    ['Two systems, A and B, are kept at T1 and T2, respectively. Identify all of the following three systems that are internally reversible. 1) System A; 2) System B; 3) Both', '1 AND 2', {}, ['1 and 2', '2, 1'], ['1 and 3']],
+    ['Identify all of the following three statements that are true in polar coordinates: 1) One thing; 2) Two things; 3) Three things', '1 AND 2', {}, ['2, 1'], []],
+    ['Identify all of the following proteins found in the extracellular matrix: 1) Elastin; 2) Albumin; 3) Fibronectin', '1, 3', {}, ['3, 1'], ['1, 2']],
+    ['Identify all of the following that are true. 1) A thing; 2) Another thing; 3) A third thing', '1 AND 3', {}, ['1 and 3', '3, 1'], ['1 and 2']],
+  ];
+  for (const [question, key, extra, right, wrong] of rows) {
+    for (const typed of right) assert.ok(isCorrect(key, typed, { question, ...extra }), `${typed} for ${key}`);
+    for (const typed of wrong) assert.ok(!isCorrect(key, typed, { question, ...extra }), `${typed} for ${key}`);
+  }
 });
 
 test('a word in brackets at the start of a key can be left off', () => {
@@ -1328,4 +1373,84 @@ test('a number followed by the secant of x is not a number of seconds', () => {
   assert.ok(isCorrect('5 sec', '5'));
   assert.ok(isCorrect('5 sec', '5 seconds'));
   assert.ok(isCorrect('30 SEC (ACCEPT: HALF A MINUTE)', '30'));
+});
+
+test('infinity keeps its sign, written as a symbol, a sign or a word (December 20, 2026)', () => {
+  for (const typed of ['-infinity', '−∞', '-∞', 'negative infinity', 'minus infinity', '-inf']) assert.ok(isCorrect('−infinity', typed), typed);
+  for (const typed of ['infinity', '∞', '+∞', 'positive infinity']) assert.ok(!isCorrect('−infinity', typed), typed);
+  for (const typed of ['infinity', '∞', '+infinity', 'positive infinity', 'inf']) assert.ok(isCorrect('infinity', typed), typed);
+  for (const typed of ['-infinity', '-∞', 'negative infinity']) assert.ok(!isCorrect('infinity', typed), typed);
+  assert.ok(isCorrect('(−∞, 3)', '(-infinity, 3)'));
+  assert.ok(!isCorrect('(−∞, 3)', '(∞, 3)'));
+  assert.ok(isCorrect('−infinity, (ln(x))^2/2 + C', '-infinity, (ln x)^2/2 + C'));
+  assert.ok(!isCorrect('−infinity, (ln(x))^2/2 + C', 'infinity, (ln x)^2/2 + C'));
+});
+
+test('a small typo is Close: two letters swapped, or one slip in a four-letter word (December 20, 2026)', () => {
+  for (const [key, typed] of [['NEUTRON', 'nuetron'], ['HELIUM', 'heluim'], ['ENTROPY', 'entorpy'], ['NOBLE GASES', 'nobel gases'], ["NEWTON'S THIRD LAW", 'newtons thrid law'], ['IRON', 'irn'], ['IRON', 'iorn'], ['ZINC', 'zinx']]) {
+    const g = grade(key, typed);
+    assert.ok(!g.correct && g.close, `${typed} for ${key}`);
+  }
+  // still wrong, not Close: three-letter words, contrasting terms, other answers
+  for (const [key, typed] of [['DNA', 'rna'], ['ATP', 'adp'], ['HYPERTONIC', 'hypotonic'], ['IRON', 'neon'], ['MEIOSIS', 'mitosis']]) {
+    const g = grade(key, typed);
+    assert.ok(!g.correct && !g.close, `${typed} for ${key}`);
+  }
+});
+
+test('superscripts in a key are exponents, as typed ones are (December 20, 2026)', () => {
+  assert.ok(!isCorrect('8π²', '8π'));
+  assert.ok(!isCorrect('x²', 'x'));
+  for (const typed of ['8π^2', '8 pi^2', '8π²', '8 pi squared']) assert.ok(isCorrect('8π²', typed), typed);
+  assert.ok(isCorrect('19.6 m/s²', '19.6 m/s^2'));
+});
+
+test('a division sign left out makes an expression wrong (December 20, 2026)', () => {
+  for (const typed of ['h(2pi)', 'h 2 pi', 'h*(2π)']) assert.ok(!isCorrect('h/(2π)', typed), typed);
+  assert.ok(!isCorrect('x/y', 'xy'));
+  for (const typed of ['h/(2pi)', 'h/(2*pi)', 'h / (2 π)']) assert.ok(isCorrect('h/(2π)', typed), typed);
+  // a ratio written with a colon, and a missing times sign, are fine
+  assert.ok(isCorrect('4/π', '4 : π'));
+  assert.ok(isCorrect('1/(i*hbar)', '1/(i hbar)'));
+});
+
+test('the number in front of a variable, or of √ or π, is not the answer (December 21, 2026)', () => {
+  assert.ok(!isCorrect('90 x^3', '90'));
+  assert.ok(!isCorrect('2 root pi', '2'));
+  assert.ok(isCorrect('90 x^3', '90x^3'));
+  // a real unit can still be left off
+  assert.ok(isCorrect('90 METERS', '90'));
+});
+
+test('a number with a unit has to be the right size in that unit (December 21, 2026)', () => {
+  const kpa = { accept: ['3,700 KILOPASCALS'] };
+  assert.ok(!isCorrect('3.7 × 10^6 PASCALS', '3700 pascals', kpa));
+  for (const typed of ['3700 kPa', '3,700 kilopascals', '3.7 x 10^6 pascals', '3700000 Pa']) assert.ok(isCorrect('3.7 × 10^6 PASCALS', typed, kpa), typed);
+  assert.ok(!isCorrect('4.05 × 10^5 J', '4 J'));
+  assert.ok(isCorrect('4.05 × 10^5 J', '405 kJ'));
+});
+
+test('"Name any four of the six quarks" takes four, though the key lists all six', () => {
+  const quarks = 'Name any four of the six quarks.', q = 'UP, DOWN, CHARM, STRANGE, TOP, BOTTOM';
+  for (const typed of ['up, down, top, bottom', 'strange charm bottom up', 'up, down, charm, strange, top, bottom']) assert.ok(isCorrect(q, typed, { question: quarks }), typed);
+  for (const typed of ['up, down, top', 'up, down, top, photon', 'up, up, down, top']) assert.ok(!isCorrect(q, typed, { question: quarks }), typed);
+  assert.ok(isCorrect('Three of: HYDROXYL, CARBONYL, CARBOXYL, AMINO, PHOSPHATE', 'hydroxyl, amino, phosphate', { question: 'Name three of the six most common functional groups.' }));
+  // in their order where the question asks for one
+  const gases = 'From the lowest to the highest atomic number, give the full names of 4 noble gases:', g = 'HELIUM; NEON; ARGON; KRYPTON; XENON; RADON';
+  assert.ok(isCorrect(g, 'neon, argon, krypton, radon', { question: gases }));
+  assert.ok(!isCorrect(g, 'argon, neon, krypton, radon', { question: gases }));
+  // never "the three", which wants them all
+  assert.ok(!isCorrect('COPPER, SILVER, GOLD', 'copper, silver', { question: 'Name the two coinage metals and gold.' }));
+});
+
+test('one extreme to the other is an order, whatever the verb', () => {
+  for (const [question, key, wrong] of [
+    ['Give the following 4 components of a root from innermost to outermost: 1) Pericycle 2) Endodermis 3) Xylem 4) Cortex', '3, 1, 2, 4', '3, 2, 1, 4'],
+    ['List the following 4 by coolest to hottest. 1) Lightning; 2) Core; 3) Photosphere; 4) Corona', '2,3,1,4', '1, 2, 3, 4'],
+    ['Organize the following four snow types according to increasing insulating effect: 1) a; 2) b; 3) c; 4) d.', '2, 1, 4, 3', '1, 2, 3, 4'],
+    ['What are the 3 general layers of the Sun\'s atmosphere from INNERMOST to OUTERMOST?', 'PHOTOSPHERE; CHROMOSPHERE; CORONA', 'corona, chromosphere, photosphere'],
+  ]) {
+    assert.ok(isCorrect(key, key.toLowerCase(), { question }), question);
+    assert.ok(!isCorrect(key, wrong, { question }), `${wrong} for ${key}`);
+  }
 });
