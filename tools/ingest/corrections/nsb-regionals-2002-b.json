@@ -608,7 +608,7 @@
 {"i":88783,"m":1},
 {"i":88784,"m":2,"set":{"a.t":"at the equivalence point, the pH is primarily controlled by the acetate ion"},"sub":{"a":["t","l"]}},
 {"i":88785,"m":4},
-{"i":125638,"m":3,"set":{"q":"Calculate the density, in grams per liter, of helium gas at 100 K and at a pressure of 2 atmospheres:","a.t":"1"},"del":["pg"],"order":["qt","n","s","f","q","a"]},
+{"i":125638,"m":3,"set":{"q":"To the nearest whole number, what is the density, in grams per liter, of helium gas at 100 K and at a pressure of 2 atmospheres?","a.t":"1"},"del":["pg"],"order":["qt","n","s","f","q","a"]},
 {"i":88786,"m":5,"set":{"a.ac":["240,000 KM/SEC"]}},
 {"i":88787,"m":6},
 {"i":88788,"m":7,"set":{"a.ax":["500 Mpc"]}},

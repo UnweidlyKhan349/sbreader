@@ -8,7 +8,7 @@
 [
 {"i":5837,"m":4},
 {"i":5838,"m":5},
-{"i":5839,"m":6,"set":{"q":"What is the indefinite integral of the function sec x tan x?","a.t":"SECANT OF X PLUS C"}},
+{"i":5839,"m":6,"set":{"q":"What is the indefinite integral of the function sec x tan x?","a.t":"sec(x) + C","a.rj":["SECANT OF X","sec(x)"],"a.ax":["SECANT OF X PLUS C","secant x plus c"]}},
 {"i":5840,"m":7,"set":{"q":"What is the 10th positive number that is 2 mod 4, 5 mod 7, and 9 mod 11?"}},
 {"i":5841,"m":8,"set":{"a.ax":["mass density","rho","density of the substance"]}},
 {"i":5842,"m":9,"set":{"a.ax":["the height h"]}},

@@ -57,7 +57,7 @@
 {"i":25019,"m":21,"set":{"q":"Identify all of the following three statements that are true of the Dirac equation: 1) It predicts the existence of antiparticles; 2) It is Lorentz invariant; 3) It describes photons and other massless bosons."}},
 {"i":25020,"m":22,"set":{"q":"The seesaw mechanism is intended to explain the imbalance between which of the following?","a.t":"Neutrino and quark masses"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":25022,"m":24,"set":{"a.t":"1) GIBBS PHASE RULE; 2) X IS NEMATIC, Y IS SMECTIC","a.ax":["gibbs phase rule, nematic and smectic","phase rule, X is nematic and Y is smectic"],"a.rj":["gibbs phase rule, X is smectic and Y is nematic"],"im":[{"f":"sbl/25022.webp","w":692,"h":685}]},"order":["s","f","qt","n","q","a","im","pg"]},
-{"i":25021,"m":23,"set":{"q":"Identify all of the following three statements that are true about the bifluoride anion HF2^(-): 1) It is formed from the dissociation of acids in liquid HF; 2) It is bent; 3) It exhibits 3-center-4-electron bonding.","a.t":"1 AND 3"}},
+{"i":25021,"m":23,"set":{"q":"Identify all of the following three statements that are true about the bifluoride anion HF2^(-): 1) It is formed when a strong acid gives a proton to liquid HF; 2) It is bent; 3) It exhibits 3-center-4-electron bonding."}},
 {"i":25023,"m":25},
 {"i":25024,"m":26},
 {"i":25025,"m":27,"set":{"q":"A linear map f from R^2 to R^2 maps the point (x, y) to the point (x, x + y). Which of the following best describes the Jacobian determinant of this transformation?","a.t":"1"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

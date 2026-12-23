@@ -53,7 +53,7 @@
 "25017":{"al":"1 AND 3 [YL]"},
 "25019":{"q":"[8] Identify all of the following three statements that are true of the Dirac equation: 1) It predicts the existence of antiparticles; 2) It is Lorentz invariant; 3) It describes photons and other massless bosons.","al":"1 AND 2 [QM, DK]"},
 "25020":{"q":"[9] The seesaw mechanism is intended to explain the imbalance between which of the following?","al":"Z) NEUTRINO AND QUARK MASSES [Particle, DK]"},
-"25021":{"al":"3 ONLY [YL]","q":"Identify all of the following three statements that are true about the bifluoride anion HF2^(-): 1) It is formed from the dissociation of acids in liquid HF; 2) It is bent; 3) It exhibits 3-center-2-electron bonding."},
+"25021":{"q":"Identify all of the following three statements that are true about the bifluoride anion HF2^(-): 1) It is formed from the dissociation of acids in liquid HF; 2) It is bent; 3) It exhibits 3-center-2-electron bonding.","al":"3 ONLY [YL]"},
 "25022":{"al":"1) GIBBS PHASE RULE; 2) X - NEMATIC, Y - SMECTIC [YL] (Peters et al., 2020)"},
 "25023":{"al":"MENIERE’S DISEASE [SF]"},
 "25024":{"al":"INCRETINS [SF]"},

@@ -561,3 +561,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Firefox: Tab stays inside an open dialog, as in other browsers. It went on to the page behind it.
 - Multiplayer: the room's history says "Bob left the game" also when Bob was the player whose browser ran the game. Only the others' leaving was mentioned.
 - Multiplayer: when the player whose browser ran the game left a room of three or more, one of the others could be stuck on the old question while the rest played on, and the history could name the wrong player as having left. Everyone now follows whoever takes over.
+- The questions brought back on December 22 were read a second time. One had a wrong key (25021, the bifluoride ion), three had two right choices, one had a wrong fact and one didn't say how to round; all are fixed. Nine more questions take right answers they refused, such as "sec x + C" and "TOV limit".
+- About 100 questions had a plain misspelling ("equillibrium", "occuring", "principle quantum number") or a lost superscript. They are fixed, here and on the packet pages.

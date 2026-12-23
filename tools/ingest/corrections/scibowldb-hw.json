@@ -4098,7 +4098,7 @@
 [
 {"i":96295,"m":0,"set":{"n":23,"c.Z":"rock salt"},"sub":{"a":["t","l"]}}],
 [
-{"i":93310,"m":0,"set":{"n":27,"c.Z":"CPU registers"},"sub":{"a":["t","l"]}}],
+{"i":93310,"m":0,"set":{"s":"energy","n":27,"c.Z":"CPU registers"},"sub":{"a":["t","l"]}}],
 [
 {"i":93990,"m":0,"set":{"n":739,"q":"Bob is tumbling at 4 m/s when he starts down a frictionless ramp with a height of 2.4 meters. Using g = 10 m/s^2, what is his final speed at the bottom of the ramp?"},"sub":{"a":["t","l"]}}],
 [

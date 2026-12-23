@@ -94,7 +94,7 @@
 {"i":5082,"m":2,"set":{"q":"According to Descartes’ Rule of Signs, what is the minimum possible number of negative roots to the polynomial 4x^4 - 5x^3 + 6x^2 + 4x + 1?","a.t":"0"}},
 {"i":5083,"m":3},
 {"i":5084,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":5085,"m":6,"set":{"s":"phys","a.t":"TORQUE EQUALS MOMENT OF INERTIA TIMES ANGULAR ACCELERATION","a.ax":["TAU EQUALS I TIMES ALPHA","torque = i alpha","tau = i alpha","net torque equals moment of inertia times angular acceleration"]}},
+{"i":5085,"m":6,"set":{"s":"phys","a.t":"TORQUE EQUALS MOMENT OF INERTIA TIMES ANGULAR ACCELERATION","a.ax":["TAU EQUALS I TIMES ALPHA","torque = i alpha","tau = i alpha","net torque equals moment of inertia times angular acceleration","torque = moment of inertia times angular acceleration","torque = moment of inertia * angular acceleration"]}},
 {"i":5086,"m":7,"set":{"s":"phys","q":"Researchers at the University of Colorado are studying conservation of angular momentum in lasers. By name or number, identify all of the following four equations that are equivalent to conservation of angular momentum: 1) τ = 0; 2) J = 0; 3) dτ/dt = 0; 4) dJ/dt = 0."}},
 {"i":5087,"m":8},
 {"i":5088,"m":9},

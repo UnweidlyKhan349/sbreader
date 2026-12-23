@@ -18,10 +18,10 @@ Under the hood it's a static site (a searchable question database, a solo buzzer
 |---|---|
 | Biology | 23,588 |
 | Earth & Space | 22,461 |
-| Physics | 20,677 |
-| Math | 17,433 |
+| Physics | 20,673 |
+| Math | 17,436 |
 | Chemistry | 20,315 |
-| Energy | 4,224 |
+| Energy | 4,225 |
 
 This README covers what the site does, how it's built, the data format, and how to run and test it. Where the questions came from and how they were cleaned is in [docs/data-history.md](docs/data-history.md), the per-tournament counts are in [docs/tournaments.md](docs/tournaments.md), and site changes are in [CHANGELOG.md](CHANGELOG.md).
 
@@ -317,6 +317,8 @@ tools/restore-long-answers-2026-12-17.js   one-off: put back the questions left 
 tools/restore-short-answers-2026-12-22.js   one-off: put back 13 questions left out as explanations whose answer is a term, a number or one short phrase
 tools/restore-fixed-2026-12-22.js  tools/restore-fixed-2026-12-22.json   one-off: put back 967 questions left out as wrong, unreadable or copies, with the fix each needed, and adds two picture questions (see docs/data-history.md)
 tools/restore-dated-2026-12-22.json   the second batch for the same script: 38 questions left out as dated, "not science" or a repeat, reworded so the answer holds (see docs/data-history.md)
+tools/second-reading-2026-12-23.js   one-off: the fixes from a second reading of the questions put back on December 22, 2026 (see docs/data-history.md)
+tools/typos-2026-12-23.js   one-off: plain misspellings and lost superscripts, in the bank, the unplayed questions and the packet pages
 tools/packet-answers-as-keys-2026-12-17.js one-off: make the packet's printed answer the main key again where it had been cut down, keeping the short form as the first accept (see Text and notation conventions)
 tools/packet-answer-lines-2026-12-17.js one-off: make the packet's answer line the main key where the bank's key had dropped units, a sentence, labels or part of a name, keeping the old key as the first accept (see Text and notation conventions)
 tools/packet-alternatives-2026-12-20.js  one-off: shows the alternatives a packet prints in its answer line as accepts, in the packet's order, with the packet's first as the key
