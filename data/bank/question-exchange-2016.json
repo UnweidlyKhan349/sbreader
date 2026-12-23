@@ -280,7 +280,7 @@
 {"rl":"Aug 25 · Blair","r":null,"u":"https://scibowldb.com/tossup/4655","q":[
 {"i":95152,"s":"chem","f":"SA","qt":"tossup","n":3,"q":"What is the hydrogen deficiency in the molecule 3-bromobenzaldehyde?","a":{"t":"5"}}]},
 {"rl":"Aug 25 · Blair","r":null,"u":"https://scibowldb.com/bonus/4655","q":[
-{"i":95153,"s":"chem","f":"SA","qt":"bonus","n":4,"q":"What gas is most commonly used in the mobile phase of gas chromatography?","a":{"t":"HELIUM GAS","ac":["HELIUM"],"ax":["NITROGEN"]}}]},
+{"i":95153,"s":"chem","f":"SA","qt":"bonus","n":4,"q":"What gas is most commonly used in the mobile phase of gas chromatography?","a":{"t":"HELIUM GAS","ac":["HELIUM"]}}]},
 {"rl":"Aug 25 · Blair","r":null,"u":"https://scibowldb.com/tossup/4656","q":[
 {"i":95154,"s":"phys","f":"MC","qt":"tossup","n":5,"q":"Which of the following is characterized by the inelastic scattering of a photon?","c":{"W":"Raman scattering","X":"Rayleigh scattering","Y":"Rutherford scattering","Z":"Thomson scattering"},"a":{"t":"Raman scattering","l":"W"}}]},
 {"rl":"Aug 25 · Blair","r":null,"u":"https://scibowldb.com/bonus/4656","q":[

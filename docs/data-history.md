@@ -879,6 +879,23 @@ The owner asked whether every question removed as incorrect had been looked at a
 - *A new case for the packet pages*: where a fix gave a short-answer question choices, the pages said the choices were the packet's. `"c": null` now says the packet has none.
 - *Found by the grader's tests on the way*: "list … by coolest to hottest" and about 30 like it took any order, and "name any four of the six quarks" wanted all six in about 35 questions. Both are fixed in the grader (README, Answer grading).
 
+### Accepted answers that were wrong (December 23, 2026)
+
+The owner's rule: no question may take a wrong answer. Every stored accept was compared with its key, and the whole bank was typed at the grader with wrong answers (`tools/false-positives.js`). 147 questions had an accept that let one through. The grader's own mistakes are in the README (Answer grading).
+
+- **One item for a whole list**: an answer line such as "ALL (accept 1, 2, 3)" had been split at its commas, so `1` alone passed for ALL (68351, 12781, 54975 and about 35 more). The pieces are joined again.
+- **Pieces of an answer line**: `RESPECTIVELY`, `S`, `OF MOTION`, `NEBULA`, `JOHN`, `KILOGRAM INVERSE ME-`, `number alone` were stored as answers. Removed, or put back together (31494 takes Gibbs and Helmholtz free energy again).
+- **A unit alone for a number**: `NEWTONS` for 250, `Hz` for 200, `WAYS` for 6 (17 questions).
+- **One part of a two-part key**: `CARBON TETRAFLUORIDE` for "CF4 and tetrahedral", `INTERNATIONAL GEOPHYSICAL YEAR` where the year is asked too.
+- **Wrong as science or for the question**: added accepts such as `NITROGEN` for helium, `THERMOSPHERE` for the exosphere, `BAUXITE` for aluminum, `SATURN` for Jupiter, `LASER` for lidar, `GRAVITY WAVES` for gravitational waves, `HEART FAILURE` for a heart attack, `10^4` for 10^3.
+- **The packet's own accepts, removed because they are wrong**: `EMPTY SET` for zero (1683), `ROM` and `FLASH MEMORY` for dynamic RAM (41759), permittivity for permeability (45522), `TETRAHEDRAL` for trigonal pyramidal (63760, 63781), `2 AND 3` where the key is 1, 2, 3 (20754), `All but 1` of four for 2 and 3 (15176), `-2 < x ≥ 2` (73605), and `PO4^-`, now `PO4^(3-)` (73494, 66237). The packet pages still print them.
+- **Names the question gives away**: 21 added accepts only said the question back ("also known as carbolic acid, what toxic solid …" took `carbolic acid`; also `calciferol`, `immunoblot`, `GLPC`, `TSE`, `Cdks`, `land bridges`, `ENERGY GAP`, `STRONG FORCE`): 1609, 2749, 13734, 21969, 29621, 34407, 40590, 90457, 93897, 93920, 93959, 94291, 102961, 103137, 104442, 105835, 113304, 116171, 116972, 118274, 121498. Such names stay where the packet itself accepts them (102265 Seven Sisters, 102364 suckerfish, 98730 origin of replication, 1683 null).
+- **92694** ("Name any TWO of these particles"): the force in brackets after each particle was taken as another name for it, so "electromagnetic and weak force" passed. The key now lists the particles only.
+- **Two things asked, either order taken**: 37 questions that ask for two or three different things without "respectively" ("the perimeter and area", "the coordination number and the number of atoms", "smallest and largest") got the note `in that order` (7004, 70945, 115153, 32812, 62710 and others). 108992 got `in any order`: `C-12, Fe-56` says which element is meant. 73796 keeps both orders, since its packet accepts them.
+- **15226** now also takes its answer by name (`zero and one`), which it had refused.
+- **Both orders kept**: 127329 (andesite and diorite have the same composition) and 24468 (water's pKa is given as 14 or as 15.7, below or above methanol's 15.5).
+- Also tidied: 117422's key "ALL bu 3", 10338's integrals ("ln —sec x + tan x—" is ln|sec x + tan x|), and three questions whose item numbers were stuck to the word before (109438, 114910, 53648).
+
 ### Raw code left in math (December 22, 2026)
 
 Every played question's text, choices, key, accepts and rejects were rendered as the site shows them and searched for code that came through (LaTeX commands, `$`, braces, carets, tags, entities, control and garbled characters). Four had some: 120134's key was `8\sqrt{2}` (now 8√2), 119492's `6.022 * 10 ^ 23` (6.022 × 10^23), 122146 asked about `10 ^ 15` (10^15), and 116093's buffer pairs had backslashes for slashes and a stray full stop. 119534's caret stands before a blank to fill in, and stays.

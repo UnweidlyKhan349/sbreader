@@ -528,7 +528,6 @@ test('the last word (experiment, effect, law, relation, ...) can go when the wor
     // two words or more
     ['PAULI EXCLUSION PRINCIPLE', 'pauli exclusion'], ['QUANTUM HALL EFFECT', 'quantum hall'], ['MILLIKAN OIL DROP EXPERIMENT', 'millikan oil drop'],
     ['IDEAL GAS LAW', 'ideal gas'], ['DOUBLE SLIT EXPERIMENT', 'double slit'], ['CENTRAL LIMIT THEOREM', 'central limit'], ['RIGHT HAND RULE', 'right hand'],
-    ['CITRIC ACID CYCLE', 'citric acid'],
     // one describing or long word
     ['PHOTOELECTRIC EFFECT', 'photoelectric'], ['GREENHOUSE EFFECT', 'greenhouse'], ['PYTHAGOREAN THEOREM', 'pythagorean'], ['UNCERTAINTY PRINCIPLE', 'uncertainty'],
     ['NEBULAR HYPOTHESIS', 'nebular'], ['INDUCTIVE EFFECT', 'inductive'],
@@ -536,6 +535,7 @@ test('the last word (experiment, effect, law, relation, ...) can go when the wor
   ]) assert.ok(isCorrect(key, typed), `${typed} for ${key}`);
   for (const [key, typed] of [
     // what's left has to be all there, and right
+    ['CITRIC ACID CYCLE', 'citric acid'], // the acid, not the cycle (since December 23, 2026)
     ['MICHELSON-MORLEY EXPERIMENT', 'michelson'], ['MICHELSON-MORLEY EXPERIMENT', 'experiment'], ['PAULI EXCLUSION PRINCIPLE', 'pauli'],
     ['PAULI EXCLUSION PRINCIPLE', 'exclusion'], ['KREBS CYCLE', 'calvin'],
     // a short everyday noun or a substance is another answer by itself

@@ -214,6 +214,7 @@
     const t = String(questionText).replace(/\bthe order (?=[A-Z][a-z]{4,})/g, 'the ');
     if (/\b(order|rank|arrange)\b(?:[^.?!]{0,20}\b(the following|these|below)\b)/i.test(t)
       || /\bin order (from|of)\b[^.?!]{0,60}\bto\b/i.test(t)
+      || /\bin order,? (?:from the|by|starting|beginning)\b/i.test(t)
       || /\bfrom\b[^.?!]{0,30}\bto\b[^.?!]{0,10}\b(order|arrange|rank)\b/i.test(t)) return true;
     // Longer stems put the measured quantity between the verb and "the
     // following" ("Order the convectively available potential energy of the
@@ -224,6 +225,14 @@
     // the same)
     if (/\bin\s+order\s+of\s+(increasing|decreasing|ascending|descending)\b/i.test(t)) return true;
     if (/\b(identify|select|choose|name)\s+all\b/i.test(t)) return false;
+    // "In what order do tRNAs go through the sites", "State the order in
+    // which they reach the bottom", "in the order that they appear", "what is
+    // the order of the chambers" (since December 23, 2026)
+    if (/\bstarting\s+(?:from|with)\b[^.?!:]{0,60}\b(?:list|give|name|order)\b/i.test(t)
+      || /\bin\s+(?:what|which)\s+(?:[a-z]+\s+)?order\s+(?:do|does|did|will|would|should|are|is|were|can|must)\b/i.test(t)
+      || /\border\s+(?:in\s+which|that|they)\b/i.test(t)
+      || /\bwhat\s+is\s+the\s+(?:[a-z]+\s+)?order\s+of\s+(?:the\s+|these\s+|those\s+)?(?:[a-z]+\s+)?(?:chambers|stages|steps|phases|layers|events|colors|structures|organs|planets|genes|levels)\b/i.test(t)
+      || /\bin\s+(?:the\s+)?(?:correct|proper|right)\s+[a-z]+\s+order\b/i.test(t)) return true;
     // "Place the following three stages ...", "Order following groups ...",
     // "put the following four steps in order to summarize ..." (where "in
     // order to" isn't a purpose), "into order", "in their proper order"
@@ -269,9 +278,14 @@
   // (TACHOCLINE, …)", "1. INFLATION 3. RECOMBINATION 2. REIONIZATION").
   function canonicalizeRanked(raw, itemCount, typed) {
     if (!itemCount) return null;
+    if (typed && /[+\-−–](?!\s*[>→])/.test(String(raw).replace(/(\d)\s*[-−–]\s*(?=\d)/g, '$1 '))) return null;
     const up = romanItemsToDigits(normalize(raw));
     if (!up) return null;
     if (typed && !/^[1-9]+$/.test(up) && !/^[1-9](?:\s+(?:(?:AND|THEN)\s+)?[1-9])*$/.test(up)) return null;
+    // (digits stuck to letters are a name's, not item numbers: "5p, 6s, 4f, 5d",
+    // "sp3, sp2, sp")
+    if (!typed && (/[A-Z]\d|\d[A-Z]/.test(up) || /[1-9]\s*[\^_*]|\d-[A-Za-z]|[A-Za-z]-\d|\(\s*-?\d+(?:\.\d+)?\s*,|\^\s*\(?\s*[1-9]/.test(raw))) return null;
+    if (!typed && (/\d\s*[/.]\s*\d|\d\s*%/.test(raw) || (!/\d/.test(raw) && /[A-Z]{2,}/.test(up.replace(/\b(?:AND|THEN|ONLY|THE|ITEMS?|[IVX]+)\b/g, ''))))) return null;
     const all = (up.match(/[1-9]/g) || []).map(Number);
     if (typed && all.some((d) => d > itemCount)) return null;
     const digits = all.filter((d) => d <= itemCount);
@@ -294,13 +308,19 @@
     return m ? parseInt(m[1], 10) : null;
   }
   // A key without a note in brackets at its end: "ALL (1, 2, 3)" -> "ALL".
-  function withoutEndNote(key) { return String(key).replace(/\s*\([^()]*\)\s*$/, ''); }
+  // (after a space: the "(+)" of "CO^(+)" is its charge, not a note)
+  function withoutEndNote(key) { return String(key).replace(/\s+\([^()]*\)\s*$/, ''); }
 
   // Try to interpret a string as a "list of item numbers" answer, e.g.
   // "1 AND 3", "1, 3", "13", "ALL", "3 ONLY", "NONE" -> canonical sorted-digit string like "13".
   // Returns null if it doesn't look like a list-style answer.
   function canonicalizeList(raw, itemCount) {
     if (!itemCount) return null;
+    // "1-5" is items 1 to 5; any other dash before a digit is a sign or part
+    // of a name ("(-1, -2)"), so the digits aren't item numbers
+    const run = String(raw).trim().match(/^([1-9])\s*[-−–]\s*([1-9])$/);
+    if (run && +run[1] < +run[2] && +run[2] <= itemCount) return digitsToCanonical(range(+run[1], +run[2]));
+    if (/[-−–]\s*\d/.test(raw)) return null;
     const up = romanItemsToDigits(normalize(raw));
     if (!up) return null;
 
@@ -325,8 +345,9 @@
     // "1 AND 3", "1, 3", "3 ONLY", "2 AND 3 ONLY" - must contain a real list
     // separator (comma) or list word (AND/OR/ONLY), never a bare number like
     // "144", which is not a list-style answer at all.
+    // (whole words: "NO AND O2" and "L1 AND L3" aren't lists of items)
     const hasListWord = /\b(AND|OR|ONLY)\b/.test(up) || up.includes(',');
-    if (hasListWord && /^[1-9OANDRLY,\s]+$/.test(up.replace(/ONLY/g, '').replace(/AND|OR/g, ''))) {
+    if (hasListWord && up.split(/[\s,]+/).every((w) => !w || /^(?:[1-9]+|AND|OR|ONLY)$/.test(w))) {
       const digits = (up.match(/[1-9]/g) || []).map(Number);
       if (digits.length && digits.every((dd) => dd <= itemCount) && new Set(digits).size === digits.length) {
         return digitsToCanonical(digits);
@@ -406,7 +427,29 @@
   // spaces and no part-of-a-name matches.
   function resolveTermsToNumbers(raw, itemTexts, strict) {
     if (!itemTexts || !itemTexts.length || !raw) return null;
-    const trimmed = raw.trim();
+    // logic gates: "and, or" are the items themselves, not words between them
+    if (itemTexts.some((t) => /^(?:and|or)$/i.test(t))) {
+      const names = itemTexts.map((t) => t.toUpperCase());
+      const said = raw.toUpperCase().match(/[A-Z]+|[,;]/g) || [];
+      const nums = [];
+      let joined = true; // is the next word an item, whatever it is?
+      for (let i = 0; i < said.length; i++) {
+        if (/[,;]/.test(said[i])) continue;
+        if (said[i] === 'AND' && !joined && /^[A-Z]/.test(said[i + 1] || '')) { joined = true; continue; }
+        nums.push(names.indexOf(said[i]) + 1);
+        joined = false;
+      }
+      return nums.length && nums.every(Boolean) && new Set(nums).size === nums.length ? nums : null;
+    }
+    // Items whose own text has a comma or an "and" in it, typed in full, are
+    // taken out whole first ("the surface tension between the liquid and the
+    // table" is one item, not two).
+    let trimmed = raw.trim();
+    itemTexts.map((t, i) => [t, i]).filter(([t]) => /,|;|\s(?:and|or)\s/i.test(t)).sort((x, y) => y[0].length - x[0].length).forEach(([t, i]) => {
+      const at = trimmed.toLowerCase().indexOf(t.toLowerCase());
+      if (at < 0 || /[A-Za-z0-9]/.test(trimmed[at - 1] || '') || /[A-Za-z0-9]/.test(trimmed[at + t.length] || '')) return;
+      trimmed = `${trimmed.slice(0, at)} ${ITEM_MARK}${i + 1}${ITEM_MARK} ${trimmed.slice(at + t.length)}`.trim();
+    });
     if (!trimmed) return null;
     const segments = trimmed.split(/\s*(?:,|;|\band\b|\bor\b)\s*/i).map((s) => s.trim()).filter(Boolean);
     if (!segments.length) return null;
@@ -424,6 +467,28 @@
         || (wsSplit.length >= 2 ? matchSegments(wsSplit, itemTexts, 'either') : null);
     }
     return matchSegments(segments, itemTexts, strict ? 'none' : 'either');
+  }
+  const ITEM_MARK = '\u0001';
+  // Words that name nothing by themselves: "they", "when" or "increase"
+  // picks out no item of a list.
+  const ITEM_FILLER = new Set(('THE A AN OF AND OR TO IN ON AT BY FOR FROM WITH WITHOUT AS IS ARE WAS WERE BE BEEN IT ITS THEY THEIR THEM THIS THAT THESE THOSE THERE '
+    + 'WHEN WHERE WHICH WHO WHOSE WHAT HOW WHY IF THAN THEN HAS HAVE HAD DO DOES DID CAN CANNOT COULD WILL WOULD MAY MIGHT MUST SHOULD ONLY ALSO MORE MOST LESS LEAST '
+    + 'ALL SOME ANY EACH EVERY BOTH ONE ANOTHER OTHER SAME DIFFERENT VERY MANY MUCH MADE USED USES USE CALLED KNOWN ALWAYS NEVER SOMETIMES USUALLY TYPICALLY GENERALLY '
+    + 'INCREASE INCREASES INCREASED INCREASING DECREASE DECREASES DECREASED DECREASING LARGER SMALLER GREATER HIGHER LOWER HIGH LOW LARGE SMALL CHANGE CHANGES '
+    + 'OCCUR OCCURS CONTAIN CONTAINS CAUSE CAUSES PRODUCE PRODUCES DUE BETWEEN DURING AFTER BEFORE INTO THROUGH OVER UNDER NOT NO').split(' '));
+  const itemWords = (t) => normalize(t).split(' ').filter((w) => w && !ITEM_FILLER.has(w));
+  // Part of an item's name, typed for the item: enough when no other item
+  // says it too and it is more than filler; of a long statement, it has to
+  // be at least half ("wimps" for "WIMPs have masses of less than 1 GeV" is
+  // Close: the player can claim it).
+  function namesOneItem(seg, itemTexts, idx) {
+    const ns = normalize(seg);
+    if (itemTexts.some((t, i) => i !== idx && containsWholeRun(normalize(t), ns))) return false;
+    // (part of a compound's name is another substance: "carbon" for carbon dioxide)
+    const COMPOUND = /^(?:ACID|[A-Z]{3,}(?:IDE|ATE|ITE))$/;
+    if (itemWords(itemTexts[idx]).some((w) => COMPOUND.test(w)) && !itemWords(seg).some((w) => COMPOUND.test(w))) return false;
+    const said = itemWords(seg).length, all = itemWords(itemTexts[idx]).length;
+    return said > 0 && (all <= 4 || said * 2 >= all);
   }
   function itemAliases(item, all) {
     const out = [];
@@ -468,9 +533,18 @@
     nums.typo = false;
     for (const seg of segments) {
       let bestIdx = -1;
-      for (let i = 0; i < itemTexts.length; i++) {
-        if (used[i]) continue;
-        if (normEqual(seg, itemTexts[i])) { bestIdx = i; break; }
+      const marked = seg.match(/^\u0001(\d)\u0001$/);
+      if (marked && !used[marked[1] - 1]) bestIdx = marked[1] - 1;
+      else if (seg.includes(ITEM_MARK)) return null;
+      // the very text first, with its signs ("CN" of CN^+, CN and CN^-)
+      const same = (t) => mcSymbols(t).toUpperCase();
+      if (bestIdx === -1) bestIdx = itemTexts.findIndex((t, i) => !used[i] && same(t) === same(seg));
+      if (bestIdx === -1) {
+        const hits = itemTexts.map((t, i) => i).filter((i) => normEqual(seg, itemTexts[i]));
+        const free = hits.filter((i) => !used[i]);
+        // (a name that reads as two of the items, "cn" for CN^+ and CN^-, is
+        // no clear choice of either)
+        if (free.length) { bestIdx = free[0]; if (new Set(hits.map((i) => same(itemTexts[i]))).size > 1) nums.typo = true; }
       }
       if (bestIdx === -1) {
         for (let i = 0; i < itemTexts.length; i++) {
@@ -491,9 +565,16 @@
             const ns = normalize(seg), ni = normalize(itemTexts[i]);
             // "not dolomite" names dolomite to leave it out: no match
             if (ns.length > ni.length && ns.replace(ni, ' ').split(' ').some((w) => NEGATORS.has(w))) return null;
-            if (ns.length > ni.length && askedWords) {
+            if (ns.length > ni.length) {
               const extra = ns.replace(ni, ' ').split(' ').filter(Boolean);
-              if (!extra.every((w) => askedWords.some((q) => sameWord(w, q)))) nums.typo = true;
+              // another item's name in the same breath ("alcohol milk") is a
+              // second item, not more said about this one
+              const others = itemTexts.flatMap((t, j) => (j === i ? [] : normalize(t).split(' ')));
+              const own = ni.split(' ');
+              if (extra.some((w) => !ITEM_FILLER.has(w) && !own.includes(w) && others.some((o) => sameWord(w, o)))) return null;
+              if (askedWords && !extra.every((w) => askedWords.some((q) => sameWord(w, q)))) nums.typo = true;
+            } else if (ns !== ni && !namesOneItem(seg, itemTexts, i)) {
+              nums.typo = true;
             }
             break;
           }
@@ -1215,12 +1296,23 @@
   // Singular and plural of the same word: PROTON/PROTONS,
   // MITOCHONDRION/MITOCHONDRIA, AXIS/AXES, NUCLEUS/NUCLEI.
   const INFLECTION_PAIRS = [['', 'S'], ['', 'ES'], ['S', 'ES'], ['ON', 'A'], ['UM', 'A'], ['US', 'I'], ['A', 'AE'], ['IS', 'ES'], ['Y', 'IES']];
+  // ...but a metal isn't its oxide, nor ammonium ammonia ("silicon" passed
+  // for SILICA until December 23, 2026).
+  const NOT_PLURALS = /^(?:SILIC|ALUMIN|AMMONI|MAGNESI|TITANI|ZIRCONI|URANI|VANADI|CERI|THORI|YTTRI|YTTERBI|ERBI|LANTHAN|HAFNI|INDI|EUROPI|GALLI|GERMANI|STRONTI|BARI|SCANDI|LITHI|SOD|CALIFORNI|PLASM|MES|COMM|INTR|ALEXANDRI|CORNE|GRANULOS|PIS|PAR|TAT|TACHYCARDI)(?:ON|I?UM|A)$|^(?:MIN|TETAN|TYPH|JACOB|CAROL|GEN)(?:US|I)$|^(?:BAS|BOOT|BOR|CAN|FRANC|GRAV|MOD|TAX)(?:IS|ES)$|^(?:CAS|ROS|DOS|MUS|ERAS|BAS)(?:ES)?$/;
+  // Only a Greek noun makes its plural by ON -> A (a boron isn't a bora), and
+  // only a hiss or an O takes a whole -ES: "plan" isn't "planes", nor
+  // "test" "testes" (all passed until December 23, 2026).
+  const GREEK_ON_RE = /(?:HEDR|CHONDRI|GANGLI|HELI|CRITERI|PHENOMEN|TAX|ARCHAE|ZO|AUTOMAT)$/;
+  const TAKES_ES_RE = /(?:S|X|Z|CH|SH|O)$/;
   function inflectionOnly(a, b) {
+    if (NOT_PLURALS.test(a) && NOT_PLURALS.test(b)) return false;
     let i = 0;
     while (i < a.length && i < b.length && a[i] === b[i]) i++;
     if (i < 3) return false;
-    const ta = a.slice(i), tb = b.slice(i);
-    return INFLECTION_PAIRS.some(([x, y]) => (ta === x && tb === y) || (ta === y && tb === x));
+    const stem = a.slice(0, i), ta = a.slice(i), tb = b.slice(i);
+    return INFLECTION_PAIRS.some(([x, y]) => ((ta === x && tb === y) || (ta === y && tb === x))
+      && (x !== 'ON' || GREEK_ON_RE.test(stem))
+      && (y !== 'ES' || x === 'IS' || TAKES_ES_RE.test(stem) || (x === 'S' && /NTH$/.test(stem))));
   }
 
   // One word written two ways: a possessive counts with or without its
@@ -1244,6 +1336,10 @@
     return ka.length >= 2 && (ka === kb || inflectionOnly(ka, kb));
   }
 
+  function sameWordOrder(a, b) {
+    const x = tokenize(a), y = tokenize(b);
+    return x.length === y.length && x.every((w, i) => sameWord(w, y[i]) || (typoTolerance(Math.max(w.length, y[i].length)) && levenshtein(w, y[i]) <= typoTolerance(Math.max(w.length, y[i].length))));
+  }
   // Pairs up each word in `a` with a not-yet-used word in `b`, in any order.
   // Returns 'exact' when every word matches exactly (only the order, stop
   // words, singular/plural or the spelling variants of sameWord differ),
@@ -1416,8 +1512,8 @@
     if (notes.some((n) => /\bTHAT ORDER\b/i.test(n))) return true;
     const q = question.question || '';
     if (isRankingQuestion(q)) return true;
-    if (/\b(respectively|order|rank|arrange|sequence|before and after|first|then|followed)\b/i.test(q)) return true;
-    return parts.some((p) => PART_NUMBER_RE.test(p) || /^[A-Za-z][A-Za-z .'’-]{0,30}?\s*[=:]/.test(p));
+    if (RESPECTIVE_RE.test(q) || /\b(respectively|order|rank|arrange|sequence|before and after|first|then|followed)\b/i.test(q)) return true;
+    return answersEach(question, parts) || parts.some((p) => PART_NUMBER_RE.test(p) || /^[A-Za-z][A-Za-z .'’-]{0,30}?\s*[=:]/.test(p));
   }
 
   // The items of a comma/"and" list key ("LEAD, ALUMINUM, WATER", "MAGNESIUM
@@ -1443,6 +1539,45 @@
     return out.length >= 2 ? out : null;
   }
 
+  // "Give the respective SI multipliers for …", not "when their respective
+  // components are connected"
+  const RESPECTIVE_RE = /\b(?:give|name|state|list|identify|what)\b[^.?!]{0,40}(?<!\btheir\s+)\brespective\b/i;
+  // One answer for each of the question's numbered items ("Give the color of
+  // the flame of each of the following: 1) Lithium 2) Potassium 3) Sodium" =
+  // RED, VIOLET, YELLOW): in the items' order. Until December 23, 2026 any
+  // order passed. Not "identify all of the following", whose answer is a
+  // choice of the items themselves.
+  function answersEach(question, parts) {
+    const q = question.question || '';
+    if (!parts) return false;
+    // "Hormone is made in the ___ and stored in the ___"
+    const blanks = (q.match(/_{2,}|\bblank\b/gi) || []).length;
+    if (blanks >= 2 && blanks === parts.length && !/_\s*(?:,|and|or)\s*_/i.test(q) && !/\bfill in the blanks?\b/i.test(q.replace(/_{2,}/g, ''))) return true;
+    // items numbered "1)" or "(1)", or listed after a colon ("Classify each
+    // animal as a conformer or regulator: river otter, bass, rotifer")
+    const bracketed = (q.match(/\(\d\)\s*\S/g) || []).length;
+    const tail = (q.match(/[:;?]\s*([^:;?]*(?:[,;][^:?]*){2,})[.?]?\s*$/) || [])[1];
+    const listedTail = tail && tail.split(/\s*[,;]\s*(?:and\s+|or\s+)?/).map((x) => normalize(x)).filter(Boolean);
+    const numbered = detectItemCount(q) || (bracketed >= 2 ? bracketed : null);
+    const n = numbered || (listedTail && listedTail.length >= 3 ? listedTail.length : null);
+    if (!n || parts.length !== n) return false;
+    // ("identify all of the following as kinetic or potential" sorts them all)
+    if (/\b(?:identify|select|choose|name|list|give|state)\s+all\b|\bwhich\s+(?:\w+\s+){0,3}of\s+the\s+(?:following|\w+\s+following)\b|\bwhich\s+of\s+(?:these|the)\b/i.test(q) && !/\bas\s+(?:either\b|(?:an?\s+)?\w+\s+or\b)|\bwhether\b/i.test(q)) return false;
+    const bare = parts.map((x) => normalize(x));
+    if (new Set(bare).size < 2) return false;
+    // the item numbers themselves
+    const nums = bare.map((x) => (/^(?:[1-9]|I{1,3}|IV|V)$/.test(x) ? (/\d/.test(x) ? +x : ['I', 'II', 'III', 'IV', 'V'].indexOf(x) + 1) : null));
+    if (nums.every((x, i) => x != null && (!i || x > nums[i - 1]))) return false;
+    const listed = (detectItemCount(q) ? extractItemTexts(q, n) || [] : numbered ? [q.slice(q.indexOf('(1)'))] : listedTail).map((x) => ` ${normalize(String(x || ''))} `);
+    // ("Crow: omnivore, polar bear: carnivore" says which is which)
+    if (parts.every((x) => { const l = String(x).match(/^\s*([A-Za-z][\w ]*?)\s*:/); return l && l[1].length > 2 && normalize(q).includes(normalize(l[1])); })) return false;
+    if (listed.length && bare.every((x, i) => listed.some((t) => t.trim().length > 2 && ` ${x} `.includes(t) && !bare.some((y, j) => j !== i && ` ${y} `.includes(t))))) return false;
+    // (an unnumbered list is only held to its order when it asks something of
+    // each of its items, none of which is itself in the answer)
+    if (!numbered) return !bare.some((x) => listed.some((t) => t.includes(` ${x} `)));
+    return !bare.every((x) => listed.some((t) => t.includes(` ${x} `)));
+  }
+
   // Does a list key's question want its items in order: ranking wording,
   // "respectively", a matrix written in rows, an ordered pair or a point's
   // coordinates? Stricter than partsAreOrdered: "the first battery" or "first
@@ -1453,8 +1588,12 @@
     const notes = (question.answer && question.answer.notes) || [];
     if (notes.some((n) => /\b(EITHER|ANY)\s+ORDER/i.test(n))) return false;
     if (notes.some((n) => /\b(?:THAT|THIS)\s+ORDER\b/i.test(n))) return true;
-    return isRankingQuestion(q) || /\brespectively\b/i.test(q)
+    return isRankingQuestion(q) || /\brespectively\b/i.test(q) || RESPECTIVE_RE.test(q) || answersEach(question, listItems(question.answer.text))
+      || /\b(?:next|first)\s+(?:\d|two|three|four|five)\s+(?:terms|iterates)\b|\bnext\s+(?:\d|two|three|four|five)\s+(?:numbers|integers|harmonics)\b/i.test(q)
       || (/\bin (?:that|this) order\b/i.test(q) && !/\bnot necessarily in (?:that|this) order\b/i.test(q))
+      // "Name, in order, the two kinds of glass", "In order, name the four
+      // stages", "when combined in order?" (since December 23, 2026)
+      || (/(?:^|[.?!,;]\s*|\b(?:name|give|list|state|steps|stages|combined|colors|layers|horizons|\w+s)\s+)in order\b(?!\s+(?:to|for|that|of)\b)/i.test(q) && !/\b(?:not|any|either|no)\b[^.?!]{0,20}\border\b/i.test(q))
       || /\bin rows\b|\bwhat matrix\b|\bordered (?:pair|triple)\b|\b(?:cartesian|polar|rectangular) coordinates\b/i.test(q)
       || /\bcoordinates (?:of|for) (?:this|that|the) point\b/i.test(q);
   }
@@ -1738,9 +1877,11 @@
       }
       if (assignPieces(segs.length, parts, false, (i, k) => ok(segs[i], k, false))) return true;
     }
-    if (spec.ordered) return false;
+    if (spec.ordered || moreItems(raw, spec.n)) return false;
     return bestWordCut(typedWords(raw), spec.n, parts, false, (text, k) => ok(text, k, true)) > 0;
   }
+
+  const moreItems = (raw, n) => String(raw).split(/\s*(?:[,;]\s*(?:and\b)?|\band\b)\s*/i).filter((x) => normalize(x)).length > n;
 
   // A multi-part (or list) key, part by part: the best cut's weakest part
   // match ('exact' | 'fuzzy' | 'typo') or null.
@@ -1751,7 +1892,11 @@
       best = Math.max(best, assignPieces(segs.length, spec.n, spec.ordered, (i, k) => rank(segs[i], k, false)));
       if (best === 3) return 'exact';
     }
-    best = Math.max(best, bestWordCut(typedWords(raw), spec.n, spec.n, spec.ordered, (text, k) => rank(text, k, true)));
+    let words = bestWordCut(typedWords(raw), spec.n, spec.n, spec.ordered, (text, k) => rank(text, k, true));
+    // one item more than the key has isn't an extra word: "Altair, Deneb,
+    // Vega" for the two stars besides Vega is Close
+    if (words === MATCH_RANK.fuzzy && moreItems(raw, spec.n)) words = MATCH_RANK.typo;
+    best = Math.max(best, words);
     return RANK_NAME[best];
   }
 
@@ -1866,6 +2011,8 @@
     if (!m || /\d/.test(m[1])) return null;
     const name = m[1].replace(/^\s*THE\s+/i, '');
     const words = tokenize(name);
+    // ("citric acid" isn't the CITRIC ACID CYCLE, nor "no" NO EFFECT)
+    if (/^(?:ACID|NO|NOT)$/.test(words[words.length - 1] || '')) return null;
     const named = words.some((w) => {
       const bare = w.replace(/'S?$/, '').replace(/'/g, '');
       if (KIND_NAMES.has(bare) || KIND_NAMES.has(bare.replace(/S$/, ''))) return true;
@@ -2006,6 +2153,13 @@
     const a = rest(raw), b = rest(key);
     if (!a.length || !b.length || (a.length === all(raw).length && b.length === all(key).length)) return false;
     if (!a.some((w) => /[A-Z]{3,}/.test(w)) || isMathAnswer(raw) || isMathAnswer(key)) return false;
+    // (left off the key's end only: "cyclone" isn't TROPICAL CYCLONE on
+    // "what tropical system", nor "hydration" WATER OF HYDRATION)
+    const ka = all(key), left = ka.filter((w) => kinds.has(w) && !all(raw).some((x) => sameWord(x, w)));
+    if (left.length && !left.every((w, i) => ka[ka.length - left.length + i] === w)) return false;
+    // (nor one of them put in another's place: "critical mass" isn't CRITICAL
+    // DENSITY on "the mass density of the universe")
+    if (left.length && all(raw).some((w) => kinds.has(w) && !ka.some((x) => sameWord(x, w)))) return false;
     return a.join(' ') === b.join(' ') || lenientWordMatch(a.join(' '), b.join(' ')) === 'exact';
   }
 
@@ -2061,6 +2215,104 @@
   function mcSymbols(t, markup) {
     const s = String(t == null ? '' : t).normalize('NFC').replace(/[−–‐—]/g, '-').replace(/['’‘]/g, "'");
     return (markup ? s.replace(/([\^_])\(([^()]*)\)/g, '$1$2') : s.replace(/[\^_]\(([^()]*)\)/g, '$1').replace(/[\^_]/g, '')).replace(/\s+/g, '').replace(/\.$/, '');
+  }
+
+  // The marks in a choice that carry its meaning: signs, "+", "-", "/", "<",
+  // ">", "|", a times sign between numbers, a double or triple bond, the star
+  // of an excited state. normalize() drops them, so "x 5" reads the same as
+  // "x + 5" and "Ag" as "Ag +"; sameMarks() below tells them apart. Each mark
+  // is [mark, must]: one that isn't a must (the hyphen of "2-butanol", the
+  // plus of "+2") may be left out.
+  const MARK_FN = '(?:a?(?:sin|cos|tan|sec|csc|cot)h?|arc(?:sin|cos|tan)|ln|log|exp|sqrt|pi|infinity|theta|lambda|omega|alpha|beta|gamma|sigma|mu|rho|phi)';
+  const MARK_WORDS = 'zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|half';
+  const MARK_LEFT_RE = new RegExp(`(?:^|[^a-z\\d.])(?:[\\d.,]*\\d!?|\\d*[a-z]{1,2}|\\d*[Α-ω∞]|${MARK_FN})'?$|[)\\]|∞!°%]$`);
+  const MARK_LEFT_SPACED_RE = new RegExp(`(?:^|[^a-z\\d.])(?:[\\d.,]*\\d!?|[a-z\\d^_.]{1,4}|[Α-ω∞]|${MARK_FN})'?$|[)\\]|∞!°%]$`, 'i');
+  const MARK_RIGHT_RE = new RegExp(`^(?:[.\\d(\\[|√∞Α-ω]|[a-z]{1,2}(?![A-Za-z])|${MARK_FN}(?![a-z]*[a-z]{3}))`);
+  const MARK_RIGHT_SPACED_RE = new RegExp(`^(?:[.\\d(\\[|√∞Α-ω]|[a-z]{1,3}(?![a-z])|${MARK_FN})`, 'i');
+  const MARK_NEGATIVE_RE = new RegExp(`\\bnegative\\s+(?=[.\\d(√]|[a-z]\\b|(?:${MARK_WORDS})\\b|${MARK_FN}\\b)`, 'gi');
+  function markText(t) {
+    return String(t == null ? '' : t).replace(/≠/g, '!=').normalize('NFKC').replace(/[−–—‐‑]/g, '-').replace(/\*\*/g, '^')
+      .replace(/^\s*<([^<>]*,[^<>]*)>\s*$/, '($1)').replace(/!\s*=|\/=/g, '≠').replace(/([\d)])(?::|\s+:\s*)(?=[\d(π√]|pi\b|sqrt|root)/gi, '$1/')
+.replace(/[⁄÷]/g, '/').replace(/∗/g, '*')
+      .replace(/<?(?:-{1,3} ?|={1,3})>(?!=)|[→⇌⇔↔⟶]/g, ' ; ')
+      .replace(/\+\s*\/\s*-|\+-|\bplus\s+(?:or|and)\s+minus\b/gi, '±')
+      .replace(/(\d)\s*[eE]\s*([+-]?\d+)(?![\w.])/g, '$1⨯10^$2')
+      .replace(/\bper\s+cents?\b/gi, 'percent').replace(/\band\/or\b/gi, 'and or')
+      .replace(/<\s*=|\b(?:less|fewer) than or equal to\b/gi, '≤').replace(/>\s*=|\bgreater than or equal to\b/gi, '≥')
+      .replace(/\b(?:less|fewer) than\b/gi, '<').replace(/\bgreater than\b/gi, '>')
+      .replace(/\bminus\s+/gi, '- ').replace(/\bplus\b/gi, '+')
+      .replace(MARK_NEGATIVE_RE, '-')
+      .replace(/\bpositive\s+(?=[.\d(√])/gi, '+')
+      .replace(/\s*\b(?:divided by|over)\b\s*/gi, '÷').replace(/\s*\bper\b\s*/gi, '/')
+      .replace(/(\d[°%]?)\s*to\s*(?=[-.\d])/gi, '$1 - ')
+      .replace(/\^\(?\s*(\d*\s*[+-])\s*\)?(?![\d.(√A-Za-zΑ-ω∞])/g, '$1')
+      .replace(/(\d)x(?=\d)/gi, '$1⨯').replace(/(\d)\s*(?:[×·•*]|x|times)\s*(?=\.?\d)/gi, '$1×')
+      .replace(/\s+/g, ' ').trim();
+  }
+  function mcMarks(t) {
+    const s = markText(t);
+    const words = s.match(/[A-Za-z]{4,}/g) || [];
+    const marks = [];
+    let wasCharge = false;
+    const bars = (s.match(/\|/g) || []).length;
+    for (let i = 0; i < s.length; i++) {
+      const c = s[i];
+      if (!'+-/÷<>≤≥≠±×⨯=≡|*∪∩'.includes(c)) continue;
+      const before = s.slice(0, i);
+      const after = s.slice(i + 1);
+      const left = before.trimEnd();
+      const right = after.trimStart();
+      const tightLeft = left.length > 0 && left.length === before.length;
+      const tightRight = right.length > 0 && right.length === after.length;
+      // nothing to its left to add to or take from: a sign, not an operation
+      const sign = !left || /[([{<>≤≥=,;:/×^_*±]$/.test(left) || (/[+-]$/.test(left) && !wasCharge);
+      const charge = !sign && !right ? true : tightLeft && !tightRight && !/^[\d(√]/.test(right);
+      wasCharge = charge;
+      let must = true;
+      if (c === '×') {
+        if (!/\d$/.test(left) || !/^\.?\d/.test(right)) continue;
+      } else if (c === '⨯') {
+        // "3x4" may be 3 × 4 or 3x^4 with its caret left out
+        must = false;
+      } else if (c === '+') {
+        if (sign) must = false;
+        else if (charge && right) must = words.length === 0;
+      } else if (c === '-') {
+        if (sign) must = MARK_RIGHT_SPACED_RE.test(right) || (!words.length && right !== '');
+        else if (charge) must = right ? words.length === 0 : /(?:^|[^A-Za-z])[A-Za-z]{1,3}[\d()\s]*$|[\d)\]]$/.test(left);
+        else if (tightLeft && tightRight) must = MARK_LEFT_RE.test(left) && MARK_RIGHT_RE.test(right) && !(/[a-z]{3}$/i.test(left) && /^[a-z]{3}/i.test(right)) && (words.length === 0 || /[\d)]$/.test(left) && /^[\d(]/.test(right));
+        else must = MARK_LEFT_SPACED_RE.test(left) && MARK_RIGHT_SPACED_RE.test(right);
+      } else if (c === '/') {
+        const wl = (left.match(/[A-Za-z]{4,}$/) || []).length;
+        const wr = (right.match(/^[A-Za-z]{4,}/) || []).length;
+        must = words.length <= wl + wr || /(?:^|[^A-Za-z\d])[\d.]+$|[)\]]$/.test(left) || /^[\d(√]/.test(right);
+      } else if (c === '=') {
+        must = /[A-Z][A-Za-z]?\d*$/.test(left) && tightLeft && tightRight && /^[A-Z]/.test(right);
+      } else if (c === '|') {
+        must = bars % 2 === 0;
+      } else if (c === '*') {
+        if (tightLeft && !/^[\d.([{√A-Za-zΑ-ω]/.test(after)) must = words.length < 5;
+        else continue;
+      }
+      marks.push([c === '⨯' ? '×' : c === '÷' ? '/' : c, must, i, charge]);
+    }
+    return marks;
+  }
+  function sameMarks(a, b) {
+    const x = mcMarks(a);
+    const y = mcMarks(b);
+    const from = (i, j) => {
+      if (i === x.length) return y.slice(j).every((m) => !m[1]);
+      if (j === y.length) return x.slice(i).every((m) => !m[1]);
+      if (x[i][0] === y[j][0] && from(i + 1, j + 1)) return true;
+      return (!x[i][1] && from(i + 1, j)) || (!y[j][1] && from(i, j + 1));
+    };
+    // long prose with dozens of hyphens isn't worth walking: compare plainly
+    if (x.length > 14 || y.length > 14) {
+      const only = (m) => m.filter((k) => k[1]).map((k) => k[0]).join('');
+      return only(x) === only(y);
+    }
+    return from(0, 0);
   }
 
   function gradeAnswer(question, userInput) {
@@ -2119,7 +2371,8 @@
         for (const same of tiers) {
           const hits = pool.filter(([, t]) => same(typed, t) || same(typed, choiceWithoutGuide(t) || t));
           if (hits.length <= 1 || new Set(hits.map(([, t]) => mcSymbols(t, true))).size === 1) {
-            return hits.length && hits.some(([L]) => L === correctLetter) ? correctLetter : (hits.length ? hits[0][0] : null);
+            if (!hits.some(([, t]) => sameMarks(typed, t) || sameMarks(typed, choiceWithoutGuide(t) || t))) return null;
+            return hits.some(([L]) => L === correctLetter) ? correctLetter : hits[0][0];
           }
           pool = hits;
         }
@@ -2191,7 +2444,7 @@
         // and the names must stay distinct once normalized ("NO2^-" and
         // "NO2^+" don't), or the order couldn't be told from the names.
         const itemTexts = extractItemTexts(question.question, itemCount);
-        const distinct = itemTexts && new Set(itemTexts.map((s) => normalize(s))).size === itemTexts.length;
+        const distinct = itemTexts && new Set(itemTexts.map((s) => mcSymbols(s).toUpperCase())).size === itemTexts.length;
         const nums = distinct ? resolveTermsToNumbers(raw, itemTexts) : null;
         if (nums && nums.length === itemCount && new Set(nums).size === itemCount) { userCanon = nums.join(''); namesMisspelt = nums.typo; }
         // ... or with "the other one" for the one item left
@@ -2243,7 +2496,10 @@
         if (namesMisspelt && (userCanon === mainCanon || accepts.some((acc) => canonKey(acc) === userCanon))) {
           return { correct: false, matched: null, rejected: false, close: true };
         }
+        // "24" where one of the items is 24 may mean that item, not 2 and 4
+        const runOfDigits = !ranking && /^\d{2,}$/.test(raw) && (extractItemTexts(question.question, itemCount) || []).some((t) => t.trim() === raw);
         if (mainCanon !== null && userCanon === mainCanon) {
+          if (runOfDigits) return { correct: false, matched: null, rejected: false, close: true };
           return { correct: true, matched: 'main', rejected: false };
         }
         for (const acc of accepts) {
@@ -2389,7 +2645,10 @@
       const items = (list && list.ordered) || (multi && multi.ordered) ? (listItems(key) || answerParts(key)) : null;
       let m = items
         ? checkMultiPart(raw, { n: items.length, alts: items.map(partVariants), floating: [], ordered: true, noSlash: true })
-        : lenientWordMatch(raw, key);
+        // (on a ranking, a key written without commas, "trade winds
+        // westerlies polar winds", is still an order: only its own words in
+        // their own order match it)
+        : (isRankingQuestion(question.question) && tokenize(key).length > 2 && !sameWordOrder(raw, key) ? null : lenientWordMatch(raw, key));
       // items that each carry their own word from the question ("ICELANDIC
       // LOW, AZORES HIGH" for "what low and high pressure systems,
       // respectively") say which is which, so typed whole they can come in
@@ -2466,7 +2725,7 @@
     ['KILOGRAMS?', 'KG'], ['MILLIGRAMS?', 'MG'], ['GRAMS?', 'G'],
     ['MILLISECONDS?', 'MS'], ['SECONDS?|SECS?', 'S'], ['MINUTES?|MINS?', 'MIN'], ['HOURS?|HRS?', 'HR'],
     ['MILLILITERS?|MILLILITRES?', 'ML'], ['LITERS?|LITRES?', 'L'],
-    ['MOLES?', 'MOL'], ['KILOCALORIES?', 'KCAL'], ['CALORIES?', 'CAL'], ['PARSECS?', 'PC'],
+    ['MOLES?', 'MOL'], ['KILOCALORIES?', 'KCAL'], ['CALORIES?', 'CAL'], ['MEGAPARSECS?', 'MPC'], ['KILOPARSECS?', 'KPC'], ['PARSECS?', 'PC'],
     ['DECIBELS?', 'DB'], ['WEBERS?', 'WB'], ['LUX', 'LX'], ['GRAYS?', 'GY'], ['BECQUERELS?', 'BQ'],
     ['MILLISIEVERTS?', 'MSV'], ['SIEVERTS?', 'SV'], ['RADIANS?', 'RAD'],
   ];
@@ -2495,11 +2754,11 @@
       const m = (i === 0 || !/[A-Z0-9.]/.test(s[i - 1])) && /\d/.test(s[i]) ? NUM.exec(s) : null;
       if (!m) { out += s[i++]; continue; }
       out += m[1];
-      let j = NUM.lastIndex, units = [], sep = '';
+      let j = NUM.lastIndex, units = [], sep = '', beforePer = 0;
       for (;;) {
         const rest = s.slice(j);
         const per = rest.match(/^\s*(?:PER\b|\/)\s*/);
-        if (units.length && per) { sep = '/'; j += per[0].length; continue; }
+        if (units.length && per) { if (!sep) beforePer = j; sep = '/'; j += per[0].length; continue; }
         const pow = rest.match(/^\s*(SQUARED|CUBED|\^\s*\(?[23]\)?)/);
         if (units.length && pow) { units[units.length - 1] += pow[1].startsWith('S') ? '^2' : pow[1].startsWith('C') ? '^3' : '^' + pow[1].replace(/\D/g, ''); j += pow[0].length; continue; }
         const w = rest.match(/^\s*([A-ZΩ°ΜÅ]+)(?![A-Z0-9])/) || rest.match(/^\s*(ELECTRON VOLTS?|KILOWATT[ -]HOURS?|LIGHT[ -]YEARS?|ASTRONOMICAL UNITS?)/);
@@ -2514,6 +2773,8 @@
         sep = '';
         j += (two ? two[0] : w[0]).length;
       }
+      // a slash with no unit after it is a division: 4h/(3mc)
+      if (sep) j = beforePer;
       out += units.join('').replace(/^ /, ' ');
       i = j;
       if (units.length && i < s.length && !/\s/.test(s[i])) out += ' ';
@@ -3239,7 +3500,8 @@
         const diff = (s) => ({ t: 'sub', a: s[0], b: s[1] });
         const vt = exprVars(ta), vk = exprVars(kb);
         const sideLeaves = (sd) => sd.reduce((acc, x) => acc + (x.t === 'leaf' && x.v === '0' ? 0 : leafCount(x)), 0);
-        if (!sameSet(vt, vk) || sideLeaves(ta) > sideLeaves(kb) || unreducedFraction(diff(ta))) return false;
+        // ("pi = 2" and "pi = 1", bonds, are no equation: nothing varies)
+        if (!vk.size || !sameSet(vt, vk) || sideLeaves(ta) > sideLeaves(kb) || unreducedFraction(diff(ta))) return false;
         return sameValues((env) => evalNode(diff(kb), env), (env) => evalNode(diff(ta), env), vk, true);
       }
     } else {
@@ -3630,6 +3892,11 @@
     return null;
   }
   function plainNumber(t) {
+    const v = plainValue(t);
+    // (10^614 is too big for the computer: infinity, equal to anything)
+    return Number.isFinite(v) ? v : null;
+  }
+  function plainValue(t) {
     const x = String(t).trim().replace(/[−–]/g, '-').replace(/,(?=\d{3})/g, '');
     let m = x.match(/^([+-]?(?:\d+(?:\.\d+)?|\.\d+))\s*(?:[x×*·]|times)\s*10\s*\^\s*\(?\s*([+-]?\d+)\s*\)?$/i);
     if (m) return parseFloat(m[1]) * Math.pow(10, parseInt(m[2], 10));
@@ -3648,7 +3915,7 @@
     return { value: v * u.factor, base: u.base, factor: u.factor, raw: v };
   }
   const SPELLED_VALUE = Object.fromEntries(SPELLED_NUMBERS.map((w, i) => [w, i]));
-  const NONE_TYPED_RE = /^(?:none|neither|no\s+one|not\s+any)(?:\s+of\s+(?:them|these|those|the\s+above|the\s+following|the\s+(?:\w+\s+)?\w+))?(?:\s+(?:are|is|apply|applies|do|does|would|will|were|was)(?:\s+\w+){0,3})?$/i;
+  const NONE_TYPED_RE = /^(?:none|neither|no\s+one|not\s+any)(?:\s+of\s+(?:them|these|those|the\s+above|the\s+following|the\s+(?!above\b|following\s+(?!\w+s\b))(?:\w+\s+)?\w+))?(?:\s+(?:are|is|apply|applies|do|does|would|will|were|was)(?:\s+\w+){0,3})?$/i;
   const NONE_KEY_RE = /^(?:NONE|NEITHER)(?: OF (?:THEM|THESE|THOSE|THE ABOVE|THE FOLLOWING))?$/;
   const UNIT_PREFIX = { T: 'TERA', G: 'GIGA', M: 'MEGA', K: 'KILO', C: 'CENTI', N: 'NANO', U: 'MICRO', P: 'PICO' };
   // Is this unit (a word or symbol the player typed after a number) one the
@@ -3668,6 +3935,7 @@
     }
     return false;
   }
+  const UNIT_LETTERS = { H: 'hours', HR: 'hours', HRS: 'hours', MIN: 'minutes', S: 'seconds', SEC: 'seconds' };
   const PERCENT_RE = /^(.*?\d)\s*(?:%|percent|per\s+cent)$/i;
   // The question's words, with simple endings folded, for "does the question
   // itself say this word?"
@@ -3684,7 +3952,42 @@
     for (const end of ['S', 'ES', 'ING', 'ED']) if (w.length > end.length + 3 && w.endsWith(end) && qWords.has(w.slice(0, -end.length))) return true;
     return qWords.has(w + 'S') || qWords.has(w + 'ING') || qWords.has(w + 'ES');
   }
-  const PERSON_ASKED_RE = /\b(?:scientist|physicist|chemist|biologist|astronomer|mathematician|geologist|naturalist|engineer|inventor|botanist|physician|astrophysicist|geneticist|zoologist|microbiologist|paleontologist|meteorologist|cosmologist|philosopher|monk|researcher|nobel\s+laureate)s?\b|^\s*who\b|\bwho\s+(?:was|is|first|discovered|invented|proposed|developed|formulated|coined|introduced|showed|demonstrated|published|won|received)\b|\bby\s+whom\b|\bnamed\s+(?:after|for)\s+(?:what|which|whom)\b/i;
+  const THING_WORDS = /^(?:PRIZE|MEDAL|MODEL|THEORY|TELESCOPE|TABLE|DIAGRAM|EXPERIMENT|EQUATIONS?|LAWS?|EFFECT|NUMBERS?|CONSTANT|CLOUD|BELT|SCALE|UNIVERSITY|INSTITUTE|FUNCTION|PROCESS|METHOD|TEST|SERIES|DISEASE|SYNDROME|ELEMENT|PARTICLES?|DNA|RNA|BOTTLE|RAZOR|RHYTHM|INHIBITION|MAPPING|[A-Z]+ITY)$/i;
+  // Does the question ask for a thing by this word? "the name of the largest
+  // tectonic plate", "the term for a wave that …", "this type of evolution"
+  // do, so "Pacific", "surface" and "convergent" say enough; "the amount of
+  // heat" or "a black dwarf" somewhere in it don't, so "specific" for
+  // SPECIFIC HEAT and "white" for WHITE DWARF are Close.
+  const THING_CUE = '(?:what|which|this|these|defined\\s+as|known\\s+as|names?\\s+(?:of|for|given\\s+to)|given\\s+to|(?:do|would)\\s+(?:we|you)\\s+call|terms?\\s+(?:for|used\\s+(?:for|to\\s+describe)|(?:that\\s+)?describes?|refers?\\s+to)|(?:types?|kinds?|forms?|class|classes|category|group|branch|field|set|pair|part)\\s+of|name\\s+(?:the|this|these)|identify\\s+(?:the|this))';
+  const NOT_PHRASE = '(?!(?:(?:amount|quantity|number|rate|measure|ratio|transfer|flow|loss|change|unit|lack|presence|value|level)s?\\s+of|of|in|on|at|to|for|from|by|with|when|where|that|which|whose|who|is|are|was|were|has|have|had|do|does|did|can|will|would|between|and|or|as|used|due|than|but|if)\\b)';
+  const thingRe = new Map();
+  function asksForThing(q, word) {
+    if (!/^[A-Z]{3,}$/.test(word)) return false;
+    let re = thingRe.get(word);
+    if (!re) {
+      const stem = word.replace(/(?:IES|Y)$/, '(?:y|ies)').replace(/S$/, '');
+      const tail = (cue) => new RegExp(cue + '(?:' + NOT_PHRASE + '[A-Za-z0-9^()\'’,-]+[ -]+){0,7}?' + stem
+        + '(?:s|es)?(?:\\s*(?:[,.?!:;)–—]|$)|\\s+(?:of|in|on|at|to|for|from|by|with|when|where|that|which|whose|who|is|are|was|were|has|have|had|do|does|did|can|will|would|could|must|between|and|or|as|used|due|than|but|if|along|near|above|below|after|before|around|through|over|under|parallel|commonly|directly|an|the|a|found|known|called|named|located|it|we|you|they|occurs?|states?|describes?|relates?|results?|[a-z]+ed|[a-z]+ing)\\b)', 'i');
+      re = [tail('\\b' + THING_CUE + '\\s+'), tail('(?:^|[.?!]\\s+)(?:(?:the|an?)\\s+)?')];
+      if (thingRe.size > 500) thingRe.clear();
+      thingRe.set(word, re);
+    }
+    if (re[0].test(q)) return true;
+    // "Fossils which are used to date strata are called what?"
+    return re[1].test(q) && /\b(?:called|termed|known\s+as|referred\s+to\s+as)\b[^.?!]{0,12}[.?!:]?\s*$/i.test(q);
+  }
+  // Does the question ask for a person? "What scientist …", "Who discovered
+  // …", "this American physicist", "named after whom" do; one that only
+  // mentions scientists doesn't ("Scientists who study comets … what cloud?"
+  // took "cloud" for OORT CLOUD until December 23, 2026).
+  const PERSON = '(?:scientist|physicist|chemist|biologist|astronomer|mathematician|geologist|naturalist|engineer|inventor|botanist|physician|astrophysicist|geneticist|zoologist|microbiologist|paleontologist|meteorologist|cosmologist|philosopher|monk|researcher|nobel\\s+laureate|person|man|woman|men|people|doctor|theorist|biochemist|seismologist|geophysicist|statistician|psychologist|surgeon|explorer|crystallographer|scholar|thinker|pioneer|astronaut|cosmonaut|partner|colleague|student|author|laureates?|winner)s?';
+  const PERSON_ASKED_RE = new RegExp("(?:^|[.?!:;]\\s*|\\band\\s+)who(?:m)?\\b(?!['’])|\\b(?:by|after|for|to|of|from|with)\\s+whom\\b|\\bnamed\\s+(?:after|for)\\s+(?:who|which)\\b|\\bfor\\s+wh(?:ich|at)\\s+" + PERSON + "\\b"
+    + "|(?:^|[.?!]\\s+)this\\s+(?:[A-Za-z0-9.'’-]+\\s+){0,6}?" + PERSON + "\\b"
+    + "|\\b(?:what|which|(?:name|give|identify)\\s+(?:the|this|that|one\\s+of\\s+the)|(?:last\\s+|full\\s+)?names?\\s+of\\s+(?:the|this))\\s+(?:(?!(?:do|does|did|is|are|was|were|have|has|can|could|will|would|should|may|might|must|led|leads?|lets?|helps?|allows?|enables?|makes?|made|caused?|used?|gave|gives?|phenomen(?:on|a)|features?|techniques?|methods?|process|bias|laws?|theory|terms?|by|that|in|on|at|to|for|from|and)\\b)[A-Za-z0-9.^()'’-]+[ -]+){0,5}?(?:" + PERSON + "|met[a-z]*ologist)\\b", 'i');
+  // (", who was the first …?" and "the work of this scientist …" count when
+  // nothing else is asked with "what" or "which")
+  const PERSON_LOOSE_RE = new RegExp("\\bwho(?:m)?\\b(?!['’])|\\bthis\\s+(?:[A-Za-z0-9.'’-]+\\s+){0,6}?" + PERSON + "\\b", 'i');
+  const asksForPerson = (q) => PERSON_ASKED_RE.test(q) || (PERSON_LOOSE_RE.test(q) && (!/\b(?:what|which|how|where|why|when)\b/i.test(q) || (!/\?/.test(q) && !/\bname\s+(?!this\s+(?:founder|person|man|woman))/i.test(q))));
   function secondChance(question, userInput) {
     const a = question.answer;
     const typed = String(userInput || '').trim();
@@ -3748,14 +4051,26 @@
         const re = /\bhow\s+many\s+((?:[A-Za-z'’-]+\s+){0,3}[A-Za-z'’-]+)/gi;
         let m;
         while ((m = re.exec(q))) tokenize(m[1]).forEach((w) => { counted.add(w); counted.add(w.replace(/S$/, '')); counted.add(w + 'S'); });
-        const ok = tail.every((w) => /^(?:UNITS?|SQUARE|CUBIC|SQUARED|CUBED)$/.test(w))
-          || tail.every((w) => counted.has(w))
-          || tail.every((w) => unitAsked(w, q, qWords));
-        if (ok) attempt(head, numQ);
+        // ("80 squared" is 6400, not 80: "squared" needs a unit)
+        if (tail.every((w) => /^(?:SQUARE|CUBIC|SQUARED|CUBED)$/.test(w))) continue;
+        const shape = tail.filter((w) => !/^(?:SQUARE|CUBIC|SQUARED|CUBED)$/.test(w));
+        const ofArea = tail.length !== shape.length;
+        if (shape.every((w) => /^UNITS?$/.test(w)) || (!ofArea && tail.every((w) => counted.has(w)))) { attempt(head, numQ); continue; }
+        if (!shape.every((w) => unitAsked(w, q, qWords))) continue;
+        // the unit asked for, not one the question only mentions
+        const wanted = askedUnits(q);
+        const as = tailUnits(canonicalUnits('1 ' + words.slice(-n).join(' ').replace(/\b(square|cubic)\s+([a-z]+)/i, (x, p, u) => `${u} ${/^c/i.test(p) ? 'cubed' : 'squared'}`)).replace(/^1\s*/, ''));
+        if (wanted.has(as) || (as === 'DEG' && [...wanted].some((u) => /^DEG/.test(u)))) attempt(head, numQ);
+        else if (!wanted.size) attempt(head, numQ, quantityTakes(q, as) ? RIGHT : CLOSE);
       }
       // "6h", "14V": a unit symbol stuck to the number
       const glued = typed.match(/^([+\-−–]?[\d.,]+)([A-Za-z]{1,3})$/);
-      if (glued && unitAsked(glued[2].toUpperCase(), q, qWords)) attempt(glued[1], numQ);
+      if (glued && unitAsked(glued[2].toUpperCase(), q, qWords)) {
+        const wanted = askedUnits(q);
+        const as = tailUnits(canonicalUnits('1 ' + (UNIT_LETTERS[glued[2].toUpperCase()] || glued[2])).replace(/^1\s*/, ''));
+        if (wanted.has(as)) attempt(glued[1], numQ);
+        else if (!wanted.size) attempt(glued[1], numQ, quantityTakes(q, as) ? RIGHT : CLOSE);
+      }
     }
 
     // small stand-ins: "x 10^" for "× 10^", "pi squared", a ratio as "11:10"
@@ -3795,11 +4110,12 @@
           if (!kq) continue;
           if (tq.base && kq.base === tq.base && eq(tq.value, kq.value) && (tq.factor !== kq.factor || String(tq.raw) !== String(kq.raw))) return RIGHT;
           if (tq.base && !kq.base && tq.factor !== 1) {
-            // a bare-number key in the unit the question asks in
-            const re = /([A-Za-zΩμµ]+)/g;
+            // a bare-number key in the unit the question asks in (not one it
+            // only mentions)
+            const re = /\b(?:in|how\s+many|number\s+of|nearest(?:\s+whole)?(?:\s+number\s+of)?)\s+(?:units\s+of\s+)?([A-Za-zΩμµ-]+)(?!\s+(?:per|squared|cubed)\b|\s*\/)/gi;
             let m;
             while ((m = re.exec(q))) {
-              const u = m[1].length >= 4 ? siUnit(m[1]) : null;
+              const u = siUnit(m[1]);
               if (u && u.base === tq.base && eq(tq.value, kq.value * u.factor)) return RIGHT;
             }
           }
@@ -3893,11 +4209,13 @@
 
     // a person by last name, when the question asks for a scientist or "who"
     // ("Lavoisier" for "Antoine Lavoisier"), unless it asks for the full name
-    if (PERSON_ASKED_RE.test(q) && !/\b(?:full|first|given)\s+name\b/i.test(q) && /^[A-Za-z'’.-]+$/.test(typed) && typed.length >= 4) {
+    if (asksForPerson(q) && !/\b(?:full|first|given)\s+name\b/i.test(q) && /^[A-Za-z'’.-]+$/.test(typed) && typed.length >= 4) {
       for (const k of keys) {
         const w = String(k).trim().split(/\s+/);
         if (w.length < 2 || w.length > 4 || !w.every((x) => /^[A-Za-z'’.-]+$/.test(x))) continue;
         if (answerParts(k) || listItems(k)) continue;
+        // (a thing named in the key isn't a person's last name)
+        if (THING_WORDS.test(w[w.length - 1]) || /^(?:the|a|an)$/i.test(w[0])) continue;
         if (normEqual(typed, w[w.length - 1]) && !inQuestion(normalize(w[w.length - 1]), questionWordSet(q))) return RIGHT;
       }
     }
@@ -3939,9 +4257,13 @@
           // the key without its last words, when the question says them:
           // "X" for X CHROMOSOME on "On what chromosome …"
           const head = kt.slice(0, tt.length), dropped = kt.slice(tt.length);
+          // (a word the question only mentions is not enough: "lanthanides"
+          // for LANTHANIDE CONTRACTION; that is Close)
           if (listQuestion || !dropped.every(plain)) continue;
+          const byKind = !/^(?:OF|THE|A|AND|FOR|IN|TO)$/.test(head[head.length - 1])
+            && dropped.every((w) => fold(w).some((x) => kinds.has(x) || kinds.has('OF:' + x) || asksForThing(q, x)));
           const solid = head.some((w) => w.length >= 4) || dropped.every((w) => kinds.has(w));
-          if (solid && (head.join(' ') === tt.join(' ') || (head.some((w) => w.length >= 4) && lenientWordMatch(tt.join(' '), head.join(' ')) === 'exact'))) return RIGHT;
+          if (solid && (head.join(' ') === tt.join(' ') || (head.some((w) => w.length >= 4) && lenientWordMatch(tt.join(' '), head.join(' ')) === 'exact'))) return byKind ? RIGHT : CLOSE;
         }
       }
     }
@@ -3961,10 +4283,428 @@
     if (!one || !/^\s*[1-9](?:\s*(?:,|and|&|,\s*and)\s*[1-9])+\s*$/i.test(question.answer.text)) return false;
     return !(question.answer.accept || []).some((x) => String(x).trim().replace(/\s+only$/i, '') === one[1]);
   }
+  // The same for a short answer: one that reads letter for letter like the
+  // key or an accept, but with a sign, slash or comparison changed, moved or
+  // left out, isn't it ("6+2√3" for 6-2√3, "(2, -5)" for (2, 5), "-√10" for
+  // √10 and "2n+2" for 2n-2 all passed until December 23, 2026). A mark left
+  // out is Close ("8π 16" for 8π + 16); another one is wrong. Returns the
+  // verdict, or null when nothing differs.
+  const lettersOnly = (t) => normalize(t).replace(/\b(?:AND|OR|THE|IS)\b/g, ' ').replace(/[^A-Z0-9Α-Ωα-ω.]+/g, '');
+  const markItems = (t) => {
+    // items, split where no bracket is open
+    const out = [''];
+    let depth = 0;
+    for (const c of markText(t).replace(/\s+and\s+(?!-?\s*\d+\/\d)/gi, ', ')) {
+      if ('([{'.includes(c)) depth++;
+      else if (')]}'.includes(c)) depth = Math.max(0, depth - 1);
+      if (!depth && (c === ',' || c === ';')) out.push(''); else out[out.length - 1] += c;
+    }
+    return out.map((x) => x.trim()).filter(Boolean);
+  };
+  function marksConflict(question, userInput) {
+    // "Fe+3" is another way to write Fe^(3+)
+    const typed = String(userInput || '').trim().replace(/^([A-Z][a-z]?)\s*([+-])\s*(\d)$/, (m, e, sg, n) => (/\^\(?\d?[+−–-]\)?/.test(question.answer.text) ? `${e}${n}${sg}` : m));
+    if (!/[+\-−–/<>≤≥±=]|\b(?:plus|minus|negative|over|per|than)\b/i.test(typed + question.answer.text + (question.answer.accept || []).join())) return null;
+    const mine = lettersOnly(markText(typed));
+    // ("1-" for a charge of -1 and "+3" for 3 have rules of their own)
+    if (!mine || /^\s*[+-]?\s*[\d.,]+\s*[+-]?\s*$/.test(markText(typed))) return null;
+    let worst = null;
+    for (const k of [question.answer.text, ...(question.answer.accept || [])]) {
+      const text = String(k || '');
+      if (lettersOnly(markText(text)) !== mine) continue;
+      const same = sameItemMarks(typed, text);
+      // (a label's colon typed without its space, "1:√2" for "1: √2")
+      if (same !== true && /[\w)]:\s/.test(text) && sameItemMarks(typed.replace(/:\s*/g, ': '), text) === true) return null;
+      if (same === true || mathEquivalent(typed, text, question.question) || canonicalUnits(typed) === canonicalUnits(text)) return null;
+      worst = worst === 'close' || same === 'close' ? 'close' : 'wrong';
+    }
+    return worst;
+  }
+  function sameItemMarks(typed, text) {
+    const a = markItems(typed);
+    const b = markItems(text);
+    if (a.length !== b.length) return sameMarks(typed, text) || (fewerMarks(typed, text) ? 'close' : false);
+    const left = b.slice();
+    let close = false;
+    for (const x of a) {
+      const here = left.filter((y) => lettersOnly(x) === lettersOnly(y));
+      let hit = here.find((y) => sameMarksInPlace(x, y));
+      if (hit === undefined) { hit = here.find((y) => fewerMarks(x, y)); close = true; }
+      if (hit === undefined) return false;
+      left.splice(left.indexOf(hit), 1);
+    }
+    return close ? 'close' : true;
+  }
+  const marksAt = (t) => {
+    const s = markText(t);
+    // (an ion's charge has its own rule: chargeMissing)
+    return mcMarks(t).map(([c, must, i, charge]) => [`${c}${lettersOnly(s.slice(0, i)).length}`, must && !charge]);
+  };
+  function sameMarksInPlace(x, y) {
+    const must = (a, b) => a.every(([k, m]) => !m || b.some(([j]) => j === k));
+    const a = marksAt(x);
+    const b = marksAt(y);
+    return must(a, b) && must(b, a);
+  }
+  // only marks left out, none added or changed
+  function fewerMarks(x, y) {
+    const b = marksAt(y).map((m) => m[0]);
+    return marksAt(x).every(([k, m]) => !m || b.includes(k));
+  }
+
+  // "3 meters" for 3 M, 3 moles or a bare 3 on a question about molarity:
+  // the M there is molar, not meters.
+  function metersForMolar(question, typed) {
+    if (!/\d\W*met(?:er|re)s?\W*$/i.test(typed)) return false;
+    const all = [question.question, question.answer.text, ...(question.answer.accept || [])].join(' ');
+    return /\bmolal/i.test(all) || !/met(?:er|re)s?\b|\d\s*(?:[cmkµμn]?m)\b/.test(all.replace(/\bMET(?:ER|RE)S?\b/g, 'meters')) && (/\bmol(?:ar|arity|e|es)?\b|concentration/i.test(all) || /\d\s*M\b/.test(all));
+  }
+  // A right answer with something else after it. "4 and hydrogen" for 4 (a
+  // word the question uses may be added, but not as a second answer) is
+  // Close; "2 only squared" is wrong.
+  function extraAnswer(question, typed) {
+    const keys = [question.answer.text, ...(question.answer.accept || [])].map(String);
+    const sq = typed.match(/([A-Za-z]{3,})\s+(?:squared|cubed)\W*$/i);
+    if (sq && keys.some((k) => new RegExp(`\\b${sq[1]}\\W*$`, 'i').test(k)) && !keys.some((k) => /squared|cubed|\^/i.test(k))) return 'wrong';
+    // "5 volts" for 5 and -5 (the V was read as a second 5)
+    const v = typed.match(/^\s*(\d[\d.]*)\s*(?:v|volts?)\s*$/i);
+    if (v && !/[A-Za-z]/.test(question.answer.text) && !/\bvolts?\b|\bvoltage/i.test(question.question || '') && !checkAnswerInOrder(question, v[1]).correct) return 'wrong';
+    // one thing more than a list has, and one the question itself names
+    // ("Altair, Deneb, Vega" for the two stars besides Vega)
+    const items = (t) => String(t).split(/\s*(?:[,;]\s*(?:and\b)?|\band\b)\s*/i).filter((x) => normalize(x));
+    const said = items(typed);
+    if (keys.length && said.length > 2 && keys.every((k) => items(k).length > 1 || !/\s/.test(k)) && said.length > Math.max(...keys.map((k) => items(k).length))) {
+      const words = (t) => tokenize(t).map((w) => w.replace(/S$/, ''));
+      const have = new Set(keys.flatMap(words));
+      const named = new Set(words(question.question || ''));
+      if (said.some((x) => words(x).length && words(x).every((w) => /^[A-Z]{3,}$/.test(w) && named.has(w) && !have.has(w)))) return 'close';
+    }
+    const m = typed.match(/^(.*\S)\s*(?:[,;&]|\s(?:and|or)\s)\s*(\S.*)$/i);
+    if (!m || keys.some((k) => /[,;&/]|\b(?:and|or|all|both)\b/i.test(k)) || /[,;&]|\band\b/i.test(m[1])) return null;
+    const single = (t) => tokenize(t).map((w) => w.replace(/S$/, ''));
+    const inKeys = new Set(keys.flatMap((k) => tokenize(k).map((w) => w.replace(/S$/, ''))));
+    const inQuestion = new Set(tokenize(question.question || '').map((w) => w.replace(/S$/, '')));
+    // (either side: "actin and myosin" for MYOSIN too)
+    return [m[2], m[1]].some((side) => {
+      const extra = single(side);
+      return extra.length && extra.every((w) => /^[A-Z]{3,}$/.test(w) && inQuestion.has(w) && !inKeys.has(w)) && !unitSymbol(extra[0]);
+    }) ? 'close' : null;
+  }
+  // "-2" for 2 (accepted as "SQUARE", which reads as a power).
+  function signOfNumber(question, typed) {
+    const one = (t) => {
+      const x = markText(t).replace(/\s+/g, '').match(/^([+-]?)(\d[\d,]*(?:\.\d+)?|\.\d+)([+-]?)$/);
+      return x && { v: x[2], neg: x[1] === '-' || x[3] === '-' };
+    };
+    const t = one(typed);
+    if (!t || !t.neg) return false;
+    const keys = [question.answer.text, ...(question.answer.accept || [])].map(one).filter((k) => k && k.v === t.v);
+    return keys.length > 0 && keys.every((k) => !k.neg);
+  }
+  // ".5 and -7.5" for 7.5 and -7.5: a number typed with a bare point has to
+  // be one of the key's.
+  function strayDecimal(question, typed) {
+    const some = String(typed).match(/(?<![\w.)])\.\d+/g);
+    // "100" for .100
+    const n = String(typed).trim();
+    if (/^\d+$/.test(n)) {
+      const all = [question.answer.text, ...(question.answer.accept || [])].map((k) => String(k).trim());
+      if (all.some((k) => k === `.${n}`) && !all.some((k) => new RegExp(`(?:^|[^\\d.])${n}(?![\\d.])`).test(k))) return true;
+    }
+    if (!some) return false;
+    // ".18" for 18 (the point was read as the end of a sentence)
+    const alone = numberValue(String(typed).trim());
+    if (alone != null) {
+      if (!/^\.\d+$/.test(n)) return false;
+      const whole = String(typed).trim().replace(/^\./, '');
+      return [question.answer.text, ...(question.answer.accept || [])].some((k) => new RegExp(`^\\W*${whole}(?![\\d.%])`).test(String(k)))
+        && ![question.answer.text, ...(question.answer.accept || [])].some((k) => new RegExp(`(?:^|[^\\d])0?\\.${whole}`).test(String(k)));
+    }
+    const keys = [question.answer.text, ...(question.answer.accept || [])].join(' ; ');
+    if (/\d\s*\/\s*\d|[%½¼¾]|percent/i.test(keys)) return false;
+    const have = new Set((keys.match(/\d*\.?\d+/g) || []).map(Number));
+    return some.some((x) => !have.has(Number(x)));
+  }
+  // "uranium" for URACIL, which is also accepted as U: the symbol there isn't
+  // the element's. And "nitrogen dioxide" for the NITRO group, NO2.
+  function otherThingsSymbol(question, typed) {
+    const t = String(typed).trim().toUpperCase();
+    const sym = ELEMENT_NAMES.byName[t];
+    const main = String(question.answer.text).toUpperCase();
+    const keys = [question.answer.text, ...(question.answer.accept || [])].map((k) => String(k).trim());
+    if (sym) return /[A-Z]{3}/.test(main) && !keys.some((k) => k.toUpperCase().includes(t)) && keys.slice(1).some((k) => k.toUpperCase() === sym.toUpperCase());
+    return /\bgroup\b/i.test(question.question || '') && /^[A-Z]+$/.test(main) && /\b(?:MON|DI|TRI)?OXIDE$/.test(t) && !/OXIDE/.test(keys.join(' ').toUpperCase());
+  }
+  // "neutrons" for NEUTRON STAR, "electrons" for ELECTRON MICROSCOPE: the
+  // particles, not the thing named after them.
+  const NAMED_AFTER_RE = /^(?:.* )?(?:ELECTRON|PROTON|NEUTRON|POSITRON|MUON|PHOTON|NEUTRINO|ION|RAY|CLOUD|BUBBLE|CELL|WAVE|ATOM|QUARK)S$/;
+  function namedAfterOnly(question, typed) {
+    const t = normalize(typed);
+    if (!NAMED_AFTER_RE.test(t)) return false;
+    const one = t.slice(0, -1);
+    const keys = [question.answer.text, ...(question.answer.accept || [])].flatMap((k) => [normalize(k), ...keyVariants(k).map((v) => normalize(v))]);
+    return keys.some((k) => k.startsWith(`${one} `)) && !keys.some((k) => k === one || k === t || k.startsWith(`${t} `) || k.endsWith(` ${one}`) || k.endsWith(` ${t}`));
+  }
+  // "1 and 2" for "1 – MoP; 2 – PLATINUM", the answers to two numbered
+  // questions: only their numbers.
+  function onlyPartNumbers(question, typed) {
+    if (!/\b1\s*[.):][^?]*\?\s*2\s*[.):]/.test(question.question || '') || !/^\s*1(?:\s*(?:,|;|and|&)\s*(?:and\s+)?\d)+\s*$/i.test(typed)) return false;
+    return ![question.answer.text, ...(question.answer.accept || [])].some((k) => /\d/.test(String(k).replace(/(^|[;,]\s*|\s)\(?\d\s*(?:[).:]|[–—-]\s)/g, '$1')));
+  }
+  // "1:3" for 3 (3 to 1)
+  function ratioTurned(question, typed) {
+    const m = String(typed).trim().match(/^1\s*(?::|,|to\b)\s*(\d+(?:\.\d+)?)$/i);
+    if (!m || +m[1] === 1 || detectItemCount(question.question)) return false;
+    const keys = [question.answer.text, ...(question.answer.accept || [])].map((k) => String(k).trim());
+    return keys.some((k) => new RegExp(`^${m[1].replace('.', '\\.')}(?:\\s*(?::|to\\b)\\s*1)?$`, 'i').test(k)) && !keys.some((k) => /^1\s*(?::|,|\/|to\b|and\b)/i.test(k));
+  }
+  // The answer only says the question back. "GPS" for "What does GPS stand
+  // for?", "Rb" for "What element has the symbol Rb?" and "15/8" for "Express
+  // 15/8 as a decimal" are wrong; one or two of the question's own words that
+  // are only part of the answer ("plant" for plant science = BOTANY on "the
+  // study of the plant kingdom", "electron" for ELECTRON NEUTRINO) are Close,
+  // unless all they leave off is the kind of thing the question names
+  // ("organic" for the organic horizon on "what soil horizon").
+  // All passed until December 23, 2026.
+  const ECHO_SKIP = /^(?:THE|AN?|OF|OR|AND|ONLY|TO|IN|IS|ARE|IT|ITS|BE|ALL|THEM|THEY|THAT|JUST)$/;
+  const ECHO_NUMBERS = /^(?:HALF|HALVE|THIRD|QUARTER|SAME|ZERO|ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT|NINE|TEN|ELEVEN|TWELVE|TWENTY|HUNDRED|THOUSAND|DOUBLE|TWICE)$/;
+  const ECHO_PARTICLES = /^(?:ELECTRON|MUON|TAU|PROTON|NEUTRON|POSITRON)$/;
+  const ECHO_KIND = /^(?:EXPERIMENT|EFFECT|LAW|PRINCIPLE|THEOREM|EQUATION|RULE|PROCESS|CYCLE|RELATION|RELATIONSHIP|HYPOTHESIS|PARADOX|CONJECTURE|POSTULATE|INEQUALITY|APPROXIMATION|PHENOMENON|LIMIT)$/;
+  const SYMBOL_ASKED_RE = /\bstands?\s+for\b|\babbreviat|\bacronym|\binitials?\b|\bsymbol\b|\bletters\s+[A-Z]{2,}\b|\bname\s+(?:of|this|the|for)\b/i;
+  const CONVERT_RE = /\bconvert|\bexpress|\bwrite\b|\brewrite|\bsimplif|\bin\s+terms\s+of\b|\bwhat\s+is\s+the\s+(?:exact\s+)?value\s+of\b|\bevaluate|\bhow\s+many\s+[\w ]{1,30}\s(?:is|are|equal)\b|\bequals?\s+how\s+many\b/i;
+  function echoOfQuestion(question, typed) {
+    const t = String(typed).trim().replace(/[.?!]+$/, '').replace(/^(?:the|an?)\s+/i, '');
+    const q = String(question.question || '');
+    const keys = [question.answer.text, ...(question.answer.accept || [])].map(String);
+    if (!t || !q) return null;
+    const norm = normalize(t);
+    if (keys.some((k) => normalize(k) === norm || compactEqual(t, k))) return null;
+    // the very symbol the question asks about
+    const bare = t.replace(/^['"‘“]|['"’”]$/g, '');
+    if (SYMBOL_ASKED_RE.test(q) && !/\s/.test(bare) && /[A-Za-z]/.test(bare) && !keys.some((k) => new RegExp(`(?:^|[^A-Za-z])${bare.replace(/[^\w]/g, '\\$&')}(?:[^a-z]|$)`).test(k))
+      && q.split(/[\s,;:?!()"“”‘]+/).some((w) => { const x = w.replace(/^['‘]|(?:['’]s?|[.])+$/g, ''); return x && (x === bare || x === bare.replace(/s$/, '') || (x.length > 1 && x.toUpperCase() === bare.toUpperCase())) && (/^[A-Z][a-z]?$/.test(x) || /[A-Z].*[A-Z\d]/.test(x) || new RegExp(`\\b${x.replace(/[^\w]/g, '\\$&')}\\W+(?:even\\s+)?stands?\\s+for\\b`).test(q)); })) return 'wrong';
+    // the expression or quantity to convert
+    const values = (x) => (x.replace(/[−–]/g, '-').match(/\d+(?:\.\d+)?|\.\d+/g) || []).map(Number).join();
+    const tight = (x) => x.replace(/[\s()]+/g, '').replace(/[−–]/g, '-').toLowerCase();
+    if (CONVERT_RE.test(q) && /\d|\b(?:arc)?(?:sin|cos|tan|sec|csc|cot|log|ln)h?\b/i.test(t) && /[/^×*]|[A-Za-z]{2,}/.test(t) && tight(q).includes(tight(t)) && !keys.some((k) => values(t) && values(k) === values(t))) return 'wrong';
+    // words of the question, and only part of the answer (a sign is not a
+    // word: "beta- decay" is beta minus decay)
+    if (/[-−–+](?=\s|$)/.test(t)) return null;
+    const words = (x) => normalize(String(x).replace(/[-–/]/g, ' ')).split(' ').filter((w) => w && !ECHO_SKIP.test(w)).map((w) => w.replace(/(?:'S?|S)$/, ''));
+    const mine = words(t);
+    if (!mine.length || mine.some((w) => !/^[A-Z]{3,}$/.test(w))) return null;
+    const asked = new Set(words(q));
+    if (!mine.every((w) => asked.has(w)) || mine.every((w) => ECHO_NUMBERS.test(w))) return null;
+    if (keys.some((k) => /[;,=]|\band\b/i.test(k)) || detectItemCount(q)) return null;
+    // (one of the choices it offers: "a plane mirror, a concave spherical
+    // mirror or a convex one")
+    const choices = q.match(/[^.?!:]*\bor\b[^.?!]*|:[^?]*[,;][^?]*/gi) || [];
+    if (choices.some((c) => { const have = new Set(words(c)); return mine.every((w) => have.has(w)); })) return null;
+    const same = (a) => a.length === mine.length && a.every((w) => mine.includes(w));
+    if (keys.some((k) => keyVariants(k).some((v) => same(words(v)) || same(words(v).filter((w) => !/^(?:DIRECTION|COLOR|COLOUR|SIDE)$/.test(w)))))) return null;
+    // "cells" for GUARD (CELLS), "law" for BOYLE'S (LAW)
+    if (keys.some((k) => (k.match(/\(([^()]*)\)/g) || []).some((b) => same(words(b)))) && !keys.some((k) => same(words(k.replace(/\([^()]*\)/g, ' '))))) return 'wrong';
+    // only the kind of thing asked for ("speed" for the speed of light)
+    const kinds = new Set([...askedKindWords(q)].map((w) => w.replace(/S$/, '')));
+    if (mine.every((w) => kinds.has(w))) return 'close';
+    const kindOnlyLeft = keys.some((k) => keyVariants(k).some((v) => {
+      const have = words(v);
+      const at = have.indexOf(mine[0]);
+      if (at < 0 || !mine.every((w, i) => have[at + i] === w)) return false;
+      const left = have.filter((w, i) => i < at || i >= at + mine.length);
+      if (mine.length === 1 && ECHO_PARTICLES.test(mine[0])) return left.every((w) => kinds.has(w));
+      return left.length > 0 && left.every((w) => asked.has(w) || ECHO_KIND.test(w));
+    }));
+    return kindOnlyLeft ? null : 'close';
+  }
+  // "Name all of the following 4 cells that are leukocytes: neutrophil;
+  // basophil; melanocyte; macrophage": one the key leaves out makes the
+  // answer wrong, separated by commas or not.
+  function namesUnkeyedChoice(question, typed) {
+    const q = String(question.question || '');
+    const list = q.match(/\bfollowing\b[^:]*:\s*([^?]+?)\s*[.?]?\s*$/i) || q.match(/^([^:]*;[^:]*)$/);
+    const text = list ? list[1] : (q.match(/\bfollowing\b[^?]*\?\s*([^?]*;[^?]*)$/i) || [])[1];
+    if (!text || detectItemCount(q)) return false;
+    const items = text.split(/;/.test(text) ? /\s*;\s*,?\s*/ : /\s*,\s*(?:and\s+|or\s+)?|\s+(?:and|or)\s+/).map((x) => normalize(x.replace(/^(?:and|or)\s+/i, '').replace(/\.$/, ''))).filter(Boolean);
+    if (items.length < 3 || items.some((x) => !/[A-Z]{2}/.test(x) && !/^[A-Z][A-Z\d]*$/.test(x))) return false;
+    const keys = ` ${[question.answer.text, ...(question.answer.accept || [])].map((k) => normalize(k)).join(' | ')} `;
+    if (/^\s*(?:all|none|any)\b/i.test(question.answer.text)) return false;
+    const inKey = items.filter((x) => keys.includes(` ${x} `));
+    if (!inKey.length || inKey.length === items.length) return false;
+    let line = ` ${normalize(typed)} `;
+    for (const x of inKey.sort((a, b) => b.length - a.length)) line = line.split(` ${x} `).join('  ');
+    return items.some((x) => !inKey.includes(x) && line.includes(` ${x} `));
+  }
+  // "4" for 4 : π, one side of a ratio (4 does say 4 : 1).
+  function halfOfRatio(question, typed) {
+    const n = String(typed).trim();
+    if (!/^\d+(?:\.\d+)?$/.test(n)) return false;
+    const keys = [question.answer.text, ...(question.answer.accept || [])].map((k) => String(k).trim());
+    const starts = (k) => k.startsWith(n) && !/^[\d.]/.test(k.slice(n.length));
+    return keys.some((k) => starts(k) && /^\s*(?::|to\b)\s*(?!1(?![\d.]))\S/i.test(k.slice(n.length)))
+      && !keys.some((k) => starts(k) && !/^\s*(?::|to\b|\/)/i.test(k.slice(n.length)));
+  }
+  // One part of a several-part answer that is a list of item numbers: "3, 1,
+  // 2" for "II) 3, 2, 1" and "1, 2" for "II) 1, 3".
+  function numberPartsConflict(question, typed) {
+    const parts = (t) => String(t).split(';').map((p) => p.replace(/^\s*(?:\d|[IVX]+|[A-F])\s*[).:]\s*/, '').trim());
+    const nums = (p) => {
+      if (/^(?:I{1,3}|IV|V)(?:\s*(?:,|and)\s*(?:I{1,3}|IV|V))+$/i.test(p)) return p.toUpperCase().match(/IV|V|I{1,3}/g).map((x) => String(['I', 'II', 'III', 'IV', 'V'].indexOf(x) + 1));
+      return /^\d(?:\s*(?:,|and|\s)\s*\d)+$/i.test(p) ? p.match(/\d/g) : null;
+    };
+    const mine = parts(typed);
+    let bad = null;
+    for (const k of [question.answer.text, ...(question.answer.accept || [])]) {
+      const key = parts(k);
+      if (key.length < 2 || key.length !== mine.length) continue;
+      let verdict = null;
+      key.forEach((p, i) => {
+        const a = nums(p);
+        let b = nums(mine[i]);
+        // (a label typed without its bracket, "2 1 and 3")
+        if (a && b && b.length === a.length + 1 && b[0] === String(i + 1)) b = b.slice(1);
+        if (!a || !b || a.join() === b.join()) return;
+        if (a.slice().sort().join() !== b.slice().sort().join() || a.join() !== a.slice().sort().join()) verdict = 'wrong';
+        else if (isRankingQuestion(question.question)) verdict = verdict || 'close';
+      });
+      if (!verdict) return null;
+      bad = bad === 'close' || verdict === 'close' ? 'close' : 'wrong';
+    }
+    return bad;
+  }
+
   function checkAnswer(question, userInput) {
-    const result = checkAnswerInOrder(question, userInput);
+    let result = checkAnswerInOrder(question, userInput);
+    // "2T over root 3" and "1 / [A]" are 2T/√3 and 1/[A]
+    if (!result.correct && !result.rejected && question && question.format !== 'MC' && /\s\/|\/\s|\bover\b/i.test(userInput || '')) {
+      const tight = String(userInput).replace(/(\S)\s+over\s+(?=[\d(√[]|root\b|sqrt|pi\b)/gi, '$1/').replace(/\s*\/\s*/g, '/');
+      const again = tight === String(userInput) ? result : checkAnswerInOrder(question, tight);
+      if (again.correct) { result = again; userInput = tight; }
+    }
     if (!result.correct || !question || !question.answer || question.format === 'MC') return result;
-    return placesConflict(question, userInput) || loneItemNumber(question, userInput) ? { correct: false, matched: null, rejected: false } : result;
+    const marks = marksConflict(question, userInput) || echoOfQuestion(question, userInput) || extraAnswer(question, String(userInput)) || numberPartsConflict(question, userInput)
+      || (signOfNumber(question, userInput) || halfOfRatio(question, userInput) || namesUnkeyedChoice(question, userInput) || onlyPartNumbers(question, String(userInput)) || ratioTurned(question, userInput) || otherThingsSymbol(question, userInput) || strayDecimal(question, userInput) || metersForMolar(question, String(userInput)) ? 'wrong' : null);
+    if (marks) return { correct: false, matched: null, rejected: false, ...(marks === 'close' ? { close: true } : {}) };
+    if (tellingWordLeftOff(question, userInput) || namedAfterOnly(question, userInput)) return { correct: false, matched: null, rejected: false, close: true };
+    return placesConflict(question, userInput) || loneItemNumber(question, userInput) || signOfAmountConflict(question, userInput)
+      || namesWrongItem(question, userInput) || wrongWordOrder(question, userInput) || partListSwapped(question, userInput) || numberWordsMissing(question, userInput) ? { correct: false, matched: null, rejected: false } : result;
+  }
+  // A percent or a sum of money is not the bare number: "28 percent" or
+  // "$28" for 28, unless the key or the question speaks of one. ("%" and "$"
+  // are dropped as punctuation by normalize(), so "28%" used to be 28.) And
+  // a key in percent isn't a temperature or another unit ("40 °C" for 40%).
+  const ASKS_PERCENT_RE = /\bpercentages?\b|\b(?:what|which|how many|nearest|whole|in|as an?|express\w*|find|give|calculate|determine|the)\s+(?:[a-z-]+\s+){0,3}percent\b|\bpercent\s+(?:yield|error|composition|change|abundance|of|by)\b|\b(?:in|as)\s+%/i;
+  function signOfAmountConflict(question, typed) {
+    const t = String(typed == null ? '' : typed);
+    const a = question.answer;
+    const all = [a.text, ...(a.accept || [])].join(' ');
+    const q = question.question || '';
+    const PCT = /%|\bper\s?cent/i, MONEY = /\$|\bdollars?\b|\bcents?\b/i;
+    const typedPct = t.trim().match(PERCENT_RE);
+    const pctValue = typedPct && numberValue(typedPct[1]);
+    // "1%" for 10% (accepted as .1), "0.6%" for 0.6 on a question that only
+    // mentions percents: the number has to be the key's in percent.
+    if (pctValue != null && (PCT.test(all) || !ASKS_PERCENT_RE.test(q))) {
+      const near = (x, y) => x != null && Math.abs(x - y) < 1e-9 * Math.max(1, Math.abs(y));
+      const keys = [a.text, ...(a.accept || [])].map((k) => String(k).trim());
+      if (keys.some((k) => numberValue(k.replace(PERCENT_RE, '$1')) != null)) {
+        return !keys.some((k) => { const p = k.match(PERCENT_RE); return p ? near(numberValue(p[1]), pctValue) : near(numberValue(k), pctValue / 100); });
+      }
+    }
+    if (PCT.test(t) && !PCT.test(all) && !PCT.test(q)) {
+      const m = typedPct;
+      const v = pctValue;
+      return !(v != null && [a.text, ...(a.accept || [])].some((k) => { const kv = numberValue(k); return kv != null && Math.abs(kv - v / 100) < 1e-9 * Math.max(1, Math.abs(kv)); }));
+    }
+    if (/\$/.test(t) && !MONEY.test(all) && !/\$|\bdollar|\bcents?\b|\bcosts?\b|\bprices?\b|\bmoney\b|\bpay|\bpaid\b|\bprofit|\bearn|\bspen[dt]|\binterest\b|\binvest|\bbudget|\bfare\b|\bwage/i.test(q)) return true;
+    if (PCT.test(a.text) && !PCT.test(t) && /\d\s*(?:°|deg|[A-Za-zΩ]{1,9}\b(?!\s*\d))/i.test(t) && canonicalUnits(t) !== t.toUpperCase()
+      && !(a.accept || []).some((k) => !PCT.test(k) && /\d\s*[A-Za-z°]/.test(k))) return true;
+    return false;
+  }
+  // "Which of 1) … 2) …": an answer that names, in full, an item the key
+  // leaves out, or gives the wrong item number, is wrong however it came to
+  // match ("the subjects, the statisticians who analyze the data" for 4;
+  // "4" for an accept "4s"; December 23, 2026).
+  function namesWrongItem(question, typed) {
+    const count = detectItemCount(question.question);
+    const right = count && canonicalizeList(question.answer.text, count);
+    if (!right || isRankingQuestion(question.question)) return false;
+    const raw = String(typed == null ? '' : typed).trim();
+    const same = (x) => mcSymbols(x).toUpperCase().replace(/^THE /, '');
+    if ((question.answer.accept || []).some((a) => same(a) === same(raw))) return false;
+    const wanted = new Set(right.match(/[1-9]/g) || []);
+    const listed = /^[1-9](?:[\s,&]|and)*(?:[1-9](?:[\s,&]|and)*)*(?:only)?$/i.test(raw) && canonicalizeList(raw, count);
+    if (listed) return listed !== right;
+    if (/\b(?:not|but|except|excluding|without|neither|none|all)\b/i.test(raw)) return false;
+    const texts = extractItemTexts(question.question, count) || [];
+    const whole = texts.map((x, i) => (same(x) === same(raw) ? String(i + 1) : '')).filter(Boolean);
+    if (whole.length) return !whole.some((n) => wanted.has(n));
+    // items that are single letters ("identify all: 1) A gene 2) B gene 3) C
+    // gene"): each letter typed is one, though normalize() reads "A" as "a"
+    const letters = texts.map((x) => (x.match(/^([A-Z])(?:\s+(?:gene|horizon|type|star|class)s?)?$/) || [])[1]);
+    if (letters.length > 1 && letters.every(Boolean) && new Set(letters).size === letters.length) {
+      const said = raw.toUpperCase().replace(/\b(?:AND|ONLY|JUST|GENES?|HORIZONS?|TYPES?|STARS?|CLASS(?:ES)?)\b/g, ' ').split(/[^A-Z]+/).filter(Boolean);
+      if (said.length && said.every((x) => letters.includes(x))) return said.map((x) => String(letters.indexOf(x) + 1)).sort().join() !== [...wanted].sort().join();
+    }
+    let rest = ` ${normalize(raw)} `;
+    const byLength = texts.map((t, i) => [normalize(t), String(i + 1)]).filter(([t]) => t && !/^[1-9]$/.test(t)).sort((a, b) => b[0].length - a[0].length);
+    let wrong = false;
+    for (const [t, n] of byLength) {
+      const at = rest.indexOf(` ${t} `);
+      if (at < 0 || t.length < 3 || t === 'AND') continue;
+      rest = `${rest.slice(0, at)} | ${rest.slice(at + t.length + 2)}`;
+      if (!wanted.has(n) && !byLength.some(([o, k]) => o === t && wanted.has(k))) wrong = true;
+    }
+    return wrong;
+  }
+  // A ranking typed as names, with the right words in the wrong order ("x,
+  // sin x, tan x" for "sin x, x, tan x").
+  function wrongWordOrder(question, typed) {
+    if (!isRankingQuestion(question.question)) return false;
+    const words = (t) => normalize(t).split(' ').filter(Boolean);
+    const t = words(typed);
+    if (t.length < 3) return false;
+    const bag = t.slice().sort().join(' '), line = t.join(' ');
+    let swapped = false;
+    for (const k of [question.answer.text, ...(question.answer.accept || [])]) {
+      const w = words(k);
+      if (w.join(' ') === line) return false;
+      if (w.slice().sort().join(' ') === bag && !/[=:]/.test(k)) swapped = true;
+    }
+    return swapped;
+  }
+  // "2) Blue, red" on a question that asks for the two "respectively": the
+  // part's own list keeps its order too.
+  function partListSwapped(question, typed) {
+    if (!/\brespectively\b/i.test(question.question || '') || !/;/.test(question.answer.text)) return false;
+    if (/\b[A-F](?:\s+is\b|\s*[=:–-])/i.test(String(typed))) return false;
+    if (normalize(typed) === normalize(question.answer.text)) return false;
+    const parts = String(question.answer.text).split(';');
+    const typedParts = String(typed).split(';');
+    return parts.some((part, n) => {
+      const line = ` ${normalize(typedParts.length === parts.length ? typedParts[n] : typed)} `;
+      const items = part.replace(/^\s*(?:\d|[IVX]+)\)\s*/, '').replace(/^\s*[W-Z]\)\s*/, '').replace(/\([^)]*\)/g, ' ').split(/\s*(?:,|\band\b)\s*/i).map((x) => normalize(x)).filter(Boolean);
+      if (items.length < 2 || new Set(items).size < items.length || items.some((x) => x.length < 2 || /^\d/.test(x))) return false;
+      const at = items.map((x) => line.indexOf(` ${x} `));
+      return at.every((x) => x >= 0) && at.some((x, i) => i && x < at[i - 1]);
+    });
+  }
+  // "one half" for ONE AND ONE-HALF: a number in words keeps all its words.
+  const NUMBER_WORD_RE = /^(?:ZERO|ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT|NINE|TEN|ELEVEN|TWELVE|[A-Z]+TEEN|[A-Z]+TY|HUNDRED|THOUSAND|MILLION|BILLION|TRILLION|HALF|HALVES|THIRDS?|FOURTHS?|QUARTERS?|FIFTHS?|TENTHS?)$/;
+  function numberWordsMissing(question, typed) {
+    const words = (t) => String(t == null ? '' : t).toUpperCase().split(/[^A-Z0-9.]+/).filter((w) => w && w !== 'AND');
+    const k = words(question.answer.text), t = words(typed);
+    return k.length > 2 && t.length > 0 && k.every((w) => NUMBER_WORD_RE.test(w)) && t.every((w) => w === 'A' || NUMBER_WORD_RE.test(w)) && k.join(' ') !== t.join(' ')
+      && !(question.answer.accept || []).some((a) => words(a).join(' ') === t.join(' '));
+  }
+  // The last word that tells two things apart: "Ursa" for URSA MAJOR, "beta"
+  // for BETA PLUS, "type" for TYPE A. Close, unless an accept says it.
+  function tellingWordLeftOff(question, typed) {
+    const up = (t) => String(t == null ? '' : t).toUpperCase().replace(/[^A-Z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+    const t = up(typed);
+    if (!t || /[+\-−–]\s*$/.test(String(typed))) return false;
+    const all = [question.answer.text, ...(question.answer.accept || [])].map(up);
+    return !all.includes(t) && all.some((k) => k.startsWith(t + ' ') && /^(?:MAJOR|MINOR|PLUS|MINUS|A|POSITIVE|NEGATIVE)$/.test(k.slice(t.length + 1)));
   }
   function checkAnswerInOrder(question, userInput) {
     // A typed "∞" is read as the word "infinity", which every check knows
@@ -4088,6 +4828,60 @@
   // "10 M" or "10 moles per liter" for a key of "10". Returns the number
   // alone when the typed answer is a number followed by units the question
   // names, or null.
+  // The unit a question asks its answer in: "in meters per second", "how
+  // many joules", "to the nearest degree Celsius", as canonicalUnits()
+  // writes it ("M/S", "J", "DEGC"). A unit the question only mentions ("a
+  // mass of 5 kilograms") isn't one it asks for.
+  const UNIT_CUE_RE = /\b(?:in|how\s+many|how\s+much|number\s+of|units?\s+of|nearest(?:\s+(?:whole|integer|tenth|hundredth|thousandth|tenths|hundredths)(?:\s+of\s+an?)?)?|hundredths?\s+of\s+an?|tenths?\s+of\s+an?|figures?\s+(?:and|with)(?:\s+units?\s+of)?)\s*[,(]?\s+(?:units?\s+of\s+|total\s+|whole\s+|an?\s+|the\s+nearest\s+|integer\s+)*((?:[A-Za-zΩμµ°²³/^·-]+[0-9]?\s*){1,7})/gi;
+  const tailUnits = (t) => String(t).toUpperCase().replace(/\b(?:SQUARE|SQ|CUBIC)\s+/g, (m) => (m.startsWith('C') ? '^3 ' : '^2 '))
+    .replace(/\^([23])\s+([A-ZΩ]+)/g, '$2^$1').replace(/\s*(?:\/|\bPER\b)\s*/g, '/').replace(/[*·]/g, ' ').replace(/\s+/g, ' ').trim();
+  function askedUnits(questionText) {
+    const out = new Set();
+    const q = String(questionText || '').replace(/\b(square|sq|cubic)\s+([a-z]+)/gi, (m, a, b) => `${b} ${/^c/i.test(a) ? 'cubed' : 'squared'}`)
+      .replace(/²/g, '^2').replace(/³/g, '^3');
+    let m;
+    UNIT_CUE_RE.lastIndex = 0;
+    while ((m = UNIT_CUE_RE.exec(q))) {
+      const words = m[1].trim().split(/\s+/);
+      for (let n = words.length; n > 0; n--) {
+        const c = tailUnits(canonicalUnits('1 ' + words.slice(0, n).join(' ')).replace(/^1\s*/, ''));
+        const parts = c.split(/[/ ]+/).map((u) => u.replace(/\^-?\d+$/, '')).filter(Boolean);
+        if (parts.length && parts.every((u) => UNIT_SYMBOLS.has(u))) { out.add(c); break; }
+      }
+      UNIT_CUE_RE.lastIndex = m.index + 2;
+    }
+    return out;
+  }
+  // Where the question names a quantity but no unit to answer in ("one point
+  // is at 20 volts: what is the electric potential at …?"), a mentioned unit
+  // is right when it measures that quantity.
+  const QUANTITY_UNITS = [
+    [/^(?:potential energy|kinetic energy|energy|work|heat|enthalpy)\b/, /^(?:K|M|G)?(?:J|CAL|EV|J\/MOL|WH)$|^(?:KJ|KCAL|J)\/(?:MOL|G)$/],
+    [/^(?:(?:electric )?potential|voltage|emf|electromotive force|potential difference)\b/, /^[KM]?V$/],
+    [/^(?:net |normal |frictional |buoyant |centripetal |gravitational |magnetic |electric )?force\b|^(?:weight|tension)\b/, /^K?N$|^LB$/],
+    [/^power\b/, /^[KM]?W$/], [/^current\b/, /^M?A$/], [/^(?:equivalent |total )?resistance\b/, /^K?(?:Ω|OHM)$/],
+    [/^frequency\b/, /^[KMG]?HZ$/], [/^pressure\b/, /^K?PA$|^ATM$|^TORR$|^MMHG$|^BAR$/],
+    [/^(?:mass)\b/, /^[KM]?G$|^LB$/], [/^(?:molarity|concentration)\b/, /^M?M$|^MOL\/L$/],
+    [/^(?:acceleration)\b/, /^[CK]?M\/S\^2$|^FT\/S\^2$/], [/^(?:speed|velocity)\b/, /^[CK]?M\/(?:S|H|HR|MIN)$|^(?:FT|MI)\/(?:S|H|HR)$|^MPH$/],
+    [/^(?:distance|length|height|width|depth|radius|diameter|perimeter|circumference|displacement|wavelength|altitude|focal length|thickness)\b/, /^(?:[CKMN]?M|FT|IN|MI|YD|LY|AU|PC)$/],
+    [/^(?:period|half-life|duration|time)\b/, /^(?:M?S|MIN|H|HR|DAYS?|D|YRS?|Y)$/],
+    [/^(?:surface )?area\b/, /^(?:[CKM]?M|FT|IN|MI|YD)\^2$/], [/^volume\b/, /^(?:[CKM]?M|FT|IN|YD)\^3$|^M?L$/],
+    [/^(?:temperature)\b/, /^DEG[CF]?$|^K$/], [/^(?:angle)\b/, /^DEG$|^RAD$/], [/^charge\b/, /^M?C$/],
+  ];
+  function quantityTakes(questionText, unit) {
+    const q = String(questionText || '');
+    const how = q.match(/\bhow (far|tall|high|wide|deep|fast|hot|cold)\b[^?]*\?/i);
+    if (how) return (/fast/i.test(how[1]) ? QUANTITY_UNITS[11] : /hot|cold/i.test(how[1]) ? QUANTITY_UNITS[16] : QUANTITY_UNITS[12])[1].test(unit);
+    const m = [...q.matchAll(/\b(?:what\s+(?:is|was|are|will\s+be|would\s+be|must\s+be)|find|calculate|determine|compute)\s+(?:the|its|their|his|her)\s+((?:[a-z-]+\s+){0,2}?)([a-z-]+(?:\s+[a-z]+)?)/gi)].pop();
+    if (!m) return false;
+    const words = (m[1] + q.slice(m.index + m[0].length - m[2].length)).toLowerCase().split(/\s+/).slice(0, 4);
+    for (let i = 0; i < words.length; i++) {
+      if (/^(?:of|in|at|on|for|to|that|from|per|by|with|when|if|and|or|ratio|number|rate|fraction|percent(?:age)?|change|sum)[,?]?$/.test(words[i])) return false;
+      const hit = QUANTITY_UNITS.find(([re]) => re.test(words.slice(i).join(' ')));
+      if (hit) return hit[1].test(unit);
+    }
+    return false;
+  }
   function withoutAskedUnits(question, userInput) {
     const typed = canonicalUnits(String(userInput || '')).trim();
     const m = typed.match(/^([+\-−–]?\s*(?:\d[\d,]*(?:\.\d+)?|\.\d+)(?:\s*(?:[X×*·]|TIMES)\s*10\s*\^\s*\(?[+\-−–]?\d+\)?|E[+\-]?\d+)?)\s*([A-Z][A-Z0-9^/ ]*)$/);
@@ -4097,15 +4891,24 @@
     qText.split(/[^A-ZΩ°]+/).forEach((w) => { const sym = w.length >= 2 ? unitSymbol(w) : null; if (sym) asked.add(sym); });
     const molar = /\bMOLAR(?:ITY)?\b|\bMOL(?:E|ES)? PER LIT|\bMOL\/L\b/.test(qText);
     const tail = m[2].trim();
-    if (molar && /^(?:M|MOLAR)$/.test(tail)) return m[1];
+    if (molar && /^(?:M|MOLAR)$/.test(tail)) return { number: m[1], sure: true };
     const units = tail.split(/[/ ]+/).map((u) => u.replace(/\^\d+$/, '')).filter(Boolean);
-    return units.length && units.every((u) => asked.has(u)) ? m[1] : null;
+    if (!units.length || !units.every((u) => asked.has(u))) return null;
+    // Right in the unit the question asks for; in one it only mentions the
+    // player is asked (since December 23, 2026: "2.5 kg" used to pass on a
+    // question "in meters" about a 1 kg mass). Another unit than the one
+    // asked for is wrong.
+    const wanted = askedUnits(question.question);
+    const tailAs = tailUnits(tail);
+    if (wanted.has(tailAs) || (tailAs === 'DEG' && [...wanted].some((u) => /^DEG/.test(u)))) return { number: m[1], sure: true };
+    return wanted.size ? null : { number: m[1], sure: quantityTakes(question.question, tailAs) };
   }
   function checkWithAskedUnits(question, userInput, graded) {
     if (graded.correct || graded.rejected || question.format === 'MC' || !question.answer || !/\d/.test(question.answer.text)) return graded;
-    const number = withoutAskedUnits(question, userInput);
-    if (!number) return graded;
-    const again = checkAnswerInner(question, number);
+    const plain = withoutAskedUnits(question, userInput);
+    if (!plain) return graded;
+    const again = checkAnswerInner(question, plain.number);
+    if (again.correct && !plain.sure) return { correct: false, matched: null, rejected: false, close: true };
     return again.correct ? again : graded;
   }
   function gradeWithUnits(question, userInput) {

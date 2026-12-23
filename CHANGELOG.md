@@ -566,3 +566,9 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - 919 more questions to play. Every question still left out as wrong was read again beside its packet, and these had a fix: a wrong key worked out, a lost number, formula or choice put back, a second right choice replaced. The set and packet pages still show what the packets print.
 - "Name any four of the six quarks" takes any four, and about 35 questions like it no longer want the whole list.
 - Questions that ask for an order in other words ("list … by coolest to hottest", "from innermost to outermost") no longer take the items in any order, about 30 questions.
+- Wrong answers no longer slip through. Every question was tested with wrong answers, and the ones that got through are fixed: 147 questions had a wrong answer on their accepted list (`1` alone for "all", a bare unit for a number, `nitrogen` for helium).
+- Multiple choice: leaving out or changing a sign is no longer the choice (`x 5` or `x - 5` for `x + 5`, `Ag` for `Ag^+`).
+- Half a name such as `specific` for specific heat or `white` for white dwarf is now Close instead of right, unless the question asks for the rest ("what plate …": `pacific`).
+- Short answers: a changed sign, slash or percent is wrong and a missing one is Close (`x - 5` or `x 5` for `x + 5`, `1%` for 10%), and so is an answer with one item too many (`Altair, Deneb, Vega` for Altair and Deneb).
+- Questions that want one answer for each item ("the color of each of the following: 1) … 2) …"), or an order in other words ("in what order do …"), no longer take the answers in any order, 132 questions.
+- Saying the question back is no longer right: `GPS` for what GPS stands for, `Rb` for the element with that symbol, `15/8` for 15/8 as a decimal.

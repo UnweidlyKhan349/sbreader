@@ -87,7 +87,7 @@
 {"i":30161,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"What cytoskeletal element is the primary component of phragmoplasts?","a":{"t":"MICROTUBULES"},"pg":1},
 {"i":30162,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"What motor protein is most often seen moving in the opposite direction of kinesin?","a":{"t":"DYNEIN","ax":["cytoplasmic dynein"]},"pg":1},
 {"i":30163,"s":"chem","f":"MC","qt":"tossup","n":3,"q":"Which of the following gases has the weakest attractive forces between particles?","a":{"t":"He","l":"X"},"c":{"W":"CO2","X":"He","Y":"HCl","Z":"CO"},"pg":2},
-{"i":30164,"s":"chem","f":"SA","qt":"bonus","n":3,"q":"In TAE Buffer, which is commonly used to produce standard agarose gels, the T stands for Tris and the E stands for EDTA. What does the A stand for?","a":{"t":"ACETATE","ac":["ACETIC ACID"],"ax":["Adam M"]},"pg":2},
+{"i":30164,"s":"chem","f":"SA","qt":"bonus","n":3,"q":"In TAE Buffer, which is commonly used to produce standard agarose gels, the T stands for Tris and the E stands for EDTA. What does the A stand for?","a":{"t":"ACETATE","ac":["ACETIC ACID"]},"pg":2},
 {"i":30165,"s":"bio","f":"SA","qt":"tossup","n":4,"q":"If a black chicken and a white chicken mate and have offspring that are grey, what kind of dominance is shown?","a":{"t":"INCOMPLETE DOMINANCE"},"pg":2},
 {"i":30166,"s":"bio","f":"MC","qt":"bonus","n":4,"q":"A cell placed in a hypertonic solution will likely become which of the following?","a":{"t":"Plasmolyzed","l":"W"},"c":{"W":"Plasmolyzed","X":"Flaccid","Y":"Turgid","Z":"Erect"},"pg":2},
 {"i":30167,"s":"math","f":"SA","qt":"tossup","n":5,"q":"Compute ∑_(n=1)^∞ n/3^n.","a":{"t":"3/4"},"pg":3},

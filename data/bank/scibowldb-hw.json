@@ -894,7 +894,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6840","q":[
 {"i":93488,"s":"phys","f":"MC","qt":"tossup","n":212,"q":"An ideal voltage source is connected across a resistor of resistance R, and current flows. If another resistor of resistance R is attached in parallel to the first one, by what factor does the current flowing through the original resistor change?","c":{"W":"1/2","X":"1","Y":"2","Z":"4"},"a":{"t":"1","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6840","q":[
-{"i":93489,"s":"phys","f":"SA","qt":"bonus","n":213,"q":"Which of Maxwell’s equations is directly based on the universal absence of magnetic monopoles?","a":{"t":"GAUSS'S LAW FOR MAGNETISM","ax":["GAUSS'S LAW","GAUSS LAW FOR MAGNETISM","gauss's law for magnetic fields"]}}]},
+{"i":93489,"s":"phys","f":"SA","qt":"bonus","n":213,"q":"Which of Maxwell’s equations is directly based on the universal absence of magnetic monopoles?","a":{"t":"GAUSS'S LAW FOR MAGNETISM","ax":["GAUSS LAW FOR MAGNETISM","gauss's law for magnetic fields"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6841","q":[
 {"i":93490,"s":"phys","f":"MC","qt":"tossup","n":214,"q":"Which of the following is NOT true about capacitors in series?","c":{"W":"their equivalent capacitance is smaller than that of any of the individual elements","X":"smaller capacitors store more energy","Y":"the voltage drop across each capacitor is equal","Z":"the charge separation across each capacitor is equal"},"a":{"t":"the voltage drop across each capacitor is equal","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6841","q":[
@@ -1166,7 +1166,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6909","q":[
 {"i":93621,"s":"phys","f":"MC","qt":"tossup","n":348,"q":"The color created by adding green and red is?","c":{"W":"cyan","X":"magenta","Y":"blue","Z":"yellow"},"a":{"t":"yellow","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6909","q":[
-{"i":93622,"s":"phys","f":"SA","qt":"bonus","n":349,"q":"Mixing equal quantities of primary colors results in shades of what color?","a":{"t":"GRAY","ac":["GREY"],"ax":["WHITE"]}}]},
+{"i":93622,"s":"phys","f":"SA","qt":"bonus","n":349,"q":"Mixing equal quantities of primary colors results in shades of what color?","a":{"t":"GRAY","ac":["GREY"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6910","q":[
 {"i":93623,"s":"phys","f":"MC","qt":"tossup","n":350,"q":"A 30 kilogram object has an apparent weight of 200 Newtons when submerged in water. Its specific gravity is about","c":{"W":"1.5","X":"2","Y":"3","Z":"5"},"a":{"t":"3","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6910","q":[
@@ -1742,7 +1742,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7060","q":[
 {"i":93896,"s":"phys","f":"SA","qt":"bonus","n":638,"q":"If a 1-kg ball is dropped from a height of 45 meters, what is the velocity of the ball at the instant it reaches the ground? Neglect air resistance and assume that g = 10 m/s^2.","a":{"t":"30 METERS PER SECOND","ax":["30"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7061","q":[
-{"i":93897,"s":"phys","f":"SA","qt":"tossup","n":639,"q":"This theory, which proposes that every fermion has a boson partner and every boson a fermion partner, is abbreviated SUSY. What is it?","a":{"t":"SUPERSYMMETRY","ax":["SUSY","supersymmetric theory"]}}]},
+{"i":93897,"s":"phys","f":"SA","qt":"tossup","n":639,"q":"This theory, which proposes that every fermion has a boson partner and every boson a fermion partner, is abbreviated SUSY. What is it?","a":{"t":"SUPERSYMMETRY","ax":["supersymmetric theory"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7061","q":[
 {"i":93898,"s":"phys","f":"MC","qt":"bonus","n":640,"q":"Which of the following does not match each boson with its theorized supersymmetric partner?","c":{"W":"W boson – wino","X":"photon – photino","Y":"Z boson – zitino","Z":"all of the above are correctly matched"},"a":{"t":"Z boson – zitino","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7062","q":[
@@ -1790,7 +1790,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7073","q":[
 {"i":93919,"s":"phys","f":"MC","qt":"tossup","n":662,"q":"Which of the following is not a property defined exclusively for the 6 quarks?","c":{"W":"strangeness","X":"charm","Y":"topness","Z":"color"},"a":{"t":"color","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7073","q":[
-{"i":93920,"s":"phys","f":"SA","qt":"bonus","n":663,"q":"What is the strong force between quarks usually called?","a":{"t":"COLOR FORCE","ax":["STRONG FORCE","STRONG INTERACTION"]}}]},
+{"i":93920,"s":"phys","f":"SA","qt":"bonus","n":663,"q":"What is the strong force between quarks usually called?","a":{"t":"COLOR FORCE","ax":["STRONG INTERACTION"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7074","q":[
 {"i":96346,"s":"phys","f":"MC","qt":"tossup","n":664,"q":"Which of the following is NOT an example of energy being quantized?","c":{"W":"the photoelectric effect","X":"the hydrogen emission spectrum including only a few specific wavelengths","Y":"electrons creating a diffraction pattern when fired through double slits","Z":"the existence of photons"},"a":{"t":"electrons creating a diffraction pattern when fired through double slits","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7074","q":[
@@ -1876,7 +1876,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7095","q":[
 {"i":93958,"s":"phys","f":"SA","qt":"bonus","n":706,"q":"This electromagnetic phenomenon occurs when an increasing magnetic field intersecting a conductor induces circles of current within the conductor. What is it?","a":{"t":"EDDY CURRENTS","ac":["EDDY CURRENT"],"ax":["Foucault currents"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7096","q":[
-{"i":93959,"s":"phys","f":"SA","qt":"tossup","n":707,"q":"What name is also given to the principle of least time for light rays?","a":{"t":"FERMAT'S PRINCIPLE","ax":["fermat's principle of least time","principle of least time"]}}]},
+{"i":93959,"s":"phys","f":"SA","qt":"tossup","n":707,"q":"What name is also given to the principle of least time for light rays?","a":{"t":"FERMAT'S PRINCIPLE","ax":["fermat's principle of least time"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7096","q":[
 {"i":93960,"s":"phys","f":"MC","qt":"bonus","n":708,"q":"Which of the following scientists was NOT involved in experiments with light diffraction, helping to prove the wave nature of light?","c":{"W":"Thomas Young","X":"Francesco Grimaldi","Y":"Augustin Fresnel","Z":"Willebrord Snellius"},"a":{"t":"Willebrord Snellius","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7097","q":[
@@ -2556,7 +2556,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7275","q":[
 {"i":94290,"s":"phys","f":"MC","qt":"bonus","n":1050,"q":"Isospin is a quantity that describes","c":{"W":"the charge independence of the strong nuclear force","X":"the spin independence of the electromagnetic force","Y":"the mass independence of the weak nuclear force","Z":"the density independence of the gravitational force"},"a":{"t":"the charge independence of the strong nuclear force","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7276","q":[
-{"i":94291,"s":"phys","f":"SA","qt":"tossup","n":1051,"q":"What is the name for the energy gap between the valence band and the conduction band of a material?","a":{"t":"BAND GAP","ax":["ENERGY GAP","forbidden gap"]}}]},
+{"i":94291,"s":"phys","f":"SA","qt":"tossup","n":1051,"q":"What is the name for the energy gap between the valence band and the conduction band of a material?","a":{"t":"BAND GAP","ax":["forbidden gap"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7276","q":[
 {"i":94292,"s":"phys","f":"MC","qt":"bonus","n":1052,"q":"A species with a large band gap would be a","c":{"W":"conductor","X":"semiconductor","Y":"insulator","Z":"metamaterial"},"a":{"t":"insulator","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7277","q":[
@@ -3846,7 +3846,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7629","q":[
 {"i":94897,"s":"phys","f":"MC","qt":"tossup","n":1703,"q":"The Michelson-Morley experiment disproved the existence of:","c":{"W":"corpuscles","X":"caloric","Y":"phlogiston","Z":"luminiferous aether"},"a":{"t":"luminiferous aether","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7629","q":[
-{"i":94898,"s":"phys","f":"SA","qt":"bonus","n":1704,"q":"The LIGO uses many interferometers in an attempt to detect what astronomic phenomena?","a":{"t":"GRAVITATIONAL WAVES","ax":["GRAVITY WAVES"]}}]},
+{"i":94898,"s":"phys","f":"SA","qt":"bonus","n":1704,"q":"The LIGO uses many interferometers in an attempt to detect what astronomic phenomena?","a":{"t":"GRAVITATIONAL WAVES"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7630","q":[
 {"i":94899,"s":"phys","f":"SA","qt":"tossup","n":1705,"q":"What device detects charged particles by tracking them in a superheated liquid, giving Donald Glaser the Nobel Prize in Physics in 1960?","a":{"t":"BUBBLE CHAMBER"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7630","q":[
