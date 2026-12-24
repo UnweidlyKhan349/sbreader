@@ -111,9 +111,8 @@
   function doEarly() {
     early.boxes.forEach((checked, el) => { el.checked = checked; el.dispatchEvent(new Event('change')); });
     if (early.typed === null) return;
-    ui.searchBox.value = early.typed;
-    if (early.typed !== state.search) state.exactAnswer = '';
-    state.search = early.typed;
+    if (ui.searchBox.value !== state.search) state.exactAnswer = '';
+    state.search = ui.searchBox.value;
     state.page = 1;
     if (early.press) state.random = early.press === 'random';
   }
@@ -251,7 +250,7 @@
       });
 
       ui = { searchBox, typeRadios, ignoreOrder, exactWords, tSelect, includeUnlabeled: document.getElementById('includeUnlabeledRounds'), firstYear, lastYear };
-      applyAddress();
+      applyAddress(early.typed !== null);
       doEarly();
       // Back and Forward go through the searches made.
       window.addEventListener('popstate', () => { applyAddress(); historyMode = 'none'; render(); });
@@ -348,7 +347,9 @@
   }
   // Sets the filters and the form from the address (on opening the page,
   // and on Back or Forward).
-  function applyAddress() {
+  // `keepBox`: someone is typing in the search box already, and changing it
+  // under them loses letters on an iPhone.
+  function applyAddress(keepBox) {
     const url = new URLSearchParams(location.search);
     const list = (k) => (url.get(k) || '').split(',').map((x) => x.trim()).filter(Boolean);
     const int = (k) => { const n = parseInt(url.get(k), 10); return Number.isFinite(n) ? n : null; };
@@ -364,7 +365,7 @@
       const answer = url.get('answer') || '';
       state.search = answer || url.get('query') || '';
       state.exactAnswer = answer ? SBData.answerKey({ answer: { text: answer } }) : '';
-      ui.searchBox.value = state.search;
+      if (!keepBox) ui.searchBox.value = state.search;
       state.searchType = ['question', 'answer'].includes(url.get('searchType')) ? url.get('searchType') : 'all';
       ui.typeRadios.forEach((r) => { r.checked = r.value === state.searchType; });
       state.ignoreWordOrder = url.get('ignoreWordOrder') !== 'false';

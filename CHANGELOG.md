@@ -582,5 +582,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Part of an answer is right when it can only mean the whole: `brownian` for Brownian motion when the question says "motion", `sulfuric` for sulfuric acid, `D` for vitamin D, `Van Allen` for the Van Allen belts. About 1,190 questions take a shorter answer than before.
 - iPhones with iOS 16.3 or older can use the site again: Play, the Database and Multiplayer couldn't start there.
 - On an iPhone, tapping the Database's page number or the search in the tournament list no longer zooms the page in.
-- Database: a search made while the page still says "Loading…" is done once the questions are in. On a slow phone it was forgotten, and every question was listed instead.
+- Database: a search made, or still being typed, while the page says "Loading…" is done once the questions are in. On a slow phone it was forgotten, or lost its last letters, and every question was listed instead.
 - On an iPhone, two quick taps on a button (Next, Next) no longer zoom the page in (pinching still does), and holding one down no longer selects the text around it.

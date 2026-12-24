@@ -381,6 +381,19 @@ test('Database: a search made while the page is still loading is done once the b
   assert.strictEqual(early[1], 'krebs cycle');
   assert.strictEqual(early[2], true);
   assert.match(early[3], /query=krebs/);
+  // Typing that goes on while the bank comes in keeps every letter, and the
+  // page never writes in the box (that loses letters on an iPhone).
+  const p2 = await ctx.newPage();
+  await ctx.route(/\/data\/bank\/nsb-regionals[^/?]*\.json/, async (route) => { await new Promise((r) => setTimeout(r, 1200)); route.continue(); });
+  await p2.goto(server.url + 'database', { waitUntil: 'domcontentloaded' });
+  await p2.evaluate(() => {
+    const box = document.getElementById('searchBox'), d = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value');
+    window.__written = 0;
+    Object.defineProperty(box, 'value', { get() { return d.get.call(box); }, set(v) { window.__written++; d.set.call(box, v); } });
+  });
+  await p2.locator('#searchBox').pressSequentially('krebs cycle', { delay: 250 });
+  await p2.waitForFunction(() => /results \(\d/.test(document.getElementById('resultCount').textContent) && /krebs(\+|%20)cycle/.test(location.search));
+  assert.deepStrictEqual(await p2.evaluate(() => [document.getElementById('searchBox').value, window.__written]), ['krebs cycle', 0]);
   // the same count as the same search made afterwards
   await page.goto(server.url + 'database?query=krebs+cycle&searchType=answer');
   await page.waitForFunction(() => /results \(\d/.test(document.getElementById('resultCount').textContent));
