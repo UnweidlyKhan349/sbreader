@@ -37,12 +37,55 @@ async function webdriver(kind) {
   console.log('session', JSON.stringify(made.capabilities));
   const s = `/session/${made.sessionId}`;
   await call('POST', `${s}/timeouts`, { script: 60000, pageLoad: 120000 });
+  let fingers = false, below = Number(process.env.SB_BELOW || 20);
   const find = async (css) => Object.values(await call('POST', `${s}/element`, { using: 'css selector', value: css }))[0];
   return {
     kind, version: `${made.capabilities.browserVersion} on ${made.capabilities['safari:platformVersion'] || made.capabilities.platformVersion || made.capabilities.platformName}`,
     goto: (url) => call('POST', `${s}/url`, { url }),
     eval: (fn, ...args) => call('POST', `${s}/execute/sync`, { script: `return (${fn}).apply(null, arguments)`, args }),
-    tap: async (css) => call('POST', `${s}/element/${await find(css)}/click`, {}),
+    // Safari's driver taps the screen where it thinks the element is. In an
+    // old simulator the tap can land beside it, so what it hit is kept: a tap
+    // that missed is told apart from a button that does nothing, and tried
+    // again as a finger's touch, then as a click from the page itself.
+    tap: async (css) => {
+      const run = (fn, ...args) => call('POST', `${s}/execute/sync`, { script: `return (${fn}).apply(null, arguments)`, args });
+      const watch = () => run((q) => {
+        window.__tap = null;
+        const name = (e) => (e && e.tagName ? e.tagName.toLowerCase() + (e.id ? '#' + e.id : '') : String(e));
+        const el = document.querySelector(q);
+        for (const t of ['touchstart', 'click']) addEventListener(t, (ev) => { if (!window.__tap || t === 'click') window.__tap = { type: t, hit: el.contains(ev.target), at: name(ev.target), x: Math.round(ev.clientX || (ev.touches && ev.touches[0].clientX)), y: Math.round(ev.clientY || (ev.touches && ev.touches[0].clientY)) }; }, { capture: true, once: true });
+        const b = el.getBoundingClientRect();
+        return { x: Math.round(b.left + b.width / 2), y: Math.round(b.top + b.height / 2) };
+      }, css);
+      let got = null;
+      const landed = async () => { await wait(500); return run(() => window.__tap); };
+      if (!fingers) {
+        const box = await watch();
+        await call('POST', `${s}/element/${await find(css)}/click`, {});
+        got = await landed();
+        if (kind !== 'iphone' || (got && got.type === 'click' && got.hit)) return;
+        console.log(`note ${css}: the tap for ${box.x},${box.y} gave ${JSON.stringify(got)}`);
+        const again = await watch();
+        try {
+          await call('POST', `${s}/actions`, { actions: [{ type: 'pointer', id: 'finger', parameters: { pointerType: 'touch' }, actions: [{ type: 'pointerMove', duration: 0, x: again.x, y: again.y }, { type: 'pointerDown', button: 0 }, { type: 'pause', duration: 80 }, { type: 'pointerUp', button: 0 }] }] });
+          got = await landed();
+          if (got && got.type === 'click' && got.hit) { console.log(`note ${css}: a finger's touch worked`); return; }
+          console.log(`note ${css}: a finger's touch gave ${JSON.stringify(got)}`);
+        } catch (e) { console.log(`note ${css}: no finger: ${e.message.slice(0, 120)}`); }
+      }
+      // idb (Meta's tool) touches the simulator's own screen: the page starts
+      // under the status bar, and a first miss says by how much.
+      if (process.env.SB_IDB) for (let i = 0; i < 3; i++) {
+        const at = await watch();
+        try { execFileSync('idb', ['ui', 'tap', '--udid', process.env.SB_UDID, String(at.x), String(at.y + below)], { timeout: 60000, stdio: ['ignore', 'ignore', 'pipe'] }); } catch (e) { console.log(`note idb: ${String(e.stderr || e.message).trim().split('\n').pop().slice(0, 200)}`); break; }
+        got = await landed();
+        if (got && got.type === 'click' && got.hit) { if (!fingers) console.log(`note idb's touches land (the page starts ${below} points down)`); fingers = true; return; }
+        console.log(`note ${css}: idb's touch for ${at.x},${at.y} gave ${JSON.stringify(got)}`);
+        if (got && got.y) below += at.y - got.y;
+      }
+      await run((q) => document.querySelector(q).click(), css);
+      console.log(`note ${css}: clicked by the page itself`);
+    },
     type: async (css, text) => call('POST', `${s}/element/${await find(css)}/value`, { text }),
     // the page alone (the whole screen, keyboard and all, is screen())
     shot: async (file) => fs.writeFileSync(file, Buffer.from(await call('GET', `${s}/screenshot`), 'base64')),

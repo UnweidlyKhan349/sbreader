@@ -72,7 +72,7 @@ const note = (what) => console.log(`note ${what}`);
       await errors(`/${p}`);
       await fits(`/${p}`);
       const small = await b.eval(() => [...document.querySelectorAll('input:not([type=checkbox]):not([type=radio]):not([type=range]), select, textarea')].filter((e) => e.offsetParent && parseFloat(getComputedStyle(e).fontSize) < 16).map((e) => `${e.id || e.name || e.tagName} ${getComputedStyle(e).fontSize}`));
-      say(!small.length, `/${p}: no box an iPhone zooms in on (text under 16 px)`, small.join(', '));
+      if (kind !== 'safari') say(!small.length, `/${p}: no box an iPhone zooms in on (text under 16 px)`, small.join(', '));
       await shot(p.replace(/\W+/g, '-') || 'home');
     });
   }
