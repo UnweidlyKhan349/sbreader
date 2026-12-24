@@ -77,7 +77,9 @@ const note = (what) => console.log(`note ${what}`);
     });
   }
 
-  await part('menu', async () => {
+  // (Safari on the Mac has no phone's menu or settings panel)
+  const phone = kind !== 'safari';
+  if (phone) await part('menu', async () => {
     await b.goto(url('about'));
     await b.tap('.navbar-toggler');
     await until('the menu to open', () => { const m = document.getElementById('navbarContent'); return m.classList.contains('show') && m.getBoundingClientRect().height > 100; });
@@ -123,7 +125,7 @@ const note = (what) => console.log(`note ${what}`);
     const ready = await b.eval(() => ('serviceWorker' in navigator ? !!navigator.serviceWorker.controller || 'not yet' : 'none'));
     note(`service worker in charge: ${ready}`);
   });
-  await part('settings on a phone', async () => {
+  if (phone) await part('settings on a phone', async () => {
     const seen = () => b.eval(() => { return document.getElementById('settings').classList.contains('show'); });
     const before = await seen();
     await b.eval(() => document.getElementById('settingsBtn').scrollIntoView({ block: 'center' }));
@@ -178,7 +180,11 @@ const note = (what) => console.log(`note ${what}`);
 
   // The phone and a second player (Chromium on this computer) in one room.
   await part('Multiplayer', async () => {
-    const other = await playwright.chromium.launch();
+    // (the second player shows its address on this machine: by default both
+    // browsers hide theirs behind names a runner's network can't look up;
+    // over the Internet the public addresses do that job)
+    const other = await playwright.chromium.launch({ args: ['--disable-features=WebRtcHideLocalIpsWithMdns'] });
+    const links = () => (window.__links || []).map((pc) => { const kinds = (d) => ((d && d.sdp || '').match(/a=candidate:.*/g) || []).map((c) => c.replace(/^\S+ \d+ (\S+) \d+ (\S+) \d+ typ (\S+).*/, (m, proto, at, typ) => `${typ}/${proto}${/\.local$/.test(at) ? '/hidden' : ''}`)).join(' '); return `${pc.connectionState} ${pc.iceConnectionState}, own: ${kinds(pc.localDescription)}, theirs: ${kinds(pc.remoteDescription)}`; }).join(' || ');
     try {
       const room = `phones-${Date.now().toString(36)}`;
       const ctx = await other.newContext({ viewport: { width: 1200, height: 900 } });
@@ -188,7 +194,12 @@ const note = (what) => console.log(`note ${what}`);
       await p2.goto(url(`multiplayer?room=${room}`));
       await p2.waitForFunction(roomUp, null, { timeout: 60000 });
       await b.goto(url(`multiplayer?room=${room}`));
-      await until('the room', roomUp, 60000);
+      await until('the room', roomUp, 60000).catch(async (e) => {
+        note(`the phone's links: ${await b.eval(links)}`);
+        note(`the computer's links: ${await p2.evaluate(links)}`);
+        note(`the phone's page: ${await b.eval(() => document.querySelector('main, .container, body').innerText.replace(/\s+/g, ' ').slice(0, 300))}`);
+        throw e;
+      });
       await until('both players on the phone', two, 40000);
       await p2.waitForFunction(two, null, { timeout: 40000 });
       say(true, 'Multiplayer: the phone and a computer meet in a room over WebRTC');

@@ -43,6 +43,9 @@ function copySite() {
 window.__errors = [];
 addEventListener('error', (e) => { __errors.push(e.message || 'could not load ' + ((e.target && (e.target.src || e.target.href)) || '?')); }, true);
 addEventListener('unhandledrejection', (e) => __errors.push('promise: ' + (e.reason && e.reason.message || e.reason)));
+// every direct link the page tries, so a room that doesn't open can say why
+window.__links = [];
+if (window.RTCPeerConnection) window.RTCPeerConnection = new Proxy(RTCPeerConnection, { construct(C, a) { const pc = new C(...a); __links.push(pc); return pc; } });
 ${REPORT}</script>`));
   }
   change('js/config.js', (s) => s.replace(/supabaseUrl: '[^']*'/, "supabaseUrl: ''"));
