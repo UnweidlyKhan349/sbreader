@@ -583,3 +583,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - iPhones with iOS 16.3 or older can use the site again: Play, the Database and Multiplayer couldn't start there.
 - On an iPhone, tapping the Database's page number or the search in the tournament list no longer zooms the page in.
 - Database: a search made while the page still says "Loading…" is done once the questions are in. On a slow phone it was forgotten, and every question was listed instead.
+- On an iPhone, two quick taps on a button (Next, Next) no longer zoom the page in; pinching still does.

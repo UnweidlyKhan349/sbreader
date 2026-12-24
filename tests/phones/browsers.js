@@ -37,54 +37,47 @@ async function webdriver(kind) {
   console.log('session', JSON.stringify(made.capabilities));
   const s = `/session/${made.sessionId}`;
   await call('POST', `${s}/timeouts`, { script: 60000, pageLoad: 120000 });
-  let fingers = false, below = Number(process.env.SB_BELOW || 20);
   const find = async (css) => Object.values(await call('POST', `${s}/element`, { using: 'css selector', value: css }))[0];
   return {
     kind, version: `${made.capabilities.browserVersion} on ${made.capabilities['safari:platformVersion'] || made.capabilities.platformVersion || made.capabilities.platformName}`,
     goto: (url) => call('POST', `${s}/url`, { url }),
     eval: (fn, ...args) => call('POST', `${s}/execute/sync`, { script: `return (${fn}).apply(null, arguments)`, args }),
-    // Safari's driver taps the screen where it thinks the element is. In an
-    // old simulator the tap can land beside it, so what it hit is kept: a tap
-    // that missed is told apart from a button that does nothing, and tried
-    // again as a finger's touch, then as a click from the page itself.
+    // One quick touch, then a wait for its click: in a simulator on a busy
+    // Mac the driver's own click lasts so long that the phone takes it for a
+    // press-and-hold, and a click can come seconds late, so a touch is made
+    // again only after a while with none.
     tap: async (css) => {
+      if (kind !== 'iphone') { await call('POST', `${s}/element/${await find(css)}/click`, {}); return; }
       const run = (fn, ...args) => call('POST', `${s}/execute/sync`, { script: `return (${fn}).apply(null, arguments)`, args });
-      const watch = () => run((q) => {
-        window.__tap = null;
-        const name = (e) => (e && e.tagName ? e.tagName.toLowerCase() + (e.id ? '#' + e.id : '') : String(e));
-        const el = document.querySelector(q);
-        for (const t of ['touchstart', 'click']) addEventListener(t, (ev) => { if (!window.__tap || t === 'click') window.__tap = { type: t, hit: el.contains(ev.target), at: name(ev.target), x: Math.round(ev.clientX || (ev.touches && ev.touches[0].clientX)), y: Math.round(ev.clientY || (ev.touches && ev.touches[0].clientY)) }; }, { capture: true, once: true });
-        const b = el.getBoundingClientRect();
-        return { x: Math.round(b.left + b.width / 2), y: Math.round(b.top + b.height / 2) };
-      }, css);
-      let got = null;
-      const landed = async () => { await wait(500); return run(() => window.__tap); };
-      if (!fingers) {
-        const box = await watch();
-        await call('POST', `${s}/element/${await find(css)}/click`, {});
-        got = await landed();
-        if (kind !== 'iphone' || (got && got.type === 'click' && got.hit)) return;
-        console.log(`note ${css}: the tap for ${box.x},${box.y} gave ${JSON.stringify(got)}`);
-        const again = await watch();
-        try {
-          await call('POST', `${s}/actions`, { actions: [{ type: 'pointer', id: 'finger', parameters: { pointerType: 'touch' }, actions: [{ type: 'pointerMove', duration: 0, x: again.x, y: again.y }, { type: 'pointerDown', button: 0 }, { type: 'pause', duration: 80 }, { type: 'pointerUp', button: 0 }] }] });
-          got = await landed();
-          if (got && got.type === 'click' && got.hit) { console.log(`note ${css}: a finger's touch worked`); return; }
-          console.log(`note ${css}: a finger's touch gave ${JSON.stringify(got)}`);
-        } catch (e) { console.log(`note ${css}: no finger: ${e.message.slice(0, 120)}`); }
+      const tries = [];
+      for (const hold of [60, 30, 10, 60, 30, 10]) {
+        await find(css);
+        const at = await run((q) => {
+          const el = document.querySelector(q), v = window.visualViewport, seen = () => { const b = el.getBoundingClientRect(); return b.top >= 0 && b.bottom <= (v ? v.height : innerHeight); };
+          if (!seen()) el.scrollIntoView({ block: 'center' });
+          if (!window.__watching) {
+            window.__watching = true;
+            const name = (e) => (e && e.tagName ? e.tagName.toLowerCase() + (e.id ? '#' + e.id : '') : String(e));
+            for (const t of ['touchstart', 'click']) addEventListener(t, (ev) => { const w = window.__tap; if (w) { w.got.push(`${t} on ${name(ev.target)}`); if (t === 'click' && w.el.contains(ev.target)) w.done = true; } }, true);
+          }
+          window.__tap = { el, got: [], done: false };
+          const b = el.getBoundingClientRect();
+          return { x: Math.round(b.left + b.width / 2), y: Math.round(b.top + b.height / 2) };
+        }, css);
+        await call('POST', `${s}/actions`, { actions: [{ type: 'pointer', id: 'finger', parameters: { pointerType: 'touch' }, actions: [{ type: 'pointerMove', duration: 0, x: at.x, y: at.y }, { type: 'pointerDown', button: 0 }, { type: 'pause', duration: hold }, { type: 'pointerUp', button: 0 }] }] });
+        let r;
+        for (let i = 0; i < 20; i++) { await wait(250); r = await run(() => (window.__tap ? { done: window.__tap.done, got: window.__tap.got } : { done: true, got: ['another page'] })); if (r.done) break; }
+        if (r.done) { if (tries.length) console.log(`note ${css}: touched ${tries.length + 1} times (${tries.join('; ')})`); return; }
+        tries.push(r.got.join(', ') || 'nothing');
       }
-      // idb (Meta's tool) touches the simulator's own screen: the page starts
-      // under the status bar, and a first miss says by how much.
-      if (process.env.SB_IDB) for (let i = 0; i < 3; i++) {
-        const at = await watch();
-        try { execFileSync('idb', ['ui', 'tap', '--udid', process.env.SB_UDID, String(at.x), String(at.y + below)], { timeout: 60000, stdio: ['ignore', 'ignore', 'pipe'] }); } catch (e) { console.log(`note idb: ${String(e.stderr || e.message).trim().split('\n').pop().slice(0, 200)}`); break; }
-        got = await landed();
-        if (got && got.type === 'click' && got.hit) { if (!fingers) console.log(`note idb's touches land (the page starts ${below} points down)`); fingers = true; return; }
-        console.log(`note ${css}: idb's touch for ${at.x},${at.y} gave ${JSON.stringify(got)}`);
-        if (got && got.y) below += at.y - got.y;
-      }
-      await run((q) => document.querySelector(q).click(), css);
-      console.log(`note ${css}: clicked by the page itself`);
+      throw new Error(`${css}: no click from 6 touches (${tries.join('; ')})`);
+    },
+    // two quick touches on one place (which zooms a page that lets it)
+    twice: kind !== 'iphone' ? null : async (css) => {
+      const at = await call('POST', `${s}/execute/sync`, { script: 'const b = document.querySelector(arguments[0]).getBoundingClientRect(); return { x: Math.round(b.left + b.width / 2), y: Math.round(b.top + b.height / 2) };', args: [css] });
+      const touch = [{ type: 'pointerDown', button: 0 }, { type: 'pause', duration: 20 }, { type: 'pointerUp', button: 0 }];
+      await call('POST', `${s}/actions`, { actions: [{ type: 'pointer', id: 'finger', parameters: { pointerType: 'touch' }, actions: [{ type: 'pointerMove', duration: 0, ...at }, ...touch, { type: 'pause', duration: 60 }, ...touch] }] });
+      await wait(3000);
     },
     type: async (css, text) => call('POST', `${s}/element/${await find(css)}/value`, { text }),
     // the page alone (the whole screen, keyboard and all, is screen())

@@ -788,3 +788,7 @@ html.mp-direct #lobbyScreen { display: none !important; }
    sideways. */
 #account-link { max-width: 14rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #welcomeLine, #username-1, #username-2 { overflow-wrap: anywhere; }
+
+/* On an iPhone two quick taps on a button (Next, Next) zoomed the page in.
+   Pinching still zooms. */
+a, button, label, select, summary, .btn, input[type="checkbox"], input[type="radio"] { touch-action: manipulation; }

@@ -374,7 +374,7 @@ data/img/<tournament-slug>/<id>.webp   figures for visual questions (610 files, 
 tests/              node --test suites: grader, multiplayer rules, data shape, page building
 tests/e2e/          browser tests (Playwright): Play, Multiplayer with simulated players, every page
 .github/workflows/ci.yml   runs the syntax check and tests on every push and pull request
-tests/phones/       the site used by touch in a real phone browser (iPhone simulator, Android emulator)
+tests/phones/       the site used by touch in a real phone browser (iPhone simulator, Android emulator): run.js (the whole visit), look.js (each page reports by itself, for iPhones no driver reaches)
 .github/workflows/phones.yml   runs tests/phones/ on GitHub's Macs and Linux machines, by hand or when it changes
 .github/workflows/deploy.yml  once CI passes on a push to main, publishes the site with this repo's GitHub Pages at https://sbreader.org/
 ```

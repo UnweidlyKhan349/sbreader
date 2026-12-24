@@ -20,7 +20,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: 'iPhone, iOS 26', on: macos-26, xcode: '26.2', ios: '26.2', device: 'iPhone 17', below: 62 }
+          - { name: 'iPhone, iOS 26', on: macos-26, xcode: '26.2', ios: '26.2', device: 'iPhone 17' }
           - { name: 'small iPhone, iOS 18', on: macos-15-intel, xcode: '16.4', ios: '18.5', device: 'iPhone SE (3rd generation)' }
           # Before 16.4 Safari couldn't read a regex lookbehind.
           - { name: 'old iPhone, iOS 16.2', on: macos-15, xcode: '16.4', ios: '16.2', device: 'iPhone 8', download: true }
@@ -31,7 +31,6 @@ jobs:
     env:
       DEVELOPER_DIR: /Applications/Xcode_${{ matrix.xcode }}.app/Contents/Developer
       SB_IOS: ${{ matrix.ios }}
-      SB_BELOW: ${{ matrix.below || 20 }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -53,14 +52,6 @@ jobs:
           xcrun simctl boot "$udid"
           open -a "$DEVELOPER_DIR/Applications/Simulator.app"
           xcrun simctl bootstatus "$udid"
-      - name: Get idb, for touches on the simulator's own screen
-        continue-on-error: true
-        timeout-minutes: 6
-        run: |
-          brew install facebook/fb/idb-companion
-          pip3 install --break-system-packages fb-idb || pip3 install fb-idb
-          idb list-targets | grep "$SB_UDID"
-          echo "SB_IDB=1" >> "$GITHUB_ENV"
       - name: Look at the site on it
         run: node tests/phones/look.js --shots shots
       - name: Look at the live site on it, for comparison

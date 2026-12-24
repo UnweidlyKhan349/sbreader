@@ -119,6 +119,10 @@ const note = (what) => console.log(`note ${what}`);
     await question('Play again', 'w');
     say(/^\d+\/\d+ with 2 q|2 questions/.test(await b.eval(() => document.getElementById('statline').textContent)), 'Play: two questions counted', await b.eval(() => document.getElementById('statline').textContent));
     await errors('Play');
+    if (b.twice) {
+      await b.twice('#nextBtn');
+      say(await scale() < 1.02, 'Play: two quick taps on Next do not zoom', `zoom ${await scale()}`);
+    }
   });
   await part('no connection', async () => {
     // (the service worker keeps the pages: a phone on a bus)
