@@ -1554,7 +1554,7 @@
 
   // "Give the respective SI multipliers for …", not "when their respective
   // components are connected"
-  const RESPECTIVE_RE = /\b(?:give|name|state|list|identify|what)\b[^.?!]{0,40}(?<!\btheir\s+)\brespective\b/i;
+  const RESPECTIVE_RE = /\b(?:give|name|state|list|identify|what)\b(?:(?!\btheir\s+respective\b)[^.?!]){0,40}\brespective\b/i;
   // One answer for each of the question's numbered items ("Give the color of
   // the flame of each of the following: 1) Lithium 2) Potassium 3) Sodium" =
   // RED, VIOLET, YELLOW): in the items' order. Until December 23, 2026 any
@@ -2113,7 +2113,7 @@
   // "Only" or "just" around an answer adds nothing to it: "1 only", "gap
   // junctions only", "just 2", "only the mantle".
   function withoutOnly(raw) {
-    const out = String(raw).trim().replace(/^(?:only|just)\s+(?=\S)/i, '').replace(/(?<=\S)[\s,]+(?:only|alone)$/i, '').trim();
+    const out = String(raw).trim().replace(/^(?:only|just)\s+(?=\S)/i, '').replace(/(\S)[\s,]+(?:only|alone)$/i, '$1').trim();
     return out || String(raw).trim();
   }
 
@@ -2188,7 +2188,7 @@
   function selfLabelled(questionText, items) {
     const qWords = new Set(tokenize(questionText).flatMap((w) => [w, w.replace(/S$/, '')]));
     const toks = items.map((t) => tokenize(t));
-    const abbr = (w) => /^[A-Z]{2}$/.test(w) && new RegExp(`(?<![A-Za-z])${w}(?![A-Za-z])`).test(questionText); // "LH and FSH"
+    const abbr = (w) => /^[A-Z]{2}$/.test(w) && new RegExp(`(?:^|[^A-Za-z])${w}(?![A-Za-z])`).test(questionText); // "LH and FSH"
     return toks.every((ws, i) => ws.length >= 2 && ws.some((w) => (w.length >= 3 || abbr(w)) && !/\d/.test(w)
       && (qWords.has(w) || qWords.has(w.replace(/S$/, '')))
       && toks.every((o, j) => j === i || !o.includes(w)))
@@ -3320,7 +3320,7 @@
   // (a letter stuck to the name only when it's x, y, z, t or θ: "SINE" and
   // "LOGS" are words)
   const FUNC_ARG = '(?:\\d+(?:\\.\\d+)?(?![\\d.A-Za-z(^])|\\d*LETTER(?![A-Za-z0-9(^_])|\\d*LETTER(?=(?:' + FUNC_NAMES + ')))';
-  const FUNC_ARG_RE = new RegExp('(?<![A-Za-z])(' + FUNC_NAMES + ')(\\^\\(?-?\\d+\\)?)?'
+  const FUNC_ARG_RE = new RegExp('(' + FUNC_NAMES + ')(\\^\\(?-?\\d+\\)?)?'
     + '(?:\\s+(' + FUNC_ARG.replace(/LETTER/g, '[a-zθ]') + ')|(' + FUNC_ARG.replace(/LETTER/g, '[xyztθ]') + '))', 'gi');
   // (again until nothing changes, so the second of "sinxcosx" is seen once
   // the first has become "sin(x)")
@@ -3328,7 +3328,7 @@
     let prev = null, out = text;
     for (let k = 0; k < 6 && out !== prev; k++) {
       prev = out;
-      out = out.replace(FUNC_ARG_RE, (m, f, pow, spaced, glued) => f + (pow || '') + '(' + (spaced || glued) + ')');
+      out = out.replace(FUNC_ARG_RE, (m, f, pow, spaced, glued, at, str) => (/[A-Za-z]/.test(str[at - 1] || '') ? m : f + (pow || '') + '(' + (spaced || glued) + ')'));
     }
     return out;
   }
@@ -3584,7 +3584,7 @@
   const PLACED_NUMBERS_RE = new RegExp([
     '\\bcoefficients\\b[^.?!]*\\b(?:balanc|equation|reaction)', '\\bbalance\\b', '\\bleft to right\\b', '\\bin (?:the )?order(?:,| of)', '\\bin order,',
     '\\b(?:in|for|of) each of the following\\b', '\\beach of the following\\b[^.?!]*\\bby the number\\b', "\\bpascal(?:['’]?s)? triangle\\b", '\\binverse\\b[^.?!]*\\bmatrix\\b', '\\binvert\\b[^.?!]*\\bmatrix\\b', '\\bstarting with the first row\\b',
-    '(?<!\\b[xyz][ -])\\bcoordinates (?:of|for)\\b', '\\bcross product\\b[^.?!]*\\bvector\\b|\\bvector\\b[^.?!]*\\bcross product\\b|^[^.?!]*\\bwhat is the cross product\\b',
+    '(?:^|[^\\w -]|(?:^|[^xyz]|\\w[xyz])[ -])coordinates (?:of|for)\\b', '\\bcross product\\b[^.?!]*\\bvector\\b|\\bvector\\b[^.?!]*\\bcross product\\b|^[^.?!]*\\bwhat is the cross product\\b',
     '\\b(?:cylindrical|spherical|polar|rectangular|cartesian) coordinates\\b', '\\bhow many\\b[^.?!]*,? and\\b[^.?!]*\\b(?:are|does|do|is|did)\\b',
     '\\bvalues of [a-z](?:, [a-z])*,? and [a-z]\\b', '\\bproperly match\\b', '\\boutput of\\b[^.?!]*\\broutine\\b',
   ].join('|'), 'i');
@@ -3985,7 +3985,7 @@
     if (!re) {
       const stem = word.replace(/(?:IES|Y)$/, '(?:y|ies)').replace(/S$/, '');
       const tail = (cue) => new RegExp(cue + '(?:' + NOT_PHRASE + '[A-Za-z0-9^()\'’,-]+[ -]+){0,7}?' + stem
-        + '(?:s|es)?(?:\\s*(?:[,.?!:;)–—]|$)|\\s+(?:of|in|on|at|to|for|from|by|with|when|where|that|which|whose|who|is|are|was|were|has|have|had|do|does|did|can|will|would|could|must|between|and|or|as|used|due|than|but|if|along|near|above|below|after|before|around|through|over|under|parallel|commonly|directly|an|the|a|found|known|called|named|located|it|we|you|they|occurs?|states?|describes?|relates?|results?|[a-z]+ed|[a-z]+ing)\\b)', 'i');
+        + '(?:s|es)?(?:\\s*(?:[,.?!:;()–—]|$)|\\s+(?:of|in|on|at|to|for|from|by|with|when|where|that|which|whose|who|is|are|was|were|has|have|had|do|does|did|can|will|would|could|must|between|and|or|as|used|due|than|but|if|along|near|above|below|after|before|around|through|over|under|parallel|commonly|directly|an|the|a|found|known|called|named|located|it|we|you|they|occurs?|states?|describes?|relates?|results?|[a-z]+ed|[a-z]+ing)\\b)', 'i');
       re = [tail('\\b' + THING_CUE + '\\s+'), tail('(?:^|[.?!]\\s+)(?:(?:the|an?)\\s+)?')];
       if (thingRe.size > 500) thingRe.clear();
       thingRe.set(word, re);
@@ -4006,6 +4006,191 @@
   // nothing else is asked with "what" or "which")
   const PERSON_LOOSE_RE = new RegExp("\\bwho(?:m)?\\b(?!['’])|\\bthis\\s+(?:[A-Za-z0-9.'’-]+\\s+){0,6}?" + PERSON + "\\b", 'i');
   const asksForPerson = (q) => PERSON_ASKED_RE.test(q) || (PERSON_LOOSE_RE.test(q) && (!/\b(?:what|which|how|where|why|when)\b/i.test(q) || (!/\?/.test(q) && !/\bname\s+(?!this\s+(?:founder|person|man|woman))/i.test(q))));
+  // Part of a name whose missing words the question itself says: "Brownian"
+  // for BROWNIAN MOTION on "the random motion of particles", "sulfuric" for
+  // SULFURIC ACID on "what acid", "D" for VITAMIN D on "what vitamin",
+  // "repose" for ANGLE OF REPOSE on "the steepest angle" (the owner,
+  // December 24, 2026). RIGHT when what's typed can only be the key here,
+  // Close when it could be another thing ("black" for BLACK DWARF where no
+  // dwarf is asked for, "electron" for ELECTRON CAPTURE, "wall" for CELL WALL).
+  // The last word has to name a kind of thing. The words of a compound
+  // ("carbon" for CARBON DIOXIDE) never do.
+  const PART_KINDS = new Set(`
+    ACID ACT ACTIVITY ALLOY AMIDE ANALYSIS ANATOMY APPARATUS ARC ASSISTANCE ATTRACTION BAND BASALT BELT BINARY BOND BONE BOUND BOX BRANCH BREAKDOWN
+    BREEZE CAPACITY CATALYST CELL CHAMBER CHANGE CIRCUIT CIRCULATION CLASSIFICATION CLEAVAGE CLIMATE CLOUD COLLIDER COMPOUND CONDITION
+    CONDUCTIVITY EARTH HYPOTHESIS MINERAL PLASMA POPULATION RETICULUM SPECIES TERMINATION CONFORMATION CONSTANT CONTRACTION COOLING COORDINATE CORRESPONDENCE COUNTER CURRENT CURVE CUTOFF DECAY DEFECT DEPTH DIAGRAM DIFFRACTION
+    DISEASE DISK DISTORTION DISTRIBUTION DWARF EARTHQUAKE EFFECT ELEMENT ELIMINATION ENERGY ENTROPY ENZYME EPOXIDATION EQUATION ERROR ESTUARY ETHER EVENT
+    FACTOR FAN FAULT FEEDBACK FIELD FISSION FLOW FLUX FOLD FORCE FORMAT FORMATION FORMULA FOSSIL FRICTION FRUIT FUNCTION FUSION GALAXY GAP GENE GLACIER GRADIENT
+    GROWTH HEAT HEATING HORMONE INHIBITION INSTABILITY INTERACTION INTERFERENCE JUNCTION LAKE LAVA LAW LAYER LENS LEVEL LIGHTNING LINE LUNG MAGNITUDE
+    MATRIX MEANDER MECHANICS MECHANISM MEDIUM MELTING MEMBRANE METHOD MICROSCOPE MICROSCOPY MINING MIXTURE MODEL MODULUS MOMENTUM MORAINE MOTION MOUNTAIN MUTATION NEBULA NETWORK NEURON NODE
+    NUMBER OBJECT ORBIT ORBITAL OSCILLATION PAIR PARTICLE PATHWAY PATTERN PERIOD PHASE PLANET PLATE POINT POLYMER POLYMERIZATION POLYNOMIAL POSTULATE POTENTIAL PRESSURE PRIME PRINCIPLE PROBLEM
+    PROCESS PRODUCT PROTEIN RADIATION RADIUS RATIO REACTION REACTOR RECEPTOR REGION REPAIR REPEAT REPRODUCTION RESONANCE RESPIRATION RESPONSE RESTRAINT RIDGE RING ROCK ROTATION RULE SCALE SCATTERING
+    SCIENCE SELECTION SEPARATION SEQUENCE SEQUENCING SERIES SHIFT SINGULARITY SITE SLIT SPACE SPECIATION SPECTROSCOPY SPHERE SPIRAL SPOT STAR STATE STATISTICS STRENGTH STRESS STRUCTURE
+    SUCCESSION SUM SWITCH SYMMETRY SYNDROME SYSTEM TELESCOPE TEMPERATURE TEST THEOREM THEORY TIME TRANSFER TRANSFORM TRANSFORMATION TRANSITION TRANSPORT TRENCH TRIANGLE TRIBUTARY TUBE TURBINE TWIST UNIT VECTOR VEIN VELOCITY
+    VISCOSITY VOLTAGE VOLUME WAVE WIND YEAR ZONE
+    ANAEROBE ANTIBODY AXIS COIL COLOR CYCLONE DENSITY ENGINE EXTINCTION FIT FLOOD FLY GAS INTENSITY JAR KNOT LATTICE MASS MATTER METABOLIC MOON PENDULUM POLYMERASE PRISM RATE REEF
+    SIGNALING SIGNALLING SNOW TABLE TRACK VALUE WATER
+    AMIDES BINARIES DWARVES ESTUARIES GALAXIES NEBULAE INSTABILITIES NUCLEI PHYSICS STUDIES THEORIES FREQUENCIES FREQUENCY
+  `.split(/\s+/).filter(Boolean));
+  // (only between the head and one of those: TRANSMISSION [ELECTRON MICROSCOPY])
+  const PART_BETWEEN = /^(?:ELECTRON|NERVOUS|MAIN|HEAT|WIND)$/;
+  // Left alone, these are another thing (a particle, a substance, a plain
+  // noun) or could be: right only where the question asks by the missing word.
+  const PART_NOT_ALONE = new Set(`
+    AIR ALPHA ANIMAL ATOM ATOMIC BASE BETA BIG BINARY BLACK BLUE BODY BOND BROWN BUBBLE CELL CENTER CHARGE CHEMICAL CLOUD COLD COLOR COMMON CORE CRYSTAL DARK DECAY DELTA DEEP DENSITY DIRECT DNA DOG EARTH ELECTRIC ELECTRICAL
+    ELECTRON ELECTRONIC EXHAUST EXTERNAL FAT FIELD FIRST FLASH FLUORESCENCE FLOW FOOD FREE FREQUENCY GAMMA GAS GENE GENERAL GENETIC GIANT GRAVITY GREEN GROUND HARD HEAT HEAVY HIGH HORIZON HOT ICE IDEAL INTEGRAL INTERNAL INVERSE ION IRON LAKE LAND LANTHANIDE LANTHANIDES LARGE LASER LIGHT LIQUID LIPID LONG LOW LUNAR MAGNETIC MASS
+    MEMBRANE METAL MOLECULAR MOMENT MOON MUON NATURAL NEUTRINO NEUTRON NORMAL NUCLEAR OCEAN OIL OPEN ORGANIC PARTICLE PHASE PHOTON PHYSICAL PLANETARY PLANT POLAR POSITRON POTENTIAL POWER PROTEIN PROTON PUBLIC RADIATION RADIO RECIPROCAL RED RESONANCE RIGHT LEFT RNA ROCK
+    SALT SEA SECOND SEX SHORT SIGNAL SOLAR SOLID SOUND SPACE SPECIAL SPIN STAR STATIC STELLAR STRONG SUGAR SUN SUPER SURFACE TAP TAR TAU THERMAL THIRD TIME TOTAL TRANS CIS VACUUM VAPOR VAPOUR VECTOR VOLCANIC WATER WAVE WEAK WHITE WIND YOUNG ZERO ZEROTH ZONE
+    MOLAR UNIVERSAL MERCURY VENUS MARS JUPITER SATURN URANUS NEPTUNE PLUTO
+  `.split(/\s+/).filter(Boolean));
+  const PART_LABELS = /^(?:VITAMIN|TYPE|CLASS|PHOTOSYSTEM|GENERATION|POPULATION|IMMUNOGLOBULIN|LAKE|MOUNT|MT|HEPATITIS|INFLUENZA|GRADE|STAGE|GROUP|PERIOD|SCHEDULE|CATEGORY)$/;
+  const PART_OF = /^(?:LAW|PRINCIPLE|THEORY|RULE|ANGLE|ZONE|PATH|SPEED|METHOD|TEST|LINES?|BAY|GULF|STRAIT|CONSERVATION)$/;
+  // ("Henle" for LOOP OF HENLE: a name, whatever the question asks by)
+  const PART_OF_NAME = /^(?:LOOP|SPHINCTER|ISLETS?|BUNDLE|CIRCLE|CANAL)$/;
+  // "II" for TYPE II on "what type of error", "D" for VITAMIN D, "X" for
+  // FACTOR X: the letter or numeral alone, where the question asks by the
+  // word before it. (A bare "A" is an article, handled before this.)
+  function designatorAlone(question, typed) {
+    const t = String(typed).trim();
+    if (!/^(?:[IVX]{1,4}|I[AB]|[A-Z]{1,2}|\d)$/i.test(t)) return null;
+    const q = question.question || '';
+    if (detectItemCount(q)) return null;
+    const same = (x) => normalize(x) === normalize(t) || (ROMAN_DIGIT[x.toUpperCase()] || x) === (ROMAN_DIGIT[t.toUpperCase()] || t);
+    for (const key of [question.answer.text, ...(question.answer.accept || [])]) {
+      const m = String(key || '').trim().match(/^(?:the\s+)?((?:[A-Za-z]{2,}\s+){0,2})(TYPE|CLASS|VITAMIN|PHOTOSYSTEM|GENERATION|POPULATION|IMMUNOGLOBULIN(?:\s+CLASS)?|INFLUENZA|FACTOR|NERVE|POLYMERASE|CHLOROPHYLL|PEPTIDE|HEPATITIS)\s+([IVX]{1,4}|I[ABab]|[A-Z]{1,2}|\d)(?:\s+(SUPERNOVAE?|SUPERNOVAS))?$/i);
+      if (!m || !same(m[3])) continue;
+      const word = m[2].toLowerCase().replace(/\s+class$/, '').replace(/y$/, '(?:y|ies)');
+      if (new RegExp(`\\b(?:what|which)\\b[^.?!]{0,60}\\b${word}s?\\b|\\bterm\\s+for\\s+this\\s+${word}\\b`, 'i').test(q)) return 'right';
+    }
+    return null;
+  }
+  const ROMAN_DIGIT = { I: '1', II: '2', III: '3', IV: '4', V: '5', VI: '6', VII: '7', VIII: '8', IX: '9', X: '10', IA: '1A', IB: '1B' };
+  // Names that say one thing only, whatever the question's words: "Van Allen"
+  // for VAN ALLEN BELTS, "Young's" for YOUNG'S MODULUS, "sulfuric" for
+  // SULFURIC ACID. Not a name with several things to it ("Faraday" for
+  // FARADAY CAGE, "Lorentz", "Fourier", "Bohr", "Newton's" stay Close), nor
+  // "nitric", which is an oxide too.
+  const ONE_THING_RE = new RegExp('^(?:(?:' + [
+    'KUIPER BELT', 'VAN ALLEN (?:RADIATION )?BELT', 'CASPARIAN STRIP', 'BARR BOD(?:Y|IE)', 'WHEATSTONE BRIDGE', 'KARMAN LINE', 'MOBIUS (?:STRIP|BAND)', 'COOPER PAIR',
+    'OORT CLOUD', 'HAVERSIAN CANAL', 'FALLOPIAN TUBE', 'MERKEL CELL', 'SCHWANN CELL', "BAILE?Y'S BEAD", "PEYER'S PATCHE?", "BOWMAN'S CAPSULE", 'BATESIAN MIMICRY',
+    'HOWELL JOLLY BOD(?:Y|IE)', 'WADATI BENIOFF ZONE', 'HERTZSPRUNG RUSSELL DIAGRAM', 'GUILLAIN BARRE SYNDROME', 'WISKOTT ALDRICH SYNDROME', 'MADDEN JULIAN OSCILLATION',
+    'BOSE EINSTEIN CONDENSATE', 'GIBB\\W?S FREE ENERGY', 'HELMHOLTZ FREE ENERGY', "YOUNG'S MODULU", "OC(?:C|K|CK)H?AM'S RAZOR", "BELL'S PALSY", "MULLER'S RATCHET", 'KLEIN BOTTLE',
+    'GEIGER COUNTER', "FOUCAULT(?:'S)? PENDULUM", 'MILLER IND(?:EX|ICE)', "ADAM'S APPLE", "BOWEN'S REACTION SERIE", 'HAWKING RADIATION', 'SAFFIR SIMPSON (?:HURRICANE )?(?:WIND )?SCALE',
+    "ZORN'S LEMMA", 'NASH EQUILIBRI(?:UM|A)', 'DENNARD SCALING', "EWING'S SARCOMA", 'CAMBRIAN EXPLOSION',
+  ].join('|') + ')E?S?)$');
+  const ONE_THING_LAST = /\s+(?:(?:RADIATION|HURRICANE|WIND)\s+)?\S+$/;
+  const ACID_ALONE_RE = /^(?!NITRIC|NITROUS|AMINO|NUCLEIC|FATTY|ORGANIC|CARBOXYLIC|WEAK|STRONG|FERRIC|HYDRIC|INORGANIC|AROMATIC|POLYPROTIC|DIPROTIC|MONOPROTIC)[A-Z]{2,}(?:IC|OUS)$/;
+  function nameSaysAll(question, typed) {
+    const flat = (t) => normalize(String(t).replace(/\s*\([^)]*\)\s*/g, ' ').replace(/[-–—]/g, ' ')).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/^THE /, '').replace(/[’]/g, "'").replace(/\s+/g, ' ').trim();
+    const loose = (t) => t.replace(/'S?$/, '').replace(/S$/, '');
+    const t = flat(typed);
+    if (t.length < 4 || /\bstands?\s+for\b|\bfull\s+name\b/i.test(question.question || '')) return false;
+    return [question.answer.text, ...(question.answer.accept || [])].some((key) => {
+      const k = flat(key);
+      const acid = k.match(/^(\S+) ACID$/);
+      if (acid) return acid[1] === t && ACID_ALONE_RE.test(t);
+      return ONE_THING_RE.test(k) && loose(k.replace(ONE_THING_LAST, '')) === loose(t);
+    });
+  }
+  function partOfName(question, typed) {
+    const q = question.question || '';
+    // (a statement, not a name: "all but", "less than", "it increases")
+    if (/[<>→]|\b(?:than|but|same|all|increases?|decreases?|means|is|are|they|there|prime)\b/i.test(typed)) return null;
+    const letter = designatorAlone(question, typed);
+    if (letter) return letter;
+    if (nameSaysAll(question, typed)) return 'right';
+    if (isMathAnswer(typed) || /[,;/=+]|\b(?:and|or)\b/i.test(typed) || detectItemCount(q)) return null;
+    // (what an acronym stands for needs every word)
+    if (/\bstands?\s+for\b|\bacronym\b|\babbreviation\s+(?:for|of)\b|\babbreviates?\b|\bfull\s+name\b|\bfor\s+what\s+do(?:es)?\b[^?]*\bstand\b|\bIUPAC\b|\bscientific\s+name\b/i.test(q)) return null;
+    const wordsOf = (t) => normalize(String(t).replace(/\s*\([^)]*\)\s*/g, ' ')).split(' ').filter((w, i) => w && (i || !/^(?:THE|A|AN)$/.test(w)));
+    const tt = wordsOf(typed);
+    // (a bracket typed is part of what was typed: "O(n)" isn't blood type O)
+    if (!tt.length || /[()[\]]/.test(typed)) return null;
+    const qWords = questionWordSet(q);
+    const said = (w) => inQuestion(w, qWords) || (/IES$/.test(w) && qWords.has(w.replace(/IES$/, 'Y'))) || (/Y$/.test(w) && qWords.has(w.replace(/Y$/, 'IES')));
+    const kinds = askedKindWords(q);
+    const one = (w) => w.replace(/([^SUI])S$/, '$1');
+    // ("what level of protein structure" asks by "structure")
+    const levelOf = (w) => new RegExp(`\\b(?:what|which)\\s+(?:level|stage|state)\\s+of\\s+(?:[a-z]+\\s+){0,2}${one(w).replace(/[^A-Z]/g, '')}s?\\b`, 'i').test(q);
+    // ("which of the four fundamental interactions")
+    const oneOf = (w) => new RegExp(`\\bwhich\\s+(?:one\\s+)?of\\s+(?!the\\s+following)(?:[a-z0-9'’-]+\\s+){1,5}?${one(w).replace(/[^A-Z]/g, '')}s?\\b`, 'i').test(q);
+    const askedBy = (w) => w.length >= 3 && (asksForThing(q, w) || asksForThing(q, one(w)) || levelOf(w) || oneOf(w) || ((kinds.has(w) || kinds.has(one(w))) && lastAsked(q, w)));
+    const same = (a, b) => a.length === b.length && a.every((w, i) => w === b[i] || (w.length >= 4 && w.replace(/'?S?$/, '') === b[i].replace(/'?S?$/, '')) || w.replace(/'S?$/, '') === b[i].replace(/'S?$/, ''));
+    const mainLast = wordsOf(question.answer.text).map(one);
+    let best = null;
+    for (const key of [question.answer.text, ...(question.answer.accept || [])]) {
+      if (!key || isNote(key) || isMathAnswer(key) || /[,;=+!]|\b(?:and|or)\b/i.test(key)) continue;
+      // ("work" is only half a word of the WORK-ENERGY THEOREM)
+      if (/^[-–]/.test(String(key).trim().slice(String(typed).trim().length)) && String(key).trim().toLowerCase().startsWith(String(typed).trim().toLowerCase())) continue;
+      const kt = wordsOf(key);
+      if (kt.length <= tt.length || kt.length > 6) continue;
+      const n = tt.length;
+      if (same(tt, kt.slice(0, n)) && kt.slice(n).every((w) => (w.length >= 3 && said(w)) || /^(?:OF|A|AN)$/.test(w))) {
+        const left = kt.slice(n), last = one(left[left.length - 1]), end = tt[n - 1];
+        const named = tt.some((w) => { const bare = w.replace(/'S?$/, ''); return KIND_NAMES.has(bare) || (/'S?$/.test(w) && !NOT_NAMES.has(bare)); });
+        // Which of his laws ("Kepler's" for KEPLER'S FIRST LAW, "Kirchhoff's"
+        // for KIRCHHOFF'S JUNCTION RULE)
+        if ([...left, n === 1 ? mainLast[1] : ''].some((w) => /^(?:FIRST|SECOND|THIRD|FOURTH|FIFTH|\d(?:ST|ND|RD|TH))$/.test(w)) || (left.length > 1 && /'S?$|^KIRCHH?OFFS?$/.test(end) && /^(?:JUNCTION|LOOP|POINT|CURRENT|VOLTAGE)$/.test(left[0]))) { best = 'close'; continue; }
+        // ("Fick's" for FICK'S LAW OF DIFFUSION, "special" for the SPECIAL
+        // THEORY OF RELATIVITY on "what theory"; "conservation" isn't
+        // CONSERVATION OF ENERGY)
+        if (left.indexOf('OF') > 0 && !tt.includes('OF') && /^(?:LAW|THEORY|THEOREM|EQUATION|PRINCIPLE|RULE|MODEL)$/.test(left[0]) && (named || askedBy(left[0])) && !KIND_NOT_ALONE.has(end) && !PART_NOT_ALONE.has(end)) return 'right';
+        if (/^(?:OF|THE|A|AN|AND|FOR|IN|TO|BY)$/.test(end) || tt.includes('OF') || left.some((w) => /^(?:THE|A|AN|OF|FOR|AND)$/.test(w))) { best = 'close'; continue; }
+        // "sulfuric" (never "carbon" for CARBONIC, nor "amino")
+        const acid = last === 'ACID' && left.length === 1 && /(?:IC|OUS)$/.test(end) && end.length >= 5 && !PART_NOT_ALONE.has(end);
+        const ion = last === 'ION' && left.length === 1;
+        const kindWord = last !== 'ACID' && left.every((w, i) => PART_KINDS.has(w) || PART_KINDS.has(one(w)) || (i < left.length - 1 && PART_BETWEEN.test(w)));
+        // ("48 cubic" for 48 CUBIC UNITS, "1500 feet below sea")
+        if (/^\d/.test(tt[0]) && /^(?:UNIT|YEAR|LEVEL)$/.test(last)) continue;
+        // An accept's own words count only when it is the key by another
+        // name ("stationary" for the CRITICAL POINT accepted as a stationary
+        // point), not another kind of thing ("relative" for SPECIFIC GRAVITY,
+        // accepted as relative density). The same name in another shape is
+        // the key's ("gravitational" for GRAVITY when a force is asked for,
+        // "Holliday" for the HOLLIDAY JUNCTION also called a structure).
+        const sameName = tt.every((w) => mainLast.some((m) => m === w || (w.length >= 4 && m.length >= 4 && m.slice(0, 4) === w.slice(0, 4))));
+        if (key !== question.answer.text && !acid && !named && !mainLast.includes(last) && !sameName) { best = 'close'; continue; }
+        // ("absolute" for TEMPERATURE accepted as absolute temperature: the
+        // key itself is the part left off; "radioactive decay" is no heat)
+        if ((mainLast.length === 1 && !/\s/.test(question.answer.text.trim()) && left.map(one).includes(mainLast[0])) || end === 'DECAY') { best = 'close'; continue; }
+        const asked = askedBy(left[left.length - 1]);
+        const distinct = tt.some((w) => {
+          const bare = w.replace(/'S?$/, '');
+          return KIND_NAMES.has(bare) || (!PART_NOT_ALONE.has(bare) && !said(w) && bare.length >= 3);
+        });
+        if ((acid && (asked || distinct)) || (ion && asked) || (kindWord && (asked || distinct))) return 'right';
+        best = 'close';
+      } else if (same(tt, kt.slice(-n))) {
+        const left = kt.slice(0, -n);
+        if (left.length === 2 && left[1] === 'OF' && /^(?:HENLE|ODDI|LANGERHANS|HIS|SCHLEMM|WILLIS)$/.test(tt.join(' '))) return 'right';
+        if (!left.every((w) => said(w) || /^(?:OF|THE)$/.test(w))) continue;
+        const label = (left.length === 1 && PART_LABELS.test(left[0])) || left.join(' ') === 'DNA POLYMERASE';
+        // (the key's own name only: "refraction" isn't SNELL'S LAW, though
+        // "law of refraction" is; nor "five" the RULE OF FIVE)
+        const of = PART_OF.test(left[0]) && key === question.answer.text && !tt.some((w) => /^\d|^(?:ONE|TWO|THREE|FOUR|FIVE|SIX)$/.test(w)) && left.length > 1 && left.slice(1).every((w) => /^(?:OF|THE)$/.test(w));
+        // "second law" for KEPLER'S SECOND LAW on "Which of Kepler's laws"
+        const whose = left.length === 1 && /'S?$/.test(left[0]) && /^(?:FIRST|SECOND|THIRD|FOURTH|FIFTH|ZEROTH)$/.test(tt[0]);
+        const name = left[0] === 'AURORA' || (left.length === 2 && left[1] === 'OF' && PART_OF_NAME.test(left[0]));
+        if (((label || of) && askedBy(left[label ? left.length - 1 : 0])) || whose || name) return 'right';
+        if (tt.every((w) => w.length >= 3)) best = 'close';
+      } else {
+        // the middle: "third" for NEWTON'S THIRD LAW on "which of Newton's laws"
+        const at = kt.findIndex((w, i) => i > 0 && same(tt, kt.slice(i, i + n)));
+        if (at < 1) continue;
+        const left = [...kt.slice(0, at), ...kt.slice(at + n)];
+        if (!left.every((w) => said(w) || /^(?:OF|THE)$/.test(w))) continue;
+        if (n === 1 && /^(?:FIRST|SECOND|THIRD|FOURTH|FIFTH|ZEROTH)$/.test(tt[0]) && /'S?$/.test(kt[0]) && /^(?:LAW|POSTULATE)S?$/.test(kt[at + 1] || '')) return 'right';
+        if (tt.every((w) => w.length >= 4)) best = 'close';
+      }
+    }
+    return best;
+  }
+  // The question asks by this very word, not by one it only describes ("what
+  // acid", "which plant cell organelle" asks for an organelle).
+  function lastAsked(q, w) {
+    const one = w.replace(/S$/, '').replace(/[^A-Z]/g, '');
+    return one.length >= 3 && new RegExp(`\\b(?:what|which)\\s+(?:[a-z0-9'’,-]+\\s+){0,5}?${one}s?\\b(?!\\s+(?:[a-z-]+\\s+)?(?:structure|component|process|property|phenomenon|term|name)\\b)`, 'i').test(q);
+  }
   function secondChance(question, userInput) {
     const a = question.answer;
     const typed = String(userInput || '').trim();
@@ -4238,6 +4423,10 @@
       }
     }
 
+    // part of the key, when the question says the rest
+    const part = partOfName(question, typed);
+    if (part === 'right') return RIGHT;
+
     // words the question itself supplies, added to the key or left off its end
     if (!isMathAnswer(typed) && !/\d/.test(typed)) {
       const qWords = questionWordSet(q);
@@ -4292,7 +4481,7 @@
       if (r.rejected) return null;
       if (r.correct) return verdict;
     }
-    return null;
+    return part === 'close' ? CLOSE : null;
   }
   // One item number for a key that names several ("3" for "2, 1, 3"). A digit
   // of an accept's formulas ("CAM, C4, C3") let it through until December 22, 2026.
@@ -4422,17 +4611,18 @@
   // ".5 and -7.5" for 7.5 and -7.5: a number typed with a bare point has to
   // be one of the key's.
   function strayDecimal(question, typed) {
-    const some = String(typed).match(/(?<![\w.)])\.\d+/g);
+    const barePoints = (re) => [...String(typed).matchAll(re)].map((m) => m[1]);
+    const some = barePoints(/(?:^|[^\w.)])(\.\d+)/g);
     // "100" for .100
     const n = String(typed).trim();
     if (/^\d+$/.test(n)) {
       const all = [question.answer.text, ...(question.answer.accept || [])].map((k) => String(k).trim());
       if (all.some((k) => k === `.${n}`) && !all.some((k) => new RegExp(`(?:^|[^\\d.])${n}(?![\\d.])`).test(k))) return true;
     }
-    if (!some) return false;
+    if (!some.length) return false;
     // "+ .7x" for + 7x
     const texts = [question.answer.text, ...(question.answer.accept || [])].map(String);
-    if ((String(typed).match(/(?<![\w.)])\.\d+[A-Za-z(√]/g) || []).some((x) => texts.some((k) => new RegExp(`(?<![\\d.])${x.slice(1).replace(/\W$/, '\\$&')}`, 'i').test(k)) && !texts.some((k) => k.toLowerCase().includes(x.toLowerCase())))) return true;
+    if (barePoints(/(?:^|[^\w.)])(\.\d+[A-Za-z(√])/g).some((x) => texts.some((k) => new RegExp(`(?:^|[^\\d.])${x.slice(1).replace(/\W$/, '\\$&')}`, 'i').test(k)) && !texts.some((k) => k.toLowerCase().includes(x.toLowerCase())))) return true;
     // ".18" for 18 (the point was read as the end of a sentence)
     const alone = numberValue(String(typed).trim());
     if (alone != null) {
@@ -4609,7 +4799,7 @@
     [/oedema/g, 'edema'], [/palaeo/g, 'paleo'], [/faec/g, 'fec'], [/foet/g, 'fet'], [/paed/g, 'ped'], [/coeliac/g, 'celiac'], [/rrhoea/g, 'rrhea'], [/caec/g, 'cec'], [/aetio/g, 'etio'],
     [/\bgrey/g, 'gray'], [/artefact/g, 'artifact'], [/analogue/g, 'analog'], [/\bameba/g, 'amoeba'], [/([a-z]{3})is(ations?|ed|ing|able|ability)\b/g, '$1iz$2'], [/([a-z]{3})yse(d|s)?\b/g, '$1yze$2'],
     // (the eon only: "archaean" is also one of the Archaea)
-    [/archaean(?=\s+eon|.*(?:proterozo|phanerozo|hade))/g, 'archean'], [/(?<=(?:proterozo|phanerozo|hade).*)archaean/g, 'archean'], [/ll(ed|ing)\b/g, 'l$1']];
+    [/archaean(?=\s+eon|.*(?:proterozo|phanerozo|hade))/g, 'archean'], [/((?:proterozo|phanerozo|hade).*)archaean/g, '$1archean'], [/ll(ed|ing)\b/g, 'l$1']];
   const american = (t) => BRITISH.reduce((x, [re, to]) => x.replace(re, to), String(t).toLowerCase());
   // Text compared letter for letter, however its symbols are typed.
   const plainTyping = (t) => String(t).replace(/[α-ωΑ-Ωħℏ]/g, (c) => GREEK_NAMES[c.toUpperCase()] || c).replace(VULGAR_RE, (m, digit, f) => (digit || '') + VULGAR[f]).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/√/g, 'sqrt').replace(/sqrt\s*\(([\w.]+)\)/g, 'sqrt$1')

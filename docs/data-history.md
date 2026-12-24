@@ -938,6 +938,10 @@ The owner, on 64789's refused `2i – 2`: "is 2i-2 the answer? if so then accept
 - **Two copies**: with their spelling mended, 98870 and 116260 are word for word 95676 and 105043, so they are left out with an alias, as practice-set copies are (109,617 → 109,615).
 - **Seen and left for the owner**: 59017 (−210x^3 holds if the radicals are combined first; read as imaginary roots it is 210x^3), 5656 (salinity "decreases" with depth, which depends on where), 72622 (its packet also accepts synapsis, which is the pairing, not the exchange).
 
+### Part of a name that means the whole (December 24, 2026)
+
+The owner, after `Curie`: "are there questions where part of the full answer obviously means the full answer, or answers like "milankovitch" for "milankovitch cycles" when "cycles" in present in the question". Every run of words inside every key and accept was typed at the grader before and after (about 350,000 answers). `milankovitch` already passed; about 1,190 questions refused a part as clear as that and now take it, by one grader rule (`partOfName`, README "Part of a name that can only mean the whole"), not question by question. Two needed an accept of their own: 110950 `derivative` (DERIVATIVE OF A FUNCTION) and 114077 `surface area` (SURFACE AREA OF A SPHERE). Parts that could be something else stay Close (`white` for WHITE DWARF where no dwarf is asked for, `wall` for CELL WALL, `relative` for SPECIFIC GRAVITY).
+
 ## Project conventions and hard-won lessons
 
 - **Never trust file or folder names.** The FE!M 2025 Drive file "DE1.pdf" was internally "Round 6". The Moose folder held DAST files (its copies were later merged away in the duplicate audit). Lexington's "Round 8.pdf" carried a leftover "[ROUND 3]" header. Always confirm by content.

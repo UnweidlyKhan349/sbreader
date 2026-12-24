@@ -54,8 +54,19 @@ test('a word that is a last name passes only for a person', () => {
 });
 
 test('part of a name is Close, unless the question asks for the rest', () => {
-  close(sa('Specific heat', 'What is the term for the amount of heat needed to warm a gram of a substance by one degree?', ['specific heat capacity']), 'specific');
   close(sa('White dwarf', 'What does the Sun become long before it is a black dwarf?'), 'white');
+  // (dropping the word that says the thing, or a word that is another thing alone)
+  close(sa('Cell wall', 'What rigid layer lies outside a plant cell membrane?'), 'wall');
+  close(sa('Carbon dioxide', 'What gas has one carbon and two oxygen atoms?'), 'dioxide');
+  close(sa('Specific gravity', 'What is the common scientific term for the ratio of the density of a material to that of water at 4°C?', ['relative density']), 'relative');
+  close(sa('Temperature', 'Which of these sets the internal energy of an ideal gas: temperature, pressure or volume?', ['absolute temperature']), 'absolute');
+  wrong(sa('Conservation of energy', 'What law is the first law of thermodynamics a form of?'), 'conservation');
+  wrong(sa("Kepler's first law", 'What law says that planets orbit in ellipses?', ["Kepler's law of ellipses"]), "kepler's");
+  close(sa("Kirchhoff's junction rule", 'What rule says the currents into a junction add to those out of it?'), "kirchhoff's");
+  wrong(sa('Work-energy theorem', 'What theorem says the work done on an object is its change in energy?'), 'work');
+  wrong(sa('Hydrogen peroxide', 'What compound do cells break down with catalase?'), 'hydrogen');
+  wrong(sa('5!', 'What is 5 factorial?'), '5');
+  wrong(sa('130 light years', 'How far away is it, in light years?'), '130 light');
   right(sa('Pacific plate', 'What is the name of the largest tectonic plate?'), 'pacific');
   right(sa('Surface wave', 'What is the term for a seismic wave that travels along the ground?'), 'surface');
   for (const [key, typed] of [['Ursa Major', 'ursa'], ['Beta plus', 'beta'], ['Type A', 'type']]) wrong(sa(key), typed);

@@ -6,7 +6,10 @@
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
-const { startServer, ROOT } = require('../e2e/helpers');
+const { startServer, ROOT: HERE } = require('../e2e/helpers');
+
+// (SB_ROOT: another copy of the site to serve, such as an older version)
+const ROOT = process.env.SB_ROOT || HERE;
 
 const PEER_PORT = 9000;
 

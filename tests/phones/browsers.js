@@ -16,12 +16,13 @@ async function webdriver(kind) {
   const port = 4723;
   const proc = spawn('safaridriver', ['-p', String(port)], { stdio: 'inherit' });
   const call = async (method, path, body) => {
-    const res = await fetch(`http://127.0.0.1:${port}${path}`, { method, headers: { 'content-type': 'application/json' }, body: body ? JSON.stringify(body) : undefined, signal: AbortSignal.timeout(300000) });
+    const res = await fetch(`http://localhost:${port}${path}`, { method, headers: { 'content-type': 'application/json' }, body: body ? JSON.stringify(body) : undefined, signal: AbortSignal.timeout(300000) });
     const out = await res.json();
     if (out.value && out.value.error) throw new Error(`${path.split('/').slice(3).join('/')}: ${out.value.error}: ${out.value.message}`);
     return out.value;
   };
-  await wait(2000);
+  // (it takes a while to answer the first time)
+  for (let i = 0; ; i++) { try { await call('GET', '/status'); break; } catch (e) { if (i > 90) throw e; await wait(1000); } }
   const caps = kind === 'iphone'
     ? { browserName: 'Safari', platformName: 'iOS', 'safari:useSimulator': true, 'safari:deviceType': 'iPhone', ...(process.env.SB_DEVICE ? { 'safari:deviceName': process.env.SB_DEVICE } : {}), ...(process.env.SB_UDID ? { 'safari:deviceUDID': process.env.SB_UDID } : {}), ...(process.env.SB_IOS ? { 'safari:platformVersion': process.env.SB_IOS } : {}) }
     : { browserName: 'Safari' };
@@ -87,19 +88,6 @@ async function android(ports) {
   return overPage('android', page, {
     version: `Chrome on Android ${release} (${device.model()}): ${await page.evaluate(() => navigator.userAgent)}`,
     shot: grab, screen: grab,
-    // A finger on the glass, at the element's place on the screen (Android
-    // says where on it the page is), as a real tap brings the keyboard up.
-    tap: async (css) => {
-      const el = page.locator(css).first();
-      await el.scrollIntoViewIfNeeded({ timeout: 20000 });
-      await wait(400);
-      const at = await el.evaluate((e) => { const b = e.getBoundingClientRect(), v = visualViewport; return { x: (b.left + b.width / 2 - v.offsetLeft) * v.scale, y: (b.top + b.height / 2 - v.offsetTop) * v.scale, dpr: devicePixelRatio, vh: v.height * v.scale }; });
-      let web = null;
-      try { web = (await device.info({ clazz: 'android.webkit.WebView' })).bounds; } catch (e) { /* tapped through the browser instead */ }
-      if (!web || at.y < 0 || at.y > at.vh) { console.log(`note ${css}: tapped through the browser`); return el.tap({ timeout: 20000 }); }
-      await device.shell(`input tap ${Math.round(web.x + at.x * at.dpr)} ${Math.round(web.y + at.y * at.dpr)}`);
-      return wait(150);
-    },
     away: async (ms) => { await device.shell('input keyevent KEYCODE_HOME'); await wait(ms); await device.shell('monkey -p com.android.chrome -c android.intent.category.LAUNCHER 1'); return true; },
     rotate: async (side) => { await device.shell('settings put system accelerometer_rotation 0'); await device.shell(`settings put system user_rotation ${side ? 1 : 0}`); await wait(3000); },
     close: async () => { await ctx.close(); await device.close(); },

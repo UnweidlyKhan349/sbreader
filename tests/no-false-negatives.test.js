@@ -71,6 +71,25 @@ test('a question mark or a lead-in doesn\'t change an answer', () => {
   wrong(sa('MITOCHONDRIA'), 'is it chloroplast?');
 });
 
+test('part of a name is right when the question says the rest, or it can only be that', () => {
+  for (const [key, typed, q, accept] of [
+    ['Milankovitch cycles', 'milankovitch', 'What cycles of the Earth\'s orbit drive the ice ages?'],
+    ['Brownian motion', 'brownian', 'What is the random motion of particles in a fluid?'],
+    ['Sulfuric acid', 'sulfuric', 'What acid is in a car battery?'],
+    ['Specific heat', 'specific', 'What heat is needed to warm a gram of a substance by one degree?'],
+    ['Oxbow lakes', 'oxbow', 'What lakes are left when a meander is cut off?'],
+    ['Vitamin D', 'd', 'What vitamin does skin make in sunlight?'],
+    ['Type II', '2', 'What type of error keeps a false null hypothesis?'],
+    ['Angle of repose', 'repose', 'What angle is the steepest a pile of sand can hold?'],
+    ["Newton's third law", 'third', "Which of Newton's laws says every action has a reaction?"],
+    ['Loop of Henle', 'henle', 'What part of the nephron dips into the medulla?'],
+    ['Van Allen belts', 'van allen', 'What holds charged particles around the Earth?'],
+    ["Young's modulus", "young's", 'What is stress over strain?'],
+    ['Surface mining', 'strip', 'What kind of mining takes off the soil above the ore?', ['strip mining']],
+    ['Gravity', 'gravitational', 'What force holds the Moon in orbit?', ['gravitational force']],
+  ]) right(sa(key, q, accept || []), typed);
+});
+
 test('stored accepts: no two answers stored as one', () => {
   const bad = [];
   for (const q of loadCorpus().questions) {

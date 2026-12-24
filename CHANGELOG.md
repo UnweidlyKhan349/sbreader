@@ -579,3 +579,6 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - About 20 questions no longer take an answer their packet rightly refuses (`formylmethionine` for methionine, `Lenz's law` for Faraday's law, `cytoplasm` for the nucleus).
 - Every question was scanned for slips: about 950 had spelling mistakes, lost hyphens or lost exponents mended ("Schwarschild", "electronpositron", "m/s2").
 - `Curie` is enough for Marie Curie on every question that asks for her, even where the packet wants the full name.
+- Part of an answer is right when it can only mean the whole: `brownian` for Brownian motion when the question says "motion", `sulfuric` for sulfuric acid, `D` for vitamin D, `Van Allen` for the Van Allen belts. About 1,190 questions take a shorter answer than before.
+- iPhones with iOS 16.3 or older can use the site again: Play, the Database and Multiplayer couldn't start there.
+- On an iPhone, tapping the Database's page number or the search in the tournament list no longer zooms the page in.
