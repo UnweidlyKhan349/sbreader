@@ -109,12 +109,12 @@ async function bridged(kind, version, hands) {
     let b = el.getBoundingClientRect();
     if (b.top < v.offsetTop || b.bottom > v.offsetTop + v.height) { el.scrollIntoView({ block: 'center', behavior: 'instant' }); b = el.getBoundingClientRect(); }
     if (!window.__tap) for (const t of ['touchstart', 'touchend', 'touchcancel', 'click']) addEventListener(t, (ev) => {
-      const e = ev.target, w = window.__tap, at = ev.touches ? ev.touches[0] : ev;
-      if (at && at.clientY) w.y = at.clientY;
+      const e = ev.target, w = window.__tap;
+
       w.got.push(t + ' on ' + (e.tagName || '?').toLowerCase() + (e.id ? '#' + e.id : ''));
       if (t === 'click' && w.el.contains(e)) w.done = true;
     }, true);
-    window.__tap = { el, got: [], done: false, y: null };
+    window.__tap = { el, got: [], done: false };
     return { x: b.left + b.width / 2 - v.offsetLeft, y: b.top + b.height / 2, top: v.offsetTop };
   }, css);
   return {
@@ -141,17 +141,17 @@ async function bridged(kind, version, hands) {
       const tries = [];
       for (let i = 0; i < 4; i++) {
         const at = await place(css);
-        await hands.tap(at.x, at.y - at.top + below);
+        // (with the keyboard up or just gone, iOS doesn't always say truly how
+        // far the page has moved: a tap that missed is made without it)
+        await hands.tap(at.x, at.y - (i % 2 ? 0 : at.top) + below);
         let r;
         for (let k = 0; k < 20; k++) {
-          try { r = await evaluate(() => (window.__tap ? { done: window.__tap.done, got: window.__tap.got, y: window.__tap.y } : { done: true })); } catch (e) { r = { done: true }; } // (the tap opened another page)
+          try { r = await evaluate(() => (window.__tap ? { done: window.__tap.done, got: window.__tap.got } : { done: true })); } catch (e) { r = { done: true }; } // (the tap opened another page)
           if (r.done) break;
           await wait(200);
         }
         if (r.done) { if (tries.length) console.log(`note ${css}: tapped ${tries.length + 1} times (${tries.join('; ')})`); return; }
         tries.push(r.got.join(', ') || 'nothing');
-        // (landed too high or low: the page starts elsewhere on the screen)
-        if (r.y !== null && Math.abs(r.y - at.y) > 4) { below = Math.round(below + at.y - r.y); console.log(`note the page starts ${below} points down the screen`); }
       }
       throw new Error(`${css}: no click from 4 taps (${tries.join('; ')})`);
     },

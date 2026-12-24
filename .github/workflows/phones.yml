@@ -61,10 +61,11 @@ jobs:
           git worktree add ../live FETCH_HEAD
           SB_ROOT="$PWD/../live" node tests/phones/look.js --shots shots/live
       - name: Get Appium, which touches the simulator's screen
-        if: always()
+        # (Appium's app doesn't start on the old ones)
+        if: always() && !matrix.download
         run: npm install -g appium@4.1.0 && appium driver install xcuitest@13.13.0
       - name: Use the site on it
-        if: always()
+        if: always() && !matrix.download
         run: mkdir -p shots && SB_APPIUM_LOG=shots/appium.log node tests/phones/run.js iphone --shots shots
       - uses: actions/upload-artifact@v4
         if: always()
