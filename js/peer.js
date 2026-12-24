@@ -3,9 +3,9 @@
    lobby-list probe (probeRooms). */
 (function (global) {
   // Google's public STUN servers, which let players find a direct route to
-  // each other. There's no TURN relay; when two players can't reach each
-  // other directly (a phone on mobile data and a computer on home Wi-Fi, say),
-  // their messages go through the room's relay channel instead (see makeMesh).
+  // each other. When two players can't (a phone on mobile data and a computer
+  // on home Wi-Fi, say), Cloudflare's TURN relay below links them, or their
+  // messages go through the room's relay channel instead (see makeMesh).
   const ICE_CONFIG = {
     iceServers: [
       { urls: 'stun:stun.l.google.com:19302' },
