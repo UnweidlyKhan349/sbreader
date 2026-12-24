@@ -78,14 +78,28 @@ async function android(ports) {
   const [device] = await playwright._android.devices();
   if (!device) throw new Error('no Android device: adb devices lists none');
   await device.shell('am force-stop com.android.chrome');
-  const ctx = await device.launchBrowser();
+  // (or Chrome lays its own "notifications" box over the page; Android 13 on)
+  await device.shell('pm grant com.android.chrome android.permission.POST_NOTIFICATIONS');
+  const ctx = await device.launchBrowser({ hasTouch: true });
   const page = ctx.pages()[0] || await ctx.newPage();
   const release = String(await device.shell('getprop ro.build.version.release')).trim();
   const grab = async (file) => fs.writeFileSync(file, await device.screenshot());
   return overPage('android', page, {
     version: `Chrome on Android ${release} (${device.model()}): ${await page.evaluate(() => navigator.userAgent)}`,
     shot: grab, screen: grab,
-    // a finger on the glass, at the element's place on the screen
+    // A finger on the glass, at the element's place on the screen (Android
+    // says where on it the page is), as a real tap brings the keyboard up.
+    tap: async (css) => {
+      const el = page.locator(css).first();
+      await el.scrollIntoViewIfNeeded({ timeout: 20000 });
+      await wait(400);
+      const at = await el.evaluate((e) => { const b = e.getBoundingClientRect(), v = visualViewport; return { x: (b.left + b.width / 2 - v.offsetLeft) * v.scale, y: (b.top + b.height / 2 - v.offsetTop) * v.scale, dpr: devicePixelRatio, vh: v.height * v.scale }; });
+      let web = null;
+      try { web = (await device.info({ clazz: 'android.webkit.WebView' })).bounds; } catch (e) { /* tapped through the browser instead */ }
+      if (!web || at.y < 0 || at.y > at.vh) { console.log(`note ${css}: tapped through the browser`); return el.tap({ timeout: 20000 }); }
+      await device.shell(`input tap ${Math.round(web.x + at.x * at.dpr)} ${Math.round(web.y + at.y * at.dpr)}`);
+      return wait(150);
+    },
     away: async (ms) => { await device.shell('input keyevent KEYCODE_HOME'); await wait(ms); await device.shell('monkey -p com.android.chrome -c android.intent.category.LAUNCHER 1'); return true; },
     rotate: async (side) => { await device.shell('settings put system accelerometer_rotation 0'); await device.shell(`settings put system user_rotation ${side ? 1 : 0}`); await wait(3000); },
     close: async () => { await ctx.close(); await device.close(); },
