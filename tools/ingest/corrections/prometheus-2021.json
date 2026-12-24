@@ -226,7 +226,7 @@
 {"i":23244,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":13,"q":"Deepfake images are based off of what type of unsupervised learning algorithm?","a":true,"a.t":"Generative adversarial network","a.ac":["gan"],"pg":13},"order":["s","f","qt","n","q","a","pg"]},
 {"i":23245,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":13,"q":"The discriminative network within a GAN typically uses which type of neural network, modeled off of the operation of a visual cortex?","a":true,"a.t":"Convolutional neural network","a.ac":["cnn","convnet"],"pg":13},"order":["s","f","qt","n","q","a","pg"]},
 {"i":23246,"m":20,"set":{"q":"Which of the following types of probability distributions is most helpful for predicting the chance of an event happening over a time interval given the event’s average rate of occurrence?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":23247,"m":21,"set":{"a.t":"171√3/2"}},
+{"i":23247,"m":21,"set":{"q":"Two identically oriented regular hexagons with side length 6 overlap each other such that the center of each is at the midpoint of a side of the other. What is the total area of this shape?","a.t":"171√3/2"}},
 {"i":23248,"m":22,"set":{"q":"Which of the following best describes the outcome of the reaction between bromobenzene and n-butyllithium?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23249,"m":23,"set":{"a.ax":["500 J"]}},
 {"i":23250,"m":24},

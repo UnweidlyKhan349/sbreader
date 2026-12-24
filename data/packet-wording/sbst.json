@@ -173,7 +173,7 @@
 "27153":{"al":"X) BIOT-SAVART LAW"},
 "27155":{"al":"Z) HYPERON"},
 "27157":{"al":"Y) 1 OVER THE QUANTITY 9 + x^2)"},
-"27158":{"al":"SQUARE ROOT OF 91 + SQUARE ROOT OF 55"},
+"27158":{"q":"Two circles with centers of O and P of radius 10 and 8, respectively, intersect at two points A and B. If the distance AB is equal to 6, what is the length of OP?","al":"SQUARE ROOT OF 91 + SQUARE ROOT OF 55"},
 "27160":{"al":"1 AND 3"},
 "27167":{"al":"SQUARE ROOT OF 2"},
 "27172":{"al":"Z) BENGUELA CURRENT"},
@@ -231,7 +231,7 @@
 "125677":{"al":"1) GRAND DESIGN; 2) LIN-SHU DENSITY WAVE THEORY (ACCEPT: SPIRAL WAVE THEORY); 3) ELLIPTICAL"},
 "125678":{"q":"Shown in the image are four different isotypes of immunoglobulins found in the human body. Answer the following three questions concerning this diagram: 1) Identify the structure labeled A that is an accessory subunit of disulfide linkages and is found in multimeric immunoglobulins to stabilize the polypeptide; 2) Identify the isotype of antibodies labeled B; 3) Identify the isotype of antibodies labeled C.","al":"1) J CHAIN; 2) IgM; 3) IgA."},
 "125679":{"q":"Depicted in the image is the stationary phase of a specific column chromatography designed to isolate a protein. Answer the following two questions concerning this image: I. What type of ion chromatography is shown; II. Identify all of the following three that could elute the negatively charged protein: 1) Decreasing salt concentration; 2) Decreasing pH; 3) Addition of EDTA.","al":"I) ANION EXCHANGE; II) 3 ONLY"},
-"126665":{"ac":["ANY B TYPE SPECTRAL CLASS"],"q":"Shown in the image is a visual infrared overlay of the Egg Nebula. The nebula derives its brightness by scattering the light of nearby stars rather than having ionized gas particles. Answer the following two questions: 1) What type of nebula is it; 2) What is the lowest temperature spectral class that is capable of ionizing gas to emit visual wavelengths;"},
+"126665":{"q":"Shown in the image is a visual infrared overlay of the Egg Nebula. The nebula derives its brightness by scattering the light of nearby stars rather than having ionized gas particles. Answer the following two questions: 1) What type of nebula is it; 2) What is the lowest temperature spectral class that is capable of ionizing gas to emit visual wavelengths;","ac":["ANY B TYPE SPECTRAL CLASS"]},
 "126666":{"q":"Depicted in the image is a collapsed lung due to the presence of a hole in the chest wall but not in the lung. Answer the following two questions concerning this image: I. What term is given to this phenomena?; II. Identify all of the following three quantities that increase when compared to a normal lung: 1) Intrapleural pressure; 2) Transpulmonary pressure; 3) Chest wall pressure;","al":"1) PNEUMOTHORAX; II) 1 AND 3"},
 "126667":{"al":"1) COSMOLOGICAL CONSTANT 2) OMEGA 3) SCALE FACTOR"},
 "126668":{"q":"Shown in the image is a picture of a fern gametophyte that has been separated from its parent sporophyte. Answer the following three questions concerning the gametophyte: 1) What is the term for the male and female gametangia labeled A and B respectively; 2) The fern possesses xylem and phloem and in the Carboniferous period were able to grow hundreds of feet tall due to the presence of what complex organic polymer in the vascular tissue?; 3) To what phyla of plants does this fern belong?","al":"1) ANTHERIDIA AND ARCHEGONIUM; 2) LIGNIN; 3) MONILOPHYTA"}

@@ -1,0 +1,1198 @@
+# Fact check of the whole bank (docs/audit/HANDOFF.md, "The fact check"). Part 3: chunks 88 89 90 91 92 93 94 95 96 97 99 101 102 103 104 105 106 107 108 111 112 113 114 115 116 117 118 119 120 121 122. Same form as part 1.
+== READER
+38483|q|["like Lake Agassiz and Lake Bonneville","like Lake Agassiz and Lake Missoula"]|Lake Bonneville was a pluvial lake in a closed basin, not meltwater dammed by an ice sheet.
+38646|rm||Conglomerate and breccia have the same particle size class (over 2 mm; they differ in rounding), so 2,1,3,4 and 2,1,4,3 are both right.
+38714|q|["sand water with 0.01 m/s","sand with a hydraulic conductivity of 0.01 m/s"]|Garbled; if 0.01 m/s were the flow speed the answer would be 0.01, and the key 0.002 needs it to be the conductivity (Q = KiA).
+38774|q|["Europa, the home of the Deep Stone Crypt","Europa"]|The Deep Stone Crypt is a place in the video game Destiny 2, not a real feature of Europa.
+38796|q|["a steady decrease","a steady increase"]|From top to bottom, limestone, shale, sandstone goes from low to high energy, so as written the key Z is backwards (W would be right).
+39009|q|["What is the only natural satellite","What is the best-known natural satellite"]|Many irregular moons (Phoebe, Nereid, Himalia and others) are not tidally locked either, so Hyperion is not the only one.
+39020|a|X|Deuterium is only destroyed after the Big Bang, so its observed abundance sets the upper limit on baryon density, not the lower one; the keyed Z has deuterium as the lower limit, while X has upper deuterium and lower lithium-7.
+39037|a|VITROPHYRIC|Holohyaline means entirely glass; a glassy rock with a few small crystals is vitrophyric.
+39215|a|W|On the main sequence the Sun is now growing brighter and very slightly hotter, so it moves up and to the left.
+39234|q|["has formula SiO2","has formula SiO2·nH2O"]|Opal is hydrated silica, not plain SiO2.
+39264|a|3.1 × 10^-7|1.22 × 500 nm / 2 m = 3.05 × 10^-7 rad, which to two significant figures is 3.1 × 10^-7, not the one-figure 3 × 10^-7.
+39271|a|3, 1, 2|Melting goes from the lowest melting point up: hornblende, then pyroxene, then calcium plagioclase (the reverse of Bowen's crystallization order).
+39364|a|2 and 3|Assimilating silica-rich crust raises the melt's SiO2, which increases polymerization, as well as cooling it and causing more crystals to settle.
+38507|doubt||The usual net reaction is 4 H → He-4 + 2 positrons + 2 neutrinos, so positrons (statement 2) are products too; the key 3 only holds only if annihilation is folded in.
+39334|doubt||Hurricanes do not typically form at 40 degrees either, so Z is arguably also right beside W.
+39344|doubt||A sunspot is cooler than its surroundings, which strengthens neutral calcium lines; the keyed ionized calcium is doubtful.
+39089|doubt||Amor and Apollo asteroids are defined by perihelion, not aphelion, and their aphelia overlap widely, so ordering the groups by aphelion is not settled.
+39950|doubt||Kepler K2 data show Nereid rotating regularly (about 11.6 hours) with a very small light variation, so the chaotic rotation premise is outdated.
+40160|doubt||XMM-Newton (apogee about 114,000 km, very eccentric, about 0.3 of the Moon's distance) fits the description as well as Chandra
+40299|rm||biotite (X) as well as garnet (Y) first appears in greenschist facies and persists into amphibolite facies: two right choices
+40311|q|["apparent westward drift of surface features on the Sun, caused by the fact that","apparent rotation of surface features on the Sun, slowed by the fact that"]|the Earth's orbit does not cause a westward drift; it only makes the Sun's rotation look slower (synodic rotation)
+40343|doubt||by difference in mass Proxima Centauri (0.12 Suns, off by 0.88) is closer to the Sun than Sirius A (2.06 Suns, off by 1.06); Sirius A is closer only by ratio
+40386|a|W|inner core crystallization is a result of cooling and releases latent heat that slows it; the outer core loses heat by convection
+40478|q|["width of its absorption lines","width of the emission cores of its calcium K line"]|the Wilson-Bappu effect relates luminosity to the width of the Ca II K emission core, not of absorption lines
+40698|doubt||a stable craton is not a place where greenschist forms; collisional belts (3) certainly, and accretionary wedges can (1), so 2 and 3 looks wrong
+40950|q|["contained living dinosaurs","contained living non-avian dinosaurs"]|birds are dinosaurs, so the Paleogene (Z) also had living dinosaurs
+41119|q|["The upcoming solar maximum will occur in 2025. In what year did the previous","The Sun reached the maximum of Solar Cycle 25 around 2024. In what year did the previous"]|the maximum called upcoming has already happened (2024)
+41203|a|W|Io's material feeds the plasma torus and Jupiter's magnetodisk; the Van Allen belts are Earth's radiation belts
+41289|q|["the spreading rate for the Mid-Atlantic Ridge is approximately 2.5 centimeters per year","oceanic crust moves away from the Mid-Atlantic Ridge at approximately 2.5 centimeters per year"]|a ridge's spreading rate is normally the full rate (which gives 24 million years); the key's 12 million needs 2.5 cm/yr on each side
+41365|doubt||in a 4 solar mass star CNO hydrogen shell burning supplies most of the energy on the subgiant and giant branches and much of it even during core helium burning
+41453|doubt||a giant impact origin is now widely favored over capture for Phobos (both are listed as choices)
+41639|q|["to have a subsurface ocean","to have a subsurface ocean that sprays water into space"]|Titan and Mimas are also theorized to have subsurface oceans; only Enceladus has the plumes
+41714|doubt||a Thorne-Zytkow object is a supergiant with a neutron star core, normally formed from a massive star; a low mass red giant is not an ideal condition
+41766|a|I, II AND III|cosmic-ray electrons accelerated at the source are primary cosmic rays too (about 1 percent); only pions are secondary
+41770|a|IV ONLY|Dfa is hot-summer humid continental climate and has no permafrost; of those listed only ET does
+41777|q|["angular velocity","rotation velocity"]|the Tully-Fisher relation uses rotation speed, not angular velocity
+42009|doubt||accretionary wedges also form at ocean-ocean convergent boundaries (Lesser Antilles), so W as well as X is right
+42237|q|["Which of the following could be the progenitor of a short gamma-ray burst?","Which of the following events is associated with a short gamma-ray burst?"]|a kilonova is not the progenitor; it is the glow that follows the neutron star merger that causes the burst
+42449|q|["is rarely found in sandstone","is much less common than quartz in sandstone"]|orthoclase is not rare in sandstone (arkose is rich in it; feldspar is a main sandstone mineral)
+42493|q|["collapse of supermassive stars","collapse of massive stars"]|type Ib and II come from massive stars, not supermassive stars
+42568|a|3, 1, 2|Balmer lines are weaker in M stars (nearly absent) than in O stars (weak but visible); A stars strongest
+42599|q|["during which the entirety of Earth was buried under glaciers","of repeated glaciations during which much or all of Earth may have been buried under glaciers"]|the Huronian was several glaciations with warm spells between, not 300 million years of Earth wholly under ice
+42612|q|["an air parcel with a temperature of 18°C","an atmosphere with a temperature of 18°C"]|stability depends on the surrounding air's lapse rate; 18°C has to be the environment's temperature at 10 km, not a parcel's
+42654|a|1 ONLY|ocean currents do not change how often the tide rises and falls on a coast; of those listed only coastal geography affects it
+42739|q|["Each cloud has the same radius and initial density.","Each cloud has the same initial density."]|clouds with the same radius and density have the same mass, which contradicts the half and double mass choices
+42769|rm||edge and limb mean the same thing for an expanding shell, so the two cannot be ordered
+42787|doubt||as a young soil develops clay-rich horizons infiltration falls and lag time would shorten (X), not lengthen
+43595|q|["Major diversification began","Major diversification of mammals began"]|the question does not say what diversified
+43692|a|Z|without the orbital period the inclination gives no mass at all; the period with the maximum redshift and star mass gives the planet's mass (times sin i)
+43700|doubt||Kant's nebular hypothesis was put forward precisely to explain how the planets formed, so X looks wrong
+43766|q|["see the sun pass through the first point of ares","see the first point of Aries cross the meridian"]|at the equinox the Sun is at the first point of Aries, at no fixed clock time; what happens at noon is its meridian crossing
+44126|q|["horizontal red giant branch","horizontal branch"]|there is no horizontal red giant branch; the helium core burning stage is the horizontal branch
+44165|q|["a subhedral structure","an anhedral structure"]|quartz crystallizes last in granite and fills the gaps, so its grains are anhedral
+44184|a|X|Shreve magnitudes simply add, whatever the order of joining: 15 x 1 + 30 x 2 + 1 x 3 = 78
+44360|q|["Pan and Prometheus","Pan and Daphnis"]|Prometheus clears no gap (it shepherds the F ring); Daphnis clears the Keeler gap and Pan the Encke gap
+44390|q|["the distance from the larger star to the distance from the smaller star","the distance to the fainter star to the distance to the brighter star"]|size does not fix which star is farther; the key 100:1 needs the fainter one over the brighter one
+44404|doubt||urban heat island is strongest at night, but the usual statement gives summer evening (X) at least as often as winter evening (Z); it varies by city
+44416|doubt||katabatic winds build through the night and peak near dawn; at sunset they are only starting, so Midnight or Sunrise is better than the keyed Sunset
+44441|q|["typically promote cyclogenesis","typically promote tropical cyclogenesis"]|strong wind shear promotes extratropical cyclogenesis, so the key 3 only holds just for tropical cyclones
+44449|doubt||large shield volcanoes are notably absent on Mercury (only small or uncertain candidates); key counts shield volcanoes
+44469|q|["leading charge for each stepped ladder","leading charge for each subsequent return stroke"]|choice Z is also false as written (dart leaders precede later return strokes, not stepped leaders), giving two false choices
+44479|q|["1) Ammonium ice","1) Ammonia ice"]|Jupiter's top cloud deck is ammonia ice; ammonium is an ion
+44488|q|["approaching a boundary non-perpendicularly travel along the boundary","approaching a boundary at the critical angle can travel along the boundary"]|choice X is also false as written, giving two false choices
+44497|doubt||lateritic bauxites commonly form on basalt as well as on granite and other aluminosilicate rocks, so felsic is not clearly the typical source
+44507|q|["likely formed by direct collapse instead of slow accretion","likely formed by slow core accretion instead of direct collapse"]|core accretion is the favored model, so choice X is also incorrect as written
+44507|q|["Migration of the Jovian planets formed the Kirkwood gaps","Resonances with Jupiter formed the Kirkwood gaps"]|Kirkwood gaps are cleared by orbital resonances with Jupiter, so choice Z is also incorrect as written
+44527|q|["strain rate and normal stress","strain rate and stress"]|Glen's flow law relates strain rate to deviatoric (mainly shear) stress, not normal stress
+44543|a|Z|Pangaea was assembling, not breaking up; the late Carboniferous extinction (rainforest collapse) is tied to glaciation-driven climate change, and the fragmentation in the literature is of forests, not continents
+44557|a|3, 2, 1|abyssal plains have thin sediment (under about 1 to 2 km) while continental margins hold many km, so the abyssal plain is least, not most
+44587|doubt||the Ferrel cell is thermally indirect: its mean circulation moves heat equatorward and poleward transport in mid-latitudes is by eddies, so "All" is doubtful
+44632|doubt||most banded iron formation predates the Great Oxidation Event, and the loss of detrital pyrite (choice X) is the usual primary evidence, though X is loosely worded
+44664|a|2 only|density below critical gives an open universe ending in a Big Freeze; a Big Rip depends on phantom dark energy, not on low density
+44670|a|Clay loam|equal thirds is 33% clay, 33% sand, 33% silt; USDA loam stops at 27% clay, so this falls in clay loam
+44702|a|1, 2, 3, 4|lahars run down valleys for tens to over 100 km, typically much farther than pyroclastic flows
+44709|a|None|young soils are little weathered, with higher cation exchange capacity, poorly developed horizons and no E horizon; low CEC marks old weathered tropical soil
+44726|q|["in ice cores","in polar precipitation"]|there are no Eocene ice cores (the oldest ice is a few million years old)
+44736|doubt||Venus's very radar-bright, high-dielectric deposits are on highland tops; pancake domes are not noted for this
+44740|q|["for Flora to observe","for Advai to observe"]|the question introduces Advai, not Flora
+44745|q|["trace neutron hydrogen","trace neutral hydrogen"]|Lyman-alpha traces neutral hydrogen; neutron hydrogen is wrong
+44768|a|2 only|summer (swell) beaches have steeper faces and built-up berms; winter storms flatten the profile and build bars
+44776|a|2, 3, 1, 4|the Eddington limit scales with mass, and a typical neutron star (about 1.4 solar masses) outweighs a typical white dwarf (about 0.6)
+44784|a|1 only|frame dragging makes the ergosphere co-rotate with the black hole, so statement 1 is true
+44786|a|2 only|a nova is runaway fusion on the white dwarf's surface, not in its accretion disk, so statement 1 is false
+44806|q|["Himalia and Amalthea","Himalia and Elara"]|Amalthea is an inner moon of Jupiter, inside Io, and is heavily cratered
+44813|q|["chevron faults","chevron folds"]|chevrons are folds, not faults
+44818|doubt||the thalweg is usually described as the line of fastest flow, so statement 3 is normally counted true, but the key omits it
+44820|doubt||column spacing is usually said to be set by the cooling rate; thermal conductivity is not the usual answer
+44823|a|Z|degenerate electrons in a white dwarf fill many different states spanning energies up to the Fermi energy, not one shared energy
+44827|doubt||hot, very dry continental tropical air (Z) is the usual textbook answer for the least precipitation; continental polar gives lake-effect and light snow
+44850|q|["Z) Between 4 and 5 P","Z) More than 4 P"]|with Earth's albedo of 0.3 the blackbody planet emits about 4/0.7 = 5.7 P, outside every choice
+44859|a|1, 2, 3|a tornado has by far the largest Rossby number (about 1000), so it cannot sit second; the tropical Hadley flow exceeds the midlatitude cyclone's
+44868|doubt||the order of the ergosphere and corotating photon orbit depends on spin: at the equator the prograde photon orbit is inside the ergosphere only for fast spin
+44875|a|Y|spatter cones come from mild Hawaiian fountaining (VEI 0 to 1); tuff rings are explosive phreatomagmatic features with higher VEI
+44876|a|Diopside|dolomite plus silica gives diopside (or talc and tremolite at low grade); wollastonite forms from calcite plus silica
+44888|doubt||no general REE enrichment of phacoliths over their host rock is established, so statement 3 is probably false
+45044|q|["Sagittarius A,","Sagittarius A*,"]|the black hole is Sagittarius A*; Sagittarius A is the larger radio complex
+45071|q|["almost 6 million kilometers","about 630,000 kilometers"]|the geocorona is measured out to about 630,000 km, not millions of km
+45141|q|["regarding Balmer spectral lines","regarding stellar spectral lines"]|Balmer lines are hydrogen lines; none of the choices is about them
+45156|rm||the premise is backwards: unconsolidated sediment shows larger shaking amplitudes than crystalline bedrock at the same distance
+45406|q|["while freezing rain is partially melted snow that refreezes upon touching the ground","while freezing rain is completely melted snow that freezes upon touching the ground"]|freezing rain is fully melted snow that becomes supercooled; partly melted snow gives sleet
+45463|doubt||key 1 only: cross-bedding and cross-lamination also occur in flood plain (crevasse splay) and submarine fan (turbidite) deposits
+45500|q|["Which of the following biominerals is the hardest?","Which of the following minerals is the hardest?"]|talc and biotite are not biominerals
+45527|q|["Amphibolite","Amphibole"]|amphibolite is a rock, offered here as a mineral
+45550|q|["Which eras of Paleozoic rocks","Which period of Paleozoic rocks"]|Cambrian to Permian are periods, not eras
+45551|q|["depth of 20 meters and wavelength of 5 meters","depth of 20 meters"]|a 5 m wave in 20 m of water is a deep-water wave, not a shallow-water one; without the wavelength the key 14 is right
+45593|q|["radiation pressure resists the contraction","thermal pressure resists the contraction"]|the minimum (Jeans) mass is set by gas thermal pressure, not radiation pressure
+45603|q|["meandering of his stream","meandering of a stream"]|"his" refers to no one
+45603|doubt||key All: more sediment load, steeper gradient and less bank vegetation are the usual causes of braiding rather than more meandering
+45626|q|["exhibits the strongest auroras despite lacking a dense atmosphere","exhibits the strongest auroras"]|the key Jupiter has a very thick atmosphere
+45679|doubt||key 3 only: during El Niño the thermocline shoals in the western Pacific and productivity there tends to rise, not decline, so the answer may be none
+45733|doubt||key 2, 3: warming usually shoals the pycnocline and the top of the oxygen-minimum zone, and more CO2 shoals the CCD; "increase in depth" is unclear
+45744|doubt||key yardang: a yardang has a tapering lee slope that levels out, while a mesa (flat top) fits the description worse
+45755|doubt||holomictic (mixes at least once a year) includes monomictic and dimictic lakes, so the three cannot be ranked by stratification
+45767|q|["if the radius is doubled","if the radius is doubled at the same density"]|with mass fixed the answer would be P/16; the key 4P needs the density to stay the same
+45929|doubt||nacreous clouds are commonly formed by mountain lee waves, so leaving out 3 is questionable
+46025|a|Z|at 30 N with lunar declination 30 degrees there are still two high tides a day (purely diurnal needs latitude above 90 minus declination), so both are semidiurnal
+46074|q|["spherically symmetric,","uniform, spherically symmetric,"]|the factor -3/5 holds only for uniform density
+46084|doubt||uniform varve thickness is usually given as the mark of distal deposits, so W (distal part) is at least as good as X (center)
+46100|doubt||striations on albite are polysynthetic twinning, not a result of the feldspar miscibility gap; exsolution gives perthite intergrowths
+46104|q|["is deposited the most easily","is eroded the most easily"]|on the Hjulstrom curve sand is the most easily eroded; the coarsest particles are deposited most readily
+46128|q|["free electrons, protons, and gamma rays","free electrons, positrons, and gamma rays"]|pair instability makes electron-positron pairs, not protons
+46252|q|["Vega, which has an apparent magnitude close to zero","Vega, taking its absolute magnitude as zero"]|a luminosity ratio needs absolute magnitudes (Vega's is about 0.6); the key 10,000 takes it as 0
+46297|rm||with faster rotation Ekman pumping (W) and pressure-gradient winds (Y) would both weaken, so neither "becomes stronger" occurs, and Z is not clearly the only other one
+46319|q|["radiation pressure balances gravity","outward pressure balances gravity"]|in most stars it is mainly gas pressure, not radiation pressure, that balances gravity
+46328|q|["effectively vaporizes the core","suddenly heats the core"]|the helium flash does not vaporize the core
+46339|rm||Chandra observes both X-ray binaries with black holes (W) and quasars (X) routinely
+46361|q|["hydrogen emission spectra strength","hydrogen absorption line strength"]|spectral classes O, A, F are ranked by hydrogen absorption lines, not emission
+46415|q|["a vertical line drawn on a pressure-temperature phase diagram","a horizontal line drawn on a temperature-composition phase diagram"]|the lever rule uses a horizontal tie line on a temperature-composition diagram
+46524|q|["based on their redshift","based on their observed brightness"]|standard candles give distance from apparent brightness, not from redshift
+46566|a|Z|obsidian and anthracite both break with conchoidal fracture; luster (glassy vs submetallic) tells them apart
+45745|q|["how high will the air parcel rise, in kilometers?","how high must the air parcel be lifted, in kilometers, before it rises on its own?"]|the parcel starts colder than its surroundings, so it does not rise by itself; 1 km is the level of free convection
+46598|q|["fusion shells of the interior","layers of the interior"]|the iron core does not fuse, so it is not a fusion shell
+46796|doubt||key I only: the standard model also predicts that the universe lasts forever, so I and III is likely intended or at least defensible
+47130|q|["The boundary layer is distinguished from upper layers of the atmosphere by the absence of what force?","Upper layers of the atmosphere are distinguished from the boundary layer by the absence of what force?"]|friction is present in the boundary layer; it is the layers above that lack it
+47163|doubt||key captured asteroids: current work largely favors formation from a giant impact (W) because of the moons' near-circular equatorial orbits
+47354|q|["a byproduct of uranium processing","a product of uranium processing"]|yellowcake is the concentrate that uranium milling is meant to produce, not a byproduct
+47364|q|["with a flux 1000 times that of the sun","with a luminosity 1000 times that of the sun"]|flux depends on distance, so it cannot give the absolute magnitude of a star in another galaxy
+47375|doubt||key 2 only: gypsum is very undersaturated in seawater and would dissolve, while dolomite is a candidate, so the answer is unsettled
+47440|q|["Breakers form along a beach when","Waves begin to feel the bottom near a beach when"]|half the wavelength is where shoaling begins; waves break in much shallower water, at about 1.3 times their height
+47529|doubt||key 2 and 3: an atmospheric Ekman spiral in the Northern Hemisphere turns clockwise with height; only the ocean spiral turns counterclockwise going up
+47538|doubt||key 2 and 3: SIMPs are defined by strong interactions and are not usually said to interact through the weak force, which would leave 2 only
+47560|doubt||key 2, 3, 1 puts visual binaries above eclipsing ones; eclipsing binaries are usually said to yield the most properties
+47582|a|hot poles|the two opposite points on the equator that face the Sun at perihelion are called Mercury's hot poles, which are places, not longitudes
+47609|doubt||key parallel: badlands on soft bedrock are the textbook case of fine dendritic drainage
+47643|q|["lacustrine biomes","aquatic biomes"]|red tides are marine; lacustrine means lakes
+47739|a|1, 2, 3, 4|the plasma is already ionized gas, so the separate ionized gas is reionization, which comes after neutral gas
+47758|q|["The Nice Model","The Grand Tack model"]|in the Nice model Jupiter drifts slightly inward; the model with Jupiter forming closer in and moving out is the Grand Tack
+48063|doubt||key X: Y (mafic magma cools too slowly at the surface to stay glassy) is at least as good an explanation
+48223|a|NORTHWEST|Northern Hemisphere: a wind toward the east drives the surface water southeast, and the flow at the bottom of the Ekman spiral is opposite to the surface flow, so northwest (not west)
+48223|q|["cardinal direction", "direction"]|northwest is not a cardinal direction
+48253|doubt||local temperature decides how much snow and ice there is to melt into a lahar, so X does affect the chance; the presence of a caldera (Y) is at least as good an answer
+48272|rm||a kilonova (neutron star merger) and a hypernova (massive star collapse) are both not triggered by white dwarfs, so X and Z are both right
+48273|rm||accretionary wedge and accretionary complex are two names for the same thing, so they cannot be ordered
+48282|doubt||dike swarms are near-vertical sheets, not intrusions arranged parallel to the slope of a shield volcano
+48301|rm||Seyfert types I and II are told apart by their emission lines; jet velocity and total luminosity are no better than mass at it, so several choices are right
+48312|doubt||the warped shape of the heliospheric current sheet is usually called the ballerina skirt; Parker spiral names the field lines, so ballerina skirt should at least be accepted
+48342|doubt||sporadic E, a transient layer, does appear both by day and by night, so choice Z is true rather than false
+48361|rm||the Moon's path around the Sun is both smooth and everywhere concave toward the Sun, so W and X are both right
+48381|doubt||the vertical gradient of gravity is not exactly constant across a ridge, and none of the four statements is clearly true
+48400|q|["a smooth ellipsoid at infinity", "a smooth sphere at infinity"]|far from a body its gravity field approaches that of a point mass (spherical), not an ellipsoid
+48410|a|SUNQUAKE|flare-driven waves seen rippling across the photosphere are sunquakes; Moreton waves are seen in the chromosphere
+48411|doubt||statement 1 is also true in the usual usage: carbon comes from the triple-alpha process, and the alpha ladder starts from carbon, so the key would be 1 AND 3
+48420|q|["converging beneath the surface", "converging at the surface"]|Langmuir cells converge at the surface, which is why seaweed gathers in lines there
+48421|doubt||a bar does not form in an elliptical from swallowing a dwarf, while a tidal tail can form; 1, 2 AND 3 looks right
+48440|doubt||the Moon has a neutral sodium tail rather than a solar wind ion tail, and comet Bernardinelli-Bernstein stays beyond 10 AU where no ion tail forms, so ALL is very doubtful
+48441|doubt||an eclipsing binary (V-shaped, sloping ingress and egress) can also be told from a planet by the ingress and egress slope, so 2 ONLY is doubtful
+48460|q|["Which of the following accurately describes downbursts?", "Which of the following does NOT accurately describe downbursts?"]|W, Y and Z are all true of downbursts; only X (considerable moisture, untrue of dry downbursts) is not, which is the key
+48471|rm||Callisto is not thought to have a dense metal core (key says yes), and there is no established fact of two ice crystal shapes dominating its mantle
+48480|doubt||at 0.8 c the measured CMB temperature also differs greatly from the value on Earth, so X is right as well as Z
+48568|rm||all four statements are true: the Moon has no global magnetosphere
+48638|doubt||confined aquifers are indeed better protected from polluted rainwater (W), while not every confined well flows to the surface without pumping (Y)
+48667|rm||T-type is a real asteroid type (as are C, S and M), so no choice is right
+48747|rm||Population II stars are also far less common than Population I stars, so X is false as well as Z
+48800|doubt||Andromeda is now generally described as a barred spiral, so Z is at least as right as Y
+48937|q|["Most of the natural greenhouse warming, nearly 97%, is caused", "Most of the natural greenhouse warming is caused"]|water vapor with clouds gives roughly 75 percent of the natural greenhouse effect, not 97
+49246|q|["the NASA map satellite will perform its observations", "the NASA MAP satellite performed its observations"]|the MAP (WMAP) mission ended in 2010
+49284|doubt||the usual figure for tsunamis caused by earthquakes is about 80 percent (NOAA), not 95
+49296|a|MAY 7TH|April 7 at 11:30 PM plus one synodic month (29 d 12 h 44 min) is May 7 about noon; even the shortest lunation lands on May 7
+49344|q|["the first eyepieces ever designed for a telescope", "the first compound eyepieces ever designed for a telescope"]|single-lens eyepieces (Galileo, Kepler) came long before the two-lens Huygens eyepiece
+49378|q|["the best candidates for dark matter", "the best candidates for baryonic dark matter"]|most dark matter is non-baryonic, so dwarf stars and baryons are not the best candidates for dark matter as a whole
+49379|doubt||Betelgeuse was found in 2025 to have a companion star, so three of the five listed stars have companions
+49432|q|["did fish evolve jaws and later became the top predators by the end of this Period?", "did jawed fish diversify and become the top predators by the end of this Period?"]|jaws evolved before the Devonian, at latest in the Silurian
+49461|q|["the English Mathematician who explained them", "the Englishman who explained them"]|George Hadley was a lawyer and amateur meteorologist, not a mathematician
+49652|q|["All of the planets rotate", "All of these planets rotate"]|Uranus also rotates backward relative to its orbit, so Venus is not the only exception among all the planets
+49823|q|["an intense tropical depression is called a hurricane. What is the name for strong tropical depression in the Indian Oceans?", "an intense tropical low-pressure system is called a hurricane. What is the name for such a strong tropical system in the Indian Ocean?"]|a tropical depression is by definition weaker than a tropical storm or hurricane
+49885|doubt||a diffuse interstellar cloud can give off far more total energy than a white dwarf, so Y is probably the better answer
+50339|doubt||a diffuse interstellar cloud can give off far more total energy than a white dwarf, so Y is probably the better answer
+50012|doubt||a volcano quiet for forty years is usually called dormant (Y); by the geologists definition it still counts as active, so both Y and Z can be defended
+50111|q|["consist of only one kind of matter", "consist of only one kind of atom"]|molecules made of one kind of matter describes any pure substance; the key (element) needs one kind of atom
+50223|rm||Mars is fully differentiated (core, mantle and crust), so there is no terrestrial planet that is the exception
+50348|rm||Mars is fully differentiated (core, mantle and crust), so there is no terrestrial planet that is the exception
+50224|q|["closer in size to its planet than any other moon", "closer in size to the body it orbits than any other moon"]|Pluto, which Charon orbits, has not been classed as a planet since 2006
+50243|doubt||the Local Group is now known to have well over 50 members (often given as more than 80), so 30 is out of date
+50279|doubt||gas and dust lit by a hot star is usually seen as an emission nebula (Y); reflection nebulae belong to cooler stars
+50385|rm||terrestrial planets do not show differential rotation, so all of the above is wrong, while both solid cores and weak magnetic fields are usually said of them
+50514|doubt||by the usual USGS figures groundwater is about 1.7 percent of all water, so statement 1 (less than 1 percent) is probably false
+50570|rm||potassium-40 does decay to calcium-40 (about 89 percent of decays), so all four pairs are correctly matched
+50628|q|["the weather phenomenon it measures", "the natural phenomenon it measures"]|an earthquake is not a weather phenomenon
+50628|q|["Sunlight intensity and Campbell-Stokes Scale", "Sunshine duration and Campbell-Stokes Recorder"]|Campbell-Stokes is a recorder of sunshine duration, not a scale of intensity, which would make Y wrong as well as X
+50916|a|KIRCHHOFF’S FIRST LAW (OF SPECTROSCOPY)|Kirchhoff's law of thermal radiation is a different law (emissivity equals absorptivity); the continuous-spectrum statement is the first of Kirchhoff's three laws of spectroscopy
+50928|a|Z|Clay's poor permeability is plainly true; aquitards are only low-permeability layers (the highly impermeable ones are aquicludes), so W is not the best true statement
+50999|q|["upwelling blocking colder, nutrient rich water","blocked upwelling of colder, nutrient rich water"]|upwelling does not block cold water; El Niño blocks the upwelling
+51055|q|["alternating layers of pyroclastic material","alternating layers of lava and pyroclastic material"]|composite volcanoes alternate lava and pyroclastic layers
+51072|doubt||Chondrite is a meteorite class, not an asteroid type; the usual answer for the oldest, most primitive asteroids is carbonaceous (Z)
+51102|doubt||Mylonite foliation forms normal to the shortening axis and rotates toward the shear plane; key Z (normal to a vector between stress and strike) rotates the wrong way; W is the textbook choice
+51157|doubt||Key counts high turbulence as promoting thunderstorms; the standard ingredients are moisture, instability and lift, so III and IV only is the usual answer
+51178|q|["wavelength of an H-alpha particle","wavelength of an H-alpha photon"]|H-alpha is a spectral line of light, not a particle
+51178|q|["wavelength of the H-alpha particle","wavelength of the H-alpha photon"]|same
+51350|doubt||Two choices are commonly taught as true: the PETM warming (X) and the Younger Dryas sharp cooling (Y), although Y was mainly a Northern Hemisphere cooling
+51363|doubt||Jupiter's belts and zones are driven mainly by internal heat and rotation; counting solar insolation differences across latitude as a primary driver is probably wrong (III only)
+51457|q|["Multiple: Which","Which"]|leftover label
+51463|q|["Researchers at NASA have recently discovered in the Crab Nebula a supernova that fits into the very rare type III supernova. ",""]|no such discovery: the Crab Nebula is the remnant of the supernova of 1054 and no type III supernova was found in it
+51477|a|II, III|parallax reaches only within our galaxy (thousands of parsecs), not cosmological scales; Cepheids and Miras measure distances to other galaxies
+51488|doubt||Shale has fissility (bedding), not cleavage, which is a metamorphic fabric; II only is probably right
+51523|a|Z|the Messinian evaporites under the Mediterranean are overwhelmingly halite, far more than gypsum
+51678|a|2 and 4|statement 1 is false: Titan's nitrogen (28 g/mol) is lighter than the oxygen (32 g/mol) of Ganymede's thin atmosphere
+51715|q|["denser, cooler atmospheric layers","cooler atmospheric layers"]|light from the limb comes from higher layers, which are cooler and less dense, not denser
+51849|q|["covered most of the Earth","covered much of the Earth"]|even at the Last Glacial Maximum ice covered only about a quarter of the land
+51889|q|["situated in a globular cluster","situated in an open cluster"]|globular clusters are far too old to hold a star of six solar masses
+51902|a|4|only Jupiter, Saturn, Uranus and Neptune have radiation belts; Mercury's field is too weak to trap them
+51903|doubt||Globular clusters are old halo objects; a starburst tidal tail is expected to be rich in young stars and OB associations (Y)
+51932|q|["following a water-vapor-based pressure drop in the mantle","following a pressure drop in the mantle"]|decompression melting has nothing to do with water vapor
+51932|q|["melting of intermediate to mafic rock","melting of ultramafic rock"]|the mantle that melts is ultramafic peridotite
+51996|doubt||In hot young white dwarfs neutrino cooling is dominated by plasmon decay, not the Urca process (beta decay then electron capture) that the question describes
+52036|q|["more moderate tidal waves","more moderate tides"]|tides are not tidal waves
+52193|q|["accounted solely for radiative cooling","accounted solely for conductive cooling"]|Kelvin's model was cooling by conduction
+52246|doubt||The Namib (cold Benguela current, subtropical high) is no more a rain shadow desert than the Sahara, so Y and Z both answer
+52402|q|["if the hanging wall is above the footwall of the fault","if the hanging wall has moved up relative to the footwall of the fault"]|a hanging wall is by definition above the footwall; reverse faulting means it moved up
+52465|doubt||A pressure gradient points toward higher pressure, which in the Northern Hemisphere upper troposphere is south (the pressure gradient force points north)
+54786|a|Z|Blue supergiants did not form only early on (Rigel and Deneb exist now), so X is false. Bursts are so rare per galaxy that nearly all seen are in distant galaxies.
+55245|q|["Galesian","Gelasian"]|the Pleistocene age is the Gelasian; there is no Galesian
+55430|q|["fuses with which element","builds up a core of which element"]|iron is not fused before collapse (silicon is the last fuel); the change makes the iron key right
+55468|rm||Mira A is not in the instability strip either (it is an asymptotic giant branch pulsator), so both Mira A and Sirius B are right
+55377|doubt||water vapor is usually called the strongest (largest) greenhouse gas; methane is only stronger per molecule, which the question does not say
+55602|a|PULSAR|the star known for beams of radiation from its (magnetic) poles is the pulsar; a magnetar is defined by its extreme magnetic field, not by beams
+55656|doubt||the rubber band comparison is the textbook picture of elastic rebound; that term should at least be accepted beside fault slip
+55689|q|["an earthflow","a rock avalanche"]|the list to be ordered has a rock avalanche, not an earthflow
+55772|rm||DMS is a gas that is only a precursor of sulfate particles, not the primary component of condensation nuclei; dust, sea salt and sulfate are all argued, so there is no single answer
+55788|rm||Riedel shears (spelled Riegel here) form on both left-lateral and right-lateral strike-slip faults, so W and X are both right
+55886|q|["amplitude, A, of","height, A, of"]|with A as amplitude the height is 2A and all four waves exceed the 1/7 breaking steepness; with A as height only X breaks
+55906|q|["6 C/1000ft","6 C/km"]|unit slip: 6 degrees per 1000 ft is far above the dry adiabatic rate
+55906|q|["7 C/1000 ft","7 C/km"]|unit slip: a wet adiabatic rate cannot be 7 degrees per 1000 ft
+55938|rm||geostrophic wind is a steady balance of pressure gradient and Coriolis forces, not a wave of any of the four kinds
+55948|q|["long thin crystals that","igneous rocks that"]|pegmatites are rocks, not long thin crystals
+55975|doubt||statement I need not be true: non-flowing artesian wells have their tops above the pressure surface
+55337|q|[" outside of a cloud",""]|riming of snowflakes into graupel happens in clouds of supercooled droplets, not outside them
+67973|q|["from a fixed point on Earth","as seen at the same clock time each day from a fixed point on Earth"]|the Sun's apparent path over a year is the ecliptic; the analemma needs the same clock time each day
+68103|doubt||any co-orbital object has a 1:1 resonance with a planet, including trojans and horseshoe objects, not only quasi-moons
+71306|a|The Atlantic Ocean, about 25 degrees north|the open ocean's surface salinity maximum is in the North Atlantic subtropical gyre near 20 to 30 N; 10 N lies toward the rainy, fresher tropical belt
+71326|doubt||a fast-moving band of thunderstorms is a squall line; a derecho is the damaging straight-line wind event such a system can produce, so squall line should at least be accepted
+72029|q|["by the length of their solar day","by the length of their solar day, from shortest to longest"]|no direction is given for the ordering
+73661|q|["the term for such galaxies","the term for galaxies"]|"such" refers to nothing
+73667|a|Y|the resolving power is D/(1.22 lambda), proportional to D to the power 1; -1 is the exponent for the minimum resolvable angle
+73830|q|["Substances with conchoidal fracture are rarely considered minerals because they tend to break","Glasses such as obsidian, which has conchoidal fracture, are not considered minerals because they break"]|quartz and many other minerals have conchoidal fracture, so the statement is false
+73839|a|PULSATION PERIOD AND APPARENT BRIGHTNESS|two characteristics are asked: the period gives the luminosity, and with the apparent brightness that gives the distance; luminosity or period alone is not enough
+73881|q|["gamma radiation","ultraviolet radiation"]|ozone shields ultraviolet; gamma rays are stopped by the bulk of the atmosphere, not by ozone
+73922|doubt||conglomerate is equally a clastic rock of large cemented fragments; nothing in the question says they are angular
+74076|a|Y|in the photosphere temperature only falls with height; it is the chromosphere that first cools to the temperature minimum and then heats up
+84725|q|["retrograde orbit about its axis","retrograde rotation about its axis"]|Venus's orbit is prograde; it is its spin that is retrograde, and as written the choice is inaccurate
+84861|a|3, 2, 1|H II regions (about 100 to 10,000 particles per cubic cm) are on average denser than H I regions (about 1 to 100), so molecular clouds, H II, H I
+84871|doubt||Seyfert 1 spectra show narrow lines as well as broad ones, so statement 2 as worded is literally true although the key is none
+84996|rm||two right choices: X (cold nutrient-rich upwelling between the West and East Wind Drifts) and Y (Antarctic Intermediate Water forms in the sub-Antarctic zone, Bottom Water in the Antarctic zone) are both true
+85403|q|["in a mean-motion resonance","in a near 5 to 2 mean-motion resonance"]|no two planets are actually in mean-motion resonance; Jupiter and Saturn are only near 5 to 2
+86089|q|["outwards radiation pressure","outwards pressure"]|in most main sequence stars gravity is balanced mainly by gas pressure, not radiation pressure
+86142|doubt||the ITCZ keeps moving north from June until about August and only then retreats south, so from June to October it goes both ways
+86271|q|["supermassive stars","massive stars"]|type II supernovae come from massive stars, not supermassive ones
+86379|q|["Conformation theory","Co-formation theory"]|the theory meant is co-formation (co-accretion); there is no conformation theory of the Moon
+86411|q|["that are hydrated, containing water in their crystal structure","that contain hydroxide in their crystal structure"]|malachite and azurite are carbonate hydroxides and hold no water molecules
+86650|q|["year round","seasonally"]|the Davidson Current appears at the surface only in fall and winter
+87002|q|["above the K-T boundary","at the K-T boundary"]|impact tektites are concentrated in the boundary layer itself, not above it
+96695|a|2, 3|biotite is a common mineral of high-grade schists, gneisses and granulites (e.g. sillimanite-biotite gneiss), so it belongs with kyanite; only chlorite is out
+96632|doubt||a planetary nebula is an expanding gas shell, not a stellar remnant with a rotation period
+96725|q|["would scientists most likely use to discover","would scientists most likely have used to discover"]|Spitzer, the keyed telescope, was retired in January 2020 and cannot be used
+96794|q|["a larger fraction of ionized molecules than molecular clouds","a larger fraction of ionized particles than molecular clouds"]|coronal gas has no molecules; what is meant is the ionized fraction
+96805|q|["greater than energy density","greater than radiation density"]|matter density is itself an energy density; the event meant is matter overtaking radiation
+96974|a|1, 3, 2|by concentration HFSE (ppm) are lowest, LILE such as K (up to a few percent) next, and the rock-forming elements (Si, Mg, Fe, tens of percent) far the highest
+96974|q|["3 types of incompatible elements","3 types of elements"]|mantle rock-forming elements are not incompatible elements
+97024|q|["from a unit volume per unit decline in water level over the entire surface area of a confined aquifer","per unit surface area per unit decline in water level of a confined aquifer"]|S (storativity) is per unit area; per unit volume is specific storage
+97354|a|Keeler gap|the Keeler gap, cleared by Daphnis, lies about 250 km inside the A ring's outer edge; the Encke gap is about 3,000 km in
+97425|a|1, 2|hypernovae and magnetar flares can produce gamma ray bursts; ordinary pulsar spin-down does not
+118023|doubt||Neptune on the far side of the Sun is also commonly called superior conjunction, which would make the answer 1, 2, 3
+118106|q|["following supercontinents","following landmasses"]|Laurentia is a continent (craton), not a supercontinent
+122388|q|["ice clouds composed of molecules of what hydrocarbon","the absorption of red light by molecules of what hydrocarbon"]|Uranus's blue comes from methane gas absorbing red light, not from the color of methane ice clouds
+122548|doubt||most meteors first light up around 90 to 120 km, which is mostly in the lower thermosphere (Z); school texts usually say the mesosphere
+126665|q|["light of nearby stars","light of its central star"]|the Egg Nebula is a protoplanetary reflection nebula lit by its own central star, not by nearby stars
+141|q|["The probability a weighted spinner is split","A weighted spinner is split"]|the sentence is broken by the stray opening words
+1134|q|["f(x)=x^2-3","f(x)=x^2-3 with x ≥ 0"]|on all reals x^2-3 is not one-to-one and has no inverse; with x ≥ 0 the key holds
+1157|a|r sin^2(θ) = cos(θ)|x=t^2, y=t for all t is y^2=x; the key r sin θ = √(r cos θ) keeps only the upper half
+1366|doubt||truncation (key) fits, but taking the dual also replaces each vertex with a corresponding edge or face, so two choices can be defended
+1432|q|["What is the chance that Pam wins first place?","What is the chance that a painting that won First Prize is Pam's?"]|as written the answer would be unclear (4% per painting); the key 50% is the Bayes posterior given a First Prize
+1520|q|["first term 1 and third term 0.5","first term 1, third term 0.5, and a positive common ratio"]|r can be ±√0.5, giving 2+√2 or 2−√2
+1768|q|["what is the degree measure in radians of a sector","what is the measure in radians of the central angle of a sector"]|a degree measure in radians is self-contradictory
+2547|q|["evaluate cos(x) + sin(x).","evaluate cos(x) + sin(x) for acute x."]|cos x + sin x can be ±√30/5 without a restriction on x
+3060|q|["what is the maximum integer area","what is the minimum integer area"]|acute triangles around the square can have arbitrarily large area; the key 8 is the minimum
+3153|rm||0.7n = 49 gives 70, but 15% of 70 is 10.5 passengers, so the stated situation cannot happen
+3471|rm||adding 2 chocolates does not give an equal share among the 5 or 9 people, and the leftover among 10 is not determined (the count is 33 mod 45, so 3 or 8 before the gift and 5 or 0 after)
+5460|q|["Right triangle ABC has legs","Right triangle ABC, with its right angle at B, has legs"]|without the right angle at B, AC can be a leg and the count of 7 does not follow
+5516|q|["greatest common denominator","greatest common divisor"]|the wrong term: integers have a greatest common divisor
+5665|q|["sum of the angles in any five-pointed star","sum of the ten interior angles of any five-pointed star outline"]|the usual meaning (the five tip angles) gives 180; the key 1440 is the interior angle sum of the 10-gon
+5666|q|["the expected value of the units digit of D^n is 5 for all positive integers n","the expected value of the units digit of D^n, for a randomly chosen positive integer n, is 5"]|read literally only D = 5 has units digit expectation 5 for every n; the key 38 averages over the cycle
+5722|q|["A binomial random variable can have 3 possible values","Each trial of a binomial experiment can have 3 possible outcomes"]|a binomial variable with n = 2 does have 3 possible values, so two choices are true
+6034|q|["standard deviation in the expected number of heads","standard deviation in the number of heads"]|an expected value is a constant with no spread
+6138|q|["How many zeros are in","How many trailing zeros are in"]|60! in base 7 has 20 zeros in all; the key 9 counts the trailing ones
+6151|q|["follows a sin(t*π/b)^2 pattern.","follows a sin(t*π/b)^2 pattern, with t in minutes after the conversations start."]|without a unit and starting point for t the clock time cannot be found
+7024|q|["all of the following 4 numbers","all of the following 3 numbers"]|only three numbers are listed
+7241|q|["for three integers a, b, and c","for three positive integers a, b, and c"]|with any integers there are solutions, e.g. a = 0 and b = c, so the theorem is about positive integers
+7392|q|["how many stamps he could have","how many beyblades he could have"]|the question is about beyblades, not stamps
+7995|q|["cross each other","intersect"]|at 3π/2 the two graphs only touch without crossing, so they cross twice but intersect 3 times as the key says
+8093|q|["is a general solution for y(x)","is a solution for y(x)"]|the general solution is -1/(2x^2) + C/x^3; choice Y is only one particular solution
+8214|doubt||samples of exactly 10 passes give a (scaled) binomial distribution however many samples are recorded; it does not become normal, so W Binomial fits better than the key Z
+8506|q|["the number of artifacts that he must sacrifice","the number of sacrifices that he must make"]|each try uses 3 artifacts, so the number of artifacts is 3 times a geometric variable and not itself geometric
+8729|q|["two twelfth roots of unity","two distinct twelfth roots of unity"]|z_1 may equal z_2, which makes the minimum distance 0
+8738|a|210|scores up to 25 possible with 3s and 7s are 20 values; unordered pairs including ties are 20·21/2 = 210 (190 leaves out the ties)
+9074|q|["A function is said to be Lipschitz continuous if","A function is Lipschitz continuous if"]|differentiable with bounded derivative is sufficient but is not the definition (the absolute value function is Lipschitz and not differentiable)
+9306|q|["that do not intersect","that do not overlap"]|for circles that do not intersect d > 8, so the tangent is always longer than 2√15 and there is no least length; touching must be allowed
+9356|q|["from the origin to (4, 4)","from the origin to (4, 4), moving one unit right or up at a time,"]|without a movement rule there are infinitely many ways
+9433|q|["till it reaches 2 tails or 2 heads","till it lands 2 tails in a row or 2 heads in a row"]|the key 16/21 holds only for two in a row; with 2 heads or 2 tails in total the answer is 20/27
+9496|q|["maximizes y","minimizes y"]|the parabola opens upward and has no maximum; x = 4 is the minimum
+9702|q|["for some value of y","for some nonzero value of y"]|F(0) = F(-0) holds for every quadratic, so y = 0 allows no conclusion
+9809|q|["In rectangle ABCD, AB = 12 and BC = 7. For point E","In rectangle ABCD, for point E"]|no point is at 9 from A, 8 from B and 5 from C in a 12 by 7 rectangle (AE and BE put E at height 6, giving CE = √29); without the side lengths DE = √42 holds
+9918|q|["Define a circle C such that","Define a circle C, smaller than circle A, such that"]|a second circle of radius 3600 is also externally tangent to A, B and m
+10067|q|["a multiple of 13 and a multiple of 7","a nonnegative multiple of 13 and a nonnegative multiple of 7"]|with negative multiples every integer can be formed
+10242|q|["Derek’s game","Dan’s game"]|the player is Dan throughout; no Derek exists in the question
+10841|a|33|12:28 to 1:01 is 33 minutes; the also-accepted 63 (1:31) is not the next palindrome time and should be removed
+11000|doubt||the number of bootstrap resamples may be any positive integer, so I (1 time) is a valid number too, though useless for estimating spread; the key leaves it out
+11275|q|["has first term x and x th term","has first term x, where x is greater than 1, and x th term"]|x = 1 also satisfies the conditions (the 1st term is 1 = 1^3)
+11478|q|["A heronian triangle has all sides of integer lengths. How many heronian triangles exist","How many triangles with all sides of integer lengths exist"]|heronian triangles also need integer area (none has sides 7 and 11); the key 13 counts integer-sided triangles
+11523|q|["For two complementary angles α and β,","For two angles α and β whose sum is 90 degrees,"]|acute complementary angles have sin α + sin β at least 1, so it cannot be 1/3; one angle must be negative
+16127|a|9|Nine boxes fit, given as corner and x-y-z size in 11x13x15: (0,0,0) 5x6x7; (0,0,7) 5x6x7; (6,7,0) 5x6x7; (0,6,0) 5x7x6; (0,6,6) 5x6x7; (5,7,7) 5x6x7; (5,0,0), (5,0,5), (5,0,10) each 6x7x5. An exhaustive computer search finds 9 is the maximum.
+16442|q|["assuming both parts to be normally distributed?","assuming both parts to be independent and normally distributed?"]|Without independence the standard deviation of Part B is not determined; with it sA + sB/2 = 10 and sA^2 + sB^2 = 100 give sB = 8.
+16811|q|["Square MAST is drawn outside triangle MIT such that","Square MAST is drawn such that"]|I is a vertex of triangle MIT, so it cannot lie inside a square drawn outside that triangle on side MT.
+17014|rm||Every choice has an inverse: f(x) = 1 + 1/x is one to one on its domain (inverse 1/(x - 1)), as are x|x|, x + sin x and log_2 x. If the domain must be the whole real line, both W and Z fail.
+17173|q|["2) Regressors are independent","2) Regressors are linearly independent"]|Ordinary least squares needs no perfect collinearity, not independent regressors, so statement 2 as written is false and the key (all three) fails.
+17567|doubt||High-entropy alloys are conventionally defined as having five or more principal elements (sometimes four), not two or more; the key 26 rests on the question's false definition.
+18508|q|["diameters of the circle, dividing","diameters of the circle, whose radius is a whole number of inches, dividing"]|Without a radius the number of slices is not determined; a whole-number radius forces radius 6 and 12 slices.
+19811|q|["At what rate per pound would","At about what rate per pound would"]|The exact figure is $4.0625 (1 lb gives 8/9 lb and costs $1/9 more, so (3.50 + 1/9)/(8/9)), which is not a choice; $4.00 is the closest.
+19817|q|["what is the chance that SOMEONE will win twice?","what is the chance that SOMEONE in the United States will win twice in a given four-month period?"]|With no population or time span there is no answer (over many years it is near certain); 1 in 30 is the published estimate (Diaconis and Mosteller, citing Samuels and McCabe) for a double winner in a four-month period.
+20554|q|["two socks out of the drawer independently at random","two socks out of the drawer at random"]|Independent draws would mean drawing with replacement, giving 48/121; the key 24/55 is for two socks drawn without replacement.
+20657|q|["repeating decimal 0.012_3","repeating decimal 0.012012012..._3"]|The repeat bar is missing, so it is not said which digits repeat; the key 5/26 needs the whole block 012 to repeat.
+21242|q|["has dominant term equal to the golden ratio","has a dominant term whose base is the golden ratio"]|The dominant term of Binet's formula is phi^n/sqrt5, not the golden ratio itself, so statement 2 as written is false although the key counts it true.
+22982|q|["does the polar graph r=2+2cos(θ)?","does the polar graph r=2+2cos(θ) form?"]|the question is missing its verb
+23247|q|["the center is located above or below the perimeter of the other","the center of each is at the midpoint of a side of the other"]|the placement is not fixed as written (any perimeter point would fit); the key 171√3/2 is for a center at a side's midpoint
+22289|q|["forming an angle, θ.","forming an angle, θ, with the ground."]|which angle is θ is not said; with the wall cot θ would be 4/3, the key 3/4 is for the angle with the ground
+24132|doubt||closure under multiplicative inverses (for nonzero elements) is the property that sets fields apart from rings, so the expected answer is 2 and 3; the key 2 only holds only on the pedantic ground that 0 has no inverse
+25438|q|["are not divisible by neither 2 nor 3","are divisible by neither 2 nor 3"]|double negative; as written it asks for the multiples of 2 or 3, the key 67 counts those divisible by neither
+25484|q|["are not divisible by neither 2 nor 3","are divisible by neither 2 nor 3"]|double negative; as written it asks for the multiples of 2 or 3, the key 20 counts those divisible by neither
+25714|a|1 ONLY|the integers mod 11 under multiplication are not a group because 0 has no inverse, and subtraction is not associative, so only addition works
+26711|q|["Given that sin 19° = 1/3","Taking sin 19° to be 1/3"]|sin 19° is about 0.3256, not 1/3, so it cannot be stated as given fact
+27083|q|["In 3012,","In 2013,"]|January 1st 3012 is a Wednesday, not a Tuesday (Gregorian calendar); 2013 began on a Tuesday. Apply together with the next line
+27083|q|["in 3024?","in 2025?"]|2025 began on a Wednesday, so the key stays right (in real dates January 1st 3024 is a Thursday)
+27158|q|["intersect at two points A and B.","intersect at two points A and B, with O and P on opposite sides of line AB."]|with the centers on the same side of AB, OP = √91 − √55 is also possible
+27334|doubt||a function has no Lebesgue measure; the necessary condition is that the integral of the absolute value of f be finite, which choice W does not say
+28116|q|["Given that sin","Given that α and β are acute angles with sin"]|without the quadrants tan(α + β) can also be other values
+28271|q|["third term 1?","third term 1, and a positive common ratio?"]|the ratio can be ±√2/2, giving 4 + 2√2 or 4 − 2√2
+28391|q|["3 distinct pieces of information about a triangle,","3 distinct pieces of information about a triangle, including at least one side length,"]|three angles give infinitely many triangles, which no choice lists
+28448|q|["any set of nonnegative integers","any nonempty set of nonnegative integers"]|the empty set has no least element
+28489|rm||no such right triangle exists: a hypotenuse of 7 allows an area of at most 49/4 = 12.25, less than 13
+28527|a|1 only|three points do not fix a parabola when its axis may point any way (infinitely many, or two or more, pass through them), and they do not fix an ellipse; only the circle
+28622|q|["two positive integers a,b","two coprime positive integers a,b"]|Zsigmondy's theorem needs a and b to be coprime
+28914|rm||the key 4x^2 − 4x + 4 and 4x^2 − 4x + 20 does not satisfy the condition (the product is then not 4); the wording can be read as sum of zeros times sum of reciprocals (4x^2 − 4x + 1) or as (r + 1/r)(s + 1/s) = 4 (4x^2 − 4x + 12 ± 4√7)
+29202|a|128|8 has 2^7 = 128 ordered sums of positive integers; 127 leaves out the one-term sum 8
+29245|a|3|log_a b = u satisfies 2u = u^2 − 3, so u = 3 or −1; u = −1 would need b = 1/a, impossible for positive integers a and b (a = 1 is no base), so only 3
+29352|q|["quadruples of nonnegative numbers","quadruples of nonnegative integers"]|with nonnegative numbers there are infinitely many
+30842|q|["what is the value of sin(x) + cos(x)","what is the positive value of sin(x) + cos(x)"]|between 0 and 2π the sum can be √17/3 or −√17/3
+31011|doubt||the question's definition is false: a germ is the class of functions that agree on a neighbourhood of a point, not all values of f(x) for x in a closed set
+31160|rm||(2/3)x^(3/2) is not real for x < 0, so there is no arc from x = -1; the key 16/3 comes from applying the integral over that undefined part
+31205|q|["ℵ","ℕ"]|ℵ is not the set of natural numbers (broken ℕ); replace it in all four choices and in the key
+31568|q|["where k is greater than 1","where k is greater than n/2"]|the sum is C(1018,512) = C(1018,506), both with k > 1, so n + k could be 1530 or 1524
+31972|rm||no such triangle: inradius 5 needs a perimeter of at least 30√3 ≈ 52, more than 30 (75 is only r times the semiperimeter)
+32647|q|["that can be formed from the set of digits","that can be formed by using each digit exactly once from the set of digits"]|with repeated digits allowed the count is 7^6 = 117649; the key 720 is for permutations only
+32815|q|["The two common externally tangent planes to these spheres intersect at a line.","Two common externally tangent planes that touch these spheres on opposite sides intersect at a line."]|there are infinitely many common external tangent planes, and the distance depends on which two are taken
+32847|q|["of a given week","of a given five-day school week"]|the key 90 holds only for a 5-day week; with a 7-day week the answer is 525
+34951|q|["pairs of distinct integers","pairs of distinct positive integers"]|with negative integers allowed there are far more pairs than the key's 24
+35073|q|["the fifth ant from the left crosses paths with how many other ants?","the ants turning around instantly upon meeting, how many times does the fifth ant from the left meet another ant?"]|ants that turn around only ever meet their two neighbours, and without the turning rule it passes 20; the key 9 is the number of meetings
+36217|q|["where one player wins if they take the last stick.","where Akshath moves first and one player wins if they take the last stick."]|who moves first is missing; if Betsy moved first she would win on 106, 107 and 109
+36346|rm||sides 4 and 7 with a diagonal of 3 make a degenerate (flat) parallelogram since 4 + 3 = 7
+36372|q|["16 equally-spaced points throughout","16 equally-spaced points, in a 4 by 4 grid reaching the edges, throughout"]|the placement is not fixed: 16 points at cell centres give an error of π - 3, not π - 1
+36439|q|["is the smallest circle that can contain the entirety of the triangle","is the circle that passes through all three of its vertices"]|false for obtuse triangles such as this one (angle 150), where the smallest enclosing circle has AC as diameter
+35528|q|["at any given second","at any given instant"]|with a fixed probability each second the count over an hour is exactly binomial, so choice Z is also right
+37712|q|["What is the sum of the solutions to","What is the sum of the roots, counted with multiplicity, of"]|the distinct solutions are only 1 and 3 (sum 4); the key 5 counts the double root twice
+37879|q|["smallest possible integer value","smallest possible positive integer value"]|there is no smallest integer solution, since negative ones go on without end
+38144|q|["f(x) = a^x?","f(x) = a^x, where a > 1?"]|as written no choice is always true: a^x is decreasing for 0 < a < 1
+38240|q|["area of the inscribed circle","area of the circle"]|the square is inscribed in the circle; the circle inscribed in the square would give 9π, not the keyed 18π
+38372|q|["pair correlation between random Hermitian matrices","pair correlation between eigenvalues of random Hermitian matrices"]|Montgomery's conjecture concerns the eigenvalues of random Hermitian matrices, not the matrices themselves
+38372|q|["pair correlation function between Hermitian matrices","pair correlation function between eigenvalues of random Hermitian matrices"]|same: the pair correlation is of eigenvalues
+38532|q|["All symmetric matrices are normal matrices","All complex symmetric matrices are normal matrices"]|real symmetric matrices are all normal, so the keyed choice is only false for complex symmetric ones
+38532|q|["For any integer n","For any positive integer n"]|for negative n and singular A, A^n does not exist, which makes W false as well
+38578|q|["edges and weighted nodes","nodes and weighted edges"]|a neural network's weights are on its edges
+38782|doubt||a set of numbers with no mention of a sample normally takes the population standard deviation, sqrt(62.25) = 7.9; the key 9.1 is the sample one
+39173|q|["two normally distributed variables is also normally distributed 2.","two independent normally distributed variables is also normally distributed 2."]|without independence (or joint normality) a linear combination of normal variables need not be normal
+39179|q|["increasing kurtosis","increasing tail heaviness"]|the Cauchy distribution has no kurtosis (it is undefined)
+39892|q|["its inscribed angle of 30 degrees","its inscribed angle of 30 degrees whose two sides are equal chords"]|the area between the angle's sides and the circle depends on where the chords lie; the key π/6 + 1/2 holds only for equal chords
+40114|q|["Another random variable Y","Another, independent random variable Y"]|the standard deviation of X + Y is 10 only if X and Y are independent
+40319|q|["fully connected","connected"]|a fully connected (complete) graph on three or more vertices has cycles; a tree is a connected graph with no cycles
+40381|q|["A triangle in a 3d space","A degenerate triangle in a 3d space"]|the three points are collinear, so they form no ordinary triangle
+40532|q|["III. x is the only solution","III. D is the only solution"]|the statement is about D, x is a slip
+40544|a|W|with exactly four 4s, + - × ÷ and parentheses there are only 56 distinct values (38 of them integers), checked by enumerating every bracketing, so the nearest power of 10 is 100
+40796|rm||no polyhedron has 20 vertices and 25 edges: each vertex needs at least 3 edges, so 20 vertices need at least 30
+41245|q|["A kite has one side","A cyclic kite has one side"]|not determined as written: a kite with sides 3 and 4 whose symmetry-axis diagonal is 24/5 has its other diagonal about 4.98 (so 24/5 is the shorter) and area about 11.96, not 12
+41435|q|["greatest common denominator","greatest common divisor"]|wrong term
+41768|doubt||The stated derivative √(x^2 − 1) is not real for x between 0 and 1, so there is no real function (and no real arc length) on 0 to 1; the key ½ comes from formally integrating x.
+41896|q|["difference between the first","difference between the sums of the first"]|The difference is between two sums; as written it asks for the difference of two lists of numbers.
+42140|q|["√101 − √x","√(101 − √x)"]|As written infinitely many real x work (any integer k ≤ 10 gives x = (√101 − k)^2); with the root over the whole expression there are 11, matching the key.
+42160|q|["members of the BIG N conference","members of the SCI N"]|The league is called SCI N; the question then asks about a different, never mentioned "BIG N conference".
+42516|doubt||A regular heptagon with side 8 has apothem 4/tan(π/7) ≈ 8.31, not 13, so the figure described does not exist; the key 364 just uses half of perimeter times 13.
+43680|q|["geometric sequence","geometric series"]|The sequence 1, r, r^2, ... also converges for r = 1; only the series converges exactly when the absolute value of r is below 1.
+44123|q|["If sin(x)=⅖","If x is acute and sin(x)=⅖"]|Without a quadrant sin(2x) can be plus or minus 4√21/25; the key takes the positive value.
+44282|q|["where r hat is the vector","where r hat is the unit vector"]|With r hat as the full position vector the field and its flux would be different; 36π needs the unit vector.
+44944|doubt||With t = (sample mean − reference)/(s/√n), the students' predicted mean 5.1 against the actual 6 gives −8.1; the key has 8.1, and the question does not say which mean is the sample.
+45125|doubt||Failing to reject the null does not show that the book "does not increase test scores"; the keyed choice states the accept-the-null fallacy, though it is the closest choice.
+45293|q|["portion the pizza equally into sectors","portion the pizza into sectors"]|Three equal sectors of a unit circle each have area π/3, not 1; without "equally" the area 1 sector has crust length 2, as keyed.
+45517|q|["is equivalent to ∛(8i)","is equivalent to the principal value of ∛(8i)"]|-2i (choice W) is also a cube root of 8i, so two choices are cube roots.
+45565|doubt||Zero-sum games need not have 2 players, and with three or more players forming coalitions can be optimal, so statement 1 is not true in general (the answer would be none).
+45638|q|["given parametrically by the equation","given by the polar equation"]|r = 6/(3+2sinθ) is a polar equation, not a parametric description.
+45773|q|["set of distinct real numbers","set of distinct positive real numbers"]|The geometric and harmonic means and their ordering require positive numbers.
+45869|q|["by combining these two random variables","by adding these two independent random variables"]|"Combining" does not fix C (sum, difference, average or mixture give different results); the key 4 is for the independent sum (mean 13, SD √85).
+45933|q|["inversion of a parabola","inversion of a parabola about its focus"]|The curve depends on the center of inversion; about the vertex it is a cissoid, about the focus a cardioid.
+45998|q|["f(x) at x = π/2, if f(x)","f(t) at t = π/2, if f(t)"]|The integral ∫_0^(t^2) depends on t, not x; as written the derivative with respect to x is not π.
+46018|doubt||Green's theorem needs only a piecewise smooth simple closed curve, so "smooth curve" is not strictly required (a square works); the key includes it.
+46019|q|["details the infinite sets of numbers of uncountably infinite sets of numbers","proves the existence of uncountably infinite sets of numbers"]|The wording is garbled and unintelligible.
+46041|rm||"Principally proven through the usage of axioms" does not distinguish anything: every theorem, Bezout's identity included, is proven from axioms.
+46065|a|1/24|DOMA comes from MAO alone on norepinephrine or epinephrine. From norepinephrine: (1/2)^3 to reach it, times 1/2 not converted, times 1/3 = 1/48. From epinephrine: (1/2)^4 times 1/3 = 1/48. Total 1/24.
+46070|doubt||The twin prime conjecture (infinitely many pairs) cannot be checked exhaustively up to a bound, and twin primes have been enumerated about as far as Goldbach has been checked, so the ordering is not well defined.
+46095|rm||The three cases are garbled: as stated, cases 1 and 3 both have f(n) not 0 mod p^k and so no roots, and under Hensel's lemma the case with f' zero and f not zero has the fewest roots, contradicting the key order 1, 2, 3.
+46107|q|["Order the following 4 values","Order the following 4 values from least to greatest"]|No direction of ordering is given.
+46227|q|["If f(0) = 2","If f is continuous, f(0) = 2"]|Without continuity f need not take the value 3 anywhere (intermediate value theorem).
+46375|doubt||Statement 1 is not true for every integral (for a constant function both sums are exact), while the derivative of a definite integral with constant limits is 0, so statement 3 is arguably true.
+46388|q|["for all odd primes?","for all odd primes p that divide x − y but neither x nor y?"]|The lifting-the-exponent identity fails without these conditions.
+== SECOND
+38483|q|["like Lake Agassiz and Lake Bonneville", "like Lake Agassiz and Lake Missoula"]
+38646|rm|
+38714|q|["sand water with 0.01 m/s", "sand with a hydraulic conductivity of 0.01 m/s"]
+38774|drop|
+38796|a|W
+39009|q|["What is the only natural satellite", "What is the best-known natural satellite"]
+39020|drop|
+39037|q|["the glassy texture with a few small crystals formed", "the entirely glassy texture formed"]
+39215|a|W
+39234|drop|
+39264|a|3.1 × 10^-7
+39271|a|3, 1, 2
+39364|a|2 AND 3
+38507|both|2 AND 3
+39334|q|["could a hurricane NOT typically form at?", "is a hurricane LEAST likely to form?"]
+39344|drop|
+39089|drop|
+39950|drop|
+40160|drop|
+40299|q|["at greenschist facies", "at upper greenschist facies"]
+40311|q|["apparent westward drift of surface features on the Sun, caused by the fact that", "apparent rotation of surface features on the Sun, slowed by the fact that"]
+40343|a|Z
+40386|q|["drives the secular cooling of", "drives convection in"]
+40478|q|["width of its absorption lines", "width of the emission cores of its calcium K line"]
+40698|drop|
+40950|drop|
+41119|q|["The upcoming solar maximum will occur in 2025.", "Solar Cycle 25 was predicted to reach its maximum in 2025."]
+41203|drop|
+41289|both|24 MILLION
+41365|drop|
+41453|drop|
+41639|q|["to have a subsurface ocean", "to have a subsurface ocean that sprays water into space"]
+41714|drop|
+41766|a|I, II, AND III
+41770|a|IV ONLY
+41777|q|["angular velocity", "rotation velocity"]
+42009|q|["find an accretionary wedge", "find the largest accretionary wedges"]
+42237|q|["could be the progenitor of", "is associated with"]
+42449|drop|
+42493|q|["collapse of supermassive stars", "collapse of massive stars"]
+42568|a|3, 1, 2
+42599|q|["during which the entirety of Earth was buried under glaciers", "marked by several major glaciations"]
+42612|drop|
+42654|a|1 ONLY
+42739|q|["Each cloud has the same radius and initial density.", "Each cloud has the same initial density."]
+42769|rm|
+42787|drop|
+43595|q|["Major diversification began", "Major diversification of mammals began"]
+43692|a|Z
+43700|drop|
+43766|q|["see the sun pass through the first point of ares", "see the first point of Aries cross the meridian"]
+44126|q|["horizontal red giant branch", "horizontal branch"]
+44165|drop|
+44184|a|X
+44360|q|["Pan and Prometheus", "Pan and Daphnis"]
+44390|q|["the distance from the larger star to the distance from the smaller star", "the distance to the fainter star to the distance to the brighter star"]
+44404|drop|
+44416|drop|
+44441|q|["typically promote cyclogenesis", "typically promote tropical cyclogenesis"]
+44449|drop|
+44469|q|["leading charge for each stepped ladder", "leading charge for each subsequent return stroke"]
+44479|q|["1) Ammonium ice", "1) Ammonia ice"]
+44488|q|["non-perpendicularly travel along", "non-perpendicularly can travel along"]
+44497|drop|
+44507|q|["likely formed by direct collapse", "may have formed by direct collapse"]
+44507|q|["Migration of the Jovian planets formed the Kirkwood gaps", "Resonances with Jupiter formed the Kirkwood gaps"]
+44527|q|["strain rate and normal stress", "strain rate and stress"]
+44543|a|Z
+44557|a|3, 2, 1
+44587|both|1 AND 3
+44632|drop|
+44664|drop|
+44670|both|CLAY LOAM
+44702|a|1, 2, 3, 4
+44709|drop|
+44726|q|["in ice cores", "in polar precipitation"]
+44736|drop|
+44740|q|["for Flora to observe", "for Advai to observe"]
+44745|q|["trace neutron hydrogen", "trace neutral hydrogen"]
+44768|drop|
+44776|a|2, 3, 1, 4
+44784|a|1 ONLY
+44786|a|2 ONLY
+44806|q|["Himalia and Amalthea", "Himalia and Elara"]
+44813|q|["chevron faults", "chevron folds"]
+44818|both|ALL
+44820|drop|
+44823|a|Z
+44827|drop|
+44850|q|["Between 4 and 5 P", "More than 4 P"]
+44859|a|1, 2, 3
+44868|drop|
+44875|a|Y
+44876|q|["involving dolomite", "involving limestone"]
+44888|drop|
+45044|q|["Sagittarius A,", "Sagittarius A*,"]
+45071|q|["almost 6 million kilometers", "about 630,000 kilometers"]
+45141|q|["regarding Balmer spectral lines", "regarding stellar spectral lines"]
+45156|q|["larger amplitudes", "less attenuation"]
+45406|drop|
+45463|drop|
+45500|drop|
+45527|q|["Amphibolite", "Amphibole"]
+45550|q|["Which eras of Paleozoic rocks", "Which period of Paleozoic rocks"]
+45551|q|["depth of 20 meters and wavelength of 5 meters", "depth of 20 meters"]
+45593|q|["radiation pressure resists the contraction", "thermal pressure resists the contraction"]
+45603|q|["meandering of his stream", "meandering of a stream"]
+45603|drop|
+45626|q|["exhibits the strongest auroras despite lacking a dense atmosphere", "exhibits the strongest auroras"]
+45679|q|["in the Western Pacific", "in the Eastern Pacific"]
+45733|drop|
+45744|drop|
+45755|q|["Holomictic", "Polymictic"]
+45767|q|["if the radius is doubled", "if the radius is doubled at the same density"]
+45929|drop|
+46025|drop|
+46074|q|["spherically symmetric,", "uniform, spherically symmetric,"]
+46084|drop|
+46100|drop|
+46104|q|["is deposited the most easily", "is eroded the most easily"]
+46128|q|["free electrons, protons, and gamma rays", "free electrons, positrons, and gamma rays"]
+46252|q|["an apparent magnitude close to zero", "an absolute magnitude close to zero"]
+46297|rm|
+46319|drop|
+46328|q|["effectively vaporizes the core", "rapidly heats the core"]
+46339|q|["most likely to observe", "most likely to observe within the Milky Way"]
+46361|q|["hydrogen emission spectra strength", "hydrogen absorption line strength"]
+46415|q|["a vertical line drawn on a pressure-temperature phase diagram", "a horizontal line drawn on a temperature-composition phase diagram"]
+46524|q|["based on their redshift", "based on their apparent brightness"]
+46566|a|Z
+45745|q|["how high will the air parcel rise, in kilometers?", "how high must the air parcel be lifted, in kilometers, before it rises on its own?"]
+46598|drop|
+46796|both|I AND III
+47130|q|["by the absence of what force", "by the presence of what force"]
+47163|drop|
+47354|drop|
+47364|q|["with a flux 1000 times that of the sun", "with a luminosity 1000 times that of the sun"]
+47375|drop|
+47440|q|["Breakers form along a beach when", "Waves begin to feel the bottom near a beach when"]
+47529|drop|
+47538|drop|
+47560|drop|
+47582|both|HOT POLES
+47609|drop|
+47643|drop|
+47739|a|1, 2, 3, 4
+47758|q|["The Nice Model", "The Grand Tack model"]
+48063|drop|
+48223|a|NORTHWEST
+48223|q|["cardinal direction", "direction"]
+48253|drop|
+48272|q|["by a white dwarf", "by a white dwarf or a neutron star"]
+48273|rm|
+48282|drop|
+48301|drop|
+48312|both|BALLERINA SKIRT
+48342|drop|
+48361|drop|
+48381|drop|
+48400|drop|
+48410|q|["disturbances in the photosphere itself", "disturbances in the chromosphere"]
+48411|drop|
+48420|drop|
+48421|drop|
+48440|drop|
+48441|drop|
+48460|q|["accurately describes", "does NOT accurately describe"]
+48471|rm|
+48480|q|["would be different if", "would be most different if"]
+48568|q|["The moon has no magnetosphere", "The moon has a magnetosphere"]
+48638|drop|
+48667|q|["not an asteroid type", "not one of the three main asteroid types"]
+48747|q|["statements about Population II stars is false", "statements about stars in the halo of the Milky Way is false"]
+48800|drop|
+48937|q|["Most of the natural greenhouse warming, nearly 97%, is caused", "Most of the natural greenhouse warming is caused"]
+49246|q|["will perform its observations", "performed its observations"]
+49284|drop|
+49296|a|MAY 7TH
+49344|q|["the first eyepieces ever designed for a telescope", "the first compound eyepieces ever designed for a telescope"]
+49378|drop|
+49379|drop|
+49432|q|["did fish evolve jaws and later became the top predators by the end of this Period?", "did jawed fish diversify and become the top predators by the end of this Period?"]
+49461|q|["the English Mathematician who explained them", "the Englishman who explained them"]
+49652|drop|
+49823|drop|
+49885|drop|
+50339|drop|
+50012|drop|
+50111|q|["consist of only one kind of matter", "consist of only one kind of atom"]
+50223|rm|
+50348|rm|
+50224|drop|
+50243|drop|
+50279|drop|
+50385|q|["differential rotation", "slow rotation"]
+50514|drop|
+50570|q|["in not paired correctly with its stable daughter product", "is not paired with the daughter product normally used to date rocks"]
+50628|q|["the weather phenomenon it measures", "the natural phenomenon it measures"]
+50628|q|["Sunlight intensity and Campbell-Stokes Scale", "Sunshine duration and Campbell-Stokes Recorder"]
+50916|a|KIRCHHOFF’S FIRST LAW (OF SPECTROSCOPY)
+50928|a|Z
+50999|q|["upwelling blocking colder, nutrient rich water","blocked upwelling of colder, nutrient rich water"]
+51055|q|["alternating layers of pyroclastic material","alternating layers of lava and pyroclastic material"]
+51072|drop|
+51102|drop|
+51157|drop|
+51178|q|["wavelength of an H-alpha particle","wavelength of an H-alpha photon"]
+51178|q|["wavelength of the H-alpha particle","wavelength of the H-alpha photon"]
+51350|drop|
+51363|drop|
+51457|q|["Multiple: Which","Which"]
+51463|q|["Researchers at NASA have recently discovered in the Crab Nebula a supernova that fits into the very rare type III supernova. ",""]
+51477|q|["cosmological scales","astronomical scales"]
+51488|q|["exhibit cleavage","exhibit cleavage or fissility"]
+51523|a|Z
+51678|drop|
+51715|q|["denser, cooler atmospheric layers","cooler atmospheric layers"]
+51849|q|["covered most of the Earth","covered much of the Earth"]
+51889|q|["situated in a globular cluster","situated in an open cluster"]
+51902|a|4
+51903|rm|
+51932|q|["a water-vapor-based pressure drop","a pressure drop"]
+51932|q|["melting of intermediate to mafic rock","melting of ultramafic rock"]
+51996|q|["which occurs through what","which can occur through what"]
+52036|q|["more moderate tidal waves","more moderate tides"]
+52193|q|["accounted solely for radiative cooling","accounted solely for conductive cooling"]
+52246|drop|
+52402|q|["the hanging wall is above the footwall","the hanging wall has moved up relative to the footwall"]
+52465|q|["air pressure gradient","air pressure gradient force"]
+54786|a|Z
+55245|q|["Galesian","Gelasian"]
+55430|q|["fuses with which element","builds up a core of which element"]
+55468|q|["the instability strip","an instability strip"]
+55377|q|["the strongest greenhouse gas","the strongest greenhouse gas per molecule"]
+55602|a|PULSAR
+55656|both|ELASTIC REBOUND
+55689|q|["an earthflow","a rock avalanche"]
+55772|rm|
+55788|rm|
+55886|q|["amplitude, A, of","height, A, of"]
+55906|q|["6 C/1000ft","6 C/km"]
+55906|q|["7 C/1000 ft","7 C/km"]
+55938|drop|
+55948|q|["long thin crystals that","igneous rocks that"]
+55975|drop|
+55337|q|[" outside of a cloud",""]
+67973|q|["from a fixed point on Earth","as seen at the same time each day from a fixed point on Earth"]
+68103|q|["resonance with a planet","resonance with a planet, staying close to it over many orbits"]
+71306|a|The Atlantic Ocean, about 25 degrees north
+71326|both|SQUALL LINE
+72029|q|["by the length of their solar day","by increasing length of their solar day"]
+73661|q|["such galaxies, which are thought","galaxies which are thought"]
+73667|q|["resolving power","smallest resolvable angle"]
+73830|q|["Substances with conchoidal fracture are rarely considered","Many substances with conchoidal fracture are not considered"]
+73839|a|PULSATION PERIOD AND LUMINOSITY (ACCEPT: APPARENT BRIGHTNESS FOR LUMINOSITY)
+73881|q|["gamma radiation","ultraviolet radiation"]
+73922|both|CONGLOMERATE
+74076|a|Y
+84725|q|["retrograde orbit about its axis","retrograde rotation about its axis"]
+84861|a|3, 2, 1
+84871|q|["typically have narrow emission lines","typically have only narrow emission lines"]
+84996|drop|
+85403|q|["in a mean-motion resonance","in a near 5 to 2 mean-motion resonance"]
+86089|q|["outwards radiation pressure","outwards pressure"]
+86142|drop|
+86271|q|["supermassive stars","massive stars"]
+86379|q|["Conformation theory","Co-formation theory"]
+86411|q|["that are hydrated, containing water in their crystal structure","that contain hydroxide in their crystal structure"]
+86650|drop|
+87002|q|["above the K-T boundary","at the K-T boundary"]
+96695|a|2, 3
+96632|drop|
+96725|drop|
+96794|q|["ionized molecules","ionized particles"]
+96805|q|["greater than energy density","greater than radiation density"]
+96974|a|1, 3, 2
+96974|q|["3 types of incompatible elements","3 types of elements"]
+97024|q|["from a unit volume per unit decline in water level over the entire surface area of a confined aquifer","per unit surface area per unit decline in water level of a confined aquifer"]
+97354|both|KEELER GAP
+97425|drop|
+118023|drop|
+118106|q|["following supercontinents","following landmasses"]
+122388|q|["ice clouds composed of molecules of what hydrocarbon","the absorption of red light by molecules of what hydrocarbon"]
+122548|drop|
+126665|q|["light of nearby stars","light of its central star"]
+141|q|["The probability a weighted spinner is split","A weighted spinner is split"]
+1134|q|["f(x)=x^2-3","f(x)=x^2-3 with x ≥ 0"]
+1157|a|r sin^2(θ) = cos(θ)
+1366|drop|
+1432|q|["What is the chance that Pam wins first place?","What is the chance that a painting that won First Prize is Pam's?"]
+1520|q|["first term 1 and third term 0.5","first term 1, third term 0.5, and a positive common ratio"]
+1768|q|["what is the degree measure in radians of a sector","what is the measure in radians of the central angle of a sector"]
+2547|q|["evaluate cos(x) + sin(x).","evaluate cos(x) + sin(x) for acute x."]
+3060|q|["maximum integer area","minimum integer area"]
+3153|drop|
+3471|drop|
+5460|q|["Right triangle ABC has legs","Right triangle ABC has hypotenuse AC and legs"]
+5516|q|["greatest common denominator","greatest common divisor"]
+5665|q|["sum of the angles in","sum of the ten interior angles of"]
+5666|q|["D^n is 5 for all positive integers n","D^n over all positive integers n is 5"]
+5722|q|["A binomial random variable can have 3 possible values","Each trial of a binomial experiment can have 3 possible outcomes"]
+6034|q|["in the expected number of heads","in the number of heads"]
+6138|q|["How many zeros are in","How many trailing zeros are in"]
+6151|q|["sin(t*π/b)^2 pattern.","sin(t*π/b)^2 pattern, with t in minutes after the conversations start."]
+7024|q|["following 4 numbers","following 3 numbers"]
+7241|q|["for three integers a, b, and c", "for three positive integers a, b, and c"]
+7392|q|["how many stamps he could have", "how many beyblades he could have"]
+7995|q|["cross each other", "intersect"]
+8093|q|["is a general solution for y(x)", "is a solution for y(x)"]
+8214|drop|
+8506|q|["the number of artifacts that he must sacrifice", "the number of sacrifices that he must make"]
+8729|q|["two twelfth roots of unity", "two distinct twelfth roots of unity"]
+8738|a|210
+9074|q|["A function is said to be Lipschitz continuous if", "A function is Lipschitz continuous if"]
+9306|q|["that do not intersect", "that do not overlap"]
+9356|q|["from the origin to (4, 4)", "from the origin to (4, 4), moving one unit right or up at a time,"]
+9433|q|["till it reaches 2 tails or 2 heads", "till it lands 2 tails in a row or 2 heads in a row"]
+9496|q|["maximizes y", "minimizes y"]
+9702|q|["for some value of y", "for some nonzero value of y"]
+9809|q|["In rectangle ABCD, AB = 12 and BC = 7. For point E inside the rectangle", "For point E inside rectangle ABCD"]
+9918|q|["Define a circle C such that", "Define a circle C, smaller than circle A, such that"]
+10067|q|["a multiple of 13 and a multiple of 7", "a nonnegative multiple of 13 and a nonnegative multiple of 7"]
+10242|q|["Derek’s game", "Dan’s game"]
+10841|a|33
+11000|drop|
+11275|q|["has first term x and x th term", "has first term x, where x is greater than 1, and x th term"]
+11478|q|["A heronian triangle has all sides of integer lengths. How many heronian triangles exist", "How many triangles with all sides of integer lengths exist"]
+11523|drop|
+16127|a|9
+16442|q|["assuming both parts to be normally distributed?", "assuming both parts to be independent and normally distributed?"]
+16811|q|["Square MAST is drawn outside triangle MIT such that", "Square MAST is drawn such that"]
+17014|q|["f(x) = 1 + 1/x", "f(x) = 1 + 1/x^2"]
+17173|q|["2) Regressors are independent", "2) Regressors are linearly independent"]
+17567|drop|
+18508|drop|
+19811|q|["At what rate per pound would", "At about what rate per pound would"]
+19817|q|["what is the chance that SOMEONE will win twice?", "what is the chance that SOMEONE in the United States will win twice in a given four-month period?"]
+20554|q|["two socks out of the drawer independently at random", "two socks out of the drawer at random"]
+20657|q|["repeating decimal 0.012_3", "repeating decimal 0.012012012..._3"]
+21242|q|["has dominant term equal to the golden ratio", "has a dominant term whose base is the golden ratio"]
+22982|q|["does the polar graph r=2+2cos(θ)?", "does the polar graph r=2+2cos(θ) form?"]
+23247|q|["the center is located above or below the perimeter of the other", "the center of each is at the midpoint of a side of the other"]
+22289|q|["forming an angle, θ.", "forming an angle, θ, with the ground."]
+24132|both|2 AND 3
+25438|q|["are not divisible by neither 2 nor 3", "are divisible by neither 2 nor 3"]
+25484|q|["are not divisible by neither 2 nor 3", "are divisible by neither 2 nor 3"]
+25714|drop|
+26711|drop|
+27083|drop|
+27083|drop|
+27158|q|["intersect at two points A and B.", "intersect at two points A and B, with O and P on opposite sides of line AB."]
+27334|drop|
+28116|q|["Given that sin", "Given that α and β are acute angles with sin"]
+28271|q|["first term 2 and third term 1?", "first term 2, third term 1, and a positive common ratio?"]
+28391|q|["3 distinct pieces of information about a triangle,", "3 distinct pieces of information about a triangle, including at least one side length,"]
+28448|q|["any set of nonnegative integers", "any nonempty set of nonnegative integers"]
+28489|rm|
+28527|q|["2) Parabola", "2) Parabola with a vertical axis"]
+28622|q|["two positive integers a,b", "two coprime positive integers a,b"]
+28914|a|4x^2 − 4x + 12 + 4√7 AND 4x^2 − 4x + 12 − 4√7
+29202|both|128
+29245|a|3
+29352|q|["quadruples of nonnegative numbers", "quadruples of nonnegative integers"]
+30842|q|["what is the value of sin(x) + cos(x)", "what is the positive value of sin(x) + cos(x)"]
+31011|q|["as all values of f(x) for all x in a closed set Z", "as the class of all functions that agree with f(x) on some neighborhood of a point"]
+31160|rm|
+31205|q|["\u007c ℵ \u007c < \u007c ℚ \u007c < \u007c ℜ \u007c", "\u007c ℕ \u007c < \u007c ℚ \u007c < \u007c ℜ \u007c"]
+31205|q|["\u007c ℵ \u007c = \u007c ℚ \u007c < \u007c ℜ \u007c", "\u007c ℕ \u007c = \u007c ℚ \u007c < \u007c ℜ \u007c"]
+31205|q|["\u007c ℚ \u007c < \u007c ℵ \u007c = \u007c ℜ \u007c", "\u007c ℚ \u007c < \u007c ℕ \u007c = \u007c ℜ \u007c"]
+31205|q|["\u007c ℚ \u007c = \u007c ℵ \u007c = \u007c ℜ \u007c", "\u007c ℚ \u007c = \u007c ℕ \u007c = \u007c ℜ \u007c"]
+31568|q|["where k is greater than 1", "where k is greater than n/2"]
+31972|rm|
+32647|q|["that can be formed from the set of digits", "that can be formed by using each digit exactly once from the set of digits"]
+32815|q|["The two common externally tangent planes to these spheres intersect at a line.", "Two common externally tangent planes that touch these spheres on opposite sides intersect at a line."]
+32847|q|["of a given week", "of a given five-day school week"]
+34951|q|["pairs of distinct integers", "pairs of distinct positive integers"]
+35073|q|["30 walking right and 20 walking left, the fifth ant from the left crosses paths with how many other ants?", "the 30 on the left walking right and the 20 on the right walking left, and any two ants turning around when they meet, how many times does the fifth ant from the left meet another ant?"]
+36217|q|["where one player wins if they take the last stick.", "where Akshath moves first and one player wins if they take the last stick."]
+36346|q|["A parallelogram has", "A degenerate (flat) parallelogram has"]
+36372|q|["16 equally-spaced points throughout", "16 equally-spaced points, in a 4 by 4 grid reaching the edges, throughout"]
+36439|q|["is the smallest circle that can contain the entirety of the triangle", "is the circle that passes through all three of its vertices"]
+35528|q|["at any given second", "at any given instant"]
+37712|q|["the sum of the solutions to", "the sum of the solutions, counted with multiplicity, to"]
+37879|q|["smallest possible integer value", "smallest possible positive integer value"]
+38144|q|["f(x) = a^x?", "f(x) = a^x, where a > 1?"]
+38240|q|["area of the inscribed circle", "area of the circle"]
+38372|q|["pair correlation between random Hermitian matrices", "pair correlation between eigenvalues of random Hermitian matrices"]
+38372|q|["pair correlation function between Hermitian matrices", "pair correlation function between eigenvalues of random Hermitian matrices"]
+38532|q|["All symmetric matrices are normal matrices", "All complex symmetric matrices are normal matrices"]
+38532|q|["For any integer n", "For any positive integer n"]
+38578|q|["edges and weighted nodes", "nodes and weighted edges"]
+38782|both|7.9
+39173|q|["Any linear combination of two normally", "Any linear combination of two independent normally"]
+39179|q|["increasing kurtosis", "increasing tail heaviness"]
+39892|q|["its inscribed angle of 30 degrees", "its inscribed angle of 30 degrees whose two sides are equal chords"]
+40114|q|["Another random variable Y", "Another, independent random variable Y"]
+40319|q|["fully connected", "connected"]
+40381|q|["A triangle in a 3d space", "A degenerate triangle in a 3d space"]
+40532|q|["III. x is the only solution", "III. D is the only solution"]
+40544|a|W
+40796|rm|
+41245|drop|
+41435|q|["greatest common denominator", "greatest common divisor"]
+41768|rm|
+41896|q|["difference between the first", "difference between the sums of the first"]
+42140|q|["√101 − √x", "√(101 − √x)"]
+42160|q|["members of the BIG N conference", "members of the SCI N"]
+42516|rm|
+43680|q|["geometric sequence", "geometric series"]
+44123|q|["If sin(x)=⅖", "If x is acute and sin(x)=⅖"]
+44282|q|["where r hat is the vector", "where r hat is the unit vector"]
+44944|both|-8.1
+45125|drop|
+45293|q|["portion the pizza equally into sectors", "portion the pizza into sectors"]
+45517|q|["is equivalent to ∛(8i)", "is equivalent to the principal value of ∛(8i)"]
+45565|drop|
+45638|q|["given parametrically by the equation", "given by the polar equation"]
+45773|q|["set of distinct real numbers", "set of distinct positive real numbers"]
+45869|q|["by combining these two random variables", "by adding these two independent random variables"]
+45933|q|["inversion of a parabola", "inversion of a parabola about its focus"]
+45998|q|["f(x) at x = π/2, if f(x)", "f(t) at t = π/2, if f(t)"]
+46018|q|["1) Smooth curve", "1) Piecewise smooth curve"]
+46019|q|["details the infinite sets of numbers of uncountably infinite sets of numbers", "proves the existence of uncountably infinite sets of numbers"]
+46041|rm|
+46065|a|1/24
+46070|drop|
+46095|rm|
+46107|q|["Order the following 4 values", "Order the following 4 values from least to greatest"]
+46227|q|["If f(0) = 2", "If f is continuous, f(0) = 2"]
+46375|drop|
+46388|q|["for all odd primes?", "for all odd primes p that divide x − y but neither x nor y?"]
+== APPLIED
+38483|q|["like Lake Agassiz and Lake Bonneville","like Lake Agassiz and Lake Missoula"]
+38714|q|["sand water with 0.01 m/s","sand with a hydraulic conductivity of 0.01 m/s"]
+39009|q|["What is the only natural satellite","What is the best-known natural satellite"]
+40311|q|["apparent westward drift of surface features on the Sun, caused by the fact that","apparent rotation of surface features on the Sun, slowed by the fact that"]
+40478|q|["width of its absorption lines","width of the emission cores of its calcium K line"]
+41119|q|["The upcoming solar maximum will occur in 2025.","Solar Cycle 25 was predicted to reach its maximum in 2025."]
+41639|q|["to have a subsurface ocean","to have a subsurface ocean that sprays water into space"]
+41777|q|["angular velocity","rotation velocity"]
+42237|q|["could be the progenitor of","is associated with"]
+42493|q|["collapse of supermassive stars","collapse of massive stars"]
+42599|q|["during which the entirety of Earth was buried under glaciers","marked by several major glaciations"]
+42739|q|["Each cloud has the same radius and initial density.","Each cloud has the same initial density."]
+43595|q|["Major diversification began","Major diversification of mammals began"]
+43766|q|["see the sun pass through the first point of ares","see the first point of Aries cross the meridian"]
+44126|q|["horizontal red giant branch","horizontal branch"]
+44360|q|["Pan and Prometheus","Pan and Daphnis"]
+44390|q|["the distance from the larger star to the distance from the smaller star","the distance to the fainter star to the distance to the brighter star"]
+44441|q|["typically promote cyclogenesis","typically promote tropical cyclogenesis"]
+44469|q|["leading charge for each stepped ladder","leading charge for each subsequent return stroke"]
+44479|q|["1) Ammonium ice","1) Ammonia ice"]
+44488|q|["non-perpendicularly travel along","non-perpendicularly can travel along"]
+44507|q|["likely formed by direct collapse","may have formed by direct collapse"]
+44507|q|["Migration of the Jovian planets formed the Kirkwood gaps","Resonances with Jupiter formed the Kirkwood gaps"]
+44527|q|["strain rate and normal stress","strain rate and stress"]
+44726|q|["in ice cores","in polar precipitation"]
+44740|q|["for Flora to observe","for Advai to observe"]
+44745|q|["trace neutron hydrogen","trace neutral hydrogen"]
+44806|q|["Himalia and Amalthea","Himalia and Elara"]
+44813|q|["chevron faults","chevron folds"]
+44850|q|["Between 4 and 5 P","More than 4 P"]
+45044|q|["Sagittarius A,","Sagittarius A*,"]
+45071|q|["almost 6 million kilometers","about 630,000 kilometers"]
+45141|q|["regarding Balmer spectral lines","regarding stellar spectral lines"]
+45527|q|["Amphibolite","Amphibole"]
+45550|q|["Which eras of Paleozoic rocks","Which period of Paleozoic rocks"]
+45551|q|["depth of 20 meters and wavelength of 5 meters","depth of 20 meters"]
+45593|q|["radiation pressure resists the contraction","thermal pressure resists the contraction"]
+45603|q|["meandering of his stream","meandering of a stream"]
+45626|q|["exhibits the strongest auroras despite lacking a dense atmosphere","exhibits the strongest auroras"]
+45767|q|["if the radius is doubled","if the radius is doubled at the same density"]
+46074|q|["spherically symmetric,","uniform, spherically symmetric,"]
+46104|q|["is deposited the most easily","is eroded the most easily"]
+46128|q|["free electrons, protons, and gamma rays","free electrons, positrons, and gamma rays"]
+46252|q|["an apparent magnitude close to zero","an absolute magnitude close to zero"]
+46328|q|["effectively vaporizes the core","rapidly heats the core"]
+46361|q|["hydrogen emission spectra strength","hydrogen absorption line strength"]
+46415|q|["a vertical line drawn on a pressure-temperature phase diagram","a horizontal line drawn on a temperature-composition phase diagram"]
+46524|q|["based on their redshift","based on their apparent brightness"]
+45745|q|["how high will the air parcel rise, in kilometers?","how high must the air parcel be lifted, in kilometers, before it rises on its own?"]
+47130|q|["by the absence of what force","by the presence of what force"]
+47364|q|["with a flux 1000 times that of the sun","with a luminosity 1000 times that of the sun"]
+47440|q|["Breakers form along a beach when","Waves begin to feel the bottom near a beach when"]
+47758|q|["The Nice Model","The Grand Tack model"]
+48223|q|["cardinal direction","direction"]
+48460|q|["accurately describes","does NOT accurately describe"]
+48937|q|["Most of the natural greenhouse warming, nearly 97%, is caused","Most of the natural greenhouse warming is caused"]
+49246|q|["will perform its observations","performed its observations"]
+49344|q|["the first eyepieces ever designed for a telescope","the first compound eyepieces ever designed for a telescope"]
+49432|q|["did fish evolve jaws and later became the top predators by the end of this Period?","did jawed fish diversify and become the top predators by the end of this Period?"]
+49461|q|["the English Mathematician who explained them","the Englishman who explained them"]
+50111|q|["consist of only one kind of matter","consist of only one kind of atom"]
+50628|q|["the weather phenomenon it measures","the natural phenomenon it measures"]
+50628|q|["Sunlight intensity and Campbell-Stokes Scale","Sunshine duration and Campbell-Stokes Recorder"]
+50999|q|["upwelling blocking colder, nutrient rich water","blocked upwelling of colder, nutrient rich water"]
+51055|q|["alternating layers of pyroclastic material","alternating layers of lava and pyroclastic material"]
+51178|q|["wavelength of an H-alpha particle","wavelength of an H-alpha photon"]
+51178|q|["wavelength of the H-alpha particle","wavelength of the H-alpha photon"]
+51457|q|["Multiple: Which","Which"]
+51463|q|["Researchers at NASA have recently discovered in the Crab Nebula a supernova that fits into the very rare type III supernova. ",""]
+51715|q|["denser, cooler atmospheric layers","cooler atmospheric layers"]
+51849|q|["covered most of the Earth","covered much of the Earth"]
+51889|q|["situated in a globular cluster","situated in an open cluster"]
+51932|q|["a water-vapor-based pressure drop","a pressure drop"]
+51932|q|["melting of intermediate to mafic rock","melting of ultramafic rock"]
+52036|q|["more moderate tidal waves","more moderate tides"]
+52193|q|["accounted solely for radiative cooling","accounted solely for conductive cooling"]
+52402|q|["the hanging wall is above the footwall","the hanging wall has moved up relative to the footwall"]
+55245|q|["Galesian","Gelasian"]
+55430|q|["fuses with which element","builds up a core of which element"]
+55689|q|["an earthflow","a rock avalanche"]
+55886|q|["amplitude, A, of","height, A, of"]
+55906|q|["6 C/1000ft","6 C/km"]
+55906|q|["7 C/1000 ft","7 C/km"]
+55948|q|["long thin crystals that","igneous rocks that"]
+55337|q|[" outside of a cloud",""]
+67973|q|["from a fixed point on Earth","as seen at the same time each day from a fixed point on Earth"]
+72029|q|["by the length of their solar day","by increasing length of their solar day"]
+73661|q|["such galaxies, which are thought","galaxies which are thought"]
+73830|q|["Substances with conchoidal fracture are rarely considered","Many substances with conchoidal fracture are not considered"]
+73881|q|["gamma radiation","ultraviolet radiation"]
+84725|q|["retrograde orbit about its axis","retrograde rotation about its axis"]
+85403|q|["in a mean-motion resonance","in a near 5 to 2 mean-motion resonance"]
+86089|q|["outwards radiation pressure","outwards pressure"]
+86271|q|["supermassive stars","massive stars"]
+86379|q|["Conformation theory","Co-formation theory"]
+86411|q|["that are hydrated, containing water in their crystal structure","that contain hydroxide in their crystal structure"]
+87002|q|["above the K-T boundary","at the K-T boundary"]
+96794|q|["ionized molecules","ionized particles"]
+96805|q|["greater than energy density","greater than radiation density"]
+96974|q|["3 types of incompatible elements","3 types of elements"]
+97024|q|["from a unit volume per unit decline in water level over the entire surface area of a confined aquifer","per unit surface area per unit decline in water level of a confined aquifer"]
+118106|q|["following supercontinents","following landmasses"]
+122388|q|["ice clouds composed of molecules of what hydrocarbon","the absorption of red light by molecules of what hydrocarbon"]
+126665|q|["light of nearby stars","light of its central star"]
+141|q|["The probability a weighted spinner is split","A weighted spinner is split"]
+1432|q|["What is the chance that Pam wins first place?","What is the chance that a painting that won First Prize is Pam's?"]
+1520|q|["first term 1 and third term 0.5","first term 1, third term 0.5, and a positive common ratio"]
+1768|q|["what is the degree measure in radians of a sector","what is the measure in radians of the central angle of a sector"]
+2547|q|["evaluate cos(x) + sin(x).","evaluate cos(x) + sin(x) for acute x."]
+3060|q|["maximum integer area","minimum integer area"]
+5460|q|["Right triangle ABC has legs","Right triangle ABC has hypotenuse AC and legs"]
+5516|q|["greatest common denominator","greatest common divisor"]
+5665|q|["sum of the angles in","sum of the ten interior angles of"]
+5666|q|["D^n is 5 for all positive integers n","D^n over all positive integers n is 5"]
+5722|q|["A binomial random variable can have 3 possible values","Each trial of a binomial experiment can have 3 possible outcomes"]
+6034|q|["in the expected number of heads","in the number of heads"]
+6138|q|["How many zeros are in","How many trailing zeros are in"]
+6151|q|["sin(t*π/b)^2 pattern.","sin(t*π/b)^2 pattern, with t in minutes after the conversations start."]
+7024|q|["following 4 numbers","following 3 numbers"]
+39037|q|["the glassy texture with a few small crystals formed", "the entirely glassy texture formed"]
+39334|q|["could a hurricane NOT typically form at?", "is a hurricane LEAST likely to form?"]
+40299|q|["at greenschist facies", "at upper greenschist facies"]
+40386|q|["drives the secular cooling of", "drives convection in"]
+42009|q|["find an accretionary wedge", "find the largest accretionary wedges"]
+44876|q|["involving dolomite", "involving limestone"]
+45156|q|["larger amplitudes", "less attenuation"]
+45679|q|["in the Western Pacific", "in the Eastern Pacific"]
+45755|q|["Holomictic", "Polymictic"]
+46339|q|["most likely to observe", "most likely to observe within the Milky Way"]
+48272|q|["by a white dwarf", "by a white dwarf or a neutron star"]
+48410|q|["disturbances in the photosphere itself", "disturbances in the chromosphere"]
+48480|q|["would be different if", "would be most different if"]
+48568|q|["The moon has no magnetosphere", "The moon has a magnetosphere"]
+48667|q|["not an asteroid type", "not one of the three main asteroid types"]
+48747|q|["statements about Population II stars is false", "statements about stars in the halo of the Milky Way is false"]
+50385|q|["differential rotation", "slow rotation"]
+50570|q|["in not paired correctly with its stable daughter product", "is not paired with the daughter product normally used to date rocks"]
+51477|q|["cosmological scales","astronomical scales"]
+51488|q|["exhibit cleavage","exhibit cleavage or fissility"]
+51996|q|["which occurs through what","which can occur through what"]
+52465|q|["air pressure gradient","air pressure gradient force"]
+55468|q|["the instability strip","an instability strip"]
+55377|q|["the strongest greenhouse gas","the strongest greenhouse gas per molecule"]
+68103|q|["resonance with a planet","resonance with a planet, staying close to it over many orbits"]
+73667|q|["resolving power","smallest resolvable angle"]
+84871|q|["typically have narrow emission lines","typically have only narrow emission lines"]
+38646|q|["4) Breccia","4) Sandstone"]
+40343|q|["Proxima Centauri","Spica"]
+42769|q|["2) Edge","2) Halfway between the center and the limb"]
+46297|q|["Ekman pumping becomes stronger","Ekman pumping becomes weaker"]
+46297|q|["Pressure gradient winds become stronger","Geostrophic winds become weaker"]
+46297|q|["Hurricanes become weaker","The day becomes longer"]
+48273|q|["1) Accretionary wedge","1) Arrival at the trench"]
+48273|q|["3) Accretionary complex","3) Volcanic island arc on the ocean floor"]
+48471|q|["Answer the following three questions","Answer the following two questions"]
+48471|q|["2) What two shapes dominate in ice crystals in Callisto’s mantle? 3) Does","2) Does"]
+50223|q|["Differentiation appears to have occurred to a large extent on all of the terrestrial planets except","All of the terrestrial planets have separated into a core, a mantle and a crust. The one with the lowest average density is"]
+50348|q|["Differentiation appears to have occurred to a large extent on all of the terrestrial planets except","All of the terrestrial planets have separated into a core, a mantle and a crust. The one with the lowest average density is"]
+51903|q|["Which of the following stellar objects would be expected in significant quantities in a tidal tail?","Which of the following would show that new stars are forming in a tidal tail?"]
+51903|q|["Population I stars","Planetary nebulae"]
+55772|q|["What is the primary component of most condensation nuclei?","What sulfur compound, released by plankton, is the main natural source of the sulfate condensation nuclei over the oceans?"]
+55788|q|["Riegel Shearsare","Riedel shears are"]
+55788|q|["Left Lateral Strike slip fault","Normal fault"]
+50928|q|["Aquitards are highly impermeable regions within the Earth","Aquitards are highly permeable regions within the Earth"]
+7241|q|["for three integers a, b, and c","for three positive integers a, b, and c"]
+7392|q|["how many stamps he could have","how many beyblades he could have"]
+7995|q|["cross each other","intersect"]
+8093|q|["is a general solution for y(x)","is a solution for y(x)"]
+8506|q|["the number of artifacts that he must sacrifice","the number of sacrifices that he must make"]
+8729|q|["two twelfth roots of unity","two distinct twelfth roots of unity"]
+9074|q|["A function is said to be Lipschitz continuous if","A function is Lipschitz continuous if"]
+9306|q|["that do not intersect","that do not overlap"]
+9356|q|["from the origin to (4, 4)","from the origin to (4, 4), moving one unit right or up at a time,"]
+9433|q|["till it reaches 2 tails or 2 heads","till it lands 2 tails in a row or 2 heads in a row"]
+9496|q|["maximizes y","minimizes y"]
+9702|q|["for some value of y","for some nonzero value of y"]
+9809|q|["In rectangle ABCD, AB = 12 and BC = 7. For point E inside the rectangle","For point E inside rectangle ABCD"]
+9918|q|["Define a circle C such that","Define a circle C, smaller than circle A, such that"]
+10067|q|["a multiple of 13 and a multiple of 7","a nonnegative multiple of 13 and a nonnegative multiple of 7"]
+10242|q|["Derek’s game","Dan’s game"]
+11275|q|["has first term x and x th term","has first term x, where x is greater than 1, and x th term"]
+11478|q|["A heronian triangle has all sides of integer lengths. How many heronian triangles exist","How many triangles with all sides of integer lengths exist"]
+16442|q|["assuming both parts to be normally distributed?","assuming both parts to be independent and normally distributed?"]
+16811|q|["Square MAST is drawn outside triangle MIT such that","Square MAST is drawn such that"]
+17173|q|["2) Regressors are independent","2) Regressors are linearly independent"]
+19811|q|["At what rate per pound would","At about what rate per pound would"]
+19817|q|["what is the chance that SOMEONE will win twice?","what is the chance that SOMEONE in the United States will win twice in a given four-month period?"]
+20554|q|["two socks out of the drawer independently at random","two socks out of the drawer at random"]
+20657|q|["repeating decimal 0.012_3","repeating decimal 0.012012012..._3"]
+21242|q|["has dominant term equal to the golden ratio","has a dominant term whose base is the golden ratio"]
+22982|q|["does the polar graph r=2+2cos(θ)?","does the polar graph r=2+2cos(θ) form?"]
+23247|q|["the center is located above or below the perimeter of the other","the center of each is at the midpoint of a side of the other"]
+22289|q|["forming an angle, θ.","forming an angle, θ, with the ground."]
+25438|q|["are not divisible by neither 2 nor 3","are divisible by neither 2 nor 3"]
+25484|q|["are not divisible by neither 2 nor 3","are divisible by neither 2 nor 3"]
+27158|q|["intersect at two points A and B.","intersect at two points A and B, with O and P on opposite sides of line AB."]
+28116|q|["Given that sin","Given that α and β are acute angles with sin"]
+28271|q|["first term 2 and third term 1?","first term 2, third term 1, and a positive common ratio?"]
+28391|q|["3 distinct pieces of information about a triangle,","3 distinct pieces of information about a triangle, including at least one side length,"]
+28448|q|["any set of nonnegative integers","any nonempty set of nonnegative integers"]
+28622|q|["two positive integers a,b","two coprime positive integers a,b"]
+29352|q|["quadruples of nonnegative numbers","quadruples of nonnegative integers"]
+30842|q|["what is the value of sin(x) + cos(x)","what is the positive value of sin(x) + cos(x)"]
+31205|q|["| ℵ | < | ℚ | < | ℜ |","| ℕ | < | ℚ | < | ℜ |"]
+31205|q|["| ℵ | = | ℚ | < | ℜ |","| ℕ | = | ℚ | < | ℜ |"]
+31205|q|["| ℚ | < | ℵ | = | ℜ |","| ℚ | < | ℕ | = | ℜ |"]
+31205|q|["| ℚ | = | ℵ | = | ℜ |","| ℚ | = | ℕ | = | ℜ |"]
+31568|q|["where k is greater than 1","where k is greater than n/2"]
+32647|q|["that can be formed from the set of digits","that can be formed by using each digit exactly once from the set of digits"]
+32815|q|["The two common externally tangent planes to these spheres intersect at a line.","Two common externally tangent planes that touch these spheres on opposite sides intersect at a line."]
+32847|q|["of a given week","of a given five-day school week"]
+34951|q|["pairs of distinct integers","pairs of distinct positive integers"]
+35073|q|["30 walking right and 20 walking left, the fifth ant from the left crosses paths with how many other ants?","the 30 on the left walking right and the 20 on the right walking left, and any two ants turning around when they meet, how many times does the fifth ant from the left meet another ant?"]
+36217|q|["where one player wins if they take the last stick.","where Akshath moves first and one player wins if they take the last stick."]
+36372|q|["16 equally-spaced points throughout","16 equally-spaced points, in a 4 by 4 grid reaching the edges, throughout"]
+36439|q|["is the smallest circle that can contain the entirety of the triangle","is the circle that passes through all three of its vertices"]
+35528|q|["at any given second","at any given instant"]
+37712|q|["the sum of the solutions to","the sum of the solutions, counted with multiplicity, to"]
+37879|q|["smallest possible integer value","smallest possible positive integer value"]
+38144|q|["f(x) = a^x?","f(x) = a^x, where a > 1?"]
+38240|q|["area of the inscribed circle","area of the circle"]
+38372|q|["pair correlation between random Hermitian matrices","pair correlation between eigenvalues of random Hermitian matrices"]
+38372|q|["pair correlation function between Hermitian matrices","pair correlation function between eigenvalues of random Hermitian matrices"]
+38532|q|["All symmetric matrices are normal matrices","All complex symmetric matrices are normal matrices"]
+38532|q|["For any integer n","For any positive integer n"]
+38578|q|["edges and weighted nodes","nodes and weighted edges"]
+39173|q|["Any linear combination of two normally","Any linear combination of two independent normally"]
+39179|q|["increasing kurtosis","increasing tail heaviness"]
+39892|q|["its inscribed angle of 30 degrees","its inscribed angle of 30 degrees whose two sides are equal chords"]
+40114|q|["Another random variable Y","Another, independent random variable Y"]
+40319|q|["fully connected","connected"]
+40381|q|["A triangle in a 3d space","A degenerate triangle in a 3d space"]
+40532|q|["III. x is the only solution","III. D is the only solution"]
+41435|q|["greatest common denominator","greatest common divisor"]
+41896|q|["difference between the first","difference between the sums of the first"]
+42140|q|["√101 − √x","√(101 − √x)"]
+42160|q|["members of the BIG N conference","members of the SCI N"]
+43680|q|["geometric sequence","geometric series"]
+44123|q|["If sin(x)=⅖","If x is acute and sin(x)=⅖"]
+44282|q|["where r hat is the vector","where r hat is the unit vector"]
+45293|q|["portion the pizza equally into sectors","portion the pizza into sectors"]
+45517|q|["is equivalent to ∛(8i)","is equivalent to the principal value of ∛(8i)"]
+45638|q|["given parametrically by the equation","given by the polar equation"]
+45773|q|["set of distinct real numbers","set of distinct positive real numbers"]
+45869|q|["by combining these two random variables","by adding these two independent random variables"]
+45933|q|["inversion of a parabola","inversion of a parabola about its focus"]
+45998|q|["f(x) at x = π/2, if f(x)","f(t) at t = π/2, if f(t)"]
+46019|q|["details the infinite sets of numbers of uncountably infinite sets of numbers","proves the existence of uncountably infinite sets of numbers"]
+46107|q|["Order the following 4 values","Order the following 4 values from least to greatest"]
+46227|q|["If f(0) = 2","If f is continuous, f(0) = 2"]
+46388|q|["for all odd primes?","for all odd primes p that divide x − y but neither x nor y?"]
+17014|q|["f(x) = 1 + 1/x", "f(x) = 1 + 1/x^2"]
+28527|q|["2) Parabola", "2) Parabola with a vertical axis"]
+31011|q|["as all values of f(x) for all x in a closed set Z", "as the class of all functions that agree with f(x) on some neighborhood of a point"]
+46018|q|["1) Smooth curve", "1) Piecewise smooth curve"]
+28489|q|["area 13 and","area 12 and"]
+31160|q|["from x = -1 to x = 3","from x = 0 to x = 3"]
+31972|q|["an inradius of 5","an inradius of 2"]
+36346|q|["one of the diagonals has length 3","one of the diagonals has length 9"]
+40796|q|["25 edges","30 edges"]
+41768|q|["from 0 to 1","from 1 to 2"]
+42516|q|["side length 8 and apothem 13","side length 10 and apothem 10.4"]
+46041|q|["theorems which are principally proven through the usage of axioms","results whose proof needs the axiom of choice"]
+24132|q|["3) Closure under multiplicative inverses","3) A multiplicative inverse for every nonzero element"]
+46095|q|["Let there be a polynomial f with integer coefficients that is being evaluated in the modular ring of a prime p to some positive power. Order the following 3 circumstances of f and its derivative by increasing amount of roots in the modular ring p^(k+1) for integer n: 1) Neither f nor f prime of n are congruent to 0 mod p to the k 2) Both f and f prime of n are congruent to 0 mod p to the k 3) f prime of n is congruent to 0 mod p to the k, but f of n is not", "Let f be a polynomial with integer coefficients, p a prime, and n a root of f mod p^k, where k is a positive integer. Order the following 3 cases by increasing number of ways to lift n to a root of f mod p^(k+1): 1) f'(n) is 0 mod p, and f(n) is not 0 mod p^(k+1) 2) f'(n) is not 0 mod p 3) f'(n) is 0 mod p, and f(n) is 0 mod p^(k+1)"]
+39215|a|W
+39264|a|3.1 × 10^-7
+39271|a|3, 1, 2
+39364|a|2 and 3
+38507|ac|2 AND 3
+41289|ac|24 MILLION
+41766|a|I, II AND III
+41770|a|IV ONLY
+42568|a|3, 1, 2
+42654|a|1 ONLY
+43692|a|Z
+44184|a|X
+44543|a|Z
+44557|a|3, 2, 1
+44670|ac|CLAY LOAM
+44702|a|1, 2, 3, 4
+44776|a|2, 3, 1, 4
+44784|a|1 only
+44786|a|2 only
+44823|a|Z
+44859|a|1, 2, 3
+44875|a|Y
+46566|a|Z
+47582|ac|HOT POLES
+47739|a|1, 2, 3, 4
+48223|a|NORTHWEST
+48312|ac|BALLERINA SKIRT
+49296|a|MAY 7TH
+50916|a|KIRCHHOFF’S FIRST LAW (OF SPECTROSCOPY)
+50928|a|Z
+51523|a|Z
+51902|a|4
+54786|a|Z
+55602|a|PULSAR
+55656|ac|ELASTIC REBOUND
+71306|a|The Atlantic Ocean, about 25 degrees north
+71326|ac|SQUALL LINE
+73922|ac|CONGLOMERATE
+74076|a|Y
+84861|a|3, 2, 1
+96695|a|2, 3
+96974|a|1, 3, 2
+97354|ac|KEELER GAP
+1157|a|r sin^2(θ) = cos(θ)
+38796|a|W
+46297|a|Z
+48471|a|PARTIALLY DIFFERENTIATED, NO
+51903|a|Y
+73839|a|PULSATION PERIOD AND LUMINOSITY
+73839|ac|PULSATION PERIOD AND APPARENT BRIGHTNESS
+44587|a|1 AND 3
+44818|a|ALL
+46796|a|I AND III
+8738|a|210
+16127|a|9
+29202|ac|128
+29245|a|3
+38782|ac|7.9
+40544|a|W
+44944|ac|-8.1
+46065|a|1/24
+10841|a|33
+28914|a|4x^2 − 4x + 12 + 4√7 AND 4x^2 − 4x + 12 − 4√7
+31160|a|14/3
+31972|a|30
+36346|a|7
+40796|a|12
+41768|a|3/2
+46041|a|1 ONLY
+24132|a|2 AND 3

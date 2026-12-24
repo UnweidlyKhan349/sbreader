@@ -100,6 +100,7 @@
 "16117":{"q":"What is the volume formed when the area between the function f(x) = x^2 (read: f of x equals x squared) and the x-axis from x = 0 to x = 4 is revolved about the y-axis?"},
 "16120":{"q":"Right before fertilization, what stage of meiosis are oocytes (ooh-oh-sites) arrested in?"},
 "16126":{"q":"If the base ten logarithm of 2 is 0.301 and the base ten logarithm of 3 is 0.477, then which of the following whole numbers is closest to the base ten logarithm of 6^1000 (read: 6 raised to the power of 1000)?"},
+"16127":{"t":"8"},
 "16130":{"c":{"W":"Methionine (meth-THIGH-oh-neen) to Valine (VAY-leen)","X":"Leucine (LOO-seen) to Lysine (LAI-seen)","Y":"Serine (SAYR-een) to Tyrosine (TIE-roh-seen)","Z":"Histidine (HISS-tih-deen) to Tryptophan (TRIP-toe-fan)"},"al":"W) Methionine to Valine"},
 "16131":{"q":"Identify all of the following four mechanisms that could enable a proto-oncogene to turn into an oncogene: 1) Histone acetylation (ah-SEE-tul-ation) surrounding the proto-oncogene 2) Translocation of the proto-oncogene under a new promoter 3) Duplication of the proto-oncogene 4) Point mutation within the proto-oncogene"},
 "16132":{"al":"Reduced Planck’s constant (ACCEPT: h-bar, DO NOT ACCEPT: Planck’s constant, h)"},

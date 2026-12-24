@@ -3,7 +3,7 @@
 {"i":2542,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":2543,"m":1,"set":{"c.X":"One is sp and the other is sp^2","c.Y":"Both are sp^2","c.Z":"Both are sp^3","a.t":"Both are sp^2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":2544,"m":2,"set":{"a.t":"Gas exchange inside the alveoli"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":2547,"m":5,"set":{"q":"Given that sin(2x) = 0.2, representing your answer as a fraction with a rationalized denominator, evaluate cos(x) + sin(x).","a.t":"√30/5"}},
+{"i":2547,"m":5,"set":{"q":"Given that sin(2x) = 0.2, representing your answer as a fraction with a rationalized denominator, evaluate cos(x) + sin(x) for acute x.","a.t":"√30/5"}},
 {"i":2548,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":2549,"m":7,"set":{"a.t":"WEAK NUCLEAR FORCE: W AND Z BOSONS"}},
 {"i":2550,"m":8,"set":{"a.ax":["supergene enrichment","secondary sulfide enrichment"]}},

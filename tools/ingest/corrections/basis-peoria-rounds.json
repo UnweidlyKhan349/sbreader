@@ -42,7 +42,7 @@
 {"i":1154,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1155,"m":40},
 {"i":1156,"m":41,"set":{"q":"Convert the following polar equation to rectangular coordinates: r = sin(θ)","a.t":"x^2 + y^2 = y","a.ax":["x^2 + y^2 - y = 0","x^2 + (y-1/2)^2 = 1/4"]}},
-{"i":1157,"m":42,"set":{"q":"Convert the parametric equation below to polar coordinates. x=t^2 and y=t.","a.t":"r sin(θ) = √(r cos(θ))","a.ax":["r sin^2(θ) = cos(θ)","r = cos(θ)/sin^2(θ)"]}},
+{"i":1157,"m":42,"set":{"q":"Convert the parametric equation below to polar coordinates. x=t^2 and y=t.","a.t":"r sin^2(θ) = cos(θ)"}},
 {"i":1158,"m":43,"set":{"a.ax":["basaltic lava"]}},
 {"i":1159,"m":44},
 {"i":124948,"m":3,"set":{"n":24,"c.W":"HCl and NH3","c.Z":"NH3 and H2SO4"},"del":["pg"],"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}}],
@@ -431,7 +431,7 @@
 {"i":1517,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":3,"q":"This expression of quantum mechanics was devised between 1925 and 1927 by Niels Bohr and Werner Heisenberg. What is the term for this interpretation, named after the Danish city in which it was developed?","a":true,"a.t":"COPENHAGEN INTERPRETATION","pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":1518,"m":4,"set":{"a.t":"SCHRÖDINGER EQUATION"}},
 {"i":1519,"m":5,"set":{"q":"What are the period and phase shift respectively of y = 2sin(πx − 1) + 7?","a.t":"2; 1/π","a.ax":["period 2 phase shift 1/pi"]}},
-{"i":1520,"m":6},
+{"i":1520,"m":6,"set":{"q":"Sum the infinite geometric series with first term 1, third term 0.5, and a positive common ratio. Give your answer in simplified radical form."}},
 {"i":1521,"m":7},
 {"i":1522,"m":8},
 {"i":1523,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":6,"q":"Scientists at Argonne National Laboratory are using what technique, which involves exciting electron spins, to study substances containing unpaired electron spins?","a":true,"a.t":"Electron Paramagnetic Resonance Spectroscopy","a.ac":["EPR","electron spin resonance","ESR"],"pg":4},"order":["s","f","qt","n","q","a","pg"]},
@@ -702,7 +702,7 @@
 {"i":1765,"m":37,"set":{"a.ax":["rotational inertia"]}},
 {"i":1766,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1767,"m":39,"set":{"q":"Convert 300 degrees to radians.","a.t":"5*π/3"}},
-{"i":1768,"m":40,"set":{"q":"In a circle of area 16, what is the degree measure in radians of a sector of area 10?"}},
+{"i":1768,"m":40,"set":{"q":"In a circle of area 16, what is the measure in radians of the central angle of a sector of area 10?"}},
 {"i":1769,"m":41,"set":{"q":"What is the term for the outburst of light seen when two stars hit each other and combine into a new star, throwing a lot of gas into space?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1770,"m":42,"set":{"a.ax":["blue straggler star"]}}],
 [
@@ -800,5 +800,5 @@
 {"i":1858,"m":41,"set":{"a.ax":["glacial horn","pyramidal peak","horn peak"]}},
 {"i":1859,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":23,"q":"What type of moraine was deposited at the terminus of a glacier?","a":true,"a.t":"END MORAINE","a.ac":["terminal moraine"],"pg":11},"order":["s","f","qt","n","q","a","pg"]}],
 [
-{"i":1432,"m":7}]
+{"i":1432,"m":7,"set":{"q":"Use Bayes Theorem to answer the following scenario. The Art Competition has entries from three painters: Pam, Pia and Pablo. Pam put in 15 paintings, 4% of her works have won First Prize. Pia put in 5 paintings, 6% of her works have won First Prize. Pablo put in 10 paintings, 3% of his works have won First Prize. What is the chance that a painting that won First Prize is Pam's?"}}]
 ]

@@ -251,7 +251,7 @@
 {"i":3057,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3058,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3059,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3060,"m":19},
+{"i":3060,"m":19,"set":{"q":"A triangle is circumscribed around a square of side length 2. If the triangle is acute, what is the minimum integer area of the triangle?"}},
 {"i":3061,"m":20},
 {"i":3062,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3063,"m":22,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

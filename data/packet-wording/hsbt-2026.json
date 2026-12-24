@@ -170,7 +170,7 @@
 "84722":{"q":"In contrast with primary batteries, which are not rechargeable, secondary batteries can be discharged and recharged multiple times. Identify all of the following three types of batteries that would be considered secondary: 1) Alkaline 2) Lead-acid 3) Lithium-ion","al":"2 and 3 [TD]"},
 "84723":{"q":"Fissile materials break apart easily when bombarded by neutrons, and are used to sustain chain reactions in nuclear power plants. Identify all of the following three isotopes of Uranium that are considered fissile: 1) Uranium-233 2) Uranium-235 3) Uranium-238","al":"1 and 2 [TD]"},
 "84724":{"al":"Z) Creep [TD] GEO"},
-"84725":{"al":"Y) Venus features active volcanism as a result of plate tectonics [TD] SS"},
+"84725":{"c":{"W":"Venus has the hottest average surface temperatures of all the terrestrial planets","X":"Venus has a retrograde orbit about its axis","Y":"Venus features active volcanism as a result of plate tectonics","Z":"Venus’ atmosphere is composed of thick sulfuric acid clouds"},"al":"Y) Venus features active volcanism as a result of plate tectonics [TD] SS"},
 "84726":{"q":"Dr. Kusao determines that monkeys and humans are more closely related than lizards and humans since less genetic mutations are required for monkeys to evolve into humans. This phenomenon is explained by which principle that is used in constructing phylogenetic trees preferring simplicity?","al":"Maximum Parsimony (accept Parsimony) [NH] TAX"},
 "84727":{"al":"Orthologs [NH] TAX"},
 "84728":{"al":"Enantiomers [TD] ORGO"},

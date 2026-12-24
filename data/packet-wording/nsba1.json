@@ -40,7 +40,7 @@
 "21238":{"al":"CHARGE (ACCEPT: ELECTRIC CHARGE) [GW, Stock]"},
 "21240":{"al":"Y) THE OCCURRENCE OF GENETIC HITCHHIKING SUPPORTS THE NEUTRAL THEORY OF EVOLUTION [JH, POP GEN]","c":{"W":"Genetic hitchhiking is caused by stochastic forces.","X":"The hitchhiking gene is likely not undergoing a selective sweep.","Y":"The occurrence of genetic hitchhiking supports the neutral theory of evolution.","Z":"Genetic hitchhiking causes linkage disequilibrium."}},
 "21241":{"al":"1 AND 4 [JH, DEUTEROSTOME]"},
-"21242":{"al":"2 AND 3 [LY, bait]"},
+"21242":{"q":"Identify all of the following 3 statements about the Fibonacci numbers that are TRUE: 1) For all sufficiently large integers, there exists exactly one way to express them as a sum of distinct Fibonacci terms; 2) The closed form formula of the Fibonacci numbers has dominant term equal to the golden ratio; 3) The sum of so-called “shallow” diagonals in Pascal's triangle yield Fibonacci numbers.","al":"2 AND 3 [LY, bait]"},
 "21244":{"q":"Stars in the arms of spiral galaxies are stabilized as long as their rotation speed is within kappa over m of the global pattern speed, where kappa is the epicyclic frequency and m is the number of arms in the galaxy. What specific form of resonance with “inner” and “outer” forms is responsible for this phenomenon?","al":"LINDBLAD RESONANCE (ACCEPT: ILR; ACCEPT: OLR) [LY, IF YOU HAVE A SHIT BONUS PUT IT AFTER THIS ONE]"},
 "21245":{"al":"I) REVERSE; 2) 1, 2, 3 [JY, hard as rocks]"},
 "21246":{"al":"2,1,3 [BZ, inorgo]"},

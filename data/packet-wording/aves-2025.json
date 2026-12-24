@@ -128,7 +128,7 @@
 "138":{"al":"Z) The cell potential is positive [RG]"},
 "139":{"al":"1 and 2 [EH]"},
 "140":{"al":"1- i sqrt3 [RG]"},
-"141":{"al":"4/25 [RG]"},
+"141":{"q":"The probability a weighted spinner is split into regions labeled 1 through 4 and the probability a region is spun is proportional to the area of the region. If the area of the region numbered i is proportional to 1 over i, what is the probability two consecutive spins are prime?","al":"4/25 [RG]"},
 "142":{"al":"Z) 10 [EH]"},
 "143":{"al":"2 only [RA]"},
 "144":{"al":"2 only [RG]"},

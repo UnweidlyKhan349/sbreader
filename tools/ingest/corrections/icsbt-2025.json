@@ -86,7 +86,7 @@
 {"i":9915,"m":14,"set":{"a.ax":["C, H, N, O"]}},
 {"i":9916,"m":15,"set":{"a.t":"DIISOBUTYLALUMINUM HYDRIDE","a.ac":["DIBAL-H"],"a.ax":["DIBAL","DIBAH","diisobutylaluminium hydride"]}},
 {"i":9917,"m":16},
-{"i":9918,"m":17,"set":{"a.t":"3600/121","a.ac":["3600 OVER 121"]}},
+{"i":9918,"m":17,"set":{"q":"Circles A and B, with radii 100 and 144 respectively, are externally tangent to each other. Line m is externally tangent to circles A and B such that both circles are on the same side of m. Define a circle C, smaller than circle A, such that C is externally tangent to A, B, and m. Find the radius of circle C.","a.t":"3600/121","a.ac":["3600 OVER 121"]}},
 {"i":9919,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9920,"m":19},
 {"i":9921,"m":20},
@@ -232,7 +232,7 @@
 {"i":10064,"m":29,"set":{"q":"You are shown an image of a fractal that characterizes the complex values c for which the map from z to z^2 +c is bounded when starting from zero. Answer the following three questions about this image. 1) What is the name of this fractal? 2) A number c is chosen from the entire black part of the fractal. What is its maximum possible absolute value? 3) What is the Hausdorff dimension of the boundary of the black parts of the fractal?"}},
 {"i":10066,"m":31}],
 [
-{"i":10067,"m":0},
+{"i":10067,"m":0,"set":{"q":"What is the largest positive integer that cannot be formed by summing a nonnegative multiple of 13 and a nonnegative multiple of 7?"}},
 {"i":10068,"m":1},
 {"i":10069,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10070,"m":3},

@@ -223,7 +223,7 @@
 {"i":28114,"m":36,"set":{"q":"A spaceship traveling at 0.8 c can resist projectiles of energies less than 24 × 10^16 J. An alien shoots a projectile with a mass of 1 kg. How fast does the alien have to shoot the projectile in terms of c?"}}],
 [
 {"i":28115,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":28116,"m":1,"set":{"q":"Given that sin α = 5/13 and sin β = 8/17 what is tan(α + β).","a.t":"171/140"}},
+{"i":28116,"m":1,"set":{"q":"Given that α and β are acute angles with sin α = 5/13 and sin β = 8/17 what is tan(α + β).","a.t":"171/140"}},
 {"i":28118,"m":3},
 {"i":28119,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":28121,"m":6},
@@ -367,7 +367,7 @@
 {"i":28268,"m":34,"set":{"a.t":"1, 4"}},
 {"i":28269,"m":35},
 {"i":28270,"m":36},
-{"i":28271,"m":37,"set":{"a.t":"4 + 2√2"}},
+{"i":28271,"m":37,"set":{"q":"What is the sum of the geometric sequence with first term 2, third term 1, and a positive common ratio?","a.t":"4 + 2√2"}},
 {"i":28272,"m":38},
 {"i":28273,"m":39}],
 [

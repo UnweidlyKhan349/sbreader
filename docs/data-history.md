@@ -980,4 +980,11 @@ The owner, after `Curie`: "are there questions where part of the full answer obv
 - **Both orders right**: 21428, 26706 and 28258 (also in `TWO_ORDERS`).
 - 68267 keeps its key: the second reader's further answer wasn't as right.
 
+**Part 3** (about 9,100 questions: the rest of the team-written Earth and space, and the first math): 326 questions changed, none left out.
+- **New keys**, for example 41770 (permafrost only in the ET climate of the four), 51902 (four other planets hold radiation belts, not five), 49296 (the next full moon falls on May 7), 16127 (nine of the small boxes fit, checked by an exhaustive search), 8738, 40544 (four fours give 56 values, counted by program).
+- **Reworded**: 48460 asked which choice describes downbursts when three do and the keyed one doesn't; 52402, 55430, 46415, 44360 and 50628 had a false word.
+- **Impossible figures given possible numbers**: a right triangle of area 13 on a hypotenuse of 7 (28489, now 12, same key), a triangle of perimeter 30 and inradius 5 (31972, now 2), a flat parallelogram (36346), a polyhedron of 20 vertices and 25 edges (40796, now 30), curves that aren't real over the stated interval (31160, 41768), a heptagon whose side and apothem don't fit (42516, same key).
+- **Decided by hand**, no choice or more than one right: 38646, 40343, 42769, 46297, 48273, 50223/50348, 51903 and 55788 got a new choice or item; 46041 asks for the axiom of choice; 46095 states Hensel's lemma properly; 48471 dropped a part that has no known answer, and Callisto has no dense core; 55772 asks for the sulfur compound its key names; 24132 says "for every nonzero element".
+- 38507 takes both `3` and `2 and 3`: positrons are products until they annihilate.
+
 `docs/audit/fact-check-2026-12-pending.txt` holds what the first reader found in the next parts (chunks 88–122 as far as read, and 1–4 and 18). Nothing in it is applied: each line needs a second opinion.

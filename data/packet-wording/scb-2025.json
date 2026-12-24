@@ -231,7 +231,7 @@
 "28266":{"al":"Z) Same compound [SO]"},
 "28267":{"al":"46.7 KJ/mol [SO]"},
 "28270":{"al":"162 (ACCEPT: 9pi/10)"},
-"28271":{"al":"4 + 2sqrt(2)"},
+"28271":{"q":"What is the sum of the geometric sequence with first term 2 and third term 1?","al":"4 + 2sqrt(2)"},
 "28274":{"q":"The PQ interval on an ECG is caused by a delay between the depolarization of the atria, and that of the ventricles. What structure within the intraventricular septum is responsible for this delay of about 0.1 seconds in humans?","al":"AV node (ACCEPT: atrioventricular node) [AD]"},
 "28275":{"al":"3 [AD]"},
 "28276":{"al":"W) Zinc [SO]"},

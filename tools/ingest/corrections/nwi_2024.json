@@ -239,7 +239,7 @@
 {"i":22979,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22980,"m":30,"set":{"a.t":"moraines are formed perpendicular to glacial movement while drumlins are formed parallel"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22981,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":22982,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":22982,"m":32,"set":{"q":"Which of the following shapes does the polar graph r=2+2cos(θ) form?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22983,"m":33},
 {"i":22984,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22985,"m":35,"set":{"a.t":"18 hours of darkness with a flash of light at 13 hours, followed by 6 hours of sunlight exposure"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

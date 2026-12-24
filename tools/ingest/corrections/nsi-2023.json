@@ -76,7 +76,7 @@
 {"i":42234,"m":34,"set":{"q":"Which of the following would be the most likely finding in a patient with hyperaldosteronism?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42235,"m":35,"set":{"a.ax":["aqp"]}},
 {"i":42236,"m":36,"set":{"q":"Valley networks on the surface of Mars are thought to have been formed by which of the following?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42237,"m":37,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":42237,"m":37,"set":{"q":"Which of the following is associated with a short gamma-ray burst?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":42239,"m":1,"set":{"a.ax":["Bernoulli's equation","Bernoulli's law","Bernoulli's theorem","bernoulli effect"]}},
 {"i":42238,"m":0,"set":{"q":"Which of the following factors does not affect the flow rate of a fluid through a horizontal pipe?","c.Z":"Mass of the pipe","a.t":"Mass of the pipe"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

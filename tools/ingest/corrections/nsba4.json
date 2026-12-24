@@ -6,7 +6,7 @@
 {"i":72026,"m":3,"set":{"q":"Identify all of the following three vibrational modes in CO2 that are both Raman and IR inactive: 1) Symmetric stretch; 2) Asymmetric stretch; 3) Bending","a.ax":["none","no modes"]}},
 {"i":72027,"m":4},
 {"i":72028,"m":5},
-{"i":72029,"m":6},
+{"i":72029,"m":6,"set":{"q":"Order the following 3 planets in the Solar System by increasing length of their solar day: 1) Jupiter; 2) Venus; 3) Uranus"}},
 {"i":72030,"m":7},
 {"i":72031,"m":8,"set":{"a.t":"0 only","a.ax":["none","none of them"]}},
 {"i":72032,"m":9},

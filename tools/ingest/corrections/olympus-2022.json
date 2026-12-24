@@ -271,7 +271,7 @@
 {"i":24129,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What family of viruses is known to derive their envelope from the host cell’s nuclear envelope, and replicate within the host cell nucleus, leaving small copies of chromosomes that remain latent?","a":true,"a.t":"Herpesviridae","a.ac":["herpesviruses","herpesvirus"],"pg":2},"order":["s","f","qt","n","q","a","pg"]},
 {"i":24130,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":1,"q":"What technique for DNA amplification is a promising alternative to PCR-based diagnostics, because it is carried out in a single tube at a constant temperature?","c":true,"c.W":"Multiplex PCR","c.X":"LAMP","c.Y":"qPCR","c.Z":"RT-PCR","a":true,"a.t":"LAMP","a.l":"X","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":24131,"m":0,"set":{"q":"Find the quadratic with integer coefficients and smallest positive leading coefficient that has the same sum and product of the roots as 4 x^9 − 6 x^6 − 3 x^2 + 1?","a.t":"4x^2 − 1"}},
-{"i":24132,"m":1},
+{"i":24132,"m":1,"set":{"q":"Identify all of the following 3 properties that are true of all fields but not necessarily of all rings: 1) Associativity of multiplication; 2) Commutativity of multiplication; 3) A multiplicative inverse for every nonzero element.","a.t":"2 AND 3"}},
 {"i":24133,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24134,"m":3,"set":{"c.Y":"Treating aniline with excess bromine, followed by acidified sodium nitrite, followed by hypophosphorous acid","a.t":"Treating aniline with excess bromine, followed by acidified sodium nitrite, followed by hypophosphorous acid"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24135,"m":4,"set":{"a.t":"3,1,2"}},

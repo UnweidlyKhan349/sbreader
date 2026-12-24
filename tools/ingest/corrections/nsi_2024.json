@@ -160,7 +160,7 @@
 {"i":22286,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22287,"m":18,"set":{"c.W":"2.5 m/s^2","c.X":"5 m/s^2","c.Y":"10 m/s^2","c.Z":"20 m/s^2","a.t":"2.5 m/s^2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22288,"m":19,"set":{"a.ax":["0.0150"]}},
-{"i":22289,"m":20},
+{"i":22289,"m":20,"set":{"q":"A right triangle is formed when a ladder is leaned against a wall forming an angle, θ, with the ground. Given that the base of the ladder is 6 meters from the wall and the length of the ladder is 10 meters, calculate cot(θ)."}},
 {"i":22290,"m":21,"set":{"a.ax":["least squares","ordinary least squares","OLS"]}},
 {"i":22291,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22292,"m":23,"set":{"s":"chem","a.t":"Expanded polystyrene contains trapped air bubbles that give it lightweight and insulating properties."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

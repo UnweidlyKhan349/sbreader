@@ -105,7 +105,7 @@
 {"i":54783,"m":19},
 {"i":54784,"m":21},
 {"i":54785,"m":22,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":54786,"m":23,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":54786,"m":23,"set":{"s":"ess","a.t":"Gamma ray bursts are very rare and there hasn’t been enough observation done to find one nearby","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":54787,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":54788,"m":25},
 {"i":54789,"m":26,"set":{"q":"Order the following three molecules in order of increasing bond angle: 1) NO2^-, 2) NO2, 3) NO2^+","a.ax":["no2-, no2, no2+"]}},

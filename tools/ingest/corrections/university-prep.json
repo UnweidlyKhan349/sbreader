@@ -30,7 +30,7 @@
 {"i":55427,"m":26,"set":{"a.t":"RIGHT","a.ac":["TOWARD THE PRODUCTS"],"a.ax":["to the right","forward","products"]}},
 {"i":55428,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55429,"m":28},
-{"i":55430,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":55430,"m":29,"set":{"q":"A massive star builds up a core of which element before undergoing core collapse and becoming a supernova?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55431,"m":30},
 {"i":55432,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55433,"m":32},

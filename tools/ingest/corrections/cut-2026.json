@@ -45,7 +45,7 @@
 {"i":37709,"m":42,"set":{"a.ax":["chromatic distortion"]}},
 {"i":37710,"m":43,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":37711,"m":44},
-{"i":37712,"m":45},
+{"i":37712,"m":45,"set":{"q":"What is the sum of the solutions, counted with multiplicity, to the equation x^3 – 5x^2 + 7x – 3 = 0."}},
 {"i":37713,"m":46},
 {"i":37714,"m":47,"set":{"s":"chem"}}],
 [
@@ -218,7 +218,7 @@
 {"i":37876,"m":17,"set":{"q":"A rod with negligible thickness has length 100 centimeters and coefficient of linear expansion of 2 × 10^-3 inverse degree Celsius. Under heat, the rod expands to a length of 150 centimeters. In degrees Celsius, what was the increase in temperature of the rod?"}},
 {"i":37877,"m":18,"set":{"a.t":"2, 1, 3"}},
 {"i":37878,"m":19,"set":{"a.t":"4, 3, 1, 2"}},
-{"i":37879,"m":20},
+{"i":37879,"m":20,"set":{"q":"If 7x = 1 mod 10, what is the smallest possible positive integer value for x?"}},
 {"i":37880,"m":21,"set":{"q":"Let the function f(x) be defined by the equation f(x) = (sin of 3x) divided by x^2. What is the value of f prime of x at x = 1?"}},
 {"i":37881,"m":22,"set":{"s":"chem","a.ax":["quasi-steady-state approximation","pseudo-steady-state approximation"]}},
 {"i":37882,"m":23},
@@ -488,7 +488,7 @@
 {"i":38141,"m":42,"set":{"a.ax":["monsoon winds"]}},
 {"i":38142,"m":43,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":38143,"m":44},
-{"i":38144,"m":45,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":38144,"m":45,"set":{"q":"Which of the following statements is always true of the exponential function f(x) = a^x, where a > 1?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":38145,"m":46,"set":{"s":"math"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":38146,"m":47,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
@@ -586,7 +586,7 @@
 {"i":38237,"m":42},
 {"i":38238,"m":43,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":38239,"m":44},
-{"i":38240,"m":45},
+{"i":38240,"m":45,"set":{"q":"A square of side length 6 is inscribed in a circle. What is the area of the circle?"}},
 {"i":38241,"m":46,"set":{"s":"phys"}},
 {"i":38242,"m":47,"set":{"s":"bio","f":"MC","q":"Researchers at the University of Oxford are studying how mitochondria regulate apoptosis. Release of cytochrome c from mitochondria activates which of the following?","c":true,"c.W":"Caspases","c.X":"Kinases","c.Y":"Phosphatases","c.Z":"Lipases","a.t":"Caspases","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
 [

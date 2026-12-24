@@ -77,7 +77,7 @@
 {"i":122385,"m":23},
 {"i":122386,"m":24,"set":{"a.ax":["disulphide bond"]}},
 {"i":122387,"m":25,"sub":{"a":["t","l"]}},
-{"i":122388,"m":26},
+{"i":122388,"m":26,"set":{"q":"The blue hue of Uranus can be attributed primarily to the absorption of red light by molecules of what hydrocarbon?"}},
 {"i":122389,"m":27},
 {"i":122390,"m":28,"sub":{"a":["t","l"]}},
 {"i":122391,"m":29,"sub":{"a":["t","l"]}},

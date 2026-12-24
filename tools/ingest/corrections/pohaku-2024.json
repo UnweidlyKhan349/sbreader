@@ -34,7 +34,7 @@
 {"i":46793,"m":31},
 {"i":46794,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":46795,"m":33},
-{"i":46796,"m":34,"set":{"s":"ess"}},
+{"i":46796,"m":34,"set":{"s":"ess","a.t":"I AND III"}},
 {"i":46797,"m":35,"set":{"s":"bio"}},
 {"i":46798,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":46799,"m":37,"set":{"q":"What type of macromolecule would allow large, charged, or polar solutes to pass through the plasma membrane?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

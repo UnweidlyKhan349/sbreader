@@ -42,7 +42,7 @@
 {"i":1154,"s":"phys","f":"MC","qt":"tossup","n":21,"q":"Which of the following electrical components converts alternating to direct current?","a":{"t":"Rectifier","l":"X"},"c":{"W":"Transformer","X":"Rectifier","Y":"Capacitor","Z":"Diode"},"pg":8},
 {"i":1155,"s":"phys","f":"SA","qt":"bonus","n":21,"q":"The average DC output voltage of a single-phase half-wave rectifier is equal to the peak AC voltage divided by what constant?","a":{"t":"PI"},"pg":9},
 {"i":1156,"s":"math","f":"SA","qt":"tossup","n":22,"q":"Convert the following polar equation to rectangular coordinates: r = sin(θ)","a":{"t":"x^2 + y^2 = y","ax":["x^2 + y^2 - y = 0","x^2 + (y-1/2)^2 = 1/4"]},"pg":9},
-{"i":1157,"s":"math","f":"SA","qt":"bonus","n":22,"q":"Convert the parametric equation below to polar coordinates. x=t^2 and y=t.","a":{"t":"r sin(θ) = √(r cos(θ))","ax":["r sin^2(θ) = cos(θ)","r = cos(θ)/sin^2(θ)"]},"pg":9},
+{"i":1157,"s":"math","f":"SA","qt":"bonus","n":22,"q":"Convert the parametric equation below to polar coordinates. x=t^2 and y=t.","a":{"t":"r sin^2(θ) = cos(θ)"},"pg":9},
 {"i":1158,"s":"ess","f":"SA","qt":"tossup","n":23,"q":"The Hawaiian islands are almost entirely composed of what rock?","a":{"t":"BASALT","ax":["basaltic lava"]},"pg":9},
 {"i":1159,"s":"ess","f":"SA","qt":"bonus","n":23,"q":"What is the term for a large undersea mountain that does not reach the sea surface?","a":{"t":"SEAMOUNT"},"pg":9},
 {"i":124948,"qt":"bonus","n":24,"s":"chem","f":"MC","q":"For which of the following titrations will phenolphthalein be an appropriate choice of indicator?","c":{"W":"HCl and NH3","X":"NaOH and acetic acid","Y":"HCl and sodium acetate","Z":"NH3 and H2SO4"},"a":{"t":"NaOH and acetic acid","l":"X"}}]},
@@ -431,7 +431,7 @@
 {"i":1517,"s":"phys","f":"SA","qt":"tossup","n":3,"q":"This expression of quantum mechanics was devised between 1925 and 1927 by Niels Bohr and Werner Heisenberg. What is the term for this interpretation, named after the Danish city in which it was developed?","a":{"t":"COPENHAGEN INTERPRETATION"},"pg":3},
 {"i":1518,"s":"phys","f":"SA","qt":"bonus","n":3,"q":"What is the quantum analogue of Newton’s second law?","a":{"t":"SCHRÖDINGER EQUATION"},"pg":3},
 {"i":1519,"s":"math","f":"SA","qt":"tossup","n":4,"q":"What are the period and phase shift respectively of y = 2sin(πx − 1) + 7?","a":{"t":"2; 1/π","ax":["period 2 phase shift 1/pi"]},"pg":3},
-{"i":1520,"s":"math","f":"SA","qt":"bonus","n":4,"q":"Sum the infinite geometric series with first term 1 and third term 0.5. Give your answer in simplified radical form.","a":{"t":"2 + √2"},"pg":3},
+{"i":1520,"s":"math","f":"SA","qt":"bonus","n":4,"q":"Sum the infinite geometric series with first term 1, third term 0.5, and a positive common ratio. Give your answer in simplified radical form.","a":{"t":"2 + √2"},"pg":3},
 {"i":1521,"s":"ess","f":"SA","qt":"tossup","n":5,"q":"What gemstone is made entirely out of microscopic glass spheres arranged like a crystal lattice?","a":{"t":"OPAL"},"pg":3},
 {"i":1522,"s":"ess","f":"SA","qt":"bonus","n":5,"q":"The mineral corundum has a hardness of 9 on the Mohs scale, and is relatively common in its pure form. When impurities appear in corundum, which two gemstones can it be recognized as?","a":{"t":"RUBY AND SAPPHIRE"},"pg":3},
 {"i":1523,"s":"chem","f":"SA","qt":"tossup","n":6,"q":"Scientists at Argonne National Laboratory are using what technique, which involves exciting electron spins, to study substances containing unpaired electron spins?","a":{"t":"Electron Paramagnetic Resonance Spectroscopy","ac":["EPR","electron spin resonance","ESR"]},"pg":4},
@@ -702,7 +702,7 @@
 {"i":1765,"s":"phys","f":"SA","qt":"tossup","n":21,"q":"What is the rotational equivalent of mass?","a":{"t":"MOMENT OF INERTIA","ax":["rotational inertia"]},"pg":9},
 {"i":1766,"s":"phys","f":"MC","qt":"bonus","n":21,"q":"What is the term for the root mean square distance of the object's parts from its center of mass?","a":{"t":"Radius of Gyration","l":"X"},"c":{"W":"Centroidal Axis","X":"Radius of Gyration","Y":"Gyration Tensor","Z":"Moment of Area"},"pg":9},
 {"i":1767,"s":"math","f":"SA","qt":"tossup","n":22,"q":"Convert 300 degrees to radians.","a":{"t":"5*π/3"},"pg":9},
-{"i":1768,"s":"math","f":"SA","qt":"bonus","n":22,"q":"In a circle of area 16, what is the degree measure in radians of a sector of area 10?","a":{"t":"5π/4"},"pg":9},
+{"i":1768,"s":"math","f":"SA","qt":"bonus","n":22,"q":"In a circle of area 16, what is the measure in radians of the central angle of a sector of area 10?","a":{"t":"5π/4"},"pg":9},
 {"i":1769,"s":"ess","f":"MC","qt":"tossup","n":23,"q":"What is the term for the outburst of light seen when two stars hit each other and combine into a new star, throwing a lot of gas into space?","a":{"t":"Red nova","l":"Z"},"c":{"W":"Type III supernova","X":"Stellar merger","Y":"Binary eruption","Z":"Red nova"},"pg":9},
 {"i":1770,"s":"ess","f":"SA","qt":"bonus","n":23,"q":"After a red nova, what is the term for the single star that is left behind?","a":{"t":"BLUE STRAGGLER","ax":["blue straggler star"]},"pg":10}]},
 {"rl":"Copy of Copy of RR—3","r":3,"u":"https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20RR%E2%80%943.pdf","q":[
@@ -800,5 +800,5 @@
 {"i":1858,"s":"ess","f":"SA","qt":"tossup","n":23,"q":"What is the term for a mountain that is formed by the glacial weathering of the rocks around it?","a":{"t":"HORN","ax":["glacial horn","pyramidal peak","horn peak"]},"pg":10},
 {"i":1859,"s":"ess","f":"SA","qt":"bonus","n":23,"q":"What type of moraine was deposited at the terminus of a glacier?","a":{"t":"END MORAINE","ac":["terminal moraine"]},"pg":11}]},
 {"rl":"Copy of Copy of DE—8","r":8,"u":"https://lebot.djiang.xyz/packets/BASIS%20Peoria%20Rounds/Copy%20of%20Copy%20of%20DE%E2%80%948.pdf","q":[
-{"i":1432,"s":"math","f":"SA","qt":"bonus","n":4,"q":"Use Bayes Theorem to answer the following scenario. The Art Competition has entries from three painters: Pam, Pia and Pablo. Pam put in 15 paintings, 4% of her works have won First Prize. Pia put in 5 paintings, 6% of her works have won First Prize. Pablo put in 10 paintings, 3% of his works have won First Prize. What is the chance that Pam wins first place?","a":{"t":"50%"},"pg":3}]}
+{"i":1432,"s":"math","f":"SA","qt":"bonus","n":4,"q":"Use Bayes Theorem to answer the following scenario. The Art Competition has entries from three painters: Pam, Pia and Pablo. Pam put in 15 paintings, 4% of her works have won First Prize. Pia put in 5 paintings, 6% of her works have won First Prize. Pablo put in 10 paintings, 3% of his works have won First Prize. What is the chance that a painting that won First Prize is Pam's?","a":{"t":"50%"},"pg":3}]}
 ]

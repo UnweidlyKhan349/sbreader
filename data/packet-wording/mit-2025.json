@@ -133,6 +133,7 @@
 "17166":{"al":"W) A STUDENT SEATED IN A CLASSROOM"},
 "17170":{"q":"Smoltification (read: smolt-ification) in salmon, which is the physiological adaptation to living in salty water, is induced by the release of what hormone, which is also produced by the zona fasciculata (read: zona-fas-ick-you-laat-ah) in humans?"},
 "17171":{"q":"You are investigating different structures cells form during cytokinesis. You have stained cells undergoing cytokinesis with DAPI (read: dap-ee) and an antibody against tubulin. Which of the following groups of organisms would be distinguishable from charophytes? 1) Chlorophytes; 2) Land plants; 3) Red algae."},
+"17173":{"q":"Researchers at the Coley Group used machine learning to identify top-performing compounds from chemical libraries. Identify all of the following three assumptions that must have been made for the researchers to use an ordinary least squares model: 1) Regressors and errors are uncorrelated; 2) Regressors are independent; 3) The variance of each error term is identical."},
 "17178":{"q":"A 0.1 molar solution containing which of the following anions could be used to qualitatively separate a solution containing barium (II) and lead (II) ions?","al":"X) HYDROXIDE"},
 "17180":{"q":"Researchers in the Shalek Lab are using ATAC-seq (read: attack- seek) to study how stress alters transcriptional cell states in the liver. Which enzyme used in ATAC-seq isolates open chromatin and inserts sequencing adaptors, and is derived from mobile genetic elements?"},
 "17181":{"al":"Z) GLOBALLY MINIMIZING FUNCTIONS"},
