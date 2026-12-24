@@ -30,6 +30,24 @@ addEventListener('load', function () {
 });
 ` : '';
 
+// With SB_BRIDGE, every page asks this machine what to do next, does it and
+// says what came of it (browsers.js, bridged), so no driver has to be
+// attached to the phone's browser.
+const BRIDGE_PORT = 9002;
+const BRIDGE = () => (process.env.SB_BRIDGE ? `
+(function () {
+  if (window.__noBridge) return; // (the second player's page)
+  var me = Math.random().toString(36).slice(2) + Date.now();
+  function ask(done) {
+    fetch('http://127.0.0.1:${BRIDGE_PORT}/?me=' + me + '&url=' + encodeURIComponent(location.href), { method: 'POST', body: done || '' }).then(function (r) { return r.json(); }).then(function (m) {
+      if (!m.id) { ask(); return; }
+      Promise.resolve().then(function () { return (0, eval)('(' + m.fn + ')').apply(null, m.args); }).then(function (v) { ask(JSON.stringify({ id: m.id, value: v })); }, function (e) { ask(JSON.stringify({ id: m.id, error: String((e && e.message) || e) })); });
+    }, function () { setTimeout(function () { ask(done); }, 300); });
+  }
+  ask();
+})();
+` : '');
+
 function copySite() {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sbreader-phones-'));
   for (const f of fs.readdirSync(ROOT)) {
@@ -46,10 +64,10 @@ addEventListener('unhandledrejection', (e) => __errors.push('promise: ' + (e.rea
 // every direct link the page tries, so a room that doesn't open can say why
 window.__links = [];
 if (window.RTCPeerConnection) window.RTCPeerConnection = new Proxy(RTCPeerConnection, { construct(C, a) { const pc = new C(...a); __links.push(pc); return pc; } });
-${REPORT}</script>`));
+${REPORT}${BRIDGE()}</script>`));
   }
   // an empty page with one button: taps that fail here too are the test's fault
-  fs.writeFileSync(path.join(dir, 'tap-test.html'), '<!DOCTYPE html><meta name="viewport" content="width=device-width, initial-scale=1"><button id="bare" style="margin:100px;font-size:20px">Tap</button>');
+  fs.writeFileSync(path.join(dir, 'tap-test.html'), '<!DOCTYPE html><meta name="viewport" content="width=device-width, initial-scale=1"><script>window.__errors = [];' + BRIDGE() + '</script><button id="bare" style="margin:100px;font-size:20px">Tap</button>');
   change('js/config.js', (s) => s.replace(/supabaseUrl: '[^']*'/, "supabaseUrl: ''"));
   change('js/peer.js', (s) => s.replace(/\{ debug: 0, config: ICE_CONFIG \}/g, `{ debug: 0, config: ICE_CONFIG, host: '127.0.0.1', port: ${PEER_PORT}, path: '/', secure: false }`));
   if (/supabase\.co/.test(fs.readFileSync(path.join(dir, 'js/config.js'), 'utf8').replace(/^\s*\/\/.*$/gm, ''))) throw new Error('the copy still names the real Supabase project');
@@ -63,4 +81,4 @@ async function startSite() {
   return { url: server.url, port: Number(new URL(server.url).port), peerPort: PEER_PORT };
 }
 
-module.exports = { startSite, PEER_PORT, REPORT_PORT };
+module.exports = { startSite, PEER_PORT, REPORT_PORT, BRIDGE_PORT };

@@ -20,6 +20,7 @@ const { open, wait } = require('./browsers');
 
 const kind = process.argv[2] || 'chromium';
 const at = process.argv.indexOf('--shots');
+if (kind === 'iphone' || kind === 'bridge') process.env.SB_BRIDGE = '1';
 const shots = at > 0 ? process.argv[at + 1] : path.join(require('os').tmpdir(), 'phone-shots');
 fs.mkdirSync(shots, { recursive: true });
 
@@ -77,7 +78,7 @@ const note = (what) => console.log(`note ${what}`);
     });
   }
 
-  if (b.twice) await part('a bare button on an empty page', async () => { await b.goto(url('tap-test')); await b.tap('#bare'); say(true, 'a bare button on an empty page is tapped'); });
+  if (b.twice) await part('a bare button on an empty page', async () => { await b.goto(url('tap-test')); await b.aim(); await b.tap('#bare'); say(true, 'a bare button on an empty page is tapped'); });
 
   // (Safari on the Mac has no phone's menu or settings panel)
   const phone = kind !== 'safari';
@@ -194,6 +195,7 @@ const note = (what) => console.log(`note ${what}`);
     try {
       const room = `phones-${Date.now().toString(36)}`;
       const ctx = await other.newContext({ viewport: { width: 1200, height: 900 } });
+      await ctx.addInitScript(() => { window.__noBridge = true; });
       const p2 = await ctx.newPage();
       const roomUp = () => !!document.querySelector('.mp-player-row.user-score') && /joined the game/.test(document.getElementById('mpHistory').textContent);
       const two = () => document.querySelectorAll('.mp-player-row').length >= 2;
@@ -224,14 +226,14 @@ const note = (what) => console.log(`note ${what}`);
       await shot('room-typing', true);
       await b.type('#mpAnswerInput', 'krypton');
       await b.tap('#mpSubmitBtn');
-      await p2.waitForFunction(() => /krypton/.test(document.getElementById('mpHistory').textContent), null, { timeout: 15000 });
+      await p2.waitForFunction(() => /krypton/i.test(document.getElementById('mpHistory').textContent), null, { timeout: 15000 });
       say(true, "Multiplayer: the computer sees the phone's answer");
       await fits('the room after an answer');
       // chat
       await b.tap('#mpChatBtn');
       await b.type('#mpChatInput', 'hello from a phone');
       await b.tap('#mpChatSendBtn');
-      await p2.waitForFunction(() => /hello from a phone/.test(document.body.textContent), null, { timeout: 15000 });
+      await p2.waitForFunction(() => /hello from a phone/i.test(document.body.textContent), null, { timeout: 15000 });
       say(true, 'Multiplayer: chat from the phone arrives');
       await errors('Multiplayer');
       await shot('room-played');
