@@ -792,3 +792,5 @@ html.mp-direct #lobbyScreen { display: none !important; }
 /* On an iPhone two quick taps on a button (Next, Next) zoomed the page in.
    Pinching still zooms. */
 a, button, label, select, summary, .btn, input[type="checkbox"], input[type="radio"] { touch-action: manipulation; }
+/* Nor does holding a button down select the text around it. */
+.btn, .navbar-toggler { -webkit-user-select: none; user-select: none; }
