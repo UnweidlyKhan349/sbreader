@@ -67,7 +67,7 @@ if (window.RTCPeerConnection) window.RTCPeerConnection = new Proxy(RTCPeerConnec
 ${REPORT}${BRIDGE()}</script>`));
   }
   // an empty page with one button: taps that fail here too are the test's fault
-  fs.writeFileSync(path.join(dir, 'tap-test.html'), '<!DOCTYPE html><meta name="viewport" content="width=device-width, initial-scale=1"><script>window.__errors = [];' + BRIDGE() + '</script><button id="bare" style="margin:100px;font-size:20px">Tap</button>');
+  fs.writeFileSync(path.join(dir, 'tap-test.html'), '<!DOCTYPE html><meta name="viewport" content="width=device-width, initial-scale=1"><script>window.__errors = [];' + BRIDGE() + '</script><div id="field" onclick="" style="position:fixed;inset:0;background:#eee"></div><button id="bare" style="position:fixed;left:100px;top:150px;font-size:20px;padding:20px">Tap</button>');
   change('js/config.js', (s) => s.replace(/supabaseUrl: '[^']*'/, "supabaseUrl: ''"));
   change('js/peer.js', (s) => s.replace(/\{ debug: 0, config: ICE_CONFIG \}/g, `{ debug: 0, config: ICE_CONFIG, host: '127.0.0.1', port: ${PEER_PORT}, path: '/', secure: false }`));
   if (/supabase\.co/.test(fs.readFileSync(path.join(dir, 'js/config.js'), 'utf8').replace(/^\s*\/\/.*$/gm, ''))) throw new Error('the copy still names the real Supabase project');
