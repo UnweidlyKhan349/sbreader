@@ -1790,6 +1790,27 @@
     const u = SBData.packetSourceUrl(packet);
     return u ? `<p class="set-source"><a href="${escapeHtml(u)}" target="_blank" rel="noopener">Source packet</a></p>` : '';
   };
+  // A set's row on the Set List (set-list.html, and the copy with every set
+  // already in it that tools/build-pages.js makes). Its name opens its own
+  // page, sets/<slug>/, as on QB Reader. `locale` is for the build; the page
+  // uses the browser's.
+  const SET_KINDS = { tournament: 'Tournament', practice: 'Practice set', other: 'Other competition' };
+  const SET_LEVELS = { hs: ['High School', 'HS'], ms: ['Middle School', 'MS'] };
+  SBData.setListRowHTML = function (t, locale) {
+    let date = '';
+    if (t.date) {
+      const [y, m] = t.date.split('-').map(Number);
+      date = m ? new Date(y, m - 1, 1).toLocaleDateString(locale, { year: 'numeric', month: 'short' }) : String(y);
+    }
+    // (on a phone, "HS" or "MS")
+    const lv = SET_LEVELS[t.level];
+    const level = lv ? `<span class="d-none d-sm-inline">${lv[0]}</span><span class="d-sm-none">${lv[1]}</span>` : escapeHtml(t.level || '');
+    // every question the packets have, played or not (meta.json `all`)
+    const all = t.all || t;
+    const counts = [all.packets, all.tossups, all.bonuses].map((n) => (n == null ? '-' : n.toLocaleString(locale)));
+    return '<tr>' + [`<a href="sets/${encodeURIComponent(t.slug)}/">${escapeHtml(t.name)}</a>`, SET_KINDS[t.kind] || '', level, escapeHtml(date), ...counts].map((c) => `<td>${c}</td>`).join('') + '</tr>';
+  };
+
   // The line under a set page's heading: "Source packets" (the whole
   // tournament), or failing that "Source packets: 1 2 3 …" (each packet's).
   SBData.tournamentSourceHTML = function (t, packets) {

@@ -20,10 +20,11 @@
 // locally, by the test server), and then read the set and packet from the
 // address.
 // Each set and packet has only that one address (since December 7, 2026):
-// the old ones, set?set=<slug> and packet?set=<slug>&packet=<N>, go on to it.
+// the old ones, set?set=<slug> and packet?set=<slug>&packet=<N>, go on to it,
+// from a script at the top of set.html and packet.html (since December 24,
+// 2026; from here before, once the page had loaded and been counted).
 (function () {
   const { escapeHtml } = SBData;
-  const params = new URLSearchParams(location.search);
   const root = document.getElementById('setPage');
   const isPacket = document.body.dataset.page === 'packet';
   const where = location.pathname.match(/\/sets\/([^/]+)\/(?:(\d+)(?:\.html)?|index\.html)?$/);
@@ -31,12 +32,7 @@
   const packetNum = parseInt(root.dataset.packet || (where && where[2]), 10);
   const setHref = (s) => `sets/${encodeURIComponent(s)}/`;
   const packetHref = (s, n) => `sets/${encodeURIComponent(s)}/${n}`;
-  if (!slug) {
-    const old = params.get('set');
-    const n = parseInt(params.get('packet'), 10);
-    location.replace(!old ? 'set-list' : isPacket && n > 0 ? packetHref(old, n) : setHref(old));
-    return;
-  }
+  if (!slug) return; // an old address, already going on to the page's own
   // The deployed page comes with its content (tools/build-pages.js). When
   // something can't be downloaded, that stays as it is, rather than an error
   // or the bank's wording in its place (since December 22, 2026).
