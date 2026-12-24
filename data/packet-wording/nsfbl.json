@@ -131,7 +131,7 @@
 "41975":{"al":"X) THE FUNDAMENTAL NICHES ARE GREATER FOR BOTH SPECIES"},
 "41978":{"al":"Z) THE REACTION SHIFTS TO THE RIGHT, TURNING COLORLESS"},
 "41979":{"al":"W) BOLTZMANN CONSTANT"},
-"41985":{"al":"X) SODIUM-COOLED FAST REACTOR"},
+"41985":{"c":{"W":"Breeder reactor","X":"Sodium-cooled fast reactor","Y":"Molten-salt reactor","Z":"Fast neutron reactor"},"al":"X) SODIUM-COOLED FAST REACTOR"},
 "41994":{"q":"If f is a continuous function such that the definite integral from 4 to 12 of f of x dx equals 16, what is the average value of f on the closed interval from 4 to 12?"},
 "42001":{"q":"Researchers at Argonne National Labs visualized the fracture of bones with a dynamic load at a quasi-static loading rate on different bones of the human body. One of their findings found that cortical bone fractures at higher rates than what other type of bone, characterized by a namesake web of connective tissue? NFSBL ROUND 6"},
 "42002":{"al":"ANISOTROPY (DO NOT ACCEPT: ISOTROPY)"},

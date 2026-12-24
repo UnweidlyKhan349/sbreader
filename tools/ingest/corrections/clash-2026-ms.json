@@ -262,7 +262,7 @@
 {"i":46629,"m":39},
 {"i":46630,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":21,"q":"Through which of the following pathways do echinoderms operate their tube feet?","c":true,"c.W":"Electrochemical signals","c.X":"Suction","c.Y":"Hydraulic pressure","c.Z":"Rotary muscles","a":true,"a.t":"Hydraulic pressure","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":46631,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":21,"q":"What line on a binary phase diagram indicates the temperature below which the mixture is entirely solid?","a":true,"a.t":"Solidus"},"order":["s","f","qt","n","q","a"]},
-{"i":46632,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":21,"q":"Thin layer chromatography often uses a mobile phase in the form of a gel. This gel has a formula most similar to which of the following minerals?","c":true,"c.W":"Rhodochrosite","c.X":"Malachite","c.Y":"Quartz","c.Z":"Garnet","a":true,"a.t":"Quartz","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
+{"i":46632,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":21,"q":"Thin layer chromatography often uses a stationary phase in the form of a gel. This gel has a formula most similar to which of the following minerals?","c":true,"c.W":"Rhodochrosite","c.X":"Malachite","c.Y":"Quartz","c.Z":"Garnet","a":true,"a.t":"Quartz","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":46633,"m":0,"set":{"a.ax":["doubles","2x","twice"]}},
 {"i":46634,"m":1},

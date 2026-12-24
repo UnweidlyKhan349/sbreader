@@ -343,7 +343,7 @@
 "39183":{"al":"-46 [LW]"},
 "39184":{"al":"X"},
 "39186":{"al":"W"},
-"39187":{"al":"Perceptron [FR]"},
+"39187":{"q":"All neural networks, like the one the Yim Lab is training, can be also called MLPs. Named by Frank Rosenblatt in 1958, what is the simplest type of artificial neural network that functions as a linear classifier for binary predictions, and stands for the P in \"MLP\"?","al":"Perceptron [FR]"},
 "39188":{"q":"Scientists in the Mignot Lab at Stanford's Center for Sleep Sciences and Medicine established that Narcolepsy Type 1 is primarily characterized by the autoimmune destruction of orexin-producing neurons. However, narcolepsy patients falling asleep is directly driven by a different biochemical pathway. During prolonged wakefulness, the continuous breakdown of ATP leads to the extracellular accumulation of what specific hormone in the basal forebrain, which binds to receptors to inhibit wake-promoting neurons and is the primary target antagonized by caffeine?","al":"Adenosine (DO NOT ACCEPT: Adenine) [FR]"},
 "39189":{"al":"U-Net [FR]"},
 "39190":{"al":"pressure and volume [SS] [gases]"},

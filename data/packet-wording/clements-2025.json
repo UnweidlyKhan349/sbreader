@@ -49,6 +49,7 @@
 "38400":{"c":{"W":"1 normal mode, sqrt(15) radians/sec","X":"2 normal modes, sqrt(15) radians/sec and sqrt(30) radians/sec","Y":"3 normal modes, sqrt(15) radians/sec, sqrt(30) radians/sec, and sqrt(45) radians/sec","Z":"2 normal modes, sqrt(15) radians/sec and sqrt(45) radians/sec"},"al":"Z) 2 NORMAL MODES, SQRT(15) RADIANS/SEC AND SQRT(45) RADIANS/SEC"},
 "38402":{"q":"Dale is investigating the properties of dihedral groups. For which of the following values of n is there an abelian (uh-bee-lee-in) dihedral group with order n?"},
 "38403":{"al":"Z) CONVECTION, RADIATION"},
+"38406":{"q":"Scientists at Lawrence Berkeley Laboratory are studying hash-extension attacks. In hash-extension attacks, data is padded onto the end of the input in order to generate the same output hash with a different input. By name or number, identify all of the following hash algorithms that have public hash extension attacks: 1) MD5; 2) SHA-1; 3) SHA-256."},
 "38407":{"al":"Y) MEASLES"},
 "38410":{"q":"The mechanism of acid-catalyzed hydration happens in an equilibrium between which two types of functional groups, and which is usually favored?"},
 "38411":{"al":"Z) TOWARD THE BOTTOM OF THE PAGE"},

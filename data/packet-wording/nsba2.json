@@ -66,7 +66,7 @@
 "21914":{"al":"X) INCREASED SPEED, DECREASED PRESSURE"},
 "21915":{"al":"Z) 26 [JH]"},
 "21916":{"al":"W) GRAM-POSITIVE BACTERIA [VS]"},
-"21918":{"al":"X) COPPER"},
+"21918":{"q":"David then further takes his nitric acid solution and attempts to oxidize some metals with it. David has a stubborn metal that he notices is resistant to oxidation with hydrochloric acid and sulfuric acid, but the metal suddenly starts to fume when he drips nitric acid onto it. Which of the following is most likely to be the identity of this stubborn metal?","al":"X) COPPER"},
 "21919":{"al":"Registers [CH]"},
 "21920":{"c":{"W":"Priority queues can be implemented using heaps.","X":"If two elements have equal priorities, they are listed by the order of the queue","Y":"The peek operation is constant time","Z":"The search operation is logarithmic time"},"al":"Z) The search operation is logarithmic time [DJ, DSA]"},
 "21921":{"al":"GRAVITATIONAL LENSING [PB]"},

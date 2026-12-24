@@ -591,7 +591,7 @@
 {"i":45751,"m":24},
 {"i":45752,"m":25,"set":{"q":"By name or number, identify all of the following 3 gymnosperm phyla that produce flagellated sperm: 1. Gnetophyta 2. Cycadophyta 3. Ginkgophyta","a.ax":["cycads and ginkgo"]}},
 {"i":45753,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":86978,"m":27,"set":{"a.t":"8/(27R)"}},
+{"i":86978,"m":27,"set":{"q":"The critical temperature for a van der Waals gas can be expressed using the van der Waals a and b parameters, along with the ideal gas constant. If the van der Waals a and b parameters for a certain gas are both 1, then in terms of the ideal gas constant, what is the critical temperature of this gas?","a.t":"8/(27R)"}},
 {"i":45754,"m":28,"set":{"a.ax":["god rays"]}},
 {"i":45755,"m":29,"set":{"q":"By name or number, order the following 3 lakes in terms of increasing vertical stratification: 1. Monomictic 2. Dimictic 3. Holomictic"}},
 {"i":86979,"m":30,"set":{"q":"Find the unordered pair of positive integers (x, y) that satisfies x^2 + xy + y^2 = 7^2."}},

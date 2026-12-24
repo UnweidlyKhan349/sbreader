@@ -179,7 +179,7 @@ const { questions } = loadCorpus();
 const short = questions.filter((q) => q.format !== 'MC' && !q.choices);
 // The rankings whose items tie or whose sources differ (see
 // docs/data-history.md): both orders are right.
-const TWO_ORDERS = new Set(['127329', '24468', '12677', '45017', '45623', '51846', '52004']);
+const TWO_ORDERS = new Set(['127329', '21428', '26706', '28258', '24468', '12677', '45017', '45623', '51846', '52004']);
 
 test('no accept of a numbered question names other items than its key', () => {
   const bad = [];

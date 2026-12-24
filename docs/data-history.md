@@ -972,3 +972,12 @@ The owner, after `Curie`: "are there questions where part of the full answer obv
 - **Both orders right**: 12677, 45017, 45623, 51846 and 52004 rank things that tie or whose published values differ, so either order is taken (`TWO_ORDERS` in `tests/no-false-positives.test.js`).
 - Chunks 1–4 and 18 have been read once; their second opinions are still to be done.
 
+**Part 2** (about 10,500 questions: the rest of the team-written chemistry, energy, and most of Earth and space): 418 questions changed, none left out (`docs/audit/fact-check-2026-12-part2.txt`).
+- **62 new keys**, for example 1749 (hydroelectric plants, not solar thermal ones, turn a turbine without steam), 11290 (the geotherm first flattens in the asthenosphere, not at the Moho), 85912 (a smaller volume, not a lower pressure, darkens NO2), 1348, 5420, 20961, 31675.
+- **About 345 questions reworded**: brown dwarfs are under 0.08 solar masses, not 0.8 (2813); the Younger Dryas was 12,900 years ago, not 15,000 (6033); Curie didn't discover radioactivity (53431); S waves do cross the inner core (29074).
+- **33 further answers taken.**
+- **Decided by hand**, where no choice or more than one was right: a choice replaced in 20944, 20068, 28033, 41985 and 69460; 31466's Princeton device is a tokamak; 32985 asks for stars of type DB; 55012 gives the conversion it needs and its key is 1300; 85119 compares two values of b instead of the virial series; 52250 names a 1 gigabit line (10^8 bytes per second); 7937 asks for the order in Bowen's series, which is what its key gives; 55978 lost a stray "ln".
+- **Both orders right**: 21428, 26706 and 28258 (also in `TWO_ORDERS`).
+- 68267 keeps its key: the second reader's further answer wasn't as right.
+
+`docs/audit/fact-check-2026-12-pending.txt` holds what the first reader found in the next parts (chunks 88–122 as far as read, and 1–4 and 18). Nothing in it is applied: each line needs a second opinion.

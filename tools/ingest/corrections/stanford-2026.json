@@ -358,7 +358,7 @@
 {"i":42754,"m":24,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68870,"m":25,"set":{"s":"phys","q":"Scientists at Stanford’s Leinweber Institute for Theoretical Physics are studying the properties of Wigner crystals. Wigner crystals form from a gas composed of what substance?","a.ax":["an electron gas","e-"]}},
 {"i":42756,"m":26},
-{"i":68871,"m":27,"set":{"q":"In the absence of a catalyst, step-growth polyesterification is self-catalyzed by carboxylic acids and follows third-order kinetics with respect to monomer concentration. At long reaction times, the fraction of monomers that have reacted is proportional to time raised to what power?","a.t":"1/2"}},
+{"i":68871,"m":27,"set":{"q":"In the absence of a catalyst, step-growth polyesterification is self-catalyzed by carboxylic acids and follows third-order kinetics with respect to monomer concentration. At long reaction times, the number-average degree of polymerization is proportional to time raised to what power?","a.t":"1/2"}},
 {"i":42758,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42759,"m":29,"set":{"q":"On a standard upper-air trough in the Northern Hemisphere, order the following three locations in order of decreasing magnitude of lower-level convergence: 1) The trough axis; 2) The region downstream of the trough axis; 3) The region upstream of the trough axis."}},
 {"i":42760,"m":30},

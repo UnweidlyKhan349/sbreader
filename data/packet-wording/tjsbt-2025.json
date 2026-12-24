@@ -197,6 +197,7 @@
 "86971":{"al":"−π/2"},
 "86973":{"al":"X)"},
 "86975":{"q":"Let f(x) = 1/(2 + x). What is the coefficient of the x^3 in the Taylor expansion for f about x = 0?"},
+"86978":{"q":"The critical temperature for an ideal gas can be expressed using the van der Waals a and b parameters, along with the ideal gas constant. If the van der Waals a and b parameters for a certain ideal gas are both 1, then in terms of the ideal gas constant, what is the critical temperature of this gas?"},
 "86979":{"al":"(5, 3) (accept: (3, 5))"},
 "86983":{"q":"What is the least constant C such that the sum from k = 1 to infinity of (2k choose k) times C^k (read as: the sum from k equals 1 to infinity of 2k choose k times C to the power of k) diverges?"},
 "86984":{"al":"Z)"},
