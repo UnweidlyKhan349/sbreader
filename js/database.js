@@ -68,6 +68,8 @@
   // Set once the whole bank is in and the filters are wired: until then the
   // sliders' setup doesn't filter the bank (once per slider) for nothing.
   let ready = false;
+  // Set once the filters are wired, before the bank is in.
+  let wired = false;
 
   // Opened with no filters in the address, the first page is the newest
   // tournaments' first questions: it's shown as soon as those files are in,
@@ -86,11 +88,15 @@
     resultsEl.replaceChildren(...items.map(renderCard));
   }
 
+  // The filters are drawn and work as soon as the list of tournaments
+  // (meta.json, a few KB) is in, before the bank: until December 24, 2026
+  // they waited for it, and the results jumped down when they appeared. Until
+  // meta.json arrives the page has the same boxes, switched off
+  // (database.html), and the tournaments' button.
   function init() {
-    SBData.loadMeta().then(preview).catch(() => {});
+    SBData.enhanceMultiSelect(document.getElementById('tournamentSelect'));
     window.addEventListener('sb-bank-part', preview);
-    SBData.load().then(() => {
-      window.removeEventListener('sb-bank-part', preview);
+    const metaReady = SBData.loadMeta().then(() => {
       subjectItems = SBData.meta.subjects.map((s) => ({ value: s.key, label: s.label, subjectAttr: s.key }));
       buildChips(document.getElementById('subjectChips'), subjectItems, 'subjects', (i) => i.label);
 
@@ -143,12 +149,12 @@
         opt.textContent = `${t.name} (${t.count})`;
         tSelect.appendChild(opt);
       });
+      tSelect.refreshCustomDropdown();
       tSelect.addEventListener('change', () => {
         state.tournaments = new Set(tSelect.getMultiValues());
         state.page = 1;
         render();
       });
-      SBData.enhanceMultiSelect(tSelect);
 
       const searchBox = document.getElementById('searchBox');
       const runSearch = () => {
@@ -220,7 +226,12 @@
       applyAddress();
       // Back and Forward go through the searches made.
       window.addEventListener('popstate', () => { applyAddress(); historyMode = 'none'; render(); });
-
+      syncChipVisuals();
+      wired = true;
+      preview();
+    });
+    Promise.all([metaReady, SBData.load()]).then(() => {
+      window.removeEventListener('sb-bank-part', preview);
       // (Anything typed or picked meanwhile is in `state` by then.)
       return (state.search && !state.exactAnswer ? SBData.searchReady(state.searchType) : Promise.resolve()).then(() => {
         ready = true;
@@ -353,8 +364,18 @@
   }
 
   function render() {
-    if (!ready || applying) return;
+    if (applying) return;
     syncChipVisuals();
+    if (!ready) {
+      // A filter used before the bank is in: the first questions on show
+      // don't follow it, so they go, and the results come with the bank.
+      if (wired) {
+        previewed = true;
+        document.getElementById('results').replaceChildren();
+        document.getElementById('resultCount').textContent = 'Loading…';
+      }
+      return;
+    }
     if (roundSliderApi) {
       const moved = roundSliderApi.setMax(SBData.maxRoundFor(state.tournaments));
       if (moved) state.roundRange = moved;

@@ -534,6 +534,7 @@
     const meNow = game.players.find((p) => p.id === myState.myId);
     const nameBox = document.getElementById('mpUsername');
     if (meNow && nameBox && document.activeElement !== nameBox && nameBox.value !== meNow.name) nameBox.value = meNow.name;
+    SBPlay.setClearStats(document.getElementById('mpClearStats'), !!meNow && ['score', 'correct', 'incorrect', 'negs'].some((k) => meNow[k]));
     // Keep a player's Votekick menu open across repaints.
     const openMenu = container.querySelector('.dropdown-menu.show');
     const openMenuKey = openMenu ? openMenu.closest('[data-key]').dataset.key : null;
@@ -4216,6 +4217,7 @@
   }
 
   function doClearStats() {
+    if (document.getElementById('mpClearStats').classList.contains('disabled')) return;
     if (myState.role === 'host') hostClearStats(myState.myId);
     else if (client) client.send({ type: 'clearStats' });
   }

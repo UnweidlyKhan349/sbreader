@@ -571,3 +571,9 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Set List: the sets are in the page as it arrives, so they show at once and search engines can follow their links; before, a script added them.
 - The old set?set=… and packet?set=… addresses go on to the page's own address before anything else loads. It's quicker, and Google Analytics counts the visit once instead of twice.
 - Multiplayer: another player's ▾ arrow shows its rounded outline when you point at it too, not only while it's pressed or its menu is open.
+- Play and Multiplayer: Clear stats is faded and off while there's nothing to clear.
+- The tournaments' dropdown (Play, Multiplayer, Database): its label and its arrow are both outlined while it's pressed or open. The list no longer changes width or jumps sideways as you search it, stays inside the screen on small phones, and stops above the Next and Buzz buttons instead of going under them.
+- Database: the tournaments' dropdown is narrower, and the Years and Rounds sliders are longer. The filters no longer pop in and push the results down while the page loads, and they work before the questions have all arrived.
+- Play: with no starred questions, or settings that match nothing, Next is off instead of giving a browser alert, and Starred Questions has a link to go and play random ones.
+- Links to isobowl.com open the packet itself (a set's link, the tournament's list of packets). isobowl.com had changed its addresses, and the old ones showed only the tournament's results.
+- On a phone, a long answer uses the whole width, with Stats and Report under it, and a set's table has short headings (TUs, Bonuses).

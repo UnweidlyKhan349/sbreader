@@ -22,7 +22,7 @@
 <meta property="og:url" content="https://sbreader.org/database" />
 <meta name="twitter:card" content="summary" />
 <link rel="stylesheet" href="css/bootstrap.min.css?v=8f8173cb2d" />
-<link rel="stylesheet" href="css/style.css?v=4762bee260" />
+<link rel="stylesheet" href="css/style.css?v=e5e76f595b" />
 <script src="js/site.js?v=213801e8c2"></script>
 <link rel="preload" href="data/meta.json" as="fetch" crossorigin />
 <link rel="icon" href="favicon.ico" sizes="32x32" />
@@ -34,7 +34,7 @@
 <meta name="theme-color" content="#333333" media="(prefers-color-scheme: dark)" />
 <!-- Loaded here rather than at the end of <body> so the question bank starts
      downloading at once, while the rest of the page loads. -->
-<script src="js/data.js?v=268af07e87"></script>
+<script src="js/data.js?v=73bba49f0c"></script>
 <script>SBData.load();</script>
 </head>
 <body>
@@ -95,10 +95,10 @@
     <button class="btn btn-success" type="button" id="randomBtn">Random</button>
   </div>
   <div class="row g-2 mb-2">
-    <div class="col-12 col-lg-4" id="tournamentFilterCell">
+    <div class="col-12 col-lg-auto" id="tournamentFilterCell">
       <select id="tournamentSelect" aria-label="Tournaments"></select>
     </div>
-    <div class="col-12 col-lg-8">
+    <div class="col-12 col-lg">
       <!-- The year slider, and the round slider to its right (below it on a phone).
            Below 992 px they take a row of their own under the tournaments, where
            beside them each slider's track was too short to drag. -->
@@ -113,7 +113,7 @@
           </div>
         </div>
         <div class="d-flex align-items-center gap-2 flex-grow-1 w-100">
-          <span class="text-nowrap" id="roundRangeLabel">Rounds 1-17</span>
+          <span class="text-nowrap" id="roundRangeLabel">Rounds</span>
           <div class="dual-slider flex-grow-1" id="roundSlider">
             <div class="track"></div>
             <div class="range-fill" id="roundSliderFill"></div>
@@ -124,14 +124,37 @@
       </div>
     </div>
   </div>
+  <!-- The filters' boxes, switched off until js/database.js puts its own in
+       their place, so the results under them don't jump down. -->
   <div class="row g-2 mb-2 filter-groups">
-    <div class="col-12 col-lg-6"><div class="chip-row" id="subjectChips" role="group" aria-label="Subjects"></div></div>
+    <div class="col-12 col-lg-6">
+      <div class="chip-row" id="subjectChips" role="group" aria-label="Subjects">
+        <button type="button" class="chip" data-subject="math" aria-pressed="false" disabled>Math</button>
+        <button type="button" class="chip" data-subject="phys" aria-pressed="false" disabled>Physics</button>
+        <button type="button" class="chip" data-subject="bio" aria-pressed="false" disabled>Biology</button>
+        <button type="button" class="chip" data-subject="chem" aria-pressed="false" disabled>Chemistry</button>
+        <button type="button" class="chip" data-subject="ess" aria-pressed="false" disabled>Earth &amp; Space</button>
+        <button type="button" class="chip" data-subject="energy" aria-pressed="false" disabled>Energy</button>
+      </div>
+    </div>
     <div class="col-12 col-lg-6">
       <div class="filter-chip-groups">
-        <div class="chip-row" id="qtypeChips" role="group" aria-label="Question type"></div>
-        <div class="chip-row" id="formatChips" role="group" aria-label="Format"></div>
-        <div class="chip-row" id="levelChips" role="group" aria-label="Level"></div>
-        <div class="chip-row" id="visualChips" role="group" aria-label="Visual questions"></div>
+        <div class="chip-row" id="qtypeChips" role="group" aria-label="Question type">
+          <button type="button" class="chip" aria-pressed="false" disabled>Toss-up</button>
+          <button type="button" class="chip" aria-pressed="false" disabled>Bonus</button>
+        </div>
+        <div class="chip-row" id="formatChips" role="group" aria-label="Format">
+          <button type="button" class="chip" aria-pressed="false" disabled>Multiple Choice</button>
+          <button type="button" class="chip" aria-pressed="false" disabled>Short Answer</button>
+        </div>
+        <div class="chip-row" id="levelChips" role="group" aria-label="Level">
+          <button type="button" class="chip" aria-pressed="false" disabled>High School</button>
+          <button type="button" class="chip" aria-pressed="false" disabled>Middle School</button>
+        </div>
+        <div class="chip-row" id="visualChips" role="group" aria-label="Visual questions">
+          <button type="button" class="chip" aria-pressed="false" disabled>Visual</button>
+          <button type="button" class="chip" aria-pressed="false" disabled>Text only</button>
+        </div>
       </div>
     </div>
   </div>
@@ -175,7 +198,7 @@
   <nav id="pagination" aria-label="Result pages"></nav>
 </div>
 
-<script src="js/database.js?v=5bec6dd022"></script>
+<script src="js/database.js?v=96b4977049"></script>
 <script src="js/config.js?v=d72942fd70"></script>
 <script src="js/account-core.js?v=aba60751ad"></script>
 <script src="js/account.js?v=fa11bc8849"></script>

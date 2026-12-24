@@ -146,11 +146,15 @@ test('Clear stats zeroes your own score for the room', async () => {
     return row ? Number(row.querySelector('.badge').textContent) : NaN;
   }, name);
   await a.waitForFunction((n) => [...document.querySelectorAll('.mp-player-row')].some((x) => x.textContent.includes(n) && x.querySelector('.badge').textContent === '-4'), gName, { timeout: 10000 });
+  const clearIsOff = (p) => p.locator('#mpClearStats').evaluate((x) => x.classList.contains('disabled'));
+  assert.strictEqual(await clearIsOff(a), true, 'nothing of theirs to clear');
+  assert.strictEqual(await clearIsOff(g), false);
   await g.locator('#mpClearStats').click();
   await a.waitForFunction(() => /cleared their stats/.test(document.getElementById('mpHistory').textContent), null, { timeout: 10000 });
   await g.waitForTimeout(300);
   assert.strictEqual(await score(a, gName), 0, 'the score is back to zero for everyone');
   assert.strictEqual(await score(g, gName), 0);
+  assert.strictEqual(await clearIsOff(g), true, 'faded once there is nothing to clear');
   assert.deepStrictEqual([...a.errors, ...g.errors], []);
   await ctx.close();
 });

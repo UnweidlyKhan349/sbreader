@@ -1718,8 +1718,7 @@
   // ---- Where a whole tournament comes from ----
   // Packets link their own source; the set page also links the tournament's
   // packets as a whole, worked out from those links: the place most of its
-  // links point into (a tournament's ISOBowl page (its rounds' address
-  // without ?round=), the NSB's sample-question pages, a GitHub repository,
+  // links point into (a tournament's Packets tab on ISOBowl, the NSB's sample-question pages, a GitHub repository,
   // a database the questions came from, the tournament's page on
   // scibowl.live, which lists every packet LeBot hosts as a PDF that opens
   // straight away, or a folder that lists its files), else a Google Drive
@@ -1765,7 +1764,10 @@
       counts.forEach((n, k) => { if (!best || n > counts.get(best)) best = k; });
       return best && counts.get(best) >= 0.7 * parsed.length ? best : null;
     };
-    const iso = all((u) => (u.hostname.endsWith('isobowl.com') && /^\/premier\/tournaments\/[^/]+\/?$/.test(u.pathname) ? u.origin + u.pathname.replace(/\/$/, '') : null));
+    // isobowl: the tournament's Packets tab, which lists every round. (Each
+    // packet's own link is its page there, /packets/<N>/print; the
+    // tournament's address with ?round=N now opens only its results.)
+    const iso = all((u) => { const m = u.hostname === 'isobowl.com' && u.pathname.match(/^(\/premier\/tournaments\/[^/]+\/packets)\/\d+\/print$/); return m ? u.origin + m[1] : null; });
     if (iso) return iso;
     const nsb = all((u) => { const m = u.hostname === 'science.osti.gov' && u.pathname.match(/\/(HS|MS)-Sample-Questions\//i); return m ? `https://science.osti.gov/wdts/nsb/Regional-Competitions/Resources/${m[1].toUpperCase()}-Sample-Questions` : null; });
     if (nsb) return nsb;
@@ -1783,7 +1785,7 @@
     const folder = parsed.find((u) => u.hostname === 'drive.google.com' && /^\/drive\/(?:u\/\d+\/)?folders\//.test(u.pathname));
     if (folder) return folder.origin + folder.pathname;
     // One file that holds every packet (a single Google Doc or PDF).
-    return all((u) => (u.hostname === 'speriphery.com' ? null : u.origin + u.pathname + (u.hostname.endsWith('isobowl.com') ? u.search : '')));
+    return all((u) => (u.hostname === 'speriphery.com' ? null : u.origin + u.pathname));
   };
   // The line under a packet page's heading: its source packet.
   SBData.packetSourceHTML = function (packet) {
@@ -2201,20 +2203,62 @@
     }
 
     function isOpen() { return menu.classList.contains('show'); }
+    // Where the open list goes. It keeps one width while it's searched (it
+    // was as wide as the rows on show, so typing moved its left edge and the
+    // search box with it), stays inside the page at every window size, and
+    // ends above Play's and Multiplayer's button bar, or above the button
+    // when there's more room there. (All since December 24, 2026.)
+    const EDGE = 8; // kept clear of the window's edges, in pixels
+    const LEAST = 160; // the search box and about four rows
+    let naturalWidth = 0;
+    let naturalHeight = 0;
+    let above = false;
+    // `reflow` when the window changed size: the side is picked again. While
+    // the page scrolls the list keeps its side and only its height follows.
+    function placeMenu(reflow) {
+      const at = wrap.getBoundingClientRect();
+      const page = document.documentElement.clientWidth; // without the scrollbar
+      const width = Math.min(Math.max(at.width, Math.min(naturalWidth, 448)), page - 2 * EDGE);
+      // Opens to the left from the caret, as QB Reader's does; to the right
+      // if there isn't room on the left.
+      let left = at.right - width;
+      if (left < EDGE) left = Math.max(EDGE, Math.min(at.left, page - EDGE - width));
+      menu.style.width = `${width}px`;
+      menu.style.left = `${left - at.left}px`;
+      menu.style.right = 'auto';
+      let floor = window.innerHeight;
+      const bar = document.querySelector('.play-buttons #buttons');
+      const barAt = bar && bar.getBoundingClientRect();
+      if (barAt && barAt.height && barAt.left < left + width && barAt.right > left) floor = Math.min(floor, barAt.top);
+      const nav = document.getElementById('navbar');
+      const ceiling = Math.max(0, nav ? nav.getBoundingClientRect().bottom : 0);
+      const roomBelow = floor - at.bottom - EDGE;
+      const roomAbove = at.top - ceiling - EDGE;
+      if (reflow) above = roomBelow < Math.min(LEAST, naturalHeight) && roomAbove > roomBelow;
+      menu.style.top = above ? 'auto' : '100%';
+      menu.style.bottom = above ? '100%' : 'auto';
+      menu.style.maxHeight = `${Math.max(LEAST / 2, Math.min(above ? roomAbove : roomBelow, window.innerHeight * 0.6, 416))}px`;
+    }
+    const onResize = () => placeMenu(true);
+    const onScroll = () => placeMenu(false);
     function openMenu() {
       buildOptions();
       search.value = '';
       applySearch();
+      menu.style.width = 'max-content';
+      menu.style.maxHeight = '';
       menu.classList.add('show');
-      // While it's open the label button keeps its dark outline, as QB
-      // Reader's does (December 17, 2026; until then the caret had it and
-      // the label went back to light grey when the mouse left it).
+      naturalWidth = Math.ceil(menu.getBoundingClientRect().width);
+      naturalHeight = menu.offsetHeight;
+      placeMenu(true);
+      window.addEventListener('resize', onResize);
+      window.addEventListener('scroll', onScroll, { passive: true });
+      // While it's open the label and the caret both have the dark outline
+      // (the owner's request, December 24, 2026; QB Reader outlines only the
+      // label, as this did from December 17).
       labelBtn.classList.add('show');
+      caretBtn.classList.add('show');
       labelBtn.setAttribute('aria-expanded', 'true');
-      // Opens to the left from the caret, as QB Reader's does; to the right
-      // if there isn't room on the left.
-      menu.classList.remove('dropdown-menu-start-fallback');
-      if (menu.getBoundingClientRect().left < 8) menu.classList.add('dropdown-menu-start-fallback');
       // Each opening starts at the top of the list, not wherever it was
       // scrolled to last time.
       menu.scrollTop = 0;
@@ -2223,7 +2267,10 @@
     function closeMenu() {
       menu.classList.remove('show');
       labelBtn.classList.remove('show');
+      caretBtn.classList.remove('show');
       labelBtn.setAttribute('aria-expanded', 'false');
+      window.removeEventListener('resize', onResize);
+      window.removeEventListener('scroll', onScroll);
     }
     // (Closed this way too when focus moves out of it: SBSite's closeDropdown.)
     menu._sbClose = closeMenu;

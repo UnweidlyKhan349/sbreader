@@ -313,7 +313,7 @@ test('a packet location becomes a #page= or #L fragment only on PDF and GitHub l
   assert.strictEqual(packetAnchor('https://github.com/a/b/blob/abc/Questions.csv', 7), '');
   assert.strictEqual(packetAnchor('https://github.com/a/b/blob/master/hs/archive/1.txt.mail', 7), '');
   assert.strictEqual(packetAnchor('https://docs.google.com/document/d/abc/edit', 3), '');
-  assert.strictEqual(packetAnchor('https://isobowl.com/premier/tournaments/icsbt-3?round=1', 3), '');
+  assert.strictEqual(packetAnchor('https://isobowl.com/premier/tournaments/icsbt-3/packets/1/print', 3), '');
   assert.strictEqual(packetAnchor('https://example.org/a.pdf', undefined), '');
   const { questions } = loadCorpus();
   const placed = questions.find((q) => /\.pdf#page=\d+$/.test(q.sourceUrl || ''));

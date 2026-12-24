@@ -46,7 +46,7 @@ function setBody(t, packets) {
   }).join('');
   return heading(`View ${escapeHtml(t.name)} here:`)
     + SBData.tournamentSourceHTML(t, packets)
-    + '<div class="table-responsive"><table class="table table-hover"><thead><tr><th scope="col">#</th><th scope="col">Packet Name</th><th scope="col"># of Toss-ups</th><th scope="col"># of Bonuses</th>'
+    + '<div class="table-responsive"><table class="table table-hover"><thead><tr><th scope="col">#</th><th scope="col">Packet Name</th><th scope="col"><span class="d-none d-sm-inline"># of Toss-ups</span><span class="d-sm-none">TUs</span></th><th scope="col"><span class="d-none d-sm-inline"># of Bonuses</span><span class="d-sm-none">Bonuses</span></th>'
     + `</tr></thead><tbody class="table-group-divider">${rows}</tbody></table></div>`;
 }
 

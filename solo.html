@@ -22,7 +22,7 @@
 <meta property="og:url" content="https://sbreader.org/solo" />
 <meta name="twitter:card" content="summary" />
 <link rel="stylesheet" href="css/bootstrap.min.css?v=8f8173cb2d" />
-<link rel="stylesheet" href="css/style.css?v=4762bee260" />
+<link rel="stylesheet" href="css/style.css?v=e5e76f595b" />
 <script src="js/site.js?v=213801e8c2"></script>
 <link rel="preload" href="data/meta.json" as="fetch" crossorigin />
 <link rel="icon" href="favicon.ico" sizes="32x32" />
@@ -34,7 +34,7 @@
 <meta name="theme-color" content="#333333" media="(prefers-color-scheme: dark)" />
 <!-- Loaded here rather than at the end of <body> so the question bank starts
      downloading at once, while the rest of the page loads. -->
-<script src="js/data.js?v=268af07e87"></script>
+<script src="js/data.js?v=73bba49f0c"></script>
 <script>SBData.load();</script>
 </head>
 <body>
@@ -95,11 +95,11 @@
         <option value="starred">Starred Questions</option>
       </select>
       <div class="d-none" id="starredSettings">
-        <p class="mb-2" id="starredInfo">Star questions to practice them here.</p>
+        <p class="mb-2 d-none" id="starredInfo">No starred questions. <button class="btn btn-link p-0 align-baseline" id="toRandomBtn" type="button">Play random questions</button></p>
       </div>
       <div id="randomSettings">
         <div class="mb-2"><select id="tournamentSelect" aria-label="Tournaments"></select></div>
-        <div id="roundRangeLabel">Rounds 1-17</div>
+        <div id="roundRangeLabel">Rounds</div>
         <div class="dual-slider" id="roundSlider">
           <div class="track"></div>
           <div class="range-fill" id="roundSliderFill"></div>
@@ -116,7 +116,7 @@
         <div class="mb-1" id="matchCount"></div>
         <div class="d-flex align-items-baseline">
           <button class="btn btn-link p-0" id="clearFilters" type="button">Clear all filters</button>
-          <a class="ms-auto" href="#" id="clearStats" role="button">Clear stats</a>
+          <a class="ms-auto disabled" href="#" id="clearStats" role="button" aria-disabled="true" tabindex="-1">Clear stats</a>
         </div>
         <hr>
         <div class="form-check form-switch">
@@ -189,9 +189,9 @@
 </div>
 
 <script src="js/answer-check.js?v=d1d0fb75a6"></script>
-<script src="js/play-common.js?v=fe39d6ee10"></script>
+<script src="js/play-common.js?v=9910a08e9d"></script>
 <script src="js/reveal.js?v=3138bc564e"></script>
-<script src="js/solo.js?v=9c76842b52"></script>
+<script src="js/solo.js?v=0f24870005"></script>
 <script src="js/config.js?v=d72942fd70"></script>
 <script src="js/account-core.js?v=aba60751ad"></script>
 <script src="js/account.js?v=fa11bc8849"></script>

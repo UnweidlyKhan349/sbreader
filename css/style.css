@@ -219,12 +219,16 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 /* Hovering over the label or the caret outlines that button in the text
    colour (dark in Light, light grey in Night), as on QB Reader. */
 .dropdown-checklist > button { --bs-btn-hover-border-color: currentColor; }
+/* Pressed, open or focused with the keyboard, both are outlined (December 24, 2026; only the label was,
+   as on QB Reader). */
+.dropdown-checklist:has(> button:active) > button, .dropdown-checklist:has(> button:focus-visible) > button,
+.dropdown-checklist > button.show { border-color: currentColor; }
 .dropdown-checklist-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .checkbox-menu {
   background-color: #fff !important; color-scheme: light; max-height: min(60vh, 26rem); overflow-y: auto;
-  width: max-content; min-width: 100%; max-width: min(28rem, calc(100vw - 16px));
+  max-width: min(28rem, calc(100vw - 16px));
 }
-.dropdown-menu-end.dropdown-menu-start-fallback[data-bs-popper] { right: auto; left: 0; }
+/* (Its width, place and height once open: placeMenu in js/data.js.) */
 .checkbox-menu li label {
   display: block; padding: 3px 10px; clear: both; font-weight: normal; line-height: 1.42857143; color: #333;
   white-space: normal; margin: 0; transition: background-color .4s ease; cursor: pointer;
@@ -250,6 +254,9 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 [data-bs-theme=dark] .checkbox-menu-tools .btn-link { color: var(--bs-link-color); }
 [data-bs-theme=dark] .checkbox-menu-empty { color: #adb5bd; }
 
+/* "Clear stats" with nothing to clear: faded, as QB Reader's button. */
+#clearStats.disabled, #mpClearStats.disabled { color: var(--bs-secondary-color); opacity: .65; pointer-events: none; }
+
 /* ---------------- Filter toggles ---------------- */
 /* A .chip is a small outline button that fills in when it's on. Built by
    the page scripts. */
@@ -265,6 +272,18 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 }
 .chip:hover { border-color: var(--chip-color); color: var(--chip-color); }
 .chip:focus-visible { outline: 0; box-shadow: 0 0 0 .25rem rgba(var(--bs-primary-rgb), .25); }
+/* Database: the tournaments take only the width their label needs, so the
+   Years and Rounds sliders beside them get the rest (December 24, 2026; it
+   was a third of the row). The sliders' labels keep the width of their
+   longest text, so the tracks don't change length as the numbers do. */
+#tournamentFilterCell { min-height: 2.375rem; }
+@media (min-width: 992px) { #tournamentFilterCell { width: 16rem; } }
+#yearRangeLabel { min-width: 8.25rem; }
+#tournamentFilterCell ~ * #roundRangeLabel { min-width: 6.5rem; }
+/* On a phone the result count takes two lines beside "Clear all filters", and
+   has room for both from the start, so the results don't move down when
+   "Loading…" becomes the count. */
+@media (max-width: 479.98px) { #resultCount { flex: 1 1 0; min-width: 0; min-height: 3rem; } }
 /* The Database's subject boxes fill the left half in equal widths, three to
    a row (six in a row would wrap "Earth & Space"). */
 #subjectChips { display: grid; grid-template-columns: repeat(3, 1fr); gap: .375rem; }
@@ -616,6 +635,14 @@ select:disabled { cursor: default; }
 .ans-line.has-report { display: flex; align-items: baseline; gap: .5rem; }
 .ans-line.has-report > .ans-text { flex: 1 1 auto; min-width: 0; }
 .ans-line.has-report > .answer-report { flex: 0 0 auto; }
+/* On a phone a long answer takes the whole line and the links go under it,
+   still at the right; a short one keeps them beside it (December 24, 2026;
+   until then the links' column squeezed every long answer). */
+@media (max-width: 575.98px) {
+  .ans-line.has-report, .q-card-answer-row { flex-wrap: wrap; }
+  .ans-line.has-report { row-gap: 0; }
+  .ans-line.has-report > .answer-report { margin-left: auto; }
+}
 /* A finished question's star, at the right of its "TOSS-UP Physics …" line. */
 .history-card .q-text { margin-bottom: .25rem; }
 .history-card .choices { white-space: pre-wrap; }

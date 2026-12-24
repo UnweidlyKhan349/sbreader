@@ -892,6 +892,14 @@ Found by grading every list answer of the bank in the wrong order, for the secon
 - **A copy**: with its numbers readable, 109562 turned out to be 109317 word for word, so it is left out with an alias.
 - **Accepted and refused**: 34 questions listed an alternate that their packet says not to accept ("a cycloid", "littoral drift", "heat energy" …). The alternates had been added in the November review, with no reason noted, so the packet wins and they are gone. 57581's refused "107" was a flattened 10^7 and is gone too. 10841 keeps 63: its packet prints it, and it is right on a 24-hour clock. `tests/data.test.js` now fails if an answer is on both lists, if a refused answer is graded right, or if a list number is stuck to a word.
 
+### isobowl links to the packets themselves (December 24, 2026)
+
+The owner asked for isobowl links to use its `/packets` address. isobowl.com had changed its site: a tournament's address with `?round=N`, which every isobowl link in the bank used, now opens the tournament's Hub tab (pools and brackets), with no questions on it.
+
+- **Now**: a packet's (and so a question's) link is `…/tournaments/<name>/packets/<N>/print`, the round with every question and answer, open to anyone; a set's Source packets link is `…/tournaments/<name>/packets`, the list of its rounds. All 204 isobowl links changed (201 in `data/bank/`, 3 in `data/removed/`), and with them `tools/ingest/sources.json`, the pipeline's own reading of the address and the one-off ingestion script. No question's words changed.
+- **Checked**: the 4,193 played questions with such a link were each looked up in the round their link names, in isobowl's own data. All are there: 4,141 by their wording, and 52 short formulas and reworded questions (isobowl writes the math in LaTeX) by reading the question in the same slot. The pages of the first and last released round of all 23 tournaments were opened in a browser, and each shows as many answers as the round has questions.
+- **Other links**: `node tools/link-check.js --urls` asked for the bank's 2,565 packet addresses, isobowl's new ones included and scibowldb's aside: every one opens. So does every address outside the site that `node tools/site-links.js --external` could reach (12 GitHub pages were refused to the machine it ran on).
+
 ## Project conventions and hard-won lessons
 
 - **Never trust file or folder names.** The FE!M 2025 Drive file "DE1.pdf" was internally "Round 6". The Moose folder held DAST files (its copies were later merged away in the duplicate audit). Lexington's "Round 8.pdf" carried a leftover "[ROUND 3]" header. Always confirm by content.

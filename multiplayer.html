@@ -22,7 +22,7 @@
 <meta property="og:url" content="https://sbreader.org/multiplayer" />
 <meta name="twitter:card" content="summary" />
 <link rel="stylesheet" href="css/bootstrap.min.css?v=8f8173cb2d" />
-<link rel="stylesheet" href="css/style.css?v=4762bee260" />
+<link rel="stylesheet" href="css/style.css?v=e5e76f595b" />
 <script src="js/site.js?v=213801e8c2"></script>
 <link rel="preload" href="data/meta.json" as="fetch" crossorigin />
 <link rel="icon" href="favicon.ico" sizes="32x32" />
@@ -37,7 +37,7 @@
      nothing needs it until you join a room, so there it's fetched at low
      priority, behind the lobby's own files and the room list; a link
      straight into a room (?room= or ?lobby=) fetches it as Play does. -->
-<script src="js/data.js?v=268af07e87"></script>
+<script src="js/data.js?v=73bba49f0c"></script>
 <script>if (!/[?&](room|lobby)=/.test(location.search)) SBData.load({ lowPriority: true });</script>
 <!-- A link straight into a room (?room= or ?lobby=) shows the room at once,
      with "Connecting…", instead of the lobby first. -->
@@ -145,7 +145,7 @@
       <fieldset id="mpRoomSettings">
       <div id="mpRandomSettings">
         <div class="mb-2"><select id="mpSettingsTournamentSelect" aria-label="Tournaments"></select></div>
-        <div id="mpSettingsRoundRangeLabel">Rounds 1-17</div>
+        <div id="mpSettingsRoundRangeLabel">Rounds</div>
         <div class="dual-slider" id="mpSettingsRoundSlider">
           <div class="track"></div>
           <div class="range-fill" id="mpSettingsRoundSliderFill"></div>
@@ -162,7 +162,7 @@
         <div class="mb-1" id="mpSettingsMatchCount"></div>
         <div class="d-flex align-items-baseline">
           <button class="btn btn-link p-0" id="mpClearFilters" type="button">Clear all filters</button>
-          <a class="ms-auto" href="#" id="mpClearStats" role="button">Clear stats</a>
+          <a class="ms-auto disabled" href="#" id="mpClearStats" role="button" aria-disabled="true" tabindex="-1">Clear stats</a>
         </div>
         <hr>
         <div class="form-check form-switch">
@@ -271,7 +271,7 @@
 <script src="js/reports.js?v=2291585d93"></script>
 <script src="js/question-stats.js?v=8e8b07c891"></script>
 <script src="js/rooms.js?v=3e17ac435a"></script>
-<script src="js/play-common.js?v=fe39d6ee10"></script>
-<script src="js/multiplayer.js?v=976fb42392"></script>
+<script src="js/play-common.js?v=9910a08e9d"></script>
+<script src="js/multiplayer.js?v=95ef643a2c"></script>
 </body>
 </html>

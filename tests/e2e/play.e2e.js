@@ -149,6 +149,8 @@ test('Space buzzes without toggling a card that was clicked earlier', async () =
 test('Clear stats starts the counts again; overriding the answer already shown leaves them at zero', async () => {
   const { ctx, page } = await freshPlay();
   const stats = () => page.locator('#statline').innerText();
+  const clearIsOff = () => page.locator('#clearStats').evaluate((a) => a.classList.contains('disabled') && a.getAttribute('aria-disabled') === 'true');
+  assert.strictEqual(await clearIsOff(), true, 'nothing to clear yet');
   await page.locator('#nextBtn').click();
   await page.waitForTimeout(600);
   await page.keyboard.press(' ');
@@ -156,8 +158,10 @@ test('Clear stats starts the counts again; overriding the answer already shown l
   await page.keyboard.press('Enter');
   await page.waitForTimeout(600);
   assert.match(await stats(), /^0\/1 with 1 question seen/);
+  assert.strictEqual(await clearIsOff(), false);
   await page.locator('#clearStats').click();
   assert.strictEqual(await stats(), '0/0 with 0 questions seen (0 pts, celerity: 0.000)');
+  assert.strictEqual(await clearIsOff(), true, 'faded again once there is nothing to clear');
   await page.locator('#overrideBtn').click();
   assert.match(await page.locator('#questionLog > li.answer-line').first().innerText(), /^Correct/);
   assert.strictEqual(await stats(), '0/0 with 0 questions seen (0 pts, celerity: 0.000)');
@@ -315,9 +319,11 @@ test('Starred Questions: a near miss just says Close; with every star gone, n al
   await page.evaluate((id) => SBData.bookmarks.remove(id), q.id);
   const shown = await page.locator('#qDisplay').innerText();
   await page.locator('body').click({ position: { x: 5, y: 300 } });
+  assert.ok(await page.locator('#nextBtn').isDisabled(), 'Next is off with no starred question left');
+  assert.match(await page.locator('#starredInfo').innerText(), /^No starred questions\. Play random questions$/);
   await page.keyboard.press('n');
   await page.waitForTimeout(500);
-  assert.deepStrictEqual(alerts, ['No starred questions.']);
+  assert.deepStrictEqual(alerts, []);
   assert.ok(shown.length > 20 && await page.locator('#qDisplay').innerText() === shown, 'the question stays on screen');
   assert.match(await page.locator('#revealBox').innerText(), /ANSWER:/);
   // Starred again, n reads it once more.
@@ -325,10 +331,79 @@ test('Starred Questions: a near miss just says Close; with every star gone, n al
   await page.keyboard.press('n');
   await page.waitForTimeout(500);
   assert.strictEqual(await page.evaluate(() => document.getElementById('nextBtn').dataset.mode), 'skip');
-  assert.deepStrictEqual(alerts, ['No starred questions.']);
+  assert.deepStrictEqual(alerts, []);
   assert.deepStrictEqual(page.errors, []);
   await ctx.close();
 });
+
+test('with nothing to play Next is off, with no browser alert; from Starred Questions a link goes back to random ones', async () => {
+  const ctx = await newContext(browser);
+  const page = await openPage(ctx, server.url + 'solo?mode=starred');
+  const alerts = [];
+  page.on('dialog', (d) => alerts.push(d.message()));
+  const next = page.locator('#nextBtn');
+  await page.waitForFunction(() => window.SBData && SBData.questions, null, { timeout: 60000 });
+  await page.waitForSelector('#starredInfo:visible');
+  await page.waitForTimeout(500);
+  assert.ok(await next.isDisabled());
+  await page.keyboard.press('n');
+  assert.strictEqual(await page.locator('#qDisplay').innerText(), '');
+  await page.locator('#toRandomBtn').click();
+  assert.strictEqual(await page.locator('#setMode').inputValue(), 'random');
+  assert.ok(await next.isEnabled());
+  await page.locator('#setMode').selectOption('starred');
+  assert.ok(await next.isDisabled());
+  await page.evaluate(() => SBData.bookmarks.add(SBData.questions[0].id));
+  assert.ok(await next.isEnabled(), 'a new star turns it on');
+  assert.deepStrictEqual([...alerts, ...page.errors], []);
+  await ctx.close();
+});
+
+// The tournaments' list (UI audit of December 24, 2026): it keeps its width
+// and place while it's searched, stays inside the window, and ends above the
+// button bar; its label and caret are both outlined while it's open.
+for (const [name, width, height] of [['solo', 320, 568], ['solo', 992, 700], ['solo', 1300, 520], ['database', 320, 568], ['database', 390, 844], ['database', 1300, 800]]) {
+  test(`the tournaments' list on ${name} at ${width} x ${height} stays in the window, above the buttons, and doesn't move while it's searched`, async () => {
+    const ctx = await newContext(browser, { viewport: { width, height } });
+    const page = await openPage(ctx, server.url + name);
+    await page.waitForFunction(() => /\(\d+\)/.test(document.querySelector('.dropdown-checklist-label').textContent), null, { timeout: 60000 });
+    const at = () => page.evaluate(() => {
+      const box = (el) => { const r = el.getBoundingClientRect(); return { left: r.left, right: r.right, top: r.top, bottom: r.bottom }; };
+      const bar = document.querySelector('.play-buttons #buttons');
+      return {
+        menu: box(document.querySelector('.checkbox-menu')), search: box(document.querySelector('.checkbox-menu-tools input')), bar: bar && box(bar),
+        page: document.documentElement.clientWidth, scroll: document.documentElement.scrollWidth,
+        borders: [...document.querySelectorAll('.dropdown-checklist > button')].map((b) => [getComputedStyle(b).borderColor, getComputedStyle(b).color]),
+      };
+    });
+    const inside = (m) => {
+      assert.ok(m.menu.left >= 0 && m.menu.right <= m.page, JSON.stringify(m));
+      assert.ok(m.scroll <= m.page, 'no sideways scrolling');
+      if (m.bar && m.bar.left < m.menu.right && m.bar.right > m.menu.left) assert.ok(m.menu.bottom <= m.bar.top, 'above the button bar');
+    };
+    for (const part of ['.dropdown-checklist-label', '.dropdown-checklist > .dropdown-toggle']) {
+      await page.locator(part).click();
+      await page.mouse.move(2, 2);
+      await page.waitForTimeout(300);
+      const open = await at();
+      inside(open);
+      open.borders.forEach(([border, text]) => assert.strictEqual(border, text, 'the label and the caret are outlined'));
+      for (const typed of ['MIT 2026', 'zzzz']) {
+        await page.keyboard.type(typed);
+        const now = await at();
+        assert.deepStrictEqual([now.menu.left, now.menu.right, now.search.left], [open.menu.left, open.menu.right, open.search.left]);
+      }
+      await page.locator(part).click();
+      assert.ok(await page.locator('.checkbox-menu').isHidden());
+    }
+    await page.locator('.dropdown-checklist-label').click();
+    await page.setViewportSize({ width: width === 320 ? 360 : width - 30, height });
+    await page.waitForTimeout(100);
+    inside(await at());
+    assert.deepStrictEqual(page.errors, []);
+    await ctx.close();
+  });
+}
 
 test('with the timer off, each question shows in full at once and waits for a buzz', async () => {
   const { ctx, page } = await freshPlay();
