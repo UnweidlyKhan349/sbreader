@@ -121,7 +121,8 @@ async function bridged(kind, version, hands) {
     kind, version, touch: true,
     goto: async (url) => {
       const before = page;
-      if (page) await evaluate((u) => { setTimeout(() => { location.href = u; }, 0); }, url); else await hands.open(url);
+      // (on a slow phone the next page is there before the last one's answer)
+      if (page) await evaluate((u) => { setTimeout(() => { location.href = u; }, 100); }, url).catch((e) => { if (page === before) throw e; }); else await hands.open(url);
       for (let i = 0; page === before; i++) { if (i && i % 300 === 0) await hands.open(url); if (i > 900) throw new Error(`${url} never opened`); await wait(100); }
     },
     eval: evaluate,
