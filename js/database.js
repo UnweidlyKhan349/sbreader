@@ -86,11 +86,45 @@
     resultsEl.replaceChildren(...items.map(renderCard));
   }
 
+  // What is typed, ticked or pressed before the bank is in is kept, and done
+  // once it is: on a slow phone a search made while the page said "Loading…"
+  // was forgotten, and every question was listed instead.
+  const early = { boxes: new Map(), typed: null, press: '' };
+  function keepEarly() {
+    const box = document.getElementById('searchBox');
+    const stop = new AbortController();
+    const on = (el, type, fn) => el.addEventListener(type, fn, { signal: stop.signal });
+    const waiting = () => {
+      if (!previewed) return;
+      document.getElementById('results').replaceChildren(); // (they aren't what was asked for)
+      document.getElementById('resultCount').textContent = 'Loading…';
+    };
+    const asked = (press) => { early.typed = box.value; if (press) early.press = press; waiting(); previewed = true; };
+    on(box, 'input', () => asked(''));
+    on(box, 'keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); asked('search'); } });
+    on(document.getElementById('searchBtn'), 'click', () => asked('search'));
+    on(document.getElementById('randomBtn'), 'click', () => asked('random'));
+    [...document.querySelectorAll('input[name="searchType"]'), ...['ignoreWordOrder', 'exactWords', 'hideAnswers', 'includeUnlabeledRounds'].map((id) => document.getElementById(id))]
+      .forEach((el) => on(el, 'change', () => { if (el.type === 'radio') early.boxes.forEach((v, k) => { if (k.type === 'radio') early.boxes.delete(k); }); early.boxes.set(el, el.checked); }));
+    return () => stop.abort();
+  }
+  function doEarly() {
+    early.boxes.forEach((checked, el) => { el.checked = checked; el.dispatchEvent(new Event('change')); });
+    if (early.typed === null) return;
+    ui.searchBox.value = early.typed;
+    if (early.typed !== state.search) state.exactAnswer = '';
+    state.search = early.typed;
+    state.page = 1;
+    if (early.press) state.random = early.press === 'random';
+  }
+
   function init() {
+    const wired = keepEarly();
     SBData.loadMeta().then(preview).catch(() => {});
     window.addEventListener('sb-bank-part', preview);
     SBData.load().then(() => {
       window.removeEventListener('sb-bank-part', preview);
+      wired();
       subjectItems = SBData.meta.subjects.map((s) => ({ value: s.key, label: s.label, subjectAttr: s.key }));
       buildChips(document.getElementById('subjectChips'), subjectItems, 'subjects', (i) => i.label);
 
@@ -218,13 +252,14 @@
 
       ui = { searchBox, typeRadios, ignoreOrder, exactWords, tSelect, includeUnlabeled: document.getElementById('includeUnlabeledRounds'), firstYear, lastYear };
       applyAddress();
+      doEarly();
       // Back and Forward go through the searches made.
       window.addEventListener('popstate', () => { applyAddress(); historyMode = 'none'; render(); });
 
       // (Anything typed or picked meanwhile is in `state` by then.)
       return (state.search && !state.exactAnswer ? SBData.searchReady(state.searchType) : Promise.resolve()).then(() => {
         ready = true;
-        historyMode = 'replace';
+        historyMode = early.press ? 'push' : 'replace';
         render();
         SBData.prepareSearch();
       });
