@@ -13,6 +13,23 @@ const ROOT = process.env.SB_ROOT || HERE;
 
 const PEER_PORT = 9000;
 
+// With SB_REPORT, every page also tells this machine by itself how it went
+// (look.js), for a phone no driver can be attached to: its errors, its width,
+// and whether Play shows a question and the Database finds one.
+const REPORT_PORT = 9001;
+const REPORT = process.env.SB_REPORT ? `
+addEventListener('load', function () {
+  var id = function (i) { return document.getElementById(i); }, play = /solo/.test(location.pathname), search = /database/.test(location.pathname);
+  setTimeout(function () { try { if (play) id('nextBtn').click(); if (search) { id('searchBox').value = 'krebs cycle'; id('searchBtn').click(); } } catch (e) { __errors.push('click: ' + e.message); } }, 6000);
+  setTimeout(function () {
+    var r = { path: location.pathname, agent: navigator.userAgent, errors: __errors, width: document.documentElement.clientWidth, wide: document.documentElement.scrollWidth, data: typeof SBData !== 'undefined' };
+    if (play) r.question = id('qDisplay').textContent.trim().slice(0, 80);
+    if (search) r.found = (/Showing[^.]*results/.exec(document.body.textContent) || [''])[0];
+    var x = new XMLHttpRequest(); x.open('POST', 'http://127.0.0.1:${REPORT_PORT}/'); x.send(JSON.stringify(r));
+  }, 14000);
+});
+` : '';
+
 function copySite() {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sbreader-phones-'));
   for (const f of fs.readdirSync(ROOT)) {
@@ -26,7 +43,7 @@ function copySite() {
 window.__errors = [];
 addEventListener('error', (e) => { __errors.push(e.message || 'could not load ' + ((e.target && (e.target.src || e.target.href)) || '?')); }, true);
 addEventListener('unhandledrejection', (e) => __errors.push('promise: ' + (e.reason && e.reason.message || e.reason)));
-</script>`));
+${REPORT}</script>`));
   }
   change('js/config.js', (s) => s.replace(/supabaseUrl: '[^']*'/, "supabaseUrl: ''"));
   change('js/peer.js', (s) => s.replace(/\{ debug: 0, config: ICE_CONFIG \}/g, `{ debug: 0, config: ICE_CONFIG, host: '127.0.0.1', port: ${PEER_PORT}, path: '/', secure: false }`));
@@ -41,4 +58,4 @@ async function startSite() {
   return { url: server.url, port: Number(new URL(server.url).port), peerPort: PEER_PORT };
 }
 
-module.exports = { startSite, PEER_PORT };
+module.exports = { startSite, PEER_PORT, REPORT_PORT };

@@ -26,7 +26,14 @@ async function webdriver(kind) {
   const caps = kind === 'iphone'
     ? { browserName: 'Safari', platformName: 'iOS', 'safari:useSimulator': true, 'safari:deviceType': 'iPhone', ...(process.env.SB_DEVICE ? { 'safari:deviceName': process.env.SB_DEVICE } : {}), ...(process.env.SB_UDID ? { 'safari:deviceUDID': process.env.SB_UDID } : {}), ...(process.env.SB_IOS ? { 'safari:platformVersion': process.env.SB_IOS } : {}) }
     : { browserName: 'Safari' };
-  const made = await call('POST', '/session', { capabilities: { alwaysMatch: caps } });
+  // A phone that has only just started takes minutes over its first Safari,
+  // longer than safaridriver waits: open it beforehand, and ask again.
+  if (kind === 'iphone') { try { execFileSync('xcrun', ['simctl', 'launch', 'booted', 'com.apple.mobilesafari'], { timeout: 180000 }); await wait(15000); } catch (e) { console.log('note Safari did not open by itself:', String(e.message).split('\n')[0]); } }
+  let made;
+  for (let i = 1; !made; i++) {
+    try { made = await call('POST', '/session', { capabilities: { alwaysMatch: caps } }); }
+    catch (e) { console.log(`note session ${i}: ${e.message.slice(0, 200)}`); if (i >= 5) { proc.kill(); throw e; } await wait(10000); }
+  }
   console.log('session', JSON.stringify(made.capabilities));
   const s = `/session/${made.sessionId}`;
   await call('POST', `${s}/timeouts`, { script: 60000, pageLoad: 120000 });

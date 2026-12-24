@@ -20,8 +20,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: 'iPhone, iOS 26', on: macos-15, xcode: '26.2', ios: '26.2', device: 'iPhone 17' }
-          - { name: 'small iPhone, iOS 18', on: macos-15, xcode: '16.4', ios: '18.5', device: 'iPhone SE (3rd generation)' }
+          - { name: 'iPhone, iOS 26', on: macos-26, xcode: '26.2', ios: '26.2', device: 'iPhone 17' }
+          - { name: 'small iPhone, iOS 18', on: macos-15-intel, xcode: '16.4', ios: '18.5', device: 'iPhone SE (3rd generation)' }
           # Before 16.4 Safari couldn't read a regex lookbehind.
           - { name: 'old iPhone, iOS 16.2', on: macos-15, xcode: '16.4', ios: '16.2', device: 'iPhone 8', download: true }
           - { name: 'old iPhone, iOS 15.5', on: macos-15, xcode: '16.4', ios: '15.5', device: 'iPhone 8', download: true }
@@ -52,15 +52,18 @@ jobs:
           xcrun simctl boot "$udid"
           open -a "$DEVELOPER_DIR/Applications/Simulator.app"
           xcrun simctl bootstatus "$udid"
-      - name: Use the site on it
-        run: node tests/phones/run.js iphone --shots shots
-      - name: The live site on it, for comparison
+      - name: Look at the site on it
+        run: node tests/phones/look.js --shots shots
+      - name: Look at the live site on it, for comparison
         if: always() && matrix.download
         continue-on-error: true
         run: |
           git fetch --depth 1 origin main
           git worktree add ../live FETCH_HEAD
-          SB_ROOT="$PWD/../live" node tests/phones/run.js iphone --shots shots/live
+          SB_ROOT="$PWD/../live" node tests/phones/look.js --shots shots/live
+      - name: Use the site on it
+        if: always()
+        run: node tests/phones/run.js iphone --shots shots
       - uses: actions/upload-artifact@v4
         if: always()
         with:
