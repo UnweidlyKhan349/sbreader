@@ -1,16 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (Google Analytics, through Tag Manager): first thing in <head>, on every page. Not for a bot that claims to come from aocr.org (README, Google Analytics). -->
+<meta charset="UTF-8" />
+<!-- The old addresses, set?set=<slug> and packet?set=<slug>&packet=<n>, go on to the page's own, before anything loads: no Google tag, so the visit counts once. The page they go on to is told where the visitor came from, which would otherwise be the old address. See README, The set and packet pages. -->
+<script>
+  (function () {
+    const KEY = 'sb-referrer';
+    const old = /\/(set|packet)(\.html)?$/;
+    if (!/\/sets\/[^/]+\//.test(location.pathname)) {
+      const params = new URLSearchParams(location.search);
+      const set = params.get('set');
+      const n = parseInt(params.get('packet'), 10);
+      try { sessionStorage.setItem(KEY, document.referrer); } catch (e) { /* not passed on */ }
+      window.sbMoved = true;
+      location.replace(!set ? '/set-list' : '/sets/' + encodeURIComponent(set) + '/' + (/\/packet(\.html)?$/.test(location.pathname) && n > 0 ? n : ''));
+      return;
+    }
+    try {
+      const from = new URL(document.referrer);
+      const came = sessionStorage.getItem(KEY);
+      if (came !== null && from.origin === location.origin && old.test(from.pathname)) Object.defineProperty(document, 'referrer', { value: came, configurable: true });
+      sessionStorage.removeItem(KEY);
+    } catch (e) { /* opened directly, or no storage */ }
+  })();
+</script>
+<!-- Google tag (Google Analytics, through Tag Manager), on every page. Not for a bot that claims to come from aocr.org (README, Google Analytics). -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  if (!/^https?:\/\/([^/]+\.)?aocr\.org(\/|$)/i.test(document.referrer)) {
+  if (!window.sbMoved && !/^https?:\/\/([^/]+\.)?aocr\.org(\/|$)/i.test(document.referrer)) {
     document.head.appendChild(Object.assign(document.createElement('script'), { async: true, src: 'https://www.googletagmanager.com/gtm.js?id=GTM-MHDN9VXB' }));
   }
 </script>
-<meta charset="UTF-8" />
 <!-- Served at /sets/<slug>/ and /sets/<slug>/<n> too (offline, and by the test server), so its links start from the site root. -->
 <base href="/" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -77,7 +99,7 @@
 </div>
 
 <script src="js/play-common.js?v=fe39d6ee10"></script>
-<script src="js/set-pages.js?v=dcc0e09a1b"></script>
+<script src="js/set-pages.js?v=6a75294520"></script>
 <script src="js/config.js?v=d72942fd70"></script>
 <script src="js/account-core.js?v=aba60751ad"></script>
 <script src="js/account.js?v=fa11bc8849"></script>

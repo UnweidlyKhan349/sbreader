@@ -569,3 +569,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Visits from a bot that says it comes from aocr.org are no longer counted in Google Analytics. It was about 30% of the users counted in the four weeks to December 22, 2026.
 - Search: the sitemap gives each set and packet page the day its words last changed, instead of the day of the last deploy for all of them.
 - Set List: the sets are in the page as it arrives, so they show at once and search engines can follow their links; before, a script added them.
+- The old set?set=… and packet?set=… addresses go on to the page's own address before anything else loads. It's quicker, and Google Analytics counts the visit once instead of twice.
