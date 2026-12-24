@@ -237,7 +237,7 @@
 "51884":{"al":"3, 1, 2 [AG]"},
 "51885":{"al":"Z) STENOHALINE [AK]"},
 "51886":{"al":"Z) TYPE 3, R-SELECTION [AK]"},
-"51887":{"al":"BREMSSTRAHLUNG RADIATION (accept BREMSSTRAHLUNG) [AG]"},
+"51887":{"q":"What type of electromagnetic radiation is released when an electron is deflected by the magnetic field of an atom, releasing significant energy in the conversion?","al":"BREMSSTRAHLUNG RADIATION (accept BREMSSTRAHLUNG) [AG]"},
 "51888":{"al":"Y) HEAVY WATER SLOWS DOWN NEUTRONS WITHOUT ABSORBING THEM LEADING TO GREATER EFFICIENCY [AG]"},
 "51889":{"al":"B [EP]"},
 "51891":{"al":"Z) THE MIDPOINTS BETWEEN THE TRIANGLE’S VERTICES AND ITS CIRCUMCENTER [QG]"},
