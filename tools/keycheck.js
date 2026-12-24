@@ -20,7 +20,11 @@ const path = require('path');
 const { execFileSync } = require('child_process');
 
 const ROOT = path.join(__dirname, '..');
-const CHECKED = path.join(ROOT, 'docs', 'audit', 'checked-ids.txt');
+// KEYCHECK_FACTS=1: the fact check of December 2026 (docs/audit/FACT-CHECK-INSTRUCTIONS.md).
+// It keeps its own list of what has been read, gives readers the questions and
+// the keys in separate files, and never removes a question by itself.
+const FACTS = !!process.env.KEYCHECK_FACTS;
+const CHECKED = path.join(ROOT, 'docs', 'audit', FACTS ? 'fact-checked-ids.txt' : 'checked-ids.txt');
 const SCHOOL = new Set(['mira-loma-question-database', 'stuyvesant-question-bank', 'tycho-practice-rounds', 'evan-zhong-study-sets']);
 const pad = (n) => String(n).padStart(3, '0');
 const SUBJECTS = new Set(['bio', 'chem', 'phys', 'math', 'ess', 'energy']);
@@ -79,7 +83,14 @@ const cmds = {
     let n = first;
     for (let i = 0; i < qs.length; i += size) {
       n++;
-      fs.writeFileSync(path.join(dir, `in_${pad(n)}.txt`), qs.slice(i, i + size).map(line).join('\n') + '\n');
+      const part = qs.slice(i, i + size);
+      fs.writeFileSync(path.join(dir, `in_${pad(n)}.txt`), part.map(line).join('\n') + '\n');
+      if (FACTS) {
+        fs.writeFileSync(path.join(dir, `q_${pad(n)}.txt`), part.map((q) => `${q.id} | ${q.subject} | ${q.format} | ${q.question}` +
+          (q.choices ? ' | ' + Object.entries(q.choices).map(([l, t]) => l + ') ' + t).join('  ') : '') + imgs(q)).join('\n') + '\n');
+        fs.writeFileSync(path.join(dir, `k_${pad(n)}.txt`), part.map((q) => `${q.id} | ${q.answer.letter ? q.answer.letter + ') ' : ''}${q.answer.text}` +
+          ((q.answer.accept || []).length ? ' | ALSO ACCEPTED: ' + q.answer.accept.join('; ') : '')).join('\n') + '\n');
+      }
     }
     console.log(`${qs.length} questions -> chunks ${pad(first + 1)}..${pad(n)} in ${dir}`);
   },
@@ -275,9 +286,11 @@ const cmds = {
           } else if (agree && act === 's') {
             agree = val.toLowerCase() === wantVal.trim().toLowerCase() && SUBJECTS.has(val.toLowerCase()) && val.toLowerCase() !== q.subject;
             if (agree) fix = `${id}|s|${val.toLowerCase()}`;
+          } else if (agree && FACTS) {   // to be repaired by hand if it can be
+            c.toRepair = (c.toRepair || 0) + 1; disp.push(`chunk ${n} BOTH SAY UNUSABLE || ${f.line}`); continue;
           } else if (agree) fix = `${id}|rm|${f.why}`;
           // both readers say the question is wrong but not how to fix it: it goes
-          if (!agree && (act === 'a' || act === 'rm') && (wantAct === 'a' || wantAct === 'rm')) {
+          if (!agree && !FACTS && (act === 'a' || act === 'rm') && (wantAct === 'a' || wantAct === 'rm')) {
             fix = `${id}|rm|${f.why || 'The readers agree the key is wrong but not on the right answer'}`; c.removedOnDisagreement = (c.removedOnDisagreement || 0) + 1;
             disp.push(`chunk ${n} REMOVED (readers disagree) ${l.trim()} || ${f.line}`);
             if (!have.has(fix)) { out.push(fix); have.add(fix); }
