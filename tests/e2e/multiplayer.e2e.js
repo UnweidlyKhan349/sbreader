@@ -43,6 +43,19 @@ test('a second player joins and both see the same settings', async () => {
   await ctx.close();
 });
 
+// The stand-in for the connection service (fake-peer.js) knows the room is
+// there even when its player's tab is too busy to answer, as the real one does.
+test('a second player joins the same room while the first one\'s tab is busy', async () => {
+  const ctx = await newContext(browser);
+  const r = room();
+  const a = await joinRoom(ctx, server.url, r);
+  await a.evaluate(() => { const go = () => { const t = performance.now(); while (performance.now() - t < 600); window.__busy = setTimeout(go, 20); }; go(); });
+  const g = await joinRoom(ctx, server.url, r);
+  await a.evaluate(() => clearTimeout(window.__busy));
+  for (const p of [a, g]) await p.waitForFunction(() => document.querySelectorAll('.mp-player-row').length === 2, null, { timeout: 10000 });
+  await ctx.close();
+});
+
 test('quick clicks with network lag end in the right state', async () => {
   const ctx = await newContext(browser, { lagMs: 150 });
   const r = room();
