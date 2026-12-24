@@ -574,6 +574,7 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Play and Multiplayer: Clear stats is faded and off while there's nothing to clear.
 - The tournaments' dropdown (Play, Multiplayer, Database): its label and its arrow are both outlined while it's pressed or open. The list no longer changes width or jumps sideways as you search it, stays inside the screen on small phones, and stops above the Next and Buzz buttons instead of going under them.
 - Database: the tournaments' dropdown is narrower, and the Years and Rounds sliders are longer. The filters no longer pop in and push the results down while the page loads, and they work before the questions have all arrived.
-- Play: with no starred questions, or settings that match nothing, Next is off instead of giving a browser alert, and Starred Questions has a link to go and play random ones.
+- Play: with no starred questions, or settings that match nothing, Next is off. Pressing n still says why ("No starred questions.", "No questions found").
+- Database: the Exact words switch is now called **Whole words**. It works the same, and old links with it still open.
 - Links to isobowl.com open the packet itself (a set's link, the tournament's list of packets). isobowl.com had changed its addresses, and the old ones showed only the tournament's results.
 - On a phone, a long answer uses the whole width, with Stats and Report under it, and a set's table has short headings (TUs, Bonuses).

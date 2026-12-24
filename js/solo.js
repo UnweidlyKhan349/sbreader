@@ -72,8 +72,9 @@
   }
   // Before the first question: Start (Next) works once enough has arrived.
   // With no question to play (no stars in Starred mode, or settings nothing
-  // matches) Next is off, before the first question and after any other
-  // (since December 24, 2026; it stayed on and gave an alert).
+  // matches) Next is off, before the first question and after any other, and
+  // the n key says why in an alert (nextKey). (Since December 24, 2026; Next
+  // stayed on and gave the alert itself.)
   let nothingMatches = false;
   function refreshStart() {
     if (runtime.phase === 'reveal') { if (!waitingForMore) setNextButtonMode(nothingMatches ? 'disabled' : 'next'); return; }
@@ -146,7 +147,6 @@
     mode.value = settings.mode;
     mode.addEventListener('change', () => { settings.mode = mode.value; showModeSettings(); onSettingsChange(); mode.blur(); });
     showModeSettings();
-    document.getElementById('toRandomBtn').addEventListener('click', () => { mode.value = 'random'; mode.dispatchEvent(new Event('change')); });
 
     document.getElementById('clearFilters').addEventListener('click', (e) => { e.currentTarget.blur(); clearFilters(); });
     document.getElementById('clearStats').addEventListener('click', (e) => { e.preventDefault(); e.currentTarget.blur(); clearStats(); });
@@ -294,11 +294,14 @@
   };
   function sessionActive() { return runtime.phase !== 'idle' && runtime.phase !== 'done'; }
 
+  // As on QB Reader.
+  function nothingToPlayAlert() {
+    window.alert(settings.mode === 'starred' ? 'No starred questions.' : 'No questions found');
+  }
   function startSession() {
     const pool = buildPool();
     if (!pool.length) {
-      // As on QB Reader, an alert, and nothing starts.
-      window.alert(settings.mode === 'starred' ? 'No starred questions.' : 'No questions found');
+      nothingToPlayAlert(); // and nothing starts
       return;
     }
     session.queue = pool;
@@ -713,6 +716,9 @@
     const mode = document.getElementById('nextBtn').dataset.mode;
     if (mode === 'next') nextQuestion();
     else if (mode === 'start') startSession();
+    // Off because there's nothing to play, not because questions are still
+    // loading or one is being answered.
+    else if (nothingMatches && (runtime.phase === 'reveal' ? !waitingForMore : runtime.phase === 'idle' && enoughLoaded() && !bankFailed)) nothingToPlayAlert();
   }
   function setBuzzEnabled(on) { document.getElementById('buzzBtn').disabled = !on; }
 

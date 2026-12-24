@@ -320,10 +320,10 @@ test('Starred Questions: a near miss just says Close; with every star gone, n al
   const shown = await page.locator('#qDisplay').innerText();
   await page.locator('body').click({ position: { x: 5, y: 300 } });
   assert.ok(await page.locator('#nextBtn').isDisabled(), 'Next is off with no starred question left');
-  assert.match(await page.locator('#starredInfo').innerText(), /^No starred questions\. Play random questions$/);
+  assert.match(await page.locator('#starredInfo').innerText(), /^No starred questions\.$/);
   await page.keyboard.press('n');
   await page.waitForTimeout(500);
-  assert.deepStrictEqual(alerts, []);
+  assert.deepStrictEqual(alerts, ['No starred questions.'], 'n says why');
   assert.ok(shown.length > 20 && await page.locator('#qDisplay').innerText() === shown, 'the question stays on screen');
   assert.match(await page.locator('#revealBox').innerText(), /ANSWER:/);
   // Starred again, n reads it once more.
@@ -331,12 +331,12 @@ test('Starred Questions: a near miss just says Close; with every star gone, n al
   await page.keyboard.press('n');
   await page.waitForTimeout(500);
   assert.strictEqual(await page.evaluate(() => document.getElementById('nextBtn').dataset.mode), 'skip');
-  assert.deepStrictEqual(alerts, []);
+  assert.deepStrictEqual(alerts, ['No starred questions.']);
   assert.deepStrictEqual(page.errors, []);
   await ctx.close();
 });
 
-test('with nothing to play Next is off, with no browser alert; from Starred Questions a link goes back to random ones', async () => {
+test('with nothing to play Next is off, and n says why in an alert', async () => {
   const ctx = await newContext(browser);
   const page = await openPage(ctx, server.url + 'solo?mode=starred');
   const alerts = [];
@@ -346,16 +346,32 @@ test('with nothing to play Next is off, with no browser alert; from Starred Ques
   await page.waitForSelector('#starredInfo:visible');
   await page.waitForTimeout(500);
   assert.ok(await next.isDisabled());
+  assert.deepStrictEqual(alerts, [], 'none by itself');
   await page.keyboard.press('n');
+  await page.waitForTimeout(200);
+  assert.deepStrictEqual(alerts, ['No starred questions.']);
   assert.strictEqual(await page.locator('#qDisplay').innerText(), '');
-  await page.locator('#toRandomBtn').click();
-  assert.strictEqual(await page.locator('#setMode').inputValue(), 'random');
+  await page.locator('#setMode').selectOption('random');
   assert.ok(await next.isEnabled());
+  // Random Questions with settings nothing matches: a tournament with no
+  // round numbers, and "Include questions with no round number" off.
+  await page.evaluate(() => {
+    const t = SBData.meta.tournaments.find((x) => SBData.questions.every((q) => q.tSlug !== x.slug || q.round == null));
+    const el = document.getElementById('tournamentSelect');
+    el.setMultiValues([t.slug]);
+    el.dispatchEvent(new Event('change'));
+  });
+  await page.locator('#toggleUnlabeled').click();
+  assert.match(await page.locator('#matchCount').innerText(), /^0 questions match/);
+  assert.ok(await next.isDisabled());
+  await page.keyboard.press('n');
+  await page.waitForTimeout(200);
+  assert.deepStrictEqual(alerts, ['No starred questions.', 'No questions found']);
   await page.locator('#setMode').selectOption('starred');
   assert.ok(await next.isDisabled());
   await page.evaluate(() => SBData.bookmarks.add(SBData.questions[0].id));
   assert.ok(await next.isEnabled(), 'a new star turns it on');
-  assert.deepStrictEqual([...alerts, ...page.errors], []);
+  assert.deepStrictEqual(page.errors, []);
   await ctx.close();
 });
 
