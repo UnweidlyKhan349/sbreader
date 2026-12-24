@@ -329,7 +329,7 @@ test('Set and packet pages link their sources; packet questions have no tag line
   await ctx.close();
 });
 
-test('Database: Whole words finds whole words only, marks only them, and a wrong choice or an accepted answer is searched', async () => {
+test('Database: Search for exact phrase finds whole words only, marks only them, and a wrong choice or an accepted answer is searched', async () => {
   const ctx = await newContext(browser);
   const page = await openPage(ctx, server.url + 'database');
   await page.waitForFunction(() => /Showing/.test(document.getElementById('resultCount').textContent), null, { timeout: 60000 });
