@@ -661,7 +661,7 @@ test('a vote kick without enough votes runs out, the room hears so, and a new on
   await ctx.close();
 });
 
-test('another player\'s ▾ arrow is outlined only while pressed or open, in QB Reader\'s tall rounded box, and its menu stays on screen, ending under the arrow, as on QB Reader', async () => {
+test('another player\'s ▾ arrow is outlined only while pointed at, pressed or open, in QB Reader\'s tall rounded box, and its menu stays on screen, ending under the arrow, as on QB Reader', async () => {
   const ctx = await newContext(browser);
   const r = room();
   const a = await joinRoom(ctx, server.url, r);
@@ -679,6 +679,14 @@ test('another player\'s ▾ arrow is outlined only while pressed or open, in QB 
   // QB Reader's outline is a tall rounded box, 18 by 26 px (Bootstrap's button height), not a circle.
   const size = await toggle.evaluate((t) => { const r = t.getBoundingClientRect(); return [Math.round(r.width), Math.round(r.height)]; });
   assert.deepStrictEqual(size, [18, 26], 'the arrow\'s box is 18 x 26 px');
+  // Pointing at it shows the same outline, and moves nothing (the owner's request, December 24, 2026).
+  await toggle.hover(); await a.waitForTimeout(300);
+  const hover = await look();
+  assert.strictEqual(hover.border, hover.text, 'outlined in the text colour while pointed at');
+  assert.deepStrictEqual([hover.toggleLeft, hover.toggleRight], [rest.toggleLeft, rest.toggleRight], 'the arrow stays put');
+  assert.deepStrictEqual(await toggle.evaluate((t) => { const r = t.getBoundingClientRect(); return [Math.round(r.width), Math.round(r.height)]; }), size, 'and keeps its size');
+  await a.mouse.move(1, 400); await a.waitForTimeout(300);
+  assert.strictEqual((await look()).border, 'rgba(0, 0, 0, 0)', 'no border once the mouse leaves');
   await toggle.click(); await a.mouse.move(1, 400); await a.waitForTimeout(300);
   const open = await look();
   assert.ok(open.open, 'the menu opened');
@@ -688,7 +696,7 @@ test('another player\'s ▾ arrow is outlined only while pressed or open, in QB 
   if (open.toggleLeft + open.menuWidth > open.vw) assert.strictEqual(open.menuRight, open.toggleRight, 'it ends under the arrow');
   else assert.strictEqual(open.menuLeft, open.toggleLeft, 'it opens from the arrow\'s left edge');
   assert.strictEqual(open.gap, 2, '2px under the arrow');
-  await toggle.click(); await a.waitForTimeout(300);
+  await toggle.click(); await a.mouse.move(1, 400); await a.waitForTimeout(300);
   const shut = await look();
   assert.ok(!shut.open);
   assert.strictEqual(shut.border, 'rgba(0, 0, 0, 0)', 'no border once closed, though it still has the focus');
