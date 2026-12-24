@@ -123,7 +123,11 @@ const note = (what) => console.log(`note ${what}`);
     say(/^\d+\/\d+ with 2 q|2 questions/.test(await b.eval(() => document.getElementById('statline').textContent)), 'Play: two questions counted', await b.eval(() => document.getElementById('statline').textContent));
     await errors('Play');
     if (b.twice) {
-      await b.twice('#nextBtn');
+      // (from a fresh page: the keyboard has just been up on this one)
+      await b.goto(url('solo'));
+      await until('the bank', () => /\d/.test(document.getElementById('matchCount').textContent), 60000);
+      const hit = await b.twice('#nextBtn');
+      say(hit.length > 0 && hit.every((h) => /#nextBtn/.test(h)), 'Play: the double tap is on Next', hit.join(', '));
       say(await scale() < 1.02, 'Play: a double tap on Next does not zoom', `zoom ${await scale()}`);
     }
   });

@@ -156,7 +156,7 @@ async function bridged(kind, version, hands) {
       }
       throw new Error(`${css}: no click from 4 taps (${tries.join('; ')})`);
     },
-    twice: async (css) => { const at = await place(css); await hands.twice(at.x, at.y - at.top + below); await wait(2000); },
+    twice: async (css) => { const at = await place(css); await hands.twice(at.x, at.y - at.top + below); await wait(2000); return evaluate(() => window.__tap.got); },
     type: async (css, text) => {
       if (!(await evaluate((q) => document.activeElement === document.querySelector(q), css))) throw new Error(`${css}: the cursor is not in it`);
       await hands.type(text);
