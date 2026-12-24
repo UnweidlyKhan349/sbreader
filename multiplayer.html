@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (Google Analytics, through Tag Manager): first thing in <head>, on every page. -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MHDN9VXB"></script>
+<!-- Google tag (Google Analytics, through Tag Manager): first thing in <head>, on every page. Not for a bot that claims to come from aocr.org (README, Google Analytics). -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  if (!/^https?:\/\/([^/]+\.)?aocr\.org(\/|$)/i.test(document.referrer)) {
+    document.head.appendChild(Object.assign(document.createElement('script'), { async: true, src: 'https://www.googletagmanager.com/gtm.js?id=GTM-MHDN9VXB' }));
+  }
 </script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -35,7 +37,7 @@
      nothing needs it until you join a room, so there it's fetched at low
      priority, behind the lobby's own files and the room list; a link
      straight into a room (?room= or ?lobby=) fetches it as Play does. -->
-<script src="js/data.js?v=44d1e597bb"></script>
+<script src="js/data.js?v=268af07e87"></script>
 <script>if (!/[?&](room|lobby)=/.test(location.search)) SBData.load({ lowPriority: true });</script>
 <!-- A link straight into a room (?room= or ?lobby=) shows the room at once,
      with "Connecting…", instead of the lobby first. -->

@@ -566,3 +566,6 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - 919 more questions to play. Every question still left out as wrong was read again beside its packet, and these had a fix: a wrong key worked out, a lost number, formula or choice put back, a second right choice replaced. The set and packet pages still show what the packets print.
 - "Name any four of the six quarks" takes any four, and about 35 questions like it no longer want the whole list.
 - Questions that ask for an order in other words ("list … by coolest to hottest", "from innermost to outermost") no longer take the items in any order, about 30 questions.
+- Visits from a bot that says it comes from aocr.org are no longer counted in Google Analytics. It was about 30% of the users counted in the four weeks to December 22, 2026.
+- Search: the sitemap gives each set and packet page the day its words last changed, instead of the day of the last deploy for all of them.
+- Set List: the sets are in the page as it arrives, so they show at once and search engines can follow their links; before, a script added them.

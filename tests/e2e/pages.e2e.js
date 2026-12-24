@@ -165,6 +165,21 @@ test('sets and packets have their own addresses, and the old set? and packet? ad
   await ctx.close();
 });
 
+// Analytics isn't loaded for the bot that claims to come from aocr.org
+// (December 24, 2026); every other visit loads it.
+test('the Google tag is left out only for visits from aocr.org', async () => {
+  const ctx = await newContext(browser);
+  const page = await ctx.newPage();
+  let tags = 0;
+  page.on('request', (r) => { if (r.url().includes('googletagmanager.com/gtm.js?id=GTM-MHDN9VXB')) tags++; });
+  for (const [referer, want] of [['https://www.aocr.org/', 0], ['https://aocr.org/', 0], [undefined, 1], ['https://www.google.com/', 1], ['https://notaocr.org/', 1]]) {
+    tags = 0;
+    await page.goto(server.url + 'about', { waitUntil: 'load', referer });
+    assert.strictEqual(tags, want, String(referer));
+  }
+  await ctx.close();
+});
+
 // A packet's page names each question's subject as the packet prints it,
 // even where the bank files it under another (December 20, 2026): NSB
 // Regionals set 1 round 1 prints toss-up 5 as Earth Science and toss-up 6 as
