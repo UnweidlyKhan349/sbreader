@@ -21,7 +21,9 @@ const REPORT = process.env.SB_REPORT ? `
 addEventListener('load', function () {
   var id = function (i) { return document.getElementById(i); }, play = /solo/.test(location.pathname), search = /database/.test(location.pathname);
   setTimeout(function () { try { if (play) id('nextBtn').click(); if (search) { id('searchBox').value = 'krebs cycle'; id('searchBtn').click(); } } catch (e) { __errors.push('click: ' + e.message); } }, 6000);
-  setTimeout(function () {
+  setTimeout(function tell(late) {
+    // (a slow phone gets 40 seconds to load every question)
+    if (search && late !== true && !/Showing[^.]*results/.test(document.body.textContent)) { setTimeout(tell, 26000, true); return; }
     var r = { path: location.pathname, agent: navigator.userAgent, errors: __errors, width: document.documentElement.clientWidth, wide: document.documentElement.scrollWidth, data: typeof SBData !== 'undefined' };
     if (play) r.question = id('qDisplay').textContent.trim().slice(0, 80);
     if (search) r.found = (/Showing[^.]*results/.exec(document.body.textContent) || [''])[0];

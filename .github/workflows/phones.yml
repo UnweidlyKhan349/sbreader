@@ -53,13 +53,6 @@ jobs:
           xcrun simctl bootstatus "$udid"
       - name: Look at the site on it
         run: node tests/phones/look.js --shots shots
-      - name: Look at the live site on it, for comparison
-        if: always() && matrix.download
-        continue-on-error: true
-        run: |
-          git fetch --depth 1 origin main
-          git worktree add ../live FETCH_HEAD
-          SB_ROOT="$PWD/../live" node tests/phones/look.js --shots shots/live
       - name: Get Appium, which touches the simulator's screen
         # (Appium's app doesn't start on the old ones)
         if: always() && !matrix.download
