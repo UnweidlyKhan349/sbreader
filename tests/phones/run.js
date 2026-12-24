@@ -77,6 +77,8 @@ const note = (what) => console.log(`note ${what}`);
     });
   }
 
+  if (b.twice) await part('a bare button on an empty page', async () => { await b.goto(url('tap-test')); await b.tap('#bare'); say(true, 'a bare button on an empty page is tapped'); });
+
   // (Safari on the Mac has no phone's menu or settings panel)
   const phone = kind !== 'safari';
   if (phone) await part('menu', async () => {
@@ -121,7 +123,7 @@ const note = (what) => console.log(`note ${what}`);
     await errors('Play');
     if (b.twice) {
       await b.twice('#nextBtn');
-      say(await scale() < 1.02, 'Play: two quick taps on Next do not zoom', `zoom ${await scale()}`);
+      say(await scale() < 1.02, 'Play: a double tap on Next does not zoom', `zoom ${await scale()}`);
     }
   });
   await part('no connection', async () => {
