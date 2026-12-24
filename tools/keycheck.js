@@ -182,8 +182,8 @@ const cmds = {
       const F = [], A = new Map(), N = [];
       const also = (q) => ((q.answer.accept || []).length ? ' | ALSO: ' + q.answer.accept.join('; ') : ' | ALSO: (none)');
       for (const l of fs.readFileSync(f, 'utf8').split('\n')) {
-        const m = l.match(/^(\d+)\|(a|rm|q|s|alt|not)\|(.*)$/);
-        if (!m) continue;
+        const m = l.match(/^(\d+)\|(a|rm|q|s|alt|not|doubt)\|(.*)$/);
+        if (!m) { if (l.trim()) console.log('BAD LINE', l.slice(0, 120)); continue; }
         const q = by.get(+m[1]);
         if (!q) continue;
         if (m[2] === 'alt' || m[2] === 'not') {
@@ -197,7 +197,7 @@ const cmds = {
           }
         } else {
           if (m[2] === 's') { const to = m[3].split('|')[0].trim().toLowerCase(); if (!SUBJECTS.has(to) || to === q.subject) continue; }
-          let want = 'rm', why = m[3];
+          let want = m[2] === 'doubt' ? 'doubt' : 'rm', why = m[3];
           if (m[2] === 'q') { const k = m[3].lastIndexOf(']|'); want = 'q=' + (k >= 0 ? m[3].slice(0, k + 1) : m[3]); why = k >= 0 ? m[3].slice(k + 2) : ''; }
           else if (m[2] === 'a' || m[2] === 's') { const k = m[3].indexOf('|'); want = m[2] + '=' + (k >= 0 ? m[3].slice(0, k) : m[3]).trim(); why = k >= 0 ? m[3].slice(k + 1) : ''; }
           else why = m[3].replace(/^\|/, '');
@@ -240,7 +240,7 @@ const cmds = {
       const isList = (l) => /^\d+\|(?:ac|rj)\|/.test(l.trim());
       const keyChanged = new Set(), settled = new Set();
       for (const l of [...vlines.filter((x) => !isList(x)), ...vlines.filter(isList)]) {
-        const m = l.trim().match(/^(\d+)\|(a|rm|q|s|keep|drop|rmac|ac|rj)\|(.*)$/);
+        const m = l.trim().match(/^(\d+)\|(a|rm|q|s|keep|drop|rmac|ac|rj|both)\|(.*)$/);
         if (!m) { if (l.trim()) c.bad++; continue; }
         const id = +m[1], act = m[2], val = m[3].trim(), q = by.get(id);
         if (!q) { c.bad++; continue; }
@@ -267,6 +267,12 @@ const cmds = {
           f.seen = true;
           if (act === 'keep') { c.dropped++; continue; }
           if (act === 'drop') { c.dropped++; if (!/\bALSO\b|accept/i.test(f.line.split(' | WHY: ')[1] || '')) settled.add(id); continue; }
+          if (act === 'both') {   // another answer that is just as right: an accept
+            if (q.format !== 'SA' || !val) { c.bad++; continue; }
+            fix = `${id}|ac|${val}`; c.both = (c.both || 0) + 1;
+            if (!have.has(fix)) { out.push(fix); have.add(fix); }
+            continue;
+          }
           const wantAct = f.want === 'rm' ? 'rm' : f.want[0];
           const wantVal = f.want === 'rm' ? '' : f.want.slice(2);
           let agree = act === wantAct;
@@ -281,7 +287,9 @@ const cmds = {
             }
           } else if (agree && act === 'q') {
             let x, y; try { x = JSON.parse(val); y = JSON.parse(wantVal); } catch (e) { agree = false; }
-            agree = agree && Array.isArray(x) && Array.isArray(y) && x.length === 2 && x[0] === y[0] && norm(x[1]) === norm(y[1]) && q.question.includes(x[0]);
+            // In the fact check the second reader's wording is the one used.
+            if (agree && FACTS && Array.isArray(x) && x.length === 2 && x[0] && x[1] !== undefined && (q.question.includes(x[0]) || (q.choices && Object.values(q.choices).filter((v) => String(v).includes(x[0])).length === 1))) y = x;
+            agree = agree && Array.isArray(x) && Array.isArray(y) && x.length === 2 && x[0] === y[0] && norm(x[1]) === norm(y[1]) && (FACTS || q.question.includes(x[0]));
             if (agree) fix = `${id}|q|${JSON.stringify(y)}`;
           } else if (agree && act === 's') {
             agree = val.toLowerCase() === wantVal.trim().toLowerCase() && SUBJECTS.has(val.toLowerCase()) && val.toLowerCase() !== q.subject;

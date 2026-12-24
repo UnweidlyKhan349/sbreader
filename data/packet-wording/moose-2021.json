@@ -1,12 +1,18 @@
 {
+"73790":{"q":"Researchers are studying how vitamin E acetate, a chemical found in vaping oils, affects the lungs when directly inhaled. Specifically, this chemical damages the pulmonary surfactant, a membrane surrounding what small air sacs that allow gaseous exchange in the lungs?"},
 "73822":{"q":"If Person A yells at 80 decibels and Person B yells at 100 decibels, what is the ratio of loudness of Person A to Person B?"},
+"73837":{"q":"If the average lifespan of a red blood cell is 4 months, which of the following is closest to the amount of time the cell spends in interphase?"},
 "73866":{"q":"Log base 3 of x equals log base 27 of 1728. What is x?"},
 "73867":{"q":"x is inversely proportional to the cube root of y. When x = 4, y = 8. What does x equal when y = 27?"},
+"73882":{"q":"Which of the following is NOT a micronutrient essential to plants?"},
+"73888":{"c":{"W":"Outside to inside of the membrane","X":"Inside to outside of the membrane","Y":"No sodium ion transport will occur spontaneously","Z":"There is not enough information to determine the direction of sodium ion transport ANSWER:"}},
+"73925":{"q":"Deletion of three nucleotides from a strand of single-stranded DNA could cause which of the following to occur: 1) Loss of an amino acid 2) Frameshift mutation 3) Nonsense mutation"},
 "73945":{"q":"The escape velocity of a planet is denoted as v. If the planet's mass is multiplied by the square root of 2 and the planet's radius is decreased by a factor of the square root of 32, what is the new escape velocity in terms of v?"},
 "73968":{"q":"Curiosity and Perseverance, the only currently active rovers on Mars, both generate electricity using which of the following sources?"},
 "73971":{"q":"What is 64 squared?"},
 "73980":{"q":"By name or number, order the following 4 mathematical discoveries from earliest to latest: 1) Euler discovers how to construct a 17 sided polygon 2) Euclid writes the Elements 3) Heron's formula is discovered 4) The golden ratio is discovered","t":"2, 3, 4, 1"},
 "73993":{"q":"In 2012, scientists at SLAC discovered the Higgs boson, a particle that gives other fundamental particles what property?"},
+"74025":{"q":"Researchers at the Argonne National Laboratory are using the Advanced Photon Source to help study drugs for the treatment of COVID-19. COVID-19 is a single stranded RNA virus, which is about how long in diameter?"},
 "74054":{"c":{"W":"At frequencies lower than the resonant frequency the voltage leads the current","X":"At frequencies higher than the resonant frequency the current leads the voltage","Y":"The total impedance of the circuit can be reduced by arranging all the resistors in parallel","Z":"The total impedance of the circuit can be reduced by arranging all the resistors in series"}},
 "85398":{"q":"If log base 10 of 2 is 0.301 and log base 10 of 3 is 0.477, how many digits long is 6^30?"}
 }

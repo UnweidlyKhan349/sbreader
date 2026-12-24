@@ -32,6 +32,10 @@ for g in practice other team official school; do node tools/keycheck.js chunks <
 
 (`chunks` numbers files after the ones already in `<dir>`.) If the scratch directory is lost, cut again; ids already in `checked-ids.txt` are skipped, so the new chunks hold only what is left.
 
+## The fact check
+
+Begun December 24, 2026, on the owner's word ("use agents to help you scan through every single question"): a third reading of every question, for facts only. A **reader** (`docs/audit/FACT-CHECK-INSTRUCTIONS.md`, the smaller model, two chunks each) answers the questions before it is shown the keys; a **verifier** (`docs/audit/FACT-VERIFY-INSTRUCTIONS.md`, the stronger model, five to eight chunks each) judges every finding. Run it with `KEYCHECK_FACTS=1` in front of every `tools/keycheck.js` command: it then keeps its own list of read questions (`docs/audit/fact-checked-ids.txt`), cuts `q_NNN`/`k_NNN` files, and never leaves a question out by itself: whatever the two disagree on, or both call unusable, is in `disputed.txt` to be mended by hand. Read every new key before `apply`. Each part's findings, second opinions and applied lines are kept in `docs/audit/fact-check-2026-12-part*.txt`. `KEYCHECK_FACTS=1 node tools/keycheck.js status` says what is left.
+
 ## One wave
 
 Reviewer agents: one per chunk, `general-purpose`, on the smaller, faster model, in the background, at most 20 at once. Prompt:
