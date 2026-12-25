@@ -1,5 +1,13 @@
-# Fact check of the whole bank (docs/audit/HANDOFF.md, "The fact check"). Part 10: chunks 367 368. Same form as part 1.
+# Fact check of the whole bank (docs/audit/HANDOFF.md, "The fact check"). Part 10: chunks 366 367 368. Same form as part 1.
 == READER
+87633|doubt||the question asks which enzyme breaks catecholamines down in the synaptic cleft; MAO, the key's answer, sits on the outer mitochondrial membrane inside the presynaptic terminal and glia and can only act after reuptake, while COMT is the enzyme that works in the cleft itself
+8007|q|["What types of electron transitions are responsible for the fine structure peaks","What types of transitions are responsible for the fine structure peaks"]|the fine structure on the MO2 and MO3 bands is vibrational structure of the ion, not electron transitions; the key itself answers vibrational
+28627|doubt||tunneling probability goes as e to the (-2 kappa L), so the number multiplying the barrier thickness is -2 and the choice set offers -1 and -2 exactly to test the amplitude-versus-probability factor of 2; the key gives -1, which fits only a loose P proportional to e to the (-L)
+86732|q|["W) 106 X) 212 Y) 318 Z) 424","W) -106 X) -212 Y) -318 Z) -424"]|standard free energy = -nFE = -2 x 96500 x 1.10 = -212 kJ per mole; the Daniell cell is spontaneous so the value is negative, but every choice as printed is positive
+86953|doubt||the picture shows the staggered rotamer of ferrocene (the top ring has a C-C bond nearest the viewer while the bottom ring has a single carbon nearest, so the rings are offset by 36 degrees), whose point group is D5d; the key's D5h is right for the eclipsed ground-state molecule but not for the structure shown
+86966|doubt||the key makes ring proton A the most acidic, but C and D are two protons of the same methyl group and benzylic C-H (toluene, pKa about 41-43, and far more acidic than benzene in the gas phase) is at least as acidic as an aryl C-H; if a methyl proton is the answer then C and D are equivalent and the question has two right choices
+118016|q|["a binary silicate magma system","a binary aluminum-magnesium system, used here as an analogue for a magma system"]|the picture is the Al-Mg alloy phase diagram (alpha-Al, Al3Mg2, Al12Mg17, alpha-Mg, eutectic at 450 C and about 37 wt percent Mg) and part II itself asks about alpha-Al and Al3Mg2; there is no silicate in it
+118038|q|["species 1 and 3 make 2","species A and C make B"]|the graph labels its three states A (Mn2+), B (Mn3+) and C (MnO2), as the question's own first line says; there are no species 1, 2 and 3 in it
 68955|q|["atomic number versus mass number","atomic number versus neutron number"]|the horizontal axis of the chart in the picture is N, the neutron number; only on a Z-N chart are the magic numbers vertical lines at 50, 82 and 126
 68955|q|["special values of mass numbers at","special values of neutron number at"]|50, 82 and 126 are magic numbers of neutrons (N), not mass numbers
 86697|doubt||part 2, key Eccentricity: in the equation of time the obliquity term is the bigger one (amplitude about 9.9 minutes against about 7.6 minutes for eccentricity), so obliquity is chiefly responsible for the east-west width too; eccentricity makes the two lobes unequal. Many popular sources say eccentricity
@@ -38,6 +46,14 @@
 87592|a|1) PHASONS; 2) 10|the pattern has rings of ten equal spots 36 degrees apart about the center (the ring of large spots has 10), the tenfold pattern along a fivefold axis of an icosahedral quasicrystal; eightfold symmetry isn't possible in one
 87592|q|["The mineral, termed icosahedrite, is","A related quasicrystal, the mineral icosahedrite, is"]|icosahedrite is an aluminum-copper-iron quasicrystal (Al63Cu24Fe13), not the magnetic rare earth binary one made at Ames Laboratory
 == SECOND
+87633|both|1) PNMT; 2) CATECHOLAMINES; 3) CATECHOL-O-METHYLTRANSFERASE (COMT)
+8007|q|["What types of electron transitions are responsible","What types of transitions are responsible"]
+28627|drop|
+86732|q|["closest to the standard Gibbs free energy change","closest to the magnitude of the standard Gibbs free energy change"]
+86953|both|1) +2; 2) D5d
+86966|q|["The hydrogen atom labeled by","The aromatic hydrogen atom labeled by"]
+118016|q|["a binary silicate magma system","a binary aluminum-magnesium system"]
+118038|q|["species 1 and 3 make 2","species A and C make B"]
 68955|q|["atomic number versus mass number","atomic number versus neutron number"]
 68955|q|["special values of mass numbers at","special values of neutron number at"]
 86697|drop|
@@ -127,3 +143,21 @@
 9943|a|Y
 66722|a|Y
 59932|a|[POLYSACCHARIDE, STARCH]; [DISACCHARIDE, MALTOSE, REDUCING SUGAR]
+8007|q|["What types of electron transitions are responsible","What types of transitions are responsible"]
+86732|q|["closest to the standard Gibbs free energy change","closest to the magnitude of the standard Gibbs free energy change"]
+86953|ac|1) +2; 2) D5d
+118016|q|["a binary silicate magma system","a binary aluminum-magnesium system"]
+118038|q|["species 1 and 3 make 2","species A and C make B"]
+87633|a|1) PNMT; 2) CATECHOLAMINES; 3) MONOAMINE OXIDASE
+87633|ac|PHENYLETHANOLAMINE N-METHYLTRANSFERASE
+87633|ac|1) PNMT; 2) CATECHOLAMINES; 3) MAO
+87633|ac|1) PNMT; 2) CATECHOLAMINES; 3) COMT
+87633|ac|1) PNMT; 2) CATECHOLAMINES; 3) CATECHOL-O-METHYLTRANSFERASE
+86966|q|["The hydrogen atom labeled by","The aromatic hydrogen atom labeled by"]
+86859|q|["2) Mineralized skeleton","2) Bony skeleton"]
+28600|q|["What is the bond order of the psi-2 molecular orbital?","How many net bonding interactions are in the psi-2 molecular orbital?"]
+86879|ac|1) +6; 2) 14
+87660|ac|1) CARBOXYLIC ACIDS; 2) 2 ONLY; 3) W
+87669|ac|I) CARBONIZATION; II) 3, 2, 1; III) A = 2, B = 3, C = 1
+54145|ac|1) A IS STELLAR PLATE, B IS CAPPED COLUMN, C IS NEEDLE; 2) C, B, A
+28627|q|["The probability of quantum tunneling is proportional to e to what power of barrier thickness?","If κ is the decay constant inside the barrier, the amplitude of the wavefunction falls off as e to what multiple of κ times the barrier thickness?"]

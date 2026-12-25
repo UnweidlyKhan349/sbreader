@@ -19,6 +19,7 @@
 "7995":{"q":"How many times do the functions sin(x) and cos(2x) cross each other from x = 0 to x = 2π, inclusive?"},
 "8003":{"q":"Scientists at Brookhaven National Lab are studying the extent to which cancer cell ATP production uses the citric acid cycle. Which of the following anaplerotic reactions is not one that occurs in the citric acid cycle?"},
 "8006":{"q":"Cyclopentadienyl [cyclo-penta-di-een-il] is a common organometallic ligand. How many electrons does a neutral cyclopentadienyl ligand donate to the metal atom it coordinates with?"},
+"8007":{"q":"The provided diagram shows the photoelectron spectroscopy results after analyzing water. Answer the following 2 questions about the diagram: 1) According to molecular orbital theory, how many nonbonding electrons are there in a water molecule? 2) What types of electron transitions are responsible for the fine structure peaks in the MO2 and MO3 orbitals?"},
 "8012":{"al":"8 + 3√2"},
 "8015":{"q":"Scientists at SLAC National Accelerator Facility are using the LINAC coherent light source to study the physics of photon interaction. Two of the most common methods of high energy photon production are undulators and free electron lasers. Using the given image and assuming [N e] is number of electrons and [N p] is the number of poles, provide the letters of the formula and the emission spectra for both undulators and free electron lasers","al":"Undulator is C and W, free electron laser is D and X"},
 "8017":{"al":"Inverse Compton (DO NOT ACCEPT: Compton)"},
