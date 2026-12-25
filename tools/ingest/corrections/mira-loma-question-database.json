@@ -1877,7 +1877,7 @@
 {"i":102357,"m":100,"sub":{"a":["t","l"]}},
 {"i":102358,"m":101},
 {"i":102359,"m":102},
-{"i":102360,"m":103,"sub":{"a":["t","l"]}},
+{"i":102360,"m":103,"set":{"q":"R Hydrae is an example of this type of variable star, a class of pulsating variable stars characterized by very red colors, pulsation periods longer than 100 days, and light amplitudes greater than one magnitude."},"sub":{"a":["t","l"]}},
 {"i":102361,"m":104,"set":{"q":"Which of the following minerals would have a hardness on Moh's hardness scale of 9?"},"sub":{"a":["t","l"]}},
 {"i":102362,"m":105,"sub":{"a":["t","l"]}},
 {"i":102363,"m":106,"set":{"s":"bio"},"sub":{"a":["t","l"]}},
@@ -2453,7 +2453,7 @@
 {"i":102868,"m":35},
 {"i":102869,"m":36,"set":{"n":19,"c.Y":"The glucose level exceeds the threshold level and there are too few glucose transporters","a.t":"The glucose level exceeds the threshold level and there are too few glucose transporters"},"sub":{"a":["t","l"]}},
 {"i":102870,"m":37,"set":{"a.ax":["Re","Reynolds","RN"]}},
-{"i":102871,"m":38,"set":{"n":20,"a.ax":["TERMINAL VELOCITY; settling velocity"]}},
+{"i":102871,"m":38,"set":{"n":20,"a.ax":["TERMINAL VELOCITY","SETTLING VELOCITY"]}},
 {"i":102872,"m":39,"set":{"q":"2-propanone and propen-2-ol are which type of isomers?","a.ax":["keto-enol tautomers","tautomerism"]}},
 {"i":102873,"m":41},
 {"i":102874,"m":42,"set":{"n":22}},
@@ -2858,7 +2858,6 @@
 {"i":103265,"m":36,"set":{"s":"bio","a.ax":["coenzyme Q","CoQ","COENZYME Q-10","coenzyme Q10","coq10"]}},
 {"i":103266,"m":37}],
 [
-{"i":103267,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":52,"q":"R Hydrae is an example of this type of variable star, a class of pulsating variable stars characterized by very red colors, pulsation periods longer than 100 days, and light amplitudes greater than one magnitude.","c":true,"c.W":"Mira variable","c.X":"Cepheid variable","c.Y":"Algol variable","c.Z":"RR Lyrae variable","a":true,"a.t":"Mira variable","a.l":"W","pg":1},"order":["s","f","qt","n","q","c","a","pg"]},
 {"i":103268,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":54,"q":"Type of commensalism, this type of symbiosis involves one organism using another for housing purposes, such as epiphytic plants.","c":true,"c.W":"Phoresy","c.X":"Inquilinism","c.Y":"Metabiosis","c.Z":"Neutralism","a":true,"a.t":"Inquilinism","a.l":"X","pg":1},"order":["s","f","qt","n","q","c","a","pg"]},
 {"i":103269,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":66,"q":"Classic Cassegrain telescope would fit into which of the following telescope categories?","c":true,"c.W":"Catoptric","c.X":"Dioptric","c.Y":"Catadioptric","c.Z":"Dobsonian","a":true,"a.t":"Catoptric","a.l":"W","pg":1},"order":["s","f","qt","n","q","c","a","pg"]}],
 [
@@ -7415,7 +7414,7 @@
 {"i":107832,"m":3,"sub":{"a":["t","l"]}},
 {"i":107833,"m":4,"set":{"a.ax":["ATP synthetase","complex V","F1F0 ATP synthase","F0F1 ATP synthase","F0F1 ATPase","f1fo atpase"]}},
 {"i":107834,"m":5,"set":{"c.Z":"Not enough information is given"},"sub":{"a":["t","l"]}},
-{"i":107835,"m":6,"set":{"a.ax":["GREEN; yellow-green"]}},
+{"i":107835,"m":6,"set":{"a.ax":["GREEN","YELLOW-GREEN"]}},
 {"i":107836,"m":7,"sub":{"a":["t","l"]}},
 {"i":107837,"m":8},
 {"i":107838,"m":9,"set":{"q":"You are standing on a sidewalk, and a fire truck races by with its siren blaring. While the truck is passing you, the siren's pitch will sound—"},"sub":{"a":["t","l"]}},
@@ -7980,7 +7979,7 @@
 {"i":108372,"m":20,"set":{"n":20}},
 {"i":108373,"m":21,"set":{"n":21}},
 {"i":108374,"m":22,"set":{"n":22,"a.ax":["burette"]}},
-{"i":108376,"m":24,"set":{"s":"phys","n":24,"a.ax":["WATTS PER SQUARE METER; microwatts per square centimeter; milliwatts per square centimeter"]}},
+{"i":108376,"m":24,"set":{"s":"phys","n":24,"a.ax":["WATTS PER SQUARE METER","MICROWATTS PER SQUARE CENTIMETER","MILLIWATTS PER SQUARE CENTIMETER"]}},
 {"i":108377,"m":25,"set":{"s":"ess","n":25,"a.t":"-31"}},
 {"i":125307,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":26,"q":"What power series represents a smooth function near a point using the values of all of its derivatives at that point?","a":true,"a.t":"Taylor series","a.ax":["Taylor Expansion"]},"order":["qt","n","s","f","q","a"]}],
 [

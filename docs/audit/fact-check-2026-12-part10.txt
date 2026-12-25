@@ -1,0 +1,129 @@
+# Fact check of the whole bank (docs/audit/HANDOFF.md, "The fact check"). Part 10: chunks 367 368. Same form as part 1.
+== READER
+68955|q|["atomic number versus mass number","atomic number versus neutron number"]|the horizontal axis of the chart in the picture is N, the neutron number; only on a Z-N chart are the magic numbers vertical lines at 50, 82 and 126
+68955|q|["special values of mass numbers at","special values of neutron number at"]|50, 82 and 126 are magic numbers of neutrons (N), not mass numbers
+86697|doubt||part 2, key Eccentricity: in the equation of time the obliquity term is the bigger one (amplitude about 9.9 minutes against about 7.6 minutes for eccentricity), so obliquity is chiefly responsible for the east-west width too; eccentricity makes the two lobes unequal. Many popular sources say eccentricity
+86730|doubt||the two parabolas of Enneper's surface (z = x^2/8 - 1 in one plane, z = 1 - y^2/8 in the perpendicular plane) are focal parabolas: each has its focus at the other's vertex (z = 1 and z = -1), so they do not share a focus as the question says; the term for such a pair is focal parabolas, not homofocal
+86772|q|["what surface features, shown at A?","what surface features?"]|the picture has no label A
+86772|q|["shown in figure B?","shown in the figure?"]|the picture has no figure B; it is one figure, with the words Sun Spot Pair and Prominence written on it
+86803|q|["Hawking radiation is proportional to what power","The temperature of Hawking radiation is proportional to what power"]|the temperature goes as M^-1 (the key); the radiation itself (its power) goes as M^-2
+86828|q|["the eutectic point located","the minimum melting point located"]|albite and K-feldspar form a complete solid solution here (labeled in the picture); liquidus and solidus touch at a thermal minimum, which is not a eutectic
+86954|doubt||the picture shows quasar spectra with the Lyman-alpha forest (lines crowded below 1216 angstroms in Q1422+2309), which is made by thin, mostly ionized gas between galaxies, the intergalactic medium; it is not an area of the interstellar medium and not an H I region (key). Part 1 seems to want Lyman-alpha forest
+87561|a|1) S IS A NONCONFORMITY; R IS AN ANGULAR UNCONFORMITY AND A NONCONFORMITY; 2) G, H, I, F, J, K|below S there are only schist (metamorphic) and granite (igneous), with no tilted sedimentary layers, so S is a nonconformity only; R cuts tilted layers on the left and schist on the right, so R is both
+87566|doubt||part 1, key White dwarfs: the general baryon form shown (with hyperons such as Sigma and Omega in part 2) is the cooling process of neutron stars, the standard answer; some sources do say it is especially important in white dwarfs. Neutron stars should at least be accepted
+87580|q|["J1216+0709, the first triple-lobed radio galaxy discovered by the Very Large Array","J1216+0709, a triple-lobed radio galaxy"]|its third pair of lobes was found with the Giant Metrewave Radio Telescope (2016), and other triple-double galaxies (B0925+420, Speca) were known before it
+87585|doubt||part 3: the Ryu-Takayanagi formula relates the entanglement entropy of a region of a boundary theory to the area of a minimal surface in the bulk; it does not relate a black hole's entropy to the maximum entropy in a region, though the key (Bekenstein bound) is right for the last words
+87618|q|["the b and c axes","the a and b axes"]|rutile is tetragonal with a = b, and c is the short, different axis, as in the unit cell drawn
+87630|q|["four thin sections in plane polarized light","four thin sections"]|only W is in plane polarized light; X (black garnet, gray quartz), Y (interference colors) and Z (black and white lamellae) are seen between crossed polarizers
+87640|q|["four thin sections in plane polarized light","four thin sections"]|only W is in plane polarized light; X (black garnet, gray quartz), Y (interference colors) and Z (black and white lamellae) are seen between crossed polarizers
+87648|doubt||part 2: grazing gastropods (limpets, periwinkles) are at least as well known for this bioerosion as chitons, so Gastropoda is a second right answer
+87656|doubt||the vertical axis of the picture is apparent magnitude (the brightest Pleiades star, Alcyone, is at 2.9, its apparent magnitude), not absolute; and highest absolute magnitude means the brightest star only for the key's 200 parsecs, not the highest number (16.4)
+118041|q|["the arrow from letter B","the arrow from letter D"]|the dashed line of the potentiometric surface is at D; B points at the water level in the open recharge area
+123109|q|["identify all three of the labeled configurations","identify all of the three labeled configurations"]|only A and C (conjunction and opposition) are fully lit; at quadrature (B) the planet is slightly gibbous, and the key gives A and C
+29281|a|61/36 S|triangle ADO is similar to triangle ABC (30 degrees at A, and angle D = angle B on the same arc AC), with AO = 10 matching AC = 12, so its area is (10/12)^2 S = 25/36 S and the total is 61/36 S; the key 61/25 = 1 + 36/25 has the ratio upside down. (The figure is over-determined: its angles alone would give AO/AC = sin 29/sin 59 = 0.57, not 10/12)
+86936|doubt||3 x 10^12 is ln 20 for each of 10^12 tiles, as if every tile could be chosen freely; that is only an upper bound. In an exact tiling a tile beside a taller one leaves a notch of its own width that only tiles filling it exactly can follow, so most choices are forced and the true value is far smaller
+118011|q|["Given that the picture on the left has 32 faces and 32 vertices, how many edges does it have?","If a polyhedron of that genus has 32 faces and 32 vertices, how many edges does it have?"]|the solid in the picture is a ring of 6 segments with 4 sides each: 24 faces and 24 vertices, not 32
+7990|doubt||the key 27 is 2.7R with the sphere's size ignored, but the question gives a radius of 0.5 m: the center moves on a circle of 9.5 m, so the drop is 2.7 x 9.5 = 25.65 m (the h of the picture), or 26.15 m for the center's height
+8015|q|["SLAC National Accelerator Facility","SLAC National Accelerator Laboratory"]|the laboratory's name
+28947|q|["such that it traverses a circle","such that their hand traverses a circle"]|it reads as the mass, which can't be a quarter circle ahead of itself; the hand moves on the 2 cm circle, which gives the key: tension 0.1 x 25 x 4 = 10 N times hand speed 0.1 m/s = 1 W
+39096|doubt||key X, but the best shape (r^2 proportional to cos theta) is only slightly flattened, 1.24 times as wide as deep; X as drawn is 1.6 times and Y 1.07 times. Turning the drawn outlines about the axis, for equal volume, gives field 2.59 for X and 2.60 for Y (sphere 2.60, best 2.67): Y is as good as X or slightly better
+86693|q|["between the positive and negative magnets","between the north and south magnetic poles"]|magnets have north and south poles, labeled N and S in the picture, not positive and negative
+86731|q|["U-tube barometer","U-tube manometer"]|a U-tube that compares two pressures P1 and P2 is a manometer
+86736|q|["is accelerating down at 3 meters per second squared","is accelerating at 3 meters per second squared"]|the block M1 lies on a level table and moves sideways to the pulley, not down, which is why gravity does no work on it
+86768|doubt||at every point of the z axis above the center of four charges +q, -q, +q, -q the field is exactly zero (also with the sheet), so it can't be 64 N/C; the key 2 is the r^-5 falloff of a quadrupole and its image, which holds only along a slanted direction
+86866|q|["an open switch connected in parallel","an open switch connected in series"]|the picture shows one loop with all four parts in series, and the key 2 sqrt(L/C) is the series result (in parallel it would be (1/2) sqrt(L/C))
+86923|doubt||part 2: the ratio depends on how the field falls with distance, which isn't given. The key 1/16 needs B proportional to 1/x^2; a small coil's far field falls as 1/x^3, giving voltages 2 x (1/2)^4 = 1/8 and heat 1/64, and close to the coils it depends on their radius
+86943|doubt||part 1, key Out of the page: by the arrow the front side moves right, so the angular momentum points up; a downward blow on the arm at the right of the picture (Shayan's left) gives a torque into the page, so the axis tips into the page (Y) by the usual gyroscope rule. Strictly, right after the blow the head starts to move right (X). Neither is Z
+86950|a|0.54|the line from feet (1.8, 0) to head center (0.3, 2) is 2.5 m; the rod is 2.2 m, its center 1.1 m from the feet, 0.66 m across. Torques about the feet: N(2) = 30g(1.5) + 30g(0.66), N = 32.4g; friction = N, floor force 60g, so mu = 32.4/60 = 0.54. The key 0.42 = 30(0.84)/60 leaves out the floor force's torque about the head
+87592|a|1) PHASONS; 2) 10|the pattern has rings of ten equal spots 36 degrees apart about the center (the ring of large spots has 10), the tenfold pattern along a fivefold axis of an icosahedral quasicrystal; eightfold symmetry isn't possible in one
+87592|q|["The mineral, termed icosahedrite, is","A related quasicrystal, the mineral icosahedrite, is"]|icosahedrite is an aluminum-copper-iron quasicrystal (Al63Cu24Fe13), not the magnetic rare earth binary one made at Ames Laboratory
+== SECOND
+68955|q|["atomic number versus mass number","atomic number versus neutron number"]
+68955|q|["special values of mass numbers at","special values of neutron number at"]
+86697|drop|
+86730|drop|
+86772|q|["what surface features, shown at A?","what surface features?"]
+86772|q|["shown in figure B?","shown in the figure?"]
+86803|q|["Hawking radiation is proportional to what power","The temperature of Hawking radiation is proportional to what power"]
+86828|q|["the eutectic point located","the minimum melting point located"]
+86954|drop|
+87561|a|1) S IS A NONCONFORMITY; R IS AN ANGULAR UNCONFORMITY AND A NONCONFORMITY; 2) G, H, I, F, J, K
+87566|both|1) NEUTRON STARS; 2) 1 AND 2; 3) 1 AND 2
+87580|q|["J1216+0709, the first triple-lobed radio galaxy discovered by the Very Large Array","J1216+0709, a triple-lobed radio galaxy"]
+87585|drop|
+87618|q|["the b and c axes","the a and b axes"]
+87630|q|["four thin sections in plane polarized light","four thin sections"]
+87640|q|["four thin sections in plane polarized light","four thin sections"]
+87648|both|I) TAFONI; II) GASTROPODA
+87656|q|["the star of the highest V-band absolute magnitude","the star of the brightest V-band absolute magnitude"]
+118041|q|["the arrow from letter B","the arrow from letter D"]
+123109|q|["identify all three of the labeled configurations","identify all of the three labeled configurations"]
+29281|a|61/36 S
+86936|rm|
+118011|q|["Given that the picture on the left has 32 faces and 32 vertices, how many edges does it have?","If a polyhedron of that genus has 32 faces and 32 vertices, how many edges does it have?"]
+7990|q|["a uniform sphere of radius 0.5 meters and mass 60kg","a small uniform sphere of mass 60kg"]
+8015|q|["SLAC National Accelerator Facility","SLAC National Accelerator Laboratory"]
+28947|q|["such that it traverses a circle","such that their hand traverses a circle"]
+39096|drop|
+86693|q|["between the positive and negative magnets","between the north and south magnetic poles"]
+86731|q|["U-tube barometer","U-tube manometer"]
+86736|q|["is accelerating down at 3 meters per second squared","is accelerating at 3 meters per second squared"]
+86768|q|["If the electric field at z = 3 meters is 64 Newtons per Coulomb, then in Newtons per Coulomb, what is the electric field at z = 6 meters?","If the electric field at a point 3 meters from the center of the square is 64 Newtons per Coulomb, then in Newtons per Coulomb, what is the electric field 6 meters from the center in the same direction?"]
+86866|q|["an open switch connected in parallel","an open switch connected in series"]
+86923|q|["the heat dissipated in setup A to setup B?","the heat dissipated in setup A to setup B, assuming the primary's magnetic field falls off as 1 over x squared?"]
+86943|a|1) X) Right; 2) X) Phi
+86950|a|0.54
+87592|a|1) PHASONS; 2) 10
+87592|q|["The mineral, termed icosahedrite, is","A related quasicrystal, the mineral icosahedrite, is"]
+== APPLIED
+68955|q|["atomic number versus mass number","atomic number versus neutron number"]
+68955|q|["special values of mass numbers at","special values of neutron number at"]
+86772|q|["what surface features, shown at A?","what surface features?"]
+86772|q|["shown in figure B?","shown in the figure?"]
+86803|q|["Hawking radiation is proportional to what power","The temperature of Hawking radiation is proportional to what power"]
+86828|q|["the eutectic point located","the minimum melting point located"]
+87580|q|["J1216+0709, the first triple-lobed radio galaxy discovered by the Very Large Array","J1216+0709, a triple-lobed radio galaxy"]
+87618|q|["the b and c axes","the a and b axes"]
+87630|q|["four thin sections in plane polarized light","four thin sections"]
+87640|q|["four thin sections in plane polarized light","four thin sections"]
+118041|q|["the arrow from letter B","the arrow from letter D"]
+123109|q|["identify all three of the labeled configurations","identify all of the three labeled configurations"]
+118011|q|["Given that the picture on the left has 32 faces and 32 vertices, how many edges does it have?","If a polyhedron of that genus has 32 faces and 32 vertices, how many edges does it have?"]
+8015|q|["SLAC National Accelerator Facility","SLAC National Accelerator Laboratory"]
+28947|q|["such that it traverses a circle","such that their hand traverses a circle"]
+86693|q|["between the positive and negative magnets","between the north and south magnetic poles"]
+86731|q|["U-tube barometer","U-tube manometer"]
+86736|q|["is accelerating down at 3 meters per second squared","is accelerating at 3 meters per second squared"]
+86866|q|["an open switch connected in parallel","an open switch connected in series"]
+87592|q|["The mineral, termed icosahedrite, is","A related quasicrystal, the mineral icosahedrite, is"]
+87656|q|["the star of the highest V-band absolute magnitude","the star of the brightest V-band absolute magnitude"]
+7990|q|["a uniform sphere of radius 0.5 meters and mass 60kg","a small uniform sphere of mass 60kg"]
+86768|q|["If the electric field at z = 3 meters is 64 Newtons per Coulomb, then in Newtons per Coulomb, what is the electric field at z = 6 meters?","If the electric field at a point 3 meters from the center of the square is 64 Newtons per Coulomb, then in Newtons per Coulomb, what is the electric field 6 meters from the center in the same direction?"]
+86923|q|["the heat dissipated in setup A to setup B?","the heat dissipated in setup A to setup B, assuming the primary's magnetic field falls off as 1 over x squared?"]
+86936|q|["what is the natural log of the number of ways to tile it with","estimate the natural log of the number of ways to tile it, treating every tile as free to be any size, with"]
+87561|a|1) S IS A NONCONFORMITY; R IS AN ANGULAR UNCONFORMITY AND A NONCONFORMITY; 2) G, H, I, F, J, K
+87566|ac|1) NEUTRON STARS; 2) 1 AND 2; 3) 1 AND 2
+87648|ac|I) TAFONI; II) GASTROPODA
+29281|a|61/36 S
+86950|a|0.54
+87592|a|1) PHASONS; 2) 10
+86943|a|1) X) Right; 2) X) Phi
+85819|q|["What is the chance that Pam wins first place?","What is the chance that a painting that won First Prize is Pam's?"]
+24481|q|["Identify the HOMO of each of","Identify the spin state of each of"]
+39435|q|["vibrational nodes","vibrational modes"]
+5823|q|["more than doubles Jupiter’s magnetic field strength","more than doubles the size of Jupiter’s magnetosphere"]
+5823|q|["liquid metallic hydrogen core","liquid metallic hydrogen layer"]
+91299|q|["the only data structure","the main data structure"]
+92982|q|["source of radiation","radioactive isotope"]
+34642|q|["source distance","screen distance"]
+31220|q|["E2 substitution","E2 elimination"]
+62051|q|["enthalpy of formation of hydrogen peroxide is","enthalpy of formation of gaseous hydrogen peroxide is"]
+3352|q|["standard reduction potential of this voltaic cell","standard cell potential of this voltaic cell"]
+75819|q|["exerted on the rock","exerted on the ball"]
+66469|q|["the most common eukaryotic","the best-known eukaryotic"]
+11523|q|["two complementary angles α and β","two angles α and β that sum to 90°"]
+16384|q|["Trypanosoma chagas","Trypanosoma cruzi"]
+102360|q|["R Hydra is","R Hydrae is"]
+9943|a|Y
+66722|a|Y
+59932|a|[POLYSACCHARIDE, STARCH]; [DISACCHARIDE, MALTOSE, REDUCING SUGAR]

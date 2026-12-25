@@ -7,7 +7,7 @@
 {"i":24471,"m":7,"set":{"q":"Which of the following is closest to the limit as x approaches 1 of the following rational function: f(x) = sin(1 / x) ln(1 / x)?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24473,"m":9,"set":{"q":"For each of the following ions, indicate whether there is a higher concentration inside or outside the cell. 1) Ca^(2+) 2) Na^+ 3) K^+","a.ax":["Ca and Na outside, K inside"]}},
 {"i":24480,"m":16,"set":{"a.ax":["neighboring group participation","neighbouring group participation","NGP","neighboring group effect"]}},
-{"i":24481,"m":17,"set":{"q":"Identify the HOMO of each of the following three molecules in their most common state as singlet, doublet, or triplet: 1. O2^(2-) 2. O2 3. O2^(+)"}},
+{"i":24481,"m":17,"set":{"q":"Identify the spin state of each of the following three molecules in their most common state as singlet, doublet, or triplet: 1. O2^(2-) 2. O2 3. O2^(+)"}},
 {"i":24485,"m":21,"set":{"q":"The ability for carbonates to form varies with depth. What is the name for the most rapid change in this ability?"}},
 {"i":24486,"m":22,"set":{"q":"Name all of the following gemstone – mineral pairs which are correctly paired together: 1. Peridot – olivine 2. Opal – Quartz 3. Ruby – Corundum","a.t":"1 AND 3"}},
 {"i":24488,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":13,"q":"The Mn^(2+)/Mn(s) couple has a standard reduction potential of −1.2 volts, while the Mn^(3+)/Mn(s) couple has a standard reduction potential of +1.5 volts. What is the standard reduction potential of the Mn^(3+)/Mn^(2+) couple?","a":true,"a.t":"6.9 volts","pg":7},"order":["s","f","qt","n","q","a","pg"]},

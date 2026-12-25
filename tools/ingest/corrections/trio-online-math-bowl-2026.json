@@ -548,7 +548,7 @@
 {"i":72000,"m":12,"set":{"q":"Monish writes the number 2^(2^(2^(2^2))) on a blackboard. Every second, he erases the number currently on the board and replaces it with a randomly chosen positive integer divisor of that number. Which of the following is closest to the expected number of seconds until Monish writes (1) on the board for the first time?"},"order":["s","f","qt","n","q","a","c"]},
 {"i":72001,"m":13,"set":{"q":"Identify all of the following three Jacobi symbols that are positive: 1) (14/15); 2) (104/105); 3) (2/15)","a.t":"2 and 3"}},
 {"i":72002,"m":14},
-{"i":86936,"m":15,"set":{"q":"The last tiling problem was too easy. Given a one billion by one billion square, what is the natural log of the number of ways to tile it with 20 different types of square tiles, with side lengths ranging from 1001 to 1020? Give your answer to one significant figure. You may assume that the natural log of 20 is 3.","im":[{"f":"trio-online-math-bowl-2026/86936.webp","w":1163,"h":645}]}},
+{"i":86936,"m":15,"set":{"q":"The last tiling problem was too easy. Given a one billion by one billion square, estimate the natural log of the number of ways to tile it, treating every tile as free to be any size, with 20 different types of square tiles, with side lengths ranging from 1001 to 1020? Give your answer to one significant figure. You may assume that the natural log of 20 is 3.","im":[{"f":"trio-online-math-bowl-2026/86936.webp","w":1163,"h":645}]}},
 {"i":72003,"m":16},
 {"i":72004,"m":17,"set":{"a.t":"2/(π)"}},
 {"i":72005,"m":18,"order":["s","f","qt","n","q","a","c"]},

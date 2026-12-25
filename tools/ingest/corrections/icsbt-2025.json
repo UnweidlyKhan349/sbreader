@@ -110,7 +110,7 @@
 {"i":9938,"m":2},
 {"i":9939,"m":3},
 {"i":9941,"m":5},
-{"i":9943,"m":7,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":9943,"m":7,"set":{"a.t":"Aureole","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9944,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9946,"m":10,"set":{"q":"Identify all of the following three muscle types that open Ca^(2+) ion channels in the plasma membrane during to start contraction: 1) Skeletal; 2) Smooth; 3) Cardiac."}},
 {"i":68725,"m":9,"set":{"f":"MC","q":"Which of the following best describes an issue with self-attention?","c":true,"c.W":"It has issues maintaining long-sequence dependencies","c.X":"It is hard to parallelize","c.Y":"It has time complexity O(n log n)","c.Z":"It has space complexity O(n^2)","a.t":"It has space complexity O(n^2)","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]},

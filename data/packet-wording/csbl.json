@@ -116,6 +116,7 @@
 "3349":{"al":"X) ABOUT 89% OF VALUES ARE WITHIN TWO STANDARD DEVIATIONS"},
 "3350":{"al":"Z) RECOMBINATION"},
 "3351":{"al":"PROTON (ACCEPT: H+, HYDROGEN ION; DO NOT ACCEPT: HYDROGEN)"},
+"3352":{"q":"In a voltaic cell setup, zinc reacts with copper 2+ ions to form copper solid and zinc 2+ ions. Given that the standard reduction potential of zinc 2+ ions to zinc is -0.76 V, and the standard reduction potential of copper 2+ ions to copper is 0.34 V, what is the standard reduction potential of this voltaic cell?"},
 "3354":{"al":"X) VIRTUAL PARTICLES"},
 "3355":{"al":"II, III, I (PROTON-PROTON CHAIN, CNO CYCLE, TRIPLE-ALPHA PROCESS)"},
 "3357":{"q":"Right triangle ABC has right angle at B, and side lengths AB = 4 and AC = 8. What is the exact value of sin(<A) (read: sin of angle at A)?","al":"Sqrt(3)/2"},

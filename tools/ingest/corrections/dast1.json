@@ -440,7 +440,7 @@
 {"i":5814,"m":27,"set":{"c.W":"High CO2 concentrations lead to a right-shifted curve"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5816,"m":29,"set":{"q":"Which of the following statements regarding the acid-catalyzed ring-opening of epoxides is false?","c.W":"Nucleophiles will preferentially attack a primary carbon over a tertiary carbon","a.t":"Nucleophiles will preferentially attack a primary carbon over a tertiary carbon"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5822,"m":35,"set":{"a.ax":["supercap","ultracapacitor"]}},
-{"i":5823,"m":36},
+{"i":5823,"m":36,"set":{"q":"Jupiter’s magnetic field is partially due to its liquid metallic hydrogen layer. However, its moon, Io, more than doubles the size of Jupiter’s magnetosphere by emitting large amounts of sulfur dioxide, which gets swept up in Jupiter’s magnetic sphere to form what object that surrounds the planet?"}},
 {"i":5825,"m":38,"set":{"q":"What shape is formed when light passes through an object where each infinitesimally thin layer of the object has an index of refraction that is inversely proportional to the square root of its depth?","a.ax":["brachistochrone curve","tautochrone","cycloid"]},"del":["a.rj"]},
 {"i":5827,"m":40,"set":{"q":"Let a and b be three-dimensional vectors, where (3 a + 2 b) x (−4a - 7b) = ka x b, where k is a scalar. What is the value of k?"}},
 {"i":5829,"m":42,"set":{"a.ax":["n-formyl"]}},

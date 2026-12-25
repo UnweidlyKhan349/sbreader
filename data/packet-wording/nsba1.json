@@ -610,7 +610,7 @@
 "68950":{"al":"1 AND 3 [LY, R10]"},
 "68951":{"al":"MADELUNG CONSTANT [LY, NEWTOWN]"},
 "68954":{"al":"Y) ATP-GATED K^+ CHANNEL"},
-"68955":{"al":"1) BETA DECAY (ACCEPT: BETA-MINUS DECAY); 2) R-PROCESS; 3) MAGIC NUMBER [JH, 11]"},
+"68955":{"q":"Answer the following three questions about the following diagram of atomic number versus mass number: 1) What type of decay results in going up vertical lines on the chart? 2) What type of neutron capture process corresponds to the shaded path labeled 1 and occurs when neutron flux is relatively high? 3) What is the name given to the special values of mass numbers at 50, 82, and 126 where the nuclei are unusually stable?","al":"1) BETA DECAY (ACCEPT: BETA-MINUS DECAY); 2) R-PROCESS; 3) MAGIC NUMBER [JH, 11]"},
 "68956":{"al":"Y) INDUCTIVE EFFECT OCCURS FROM A MORE ELECTRONEGATIVE CARBON ATOM [BZ, orgo]"},
 "68958":{"al":"Z) VOLTAGE"},
 "68959":{"c":{"W":"a sub n equals 1","X":"a sub n equals n","Y":"a sub n equals quantity (-1) to the n","Z":"a sub n equals 1 over n squared"},"al":"Z) A SUB N EQUALS 1 OVER N SQUARED [LY, calc bc]"},

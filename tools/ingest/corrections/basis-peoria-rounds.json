@@ -336,7 +336,7 @@
 {"i":1429,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1430,"m":5},
 {"i":1431,"m":6,"set":{"a.ax":["Bayes rule","Bayes' rule"]}},
-{"i":85819,"m":7,"set":{"a.ax":["0.5","1/2"]}},
+{"i":85819,"m":7,"set":{"q":"Use Bayes Theorem to answer the following scenario. The Art Competition has entries from three painters: Pam, Pia and Pablo. Pam put in 15 paintings, 4% of her works have won First Prize. Pia put in 5 paintings, 6% of her works have won First Prize. Pablo put in 10 paintings, 3% of his works have won First Prize. What is the chance that a painting that won First Prize is Pam's?","a.ax":["0.5","1/2"]}},
 {"i":1433,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":5,"q":"What is the chemical formula of the tetrahedral silicate anions in olivine?","a":true,"a.t":"SiO4^(4-)","a.ac":["orthosilicate"],"pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":1434,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":5,"q":"What class of silicates that includes Benitoite arranges silicate tetrahedra in a ring structure?","a":true,"a.t":"CYCLOSILICATES","a.ac":["ring silicates"],"pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":1435,"m":8,"set":{"a.ax":["ultracapacitor","supercap"]}},

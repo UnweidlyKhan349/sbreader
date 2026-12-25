@@ -430,7 +430,7 @@
 {"i":31217,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31218,"m":42,"set":{"a.t":"√3h/3","a.ax":["h/√3","h/sqrt(3)"]}},
 {"i":31219,"m":43,"set":{"q":"Rank the following three bonds by increasing acidity of the hydrogen; 1) Oxygen sp^2 bonded to hydrogen; 2) Carbon sp^2 bonded to Hydrogen; 3) Carbon sp bonded to Hydrogen;","a.t":"2,3,1"}},
-{"i":31220,"m":44}],
+{"i":31220,"m":44,"set":{"q":"Identify all of the following three reactions that proceed via a carbon anion intermediate 1) Williamson's ether synthesis; 2) E2 elimination; 3) Oxymercuration-Demercuration"}}],
 [
 {"i":69646,"m":6,"set":{"a.ax":["10"]}},
 {"i":69650,"m":19,"set":{"q":"An object traveling under a constant acceleration of 8m/s^2 with an initial velocity of 8m/s. The object travels 60 meters after a certain amount of time. How long, in seconds, is the object in motion?"}},

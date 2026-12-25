@@ -1033,4 +1033,12 @@ The owner, after `Curie`: "are there questions where part of the full answer obv
 - **Both orders right**: 87894, 88152 and 88191 (also in `TWO_ORDERS`).
 - 82352 (metals of Volta's first battery): the readers wanted zinc and copper taken; the packet says not to accept it, and his first pile was silver and zinc, so it stays refused.
 
+**Part 10** (the first 309 of the 609 picture questions, and a search for repeats). Every question corrected in parts 1 to 9 was compared with the whole bank for the same question in another set with the same mistake. 18 were found and corrected to match: 3352, 5823, 9943, 11523, 16384, 24481, 31220, 34642, 39435, 59932, 62051, 66469, 66722, 75819, 85819, 91299, 92982, 102360 (R Hydrae; 103267 then said the same and was taken out as a copy) Of the picture questions, 29 changed. Judgment calls:
+
+- 86936 (tiling a square with 20 sizes): the true number is far smaller than the key, which treats every tile as a free choice. It now asks for that estimate.
+- 86943 (a hammer blow on a spinning person's arm): right after the blow the head starts to the right, not out of the page. The key is now Right; Phi stands.
+- 7990: the key 27 leaves out the sphere's size, so it is now a small sphere. 86768: the field on the square's own axis is zero, so it now asks along another line from the center. 86923: how the field falls off is now given.
+- 87592: the pattern has tenfold symmetry, not eightfold. 29281 is 61/36 S and 86950 is 0.54. 87561: S is a nonconformity only.
+- 87566 also takes neutron stars, and 87648 also takes Gastropoda.
+
 `docs/audit/fact-check-2026-12-pending.txt` holds what the first reader found in the next parts (the next chunks as far as read, and 1–4 and 18). Nothing in it is applied: each line needs a second opinion.

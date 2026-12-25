@@ -199,6 +199,9 @@
 {"i":103233,"s":"ess","f":"SA","qt":"tossup","n":3,"q":"What was a period of time approximately 4.1 to 3.8 billion years ago, during which a large number of impact craters are believed to have formed on the Moon?","a":{"t":"Late Heavy Bombardment"},"x":"Also asked in Tycho Practice Rounds, where it is played (question 97601)"},
 {"i":103234,"s":"ess","f":"SA","qt":"bonus","n":3,"q":"What model is a scenario for the dynamical evolution of the Solar System, which proposes the migration of the giant planets from an initial compact configuration into their present positions, long after the dissipation of the initial protoplanetary gas disk?","a":{"t":"Nice model"},"x":"Also asked in Tycho Practice Rounds, where it is played (question 97602)"}
 ]},
+{"rl": "AssortedXQuestions", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/pool/AssortedXQuestions.round","q":[
+{"i":103267,"s":"ess","f":"MC","qt":"bonus","n":52,"q":"R Hydrae is an example of this type of variable star, a class of pulsating variable stars characterized by very red colors, pulsation periods longer than 100 days, and light amplitudes greater than one magnitude.","c":{"W":"Mira variable","X":"Cepheid variable","Y":"Algol variable","Z":"RR Lyrae variable"},"a":{"t":"Mira variable","l":"W"},"pg":1,"x":"Also asked in Mira Loma Question Database, where it is played"}
+]},
 {"rl": "Assorted_Full_2_19_13 · copy 2", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/pool/Assorted_Full_2_19_13.round","q":[
 {"i":102665,"s":"math","f":"SA","qt":"bonus","n":10,"q":"Given that expression: xdx+dy 2x+y","a":{"t":"X"},"x":"Unreadable after conversion"}
 ]},

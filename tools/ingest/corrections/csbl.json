@@ -299,7 +299,7 @@
 [
 {"i":3350,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3351,"m":1,"set":{"a.ac":["HYDROGEN ION","H +"],"a.ax":["p+"],"a.rj":["HYDROGEN"]}},
-{"i":3352,"m":2},
+{"i":3352,"m":2,"set":{"q":"In a voltaic cell setup, zinc reacts with copper 2+ ions to form copper solid and zinc 2+ ions. Given that the standard reduction potential of zinc 2+ ions to zinc is -0.76 V, and the standard reduction potential of copper 2+ ions to copper is 0.34 V, what is the standard cell potential of this voltaic cell?"}},
 {"i":69504,"m":3,"set":{"q":"What are the products of the reduction half-reaction of concentrated nitric acid?"}},
 {"i":3353,"m":4,"set":{"a.ax":["bekenstein-hawking radiation"]}},
 {"i":3354,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

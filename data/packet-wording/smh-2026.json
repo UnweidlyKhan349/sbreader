@@ -608,7 +608,7 @@
 "86920":{"al":"1) radiosonde; 2) W [KO]"},
 "86921":{"al":"1) VDJ Recombination; 2) T-Cell Receptor Excision Circles (TRECs); 3) Adenosine Deaminase (ADA) [JR]"},
 "86922":{"al":"1) Brinicle; 2) Z [KO]"},
-"86923":{"al":"1) 4s; 2) 1/16 [AL]"},
+"86923":{"q":"Shown in the image are two configurations of two solenoids and a graph. Answer the following two questions about this image: 1) At which even numbered time t is the induced voltage in setup A's secondary solenoid greatest? 2) At time t=2s, if the secondary solenoid was moved away from the primary at 1 cm per second, what is the ratio between the heat dissipated in setup A to setup B?","al":"1) 4s; 2) 1/16 [AL]"},
 "86924":{"al":"1) Spider Pulsar, 2) Z [KO]"},
 "86925":{"al":"1) +y (ACCEPT: up); 2) 4; 3) 16/5 [AL]"},
 "86926":{"al":"1) log(4)/log(3); 2) (ACCEPT: log base 3 of 4) 8/5 [AL]"},
