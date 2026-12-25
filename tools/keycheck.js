@@ -421,7 +421,12 @@ const cmds = {
     } else if (only.length) console.log(`tools/ingest corrections not refreshed: run fetch.js and extract.js, then build.js --write-corrections --only ${only.join(',')}`);
     run('node', ['tools/stamp-assets.js']);
     try { run('npm', ['test', '--silent']); console.log('npm test: pass'); }
-    catch (e) { console.log('npm test: FAILED - run `npm test` and fix before committing'); process.exitCode = 1; }
+    catch (e) {
+      // What failed, so the slow run needn't be repeated just to see it.
+      const out = String(e.stdout || '').split('\n');
+      out.forEach((l, i) => { if (/^not ok/.test(l)) console.log(out.slice(i, i + 45).join('\n')); });
+      console.log('npm test: FAILED - fix the tests above before committing'); process.exitCode = 1;
+    }
   },
 
   done(dir, ...ns) {

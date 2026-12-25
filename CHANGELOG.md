@@ -584,4 +584,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - On an iPhone, tapping the Database's page number or the search in the tournament list no longer zooms the page in.
 - Database: a search made, or still being typed, while the page says "Loading…" is done once the questions are in. On a slow phone it was forgotten, or lost its last letters, and every question was listed instead.
 - On an iPhone, two quick taps on a button (Next, Next) no longer zoom the page in (pinching still does), and holding one down no longer selects the text around it.
-- Every question is being read again for facts, answered before its key is seen. So far 77,000 are read and about 3,300 corrected: a wrong key, a false word in the question, or a second right answer that was refused. The set and packet pages keep the packets' words.
+- Every question is being read again for facts, answered before its key is seen. So far 107,500 are read and about 3,900 corrected: a wrong key, a false word in the question, or a second right answer that was refused. The set and packet pages keep the packets' words.

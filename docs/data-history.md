@@ -1022,4 +1022,15 @@ The owner, after `Curie`: "are there questions where part of the full answer obv
 - One choice replaced where two were right: 95139 (anomalistic year), 119399 (sea ice forming), 119784 (radial), 94668 (section modulus), 120084 (optical phonons), 117782 (dorsal fin), 120784 (energy released).
 - New keys that needed a decision: 6839 (10 ordered solutions), 6972 (19), 34157 (5), 34553 (divergent), 94061 (e^-2), 108062 (L/3), 110305 (watt), 117887 (4000 to 7000 tons), 120670 (56%), 121219 (twice a day), 119895 (specific heat), 34112 (1.9 m).
 
+**Part 9** (about 29,900 questions: every official DOE set, the subject sets, NOSB, chemistry, biology and math bowls): 610 questions changed. Judgment calls:
+
+- 59017: for negative x, 7√(5x) × √(180x^5) is 210x^3, not the packet's -210x^3. The square roots now hold -5x and -180x^5, which are real numbers, and the packet's key is right.
+- Given figures or words that fit the key: 56509 (11 grams and 5.5 grams of calcium chloride), 84330 (6.34 grams per liter; key 3.17, not 0.8), 80137 (molten iron freezing; key 408 kilojoules), 82051 (methane's 100-year warming potential as a fraction of its 20-year one), 57146 (white females and brown males, which only an X-linked trait explains), 61114 (which microbes have no hard test), 62041 (fireflies), 62561 (sunlight at the ground), 44016 (an engine 100% efficient), 87987 (synperiplanar, antiperiplanar, perpendicular), 60635, 59939, 57444.
+- 59823: the Big Bang made stable isotopes of three elements, not five; the key is hydrogen, helium and lithium.
+- 80476: "waves at high tide during a spring tide" are not tidal surges. It now asks for the rise of the sea a storm drives; `STORM SURGE` is taken too.
+- One choice replaced where two were right, or none: 43892, 57720, 58120, 58417, 58832, 59812, 62646, 63230, 65558, 77919, 77936, 78032, 78744, 89203, 117836 and about thirty more listed in the trail file.
+- Old figures that no longer hold got a date in the question (58613, 58811, 77572, 81019, 81089, 82075) or a new key where the question asks about today (58899, 77719, 82612, 82664).
+- **Both orders right**: 87894, 88152 and 88191 (also in `TWO_ORDERS`).
+- 82352 (metals of Volta's first battery): the readers wanted zinc and copper taken; the packet says not to accept it, and his first pile was silver and zinc, so it stays refused.
+
 `docs/audit/fact-check-2026-12-pending.txt` holds what the first reader found in the next parts (the next chunks as far as read, and 1–4 and 18). Nothing in it is applied: each line needs a second opinion.

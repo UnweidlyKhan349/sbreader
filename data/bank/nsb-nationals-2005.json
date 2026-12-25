@@ -80,7 +80,7 @@
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3571","q":[
 {"i":89064,"s":"math","f":"MC","qt":"tossup","n":21,"q":"The surface of a sphere subtends a solid angle of what amount at its center:","c":{"W":"π","X":"2π","Y":"4π","Z":"1/2 π"},"a":{"t":"4π","l":"Y"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3571","q":[
-{"i":89065,"s":"math","f":"SA","qt":"bonus","n":21,"q":"What is the total angular distance in degrees over a sphere?","a":{"t":"360 DEGREES"}}]},
+{"i":89065,"s":"math","f":"SA","qt":"bonus","n":21,"q":"What is the total angular distance in degrees around a sphere?","a":{"t":"360 DEGREES"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3572","q":[
 {"i":89066,"s":"math","f":"SA","qt":"tossup","n":22,"q":"Predicting data values on a graph that fall between two points is most typically referred to as:","a":{"t":"INTERPOLATION"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3572","q":[
@@ -172,7 +172,7 @@
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3594","q":[
 {"i":89110,"s":"chem","f":"SA","qt":"bonus","n":19,"q":"Myoglobin binds oxygen in what tissue in the human body?","a":{"t":"MUSCLE"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3595","q":[
-{"i":89111,"s":"ess","f":"MC","qt":"tossup","n":20,"q":"In the Australian winter night sky, which of the following is true regarding the constellation Orion:","c":{"W":"it is seen in the western sky","X":"it is seen in the southern sky","Y":"it is seen in the northern sky","Z":"it can never be seen"},"a":{"t":"it is seen in the northern sky","l":"Y"}}]},
+{"i":89111,"s":"ess","f":"MC","qt":"tossup","n":20,"q":"In the Australian summer night sky, which of the following is true regarding the constellation Orion:","c":{"W":"it is seen in the western sky","X":"it is seen in the southern sky","Y":"it is seen in the northern sky","Z":"it can never be seen"},"a":{"t":"it is seen in the northern sky","l":"Y"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3595","q":[
 {"i":89112,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"The Kappa Cygnids and the Northern Delta Aquarids are names for what phenomena?","a":{"t":"METEOR SHOWERS"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3596","q":[
@@ -200,11 +200,11 @@
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3602","q":[
 {"i":89124,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"Many of the groups of elements in the periodic table have acquired common names. The elements in Group IA, with the exception of hydrogen, are called what?","a":{"t":"ALKALI METALS"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3603","q":[
-{"i":89125,"s":"bio","f":"MC","qt":"tossup","n":3,"q":"Spallanzani, Pasteur, and Reti were:","c":{"W":"Italian scientists","X":"scientists involved with dispelling the theory of continuous generations","Y":"scientists involved with dispelling the theories of spontaneous generation","Z":"scientists who all began working as lens grinders"},"a":{"t":"scientists involved with dispelling the theories of spontaneous generation","l":"Y"}}]},
+{"i":89125,"s":"bio","f":"MC","qt":"tossup","n":3,"q":"Spallanzani, Pasteur, and Redi were:","c":{"W":"Italian scientists","X":"scientists involved with dispelling the theory of continuous generations","Y":"scientists involved with dispelling the theories of spontaneous generation","Z":"scientists who all began working as lens grinders"},"a":{"t":"scientists involved with dispelling the theories of spontaneous generation","l":"Y"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3603","q":[
 {"i":89126,"s":"bio","f":"MC","qt":"bonus","n":3,"q":"Which of the following is NOT one of Koch’s Postulates:","c":{"W":"the specific causative agent must be found in every case of the disease","X":"the disease organism can be isolated in impure culture","Y":"inoculation of a sample of the culture into a healthy susceptible animal must produce the same disease","Z":"diseased organisms must be recovered from the body of the inoculated animal"},"a":{"t":"the disease organism can be isolated in impure culture","l":"X"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3604","q":[
-{"i":89127,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"The 29½ days it takes the Moon to complete an orbit around the Earth is called a:","c":{"W":"synodic month","X":"sidereal month","Y":"orbital month","Z":"solar month"},"a":{"t":"synodic month","l":"W"}}]},
+{"i":89127,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"The 29½ days it takes the Moon to go through its phases is called a:","c":{"W":"synodic month","X":"sidereal month","Y":"orbital month","Z":"solar month"},"a":{"t":"synodic month","l":"W"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3604","q":[
 {"i":89128,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"What substance is responsible for Neptune’s blue-green color?","a":{"t":"METHANE GAS","ac":["METHANE","CH4"]}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3605","q":[
@@ -242,7 +242,7 @@
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3613","q":[
 {"i":89145,"s":"math","f":"MC","qt":"tossup","n":13,"q":"Which of the following is the mathematical term for a radical that expresses an irrational number:","c":{"W":"turk","X":"radicand","Y":"finical","Z":"surd"},"a":{"t":"surd","l":"Z"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3613","q":[
-{"i":89146,"s":"math","f":"SA","qt":"bonus","n":13,"q":"Farmer John grows corn, tomatoes, potatoes and squash. He has only 2 fields for growing these products and cannot grow more than one product per field. How many planting combinations can be done in one season?","a":{"t":"10"}}]},
+{"i":89146,"s":"math","f":"SA","qt":"bonus","n":13,"q":"Farmer John grows corn, tomatoes, potatoes and squash. He has only 2 fields for growing these products and cannot grow more than one product per field. How many planting combinations can be done in one season?","a":{"t":"10","ax":["16"]}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3614","q":[
 {"i":89147,"s":"ess","f":"MC","qt":"tossup","n":14,"q":"The Fujita Scale is used to classify intensities of:","c":{"W":"hurricanes","X":"tornadoes","Y":"earthquakes","Z":"volcanic eruptions"},"a":{"t":"tornadoes","l":"X"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3614","q":[
@@ -334,7 +334,7 @@
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3636","q":[
 {"i":89191,"s":"phys","f":"SA","qt":"tossup","n":11,"q":"When a green colored object is illuminated by a green light it will appear as what color to the human eye?","a":{"t":"GREEN"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3636","q":[
-{"i":89192,"s":"phys","f":"SA","qt":"bonus","n":11,"q":"How many more times louder is 70 decibels than 10 decibels?","a":{"t":"ONE MILLION","ax":["1,000,000","10^6","a million"]}}]},
+{"i":89192,"s":"phys","f":"SA","qt":"bonus","n":11,"q":"How many times more intense is 70 decibels than 10 decibels?","a":{"t":"ONE MILLION","ax":["1,000,000","10^6","a million"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3637","q":[
 {"i":89193,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"According to Kepler’s Third Law, plotting the squares of the periods of the planet against the cubes of the semi-major axes of their orbits will result in what sort of graph:","c":{"W":"a parabolic line","X":"a straight line","Y":"an irregular jagged line","Z":"a hyperbolic line"},"a":{"t":"a straight line","l":"X"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3637","q":[
@@ -356,7 +356,7 @@
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3641","q":[
 {"i":89202,"s":"energy","f":"SA","qt":"bonus","n":16,"q":"What is a common type of video card that has an onboard processor that can substantially increase speed and boost graphical and video performance:","a":{"t":"GRAPHICS ACCELERATOR CARD"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3642","q":[
-{"i":89203,"s":"bio","f":"MC","qt":"tossup","n":17,"q":"Transfer RNA with an amino acid attached to it is called:","c":{"W":"a charged tRNA","X":"an amino acyl tRNA","Y":"a tRNA with an amino acid attached","Z":"t-primed RNA"},"a":{"t":"an amino acyl tRNA","l":"X"}}]},
+{"i":89203,"s":"bio","f":"MC","qt":"tossup","n":17,"q":"Transfer RNA with an amino acid attached to it is called:","c":{"W":"an uncharged tRNA","X":"an amino acyl tRNA","Y":"a peptidyl tRNA","Z":"t-primed RNA"},"a":{"t":"an amino acyl tRNA","l":"X"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3642","q":[
 {"i":89204,"s":"bio","f":"SA","qt":"bonus","n":17,"q":"This anatomical term means “nearer the midsagittal plane”:","a":{"t":"MEDIAL","ax":["medially"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3643","q":[
@@ -442,7 +442,7 @@
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/tossup/3663","q":[
 {"i":89245,"s":"math","f":"MC","qt":"tossup","n":13,"q":"In a simple random sample:","c":{"W":"response bias will be small","X":"non-response bias will be small","Y":"any two samples of the same size will have the same chance of being drawn","Z":"each subject is asked every question and random responses are allowed"},"a":{"t":"any two samples of the same size will have the same chance of being drawn","l":"Y"}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/bonus/3663","q":[
-{"i":89246,"s":"math","f":"SA","qt":"bonus","n":13,"q":"Every even integer greater than 2 can be written as the sum of two primes. Give the respective two pairs of prime numbers that when added give 8 and 12:","a":{"t":"5 AND 3 FOR THE NUMBER 8; AND 7 AND 5 FOR THE NUMBER 12","ax":["3+5 and 5+7","3 and 5; 5 and 7"]}}]},
+{"i":89246,"s":"math","f":"SA","qt":"bonus","n":13,"q":"Goldbach conjectured that every even integer greater than 2 can be written as the sum of two primes. Give the respective two pairs of prime numbers that when added give 8 and 12:","a":{"t":"5 AND 3 FOR THE NUMBER 8; AND 7 AND 5 FOR THE NUMBER 12","ax":["3+5 and 5+7","3 and 5; 5 and 7"]}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/tossup/3664","q":[
 {"i":89247,"s":"ess","f":"SA","qt":"tossup","n":14,"q":"What is the professional name for the person who studies fossils?","a":{"t":"PALEONTOLOGIST"}}]},
 {"rl":"Round 6","r":6,"u":"https://scibowldb.com/bonus/3664","q":[
@@ -502,7 +502,7 @@
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3678","q":[
 {"i":89276,"s":"chem","f":"SA","qt":"bonus","n":3,"q":"What is the concentration, in parts per billion, of a solution that contains 1 microgram of solute per liter?","a":{"t":"1 PPB","ac":["1 PART PER BILLION"]}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3679","q":[
-{"i":89277,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"Which of the following is NOT a superior planet:","c":{"W":"Jupiter","X":"Venus","Y":"Mars","Z":"Pluto"},"a":{"t":"Venus","l":"X"}}]},
+{"i":89277,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"Which of the following is NOT a superior planet:","c":{"W":"Jupiter","X":"Venus","Y":"Mars","Z":"Neptune"},"a":{"t":"Venus","l":"X"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3679","q":[
 {"i":89278,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"Mars has a thin atmosphere composed mainly of what gas?","a":{"t":"CARBON DIOXIDE","ac":["CO2"],"ax":["atmospheric carbon dioxide"]}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3680","q":[
@@ -536,7 +536,7 @@
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3687","q":[
 {"i":89293,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"Which of the following planets has the highest escape velocity:","c":{"W":"Saturn","X":"Uranus","Y":"Jupiter","Z":"Mars"},"a":{"t":"Jupiter","l":"Y"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3687","q":[
-{"i":89294,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"Which moon is the only other body in our solar system, besides the Earth, that has an atmosphere of mostly nitrogen?","a":{"t":"TITAN"}}]},
+{"i":89294,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"Which moon is the only other body in our solar system, besides the Earth, that has a dense atmosphere of mostly nitrogen?","a":{"t":"TITAN"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3688","q":[
 {"i":89295,"s":"math","f":"SA","qt":"tossup","n":13,"q":"What is the formula for the volume of a sphere of radius R:","a":{"t":"(4/3)πR^3","ac":["4/3 π R^3"]}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3688","q":[
@@ -676,7 +676,7 @@
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3723","q":[
 {"i":89363,"s":"phys","f":"SA","qt":"tossup","n":23,"q":"By passing current through a wire wrapped around an iron rod, William Sturgeon invented the:","a":{"t":"ELECTROMAGNET"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3723","q":[
-{"i":89364,"s":"phys","f":"MC","qt":"bonus","n":23,"q":"Which of the following is NOT true of Guglielmo Marconi’s experiments on wireless transmission:","c":{"W":"in 1901 he transmitted a signal from Newfoundland to England","X":"he defied current belief on line-of-sight transmission","Y":"his work was a practical application of the work of James Clerk Maxwell","Z":"his success was a vindication of his belief in the reflective properties of the ionosphere"},"a":{"t":"his success was a vindication of his belief in the reflective properties of the ionosphere","l":"Z"}}]},
+{"i":89364,"s":"phys","f":"MC","qt":"bonus","n":23,"q":"Which of the following is NOT true of Guglielmo Marconi’s experiments on wireless transmission:","c":{"W":"in 1901 he transmitted a signal from England to Newfoundland","X":"he defied current belief on line-of-sight transmission","Y":"his work was a practical application of the work of James Clerk Maxwell","Z":"his success was a vindication of his belief in the reflective properties of the ionosphere"},"a":{"t":"his success was a vindication of his belief in the reflective properties of the ionosphere","l":"Z"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/tossup/3724","q":[
 {"i":89365,"s":"chem","f":"MC","qt":"tossup","n":24,"q":"Which of the following is NOT true about cholesterol:","c":{"W":"there is no cholesterol in plants","X":"cholesterol is found in meats, milk and eggs","Y":"cholesterol is not synthesized in the human body","Z":"cholesterol is a component of cellular membranes"},"a":{"t":"cholesterol is not synthesized in the human body","l":"Y"}}]},
 {"rl":"Round 8","r":8,"u":"https://scibowldb.com/bonus/3724","q":[
@@ -710,7 +710,7 @@
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3731","q":[
 {"i":89380,"s":"ess","f":"SA","qt":"bonus","n":6,"q":"A limestone cave that is open to the sky or whose roof has collapsed is now called a:","a":{"t":"SINKHOLE"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3732","q":[
-{"i":89381,"s":"bio","f":"SA","qt":"tossup","n":7,"q":"No reported cases of this pervasive and deadly disease has been reported in the western hemisphere for over two decades and it is believed to be nearly eliminated from the Earth:","a":{"t":"SMALLPOX","ax":["variola"]}}]},
+{"i":89381,"s":"bio","f":"SA","qt":"tossup","n":7,"q":"No reported cases of this pervasive and deadly disease has been reported in the western hemisphere for over two decades and it is believed to have been eliminated from the Earth:","a":{"t":"SMALLPOX","ax":["variola"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3732","q":[
 {"i":89382,"s":"bio","f":"MC","qt":"bonus","n":7,"q":"The majority of people experience the worst jet-lag flying in which of the following directions:","c":{"W":"East to West","X":"West to East","Y":"North to South","Z":"South to North"},"a":{"t":"West to East","l":"X"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3733","q":[
@@ -736,7 +736,7 @@
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3738","q":[
 {"i":89393,"s":"math","f":"SA","qt":"tossup","n":13,"q":"What is the sum of the internal angles of a pentagon:","a":{"t":"540°"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3738","q":[
-{"i":89394,"s":"math","f":"MC","qt":"bonus","n":13,"q":"Which of the following is the surface area of a perfect sphere with a radius of 10 meters?","c":{"W":"1256.7 m^2","X":"1200.5 m^2","Y":"628 m^2","Z":"125.7 m^2"},"a":{"t":"1256.7 m^2","l":"W"}}]},
+{"i":89394,"s":"math","f":"MC","qt":"bonus","n":13,"q":"Which of the following is the surface area of a perfect sphere with a radius of 10 meters?","c":{"W":"1256.6 m^2","X":"1200.5 m^2","Y":"628 m^2","Z":"125.7 m^2"},"a":{"t":"1256.6 m^2","l":"W"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3739","q":[
 {"i":89395,"s":"ess","f":"MC","qt":"tossup","n":14,"q":"Ground depressions in areas of Karst topography are called:","c":{"W":"kettles","X":"grabens","Y":"sinkholes","Z":"cirques"},"a":{"t":"sinkholes","l":"Y"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3739","q":[
@@ -962,7 +962,7 @@
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3396","q":[
 {"i":89508,"s":"ess","f":"SA","qt":"bonus","n":21,"q":"The theory that suggests that earthquakes result from the release of stored elastic energy by slippage on faults is called:","a":{"t":"ELASTIC REBOUND THEORY","ax":["elastic rebound hypothesis"]}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3397","q":[
-{"i":89509,"s":"ess","f":"SA","qt":"tossup","n":22,"q":"A satellite that orbits the equatorial plane of the Earth at a speed matching the Earth’s orbit is said to be in what kind of orbit?","a":{"t":"GEOSYNCHRONOUS","ax":["geostationary","geostationary orbit"]}}]},
+{"i":89509,"s":"ess","f":"SA","qt":"tossup","n":22,"q":"A satellite that orbits the equatorial plane of the Earth at a speed matching the Earth’s rotation is said to be in what kind of orbit?","a":{"t":"GEOSYNCHRONOUS","ax":["geostationary","geostationary orbit"]}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3397","q":[
 {"i":89510,"s":"energy","f":"MC","qt":"bonus","n":22,"q":"After thorough cleaning and repeated applications of ammonium polysulfide followed by drying, the steel is then rubbed briskly with a cloth and sealed with linseed oil. This process describes which of the following:","c":{"W":"bluing of steel","X":"preparation of steel for cheap jewelry","Y":"long term storage preparation of high grade steel","Z":"preparation of steel for use in nuclear reactors"},"a":{"t":"bluing of steel","l":"W"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3398","q":[
@@ -1016,11 +1016,11 @@
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3410","q":[
 {"i":89536,"s":"chem","f":"SA","qt":"bonus","n":10,"q":"You have added 750 milliliters of water to a flask containing 250 milliliters of a 20% salt solution. What is the final salt concentration in percent?","a":{"t":"5%"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3411","q":[
-{"i":89537,"s":"bio","f":"MC","qt":"tossup","n":11,"q":"Which of the following does NOT occur in mitosis:","c":{"W":"cytokinesis","X":"sets of sister chromatids line up singly","Y":"sister chromatids separate as the centromere divides","Z":"synapses"},"a":{"t":"synapses","l":"Z"}}]},
+{"i":89537,"s":"bio","f":"MC","qt":"tossup","n":11,"q":"Which of the following does NOT occur in mitotic cell division:","c":{"W":"cytokinesis","X":"sets of sister chromatids line up singly","Y":"sister chromatids separate as the centromere divides","Z":"synapsis"},"a":{"t":"synapsis","l":"Z"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3411","q":[
 {"i":89538,"s":"bio","f":"MC","qt":"bonus","n":11,"q":"CAM plants are:","c":{"W":"a variation of C4 plants which allows them to fix carbon only at night","X":"a variation of C3 plants allowing for more efficient use of water","Y":"a type of C3 plant adapted to the tropical rain forest","Z":"a type of plant found in the Kamchaka peninsula which use hydrogen sulfide as its proton donor"},"a":{"t":"a variation of C4 plants which allows them to fix carbon only at night","l":"W"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3412","q":[
-{"i":89539,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"Which of the following is correct advice to give a person viewing a solar eclipse from Earth:","c":{"W":"only during totality can you safely view a solar eclipse","X":"you can safely view a solar eclipse with common mirrored sunglasses","Y":"there is no safe way to view any part of a solar eclipse","Z":"looking at an eclipse in any phase through a single lens reflex camera is safe"},"a":{"t":"only during totality can you safely view a solar eclipse","l":"W"}}]},
+{"i":89539,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"Which of the following is correct advice to give a person viewing a solar eclipse from Earth:","c":{"W":"only during totality can you safely view a solar eclipse with the naked eye","X":"you can safely view a solar eclipse with common mirrored sunglasses","Y":"there is no safe way to view any part of a solar eclipse","Z":"looking at an eclipse in any phase through a single lens reflex camera is safe"},"a":{"t":"only during totality can you safely view a solar eclipse with the naked eye","l":"W"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3412","q":[
 {"i":89540,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"What is the name for a plot of the orbital speeds of stars and nebula as a function of distance from the center of the galaxy?","a":{"t":"ROTATION CURVE","ax":["galactic rotation curve"]}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3413","q":[
@@ -1068,7 +1068,7 @@
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3423","q":[
 {"i":89562,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"In pursuit of an insect, a lizard, braced against a rock, accelerates with a horizontal magnitude of 15 meters per second squared. How much horizontal force, in newtons, must the lizard exert on the rock to produce this acceleration if it weighs 3 kilograms?","a":{"t":"45 NEWTONS","ac":["45"]}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3424","q":[
-{"i":89563,"s":"chem","f":"MC","qt":"tossup","n":24,"q":"An element that can exist in several natural forms, such as coal versus diamonds, are typically referred to as:","c":{"W":"morphotropes","X":"heliotropes","Y":"isotopes","Z":"allotropes"},"a":{"t":"allotropes","l":"Z"}}]},
+{"i":89563,"s":"chem","f":"MC","qt":"tossup","n":24,"q":"An element that can exist in several natural forms, such as graphite versus diamonds, are typically referred to as:","c":{"W":"morphotropes","X":"heliotropes","Y":"isotopes","Z":"allotropes"},"a":{"t":"allotropes","l":"Z"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3424","q":[
 {"i":89564,"s":"chem","f":"SA","qt":"bonus","n":24,"q":"What is the characteristic geometrical arrangement in a molecule that has a hybrid orbital set of three identical sp^2 orbitals?","a":{"t":"TRIGONAL PLANAR","ax":["trigonal planar geometry","planar triangular"]}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3425","q":[
@@ -1090,7 +1090,7 @@
 {"rl":"Round 13","r":13,"u":"https://scibowldb.com/tossup/3429","q":[
 {"i":89573,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"Which of the following is NOT an example of a spiral galaxy:","c":{"W":"barred galaxy","X":"normal galaxy","Y":"Harlow galaxy","Z":"Seyfert galaxy"},"a":{"t":"Harlow galaxy","l":"Y"}}]},
 {"rl":"Round 13","r":13,"u":"https://scibowldb.com/bonus/3429","q":[
-{"i":89574,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"By the fourth minute after the birth of the universe, nuclear physicist have shown that hydrogen-1 could have fused to form what four other isotopes?","a":{"t":"HYDROGEN-2 (DEUTERIUM); HYDROGEN-3 (TRITIUM); HELIUM-4; AND LITHIUM-7"}}]},
+{"i":89574,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"By the fourth minute after the birth of the universe, nuclear physicist have shown that hydrogen-1 could have fused to form what four other isotopes?","a":{"t":"HYDROGEN-2 (DEUTERIUM); HYDROGEN-3 (TRITIUM); HELIUM-4; AND LITHIUM-7","ax":["HYDROGEN-2 (DEUTERIUM); HELIUM-3; HELIUM-4; AND LITHIUM-7"]}}]},
 {"rl":"Round 13","r":13,"u":"https://scibowldb.com/tossup/3430","q":[
 {"i":89575,"s":"math","f":"MC","qt":"tossup","n":5,"q":"The scale on a blueprint of a bicycle indicates 1/2 inch equals 1 foot. What will be the actual diameter of the bicycle wheels if they are drawn with a radius of 3/4 inches:","c":{"W":"1 1/2 feet","X":"2 feet","Y":"3 feet","Z":"3/4 feet"},"a":{"t":"3 feet","l":"Y"}}]},
 {"rl":"Round 13","r":13,"u":"https://scibowldb.com/bonus/3430","q":[
@@ -1140,7 +1140,7 @@
 {"rl":"Round 13","r":13,"u":"https://scibowldb.com/bonus/3441","q":[
 {"i":89598,"s":"energy","f":"MC","qt":"bonus","n":16,"q":"Which is NOT a type of data model used to define the structure of a database:","c":{"W":"picture-based model","X":"object-based logical model","Y":"record-based logical model","Z":"physical model"},"a":{"t":"picture-based model","l":"W"}}]},
 {"rl":"Round 13","r":13,"u":"https://scibowldb.com/tossup/3442","q":[
-{"i":89599,"s":"bio","f":"MC","qt":"tossup","n":17,"q":"What is a flower called if it is cut longitudinally through the middle and produces 2 halves that are mirror images of each other:","c":{"W":"actinomorphic","X":"polymorphic","Y":"bimorphic","Z":"zygomorphic"},"a":{"t":"actinomorphic","l":"W"}}]},
+{"i":89599,"s":"bio","f":"MC","qt":"tossup","n":17,"q":"What is a flower called if it is cut longitudinally through the middle in any plane and produces 2 halves that are mirror images of each other:","c":{"W":"actinomorphic","X":"polymorphic","Y":"bimorphic","Z":"zygomorphic"},"a":{"t":"actinomorphic","l":"W"}}]},
 {"rl":"Round 13","r":13,"u":"https://scibowldb.com/bonus/3442","q":[
 {"i":89600,"s":"bio","f":"MC","qt":"bonus","n":17,"q":"What would the fruit be known as if the separate carpels of one gynoecium fuse during development:","c":{"W":"simple fruit","X":"aggregate fruit","Y":"multiple fruit","Z":"complex fruit"},"a":{"t":"aggregate fruit","l":"X"}}]},
 {"rl":"Round 13","r":13,"u":"https://scibowldb.com/tossup/3443","q":[
@@ -1210,7 +1210,7 @@
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3459","q":[
 {"i":89634,"s":"chem","f":"SA","qt":"bonus","n":9,"q":"This strong reducing agent is an acid which occurs naturally in ants and nettles:","a":{"t":"FORMIC ACID","ac":["METHANOIC ACID"],"ax":["hcooh","HCO2H"]}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3460","q":[
-{"i":89635,"s":"phys","f":"SA","qt":"tossup","n":10,"q":"This future Nobel laureate and champion of science education would co-discover more than a dozen new elements while working at Berkeley California along with Edwin McMillan:","a":{"t":"GLENN SEABORG","ax":["Glenn T. Seaborg"]}}]},
+{"i":89635,"s":"phys","f":"SA","qt":"tossup","n":10,"q":"This future Nobel laureate and champion of science education would co-discover ten new elements while working at Berkeley California along with Edwin McMillan:","a":{"t":"GLENN SEABORG","ax":["Glenn T. Seaborg"]}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3460","q":[
 {"i":89636,"s":"phys","f":"MC","qt":"bonus","n":10,"q":"Which of the following is the conventional description of radioactive isomers:","c":{"W":"atoms with the same number of nucleons but different radioactive decay schemes","X":"atoms with different numbers of nucleons but the same radioactive decay schemes","Y":"atoms with the same numbers of nucleons and the same radioactive decay schemes","Z":"molecules with the same radioactive atoms but different structures"},"a":{"t":"atoms with the same number of nucleons but different radioactive decay schemes","l":"W"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3461","q":[
@@ -1222,7 +1222,7 @@
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3462","q":[
 {"i":89640,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"In Henrietta’s Law, the period of variation in a Cepheid star is directly related to its:","a":{"t":"LUMINOSITY","ac":["ABSOLUTE BRIGHTNESS"],"ax":["absolute magnitude","intrinsic brightness"]}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3463","q":[
-{"i":89641,"s":"math","f":"MC","qt":"tossup","n":13,"q":"For which of the following mathematical systems does the commutative law of multiplication NOT hold:","c":{"W":"ordinary algebra","X":"algebra of groups","Y":"algebra of fields","Z":"algebra of matrices"},"a":{"t":"algebra of matrices","l":"Z"}}]},
+{"i":89641,"s":"math","f":"MC","qt":"tossup","n":13,"q":"For which of the following mathematical systems does the commutative law of multiplication NOT hold:","c":{"W":"ordinary algebra","X":"algebra of abelian groups","Y":"algebra of fields","Z":"algebra of matrices"},"a":{"t":"algebra of matrices","l":"Z"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3463","q":[
 {"i":89642,"s":"math","f":"SA","qt":"bonus","n":13,"q":"The crossing point between two lines, x + 2y - 4 = 0 and -2x + y + 3 = 0, is how far away from the origin?","a":{"t":"√5","ax":["2.236"]}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3464","q":[
@@ -1258,7 +1258,7 @@
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3471","q":[
 {"i":89658,"s":"math","f":"SA","qt":"bonus","n":21,"q":"In a class of 20 students, each student speaks German, Chinese, or both. Thirteen students speak German and 17 students speak Chinese. How many speak both German and Chinese?","a":{"t":"10"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3472","q":[
-{"i":89659,"s":"energy","f":"SA","qt":"tossup","n":22,"q":"This nurse/statistician was the first person in the English speaking world to apply statistics to the study of public health and popularized the polar area diagram, or \"coxcomb\":","a":{"t":"FLORENCE NIGHTINGALE","ax":["nightingale"]}}]},
+{"i":89659,"s":"energy","f":"SA","qt":"tossup","n":22,"q":"This nurse/statistician was one of the first people in the English speaking world to apply statistics to the study of public health and popularized the polar area diagram, or \"coxcomb\":","a":{"t":"FLORENCE NIGHTINGALE","ax":["nightingale"]}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3472","q":[
 {"i":89660,"s":"ess","f":"MC","qt":"bonus","n":22,"q":"Over a time period of thousands of years, which of the following is true for the Carbon Cycle:","c":{"W":"the oceans determine atmospheric CO2 concentration","X":"the atmosphere determines the oceanic CO2 concentration","Y":"the oceans have only a minor affect on atmospheric CO2 concentration","Z":"the terrestrial CO2 reservoir directly determines the oceanic CO2 concentration"},"a":{"t":"the oceans determine atmospheric CO2 concentration","l":"W"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3473","q":[
@@ -1410,7 +1410,7 @@
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3510","q":[
 {"i":89734,"s":"chem","f":"MC","qt":"tossup","n":10,"q":"Which positions on the benzene ring are the chlorine atoms found in the compound para-dichloro-benzene:","c":{"W":"1 and 2","X":"1 and 3","Y":"1 and 4","Z":"1 and 5"},"a":{"t":"1 and 4","l":"Y"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3510","q":[
-{"i":89735,"s":"chem","f":"SA","qt":"bonus","n":10,"q":"Name two isotopes that have the distinction of being the only isotopes that have individual names and are the atoms of choice in the research efforts to create fusion reactors?","a":{"t":"DEUTERIUM AND TRITIUM","ax":["HYDROGEN-2 AND HYDROGEN-3","D AND T"]}}]},
+{"i":89735,"s":"chem","f":"SA","qt":"bonus","n":10,"q":"Name two isotopes that have individual names and are the atoms of choice in the research efforts to create fusion reactors?","a":{"t":"DEUTERIUM AND TRITIUM","ax":["HYDROGEN-2 AND HYDROGEN-3","D AND T"]}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3511","q":[
 {"i":89736,"s":"bio","f":"MC","qt":"tossup","n":11,"q":"T cells do much of their work by releasing:","c":{"W":"antibodies","X":"lymphocytes","Y":"cytokines","Z":"stress"},"a":{"t":"cytokines","l":"Y"}}]},
 {"rl":"Round 16","r":16,"u":"https://scibowldb.com/bonus/3511","q":[
@@ -1534,7 +1534,7 @@
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3542","q":[
 {"i":89798,"s":"bio","f":"MC","qt":"bonus","n":17,"q":"Which of the following does NOT belong to the Class Insecta:","c":{"W":"Hemiptera","X":"Crustoptera","Y":"Isoptera","Z":"Orthoptera"},"a":{"t":"Crustoptera","l":"X"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3543","q":[
-{"i":89799,"s":"chem","f":"MC","qt":"tossup","n":18,"q":"Which of the following is NOT characteristic of hydrogen as a fuel in fuel cells:","c":{"W":"it is odorless and colorless","X":"it is non-toxic","Y":"it has a high flammability limit","Z":"it disperses quickly when released"},"a":{"t":"it has a high flammability limit","l":"Y"}}]},
+{"i":89799,"s":"chem","f":"MC","qt":"tossup","n":18,"q":"Which of the following is NOT characteristic of hydrogen as a fuel in fuel cells:","c":{"W":"it is odorless and colorless","X":"it is non-toxic","Y":"it has a high lower flammability limit","Z":"it disperses quickly when released"},"a":{"t":"it has a high lower flammability limit","l":"Y"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3543","q":[
 {"i":89800,"s":"chem","f":"MC","qt":"bonus","n":18,"q":"In hydrogen fuel cells, the open-circuit voltage from a single cell operating near room temperature is approximately:","c":{"W":"1.2 volts","X":"7.0 volts","Y":"12 volts","Z":"27 volts"},"a":{"t":"1.2 volts","l":"W"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3544","q":[
