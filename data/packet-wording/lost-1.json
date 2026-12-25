@@ -246,6 +246,7 @@
 "69951":{"q":"The reduction potential for the Cu^(2+)/Cu [Cu 2 plus slash Cu] couple is +0.34 volts, while the reduction potential for the Cu^(+)/Cu couple is +0.52 volts. To two significant figures, what is the reduction potential for the Cu^(2+)/Cu^(+) couple in volts?"},
 "69952":{"c":{"W":"Clockwise (Nat. RR3)","X":"Counterclockwise","Y":"Into the clock","Z":"Out of the clock"},"al":"Y) INTO THE CLOCK"},
 "69953":{"q":"Which of the following is not a part of the phylum Lycophyta? (Nat. RR3)","al":"X) LIVERWORTS"},
+"69954":{"c":{"W":"hc, W/(hc)","X":"-hc, W/(hc)","Y":"hc, -W/(hc)","Z":"-hc, -W/(hc)"},"t":"hc, -W/(hc)"},
 "69955":{"c":{"W":"Micturition [mick-TER-eh-tion] in avian urethras","X":"Gas diffusion in fish gills (Nat. RR3)","Y":"Temperature regulation in cetacean fins","Z":"Reabsorption in primate nephrons"},"al":"W) MICTURITION IN AVIAN URETHRAS"},
 "69956":{"c":{"W":"Aa flow [Ah-Ah]","X":"Pahoehoe flow [Pa-hoy-hoy]","Y":"Block flow","Z":"Pillow flow (Nat. RR4)"},"al":"Z) PILLOW FLOW (Nat. RR4)"},
 "69957":{"c":{"W":"Low toxicity","X":"Low cost","Y":"High efficiency (Nat. RR4)","Z":"High stability"},"al":"W) LOW TOXICITY"},

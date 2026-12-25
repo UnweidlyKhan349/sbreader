@@ -248,7 +248,7 @@
 [
 {"i":97264,"m":28,"order":["s","qt","n","f","q","a"]},
 {"i":97265,"m":29,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
-{"i":97266,"m":30,"set":{"q":"Fiber optic cables exhibit what property, which allows light beams to travel through the medium without diffracting within the glass?"},"order":["s","qt","n","f","q","a"]},
+{"i":97266,"m":30,"set":{"q":"Fiber optic cables exhibit what property, which allows light beams to travel through the medium without refracting out of the glass?"},"order":["s","qt","n","f","q","a"]},
 {"i":97267,"m":31,"order":["s","qt","n","f","q","a"]},
 {"i":97268,"m":32,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":97269,"m":33,"order":["s","qt","n","f","q","a"]},
@@ -494,7 +494,7 @@
 {"i":97504,"m":24,"set":{"a.ax":["solar wind termination shock"]},"order":["s","qt","n","f","q","a"]},
 {"i":118046,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":15,"q":"Shown in the image is an exotic type of cloud. Answer the following two questions about this picture: I) What is the name for this type of cloud? II) Identify all of the following four types of atmospheric activity that are associated with the formation of these clouds: 1) Approaching thunderstorm; 2) Approaching tornado; 3) Receding thunderstorm; 4) Receding tornado","a":true,"a.t":"I) MAMMATUS CLOUDS; II) 1, 3","a.ac":["I) mammatus; II) 1 and 3"],"im":[{"f":"lost-3-ms/118046.webp","w":1400,"h":749}]},"order":["s","qt","n","f","q","a","im"]},
 {"i":97506,"m":25,"set":{"c.W":"-1","c.X":"-0.5"},"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
-{"i":97507,"m":26,"set":{"a.t":"∛2 E","a.ax":["2^(1/3) E","cuberoot(2)E"]},"del":["a.ac"],"order":["s","qt","n","f","q","a"]},
+{"i":97507,"m":26,"set":{"q":"A fluid floats in a spherical shape in outer space with an initial energy of E. An external force causes the fluid to split into two equal spherical bubbles. Assuming the viscosity of the fluid causes the bubbles to come to rest, then in terms of E, how much energy does the new system contain?","a.t":"∛2 E","a.ax":["2^(1/3) E","cuberoot(2)E"]},"del":["a.ac"],"order":["s","qt","n","f","q","a"]},
 {"i":97508,"m":27,"set":{"q":"A store sells pencils in packs of 9, 11, and 13. Identify all of the following 4 numbers of pencils which are possible to buy: 1) 29; 2) 32; 3) 19; 4) 43","a.t":"1"},"order":["s","qt","n","f","q","a"]},
 {"i":97509,"m":28,"set":{"q":"A circle with center O and radius 20 contains two distinct circles A and B of radius 10 internally tangent to it at points X and Y, respectively. If angle XOY is 120°, find the distance from O to the second intersection of A and B."},"order":["s","qt","n","f","q","a"]},
 {"i":97510,"m":29,"order":["s","qt","n","f","q","a"]},

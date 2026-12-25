@@ -196,7 +196,7 @@
 "86275":{"al":"FLAGELLA [JR]"},
 "86276":{"al":"W) Parkinson’s [JR]"},
 "86277":{"al":"Rarefaction [CH]"},
-"86278":{"al":"Stimulated emission [CH]"},
+"86278":{"q":"Hriday Meka notices that if an excited electron absorbs a photon, it will drop to a lower energy state and release a second, identical photon. What name is given to this process, which is used as the mechanism behind laser technology?","al":"Stimulated emission [CH]"},
 "86279":{"al":"20 [AL]"},
 "86280":{"al":"16 [AL]"},
 "86281":{"al":"Platinum-group metals [RL]"},

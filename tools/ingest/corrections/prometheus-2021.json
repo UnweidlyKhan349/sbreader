@@ -345,7 +345,7 @@
 {"i":23359,"m":35,"set":{"a.ax":["10^4","10000"]}},
 {"i":23360,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23361,"m":37},
-{"i":69344,"m":38,"set":{"q":"A ball is initially held on an incline at an angle θ to the horizontal with μk = μs = √3/3. Assuming the ball is dropped from the same height in all scenarios, at which of the following angles θ would the ball have the most total energy at the bottom?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69344,"m":38,"set":{"q":"A ball is initially held on an incline at an angle θ to the horizontal with μk = μs = √3/3. Assuming the ball is dropped from the same height in all scenarios, at which of the following angles θ would the ball have the most total energy at the bottom?","a.t":"All angles would have the same energy","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23363,"m":39,"set":{"a.t":"8"},"del":["a.ac"]}],
 [
 {"i":23364,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":1,"q":"Which of the following types of climate model uses the Navier-Stokes equations to model the effects of thermodynamic changes on the atmosphere and ocean?","c":true,"c.W":"General circulation model","c.X":"Radiative-convective model","c.Y":"Modular EMIC model","c.Z":"Zonal equilibrium model","a":true,"a.t":"General circulation model","a.l":"W","pg":1},"order":["s","f","qt","n","q","a","c","pg"]},

@@ -554,7 +554,7 @@
 {"i":9607,"m":35,"set":{"q":"What is the area of an equilateral triangle with side length 4?","a.ax":["sqrt(48)"]}},
 {"i":9608,"m":36,"set":{"a.t":"NICKEL(III) SELENIDE"}},
 {"i":9609,"m":37},
-{"i":9610,"m":38,"set":{"a.t":"Pull the box on a horizontal slope with a force at an angle above the horizontal."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":9610,"m":38,"set":{"c.Y":"Push the box on a horizontal slope with a force at an angle below the horizontal.","a.t":"Pull the box on a horizontal slope with a force at an angle above the horizontal."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9611,"m":39,"set":{"a.ax":["absolute value of the difference"]}},
 {"i":9612,"m":40,"set":{"c.W":"the celestial body must orbit the Sun","a.t":"the celestial body must be large enough to maintain a thin atmosphere"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9613,"m":41},

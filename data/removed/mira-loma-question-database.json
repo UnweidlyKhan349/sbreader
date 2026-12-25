@@ -617,7 +617,8 @@
 {"i":107720,"s":"phys","f":"SA","qt":"bonus","n":9,"q":"In what type of camera do you actually view through the lens with the use of prisms and mirrors? The mirror hangs at a 45 degree angle behind the lens and flips up out of the way just before the shutter opens.","a":{"t":"Single-lens reflex","ac":["SLR"]},"x":"Also asked in this set, where it is played (question 106320)"}
 ]},
 {"rl": "MeiosisXQuestions", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/unparsed/MeiosisXQuestions.docx","q":[
-{"i":107735,"s":"bio","f":"SA","qt":"tossup","n":9,"q":"During synapsis, homologs are physically connected by a zipper-like protein structure known as what?","a":{"t":"Synaptonemal Complex"},"x":"Also asked in this set, where it is played (question 104057)"}
+{"i":107735,"s":"bio","f":"SA","qt":"tossup","n":9,"q":"During synapsis, homologs are physically connected by a zipper-like protein structure known as what?","a":{"t":"Synaptonemal Complex"},"x":"Also asked in this set, where it is played (question 104057)"},
+{"i":107745,"s":"bio","f":"SA","qt":"tossup","n":19,"q":"During what phase of meiosis are the cohesins at the centromeres cleaved?","a":{"t":"Anaphase II"},"x":"Also asked in Mira Loma Question Database, where it is played"}
 ]},
 {"rl": "NewXFormat", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/NewXFormat.docx","q":[
 {"i":107785,"s":"ess","f":"SA","qt":"bonus","n":21,"q":"What is the hypothetical ultimate base level?","a":{"t":"SEA LEVEL"},"x":"Also asked in this set, where it is played (question 100862)"}
@@ -1270,7 +1271,8 @@
 {"i":117098,"s":"energy","f":"SA","qt":"tossup","n":21,"q":"Which country is the world's largest polluter in terms of population?","a":{"t":"UNITED STATES"},"x":"Not science (practice-set rule)"}
 ]},
 {"rl": "Team Round 10 Questions", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/TeamXRoundX10XQuestions.docx","q":[
-{"i":116258,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"What is the name of the first noble gas synthesized in 1962 by Neil Bartlett?","a":{"t":"Xenon"},"x":"Also asked in this set, where it is played (question 105042)"}
+{"i":116258,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"What is the name of the first noble gas synthesized in 1962 by Neil Bartlett?","a":{"t":"Xenon"},"x":"Also asked in this set, where it is played (question 105042)"},
+{"i":116260,"s":"phys","f":"SA","qt":"bonus","n":2,"q":"What excited gas is released in triboluminescence?","a":{"t":"Nitrogen"},"x":"Also asked in this set, where it is played (question 105043)"}
 ]},
 {"rl": "Team Round 2", "r": null, "u": "https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/TeamXRoundX2.docx","q":[
 {"i":116257,"s":"energy","f":"MC","qt":"bonus","n":12,"q":"Which of the following is true about geothermal energy?","c":{"W":"Geothermal energy comprises of about four percent of the total US domestic energy reserves","X":"In 2008, there were geothermal power plants in over 38 countries, generating about 13,870 megawatts of electricity","Y":"The first distric heating system in the US was built in the 1950s","Z":"Despite having copious amounts of water loss, binary cycle power plants can work at lower temperatures than flash or dry steam power plants"},"a":{"t":"Geothermal energy comprises of about four percent of the total US domestic energy reserves","l":"W"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
@@ -1652,8 +1654,5 @@
 {"i":115040,"s":"energy","f":"SA","qt":"tossup","n":22,"q":"How many Nobel laureates have declined the prize?","a":{"t":"2"},"x":"Energy trivia left out on December 13, 2026 (owner rule): how many Nobel laureates declined"},
 {"i":115041,"s":"energy","f":"MC","qt":"bonus","n":22,"q":"When did the Nobel prize start?","c":{"W":"1906","X":"1888","Y":"1911","Z":"1901"},"a":{"t":"1901","l":"Z"},"x":"Energy trivia left out on December 13, 2026 (owner rule): what year the Nobel started"},
 {"i":125498,"qt":"bonus","n":26,"s":"energy","f":"SA","q":"In what city and country is the Nobel Prize awarded?","a":{"t":"Stockholm, Sweden"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}
-]},
-{"rl":"Team Round 10 Questions","r":null,"u":"https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/TeamXRoundX10XQuestions.docx","q":[
-{"i":116260,"s":"phys","f":"SA","qt":"bonus","n":2,"q":"What excited gas is released in triboluminescence?","a":{"t":"Nitrogen"},"x":"Also asked in this set, where it is played (question 105043)"}
 ]}
 ]

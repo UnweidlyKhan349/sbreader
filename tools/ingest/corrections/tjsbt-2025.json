@@ -336,7 +336,7 @@
 {"i":45515,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":45516,"m":5,"set":{"q":"By name or number, identify all of the following three plate boundaries where shallow-focus earthquakes may occur: 1. Divergent 2. Convergent 3. Transform"}},
 {"i":45517,"m":6,"set":{"q":"Which of the following values is equivalent to the principal value of ∛(8i)?","c.Y":"√3-i","c.Z":"√3+i","a.t":"√3+i"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":85936,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":85936,"m":8,"set":{"q":"10 balls of identical mass are lined up in a straight line on a frictionless surface. The first ball is moving toward the second with a speed of v. If all collisions are perfectly inelastic, what is the ratio of the system's initial kinetic energy to its kinetic energy after the tenth ball has been struck?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":45518,"m":7,"set":{"q":"An infinite geometric series with first term 1 and common ratio r^2 has a sum of 2. If r is positive, what is the sum of the infinite geometric series with first term 1 and common ratio r?"}},
 {"i":45520,"m":9,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":45521,"m":10,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

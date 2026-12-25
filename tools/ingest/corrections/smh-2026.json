@@ -205,7 +205,7 @@
 {"i":86275,"m":22},
 {"i":86276,"m":23,"set":{"q":"In which of the following disorders would monoamine oxidase inhibitors be an effective treatment?","c":true,"c.W":"Parkinson’s","c.X":"Schizophrenia","c.Y":"Hypertension","c.Z":"Huntington’s","a.t":"Parkinson’s","a.l":"W"}},
 {"i":86277,"m":24},
-{"i":86278,"m":25,"set":{"a.ax":["induced emission"]}},
+{"i":86278,"m":25,"set":{"q":"Hriday Meka notices that if an excited electron encounters a photon, it will drop to a lower energy state and release a second, identical photon. What name is given to this process, which is used as the mechanism behind laser technology?","a.ax":["induced emission"]}},
 {"i":86279,"m":26},
 {"i":86280,"m":27},
 {"i":86281,"m":28,"set":{"a.t":"Platinum-group metals","a.ac":["Platinum-group elements","PGM","PGE"]}},

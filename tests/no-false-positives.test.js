@@ -181,7 +181,8 @@ const short = questions.filter((q) => q.format !== 'MC' && !q.choices);
 // docs/data-history.md): both orders are right. In 38507 the positrons count
 // or not, by whether the net reaction is written before they annihilate; in
 // 23758 the inertial frame does, by whether it is taken for granted.
-const TWO_ORDERS = new Set(['127329', '23758', '38507', '21428', '26706', '28258', '24468', '12677', '45017', '45623', '51846', '52004']);
+// 102678: only some DNA polymerases have the 5' to 3' exonuclease.
+const TWO_ORDERS = new Set(['127329', '23758', '38507', '21428', '26706', '28258', '24468', '12677', '45017', '45623', '51846', '52004', '102678']);
 
 test('no accept of a numbered question names other items than its key', () => {
   const bad = [];

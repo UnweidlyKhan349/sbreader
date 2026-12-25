@@ -205,6 +205,7 @@
 "45762":{"q":"By name or number, identify all of the following 3 EKG sections that are incorrectly matched with what they physiologically represent: 1) PR segment, atrial depolarization 2) QRS complex, ventricular depolarization 3) T wave, atrial repolarization"},
 "45766":{"q":"By name or number, identify all of the following 3 features that astronomers look for when identifying a Milky Way tidal stream: 1) High metallicity gradient in a narrow band 2) Coherent stellar velocities along a narrow arc 3) Strong dust lanes concentrated in the stream’s plane"},
 "45767":{"q":"Lucas is studying a star that has a central pressure P. Assuming the star has uniform density and in terms of P, what is the pressure in the center of the star if the radius is doubled?"},
+"85936":{"q":"10 balls of identical mass are lined up in a straight line on a frictionless surface. The first ball is moving toward the second with a speed of v. If all collisions are inelastic, what is the ratio of the system's initial kinetic energy to its kinetic energy after the tenth ball has been struck?"},
 "86971":{"al":"−π/2"},
 "86973":{"al":"X)"},
 "86975":{"q":"Let f(x) = 1/(2 + x). What is the coefficient of the x^3 in the Taylor expansion for f about x = 0?"},

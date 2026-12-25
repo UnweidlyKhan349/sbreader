@@ -413,6 +413,7 @@
 "69339":{"q":"The Lagrangian [luh-GRAWNJ-ee-in] of a one-dimensional system with a single mass m is given by L(x, ẋ, t) = e^(at) m(ẋ^2 − bx^2)/2 [L of x, x dot, t, equals e to the a t times the fraction with numerator m open parentheses x dot squared minus b x squared, and denominator 2]. Which of the following general examples of physical systems best describes this system?"},
 "69340":{"q":"The Taylor series for ln (e + x) [the natural log of the quantity e plus x] converges for which of the following intervals?","c":{"W":"(−e, [the interval from -e exclusive to infinity] ∞)","X":"(−e, e) [the interval from -e exclusive to e exclusive]","Y":"[−e, e) [the interval from -e inclusive to e exclusive]","Z":"(−e, e] [the interval from -e exclusive to e inclusive]"},"al":"Z) (−e, e]"},
 "69343":{"q":"How many integer values of x satisfy x^2 < 200π [x squared is less than 200 pi]?"},
+"69344":{"l":"W","t":"25 degrees"},
 "69345":{"al":"±5 [plus or minus five] (DO NOT ACCEPT: 5)"},
 "69346":{"q":"What is the coefficient on the x^6 term in the Maclaurin [mik-LER-in] series expansion of the function f(x) = cosh x [f of x equals the hyperbolic cosine of x]?"},
 "69349":{"q":"The Ostriker-Vishniac [AW-striker VISH-nee-ak] effect can be described by what phenomena observed by the different measurements of the cosmic microwave background in different directions?","al":"Anisotropy [an-EYE-suh-tro-pee]"},

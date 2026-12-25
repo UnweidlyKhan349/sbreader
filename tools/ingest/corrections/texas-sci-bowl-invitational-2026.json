@@ -629,7 +629,7 @@
 {"i":68519,"m":14,"set":{"q":"What is Σ_(n=0)^∞ C_n/4^n, where C_n is the nth Catalan number?"}},
 {"i":68520,"m":15},
 {"i":68521,"m":16,"set":{"q":"In some inertial frame, uniform fields satisfy E ⊥ B and E > cB. One can boost parallel to E × B to reach a frame where B′ = 0. What is the magnitude of the electric field in that frame?","c.X":"√(E^2 − c^2B^2)","c.Y":"(E^2 − c^2B^2)/E","c.Z":"√(E^2 + c^2B^2)","a.t":"√(E^2 − c^2B^2)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68522,"m":17,"set":{"a.t":"v^2/c^2","a.ax":["β^2"]}},
+{"i":68522,"m":17,"set":{"q":"A point charge q moves with constant velocity v ≪ c along the x-axis. At the instant when the charge is at the origin, what is the ratio of the magnetic force to the electric force on a test charge moving with the same velocity, located at position (0, y, 0)?","a.t":"v^2/c^2","a.ax":["β^2"]}},
 {"i":68523,"m":18,"set":{"q":"Identify all of the following three statements regarding glacial dynamics that are TRUE: 1) Due to overburden pressure, glacial ice does not form crevasses below a depth of 50 meters. 2) Lower soil saturation allows soil to compress and increases the driving force, increasing flow velocity. 3) Channelized drainage patterns under a glacier tend to promote efficient drainage and reduce basal slip."}},
 {"i":68524,"m":19},
 {"i":68525,"m":20},

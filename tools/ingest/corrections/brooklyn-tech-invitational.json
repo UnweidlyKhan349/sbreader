@@ -277,7 +277,7 @@
 {"i":52915,"m":266,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":52916,"m":267,"set":{"q":"By name or number, identify ALL of the following 4 structures that are correctly matched to their type of epithelial lining. 1. Bronchi; pseudostratified ciliated columnar epithelium 2. Capillaries; simple squamous epithelium 3. Renal tubules; simple cuboidal epithelium 4. Epidermis; simple columnar epithelium"}},
 {"i":52917,"m":268,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":52918,"m":269},
+{"i":52918,"m":269,"set":{"q":"Identify all of the following four elements that are known to be paramagnetic in bulk: 1) Aluminum 2) Oxygen 3) Copper 4) Calcium"}},
 {"i":52919,"m":270,"set":{"q":"Farmer Jack starts at point (8,2) and needs to get water from a river at y = -x to wash his goat at point (6,7). What is the shortest distance Farmer Jack must travel?"}},
 {"i":52920,"m":271}],
 [
@@ -353,7 +353,7 @@
 {"i":52989,"m":340},
 {"i":52990,"m":341},
 {"i":52991,"m":342,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":52992,"m":343,"set":{"q":"In a tokamak, the magnetic flux through any circular loop of plasma remains constant as the radius increases. Giving your answer in Teslas, what will the toroidal magnetic field strength be at radius 3 meters from the center axis of the torus, if the toroidal magnetic field strength at 2 meters is 18 Teslas?"}},
+{"i":52992,"m":343,"set":{"q":"In a tokamak, the circulation of the toroidal magnetic field around any circle about the center axis remains constant as the radius increases. Giving your answer in Teslas, what will the toroidal magnetic field strength be at radius 3 meters from the center axis of the torus, if the toroidal magnetic field strength at 2 meters is 18 Teslas?"}},
 {"i":52993,"m":344},
 {"i":52994,"m":345},
 {"i":52995,"m":346,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

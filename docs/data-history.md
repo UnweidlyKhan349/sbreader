@@ -1000,4 +1000,12 @@ The owner, after `Curie`: "are there questions where part of the full answer obv
 - 15946 asks which state a spin glass would settle in if every coupling were positive; 20948 has the microphone hear a different frequency from each speaker, which is the Doppler effect; 17120 says it means the hypothetical double beta decay.
 - 23758 takes `2` and `1 and 2`: whether the inertial frame counts depends on whether it is taken for granted. 14592's key is 1, 4 and 5: holmium is ferromagnetic when cold, as dysprosium is.
 
-`docs/audit/fact-check-2026-12-pending.txt` holds what the first reader found in the next parts (chunks 158–208 as far as read, and 1–4 and 18). Nothing in it is applied: each line needs a second opinion.
+**Part 6** (about 8,700 questions: the rest of the physics, and the school packets' biology and chemistry): 427 questions changed; one, 107745, became the same question as 104056 once corrected and was taken out as a copy. Judgment calls:
+
+- Questions no answer fitted, given words or numbers that work: 51088 (an 11% engine run backward has a coefficient of performance of 8), 51576 (two equal gears, not levers with unknown pivots), 51880 (the neutrino's mass and energy are given; key 10^-2 meters), 53818 (a throw from the center of a turning disk), 54065 (the index grows with height), 68774 (the photon's energy), 107238 (the reaction and its heat were the wrong way round), 108584, 100794, 99591 (asks what makes the most electricity).
+- 101829 said Asians' skin is yellow from a pigment, which is false; it now asks which orange pigment from food can tint the skin (key carotene).
+- 111018 asks for the bacterial flagellum by what it does, since prokaryotes have several parts eukaryotes lack; 111026's key is cellular respiration and fermentation.
+- One choice changed where two were right: 102050, 102543, 102977, 111087, 114506, 115159, 115359, 115544, 116040, 100758.
+- 102678 takes `2 and 3` and `2, 3, and 4`: only some DNA polymerases have the 5' to 3' exonuclease. 52226 still refuses "critical mass", as its packet says: a weapon needs more.
+
+`docs/audit/fact-check-2026-12-pending.txt` holds what the first reader found in the next parts (the next chunks as far as read, and 1–4 and 18). Nothing in it is applied: each line needs a second opinion.

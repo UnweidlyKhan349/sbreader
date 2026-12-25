@@ -252,7 +252,7 @@
 "9605":{"q":"What is the oxidation number of platinum in cisplatin, which has molecular formula Pt(NH3)2Cl2 [P T open parentheses N H 3 close parenthesis 2 C L 2]?","al":"+2 (ACCEPT 2)"},
 "9606":{"q":"Angles A and B are supplementary. What is the arithmetic mean of m ∠ A and m ∠ B(READ the measure of angle A and the measure of angle B) in degrees?"},
 "9607":{"q":"What is of an equilateral triangle with side length 4? Express your answer in simplest radical form."},
-"9610":{"al":"W) PULL THE BOX ON A HORIZONTAL SLOPE WITH A FORCE AT AN ANGLE ABOVE THE HORIZONTAL"},
+"9610":{"c":{"W":"Pull the box on a horizontal slope with a force at an angle above the horizontal.","X":"Pull the box on a horizontal slope with a force at an angle below the horizontal.","Y":"Push the box on a horizontal slope with a force at an angle above the horizontal.","Z":"Push the box up on an upward slope with a force at the horizontal."},"al":"W) PULL THE BOX ON A HORIZONTAL SLOPE WITH A FORCE AT AN ANGLE ABOVE THE HORIZONTAL"},
 "9612":{"c":{"W":"the celestial body must orbit a star","X":"the celestial body must be large enough to assume a round, spherical shape","Y":"the celestial body must have “cleared” any objects near to or along the path of its orbit","Z":"the celestial body must be large enough to maintain a thin atmosphere"},"al":"Z) THE CELESTIAL BODY MUST BE LARGE ENOUGH TO MAINTAIN A THIN ATMOSPHERE"},
 "9613":{"al":"ERIS, HAUMEA, MAKEMAKE (ACCEPT 1, 3, 4)"},
 "9614":{"al":"Y) IGG"},

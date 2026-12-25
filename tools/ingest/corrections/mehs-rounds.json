@@ -226,7 +226,7 @@
 {"i":12436,"m":36,"set":{"q":"What is the name of the stellar objects that include OB associations, emission nebulae, young star clusters, and are used to map spiral arms?"}},
 {"i":12437,"m":37},
 {"i":12438,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":12439,"m":39,"set":{"q":"What is the limit of the function f(x) = (1 - cos x)/(3x)?"}},
+{"i":12439,"m":39,"set":{"q":"What is the limit of the function f(x) = (1 - cos x)/(3x) as x approaches 0?"}},
 {"i":12440,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12441,"m":41},
 {"i":12442,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
