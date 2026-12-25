@@ -2,12 +2,15 @@
 /* Builds a real HTML page for every set and packet, so search engines can
    find each tournament and its questions, plus a sitemap that lists them.
 
-     node tools/build-pages.js <siteDir>
+     node tools/build-pages.js <siteDir> [<the live site's page-dates.json>]
 
    writes into <siteDir> (the deploy copy of the site; see
    .github/workflows/deploy.yml):
      sets/<slug>/index.html  the set's packets      -> /sets/<slug>/
      sets/<slug>/<n>.html    every question in a packet, with answers -> /sets/<slug>/<n>
+     set-list.html           the Set List with every set's row and link in it
+     page-dates.json         each page's words (a hash) and the day they last
+                             changed, for the next deploy (see pageDates)
      sitemap.xml             the main pages, then every set and packet
                              (but a packet that is another set's packet asked
                              again: see duplicateCanonicals)
@@ -17,6 +20,7 @@
    data-set / data-packet on #setPage, so js/set-pages.js redraws it with the
    interactive parts (downloads, Report links, enlarging figures). */
 const fs = require('fs');
+const crypto = require('crypto');
 const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
@@ -115,13 +119,46 @@ function duplicateCanonicals(pages, aliases) {
   return out;
 }
 
-function build(outDir) {
+// The day each page last changed, for the sitemap's <lastmod>. Until
+// December 24, 2026 every deploy gave every page that day's date, and search
+// engines learn to ignore dates like that. Now each deploy publishes
+// page-dates.json (address -> [hash of the page's words, date]), and the next
+// one compares: the same words keep their date, other words or a new page get
+// today's. A page not known to have changed (the first time, or when the live
+// file couldn't be read: previous is null) has no date, and its <lastmod> is
+// left out. Only the words and pictures count, not the markup.
+function pageDates(pages, previous, today) {
+  const out = {};
+  for (const { url, title, body } of pages) {
+    const words = (title + ' ' + body.replace(/<img[^>]*? src="([^"]*)"[^>]*>/g, ' $1 ').replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim();
+    const hash = crypto.createHash('sha256').update(words).digest('hex').slice(0, 12);
+    const was = previous && previous[url];
+    out[url] = [hash, was && was[0] === hash ? was[1] : previous ? today : null];
+  }
+  return out;
+}
+
+// The Set List with its rows in the HTML, in the order the page first shows
+// them (newest first, then by name). Without them the only links to the set
+// pages were ones a script adds (until December 24, 2026).
+function setListPage(template, tournaments) {
+  const rows = tournaments.slice()
+    .sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')) || a.name.localeCompare(b.name))
+    .map((t) => SBData.setListRowHTML(t, 'en-US')).join('\n');
+  const empty = '<tbody class="table-group-divider" id="set-metadata-list"></tbody>';
+  const spinner = 'spinner-border" id="spinner"';
+  if (!template.includes(empty) || !template.includes(spinner)) throw new Error('#set-metadata-list or #spinner not found in set-list.html');
+  return template.replace(empty, () => empty.replace('></', `>\n${rows}\n</`)).replace(spinner, 'spinner-border d-none" id="spinner"');
+}
+
+function build(outDir, { previous = null, today = new Date().toISOString().slice(0, 10) } = {}) {
   const meta = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'meta.json'), 'utf8'));
   const aliases = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'bank', 'aliases.json'), 'utf8'));
   SBData.meta = SBData.normalizeMeta(meta);
   const setTpl = fs.readFileSync(path.join(ROOT, 'set.html'), 'utf8');
   const packetTpl = fs.readFileSync(path.join(ROOT, 'packet.html'), 'utf8');
   const urls = [];
+  const dated = [];
   const packetPages = [];
   let pages = 0;
   for (const t of meta.tournaments) {
@@ -141,15 +178,17 @@ function build(outDir) {
     const dir = path.join(outDir, 'sets', t.slug);
     fs.mkdirSync(dir, { recursive: true });
     const level = t.level === 'ms' ? 'middle school' : 'high school';
-    fs.writeFileSync(path.join(dir, 'index.html'), fillTemplate(setTpl, {
+    const page = {
       title: `SBReader - ${t.name}`,
       heading: t.name,
       description: `${t.name}: ${packets.reduce((n, p) => n + p.questions.length, 0).toLocaleString('en-US')} ${level} Science Bowl questions in ${packets.length} packets, with answers.`,
       urlPath: `sets/${t.slug}/`,
       data: { set: t.slug },
       body: setBody(t, packets),
-    }));
+    };
+    fs.writeFileSync(path.join(dir, 'index.html'), fillTemplate(setTpl, page));
     urls.push(`sets/${t.slug}/`);
+    dated.push({ url: `sets/${t.slug}/`, title: page.title, body: page.body });
     pages++;
     packets.forEach((p, i) => {
       const n = i + 1;
@@ -172,22 +211,29 @@ function build(outDir) {
   for (const pg of packetPages) {
     const canonical = canonicals.get(pg.url);
     fs.writeFileSync(pg.file, fillTemplate(packetTpl, { ...pg.page, urlPath: canonical || pg.url }));
-    if (!canonical) urls.push(pg.url);
+    if (!canonical) {
+      urls.push(pg.url);
+      dated.push({ url: pg.url, title: pg.page.title, body: pg.page.body });
+    }
     pages++;
   }
   // The sitemap: the main pages (from the repo's sitemap.xml), then these.
   const base = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
-  const today = new Date().toISOString().slice(0, 10);
-  const extra = urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod><priority>${u.endsWith('/') ? '0.5' : '0.4'}</priority></url>`).join('\n');
+  const dates = pageDates(dated, previous, today);
+  fs.writeFileSync(path.join(outDir, 'page-dates.json'), JSON.stringify(dates) + '\n');
+  const extra = urls.map((u) => `  <url><loc>${SITE}${u}</loc>${dates[u][1] ? `<lastmod>${dates[u][1]}</lastmod>` : ''}<priority>${u.endsWith('/') ? '0.5' : '0.4'}</priority></url>`).join('\n');
   fs.writeFileSync(path.join(outDir, 'sitemap.xml'), base.replace('</urlset>', extra + '\n</urlset>'));
-  return { pages, urls: urls.length, copies: canonicals.size };
+  fs.writeFileSync(path.join(outDir, 'set-list.html'), setListPage(fs.readFileSync(path.join(ROOT, 'set-list.html'), 'utf8'), meta.tournaments));
+  return { pages, urls: urls.length, copies: canonicals.size, changed: Object.values(dates).filter((d) => d[1] === today).length };
 }
 
-module.exports = { build, fillTemplate, duplicateCanonicals };
+module.exports = { build, fillTemplate, duplicateCanonicals, pageDates };
 
 if (require.main === module) {
   const outDir = process.argv[2];
-  if (!outDir) { console.error('Usage: node tools/build-pages.js <siteDir>'); process.exit(1); }
-  const r = build(path.resolve(outDir));
-  console.log(`Built ${r.pages} set and packet pages; the sitemap lists ${r.urls} of them (${r.copies} packets asked again in another set point to that set's packet).`);
+  if (!outDir) { console.error('Usage: node tools/build-pages.js <siteDir> [<previous page-dates.json>]'); process.exit(1); }
+  let previous = null;
+  try { if (process.argv[3]) previous = JSON.parse(fs.readFileSync(process.argv[3], 'utf8')); } catch (err) { console.log(`No earlier page dates (${err.message}); pages get no date this time.`); }
+  const r = build(path.resolve(outDir), { previous });
+  console.log(`Built ${r.pages} set and packet pages; the sitemap lists ${r.urls} of them (${r.copies} packets asked again in another set point to that set's packet). Dated today, as new or changed: ${r.changed}.`);
 }

@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (Google Analytics, through Tag Manager): first thing in <head>, on every page. -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MHDN9VXB"></script>
+<!-- Google tag (Google Analytics, through Tag Manager): first thing in <head>, on every page. Not for a bot that claims to come from aocr.org (README, Google Analytics). -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  if (!/^https?:\/\/([^/]+\.)?aocr\.org(\/|$)/i.test(document.referrer)) {
+    document.head.appendChild(Object.assign(document.createElement('script'), { async: true, src: 'https://www.googletagmanager.com/gtm.js?id=GTM-MHDN9VXB' }));
+  }
 </script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -20,7 +22,7 @@
 <meta property="og:url" content="https://sbreader.org/tips" />
 <meta name="twitter:card" content="summary" />
 <link rel="stylesheet" href="css/bootstrap.min.css?v=8f8173cb2d" />
-<link rel="stylesheet" href="css/style.css?v=e8bcc9b6ca" />
+<link rel="stylesheet" href="css/style.css?v=cb4dfd928a" />
 <script src="js/site.js?v=213801e8c2"></script>
 <link rel="icon" href="favicon.ico" sizes="32x32" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />

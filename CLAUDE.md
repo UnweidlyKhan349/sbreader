@@ -1,6 +1,6 @@
 # SB Reader
 
-Static Science Bowl practice site (https://sbreader.org): plain HTML/CSS/JS, no build step, no framework, no server of its own. PeerJS and supabase-js come from jsDelivr at pinned versions; Bootstrap's stylesheet is a copy in `css/bootstrap.min.css` (5.3.8). Multiplayer is peer to peer (PeerJS); accounts, room lists and stats use Supabase (`supabase/schema.sql`). The README is the full reference (features, grading rules, data format, deploying), and `docs/` holds the rest; see "Before any change" below.
+Static Science Bowl practice site (https://sbreader.org): plain HTML/CSS/JS, no build step, no framework, no server of its own. PeerJS and supabase-js come from jsDelivr at pinned versions; Bootstrap's stylesheet is a copy in `css/bootstrap.min.css` (5.3.8). Multiplayer is peer to peer (PeerJS); accounts, room lists and stats use Supabase (`supabase/schema.sql`). The domain (GoDaddy), GitHub Pages, Supabase, the Cloudflare TURN relay, Google Analytics and Search Console are all set up and running (README, Deploying): don't tell the owner to set them up. The README is the full reference (features, grading rules, data format, deploying), and `docs/` holds the rest; see "Before any change" below.
 
 ## Before any change
 

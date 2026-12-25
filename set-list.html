@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (Google Analytics, through Tag Manager): first thing in <head>, on every page. -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MHDN9VXB"></script>
+<!-- Google tag (Google Analytics, through Tag Manager): first thing in <head>, on every page. Not for a bot that claims to come from aocr.org (README, Google Analytics). -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  if (!/^https?:\/\/([^/]+\.)?aocr\.org(\/|$)/i.test(document.referrer)) {
+    document.head.appendChild(Object.assign(document.createElement('script'), { async: true, src: 'https://www.googletagmanager.com/gtm.js?id=GTM-MHDN9VXB' }));
+  }
 </script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -20,7 +22,7 @@
 <meta property="og:url" content="https://sbreader.org/set-list" />
 <meta name="twitter:card" content="summary" />
 <link rel="stylesheet" href="css/bootstrap.min.css?v=8f8173cb2d" />
-<link rel="stylesheet" href="css/style.css?v=e8bcc9b6ca" />
+<link rel="stylesheet" href="css/style.css?v=cb4dfd928a" />
 <script src="js/site.js?v=213801e8c2"></script>
 <link rel="preload" href="data/meta.json" as="fetch" crossorigin />
 <link rel="icon" href="favicon.ico" sizes="32x32" />
@@ -101,11 +103,9 @@
   <div class="d-block mx-auto mt-3 spinner-border" id="spinner" role="status"><span class="d-none">Loading...</span></div>
 </div>
 
-<script src="js/data.js?v=0fe5fddfb9"></script>
+<script src="js/data.js?v=32e5029254"></script>
 <script>
   (function () {
-    const LEVELS = { hs: 'High School', ms: 'Middle School' };
-    const KINDS = { tournament: 'Tournament', practice: 'Practice set', other: 'Other competition' };
     const body = document.getElementById('set-metadata-list');
     const search = document.getElementById('set-name-search');
     const headers = [...document.querySelectorAll('th[data-sort]')];
@@ -113,41 +113,18 @@
     let sortKey = null;
     let sortDir = 1;
 
-    function monthYear(date) {
-      if (!date) return '';
-      const [y, m] = date.split('-').map(Number);
-      return m ? new Date(y, m - 1, 1).toLocaleDateString(undefined, { year: 'numeric', month: 'short' }) : String(y);
-    }
     // As on QB Reader: every word typed must appear in the set's name.
-    function matches(t) {
+    function matches(setName) {
       const words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-      const name = t.name.toLowerCase();
+      const name = setName.toLowerCase();
       return words.every((w) => name.includes(w));
     }
+    function filterRows() {
+      [...body.rows].forEach((tr) => tr.classList.toggle('d-none', !matches(tr.cells[0].textContent)));
+    }
     function render() {
-      body.innerHTML = '';
-      rows.forEach((t) => {
-        const tr = body.insertRow(-1);
-        tr.classList.toggle('d-none', !matches(t));
-        const a = document.createElement('a');
-        // As on QB Reader, a set opens its own page listing its packets, at
-        // its own address: sets/<slug>/ (built by tools/build-pages.js).
-        // Until December 7, 2026 a local copy linked set?set=<slug>.
-        a.href = `sets/${encodeURIComponent(t.slug)}/`;
-        a.textContent = t.name;
-        tr.insertCell(-1).appendChild(a);
-        tr.insertCell(-1).textContent = KINDS[t.kind] || '';
-        // (on a phone, "HS" or "MS")
-        const level = tr.insertCell(-1);
-        const full = LEVELS[t.level] || t.level || '';
-        const short = { hs: 'HS', ms: 'MS' }[t.level];
-        if (short) level.innerHTML = `<span class="d-none d-sm-inline">${full}</span><span class="d-sm-none">${short}</span>`;
-        else level.textContent = full;
-        tr.insertCell(-1).textContent = monthYear(t.date);
-        // every question the packets have, played or not (meta.json `all`)
-        const all = t.all || t;
-        [all.packets, all.tossups, all.bonuses].forEach((n) => { tr.insertCell(-1).textContent = n == null ? '-' : n.toLocaleString(); });
-      });
+      body.innerHTML = rows.map((t) => SBData.setListRowHTML(t)).join('');
+      filterRows();
     }
     function sortBy(key) {
       sortDir = sortKey === key ? -sortDir : (key === 'name' || key === 'level' || key === 'kind' ? 1 : -1);
@@ -170,12 +147,17 @@
     const CARET_UP = '<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m7.247 4.86-4.796 5.481c-.566.647-.106 1.659.753 1.659h9.592a1 1 0 0 0 .753-1.659l-4.796-5.48a1 1 0 0 0-1.506 0z"/></svg>';
     const CARET_DOWN = '<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z"/></svg>';
     let showIndicator = false;
-    headers.forEach((h) => h.addEventListener('click', () => { showIndicator = true; sortBy(h.dataset.sort); }));
+    headers.forEach((h) => h.addEventListener('click', () => { if (!rows.length) return; showIndicator = true; sortBy(h.dataset.sort); }));
 
     const initial = new URLSearchParams(location.search).get('q') || '';
     search.value = initial;
+    // The deployed page comes with every set already in the table
+    // (tools/build-pages.js, since December 24, 2026), so search engines find
+    // the set pages; they are drawn again below, ready to sort.
+    const built = body.rows.length > 0;
+    filterRows();
     search.addEventListener('input', () => {
-      [...body.rows].forEach((tr, i) => tr.classList.toggle('d-none', !matches(rows[i])));
+      filterRows();
       const url = new URL(location.href);
       const q = search.value.trim().replace(/\s+/g, ' ');
       if (q) url.searchParams.set('q', q); else url.searchParams.delete('q');
@@ -188,6 +170,7 @@
       sortBy('date');
     }).catch(() => {
       document.getElementById('spinner').classList.add('d-none');
+      if (built) return;
       body.innerHTML = '<tr><td colspan="7">Could not load the question bank. Try refreshing.</td></tr>';
     });
   })();

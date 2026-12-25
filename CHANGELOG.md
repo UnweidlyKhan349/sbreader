@@ -585,3 +585,8 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Database: a search made, or still being typed, while the page says "Loading…" is done once the questions are in. On a slow phone it was forgotten, or lost its last letters, and every question was listed instead.
 - On an iPhone, two quick taps on a button (Next, Next) no longer zoom the page in (pinching still does), and holding one down no longer selects the text around it.
 - Every question is being read again for facts, answered before its key is seen. So far 107,500 are read and about 3,900 corrected: a wrong key, a false word in the question, or a second right answer that was refused. The set and packet pages keep the packets' words.
+- Visits from a bot that says it comes from aocr.org are no longer counted in Google Analytics. It was about 30% of the users counted in the four weeks to December 22, 2026.
+- Search: the sitemap gives each set and packet page the day its words last changed, instead of the day of the last deploy for all of them.
+- Set List: the sets are in the page as it arrives, so they show at once and search engines can follow their links; before, a script added them.
+- The old set?set=… and packet?set=… addresses go on to the page's own address before anything else loads. It's quicker, and Google Analytics counts the visit once instead of twice.
+- Multiplayer: another player's ▾ arrow shows its rounded outline when you point at it too, not only while it's pressed or its menu is open.

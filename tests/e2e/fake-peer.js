@@ -35,6 +35,19 @@
   // only one of two claims on an ID can succeed, however close together:
   // the earlier claim (then the smaller q) answers the later one's question.
   const claiming = new Map();
+  // The real broker knows which IDs are taken without asking their tabs. Here
+  // each open peer holds a browser lock named after its ID (let go when it's
+  // destroyed or its tab closes), so a tab too busy to answer in time still
+  // counts as there. Without it, a second player joining on a slow CI machine
+  // now and then started a copy of the room of their own (December 24, 2026).
+  const LOCK = 'fakepeer:';
+  const hold = (id) => new Promise((resolve) => { // -> a function letting go, or null: taken
+    navigator.locks.request(LOCK + id, { ifAvailable: true }, (lock) => {
+      if (!lock) { resolve(null); return undefined; }
+      return new Promise((release) => resolve(release));
+    });
+  });
+  const isHeld = (id) => navigator.locks.query().then((q) => q.held.some((l) => l.name === LOCK + id));
   const earlier = (a, b) => a.at < b.at || (a.at === b.at && a.q < b.q);
   bc.onmessage = ({ data: m }) => {
     if (m.t === 'whohas') {
@@ -83,10 +96,13 @@
       claiming.set(this.id, { at, q });
       this.claimQ = q;
       bc.postMessage({ t: 'whohas', id: this.id, q, at });
-      setTimeout(() => {
+      setTimeout(async () => {
+        const release = taken ? null : await hold(this.id);
         asks.delete(q);
         if (claiming.get(this.id) && claiming.get(this.id).q === q) claiming.delete(this.id);
-        if (taken) { this.emit('error', { type: 'unavailable-id', message: 'ID "' + this.id + '" is taken' }); return; }
+        if (this.destroyed) { if (release) release(); return; }
+        if (!release) { this.emit('error', { type: 'unavailable-id', message: 'ID "' + this.id + '" is taken' }); return; }
+        this.release = release;
         local.set(this.id, this); this.open = true; this.emit('open', this.id);
       }, 150);
     }
@@ -98,19 +114,20 @@
         const q = Math.random().toString(36).slice(2); let exists = false;
         asks.set(q, () => { exists = true; });
         bc.postMessage({ t: 'whohas', id: to, q });
-        setTimeout(() => { asks.delete(q); if (!exists) this.emit('error', { type: 'peer-unavailable', message: 'Could not connect to peer ' + to }); }, 300);
+        setTimeout(async () => { asks.delete(q); if (!exists && !await isHeld(to)) this.emit('error', { type: 'peer-unavailable', message: 'Could not connect to peer ' + to }); }, 300);
         return c;
       }
       const msg = { t: 'connect', cid, from: this.id, to, meta: opts && opts.metadata };
       // A slow tab's own links are slow to open too.
       if (window.__SLOW_MS) { c.slow = true; setTimeout(() => bc.postMessage(msg), window.__SLOW_MS); } else bc.postMessage(msg);
-      setTimeout(() => { if (!c.accepted && !c.slow) this.emit('error', { type: 'peer-unavailable', message: 'Could not connect to peer ' + to }); }, 400);
+      setTimeout(async () => { if (!c.accepted && !c.slow && !await isHeld(to) && !c.accepted) this.emit('error', { type: 'peer-unavailable', message: 'Could not connect to peer ' + to }); }, 400);
       return c;
     }
     // As PeerJS does, a peer that goes closes its links, one after another,
     // each telling its own page too.
     destroy() {
       this.destroyed = true;
+      if (this.release) this.release();
       for (const c of [...conns.values()]) if (c.me === this.id) c.close();
       if (local.get(this.id) === this) local.delete(this.id);
       if (claiming.get(this.id) && claiming.get(this.id).q === this.claimQ) claiming.delete(this.id);

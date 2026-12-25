@@ -7,7 +7,7 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const vm = require('vm');
-const { build, duplicateCanonicals } = require('../tools/build-pages.js');
+const { build, duplicateCanonicals, pageDates } = require('../tools/build-pages.js');
 
 // The pages are built one tournament after another; each set's packets must
 // also be numbered as the live set page numbers them (a sort order cached
@@ -31,6 +31,17 @@ test('every set and packet gets a page, listed in the sitemap, its packets numbe
     assert.match(packet, /ANSWER: /);
     const sitemap = fs.readFileSync(path.join(out, 'sitemap.xml'), 'utf8');
     assert.strictEqual((sitemap.match(/<loc>[^<]*\/sets\//g) || []).length, r.urls);
+    // With no earlier deploy to compare with, no page claims a date.
+    assert.doesNotMatch(sitemap, /\/sets\/[^<]*<\/loc><lastmod>/);
+    const dates = JSON.parse(fs.readFileSync(path.join(out, 'page-dates.json'), 'utf8'));
+    assert.strictEqual(Object.keys(dates).length, r.urls);
+    // The Set List has every set's row and link in its HTML, newest first.
+    const list = fs.readFileSync(path.join(out, 'set-list.html'), 'utf8');
+    const linked = [...list.matchAll(/<td><a href="sets\/([^"/]+)\/">/g)].map((m) => m[1]);
+    assert.deepStrictEqual([...linked].sort(), meta.tournaments.map((t) => t.slug).sort());
+    const dateOf = new Map(meta.tournaments.map((t) => [t.slug, t.date || '']));
+    assert.ok(linked.every((s, i) => !i || dateOf.get(linked[i - 1]) >= dateOf.get(s)), 'newest first');
+    assert.match(list, /spinner-border d-none" id="spinner"/);
     // DAST 2's first packet is DAST 1's first packet asked again: its page
     // names DAST 1's as the canonical address and stays out of the sitemap.
     const copy = fs.readFileSync(path.join(out, 'sets', 'dast-2', '1.html'), 'utf8');
@@ -82,4 +93,15 @@ test('duplicateCanonicals: mostly-copied packets point to where their questions 
   assert.strictEqual(out.has('c/1'), false);
   assert.strictEqual(out.get('d/1'), 'a/1');
   assert.strictEqual(out.has('a/1'), false);
+});
+
+// The sitemap's dates: a page keeps its date while its words stay the same.
+test('pageDates: only new pages and pages whose words changed get today\'s date', () => {
+  const page = (url, body) => ({ url, title: url, body });
+  const first = pageDates([page('a', '<p>one</p>'), page('b', '<p>two</p>')], null, '2026-12-24');
+  assert.deepStrictEqual([first.a[1], first.b[1]], [null, null]);
+  const next = pageDates([page('a', '<div class="x">one</div>'), page('b', '<p>three</p>'), page('c', 'new')], first, '2026-12-25');
+  assert.deepStrictEqual([next.a[1], next.b[1], next.c[1]], [null, '2026-12-25', '2026-12-25']);
+  const later = pageDates([page('b', '<p>three</p>'), page('c', 'new <img class="q" src="data/img/1.png">')], next, '2026-12-26');
+  assert.deepStrictEqual([later.b[1], later.c[1]], ['2026-12-25', '2026-12-26']);
 });

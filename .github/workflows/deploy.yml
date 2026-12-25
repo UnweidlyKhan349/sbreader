@@ -81,7 +81,12 @@ jobs:
           ./ "$RUNNER_TEMP/site/"
       - name: Build a page for every set and packet, and the full sitemap
         if: env.STALE != '1'
-        run: node tools/build-pages.js "$RUNNER_TEMP/site"
+        # The live site's page-dates.json says when each page's words last
+        # changed, for the sitemap; without it (the first time, or a failed
+        # download) the pages just get no date.
+        run: |
+          curl -fsS --retry 3 --max-time 60 -o "$RUNNER_TEMP/page-dates.json" "https://sbreader.org/page-dates.json?${{ github.run_id }}" || rm -f "$RUNNER_TEMP/page-dates.json"
+          node tools/build-pages.js "$RUNNER_TEMP/site" "$RUNNER_TEMP/page-dates.json"
       - name: Stamp this deploy's version, so open tabs pick it up
         if: env.STALE != '1'
         run: node tools/stamp-version.js "$RUNNER_TEMP/site" "${{ env.DEPLOY_SHA }}"
