@@ -95,7 +95,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Olympus 2022 | 623 |  | hs |
 | Pohaku 2024 | 322 |  | hs |
 | Prometheus 2021 | 820 |  | hs |
-| Random | 758 |  | hs |
+| Random | 757 |  | hs |
 | Random Stuff | 352 |  | hs |
 | SBL | 1,257 | 44 | hs |
 | SBST | 643 |  | hs |
@@ -121,4 +121,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 368 | 5 | hs |
 | WSBT | 459 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (117)** | **109,611** | **611** | |
+| **Total (117)** | **109,610** | **611** | |

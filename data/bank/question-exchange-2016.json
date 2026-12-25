@@ -250,7 +250,7 @@
 {"rl":"Aug 11 · WWP South","r":null,"u":"https://scibowldb.com/bonus/4646","q":[
 {"i":95137,"s":"ess","f":"SA","qt":"bonus","n":10,"q":"What is the term for lakes whose waters mix at least once every year?","a":{"t":"Holomictic"}}]},
 {"rl":"Aug 25 · Albany","r":null,"u":"https://scibowldb.com/tossup/4648","q":[
-{"i":95139,"s":"ess","f":"MC","qt":"tossup","n":1,"q":"The interval of time from one vernal equinox to the next is known as a","c":{"W":"sidereal year","X":"tropical year","Y":"solar year","Z":"stellar year"},"a":{"t":"tropical year","l":"X"}}]},
+{"i":95139,"s":"ess","f":"MC","qt":"tossup","n":1,"q":"The interval of time from one vernal equinox to the next is known as a","c":{"W":"sidereal year","X":"tropical year","Y":"anomalistic year","Z":"stellar year"},"a":{"t":"tropical year","l":"X"}}]},
 {"rl":"Aug 25 · Albany","r":null,"u":"https://scibowldb.com/bonus/4648","q":[
 {"i":95140,"s":"ess","f":"MC","qt":"bonus","n":2,"q":"About how long is each cycle of precession?","c":{"W":"10,000 years","X":"26,000 years","Y":"52,000 years","Z":"100,000 years"},"a":{"t":"26,000 years","l":"X"}}]},
 {"rl":"Aug 25 · Albany","r":null,"u":"https://scibowldb.com/tossup/4649","q":[
@@ -538,7 +538,7 @@
 {"rl":"Jul 14 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4727","q":[
 {"i":95271,"s":"ess","f":"MC","qt":"tossup","n":8,"q":"Nuclear fusion is an important stellar process that is initiated when hydrogen plasma reaches a critical temperature on the order of magnitude of approximately how many kelvin?","c":{"W":"10^7","X":"10^8","Y":"10^9","Z":"10^10"},"a":{"t":"10^7","l":"W"}}]},
 {"rl":"Jul 14 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4727","q":[
-{"i":95272,"s":"ess","f":"MC","qt":"bonus","n":9,"q":"Low-mass stars, upon consuming their core hydrogen fuel, undergo rapid expansion during an aptly named \"helium flash,\" when the triple-alpha process of helium fusion initiates after the star’s contraction heats the core to a critical temperature on the order of magnitude of approximately how many kelvin?","c":{"W":"10^7","X":"10^8","Y":"10^9","Z":"10^10"},"a":{"t":"10^8","l":"X"}}]},
+{"i":95272,"s":"ess","f":"MC","qt":"bonus","n":9,"q":"Low-mass stars, upon consuming their core hydrogen fuel, undergo an aptly named \"helium flash,\" when the triple-alpha process of helium fusion initiates after the star’s contraction heats the core to a critical temperature on the order of magnitude of approximately how many kelvin?","c":{"W":"10^7","X":"10^8","Y":"10^9","Z":"10^10"},"a":{"t":"10^8","l":"X"}}]},
 {"rl":"Jul 14 · WWP North","r":null,"u":"https://scibowldb.com/tossup/4728","q":[
 {"i":95273,"s":"phys","f":"MC","qt":"tossup","n":1,"q":"For which of the following situations is the center of mass most likely not the same point as the center of gravity?","c":{"W":"A point particle","X":"A large cloud of gas","Y":"A metallic ring of radius 1 meter","Z":"An irregularly shaped piece of rubber of volume 1 meter cubed"},"a":{"t":"A large cloud of gas","l":"X"}}]},
 {"rl":"Jul 14 · WWP North","r":null,"u":"https://scibowldb.com/bonus/4728","q":[
@@ -650,7 +650,7 @@
 {"rl":"Jun 16 · Blair","r":null,"u":"https://scibowldb.com/bonus/4759","q":[
 {"i":95323,"s":"phys","f":"SA","qt":"bonus","n":6,"q":"What is the term used to describe the magnetism left after an object is placed in and subsequently removed from a magnetic field?","a":{"t":"REMANENCE","ac":["RESIDUAL MAGNETISM"],"ax":["remanent magnetization","residual magnetization","remnant magnetism"]}}]},
 {"rl":"Jun 16 · Blair","r":null,"u":"https://scibowldb.com/tossup/4760","q":[
-{"i":95324,"s":"ess","f":"MC","qt":"tossup","n":7,"q":"What was the observation device used to gather a decade’s worth of data to determine that the critical density of the Universe is roughly 1, implying that the Universe is flat?","c":{"W":"Compton Gamma Ray Observatory","X":"Wilkinson Microwave Anisotropy Probe","Y":"Hubble Space Telescope","Z":"Cosmic Background Explorer"},"a":{"t":"Wilkinson Microwave Anisotropy Probe","l":"X"}}]},
+{"i":95324,"s":"ess","f":"MC","qt":"tossup","n":7,"q":"What was the observation device used to gather a decade’s worth of data to determine that the density parameter of the Universe is roughly 1, implying that the Universe is flat?","c":{"W":"Compton Gamma Ray Observatory","X":"Wilkinson Microwave Anisotropy Probe","Y":"Hubble Space Telescope","Z":"Cosmic Background Explorer"},"a":{"t":"Wilkinson Microwave Anisotropy Probe","l":"X"}}]},
 {"rl":"Jun 16 · Blair","r":null,"u":"https://scibowldb.com/bonus/4760","q":[
 {"i":95325,"s":"ess","f":"SA","qt":"bonus","n":8,"q":"Scientists observe planet abcd1234-F in an orbit on edge with respect to the Earth. During the transit, abcd1234-F blocks a whopping 19% of the light coming off of its parent star, whose radius is known to be 4 solar radii. What is the radius of the planet in solar radii?","a":{"t":"1.74","ax":["1.7"]}}]},
 {"rl":"Jun 16 · Blair","r":null,"u":"https://scibowldb.com/bonus/4761","q":[
@@ -738,7 +738,7 @@
 {"rl":"Jun 30 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4784","q":[
 {"i":95365,"s":"phys","f":"MC","qt":"tossup","n":4,"q":"Which of the following thermodynamic processes is not part of the Carnot cycle?","c":{"W":"Isothermal expansion","X":"Isothermal compression","Y":"Isobaric expansion","Z":"Adiabatic compression"},"a":{"t":"Isobaric expansion","l":"Y"}}]},
 {"rl":"Jun 30 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4784","q":[
-{"i":95366,"s":"phys","f":"SA","qt":"bonus","n":5,"q":"An ideal gas is contained in an insulating cylindrical container. The initial volume is 3 L, the initial pressure is 1 atm, and the initial temperature is 27°C. The gas is then compressed isothermally to a volume of 1 L. What is the change in internal energy of the gas?","a":{"t":"0 J","ac":["0"],"ax":["ZERO","NO CHANGE"]}}]},
+{"i":95366,"s":"phys","f":"SA","qt":"bonus","n":5,"q":"An ideal gas is contained in a cylindrical container. The initial volume is 3 L, the initial pressure is 1 atm, and the initial temperature is 27°C. The gas is then compressed isothermally to a volume of 1 L. What is the change in internal energy of the gas?","a":{"t":"0 J","ac":["0"],"ax":["ZERO","NO CHANGE"]}}]},
 {"rl":"Jun 30 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4785","q":[
 {"i":95367,"s":"chem","f":"SA","qt":"tossup","n":6,"q":"A compound with two -OH groups is called a","a":{"t":"Diol","ax":["dihydric alcohol"]}}]},
 {"rl":"Jun 30 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4785","q":[
@@ -850,7 +850,7 @@
 {"rl":"Sep 1 · Mark Keppel","r":null,"u":"https://scibowldb.com/tossup/4816","q":[
 {"i":95417,"s":"bio","f":"MC","qt":"tossup","n":3,"q":"Which of the following is a correct mutation for Cystic Fibrosis?","c":{"W":"Ins C207","X":"Del F508","Y":"In C77","Z":"Tru P500"},"a":{"t":"Del F508","l":"X"}}]},
 {"rl":"Sep 1 · Mark Keppel","r":null,"u":"https://scibowldb.com/bonus/4816","q":[
-{"i":95418,"s":"bio","f":"SA","qt":"bonus","n":4,"q":"Name the gene and chromosome number on which this mutation occurs, thus leading to Cystic Fibrosis.","a":{"t":"CFTR GENE, CHROMOSOME 7","ax":["CFTR, chromosome 7","CFTR, 7"]}}]},
+{"i":95418,"s":"bio","f":"SA","qt":"bonus","n":4,"q":"Name the gene and chromosome number on which a mutation occurs, thus leading to Cystic Fibrosis.","a":{"t":"CFTR GENE, CHROMOSOME 7","ax":["CFTR, chromosome 7","CFTR, 7"]}}]},
 {"rl":"Sep 1 · Mark Keppel","r":null,"u":"https://scibowldb.com/tossup/4817","q":[
 {"i":95419,"s":"math","f":"MC","qt":"tossup","n":5,"q":"Which statistical measure of range represents the middle 50% of data?","c":{"W":"Z-score","X":"H-hat","Y":"IQR","Z":"Quartile"},"a":{"t":"IQR","l":"Y"}}]},
 {"rl":"Sep 1 · Mark Keppel","r":null,"u":"https://scibowldb.com/bonus/4817","q":[
@@ -1072,7 +1072,7 @@
 {"rl":"Sep 8 · Blair","r":null,"u":"https://scibowldb.com/bonus/4881","q":[
 {"i":95514,"s":"chem","f":"SA","qt":"bonus","n":4,"q":"What type of electromagnetic radiation is most commonly employed in NMR?","a":{"t":"RADIO WAVES","ax":["radio","radio frequency"]}}]},
 {"rl":"Sep 8 · Blair","r":null,"u":"https://scibowldb.com/tossup/4882","q":[
-{"i":95515,"s":"phys","f":"MC","qt":"tossup","n":5,"q":"What caused the gravitational waves detected by LIGO in February of 2016?","c":{"W":"Merging of two black holes","X":"Type 1A Supernova","Y":"Explosion of a red dwarf","Z":"Collision of two galaxies"},"a":{"t":"Merging of two black holes","l":"W"}}]},
+{"i":95515,"s":"phys","f":"MC","qt":"tossup","n":5,"q":"What caused the gravitational waves announced by LIGO in February of 2016?","c":{"W":"Merging of two black holes","X":"Type 1A Supernova","Y":"Explosion of a red dwarf","Z":"Collision of two galaxies"},"a":{"t":"Merging of two black holes","l":"W"}}]},
 {"rl":"Sep 8 · Blair","r":null,"u":"https://scibowldb.com/bonus/4882","q":[
 {"i":95516,"s":"phys","f":"SA","qt":"bonus","n":6,"q":"What is the name of the factor by which time, length, or relativistic mass change for an object which is in motion?","a":{"t":"LORENTZ FACTOR","ac":["GAMMA FACTOR"],"ax":["Lorentz gamma","relativistic gamma"]}}]},
 {"rl":"Sep 8 · Blair","r":null,"u":"https://scibowldb.com/tossup/4883","q":[
@@ -1618,7 +1618,7 @@
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5036","q":[
 {"i":95741,"s":"chem","f":"SA","qt":"bonus","n":136,"q":"The formula for the combustion of methane is CH4 + 2O2 yields CO2 + 2H2O. Given that the heat of formation of methane gas is -75 kilojoules per mole, the heat of formation of carbon dioxide is -400 kilojoules per mole, and the heat of formation of water is -300 kilojoules per mole, find the heat of combustion for methane.","a":{"t":"−925 KJ/MOL","ax":["-925","925 KJ/MOL RELEASED"],"rj":["+925 kj/mol"]}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5037","q":[
-{"i":95742,"s":"chem","f":"MC","qt":"tossup","n":137,"q":"Which of the following salts is responsible for the browning of pretzels?","c":{"W":"Sodium Chloride","X":"Sodium Hydroxide","Y":"Potassium Chloride","Z":"Potassium Carbonate"},"a":{"t":"Sodium Hydroxide","l":"X"}}]},
+{"i":95742,"s":"chem","f":"MC","qt":"tossup","n":137,"q":"Which of the following compounds is responsible for the browning of pretzels?","c":{"W":"Sodium Chloride","X":"Sodium Hydroxide","Y":"Potassium Chloride","Z":"Potassium Carbonate"},"a":{"t":"Sodium Hydroxide","l":"X"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5037","q":[
 {"i":95743,"s":"chem","f":"SA","qt":"bonus","n":138,"q":"Consider the reaction A + 2B yields 4C. Assume all species in the reaction are gaseous. If the reaction is at equilibrium, and the concentration of every species is 2 molar, calculate the equilibrium constant of the reaction.","a":{"t":"2"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5038","q":[
@@ -1686,7 +1686,7 @@
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5059","q":[
 {"i":96226,"s":"ess","f":"MC","qt":"tossup","n":18,"q":"What percent of Sun-like stars in the sky that appear to be single stars are actually binary stars?","c":{"W":"About 25%","X":"About 35%","Y":"About 50%","Z":"About 60%"},"a":{"t":"About 50%","l":"Y"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5059","q":[
-{"i":96227,"s":"ess","f":"SA","qt":"bonus","n":19,"q":"What is the 29½ days it takes the Moon to complete an orbit around the Earth called?","a":{"t":"Synodic month"}}]},
+{"i":96227,"s":"ess","f":"SA","qt":"bonus","n":19,"q":"What is the 29½ days it takes the Moon to complete its cycle of phases called?","a":{"t":"Synodic month"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5060","q":[
 {"i":96228,"s":"ess","f":"MC","qt":"tossup","n":20,"q":"Light from distant galaxies comes mostly from which of the following?","c":{"W":"Planets","X":"Low mass stars","Y":"High mass stars","Z":"Black holes"},"a":{"t":"High mass stars","l":"Y"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5060","q":[
@@ -1700,7 +1700,7 @@
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5062","q":[
 {"i":96233,"s":"ess","f":"SA","qt":"bonus","n":25,"q":"What is the part of the Sun that we can see without any instruments?","a":{"t":"Photosphere"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5063","q":[
-{"i":95773,"s":"ess","f":"SA","qt":"tossup","n":26,"q":"All of Saturn's moons are composed predominantly of what substance?","a":{"t":"Ice","ax":["water ice","frozen water"]}}]},
+{"i":95773,"s":"ess","f":"SA","qt":"tossup","n":26,"q":"Most of Saturn's moons are composed predominantly of what substance?","a":{"t":"Ice","ax":["water ice","frozen water"]}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5065","q":[
 {"i":95774,"s":"ess","f":"MC","qt":"tossup","n":30,"q":"What upwelling ocean current off the coast of South America causes the most productive marine ecosystem in the world?","c":{"W":"Gulf Stream","X":"South Pacific Gyre","Y":"Humboldt Current","Z":"Cromwell Current"},"a":{"t":"Humboldt Current","l":"Y"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5065","q":[
@@ -1736,7 +1736,7 @@
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5073","q":[
 {"i":95790,"s":"ess","f":"SA","qt":"tossup","n":46,"q":"What is the name for a section of the Earth's crust that has been displaced, but that still maintains its internal structure?","a":{"t":"massif"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5073","q":[
-{"i":95791,"s":"ess","f":"MC","qt":"bonus","n":47,"q":"Which of the following is a metamorphic form of shale?","c":{"W":"quartzite","X":"slate","Y":"marble","Z":"schist"},"a":{"t":"slate","l":"X"}}]},
+{"i":95791,"s":"ess","f":"MC","qt":"bonus","n":47,"q":"Which of the following is the lowest-grade metamorphic form of shale?","c":{"W":"quartzite","X":"slate","Y":"marble","Z":"schist"},"a":{"t":"slate","l":"X"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5074","q":[
 {"i":95792,"s":"ess","f":"MC","qt":"tossup","n":48,"q":"What is closest to the ratio of the total mass of the asteroids of the asteroid belt to the mass of the moon?","c":{"W":"100","X":"10","Y":"1","Z":"0.1"},"a":{"t":"0.1","l":"Z"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5074","q":[
@@ -1774,7 +1774,7 @@
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5084","q":[
 {"i":95806,"s":"ess","f":"SA","qt":"tossup","n":66,"q":"What behavior of Mercury could not be explained by Newtonian mechanics, and perplexed the astronomical community until it was explained by General Relativity?","a":{"t":"Precession of its orbit","ac":["advance of its perihelion","advance of its periapsis"],"ax":["perihelion precession","precession of the perihelion","orbital precession"]}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5084","q":[
-{"i":95807,"s":"energy","f":"SA","qt":"bonus","n":67,"q":"The space race between the United States and the Soviet Union was a big deal for the two nations in the 1960's and early 1970's. In 1971, NASA deployed the first spacecraft ever to orbit another planet, and beat the USSR's deployment by a month. What planet did the NASA mission orbit?","a":{"t":"Mars"}}]},
+{"i":95807,"s":"energy","f":"SA","qt":"bonus","n":67,"q":"The space race between the United States and the Soviet Union was a big deal for the two nations in the 1960's and early 1970's. In 1971, NASA deployed the first spacecraft ever to orbit another planet, and beat the USSR's deployment by about two weeks. What planet did the NASA mission orbit?","a":{"t":"Mars"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5085","q":[
 {"i":95808,"s":"ess","f":"MC","qt":"tossup","n":68,"q":"What type of star has the most similar characteristics to Jupiter and does not necessarily perform nuclear fusion?","c":{"W":"Red dwarf","X":"White dwarf","Y":"Brown dwarf","Z":"Hot Jupiter"},"a":{"t":"Brown dwarf","l":"Y"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5085","q":[

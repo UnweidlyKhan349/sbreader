@@ -18,7 +18,7 @@ const ROOT = path.join(__dirname, '..');
 const WORDS = require('./misspellings.json');
 
 // Misspelled on purpose, or a word that only looks misspelled there.
-const ON_PURPOSE = new Set([121165, 97155, 95652]);
+const ON_PURPOSE = new Set([121165, 97155, 95652, 119740]);   // 119740: Michael Studinger, a person
 
 function scan(questions) {
   const found = [];

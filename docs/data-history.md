@@ -1015,4 +1015,11 @@ The owner, after `Curie`: "are there questions where part of the full answer obv
 - New keys that needed a decision: 108953 (promethium added; "two of the five elements"), 111453 (30%), 114803 (I and IV), 125089 (dye-sensitized cells), 111506 (sulfur hexafluoride), 113273 (oxycline), 114633 (fire or dispersion, and play of color too), 114164 (seismic tomography), 100384 (66 degrees), 116269 (2π feet), 115116 (1 and 4), 102137 (only at the equinoxes).
 - 115123 (fourth term of the eighth row of Pascal's triangle): the readers wanted 56 taken too, counting rows from zero. The packet says not to accept it, so the key stays 35.
 
+**Part 8** (about 11,300 questions: the last of the school packets, the practice sets and the contributed ones): 288 questions changed. One, 34389, became the same as 31195 once corrected and was taken out as a copy. Judgment calls:
+
+- Reworded or given new figures because no answer fitted, with the packet's key kept: 24787 (metal carbonyls ranked by d electrons instead of bond length), 112175 (10^-9 seconds after the Big Bang, and Quark in place of Baryon), 121589 (a 350-meter wave, so that shallow-water speed holds), 113523 and 113553 (a gamma ray to the nearest power of ten; a 300-kilohertz radio wave), 30172 (the glass's permeability to helium is given), 34427 (the plutonium is wholly turned into energy), 34612 ((csc x - sin x)/cos x), 112795 (the impossible coefficient of friction dropped), 111672 (peak voltage and peak current).
+- 34489 (angle of a regular 100-pointed star) now names the {100/49} star; its key is π/50, not π/100.
+- One choice replaced where two were right: 95139 (anomalistic year), 119399 (sea ice forming), 119784 (radial), 94668 (section modulus), 120084 (optical phonons), 117782 (dorsal fin), 120784 (energy released).
+- New keys that needed a decision: 6839 (10 ordered solutions), 6972 (19), 34157 (5), 34553 (divergent), 94061 (e^-2), 108062 (L/3), 110305 (watt), 117887 (4000 to 7000 tons), 120670 (56%), 121219 (twice a day), 119895 (specific heat), 34112 (1.9 m).
+
 `docs/audit/fact-check-2026-12-pending.txt` holds what the first reader found in the next parts (the next chunks as far as read, and 1–4 and 18). Nothing in it is applied: each line needs a second opinion.

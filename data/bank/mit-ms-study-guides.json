@@ -12,7 +12,7 @@
 {"i":96081,"s":"math","f":"SA","qt":"tossup","n":10,"q":"As a fraction, what is the area of the triangle with coordinates (0, 1), (1, 3), and (0, 4)?","a":{"t":"3/2"}},
 {"i":96082,"s":"math","f":"SA","qt":"tossup","n":11,"q":"How many edges are there in a regular pyramid with 16 faces?","a":{"t":"30"}},
 {"i":96083,"s":"math","f":"SA","qt":"tossup","n":12,"q":"If all alligators are green, give, by name or number, all of the following statements which are true: I. All green animals are alligators. II. If an animal is not green, then it is not an alligator. III. If an animal is not an alligator, then it is not green.","a":{"t":"II ONLY","ac":["2 ONLY"],"ax":["2"]}},
-{"i":96084,"s":"math","f":"SA","qt":"tossup","n":13,"q":"What is the name of the figure which only contains one surface?","a":{"t":"MÖBIUS STRIP","ac":["MOBIUS STRIP"],"ax":["KLEIN BOTTLE","Mobius band"]}}]},
+{"i":96084,"s":"math","f":"SA","qt":"tossup","n":13,"q":"What is the name of the figure which has only one side?","a":{"t":"MÖBIUS STRIP","ac":["MOBIUS STRIP"],"ax":["KLEIN BOTTLE","Mobius band"]}}]},
 {"rl":"Life Science","r":null,"u":"https://drive.google.com/file/d/1eBDvQvJJbArJuP9OXy0HfUwr2r-F0L--/view","q":[
 {"i":96085,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What phase of the cell cycle takes the longest amount of time?","a":{"t":"INTERPHASE"}},
 {"i":96086,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"How many daughter cells are produced by the end of meiosis?","a":{"t":"4","ax":["FOUR"]}},
