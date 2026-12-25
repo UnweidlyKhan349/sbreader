@@ -135,659 +135,6 @@
 38062|q|["National Institute of Health in D.C.","National Institutes of Health in Maryland"]|the National Institutes of Health is in Bethesda, Maryland, not in D.C.
 38133|q|["These particles are primarily composed of what class","These particles carry what class"]|virus particles are mostly protein by mass, not nucleic acid
 38267|q|["moths with peppered colors began to survive more than pure white moths. Over time, peppered moths became more prevalent than pure white moths","dark-colored moths began to survive more than light-colored moths. Over time, dark moths became more prevalent than light moths"]|in the industrial melanism of Biston betularia the dark form increased; the peppered form is the light one that declined
-== chunk 189
-102445|doubt||electron capture itself always emits a neutrino, which carries off the energy; a gamma ray follows only if the daughter is left excited, so neutrino must count
-102546|q|["hydrophobic group","hydrophilic group"]|a sphingolipid yields a polar (hydrophilic) group, a fatty acid and sphingosine
-102624|rm||no listed reaction preserves configuration: SN2 inverts it and E2, though stereospecific, destroys the stereocentre
-102659|q|["H20","H2O"]|zero typed for the letter O
-102681|q|["highest water pressure","highest vapor pressure"]|the intended quantity is vapor pressure
-102746|q|["compound shown, which","compound which"]|no picture is shown with the question
-102751|doubt||choice Y (osmolarity of the solutions) also cannot be found from one ion's data
-102755|q|["CX3Y","CX2Y"]|with three X atoms carbon cannot also have a double bond to Y, sp2 and a group 16 Y
-102756|q|["two hypothetical nonmetals X and Y,","two hypothetical group 16 nonmetals X and Y,"]|lone pairs on X and Y cannot be found without knowing their group
-102815|q|["to react with hydrochloric acid","to give off a gas with hydrochloric acid"]|sodium acetate does react with HCl (giving acetic acid); only the carbonates give a gas
-102872|q|["2-propenol","propen-2-ol"]|2-propenol names allyl alcohol; the enol tautomer of propanone is propen-2-ol
-102914|doubt||trigonal bipyramidal and pentagonal bipyramidal shapes have 180 degree angles, larger than 120
-102933|doubt||s-p mixing weakens across the period, so choice W as worded ('as 2p fills, 2s interacts with 2pz') does not explain the crossover
-103100|q|["reactant quotient","reaction quotient"]|the term is reaction quotient
-103470|q|["change of in","change of cellular respiration in"]|the process is missing, so the value cannot be known
-103806|q|["inert ion effect","inert pair effect"]|the effect is the inert pair effect
-103815|q|["to for phosphorus","to form phosphorus"]|broken word
-103821|q|["constant e4","constant e^4"]|e4 reads as 10000; the key needs e to the fourth
-103884|q|["Sigma bonds do not differ from pi bonds in that sigma bonds...","Which of the following is NOT true of sigma bonds? Sigma bonds..."]|as worded it asks for a shared property and there is none; the key is the false statement about sigma bonds
-104260|doubt||the law of conservation of mass is at least as good an answer as multiple proportions
-104310|q|["Which element has","Which metal has"]|carbon stays solid to a higher temperature than tungsten
-104404|q|["in centimeters","in inverse centimeters"]|wave number has units of reciprocal length
-104447|q|["the anode of a battery is connected with the n-type region and the cathode","the positive terminal of a battery is connected with the n-type region and the negative terminal"]|a battery's anode is its negative terminal, so as worded choice Z is also false
-104595|doubt||by the IUPAC series La to Lu it starts after barium; lanthanum is right only if the series begins at cerium
-104597|doubt||a dot in a formula usually marks water of hydration (or an adduct); hydrate answers should count
-104615|doubt||naphthalene is also still used in mothballs, not only para-dichlorobenzene
-104631|doubt||burning oil releases heat (thermal energy, also light); potential energy is what is stored, not what is released
-104662|doubt||a typical hydrogen bond is about 20 kJ/mol (range roughly 5 to 40), so a key of 30 to 50 rejects the usual value
-== chunk 191
-105037|a|2 ONLY|statement 1 is false: for first order it is ln[A], not the integrated law in proportion to concentration (ln[A] = ln[A]0 - kt); only statement 2 is true
-105042|q|["first noble gas synthesized in 1962 by Neil Bartlett","first noble gas made into a compound, in 1962, by Neil Bartlett"]|noble gases are not synthesized; Bartlett synthesized a compound of xenon
-105081|doubt||gold is keyed for its low specific heat, but how hot each metal gets and feels in the sun depends mostly on how much light it absorbs and on its conductivity, which favor iron
-105094|q|["would be the safest to touch after being left in the sun for one hour","would warm up the least after each gram absorbs the same amount of heat"]|lithium reacts with the moisture on skin and is not safe to touch; the key rests only on its high specific heat
-105147|doubt||C4H8 also fits methylpropene, cyclobutane and methylcyclopropane, so "butene" is not the only possible name
-105188|q|["more reactive to water than Potassium","a stronger reducing agent in water than Potassium"]|lithium reacts less vigorously with water than potassium does; it is only the stronger reducing agent
-105213|doubt||measured lattice energies are about 3800 to 3900 kJ/mol for MgO and 787 for NaCl, about 5 times; 4 comes from the charges alone
-105215|a|distorted octahedral|XeF6 has six bonds and one lone pair and is a distorted octahedron, not a pentagonal pyramid
-105218|q|["will release the highest amount of energy","will require the highest amount of energy"]|breaking a bond takes in energy, it does not release it
-105326|doubt||the central sulfur is +2 in the octet structure and 0 when formal charges are minimized with two double bonds; +1 is only an in-between resonance form
-105438|doubt||thermal analysis (thermogravimetry) is also a standard way to find the waters of hydration, so X as well as Y can be right
-105819|rm||the question has no subject ("what is it?"), and landfill gas and biogas are mixtures, not other names for methane
-105888|q|["How many calories per gram","How many kilocalories per gram"]|alcohol has about 7 kilocalories (food Calories) per gram, not 7 calories
-106093|q|["pure silicon issued to make","pure silicon is used to make"]|statement 1 is broken ("issued" for "is used")
-106159|doubt||choice X is also the usual textbook statement: the hydrogen bond in water is often given as 175 pm long
-106268|doubt||Seaborg is credited as a co-discoverer of fermium too (it is among his ten elements and his name is on the discovery paper), so none of the four clearly was not discovered by him
-106302|q|["British chemist","New Zealand-born physicist"]|the keyed Rutherford was a physicist born in New Zealand; the British chemist Soddy would otherwise fit the wording
-106501|doubt||"mirror isomers" (choice Z) describes mirror-image forms more exactly than "stereoisomers"
-== chunk 193
-108468|q|["does not form binary compounds","does not form binary ionic compounds"]|boron forms many binary compounds (B2O3, BN, boranes); what it does not form is binary ionic compounds
-108616|doubt||CO2 sublimes at -78.46 C, which rounds to -78; -79 comes from rounding the rounded figure -78.5
-108620|doubt||plaster of Paris is the hemihydrate CaSO4·1/2H2O; calcium sulfate itself (and its dihydrate) is commonly called gypsum, which the key does not accept
-108703|rm||no choice is right: nickel-62 is not made by the alpha process (which adds helium-4, ending at nickel-56), and the other choices are not either
-108777|q|["What element is most glass","Other than oxygen, what element is most glass"]|oxygen is the largest part of silicate glass both by mass and by atoms
-108778|doubt||astrochemistry also covers the composition of planets, so W is arguably right as well as X geochemistry
-108786|q|["plastic, sugar, and DNA","plastic, starch, and DNA"]|ordinary sugar is not a polymer
-108953|q|["two of the four elements that","two of the elements that"]|there are more than four such elements (promethium, which the key omits, is one)
-109008|rm||out of date: xenon and caesium each have far more than 36 known isotopes, and several other elements have as many or more than they do
-109115|q|["to steel in minute quantities to create","to steel to create"]|stainless steel needs at least about 10.5% chromium, not a minute amount
-109226|doubt||for a pure fluid the answer is the critical temperature, which the key does not accept; cricondentherm is the term for mixtures
-109367|q|["NaOH (aq) Na^(+)(aq)","NaOH (aq) → Na^(+)(aq)"]|the reaction arrow is missing
-109367|q|["CH3COOH^(-)(aq)","CH3COO^(-)(aq)"]|the product is the acetate ion
-109387|q|["is a good of electricity","is a good conductor of electricity"]|a word is missing
-109398|doubt||key III and IV is inconsistent: if the slope of Z against pressure is always positive (III), then Z exceeds 1 at every pressure above zero, so I and II hold too
-109630|q|["4. NO3","4. NO3^-"]|the nitrate ion has lost its charge
-109776|a|W|measured acidity rises CH3F < CH3Cl < CH3Br < CH3I (the larger halogen stabilizes the carbanion better, as in the haloforms)
-109806|q|["can be detected when drilling for methane?","can be detected?"]|the odorant is added to distributed gas, not to detect leaks while drilling
-109851|q|["2 HCl (aq)","2 HCl (g)"]|-92.31 kJ/mol is the enthalpy of formation of gaseous HCl (aqueous is about -167)
-109851|q|["aqueous HCl,","gaseous HCl,"]|same slip in the list of data
-109920|q|["energy lost by a photon jumping","energy lost by an electron jumping"]|it is the electron that jumps between levels, not the photon
-109947|rm||the sentence is garbled (a word cannot be taken out of a compound that is today the cyanide ion) and does not identify ferrocyanide or ferricyanide
-110060|doubt||an ester is a carbonyl joined to an ether-type oxygen; it has no true ketone, and carbonyl and ether is not accepted
-110065|q|["which of the following gases","which of the following elements"]|potassium, barium, sodium and calcium are not gases
-110079|q|["type of liquid solution","type of liquid mixture"]|milk is a colloid, not a solution
-== chunk 195
-111975|q|["In the original hydrogen bomb","In early hydrogen bombs"]|The first hydrogen bomb (Ivy Mike) used liquid deuterium, not lithium-6 deuteride.
-112025|doubt||Cell membranes are lyotropic liquid crystals, so Z is also defensible beside X.
-112224|q|["of 1 gram of water per milliliter","of water in grams per milliliter"]|Broken wording: a density is not of 1 gram per milliliter.
-112554|rm||Iron(II) iodide and aluminum bromide are both soluble, and iron(III) iodide is not a stable compound, so there is no single right choice.
-112637|doubt||Room temperature is normally 298 K, giving -336 J/K; the key -333 assumes 300 K, which the question never states.
-112703|a|Z|Warming shows stronger A-B attractions (negative deviation), but the solution boils above both liquids only if it forms an azeotrope; otherwise it can boil between them, so it cannot be predicted.
-112729|q|["1kg of dissolved sodium bicarbonate","a large amount of dissolved sodium bicarbonate"]|1 kg of NaHCO3 cannot dissolve in 1 L (solubility is about 96 g/L).
-112750|q|["A reaction in which a catalyst has been added","A reaction at equilibrium to which a catalyst has been added"]|A catalyst changes neither Q nor K, so Q = K only if the reaction is at equilibrium.
-112772|q|["that of slope","that of soap"]|Slip: smectic layers slide like soap.
-112820|a|1. negative 2. positive 3. negative|CH4 + 2O2 → CO2 + 2H2O(g) has ΔS of about -5 J/K (213.8 + 2x188.8 - 186.3 - 2x205.2), and more negative for liquid water.
-112839|a|1|Higher-boiling fractions have more carbon atoms; they are not characterized by more branching (branching lowers boiling point).
-112904|q|["Which of the following elements","Which of the following compounds"]|The choices are compounds, not elements.
-112927|doubt||In a reversible expansion the opposing pressure equals the gas pressure and is not an independent change, so statement 4 is questionable.
-112995|q|["electrolyze aluminum salts, due","electrolyze aluminum salts failed, due"]|The sentence is missing its verb.
-113119|q|["Delta G is equal to delta G standard plus RT ln K","delta G standard is equal to negative RT ln K"]|The relation is ΔG = ΔG° + RT ln Q, or ΔG° = -RT ln K.
-113667|q|["following 6 cells","following 5 cells"]|Only five cells are listed.
-113817|doubt||Wöhler is not usually credited with isolating titanium either, so Y may be right as well as Z.
-113862|q|["in which most synthetic diamonds are made","in which many synthetic diamonds are made"]|Most synthetic diamond is made by high pressure and high temperature, not by deposition.
-113935|doubt||Carborane acid is usually quoted as about a million times stronger than sulfuric acid, not 1,000, and fluoroantimonic acid is stronger still.
-114061|q|["1: NH4 2","1: NH4+ 2"]|The ammonium ion is missing its charge.
-114086|doubt||No known link between cubanes and inactivating an enzyme in Parkinson's disease (the MAO-B inhibitors used are alkynes).
-114097|q|["is lethal to humans because it does what?","does which of the following when it contacts the human body?"]|Mustard gas kills mainly by alkylating DNA, not by making HCl.
-== chunk 197
-115837|q|["work on ideal gases","work on real gases"]|Van der Waals's prize was for the equation of state of real gases and liquids.
-115842|doubt||Doing work on the surroundings lowers the internal energy but is not "exothermic", which refers to heat flow.
-115934|rm||N2O4 to 2 NO2 is endothermic, not exothermic; with that corrected both W and X form more products.
-115996|doubt||Bronze patina is often given as basic copper carbonate as well as basic copper sulfate, so W can be defended.
-116103|q|["Find the equilibrium constant for this reaction.","Write the equilibrium constant expression for this reaction."]|No data are given for a numerical value; the key is the expression.
-116118|q|["famous electrochemical named after him","famous electrochemical equation named after him"]|A word is missing.
-116129|doubt||"Binding energy" also fits this description and should probably be accepted beside "thermodynamic stability".
-116485|a|1 AND 2|Statement 2 is true: the smaller the difference in oxidizing and reducing strengths, the smaller the cell potential.
-116633|q|["atomic number (Z) versus neutron number (N)","neutron number (N) versus atomic number (Z)"]|With Z plotted against N, "below the belt" would mean neutron-rich (beta emission); the key 3 and 4 needs N on the vertical axis.
-116661|q|["carbon has an atomic number of 12","carbon has an atomic number of 6"]|Carbon's atomic number is 6.
-116697|q|["is due to charge-transfer transitions","is due to d-d transitions"]|The familiar colors of d-metal complexes come from d-d transitions, so choice Y was a second false statement.
-116787|q|["in the orbital with","in the subshell with"]|One orbital holds 2 electrons; n = 3, l = 2 is a subshell holding 10.
-116895|q|["following 4 metals","following 4 elements"]|Phosphorus, boron and arsenic are not metals.
-117119|doubt||The line giving boiling point against mole fraction is the liquid (boiling point) curve; a tie line joins the liquid and vapor compositions at one temperature.
-117143|doubt||CO + H2O to CO2 + H2 is exothermic, but the question puts heat on the reactant side (item 4 of the key follows the question).
-117262|doubt||Statement 3 is not strictly true: optical isomers differ in rotating polarized light and in reacting with other chiral substances.
-117283|rm||X (not due to a common ion) and Y (a false statement) are both not explained by the common ion effect.
-117299|doubt||Ascorbic acid's first Ka is about 8 × 10^-5, not 1.0 × 10^-7 (the key follows the stated figure).
-== chunk 199
-104266|q|["are thought to have created the Hawaiian Islands","are the tallest in the Hawaiian Islands"]|The islands were built by many volcanoes over a hotspot; Mauna Kea and Mauna Loa did not create the chain, but they are its two tallest.
-105553|q|["Who discovered the solar energy?","Who built the first solar-powered engine?"]|Nobody discovered solar energy; Mouchout is known for building the first solar-powered engine.
-105724|q|["The growth rate is extremely short","The growth cycle is extremely short"]|A growth rate cannot be short; the meaning is that algae have a very short growth cycle.
-105744|q|["method of bioethanol production","method of biobutanol production"]|ABE fermentation is being looked at again to make biobutanol, not bioethanol, so as written the keyed choice is false.
-105761|doubt||Statement III, keyed true, says coal-water slurry is meant to reduce carbon dioxide emissions; burning coal slurry does not meaningfully cut CO2 (its cited gains are other pollutants and explosion safety).
-105774|doubt||The northern Indian Ocean (Z) is warm tropical water well suited to OTEC, and "the Eastern coast of Oceania" (Y) is vague and no clearly better.
-105796|q|["Renewable energy provides 19% of","Around 2010, renewable energy provided 19% of"]|Out of date: renewables now provide about 30% of world electricity, which would make statement 1 false too.
-106223|doubt||Hippocrates (X) is the usual "father of medicine" and is often called the founder of modern medicine; Sydenham's title is less standard.
-106225|doubt||Current FAO figures put tropical deforestation near 10 million hectares a year (choice W); 15 million is an older estimate.
-106249|q|["the formula for the area of a triangle","the formula for the area of a triangle from its three side lengths"]|The basic area formula was known long before Heron (Euclid has the result); Heron is known for the three-side formula.
-106332|rm||All four scientists are associated with the atomic bomb; Niels Bohr worked on the Manhattan Project at Los Alamos.
-106380|q|["used in glassware","used in laboratory glassware"]|Everyday glassware is mostly soda-lime glass; borosilicate is the usual glass for laboratory glassware.
-106522|q|["more than 85%","more than 80%"]|Out of date: fossil fuels now supply a little over 80% of United States energy.
-106535|q|["renewable energy sources?","renewable sources of electricity?"]|For energy as a whole biomass is the largest renewable, so solar, wind and hydro are the top three only for electricity.
-108448|q|["accounts for almost all of the electricity from renewable sources?","accounted for almost all of the world's renewable electricity in 2000?"]|Out of date: hydropower is now only about half of renewable electricity worldwide and less in the United States.
-108922|rm||No measure or place is given, and coal is not the largest energy source in the world (oil is) or now in the United States.
-109010|doubt||United States wind generation rose about 17 times from 2000 to 2010 (choice Y) and world generation about 11 times; the keyed 13 matches neither.
-109198|q|["newly discovered form","form"]|Oil sands are not newly discovered; they have been known and used for centuries.
-109255|q|["Most solar panels have","In 2010, most solar panels had"]|Out of date: typical panel efficiency is now about 20%.
-109260|q|["used a combination of solar cells, storage batteries and a modified commercial hydrogen–air fuel cell to reach","used solar cells to reach"]|The 96,863 foot record flight in 2001 ran on solar power; the fuel cell was for a later version that did not set it.
-109436|q|["consume the least energy to those that consume the most","consume the least energy per person to those that consume the most"]|The keyed order is per person; in total energy Germany uses the most of the four.
-== chunk 200
-109648|doubt||Boiling water reactors are light water reactors with a negative temperature (and void) coefficient too, so PWR is not the only answer.
-109708|doubt||Syngas is made by thermal gasification, not in a bioreactor; the key lists it among bioreactor products.
-110975|rm||The key is wrong: parabolic-trough solar (about 15%) is the least efficient of the thermal plants, and wind, coal and nuclear compete for highest depending on what "output efficiency" means.
-111495|q|["is roughly equivalent to the burning","each month is roughly equivalent to the burning"]|No time period is given; the figures of 170 lb of coal and 300 lb of CO2 are a monthly figure for a 1 kW system.
-111498|q|["annual car race","car race"]|The World Solar Challenge from Darwin to Adelaide is not held annually (every two years).
-111549|doubt||Rocket fuel is not generally liquid hydrogen and liquid oxygen (oxygen is the oxidizer; kerosene and solid propellants are common).
-111556|q|["typically blown in to the nuclear reactors","typically blown in to gas-cooled nuclear reactors"]|Most nuclear reactors are cooled by water, not by a gas.
-111904|doubt||Biomass (choice Z) supplies more US renewable energy than hydroelectricity; hydro led only for electricity.
-111905|doubt||Hydraulic fracturing (used only in experimental enhanced geothermal systems) is not one of the ways the US normally gets geothermal energy; the key counts it.
-112181|q|["replaced an organ of an ailing victim of a traffic accident","replaced an organ of an ailing patient"]|The traffic accident victim was the donor, not the ailing recipient.
-112863|q|["to US biomass energy production","to US biomass energy production in 2010"]|Biofuels have since overtaken wood; the key's order held around 2010.
-113034|a|2 only|RTG fuel needs high power density, so low density is not desirable; a long half-life is.
-113529|doubt||Cars and light trucks give under a fifth of US greenhouse emissions (about a tenth worldwide), not one third.
-113660|a|I, II, III, IV|Propane is also burned in generators to make electricity.
-113695|doubt||"Created the basic thoughts for nuclear energy" does not single out Becquerel (Einstein, Rutherford and others fit as well).
-114080|q|["to create a durable tire brand","to create durable rubber"]|Charles Goodyear did not create a tire brand; the Goodyear company was named after him decades later.
-114119|q|["a mixture of hydrocarbons","a mixture of hydrogen and carbon monoxide"]|Syngas is not a mixture of hydrocarbons.
-114718|doubt||Newton founded infinitesimal calculus independently of Leibniz and should be accepted for item 2.
-114730|q|["technique of splicing foreign gene segments","technique of site-directed mutagenesis"]|Michael Smith's Nobel Prize was for site-directed mutagenesis, so this choice was also a wrong pairing.
-114730|q|["discovered that aniline dyes could kill disease-causing microorganisms without harming patient","work on immunity"]|Ehrlich's Nobel Prize was for work on immunity, so this choice was also a wrong pairing.
-== chunk 201
-116321|a|1, 2, AND 3|Propane is supplied to local dealers from distribution terminals, so statement 2 is true as well.
-116642|q|["located along the border of Nevada and California","located in Nevada near its border with California"]|Yucca Mountain lies wholly inside Nevada, not along the state line.
-116677|a|1 and 2|Ethanol does lower CO2 emissions compared with gasoline, so statement 3 is false.
-116689|q|["it is not in use today","it is not yet in large-scale commercial use"]|Small OTEC plants have been operating (Okinawa since 2013, Hawaii since 2015), which made choice Z false too.
-116777|q|["currently in use","in wide commercial use"]|Carbon capture and storage is now in use at some coal plants, though not widely.
-117097|q|["Where is the world's biggest energy producer located?","Which of these countries is the biggest energy producer?"]|China, not the United States, is the world's biggest energy producer.
-125089|doubt||Cadmium telluride is not made of low-cost materials (tellurium is rare) and is among the best thin films for efficiency; the description matches dye-sensitized cells (X).
-97550|q|["globular clusters","galaxy clusters"]|Globular clusters hold little or no dark matter; lensing maps it in galaxy clusters.
-97551|q|["the age of the Earth was determined to be approximately 4.6 billion years. Which mineral was used to help determine this age?","the Earth was shown to be more than 4 billion years old. Which mineral was used to help show this?"]|The Australian zircons are about 4.1 to 4.4 billion years old; the 4.6 billion year age came from meteorites in the 1950s.
-97746|q|["is unreactive to","reacts only weakly with"]|Dolomite does react with hydrochloric acid, though slowly when cold.
-97962|q|["increased refraction of","increased bending of"]|A mirror reflects light; it does not refract it.
-97975|a|Carbon dioxide|The extra emissions per barrel of oil sands come mainly from CO2 released by burning natural gas for steam and upgrading.
-99278|q|["two days of the Gregorian calendar","two days of the month in the Chinese lunar calendar"]|Full moons fall on any Gregorian date; the 15th and 16th are days of the lunar month.
-99317|q|["up to 3 or 4 miles in diameter","3 or 4 miles or more in diameter"]|Shield volcanoes are often far wider than 4 miles (Mauna Loa), so choice W was false too.
-99352|doubt||Halley's period is usually given as 75 to 76 years (1910 to 1986 is 76), so 76 should be accepted as well.
-99356|doubt||Pangaea began rifting in the Late Triassic, so Triassic should be accepted as well as Jurassic.
-99384|q|["is released in a Type IA supernova that is not released in other Type I supernovae","shows strong spectral lines in a Type IA supernova but not in other Type I supernovae"]|Type Ib and Ic supernovae also produce silicon; they only lack its strong spectral line.
-99397|q|["smallest moon","smallest major moon"]|Uranus has many moons much smaller than Miranda; it is the smallest of the five major ones.
-== chunk 202
-99433|doubt||The largest recorded earthquake (Chile 1960) is usually given as magnitude 9.5; no choice says 9.5, and the keyed 9.6 is only the top of some estimates.
-99434|rm||The magnetic north pole has never moved 50 miles a year: at its fastest about 55 km (34 miles), recently about 35 km (22 miles). The keyed Z is wrong, and which other choice is right depends on the date.
-99457|doubt||By number, dwarf galaxies (mostly dwarf ellipticals and irregulars) are the most common; "spiral" holds only for bright observed galaxies.
-99513|doubt||A half cycle is about 14.8 days, and the new moon of the same cycle (which starts at new moon) comes before the full moon, about Tuesday or Wednesday; Thursday is the following cycle's new moon.
-100527|q|["What is the biggest star","Which of these is the biggest star"]|VY Canis Majoris is no longer considered the largest star in the Milky Way (e.g. Stephenson 2-18 is estimated larger); it is only the biggest of the choices.
-100824|doubt||At the equinox the Sun circles the horizon at the North Pole for the whole day, so it gets about 24 hours of light; the key's 12 is the general equinox rule, which does not fit the pole.
-100960|a|Doppler effect (blueshift)|The question asks for the effect on any waves from an approaching source, which is the Doppler effect; blueshift is only its name for light, and the key does not accept Doppler.
-101203|doubt||Statement 4 (higher water levels overall in the Americas than in Asia) is doubtful: the western Pacific normally stands higher, and El Nino mostly reduces or levels that difference.
-101328|doubt||The Sun sits near the middle of the main sequence; "lower right" is where red dwarfs are, so none of the four corners describes it well.
-== chunk 203
-101472|q|["formed in the Big Band","formed in the Big Bang"]|"Big Band" is a broken word for Big Bang.
-101530|doubt||Current geoneutrino and heat-flow estimates put radioactive decay at about half of Earth's heat (roughly 40-60%); 80% is an older textbook figure.
-101682|doubt||Saturn to Uranus (about 9.6 AU) is about 2.6 times Mars to Jupiter (about 3.7 AU), not double, and no neighbouring pair is double.
-101732|doubt||Since 2014 the Milky Way's supercluster is usually given as Laniakea (Virgo being part of it); the key accepts only Virgo.
-101752|a|Intra-cloud lightning|Discharge between areas of different potential within one cloud is intra-cloud lightning; inter-cloud lightning is between two clouds.
-101774|q|["The first nebula was","The first planetary nebula was"]|Nebulae such as Andromeda and Orion were seen long before; Vulpecula is right for the Dumbbell, the first planetary nebula discovered.
-101809|doubt||The 13.2-billion-year figure belongs to HE 1523-0901, a red giant; the subgiant HD 140283 has had other age estimates (about 14.5, later about 12), and neither is now called the oldest known star.
-101854|doubt||The usual specific term for abrasion by a stream is corrasion (potholing also appears); "grinding" is not a standard name.
-101861|q|["Earth's liquid water","Earth's liquid freshwater"]|Counting the oceans, groundwater is under 2% of liquid water; 94% applies to liquid freshwater.
-101859|q|["domal updrifts","domal uplifts"]|Radial drainage forms on domal uplifts; "updrifts" is a wrong word.
-101887|q|["in 1956","in 1965"]|J. Tuzo Wilson described transform faults and the plates in 1965.
-102009|q|["name of faults along","name of fractures along"]|A fracture with no appreciable movement is a joint, not a fault.
-102022|q|["What is a crater called","What is a volcanic crater called"]|Only a volcanic crater over 1 km is called a caldera; large impact craters are not.
-102034|doubt||The keyed Z is false as a general statement, since a companion can capture part of a wind (wind-fed binaries), and the other choices are also shaky (L4 and L5 are not stable for most binary mass ratios).
-102035|q|["S-waves traveling from the Earth's core","S-waves traveling toward the Earth's core"]|Seismic S-waves do not start in the core; they fail to pass into the liquid outer core.
-102136|doubt||Y and Z are both defensible: an eclipse can happen at any clock time, but it can only be seen at night.
-102137|a|Z|A Moon orbiting over the equator would be in a plane tilted 23.4 degrees to the ecliptic, so eclipses could occur only when the Sun is near the nodes, at the equinoxes; not every month.
-102152|doubt||Malachite's luster is listed as vitreous (glassy) to adamantine as well as silky (when fibrous), so X and Y can both be defended.
-102174|a|Phyllosilicates (sheet silicates); micas|The class of silicates with sheets and perfect basal cleavage is the phyllosilicates; micas are only one group within it.
-102252|doubt||A shear zone is not a type of fault; as worded, "brittle fault" fits as well.
-102295|q|["a warm mediterranean climate","a hot-summer mediterranean climate"]|Csa (Sacramento) is the hot-summer Mediterranean type; "warm-summer" Mediterranean is Csb.
-102342|q|["off the coast of the Philippines","in the western Pacific east of the Philippines"]|The Mariana Trench is about 2,000 km or more from the Philippines, beside the Mariana Islands; the trench off the Philippine coast is the Philippine Trench.
-102469|doubt||Ariel, also a character in The Tempest, has the youngest surface and is usually considered the most recently active Uranian moon; Miranda is not clearly the most geologically active.
-== chunk 204
-102491|q|[" that are near the end of their lifetimes", ""]|Population III stars are not near the end of their lifetimes now; the massive first stars died long ago
-102550|a|X|B is Koppen's arid group (BW desert, k cold); temperate is the C group, so arid is the description
-102553|q|["five moons of Uranus that have been discovered by observation from Earth", "five major moons of Uranus"]|many small Uranian moons (Caliban, Sycorax, Prospero, Setebos and others) were also discovered with Earth telescopes
-102601|q|["the gap in the single ring of Saturn", "the largest gap in the rings of Saturn"]|Saturn does not have a single ring and has many gaps
-102627|rm||both Venus and the Moon lack a global magnetic field, so two choices are right
-102639|q|["solid layers what,", "solid layers called what,"]|a word is missing and the sentence is broken
-102686|q|["Which of the following rocks does", "Which of the following does"]|muscovite, quartz and olivine are minerals, not rocks
-102727|q|[" and was said to light up the night sky for 3 consecutive days", ""]|SN 1054 was seen in daylight for 23 days and in the night sky for about 653 days, not 3
-102862|q|["an example of which is the half dome is Yosemite", "an example of which includes Half Dome in Yosemite"]|Half Dome is one part of the Sierra Nevada batholith, not a batholith itself
-102891|q|["their atmosphere is composed largely", "their interior is composed largely"]|their atmospheres are mostly hydrogen and helium; the ices are in the interior
-102937|q|["As a subgiant begins", "As a red giant begins"]|the helium flash happens at the tip of the red giant branch, not in a subgiant
-103140|q|["narrow absorption lines", "narrow emission lines"]|Seyfert 2 spectra show narrow emission lines
-103267|q|["Hydra is an example", "R Hydrae is an example"]|Hydra is a constellation; the Mira variable is R Hydrae
-103835|q|["is not part of the Neogene Period", "is part of the Paleogene Period"]|Pleistocene (Quaternary) is also not in the Neogene, so two choices are right; only Oligocene is Paleogene
-104097|q|["exist in the Cenozoic Era", "made up the Tertiary part of the Cenozoic Era"]|the Cenozoic has three periods (Paleogene, Neogene, Quaternary), not two
-105150|doubt||the 25 percent figure for direct solar energy to a polar bear is unsupported popular lore; sunlight only offsets some heat loss
-105220|q|["Which igneous rock containing aluminum oxide", "Which mineral made of aluminum oxide"]|corundum is a mineral, not an igneous rock
-105231|doubt||Earth's aluminum-27 is made mainly by massive stars (Z blue giant fits); ordinary red giants make essentially none
-105259|q|["undergoes core collapse, fusing helium to carbon", "undergoes core collapse"]|core collapse does not fuse helium to carbon
-105331|doubt||planetary nebulae are also routinely observed at radio wavelengths, and black holes are studied and imaged by radio telescopes
-105461|a|483 NANOMETERS|Wien: 2.898e6 nm K / 6000 K = 483 nm
-105466|doubt||quartz resists weathering at ordinary acidity, so long weathering (Y) is at least as good as low acidity
-== chunk 205
-105504|rm||about 6,000 mineral species are now recognized, so neither about 3,500 nor over 10,000 is right
-105554|doubt||choice W is also not true: a batholith is defined by its large size (over 100 square km), not by being pushed up by tectonic forces
-105557|q|["With 26 in total, this constellation contains more confirmed exoplanets than any other constellation. Its brightest", "This constellation's brightest"]|Cygnus has by far the most confirmed exoplanets (the Kepler field), not Virgo
-105560|q|["Which extrusive igneous", "Which intrusive igneous"]|peridotite is an intrusive (plutonic) rock
-105587|q|["Which trade winds", "Which winds"]|the polar easterlies are not trade winds; trade winds are tropical
-105605|doubt||lava domes come from slow extrusion of viscous, gas-poor lava, not from gas accumulating in the magma chamber
-105611|doubt||Rayleigh waves are the slowest and are the rolling ones; they should at least be accepted beside L waves
-105629|q|["1000°C to 2000°C", "1000°C to 1200°C"]|basaltic magma is about 1000 to 1200 C; no basalt magma reaches 2000 C
-105650|q|["5,500", "6,000"]|Phobos orbits about 6,000 km above the surface of Mars
-105693|doubt||snow and hail both form below freezing; the usual difference is the strong updrafts that make hail (X wind speed)
-105717|doubt||erosion of a mountain core exposes metamorphic rock as well as intrusive igneous rock
-105788|q|["73%", "about 68%"]|the current measured share of dark energy is about 68 percent; 73 percent is the older WMAP figure
-105826|doubt||Earth's heat comes largely from radioactive decay in the mantle and crust as well as the core, so more than one choice is defensible
-105885|a|X|moment magnitude is the scale based on the energy released (seismic moment); Richter measures wave amplitude
-105904|doubt||californium being the heaviest element a supernova can make is an old popular claim; the r-process makes heavier nuclei
-105924|q|["Nd-dune belts", "Sand-dune belts"]|the word Sand is broken to Nd
-105926|doubt||permafrost underlies about 24 percent of exposed Northern Hemisphere land, which is only about 15 to 20 percent of all Earth's land
-105928|q|["in 1909", "in 1899"]|Davis published the cycle of erosion (The Geographical Cycle) in 1899, having proposed it in the 1880s
-105957|q|["about 2900 kilometers", "about 660 kilometers"]|2900 km is the core-mantle boundary; the weak asthenosphere does not reach it
-105967|q|["contain younger areas known as hinges", "contain younger rock in their cores"]|the hinge is the line of greatest curvature, not a younger area
-105972|q|["younger than a hundred thousand", "older than a hundred thousand"]|potassium-argon dating is used for rocks older than about 100,000 years
-105974|q|["highest diurnal tidal changes", "highest tidal changes"]|the Bay of Fundy tides are semidiurnal, not diurnal
-105986|q|["oceanic crust, such as the Mid-Atlantic Ridge, where", "oceanic crust where"]|the Mid-Atlantic Ridge is a spreading ridge, not a fracture zone
-105987|q|["206 Million years ago and ending 144 Million", "201 Million years ago and ending 145 Million"]|the Jurassic is now dated about 201 to 145 million years ago
-== chunk 206
-106020|q|["a super giant","a red super giant"]|blue supergiants sit at the upper left and red ones at the upper right, so W and X are both right as written
-106025|q|["combines with other compounds","acts along with other gases"]|carbon dioxide does not chemically combine with other compounds to make the greenhouse shield
-106031|doubt||the key cryptodome is a bulge from buried magma, not a type of volcano; viscous lava building a volcano is a lava dome
-106474|q|["The ozone hole has been growing","The ozone hole grew"]|out of date; the ozone hole has been slowly recovering since about 2000
-106533|q|["from the planet as the main ring","from Jupiter as its main ring"]|the question never names the planet, so it cannot be answered alone
-106730|doubt||pumice is also a vesicular volcanic rock and fits the question as well as scoria
-106755|a|X|Earth's albedo is about 0.29 to 0.31, so .28 is closest, not .39
-106808|q|["Meteorites that are small, black and glassy are known as what?","Small, black, glassy bodies formed by meteorite impacts are known as what?"]|tektites are not meteorites; they are Earth rock melted and thrown out by impacts
-106909|q|["major rocks","minerals"]|beryl, bornite, chalcopyrite and sphalerite are minerals, not rocks
-106963|q|["which means the","which marks the"]|Aldebaran means the follower, not the bull's eye; it marks the bull's eye
-107043|q|["consume excess water droplets","consume excess water vapor"]|ice crystals take up water vapor, not droplets; the key counts statement 4 as true
-107049|doubt||Z is also a true textbook statement (new crust takes the polarity of the field existing as it solidifies), so W and Z both look right
-107052|q|["a Viennese physician","a German physician"]|Olbers was German (Bremen), not Viennese
-107058|q|["type I comets are produced","type I tails are produced"]|the ionized gas makes type I tails, not type I comets
-107062|q|["in the discovery of Uranus,","in the discovery of the rings of Uranus,"]|a star blinking several times led to finding the rings in 1977, not the planet
-107062|q|["as Uranus crossed in front of the star","as the rings of Uranus crossed in front of the star"]|the dimming was caused by the rings
-107091|q|["consuming excess water droplets","consuming excess water vapor"]|ice crystals take up water vapor, not droplets; the key counts statement 3 as true
-107096|q|["the most intrusive igneous body","the largest intrusive igneous body"]|broken statement; the batholith is the largest intrusive body
-107098|q|["above 10 million Kelvin","above 100 million Kelvin"]|helium fusion by the triple alpha process needs about 100 million K
-107101|doubt||statement 3 is garbled (gas emitted by the white dwarf does not expand through the proton-proton chain) but the key counts it true
-107130|doubt||only the coude focus is a remote focal point separate from the tube; Newtonian and Cassegrain foci are on the tube
-107147|q|["formed directly after the helium flash","formed after the helium flash"]|a planetary nebula does not form directly after the helium flash; the star first burns helium on the horizontal and asymptotic giant branches
-107150|q|["What planet of Jupiter","What moon of Jupiter"]|Callisto is a moon, not a planet
-== chunk 207
-107156|doubt||springs are usually listed among karst features too, so 2, 3 and 4 may be the better key
-107164|q|["Which of the following compounds are prevalent","Which of the following metal compounds are prevalent"]|water bands are also strong in L dwarf spectra, so Z is right as well as X
-107219|q|["about 2.6 million solar masses","about 4 million solar masses"]|out of date; Sagittarius A* is about 4 million solar masses, so Y is otherwise also not true
-107225|q|["a radio showhost","an astronomer, on a radio show"]|Hoyle was an astronomer who used the name in a radio broadcast, not a radio show host
-107405|doubt||Enceladus's Bond albedo is now usually given as about 0.81; 0.99 is an older figure
-107513|q|["The Huygens probe recently landed on Titan","The Huygens probe landed on Titan"]|the landing was in January 2005, no longer recent
-107516|q|["is planned to visit Pluto","was launched to visit Pluto"]|out of date; New Horizons flew past Pluto in 2015
-107549|q|["2: plagioclase feldspar","2: calcium-rich plagioclase feldspar"]|sodium-rich plagioclase is common in felsic rocks, so three of the four would qualify as written
-107555|doubt||after the helium flash a star moves down and to the left from the red giant tip to the horizontal branch, not toward the top right
-107595|q|["What gas are the clouds in Venus made of?","What are the clouds on Venus made of?"]|the clouds are droplets of sulfuric acid, not a gas
-107623|q|["What would the geothermal gradient be in","Would the geothermal gradient be steep or shallow in"]|as written there is no way to tell that steep or shallow is wanted
-107849|q|["Which of the following minerals does","Which of the following does"]|anthracite and bituminous coal are rocks, not minerals
-107989|q|["Which major body of water","Which major ocean"]|the Mediterranean Sea is also shrinking from plate convergence, so Z is right as well as W
-108314|q|["Which minerals make up","Which elements make up"]|the key names elements, not minerals
-108329|q|["pointing downwards","pointing downwind"]|the horns of a barchan point downwind
-108535|doubt||gypsum is also a common lake (playa) evaporite, so all four choices can form from lake water
-108611|q|["condense on a snowflake","freeze onto a snowflake"]|supercooled droplets freeze onto snowflakes; they do not condense on them
-108644|q|["the longest fjord located","the longest fjord outside Greenland located"]|the world's longest fjord, Scoresby Sund, is in Greenland, not Norway
-108797|q|["Name the three satellites of Pluto","Name the three largest satellites of Pluto"]|out of date; Pluto has five known moons
-== chunk 208
-108806|doubt||"Most unique feature" of Triton is at least as often given as its retrograde orbit (unique among large moons); the key takes only geysers.
-108836|a|Y|Stratosphere runs from about -55 C at the base to about -3 C at the top, so 0 C is its maximum, not its average; -40 is the closest choice.
-108843|q|["What is the primary mineral that is found in obsidian?","Most of obsidian, a volcanic glass, has the same chemical composition as what mineral?"]|Obsidian is an amorphous glass and has no primary mineral; its bulk is silica.
-108852|doubt||The northwest Pacific season is usually given as about May to November, so April is outside it as well as March.
-108892|doubt||The layer over oil and gas that holds them in is an impermeable caprock (shale, salt); sand is permeable. The key seems to come from a formation diagram.
-108917|doubt||Uranium (about 2.7 ppm) is roughly 35 to 40 times as abundant as silver (about 0.075 ppm); no choice matches.
-108951|doubt||A gamma ray burst also converts mass to energy (X), so X and Y can both be defended.
-108977|a|Y|A cryptodome is a dome-shaped body of magma that has not reached the surface (it may bulge the ground); it is not formed by lava.
-109002|doubt||Algal blooms and red tides are not "areas of death" (that is a dead zone) and are not tied mainly to one body of water.
-109035|q|["at the foci of","at one focus of"]|The Sun is at only one focus of Mars's orbit.
-109236|a|1, 2, and 3|Shield volcanoes can and do eject pyroclastic material (Kilauea's 1790 and 1924 explosions, lava-fountain tephra).
-109271|doubt||Middle latitudes are usually 30 to 60 degrees (or 23.5 to 66.5), in both hemispheres; 30 N and 50 N is not the usual bound.
-109282|q|["that it is only","that its surface is only"]|Europa itself is about 4.5 billion years old; only its surface is young.
-109321|q|["southwestern China","southeastern China"]|Gaoling is in Jiangxi province, in southeastern China.
-109396|doubt||Quiescent prominences often last weeks to months, so they can also outlast 20 days.
-109434|a|Z|The process by which small seeds grow into planets from condensed solid particles is called accretion.
-109584|q|["at altitudes above 30 km","at altitudes of about 15 to 30 km"]|Nacreous clouds form at about 15 to 30 km, not above 30 km.
-109682|doubt||Jets and bipolar outflows also help clear a protostar's cocoon, so "3 only" is questionable.
-109765|q|["What is a planned space telescope","What is the space telescope"]|The James Webb Space Telescope was launched in December 2021; it is no longer planned.
-109852|doubt||A detector's area in square feet does not fix a neutrino count; this looks like a garble of Davis's 100,000-gallon tank (about one every few days).
-109853|q|["10^-4 Joules","10^-4 ergs"]|One pp chain releases about 4 x 10^-12 J, which is about 4 x 10^-5 erg; with joules statement II is false.
-109917|a|I and IV|Lunar wrinkle ridges (dorsa) are officially named after geoscientists, as craters are named after scientists.
-109935|q|["This constellation, with only 3 stars, is the smallest,","This constellation is the smallest of all 88."]|Crux has four main stars, not three, and the sentence is cut off.
-== chunk 209
-110114|q|["process that clouds go through","process that cold clouds go through"]|Warm clouds make precipitation by collision-coalescence, so Bergeron is the answer only for cold clouds.
-110118|a|IRON AND OXYGEN|For the whole Earth by mass iron (about 32%) and oxygen (about 30%) lead; oxygen and silicon are the top two of the crust only.
-110163|q|["Which of the following constellations is in the Crab Nebula?","In which of the following constellations is the Crab Nebula?"]|The nebula is in the constellation, not the reverse.
-110282|q|["Mammals evolved at the end of which geologic era?","Mammals evolved in which geologic era?"]|Mammals appeared about 200 million years ago, early in the Mesozoic, not at its end.
-110284|q|["common element on earth?","common element in the earth's crust?"]|Silicon is second in the crust; for the whole Earth it is not.
-110293|doubt||Copernicus, Tycho, Galileo and others all fit "observations led to a more accurate model"; nothing in the question picks Tycho.
-110314|doubt||By mass the most abundant element of the whole Earth is iron; oxygen leads in the crust or by number of atoms.
-110382|q|["How many centers are there","How many foci are there"]|An elliptical orbit has one center and two foci.
-110642|q|["as seen from the naked eye?","as seen by the naked eye outside of a total eclipse?"]|The corona is plainly visible, pearly white, to the naked eye during a total solar eclipse.
-110678|doubt||Choice W is the usual statement (a closed universe that recollapses has no heat death), so it is hard to call false; Y is at least as questionable.
-110693|q|["that connects the Large and Small Magellanic clouds due to","that trails from the Large and Small Magellanic clouds due to"]|The gas connecting the two clouds is the Magellanic Bridge; the Stream, formed about 2.5 billion years ago, trails from them.
-110980|doubt||Carbon-14 reaches back only about 50,000 years of the Pleistocene's 2.6 million; potassium-40 is used for most of it.
-110986|q|["percentage of light absorbed from the sun","percentage of the light it receives from the sun"]|Light that is absorbed is not reflected.
-111389|doubt||The usual count of oceans today is five (or four), not three.
-111390|doubt||Panthalassa, the ocean around Pangaea, did exist 200 million years ago, so the question does not clearly exclude it.
-111393|doubt||"Parts of the outer structure of the Earth" does not say what is being counted, so 3 cannot be worked out from the question.
-111418|q|["is NOT an element that is present in the chemical makeup","is NOT one of the major elements in the chemical makeup"]|Carbon is present in the crust, though only in small amounts.
-111422|doubt||After precipitating, water may also infiltrate or evaporate, not only run off.
-111425|q|["What is the SI unit of permeability","What is the common unit of permeability"]|The darcy is not an SI unit; the SI unit of permeability is the square meter.
-111453|doubt||USGS figures put groundwater at about 30% of fresh water; 14% comes from some textbooks.
-111456|q|["The area of the water table","The area above the water table"]|The zone of aeration lies above the water table.
-111484|q|["119 kilometers is","119 kilometers per hour is"]|The speed unit is missing per hour.
-111506|q|["What is the most potent of the Green house gases?","What greenhouse gas is the second largest human contributor to global warming, after carbon dioxide?"]|Methane is not the most potent greenhouse gas; nitrous oxide, CFCs and sulfur hexafluoride are far stronger.
-111592|rm||An LC-50 depends on the species and exposure time, and neither is given.
-111633|a|13 years|The nearest star is about 1.30 parsecs away, which at 1 parsec per 10 years takes about 13 years.
-== chunk 210
-111800|doubt||Amphibole cleavage planes meet at about 56 and 124 degrees, so both X (60) and Z (120, the key) describe the angle
-111849|doubt||Unpolluted rain has pH about 5.6; W (4-5, the key) is acid rain and neither W nor X contains the usual value
-111950|q|["porcelain place","porcelain plate"]|broken word
-111971|q|["factor would the apparent magnitude decrease","factor would the apparent brightness decrease"]|magnitude does not change by a factor; brightness falls by a factor of 9
-112026|q|["a lowercase letter","a capital letter"]|supernova designations use capital letters first (SN 1885A, SN 1987A)
-112073|q|["the set of the largest reflecting telescopes in the world","the pair of 10-meter reflecting telescopes"]|out of date: Keck are no longer the largest (the 10.4 m Gran Telescopio Canarias is bigger)
-112082|q|["the two shepherd satellites","the two shepherd satellites of Saturn's F ring"]|unanswerable alone: several rings have shepherd moons
-112093|q|["decreased by 17","decreased by a factor of 17"]|key B/289 needs a factor of 17
-112106|q|["What constellation is","What asterism is"]|the Summer Triangle is an asterism, not a constellation
-112174|doubt||Key says Venus (177.4 degrees); the usual answer is Uranus (98 degrees), Venus's effective tilt being about 3 degrees
-112276|q|["following epochs","following periods"]|Ediacaran, Permian, Devonian and Paleogene are periods, not epochs
-112309|doubt||Choice W is also shaky: Big Bang nucleosynthesis ran until about 20 minutes, not 3; key Y (lithium principally not produced) is loosely worded
-112599|q|["large radioactive envelope","large radiative envelope"]|broken word that makes choice X false
-112607|q|["to produce a beryllium atom and gamma radiation","to produce a beryllium atom"]|the first triple-alpha step (He + He to Be-8) absorbs energy and emits no gamma ray, so X is also not true
-112607|q|["gamma radiation is produced by both steps of the triple-alpha process","gamma radiation is produced by the triple-alpha process"]|only the second step emits gamma rays, so Y is also not true
-112629|q|["What weathering process","What process"]|running water is not a weathering process
-112736|q|["planned to be completed in Chile in 2020 will photograph","completed in Chile in 2025, will photograph"]|out of date: the telescope (now the Vera C. Rubin Observatory) is finished
-112786|q|["MMK system","MKK system"]|the system is Morgan-Keenan-Kellman (MKK)
-112798|doubt||Besides Z (the key), Y also fits: there are essentially no retrograde asteroids in the main belt
-112822|q|["up to 160 greater","up to 160 times greater"]|missing word
-112846|doubt||Ice caps and glaciers (key X) are the largest freshwater store, but the population supported by drinkable water points to groundwater (W)
-112897|doubt||Keyed choice X says organic matter turns into CO2 at depth; overheating cracks it to methane and graphite, not mainly CO2
-112929|q|["islands of Java and Indonesia","island of Java in Indonesia"]|Indonesia is not an island alongside Java
-112929|doubt||Java's Sunda arc is oceanic plate subducting under the continental Sunda plate, usually called ocean-continent (X); key says ocean-ocean (W)
-113043|q|["water-saturated dry sand","dry sand"]|sand cannot be both water-saturated and dry
-113096|q|["Black Hills, North Dakota","Black Hills, South Dakota"]|the Black Hills are in South Dakota
-113171|doubt||Key 1%; in a tidal disruption about half the star's debris stays bound and falls back toward the black hole, so the figure is unsettled
-113182|q|["every time Mercury passes perihelion","every other time Mercury passes perihelion"]|with the 3:2 resonance Caloris faces the Sun only at alternate perihelia
-113260|q|["beta decay","inverse beta decay"]|protons turning into neutrons under pressure is inverse beta decay (electron capture)
-113273|a|oxycline (chemocline)|a sharp change in oxygen content is an oxycline; chemocline is the general chemical cline
-113299|q|["separates the two hemispheres of Mars","runs along the equator of Mars"]|Valles Marineris does not separate Mars's hemispheres
-== chunk 211
-113448|doubt||Key 15 million years, but about 600 km at 5.6 cm per year is only about 11 million years
-113460|q|["What would be the amplitude of an earthquake with 10 000 times","What would be the magnitude of an earthquake with 10 000 times"]|key 6.3 is a magnitude, not an amplitude
-113460|q|["with an amplitude of 2.3","with a magnitude of 2.3"]|2.3 is a magnitude; together with the line above the key 6.3 follows
-113463|q|["possible amplitude of an aftershock","possible magnitude of an aftershock"]|the choices are magnitudes, not amplitudes
-113472|doubt||Key 15 (million years) from 56 mm per year, but about 600 km at that rate takes only about 11 million years
-113488|doubt||Both W (1,200 km) and X (1,300 km, key) are commonly quoted lengths of the San Andreas Fault
-113669|q|["object's magnetic field","object's gravitational field"]|the Roche lobe is bounded by gravity, not a magnetic field
-113699|q|["Of what percent of the world's ocean contain glacier and polar ice caps?","What percent of the world's water is contained in glaciers and polar ice caps?"]|garbled: glaciers and ice caps are not part of the ocean
-113700|q|["Which planet other than","Which terrestrial planet other than"]|the giant planets hold far more water vapor than Venus
-113863|q|["volcanic rock type","rock type"]|aplite is an intrusive rock, not volcanic
-113865|rm||the question is garbled and does not determine any answer (key: sedimentary rocks)
-113868|q|[", or known as an \"earthquake,\"",","]|the theory of plate tectonics is not known as an earthquake
-113886|q|["is primarily assigned to contain relatively high concentrations of ultraviolet light","absorbs most of the Sun's ultraviolet light"]|the ozone layer holds no concentration of ultraviolet light; it absorbs it
-113903|q|["innermost moon, Miranda,","innermost major moon, Miranda,"]|several small moons of Uranus orbit inside Miranda
-113916|q|["displays distributaries","displays tributaries"]|a drainage pattern is made of tributaries
-113928|q|["very widely","vary widely"]|broken word
-113941|q|["despite being located near any plate boundary","despite not being located near any plate boundary"]|missing "not"
-113942|q|["Santa Anna winds","Santa Ana winds"]|wrong name
-113942|q|["common in the summer season","common in the fall season"]|Santa Ana wind fires are a fall and winter phenomenon
-113959|q|["greatest apparent magnitude","brightest apparent magnitude"]|the greatest magnitude number belongs to the faintest objects, not the Sun
-114135|q|["The force of gravity between the sun and the star would increase","The force of gravity between the sun and the Earth would increase"]|there is no other star in the question
-114135|q|["The force of gravity between the sun and the star would decrease","The force of gravity between the sun and the Earth would decrease"]|same slip in choice X
-114146|q|["state of magma","heat-driven circulation of rock"]|convection is not a state, and the mantle is not magma
-114149|q|["mantle's internal motion","outer core's internal motion"]|Earth's magnetic field is generated in the liquid outer core
-114153|doubt||Key asthenosphere is the weak, ductile zone of the upper mantle; it is not another name for the solid upper mantle
-114160|doubt||Key Acasta Gneiss (about 4.03 billion years); Nuvvuagittuq rocks in Quebec are dated at about 4.16 billion or more
-114164|a|seismic tomography (inverting the arrival times)|the technique is inversion of travel times (tomography); "reversing them" is not a method
-114175|q|["What contemporary in earth science","What principle in earth science"]|broken word
-114188|doubt||Key batholith; pluton is at least as right for an intrusion that cools deep in the crust
-114200|q|["How long approximately did the Solar System form?","Approximately how long ago did the Solar System form?"]|missing "ago"
-114201|q|["observing a supernova with the naked eye","observing the supernova of 1572 with the naked eye"]|Kepler (W) is also known for a naked-eye supernova (1604)
-114207|doubt||Key lists barred and omits lenticular; the usual four are spiral, elliptical, lenticular and irregular
-114209|doubt||Estimates of 100 to 400 billion stars make both X (100 billion) and Z (200 billion, key) defensible
-114217|q|["gravity prevents anything?","gravity prevents anything from escaping?"]|missing words
-114219|q|["planet's evolution","star's evolution"]|a nebula is the first stage of a star's evolution, not a planet's
-== chunk 212
-114299|q|["strong helium lines at 615 nm","strong helium lines"]|The strong line at 615 nm is singly ionized silicon (the mark of Type Ia), not helium; without the wavelength, helium lines give 1b.
-114399|a|Enhanced Fujita scale (Fujita scale)|The Fujita / Enhanced Fujita scale is the standard scale for tornado intensity; the key takes only TORRO and refuses it.
-114406|doubt||Key says 10^27 K, but the very beginning of the Big Bang is usually given as 10^32 K (Planck temperature) or higher; 10^27 K is the end of the GUT era.
-114438|q|["through the baking apart of the Earth","through the breaking apart of the Earth"]|Broken word: nothing bakes the Earth apart.
-114438|doubt||The key leaves out II, but the capture hypothesis does say the Moon was once a separate small planet-like body later captured by Earth; I, II and III is defensible.
-114507|q|["Earth is made up of what percentage of water?","Earth's surface is made up of what percentage of water?"]|Water is well under 1% of Earth by mass; the 75% figure is surface coverage.
-114583|q|["Who first introduced the idea of heliocentrism","Who reintroduced the idea of heliocentrism"]|Aristarchus of Samos proposed heliocentrism about 1800 years before Copernicus.
-114592|doubt||Dragonfly 44 is also widely reported as made almost entirely of dark matter, as well as Segue 1; more than one answer fits.
-114617|a|X|Galena does not tarnish noticeably in 5 minutes; its luster is still metallic.
-114620|doubt||Hematite is most often massive or earthy; botryoidal is a famous habit but not clearly the most common.
-114633|a|FIRE (play of color)|Flashes of color are fire or play of color; brilliance is the brightness of the reflected white light.
-114715|a|10,000 times (10^4)|Four magnitude units is 10^4 in measured amplitude; 10^6 is the energy ratio, which the question does not ask for.
-114749|doubt||The major coal deposits are usually said to be Carboniferous and Permian; Mississippian and Pennsylvanian are subperiods of the Carboniferous except in North American usage.
-114791|a|III only (neritic zone)|The pelagic zone includes the dark deep ocean just as the benthic includes the dark sea floor, so counting I but not II is wrong.
-114803|doubt||Quiescent solar prominences often last weeks to months, so IV can count too; key says I only.
-114999|q|["flows from a parent stream into another river or lake","flows into a parent stream or a lake"]|A stream flowing out of its parent is a distributary; the key (tributary) flows into it.
-115048|q|["and the amount of rainfall rises","and the amount of rainfall rises in the Western Pacific"]|La Niña makes the cooled eastern Pacific drier; rainfall rises in the west.
-115060|rm||Luster is routinely used to identify gems, as are the other three choices, so no choice is something you cannot use.
-115101|q|["type of pyroclastic flow","type of flow of volcanic debris"]|A lahar is a mudflow, not a pyroclastic flow.
-115115|rm||Upper-right to lower-right is not the path of a half-solar-mass star; it goes from the lower-right main sequence to the upper-right giant branch and ends lower-left, which no choice states cleanly.
-115116|a|1 and 4|Statement 2 is true: Wolf-Rayet stars are very luminous, hot blue and rare, so it should not be listed as false.
-115238|rm||Thallium, like mercury, is normally present in soil in trace amounts (usually more thallium than mercury), so no choice is clearly absent.
-115298|q|["the Holocene Period is divided","the Quaternary Period is divided"]|The Holocene is an epoch; it is the Quaternary Period that is divided into the Pleistocene and Holocene.
-115557|q|["melting of the heat of a mantle plume","melting of the head of a mantle plume"]|Slip: heat for head.
-115565|q|["possibly up to 60 lightyears in length","possibly up to 4 lightyears in length"]|The Pillars of Creation are only about 4 to 5 light years long.
-115656|q|["Z) Type 1d","Z) Type 1a"]|There is no Type 1d supernova; Type 1a is the one that leaves no neutron star.
-115687|q|["from reacting flood height","from reaching flood height"]|Broken word.
-== chunk 213
-115732|doubt||Coronal gas fills most of the volume by some estimates, but most of the mass is in neutral and molecular gas, and volume estimates vary widely.
-115786|q|["possibly up to 60 lightyears in length","possibly up to 4 lightyears in length"]|The Pillars of Creation are only about 4 to 5 light years long.
-115893|doubt||Carbon detonation belongs to Type Ia; in the massive stars behind Type II, carbon burns steadily, so no one detonation is present in both.
-115896|q|["bench life surface","bench-like surface"]|Broken word.
-115954|doubt||1.5 C above 1850-1900 has about been reached already (2024); current projections for 2050 are nearer 2 C.
-116146|q|["replaced other gymnosperms","replaced gymnosperms"]|Angiosperms are not gymnosperms.
-116163|q|["are examples of this kind of desert, and show the power","are examples of this kind of desert."]|The sentence breaks off.
-116250|doubt||Oolites form by precipitation from water, which is neither physical nor chemical weathering.
-116344|q|["in the triple alpha process, decaying into?","in the triple alpha process?"]|The question breaks off after "decaying into".
-116352|q|["decaying into 126 C","leading to 126 C"]|Beryllium-8 decays into two helium nuclei, not carbon-12; it captures a helium nucleus to make carbon.
-116355|doubt||The study of space and everything in the universe is usually called astronomy; cosmology is the study of the universe's origin and evolution as a whole.
-116367|q|["What two elements are most abundant in dark silicates?","What two elements are characteristic of dark silicates?"]|Oxygen and silicon are the most abundant elements in dark silicates, as in all silicates.
-116390|doubt||Measured neutron stars have diameters of about 24 to 28 km, so "up to 20 km" is too small.
-116403|q|["freshly charged with limestone","freshly charged with carbon dioxide"]|Rainwater dissolves limestone because it carries carbon dioxide; statement 2 is otherwise false although the key counts it true.
-116561|a|W|A planetary nebula is thrown off at the end of the second giant stage (asymptotic giant branch); the helium flash comes long before, with the horizontal branch between.
-116573|doubt||Ridge push results from the raised ridge rather than forming it; ridges form from upwelling hot mantle where plates separate, which no choice names.
-116800|doubt||Silicates are usually placed in the core of Uranus, not its mantle of water, ammonia and methane ices, so W can also be argued.
-116813|q|["a spherical achromatic corrector plate that reflects the light","an aspheric corrector plate, with a secondary mirror that reflects the light"]|A Schmidt corrector is aspheric and passes light through; a spherical corrector describes the Maksutov design.
-116921|doubt||Sulfur dioxide was very likely scarcer than nitrogen in the early atmosphere (it rains out), though some volcanic-gas tables give them similar shares.
-117033|q|["Larger seamounts are called guyots","Flat-topped seamounts are called guyots"]|Guyots are defined by their flat tops, not their size; as written no statement is true.
-== chunk 214
-117198|doubt||Statement 3 (planetary nebulae are generally asymmetrical) is what observations show, since most are not spherical, so the key would be 3 and 4 rather than 4 only.
-117242|doubt||Statement 2 calls the smaller whirls micro vortices; the standard terms are subvortices or suction vortices, so the key should probably be 1 and 3.
-125486|q|["the lander impacted into","the impactor crashed into"]|Deep Impact carried an impactor, not a lander.
-97597|doubt||s(t) is called displacement from the initial point but s(0) = -1, so the position at t = 1 can be read as -5 m (key) or -6 m.
-97625|q|["multi-valued","multivariable"]|A function of several variables is not a multi-valued function.
-97710|q|["and B be normally distributed random variable","and B be an independent normally distributed random variable"]|Without independence A+B need not be normal and its variance can be 25, so no choice is necessarily false.
-97972|q|["A right circular cone with a base radius of 4","A right circular cone of height 8 with a base radius of 4"]|A cone of base radius 4 inscribed in a sphere of radius 5 can have height 8 or 2; height 8 gives the key.
-99618|doubt||Statement 3 is true if star polyhedra are counted: 5 Platonic plus 4 Kepler-Poinsot make exactly nine regular polyhedra, so the key would be 3 and 4.
-99646|doubt||The question is muddled; the median is at least as appropriate as the harmonic mean for unbounded quantities.
-99682|q|["what is the probability in a ratio of getting","what are the odds in favor of getting"]|The probability is 2/5; 2:3 is the odds in favor.
-99702|q|["is a wallpaper group","can be part of a wallpaper group"]|A single transformation is not a wallpaper group.
-99753|q|["the area of a circle","the area of a circle with the same radius"]|The ratio 4 holds only for a circle of the same radius.
-== chunk 215
-99809|q|["Which of the following the derivative with the highest degree?","Which of the following has the derivative with the highest degree?"]|The sentence is broken: it is the derivative of the choice whose degree is compared.
-99836|doubt||Y is the definition of a transcendental number apart from its word real, while the key W relies on complex transcendentals being called irrational, which conventions treat differently.
-99910|q|["rolling a 1 on 3 die rolls","rolling a 1 on each of 3 die rolls"]|As written it can mean at least one 1 (91/216); the key 1/216 is for a 1 on every roll.
-99960|doubt||The argument is normally given in radians, pi/4, but the key and accepted answers give only 45 degrees and the question names no unit.
-99966|q|["with axis lengths of 5 and 3","with semi-axis lengths of 5 and 3"]|With axes of length 5 and 3 the area is 15π/4; the key 15π is for semi-axes.
-99980|doubt||The argument is normally given in radians, pi/3, but the key is only 60 (degrees) and the question names no unit.
-100930|q|["can be colored so that","can be colored, using a small fixed number of colors, so that"]|With unlimited colors the statement is trivial, so the limit on colors is missing.
-100931|q|["T is a subset of the power set of X","T is a subset of the power set of X that contains X and the empty set and is closed under unions and finite intersections"]|Not every such pair is a topological space; the axioms are missing.
-100972|q|["f(x) = 1/2x – sin(x)?","f(x) = 1/2x – sin(x) on the interval [0, 2π]?"]|Without an interval there are infinitely many critical numbers.
-== chunk 216
-101750|q|["what is the measure of the opposing angle","what is the measure of the central angle that subtends the same arc"]|an inscribed angle has no opposing angle of measure 2x (the opposite angle of an inscribed quadrilateral is 180 - x); the key 2x is the central angle
-101899|q|["5 coins","5 different coins"]|243 = 3^5 holds only for distinct coins; identical coins give 21
-101901|doubt||the usual convention makes the equilateral triangle the starting figure (iteration 0), so the first iteration is the six-pointed star (hexagram), not the triangle
-102023|q|["tan[arcsec(x)]","tan[arcsec(x)] equal"]|the question is missing its verb
-102079|q|["fourth-degree","second-degree"]|the fourth-degree Taylor polynomial of sin x/x is 1 - x^2/6 + x^4/120, which is no choice
-102194|q|["an angle θ","an acute angle θ"]|for an obtuse angle with sine 0.8 the sine of 2θ is -0.96
-102605|q|["and is equidistant to","and passes between, equidistant to,"]|the line through the origin parallel to PQ (slope -1.50) is also equidistant from P and Q
-102615|q|["Frankie's","Sid's"]|no Frankie in the question; the requirement is Sid's
-102671|doubt||Y) Curl is keyed, but the Laplacian (Z) also takes a vector field to a vector field (vector Laplacian)
-102720|q|["If the statistic is less than","If the p-value of the statistic is less than"]|the null hypothesis is not rejected by the statistic being below alpha; it is the p-value that is compared with alpha
-102853|doubt||axiom and postulate are usually synonyms, so W and X are hard to tell apart (and in Euclid the triangle inequality is a theorem)
-102916|q|["double integral of the gradient over the bounding surface","double integral of the flux of a vector field over the bounding surface"]|the divergence theorem equates the surface flux of a vector field, not of a gradient, with the volume integral of its divergence
-103253|q|["2/3 and perimeter","2/3 the perimeter"]|broken sentence: square A's perimeter is 2/3 the perimeter of square B
-104251|q|["statements is true","statements gives the tightest bounds that must hold"]|xy lies in [-4, 2], so Y) (-4 to 4) is also a true statement
-104349|q|["has the most polygon?","has the most polygons meeting at each vertex?"]|broken sentence that does not say what is being counted
-104367|q|["Among how many of the first positive integers are there","What is the fewest, greater than one, of the first positive integers among which there are"]|the first 9, 11 and 13 positive integers (and the first 1) all have as many primes as composites
-104396|q|["several trees in rows with","several trees in rows, starting with a single tree, with"]|without the first row, 21 = 10+11 = 6+7+8 also works
-== chunk 217
-105249|doubt||the t-distribution also fits (computed from a sample of size n, close to normal above 30), as much as the keyed sampling distribution
-105351|q|["A^(3n)","A^(3^n)"]|Mills' theorem is about the floor of A^(3^n), not A^(3n)
-105367|doubt||16 percent is the share more than 1 SD above the mean; the wording can also be read as the share between the mean and 1 SD above (34 percent)
-105418|q|["indeterminate integral","indefinite integral"]|wrong term
-105558|q|["any two sides","two adjacent sides"]|the angle between two non-adjacent sides of a nonagon is not 140 degrees
-105578|q|["How many X can fit into a single Y?","How many times larger is the area of Y than the area of X?"]|only one whole square of side n fits inside a square of side 1.5n without overlapping
-106219|q|["sum of all its divisors","sum of all its proper divisors"]|the sum of all divisors of a perfect number is twice the number
-106705|q|["has side lengths of 3, 5, and √19","has sides AB = 3, AC = 5, and BC = √19"]|nothing says which side is opposite angle A
-106819|q|["developed the time signatures seen at the beginning of each line in sheet music and also","studied the ratios behind musical harmony and also"]|Pythagoras did not develop time signatures, which date from the late Middle Ages
-107006|q|["by 2 resting on 1 bar","by 2 dots resting on 1 bar"]|a word is missing
-107137|q|["-3x5 + 5x3","-3x^5 + 5x^3"]|the exponents are lost
-107227|q|["The is the slope","What is the slope"]|broken sentence
-107351|doubt||dials of a combination lock can repeat a number, giving 20 x 20 = 400; the keyed 380 excludes repeats
-107387|a|1024|each of 10 fingers is up or down, 2^10 = 1024, and all fingers down is one of the combinations
-107412|q|["How many distinct triangles can be made","At most how many distinct triangles can be made"]|two sides and a non-included angle can give 0, 1 or 2 triangles
-107419|a|(x-1)/3 = -z, y = -2|a line in space also needs y = -2; (x-1)/3 = -z alone is a plane
-107601|q|["three numbers","three positive integers"]|with any numbers the sum has no smallest value
-107608|doubt||the midpoint of a class is called the class mark and also the class center, so X and Y can both be right
-107651|q|["A large brick is composed","A large 2 by 2 by 3 brick is composed"]|the surface area of a 12-cube brick depends on its shape (differences of 22, 34, 32 or 40)
-107717|q|["with identically shaped pieces","with pieces"]|a tiling need not use identically shaped pieces, as the next sentence itself says
-107950|q|["complex equation","complex number"]|21+28i is a number, not an equation
-107957|q|["How many solutions","How many real solutions"]|the quadratic has two complex solutions and no real ones
-== chunk 218
-108034|q|["contains all positive integers such that integer an","contains only positive integers such that integer an"]|the Fibonacci sequence does not contain all positive integers
-108041|a|±i|cos π = -1, so y^2 = -1 and y = i or -i
-108060|q|["distinct sets","distinct arrangements"]|a set has no order; 420 = 7!/(2!3!) counts arrangements
-108379|q|["a circle circumscribed inside it and outside it","a circle inscribed inside it and circumscribed outside it"]|a circle inside a polygon is inscribed, not circumscribed
-108399|a|1/5|each of the 5 cards is equally likely to be the final one (3/5 chance to be picked, then 1/3), and only the queen of hearts is a known red queen
-108970|doubt||√5.5 is the sample standard deviation; for a given set the population value √4.4 = √110/5 is the usual reading
-109053|q|["assuming k is a subset of all integers","assuming k is any integer"]|k is an integer, not a subset of the integers
-109310|q|["In the geometric series, g_n,","In the geometric series with positive terms, g_n,"]|r^2 = 1/4 also allows r = -1/2, which gives g10 = -3/512
-109498|q|["Find the area under the curve","Find the net signed area under the curve"]|the geometric area between sin x and the axis on 0 to 10π is 20; only the signed area is 0
-110381|q|["what do we obtain?","at what point do the lines meet?"]|connecting vertices to midpoints gives the medians; the key is their meeting point
-110381|q|["what is the ratio between the lines?","in what ratio does that point divide each line?"]|there is no ratio between the lines themselves; 2:1 is how the centroid divides each median
-110957|a|X|decimals include every real number (π, √2 written as decimals), so that set contains the rationals and is larger
-110961|q|["eix","e^(ix)"]|the exponent was lost
-110973|q|["definite integral","indefinite integral"]|there are no limits and the key is an antiderivative
-111004|q|["What is the area?","What is the area of the sector it forms?"]|an arc has no area; the key is the sector's area
-== chunk 219
-111585|q|["by the first 6 positive integers","by each of the integers from 2 through 6"]|no number leaves remainder 1 when divided by 1, so the question as written has no answer
-111639|rm||no such cyclic quadrilateral exists: with AB=10, BD=15, AC=12, Ptolemy and the isosceles conditions contradict each other (BC=CD=9 would force AC = √181)
-111754|q|["of 3 years.","of 3 years, and lifetimes are normally distributed."]|15.9% needs a normal distribution, which is never stated
-111783|q|["A graph is planar if when it is drawn on paper, no two lines will cross","A graph is planar only if, however it is drawn on paper, no two lines cross"]|as written, statement I is a true sufficient condition, while the key counts it false
-111836|q|["How many pairs","How many ordered pairs"]|the unordered pairs are only {4,12} and {6,6} (2, also a choice); 3 counts ordered pairs
-111850|q|["followed by an alternating sequence of heads and tails","followed by an alternating sequence of heads and tails, 50 flips in all"]|the length of the second string is missing
-111891|a|36|five seats means 2 in front and 3 in back: 2 drivers × 3 front passengers × (3×2) back seats; 12 assumes a four-seat car
-111922|q|["If tan equals ¾","If the tangent of an acute angle equals ¾"]|without a quadrant the sine could be -3/5
-111943|doubt||key 2 is the sample standard deviation; the population value √3.2 = 4/√5 is the usual reading of the question
-112063|q|["split into multiple slices","split into one or more slices"]|multiple slices excludes n=1, which gives 665 (not a choice); 666 counts n=1
-112089|q|["that is tangent to both circles","that is a common external tangent to both circles"]|with the circles 5 apart, an internal tangent (√95) also fits
-112089|q|["the circle with radius N","the circle with center N"]|N is the center, not a radius
-112090|q|["a circle circumscribed inside","a circle inscribed inside"]|a circle inside a triangle is inscribed
-112101|q|["into three pieces","into three equal pieces"]|the ratio depends on the lengths of the pieces
-112102|q|["into four pieces","into four equal pieces"]|the ratio depends on the lengths of the pieces
-112107|q|["is inscribed around an equilateral triangle","is circumscribed around an equilateral triangle"]|a circle around a triangle is circumscribed
-112116|q|["The sum of three numbers","The sum of three positive integers"]|infinitely many real triples have sum 18 and product 210
-112117|q|["tan (5pi) / 3","tan (5pi / 3)"]|as written it is tan(5π) divided by 3, which is 0
-112131|q|["from one of the marbles","from one of the piles"]|marbles are taken from a pile
-112140|q|["how many lengths can","how many integer lengths can"]|real lengths give infinitely many possibilities
-112326|q|["major axis 4 and minor axis 6","major axis 6 and minor axis 4"]|the major axis cannot be shorter than the minor axis
-112352|q|["converges to phi^n","has a ratio of consecutive terms that converges to phi"]|Fibonacci numbers approach phi^n/√5, not phi^n
-112358|q|["If cos(theta)=√(1/3)","If theta is acute and cos(theta)=√(1/3)"]|otherwise tan(theta) could be -√2
-112399|q|["number of 0's in n!","number of trailing 0's in n!"]|n/4 estimates the zeros at the end, not all the zero digits
-112401|q|["you bet 3^(-k) dollars","you bet 3^(-k) dollars on heads at even odds"]|what is bet on and what it pays are missing
-112582|q|["if csc x = 5/3","if x and y are acute angles, csc x = 5/3"]|without quadrants sec(x-y) has several values
-112837|a|1, 3, 4|4 is true (x^3 has an inverse not differentiable at 0); 2 is false as written, since g' is undefined at f(c), not at c
-112883|q|["of x inverse of x","of the inverse of f(x)"]|the phrase is garbled
-== chunk 220
-113147|q|["where f(x) = 2,","where f(3) = 2,"]|The given value is f at 3; f(x) = 2 would make f constant and contradict the derivatives.
-113233|q|["is bisected into two parts by line segment ED","is divided into two parts by line segment EF"]|The square AEFD is cut off by EF (D is a corner), and the parts are not halves.
-113233|q|["and D lies on side CD","and F lies on side CD"]|The point on side CD is F.
-113282|a|8π/77|y = x^3 and y = x^5 enclose two regions, on [-1,0] and [0,1]; each sweeps π(1/7 - 1/11) = 4π/77.
-113310|doubt||Keyed Z (twin primes go on indefinitely) states the unproven twin prime conjecture as fact, and Z is not a pair; 1227 is divisible by 3 and 1073 = 29·37, so W is the only actual twin pair listed.
-114269|q|["What is the area under of the curve","What is the net signed area under of the curve"]|The key 0 is the signed integral; the area between the curve and the axis is 6.
-114479|q|["first 100 whole numbers","first 100 positive whole numbers"]|Whole numbers start at 0, so the first 100 sum to 4950; the key 5050 is the sum of 1 to 100.
-114717|rm||"How many congruent pairs" of a circle inscribed in an octagon does not say pairs of what, and the octagon is not said to be regular.
-114727|q|[", and the altitude of point A to side BC is 12",""]|The altitude 12 is impossible with A = 30°, BC = 10, AC = 15 (sin B = 3/4); without it the key holds.
-114819|q|["Find all values for the relative maximums","Find all x-values of the relative maximums"]|The key -5/3 is where the maximum is; the maximum value is -50/27.
-114998|q|["does the derivative of sin ln x equal 0?","is the derivative of sin ln x closest to 0?"]|The derivative is zero at e^(π/2) ≈ 4.81, which is not among the choices; 4.5 comes closest.
-114992|doubt||Both the triangle (W) and the concave quadrilateral (X) can have arbitrarily small area, so no one choice is fixed as least probable; W is smallest only when comparing largest possible areas.
-115075|a|26|Area = π(2.8^2 + 1/2) = 8.34π ≈ 26.2, so 26 to two significant figures; 8.3π is not rounded to two figures as a value.
-115083|doubt||Statement 4 (an injective function is always invertible) is also incorrect if invertible means an inverse on the whole codomain; it is true only for the inverse on the image.
-115123|doubt||With the usual numbering (top row is row 0) the eighth row is 1 8 28 56..., giving 56; the key 35 counts the top row as the first (113252 in this set counts from row 0).
-115235|q|["What is the maximum area","What is the maximum rectangular area"]|With no shape given, a circle encloses about 509 m^2; the key 400 assumes a rectangle.
-115314|q|["a spiral and a circle","a spiral and a circle centered at its origin"]|An off-center circle can cross a spiral many (even infinitely many) times; only the centered one gives 1.
-115463|q|["any even number can","any even number greater than 2 can"]|2 is not a sum of two primes.
-115592|q|["systematic difference set","symmetric difference set"]|The operation is the symmetric difference.
-115682|q|["systematic difference of Sets A and B","symmetric difference of Sets A and B"]|The operation is the symmetric difference.
-115860|q|["x^2-7x+12.","x^2-7x+12 = 0."]|An expression has no solutions; the equation is missing "= 0".
-114243|q|["all the possible factors of","all the possible rational zeros of"]|The key lists the candidates of the rational root theorem, which are not factors of the polynomial.
-116269|a|2π feet (about 6.28)|The added length is 2π(r+1) - 2πr = 2π ≈ 6.28 feet, not 6.
-== chunk 221
-117029|q|["A square with coordinates","A rectangle with coordinates"]|The four points form a 5 by 3 rectangle, not a square.
-117174|q|["The right circular cone shown","A right circular cone"]|There is no picture, and none is needed.
-117252|q|["A right circular cone with a base radius of 4","The largest right circular cone with a base radius of 4"]|A cone of base radius 4 in a sphere of radius 5 can have height 8 or 2; the key 32:125 is for height 8.
-97583|q|["are formed in breeder reactors","contain plutonium bred in reactors"]|MOX is manufactured in fuel plants from plutonium and uranium oxides, not formed in breeder reactors; the key counts statement 2 as true.
-97759|a|10^15 Hz and 226 nm|300 nm / 1.33 = 225.6 nm, which rounds to 226.
-97789|a|1 AND 2|Statement 2 is true: nearly all fission products have half-lives under 100 years (only a few, such as Tc-99 and I-129, are long-lived); 3 is false.
-97826|q|["the neutralino, the supersymmetric massive partner of the neutrino, is","the neutralino, a massive supersymmetric particle, is"]|The neutrino's partner is the sneutrino; neutralinos are mixtures of the partners of the neutral gauge and Higgs bosons.
-97842|q|["to the nearest kilogram meter per second","to the nearest kilogram meter squared per second"]|Angular momentum is measured in kg m^2/s.
-97864|doubt||The electroweak scale is usually set by the W and Z masses (about 80-91 GeV) or the 246 GeV Higgs vacuum value, not by the Higgs boson's rest energy.
-97920|rm||For r between a and 2a, B = μ0 J (r^2 - a^2)/(2r), which is neither linear nor constant, so no choice is right.
-97980|rm||Water's surface tension at 50 °C is about 68 mN/m, not 10; a "low and turbulent" flow is contradictory, and no law gives a minimum drop diameter of 1 mm from these data.
-99016|doubt||Count Rumford's cannon-boring work is what is usually credited with disproving caloric theory (Joule's later work finished it); Rumford should at least be accepted.
-== chunk 222
-99586|q|["least likely to be reduced by a decrease","least likely to be changed by a decrease"]|a decrease in radius or temperature also never reduces a semiconductor's resistance (it raises it); only melting point leaves it unchanged
-100052|q|["in which one of the following units?","in what unit?"]|no list of units is given
-100133|q|["two objects may NOT occupy the same space at the same time","two identical fermions may NOT occupy the same quantum state"]|the Pauli exclusion principle concerns identical fermions and quantum states, not objects in space
-100148|rm||two right choices: centrifugal force (fictitious) does not act on the ball any more than the normal force does
-100151|rm||two right choices: in equilibrium the object is not accelerating and is at constant velocity (the same condition)
-100166|doubt||key says rolling friction; the usual textbook answer for ideal pure rolling on a level surface with no other horizontal force is no friction (static friction is zero)
-100171|q|["rounded to the tenth","rounded to the hundredth"]|0.375 to the tenth is 0.4, which is not a choice; the keyed 0.38 is to the hundredth
-100201|q|["back together at x = 4 m","back together at x = 0.1 m"]|a circle of radius 0.05 m starting at x = 0 ends at x = 0.1 m, not 4 m
-100202|q|["in eV/C","in volts"]|eV/C is not the volt (1 eV/C is 1.6e-19 V), so the keyed 2.5 is only right in volts
-100202|a|2.5 V|stopping potential = (3.5 eV - 1 eV)/e = 2.5 V, not 2.5 eV/C
-100329|q|["1626-1695","1629-1695"]|Christiaan Huygens was born in 1629
-100355|rm||the beam rubs on both walls, so friction is 2 x 0.70 x 10000 N = 14000 N and the mass is about 1400 kg, which is not a choice (710 counts one wall only)
-100356|q|["on Yor'Rectum","on Yor'Ectum"]|the planet's name is given as Yor'Ectum and then changed to a different word
-100376|q|["traveled by the bullet is greater","traveled by the ball is greater"]|the question is about a ball, not a bullet
-100376|q|["less for the bullet on the Earth","less for the ball on the Earth"]|the question is about a ball, not a bullet
-100384|rm||with a 100 N force the man does 1500 cos(angle) J, so 0 degrees (the key) gives the most work, not the least; the crate's mass is missing, so no angle can be settled
-== chunk 223
-100412|q|["the force that the bed exerts","the friction force that the bed exerts"]|the bed's whole force on the crate also includes the upward normal force, so it points up and forward, not forward
-100455|doubt||white-light (supercontinuum and combined-colour) lasers exist, so "cannot be given off by a laser" is not strictly true of white
-100627|q|["are in a wave with a wavelength","are in a photon with a wavelength"]|hc/10 is the energy of one photon; a wave's energy is not fixed by its wavelength
-100657|q|["with a nonzero, constant acceleration","with a nonzero acceleration of constant magnitude"]|with a constant acceleration vector the speed also could never stay constant, making W right as well as Y
-100834|a|540|the latent heat of vaporization of water is about 540 cal/g (at its boiling point); 585 is the value near 20 C and should not be the main key
-100994|q|["with an initial velocity of 20.0 m/s","with an initial upward velocity of 20.0 m/s"]|the direction of the throw is missing; 70.4 m needs it straight up
-101113|doubt||a ball of density 13 in water over mercury floats on the mercury, so both Float and Stay in the middle describe it
-101231|q|["will occur before spontaneous emission.","will occur before spontaneous emission. What is this process called?"]|no question is asked
-101252|q|["earliest unit of dosage","earliest international unit of radiation dose"]|radiation is not mentioned, and units such as the Holzknecht unit (1902) came before the roentgen, which was the first international one
-101346|q|["negative of the work done by the system","negative of the work done on the system"]|in an isothermal ideal-gas process Q equals the work done by the system, so Q is the negative of the work done on it
-101346|q|["The work done by the system is equal to the change in Helmholtz free energy","The work done on the system is equal to the change in Helmholtz free energy"]|work done by the system is minus the change in Helmholtz free energy
-101497|q|["of a massless object on a spring","of an object on a massless spring"]|a massless object cannot oscillate; it is the spring that is taken as massless
-101645|q|["is a type of which simple machine","is which class of lever"]|as worded the choice Lever is also right
-101672|doubt||baroclinity measures how misaligned the pressure and density gradients of a stratified fluid are, not how strongly it is stratified (buoyancy frequency or Richardson number would do that)
-101695|q|["represents what type of compound simple-machine","represents which class of lever"]|a lever is not a compound machine, and as worded the choice Lever is also right
-101731|q|["types of gears, resemble","types of gears, which ones resemble"]|the sentence asks nothing as written
-101745|q|["represents what type of compound simple-machine","represents which class of lever"]|a lever is not a compound machine, and as worded the choice Lever is also right
-101821|q|["between its initial temperature and its ambient temperature","between its temperature and its ambient temperature"]|Newton's law of cooling uses the object's current temperature, not its initial one
 == chunk 224
 102078|doubt||With P V = 2nRT, isothermal pressure does change twice as fast at the same n, T and V (choice 2); choices 1 and 3 need Cv held fixed while Cp - Cv doubles, which the question does not say
 102115|rm||Angular momentum needs a reference point and the masses, neither given; your frame involves the stars' masses and Rigel's frame yours, so all four cannot be equal
@@ -931,32 +278,6 @@
 115224|doubt||the resistivity of copper is about 1.7 x 10^-8 ohm m, not 2 x 10^-9; the key follows the wrong figure
 115455|q|["acting on a 10 kilogram object.","acting on a 10 kilogram object initially at rest."]|without the starting speed the force cannot be found, which would make Z right
 115461|q|["In a circular orbit,","In circular motion at a fixed radius,"]|in a gravitational orbit doubled speed means a quarter the radius and 16 times the force
-== chunk 230
-115856|q|["scattering of free energy by radiant free-standing electrons","scattering of radiant energy by free electrons"]|the Compton effect is radiation scattering off free electrons; there is no free energy scattered by radiant electrons
-115878|q|["discovering the 4th quantum number and the Zeeman effect for quantum spin","discovering the 4th quantum number and explaining the anomalous Zeeman effect with quantum spin"]|the Zeeman effect was discovered by Zeeman in 1896; spin only explained its anomalous form
-115889|q|["2 m/s","2 rad/s"]|angular speed is in rad/s, not m/s
-115910|q|["modes of vibration","degrees of freedom"]|equipartition shares energy among all degrees of freedom (translation, rotation, vibration), not only vibration modes
-115919|q|["between two interfaces of a continuous fluid","between two layers of a continuous fluid"]|an interface cannot lie between two interfaces; Kelvin-Helmholtz forms between layers in shear
-115928|q|["in any isothermal change?","in any isothermal change of an ideal gas?"]|ΔU = 0 is not true of every isothermal change (a phase change has ΔU ≠ 0)
-115951|q|["magnetostriction, when the metal from the cathode oscillates","electrostriction, when the material between the plates vibrates"]|capacitor hum is electrostrictive or piezoelectric, not magnetostriction, so X was also a false statement beside the keyed Y
-116193|q|["in 1932, predicted","in 1920, predicted"]|Rutherford predicted the neutron in 1920; 1932 is when Chadwick found it
-116255|q|["How far did the ball travel?","How far did the ball travel after leaving the ramp?"]|the whole trip is 40 m of ramp plus 40 m of floor (80 m); the key counts only the floor
-116271|a|2, 3, AND 4|statement 4 is also true: caesium iodide is a standard gamma-ray scintillator; statement 1 is false (Samuel Curran invented the counter)
-116420|q|["To two significant figures,","Taking the speed of sound as 330 m/s, to two significant figures,"]|no speed of sound is given; the usual 340 or 343 m/s gives 680 or 690 m, and the key's 660 m needs 330 m/s
-116478|q|["inside an infinitely conducting sphere","inside an infinitely long conducting cylinder"]|a sphere has no charge per unit length and the statement goes on to call it a cylinder
-116582|q|["do on the book?","do on the buzzer?"]|the thing pushed is the buzzer; there is no book
-116705|doubt||the accepted answers read 400 and 000 Pa separately (apparently 400,000 Pa split at the comma); 400 Pa alone is wrong, since the modulus is 4 × 10^5 Pa
-116822|q|["diatomic helium gas","diatomic gas"]|helium is monatomic (ratio 5/3); the key 7/5 is for a diatomic gas
-116871|q|["makes a 60° angle with a uniform magnetic field","has a normal that makes a 60° angle with a uniform magnetic field"]|a surface at 60° to the field gives B = 4.6 T; the key 8 T needs the 60° to be between the field and the normal
-116951|q|["with its antiparticle, or if","with its antiparticle, and if"]|CP symmetry is the two operations together, not either one alone
-116973|q|["is defined to be equal to, where","is defined to be equal to a^2/(Lλ), where"]|the formula is missing from the definition
-117058|q|["assuming the speed changed only once in the two hours","assuming the speed changed at a constant rate over two hours"]|a single change of speed gives no 15 mph per hour acceleration; the key assumes a steady change over two hours
-117086|q|["which of the following forces takes place?","which of the following forces keeps the ball moving in a circle?"]|gravity also acts on a ball swung on a string, so W was right too
-117225|q|["direction of the uniform magnetic field","strength of the uniform magnetic field"]|the cyclotron frequency qB/m does not depend on the field's direction either, so Z was also right beside X
-== chunk 231
-125438|q|["from current-day nuclear reactors","from most older nuclear reactors"]|Generation III+ reactors (AP1000, EPR) are now in service, so they are themselves current-day reactors
-125500|q|["particle's wave function is","particle's position function is"]|a wave function does not give a particle's position or velocity; the question treats 2cos(10πt) as the position
-125505|q|["a capacitor with resistance q","a capacitor with reactance q"]|a capacitor's opposition is reactance; a resistance q would give an impedance of q
 == chunk 232
 6765|doubt||Ethylene generally inhibits lateral root formation, so statement 2 is doubtful although the key says all three; it does stimulate root hairs and reduce shoot elongation
 6766|q|["in anaerobic conditions","even in aerobic conditions"]|The Warburg effect is cancer cells favoring glycolysis even when oxygen is present
@@ -1107,6 +428,13 @@
 120760|q|["four physical theories","four fundamental forces"]|A theory of everything unifies the four fundamental forces; there are no 'four physical theories'
 120784|doubt||Two choices are right: the Mercalli Intensity Scale measures the intensity of earthquakes (Y) as well as their local damage (X)
 120806|doubt||Jupiter's oblateness is not proof of a rocky core; Juno gravity data point to a diffuse core whose make-up is not settled
+== chunk 245
+120847|doubt||Clumps of gas and dust in nebulae are Bok globules (key) but protostars (X) also fits the loose wording
+120850|doubt||Key is right in substance, but the expected answer is white dwarfs (the limit is the maximum white dwarf mass); 'white dwarf' should be accepted
+121003|doubt||A reddish halo also appears when violet light is in focus, so X is as defensible as W
+121036|doubt||Aquarius (X) is also visible on summer nights in the Northern Hemisphere, so two choices can be right
+121081|q|["just outside Pluto's orbit","just outside Neptune's orbit"]|The Kuiper belt begins just beyond Neptune's orbit and Pluto lies inside it
+121127|q|["decrease or increase of an x-ray","decrease or increase in energy of an x-ray"]|The words 'in energy' are missing; a photon itself does not decrease or increase
 == chunk 246
 121174|doubt||Choice Y (warm air on top of cold air) is also true of a stationary front, whose frontal surface slopes with warm air over the cold wedge; the key W (parallel) refers to the winds or flow along the front
 121197|q|["What is the name of the the climate classification system?","What is the name of the most widely used climate classification system?"]|Several climate classification systems exist, so as written the question does not say which one is meant
@@ -1117,6 +445,18 @@
 121334|q|["stratified glacial till","stratified glacial drift"]|Till is by definition unstratified; kames are made of stratified drift
 121385|doubt||Barchanoid ridges are the form between barchan and transverse dunes; the form linking barchan and longitudinal dunes is usually given as the seif
 121448|doubt||A stream's gradient does not by itself lower its discharge (textbook view: velocity rises, discharge unchanged, choice X); Decreases only reflects the downstream trend
+== chunk 247
+121519|q|["the Precambrian period comprises","the Precambrian comprises"]|The Precambrian is not a period; it is a span of several eons
+121530|q|["The warmest the atmosphere gets above the troposphere is at what height","The warmest the atmosphere gets between the troposphere and the thermosphere is at what height"]|The thermosphere gets far hotter than the stratopause, so the statement as written is false
+121537|q|["open ends facing upward","open ends facing upwind"]|A parabolic dune's open side faces into the wind, not upward
+121589|a|About 7.3 m/s|Depth 10 m on a 35 m wavelength is intermediate, not shallow: c = sqrt((gL/2pi) tanh(2pi d/L)) = sqrt(55.7 x 0.946) = 7.3 m/s; sqrt(gd) = 10 m/s does not apply
+121651|doubt||The mantle without the asthenosphere also includes the rigid uppermost mantle of the lithosphere, so it is not just the mesosphere
+121663|doubt||Shallow-focus earthquakes are usually defined as less than 70 km deep (USGS), which matches neither 60 nor 80 km exactly
+121707|q|["at the south pole","near Antarctica"]|The South Pole is on the Antarctic continent; the densest water forms in the seas around Antarctica
+121710|q|["96% of all life on Earth perish","up to 96% of all marine species perish"]|The 96 percent figure is for marine species, not all life on Earth
+121737|q|["heavy snow for at least 3 hours","falling or blowing snow for at least 3 hours"]|The National Weather Service does not require heavy snow, so choice Z was also a right answer
+121780|q|["What time of composition","What type of composition"]|Time is a slip for type and leaves the question garbled
+121803|q|["Who was the first to realize that Earth had a core composed of different materials than in the mantle?","Who was the first to work out the depth of the boundary between Earth's mantle and its core of different material?"]|Richard Oldham showed Earth has a distinct core in 1906, before Gutenberg, who determined its depth
 == chunk 248
 121864|doubt||The measured age of Earth is 4.54 +/- 0.05 billion years, which to two significant figures is 4.5 billion, not the keyed 4.6 (the older textbook figure); 4.5 should at least be accepted
 121994|doubt||The largest upwelling zone by area and volume is the Southern Ocean around Antarctica (choice X); Peru is the best-known and most productive coastal upwelling
@@ -1124,6 +464,16 @@
 122085|doubt||At high latitudes (cold water) salinity also controls density more than temperature, as question 122084 keys; the key here (nearshore and semienclosed bays) would reject near the poles
 122259|q|["Identify the planet that each of the following space missions","Identify the planet whose system each of the following space missions"]|Huygens was designed to explore Titan, a moon of Saturn, not a planet
 125931|q|["of the water surrounding a typical black smoker hydrothermal vent","of the fluid coming out of a typical black smoker hydrothermal vent"]|The seawater around a vent is near pH 8; the value about 2.8 belongs to the vent fluid itself
+== chunk 249
+126302|q|["2000 trial of releasing over 8500 kg of iron","1999 trial of releasing over 8500 kg of iron sulfate"]|SOIREE was carried out in February 1999, and the roughly 8,660 kg released was iron sulfate (under 2,000 kg of iron)
+6787|q|["could be the greatest GCD of","could be the GCD of"]|The wording is broken: the key 4 counts the possible GCDs (1, 2, 5, 10); the greatest GCD is just 10
+6839|a|10|abc = a+b+c+2 has the positive solutions (1,2,5) in 6 orders, (1,3,3) in 3 and (2,2,2) once: 10 ordered solutions (3 only counts unordered sets)
+6972|a|19|Sums of nickels, dimes and quarters under a dollar give every multiple of 5 from 5 to 95, which is 19 values (20 would count 0 cents, made with no coins)
+24789|q|["(2, 3)","(2, 11)"]|At x = 2 the curve y = x^3+x^2+x-3 has y = 11, so (2, 3) is not on it; the key 17 is the slope at x = 2
+34129|q|["[a,b] (the open interval from a to b)","(a,b) (the open interval from a to b)"]|[a,b] is the notation for the closed interval, not the open one
+34157|a|5|The third pile from the bottom is 1,7,2,8,3,9,..., since the first-pile sheet goes down first; paper 9 has 1,7,2,8,3 below it
+34340|doubt||A nine-pointed star is not unique: {9/4} has tip angles of 20 degrees but {9/3} has acute tip angles of 60 degrees
+34370|q|["ABCD with lengths AB = 6 and BC = 8.","ABCD."]|With AB = 6 and BC = 8 no point has AP = 2CP and DP = 3BP (the two loci do not meet); the ratio 2√2/3 does not depend on the side lengths
 == chunk 250
 34469|q|["sin θ = √2/2","sin θ = 1/2"]|sin θ = √2/2 forces cot θ = ±1, so it cannot go with cot θ = -√3; sin θ = 1/2 gives 150°, still the second quadrant
 34489|rm||A regular 100-pointed star is not one shape: the tip angle is π(100−2k)/100 for the {100/k} star, so it has no single value, and none of those equals the key π/100 (the sharpest gives π/50)
@@ -1131,6 +481,15 @@
 34568|q|["is filled such that","is filled with the integers 1 to 8 such that"]|without saying which numbers go in the grid there are infinitely many grids; with 1 to 8 there are 14
 34612|a|cos x cot x|csc x − sin x = (1 − sin² x)/sin x = cos² x/sin x = cos x cot x, not cot x
 34751|rm||Two right choices: a triangle that can be superimposed on its mirror image is isosceles (X) and is by definition achiral (Y)
+== chunk 251
+96084|q|["which only contains one surface","which has only one side"]|a sphere or a torus also consists of one surface; the Möbius strip is marked out by having one side
+120099|q|["two consecutive even integers","two consecutive positive even integers"]|-80 and -78 also multiply to 6240, so the sum could be -158 as well as 158
+120100|q|["two consecutive integers","two consecutive positive integers"]|-1005 and -1004 also have squares differing by 2009, giving -1005 as a second answer
+120141|q|["The roots of a quadratic has","The roots of a quadratic with real coefficients has"]|without real coefficients the other root can be any number
+120185|q|["x^2 + bx + c is","x^2 + bx + c, where b and c are real, is"]|without real b and c the other root, and so (b, c), is not determined
+120219|doubt||Choosing no side gives the key 6; if Tom has to pick at least one side the count is 5, which is also a choice (W)
+120252|q|["two consecutive positive integers","two positive integers"]|consecutive integers cannot differ by 40% (that would make them 2.5 and 3.5); the ratio of sum to average is 2 for any two numbers
+120318|q|["The mean of set Y is 10","The mean of set Y, independent of X, is 10"]|the standard deviation of X + 2Y is 17 only if X and Y are independent, which is not said
 == chunk 252
 120324|doubt||December 25, 2048 is really a Friday and May 23, 2048 a Saturday; the key Tuesday follows only from the question's false 'Monday' premise
 120386|q|["regular Archimedean solids","Archimedean solids"]|Archimedean solids are not regular (they are semiregular)
@@ -1141,9 +500,31 @@
 6815|q|["A force of 3N is applied,","A force of 3N is applied to the 2kg block,"]|without saying which block is pushed the contact force could be 1 N or 2 N; the key 1 means the 2 kg block
 6850|q|["according to the equation: 5t^2 + 3t","with its position t, in meters, according to the equation: 5t^2 + 3t"]|force is the derivative of potential energy with respect to position; t is never said to be a position, and if it is time the force cannot be found
 6851|q|["the path the electron follows","the path the particle follows"]|the particle has a mass of 10 micrograms; it is not an electron
+== chunk 253
+24464|doubt||diffraction at the slits (Z), which modulates the intensity of the fringes, is the standard difference between Young's simple prediction and what is seen; the key's parallel-ray approximation (Y) is negligible for a distant screen
+24686|q|["A sled has a mass of 5 kg.","A sled on frictionless level ground has a mass of 5 kg."]|with friction the person does positive work at constant speed; the key 0 needs a frictionless level surface
+24714|doubt||a reversible process passes only through equilibrium states, so 'reversible' does not fit a system that is not in equilibrium
+24724|doubt||the strong force's quark potential also rises monotonically with distance, and the electromagnetic potential rises only between unlike charges, so the key 'gravity and electromagnetism' is questionable
+24927|q|["any spherical distribution of charge is equal","any spherically symmetric distribution of charge is, outside it, equal"]|statement 1 is in the key as true but is false for a non-symmetric distribution and inside the charge
+30172|rm||the rate of helium leaking through the glass cannot be found without the glass's permeability, which is not given
+34112|a|1.9 m (2 m with g = 10)|a 2 s flight from the bottom of the 3 m window and back gives 1 s up, so an apex of 4.9 m, 1.9 m above the window; the key 0.2 m needs the jar still rising at the window's top after 1 s, which free fall cannot do over only 3 m
+34137|q|["what is the energy stored in the magnetic field","what is the energy stored per unit volume in the magnetic field"]|no volume or length is given; 200 mu_0 is the energy density
+34389|q|["rolling without spinning","rolling without slipping"]|rolling without spinning is a contradiction; the key 2v is for rolling without slipping
+34403|q|["by 5 degrees","by a small angle"]|this electron freezing on heating was seen in twisted graphene near the magic angle of about 1.1 degrees, not 5 degrees
+34416|q|["Maxwell’s laws can be treated as being governed","Plasmas can be treated as being governed"]|the choice says Maxwell's laws are governed by Maxwell's laws; it means plasmas
+34427|rm||the key 9 × 10^8 W turns the whole plutonium mass into energy (E = mc^2); fission releases only about 0.1 percent of it (about 8 × 10^5 W), and no energy per kilogram is given
+34658|q|["cross product of force and radius","cross product of radius and force"]|torque is r × F; F × r has the opposite direction, yet statement 1 is in the key as true
+34761|doubt||most of the fuel is uranium-238, which neutron capture turns into unstable uranium-239, so U-236 is not the only answer
+34817|q|["A 0.2-meter cubed block","A 0.2 cubic meter block"]|a cube 0.2 m on a side has volume 0.008 m^3 and would give 0.0032, which is not a choice; the key 0.08 needs a volume of 0.2 m^3
+93311|doubt||a liquid crystal display works by a liquid crystal, so counting it as a solid-state device (key includes IV) is doubtful
 == chunk 254
 93368|doubt||The force the ground applies must also hold up the mosquito's weight: m(v^2/2d + g) = 5e-5 x (160 + 10) = 0.0085 N; the key 0.008 N is only the net stopping force
 93607|doubt||A collimated beam through a converging lens can only change intensity by converging, which changes the direction of its rays, so IV and V change together; the key says V only
+== chunk 255
+93706|q|["It equals the line integral of the dot product","It equals the negative line integral of the dot product"]|The potential difference is minus the line integral of E dot dl, so without the minus sign choice Y is also not true
+93807|q|["From 1903 to 1913","From 1909 to 1913"]|Millikan's oil-drop experiments began in 1909, not 1903
+93953|q|["independently discovered self-induction","independently discovered mutual induction"]|Henry is credited with discovering self-induction; the discovery he lost priority on (to Faraday) was mutual induction
+93954|q|["credited with the discovery of self-induction","credited with the discovery of mutual induction"]|Henry is credited with self-induction; Faraday published first on mutual induction
 == chunk 256
 93976|q|["in 1934","in the early 1930s"]|Lawrence and Livingston built the cyclotron in 1930-31 (Lawrence conceived it in 1929); 1934 is only the year the patent was granted
 94018|q|["placed behind the focus","placed farther from the mirror than the focus"]|'behind the focus' reads as between the focus and the mirror, which gives a virtual erect image (Z); the key means beyond the focus
@@ -1152,6 +533,9 @@
 94207|rm||two right choices: in a two-stroke engine exhaust and intake also happen together (scavenging), so Y is true as well as W
 94244|doubt||'pressed against the walls, what force is he experiencing' (following a Coriolis question in the rotating frame) is most naturally answered centrifugal force, which the key does not take; the key's normal/centripetal force is the inertial-frame view
 94252|q|["initially moving in parallel directions","initially moving in parallel directions at the same speed"]|r = mv/qB depends on the speeds, which are not given; with equal speeds F's radius is larger (Y)
+== chunk 257
+94353|q|["are used to observe","were used to observe"]|out of date: the Sudbury Neutrino Observatory stopped taking data in 2006 and its heavy water was removed
+94443|doubt||the Nicol prism (1828) is often called the first polarizing prism, but the Rochon (1783) and Wollaston (early 1800s) prisms are older polarizing prisms
 == chunk 258
 94640|q|["which fundamental SI units","which SI units"]|the newton in the keyed choice N/Am is a derived unit, not a fundamental one
 94668|rm||shear modulus and rigidity modulus are the same quantity, so X and Z are both right
@@ -1161,12 +545,581 @@
 94815|doubt||sources differ on a tri-color LED: often two dies (red and green mixing a third color), but also described as three
 94852|doubt||a refrigerator's COP is heat drawn from the cold space over work, which both W (heat taken in) and X (heat taken out) can describe
 94868|q|["flux through a surface","flux through a closed surface"]|only the flux through a closed surface is proportional to the enclosed charge
+== chunk 259
+94898|q|["uses many interferometers","uses large interferometers"]|LIGO has only two observatories, not many interferometers
+94909|doubt||a uniform sphere of 360π C cannot have a potential of 10 V (it varies and is vastly larger); the key only follows from taking U = QV/2
+94914|doubt||the interval between an event inside a light cone and one outside it is not determined (space-like only if the cone is the other event's apex), and the wording does not say that
+94922|doubt||group velocity (W) can also exceed c, in anomalous dispersion, so phase velocity is not the only right choice
+95366|q|["in an insulating cylindrical container","in a cylindrical container"]|an insulated gas cannot be compressed isothermally, since heat has to leave it
+95515|q|["detected by LIGO in February of 2016","announced by LIGO in February of 2016"]|the waves were detected in September 2015 and announced in February 2016
 == chunk 260
 119225|q|["for his discovery of","for his explanation of"]|Einstein did not discover the photoelectric effect (Hertz observed it first); Einstein explained it
 119676|a|kg m^2/s^2|The question asks for SI base units; the newton is not a base unit, kg m^2/s^2 is
 119692|q|["at constant velocity 1 m/s","at constant speed 1 m/s"]|An object moving in a circle cannot have constant velocity
 119698|a|82|Bismuth (83) is now known to be radioactive, so every element above 82 (lead) is unstable
+== chunk 261
+119784|rm||A current in a ring makes a dipole field, which is also poloidal, so both X (dipole) and Y (poloidal) are right
+119826|q|["slides down an inclined plane","slides from rest down an inclined plane"]|Without the block starting from rest the friction force and power cannot be found
+119895|a|Specific heat capacity|Dulong-Petit gives molar heat capacity 3R for any solid without needing the molar mass; the molar mass is needed to get the specific heat per unit mass (3R/M)
+120020|q|["elektros","elektron"]|The Greek word for amber is elektron
+120026|doubt||A car going down a slope with vertical acceleration 5 also has an unstated horizontal acceleration that changes the effective g; the key T*2 assumes there is none
+120053|q|["the light passing by quasars appear to bend","the light from quasars appears to bend"]|The quasar is the source; its light is bent by foreground galaxies, not light passing by quasars
+120056|q|["gravity wave","gravitational wave"]|A gravity wave is a fluid wave such as an ocean wave; the key (speed of light) is for a gravitational wave
 == chunk 262
 120070|q|["radius of 3,","radius of 3 m,"]|the radius has no unit
 122114|q|["Torricelli invented this instrument","Torricelli invented this kind of barometer"]|as asked, both W (Barometer) and Z (Mercury Barometer) are right
 120084|doubt||W is keyed, but Z (low-frequency phonons) is also arguably right: sound is carried by low-frequency, long-wavelength acoustic phonons
+== chunk 263
+74122|q|["by likelihood of rapid evolution","by increasing likelihood of rapid evolution"]|no direction is given; the key (dsDNA, ssDNA, ssRNA) is the increasing order
+74130|q|["with two hydrogen bond donors","with at least two hydrogen bond donors"]|arginine's side chain has five donor hydrogens (on three nitrogens), not two
+74157|q|["are highly venomous","are highly toxic"]|pufferfish are poisonous, not venomous
+74176|q|["olfactory cells synapse with the orbitofrontal cortex instead of","olfactory signals can reach the cortex without first relaying through"]|olfactory receptor cells synapse in the olfactory bulb, not in the orbitofrontal cortex
+74189|q|["a methyltransferase, and","a demethylase, and"]|a methyltransferase does not turn 5-methylcytosine into cytosine; removing the methyl is demethylation (key Y)
+74214|doubt||key W (ocean floor): water absorbs far-red light within the top few metres, so the deep floor has none; chlorophyll f organisms live in shallow or shaded far-red-rich places, so no choice is clearly right
+74220|doubt||acidification does not dissolve silica shells, so the stem is wrong about silica and Y (radiolarians) is arguably as unaffected as the keyed Z
+74226|doubt||key Z (resists compression) points clearly to tubulin, while Y (resists tension) fits both actin and intermediate filaments, so Y looks like the less identifying clue
+74264|a|2 and 4|beta-mercaptoethanol does not stop PCR: Taq polymerase has no cysteines or disulfide bonds, and BME is used in some PCR buffers; EDTA chelates Mg2+ and urea denatures the enzyme
+74267|q|["Kinetoplastid","Kinetoplast"]|the organelle is the kinetoplast; kinetoplastids are the organisms
+74335|a|1, 2, 3|anomers are a special case of epimers (they differ at one stereocentre, C1), so alpha and beta glucose are anomers, epimers and diastereomers
+74340|q|["the most common brain tumor","the most common malignant primary brain tumor"]|metastases and meningiomas are more common brain tumors than glioblastoma
+74353|q|["For the common breadmold","For the red breadmold"]|the common bread mold is Rhizopus, not Neurospora, so Z would also be incorrect; Neurospora is the red bread mold
+74360|q|["joint-like leaflets","joint-like thickenings"]|pulvini are swellings at the base of leaves or leaflets, not leaflets
+74367|doubt||key 3 only, but statement 2 is arguably true too: electrical synapses readily pass graded potentials
+74379|q|["Atrial Block","Atrioventricular Block"]|several P waves per QRS is a sign of AV block, not of an atrial block
+== chunk 264
+74402|q|["parts of the meristematic zone in the root","parts of the root tip"]|The root cap is not part of the meristematic zone.
+74415|rm||Two right choices: an ESS need not be able to invade when rare (it only has to resist invasion), so W is not a requirement either, besides Y.
+74439|q|["make AV node cells less excitable","make AV node cells slower to conduct impulses"]|A change in excitability is bathmotropic (Z); the keyed dromotropic is a change in conduction speed.
+74440|q|["four lung capacities","four lung volumes"]|Inspiratory reserve, expiratory reserve, tidal and residual volume are lung volumes, not capacities.
+74443|q|["receptors within alveoli","receptors within the lungs"]|Hering-Breuer stretch receptors lie in the smooth muscle of the airways, not in the alveoli.
+74444|doubt||Key is All, but lymphocytes come from mesoderm and thymic epithelium from endoderm; ectoderm origin of thymic epithelium is an abandoned view (neural crest gives only some thymic stroma).
+74489|q|["choroidal neovascularization","retinal neovascularization"]|Diabetic retinopathy causes new vessels in the retina; choroidal neovascularization belongs to macular degeneration.
+117782|doubt||Adult swordfish lack teeth, but references also say the lateral line is lost with growth, so Y may be right too.
+117784|q|["consume plastic in the ocean","consume PET plastic"]|Ideonella sakaiensis was found at a bottle recycling site in Japan, not in the ocean.
+117887|a|Y|A square mile is 2.6 million square metres; 100,000 tons a year would be about 38 kg per square metre, far above reef calcium carbonate accumulation (about 10 kg at the very most); 4000 to 7000 tons is about 1.5 to 2.7 kg.
+117915|q|["How many appendages does a decapod have?","How many thoracic legs does a decapod have?"]|Decapods have many more than 10 appendages (antennae, mouthparts, swimmerets); 10 is the number of thoracic legs.
+117960|q|["What are the two taxonomic superfamilies of nudibranchs?","What are the two main groups of nudibranchs?"]|Nudibranchs contain many superfamilies, not two.
+43796|a|OSMIUM|Haber's own high-pressure catalysts were osmium (and uranium); the iron catalyst was found by Alwin Mittasch at BASF.
+== chunk 265
+43827|q|["coexist with t in","coexist with it in"]|"t" is a broken word; the ligand meant is TEPA.
+43828|q|["Gibbs free energy minus work","Gibbs free energy minus the product of pressure and volume"]|"Gibbs free energy minus work" defines nothing; A = G - PV is the keyed Helmholtz energy.
+43891|a|W|NH3 only complexes Ag+ (Ag(NH3)2+), pulling AgCl into solution, so the solubility rises steadily; there is no initial decrease.
+43891|q|["solubility of Ag in AgCl","solubility of AgCl"]|"Solubility of Ag in AgCl" is broken; the salt's solubility is meant.
+43892|rm||Two right choices: a pipette holding water dilutes the NaOH (Y), so more volume is used and the molar mass comes out low, just as with overshooting (Z).
+43898|q|["box of length, what","box of length L, what"]|The symbol for the length is missing.
+43901|q|["Primary Alkyl Chlorides do not make","Primary Alkyl Chlorides do not form complexes with AlCl3"]|Choice Z is cut off mid-sentence; the completion is a false statement, so X stays the only answer.
+43910|a|3|10 pi electrons fill the levels with 0, 1 and 2 nodal planes, so the LUMO pair has 3 nodal planes perpendicular to the ring (4 counting the ring plane), not 6.
+43946|q|["with Sodium periodate,","with sodium periodate and catalytic osmium tetroxide,"]|Periodate alone does not cleave an alkene; it needs OsO4 (Lemieux-Johnson).
+43953|rm||No right choice: aluminium tri-tert-butoxide is itself a well-known dimer, like the other three.
+43958|rm||Choices X and Y say the same thing (three orbitals down 2/5, two up 3/5), so both are right.
+43964|rm||Solvolysis of 2-bromo-2-methylpentane gives an achiral ether and LiAlH4 reduction a racemate, so both have no enantiomeric excess, and the cyanide reaction's depends on an unstated starting enantiomer.
+43985|q|["since the neighboring p orbitals will donate electron density","since the neighboring sigma bonds will donate electron density"]|Hyperconjugation is donation from adjacent C-H or C-C sigma bonds, not from neighboring p orbitals.
+43988|doubt||CO2 melts at -57 C only above 5 atm and SO2 at -72 C, so by melting point the order is SO2, CO2, SiO2; the key uses CO2's 1 atm sublimation point.
+44013|doubt||Neutron radiation is often ranked as more penetrating than gamma, so Z is arguably right.
+44016|rm||An efficiency of 102% means more work out than heat in, which breaks the first law (X) as well as the second (Y).
+44073|doubt||The usual textbook explanation is oxygen's higher electronegativity (W); the keyed lack of hybridization (Y) is the Drago's rule view.
+87780|q|["extrinsic conductors","extrinsic semiconductors"]|Doping turns intrinsic semiconductors into extrinsic semiconductors.
+== chunk 266
+87817|q|["2) Staggered","2) Anti"]|gauche is itself a staggered conformation, so the three listed are not distinct; anti is meant
+87845|doubt||Both methanol/ethanol and butanol/pentanol are near ideal, and by likeness of the two molecules Z (butanol and pentanol) is arguably closer than the keyed W
+87847|doubt||Key puts hydride above amide, but by conjugate-acid pKa (H2 about 35, NH3 about 38) amide is the stronger base, giving 1, 3, 2
+87868|doubt||Boric acid is usually taught as monoprotic (a Lewis acid), so Z differs from the triprotic acids as much as the keyed W (tetraprotic) does
+87875|q|["X) Copper and","X) Copper(II) ions and"]|copper metal with dilute ammonia gives no precipitate either, making X right as well as W
+87880|q|["Boron Trifluoride","Borane"]|boron trifluoride does not dimerize; borane does (to diborane)
+87884|doubt||After one electron is promoted, whether the LUMO falls (to the half-emptied old HOMO) or rises depends on the convention used for singly occupied orbitals
+87885|doubt||Measured angles (H2Te 90.3, SbH3 91.7; H2Se 90.6, AsH3 91.8) do not show Z as the closest pair
+87894|doubt||6-membered rings are generally called the most common in organic compounds, giving 1, 2, 3; key 1, 3, 2 holds only for rate of ring closure
+87899|q|["3) Cobalt Tetrachloride","3) Tetrachlorocobaltate(II)"]|cobalt tetrachloride names a neutral CoCl4; the key needs the 2- complex ion
+87907|doubt||Decarboxylative condensations release CO2, so all three can be argued against the key 1, 3
+87913|a|X|Adding and subtracting potentials rests on state-function behaviour (path independence); being intensive does not make a quantity additive
+87924|q|["by likelihood that they will form","by increasing likelihood that they will form"]|the direction of the order is not stated, and the key runs from least to most likely
+87974|q|["the nitrate ion undergoes an elimination reaction","nitric acid undergoes an elimination reaction"]|the nitronium ion comes from protonated nitric acid losing water, not from nitrate
+87987|rm||Antiperiplanar is a kind of periplanar, which is itself a (nearly) coplanar arrangement, so the three cannot be ranked against each other
+87993|q|["different energy levels are present in benzene","different pi molecular orbital energy levels are present in benzene"]|benzene has many more than four energy levels; four is the count of pi levels
+88029|doubt||Extrinsic defects overlap with point and extended defects (impurity atoms are point defects), so the three are not a clean ranking
+88048|q|["iodide reacts with thiosulfate to produce iodine","iodine reacts with thiosulfate to produce iodide"]|the reaction is stated backwards: iodine oxidizes thiosulfate to tetrathionate and becomes iodide
+88050|q|["types of transition states which will be observed in the Birch reduction: 1) radical transition state; 2) anion transition state; 3) radical anion transition state","types of intermediates which will be observed in the Birch reduction: 1) radical intermediate; 2) anion intermediate; 3) radical anion intermediate"]|these species are intermediates, not transition states, and transition states are not observed
+88078|q|["one is blue and one is purple","one is red and one is violet"]|the two isomers are red ([Co(NH3)5SO4]Br) and violet ([Co(NH3)5Br]SO4); neither is blue
+88081|doubt||HCl ionizes far more in water than in glacial acetic acid; the key Z holds only if the acidity of the solution (proton activity) is meant
+88101|q|["the induced magnetic field increases the circulation of π electrons creating an induced, local magnetic field","the applied magnetic field increases the circulation of π electrons creating an induced, local magnetic field"]|it is the applied field that drives the ring current, not the induced one
+== chunk 267
+88128|doubt||Thermal [2+2] is symmetry forbidden, but "electronic transitions allowed or forbidden" has no clear meaning for a thermal cycloaddition, so X and Z are hard to tell apart
+88152|doubt||1,3-dioxane is thermodynamically more stable than 1,4-dioxane (heat of formation about -340 against -315 kJ/mol), giving 1, 3, 2; key 1, 2, 3 holds only for chemical inertness (the acetal hydrolyzes in acid)
+88184|doubt||Reported H-N-H angles of ammonia, hydrazine and hydroxylamine all lie within about a degree or so and sources differ, so the order 2, 3, 1 is not settled
+88191|doubt||Serine is the nucleophile in far more catalytic triads than cysteine (order 3, 1, 2); key 3, 2, 1 holds only for intrinsic nucleophilicity
+117466|q|["variability in salinity varies","salinity varies"]|broken wording
+117505|q|["give their concrete strength","give their marine concrete strength"]|seawater was the fluid in Roman marine concrete, not in Roman concrete generally
+117545|a|4184 (about 4200) joules per kilogram per degree Celsius|The specific heat of pure water is about 4184 J/(kg C); 4000 is the figure for seawater or a one-figure rounding the question does not ask for
+117630|q|["launched in 1962","launched in 1959"]|NS Savannah was launched in July 1959; 1962 is when it entered service
+117722|q|["named after a pioneering astronaut","named after a pioneering woman astronaut"]|R/V Neil Armstrong was also launched in 2014, so two ships fit
+117805|q|["actual concentration is 10.3 moles per kilogram and the effective concentration is 9.3 moles per kilogram","actual concentration is 10.3 millimoles per kilogram and the effective concentration is 9.3 millimoles per kilogram"]|seawater holds about 10 millimoles of calcium per kilogram, not 10 moles
+117863|q|["Y) Exothermic and may be spontaneous","Y) Exergonic and spontaneous"]|a negative delta G means exergonic and spontaneous; it does not show the reaction is exothermic
+117881|doubt||None of the listed wave models was developed by the Navy (WAM came from an international research group), though the Navy ran WAM
+117911|q|["how many nautical miles?","how many nautical miles per hour?"]|a knot is a speed, so it cannot equal a distance
+117943|q|["late 1700's","mid 1700's"]|Harrison's marine chronometer dates from the 1730s to 1761
+117457|q|["estuary in North America","estuary in the United States"]|Chesapeake Bay is the largest estuary in the United States; the St. Lawrence estuary in North America is larger
+== chunk 268
+117854|q|["1 to 5 ppm.","1 to 5 ppt."]|salinity of 1 to 5 ppm is essentially fresh water; estuarine salinity is in parts per thousand
+117854|q|["5 to 15 ppm.","5 to 15 ppt."]|same unit slip
+117854|q|["15 to 25 ppm.","15 to 25 ppt."]|same unit slip
+117854|q|["25 to 35 ppm.","25 to 35 ppt."]|same unit slip
+117855|q|["What type of plate is the San Andreas fault?","What type of plate boundary is the San Andreas fault?"]|a fault is not a plate
+117874|q|["type of marine phytoplankton","type of marine plankton"]|radiolarians are not phytoplankton, so as worded Z is also right; with plankton only dinoflagellates fits
+117885|q|["second largest reservoir, by volume,","second largest reservoir of water, by volume,"]|the question never says it means water
+117836|rm||hypsometric and hypsographic are synonyms, so X (Hypsometric diagram) is as right as W (Hypsographic curve)
+117929|doubt||an ice age alternates glacial and interglacial periods; the key's stadials and interstadials are shorter phases, and glacial/interglacial is not accepted
+117777|doubt||key 340 rests on the 2016 Herodotus Basin claim; the usual figure is about 180 million years (170 is offered, and question 117993 keys 180)
+117760|doubt||the accepted answers frost wedging and ice wedging are rock weathering processes and do not alter seawater salinity
+71616|q|["It took hundreds of years for a general quadratic formula to develop, and was only discovered after the introduction of what type of roots","A general quadratic formula gives the roots of every quadratic only if one allows what type of roots"]|false history: the general quadratic formula was known long before complex numbers (Brahmagupta, 7th century)
+== chunk 269
+71752|q|["Tanimaya-Shimura","Taniyama-Shimura"]|the conjecture's name is misspelled
+71754|q|["needed to color a graph such that","needed to color a planar graph such that"]|no fixed bound exists for graphs in general; the theorem is about planar graphs
+71795|q|["about a hidden number n,","about a hidden number n less than 20,"]|as written X can also be the false one (n = 20 has 6 divisors, is 4 mod 8 and is 16 + 4); below 20 only Z fits, with n = 12
+71810|q|["f(x) = x^3+y^3-3xy","f(x, y) = x^3+y^3-3xy"]|a function of two variables written as f(x)
+71856|q|["where a, b, c, are nonnegative integers","where a, b, c, are positive real numbers"]|nonnegative values allow degenerate triangles and the substitution is not limited to integers
+71925|a|Bolzano-Weierstrass theorem (also accept Heine-Borel)|sequential compactness iff closed and bounded in R^n is the Bolzano-Weierstrass theorem; Heine-Borel is the open-cover version
+71942|doubt||the accepted answer GENUS is wrong: 2 and 0 are the Euler characteristics of the sphere and torus, whose genera are 0 and 1
+71952|q|["for nonzero a","for positive a"]|for negative a the usual one-sided Laplace transform is 0, not an exponential
+== chunk 270
+117935|doubt||the key says sound speed increases with pressure, but in a gas at constant temperature pressure has no effect on it (v = sqrt(gamma R T / M)); the medium is not stated
+== chunk 271
+56309|q|["In photosynthesis II","In photosystem II"]|there is no "photosynthesis II"; the light step meant is in photosystem II
+56458|a|DEOXYRIBOSE SUGARS|DNA's sugar is deoxyribose, not ribose; phosphates link to the deoxyribose sugars
+56525|a|NEUTROPHIL; BASOPHIL; MACROPHAGE|macrophages are white blood cells (leukocytes) that differentiate from monocytes; only the melanocyte is not one
+56683|q|["phosphodiesterase bonds","phosphodiester bonds"]|the bonds are phosphodiester bonds (phosphodiesterase is an enzyme that breaks them); as written choice Y reads as untrue
+56743|rm||a competitive inhibitor changes both the slope and the horizontal-axis intercept of a double reciprocal plot, so neither "slope only" (the key) nor "horizontal intercept only" is right
+56826|a|-55|the usual textbook threshold of a neuron is about -55 mV (-50 to -55); -45 is not the typical value and -55 falls outside the accepted range
+56839|q|["for over 100 years","for about 100 years"]|coelacanth fossils were first described in 1839 and the living fish was found in 1938, 99 years later
+57146|rm||W (X-linked recessive, heterozygous brown mothers) and Y (autosomal recessive) predict exactly the same result, half of each sex brown; equal ratios give no reason to prefer X-linkage
+57193|q|["NOT effective?","slow to work?"]|breathing oxygen through a mask is the standard, effective treatment for carbon monoxide poisoning
+57262|rm||two right choices: toads (anurans) have a vomeronasal organ as well as garter snakes
+57286|q|["over 50,000 known invasive species","about 50,000 known non-native species"]|the 50,000 figure counts non-native species; only a few thousand are invasive
+56185|doubt||Pasteur attenuated the rabies virus by drying the spinal cords of infected rabbits; serial passage through rabbits made it more virulent (fixed), though Y is the closest choice
+56983|doubt||air sacs are usually listed as a flight adaptation in birds along with the keeled sternum, hollow bones and fused hand bones, so no choice is clearly not one
+57034|doubt||the idea that rictal bristles act as insect nets has been largely rejected by experiments; they are thought to protect the eyes and face or to sense touch (X may be better)
+57056|doubt||W (fewer endemic species) is also commonly stated of the Arctic compared with the Antarctic, so there may be two right choices
+57256|doubt||terminal and respiratory bronchioles are lined by simple cuboidal epithelium, so bronchioles (2) arguably belongs with 1 and 3
+== chunk 272
+57529|q|["Which of the following is the only duck in North America that specializes in eating fish?","Which of the following ducks in North America specializes in eating fish?"]|Red-breasted and hooded mergansers are also fish-eating ducks, so the common merganser is not the only one
+57585|q|["the articulation of the tibia, the fibula, and the femur","the articulation of the tibia and the femur"]|the fibula does not articulate with the femur and is not part of the knee joint
+57720|rm||male sharks have a cloaca too, so both W (female bird) and X (male shark) are right
+57845|q|["type of lung cancer specifically associated with asbestosis","type of cancer of the lining around the lungs specifically associated with asbestos"]|mesothelioma is a cancer of the pleura, not a lung cancer, and is tied to asbestos exposure rather than to the disease asbestosis
+57857|rm||all four pairings are true, including Y (transposons do move genes between plasmids), so no choice is improperly matched
+58210|q|["a human spermatogonia","a human spermatocyte"]|spermatogonia divide by mitosis; it is the spermatocyte that goes through meiosis I
+58293|q|["end diastolic volume","end systolic volume"]|a heart with an end diastolic volume of 30 mL cannot have a stroke volume of 80 mL
+58378|doubt||Z is clearly untrue, but X is also untrue: many animals besides caribou eat lichens (deer, squirrels, snails, insects)
+58724|q|["Europeans began to be diagnosed with mad cow disease","European cattle began to be diagnosed with mad cow disease"]|in the 1980s the disease was found in cattle; the human form (variant CJD) was not identified until 1996
+58765|q|["are examples of ecotypes that can interbreed","are examples of species that can interbreed"]|spotted and barred owls are separate species, not ecotypes
+== chunk 273
+58868|doubt||a species is made up of its populations, so population should come before species; the key has species before population
+58890|q|["all descended from one species, the Blue-Black Grassquit Finch","all descended from one ancestral species"]|the finches did not descend from the living blue-black grassquit, and it is not even considered their closest relative
+59009|doubt||collecting ducts begin in the renal cortex (cortical collecting ducts), so none of the three is absent from the cortex
+59135|doubt||strictly, a plant with bisexual flowers like apple is called hermaphroditic, while monoecious means separate male and female flowers on one plant
+59189|doubt||hyphae are the basic answer (tubes that connect the parts of a fungus and carry resources), but the key takes only rhizomorphs
+59202|doubt||the cytoskeleton is usually given three main protein structures (microtubules, microfilaments, intermediate filaments), not two
+59285|q|["slows the reuptake of calcium by the sarcoplasmic reticulum","increases the amount of calcium inside heart muscle cells"]|digoxin blocks the sodium-potassium pump, which leaves more calcium in the cell; it does not slow reuptake by the sarcoplasmic reticulum
+59306|doubt||secondary structure is held by hydrogen bonds but is determined by the amino acid sequence, so W and X can both be argued
+59380|a|2, 3, 4|calcium ions are needed for sweat secretion and for digestion (enzyme secretion and activity) as well as for muscle contraction
+59405|rm||insect symbionts include bacteria, fungi and animals (such as nematodes and mites), so none of the three is an exception
+59812|doubt||some ctenophores (Beroe) lack both tentacles and colloblasts, so Y is not clearly the only choice and tentacles do describe most of the phylum
+59813|a|WOODCHUCK, LITTLE BROWN BAT|a garter snake is an ectotherm that brumates; it does not lower its own body temperature, so it is not a true hibernator
+59826|q|["present in all metazoan organisms","present in bilaterian animals"]|sponges, ctenophores and placozoans have no Hox genes
+59826|q|["anterior-posterior access","anterior-posterior axis"]|wrong word: access for axis
+60083|a|W|spike mosses (Selaginella) are vascular plants with true roots, so the untrue statement is W, not X
+60170|q|["of the twenty common amino acids","of most of the twenty common amino acids"]|proline has a secondary amine, so the statement is not true of all twenty
+60257|q|["approximately one million B cells and ten million different T cells","approximately one million different B cells and ten million different T cells"]|the body has billions of B cells; the figures are the number of different antigen specificities
+== chunk 274
+60568|a|W|A freshwater Paramecium is hypertonic to the pond water, so water enters by osmosis; X says the inside is hypotonic, which would drive water out.
+60570|doubt||Epinephrine and glucagon do stimulate hepatic gluconeogenesis in a fight-or-flight response (besides glycogenolysis), so all four choices would occur.
+60836|doubt||Brine shrimp do hyper-regulate in dilute saline (below about seawater strength) and hypo-regulate in strong brine; no salinity is given, and W (osmoconformation) is the choice that is never true of them.
+61114|rm||Foraminiferans, radiolarians, ciliates and Tritaxis (a foraminiferan) are all eukaryotes whose cell membranes are mainly lipid, so no single choice is right.
+61138|doubt||With incomplete dominance a heavily spotted parent would be homozygous and all offspring would carry the allele; the data (half with only a little spotting) do not single out incomplete dominance over low expressivity.
+61292|q|["Y) One end of an actin filament has a net addition of actin polymers while the other end has a net loss of actin polymers","Y) One end of an actin filament has a net addition of actin monomers while the other end has a net loss of actin monomers"]|Treadmilling adds and removes actin monomers (subunits), not polymers.
+61339|doubt||Coelacanths are ovoviviparous, but many rays (stingrays, electric rays) are also usually called ovoviviparous, so Y is defensible too.
+61645|doubt||Sponges are not the only multicellular animals without a gut: placozoans (also accepted) and tapeworms lack one too.
+61660|doubt||A CAG run growing from 9-35 to 37 or more copies is a trinucleotide (CAG) repeat expansion; the key INSERTION is only the loose category and the expansion answer should be accepted.
+61708|rm||Two right choices: zinc deficiency causes chlorosis as well as iron deficiency.
+== chunk 275
+61888|q|["would you need to stop consuming?","would you have the most trouble digesting?"]|Losing parietal cells does not require giving up any food; without stomach acid it is protein digestion that suffers.
+61970|rm||Two right choices: both nuclear magnetic resonance and X-ray crystallography determine the 3-D structure of proteins.
+61977|doubt||W is also not true: fatty acids cannot be used for energy without oxygen (fermentation), so it competes with the keyed Z.
+62041|rm||Dinoflagellate luciferin reacts directly with oxygen; luciferyl adenylate and pyrophosphate (firefly chemistry) are not required any more than carbon dioxide is.
+62205|doubt||A trait varying with latitude is a cline kept by spatially varying selection; it is not clearly directional selection (balancing selection is arguable).
+62206|rm||Two right choices: freshwater fish have higher glomerular filtration rates and also greater diffusive ion loss than seawater fish.
+62231|q|["Pluripotent cells develop","Multipotent stem cells develop"]|Pluripotent cells come before any connective tissue; mesenchyme gives multipotent stem cells.
+62232|q|["converted to oxalic acid","converted to toxic acids"]|Diethylene glycol is metabolized to HEAA and diglycolic acid; oxalic acid comes from ethylene glycol.
+62441|doubt||Many archaea also have histone-based nucleosome structures, so W as well as Z fails to set Eukarya apart from Archaea.
+62528|doubt||Chromatin is usually described as loosely coiled DNA with its proteins (Z), in contrast to condensed chromosomes; the key W says condensed.
+62561|rm||Photosynthetically active radiation (400-700 nm) lies within visible light and does not include infrared, so the key is false and no two spectrum zones answer it.
+62593|doubt||Desmosomes are also cadherin junctions (desmogleins and desmocollins are cadherins), so desmosome should be accepted beside adherens junction.
+62646|rm||Two right choices: meiosis I has crossing over (X) and also lines homologous pairs up at the equator (Y), which mitosis does not.
+62689|q|["subject of the 1994 Nobel Prize","subject of the 1971 Nobel Prize"]|The 1994 prize was for G proteins; cyclic AMP was Sutherland's 1971 prize.
+62700|q|["method of detecting sugar","method of detecting starch"]|Lugol's solution tests for starch, not sugar.
+62823|q|["instead of RuBisCo","instead of ribulose bisphosphate"]|RuBisCO is the enzyme, not the acceptor that carbon dioxide is fixed to.
+62870|doubt||The sexual (mating) structures of basidiomycetes are usually given as basidia; mushrooms/basidiocarps are the fruiting bodies, so basidia should be accepted.
+62900|q|["that populate the seminiferous tubules","found between the seminiferous tubules"]|Leydig cells lie in the interstitial tissue between the tubules, not in them.
+63052|q|["go through growing phases known as “rescue” and shrinking phases known as “catastrophe?”","switch to growing in events known as “rescue” and to shrinking in events known as “catastrophe?”"]|Rescue and catastrophe are the switches between growth and shrinking, not the phases themselves.
+63230|rm||Two right choices: topoisomerases act in both DNA transcription and DNA replication.
+== chunk 276
+63247|a|W|A flower of such a species can bear stamens (male) as well as carpels (female), so stamens and carpels is the complete description; pistils leaves out the stamens
+63650|doubt||p53 works as a transcription factor, so X (Transcription) is as right as the keyed W (Cell cycle)
+63867|doubt||the defect in I-cell disease is a Golgi enzyme (GlcNAc phosphotransferase) that fails to tag lysosomal enzymes; lysosomes only suffer the result, so Golgi apparatus is at least as right as lysosome
+64166|q|["is transported by what organ?","is transported by what tissue?"]|xylem is a tissue, not an organ
+64361|q|["Given that hemoglobin is 144 amino acids long","Given that a hemoglobin chain is 144 amino acids long"]|hemoglobin is a four-chain protein of about 574 amino acids
+64390|q|["In the spinal cord, cell bodies","Just outside the spinal cord, cell bodies"]|dorsal root ganglia lie outside the spinal cord, not in it
+64635|q|["was once thought to play an important role in repressing gene regulation","is thought to play an important role in repressing gene expression"]|cytosine methylation is still held to repress gene expression; it was not discarded
+== chunk 277
+65009|q|["the iron sulfur cluster","the iron-sulfur bond"]|cytochrome P450 has no iron-sulfur cluster; it has a heme iron bonded to a cysteine sulfur
+65293|doubt||voltage-gated potassium channels begin opening at about threshold to -30 mV (with a delay); +40 mV is the peak by which they are open, so Y and Z are both argued
+65420|doubt||calcitonin is keyed, but parathyroid hormone given intermittently (teriparatide) also treats bone-density loss and is the more effective of the two, so W is defensible
+65658|doubt||gibberellins mainly delay ripening; abscisic acid (X) is a known promoter of ripening and brassinosteroids (Z) also promote it
+65727|doubt||the key is right (20), but its accepted answers "20 db" and "20 decibels" are not numbers of enzymes and should not be accepted
+65969|q|["standard enthalpy of formation of -690 kilocalories per mole","standard enthalpy of combustion of -690 kilocalories per mole"]|the enthalpy of formation of glucose is about -304 kcal per mole; about -690 is its energy of combustion
+66041|doubt||Gurdon's known result is that some eggs given a differentiated nucleus developed into normal tadpoles (most stopped earlier), so X is arguably right rather than W
+66164|q|["are all produced in what gland?","are all released by what gland?"]|vasopressin is made in the hypothalamus; the pituitary only stores and releases it
+66418|q|["unrelated, reflex-evoking stimulus","unrelated, neutral stimulus"]|the stimulus linked to the outcome in classical conditioning starts out neutral; it evokes no reflex until learned
+== chunk 278
+66998|a|ALL|Mimivirus encodes translation proteins (four aminoacyl-tRNA synthetases, initiation, elongation and release factors), so 1 is true as well as amino acid synthesis (asparagine and glutamine synthetases) and nucleotide synthesis
+66760|doubt||Terpenes are usually said to be built from isoprene units, so ISOPRENE should also be taken; the key has only isopentenyl pyrophosphate (the biosynthetic precursor, along with DMAPP)
+67553|doubt||The most abundant lipid class in plants as a whole is the galactolipids (glycolipids of thylakoid membranes); triglycerides are only the main storage lipid (seeds, algal oil)
+== chunk 279
+67836|q|["all animal species", "most animal species"]|Sponges have no opsins
+72502|q|["become fixed in the population", "persisted in the population"]|The sickle-cell allele is not fixed (a fixed allele is in 100% of copies); it is kept at a low to moderate frequency
+72698|q|["25% of the body’s oxygen demand", "20% of the body’s oxygen demand"]|The brain uses about 20% of the body's oxygen (25% is its share of glucose)
+73188|q|["three orders of mammals", "three groups of mammals"]|Marsupialia and Eutheria are not orders (infraclasses or clades)
+72979|doubt||The PhyloChip probes the 16S rRNA gene (DNA) but is also hybridized directly with 16S rRNA, so RNA or rRNA should also be taken beside DNA
+== chunk 280
+73452|q|["their bones being","their skeletons being"]|sharks and rays have no bones; their skeletons are cartilage
+73453|doubt||statement 1 is left out of the key, but central spindle microtubules are crosslinked (bundled by PRC1) during cytokinesis, so 1 is arguably true too
+75268|q|["a person with the disorder","a carrier of the disorder"]|resistance to malaria belongs to heterozygous carriers; people with sickle cell anemia suffer severe malaria
+75546|doubt||Shigella (Z) is also an intracellular pathogen (it lives and multiplies inside gut cells), so it competes with W
+75632|q|["tibia, fibula, and femur","tibia, patella, and femur"]|the fibula does not take part in the knee joint
+75668|q|["name of the protein which","name of the pigment which"]|melanin is not a protein
+== chunk 281
+75834|q|["In bean and corn seeds","In bean seeds"]|corn stores its seed food mainly in the endosperm, not in the cotyledon
+75906|doubt||photosynthesis actually consumes 12 water molecules per glucose (6 are produced again), so Z is arguably right as well as W, which is the net equation
+76431|a|IRIS|the iris regulates the light entering the eye by changing the size of the pupil; the pupil is only the opening
+76579|doubt||the hawk eats rabbit scraps, so it is also feeding on a primary consumer and counts as a secondary consumer besides the wolf
+76599|q|["what would be the values of n and s","what would be the chromosome and DNA contents, in terms of n and s,"]|n and s are fixed quantities, so asking their values does not lead to the key 2n and 4s
+76756|doubt||capillary action can lift water only a short way; the force usually credited for xylem transport is transpiration pull (cohesion-tension), which the key does not accept
+76815|rm||substrate-level phosphorylation happens both in the cytoplasm (glycolysis) and in mitochondria (citric acid cycle), so X and Y are both right
+76892|q|["will a fruit fly lay at a time","will a female fruit fly lay"]|about 500 is the total a female lays, not the number laid at one time
+== chunk 282
+77083|q|["Name the 4 nucleic acids found in DNA.","Name the 4 nitrogenous bases found in DNA."]|adenine, guanine, thymine and cytosine are bases; DNA itself is the nucleic acid
+77096|q|["apple cider,","apple cider vinegar,"]|apple cider is not made with bacteria (hard cider is a yeast fermentation); vinegar is
+77105|q|["as much as 20 elephants","as much as 4 elephants"]|Apatosaurus weighed about 20 tonnes, a few elephants; as written Z is also not true beside W
+77400|a|X|mycorrhizae do enhance nitrogen uptake, so Y is a real benefit; better survival of root diseases is not one
+77410|q|["in the center of the nucleus","in the center of the cell"]|the nuclear envelope has broken down by metaphase; chromosomes line up at the cell's equator
+77490|q|["eggs hatch at low tide","eggs hatch when a high tide reaches them"]|grunion eggs hatch when the next high spring tide washes them out; nothing here is known for hatching at low tide
+77490|a|Y|with the repair above the animal is the grunion; sea turtle eggs have no low-tide hatching
+77584|doubt||the longest insect now on record is a Phryganistria chinensis stick insect (64 cm); Phobaeticus chani held the record before
+77752|doubt||by mass in the human body the fifth element is calcium, not phosphorus; CHNOP is the usual list only for biomolecules
+== chunk 283
+78155|q|["Horned podweed","Horned pondweed"]|the plant is horned pondweed (Zannichellia palustris)
+78317|q|["along the center of the cell nucleus","along the center of the cell"]|the nuclear envelope has broken down by metaphase; chromosomes line up at the cell's equator
+78345|doubt||Y (a longer reproductive cycle than native species) is also very unlikely for an invasive species, which usually breeds faster
+78384|a|ETHYLENE|ethylene drives leaf abscission; abscisic acid was named for it by mistake and is not what makes autumn leaves fall (auxin decline sets it off)
+78473|rm||hormones regulate every pair listed (growth, temperature, digestion, reproduction, development), so all four choices are right
+78550|q|["Food-borne botulism can thrive in raw honey","Botulism spores can be found in raw honey"]|the bacterium does not grow in honey (and honey causes infant, not food-borne, botulism), so X was also not true
+78604|q|["It is one of the most endangered cat species in the world","It was once one of the most endangered cat species in the world"]|the IUCN moved the Iberian lynx from Endangered to Vulnerable in June 2024
+78691|q|["They can produce up to 600 volts","They can produce at least 600 volts"]|Electrophorus voltai has been measured at 860 volts (2019), so "up to 600" is out of date and also not true
+78713|doubt||a passive sodium channel is a poor way to stop a cell drying out osmotically; none of the choices clearly does it
+78907|doubt||mesophyll does differ (dicots have palisade and spongy layers, most grasses do not), so it can help tell monocots from dicots
+78926|a|1, 2, 3, 4|many sharks (angel, nurse, horn sharks) are bottom dwellers, so shark counts too
+78935|a|TEMPERATE RAIN FOREST|Douglas fir, Sitka spruce, western hemlock and heavy rain describe the Pacific Northwest temperate rain forest, which the key does not accept; taiga is a different biome
+79001|doubt||mast cells and basophils are accepted beside eosinophils, but the enzyme attack on worms is the eosinophil's and mast cells are not white blood cells in the blood
+79044|doubt||heat is also not a direct energy source for any organism, so W is arguably right beside Y
+79076|q|["DNA and RNA are both nucleotides","DNA and RNA are both nucleic acids"]|DNA and RNA are polymers of nucleotides, not nucleotides
+79147|rm||genetic drift (Z) reduces genetic variation just as surely as stabilizing selection (Y)
+== chunk 284
+79722|q|["In 1986, Lynn Margulis","In 1967, Lynn Margulis"]|Margulis put forward the endosymbiont theory in 1967
+79769|q|["than flowering plants?","than other flowering plants?"]|grasses are themselves flowering plants
+79482|q|["All EXCEPT which of the following organisms DOES NOT belong","Which of the following organisms DOES NOT belong"]|the double negative asks for the one that does belong, but the key names the one that does not
+79469|q|["is one of four causative agents of malaria in humans and, like the other three, is","is one of the causative agents of malaria in humans and, like the others, is"]|at least five Plasmodium species cause human malaria (P. knowlesi is the fifth)
+79529|q|["Which of the following cells is responsible","Which of the following structures is responsible"]|a nematocyst is an organelle inside a cnidocyte, not a cell
+79368|q|["C6H12O2","C6H12O6"]|glucose is C6H12O6
+79457|q|["5 × 10^6 nucleotides","5 × 10^6 nucleotide pairs"]|the E. coli chromosome is about 4.6 million base pairs, so about twice that many nucleotides
+79844|a|ALGAE AND CYANOBACTERIA|algae and cyanobacteria are the two major microbial producers; phytoplankton is not a second group, since it includes the algae
+79964|rm||two right choices: sea stars prey on oysters, and so do snails (oyster drills)
+79978|rm||the skin's stretch and recoil is due to elastin, which is not a choice; collagen gives tensile strength
+80116|rm||two right choices: reef corals are benthic organisms (X) living in the neritic zone (Y)
+80189|rm||covalent bonds do form between enzymes and substrates (covalent catalysis), as do the other three, so no choice never occurs
+80199|rm||two right choices: seals (harbor seals) live in kelp forests as well as otters
+80194|doubt||Y (less stable than DNA) is a real trait of RNA but is not an argument for RNA coming first, so it fits the question as well as Z
+80159|doubt||kelp is a seaweed and sea dragons camouflage among both, so Y and Z can each be defended
+79292|doubt||aquatic salamanders and salamander larvae also have a lateral line, so X is right as well as W
+79573|doubt||sulfite and sulfoxides (DMSO) are also used as electron acceptors in anaerobic respiration, not only sulfate
+79313|doubt||many epiphytes (orchids, for one) take up water and nutrients mainly through aerial roots; leaf uptake is mainly in bromeliads
+79342|doubt||methylmercury builds up mainly by binding to proteins (thiol groups), not by being fat soluble
+79615|doubt||the marine otter (Lontra felina) is much smaller than the sea otter
+== chunk 285
+80387|rm||two right choices: a stink bug passing through instars to an adult is incomplete metamorphosis, so Z is an example as well as X
+80469|rm||two right choices: flowering plant cells lack centrosomes (Z) as well as centrioles (Y)
+80648|q|["In bean and corn seeds","In bean seeds"]|in corn the food supply is mainly the endosperm, not the cotyledon
+80726|q|["what order of animals","what group of mammals"]|Marsupialia is an infraclass, not an order
+81248|q|["to the cerebrospinal fluid and is a structure composed of astrocytes","to the brain and is a structure supported by astrocytes"]|the blood-brain barrier separates blood from brain tissue and is made of capillary endothelium; the blood-CSF barrier is the choroid plexus, with no astrocytes
+81034|a|W|the dermis, which is connective tissue, makes up most of the skin; only the thin epidermis is epithelial
+81406|q|["Students with autoimmune disorders","Students with immune deficiency disorders"]|the infection risk comes with a weakened immune system, not with autoimmunity
+80277|doubt||corals also reproduce asexually by fragmentation, so Z can be defended besides X
+80416|doubt||the shedding of leaves, flowers and fruits is abscission, which should be at least accepted beside senescence
+80492|doubt||in Deepwater Horizon studies ethane and propane were consumed fast, but dodecane (a straight-chain alkane) is the usual textbook choice for rapid biodegradation
+81080|doubt||apical meristem cells are less specialized (undifferentiated) than parenchyma, so W can be defended
+81516|doubt||divergent evolution does not explain why only three marsupial families live outside Australia; no choice really does
+81532|doubt||pollen is found only in seed plants, while mosses and ferns are land plants without it; vascular tissue is at least as good an answer
+== chunk 286
+81597|doubt||Crossing over, independent assortment and fertilization are also standard sources of new genetic variation (new combinations) in sexual reproduction, so W, X and Z are defensible besides Y
+82187|rm||Two choices are not true of sister chromatids: they are not "diploid" (Y; ploidy describes a cell, not a chromatid) and they do not contain different alleles (Z)
+82335|rm||Two right choices: ATP (Y) is a nucleotide, not a nucleic acid, and DNR (Z) is not a nucleic acid either
+82514|q|["during the citric acid cycle","during one turn of the citric acid cycle"]|Per glucose the cycle runs twice and makes 2 ATP; the key of one holds only per turn
+82582|doubt||Sea stars have a calcareous endoskeleton of ossicles; only their water vascular system and tube feet work hydrostatically, so they are not a true example of a hydrostatic skeleton
+82671|a|STRIATED MUSCLE (SKELETAL AND CARDIAC)|Sarcomeres are the basic unit of cardiac muscle as well as skeletal muscle
+82712|q|["In 1933","In 1935"]|Tobacco mosaic virus was isolated from infected plant extract and crystallized by Stanley in 1935, not 1933
+82819|a|THEROPOD DINOSAURS|Modern birds evolved from theropod dinosaurs; Archaeopteryx is an early side branch, not considered their direct ancestor
+82887|q|["inner ear","middle ear"]|The Eustachian tube equalizes pressure in the middle ear, not the inner ear
+== chunk 287
+83119|q|["peripheral protein Axl","receptor protein Axl"]|Axl is a transmembrane receptor tyrosine kinase, not a peripheral membrane protein
+83373|q|["light-dependent oxidative phosphorylation","light-dependent phosphorylation"]|Light-driven ATP synthesis in chloroplasts is photophosphorylation, not oxidative phosphorylation
+83441|doubt||Statement 2 is also true per unit area: open-ocean productivity is far lower than that of deciduous forest, though the ocean's total photosynthesis is large
+83518|doubt||In many dicot seeds (pea, bean) the endosperm is used up before maturity and the cotyledons hold the stored starch, so endosperm is not generally right
+84084|q|["Cyanobacteria and plants are","Cyanobacteria are"]|Plants do not move by phototaxis; their directional response to light is phototropism
+== chunk 288
+84251|doubt||Marburg virus also causes a deadly hemorrhagic fever with a fruit bat reservoir, so it fits the question as well as Ebola but is not accepted
+84370|doubt||In predator-prey cycles the two populations are a quarter cycle out of step, so their slopes have the same sign about half the time and opposite signs the other half; no choice is strictly true
+84400|q|["the tibia, fibula, and femur","the tibia and femur"]|The fibula does not articulate with the femur and is not part of the knee joint
+84498|q|["bean and corn seeds","bean seeds"]|In corn the food supply is mainly the endosperm, not the cotyledon
+84534|q|["in the nucleotide sequence of a gene","in the protein made from a gene"]|Adding one base changes fewer nucleotides than deleting six; the large effect of one base is the frameshift in the protein
+85279|q|["forming a puparium","forming a pupa"]|A puparium is the hardened larval skin of certain flies; bees do not form one
+85279|rm||Z (a stink bug passing through instars to adult) is incomplete metamorphosis, so it is also an example of metamorphosis: two right choices
+88248|q|["the tibia, fibula, and femur","the tibia and femur"]|The fibula does not articulate with the femur and is not part of the knee joint
+88507|q|["in 1936","in 1937"]|Krebs proposed the citric acid cycle in 1937
+88675|doubt||The best clinical evidence for a single genus relieving irritable bowel syndrome is for Bifidobacterium (B. infantis 35624), while the key is Lactobacillus and Bifidobacterium is not accepted
+88752|rm||Plasma cells are also not normally found in the peripheral blood, so X and Z are both right
+88851|doubt||The key is right but the accepted answer DNA polymerase I is wrong: it replaces primers and cannot join Okazaki fragments
+== chunk 289
+89125|q|["and Reti were","and Redi were"]|The scientist who tested spontaneous generation is Francesco Redi; there is no Reti
+89203|rm||W (a charged tRNA), X (an amino acyl tRNA) and Y (a tRNA with an amino acid attached) all name the same thing: three right choices
+89381|q|["it is believed to be nearly eliminated from the Earth","it is believed to have been eliminated from the Earth"]|Smallpox was declared eradicated in 1980, so it is not merely nearly eliminated
+89537|q|["synapses","synapsis"]|Synapses are nerve junctions; the pairing of chromosomes meant here is synapsis
+89537|doubt||Cytokinesis (W) is also not part of mitosis, which is division of the nucleus only, so two choices can be defended
+89538|doubt||CAM is also a water-saving adaptation (choice X, though it calls CAM a variation of C3), and CAM plants take in CO2 at night but run the Calvin cycle by day, so fix carbon only at night in W is not strictly true
+89599|q|["cut longitudinally through the middle and produces","cut longitudinally through the middle in any plane and produces"]|A zygomorphic flower also splits into two mirror-image halves (in one plane), so as worded Z is right too
+89702|doubt||Some gram-negative cocci such as Neisseria are treated with penicillins, and the Park peptide of choice Y is the cell wall precursor in gram-negative bacteria too, so Y looks truer than W
+90137|q|["by any microscope","by any light microscope"]|Electron and scanning probe microscopes are not limited by the wavelength of light
+90141|q|["leave the vertebrate brain","leave the human brain"]|Fish and amphibians have 10 pairs of cranial nerves, not 12
+90149|doubt||Flowers, fruits and carpels are also present in angiosperms and lacking in gymnosperms, so the question does not single out the ovary and those answers are not accepted
+== chunk 290
+90277|doubt||The usual list of the four main excretory organs is kidneys, skin, lungs and liver; the key has the intestinal tract instead of the liver and takes no liver answer. Some texts give the intestine, so the liver list should at least be accepted.
+90465|doubt||The 1954 field trial of the Salk vaccine was organized and run by the National Foundation for Infantile Paralysis (evaluated by Thomas Francis), not by the Public Health Service; a popular statistics textbook credits the PHS. Key (polio, Salk) is right.
+== chunk 291
+91936|doubt||Dogs have apocrine sweat glands in the skin all over the body; only the eccrine (merocrine) glands are confined to the paw pads, and the nose is generally said to have no sweat glands at all. The popular answer (nose and paws) rests on a myth.
+91982|q|["on chromosome theory and inheritance","on inheritance"]|Mendel knew nothing of chromosomes; the chromosome theory came from Sutton and Boveri, with experiments by Morgan.
+92065|q|["Only one tree is known to live longer than the Giant Sequoia. Is this tree:","Which of these trees is known to live longer than the Giant Sequoia:"]|More than one kind of tree outlives the Giant Sequoia (the Patagonian cypress Fitzroya, for example, as well as the bristlecone pine).
+56085|doubt||In a galvanic cell or battery, the usual electrochemical cell, the negative electrode is the anode; the cathode is negative only in an electrolytic cell. The key says cathode.
+56480|q|["any foreign substance added to water","any solute dissolved in water"]|An insoluble foreign substance (sand) does not lower the freezing point, so choice W is also untrue as written.
+56509|doubt||4.0 g of CaCl2 is 0.036 mol and holds about 2.2 × 10^22 cations, not 6.0 × 10^22. The key 6 × 10^22 follows the false figure; from the masses alone 2 g holds about 2 × 10^22 anions.
+56533|q|["diluting a buffer with water can change the pH of the water","diluting a buffer with water greatly changes its pH"]|As written choice W is true (diluting a buffer can change the pH somewhat), so no choice is untrue.
+56546|q|["A lead chromate solution is typically what color","A lead chromate precipitate is typically what color"]|Lead chromate is practically insoluble in water, so the yellow substance is a precipitate, not a solution.
+56643|q|["if one of the bonded atoms in a trigonal bipyramidal molecule","if 2 of the bonded atoms in a trigonal bipyramidal molecule"]|ClF3 has three bonded atoms and two lone pairs, so two of the five bonded atoms are replaced by two pairs.
+56822|q|["boiling point depression constant","boiling point elevation constant"]|A solute raises the boiling point; there is no boiling point depression constant.
+56874|q|["inventor of the hot air balloon","inventor of the hydrogen balloon"]|The Montgolfier brothers invented the hot air balloon; Jacques Charles built the first hydrogen balloon.
+56889|doubt||The Clausius-Clapeyron equation needs the enthalpy of vaporization and a known vapor pressure at a known temperature; the key (temperature change and enthalpy of vaporization) gives no reference pressure, so no vapor pressure can be found from it.
+56910|doubt||1 M KOH conducts about 200 mS/cm, and measured 1 M aluminum nitrate is very likely lower because of ion pairing and slow hydrated Al ions; the key counts ions only.
+== chunk 292
+57484|q|["Hund’s rule","the Aufbau principle"]|the chromium exception breaks the Aufbau (filling order) rule, not Hund's rule
+57770|q|["How many nodes are in","How many angular nodes are in"]|s orbitals above 1s have n - 1 radial nodes; only the angular node count is zero
+58093|q|["What type of fluorescence is produced","What type of luminescence is produced"]|chemiluminescence is a kind of luminescence, not of fluorescence
+58383|q|["are needed to compress 400","are needed to change 400"]|400 to 600 milliliters is an expansion, not a compression
+57337|doubt||a sub-critical mass cannot sustain a chain reaction, so the keyed "controllable source of energy" is not what one neutron gives
+57347|doubt||a base acting on the C=O π* orbital adds to the carbonyl carbon (1,2 addition); alpha deprotonation is not an interaction with π*
+57351|doubt||hydrogen is also a main component of fuels whose oxidation releases much heat, so carbon and hydrogen both fit
+57459|doubt||the order of chest X-ray and coast-to-coast flight depends on the dose used for the X-ray (about 0.02 to 0.1 mSv against about 0.04 mSv)
+57809|doubt||gelatin that has set at room temperature is a gel, not a sol
+58165|doubt||xylitol is a sweetener rather than a mint flavoring, while wintergreen is a minty flavoring made by plants
+58279|doubt||the galvanic series is also an ordering by electrode (corrosion) potential, so Z can be defended as well as W
+== chunk 293
+58880|a|TRIGONAL (THREE-SIDED PRISMS WITH A ROUNDED TRIANGULAR CROSS SECTION)|tourmaline is a trigonal mineral whose hallmark is the rounded triangular cross section, not a hexagonal one
+59166|q|["Most of the peptide chains in a myoglobin molecule adopt","Most of the peptide chain in a myoglobin molecule adopts"]|myoglobin is a single peptide chain
+59318|a|H2 AND B2|ClBr loses an antibonding (pi*) electron, so its bond order rises from 1 to 1.5 and the bond gets stronger, as with OF
+59542|a|-257,220; SPONTANEOUS|delta G = -290,000 J - (298 K)(-110 J/K) = -257,220 J
+59823|rm||Big Bang nucleosynthesis made stable isotopes of only hydrogen, helium and lithium; boron and beryllium-9 come from later processes, so there are not five
+59875|a|POSITRON EMISSION (BETA PLUS), ARGON-37|potassium-37 (half-life about 1.2 s, about 6 MeV available) decays essentially entirely by positron emission, not electron capture
+60075|q|["the 2p subshells","the 2p orbitals"]|2p is a single subshell made of three orbitals
+60088|q|["Lead (III) chloride","Lead (II) chloride"]|there is no lead(III) chloride
+60439|q|["cis-3-pentene and trans-3-pentene","cis-2-pentene and trans-2-pentene"]|there is no 3-pentene; the lowest numbering gives 2-pentene
+58749|doubt||actinides are not rare earth elements (rare earths are the lanthanides with scandium and yttrium)
+58763|doubt||an acid-base reaction is most naturally called neutralization, which the key and its accepted answers leave out
+58832|doubt||all four compounds are very soluble and have no meaningful solubility product; iron(II) chloride only works if iron(II) hydroxide is meant
+58911|doubt||ammonia hardly ever acts as a Lewis acid, and acetic acid can act as both too, so no choice is clearly the intended one
+60218|doubt||a limited supply of rhenium is a doubtful reason why reducing carbon dioxide to carbon monoxide is chemically difficult, since other catalysts exist
+60369|doubt||ceramics usually have low thermal expansion, so "High thermal expansion" is also a property they lack, giving two right choices
+== chunk 294
+60741|a|2, 4, 3, 1|Electronegativity differences: Li2O 2.46, CaBr2 1.96, MgCl2 1.85, BeS 1.01, so CaBr2 is less covalent than MgCl2
+60916|doubt||X (nitrogen is more electronegative than phosphorus) is as usual an explanation of the NH3/PH3 angle difference as the keyed Z (size)
+60926|q|["for the atomic orbitals","for an s atomic orbital on the central atom"]|Different atomic orbitals span different irreducible representations; the keyed a1 is that of the s orbital
+60950|q|["has a boiling point of -57° Celsius","sublimes at -78° Celsius"]|CO2 has no boiling point at normal pressure; -57 C is its triple point, and it sublimes at -78 C
+61076|a|ACETYL-COA|Beta-oxidation shortens a fatty acid by releasing acetyl-CoA, not free acetic acid
+61174|rm||Propranolol has a stereocentre, so Y (It is achiral) is also not true, besides the keyed X
+61388|q|["the molecule 1, 2-difluoroethane","the anti conformer of 1, 2-difluoroethane"]|The point group depends on conformation: anti is C2h, but the more stable gauche form is C2
+61402|q|["70 centimeters, its cross-sectional area after deformation is 62 centimeters","70 square centimeters, its cross-sectional area after deformation is 62 square centimeters"]|An area is not measured in centimeters
+61465|q|["followed by dehydration","followed by dehydrogenation"]|Aromatics form from naphthenes by losing hydrogen, not water
+61518|a|CRESYL VIOLET AND GREEN FLUORESCENT PROTEIN|Crystal violet is very weakly fluorescent; the highly fluorescent dye abbreviated CV is cresyl violet
+61541|q|["whose solvent cannot be melted or evaporated","that cannot be melted and whose solvent cannot be evaporated"]|The sentence speaks of melting the solvent; it is the polymer that cannot be melted
+61596|q|["Which of the following nucleotides","Which of the following nitrogenous bases"]|Uracil, thymine, guanine and cytosine are bases, not nucleotides
+61664|rm||Y (nickel(II) ions are the basis for lipstick dyes) is false as well as the keyed Z
+61673|a|5/9|The highest-energy electron is in a d orbital only for Y through Cd, 10 of the 18 elements; In through Xe have filled inner 4d and their high-energy electrons are in 5p
+61752|a|IODINE|A substituent raises lipophilicity most for iodine (Hansch pi: I 1.12, Br 0.86, Cl 0.71, F 0.14)
+61762|doubt||A battery's discharge rate does not rise as its remaining capacity falls; into a fixed load the current falls, so the key W is probably wrong and the question is unclear
+61835|q|["just below 3000 inverse centimeters","just above 3000 inverse centimeters"]|The broad O-H stretch of an alcohol lies above 3000 (about 3200 to 3550); below 3000 are the sharp C-H stretches
+== chunk 295
+62242|q|["would be impossible without an energy input","would be impossible without an energy input at any temperature"]|X also has a positive delta G; only Z is nonspontaneous at every temperature
+62920|doubt||Bismuth has a -3 state in bismuthides such as Na3Bi and in BiH3, so no Group 15 element is strictly limited to positive states
+63042|doubt||Water and cyclohexanol (barely miscible) deviate far more from Raoult's law than the keyed water and ethanol
+63142|q|["ununoctium is the decay of ununoctium-294","oganesson is the decay of oganesson-294"]|Ununoctium was named oganesson in 2016
+63181|q|["2-butanal","2-butanone"]|There is no compound 2-butanal; an aldehyde group is always at carbon 1
+63203|rm||A C/H/O/N compound with one nitrogen cannot have a molar mass of 56 (nitrogen rule), so the keyed One matches no molecule; C2H4N2 would give 2 moles of water, not 1
+== chunk 296
+63394|q|["psubshell", "p subshell"]|missing space garbles the term
+63622|q|["atoms C-O-O-H", "atoms COOH"]|C-O-O-H as written is a hydroperoxide, not the keyed carboxylic acid
+63879|q|["highly substituted carbocations", "highly substituted alkenes"]|Zaitsev's rule is explained by the greater stability of the more substituted alkene, not by carbocations
+63997|q|[" due to the lower amount of sulfur", ""]|biodiesel is a better lubricant but not because of its low sulfur; removing sulfur from diesel lowers lubricity
+64136|q|["What gas,", "What compound,"]|hydrazine is a liquid (boils at 114 C), not a gas
+64171|doubt||2,4,6-trinitrotoluene has a small net dipole (about 1.4 D) comparable to or above dimethyl ether (1.3 D), so Z may also be defensible against key X
+63871|doubt||square planar complexes can be chiral (e.g. with suitably unsymmetrical ligands), so statement 3 may be true and the key 1 may need to be 1 and 3
+64415|a|NITROGEN OXIDES|the ozone-forming emission is NOx; nitrous oxide (N2O) is a different gas that does not generate ground-level ozone
+64609|q|[", descended from Hartree-Fock theory,", ""]|density functional theory descends from Thomas-Fermi and Hohenberg-Kohn, not from Hartree-Fock
+== chunk 297
+64925|q|["one of them a halide", "one of them a halogen"]|photodissociation of ICN gives an iodine atom; a halide is an anion, not a radical
+65558|rm||no listed pair deviates negatively: water-acetone (keyed W), water-ethanol and hexane-acetone deviate positively and hexane-pentane is nearly ideal; the classic negative pair is chloroform-acetone
+65845|q|["What gas,", "What compound,"]|hydrazine is a liquid (boils at 114 C), not a gas
+65117|doubt||statement 2 (gas particles interact only weakly) is left out of the key (1 and 3), but it is true of gases and many would count it, since kinetic theory treats the interactions as negligible
+65941|doubt||bauxite is a mixed ore with no single molar mass; key 138 assumes the idealized formula Al2O3·2H2O, which the question does not give
+== chunk 298
+66544|doubt||Key LiCl rests on the newer Pauling values (difference 2.18 vs 2.13 for MgO); common textbook tables (Mg 1.2, O 3.5, Li 1.0, Cl 3.0) make MgO clearly the most ionic, so the answer depends on the table used
+66732|q|["water-gas shift reaction","methanation reaction"]|3 H2 + CO giving CH4 + H2O is methanation; the water-gas shift is CO + H2O giving CO2 + H2
+66866|rm||Friedel-Crafts alkylation of benzene with isobutyl chloride and AlCl3 rearranges to tert-butylbenzene, not isobutylbenzene, and no other choice gives it either
+66924|rm||The enzyme decarboxylates phenylacetate (the anion of phenylacetic acid) to give toluene, not phenyl acetate (the ester of phenol and acetic acid) that the question and key describe
+67267|doubt||Exhaust NOx is mostly NO, and 2 NO giving N2 + O2 has a negative delta S (about -25 J/K); the key's positive delta S holds only for decomposing NO2 or N2O
+67322|doubt||Concentrated nitric and sulfuric acid at high temperature nitrates benzene further to 1,3-dinitrobenzene; nitrobenzene is the product at about 50 to 60 degrees Celsius
+67560|q|["in order of increasing nearest-neighbor distance","in order of increasing nearest-neighbor distance, for the same unit cell edge length"]|Without a fixed edge length the order is undetermined (for the same atom size all three distances are equal); key 1, 2, 3 holds for equal edge length
+67672|doubt||Phenolphthalein (Z) is the usual textbook indicator for strong acid-strong base titrations and is as defensible as the key's phenol red (W)
+67746|q|["three-dimensional box","three-dimensional cubic box"]|The degeneracy of 3 holds only for a cubic box; in a general box the levels need not be degenerate
+== chunk 299
+67825|q|["Sr2SO4","SrSO4"]|Sr2SO4 is not a real compound, since strontium is 2+; Al2O3 still has the highest oxygen percentage
+67852|q|["Which PAH consists","Which molecule, related to the PAHs, consists"]|C60 contains no hydrogen, so it is not a polycyclic aromatic hydrocarbon
+67881|q|["then purified","then the para isomer is purified"]|Nitration of toluene gives ortho and para isomers (and more than one nitro group when hot), so the product is undetermined without naming the isomer
+72417|q|["Neon has an atomic mass of 20.19 amu","Neon has an atomic mass of 20.18 amu"]|Neon's atomic mass is 20.180
+72417|q|["Each atom of neon has a mass of 20.19 amu","Each atom of neon has a mass of 20.18 amu"]|Same figure in choice W
+72437|q|["highest heat of vaporization","highest heat of vaporization per gram"]|Per mole mercury (about 59 kJ) exceeds water (about 41 kJ); water is highest only per gram
+72945|q|["After bombarding gold foil with alpha particles, Rutherford noticed that the gold atoms were heavier, but still behaved chemically like gold. What particle did his student, James Chadwick, suggest had been added to the gold?","Rutherford proposed that nuclei contain a particle that adds mass without changing an element's chemical behavior. What particle did his student, James Chadwick, discover that fits this description?"]|The gold foil experiment did not make gold atoms heavier, and Chadwick found the neutron by bombarding beryllium in 1932
+73053|q|["which are used in the RAM of computers and smartphones","which are used in some types of computer memory"]|The RAM of ordinary computers and smartphones is DRAM, not a phase-change material
+73130|a|COLLOID|An aerosol is by definition a colloid (particles that stay dispersed in a gas), not a suspension, which settles out
+73248|doubt||Dissolving a salt in water (W) is usually classed as a physical change too, so W is as right as the key's X
+73334|doubt||Ejecting a valence electron from a metal atom takes ultraviolet light (about 4 to 10 eV), which is not a choice; X-rays are not what is typically required
+75436|q|["600 grams per milliliter","600 grams per liter"]|No solvent has a density of 600 grams per milliliter; the unit is a slip for grams per liter
+75436|a|0.072|120 cubic centimeters times 0.600 grams per cubic centimeter is 72 grams, or 0.072 kilograms
+== chunk 300
+75845|q|["and is medically referred to as Plumbism","and whose poisoning is medically referred to as Plumbism"]|Plumbism is the name of lead poisoning, not of the element.
+75960|q|["with an atomic mass greater than 3","with an atomic number greater than 2"]|Helium has an atomic mass of 4, which is greater than 3, and only 2 outer electrons.
+76554|q|["replaces a hydrogen in an alcohol","replaces a hydrogen to make an alcohol"]|An alcohol is what results when a hydroxyl group replaces a hydrogen; the group does not replace a hydrogen in an alcohol.
+77032|q|["Inversely proportional to molecular mass","Inversely proportional to the square root of molecular mass"]|Gas speed goes as 1 over the square root of the molar mass, not 1 over the mass.
+77056|doubt||Ordinary powdered (confectioners') sugar contains a few percent cornstarch, which turns iodine blue-black.
+77121|a|Z|An exergonic reaction releases free energy, so it cannot increase the available energy. It can certainly raise the pressure in a closed system, for example by producing a gas.
+77435|doubt||By the IUPAC definition zinc (full d subshell) is not a transition metal either, so both aluminum and zinc can be argued.
+77919|rm||A and B react completely in the stated 3 to 2 ratio and nothing shows that B is limiting. The reaction is endothermic, so X is false and Z (forward activation energy less than reverse) is false too, and W cannot be known.
+78013|doubt||Vitreous (glassy) carbon is commonly described as an amorphous form of carbon, yet the key counts it as non-amorphous.
+78058|q|["have an acid disassociation constant of less than -1.74","have a pKa of less than -1.74"]|An acid dissociation constant cannot be negative; -1.74 is a pKa value.
+== chunk 301
+78121|q|["What rare earth element","What element"]|Tantalum (73) is not a rare earth element.
+78377|q|["Zn + HCl ZnCl2 + H2","Zn + HCl → ZnCl2 + H2"]|The reaction arrow is missing.
+78377|q|["AgNO3 + HCl AgCl + HNO3","AgNO3 + HCl → AgCl + HNO3"]|The reaction arrow is missing.
+78377|q|["2KClO3 2KCl + 3O2","2KClO3 → 2KCl + 3O2"]|The reaction arrow is missing.
+78377|q|["N2 + 3H2 2NH3","N2 + 3H2 → 2NH3"]|The reaction arrow is missing.
+78594|q|["H2 + Cl2 2HCl + heat","H2 + Cl2 → 2HCl + heat"]|The reaction arrow is missing.
+78744|rm||Molten aluminum chloride and liquid titanium tetrachloride are molecular and barely conduct, as carbon tetrachloride does, so three choices are right.
+78994|doubt||Pure solid C60 is often described as an insulator (a band insulator or wide-gap semiconductor), so the choice keyed as false can be argued true.
+79141|q|["a metal, metalloid and nonmetal, respectively:","a metal, metalloid or nonmetal:"]|Read in order it calls silicon the metal and sodium the metalloid.
+79206|rm||A galvanic cell is an electrochemical cell, so Y and Z both describe a type of cell in a battery.
+79337|doubt||Effervescence by itself (gas leaving a solution) can be reversed by dissolving the gas again under pressure, so whether 2 counts as irreversible is arguable.
+79598|doubt||A powered fluorescent lamp usually holds a small drop of liquid mercury (or solid amalgam), so liquid is not clearly absent.
+79610|a|W|The blue substance went into the oil, making a green layer above water. Nothing shows that its density equals the oil's, only that the layer it is in floats on water.
+80137|rm||The energy to turn iron oxide into iron is a heat of reaction, which cannot be found from a heat of fusion.
+80259|q|["any other element including the paper of the document","any other substance including the paper of the document"]|Paper is not an element.
+80602|doubt||The key also accepts copper and zinc, which is the alloy brass rather than bronze.
+== chunk 302
+80910|q|["at standard pressure","at standard temperature and pressure"]|Molar volume of an ideal gas is not fixed by pressure alone; 22.4 L holds only at standard temperature and pressure
+81104|q|["to become a more stable atom of which","to become an atom of which"]|Polonium-218 (half-life about 3 minutes) is less stable than radon-222 (3.8 days)
+81267|q|["hydrogen and carbon dioxide","hydrogen and carbon monoxide"]|The Fischer-Tropsch process converts carbon monoxide and hydrogen into hydrocarbons
+81654|q|["increase emissions of what triatomic pollutant","increase levels of what triatomic pollutant"]|Ozone is not emitted; it forms in the air from the vapors and exhaust, so as worded nitrogen dioxide fits better than the key
+82012|q|["400 joules","400 kilojoules"]|400 J cannot boil 2 kg of nitrogen; its heat of vaporization is about 200 kJ per kg
+82012|q|["in joules per kilogram","in kilojoules per kilogram"]|Goes with the unit repair above so that choice Y (200) stays right
+82352|doubt||Volta's piles used zinc with either silver or copper, and zinc and copper is the usual textbook answer, so it should be accepted beside zinc and silver
+82381|doubt||Two defensible choices: Density (key) and Volume (the textbook difference is that a liquid has a definite volume and a gas does not)
+82652|rm||Sodium carbonate, triethylamine and potassium oxide are all Bronsted bases with no hydroxide in their formula, and all (triethylamine too) give OH- in water, so no single choice is right
+82987|doubt||Lithium dendrites grow from the lithium or graphite anode (negative electrode), not from lithium manganese nickel oxide cathodes as the question says
+83252|q|["The electrodes of lithium-ion batteries are typically","The anodes of lithium-ion batteries are typically"]|Only the anode is graphite; the cathode is a lithium metal oxide or phosphate (silicon is an anode material)
+== chunk 303
+83491|q|["at the same height as the top of the liquid","at the same height as the surface of the liquid"]|The liquid in a buret is read at the bottom of its meniscus, not at its top
+84330|doubt||The first gas's numbers are impossible: molar mass 26 at 200 K and 4 atm has density 6.3 g/L, not 1.6, so the second gas is really 3.2 g/L while the ratio method gives the key 0.8; changing 4 atmospheres to 1 atmosphere and 2 atmospheres to 0.5 atmospheres would make 0.8 right
+84376|doubt||Key "none of them" is unusual: ionic compounds are conventionally written as their empirical formula (though Na2O2 and Hg2Cl2 are exceptions, and ionic compounds have no molecular formula)
+85232|q|["cooling the solvent increases the dissolution rate","cooling the solvent increases the amount that can dissolve"]|Cooling raises a gas's solubility but does not speed up its dissolving, so choice Z is also untrue as worded
+88227|a|MASS NUMBER|The total of protons and neutrons is the mass number; atomic mass is the weighted average mass shown on the periodic table
+== chunk 304
+88503|q|["replaced more than 15%","replaced not more than 15%"]|the definition of rayon is regenerated cellulose with substituents replacing NOT more than 15% of the hydroxyl hydrogens
+89404|q|["of the 8 nonmetals","of the nonmetals"]|only seven elements are known to form diatomic molecules as the usual list; At2 has never been observed and astatine is predicted to be a metal
+89563|q|["coal versus diamonds","graphite versus diamonds"]|coal is an impure rock, not an allotrope of carbon
+89735|q|["that have the distinction of being the only isotopes that have individual names and are","that have individual names and are"]|false: protium is also an individually named isotope (and thoron, actinon historically)
+90596|q|["All proteins contain","Most proteins contain"]|not every protein contains sulfur (only those with cysteine or methionine)
+89799|q|["it has a high flammability limit","it has a high lower flammability limit"]|as written the choice is true too: hydrogen's upper flammability limit is high (about 75%); only the lower limit (4%) is low
+88988|doubt||two choices fit: copper is also non-sparking, corrosion resistant, stronger when very cold, and a much better thermal conductor than aluminum (key)
+89535|doubt||"found in the lowest numbers" is unclear (fewest or lowest atomic number), and halogens (6 with Ts) are not clearly fewer than metalloids (6 to 8)
+== chunk 305
+90657|q|["Name the 5 elements","Name the 5 naturally occurring elements"]|out of date: the carbon group also has flerovium (element 114, named 2012), so it has six members
+90658|q|["which is manufactured goes into","which used to be manufactured went into"]|out of date: carbon tetrachloride production for chlorofluorocarbons was phased out under the Montreal Protocol
+== chunk 306
+90950|a|-0.4 DEGREES FAHRENHEIT|F = 9/5 × (-18) + 32 = -32.4 + 32 = -0.4; 0 F is -17.8 C, not -18 C
+90988|q|["The rate of the forward reaction is","The rate constant of the forward reaction is"]|10^-11 cubic centimeters per molecule per second is a rate constant, not a rate
+91006|q|["STABLE Group IA elements","STABLE Group IA metals"]|hydrogen is a stable Group IA element and melts far lower than cesium
+91123|q|[" and occurs in all rocks except limestone and sandstone",""]|false: sandstones (feldspar, clay) and many limestones contain aluminum
+91203|q|["The nuclei of heavy atoms generally contain","Heavy atoms generally contain"]|nuclei hold no electrons, so both "more protons than electrons" and "more neutrons than electrons" are true of a nucleus
+91234|doubt||"a substance with one or more unpaired electrons" is also the textbook definition of a paramagnetic substance, which the key (free radical) does not accept
+91237|doubt||the pressure at 27,900 feet on Everest is about 250 mm or more, not about 220 mm (at which water boils near 68 C); at the real pressure it boils near 72 C
+91238|q|["given to a solid that has the ability of a solid","given to the ability of a solid"]|broken wording; the key MALLEABILITY names the ability, not the solid
+== chunk 307
+92050|q|["an important element of stainless steel","the element essential to all stainless steel"]|nickel (Z) is also an important element of common stainless steels, so two choices are right
+92057|q|["nitrous oxide","nitric oxide"]|nitrous oxide is not a major automobile pollutant either, so two choices are right; nitrogen oxide pollution from cars is nitric oxide
+126569|q|["yet melts in your hand","yet can safely be melted in your hand"]|cesium (X, melting point 28.5 C) is also a solid at room temperature that melts at hand heat
+125629|doubt||radon is also a naturally occurring noble gas with no compound collected in bulk, so He, Ne, Ar is not the only possible three
+126574|doubt||high grade coal is mainly carbon, not a mixture of hydrocarbons; choice Z anthracene may be a slip for anthracite, which would then be the answer
+57212|doubt||a typical coal plant burns about 1.5 million tons a year; 4 million fits a 1,000 MW plant, and the question seems to have lost which kind of plant (probably nuclear)
+57388|doubt||peak prices usually come on hot summer afternoons, when a heating upgrade saves nothing but lighting upgrades do, so X (heating) looks right rather than the key W
+58193|doubt||choice X is out of date: people whose immune systems appear to have cleared HIV unaided have been reported (2020 and 2021), though Z is still the clearly false one
+58613|rm||most uranium used in the United States is imported (mainly from Canada, Kazakhstan, Australia and Russia); none of the four choices is right and the key United States is false
+58811|rm||large-scale methane hydrate production field tests have since been done (Mallik, Japan 2013 and 2017, China 2017 and 2020), so the keyed statement is now true and no choice is false
+58899|a|X|out of date: since the shale boom most US propane (well over two thirds) comes from natural gas processing, not about half
+58941|doubt||only two ice sheets exist today; the third largest ice mass is an ice field or cap, and North America's St. Elias icefields are often ranked above Patagonia's
+59635|a|W|hurricanes caused far the largest losses among US billion-dollar weather disasters of 1980-2009, well ahead of drought
+== chunk 312
+91361|q|["the first programmer of a stored-program computer","the first computer programmer"]|Ada Lovelace never programmed a stored-program computer; Babbage's Analytical Engine took its program from cards and was never built
+91520|q|["to access a floppy disk","to access a disk"]|floppy drive heads are inductive; magnetoresistive read heads are used in hard disk (and tape) drives
+91865|q|["is the saltiest natural lake and is also","is one of the saltiest natural lakes and is also"]|the Dead Sea is not the saltiest natural lake (Don Juan Pond, Gaet'ale Pond and Lake Assal are saltier)
+91979|q|["from chromosome to chromosome, and even from cell to cell","from chromosome to chromosome"]|McClintock's transposable elements move within a cell's genome, not from one cell to another
+91538|q|["has become the most widely used microcomputer high level language is","became the most widely used high level language on early microcomputers is"]|out of date: BASIC is no longer the most widely used high level language on microcomputers
+91557|doubt||numbers in -16000 to 16000 average about 5 characters, about 6 with a separator, against 2 bytes in binary, so about 3 times; the key's 4 times needs padded fixed-width fields
+== chunk 316
+61069|q|["that still exist today first appeared","that still exist today first appeared in their modern forms"]|Sea urchins and sea stars date from the Ordovician, long before the Permian-Triassic extinction; only their modern groups date from the recovery, and no other choice first appeared then either
+61165|q|["Earth’s surface","Earth’s land surface"]|Glaciers cover about 10 percent of the land but only about 3 percent of the whole surface
+61178|q|["underlies most of the Midwest","underlies much of the Great Plains"]|The Ogallala lies under parts of eight Great Plains states, not most of the Midwest
+61279|a|Z|The strongest tidal currents come near high and low tide and the weakest (slack water) between flood and ebb as NOAA puts it; choice X is NOAA's own statement and is true
+61305|q|["the next solar cycle","Solar Cycle 24"]|The prediction of a May 2013 peak was for cycle 24, which is over; it is no longer the next cycle
+61314|q|["the thermocline in the eastern equatorial Pacific","the warm layer above the thermocline in the eastern equatorial Pacific"]|During El Nino the thermocline gets deeper, not thicker; it is the warm layer above it that thickens
+61202|doubt||Inselbergs are not formed by abrasion either (they are left by differential weathering and erosion), so Z may be right as well as Y
+61177|doubt||Oligocene is an epoch, not a period, and India's collision with Asia is usually dated to the Eocene, about 50 million years ago
+== chunk 318
+63365|q|["Temperate forest soils are thicker","Temperate forest soils have thicker topsoil"]|Tropical forest soils (deeply weathered oxisols and ultisols) are generally thicker than temperate soils, so choice Z is also not true as written; only the topsoil is thinner in the tropics.
+63755|doubt||Surface gravity is one quarter of Earth's and cp is the same, so the lapse rate is 9.81/4/1.005 = 2.44 K/km, which rounds to 2.4; the key 2.5 comes only from rounding g to 10 (or from rounding 2.45 up).
+63843|doubt||Human activity has raised soil erosion and river sediment load, but dams trap so much that the flux actually reaching the oceans from rivers has decreased (Syvitski et al. 2005), so statement 1 is questionable and then none of the three is true.
+64642|q|["shale oil, also known as tight oil, which","shale oil, which"]|Shale oil made from oil shale (by heating its kerogen) is not tight oil; tight oil is liquid petroleum already held in low-permeability rock.
+64785|a|3 ONLY|The Community Atmosphere Model is an atmosphere model; its winds can drive predictions of wind waves, but tsunamis (seafloor displacement) and tidal bores (ocean tides entering rivers) are not modeled or predicted from it.
+== chunk 322
+75020|doubt||Key Z (temperate zone). The annual swing of daily sunlight received is greatest at the poles (zero in winter, over 500 W/m2 at the summer solstice), slightly more in the Antarctic (Y) than the Arctic (X); only a noon-sun-angle reading brings in the higher middle latitudes.
+75239|q|["does the Space Shuttle orbit","did the Space Shuttle orbit"]|The Space Shuttle was retired in 2011 and no longer orbits.
