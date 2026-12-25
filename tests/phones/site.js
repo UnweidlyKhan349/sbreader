@@ -59,14 +59,20 @@ function copySite() {
   const change = (file, fn) => { const p = path.join(dir, file); fs.writeFileSync(p, fn(fs.readFileSync(p, 'utf8'))); };
   const pages = [...fs.readdirSync(dir), ...fs.readdirSync(path.join(dir, 'frequency-list')).map((f) => 'frequency-list/' + f)].filter((f) => f.endsWith('.html'));
   for (const f of pages) {
-    change(f, (s) => s.replace(/<script async src="https:\/\/www\.googletagmanager\.com[^>]*><\/script>/, `<script>
+    // Google Analytics out, the recorder in its place: the whole tag, from its
+    // comment to the end of the script (tests/page-heads.test.js keeps it alike on every page)
+    change(f, (s) => {
+      const out = s.replace(/<!-- Google tag[\s\S]*?-->\s*<script>[\s\S]*?<\/script>/, () => `<script>
 window.__errors = [];
 addEventListener('error', (e) => { __errors.push(e.message || 'could not load ' + ((e.target && (e.target.src || e.target.href)) || '?')); }, true);
 addEventListener('unhandledrejection', (e) => __errors.push('promise: ' + (e.reason && e.reason.message || e.reason)));
 // every direct link the page tries, so a room that doesn't open can say why
 window.__links = [];
 if (window.RTCPeerConnection) window.RTCPeerConnection = new Proxy(RTCPeerConnection, { construct(C, a) { const pc = new C(...a); __links.push(pc); return pc; } });
-${REPORT}${BRIDGE()}</script>`));
+${REPORT}${BRIDGE()}</script>`);
+      if (out === s || /googletagmanager/.test(out)) throw new Error(`${f}: the Google tag isn't where this test looks for it`);
+      return out;
+    });
   }
   // an empty page with one button: taps that fail here too are the test's fault
   fs.writeFileSync(path.join(dir, 'tap-test.html'), '<!DOCTYPE html><meta name="viewport" content="width=device-width, initial-scale=1"><script>window.__errors = [];' + BRIDGE() + '</script><div id="field" onclick="" style="position:fixed;inset:0;background:#eee"></div><button id="bare" style="position:fixed;left:100px;top:150px;font-size:20px;padding:20px">Tap</button>');
