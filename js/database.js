@@ -190,11 +190,11 @@
         state.page = 1;
         render();
       };
-      searchBox.addEventListener('input', debounce(runSearch, 220));
+      searchBox.addEventListener('input', debounce(() => { if (historyMode === 'replace') historyMode = 'type'; runSearch(); }, 220));
       // Search, Enter and Random are a new entry in the browser's history;
       // typing and the filters only update the address.
-      searchBox.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); state.random = false; historyMode = 'push'; runSearch(); } });
-      document.getElementById('searchBtn').addEventListener('click', () => { state.random = false; historyMode = 'push'; runSearch(); });
+      searchBox.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); state.random = false; historyMode = 'search'; runSearch(); } });
+      document.getElementById('searchBtn').addEventListener('click', () => { state.random = false; historyMode = 'search'; runSearch(); });
       document.getElementById('randomBtn').addEventListener('click', () => {
         if (searchBox.value !== state.search) state.exactAnswer = '';
         state.search = searchBox.value;
@@ -253,7 +253,7 @@
       applyAddress(early.typed !== null);
       doEarly();
       // Back and Forward go through the searches made.
-      window.addEventListener('popstate', () => { applyAddress(); historyMode = 'none'; render(); });
+      window.addEventListener('popstate', () => { settled = location.pathname + location.search + location.hash; applyAddress(); historyMode = 'none'; render(); });
 
       // (Anything typed or picked meanwhile is in `state` by then.)
       return (state.search && !state.exactAnswer ? SBData.searchReady(state.searchType) : Promise.resolve()).then(() => {
@@ -308,7 +308,13 @@
      from before (database?tournament=, database?answer=&subject=) are of
      this form and still work. "Hide answers" is a setting of this device
      and stays out of the address. */
-  let historyMode = 'replace'; // how the next render records the address: 'push', 'replace' or 'none'
+  // How the next render records the address: 'push', 'search' (Enter or the
+  // Search button), 'replace', 'type' (a search still being typed) or 'none'.
+  let historyMode = 'replace';
+  // The address before anything was typed: Enter puts it back in its place in
+  // the history and adds the new search after it, so a pause while typing
+  // doesn't write over the search before.
+  let settled = location.pathname + location.search + location.hash;
   let applying = false;
   let ui = null;
   const LIST_PARAMS = [['subject', 'subjects'], ['qtype', 'qtypes'], ['format', 'formats'], ['level', 'levels'], ['visual', 'visuals'], ['tournament', 'tournaments']];
@@ -342,8 +348,15 @@
     if (mode === 'none' || !ui) return;
     const qs = addressQuery();
     const want = location.pathname + (qs ? '?' + qs : '') + location.hash;
-    if (want === location.pathname + location.search + location.hash) return;
-    try { history[mode === 'push' ? 'pushState' : 'replaceState'](null, '', want); } catch (e) { /* the address stays */ }
+    const now = location.pathname + location.search + location.hash;
+    try {
+      if (mode === 'search' && want !== settled) {
+        if (now !== settled) history.replaceState(null, '', settled);
+        history.pushState(null, '', want);
+      } else if (mode === 'push' && want !== now) history.pushState(null, '', want);
+      else if (want !== now) history.replaceState(null, '', want);
+    } catch (e) { /* the address stays */ }
+    if (mode !== 'type') settled = want;
   }
   // Sets the filters and the form from the address (on opening the page,
   // and on Back or Forward).

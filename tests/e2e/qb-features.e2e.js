@@ -146,6 +146,25 @@ test('Database: the search is in the address, which brings it back; Back goes to
   await page.waitForTimeout(300);
   assert.strictEqual(await page.inputValue('#searchBox'), 'acid');
 
+  // A pause while typing, long enough for the results to follow, doesn't
+  // write over the search before; the pager after it goes back to its page 1.
+  await page.fill('#searchBox', 'quasar');
+  await page.waitForFunction(() => /query=quasar/.test(location.search));
+  await page.keyboard.press('Enter');
+  await page.waitForTimeout(300);
+  await page.fill('#searchBox', 'acid');
+  await page.waitForFunction(() => /query=acid/.test(location.search));
+  await page.locator('#pagination .page-link', { hasText: /^2$/ }).click();
+  await page.waitForFunction(() => /page=2/.test(location.search));
+  await page.goBack();
+  await page.waitForFunction(() => location.search.includes('query=acid') && !/page=/.test(location.search));
+  await page.fill('#searchBox', 'quasar');
+  await page.waitForFunction(() => /query=quasar/.test(location.search));
+  await page.keyboard.press('Enter');
+  await page.waitForTimeout(300);
+  await page.goBack();
+  await page.waitForFunction(() => document.getElementById('searchBox').value === 'acid');
+
   // The frequency lists' links still open that answer's questions.
   const freq = await openPage(ctx, server.url + 'database?answer=mitochondria&subject=bio');
   await loaded(freq);
