@@ -301,7 +301,6 @@
         tournaments: knownValues(msg.tournaments, known.tournaments),
         roundRange,
         yearRange: null,
-        includeUnlabeled: msg.includeUnlabeled !== false,
         rate: readingSpeed(msg.rate),
         // The sender's count of its own changes, echoed back so it can tell
         // a stale echo from its latest change.

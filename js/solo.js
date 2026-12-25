@@ -21,7 +21,6 @@
     mode: 'random',
     tournaments: [],
     roundRange: null,
-    includeUnlabeled: true,
     rebuzz: false,
     timer: true,
   };
@@ -39,7 +38,6 @@
       subjects,
       tournaments: settings.tournaments.length ? new Set(settings.tournaments) : null,
       roundRange: settings.roundRange,
-      includeUnlabeled: settings.includeUnlabeled !== false,
     });
   }
   // The questions to read, in order: the starred questions or the questions
@@ -170,9 +168,6 @@
       maxRound,
       onChange: (lo, hi) => { settings.roundRange = [lo, hi]; onSettingsChange(); },
     });
-    const unlabeled = document.getElementById('toggleUnlabeled');
-    unlabeled.checked = settings.includeUnlabeled !== false;
-    unlabeled.addEventListener('change', () => { settings.includeUnlabeled = unlabeled.checked; unlabeled.blur(); onSettingsChange(); });
     scopeRounds();
 
     // Switches.
@@ -220,8 +215,6 @@
     scopeRounds();
     subjects.clear();
     categories.sync();
-    settings.includeUnlabeled = true;
-    document.getElementById('toggleUnlabeled').checked = true;
     roundSliderApi.reset(); // reports the full range, which saves and recounts
     settings.roundRange = null;
     onSettingsChange();

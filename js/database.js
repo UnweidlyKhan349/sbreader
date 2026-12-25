@@ -22,7 +22,6 @@
     exactAnswer: '',
     page: 1,
     roundRange: null,
-    includeUnlabeled: true,
     hideAnswers: readHideAnswers(),
     // Random (QB Reader's green button): a random handful of the matches,
     // kept until Search is pressed; changing a filter draws a new handful.
@@ -39,7 +38,7 @@
     try { localStorage.setItem('sb_hide_answers', on ? '1' : '0'); } catch (e) { /* not saved */ }
   }
 
-  const { QTYPE_LABELS, FORMAT_LABELS, escapeHtml } = SBData;
+  const { escapeHtml } = SBData;
   const labelFor = SBData.subjectLabel;
 
   function buildChips(container, items, key, labelFn) {
@@ -64,7 +63,13 @@
     });
   }
 
-  let subjectItems, qtypeItems, formatItems, levelItems, visualItems, roundSliderApi, yearSliderApi;
+  // The menus beside the subjects, each "all" or one of two (their options are
+  // in database.html), as QB Reader's "All questions" menu. Until December 25,
+  // 2026 each pair was two buttons, where none and both meant the same.
+  const MENUS = [['qtypes', 'qtypeSelect'], ['formats', 'formatSelect'], ['levels', 'levelSelect'], ['visuals', 'visualSelect']]
+    .map(([key, id]) => ({ key, el: document.getElementById(id) }));
+
+  let subjectItems, roundSliderApi, yearSliderApi;
   // Set once the whole bank is in and the filters are wired: until then the
   // sliders' setup doesn't filter the bank (once per slider) for nothing.
   let ready = false;
@@ -100,21 +105,13 @@
       subjectItems = SBData.meta.subjects.map((s) => ({ value: s.key, label: s.label, subjectAttr: s.key }));
       buildChips(document.getElementById('subjectChips'), subjectItems, 'subjects', (i) => i.label);
 
-      qtypeItems = SBData.meta.qtypes.map((q) => ({ value: q, label: QTYPE_LABELS[q] || q }));
-      buildChips(document.getElementById('qtypeChips'), qtypeItems, 'qtypes', (i) => i.label);
+      MENUS.forEach(({ key, el }) => {
+        el.addEventListener('change', () => { state[key] = new Set(el.value ? [el.value] : []); state.page = 1; render(); });
+        el.disabled = false;
+      });
 
-      formatItems = SBData.meta.formats.map((f) => ({ value: f, label: FORMAT_LABELS[f] || f }));
-      buildChips(document.getElementById('formatChips'), formatItems, 'formats', (i) => i.label);
-
-      levelItems = SBData.meta.levels.map((l) => ({ value: l, label: SBData.LEVEL_LABELS[l] || l }));
-      buildChips(document.getElementById('levelChips'), levelItems, 'levels', (i) => i.label);
-
-      visualItems = SBData.VISUAL_KEYS.map((v) => ({ value: v, label: SBData.VISUAL_LABELS[v] }));
-      buildChips(document.getElementById('visualChips'), visualItems, 'visuals', (i) => i.label);
-
-      // Wired after subject/qtype/format items exist: wireRoundRangeSlider fires
-      // onChange -> render() -> syncChipVisuals() synchronously on setup, which
-      // reads every chip group's items.
+      // Wired after the subjects exist: wireRoundRangeSlider fires onChange ->
+      // render() -> syncFilters() synchronously on setup, which reads them.
       const maxRound = Math.max(1, ...(SBData.meta.rounds && SBData.meta.rounds.length ? SBData.meta.rounds : [1]));
       roundSliderApi = SBData.wireRoundRangeSlider({
         minInput: document.getElementById('roundMin'),
@@ -135,11 +132,6 @@
         maxRound: lastYear,
         label: (lo, hi) => `Years ${lo}-${hi}`,
         onChange: (lo, hi) => { state.yearRange = lo === firstYear && hi === lastYear ? null : [lo, hi]; state.page = 1; render(); },
-      });
-      document.getElementById('includeUnlabeledRounds').addEventListener('change', (e) => {
-        state.includeUnlabeled = e.target.checked;
-        state.page = 1;
-        render();
       });
 
       const tSelect = document.getElementById('tournamentSelect');
@@ -215,18 +207,16 @@
         if (roundSliderApi) roundSliderApi.reset();
         if (yearSliderApi) yearSliderApi.reset();
         state.yearRange = null;
-        document.getElementById('includeUnlabeledRounds').checked = true;
-        state.includeUnlabeled = true;
         state.random = false;
         historyMode = 'push';
         render();
       });
 
-      ui = { searchBox, typeRadios, ignoreOrder, exactWords, tSelect, includeUnlabeled: document.getElementById('includeUnlabeledRounds'), firstYear, lastYear };
+      ui = { searchBox, typeRadios, ignoreOrder, exactWords, tSelect, firstYear, lastYear };
       applyAddress();
       // Back and Forward go through the searches made.
       window.addEventListener('popstate', () => { applyAddress(); historyMode = 'none'; render(); });
-      syncChipVisuals();
+      syncFilters();
       wired = true;
       preview();
     });
@@ -252,16 +242,9 @@
     };
   }
 
-  function syncChipVisuals() {
-    [
-      [subjectItems, state.subjects],
-      [qtypeItems, state.qtypes],
-      [formatItems, state.formats],
-      [levelItems, state.levels],
-      [visualItems, state.visuals],
-    ].forEach(([items, set]) => {
-      items.forEach((i) => { i._el.classList.toggle('active', set.has(i.value)); i._el.setAttribute('aria-pressed', String(set.has(i.value))); });
-    });
+  function syncFilters() {
+    subjectItems.forEach((i) => { i._el.classList.toggle('active', state.subjects.has(i.value)); i._el.setAttribute('aria-pressed', String(state.subjects.has(i.value))); });
+    MENUS.forEach(({ key, el }) => { el.value = [...state[key]][0] || ''; });
   }
 
   /* ----- The search in the page's address (since December 6, 2026) -----
@@ -275,8 +258,10 @@
        searchType           question or answer (all, the default, isn't written)
        ignoreWordOrder=false, exactWords=true
        subject, qtype, format, level, visual, tournament
-                            the picked chips and tournaments, comma separated
-       minRound, maxRound, includeUnlabeled=false, minYear, maxYear
+                            what's picked, comma separated (one value at most
+                            for qtype, format, level and visual; an older
+                            link's two mean all)
+       minRound, maxRound, minYear, maxYear
        page                 the page of results (from 2)
        randomize=true       Random (a fresh handful each time it's opened)
      Search, Enter, Random, Clear all filters and the pager each add an
@@ -304,7 +289,6 @@
       if (lo > 1) add('minRound', lo);
       if (hi < roundTop()) add('maxRound', hi);
     }
-    if (!state.includeUnlabeled) add('includeUnlabeled', 'false');
     if (state.yearRange) {
       if (state.yearRange[0] > ui.firstYear) add('minYear', state.yearRange[0]);
       if (state.yearRange[1] < ui.lastYear) add('maxYear', state.yearRange[1]);
@@ -330,12 +314,14 @@
     const int = (k) => { const n = parseInt(url.get(k), 10); return Number.isFinite(n) ? n : null; };
     const clamp = (n, lo, hi) => Math.min(hi, Math.max(lo, n));
     const known = {
-      subjects: subjectItems, qtypes: qtypeItems, formats: formatItems, levels: levelItems, visuals: visualItems,
+      subjects: subjectItems,
       tournaments: SBData.meta.tournaments.map((t) => ({ value: t.slug })),
     };
+    MENUS.forEach(({ key, el }) => { known[key] = [...el.options]; });
     applying = true;
     try {
       LIST_PARAMS.forEach(([k, key]) => { state[key] = new Set(list(k).filter((v) => known[key].some((i) => i.value === v))); });
+      MENUS.forEach(({ key }) => { if (state[key].size > 1) state[key].clear(); });
       ui.tSelect.setMultiValues([...state.tournaments]);
       const answer = url.get('answer') || '';
       state.search = answer || url.get('query') || '';
@@ -347,8 +333,6 @@
       ui.ignoreOrder.checked = state.ignoreWordOrder;
       state.exactWords = url.get('exactWords') === 'true';
       ui.exactWords.checked = state.exactWords;
-      state.includeUnlabeled = url.get('includeUnlabeled') !== 'false';
-      ui.includeUnlabeled.checked = state.includeUnlabeled;
       roundSliderApi.setMax(SBData.maxRoundFor(state.tournaments));
       const top = roundTop();
       const rLo = clamp(int('minRound') || 1, 1, top);
@@ -365,7 +349,7 @@
 
   function render() {
     if (applying) return;
-    syncChipVisuals();
+    syncFilters();
     if (!ready) {
       // A filter used before the bank is in: the first questions on show
       // don't follow it, so they go, and the results come with the bank.
@@ -386,7 +370,6 @@
     const filtered = SBData.sortByPacketOrder(SBData.filterQuestions({
       subjects: state.subjects,
       roundRange: state.roundRange,
-      includeUnlabeled: state.includeUnlabeled,
       qtypes: state.qtypes,
       formats: state.formats,
       levels: state.levels,
@@ -402,7 +385,7 @@
     let pageItems;
     let totalPages = 1;
     if (state.random) {
-      const key = [state.search, state.searchType, state.ignoreWordOrder, state.exactWords, state.yearRange, [...state.subjects], [...state.qtypes], [...state.formats], [...state.levels], [...state.visuals], [...state.tournaments], state.roundRange, state.includeUnlabeled].map(String).join('|');
+      const key = [state.search, state.searchType, state.ignoreWordOrder, state.exactWords, state.yearRange, [...state.subjects], [...state.qtypes], [...state.formats], [...state.levels], [...state.visuals], [...state.tournaments], state.roundRange].map(String).join('|');
       if (!state.randomPick || state.randomKey !== key) {
         state.randomPick = SBData.shuffle(filtered).slice(0, RANDOM_COUNT);
         state.randomKey = key;

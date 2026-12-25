@@ -50,13 +50,7 @@
   SBData.LEVEL_LABELS = LEVEL_LABELS;
 
   // Visual questions (a packet's "visual bonus") come with one or more
-  // images, stored in data/img/ and named in the record's `im` list. The
-  // Visual filter has two values, like every other chip row: none selected
-  // means both.
-  const VISUAL_LABELS = { visual: 'Visual', text: 'Text only' };
-  const VISUAL_KEYS = ['visual', 'text'];
-  SBData.VISUAL_LABELS = VISUAL_LABELS;
-  SBData.VISUAL_KEYS = VISUAL_KEYS;
+  // images, stored in data/img/ and named in the record's `im` list.
   const IMG_DIR = 'data/img/';
 
   // Question/choice text sometimes has a bracketed pronunciation guide right
@@ -1472,10 +1466,13 @@
   };
 
   /* ---------------- Filtering ---------------- */
-  // opts: { subjects, roundRange:[min,max], yearRange:[min,max], includeUnlabeled, tournaments, formats, qtypes, levels, visuals, bookmarkedOnly,
+  // opts: { subjects, roundRange:[min,max], yearRange:[min,max], tournaments, formats, qtypes, levels, visuals, bookmarkedOnly,
   //         search, ignoreWordOrder (default true), searchType: 'all' | 'question' | 'answer', exactWords (default false) }
   // each of subjects/tournaments/formats/qtypes/levels/visuals is either null/empty (= all) or a Set/array of allowed values
   // (visuals holds 'visual' and/or 'text')
+  // Questions with no round number come with every round, and not with part of
+  // them: "Rounds 1-2" is only questions known to be from those rounds. (Since
+  // December 25, 2026; before, a switch said whether to include them.)
   SBData.filterQuestions = function (opts) {
     opts = opts || {};
     const subjects = toSetOrNull(opts.subjects);
@@ -1487,17 +1484,14 @@
     const bookmarkedOnly = !!opts.bookmarkedOnly;
     const bookmarks = bookmarkedOnly ? bookmarkSet() : null;
     const matchesSearch = SBData.searchMatcher(opts.search, opts.ignoreWordOrder, opts.searchType, opts.exactWords);
-    const roundRange = opts.roundRange || null; // [min, max] inclusive
+    let roundRange = opts.roundRange || null; // [min, max] inclusive
+    if (roundRange && roundRange[0] <= 1 && roundRange[1] >= SBData.maxRoundFor(tournaments)) roundRange = null; // every round
     const yearRange = opts.yearRange || null; // [min, max] inclusive
-    const includeUnlabeled = opts.includeUnlabeled !== false;
 
     // opts.pool: these questions instead of the whole bank.
     let out = (opts.pool || SBData.questions).filter((q) => {
       if (subjects && !subjects.has(q.subject)) return false;
-      if (roundRange) {
-        if (q.round == null) { if (!includeUnlabeled) return false; }
-        else if (q.round < roundRange[0] || q.round > roundRange[1]) return false;
-      }
+      if (roundRange && (q.round == null || q.round < roundRange[0] || q.round > roundRange[1])) return false;
       if (yearRange && (q.year == null || q.year < yearRange[0] || q.year > yearRange[1])) return false;
       if (tournaments && !tournaments.has(q.tSlug)) return false;
       if (formats && !formats.has(q.format)) return false;

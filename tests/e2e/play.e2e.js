@@ -173,7 +173,7 @@ test('Clear all filters puts tournaments and rounds back and deselects every sub
   const { ctx, page } = await freshPlay();
   const all = await page.locator('#matchCount').innerText();
   await page.locator('#subjectButtons .btn-subject[data-subject="bio"]').click();
-  await page.locator('#toggleUnlabeled').click({ force: true });
+  await page.evaluate(() => { const el = document.getElementById('roundMax'); el.value = 2; el.dispatchEvent(new Event('input')); });
   assert.notStrictEqual(await page.locator('#matchCount').innerText(), all);
   await page.locator('#clearFilters').click();
   assert.strictEqual(await page.locator('#matchCount').innerText(), all, 'no subject picked plays every subject');
@@ -354,14 +354,15 @@ test('with nothing to play Next is off, and n says why in an alert', async () =>
   await page.locator('#setMode').selectOption('random');
   assert.ok(await next.isEnabled());
   // Random Questions with settings nothing matches: a tournament with no
-  // round numbers, and "Include questions with no round number" off.
+  // round numbers, and only some of the rounds.
   await page.evaluate(() => {
     const t = SBData.meta.tournaments.find((x) => SBData.questions.every((q) => q.tSlug !== x.slug || q.round == null));
     const el = document.getElementById('tournamentSelect');
     el.setMultiValues([t.slug]);
     el.dispatchEvent(new Event('change'));
   });
-  await page.locator('#toggleUnlabeled').click();
+  assert.doesNotMatch(await page.locator('#matchCount').innerText(), /^0 /, 'every round: its questions are in');
+  await page.evaluate(() => { const el = document.getElementById('roundMax'); el.value = 2; el.dispatchEvent(new Event('input')); });
   assert.match(await page.locator('#matchCount').innerText(), /^0 questions match/);
   assert.ok(await next.isDisabled());
   await page.keyboard.press('n');

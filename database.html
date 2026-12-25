@@ -22,7 +22,7 @@
 <meta property="og:url" content="https://sbreader.org/database" />
 <meta name="twitter:card" content="summary" />
 <link rel="stylesheet" href="css/bootstrap.min.css?v=8f8173cb2d" />
-<link rel="stylesheet" href="css/style.css?v=6ffa010acb" />
+<link rel="stylesheet" href="css/style.css?v=f54e9c560a" />
 <script src="js/site.js?v=e00ff4d105"></script>
 <link rel="preload" href="data/meta.json" as="fetch" crossorigin />
 <link rel="icon" href="favicon.ico" sizes="32x32" />
@@ -34,7 +34,7 @@
 <meta name="theme-color" content="#333333" media="(prefers-color-scheme: dark)" />
 <!-- Loaded here rather than at the end of <body> so the question bank starts
      downloading at once, while the rest of the page loads. -->
-<script src="js/data.js?v=a1ee595b49"></script>
+<script src="js/data.js?v=0d988acfbb"></script>
 <script>SBData.load();</script>
 </head>
 <body>
@@ -124,8 +124,8 @@
       </div>
     </div>
   </div>
-  <!-- The filters' boxes, switched off until js/database.js puts its own in
-       their place, so the results under them don't jump down. -->
+  <!-- The subjects' boxes, switched off until js/database.js puts its own in
+       their place, and the menus, off until it has wired them, so the results under them don't jump down. -->
   <div class="row g-2 mb-2 filter-groups">
     <div class="col-12 col-lg-6">
       <div class="chip-row" id="subjectChips" role="group" aria-label="Subjects">
@@ -138,23 +138,28 @@
       </div>
     </div>
     <div class="col-12 col-lg-6">
-      <div class="filter-chip-groups">
-        <div class="chip-row" id="qtypeChips" role="group" aria-label="Question type">
-          <button type="button" class="chip" aria-pressed="false" disabled>Toss-up</button>
-          <button type="button" class="chip" aria-pressed="false" disabled>Bonus</button>
-        </div>
-        <div class="chip-row" id="formatChips" role="group" aria-label="Format">
-          <button type="button" class="chip" aria-pressed="false" disabled>Multiple Choice</button>
-          <button type="button" class="chip" aria-pressed="false" disabled>Short Answer</button>
-        </div>
-        <div class="chip-row" id="levelChips" role="group" aria-label="Level">
-          <button type="button" class="chip" aria-pressed="false" disabled>High School</button>
-          <button type="button" class="chip" aria-pressed="false" disabled>Middle School</button>
-        </div>
-        <div class="chip-row" id="visualChips" role="group" aria-label="Visual questions">
-          <button type="button" class="chip" aria-pressed="false" disabled>Visual</button>
-          <button type="button" class="chip" aria-pressed="false" disabled>Text only</button>
-        </div>
+      <!-- As QB Reader's "All questions" menu, one for each pair. -->
+      <div class="filter-selects">
+        <select class="form-select" id="qtypeSelect" aria-label="Question type" disabled>
+          <option value="">All questions</option>
+          <option value="tossup">Toss-ups</option>
+          <option value="bonus">Bonuses</option>
+        </select>
+        <select class="form-select" id="formatSelect" aria-label="Format" disabled>
+          <option value="">All formats</option>
+          <option value="MC">Multiple Choice</option>
+          <option value="SA">Short Answer</option>
+        </select>
+        <select class="form-select" id="levelSelect" aria-label="Level" disabled>
+          <option value="">All levels</option>
+          <option value="hs">High School</option>
+          <option value="ms">Middle School</option>
+        </select>
+        <select class="form-select" id="visualSelect" aria-label="Visual questions" disabled>
+          <option value="">Visual and text</option>
+          <option value="visual">Visual only</option>
+          <option value="text">Text only</option>
+        </select>
       </div>
     </div>
   </div>
@@ -172,10 +177,6 @@
       <input class="form-check-input" type="radio" name="searchType" id="searchTypeAnswer" value="answer" />
       <label class="form-check-label" for="searchTypeAnswer">Answer only</label>
     </div>
-  </div>
-  <div class="form-check form-switch">
-    <input class="form-check-input" type="checkbox" role="switch" id="includeUnlabeledRounds" checked />
-    <label class="form-check-label" for="includeUnlabeledRounds">Include questions with no round number</label>
   </div>
   <div class="form-check form-switch">
     <input class="form-check-input" type="checkbox" role="switch" id="ignoreWordOrder" checked />
@@ -198,7 +199,7 @@
   <nav id="pagination" aria-label="Result pages"></nav>
 </div>
 
-<script src="js/database.js?v=02073e1906"></script>
+<script src="js/database.js?v=ea7bc0665b"></script>
 <script src="js/config.js?v=d72942fd70"></script>
 <script src="js/account-core.js?v=aba60751ad"></script>
 <script src="js/account.js?v=fa11bc8849"></script>

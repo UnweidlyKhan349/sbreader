@@ -511,3 +511,22 @@ test('a tournament whose file fails is left out and named; only when all fail do
   assert.match(off.missingText(), /2 tournaments aren't saved on this device/);
   await assert.rejects(run({ a: 500, b: 500, c: 500 }), /HTTP 500/);
 });
+
+test('questions with no round number come with every round, and not with part of them', () => {
+  const { SBData } = globalThis;
+  const top = SBData.maxRoundFor(null);
+  const n = (opts) => SBData.filterQuestions(opts).length;
+  const unnumbered = SBData.questions.filter((q) => q.round == null).length;
+  assert.ok(unnumbered > 0);
+  assert.strictEqual(n({ roundRange: [1, top] }), SBData.questions.length);
+  assert.strictEqual(n({ roundRange: null }), SBData.questions.length);
+  assert.strictEqual(n({ roundRange: [1, 2] }), SBData.questions.filter((q) => q.round === 1 || q.round === 2).length);
+  assert.strictEqual(n({ roundRange: [2, top] }) + n({ roundRange: [1, 1] }) + unnumbered, SBData.questions.length);
+  // Every round of the picked tournaments, which can be fewer than the bank's.
+  const bySlug = new Map();
+  SBData.questions.forEach((q) => { const t = bySlug.get(q.tSlug) || { none: 0, all: 0 }; t.all++; if (q.round == null) t.none++; bySlug.set(q.tSlug, t); });
+  const [slug, t] = [...bySlug].find(([k, x]) => x.none && x.none < x.all && SBData.maxRoundFor([k]) < top);
+  const own = SBData.maxRoundFor([slug]);
+  assert.strictEqual(n({ tournaments: [slug], roundRange: [1, own] }), t.all);
+  assert.ok(n({ tournaments: [slug], roundRange: [1, own - 1] }) <= t.all - t.none);
+});

@@ -248,6 +248,14 @@ test('a round change reaches the room as the slider moves, on one line that foll
   await g.mouse.up(); await g.waitForTimeout(800);
   assert.strictEqual((await events()).length, 1);
   assert.strictEqual(await a.locator('#mpSettingsRoundRangeLabel').innerText(), await g.locator('#mpSettingsRoundRangeLabel').innerText(), 'everyone\'s slider follows');
+  // Part of the rounds leaves out the questions with no round number, for everyone.
+  for (const p of [a, g]) {
+    const [shown, want] = await p.evaluate(() => {
+      const hi = +document.getElementById('mpSettingsRoundMax').value;
+      return [parseInt(document.getElementById('mpSettingsMatchCount').textContent.replace(/\D/g, ''), 10), SBData.questions.filter((q) => q.round != null && q.round <= hi).length];
+    });
+    assert.strictEqual(shown, want);
+  }
   // Another player's change to the rounds gets its own line; the same
   // player's next one edits theirs.
   const release = async (p, steps) => {

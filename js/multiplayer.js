@@ -88,7 +88,6 @@
       subjects: values.subjects,
       roundRange: values.roundRange,
       yearRange: values.yearRange,
-      includeUnlabeled: values.includeUnlabeled !== false,
       tournaments: values.tournaments,
     }));
   }
@@ -97,7 +96,7 @@
     return {
       mode: 'random', setName: '', packetNumbers: '', rebuzz: false, skip: true, timer: true, isPublic: isPublic !== false, locked: false,
       subjects: new Set(SBData.meta.subjects.map((x) => x.key)), qtypes: new Set(), formats: new Set(), levels: new Set(), visuals: new Set(),
-      tournaments: new Set(), roundRange: null, yearRange: null, includeUnlabeled: true,
+      tournaments: new Set(), roundRange: null, yearRange: null,
     };
   }
 
@@ -1330,7 +1329,7 @@
       // November 25, 2026), so any kept in a room's saved settings by an
       // older copy are dropped, as cleanHostMessage drops them from messages.)
       subjects: new Set(f.subjects), qtypes: new Set(), formats: new Set(), levels: new Set(), visuals: new Set(),
-      tournaments: new Set(f.tournaments || []), roundRange: f.roundRange || null, yearRange: null, includeUnlabeled: f.includeUnlabeled !== false,
+      tournaments: new Set(f.tournaments || []), roundRange: f.roundRange || null, yearRange: null,
     };
   }
 
@@ -1716,7 +1715,7 @@
       rebuzz: !!f.rebuzz, skip: f.skip !== false, timer: true, isPublic: f.isPublic !== false,
       locked: f.locked === true && f.isPublic === false,
       subjects: [...f.subjects], qtypes: [...f.qtypes], formats: [...f.formats], levels: [...f.levels], visuals: [...(f.visuals || [])],
-      tournaments: [...f.tournaments], roundRange: f.roundRange, yearRange: f.yearRange || null, includeUnlabeled: f.includeUnlabeled,
+      tournaments: [...f.tournaments], roundRange: f.roundRange, yearRange: f.yearRange || null,
       rate: myState.rate,
     };
   }
@@ -1878,7 +1877,7 @@
       hostApplySettingsFromValues({
         mode: msg.mode, setName: msg.setName, packetNumbers: msg.packetNumbers, rebuzz: msg.rebuzz, skip: msg.skip, timer: true, isPublic: msg.isPublic, locked: msg.locked,
         subjects: new Set(msg.subjects), qtypes: new Set(msg.qtypes), formats: new Set(msg.formats), levels: new Set(msg.levels), visuals: new Set(msg.visuals || []), tournaments: new Set(msg.tournaments),
-        roundRange: msg.roundRange, yearRange: msg.yearRange, includeUnlabeled: msg.includeUnlabeled, rate: msg.rate, seq: msg.seq,
+        roundRange: msg.roundRange, yearRange: msg.yearRange, rate: msg.rate, seq: msg.seq,
       }, connId);
       // Someone else changed the room's settings: show it in this player's
       // sidebar too (the others hear it as a 'settingsState').
@@ -3895,10 +3894,10 @@
   // times (this player's click, the room's echo, the repaint).
   const countCache = { key: null, n: 0 };
   function countFor(v) {
-    const key = JSON.stringify([v.mode, v.setName, v.packetNumbers, [...v.subjects].sort(), [...(v.tournaments || [])].sort(), v.roundRange, v.yearRange, v.includeUnlabeled !== false]);
+    const key = JSON.stringify([v.mode, v.setName, v.packetNumbers, [...v.subjects].sort(), [...(v.tournaments || [])].sort(), v.roundRange, v.yearRange]);
     if (countCache.key === key) return countCache.n;
     const n = SBData.filterQuestions({
-      subjects: v.subjects, roundRange: v.roundRange, yearRange: v.yearRange, includeUnlabeled: v.includeUnlabeled !== false, tournaments: v.tournaments,
+      subjects: v.subjects, roundRange: v.roundRange, yearRange: v.yearRange, tournaments: v.tournaments,
     }).length;
     countCache.key = key;
     countCache.n = n;
@@ -3929,8 +3928,7 @@
 
   // Clear all filters: every tournament and round, no subject picked
   // (which plays every subject; a one-subject room keeps its subject),
-  // questions with no round number included, and all of a set's packets;
-  // sent as one change.
+  // and all of a set's packets; sent as one change.
   function clearRoomFilters() {
     const f = midGameFilterState;
     suppressSettingsApplyEcho = true;
@@ -3941,8 +3939,6 @@
         f.subjects.clear();
         if (categories) categories.sync();
       }
-      f.includeUnlabeled = true;
-      document.getElementById('mpToggleUnlabeled').checked = true;
       f.packetNumbers = '';
       if (midGameRoundSliderApi) { midGameRoundSliderApi.setMax(SBData.maxRoundFor(f.tournaments)); midGameRoundSliderApi.reset(); }
       f.roundRange = null;
@@ -3988,7 +3984,7 @@
     document.getElementById('mpClearStats').addEventListener('click', (e) => { e.preventDefault(); e.currentTarget.blur(); doClearStats(); });
 
     // Room switches (shared).
-    [['mpTogglePublic', 'isPublic'], ['mpToggleLock', 'locked'], ['mpToggleRebuzz', 'rebuzz'], ['mpToggleSkip', 'skip'], ['mpToggleUnlabeled', 'includeUnlabeled']].forEach(([id, key]) => {
+    [['mpTogglePublic', 'isPublic'], ['mpToggleLock', 'locked'], ['mpToggleRebuzz', 'rebuzz'], ['mpToggleSkip', 'skip']].forEach(([id, key]) => {
       const el = document.getElementById(id);
       el.addEventListener('change', () => {
         midGameFilterState[key] = el.checked;
@@ -4037,8 +4033,7 @@
       if (midGameRoundSliderApi && f.roundRange) midGameRoundSliderApi.setRange(f.roundRange[0], f.roundRange[1]);
       else if (midGameRoundSliderApi) {
         // Every round (someone cleared the filters): the handles go to the
-        // ends, and the range stays "none" rather than becoming [1, max],
-        // which would leave out unnumbered rounds when those are off.
+        // ends, and the range stays "none" rather than becoming [1, max].
         const top = SBData.maxRoundFor(f.tournaments);
         midGameRoundSliderApi.setMax(top);
         midGameRoundSliderApi.setRange(1, top);
@@ -4055,7 +4050,6 @@
       document.getElementById('mpToggleLock').disabled = !!lobby || f.isPublic !== false;
       // A one-subject room shows its subject switched on, and can't change it.
       categories.setDisabled(fixedSubjectLobby());
-      document.getElementById('mpToggleUnlabeled').checked = f.includeUnlabeled !== false;
       categories.sync();
     } finally {
       suppressSettingsApplyEcho = false;
@@ -4180,7 +4174,7 @@
         mode: values.mode, setName: values.setName, packetNumbers: values.packetNumbers,
         rebuzz: values.rebuzz, skip: values.skip, timer: values.timer, isPublic: values.isPublic, locked: values.locked,
         subjects: [...values.subjects], qtypes: [], formats: [], levels: [], visuals: [],
-        tournaments: [...values.tournaments], roundRange: values.roundRange, yearRange: values.yearRange, includeUnlabeled: values.includeUnlabeled,
+        tournaments: [...values.tournaments], roundRange: values.roundRange, yearRange: values.yearRange,
         rate: values.rate,
       });
     }

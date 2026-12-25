@@ -389,7 +389,7 @@ for (const [width, height] of [[320, 568], [768, 700], [1300, 800]]) {
     await page.route(/data\/bank\//, async (r) => { await bank.wait; await r.continue(); });
     await page.goto(server.url + 'database', { waitUntil: 'commit' });
     await page.waitForSelector('.dropdown-checklist');
-    const layout = () => page.evaluate(() => ['results', 'yearSlider', 'roundSlider', 'subjectChips', 'visualChips'].map((id) => {
+    const layout = () => page.evaluate(() => ['results', 'yearSlider', 'roundSlider', 'subjectChips', 'qtypeSelect', 'visualSelect'].map((id) => {
       const r = document.getElementById(id).getBoundingClientRect();
       return [id, r.left, r.top + window.scrollY, r.width].join(' ');
     }));
@@ -401,6 +401,8 @@ for (const [width, height] of [[320, 568], [768, 700], [1300, 800]]) {
     await page.waitForFunction(() => /\d/.test(document.getElementById('yearRangeLabel').textContent));
     assert.deepStrictEqual(await layout(), before);
     assert.deepStrictEqual(await chips(), names, 'database.html lists the boxes js/database.js makes');
+    assert.deepStrictEqual(await page.evaluate(() => ['qtype', 'format', 'level'].map((k) => [...document.getElementById(k + 'Select').options].map((o) => o.value).filter(Boolean).sort().join())),
+      await page.evaluate(() => ['qtypes', 'formats', 'levels'].map((k) => [...SBData.meta[k]].sort().join())), 'and every type, format and level');
     await page.locator('#subjectChips .chip[data-subject="phys"]').click();
     assert.strictEqual(await page.locator('#subjectChips .chip.active').innerText(), 'Physics');
     bank.open();
@@ -411,6 +413,78 @@ for (const [width, height] of [[320, 568], [768, 700], [1300, 800]]) {
     await ctx.close();
   });
 }
+
+test('Database: one menu each for type, format, level and visual, in the address and cleared with the rest', async () => {
+  const ctx = await newContext(browser);
+  const page = await openPage(ctx, server.url + 'database');
+  const loaded = (p) => p.waitForFunction(() => /seconds\)/.test(document.getElementById('resultCount').textContent), null, { timeout: 60000 });
+  await loaded(page);
+  const all = await results(page);
+  const IDS = ['qtypeSelect', 'formatSelect', 'levelSelect', 'visualSelect'];
+  const picked = (p) => p.evaluate((ids) => ids.map((id) => document.getElementById(id).selectedOptions[0].textContent), IDS);
+  assert.deepStrictEqual(await picked(page), ['All questions', 'All formats', 'All levels', 'Visual and text']);
+  for (const [id, value] of [['qtypeSelect', 'tossup'], ['formatSelect', 'MC'], ['levelSelect', 'ms']]) {
+    const before = await results(page);
+    await page.locator('#' + id).selectOption(value);
+    assert.ok(await results(page) < before, id);
+  }
+  await page.locator('#visualSelect').selectOption('text');
+  assert.strictEqual(new URL(page.url()).search, '?qtype=tossup&format=MC&level=ms&visual=text');
+  const again = await openPage(ctx, page.url());
+  await loaded(again);
+  assert.deepStrictEqual(await picked(again), ['Toss-ups', 'Multiple Choice', 'Middle School', 'Text only']);
+  assert.strictEqual(await results(again), await results(page));
+  // A link from when both of a pair could be on, and the round switch off.
+  const old = await openPage(ctx, server.url + 'database?qtype=tossup,bonus&level=hs&includeUnlabeled=false');
+  await loaded(old);
+  assert.deepStrictEqual(await picked(old), ['All questions', 'All formats', 'High School', 'Visual and text']);
+  assert.strictEqual(new URL(old.url()).search, '?level=hs');
+  // Part of the rounds leaves out questions with no round number.
+  await page.locator('#clearFilters').click();
+  assert.deepStrictEqual(await picked(page), ['All questions', 'All formats', 'All levels', 'Visual and text']);
+  assert.strictEqual(await results(page), all);
+  await page.evaluate(() => { const el = document.getElementById('roundMax'); el.value = 2; el.dispatchEvent(new Event('input')); });
+  assert.strictEqual(await results(page), await page.evaluate(() => SBData.questions.filter((q) => q.round === 1 || q.round === 2).length));
+  assert.deepStrictEqual([...page.errors, ...again.errors, ...old.errors], []);
+  await ctx.close();
+});
+
+test('Database: the filters fit at every screen size, with no menu cut off', async () => {
+  const ctx = await newContext(browser);
+  const page = await openPage(ctx, server.url + 'database');
+  await page.waitForFunction(() => /seconds\)/.test(document.getElementById('resultCount').textContent), null, { timeout: 60000 });
+  for (const width of [320, 349, 350, 360, 390, 399, 400, 430, 575, 576, 767, 768, 820, 991, 992, 1024, 1199, 1200, 1440, 1920]) {
+    await page.setViewportSize({ width, height: 800 });
+    const r = await page.evaluate(() => {
+      const box = (el) => el.getBoundingClientRect();
+      const menus = [...document.querySelectorAll('.filter-selects select')];
+      const probe = document.createElement('span');
+      probe.style.cssText = 'position:absolute;visibility:hidden;white-space:nowrap';
+      document.body.appendChild(probe);
+      const cut = menus.filter((m) => {
+        const c = getComputedStyle(m);
+        probe.style.font = c.font;
+        const widest = Math.max(...[...m.options].map((o) => { probe.textContent = o.textContent; return box(probe).width; }));
+        return widest > m.clientWidth - parseFloat(c.paddingLeft) - parseFloat(c.paddingRight) + 0.5;
+      }).map((m) => m.id);
+      probe.remove();
+      const [s, f] = [box(document.getElementById('subjectChips')), box(document.querySelector('.filter-selects'))];
+      return {
+        cut, sideways: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+        rows: new Set(menus.map((m) => Math.round(box(m).top))).size,
+        beside: f.left > s.right - 1, level: Math.abs(f.top - s.top) < 1 && Math.abs(f.bottom - s.bottom) < 1, right: Math.abs(f.right - box(document.getElementById('randomBtn')).right) < 1,
+      };
+    });
+    const at = `at ${width} px: ${JSON.stringify(r)}`;
+    assert.deepStrictEqual(r.cut, [], at);
+    assert.strictEqual(r.sideways, 0, at);
+    assert.strictEqual(r.rows, width < 350 ? 4 : width >= 768 && width < 992 ? 1 : 2, at);
+    assert.ok(r.right, at);
+    assert.strictEqual(r.beside, width >= 992, at);
+    if (width >= 992) assert.ok(r.level, at);
+  }
+  await ctx.close();
+});
 
 test('on a phone a long answer takes the card\'s width with its links under it, and a set\'s table has short headings', async () => {
   const ctx = await newContext(browser, { viewport: { width: 320, height: 568 } });

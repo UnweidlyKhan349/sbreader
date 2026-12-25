@@ -277,6 +277,9 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
    was a third of the row). */
 #tournamentFilterCell { min-height: 2.375rem; }
 @media (min-width: 992px) { #tournamentFilterCell { width: 16rem; } }
+/* On a phone, where the sliders sit one above the other, both labels are as
+   wide as the longer one, so the tracks line up. */
+@media (max-width: 575.98px) { #tournamentFilterCell ~ * #roundRangeLabel { min-width: 8.77rem; } }
 /* On a phone the result count takes two lines beside "Clear all filters", and
    has room for both from the start, so the results don't move down when
    "Loading…" becomes the count. */
@@ -289,19 +292,16 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
    the row, so the subjects go two to a row there. (Before November 25, 2026
    it wrapped onto two lines, making its row taller than the other.) */
 @media (max-width: 359.98px) { #subjectChips { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-/* The other filters fill the right half: a 2 x 2 grid of pairs, each chip
-   stretched to share its cell. One pair per row on phones, where two won't
-   fit. From 992 px (when they move beside the subjects) to 1199 px the chips
-   are a little smaller so two pairs still fit a row: one pair per row there
-   left an empty space under the subjects. */
-.filter-chip-groups { display: grid; grid-template-columns: 1fr; gap: .375rem 1rem; }
-@media (min-width: 576px) { .filter-chip-groups { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 992px) and (max-width: 1199.98px) {
-  .filter-chip-groups { column-gap: .5rem; }
-  .filter-chip-groups .chip { padding: .375rem .4rem; font-size: .9375rem; }
-}
-.filter-chip-groups .chip-row { flex-wrap: nowrap; }
-.filter-chip-groups .chip { flex: 1 1 0; justify-content: center; text-align: center; white-space: nowrap; }
+/* The four menus fill the right half, two by two, as tall as the subjects'
+   two rows. Between 768 and 991 px, where they go under the subjects, all four
+   fit one row. On a phone their sides are a little tighter, so "Multiple
+   Choice" isn't cut off; under 350 px two don't fit side by side at all.
+   They look the same while they wait to be wired. */
+.filter-selects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .375rem; }
+@media (min-width: 768px) and (max-width: 991.98px) { .filter-selects { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 399.98px) { .filter-selects .form-select { padding-left: .5rem; padding-right: 1.75rem; background-position: right .5rem center; } }
+@media (max-width: 349.98px) { .filter-selects { grid-template-columns: 1fr; } }
+.filter-selects .form-select:disabled { background-color: var(--bs-body-bg); color: var(--bs-body-color); opacity: 1; }
 .chip.active { background: var(--chip-color); border-color: var(--chip-color); color: #fff; }
 /* A box that's on keeps its colour on hover: only clicking changes it.
    (It darkened on hover until November 26, 2026.) */
