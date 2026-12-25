@@ -745,7 +745,7 @@ html.mp-direct #lobbyScreen { display: none !important; }
 }
 /* Phones: the Set List leaves out its Type and packet-count columns (a
    set's own page lists its packets), says "TUs" and "Bonuses" for "# of
-   Toss-ups" and "# of Bonuses", "HS"/"MS" for the level, and uses smaller
+   Toss-ups" and "# of Bonuses", "HS"/"MS" for the difficulty, and uses smaller
    text with less padding, so it fits on screen instead of behind a sideways
    scroll. */
 @media (max-width: 575.98px) {

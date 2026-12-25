@@ -13,16 +13,16 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>SBReader - Database</title>
-<meta name="description" content="Search and filter 100,000+ Science Bowl toss-ups and bonuses by subject, tournament, round, level and format. Biology, chemistry, physics, math, earth &amp; space and energy questions from real packets." />
+<meta name="description" content="Search and filter 100,000+ Science Bowl toss-ups and bonuses by subject, tournament, round, difficulty and format. Biology, chemistry, physics, math, earth &amp; space and energy questions from real packets." />
 <link rel="canonical" href="https://sbreader.org/database" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="SBReader" />
 <meta property="og:title" content="Science Bowl Question Catalog – Search 100,000+ Questions" />
-<meta property="og:description" content="Search and filter 100,000+ Science Bowl toss-ups and bonuses by subject, tournament, round, level and format. Biology, chemistry, physics, math, earth &amp; space and energy questions from real packets." />
+<meta property="og:description" content="Search and filter 100,000+ Science Bowl toss-ups and bonuses by subject, tournament, round, difficulty and format. Biology, chemistry, physics, math, earth &amp; space and energy questions from real packets." />
 <meta property="og:url" content="https://sbreader.org/database" />
 <meta name="twitter:card" content="summary" />
 <link rel="stylesheet" href="css/bootstrap.min.css?v=8f8173cb2d" />
-<link rel="stylesheet" href="css/style.css?v=f54e9c560a" />
+<link rel="stylesheet" href="css/style.css?v=39ea3bdb3c" />
 <script src="js/site.js?v=e00ff4d105"></script>
 <link rel="preload" href="data/meta.json" as="fetch" crossorigin />
 <link rel="icon" href="favicon.ico" sizes="32x32" />
@@ -85,7 +85,7 @@
 <div class="container-xl mt-3 mb-5">
   <p class="lead">Search the database that powers SB Reader.</p>
   <p>
-    Browse and search every toss-up and bonus in the question bank, and narrow the results by subject, tournament, year, round, level and format.
+    Browse and search every toss-up and bonus in the question bank, and narrow the results by subject, tournament, year, round, difficulty and format.
     The <a href="set-list">set list</a> shows every tournament. The <a href="frequency-list/">frequency list</a> shows the most common answers in each subject.
   </p>
 
@@ -150,8 +150,8 @@
           <option value="MC">Multiple Choice</option>
           <option value="SA">Short Answer</option>
         </select>
-        <select class="form-select" id="levelSelect" aria-label="Level" disabled>
-          <option value="">All levels</option>
+        <select class="form-select" id="levelSelect" aria-label="Difficulty" disabled>
+          <option value="">All difficulties</option>
           <option value="hs">High School</option>
           <option value="ms">Middle School</option>
         </select>

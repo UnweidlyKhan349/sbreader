@@ -580,5 +580,6 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - On a phone, a long answer uses the whole width, with Stats and Report under it, and a set's table has short headings (TUs, Bonuses).
 - Dialogs open and close at once, as on QB Reader; the fade and slide are gone.
 - Sliders: with both handles on one round the label says "Rounds 1-1" (Years too), and on Database the track no longer moves or changes length as the numbers do.
-- Database: question type, format, level and visual are now four menus, as on QB Reader ("All questions", "Toss-ups", "Bonuses"), instead of eight buttons.
+- Database: question type, format, difficulty and visual are now four menus, as on QB Reader ("All questions", "Toss-ups", "Bonuses"), instead of eight buttons.
 - Play, Multiplayer and Database: the "Include questions with no round number" switch is gone. Those questions are included with every round, and left out when you pick only some rounds.
+- "Level" (high school or middle school) is now called "Difficulty" on the Database, the Set List and Stats, as on QB Reader.

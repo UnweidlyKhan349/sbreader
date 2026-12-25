@@ -414,7 +414,7 @@ for (const [width, height] of [[320, 568], [768, 700], [1300, 800]]) {
   });
 }
 
-test('Database: one menu each for type, format, level and visual, in the address and cleared with the rest', async () => {
+test('Database: one menu each for type, format, difficulty and visual, in the address and cleared with the rest', async () => {
   const ctx = await newContext(browser);
   const page = await openPage(ctx, server.url + 'database');
   const loaded = (p) => p.waitForFunction(() => /seconds\)/.test(document.getElementById('resultCount').textContent), null, { timeout: 60000 });
@@ -422,7 +422,7 @@ test('Database: one menu each for type, format, level and visual, in the address
   const all = await results(page);
   const IDS = ['qtypeSelect', 'formatSelect', 'levelSelect', 'visualSelect'];
   const picked = (p) => p.evaluate((ids) => ids.map((id) => document.getElementById(id).selectedOptions[0].textContent), IDS);
-  assert.deepStrictEqual(await picked(page), ['All questions', 'All formats', 'All levels', 'Visual and text']);
+  assert.deepStrictEqual(await picked(page), ['All questions', 'All formats', 'All difficulties', 'Visual and text']);
   for (const [id, value] of [['qtypeSelect', 'tossup'], ['formatSelect', 'MC'], ['levelSelect', 'ms']]) {
     const before = await results(page);
     await page.locator('#' + id).selectOption(value);
@@ -441,7 +441,7 @@ test('Database: one menu each for type, format, level and visual, in the address
   assert.strictEqual(new URL(old.url()).search, '?level=hs');
   // Part of the rounds leaves out questions with no round number.
   await page.locator('#clearFilters').click();
-  assert.deepStrictEqual(await picked(page), ['All questions', 'All formats', 'All levels', 'Visual and text']);
+  assert.deepStrictEqual(await picked(page), ['All questions', 'All formats', 'All difficulties', 'Visual and text']);
   assert.strictEqual(await results(page), all);
   await page.evaluate(() => { const el = document.getElementById('roundMax'); el.value = 2; el.dispatchEvent(new Event('input')); });
   assert.strictEqual(await results(page), await page.evaluate(() => SBData.questions.filter((q) => q.round === 1 || q.round === 2).length));
