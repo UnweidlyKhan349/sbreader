@@ -8,7 +8,7 @@
 "96079":{"al":"Y) 360 (Trick: 6! ways to arrange 6 distinct letters, divided by 2! for the two E’s)"},
 "96082":{"q":"How many edges are there in a regular prism with 16 sides?","al":"30 (Solution: there’s 1 base and 15 triangular faces, so edges)"},
 "96083":{"al":"2 only"},
-"96084":{"al":"Möbius strip"},
+"96084":{"q":"What is the name of the figure which only contains one surface?","al":"Möbius strip"},
 "96085":{"al":"Interphase"},
 "96088":{"q":"Mendel wants to run a dihybrid cross on pea plants! He is looking at the phenotypes of two traits: pea color and pea texture. Assume that the green color is dominant to the yellow color and the round texture is dominant to a wrinkly texture. What is the proportion of the offspring that will have yellow round peas?"},
 "96089":{"q":"Given a DNA sequence of AAATTGC find the complementary strand’s sequence."},

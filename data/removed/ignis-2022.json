@@ -18,7 +18,7 @@
 {"rl": "Ignis_DE7", "r": 7, "u": "https://lebot.djiang.xyz/packets/IGNIS%202022/Ignis_DE7.pdf","q":[
 {"i":70637,"s":"math","f":"SA","qt":"tossup","n":2,"q":"Find the derivative of min(sin x, cos x, tan x) at the point x = π/6.","a":{"t":"√3/2"},"x":"Also asked in this set, where it is played (question 10517)","pg":3},
 {"i":10542,"s":"math","f":"SA","qt":"bonus","n":14,"q":"A function is given as f(x) = a − √(a^2 + x^2) where a is a constant. Using a first-order Maclaurin series approximation, compute the value of f(√2).","a":{"t":"−1/a"},"x":"Also asked in this set, where it is played (question 70640)","pg":15},
-{"i":70641,"s":"bio","f":"SA","qt":"bonus","n":17,"q":"The family of catecholamines is dervived from tyrosine. Identify all of the following three molecules that are catecholamines: 1) Glutamine; 2) Gaba; 3) Dopamine.","a":{"t":"3 only"},"x":"Also asked in this set, where it is played (question 10548)","pg":18},
+{"i":70641,"s":"bio","f":"SA","qt":"bonus","n":17,"q":"The family of catecholamines is derived from tyrosine. Identify all of the following three molecules that are catecholamines: 1) Glutamine; 2) Gaba; 3) Dopamine.","a":{"t":"3 only"},"x":"Also asked in this set, where it is played (question 10548)","pg":18},
 {"i":10554,"s":"math","f":"SA","qt":"bonus","n":20,"q":"What is the derivative of x^x at x = e?","a":{"t":"2e^e"},"x":"Also asked in this set, where it is played (question 70642)","pg":21}
 ]},
 {"rl": "Ignis_DE3", "r": 8, "u": "https://lebot.djiang.xyz/packets/IGNIS%202022/Ignis_DE3.pdf","q":[

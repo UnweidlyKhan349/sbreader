@@ -1,0 +1,1627 @@
+# Fact check of the whole bank (docs/audit/HANDOFF.md, "The fact check"). Part 5: chunks 100 110 126 128 130 132 134 136 138 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 161 163 165 167 168 170 176. Same form as part 1.
+== READER
+68142|q|["A quasar emits a periodic radio pulse that travels","Light from a distant quasar travels"]|quasars do not send periodic radio pulses (pulsars do), and a radio pulse gives no spectrum near 1200 angstroms
+68233|q|["Along the instability strip on the Hertzsprung–Russell diagram,","On the Hertzsprung–Russell diagram,"]|Mira variables are asymptotic giant branch long-period variables, not on the instability strip
+68290|q|["Z) Chlorite","Z) Greenschist"]|chlorite is a mineral (and a zone), not a metamorphic facies
+68310|doubt||a glacial meltwater influx can also layer a lake by density, so "1 only" is probably too narrow
+68398|a|1, 2, 3|Titan has very few craters (its surface is young and reworked), far fewer than heavily cratered parts of Enceladus; Mimas is closest to saturation
+68409|q|["It has a dark streak,","It has a light brown streak,"]|sphalerite's streak is pale yellow to light brown, never dark
+68447|q|["appear as a straight line?","appear as a straight line through the origin?"]|M proportional to r is also a straight line on a log-log plot, so X is right too; only the Cartesian plot has a line through the origin
+68448|q|["inclination triangle","inclination angle"]|wrong word: it is the inclination angle that is asked
+68495|a|2, 3, 1|kaolinite is a white, very bright mineral, olivine is middling and kamacite (iron-nickel metal) is darkest; the key is in the reverse order
+68513|doubt||continental collision commonly leaves a mid-crustal low-velocity zone (as under Tibet), so "1 only" is probably too narrow
+68554|a|19|soil heaves 3 cm at right angles to the slope and settles vertically, moving 3 tan60 = 5.2 cm down the slope each day; 100/5.2 = 19 (39 is from horizontal distance only)
+69408|q|["they were first proposed over","they were already in use over"]|epicycles were proposed before Hipparchus, by Apollonius of Perga
+69431|q|["due to closing of the strait of Gibraltar","due to closing of its connections to the Atlantic"]|the Strait of Gibraltar did not yet exist; the Betic and Rifian corridors closed, and Gibraltar opening ended the crisis
+69436|a|CALC-ALKALINE|tholeiitic magma enriches in iron while silica stays low; the series that grows silica-rich as it cools is calc-alkaline
+69437|doubt||statement 2 (a smaller donor in dwarf novae than in classical novae) is not an established difference; both are the same kind of binary
+69982|doubt||by weight pyroxene has about 50% silica and biotite under 40%, giving 2, 1, 3; the key follows Bowen's series or the Si to O ratio
+70174|q|["an exotic substance formed by the mixing of gases at high temperatures","an exotic state of matter found at high densities and temperatures"]|warm dense matter is not made by mixing gases; it is a state between solid and plasma
+70231|q|["around a 2.0 solar mass star","around a star"]|a 2 solar mass star with a = 2 AU gives a period of 2 years, not the stated 4; without the mass the keyed 11 years follows
+70263|a|ELECTRON DEGENERACY PRESSURE|in a neutron star gravity has overcome electron degeneracy pressure; neutron degeneracy pressure is what still holds it up
+70275|q|["rotating, charged, spherically symmetric massive body","rotating, charged massive body"]|a rotating body's field is only axially symmetric, not spherically symmetric
+70276|q|["Bridgmanite is a high-temperature mineral of which","Bridgmanite is a high-pressure form of a mineral of which"]|bridgmanite is a perovskite, the high-pressure polymorph of MgSiO3 pyroxene, not a member of the pyroxene group
+70324|q|["an example of an incompatible element?","an example of an incompatible metal?"]|fluorine is also an incompatible element, so Y and Z are both right as written
+70351|q|["would result in a universe whose","would result in a universe that contains matter and whose"]|a density parameter of 0 (an empty universe) is also hyperbolic, so W and X are both right as written
+70704|q|["types of mirrors?","types of mirrors as the first surface each X-ray strikes?"]|Chandra's Wolter type I mirrors are paraboloids followed by hyperboloids, so X and Y are both right as written
+70844|doubt||average sunlight reaching the ocean surface is about the same as or a little more than on land, so statement II is probably false
+70859|a|Bergeron (ice-crystal) process|nimbostratus are deep, partly glaciated layer clouds whose precipitation forms mainly through ice crystals, not collision-coalescence
+71222|doubt||"nematath" is an obscure and disputed term; the ordinary answers (hotspot track, volcanic or seamount chain) should count
+71228|q|["causes the labradorescence seen in labradorite","causes the striations seen on labradorite"]|labradorescence comes from fine exsolution lamellae, not from polysynthetic twinning
+14389|doubt||Four lines in general position bound three quadrilaterals (convex, non-convex and self-crossing), so 10 lines give 630 counting all, 420 counting only simple ones (the key) and 210 counting only convex ones; the question does not say which
+14494|q|["discovered the first aperiodic tiling of a plane?","discovered a famous aperiodic tiling of a plane?"]|Penrose did not find the first aperiodic tiling; Robert Berger's set of Wang tiles came about ten years earlier
+14740|q|["was proposed and proven to have no solution by which mathematician?","was proven to have no solution by which mathematician?"]|Euler solved the problem but did not propose it
+14888|q|["In 2006, what conjecture","In 2003, what conjecture"]|Perelman posted the proof in 2002 and 2003; 2006 was when it was confirmed
+14904|a|11|A line of longitude is a meridian from pole to pole, so three of them cross three latitude circles at 9 points and meet each other at the 2 poles: 11. The key 20 treats each as a full great circle
+15471|q|["If x is less than y and","If 1 < x < y and"]|with 0 < x < y < 1 the logarithm log_x(y) is less than 1 and the answer is 5 - 2√6
+15729|q|["An integer x has","A positive integer x has"]|integers satisfying the remainders go down without bound, so there is no minimum unless x is positive
+15730|q|["A rectangle ABCD has sidelengths of 3 and 4. A point P inside the rectangle is chosen randomly such that","A point P inside a rectangle ABCD is such that"]|no point in a 3 by 4 rectangle has PA = 3, PB = 4 and PC = 3; without the side lengths such a rectangle exists and PD is still √2
+15742|a|13|the square has side 4 and after the 45 degree turn is the diamond abs(x) + abs(y) ≤ 2√2; the lattice points are those with abs(x) + abs(y) ≤ 2, which number 13 (25 is the count for the unrotated square)
+52655|q|["two different rails","the two different long rails"]|banking off the two short rails also reaches the opposite corner, with length sqrt37; only the long rails give sqrt13
+53110|q|["In a group of 10 people, 8 play Clash Royale and 6 play Brawl Stars","In a certain town, 80% of people play Clash Royale and 60% play Brawl Stars"]|independence is impossible in a group of 10 with 8 and 6, since 4.8 people would play both
+53150|q|["if z = x + y","if x and y are independent and z = x + y"]|without independence the standard deviation of z can be anything from 1 to 3, so every choice is possible
+53250|q|["is true for all natural numbers n, as well as a base case","is true for all natural numbers n by proving a base case and that P(k) implies P(k+1)"]|the sentence as written is broken and does not describe the method
+55655|q|["first term x and xth term","first term x, where x > 1, and xth term"]|x = 1 also satisfies the conditions and would give 421 instead of 425.
+55737|rm||Baranyai's theorem needs r to divide k, and 5 does not divide 13, so the 13 vertices cannot be partitioned into subsets of 5. The key 495 is just C(12,4).
+55753|q|["The distance from Navigation to Medbay is 1.","The six places lie on a straight line in the order Navigation, Medbay, Weapons, Shields, Electrical, Admin. The distance from Navigation to Medbay is 1."]|Only neighboring distances are given, so the longest route is undefined without this. The key 94 assumes a straight line.
+55897|q|["can only walk on the lines of the grid","can only walk on the lines of the grid and takes a shortest route"]|Without shortest routes there are not 126 ways.
+55902|q|["0<=t<2 (when","0<=t<2π (when"]|The stated range 0 to 2 contradicts the 0 to 2π in the parentheses.
+55976|q|["and x=0","and x=0 in the first quadrant"]|The three curves bound two regions beside x = 0, with areas 7/6 and 10/3.
+68376|q|["Consider all points that satisfy","Consider all points with positive coordinates that satisfy"]|With negative x and z allowed, xy^2z^3 has no maximum.
+68763|a|233|Compositions of 13 into odd parts number F(13) = 233 (1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233). The key 144 is F(12).
+68768|a|X|ω^(1/ω) = exp(ln ω / ω) and 2^(1/log log ω) = exp(ln 2 / log log ω). Since ln ω / ω is far smaller than ln 2 / log log ω, ω^(1/ω) is the smallest.
+68769|q|["category of frogs","category of toads"]|The fact given is about toads' warts, and nothing is said about all frogs, so injectivity follows only for toads.
+70636|q|["the largest number n","the largest integer n"]|over all numbers there is no largest n with n^4 less than 2023
+70639|q|["For a vector-valued function","For a real-valued function of two variables"]|a Hessian belongs to a scalar function, and a negative determinant means a saddle point only in two variables
+70640|q|["Using a first-order Maclaurin series approximation","Using the first nonzero term of its Maclaurin series"]|the first-order (linear) Maclaurin approximation is the constant f(0), which cannot give -1/a; the x^2 term does
+70640|q|["where a is a constant","where a is a positive constant"]|for negative a, f(0) is 2a and not 0
+70662|q|["The graph of the function","The graph of the equation"]|with y^2 on the right side this is an equation and not a function
+70745|rm||no choice works: A^T B^T equals (AB)^T in size only for square matrices of the same size; for 4 by 5 and 5 by 4 it is 5 by 5 while (AB)^T is 4 by 4
+70779|a|75π/4|semi-major axes are 5 and 2.5; area between is (3/4)π(5)b with b from 0 to 5, so it runs from 0 to 75π/4 (75π takes 10 as the semi-major axis)
+70884|q|["AT B T C","A^T B^T C"]|the superscripts of the transposes are lost
+71253|rm||tanh's Taylor coefficients are not the Bernoulli numbers (they carry factors 2^(2n)(2^(2n)-1)); the Bernoulli numbers come from x/(e^x-1), which is not a hyperbolic function
+71467|a|45|8 cookies among 3 people is C(10,2) = 45; 21 assumes each person gets at least one, which is not stated
+86246|q|["original number's largest factor","original number's largest proper factor"]|a number's largest factor is itself, so the process would never move
+86343|q|["Pythagoras is walking from","Pythagoras is walking in a straight line from"]|without a straight path the number of squares passed through is not fixed; 280 is the count for the diagonal
+86983|q|["the least constant C","the least positive constant C"]|the series also diverges for every C below -1/4, so there is no least constant; 1/4 is the least positive one
+126656|doubt||exact value is 1165/49 - (45/49)(1/15)^20, so the key 1165/49 is only an extremely close approximation; the question asks for no rounding
+114|q|["such that the particles are in unstable and stable equilibrium respectively?","such that the 2 coulomb charge, free to move in any direction, is in unstable and stable equilibrium respectively?"]|for motion along the x-axis the one equilibrium point (x about -4.1) is stable, giving X; the key Y (1, 0) holds only if motion off the axis is allowed
+164|a|-800|change in pressure = 1/2(2000)(10^2 - 30^2) = -800000 Pa, the pressure falls
+164|q|["to 30 meters. In kilopascals","to 30 meters per second. In kilopascals"]|the unit of the final speed is incomplete
+175|rm||two right choices: the entropy change goes from nCp ln 2 to nCp ln 3, so it is both multiplied by a constant (W) and increased by a constant (Y)
+253|q|["As the distance between two quarks decreases, which of the following best describes how the strong coupling constant changes at high energies and low energies, respectively?","Which of the following best describes how the strong coupling constant changes as one moves toward high energies and toward low energies, respectively?"]|the coupling always decreases as distance decreases, so it cannot increase at low energies under the old wording
+311|q|["the quantum nature of electrons","the quantum nature of atoms"]|the Franck-Hertz experiment showed that atomic energy levels are quantized
+1154|doubt||a diode (Z) is itself a rectifier and converts alternating to pulsating direct current, so Z is defensible beside X
+1177|q|["at which no light is reflected","at which no light of a particular polarization is reflected"]|at Brewster's angle unpolarized light is still partly reflected
+3468|q|["of the thermal energy of a gas molecule", "of the thermal energy of a diatomic gas molecule"]|2/7 holds only for a diatomic molecule (3 translational, 2 rotational, 2 vibrational terms)
+4993|q|["A car drives north", "Starting from the same point at the same time, a car drives north"]|the starting positions are not given
+5018|a|NONE|an inertial frame does not require the net force on an object to be zero (a falling ball has a net force in the ground frame), nor velocity or energy
+5062|q|["if the ball rolls down the hill", "if the ball slides without friction down the hill"]|a rolling solid ball would reach about 59 m/s, not 70
+5073|q|["What fundamental particle", "What subatomic particle"]|the neutron is not a fundamental particle
+5081|doubt||Without drag a steady wind does not act on the ball (best angle exactly 45°); with drag the best angle is below 45°; the key only follows if 4 m/s is simply added to the launch velocity
+5164|q|["and another ball is thrown", "and at the same instant another ball is thrown"]|the balls must be released together
+5184|q|["If another ball is thrown upward", "If at the same time another ball is thrown upward"]|the throws must be simultaneous
+5185|q|["systems of vertical springs", "systems of identical vertical springs"]|the ratio 9 needs all the springs to have the same constant
+5276|a|2, THEN 1 AND 3 TIED|a sphere (I = 2/5 MR^2) rolls down fastest; a disk and a rod (solid cylinder) both have I = 1/2 MR^2 and tie, independent of radius or length
+5287|q|["A negatively charged rod is brought near the conductors but does not touch them.", "The conductors are touching, with conductor 2 on the right, and a negatively charged rod is brought near the far side of conductor 1 without touching."]|the sign on conductor 2 depends on where the rod is and on the conductors touching, neither of which is stated
+5319|doubt||The ammeter in series does read the current actually flowing through an element in series with it, so statement 1 also looks correct (1 and 4)
+5350|a|25√3 B|emf = vBL sin60 = 10·5·(√3/2)·B; 25B uses the cosine of the angle between velocity and field
+5428|q|["A superconductor and a current", "A large flat superconductor and a current"]|the image-current result F/4 needs a flat superconducting surface
+5429|q|["vibrational nodes", "vibrational modes"]|the Einstein model is about modes; nodes makes statement 1 false as written
+5504|q|["collides inelastically", "collides perfectly inelastically"]|the fraction 2/3 needs the blocks to stick together
+5514|q|["at a speed of 10 meters", "at a vertical speed of 10 meters"]|the escalator angle is not given, so the speeds must be vertical
+5514|q|["is moving down at 4 meters", "is moving vertically down at 4 meters"]|the key adds the speeds as vertical speeds
+5631|q|["12 train cars", "12 identical train cars"]|6.25 N needs all cars to have the same mass
+5678|q|["in particle accelerators is almost always achieved", "at the Large Hadron Collider is mostly achieved"]|at the Tevatron top pairs came mostly from quark-antiquark annihilation
+5769|doubt||Solitons emerge from collisions unchanged apart from a phase shift (statement 3), while two solitons need not form a bion (statement 2); 1 and 3 looks better
+5781|a|0.38|I = sum of (2/5)M(R^5−r^5)/(R^3−r^3) = 8.86 + 44.4 + 126.7 = 179.9 kg·m^2; a = 4·17/179.9 = 0.38 m/s^2
+5825|q|["varies with the sine of the angle that light approaches it divided by the speed of the light at the instant", "is inversely proportional to the square root of its depth"]|the described dependence is meaningless (n sin θ is constant in any layered medium); light follows a brachistochrone when n varies as 1/√depth
+5844|q|["The strong and weak forces have a maximum distance that they can act at because their carrier bosons have", "The weak force has a maximum distance that it can act at because its carrier bosons have"]|gluons are massless; the strong force's short range comes from confinement
+5865|rm||Interference can do all four: dichroic filters, x-ray zone plates and Bragg optics, infrared-reflecting coatings and dielectric laser mirrors
+5868|q|["What intermolecular interaction", "What interaction"]|hyperfine structure comes from the nucleus interacting with electrons within one atom or molecule, not between molecules
+5888|q|["then the third spring is glued", "then the fourth spring is glued"]|three springs are already in the parallel group
+5922|doubt||Larmor radiation is the classical objection Bohr set aside by postulate; the model's inadequacy is usually tied to quantum mechanics (Schrodinger equation)
+5945|a|AMPERE'S LAW|curl H = J_free, so H cannot be the gradient of a scalar potential where free current flows
+6015|q|["on opposite sides of an octet", "on opposite sides of a meson octet"]|opposite members of the baryon octet (proton and Xi-minus) are not antiparticles, which would make Y false too
+6051|doubt||Resistances do add as reciprocals in parallel, while the heat kernel solves the heat equation rather than Fourier's law, so Y is at least as false as Z
+7027|q|["decays into two particles. If one of these resultant particles", "decays into two charged particles and an antineutrino. If one of the charged particles"]|beta decay of a neutron produces three particles, not two
+9385|q|["with a frictional force F = 2000 N", "with a frictional force F = 2000 N directed up the bank"]|With no speed or friction direction there are two answers; the key 6000√3 is for friction pointing up the bank
+9443|q|["and is defined as the ratio of viscosity of a fluid to the density of the fluid.", "and is divided into the product of density, speed and length?"]|Viscosity over density is kinematic viscosity, in m^2/s; the pascal second quantity is dynamic viscosity
+9445|q|["What type of subatomic particle does this imaging technique detect, allowing it to map the movement of radioisotopes?", "What type of subatomic particle, emitted by the isotope, does this imaging technique rely on to map its movement?"]|PET scanners detect gamma photons, not positrons; positrons are what the isotope emits
+9504|q|["all points inside a spherically symmetric ball will never be affected by the ball’s gravitational field", "all points inside a spherically symmetric hollow shell will never be affected by the shell’s gravitational field"]|Inside a solid ball the field is not zero; the shell theorem is about a shell
+9610|q|["Y) Push the box on a horizontal slope with a force at an angle above the horizontal.", "Y) Push the box on a horizontal slope with a force at an angle below the horizontal."]|A force above the horizontal is the same whether it pushes or pulls, so Y was as right as W
+9677|q|["the capacitor generating the magnetic field", "the capacitor generating the electric field"]|A capacitor makes the electric field, not the magnetic one
+9788|rm||No choice is right: the nugget heats by far more than a few degrees (keyed X), and the other choices are also false; metal arcs because its free electrons build up charge
+9815|q|["as it reaches the ground, to the height of the hole in the container", "to the depth of the hole below the surface of the water"]|Torricelli's law relates the efflux speed to the depth below the water surface, not the speed at the ground to the hole's height
+9936|rm||The size of the change in Helmholtz free energy depends on unstated amounts, and from the same state an isobaric expansion by a given volume changes it more than the keyed compression
+10000|rm||The motion depends on the unstated field strength: the neutral conducting shell attracts the charge inward while the applied field only pushes it sideways
+10202|doubt||Impossible collision: momentum gives 2 m/s, but the kinetic energy would rise from 5 J to 9.8 J
+10262|doubt||A exp(-3ix) does not vanish at the walls, so it cannot be a wavefunction of a particle in a box; the normalization 1/sqrt(L) itself is right
+10274|rm||None of the choices explains it: flux pinning needs the mixed state with quantized vortices that only Type II has; the keyed lack of impurities in Type I is not the reason
+10322|q|["with uniform volume density", "carrying a fixed total charge"]|At uniform volume density a shell of twice the radius holds more charge, so the far field would not stay E
+10358|rm||The fields of a plane wave are in phase in a lossless medium, so the keyed Y (must be out of phase) is false, and no other choice is clearly true
+10396|q|["Xenon-135 is added because it has", "Xenon-135 builds up, and it has"]|Xenon-135 is not added to reactors; it is a fission product that accumulates as a poison
+10537|q|["A ray of light is incident", "A ray of p-polarized light is incident"]|Only p-polarized light has zero reflection at the Brewster angle; otherwise the ratio is between 0 and 1
+10718|q|["separated by the pendulum’s amplitude", "separated by twice the pendulum’s amplitude"]|Walls one amplitude apart do not give one hit per half period; the key 1.0 m needs a wall at each end of the swing
+10920|q|["Four objects are rolling", "Four objects of equal mass are rolling"]|Without equal masses the kinetic energies cannot be compared
+11280|q|["below the nuclear dripline", "with too many neutrons for stability"]|All four decays occur among nuclei within the driplines; the keyed beta minus only is for neutron-rich nuclei
+11316|a|3 ONLY|Stokes shift moves the emission to longer wavelength than the absorption; it does not redshift the absorption spectrum, so statement 2 is false
+11358|q|["which form superfluids below their lambda points", "which form superfluids below their transition temperatures"]|Helium-3 has no lambda point; the name belongs to the helium-4 transition
+11358|q|["between the lambda point of helium three and the lambda point of helium four", "between the transition temperature of helium three and that of helium four"]|Same repair as the other line of this question
+11419|q|["gravitationally redshifted by 1nm", "gravitationally redshifted by λ"]|The choices are multiples of λ, so the first shift must be λ, not 1 nm
+13364|q|["A particle is travelling under","A particle released from rest is travelling under"]|The path in crossed fields depends on the initial velocity (a straight line at v = E/B, for example); the cycloid is the path from rest.
+13384|a|5/2|Clausius-Mossotti: N alpha / (3 e0) = (K - 1) / (K + 2) goes from 1/4 (K = 2) to 5/8 (K = 6), a factor of 5/2; 20/7 does not follow.
+13384|q|["The dielectric constant of a medium is given as 2 epsilon_0. If the dielectric constant is replaced","The permittivity of a medium is given as 2 epsilon_0. If the permittivity is replaced"]|A dielectric constant is a pure number; 2 epsilon_0 is a permittivity.
+13580|doubt||Bulk modulus is the usual answer for resistance to compression and also enters the speed of sound in solids; the key Young's modulus is not the only right answer.
+13590|q|["coefficient of static friction","coefficient of kinetic friction"]|A sliding block is slowed by kinetic friction, not static.
+13702|a|W|Centripetal acceleration goes as cos^2(wt), which is sinusoidal (at twice the frequency, with an offset); the magnitude of tangential acceleration goes as the absolute value of sin(wt), which is not.
+13728|q|["frequency, in hertz, of its fourth harmonic","frequency, in hertz, of its third overtone"]|A tube open at one end has no fourth harmonic; the third overtone is 700 Hz.
+13942|q|["all of the following four statements","all of the following three statements"]|Only three statements are listed.
+14113|q|["that light can still escape from","that light cannot escape from"]|The Schwarzschild radius is the distance within which light cannot escape; light escapes from any greater distance.
+14252|a|1 only|Statement 2 is false: in tritium beta decay (18.6 keV) the electron averages about 5.7 keV and the neutrino about 13 keV, not roughly equal shares.
+14542|q|["What quasiparticles are sometimes described","What bound systems are sometimes described"]|Positronium is an exotic atom, not a quasiparticle.
+14591|q|["regardless of the external field applied","when no external field is applied"]|Antiferromagnets do become magnetized in an external field; their net magnetization is zero only without one.
+14592|doubt||Holmium is also ferromagnetic at low temperature (below about 20 K), just as dysprosium is below about 90 K, so the key 1 and 4 is inconsistent.
+14908|a|6 seconds|Relativity of simultaneity uses the train's proper length (10 light seconds, the distance in Oscar's frame): the lag is vL0/c^2 = 0.6 x 10 = 6 s with a slow walk. 4.8 wrongly uses the contracted length of 8 light seconds.
+14908|q|["and walks a distance","and very slowly walks a distance"]|The walking speed is not given; only a slow walk gives a definite difference.
+14870|a|Y|With one slit covered the first minimum is at sin(theta) = wavelength/a, where the old two-slit intensity is also zero (single-slit envelope zero, a missing order). So it is at an old minimum, not at an old maximum.
+14971|q|["what process uses the least amount of work?","which reversible process uses the least amount of work?"]|An irreversible isothermal expansion can do less work than a reversible adiabatic one (free expansion does none), so the key holds only among reversible processes.
+15065|q|["down a frictionless 30 degrees ramp","down a 30 degrees ramp"]|An object cannot start rolling on a frictionless ramp; rolling needs friction.
+15150|q|["to form an ultracold condensate","to form an ultracold Bose-Einstein condensate"]|Fermionic potassium-40 has been made into an ultracold fermionic condensate, so without naming Bose-Einstein all three qualify.
+15293|q|["temperature of density profiles","temperature and density profiles"]|Broken wording: it is the temperature and density profiles that are predicted.
+15862|q|["focal length of Emmy’s mirror","focal length of Emmy’s lens"]|Emmy builds a lens, not a mirror.
+15376|rm||W and X are both known: the tau neutrino was directly observed in 2000, and neutrinos are known not to feel the strong force.
+15946|rm||A spin glass is by definition not minimized by ferromagnetic order (its couplings are random and frustrated), and no other short answer is clearly right.
+15129|doubt||Key 2 assumes turbulent drag, but the Reynolds number is about 4000 (onset of turbulence, where pipe drag goes about as v^1.75) and only viscosity is given, which suggests linear drag.
+15137|doubt||X (becomes a conductor) is as defensible as Y (becomes a semiconductor), since the band structure is unchanged and carriers are only thermally excited.
+14924|doubt||Choice X (radiation pressure noise dominates LIGO below 100 Hz) is true at best of the design noise budget; in real operation technical noise dominates there, so X may also be NOT true.
+16306|q|["fractional quantum Hall effect, which expands the classical Hall effect to mesoscopic length scales.","fractional quantum Hall effect."]|The fractional quantum Hall effect is not an extension of the Hall effect to mesoscopic length scales; it is seen in two-dimensional electron systems at low temperature and high field, including macroscopic samples.
+16344|a|X|Single-slit side maxima sit at nearly equal steps of sin(theta) (about 1.43, 2.46, 3.47 wavelength/a), so in the usual small-angle case the spacing is constant while intensity falls; increasing spacing would need large angles on a flat screen, which is not stated.
+16400|q|["binaries that orbit each other in under an hour","binaries that can orbit each other in only a few hours or less"]|Most cataclysmic variables have periods longer than an hour (the usual minimum is about 80 minutes).
+16492|q|["observe the core electrons emitted","observe the electrons emitted"]|In the Auger effect the electron emitted on relaxation is generally not a core electron.
+16668|q|["spaghettification in neutron stars","spaghettification near neutron stars"]|Spaghettification happens to objects near a neutron star, not in it.
+16696|q|["collide with the walls of the container at a frequency F","collide with each unit area of the walls of the container at a frequency F"]|The total wall collision rate also grows with the wall area, giving a factor not among the choices; F/sqrt2 holds per unit area.
+17120|rm||Ordinary double beta decay of xenon-136 does emit two antineutrinos (it has been observed); only the neutrinoless mode does not, and saying so in the question would give the answer away.
+17160|q|["what is the magnitude of Lydia’s four-velocity","what is the squared magnitude of Lydia’s four-velocity"]|The magnitude of a four-velocity is c, in m/s; the requested units m^2/s^2 and the key 9 x 10^16 are its square.
+17206|rm||Y and Z are both right: gold's low permeability and its low susceptibility say the same thing (mu = mu0(1 + chi)).
+17342|q|["of a 10-kilogram satellite around Earth?","of a 10-kilogram satellite around Earth with the same orbital period?"]|Without a shared period or speed the second satellite could have any radius.
+17389|q|["statements about magnetic fields that are true","statements about the magnetic force on point particles that are true"]|Neutral magnets and current loops feel magnetic forces, so statements 1 and 2 hold only for point charges.
+17389|q|["only exert a force on moving objects","only exert a force on moving particles"]|A magnet or a current-carrying wire at rest feels a magnetic force, so statement 2 is false for objects.
+17461|q|["a strongly correlated spin glass with completely aligned","a strongly correlated material with completely aligned"]|A spin glass has randomly frozen spins; a material with completely aligned domains is not a spin glass.
+17461|q|["does this spin glass exhibit?","does this material exhibit?"]|Same repair as above.
+17483|q|["2 meters above the sheet","2 meters from the sheet"]|"Above" brings in gravity (9.8 m/s^2 beside the 9 m/s^2 electric acceleration), which would give about 9 m/s instead of the key 6.
+17488|q|["to separate the plates to an infinite distance","to double the separation between the plates"]|Ideal plates pull with a constant 25 N, so separating them to infinity does not take 0.25 J (the stored energy); doubling the 1 cm gap does.
+17629|q|["is released from rest at the top of a 30 degree incline with height h.","is released from rest at the top of a 30 degree incline with height h and rolls down it without slipping."]|The key 5h/7 needs rolling on the first incline, which is not said; if it slid without friction the answer would be h.
+17667|a|Z|A dust particle settles in the Stokes drag regime, where terminal velocity goes as radius squared, so doubling the radius gives 4v; 1.4v assumes quadratic drag.
+17712|q|["did the scientists use to measure the external magnetic field expelled by","causes an external magnetic field to be expelled by"]|The Meissner effect is the expulsion itself, not a method of measuring the expelled field.
+17755|q|["intrinsic property of all particles in the standard model","intrinsic property of particles in the standard model"]|Photons and gluons are massless, so the Higgs does not give mass to all standard model particles.
+17197|doubt||Rydberg atoms are long-lived excited states but are not usually classed as metastable.
+17553|doubt||The shell theorem does not apply to a thin disk (the field of a uniform disk is not constant and diverges at its edge), so the factor sqrt2 holds only in a simplified model.
+18482|q|["the potential difference required to start a reaction","the extra potential difference, beyond the theoretical minimum, required to drive a reaction"]|Overpotential is only the excess over the thermodynamic potential, not the whole potential needed to start a reaction.
+18561|q|["angular frequency, in Hertz,","angular frequency, in radians per second,"]|Hertz is not the unit of angular frequency; 2 rad/s is twice the pendulum's natural 1 rad/s.
+18650|doubt||The key DIFFRACTION is questionable: a double slit pattern is the standard demonstration of interference, which should at least be accepted.
+18743|q|["impossible for Yunyi to throw twice as far as her","impossible for Yunyi to throw more than twice as far as her"]|At 75 degrees her range is exactly half the maximum, so Yunyi can throw exactly twice as far (at 45 degrees).
+19576|q|["A new neutron source is being proposed in which","In one kind of neutron source,"]|Out of date: liquid-mercury spallation sources were built and have run since 2006.
+19620|q|["single-crystal single-junction cell","single-crystal silicon single-junction cell"]|29 percent is the limit for silicon; the general single-junction limit is about 33 percent.
+20003|rm||More than one right choice: a TV set (and a mains calculator supply) contains a step-down transformer as well as a radio.
+20009|rm||Alnico permanent magnets contain both copper and aluminum, so no choice is right.
+20043|doubt||Rumford as well as Joule investigated the relationship between heat and motion, so two choices are defensible.
+20071|q|["The Earth’s magnetic south pole is located in","Through most of the twentieth century, the Earth’s magnetic south pole was located in"]|The pole has since left Canada and is now in the Arctic Ocean toward Siberia.
+20240|q|["transfer energy through a medium.","transfer energy."]|Electromagnetic waves need no medium, so not all waves transfer energy through one.
+20241|q|["The energy of a wave is","The energy of a photon of light is"]|A wave's energy is not directly proportional to frequency (it goes as amplitude squared); E = hf holds for a photon.
+20490|q|["that the scientists have detected","that scientists have detected"]|Jefferson Lab has not detected C or CP violation; those were found in other experiments.
+20571|q|["The pith ball is grounded, and then the rod is removed.","The pith ball is grounded, the ground connection is removed, and then the rod is removed."]|If the ball stays grounded while the rod is removed, it ends neutral, not negative.
+20749|rm||Two photons cannot merge into a W boson (charge is not conserved), and they cannot make a single Z either, so there is no right answer.
+20809|a|3 ONLY|The Lorentz force depends on velocity and on possibly induced electric fields, so it is not conservative; the centrifugal force has a potential (-m w^2 r^2/2).
+20831|q|["A fluid that obeys the continuity equation must have","A fluid that obeys the incompressible continuity equation must have"]|As written, choice Y is false too (compressible fluids obey continuity), giving two right choices.
+20948|a|UNEQUAL AMPLITUDES (the sound weakens with distance from each speaker)|The Doppler effect is not the cause; away from the midpoint the two waves differ in strength and cannot cancel fully (the path difference reaches half a wavelength only at the speakers).
+20979|a|LEPTONS (also FERMIONS)|The class of elementary spin-1/2 particles that muons belong to is the leptons; the key leaves out the expected answer.
+21037|doubt||NMR spectroscopy as the only non-application is unclear: mechanical energy storage is at least as clearly not a use of frequency-stable micro-oscillators.
+21072|rm||No choice conserves both charge and baryon number (two protons would give baryon number 2 from 1); with a neutron as the target instead of a proton, positron and neutron would work.
+21130|a|W|Best angle from a 200 m cliff at 5 m/s is about 4.5 degrees; range is 31.9 m at 0 degrees and 30.9 m at 20 degrees.
+21152|a|8/3|Third harmonic of a closed pipe: wavelength 4L/3 = 8/3 m (8/5 is the fifth harmonic).
+21280|q|["source distance 10 meters","screen distance 10 meters"]|The 10 m must be the distance to the screen; the source distance would not fix the fringe position.
+21357|a|2 AND 3|For a paramagnet M is proportional to the applied field (Curie's law, M = CB/T) as well as to the susceptibility.
+21500|q|["In meters per second squared, what is the maximum change in speed","In meters per second, what is the maximum change in speed"]|A change in speed is measured in meters per second.
+21660|q|["smallest possible relative speed between Alice and the projectile that an outside observer can observe","smallest possible speed of the projectile that an outside observer can observe"]|The key 8c/13 is the projectile's slowest speed to the observer, not a relative speed between Alice and the projectile.
+21937|a|W|A wavefunction need not tend to 0 at infinity (plane waves and scattering states do not), so Z is not always true; continuity of the wavefunction is the standard requirement that always holds.
+21986|a|1 ONLY|Rest mass is a Lorentz invariant; the four-momentum's components change under a boost (it is covariant, not invariant), as do energy and 3-momentum.
+22007|q|["The ongoing g-2 experiment at Fermilabs studies","The g-2 experiment at Fermilab studied"]|The Fermilab g-2 experiment finished taking data in 2023 and released its final result in 2025.
+22042|q|["all macrostates of the probability of the macrostate times the natural log of the probability of the macrostate","all microstates of the probability of the microstate times the natural log of the probability of the microstate"]|Entropy is proportional to the sum of p ln p over microstates, not macrostates.
+22092|q|["classical charged particles constrained to periodic boundary conditions","classical charged particles"]|The classical Drude model has no periodic boundary conditions; those belong to the quantum (Sommerfeld) treatment.
+22116|q|["10 Newton-meters","10 Newton-seconds"]|An impulse is measured in newton-seconds; newton-meters is torque or energy.
+22193|q|["24 cm long organ pipe","24 cm long open organ pipe"]|Organ pipes can be open or stopped; the key 710 Hz holds only for an open one (a stopped one gives about 360 Hz).
+22228|a|2 ONLY|A magnetic force is perpendicular to the velocity and does no work, so only electric fields speed particles up; magnetic fields only steer them.
+22232|q|["(technetium-135)","(tellurium-135)"]|Te is tellurium, not technetium.
+22311|doubt||The stated heat of vaporization of water, 300 J per gram, is false (it is about 2260 J per gram); the key 88 mL follows only from the false figure.
+22312|q|["quantities are conserved in a parallel circuit","quantities are the same across every branch of a parallel circuit"]|Current is also conserved in a parallel circuit (charge conservation), so the key 1 only holds for what is the same across the branches.
+22913|q|["that are conserved in a series circuit","that are the same through every part of a series circuit"]|Voltage drops add to the source voltage, so "conserved" is the wrong word; the key 3 means what is the same in every part.
+22757|q|["speed of the ball","speed of the cube"]|The object dropped is a cube; there is no ball.
+22802|q|["operated by NASA","operated by NOAA"]|GOES satellites are operated by NOAA (NASA builds and launches them).
+22951|doubt||The time between the two events in the moving frame depends on how far apart the throw and the racket hit are along the direction of relative motion, which is not given; 4.0 s holds only if both happen at the same place.
+23076|q|["what speed are the majority of the gas molecules within the system moving with","what is the most probable speed of the gas molecules within the system"]|Most molecules do not move at any one speed; the key 4 is the most probable speed.
+23278|q|["function f(t) = 4 t^2 − 12 t + 8","function f(x) = 4 x^2 − 12 x + 8"]|Equilibrium is defined from potential energy as a function of position, not of time.
+23278|q|["At time t = 1,","At position x = 1,"]|Same slip: position, not time.
+23278|q|["At time t = 1.5,","At position x = 1.5,"]|Same slip: position, not time.
+23291|q|["what is the mutual inductance?","what is the mutual inductance, in units of μ0?"]|The mutual inductance is 512π^3 times μ0; the choices leave μ0 out.
+23314|doubt||The rotational step from 3/2 R to 5/2 R is usually quoted for hydrogen at about 100 K (choice X); heavier gases have it at a few kelvin, so 10 K is not clearly the best choice.
+23471|q|["the spring’s length is tripled","the oscillation’s amplitude is tripled"]|With a cubic force the period goes as 1/amplitude; the spring's length does not enter, and the key T√2/3 needs a tripled amplitude.
+23519|a|X|At constant voltage U = CV^2/2 and C is proportional to 1/d, so 5 times the separation multiplies the energy by 1/5 (choice X), not 5.
+23590|q|["If Particle B moves","If Particle B, with the same charge, moves"]|The force on B cannot be found without knowing its charge; the key assumes it equals A's.
+23650|q|["current period of rotation","current orbital period"]|The period that scales here is the orbital period; rotation is the Earth's daily spin.
+23663|q|["A refrigerator is at temperature 100 K inside a room at temperature 200 K. ",""]|Between 100 K and 200 K the largest possible coefficient of performance is 1, so 2.5 is impossible; the temperatures are not needed.
+23698|q|["1029 L","1029/L"]|The frequency of a pipe is inversely proportional to its length (3v/4L = 257/L).
+23698|q|["343 L","343/L"]|Same: frequency goes as 1/L.
+23698|q|["257 L","257/L"]|Same: frequency goes as 1/L.
+23698|q|["114 L","114/L"]|Same: frequency goes as 1/L.
+23747|q|["Four resistors","Three resistors"]|Only three resistors are described.
+23758|doubt||The speed of light is c in vacuum in inertial frames; in an accelerating frame the coordinate speed can differ, so statement 1 is normally counted as required (1 and 2).
+23781|q|["by a rod 1 meter away","by a very long thin rod 1 meter away"]|The key 8 m needs a force falling as 1/r (a long charged line); for a point-like rod it would be 2√2 m.
+23794|q|["is angled at 30 degrees from a uniform magnetic field","has its normal at 30 degrees from a uniform magnetic field"]|The key 243/2 uses 30 degrees between the loop's normal and the field; a loop whose plane is at 30 degrees would feel 243√3/2.
+23818|q|["circular motion with a linearly increasing velocity","uniform circular motion"]|With a steadily increasing speed the rate of change of momentum has a tangential part too and is proportional to no power of the speed; the key (second) is the uniform case.
+23841|q|["from the solenoid’s center","from the solenoid’s axis"]|The field stays zero only 5 cm out sideways from the axis (outside the solenoid); 5 cm along the axis from the center can be inside it, where the field increases.
+23923|doubt||Two masses on a line have one oscillating mode plus a zero-frequency translation, so the number of normal modes of oscillation is arguably 1 (choice W), not 2.
+23924|a|3 ONLY|A changing current changes the flux inside the solenoid, which by Faraday's law gives a nonzero electric field outside it; statements 1 and 2 are false.
+23947|doubt||Quarks in a baryon are in an antisymmetric color singlet, so with a symmetric spatial part the spin (with flavor) part must be symmetric; "either" holds only if the color part is left free.
+23948|doubt||An ideal double pendulum does have a stable equilibrium (hanging straight down), so statement 1 is at least very doubtful; the key counts it true.
+23971|a|UNSTABLE EQUILIBRIUM|A saddle point of the potential, and L1 itself, is unstable (a small push along the line between the bodies grows); it is not metastable.
+24044|doubt||A charged sigma's neutral pion decays into two photons, so photons are expected following the decay; "photon" holds only if the question means the direct decay products.
+24187|doubt||"The planet would become lighter" is not a recognised effect of frame dragging; the usual statement is that a co-rotating orbit is dragged along (choice W), although the orbital rate of a prograde Kerr orbit is in fact slightly lower.
+24223|rm||Whether a TEM wave can travel does not depend on the filling: in a coaxial guide Y and Z are both true, and in a hollow guide both are false, so there is no single answer.
+24417|q|["secondary fission core","secondary fusion fuel"]|Lithium deuteride is the fusion fuel of the secondary, not a fission core.
+24428|q|["A heat pump transfers","An ideal heat pump transfers"]|The answer 1520 J follows only for an ideal (Carnot) pump.
+25108|doubt||A capacitor in parallel corrects the power factor and cuts the source current, but it does not by itself raise the real power delivered to the motor from a fixed-voltage source.
+25378|q|["efficiency of a Carnot refrigerator","efficiency of a Carnot engine"]|The key 80% is the efficiency of a heat engine; a refrigerator between these temperatures has a coefficient of performance of 0.25.
+25519|rm||All four statements are true, including the keyed one: larger accelerators reach higher energies and so can make more massive particles.
+26350|q|["frequencies and amplitude","phases and amplitude"]|Phasors show amplitude and phase; all the phasors in one diagram share a frequency, which is not drawn.
+26477|q|["pass each other","approach each other"]|trains passing may be approaching or receding; the key 550 holds only while they approach
+26575|q|["from an elevation of 10 m to 20 m.","from an elevation of 10 m to 20 m with no change in pressure."]|without a condition on pressure or pipe width the speed cannot be found; equal pressure gives the keyed 10 root 2
+26631|q|["by what factor does the entropy of the system multiply?","by how many times Boltzmann’s constant does the entropy of the system increase?"]|initial entropy is zero (one microstate), so no factor exists; the increase is k ln 16 = 2.8 k
+26656|q|["difference between the highest and lowest energies of the systems","difference between the highest and lowest occupied single-particle energies of the systems at absolute zero"]|the highest minus lowest energy of a system is not the Fermi energy; the occupied single-particle spread at 0 K is
+26668|q|["the integral of dQ over T","the cyclic integral of dQ over T"]|the integral of dQ/T is bounded by zero only around a closed cycle
+26725|q|["the magnetization can be given by","the magnetic field can be given by"]|mu0 (1 + chi) H is the magnetic flux density B, not the magnetization (M = chi H)
+26886|doubt||key counts statement 3 true, but an ideal antiferromagnet has no net moment and shows no hysteresis loop (usual textbook answer would be 1 ONLY)
+26975|a|16I|intensity (power per area) goes as T^4, so doubling T gives 16 I; the radius does not change it (4 I is the ratio of total power)
+27089|q|["what is the maximum static friction force that the plane exerts","what is the static friction force that the plane exerts"]|no coefficient is given, so the maximum is unknown; the force on the resting block is mg sin 45 = 49 root 2
+27100|a|ALL|thrust is exhaust velocity times mass ejection rate, so the rate affects the motion as well as velocity and mass
+27104|doubt||key counts statement 2 true, but SEM does not require metal coating (conductive samples and low-vacuum or environmental SEM need none)
+27125|a|2 AND 3|a slit gives minima at a sin(theta) = m lambda, limited to sin(theta) up to 1 and by the box, so the number of fringes is finite
+27206|q|["In hertz, which of the following is the frequency of oscillation","In radians per second, which of the following is the angular frequency of oscillation"]|1/sqrt(LC) = 0.1 is in rad/s; the frequency in hertz is 0.016
+27250|q|["for the ball to go down","for the car to go down"]|the object is a car, there is no ball
+27532|q|["acceleration in meters per second?","acceleration in meters per second squared?"]|wrong unit for acceleration
+27574|q|["a crystallized form of SARS-CoV-2","a crystallized protein of SARS-CoV-2"]|the virus itself was not crystallized; its proteins were
+28021|q|["undergoes a reversible adiabatic expansion","undergoes a reversible adiabatic compression"]|the volume falls from 64 L to 2.0 L, so it is a compression, not an expansion
+28068|rm||Raman scattering goes as wavelength^-4 just like Rayleigh, so there is no strict order of wavelength dependence
+28114|rm||the direction of the shot relative to the ship is not given, and the key 25c/36 fits no reading (a head-on shot gives about 0.70c)
+28129|rm||two right choices: Y (electrons attract by exchanging virtual phonons) is as true as Z (would be repaired only by changing choice Y, e.g. phonons to photons)
+28222|q|["within an ideal fluid, the pressure remains constant throughout","a change in pressure applied to an enclosed ideal fluid is transmitted equally throughout"]|pressure in a fluid is not constant throughout; Pascal's principle is about changes in pressure
+28253|q|["when it moves from x=0","when it starts from rest and moves from x=0"]|without an initial speed the kinetic energy cannot be found
+28312|q|["Find the energy needed to spread all the molecules an infinite distance away from each other","Find the surface energy of the droplet"]|separating all the molecules takes the heat of vaporization; surface tension times area (the key) is the surface energy
+28352|q|["while you're at rest","toward you while you're at rest"]|the key 490 Hz holds only if the police car is approaching
+28445|doubt||key leaves out visible light and radio, but waves much longer than the slit also diffract strongly (ALL under the usual rule that wavelength be comparable to or larger than the slit)
+28534|q|["particles with half-integer spin","particles with spin one half"]|the Dirac equation covers spin one half only, not spin 3/2 and higher
+28707|q|["What phenomenon of wave dispersion","What wave phenomenon"]|diffraction is not dispersion
+28908|doubt||comparing baryon density with the critical density does not show dark matter (the gap could be dark energy); the usual comparison is with the total matter density
+28924|rm||a pushed magnet's flux does not grow with the coil's area, and speed and geometry of the two cases are not given, so 2E cannot be derived
+29052|q|["stretch a string","stretch a spring"]|a spring is meant
+29091|a|X|an undriven wheel pulled uphill needs friction pointing downhill to spin it forward
+29184|doubt||key omits ultraviolet, but extreme ultraviolet (about 13 nm) can resolve 25 nm
+29282|q|["the new radius the electron travels","the new radius the particle travels"]|the set-up is a particle of charge q, not an electron
+29614|q|["to create a standing wave with two antinodes?","to create a standing wave with two antinodes at the same frequency?"]|without a fixed frequency the tension factor is not determined
+29788|doubt||Key Z only holds if superpositions are meant; the textbook statement is that the well's allowed (energy) wavefunctions are each even or odd (choice Y)
+30488|q|["the incident wave is inverted","the transmitted wave is inverted"]|the wave that goes on into the nylon is the transmitted wave, not the incident one
+30488|q|["the incident wave is upright","the transmitted wave is upright"]|same slip in choice X
+30488|q|["Both the reflected wave and the incident wave are upright","Both the reflected wave and the transmitted wave are upright"]|same slip in choice Y
+30488|q|["Both the reflected wave and incident wave are inverted","Both the reflected wave and transmitted wave are inverted"]|same slip in choice Z
+30498|a|1, 2, AND 3|Bernoulli's equation follows from Euler's equation, which is conservation of momentum, so statement 2 is also true
+30556|q|["electric field in between the two charges is E","electric field midway between the two charges is E"]|the field varies between the charges; 3E/32 needs the midpoint value
+30725|q|["distance between the dipoles","distance between the dipole's charges"]|there is only one dipole; the small distance is between its two charges
+30774|doubt||36 m needs 6 s to be half a period (from one high point to the other); "reach his highest point again" can also mean a full period, giving 9 m
+30865|rm||Mg-23 beta-plus decay gives a positron, an electron neutrino, Na-23 and photons (440 keV gamma from the excited state, plus annihilation), so every choice can be produced
+30922|q|["times stronger than","times as strong as"]|the weak force is not stronger than the strong force
+31012|q|["theorized to never be observed","long expected never to be observed"]|CMS and ATLAS reported a toponium-like signal in 2025
+31016|q|["What quasiparticle, which is both a neutral particle","What particle, which is both a neutral particle"]|quarkonium is a meson, not a quasiparticle
+31036|q|["Both hadrons and leptons","Both baryons and leptons"]|hadrons include mesons, which are bosons and do not follow Fermi-Dirac statistics
+31037|q|["what direction is the current in the wire?","what direction is the current in the loop?"]|the long wire carries current I; the question is about the loop
+31037|q|["There is no current in the wire","There is no current in the loop"]|same slip in choice Z
+31050|q|["black hole sublimation, where a solid black hole transforms directly into a gas","black hole evaporation, where a black hole gradually loses its mass"]|there is no such thing as a solid black hole subliming into gas
+31162|q|["not numerically solvable","not analytically solvable"]|the method (Runge-Kutta) is numerical; these equations lack analytic solutions
+31183|doubt||Key None, but a sterile neutrino could be a Weyl fermion (and the tau neutrino is one in the Standard Model); only the two scalar superpartners are clearly excluded
+31349|q|["conventionally used to accelerate particles","conventionally used in particle accelerators"]|electromagnets bend and focus beams; the speeding up is done by radio-frequency cavities
+31350|q|["atoms in superconductors","electrons in superconductors"]|in BCS theory electrons pair up, not atoms
+31358|q|["The velocity of the falcon","The downward velocity of the falcon"]|the pigeon's level speed is not given, so only the vertical velocity (22.8 m/s) can be found
+31381|a|POISSON'S RATIO|the question asks what ratio is described; it is Poisson's ratio, here with a negative value
+31387|a|UP QUARK, UP QUARK, AND DOWN QUARK|a proton's three constituents are uud; the gluon is not one of the three
+31417|q|["phenomenological theory","microscopic theory"]|BCS is the microscopic theory; Ginzburg-Landau is the phenomenological one
+31463|q|["causes the residual strong force between nucleons","causes the strong force whose residue binds nucleons"]|the residual force between nucleons is carried by mesons, which are not among the choices; gluons carry the underlying strong force
+31481|q|["Biot-Savart law evaluates to 1,","Biot-Savart law evaluates to 1 and the current is 1 ampere,"]|the current is never given and the key mu_0/4pi assumes it is 1 A
+31500|q|["900 miles","800 miles"]|DUNE's baseline is 1300 km, about 800 miles
+31505|a|31 METERS|an elastic hit sends the frisbee back at 2470/51 = 48 m/s, falling 2 m takes 0.63 s, so about 31 m; 297 comes from 470 m/s, which would create energy
+31515|doubt||With a 20 m slit spacing and a node only 10 m away the d y/L formula (0.8 m) does not apply; the exact path difference gives about 0.57 m
+31543|a|1.3 MINUTES|1 min x 1/sqrt(1 - 0.36) = 1.25 min, and the question asks for the nearest tenth
+31647|a|-175000 J|stopping a 35 kg body at 100 m/s takes its whole kinetic energy, 0.5 x 35 x 100^2; 3500 J is only the work done over the first 5 m, when he is still moving at about 99 m/s
+31737|q|["Young’s and Davisson-Germer’s double slit experiments BEST shows","Young’s double slit and Davisson-Germer’s diffraction experiments BEST show"]|Davisson and Germer did not do a double slit experiment (they diffracted electrons off a nickel crystal)
+31911|q|["will be used in this generator","is used in this generator"]|out of date: Perseverance landed in 2021 and the generator is in use
+31945|q|["The existence of hidden variables","The existence of local hidden variables"]|Bell's theorem rules out only local hidden variables
+32619|q|["is conserved in all reference frames","is invariant in all reference frames"]|energy and momentum are also conserved in every inertial frame; only invariance singles out charge
+32642|q|["Choose all 4 of the following properties","Choose all of the following 4 properties"]|only two of the four are inversely proportional to resistance
+32706|q|["Crash into the ISS and die on impact","Crash back into the ISS"]|a jump toward Earth brings the astronaut back after about one orbit at only jumping speed, which would not kill
+32734|rm||A massless sphere has no finite acceleration from buoyancy alone (2g = 20 m/s^2 if the oil's added mass is counted); nothing gives 4.9
+32849|rm||The force between the wires is along y, which lies in both the xy-plane and the yz-plane, so two choices are right
+32967|rm||With a charged capacitor, inductor and bulb in series the current starts at zero and rises before dying away, so none of the choices describes it exactly
+33026|a|X|LC oscillation is the name of the oscillation in a capacitor-inductor circuit; the key's "electromagnetic oscillation" is a looser name
+33027|a|3 ONLY|a superconductor's interior has no magnetic field, electric field or resistance, but it certainly contains charge carriers
+33126|q|["laws of motion based on his interactions with an apple","laws of motion and gravity, famously linked to a falling apple"]|the apple story is about gravity; the laws of motion did not come from an apple
+33173|q|["the image is formed 5 cm from the mirror","a real image is formed 5 cm from the mirror"]|a virtual image 5 cm away would give f = 7.5 cm, so the image must be stated as real
+33363|q|["it may spontaneously convert to an electron and a positron","it may convert near a nucleus into an electron and a positron"]|a lone photon cannot turn into a pair; momentum conservation needs a nucleus or another particle
+33613|q|["using liquid magneto-optic traps","using magneto-optic traps"]|there is no liquid magneto-optic trap; the traps hold gases of atoms
+33750|doubt||A deuterium atom (1 proton, 1 neutron, 1 electron) is also a composite fermion and atomic gases of fermions can condense, so W) Hydrogen-2 can be argued as well as X) Helium-3
+35021|q|["What physical constant is equal to the constant of proportionality","What physical constant is the reciprocal of the constant of proportionality"]|T = (1/k_B) dE/d(entropy) when entropy is dimensionless, so the constant of proportionality is 1/k_B, not k_B
+35056|a|16/9|at a fixed throw rate the flight time goes as the number of balls N, energy per throw as N^2, throws per second are fixed, so power goes as N^2: (4/3)^2
+35077|q|["at a 60 degree angle hears","at a 60 degree angle from the line through the speakers hears"]|the angle's reference is not given; measured from the central axis the answer would be sqrt(3), from the line it is the key's 1
+35096|a|X|a taut pull with a fixed-length chain raises the centre of mass above the catenary minimum, and the longer left segment moving down to the pulled point on the right shifts it right
+35117|q|["between these three bodies, altering","between these three bodies with no net work done, altering"]|reversible engines between the bodies can do net work, so only the geometric mean is necessarily conserved unless no net work is done
+35165|a|0 and 1|Snell invariant y^k dx/ds = C; a catenary y = a cosh(x/a) has dx/ds = a/y, so k = 1 (k = -2 gives an elastica, not a catenary)
+35165|q|["will any light ray originating at the origin either","will any light ray either"]|for k = 1 n is zero at the origin, so no catenary ray can start there
+35224|q|["maximize the total distance traveled","maximize the horizontal distance traveled"]|the total path length is greatest at about 56 degrees, not 45
+35394|q|["maximize the pendulum’s possible frequency at frequency w","maximize the pendulum’s amplitude at frequency w"]|a driving frequency cannot maximize a frequency; resonance maximizes amplitude
+35424|q|["di! er","differ"]|broken word in choice W
+36135|q|["what is the power dissipated by the resistor","what is the initial power dissipated by the resistor"]|the power falls as the capacitors discharge; 50/3 W is only the initial value
+36143|q|["work done on the system","work done by the system"]|work done on the system is negative in expansion, so increasing order of work on it would be 1, 3, 2
+36303|q|["light on water with n = 1.5","light on glass with n = 1.5"]|water's index is about 1.33
+36313|q|["A capacitance with original capacitance","A capacitor with original capacitance"]|the object is a capacitor, not a capacitance
+36665|doubt||Refraction at a flat surface does not shrink the lateral distance by 0.8; 13 comes from scaling both, paraxially the depth is 12 with lateral 6.25 (about 13.5), and the viewing geometry is not given
+37827|q|["observes the image formed on a screen","observes the image formed"]|a virtual image cannot be formed on a screen
+38348|q|["Which of the following stable atoms disobeys","Which of the following atoms disobeys"]|nickel-48 is not stable (it decays in milliseconds)
+38377|q|["12 micrometers per Celsius","12 micrometers per meter per degree Celsius"]|an expansion coefficient is a length change per unit length per degree
+38424|q|["The same cube has side length","A cube has side length"]|refers to an earlier question that is not there
+38458|rm||the two waves have unequal amplitudes and make no standing wave; the amplitude varies with position from 2 to 4, so sqrt(10) is not the amplitude
+38469|doubt||choice Y is self-contradictory (an isochoric process cannot expand the volume); the key W is still the only right choice
+38550|rm||a refrigerator cannot be needed to cool a 300 K room to 280 K against a 250 K reservoir (heat flows that way by itself), and the key 1.3 does not follow
+38561|a|1.86 × 10^-171|4 exp(-10.2 eV / kT) with kT = 0.02585 eV; the ratio is tiny but not 0 to three significant figures
+38596|a|Y|with a small mass the tension runs linearly from FA to FB, so the stretch goes as their average (FA + FB)/2
+38850|q|["Assuming that water flow is perfectly laminar","Assuming that the water is ideal and starts from rest"]|laminar flow in a pipe depends on its radius and length; 0.5 m/s is the Bernoulli speed from rest
+38895|a|1/2|the same secondary current needs the same secondary voltage, so doubling the step-up ratio halves the primary voltage
+38895|q|["If the turns ratio of a transformer","If the secondary-to-primary turns ratio of a transformer"]|turns ratio is defined both ways
+39052|q|["OBZ rule","OZI rule"]|the rule is the OZI (Okubo-Zweig-Iizuka) rule
+39136|a|1 only|gravity has a torque about the edge of the bed, so angular momentum about it is not conserved
+39139|a|80|a soap film has two surfaces, so the pressure difference is 4 × 40 / 2 = 80 Pa
+39160|q|["use lasers to etch away at chips for ideal precision","use lasers to pattern chips with great precision"]|lithography lasers expose a resist, they do not etch the chip
+39461|q|["attract negative charges","attract negative monopoles"]|Positive magnetic monopoles would not attract negative electric charges, so W read that way is a second right choice.
+40126|a|1 AND 3|The double-slit pattern does rely on diffraction (the light must spread from each slit to overlap), so statement 3 is true as well as 1.
+40155|q|["of the same mass in terms of I","of the same mass and radius in terms of I"]|Without equal radius the shell's moment of inertia cannot be found.
+40193|q|["through two samples, A and B.","through two samples of the same material, A and B."]|With different conductivities the length ratio cannot be found.
+40296|q|["between 2 parallel plate capacitors","between 2 parallel capacitor plates"]|The material goes between the two plates of a capacitor, not between two capacitors.
+40430|a|10|Field energy goes as charge squared, so the mass is 3 x 9 = 27 kg, whose nearest power of 10 is 10, not 100.
+40546|q|["by a spin-valley polarization at its core","by a reversed spin polarization at its core"]|Skyrmions have spins reversed at the core; spin-valley polarization is a different (valleytronics) thing.
+40558|q|["canonical anticommunication relations while bosonic fields obey canonical communication relations","canonical anticommutation relations while bosonic fields obey canonical commutation relations"]|Wrong words make choice W read as false.
+40620|q|["at a speed of 20 meters per second?","at a speed of 20 meters per second and g is 10 meters per second squared?"]|g is not given and the one-figure answer changes with it (30 for g = 10, 40 for g = 9.8).
+40719|q|["Order the following objects by their height reached","Order the following objects from lowest to highest by their height reached"]|The direction of the ordering is not stated; the key is lowest to highest.
+40740|q|["A loop is oriented","A current-carrying loop is oriented"]|No current is mentioned, so the loop would have no magnetic field.
+40798|q|["R and Salam","Rohan and Salam"]|Broken name; the question later calls this skater Rohan.
+40821|q|["an isothermal expansion followed by an adiabatic compression","among other steps an isothermal expansion and an adiabatic compression"]|One isotherm and one adiabat alone cannot close a cycle.
+41146|a|BCS theory|The question asks for the model of superconductivity; Cooper pairs are the bound electrons it describes, not the model.
+41206|a|Y|The field is perpendicular to the plane of the wire and the velocity, so the proton never leaves that plane and cannot trace a helix; for a small speed the path is (nearly) a circle.
+40488|doubt||Ideal MHD includes the ideal Ohm's law (E + v x B = 0) along with continuity, Faraday and Ampere, so all four choices seem to belong.
+41113|doubt||Ten bulbs draw exactly 40 A, the current at which the breaker is set to trip, so 9 may be the intended maximum.
+41178|doubt||Usual accounts of MACHOs list neutron stars, black holes and brown dwarfs; excluding the pulsar while counting a microscopic black hole is questionable.
+41436|q|["a force proportional to the sum of the magnitude of each field","a combined force due to both fields"]|The force is q(E + v x B), which is not proportional to the sum of the two field magnitudes.
+41626|rm||Isobaric compression lowers an ideal gas's internal energy, so the key "3" is wrong, and expansion alone does not fix the sign of the change.
+41627|q|["hits a 120 gram baseball","hits a stationary 120 gram baseball"]|Without the initial velocity the force cannot be found.
+41684|rm||A thin rod turning about its center cannot roll down a ramp, and the key treats its I = ML^2/12 as a rolling inertia; a rod rolling on its side would not be fastest.
+41700|q|["an electron and an electron neutrino","an electron and an electron antineutrino"]|The W minus decays to an electron and an antineutrino; lepton number forbids a neutrino.
+41796|q|["Two point-charges are arranged","Two identical point-charges are arranged"]|The energy of the tetrahedron depends on the sizes of the charges.
+41796|q|["If additional charges are brought in","If additional identical charges are brought in"]|The energy of the tetrahedron depends on the sizes of the added charges.
+41817|q|["A supercurrent i_0 flows through a Josephson junction.","A Josephson junction has a critical current i_0."]|A phase difference sets the current relative to the critical current, not to an earlier supercurrent.
+41850|q|["What current in the capacitor","What current in the second wire"]|There is no capacitor in the question.
+41888|doubt||A neutron's isospin is 1/2; -1/2 is its third component I3.
+41893|q|["An infinite sphere of charge","A charged sphere, seen from outside"]|A sphere cannot be infinite and still have a field that falls with radius.
+41973|doubt||Atom interferometers measure G and the fine structure constant, but there is no established way to measure neutrino mass with one.
+42007|rm||No masses satisfy this: the first train rebounds while the second would slow from 3 to 2 m/s, which breaks conservation of momentum.
+42041|q|["how much work is done on the gas?","how much work is done by the gas?"]|The gas expands, so the work done on it is negative while the key is positive.
+42046|a|Y|An electrostatic analyzer sorts charged particles by their curved paths in an electric field, which is read with the Lorentz force law, not Poisson's equation.
+42067|q|["machines that can use solar energy","machines that can produce fusion energy"]|Tokamaks do not use solar energy.
+42071|q|["inelastic scattering of photons by matter","inelastic scattering of photons by vibrating molecules"]|Compton scattering is also inelastic scattering of photons by matter, so Z is otherwise right too.
+42130|rm||X-ray crystallography uses no NV centers either, so W is right as well as Z.
+42286|a|180|1 PRU is 1 mmHg per mL/s, so the flow is 90/30 = 3 mL/s = 180 mL/min.
+42294|a|Magnetostriction loss|Energy lost to the material expanding in a changing magnetic field is magnetostriction; eddy current loss is resistive heating.
+42359|doubt||In a metal the drift velocity follows Ohm's law and keeps rising with the field; saturation is a semiconductor effect, so W seems right.
+42360|a|600|Systems that exchange particles also exchange energy and reach the same temperature, 600 K; 420 comes from setting the starting values of mu/T equal.
+42367|q|["(in m/s^2)","(in m/s)"]|Velocity is in m/s, not m/s^2.
+42649|q|["what is k?","what is k per unit mass of the object?"]|The force constant is proportional to the object's mass, which the key leaves out.
+42734|rm||With L = xdot^2 + ydot^2 + alpha x + beta y^2, x accelerates uniformly and y grows exponentially, which is no cycloid or any other listed shape.
+42765|q|["v^2 e^(−v)","v^2 e^(−v^2)"]|The Maxwell speed distribution falls off as e^(-v^2), not e^(-v).
+42790|a|Y|Peltier heating is linear in I and Joule heating goes as I^2, so the hot-side temperature is linear at small current and quadratic at large.
+43598|q|["a ramp with length 5 meters","a ramp with horizontal length 5 meters"]|a ramp 5 m long cannot be 10 m high; with a 5 m horizontal run the friction work is 0.2 x 15 x 5 = 15 J
+43598|a|-15|the box loses mechanical energy to friction, so the change is -0.2 x 15 N x 5 m = -15 J
+43607|rm||two right choices: the weak force violates time-reversal symmetry (through CP violation) as well as conservation of strangeness
+43655|doubt||Pauli exclusion is a symmetry requirement, not why the many-electron Schrodinger equation has no exact solution; the cause is electron-electron interaction (of the listed items only shielding)
+43721|rm||the height depends on each object's mass and on how much of B's kinetic energy is rotational (which does not turn into height); neither is given
+44228|rm||no choice is the period: a disk of radius 10 m with a concentric 5 m hole pivoted on its rim has T = 2 pi sqrt(16.25/g), about 2 pi sqrt(13/8); the hole's position is not given and off-center placements do not give a listed value
+44238|q|["strength 10 coulombs","strength 10 newtons per coulomb"]|the coulomb is not a unit of electric field
+44238|q|["In newtons, what is the torque","In newton-meters, what is the torque"]|torque is not measured in newtons
+44247|q|["momentum of inertia","moment of inertia"]|momentum of inertia is not the quantity meant
+44934|q|["before bouncing off the ground","before bouncing elastically off the ground"]|the rebound speed is not given, so the force cannot be found without it
+44934|a|90|speed 10 m/s reversed gives momentum change 20 kg m/s in 0.25 s, so net 80 N; the floor must also support the 10 N weight
+44937|doubt||a circle read as a ring gives 5 + 10 = 15, the key's 25 holds only for a uniform disk
+45078|q|["They have nonzero charge","Some of them have nonzero charge"]|neutrinos are leptons with zero charge, so this choice is also not true of leptons
+45148|rm||no choice must be true: a force perpendicular to v does not fix B's direction (for example E = 0 with any B not parallel to v, or E perpendicular to v with B parallel to v)
+45319|q|["electrons are ejected causing electromagnetic radiation to be emitted","electrons are ejected"]|the photoelectric effect emits electrons; their ejection does not cause radiation to be emitted
+45499|q|["thermal conductance","thermal conductivity"]|watts per meter kelvin is the unit of conductivity, not conductance
+45574|q|["in the reflection's image","in the lens's image"]|a lens forms the image by refraction, not reflection
+45748|q|["how long does it take for the phone to start charging once it is plugged in","how long does it take an electron to drift the length of the cable once it is plugged in"]|charging starts almost at once because the field travels near light speed; 300 s is the electron drift time
+45759|a|Partition function|average energy is U = kT^2 d(ln Z)/dT; the temperature derivative of the Helmholtz free energy gives minus the entropy
+45792|q|["5 kilogram meters has","5 kilogram meters-squared has"]|moment of inertia is in kilogram meters squared
+45801|q|["amount of magnetization that needs to be applied","amount of magnetizing field that needs to be applied"]|what is applied in reverse to remove remanence is a field, not magnetization
+45987|q|["angular velocity of 4 meters per second","angular velocity of 4 radians per second"]|angular velocity is not measured in meters per second
+46115|q|["from the throat into the chamber of a rocket engine","from the throat into the nozzle of a rocket engine"]|exhaust flows from the chamber through the throat into the nozzle, not from the throat into the chamber
+46115|q|["in the throat and chamber of a rocket engine","in the throat and nozzle of a rocket engine"]|the flow in the combustion chamber is subsonic; the key's supersonic flow is in the nozzle
+46129|rm||raising permittivity and permeability without bound sends c toward 0, so a particle cannot keep a constant speed below c; before that E = mc^2/sqrt(1-v^2/c^2) first falls and then rises, so increasing only is not right
+46181|doubt||with g = 9.8 the time is 25/9.8 = 2.55 s, which rounds to 2.6, not the key's 2.5; g is not stated
+46201|q|["density of an object was halved,","density of an object was halved without changing its volume,"]|the mass change cannot be known from density alone
+46331|doubt||in a light wave E = cB, so the electric field cannot be doubled while the magnetic field is tripled
+46409|q|["the object's height change","the image's height change"]|moving the object does not change the object's height
+46568|q|["enacting a torque of magnitude MgR upon the wheel","enacting a torque upon the wheel"]|a hanging block that accelerates the wheel has tension less than Mg, so the torque is less than MgR
+46644|q|["placed on the opposite side of the seesaw","placed on the opposite end of the seesaw"]|the second mass's distance from the pivot is not given
+46687|q|["in which the liquid and gas phases coexist","in which the liquid and gas phases can no longer be told apart"]|above the critical point there are no separate liquid and gas phases to coexist
+46697|q|["opposes current by","opposes changes in current by"]|an inductor opposes changes in current, not steady current
+46795|doubt||solid polyurethane (about 1.2 g per cubic cm) sinks but polyurethane foam floats, and the form is not stated
+47255|a|-25|a convex mirror has a negative focal length, f = -R/2 = -25 cm
+47256|q|["at the same velocity but","at the same speed but"]|a different launch angle means a different velocity
+47314|q|["75 degrees above the vertical","75 degrees above the horizontal"]|an angle cannot be measured above the vertical; the range is the same for the 75 degree launch
+47335|q|["a uniformly charged rod","a very long uniformly charged rod"]|for a rod of unspecified length the field at 2d with doubled density is not fixed; E holds for a long (infinite) line
+47601|q|["momentum and position","momentum and velocity"]|A Legendre transformation trades velocity for momentum; it does not turn position into momentum (that is a Fourier transform, in quantum mechanics).
+47621|doubt||Key takes all three, but Cooper pairs (bound electron pairs that make up the condensate) are not usually called collective excitations, and sources differ on excitons.
+47840|q|["Alex is accelerating at","Starting from rest, Alex is accelerating at"]|Without an initial speed the speed after one lap is unknown; from rest the key 40π follows.
+48157|a|2 AND 3|Field momentum density is ε0 E×B, which is zero for a purely electrostatic field, so neither momentum nor angular momentum can be stored; only energy can.
+48166|q|["states that the heat capacity is inversely","states that the specific heat capacity is inversely"]|Molar heat capacity is the constant 3R; it is the specific (per mass) heat capacity that goes as 1/molar mass.
+48186|q|["and a square aligned","and a very small square aligned"]|The side of the square is not given, so the flux ratio is not fixed; for a very small square it is (2/3)^2 = 4/9, the key.
+48216|rm||Two choices are no longer true. With force proportional to r the rotating-frame centrifugal force cancels the two pulls everywhere, so there are not five Lagrange points (W) as well as orbits not being any conic (Y).
+48236|q|["are conjugate operators","are conjugate variables"]|Time is not an operator in quantum mechanics, so energy and time are conjugate variables but not conjugate operators.
+48247|rm||No choice is false. The interval between the apex and any event on its light cone is always zero, so it is constant (the keyed choice is true), and the other three are true too.
+48267|doubt||Key 500 Hz assumes a wavelength equal to the diameter; the longest resonant mode of a hemispherical shell or cavity is not fixed by the data given.
+48296|a|W|A uniformly accelerating infinite charged cylinder only gains extra inertia; at constant speed nothing radiates or dissipates, so it cannot level off at a terminal speed while gravity keeps doing work.
+48316|a|2√3/5 g|a = M g sin60 / (M + m_ring) = 40 (√3/2) g / (40 + 10) = 0.69 g.
+48336|q|["linear dielectrics","linear conductors"]|Dielectrics are insulators; Ohm's law and the Drude model describe conductors.
+48365|a|W|About the equilibrium point the amplitude falls by 2μg cosθ/ω^2 each half swing, so the time to stop grows as 1/cosθ and increases without bound towards 90 degrees.
+48384|doubt||Two choices look mismatched: purple fringing is chromatic aberration (refraction), not diffraction, so X is wrong as well as the keyed Y.
+48404|q|["from the n-1th","from the n+1th"]|In the BBGKY hierarchy the equation for the n-particle distribution involves the (n+1)-particle one.
+48435|a|1 AND 3|Parallel currents attract, so the rings do not accelerate apart; flux conservation makes the currents fall as they approach, and the changing fields induce an electric field between them.
+48444|q|["every lepton has","every fermion has"]|Supersymmetry pairs every fermion with a boson and the reverse; the partners of bosons such as the photon are not leptons.
+48454|doubt||Magneto-optical traps of alkali atoms commonly reach temperatures below the Doppler limit (sub-Doppler cooling), so statement 3 is not generally true.
+48475|doubt||The relative velocity of the two masses (speed of one in the other's rest frame) is the same for all observers, so 3 should count with 4 unless closing speed is meant.
+48484|q|["such that they are both written as the same operator applied to charge and current density, respectively","such that the same operator applied to each gives the charge and current density, respectively"]|The d'Alembertian acts on the potentials to give the sources; the potentials are not that operator applied to the densities.
+48495|a|19|Monatomic gas compressed adiabatically to 1/6 volume has pressure 6^(5/3) = 19.8 times larger, so M/m = 18.8, about 19; 11 comes from using γ = 7/5 (diatomic).
+48504|a|DIODE|A Tesla valve is the fluid analogue of an ordinary diode; a Zener diode is a special type that conducts backwards above breakdown.
+48515|doubt||An unmagnetised ferromagnet also has B = 0 at H = 0, so H need not equal the coercivity.
+48534|doubt||Radiation from a free-electron laser is undulator (synchrotron) radiation, not normally called bremsstrahlung.
+48766|q|["mass is not being conserved","energy is not being conserved"]|The neutrino accounts for missing energy; mass is not conserved in beta decay even with the neutrino counted.
+48790|doubt||The question asks for one decimal place: -60 + 273.15 = 213.15, so 213.2 (or 213.1), while the key is the whole number 213.
+48845|q|["exerted on the rock","exerted on the ball"]|Lisa is swinging a ball; no rock has been mentioned.
+54130|doubt||Light scattering off a stored electron beam is inverse Compton (Thomson) scattering, not synchrotron radiation; the set-up sentence says it produces synchrotron radiation
+54169|doubt||Key "2 AND 3" takes statement 3 as true, but a DC current does not form a harmonic oscillator (an LC circuit oscillates with alternating current)
+54906|rm||Staying at rest then being nudged, with friction proportional to the centrifugal force, gives no basis for "he remains on the merry-go-round": the question itself says he slides outward, and the constant of proportionality decides what follows
+54930|q|["taking g to be 9.8 m/s and","taking g to be 9.8 m/s^2 and"]|g is an acceleration, so the unit is m/s^2
+54951|q|["a unicycle with a frictionless around","a unicycle with a frictionless wheel around"]|a word is missing
+55017|q|["at 90 degrees to the vertical","at 90 degrees to the liquid's surface"]|A beam at 90 degrees to the vertical grazes a liquid surface; the key 0 needs normal incidence
+55040|doubt||Friction versus normal force depends on the ramp angle and friction coefficient, which are not given (friction can exceed the normal force on a steep rough ramp)
+55085|doubt||a = v^2/r, so velocity also affects the magnitude of the acceleration; the key leaves out 1
+55288|q|["9.8 meters per second and","9.8 meters per second squared and"]|wrong unit for g
+55451|doubt||For t >= 0 the velocity 24t + 3 is always positive, so statement 2 (displacement keeps increasing) is also true
+55460|q|["is the eigenvalue of the energy matrix","has the energies as its eigenvalues"]|An operator is not an eigenvalue; the energies are the Hamiltonian's eigenvalues
+55480|q|["of a heat engine","of an ideal (Carnot) heat engine"]|Only the ideal efficiency is fixed by the two temperatures
+55490|q|["to a battery of 100 volts","to a 100 volt AC source"]|A transformer on a battery (DC) gives 0 volts on the secondary; the key 2 needs AC
+55521|rm||The vibrational fraction depends on how many atoms the linear molecule has (diatomic 2/7, CO2 8/13); the key 3/5 fits none
+55635|q|["what is the distance between","what is the distance, in kilometers, between"]|No unit is given; in miles the distance (about 26,000) rounds to choice Y
+55681|q|["by applying a force F","by applying the smallest possible force F"]|Any F from about 18 N to 32 N holds the computer still; the key 20 is the minimum
+55697|q|["will Jim the Biker","will Tim the Biker"]|The biker is named Tim
+55760|q|["have an internal energy that is equal to","have a change in internal energy that is equal to"]|In an adiabatic process it is the change in internal energy that equals minus the work
+55785|q|["the force applied and the position vector","the position vector and the force applied"]|Torque is r x F; F x r is its negative
+55803|a|I will not, II will, III will, IV will|The mouse turns with the disk; its moment of inertia rises as it walks out, so the common angular velocity falls and III changes
+55829|q|["the linear momentum and the position vector","the position vector and the linear momentum"]|Angular momentum is r x p; p x r is its negative
+55845|q|["1000 kg/m^2","1000 kg/m^3"]|wrong unit for density
+55855|q|["III. Cp is proportional to the cube of temperature for crystals","III. Cp is proportional to the cube of temperature for crystals at very low temperatures"]|The T^3 law holds only at low temperature
+55876|a|3200π watts|Uniform spread in all directions: P = 2 W/m^2 x 4π(20 m)^2 = 3200π W
+55894|rm||Both the Higgs boson and the Z boson have observed decays to two muons and two antimuons
+55904|q|["g=10 m/s?","g=10 m/s^2?"]|wrong unit for g
+67931|q|["collides with a second ball","collides with a second ball at rest"]|The second ball's initial momentum is needed and not given
+67941|q|["slides down a ramp","slides down a ramp at constant speed"]|Without a speed condition the work done by friction is not fixed
+70785|q|["all of the following 4 charge distributions","all of the following 3 charge distributions"]|Only three distributions are listed
+70794|q|["velocity over time graph follows","velocity over proper time graph follows"]|Under constant proper acceleration v = c tanh(a tau/c) only against proper time; against ordinary time it is at/sqrt(1+(at/c)^2), and classically it is linear
+71109|q|["acts on a particle from t = 0","acts on a particle at rest from t = 0"]|The initial velocity is never given; 8 m/s needs the particle to start at rest
+71130|q|["ever detonated, on impact?","ever detonated?"]|The Tsar Bomba was an air burst about 4 km up and never hit anything
+71142|q|["are in static equilibrium","are in stable equilibrium"]|Static (unstable) equilibria of point charges exist, e.g. -q/4 midway between two +q charges; Earnshaw's theorem only rules out stable ones
+71405|q|["slides down a ramp","is just about to slide down a ramp"]|The static friction coefficient equals tan(theta) only at the verge of slipping; a sliding block does not determine it
+72236|doubt||Fully coherent light has a definite polarization state, so calling a coherent beam unpolarized is questionable (the key lists all three)
+73679|q|["90-volt battery","90-volt AC source"]|A transformer gives no secondary voltage from a DC battery
+73869|q|["an unknown amount of friction is","no friction is"]|With an unknown amount of friction the minimum speed cannot be found; 140 m/s is the frictionless value
+86479|q|["changes by a factor of 8","increases by a factor of 8"]|As written the volume may shrink, which gives 32; the key 1/32 needs an increase.
+87153|q|["125 meters tall","125 meters long"]|A height across the motion is not contracted (that would give 125 m); the key 100 m needs the length along the motion.
+87363|q|["devised by John Wheeler in 1978 and performed by Yoon-Ho Kim et al. in 1999","building on John Wheeler's 1978 delayed-choice idea and performed by Yoon-Ho Kim et al. in 1999"]|Wheeler devised the delayed-choice experiment, not the delayed-choice quantum eraser, which Scully and Drühl proposed in 1982 and Kim et al. performed.
+87372|q|["in reference to his theory of local realism,","and believed in local realism,"]|The dice remark was about the randomness of quantum mechanics, not about local realism.
+96625|doubt||Statement 3 (the B field is expelled) is true of Type II superconductors only below the lower critical field; the key counts 2 (flux must be 0) as false for that very reason, so the answer may be 1 alone.
+96637|doubt||The drag coefficient depends on Reynolds number, so also on fluid density (and size), not only on orientation; a solver could rightly include 1 and 4.
+96667|doubt||Quark pairs made when a colour string breaks are called string breaking or hadronization (pair production is the looser term), and the accept 'electron-positron pair production' is wrong for quarks.
+96686|q|["launched in the upward direction","launched straight upward from the ground"]|A projectile launched upward at an angle never stops, so it always has drag and never is in free fall: Z would be true as well as W.
+96727|doubt||If the shell rolls without slipping the whole way, including up the U, it regains the full height and the ratio is 1; 5/3 assumes the rising side gives no friction, which the question does not say.
+96756|q|["This was however explained by the theoretical discovery of what phenomenon","This problem was deepened by the theoretical discovery of what phenomenon"]|Hawking radiation did not explain away the information problem; it created the black hole information paradox.
+96866|q|["due to the strain exceeding a certain threshold","due to this strain"]|Magnetostriction has no strain threshold; it happens at any magnetization.
+96877|q|["when the skin depth is decreased and current is held constant","when the skin depth is decreased by raising the frequency and current is held constant"]|If the skin depth falls because the resistivity falls, resistance, voltage drop and heat go down, so nothing must increase.
+96906|q|["charge to mass ratio","magnitude of charge to mass ratio"]|With signs the order is down quark, muon, W+ (3,2,1); the key 1,2,3 ranks magnitudes.
+96916|q|["main diagonal of the density matrix","main diagonal of the diagonalized density matrix"]|In a general basis the entropy is not fixed by the diagonal elements; only the eigenvalues determine it.
+96917|q|["at relative speed v","at speed v"]|Particles moving parallel with a perpendicular separation at speed v give v^2/c^2; 'relative speed' between them would not.
+96997|doubt||The key's horizontal line encloses no area, so it cannot carry the cycle's work; a Carnot-like cycle stays a rectangle as efficiency nears 100% (choice Y).
+127057|q|["is perfectly efficient in transferring energy, but is impossible due to either requiring","is the most efficient possible in transferring energy, but could only be perfectly efficient by"]|the Carnot cycle is not perfectly efficient at finite reservoir temperatures; only 100 percent efficiency needs an infinitely hot or absolute-zero reservoir
+127326|doubt||the two second derivatives have different units (their ratio is c squared), so which is larger in magnitude depends on the units chosen; "Larger" holds only in units such as SI
+97589|q|["gametocyte phase", "gametophyte phase"]|the sexual organs belong to the gametophyte phase; a gametocyte is a cell that makes gametes
+97659|q|["from the bundle-sheath cells to the mesophyll,", "from the mesophyll to the bundle-sheath cells,"]|in NADP-ME C4 plants malate carries fixed carbon from the mesophyll into the bundle sheath, where it is oxidized and decarboxylated to pyruvate
+97667|q|["an iron-sulfur cluster of unknown use", "an iron-sulfur cluster"]|aconitase's iron-sulfur cluster has a well known job: it binds the substrate and takes part in the isomerization
+97671|q|["a nonreciprocal translocation", "a reciprocal translocation"]|the Philadelphia chromosome comes from a reciprocal translocation t(9;22)
+97832|q|["gastric motility and electrolyte absorption", "gastric motility and electrolyte secretion"]|peptide YY increases water and electrolyte absorption in the colon; it inhibits secretion
+98032|q|["occurs through nucleation at the plus-end", "occurs mainly at the plus-end"]|microtubules are nucleated at the minus end (gamma-tubulin); as worded statement 1 is false and the key 1 ONLY would not hold
+98070|q|["The right temporal and right nasal sections", "The right temporal and left nasal sections"]|a left optic tract cut removes the right half field: temporal field of the right eye and nasal field of the left eye
+98071|q|["the left optic tract and the right optic tract intersect", "the left optic nerve and the right optic nerve intersect"]|the optic tracts do not cross each other; the optic nerves meet at the chiasm, and the tracts leave it
+98180|q|["released from hydrolysis", "released from the splitting of water"]|the light reactions split water by photolysis, not hydrolysis
+98230|a|Y|HIV is an enveloped, roughly spherical virus; complex shape is that of bacteriophages and poxviruses
+97932|doubt||a purification protocol could end with HPLC (key), but the analytical end step of those listed is arguably 2D-PAGE
+97982|doubt||tests on ocean sunfish have generally not found tetrodotoxin; the claim that they contain it seems to rest on their kinship with pufferfish
+97994|doubt||GLP-1 and peptide YY also act on GPCRs, slow gastric emptying and cause satiety, so cholecystokinin is not the only right answer
+98107|doubt||side-chain hydrogen bonds are a standard main force in tertiary structure; which of the listed choices is least important is not settled (polar interactions overlap with hydrogen bonding)
+98146|doubt||tundra population cycles are usually put down to biotic causes (food, predators) and no single abiotic factor is established
+98186|doubt||respiratory centers lie in the reticular formation of the medulla and pons, so Z is at least as defensible as X (pons)
+98643|q|["In which phase of mitosis","In which phase of the cell cycle"]|the keyed interphase is not a phase of mitosis
+98761|a|Vocal cords (vocal folds)|sound is produced by the vibrating vocal folds; the intrinsic muscles only adjust their tension and position
+100731|q|["What is the ability of a cell to gain or lose water?","What is the ability of a surrounding solution to cause a cell to gain or lose water?"]|tonicity is a property of the surrounding solution, not of the cell
+100727|q|["do somatic cells have","do human somatic cells have"]|the number 46 holds only for humans, which the question never says
+98629|doubt||depurination covers only purine bases; removing a pyrimidine is depyrimidination and the general step is base excision, so the question has more than one answer
+100677|doubt||keyed the skin, but the spleen is usually named as the largest organ of the immune (lymphatic) system; counting the skin as immune is a convention
+100573|doubt||a coral polyp cannot be 0.02 mm across (that is about one cell); real polyps are millimetres or more
+105363|q|["pepsinogen, and angiotensinogen","pepsinogen, and chymotrypsinogen"]|Angiotensinogen is not a zymogen or enzyme precursor; it is the precursor of a peptide hormone.
+105414|q|["release of calcium ions from the cytoplasm","release of calcium ions into the cytoplasm"]|IP3 releases calcium from the endoplasmic reticulum into the cytoplasm, not from the cytoplasm.
+106047|q|["membranes of lacteals","membranes of intestinal epithelial cells"]|Fats are reassembled and packaged into chylomicrons inside the intestinal epithelial cells, before they enter the lacteals.
+106076|q|["for his studies of classical conditioning in dogs","and is famous for his studies of classical conditioning in dogs"]|Pavlov's 1904 Nobel Prize was for the physiology of digestion, not for classical conditioning.
+106105|doubt||Lampreys (Petromyzontida) are vertebrates with rudimentary vertebrae, and Campbell's chordate tree places the vertebral column at the base of all vertebrates, so all three is probably the answer rather than 1 and 2.
+106170|q|["only produce once","only reproduce once"]|Semelparity is about reproducing once; "produce" says something else.
+106204|doubt||Humans commonly eat seaweeds of several genera (Porphyra, Undaria, Saccharina, Ulva and others), so no single genus is the answer.
+106210|rm||Ants have a heart (the pumping part of the dorsal vessel) as well as femurs, so both X and Y are right.
+106228|q|["one of the enzymes involved","one of the proteins involved"]|Factor VIII is a cofactor, not an enzyme.
+106236|doubt||"Genre of organism solidified from the Triassic Era" has no clear meaning, and true crocodiles appear long after the Triassic (only their early relatives date from it), while scleractinian reef corals also first appear in the Triassic.
+106463|q|["addition of 5' and 3' caps","addition of 5' cap and 3' tail"]|The 3' end of mRNA gets a poly-A tail, not a cap.
+106497|q|["What cell organelle","What cell structure"]|The cell wall is not an organelle.
+106595|doubt||Ovulation is also controlled by the hypothalamus (through GnRH), so W is as defensible as X.
+106596|a|STARCH AND MALTOSE|Amylase hydrolyses starch mainly to maltose, a disaccharide (a reducing sugar, hence the red Benedict's test), not to a monosaccharide.
+106676|q|["Y. G3P carboxylase","X. G3P carboxylase"]|Two of the listed choices are labelled Y; the second choice should be X.
+106693|q|["belong to what plant family?","are named for what plant family?"]|CAM plants belong to many families (cacti, bromeliads, orchids and others); Crassulaceae is the family the pathway is named for.
+106780|q|["solute potential of a system is .23 MPa","solute potential of a system is -.23 MPa"]|Solute potential is never positive; the minus sign was dropped.
+106780|a|.23 MPa|Pressure potential = water potential minus solute potential = 0 - (-0.23) = +0.23 MPa.
+106781|q|["nonactive site of an allosteric inhibitor","nonactive site of an enzyme"]|A noncompetitive inhibitor binds to a site on the enzyme other than the active site, not to a site on an inhibitor.
+106981|q|["is released triggers release","triggers release"]|The sentence is broken: the antibody triggers release from mast cells.
+107009|a|Z|A normal adult takes in about 2000-2500 kcal a day, which is 8.4-10.5 MJ, so 8-10 MJ.
+107037|q|["has a translocation of chromosome 21","has a trisomy of chromosome 21"]|Down syndrome is trisomy 21 (translocation causes only a few percent), so as written Z is also incorrect.
+== SECOND
+68142|q|["a periodic radio pulse that travels","light that travels"]
+68233|q|["Along the instability strip on the Hertzsprung–Russell diagram,","On the Hertzsprung–Russell diagram,"]
+68290|drop|
+68310|drop|
+68398|a|1, 2, 3
+68409|q|["It has a dark streak,","It has a light brown streak,"]
+68447|q|["appear as a straight line?","appear as a straight line through the origin?"]
+68448|q|["inclination triangle","inclination angle"]
+68495|drop|
+68513|drop|
+68554|q|["To the nearest day, how many days will it take the soil to move 100 centimeters?","After how many whole days will the soil have moved at least 100 centimeters horizontally?"]
+69408|q|["they were first proposed over","they were already in use over"]
+69431|drop|
+69436|q|["increasingly silica-rich","increasingly iron-rich"]
+69437|drop|
+69982|both|2, 1, 3
+70174|q|["formed by the mixing of gases at high temperatures","found at high pressures and temperatures"]
+70231|q|["around a 2.0 solar mass star","around a star"]
+70263|a|ELECTRON DEGENERACY PRESSURE
+70275|q|["rotating, charged, spherically symmetric massive body","rotating, charged massive body"]
+70276|q|["Bridgmanite is a high-temperature mineral of which","Bridgmanite is a high-pressure form of a mineral of which"]
+70324|q|["an incompatible element?","an incompatible metallic element?"]
+70351|q|["would result in a universe whose","would result in a universe that contains matter and whose"]
+70704|q|["types of mirrors?","types of mirrors for the first surface that the x-rays strike?"]
+70844|drop|
+70859|a|Bergeron process
+71222|both|Hotspot track
+71228|q|["causes the labradorescence seen in labradorite","causes the striations seen on labradorite"]
+14389|drop|
+14494|q|["the first aperiodic tiling","a famous aperiodic tiling"]
+14740|q|["was proposed and proven to have no solution by which mathematician?","was proven to have no solution by which mathematician?"]
+14888|q|["In 2006, what conjecture","In 2003, what conjecture"]
+14904|both|11
+15471|q|["If x is less than y and","If 1 < x < y and"]
+15729|q|["An integer x has","A positive integer x has"]
+15730|q|["has sidelengths of 3 and 4","is given"]
+15742|a|13
+52655|q|["two different rails","the two long rails"]
+53110|drop|
+53150|q|["if z = x + y","if x and y are independent and z = x + y"]
+53250|drop|
+55655|q|["first term x and xth term","first term x, where x > 1, and xth term"]
+55737|drop|
+55753|q|["The distance from Navigation to Medbay is 1.","The six places lie on a straight line in the order Navigation, Medbay, Weapons, Shields, Electrical, Admin. The distance from Navigation to Medbay is 1."]
+55897|q|["can only walk on the lines of the grid","can only walk on the lines of the grid and takes a shortest route"]
+55902|q|["0<=t<2 (when","0<=t<2π (when"]
+55976|q|["and x=0","and x=0 in the first quadrant"]
+68376|q|["Consider all points that satisfy","Consider all points with positive coordinates that satisfy"]
+68763|both|233
+68768|drop|
+68769|q|["category of frogs","category of toads"]
+70636|q|["the largest number n","the largest integer n"]
+70639|q|["vector-valued function","real-valued function of two variables"]
+70640|q|["first-order Maclaurin","second-order Maclaurin"]
+70640|q|["where a is a constant","where a is a positive constant"]
+70662|drop|
+70745|q|["Somehow, he arrives at the correct answer.","Even so, the product he computes is defined."]
+70779|a|75π/4
+70884|q|["AT B T C","A^T B^T C"]
+71253|q|["The Bernoulli sequence is identical to","The Bernoulli numbers appear in"]
+71467|q|["among 3 people","among 3 people if each person gets at least one cookie"]
+86246|q|["original number's largest factor","original number's largest proper factor"]
+86343|q|["Pythagoras is walking from","Pythagoras is walking in a straight line from"]
+86983|q|["the least constant C","the least positive constant C"]
+126656|drop|
+114|q|["such that the particles are in unstable and stable equilibrium respectively?","such that the 2 coulomb charge, free to move in any direction, is in unstable and stable equilibrium respectively?"]
+164|q|["what is the change in pressure?","what is the magnitude of the change in pressure?"]
+164|q|["to 30 meters. In kilopascals","to 30 meters per second. In kilopascals"]
+175|q|["The entropy change increases and is multiplied by some constant","The entropy change increases and is multiplied by 3/2"]
+253|q|["As the distance between two quarks decreases, which of","Which of"]
+311|q|["the quantum nature of electrons","the quantum nature of atoms"]
+1154|drop|
+1177|drop|
+3468|q|["of the thermal energy of a gas molecule","of the thermal energy of a diatomic gas molecule"]
+4993|drop|
+5018|q|["necessarily zero in an inertial frame of reference","necessarily zero for an object moving at constant velocity in an inertial frame of reference"]
+5062|q|["if the ball rolls down the hill","if the ball slides without friction down the hill"]
+5073|q|["What fundamental particle","What subatomic particle"]
+5081|a|X
+5164|q|["and another ball is thrown","and at the same instant another ball is thrown"]
+5184|drop|
+5185|q|["systems of vertical springs","systems of identical vertical springs"]
+5276|a|2, THEN 1 AND 3 (TIED)
+5287|q|["A negatively charged rod is brought near the conductors but does not touch them.","The conductors are touching, with conductor 2 on the right, and a negatively charged rod is brought near the far side of conductor 1 without touching."]
+5319|drop|
+5350|a|25√3 B
+5428|q|["A superconductor and a current","A large flat superconductor and a current"]
+5429|q|["vibrational nodes","vibrational modes"]
+5504|q|["collides inelastically","collides perfectly inelastically"]
+5514|q|["at a speed of 10 meters","at a vertical speed of 10 meters"]
+5514|q|["is moving down at 4 meters","is moving vertically down at 4 meters"]
+5631|q|["12 train cars","12 identical train cars"]
+5678|drop|
+5769|drop|
+5781|a|0.38
+5825|q|["varies with the sine of the angle that light approaches it divided by the speed of the light at the instant","is inversely proportional to the square root of its depth"]
+5844|q|["The strong and weak forces have a maximum distance that they can act at because their carrier bosons have","The weak force has a maximum distance that it can act at because its carrier bosons have"]
+5865|q|["could not be used for","is LEAST commonly used for"]
+5868|q|["What intermolecular interaction","What interaction"]
+5888|q|["then the third spring is glued","then the fourth spring is glued"]
+5922|drop|
+5945|a|AMPERE'S LAW
+6015|q|["on opposite sides of an octet","on opposite sides of a meson octet"]
+6051|drop|
+7027|q|["decays into two particles. If one of these resultant particles","decays into two charged particles and an antineutrino. If one of these charged particles"]
+9385|q|["with a frictional force F = 2000 N","with a frictional force F = 2000 N directed up the bank"]
+9443|q|["the ratio of viscosity of a fluid to the density of the fluid.","the ratio of the shear stress to the velocity gradient in a fluid?"]
+9445|q|["does this imaging technique detect, allowing it to map","emitted by the isotope allows this imaging technique to map"]
+9504|q|["inside a spherically symmetric ball","inside a hollow, spherically symmetric ball"]
+9610|q|["Y) Push the box on a horizontal slope with a force at an angle above the horizontal.","Y) Push the box on a horizontal slope with a force at an angle below the horizontal."]
+9677|q|["the capacitor generating the magnetic field","the capacitor generating the electric field"]
+9788|q|["allows the chicken nugget's temperature to raise only a few degrees","keeps the chicken nugget's temperature far below its ignition point"]
+9815|q|["as it reaches the ground, to the height of the hole in the container","to the depth of the hole below the surface of the water"]
+9936|q|["greatest magnitude of the change in","greatest increase in"]
+10000|drop|
+10202|drop|
+10262|drop|
+10274|rm|
+10322|q|["with uniform volume density","carrying a fixed total charge"]
+10358|q|["a different medium than the original","a conducting medium"]
+10396|q|["Xenon-135 is added because it has","Xenon-135 builds up, and it has"]
+10537|q|["A ray of light is incident","A ray of p-polarized light is incident"]
+10718|q|["separated by the pendulum’s amplitude","separated by twice the pendulum’s amplitude"]
+10920|q|["Four objects are rolling","Four objects of equal mass are rolling"]
+11280|q|["below the nuclear dripline","with too many neutrons for stability"]
+11316|q|["The absorption spectrum is redshifted","The emission spectrum is redshifted"]
+11358|drop|
+11358|drop|
+11419|q|["gravitationally redshifted by 1nm","gravitationally redshifted by λ"]
+13364|q|["A particle is travelling under","A particle released from rest is travelling under"]
+13384|a|5/2
+13384|q|["The dielectric constant of a medium is given as 2 epsilon_0. If the dielectric constant is replaced","The permittivity of a medium is given as 2 epsilon_0. If the permittivity is replaced"]
+13580|both|BULK MODULUS
+13590|q|["coefficient of static friction","coefficient of kinetic friction"]
+13702|q|["Magnitude of tangential acceleration","Tangential acceleration"]
+13728|q|["frequency, in hertz, of its fourth harmonic","frequency, in hertz, of its third overtone"]
+13942|q|["all of the following four statements","all of the following three statements"]
+14113|q|["maximum distance from a black hole","minimum distance from a black hole"]
+14252|drop|
+14542|q|["What quasiparticles are sometimes described","What bound systems are sometimes described"]
+14591|q|["regardless of the external field applied","when no external field is applied"]
+14592|both|1, 4, and 5
+14908|a|6 seconds
+14908|drop|
+14870|a|Y
+14971|q|["what process uses the least amount of work?","which reversible process uses the least amount of work?"]
+15065|q|["down a frictionless 30 degrees ramp","down a 30 degrees ramp"]
+15150|q|["to form an ultracold condensate","to form an ultracold Bose-Einstein condensate"]
+15293|q|["temperature of density profiles","temperature and density profiles"]
+15862|q|["focal length of Emmy’s mirror","focal length of Emmy’s lens"]
+15376|q|["Which of the following is known about neutrinos?","Which of the following about neutrinos was first settled by experiment in 2000?"]
+15946|rm|
+15129|drop|
+15137|drop|
+14924|drop|
+16306|drop|
+16344|drop|
+16400|drop|
+16492|q|["observe the core electrons emitted","observe the electrons emitted"]
+16668|drop|
+16696|q|["collide with the walls of the container at a frequency F","collide with each unit area of the walls of the container at a frequency F"]
+17120|q|["Unlike beta decay, the double beta-decay of xenon-136 does not produce","Unlike beta decay, the hypothetical form of double beta-decay that the experiment searches for does not produce"]
+17160|q|["what is the magnitude of Lydia’s four-velocity","what is the squared magnitude of Lydia’s four-velocity"]
+17206|q|["Gold has a low magnetic permeability","Gold has a high magnetic permeability"]
+17342|q|["of a 10-kilogram satellite around Earth?","of a 10-kilogram satellite around Earth with the same orbital period?"]
+17389|drop|
+17389|q|["only exert a force on moving objects","only exert a force on moving particles"]
+17461|q|["a strongly correlated spin glass with completely aligned","a strongly correlated material with completely aligned"]
+17461|q|["does this spin glass exhibit?","does this material exhibit?"]
+17483|q|["2 meters above the sheet","2 meters from the sheet"]
+17488|q|["to separate the plates to an infinite distance","to double the separation between the plates"]
+17629|q|["is released from rest at the top","is released from rest and rolls without slipping from the top"]
+17667|a|Z
+17712|drop|
+17755|q|["intrinsic property of all particles in the standard model","intrinsic property of particles in the standard model"]
+17197|drop|
+17553|drop|
+18482|drop|
+18561|q|["angular frequency, in Hertz,","angular frequency, in radians per second,"]
+18650|both|INTERFERENCE
+18743|q|["impossible for Yunyi to throw twice as far as her","impossible for Yunyi to throw more than twice as far as her"]
+19576|drop|
+19620|drop|
+20003|drop|
+20009|drop|
+20043|q|["The relationship between heat and motion was investigated by","The mechanical equivalent of heat was first measured precisely by"]
+20071|q|["is located in","was for most of the twentieth century located in"]
+20240|q|["transfer energy through a medium.","transfer energy."]
+20241|q|["The energy of a wave is","The energy of a photon of light is"]
+20490|q|["that the scientists have detected","that scientists have detected"]
+20571|q|["and then the rod is removed","the ground is disconnected, and then the rod is removed"]
+20749|q|["forming what particle","forming pairs of what particle"]
+20809|a|3 ONLY
+20831|q|["A fluid that obeys the continuity equation must have","A fluid that obeys the incompressible continuity equation must have"]
+20948|rm|
+20979|both|LEPTONS
+21037|drop|
+21072|q|["Proton and proton","Proton and positron"]
+21130|a|W
+21152|a|8/3
+21280|q|["source distance","screen distance"]
+21357|a|2 AND 3
+21500|q|["In meters per second squared, what is the maximum change in speed","In meters per second, what is the maximum change in speed"]
+21660|q|["smallest possible relative speed between Alice and the projectile that an outside observer can observe","smallest possible speed of the projectile that an outside observer can observe"]
+21937|rm|
+21986|a|1 ONLY
+22007|q|["The ongoing g-2 experiment at Fermilabs studies","The g-2 experiment at Fermilab studied"]
+22042|q|["all macrostates of the probability of the macrostate times the natural log of the probability of the macrostate","all microstates of the probability of the microstate times the natural log of the probability of the microstate"]
+22092|q|["classical charged particles constrained to periodic boundary conditions","classical charged particles"]
+22116|q|["10 Newton-meters","10 Newton-seconds"]
+22193|q|["24 cm long organ pipe","24 cm long open organ pipe"]
+22228|a|2 ONLY
+22232|q|["(technetium-135)","(tellurium-135)"]
+22311|drop|
+22312|q|["quantities are conserved in a parallel circuit","quantities are the same across every branch of a parallel circuit"]
+22913|q|["that are conserved in a series circuit","that are the same through every part of a series circuit"]
+22757|q|["speed of the ball","speed of the cube"]
+22802|q|["operated by NASA","operated by NOAA"]
+22951|drop|
+23076|q|["what speed are the majority of the gas molecules within the system moving with","what is the most probable speed of the gas molecules within the system"]
+23278|q|["function f(t) = 4 t^2 − 12 t + 8","function f(x) = 4 x^2 − 12 x + 8"]
+23278|q|["At time t = 1,","At position x = 1,"]
+23278|q|["At time t = 1.5,","At position x = 1.5,"]
+23291|q|["what is the mutual inductance?","what is the mutual inductance, in units of μ0?"]
+23314|drop|
+23471|q|["the spring’s length is tripled","the oscillation’s amplitude is tripled"]
+23519|a|X
+23590|q|["If Particle B moves","If Particle B, with the same charge, moves"]
+23650|q|["current period of rotation","current orbital period"]
+23663|q|["A refrigerator is at temperature 100 K inside a room at temperature 200 K. If the coefficient of performance of the refrigerator", "If the coefficient of performance of a refrigerator"]
+23698|q|["1029 L","1029/L"]
+23698|q|["343 L","343/L"]
+23698|q|["257 L","257/L"]
+23698|q|["114 L","114/L"]
+23747|q|["Four resistors","Three resistors"]
+23758|both|1 AND 2
+23781|q|["by a rod 1 meter away", "by an infinitely long rod 1 meter away"]
+23794|q|["is angled at 30 degrees from a uniform magnetic field","has its normal at 30 degrees from a uniform magnetic field"]
+23818|q|["The rate of change of momentum is", "The radial component of the rate of change of momentum is"]
+23841|q|["from the solenoid’s center","from the solenoid’s axis"]
+23923|drop|
+23924|a|3 ONLY
+23947|drop|
+23948|drop|
+23971|both|UNSTABLE EQUILIBRIUM
+24044|drop|
+24187|drop|
+24223|q|["through vacuum occupied wave guides", "through hollow wave guides"]
+24417|q|["secondary fission core","secondary fusion fuel"]
+24428|q|["A heat pump transfers","An ideal heat pump transfers"]
+25108|drop|
+25378|q|["efficiency of a Carnot refrigerator","efficiency of a Carnot engine"]
+25519|rm|
+26350|q|["frequencies and amplitude","phases and amplitude"]
+26477|q|["pass each other","approach each other"]
+26575|q|["from an elevation of 10 m to 20 m.","from an elevation of 10 m to 20 m with no change in pressure."]
+26631|q|["by what factor does the entropy of the system multiply?","by how many times Boltzmann’s constant does the entropy of the system increase?"]
+26656|q|["highest and lowest energies of the systems", "highest and lowest occupied single-particle energies of the systems"]
+26668|q|["the integral of dQ over T","the cyclic integral of dQ over T"]
+26725|q|["the magnetization can be given by", "the magnetic flux density can be given by"]
+26886|drop|
+26975|a|16I
+27089|q|["what is the maximum static friction force that the plane exerts","what is the static friction force that the plane exerts"]
+27100|q|["affect the linear motion of a rocket", "affect the total change in velocity of a rocket"]
+27104|drop|
+27125|a|2 AND 3
+27206|q|["In hertz, which of the following is the frequency of oscillation","In radians per second, which of the following is the angular frequency of oscillation"]
+27250|q|["for the ball to go down","for the car to go down"]
+27532|q|["acceleration in meters per second?","acceleration in meters per second squared?"]
+27574|drop|
+28021|q|["undergoes a reversible adiabatic expansion","undergoes a reversible adiabatic compression"]
+28068|rm|
+28114|rm|
+28129|rm|
+28222|q|["the pressure remains constant throughout", "a change in pressure is transmitted equally throughout"]
+28253|q|["when it moves from x=0","when it starts from rest and moves from x=0"]
+28312|q|["Find the energy needed to spread all the molecules an infinite distance away from each other","Find the surface energy of the droplet"]
+28352|q|["while you're at rest","toward you while you're at rest"]
+28445|drop|
+28534|q|["half-integer spin", "spin one-half"]
+28707|q|["What phenomenon of wave dispersion","What wave phenomenon"]
+28908|drop|
+28924|drop|
+29052|q|["stretch a string","stretch a spring"]
+29091|a|X
+29184|drop|
+29282|q|["the new radius the electron travels","the new radius the particle travels"]
+29614|q|["to create a standing wave with two antinodes?","to create a standing wave with two antinodes at the same frequency?"]
+29788|drop|
+30488|q|["the incident wave is inverted","the transmitted wave is inverted"]
+30488|q|["the incident wave is upright","the transmitted wave is upright"]
+30488|q|["Both the reflected wave and the incident wave are upright","Both the reflected wave and the transmitted wave are upright"]
+30488|q|["Both the reflected wave and incident wave are inverted","Both the reflected wave and transmitted wave are inverted"]
+30498|a|ALL
+30556|q|["electric field in between the two charges is E","electric field midway between the two charges is E"]
+30725|q|["distance between the dipoles","distance between the dipole's charges"]
+30774|both|9
+30865|drop|
+30922|drop|
+31012|drop|
+31016|q|["What quasiparticle, which is both a neutral particle","What particle, which is both a neutral particle"]
+31036|q|["Both hadrons and leptons","Both baryons and leptons"]
+31037|q|["what direction is the current in the wire?","what direction is the current in the loop?"]
+31037|q|["There is no current in the wire","There is no current in the loop"]
+31050|q|["black hole sublimation, where a solid black hole transforms directly into a gas","black hole evaporation, where a black hole gradually loses its mass"]
+31162|q|["not numerically solvable","not analytically solvable"]
+31183|drop|
+31349|q|["conventionally used to accelerate particles", "conventionally used to steer particles in accelerators"]
+31350|q|["atoms in superconductors","electrons in superconductors"]
+31358|q|["The velocity of the falcon","The downward velocity of the falcon"]
+31381|both|POISSON'S RATIO
+31387|a|TWO UP QUARKS AND ONE DOWN QUARK
+31417|q|["phenomenological theory","microscopic theory"]
+31463|q|["causes the residual strong force between nucleons", "causes the strong force between quarks"]
+31481|both|μ_0 I/4π
+31500|q|["900 miles","800 miles"]
+31505|a|31 METERS
+31515|drop|
+31543|a|1.3 MINUTES
+31647|a|-175000 J
+31737|q|["Young’s and Davisson-Germer’s double slit experiments BEST shows", "Young’s double slit experiment BEST shows"]
+31911|q|["will be used in this generator","is used in this generator"]
+31945|q|["The existence of hidden variables","The existence of local hidden variables"]
+32619|q|["is conserved in all reference frames","is invariant in all reference frames"]
+32642|q|["Choose all 4 of the following properties","Choose all of the following 4 properties"]
+32706|drop|
+32734|rm|
+32849|rm|
+32967|q|["a charged capacitor, lightbulb, and an inductor", "a charged capacitor and a lightbulb"]
+33026|rm|
+33027|a|3 ONLY
+33126|drop|
+33173|q|["the image is formed 5 cm from the mirror","a real image is formed 5 cm from the mirror"]
+33363|drop|
+33613|q|["using liquid magneto-optic traps","using magneto-optic traps"]
+33750|drop|
+35021|q|["What physical constant is equal to the constant of proportionality","What physical constant is the reciprocal of the constant of proportionality"]
+35056|a|16/9
+35077|q|["at a 60 degree angle hears","at a 60 degree angle from the line through the speakers hears"]
+35096|a|X
+35117|q|["between these three bodies, altering","between these three bodies with no net work done, altering"]
+35165|a|0 and 1
+35165|q|["will any light ray originating at the origin either","will any light ray either"]
+35224|q|["maximize the total distance traveled","maximize the horizontal distance traveled"]
+35394|q|["maximize the pendulum’s possible frequency at frequency w","maximize the pendulum’s amplitude at frequency w"]
+35424|q|["di! er","differ"]
+36135|q|["what is the power dissipated by the resistor","what is the initial power dissipated by the resistor"]
+36143|q|["work done on the system","work done by the system"]
+36303|q|["light on water with n = 1.5","light on glass with n = 1.5"]
+36313|q|["A capacitance with original capacitance","A capacitor with original capacitance"]
+36665|drop|
+37827|q|["observes the image formed on a screen","observes the image formed"]
+38348|q|["Which of the following stable atoms disobeys","Which of the following atoms disobeys"]
+38377|q|["12 micrometers per Celsius","12 micrometers per meter per degree Celsius"]
+38424|q|["The same cube has side length","A cube has side length"]
+38458|q|["What is the amplitude of the resulting wave?", "What is the amplitude of the resulting oscillation at x = 0?"]
+38469|drop|
+38550|rm|
+38561|q|["To three significant figures", "To three decimal places"]
+38596|a|Y
+38850|q|["Assuming that water flow is perfectly laminar","Assuming that the water is ideal and starts from rest"]
+38895|a|1/2
+38895|q|["If the turns ratio of a transformer","If the secondary-to-primary turns ratio of a transformer"]
+39052|q|["OBZ rule","OZI rule"]
+39136|a|1 ONLY
+39139|a|80
+39160|drop|
+39461|q|["attract negative charges","attract negative monopoles"]
+40126|a|1 AND 3
+40155|q|["of the same mass in terms of I","of the same mass and radius in terms of I"]
+40193|q|["through two samples, A and B.","through two samples of the same material, A and B."]
+40296|q|["between 2 parallel plate capacitors", "between the 2 plates of a parallel plate capacitor"]
+40430|a|10
+40546|drop|
+40558|q|["canonical anticommunication relations while bosonic fields obey canonical communication relations","canonical anticommutation relations while bosonic fields obey canonical commutation relations"]
+40620|both|40
+40719|q|["by their height reached", "by increasing height reached"]
+40740|q|["A loop is oriented","A current-carrying loop is oriented"]
+40798|q|["R and Salam","Rohan and Salam"]
+40821|drop|
+41146|a|BCS THEORY
+41206|a|Y
+40488|drop|
+41113|drop|
+41178|drop|
+41436|q|["a force proportional to the sum of the magnitude of each field", "a combined force due to both fields"]
+41626|q|["Compression under constant pressure","Adiabatic compression"]
+41627|q|["hits a 120 gram baseball", "hits a stationary 120 gram baseball"]
+41684|rm|
+41700|q|["an electron and an electron neutrino", "an electron and an electron antineutrino"]
+41796|drop|
+41796|q|["If additional charges are brought in", "If additional identical charges are brought in"]
+41817|q|["A supercurrent i_0 flows","A maximum supercurrent i_0 flows"]
+41850|q|["What current in the capacitor", "What current in the second wire"]
+41888|both|1/2
+41893|q|["An infinite sphere of charge","A sphere of charge, seen from outside"]
+41973|drop|
+42007|drop|
+42041|q|["how much work is done on the gas?", "how much work is done by the gas?"]
+42046|drop|
+42067|q|["solar energy","fusion energy"]
+42071|q|["inelastic scattering of photons by matter", "inelastic scattering of photons by vibrating molecules"]
+42130|rm|
+42286|both|180
+42294|q|["energy lost to expansion for","energy lost as heat for"]
+42359|q|["electrons in a metal changes as the electric field strength in the metal is","electrons in a semiconductor changes as the electric field strength in the semiconductor is"]
+42360|a|600
+42367|q|["(in m/s^2)", "(in m/s)"]
+42649|q|["what is k?", "what is k per unit mass of the object?"]
+42734|rm|
+42765|q|["v^2 e^(−v)", "v^2 e^(−v^2)"]
+42790|a|Y
+43598|q|["a ramp with length 5 meters", "a ramp with horizontal length 5 meters"]
+43598|both|-15 Joules
+43607|q|["Time symmetry","Time-translation symmetry"]
+43655|drop|
+43721|q|["has twice the kinetic energy of object A","has the same mass and twice the translational kinetic energy of object A"]
+44228|rm|
+44238|q|["strength 10 coulombs", "strength 10 newtons per coulomb"]
+44238|q|["In newtons, what is the torque", "In newton-meters, what is the torque"]
+44247|q|["momentum of inertia", "moment of inertia"]
+44934|q|["before bouncing off the ground", "before bouncing elastically off the ground"]
+44934|q|["average force in newtons applied by the floor onto the ball","average net force in newtons on the ball"]
+44937|q|["moment of inertia of a circle with","moment of inertia of a uniform solid circle with"]
+45078|q|["They have nonzero charge", "Some of them have nonzero charge"]
+45148|rm|
+45319|q|["electrons are ejected causing electromagnetic radiation to be emitted", "electrons are ejected"]
+45499|q|["thermal conductance", "thermal conductivity"]
+45574|q|["in the reflection's image", "in the lens's image"]
+45748|q|["how long does it take for the phone to start charging once it is plugged in","how long does it take for an electron to drift the length of the cable once it is plugged in"]
+45759|both|PARTITION FUNCTION
+45792|q|["5 kilogram meters has", "5 kilogram meters-squared has"]
+45801|q|["amount of magnetization that needs to be applied", "amount of magnetizing field that needs to be applied"]
+45987|q|["angular velocity of 4 meters per second", "angular velocity of 4 radians per second"]
+46115|q|["from the throat into the chamber of a rocket engine", "from the throat into the nozzle of a rocket engine"]
+46115|q|["in the throat and chamber of a rocket engine", "in the throat and nozzle of a rocket engine"]
+46129|a|Z
+46181|both|2.6
+46201|q|["was halved,","was halved at constant volume,"]
+46331|drop|
+46409|q|["the object's height change", "the image's height change"]
+46568|q|["torque of magnitude MgR upon the wheel","torque of magnitude MgR upon the wheel-block system"]
+46644|q|["placed on the opposite side of the seesaw", "placed on the opposite end of the seesaw"]
+46687|q|["the liquid and gas phases coexist","the liquid and gas phases are indistinguishable"]
+46697|q|["opposes current by", "opposes changes in current by"]
+46795|drop|
+47255|both|-25
+47256|drop|
+47314|q|["75 degrees above the vertical", "75 degrees above the horizontal"]
+47335|q|["a uniformly charged rod", "a very long uniformly charged rod"]
+47601|q|["momentum and position", "momentum and velocity"]
+47621|drop|
+47840|q|["Alex is accelerating at", "Starting from rest, Alex is accelerating at"]
+48157|a|2 AND 3
+48166|q|["states that the heat capacity is inversely", "states that the specific heat capacity is inversely"]
+48186|q|["and a square aligned", "and a very small square aligned"]
+48216|rm|
+48236|q|["are conjugate operators", "are conjugate variables"]
+48247|q|["and the present is constant","and the present is nonzero"]
+48267|drop|
+48296|a|W
+48316|a|2√3/5 g
+48336|q|["linear dielectrics", "linear conductors"]
+48365|drop|
+48384|q|["Purple fringing, diffractive","Purple fringing, refractive"]
+48404|q|["from the n-1th", "from the n+1th"]
+48435|a|1 AND 3
+48444|q|["every lepton has", "every fermion has"]
+48454|a|2 ONLY
+48475|both|3 AND 4
+48484|q|["such that they are both written as the same operator applied to charge and current density, respectively", "such that the same operator applied to each gives the charge and current density, respectively"]
+48495|a|19
+48504|a|DIODE
+48515|drop|
+48534|both|SYNCHROTRON RADIATION
+48766|q|["mass is not being conserved", "energy is not being conserved"]
+48790|both|213.2
+48845|q|["exerted on the rock", "exerted on the ball"]
+54130|drop|
+54169|drop|
+54906|drop|
+54930|q|["taking g to be 9.8 m/s and", "taking g to be 9.8 m/s^2 and"]
+54951|q|["a unicycle with a frictionless around", "a unicycle with a frictionless wheel around"]
+55017|q|["at 90 degrees to the vertical","at 90 degrees to the surface"]
+55040|drop|
+55085|drop|
+55288|q|["9.8 meters per second and", "9.8 meters per second squared and"]
+55451|both|ALL
+55460|q|["is the eigenvalue of the energy matrix", "has the energies as its eigenvalues"]
+55480|q|["What is the efficiency of","What is the maximum efficiency of"]
+55490|q|["to a battery of 100 volts","to an AC source of 100 volts"]
+55521|q|["vibrational modes","translational motion"]
+55635|q|["what is the distance between", "what is the distance, in kilometers, between"]
+55681|q|["by applying a force F", "by applying the smallest possible force F"]
+55697|q|["will Jim the Biker", "will Tim the Biker"]
+55760|q|["have an internal energy that is equal to", "have a change in internal energy that is equal to"]
+55785|drop|
+55803|a|I. will not, II. will, III. will, IV. will
+55829|drop|
+55845|q|["1000 kg/m^2", "1000 kg/m^3"]
+55855|q|["III. Cp is proportional to the cube of temperature for crystals", "III. Cp is proportional to the cube of temperature for crystals at very low temperatures"]
+55876|both|3200π watts
+55894|drop|
+55904|q|["g=10 m/s?", "g=10 m/s^2?"]
+67931|q|["collides with a second ball", "collides with a second ball at rest"]
+67941|q|["slides down a ramp", "slides down a ramp at constant speed"]
+70785|q|["all of the following 4 charge distributions", "all of the following 3 charge distributions"]
+70794|q|["velocity over time graph follows", "velocity over proper time graph follows"]
+71109|q|["acts on a particle from t = 0", "acts on a particle at rest from t = 0"]
+71130|q|["ever detonated, on impact?", "ever detonated?"]
+71142|q|["are in static equilibrium", "are in stable equilibrium"]
+71405|q|["slides down a ramp", "is just about to slide down a ramp"]
+72236|drop|
+73679|q|["90-volt battery", "90-volt AC source"]
+73869|q|["an unknown amount of friction is", "no friction is"]
+86479|q|["changes by a factor of 8", "increases by a factor of 8"]
+87153|drop|
+87363|q|["devised by John Wheeler in 1978 and","inspired by John Wheeler's 1978 thought experiment and"]
+87372|drop|
+96625|drop|
+96637|drop|
+96667|both|HADRONIZATION
+96686|drop|
+96727|drop|
+96756|q|["This was however explained by the theoretical discovery of what phenomenon", "This problem was deepened by the theoretical discovery of what phenomenon"]
+96866|q|["due to the strain exceeding a certain threshold", "due to this strain"]
+96877|drop|
+96906|q|["charge to mass ratio", "magnitude of charge to mass ratio"]
+96916|drop|
+96917|q|["at relative speed v","at the same speed v"]
+96997|drop|
+127057|q|["is perfectly efficient in transferring energy, but is impossible due to either requiring","is the most efficient possible in transferring energy, but cannot be perfectly efficient without either"]
+127326|drop|
+97589|q|["gametocyte phase", "gametophyte phase"]
+97659|q|["from the bundle-sheath cells to the mesophyll,", "from the mesophyll to the bundle-sheath cells,"]
+97667|q|["an iron-sulfur cluster of unknown use", "an iron-sulfur cluster"]
+97671|q|["a nonreciprocal translocation", "a reciprocal translocation"]
+97832|q|["gastric motility and electrolyte absorption","gastric motility and increases electrolyte absorption"]
+98032|q|["occurs through nucleation at the plus-end", "occurs mainly at the plus-end"]
+98070|q|["The right temporal and right nasal sections", "The right temporal and left nasal sections"]
+98071|q|["the left optic tract and the right optic tract intersect", "the left optic nerve and the right optic nerve intersect"]
+98180|q|["hydrolysis","the photolysis of water"]
+98230|a|Y
+97932|drop|
+97982|drop|
+97994|both|GLP-1
+98107|drop|
+98146|drop|
+98186|drop|
+98643|q|["In which phase of mitosis", "In which phase of the cell cycle"]
+98761|both|VOCAL CORDS
+100731|q|["What is the ability of a cell to gain or lose water?", "What is the ability of a surrounding solution to cause a cell to gain or lose water?"]
+100727|q|["do somatic cells have", "do human somatic cells have"]
+98629|q|["removing the base of a nucleotide","removing an adenine or guanine base from a nucleotide"]
+100677|both|SPLEEN
+100573|drop|
+105363|q|["pepsinogen, and angiotensinogen", "pepsinogen, and chymotrypsinogen"]
+105414|q|["release of calcium ions from the cytoplasm", "release of calcium ions into the cytoplasm"]
+106047|q|["membranes of lacteals", "membranes of intestinal epithelial cells"]
+106076|q|["for his studies of classical conditioning in dogs", "and is famous for his studies of classical conditioning in dogs"]
+106105|both|ALL
+106170|q|["only produce once", "only reproduce once"]
+106204|q|["the seaweed commonly","the red seaweed commonly"]
+106210|q|["hearts","four-chambered hearts"]
+106228|q|["one of the enzymes involved", "one of the proteins involved"]
+106236|q|["What genre of organism solidified from the Triassic Era?","What type of organism first appeared in the Triassic Period?"]
+106463|drop|
+106497|q|["What cell organelle", "What cell structure"]
+106595|drop|
+106596|a|STARCH AND MALTOSE
+106676|q|["Y. G3P carboxylase", "X. G3P carboxylase"]
+106693|q|["belong to what plant family?", "are named for what plant family?"]
+106780|q|["solute potential of a system is .23 MPa", "solute potential of a system is -.23 MPa"]
+106780|a|.23 MPa
+106781|q|["nonactive site of an allosteric inhibitor", "nonactive site of an enzyme"]
+106981|q|["is released triggers release", "triggers release"]
+107009|a|Z
+107037|q|["has a translocation of chromosome 21","has an extra copy of chromosome 21"]
+== APPLIED
+22007|q|["The ongoing g-2 experiment at Fermilabs studies","The g-2 experiment at Fermilab studied"]
+22042|q|["all macrostates of the probability of the macrostate times the natural log of the probability of the macrostate","all microstates of the probability of the microstate times the natural log of the probability of the microstate"]
+22092|q|["classical charged particles constrained to periodic boundary conditions","classical charged particles"]
+22116|q|["10 Newton-meters","10 Newton-seconds"]
+22193|q|["24 cm long organ pipe","24 cm long open organ pipe"]
+22232|q|["(technetium-135)","(tellurium-135)"]
+22312|q|["quantities are conserved in a parallel circuit","quantities are the same across every branch of a parallel circuit"]
+22913|q|["that are conserved in a series circuit","that are the same through every part of a series circuit"]
+22757|q|["speed of the ball","speed of the cube"]
+22802|q|["operated by NASA","operated by NOAA"]
+23076|q|["what speed are the majority of the gas molecules within the system moving with","what is the most probable speed of the gas molecules within the system"]
+23278|q|["function f(t) = 4 t^2 − 12 t + 8","function f(x) = 4 x^2 − 12 x + 8"]
+23278|q|["At time t = 1,","At position x = 1,"]
+23278|q|["At time t = 1.5,","At position x = 1.5,"]
+23291|q|["what is the mutual inductance?","what is the mutual inductance, in units of μ0?"]
+23471|q|["the spring’s length is tripled","the oscillation’s amplitude is tripled"]
+23590|q|["If Particle B moves","If Particle B, with the same charge, moves"]
+23650|q|["current period of rotation","current orbital period"]
+23663|q|["A refrigerator is at temperature 100 K inside a room at temperature 200 K. If the coefficient of performance of the refrigerator","If the coefficient of performance of a refrigerator"]
+23698|q|["1029 L","1029/L"]
+23698|q|["343 L","343/L"]
+23698|q|["257 L","257/L"]
+23698|q|["114 L","114/L"]
+23747|q|["Four resistors","Three resistors"]
+23781|q|["by a rod 1 meter away","by an infinitely long rod 1 meter away"]
+23794|q|["is angled at 30 degrees from a uniform magnetic field","has its normal at 30 degrees from a uniform magnetic field"]
+23818|q|["The rate of change of momentum is","The radial component of the rate of change of momentum is"]
+23841|q|["from the solenoid’s center","from the solenoid’s axis"]
+24417|q|["secondary fission core","secondary fusion fuel"]
+24428|q|["A heat pump transfers","An ideal heat pump transfers"]
+25378|q|["efficiency of a Carnot refrigerator","efficiency of a Carnot engine"]
+26350|q|["frequencies and amplitude","phases and amplitude"]
+26477|q|["pass each other","approach each other"]
+26575|q|["from an elevation of 10 m to 20 m.","from an elevation of 10 m to 20 m with no change in pressure."]
+26631|q|["by what factor does the entropy of the system multiply?","by how many times Boltzmann’s constant does the entropy of the system increase?"]
+26656|q|["highest and lowest energies of the systems","highest and lowest occupied single-particle energies of the systems"]
+26668|q|["the integral of dQ over T","the cyclic integral of dQ over T"]
+26725|q|["the magnetization can be given by","the magnetic flux density can be given by"]
+27089|q|["what is the maximum static friction force that the plane exerts","what is the static friction force that the plane exerts"]
+27206|q|["In hertz, which of the following is the frequency of oscillation","In radians per second, which of the following is the angular frequency of oscillation"]
+27250|q|["for the ball to go down","for the car to go down"]
+27532|q|["acceleration in meters per second?","acceleration in meters per second squared?"]
+28021|q|["undergoes a reversible adiabatic expansion","undergoes a reversible adiabatic compression"]
+28222|q|["the pressure remains constant throughout","a change in pressure is transmitted equally throughout"]
+28253|q|["when it moves from x=0","when it starts from rest and moves from x=0"]
+28312|q|["Find the energy needed to spread all the molecules an infinite distance away from each other","Find the surface energy of the droplet"]
+28352|q|["while you're at rest","toward you while you're at rest"]
+28534|q|["half-integer spin","spin one-half"]
+28707|q|["What phenomenon of wave dispersion","What wave phenomenon"]
+29052|q|["stretch a string","stretch a spring"]
+29282|q|["the new radius the electron travels","the new radius the particle travels"]
+29614|q|["to create a standing wave with two antinodes?","to create a standing wave with two antinodes at the same frequency?"]
+30488|q|["the incident wave is inverted","the transmitted wave is inverted"]
+30488|q|["the incident wave is upright","the transmitted wave is upright"]
+30488|q|["Both the reflected wave and the incident wave are upright","Both the reflected wave and the transmitted wave are upright"]
+30488|q|["Both the reflected wave and incident wave are inverted","Both the reflected wave and transmitted wave are inverted"]
+30556|q|["electric field in between the two charges is E","electric field midway between the two charges is E"]
+30725|q|["distance between the dipoles","distance between the dipole's charges"]
+31016|q|["What quasiparticle, which is both a neutral particle","What particle, which is both a neutral particle"]
+31036|q|["Both hadrons and leptons","Both baryons and leptons"]
+31037|q|["what direction is the current in the wire?","what direction is the current in the loop?"]
+31037|q|["There is no current in the wire","There is no current in the loop"]
+31050|q|["black hole sublimation, where a solid black hole transforms directly into a gas","black hole evaporation, where a black hole gradually loses its mass"]
+31162|q|["not numerically solvable","not analytically solvable"]
+31349|q|["conventionally used to accelerate particles","conventionally used to steer particles in accelerators"]
+31350|q|["atoms in superconductors","electrons in superconductors"]
+31358|q|["The velocity of the falcon","The downward velocity of the falcon"]
+31417|q|["phenomenological theory","microscopic theory"]
+31463|q|["causes the residual strong force between nucleons","causes the strong force between quarks"]
+31500|q|["900 miles","800 miles"]
+31737|q|["Young’s and Davisson-Germer’s double slit experiments BEST shows","Young’s double slit experiment BEST shows"]
+31911|q|["will be used in this generator","is used in this generator"]
+31945|q|["The existence of hidden variables","The existence of local hidden variables"]
+32619|q|["is conserved in all reference frames","is invariant in all reference frames"]
+32642|q|["Choose all 4 of the following properties","Choose all of the following 4 properties"]
+33173|q|["the image is formed 5 cm from the mirror","a real image is formed 5 cm from the mirror"]
+33613|q|["using liquid magneto-optic traps","using magneto-optic traps"]
+35021|q|["What physical constant is equal to the constant of proportionality","What physical constant is the reciprocal of the constant of proportionality"]
+35077|q|["at a 60 degree angle hears","at a 60 degree angle from the line through the speakers hears"]
+35117|q|["between these three bodies, altering","between these three bodies with no net work done, altering"]
+35165|q|["will any light ray originating at the origin either","will any light ray either"]
+35224|q|["maximize the total distance traveled","maximize the horizontal distance traveled"]
+35394|q|["maximize the pendulum’s possible frequency at frequency w","maximize the pendulum’s amplitude at frequency w"]
+35424|q|["di! er","differ"]
+36135|q|["what is the power dissipated by the resistor","what is the initial power dissipated by the resistor"]
+36143|q|["work done on the system","work done by the system"]
+36303|q|["light on water with n = 1.5","light on glass with n = 1.5"]
+36313|q|["A capacitance with original capacitance","A capacitor with original capacitance"]
+37827|q|["observes the image formed on a screen","observes the image formed"]
+38348|q|["Which of the following stable atoms disobeys","Which of the following atoms disobeys"]
+38377|q|["12 micrometers per Celsius","12 micrometers per meter per degree Celsius"]
+38424|q|["The same cube has side length","A cube has side length"]
+38850|q|["Assuming that water flow is perfectly laminar","Assuming that the water is ideal and starts from rest"]
+38895|q|["If the turns ratio of a transformer","If the secondary-to-primary turns ratio of a transformer"]
+39052|q|["OBZ rule","OZI rule"]
+39461|q|["attract negative charges","attract negative monopoles"]
+40155|q|["of the same mass in terms of I","of the same mass and radius in terms of I"]
+40193|q|["through two samples, A and B.","through two samples of the same material, A and B."]
+40296|q|["between 2 parallel plate capacitors","between the 2 plates of a parallel plate capacitor"]
+40558|q|["canonical anticommunication relations while bosonic fields obey canonical communication relations","canonical anticommutation relations while bosonic fields obey canonical commutation relations"]
+40719|q|["by their height reached","by increasing height reached"]
+40740|q|["A loop is oriented","A current-carrying loop is oriented"]
+40798|q|["R and Salam","Rohan and Salam"]
+41436|q|["a force proportional to the sum of the magnitude of each field","a combined force due to both fields"]
+41627|q|["hits a 120 gram baseball","hits a stationary 120 gram baseball"]
+41700|q|["an electron and an electron neutrino","an electron and an electron antineutrino"]
+41796|q|["If additional charges are brought in","If additional identical charges are brought in"]
+41817|q|["A supercurrent i_0 flows","A maximum supercurrent i_0 flows"]
+41850|q|["What current in the capacitor","What current in the second wire"]
+41893|q|["An infinite sphere of charge","A sphere of charge, seen from outside"]
+42041|q|["how much work is done on the gas?","how much work is done by the gas?"]
+42067|q|["solar energy","fusion energy"]
+42071|q|["inelastic scattering of photons by matter","inelastic scattering of photons by vibrating molecules"]
+42367|q|["(in m/s^2)","(in m/s)"]
+42649|q|["what is k?","what is k per unit mass of the object?"]
+42765|q|["v^2 e^(−v)","v^2 e^(−v^2)"]
+43598|q|["a ramp with length 5 meters","a ramp with horizontal length 5 meters"]
+44238|q|["strength 10 coulombs","strength 10 newtons per coulomb"]
+44238|q|["In newtons, what is the torque","In newton-meters, what is the torque"]
+44247|q|["momentum of inertia","moment of inertia"]
+44934|q|["before bouncing off the ground","before bouncing elastically off the ground"]
+45078|q|["They have nonzero charge","Some of them have nonzero charge"]
+45319|q|["electrons are ejected causing electromagnetic radiation to be emitted","electrons are ejected"]
+45499|q|["thermal conductance","thermal conductivity"]
+45574|q|["in the reflection's image","in the lens's image"]
+45748|q|["how long does it take for the phone to start charging once it is plugged in","how long does it take for an electron to drift the length of the cable once it is plugged in"]
+45792|q|["5 kilogram meters has","5 kilogram meters-squared has"]
+45801|q|["amount of magnetization that needs to be applied","amount of magnetizing field that needs to be applied"]
+45987|q|["angular velocity of 4 meters per second","angular velocity of 4 radians per second"]
+46115|q|["from the throat into the chamber of a rocket engine","from the throat into the nozzle of a rocket engine"]
+46115|q|["in the throat and chamber of a rocket engine","in the throat and nozzle of a rocket engine"]
+46201|q|["was halved,","was halved at constant volume,"]
+46409|q|["the object's height change","the image's height change"]
+46568|q|["torque of magnitude MgR upon the wheel","torque of magnitude MgR upon the wheel-block system"]
+46644|q|["placed on the opposite side of the seesaw","placed on the opposite end of the seesaw"]
+46687|q|["the liquid and gas phases coexist","the liquid and gas phases are indistinguishable"]
+46697|q|["opposes current by","opposes changes in current by"]
+47314|q|["75 degrees above the vertical","75 degrees above the horizontal"]
+47335|q|["a uniformly charged rod","a very long uniformly charged rod"]
+47601|q|["momentum and position","momentum and velocity"]
+47840|q|["Alex is accelerating at","Starting from rest, Alex is accelerating at"]
+48166|q|["states that the heat capacity is inversely","states that the specific heat capacity is inversely"]
+48186|q|["and a square aligned","and a very small square aligned"]
+48236|q|["are conjugate operators","are conjugate variables"]
+48336|q|["linear dielectrics","linear conductors"]
+48404|q|["from the n-1th","from the n+1th"]
+48444|q|["every lepton has","every fermion has"]
+48484|q|["such that they are both written as the same operator applied to charge and current density, respectively","such that the same operator applied to each gives the charge and current density, respectively"]
+48766|q|["mass is not being conserved","energy is not being conserved"]
+48845|q|["exerted on the rock","exerted on the ball"]
+54930|q|["taking g to be 9.8 m/s and","taking g to be 9.8 m/s^2 and"]
+54951|q|["a unicycle with a frictionless around","a unicycle with a frictionless wheel around"]
+55017|q|["at 90 degrees to the vertical","at 90 degrees to the surface"]
+55288|q|["9.8 meters per second and","9.8 meters per second squared and"]
+55460|q|["is the eigenvalue of the energy matrix","has the energies as its eigenvalues"]
+55480|q|["What is the efficiency of","What is the maximum efficiency of"]
+55490|q|["to a battery of 100 volts","to an AC source of 100 volts"]
+55635|q|["what is the distance between","what is the distance, in kilometers, between"]
+55681|q|["by applying a force F","by applying the smallest possible force F"]
+55697|q|["will Jim the Biker","will Tim the Biker"]
+55760|q|["have an internal energy that is equal to","have a change in internal energy that is equal to"]
+55845|q|["1000 kg/m^2","1000 kg/m^3"]
+55855|q|["III. Cp is proportional to the cube of temperature for crystals","III. Cp is proportional to the cube of temperature for crystals at very low temperatures"]
+55904|q|["g=10 m/s?","g=10 m/s^2?"]
+67931|q|["collides with a second ball","collides with a second ball at rest"]
+67941|q|["slides down a ramp","slides down a ramp at constant speed"]
+70785|q|["all of the following 4 charge distributions","all of the following 3 charge distributions"]
+70794|q|["velocity over time graph follows","velocity over proper time graph follows"]
+71109|q|["acts on a particle from t = 0","acts on a particle at rest from t = 0"]
+71130|q|["ever detonated, on impact?","ever detonated?"]
+71142|q|["are in static equilibrium","are in stable equilibrium"]
+71405|q|["slides down a ramp","is just about to slide down a ramp"]
+73679|q|["90-volt battery","90-volt AC source"]
+73869|q|["an unknown amount of friction is","no friction is"]
+86479|q|["changes by a factor of 8","increases by a factor of 8"]
+87363|q|["devised by John Wheeler in 1978 and","inspired by John Wheeler's 1978 thought experiment and"]
+96756|q|["This was however explained by the theoretical discovery of what phenomenon","This problem was deepened by the theoretical discovery of what phenomenon"]
+96866|q|["due to the strain exceeding a certain threshold","due to this strain"]
+96906|q|["charge to mass ratio","magnitude of charge to mass ratio"]
+96917|q|["at relative speed v","at the same speed v"]
+127057|q|["is perfectly efficient in transferring energy, but is impossible due to either requiring","is the most efficient possible in transferring energy, but cannot be perfectly efficient without either"]
+97589|q|["gametocyte phase","gametophyte phase"]
+97659|q|["from the bundle-sheath cells to the mesophyll,","from the mesophyll to the bundle-sheath cells,"]
+97667|q|["an iron-sulfur cluster of unknown use","an iron-sulfur cluster"]
+97671|q|["a nonreciprocal translocation","a reciprocal translocation"]
+97832|q|["gastric motility and electrolyte absorption","gastric motility and increases electrolyte absorption"]
+98032|q|["occurs through nucleation at the plus-end","occurs mainly at the plus-end"]
+98070|q|["The right temporal and right nasal sections","The right temporal and left nasal sections"]
+98071|q|["the left optic tract and the right optic tract intersect","the left optic nerve and the right optic nerve intersect"]
+98180|q|["hydrolysis","the photolysis of water"]
+98643|q|["In which phase of mitosis","In which phase of the cell cycle"]
+100731|q|["What is the ability of a cell to gain or lose water?","What is the ability of a surrounding solution to cause a cell to gain or lose water?"]
+100727|q|["do somatic cells have","do human somatic cells have"]
+105363|q|["pepsinogen, and angiotensinogen","pepsinogen, and chymotrypsinogen"]
+105414|q|["release of calcium ions from the cytoplasm","release of calcium ions into the cytoplasm"]
+106047|q|["membranes of lacteals","membranes of intestinal epithelial cells"]
+106076|q|["for his studies of classical conditioning in dogs","and is famous for his studies of classical conditioning in dogs"]
+106170|q|["only produce once","only reproduce once"]
+106228|q|["one of the enzymes involved","one of the proteins involved"]
+106497|q|["What cell organelle","What cell structure"]
+106676|q|["Y. G3P carboxylase","X. G3P carboxylase"]
+106693|q|["belong to what plant family?","are named for what plant family?"]
+106780|q|["solute potential of a system is .23 MPa","solute potential of a system is -.23 MPa"]
+106781|q|["nonactive site of an allosteric inhibitor","nonactive site of an enzyme"]
+106981|q|["is released triggers release","triggers release"]
+107037|q|["has a translocation of chromosome 21","has an extra copy of chromosome 21"]
+24223|q|["through vacuum occupied wave guides", "through hollow wave guides"]
+27100|q|["affect the linear motion of a rocket", "affect the total change in velocity of a rocket"]
+32967|q|["a charged capacitor, lightbulb, and an inductor", "a charged capacitor and a lightbulb"]
+38458|q|["What is the amplitude of the resulting wave?", "What is the amplitude of the resulting oscillation at x = 0?"]
+38561|q|["To three significant figures", "To three decimal places"]
+41626|q|["Compression under constant pressure","Adiabatic compression"]
+42294|q|["energy lost to expansion for","energy lost as heat for"]
+42359|q|["electrons in a metal changes as the electric field strength in the metal is","electrons in a semiconductor changes as the electric field strength in the semiconductor is"]
+43607|q|["Time symmetry","Time-translation symmetry"]
+43721|q|["has twice the kinetic energy of object A","has the same mass and twice the translational kinetic energy of object A"]
+44934|q|["average force in newtons applied by the floor onto the ball","average net force in newtons on the ball"]
+44937|q|["moment of inertia of a circle with","moment of inertia of a uniform solid circle with"]
+48247|q|["and the present is constant","and the present is nonzero"]
+48384|q|["Purple fringing, diffractive","Purple fringing, refractive"]
+55521|q|["vibrational modes","translational motion"]
+98629|q|["removing the base of a nucleotide","removing an adenine or guanine base from a nucleotide"]
+106204|q|["the seaweed commonly","the red seaweed commonly"]
+106210|q|["hearts","four-chambered hearts"]
+106236|q|["What genre of organism solidified from the Triassic Era?","What type of organism first appeared in the Triassic Period?"]
+31543|q|["to the nearest tenth, how many","how many"]
+31647|q|["at 100 m/s","at 10√2 m/s"]
+55451|q|["2) It is constantly increasing in displacement;","2) It has constant velocity;"]
+25519|q|["Larger particle accelerators help study more massive particles","Larger particle accelerators can only study less massive particles"]
+28068|q|["3) Raman","3) Thomson"]
+28114|q|["A spaceship traveling at 0.8 c can resist projectiles of energies less than 24 × 10^16 J. An alien shoots","A spaceship traveling at 0.8 c directly away from an alien can resist projectiles whose total energy, rest energy included, is less than 15 × 10^16 J in the ship's frame. The alien shoots"]
+28114|q|["have to shoot the projectile in terms of c?","have to shoot the projectile in terms of c to get through?"]
+28129|q|["exchanging virtual phonons","exchanging virtual photons"]
+32734|q|["of negligible mass and radius","of average density 0.532 grams per centimeter cubed and radius"]
+32734|q|["after it is released to two significant digits?","after it is released, to two significant digits, ignoring drag and the motion of the oil?"]
+32849|q|["yz-plane","plane y = x"]
+33026|q|["LC Oscillation","Damped Oscillation"]
+38550|q|["a 250K reservoir","a 335K reservoir"]
+41684|q|["III. Thin rod about center","III. Thin ring"]
+42130|q|["X-ray Crystallography","Nuclear Magnetic Resonance spectroscopy"]
+42734|q|["αx + βy^2","αx + βy"]
+44228|q|["with a smaller disk of radius 5 m cut out of it. If it pivots about a point on its circumference, which","with a smaller disk of radius 5 m cut out of its center. If it pivots about a point on its outer circumference and g is 10 m/s^2, which"]
+44228|q|["2π √(15/32)","2π √(13/8)"]
+45148|q|["If the particle experiences a force perpendicular to its velocity, what can be said about the direction of the magnetic field?","If the particle keeps a constant velocity perpendicular to the electric field, which describes the weakest magnetic field that allows this?"]
+46129|q|["are increased without bound","are increased slightly"]
+48216|q|["They have five Lagrange points","Total mechanical energy is conserved"]
+21986|a|1 ONLY
+22228|a|2 ONLY
+23519|a|X
+23924|a|3 ONLY
+23971|ac|UNSTABLE EQUILIBRIUM
+26975|a|16I
+27125|a|2 AND 3
+29091|a|X
+30774|ac|9
+31381|ac|POISSON'S RATIO
+31481|ac|μ_0 I/4π
+31505|a|31 METERS
+33027|a|3 ONLY
+35056|a|16/9
+35096|a|X
+35165|a|0 and 1
+38596|a|Y
+38895|a|1/2
+39136|a|1 only
+39139|a|80
+40126|a|1 AND 3
+40430|a|10
+40620|ac|40
+41146|a|BCS theory
+41206|a|Y
+41888|ac|1/2
+42286|ac|180
+42360|a|600
+42790|a|Y
+43598|ac|-15 Joules
+45759|ac|PARTITION FUNCTION
+46181|ac|2.6
+47255|ac|-25
+48157|a|2 AND 3
+48296|a|W
+48316|a|2√3/5 g
+48435|a|1 AND 3
+48495|a|19
+48504|a|DIODE
+48534|ac|SYNCHROTRON RADIATION
+48790|ac|213.2
+55803|a|I will not, II will, III will, IV will
+55876|ac|3200π watts
+96667|ac|HADRONIZATION
+98230|a|Y
+97994|ac|GLP-1
+98761|ac|VOCAL CORDS
+100677|ac|SPLEEN
+106596|a|STARCH AND MALTOSE
+106780|a|.23 MPa
+107009|a|Z
+30498|a|ALL
+31387|a|TWO UP QUARKS AND ONE DOWN QUARK
+48454|a|2 ONLY
+23758|ac|1 AND 2
+48475|a|3 AND 4
+21937|a|W
+28068|a|3, 1, 2
+28114|a|40c/41
+41684|a|II, I, III
+42734|a|X
+44228|a|W
+46129|a|Z
+68142|q|["a periodic radio pulse that travels","light that travels"]
+68233|q|["Along the instability strip on the Hertzsprung–Russell diagram,","On the Hertzsprung–Russell diagram,"]
+68409|q|["It has a dark streak,","It has a light brown streak,"]
+68447|q|["appear as a straight line?","appear as a straight line through the origin?"]
+68448|q|["inclination triangle","inclination angle"]
+69408|q|["they were first proposed over","they were already in use over"]
+70174|q|["formed by the mixing of gases at high temperatures","found at high pressures and temperatures"]
+70231|q|["around a 2.0 solar mass star","around a star"]
+70275|q|["rotating, charged, spherically symmetric massive body","rotating, charged massive body"]
+70276|q|["Bridgmanite is a high-temperature mineral of which","Bridgmanite is a high-pressure form of a mineral of which"]
+70324|q|["an incompatible element?","an incompatible metallic element?"]
+70351|q|["would result in a universe whose","would result in a universe that contains matter and whose"]
+70704|q|["types of mirrors?","types of mirrors for the first surface that the x-rays strike?"]
+71228|q|["causes the labradorescence seen in labradorite","causes the striations seen on labradorite"]
+14494|q|["the first aperiodic tiling","a famous aperiodic tiling"]
+14740|q|["was proposed and proven to have no solution by which mathematician?","was proven to have no solution by which mathematician?"]
+14888|q|["In 2006, what conjecture","In 2003, what conjecture"]
+15471|q|["If x is less than y and","If 1 < x < y and"]
+15729|q|["An integer x has","A positive integer x has"]
+15730|q|["has sidelengths of 3 and 4","is given"]
+52655|q|["two different rails","the two long rails"]
+53150|q|["if z = x + y","if x and y are independent and z = x + y"]
+55655|q|["first term x and xth term","first term x, where x > 1, and xth term"]
+55753|q|["The distance from Navigation to Medbay is 1.","The six places lie on a straight line in the order Navigation, Medbay, Weapons, Shields, Electrical, Admin. The distance from Navigation to Medbay is 1."]
+55897|q|["can only walk on the lines of the grid","can only walk on the lines of the grid and takes a shortest route"]
+55902|q|["0<=t<2 (when","0<=t<2π (when"]
+55976|q|["and x=0","and x=0 in the first quadrant"]
+68376|q|["Consider all points that satisfy","Consider all points with positive coordinates that satisfy"]
+68769|q|["category of frogs","category of toads"]
+70636|q|["the largest number n","the largest integer n"]
+70639|q|["vector-valued function","real-valued function of two variables"]
+70640|q|["first-order Maclaurin","second-order Maclaurin"]
+70640|q|["where a is a constant","where a is a positive constant"]
+70884|q|["AT B T C","A^T B^T C"]
+86246|q|["original number's largest factor","original number's largest proper factor"]
+86343|q|["Pythagoras is walking from","Pythagoras is walking in a straight line from"]
+86983|q|["the least constant C","the least positive constant C"]
+114|q|["such that the particles are in unstable and stable equilibrium respectively?","such that the 2 coulomb charge, free to move in any direction, is in unstable and stable equilibrium respectively?"]
+164|q|["to 30 meters. In kilopascals","to 30 meters per second. In kilopascals"]
+253|q|["As the distance between two quarks decreases, which of","Which of"]
+311|q|["the quantum nature of electrons","the quantum nature of atoms"]
+3468|q|["of the thermal energy of a gas molecule","of the thermal energy of a diatomic gas molecule"]
+5062|q|["if the ball rolls down the hill","if the ball slides without friction down the hill"]
+5073|q|["What fundamental particle","What subatomic particle"]
+5164|q|["and another ball is thrown","and at the same instant another ball is thrown"]
+5185|q|["systems of vertical springs","systems of identical vertical springs"]
+5287|q|["A negatively charged rod is brought near the conductors but does not touch them.","The conductors are touching, with conductor 2 on the right, and a negatively charged rod is brought near the far side of conductor 1 without touching."]
+5428|q|["A superconductor and a current","A large flat superconductor and a current"]
+5429|q|["vibrational nodes","vibrational modes"]
+5504|q|["collides inelastically","collides perfectly inelastically"]
+5514|q|["at a speed of 10 meters","at a vertical speed of 10 meters"]
+5514|q|["is moving down at 4 meters","is moving vertically down at 4 meters"]
+5631|q|["12 train cars","12 identical train cars"]
+5825|q|["varies with the sine of the angle that light approaches it divided by the speed of the light at the instant","is inversely proportional to the square root of its depth"]
+5844|q|["The strong and weak forces have a maximum distance that they can act at because their carrier bosons have","The weak force has a maximum distance that it can act at because its carrier bosons have"]
+5868|q|["What intermolecular interaction","What interaction"]
+5888|q|["then the third spring is glued","then the fourth spring is glued"]
+6015|q|["on opposite sides of an octet","on opposite sides of a meson octet"]
+7027|q|["decays into two particles. If one of these resultant particles","decays into two charged particles and an antineutrino. If one of these charged particles"]
+9385|q|["with a frictional force F = 2000 N","with a frictional force F = 2000 N directed up the bank"]
+9443|q|["the ratio of viscosity of a fluid to the density of the fluid.","the ratio of the shear stress to the velocity gradient in a fluid?"]
+9445|q|["does this imaging technique detect, allowing it to map","emitted by the isotope allows this imaging technique to map"]
+9504|q|["inside a spherically symmetric ball","inside a hollow, spherically symmetric ball"]
+9677|q|["the capacitor generating the magnetic field","the capacitor generating the electric field"]
+9815|q|["as it reaches the ground, to the height of the hole in the container","to the depth of the hole below the surface of the water"]
+10322|q|["with uniform volume density","carrying a fixed total charge"]
+10396|q|["Xenon-135 is added because it has","Xenon-135 builds up, and it has"]
+10537|q|["A ray of light is incident","A ray of p-polarized light is incident"]
+10718|q|["separated by the pendulum’s amplitude","separated by twice the pendulum’s amplitude"]
+10920|q|["Four objects are rolling","Four objects of equal mass are rolling"]
+11280|q|["below the nuclear dripline","with too many neutrons for stability"]
+11419|q|["gravitationally redshifted by 1nm","gravitationally redshifted by λ"]
+13364|q|["A particle is travelling under","A particle released from rest is travelling under"]
+13384|q|["The dielectric constant of a medium is given as 2 epsilon_0. If the dielectric constant is replaced","The permittivity of a medium is given as 2 epsilon_0. If the permittivity is replaced"]
+13590|q|["coefficient of static friction","coefficient of kinetic friction"]
+13728|q|["frequency, in hertz, of its fourth harmonic","frequency, in hertz, of its third overtone"]
+13942|q|["all of the following four statements","all of the following three statements"]
+14113|q|["maximum distance from a black hole","minimum distance from a black hole"]
+14542|q|["What quasiparticles are sometimes described","What bound systems are sometimes described"]
+14591|q|["regardless of the external field applied","when no external field is applied"]
+14971|q|["what process uses the least amount of work?","which reversible process uses the least amount of work?"]
+15065|q|["down a frictionless 30 degrees ramp","down a 30 degrees ramp"]
+15150|q|["to form an ultracold condensate","to form an ultracold Bose-Einstein condensate"]
+15293|q|["temperature of density profiles","temperature and density profiles"]
+15862|q|["focal length of Emmy’s mirror","focal length of Emmy’s lens"]
+16492|q|["observe the core electrons emitted","observe the electrons emitted"]
+16696|q|["collide with the walls of the container at a frequency F","collide with each unit area of the walls of the container at a frequency F"]
+17160|q|["what is the magnitude of Lydia’s four-velocity","what is the squared magnitude of Lydia’s four-velocity"]
+17342|q|["of a 10-kilogram satellite around Earth?","of a 10-kilogram satellite around Earth with the same orbital period?"]
+17389|q|["only exert a force on moving objects","only exert a force on moving particles"]
+17461|q|["a strongly correlated spin glass with completely aligned","a strongly correlated material with completely aligned"]
+17461|q|["does this spin glass exhibit?","does this material exhibit?"]
+17483|q|["2 meters above the sheet","2 meters from the sheet"]
+17488|q|["to separate the plates to an infinite distance","to double the separation between the plates"]
+17629|q|["is released from rest at the top","is released from rest and rolls without slipping from the top"]
+17755|q|["intrinsic property of all particles in the standard model","intrinsic property of particles in the standard model"]
+18561|q|["angular frequency, in Hertz,","angular frequency, in radians per second,"]
+18743|q|["impossible for Yunyi to throw twice as far as her","impossible for Yunyi to throw more than twice as far as her"]
+20071|q|["is located in","was for most of the twentieth century located in"]
+20240|q|["transfer energy through a medium.","transfer energy."]
+20241|q|["The energy of a wave is","The energy of a photon of light is"]
+20490|q|["that the scientists have detected","that scientists have detected"]
+20571|q|["and then the rod is removed","the ground is disconnected, and then the rod is removed"]
+20831|q|["A fluid that obeys the continuity equation must have","A fluid that obeys the incompressible continuity equation must have"]
+21280|q|["source distance","screen distance"]
+21500|q|["In meters per second squared, what is the maximum change in speed","In meters per second, what is the maximum change in speed"]
+21660|q|["smallest possible relative speed between Alice and the projectile that an outside observer can observe","smallest possible speed of the projectile that an outside observer can observe"]
+68554|q|["To the nearest day, how many days will it take the soil to move 100 centimeters?","After how many whole days will the soil have moved at least 100 centimeters horizontally?"]
+69436|q|["increasingly silica-rich","increasingly iron-rich"]
+70745|q|["Somehow, he arrives at the correct answer.","Even so, the product he computes is defined."]
+71253|q|["The Bernoulli sequence is identical to","The Bernoulli numbers appear in"]
+71467|q|["among 3 people","among 3 people if each person gets at least one cookie"]
+164|q|["what is the change in pressure?","what is the magnitude of the change in pressure?"]
+175|q|["The entropy change increases and is multiplied by some constant","The entropy change increases and is multiplied by 3/2"]
+5018|q|["necessarily zero in an inertial frame of reference","necessarily zero for an object moving at constant velocity in an inertial frame of reference"]
+5865|q|["could not be used for","is LEAST commonly used for"]
+9788|q|["allows the chicken nugget's temperature to raise only a few degrees","keeps the chicken nugget's temperature far below its ignition point"]
+9936|q|["greatest magnitude of the change in","greatest increase in"]
+10358|q|["a different medium than the original","a conducting medium"]
+11316|q|["The absorption spectrum is redshifted","The emission spectrum is redshifted"]
+13702|q|["Magnitude of tangential acceleration","Tangential acceleration"]
+15376|q|["Which of the following is known about neutrinos?","Which of the following about neutrinos was first settled by experiment in 2000?"]
+17120|q|["Unlike beta decay, the double beta-decay of xenon-136 does not produce","Unlike beta decay, the hypothetical form of double beta-decay that the experiment searches for does not produce"]
+17206|q|["Gold has a low magnetic permeability","Gold has a high magnetic permeability"]
+20043|q|["The relationship between heat and motion was investigated by","The mechanical equivalent of heat was first measured precisely by"]
+20749|q|["forming what particle","forming pairs of what particle"]
+21072|q|["Proton and proton","Proton and positron"]
+5276|q|["3) Rod with length 4","3) Ring with radius 4"]
+10274|q|["Type I superconductors have no metallic impurities","Type II superconductors let magnetic flux through in quantized vortices"]
+15946|q|["minimizes the energy of a spin glass?","minimizes the energy if every coupling between neighboring spins is positive?"]
+20948|q|["the microphone does not observe total destructive interference.","the microphone picks up a slightly different frequency from each speaker."]
+68398|a|1, 2, 3
+70263|a|ELECTRON DEGENERACY PRESSURE
+71222|ac|Hotspot track
+14904|ac|11
+15742|a|13
+68763|ac|233
+70779|a|75π/4
+5350|a|25√3 B
+5781|a|0.38
+5945|a|AMPERE'S LAW
+13384|a|5/2
+13580|ac|BULK MODULUS
+14908|a|6 seconds
+14870|a|Y
+17667|a|Z
+18650|ac|INTERFERENCE
+20809|a|3 ONLY
+20979|ac|LEPTONS
+21130|a|W
+21152|a|8/3
+21357|a|2 AND 3
+70859|a|Bergeron process
+5081|a|X
+69982|a|2, 1, 3
+5276|a|2, 1, 3
+14592|a|1, 4, and 5
+10274|a|X

@@ -37,7 +37,7 @@ As of November 25, 2026 (106,366 questions, every source fetched): **45.0%** com
 
 ## New questions need a full audit
 
-Questions added to the bank (a new tournament or more packets) are read twice, by a reviewer and a verifier, before the ingestion counts as finished, visual questions with their pictures. See [docs/audit/HANDOFF.md](../../docs/audit/HANDOFF.md#new-ingestions).
+Questions added to the bank (a new tournament or more packets) are read twice, by a reviewer and a verifier, before the ingestion counts as finished, visual questions with their pictures. Each new set is also scanned for wrong answers graded right and right answers refused (`node tools/answer-scan.js <slug>`, then `read <slug>`; `npm test` checks). See [docs/audit/HANDOFF.md](../../docs/audit/HANDOFF.md#new-ingestions).
 
 ## After changing the bank
 

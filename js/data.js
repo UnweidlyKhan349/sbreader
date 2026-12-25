@@ -147,7 +147,7 @@
   //
   // A "^" or "_" is only ever treated as a real exponent/subscript marker
   // when a letter or digit sits directly on both sides of it - never when
-  // it's preceded by another "^"/"_" (the (?<! ) lookbehinds below), which
+  // it's preceded by another "^"/"_" (unlessDoubled below), which
   // is what a run of blanks looks like ("____(blank)" for a fill-in-the-
   // blank question, or a leaked "_word_" Markdown-italic reviewer comment)
   // rather than a math marker.
@@ -170,8 +170,12 @@
   // written with parentheses).
   // A bare charge before a state label ("OH^-(aq)") is still a charge, and
   // "^∞" (a series' upper limit) is raised like a number.
-  const MATH_SUP_BARE_RE = /(?<!\^)\^([+\-−]?(?:\d+(?:\.\d+)?|[A-Za-z][A-Za-z0-9]*|[\u0370-\u03FF]|∞|°)|[+\-−](?![A-Za-z0-9(])|[+\-−](?=\((?:aq|s|l|g)\)))/g;
-  const MATH_SUB_BARE_RE = /(?<!_)_([+\-−]?(?:[A-Za-z0-9]+|[\u0370-\u03FF]))/g;
+  const MATH_SUP_BARE_RE = /\^([+\-−]?(?:\d+(?:\.\d+)?|[A-Za-z][A-Za-z0-9]*|[\u0370-\u03FF]|∞|°)|[+\-−](?![A-Za-z0-9(])|[+\-−](?=\((?:aq|s|l|g)\)))/g;
+  const MATH_SUB_BARE_RE = /_([+\-−]?(?:[A-Za-z0-9]+|[\u0370-\u03FF]))/g;
+  // (Looked at in the replacer, not with a regex lookbehind: Safari before
+  // iOS 16.4 can't read one, and the whole script would fail to start there.
+  // tests/old-safari.test.js keeps them out.)
+  const unlessDoubled = (mark, tag) => (m, inside, at, str) => (str[at - 1] === mark ? m : `<${tag}>${inside}</${tag}>`);
   // Plain string escaping (no DOM), so the math renderer also runs under
   // Node in the tests. Quotes are escaped too, for use inside attributes.
   const HTML_ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
@@ -243,7 +247,7 @@
     'Ir Pt Au Hg Tl Pb Bi Po At Rn Fr Ra Ac Th Pa U Np Pu Am Cm Bk Cf Es Fm Md No Lr').split(' '));
   const CHEM_LONE_OK = new Set(['H2', 'O2', 'N2', 'F2', 'Cl2', 'Br2', 'I2', 'O3', 'S8', 'P4', 'C60', 'Cl3', 'I3', 'C2', 'Li2', 'Na2', 'Be2', 'He2', 'Ne2', 'Hg2']);
   const CHEM_NOT = new Set(['SN2', 'SH2', 'H2B', 'K2V', 'COP2', 'PS2', 'SP2', 'SP3', 'HSP70', 'HSP90', 'KIN10', 'FBP7', 'POP3', 'SU2', 'H3K27', 'BV480', 'COV2', 'HHV3', 'IC50', 'P680', 'P700']);
-  const CHEM_RUN_RE = /(?<![A-Za-z_^.\-]|\d\.)((?:[A-Z][a-z]?\d*|\((?:[A-Z][a-z]?\d*)+\)\d*)+)(?![A-Za-z0-9]|\.\d)(?=([+\-−–](?![A-Za-z0-9]))?)/g;
+  const CHEM_RUN_RE = /(^|[^A-Za-z_^.\-])((?:[A-Z][a-z]?\d*|\((?:[A-Z][a-z]?\d*)+\)\d*)+)(?![A-Za-z0-9]|\.\d)(?=([+\-−–](?![A-Za-z0-9]))?)/g;
   const ION_SUP_RE = /^<sup>\d*[+\-−–]<\/sup>/;
   function isFormula(run, charge, ion) {
     if (!/\d/.test(run) || CHEM_NOT.has(run)) return false;
@@ -257,16 +261,16 @@
     return lone ? ion || CHEM_LONE_OK.has(run) : true;
   }
   function subscriptFormulas(html) {
-    return html.replace(CHEM_RUN_RE, (m, run, charge, at, str) =>
+    return html.replace(CHEM_RUN_RE, (m, before, run, charge, at, str) =>
       (isFormula(run, charge, ION_SUP_RE.test(str.slice(at + m.length)))
-        ? run.replace(/([A-Za-z)])(\d+)/g, '$1<sub class="chem">$2</sub>') : m));
+        ? before + run.replace(/([A-Za-z)])(\d+)/g, '$1<sub class="chem">$2</sub>') : m));
   }
   SBData.subscriptFormulas = subscriptFormulas;
   function renderMathHTML(s) {
     if (!s) return '';
     let out = renderParenGroups(escapeHtml(s));
-    out = out.replace(MATH_SUP_BARE_RE, '<sup>$1</sup>');
-    out = out.replace(MATH_SUB_BARE_RE, '<sub>$1</sub>');
+    out = out.replace(MATH_SUP_BARE_RE, unlessDoubled('^', 'sup'));
+    out = out.replace(MATH_SUB_BARE_RE, unlessDoubled('_', 'sub'));
     return subscriptFormulas(out);
   }
   SBData.renderMathHTML = renderMathHTML;

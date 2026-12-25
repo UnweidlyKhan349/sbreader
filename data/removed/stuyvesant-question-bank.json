@@ -286,5 +286,8 @@
 {"i":100346,"s":"phys","f":"SA","qt":"tossup","n":212,"q":"A 10 farad capacitor is used in a circuit. The voltage difference between the plates of the capacitor is 20 volts. What is the magnitude of the charge on each of the capacitor's plates?","a":{"t":"200 COULOMBS"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 92459)","pg":1076},
 {"i":100350,"s":"phys","f":"SA","qt":"tossup","n":214,"q":"A charged particle is moving in a UNIFORM magnetic field. If the direction of motion of the charged particle is parallel to the magnetic field, describe the shape of the charged particle’s path.","a":{"t":"STRAIGHT LINE"},"x":"Also asked in NESB, where it is played (question 20206)","pg":967},
 {"i":100394,"s":"phys","f":"SA","qt":"bonus","n":219,"q":"In planetary motion the line from the star to the planet sweeps out equal areas in equal times. This is a direct consequence of which law?","a":{"t":"law of conservation of angular momentum","rj":["Kepler's Second Law"]},"x":"Also asked in this set, where it is played (question 100370)","pg":1106}
+]},
+{"rl":"Chemistry","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
+{"i":98870,"s":"chem","f":"MC","qt":"bonus","n":51,"q":"Which of the following pairs of constants are not mathematically related to each other?","c":{"W":"Equilibrium constant and Gibbs Free Energy","X":"Rate Constant and Activation Energy","Y":"Standard Cell Voltage and Equilibrium Constant","Z":"Standard Cell Voltage and Rate Constant"},"a":{"t":"Standard Cell Voltage and Rate Constant","l":"Z"},"pg":503,"x":"Also asked in 2016 Question Exchange, where it is played (question 95676)"}
 ]}
 ]

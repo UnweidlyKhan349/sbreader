@@ -1,0 +1,1885 @@
+# Fact check of the whole bank (docs/audit/HANDOFF.md, "The fact check"). Part 7: chunks 189 191 193 195 197 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 230 231. Same form as part 1.
+== READER
+102445|doubt||electron capture itself always emits a neutrino, which carries off the energy; a gamma ray follows only if the daughter is left excited, so neutrino must count
+102546|q|["hydrophobic group","hydrophilic group"]|a sphingolipid yields a polar (hydrophilic) group, a fatty acid and sphingosine
+102624|rm||no listed reaction preserves configuration: SN2 inverts it and E2, though stereospecific, destroys the stereocentre
+102659|q|["H20","H2O"]|zero typed for the letter O
+102681|q|["highest water pressure","highest vapor pressure"]|the intended quantity is vapor pressure
+102746|q|["compound shown, which","compound which"]|no picture is shown with the question
+102751|doubt||choice Y (osmolarity of the solutions) also cannot be found from one ion's data
+102755|q|["CX3Y","CX2Y"]|with three X atoms carbon cannot also have a double bond to Y, sp2 and a group 16 Y
+102756|q|["two hypothetical nonmetals X and Y,","two hypothetical group 16 nonmetals X and Y,"]|lone pairs on X and Y cannot be found without knowing their group
+102815|q|["to react with hydrochloric acid","to give off a gas with hydrochloric acid"]|sodium acetate does react with HCl (giving acetic acid); only the carbonates give a gas
+102872|q|["2-propenol","propen-2-ol"]|2-propenol names allyl alcohol; the enol tautomer of propanone is propen-2-ol
+102914|doubt||trigonal bipyramidal and pentagonal bipyramidal shapes have 180 degree angles, larger than 120
+102933|doubt||s-p mixing weakens across the period, so choice W as worded ('as 2p fills, 2s interacts with 2pz') does not explain the crossover
+103100|q|["reactant quotient","reaction quotient"]|the term is reaction quotient
+103470|q|["change of in","change of cellular respiration in"]|the process is missing, so the value cannot be known
+103806|q|["inert ion effect","inert pair effect"]|the effect is the inert pair effect
+103815|q|["to for phosphorus","to form phosphorus"]|broken word
+103821|q|["constant e4","constant e^4"]|e4 reads as 10000; the key needs e to the fourth
+103884|q|["Sigma bonds do not differ from pi bonds in that sigma bonds...","Which of the following is NOT true of sigma bonds? Sigma bonds..."]|as worded it asks for a shared property and there is none; the key is the false statement about sigma bonds
+104260|doubt||the law of conservation of mass is at least as good an answer as multiple proportions
+104310|q|["Which element has","Which metal has"]|carbon stays solid to a higher temperature than tungsten
+104404|q|["in centimeters","in inverse centimeters"]|wave number has units of reciprocal length
+104447|q|["the anode of a battery is connected with the n-type region and the cathode","the positive terminal of a battery is connected with the n-type region and the negative terminal"]|a battery's anode is its negative terminal, so as worded choice Z is also false
+104595|doubt||by the IUPAC series La to Lu it starts after barium; lanthanum is right only if the series begins at cerium
+104597|doubt||a dot in a formula usually marks water of hydration (or an adduct); hydrate answers should count
+104615|doubt||naphthalene is also still used in mothballs, not only para-dichlorobenzene
+104631|doubt||burning oil releases heat (thermal energy, also light); potential energy is what is stored, not what is released
+104662|doubt||a typical hydrogen bond is about 20 kJ/mol (range roughly 5 to 40), so a key of 30 to 50 rejects the usual value
+105037|a|2 ONLY|statement 1 is false: for first order it is ln[A], not the integrated law in proportion to concentration (ln[A] = ln[A]0 - kt); only statement 2 is true
+105042|q|["first noble gas synthesized in 1962 by Neil Bartlett","first noble gas made into a compound, in 1962, by Neil Bartlett"]|noble gases are not synthesized; Bartlett synthesized a compound of xenon
+105081|doubt||gold is keyed for its low specific heat, but how hot each metal gets and feels in the sun depends mostly on how much light it absorbs and on its conductivity, which favor iron
+105094|q|["would be the safest to touch after being left in the sun for one hour","would warm up the least after each gram absorbs the same amount of heat"]|lithium reacts with the moisture on skin and is not safe to touch; the key rests only on its high specific heat
+105147|doubt||C4H8 also fits methylpropene, cyclobutane and methylcyclopropane, so "butene" is not the only possible name
+105188|q|["more reactive to water than Potassium","a stronger reducing agent in water than Potassium"]|lithium reacts less vigorously with water than potassium does; it is only the stronger reducing agent
+105213|doubt||measured lattice energies are about 3800 to 3900 kJ/mol for MgO and 787 for NaCl, about 5 times; 4 comes from the charges alone
+105215|a|distorted octahedral|XeF6 has six bonds and one lone pair and is a distorted octahedron, not a pentagonal pyramid
+105218|q|["will release the highest amount of energy","will require the highest amount of energy"]|breaking a bond takes in energy, it does not release it
+105326|doubt||the central sulfur is +2 in the octet structure and 0 when formal charges are minimized with two double bonds; +1 is only an in-between resonance form
+105438|doubt||thermal analysis (thermogravimetry) is also a standard way to find the waters of hydration, so X as well as Y can be right
+105819|rm||the question has no subject ("what is it?"), and landfill gas and biogas are mixtures, not other names for methane
+105888|q|["How many calories per gram","How many kilocalories per gram"]|alcohol has about 7 kilocalories (food Calories) per gram, not 7 calories
+106093|q|["pure silicon issued to make","pure silicon is used to make"]|statement 1 is broken ("issued" for "is used")
+106159|doubt||choice X is also the usual textbook statement: the hydrogen bond in water is often given as 175 pm long
+106268|doubt||Seaborg is credited as a co-discoverer of fermium too (it is among his ten elements and his name is on the discovery paper), so none of the four clearly was not discovered by him
+106302|q|["British chemist","New Zealand-born physicist"]|the keyed Rutherford was a physicist born in New Zealand; the British chemist Soddy would otherwise fit the wording
+106501|doubt||"mirror isomers" (choice Z) describes mirror-image forms more exactly than "stereoisomers"
+108468|q|["does not form binary compounds","does not form binary ionic compounds"]|boron forms many binary compounds (B2O3, BN, boranes); what it does not form is binary ionic compounds
+108616|doubt||CO2 sublimes at -78.46 C, which rounds to -78; -79 comes from rounding the rounded figure -78.5
+108620|doubt||plaster of Paris is the hemihydrate CaSO4·1/2H2O; calcium sulfate itself (and its dihydrate) is commonly called gypsum, which the key does not accept
+108703|rm||no choice is right: nickel-62 is not made by the alpha process (which adds helium-4, ending at nickel-56), and the other choices are not either
+108777|q|["What element is most glass","Other than oxygen, what element is most glass"]|oxygen is the largest part of silicate glass both by mass and by atoms
+108778|doubt||astrochemistry also covers the composition of planets, so W is arguably right as well as X geochemistry
+108786|q|["plastic, sugar, and DNA","plastic, starch, and DNA"]|ordinary sugar is not a polymer
+108953|q|["two of the four elements that","two of the elements that"]|there are more than four such elements (promethium, which the key omits, is one)
+109008|rm||out of date: xenon and caesium each have far more than 36 known isotopes, and several other elements have as many or more than they do
+109115|q|["to steel in minute quantities to create","to steel to create"]|stainless steel needs at least about 10.5% chromium, not a minute amount
+109226|doubt||for a pure fluid the answer is the critical temperature, which the key does not accept; cricondentherm is the term for mixtures
+109367|q|["NaOH (aq) Na^(+)(aq)","NaOH (aq) → Na^(+)(aq)"]|the reaction arrow is missing
+109367|q|["CH3COOH^(-)(aq)","CH3COO^(-)(aq)"]|the product is the acetate ion
+109387|q|["is a good of electricity","is a good conductor of electricity"]|a word is missing
+109398|doubt||key III and IV is inconsistent: if the slope of Z against pressure is always positive (III), then Z exceeds 1 at every pressure above zero, so I and II hold too
+109630|q|["4. NO3","4. NO3^-"]|the nitrate ion has lost its charge
+109776|a|W|measured acidity rises CH3F < CH3Cl < CH3Br < CH3I (the larger halogen stabilizes the carbanion better, as in the haloforms)
+109806|q|["can be detected when drilling for methane?","can be detected?"]|the odorant is added to distributed gas, not to detect leaks while drilling
+109851|q|["2 HCl (aq)","2 HCl (g)"]|-92.31 kJ/mol is the enthalpy of formation of gaseous HCl (aqueous is about -167)
+109851|q|["aqueous HCl,","gaseous HCl,"]|same slip in the list of data
+109920|q|["energy lost by a photon jumping","energy lost by an electron jumping"]|it is the electron that jumps between levels, not the photon
+109947|rm||the sentence is garbled (a word cannot be taken out of a compound that is today the cyanide ion) and does not identify ferrocyanide or ferricyanide
+110060|doubt||an ester is a carbonyl joined to an ether-type oxygen; it has no true ketone, and carbonyl and ether is not accepted
+110065|q|["which of the following gases","which of the following elements"]|potassium, barium, sodium and calcium are not gases
+110079|q|["type of liquid solution","type of liquid mixture"]|milk is a colloid, not a solution
+111975|q|["In the original hydrogen bomb","In early hydrogen bombs"]|The first hydrogen bomb (Ivy Mike) used liquid deuterium, not lithium-6 deuteride.
+112025|doubt||Cell membranes are lyotropic liquid crystals, so Z is also defensible beside X.
+112224|q|["of 1 gram of water per milliliter","of water in grams per milliliter"]|Broken wording: a density is not of 1 gram per milliliter.
+112554|rm||Iron(II) iodide and aluminum bromide are both soluble, and iron(III) iodide is not a stable compound, so there is no single right choice.
+112637|doubt||Room temperature is normally 298 K, giving -336 J/K; the key -333 assumes 300 K, which the question never states.
+112703|a|Z|Warming shows stronger A-B attractions (negative deviation), but the solution boils above both liquids only if it forms an azeotrope; otherwise it can boil between them, so it cannot be predicted.
+112729|q|["1kg of dissolved sodium bicarbonate","a large amount of dissolved sodium bicarbonate"]|1 kg of NaHCO3 cannot dissolve in 1 L (solubility is about 96 g/L).
+112750|q|["A reaction in which a catalyst has been added","A reaction at equilibrium to which a catalyst has been added"]|A catalyst changes neither Q nor K, so Q = K only if the reaction is at equilibrium.
+112772|q|["that of slope","that of soap"]|Slip: smectic layers slide like soap.
+112820|a|1. negative 2. positive 3. negative|CH4 + 2O2 → CO2 + 2H2O(g) has ΔS of about -5 J/K (213.8 + 2x188.8 - 186.3 - 2x205.2), and more negative for liquid water.
+112839|a|1|Higher-boiling fractions have more carbon atoms; they are not characterized by more branching (branching lowers boiling point).
+112904|q|["Which of the following elements","Which of the following compounds"]|The choices are compounds, not elements.
+112927|doubt||In a reversible expansion the opposing pressure equals the gas pressure and is not an independent change, so statement 4 is questionable.
+112995|q|["electrolyze aluminum salts, due","electrolyze aluminum salts failed, due"]|The sentence is missing its verb.
+113119|q|["Delta G is equal to delta G standard plus RT ln K","delta G standard is equal to negative RT ln K"]|The relation is ΔG = ΔG° + RT ln Q, or ΔG° = -RT ln K.
+113667|q|["following 6 cells","following 5 cells"]|Only five cells are listed.
+113817|doubt||Wöhler is not usually credited with isolating titanium either, so Y may be right as well as Z.
+113862|q|["in which most synthetic diamonds are made","in which many synthetic diamonds are made"]|Most synthetic diamond is made by high pressure and high temperature, not by deposition.
+113935|doubt||Carborane acid is usually quoted as about a million times stronger than sulfuric acid, not 1,000, and fluoroantimonic acid is stronger still.
+114061|q|["1: NH4 2","1: NH4+ 2"]|The ammonium ion is missing its charge.
+114086|doubt||No known link between cubanes and inactivating an enzyme in Parkinson's disease (the MAO-B inhibitors used are alkynes).
+114097|q|["is lethal to humans because it does what?","does which of the following when it contacts the human body?"]|Mustard gas kills mainly by alkylating DNA, not by making HCl.
+115837|q|["work on ideal gases","work on real gases"]|Van der Waals's prize was for the equation of state of real gases and liquids.
+115842|doubt||Doing work on the surroundings lowers the internal energy but is not "exothermic", which refers to heat flow.
+115934|rm||N2O4 to 2 NO2 is endothermic, not exothermic; with that corrected both W and X form more products.
+115996|doubt||Bronze patina is often given as basic copper carbonate as well as basic copper sulfate, so W can be defended.
+116103|q|["Find the equilibrium constant for this reaction.","Write the equilibrium constant expression for this reaction."]|No data are given for a numerical value; the key is the expression.
+116118|q|["famous electrochemical named after him","famous electrochemical equation named after him"]|A word is missing.
+116129|doubt||"Binding energy" also fits this description and should probably be accepted beside "thermodynamic stability".
+116485|a|1 AND 2|Statement 2 is true: the smaller the difference in oxidizing and reducing strengths, the smaller the cell potential.
+116633|q|["atomic number (Z) versus neutron number (N)","neutron number (N) versus atomic number (Z)"]|With Z plotted against N, "below the belt" would mean neutron-rich (beta emission); the key 3 and 4 needs N on the vertical axis.
+116661|q|["carbon has an atomic number of 12","carbon has an atomic number of 6"]|Carbon's atomic number is 6.
+116697|q|["is due to charge-transfer transitions","is due to d-d transitions"]|The familiar colors of d-metal complexes come from d-d transitions, so choice Y was a second false statement.
+116787|q|["in the orbital with","in the subshell with"]|One orbital holds 2 electrons; n = 3, l = 2 is a subshell holding 10.
+116895|q|["following 4 metals","following 4 elements"]|Phosphorus, boron and arsenic are not metals.
+117119|doubt||The line giving boiling point against mole fraction is the liquid (boiling point) curve; a tie line joins the liquid and vapor compositions at one temperature.
+117143|doubt||CO + H2O to CO2 + H2 is exothermic, but the question puts heat on the reactant side (item 4 of the key follows the question).
+117262|doubt||Statement 3 is not strictly true: optical isomers differ in rotating polarized light and in reacting with other chiral substances.
+117283|rm||X (not due to a common ion) and Y (a false statement) are both not explained by the common ion effect.
+117299|doubt||Ascorbic acid's first Ka is about 8 × 10^-5, not 1.0 × 10^-7 (the key follows the stated figure).
+104266|q|["are thought to have created the Hawaiian Islands","are the tallest in the Hawaiian Islands"]|The islands were built by many volcanoes over a hotspot; Mauna Kea and Mauna Loa did not create the chain, but they are its two tallest.
+105553|q|["Who discovered the solar energy?","Who built the first solar-powered engine?"]|Nobody discovered solar energy; Mouchout is known for building the first solar-powered engine.
+105724|q|["The growth rate is extremely short","The growth cycle is extremely short"]|A growth rate cannot be short; the meaning is that algae have a very short growth cycle.
+105744|q|["method of bioethanol production","method of biobutanol production"]|ABE fermentation is being looked at again to make biobutanol, not bioethanol, so as written the keyed choice is false.
+105761|doubt||Statement III, keyed true, says coal-water slurry is meant to reduce carbon dioxide emissions; burning coal slurry does not meaningfully cut CO2 (its cited gains are other pollutants and explosion safety).
+105774|doubt||The northern Indian Ocean (Z) is warm tropical water well suited to OTEC, and "the Eastern coast of Oceania" (Y) is vague and no clearly better.
+105796|q|["Renewable energy provides 19% of","Around 2010, renewable energy provided 19% of"]|Out of date: renewables now provide about 30% of world electricity, which would make statement 1 false too.
+106223|doubt||Hippocrates (X) is the usual "father of medicine" and is often called the founder of modern medicine; Sydenham's title is less standard.
+106225|doubt||Current FAO figures put tropical deforestation near 10 million hectares a year (choice W); 15 million is an older estimate.
+106249|q|["the formula for the area of a triangle","the formula for the area of a triangle from its three side lengths"]|The basic area formula was known long before Heron (Euclid has the result); Heron is known for the three-side formula.
+106332|rm||All four scientists are associated with the atomic bomb; Niels Bohr worked on the Manhattan Project at Los Alamos.
+106380|q|["used in glassware","used in laboratory glassware"]|Everyday glassware is mostly soda-lime glass; borosilicate is the usual glass for laboratory glassware.
+106522|q|["more than 85%","more than 80%"]|Out of date: fossil fuels now supply a little over 80% of United States energy.
+106535|q|["renewable energy sources?","renewable sources of electricity?"]|For energy as a whole biomass is the largest renewable, so solar, wind and hydro are the top three only for electricity.
+108448|q|["accounts for almost all of the electricity from renewable sources?","accounted for almost all of the world's renewable electricity in 2000?"]|Out of date: hydropower is now only about half of renewable electricity worldwide and less in the United States.
+108922|rm||No measure or place is given, and coal is not the largest energy source in the world (oil is) or now in the United States.
+109010|doubt||United States wind generation rose about 17 times from 2000 to 2010 (choice Y) and world generation about 11 times; the keyed 13 matches neither.
+109198|q|["newly discovered form","form"]|Oil sands are not newly discovered; they have been known and used for centuries.
+109255|q|["Most solar panels have","In 2010, most solar panels had"]|Out of date: typical panel efficiency is now about 20%.
+109260|q|["used a combination of solar cells, storage batteries and a modified commercial hydrogen–air fuel cell to reach","used solar cells to reach"]|The 96,863 foot record flight in 2001 ran on solar power; the fuel cell was for a later version that did not set it.
+109436|q|["consume the least energy to those that consume the most","consume the least energy per person to those that consume the most"]|The keyed order is per person; in total energy Germany uses the most of the four.
+109648|doubt||Boiling water reactors are light water reactors with a negative temperature (and void) coefficient too, so PWR is not the only answer.
+109708|doubt||Syngas is made by thermal gasification, not in a bioreactor; the key lists it among bioreactor products.
+110975|rm||The key is wrong: parabolic-trough solar (about 15%) is the least efficient of the thermal plants, and wind, coal and nuclear compete for highest depending on what "output efficiency" means.
+111495|q|["is roughly equivalent to the burning","each month is roughly equivalent to the burning"]|No time period is given; the figures of 170 lb of coal and 300 lb of CO2 are a monthly figure for a 1 kW system.
+111498|q|["annual car race","car race"]|The World Solar Challenge from Darwin to Adelaide is not held annually (every two years).
+111549|doubt||Rocket fuel is not generally liquid hydrogen and liquid oxygen (oxygen is the oxidizer; kerosene and solid propellants are common).
+111556|q|["typically blown in to the nuclear reactors","typically blown in to gas-cooled nuclear reactors"]|Most nuclear reactors are cooled by water, not by a gas.
+111904|doubt||Biomass (choice Z) supplies more US renewable energy than hydroelectricity; hydro led only for electricity.
+111905|doubt||Hydraulic fracturing (used only in experimental enhanced geothermal systems) is not one of the ways the US normally gets geothermal energy; the key counts it.
+112181|q|["replaced an organ of an ailing victim of a traffic accident","replaced an organ of an ailing patient"]|The traffic accident victim was the donor, not the ailing recipient.
+112863|q|["to US biomass energy production","to US biomass energy production in 2010"]|Biofuels have since overtaken wood; the key's order held around 2010.
+113034|a|2 only|RTG fuel needs high power density, so low density is not desirable; a long half-life is.
+113529|doubt||Cars and light trucks give under a fifth of US greenhouse emissions (about a tenth worldwide), not one third.
+113660|a|I, II, III, IV|Propane is also burned in generators to make electricity.
+113695|doubt||"Created the basic thoughts for nuclear energy" does not single out Becquerel (Einstein, Rutherford and others fit as well).
+114080|q|["to create a durable tire brand","to create durable rubber"]|Charles Goodyear did not create a tire brand; the Goodyear company was named after him decades later.
+114119|q|["a mixture of hydrocarbons","a mixture of hydrogen and carbon monoxide"]|Syngas is not a mixture of hydrocarbons.
+114718|doubt||Newton founded infinitesimal calculus independently of Leibniz and should be accepted for item 2.
+114730|q|["technique of splicing foreign gene segments","technique of site-directed mutagenesis"]|Michael Smith's Nobel Prize was for site-directed mutagenesis, so this choice was also a wrong pairing.
+114730|q|["discovered that aniline dyes could kill disease-causing microorganisms without harming patient","work on immunity"]|Ehrlich's Nobel Prize was for work on immunity, so this choice was also a wrong pairing.
+116321|a|1, 2, AND 3|Propane is supplied to local dealers from distribution terminals, so statement 2 is true as well.
+116642|q|["located along the border of Nevada and California","located in Nevada near its border with California"]|Yucca Mountain lies wholly inside Nevada, not along the state line.
+116677|a|1 and 2|Ethanol does lower CO2 emissions compared with gasoline, so statement 3 is false.
+116689|q|["it is not in use today","it is not yet in large-scale commercial use"]|Small OTEC plants have been operating (Okinawa since 2013, Hawaii since 2015), which made choice Z false too.
+116777|q|["currently in use","in wide commercial use"]|Carbon capture and storage is now in use at some coal plants, though not widely.
+117097|q|["Where is the world's biggest energy producer located?","Which of these countries is the biggest energy producer?"]|China, not the United States, is the world's biggest energy producer.
+125089|doubt||Cadmium telluride is not made of low-cost materials (tellurium is rare) and is among the best thin films for efficiency; the description matches dye-sensitized cells (X).
+97550|q|["globular clusters","galaxy clusters"]|Globular clusters hold little or no dark matter; lensing maps it in galaxy clusters.
+97551|q|["the age of the Earth was determined to be approximately 4.6 billion years. Which mineral was used to help determine this age?","the Earth was shown to be more than 4 billion years old. Which mineral was used to help show this?"]|The Australian zircons are about 4.1 to 4.4 billion years old; the 4.6 billion year age came from meteorites in the 1950s.
+97746|q|["is unreactive to","reacts only weakly with"]|Dolomite does react with hydrochloric acid, though slowly when cold.
+97962|q|["increased refraction of","increased bending of"]|A mirror reflects light; it does not refract it.
+97975|a|Carbon dioxide|The extra emissions per barrel of oil sands come mainly from CO2 released by burning natural gas for steam and upgrading.
+99278|q|["two days of the Gregorian calendar","two days of the month in the Chinese lunar calendar"]|Full moons fall on any Gregorian date; the 15th and 16th are days of the lunar month.
+99317|q|["up to 3 or 4 miles in diameter","3 or 4 miles or more in diameter"]|Shield volcanoes are often far wider than 4 miles (Mauna Loa), so choice W was false too.
+99352|doubt||Halley's period is usually given as 75 to 76 years (1910 to 1986 is 76), so 76 should be accepted as well.
+99356|doubt||Pangaea began rifting in the Late Triassic, so Triassic should be accepted as well as Jurassic.
+99384|q|["is released in a Type IA supernova that is not released in other Type I supernovae","shows strong spectral lines in a Type IA supernova but not in other Type I supernovae"]|Type Ib and Ic supernovae also produce silicon; they only lack its strong spectral line.
+99397|q|["smallest moon","smallest major moon"]|Uranus has many moons much smaller than Miranda; it is the smallest of the five major ones.
+99433|doubt||The largest recorded earthquake (Chile 1960) is usually given as magnitude 9.5; no choice says 9.5, and the keyed 9.6 is only the top of some estimates.
+99434|rm||The magnetic north pole has never moved 50 miles a year: at its fastest about 55 km (34 miles), recently about 35 km (22 miles). The keyed Z is wrong, and which other choice is right depends on the date.
+99457|doubt||By number, dwarf galaxies (mostly dwarf ellipticals and irregulars) are the most common; "spiral" holds only for bright observed galaxies.
+99513|doubt||A half cycle is about 14.8 days, and the new moon of the same cycle (which starts at new moon) comes before the full moon, about Tuesday or Wednesday; Thursday is the following cycle's new moon.
+100527|q|["What is the biggest star","Which of these is the biggest star"]|VY Canis Majoris is no longer considered the largest star in the Milky Way (e.g. Stephenson 2-18 is estimated larger); it is only the biggest of the choices.
+100824|doubt||At the equinox the Sun circles the horizon at the North Pole for the whole day, so it gets about 24 hours of light; the key's 12 is the general equinox rule, which does not fit the pole.
+100960|a|Doppler effect (blueshift)|The question asks for the effect on any waves from an approaching source, which is the Doppler effect; blueshift is only its name for light, and the key does not accept Doppler.
+101203|doubt||Statement 4 (higher water levels overall in the Americas than in Asia) is doubtful: the western Pacific normally stands higher, and El Nino mostly reduces or levels that difference.
+101328|doubt||The Sun sits near the middle of the main sequence; "lower right" is where red dwarfs are, so none of the four corners describes it well.
+101472|q|["formed in the Big Band","formed in the Big Bang"]|"Big Band" is a broken word for Big Bang.
+101530|doubt||Current geoneutrino and heat-flow estimates put radioactive decay at about half of Earth's heat (roughly 40-60%); 80% is an older textbook figure.
+101682|doubt||Saturn to Uranus (about 9.6 AU) is about 2.6 times Mars to Jupiter (about 3.7 AU), not double, and no neighbouring pair is double.
+101732|doubt||Since 2014 the Milky Way's supercluster is usually given as Laniakea (Virgo being part of it); the key accepts only Virgo.
+101752|a|Intra-cloud lightning|Discharge between areas of different potential within one cloud is intra-cloud lightning; inter-cloud lightning is between two clouds.
+101774|q|["The first nebula was","The first planetary nebula was"]|Nebulae such as Andromeda and Orion were seen long before; Vulpecula is right for the Dumbbell, the first planetary nebula discovered.
+101809|doubt||The 13.2-billion-year figure belongs to HE 1523-0901, a red giant; the subgiant HD 140283 has had other age estimates (about 14.5, later about 12), and neither is now called the oldest known star.
+101854|doubt||The usual specific term for abrasion by a stream is corrasion (potholing also appears); "grinding" is not a standard name.
+101861|q|["Earth's liquid water","Earth's liquid freshwater"]|Counting the oceans, groundwater is under 2% of liquid water; 94% applies to liquid freshwater.
+101859|q|["domal updrifts","domal uplifts"]|Radial drainage forms on domal uplifts; "updrifts" is a wrong word.
+101887|q|["in 1956","in 1965"]|J. Tuzo Wilson described transform faults and the plates in 1965.
+102009|q|["name of faults along","name of fractures along"]|A fracture with no appreciable movement is a joint, not a fault.
+102022|q|["What is a crater called","What is a volcanic crater called"]|Only a volcanic crater over 1 km is called a caldera; large impact craters are not.
+102034|doubt||The keyed Z is false as a general statement, since a companion can capture part of a wind (wind-fed binaries), and the other choices are also shaky (L4 and L5 are not stable for most binary mass ratios).
+102035|q|["S-waves traveling from the Earth's core","S-waves traveling toward the Earth's core"]|Seismic S-waves do not start in the core; they fail to pass into the liquid outer core.
+102136|doubt||Y and Z are both defensible: an eclipse can happen at any clock time, but it can only be seen at night.
+102137|a|Z|A Moon orbiting over the equator would be in a plane tilted 23.4 degrees to the ecliptic, so eclipses could occur only when the Sun is near the nodes, at the equinoxes; not every month.
+102152|doubt||Malachite's luster is listed as vitreous (glassy) to adamantine as well as silky (when fibrous), so X and Y can both be defended.
+102174|a|Phyllosilicates (sheet silicates); micas|The class of silicates with sheets and perfect basal cleavage is the phyllosilicates; micas are only one group within it.
+102252|doubt||A shear zone is not a type of fault; as worded, "brittle fault" fits as well.
+102295|q|["a warm mediterranean climate","a hot-summer mediterranean climate"]|Csa (Sacramento) is the hot-summer Mediterranean type; "warm-summer" Mediterranean is Csb.
+102342|q|["off the coast of the Philippines","in the western Pacific east of the Philippines"]|The Mariana Trench is about 2,000 km or more from the Philippines, beside the Mariana Islands; the trench off the Philippine coast is the Philippine Trench.
+102469|doubt||Ariel, also a character in The Tempest, has the youngest surface and is usually considered the most recently active Uranian moon; Miranda is not clearly the most geologically active.
+102491|q|[" that are near the end of their lifetimes", ""]|Population III stars are not near the end of their lifetimes now; the massive first stars died long ago
+102550|a|X|B is Koppen's arid group (BW desert, k cold); temperate is the C group, so arid is the description
+102553|q|["five moons of Uranus that have been discovered by observation from Earth", "five major moons of Uranus"]|many small Uranian moons (Caliban, Sycorax, Prospero, Setebos and others) were also discovered with Earth telescopes
+102601|q|["the gap in the single ring of Saturn", "the largest gap in the rings of Saturn"]|Saturn does not have a single ring and has many gaps
+102627|rm||both Venus and the Moon lack a global magnetic field, so two choices are right
+102639|q|["solid layers what,", "solid layers called what,"]|a word is missing and the sentence is broken
+102686|q|["Which of the following rocks does", "Which of the following does"]|muscovite, quartz and olivine are minerals, not rocks
+102727|q|[" and was said to light up the night sky for 3 consecutive days", ""]|SN 1054 was seen in daylight for 23 days and in the night sky for about 653 days, not 3
+102862|q|["an example of which is the half dome is Yosemite", "an example of which includes Half Dome in Yosemite"]|Half Dome is one part of the Sierra Nevada batholith, not a batholith itself
+102891|q|["their atmosphere is composed largely", "their interior is composed largely"]|their atmospheres are mostly hydrogen and helium; the ices are in the interior
+102937|q|["As a subgiant begins", "As a red giant begins"]|the helium flash happens at the tip of the red giant branch, not in a subgiant
+103140|q|["narrow absorption lines", "narrow emission lines"]|Seyfert 2 spectra show narrow emission lines
+103267|q|["Hydra is an example", "R Hydrae is an example"]|Hydra is a constellation; the Mira variable is R Hydrae
+103835|q|["is not part of the Neogene Period", "is part of the Paleogene Period"]|Pleistocene (Quaternary) is also not in the Neogene, so two choices are right; only Oligocene is Paleogene
+104097|q|["exist in the Cenozoic Era", "made up the Tertiary part of the Cenozoic Era"]|the Cenozoic has three periods (Paleogene, Neogene, Quaternary), not two
+105150|doubt||the 25 percent figure for direct solar energy to a polar bear is unsupported popular lore; sunlight only offsets some heat loss
+105220|q|["Which igneous rock containing aluminum oxide", "Which mineral made of aluminum oxide"]|corundum is a mineral, not an igneous rock
+105231|doubt||Earth's aluminum-27 is made mainly by massive stars (Z blue giant fits); ordinary red giants make essentially none
+105259|q|["undergoes core collapse, fusing helium to carbon", "undergoes core collapse"]|core collapse does not fuse helium to carbon
+105331|doubt||planetary nebulae are also routinely observed at radio wavelengths, and black holes are studied and imaged by radio telescopes
+105461|a|483 NANOMETERS|Wien: 2.898e6 nm K / 6000 K = 483 nm
+105466|doubt||quartz resists weathering at ordinary acidity, so long weathering (Y) is at least as good as low acidity
+105504|rm||about 6,000 mineral species are now recognized, so neither about 3,500 nor over 10,000 is right
+105554|doubt||choice W is also not true: a batholith is defined by its large size (over 100 square km), not by being pushed up by tectonic forces
+105557|q|["With 26 in total, this constellation contains more confirmed exoplanets than any other constellation. Its brightest", "This constellation's brightest"]|Cygnus has by far the most confirmed exoplanets (the Kepler field), not Virgo
+105560|q|["Which extrusive igneous", "Which intrusive igneous"]|peridotite is an intrusive (plutonic) rock
+105587|q|["Which trade winds", "Which winds"]|the polar easterlies are not trade winds; trade winds are tropical
+105605|doubt||lava domes come from slow extrusion of viscous, gas-poor lava, not from gas accumulating in the magma chamber
+105611|doubt||Rayleigh waves are the slowest and are the rolling ones; they should at least be accepted beside L waves
+105629|q|["1000°C to 2000°C", "1000°C to 1200°C"]|basaltic magma is about 1000 to 1200 C; no basalt magma reaches 2000 C
+105650|q|["5,500", "6,000"]|Phobos orbits about 6,000 km above the surface of Mars
+105693|doubt||snow and hail both form below freezing; the usual difference is the strong updrafts that make hail (X wind speed)
+105717|doubt||erosion of a mountain core exposes metamorphic rock as well as intrusive igneous rock
+105788|q|["73%", "about 68%"]|the current measured share of dark energy is about 68 percent; 73 percent is the older WMAP figure
+105826|doubt||Earth's heat comes largely from radioactive decay in the mantle and crust as well as the core, so more than one choice is defensible
+105885|a|X|moment magnitude is the scale based on the energy released (seismic moment); Richter measures wave amplitude
+105904|doubt||californium being the heaviest element a supernova can make is an old popular claim; the r-process makes heavier nuclei
+105924|q|["Nd-dune belts", "Sand-dune belts"]|the word Sand is broken to Nd
+105926|doubt||permafrost underlies about 24 percent of exposed Northern Hemisphere land, which is only about 15 to 20 percent of all Earth's land
+105928|q|["in 1909", "in 1899"]|Davis published the cycle of erosion (The Geographical Cycle) in 1899, having proposed it in the 1880s
+105957|q|["about 2900 kilometers", "about 660 kilometers"]|2900 km is the core-mantle boundary; the weak asthenosphere does not reach it
+105967|q|["contain younger areas known as hinges", "contain younger rock in their cores"]|the hinge is the line of greatest curvature, not a younger area
+105972|q|["younger than a hundred thousand", "older than a hundred thousand"]|potassium-argon dating is used for rocks older than about 100,000 years
+105974|q|["highest diurnal tidal changes", "highest tidal changes"]|the Bay of Fundy tides are semidiurnal, not diurnal
+105986|q|["oceanic crust, such as the Mid-Atlantic Ridge, where", "oceanic crust where"]|the Mid-Atlantic Ridge is a spreading ridge, not a fracture zone
+105987|q|["206 Million years ago and ending 144 Million", "201 Million years ago and ending 145 Million"]|the Jurassic is now dated about 201 to 145 million years ago
+106020|q|["a super giant","a red super giant"]|blue supergiants sit at the upper left and red ones at the upper right, so W and X are both right as written
+106025|q|["combines with other compounds","acts along with other gases"]|carbon dioxide does not chemically combine with other compounds to make the greenhouse shield
+106031|doubt||the key cryptodome is a bulge from buried magma, not a type of volcano; viscous lava building a volcano is a lava dome
+106474|q|["The ozone hole has been growing","The ozone hole grew"]|out of date; the ozone hole has been slowly recovering since about 2000
+106533|q|["from the planet as the main ring","from Jupiter as its main ring"]|the question never names the planet, so it cannot be answered alone
+106730|doubt||pumice is also a vesicular volcanic rock and fits the question as well as scoria
+106755|a|X|Earth's albedo is about 0.29 to 0.31, so .28 is closest, not .39
+106808|q|["Meteorites that are small, black and glassy are known as what?","Small, black, glassy bodies formed by meteorite impacts are known as what?"]|tektites are not meteorites; they are Earth rock melted and thrown out by impacts
+106909|q|["major rocks","minerals"]|beryl, bornite, chalcopyrite and sphalerite are minerals, not rocks
+106963|q|["which means the","which marks the"]|Aldebaran means the follower, not the bull's eye; it marks the bull's eye
+107043|q|["consume excess water droplets","consume excess water vapor"]|ice crystals take up water vapor, not droplets; the key counts statement 4 as true
+107049|doubt||Z is also a true textbook statement (new crust takes the polarity of the field existing as it solidifies), so W and Z both look right
+107052|q|["a Viennese physician","a German physician"]|Olbers was German (Bremen), not Viennese
+107058|q|["type I comets are produced","type I tails are produced"]|the ionized gas makes type I tails, not type I comets
+107062|q|["in the discovery of Uranus,","in the discovery of the rings of Uranus,"]|a star blinking several times led to finding the rings in 1977, not the planet
+107062|q|["as Uranus crossed in front of the star","as the rings of Uranus crossed in front of the star"]|the dimming was caused by the rings
+107091|q|["consuming excess water droplets","consuming excess water vapor"]|ice crystals take up water vapor, not droplets; the key counts statement 3 as true
+107096|q|["the most intrusive igneous body","the largest intrusive igneous body"]|broken statement; the batholith is the largest intrusive body
+107098|q|["above 10 million Kelvin","above 100 million Kelvin"]|helium fusion by the triple alpha process needs about 100 million K
+107101|doubt||statement 3 is garbled (gas emitted by the white dwarf does not expand through the proton-proton chain) but the key counts it true
+107130|doubt||only the coude focus is a remote focal point separate from the tube; Newtonian and Cassegrain foci are on the tube
+107147|q|["formed directly after the helium flash","formed after the helium flash"]|a planetary nebula does not form directly after the helium flash; the star first burns helium on the horizontal and asymptotic giant branches
+107150|q|["What planet of Jupiter","What moon of Jupiter"]|Callisto is a moon, not a planet
+107156|doubt||springs are usually listed among karst features too, so 2, 3 and 4 may be the better key
+107164|q|["Which of the following compounds are prevalent","Which of the following metal compounds are prevalent"]|water bands are also strong in L dwarf spectra, so Z is right as well as X
+107219|q|["about 2.6 million solar masses","about 4 million solar masses"]|out of date; Sagittarius A* is about 4 million solar masses, so Y is otherwise also not true
+107225|q|["a radio showhost","an astronomer, on a radio show"]|Hoyle was an astronomer who used the name in a radio broadcast, not a radio show host
+107405|doubt||Enceladus's Bond albedo is now usually given as about 0.81; 0.99 is an older figure
+107513|q|["The Huygens probe recently landed on Titan","The Huygens probe landed on Titan"]|the landing was in January 2005, no longer recent
+107516|q|["is planned to visit Pluto","was launched to visit Pluto"]|out of date; New Horizons flew past Pluto in 2015
+107549|q|["2: plagioclase feldspar","2: calcium-rich plagioclase feldspar"]|sodium-rich plagioclase is common in felsic rocks, so three of the four would qualify as written
+107555|doubt||after the helium flash a star moves down and to the left from the red giant tip to the horizontal branch, not toward the top right
+107595|q|["What gas are the clouds in Venus made of?","What are the clouds on Venus made of?"]|the clouds are droplets of sulfuric acid, not a gas
+107623|q|["What would the geothermal gradient be in","Would the geothermal gradient be steep or shallow in"]|as written there is no way to tell that steep or shallow is wanted
+107849|q|["Which of the following minerals does","Which of the following does"]|anthracite and bituminous coal are rocks, not minerals
+107989|q|["Which major body of water","Which major ocean"]|the Mediterranean Sea is also shrinking from plate convergence, so Z is right as well as W
+108314|q|["Which minerals make up","Which elements make up"]|the key names elements, not minerals
+108329|q|["pointing downwards","pointing downwind"]|the horns of a barchan point downwind
+108535|doubt||gypsum is also a common lake (playa) evaporite, so all four choices can form from lake water
+108611|q|["condense on a snowflake","freeze onto a snowflake"]|supercooled droplets freeze onto snowflakes; they do not condense on them
+108644|q|["the longest fjord located","the longest fjord outside Greenland located"]|the world's longest fjord, Scoresby Sund, is in Greenland, not Norway
+108797|q|["Name the three satellites of Pluto","Name the three largest satellites of Pluto"]|out of date; Pluto has five known moons
+108806|doubt||"Most unique feature" of Triton is at least as often given as its retrograde orbit (unique among large moons); the key takes only geysers.
+108836|a|Y|Stratosphere runs from about -55 C at the base to about -3 C at the top, so 0 C is its maximum, not its average; -40 is the closest choice.
+108843|q|["What is the primary mineral that is found in obsidian?","Most of obsidian, a volcanic glass, has the same chemical composition as what mineral?"]|Obsidian is an amorphous glass and has no primary mineral; its bulk is silica.
+108852|doubt||The northwest Pacific season is usually given as about May to November, so April is outside it as well as March.
+108892|doubt||The layer over oil and gas that holds them in is an impermeable caprock (shale, salt); sand is permeable. The key seems to come from a formation diagram.
+108917|doubt||Uranium (about 2.7 ppm) is roughly 35 to 40 times as abundant as silver (about 0.075 ppm); no choice matches.
+108951|doubt||A gamma ray burst also converts mass to energy (X), so X and Y can both be defended.
+108977|a|Y|A cryptodome is a dome-shaped body of magma that has not reached the surface (it may bulge the ground); it is not formed by lava.
+109002|doubt||Algal blooms and red tides are not "areas of death" (that is a dead zone) and are not tied mainly to one body of water.
+109035|q|["at the foci of","at one focus of"]|The Sun is at only one focus of Mars's orbit.
+109236|a|1, 2, and 3|Shield volcanoes can and do eject pyroclastic material (Kilauea's 1790 and 1924 explosions, lava-fountain tephra).
+109271|doubt||Middle latitudes are usually 30 to 60 degrees (or 23.5 to 66.5), in both hemispheres; 30 N and 50 N is not the usual bound.
+109282|q|["that it is only","that its surface is only"]|Europa itself is about 4.5 billion years old; only its surface is young.
+109321|q|["southwestern China","southeastern China"]|Gaoling is in Jiangxi province, in southeastern China.
+109396|doubt||Quiescent prominences often last weeks to months, so they can also outlast 20 days.
+109434|a|Z|The process by which small seeds grow into planets from condensed solid particles is called accretion.
+109584|q|["at altitudes above 30 km","at altitudes of about 15 to 30 km"]|Nacreous clouds form at about 15 to 30 km, not above 30 km.
+109682|doubt||Jets and bipolar outflows also help clear a protostar's cocoon, so "3 only" is questionable.
+109765|q|["What is a planned space telescope","What is the space telescope"]|The James Webb Space Telescope was launched in December 2021; it is no longer planned.
+109852|doubt||A detector's area in square feet does not fix a neutrino count; this looks like a garble of Davis's 100,000-gallon tank (about one every few days).
+109853|q|["10^-4 Joules","10^-4 ergs"]|One pp chain releases about 4 x 10^-12 J, which is about 4 x 10^-5 erg; with joules statement II is false.
+109917|a|I and IV|Lunar wrinkle ridges (dorsa) are officially named after geoscientists, as craters are named after scientists.
+109935|q|["This constellation, with only 3 stars, is the smallest,","This constellation is the smallest of all 88."]|Crux has four main stars, not three, and the sentence is cut off.
+110114|q|["process that clouds go through","process that cold clouds go through"]|Warm clouds make precipitation by collision-coalescence, so Bergeron is the answer only for cold clouds.
+110118|a|IRON AND OXYGEN|For the whole Earth by mass iron (about 32%) and oxygen (about 30%) lead; oxygen and silicon are the top two of the crust only.
+110163|q|["Which of the following constellations is in the Crab Nebula?","In which of the following constellations is the Crab Nebula?"]|The nebula is in the constellation, not the reverse.
+110282|q|["Mammals evolved at the end of which geologic era?","Mammals evolved in which geologic era?"]|Mammals appeared about 200 million years ago, early in the Mesozoic, not at its end.
+110284|q|["common element on earth?","common element in the earth's crust?"]|Silicon is second in the crust; for the whole Earth it is not.
+110293|doubt||Copernicus, Tycho, Galileo and others all fit "observations led to a more accurate model"; nothing in the question picks Tycho.
+110314|doubt||By mass the most abundant element of the whole Earth is iron; oxygen leads in the crust or by number of atoms.
+110382|q|["How many centers are there","How many foci are there"]|An elliptical orbit has one center and two foci.
+110642|q|["as seen from the naked eye?","as seen by the naked eye outside of a total eclipse?"]|The corona is plainly visible, pearly white, to the naked eye during a total solar eclipse.
+110678|doubt||Choice W is the usual statement (a closed universe that recollapses has no heat death), so it is hard to call false; Y is at least as questionable.
+110693|q|["that connects the Large and Small Magellanic clouds due to","that trails from the Large and Small Magellanic clouds due to"]|The gas connecting the two clouds is the Magellanic Bridge; the Stream, formed about 2.5 billion years ago, trails from them.
+110980|doubt||Carbon-14 reaches back only about 50,000 years of the Pleistocene's 2.6 million; potassium-40 is used for most of it.
+110986|q|["percentage of light absorbed from the sun","percentage of the light it receives from the sun"]|Light that is absorbed is not reflected.
+111389|doubt||The usual count of oceans today is five (or four), not three.
+111390|doubt||Panthalassa, the ocean around Pangaea, did exist 200 million years ago, so the question does not clearly exclude it.
+111393|doubt||"Parts of the outer structure of the Earth" does not say what is being counted, so 3 cannot be worked out from the question.
+111418|q|["is NOT an element that is present in the chemical makeup","is NOT one of the major elements in the chemical makeup"]|Carbon is present in the crust, though only in small amounts.
+111422|doubt||After precipitating, water may also infiltrate or evaporate, not only run off.
+111425|q|["What is the SI unit of permeability","What is the common unit of permeability"]|The darcy is not an SI unit; the SI unit of permeability is the square meter.
+111453|doubt||USGS figures put groundwater at about 30% of fresh water; 14% comes from some textbooks.
+111456|q|["The area of the water table","The area above the water table"]|The zone of aeration lies above the water table.
+111484|q|["119 kilometers is","119 kilometers per hour is"]|The speed unit is missing per hour.
+111506|q|["What is the most potent of the Green house gases?","What greenhouse gas is the second largest human contributor to global warming, after carbon dioxide?"]|Methane is not the most potent greenhouse gas; nitrous oxide, CFCs and sulfur hexafluoride are far stronger.
+111592|rm||An LC-50 depends on the species and exposure time, and neither is given.
+111633|a|13 years|The nearest star is about 1.30 parsecs away, which at 1 parsec per 10 years takes about 13 years.
+111800|doubt||Amphibole cleavage planes meet at about 56 and 124 degrees, so both X (60) and Z (120, the key) describe the angle
+111849|doubt||Unpolluted rain has pH about 5.6; W (4-5, the key) is acid rain and neither W nor X contains the usual value
+111950|q|["porcelain place","porcelain plate"]|broken word
+111971|q|["factor would the apparent magnitude decrease","factor would the apparent brightness decrease"]|magnitude does not change by a factor; brightness falls by a factor of 9
+112026|q|["a lowercase letter","a capital letter"]|supernova designations use capital letters first (SN 1885A, SN 1987A)
+112073|q|["the set of the largest reflecting telescopes in the world","the pair of 10-meter reflecting telescopes"]|out of date: Keck are no longer the largest (the 10.4 m Gran Telescopio Canarias is bigger)
+112082|q|["the two shepherd satellites","the two shepherd satellites of Saturn's F ring"]|unanswerable alone: several rings have shepherd moons
+112093|q|["decreased by 17","decreased by a factor of 17"]|key B/289 needs a factor of 17
+112106|q|["What constellation is","What asterism is"]|the Summer Triangle is an asterism, not a constellation
+112174|doubt||Key says Venus (177.4 degrees); the usual answer is Uranus (98 degrees), Venus's effective tilt being about 3 degrees
+112276|q|["following epochs","following periods"]|Ediacaran, Permian, Devonian and Paleogene are periods, not epochs
+112309|doubt||Choice W is also shaky: Big Bang nucleosynthesis ran until about 20 minutes, not 3; key Y (lithium principally not produced) is loosely worded
+112599|q|["large radioactive envelope","large radiative envelope"]|broken word that makes choice X false
+112607|q|["to produce a beryllium atom and gamma radiation","to produce a beryllium atom"]|the first triple-alpha step (He + He to Be-8) absorbs energy and emits no gamma ray, so X is also not true
+112607|q|["gamma radiation is produced by both steps of the triple-alpha process","gamma radiation is produced by the triple-alpha process"]|only the second step emits gamma rays, so Y is also not true
+112629|q|["What weathering process","What process"]|running water is not a weathering process
+112736|q|["planned to be completed in Chile in 2020 will photograph","completed in Chile in 2025, will photograph"]|out of date: the telescope (now the Vera C. Rubin Observatory) is finished
+112786|q|["MMK system","MKK system"]|the system is Morgan-Keenan-Kellman (MKK)
+112798|doubt||Besides Z (the key), Y also fits: there are essentially no retrograde asteroids in the main belt
+112822|q|["up to 160 greater","up to 160 times greater"]|missing word
+112846|doubt||Ice caps and glaciers (key X) are the largest freshwater store, but the population supported by drinkable water points to groundwater (W)
+112897|doubt||Keyed choice X says organic matter turns into CO2 at depth; overheating cracks it to methane and graphite, not mainly CO2
+112929|q|["islands of Java and Indonesia","island of Java in Indonesia"]|Indonesia is not an island alongside Java
+112929|doubt||Java's Sunda arc is oceanic plate subducting under the continental Sunda plate, usually called ocean-continent (X); key says ocean-ocean (W)
+113043|q|["water-saturated dry sand","dry sand"]|sand cannot be both water-saturated and dry
+113096|q|["Black Hills, North Dakota","Black Hills, South Dakota"]|the Black Hills are in South Dakota
+113171|doubt||Key 1%; in a tidal disruption about half the star's debris stays bound and falls back toward the black hole, so the figure is unsettled
+113182|q|["every time Mercury passes perihelion","every other time Mercury passes perihelion"]|with the 3:2 resonance Caloris faces the Sun only at alternate perihelia
+113260|q|["beta decay","inverse beta decay"]|protons turning into neutrons under pressure is inverse beta decay (electron capture)
+113273|a|oxycline (chemocline)|a sharp change in oxygen content is an oxycline; chemocline is the general chemical cline
+113299|q|["separates the two hemispheres of Mars","runs along the equator of Mars"]|Valles Marineris does not separate Mars's hemispheres
+113448|doubt||Key 15 million years, but about 600 km at 5.6 cm per year is only about 11 million years
+113460|q|["What would be the amplitude of an earthquake with 10 000 times","What would be the magnitude of an earthquake with 10 000 times"]|key 6.3 is a magnitude, not an amplitude
+113460|q|["with an amplitude of 2.3","with a magnitude of 2.3"]|2.3 is a magnitude; together with the line above the key 6.3 follows
+113463|q|["possible amplitude of an aftershock","possible magnitude of an aftershock"]|the choices are magnitudes, not amplitudes
+113472|doubt||Key 15 (million years) from 56 mm per year, but about 600 km at that rate takes only about 11 million years
+113488|doubt||Both W (1,200 km) and X (1,300 km, key) are commonly quoted lengths of the San Andreas Fault
+113669|q|["object's magnetic field","object's gravitational field"]|the Roche lobe is bounded by gravity, not a magnetic field
+113699|q|["Of what percent of the world's ocean contain glacier and polar ice caps?","What percent of the world's water is contained in glaciers and polar ice caps?"]|garbled: glaciers and ice caps are not part of the ocean
+113700|q|["Which planet other than","Which terrestrial planet other than"]|the giant planets hold far more water vapor than Venus
+113863|q|["volcanic rock type","rock type"]|aplite is an intrusive rock, not volcanic
+113865|rm||the question is garbled and does not determine any answer (key: sedimentary rocks)
+113868|q|[", or known as an \"earthquake,\"",","]|the theory of plate tectonics is not known as an earthquake
+113886|q|["is primarily assigned to contain relatively high concentrations of ultraviolet light","absorbs most of the Sun's ultraviolet light"]|the ozone layer holds no concentration of ultraviolet light; it absorbs it
+113903|q|["innermost moon, Miranda,","innermost major moon, Miranda,"]|several small moons of Uranus orbit inside Miranda
+113916|q|["displays distributaries","displays tributaries"]|a drainage pattern is made of tributaries
+113928|q|["very widely","vary widely"]|broken word
+113941|q|["despite being located near any plate boundary","despite not being located near any plate boundary"]|missing "not"
+113942|q|["Santa Anna winds","Santa Ana winds"]|wrong name
+113942|q|["common in the summer season","common in the fall season"]|Santa Ana wind fires are a fall and winter phenomenon
+113959|q|["greatest apparent magnitude","brightest apparent magnitude"]|the greatest magnitude number belongs to the faintest objects, not the Sun
+114135|q|["The force of gravity between the sun and the star would increase","The force of gravity between the sun and the Earth would increase"]|there is no other star in the question
+114135|q|["The force of gravity between the sun and the star would decrease","The force of gravity between the sun and the Earth would decrease"]|same slip in choice X
+114146|q|["state of magma","heat-driven circulation of rock"]|convection is not a state, and the mantle is not magma
+114149|q|["mantle's internal motion","outer core's internal motion"]|Earth's magnetic field is generated in the liquid outer core
+114153|doubt||Key asthenosphere is the weak, ductile zone of the upper mantle; it is not another name for the solid upper mantle
+114160|doubt||Key Acasta Gneiss (about 4.03 billion years); Nuvvuagittuq rocks in Quebec are dated at about 4.16 billion or more
+114164|a|seismic tomography (inverting the arrival times)|the technique is inversion of travel times (tomography); "reversing them" is not a method
+114175|q|["What contemporary in earth science","What principle in earth science"]|broken word
+114188|doubt||Key batholith; pluton is at least as right for an intrusion that cools deep in the crust
+114200|q|["How long approximately did the Solar System form?","Approximately how long ago did the Solar System form?"]|missing "ago"
+114201|q|["observing a supernova with the naked eye","observing the supernova of 1572 with the naked eye"]|Kepler (W) is also known for a naked-eye supernova (1604)
+114207|doubt||Key lists barred and omits lenticular; the usual four are spiral, elliptical, lenticular and irregular
+114209|doubt||Estimates of 100 to 400 billion stars make both X (100 billion) and Z (200 billion, key) defensible
+114217|q|["gravity prevents anything?","gravity prevents anything from escaping?"]|missing words
+114219|q|["planet's evolution","star's evolution"]|a nebula is the first stage of a star's evolution, not a planet's
+114299|q|["strong helium lines at 615 nm","strong helium lines"]|The strong line at 615 nm is singly ionized silicon (the mark of Type Ia), not helium; without the wavelength, helium lines give 1b.
+114399|a|Enhanced Fujita scale (Fujita scale)|The Fujita / Enhanced Fujita scale is the standard scale for tornado intensity; the key takes only TORRO and refuses it.
+114406|doubt||Key says 10^27 K, but the very beginning of the Big Bang is usually given as 10^32 K (Planck temperature) or higher; 10^27 K is the end of the GUT era.
+114438|q|["through the baking apart of the Earth","through the breaking apart of the Earth"]|Broken word: nothing bakes the Earth apart.
+114438|doubt||The key leaves out II, but the capture hypothesis does say the Moon was once a separate small planet-like body later captured by Earth; I, II and III is defensible.
+114507|q|["Earth is made up of what percentage of water?","Earth's surface is made up of what percentage of water?"]|Water is well under 1% of Earth by mass; the 75% figure is surface coverage.
+114583|q|["Who first introduced the idea of heliocentrism","Who reintroduced the idea of heliocentrism"]|Aristarchus of Samos proposed heliocentrism about 1800 years before Copernicus.
+114592|doubt||Dragonfly 44 is also widely reported as made almost entirely of dark matter, as well as Segue 1; more than one answer fits.
+114617|a|X|Galena does not tarnish noticeably in 5 minutes; its luster is still metallic.
+114620|doubt||Hematite is most often massive or earthy; botryoidal is a famous habit but not clearly the most common.
+114633|a|FIRE (play of color)|Flashes of color are fire or play of color; brilliance is the brightness of the reflected white light.
+114715|a|10,000 times (10^4)|Four magnitude units is 10^4 in measured amplitude; 10^6 is the energy ratio, which the question does not ask for.
+114749|doubt||The major coal deposits are usually said to be Carboniferous and Permian; Mississippian and Pennsylvanian are subperiods of the Carboniferous except in North American usage.
+114791|a|III only (neritic zone)|The pelagic zone includes the dark deep ocean just as the benthic includes the dark sea floor, so counting I but not II is wrong.
+114803|doubt||Quiescent solar prominences often last weeks to months, so IV can count too; key says I only.
+114999|q|["flows from a parent stream into another river or lake","flows into a parent stream or a lake"]|A stream flowing out of its parent is a distributary; the key (tributary) flows into it.
+115048|q|["and the amount of rainfall rises","and the amount of rainfall rises in the Western Pacific"]|La Niña makes the cooled eastern Pacific drier; rainfall rises in the west.
+115060|rm||Luster is routinely used to identify gems, as are the other three choices, so no choice is something you cannot use.
+115101|q|["type of pyroclastic flow","type of flow of volcanic debris"]|A lahar is a mudflow, not a pyroclastic flow.
+115115|rm||Upper-right to lower-right is not the path of a half-solar-mass star; it goes from the lower-right main sequence to the upper-right giant branch and ends lower-left, which no choice states cleanly.
+115116|a|1 and 4|Statement 2 is true: Wolf-Rayet stars are very luminous, hot blue and rare, so it should not be listed as false.
+115238|rm||Thallium, like mercury, is normally present in soil in trace amounts (usually more thallium than mercury), so no choice is clearly absent.
+115298|q|["the Holocene Period is divided","the Quaternary Period is divided"]|The Holocene is an epoch; it is the Quaternary Period that is divided into the Pleistocene and Holocene.
+115557|q|["melting of the heat of a mantle plume","melting of the head of a mantle plume"]|Slip: heat for head.
+115565|q|["possibly up to 60 lightyears in length","possibly up to 4 lightyears in length"]|The Pillars of Creation are only about 4 to 5 light years long.
+115656|q|["Z) Type 1d","Z) Type 1a"]|There is no Type 1d supernova; Type 1a is the one that leaves no neutron star.
+115687|q|["from reacting flood height","from reaching flood height"]|Broken word.
+115732|doubt||Coronal gas fills most of the volume by some estimates, but most of the mass is in neutral and molecular gas, and volume estimates vary widely.
+115786|q|["possibly up to 60 lightyears in length","possibly up to 4 lightyears in length"]|The Pillars of Creation are only about 4 to 5 light years long.
+115893|doubt||Carbon detonation belongs to Type Ia; in the massive stars behind Type II, carbon burns steadily, so no one detonation is present in both.
+115896|q|["bench life surface","bench-like surface"]|Broken word.
+115954|doubt||1.5 C above 1850-1900 has about been reached already (2024); current projections for 2050 are nearer 2 C.
+116146|q|["replaced other gymnosperms","replaced gymnosperms"]|Angiosperms are not gymnosperms.
+116163|q|["are examples of this kind of desert, and show the power","are examples of this kind of desert."]|The sentence breaks off.
+116250|doubt||Oolites form by precipitation from water, which is neither physical nor chemical weathering.
+116344|q|["in the triple alpha process, decaying into?","in the triple alpha process?"]|The question breaks off after "decaying into".
+116352|q|["decaying into 126 C","leading to 126 C"]|Beryllium-8 decays into two helium nuclei, not carbon-12; it captures a helium nucleus to make carbon.
+116355|doubt||The study of space and everything in the universe is usually called astronomy; cosmology is the study of the universe's origin and evolution as a whole.
+116367|q|["What two elements are most abundant in dark silicates?","What two elements are characteristic of dark silicates?"]|Oxygen and silicon are the most abundant elements in dark silicates, as in all silicates.
+116390|doubt||Measured neutron stars have diameters of about 24 to 28 km, so "up to 20 km" is too small.
+116403|q|["freshly charged with limestone","freshly charged with carbon dioxide"]|Rainwater dissolves limestone because it carries carbon dioxide; statement 2 is otherwise false although the key counts it true.
+116561|a|W|A planetary nebula is thrown off at the end of the second giant stage (asymptotic giant branch); the helium flash comes long before, with the horizontal branch between.
+116573|doubt||Ridge push results from the raised ridge rather than forming it; ridges form from upwelling hot mantle where plates separate, which no choice names.
+116800|doubt||Silicates are usually placed in the core of Uranus, not its mantle of water, ammonia and methane ices, so W can also be argued.
+116813|q|["a spherical achromatic corrector plate that reflects the light","an aspheric corrector plate, with a secondary mirror that reflects the light"]|A Schmidt corrector is aspheric and passes light through; a spherical corrector describes the Maksutov design.
+116921|doubt||Sulfur dioxide was very likely scarcer than nitrogen in the early atmosphere (it rains out), though some volcanic-gas tables give them similar shares.
+117033|q|["Larger seamounts are called guyots","Flat-topped seamounts are called guyots"]|Guyots are defined by their flat tops, not their size; as written no statement is true.
+117198|doubt||Statement 3 (planetary nebulae are generally asymmetrical) is what observations show, since most are not spherical, so the key would be 3 and 4 rather than 4 only.
+117242|doubt||Statement 2 calls the smaller whirls micro vortices; the standard terms are subvortices or suction vortices, so the key should probably be 1 and 3.
+125486|q|["the lander impacted into","the impactor crashed into"]|Deep Impact carried an impactor, not a lander.
+97597|doubt||s(t) is called displacement from the initial point but s(0) = -1, so the position at t = 1 can be read as -5 m (key) or -6 m.
+97625|q|["multi-valued","multivariable"]|A function of several variables is not a multi-valued function.
+97710|q|["and B be normally distributed random variable","and B be an independent normally distributed random variable"]|Without independence A+B need not be normal and its variance can be 25, so no choice is necessarily false.
+97972|q|["A right circular cone with a base radius of 4","A right circular cone of height 8 with a base radius of 4"]|A cone of base radius 4 inscribed in a sphere of radius 5 can have height 8 or 2; height 8 gives the key.
+99618|doubt||Statement 3 is true if star polyhedra are counted: 5 Platonic plus 4 Kepler-Poinsot make exactly nine regular polyhedra, so the key would be 3 and 4.
+99646|doubt||The question is muddled; the median is at least as appropriate as the harmonic mean for unbounded quantities.
+99682|q|["what is the probability in a ratio of getting","what are the odds in favor of getting"]|The probability is 2/5; 2:3 is the odds in favor.
+99702|q|["is a wallpaper group","can be part of a wallpaper group"]|A single transformation is not a wallpaper group.
+99753|q|["the area of a circle","the area of a circle with the same radius"]|The ratio 4 holds only for a circle of the same radius.
+99809|q|["Which of the following the derivative with the highest degree?","Which of the following has the derivative with the highest degree?"]|The sentence is broken: it is the derivative of the choice whose degree is compared.
+99836|doubt||Y is the definition of a transcendental number apart from its word real, while the key W relies on complex transcendentals being called irrational, which conventions treat differently.
+99910|q|["rolling a 1 on 3 die rolls","rolling a 1 on each of 3 die rolls"]|As written it can mean at least one 1 (91/216); the key 1/216 is for a 1 on every roll.
+99960|doubt||The argument is normally given in radians, pi/4, but the key and accepted answers give only 45 degrees and the question names no unit.
+99966|q|["with axis lengths of 5 and 3","with semi-axis lengths of 5 and 3"]|With axes of length 5 and 3 the area is 15π/4; the key 15π is for semi-axes.
+99980|doubt||The argument is normally given in radians, pi/3, but the key is only 60 (degrees) and the question names no unit.
+100930|q|["can be colored so that","can be colored, using a small fixed number of colors, so that"]|With unlimited colors the statement is trivial, so the limit on colors is missing.
+100931|q|["T is a subset of the power set of X","T is a subset of the power set of X that contains X and the empty set and is closed under unions and finite intersections"]|Not every such pair is a topological space; the axioms are missing.
+100972|q|["f(x) = 1/2x – sin(x)?","f(x) = 1/2x – sin(x) on the interval [0, 2π]?"]|Without an interval there are infinitely many critical numbers.
+101750|q|["what is the measure of the opposing angle","what is the measure of the central angle that subtends the same arc"]|an inscribed angle has no opposing angle of measure 2x (the opposite angle of an inscribed quadrilateral is 180 - x); the key 2x is the central angle
+101899|q|["5 coins","5 different coins"]|243 = 3^5 holds only for distinct coins; identical coins give 21
+101901|doubt||the usual convention makes the equilateral triangle the starting figure (iteration 0), so the first iteration is the six-pointed star (hexagram), not the triangle
+102023|q|["tan[arcsec(x)]","tan[arcsec(x)] equal"]|the question is missing its verb
+102079|q|["fourth-degree","second-degree"]|the fourth-degree Taylor polynomial of sin x/x is 1 - x^2/6 + x^4/120, which is no choice
+102194|q|["an angle θ","an acute angle θ"]|for an obtuse angle with sine 0.8 the sine of 2θ is -0.96
+102605|q|["and is equidistant to","and passes between, equidistant to,"]|the line through the origin parallel to PQ (slope -1.50) is also equidistant from P and Q
+102615|q|["Frankie's","Sid's"]|no Frankie in the question; the requirement is Sid's
+102671|doubt||Y) Curl is keyed, but the Laplacian (Z) also takes a vector field to a vector field (vector Laplacian)
+102720|q|["If the statistic is less than","If the p-value of the statistic is less than"]|the null hypothesis is not rejected by the statistic being below alpha; it is the p-value that is compared with alpha
+102853|doubt||axiom and postulate are usually synonyms, so W and X are hard to tell apart (and in Euclid the triangle inequality is a theorem)
+102916|q|["double integral of the gradient over the bounding surface","double integral of the flux of a vector field over the bounding surface"]|the divergence theorem equates the surface flux of a vector field, not of a gradient, with the volume integral of its divergence
+103253|q|["2/3 and perimeter","2/3 the perimeter"]|broken sentence: square A's perimeter is 2/3 the perimeter of square B
+104251|q|["statements is true","statements gives the tightest bounds that must hold"]|xy lies in [-4, 2], so Y) (-4 to 4) is also a true statement
+104349|q|["has the most polygon?","has the most polygons meeting at each vertex?"]|broken sentence that does not say what is being counted
+104367|q|["Among how many of the first positive integers are there","What is the fewest, greater than one, of the first positive integers among which there are"]|the first 9, 11 and 13 positive integers (and the first 1) all have as many primes as composites
+104396|q|["several trees in rows with","several trees in rows, starting with a single tree, with"]|without the first row, 21 = 10+11 = 6+7+8 also works
+105249|doubt||the t-distribution also fits (computed from a sample of size n, close to normal above 30), as much as the keyed sampling distribution
+105351|q|["A^(3n)","A^(3^n)"]|Mills' theorem is about the floor of A^(3^n), not A^(3n)
+105367|doubt||16 percent is the share more than 1 SD above the mean; the wording can also be read as the share between the mean and 1 SD above (34 percent)
+105418|q|["indeterminate integral","indefinite integral"]|wrong term
+105558|q|["any two sides","two adjacent sides"]|the angle between two non-adjacent sides of a nonagon is not 140 degrees
+105578|q|["How many X can fit into a single Y?","How many times larger is the area of Y than the area of X?"]|only one whole square of side n fits inside a square of side 1.5n without overlapping
+106219|q|["sum of all its divisors","sum of all its proper divisors"]|the sum of all divisors of a perfect number is twice the number
+106705|q|["has side lengths of 3, 5, and √19","has sides AB = 3, AC = 5, and BC = √19"]|nothing says which side is opposite angle A
+106819|q|["developed the time signatures seen at the beginning of each line in sheet music and also","studied the ratios behind musical harmony and also"]|Pythagoras did not develop time signatures, which date from the late Middle Ages
+107006|q|["by 2 resting on 1 bar","by 2 dots resting on 1 bar"]|a word is missing
+107137|q|["-3x5 + 5x3","-3x^5 + 5x^3"]|the exponents are lost
+107227|q|["The is the slope","What is the slope"]|broken sentence
+107351|doubt||dials of a combination lock can repeat a number, giving 20 x 20 = 400; the keyed 380 excludes repeats
+107387|a|1024|each of 10 fingers is up or down, 2^10 = 1024, and all fingers down is one of the combinations
+107412|q|["How many distinct triangles can be made","At most how many distinct triangles can be made"]|two sides and a non-included angle can give 0, 1 or 2 triangles
+107419|a|(x-1)/3 = -z, y = -2|a line in space also needs y = -2; (x-1)/3 = -z alone is a plane
+107601|q|["three numbers","three positive integers"]|with any numbers the sum has no smallest value
+107608|doubt||the midpoint of a class is called the class mark and also the class center, so X and Y can both be right
+107651|q|["A large brick is composed","A large 2 by 2 by 3 brick is composed"]|the surface area of a 12-cube brick depends on its shape (differences of 22, 34, 32 or 40)
+107717|q|["with identically shaped pieces","with pieces"]|a tiling need not use identically shaped pieces, as the next sentence itself says
+107950|q|["complex equation","complex number"]|21+28i is a number, not an equation
+107957|q|["How many solutions","How many real solutions"]|the quadratic has two complex solutions and no real ones
+108034|q|["contains all positive integers such that integer an","contains only positive integers such that integer an"]|the Fibonacci sequence does not contain all positive integers
+108041|a|±i|cos π = -1, so y^2 = -1 and y = i or -i
+108060|q|["distinct sets","distinct arrangements"]|a set has no order; 420 = 7!/(2!3!) counts arrangements
+108379|q|["a circle circumscribed inside it and outside it","a circle inscribed inside it and circumscribed outside it"]|a circle inside a polygon is inscribed, not circumscribed
+108399|a|1/5|each of the 5 cards is equally likely to be the final one (3/5 chance to be picked, then 1/3), and only the queen of hearts is a known red queen
+108970|doubt||√5.5 is the sample standard deviation; for a given set the population value √4.4 = √110/5 is the usual reading
+109053|q|["assuming k is a subset of all integers","assuming k is any integer"]|k is an integer, not a subset of the integers
+109310|q|["In the geometric series, g_n,","In the geometric series with positive terms, g_n,"]|r^2 = 1/4 also allows r = -1/2, which gives g10 = -3/512
+109498|q|["Find the area under the curve","Find the net signed area under the curve"]|the geometric area between sin x and the axis on 0 to 10π is 20; only the signed area is 0
+110381|q|["what do we obtain?","at what point do the lines meet?"]|connecting vertices to midpoints gives the medians; the key is their meeting point
+110381|q|["what is the ratio between the lines?","in what ratio does that point divide each line?"]|there is no ratio between the lines themselves; 2:1 is how the centroid divides each median
+110957|a|X|decimals include every real number (π, √2 written as decimals), so that set contains the rationals and is larger
+110961|q|["eix","e^(ix)"]|the exponent was lost
+110973|q|["definite integral","indefinite integral"]|there are no limits and the key is an antiderivative
+111004|q|["What is the area?","What is the area of the sector it forms?"]|an arc has no area; the key is the sector's area
+111585|q|["by the first 6 positive integers","by each of the integers from 2 through 6"]|no number leaves remainder 1 when divided by 1, so the question as written has no answer
+111639|rm||no such cyclic quadrilateral exists: with AB=10, BD=15, AC=12, Ptolemy and the isosceles conditions contradict each other (BC=CD=9 would force AC = √181)
+111754|q|["of 3 years.","of 3 years, and lifetimes are normally distributed."]|15.9% needs a normal distribution, which is never stated
+111783|q|["A graph is planar if when it is drawn on paper, no two lines will cross","A graph is planar only if, however it is drawn on paper, no two lines cross"]|as written, statement I is a true sufficient condition, while the key counts it false
+111836|q|["How many pairs","How many ordered pairs"]|the unordered pairs are only {4,12} and {6,6} (2, also a choice); 3 counts ordered pairs
+111850|q|["followed by an alternating sequence of heads and tails","followed by an alternating sequence of heads and tails, 50 flips in all"]|the length of the second string is missing
+111891|a|36|five seats means 2 in front and 3 in back: 2 drivers × 3 front passengers × (3×2) back seats; 12 assumes a four-seat car
+111922|q|["If tan equals ¾","If the tangent of an acute angle equals ¾"]|without a quadrant the sine could be -3/5
+111943|doubt||key 2 is the sample standard deviation; the population value √3.2 = 4/√5 is the usual reading of the question
+112063|q|["split into multiple slices","split into one or more slices"]|multiple slices excludes n=1, which gives 665 (not a choice); 666 counts n=1
+112089|q|["that is tangent to both circles","that is a common external tangent to both circles"]|with the circles 5 apart, an internal tangent (√95) also fits
+112089|q|["the circle with radius N","the circle with center N"]|N is the center, not a radius
+112090|q|["a circle circumscribed inside","a circle inscribed inside"]|a circle inside a triangle is inscribed
+112101|q|["into three pieces","into three equal pieces"]|the ratio depends on the lengths of the pieces
+112102|q|["into four pieces","into four equal pieces"]|the ratio depends on the lengths of the pieces
+112107|q|["is inscribed around an equilateral triangle","is circumscribed around an equilateral triangle"]|a circle around a triangle is circumscribed
+112116|q|["The sum of three numbers","The sum of three positive integers"]|infinitely many real triples have sum 18 and product 210
+112117|q|["tan (5pi) / 3","tan (5pi / 3)"]|as written it is tan(5π) divided by 3, which is 0
+112131|q|["from one of the marbles","from one of the piles"]|marbles are taken from a pile
+112140|q|["how many lengths can","how many integer lengths can"]|real lengths give infinitely many possibilities
+112326|q|["major axis 4 and minor axis 6","major axis 6 and minor axis 4"]|the major axis cannot be shorter than the minor axis
+112352|q|["converges to phi^n","has a ratio of consecutive terms that converges to phi"]|Fibonacci numbers approach phi^n/√5, not phi^n
+112358|q|["If cos(theta)=√(1/3)","If theta is acute and cos(theta)=√(1/3)"]|otherwise tan(theta) could be -√2
+112399|q|["number of 0's in n!","number of trailing 0's in n!"]|n/4 estimates the zeros at the end, not all the zero digits
+112401|q|["you bet 3^(-k) dollars","you bet 3^(-k) dollars on heads at even odds"]|what is bet on and what it pays are missing
+112582|q|["if csc x = 5/3","if x and y are acute angles, csc x = 5/3"]|without quadrants sec(x-y) has several values
+112837|a|1, 3, 4|4 is true (x^3 has an inverse not differentiable at 0); 2 is false as written, since g' is undefined at f(c), not at c
+112883|q|["of x inverse of x","of the inverse of f(x)"]|the phrase is garbled
+113147|q|["where f(x) = 2,","where f(3) = 2,"]|The given value is f at 3; f(x) = 2 would make f constant and contradict the derivatives.
+113233|q|["is bisected into two parts by line segment ED","is divided into two parts by line segment EF"]|The square AEFD is cut off by EF (D is a corner), and the parts are not halves.
+113233|q|["and D lies on side CD","and F lies on side CD"]|The point on side CD is F.
+113282|a|8π/77|y = x^3 and y = x^5 enclose two regions, on [-1,0] and [0,1]; each sweeps π(1/7 - 1/11) = 4π/77.
+113310|doubt||Keyed Z (twin primes go on indefinitely) states the unproven twin prime conjecture as fact, and Z is not a pair; 1227 is divisible by 3 and 1073 = 29·37, so W is the only actual twin pair listed.
+114269|q|["What is the area under of the curve","What is the net signed area under of the curve"]|The key 0 is the signed integral; the area between the curve and the axis is 6.
+114479|q|["first 100 whole numbers","first 100 positive whole numbers"]|Whole numbers start at 0, so the first 100 sum to 4950; the key 5050 is the sum of 1 to 100.
+114717|rm||"How many congruent pairs" of a circle inscribed in an octagon does not say pairs of what, and the octagon is not said to be regular.
+114727|q|[", and the altitude of point A to side BC is 12",""]|The altitude 12 is impossible with A = 30°, BC = 10, AC = 15 (sin B = 3/4); without it the key holds.
+114819|q|["Find all values for the relative maximums","Find all x-values of the relative maximums"]|The key -5/3 is where the maximum is; the maximum value is -50/27.
+114998|q|["does the derivative of sin ln x equal 0?","is the derivative of sin ln x closest to 0?"]|The derivative is zero at e^(π/2) ≈ 4.81, which is not among the choices; 4.5 comes closest.
+114992|doubt||Both the triangle (W) and the concave quadrilateral (X) can have arbitrarily small area, so no one choice is fixed as least probable; W is smallest only when comparing largest possible areas.
+115075|a|26|Area = π(2.8^2 + 1/2) = 8.34π ≈ 26.2, so 26 to two significant figures; 8.3π is not rounded to two figures as a value.
+115083|doubt||Statement 4 (an injective function is always invertible) is also incorrect if invertible means an inverse on the whole codomain; it is true only for the inverse on the image.
+115123|doubt||With the usual numbering (top row is row 0) the eighth row is 1 8 28 56..., giving 56; the key 35 counts the top row as the first (113252 in this set counts from row 0).
+115235|q|["What is the maximum area","What is the maximum rectangular area"]|With no shape given, a circle encloses about 509 m^2; the key 400 assumes a rectangle.
+115314|q|["a spiral and a circle","a spiral and a circle centered at its origin"]|An off-center circle can cross a spiral many (even infinitely many) times; only the centered one gives 1.
+115463|q|["any even number can","any even number greater than 2 can"]|2 is not a sum of two primes.
+115592|q|["systematic difference set","symmetric difference set"]|The operation is the symmetric difference.
+115682|q|["systematic difference of Sets A and B","symmetric difference of Sets A and B"]|The operation is the symmetric difference.
+115860|q|["x^2-7x+12.","x^2-7x+12 = 0."]|An expression has no solutions; the equation is missing "= 0".
+114243|q|["all the possible factors of","all the possible rational zeros of"]|The key lists the candidates of the rational root theorem, which are not factors of the polynomial.
+116269|a|2π feet (about 6.28)|The added length is 2π(r+1) - 2πr = 2π ≈ 6.28 feet, not 6.
+117029|q|["A square with coordinates","A rectangle with coordinates"]|The four points form a 5 by 3 rectangle, not a square.
+117174|q|["The right circular cone shown","A right circular cone"]|There is no picture, and none is needed.
+117252|q|["A right circular cone with a base radius of 4","The largest right circular cone with a base radius of 4"]|A cone of base radius 4 in a sphere of radius 5 can have height 8 or 2; the key 32:125 is for height 8.
+97583|q|["are formed in breeder reactors","contain plutonium bred in reactors"]|MOX is manufactured in fuel plants from plutonium and uranium oxides, not formed in breeder reactors; the key counts statement 2 as true.
+97759|a|10^15 Hz and 226 nm|300 nm / 1.33 = 225.6 nm, which rounds to 226.
+97789|a|1 AND 2|Statement 2 is true: nearly all fission products have half-lives under 100 years (only a few, such as Tc-99 and I-129, are long-lived); 3 is false.
+97826|q|["the neutralino, the supersymmetric massive partner of the neutrino, is","the neutralino, a massive supersymmetric particle, is"]|The neutrino's partner is the sneutrino; neutralinos are mixtures of the partners of the neutral gauge and Higgs bosons.
+97842|q|["to the nearest kilogram meter per second","to the nearest kilogram meter squared per second"]|Angular momentum is measured in kg m^2/s.
+97864|doubt||The electroweak scale is usually set by the W and Z masses (about 80-91 GeV) or the 246 GeV Higgs vacuum value, not by the Higgs boson's rest energy.
+97920|rm||For r between a and 2a, B = μ0 J (r^2 - a^2)/(2r), which is neither linear nor constant, so no choice is right.
+97980|rm||Water's surface tension at 50 °C is about 68 mN/m, not 10; a "low and turbulent" flow is contradictory, and no law gives a minimum drop diameter of 1 mm from these data.
+99016|doubt||Count Rumford's cannon-boring work is what is usually credited with disproving caloric theory (Joule's later work finished it); Rumford should at least be accepted.
+99586|q|["least likely to be reduced by a decrease","least likely to be changed by a decrease"]|a decrease in radius or temperature also never reduces a semiconductor's resistance (it raises it); only melting point leaves it unchanged
+100052|q|["in which one of the following units?","in what unit?"]|no list of units is given
+100133|q|["two objects may NOT occupy the same space at the same time","two identical fermions may NOT occupy the same quantum state"]|the Pauli exclusion principle concerns identical fermions and quantum states, not objects in space
+100148|rm||two right choices: centrifugal force (fictitious) does not act on the ball any more than the normal force does
+100151|rm||two right choices: in equilibrium the object is not accelerating and is at constant velocity (the same condition)
+100166|doubt||key says rolling friction; the usual textbook answer for ideal pure rolling on a level surface with no other horizontal force is no friction (static friction is zero)
+100171|q|["rounded to the tenth","rounded to the hundredth"]|0.375 to the tenth is 0.4, which is not a choice; the keyed 0.38 is to the hundredth
+100201|q|["back together at x = 4 m","back together at x = 0.1 m"]|a circle of radius 0.05 m starting at x = 0 ends at x = 0.1 m, not 4 m
+100202|q|["in eV/C","in volts"]|eV/C is not the volt (1 eV/C is 1.6e-19 V), so the keyed 2.5 is only right in volts
+100202|a|2.5 V|stopping potential = (3.5 eV - 1 eV)/e = 2.5 V, not 2.5 eV/C
+100329|q|["1626-1695","1629-1695"]|Christiaan Huygens was born in 1629
+100355|rm||the beam rubs on both walls, so friction is 2 x 0.70 x 10000 N = 14000 N and the mass is about 1400 kg, which is not a choice (710 counts one wall only)
+100356|q|["on Yor'Rectum","on Yor'Ectum"]|the planet's name is given as Yor'Ectum and then changed to a different word
+100376|q|["traveled by the bullet is greater","traveled by the ball is greater"]|the question is about a ball, not a bullet
+100376|q|["less for the bullet on the Earth","less for the ball on the Earth"]|the question is about a ball, not a bullet
+100384|rm||with a 100 N force the man does 1500 cos(angle) J, so 0 degrees (the key) gives the most work, not the least; the crate's mass is missing, so no angle can be settled
+100412|q|["the force that the bed exerts","the friction force that the bed exerts"]|the bed's whole force on the crate also includes the upward normal force, so it points up and forward, not forward
+100455|doubt||white-light (supercontinuum and combined-colour) lasers exist, so "cannot be given off by a laser" is not strictly true of white
+100627|q|["are in a wave with a wavelength","are in a photon with a wavelength"]|hc/10 is the energy of one photon; a wave's energy is not fixed by its wavelength
+100657|q|["with a nonzero, constant acceleration","with a nonzero acceleration of constant magnitude"]|with a constant acceleration vector the speed also could never stay constant, making W right as well as Y
+100834|a|540|the latent heat of vaporization of water is about 540 cal/g (at its boiling point); 585 is the value near 20 C and should not be the main key
+100994|q|["with an initial velocity of 20.0 m/s","with an initial upward velocity of 20.0 m/s"]|the direction of the throw is missing; 70.4 m needs it straight up
+101113|doubt||a ball of density 13 in water over mercury floats on the mercury, so both Float and Stay in the middle describe it
+101231|q|["will occur before spontaneous emission.","will occur before spontaneous emission. What is this process called?"]|no question is asked
+101252|q|["earliest unit of dosage","earliest international unit of radiation dose"]|radiation is not mentioned, and units such as the Holzknecht unit (1902) came before the roentgen, which was the first international one
+101346|q|["negative of the work done by the system","negative of the work done on the system"]|in an isothermal ideal-gas process Q equals the work done by the system, so Q is the negative of the work done on it
+101346|q|["The work done by the system is equal to the change in Helmholtz free energy","The work done on the system is equal to the change in Helmholtz free energy"]|work done by the system is minus the change in Helmholtz free energy
+101497|q|["of a massless object on a spring","of an object on a massless spring"]|a massless object cannot oscillate; it is the spring that is taken as massless
+101645|q|["is a type of which simple machine","is which class of lever"]|as worded the choice Lever is also right
+101672|doubt||baroclinity measures how misaligned the pressure and density gradients of a stratified fluid are, not how strongly it is stratified (buoyancy frequency or Richardson number would do that)
+101695|q|["represents what type of compound simple-machine","represents which class of lever"]|a lever is not a compound machine, and as worded the choice Lever is also right
+101731|q|["types of gears, resemble","types of gears, which ones resemble"]|the sentence asks nothing as written
+101745|q|["represents what type of compound simple-machine","represents which class of lever"]|a lever is not a compound machine, and as worded the choice Lever is also right
+101821|q|["between its initial temperature and its ambient temperature","between its temperature and its ambient temperature"]|Newton's law of cooling uses the object's current temperature, not its initial one
+115856|q|["scattering of free energy by radiant free-standing electrons","scattering of radiant energy by free electrons"]|the Compton effect is radiation scattering off free electrons; there is no free energy scattered by radiant electrons
+115878|q|["discovering the 4th quantum number and the Zeeman effect for quantum spin","discovering the 4th quantum number and explaining the anomalous Zeeman effect with quantum spin"]|the Zeeman effect was discovered by Zeeman in 1896; spin only explained its anomalous form
+115889|q|["2 m/s","2 rad/s"]|angular speed is in rad/s, not m/s
+115910|q|["modes of vibration","degrees of freedom"]|equipartition shares energy among all degrees of freedom (translation, rotation, vibration), not only vibration modes
+115919|q|["between two interfaces of a continuous fluid","between two layers of a continuous fluid"]|an interface cannot lie between two interfaces; Kelvin-Helmholtz forms between layers in shear
+115928|q|["in any isothermal change?","in any isothermal change of an ideal gas?"]|ΔU = 0 is not true of every isothermal change (a phase change has ΔU ≠ 0)
+115951|q|["magnetostriction, when the metal from the cathode oscillates","electrostriction, when the material between the plates vibrates"]|capacitor hum is electrostrictive or piezoelectric, not magnetostriction, so X was also a false statement beside the keyed Y
+116193|q|["in 1932, predicted","in 1920, predicted"]|Rutherford predicted the neutron in 1920; 1932 is when Chadwick found it
+116255|q|["How far did the ball travel?","How far did the ball travel after leaving the ramp?"]|the whole trip is 40 m of ramp plus 40 m of floor (80 m); the key counts only the floor
+116271|a|2, 3, AND 4|statement 4 is also true: caesium iodide is a standard gamma-ray scintillator; statement 1 is false (Samuel Curran invented the counter)
+116420|q|["To two significant figures,","Taking the speed of sound as 330 m/s, to two significant figures,"]|no speed of sound is given; the usual 340 or 343 m/s gives 680 or 690 m, and the key's 660 m needs 330 m/s
+116478|q|["inside an infinitely conducting sphere","inside an infinitely long conducting cylinder"]|a sphere has no charge per unit length and the statement goes on to call it a cylinder
+116582|q|["do on the book?","do on the buzzer?"]|the thing pushed is the buzzer; there is no book
+116705|doubt||the accepted answers read 400 and 000 Pa separately (apparently 400,000 Pa split at the comma); 400 Pa alone is wrong, since the modulus is 4 × 10^5 Pa
+116822|q|["diatomic helium gas","diatomic gas"]|helium is monatomic (ratio 5/3); the key 7/5 is for a diatomic gas
+116871|q|["makes a 60° angle with a uniform magnetic field","has a normal that makes a 60° angle with a uniform magnetic field"]|a surface at 60° to the field gives B = 4.6 T; the key 8 T needs the 60° to be between the field and the normal
+116951|q|["with its antiparticle, or if","with its antiparticle, and if"]|CP symmetry is the two operations together, not either one alone
+116973|q|["is defined to be equal to, where","is defined to be equal to a^2/(Lλ), where"]|the formula is missing from the definition
+117058|q|["assuming the speed changed only once in the two hours","assuming the speed changed at a constant rate over two hours"]|a single change of speed gives no 15 mph per hour acceleration; the key assumes a steady change over two hours
+117086|q|["which of the following forces takes place?","which of the following forces keeps the ball moving in a circle?"]|gravity also acts on a ball swung on a string, so W was right too
+117225|q|["direction of the uniform magnetic field","strength of the uniform magnetic field"]|the cyclotron frequency qB/m does not depend on the field's direction either, so Z was also right beside X
+125438|q|["from current-day nuclear reactors","from most older nuclear reactors"]|Generation III+ reactors (AP1000, EPR) are now in service, so they are themselves current-day reactors
+125500|q|["particle's wave function is","particle's position function is"]|a wave function does not give a particle's position or velocity; the question treats 2cos(10πt) as the position
+125505|q|["a capacitor with resistance q","a capacitor with reactance q"]|a capacitor's opposition is reactance; a resistance q would give an impedance of q
+== SECOND
+102445|both|NEUTRINO
+102546|q|["hydrophobic group","hydrophilic group"]
+102624|rm|
+102659|q|["H20","H2O"]
+102681|q|["highest water pressure","highest vapor pressure"]
+102746|q|["the compound shown, which forms","the compound that forms"]
+102751|q|["The osmolarity of the solutions","The osmolarity of the ion in each solution"]
+102755|q|["CX3Y","CX2Y"]
+102756|drop|
+102815|q|["to react with hydrochloric acid","to give off a gas with hydrochloric acid"]
+102872|q|["2-propenol","propen-2-ol"]
+102914|q|["has the greatest bond angle","has the greatest minimum bond angle"]
+102933|q|["the 2s orbital interacts with the 2p-z orbital","the 2s orbital interacts less with the 2p-z orbital"]
+103100|q|["reactant quotient","reaction quotient"]
+103470|q|["change of in","change of cellular respiration in"]
+103806|q|["inert ion effect","inert pair effect"]
+103815|q|["to for phosphorus","to form phosphorus"]
+103821|q|["constant e4","constant e^4"]
+103884|drop|
+104260|both|LAW OF CONSERVATION OF MASS
+104310|q|["Which element has","Which metal has"]
+104404|q|["in centimeters","in inverse centimeters"]
+104447|q|["the anode of a battery is connected with the n-type region and the cathode","the positive terminal of a battery is connected with the n-type region and the negative terminal"]
+104595|both|BARIUM
+104597|both|WATER OF HYDRATION (HYDRATE)
+104615|both|NAPHTHALENE
+104631|both|HEAT (THERMAL ENERGY)
+104662|both|20 KILOJOULES PER MOLE
+105037|q|["The integrated rate law of","The rate of"]
+105042|q|["first noble gas synthesized in 1962","first noble gas to form a compound, synthesized in 1962"]
+105081|drop|
+105094|q|["would be the safest to touch after being left in the sun for one hour","would warm up the least after each gram absorbs the same amount of heat"]
+105147|both|C4H8, METHYLPROPENE (or C4H8, CYCLOBUTANE)
+105188|q|["more reactive to water than Potassium","a stronger reducing agent in water than Potassium"]
+105213|both|5 TIMES
+105215|a|DISTORTED OCTAHEDRAL
+105218|q|["will release the highest amount of energy","will require the highest amount of energy"]
+105326|q|["thiosulfate ion, which","thiosulfate ion drawn with only one double bond, which"]
+105438|drop|
+105819|q|["Also known as landfill gas and biogas, what is it?","What gas is the main component of landfill gas and biogas?"]
+105888|drop|
+106093|q|["pure silicon issued to make","pure silicon is used to make"]
+106159|q|["The hydrogen bond between oxygen and hydrogen in water","The covalent bond between oxygen and hydrogen in water"]
+106268|rm|
+106302|q|["British chemist","British physicist"]
+106501|drop|
+108468|q|["does not form binary compounds","does not form binary ionic compounds"]
+108616|both|-78 DEGREES
+108620|both|GYPSUM
+108703|q|["What is the heaviest stable isotope produced by the alpha process in","Which of these is a stable isotope produced in"]
+108777|q|["What element is most glass","Other than oxygen, what element is most glass"]
+108778|drop|
+108786|q|["plastic, sugar, and DNA","plastic, starch, and DNA"]
+108953|both|PROMETHIUM (as one of the two)
+109008|rm|
+109115|q|["to steel in minute quantities to create","to steel to create"]
+109226|both|CRITICAL TEMPERATURE
+109367|q|["NaOH (aq) Na^(+)(aq)","NaOH (aq) → Na^(+)(aq)"]
+109367|q|["CH3COOH^(-)(aq)","CH3COO^(-)(aq)"]
+109387|q|["is a good of electricity","is a good conductor of electricity"]
+109398|a|I, II, III and IV
+109630|q|["4. NO3","4. NO3^-"]
+109776|a|W
+109806|q|["can be detected when drilling for methane?","can be detected?"]
+109851|q|["2 HCl (aq)","2 HCl (g)"]
+109851|q|["aqueous HCl,","gaseous HCl,"]
+109920|q|["energy lost by a photon jumping","energy lost by an electron jumping"]
+109947|rm|
+110060|both|CARBOXYLIC ACID AND ALCOHOL (or CARBONYL AND ETHER)
+110065|q|["which of the following gases","which of the following elements"]
+110079|q|["type of liquid solution","type of liquid mixture"]
+111975|q|["In the original hydrogen bomb","In early hydrogen bombs"]
+112025|drop|
+112224|q|["of 1 gram of water per milliliter","of water in grams per milliliter"]
+112554|rm|
+112637|both|-336 J/K
+112703|a|Z
+112729|drop|
+112750|q|["A reaction in which a catalyst has been added","A reaction at equilibrium to which a catalyst has been added"]
+112772|q|["that of slope","that of soap"]
+112820|a|1. negative 2. positive 3. negative
+112839|a|1
+112904|q|["Which of the following elements","Which of the following compounds"]
+112927|drop|
+112995|q|["electrolyze aluminum salts, due","electrolyze aluminum salts failed, due"]
+113119|q|["plus RT ln K","plus RT ln Q"]
+113667|q|["following 6 cells","following 5 cells"]
+113817|drop|
+113862|q|["in which most synthetic diamonds are made","in which many synthetic diamonds are made"]
+113935|q|["1,000 times stronger","1 million times stronger"]
+114061|q|["1: NH4 2","1: NH4^+ 2"]
+114086|drop|
+114097|q|["is lethal to humans because it does what?","does which of the following when it contacts the human body?"]
+115837|q|["work on ideal gases","work on real gases"]
+115842|q|["does work on its surroundings","releases heat to its surroundings"]
+115934|q|["the exothermic reaction N2O4 → 2 NO2","an exothermic gas-phase reaction A → 2 B"]
+115996|drop|
+116103|q|["Find the equilibrium constant for this reaction.","Write the equilibrium constant expression for this reaction."]
+116118|q|["famous electrochemical named after him","famous electrochemical equation named after him"]
+116129|both|(NUCLEAR) BINDING ENERGY
+116485|a|1 AND 2
+116633|q|["atomic number (Z) versus neutron number (N)","neutron number (N) versus atomic number (Z)"]
+116661|q|["carbon has an atomic number of 12","carbon has an atomic number of 6"]
+116697|q|["is due to charge-transfer transitions","is due to d-d transitions"]
+116787|q|["in the orbital with","in the subshell with"]
+116895|q|["following 4 metals","following 4 elements"]
+117119|both|BUBBLE POINT CURVE (LIQUID CURVE, BOILING POINT CURVE)
+117143|q|["+ heat CO2 + H2","+ heat ⇌ CO2 + H2"]
+117262|drop|
+117283|rm|
+117299|drop|
+104266|q|["created the Hawaiian Islands","helped create the island of Hawaii"]
+105553|q|["Who discovered the solar energy?","Who built the first solar-powered engine?"]
+105724|q|["The growth rate is extremely short","The growth cycle is extremely short"]
+105744|q|["method of bioethanol production","method of biobutanol production"]
+105761|q|["following three choices","following four choices"]
+105774|drop|
+105796|q|["Renewable energy provides 19% of","Around 2010, renewable energy provided 19% of"]
+106223|q|["the founder of modern medicine","the father of English medicine"]
+106225|q|["are cut down annually","were cut down annually in the 1990s"]
+106249|q|["the formula for the area of a triangle","the formula for the area of a triangle from its three side lengths"]
+106332|rm|
+106380|q|["used in glassware","used in laboratory glassware"]
+106522|q|["more than 85%","more than 80%"]
+106535|q|["renewable energy sources?","renewable sources of electricity?"]
+108448|q|["accounts for almost all of the electricity","accounts for the largest part of the world's electricity"]
+108922|q|["produces more energy than","produces more of the world's electricity than"]
+109010|rm|
+109198|q|["What newly discovered form","What form"]
+109255|q|["Most solar panels have","In 2010, most solar panels had"]
+109260|q|["solar cells, storage batteries and a modified commercial hydrogen–air fuel cell to reach","solar cells and storage batteries to reach"]
+109436|q|["consume the least energy to those that consume the most","consume the least energy per person to those that consume the most"]
+109648|both|BOILING WATER REACTOR
+109708|a|2 and 3
+110975|rm|
+111495|q|["a 1 KW energy unit is","a 1 KW solar energy unit each month is"]
+111498|q|["annual car race","car race"]
+111549|both|KEROSENE (RP-1) AND LIQUID OXYGEN
+111556|q|["blown in to the nuclear reactors","blown in to gas-cooled nuclear reactors"]
+111904|q|["as a renewable energy source?","as a renewable source of electricity?"]
+111905|drop|
+112181|q|["an ailing victim of a traffic accident","an ailing patient with that of a traffic accident victim"]
+112863|q|["to US biomass energy production","to US biomass energy production in 2010"]
+113034|a|2 ONLY
+113529|q|["Automobiles account for what fraction of greenhouse emissions?","Transportation accounts for about what fraction of United States carbon dioxide emissions?"]
+113660|a|I, II, III, IV
+113695|q|["created the basic thoughts for nuclear energy","laid the groundwork for nuclear energy by discovering radioactivity"]
+114080|q|["to create a durable tire brand","to create durable rubber"]
+114119|q|["a mixture of hydrocarbons","a mixture of hydrogen and carbon monoxide"]
+114718|both|EUCLID, NEWTON
+114730|q|["technique of splicing foreign gene segments","technique of site-directed mutagenesis"]
+114730|q|["discovered that aniline dyes could kill disease-causing microorganisms without harming patient","work on immunity"]
+116321|drop|
+116642|drop|
+116677|a|1 AND 2
+116689|q|["it is not in use today","it is not in large-scale commercial use today"]
+116777|q|["currently in use","in widespread use"]
+117097|q|["Where is the world's biggest energy producer located?","Which of these countries is the biggest energy producer?"]
+125089|a|X
+97550|q|["globular clusters","galaxy clusters"]
+97551|q|["the age of the Earth was determined to be approximately 4.6 billion years","the Earth was shown to be more than 4 billion years old"]
+97746|q|["is unreactive to","reacts only weakly with"]
+97962|q|["strike a mirror near its edge","strike a lens near its edge"]
+97975|a|CARBON DIOXIDE
+99278|q|["Gregorian calendar","Chinese lunar calendar"]
+99317|q|["up to 3 or 4 miles in diameter","well over 4 miles in diameter"]
+99352|both|76 years
+99356|both|Triassic
+99384|q|["is released in a Type IA supernova that is not released in other Type I supernovae","shows strong spectral lines in a Type IA supernova but not in other Type I supernovae"]
+99397|q|["smallest moon","smallest major moon"]
+99433|q|["9.6","9.5"]
+99434|rm|
+99457|both|ELLIPTICAL (DWARF GALAXIES)
+99513|drop|
+100527|q|["What is the biggest star","Which of these is the biggest star"]
+100824|q|["at the North Pole","at the equator"]
+100960|both|DOPPLER EFFECT
+101203|q|["overall higher water levels in the Americas than in Asia","lower water levels in Asia than usual"]
+101328|drop|
+101472|q|["formed in the Big Band","formed in the Big Bang"]
+101530|drop|
+101682|rm|
+101732|both|Laniakea Supercluster
+101752|a|Intra-cloud Lightning
+101774|q|["The first nebula was","The first planetary nebula was"]
+101809|both|RED GIANT (HE 1523-0901)
+101854|drop|
+101861|q|["Earth's liquid water","Earth's liquid freshwater"]
+101859|q|["domal updrifts","domal uplifts"]
+101887|q|["in 1956","in 1965"]
+102009|q|["name of faults along","name of fractures along"]
+102022|q|["What is a crater called","What is a volcanic crater called"]
+102034|drop|
+102035|q|["S-waves traveling from the Earth's core","S-waves traveling toward the Earth's core"]
+102136|drop|
+102137|a|Z
+102152|q|["the mineral malachite","fibrous malachite"]
+102174|both|Phyllosilicates
+102252|drop|
+102295|q|["a warm mediterranean climate","a hot-summer mediterranean climate"]
+102342|q|["off the coast of the Philippines","east of the Philippines"]
+102469|drop|
+102491|q|[" that are near the end of their lifetimes",""]
+102550|a|X
+102553|q|["five moons of Uranus that have been discovered by observation from Earth","five major moons of Uranus"]
+102601|q|["the gap in the single ring of Saturn","the largest gap in the rings of Saturn"]
+102627|q|["does not have a magnetic field","is a planet that does not have its own magnetic field"]
+102639|q|["solid layers what,","solid layers called what,"]
+102686|q|["Which of the following rocks does","Which of the following does"]
+102727|q|["light up the night sky for 3 consecutive days","be visible in daylight for 23 days"]
+102862|q|["the half dome is Yosemite","the one that includes Half Dome in Yosemite"]
+102891|q|["their atmosphere is composed largely","their interior is composed largely"]
+102937|q|["As a subgiant begins","As a red giant begins"]
+103140|q|["narrow absorption lines","narrow emission lines"]
+103267|q|["Hydra is an example","R Hydrae is an example"]
+103835|q|["is not part of the Neogene Period","is part of the Paleogene Period"]
+104097|q|["exist in the Cenozoic Era","made up the Tertiary part of the Cenozoic Era"]
+105150|drop|
+105220|q|["Which igneous rock containing aluminum oxide","Which mineral made of aluminum oxide"]
+105231|drop|
+105259|q|["undergoes core collapse, fusing helium to carbon","undergoes core collapse"]
+105331|drop|
+105461|both|483 NANOMETERS
+105466|drop|
+105504|q|["minerals exist?","minerals were known in the 1990s?"]
+105554|q|["pushed upwards due to tectonic forces is","exposed over more than 100 square kilometers is"]
+105557|q|["With 26 in total, this constellation contains more confirmed exoplanets than any other constellation. Its brightest","This constellation's brightest"]
+105560|q|["Which extrusive igneous","Which intrusive igneous"]
+105587|q|["Which trade winds","Which prevailing winds"]
+105605|q|["when gas accumulates in the magma chamber","when very viscous lava piles up around its vent"]
+105611|both|RAYLEIGH WAVES
+105629|q|["1000°C to 2000°C","1000°C to 1200°C"]
+105650|q|["only 5,500 kilometers","only about 6,000 kilometers"]
+105693|drop|
+105717|both|Metamorphic
+105788|q|["73%","about 68%"]
+105826|drop|
+105885|a|X
+105904|drop|
+105924|q|["Nd-dune belts","Sand-dune belts"]
+105926|q|["Earth's total land area","the Northern Hemisphere's land area"]
+105928|q|["in 1909","in 1899"]
+105957|q|["about 2900 kilometers","about 660 kilometers"]
+105967|q|["younger areas known as hinges","younger rocks near their hinges"]
+105972|q|["younger than a hundred thousand","older than a hundred thousand"]
+105974|q|["highest diurnal tidal changes","highest tidal changes"]
+105986|q|["such as the Mid-Atlantic Ridge","such as those along the Mid-Atlantic Ridge"]
+105987|q|["206 Million years ago and ending 144 Million","201 Million years ago and ending 145 Million"]
+106020|q|["a super giant","a red super giant"]
+106025|drop|
+106031|drop|
+106474|q|["The ozone hole has been growing","The ozone hole grew"]
+106533|q|["from the planet as","from Jupiter as"]
+106730|both|PUMICE
+106755|a|X
+106808|q|["Meteorites that are small, black and glassy","Bodies formed by meteorite impacts that are small, black and glassy"]
+106909|q|["major rocks","minerals"]
+106963|q|["which means the","which marks the"]
+107043|q|["consume excess water droplets","consume excess water vapor"]
+107049|drop|
+107052|q|["a Viennese physician","a German physician"]
+107058|q|["type I comets are produced","type I tails are produced"]
+107062|q|["in the discovery of Uranus,","in the discovery of the rings of Uranus,"]
+107062|q|["as Uranus crossed in front of the star","as the rings of Uranus crossed in front of the star"]
+107091|q|["consuming excess water droplets","consuming excess water vapor"]
+107096|q|["the most intrusive igneous body","the largest intrusive igneous body"]
+107098|q|["above 10 million Kelvin","above 100 million Kelvin"]
+107101|q|["the gas that is emitted by the white dwarf expands through","the gas that settles on the white dwarf fuses through"]
+107130|q|["to a remote focal point, separate from the tube of the system","to a focal point outside the tube of the system"]
+107147|q|["formed directly after the helium flash","formed after the helium flash"]
+107150|q|["What planet of Jupiter","What moon of Jupiter"]
+107156|drop|
+107164|q|["Which of the following compounds are prevalent","Which of the following metal compounds are prevalent"]
+107219|q|["about 2.6 million solar masses","about 4 million solar masses"]
+107225|q|["a radio showhost","an astronomer, on a radio show"]
+107405|drop|
+107513|q|["probe recently landed","probe landed"]
+107516|q|["is planned to visit Pluto","was launched to visit Pluto"]
+107549|q|["2: plagioclase feldspar","2: calcium-rich plagioclase feldspar"]
+107555|q|["will bring them towards which region","occurs when they are in which region"]
+107595|q|["What gas are","What substance are"]
+107623|q|["What would the geothermal gradient be in","Would the geothermal gradient be steep or shallow in"]
+107849|q|["Which of the following minerals","Which of the following materials"]
+107989|q|["Which major body of water","Which major ocean"]
+108314|q|["Which minerals make up","Which elements make up"]
+108329|q|["pointing downwards","pointing downwind"]
+108535|drop|
+108611|q|["condense on a snowflake","freeze onto a snowflake"]
+108644|drop|
+108797|q|["the three satellites of Pluto","the three largest satellites of Pluto"]
+108806|both|RETROGRADE ORBIT
+108836|a|Y
+108843|q|["What is the primary mineral that is found in obsidian?","Which of the following is a mineral form of silica, the main component of obsidian?"]
+108852|drop|
+108892|drop|
+108917|q|["About 10 times as common","About 40 times as common"]
+108951|drop|
+108977|a|Y
+109002|drop|
+109035|q|["at the foci of","at one focus of"]
+109236|a|1, 2, and 3
+109271|both|30 AND 60 DEGREES
+109282|q|["that it is only","that its surface is only"]
+109321|q|["southwestern China","southeastern China"]
+109396|q|["III) granules Solar prominences","III) granules"]
+109434|a|Z
+109584|q|["at altitudes above 30 km","at altitudes of about 15 to 30 km"]
+109682|drop|
+109765|q|["What is a planned space telescope","What is the space telescope"]
+109852|q|["ten thousand square feet detector on the earth","100,000-gallon tank of cleaning fluid used as a solar neutrino detector"]
+109853|q|["10^-4 Joules","10^-12 Joules"]
+109917|a|I and IV
+109935|q|["This constellation, with only 3 stars, is the smallest,","This constellation is the smallest by area."]
+110114|q|["process that clouds go through","process that cold clouds go through"]
+110118|q|["in the Earth by mass","in the Earth's crust by mass"]
+110163|q|["Which of the following constellations is in the Crab Nebula?","The Crab Nebula is in which of the following constellations?"]
+110282|q|["at the end of which","during which"]
+110284|q|["element on earth?","element in the earth's crust?"]
+110293|q|["led to a more accurate model","led Johannes Kepler to a more accurate model"]
+110314|both|IRON
+110382|q|["How many centers are there","How many foci are there"]
+110642|q|["as seen from the naked eye?","as seen by the naked eye outside of a total solar eclipse?"]
+110678|drop|
+110693|q|["that connects the Large and Small Magellanic clouds","that trails from the Large and Small Magellanic clouds"]
+110980|q|["/ ASTRO Mult: Which of isotope is","Which isotope is"]
+110986|q|["/ ASTRO Mult: The moon reflects what percentage of light absorbed from the sun?","The moon reflects what percentage of the light it receives from the sun?"]
+111389|both|5 OCEANS; 7 CONTINENTS
+111390|drop|
+111393|rm|
+111418|q|["is NOT an element that is present","is NOT a major element that is present"]
+111422|both|INFILTRATES THE GROUND
+111425|q|["What is the SI unit of permeability","What is the common unit of permeability"]
+111453|both|30%
+111456|q|["The area of the water table","The area above the water table"]
+111484|q|["119 kilometers is","119 kilometers per hour is"]
+111506|a|SULFUR HEXAFLUORIDE
+111592|rm|
+111633|a|13 years
+111800|q|["what is the angle when","what is the larger angle formed when"]
+111849|q|["What pH is rain water?","What pH is typical of acid rain?"]
+111950|q|["porcelain place","porcelain plate"]
+111971|q|["would the apparent magnitude decrease","would the apparent brightness decrease"]
+112026|q|["a lowercase letter","a capital letter"]
+112073|q|["the set of the largest reflecting telescopes in the world","the pair of 10-meter reflecting telescopes that were once the largest in the world"]
+112082|q|["the two shepherd satellites","the two shepherd satellites of Saturn's F ring"]
+112093|q|["decreased by 17","decreased by a factor of 17"]
+112106|q|["What constellation is","What asterism is"]
+112174|both|Uranus
+112276|q|["following epochs","following periods"]
+112309|drop|
+112599|q|["large radioactive envelope","large radiative envelope"]
+112607|q|["to produce a beryllium atom and gamma radiation","to produce a beryllium atom"]
+112607|q|["gamma radiation is produced by both steps of the triple-alpha process","gamma radiation is produced by the triple-alpha process"]
+112629|q|["What weathering process","What process"]
+112736|q|["planned to be completed in Chile in 2020 will photograph","completed in Chile in 2025, will photograph"]
+112786|q|["MMK system","MKK system"]
+112798|drop|
+112822|q|["up to 160 greater","up to 160 times greater"]
+112846|drop|
+112897|drop|
+112929|q|["islands of Java and Indonesia","island of Java in Indonesia"]
+112929|drop|
+113043|q|["water-saturated dry sand","dry sand"]
+113096|q|["Black Hills, North Dakota","Black Hills, South Dakota"]
+113171|drop|
+113182|q|["every time Mercury passes perihelion","every other time Mercury passes perihelion"]
+113260|q|["forcing beta decay","forcing inverse beta decay"]
+113273|a|OXYCLINE
+113299|q|["separates the two hemispheres of Mars","runs along the equator of Mars"]
+113448|drop|
+113460|q|["What would be the amplitude of an earthquake with 10 000 times","What would be the magnitude of an earthquake with 10 000 times"]
+113460|q|["with an amplitude of 2.3","with a magnitude of 2.3"]
+113463|q|["possible amplitude of an aftershock","possible magnitude of an aftershock"]
+113472|q|["at this rate","at its present rate"]
+113488|drop|
+113669|q|["object's magnetic field","object's gravitational field"]
+113699|q|["Of what percent of the world's ocean contain glacier and polar ice caps?","What percent of the world's water is contained in glaciers and polar ice caps?"]
+113700|q|["Which planet other than","Which terrestrial planet other than"]
+113863|q|["what volcanic rock type","what major rock type"]
+113865|q|["type of name that is usually given to rock types that were formed near the Earth's crust","type of rock found exposed at the Earth's surface"]
+113868|q|[", or known as an \"earthquake,\"",""]
+113886|q|["contain relatively high concentrations of ultraviolet light","absorb most of the Sun's ultraviolet light"]
+113903|q|["innermost moon, Miranda","innermost major moon, Miranda"]
+113916|q|["displays distributaries","displays tributaries"]
+113928|q|["very widely","vary widely"]
+113941|q|["despite being located near","despite not being located near"]
+113942|q|["Santa Anna winds","Santa Ana winds"]
+113942|q|["common in the summer season","common in the fall season"]
+113959|q|["greatest apparent magnitude","brightest apparent magnitude"]
+114135|q|["The force of gravity between the sun and the star would increase","The force of gravity between the sun and the Earth would increase"]
+114135|q|["The force of gravity between the sun and the star would decrease","The force of gravity between the sun and the Earth would decrease"]
+114146|q|["the state of magma in the mantle","the circulation of hot rock in the mantle"]
+114149|q|["mantle's internal motion","outer core's internal motion"]
+114153|q|["the solid, upper mantle","the weak, ductile layer of the upper mantle"]
+114160|both|Nuvvuagittuq Greenstone Belt
+114164|a|Inverting them (seismic tomography)
+114175|q|["What contemporary in earth science","What principle in earth science"]
+114188|both|Pluton
+114200|q|["How long approximately did","Approximately how long ago did"]
+114201|q|["observing a supernova with the naked eye","observing the supernova of 1572 with the naked eye"]
+114207|both|Spiral, Elliptical, Lenticular, Irregular
+114209|drop|
+114217|q|["gravity prevents anything?","gravity prevents anything from escaping?"]
+114219|q|["planet's evolution","star's evolution"]
+114299|q|["strong helium lines at 615 nm","strong helium lines"]
+114399|both|ENHANCED FUJITA SCALE
+114406|both|10^32 Kelvin
+114438|q|["through the baking apart of the Earth","through the breaking apart of the Earth"]
+114438|drop|
+114507|q|["Earth is made up","Earth's surface is made up"]
+114583|q|["Who first introduced the idea","Who revived the idea"]
+114592|both|DRAGONFLY 44
+114617|a|X
+114620|drop|
+114633|a|FIRE (DISPERSION)
+114715|q|["difference in magnitude between","difference in energy released between"]
+114749|both|Carboniferous and Permian
+114791|drop|
+114803|both|I and IV
+114999|q|["flows from a parent stream into another river or lake","flows into a parent stream or a lake"]
+115048|q|["and the amount of rainfall rises","and the amount of rainfall rises in the Western Pacific"]
+115060|q|["is NOT something that you can use to identify a gem","is LEAST useful for identifying a gem"]
+115101|q|["type of pyroclastic flow","type of volcanic debris flow"]
+115115|q|["Upper-right to lower-right","Lower-right to upper-right"]
+115116|a|1 and 4
+115238|rm|
+115298|q|["the Holocene Period is divided","the Quaternary Period is divided"]
+115557|q|["melting of the heat of a mantle plume","melting of the head of a mantle plume"]
+115565|q|["possibly up to 60 lightyears in length","possibly up to 5 lightyears in length"]
+115656|q|["Type 1d","Type 1a"]
+115687|q|["from reacting flood height","from reaching flood height"]
+115732|q|["form most of the interstellar medium","fill most of the volume of the interstellar medium"]
+115786|q|["possibly up to 60 lightyears in length","possibly up to 5 lightyears in length"]
+115893|q|["present in Type 1a and Type II supernovas","present in Type 1a supernovas"]
+115896|q|["bench life surface","bench-like surface"]
+115954|drop|
+116146|q|["replaced other gymnosperms","replaced gymnosperms"]
+116163|q|["this kind of desert, and show the power","what kind of desert?"]
+116250|drop|
+116344|q|["in the triple alpha process, decaying into?","in the triple alpha process?"]
+116352|q|["decaying into 126 C","which forms carbon-12"]
+116355|both|ASTRONOMY
+116367|q|["are most abundant in","are characteristic of"]
+116390|drop|
+116403|q|["freshly charged with limestone","freshly charged with carbon dioxide"]
+116561|a|W
+116573|drop|
+116800|drop|
+116813|q|["a spherical achromatic corrector plate that reflects the light","an aspheric corrector plate and a secondary mirror that reflects the light"]
+116921|drop|
+117033|q|["Larger seamounts are called guyots","Flat-topped seamounts are called guyots"]
+117198|drop|
+117242|q|["micro vortices","suction vortices"]
+125486|q|["the lander impacted into","the impactor crashed into"]
+97597|q|["displacement from its initial point","displacement from a fixed point"]
+97625|q|["multi-valued","multivariable"]
+97710|q|["and B be normally distributed random variable","and B be an independent normally distributed random variable"]
+97972|q|["with a base radius of 4 is inscribed","with a base radius of 4 and a height greater than 5 is inscribed"]
+99618|q|["There are only nine regular polyhedra","There are only nine convex regular polyhedra"]
+99646|drop|
+99682|q|["what is the probability in a ratio of getting","what are the odds in favor of getting"]
+99702|q|["is a wallpaper group","can be a symmetry in a wallpaper group"]
+99753|q|["the area of a circle","the area of a circle with the same radius"]
+99809|q|["Which of the following the derivative","Which of the following has the derivative"]
+99836|drop|
+99910|q|["rolling a 1 on 3 die rolls","rolling a 1 on each of 3 die rolls"]
+99960|both|π/4
+99966|q|["with axis lengths of 5 and 3","with semi-axis lengths of 5 and 3"]
+99980|both|π/3
+100930|q|["can be colored so that","can be colored with a small fixed number of colors so that"]
+100931|q|["T is a subset of the power set of X","T is a subset of the power set of X that contains X and the empty set and is closed under unions and finite intersections"]
+100972|q|["sin(x)?","sin(x) on the interval [0, 2π]?"]
+101750|q|["the measure of the opposing angle", "the measure of the central angle on the same arc"]
+101899|q|["5 coins", "5 different coins"]
+101901|both|six-pointed star (hexagram)
+102023|q|["tan[arcsec(x)]", "tan[arcsec(x)] equal"]
+102079|q|["fourth-degree", "second-degree"]
+102194|q|["an angle θ", "an acute angle θ"]
+102605|q|["and is equidistant to the two point P", "and passes between, and is equidistant to, the two points P"]
+102615|q|["Frankie's", "Sid's"]
+102671|drop|
+102720|q|["If the statistic is less than", "If the p-value is less than"]
+102853|drop|
+102916|q|["integral of the gradient over", "integral of a vector field over"]
+103253|q|["2/3 and perimeter", "2/3 the perimeter"]
+104251|q|["statements is true", "statements gives the tightest bounds that must hold"]
+104349|q|["has the most polygon?", "has the most polygons meeting at each vertex?"]
+104367|q|["Among how many of the first positive integers are there", "What is the smallest integer n greater than 1 such that among the first n positive integers there are"]
+104396|q|["several trees in rows with", "several trees in rows, starting with a single tree, with"]
+105249|drop|
+105351|q|["A^(3n)", "A^(3^n)"]
+105367|q|["will be 1 standard deviation above", "will be more than 1 standard deviation above"]
+105418|q|["indeterminate integral", "indefinite integral"]
+105558|q|["any two sides", "two adjacent sides"]
+105578|q|["can fit into a single Y?", "have the same total area as a single Y?"]
+106219|q|["sum of all its divisors", "sum of all its proper divisors"]
+106705|q|["has side lengths of 3, 5, and √19", "has sides AB = 3, AC = 5, and BC = √19"]
+106819|q|["developed the time signatures seen at the beginning of each line in sheet music and also", "studied the ratios behind musical harmony and also"]
+107006|q|["by 2 resting on 1 bar", "by 2 dots resting on 1 bar"]
+107137|q|["-3x5 + 5x3", "-3x^5 + 5x^3"]
+107227|q|["The is the slope", "What is the slope"]
+107351|q|["using 2 numbers", "using 2 different numbers"]
+107387|a|1024
+107412|q|["How many distinct triangles can be made", "At most how many distinct triangles can be made"]
+107419|a|(x-1)/3 = -z, y = -2
+107601|q|["three numbers", "three positive integers"]
+107608|drop|
+107651|q|["A large brick is composed", "A large 2 by 2 by 3 brick is composed"]
+107717|q|["with identically shaped pieces", "with pieces"]
+107950|q|["complex equation", "complex number"]
+107957|q|["How many solutions", "How many real solutions"]
+108034|q|["contains all positive integers such that integer an is equal to an-1+an-2", "contains only positive integers such that integer a_n is equal to a_(n-1) + a_(n-2)"]
+108041|a|±i
+108060|q|["distinct sets", "distinct arrangements"]
+108379|q|["a circle circumscribed inside it and outside it", "a circle inscribed inside it and circumscribed outside it"]
+108399|a|1/5
+108970|both|√4.4
+109053|q|["assuming k is a subset of all integers", "assuming k is any integer"]
+109310|q|["In the geometric series, g_n,", "In the geometric series with positive terms, g_n,"]
+109498|q|["Find the area under the curve", "Find the net signed area under the curve"]
+110381|q|["what do we obtain?", "at what point do these lines meet?"]
+110381|q|["what is the ratio between the lines?", "in what ratio does that point divide each line?"]
+110957|q|["decimals", "terminating decimals"]
+110961|q|["eix", "e^(ix)"]
+110973|q|["definite integral", "indefinite integral"]
+111004|q|["What is the area?", "What is the area of the sector it forms?"]
+111585|q|["by the first 6 positive integers", "by each of the integers from 2 through 6"]
+111639|rm|
+111754|q|["of 3 years.", "of 3 years, and lifetimes are normally distributed."]
+111783|q|["A graph is planar if when it is drawn on paper, no two lines will cross", "A graph is planar only if, however it is drawn on paper, no two lines cross"]
+111836|q|["How many pairs", "How many ordered pairs"]
+111850|q|["followed by an alternating sequence of heads and tails", "followed by an alternating sequence of heads and tails, 50 flips in all"]
+111891|a|36
+111922|q|["If tan equals ¾, what does sin equal?", "If θ is acute and tan θ equals ¾, what does sin θ equal?"]
+111943|both|√3.2
+112063|q|["split into multiple slices", "split into one or more slices"]
+112089|q|["that is tangent to both circles", "that is a common external tangent to both circles"]
+112089|q|["the circle with radius N", "the circle with center N"]
+112090|q|["a circle circumscribed inside", "a circle inscribed inside"]
+112101|q|["into three pieces", "into three equal pieces"]
+112102|q|["into four pieces", "into four equal pieces"]
+112107|q|["is inscribed around an equilateral triangle", "is circumscribed around an equilateral triangle"]
+112116|q|["The sum of three numbers", "The sum of three positive integers"]
+112117|q|["tan (5pi) / 3", "tan (5pi / 3)"]
+112131|q|["from one of the marbles", "from one of the piles"]
+112140|q|["how many lengths can", "how many integer lengths can"]
+112326|q|["major axis 4 and minor axis 6", "major axis 6 and minor axis 4"]
+112352|q|["converges to phi^n", "has a ratio of consecutive terms that converges to phi"]
+112358|q|["If cos(theta)=√(1/3)", "If theta is acute and cos(theta)=√(1/3)"]
+112399|q|["number of 0's in n!", "number of trailing 0's in n!"]
+112401|q|["you bet 3^(-k) dollars", "you bet 3^(-k) dollars on heads at even odds"]
+112582|q|["if csc x = 5/3", "if x and y are acute angles, csc x = 5/3"]
+112837|a|1, 3, 4
+112883|q|["of x inverse of x", "of the inverse of f(x)"]
+113147|q|["where f(x) = 2,", "where f(3) = 2,"]
+113233|q|["is bisected into two parts by line segment ED", "is divided into two parts by line segment EF"]
+113233|q|["and D lies on side CD", "and F lies on side CD"]
+113282|a|8π/77
+113310|q|["Which of the following is the largest", "According to the twin prime conjecture, which of the following is the largest"]
+114269|q|["the area under of the curve", "the net signed area under the curve"]
+114479|q|["first 100 whole numbers", "first 100 positive whole numbers"]
+114717|q|["how many congruent pairs are there?", "how many pairs of congruent tangent segments share a vertex of the octagon?"]
+114727|q|[", and the altitude of point A to side BC is 12", ""]
+114819|q|["Find all values for the relative maximums", "Find all x-values of the relative maximums"]
+114998|q|["does the derivative of sin ln x equal 0?", "is the derivative of sin ln x closest to 0?"]
+114992|q|["In which of the following cases would", "If each polygon is as large as possible, in which of the following cases would"]
+115075|both|26
+115083|q|["always inversible", "always inversible on its range"]
+115123|both|56
+115235|q|["What is the maximum area", "What is the maximum rectangular area"]
+115314|q|["a spiral and a circle", "a spiral and a circle centered at its origin"]
+115463|q|["any even number can", "any even number greater than 2 can"]
+115592|q|["systematic difference set", "symmetric difference set"]
+115682|q|["systematic difference of Sets A and B", "symmetric difference of Sets A and B"]
+115860|q|["x^2-7x+12.", "x^2-7x+12 = 0."]
+114243|q|["all the possible factors of", "all the possible rational zeros of"]
+116269|a|2π feet (about 6.28 feet)
+117029|q|["A square with coordinates", "A rectangle with coordinates"]
+117174|q|["The right circular cone shown", "A right circular cone"]
+117252|q|["A right circular cone with a base radius of 4", "The largest right circular cone with a base radius of 4"]
+97583|q|["are formed in breeder reactors", "contain plutonium bred in reactors"]
+97759|a|FREQUENCY IS 10^15 Hz AND WAVELENGTH IS 226 nm
+97789|a|1 AND 2
+97826|q|["the neutralino, the supersymmetric massive partner of the neutrino, is", "the neutralino, a massive supersymmetric particle, is"]
+97842|q|["angular moment of this object to the nearest kilogram meter per second", "angular momentum of this object to the nearest kilogram meter squared per second"]
+97864|drop|
+97920|q|["Zero until a, then linearly increasing from a to 2a", "Zero until a, then increasing from a to 2a"]
+97980|rm|
+99016|both|Count Rumford (Benjamin Thompson)
+99586|q|["least likely to be reduced by a decrease", "least likely to be changed by a decrease"]
+100052|q|["in which one of the following units?", "in what unit?"]
+100133|q|["two objects may NOT occupy the same space at the same time", "two identical fermions may NOT occupy the same quantum state at the same time"]
+100148|q|["which of the following forces are NOT acting ball?", "which of the following forces is NOT acting on the ball in the ball's rotating frame of reference?"]
+100151|rm|
+100166|drop|
+100171|q|["rounded to the tenth", "rounded to the hundredth"]
+100201|q|["back together at x = 4 m", "back together at x = 0.1 m"]
+100202|q|["in eV/C", "in volts"]
+100202|a|2.5 V
+100329|q|["1626-1695", "1629-1695"]
+100355|q|["it can bear without slipping?", "it can bear at each wall without slipping?"]
+100356|q|["on Yor'Rectum", "on Yor'Ectum"]
+100376|q|["A ball is thrown horizontally", "A bullet is fired horizontally"]
+100376|drop|
+100384|a|Z
+100412|q|["the force that the bed exerts", "the friction force that the bed exerts"]
+100455|drop|
+100627|q|["are in a wave with a wavelength", "are in a photon with a wavelength"]
+100657|q|["with a nonzero, constant acceleration", "with a nonzero acceleration of constant magnitude"]
+100834|drop|
+100994|q|["with an initial velocity of 20.0 m/s", "with an initial upward velocity of 20.0 m/s"]
+101113|drop|
+101231|q|["will occur before spontaneous emission.", "will occur before spontaneous emission. What is this process called?"]
+101252|q|["earliest unit of dosage", "earliest international unit of radiation dosage"]
+101346|q|["negative of the work done by the system", "negative of the work done on the system"]
+101346|q|["The work done by the system is equal to the change in Helmholtz free energy", "The work done on the system is equal to the change in Helmholtz free energy"]
+101497|q|["of a massless object on a spring", "of an object on a massless spring"]
+101645|q|["is a type of which simple machine", "is which class of lever"]
+101672|q|["the measure of the stratification in a liquid", "the measure of the misalignment of the pressure and density gradients in a stratified fluid"]
+101695|q|["represents what type of compound simple-machine", "represents which class of lever"]
+101731|q|["types of gears, resemble two gears at a perpendicular to each with", "types of gears, which resemble two gears at a perpendicular to each other with"]
+101745|q|["represents what type of compound simple-machine", "represents which class of lever"]
+101821|q|["between its initial temperature and its ambient temperature", "between its temperature and its ambient temperature"]
+115856|q|["scattering of free energy by radiant free-standing electrons", "scattering of radiant energy by free electrons"]
+115878|q|["and the Zeeman effect for quantum spin", "and explaining the anomalous Zeeman effect"]
+115889|q|["2 m/s", "2 rad/s"]
+115910|q|["modes of vibration", "degrees of freedom"]
+115919|q|["between two interfaces of a continuous fluid", "between two layers of a continuous fluid"]
+115928|q|["in any isothermal change?", "in any isothermal change of an ideal gas?"]
+115951|q|["magnetostriction, when the metal from the cathode oscillates", "electrostriction, when the material between the plates vibrates"]
+116193|q|["in 1932, predicted", "in 1920, predicted"]
+116255|q|["How far did the ball travel?", "How far did the ball travel after leaving the ramp?"]
+116271|a|2, 3, AND 4
+116420|q|["To two significant figures, how fare away", "Taking the speed of sound as 330 m/s, to two significant figures, how far away"]
+116478|q|["inside an infinitely conducting sphere", "inside an infinitely long conducting cylinder"]
+116582|q|["do on the book?", "do on the buzzer?"]
+116705|both|400,000 Pa
+116822|q|["diatomic helium gas", "diatomic gas"]
+116871|q|["makes a 60° angle with a uniform magnetic field", "has a normal that makes a 60° angle with a uniform magnetic field"]
+116951|q|["with its antiparticle, or if", "with its antiparticle, and if"]
+116973|q|["is defined to be equal to, where", "is defined to be equal to a^2/(Lλ), where"]
+117058|q|["changed only once in the two hours", "changed at a constant rate over the two hours"]
+117086|q|["which of the following forces takes place?", "which of the following forces keeps the ball moving in a circle?"]
+117225|q|["direction of the uniform magnetic field", "strength of the uniform magnetic field"]
+125438|drop|
+125500|q|["particle's wave function is", "particle's position function is"]
+125505|q|["a capacitor with resistance q", "a capacitor with reactance q"]
+== APPLIED
+102546|q|["hydrophobic group","hydrophilic group"]
+102659|q|["H20","H2O"]
+102681|q|["highest water pressure","highest vapor pressure"]
+102746|q|["the compound shown, which forms","the compound that forms"]
+102755|q|["CX3Y","CX2Y"]
+102815|q|["to react with hydrochloric acid","to give off a gas with hydrochloric acid"]
+102872|q|["2-propenol","propen-2-ol"]
+103100|q|["reactant quotient","reaction quotient"]
+103470|q|["change of in","change of cellular respiration in"]
+103806|q|["inert ion effect","inert pair effect"]
+103815|q|["to for phosphorus","to form phosphorus"]
+103821|q|["constant e4","constant e^4"]
+104310|q|["Which element has","Which metal has"]
+104404|q|["in centimeters","in inverse centimeters"]
+104447|q|["the anode of a battery is connected with the n-type region and the cathode","the positive terminal of a battery is connected with the n-type region and the negative terminal"]
+105042|q|["first noble gas synthesized in 1962","first noble gas to form a compound, synthesized in 1962"]
+105094|q|["would be the safest to touch after being left in the sun for one hour","would warm up the least after each gram absorbs the same amount of heat"]
+105188|q|["more reactive to water than Potassium","a stronger reducing agent in water than Potassium"]
+105218|q|["will release the highest amount of energy","will require the highest amount of energy"]
+106093|q|["pure silicon issued to make","pure silicon is used to make"]
+106302|q|["British chemist","British physicist"]
+108468|q|["does not form binary compounds","does not form binary ionic compounds"]
+108777|q|["What element is most glass","Other than oxygen, what element is most glass"]
+108786|q|["plastic, sugar, and DNA","plastic, starch, and DNA"]
+109115|q|["to steel in minute quantities to create","to steel to create"]
+109367|q|["NaOH (aq) Na^(+)(aq)","NaOH (aq) → Na^(+)(aq)"]
+109367|q|["CH3COOH^(-)(aq)","CH3COO^(-)(aq)"]
+109387|q|["is a good of electricity","is a good conductor of electricity"]
+109630|q|["4. NO3","4. NO3^-"]
+109806|q|["can be detected when drilling for methane?","can be detected?"]
+109851|q|["2 HCl (aq)","2 HCl (g)"]
+109851|q|["aqueous HCl,","gaseous HCl,"]
+109920|q|["energy lost by a photon jumping","energy lost by an electron jumping"]
+110065|q|["which of the following gases","which of the following elements"]
+110079|q|["type of liquid solution","type of liquid mixture"]
+111975|q|["In the original hydrogen bomb","In early hydrogen bombs"]
+112224|q|["of 1 gram of water per milliliter","of water in grams per milliliter"]
+112750|q|["A reaction in which a catalyst has been added","A reaction at equilibrium to which a catalyst has been added"]
+112772|q|["that of slope","that of soap"]
+112904|q|["Which of the following elements","Which of the following compounds"]
+112995|q|["electrolyze aluminum salts, due","electrolyze aluminum salts failed, due"]
+113119|q|["plus RT ln K","plus RT ln Q"]
+113667|q|["following 6 cells","following 5 cells"]
+113862|q|["in which most synthetic diamonds are made","in which many synthetic diamonds are made"]
+114061|q|["1: NH4 2","1: NH4^+ 2"]
+114097|q|["is lethal to humans because it does what?","does which of the following when it contacts the human body?"]
+115837|q|["work on ideal gases","work on real gases"]
+116103|q|["Find the equilibrium constant for this reaction.","Write the equilibrium constant expression for this reaction."]
+116118|q|["famous electrochemical named after him","famous electrochemical equation named after him"]
+116633|q|["atomic number (Z) versus neutron number (N)","neutron number (N) versus atomic number (Z)"]
+116661|q|["carbon has an atomic number of 12","carbon has an atomic number of 6"]
+116697|q|["is due to charge-transfer transitions","is due to d-d transitions"]
+116787|q|["in the orbital with","in the subshell with"]
+116895|q|["following 4 metals","following 4 elements"]
+104266|q|["created the Hawaiian Islands","helped create the island of Hawaii"]
+105553|q|["Who discovered the solar energy?","Who built the first solar-powered engine?"]
+105724|q|["The growth rate is extremely short","The growth cycle is extremely short"]
+105744|q|["method of bioethanol production","method of biobutanol production"]
+105796|q|["Renewable energy provides 19% of","Around 2010, renewable energy provided 19% of"]
+106249|q|["the formula for the area of a triangle","the formula for the area of a triangle from its three side lengths"]
+106380|q|["used in glassware","used in laboratory glassware"]
+106522|q|["more than 85%","more than 80%"]
+106535|q|["renewable energy sources?","renewable sources of electricity?"]
+108448|q|["accounts for almost all of the electricity","accounts for the largest part of the world's electricity"]
+109198|q|["What newly discovered form","What form"]
+109255|q|["Most solar panels have","In 2010, most solar panels had"]
+109260|q|["solar cells, storage batteries and a modified commercial hydrogen–air fuel cell to reach","solar cells and storage batteries to reach"]
+109436|q|["consume the least energy to those that consume the most","consume the least energy per person to those that consume the most"]
+111495|q|["a 1 KW energy unit is","a 1 KW solar energy unit each month is"]
+111498|q|["annual car race","car race"]
+111556|q|["blown in to the nuclear reactors","blown in to gas-cooled nuclear reactors"]
+112181|q|["an ailing victim of a traffic accident","an ailing patient with that of a traffic accident victim"]
+112863|q|["to US biomass energy production","to US biomass energy production in 2010"]
+114080|q|["to create a durable tire brand","to create durable rubber"]
+114119|q|["a mixture of hydrocarbons","a mixture of hydrogen and carbon monoxide"]
+114730|q|["technique of splicing foreign gene segments","technique of site-directed mutagenesis"]
+114730|q|["discovered that aniline dyes could kill disease-causing microorganisms without harming patient","work on immunity"]
+100527|q|["What is the biggest star","Which of these is the biggest star"]
+102491|q|[" that are near the end of their lifetimes",""]
+102553|q|["five moons of Uranus that have been discovered by observation from Earth","five major moons of Uranus"]
+102601|q|["the gap in the single ring of Saturn","the largest gap in the rings of Saturn"]
+102639|q|["solid layers what,","solid layers called what,"]
+102686|q|["Which of the following rocks does","Which of the following does"]
+102727|q|["light up the night sky for 3 consecutive days","be visible in daylight for 23 days"]
+102862|q|["the half dome is Yosemite","the one that includes Half Dome in Yosemite"]
+102891|q|["their atmosphere is composed largely","their interior is composed largely"]
+102937|q|["As a subgiant begins","As a red giant begins"]
+103140|q|["narrow absorption lines","narrow emission lines"]
+103267|q|["Hydra is an example","R Hydrae is an example"]
+103835|q|["is not part of the Neogene Period","is part of the Paleogene Period"]
+104097|q|["exist in the Cenozoic Era","made up the Tertiary part of the Cenozoic Era"]
+105220|q|["Which igneous rock containing aluminum oxide","Which mineral made of aluminum oxide"]
+105259|q|["undergoes core collapse, fusing helium to carbon","undergoes core collapse"]
+106020|q|["a super giant","a red super giant"]
+106474|q|["The ozone hole has been growing","The ozone hole grew"]
+106533|q|["from the planet as","from Jupiter as"]
+106808|q|["Meteorites that are small, black and glassy","Bodies formed by meteorite impacts that are small, black and glassy"]
+106909|q|["major rocks","minerals"]
+106963|q|["which means the","which marks the"]
+107043|q|["consume excess water droplets","consume excess water vapor"]
+107052|q|["a Viennese physician","a German physician"]
+107058|q|["type I comets are produced","type I tails are produced"]
+107062|q|["in the discovery of Uranus,","in the discovery of the rings of Uranus,"]
+107062|q|["as Uranus crossed in front of the star","as the rings of Uranus crossed in front of the star"]
+107091|q|["consuming excess water droplets","consuming excess water vapor"]
+107096|q|["the most intrusive igneous body","the largest intrusive igneous body"]
+107098|q|["above 10 million Kelvin","above 100 million Kelvin"]
+107147|q|["formed directly after the helium flash","formed after the helium flash"]
+107150|q|["What planet of Jupiter","What moon of Jupiter"]
+108843|q|["What is the primary mineral that is found in obsidian?","Which of the following is a mineral form of silica, the main component of obsidian?"]
+109035|q|["at the foci of","at one focus of"]
+109282|q|["that it is only","that its surface is only"]
+109321|q|["southwestern China","southeastern China"]
+109584|q|["at altitudes above 30 km","at altitudes of about 15 to 30 km"]
+109765|q|["What is a planned space telescope","What is the space telescope"]
+109853|q|["10^-4 Joules","10^-12 Joules"]
+109935|q|["This constellation, with only 3 stars, is the smallest,","This constellation is the smallest by area."]
+102751|q|["The osmolarity of the solutions","The osmolarity of the ion in each solution"]
+102914|q|["has the greatest bond angle","has the greatest minimum bond angle"]
+102933|q|["the 2s orbital interacts with the 2p-z orbital","the 2s orbital interacts less with the 2p-z orbital"]
+105037|q|["The integrated rate law of","The rate of"]
+105326|q|["thiosulfate ion, which","thiosulfate ion drawn with only one double bond, which"]
+105819|q|["Also known as landfill gas and biogas, what is it?","What gas is the main component of landfill gas and biogas?"]
+106159|q|["The hydrogen bond between oxygen and hydrogen in water","The covalent bond between oxygen and hydrogen in water"]
+108703|q|["What is the heaviest stable isotope produced by the alpha process in","Which of these is a stable isotope produced in"]
+113935|q|["1,000 times stronger","1 million times stronger"]
+115842|q|["does work on its surroundings","releases heat to its surroundings"]
+115934|q|["the exothermic reaction N2O4 → 2 NO2","an exothermic gas-phase reaction A → 2 B"]
+117143|q|["+ heat CO2 + H2","+ heat ⇌ CO2 + H2"]
+105761|q|["following three choices","following four choices"]
+106223|q|["the founder of modern medicine","the father of English medicine"]
+106225|q|["are cut down annually","were cut down annually in the 1990s"]
+108922|q|["produces more energy than","produces more of the world's electricity than"]
+111904|q|["as a renewable energy source?","as a renewable source of electricity?"]
+113529|q|["Automobiles account for what fraction of greenhouse emissions?","Transportation accounts for about what fraction of United States carbon dioxide emissions?"]
+113695|q|["created the basic thoughts for nuclear energy","laid the groundwork for nuclear energy by discovering radioactivity"]
+99433|q|["9.6","9.5"]
+100824|q|["at the North Pole","at the equator"]
+101203|q|["overall higher water levels in the Americas than in Asia","lower water levels in Asia than usual"]
+102627|q|["does not have a magnetic field","is a planet that does not have its own magnetic field"]
+107101|q|["the gas that is emitted by the white dwarf expands through","the gas that settles on the white dwarf fuses through"]
+107130|q|["to a remote focal point, separate from the tube of the system","to a focal point outside the tube of the system"]
+108917|q|["About 10 times as common","About 40 times as common"]
+109396|q|["III) granules Solar prominences","III) granules"]
+109852|q|["ten thousand square feet detector on the earth","100,000-gallon tank of cleaning fluid used as a solar neutrino detector"]
+108953|q|["two of the four elements","two of the five elements"]
+102624|q|["always preserves stereochemistry?","is a one-step elimination whose leaving group and hydrogen usually sit anti-periplanar?"]
+106268|q|["Fermium","Francium"]
+109008|q|["Name one of the two elements with the most isotopes (the have 36 each).","What noble gas has the most stable isotopes?"]
+109947|q|["The word \"cyanide\" was taken out of this compound, which is today known as the Cyanide ion.","Cyanide takes its name from the dark blue pigment Prussian blue. What iron-containing ion makes up Prussian blue together with iron(III)?"]
+112554|q|["iron (II) iodide","lead (II) iodide"]
+112554|q|["iron (III) iodide","iron (II) iodide"]
+112554|q|["aluminum bromide","aluminum hydroxide"]
+117283|q|["Polyprotic acids have progressively weaker and weaker dissociations","Silver chloride is less soluble in salt water than in pure water"]
+106332|q|["Niels Bohr","Erwin Schrödinger"]
+109010|q|["was yearly wind energy production","was yearly wind energy production in the United States"]
+110975|q|["highest output efficiency","lowest output efficiency"]
+99434|q|["How much north does the Earth's magnetic north pole move per year?","At its fastest, in the early 2000s, about how far did the Earth's magnetic north pole move per year?"]
+102445|ac|NEUTRINO
+104260|ac|LAW OF CONSERVATION OF MASS
+104595|ac|BARIUM
+104597|ac|WATER OF HYDRATION (HYDRATE)
+104615|ac|NAPHTHALENE
+104631|ac|HEAT (THERMAL ENERGY)
+104662|ac|20 KILOJOULES PER MOLE
+105213|ac|5 TIMES
+105215|a|distorted octahedral
+108616|ac|-78 DEGREES
+108620|ac|GYPSUM
+109226|ac|CRITICAL TEMPERATURE
+109776|a|W
+112637|ac|-336 J/K
+112703|a|Z
+112820|a|1. negative 2. positive 3. negative
+112839|a|1
+116129|ac|(NUCLEAR) BINDING ENERGY
+116485|a|1 AND 2
+109648|ac|BOILING WATER REACTOR
+111549|ac|KEROSENE (RP-1) AND LIQUID OXYGEN
+113034|a|2 only
+113660|a|I, II, III, IV
+114718|ac|EUCLID, NEWTON
+100960|ac|DOPPLER EFFECT
+102550|a|X
+105461|ac|483 NANOMETERS
+106730|ac|PUMICE
+106755|a|X
+108806|ac|RETROGRADE ORBIT
+108836|a|Y
+108977|a|Y
+109236|a|1, 2, and 3
+109271|ac|30 AND 60 DEGREES
+109434|a|Z
+109917|a|I and IV
+109398|a|I, II, III and IV
+109708|a|2 and 3
+105147|ac|C4H8, METHYLPROPENE
+105147|ac|C4H8, CYCLOBUTANE
+110060|ac|CARBOXYLIC ACID AND ALCOHOL
+110060|ac|CARBONYL AND ETHER
+117119|ac|BUBBLE POINT CURVE
+117119|ac|LIQUIDUS
+117119|ac|BOILING POINT CURVE
+99457|ac|ELLIPTICAL
+99457|ac|DWARF
+108953|a|TECHNETIUM, PROMETHIUM, ASTATINE, NEPTUNIUM, AND/OR PLUTONIUM
+109008|rmac|CESIUM
+109008|rmac|caesium
+109947|a|FERROCYANIDE
+109010|a|Y
+99434|a|X
+101750|q|["the measure of the opposing angle","the measure of the central angle on the same arc"]
+101899|q|["5 coins","5 different coins"]
+102023|q|["tan[arcsec(x)]","tan[arcsec(x)] equal"]
+102079|q|["fourth-degree","second-degree"]
+102194|q|["an angle θ","an acute angle θ"]
+102605|q|["and is equidistant to the two point P","and passes between, and is equidistant to, the two points P"]
+102615|q|["Frankie's","Sid's"]
+102720|q|["If the statistic is less than","If the p-value is less than"]
+102916|q|["integral of the gradient over","integral of a vector field over"]
+103253|q|["2/3 and perimeter","2/3 the perimeter"]
+104251|q|["statements is true","statements gives the tightest bounds that must hold"]
+104349|q|["has the most polygon?","has the most polygons meeting at each vertex?"]
+104367|q|["Among how many of the first positive integers are there","What is the smallest integer n greater than 1 such that among the first n positive integers there are"]
+104396|q|["several trees in rows with","several trees in rows, starting with a single tree, with"]
+105351|q|["A^(3n)","A^(3^n)"]
+105418|q|["indeterminate integral","indefinite integral"]
+105558|q|["any two sides","two adjacent sides"]
+105578|q|["can fit into a single Y?","have the same total area as a single Y?"]
+106219|q|["sum of all its divisors","sum of all its proper divisors"]
+106705|q|["has side lengths of 3, 5, and √19","has sides AB = 3, AC = 5, and BC = √19"]
+106819|q|["developed the time signatures seen at the beginning of each line in sheet music and also","studied the ratios behind musical harmony and also"]
+107006|q|["by 2 resting on 1 bar","by 2 dots resting on 1 bar"]
+107137|q|["-3x5 + 5x3","-3x^5 + 5x^3"]
+107227|q|["The is the slope","What is the slope"]
+107412|q|["How many distinct triangles can be made","At most how many distinct triangles can be made"]
+107601|q|["three numbers","three positive integers"]
+107651|q|["A large brick is composed","A large 2 by 2 by 3 brick is composed"]
+107717|q|["with identically shaped pieces","with pieces"]
+107950|q|["complex equation","complex number"]
+107957|q|["How many solutions","How many real solutions"]
+108034|q|["contains all positive integers such that integer an is equal to an-1+an-2","contains only positive integers such that integer a_n is equal to a_(n-1) + a_(n-2)"]
+108060|q|["distinct sets","distinct arrangements"]
+108379|q|["a circle circumscribed inside it and outside it","a circle inscribed inside it and circumscribed outside it"]
+109053|q|["assuming k is a subset of all integers","assuming k is any integer"]
+109310|q|["In the geometric series, g_n,","In the geometric series with positive terms, g_n,"]
+109498|q|["Find the area under the curve","Find the net signed area under the curve"]
+110381|q|["what do we obtain?","at what point do these lines meet?"]
+110381|q|["what is the ratio between the lines?","in what ratio does that point divide each line?"]
+110961|q|["eix","e^(ix)"]
+110973|q|["definite integral","indefinite integral"]
+111004|q|["What is the area?","What is the area of the sector it forms?"]
+111585|q|["by the first 6 positive integers","by each of the integers from 2 through 6"]
+111754|q|["of 3 years.","of 3 years, and lifetimes are normally distributed."]
+111783|q|["A graph is planar if when it is drawn on paper, no two lines will cross","A graph is planar only if, however it is drawn on paper, no two lines cross"]
+111836|q|["How many pairs","How many ordered pairs"]
+111850|q|["followed by an alternating sequence of heads and tails","followed by an alternating sequence of heads and tails, 50 flips in all"]
+111922|q|["If tan equals ¾, what does sin equal?","If θ is acute and tan θ equals ¾, what does sin θ equal?"]
+112063|q|["split into multiple slices","split into one or more slices"]
+112089|q|["that is tangent to both circles","that is a common external tangent to both circles"]
+112089|q|["the circle with radius N","the circle with center N"]
+112090|q|["a circle circumscribed inside","a circle inscribed inside"]
+112101|q|["into three pieces","into three equal pieces"]
+112102|q|["into four pieces","into four equal pieces"]
+112107|q|["is inscribed around an equilateral triangle","is circumscribed around an equilateral triangle"]
+112116|q|["The sum of three numbers","The sum of three positive integers"]
+112117|q|["tan (5pi) / 3","tan (5pi / 3)"]
+112131|q|["from one of the marbles","from one of the piles"]
+112140|q|["how many lengths can","how many integer lengths can"]
+112326|q|["major axis 4 and minor axis 6","major axis 6 and minor axis 4"]
+112352|q|["converges to phi^n","has a ratio of consecutive terms that converges to phi"]
+112358|q|["If cos(theta)=√(1/3)","If theta is acute and cos(theta)=√(1/3)"]
+112399|q|["number of 0's in n!","number of trailing 0's in n!"]
+112401|q|["you bet 3^(-k) dollars","you bet 3^(-k) dollars on heads at even odds"]
+112582|q|["if csc x = 5/3","if x and y are acute angles, csc x = 5/3"]
+112883|q|["of x inverse of x","of the inverse of f(x)"]
+113147|q|["where f(x) = 2,","where f(3) = 2,"]
+113233|q|["is bisected into two parts by line segment ED","is divided into two parts by line segment EF"]
+113233|q|["and D lies on side CD","and F lies on side CD"]
+114269|q|["the area under of the curve","the net signed area under the curve"]
+114479|q|["first 100 whole numbers","first 100 positive whole numbers"]
+114727|q|[", and the altitude of point A to side BC is 12",""]
+114819|q|["Find all values for the relative maximums","Find all x-values of the relative maximums"]
+114998|q|["does the derivative of sin ln x equal 0?","is the derivative of sin ln x closest to 0?"]
+115235|q|["What is the maximum area","What is the maximum rectangular area"]
+115314|q|["a spiral and a circle","a spiral and a circle centered at its origin"]
+115463|q|["any even number can","any even number greater than 2 can"]
+115592|q|["systematic difference set","symmetric difference set"]
+115682|q|["systematic difference of Sets A and B","symmetric difference of Sets A and B"]
+115860|q|["x^2-7x+12.","x^2-7x+12 = 0."]
+114243|q|["all the possible factors of","all the possible rational zeros of"]
+117029|q|["A square with coordinates","A rectangle with coordinates"]
+117174|q|["The right circular cone shown","A right circular cone"]
+117252|q|["A right circular cone with a base radius of 4","The largest right circular cone with a base radius of 4"]
+97583|q|["are formed in breeder reactors","contain plutonium bred in reactors"]
+97826|q|["the neutralino, the supersymmetric massive partner of the neutrino, is","the neutralino, a massive supersymmetric particle, is"]
+97842|q|["angular moment of this object to the nearest kilogram meter per second","angular momentum of this object to the nearest kilogram meter squared per second"]
+99586|q|["least likely to be reduced by a decrease","least likely to be changed by a decrease"]
+100052|q|["in which one of the following units?","in what unit?"]
+100133|q|["two objects may NOT occupy the same space at the same time","two identical fermions may NOT occupy the same quantum state at the same time"]
+100171|q|["rounded to the tenth","rounded to the hundredth"]
+100201|q|["back together at x = 4 m","back together at x = 0.1 m"]
+100202|q|["in eV/C","in volts"]
+100329|q|["1626-1695","1629-1695"]
+100356|q|["on Yor'Rectum","on Yor'Ectum"]
+100376|q|["A ball is thrown horizontally","A bullet is fired horizontally"]
+100412|q|["the force that the bed exerts","the friction force that the bed exerts"]
+100627|q|["are in a wave with a wavelength","are in a photon with a wavelength"]
+100657|q|["with a nonzero, constant acceleration","with a nonzero acceleration of constant magnitude"]
+100994|q|["with an initial velocity of 20.0 m/s","with an initial upward velocity of 20.0 m/s"]
+101231|q|["will occur before spontaneous emission.","will occur before spontaneous emission. What is this process called?"]
+101252|q|["earliest unit of dosage","earliest international unit of radiation dosage"]
+101346|q|["negative of the work done by the system","negative of the work done on the system"]
+101346|q|["The work done by the system is equal to the change in Helmholtz free energy","The work done on the system is equal to the change in Helmholtz free energy"]
+101497|q|["of a massless object on a spring","of an object on a massless spring"]
+101645|q|["is a type of which simple machine","is which class of lever"]
+101695|q|["represents what type of compound simple-machine","represents which class of lever"]
+101731|q|["types of gears, resemble two gears at a perpendicular to each with","types of gears, which resemble two gears at a perpendicular to each other with"]
+101745|q|["represents what type of compound simple-machine","represents which class of lever"]
+101821|q|["between its initial temperature and its ambient temperature","between its temperature and its ambient temperature"]
+115856|q|["scattering of free energy by radiant free-standing electrons","scattering of radiant energy by free electrons"]
+115878|q|["and the Zeeman effect for quantum spin","and explaining the anomalous Zeeman effect"]
+115889|q|["2 m/s","2 rad/s"]
+115910|q|["modes of vibration","degrees of freedom"]
+115919|q|["between two interfaces of a continuous fluid","between two layers of a continuous fluid"]
+115928|q|["in any isothermal change?","in any isothermal change of an ideal gas?"]
+115951|q|["magnetostriction, when the metal from the cathode oscillates","electrostriction, when the material between the plates vibrates"]
+116193|q|["in 1932, predicted","in 1920, predicted"]
+116255|q|["How far did the ball travel?","How far did the ball travel after leaving the ramp?"]
+116420|q|["To two significant figures, how fare away","Taking the speed of sound as 330 m/s, to two significant figures, how far away"]
+116478|q|["inside an infinitely conducting sphere","inside an infinitely long conducting cylinder"]
+116582|q|["do on the book?","do on the buzzer?"]
+116822|q|["diatomic helium gas","diatomic gas"]
+116871|q|["makes a 60° angle with a uniform magnetic field","has a normal that makes a 60° angle with a uniform magnetic field"]
+116951|q|["with its antiparticle, or if","with its antiparticle, and if"]
+116973|q|["is defined to be equal to, where","is defined to be equal to a^2/(Lλ), where"]
+117058|q|["changed only once in the two hours","changed at a constant rate over the two hours"]
+117086|q|["which of the following forces takes place?","which of the following forces keeps the ball moving in a circle?"]
+117225|q|["direction of the uniform magnetic field","strength of the uniform magnetic field"]
+125500|q|["particle's wave function is","particle's position function is"]
+125505|q|["a capacitor with resistance q","a capacitor with reactance q"]
+105367|q|["will be 1 standard deviation above", "will be more than 1 standard deviation above"]
+107351|q|["using 2 numbers", "using 2 different numbers"]
+110957|q|["decimals", "terminating decimals"]
+113310|q|["Which of the following is the largest", "According to the twin prime conjecture, which of the following is the largest"]
+114717|q|["how many congruent pairs are there?", "how many pairs of congruent tangent segments share a vertex of the octagon?"]
+114992|q|["In which of the following cases would", "If each polygon is as large as possible, in which of the following cases would"]
+115083|q|["always inversible", "always inversible on its range"]
+97920|q|["Zero until a, then linearly increasing from a to 2a", "Zero until a, then increasing from a to 2a"]
+100148|q|["which of the following forces are NOT acting ball?", "which of the following forces is NOT acting on the ball in the ball's rotating frame of reference?"]
+100355|q|["it can bear without slipping?", "it can bear at each wall without slipping?"]
+101672|q|["the measure of the stratification in a liquid", "the measure of the misalignment of the pressure and density gradients in a stratified fluid"]
+108399|q|["the queen of hearts, spades, and clubs.","the queen of hearts, spades, and clubs, and that the other two are not queens."]
+111639|q|["AB=10, AC=12, and BD=15","AB=AD=12, AC=15, and BD=14.4"]
+97980|q|["At 50 degrees Celsius, water has a surface tension of approximately 10 millinewtons per meter. When the flow rate through a pipe is kept sufficiently low and turbulent, a stream of water is observed to separate into drops. To the nearest millimeter, what is the minimum diameter of these drops?","A liquid with the density of water has a surface tension of 10 millinewtons per meter. To the nearest millimeter, what is its capillary length, the length below which surface tension matters more than gravity?"]
+100151|q|["The object is at constant velocity.","The object is speeding up at a constant rate."]
+101901|ac|six-pointed star (hexagram)
+107387|a|1024
+107419|a|(x-1)/3 = -z, y = -2
+108041|a|±i
+108399|a|1/5
+108970|ac|√4.4
+111891|a|36
+111943|ac|√3.2
+112837|a|1, 3, 4
+113282|a|8π/77
+115075|ac|26
+97789|a|1 AND 2
+99016|ac|Count Rumford (Benjamin Thompson)
+100202|a|2.5 V
+116271|a|2, 3, AND 4
+116705|ac|400,000 Pa
+116269|a|2π feet (about 6.28 feet)
+97759|a|FREQUENCY IS 10^15 Hz AND WAVELENGTH IS 226 nm
+100384|a|Z
+116269|ac|6.28 feet
+97759|ac|10^15 Hz and 226 nm
+116689|q|["it is not in use today","it is not in large-scale commercial use today"]
+116777|q|["currently in use","in widespread use"]
+117097|q|["Where is the world's biggest energy producer located?","Which of these countries is the biggest energy producer?"]
+97550|q|["globular clusters","galaxy clusters"]
+97551|q|["the age of the Earth was determined to be approximately 4.6 billion years","the Earth was shown to be more than 4 billion years old"]
+97746|q|["is unreactive to","reacts only weakly with"]
+97962|q|["strike a mirror near its edge","strike a lens near its edge"]
+99278|q|["Gregorian calendar","Chinese lunar calendar"]
+99317|q|["up to 3 or 4 miles in diameter","well over 4 miles in diameter"]
+99384|q|["is released in a Type IA supernova that is not released in other Type I supernovae","shows strong spectral lines in a Type IA supernova but not in other Type I supernovae"]
+99397|q|["smallest moon","smallest major moon"]
+101472|q|["formed in the Big Band","formed in the Big Bang"]
+101774|q|["The first nebula was","The first planetary nebula was"]
+101861|q|["Earth's liquid water","Earth's liquid freshwater"]
+101859|q|["domal updrifts","domal uplifts"]
+101887|q|["in 1956","in 1965"]
+102009|q|["name of faults along","name of fractures along"]
+102022|q|["What is a crater called","What is a volcanic crater called"]
+102035|q|["S-waves traveling from the Earth's core","S-waves traveling toward the Earth's core"]
+102295|q|["a warm mediterranean climate","a hot-summer mediterranean climate"]
+102342|q|["off the coast of the Philippines","east of the Philippines"]
+105557|q|["With 26 in total, this constellation contains more confirmed exoplanets than any other constellation. Its brightest","This constellation's brightest"]
+105560|q|["Which extrusive igneous","Which intrusive igneous"]
+105587|q|["Which trade winds","Which prevailing winds"]
+105629|q|["1000°C to 2000°C","1000°C to 1200°C"]
+105650|q|["only 5,500 kilometers","only about 6,000 kilometers"]
+105788|q|["73%","about 68%"]
+105924|q|["Nd-dune belts","Sand-dune belts"]
+105928|q|["in 1909","in 1899"]
+105957|q|["about 2900 kilometers","about 660 kilometers"]
+105967|q|["younger areas known as hinges","younger rocks near their hinges"]
+105972|q|["younger than a hundred thousand","older than a hundred thousand"]
+105974|q|["highest diurnal tidal changes","highest tidal changes"]
+105986|q|["such as the Mid-Atlantic Ridge","such as those along the Mid-Atlantic Ridge"]
+105987|q|["206 Million years ago and ending 144 Million","201 Million years ago and ending 145 Million"]
+107164|q|["Which of the following compounds are prevalent","Which of the following metal compounds are prevalent"]
+107219|q|["about 2.6 million solar masses","about 4 million solar masses"]
+107225|q|["a radio showhost","an astronomer, on a radio show"]
+107513|q|["probe recently landed","probe landed"]
+107516|q|["is planned to visit Pluto","was launched to visit Pluto"]
+107549|q|["2: plagioclase feldspar","2: calcium-rich plagioclase feldspar"]
+107595|q|["What gas are","What substance are"]
+107623|q|["What would the geothermal gradient be in","Would the geothermal gradient be steep or shallow in"]
+107849|q|["Which of the following minerals","Which of the following materials"]
+107989|q|["Which major body of water","Which major ocean"]
+108314|q|["Which minerals make up","Which elements make up"]
+108329|q|["pointing downwards","pointing downwind"]
+108611|q|["condense on a snowflake","freeze onto a snowflake"]
+108797|q|["the three satellites of Pluto","the three largest satellites of Pluto"]
+110114|q|["process that clouds go through","process that cold clouds go through"]
+110163|q|["Which of the following constellations is in the Crab Nebula?","The Crab Nebula is in which of the following constellations?"]
+110282|q|["at the end of which","during which"]
+110284|q|["element on earth?","element in the earth's crust?"]
+110382|q|["How many centers are there","How many foci are there"]
+110642|q|["as seen from the naked eye?","as seen by the naked eye outside of a total solar eclipse?"]
+110693|q|["that connects the Large and Small Magellanic clouds","that trails from the Large and Small Magellanic clouds"]
+110986|q|["/ ASTRO Mult: The moon reflects what percentage of light absorbed from the sun?","The moon reflects what percentage of the light it receives from the sun?"]
+111418|q|["is NOT an element that is present","is NOT a major element that is present"]
+111425|q|["What is the SI unit of permeability","What is the common unit of permeability"]
+111456|q|["The area of the water table","The area above the water table"]
+111484|q|["119 kilometers is","119 kilometers per hour is"]
+111950|q|["porcelain place","porcelain plate"]
+111971|q|["would the apparent magnitude decrease","would the apparent brightness decrease"]
+112026|q|["a lowercase letter","a capital letter"]
+112073|q|["the set of the largest reflecting telescopes in the world","the pair of 10-meter reflecting telescopes that were once the largest in the world"]
+112082|q|["the two shepherd satellites","the two shepherd satellites of Saturn's F ring"]
+112093|q|["decreased by 17","decreased by a factor of 17"]
+112106|q|["What constellation is","What asterism is"]
+112276|q|["following epochs","following periods"]
+112599|q|["large radioactive envelope","large radiative envelope"]
+112607|q|["to produce a beryllium atom and gamma radiation","to produce a beryllium atom"]
+112607|q|["gamma radiation is produced by both steps of the triple-alpha process","gamma radiation is produced by the triple-alpha process"]
+112629|q|["What weathering process","What process"]
+112736|q|["planned to be completed in Chile in 2020 will photograph","completed in Chile in 2025, will photograph"]
+112786|q|["MMK system","MKK system"]
+112822|q|["up to 160 greater","up to 160 times greater"]
+112929|q|["islands of Java and Indonesia","island of Java in Indonesia"]
+113043|q|["water-saturated dry sand","dry sand"]
+113096|q|["Black Hills, North Dakota","Black Hills, South Dakota"]
+113182|q|["every time Mercury passes perihelion","every other time Mercury passes perihelion"]
+113260|q|["forcing beta decay","forcing inverse beta decay"]
+113299|q|["separates the two hemispheres of Mars","runs along the equator of Mars"]
+113460|q|["What would be the amplitude of an earthquake with 10 000 times","What would be the magnitude of an earthquake with 10 000 times"]
+113460|q|["with an amplitude of 2.3","with a magnitude of 2.3"]
+113463|q|["possible amplitude of an aftershock","possible magnitude of an aftershock"]
+113669|q|["object's magnetic field","object's gravitational field"]
+113699|q|["Of what percent of the world's ocean contain glacier and polar ice caps?","What percent of the world's water is contained in glaciers and polar ice caps?"]
+113700|q|["Which planet other than","Which terrestrial planet other than"]
+113863|q|["what volcanic rock type","what major rock type"]
+113868|q|[", or known as an \"earthquake,\"",""]
+113886|q|["contain relatively high concentrations of ultraviolet light","absorb most of the Sun's ultraviolet light"]
+113903|q|["innermost moon, Miranda","innermost major moon, Miranda"]
+113916|q|["displays distributaries","displays tributaries"]
+113928|q|["very widely","vary widely"]
+113941|q|["despite being located near","despite not being located near"]
+113942|q|["Santa Anna winds","Santa Ana winds"]
+113942|q|["common in the summer season","common in the fall season"]
+113959|q|["greatest apparent magnitude","brightest apparent magnitude"]
+114135|q|["The force of gravity between the sun and the star would increase","The force of gravity between the sun and the Earth would increase"]
+114135|q|["The force of gravity between the sun and the star would decrease","The force of gravity between the sun and the Earth would decrease"]
+114146|q|["the state of magma in the mantle","the circulation of hot rock in the mantle"]
+114149|q|["mantle's internal motion","outer core's internal motion"]
+114175|q|["What contemporary in earth science","What principle in earth science"]
+114200|q|["How long approximately did","Approximately how long ago did"]
+114201|q|["observing a supernova with the naked eye","observing the supernova of 1572 with the naked eye"]
+114217|q|["gravity prevents anything?","gravity prevents anything from escaping?"]
+114219|q|["planet's evolution","star's evolution"]
+114299|q|["strong helium lines at 615 nm","strong helium lines"]
+114438|q|["through the baking apart of the Earth","through the breaking apart of the Earth"]
+114507|q|["Earth is made up","Earth's surface is made up"]
+114583|q|["Who first introduced the idea","Who revived the idea"]
+114999|q|["flows from a parent stream into another river or lake","flows into a parent stream or a lake"]
+115048|q|["and the amount of rainfall rises","and the amount of rainfall rises in the Western Pacific"]
+115101|q|["type of pyroclastic flow","type of volcanic debris flow"]
+115298|q|["the Holocene Period is divided","the Quaternary Period is divided"]
+115557|q|["melting of the heat of a mantle plume","melting of the head of a mantle plume"]
+115565|q|["possibly up to 60 lightyears in length","possibly up to 5 lightyears in length"]
+115656|q|["Type 1d","Type 1a"]
+115687|q|["from reacting flood height","from reaching flood height"]
+115786|q|["possibly up to 60 lightyears in length","possibly up to 5 lightyears in length"]
+115896|q|["bench life surface","bench-like surface"]
+116146|q|["replaced other gymnosperms","replaced gymnosperms"]
+116163|q|["this kind of desert, and show the power","what kind of desert?"]
+116344|q|["in the triple alpha process, decaying into?","in the triple alpha process?"]
+116352|q|["decaying into 126 C","which forms carbon-12"]
+116367|q|["are most abundant in","are characteristic of"]
+116403|q|["freshly charged with limestone","freshly charged with carbon dioxide"]
+116813|q|["a spherical achromatic corrector plate that reflects the light","an aspheric corrector plate and a secondary mirror that reflects the light"]
+117033|q|["Larger seamounts are called guyots","Flat-topped seamounts are called guyots"]
+125486|q|["the lander impacted into","the impactor crashed into"]
+97625|q|["multi-valued","multivariable"]
+97710|q|["and B be normally distributed random variable","and B be an independent normally distributed random variable"]
+97972|q|["with a base radius of 4 is inscribed","with a base radius of 4 and a height greater than 5 is inscribed"]
+99682|q|["what is the probability in a ratio of getting","what are the odds in favor of getting"]
+99702|q|["is a wallpaper group","can be a symmetry in a wallpaper group"]
+99753|q|["the area of a circle","the area of a circle with the same radius"]
+99809|q|["Which of the following the derivative","Which of the following has the derivative"]
+99910|q|["rolling a 1 on 3 die rolls","rolling a 1 on each of 3 die rolls"]
+99966|q|["with axis lengths of 5 and 3","with semi-axis lengths of 5 and 3"]
+100930|q|["can be colored so that","can be colored with a small fixed number of colors so that"]
+100931|q|["T is a subset of the power set of X","T is a subset of the power set of X that contains X and the empty set and is closed under unions and finite intersections"]
+100972|q|["sin(x)?","sin(x) on the interval [0, 2π]?"]
+102152|q|["the mineral malachite","fibrous malachite"]
+105504|q|["minerals exist?","minerals were known in the 1990s?"]
+105554|q|["pushed upwards due to tectonic forces is","exposed over more than 100 square kilometers is"]
+105605|q|["when gas accumulates in the magma chamber","when very viscous lava piles up around its vent"]
+105926|q|["Earth's total land area","the Northern Hemisphere's land area"]
+107555|q|["will bring them towards which region","occurs when they are in which region"]
+110118|q|["in the Earth by mass","in the Earth's crust by mass"]
+110293|q|["led to a more accurate model","led Johannes Kepler to a more accurate model"]
+110980|q|["/ ASTRO Mult: Which of isotope is","Which isotope is"]
+111800|q|["what is the angle when","what is the larger angle formed when"]
+111849|q|["What pH is rain water?","What pH is typical of acid rain?"]
+113472|q|["at this rate","at its present rate"]
+113865|q|["type of name that is usually given to rock types that were formed near the Earth's crust","type of rock found exposed at the Earth's surface"]
+114153|q|["the solid, upper mantle","the weak, ductile layer of the upper mantle"]
+114715|q|["difference in magnitude between","difference in energy released between"]
+115060|q|["is NOT something that you can use to identify a gem","is LEAST useful for identifying a gem"]
+115115|q|["Upper-right to lower-right","Lower-right to upper-right"]
+115732|q|["form most of the interstellar medium","fill most of the volume of the interstellar medium"]
+115893|q|["present in Type 1a and Type II supernovas","present in Type 1a supernovas"]
+117242|q|["micro vortices","suction vortices"]
+97597|q|["displacement from its initial point","displacement from a fixed point"]
+99618|q|["There are only nine regular polyhedra","There are only nine convex regular polyhedra"]
+101682|q|["Mars and Jupiter","Jupiter and Saturn"]
+111393|q|["How many parts are there for the outer structure of the Earth","By chemical composition, how many main layers does the Earth have?"]
+111592|q|["What is the LC-50 maximum concentration for diazinon?","Which of these is closest to the 96-hour LC-50 of diazinon for rainbow trout?"]
+115238|q|["Thallium","Technetium"]
+116677|a|1 and 2
+97975|a|Carbon dioxide
+99352|ac|76 years
+99356|ac|Triassic
+101732|ac|Laniakea Supercluster
+101752|a|Intra-cloud lightning
+102137|a|Z
+102174|ac|Phyllosilicates
+105611|ac|RAYLEIGH WAVES
+105717|ac|Metamorphic
+105885|a|X
+110314|ac|IRON
+111389|ac|5 OCEANS; 7 CONTINENTS
+111422|ac|INFILTRATES THE GROUND
+111633|a|13 years
+112174|ac|Uranus
+114160|ac|Nuvvuagittuq Greenstone Belt
+114188|ac|Pluton
+114207|ac|Spiral, Elliptical, Lenticular, Irregular
+114399|ac|ENHANCED FUJITA SCALE
+114406|ac|10^32 Kelvin
+114592|ac|DRAGONFLY 44
+114617|a|X
+114749|ac|Carboniferous and Permian
+115116|a|1 and 4
+116355|ac|ASTRONOMY
+116561|a|W
+99960|ac|π/4
+99980|ac|π/3
+125089|a|X
+111506|a|SULFUR HEXAFLUORIDE
+113273|a|OXYCLINE
+114164|a|Inverting them (seismic tomography)
+114633|a|FIRE (DISPERSION)
+101809|ac|RED GIANT
+111453|a|30%
+114803|a|I and IV
+114164|ac|Seismic tomography
+114164|ac|Inversion
+114633|ac|FIRE
+114633|ac|DISPERSION
+114633|ac|PLAY OF COLOR

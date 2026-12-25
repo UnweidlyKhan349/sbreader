@@ -1,0 +1,133 @@
+name: Phones
+
+# The site used by touch in real phone browsers: Mobile Safari in Apple's
+# iOS Simulator and Chrome on an Android emulator (tests/phones/run.js), and
+# the browser tests in WebKit, Safari's engine, on a Mac. Slower than CI, so
+# it runs only when the phone tests change or when started by hand (Actions
+# -> Phones -> Run workflow). "[android]" or "[apple]" in the commit message
+# runs that half alone, "[iphone]" only the iPhones. It isn't part of CI and never holds up a deploy.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tests/phones/**'
+      - '.github/workflows/phones.yml'
+
+jobs:
+  iphone:
+    if: ${{ !contains(github.event.head_commit.message, '[android]') }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: 'iPhone, iOS 26', on: macos-26, xcode: '26.2', ios: '26.2', device: 'iPhone 17' }
+          - { name: 'small iPhone, iOS 18', on: macos-15-intel, xcode: '16.4', ios: '18.5', device: 'iPhone SE (3rd generation)' }
+          # Before 16.4 Safari couldn't read a regex lookbehind.
+          - { name: 'old iPhone, iOS 16.2', on: macos-15, xcode: '16.4', ios: '16.2', device: 'iPhone 8', download: true }
+          - { name: 'old iPhone, iOS 15.5', on: macos-15, xcode: '16.4', ios: '15.5', device: 'iPhone 8', download: true }
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.on }}
+    timeout-minutes: 75
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_${{ matrix.xcode }}.app/Contents/Developer
+      SB_IOS: ${{ matrix.ios }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-save playwright@1.63.0 peer@1.0.2 && npx playwright install chromium
+      - name: Get the old iOS
+        if: matrix.download
+        run: sudo xcodes runtimes install "iOS ${{ matrix.ios }}" || xcodebuild -downloadPlatform iOS -buildVersion ${{ matrix.ios }}
+      - name: Start the iPhone
+        run: |
+          defaults write com.apple.iphonesimulator ConnectHardwareKeyboard -bool false
+          xcrun simctl list runtimes
+          runtime=$(xcrun simctl list runtimes -j | jq -r '.runtimes[] | select(.isAvailable and (.version | startswith("${{ matrix.ios }}")) and (.identifier | contains("iOS"))) | .identifier' | head -1)
+          type=$(xcrun simctl list devicetypes -j | jq -r '.devicetypes[] | select(.name == "${{ matrix.device }}") | .identifier')
+          udid=$(xcrun simctl create sbreader "$type" "$runtime")
+          echo "SB_UDID=$udid" >> "$GITHUB_ENV"
+          xcrun simctl boot "$udid"
+          open -a "$DEVELOPER_DIR/Applications/Simulator.app"
+          xcrun simctl bootstatus "$udid"
+      - name: Look at the site on it
+        run: node tests/phones/look.js --shots shots
+      - name: Get Appium, which touches the simulator's screen
+        # (Appium's app doesn't start on the old ones)
+        if: always() && !matrix.download
+        run: npm install -g appium@4.1.0 && appium driver install xcuitest@13.13.0
+      - name: Use the site on it
+        if: always() && !matrix.download
+        run: mkdir -p shots && SB_APPIUM_LOG=shots/appium.log node tests/phones/run.js iphone --shots shots
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: iphone-${{ matrix.ios }}
+          path: shots
+
+  android:
+    if: ${{ !contains(github.event.head_commit.message, '[apple]') && !contains(github.event.head_commit.message, '[iphone]') }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { api: 35, target: google_apis, profile: pixel_7 }
+          - { api: 33, target: google_apis, profile: pixel_4a }
+    name: Android ${{ matrix.api }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save playwright@1.63.0 peer@1.0.2 && npx playwright install --with-deps chromium
+      - name: Let the emulator use KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: ${{ matrix.target }}
+          arch: x86_64
+          profile: ${{ matrix.profile }}
+          cores: 4
+          ram-size: 4096M
+          disable-animations: false
+          script: |
+            adb shell settings put secure show_ime_with_hard_keyboard 1
+            node tests/phones/run.js android --shots shots
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: android-${{ matrix.api }}
+          path: shots
+
+  safari:
+    if: ${{ !contains(github.event.head_commit.message, '[android]') && !contains(github.event.head_commit.message, '[iphone]') }}
+    name: Safari and WebKit on a Mac
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save playwright@1.63.0 peer@1.0.2 && npx playwright install chromium webkit
+      - name: Safari itself
+        if: always()
+        run: sudo safaridriver --enable && node tests/phones/run.js safari --shots shots
+      - name: WebKit with an iPhone's screen
+        if: always()
+        run: node tests/phones/run.js webkit --shots shots
+      - name: The browser tests in WebKit
+        if: always()
+        run: SB_E2E_BROWSER=webkit npm run test:e2e
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: safari
+          path: shots

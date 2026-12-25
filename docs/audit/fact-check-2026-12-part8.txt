@@ -1,0 +1,1131 @@
+# Fact check of the whole bank (docs/audit/HANDOFF.md, "The fact check"). Part 8: chunks 224 225 226 227 228 229 232 233 234 235 236 237 238 239 240 241 242 243 244 245 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 264 270. Same form as part 1.
+== READER
+102078|doubt||With P V = 2nRT, isothermal pressure does change twice as fast at the same n, T and V (choice 2); choices 1 and 3 need Cv held fixed while Cp - Cv doubles, which the question does not say
+102115|rm||Angular momentum needs a reference point and the masses, neither given; your frame involves the stars' masses and Rigel's frame yours, so all four cannot be equal
+102162|q|["hadrons and leptons","quarks and leptons"]|hadrons include mesons, which are bosons, so hadrons and leptons are not all fermions
+102192|q|["Which particle accelerator is","Which particle accelerator laboratory is"]|CERN, the key, is a laboratory and not an accelerator
+102320|doubt||The Standard Model treats neutrinos as massless, and the flavour neutrinos have no definite mass; which mass state is heaviest is not known
+102343|q|["other fissile materials","fertile materials"]|plutonium is bred from fertile uranium-238, not by bombarding fissile material
+102429|q|["with mass 6kg","with mass 6kg that is at rest"]|the second object's velocity is not given; the key 25 J needs it at rest
+102438|q|[", after observing canal rays",""]|Rutherford named the proton after nuclear transmutation experiments, not after observing canal rays
+102510|q|["constant current of 6V","constant voltage of 6V"]|volts measure voltage, not current
+102551|q|["on earth's surface","on a planet's surface"]|a 1 m pendulum at 10 Hz means g is about 3900 m/s^2, impossible on Earth
+102570|rm||The Hall effect occurs with electron conduction as well as hole conduction, so there is no single process to name
+102631|a|W|In a loop of C1, R and C2 charge obeys dQ1/dt = -Q1/(RC1) + Q2/(RC2), exactly A ⇌ B; parallel capacitors joined to a resistor equalize with no resistance and do not form this equilibrium
+102644|q|["confinement time and temperature","plasma density and confinement time"]|the Lawson criterion is a minimum on the product of density and confinement time
+102680|a|28 m/s|v = sqrt(2*10*40) = 28.3, and the question asks for the nearest integer
+102691|doubt||Statement 2 (only a cone can turn while rolling) is false, since a tilted disk or torus also turns; statement 1 (every point moves at radius times angular velocity) is false as written
+102697|rm||A loop carrying a steady current with a steady field emits no electromagnetic radiation in any direction
+102725|doubt||Statement III can be true: a Reynolds number below one is possible at high speed if the fluid is very viscous or the channel very small
+102735|doubt||A mirror perpendicular to the motion sends light along the motion, mixing in length contraction; the light-clock measurement of time dilation uses a mirror parallel to the motion (W)
+102850|doubt||Statement 3 looks true: negative thermal expansion is described by the same equations with a negative coefficient
+102871|doubt||The usual term for the speed at which materials fall through a fluid is terminal (or settling) velocity, which the key does not accept
+103130|q|["electrons or positrons","electrons"]|in the Sokolov-Ternov effect positrons polarize with spin along the field, not opposite to it
+103901|q|["if its mass is doubled","if its mass is doubled while its angular momentum stays the same"]|without a conserved quantity the angular velocity need not change at all
+104961|doubt||Elastic and inelastic collisions can both change the objects' directions and individual kinetic energies, so the words do not pick out elastic
+105204|q|["for his discovery of radiation","for his discovery of radioactivity"]|Becquerel discovered radioactivity, not radiation
+105226|doubt||A nuclear reaction cannot turn 20 kg of pure hydrogen into only 15 kg of helium; hydrogen fusion loses under 1 percent of the mass
+105232|q|["with a force of 0.5 newtons for 3 meters","with a force of 0.5 newtons at 3 meters from the pivot"]|torque needs a lever arm; a force applied for 3 meters describes work
+105312|doubt||Albert Ghiorso also co-discovered curium, einsteinium and fermium, so Seaborg is not the only right answer
+105355|q|["the size of a rhenium nucleus","the mass of a rhenium nucleus"]|the top quark's mass is about that of a rhenium nucleus; its size is not
+105377|q|["What free subatomic particle","What unstable free subatomic particle"]|free protons and electrons are stable, so the neutron is the longest lived only among unstable particles
+105451|doubt||Hawking's black-body radiation in quanta is described by Planck's law as much as by the Stefan-Boltzmann law
+105454|q|["the opposite of electron capture","an alternative to electron capture"]|positron emission is not the opposite of electron capture; both turn a proton into a neutron
+105730|doubt||Lattice vibrations do not stop or stop mattering in a superconductor (they pair the electrons in BCS theory), and no choice states the right explanation
+105863|q|["is energy completely conserved","is kinetic energy completely conserved"]|total energy is conserved in every collision
+106089|q|["distance is 0.4 m","wavelength is 0.4 m"]|a bare distance does not give the wave speed
+106370|doubt||Rutherford (choice Y) proposed the planetary model in 1911, before Bohr
+106489|q|["is a standard for","was long a standard for"]|since 2019 the kelvin is defined by the Boltzmann constant, not the triple point of water
+106614|doubt||Used fuel's radioactivity falls by far more than 80 percent in its first year (about 98 percent or more from discharge)
+106616|q|["density of a body","density of a black hole"]|the radius goes as one over the square root of density only for a black hole's mean density
+106617|q|["and all of the light is reflected","and all of the light just begins to be reflected"]|total reflection at pi/6 fixes the indices only if pi/6 is the critical angle
+106626|q|["and a rocket with an initial total mass that is 99% fuel","and a rocket with the same initial total mass that is 99% fuel"]|the kinetic energy ratio needs the two initial masses to be equal
+106636|doubt||Unipolar (choice Y) is another name for homopolar, so two choices can be right
+106650|a|125μ0/(26√26) TESLA|on the axis B = μ0 N I R^2 / (2 (R^2+z^2)^(3/2)) with R = 1 m, z = 5 m, N I = 250; μ0 is only the far-field dipole approximation
+106690|q|["for the ball to travel 20 m/s","for the ball to reach a speed of 20 m/s"]|a distance cannot be travelled in m/s
+106741|q|["the motion of a sliding object","the motion of a resting object"]|static friction does not act on a sliding object
+106752|q|["When atoms are cooled to ultracold temperatures, they begin to behave as bosons, all inhabiting the same quantum state.","When atoms that are bosons are cooled to ultracold temperatures, they begin to inhabit the same quantum state."]|cooling does not turn atoms into bosons
+106818|q|["second longest mean lifetime of any subatomic particle","second longest mean lifetime of any unstable subatomic particle"]|electrons and protons are stable, so the muon is second only among unstable particles
+106950|q|["in m/s, on","in m/s^2, on"]|acceleration is measured in m/s^2, not m/s
+107196|a|POWER|the rate of using electrical energy is power; the watt is only its unit
+107315|doubt||Clausius (1850) also built the second law from Carnot's theory and is the usual answer; Kelvin alone is keyed
+107318|doubt||electric motors (motor effect) transform electrical into mechanical energy at least as much as the piezoelectric effect; the question does not single one out
+107448|q|["what is the same for a conceptual surface","what is the name for a conceptual surface"]|as written it asks which quantity is the same (the potential), not the name of the surface
+107835|doubt||peak daylight sensitivity is about 555 nm, usually called green or yellow-green, not plain yellow
+108062|a|Y|a wave of wavelength L has its third harmonic at three times the frequency, so wavelength L/3; 2/3 L would need L to be a string's length
+108376|a|microwatts per square centimeter|UV intensity is normally measured in uW/cm^2 (or W/m^2); the Finsen unit is obscure and rarely used
+108391|doubt||no specific heat is given; 900 J/kgK gives 247.5 s (4:08) but the usual 897 J/kgK gives 246.7 s (4:07)
+108441|doubt||algal blooms are mainly caused by nutrients, not convection currents; X (hot water heating as natural convection) is also a textbook example
+108456|a|√k / 7 rad/s|angular frequency sqrt(k/49) is in radians per second, not hertz
+108670|q|["From Milligan's experiment, what SI unit was derived?","Millikan's experiment measured a quantity in what SI unit?"]|the experimenter is Millikan, and no SI unit was derived from the experiment; it measured the electron's charge
+108713|a|PHOTON, GLUON, W BOSON, Z BOSON|the Standard Model's gauge bosons are these four; the graviton is hypothetical and not among them
+108976|a|LEVER, WHEEL AND AXLE, WHEEL AND AXLE, INCLINED PLANE, LEVER|a reel is a wheel and axle, not a pulley
+108999|q|["-36","-35"]|the Planck length is about 1.6 x 10^-35 m, so no choice is right as written
+109011|q|["with a length of 4 meters","with a base of 4 meters"]|an inclined plane's length is its slope, which would give 4/3; the keyed 5/3 needs 4 m to be the base
+109466|doubt||coherence needs the same frequency as well as a fixed phase relation, so phase is not the sole variable that must match
+109481|doubt||helium, from alpha decay, is also a gaseous element naturally produced by uranium and thorium, not only radon
+109539|q|["is being proposed for use","was proposed for use"]|the 2011 proposal is long past
+109592|q|["electrons of 5 eV","electrons of 54 eV"]|the Davisson-Germer experiment used 54 eV electrons
+109616|q|["now obsolete device","device"]|cyclotrons are not obsolete; many are in use for research, isotope production and proton therapy
+109700|doubt||no free neutrons are emitted; 4 counts only those inside the two alpha particles, while the nucleus loses 6 neutrons in all
+109722|doubt||statement 2 is false (the anomalous Zeeman effect depends on spin) yet the key counts it; statement 3 is arguably true
+109760|doubt||the CMS experiment fits the description just as well as ATLAS
+109884|q|["a frictionless ramp","a ramp, rolling without slipping,"]|on a frictionless ramp nothing rolls and all four arrive together, so the keyed order needs rolling
+110305|a|WATT|luminosity is power radiated, measured in watts; the candela is the unit of luminous intensity
+110341|a|Isothermal expansion, Adiabatic expansion, Isothermal compression, Adiabatic compression|the Carnot cycle alternates in this order; the keyed order puts adiabatic compression right after isothermal expansion
+110400|doubt||Faraday's law itself has no cross product of magnetic field and velocity (that is the Lorentz force in motional emf), and the question does not say which form it means
+110880|q|["when the length of the string is doubled?","when the length of the string is doubled and the ball's speed stays the same?"]|at constant angular speed it would double instead of halve
+110918|a|1, 3, 2|phosphorus doping makes the n-type silicon first, then the p-n junction forms, then photons strike it
+111008|q|["does the forklift exert?","does the forklift exert while lifting?"]|while holding the crate still the power is zero; the keyed value is for the lift
+111296|q|["physicist and mathematician","physicist"]|Meitner was a physicist, not a mathematician
+111598|q|["attached to a string with","attached to a spring with"]|a string has no force constant here; it is a spring
+111672|a|200 Watts|AC voltage and current are quoted as rms values, so average power is 50 x 4 = 200 W for a resistive load; 100 W treats them as peak values
+111687|q|["has a frequency of 10 s","has a frequency of 10 Hz"]|seconds is not a unit of frequency
+111687|a|10 Hz|the frequency of a spring does not depend on gravity, so it stays 10 Hz
+111714|q|["How long will it take for these two balls to collide?","How long after the second throw will these two balls collide?"]|they meet 5.5 s after the first throw and 4.5 s after the second; the key uses the second
+111777|doubt||neighboring bright bands differ by one wavelength of path difference (half only from bright to dark), and the physical spacing depends on the geometry
+111813|q|["-23 C and 77 C","77 C and -23 C"]|the hot reservoir cannot be colder than the cold one
+111953|q|["is fired off a 45 meter cliff","is fired horizontally off a 45 meter cliff"]|without a launch direction the time cannot be found
+111992|doubt||Wilhelm Wien, also a German Nobel laureate in physics, did extensive blackbody radiation work in the 1890s (Wien's law), so Max Planck is not the only answer
+112170|doubt||no particle is known to account for the matter excess; the X boson is only one hypothetical GUT mechanism (leptogenesis with heavy neutrinos is another)
+112175|doubt||neutrons already exist about 10^-6 s after the Big Bang, when quarks combine into hadrons, and choice Z baryon includes them
+112207|rm||choice W (current proportional to area and inversely to length) is the dependence of resistance on a wire's shape, not Ohm's law; no choice states Ohm's law
+112304|rm||two right choices: Y (the junction field acts as a diode and pushes electrons from the P side to the N side) is true as well as W
+112418|q|["Two wave crests 45° out of phase","Two points on a wave 45° out of phase"]|wave crests are always in phase with each other
+112423|doubt||a ball launched from the ground at 10 m/s and 60 degrees lands after about 1.8 s, so it is not still travelling at 5 s; 25 m assumes it keeps flying
+112425|rm||no false choice: raising the temperature does increase the speed of sound in gases (and in fresh water below about 74 C), so Y is true
+112500|q|["two of the three series","two of the series"]|there are more than three infrared hydrogen series (Paschen, Brackett, Pfund, Humphreys and beyond)
+112508|q|["property of matter which is always conserved was","property of matter was"]|strangeness is not always conserved; the weak interaction changes it
+112513|q|["Jack and Jill are on","Jack and Jane are on"]|the rest of the question and the key call the second person Jane
+112596|q|["rests on top of a ramp","slides down a ramp"]|with a coefficient of 0.2 a block cannot rest on a 60 degree ramp (tan 60 = 1.73); the key is the kinetic friction
+112633|q|["30 degrees above the vertical","30 degrees above the horizontal"]|a 1 m high ramp 2 m long is at 30 degrees to the horizontal, not the vertical
+112651|q|["released from rest and rolls down","released from rest and slides down"]|a ball cannot roll without friction; g/2 is the sliding acceleration (a rolling ball would have 5g/14)
+112651|q|["as it rolls down the ramp","as it slides down the ramp"]|same slip in the second sentence
+112658|doubt||all four choices are essentially true in the Standard Model; neutrinos of the second and third generations do not decay (they only oscillate), so Y is not clearly false
+112795|rm||the box cannot be at rest: mg sin 30 = 50 N exceeds the largest static friction 0.5 x 100 cos 30 = 43 N (a coefficient of at least 0.58 would be needed)
+112866|q|["the difference in heights between the right and left sides is 30 mm","the right side is 30 mm higher than the left side"]|as written the gas could be 790 or 730 mm Hg; the key needs the right side higher
+112936|q|["the adiabatic is decreasing, the isothermal is decreasing","the adiabatic is decreasing, the isothermal is increasing"]|choice Z as written is also true, giving two right choices
+113090|q|["75 kg force m/s","76 kg force m/s"]|75 kgf m/s is metric horsepower (735.5 W), not mechanical horsepower (about 76 kgf m/s), so Y was also not equivalent
+113093|q|["work are done on 1 mol","work are done adiabatically on 1 mol"]|without saying no heat is exchanged the temperature change is not determined; 4 K is the adiabatic result
+113269|q|["is increased by 7","is increased by a factor of 7"]|an additive increase of 7 gives no answer in terms of T; the key uses a factor of 7
+113271|q|["the period decreased by 3","the period decreased by a factor of 3"]|the key divides the period by 3
+113396|q|["law of conservation state?","law of conservation of energy state?"]|the question does not say the conservation of what
+113523|rm||gamma rays have no single wavelength (anything below about 10^-11 m), so no one length is right
+113534|q|["Which has more kinetic energy:","At the same speed, which has more kinetic energy:"]|heavier objects have more kinetic energy only at equal speed
+113536|q|["when it pushed a distance of","when it is lifted a distance of"]|the weight does the work only when lifting; pushing horizontally the force is not the weight
+113546|q|["what unit is used for weight?","what unit is used for mass?"]|kilograms is a unit of mass, not of weight (weight is in newtons)
+113553|rm||radio waves have no single wavelength (from about a millimetre to many kilometres)
+113655|doubt||an observer falling head first does not feel their own time speed up; IV depends on which observer and how they approach the hole
+114004|q|["if two forces repel each other","if two charges repel each other"]|charges repel, forces do not
+114042|a|OPTICS|the study of the propagation of light is optics; geometric optics is only the ray branch, and physical optics also studies propagation
+114076|q|["the root mean square is proportional","the root mean square displacement is proportional"]|root mean square of what is missing
+114094|doubt||Galileo is usually credited with the first law of the pendulum's period; Huygens later derived the formula
+114328|q|["with a tangential velocity of","in a circular orbit with a tangential velocity of"]|the force follows from mv^2/r only if the object is in circular motion about the other
+114446|q|["What is the diameter of the ball that he sees?","What is the diameter of the ball along its direction of motion that he measures?"]|only the diameter along the motion is contracted (and a moving sphere still looks round)
+114455|q|["may prove the existence of the Higgs field","confirmed the existence of the Higgs field"]|out of date: the Higgs boson was discovered in 2012
+114664|doubt||the radium for the gold foil work is usually said to be on loan from the Vienna Academy of Sciences, not a gift from Marie Curie
+114716|q|["An erg is the force done by","An erg is the work done by"]|an erg is a unit of work, not force
+114777|q|["Electro magnetic force splits","Electroweak force splits"]|it is the electroweak force that splits into the electromagnetic and weak forces
+114827|q|["organ pipe with length of 4m","organ pipe open at both ends with length of 4m"]|a pipe closed at one end would give 16 m; the key needs an open pipe
+114854|q|["confused with a position,","confused with a positron,"]|the word meant is positron
+114906|q|["the force of gravity is -10 m/s^2","the acceleration due to gravity is -10 m/s^2"]|m/s^2 is an acceleration, not a force
+114907|q|["collides with a 2 kg object at rest","collides with and sticks to a 2 kg object at rest"]|without saying they stick the final velocity is not determined
+114937|q|["the spring constant is -500","the spring constant is 500"]|a spring constant is positive
+114949|q|["the force of gravity is 10 m/s^2","the acceleration due to gravity is 10 m/s^2"]|m/s^2 is an acceleration, not a force
+115080|doubt||the sign depends on whether the image is real or virtual, which is not said; 10 is as right as -10
+115139|q|["the tube length of an eyepiece","the tube length of a microscope"]|the tube length belongs to the microscope, not the eyepiece
+115224|doubt||the resistivity of copper is about 1.7 x 10^-8 ohm m, not 2 x 10^-9; the key follows the wrong figure
+115455|q|["acting on a 10 kilogram object.","acting on a 10 kilogram object initially at rest."]|without the starting speed the force cannot be found, which would make Z right
+115461|q|["In a circular orbit,","In circular motion at a fixed radius,"]|in a gravitational orbit doubled speed means a quarter the radius and 16 times the force
+6765|doubt||Ethylene generally inhibits lateral root formation, so statement 2 is doubtful although the key says all three; it does stimulate root hairs and reduce shoot elongation
+6766|q|["in anaerobic conditions","even in aerobic conditions"]|The Warburg effect is cancer cells favoring glycolysis even when oxygen is present
+6911|q|["the nucleotide, adenine","the nucleobase, adenine"]|Adenine is a nucleobase, not a nucleotide
+6961|doubt||PCO2 of 35 mmHg is inside the normal 35-45 range, so by the usual rule this is uncompensated metabolic acidosis (X); Winter's formula also shows it is just the expected response, while the key says partially compensated (Z)
+24594|q|["a single peptide of dynein","a single molecule of cytoplasmic dynein"]|A single dynein heavy-chain peptide has only one motor domain (leg); the two-legged thing is the dimeric molecule
+24919|q|["differentiated T cells","T cell precursors"]|T cells leave the marrow as undifferentiated precursors and differentiate in the thymus
+24933|a|5' AATCGATT 3'|The gel reads the new strand 5' to 3' (AATCGATT); the template is its reverse complement, which is 5'-AATCGATT-3' (that is 3'-TTAGCTAA-5'); the key's 3' AATCGATT 5' is wrong
+30131|q|["autosomal dominant disease","autosomal recessive disease"]|There are no carriers of a dominant disease; for a recessive one, two carriers have a 1/2 chance of a carrier child, matching the key
+34124|doubt||The accepted list includes "no poly-A tail" and "uncapped RNA", which are not bacteria-associated PAMPs (the lack of a poly-A tail is not a PAMP at all)
+34273|q|["subphylum Cestoda","class Cestoda"]|Cestoda is a class of Platyhelminthes, not a subphylum
+34372|a|CAPSULE (SPORANGIUM)|The bulb-shaped structure with a toothed opening (peristome) on a long stalk (seta) is the capsule; the sporophyte is the capsule, stalk and foot together
+34376|rm||An enveloped virus causing encephalitis with fever and seizures could be Herpesviridae, Flaviviridae, Togaviridae, Rhabdoviridae, Paramyxoviridae and others; nothing singles out Togaviridae
+34420|q|["Channel protein that allows","Transport protein that allows"]|Exportin-5 is a nuclear transport receptor, not a channel protein
+34529|q|["in the process of protein digestion","in the process of digestion"]|Salivary amylase does not digest protein
+34572|q|["90% of water reabsorption in the kidney occurs","Most water reabsorption in the kidney occurs"]|The proximal tubule reabsorbs about 65-70% of water, not 90%
+34600|doubt||Extra Sonic hedgehog in a chick limb causes extra, duplicated digits (polydactyly), not longer toes; none of the choices says that
+34611|q|["NADPH in the thylakoid lumen","NADPH in the chloroplast stroma"]|ATP and NADPH are made in the stroma, not the thylakoid lumen; as written statement 2 is false although the key counts it
+34622|doubt||Statement 2 (ACP acts as a cofactor in the cycle) is often taught as true, since ACP with its phosphopantetheine group carries the growing chain; the key says none are correct
+34638|q|["plasma hemoglobin concentration","plasma albumin concentration"]|Plasma hemoglobin does not set oncotic pressure, so as written choice W also would not raise interstitial volume, giving two right choices
+34669|q|["nucleotide base pairs is a purine","nucleotide bases is a purine"]|Adenine is a base, not a base pair
+34670|q|["what two base pairs of DNA","what two bases of DNA"]|C and G are two bases forming one kind of base pair
+34678|q|["two species become geographically isolated","two populations of a species become geographically isolated"]|Allopatric speciation starts with populations of one species, not two species
+34725|q|["many naturally occurring amino acids","many naturally occurring nucleotides"]|Ribose-5-phosphate is the precursor of nucleotides; only histidine and tryptophan among amino acids use it
+85838|a|2, 4, 3, 1|From outside in: primary phloem, secondary phloem, secondary xylem, primary xylem; the key (and its accepted wording) swaps the two phloems
+95418|q|["this mutation occurs, thus leading to","a mutation occurs, thus leading to"]|No mutation is named in the question, so "this mutation" points to nothing
+95611|doubt||Auxin is made at the shoot tip and moves down the stem in a phototropic response (textbooks even say it diffuses down), while its transport is not only one-way because it also moves sideways to the shaded side; Z looks like the better exception than the key's X
+118167|q|["Leeuwenhoek invented what kind of of microscope?","Leeuwenhoek made and used what kind of microscope?"]|Leeuwenhoek did not invent the microscope; compound light microscopes existed decades before his simple ones
+118252|q|["Mammals have ___ pairs of spinal nerves.","Humans have ___ pairs of spinal nerves."]|31 pairs is the human number; other mammals differ (dogs have about 36)
+118303|doubt||two choices look right: ethylene causes leaf abscission (X) and also inhibits growth, e.g. stem elongation in the triple response (Y)
+118402|q|["What was invented in the 1950s that allowed cell biology to advance rapidly?","What instrument, widely used from the 1950s, allowed cell biology to advance rapidly?"]|the electron microscope was invented in the 1930s, not the 1950s
+118225|doubt||gymnosperms are usually said to dominate the Mesozoic (Triassic-Jurassic); Permian is arguable but sources differ
+118565|q|["The only mammalian example of eusociality is found in what species?","A well-known mammalian example of eusociality is found in what species?"]|the Damaraland mole-rat is also eusocial, so naked mole-rat is not the only mammalian example
+118608|doubt||the question does not say whether the given strand is the template or the coding strand; the key assumes template (UGACCGACU), coding reading would be AGUCGGUCA
+118656|doubt||fat digestion begins in the mouth (lingual lipase) and stomach (gastric lipase); only the main digestion is in the small intestine
+118758|doubt||vitamin B11 is an old name for folate (same as B9), so which is not a B vitamin is a matter of convention
+118765|doubt||niacin and pyridoxine are also toxic in excess, so retinol is not the only possible answer
+118793|doubt||xanthophylls are a subset of carotenoids (peridinin), so carotenoids (Y) is also right
+121215|a|retroviruses|Reverse transcriptase belongs to retroviruses; most RNA viruses (influenza, polio, coronaviruses) have none, so the key RNA viruses is too broad and leaves out the precise answer
+122298|q|["bony plates that compose","horny plates that cover"]|Scutes are not bony: they are keratin plates covering the bony shell underneath
+122116|q|["is short for what disease","is a nickname for what disease"]|The bends is not short for any disease name; it is a nickname for decompression sickness
+118976|doubt||Oithona are copepods (Z), but copepods are small crustaceans, so W is also right
+122141|doubt||Every photosynthetic organism is a phototroph (Y) as well as usually a photoautotroph (Z); purple non-sulfur bacteria photosynthesize as photoheterotrophs
+118975|doubt||Sea smell is usually put down to dimethyl sulfide, dictyopterenes (algal pheromones) and bromophenols, so the other major component is not unique; the key rejects bromophenols
+6855|a|Z|1H shifts: CHBr3 about 6.82 ppm, CHF3 about 6.25 ppm, so CHBr3 is furthest downfield of the four
+6740|q|["aqueous suspension","suspension"]|Stained glass is metal clusters dispersed in solid glass, not an aqueous suspension; as written Z is false as well as Y
+6910|q|["(2R,2S)-2,3-dibromobutane","(2R,3S)-2,3-dibromobutane"]|Locant slip: (2R,2S) names carbon 2 twice and no such compound exists; meso is (2R,3S)
+6927|q|["Pyrimidine Chlorochromate","Pyridinium Chlorochromate"]|PCC is pyridinium chlorochromate; pyrimidine is a different ring
+24591|q|["Ca2(AsO4)2 • H2O","Ca2Co(AsO4)2 • 2H2O"]|Roselite contains cobalt; the formula given is not neutral and would make arsenic +6, not +5
+24777|q|["Ru(BINAP)Cl2","[Rh(BINAP)]^+"]|Wilkinson's catalyst is a rhodium complex; a ruthenium BINAP catalyst is not a modification of it
+34118|q|["is a mixture of what two elements","contains, dissolved in water, what two elements"]|Lugol's solution is iodine and potassium iodide in water, not a mixture of elemental potassium and iodine
+34354|q|["when added to water","when an equal mass of each is added to water"]|No amounts are given, so the freezing points can't be compared; the molar masses show equal masses are meant
+34410|q|["all of the following three reagents","all of the following four reagents"]|Four reagents are listed and the key orders all four
+34421|q|["with a rate constant of 12L^2/mol^2s","by third-order kinetics"]|With k = 12 the first half-life of 10 M would be 0.00125 s, contradicting the stated 50 s; only the order is needed
+34636|q|["isotope shift","isomer shift"]|Mossbauer spectroscopy measures the isomer shift, which reports oxidation state
+34801|q|["rate at which they can be alkylated","SN2 rate at which they alkylate a nucleophile"]|Electrophiles are not alkylated, and the key's order holds only for SN2 (SN1 reverses it)
+24787|doubt||Measured M-C lengths are about 1.92 A in Cr(CO)6 and 1.84 A in Ni(CO)4, so Cr is longest, not shortest as in the key 1,3,2; Co2(CO)8 (terminal about 1.82, bridging about 1.93) falls above or below Ni depending on how it is averaged
+24488|doubt||The data are false: the real Mn3+/Mn potential is about -0.3 V and +1.5 V is the Mn3+/Mn2+ couple, so the computed 6.9 V is not physical
+6919|doubt||Graphene is also higher in energy than graphite and is often called metastable, so all three arguably qualify
+34466|doubt||Zeolite is an equally right (indeed the most natural) answer for porous inorganic catalytic material, but the key takes only molecular sieve
+34643|doubt||The hydrogen bond between neutral HF molecules is usually described as mainly electrostatic, not largely covalent (W rather than Y)
+34812|doubt||H-H is 436 kJ/mol and alcohol O-H about 436-440, closer than typical sp3 C-H (about 413-423), though methane C-H is 439
+34827|q|["theobromine, which is a methylated form of caffeine. What specific element in theobromine bears this extra methyl group?","theobromine, which is a methylated form of xanthine. What specific element in theobromine bears these extra methyl groups?"]|theobromine has one methyl group fewer than caffeine (dimethylxanthine vs trimethylxanthine), so it is not a methylated form of caffeine
+34857|q|["process of absorption onto","process of adsorption onto"]|uptake onto the surface of a solid catalyst is adsorption, not absorption
+85902|doubt||measured EI spectra put the m/z 57 peak of 2-butanol (a few percent) below that of 1-butanol, with tert-butanol highest, so sec, n, tert; the key n, sec, tert follows only from carbocation-stability reasoning
+95723|doubt||a triatomic molecule has 9 degrees of freedom in total (3N) but the usual kinetic-theory answer for a rigid nonlinear triatomic is 6, and both 6 and 9 are choices
+95742|q|["Which of the following salts","Which of the following compounds"]|the keyed answer, sodium hydroxide, is a base and not a salt
+96219|q|["Name the compound that has a formula of C60.","Name the molecule that has a formula of C60."]|C60 is a form of the element carbon, not a compound
+119000|q|["made in a fusion reaction","made by fusion in the core of a star"]|fusion reactions have made elements far heavier than iron (up to oganesson); iron is the limit only for fusion in stellar cores
+119048|q|["1.4 J/g","1.4 J/g·K"]|specific heat is per gram per degree, J/g is not its unit
+119048|q|["2.1 J/g","2.1 J/g·K"]|specific heat is per gram per degree, J/g is not its unit
+119048|q|["4.2 J/g","4.2 J/g·K"]|specific heat is per gram per degree, J/g is not its unit
+119048|q|["5.7 J/g","5.7 J/g·K"]|specific heat is per gram per degree, J/g is not its unit
+119058|q|["a mole of carbon dioxide?","a mole of carbon dioxide at STP?"]|the volume of a mole of gas depends on temperature and pressure, and 22.4 liters holds only at STP
+119074|doubt||two sets spell virus: V, Ir, U, S (the key) and V, I, Ru, S (vanadium, iodine, ruthenium, sulfur), so the second should be accepted too
+119104|doubt||marasmus is protein-energy malnutrition, but the other choice pseudo-syphilis is not a recognized vitamin-deficiency disease either, so two choices seem to fit
+119162|q|["the only polyatomic ion","the only common polyatomic ion"]|other polyatomic cations (hydronium, hydrazinium, mercury(I)) also form ionic compounds with phosphate, so ammonium is not the only one
+119170|rm||two right choices: heat of fusion (W) and heat of melting (Z) are the same quantity
+119203|q|["when an atom bonds to an atom bonds to a more","when an atom bonds to a more"]|garbled, a phrase is doubled
+119205|doubt||Ag2SO4 (choice X) is also listed as insoluble or only slightly soluble by the usual solubility rules, though CaF2 is far less soluble
+119238|q|["holds ions of a molecule together","holds ions together"]|ionic compounds are not made of molecules
+119251|q|["at standard state?","at standard temperature and pressure?"]|the standard state fixes no temperature; the keyed 22 L is the molar volume at STP
+119262|q|["that has one pair","that has one lone pair"]|missing word: a steric number of three already counts pairs, and lone pair is meant
+119282|doubt||the usual textbook reason HF is a weak acid is the strength of the H-F bond (with ion pairing by hydrogen bonds), so the strong bond should be accepted alongside the keyed hydrogen bonds
+119315|q|["most concentrated trace element?","most concentrated trace element in seawater?"]|the question does not say where, and lithium is the answer only for seawater
+119335|q|["of water in joules?","of water in joules per gram?"]|the latent heat in joules depends on the mass; 2,259 is joules per gram
+119341|doubt||boron in seawater is mostly uncharged boric acid rather than an ion, and whether the 10th is boron, strontium or borate depends on the table used
+119378|q|["is a conservative constituent","is a major conservative constituent"]|lithium is also conservative in seawater; magnesium is the only major one of the choices
+119383|q|["to the nearest joule per gram","to the nearest joule per gram per degree Celsius"]|a heat capacity per gram is per degree
+119397|q|["most abundant ions in river water","most abundant dissolved substances in river water"]|silicon dioxide, part of the key, is not an ion; by ions the third would be sulfate
+119403|q|["stable structural isomers","stable isomers"]|there are only two structural isomers (1,1 and 1,2); three counts cis and trans, which are stereoisomers
+119482|a|Fluorine, oxygen, chlorine|Pauling values are F 3.98, O 3.44, Cl 3.16, N 3.04, so chlorine is third, not nitrogen
+119486|rm||chlorates are also always soluble under the usual solubility rules, so both X and Y are right
+119510|q|["What is the freezing point of helium?","What is the freezing point of helium under about 25 atmospheres of pressure?"]|helium does not freeze at normal pressure however cold; about 1 K holds only near 25 atm
+119561|a|Silver halide (silver chloride, silver bromide or silver iodide); silver nitrate|the named halides such as silver bromide and silver chloride are the photosensitive compounds used in photography and should be accepted
+34750|doubt||the key's order fits only some U.S. tallies (the question names no country); worldwide agriculture and land use outrank transportation and commercial is smallest, and in U.S. figures commercial alone is below agriculture
+95807|q|["by a month","by a few weeks"]|Mariner 9 reached Mars on November 14, 1971 and the Soviet Mars 2 on November 27
+119740|q|["Michael Staudinger","Michael Studinger"]|the Columbia researcher's name is Studinger
+6925|doubt||breccia is coarse broken rock that is usually permeable (fault breccias often carry water), so shale alone is the likely aquitard
+6926|q|["also known as chrysolite","also known as chrysotile"]|white asbestos is chrysotile; chrysolite is a variety of olivine
+6935|doubt||the wording is garbled and the key is shaky: anthracite is scarce in the Rocky Mountains and is not readily found there
+24485|q|["ability, found near the mixed layer?","ability?"]|the lysocline lies thousands of meters down, far below the mixed layer
+24527|q|["which is Megaparsecs away","which is hundreds of Megaparsecs away"]|Cepheids also work for galaxies a few to tens of Megaparsecs away, so only at much greater distances is Type Ia the one answer
+24528|q|["observed in a far off galaxy","observed in our own galaxy"]|a Type Ia at apparent magnitude -9.5 is only about 1,000 parsecs away, inside the Milky Way
+24528|q|["distance to the galaxy","distance to the supernova"]|goes with the change above
+24632|doubt||Key puts nimbostratus below stratocumulus; stratocumulus is a low cloud (about 0.5-2 km) while nimbostratus is classed as mid-level, though its base often sinks low
+24656|a|W|The earliest fishes (e.g. Myllokunmingia, Haikouichthys) are Cambrian; Devonian is the Age of Fishes, not when fishes first appeared
+24661|q|["2 most abundant elements", "2 most abundant dissolved elements"]|By far the most abundant elements in seawater are oxygen and hydrogen; chlorine and sodium are the most abundant dissolved ones
+24665|doubt||Mojave and Black Rock are rain shadow deserts; the Sonoran is usually classed as a subtropical desert, only partly rain shadow
+24671|q|["which of the following epochs", "which of the following periods"]|The choices are geologic periods, not epochs
+24720|q|["silicate cation", "silicate anion"]|The silicate group is an anion, not a cation
+24729|doubt||Key omits II (a metallic core); a conducting fluid interior is required and textbooks often state it as a molten metallic core, though ice giants get fields from ionic fluid
+24949|q|["to its mass distribution?", "to its luminosity?"]|The Faber-Jackson relation links velocity dispersion to luminosity, not mass distribution
+30189|q|["is unlikely to harbor a liquid ocean due to its lack of geologic activity, and instead is thought to feature a football-shaped core?", "was long thought, from its lack of geologic activity, to have no liquid ocean, its wobble being explained by a football-shaped core?"]|Since 2024 orbital data show Mimas does have a global subsurface ocean, so the present-tense statement is out of date
+30190|doubt||A stable orbit around a black hole need not spaghettify anything, and falling into a white dwarf gives only modest tides on small objects; neither choice is clearly right
+34154|a|2.4 km|LCL is about 125 m per degree of dew point spread: (25-6)/8 C per km = 2.375 km, not 2.5 km
+34337|q|["an andesitic composition", "an intermediate composition"]|Phonolite (the clinkstone described) is intermediate in silica but is not andesitic; andesite is plagioclase-rich
+34424|q|["tropical cyclones on the equator", "tropical cyclones near the equator"]|Tropical cyclones essentially cannot form on the equator, where the Coriolis force vanishes
+34546|q|["from the diagenesis of shale", "from the metamorphism of shale"]|Slate, phyllite and gneiss form by metamorphism, not diagenesis
+34719|q|["in its emission spectrum", "in its spectrum"]|Titanium oxide bands in M stars are absorption bands, not emission
+34841|doubt||Key is 3 only; statement 3 (most stars are in binaries) is false for stars overall since most M dwarfs are single, and there is published evidence for statement 1
+85837|q|["by which process?", "by which agent?"]|Both W (abrasion) and Z (wind) are processes that carve yardangs; asking for the agent leaves only wind
+93131|doubt||The observable universe is about 9 x 10^26 m across (order 26-27); 25 is only the nearest choice
+95139|rm||X (tropical year) and Y (solar year) are two names for the same equinox-to-equinox interval
+95272|q|["undergo rapid expansion during an aptly named \"helium flash,\"", "undergo an aptly named \"helium flash,\""]|The expansion happens on the red giant branch; the helium flash does not expand the star
+95324|q|["the critical density of the Universe is roughly 1", "the density parameter of the Universe is roughly 1"]|It is the ratio of actual to critical density that is about 1; the critical density is not 1
+95773|q|["All of Saturn's moons are", "Most of Saturn's moons are"]|Titan and some others are about half or more rock, so not all are predominantly ice
+95791|q|["Which of the following is a metamorphic form of shale?", "Which of the following is the low-grade metamorphic form of shale?"]|Schist (Z) is also formed by metamorphism of shale, so two choices are right without this
+96227|q|["to complete an orbit around the Earth", "to complete a cycle of its phases"]|The Moon orbits Earth in about 27.3 days; 29.5 days is the synodic month
+118618|doubt||The depth of the oxygen minimum varies by ocean and place (roughly 200 to 1500 m), so no single choice is the depth
+119399|rm||Both W (melting icebergs) and X (precipitation) decrease the salinity of seawater
+119419|doubt||Key 90%; the usual textbook figure is about 75-80% (some sources say over 80%, few say 90%)
+120600|q|["Where is the Great Dark Spot located?","Where was the Great Dark Spot located?"]|Neptune's Great Dark Spot had vanished by 1994, so it is not located anywhere now
+120632|q|["-200˚C","-235˚C"]|Triton's surface is about -235 C (38 K), not -200 C
+120670|a|Z|Current measurements (MESSENGER) give a core radius about 0.83 of Mercury's, about 57% of its volume; 42% is the outdated value
+120760|q|["four physical theories","four fundamental forces"]|A theory of everything unifies the four fundamental forces; there are no 'four physical theories'
+120784|doubt||Two choices are right: the Mercalli Intensity Scale measures the intensity of earthquakes (Y) as well as their local damage (X)
+120806|doubt||Jupiter's oblateness is not proof of a rocky core; Juno gravity data point to a diffuse core whose make-up is not settled
+120847|doubt||Clumps of gas and dust in nebulae are Bok globules (key) but protostars (X) also fits the loose wording
+120850|doubt||Key is right in substance, but the expected answer is white dwarfs (the limit is the maximum white dwarf mass); 'white dwarf' should be accepted
+121003|doubt||A reddish halo also appears when violet light is in focus, so X is as defensible as W
+121036|doubt||Aquarius (X) is also visible on summer nights in the Northern Hemisphere, so two choices can be right
+121081|q|["just outside Pluto's orbit","just outside Neptune's orbit"]|The Kuiper belt begins just beyond Neptune's orbit and Pluto lies inside it
+121127|q|["decrease or increase of an x-ray","decrease or increase in energy of an x-ray"]|The words 'in energy' are missing; a photon itself does not decrease or increase
+121174|doubt||Choice Y (warm air on top of cold air) is also true of a stationary front, whose frontal surface slopes with warm air over the cold wedge; the key W (parallel) refers to the winds or flow along the front
+121197|q|["What is the name of the the climate classification system?","What is the name of the most widely used climate classification system?"]|Several climate classification systems exist, so as written the question does not say which one is meant
+121219|a|Twice a day|Semidiurnal means two cycles a day: two high tides (and two lows) per lunar day. Four counts high and low events together, not semidiurnal tides
+121272|doubt||Intergranular porosity also occurs in igneous rock (tuffs and other pyroclastic rocks), so fracture porosity is not the only listed type
+121301|doubt||Water held in living things (about 1,100 cubic km) is less than river water (about 2,100 cubic km), so rivers are not strictly the smallest freshwater store
+121315|q|["belt under Earth’s surface where P waves cannot pass through because of refractory by Earth’s core","belt on Earth’s surface where direct P waves do not arrive because of refraction by Earth’s core"]|The shadow zone is a belt on the surface, not under it, and the effect is refraction
+121334|q|["stratified glacial till","stratified glacial drift"]|Till is by definition unstratified; kames are made of stratified drift
+121385|doubt||Barchanoid ridges are the form between barchan and transverse dunes; the form linking barchan and longitudinal dunes is usually given as the seif
+121448|doubt||A stream's gradient does not by itself lower its discharge (textbook view: velocity rises, discharge unchanged, choice X); Decreases only reflects the downstream trend
+121519|q|["the Precambrian period comprises","the Precambrian comprises"]|The Precambrian is not a period; it is a span of several eons
+121530|q|["The warmest the atmosphere gets above the troposphere is at what height","The warmest the atmosphere gets between the troposphere and the thermosphere is at what height"]|The thermosphere gets far hotter than the stratopause, so the statement as written is false
+121537|q|["open ends facing upward","open ends facing upwind"]|A parabolic dune's open side faces into the wind, not upward
+121589|a|About 7.3 m/s|Depth 10 m on a 35 m wavelength is intermediate, not shallow: c = sqrt((gL/2pi) tanh(2pi d/L)) = sqrt(55.7 x 0.946) = 7.3 m/s; sqrt(gd) = 10 m/s does not apply
+121651|doubt||The mantle without the asthenosphere also includes the rigid uppermost mantle of the lithosphere, so it is not just the mesosphere
+121663|doubt||Shallow-focus earthquakes are usually defined as less than 70 km deep (USGS), which matches neither 60 nor 80 km exactly
+121707|q|["at the south pole","near Antarctica"]|The South Pole is on the Antarctic continent; the densest water forms in the seas around Antarctica
+121710|q|["96% of all life on Earth perish","up to 96% of all marine species perish"]|The 96 percent figure is for marine species, not all life on Earth
+121737|q|["heavy snow for at least 3 hours","falling or blowing snow for at least 3 hours"]|The National Weather Service does not require heavy snow, so choice Z was also a right answer
+121780|q|["What time of composition","What type of composition"]|Time is a slip for type and leaves the question garbled
+121803|q|["Who was the first to realize that Earth had a core composed of different materials than in the mantle?","Who was the first to work out the depth of the boundary between Earth's mantle and its core of different material?"]|Richard Oldham showed Earth has a distinct core in 1906, before Gutenberg, who determined its depth
+121864|doubt||The measured age of Earth is 4.54 +/- 0.05 billion years, which to two significant figures is 4.5 billion, not the keyed 4.6 (the older textbook figure); 4.5 should at least be accepted
+121994|doubt||The largest upwelling zone by area and volume is the Southern Ocean around Antarctica (choice X); Peru is the best-known and most productive coastal upwelling
+122059|doubt||The Sargasso Sea is usually described as bounded by four currents (Gulf Stream, North Atlantic, Canary, North Atlantic Equatorial); the key reaches three only by folding the North Atlantic Current into the Gulf Stream
+122085|doubt||At high latitudes (cold water) salinity also controls density more than temperature, as question 122084 keys; the key here (nearshore and semienclosed bays) would reject near the poles
+122259|q|["Identify the planet that each of the following space missions","Identify the planet whose system each of the following space missions"]|Huygens was designed to explore Titan, a moon of Saturn, not a planet
+125931|q|["of the water surrounding a typical black smoker hydrothermal vent","of the fluid coming out of a typical black smoker hydrothermal vent"]|The seawater around a vent is near pH 8; the value about 2.8 belongs to the vent fluid itself
+126302|q|["2000 trial of releasing over 8500 kg of iron","1999 trial of releasing over 8500 kg of iron sulfate"]|SOIREE was carried out in February 1999, and the roughly 8,660 kg released was iron sulfate (under 2,000 kg of iron)
+6787|q|["could be the greatest GCD of","could be the GCD of"]|The wording is broken: the key 4 counts the possible GCDs (1, 2, 5, 10); the greatest GCD is just 10
+6839|a|10|abc = a+b+c+2 has the positive solutions (1,2,5) in 6 orders, (1,3,3) in 3 and (2,2,2) once: 10 ordered solutions (3 only counts unordered sets)
+6972|a|19|Sums of nickels, dimes and quarters under a dollar give every multiple of 5 from 5 to 95, which is 19 values (20 would count 0 cents, made with no coins)
+24789|q|["(2, 3)","(2, 11)"]|At x = 2 the curve y = x^3+x^2+x-3 has y = 11, so (2, 3) is not on it; the key 17 is the slope at x = 2
+34129|q|["[a,b] (the open interval from a to b)","(a,b) (the open interval from a to b)"]|[a,b] is the notation for the closed interval, not the open one
+34157|a|5|The third pile from the bottom is 1,7,2,8,3,9,..., since the first-pile sheet goes down first; paper 9 has 1,7,2,8,3 below it
+34340|doubt||A nine-pointed star is not unique: {9/4} has tip angles of 20 degrees but {9/3} has acute tip angles of 60 degrees
+34370|q|["ABCD with lengths AB = 6 and BC = 8.","ABCD."]|With AB = 6 and BC = 8 no point has AP = 2CP and DP = 3BP (the two loci do not meet); the ratio 2√2/3 does not depend on the side lengths
+34469|q|["sin θ = √2/2","sin θ = 1/2"]|sin θ = √2/2 forces cot θ = ±1, so it cannot go with cot θ = -√3; sin θ = 1/2 gives 150°, still the second quadrant
+34489|rm||A regular 100-pointed star is not one shape: the tip angle is π(100−2k)/100 for the {100/k} star, so it has no single value, and none of those equals the key π/100 (the sharpest gives π/50)
+34553|a|Y|There are infinitely many n with |cos n| < C/n (n near an odd multiple of π/2), so 1/(n cos n) does not tend to 0 and the series diverges
+34568|q|["is filled such that","is filled with the integers 1 to 8 such that"]|without saying which numbers go in the grid there are infinitely many grids; with 1 to 8 there are 14
+34612|a|cos x cot x|csc x − sin x = (1 − sin² x)/sin x = cos² x/sin x = cos x cot x, not cot x
+34751|rm||Two right choices: a triangle that can be superimposed on its mirror image is isosceles (X) and is by definition achiral (Y)
+96084|q|["which only contains one surface","which has only one side"]|a sphere or a torus also consists of one surface; the Möbius strip is marked out by having one side
+120099|q|["two consecutive even integers","two consecutive positive even integers"]|-80 and -78 also multiply to 6240, so the sum could be -158 as well as 158
+120100|q|["two consecutive integers","two consecutive positive integers"]|-1005 and -1004 also have squares differing by 2009, giving -1005 as a second answer
+120141|q|["The roots of a quadratic has","The roots of a quadratic with real coefficients has"]|without real coefficients the other root can be any number
+120185|q|["x^2 + bx + c is","x^2 + bx + c, where b and c are real, is"]|without real b and c the other root, and so (b, c), is not determined
+120219|doubt||Choosing no side gives the key 6; if Tom has to pick at least one side the count is 5, which is also a choice (W)
+120252|q|["two consecutive positive integers","two positive integers"]|consecutive integers cannot differ by 40% (that would make them 2.5 and 3.5); the ratio of sum to average is 2 for any two numbers
+120318|q|["The mean of set Y is 10","The mean of set Y, independent of X, is 10"]|the standard deviation of X + 2Y is 17 only if X and Y are independent, which is not said
+120324|doubt||December 25, 2048 is really a Friday and May 23, 2048 a Saturday; the key Tuesday follows only from the question's false 'Monday' premise
+120386|q|["regular Archimedean solids","Archimedean solids"]|Archimedean solids are not regular (they are semiregular)
+120428|doubt||the sequence was described earlier in Indian work on poetic meter (Pingala and later), so counting rabbits was not its original purpose; rabbits is only how Fibonacci introduced it
+120442|q|["no two cubes of integers greater than two sum to a cube","no two nth powers of positive integers sum to an nth power for n greater than two"]|misstates Fermat's Last Theorem: the 'greater than two' is the exponent, not the integers cubed
+6741|q|["rolls off a table at 3,","rolls off a table at 3 meters per second,"]|the speed has no unit
+6804|q|["200Nm","200 N/m"]|the unit of a spring constant is N/m, not Nm
+6815|q|["A force of 3N is applied,","A force of 3N is applied to the 2kg block,"]|without saying which block is pushed the contact force could be 1 N or 2 N; the key 1 means the 2 kg block
+6850|q|["according to the equation: 5t^2 + 3t","with its position t, in meters, according to the equation: 5t^2 + 3t"]|force is the derivative of potential energy with respect to position; t is never said to be a position, and if it is time the force cannot be found
+6851|q|["the path the electron follows","the path the particle follows"]|the particle has a mass of 10 micrograms; it is not an electron
+24464|doubt||diffraction at the slits (Z), which modulates the intensity of the fringes, is the standard difference between Young's simple prediction and what is seen; the key's parallel-ray approximation (Y) is negligible for a distant screen
+24686|q|["A sled has a mass of 5 kg.","A sled on frictionless level ground has a mass of 5 kg."]|with friction the person does positive work at constant speed; the key 0 needs a frictionless level surface
+24714|doubt||a reversible process passes only through equilibrium states, so 'reversible' does not fit a system that is not in equilibrium
+24724|doubt||the strong force's quark potential also rises monotonically with distance, and the electromagnetic potential rises only between unlike charges, so the key 'gravity and electromagnetism' is questionable
+24927|q|["any spherical distribution of charge is equal","any spherically symmetric distribution of charge is, outside it, equal"]|statement 1 is in the key as true but is false for a non-symmetric distribution and inside the charge
+30172|rm||the rate of helium leaking through the glass cannot be found without the glass's permeability, which is not given
+34112|a|1.9 m (2 m with g = 10)|a 2 s flight from the bottom of the 3 m window and back gives 1 s up, so an apex of 4.9 m, 1.9 m above the window; the key 0.2 m needs the jar still rising at the window's top after 1 s, which free fall cannot do over only 3 m
+34137|q|["what is the energy stored in the magnetic field","what is the energy stored per unit volume in the magnetic field"]|no volume or length is given; 200 mu_0 is the energy density
+34389|q|["rolling without spinning","rolling without slipping"]|rolling without spinning is a contradiction; the key 2v is for rolling without slipping
+34403|q|["by 5 degrees","by a small angle"]|this electron freezing on heating was seen in twisted graphene near the magic angle of about 1.1 degrees, not 5 degrees
+34416|q|["Maxwell’s laws can be treated as being governed","Plasmas can be treated as being governed"]|the choice says Maxwell's laws are governed by Maxwell's laws; it means plasmas
+34427|rm||the key 9 × 10^8 W turns the whole plutonium mass into energy (E = mc^2); fission releases only about 0.1 percent of it (about 8 × 10^5 W), and no energy per kilogram is given
+34658|q|["cross product of force and radius","cross product of radius and force"]|torque is r × F; F × r has the opposite direction, yet statement 1 is in the key as true
+34761|doubt||most of the fuel is uranium-238, which neutron capture turns into unstable uranium-239, so U-236 is not the only answer
+34817|q|["A 0.2-meter cubed block","A 0.2 cubic meter block"]|a cube 0.2 m on a side has volume 0.008 m^3 and would give 0.0032, which is not a choice; the key 0.08 needs a volume of 0.2 m^3
+93311|doubt||a liquid crystal display works by a liquid crystal, so counting it as a solid-state device (key includes IV) is doubtful
+93368|doubt||The force the ground applies must also hold up the mosquito's weight: m(v^2/2d + g) = 5e-5 x (160 + 10) = 0.0085 N; the key 0.008 N is only the net stopping force
+93607|doubt||A collimated beam through a converging lens can only change intensity by converging, which changes the direction of its rays, so IV and V change together; the key says V only
+93706|q|["It equals the line integral of the dot product","It equals the negative line integral of the dot product"]|The potential difference is minus the line integral of E dot dl, so without the minus sign choice Y is also not true
+93807|q|["From 1903 to 1913","From 1909 to 1913"]|Millikan's oil-drop experiments began in 1909, not 1903
+93953|q|["independently discovered self-induction","independently discovered mutual induction"]|Henry is credited with discovering self-induction; the discovery he lost priority on (to Faraday) was mutual induction
+93954|q|["credited with the discovery of self-induction","credited with the discovery of mutual induction"]|Henry is credited with self-induction; Faraday published first on mutual induction
+93976|q|["in 1934","in the early 1930s"]|Lawrence and Livingston built the cyclotron in 1930-31 (Lawrence conceived it in 1929); 1934 is only the year the patent was granted
+94018|q|["placed behind the focus","placed farther from the mirror than the focus"]|'behind the focus' reads as between the focus and the mirror, which gives a virtual erect image (Z); the key means beyond the focus
+94061|a|e^-2|the fraction is of the original current, so the current is decaying: I/I0 = e^(-t/tau) = e^-2 (about 0.135); 1-e^-2 is the fraction of the final current during growth
+94187|rm||two right choices: a single-mode fibre is the thin one, so both W (thin) and Z (single-mode) are harder to launch light into
+94207|rm||two right choices: in a two-stroke engine exhaust and intake also happen together (scavenging), so Y is true as well as W
+94244|doubt||'pressed against the walls, what force is he experiencing' (following a Coriolis question in the rotating frame) is most naturally answered centrifugal force, which the key does not take; the key's normal/centripetal force is the inertial-frame view
+94252|q|["initially moving in parallel directions","initially moving in parallel directions at the same speed"]|r = mv/qB depends on the speeds, which are not given; with equal speeds F's radius is larger (Y)
+94353|q|["are used to observe","were used to observe"]|out of date: the Sudbury Neutrino Observatory stopped taking data in 2006 and its heavy water was removed
+94443|doubt||the Nicol prism (1828) is often called the first polarizing prism, but the Rochon (1783) and Wollaston (early 1800s) prisms are older polarizing prisms
+94640|q|["which fundamental SI units","which SI units"]|the newton in the keyed choice N/Am is a derived unit, not a fundamental one
+94668|rm||shear modulus and rigidity modulus are the same quantity, so X and Z are both right
+94718|q|["is how many meters?","is how many meters, in terms of g?"]|with g = 10 the choice 5 is as right as the keyed 50/g
+94756|q|["functions on the basis","functioned on the basis"]|the Homestake chlorine detector stopped running in the 1990s
+94784|doubt||light from two wide slits can still interfere where the beams overlap, so "never interfere" is shaky
+94815|doubt||sources differ on a tri-color LED: often two dies (red and green mixing a third color), but also described as three
+94852|doubt||a refrigerator's COP is heat drawn from the cold space over work, which both W (heat taken in) and X (heat taken out) can describe
+94868|q|["flux through a surface","flux through a closed surface"]|only the flux through a closed surface is proportional to the enclosed charge
+94898|q|["uses many interferometers","uses large interferometers"]|LIGO has only two observatories, not many interferometers
+94909|doubt||a uniform sphere of 360π C cannot have a potential of 10 V (it varies and is vastly larger); the key only follows from taking U = QV/2
+94914|doubt||the interval between an event inside a light cone and one outside it is not determined (space-like only if the cone is the other event's apex), and the wording does not say that
+94922|doubt||group velocity (W) can also exceed c, in anomalous dispersion, so phase velocity is not the only right choice
+95366|q|["in an insulating cylindrical container","in a cylindrical container"]|an insulated gas cannot be compressed isothermally, since heat has to leave it
+95515|q|["detected by LIGO in February of 2016","announced by LIGO in February of 2016"]|the waves were detected in September 2015 and announced in February 2016
+119225|q|["for his discovery of","for his explanation of"]|Einstein did not discover the photoelectric effect (Hertz observed it first); Einstein explained it
+119676|a|kg m^2/s^2|The question asks for SI base units; the newton is not a base unit, kg m^2/s^2 is
+119692|q|["at constant velocity 1 m/s","at constant speed 1 m/s"]|An object moving in a circle cannot have constant velocity
+119698|a|82|Bismuth (83) is now known to be radioactive, so every element above 82 (lead) is unstable
+119784|rm||A current in a ring makes a dipole field, which is also poloidal, so both X (dipole) and Y (poloidal) are right
+119826|q|["slides down an inclined plane","slides from rest down an inclined plane"]|Without the block starting from rest the friction force and power cannot be found
+119895|a|Specific heat capacity|Dulong-Petit gives molar heat capacity 3R for any solid without needing the molar mass; the molar mass is needed to get the specific heat per unit mass (3R/M)
+120020|q|["elektros","elektron"]|The Greek word for amber is elektron
+120026|doubt||A car going down a slope with vertical acceleration 5 also has an unstated horizontal acceleration that changes the effective g; the key T*2 assumes there is none
+120053|q|["the light passing by quasars appear to bend","the light from quasars appears to bend"]|The quasar is the source; its light is bent by foreground galaxies, not light passing by quasars
+120056|q|["gravity wave","gravitational wave"]|A gravity wave is a fluid wave such as an ocean wave; the key (speed of light) is for a gravitational wave
+120070|q|["radius of 3,","radius of 3 m,"]|the radius has no unit
+122114|q|["Torricelli invented this instrument","Torricelli invented this kind of barometer"]|as asked, both W (Barometer) and Z (Mercury Barometer) are right
+120084|doubt||W is keyed, but Z (low-frequency phonons) is also arguably right: sound is carried by low-frequency, long-wavelength acoustic phonons
+74402|q|["parts of the meristematic zone in the root","parts of the root tip"]|The root cap is not part of the meristematic zone.
+74415|rm||Two right choices: an ESS need not be able to invade when rare (it only has to resist invasion), so W is not a requirement either, besides Y.
+74439|q|["make AV node cells less excitable","make AV node cells slower to conduct impulses"]|A change in excitability is bathmotropic (Z); the keyed dromotropic is a change in conduction speed.
+74440|q|["four lung capacities","four lung volumes"]|Inspiratory reserve, expiratory reserve, tidal and residual volume are lung volumes, not capacities.
+74443|q|["receptors within alveoli","receptors within the lungs"]|Hering-Breuer stretch receptors lie in the smooth muscle of the airways, not in the alveoli.
+74444|doubt||Key is All, but lymphocytes come from mesoderm and thymic epithelium from endoderm; ectoderm origin of thymic epithelium is an abandoned view (neural crest gives only some thymic stroma).
+74489|q|["choroidal neovascularization","retinal neovascularization"]|Diabetic retinopathy causes new vessels in the retina; choroidal neovascularization belongs to macular degeneration.
+117782|doubt||Adult swordfish lack teeth, but references also say the lateral line is lost with growth, so Y may be right too.
+117784|q|["consume plastic in the ocean","consume PET plastic"]|Ideonella sakaiensis was found at a bottle recycling site in Japan, not in the ocean.
+117887|a|Y|A square mile is 2.6 million square metres; 100,000 tons a year would be about 38 kg per square metre, far above reef calcium carbonate accumulation (about 10 kg at the very most); 4000 to 7000 tons is about 1.5 to 2.7 kg.
+117915|q|["How many appendages does a decapod have?","How many thoracic legs does a decapod have?"]|Decapods have many more than 10 appendages (antennae, mouthparts, swimmerets); 10 is the number of thoracic legs.
+117960|q|["What are the two taxonomic superfamilies of nudibranchs?","What are the two main groups of nudibranchs?"]|Nudibranchs contain many superfamilies, not two.
+43796|a|OSMIUM|Haber's own high-pressure catalysts were osmium (and uranium); the iron catalyst was found by Alwin Mittasch at BASF.
+117935|doubt||the key says sound speed increases with pressure, but in a gas at constant temperature pressure has no effect on it (v = sqrt(gamma R T / M)); the medium is not stated
+== SECOND
+102078|drop|
+102115|q|["that is or are equal and nonzero", "that is or are nonzero and equal to at least one other choice"]
+102162|q|["hadrons and leptons", "quarks and leptons"]
+102192|q|["Which particle accelerator is", "Which particle accelerator laboratory is"]
+102320|drop|
+102343|q|["other fissile materials", "fertile materials"]
+102429|q|["with mass 6kg", "with mass 6kg that is at rest"]
+102438|q|[", after observing canal rays", ""]
+102510|q|["constant current of 6V", "constant voltage of 6V"]
+102551|q|["on earth's surface", "on a planet's surface"]
+102570|q|["During the Hall Effect, materials conduct", "Materials with a positive Hall coefficient conduct"]
+102631|drop|
+102644|q|["confinement time and temperature", "plasma density and confinement time"]
+102680|a|28 METERS PER SECOND
+102691|drop|
+102697|q|["Along the plane of the loop, in which direction does energy transfer in the form of electromagnetic radiation occur?", "Along the plane of the loop, inside it, in which direction does the electromagnetic field carry energy?"]
+102725|drop|
+102735|drop|
+102850|drop|
+102871|both|TERMINAL VELOCITY; settling velocity
+103130|q|["electrons or positrons", "electrons"]
+103901|q|["if its mass is doubled", "if its mass is doubled while its angular momentum and size stay the same"]
+104961|q|["and change kinetic energies", "and keep the same total kinetic energy"]
+105204|drop|
+105226|drop|
+105232|q|["for 3 meters", "at 3 meters from the pivot"]
+105312|both|ALBERT GHIORSO
+105355|q|["the size of a rhenium nucleus", "the mass of a rhenium nucleus"]
+105377|q|["What free subatomic particle", "What unstable free subatomic particle"]
+105451|drop|
+105454|q|["the opposite of electron capture", "an alternative to electron capture"]
+105730|drop|
+105863|q|["is energy completely conserved", "is kinetic energy completely conserved"]
+106089|q|["distance is 0.4 m", "wavelength is 0.4 m"]
+106370|drop|
+106489|q|["is a standard for", "was long a standard for"]
+106614|drop|
+106616|q|["density of a body", "mean density of a black hole"]
+106617|q|["radians and all of the light is reflected", "radians, the smallest angle at which all of the light is reflected"]
+106626|q|["and a rocket with an initial total mass that is 99% fuel", "and a rocket with the same initial total mass that is 99% fuel"]
+106636|drop|
+106650|q|["determine the strength", "use the dipole approximation to determine the strength"]
+106690|q|["to travel 20 m/s", "to reach a speed of 20 m/s"]
+106741|q|["the motion of a sliding object", "the motion of an object at rest"]
+106752|drop|
+106818|q|["lifetime of any subatomic particle", "lifetime of any unstable subatomic particle"]
+106950|q|["in m/s, on", "in m/s^2, on"]
+107196|a|POWER
+107315|both|RUDOLF CLAUSIUS
+107318|q|["Name the method of transforming", "Name the effect by which some crystals transform"]
+107448|q|["what is the same for", "what is the name for"]
+107835|both|GREEN; yellow-green
+108062|a|Y
+108376|both|WATTS PER SQUARE METER; microwatts per square centimeter; milliwatts per square centimeter
+108391|q|["5 kg of aluminum from", "5 kg of aluminum, which has a specific heat of 902 J/kg·K, from"]
+108441|drop|
+108456|a|√k / 7 rad/s
+108670|q|["From Milligan's experiment, what SI unit was derived?", "In what SI unit is the quantity found by Millikan's oil drop experiment measured?"]
+108713|both|PHOTON, GLUON, W BOSON, Z BOSON
+108976|both|LEVER, WHEEL AND AXLE, WHEEL AND AXLE, INCLINED PLANE, LEVER
+108999|q|["-36", "-35"]
+109011|q|["with a length of 4 meters", "with a base of 4 meters"]
+109466|drop|
+109481|both|HELIUM
+109539|q|["is being proposed for use", "was proposed for use"]
+109592|q|["electrons of 5 eV", "electrons of 54 eV"]
+109616|q|["now obsolete device", "device"]
+109700|drop|
+109722|q|["true of the Zeeman effect.", "true of the normal Zeeman effect."]
+109760|both|CMS
+109884|q|["a frictionless ramp", "a ramp, rolling without slipping,"]
+110305|a|WATT
+110341|a|Isothermal expansion, Adiabatic expansion, Isothermal compression, Adiabatic compression
+110400|drop|
+110880|q|["the string is doubled?", "the string is doubled and the ball's speed stays the same?"]
+110918|a|1, 3, 2
+111008|q|["does the forklift exert?", "does the forklift exert while lifting?"]
+111296|drop|
+111598|q|["attached to a string with", "attached to a spring with"]
+111672|q|["a voltage of 50 volts and a current of 4 Amperes", "a peak voltage of 50 volts and a peak current of 4 Amperes"]
+111687|q|["has a frequency of 10 s", "has a frequency of 10 Hz"]
+111687|a|10 Hz
+111714|q|["How long will it take for these two balls to collide?", "How long after the second throw will these two balls collide?"]
+111777|q|["What is the distance, in wavelengths, between two neighboring bands?", "By how many wavelengths do the path differences of a bright band and a neighboring dark band differ?"]
+111813|q|["-23 C and 77 C", "77 C and -23 C"]
+111953|q|["is fired off", "is fired horizontally off"]
+111992|both|WILHELM WIEN
+112170|drop|
+112175|rm|
+112207|q|["Ohm's law states that", "According to Ohm's law, for a wire at a fixed voltage"]
+112304|q|["pushes P-type electrons into N-type", "pushes N-type electrons into P-type"]
+112418|q|["Two wave crests 45°", "Two points on a wave 45°"]
+112423|q|["A ball is launched at", "A ball is launched from a tall cliff at"]
+112425|q|["can be increased by raising", "can always be increased by raising"]
+112500|drop|
+112508|q|["which is always conserved", "which is conserved in strong interactions"]
+112513|q|["Jack and Jill are on", "Jack and Jane are on"]
+112596|q|["rests on top of a ramp", "slides down a ramp"]
+112633|q|["above the vertical", "above the horizontal"]
+112651|q|["released from rest and rolls down", "released from rest slides down"]
+112651|q|["as it rolls down the ramp", "as it slides down the ramp"]
+112658|drop|
+112795|q|["The coefficient of static friction between the box and ramp is 0.5. ", ""]
+112866|q|["the difference in heights between the right and left sides is 30 mm", "the mercury stands 30 mm higher on the right side than on the left"]
+112936|q|["the adiabatic is decreasing, the isothermal is decreasing", "the adiabatic is decreasing, the isothermal is increasing"]
+113090|q|["the unit of mechanical horsepower", "the unit of horsepower"]
+113093|q|["work are done on 1 mol", "work are done adiabatically on 1 mol"]
+113269|q|["is increased by 7", "is increased by a factor of 7"]
+113271|q|["the period decreased by 3", "the period decreased by a factor of 3"]
+113396|drop|
+113523|q|["How many meters long is one wave of a gamma-ray?", "To the nearest power of ten, how many meters long is one wave of a typical gamma-ray?"]
+113534|q|["Which has more kinetic energy:", "At the same speed, which has more kinetic energy:"]
+113536|q|["when it pushed a distance of", "when it is lifted a distance of"]
+113546|q|["is used for weight?", "is used for mass?"]
+113553|rm|
+113655|drop|
+114004|q|["if two forces repel", "if two charges repel"]
+114042|both|OPTICS
+114076|q|["the root mean square is", "the root mean square displacement is"]
+114094|both|GALILEO GALILEI
+114328|drop|
+114446|drop|
+114455|q|["whose discovery may prove", "whose discovery confirmed"]
+114664|drop|
+114716|q|["is the force done by", "is the work done by"]
+114777|q|["Electro magnetic force splits", "Electroweak force splits"]
+114827|q|["in an organ pipe with", "in an open organ pipe with"]
+114854|q|["confused with a position,", "confused with a positron,"]
+114906|drop|
+114907|q|["collides with a 2 kg", "collides with and sticks to a 2 kg"]
+114937|q|["Find the acceleration of an object moving with simple harmonic motion, given that the spring constant is -500", "Find the magnitude of the acceleration of an object moving with simple harmonic motion, given that the spring constant is 500"]
+114949|drop|
+115080|both|10
+115139|q|["the tube length of an eyepiece", "the tube length of a microscope"]
+115224|drop|
+115455|q|["on a 10 kilogram object.", "on a 10 kilogram object initially at rest."]
+115461|q|["In a circular orbit,", "In circular motion at a fixed radius,"]
+6765|drop|
+6766|q|["in anaerobic conditions", "even in aerobic conditions"]
+6911|q|["the nucleotide, adenine", "the nucleobase, adenine"]
+6961|drop|
+24594|q|["a single peptide of dynein", "a single molecule of cytoplasmic dynein"]
+24919|q|["differentiated T cells", "immature T cells"]
+24933|a|5’ AATCGATT 3’
+30131|q|["autosomal dominant disease", "autosomal recessive disease"]
+34124|drop|
+34273|q|["subphylum Cestoda", "class Cestoda"]
+34372|both|CAPSULE; sporangium
+34376|q|["a mysterious virus", "an equine encephalitis virus"]
+34420|q|["Channel protein that", "Transport protein that"]
+34529|q|["the process of protein digestion", "the process of digestion"]
+34572|q|["90% of water", "Most water"]
+34600|drop|
+34611|q|["in the thylakoid lumen", "in the stroma"]
+34622|drop|
+34638|q|["plasma hemoglobin", "plasma albumin"]
+34669|q|["nucleotide base pairs", "nucleotide bases"]
+34670|q|["what two base pairs of DNA", "what two bases of DNA"]
+34678|q|["two species become", "two populations of a species become"]
+34725|q|["naturally occurring amino acids", "naturally occurring nucleotides"]
+85838|a|2, 4, 3, 1
+95418|q|["this mutation occurs, thus leading to","a mutation occurs, thus leading to"]
+95611|drop|
+118167|q|["invented what kind of of microscope", "made and used what kind of microscope"]
+118252|q|["Mammals have", "Humans have"]
+118303|q|["effect of ethylene on plants", "effect of ethylene on aging leaves"]
+118343|drop|
+118402|q|["What was invented in the 1950s that allowed", "What instrument, introduced to biology in the 1950s, allowed"]
+118454|drop|
+118565|q|["The only mammalian example","The best-known mammalian example"]
+118608|drop|
+118656|drop|
+118758|drop|
+118765|drop|
+118793|drop|
+121215|both|RETROVIRUSES
+122298|q|["bony plates that compose", "horny plates that cover"]
+122116|drop|
+118976|drop|
+122141|drop|
+118975|drop|
+6855|drop|
+6740|q|["an aqueous suspension of metal clusters","a suspension of metal clusters"]
+6910|q|["(2R,2S)-2,3-dibromobutane","(2R,3S)-2,3-dibromobutane"]
+6927|q|["Pyrimidine Chlorochromate","Pyridinium Chlorochromate"]
+24591|q|["Ca2(AsO4)2 • H2O","Ca2Co(AsO4)2 • 2H2O"]
+24777|drop|
+34118|q|["Lugol’s solution is a mixture of what two elements","Besides those in water, Lugol’s solution contains what two elements"]
+34354|drop|
+34410|q|["following three reagents","following four reagents"]
+34421|q|["a rate constant of 12L^2/mol^2s","a rate constant whose units are L^2/mol^2s"]
+34636|q|["isotope shift","isomer shift"]
+34801|q|["rate at which they can be alkylated","rate at which they react by SN2"]
+24787|rm|
+24488|drop|
+6919|drop|
+34466|both|ZEOLITE
+34643|drop|
+34812|drop|
+34827|q|["which is a methylated form of caffeine. What specific element in theobromine bears this extra methyl group?", "which is a demethylated form of caffeine. What specific element in caffeine bears the extra methyl group?"]
+34857|q|["process of absorption onto", "process of adsorption onto"]
+85902|drop|
+95723|drop|
+95742|q|["the following salts", "the following compounds"]
+96219|drop|
+119000|drop|
+119048|q|["1.4 J/g","1.4 J/g·K"]
+119048|q|["2.1 J/g","2.1 J/g·K"]
+119048|q|["4.2 J/g","4.2 J/g·K"]
+119048|q|["5.7 J/g","5.7 J/g·K"]
+119058|q|["a mole of carbon dioxide?","a mole of carbon dioxide at STP?"]
+119074|both|Vanadium, Iodine, Ruthenium, Sulfur
+119104|drop|
+119162|q|["the only polyatomic ion","the only common polyatomic ion"]
+119170|drop|
+119203|q|["when an atom bonds to an atom bonds to a more","when an atom bonds to a more"]
+119205|drop|
+119238|drop|
+119251|q|["at standard state?","at standard temperature and pressure?"]
+119262|q|["that has one pair","that has one lone pair"]
+119282|both|the strong H-F bond
+119315|q|["most concentrated trace element?","most concentrated trace element in seawater?"]
+119335|q|["of water in joules?", "of water in joules per gram?"]
+119341|drop|
+119378|q|["is a conservative constituent", "is a major conservative constituent"]
+119383|drop|
+119397|q|["most abundant ions", "most abundant dissolved substances"]
+119403|q|["stable structural isomers", "stable isomers"]
+119482|both|FLUORINE, OXYGEN, CHLORINE
+119486|drop|
+119510|q|["freezing point of helium?", "freezing point of helium under 25 atmospheres of pressure?"]
+119561|both|SILVER BROMIDE; silver chloride; silver iodide
+34750|drop|
+95807|q|["by a month","by about two weeks"]
+119740|q|["Michael Staudinger","Michael Studinger"]
+6925|drop|
+6926|q|["also known as chrysolite","also known as chrysotile"]
+6935|drop|
+24485|q|["the such ability, found near the mixed layer?","this ability?"]
+24527|q|["which is Megaparsecs away","which is hundreds of Megaparsecs away"]
+24528|q|["observed in a far off galaxy","observed in our own galaxy"]
+24528|q|["distance to the galaxy","distance to the supernova"]
+24632|drop|
+24656|q|["revisit the earliest fishes", "revisit the Age of Fishes"]
+24661|q|["2 most abundant elements", "2 most abundant dissolved elements"]
+24665|drop|
+24671|q|["of the following epochs", "of the following periods"]
+24720|q|["silicate cation", "silicate anion"]
+24729|drop|
+24949|q|["to its mass distribution?", "to its luminosity?"]
+30189|q|["is unlikely to harbor a liquid ocean due to its lack of geologic activity, and instead is thought", "was long considered unlikely to harbor a liquid ocean due to its lack of geologic activity, and instead was thought"]
+30190|drop|
+34154|a|2.4 km
+34337|q|["an andesitic composition", "an intermediate composition"]
+34424|q|["tropical cyclones on the equator", "tropical cyclones near the equator"]
+34546|q|["from the diagenesis of shale", "from the metamorphism of shale"]
+34719|q|["in its emission spectrum", "in its spectrum"]
+34841|drop|
+85837|q|["by which process?", "by which agent?"]
+93131|drop|
+95139|rm|
+95272|q|["undergo rapid expansion during an aptly","undergo an aptly"]
+95324|q|["the critical density of the Universe","the density parameter of the Universe"]
+95773|q|["All of Saturn's moons are","Most of Saturn's moons are"]
+95791|q|["a metamorphic form of shale","the lowest-grade metamorphic form of shale"]
+96227|q|["to complete an orbit around the Earth","to complete its cycle of phases"]
+118618|drop|
+119399|rm|
+119419|drop|
+120600|drop|
+120632|q|["-200˚C","-235˚C"]
+120670|a|Z
+120760|q|["four physical theories","four fundamental forces"]
+120784|q|["What is the purpose","What, most precisely, is the purpose"]
+120806|q|["What is proof that","What is evidence that"]
+120847|drop|
+120850|both|white dwarfs
+121003|drop|
+121036|drop|
+121081|q|["just outside Pluto's orbit","just outside Neptune's orbit"]
+121127|q|["decrease or increase of an x-ray","decrease or increase in energy of an x-ray"]
+121174|drop|
+121197|q|["the the climate classification system","the most widely used climate classification system"]
+121219|a|Twice a day (two high tides and two low tides)
+121272|drop|
+121301|drop|
+121315|q|["belt under Earth’s surface where P waves cannot pass through because of refractory by Earth’s core","belt on Earth’s surface that direct P waves cannot reach because of refraction by Earth’s core"]
+121334|q|["stratified glacial till","stratified glacial drift"]
+121385|q|["between barchan and longitudinal","between barchan and transverse"]
+121448|drop|
+121519|drop|
+121530|q|["above the troposphere is","between the troposphere and the thermosphere is"]
+121537|q|["open ends facing upward","open ends facing upwind"]
+121589|a|About 7.3 m/s
+121651|drop|
+121663|drop|
+121707|drop|
+121710|q|["96% of all life on Earth","96% of all marine species"]
+121737|q|["heavy snow for at least 3 hours","falling or blowing snow for at least 3 hours"]
+121780|q|["What time of composition","What type of composition"]
+121803|q|["Who was the first to realize","Which of these scientists was the first to realize"]
+121864|both|4.5 billion years
+121994|drop|
+122059|drop|
+122085|both|At high latitudes (near the poles)
+122259|q|["the planet that each of","the planet whose system each of"]
+125931|q|["the water surrounding a typical","the fluid venting from a typical"]
+126302|q|["2000 trial of releasing over 8500 kg of iron","1999 trial of releasing over 8500 kg of iron sulfate"]
+6787|q|["could be the greatest GCD of","could be the GCD of"]
+6839|a|10
+6972|a|19
+24789|q|["(2, 3)","(2, 11)"]
+34129|q|["[a,b] (the open interval","(a,b) (the open interval"]
+34157|a|5
+34340|drop|
+34370|q|["AB = 6 and BC = 8","AB = 8 and BC = 6"]
+34469|q|["sin θ = √2/2","sin θ = 1/2"]
+34489|rm|
+34553|a|Y
+34568|q|["is filled such that","is filled with the integers 1 to 8, each used once, such that"]
+34612|q|["csc(x)-sin(x)","(csc(x)-sin(x))/cos(x)"]
+34751|q|["it must be:","in terms of its side lengths it must be:"]
+96084|q|["which only contains one surface", "which has only one side"]
+120099|q|["two consecutive even integers", "two consecutive positive even integers"]
+120100|q|["two consecutive integers", "two consecutive positive integers"]
+120141|drop|
+120185|drop|
+120219|drop|
+120252|q|["two consecutive positive integers", "two consecutive positive odd integers"]
+120318|q|["The mean of set Y is 10", "The mean of set Y, independent of X, is 10"]
+120324|drop|
+120386|q|["regular Archimedean solids", "Archimedean solids"]
+120428|drop|
+120442|q|["no two cubes of integers greater than two sum to a cube", "no two nth powers of positive integers sum to an nth power for n greater than two"]
+6741|q|["off a table at 3,", "off a table at 3 meters per second,"]
+6804|q|["200Nm", "200 N/m"]
+6815|q|["A force of 3N is applied,", "A force of 3N is applied to the 2kg block,"]
+6850|q|["varies according to the equation", "varies with its position t, in meters, according to the equation"]
+6851|q|["the electron follows", "the particle follows"]
+24464|drop|
+24686|drop|
+24714|drop|
+24724|drop|
+24927|q|["The electric field due to any spherical distribution of charge", "The electric field outside any spherically symmetric distribution of charge"]
+30172|q|["the bulb thickness is 0.1 cm", "the bulb thickness is 0.1 cm and the permeability of the glass to helium is 1 × 10^-9 cm^2 s^-1 atm^-1"]
+34112|a|1.9 m (or 2 m)
+34137|q|["what is the energy stored in", "what is the energy stored per unit volume in"]
+34389|q|["rolling without spinning", "rolling without slipping"]
+34403|q|["by 5 degrees", "by about 1 degree"]
+34416|q|["Maxwell’s laws can be treated", "Plasmas can be treated"]
+34427|q|["linearly depleted until", "linearly converted entirely into energy until"]
+34658|q|["cross product of force and radius", "cross product of radius and force"]
+34761|both|URANIUM-239
+34817|q|["A 0.2-meter cubed block", "A 0.2-cubic-meter block"]
+93311|drop|
+93368|drop|
+93607|drop|
+93706|q|["It equals the line integral", "It equals the negative line integral"]
+93807|q|["From 1903 to 1913", "From 1909 to 1913"]
+93953|q|["independently discovered self-induction", "independently discovered mutual induction"]
+93954|q|["discovery of self-induction", "discovery of mutual induction"]
+93976|q|["in 1934", "in the early 1930s"]
+94018|q|["behind the focus", "beyond the focus"]
+94061|a|e^-2
+94187|drop|
+94207|q|["the exhaust is combined with the intake", "the power stroke is combined with compression"]
+94244|both|CENTRIFUGAL FORCE
+94252|q|["moving in parallel directions", "moving in parallel directions at the same speed"]
+94353|drop|
+94443|drop|
+94640|q|["which fundamental SI units", "which SI units"]
+94668|q|["Rigidity Modulus", "Section Modulus"]
+94718|q|["is how many meters?", "is how many meters, in terms of g?"]
+94756|drop|
+94784|drop|
+94815|drop|
+94852|drop|
+94868|q|["flux through a surface", "flux through a closed surface"]
+94898|drop|
+94909|drop|
+94914|drop|
+94922|drop|
+95366|q|["an insulating cylindrical container", "a cylindrical container"]
+95515|q|["detected by LIGO in February", "announced by LIGO in February"]
+119225|drop|
+119676|q|["in SI base units", "in SI units"]
+119692|q|["constant velocity 1 m/s", "constant speed 1 m/s"]
+119698|both|82
+119784|q|["dipole", "radial"]
+119826|q|["slides down an inclined plane", "slides from rest down an inclined plane"]
+119895|a|Specific heat (or specific heat capacity)
+120020|q|["elektros", "elektron"]
+120026|drop|
+120053|q|["the light passing by quasars appear to bend", "the light from quasars appears to bend"]
+120056|q|["gravity wave", "gravitational wave"]
+120070|q|["radius of 3,", "radius of 3 m,"]
+122114|q|["invented this instrument", "invented this type of barometer"]
+120084|q|["Low-frequency phonons", "Optical phonons"]
+74402|q|["parts of the meristematic zone in the root", "parts of the root tip"]
+74415|q|["be able to invade a population when rare", "resist invasion by rare alternative strategies"]
+74439|q|["make AV node cells less excitable", "make AV node cells conduct impulses more slowly"]
+74440|q|["four lung capacities", "four lung volumes"]
+74443|q|["Heuring-bruer reflex relies on what class of receptors within alveoli", "Hering-Breuer reflex relies on what class of receptors within the lungs"]
+74444|drop|
+74489|q|["choroidal neovascularization", "retinal neovascularization"]
+117782|q|["Lateral line", "Dorsal fin"]
+117784|q|["consume plastic in the ocean", "consume PET plastic"]
+117887|a|Y
+117915|q|["appendages", "legs"]
+117960|q|["two taxonomic superfamilies", "two main groups"]
+43796|q|["discovered by Fritz Haber to speed up", "discovered to speed up"]
+117935|q|["affect sound velocity?", "affect sound velocity in seawater?"]
+== APPLIED
+102162|q|["hadrons and leptons","quarks and leptons"]
+102192|q|["Which particle accelerator is","Which particle accelerator laboratory is"]
+102343|q|["other fissile materials","fertile materials"]
+102429|q|["with mass 6kg","with mass 6kg that is at rest"]
+102438|q|[", after observing canal rays",""]
+102510|q|["constant current of 6V","constant voltage of 6V"]
+102551|q|["on earth's surface","on a planet's surface"]
+102644|q|["confinement time and temperature","plasma density and confinement time"]
+103130|q|["electrons or positrons","electrons"]
+103901|q|["if its mass is doubled","if its mass is doubled while its angular momentum and size stay the same"]
+105232|q|["for 3 meters","at 3 meters from the pivot"]
+105355|q|["the size of a rhenium nucleus","the mass of a rhenium nucleus"]
+105377|q|["What free subatomic particle","What unstable free subatomic particle"]
+105454|q|["the opposite of electron capture","an alternative to electron capture"]
+105863|q|["is energy completely conserved","is kinetic energy completely conserved"]
+106089|q|["distance is 0.4 m","wavelength is 0.4 m"]
+106489|q|["is a standard for","was long a standard for"]
+106616|q|["density of a body","mean density of a black hole"]
+106617|q|["radians and all of the light is reflected","radians, the smallest angle at which all of the light is reflected"]
+106626|q|["and a rocket with an initial total mass that is 99% fuel","and a rocket with the same initial total mass that is 99% fuel"]
+106690|q|["to travel 20 m/s","to reach a speed of 20 m/s"]
+106741|q|["the motion of a sliding object","the motion of an object at rest"]
+106818|q|["lifetime of any subatomic particle","lifetime of any unstable subatomic particle"]
+106950|q|["in m/s, on","in m/s^2, on"]
+107448|q|["what is the same for","what is the name for"]
+108670|q|["From Milligan's experiment, what SI unit was derived?","In what SI unit is the quantity found by Millikan's oil drop experiment measured?"]
+108999|q|["-36","-35"]
+109011|q|["with a length of 4 meters","with a base of 4 meters"]
+109539|q|["is being proposed for use","was proposed for use"]
+109592|q|["electrons of 5 eV","electrons of 54 eV"]
+109616|q|["now obsolete device","device"]
+109884|q|["a frictionless ramp","a ramp, rolling without slipping,"]
+110880|q|["the string is doubled?","the string is doubled and the ball's speed stays the same?"]
+111008|q|["does the forklift exert?","does the forklift exert while lifting?"]
+111598|q|["attached to a string with","attached to a spring with"]
+111687|q|["has a frequency of 10 s","has a frequency of 10 Hz"]
+111714|q|["How long will it take for these two balls to collide?","How long after the second throw will these two balls collide?"]
+111813|q|["-23 C and 77 C","77 C and -23 C"]
+111953|q|["is fired off","is fired horizontally off"]
+112418|q|["Two wave crests 45°","Two points on a wave 45°"]
+112508|q|["which is always conserved","which is conserved in strong interactions"]
+112513|q|["Jack and Jill are on","Jack and Jane are on"]
+112596|q|["rests on top of a ramp","slides down a ramp"]
+112633|q|["above the vertical","above the horizontal"]
+112651|q|["released from rest and rolls down","released from rest slides down"]
+112651|q|["as it rolls down the ramp","as it slides down the ramp"]
+112866|q|["the difference in heights between the right and left sides is 30 mm","the mercury stands 30 mm higher on the right side than on the left"]
+112936|q|["the adiabatic is decreasing, the isothermal is decreasing","the adiabatic is decreasing, the isothermal is increasing"]
+113090|q|["the unit of mechanical horsepower","the unit of horsepower"]
+113093|q|["work are done on 1 mol","work are done adiabatically on 1 mol"]
+113269|q|["is increased by 7","is increased by a factor of 7"]
+113271|q|["the period decreased by 3","the period decreased by a factor of 3"]
+113534|q|["Which has more kinetic energy:","At the same speed, which has more kinetic energy:"]
+113536|q|["when it pushed a distance of","when it is lifted a distance of"]
+113546|q|["is used for weight?","is used for mass?"]
+114004|q|["if two forces repel","if two charges repel"]
+114076|q|["the root mean square is","the root mean square displacement is"]
+114455|q|["whose discovery may prove","whose discovery confirmed"]
+114716|q|["is the force done by","is the work done by"]
+114777|q|["Electro magnetic force splits","Electroweak force splits"]
+114827|q|["in an organ pipe with","in an open organ pipe with"]
+114854|q|["confused with a position,","confused with a positron,"]
+114907|q|["collides with a 2 kg","collides with and sticks to a 2 kg"]
+114937|q|["Find the acceleration of an object moving with simple harmonic motion, given that the spring constant is -500","Find the magnitude of the acceleration of an object moving with simple harmonic motion, given that the spring constant is 500"]
+115139|q|["the tube length of an eyepiece","the tube length of a microscope"]
+115455|q|["on a 10 kilogram object.","on a 10 kilogram object initially at rest."]
+115461|q|["In a circular orbit,","In circular motion at a fixed radius,"]
+6766|q|["in anaerobic conditions","even in aerobic conditions"]
+6911|q|["the nucleotide, adenine","the nucleobase, adenine"]
+24594|q|["a single peptide of dynein","a single molecule of cytoplasmic dynein"]
+24919|q|["differentiated T cells","immature T cells"]
+30131|q|["autosomal dominant disease","autosomal recessive disease"]
+34273|q|["subphylum Cestoda","class Cestoda"]
+34420|q|["Channel protein that","Transport protein that"]
+34529|q|["the process of protein digestion","the process of digestion"]
+34572|q|["90% of water","Most water"]
+34611|q|["in the thylakoid lumen","in the stroma"]
+34638|q|["plasma hemoglobin","plasma albumin"]
+34669|q|["nucleotide base pairs","nucleotide bases"]
+34670|q|["what two base pairs of DNA","what two bases of DNA"]
+34678|q|["two species become","two populations of a species become"]
+34725|q|["naturally occurring amino acids","naturally occurring nucleotides"]
+95418|q|["this mutation occurs, thus leading to","a mutation occurs, thus leading to"]
+118167|q|["invented what kind of of microscope","made and used what kind of microscope"]
+118252|q|["Mammals have","Humans have"]
+118402|q|["What was invented in the 1950s that allowed","What instrument, introduced to biology in the 1950s, allowed"]
+118565|q|["The only mammalian example","The best-known mammalian example"]
+122298|q|["bony plates that compose","horny plates that cover"]
+6740|q|["an aqueous suspension of metal clusters","a suspension of metal clusters"]
+6910|q|["(2R,2S)-2,3-dibromobutane","(2R,3S)-2,3-dibromobutane"]
+6927|q|["Pyrimidine Chlorochromate","Pyridinium Chlorochromate"]
+24591|q|["Ca2(AsO4)2 • H2O","Ca2Co(AsO4)2 • 2H2O"]
+34118|q|["Lugol’s solution is a mixture of what two elements","Besides those in water, Lugol’s solution contains what two elements"]
+34410|q|["following three reagents","following four reagents"]
+34421|q|["a rate constant of 12L^2/mol^2s","a rate constant whose units are L^2/mol^2s"]
+34636|q|["isotope shift","isomer shift"]
+34801|q|["rate at which they can be alkylated","rate at which they react by SN2"]
+34827|q|["which is a methylated form of caffeine. What specific element in theobromine bears this extra methyl group?","which is a demethylated form of caffeine. What specific element in caffeine bears the extra methyl group?"]
+34857|q|["process of absorption onto","process of adsorption onto"]
+95742|q|["the following salts","the following compounds"]
+119048|q|["1.4 J/g","1.4 J/g·K"]
+119048|q|["2.1 J/g","2.1 J/g·K"]
+119048|q|["4.2 J/g","4.2 J/g·K"]
+119048|q|["5.7 J/g","5.7 J/g·K"]
+119058|q|["a mole of carbon dioxide?","a mole of carbon dioxide at STP?"]
+119162|q|["the only polyatomic ion","the only common polyatomic ion"]
+119203|q|["when an atom bonds to an atom bonds to a more","when an atom bonds to a more"]
+119251|q|["at standard state?","at standard temperature and pressure?"]
+119262|q|["that has one pair","that has one lone pair"]
+119315|q|["most concentrated trace element?","most concentrated trace element in seawater?"]
+119335|q|["of water in joules?","of water in joules per gram?"]
+119378|q|["is a conservative constituent","is a major conservative constituent"]
+119397|q|["most abundant ions","most abundant dissolved substances"]
+119403|q|["stable structural isomers","stable isomers"]
+119510|q|["freezing point of helium?","freezing point of helium under 25 atmospheres of pressure?"]
+95807|q|["by a month","by about two weeks"]
+119740|q|["Michael Staudinger","Michael Studinger"]
+6926|q|["also known as chrysolite","also known as chrysotile"]
+24485|q|["the such ability, found near the mixed layer?","this ability?"]
+24527|q|["which is Megaparsecs away","which is hundreds of Megaparsecs away"]
+24528|q|["observed in a far off galaxy","observed in our own galaxy"]
+24528|q|["distance to the galaxy","distance to the supernova"]
+24661|q|["2 most abundant elements","2 most abundant dissolved elements"]
+24671|q|["of the following epochs","of the following periods"]
+24720|q|["silicate cation","silicate anion"]
+24949|q|["to its mass distribution?","to its luminosity?"]
+30189|q|["is unlikely to harbor a liquid ocean due to its lack of geologic activity, and instead is thought","was long considered unlikely to harbor a liquid ocean due to its lack of geologic activity, and instead was thought"]
+34337|q|["an andesitic composition","an intermediate composition"]
+34424|q|["tropical cyclones on the equator","tropical cyclones near the equator"]
+34546|q|["from the diagenesis of shale","from the metamorphism of shale"]
+34719|q|["in its emission spectrum","in its spectrum"]
+85837|q|["by which process?","by which agent?"]
+95272|q|["undergo rapid expansion during an aptly","undergo an aptly"]
+95324|q|["the critical density of the Universe","the density parameter of the Universe"]
+95773|q|["All of Saturn's moons are","Most of Saturn's moons are"]
+95791|q|["a metamorphic form of shale","the lowest-grade metamorphic form of shale"]
+96227|q|["to complete an orbit around the Earth","to complete its cycle of phases"]
+120632|q|["-200˚C","-235˚C"]
+120760|q|["four physical theories","four fundamental forces"]
+121081|q|["just outside Pluto's orbit","just outside Neptune's orbit"]
+121127|q|["decrease or increase of an x-ray","decrease or increase in energy of an x-ray"]
+121197|q|["the the climate classification system","the most widely used climate classification system"]
+121315|q|["belt under Earth’s surface where P waves cannot pass through because of refractory by Earth’s core","belt on Earth’s surface that direct P waves cannot reach because of refraction by Earth’s core"]
+121334|q|["stratified glacial till","stratified glacial drift"]
+121530|q|["above the troposphere is","between the troposphere and the thermosphere is"]
+121537|q|["open ends facing upward","open ends facing upwind"]
+121710|q|["96% of all life on Earth","96% of all marine species"]
+121737|q|["heavy snow for at least 3 hours","falling or blowing snow for at least 3 hours"]
+121780|q|["What time of composition","What type of composition"]
+121803|q|["Who was the first to realize","Which of these scientists was the first to realize"]
+122259|q|["the planet that each of","the planet whose system each of"]
+125931|q|["the water surrounding a typical","the fluid venting from a typical"]
+126302|q|["2000 trial of releasing over 8500 kg of iron","1999 trial of releasing over 8500 kg of iron sulfate"]
+6787|q|["could be the greatest GCD of","could be the GCD of"]
+24789|q|["(2, 3)","(2, 11)"]
+34129|q|["[a,b] (the open interval","(a,b) (the open interval"]
+34370|q|["AB = 6 and BC = 8","AB = 8 and BC = 6"]
+34469|q|["sin θ = √2/2","sin θ = 1/2"]
+34568|q|["is filled such that","is filled with the integers 1 to 8, each used once, such that"]
+96084|q|["which only contains one surface","which has only one side"]
+120099|q|["two consecutive even integers","two consecutive positive even integers"]
+120100|q|["two consecutive integers","two consecutive positive integers"]
+120252|q|["two consecutive positive integers","two consecutive positive odd integers"]
+120318|q|["The mean of set Y is 10","The mean of set Y, independent of X, is 10"]
+120386|q|["regular Archimedean solids","Archimedean solids"]
+120442|q|["no two cubes of integers greater than two sum to a cube","no two nth powers of positive integers sum to an nth power for n greater than two"]
+6741|q|["off a table at 3,","off a table at 3 meters per second,"]
+6804|q|["200Nm","200 N/m"]
+6815|q|["A force of 3N is applied,","A force of 3N is applied to the 2kg block,"]
+6850|q|["varies according to the equation","varies with its position t, in meters, according to the equation"]
+6851|q|["the electron follows","the particle follows"]
+24927|q|["The electric field due to any spherical distribution of charge","The electric field outside any spherically symmetric distribution of charge"]
+34137|q|["what is the energy stored in","what is the energy stored per unit volume in"]
+34389|q|["rolling without spinning","rolling without slipping"]
+34403|q|["by 5 degrees","by about 1 degree"]
+34416|q|["Maxwell’s laws can be treated","Plasmas can be treated"]
+34658|q|["cross product of force and radius","cross product of radius and force"]
+34817|q|["A 0.2-meter cubed block","A 0.2-cubic-meter block"]
+93706|q|["It equals the line integral","It equals the negative line integral"]
+93807|q|["From 1903 to 1913","From 1909 to 1913"]
+93953|q|["independently discovered self-induction","independently discovered mutual induction"]
+93954|q|["discovery of self-induction","discovery of mutual induction"]
+93976|q|["in 1934","in the early 1930s"]
+94018|q|["behind the focus","beyond the focus"]
+94252|q|["moving in parallel directions","moving in parallel directions at the same speed"]
+94640|q|["which fundamental SI units","which SI units"]
+94718|q|["is how many meters?","is how many meters, in terms of g?"]
+94868|q|["flux through a surface","flux through a closed surface"]
+95366|q|["an insulating cylindrical container","a cylindrical container"]
+95515|q|["detected by LIGO in February","announced by LIGO in February"]
+119692|q|["constant velocity 1 m/s","constant speed 1 m/s"]
+119826|q|["slides down an inclined plane","slides from rest down an inclined plane"]
+120020|q|["elektros","elektron"]
+120053|q|["the light passing by quasars appear to bend","the light from quasars appears to bend"]
+120056|q|["gravity wave","gravitational wave"]
+120070|q|["radius of 3,","radius of 3 m,"]
+122114|q|["invented this instrument","invented this type of barometer"]
+74402|q|["parts of the meristematic zone in the root","parts of the root tip"]
+74439|q|["make AV node cells less excitable","make AV node cells conduct impulses more slowly"]
+74440|q|["four lung capacities","four lung volumes"]
+74443|q|["Heuring-bruer reflex relies on what class of receptors within alveoli","Hering-Breuer reflex relies on what class of receptors within the lungs"]
+74489|q|["choroidal neovascularization","retinal neovascularization"]
+117784|q|["consume plastic in the ocean","consume PET plastic"]
+117915|q|["appendages","legs"]
+117960|q|["two taxonomic superfamilies","two main groups"]
+102115|q|["that is or are equal and nonzero", "that is or are nonzero and equal to at least one other choice"]
+102570|q|["During the Hall Effect, materials conduct", "Materials with a positive Hall coefficient conduct"]
+102697|q|["Along the plane of the loop, in which direction does energy transfer in the form of electromagnetic radiation occur?", "Along the plane of the loop, inside it, in which direction does the electromagnetic field carry energy?"]
+104961|q|["and change kinetic energies", "and keep the same total kinetic energy"]
+106650|q|["determine the strength", "use the dipole approximation to determine the strength"]
+107318|q|["Name the method of transforming", "Name the effect by which some crystals transform"]
+108391|q|["5 kg of aluminum from", "5 kg of aluminum, which has a specific heat of 902 J/kg·K, from"]
+109722|q|["true of the Zeeman effect.", "true of the normal Zeeman effect."]
+111672|q|["a voltage of 50 volts and a current of 4 Amperes", "a peak voltage of 50 volts and a peak current of 4 Amperes"]
+111777|q|["What is the distance, in wavelengths, between two neighboring bands?", "By how many wavelengths do the path differences of a bright band and a neighboring dark band differ?"]
+112207|q|["Ohm's law states that", "According to Ohm's law, for a wire at a fixed voltage"]
+112304|q|["pushes P-type electrons into N-type", "pushes N-type electrons into P-type"]
+112423|q|["A ball is launched at", "A ball is launched from a tall cliff at"]
+112425|q|["can be increased by raising", "can always be increased by raising"]
+112795|q|["The coefficient of static friction between the box and ramp is 0.5. ", ""]
+113523|q|["How many meters long is one wave of a gamma-ray?", "To the nearest power of ten, how many meters long is one wave of a typical gamma-ray?"]
+34376|q|["a mysterious virus", "an equine encephalitis virus"]
+118303|q|["effect of ethylene on plants", "effect of ethylene on aging leaves"]
+24656|q|["revisit the earliest fishes", "revisit the Age of Fishes"]
+120806|q|["What is proof that","What is evidence that"]
+121385|q|["between barchan and longitudinal","between barchan and transverse"]
+34612|q|["csc(x) - sin(x)","(csc(x) - sin(x)) / cos(x)"]
+34751|q|["it must be:","in terms of its side lengths it must be:"]
+30172|q|["the bulb thickness is 0.1 cm", "the bulb thickness is 0.1 cm and the permeability of the glass to helium is 1 × 10^-9 cm^2 s^-1 atm^-1"]
+34427|q|["linearly depleted until", "linearly converted entirely into energy until"]
+94207|q|["the exhaust is combined with the intake", "the power stroke is combined with compression"]
+94668|q|["Rigidity Modulus", "Section Modulus"]
+119676|q|["in SI base units", "in SI units"]
+119784|q|["dipole", "radial"]
+120084|q|["Low-frequency phonons", "Optical phonons"]
+74415|q|["be able to invade a population when rare", "resist invasion by rare alternative strategies"]
+117782|q|["Lateral line", "Dorsal fin"]
+43796|q|["discovered by Fritz Haber to speed up", "discovered to speed up"]
+117935|q|["affect sound velocity?", "affect sound velocity in seawater?"]
+121589|q|["wavelength 35 meters","wavelength 350 meters"]
+112175|q|["10^-6 sec","10^-9 sec"]
+112175|q|["+ Baryon","+ Quark"]
+113553|q|["How many meters long is one wave of a radio wave?","To the nearest power of ten, how many meters long is one wave of a 300-kilohertz radio wave?"]
+24787|q|["in increasing metal to carbonyl bond length","in increasing number of d electrons on each metal atom"]
+95139|q|["solar year","anomalistic year"]
+119399|q|["icebergs melting in the ocean","sea ice forming in the ocean"]
+120784|q|["What is the purpose","What, most precisely, is the purpose"]
+120784|q|["To measure the intensity of Earthquakes","To measure the energy released by Earthquakes"]
+34489|q|["each acute angle in a regular 100-pointed star","each tip of the sharpest regular 100-pointed star, the {100/49} star polygon"]
+102871|ac|TERMINAL VELOCITY
+102871|ac|SETTLING VELOCITY
+105312|ac|ALBERT GHIORSO
+107196|a|POWER
+107315|ac|RUDOLF CLAUSIUS
+107835|ac|GREEN
+107835|ac|YELLOW-GREEN
+108062|a|Y
+108376|ac|WATTS PER SQUARE METER
+108376|ac|MICROWATTS PER SQUARE CENTIMETER
+108376|ac|MILLIWATTS PER SQUARE CENTIMETER
+108456|a|√k / 7 rad/s
+108713|ac|PHOTON, GLUON, W BOSON, Z BOSON
+108976|ac|LEVER, WHEEL AND AXLE, WHEEL AND AXLE, INCLINED PLANE, LEVER
+109481|ac|HELIUM
+109760|ac|CMS
+110305|a|WATT
+110341|a|Isothermal expansion, Adiabatic expansion, Isothermal compression, Adiabatic compression
+110918|a|1, 3, 2
+111687|a|10 Hz
+111992|ac|WILHELM WIEN
+114042|ac|OPTICS
+114094|ac|GALILEO GALILEI
+115080|ac|10
+24933|a|5' AATCGATT 3'
+34372|ac|CAPSULE
+34372|ac|SPORANGIUM
+85838|a|2, 4, 3, 1
+121215|ac|RETROVIRUSES
+34466|ac|ZEOLITE
+119074|ac|Vanadium, Iodine, Ruthenium, Sulfur
+119282|ac|the strong H-F bond
+119482|ac|FLUORINE, OXYGEN, CHLORINE
+119561|ac|SILVER BROMIDE; silver chloride; silver iodide
+34154|a|2.4 km
+120670|a|Z
+120850|ac|white dwarfs
+121864|ac|4.5 billion years
+122085|ac|At high latitudes (near the poles)
+6839|a|10
+6972|a|19
+34157|a|5
+34553|a|Y
+34761|ac|URANIUM-239
+94061|a|e^-2
+94244|ac|CENTRIFUGAL FORCE
+119698|ac|82
+117887|a|Y
+102680|a|28 METERS PER SECOND
+121219|a|Twice a day (two high tides and two low tides)
+34112|a|1.9 m (or 2 m)
+106741|a|Y
+108999|a|W
+34489|a|π/50
+119895|a|Specific heat

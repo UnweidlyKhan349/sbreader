@@ -56,7 +56,7 @@
 [
 {"i":89052,"m":0,"set":{"n":15,"q":"The WHO is the abbreviated name for what international scientific organization?"}}],
 [
-{"i":89053,"m":0,"set":{"s":"phys","n":15,"a.ax":["Cavendish torsion balance"]}}],
+{"i":89053,"m":0,"set":{"s":"phys","n":15,"a.ax":["Cavendish torsion balance","torsion pendulum"]}}],
 [
 {"i":89054,"m":0,"set":{"n":16}}],
 [
@@ -80,7 +80,7 @@
 [
 {"i":89064,"m":0,"set":{"n":21,"c.W":"π","c.X":"2π","c.Y":"4π","c.Z":"1/2 π","a.t":"4π"},"sub":{"a":["t","l"]}}],
 [
-{"i":89065,"m":0,"set":{"n":21}}],
+{"i":89065,"m":0,"set":{"n":21,"q":"What is the total angular distance in degrees around a sphere?"}}],
 [
 {"i":89066,"m":0,"set":{"s":"math","n":22}}],
 [
@@ -104,7 +104,7 @@
 [
 {"i":89076,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
-{"i":89077,"m":0,"set":{"n":2}}],
+{"i":89077,"m":0,"set":{"n":2,"a.ax":["GENERA"]}}],
 [
 {"i":89078,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
@@ -132,7 +132,7 @@
 [
 {"i":89090,"m":0,"set":{"n":9,"a.ax":["escape speed","escape velocity of Earth"]}}],
 [
-{"i":89091,"m":0,"set":{"n":10}}],
+{"i":89091,"m":0,"set":{"n":10,"a.ax":["FUNGUSES"]}}],
 [
 {"i":89092,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
@@ -172,7 +172,7 @@
 [
 {"i":89110,"m":0,"set":{"n":19}}],
 [
-{"i":89111,"m":0,"set":{"n":20},"sub":{"a":["t","l"]}}],
+{"i":89111,"m":0,"set":{"n":20,"q":"In the Australian summer night sky, which of the following is true regarding the constellation Orion:"},"sub":{"a":["t","l"]}}],
 [
 {"i":89112,"m":0,"set":{"n":20}}],
 [
@@ -192,23 +192,23 @@
 [
 {"i":89120,"m":0,"set":{"n":25,"c.W":"6.0 × 10^-9","c.X":"6.0 × 10^-7","c.Y":"6.0 × 10^-5","c.Z":"6.0 × 10^-2","a.t":"6.0 × 10^-5"},"sub":{"a":["t","l"]}}],
 [
-{"i":89121,"m":0,"set":{"n":25,"a.ax":["isoelectric pH"]}}],
+{"i":89121,"m":0,"set":{"n":25,"a.ax":["isoelectric pH","pi"]}}],
 [
-{"i":89122,"m":0,"set":{"n":1,"a.ax":["infrasound","infrasonic sound"]}}],
+{"i":89122,"m":0,"set":{"n":1,"a.ax":["infrasound","infrasonic sound","infrasonic waves"]}}],
 [
 {"i":89123,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
 {"i":89124,"m":0,"set":{"n":2}}],
 [
-{"i":89125,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
+{"i":89125,"m":0,"set":{"n":3,"q":"Spallanzani, Pasteur, and Redi were:"},"sub":{"a":["t","l"]}}],
 [
 {"i":89126,"m":0,"set":{"n":3,"a.t":"the disease organism can be isolated in impure culture"},"sub":{"a":["t","l"]}}],
 [
-{"i":89127,"m":0,"set":{"n":4,"q":"The 29½ days it takes the Moon to complete an orbit around the Earth is called a:"},"sub":{"a":["t","l"]}}],
+{"i":89127,"m":0,"set":{"n":4,"q":"The 29½ days it takes the Moon to go through its phases is called a:"},"sub":{"a":["t","l"]}}],
 [
 {"i":89128,"m":0,"set":{"n":4}}],
 [
-{"i":89129,"m":0,"set":{"n":5}}],
+{"i":89129,"m":0,"set":{"n":5,"a.ax":["parabolic"]}}],
 [
 {"i":89130,"m":0,"set":{"n":5,"a.t":"TWO CHILDREN – ONE BOY AND ONE GIRL","a.ax":["two, one boy one girl"]}}],
 [
@@ -234,7 +234,7 @@
 [
 {"i":89141,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
-{"i":89142,"m":0,"set":{"n":11}}],
+{"i":89142,"m":0,"set":{"n":11,"a.ax":["homoeostasis"]}}],
 [
 {"i":89143,"m":0,"set":{"n":12}}],
 [
@@ -242,7 +242,7 @@
 [
 {"i":89145,"m":0,"set":{"n":13},"sub":{"a":["t","l"]}}],
 [
-{"i":89146,"m":0,"set":{"n":13,"a.t":"10"}}],
+{"i":89146,"m":0,"set":{"n":13,"a.t":"10","a.ax":["16"]}}],
 [
 {"i":89147,"m":0,"set":{"n":14},"sub":{"a":["t","l"]}}],
 [
@@ -254,7 +254,7 @@
 [
 {"i":89151,"m":0,"set":{"n":16},"sub":{"a":["t","l"]}}],
 [
-{"i":89152,"m":0,"set":{"n":16}}],
+{"i":89152,"m":0,"set":{"n":16,"a.ax":["1/s","s^-1"]}}],
 [
 {"i":89153,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
 [
@@ -298,11 +298,11 @@
 [
 {"i":89173,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
-{"i":89174,"m":0,"set":{"n":2,"a.ax":["beta-glucose","d-glucose"]}}],
+{"i":89174,"m":0,"set":{"n":2,"a.ax":["beta-glucose","d-glucose","dextrose"]}}],
 [
 {"i":89175,"m":0,"set":{"n":3,"a.ax":["secondary colour"]}}],
 [
-{"i":89176,"m":0,"set":{"n":3,"a.ax":["Bragg equation","Bragg's equation"]}}],
+{"i":89176,"m":0,"set":{"n":3,"a.ax":["Bragg equation","Bragg's equation","bragg condition"]}}],
 [
 {"i":89177,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
@@ -334,13 +334,13 @@
 [
 {"i":89191,"m":0,"set":{"n":11}}],
 [
-{"i":89192,"m":0,"set":{"n":11,"a.ax":["1,000,000","10^6","a million"]}}],
+{"i":89192,"m":0,"set":{"n":11,"q":"How many times more intense is 70 decibels than 10 decibels?","a.ax":["1,000,000","10^6","a million"]}}],
 [
 {"i":89193,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
-{"i":89194,"m":0,"set":{"n":12}}],
+{"i":89194,"m":0,"set":{"n":12,"a.ax":["Nicolaus Copernicus"]}}],
 [
-{"i":89195,"m":0,"set":{"n":13},"sub":{"a":["t","l"]}}],
+{"i":89195,"m":0,"set":{"n":13,"c.W":"Pythagoras"},"sub":{"a":["t","l"]}}],
 [
 {"i":89196,"m":0,"set":{"n":13,"q":"The imaginary unit i is numerically defined as what?","a.t":"√(-1)","a.ac":["i^2 = -1"]}}],
 [
@@ -356,7 +356,7 @@
 [
 {"i":89202,"m":0,"set":{"n":16}}],
 [
-{"i":89203,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
+{"i":89203,"m":0,"set":{"n":17,"c.W":"an uncharged tRNA","c.Y":"a peptidyl tRNA"},"sub":{"a":["t","l"]}}],
 [
 {"i":89204,"m":0,"set":{"n":17,"a.ax":["medially"]}}],
 [
@@ -432,7 +432,7 @@
 [
 {"i":89240,"m":0,"set":{"n":10,"a.ax":["83 (bismuth)","atomic number 83"]}}],
 [
-{"i":89241,"m":0,"set":{"n":11,"a.ax":["pea plants","pisum sativum"]}}],
+{"i":89241,"m":0,"set":{"n":11,"a.ax":["pea plants","pisum sativum","garden pea"]}}],
 [
 {"i":89242,"m":0,"set":{"n":11}}],
 [
@@ -442,7 +442,7 @@
 [
 {"i":89245,"m":0,"set":{"n":13},"sub":{"a":["t","l"]}}],
 [
-{"i":89246,"m":0,"set":{"n":13,"a.t":"5 AND 3 FOR THE NUMBER 8; AND 7 AND 5 FOR THE NUMBER 12","a.ax":["3+5 and 5+7","3 and 5; 5 and 7"]}}],
+{"i":89246,"m":0,"set":{"n":13,"q":"Goldbach conjectured that every even integer greater than 2 can be written as the sum of two primes. Give the respective two pairs of prime numbers that when added give 8 and 12:","a.t":"5 AND 3 FOR THE NUMBER 8; AND 7 AND 5 FOR THE NUMBER 12","a.ax":["3+5 and 5+7","3 and 5; 5 and 7"]}}],
 [
 {"i":89247,"m":0,"set":{"n":14}}],
 [
@@ -488,7 +488,7 @@
 [
 {"i":89269,"m":0,"set":{"n":25},"sub":{"a":["t","l"]}}],
 [
-{"i":89270,"m":0,"set":{"n":25}}],
+{"i":89270,"m":0,"set":{"n":25,"a.ax":["DA"]}}],
 [
 {"i":89271,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
@@ -502,9 +502,9 @@
 [
 {"i":89276,"m":0,"set":{"n":3}}],
 [
-{"i":89277,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
+{"i":89277,"m":0,"set":{"n":4,"c.Z":"Neptune"},"sub":{"a":["t","l"]}}],
 [
-{"i":89278,"m":0,"set":{"n":4}}],
+{"i":89278,"m":0,"set":{"n":4,"a.ax":["atmospheric carbon dioxide"]}}],
 [
 {"i":89279,"m":0,"set":{"n":5,"q":"In the following data set, which of the numbers are irrational: {-8, 2/3, √3, π}","a.t":"√3 and π"}}],
 [
@@ -536,7 +536,7 @@
 [
 {"i":89293,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
-{"i":89294,"m":0,"set":{"n":12}}],
+{"i":89294,"m":0,"set":{"n":12,"q":"Which moon is the only other body in our solar system, besides the Earth, that has a dense atmosphere of mostly nitrogen?"}}],
 [
 {"i":89295,"m":0,"set":{"n":13,"q":"What is the formula for the volume of a sphere of radius R:","a.t":"(4/3)πR^3","a.ac":["4/3 π R^3"]}}],
 [
@@ -562,7 +562,7 @@
 [
 {"i":89306,"m":0,"set":{"n":19,"a.t":"228 MILLIMETERS OF MERCURY","a.ax":["228 TORR","228 mmhg","228 mm hg"]}}],
 [
-{"i":89307,"m":0,"set":{"n":20},"sub":{"a":["t","l"]}}],
+{"i":89307,"m":0,"set":{"n":20,"c.Y":"Boltzmann’s Equation"},"sub":{"a":["t","l"]}}],
 [
 {"i":89308,"m":0,"set":{"n":20}}],
 [
@@ -620,7 +620,7 @@
 [
 {"i":89335,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
-{"i":89336,"m":0,"set":{"n":9,"a.ax":["Carnot engine cycle"]}}],
+{"i":89336,"m":0,"set":{"n":9}}],
 [
 {"i":89337,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
@@ -632,7 +632,7 @@
 [
 {"i":89341,"m":0,"set":{"n":12,"a.ax":["supermassive black holes","supermassive black hole"]}}],
 [
-{"i":89342,"m":0,"set":{"n":12,"a.ax":["Van Allen radiation belts","Van Allen radiation belt"]}}],
+{"i":89342,"m":0,"set":{"n":12,"a.ax":["Van Allen radiation belts","Van Allen radiation belt","radiation belts"]}}],
 [
 {"i":89343,"m":0,"set":{"n":13,"a.ac":["HYPERBOLIC GEOMETRY","BOLYAI-LOBACHEVSKY GEOMETRY"],"a.ax":["RIEMANNIAN GEOMETRY"]}}],
 [
@@ -652,11 +652,11 @@
 [
 {"i":89351,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
 [
-{"i":89352,"m":0,"set":{"n":17,"q":"If F equals electric force, and q and q’ are the charges on two particles, the expression F is proportional to qq'/distance^2 is what law?","a.ax":["Coulomb's law of electrostatics"]}}],
+{"i":89352,"m":0,"set":{"n":17,"q":"If F equals electric force, and q and q’ are the charges on two particles, the expression F is proportional to qq'/distance^2 is what law?","a.ax":["Coulomb's law of electrostatics","Coulomb's inverse square law"]}}],
 [
 {"i":89353,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
-{"i":89354,"m":0,"set":{"n":18,"a.ac":["METHYL ALCOHOL"],"a.ax":["CH3OH"]}}],
+{"i":89354,"m":0,"set":{"n":18,"a.ac":["METHYL ALCOHOL"],"a.ax":["CH3OH","MeOH"]}}],
 [
 {"i":89355,"m":0,"set":{"n":19},"sub":{"a":["t","l"]}}],
 [
@@ -666,7 +666,7 @@
 [
 {"i":89358,"m":0,"set":{"n":20,"a.ax":["2^15"]}}],
 [
-{"i":89359,"m":0,"set":{"n":21},"sub":{"a":["t","l"]}}],
+{"i":89359,"m":0,"set":{"n":21,"c.Z":"wettability"},"sub":{"a":["t","l"]}}],
 [
 {"i":89360,"m":0,"set":{"n":21}}],
 [
@@ -676,7 +676,7 @@
 [
 {"i":89363,"m":0,"set":{"n":23}}],
 [
-{"i":89364,"m":0,"set":{"n":23,"a.t":"his success was a vindication of his belief in the reflective properties of the ionosphere"},"sub":{"a":["t","l"]}}],
+{"i":89364,"m":0,"set":{"n":23,"c.W":"in 1901 he transmitted a signal from England to Newfoundland","a.t":"his success was a vindication of his belief in the reflective properties of the ionosphere"},"sub":{"a":["t","l"]}}],
 [
 {"i":89365,"m":0,"set":{"n":24,"a.t":"cholesterol is not synthesized in the human body"},"sub":{"a":["t","l"]}}],
 [
@@ -710,7 +710,7 @@
 [
 {"i":89380,"m":0,"set":{"n":6}}],
 [
-{"i":89381,"m":0,"set":{"s":"bio","n":7,"a.ax":["variola"]}}],
+{"i":89381,"m":0,"set":{"s":"bio","n":7,"q":"No reported cases of this pervasive and deadly disease has been reported in the western hemisphere for over two decades and it is believed to have been eliminated from the Earth:","a.ax":["variola"]}}],
 [
 {"i":89382,"m":0,"set":{"s":"bio","n":7},"sub":{"a":["t","l"]}}],
 [
@@ -722,7 +722,7 @@
 [
 {"i":89386,"m":0,"set":{"n":9,"a.ax":["SEPALS, PETALS, STAMENS, AND PISTILS","calyx, corolla, androecium, gynoecium"]},"del":["a.ac"]}],
 [
-{"i":89387,"m":0,"set":{"n":10,"a.ax":["denaturing"]}}],
+{"i":89387,"m":0,"set":{"n":10,"a.ax":["denaturing","protein denaturation"]}}],
 [
 {"i":89388,"m":0,"set":{"n":10}}],
 [
@@ -736,7 +736,7 @@
 [
 {"i":89393,"m":0,"set":{"n":13}}],
 [
-{"i":89394,"m":0,"set":{"n":13,"a.t":"1256.7 m^2"},"sub":{"a":["t","l"]}}],
+{"i":89394,"m":0,"set":{"n":13,"c.W":"1256.6 m^2","a.t":"1256.6 m^2"},"sub":{"a":["t","l"]}}],
 [
 {"i":89395,"m":0,"set":{"n":14},"sub":{"a":["t","l"]}}],
 [
@@ -788,7 +788,7 @@
 [
 {"i":89419,"m":0,"set":{"n":1}}],
 [
-{"i":89420,"m":0,"set":{"n":2}}],
+{"i":89420,"m":0,"set":{"n":2,"a.ax":["dielectric material"]}}],
 [
 {"i":89421,"m":0,"set":{"n":2}}],
 [
@@ -806,7 +806,7 @@
 [
 {"i":89428,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
-{"i":89429,"m":0,"set":{"n":6,"a.ax":["seafloor spreading hypothesis"]}}],
+{"i":89429,"m":0,"set":{"n":6,"a.ax":["seafloor spreading hypothesis","ocean floor spreading"]}}],
 [
 {"i":89430,"m":0,"set":{"n":7},"sub":{"a":["t","l"]}}],
 [
@@ -834,7 +834,7 @@
 [
 {"i":89442,"m":0,"set":{"n":13}}],
 [
-{"i":89443,"m":0,"set":{"n":14},"sub":{"a":["t","l"]}}],
+{"i":89443,"m":0,"set":{"n":14,"c.X":"chrysotile"},"sub":{"a":["t","l"]}}],
 [
 {"i":89444,"m":0,"set":{"n":14,"a.t":"gneiss"},"sub":{"a":["t","l"]}}],
 [
@@ -854,7 +854,7 @@
 [
 {"i":89454,"m":0,"set":{"n":19,"a.t":"NEUTROPHIL","a.ax":["polymorphonuclear neutrophil"]}}],
 [
-{"i":89455,"m":0,"set":{"n":20},"sub":{"a":["t","l"]}}],
+{"i":89455,"m":0,"set":{"n":20,"c.Y":"rarefaction"},"sub":{"a":["t","l"]}}],
 [
 {"i":89456,"m":0,"set":{"n":20}}],
 [
@@ -872,7 +872,7 @@
 [
 {"i":89463,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
-{"i":89464,"m":0,"set":{"n":24,"a.ax":["Tesla"]}}],
+{"i":89464,"m":0,"set":{"n":24,"a.ax":["Tesla","nicola tesla"]}}],
 [
 {"i":89465,"m":0,"set":{"n":25},"sub":{"a":["t","l"]}}],
 [
@@ -928,9 +928,9 @@
 [
 {"i":89491,"m":0,"set":{"n":13,"a.t":"-4π rad","a.ac":["-4π"],"a.ax":["-4π radians"]}}],
 [
-{"i":89492,"m":0,"set":{"n":13,"q":"Find the x and y intersepts of the parabola y = 2x^2 and its inverse:","a.t":"(0, 0)"}}],
+{"i":89492,"m":0,"set":{"n":13,"q":"Find the x and y intercepts of the parabola y = 2x^2 and its inverse:","a.t":"(0, 0)"}}],
 [
-{"i":89493,"m":0,"set":{"n":14},"sub":{"a":["t","l"]}}],
+{"i":89493,"m":0,"set":{"n":14,"c.Z":"Phanerozoic"},"sub":{"a":["t","l"]}}],
 [
 {"i":89494,"m":0,"set":{"n":14},"sub":{"a":["t","l"]}}],
 [
@@ -942,19 +942,19 @@
 [
 {"i":89498,"m":0,"set":{"n":16,"q":"Which of the following shows a superclass-subclass relation:","c.W":"holiday – Labor Day","c.X":"Labor day – holiday","c.Y":"car – wheel","c.Z":"wheel – car","a.t":"holiday – Labor Day"},"sub":{"a":["t","l"]}}],
 [
-{"i":89499,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
+{"i":89499,"m":0,"set":{"n":17,"c.W":"isostasy"},"sub":{"a":["t","l"]}}],
 [
 {"i":89500,"m":0,"set":{"n":17}}],
 [
 {"i":89501,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
-{"i":89502,"m":0,"set":{"n":18,"a.t":"sperm and egg contribute equal amounts of genetic information to the zygote"},"sub":{"a":["t","l"]}}],
+{"i":89502,"m":0,"set":{"n":18,"c.Y":"in deuterostomes, the blastopore forms the anus","a.t":"sperm and egg contribute equal amounts of genetic information to the zygote"},"sub":{"a":["t","l"]}}],
 [
 {"i":89503,"m":0,"set":{"n":19,"a.t":"normal"},"sub":{"a":["t","l"]}}],
 [
 {"i":89504,"m":0,"set":{"n":19,"a.t":"200 CALORIES"}}],
 [
-{"i":89505,"m":0,"set":{"n":20,"a.ac":["SOUTHERN LIGHTS","AURORA AUSTRALIS","AURORA BOREALIS"],"a.ax":["NORTHERN LIGHTS","polar lights"]}}],
+{"i":89505,"m":0,"set":{"n":20,"a.ac":["SOUTHERN LIGHTS","AURORA AUSTRALIS","AURORA BOREALIS"],"a.ax":["NORTHERN LIGHTS","polar lights","aurorae"]}}],
 [
 {"i":89506,"m":0,"set":{"n":20,"a.ax":["ionized hydrogen region"]}}],
 [
@@ -962,7 +962,7 @@
 [
 {"i":89508,"m":0,"set":{"n":21,"a.ax":["elastic rebound hypothesis"]}}],
 [
-{"i":89509,"m":0,"set":{"s":"ess","n":22,"a.ax":["geostationary","geostationary orbit"]}}],
+{"i":89509,"m":0,"set":{"s":"ess","n":22,"q":"A satellite that orbits the equatorial plane of the Earth at a speed matching the Earth’s rotation is said to be in what kind of orbit?","a.ax":["geostationary","geostationary orbit"]}}],
 [
 {"i":89510,"m":0,"set":{"n":22},"sub":{"a":["t","l"]}}],
 [
@@ -1000,11 +1000,11 @@
 [
 {"i":89527,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
-{"i":89528,"m":0,"set":{"n":6}}],
+{"i":89528,"m":0,"set":{"n":6,"a.ax":["ice calving","Glacial Calving","iceberg calving","glacier calving"]}}],
 [
-{"i":89529,"m":0,"set":{"n":7}}],
+{"i":89529,"m":0,"set":{"n":7,"a.ax":["carl gustav jung"]}}],
 [
-{"i":89530,"m":0,"set":{"n":7},"sub":{"a":["t","l"]}}],
+{"i":89530,"m":0,"set":{"n":7,"c.Z":"two way parallax meter"},"sub":{"a":["t","l"]}}],
 [
 {"i":89531,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
@@ -1016,11 +1016,11 @@
 [
 {"i":89536,"m":0,"set":{"n":10,"a.t":"5%"}}],
 [
-{"i":89537,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
+{"i":89537,"m":0,"set":{"n":11,"q":"Which of the following does NOT occur in mitotic cell division:","c.Y":"sister chromatids separate as the centromere divides","c.Z":"synapsis","a.t":"synapsis"},"sub":{"a":["t","l"]}}],
 [
 {"i":89538,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
-{"i":89539,"m":0,"set":{"n":12,"a.t":"only during totality can you safely view a solar eclipse"},"sub":{"a":["t","l"]}}],
+{"i":89539,"m":0,"set":{"n":12,"c.W":"only during totality can you safely view a solar eclipse with the naked eye","a.t":"only during totality can you safely view a solar eclipse with the naked eye"},"sub":{"a":["t","l"]}}],
 [
 {"i":89540,"m":0,"set":{"n":12,"a.ax":["galactic rotation curve"]}}],
 [
@@ -1068,7 +1068,7 @@
 [
 {"i":89562,"m":0,"set":{"n":23,"a.t":"45 NEWTONS"}}],
 [
-{"i":89563,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
+{"i":89563,"m":0,"set":{"n":24,"q":"An element that can exist in several natural forms, such as graphite versus diamonds, are typically referred to as:"},"sub":{"a":["t","l"]}}],
 [
 {"i":89564,"m":0,"set":{"n":24,"q":"What is the characteristic geometrical arrangement in a molecule that has a hybrid orbital set of three identical sp^2 orbitals?","a.ax":["trigonal planar geometry","planar triangular"]}}],
 [
@@ -1090,7 +1090,7 @@
 [
 {"i":89573,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
-{"i":89574,"m":0,"set":{"n":4}}],
+{"i":89574,"m":0,"set":{"n":4,"a.ax":["HYDROGEN-2 (DEUTERIUM); HELIUM-3; HELIUM-4; AND LITHIUM-7"]}}],
 [
 {"i":89575,"m":0,"set":{"n":5,"q":"The scale on a blueprint of a bicycle indicates 1/2 inch equals 1 foot. What will be the actual diameter of the bicycle wheels if they are drawn with a radius of 3/4 inches:","c.W":"1 1/2 feet","c.X":"2 feet","c.Y":"3 feet","c.Z":"3/4 feet","a.t":"3 feet"},"sub":{"a":["t","l"]}}],
 [
@@ -1122,7 +1122,7 @@
 [
 {"i":89589,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
-{"i":89590,"m":0,"set":{"n":12}}],
+{"i":89590,"m":0,"set":{"n":12,"a.ax":["kirkwood"]}}],
 [
 {"i":89591,"m":0,"set":{"n":13,"a.t":"THE PROGENY OF RABBITS","a.ac":["THE MULTIPLICATION OF RABBITS"],"a.ax":["breeding of rabbits","rabbit population growth"]}}],
 [
@@ -1132,7 +1132,7 @@
 [
 {"i":89594,"m":0,"set":{"n":14}}],
 [
-{"i":89595,"m":0,"set":{"n":15}}],
+{"i":89595,"m":0,"set":{"n":15,"a.ax":["BF Skinner"]}}],
 [
 {"i":89596,"m":0,"set":{"s":"phys","n":15,"a.ac":["TEN TO THE THIRD POWER"],"a.ax":["10^3"]}}],
 [
@@ -1140,7 +1140,7 @@
 [
 {"i":89598,"m":0,"set":{"n":16},"sub":{"a":["t","l"]}}],
 [
-{"i":89599,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
+{"i":89599,"m":0,"set":{"n":17,"q":"What is a flower called if it is cut longitudinally through the middle in any plane and produces 2 halves that are mirror images of each other:"},"sub":{"a":["t","l"]}}],
 [
 {"i":89600,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
 [
@@ -1182,7 +1182,7 @@
 [
 {"i":89620,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
-{"i":89621,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
+{"i":89621,"m":0,"set":{"n":3,"c.Z":"absolute propagation"},"sub":{"a":["t","l"]}}],
 [
 {"i":89622,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
@@ -1200,7 +1200,7 @@
 [
 {"i":89629,"m":0,"set":{"s":"bio","n":7,"a.t":"nematodes"},"sub":{"a":["t","l"]}}],
 [
-{"i":89630,"m":0,"set":{"s":"phys","n":7,"a.ax":["gravitation","gravitational force"]}}],
+{"i":89630,"m":0,"set":{"s":"phys","n":7,"a.ax":["gravitation","gravitational force","gravitational attraction"]}}],
 [
 {"i":89631,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
@@ -1208,9 +1208,9 @@
 [
 {"i":89633,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
-{"i":89634,"m":0,"set":{"n":9,"a.ax":["hcooh"]}}],
+{"i":89634,"m":0,"set":{"n":9,"a.ax":["hcooh","HCO2H"]}}],
 [
-{"i":89635,"m":0,"set":{"n":10,"a.ax":["Glenn T. Seaborg"]}}],
+{"i":89635,"m":0,"set":{"n":10,"q":"This future Nobel laureate and champion of science education would co-discover ten new elements while working at Berkeley California along with Edwin McMillan:","a.ax":["Glenn T. Seaborg"]}}],
 [
 {"i":89636,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
@@ -1222,7 +1222,7 @@
 [
 {"i":89640,"m":0,"set":{"n":12,"a.ax":["absolute magnitude","intrinsic brightness"]}}],
 [
-{"i":89641,"m":0,"set":{"n":13},"sub":{"a":["t","l"]}}],
+{"i":89641,"m":0,"set":{"n":13,"c.X":"algebra of abelian groups"},"sub":{"a":["t","l"]}}],
 [
 {"i":89642,"m":0,"set":{"n":13,"a.t":"√5","a.ax":["2.236"]}}],
 [
@@ -1258,7 +1258,7 @@
 [
 {"i":89658,"m":0,"set":{"n":21}}],
 [
-{"i":89659,"m":0,"set":{"n":22,"q":"This nurse/statistician was the first person in the English speaking world to apply statistics to the study of public health and popularized the polar area diagram, or \"coxcomb\":","a.ax":["nightingale"]}}],
+{"i":89659,"m":0,"set":{"n":22,"q":"This nurse/statistician was one of the first people in the English speaking world to apply statistics to the study of public health and popularized the polar area diagram, or \"coxcomb\":","a.ax":["nightingale"]}}],
 [
 {"i":89660,"m":0,"set":{"s":"ess","n":22},"sub":{"a":["t","l"]}}],
 [
@@ -1356,7 +1356,7 @@
 [
 {"i":89707,"m":0,"set":{"n":21,"a.t":"it recurs erratically, but on average every 40 years"},"sub":{"a":["t","l"]}}],
 [
-{"i":89708,"m":0,"set":{"n":21}}],
+{"i":89708,"m":0,"set":{"n":21,"a.ax":["volcanic glass"]}}],
 [
 {"i":89709,"m":0,"set":{"s":"math","n":22},"sub":{"a":["t","l"]}}],
 [
@@ -1410,7 +1410,7 @@
 [
 {"i":89734,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
-{"i":89735,"m":0,"set":{"n":10,"a.ax":["HYDROGEN-2 AND HYDROGEN-3","D AND T"]},"del":["a.ac"]}],
+{"i":89735,"m":0,"set":{"n":10,"q":"Name two isotopes that have individual names and are the atoms of choice in the research efforts to create fusion reactors?","a.ax":["HYDROGEN-2 AND HYDROGEN-3","D AND T"]},"del":["a.ac"]}],
 [
 {"i":89736,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
@@ -1442,7 +1442,7 @@
 [
 {"i":89750,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
-{"i":89751,"m":0,"set":{"n":18}}],
+{"i":89751,"m":0,"set":{"n":18,"a.ax":["henry's gas law"]}}],
 [
 {"i":89752,"m":0,"set":{"n":19},"sub":{"a":["t","l"]}}],
 [
@@ -1534,7 +1534,7 @@
 [
 {"i":89798,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
 [
-{"i":89799,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
+{"i":89799,"m":0,"set":{"n":18,"c.Y":"it has a high lower flammability limit","a.t":"it has a high lower flammability limit"},"sub":{"a":["t","l"]}}],
 [
 {"i":89800,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [

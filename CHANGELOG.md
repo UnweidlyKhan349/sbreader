@@ -566,6 +566,25 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - 919 more questions to play. Every question still left out as wrong was read again beside its packet, and these had a fix: a wrong key worked out, a lost number, formula or choice put back, a second right choice replaced. The set and packet pages still show what the packets print.
 - "Name any four of the six quarks" takes any four, and about 35 questions like it no longer want the whole list.
 - Questions that ask for an order in other words ("list … by coolest to hottest", "from innermost to outermost") no longer take the items in any order, about 30 questions.
+- Wrong answers no longer slip through. Every question was tested with wrong answers, and the ones that got through are fixed: 147 questions had a wrong answer on their accepted list (`1` alone for "all", a bare unit for a number, `nitrogen` for helium).
+- Multiple choice: leaving out or changing a sign is no longer the choice (`x 5` or `x - 5` for `x + 5`, `Ag` for `Ag^+`).
+- Half a name such as `specific` for specific heat or `white` for white dwarf is now Close instead of right, unless the question asks for the rest ("what plate …": `pacific`).
+- Short answers: a changed sign, slash or percent is wrong and a missing one is Close (`x - 5` or `x 5` for `x + 5`, `1%` for 10%), and so is an answer with one item too many (`Altair, Deneb, Vega` for Altair and Deneb).
+- Questions that want one answer for each item ("the color of each of the following: 1) … 2) …"), or an order in other words ("in what order do …"), no longer take the answers in any order, 132 questions.
+- Saying the question back is no longer right: `GPS` for what GPS stands for, `Rb` for the element with that symbol, `15/8` for 15/8 as a decimal.
+- Right answers are no longer refused for how they are typed. Every question was tested with right answers in every usual form, and these now pass: `10 ohms` for 10 Ω, `+/-2/3` for ±2/3, `6 1/4` for 25/4, `negative two`, `101,325`, `ii and iii`, `everything but 2`, `3 < 1 < 2` for a ranking, an item written out in full, and an answer with a question mark after it.
+- British spellings (`sulphur`, `colour`, `oesophagus`) are right, not Close.
+- About 5,000 questions take another name for their answer that other questions with the same answer already took (`stratocone` for stratovolcano, `h-bonding` for hydrogen bonds), and 102 questions whose packet lists several accepted answers now take each of them.
+- `2i - 2` is right for –2 + 2i, and 41 other questions take an answer their packet refused although it is right (`i + 7` for 7 + i, `1st law of thermodynamics` for conservation of energy, `Ca` for Ca^(2+)).
+- About 20 questions no longer take an answer their packet rightly refuses (`formylmethionine` for methionine, `Lenz's law` for Faraday's law, `cytoplasm` for the nucleus).
+- Every question was scanned for slips: about 950 had spelling mistakes, lost hyphens or lost exponents mended ("Schwarschild", "electronpositron", "m/s2").
+- `Curie` is enough for Marie Curie on every question that asks for her, even where the packet wants the full name.
+- Part of an answer is right when it can only mean the whole: `brownian` for Brownian motion when the question says "motion", `sulfuric` for sulfuric acid, `D` for vitamin D, `Van Allen` for the Van Allen belts. About 1,190 questions take a shorter answer than before.
+- iPhones with iOS 16.3 or older can use the site again: Play, the Database and Multiplayer couldn't start there.
+- On an iPhone, tapping the Database's page number or the search in the tournament list no longer zooms the page in.
+- Database: a search made, or still being typed, while the page says "Loading…" is done once the questions are in. On a slow phone it was forgotten, or lost its last letters, and every question was listed instead.
+- On an iPhone, two quick taps on a button (Next, Next) no longer zoom the page in (pinching still does), and holding one down no longer selects the text around it.
+- Every question was read again for facts, answered before its key was seen. About 3,950 were corrected: a wrong key, a false word in the question, or a second right answer that was refused. 1,500 biology questions still wait for a second opinion. The set and packet pages keep the packets' words.
 - Visits from a bot that says it comes from aocr.org are no longer counted in Google Analytics. It was about 30% of the users counted in the four weeks to December 22, 2026.
 - Search: the sitemap gives each set and packet page the day its words last changed, instead of the day of the last deploy for all of them.
 - Set List: the sets are in the page as it arrives, so they show at once and search engines can follow their links; before, a script added them.

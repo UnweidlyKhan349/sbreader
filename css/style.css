@@ -377,6 +377,10 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 /* Pagination's "Page [n] of N" jump box. */
 .page-jump { width: auto; }
 .page-jump-input { width: 4.5rem; text-align: center; }
+/* An iPhone zooms the page in on a text box whose letters are under 16 px,
+   and doesn't zoom out again: on touch screens the small boxes (page number,
+   the search in a checkbox menu) have full-size letters. */
+@media (pointer: coarse) { .page-jump .page-jump-input, .form-control-sm { font-size: 1rem; } }
 .page-jump-input::-webkit-outer-spin-button, .page-jump-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
 .page-jump-input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
 
@@ -787,3 +791,9 @@ html.mp-direct #lobbyScreen { display: none !important; }
    sideways. */
 #account-link { max-width: 14rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #welcomeLine, #username-1, #username-2 { overflow-wrap: anywhere; }
+
+/* On an iPhone two quick taps on a button (Next, Next) zoomed the page in.
+   Pinching still zooms. */
+a, button, label, select, summary, .btn, input[type="checkbox"], input[type="radio"] { touch-action: manipulation; }
+/* Nor does holding a button down select the text around it. */
+.btn, .navbar-toggler { -webkit-user-select: none; user-select: none; }

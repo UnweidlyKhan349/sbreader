@@ -32,6 +32,10 @@ for g in practice other team official school; do node tools/keycheck.js chunks <
 
 (`chunks` numbers files after the ones already in `<dir>`.) If the scratch directory is lost, cut again; ids already in `checked-ids.txt` are skipped, so the new chunks hold only what is left.
 
+## The fact check
+
+Done December 24 and 25, 2026 (all but 1,500 biology questions, whose second opinion is missing), on the owner's word ("use agents to help you scan through every single question"): a third reading of every question, for facts only. A **reader** (`docs/audit/FACT-CHECK-INSTRUCTIONS.md`, the smaller model, two chunks each) answers the questions before it is shown the keys; a **verifier** (`docs/audit/FACT-VERIFY-INSTRUCTIONS.md`, the stronger model, five to eight chunks each) judges every finding. Run it with `KEYCHECK_FACTS=1` in front of every `tools/keycheck.js` command: it then keeps its own list of read questions (`docs/audit/fact-checked-ids.txt`), cuts `q_NNN`/`k_NNN` files, and never leaves a question out by itself: whatever the two disagree on, or both call unusable, is in `disputed.txt` to be mended by hand. Read every new key before `apply`. Each part's findings, second opinions and applied lines are kept in `docs/audit/fact-check-2026-12-part*.txt`. `KEYCHECK_FACTS=1 node tools/keycheck.js status` says what is left. When all parts are applied, look for the same question in other sets with the same mistake (18 were found that way). `docs/audit/fact-check-2026-12-pending.txt` holds first-reader findings that nobody has judged yet; their questions are not in `fact-checked-ids.txt`.
+
 ## One wave
 
 Reviewer agents: one per chunk, `general-purpose`, on the smaller, faster model, in the background, at most 20 at once. Prompt:
@@ -85,14 +89,16 @@ Limits: about 15–20 reviewer chunks fit in one five-hour usage window. An agen
 
 ## New ingestions
 
-Since December 8, 2026, every ingestion gets this full audit before it is finished: a new tournament, more packets of one already in the bank, or any other batch of questions. Ingesting is not done until every new question is in `checked-ids.txt`.
+Since December 8, 2026, every ingestion gets this full audit before it is finished: a new tournament, more packets of one already in the bank, or any other batch of questions. Ingesting is not done until every new question is in `checked-ids.txt` and its set is noted by `tools/answer-scan.js`.
 
 1. Ingest as usual (`tools/ingest/`, `docs/audit/INGEST-INSTRUCTIONS.md`), then `node tools/keycheck.js status` to see the new unchecked questions.
 2. Cut them into chunks in a fresh scratch directory (`node tools/keycheck.js chunks <dir> all 300`) and run them through the waves above: reviewer, `verify`, verifier, `collect`, read `disputed.txt`, `apply`, `done`.
 3. Visual questions too: the reviewer and the verifier open each question's image (`data/img/…`, listed in the record's `im`) and read the question with it, checking that the picture is there, is the right one, and that the key matches what it shows.
 4. Subjects too (since December 20, 2026, the owner's rule): the reviewer checks each question's subject and proposes a move with an `id|s|SUBJECT|reason` line, the verifier agrees with `id|s|SUBJECT` or drops it, and `apply` files the question there through `tools/subject-apply.js`, which writes the `"printed→filed"` override when the packet printed another science. A reputable tournament's printed science (isobowl.com's, MIT's, Stanford's, the DOE's) is trusted unless the question is unmistakably another science.
 5. **Wrong questions: try to fix them first** (the owner's rule, December 23, 2026): no question is dropped as wrong until its original packet has been read (page image, picture, the questions around it) and a repair of its words, choices or key has been tried. Say in its `x` what makes a repair impossible. Easy, obvious fixes are made, not left out: a wrong key with one clear right answer is corrected (`a`), a slip in the wording repaired (`q`). A corrected key does not keep the old answer as an accept when that is obviously wrong (the owner's rule, December 21, 2026).
-6. Add the wave to the trail files and a sentence to the ingestion's entry in `docs/data-history.md` (questions read, removed, keys fixed, accepts added, subjects moved), and tell the owner every judgment call: each subject move, each key changed on a reader's reasoning, each question left as it was although a reader doubted it.
+6. **Scan the answers both ways** (the owner's rule, December 23, 2026): after `node tools/meta-counts.js`, run `node tools/answer-scan.js <slug>` on every set that gained questions. It types right answers and lists the ones refused, and wrong answers and lists the ones taken. Read every line. A mistake is fixed in the grader (when other questions could have it) or in the question's accepts; the rest is the same answer in other words, or Close or wrong on purpose (README, Answer grading). Then `node tools/answer-scan.js read <slug>`; `npm test` fails until the set is noted.
+7. **Scan the text** (December 23, 2026): `node tools/question-scan.js <slug>` lists known misspellings, two choices that read the same and leftover labels. Add any other misspelling a reader finds to `tools/misspellings.json`, so the whole bank is checked for it. Read each "do not accept" too: one that is itself the right answer (2i – 2 for –2 + 2i) is an accept, unless the question asks for one form.
+8. Add the wave to the trail files and a sentence to the ingestion's entry in `docs/data-history.md` (questions read, removed, keys fixed, accepts added, subjects moved), and tell the owner every judgment call: each subject move, each key changed on a reader's reasoning, each question left as it was although a reader doubted it.
 
 ## Repo rules
 

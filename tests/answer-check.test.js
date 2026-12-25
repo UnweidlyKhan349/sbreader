@@ -528,7 +528,6 @@ test('the last word (experiment, effect, law, relation, ...) can go when the wor
     // two words or more
     ['PAULI EXCLUSION PRINCIPLE', 'pauli exclusion'], ['QUANTUM HALL EFFECT', 'quantum hall'], ['MILLIKAN OIL DROP EXPERIMENT', 'millikan oil drop'],
     ['IDEAL GAS LAW', 'ideal gas'], ['DOUBLE SLIT EXPERIMENT', 'double slit'], ['CENTRAL LIMIT THEOREM', 'central limit'], ['RIGHT HAND RULE', 'right hand'],
-    ['CITRIC ACID CYCLE', 'citric acid'],
     // one describing or long word
     ['PHOTOELECTRIC EFFECT', 'photoelectric'], ['GREENHOUSE EFFECT', 'greenhouse'], ['PYTHAGOREAN THEOREM', 'pythagorean'], ['UNCERTAINTY PRINCIPLE', 'uncertainty'],
     ['NEBULAR HYPOTHESIS', 'nebular'], ['INDUCTIVE EFFECT', 'inductive'],
@@ -536,6 +535,7 @@ test('the last word (experiment, effect, law, relation, ...) can go when the wor
   ]) assert.ok(isCorrect(key, typed), `${typed} for ${key}`);
   for (const [key, typed] of [
     // what's left has to be all there, and right
+    ['CITRIC ACID CYCLE', 'citric acid'], // the acid, not the cycle (since December 23, 2026)
     ['MICHELSON-MORLEY EXPERIMENT', 'michelson'], ['MICHELSON-MORLEY EXPERIMENT', 'experiment'], ['PAULI EXCLUSION PRINCIPLE', 'pauli'],
     ['PAULI EXCLUSION PRINCIPLE', 'exclusion'], ['KREBS CYCLE', 'calvin'],
     // a short everyday noun or a substance is another answer by itself
@@ -552,17 +552,17 @@ test('the last word (experiment, effect, law, relation, ...) can go when the wor
   assert.ok(isCorrect('MOSSBAUER EFFECT', 'mössbauer effect'));
 });
 
-test('possessives are the same word; a British spelling is a near miss like any misspelling', () => {
+test('possessives are the same word; a British spelling is the American one', () => {
   for (const [key, typed] of [["HOOKE'S LAW", 'hookes law'], ["HOOKE'S LAW", 'hooke law'], ["EARTH'S CORE", 'earth core'], ["HUYGENS' PRINCIPLE", 'huygens principle'],
     ['MICHELSON', 'michaelson']]) {
     assert.ok(isCorrect(key, typed), `${typed} for ${key}`);
     assert.ok(isCorrect(typed.toUpperCase(), key.toLowerCase()), `${key} for ${typed}`);
   }
   for (const [key, typed] of [['COLOR', 'colour'], ['HEMOGLOBIN', 'haemoglobin'], ['ALUMINUM', 'aluminium'], ['ESTROGEN', 'oestrogen']]) {
-    const r = grade(key, typed);
-    assert.ok(!r.correct && r.close, `${typed} for ${key} is close`);
+    assert.ok(isCorrect(key, typed), `${typed} for ${key}`);
   }
-  for (const [key, typed] of [['SULFUR', 'sulphur'], ['FIBER', 'fibre'], ['LESS', 'loess'], ['AEROBIC', 'anaerobic'], ['ALKANE', 'alkene']]) assert.ok(!isCorrect(key, typed), `${typed} for ${key}`);
+  for (const [key, typed] of [['SULFUR', 'sulphur'], ['FIBER', 'fibre'], ['sulphur', 'sulfur']]) assert.ok(isCorrect(key, typed), `${typed} for ${key}`);
+  for (const [key, typed] of [['LESS', 'loess'], ['AEROBIC', 'anaerobic'], ['ALKANE', 'alkene']]) assert.ok(!isCorrect(key, typed), `${typed} for ${key}`);
 });
 
 test('"the other one" is the one item left in an ordering the question lists', () => {
@@ -679,7 +679,7 @@ test('a key that listed synonyms takes each one: "bog" for BOG (also accept QUAG
   const byId = new Map(questions.map((q) => [q.id, q]));
   const bog = byId.get(115053);
   assert.strictEqual(bog.answer.text, 'BOG');
-  assert.deepStrictEqual(bog.answer.accept, ['QUAGMIRE', 'MIRE']);
+  assert.deepStrictEqual(bog.answer.acceptShown, ['QUAGMIRE', 'MIRE']);
   for (const typed of ['bog', 'quagmire', 'mire']) assert.ok(checkAnswer(bog, typed).correct, typed);
   for (const [id, typed] of [[98657, 'stapes'], [98657, 'stirrup'], [104564, 'coenzyme q'], [98777, 'concave'], [114551, 'ram']]) {
     assert.ok(checkAnswer(byId.get(id), typed).correct, `${typed} for question ${id}`);
@@ -926,7 +926,7 @@ test('multiple choice: a choice\'s text passes only for its own choice, however 
   // choices that normalize() alone can't tell apart
   const roots = mc({ W: 'F/2', X: 'F/√2', Y: 'F √2', Z: '2 F' }, 'X');
   assert.ok(ok(roots, 'F/√2') && ok(roots, 'f/√2') && ok(roots, 'X'));
-  assert.ok(!ok(roots, 'F/sqrt2')); // reads as both X and Y: not exactly either
+  assert.ok(ok(roots, 'F/sqrt2') && ok(roots, 'f/sqrt(2)') && !ok(roots, 'F sqrt2')); // √ as a keyboard types it, the slash kept
   assert.ok(!ok(roots, 'F √2') && !ok(roots, 'F/2'));
   const geno = mc({ W: 'BB', X: 'bB', Y: 'Bb', Z: 'bb' }, 'W');
   assert.ok(ok(geno, 'BB'));
