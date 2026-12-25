@@ -587,6 +587,27 @@
     close.setAttribute('aria-label', 'Close');
     box.appendChild(img);
     box.appendChild(close);
+    // On a phone or tablet the whole figure at the screen's size is no bigger
+    // than it was in the question (it was even a little smaller, until
+    // December 25, 2026), so there it opens at up to twice that, never past
+    // its own size, from its middle, and is dragged to see the rest.
+    function size() {
+      box.classList.remove('zoomed');
+      img.style.width = img.style.marginTop = '';
+      if (window.innerWidth >= 992 || !img.naturalWidth) return;
+      const pad = 16; // the white border, 8px each side
+      const fit = img.getBoundingClientRect().width;
+      const width = Math.min(img.naturalWidth + pad, fit * 2);
+      if (width < fit * 1.1) return;
+      img.style.width = `${width}px`;
+      box.classList.add('zoomed');
+      // Shorter than the screen: in the middle of it.
+      img.style.marginTop = `${Math.max(0, (box.clientHeight - pad - img.offsetHeight) / 2)}px`;
+      box.scrollLeft = (box.scrollWidth - box.clientWidth) / 2;
+      box.scrollTop = (box.scrollHeight - box.clientHeight) / 2;
+    }
+    img.addEventListener('load', size);
+    window.addEventListener('resize', size);
     // The page behind it doesn't scroll while it's open, Tab stays on its ✕,
     // and closing it puts focus back where it was, the figure that opened it
     // (December 16, 2026), as a dialog does.
@@ -596,6 +617,7 @@
     const back = old && old.sbBack ? old.sbBack : document.activeElement;
     function dismiss() {
       box.remove();
+      window.removeEventListener('resize', size);
       document.removeEventListener('keydown', onKey, true);
       document.removeEventListener('focusin', onFocus, true);
       if (locked) { locked = false; SBSite.unlockScroll(); }

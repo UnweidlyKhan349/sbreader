@@ -499,9 +499,9 @@ test('on a phone a long answer takes the card\'s width with its links under it, 
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth));
   const set = await openPage(ctx, server.url + 'sets/mit-2026/');
   await set.waitForSelector('#setPage table', { timeout: 30000 });
-  assert.deepStrictEqual((await set.locator('#setPage thead th').allInnerTexts()).slice(2), ['TUs', 'Bonuses']);
+  assert.deepStrictEqual((await set.locator('#setPage thead th').allInnerTexts()).slice(2), ['Toss-ups', 'Bonuses']);
   assert.ok(await set.locator('#setPage thead tr').evaluate((r) => r.offsetHeight) < 75, 'two lines at most');
   await set.setViewportSize({ width: 800, height: 700 });
-  assert.deepStrictEqual((await set.locator('#setPage thead th').allInnerTexts()).slice(2), ['# of Toss-ups', '# of Bonuses']);
+  assert.deepStrictEqual((await set.locator('#setPage thead th').allInnerTexts()).slice(2), ['Toss-ups', 'Bonuses']);
   await ctx.close();
 });

@@ -587,3 +587,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Phones: the Set List, the Stats tables and the pages of sets with long packet names fit the screen without scrolling sideways.
 - Multiplayer: on a phone held sideways, tapping a player opens their stats on the screen instead of off its left edge. On a phone the question's source is on the left, as in Play.
 - Play: turning a tablet upright during a game closes the settings instead of opening them above the question.
+- Phones and tablets: tapping a question's figure opens it about twice as large, and you drag it to see the rest. Until now the "enlarged" figure was slightly smaller than the one in the question.
+- Set List and set pages: the headings say just "Packets", "Toss-ups" and "Bonuses" ("# of Toss-ups" before, "TUs" on a phone).

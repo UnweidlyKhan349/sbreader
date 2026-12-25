@@ -152,3 +152,48 @@ test('Multiplayer: one very long word, typed as an answer or in the chat, doesn\
   assert.deepStrictEqual([...a.errors, ...g.errors], []);
   await ctx.close();
 });
+
+test('a visual bonus on a phone, in Play and Multiplayer: the figure fits, and a tap opens it larger, all of it within reach', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, serviceWorkers: 'block' });
+  await routeCdn(ctx);
+  await ctx.addInitScript(fs.readFileSync(path.join(__dirname, 'fake-peer.js'), 'utf8'));
+  await ctx.route(/peerjs\.min/, (r) => r.abort());
+  await ctx.route(/supabase\.co/, (r) => r.abort());
+  await ctx.addInitScript(() => localStorage.setItem('sb_bookmarks_v1', JSON.stringify([71143, 123045])));
+  const check = async (page, panel, input, buzz, name) => {
+    const figure = page.locator(`${panel} .q-figure`).first();
+    await figure.waitFor({ timeout: 60000 });
+    await page.waitForFunction((sel) => { const f = document.querySelector(sel); return f.complete && f.naturalWidth > 0; }, `${panel} .q-figure`);
+    await page.locator(buzz).click();
+    await page.waitForSelector(`${input}:visible`);
+    for (const [width, height] of [[320, 568], [390, 844], [667, 375]]) {
+      await page.setViewportSize({ width, height });
+      assert.deepStrictEqual(await problems(page), [], `${name} at ${width} x ${height}`);
+      const before = await figure.boundingBox();
+      assert.ok(before.x >= 0 && before.x + before.width <= width, `${name}: the figure fits at ${width} x ${height}`);
+      await figure.tap();
+      const open = page.locator('#sbLightbox img');
+      await page.waitForFunction(() => { const i = document.querySelector('#sbLightbox img'); return i && i.complete && i.closest('.zoomed'); });
+      const after = await open.boundingBox();
+      assert.ok(after.width > before.width * 1.3, `${name} at ${width} x ${height}: opened ${after.width} px wide, from ${before.width}`);
+      const reach = await page.evaluate(() => {
+        const box = document.getElementById('sbLightbox'); const img = box.querySelector('img'); const x = box.querySelector('button');
+        box.scrollTo(0, 0); const a = img.getBoundingClientRect();
+        box.scrollTo(1e5, 1e5); const z = img.getBoundingClientRect(); const c = x.getBoundingClientRect();
+        return [a.left >= 0, a.top >= 0, z.right <= window.innerWidth + 1, z.bottom <= window.innerHeight + 1, c.right <= window.innerWidth && c.top >= 0];
+      });
+      assert.deepStrictEqual(reach, [true, true, true, true, true], `${name} at ${width} x ${height}: each edge, and the ✕`);
+      await page.locator('.lightbox-close').tap();
+      await page.waitForSelector('#sbLightbox', { state: 'detached' });
+    }
+    assert.deepStrictEqual(page.errors, []);
+  };
+  // (A link to the starred questions starts the first one by itself.)
+  await check(await openPage(ctx, server.url + 'solo?mode=starred'), '#questionPanel', '#answerInput', '#buzzBtn', 'Play');
+  const room = await joinRoom(ctx, server.url, 'visual' + Math.random().toString(36).slice(2, 8));
+  await room.evaluate(() => { const all = SBData.filterQuestions; SBData.filterQuestions = (o) => all(o).filter((q) => q.visual); });
+  await room.waitForFunction(() => SBData.filterQuestions({}).length > 600, null, { timeout: 60000 });
+  await room.locator('#mpNextBtn').click();
+  await check(room, '#mpQuestionPanel', '#mpAnswerInput', '#mpBuzzBtn', 'Multiplayer');
+  await ctx.close();
+});
