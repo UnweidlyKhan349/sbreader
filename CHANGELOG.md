@@ -583,3 +583,7 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Database: question type, format, difficulty and visual are now four menus, as on QB Reader ("All questions", "Toss-ups", "Bonuses"), instead of eight buttons.
 - Play, Multiplayer and Database: the "Include questions with no round number" switch is gone. Those questions are included with every round, and left out when you pick only some rounds.
 - "Level" (high school or middle school) is now called "Difficulty" on the Database, the Set List and Stats, as on QB Reader.
+- A very long word no longer makes a page scroll sideways on a phone. In Multiplayer, one typed as an answer or in the chat used to push everyone's Buzz button off the screen; long chemical names in some questions ran off the edge too.
+- Phones: the Set List, the Stats tables and the pages of sets with long packet names fit the screen without scrolling sideways.
+- Multiplayer: on a phone held sideways, tapping a player opens their stats on the screen instead of off its left edge. On a phone the question's source is on the left, as in Play.
+- Play: turning a tablet upright during a game closes the settings instead of opening them above the question.

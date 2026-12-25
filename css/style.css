@@ -376,6 +376,14 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 .icon-btn { min-width: 2.25rem; padding-left: .5rem; padding-right: .5rem; }
 .btn.icon-btn.active { color: var(--warn); }
 
+/* A word too long for its line breaks instead of widening the page (December
+   25, 2026: one long word typed as an answer in Multiplayer made everyone's
+   page scroll sideways on a phone, and took the Buzz button off the screen).
+   In a card's rows, an answer line and a set's packet names "anywhere" also
+   lets the box itself get narrower than the word. */
+body { overflow-wrap: break-word; }
+.q-card-title, .q-card .a-text, .q-card .q-text, .q-card .choices, .ans-line, .room-history li, #questionLog > li, #setPage td { overflow-wrap: anywhere; }
+
 /* ---------------- Question cards (SBData.questionCard) ---------------- */
 .q-card .card-header { padding-top: .35rem; padding-bottom: .35rem; }
 .q-card .q-text { margin: 0 0 .25rem; }
@@ -447,7 +455,8 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
    1, 2026 it was underlined throughout, squeezing the statline). */
 .statline-row { gap: 0 2rem; }
 .statline-row #statline { flex: 0 0 auto; white-space: nowrap; }
-.statline-row #questionMetadata, .statline-row #mpQuestionMetadata { flex: 1 1 0; min-width: 0; padding-left: 0 !important; text-wrap: balance; }
+.statline-row #questionMetadata { flex: 1 1 0; min-width: 0; padding-left: 0 !important; }
+#questionMetadata, #mpQuestionMetadata { text-wrap: balance; }
 #questionInfo, #mpQuestionInfo { font-weight: 700; color: var(--bs-body-color); }
 /* Once the question is done its source becomes the link to the packet:
    bold and underlined, in the body colour, as before December 1, 2026. */
@@ -604,6 +613,7 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
    1260 px wide), slightly smaller text and padding keep "Earth & Space" on
    one line, so every box in the grid is the same height. */
 @container (max-width: 290px) { .btn-subject { padding-inline: .25rem; font-size: .9375rem; } }
+@container (max-width: 240px) { .btn-subject { font-size: .875rem; } }
 /* Subject toggles: QB Reader's category boxes (red outline, square corners). */
 .btn-subject {
   --bs-btn-disabled-color: var(--bs-danger); --bs-btn-disabled-border-color: var(--bs-danger);
@@ -724,7 +734,7 @@ html.mp-direct #lobbyScreen { display: none !important; }
   }
 }
 @media (max-width: 399.98px) { .stats-table { font-size: .8125rem; } }
-@media (max-width: 359.98px) { .stats-table { font-size: .75rem; } .stats-table > * > tr > :first-child { min-width: 4rem; } }
+@media (max-width: 359.98px) { .stats-table { font-size: .75rem; } .stats-table > * > tr > :first-child { min-width: 4rem; } .stats-table > :not(caption) > * > * { padding-inline: .125rem; } }
 :root { --scroll-shadow: rgba(0, 0, 0, .35); }
 [data-bs-theme=dark] { --scroll-shadow: rgba(255, 255, 255, .3); }
 #form input[type=date] { color-scheme: light; }
@@ -741,6 +751,7 @@ html.mp-direct #lobbyScreen { display: none !important; }
 @media (max-width: 575.98px) {
   .statline-row { flex-direction: column; }
   .statline-row #questionMetadata { padding-left: 0 !important; text-align: left !important; }
+  #mpQuestionMetadata { margin-left: 0 !important; text-align: left !important; }
   .statline-row #statline { white-space: normal; }
 }
 /* Phones: the Set List leaves out its Type and packet-count columns (a
@@ -754,6 +765,8 @@ html.mp-direct #lobbyScreen { display: none !important; }
   .set-list-table th:nth-child(5), .set-list-table td:nth-child(5) { display: none; }
   .set-list-table > :not(caption) > * > * { padding: .5rem .3rem; }
 }
+/* Just above that, all seven columns fit with a little less padding. */
+@media (min-width: 576px) and (max-width: 619.98px) { .set-list-table > :not(caption) > * > * { padding-inline: .35rem; } }
 
 /* ---------------- Night: readable text colours ----------------
    Bootstrap keeps its light-theme blue and grey for these in Night, which on

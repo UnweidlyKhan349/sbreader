@@ -259,6 +259,10 @@
     if (!WIDE.matches) document.getElementById('settings').classList.remove('show');
   }
 
+  // A window made narrow mid-game (a tablet turned upright) closes them too,
+  // or they'd open above the question and push it off the screen.
+  WIDE.addEventListener('change', () => { if (session.index >= 0) hideSettingsOnPhone(); });
+
   /* ================= GAME STATE ================= */
   const session = {
     queue: [], index: -1,

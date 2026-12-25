@@ -700,7 +700,10 @@
   // on it, when it fits there inside the window; otherwise above, to the
   // right or below, the first that fits (on a phone, and after the row has
   // been scrolled near the top, that's below). When none fits, Popper's
-  // fallback picks the side, which keeps it below a row scrolled away. Above or
+  // fallback picks the side, which keeps it below a row scrolled away; but
+  // where the row fills the window's width (a phone held sideways) the side is
+  // off the screen, so there it goes above or below, whichever has more room,
+  // and the page scrolls to the rest of it (December 25, 2026). Above or
   // below, it's slid sideways to stay inside the window, its arrow still on
   // the row. (Until December 9, 2026 it was held on screen between the navbar
   // and the button bar while any of the row showed, which QB Reader doesn't
@@ -737,6 +740,9 @@
     for (let n = 3; n > 0; n--) {
       const k = order.find((o) => checks(o, box[o]).slice(0, n).every(Boolean));
       if (k) { place = k; break; }
+    }
+    if (place === 'start' && box.start.x < 0 && box.end.x + w > vw) {
+      place = r.top > vh - r.bottom && box.top.y + window.scrollY >= 0 ? 'top' : 'bottom';
     }
     for (const k of order) playerPopover.classList.toggle('bs-popover-' + k, k === place);
     let { x, y } = box[place];
