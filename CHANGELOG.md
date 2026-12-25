@@ -578,3 +578,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Database: the Exact words switch is now called **Search for exact phrase**, as on QB Reader. It works the same, and old links with it still open.
 - Links to isobowl.com open the packet itself (a set's link, the tournament's list of packets). isobowl.com had changed its addresses, and the old ones showed only the tournament's results.
 - On a phone, a long answer uses the whole width, with Stats and Report under it, and a set's table has short headings (TUs, Bonuses).
+- Dialogs open and close at once, as on QB Reader; the fade and slide are gone.
+- Sliders: with both handles on one round the label says "Rounds 1-1" (Years too), and on Database the track no longer moves or changes length as the numbers do.

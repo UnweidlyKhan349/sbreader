@@ -1861,8 +1861,14 @@
     // Rounds start at 1; the year slider passes its first year as `min` and
     // its own `label`.
     const lowest = opts.min || 1;
-    const label = opts.label || ((lo, hi) => (lo === hi ? `Round ${lo}` : `Rounds ${lo}-${hi}`));
+    // Both ends always, "Rounds 1-1" too, so the label keeps its shape (since
+    // December 24, 2026; it was "Round 1").
+    const label = opts.label || ((lo, hi) => `Rounds ${lo}-${hi}`);
     let maxRound = opts.maxRound;
+    // The label is always as wide as its longest text (the stylesheet's
+    // [data-widest]), so "Rounds 1-2" doesn't make the track beside it longer
+    // than "Rounds 10-20" does.
+    if (labelEl) labelEl.dataset.widest = label(maxRound, maxRound);
     minInput.min = maxInput.min = lowest;
     minInput.max = maxInput.max = maxRound;
     minInput.value = lowest;

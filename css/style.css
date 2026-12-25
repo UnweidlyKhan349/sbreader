@@ -274,12 +274,9 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 .chip:focus-visible { outline: 0; box-shadow: 0 0 0 .25rem rgba(var(--bs-primary-rgb), .25); }
 /* Database: the tournaments take only the width their label needs, so the
    Years and Rounds sliders beside them get the rest (December 24, 2026; it
-   was a third of the row). The sliders' labels keep the width of their
-   longest text, so the tracks don't change length as the numbers do. */
+   was a third of the row). */
 #tournamentFilterCell { min-height: 2.375rem; }
 @media (min-width: 992px) { #tournamentFilterCell { width: 16rem; } }
-#yearRangeLabel { min-width: 8.25rem; }
-#tournamentFilterCell ~ * #roundRangeLabel { min-width: 6.5rem; }
 /* On a phone the result count takes two lines beside "Clear all filters", and
    has room for both from the start, so the results don't move down when
    "Loading…" becomes the count. */
@@ -593,6 +590,11 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
   background: var(--bs-primary); border: 0; cursor: pointer;
 }
 .round-range-label { margin-top: .25rem; }
+/* A slider's label keeps the width of its longest text, held open by a hidden
+   copy of it (in even-width digits, so none of them is wider): the track
+   beside it doesn't move as the numbers change. */
+[data-widest] { display: inline-grid; }
+[data-widest]::after { content: attr(data-widest); font-variant-numeric: tabular-nums; height: 0; overflow: hidden; visibility: hidden; }
 
 /* ---------------- Subject toggles (SBPlay.subjectButtons) ---------------- */
 /* Each subject is an outline toggle in its own colour, filled when it's on,

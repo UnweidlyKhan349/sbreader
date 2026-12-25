@@ -85,6 +85,23 @@ test('Database: a year slider, before the rounds, narrows the results', async ()
   const [rounds, years] = [await box('#roundSlider'), await box('#yearSlider')];
   assert.ok(rounds.x > years.x + years.width - 1 && Math.abs(years.y - rounds.y) < 5, 'beside the round slider, on its left');
   assert.match(await page.locator('#yearRangeLabel').innerText(), /^Years \d{4}-\d{4}$/);
+  // The numbers changing doesn't move or resize a track, down to both handles
+  // on one value ("Rounds 1-1").
+  const tracks = await page.evaluate(() => ['round', 'year'].map((k) => {
+    const [mn, mx] = document.querySelectorAll(`#${k}Slider input`);
+    const [lo, hi] = [+mn.min, +mn.max];
+    const label = document.getElementById(k + 'RangeLabel');
+    const seen = [[lo, lo], [lo, lo + 1], [lo + 9, lo + 10], [hi, hi], [lo, hi]].map(([a, z]) => {
+      mn.value = lo; mx.value = z; mx.dispatchEvent(new Event('input'));
+      mn.value = a; mn.dispatchEvent(new Event('input'));
+      const r = document.getElementById(k + 'Slider').getBoundingClientRect();
+      return [label.textContent, r.left + ' ' + r.width];
+    });
+    return { first: seen[0][0], sizes: new Set(seen.map((x) => x[1])).size };
+  }));
+  assert.match(tracks[0].first, /^Rounds 1-1$/);
+  assert.match(tracks[1].first, /^Years (\d{4})-\1$/);
+  assert.deepStrictEqual(tracks.map((t) => t.sizes), [1, 1]);
   await page.evaluate(() => { const el = document.getElementById('yearMin'); el.value = 2025; el.dispatchEvent(new Event('input', { bubbles: true })); });
   await page.waitForTimeout(300);
   const some = await results(page);
@@ -214,7 +231,6 @@ test('a second alert or question opened over one answers the first, and waits fo
     const firstAnswer = await first;
     document.getElementById('confirm-modal-ok').click();
     const secondAnswer = await second;
-    await new Promise((res) => setTimeout(res, 500)); // (the fade out)
     return { whileOpen, after: log, firstAnswer, secondAnswer, backdrops: document.querySelectorAll('.modal-backdrop').length, open: SBSite.modalOpen() };
   });
   assert.deepStrictEqual(r, { whileOpen: ['one'], after: ['one', 'two'], firstAnswer: false, secondAnswer: true, backdrops: 0, open: false });

@@ -133,7 +133,7 @@
         labelEl: document.getElementById('yearRangeLabel'),
         min: firstYear,
         maxRound: lastYear,
-        label: (lo, hi) => (lo === hi ? `Year ${lo}` : `Years ${lo}-${hi}`),
+        label: (lo, hi) => `Years ${lo}-${hi}`,
         onChange: (lo, hi) => { state.yearRange = lo === firstYear && hi === lastYear ? null : [lo, hi]; state.page = 1; render(); },
       });
       document.getElementById('includeUnlabeledRounds').addEventListener('change', (e) => {
