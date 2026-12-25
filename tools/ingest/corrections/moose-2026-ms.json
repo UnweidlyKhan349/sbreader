@@ -387,7 +387,7 @@
 {"i":127054,"m":8,"order":["s","f","qt","n","q","a","c"]},
 {"i":127055,"m":9},
 {"i":127056,"m":10,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c"]},
-{"i":127057,"m":11,"set":{"s":"phys"}},
+{"i":127057,"m":11,"set":{"s":"phys","q":"In heat engines, what cycle is the most efficient possible in transferring energy, but cannot be perfectly efficient without either an infinitely hot hot reservoir or a cold reservoir at absolute zero?"}},
 {"i":127058,"m":12,"order":["s","f","qt","n","q","a","c"]},
 {"i":127059,"m":13,"order":["s","f","qt","n","q","a","c"]},
 {"i":127060,"m":14},

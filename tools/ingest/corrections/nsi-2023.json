@@ -127,7 +127,7 @@
 {"i":42283,"m":10,"set":{"a.ax":["disproportionation reaction"]}},
 {"i":42284,"m":11,"set":{"q":"The standard reduction potential of Zinc 2 plus is -0.76 and the standard reduction potential of Lead two plus is -0.13. In volts, what is the standard cell potential of the reaction Zinc plus Lead 2 plus yields Lead plus Zinc 2 plus?"}},
 {"i":42285,"m":12,"set":{"q":"What is the acceleration of a cat with mass 4 kg thrown off of a building which has reached its terminal velocity of 100 km/hour to the nearest integer?","a.ax":["0 m/s^2"]}},
-{"i":42286,"m":13},
+{"i":42286,"m":13,"set":{"a.ax":["180"]}},
 {"i":42287,"m":14,"set":{"q":"What is the name of the product when a vesicle containing a phagocytized pathogen fuses with a lysosome?","c.Y":"lysosome"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42288,"m":15,"set":{"c.W":"COP1"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42289,"m":16,"set":{"q":"By name or number, identify all of the following three types of moraines that run parallel to the direction of movement of glaciers: 1) lateral moraine 2) medial moraine 3) terminal moraine","a.t":"1 and 2","a.ax":["All but 3"]}},
@@ -135,7 +135,7 @@
 {"i":42291,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42292,"m":19},
 {"i":42293,"m":20,"set":{"q":"Which of the following particles is not a gauge boson?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42294,"m":21,"set":{"q":"What is the term used for energy lost to expansion for no useful purpose as a conductor experiences a changing magnetic field?","a.ax":["eddy loss"]}},
+{"i":42294,"m":21,"set":{"q":"What is the term used for energy lost as heat for no useful purpose as a conductor experiences a changing magnetic field?","a.ax":["eddy loss"]}},
 {"i":42295,"m":22,"set":{"s":"bio","q":"By name or number, identify all of the following 4 vaccines that are live attenuated vaccines: 1) Measles, mumps, rubella vaccine 2) Human papillomavirus vaccine 3) Chickenpox vaccine 4) Yellow fever vaccine","a.ax":["MMR, chickenpox, yellow fever"]}},
 {"i":42296,"m":23,"set":{"s":"bio"}},
 {"i":42297,"m":25,"set":{"a.ax":["E. coli"]}},
@@ -202,15 +202,15 @@
 {"i":42356,"m":9,"set":{"q":"Which of the following values of x will give you a perfect square from the function f(x) = x^2+19x+38?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42357,"m":10,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42358,"m":11},
-{"i":42359,"m":12,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42360,"m":13},
+{"i":42359,"m":12,"set":{"q":"Which of the following best describes how the drift velocity of electrons in a semiconductor changes as the electric field strength in the semiconductor is increased?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":42360,"m":13,"set":{"a.t":"600"}},
 {"i":42361,"m":14,"set":{"q":"What protein, the largest in the human body, is responsible for most of the passive force in muscles?","a.ax":["connectin"]}},
 {"i":42362,"m":15,"set":{"q":"Which of the following classes of diuretics would not decrease serum K^+ concentration?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42363,"m":16,"set":{"q":"Which of the following mineral groups is the most important in terms of transport of water and halogens from the crust into the mantle via subduction?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42364,"m":17},
 {"i":42365,"m":18},
 {"i":42366,"m":19},
-{"i":42367,"m":20,"set":{"q":"A block of mass 4 kg is connected to a horizontal spring with a spring constant of 900 N/m. The block is displaced by 0.3 meters and then released. Calculate the maximum velocity (in m/s^2) of the block as it oscillates back and forth."}},
+{"i":42367,"m":20,"set":{"q":"A block of mass 4 kg is connected to a horizontal spring with a spring constant of 900 N/m. The block is displaced by 0.3 meters and then released. Calculate the maximum velocity (in m/s) of the block as it oscillates back and forth."}},
 {"i":42368,"m":21,"set":{"q":"Andrey drinks a can of Orange Fanta, oriented vertically, by puncturing a hole on the side of the can near the bottom. At some moment, the Fanta flies out of the hole and travels a distance d before hitting the ground. Andrey decides, at that moment, to puncture the can again, producing a second hole halfway up the can. At the moment he makes the second hole, what is the new distance that the Fanta from the first hole will travel before hitting the ground?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42369,"m":22,"set":{"s":"bio","q":"Which of the following organisms has the slowest metabolism?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42370,"m":23,"set":{"a.ax":["S. Korea","Republic of Korea"]}},
@@ -269,7 +269,7 @@
 {"i":45147,"m":27,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":125647,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":21,"q":"What is the name given to the torus-shaped magnetic plasma confinement device used in many nuclear fusion experiments?","a":true,"a.t":"TOKAMAK","a.ax":["tokamak reactor"]},"order":["qt","n","s","f","q","a"]}],
 [
-{"i":45148,"m":0,"set":{"a.t":"The magnetic field is perpendicular to the plane formed by the electric field and the velocity."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":45148,"m":0,"set":{"q":"A charged particle is placed in a region where both an electric field and a magnetic field are present. If the particle keeps a constant velocity perpendicular to the electric field, which describes the weakest magnetic field that allows this?","a.t":"The magnetic field is perpendicular to the plane formed by the electric field and the velocity."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45149,"m":24,"set":{"q":"Which of the following is the best explanation as to why Gram-positive bacteria are generally more susceptible to antibiotics?","a.t":"Gram-positive bacteria lack an additional cell membrane that Gram-negative bacteria have."},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":45150,"m":35,"set":{"c.W":"Increases surface tension of epithelium to allow for lessened expansion of the lungs","a.t":"Decreases surface tension of epithelium to prevent alveolar collapse"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
@@ -279,5 +279,5 @@
 [
 {"i":71128,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":20,"q":"The average smoker is exposed to a certain amount of radiation from radioactive isotopes in cigarettes each year equivalent to eating how many standard Cavendish bananas?","a":true,"a.t":"2520"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":71130,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":20,"q":"To the nearest power of 10, how many joules of energy were released by the Tsar Bomba, the largest nuclear weapon ever detonated, on impact?","a":true,"a.t":"10^17","a.ac":["17"]},"order":["s","f","qt","n","q","a"]}]
+{"i":71130,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":20,"q":"To the nearest power of 10, how many joules of energy were released by the Tsar Bomba, the largest nuclear weapon ever detonated?","a":true,"a.t":"10^17","a.ac":["17"]},"order":["s","f","qt","n","q","a"]}]
 ]

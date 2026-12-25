@@ -237,7 +237,7 @@
 {"i":16489,"m":24,"set":{"q":"A circuit is constructed from an infinite set of parallel resistors such that the nth resistor has resistance 1/n. What is the overall resistance of the circuit constructed by these infinite resistors?","a.ax":["0 ohms"]}},
 {"i":16490,"m":25},
 {"i":16491,"m":26,"set":{"s":"phys","q":"Physicists at MIT’s Laboratory for Nuclear Science accurately measured the radii of silicon-32 atoms produced by the decay of long-lived excited isotopes. What term describes the out-of-equilibrium behavior of these long-lived excited isotopes?","a.ax":["metastable state"]}},
-{"i":16492,"m":27,"set":{"s":"phys","q":"Physicists from MIT are collaborating with the Department of Energy to excite atoms with attosecond X-ray laser pulses, then observe the core electrons emitted when these excited atoms relax. What effect are the scientists observing through their experiment?","a.ax":["Auger process","AUGER-MEITNER EFFECT","auger decay","auger electron emission"]}},
+{"i":16492,"m":27,"set":{"s":"phys","q":"Physicists from MIT are collaborating with the Department of Energy to excite atoms with attosecond X-ray laser pulses, then observe the electrons emitted when these excited atoms relax. What effect are the scientists observing through their experiment?","a.ax":["Auger process","AUGER-MEITNER EFFECT","auger decay","auger electron emission"]}},
 {"i":16493,"m":28,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16494,"m":29,"set":{"q":"What principle explains why ultraviolet-visible absorption spectra have broad bands by approximating electronic transitions as occurring on a much faster timescale than the motion of nuclei?","a.t":"Franck-Condon principle"}},
 {"i":16495,"m":30},
@@ -434,7 +434,7 @@
 {"i":16694,"m":45,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":16695,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":16696,"m":1,"set":{"c.X":"F/√2","c.Y":"F √2","c.Z":"2 F","a.t":"F/√2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":16696,"m":1,"set":{"q":"The molecules of an ideal gas in a closed container collide with each unit area of the walls of the container at a frequency F. The gas then expands at constant pressure such that the temperature of the gas and the volume of the container both double. In terms of F, what is the new collision frequency of the ideal gas against the walls of the container?","c.X":"F/√2","c.Y":"F √2","c.Z":"2 F","a.t":"F/√2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16697,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16698,"m":3,"set":{"a.t":"2,3,1"}},
 {"i":16699,"m":4,"set":{"s":"chem","q":"Researchers in the Surendranath group at MIT are researching methods to reduce the carbon footprint of producing phosphorous. Which of the following allotropes of phosphorous were they producing, whose molecules are individual unlinked tetrahedra of phosphorous atoms?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

@@ -208,7 +208,7 @@
 "97245":{"c":{"W":"0°","X":"30°","Y":"60°","Z":"90°"},"al":"X) 30° [AF]"},
 "97246":{"q":"Which of the following is NOT an SI base unit?","al":"W) COULOMB [AI]"},
 "97247":{"q":"Identify all of the following three particles which are considered leptons: 1) Neutrons 2) Neutrinos 3) Electrons","al":"2 AND 3 [AI]"},
-"97248":{"al":"6 [VS]"},
+"97248":{"q":"Suppose that in cyclic quadrilateral ABCD, it is known that AB = 2, BC = 3, CD = 3, and DA = 8. If AC = 5, find the length of BD.","al":"6 [VS]"},
 "97249":{"q":"Sriman’s house is in the shape of an equilateral triangle on top of a square on top of a regular hexagon. Each polygon shares an edge with the underlying polygon and doesn’t overlap with it. If the equilateral triangle has side length 1 meter, find the total height of Sriman’s house in meters.","al":"1+3√3/2 [VS]"},
 "97250":{"al":"EPIPHYTES [AX]"},
 "97251":{"al":"NONSENSE [AX]"},

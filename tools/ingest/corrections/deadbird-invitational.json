@@ -22,7 +22,7 @@
 {"i":7024,"m":19,"set":{"q":"Identify all of the following 3 numbers that are perfect squares: 1) 3.6; 2) 16; 3) 0."}},
 {"i":7025,"m":20,"set":{"q":"What quantity, whose SI unit is newton-seconds per square meter, describes the resistance of a fluid to flow?","a.ax":["dynamic viscosity","absolute viscosity"]}},
 {"i":7026,"m":21},
-{"i":7027,"m":22,"set":{"s":"phys","a.ax":["-1e"]}},
+{"i":7027,"m":22,"set":{"s":"phys","q":"Scientists at Lawrence Berkeley National Laboratories have been investigating a type of radiation, in which a neutron, with a charge of 0, decays into two charged particles and an antineutrino. If one of these charged particles has a charge of +1, what must be the charge of the other ejected particle?","a.ax":["-1e"]}},
 {"i":7028,"m":23,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":7029,"m":24,"set":{"a.ax":["Myelin sheath"]}},
 {"i":7030,"m":25},

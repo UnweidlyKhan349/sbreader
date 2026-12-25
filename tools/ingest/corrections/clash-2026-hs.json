@@ -21,7 +21,7 @@
 {"i":45789,"m":18,"set":{"a.ax":["SiO2"]}},
 {"i":45790,"m":19},
 {"i":45791,"m":20},
-{"i":45792,"m":21,"set":{"q":"The expression Θ(t) = 3t^2 + 6t +1 describes the angle that an object with a moment of inertia of 5 kilogram meters has with the vertical, where t is in seconds. What is the net torque on the object at t = 10 seconds?"}},
+{"i":45792,"m":21,"set":{"q":"The expression Θ(t) = 3t^2 + 6t +1 describes the angle that an object with a moment of inertia of 5 kilogram meters-squared has with the vertical, where t is in seconds. What is the net torque on the object at t = 10 seconds?"}},
 {"i":45793,"m":22,"set":{"q":"What is the sum from n = 0 to n = 39 of floor(2 + n/40)?"}},
 {"i":45794,"m":23,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45795,"m":24},
@@ -30,7 +30,7 @@
 {"i":45798,"m":27,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45799,"m":28,"set":{"a.ax":["LHB","ERA OF HEAVY BOMBARDMENT","Lunar Cataclysm"]}},
 {"i":45800,"m":29},
-{"i":45801,"m":30,"set":{"a.ax":["coercive field","coercive force"]}},
+{"i":45801,"m":30,"set":{"q":"What is the term for the point on a hysteresis diagram that shows the amount of magnetizing field that needs to be applied in the opposite direction to get rid of any remnant magnetism?","a.ax":["coercive field","coercive force"]}},
 {"i":45802,"m":31,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45803,"m":32,"set":{"q":"What is the maximum value of the derivative of sin x across all real values of x?"}},
 {"i":45804,"m":33,"set":{"q":"What is the sum from n = 1 to n = infinity of 1/n^2?","a.t":"π^2/6"}},
@@ -221,7 +221,7 @@
 {"i":45985,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":21,"q":"Unlike Nihar, Shaleen dives deep to a mid ocean ridge to witness tectonic activity and sees white smoke and black smoke around him. These areas likely have high concentrations of what element that supports many of its own unique communities?","a":true,"a.t":"Sulfur","a.ac":["sulphur"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":45986,"m":0,"set":{"a.ax":["image charges","method of image charges","image charge method"]}},
-{"i":45987,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":45987,"m":1,"set":{"q":"A ball of radius 2 meters has a constant forward velocity of 6 meters per second while it has an angular velocity of 4 radians per second to the left. Assuming that there is both static and kinetic friction between the ball and the floor, which of the following is false about the ball's resulting trajectory?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45988,"m":2,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":45989,"m":3,"set":{"a.t":"9√19"}},
 {"i":45990,"m":4,"set":{"a.ax":["Kupffer"]}},
@@ -363,7 +363,7 @@
 {"i":46113,"m":8,"set":{"a.ax":["frazil crystals"]}},
 {"i":86711,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":5,"q":"Shown in the image is the D double prime layer. Answer the following three questions about this image: 1) In the D double prime layer, bridgmanite undergoes a phase transition to what new structure, labelled A? 2) The elastic anisotropy consistent with this phase found in the D double prime layer leads to what observed effect with shear waves? 3) There are multiple competing theories for the presence of ultra-low velocity zones, one of which is shown in the image. What element, at the position labelled B, may react with the structure in part I and explain the presence of these zones?","a":true,"a.t":"1) Post-perovskite; 2) Shear wave splitting; 3) Iron","a.ac":["Seismic birefringence","ppv, shear wave splitting, fe"],"im":[{"f":"clash-2026-hs/86711.webp","w":796,"h":438}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":46114,"m":10,"set":{"c.W":"SU(1) x U(1)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46115,"m":11,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":46115,"m":11,"set":{"q":"Contrary to Bernoulli's principle, as rocket exhaust expands from the throat into the nozzle of a rocket engine, it speeds up. Which of the following options correctly identifies the speed of rocket exhaust in the throat and nozzle of a rocket engine, respectively?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46116,"m":12,"set":{"q":"What is the sum the series, where all angles are in degrees, sin(-89) + sin(-88) +... + sin(90)?"}},
 {"i":46117,"m":13,"set":{"q":"What is the limit as x approaches 0 of (sin(sin(x)) - sin(x))/(x^3)?"}},
 {"i":46118,"m":14},
@@ -382,7 +382,7 @@
 {"i":86716,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":14,"q":"Shown in the image is the Jacobsen-group reaction, where an isotryptamine and an aldehyde react in the presence of a chiral thiourea catalyst and benzoic acid. The aldehyde and amine first form an electrophilic adduct, and then the indole ring attacks intramolecularly to form an enantioenriched tetrahydrocarboline product. Answer the following three questions about this image: 1) By label 1, through what type of noncovalent interaction does the chiral thiourea catalyst use to organize or activate the electrophilic intermediate? 2) By label 2, between steps 7 and 8, what specific reactive intermediate is generated or activated by the benzoic acid cocatalyst before cyclization occurs? 3) What named reaction class generally describes this reaction?","a":true,"a.t":"1) Hydrogen bonding; 2) Iminium ion; 3) Pictet-Spengler reaction","a.ac":["hydrogen bonding, iminium, pictet-spengler","H-bonding, iminium ion, Pictet Spengler"],"im":[{"f":"clash-2026-hs/86716.webp","w":1102,"h":678}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":46127,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46128,"m":29,"set":{"q":"What is the name for the type of supernova that occurs because of the production of free electrons, positrons, and gamma rays, decreasing the internal supporting radiation pressure, and would stars that undergo this type of supernova likely have low or high metallicity, respectively?","a.ax":["pair instability supernova, low metallicity","pair-instability, low metallicity"]}},
-{"i":46129,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":46129,"m":30,"set":{"q":"While maintaining that no massive particle can travel faster than the speed of light, as the permittivity and permeability of free space are increased slightly, which of the following options describes the change in the relativistic energy of a massive particle traveling at a constant speed?","a.t":"Depends on the particle's speed","a.l":"Z"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":86717,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":16,"q":"Shown in the image is the flow of certain cloud patterns in the sky. Answer the following 2 questions about this image: 1) What is the name of this pattern of vortices, where a flow of a fluid past an obstacle leads to a repeating, alternating pattern of swirling vortices? 2) Which of the following correctly describes the range of Reynolds numbers that are commonly accepted to form this pattern? W) Less than 10 X) Larger than 10 Y) Less than 90 Z) Larger than 90","a":true,"a.t":"1) Karman vortex street; 2) Z) Larger than 90","a.ac":["von karman vortex street, Z","karman vortices, Z"],"im":[{"f":"clash-2026-hs/86717.webp","w":898,"h":434}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":46130,"m":32,"set":{"a.ax":["6 mod 11","11n+6"]}},
 {"i":46131,"m":33,"set":{"q":"Evaluate the integral from 0 to 1 of x^6 * (1-x)^3 in respect to x."}},
@@ -450,7 +450,7 @@
 {"i":46178,"m":7},
 {"i":46179,"m":8,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46180,"m":9,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46181,"m":10},
+{"i":46181,"m":10,"set":{"a.ax":["2.6"]}},
 {"i":46182,"m":11},
 {"i":46183,"m":12},
 {"i":46184,"m":13},
@@ -470,7 +470,7 @@
 {"i":46198,"m":27,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46199,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46200,"m":29},
-{"i":46201,"m":30},
+{"i":46201,"m":30,"set":{"q":"If the density of an object was halved at constant volume, and the kinetic energy was doubled, by what factor did the velocity of the object change?"}},
 {"i":46202,"m":31,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46203,"m":32},
 {"i":46204,"m":33,"set":{"q":"Which of the following vectors is orthogonal to the vector 2i - 4j?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -671,14 +671,14 @@
 [
 {"i":71203,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":4,"q":"Which of the following is the strongest activator for an aromatic ring?","c":true,"c.W":"Hydroxyl group","c.X":"Methyl group","c.Y":"Halogens","c.Z":"Nitro group","a":true,"a.t":"Hydroxyl group","a.l":"W"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":71253,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":5,"q":"The Bernoulli sequence is identical to the coefficients of the taylor series expansion of what hyperbolic function?","a":true,"a.t":"Tangent","a.ac":["tanh"]},"order":["s","f","qt","n","q","a"]},
+{"i":71253,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":5,"q":"The Bernoulli numbers appear in the coefficients of the taylor series expansion of what hyperbolic function?","a":true,"a.t":"Tangent","a.ac":["tanh"]},"order":["s","f","qt","n","q","a"]},
 {"i":71254,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":6,"q":"Ziang and 370 other CLASHers are sitting in a row of chairs. When Kevin and Ken arrive to sing \"Stateside\", all 371 people get up from their chairs to form a crowd. However, after the performance, everyone forgets where they sat initially and decides to sit down in a random order. To the nearest percent, what is the probability that no one is sitting in their original seat?","a":true,"a.t":"37%"},"order":["s","f","qt","n","q","a"]},
 {"i":71255,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":6,"q":"How many ways are there to traverse from (0,0) to (4,5) if every move must consist of either +1 or +2 in either the positive x or positive y directions only?","a":true,"a.t":"1390"},"order":["s","f","qt","n","q","a"]},
 {"i":126656,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":7,"q":"Nihar is playing a Science Bowl 1v1 and hears only tossups. For a correct answer, he earns 4 points, while incorrect answers are worth −4 points. He is guaranteed to respond first for every question. On the first question, he will answer correctly with probability 3/4. For every question after the first, if his previous answer was correct, he will answer the next question correctly with probability 2/3, but if his previous answer was incorrect, then he will answer the next question correctly with probability 3/5. What is Nihar's expected point total after 20 questions?","a":true,"a.t":"1165/49"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":71172,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":10,"q":"Order the following 3 model organisms by increasing size: 1) Mus musculus 2) Caenorhabditis elegans 3) Drosophila melanogaster","a":true,"a.t":"2, 3, 1","a.ac":["elegans, drosophila, mus"]},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":71222,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":10,"q":"What is the name of a long, linear chain of volcanoes formed by the movement of a tectonic plate over a stationary hotspot in the Earth's mantle?","a":true,"a.t":"Nematath"},"order":["s","f","qt","n","q","a"]}],
+{"i":71222,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":10,"q":"What is the name of a long, linear chain of volcanoes formed by the movement of a tectonic plate over a stationary hotspot in the Earth's mantle?","a":true,"a.t":"Nematath","a.ax":["Hotspot track"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":71173,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":10,"q":"In plant reproduction, where does pollen synthesis and fertilization occur, respectively?","c":true,"c.W":"Sepal, carpel","c.X":"Petal, carpel","c.Y":"Stamen, carpel","c.Z":"Carpel, carpel","a":true,"a.t":"Stamen, carpel","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
 [
@@ -701,7 +701,7 @@
 {"i":71178,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":13,"q":"Kevin wants to study RNA. Which of the following blotting techniques should he use?","c":true,"c.W":"Northern","c.X":"Southern","c.Y":"Eastern","c.Z":"Western","a":true,"a.t":"Northern","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":126657,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":14,"q":"An iteroparous organism would most likely follow what type of survivorship curve?","c":true,"c.W":"Type I","c.X":"Type II","c.Y":"Type III","c.Z":"Type IV","a":true,"a.t":"Type I","a.l":"W"},"order":["s","f","qt","n","q","c","a"]}],
 [
-{"i":71228,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":13,"q":"What type of twinning is formed by having multiple contact twins with surfaces parallel to each other that causes the labradorescence seen in labradorite?","a":true,"a.t":"Polysynthetic"},"order":["s","f","qt","n","q","a"]},
+{"i":71228,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":13,"q":"What type of twinning is formed by having multiple contact twins with surfaces parallel to each other that causes the striations seen on labradorite?","a":true,"a.t":"Polysynthetic"},"order":["s","f","qt","n","q","a"]},
 {"i":71229,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":14,"q":"High mass stars are usually unstable due to what limit that sets the maximum luminosity for a star at hydrostatic equilibrium?","a":true,"a.t":"Eddington limit","a.ac":["eddington luminosity"],"a.ax":["Eddington accretion limit"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":71179,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":14,"q":"What is the name for a gene that has been rendered nonfunctional due to duplication mutations?","a":true,"a.t":"Pseudogene"},"order":["s","f","qt","n","q","a"]}],

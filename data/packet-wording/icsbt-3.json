@@ -132,6 +132,7 @@
 "87358":{"al":"Saturation vapor pressure is lower over ice than over liquid water"},
 "87361":{"q":"When (Ax+b)^2000 is expanded, the coefficients of x^3 and x^2 are equal. If A and b are relatively prime positive integers, what is A times b?"},
 "87362":{"al":"QCD deconfinement temperature (ACCEPT: QCD critical temperature; Hagedorn temperature)"},
+"87363":{"q":"Name the famous quantum mechanics experiment devised by John Wheeler in 1978 and performed by Yoon-Ho Kim et al. in 1999 that created the illusion that choosing to either record or erase one photon's path information after the photon it was entangled with had already hit a detector screen could retroactively swap the non-interference pattern for an interference pattern or vice-versa, creating the illusion of being able to overwrite past events."},
 "87366":{"al":"S-s-cis (DO NOT ACCEPT: cis)"},
 "87372":{"al":"BELL TESTS"},
 "87376":{"q":"An ideal gas is compressed and loses heat to its surroundings. Assuming this process is polytropic, which of the following best describes the value of the polytropic index?","al":"BETWEEN 1 AND 5/3"},

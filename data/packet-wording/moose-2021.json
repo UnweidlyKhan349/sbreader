@@ -8,6 +8,7 @@
 "73855":{"q":"Batteries can be made from foods such as potatoes and lemons. However, the power actually comes from the crossing of electrons between zinc and copper through the chosen food. Here, the food acts as which of the following components?"},
 "73866":{"q":"Log base 3 of x equals log base 27 of 1728. What is x?"},
 "73867":{"q":"x is inversely proportional to the cube root of y. When x = 4, y = 8. What does x equal when y = 27?"},
+"73869":{"q":"A car is attempting to scale up a hill with height 1 km; an unknown amount of friction is to be experienced. If the driver intends to not use the gas pedal while on the hill, what is the minimum velocity required of the car at the base of the hill to reach the top? Use g = 10m/s^2 and give your answer to the nearest ten m/s."},
 "73881":{"q":"Researchers at Oak Ridge National Laboratory are using the DOE's Atmospheric Radiation Measurement Data Center, or ARM, to detect incoming solar radiation that could affect the productivity of ecosystems. What compound in the atmosphere protects Earth from incoming gamma radiation from stars and cosmic events?"},
 "73882":{"q":"Which of the following is NOT a micronutrient essential to plants?"},
 "73888":{"c":{"W":"Outside to inside of the membrane","X":"Inside to outside of the membrane","Y":"No sodium ion transport will occur spontaneously","Z":"There is not enough information to determine the direction of sodium ion transport ANSWER:"}},
@@ -21,5 +22,6 @@
 "74054":{"c":{"W":"At frequencies lower than the resonant frequency the voltage leads the current","X":"At frequencies higher than the resonant frequency the current leads the voltage","Y":"The total impedance of the circuit can be reduced by arranging all the resistors in parallel","Z":"The total impedance of the circuit can be reduced by arranging all the resistors in series"}},
 "74076":{"l":"X","t":"Photosphere"},
 "85398":{"q":"If log base 10 of 2 is 0.301 and log base 10 of 3 is 0.477, how many digits long is 6^30?"},
-"85403":{"q":"What two planets in our solar system are in a mean-motion resonance with each other?"}
+"85403":{"q":"What two planets in our solar system are in a mean-motion resonance with each other?"},
+"85416":{"q":"What is the minimum value of 10/(sin(θ)cos(θ))?"}
 }

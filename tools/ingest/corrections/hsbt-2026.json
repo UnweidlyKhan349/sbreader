@@ -455,7 +455,7 @@
 {"i":84999,"m":40,"set":{"q":"Identify all of the following three ions that would be considered hard bases: 1) F^-; 2) O^(2-); 3) N^(3-)."}},
 {"i":85000,"m":41,"set":{"q":"Sam is studying the structure and reactivity of cyclic molecules. Identify all of the following three statements that are true about cyclopentadiene: 1) It spontaneously dimerizes at room temperature; 2) It is permanently locked into the s-cis conformation; 3) It is anti-aromatic."}},
 {"i":85001,"m":42,"set":{"q":"If cosh x is equal to 3, what is the product of all possible values for sinh x?"}},
-{"i":85002,"m":43},
+{"i":85002,"m":43,"set":{"q":"How many non-negative ordered triples of integer solutions (x, y, z) exist to the equation x + y + z = 12 such that x > y > z > 0?"}},
 {"i":85003,"m":44,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":85004,"m":45,"set":{"q":"Given that the wavefunction of a particle is time-independent, which of the following 4 statements is always true as the time changes? 1) The expectation value of the position is zero; 2) The expectation value of the momentum is zero; 3) The expectation value of the position is constant; 4) The expectation value of the momentum is a non-zero constant."}}],
 [

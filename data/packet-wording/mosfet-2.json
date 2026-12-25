@@ -97,7 +97,7 @@
 "18558":{"al":"RED GIANT BRANCH [SE]"},
 "18559":{"al":"Y) TEMPERATURE VARIES WITH DEPTH IN THE STELLAR ATMOSPHERE [SE]"},
 "18560":{"al":"COMPTON SCATTERING [YL]"},
-"18561":{"al":"Z) 2 [YL]"},
+"18561":{"q":"Kwanga constructs a simple pendulum with length 9.8 meters and places it inside a box. She then begins to shake the box up and down. With what angular frequency, in Hertz, should she shake the box to maximize the amplitude of the pendulum’s resulting motion?","al":"Z) 2 [YL]"},
 "18562":{"al":"Z) ZIRCON [KW]"},
 "18563":{"c":{"W":"Helping propagate plants in grafting by promoting cellulose synthesis","X":"Controlling the opening and closing of flowers by altering turgor pressure","Y":"Preventing deciduous plants from shedding leaves by inhibiting the formation of the abscission layer","Z":"Creating seedless fruits such as watermelons by inducing triploidy"},"q":"Scientists at the Bioenergy Technologies Office are studying botanical modification of crops by using the compound colchicine [KOL-chiss-een], which hinders the polymerization of tubulin proteins. In which of the following botanical processes is colchicine used?","al":"Z) CREATING SEEDLESS FRUITS SUCH AS WATERMELONS BY INDUCING TRIPLOIDY [JW]"},
 "18564":{"al":"MICROPYLE [AF]"},
@@ -276,7 +276,7 @@
 "18740":{"al":"X) UP AND TO THE RIGHT [SE]"},
 "18741":{"al":"W) SLIGHTLY LESS THAN ONE DAY [SE]"},
 "18742":{"al":"Y) PHOTON [YL]"},
-"18743":{"al":"Z) 75 [EZ]"},
+"18743":{"q":"Yunyi claims he can throw a ball twice as far as Katherine. They both throw with the same initial velocity, but can choose different angles above the horizontal to throw at. In degrees, what is the largest angle Katherine can throw at such that it is impossible for Yunyi to throw twice as far as her?","al":"Z) 75 [EZ]"},
 "18744":{"al":"QUARTZ [SO]"},
 "18745":{"al":"BENZENE [SO]"},
 "18746":{"al":"W) LUTEINIZING HORMONE [SY]"},
@@ -501,5 +501,5 @@
 "71106":{"al":"0 [MW]"},
 "71107":{"al":"X) ENERGY [YL]"},
 "71108":{"al":"X) PHYLLITE [SE]"},
-"71109":{"al":"8 [YL]"}
+"71109":{"q":"A force with equation F of t = 3t^2 - 4t + 1 acts on a particle from t = 0 to t = 5, where F is in newtons. If the particle has a mass of 10 kilograms, what is the final speed of the particle, in meters per second?","al":"8 [YL]"}
 }

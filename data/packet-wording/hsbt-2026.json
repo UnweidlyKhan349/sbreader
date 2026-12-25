@@ -445,7 +445,7 @@
 "84999":{"al":"All [TD]"},
 "85000":{"q":"Sam is studying the structure and reactivity of cyclic molecules. Identify all of the following three statements that are true about cyclopentadiene: 1) It spontaneously dimerizes at room temperature 2) It is permanently locked into the s-cis conformation 3) It is anti-aromatic","al":"1 and 2 [TD] ORGO"},
 "85001":{"q":"If the hyperbolic cosine of x is equal to 3, what is the product of all possible values for the hyperbolic sine of x?","al":"-8 [SM]"},
-"85002":{"al":"7 [TD]"},
+"85002":{"q":"How many non-negative ordered pairs of integer solutions (x, y, z) exist to the equation x + y + z = 12 such that x > y > z > 0?","al":"7 [TD]"},
 "85003":{"al":"Z E&M [DY]"},
 "85004":{"q":"Given that the wavefunction of a particle is time-independent, which of the following 4 statements is always true as the time changes? 1) The expectation value of the position is zero 2) The expectation value of the momentum is zero 3) The expectation value of the position is constant 4) The expectation value of the momentum is a non-zero constant","al":"2, 3 [DY] MODRN"},
 "85005":{"al":"Tycho crater [SM] SS"},

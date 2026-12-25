@@ -202,7 +202,7 @@
 {"i":50614,"m":11,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50615,"m":12,"set":{"q":"Which of the following organic compounds contains sp^2-hybridized carbon atoms?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50616,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":50617,"m":14,"set":{"q":"Solve the following equation for y when x is 2: 5x + 3(y + 2) = 2."}},
+{"i":50617,"m":14,"set":{"q":"Solve the following equation for y when x is 2: 5x + 3(y + 2) = 2.","a.t":"-14/3"}},
 {"i":50618,"m":15,"set":{"q":"Identify all of the following three functions that are odd about the origin: 1) e^(x^2); 2) sin(x^3); 3) cos x.","a.ax":["function 2","sin(x^3)"]}},
 {"i":50619,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50620,"m":17},
@@ -278,7 +278,7 @@
 {"i":50689,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50690,"m":41,"set":{"a.ax":["toughness"]}},
 {"i":50691,"m":42},
-{"i":50692,"m":43},
+{"i":50692,"m":43,"set":{"a.t":"1320"}},
 {"i":50693,"m":44,"set":{"a.ax":["stays the same","unchanged"]}},
 {"i":50694,"m":45,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [

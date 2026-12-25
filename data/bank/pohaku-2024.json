@@ -96,7 +96,7 @@
 {"rl":"RR3","r":3,"u":"https://lebot.djiang.xyz/packets/pohaku-2024/RR3.pdf","q":[
 {"i":46854,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"Identify all of the following three features that are characteristic of prokaryotic cells. I. Ribosomes; II. Circular chromosomes; III. Membrane-bound organelles","a":{"t":"1 AND 2 ONLY"},"pg":1},
 {"i":46855,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"By name or number, arrange the following three organs in the digestive system by the order food travels through them from first to last: I. Stomach, II. Esophagus, III. Jejunum.","a":{"t":"II, I, III"},"pg":1},
-{"i":46856,"s":"math","f":"SA","qt":"tossup","n":2,"q":"How many prime factors does 144 have?","a":{"t":"2"},"pg":1},
+{"i":46856,"s":"math","f":"SA","qt":"tossup","n":2,"q":"How many distinct prime factors does 144 have?","a":{"t":"2"},"pg":1},
 {"i":46857,"s":"math","f":"SA","qt":"bonus","n":2,"q":"Expand the polynomial (x+1)^3","a":{"t":"x^3+3x^2+3x+1"},"pg":1},
 {"i":46858,"s":"ess","f":"SA","qt":"tossup","n":3,"q":"What is the name given to soil that remains frozen for at least two years?","a":{"t":"PERMAFROST","ax":["perennially frozen ground"]},"pg":1},
 {"i":46859,"s":"ess","f":"MC","qt":"bonus","n":3,"q":"Which of the following features is formed by the cutoff of a meander from the main stream?","a":{"t":"Oxbow lake","l":"Z"},"c":{"W":"Waterfall","X":"Braided stream","Y":"Levee","Z":"Oxbow lake"},"pg":2},

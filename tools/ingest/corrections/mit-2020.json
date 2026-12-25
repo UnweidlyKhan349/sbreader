@@ -130,7 +130,7 @@
 {"i":13939,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13940,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13941,"m":42,"set":{"q":"Which of the following BEST approximates how resistivity changes as temperature increases for a classical conductor?","a.t":"Nonzero constant at low temperatures; increases linearly at high temperatures"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":13942,"m":43,"set":{"q":"Yash creates a solar system model consisting of a massless spring with rest length zero fixed at one end and attached to a marble on the other end. The marble moves without friction. Due to the difference between the spring force and gravity, this is not a perfect simulation of the solar system. By name or number, identify all of the following four statements about this system which are generally true: 1) The marble moves in an ellipse 2) The spring sweeps out area at a constant rate 3) The square of the marble’s orbital period is proportional to the cube of the semi-major axis of the ellipse"}},
+{"i":13942,"m":43,"set":{"q":"Yash creates a solar system model consisting of a massless spring with rest length zero fixed at one end and attached to a marble on the other end. The marble moves without friction. Due to the difference between the spring force and gravity, this is not a perfect simulation of the solar system. By name or number, identify all of the following three statements about this system which are generally true: 1) The marble moves in an ellipse 2) The spring sweeps out area at a constant rate 3) The square of the marble’s orbital period is proportional to the cube of the semi-major axis of the ellipse"}},
 {"i":13943,"m":44,"set":{"c.W":"The difference in zero point energies between a C-H bond and a C-D bond is smaller in sp^2 hybridized carbons compared to sp^3 hybridized carbons","c.X":"The difference in zero point energies between a C-H bond and a C-D bond is larger in sp^2 hybridized carbons compared to sp^3 hybridized carbons","a.t":"The difference in zero point energies between a C-H bond and a C-D bond is smaller in sp^2 hybridized carbons compared to sp^3 hybridized carbons"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":13945,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -293,7 +293,7 @@
 {"i":14110,"m":27,"set":{"q":"Let A, B, C, and D be the vertices of a regular tetrahedron with side length 12. The lines AB and CD are skew lines. What is the shortest distance between these lines?","c.W":"2√5","c.Y":"4√3","c.Z":"6√2","a.t":"6√2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14111,"m":28,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14112,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":14113,"m":30,"set":{"a.t":"Schwarzschild radius"}},
+{"i":14113,"m":30,"set":{"q":"What is the name of the minimum distance from a black hole that light can still escape from?","a.t":"Schwarzschild radius"}},
 {"i":14114,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14115,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14116,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

@@ -1,0 +1,518 @@
+# Fact check of the whole bank (docs/audit/HANDOFF.md, "The fact check"). Part 4: chunks 98 109 123 124 125 127 129 131 133 135 137 139. Same form as part 1.
+== READER
+52473|q|[" because light emitted there is not directed towards Earth",""]|the reason is false: the limb light we see is aimed at us; the limb is darker because we see higher, cooler gas there
+52508|doubt||explosions have relatively stronger P waves, but at equal size they are not of higher magnitude; "on average" leaves W against Y unsettled
+52538|q|["The ALTEMIS experiment at Savannah River National Lab involved the intentional contamination of groundwater with radioactive nuclides from 1955 to 1988.","The ALTEMIS project at Savannah River National Lab monitors groundwater contaminated with radioactive nuclides by waste disposal from 1955 to 1988."]|the contamination was not intentional or an experiment: it came from waste put in seepage basins; ALTEMIS is a monitoring project
+52676|q|["Where does most volcanism occur?","Where does most volcanism on land occur?"]|most volcanism is at mid-ocean ridges, which no choice gives
+52838|a|1, 2, 3|low-mass stars fuse deuterium too (before and on reaching the main sequence), so it cannot tell them from brown dwarfs
+52914|doubt||the Arctic's year-round halocline is itself a pycnocline, so counting pycnocline as absent while halocline is present is inconsistent, though some textbooks say polar water has no pycnocline
+52930|doubt||a corona (diffraction rings round the Sun or Moon) fits the description at least as well as a glory
+53099|q|["do comets burn up in","do meteors burn up in"]|comets do not burn up in Earth's atmosphere; meteors do, in the mesosphere
+53168|q|["his radiation detectors are measuring slightly more radiation than when he was doing the same research in San Jose. This can likely be attributed to what faint radiation which was a product of the Big Bang?","his microwave detectors pick up a faint, nearly uniform signal from every direction. What is this faint radiation which was a product of the Big Bang?"]|the cosmic microwave background is the same in Antarctica and San Jose, so it cannot explain a higher reading
+53179|q|["rapid freezing of water vapor in clouds or fog","rapid freezing of supercooled water droplets in clouds or fog"]|rime forms from liquid droplets, not from vapor
+53198|q|["to image galaxies and nebulae?","to image galaxies and nebulae in the infrared?"]|Hubble also mainly images galaxies and nebulae, so as written X and Z are both right
+53209|a|-2|flat rotation curve: v^2 = GM(r)/r constant, so M grows as r and density = (dM/dr)/(4 pi r^2) goes as r^-2
+53268|q|["\"The Wandering Earth\"","\"The Wandering Earth II\""]|the falling-Moon crisis is in the second film; the first is about Earth passing Jupiter
+53414|q|["theory of plate tectonics","theory of continental drift"]|Wegener proposed continental drift; plate tectonics came decades later from many scientists
+53723|q|["can only form when there is significant precipitation in an endorheic basin","only flows when there is significant precipitation"]|ephemeral streams are not limited to endorheic basins
+53811|a|W|wrinkle ridges are compressional, like Mercury's lobate scarps from global contraction; cooling of the basalt itself pulls it apart into cracks, not ridges
+53834|a|1, 2, 3|corundum is doubly refracting (birefringence about 0.008), so statement 2 is also true
+53859|doubt||by surface field only Jupiter beats Earth (Saturn's is weaker), by magnetic moment all three do; "1 and 3" fits neither
+53869|q|["describes the maximum value for a mass such that it obtains balance","describes the maximum luminosity of a star such that it obtains balance"]|the Eddington limit is a limit on luminosity, not on mass
+53870|q|["is projected to be the successor North Star to Polaris","is projected to be a future North Star"]|Gamma Cephei and other stars come between Polaris and Vega, so Vega is not Polaris's successor
+53920|q|["2) Coastal upwelling off","2) Increased coastal upwelling off"]|statement 2 has no claim in it; upwelling still happens during El Nino, only weaker, so the key needs "increased"
+53980|q|["which plots decreasing wavelength vs temperature","which plots intensity against wavelength"]|a blackbody curve is intensity against wavelength
+53980|q|["Decreased slope below λmax and increased above λmax","Steeper slope below λmax than above λmax"]|the keyed choice has it backwards: the curve is steep on the short-wavelength side and gentle on the long side
+53987|q|["Ignition of helium in the degenerate core","Ignition of helium in the core"]|blue-loop stars (and the heavier red clump stars) light helium in a core that is not degenerate
+53999|a|3 ONLY|a positive Atlantic Nino favors more strong hurricanes forming near Cape Verde, not weaker ones, and it comes with weaker trade winds
+54005|q|["supercooled small water droplets with rapid desublimation","supercooled small water droplets freeze on contact"]|supercooled droplets freeze; desublimation is vapor turning to ice
+54022|a|Y|feldspar condenses near 1000 K or above, troilite near 700 K, iron oxide only near 500 K
+54046|a|2, 3|stars too light never light helium and stars above about 2 solar masses light it quietly, so statement 3 is also true
+54057|q|["which mass limit","which limit"]|the Eddington limit is a luminosity limit, not a mass limit
+54115|doubt||the plain name for asteroids crossing Mars's orbit is Mars-crossers; Amors are defined by their approach to Earth and not all cross Mars
+12383|doubt||Read as ln(2x-1) the integral is undefined over the reals, but the words also read as ln(2x) - 1 (value 3 ln 6 - 6); the accepted answer INFINITY is wrong under either reading since the integral does not diverge to infinity
+12384|q|["to the product of a! and b!.","to the product of a! and b!, where a and b are both less than 10."]|10! = 1! x 10! (and 0! x 10!) also works, so a^2 + b^2 is not unique; with the limit only 6! x 7! is left, giving 85
+12439|q|["f(x) = (1-cos x)/(3x)?","f(x) = (1-cos x)/(3x) as x approaches 0?"]|the point the limit is taken at is missing
+12454|q|["in meters per second, when","in square meters per second, when"]|an area changes in square meters per second
+12499|q|["Intermediate Value function","Intermediate Value Theorem"]|there is no Intermediate Value function
+12575|doubt||Rotating the region under y = x about the y axis by shells gives 2π ∫ x^2 dx (choice W); the keyed π ∫ x^2 dx with dx is the disk formula for rotation about the x axis and fits only if the variable is read as y. No region or bounds are given
+12666|q|["x^2 + 10 x – 24?","x^2 + 10 x – 24 = 0?"]|the equation has no equals sign
+12785|q|["a long diagonal of 12","a diagonal of 12"]|with side 10 and one diagonal 12 the other diagonal is 16, so 12 is the short one
+12940|q|["side lengths 12, 16, and x","side lengths 12, 16, and a whole number x"]|without x being a whole number there are infinitely many such triangles; with it there are 9
+12965|q|["f(x) = 2x^2 + 8,","f(x) = 2x^2 + 8 with x ≥ 0,"]|2x^2 + 8 has no inverse on all reals and both 8 and -8 give 136; restricting x makes the key 8 right
+13108|q|["ways are there to 5 people","ways are there to seat 5 people"]|the verb is missing
+13154|q|["two numbers, a and b follow","two numbers, a and b with a > b, follow"]|without an order a^2 - b^2 can be 11√53 or -11√53
+13316|doubt||The xy term vanishes for a rotation of -15 degrees (15 clockwise) or 75 degrees; the usual convention 0 < θ < 90 gives 75, and +15 degrees does not remove the xy term
+13690|q|["a pyramid 21 vertices","a pyramid with 21 vertices"]|a word is missing
+46593|q|["of a hexagon inscribed in a circle to the area of a hexagon circumscribing","of a regular hexagon inscribed in a circle to the area of a regular hexagon circumscribing"]|The ratio is 3/4 only for regular hexagons; for irregular ones it is not fixed.
+46856|q|["How many prime factors","How many distinct prime factors"]|144 = 2^4 x 3^2 has 6 prime factors counted with multiplicity; the key 2 counts distinct ones.
+47136|q|["around its shorter side","around its shorter leg"]|The longest side of a 3-4-5 triangle is the hypotenuse (that reading gives 5/3); the key 4/3 is for the two legs.
+47136|q|["around its longer side","around its longer leg"]|Same slip: the key 4/3 means the longer leg, not the hypotenuse.
+47369|q|["A planar graph","A connected planar graph"]|Without connectedness the face count is not fixed (K4 plus a separate triangle has 7 vertices, degree sum 18 and 5 faces).
+47603|q|["any root of a modular congruence","any simple root of a modular congruence"]|Hensel's lemma guarantees a unique lift only for simple roots (nonzero derivative).
+47661|q|["play a game with a complete graph","play a game, Kian moving first, with a complete graph"]|Who wins depends on who moves first, which is not stated; the key assumes Kian does.
+47771|q|["If three tiles are numbered","If three ore tiles are numbered"]|The question never says the tiles produce ore, so the amount of ore cannot be found.
+47891|doubt||With a half dollar the 71 cents change takes only 4 coins (50+10+10+1), which is not a choice; the key 5 assumes no half dollars.
+48071|q|["What is the largest power of 6","What is the exponent of the largest power of 6"]|The largest power of 6 dividing 50! is 6^22; the key 22 is the exponent.
+48080|doubt||A regular pentagon cannot tessellate the plane (only some irregular pentagons can), so the key ALL holds only if the shapes are not regular; the usual textbook answer is 1 and 3.
+48191|q|["how much distance in feet will it bounce?","how much distance in feet will it travel in total?"]|The key 280 includes the initial 40 ft drop, which is not part of the bouncing.
+48359|q|["The zero vector is not in the kernel of A","The zero vector is in the kernel of A"]|The zero vector is always in the kernel, so the choice as written is impossible; the repaired condition is true of every matrix and so does not imply singularity.
+48379|q|["An equilateral triangle is inscribed","The largest possible equilateral triangle is inscribed"]|Equilateral triangles inscribed in a unit square have various sizes (side 1 up to sqrt6 - sqrt2); the key is the largest.
+48398|q|["Hamiltonian’s equations","Hamilton’s equations"]|The equations are Hamilton's equations.
+48409|doubt||A valid covariance matrix need only be positive semidefinite, not positive definite (key lists 3 as required); the second part's regularization framing assumes positive definiteness is required.
+48509|doubt||For an obtuse triangle one excircle of the orthic triangle is centered at the orthocenter, not on the circumcircle, so "always" holds for circle 2 only when the triangle is acute.
+48519|q|["for e^(√x)","for e^x"]|e^(√x) has no Maclaurin polynomial (it is not differentiable at 0); the key comes from the polynomial of e^x at √2.
+48528|a|X|The substitution u = tan(x/2) is used to integrate (rational functions of) trigonometric functions, turning them into rational ones; plain rational functions do not need it.
+48529|q|["Consider the group consisting of","Consider the ring consisting of"]|The integers mod n with addition and multiplication form a ring, not a group.
+48529|q|["would this group not be a field","would this ring not be a field"]|Same slip: it is a ring.
+49148|doubt||The question asks how many cars, so the also-accepted 1/3 (a fraction of the lot, not a count) should not be taken.
+49529|rm||For an increasing function the sum f(t1)Δt + ... + f(tn)Δt is both the right-hand sum and an upper bound, so choices W and Y are both right.
+50110|q|["area of a hexagon","area of a regular hexagon"]|the formula side^2 times 2.60 holds only for a regular hexagon
+50310|q|["the combination natural log of","the combination natural log of x plus natural log of y equals"]|the sentence is cut off, so nothing is asked; ln x + ln y = ln(xy) is the keyed choice
+50617|a|-14/3|5(2)+3(y+2)=2 gives 3y+6=-8, so y=-14/3
+50692|a|1320|four different positions: 8*7*6*5=1680, less 4*3*6*5=360 with both of the two serving, gives 1320 (55 ignores the positions)
+50754|doubt||the cosine law per solid angle is cos(theta)/pi; 1/2 holds only for a density over the in-plane angle from -90 to 90 degrees, which the question does not say
+51303|q|["Any circle ω passing through O","Any circle ω passing through O and meeting the circle with radius R and center O twice"]|a circle through O with diameter less than R does not meet the inversion circle, so III as written is false
+51559|q|["I) Tetrahedron","I) Regular tetrahedron"]|some tetrahedra do tile space; only the regular one does not
+51671|a|TYPE I|the null hypothesis is that the water meets standards; concluding it does not when it does rejects a true null
+51839|q|["function f(x)=","function f(x,y)="]|a function of two variables is written as f(x)
+53558|q|["The vertices of a polygon","The vertices of a regular polygon"]|Without regularity angle BAC does not fix the number of sides.
+53769|q|["major arc ABC measures 144° and major arc BCA measures 256°, what is the degree measure of major arc CAB","arc ABC measures 144° and arc BCA measures 256°, what is the degree measure of arc CAB"]|A 144 degree arc is not a major arc. With the three-point arcs ABC, BCA and CAB the key 320 is right.
+53777|q|["A hexagon has side length 2","A regular hexagon has side length 2"]|The hexagon must be regular for the area to be fixed.
+53997|doubt||The key 16 counts labeled vertices and allows an empty part. The usual answer is 2 (K1,4 and K2,3), or 15 with labeled vertices.
+54124|doubt||The equation factors as (x − y)(x^2 + xy + y^2 − 1) = 0, a line together with an ellipse, so no choice describes the whole graph.
+54153|q|["both the x and y axes","both the positive x and y axes"]|Otherwise a line through or near the origin makes the area as small as 0.
+54688|q|["between the diagonals of a decagon","between the diagonals inside a convex decagon, no three of which meet at one interior point"]|The count 210 holds only with no three diagonals concurrent. A regular decagon has 161 interior points.
+54861|q|["how many words are similar","how many strings of letters, real words or not, are similar"]|The key 702 counts every letter string ending in UCK of length 3 to 5 except DUCK. With real words the count is not defined.
+54928|rm||Pyramids cannot be stacked with exposed faces as described, and no reading gives 140000 + 75000√3 (the four full surfaces of square pyramids total 300000(1 + √3)).
+55107|q|["every integer power of 4","every nonnegative integer power of 4"]|With negative powers included the sum of reciprocals diverges. The key 4/3 needs nonnegative powers.
+55445|rm||The question states the definition of a proper subset, which is not a principle. The principle of extensionality says sets with the same members are equal.
+55473|q|["two complementary angles α and β","two angles α and β that sum to 90°"]|Two positive complementary angles have sin α + sin β of at least 1, so it cannot be 1/3.
+55483|a|4|The table is 2 wide and 5 tall. After (2,2) the ball hits (0,4), (1,5), (2,4) and (0,2), then reaches the vertex (2,0). The key 5 counts the collision at (2,2) too.
+55508|rm||A regular 45-pointed star {45/m} has vertex angle 4(45 − 2m) degrees, which depends on the unstated m and can never be 8.
+69294|q|["a polynomial of degree 4 has roots","a polynomial of degree 4 with rational coefficients has roots"]|without rational coefficients the other two roots are arbitrary, so the count is not fixed
+69304|q|["What is the area between the curves","What is the net signed area between the curves"]|the curves cross between x=0 and x=1, so 7/15 is the signed integral and not the area between them
+69372|q|["lowest possible integer value","lowest possible positive integer value"]|negative x also satisfies it (x^2 is the same), so there is no lowest integer
+70019|a|70|a 4 by 4 grid has 5 lines each way: C(5,2)^2 = 100 rectangles, minus 30 squares = 70 (22 is for 4 by 4 points)
+70034|q|["(x^(3)y, 2x − 3y)","x^(3)y + 2x − 3y"]|a vector-valued F has no gradient (P, Q); with a scalar F the mixed partials cancel and the key 0 is right
+85416|q|["10/(sin(θ)cos(θ))?","10/(sin(θ)cos(θ)) for acute θ?"]|over all θ the expression takes negative values without bound, so there is no minimum; 20 is the minimum only for acute θ
+85819|q|["What is the chance that Pam wins first place?","If a painting here wins First Prize, what is the chance that it is Pam's?"]|as asked it is not the Bayes posterior the key (50%) gives; the condition that a painting won is missing
+86172|q|["the sum of their factors","the sum of their proper factors"]|a number's factors include itself, so the sum of all factors can never be under 50% of it
+85002|q|["ordered pairs of integer solutions","ordered triples of integer solutions"]|(x, y, z) are triples, not pairs
+96818|q|["When a coin is flipped 4 times","When a coin that favors tails is flipped 4 times"]|4p^3(1-p)=0.0256 has two roots, p=0.2 and p about 0.993, giving different answers
+96898|q|["the order of integration can be switched?","the order of integration can be switched, covering both nonnegative and absolutely integrable functions?"]|Fubini and Tonelli each also state this, so W, X and Y are all right as asked
+97248|rm||AB+BC=2+3=5=AC and CD+AC=8=DA, so A, B, C, D are collinear and no cyclic quadrilateral with these lengths exists
+1419|doubt||Rolling friction (resistance) comes from deformation and energy lost as heat; the point of contact being at rest explains why there is no sliding friction, not rolling friction
+1535|q|["only what two elementary particles were present after the Big Bang?", "what two elementary particles that interact through the strong force were present just after the Big Bang?"]|photons and leptons were also present, so quarks and gluons were not the only particles
+1552|a|1.01|I = ΔE/(ω·Δω) = 2000/((1500·2π/60)(120·2π/60)) = 2000/(157.08·12.566) = 1.013 kg·m^2
+1552|q|["in kilograms?", "in kilogram meters squared?"]|rotational inertia is not measured in kilograms
+1606|q|["molecular structures of different neutrons", "structures of different molecules"]|neutrons have no molecular structure; the contrast is between molecules
+1636|q|["∮r * ds", "∮x · ds"]|with r the radius the integral is 2πr^2; the key 0 needs the position vector x dotted with the displacement
+1675|q|["studying “strange-matter” nuclei and", "studying the lightest “strange-matter” nucleus and"]|strange-matter nuclei in general are hypernuclei; the hypertriton is only the lightest one
+1761|q|["that produces this field", "associated with this field"]|the Higgs boson does not produce the Higgs field; it is an excitation of it
+2622|doubt||The ideal two-slit prediction differs from observation mainly because of diffraction at each slit (Z), which gives the intensity envelope; the parallel-ray approximation is negligible
+2643|q|["contains 64 particles", "contains 64 identical fermions"]|for bosons the highest occupied state is the ground state and would change by 1/4, not 1/16
+2800|q|["Find the direction and magnitude in Tesla of the magnetic field", "Find the magnitude in Tesla of the smallest magnetic field"]|the direction of gravity is not given, so the field direction cannot be found; the key gives only the magnitude 25
+2875|doubt||Reconnection is usually attributed to the tearing (plasmoid) instability; the magnetorotational instability drives turbulence in accretion disks and does not itself cause reconnection, though the cited research may say so
+2892|q|["perpendicular to its diameter", "perpendicular to its plane"]|an in-plane line perpendicular to a diameter also gives 24 kg m^2; only the axis normal to the plane gives 48
+2905|a|1.33 × 10^-9 FARADS|C = ab/(k(b−a)) = 24/(2·9×10^9) = 1.33×10^-9 F; the question asks for no rounding
+2984|q|["p(x)=4x^3 +1", "p(t)=4t^3 +1"]|position must be a function of time t for the force at t=5
+2984|q|[" given no external forces", ""]|an accelerating particle must be acted on by an external force
+3000|q|["one sixteenth of the total mechanical energy of the system is lost", "one sixteenth of the kinetic energy of relative motion between ball and box is lost"]|momentum conservation keeps 100 J of center-of-mass kinetic energy, so the total energy cannot keep falling by one sixteenth
+3007|q|["most common isotope that is used", "most common fissile isotope that is used"]|reactor fuel is mostly uranium-238; 235 is the fissile isotope
+3022|q|["is equal to half", "is at least half"]|the uncertainty principle is an inequality
+3127|q|["second micropartition", "second macro partition"]|the two things described are macrostates; individual microstates are all equally likely
+3166|doubt||The question does not determine an answer: superposition, measurement or entanglement could each be argued, and qubits are read by direct measurement
+3308|q|["the train, which has a mass", "a train accelerating uniformly from rest at 5 m/s^2, which has a mass"]|the acceleration is given only in the preceding question, so this one cannot be answered alone
+7941|q|["divided by the conductivity", "divided by the thermal diffusivity"]|The Prandtl number is kinematic viscosity over thermal diffusivity, not over conductivity
+8223|q|["Technetium-99m was the first artificial radioisotope, and unlike its counterpart Technetium-99, has a shorter half life of roughly a day", "Technetium was the first artificially produced element, and Technetium-99m, unlike its counterpart Technetium-99, has a short half life of roughly 6 hours"]|Tc-99m was not the first artificial radioisotope (phosphorus-30 came first; technetium was the first artificial element) and its half life is 6 hours
+8468|a|II only|A rotating black hole is axisymmetric and radiates no gravitational waves, and no magnetar signal has been measured; only the neutron star binary does
+8482|q|["a moment of inertia of 24 meters about", "a moment of inertia of 24 kilogram meters squared about"]|Moment of inertia cannot be measured in meters
+8492|q|["their deuterium sample", "their deuterium-tritium sample"]|NIF fuses a deuterium-tritium fuel, not deuterium alone
+8492|q|["between the two nuclides", "between the nuclei before and after"]|With deuterium-tritium fuel there are not just two nuclides (goes with the other repair of this line)
+8514|doubt||Key (weak below fine structure) uses the old relative-strength value of about 1e-6 for the weak force; the weak coupling constant itself (about 1/30) is larger than the fine structure constant 1/137, giving 1,2,3
+8521|q|["the square of its expected displacement", "its mean squared displacement"]|The expected displacement is zero; it is the mean of the squared displacement that varies as 1/viscosity
+8596|doubt||Mean free path is proportional to temperature only at constant pressure (kT over sqrt2 pi d^2 p); at fixed density statement 1 implies it does not depend on temperature, and the question states neither
+8734|doubt||Dielectric constant of ordinary glass rises with temperature, so choice Y (Increases, decreases) is better than keyed Z (Stays constant, decreases) unless glass is idealised as constant
+8819|q|["is the only naturally occurring example of", "was the first known naturally occurring example of"]|Other natural quasicrystals are now known, e.g. decagonite
+8820|rm||A single end force gives a bending moment that varies along the rod and is zero at the free end, so the shape is not a circular arc (nor any other choice); only a pure end torque gives an arc
+8829|q|["integer multiple of Planck’s constant", "integer multiple of 2π"]|The loop integral of wavenumber is a multiple of 2π; it is the integral of momentum that goes in units of h
+8895|doubt||Choice W is also (and more clearly) invalid: shorting two unconnected terminals makes a different circuit with different frequencies, while equal phase with signed amplitudes (Z, the key) is the usual normal mode ansatz
+8916|rm||The two ends are pulled with different forces, so the rope accelerates and the scale reading depends on unstated masses (a massless rope cannot have unequal end forces)
+8955|q|["coefficient of static friction", "coefficient of kinetic friction"]|Sliding at constant velocity gives the kinetic coefficient tan 30, not the static one
+8956|a|1, 2, 3, AND 4|Copper and steel also gain or lose charge by contact and friction and have places in the triboelectric series; all four materials show the effect
+9022|doubt||The BGV theorem shows only that such a universe is geodesically past-incomplete; it does not show that it began at an infinitely dense point
+9188|q|["Assuming g = 10, what is the mass", "Assuming g = 10 and that the block slides down the ramp at constant velocity, what is the mass"]|Nothing fixes the motion, so the hanging mass is undetermined; the key 6(sin45 - 0.5 cos45) = 1.5√2 is for sliding down at constant velocity
+9231|q|["At what moment in its fall", "At what moment in its flight"]|During the fall alone the acceleration is greatest at the apex (X); the keyed launch is not part of the fall
+9300|q|["A wave passes through a polarizing filter with the direction of propagation of the wave at an angle of 30° with the plane of the filter", "A polarized wave passes through a polarizing filter with its direction of polarization at an angle of 30° with the axis of the filter"]|The angle of propagation does not set the transmitted fraction; cos^2 30 = 3/4 is for the polarization angle
+9310|q|["To the nearest ten meters per second how far", "To the nearest ten meters how far"]|A distance cannot be in meters per second
+9333|doubt||After the radius doubles, the same point in space is inside the planet (field X/8, then 3X/8 after density triples); key 3X/4 assumes the point moves out to the new surface
+9353|q|["applied to a block of mass 4 kg.", "applied to a block of mass 4 kg that is initially at rest."]|Without the initial speed the final speed is undetermined
+11614|q|["Scientists at Brookhaven National Laboratory used the SuperKEKB","Scientists at the KEK laboratory in Japan used the SuperKEKB"]|SuperKEKB is at KEK in Japan, not at Brookhaven.
+11725|doubt||Non-Darcian (Forchheimer) flow sets in at high Reynolds number while still laminar, so Y is as defensible as the key Z.
+11790|q|["detected a theorized particle process","searched for a theorized particle process"]|Neutrinoless double-beta decay has never been detected; the molybdenum-100 crystal experiment only set limits.
+12264|q|["in a direction perpendicular to the reflecting surface of the mirror","in a direction parallel to the principal axis of the mirror"]|Rays perpendicular to the surface of a concave mirror meet at the center of curvature, not at the focal point.
+12265|q|["what is the internal energy of the gas?","what is the internal energy per mole of the gas?"]|The amount of gas is not given; 40R is the energy per mole.
+12310|q|["cube with a uniform electric field is 54","cube with a point charge at its center is 54"]|A uniform field gives zero net flux through a closed surface.
+12401|q|["and the boltzmann constant is 8.31","and the ideal gas constant is 8.31"]|8.31 is the gas constant, not the Boltzmann constant.
+12446|q|["6.6 × 10^-34 joules per second","6.6 × 10^-34 joule seconds"]|Planck's constant has units of joule seconds.
+12459|a|X|A bound orbit is circularized most cheaply by a prograde burn at apoapsis; a retrograde burn at periapsis always costs more delta-v (for apoapsis 4 times periapsis, 0.265 against 0.184 in units of periapsis circular speed).
+12491|q|["giving your answer in newtons, what is the magnitude of the force of gravity on this planet?","giving your answer in meters per second squared, what is the magnitude of the acceleration due to gravity on this planet?"]|3000 is an acceleration, g = 120e4 / (100 × 4), not a force in newtons.
+12492|q|["is 9.8 meters per second","is 9.8 newtons"]|A force cannot be in meters per second; 9.8 N over 0.01 N per second gives 980 s.
+12503|a|330|A tube open at one end has only odd harmonics, and the 3rd harmonic is 3 × 110 Hz = 330 Hz; 550 Hz is the 5th harmonic.
+12511|doubt||13 W/m^2 is the light before any diffraction, so 4 × 13 = 52 holds only if 13 is the intensity from each single slit.
+12512|doubt||The question does not say at what angle the 37 N m torque acts. If it acts at the 60 degree amplitude the period is about 4.9 s (Z); the key 5.4 s needs 37 N m to be the torque at 90 degrees.
+12523|doubt||Quantum entanglement (or the no-cloning theorem) is the usual answer for what makes quantum networks secure; the key wave function collapse is only one reading.
+12531|doubt||Mean free path is kT / (sqrt2 pi d^2 p), so pressure does directly set it; collision frequency (Y) is the better choice for what does not.
+12557|doubt||A deuterium nucleus resonates near 31 MHz at 4.8 T, not 450 MHz; the proportional answer follows only from the false premise.
+12558|q|["permittivity of free space","permeability of free space"]|1.25 × 10^-6 is the permeability of free space.
+12587|q|["momentum intermediate between electrons and protons","mass intermediate between electrons and protons"]|It is the pion's mass that lies between those of the electron and proton; momentum is not a fixed property of a particle.
+12616|doubt||Changing the speed of light (the medium) changes the ratio E/B, so the key Z is doubtful; no choice is clearly right.
+12648|q|["closer to the lens than its foci","closer to the mirror than its foci"]|The question is about a mirror, not a lens.
+12660|doubt||Quarks carry only about a third of the proton's spin; gluons are a major candidate, so the key QUARK is disputable.
+12669|q|["on a planet with radius R over 4?","on a planet of the same mass with radius R over 4?"]|The mass of the second planet is not given; 7800 needs the same mass (same density would give 975).
+12732|a|4|B = mu0 I / (2 pi r) = 4 pi × 8 / (2 pi × 4) = 4 T.
+12733|doubt||A direct collision compresses the door, so Young's modulus or bulk modulus is as good as the key shear modulus; a rigid body needs all of them infinite.
+12767|doubt||A two-dimensional electron trap is described by two spatial quantum numbers (the usual textbook answer is 2); 3 only if spin is counted.
+12942|a|8.0|At the start, with the capacitor uncharged, I = V/R, so V = 2 A × 4 ohms = 8.0 V; nothing gives 8.2.
+12988|q|["Rounded up to the nearest whole number","Rounded to the nearest whole number"]|(134 × 33 - 35 × 1) / 99 = 44.3, which rounds up to 45 but rounds to the keyed 44.
+13091|q|["coefficient of static friction","coefficient of kinetic friction"]|A sliding block is slowed by kinetic friction, not static.
+13095|q|["For an isothermal process, the heat added","For an isothermal process of an ideal gas, the heat added"]|Heat equals work in an isothermal process only for an ideal gas (not, for example, during melting).
+13191|q|["wavelength of the second harmonic","wavelength of the first overtone"]|A tube open at one end has no second harmonic; the first overtone has wavelength 4L/3 = 4 m.
+13218|q|["heat is transferred to the protostar","heat is transferred from the protostar"]|A negative total energy can only double (to -200 GJ) if the star loses heat.
+== SECOND
+52473|q|[" because light emitted there is not directed towards Earth",""]
+52508|drop|
+52538|q|["involved the intentional contamination of groundwater","studies the contamination of groundwater"]
+52676|q|["most volcanism occur","most volcanism on land occur"]
+52838|a|1, 2, 3
+52914|drop|
+52930|drop|
+53099|q|["do comets burn up in","do meteors burn up in"]
+53168|q|["his radiation detectors are measuring slightly more radiation than when he was doing the same research in San Jose. This can likely be attributed to what faint radiation","his microwave detectors pick up a signal from space more clearly than when he was doing the same research in San Jose. This signal is likely what faint radiation"]
+53179|q|["rapid freezing of water vapor","rapid freezing of supercooled water droplets"]
+53198|q|["to image galaxies and nebulae?","to image galaxies and nebulae in the infrared?"]
+53209|a|-2
+53268|q|["\"The Wandering Earth\"","\"The Wandering Earth II\""]
+53414|q|["theory of plate tectonics","theory of continental drift"]
+53723|drop|
+53811|drop|
+53834|a|1, 2, AND 3
+53859|drop|
+53869|q|["the maximum value for a mass such that","the maximum luminosity for a mass such that"]
+53870|q|["the successor North Star to Polaris","a future North Star after Polaris"]
+53920|q|["2) Coastal upwelling off","2) Increased coastal upwelling off"]
+53980|q|["which plots decreasing wavelength vs temperature","which plots intensity against wavelength"]
+53980|q|["Decreased slope below λmax and increased above λmax","Increased slope below λmax and decreased above λmax"]
+53987|q|["Ignition of helium in the degenerate core","Ignition of helium in the core"]
+53999|a|3 ONLY
+54005|q|["droplets with rapid desublimation","droplets freeze rapidly"]
+54022|a|Y
+54046|a|2 AND 3
+54057|q|["which mass limit","which limit"]
+54115|both|1) TROJANS; 2) CENTAURS; 3) MARS-CROSSERS
+12383|drop|
+12384|q|["to the product of a! and b!.","to the product of a! and b!, where a and b are both less than 10."]
+12439|q|["f(x) = (1-cos x)/(3x)?","f(x) = (1-cos x)/(3x) as x approaches 0?"]
+12454|q|["change, in meters per second","change, in square meters per second"]
+12499|q|["Intermediate Value function","Intermediate Value Theorem"]
+12575|q|["about the y axis","about the x axis"]
+12666|q|["x^2 + 10 x – 24?","x^2 + 10 x – 24 = 0?"]
+12785|q|["a long diagonal of 12","a diagonal of 12"]
+12940|q|["side lengths 12, 16, and x","side lengths 12, 16, and a whole number x"]
+12965|q|["f(x) = 2x^2 + 8,","f(x) = 2x^2 + 8 with x ≥ 0,"]
+13108|q|["ways are there to 5 people","ways are there to seat 5 people"]
+13154|q|["two numbers, a and b follow","two numbers, a and b with a > b, follow"]
+13316|both|75
+13690|q|["a pyramid 21 vertices","a pyramid with 21 vertices"]
+46593|q|["of a hexagon inscribed in a circle to the area of a hexagon circumscribing","of a regular hexagon inscribed in a circle to the area of a regular hexagon circumscribing"]
+46856|q|["How many prime factors","How many distinct prime factors"]
+47136|q|["around its shorter side","around its shorter leg"]
+47136|q|["around its longer side","around its longer leg"]
+47369|q|["A planar graph","A connected planar graph"]
+47603|q|["any root of a modular congruence","any simple root of a modular congruence"]
+47661|q|["On each turn, they choose","On each turn, starting with Kian, they choose"]
+47771|q|["If three tiles are numbered","If three ore tiles are numbered"]
+47891|drop|
+48071|q|["What is the largest power of 6","What is the exponent of the largest power of 6"]
+48080|drop|
+48191|q|["will it bounce?","will it travel in total?"]
+48359|q|["The zero vector is not in the kernel of A","Only the zero vector is in the kernel of A"]
+48379|q|["An equilateral triangle is inscribed","The largest possible equilateral triangle is inscribed"]
+48398|q|["Hamiltonian’s equations","Hamilton’s equations"]
+48409|q|["3) Positive definite","3) Positive semidefinite"]
+48509|q|["the circumcircle to a line","the circumcircle of an acute triangle to a line"]
+48519|q|["for e^(√x)","for e^x"]
+48528|a|X
+48529|q|["Consider the group consisting of","Consider the ring consisting of"]
+48529|q|["would this group not be a field","would this ring not be a field"]
+49148|drop|
+49529|q|[", for which f is an increasing function, can be used",", can be used"]
+50110|q|["area of a hexagon","area of a regular hexagon"]
+50310|q|["the combination natural log of","the combination natural log of x plus natural log of y equals"]
+50617|a|-14/3
+50692|a|1320
+50754|drop|
+51303|q|["Any circle ω passing through O","Any circle ω passing through O and meeting the circle with radius R and center O twice"]
+51559|q|["I) Tetrahedron","I) Regular tetrahedron"]
+51671|a|TYPE I
+51839|q|["function f(x)=","function f(x,y)="]
+53558|q|["The vertices of a polygon","The vertices of a regular polygon"]
+53769|q|["major arc ABC measures 144° and major arc BCA measures 256°, what is the degree measure of major arc CAB","arc ABC measures 144° and arc BCA measures 256°, what is the degree measure of arc CAB"]
+53777|q|["A hexagon has side length 2","A regular hexagon has side length 2"]
+53997|a|2
+54124|q|["x^3 + y = x + y^3?","x^3 + y = x + y^3, where x ≠ y?"]
+54153|q|["both the x and y axes","both the positive x and y axes"]
+54688|q|["between the diagonals of a decagon","between the diagonals inside a convex decagon, no three of which meet at one interior point"]
+54861|q|["how many words are similar","how many words, real or not, are similar"]
+54928|rm|
+55107|q|["every integer power of 4","every nonnegative integer power of 4"]
+55445|q|["a proper subset of S is any subset of S other than S itself","two sets with exactly the same elements are equal"]
+55473|q|["two complementary angles α and β","two angles α and β that sum to 90°"]
+55483|a|4
+55508|q|["the measure of each vertex angle in degrees","the measure of the central angle between neighboring points in degrees"]
+69294|q|["a polynomial of degree 4 has roots","a polynomial of degree 4 with rational coefficients has roots"]
+69304|q|["What is the area between the curves","What is the net signed area between the curves"]
+69372|q|["lowest possible integer value","lowest possible positive integer value"]
+70019|q|["a 4 × 4 grid in","a 4 × 4 grid of points in"]
+70034|q|["(x^(3)y, 2x − 3y)","x^(3)y + 2x − 3y"]
+85416|q|["10/(sin(θ)cos(θ))?","10/(sin(θ)cos(θ)) for acute θ?"]
+85819|drop|
+86172|q|["the sum of their factors","the sum of their proper factors"]
+85002|q|["ordered pairs of integer solutions","ordered triples of integer solutions"]
+96818|q|["When a coin is flipped 4 times","When a coin that favors tails is flipped 4 times"]
+96898|q|["under certain conditions","for functions that are either nonnegative or absolutely integrable"]
+97248|rm|
+1419|q|["the best explanation of rolling friction","the best explanation of why the friction on a rolling object is static"]
+1535|q|["only what two elementary particles were present after the Big Bang?","what two strongly interacting elementary particles were present just after the Big Bang?"]
+1552|a|1.01
+1552|q|["in kilograms?","in kilogram meters squared?"]
+1606|q|["structures of different neutrons","structures of different materials"]
+1636|q|["∮r * ds","∮x · ds"]
+1675|q|["the name given to the “strange-matter” nuclei?","the name given to the lightest such “strange-matter” nucleus?"]
+1761|q|["that produces this field","associated with this field"]
+2622|drop|
+2643|q|["contains 64 particles","contains 64 identical fermions"]
+2800|q|["Find the direction and magnitude in Tesla of the magnetic field","Find the magnitude in Tesla of the smallest magnetic field"]
+2875|drop|
+2892|q|["perpendicular to its diameter","perpendicular to its plane"]
+2905|a|1.33 × 10^-9 FARADS
+2984|q|["p(x)=4x^3 +1","p(t)=4t^3 +1"]
+2984|q|[" given no external forces",""]
+3000|q|["one sixteenth of the total mechanical energy of the system is lost","one sixteenth of the kinetic energy of relative motion between ball and box is lost"]
+3007|q|["most common isotope that is used","most common fissile isotope that is used"]
+3022|q|["is equal to half","is at least half"]
+3127|q|["second micropartition","second macro partition"]
+3166|drop|
+3308|q|["the train, which has a mass","a train accelerating uniformly from rest at 5 m/s^2, which has a mass"]
+7941|q|["divided by the conductivity","divided by the thermal diffusivity"]
+8223|q|["Technetium-99m was the first artificial radioisotope, and unlike its counterpart Technetium-99, has a shorter half life of roughly a day","Technetium was the first artificially produced element, and Technetium-99m, unlike its counterpart Technetium-99, has a short half life of roughly 6 hours"]
+8468|a|II ONLY
+8482|q|["a moment of inertia of 24 meters about","a moment of inertia of 24 kilogram meters squared about"]
+8492|q|["their deuterium sample","their deuterium-tritium sample"]
+8492|q|["between the two nuclides","between the nuclei before and after"]
+8514|drop|
+8521|q|["the square of its expected displacement","its mean squared displacement"]
+8596|drop|
+8734|drop|
+8819|q|["is the only naturally occurring example of","was the first known naturally occurring example of"]
+8820|q|["A force is applied to the other end of the rod such that it is always perpendicular to the rod","A pure torque is applied to the other end of the rod"]
+8829|q|["integer multiple of Planck’s constant","integer multiple of 2π"]
+8895|drop|
+8916|a|150
+8955|q|["coefficient of static friction","coefficient of kinetic friction"]
+8956|drop|
+9022|drop|
+9188|q|["Assuming g = 10, what is the mass","Assuming g = 10 and that the block slides down the ramp at constant velocity, what is the mass"]
+9231|q|["At what moment in its fall","At what moment in its flight"]
+9300|q|["with the direction of propagation of the wave at an angle of 30° with the plane of the filter","with the direction of polarization of the wave at an angle of 30° with the axis of the filter"]
+9310|q|["To the nearest ten meters per second how far","To the nearest ten meters, how far"]
+9333|drop|
+9353|q|["applied to a block of mass 4 kg.","applied to a block of mass 4 kg that is initially at rest."]
+11614|q|["Scientists at Brookhaven National Laboratory used the SuperKEKB","Scientists at the KEK laboratory in Japan used the SuperKEKB"]
+11725|drop|
+11790|q|["detected a theorized particle process","searched for a theorized particle process"]
+12264|q|["perpendicular to the reflecting surface of the mirror","parallel to the principal axis of the mirror"]
+12265|q|["what is the internal energy of the gas?","what is the internal energy per mole of the gas?"]
+12310|q|["cube with a uniform electric field is 54","cube with a point charge at its center is 54"]
+12401|q|["the boltzmann constant","the ideal gas constant"]
+12446|a|8.6 × 10^-45
+12459|a|X
+12491|q|["giving your answer in newtons, what","giving your answer in newtons per kilogram, what"]
+12492|q|["is 9.8 meters per second","is 9.8 newtons"]
+12503|a|330
+12511|drop|
+12512|drop|
+12523|drop|
+12531|drop|
+12557|drop|
+12558|q|["permittivity of free space","permeability of free space"]
+12587|q|["momentum intermediate between electrons and protons","mass intermediate between electrons and protons"]
+12616|drop|
+12648|q|["closer to the lens than its foci","closer to the mirror than its foci"]
+12660|drop|
+12669|q|["on a planet with radius R over 4?","on a planet of the same mass with radius R over 4?"]
+12732|a|4
+12733|drop|
+12767|both|2
+12942|a|8.0
+12988|q|["Rounded up to the nearest whole number","Rounded to the nearest whole number"]
+13091|q|["coefficient of static friction","coefficient of kinetic friction"]
+13095|q|["For an isothermal process, the heat added","For an isothermal process of an ideal gas, the heat added"]
+13191|q|["wavelength of the second harmonic","wavelength of the first overtone"]
+13218|q|["heat is transferred to the protostar","heat is transferred from the protostar"]
+== APPLIED
+52473|q|[" because light emitted there is not directed towards Earth",""]
+52538|q|["involved the intentional contamination of groundwater","studies the contamination of groundwater"]
+52676|q|["most volcanism occur","most volcanism on land occur"]
+53099|q|["do comets burn up in","do meteors burn up in"]
+53168|q|["his radiation detectors are measuring slightly more radiation than when he was doing the same research in San Jose. This can likely be attributed to what faint radiation","his microwave detectors pick up a signal from space more clearly than when he was doing the same research in San Jose. This signal is likely what faint radiation"]
+53179|q|["rapid freezing of water vapor","rapid freezing of supercooled water droplets"]
+53198|q|["to image galaxies and nebulae?","to image galaxies and nebulae in the infrared?"]
+53268|q|["\"The Wandering Earth\"","\"The Wandering Earth II\""]
+53414|q|["theory of plate tectonics","theory of continental drift"]
+53869|q|["the maximum value for a mass such that","the maximum luminosity for a mass such that"]
+53870|q|["the successor North Star to Polaris","a future North Star after Polaris"]
+53920|q|["2) Coastal upwelling off","2) Increased coastal upwelling off"]
+53980|q|["which plots decreasing wavelength vs temperature","which plots intensity against wavelength"]
+53980|q|["Decreased slope below λmax and increased above λmax","Increased slope below λmax and decreased above λmax"]
+53987|q|["Ignition of helium in the degenerate core","Ignition of helium in the core"]
+54005|q|["droplets with rapid desublimation","droplets freeze rapidly"]
+54057|q|["which mass limit","which limit"]
+12384|q|["to the product of a! and b!.","to the product of a! and b!, where a and b are both less than 10."]
+12454|q|["change, in meters per second","change, in square meters per second"]
+12499|q|["Intermediate Value function","Intermediate Value Theorem"]
+12666|q|["x^2 + 10 x – 24?","x^2 + 10 x – 24 = 0?"]
+12785|q|["a long diagonal of 12","a diagonal of 12"]
+12940|q|["side lengths 12, 16, and x","side lengths 12, 16, and a whole number x"]
+12965|q|["f(x) = 2x^2 + 8,","f(x) = 2x^2 + 8 with x ≥ 0,"]
+13108|q|["ways are there to 5 people","ways are there to seat 5 people"]
+13154|q|["two numbers, a and b follow","two numbers, a and b with a > b, follow"]
+13690|q|["a pyramid 21 vertices","a pyramid with 21 vertices"]
+46593|q|["of a hexagon inscribed in a circle to the area of a hexagon circumscribing","of a regular hexagon inscribed in a circle to the area of a regular hexagon circumscribing"]
+46856|q|["How many prime factors","How many distinct prime factors"]
+47136|q|["around its shorter side","around its shorter leg"]
+47136|q|["around its longer side","around its longer leg"]
+47369|q|["A planar graph","A connected planar graph"]
+47603|q|["any root of a modular congruence","any simple root of a modular congruence"]
+47661|q|["On each turn, they choose","On each turn, starting with Kian, they choose"]
+47771|q|["If three tiles are numbered","If three ore tiles are numbered"]
+48071|q|["What is the largest power of 6","What is the exponent of the largest power of 6"]
+48191|q|["will it bounce?","will it travel in total?"]
+48359|q|["The zero vector is not in the kernel of A","Only the zero vector is in the kernel of A"]
+48379|q|["An equilateral triangle is inscribed","The largest possible equilateral triangle is inscribed"]
+48398|q|["Hamiltonian’s equations","Hamilton’s equations"]
+48519|q|["for e^(√x)","for e^x"]
+48529|q|["Consider the group consisting of","Consider the ring consisting of"]
+48529|q|["would this group not be a field","would this ring not be a field"]
+50110|q|["area of a hexagon","area of a regular hexagon"]
+50310|q|["the combination natural log of","the combination natural log of x plus natural log of y equals"]
+51303|q|["Any circle ω passing through O","Any circle ω passing through O and meeting the circle with radius R and center O twice"]
+51559|q|["I) Tetrahedron","I) Regular tetrahedron"]
+51839|q|["function f(x)=","function f(x,y)="]
+53558|q|["The vertices of a polygon","The vertices of a regular polygon"]
+53769|q|["major arc ABC measures 144° and major arc BCA measures 256°, what is the degree measure of major arc CAB","arc ABC measures 144° and arc BCA measures 256°, what is the degree measure of arc CAB"]
+53777|q|["A hexagon has side length 2","A regular hexagon has side length 2"]
+54153|q|["both the x and y axes","both the positive x and y axes"]
+54688|q|["between the diagonals of a decagon","between the diagonals inside a convex decagon, no three of which meet at one interior point"]
+54861|q|["how many words are similar","how many words, real or not, are similar"]
+55107|q|["every integer power of 4","every nonnegative integer power of 4"]
+55473|q|["two complementary angles α and β","two angles α and β that sum to 90°"]
+69294|q|["a polynomial of degree 4 has roots","a polynomial of degree 4 with rational coefficients has roots"]
+69304|q|["What is the area between the curves","What is the net signed area between the curves"]
+69372|q|["lowest possible integer value","lowest possible positive integer value"]
+70034|q|["(x^(3)y, 2x − 3y)","x^(3)y + 2x − 3y"]
+85416|q|["10/(sin(θ)cos(θ))?","10/(sin(θ)cos(θ)) for acute θ?"]
+86172|q|["the sum of their factors","the sum of their proper factors"]
+85002|q|["ordered pairs of integer solutions","ordered triples of integer solutions"]
+96818|q|["When a coin is flipped 4 times","When a coin that favors tails is flipped 4 times"]
+96898|q|["under certain conditions","for functions that are either nonnegative or absolutely integrable"]
+1535|q|["only what two elementary particles were present after the Big Bang?","what two strongly interacting elementary particles were present just after the Big Bang?"]
+1552|q|["in kilograms?","in kilogram meters squared?"]
+1606|q|["structures of different neutrons","structures of different materials"]
+1636|q|["∮r * ds","∮x · ds"]
+1675|q|["the name given to the “strange-matter” nuclei?","the name given to the lightest such “strange-matter” nucleus?"]
+1761|q|["that produces this field","associated with this field"]
+2643|q|["contains 64 particles","contains 64 identical fermions"]
+2800|q|["Find the direction and magnitude in Tesla of the magnetic field","Find the magnitude in Tesla of the smallest magnetic field"]
+2892|q|["perpendicular to its diameter","perpendicular to its plane"]
+2984|q|["p(x)=4x^3 +1","p(t)=4t^3 +1"]
+2984|q|[" given no external forces",""]
+3000|q|["one sixteenth of the total mechanical energy of the system is lost","one sixteenth of the kinetic energy of relative motion between ball and box is lost"]
+3007|q|["most common isotope that is used","most common fissile isotope that is used"]
+3022|q|["is equal to half","is at least half"]
+3127|q|["second micropartition","second macro partition"]
+3308|q|["the train, which has a mass","a train accelerating uniformly from rest at 5 m/s^2, which has a mass"]
+7941|q|["divided by the conductivity","divided by the thermal diffusivity"]
+8223|q|["Technetium-99m was the first artificial radioisotope, and unlike its counterpart Technetium-99, has a shorter half life of roughly a day","Technetium was the first artificially produced element, and Technetium-99m, unlike its counterpart Technetium-99, has a short half life of roughly 6 hours"]
+8482|q|["a moment of inertia of 24 meters about","a moment of inertia of 24 kilogram meters squared about"]
+8492|q|["their deuterium sample","their deuterium-tritium sample"]
+8492|q|["between the two nuclides","between the nuclei before and after"]
+8521|q|["the square of its expected displacement","its mean squared displacement"]
+8819|q|["is the only naturally occurring example of","was the first known naturally occurring example of"]
+8829|q|["integer multiple of Planck’s constant","integer multiple of 2π"]
+8955|q|["coefficient of static friction","coefficient of kinetic friction"]
+9188|q|["Assuming g = 10, what is the mass","Assuming g = 10 and that the block slides down the ramp at constant velocity, what is the mass"]
+9231|q|["At what moment in its fall","At what moment in its flight"]
+9300|q|["with the direction of propagation of the wave at an angle of 30° with the plane of the filter","with the direction of polarization of the wave at an angle of 30° with the axis of the filter"]
+9310|q|["To the nearest ten meters per second how far","To the nearest ten meters, how far"]
+9353|q|["applied to a block of mass 4 kg.","applied to a block of mass 4 kg that is initially at rest."]
+11614|q|["Scientists at Brookhaven National Laboratory used the SuperKEKB","Scientists at the KEK laboratory in Japan used the SuperKEKB"]
+11790|q|["detected a theorized particle process","searched for a theorized particle process"]
+12264|q|["perpendicular to the reflecting surface of the mirror","parallel to the principal axis of the mirror"]
+12265|q|["what is the internal energy of the gas?","what is the internal energy per mole of the gas?"]
+12310|q|["cube with a uniform electric field is 54","cube with a point charge at its center is 54"]
+12401|q|["the boltzmann constant","the ideal gas constant"]
+12491|q|["giving your answer in newtons, what","giving your answer in newtons per kilogram, what"]
+12492|q|["is 9.8 meters per second","is 9.8 newtons"]
+12558|q|["permittivity of free space","permeability of free space"]
+12587|q|["momentum intermediate between electrons and protons","mass intermediate between electrons and protons"]
+12648|q|["closer to the lens than its foci","closer to the mirror than its foci"]
+12669|q|["on a planet with radius R over 4?","on a planet of the same mass with radius R over 4?"]
+12988|q|["Rounded up to the nearest whole number","Rounded to the nearest whole number"]
+13091|q|["coefficient of static friction","coefficient of kinetic friction"]
+13095|q|["For an isothermal process, the heat added","For an isothermal process of an ideal gas, the heat added"]
+13191|q|["wavelength of the second harmonic","wavelength of the first overtone"]
+13218|q|["heat is transferred to the protostar","heat is transferred from the protostar"]
+12575|q|["about the y axis","about the x axis"]
+48409|q|["3) Positive definite","3) Positive semidefinite"]
+48509|q|["the circumcircle to a line","the circumcircle of an acute triangle to a line"]
+49529|q|[", for which f is an increasing function, can be used",", can be used"]
+54124|q|["x^3 + y = x + y^3?","x^3 + y = x + y^3, where x ≠ y?"]
+55445|q|["a proper subset of S is any subset of S other than S itself","two sets with exactly the same elements are equal"]
+55508|q|["the measure of each vertex angle in degrees","the measure of the central angle between neighboring points in degrees"]
+70019|q|["a 4 × 4 grid in","a 4 × 4 grid of points in"]
+1419|q|["the best explanation of rolling friction","the best explanation of why the friction on a rolling object is static"]
+8820|q|["A force is applied to the other end of the rod such that it is always perpendicular to the rod","A pure torque is applied to the other end of the rod"]
+12459|q|["to most efficiently circularize her orbit","at periapsis to most efficiently circularize her orbit"]
+54928|q|["are being stacked on top of each other, with the smallest on top and the largest on bottom. All side lengths of the smallest are","are standing side by side on the ground. Each has a square base, and all the edges of the smallest are"]
+54928|q|["What is the total exposed surface area of this masterpiece?","What is the total area, in square meters, of the faces that are not on the ground?"]
+97248|q|["AB = 2, BC = 3, CD = 3, and DA = 8. If AC = 5","AB = 15, BC = 20, CD = 24, and DA = 7. If AC = 25"]
+8916|q|["inserting a spring scale in the middle","inserting a light spring scale in the middle, between two equal halves"]
+12446|q|["6.6 × 10^-34 joules per second","6.6 × 10^-34 joule seconds"]
+1134|q|["f(x)=x^2 - 3","f(x)=x^2 - 3 with x ≥ 0"]
+52838|a|1, 2, 3
+53209|a|-2
+53999|a|3 ONLY
+54022|a|Y
+54115|ac|1) TROJANS; 2) CENTAURS; 3) MARS-CROSSERS
+13316|ac|75
+48528|a|X
+50617|a|-14/3
+50692|a|1320
+51671|a|TYPE I
+55483|a|4
+1552|a|1.01
+2905|a|1.33 × 10^-9 FARADS
+8468|a|II only
+12503|a|330
+12732|a|4
+12767|ac|2
+12942|a|8.0
+53834|a|1, 2, AND 3
+54046|a|2 AND 3
+53997|a|2
+54928|a|300000√3
+97248|a|20
+8916|a|150
+12446|a|8.6 × 10^-45

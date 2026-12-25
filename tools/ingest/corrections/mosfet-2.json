@@ -100,7 +100,7 @@
 {"i":18558,"m":6,"set":{"a.ax":["RGB"]}},
 {"i":18559,"m":7,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18560,"m":8,"set":{"a.ax":["compton effect"]}},
-{"i":18561,"m":9,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":18561,"m":9,"set":{"q":"Kwanga constructs a simple pendulum with length 9.8 meters and places it inside a box. She then begins to shake the box up and down. With what angular frequency, in radians per second, should she shake the box to maximize the amplitude of the pendulum’s resulting motion?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18562,"m":10,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18563,"m":11,"set":{"s":"bio","c.Z":"Creating seedless fruits such as watermelons by inducing polyploidy","a.t":"Creating seedless fruits such as watermelons by inducing polyploidy"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18564,"m":12},
@@ -190,7 +190,7 @@
 {"i":18647,"m":5},
 {"i":18648,"m":6,"set":{"a.t":"Stratovolcano"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18649,"m":7,"set":{"a.t":"Playa"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":18650,"m":8},
+{"i":18650,"m":8,"set":{"a.ax":["INTERFERENCE"]}},
 {"i":18651,"m":9,"set":{"a.ax":["1.6 m/s"]}},
 {"i":18652,"m":10,"set":{"s":"chem"}},
 {"i":18653,"m":11,"set":{"s":"bio","a.ax":["chi-squared test","chi squared"]}},
@@ -283,7 +283,7 @@
 {"i":18740,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18741,"m":7,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18742,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":18743,"m":9,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":18743,"m":9,"set":{"q":"Yunyi claims he can throw a ball twice as far as Katherine. They both throw with the same initial velocity, but can choose different angles above the horizontal to throw at. In degrees, what is the largest angle Katherine can throw at such that it is impossible for Yunyi to throw more than twice as far as her?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18744,"m":10,"set":{"s":"ess","a.ax":["SiO2"]}},
 {"i":18745,"m":11,"set":{"s":"chem"}},
 {"i":18746,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -527,5 +527,5 @@
 [
 {"i":71107,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":71108,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":71109,"m":33,"set":{"q":"A force with equation F of t = 3t^2 - 4t + 1 acts on a particle from t = 0 to t = 5, where F is in newtons. If the particle has a mass of 10 kilograms, what is the final speed of the particle, in meters per second?"}}]
+{"i":71109,"m":33,"set":{"q":"A force with equation F of t = 3t^2 - 4t + 1 acts on a particle at rest from t = 0 to t = 5, where F is in newtons. If the particle has a mass of 10 kilograms, what is the final speed of the particle, in meters per second?"}}]
 ]

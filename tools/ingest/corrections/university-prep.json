@@ -44,7 +44,7 @@
 {"i":55442,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55443,"m":41,"set":{"a.t":"PERFECT ABSORPTION","a.ax":["IDEAL ABSORPTION","total absorption","complete absorption"]}},
 {"i":55444,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55445,"m":43},
+{"i":55445,"m":43,"set":{"q":"What principle states that two sets with exactly the same elements are equal?"}},
 {"i":55446,"m":44,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55447,"m":45,"set":{"s":"phys","a.ax":["239 amu","239 u"]}},
 {"i":55448,"m":46,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

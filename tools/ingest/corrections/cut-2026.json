@@ -165,7 +165,7 @@
 {"i":37824,"m":13},
 {"i":37825,"m":14,"set":{"c.W":"sp^3d and seesaw","c.X":"sp^3d and t-shaped","c.Y":"sp^3d^2 and seesaw","c.Z":"sp^3d^2 and t-shaped","a.t":"sp^3d and t-shaped"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":37826,"m":15},
-{"i":37827,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":37827,"m":16,"set":{"q":"A student places an object between a convex lens and its focal point and observes the image formed. The image appears on the same side as the object and is magnified. Which of the following describes the image being formed?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":37828,"m":17,"set":{"a.ax":["power of -3/2"]}},
 {"i":37829,"m":18,"set":{"a.t":"3, 2, 1"}},
 {"i":37830,"m":19},

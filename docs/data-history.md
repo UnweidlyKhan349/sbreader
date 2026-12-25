@@ -980,11 +980,24 @@ The owner, after `Curie`: "are there questions where part of the full answer obv
 - **Both orders right**: 21428, 26706 and 28258 (also in `TWO_ORDERS`).
 - 68267 keeps its key: the second reader's further answer wasn't as right.
 
-**Part 3** (about 9,100 questions: the rest of the team-written Earth and space, and the first math): 326 questions changed, none left out.
+**Part 3** (about 9,100 questions: the rest of the team-written Earth and space, and the first math): 305 questions changed, none left out.
 - **New keys**, for example 41770 (permafrost only in the ET climate of the four), 51902 (four other planets hold radiation belts, not five), 49296 (the next full moon falls on May 7), 16127 (nine of the small boxes fit, checked by an exhaustive search), 8738, 40544 (four fours give 56 values, counted by program).
 - **Reworded**: 48460 asked which choice describes downbursts when three do and the keyed one doesn't; 52402, 55430, 46415, 44360 and 50628 had a false word.
 - **Impossible figures given possible numbers**: a right triangle of area 13 on a hypotenuse of 7 (28489, now 12, same key), a triangle of perimeter 30 and inradius 5 (31972, now 2), a flat parallelogram (36346), a polyhedron of 20 vertices and 25 edges (40796, now 30), curves that aren't real over the stated interval (31160, 41768), a heptagon whose side and apothem don't fit (42516, same key).
 - **Decided by hand**, no choice or more than one right: 38646, 40343, 42769, 46297, 48273, 50223/50348, 51903 and 55788 got a new choice or item; 46041 asks for the axiom of choice; 46095 states Hensel's lemma properly; 48471 dropped a part that has no known answer, and Callisto has no dense core; 55772 asks for the sulfur compound its key names; 24132 says "for every nonzero element".
 - 38507 takes both `3` and `2 and 3`: positrons are products until they annihilate.
 
-`docs/audit/fact-check-2026-12-pending.txt` holds what the first reader found in the next parts (chunks 88–122 as far as read, and 1–4 and 18). Nothing in it is applied: each line needs a second opinion.
+**Part 4** (about 3,600 questions, math): 143 questions changed, none left out. Judgment calls:
+
+- 12459 now says "at periapsis" (the key, retrograde, holds there); 97248 asked about a cyclic quadrilateral that can't exist and has new sides (15, 20, 24, 7, with a diagonal of 25; key 20); 54928's pyramids stand side by side instead of in each other (key 300000√3); 8916's scale sits between two equal halves of the rope (key 150).
+- 1134 says "with x ≥ 0" and 70019 says which grid of points it means. 13316 also takes 75, 12767 also takes 2, and 54115 also takes Mars-crossers.
+
+**Part 5** (about 10,000 questions: physics, and more biology and math): 435 questions changed, none left out. Judgment calls:
+
+- Questions no answer fitted, given numbers or words that work: 28114 (the alien's projectile: the ship flies directly away and the limit is on total energy; key 40c/41), 32734 (the sphere has a density, so it has an acceleration), 38550 (the reservoir is warmer than the room), 44228 (the hole is in the center and g is 10; the first choice is now 2π √(13/8)), 42734 (αx + βy instead of βy², key parabola), 41626, 42294, 55521.
+- Questions with two right choices, or none, had one choice changed: 25519, 28129, 32849, 33026, 42130, 43607, 48216, 48384, 10274, 17206, 21072.
+- 28068 ranks Mie, Rayleigh and Thomson scattering (Raman goes as Rayleigh does), key 3, 1, 2; 41684 rolls a thin ring instead of a rod, key II, I, III; 5276 a ring instead of a rod, key 2, 1, 3; 55451's second statement is "constant velocity".
+- 15946 asks which state a spin glass would settle in if every coupling were positive; 20948 has the microphone hear a different frequency from each speaker, which is the Doppler effect; 17120 says it means the hypothetical double beta decay.
+- 23758 takes `2` and `1 and 2`: whether the inertial frame counts depends on whether it is taken for granted. 14592's key is 1, 4 and 5: holmium is ferromagnetic when cold, as dysprosium is.
+
+`docs/audit/fact-check-2026-12-pending.txt` holds what the first reader found in the next parts (chunks 158–208 as far as read, and 1–4 and 18). Nothing in it is applied: each line needs a second opinion.

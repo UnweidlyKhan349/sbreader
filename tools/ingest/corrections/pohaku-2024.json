@@ -96,7 +96,7 @@
 [
 {"i":46854,"m":0},
 {"i":46855,"m":1},
-{"i":46856,"m":2},
+{"i":46856,"m":2,"set":{"q":"How many distinct prime factors does 144 have?"}},
 {"i":46857,"m":3,"set":{"q":"Expand the polynomial (x+1)^3","a.t":"x^3+3x^2+3x+1"}},
 {"i":46858,"m":4,"set":{"a.t":"PERMAFROST","a.ax":["perennially frozen ground"]}},
 {"i":46859,"m":5,"set":{"a.t":"Oxbow lake"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

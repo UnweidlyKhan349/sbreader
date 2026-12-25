@@ -228,7 +228,7 @@
 {"i":51300,"m":16,"set":{"a.t":"40 pascals","a.rj":["20 Pa"]}},
 {"i":51301,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51302,"m":18,"set":{"a.ax":["4/1"]}},
-{"i":51303,"m":19,"set":{"q":"An inversion is defined as a geometric map about a center of inversion O and with radius R such that the image P* lying on the ray OP of the point P satisfies OP x OP* = R^2. The center of inversion will map to a point at infinity. Identify all of the following 3 properties of an inversion with center O and radius R that are true: I) An inversion about a point twice is equivalent to a rotation of 180 degrees about O II) Any line passing through O is mapped to itself. III) Any circle ω passing through O is mapped to the line that passes through the two intersections of the circle with radius R and center O with ω"}},
+{"i":51303,"m":19,"set":{"q":"An inversion is defined as a geometric map about a center of inversion O and with radius R such that the image P* lying on the ray OP of the point P satisfies OP x OP* = R^2. The center of inversion will map to a point at infinity. Identify all of the following 3 properties of an inversion with center O and radius R that are true: I) An inversion about a point twice is equivalent to a rotation of 180 degrees about O II) Any line passing through O is mapped to itself. III) Any circle ω passing through O and meeting the circle with radius R and center O twice is mapped to the line that passes through the two intersections of the circle with radius R and center O with ω"}},
 {"i":51306,"m":22},
 {"i":51307,"m":23},
 {"i":51308,"m":24,"set":{"s":"math","a.ax":["delta function","dirac delta distribution","delta distribution"]}},
@@ -469,7 +469,7 @@
 {"i":51556,"m":33},
 {"i":51557,"m":34},
 {"i":51558,"m":35},
-{"i":51559,"m":36},
+{"i":51559,"m":36,"set":{"q":"Identify all of the following four polyhedra that can tile all of 3d space without gaps: I) Regular tetrahedron II) Hexagonal prism III) Scalene triangular prism IV) Skew rectangular prism"}},
 {"i":51560,"m":37,"set":{"q":"A function f(x) has derivative given by dy/dx = 2 - x, and f(1) = 0. What is the limit as x approaches 1 of f(x) / (x^3 - 1)?"}},
 {"i":51561,"m":38},
 {"i":51562,"m":39},
@@ -567,7 +567,7 @@
 [
 {"i":70858,"m":7}],
 [
-{"i":70859,"m":8,"set":{"q":"Which process dominates precipitation formation in nimbostratus clouds?"}},
+{"i":70859,"m":8,"set":{"q":"Which process dominates precipitation formation in nimbostratus clouds?","a.t":"Bergeron process"}},
 {"i":70860,"m":9,"set":{"q":"What is the name of the type of moraine that is formed when two glaciers come together?"}},
 {"i":70861,"m":22,"set":{"q":"A normal distribution for the height, in inches, of aliens on Planet X shows a mean of 50 inches and a standard deviation of 6 inches. If an alien has a height of 41 inches, what is their z-score according to the normal distribution?"}},
 {"i":70862,"m":23,"set":{"q":"Rohit has 18 feet of fence to enclose an 18 square feet area of his backyard. Given that he must enclose 18 square feet, identify all of the following four shapes of areas in his back yard that he could enclose with the fence he has. I) Circle II) Hexagon III) Square IV) Equilateral Triangle"}}],
