@@ -101,7 +101,9 @@ test('after one visit, the whole site works offline', async () => {
   for (const p of ['', 'about', 'tips', 'set-list', 'frequency-list', 'stars', 'login', 'set']) {
     const res = await page.goto(base + p, { waitUntil: 'load' });
     assert.strictEqual(res.status(), 200, p);
-    assert.match(await page.title(), /^SBReader - /, p);
+    // (asked in the page, waiting: Playwright's own page.title() says "Loading
+    // <address>" when WebKit is still between two pages)
+    await page.waitForFunction(() => /^SBReader - /.test(document.title), null, { timeout: 15000 }).catch(async (err) => { throw new Error(`/${p}: ${err.message} title: ${await page.title()}`); });
   }
 
   // Play: the whole bank, a question read, buzzed and graded.
@@ -133,7 +135,7 @@ test('after one visit, the whole site works offline', async () => {
 
   // Any other address never saved.
   await page.goto(base + 'no-such-page', { waitUntil: 'load' });
-  assert.match(await page.title(), /Offline/);
+  await page.waitForFunction(() => /Offline/.test(document.title), null, { timeout: 15000 });
   assert.match(await page.locator('h1').innerText(), /You're offline/);
 
   assert.deepStrictEqual(page.errors, []);

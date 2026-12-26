@@ -62,10 +62,10 @@ async function safari() {
 // the page and its touches turn into press-and-holds, and Appium's connection
 // to the page never answered.)
 async function bridged(kind, version, hands) {
-  let page = null, orders = [], waiting = null, n = 0;
+  let page = null, orders = [], waiting = null, n = 0, given = null;
   const pending = new Map();
   const seen = new Set();
-  const give = () => { if (waiting && orders.length) { const res = waiting; waiting = null; res.end(JSON.stringify(orders.shift())); } };
+  const give = () => { if (waiting && orders.length) { const res = waiting; waiting = null; given = orders.shift(); res.end(JSON.stringify(given)); } };
   http.createServer((req, res) => {
     const q = new URL(req.url, 'http://x').searchParams, me = q.get('me');
     let text = '';
@@ -75,10 +75,14 @@ async function bridged(kind, version, hands) {
         seen.add(me);
         page = { me, url: q.get('url') };
         orders = [];
+        given = null;
         pending.forEach((p) => p.reject(new Error('the page changed')));
         pending.clear();
       }
       if (text) { const r = JSON.parse(text), p = pending.get(r.id); if (p) { pending.delete(r.id); if (r.error) p.reject(new Error(r.error)); else p.resolve(r.value); } }
+      // (an order still unanswered when the page asks for the next one never
+      // reached it: the connection dropped on the way, so it's given again)
+      if (me === page.me) { if (given && pending.has(given.id)) orders.unshift(given); given = null; }
       if (me !== page.me) { setTimeout(() => res.end('{}'), 20000); return; } // (a tab left behind)
       if (waiting) waiting.end('{}');
       waiting = res;
@@ -115,6 +119,7 @@ async function bridged(kind, version, hands) {
       if (t === 'click' && w.el.contains(e)) w.done = true;
     }, true);
     window.__tap = { el, got: [], done: false };
+    if (!b.width) return { gone: true };
     return { x: b.left + b.width / 2 - v.offsetLeft, y: b.top + b.height / 2, top: v.offsetTop };
   }, css);
   return {
@@ -142,6 +147,7 @@ async function bridged(kind, version, hands) {
       const tries = [];
       for (let i = 0; i < 4; i++) {
         const at = await place(css);
+        if (at.gone) throw new Error(`${css}: no longer on the page${tries.length ? ` after ${tries.length} taps (${tries.join('; ')})` : ''}`);
         // (with the keyboard up or just gone, iOS doesn't always say truly how
         // far the page has moved: a tap that missed is made without it)
         await hands.tap(at.x, at.y - (i % 2 ? 0 : at.top) + below);

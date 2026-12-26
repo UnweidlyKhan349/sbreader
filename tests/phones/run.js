@@ -70,6 +70,14 @@ const note = (what) => console.log(`note ${what}`);
       await b.goto(url(p));
       await until('the page', () => document.readyState === 'complete', 60000);
       await wait(p === '' || /database|sets|solo|multi/.test(p) ? 1500 : 600);
+      // (a library jsDelivr didn't deliver, and nothing else wrong: opened once more)
+      const lost = await b.eval(() => (window.__errors || []).slice());
+      if (lost.length && lost.every((e) => /^could not load https:\/\/cdn\.jsdelivr\.net\//.test(e))) {
+        note(`/${p}: ${lost.join(' | ')}; opened again`);
+        await b.goto(url(p));
+        await until('the page', () => document.readyState === 'complete', 120000);
+        await wait(1500);
+      }
       await errors(`/${p}`);
       await fits(`/${p}`);
       const small = await b.eval(() => [...document.querySelectorAll('input:not([type=checkbox]):not([type=radio]):not([type=range]), select, textarea')].filter((e) => e.offsetParent && parseFloat(getComputedStyle(e).fontSize) < 16).map((e) => `${e.id || e.name || e.tagName} ${getComputedStyle(e).fontSize}`));
@@ -97,6 +105,18 @@ const note = (what) => console.log(`note ${what}`);
     await b.eval(() => { localStorage.removeItem('theme'); document.documentElement.setAttribute('data-bs-theme', 'light'); });
   });
 
+  // On a busy Mac the simulator can take longer over a few touches than the
+  // 10 seconds the site gives for an answer: said, and tried again (Play's
+  // clock is then turned off; a room's can't be, so a room gets three tries).
+  const beatClock = async (tries, fn, before) => {
+    for (let i = 1; ; i++) {
+      try { await fn(); return; } catch (e) {
+        if (i >= tries || !/no longer on the page|the cursor is not in it/.test(e.message)) throw e;
+        note(`the answer clock ran out before the touches were done, again: ${e.message}`);
+        if (before) await before();
+      }
+    }
+  };
   // Plays one question of Play by touch: Next, Buzz, type, Submit.
   const question = async (where, typed) => {
     await b.tap('#nextBtn');
@@ -117,10 +137,13 @@ const note = (what) => console.log(`note ${what}`);
   await part('Play', async () => {
     await b.goto(url('solo'));
     await until('the bank', () => /\d/.test(document.getElementById('matchCount').textContent), 60000);
-    await question('Play', 'zinc');
+    await beatClock(2, () => question('Play', 'zinc'), () => b.eval(() => { const t = document.getElementById('toggleTimer'); if (t.checked) t.click(); }));
     await shot('play-answered');
-    await question('Play again', 'w');
-    say(/^\d+\/\d+ with 2 q|2 questions/.test(await b.eval(() => document.getElementById('statline').textContent)), 'Play: two questions counted', await b.eval(() => document.getElementById('statline').textContent));
+    const seen = () => b.eval(() => Number((/with (\d+) question/.exec(document.getElementById('statline').textContent) || [])[1]));
+    const first = await seen();
+    let more = 1;
+    await beatClock(2, () => question('Play again', 'w'), async () => { more++; await b.eval(() => { const t = document.getElementById('toggleTimer'); if (t.checked) t.click(); }); });
+    say(first >= 1 && await seen() === first + more, 'Play: every question counted', await b.eval(() => document.getElementById('statline').textContent));
     await errors('Play');
     if (b.twice) {
       // (from a fresh page: the keyboard has just been up on this one)
@@ -225,19 +248,21 @@ const note = (what) => console.log(`note ${what}`);
       say(true, 'Multiplayer: the phone and a computer meet in a room over WebRTC');
       await fits('the room');
       await shot('room');
-      await b.eval(() => document.getElementById('mpNextBtn').scrollIntoView({ block: 'center' }));
-      await b.tap('#mpNextBtn');
-      const reading = () => !document.getElementById('mpBuzzBtn').disabled && document.getElementById('mpQDisplay').textContent.trim().length > 0;
-      await until('the question on the phone', reading);
-      await p2.waitForFunction(reading, null, { timeout: 30000 });
-      await b.tap('#mpBuzzBtn');
-      await until('the answer box', () => !document.getElementById('mpAnswerRow').classList.contains('d-none'), 10000);
-      await wait(b.touch ? 300 : 1000);
-      say(await b.eval(() => document.activeElement.id === 'mpAnswerInput'), 'Multiplayer: the cursor is in the answer box');
-      say(await scale() < 1.02, 'Multiplayer: no zoom when answering', `zoom ${await scale()}`);
-      if (!b.touch) await shot('room-typing', true);
-      await b.type('#mpAnswerInput', 'krypton');
-      await b.tap('#mpSubmitBtn');
+      await beatClock(3, async () => {
+        await b.eval(() => document.getElementById('mpNextBtn').scrollIntoView({ block: 'center' }));
+        await b.tap('#mpNextBtn');
+        const reading = () => !document.getElementById('mpBuzzBtn').disabled && document.getElementById('mpQDisplay').textContent.trim().length > 0;
+        await until('the question on the phone', reading);
+        await p2.waitForFunction(reading, null, { timeout: 30000 });
+        await b.tap('#mpBuzzBtn');
+        await until('the answer box', () => !document.getElementById('mpAnswerRow').classList.contains('d-none'), 10000);
+        await wait(b.touch ? 300 : 1000);
+        say(await b.eval(() => document.activeElement.id === 'mpAnswerInput'), 'Multiplayer: the cursor is in the answer box');
+        say(await scale() < 1.02, 'Multiplayer: no zoom when answering', `zoom ${await scale()}`);
+        if (!b.touch) await shot('room-typing', true);
+        await b.type('#mpAnswerInput', 'krypton');
+        await b.tap('#mpSubmitBtn');
+      }, () => until('the question to be over', () => !!document.querySelector('#mpRevealBox .ans-line'), 90000));
       await p2.waitForFunction(() => /krypton/i.test(document.getElementById('mpHistory').textContent), null, { timeout: 15000 });
       say(true, "Multiplayer: the computer sees the phone's answer");
       await fits('the room after an answer');

@@ -41,10 +41,13 @@ const BRIDGE = () => (process.env.SB_BRIDGE ? `
   if (window.__noBridge) return; // (the second player's page)
   var me = Math.random().toString(36).slice(2) + Date.now();
   function ask(done) {
-    fetch('http://127.0.0.1:${BRIDGE_PORT}/?me=' + me + '&url=' + encodeURIComponent(location.href), { method: 'POST', body: done || '' }).then(function (r) { return r.json(); }).then(function (m) {
+    // (this machine answers within 15 seconds: one that takes 30 is lost)
+    var gone = new AbortController(), late = setTimeout(function () { gone.abort(); }, 30000);
+    fetch('http://127.0.0.1:${BRIDGE_PORT}/?me=' + me + '&url=' + encodeURIComponent(location.href), { method: 'POST', body: done || '', signal: gone.signal }).then(function (r) { return r.json(); }).then(function (m) {
+      clearTimeout(late);
       if (!m.id) { ask(); return; }
       Promise.resolve().then(function () { return (0, eval)('(' + m.fn + ')').apply(null, m.args); }).then(function (v) { ask(JSON.stringify({ id: m.id, value: v })); }, function (e) { ask(JSON.stringify({ id: m.id, error: String((e && e.message) || e) })); });
-    }, function () { setTimeout(function () { ask(done); }, 300); });
+    }, function () { clearTimeout(late); setTimeout(function () { ask(done); }, 300); });
   }
   ask();
 })();
