@@ -13,7 +13,10 @@ const ROOT = path.join(__dirname, '..', '..');
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon', '.webmanifest': 'application/manifest+json', '.xml': 'application/xml', '.webp': 'image/webp' };
 
 function startServer(root = ROOT) {
+  // `down`: a pattern of addresses that get no answer, as with the network cut.
+  const site = { down: null };
   const server = http.createServer((req, res) => {
+    if (site.down && site.down.test(req.url)) { req.socket.destroy(); return; }
     let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
     if (p.endsWith('/')) p += 'index.html';
     let file = path.join(root, p);
@@ -41,7 +44,7 @@ function startServer(root = ROOT) {
     fs.createReadStream(file).pipe(res);
   });
   return new Promise((resolve) => server.listen(0, '127.0.0.1', () => {
-    resolve({ url: `http://127.0.0.1:${server.address().port}/`, close: () => new Promise((r) => server.close(r)) });
+    resolve(Object.assign(site, { url: `http://127.0.0.1:${server.address().port}/`, close: () => new Promise((r) => server.close(r)) }));
   }));
 }
 

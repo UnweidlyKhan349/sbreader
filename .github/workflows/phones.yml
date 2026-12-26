@@ -5,7 +5,7 @@ name: Phones
 # the browser tests in WebKit, Safari's engine, on a Mac. Slower than CI, so
 # it runs only when the phone tests change or when started by hand (Actions
 # -> Phones -> Run workflow). "[android]" or "[apple]" in the commit message
-# runs that half alone, "[iphone]" only the iPhones. It isn't part of CI and never holds up a deploy.
+# runs that half alone, "[iphone]" only the iPhones, "[mac]" only the Mac. It isn't part of CI and never holds up a deploy.
 on:
   workflow_dispatch:
   push:
@@ -15,7 +15,7 @@ on:
 
 jobs:
   iphone:
-    if: ${{ !contains(github.event.head_commit.message, '[android]') }}
+    if: ${{ !contains(github.event.head_commit.message, '[android]') && !contains(github.event.head_commit.message, '[mac]') }}
     strategy:
       fail-fast: false
       matrix:
@@ -67,7 +67,7 @@ jobs:
           path: shots
 
   android:
-    if: ${{ !contains(github.event.head_commit.message, '[apple]') && !contains(github.event.head_commit.message, '[iphone]') }}
+    if: ${{ !contains(github.event.head_commit.message, '[apple]') && !contains(github.event.head_commit.message, '[iphone]') && !contains(github.event.head_commit.message, '[mac]') }}
     strategy:
       fail-fast: false
       matrix:

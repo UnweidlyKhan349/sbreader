@@ -540,15 +540,20 @@ test('the phone navbar slides open and shut', async () => {
   const ctx = await newContext(browser, { viewport: { width: 400, height: 800 } });
   const page = await openPage(ctx, server.url + 'about');
   const nav = () => page.evaluate(() => { const t = document.querySelector('.navbar-collapse'); return { cls: t.className, h: t.getBoundingClientRect().height }; });
+  // Every frame of it, noted by the page itself: a slow machine is past the
+  // slide by the time a test asks.
+  await page.evaluate(() => {
+    const t = document.querySelector('.navbar-collapse');
+    window.__slide = [];
+    const look = () => { if (t.classList.contains('collapsing')) window.__slide.push(t.getBoundingClientRect().height); requestAnimationFrame(look); };
+    look();
+  });
   await page.locator('[data-sb-collapse]').click();
-  await page.waitForTimeout(100);
-  const mid = await nav();
-  assert.match(mid.cls, /collapsing/);
-  assert.ok(mid.h > 0, 'on its way open');
-  await page.waitForTimeout(500);
+  await page.waitForFunction(() => /\bcollapse show\b/.test(document.querySelector('.navbar-collapse').className));
   const full = await nav();
+  const slide = await page.evaluate(() => window.__slide);
+  assert.ok(slide.some((h) => h > 0 && h < full.h), 'on its way open');
   assert.match(full.cls, /\bcollapse show\b|\bshow\b/);
-  assert.ok(full.h > mid.h);
   assert.strictEqual(await page.locator('[data-sb-collapse]').getAttribute('aria-expanded'), 'true');
   await page.locator('[data-sb-collapse]').click();
   await page.waitForTimeout(500);
@@ -610,6 +615,8 @@ test('opening a dialog doesn\'t move the Buzz button', async () => {
   try {
     const ctx = await newContext(shown);
     const page = await openPage(ctx, server.url + 'solo');
+    // (A Mac's scrollbars lie over the page and take no room unless styled.)
+    await page.addStyleTag({ content: 'html::-webkit-scrollbar { width: 15px; }' });
     await page.evaluate(() => { const d = document.createElement('div'); d.style.height = '3000px'; document.body.appendChild(d); });
     const x = () => page.evaluate(() => document.getElementById('buzzBtn').getBoundingClientRect().x);
     assert.ok(await page.evaluate(() => window.innerWidth > document.documentElement.clientWidth), 'the page has a scrollbar');

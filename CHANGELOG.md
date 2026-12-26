@@ -591,3 +591,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - The old set?set=… and packet?set=… addresses go on to the page's own address before anything else loads. It's quicker, and Google Analytics counts the visit once instead of twice.
 - Multiplayer: another player's ▾ arrow shows its rounded outline when you point at it too, not only while it's pressed or its menu is open.
 - Database: Back goes to the search before even if you paused while typing the new one. The pause wrote over the search before, and Back could leave the page.
+- Safari on a Mac: Tab in a dialog goes to its next button. Safari skips buttons, so Tab left the dialog.

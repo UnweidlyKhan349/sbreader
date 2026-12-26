@@ -18,12 +18,21 @@ test.before(async () => {
 });
 test.after(async () => { await browser.close(); await server.close(); });
 
-async function workerContext(block) {
+// Cuts the network: the server answers nothing, and the browser says it's
+// offline. WebKit can't be put offline once a service worker runs (every page
+// ends in "WebKit encountered an internal error"), so there the pages are
+// only told so.
+async function cutNetwork(ctx) {
+  server.down = /./;
+  if (process.env.SB_E2E_BROWSER === 'webkit') await ctx.addInitScript(() => Object.defineProperty(Navigator.prototype, 'onLine', { get: () => false }));
+  else await ctx.setOffline(true);
+}
+
+async function workerContext() {
   const ctx = await browser.newContext({ serviceWorkers: 'allow' });
   await routeCdn(ctx);
   // Nothing reaches Supabase or the PeerJS broker.
   await ctx.route(/supabase\.co|peerjs\.com/, (r) => r.abort());
-  if (block) await ctx.route(block, (r) => r.abort());
   return ctx;
 }
 
@@ -53,6 +62,7 @@ async function visitAndSave(ctx, bankShare) {
 }
 
 test('after one visit, the whole site works offline', async () => {
+  server.down = null;
   const ctx = await workerContext();
   const page = await visitAndSave(ctx, 1);
   // On a fast connection the figures follow: every one a question uses.
@@ -68,7 +78,7 @@ test('after one visit, the whole site works offline', async () => {
     assert.ok(Date.now() < until, 'the figures were saved');
     await page.waitForTimeout(500);
   }
-  await ctx.setOffline(true);
+  await cutNetwork(ctx);
 
   // Every page opens.
   for (const p of ['', 'about', 'tips', 'set-list', 'frequency-list', 'stars', 'login', 'set']) {
@@ -115,9 +125,10 @@ test('after one visit, the whole site works offline', async () => {
 
 test('offline with part of the bank saved, Play plays what is saved and says what is missing', async () => {
   // The tournaments from a to m never arrive.
-  const ctx = await workerContext(/\/data\/bank\/[a-m][^/]*\.json/);
+  server.down = /\/data\/bank\/[a-m][^/]*\.json/;
+  const ctx = await workerContext();
   const page = await visitAndSave(ctx, 1 / 3);
-  await ctx.setOffline(true);
+  await cutNetwork(ctx);
   await page.goto(base + 'solo', { waitUntil: 'load' });
   await page.waitForFunction(() => /match your settings(?! so far)/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
   assert.match(await page.locator('#matchCount').innerText(), /\d+ tournaments aren't saved on this device/);

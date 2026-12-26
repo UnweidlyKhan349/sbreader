@@ -285,6 +285,10 @@
     return [...root.querySelectorAll(FOCUSABLE)].filter((x) => !x.disabled && !x.matches('[tabindex^="-"]') && x.getClientRects().length && getComputedStyle(x).visibility !== 'hidden');
   }
   let tabbingBack = false;
+  // Safari on a Mac skips buttons on Tab, so from one button of a dialog it
+  // left for the page behind, or for nothing: focus then goes to the control
+  // that comes next in the dialog (December 26, 2026).
+  let tabTo = null;
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Tab') return;
     tabbingBack = e.shiftKey;
@@ -297,7 +301,14 @@
     if (at && at.closest && at.closest('#sbLightbox')) return;
     const items = focusables(m);
     const end = tabbingBack ? items[0] : items[items.length - 1];
-    if (m.contains(at) && items.length && at !== end && !(tabbingBack && at === m)) return;
+    if (m.contains(at) && items.length && at !== end && !(tabbingBack && at === m)) {
+      const next = tabTo = items[items.indexOf(at) + (tabbingBack ? -1 : 1)] || items[0];
+      setTimeout(() => {
+        if (tabTo === next) tabTo = null;
+        if (openModalEl === m && !m.contains(document.activeElement) && !document.getElementById('sbLightbox')) next.focus({ preventScroll: true });
+      }, 0);
+      return;
+    }
     e.preventDefault();
     (!items.length ? m : (tabbingBack ? items[items.length - 1] : items[0])).focus({ preventScroll: true });
   }, true);
@@ -307,7 +318,7 @@
     // (A figure opened full size over the dialog keeps its own focus.)
     if (e.target.closest && e.target.closest('#sbLightbox')) return;
     const items = focusables(m);
-    const to = !items.length ? m : (tabbingBack ? items[items.length - 1] : items[0]);
+    const to = !items.length ? m : tabTo || (tabbingBack ? items[items.length - 1] : items[0]);
     to.focus({ preventScroll: true });
   });
 
