@@ -1046,4 +1046,6 @@ The owner, after `Curie`: "are there questions where part of the full answer obv
 
 **Settled by the owner** (December 26, 2026): 5656 asks about the upper 1000 meters of a subtropical ocean, where salinity does fall with depth (same key); 72622 no longer takes `synapsis`, which is the pairing of the chromosomes and not the exchange, though its packet does; 9801's key is 1, 2, 3, as deforestation releases mercury too. No other question has the same slips.
 
-**Finished on December 25, 2026**, apart from 1,500 biology questions (chunks 1 to 4 and 18), which were read once and had no second opinion. `docs/audit/fact-check-2026-12-pending.txt` holds what the first reader found in them; nothing in it is applied.
+**Finished on December 25, 2026**, apart from 1,500 biology questions (chunks 1 to 4 and 18), which were read once and had no second opinion.
+
+**Part 11, more of the biology (December 26, 2026).** On the owner's word another model read those 1,500. Its safety filter let it finish chunk 4: 300 questions, 17 corrected (one key: 8914 is 1, 3, 2, 4; two more answers taken: Ulva for 9423, NADH for 10055; 14 wordings). It read chunks 1 and 18 a second time, but judging the findings was refused, and chunks 2 and 3 were refused outright. Those 1,200 questions are left as they are, on purpose; `docs/audit/fact-check-2026-12-pending.txt` holds what the readers found in them, and nothing in it is applied. Two questions of chunk 4 look unusable to it and wait for the owner: 8795 and 9425.

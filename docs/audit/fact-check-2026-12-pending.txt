@@ -15,6 +15,9 @@
 2692|doubt||Myelin is white because of its high lipid content as a whole; phospholipids and cholesterol are more abundant in it than glycolipids (key Z)
 2765|q|["and is sometimes referred to as Bull’s neck","and can cause a swelling referred to as Bull’s neck"]|Bull neck is the neck swelling seen in diphtheria, not a name for the infection
 2819|q|["with four chromosomes","with four pairs of chromosomes"]|Drosophila melanogaster has four pairs (8) of chromosomes, not four
+143|doubt||Statement 2 (higher Pfr:Pr ratio stimulates vertical growth) is backwards: high Pfr inhibits stem elongation (de-etiolation), while low Pfr/Pr under shade promotes elongation; if 2 is false then no statement is true, but the key says "2 only"
+1352|q|["motor neurons","neurons"]|Brodmann area 22 is Wernicke's area, a receptive/association cortex for speech comprehension; it does not contain motor neurons (motor speech control is Broca's area, 44/45)
+1504|q|["catalyzes the synthesis of tRNA molecules through amino acid polymerization","catalyzes the attachment of an amino acid to a tRNA molecule"]|Aminoacyl-tRNA synthetase charges a tRNA with a single amino acid; it neither synthesizes tRNA (RNA polymerase III does) nor polymerizes amino acids (the ribosome does)
 == chunk 002
 2966|q|["while preserving its spread","while preventing its spread"]|Broken statement: the research aims to stop the spread, not preserve it
 3009|q|["Which follicular organ","Which organ"]|The organ of Corti is not a follicle or follicular organ
@@ -77,42 +80,6 @@
 8536|q|["in-jectisome apparatus","export apparatus"]|the injectisome is the type III secretion needle itself; flagella are built by their own export apparatus, which is its homolog
 8583|q|["in the urethra","in the part of the urethra nearest the bladder"]|the male urethra also has stratified and pseudostratified columnar epithelium, so X and Z are right too as worded
 8612|q|["studying nucleic acid stricture","studying protein structure"]|the question is about protein alpha helices, not nucleic acid
-== chunk 004
-8730|q|["pyruvate is symported from bundle sheath cells alongside","pyruvate from bundle sheath cells is symported into mesophyll chloroplasts alongside"]|pyruvate leaves bundle sheath cells by diffusion through plasmodesmata; the sodium symport is at the mesophyll chloroplast
-8739|q|["is a paralog of hCG","is the closest paralog of hCG"]|FSH is also a paralog of hCG (both glycoprotein hormone families), so X and Y are both right as worded
-8740|q|["1) Nicking by DNA glycosylase 2) Base removal by AP endonuclease","1) Nicking by AP endonuclease 2) Base removal by DNA glycosylase"]|the enzymes are swapped: glycosylase removes the base and AP endonuclease nicks the backbone; with this the key 2,1,3 is right
-8795|doubt||100% assumes every offspring can show the maternal effect; with two sons and two daughters a homozygous recessive female fits too (sons do not express it in their offspring)
-8854|q|["plot of pulse pressure vs. cardiac output","plot of pulse pressure vs. cardiac output at constant diastolic pressure"]|the slope is three times TPR only if diastolic pressure is held fixed
-8864|q|["how many bands will be observed in the radiograph","how many different bands can be observed in the radiograph after several rounds of replication"]|the number depends on the generation (one band after one round); 4 holds for later rounds
-8873|doubt||5' RACE is used to find unknown 5' ends of transcripts, not to quantify mRNAs, and the adapter is there to give a known priming site; choice Y is a weak reason
-8901|q|["class switching in plasma cells","class switching in B cells"]|class switching happens in activated B cells, not in plasma cells
-8914|a|1,3,2,4|food enters the mouth, salivary amylase starts digestion, peristalsis moves the bolus, then gastrin is released; the key puts gastrin before food enters the mouth
-8923|doubt||papain (a cysteine protease like the lysosomal cathepsins) is also very stable at lysosomal pH, arguably more so than pepsin
-8944|q|["If a flower has a critical night length","If a short-day plant has a critical night length"]|a long-day plant with this critical night length would flower under W, X and Y instead
-9189|q|["from hydrophobic monomers that can be found within the cell wall. Which of the following is this monomer","from the monomers of a hydrophobic polymer found within the cell wall. Which of the following is this polymer"]|lignin is a polymer, not a monomer
-9237|q|["contains only one species. What bizarre property does this species have that makes it unique","contains very few species. What bizarre property do these species have that makes them unique"]|Cycliophora has at least two described species (Symbion pandora and S. americanus)
-9237|doubt||the females, dwarf males and larvae of Symbion also lack a mouth when born, so W (born without a mouth) is arguably right too
-9242|q|["different types of biofuel into ethanol","different types of biomass into ethanol"]|the bacterium turns biomass into ethanol; ethanol is itself the biofuel
-9242|q|["convert biofuel to ethanol","convert biomass to ethanol"]|same slip in the second sentence
-9244|q|["bacterial cell membrane","bacterial cell wall"]|the crystal violet and iodine complex is held in the cell wall, not bonded to the membrane
-9287|q|["repeated division of cells without cytokinesis","repeated division of nuclei without cytokinesis"]|cells cannot divide without cytokinesis; it is the nuclei that divide
-9364|doubt||a hydrogen bond from residue i to i+4 needs at least 5 residues; 4 is the common quiz answer for one turn of 3.6 residues
-9369|q|["Trichloroethane","Trichloroethene"]|the ANAS Dehalococcoides cultures degrade trichloroethene (TCE), not trichloroethane
-9370|q|["break down the trichloroethane","break down the trichloroethene"]|Dehalococcoides dechlorinates trichloroethene, not trichloroethane
-9382|q|["forms differentiated filaments. What is the specific name for these differentiated filaments, which allow some cells to perform photosynthesis while others can specialize in nitrogen fixation","forms differentiated filaments, in which some cells perform photosynthesis while others specialize in nitrogen fixation. What is the specific name for these nitrogen-fixing cells"]|heterocysts are cells within the filament, not filaments
-9423|doubt||many algae have isomorphic alternation of generations; Ulva, the usual textbook example, is at least as right as Cladophora and should be accepted
-9425|rm||no choice is right: the alga does not stay warm (unsaturated fats keep its membranes fluid), and Y (producing fats keeps them warm) is false
-9467|a|ALL|double helix, stem loops, bulges and pseudoknots are all elements of nucleic acid secondary structure
-9484|doubt||troponin is a regulatory protein on muscle thin filaments and is not usually listed as a cytoskeletal protein, so 2 and 4 may be the answer
-9726|q|["double ring nitrogen base with an amine group","double ring nitrogen base with an amine group but no carbonyl group"]|guanosine (Z) is also a purine with an amine group on ribose, so two choices are right
-9759|q|["Dicots","Eudicots"]|the question asks for clades and dicots are not a clade
-9791|doubt||statement 1 is false (photosynthesis also needs water, CO2 and minerals, not only sunlight), yet ALL counts it
-9841|q|["elongated directly green cells under the waxy cuticle","elongated green cells under the upper epidermis"]|palisade cells lie under the epidermis, not directly under the cuticle
-9953|q|["phosphoester hydrolysis","phosphate hydrolysis"]|ATP to ADP and pyrophosphate hydrolysis break phosphoanhydride bonds, not phosphoesters
-9965|q|["undergo only the oxidative phase of the pentose phosphate pathway, followed by gluconeogenesis","run the oxidative and then the non-oxidative phase of the pentose phosphate pathway, followed by gluconeogenesis"]|recycling to gluconeogenesis needs the non-oxidative phase; only the oxidative phase is run when both NADPH and ribose 5-phosphate are needed
-10010|doubt||GPI-anchored proteins are usually classed as integral or lipid-anchored, not peripheral, so statement 1 is disputed (answer may be 3 only)
-10055|doubt||plants also have NADH-dependent glutamate synthase, so NADH should be accepted besides ferredoxin
-10056|q|["die in birth","be non-viable"]|the lethal monosomies and trisomy 14 are lost as embryos or fetuses, not at birth
 == chunk 018
 35242|doubt||a stalled Na/K pump depolarizes the cell, which some call an increase in membrane potential (W, key) and others a decrease in its magnitude (X)
 35335|q|["Two intermediate bands","One intermediate band"]|dispersive replication gives a single band after every round, never two
@@ -135,3 +102,5 @@
 38062|q|["National Institute of Health in D.C.","National Institutes of Health in Maryland"]|the National Institutes of Health is in Bethesda, Maryland, not in D.C.
 38133|q|["These particles are primarily composed of what class","These particles carry what class"]|virus particles are mostly protein by mass, not nucleic acid
 38267|q|["moths with peppered colors began to survive more than pure white moths. Over time, peppered moths became more prevalent than pure white moths","dark-colored moths began to survive more than light-colored moths. Over time, dark moths became more prevalent than light moths"]|in the industrial melanism of Biston betularia the dark form increased; the peppered form is the light one that declined
+35335|rm||Dispersive replication yields a single band (uniform ~25%-heavy density) after 2 rounds, not two bands; no option describes a single band, so there is no correct choice (key X "two intermediate bands" matches no model).
+35365|doubt||If Michael plans no offspring, his reproductive cost of dying is 0, so rB>C=0 favors saving (should try); key's "should not" treats cost as the 0.5 death probability vs rB=0.125x3=0.375 — answer flips on interpretation.

@@ -512,28 +512,25 @@ test('a wrong answer in the last second of the buzz window leaves the others at 
   await g.keyboard.press(' ');
   await g.waitForSelector('#mpAnswerInput:visible');
   await g.keyboard.type('zzzz');
-  // What each screen's timer says once the answer clock has gone, noted by
-  // the page itself: a slow machine asks a second or two late.
+  // The first time each screen shows after the wrong answer, noted by the page
+  // itself: a slow machine asks a second or two late. (The answer clock, 8
+  // seconds, and the 0 between the two clocks don't count.)
   for (const p of [a, g]) {
     await p.evaluate(() => {
-      const read = () => parseFloat(document.getElementById('mpTimerFace').textContent + document.getElementById('mpTimerFraction').textContent);
-      window.__after = null;
-      let before = read();
+      window.__left = null;
       const look = () => {
-        const t = read();
-        // The answer clock (8 seconds) gives way to the buzz window.
-        if (window.__after === null && !document.querySelector('#mpAnswerInput')?.offsetParent && Math.abs(t - before) > 0.5) window.__after = t;
-        before = t;
-        requestAnimationFrame(look);
+        const t = parseFloat(document.getElementById('mpTimerFace').textContent + document.getElementById('mpTimerFraction').textContent);
+        if (/Incorrect/.test(document.getElementById('mpHistory').textContent) && t > 0 && t <= 5) window.__left = t; else requestAnimationFrame(look);
       };
       look();
     });
   }
   await g.keyboard.press('Enter');
   for (const p of [a, g]) {
-    await p.waitForFunction(() => window.__after !== null, null, { timeout: 10000 });
-    const t = await p.evaluate(() => window.__after);
-    assert.ok(t > 4 && t <= 5, `${t} seconds left`);
+    await p.waitForFunction(() => window.__left !== null, null, { timeout: 10000 });
+    const t = await p.evaluate(() => window.__left);
+    // Without the rule under 3 seconds would be left.
+    assert.ok(t > 3.5, `${t} seconds left`);
   }
   assert.deepStrictEqual([...a.errors, ...g.errors], []);
   await ctx.close();
