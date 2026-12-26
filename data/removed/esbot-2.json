@@ -1,0 +1,5 @@
+[
+{"rl": "DE7", "r": 7, "u": "https://lebot.djiang.xyz/packets/ESBOT%202/DE7.pdf","q":[
+{"i":8188,"s":"bio","f":"MC","qt":"tossup","n":19,"q":"Brian, who is your average NCD enthusiast, decides that he wants to manufacture a bioweapon in Kaiwen’s garage, and realizes that he needs to introduce plasmids to bacteria. Which of the following is not a type of transfection that he could use to introduce the plasmids?","a":{"t":"Chemofection","l":"X"},"c":{"W":"Magnetofection","X":"Chemofection","Y":"Electroporation","Z":"Sonopronation"},"pg":11,"x":"Its question is about making a bioweapon, and all four choices are names used for real methods"}
+]}
+]
