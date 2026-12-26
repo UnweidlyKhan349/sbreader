@@ -149,6 +149,8 @@ test('Space buzzes without toggling a card that was clicked earlier', async () =
 test('Clear stats starts the counts again; overriding the answer already shown leaves them at zero', async () => {
   const { ctx, page } = await freshPlay();
   const stats = () => page.locator('#statline').innerText();
+  const clearIsOff = () => page.locator('#clearStats').evaluate((a) => a.classList.contains('disabled') && a.getAttribute('aria-disabled') === 'true');
+  assert.strictEqual(await clearIsOff(), true, 'nothing to clear yet');
   await page.locator('#nextBtn').click();
   await page.waitForTimeout(600);
   await page.keyboard.press(' ');
@@ -156,8 +158,10 @@ test('Clear stats starts the counts again; overriding the answer already shown l
   await page.keyboard.press('Enter');
   await page.waitForTimeout(600);
   assert.match(await stats(), /^0\/1 with 1 question seen/);
+  assert.strictEqual(await clearIsOff(), false);
   await page.locator('#clearStats').click();
   assert.strictEqual(await stats(), '0/0 with 0 questions seen (0 pts, celerity: 0.000)');
+  assert.strictEqual(await clearIsOff(), true, 'faded again once there is nothing to clear');
   await page.locator('#overrideBtn').click();
   assert.match(await page.locator('#questionLog > li.answer-line').first().innerText(), /^Correct/);
   assert.strictEqual(await stats(), '0/0 with 0 questions seen (0 pts, celerity: 0.000)');
@@ -169,7 +173,7 @@ test('Clear all filters puts tournaments and rounds back and deselects every sub
   const { ctx, page } = await freshPlay();
   const all = await page.locator('#matchCount').innerText();
   await page.locator('#subjectButtons .btn-subject[data-subject="bio"]').click();
-  await page.locator('#toggleUnlabeled').click({ force: true });
+  await page.evaluate(() => { const el = document.getElementById('roundMax'); el.value = 2; el.dispatchEvent(new Event('input')); });
   assert.notStrictEqual(await page.locator('#matchCount').innerText(), all);
   await page.locator('#clearFilters').click();
   assert.strictEqual(await page.locator('#matchCount').innerText(), all, 'no subject picked plays every subject');
@@ -315,9 +319,11 @@ test('Starred Questions: a near miss just says Close; with every star gone, n al
   await page.evaluate((id) => SBData.bookmarks.remove(id), q.id);
   const shown = await page.locator('#qDisplay').innerText();
   await page.locator('body').click({ position: { x: 5, y: 300 } });
+  assert.ok(await page.locator('#nextBtn').isDisabled(), 'Next is off with no starred question left');
+  assert.match(await page.locator('#starredInfo').innerText(), /^No starred questions\.$/);
   await page.keyboard.press('n');
   await page.waitForTimeout(500);
-  assert.deepStrictEqual(alerts, ['No starred questions.']);
+  assert.deepStrictEqual(alerts, ['No starred questions.'], 'n says why');
   assert.ok(shown.length > 20 && await page.locator('#qDisplay').innerText() === shown, 'the question stays on screen');
   assert.match(await page.locator('#revealBox').innerText(), /ANSWER:/);
   // Starred again, n reads it once more.
@@ -329,6 +335,92 @@ test('Starred Questions: a near miss just says Close; with every star gone, n al
   assert.deepStrictEqual(page.errors, []);
   await ctx.close();
 });
+
+test('with nothing to play Next is off, and n says why in an alert', async () => {
+  const ctx = await newContext(browser);
+  const page = await openPage(ctx, server.url + 'solo?mode=starred');
+  const alerts = [];
+  page.on('dialog', (d) => alerts.push(d.message()));
+  const next = page.locator('#nextBtn');
+  await page.waitForFunction(() => window.SBData && SBData.questions, null, { timeout: 60000 });
+  await page.waitForSelector('#starredInfo:visible');
+  await page.waitForTimeout(500);
+  assert.ok(await next.isDisabled());
+  assert.deepStrictEqual(alerts, [], 'none by itself');
+  await page.keyboard.press('n');
+  await page.waitForTimeout(200);
+  assert.deepStrictEqual(alerts, ['No starred questions.']);
+  assert.strictEqual(await page.locator('#qDisplay').innerText(), '');
+  await page.locator('#setMode').selectOption('random');
+  assert.ok(await next.isEnabled());
+  // Random Questions with settings nothing matches: a tournament with no
+  // round numbers, and only some of the rounds.
+  await page.evaluate(() => {
+    const t = SBData.meta.tournaments.find((x) => SBData.questions.every((q) => q.tSlug !== x.slug || q.round == null));
+    const el = document.getElementById('tournamentSelect');
+    el.setMultiValues([t.slug]);
+    el.dispatchEvent(new Event('change'));
+  });
+  assert.doesNotMatch(await page.locator('#matchCount').innerText(), /^0 /, 'every round: its questions are in');
+  await page.evaluate(() => { const el = document.getElementById('roundMax'); el.value = 2; el.dispatchEvent(new Event('input')); });
+  assert.match(await page.locator('#matchCount').innerText(), /^0 questions match/);
+  assert.ok(await next.isDisabled());
+  await page.keyboard.press('n');
+  await page.waitForTimeout(200);
+  assert.deepStrictEqual(alerts, ['No starred questions.', 'No questions found']);
+  await page.locator('#setMode').selectOption('starred');
+  assert.ok(await next.isDisabled());
+  await page.evaluate(() => SBData.bookmarks.add(SBData.questions[0].id));
+  assert.ok(await next.isEnabled(), 'a new star turns it on');
+  assert.deepStrictEqual(page.errors, []);
+  await ctx.close();
+});
+
+// The tournaments' list (UI audit of December 24, 2026): it keeps its width
+// and place while it's searched, stays inside the window, and ends above the
+// button bar; its label and caret are both outlined while it's open.
+for (const [name, width, height] of [['solo', 320, 568], ['solo', 992, 700], ['solo', 1300, 520], ['database', 320, 568], ['database', 390, 844], ['database', 1300, 800]]) {
+  test(`the tournaments' list on ${name} at ${width} x ${height} stays in the window, above the buttons, and doesn't move while it's searched`, async () => {
+    const ctx = await newContext(browser, { viewport: { width, height } });
+    const page = await openPage(ctx, server.url + name);
+    await page.waitForFunction(() => /\(\d+\)/.test(document.querySelector('.dropdown-checklist-label').textContent), null, { timeout: 60000 });
+    const at = () => page.evaluate(() => {
+      const box = (el) => { const r = el.getBoundingClientRect(); return { left: r.left, right: r.right, top: r.top, bottom: r.bottom }; };
+      const bar = document.querySelector('.play-buttons #buttons');
+      return {
+        menu: box(document.querySelector('.checkbox-menu')), search: box(document.querySelector('.checkbox-menu-tools input')), bar: bar && box(bar),
+        page: document.documentElement.clientWidth, scroll: document.documentElement.scrollWidth,
+        borders: [...document.querySelectorAll('.dropdown-checklist > button')].map((b) => [getComputedStyle(b).borderColor, getComputedStyle(b).color]),
+      };
+    });
+    const inside = (m) => {
+      assert.ok(m.menu.left >= 0 && m.menu.right <= m.page, JSON.stringify(m));
+      assert.ok(m.scroll <= m.page, 'no sideways scrolling');
+      if (m.bar && m.bar.left < m.menu.right && m.bar.right > m.menu.left) assert.ok(m.menu.bottom <= m.bar.top, 'above the button bar');
+    };
+    for (const part of ['.dropdown-checklist-label', '.dropdown-checklist > .dropdown-toggle']) {
+      await page.locator(part).click();
+      await page.mouse.move(2, 2);
+      await page.waitForTimeout(300);
+      const open = await at();
+      inside(open);
+      open.borders.forEach(([border, text]) => assert.strictEqual(border, text, 'the label and the caret are outlined'));
+      for (const typed of ['MIT 2026', 'zzzz']) {
+        await page.keyboard.type(typed);
+        const now = await at();
+        assert.deepStrictEqual([now.menu.left, now.menu.right, now.search.left], [open.menu.left, open.menu.right, open.search.left]);
+      }
+      await page.locator(part).click();
+      assert.ok(await page.locator('.checkbox-menu').isHidden());
+    }
+    await page.locator('.dropdown-checklist-label').click();
+    await page.setViewportSize({ width: width === 320 ? 360 : width - 30, height });
+    await page.waitForTimeout(100);
+    inside(await at());
+    assert.deepStrictEqual(page.errors, []);
+    await ctx.close();
+  });
+}
 
 test('with the timer off, each question shows in full at once and waits for a buzz', async () => {
   const { ctx, page } = await freshPlay();
@@ -464,7 +556,7 @@ test('the page behind a dialog or a full-size figure does not scroll', async () 
   await page.mouse.move(300, 100); await page.mouse.wheel(0, 800); await page.waitForTimeout(400);
   assert.strictEqual(await y(), 100, 'not while the dialog is open');
   await page.locator('#alert-modal-close').click();
-  await page.waitForFunction(() => document.body.style.overflow === '', null, { timeout: 2000 }); // (once it has faded out)
+  await page.waitForFunction(() => document.body.style.overflow === '', null, { timeout: 2000 });
   await page.mouse.wheel(0, 300); await page.waitForTimeout(400);
   assert.ok(await y() > 100, 'and again once it closes');
   const before = await y();
@@ -477,7 +569,7 @@ test('the page behind a dialog or a full-size figure does not scroll', async () 
   await ctx.close();
 });
 
-test('dialogs keep Tab inside and give focus back when they close; they fade in and out', async () => {
+test('dialogs keep Tab inside and give focus back when they close; they open and close at once', async () => {
   const { ctx, page } = await freshPlay();
   const active = () => page.evaluate(() => { const a = document.activeElement; return a ? (a.id || a.className) : ''; });
   const inModal = () => page.evaluate(() => !!(document.activeElement && document.activeElement.closest('#confirm-modal')));
@@ -493,10 +585,21 @@ test('dialogs keep Tab inside and give focus back when they close; they fade in 
   assert.strictEqual(await inModal(), true);
   await page.keyboard.press('Escape');
   assert.strictEqual(await active(), 'nextBtn', 'focus is back where it was');
-  // It fades out, then is gone, backdrop and all.
-  assert.strictEqual(await page.evaluate(() => document.getElementById('confirm-modal').classList.contains('show')), false);
-  await page.waitForFunction(() => document.getElementById('confirm-modal').style.display === 'none' && !document.querySelector('.modal-backdrop'), null, { timeout: 2000 });
-  // A dialog shown again right away, before its fade is over, opens properly.
+  // No fade or slide either way, as on QB Reader: all there in the same
+  // moment, and all gone.
+  const moments = await page.evaluate(() => {
+    const el = document.getElementById('confirm-modal');
+    const look = () => {
+      const bd = document.querySelector('.modal-backdrop');
+      return [getComputedStyle(el).display, getComputedStyle(el).opacity, getComputedStyle(el.querySelector('.modal-dialog')).transform, bd && getComputedStyle(bd).opacity];
+    };
+    SBSite.confirm('Sure?');
+    const open = look();
+    SBSite.hideModal();
+    return { open, closed: look() };
+  });
+  assert.deepStrictEqual(moments, { open: ['block', '1', 'none', '0.5'], closed: ['none', '1', 'none', null] });
+  // A dialog shown again right away opens properly.
   await page.evaluate(() => { SBSite.alert('one'); SBSite.hideModal(); SBSite.alert('two'); });
   await page.waitForTimeout(500);
   assert.strictEqual(await page.evaluate(() => getComputedStyle(document.getElementById('alert-modal')).display), 'block');
@@ -587,19 +690,16 @@ test('a full-size figure keeps Tab on its ✕ and gives focus back to the figure
   await ctx.close();
 });
 
-test('an alert clicked outside or sent Esc grows a little and back, and stays open', async () => {
+test('an alert clicked outside or sent Esc stays open, without moving', async () => {
   const { ctx, page } = await freshPlay();
   await page.evaluate(() => SBSite.alert('hi'));
-  await page.waitForTimeout(400);
-  const bumped = () => page.evaluate(() => document.getElementById('alert-modal').classList.contains('modal-static'));
+  const at = () => page.evaluate(() => JSON.stringify([SBSite.modalOpen(), document.querySelector('#alert-modal .modal-content').getBoundingClientRect()]));
+  const before = await at();
+  assert.match(before, /^\[true/);
   await page.mouse.click(10, 10);
-  assert.strictEqual(await bumped(), true);
-  await page.waitForTimeout(500);
-  assert.strictEqual(await bumped(), false, 'and back');
+  assert.strictEqual(await at(), before);
   await page.keyboard.press('Escape');
-  assert.strictEqual(await bumped(), true);
-  assert.strictEqual(await page.evaluate(() => SBSite.modalOpen()), true, 'still open');
-  await page.waitForTimeout(500);
+  assert.strictEqual(await at(), before);
   await page.locator('#alert-modal-close').click();
   assert.strictEqual(await page.evaluate(() => SBSite.modalOpen()), false);
   assert.deepStrictEqual(page.errors, []);

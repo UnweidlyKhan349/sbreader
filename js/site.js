@@ -181,13 +181,8 @@
     document.body.style.overflow = document.body.dataset.sbOverflow || '';
     delete document.body.dataset.sbOverflow;
   }
-  // Dialogs fade in while they slide down a little, and fade out again, as
-  // with Bootstrap's script on QB Reader (the .fade rules in Bootstrap's
-  // stylesheet; December 16, 2026: they appeared and went at once before).
-  // With reduced motion asked for, the stylesheet turns the motion off and
-  // they come and go at once.
-  const MODAL_FADE_MS = 300;
-  function reducedMotion() { return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches); }
+  // Dialogs come and go at once, as on QB Reader (they faded and slid from
+  // December 16 to December 24, 2026).
   // When a dialog closes, focus goes back to whatever had it before it
   // opened (the Report link, the answer box), as with Bootstrap; a dialog
   // that replaces another hands on the first one's.
@@ -201,25 +196,11 @@
     el.classList.remove('show');
     el.setAttribute('aria-hidden', 'true');
     el.removeAttribute('aria-modal');
-    // (Not in the way of a click while it fades.)
-    el.style.pointerEvents = 'none';
-    const bd = backdrop;
+    el.style.display = 'none';
+    if (backdrop) backdrop.remove();
     backdrop = null;
-    if (bd) bd.classList.remove('show');
-    let finished = false;
-    const finish = () => {
-      if (finished) return;
-      finished = true;
-      clearTimeout(el._sbHideTimer);
-      el._sbHideTimer = null;
-      el._sbFinishHide = null;
-      if (el !== openModalEl) { el.style.display = 'none'; el.style.pointerEvents = ''; }
-      if (bd) bd.remove();
-      if (!openModalEl) document.body.classList.remove('modal-open');
-      unlockScroll();
-    };
-    el._sbFinishHide = finish;
-    if (reducedMotion()) finish(); else el._sbHideTimer = setTimeout(finish, MODAL_FADE_MS);
+    document.body.classList.remove('modal-open');
+    unlockScroll();
     if (!replacing) {
       const to = returnFocusTo;
       returnFocusTo = null;
@@ -233,29 +214,22 @@
   function showModal(el) {
     if (openModalEl) hide(openModalEl, true);
     else returnFocusTo = document.activeElement;
-    // Shown again while still fading out: that fade ends here.
-    if (el._sbFinishHide) el._sbFinishHide();
     backdrop = document.createElement('div');
-    backdrop.className = 'modal-backdrop fade';
+    backdrop.className = 'modal-backdrop show';
     document.body.appendChild(backdrop);
-    el.classList.add('fade');
     el.style.display = 'block';
-    el.style.pointerEvents = '';
     el.removeAttribute('aria-hidden');
     el.setAttribute('aria-modal', 'true');
     el.setAttribute('role', 'dialog');
     document.body.classList.add('modal-open');
     lockScroll();
     openModalEl = el;
-    void el.offsetHeight; // (so the fade starts from hidden)
     el.classList.add('show');
-    backdrop.classList.add('show');
     if (!el.dataset.sbModalWired) {
       el.dataset.sbModalWired = '1';
       el.addEventListener('click', (e) => {
         // (A [data-sb-static] dialog closes only by its own buttons.)
-        if (e.target === el && el.hasAttribute('data-sb-static')) bump(el);
-        else if (e.target === el || e.target.closest('[data-sb-dismiss]')) hideModal(el);
+        if ((e.target === el && !el.hasAttribute('data-sb-static')) || e.target.closest('[data-sb-dismiss]')) hideModal(el);
       });
     }
     // As Bootstrap (and QB Reader) do: focus the dialog itself, not its
@@ -263,19 +237,10 @@
     if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1');
     el.focus({ preventScroll: true });
   }
-  // A dialog only its own buttons close (an alert) grows a little and back
-  // when clicked outside or sent Esc, to say it's still waiting, as with
-  // Bootstrap's script (.modal-static in Bootstrap's stylesheet; December
-  // 16, 2026: nothing happened before). Not with reduced motion.
-  function bump(el) {
-    if (reducedMotion() || el.classList.contains('modal-static')) return;
-    el.classList.add('modal-static');
-    setTimeout(() => el.classList.remove('modal-static'), MODAL_FADE_MS);
-  }
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape' || !openModalEl) return;
     e.stopPropagation();
-    if (openModalEl.hasAttribute('data-sb-static')) bump(openModalEl); else hideModal(openModalEl);
+    if (!openModalEl.hasAttribute('data-sb-static')) hideModal(openModalEl);
   }, true);
   // Tab stays inside an open dialog, as with Bootstrap: focus that leaves it
   // goes back to its first control (its last, going backwards with
@@ -480,7 +445,7 @@
           target.classList.toggle('show', open);
           target.style.height = '';
         };
-        if (reducedMotion()) { finish(); return; }
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { finish(); return; }
         // Measured as it is now, mid-slide included.
         const from = target.getBoundingClientRect().height;
         target.classList.remove('collapse', 'show');

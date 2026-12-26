@@ -310,7 +310,17 @@
     line.appendChild(answerReportLink(q));
   }
 
+  // "Clear stats" is faded and does nothing while there's nothing to clear,
+  // as on QB Reader (December 24, 2026). It's a link, not a button, so a
+  // controlled room, whose settings are off for everyone but the owner,
+  // still lets each player clear their own.
+  function setClearStats(link, on) {
+    link.classList.toggle('disabled', !on);
+    if (on) { link.removeAttribute('aria-disabled'); link.removeAttribute('tabindex'); } else { link.setAttribute('aria-disabled', 'true'); link.tabIndex = -1; }
+  }
+
   window.SBPlay = {
+    setClearStats,
     subjectButtons, packetSelect, historyCard, linkQuestionInfo, questionInfoLabel, toggleLatest, starLatest, repaintStars, answerReportLink, addAnswerReport, releaseQuestionSelection, typingIn,
     packetsOf, parsePacketNumbers,
   };

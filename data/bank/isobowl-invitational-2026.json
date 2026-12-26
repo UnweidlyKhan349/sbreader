@@ -1,5 +1,5 @@
 [
-{"rl":"Round Robin 1","r":1,"u":"https://isobowl.com/premier/tournaments/isobowl-invitational-tournament?round=1","q":[
+{"rl":"Round Robin 1","r":1,"u":"https://isobowl.com/premier/tournaments/isobowl-invitational-tournament/packets/1/print","q":[
 {"i":127322,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"As a method of speciation, Eastern and Western Meadowlarks have become unable to mate with one another due to differences in mating calls despite biological compatibility. What type of reproductive barrier does this represent?","a":{"t":"Behavioral Isolation","l":"Z"},"c":{"W":"Temporal Isolation","X":"Hybrid Sterility","Y":"Mechanical Isolation","Z":"Behavioral Isolation"}},
 {"i":127323,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"Jacob captures 14 robins from a forest and marks them with a small metal band. After a while, he returns and captures 20 robins, 5 of which have a metal band. To the nearest robin, what is the best estimate of the robin population?","a":{"t":"56"}},
 {"i":127324,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"A decomposition reaction is experimentally determined to follow third order kinetics. The half life of this reaction is proportional to the initial concentration raised to what power?","a":{"t":"-2"}},

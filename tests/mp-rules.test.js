@@ -59,7 +59,8 @@ test('settings are limited to known values and clamped', () => {
   assert.deepStrictEqual(m.visuals, []);
   assert.deepStrictEqual(m.tournaments, [meta.tournaments[0].slug]);
   assert.deepStrictEqual(m.roundRange, [1, Math.max(...meta.rounds)]);
-  assert.strictEqual(m.includeUnlabeled, true);
+  // (An older copy of the page still sends this one; the round range decides.)
+  assert.ok(!('includeUnlabeled' in m));
   // Reading speed is QB Reader's 0-100, 50 by default.
   assert.strictEqual(m.rate, 100);
   assert.strictEqual(cleanHostMessage({ type: 'updateSettings', rate: -5 }, meta).rate, 0);

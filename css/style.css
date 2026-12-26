@@ -219,12 +219,16 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 /* Hovering over the label or the caret outlines that button in the text
    colour (dark in Light, light grey in Night), as on QB Reader. */
 .dropdown-checklist > button { --bs-btn-hover-border-color: currentColor; }
+/* Pressed, open or focused with the keyboard, both are outlined (December 24, 2026; only the label was,
+   as on QB Reader). */
+.dropdown-checklist:has(> button:active) > button, .dropdown-checklist:has(> button:focus-visible) > button,
+.dropdown-checklist > button.show { border-color: currentColor; }
 .dropdown-checklist-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .checkbox-menu {
   background-color: #fff !important; color-scheme: light; max-height: min(60vh, 26rem); overflow-y: auto;
-  width: max-content; min-width: 100%; max-width: min(28rem, calc(100vw - 16px));
+  max-width: min(28rem, calc(100vw - 16px));
 }
-.dropdown-menu-end.dropdown-menu-start-fallback[data-bs-popper] { right: auto; left: 0; }
+/* (Its width, place and height once open: placeMenu in js/data.js.) */
 .checkbox-menu li label {
   display: block; padding: 3px 10px; clear: both; font-weight: normal; line-height: 1.42857143; color: #333;
   white-space: normal; margin: 0; transition: background-color .4s ease; cursor: pointer;
@@ -250,6 +254,9 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 [data-bs-theme=dark] .checkbox-menu-tools .btn-link { color: var(--bs-link-color); }
 [data-bs-theme=dark] .checkbox-menu-empty { color: #adb5bd; }
 
+/* "Clear stats" with nothing to clear: faded, as QB Reader's button. */
+#clearStats.disabled, #mpClearStats.disabled { color: var(--bs-secondary-color); opacity: .65; pointer-events: none; }
+
 /* ---------------- Filter toggles ---------------- */
 /* A .chip is a small outline button that fills in when it's on. Built by
    the page scripts. */
@@ -265,6 +272,19 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 }
 .chip:hover { border-color: var(--chip-color); color: var(--chip-color); }
 .chip:focus-visible { outline: 0; box-shadow: 0 0 0 .25rem rgba(var(--bs-primary-rgb), .25); }
+/* Database: the tournaments take only the width their label needs, so the
+   Years and Rounds sliders beside them get the rest (December 24, 2026; it
+   was a third of the row). */
+#tournamentFilterCell { min-height: 2.375rem; }
+@media (min-width: 992px) { #tournamentFilterCell { width: 16rem; } }
+/* On a phone, where the sliders sit one above the other, both labels are as
+   wide as the longer one, so the tracks line up. */
+@media (max-width: 575.98px) { #tournamentFilterCell ~ * #roundRangeLabel { min-width: 8.77rem; } }
+/* On a phone the result count takes two lines beside "Clear all filters", and
+   has room for both from the start, so the results don't move down when
+   "Loading…" becomes the count. */
+@media (max-width: 479.98px) { #resultCount { flex: 1 1 0; min-width: 0; min-height: 3rem; } }
+@media (max-width: 359.98px) { #resultCount { font-size: .875rem; } }
 /* The Database's subject boxes fill the left half in equal widths, three to
    a row (six in a row would wrap "Earth & Space"). */
 #subjectChips { display: grid; grid-template-columns: repeat(3, 1fr); gap: .375rem; }
@@ -273,19 +293,16 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
    the row, so the subjects go two to a row there. (Before November 25, 2026
    it wrapped onto two lines, making its row taller than the other.) */
 @media (max-width: 359.98px) { #subjectChips { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-/* The other filters fill the right half: a 2 x 2 grid of pairs, each chip
-   stretched to share its cell. One pair per row on phones, where two won't
-   fit. From 992 px (when they move beside the subjects) to 1199 px the chips
-   are a little smaller so two pairs still fit a row: one pair per row there
-   left an empty space under the subjects. */
-.filter-chip-groups { display: grid; grid-template-columns: 1fr; gap: .375rem 1rem; }
-@media (min-width: 576px) { .filter-chip-groups { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 992px) and (max-width: 1199.98px) {
-  .filter-chip-groups { column-gap: .5rem; }
-  .filter-chip-groups .chip { padding: .375rem .4rem; font-size: .9375rem; }
-}
-.filter-chip-groups .chip-row { flex-wrap: nowrap; }
-.filter-chip-groups .chip { flex: 1 1 0; justify-content: center; text-align: center; white-space: nowrap; }
+/* The four menus fill the right half, two by two, as tall as the subjects'
+   two rows. Between 768 and 991 px, where they go under the subjects, all four
+   fit one row. On a phone their sides are a little tighter, so "Multiple
+   Choice" isn't cut off; under 360 px two don't fit side by side at all.
+   They look the same while they wait to be wired. */
+.filter-selects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .375rem; }
+@media (min-width: 768px) and (max-width: 991.98px) { .filter-selects { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 399.98px) { .filter-selects .form-select { padding-left: .5rem; padding-right: 1.75rem; background-position: right .5rem center; } }
+@media (max-width: 359.98px) { .filter-selects { grid-template-columns: 1fr; } }
+.filter-selects .form-select:disabled { background-color: var(--bs-body-bg); color: var(--bs-body-color); opacity: 1; }
 .chip.active { background: var(--chip-color); border-color: var(--chip-color); color: #fff; }
 /* A box that's on keeps its colour on hover: only clicking changes it.
    (It darkened on hover until November 26, 2026.) */
@@ -350,7 +367,13 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
   background: #fff; border-radius: 8px; padding: 8px;
   box-shadow: var(--shadow);
 }
-.lightbox-close { position: absolute; top: 14px; right: 14px; }
+.lightbox-close { position: fixed; top: 14px; right: 14px; }
+/* On a phone or tablet the figure is already about as wide as the screen, so
+   one opened there is drawn larger than the screen (SBData.openLightbox sets
+   its width) and slides under your finger. */
+@media (max-width: 991.98px) { .lightbox { padding: 8px; } }
+.lightbox.zoomed { display: block; overflow: auto; overscroll-behavior: contain; }
+.lightbox.zoomed img { display: block; max-width: none; max-height: none; height: auto; margin: auto; }
 
 .filter-checkbox-label { font-size: 1rem; }
 
@@ -359,6 +382,14 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 
 .icon-btn { min-width: 2.25rem; padding-left: .5rem; padding-right: .5rem; }
 .btn.icon-btn.active { color: var(--warn); }
+
+/* A word too long for its line breaks instead of widening the page (December
+   25, 2026: one long word typed as an answer in Multiplayer made everyone's
+   page scroll sideways on a phone, and took the Buzz button off the screen).
+   In a card's rows, an answer line and a set's packet names "anywhere" also
+   lets the box itself get narrower than the word. */
+body { overflow-wrap: break-word; }
+.q-card-title, .q-card .a-text, .q-card .q-text, .q-card .choices, .ans-line, .room-history li, #questionLog > li, #setPage td, #frequency-list td { overflow-wrap: anywhere; }
 
 /* ---------------- Question cards (SBData.questionCard) ---------------- */
 .q-card .card-header { padding-top: .35rem; padding-bottom: .35rem; }
@@ -435,7 +466,8 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
    1, 2026 it was underlined throughout, squeezing the statline). */
 .statline-row { gap: 0 2rem; }
 .statline-row #statline { flex: 0 0 auto; white-space: nowrap; }
-.statline-row #questionMetadata, .statline-row #mpQuestionMetadata { flex: 1 1 0; min-width: 0; padding-left: 0 !important; text-wrap: balance; }
+.statline-row #questionMetadata { flex: 1 1 0; min-width: 0; padding-left: 0 !important; }
+#questionMetadata, #mpQuestionMetadata { text-wrap: balance; }
 #questionInfo, #mpQuestionInfo { font-weight: 700; color: var(--bs-body-color); }
 /* Once the question is done its source becomes the link to the packet:
    bold and underlined, in the body colour, as before December 1, 2026. */
@@ -578,6 +610,11 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
   background: var(--bs-primary); border: 0; cursor: pointer;
 }
 .round-range-label { margin-top: .25rem; }
+/* A slider's label keeps the width of its longest text, held open by a hidden
+   copy of it (in even-width digits, so none of them is wider): the track
+   beside it doesn't move as the numbers change. */
+[data-widest] { display: inline-grid; }
+[data-widest]::after { content: attr(data-widest); font-variant-numeric: tabular-nums; height: 0; overflow: hidden; visibility: hidden; }
 
 /* ---------------- Subject toggles (SBPlay.subjectButtons) ---------------- */
 /* Each subject is an outline toggle in its own colour, filled when it's on,
@@ -587,6 +624,7 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
    1260 px wide), slightly smaller text and padding keep "Earth & Space" on
    one line, so every box in the grid is the same height. */
 @container (max-width: 290px) { .btn-subject { padding-inline: .25rem; font-size: .9375rem; } }
+@container (max-width: 240px) { .btn-subject { padding-inline: .125rem; font-size: .8125rem; } }
 /* Subject toggles: QB Reader's category boxes (red outline, square corners). */
 .btn-subject {
   --bs-btn-disabled-color: var(--bs-danger); --bs-btn-disabled-border-color: var(--bs-danger);
@@ -620,6 +658,14 @@ select:disabled { cursor: default; }
 .ans-line.has-report { display: flex; align-items: baseline; gap: .5rem; }
 .ans-line.has-report > .ans-text { flex: 1 1 auto; min-width: 0; }
 .ans-line.has-report > .answer-report { flex: 0 0 auto; }
+/* On a phone a long answer takes the whole line and the links go under it,
+   still at the right; a short one keeps them beside it (December 24, 2026;
+   until then the links' column squeezed every long answer). */
+@media (max-width: 575.98px) {
+  .ans-line.has-report, .q-card-answer-row { flex-wrap: wrap; }
+  .ans-line.has-report { row-gap: 0; }
+  .ans-line.has-report > .answer-report { margin-left: auto; }
+}
 /* A finished question's star, at the right of its "TOSS-UP Physics …" line. */
 .history-card .q-text { margin-bottom: .25rem; }
 .history-card .choices { white-space: pre-wrap; }
@@ -698,8 +744,10 @@ html.mp-direct #lobbyScreen { display: none !important; }
       radial-gradient(farthest-side at 100% 50%, var(--scroll-shadow), transparent) right center / 1rem 100% no-repeat scroll;
   }
 }
-@media (max-width: 399.98px) { .stats-table { font-size: .8125rem; } }
-@media (max-width: 359.98px) { .stats-table { font-size: .75rem; } .stats-table > * > tr > :first-child { min-width: 4rem; } }
+@media (min-width: 576px) and (max-width: 639.98px) { .stats-table > :not(caption) > * > * { padding-inline: .35rem; } }
+@media (max-width: 429.98px) { .stats-table > :not(caption) > * > * { padding-inline: .125rem; } }
+@media (max-width: 399.98px) { .stats-table { font-size: .8125rem; } .stats-table > thead > * > * { font-size: .75rem; } }
+@media (max-width: 359.98px) { .stats-table { font-size: .75rem; } .stats-table > * > tr > :first-child { min-width: 4rem; } .stats-table > :not(caption) > * > * { padding-inline: .1rem; } .stats-table > thead > * > * { font-size: .6875rem; letter-spacing: -.02em; } }
 :root { --scroll-shadow: rgba(0, 0, 0, .35); }
 [data-bs-theme=dark] { --scroll-shadow: rgba(255, 255, 255, .3); }
 #form input[type=date] { color-scheme: light; }
@@ -716,12 +764,12 @@ html.mp-direct #lobbyScreen { display: none !important; }
 @media (max-width: 575.98px) {
   .statline-row { flex-direction: column; }
   .statline-row #questionMetadata { padding-left: 0 !important; text-align: left !important; }
+  #mpQuestionMetadata { margin-left: 0 !important; text-align: left !important; }
   .statline-row #statline { white-space: normal; }
 }
 /* Phones: the Set List leaves out its Type and packet-count columns (a
-   set's own page lists its packets), says "TUs" and "Bonuses" for "# of
-   Toss-ups" and "# of Bonuses", "HS"/"MS" for the level, and uses smaller
-   text with less padding, so it fits on screen instead of behind a sideways
+   set's own page lists its packets), says "HS"/"MS" for the difficulty, and
+   uses smaller text with less padding, so it fits on screen instead of behind a sideways
    scroll. */
 @media (max-width: 575.98px) {
   .set-list-table { font-size: .875rem; }
@@ -729,6 +777,11 @@ html.mp-direct #lobbyScreen { display: none !important; }
   .set-list-table th:nth-child(5), .set-list-table td:nth-child(5) { display: none; }
   .set-list-table > :not(caption) > * > * { padding: .5rem .3rem; }
 }
+/* Just above that, all seven columns fit with a little less padding. */
+@media (min-width: 576px) and (max-width: 679.98px) { .set-list-table > :not(caption) > * > * { padding-inline: .25rem; } }
+@media (min-width: 576px) and (max-width: 599.98px) { .set-list-table > :not(caption) > * > * { padding-inline: .125rem; } }
+@media (max-width: 399.98px) { .set-list-table > :not(caption) > * > * { padding-inline: .15rem; } }
+@media (max-width: 359.98px) { .set-list-table { font-size: .8125rem; } }
 
 /* ---------------- Night: readable text colours ----------------
    Bootstrap keeps its light-theme blue and grey for these in Night, which on

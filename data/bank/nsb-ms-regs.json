@@ -1,5 +1,5 @@
 [
-{"rl":"Set 14 · Round 1","r":1,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14?round=1","q":[
+{"rl":"Set 14 · Round 1","r":1,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14/packets/1/print","q":[
 {"i":72881,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What general series of reactions do cells use to convert the energy in sugar into ATP?","a":{"t":"RESPIRATION","ac":["CELLULAR RESPIRATION"]}},
 {"i":72882,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"What type of biome is characterized by sparse vegetation and less than 25 centimeters of rainfall a year?","a":{"t":"DESERT"}},
 {"i":85527,"s":"ess","f":"SA","qt":"tossup","n":2,"q":"What planet in our solar system has the furthest average distance from the Sun?","a":{"t":"NEPTUNE"}},
@@ -46,7 +46,7 @@
 {"i":72916,"s":"bio","f":"SA","qt":"bonus","n":22,"q":"Place the following three locations in chronological order that a breath of air will pass through during human inhalation: 1) Larynx; 2) Pharynx; 3) Bronchi.","a":{"t":"2, 1, 3"}},
 {"i":87515,"s":"energy","f":"MC","qt":"tossup","n":23,"q":"Which of the following is the shortest amount of time?","c":{"W":"5 microseconds","X":"1 nanosecond","Y":"2000 picoseconds","Z":"15 milliseconds"},"a":{"t":"1 nanosecond","l":"X"}},
 {"i":72917,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"How much power, in watts, is used by a laptop computer with a 12-volt battery and a current draw of 5 amps?","a":{"t":"60"}}]},
-{"rl":"Set 15 · Round 1","r":1,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15?round=1","q":[
+{"rl":"Set 15 · Round 1","r":1,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15/packets/1/print","q":[
 {"i":72615,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"Niels Bohr developed a model of the atom that explained why different elements burn in different colors. In this model, the light emitted by burning is due to changes in what subatomic particle?","a":{"t":"ELECTRON","ax":["e-"]}},
 {"i":72616,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Identify all of the following three properties of matter that are extensive: 1) Mass; 2) Volume; 3) Density.","a":{"t":"1 and 2"}},
 {"i":72617,"s":"ess","f":"MC","qt":"tossup","n":2,"q":"Which of the following minerals will be a source of phosphate to the environment when it is weathered?","a":{"t":"Apatite","l":"X"},"c":{"W":"Quartz","X":"Apatite","Y":"Gypsum","Z":"Pyrite"}},
@@ -77,7 +77,7 @@
 {"i":72638,"s":"bio","f":"SA","qt":"bonus","n":14,"q":"What is the general term for viruses that infect prokaryotes?","a":{"t":"BACTERIOPHAGES","ac":["PHAGES"]}},
 {"i":87717,"s":"math","f":"SA","qt":"tossup","n":15,"q":"What is the slope of a line perpendicular to the line with equation 9x + 4y = 36?","a":{"t":"4/9"}},
 {"i":72639,"s":"math","f":"SA","qt":"bonus","n":15,"q":"What is the volume of a circular cone formed by rotating a right triangular region with legs of length 13 and 9 about its longer leg?","a":{"t":"351π"}}]},
-{"rl":"Set 16 · Round 1","r":1,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-16?round=1","q":[
+{"rl":"Set 16 · Round 1","r":1,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-16/packets/1/print","q":[
 {"i":72379,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"What part of the mammalian female reproductive tract is responsible for making gametes?","a":{"t":"Ovary","l":"W"},"c":{"W":"Ovary","X":"Oviduct","Y":"Uterine horn","Z":"Uterine body"}},
 {"i":72380,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"What enzyme is responsible for transcribing DNA to RNA in bacteria?","a":{"t":"RNA POLYMERASE","ac":["RNAP"],"ax":["RNA pol","DNA-dependent RNA polymerase"],"rj":["RNA polymerase II"]}},
 {"i":72381,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"Consider a graph with the mass of a sample on the y-axis and the sample volume on the x-axis. Which of the following substances would have the steepest slope on this graph?","a":{"t":"Rain","l":"Y"},"c":{"W":"Snow","X":"Ice","Y":"Rain","Z":"Steam"}},
@@ -114,7 +114,7 @@
 {"i":85689,"s":"math","f":"SA","qt":"bonus","n":17,"q":"What is the y-intercept of the line perpendicular to the line with equation y = 3x – 4 and intersecting it at the point (2, 2)?","a":{"t":"2 2/3","ac":["8/3","(0, 8/3)","(0, 2 2/3)"]}},
 {"i":72410,"s":"phys","f":"MC","qt":"tossup","n":18,"q":"Which of the following materials is an electric conductor?","a":{"t":"Steel","l":"Z"},"c":{"W":"Ceramic","X":"Quartz","Y":"Plastic","Z":"Steel"}},
 {"i":72411,"s":"phys","f":"SA","qt":"bonus","n":18,"q":"A car is traveling forwards at 20 meters per second when it begins accelerating forwards at 2.5 meters per second squared. In meters per second, what will its speed be after 15 seconds?","a":{"t":"57.5","ac":["57 1/2","115/2"]}}]},
-{"rl":"Set 14 · Round 2","r":2,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14?round=2","q":[
+{"rl":"Set 14 · Round 2","r":2,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14/packets/2/print","q":[
 {"i":72918,"s":"ess","f":"SA","qt":"tossup","n":1,"q":"What type of volcano is typically broad with shallow slopes and produces effusive eruptions?","a":{"t":"SHIELD"}},
 {"i":72919,"s":"ess","f":"MC","qt":"bonus","n":1,"q":"You find a coarse-grained igneous rock that contains a mixture of feldspar, pyroxene, and hornblende. Which of the following best describes this rock?","a":{"t":"Mafic and intrusive","l":"X"},"c":{"W":"Mafic and extrusive","X":"Mafic and intrusive","Y":"Felsic and extrusive","Z":"Felsic and intrusive"}},
 {"i":72920,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"What is the term for a region of DNA that encodes all of the information for a specific protein?","a":{"t":"GENE"}},
@@ -161,7 +161,7 @@
 {"i":72953,"s":"phys","f":"MC","qt":"bonus","n":22,"q":"Which of the following best describes the magnetic field lines around a current-carrying wire?","a":{"t":"Rings encircling about the core of the wire","l":"W"},"c":{"W":"Rings encircling about the core of the wire","X":"Radial lines pointing outward from the wire","Y":"Radial lines pointing inward toward the wire","Z":"Loops connecting the top of the wire to the bottom of the wire"}},
 {"i":72954,"s":"math","f":"SA","qt":"tossup","n":23,"q":"Rachel is 5 feet 3 inches tall. Her friend Andy is 70 inches tall. In inches, how much taller is Andy than Rachel?","a":{"t":"7"}},
 {"i":72955,"s":"math","f":"SA","qt":"bonus","n":23,"q":"For positive integer values of n, identify all of the following four expressions for the nth term of a sequence that result in a geometric sequence: 1) n; 2) n^2; 3) (-3)^n; 4) 2^n.","a":{"t":"3, 4"}}]},
-{"rl":"Set 15 · Round 2","r":2,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15?round=2","q":[
+{"rl":"Set 15 · Round 2","r":2,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15/packets/2/print","q":[
 {"i":72640,"s":"ess","f":"MC","qt":"tossup","n":1,"q":"The sedimentary layers of sandstones, shales, and limestones that make up the Grand Canyon and vast regions of the southwest United States were primarily deposited by which of the following?","a":{"t":"A shallow ocean","l":"W"},"c":{"W":"A shallow ocean","X":"Wind","Y":"Receding glaciers","Z":"Freshwater streams"}},
 {"i":72641,"s":"ess","f":"MC","qt":"bonus","n":1,"q":"What is the name of the type of concordant igneous intrusion that splits apart two strata, pushing the overlying strata upwards in a dome-like structure, but has a generally horizontal base?","a":{"t":"Laccolith","l":"Y"},"c":{"W":"Dike","X":"Sill","Y":"Laccolith","Z":"Batholith"}},
 {"i":72642,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"Scientists at Lawrence Berkeley National Lab are studying Neurospora. What kingdom is this organism classified under?","a":{"t":"FUNGI","ac":["FUNGUS"]}},
@@ -192,7 +192,7 @@
 {"i":72663,"s":"math","f":"SA","qt":"bonus","n":14,"q":"Three blue marbles, 3 green marbles, and 5 red marbles are in a jar. Two marbles are selected without replacement. What is the probability that the two marbles are the same color?","a":{"t":"16/55"}},
 {"i":72664,"s":"phys","f":"SA","qt":"tossup","n":15,"q":"In newtons with one significant figure, what is the magnitude of the gravitational force that a 30-kilogram child exerts on Earth while standing on its surface?","a":{"t":"300","ax":["3 x 10^2","3e2"]}},
 {"i":85376,"s":"chem","f":"SA","qt":"bonus","n":15,"q":"How many double bonds are present in one molecule of butyl-amine?","a":{"t":"0","ac":["none"],"ax":["no double bonds"]}}]},
-{"rl":"Set 16 · Round 2","r":2,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-16?round=2","q":[
+{"rl":"Set 16 · Round 2","r":2,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-16/packets/2/print","q":[
 {"i":72412,"s":"math","f":"SA","qt":"tossup","n":1,"q":"What is the coefficient of x^2 in the expansion of (5x-6)^2?","a":{"t":"25"}},
 {"i":72413,"s":"math","f":"SA","qt":"bonus","n":1,"q":"What is the volume of a right rectangular prism, or box, with dimensions 3 by 9 by 19?","a":{"t":"513"}},
 {"i":87695,"s":"phys","f":"MC","qt":"tossup","n":2,"q":"Which of the following modes of heat transfer is responsible for the heating of Earth’s surface by the sun?","c":{"W":"Radiation","X":"Evaporation","Y":"Conduction","Z":"Convection"},"a":{"t":"Radiation","l":"W"}},
@@ -229,7 +229,7 @@
 {"i":85695,"s":"ess","f":"MC","qt":"bonus","n":17,"q":"Mars’s seasonal polar ice caps are primarily composed of what molecule?","a":{"t":"Carbon dioxide","l":"X"},"c":{"W":"Carbon monoxide","X":"Carbon dioxide","Y":"Methane","Z":"Water"}},
 {"i":72439,"s":"ess","f":"MC","qt":"tossup","n":18,"q":"Brookhaven National Lab scientists are studying how sunlight can cause trace gases in the atmosphere to form aerosol particles, which can then seed the formation of clouds. What is the term for these particles?","a":{"t":"Condensation nuclei","l":"X"},"c":{"W":"Fusion nuclei","X":"Condensation nuclei","Y":"Liquid crystal seeds","Z":"Soot"}},
 {"i":72440,"s":"ess","f":"MC","qt":"bonus","n":18,"q":"Argonne National Lab researchers are studying the release of carbon dioxide from the largest permafrost region found at temperate latitudes. Which of the following locations are they studying?","a":{"t":"Tibetan Plateau","l":"X"},"c":{"W":"Appalachian Mountains","X":"Tibetan Plateau","Y":"Great Plains","Z":"Sahara Desert"}}]},
-{"rl":"Set 14 · Round 3","r":3,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14?round=3","q":[
+{"rl":"Set 14 · Round 3","r":3,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14/packets/3/print","q":[
 {"i":72956,"s":"math","f":"SA","qt":"tossup","n":1,"q":"Evaluate the following expression: 8 + 3 × 4","a":{"t":"20"}},
 {"i":85539,"s":"math","f":"SA","qt":"bonus","n":1,"q":"What are the mean and median, respectively, of the following list of six numbers: 9, 8, 2, 8, 5, 4?","a":{"t":"6; 6.5","ac":["6 AND 13/2"]}},
 {"i":72957,"s":"ess","f":"MC","qt":"tossup","n":2,"q":"Which of the following organic sedimentary rocks is the most chemically similar to the detrital plant matter from which it forms?","a":{"t":"Peat","l":"Z"},"c":{"W":"Anthracite","X":"Lignite","Y":"Bituminous","Z":"Peat"}},
@@ -275,7 +275,7 @@
 {"i":87730,"s":"math","f":"SA","qt":"bonus","n":22,"q":"Solve the following equation for x over the negative real numbers: x^4 - 4x^2 - 21 = 0.","a":{"t":"-√7"}},
 {"i":72993,"s":"phys","f":"SA","qt":"tossup","n":23,"q":"You are running on a flat road at a constant speed of 2 meters per second while holding onto a water bottle with mass 700 grams. In joules, how much work do you exert on the water bottle in the course of 1 minute?","a":{"t":"0"}},
 {"i":85541,"s":"chem","f":"SA","qt":"bonus","n":23,"q":"What is the empirical formula for hydrogen peroxide?","a":{"t":"HO","ac":["OH"]}}]},
-{"rl":"Set 15 · Round 3","r":3,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15?round=3","q":[
+{"rl":"Set 15 · Round 3","r":3,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15/packets/3/print","q":[
 {"i":72665,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"Researchers at Brookhaven National Lab are working with Cu-H mordenite catalysts to oxidize what molecule that is present in natural gas into methyl alcohol?","a":{"t":"METHANE"}},
 {"i":85514,"s":"chem","f":"SA","qt":"bonus","n":1,"q":"Scientists at Pacific Northwest National Lab are developing sodium-ion batteries. What element is the anode in this battery made of?","a":{"t":"CARBON","ax":["hard carbon"]}},
 {"i":72666,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"What is the general term for hypersensitivity reactions of the immune system towards harmless environmental stimuli?","a":{"t":"ALLERGY","ac":["ALLERGIES"]}},
@@ -306,7 +306,7 @@
 {"i":72687,"s":"chem","f":"SA","qt":"bonus","n":14,"q":"What is the term for a substance that speeds up a chemical reaction without being consumed?","a":{"t":"CATALYST"}},
 {"i":72688,"s":"ess","f":"SA","qt":"tossup","n":15,"q":"Sulfuric acid clouds are a prominent component of what planet?","a":{"t":"VENUS"}},
 {"i":72689,"s":"ess","f":"SA","qt":"bonus","n":15,"q":"When a supergiant star undergoes a supernova, what is the predominant element present in its core?","a":{"t":"IRON","ax":["iron-56"]}}]},
-{"rl":"Set 16 · Round 3","r":3,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-16?round=3","q":[
+{"rl":"Set 16 · Round 3","r":3,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-16/packets/3/print","q":[
 {"i":72441,"s":"ess","f":"MC","qt":"tossup","n":1,"q":"What is the name of the point directly overhead for an observer viewing the night sky?","a":{"t":"Zenith","l":"W"},"c":{"W":"Zenith","X":"Nadir","Y":"Horizon","Z":"Ecliptic"}},
 {"i":72442,"s":"ess","f":"SA","qt":"bonus","n":1,"q":"Identify all of the following three planets that have rings: 1) Jupiter 2) Neptune 3) Uranus","a":{"t":"1 and 2 and 3"}},
 {"i":85696,"s":"phys","f":"SA","qt":"tossup","n":2,"q":"Scientists at SLAC National Accelerator Laboratory are studying particles called tetraquarks. How many constituent quarks are in a tetraquark?","a":{"t":"4"}},
@@ -343,7 +343,7 @@
 {"i":72465,"s":"bio","f":"SA","qt":"bonus","n":17,"q":"The chordae tendineae, which are colloquially known as the heartstrings, attach what set of structures within the heart to the heart wall?","a":{"t":"VALVES","ac":["ATRIOVENTRICULAR VALVES"]}},
 {"i":72466,"s":"chem","f":"MC","qt":"tossup","n":18,"q":"Which of the following elements is NOT a metalloid?","a":{"t":"Carbon","l":"Y"},"c":{"W":"Silicon","X":"Germanium","Y":"Carbon","Z":"Tellurium"}},
 {"i":72467,"s":"chem","f":"MC","qt":"bonus","n":18,"q":"You dip a piece of pH paper into a one-molar solution of hydrochloric acid. What color does it turn?","a":{"t":"Red","l":"Y"},"c":{"W":"Yellow","X":"Indigo","Y":"Red","Z":"Green"}}]},
-{"rl":"Set 14 · Round 4","r":4,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14?round=4","q":[
+{"rl":"Set 14 · Round 4","r":4,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14/packets/4/print","q":[
 {"i":72994,"s":"ess","f":"SA","qt":"tossup","n":1,"q":"What is the term for a rock fragment that originated from an asteroid or planetesimal, passed through Earth's atmosphere, and landed on the surface?","a":{"t":"METEORITE","rj":["METEOR OR METEOROID"]}},
 {"i":72995,"s":"ess","f":"MC","qt":"bonus","n":1,"q":"Which of the following values is closest to the mass, in solar masses, that a star must have in order to burn silicon?","a":{"t":"10","l":"Z"},"c":{"W":"0.1","X":"1","Y":"3","Z":"10"}},
 {"i":72996,"s":"phys","f":"MC","qt":"tossup","n":2,"q":"Researchers at Lawrence Livermore National Lab are working to develop new reflective optics for use with X-ray imaging. Which of the following wavelengths would be considered X-ray?","a":{"t":"4 nanometers","l":"Z"},"c":{"W":"4 micrometers","X":"400 nanometers","Y":"40 nanometers","Z":"4 nanometers"}},
@@ -390,7 +390,7 @@
 {"i":73033,"s":"math","f":"SA","qt":"bonus","n":22,"q":"Two triangles are similar with scale factor 3/4. If the area of the smaller triangle is 288, what is the area of the larger triangle?","a":{"t":"512"}},
 {"i":73034,"s":"phys","f":"SA","qt":"tossup","n":23,"q":"In hertz to one significant figure, a sound wave in air with a wavelength of half a meter would have what frequency?","a":{"t":"700","ax":["7 x 10^2","7e2"]}},
 {"i":73035,"s":"chem","f":"SA","qt":"bonus","n":23,"q":"What molecule is the solute in vinegar?","a":{"t":"ACETIC ACID","ac":["ACETATE","CH3COOH","C2H4O2"],"ax":["ethanoic acid","HC2H3O2"]}}]},
-{"rl":"Set 15 · Round 4","r":4,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15?round=4","q":[
+{"rl":"Set 15 · Round 4","r":4,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15/packets/4/print","q":[
 {"i":72690,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Which of the following nitrogenous bases is the most structurally similar to guanine?","a":{"t":"Adenine","l":"Y"},"c":{"W":"Thymine","X":"Uracil","Y":"Adenine","Z":"Cytosine"}},
 {"i":72691,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Which of the following is an example of a protist?","a":{"t":"Kelp","l":"Z"},"c":{"W":"Cyanobacterium","X":"Mosquito","Y":"Mushroom","Z":"Kelp"}},
 {"i":72692,"s":"math","f":"SA","qt":"tossup","n":2,"q":"If the intercepts of a line are (8, 0) and (0, –8), what is the slope-intercept equation of the line?","a":{"t":"y=x-8"}},
@@ -421,7 +421,7 @@
 {"i":72712,"s":"ess","f":"MC","qt":"bonus","n":14,"q":"Which of the following minerals, when examined at a molecular level, would appear to be a stack of loosely interacting sheets?","a":{"t":"Muscovite","l":"W"},"c":{"W":"Muscovite","X":"Augite","Y":"Olivine","Z":"Quartz"}},
 {"i":72713,"s":"chem","f":"SA","qt":"tossup","n":15,"q":"Brookhaven National Lab researchers are working on a reactor that can reduce a notable greenhouse gas into compounds such as formic acid, ethanol, and acetic acid. Which greenhouse gas are they attempting to reduce?","a":{"t":"CARBON DIOXIDE","ac":["CO2"],"ax":["atmospheric carbon dioxide"]}},
 {"i":72714,"s":"chem","f":"SA","qt":"bonus","n":15,"q":"Identify all of the following four statements that are true of graphene: 1) It is an excellent electrical conductor; 2) It is an excellent heat conductor; 3) It contains silicon atoms; 4) It contains carbon atoms.","a":{"t":"1 and 2 and 4"}}]},
-{"rl":"Set 16 · Round 4","r":4,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-16?round=4","q":[
+{"rl":"Set 16 · Round 4","r":4,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-16/packets/4/print","q":[
 {"i":72468,"s":"phys","f":"SA","qt":"tossup","n":1,"q":"What phenomenon results in sound waves bending away from the hot ground on a warm day?","a":{"t":"REFRACTION"}},
 {"i":72469,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"A container full of water to the brim weighs 25 pounds. If an 8-pound block of balsa wood is added to the container, and the water that spills out is removed, what will the final weight of the container-water-wood system be?","a":{"t":"25"}},
 {"i":72470,"s":"bio","f":"MC","qt":"tossup","n":2,"q":"Which of the following is most likely to be true of a sessile animal?","a":{"t":"It is a filter feeder","l":"Y"},"c":{"W":"It moves very rapidly","X":"It reproduces asexually","Y":"It is a filter feeder","Z":"It is highly cephalized"}},
@@ -458,7 +458,7 @@
 {"i":72497,"s":"chem","f":"SA","qt":"bonus","n":17,"q":"Scientists at Pacific Northwest National Lab are utilizing nanoparticles with a magnetite core that could be used to extract valuable elements from wastewater. Given that the iron in magnetite has an average oxidation state of +2 and 2/3, what is the empirical formula of magnetite?","a":{"t":"Fe3O4"}},
 {"i":85705,"s":"math","f":"SA","qt":"tossup","n":18,"q":"A 10-by-20 rectangular wall is tiled with 200 unit square tiles. If the topmost row and the leftmost column are removed, how many of the original tiles remain?","a":{"t":"171"}},
 {"i":72498,"s":"math","f":"SA","qt":"bonus","n":18,"q":"Find the degree measure of the larger of two supplementary angles if one is 8 degrees less than 3 times the other.","a":{"t":"133"}}]},
-{"rl":"Set 14 · Round 5","r":5,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14?round=5","q":[
+{"rl":"Set 14 · Round 5","r":5,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14/packets/5/print","q":[
 {"i":73036,"s":"phys","f":"SA","qt":"tossup","n":1,"q":"Researchers at Thomas Jefferson National Accelerator Facility are using an electron beam to study the internal structure of protons. What particles, which come in six flavors, are found within protons?","a":{"t":"QUARKS"}},
 {"i":73037,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Scientists at Lawrence Berkeley National Lab are using molecules such as fluorescein isothiocyanate for experiments that depend on the emission of light. What technique are they performing with this molecule?","a":{"t":"Fluorescence microscopy","l":"Y"},"c":{"W":"Electron microscopy","X":"Mass spectrometry","Y":"Fluorescence microscopy","Z":"NMR spectroscopy"}},
 {"i":73038,"s":"ess","f":"SA","qt":"tossup","n":2,"q":"Detrital, organic, and chemical are terms used to refer to the origins of what general type of rock?","a":{"t":"SEDIMENTARY"}},
@@ -505,7 +505,7 @@
 {"i":73071,"s":"math","f":"SA","qt":"bonus","n":22,"q":"A rhombus has diagonals of length 13 and 22. What is its area?","a":{"t":"143"}},
 {"i":73072,"s":"energy","f":"SA","qt":"tossup","n":23,"q":"What is the term for a device that converts radiant energy directly into electrical energy?","a":{"t":"PHOTOVOLTAIC","ac":["PV"],"ax":["photovoltaic cell","solar cell"]}},
 {"i":85546,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"What solid-state electrical component only allows current to flow in one direction?","a":{"t":"DIODE","ax":["semiconductor diode"]}}]},
-{"rl":"Set 15 · Round 5","r":5,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15?round=5","q":[
+{"rl":"Set 15 · Round 5","r":5,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15/packets/5/print","q":[
 {"i":72715,"s":"ess","f":"SA","qt":"tossup","n":1,"q":"The Gaia spacecraft is measuring the positions of Milky Way stars by measuring the apparent shift in stars against a distant background. What is the term for this method?","a":{"t":"PARALLAX","ax":["stellar parallax","trigonometric parallax","annual parallax"]}},
 {"i":72716,"s":"ess","f":"SA","qt":"bonus","n":1,"q":"Rank the following three objects in our solar system by increasing average density: 1) Saturn; 2) Pluto; 3) Halley’s Comet.","a":{"t":"3, 1, 2"}},
 {"i":72717,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"Researchers at Argonne National Lab are studying the protein Nsp15, which is found in the viruses that cause SARS, MERS, and COVID-19. What subfamily are these viruses part of?","a":{"t":"CORONAVIRUS","ac":["ORTHOCORONAVIRINAE"],"ax":["Coronaviridae"]}},
@@ -536,7 +536,7 @@
 {"i":72739,"s":"math","f":"SA","qt":"bonus","n":14,"q":"According to Descartes' rule of signs, what are the possible numbers of negative real zeroes the polynomial x^5 + 3x^4 - 3x^3 - 2x^2 + 7x - 12 may have?","a":{"t":"2; 0"}},
 {"i":72740,"s":"phys","f":"SA","qt":"tossup","n":15,"q":"For an incandescent lightbulb, if the temperature of the coil were doubled, by what value would the peak frequency of emission be multiplied?","a":{"t":"2"}},
 {"i":72741,"s":"phys","f":"SA","qt":"bonus","n":15,"q":"A certain engine operates from a hot reservoir with a temperature of 500 kelvins and a cold sink with a temperature of 300 kelvins. As a percentage, what is the Carnot efficiency of this engine?","a":{"t":"40","ac":["40%","40 PERCENT"]}}]},
-{"rl":"Set 16 · Round 5","r":5,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-16?round=5","q":[
+{"rl":"Set 16 · Round 5","r":5,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-16/packets/5/print","q":[
 {"i":85706,"s":"math","f":"SA","qt":"tossup","n":1,"q":"What is the determinant of the 2-by-2 matrix with first row 3, 10 and second row 2, 5?","a":{"t":"–5"}},
 {"i":72499,"s":"math","f":"SA","qt":"bonus","n":1,"q":"A four-person bowling team’s average score for one game is 178. If the scores for three of the players are 126, 167, and 195, what was the score of the fourth player?","a":{"t":"224"}},
 {"i":72500,"s":"phys","f":"MC","qt":"tossup","n":2,"q":"Given that middle C is 261.63 hertz, then, in hertz, what is the frequency of the next overtone of C?","a":{"t":"523.26","l":"X"},"c":{"W":"130.31","X":"523.26","Y":"1046.5","Z":"2093.0"}},
@@ -573,7 +573,7 @@
 {"i":72522,"s":"ess","f":"SA","qt":"bonus","n":17,"q":"Venus has the highest albedo of any planet largely due to the presence of what atmospheric component?","a":{"t":"SULFURIC ACID","ac":["H2SO4"],"ax":["sulphuric acid","sulfuric acid clouds"]}},
 {"i":72523,"s":"phys","f":"MC","qt":"tossup","n":18,"q":"Scientists at Brookhaven National Lab are studying particles called neutral pions. Which of the following best explains why they are called neutral?","a":{"t":"They have no net electric charge","l":"Z"},"c":{"W":"They do not interact with other particles","X":"They have zero mass","Y":"They form from the decay of neutrons","Z":"They have no net electric charge"}},
 {"i":72524,"s":"chem","f":"SA","qt":"bonus","n":18,"q":"Scientists at Brookhaven National Lab are researching metallic catalysts that accelerate the water-gas shift reaction. What nickel-group metal, which has the lowest reactivity on the reactivity series, is the catalyst they are studying?","a":{"t":"PLATINUM"}}]},
-{"rl":"Set 14 · Round 6","r":6,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14?round=6","q":[
+{"rl":"Set 14 · Round 6","r":6,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14/packets/6/print","q":[
 {"i":73073,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"Scientists at Lawrence Berkeley National Lab are studying the oxygen-evolving complex in photosystem II. In eukaryotes, this complex is located in what organelle?","a":{"t":"CHLOROPLAST"}},
 {"i":73074,"s":"ess","f":"SA","qt":"bonus","n":1,"q":"Scientists at Princeton Plasma Physics Lab are using 3D modeling to predict the behavior of Ganymede’s magnetic field. Ganymede is a satellite of what planet?","a":{"t":"JUPITER"}},
 {"i":73075,"s":"phys","f":"SA","qt":"tossup","n":2,"q":"The energy carried by a sound wave most directly depends on what physical property of that wave?","a":{"t":"AMPLITUDE"}},
@@ -620,7 +620,7 @@
 {"i":73110,"s":"bio","f":"SA","qt":"bonus","n":22,"q":"Identify all of the following three organs that are part of the lymphatic system: 1) Tonsils; 2) Spleen; 3) Bladder.","a":{"t":"1 and 2"}},
 {"i":87742,"s":"math","f":"SA","qt":"tossup","n":23,"q":"If the perimeter of a triangle is 51, and the lengths of two of its sides are 17 and 19, what is the length of its third side?","a":{"t":"15"}},
 {"i":73111,"s":"math","f":"SA","qt":"bonus","n":23,"q":"Given the right triangle with legs of length 5 and 6 and angle A opposite the side of length 5, what is tangent A + cotangent A?","a":{"t":"61/30","ac":["2 1/30"]}}]},
-{"rl":"Set 15 · Round 6","r":6,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15?round=6","q":[
+{"rl":"Set 15 · Round 6","r":6,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15/packets/6/print","q":[
 {"i":72742,"s":"ess","f":"SA","qt":"tossup","n":1,"q":"Scientists at Fermi National Accelerator Lab are studying what substance that is thought to be the reason that the expansion of the universe is accelerating?","a":{"t":"DARK ENERGY","rj":["DARK MATTER"]}},
 {"i":72743,"s":"phys","f":"MC","qt":"bonus","n":1,"q":"Scientists supported by the Department of Energy are studying matter whose properties can be described using the Dirac equation. In that sense, this matter is similar to which of the following elementary particles?","a":{"t":"Up quark","l":"X"},"c":{"W":"Photon","X":"Up quark","Y":"Gluon","Z":"W boson"}},
 {"i":72744,"s":"bio","f":"MC","qt":"tossup","n":2,"q":"Root nodules are commonly found in legumes. Which of the following types of plants is an example of a legume?","a":{"t":"Soybean","l":"Z"},"c":{"W":"Pineapple","X":"Tomato","Y":"Maple","Z":"Soybean"}},
@@ -651,7 +651,7 @@
 {"i":72769,"s":"phys","f":"SA","qt":"bonus","n":14,"q":"Identify all of the following three waves that are transverse waves: 1) Light; 2) P waves generated by earthquakes; 3) Sound.","a":{"t":"1 only"}},
 {"i":72770,"s":"ess","f":"MC","qt":"tossup","n":15,"q":"What type of ocean wave has a typical period of approximately one hundredth of a second?","a":{"t":"Capillary wave","l":"Y"},"c":{"W":"Tsunami","X":"Tide","Y":"Capillary wave","Z":"Seiche"}},
 {"i":72771,"s":"ess","f":"SA","qt":"bonus","n":15,"q":"Swelling soils increase in volume when they are wet due to the presence of what group of minerals?","a":{"t":"CLAYS","ax":["clay minerals"]}}]},
-{"rl":"Set 16 · Round 6","r":6,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-16?round=6","q":[
+{"rl":"Set 16 · Round 6","r":6,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-16/packets/6/print","q":[
 {"i":72525,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"Scientists at Oak Ridge National Lab are researching methods to program bacteria to convert citric acid into itaconic acid, which involves the loss of a carboxyl group. What gas is produced as a byproduct of this reaction?","a":{"t":"CARBON DIOXIDE","ac":["CO2"],"ax":["atmospheric carbon dioxide"]}},
 {"i":72526,"s":"chem","f":"SA","qt":"bonus","n":1,"q":"Scientists at Argonne National Lab are using density functional theory to model the properties of hafnia, also known as hafnium dioxide. Identify all of the following three properties that this compound is expected to have: 1) Low melting point; 2) High electrical conductivity; 3) Chemically inert","a":{"t":"3 only"}},
 {"i":72527,"s":"math","f":"SA","qt":"tossup","n":2,"q":"Identify a linear factor of x^2 + 4x - 96.","a":{"t":"x + 12","ac":["x - 8"]}},
@@ -688,7 +688,7 @@
 {"i":85718,"s":"chem","f":"SA","qt":"bonus","n":17,"q":"What is the complete electron configuration for neutral boron?","a":{"t":"1s^(2)2s^(2)2p^(1)","ac":["1s^2 2s^2 2p^1"]}},
 {"i":72551,"s":"ess","f":"SA","qt":"tossup","n":18,"q":"What is the process in Earth's mantle in which hot rock rises and cool rock sinks, driving circulation of fluid material similar to the flow of water in a heated pot?","a":{"t":"CONVECTION","ax":["mantle convection","convection currents"]}},
 {"i":72552,"s":"ess","f":"MC","qt":"bonus","n":18,"q":"In which of the following types of rocks would you be most likely to find a fossil?","a":{"t":"Shale","l":"W"},"c":{"W":"Shale","X":"Basalt","Y":"Andesite","Z":"Gneiss"}}]},
-{"rl":"Set 14 · Round 7","r":7,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14?round=7","q":[
+{"rl":"Set 14 · Round 7","r":7,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14/packets/7/print","q":[
 {"i":73112,"s":"phys","f":"SA","qt":"tossup","n":1,"q":"Scientists at Brookhaven National Lab are studying hadrons that are made of a quark and an antiquark. What is the term for these hadrons?","a":{"t":"MESONS"}},
 {"i":73113,"s":"chem","f":"SA","qt":"bonus","n":1,"q":"Scientists at Oak Ridge National Lab are using neutron spallation to study the structure of chocolate, which contains theobromine, also known as xantheose. Identify all of the following three elements that are in theobromine: 1) Nitrogen; 2) Carbon; 3) Bromine.","a":{"t":"1 and 2"}},
 {"i":73114,"s":"ess","f":"SA","qt":"tossup","n":2,"q":"Carl Seyfert is known for identifying six objects with unusually bright nuclei. What are these objects?","a":{"t":"GALAXIES"}},
@@ -734,7 +734,7 @@
 {"i":73152,"s":"bio","f":"SA","qt":"bonus","n":22,"q":"One of the products of photosynthesis is glucose. From what reactant do the carbon atoms of this glucose originate?","a":{"t":"CARBON DIOXIDE","ac":["CO2"],"ax":["carbon dioxide gas","atmospheric carbon dioxide"]}},
 {"i":85551,"s":"phys","f":"SA","qt":"tossup","n":23,"q":"The pitch of a sound wave most directly corresponds to what physical property of the sound wave?","a":{"t":"FREQUENCY"}},
 {"i":73153,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"What is the name given to the sum of the numbers of protons and neutrons for a given nuclide?","a":{"t":"MASS NUMBER","ac":["NUCLEON NUMBER"],"ax":["atomic mass number"],"rj":["ATOMIC MASS"]}}]},
-{"rl":"Set 15 · Round 7","r":7,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15?round=7","q":[
+{"rl":"Set 15 · Round 7","r":7,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15/packets/7/print","q":[
 {"i":72772,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"Microtubules, microfilaments, and intermediate filaments together form what network of support structures for the cell?","a":{"t":"CYTOSKELETON"}},
 {"i":72773,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Within a given codon, which of the following mutations would have the highest likelihood of being a synonymous alteration within the resulting amino acid?","a":{"t":"Substitution of a base in the third position","l":"W"},"c":{"W":"Substitution of a base in the third position","X":"Deletion of a base in the third position","Y":"Substitution of a base in the first position","Z":"Deletion of a base in the first position"}},
 {"i":72774,"s":"math","f":"MC","qt":"tossup","n":2,"q":"Which of the following is a negation of the statement “A is a subset of B”?","a":{"t":"Some elements of A are not in B","l":"Z"},"c":{"W":"B is a subset of A","X":"All elements of A are in B","Y":"No elements of A are in B","Z":"Some elements of A are not in B"}},
@@ -765,7 +765,7 @@
 {"i":72798,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"You set up a long-exposure camera during the night and center it around the North Star. After viewing the photograph, you see that every star has traced out an arc that is a quarter of a circle. To the nearest hour, how long did you expose the photograph?","a":{"t":"6","ax":["six hours"]}},
 {"i":72799,"s":"chem","f":"SA","qt":"tossup","n":15,"q":"Scientists at Pacific Northwest National Lab are developing sodium-ion batteries. Identify all of the following three statements that are true of these batteries: 1) Relative to lithium-ion batteries, they have a lower cost of raw materials 2) Relative to lead-acid batteries, they have a high energy density 3) Relative to lithium-ion batteries, they are much more efficient","a":{"t":"1, 2"}},
 {"i":85380,"s":"phys","f":"SA","qt":"bonus","n":15,"q":"Scientists at the DIII-D National Fusion Facility are studying nuclear fusion. In what state of matter is the substance they are fusing?","a":{"t":"PLASMA"}}]},
-{"rl":"Set 14 · Round 8","r":8,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14?round=8","q":[
+{"rl":"Set 14 · Round 8","r":8,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14/packets/8/print","q":[
 {"i":73154,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What is the term for a period of time marked with a rapid die-off of many species of organisms?","a":{"t":"MASS EXTINCTION","ac":["EXTINCTION EVENT","BIOTIC CRISIS"]}},
 {"i":73155,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Which of the following animals typically moves around through propagating rhythmic contractions known as peristalsis?","a":{"t":"Earthworm","l":"Y"},"c":{"W":"Shark","X":"Squid","Y":"Earthworm","Z":"Armadillo"}},
 {"i":73156,"s":"phys","f":"MC","qt":"tossup","n":2,"q":"Which of the following SI units can be used to measure weight?","a":{"t":"Newton","l":"Z"},"c":{"W":"Kilogram","X":"Joule","Y":"Watt","Z":"Newton"}},
@@ -812,7 +812,7 @@
 {"i":73192,"s":"ess","f":"MC","qt":"bonus","n":22,"q":"Which of the following geologic periods is closest to when insects, seed bearing plants, and tetrapods first lived simultaneously on land?","a":{"t":"Devonian","l":"X"},"c":{"W":"Cambrian","X":"Devonian","Y":"Cretaceous","Z":"Triassic"}},
 {"i":73193,"s":"math","f":"SA","qt":"tossup","n":23,"q":"The temperature at 8 AM was 68 degrees Fahrenheit. If the temperature rose 4 degrees Fahrenheit per hour, what was the temperature, in degrees Fahrenheit, at 2 PM?","a":{"t":"92"}},
 {"i":73194,"s":"math","f":"SA","qt":"bonus","n":23,"q":"Three apples and two oranges cost 120 cents. Four apples and one orange cost 115 cents. How many cents would two apples and three oranges cost?","a":{"t":"125"}}]},
-{"rl":"Set 15 · Round 8","r":8,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15?round=8","q":[
+{"rl":"Set 15 · Round 8","r":8,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15/packets/8/print","q":[
 {"i":72800,"s":"math","f":"SA","qt":"tossup","n":1,"q":"Charlie has a rectangular pool in his backyard, with sides of lengths 12 and 8. He wants to add a concrete sidewalk of width 2 around the pool. When he is finished, what is the total area of the sidewalk?","a":{"t":"96"}},
 {"i":72801,"s":"math","f":"SA","qt":"bonus","n":1,"q":"If the graph of y = p(x), a second-degree polynomial, contains the 3 points (0, 0), (4, –24), and (6, 0), what is p(x)?","a":{"t":"3x^2 - 18x","ac":["y = 3x^2 - 18x"]}},
 {"i":72802,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"How many total electrons does an atom of neutral beryllium possess?","a":{"t":"4"}},
@@ -843,7 +843,7 @@
 {"i":72825,"s":"ess","f":"MC","qt":"bonus","n":14,"q":"Scientists at SLAC National Accelerator Lab are studying stishovite. What process is thought to produce stishovite on the surface of Earth?","a":{"t":"Meteorite impact","l":"W"},"c":{"W":"Meteorite impact","X":"Lightning strike","Y":"Low-grade metamorphism","Z":"High-grade metamorphism"}},
 {"i":72826,"s":"bio","f":"SA","qt":"tossup","n":15,"q":"The MAP kinase pathway is a signaling cascade pathway where successive proteins become activated. Activation of these proteins is mediated by the addition of what inorganic functional group?","a":{"t":"PHOSPHATE","ac":["PO4^(3-)"],"ax":["phosphoryl group","phosphate ion"]}},
 {"i":72827,"s":"bio","f":"SA","qt":"bonus","n":15,"q":"Identify all of the following three factors that are density-dependent limiting factors to population growth: 1) Disease; 2) Predation; 3) Competition.","a":{"t":"1 and 2 and 3"}}]},
-{"rl":"Set 16 · Round 8","r":8,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-16?round=8","q":[
+{"rl":"Set 16 · Round 8","r":8,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-16/packets/8/print","q":[
 {"i":72553,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"During intense periods of exercise, the blood may not be able to provide sufficient oxygen to the muscles to support aerobic respiration. Under these conditions, pyruvate is converted by fermentation into what molecule?","a":{"t":"LACTIC ACID","ac":["LACTATE"]}},
 {"i":72554,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"What is the term for the structure that implants into the endometrium during mammalian development?","a":{"t":"Blastocyst","l":"W"},"c":{"W":"Blastocyst","X":"Gastrula","Y":"Chorionic villus","Z":"Fetus"}},
 {"i":72555,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"Which of the following is the best strategy to compensate for random errors during an experiment in an unbiased manner?","a":{"t":"Making repeated independent measurements","l":"W"},"c":{"W":"Making repeated independent measurements","X":"Switching measurement devices","Y":"Using machine learning to model error","Z":"Apply a filter to reduce noise"}},
@@ -880,7 +880,7 @@
 {"i":85748,"s":"math","f":"SA","qt":"bonus","n":17,"q":"What are the radius and the coordinates of the center of the circle with equation x^2 + y^2 + 10x - 4y - 11 = 0?","a":{"t":"2√10; (–5, 2)"}},
 {"i":72582,"s":"phys","f":"SA","qt":"tossup","n":18,"q":"Van travels a distance of 360 kilometers in 240 minutes. In kilometers per hour, what was his average speed?","a":{"t":"90"}},
 {"i":87715,"s":"phys","f":"MC","qt":"bonus","n":18,"q":"Which of the following quantities has the same units as angular momentum per time?","c":{"W":"Force","X":"Angular velocity","Y":"Moment of inertia","Z":"Torque"},"a":{"t":"Torque","l":"Z"}}]},
-{"rl":"Set 14 · Round 9","r":9,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14?round=9","q":[
+{"rl":"Set 14 · Round 9","r":9,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14/packets/9/print","q":[
 {"i":73195,"s":"ess","f":"SA","qt":"tossup","n":1,"q":"A persistent drop in sea surface temperatures across the Eastern equatorial Pacific is indicative of what oscillatory global phenomenon?","a":{"t":"LA NIÑA"}},
 {"i":73196,"s":"ess","f":"MC","qt":"bonus","n":1,"q":"Minerals belonging to which of the following mineral groups have two distinct cleavage planes that meet at approximately 60 and 120 degrees?","a":{"t":"Amphibole","l":"X"},"c":{"W":"Feldspar","X":"Amphibole","Y":"Mica","Z":"Pyroxene"}},
 {"i":73197,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"What layer of the eye is responsible for absorbing light and sending that information to the optic nerve?","a":{"t":"RETINA"}},
@@ -927,7 +927,7 @@
 {"i":73233,"s":"math","f":"SA","qt":"bonus","n":22,"q":"Simplify √1680.","a":{"t":"4√105"}},
 {"i":73234,"s":"bio","f":"SA","qt":"tossup","n":23,"q":"What part of a neuron carries a nerve impulse from the cell body to other neurons or muscles?","a":{"t":"AXON"}},
 {"i":87747,"s":"bio","f":"SA","qt":"bonus","n":23,"q":"During what phase of meiosis does crossing over occur?","a":{"t":"PROPHASE I","ac":["PACHYTENE"],"rj":["PROPHASE"],"ax":["meiosis I prophase","prophase of meiosis I"]}}]},
-{"rl":"Set 15 · Round 9","r":9,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15?round=9","q":[
+{"rl":"Set 15 · Round 9","r":9,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15/packets/9/print","q":[
 {"i":72828,"s":"phys","f":"SA","qt":"tossup","n":1,"q":"The product of force on an object and the time interval over which that force is applied results in what physical quantity?","a":{"t":"IMPULSE","ax":["change in momentum","momentum change","change of momentum"]}},
 {"i":72829,"s":"chem","f":"SA","qt":"bonus","n":1,"q":"Identify all of the following three factors that, according to the kinetic molecular theory of gases, increase as a gas’s temperature increases at constant volume: 1) Pressure; 2) Kinetic energy; 3) Speed of the gas particles.","a":{"t":"1 and 2 and 3"}},
 {"i":72830,"s":"ess","f":"SA","qt":"tossup","n":2,"q":"What glacier features are elongated hills composed of glacial tills and indicate the direction of glacial advancement?","a":{"t":"DRUMLINS"}},
@@ -958,7 +958,7 @@
 {"i":72852,"s":"bio","f":"SA","qt":"bonus","n":14,"q":"Prematurely-born mammals have a difficult time breathing. This is because they lack what substance that coats mature lung alveoli to reduce surface tension?","a":{"t":"SURFACTANT","ac":["PULMONARY SURFACTANT"]}},
 {"i":85525,"s":"math","f":"SA","qt":"tossup","n":15,"q":"A prism with 26 faces has how many edges?","a":{"t":"72"}},
 {"i":72853,"s":"math","f":"SA","qt":"bonus","n":15,"q":"A Fibonacci-type sequence has the property that every term starting with the third is the sum of the previous two terms. If the seventh term is 50 and the tenth term is 212, what is the fifth term?","a":{"t":"19"}}]},
-{"rl":"Set 16 · Round 9","r":9,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-16?round=9","q":[
+{"rl":"Set 16 · Round 9","r":9,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-16/packets/9/print","q":[
 {"i":72583,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"What bi-elemental compound has the most ionic character?","a":{"t":"CsF","ac":["CESIUM FLUORIDE"],"ax":["caesium fluoride"]}},
 {"i":72584,"s":"chem","f":"SA","qt":"bonus","n":1,"q":"Identify all of the following three elements that can commonly be found in coal: 1) Carbon; 2) Oxygen; 3) Sulfur","a":{"t":"1 and 2 and 3"}},
 {"i":72585,"s":"ess","f":"SA","qt":"tossup","n":2,"q":"The Trojan asteroids orbit around the Sun with approximately the same orbital period as what planet?","a":{"t":"JUPITER"}},
@@ -994,7 +994,7 @@
 {"i":85751,"s":"phys","f":"SA","qt":"bonus","n":17,"q":"A three-meter pipe is closed at one end and open at the other. In meters, what is the wavelength of the lowest-frequency standing wave that could form in this pipe?","a":{"t":"12"}},
 {"i":72613,"s":"bio","f":"SA","qt":"tossup","n":18,"q":"What is the term for animals that are most active during the daytime?","a":{"t":"DIURNAL"}},
 {"i":72614,"s":"bio","f":"MC","qt":"bonus","n":18,"q":"Which of the following best describes the purpose of down feathers?","a":{"t":"Trapping a layer of air to act as insulation","l":"W"},"c":{"W":"Trapping a layer of air to act as insulation","X":"Secreting oil","Y":"Waterproofing the outer layer of the bird","Z":"Providing contouring to make the bird more aerodynamic"}}]},
-{"rl":"Set 14 · Round 10","r":10,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14?round=10","q":[
+{"rl":"Set 14 · Round 10","r":10,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14/packets/10/print","q":[
 {"i":73235,"s":"phys","f":"SA","qt":"tossup","n":1,"q":"In the RGB additive color system, what color is complementary to green?","a":{"t":"MAGENTA"}},
 {"i":73236,"s":"chem","f":"SA","qt":"bonus","n":1,"q":"To the nearest gram, what is the mass of two moles of nitrogen atoms?","a":{"t":"28"}},
 {"i":73237,"s":"math","f":"MC","qt":"tossup","n":2,"q":"If m is an integer and 15m is divisible by 12, which of the following could be m?","a":{"t":"4","l":"Y"},"c":{"W":"2","X":"3","Y":"4","Z":"5"}},
@@ -1041,7 +1041,7 @@
 {"i":73272,"s":"ess","f":"SA","qt":"bonus","n":22,"q":"Identify all of the following three types of solar activity that are associated with the photosphere: 1) Sunspots; 2) Flares; 3) CMEs.","a":{"t":"1 only"}},
 {"i":73273,"s":"math","f":"SA","qt":"tossup","n":23,"q":"A car travels 350 miles in 9 hours. To the nearest mile per hour, over the nine-hour period, what is the average speed of the car?","a":{"t":"39"}},
 {"i":73274,"s":"math","f":"SA","qt":"bonus","n":23,"q":"A flower bed is formed in the shape of a 120-degree sector of a circle of radius 10 feet. To the nearest foot, what is the perimeter of the flower bed?","a":{"t":"41"}}]},
-{"rl":"Set 15 · Round 10","r":10,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15?round=10","q":[
+{"rl":"Set 15 · Round 10","r":10,"u":"https://isobowl.com/premier/tournaments/ms-sample-set-15/packets/10/print","q":[
 {"i":72854,"s":"ess","f":"MC","qt":"tossup","n":1,"q":"Which of the following geologic intervals went from 2.6 million years ago to approximately 12,000 years ago, and is commonly referred to as the Ice Age?","a":{"t":"Pleistocene","l":"Z"},"c":{"W":"Holocene","X":"Neogene","Y":"Paleogene","Z":"Pleistocene"}},
 {"i":72855,"s":"ess","f":"SA","qt":"bonus","n":1,"q":"Identify all of the following three statements that are true of the supercontinent Pangaea: 1) What is now North America was adjacent to what is now Africa; 2) What is now India was adjacent to what is now Asia; 3) What is now Australia was adjacent to what is now Antarctica.","a":{"t":"1 and 3"}},
 {"i":72856,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"Scientists at Lawrence Berkeley National Lab are studying how sorghum withstands arid conditions. One adaptation is that during drought, sorghum will reduce symbiotic connections with fungi that penetrate the cortical root cells of the plant. What is the term for this structure?","a":{"t":"MYCORRHIZA","ac":["ARBUSCULAR MYCORRHIZA"],"ax":["mycorrhizae"]}},
@@ -1072,7 +1072,7 @@
 {"i":72878,"s":"math","f":"SA","qt":"bonus","n":14,"q":"A 3-by-3-by-3 cube is made of 14 red unit cubes and 13 blue unit cubes pasted together. What is the minimum possible visible surface area of the large cube that is colored red?","a":{"t":"20"}},
 {"i":72879,"s":"phys","f":"SA","qt":"tossup","n":15,"q":"What is the adjective for a thermodynamic process that occurs without transferring heat or mass between the system and its surroundings?","a":{"t":"ADIABATIC"}},
 {"i":72880,"s":"chem","f":"SA","qt":"bonus","n":15,"q":"A certain energy level in an atom can contain up to 32 electrons. How many subshells does this energy level possess?","a":{"t":"4"}}]},
-{"rl":"Set 14 · Round 11","r":11,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14?round=11","q":[
+{"rl":"Set 14 · Round 11","r":11,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14/packets/11/print","q":[
 {"i":73275,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Which of the following portions of the nervous system controls involuntary responses during times of stress?","a":{"t":"Sympathetic","l":"Y"},"c":{"W":"Somatic","X":"Enteric","Y":"Sympathetic","Z":"Parasympathetic"}},
 {"i":85561,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"During which of the following phases of meiosis do homologous chromosomes break apart?","a":{"t":"Anaphase I","l":"X"},"c":{"W":"Telophase I","X":"Anaphase I","Y":"Prophase II","Z":"Anaphase II"}},
 {"i":73276,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"When light is shined through a mixture made by suspending colloidal nanoparticles in water, the light is scattered. What is the name of this effect?","a":{"t":"TYNDALL EFFECT","ac":["TYNDALL"],"ax":["tyndall scattering"]}},
@@ -1119,7 +1119,7 @@
 {"i":73313,"s":"phys","f":"SA","qt":"bonus","n":22,"q":"A particle is moving with a horizontal velocity of 6 meters per second and a vertical velocity of -8 meters per second. In meters per second, what is its speed?","a":{"t":"10"}},
 {"i":73314,"s":"ess","f":"SA","qt":"tossup","n":23,"q":"Cities along the southern and eastern coasts of the Great Lakes often receive more precipitation during the winter than their counterparts across the Lakes due to what phenomenon?","a":{"t":"LAKE-EFFECT SNOW","ac":["LAKE-EFFECT"],"ax":["lake-effect precipitation"]}},
 {"i":73315,"s":"ess","f":"SA","qt":"bonus","n":23,"q":"Identify all of the following three planets that do not have a significant planetary magnetic field: 1) Mercury; 2) Jupiter; 3) Mars.","a":{"t":"3 only"}}]},
-{"rl":"Set 14 · Round 12","r":12,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14?round=12","q":[
+{"rl":"Set 14 · Round 12","r":12,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14/packets/12/print","q":[
 {"i":73316,"s":"ess","f":"SA","qt":"tossup","n":1,"q":"In what phase must the moon be during a total solar eclipse?","a":{"t":"NEW MOON","ac":["NEW"]}},
 {"i":73317,"s":"ess","f":"MC","qt":"bonus","n":1,"q":"Stony-iron meteorites are most similar in composition to what part of the Earth?","a":{"t":"Core-mantle boundary","l":"W"},"c":{"W":"Core-mantle boundary","X":"Outer core","Y":"Inner core","Z":"Crust"}},
 {"i":73318,"s":"bio","f":"MC","qt":"tossup","n":2,"q":"Scientists at the Joint BioEnergy Institute are using CRISPR/Cas9 technology on fungi. Which of the following best describes what they are trying to do to the fungi?","a":{"t":"Edit their genomes","l":"W"},"c":{"W":"Edit their genomes","X":"Sequence their DNA","Y":"Capture ribosomal protein products","Z":"Analyze their transcriptome"}},
@@ -1166,7 +1166,7 @@
 {"i":73354,"s":"phys","f":"SA","qt":"bonus","n":22,"q":"What is the term for the bending of a wave as it moves from one medium to another?","a":{"t":"REFRACTION","rj":["DIFFRACTION"]}},
 {"i":73355,"s":"bio","f":"SA","qt":"tossup","n":23,"q":"Sequencing in the Human Genome Project involved a process of first fragmenting DNA into many overlapping segments, sequencing each fragment, then piecing everything back together. What is the term for this approach to sequencing?","a":{"t":"SHOTGUN","ax":["shotgun sequencing"]}},
 {"i":73356,"s":"bio","f":"SA","qt":"bonus","n":23,"q":"Identify all of the following three plants that possess vascular tissues: 1) Ferns; 2) Mosses; 3) Gymnosperms.","a":{"t":"1 and 3"}}]},
-{"rl":"Set 14 · Round 13","r":13,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14?round=13","q":[
+{"rl":"Set 14 · Round 13","r":13,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14/packets/13/print","q":[
 {"i":73357,"s":"ess","f":"MC","qt":"tossup","n":1,"q":"A tornado most often develops from which of the following types of clouds seen at the base of a thunderstorm?","a":{"t":"Wall cloud","l":"Z"},"c":{"W":"Shelf cloud","X":"Mammatus cloud","Y":"Anvil cloud","Z":"Wall cloud"}},
 {"i":73358,"s":"ess","f":"SA","qt":"bonus","n":1,"q":"Rank the following three types of detrital sedimentary rock in terms of increasing grain size: 1) Sandstone; 2) Siltstone; 3) Breccia.","a":{"t":"2, 1, 3"}},
 {"i":73359,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"Urea and uric acid are both waste products that are intended to remove what element from the body?","a":{"t":"NITROGEN","ac":["N"]}},
@@ -1212,7 +1212,7 @@
 {"i":73394,"s":"math","f":"SA","qt":"bonus","n":22,"q":"What is the sum of the integers between 1 and 70 inclusive?","a":{"t":"2485"}},
 {"i":73395,"s":"bio","f":"SA","qt":"tossup","n":23,"q":"In sexual reproduction, the zygote obtains its genetic material from two haploid parent cells. What is the general term for these cells?","a":{"t":"GAMETES","ax":["sex cells"]}},
 {"i":73396,"s":"bio","f":"SA","qt":"bonus","n":23,"q":"The hydrolysis of ATP to ADP results in the release of what anion?","a":{"t":"PHOSPHATE","ac":["PO4"],"ax":["phosphate ion","phosphate group"]}}]},
-{"rl":"Set 14 · Round 14","r":14,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14?round=14","q":[
+{"rl":"Set 14 · Round 14","r":14,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14/packets/14/print","q":[
 {"i":73397,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"Inflammation can be driven by what signaling molecule that is contained within mast cells, and whose inhibitors are commonly used as allergy medications?","a":{"t":"HISTAMINE","rj":["HISTIDINE"]}},
 {"i":73398,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"The Cambrian Explosion documents the sudden increase in diversity primarily in what kingdom of life?","a":{"t":"ANIMALIA","ac":["ANIMALS","METAZOA"]}},
 {"i":87757,"s":"math","f":"SA","qt":"tossup","n":2,"q":"What is the least common multiple of 4, 14, and 21?","a":{"t":"84"}},
@@ -1259,7 +1259,7 @@
 {"i":85576,"s":"math","f":"SA","qt":"bonus","n":22,"q":"Using the origin as center, the point (–2, –1) is dilated by a factor of 4, and then the result is rotated by 90 degrees counterclockwise. What are the coordinates of the final image point?","a":{"t":"(4, –8)","ac":["x = 4 AND y = –8"]}},
 {"i":73431,"s":"ess","f":"SA","qt":"tossup","n":23,"q":"What constant relates the recessional velocity of a galaxy to its distance from us?","a":{"t":"HUBBLE CONSTANT","ax":["hubble parameter","h0"]}},
 {"i":73432,"s":"ess","f":"SA","qt":"bonus","n":23,"q":"One model for the end of the Universe involves the gravitational attraction between galaxies eventually overcoming the metric expansion of space and collapsing. What is the name for this event?","a":{"t":"BIG CRUNCH"}}]},
-{"rl":"Set 14 · Round 15","r":15,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14?round=15","q":[
+{"rl":"Set 14 · Round 15","r":15,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14/packets/15/print","q":[
 {"i":73433,"s":"phys","f":"SA","qt":"tossup","n":1,"q":"When you lift up a tennis ball from the ground and hold it high into the air, it is said to have gained what type of energy?","a":{"t":"POTENTIAL","ac":["GRAVITATIONAL POTENTIAL"],"ax":["PE"]}},
 {"i":85577,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"A 1-ohm resistor and a 2-ohm resistor are connected in parallel. This circuit is connected in series to a 9-volt battery. In ohms, what is the total resistance of the circuit?","a":{"t":"2/3"}},
 {"i":73434,"s":"ess","f":"MC","qt":"tossup","n":2,"q":"Seismic P-waves propagate in what type of motion?","a":{"t":"Compression","l":"Z"},"c":{"W":"Rolling","X":"Shearing","Y":"Torsion","Z":"Compression"}},
@@ -1306,7 +1306,7 @@
 {"i":73470,"s":"ess","f":"SA","qt":"bonus","n":22,"q":"Identify all of the following three statements that are true about the earliest mammals: 1) They coexisted with dinosaurs for about 100 million years; 2) They gathered food mostly during daylight hours; 3) They lived only in desert regions.","a":{"t":"1 only"}},
 {"i":73471,"s":"chem","f":"SA","qt":"tossup","n":23,"q":"What is the term for a substance that, upon addition to a reaction, causes the rate to decrease?","a":{"t":"INHIBITOR","ax":["negative catalyst"]}},
 {"i":73472,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"It takes 6 joules of energy to stretch a Hookean spring from its equilibrium position to a displacement of 40 centimeters. How many additional joules of energy will it require to stretch it from 40 centimeters to 80 centimeters away from equilibrium?","a":{"t":"18"}}]},
-{"rl":"Set 14 · Round 16","r":16,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14?round=16","q":[
+{"rl":"Set 14 · Round 16","r":16,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14/packets/16/print","q":[
 {"i":73473,"s":"ess","f":"SA","qt":"tossup","n":1,"q":"The visible stars in the Milky Way galaxy do not orbit the center of the galaxy in a Keplerian fashion. This is likely due to the galaxy being surrounded by a halo of what?","a":{"t":"DARK MATTER","ax":["dark matter particles"]}},
 {"i":73474,"s":"ess","f":"SA","qt":"bonus","n":1,"q":"Identify all of the following three statements that are true regarding the asteroid belt: 1) The inner edge contains mostly C-type asteroids; 2) The outer edge contains mostly C-type asteroids; 3) The asteroid belt likely did not accrete into a single planet due to the tidal forces of Mars.","a":{"t":"2 only"}},
 {"i":73475,"s":"math","f":"SA","qt":"tossup","n":2,"q":"Besides itself, what is the largest integer factor of 425?","a":{"t":"85"}},
@@ -1353,7 +1353,7 @@
 {"i":73512,"s":"ess","f":"SA","qt":"bonus","n":22,"q":"Place the following three types of stars in chronological order of the Sun's lifecycle: 1) Black dwarf; 2) White dwarf; 3) Red giant.","a":{"t":"3, 2, 1"}},
 {"i":85587,"s":"chem","f":"SA","qt":"tossup","n":23,"q":"How many valence electrons does the sodium plus ion possess?","a":{"t":"EIGHT","rj":["ZERO"]}},
 {"i":73513,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"What is the value of 86 degrees Fahrenheit in degrees Celsius?","a":{"t":"30","ax":["30 C"]}}]},
-{"rl":"Set 14 · Round 17","r":17,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14?round=17","q":[
+{"rl":"Set 14 · Round 17","r":17,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-14/packets/17/print","q":[
 {"i":73514,"s":"math","f":"SA","qt":"tossup","n":1,"q":"If the product of two binomials is h^2 + 4h - 396 and one factor is h – 18, what is the other factor?","a":{"t":"h + 22"}},
 {"i":73515,"s":"math","f":"SA","qt":"bonus","n":1,"q":"Given the arithmetic sequence with first three terms –10, –3, 4, what is the 220th term?","a":{"t":"1523"}},
 {"i":73516,"s":"ess","f":"MC","qt":"tossup","n":2,"q":"An extrusive lava flow erupts at the surface. The resulting igneous rock is partially eroded, at which point alternating layers of shale and limestone are deposited on top. Which of the following features must be present in the resulting formation?","a":{"t":"A nonconformity","l":"X"},"c":{"W":"A sill","X":"A nonconformity","Y":"A syncline","Z":"A basin"}},
@@ -11691,7 +11691,7 @@
 {"i":84552,"s":"bio","f":"SA","qt":"bonus","n":24,"q":"Rods and cones are located in what tissue layer of the human eye?","a":{"t":"RETINA"},"pg":12},
 {"i":84553,"s":"chem","f":"SA","qt":"tossup","n":25,"q":"What radioactive element, formed from the decay of U-238, sometimes seeps and collects in well-insulated buildings until it becomes hazardous to human inhabitants and poses the greatest radiation risk to humans in the U.S.?","a":{"t":"RADON","ax":["radon-222","radon gas"]},"pg":13},
 {"i":85335,"s":"chem","f":"MC","qt":"bonus","n":25,"q":"Which of the following solutions will conduct electricity the best?","a":{"t":"sodium chloride and distilled water","l":"Y"},"c":{"W":"sugar and distilled water","X":"alcohol and distilled water","Y":"sodium chloride and distilled water","Z":"moth balls and alcohol"},"pg":13}]},
-{"rl":"Set 16 · Round 7","r":7,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-16?round=7","q":[
+{"rl":"Set 16 · Round 7","r":7,"u":"https://isobowl.com/premier/tournaments/nsb-ms-sample-set-16/packets/7/print","q":[
 {"i":85719,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"What is the term for a 50/50 mixture of enantiomers?","a":{"t":"RACEMIC MIXTURE","ac":["RACEMATE"],"ax":["racemic modification"]}},
 {"i":87704,"s":"chem","f":"SA","qt":"bonus","n":1,"q":"Identify all of the following three factors that can affect the rate of a chemical reaction: 1) Changing the temperature; 2) Changing the concentration of the reactants; 3) Adding a catalyst","a":{"t":"1, 2, 3"}},
 {"i":85720,"s":"ess","f":"SA","qt":"tossup","n":2,"q":"Proteus and Nereid are moons of what planet?","a":{"t":"NEPTUNE"}},

@@ -434,7 +434,7 @@ test('reporting a question closes the form and says so in a popup that closes by
   await page.click('#reportSend');
   await page.waitForSelector('#alert-modal.show');
   assert.strictEqual(await page.textContent('#alert-modal-text'), 'Question has been reported.');
-  await page.waitForSelector('#reportForm', { state: 'hidden', timeout: 2000 }); // the form closed (it fades out)
+  await page.waitForSelector('#reportForm', { state: 'hidden', timeout: 2000 }); // the form closed
   await page.waitForSelector('#alert-modal', { state: 'hidden', timeout: 5000 });
   assert.deepStrictEqual(await page.evaluate(() => __db.question_reports.map((r) => r.question_id)), [q]);
   assert.deepStrictEqual(popups, []);

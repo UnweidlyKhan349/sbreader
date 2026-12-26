@@ -55,7 +55,7 @@ function parsedFor(url) {
       const f = path.join(RAW, `isobowl-${slug}.json`);
       isobowl.set(slug, fs.existsSync(f) ? parseIsobowl(readJson(f)) : new Map());
     }
-    out = isobowl.get(slug).get(+u.match(/round=(\d+)/)[1]) || [];
+    out = isobowl.get(slug).get(+u.match(/\/packets\/(\d+)\/print/)[1]) || [];
   } else if (kind === 'drive-folder') {
     const dir = path.join(TEXT, hash(u) + '.dir');
     if (fs.existsSync(dir)) {
