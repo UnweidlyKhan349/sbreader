@@ -936,7 +936,7 @@ The owner, on 64789's refused `2i – 2`: "is 2i-2 the answer? if so then accept
 - **Units and exponents**: °C, m^2, m^3, m/s^2, m_1 and p^2 on 13 questions that had them flat.
 - **Spelling**: about 900 questions, 800 different words, mended in the question, choices and key; the same slips on 161 packet-page entries and 26 unplayed questions. Left alone: British spellings, names, and distractors misspelled on purpose (121165 stalagtites, 97155 Meteorate, 95652 Kydronium, 113415 falsic, 125246 Aluminia, 114871 famete). `npm test` now fails if a known misspelling comes back.
 - **Two copies**: with their spelling mended, 98870 and 116260 are word for word 95676 and 105043, so they are left out with an alias, as practice-set copies are (109,617 → 109,615).
-- **Seen and left for the owner**: 59017 (−210x^3 holds if the radicals are combined first; read as imaginary roots it is 210x^3), 5656 (salinity "decreases" with depth, which depends on where), 72622 (its packet also accepts synapsis, which is the pairing, not the exchange).
+- **Seen and left for the owner**: 59017 (−210x^3 holds if the radicals are combined first; read as imaginary roots it is 210x^3), 5656 (salinity "decreases" with depth, which depends on where), 72622 (its packet also accepts synapsis, which is the pairing, not the exchange). (59017 and 5656 were settled by December 26, 2026; see the fact check.)
 
 ### Part of a name that means the whole (December 24, 2026)
 
@@ -1043,5 +1043,7 @@ The owner, after `Curie`: "are there questions where part of the full answer obv
 - 28627: the probability of tunneling falls as e^(-2κL), so the key -1 is that of the wavefunction's amplitude; the question now asks for that. 28600 counted net bonding interactions, not a bond order.
 - 86859: a shark's cartilage is mineralized, so the second trait is now "Bony skeleton" (same key). 86732 asks for the magnitude, as its choices are positive. 118016's picture is an aluminum-magnesium diagram, not a silicate magma.
 - 87633: the key's PMNT is PNMT, and COMT is taken besides MAO. More answers taken: 86953 (D5d, as drawn), 86879 (14 electrons), 87660 (carboxylic acids), 87669 (carbonization), 54145 (stellar plate, capped column).
+
+**Settled by the owner** (December 26, 2026): 5656 asks about the upper 1000 meters of a subtropical ocean, where salinity does fall with depth (same key); 72622 no longer takes `synapsis`, which is the pairing of the chromosomes and not the exchange, though its packet does; 9801's key is 1, 2, 3, as deforestation releases mercury too. No other question has the same slips.
 
 **Finished on December 25, 2026**, apart from 1,500 biology questions (chunks 1 to 4 and 18), which were read once and had no second opinion. `docs/audit/fact-check-2026-12-pending.txt` holds what the first reader found in them; nothing in it is applied.
