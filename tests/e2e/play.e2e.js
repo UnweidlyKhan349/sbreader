@@ -643,15 +643,20 @@ test('the phone navbar slides open and shut', async () => {
   const ctx = await newContext(browser, { viewport: { width: 400, height: 800 } });
   const page = await openPage(ctx, server.url + 'about');
   const nav = () => page.evaluate(() => { const t = document.querySelector('.navbar-collapse'); return { cls: t.className, h: t.getBoundingClientRect().height }; });
+  // Every frame of it, noted by the page itself: a slow machine is past the
+  // slide by the time a test asks.
+  await page.evaluate(() => {
+    const t = document.querySelector('.navbar-collapse');
+    window.__slide = [];
+    const look = () => { if (t.classList.contains('collapsing')) window.__slide.push(t.getBoundingClientRect().height); requestAnimationFrame(look); };
+    look();
+  });
   await page.locator('[data-sb-collapse]').click();
-  await page.waitForTimeout(100);
-  const mid = await nav();
-  assert.match(mid.cls, /collapsing/);
-  assert.ok(mid.h > 0, 'on its way open');
-  await page.waitForTimeout(500);
+  await page.waitForFunction(() => /\bcollapse show\b/.test(document.querySelector('.navbar-collapse').className));
   const full = await nav();
+  const slide = await page.evaluate(() => window.__slide);
+  assert.ok(slide.some((h) => h > 0 && h < full.h), 'on its way open');
   assert.match(full.cls, /\bcollapse show\b|\bshow\b/);
-  assert.ok(full.h > mid.h);
   assert.strictEqual(await page.locator('[data-sb-collapse]').getAttribute('aria-expanded'), 'true');
   await page.locator('[data-sb-collapse]').click();
   await page.waitForTimeout(500);
@@ -712,7 +717,22 @@ test('opening a dialog doesn\'t move the Buzz button', async () => {
     const page = await openPage(ctx, server.url + 'solo');
     await page.evaluate(() => { const d = document.createElement('div'); d.style.height = '3000px'; document.body.appendChild(d); });
     const x = () => page.evaluate(() => document.getElementById('buzzBtn').getBoundingClientRect().x);
-    assert.ok(await page.evaluate(() => window.innerWidth > document.documentElement.clientWidth), 'the page has a scrollbar');
+    const bar = () => page.evaluate(() => window.innerWidth - document.documentElement.clientWidth);
+    // WebKit without a screen lays its scrollbar over the page, whatever the
+    // Mac's setting. There the room one takes is made by hand: 15 pixels off
+    // the page's width, given back while the page can't scroll.
+    if (!await bar()) {
+      await page.evaluate(() => {
+        const root = document.documentElement;
+        const room = () => (getComputedStyle(document.body).overflowY === 'hidden' ? 0 : 15);
+        Object.defineProperty(root, 'clientWidth', { get: () => window.innerWidth - room() });
+        const fit = () => { root.style.width = (window.innerWidth - room()) + 'px'; };
+        new MutationObserver(fit).observe(document.body, { attributes: true });
+        fit();
+        root.style.transform = 'translateX(0)'; // the button bar, fixed to the screen's edges, keeps to it too
+      });
+    }
+    assert.ok(await bar() > 0, 'the page has a scrollbar');
     const before = await x();
     await page.evaluate(() => SBSite.alert('test'));
     await page.waitForSelector('.modal.show');

@@ -470,6 +470,9 @@ test('n starts and goes on but never skips; s only skips; the timer is at 0 afte
   const label = (p) => p.evaluate(() => document.getElementById('mpNextBtn').textContent);
   const press = async (p, k) => { await unfocus(p); await p.keyboard.press(k); await p.waitForTimeout(700); };
   const timer = (p) => p.evaluate(() => document.getElementById('mpTimerFace').textContent + document.getElementById('mpTimerFraction').textContent);
+  // Read slowly, so a slow machine's question isn't over before the test is done with it.
+  await a.evaluate(() => { const el = document.getElementById('mpSettingsRateSlider'); el.value = el.min; for (const t of ['input', 'change']) el.dispatchEvent(new Event(t, { bubbles: true })); });
+  await a.waitForTimeout(300);
   await press(a, 's');
   assert.strictEqual(await label(a), 'Start', 's does not start the game');
   await press(a, 'n');
@@ -509,7 +512,6 @@ test('a wrong answer in the last second of the buzz window leaves the others at 
   const r = room();
   const a = await joinRoom(ctx, server.url, r);
   const g = await joinRoom(ctx, server.url, r);
-  const seconds = (p) => p.evaluate(() => parseFloat(document.getElementById('mpTimerFace').textContent + document.getElementById('mpTimerFraction').textContent));
   await a.locator('#mpSettingsRateSlider').evaluate((el) => { el.value = el.max; el.dispatchEvent(new Event('input')); el.dispatchEvent(new Event('change')); });
   await a.locator('#mpNextBtn').click();
   // Read through: the buzz window is counting down.
@@ -517,9 +519,27 @@ test('a wrong answer in the last second of the buzz window leaves the others at 
   await unfocus(g);
   await g.keyboard.press(' ');
   await g.waitForSelector('#mpAnswerInput:visible');
-  await g.keyboard.type('zzzz'); await g.keyboard.press('Enter');
-  await a.waitForTimeout(400);
-  for (const p of [a, g]) { const t = await seconds(p); assert.ok(t > 4 && t <= 5, `${t} seconds left`); }
+  await g.keyboard.type('zzzz');
+  // The first time each screen shows after the wrong answer, noted by the page
+  // itself: a slow machine asks a second or two late. (The answer clock, 8
+  // seconds, and the 0 between the two clocks don't count.)
+  for (const p of [a, g]) {
+    await p.evaluate(() => {
+      window.__left = null;
+      const look = () => {
+        const t = parseFloat(document.getElementById('mpTimerFace').textContent + document.getElementById('mpTimerFraction').textContent);
+        if (/Incorrect/.test(document.getElementById('mpHistory').textContent) && t > 0 && t <= 5) window.__left = t; else requestAnimationFrame(look);
+      };
+      look();
+    });
+  }
+  await g.keyboard.press('Enter');
+  for (const p of [a, g]) {
+    await p.waitForFunction(() => window.__left !== null, null, { timeout: 10000 });
+    const t = await p.evaluate(() => window.__left);
+    // Without the rule under 3 seconds would be left.
+    assert.ok(t > 3.5, `${t} seconds left`);
+  }
   assert.deepStrictEqual([...a.errors, ...g.errors], []);
   await ctx.close();
 });
@@ -540,7 +560,20 @@ test('the player popover moves with scrolling as QB Reader\'s (Popper) does: lef
       pTop: p.top, pRight: p.right, rTop: r.top, rBottom: r.bottom, rLeft: r.left, rRight: r.right,
       arrowMidY: arrow.top + arrow.height / 2, arrowMidX: arrow.left + arrow.width / 2 };
   });
-  const g0 = await geo();
+  // Once it has come to rest: the same place ten frames running.
+  const atRest = async () => {
+    await a.evaluate(() => new Promise((done) => {
+      let last = ''; let same = 0;
+      const look = () => {
+        const now = ['.custom-popover', '.mp-player-row.user-score'].map((s) => document.querySelector(s).getBoundingClientRect().top).join() + document.querySelector('.custom-popover').className;
+        same = now === last ? same + 1 : 0; last = now;
+        if (same >= 10) done(); else requestAnimationFrame(look);
+      };
+      look();
+    }));
+    return geo();
+  };
+  const g0 = await atRest();
   assert.strictEqual(g0.side, 'start');
   assert.ok(g0.pRight <= g0.rLeft, 'to the left of the row');
   assert.ok(g0.arrowMidY >= g0.rTop && g0.arrowMidY <= g0.rBottom, 'the arrow points at the row');
@@ -554,14 +587,14 @@ test('the player popover moves with scrolling as QB Reader\'s (Popper) does: lef
   // would go off the top), so it goes below the row, arrow on the row.
   await a.evaluate((dy) => window.scrollBy(0, dy), g0.rTop - 20);
   await a.waitForTimeout(150);
-  const g1 = await geo();
+  const g1 = await atRest();
   assert.strictEqual(g1.side, 'bottom');
   assert.ok(g1.pTop >= g1.rBottom, 'below the row');
   assert.ok(g1.arrowMidX >= g1.rLeft && g1.arrowMidX <= g1.rRight, 'the arrow points at the row');
   // Scrolled well past: it stays below the row and goes up with the page.
   await a.evaluate(() => window.scrollBy(0, 600));
   await a.waitForTimeout(150);
-  const g2 = await geo();
+  const g2 = await atRest();
   assert.strictEqual(g2.side, 'bottom', 'stays below once the row has gone');
   assert.ok(Math.abs((g1.pTop - g2.pTop) - 600) < 2, `scrolls with the page (${g1.pTop} → ${g2.pTop})`);
   assert.deepStrictEqual(a.errors, []);

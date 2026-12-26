@@ -1,0 +1,98 @@
+# Fact check of the whole bank (docs/audit/HANDOFF.md, "The fact check"). Part 11: chunks 4. Same form as part 1.
+== READER
+8730|q|["pyruvate is symported from bundle sheath cells alongside","pyruvate from bundle sheath cells is symported into mesophyll chloroplasts alongside"]|pyruvate leaves bundle sheath cells by diffusion through plasmodesmata; the sodium symport is at the mesophyll chloroplast
+8739|q|["is a paralog of hCG","is the closest paralog of hCG"]|FSH is also a paralog of hCG (both glycoprotein hormone families), so X and Y are both right as worded
+8740|q|["1) Nicking by DNA glycosylase 2) Base removal by AP endonuclease","1) Nicking by AP endonuclease 2) Base removal by DNA glycosylase"]|the enzymes are swapped: glycosylase removes the base and AP endonuclease nicks the backbone; with this the key 2,1,3 is right
+8795|doubt||100% assumes every offspring can show the maternal effect; with two sons and two daughters a homozygous recessive female fits too (sons do not express it in their offspring)
+8854|q|["plot of pulse pressure vs. cardiac output","plot of pulse pressure vs. cardiac output at constant diastolic pressure"]|the slope is three times TPR only if diastolic pressure is held fixed
+8864|q|["how many bands will be observed in the radiograph","how many different bands can be observed in the radiograph after several rounds of replication"]|the number depends on the generation (one band after one round); 4 holds for later rounds
+8873|doubt||5' RACE is used to find unknown 5' ends of transcripts, not to quantify mRNAs, and the adapter is there to give a known priming site; choice Y is a weak reason
+8901|q|["class switching in plasma cells","class switching in B cells"]|class switching happens in activated B cells, not in plasma cells
+8914|a|1,3,2,4|food enters the mouth, salivary amylase starts digestion, peristalsis moves the bolus, then gastrin is released; the key puts gastrin before food enters the mouth
+8923|doubt||papain (a cysteine protease like the lysosomal cathepsins) is also very stable at lysosomal pH, arguably more so than pepsin
+8944|q|["If a flower has a critical night length","If a short-day plant has a critical night length"]|a long-day plant with this critical night length would flower under W, X and Y instead
+9189|q|["from hydrophobic monomers that can be found within the cell wall. Which of the following is this monomer","from the monomers of a hydrophobic polymer found within the cell wall. Which of the following is this polymer"]|lignin is a polymer, not a monomer
+9237|q|["contains only one species. What bizarre property does this species have that makes it unique","contains very few species. What bizarre property do these species have that makes them unique"]|Cycliophora has at least two described species (Symbion pandora and S. americanus)
+9237|doubt||the females, dwarf males and larvae of Symbion also lack a mouth when born, so W (born without a mouth) is arguably right too
+9242|q|["different types of biofuel into ethanol","different types of biomass into ethanol"]|the bacterium turns biomass into ethanol; ethanol is itself the biofuel
+9242|q|["convert biofuel to ethanol","convert biomass to ethanol"]|same slip in the second sentence
+9244|q|["bacterial cell membrane","bacterial cell wall"]|the crystal violet and iodine complex is held in the cell wall, not bonded to the membrane
+9287|q|["repeated division of cells without cytokinesis","repeated division of nuclei without cytokinesis"]|cells cannot divide without cytokinesis; it is the nuclei that divide
+9364|doubt||a hydrogen bond from residue i to i+4 needs at least 5 residues; 4 is the common quiz answer for one turn of 3.6 residues
+9369|q|["Trichloroethane","Trichloroethene"]|the ANAS Dehalococcoides cultures degrade trichloroethene (TCE), not trichloroethane
+9370|q|["break down the trichloroethane","break down the trichloroethene"]|Dehalococcoides dechlorinates trichloroethene, not trichloroethane
+9382|q|["forms differentiated filaments. What is the specific name for these differentiated filaments, which allow some cells to perform photosynthesis while others can specialize in nitrogen fixation","forms differentiated filaments, in which some cells perform photosynthesis while others specialize in nitrogen fixation. What is the specific name for these nitrogen-fixing cells"]|heterocysts are cells within the filament, not filaments
+9423|doubt||many algae have isomorphic alternation of generations; Ulva, the usual textbook example, is at least as right as Cladophora and should be accepted
+9425|rm||no choice is right: the alga does not stay warm (unsaturated fats keep its membranes fluid), and Y (producing fats keeps them warm) is false
+9467|a|ALL|double helix, stem loops, bulges and pseudoknots are all elements of nucleic acid secondary structure
+9484|doubt||troponin is a regulatory protein on muscle thin filaments and is not usually listed as a cytoskeletal protein, so 2 and 4 may be the answer
+9726|q|["double ring nitrogen base with an amine group","double ring nitrogen base with an amine group but no carbonyl group"]|guanosine (Z) is also a purine with an amine group on ribose, so two choices are right
+9759|q|["Dicots","Eudicots"]|the question asks for clades and dicots are not a clade
+9791|doubt||statement 1 is false (photosynthesis also needs water, CO2 and minerals, not only sunlight), yet ALL counts it
+9841|q|["elongated directly green cells under the waxy cuticle","elongated green cells under the upper epidermis"]|palisade cells lie under the epidermis, not directly under the cuticle
+9953|q|["phosphoester hydrolysis","phosphate hydrolysis"]|ATP to ADP and pyrophosphate hydrolysis break phosphoanhydride bonds, not phosphoesters
+9965|q|["undergo only the oxidative phase of the pentose phosphate pathway, followed by gluconeogenesis","run the oxidative and then the non-oxidative phase of the pentose phosphate pathway, followed by gluconeogenesis"]|recycling to gluconeogenesis needs the non-oxidative phase; only the oxidative phase is run when both NADPH and ribose 5-phosphate are needed
+10010|doubt||GPI-anchored proteins are usually classed as integral or lipid-anchored, not peripheral, so statement 1 is disputed (answer may be 3 only)
+10055|doubt||plants also have NADH-dependent glutamate synthase, so NADH should be accepted besides ferredoxin
+10056|q|["die in birth","be non-viable"]|the lethal monosomies and trisomy 14 are lost as embryos or fetuses, not at birth
+8739|doubt||FSH, LH and TSH are all paralogs of hCG (glycoprotein-hormone family arising from gene duplication, sharing the alpha subunit); FSH (X) is as much a paralog as LH (Y), so the choice has two valid answers unless the intent is the single closest paralog.
+8740|q|["1) Nicking by DNA glycosylase 2) Base removal by AP endonuclease","1) Nicking by AP endonuclease 2) Base removal by DNA glycosylase"]|DNA glycosylase removes the damaged base and AP endonuclease nicks the backbone, so the two enzymes are swapped in the question. With them corrected the key order 2,1,3 (base removal, then nicking, then flap removal) is right.
+8914|a|1,3,2,4|Salivary amylase begins starch digestion in the mouth, then peristalsis carries the bolus down the esophagus, then gastrin is secreted in the stomach. Gastrin (4) cannot precede food entering the mouth (1), so the key order 4,1,3,2 is impossible.
+== SECOND
+8730|drop|
+8739|q|["is a paralog of hCG","is the closest paralog of hCG"]
+8740|q|["1) Nicking by DNA glycosylase 2) Base removal by AP endonuclease","1) Nicking by AP endonuclease 2) Base removal by DNA glycosylase"]
+8795|rm|
+8854|drop|
+8864|q|["how many bands will be observed in the radiograph","how many different bands can be observed in the radiograph after several rounds of replication"]
+8873|drop|
+8901|q|["class switching in plasma cells","class switching in B cells"]
+8914|a|1,3,2,4
+8923|drop|
+8944|q|["If a flower has a critical night length","If a short-day plant has a critical night length"]
+9189|q|["from hydrophobic monomers that can be found within the cell wall. Which of the following is this monomer","from the monomers of a hydrophobic polymer found within the cell wall. Which of the following is this polymer"]
+9237|drop|
+9237|drop|
+9242|q|["different types of biofuel into ethanol","different types of biomass into ethanol"]
+9242|q|["convert biofuel to ethanol","convert biomass to ethanol"]
+9244|drop|
+9287|q|["repeated division of cells without cytokinesis","repeated division of nuclei without cytokinesis"]
+9364|drop|
+9369|drop|
+9370|drop|
+9382|q|["forms differentiated filaments. What is the specific name for these differentiated filaments, which allow some cells to perform photosynthesis while others can specialize in nitrogen fixation","forms differentiated filaments, in which some cells perform photosynthesis while others specialize in nitrogen fixation. What is the specific name for these nitrogen-fixing cells"]
+9423|both|Ulva
+9425|rm|
+9467|drop|
+9484|drop|
+9726|q|["double ring nitrogen base with an amine group","double ring nitrogen base with an amine group but no carbonyl group"]
+9759|q|["Dicots","Eudicots"]
+9791|drop|
+9841|drop|
+9953|q|["phosphoester hydrolysis","phosphate hydrolysis"]
+9965|q|["undergo only the oxidative phase of the pentose phosphate pathway, followed by gluconeogenesis","run the oxidative and then the non-oxidative phase of the pentose phosphate pathway, followed by gluconeogenesis"]
+10010|drop|
+10055|both|NADH
+10056|q|["die in birth","be non-viable"]
+8739|q|["is a paralog of hCG","is the closest paralog of hCG"]
+8740|q|["1) Nicking by DNA glycosylase 2) Base removal by AP endonuclease","1) Nicking by AP endonuclease 2) Base removal by DNA glycosylase"]
+8914|a|1,3,2,4
+== APPLIED
+8739|q|["is a paralog of hCG","is the closest paralog of hCG"]
+8740|q|["1) Nicking by DNA glycosylase 2) Base removal by AP endonuclease","1) Nicking by AP endonuclease 2) Base removal by DNA glycosylase"]
+8864|q|["how many bands will be observed in the radiograph","how many different bands can be observed in the radiograph after several rounds of replication"]
+8901|q|["class switching in plasma cells","class switching in B cells"]
+8914|a|1,3,2,4
+8944|q|["If a flower has a critical night length","If a short-day plant has a critical night length"]
+9189|q|["from hydrophobic monomers that can be found within the cell wall. Which of the following is this monomer","from the monomers of a hydrophobic polymer found within the cell wall. Which of the following is this polymer"]
+9242|q|["different types of biofuel into ethanol","different types of biomass into ethanol"]
+9242|q|["convert biofuel to ethanol","convert biomass to ethanol"]
+9287|q|["repeated division of cells without cytokinesis","repeated division of nuclei without cytokinesis"]
+9382|q|["forms differentiated filaments. What is the specific name for these differentiated filaments, which allow some cells to perform photosynthesis while others can specialize in nitrogen fixation","forms differentiated filaments, in which some cells perform photosynthesis while others specialize in nitrogen fixation. What is the specific name for these nitrogen-fixing cells"]
+9423|ac|Ulva
+9726|q|["double ring nitrogen base with an amine group","double ring nitrogen base with an amine group but no carbonyl group"]
+9759|q|["Dicots","Eudicots"]
+9953|q|["phosphoester hydrolysis","phosphate hydrolysis"]
+9965|q|["undergo only the oxidative phase of the pentose phosphate pathway, followed by gluconeogenesis","run the oxidative and then the non-oxidative phase of the pentose phosphate pathway, followed by gluconeogenesis"]
+10055|ac|NADH
+10056|q|["die in birth","be non-viable"]

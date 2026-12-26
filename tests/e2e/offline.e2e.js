@@ -10,20 +10,36 @@ const assert = require('node:assert');
 const { chromium, startServer, routeCdn } = require('./helpers');
 
 let server; let browser; let base;
-test.before(async () => {
+test.before(async () => { browser = await chromium.launch(); });
+test.after(async () => { await browser.close(); });
+// (A server for each test, as each one's network is cut for good.)
+test.beforeEach(async () => {
   server = await startServer();
+  // WebKit doesn't say how fast the connection is, and a busy Mac's first
+  // figures can come in slowly enough to put the rest off for another day
+  // (sw.js, saveFigures): said here, as Chromium says it.
+  if (process.env.SB_E2E_BROWSER === 'webkit') server.swStart = "Object.defineProperty(self.navigator, 'connection', { value: { effectiveType: '4g', downlink: 10, saveData: false } });\n";
   // Service workers need a secure context; js/site.js registers on localhost.
   base = server.url.replace('127.0.0.1', 'localhost');
-  browser = await chromium.launch();
 });
-test.after(async () => { await browser.close(); await server.close(); });
+test.afterEach(async () => { if (server) await server.close(); });
 
-async function workerContext(block) {
+// Cuts the network: the server is gone, and the browser says it's
+// offline. WebKit can't be put offline once a service worker runs (every page
+// ends in "WebKit encountered an internal error"), so there the pages are
+// only told so.
+async function cutNetwork(ctx) {
+  await server.close();
+  server = null;
+  if (process.env.SB_E2E_BROWSER === 'webkit') await ctx.addInitScript(() => Object.defineProperty(Navigator.prototype, 'onLine', { get: () => false }));
+  else await ctx.setOffline(true);
+}
+
+async function workerContext() {
   const ctx = await browser.newContext({ serviceWorkers: 'allow' });
   await routeCdn(ctx);
   // Nothing reaches Supabase or the PeerJS broker.
   await ctx.route(/supabase\.co|peerjs\.com/, (r) => r.abort());
-  if (block) await ctx.route(block, (r) => r.abort());
   return ctx;
 }
 
@@ -32,7 +48,9 @@ async function workerContext(block) {
 async function visitAndSave(ctx, bankShare) {
   const page = await ctx.newPage();
   page.errors = [];
-  page.on('pageerror', (e) => page.errors.push(e.message));
+  // (WebKit reports a request that failed as an error of the page's, though
+  // the page dealt with it: those are the network being cut.)
+  page.on('pageerror', (e) => { if (!/^(Fetch API cannot load|FetchEvent\.respondWith received an error)/.test(e.name)) page.errors.push(`${e.name}: ${e.message}`); });
   await page.goto(base, { waitUntil: 'load' });
   // (The home page loads no question data of its own, so the bank's
   // addresses are worked out from meta.json here, as SBData.bankUrls does.)
@@ -52,6 +70,15 @@ async function visitAndSave(ctx, bankShare) {
   return page;
 }
 
+// Play has counted every question it could load; if not, says what it waits for.
+async function allCounted(page) {
+  await page.waitForFunction(() => /match your settings(?! so far)/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 })
+    .catch(async (err) => {
+      const state = await page.evaluate(() => ({ says: document.getElementById('matchCount').textContent, loaded: SBData.parts.size, of: SBData.meta && SBData.meta.tournaments.length, online: navigator.onLine }));
+      throw new Error(`${err.message} ${JSON.stringify(state)}`);
+    });
+}
+
 test('after one visit, the whole site works offline', async () => {
   const ctx = await workerContext();
   const page = await visitAndSave(ctx, 1);
@@ -68,18 +95,20 @@ test('after one visit, the whole site works offline', async () => {
     assert.ok(Date.now() < until, 'the figures were saved');
     await page.waitForTimeout(500);
   }
-  await ctx.setOffline(true);
+  await cutNetwork(ctx);
 
   // Every page opens.
   for (const p of ['', 'about', 'tips', 'set-list', 'frequency-list', 'stars', 'login', 'set']) {
     const res = await page.goto(base + p, { waitUntil: 'load' });
     assert.strictEqual(res.status(), 200, p);
-    assert.match(await page.title(), /^SBReader - /, p);
+    // (asked in the page, waiting: Playwright's own page.title() says "Loading
+    // <address>" when WebKit is still between two pages)
+    await page.waitForFunction(() => /^SBReader - /.test(document.title), null, { timeout: 15000 }).catch(async (err) => { throw new Error(`/${p}: ${err.message} title: ${await page.title()}`); });
   }
 
   // Play: the whole bank, a question read, buzzed and graded.
   await page.goto(base + 'solo', { waitUntil: 'load' });
-  await page.waitForFunction(() => /match your settings(?! so far)/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
+  await allCounted(page);
   assert.doesNotMatch(await page.locator('#matchCount').innerText(), /saved/);
   await page.locator('#nextBtn').click();
   await page.waitForTimeout(600);
@@ -106,7 +135,7 @@ test('after one visit, the whole site works offline', async () => {
 
   // Any other address never saved.
   await page.goto(base + 'no-such-page', { waitUntil: 'load' });
-  assert.match(await page.title(), /Offline/);
+  await page.waitForFunction(() => /Offline/.test(document.title), null, { timeout: 15000 });
   assert.match(await page.locator('h1').innerText(), /You're offline/);
 
   assert.deepStrictEqual(page.errors, []);
@@ -115,11 +144,12 @@ test('after one visit, the whole site works offline', async () => {
 
 test('offline with part of the bank saved, Play plays what is saved and says what is missing', async () => {
   // The tournaments from a to m never arrive.
-  const ctx = await workerContext(/\/data\/bank\/[a-m][^/]*\.json/);
+  server.down = /\/data\/bank\/[a-m][^/]*\.json/;
+  const ctx = await workerContext();
   const page = await visitAndSave(ctx, 1 / 3);
-  await ctx.setOffline(true);
+  await cutNetwork(ctx);
   await page.goto(base + 'solo', { waitUntil: 'load' });
-  await page.waitForFunction(() => /match your settings(?! so far)/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
+  await allCounted(page);
   assert.match(await page.locator('#matchCount').innerText(), /\d+ tournaments aren't saved on this device/);
   await page.locator('#nextBtn').click();
   await page.waitForTimeout(600);
