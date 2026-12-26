@@ -93,15 +93,44 @@
     resultsEl.replaceChildren(...items.map(renderCard));
   }
 
+  // What is typed, ticked or pressed before the filters are wired is kept, and
+  // done once they are: on a slow phone a search made while the page said
+  // "Loading…" was forgotten, and every question was listed instead. (After
+  // that, the filters keep it themselves until the bank is in.)
+  const early = { boxes: new Map(), typed: null, press: '' };
+  function keepEarly() {
+    const box = document.getElementById('searchBox');
+    const stop = new AbortController();
+    const on = (el, type, fn) => el.addEventListener(type, fn, { signal: stop.signal });
+    const asked = (press) => { early.typed = box.value; if (press) early.press = press; };
+    on(box, 'input', () => asked(''));
+    on(box, 'keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); asked('search'); } });
+    on(document.getElementById('searchBtn'), 'click', () => asked('search'));
+    on(document.getElementById('randomBtn'), 'click', () => asked('random'));
+    [...document.querySelectorAll('input[name="searchType"]'), ...['ignoreWordOrder', 'exactWords', 'hideAnswers'].map((id) => document.getElementById(id))]
+      .forEach((el) => on(el, 'change', () => { if (el.type === 'radio') early.boxes.forEach((v, k) => { if (k.type === 'radio') early.boxes.delete(k); }); early.boxes.set(el, el.checked); }));
+    return () => stop.abort();
+  }
+  function doEarly() {
+    early.boxes.forEach((checked, el) => { el.checked = checked; el.dispatchEvent(new Event('change')); });
+    if (early.typed === null) return;
+    if (ui.searchBox.value !== state.search) state.exactAnswer = '';
+    state.search = ui.searchBox.value;
+    state.page = 1;
+    if (early.press) state.random = early.press === 'random';
+  }
+
   // The filters are drawn and work as soon as the list of tournaments
   // (meta.json, a few KB) is in, before the bank: until December 24, 2026
   // they waited for it, and the results jumped down when they appeared. Until
   // meta.json arrives the page has the same boxes, switched off
   // (database.html), and the tournaments' button.
   function init() {
+    const stopEarly = keepEarly();
     SBData.enhanceMultiSelect(document.getElementById('tournamentSelect'));
     window.addEventListener('sb-bank-part', preview);
     const metaReady = SBData.loadMeta().then(() => {
+      stopEarly();
       subjectItems = SBData.meta.subjects.map((s) => ({ value: s.key, label: s.label, subjectAttr: s.key }));
       buildChips(document.getElementById('subjectChips'), subjectItems, 'subjects', (i) => i.label);
 
@@ -155,11 +184,11 @@
         state.page = 1;
         render();
       };
-      searchBox.addEventListener('input', debounce(runSearch, 220));
+      searchBox.addEventListener('input', debounce(() => { if (historyMode === 'replace') historyMode = 'type'; runSearch(); }, 220));
       // Search, Enter and Random are a new entry in the browser's history;
       // typing and the filters only update the address.
-      searchBox.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); state.random = false; historyMode = 'push'; runSearch(); } });
-      document.getElementById('searchBtn').addEventListener('click', () => { state.random = false; historyMode = 'push'; runSearch(); });
+      searchBox.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); state.random = false; historyMode = 'search'; runSearch(); } });
+      document.getElementById('searchBtn').addEventListener('click', () => { state.random = false; historyMode = 'search'; runSearch(); });
       document.getElementById('randomBtn').addEventListener('click', () => {
         if (searchBox.value !== state.search) state.exactAnswer = '';
         state.search = searchBox.value;
@@ -213,19 +242,22 @@
       });
 
       ui = { searchBox, typeRadios, ignoreOrder, exactWords, tSelect, firstYear, lastYear };
-      applyAddress();
+      applyAddress(early.typed !== null);
+      doEarly();
       // Back and Forward go through the searches made.
-      window.addEventListener('popstate', () => { applyAddress(); historyMode = 'none'; render(); });
+      window.addEventListener('popstate', () => { settled = location.pathname + location.search + location.hash; applyAddress(); historyMode = 'none'; render(); });
       syncFilters();
       wired = true;
-      preview();
+      if (early.typed !== null || early.boxes.size) render();
+      else preview();
     });
     Promise.all([metaReady, SBData.load()]).then(() => {
       window.removeEventListener('sb-bank-part', preview);
       // (Anything typed or picked meanwhile is in `state` by then.)
       return (state.search && !state.exactAnswer ? SBData.searchReady(state.searchType) : Promise.resolve()).then(() => {
         ready = true;
-        historyMode = 'replace';
+        // A search pressed while the bank was coming in is a new entry too.
+        historyMode = early.press || ['push', 'search'].includes(historyMode) ? 'push' : 'replace';
         render();
         SBData.prepareSearch();
       });
@@ -270,7 +302,13 @@
      from before (database?tournament=, database?answer=&subject=) are of
      this form and still work. "Hide answers" is a setting of this device
      and stays out of the address. */
-  let historyMode = 'replace'; // how the next render records the address: 'push', 'replace' or 'none'
+  // How the next render records the address: 'push', 'search' (Enter or the
+  // Search button), 'replace', 'type' (a search still being typed) or 'none'.
+  let historyMode = 'replace';
+  // The address before anything was typed: Enter puts it back in its place in
+  // the history and adds the new search after it, so a pause while typing
+  // doesn't write over the search before.
+  let settled = location.pathname + location.search + location.hash;
   let applying = false;
   let ui = null;
   const LIST_PARAMS = [['subject', 'subjects'], ['qtype', 'qtypes'], ['format', 'formats'], ['level', 'levels'], ['visual', 'visuals'], ['tournament', 'tournaments']];
@@ -303,12 +341,21 @@
     if (mode === 'none' || !ui) return;
     const qs = addressQuery();
     const want = location.pathname + (qs ? '?' + qs : '') + location.hash;
-    if (want === location.pathname + location.search + location.hash) return;
-    try { history[mode === 'push' ? 'pushState' : 'replaceState'](null, '', want); } catch (e) { /* the address stays */ }
+    const now = location.pathname + location.search + location.hash;
+    try {
+      if (mode === 'search' && want !== settled) {
+        if (now !== settled) history.replaceState(null, '', settled);
+        history.pushState(null, '', want);
+      } else if (mode === 'push' && want !== now) history.pushState(null, '', want);
+      else if (want !== now) history.replaceState(null, '', want);
+    } catch (e) { /* the address stays */ }
+    if (mode !== 'type') settled = want;
   }
   // Sets the filters and the form from the address (on opening the page,
   // and on Back or Forward).
-  function applyAddress() {
+  // `keepBox`: someone is typing in the search box already, and changing it
+  // under them loses letters on an iPhone.
+  function applyAddress(keepBox) {
     const url = new URLSearchParams(location.search);
     const list = (k) => (url.get(k) || '').split(',').map((x) => x.trim()).filter(Boolean);
     const int = (k) => { const n = parseInt(url.get(k), 10); return Number.isFinite(n) ? n : null; };
@@ -326,7 +373,7 @@
       const answer = url.get('answer') || '';
       state.search = answer || url.get('query') || '';
       state.exactAnswer = answer ? SBData.answerKey({ answer: { text: answer } }) : '';
-      ui.searchBox.value = state.search;
+      if (!keepBox && ui.searchBox.value !== state.search) ui.searchBox.value = state.search;
       state.searchType = ['question', 'answer'].includes(url.get('searchType')) ? url.get('searchType') : 'all';
       ui.typeRadios.forEach((r) => { r.checked = r.value === state.searchType; });
       state.ignoreWordOrder = url.get('ignoreWordOrder') !== 'false';

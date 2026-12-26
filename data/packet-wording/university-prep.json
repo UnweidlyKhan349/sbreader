@@ -14,7 +14,7 @@
 "55426":{"al":"Y) INCREASE FORWARD AND BACKWARD REACTIONS EQUALLY"},
 "55427":{"al":"RIGHT OR TOWARD THE PRODUCTS"},
 "55428":{"al":"Y) 4500 JOULES"},
-"55430":{"al":"Z) IRON"},
+"55430":{"q":"A massive star fuses with which element before undergoing core collapse and becoming a supernova?","al":"Z) IRON"},
 "55435":{"al":"NATIONAL IGNITION FACILITY (ACCEPT NIF)"},
 "55436":{"al":"W) ETHYLENE"},
 "55437":{"al":"INDOLEACETIC ACID OR IAA"},
@@ -22,6 +22,7 @@
 "55439":{"al":"BACK/REVERSE TITRATION"},
 "55442":{"al":"Z) VENUS"},
 "55443":{"al":"PERFECT/IDEAL ABSORPTION"},
+"55445":{"q":"What principle states that a proper subset of S is any subset of S other than S itself?"},
 "55446":{"al":"Y) ALKALINE BATTERIES"},
 "55448":{"al":"X) CHOLECYSTOKININ"}
 }

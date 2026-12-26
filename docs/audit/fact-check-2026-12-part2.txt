@@ -1,0 +1,1710 @@
+# Fact check of the whole bank (docs/audit/HANDOFF.md, "The fact check"). Part 2: chunks 41-46, 59-87. Same form as part 1.
+== READER
+15093|doubt||Key 2 and 3 counts phenol (from ethoxybenzene) as an alcohol and, under 'vigorous' HI, excludes dimethyl ether although propanol from the formate would equally become the iodide; under mild HI dimethyl ether does give methanol.
+15105|q|["adds K-selectride","adds KHMDS"]|K-selectride is a hydride reducing agent: it would reduce the ketone, so no enol ether could form; the question treats it as the base.
+15146|q|["can resolve in inverse seconds?","can resolve in seconds?"]|The choices are times (10^-11 s), not inverse seconds.
+15160|doubt||With the single NHC along z, the empty d orbital of a d8 metal is the sigma-antibonding d_z2, not d_(x^2 - y^2) (nonbonding), and the HOMO is nonbonding or at most weakly pi-antibonding, not clearly antibonding.
+15374|a|Z|HCN is far less ideal than NH3: bp 26 C against -33 C, dipole 3.0 D against 1.5 D, van der Waals a about 11-13 against 4.2 L^2 bar/mol^2.
+15407|q|["At atmospheric pressure, methane hydrates","At a pressure of 40 atmospheres, methane hydrates"]|At 1 atm methane hydrate decomposes near -80 C; 4 C needs about 40 atm.
+15407|q|["at STP as","at 40 atmospheres and 0 degrees celsius as"]|At STP (1 atm) hydrate formation is not spontaneous, so the keyed negative delta G holds only under pressure.
+15502|q|["predicted bond dissociation energy","predicted zero-point energy"]|A harmonic oscillator never dissociates; the quantity that goes as mass^(-1/2) is the zero-point (vibrational) energy.
+15527|doubt||O2 alone oxidizes a graphene surface mainly to epoxides (ethers, choice Z); hydroxyls (keyed W) need a source of hydrogen, and graphene oxide carries both.
+15531|q|["what is the specific heat capacity of the styrofoam cup","what is the heat capacity of the styrofoam cup"]|J/K is the unit of heat capacity; specific heat capacity is per gram and no mass of the cup is given.
+15624|q|["for his AP Chemistry lab.","for his AP Chemistry lab and mixes them together."]|With two separate solutions there is no single proton concentration to rank; the key holds for the mixture.
+15634|doubt||Cyclobutadiene (W) also has every carbon sp2 in a ring of alternating double bonds and is normally called conjugated (though antiaromatic), so W and Y can both be chosen.
+15774|a|2R|Cv goes from 3/2 R at 2 K (translation only) to about 7/2 R at 2000 K (rotation and vibration active), a rise of 2R; even with vibration frozen it would be R, never R/2.
+15816|doubt||Below about 75 C n-hexane's vapor pressure is both higher and rising faster in absolute terms than ethanol's (about 2.5 against 2.0 kPa/K at 60 C); ethanol's rises faster only relatively or at higher temperatures.
+15832|a|4/3|Reversible adiabatic expansion 1 to 8 L: He (gamma 5/3) does 1.5 x (1 - 1/4) = 1.125 L atm, CH4 (gamma 4/3) does 3 x (1 - 1/2) = 1.5 L atm, ratio 4/3.
+15832|q|["is expanded to a final volume","is reversibly expanded to a final volume"]|Without saying reversible the adiabatic work is not determined.
+16048|q|["released by a photon undergoing a transition","released by an electron undergoing a transition"]|The electron, not the photon, makes the transition.
+16089|doubt||The geometry of Fe(CN)4^(2-) is not given: tetrahedral d6 has 4 unpaired electrons, square planar gives 0 or 2; the key 0 assumes square planar low spin.
+16174|q|["at 25 degrees Celsius","at their normal boiling points"]|Methane cannot be vaporized at 25 C (critical temperature -83 C); the order is the same at the boiling points.
+16254|q|["to help convert lithium cations into neutral metallic lithium","to take up lithium cations"]|A lithium-ion cathode never makes metallic lithium; Li+ intercalates and cobalt is reduced.
+16318|q|[", a ring-forming reaction usually performed at cold temperatures",", a ring-forming reaction"]|Diels-Alder reactions are usually run at room temperature or with heating, not cold.
+16319|a|1, 2, and 3|A pure metallic crystal has no residual entropy: it approaches zero as T goes to 0 (third law), so statement 3 is also true.
+16479|doubt||Mixed-acid nitration of toluene gives mainly 2-nitrotoluene (about 60%, para about 37%); the unexplained 'aluminum catalyst' is the only ground for keying para.
+16506|q|["with a wavelength of at most 120 nanometers","with a wavelength of about 120 nanometers"]|Hydrogen's 1 to 2 absorption is a line at 121.6 nm; shorter wavelengths do not all excite it.
+16568|doubt||The data give -533 kJ/mol (1600 kJ for 3 mol CH4), but methane's enthalpy of combustion is -890 kJ/mol; the question states a false value for methane.
+16792|rm||A single weak acid has equally spaced equivalence points (6 and 12 mL), so 6 and 18 mL fits none of the choices; with 12 mL, oxalic, carbonic and phosphoric acid could all be argued.
+16865|a|Y|Methionine's side chain is CH2CH2SCH3, one carbon longer than selenocysteine's CH2SeH, so it can never give selenocysteine; only cysteine has the right skeleton (Y, with sodium hydroselenide).
+16996|a|4/3|Each carbon has four valence electrons shared over three C-C bonds (3 sigma plus 1 pi per 3 bonds), bond order 4/3; 1.5 is benzene.
+17033|a|X|In a sodium-sulfur battery molten sulfur is the cathode (positive electrode material); the porous carbon or graphite is only its current collector.
+17080|a|1|A diatomic molecule has 3N - 5 = 1 normal mode (its stretch); 5 counts translations and rotations, which are not normal vibrational modes.
+17108|q|["two non-polar ideal gas molecules","two non-polar gas molecules"]|Ideal gas molecules exert no forces on each other.
+17178|rm||Two choices work: 0.1 M chloride precipitates PbCl2 and leaves Ba2+ in solution (the classic group test), as does the keyed hydroxide with Pb(OH)2.
+17607|doubt||Antimony mononitride (keyed) is not a stable compound under ordinary conditions, so it is doubtful that any of the three forms a stable 1:1 nitride.
+17694|doubt||+6 comes only from forcing Bi to -3; MnBi2 is a high-pressure intermetallic in which manganese is nothing like Mn(VI).
+18647|q|["If the reaction goes to completion and","If the reaction goes to completion with neither gas left over and"]|Without knowing that neither reactant is in excess, the initial mass of oxygen cannot be found.
+19501|q|["nitrous oxide","nitric oxide"]|Nitrous oxide (N2O) is not a major automobile pollutant, so as written Y is also right; the pollutant meant is nitric oxide
+19868|q|["As you move down from left to right across a period","As you move from left to right across a period"]|Moving along a period is not moving down, and moving down increases radius
+19997|doubt||Key says the nonpolar portion, but nail polish resin (nitrocellulose) is polar and acetone dissolves it largely through its polar C=O group; textbooks differ
+20196|q|["between voltaic cells","between half-cells"]|Cell potential drives electrons between the two half-cells of a voltaic cell
+20339|q|["compared to products, reactants are","compared to reactants, products are"]|As written the key (lower in energy) is backwards, and W and Z are both right; swapping reactants and products makes Y the single answer
+20567|q|["following four compounds","following four substances"]|Hydrogen, helium, argon and bromine are elements, not compounds
+20601|q|["Contains an ionic carbon-magnesium bond","Contains a highly polar carbon-magnesium bond"]|The C-Mg bond is polar covalent, so X as written is a second false choice beside the key W
+20638|q|["reduces the mercury rearrangement","reduces the organomercury intermediate"]|There is no mercury rearrangement; NaBH4 reduces the organomercury compound
+20648|doubt||Key says 1 only, but statement 2 is also true as written: carbonyl groups do have a pi to pi* transition (near 190 nm) besides the n to pi* one
+20692|q|["following macrocyclic compounds","following compounds"]|Benzene and 2,3-epoxy-2-methylpentane are not macrocycles
+20705|q|["mole fraction of each metal in an alloy","mole fraction of each phase in an alloy"]|The lever rule gives the amount of each phase from a phase diagram, not the fraction of each metal
+20854|doubt||Atomic-layer deposition is used in making both transistors and LEDs, and neither device is made by it alone, so Z is no more right than X
+20919|q|["different enantiomers","different stereoisomers"]|CH2FCl is achiral, so it has no enantiomers; the key 1 is right for stereoisomers (otherwise the key should be 0)
+20944|rm||Both H2N^- and O^(2-) are stronger bases than hydroxide and are leveled by water, so X and Z are both right
+20989|q|["How many enantiomers does testosterone have?","How many stereoisomers does testosterone have?"]|A molecule has only one enantiomer; 64 (2^6) counts stereoisomers
+21011|rm||Boron trichloride and carbon dioxide are both Lewis acids and not Bronsted-Lowry acids, so W and X are both right
+21012|doubt||Mixing metal powders and pressing them in a mold is powder metallurgy; sintering is only the later heating step, which the question does not mention, so powder metallurgy should be the answer or also accepted
+21484|doubt||Key says carbon-carbon triple, but the triple bond's sp carbons have the least p character (sp3 single bond has the most); counting pi bonds, double and triple both average 5/6 p
+21487|doubt||The Lennard-Jones potential has the dispersion term going as r^-6 (key -7 is the force), so -6 should be accepted or be the key
+21508|doubt||In the usual crystal field diagram for square planar, d_xy lies above d_(z^2), giving 1 and 2; key 1 only follows the sigma-only ligand field order
+21686|doubt||Boc and Fmoc can also protect alcohols (as carbonates), though they are mainly amine protecting groups, so 1 only is questionable
+21707|q|["porous coordination polymers","porous crystalline polymers"]|Covalent organic frameworks are held by covalent bonds and are not coordination polymers (that term means metal-organic frameworks)
+21767|q|["(big dick energy)","(bond dissociation energy)"]|BDE means bond dissociation energy; the parenthetical is a crude joke
+21821|q|["substituting hydrogen for deuterium","substituting deuterium for hydrogen"]|Putting hydrogen in place of deuterium would speed the reaction up; the kinetic isotope effect slowdown comes from deuterium replacing hydrogen
+21918|rm||Silver as well as copper resists hydrochloric and dilute sulfuric acid and fumes in nitric acid, so X and Y both fit
+22096|a|3/2|Cyclobutadiene has four C-C bonds, two double and two single (Huckel pi bond order 0.5 each), so the average is 6/4 = 1.5
+22153|q|["Co(H2O)6^(3-)","Co(H2O)6^(3+)"]|The hexaaquacobalt(III) ion has charge 3+, not 3-
+22154|q|["you add sodium bicarbonate to your product, forming two layers","you add aqueous sodium bicarbonate to your product in diethyl ether, forming two layers"]|No organic solvent is named, so which layer is on top cannot be known
+22236|q|["standard reduction potential of an electrochemical cell","standard potential of an electrochemical cell"]|A whole cell has a cell potential, not a reduction potential
+22260|a|1,2,3|PCl5 reacts with water to H3PO4 and 5 HCl: 1 kg (4.8 mol) gives about 50 mol of particles, more than NaNO3's 23.5 mol; Li2O gives about 134 mol
+22272|doubt||Iodine gas has a measured Cp of 36.9 J/mol K, about 9/2 R, because its vibration is active at room temperature; 7/2 R is the generic rigid diatomic value
+22307|q|["800 J,","800 J/mol,"]|Activation energy here must be per mole for the key to follow
+22308|rm||Calcium carbonate gives an orange-red flame, contradicting no burn color, and no other choice both fizzes in HCl and gives no color
+22879|q|["Antifreeze is a common additive in gasoline which","Antifreeze is a common additive which"]|antifreeze is added to engine coolant, not to gasoline
+22954|doubt||the key says pyrolysis, but conversion of biomass to fuel at high temperature AND high pressure without oxygen is usually hydrothermal liquefaction; pyrolysis is normally run near atmospheric pressure
+23058|q|["so the lower effective nuclear charge gives them a lower energy","so the higher effective nuclear charge gives them a lower energy"]|oxygen 2p electrons feel a higher effective nuclear charge than hydrogen 1s, and that is why they are lower in energy
+23249|doubt||the key 400 J takes Cp = 7/2 R; the measured Cp of Cl2 is 33.9 J/(mol K), which gives about 500 J
+23417|q|["network ionic solid","network solid"]|boron nitride is a covalent network solid, not an ionic one
+23489|a|1 only|in the Walsh diagram of AH2 the LUMO (4a1) falls as the angle opens while the HOMO (1b1) stays flat, so the LUMO energy and the gap both decrease; only the lone-pair average rises
+23669|q|["concentrated sulfuric acid","dilute sulfuric acid"]|concentrated sulfuric acid is an oxidizer (gives SO2, and passivates aluminum when cold); hydrogen comes from the dilute acid
+23728|a|Z|N2- has the highest-energy HOMO: its extra pi* electron is unbound (N2 has a negative electron affinity), while the F2- electron is held by about 3 eV
+23953|q|["displays cylindrical symmetry","displays cylindrical symmetry and has no nodal plane between the nuclei"]|sigma bonding and sigma antibonding orbitals are both cylindrically symmetric, so W and X are both right as written
+24146|q|["A radiolabeled alcohol","An isotopically labeled alcohol"]|oxygen-18 is stable, not radioactive
+24146|q|["original radiolabeled alcohol","original labeled alcohol"]|oxygen-18 is stable, not radioactive
+24194|q|["Mossbauer spectroscopy reveals","chemical analysis reveals"]|vanadium has no Mossbauer-active isotope, so Mossbauer spectroscopy cannot show its oxidation state
+25051|q|["the heat capacity of the vapor is 2.5R","the heat capacity of the vapor is at least 2.5R"]|I2 vibration is already largely active at 0 C (Cv is about 3.4R), so choice W is false as written and would be a second answer
+25591|q|["Novel molecular dynamics studies of protein structure have revealed that the contribution of hydrogen bonding to alpha helix stability has historically been vastly overstated. The study showed that the true greatest proportion of free energy relief is the interaction between strand-adjacent carbonyl groups. Which of the following molecular orbital interactions accounts for this phenomenon?","Besides hydrogen bonding, an interaction between adjacent carbonyl groups also helps to stabilize the alpha helix. Which of the following molecular orbital interactions accounts for this interaction?"]|no study shows the carbonyl-carbonyl interaction outweighs hydrogen bonding in the alpha helix; it is a smaller, additional stabilization
+25636|q|["Novel molecular dynamics studies of protein structure have revealed that the contribution of hydrogen bonding to alpha helix stability has historically been vastly overstated. The study showed that the true greatest proportion of free energy relief is the interaction between strand-adjacent carbonyl groups. Which of the following molecular orbital interactions accounts for this phenomenon?","Besides hydrogen bonding, an interaction between adjacent carbonyl groups also helps to stabilize the alpha helix. Which of the following molecular orbital interactions accounts for this interaction?"]|no study shows the carbonyl-carbonyl interaction outweighs hydrogen bonding in the alpha helix; it is a smaller, additional stabilization
+25846|q|["Which of the following anisotropic phases, similar to isotropic liquids but having long-range positional order and lacking planar layering, do manganese bismuth alloys take?","Which of the following anisotropic phases is similar to an isotropic liquid but has long-range orientational order and lacks planar layering?"]|nematics have orientational, not positional, long-range order, and manganese bismuth alloys are crystalline solids, not liquid crystals
+26200|q|["which consist of early transition metals intercalated into layers of graphene","which are thin layers of early transition metal carbides and nitrides"]|MXenes are 2D transition metal carbides, nitrides and carbonitrides, not metals intercalated into graphene
+26459|doubt||key is quantum tunneling, but molecules larger than zeolite pores do not tunnel into them; the accepted explanations are framework flexibility or reaction at the pore mouths and outer surface
+26564|q|["during nucleophilic substitution","during nucleophilic addition"]|ketones undergo nucleophilic addition, not substitution (they have no leaving group)
+26579|doubt||the Eyring analogue of the Arrhenius activation energy is usually taken to be the enthalpy of activation (as in question 26535, keyed W); the key X holds only for the Gibbs-energy form of the equation
+26663|rm||2-butene is symmetric and gives 2-bromobutane with or without peroxides, so X is right as well as Z
+26666|a|Z|with water mobile and a less polar stationary phase the least water-loving compound, hexane, elutes last; methanol leaves first (the set-up is also odd, since acetone mixes with water)
+26677|doubt||MO theory (Frost circle) for planar rings predicts cyclobutadiene and cyclooctatetraene to be diradicals, so 1 and 3; NONE holds only if their real distorted shapes are meant
+26735|doubt||a vacancy is a point defect, and in aluminum, a metal, that is the natural answer; Schottky strictly means paired vacancies in an ionic crystal, so point defect should at least be accepted
+26759|q|["would precipitate when hydrogen sulfide is bubbled through a highly basic solution containing the cation?","would precipitate as a sulfide when hydrogen sulfide is bubbled through a basic solution containing the cation, but not through a strongly acidic one?"]|CdS also precipitates from a highly basic solution, so Z is right as well as Y; only zinc needs the basic conditions
+26973|doubt||the key 1,2,3 puts HF above water, but CRC gas-phase dipole moments are HF 1.83 D and water 1.85 D (1,3,2); some textbooks list HF as 1.91 D
+52203|a|-4|Twice the equator is 8e7 m; PTFE is about 50 g/mol CF2 per 0.13 nm of chain, about 6.4e-13 g/m, so about 5e-5 g
+52283|a|1, 2, AND 3|The sigma 2s bonding MO lies below the atomic 2s orbitals by definition, so statement 1 is also true; 2 and 3 are true
+52441|doubt||1-bromomethanol is unstable and gives no useful Wittig ylide, while dibromomethane gives Ph3P=CHBr, a standard route to Z vinyl bromides, so the key "1" is probably wrong
+52512|doubt||H2 over Pd does not normally reduce a ketone, so the sequence would stop at butan-2-one; the key 2-butene assumes reduction to the alcohol and dehydration
+52470|q|["2,3-dimethylbutene","2,3-dimethyl-1-butene"]|Without a locant it may be 2,3-dimethyl-2-butene, which also has no peak above 3000 cm^-1, giving two right choices
+52537|q|["Hydrogen gas is most commonly produced via what process","Hydrogen gas can be produced via what process"]|Most hydrogen is made by steam reforming of natural gas, not electrolysis
+52670|q|["Mg2O3 (s) → Mg (s) + O2 (g)","2MgO (s) → 2Mg (s) + O2 (g)"]|Mg2O3 is not a compound and the equation is unbalanced
+52751|a|1, 2, 3, AND 4|"3-butanol" is just butan-2-ol numbered from the wrong end, so it is also an isomer of 1-butanol
+52841|q|["Any foreign substance added to water","Any solute dissolved in water"]|An insoluble foreign substance does not lower the freezing point, so W is also not true
+52923|a|1, 2, AND 4|Bohr proposed fixed circular orbits, not orbitals, which come from the quantum mechanical model
+53194|q|["make the electron geometry trigonal pyramidal","make the molecular geometry trigonal pyramidal"]|Trigonal pyramidal is a molecular geometry; with one lone pair the electron geometry is tetrahedral
+53245|a|1, 3, AND 4|Ammonia can also donate a proton (giving amide, NH2^-), so Bronsted-Lowry acid could apply
+53285|q|["is an electron donating group is not an electrophilic","is not an electron donating group in an electrophilic"]|The sentence is broken as written
+53322|q|["should Pan use","should Lucas use"]|Nobody called Pan is in the question
+53411|q|["scientists named a unit describing the number","scientists is the namesake of the number"]|Avogadro did not name a unit; the number is named after him
+53431|q|["known as the discoverer of radioactivity","known for pioneering research on radioactivity"]|Radioactivity was discovered by Henri Becquerel, not Marie Curie
+53706|a|3 ONLY|Graphene fractures in a brittle way in its plane, so it is neither ductile nor malleable; it is very thermally conductive
+53738|doubt||Poisoning is common to all catalysts; the challenge special to water-gas shift is over-reduction of the oxide catalyst by CO and H2 (choice Y)
+53739|rm||A highly concentrated (water-in-salt) electrolyte prevents both oxidation of water at the graphite and reduction of water at the zinc, so W and X are both right
+53908|q|["4 degrees celsius at atmospheric pressure, identify all of the following three thermodynamic quantities that increase as a result of the formation of methane clathrates at STP","4 degrees celsius at about 40 atmospheres, identify all of the following three thermodynamic quantities that increase as a result of the formation of methane clathrates under those conditions"]|At 1 atm methane clathrate does not form at 4 degrees Celsius (it needs roughly 40 atm), and it is not stable at STP
+53939|doubt||XeF2+ stays linear, so ionization cannot shrink its angle; PF3+ angles widen; the key "2 AND 3" is probably wrong
+54037|q|["organic sulfide","organic disulfide"]|A sulfide (thioether) is not turned into thiols by these reagents; disulfides are reduced to thiols
+54037|a|2 ONLY|Zinc (with acid) reduces disulfides to thiols; DMS does not reduce disulfides and iodine oxidizes thiols
+54121|doubt||Photolysis of Fe2(CO)9 with loss of one CO gives unstable Fe2(CO)8, which would show 2 or 3 carbonyl signals, not 5
+54759|a|3, 2, 1|Binding energy per nucleon is 7.98 MeV for O-16 and 7.07 MeV for He-4, so O-16 is the more stable; Li-4 is unbound
+54801|doubt||In general the rate-determining transition state is the highest in energy (statement 2), which need not be the step with the largest activation energy
+54868|q|["what is the density of","what is the density, in grams per cubic meter, of"]|No unit is asked for; 0.3 is right only in g/m^3
+54889|q|["Otto Hahn and Lisa Meitner discovered","Otto Hahn discovered"]|Nuclear isomerism was discovered by Otto Hahn alone in 1921
+54900|q|["translational kinetic energy K, what","translational kinetic energy per unit volume K, what"]|P = 2K/(3V); 2K/3 holds only if K is per unit volume
+54966|a|2|Doubling the path length doubles the measured absorbance; writing down a wrong molar absorptivity does not change what is measured
+55012|rm||Conductance over 10 cm without the electrode area or the molar conductivity of NaCl fixes no concentration, and 13 mg/kg does not follow (2 mS/cm would be about 1000 mg/kg)
+55024|doubt||Ba^2+ removes chromate as BaCrO4 and so pulls the equilibrium from dichromate towards chromate, which makes statement 2 arguably true
+55053|q|["what is its K_b","what is the K_b of its conjugate base"]|5 x 10^-10 is the Kb of acetate, not of acetic acid
+55193|q|["absorption of a free electron into the atom","ejection of a second electron from the atom"]|The Auger effect emits a second electron; it does not absorb a free one
+55215|doubt||In solid ammonia each molecule takes part in 6 hydrogen bonds; "2" holds only as a simplified average
+55251|q|["group \u007c metal","group 1 metal"]|A vertical bar stands where "1" belongs
+55251|q|["silica and other metals","silica and other oxides"]|Silica is not a metal
+55294|q|["combined with SiO,,","combined with oxygen,"]|Broken text; imitation diamond is cubic zirconia, ZrO2
+55344|q|["because it disproportionates to","because it decomposes to"]|CuI2 giving CuI and I2 is not a disproportionation: copper is reduced and iodine oxidized
+55388|rm||The enthalpy of formation of O2, an element in its standard state, is zero by definition at every temperature, so every choice is right
+55397|q|["carbon molecules","carbon atoms"]|A molecule does not contain carbon molecules
+55476|doubt||tert-Butyl chloride with KCN in water gives mostly tert-butyl alcohol and isobutylene, not the nitrile
+55486|doubt||The major resonance form of NCO^- puts the charge on oxygen, leaving nitrogen with formal charge 0; -1 holds only for the N=C=O form
+55496|a|W|With nothing said about the pre-exponential factors the usual comparison is that the higher activation energy gives the lower k at every temperature; nothing makes k of A overtake k of B
+55591|q|["NaPO4","Na3PO4"]|NaPO4 is not a formula for sodium phosphate
+55658|a|Z|Aluminum phosphate is insoluble, so no 0.2 molal solution exists; 0.4 molal phosphoric acid gives the most dissolved particles
+55754|q|["mole fraction of nitrogen in the air is 0.8899","mole fraction of nitrogen in a gas mixture is 0.8899"]|air is about 0.78 nitrogen, not 0.8899
+55754|q|["N2 in air when the atmospheric pressure is","N2 in the mixture when the total pressure is"]|goes with the repair above
+55783|doubt||key lists dz^2 as rising, but weaker-field water on z lowers dz^2; crystal field answer is dx2-y2 and dxy (angular overlap model: dxz and dyz)
+55826|q|["What type of MO orbital is formed between two d orbitals?","What type of MO orbital can form between two d orbitals but not between two p orbitals?"]|two d orbitals also form sigma and pi orbitals
+55828|q|["following 4 oxides","following 4 compounds"]|sodium ethoxide is not an oxide
+55849|doubt||replacing Fe(II) with Ni(II) reduces back-bonding and should also raise the C-N stretch (I and III)
+55861|doubt||amine-functional silicones are common, so statement 2 is arguably true (key says none)
+55867|q|["If the observed rotation of a pure enantiomeric solution of this compound is 10.9 degrees.","If the observed rotation of a solution of only the two enantiomers of this compound is -10.9 degrees."]|with more (R) than (S) the rotation must be negative, and a pure enantiomer would rotate 54.5
+55895|doubt||measured compressibility shows SO2 deviating more than SF6 near STP (key puts SF6 last)
+55949|q|["A metal center of a coordination complex","A metal center of a neutral coordination complex"]|oxidation state cannot be found without the complex's charge
+55954|doubt||choice Y (CN^- withdraws electrons by pi backbonding) is as true an explanation as keyed W
+55978|q|["is ln k, determine k","is k, determine k"]|the ratio is 4, so ln k as written gives k = e^4, not the keyed 4
+67938|q|["A barometer reads","A pressure gauge reads"]|a barometer measures atmospheric pressure, not gauge pressure
+67967|q|["absorptivity is proportional","absorbance is proportional"]|absorptivity is the constant; absorbance is what is proportional
+68176|q|["Which of the following wavelengths is closest to the wavenumber","Which of the following is closest to the wavenumber"]|the choices are wavenumbers, not wavelengths
+68237|doubt||tert-butyl cation is more stable than benzyl by gas-phase hydride affinity and many textbook orders (key says benzyl)
+68246|a|1, 2, 3|a single unpaired electron repels less than a bonding pair (NO2 angle 134 degrees), so radical < bonding pair < lone pair
+68247|doubt||the given potentials are not titanium's (real Ti2+/Ti is about -1.63 V and Ti3+/Ti about -1.21 V, which also give -0.37 V)
+68267|doubt||with constant enthalpy K at 400 K is about 0.8, so the sign of standard delta G is also determined (1, 2, 3)
+68315|q|[", which proceeds by the following scheme,",","]|no scheme is shown
+68422|q|["PF3Cl3","PF3Cl3^(-)"]|a six-coordinate phosphorus(V) species with three F and three Cl must be an anion
+68491|q|["Sodium hydride approaches","Sodium borohydride approaches"]|sodium hydride is a base, not a nucleophilic hydride donor to carbonyls
+68871|q|["the fraction of monomers that have reacted is proportional","the number-average degree of polymerization is proportional"]|the fraction reacted tends to 1; it is the degree of polymerization that grows as t^(1/2)
+68984|q|["resembles the products more than the reactants","resembles the reactants more than the products"]|an exothermic reaction has a reactant-like transition state
+69033|q|["produce an optically active diol","produce a chiral diol"]|the trans diol forms as a racemate, which is not optically active
+69291|q|["is equal to the Boltzmann constant","is equal to the Stefan-Boltzmann constant"]|wrong constant named
+69434|q|["what is the resultant entropy","what is the resultant change in entropy"]|the key 0 is the entropy change, not the entropy
+69460|rm||two choices do not react: Danishefsky's diene with vinyl alcohol (both electron-rich) as well as keyed acrolein with maleic anhydride
+69512|q|["his initial concentration of calcium","his concentration of calcium"]|the calculation gives equilibrium, not initial, concentrations
+69512|q|["what was the initial concentration of fluoride ions","what was the concentration of fluoride ions"]|goes with the repair above
+69521|rm||no choice is a radioisotope that often replaces iron in siderophores (that is usually gallium-68 or -67); Th-232 is not a treatment isotope
+69629|doubt||zeolites (aluminosilicates) are commonly classed as ceramic materials, so statement 1 is arguably true, and not every zeolite is acidic
+69750|q|["alpha pyrone, the lactone of cyclopentadienone, is","alpha pyrone is"]|alpha-pyrone is 2H-pyran-2-one, not a lactone of cyclopentadienone
+70090|doubt||square planar is usually dsp^2 (sp^3d^2 applies to cases like XeF4 where lone pairs are counted); dsp^2 should be right too
+70410|q|["Ortho hydrogen more stable than Para hydrogen","Ortho hydrogen more abundant than Para hydrogen"]|para hydrogen is always lower in energy; higher temperature only makes ortho more abundant (3 to 1)
+70416|q|["for the reaction Sn(s) + Co^(2+)(aq) → Sn^(2+)(aq) + Co(s) to occur spontaneously","for the reaction Sn(s) + Co^(2+)(aq) → Sn^(2+)(aq) + Co(s) to occur"]|an electrolytic cell drives a nonspontaneous reaction, so as worded Z is also true
+70421|doubt||with potassium tert-butoxide the conjugated 1-phenylpropene is reported as a major product, not only allylbenzene
+70425|q|["attach to the central atom in how many distinct locations","can typically attach to the central atom through how many distinct atoms"]|an ambidentate ligand binds at only one place at a time; it has two possible donor atoms
+70515|doubt||hexatriene's LUMO has 3 nodal planes by the usual count; 4 only if the molecular plane is counted
+70516|a|1 and 2|a pi donor ligand is also a sigma donor, so L falls under both classes
+70666|q|["A basic buffer is prepared","A buffer is prepared"]|a buffer at pH 3 is not basic
+70940|doubt||by equipartition a vibration counts as two degrees of freedom, giving 7/5 rather than 6/5
+70980|doubt||with 0.8 equivalents the ketone reacts faster than the ester, so only alcohol and leftover ester are expected
+71283|doubt||the end point depends on the indicator, so it is not necessarily above the equivalence point (Z)
+71324|doubt||by Le Chatelier heating an exothermic combustion favors reactants (key says none, presumably treating it as irreversible)
+71332|rm||Fe^(3+)/Fe^(2+) with Ag/Ag^(+) has a standard cell potential of about 0.03 V, not 1.57 V (the two half-cell potentials were added); the key repeats the false value
+71384|q|["minimum amount of members in a bicyclic compound for it to be stable","minimum amount of members in a bicyclic compound with a bridgehead double bond for it to be stable"]|Bredt's rule concerns bridgehead double bonds; bicyclic compounds as such are stable at smaller sizes
+71403|q|["can form intramolecular hydrogen bonds with other identical species","can form intermolecular hydrogen bonds with other identical species"]|bonds between separate molecules are intermolecular
+72162|a|1 and 2 and 3|cyclobutadiene has a rectangular singlet ground state with no unpaired electrons, so it is diamagnetic, as are benzene and tub-shaped cyclooctatetraene
+72294|q|["and the enthalpy of sublimation of magnesium.","the enthalpy of sublimation of magnesium, and the enthalpy of formation of magnesium oxide."]|the Born-Haber cycle also needs the formation enthalpy of MgO, so without this two enthalpies are missing, not one
+72303|q|["A 128 g calcium oxalate monohydrate is gradually heated from room temperature to 1000 kelvin. During the heating, the mass and identity of the compound changes to 110 grams of compound A at 500 kelvin, 80 grams of compound B at 700 kelvin, and 36 grams of compound C at 1000 kelvin.","A 146 g calcium oxalate monohydrate is gradually heated from room temperature to 1000 kelvin. During the heating, the mass and identity of the compound changes to 128 grams of compound A at 500 kelvin, 100 grams of compound B at 700 kelvin, and 56 grams of compound C at 1000 kelvin."]|128 g is the molar mass of anhydrous CaC2O4 (monohydrate is 146); the stated masses do not match CaC2O4, CaCO3 and CaO
+72355|q|["stereospecifically produces what product?","produces what major product?"]|with one methyl group, disrotatory opening can give either E or Z, so it is not stereospecific; E is only the favored product
+72372|q|["which emits no neutrinos to form titanium-48?","which changes it directly into titanium-48?"]|the observed double beta decay of Ca-48 emits two antineutrinos; neutrinoless decay has never been observed
+73641|doubt||hysteresis names the loop itself rather than being a property of the analyte; the loop comes from reversing the potential sweep while concentrations near the electrode depend on history and diffusion
+73855|q|["crossing of electrons between zinc and copper","crossing of ions between zinc and copper"]|electrons travel through the outside wire, not through the food; the food carries ions
+84693|q|["He has 46 grams of nitrite","He has 92 grams of nitrite"]|46 g is 1 mol of nitrite, enough for only 0.5 mol of Hg2(NO2)2; 1 mol of the dimer (400 g Hg) needs 2 mol nitrite
+84774|q|["A 3.0 g sample","A 2.7 g sample"]|8.8 g CO2 holds 2.4 g C and 2.7 g water holds 0.3 g H, so the hydrocarbon weighs 2.7 g
+84875|doubt||measured angles are about NH3 106.7 to 107.8 and NCl3 107.1 degrees, so whether NCl3 or NH3 is larger depends on the source; NF3 is smallest either way
+84932|q|["increase the slope of the slope of","increase the slope of"]|doubled words change the meaning to a second derivative
+84949|doubt||syngas is a CO and H2 mixture whose standard molar entropy (about 160 to 175 J per mol K) is below methane (186), so putting it above biomethane depends on an unstated amount basis
+85009|q|["The Gibbs-Duhem equation relates","The Euler equation behind the Gibbs-Duhem relation relates"]|G equal to the sum of n times mu is the Euler equation; Gibbs-Duhem relates changes in the chemical potentials
+85119|rm||the virial result depends on coefficients not fixed by the set-up; with only molecular size it falls below van der Waals (hard-sphere C is 0.625 b squared), and with real CO2 coefficients below ideal, so 1, 2, 3 is not derivable
+85135|q|["and are found in the axes of a Tanabe-Sugano diagram","one of which, B, scales the axes of a Tanabe-Sugano diagram"]|only B appears on the axes (E/B against splitting/B), not A or C
+72345|q|["rearranging the orbital orbitals","rearranging the basis orbitals"]|broken phrase
+85890|doubt||the specific intermediate usually named for Fischer esterification is the tetrahedral intermediate, not just an oxonium ion
+85896|q|["is inert towards secondary alcohols","is selective for primary over secondary alcohols"]|TEMPO oxidations do turn secondary alcohols into ketones
+85912|a|1 AND 2|lowering the pressure by expanding dilutes NO2 and lightens the color even though equilibrium shifts toward NO2; compressing raises NO2 concentration and leaves it darker
+86132|q|["the differences in masses of one element","the masses of one element"]|the law of multiple proportions compares the masses that combine with a fixed mass, not differences in masses
+86536|doubt||U-232 fissions readily with thermal neutrons (about 75 barns) and is usually counted as fissile, so only U-238 (3) would be fertile but not fissile
+86667|q|["ratio of ionic radii","ratio of atomic radii"]|substitutional alloys depend on metallic atomic radii (the 15 percent rule), not ionic radii
+86671|q|["the maximum wavelength of radiation emitted by","the peak wavelength of radiation emitted by"]|a blackbody has no maximum wavelength; 1 micrometer is where emission peaks
+86978|q|["The critical temperature for an ideal gas can be expressed using the van der Waals a and b parameters, along with the ideal gas constant. If the van der Waals a and b parameters for a certain ideal gas are both 1","The critical temperature for a van der Waals gas can be expressed using the van der Waals a and b parameters, along with the ideal gas constant. If the van der Waals a and b parameters for a certain gas are both 1"]|an ideal gas has no a or b and no critical temperature
+87016|q|["3 nuclei by increasing atomic radius","3 ions by increasing ionic radius"]|the listed species are ions; nuclei have no atomic radius
+87117|rm||overlap of two p orbitals gives a sigma or pi molecular orbital, and neither is the dumbbell-shaped one (that describes a p orbital)
+87166|a|1 AND 2 AND 3|adding SO3 shifts the equilibrium back only partly, so the final amount of SO3 is higher than before
+87177|q|["every energetical mode","every quadratic degree of freedom"]|a vibrational mode contributes R, not R/2, since it has two quadratic terms
+87187|rm||butadiene polymerizes by radical and ionic mechanisms (W and Y), and 1,4 polymerization is a mode of addition rather than a mechanism
+87207|q|["Compounds like glucose contain a hydroxyl group in the axial position instead of the equatorial position.","Compounds like glucose favor a hydroxyl group in the axial position more than sterics alone would predict."]|glucose in water is mostly the beta anomer with the hydroxyl equatorial
+87287|q|["the propane ring forming reaction, which uses a carbenoid radical","the cyclopropane ring forming reaction, which uses a carbenoid"]|Simmons-Smith forms cyclopropanes, and its carbenoid is not a radical
+87297|q|["through two different atoms?","through two atoms at the same time?"]|a ligand that can donate through two different atoms is ambidentate; bidentate or chelating needs both at once
+87307|a|3, 2, 1|tert-butoxide is hindered but is still an anion and far more nucleophilic than neutral methanol, so methanol < tert-butoxide < acetylide
+87326|rm||the bridges in Al2Cl6 are 3-center 4-electron bonds, so no choice has 3-center 2-electron bonds; Al2(CH3)6 or B2H6 in choice Z would work
+87376|q|["An ideal gas is compressed and loses heat","An ideal gas is compressed, rises in temperature and loses heat"]|any index below 5/3 loses heat on compression, so X is also right unless the temperature rises
+87377|a|k_B ln(11/5)|each side starts with 2 atoms, so W goes from 15 x 15 = 225 to C(12,4) = 495
+87406|a|1 AND 3|delta and lambda describe the helicity of metal complexes, not atropisomers, which take Ra/Sa or P/M
+87691|q|["What order of carbocation has the highest migratory aptitude?","What order of alkyl group has the highest migratory aptitude?"]|the migrating group is an alkyl group, not a carbocation
+96063|doubt||black phosphorus is a semiconductor with a band gap near 0.3 eV rather than semi-metallic, so statement 3 is shaky
+96065|doubt||H2 has no dipole moment, so it has no pure rotational absorption; the 2 and 2 key holds only if selection rules are ignored
+96484|q|["All have identical carbon-carbon bond lengths","All have identical carbon-oxygen bond lengths"]|these species are compared by carbon-oxygen bonds
+96495|a|Y|a mixture that separates into two visible layers is an emulsion; the key's colloid is only the broader class that includes it
+96526|q|["to an aqueous solution of sodium chloride","to a saturated aqueous solution of sodium chloride"]|a few drops of HCl cannot precipitate NaCl from an unsaturated solution
+96558|a|0|having no lone pairs on the central atom (statement 2) does not make a compound hydrophobic (formaldehyde dissolves in water), so none of the three indicates it
+96600|doubt||HCN boils at about 26 C, so it is not a gas at STP (0 C, 1 atm)
+96601|q|["does it take to fully evaporate 10 grams of water at 90 °C?","does it take to heat 10 grams of water from 90 °C to its boiling point and fully boil it off?"]|water evaporated at 90 C needs only 24000 J; the key 24418 J includes heating to 100 C
+96683|q|["bridging B–H–B hydrogen bonds","bridging B–H–B bonds"]|the bridges in diborane are three-center two-electron bonds, not hydrogen bonds
+97093|a|1, 3|A synthesis (combination) reaction forms a single product, so it cannot give water along with another compound; only combustion and neutralization fit
+97292|a|Y|Copper's resistance changes strongly with temperature (about 0.4% per kelvin), so Y is a false property and cannot be a reason it is used in wires
+96953|doubt||CO2+ stays linear in its low-lying excited states; the Renner-Teller effect splits its bending levels but does not bend the ion, so the premise of a bond angle away from 180 degrees is doubtful
+122890|q|["Chiral amines, however, cannot be isolated","Amines that are chiral only at nitrogen, however, usually cannot be isolated"]|Many chiral amines (stereocenter on carbon, or N locked in a ring such as Troger's base) are isolable; inversion only racemizes a stereogenic nitrogen
+1749|a|Y|Hydroelectric plants drive their turbines with falling water, not steam; solar thermal plants do use steam turbines
+1749|q|["X) Solar","X) Solar thermal"]|Photovoltaic solar uses no steam either, so plain Solar is a second right choice once the key is Y
+9866|a|Y|Dropout is applied only in training and already raises training loss above test loss, so increasing it widens the gap; adding capacity (another hidden layer) is the choice that lowers training loss
+1260|q|["capture its carbon emissions","capture its sulfur emissions"]|Limestone added in fluidized bed combustion captures sulfur dioxide, not carbon emissions
+127049|q|["of the ground state hydrogen atom","of the hydrogen atom"]|A ground state hydrogen atom has its electron at n = 1, so it cannot have electrons with n greater than 3
+123096|q|["on the alpha carbon","on the carbon next to the one bearing the leaving group"]|Neighboring group participation needs the thiol on the adjacent (beta) carbon; a group on the alpha carbon itself cannot form the three-membered intermediate
+1217|q|["Solar Power plants are","Solar thermal power plants are"]|Photovoltaic plants normally produce only solar power; the natural gas hybrid is a solar thermal practice
+1413|q|["100% on renewable energy sources","on 100% renewable electricity"]|Costa Rica's long renewable run was for electricity only; transport and industry still burn oil
+9190|q|["E10 reduces the emissions of fuel","E10 reduces the carbon monoxide emissions of fuel"]|The figure of up to about 30% is for carbon monoxide; overall or greenhouse gas emissions fall only a few percent
+126919|q|["increasing vapor pressure at room temperature","increasing volatility"]|Room temperature is above the critical temperatures of methane and helium, so they have no vapor pressure there
+123068|doubt||Methyl red changes color only between about pH 4.4 and 6.2, so at pH 9 no wavelength of it can give the pH precisely
+123103|doubt||The usual explanation of alkenes lying downfield of alkynes is the anisotropy of the alkyne's cylindrical pi cloud; a nodal plane in alkene pi orbitals (key Z) is not a recognized cause
+126911|doubt||Bond energy does not fix binary acid strength across a period (H2S has a weaker bond than HCl yet is the weaker acid), so Z may be the right choice
+127222|doubt||Metallic bonding is itself an electrostatic attraction, so item 1 also assists cold welding and the answer is likely 1, 2, 3
+10126|doubt||A stack is last-in first-out (3, 2) and equally first-in last-out (1, 4), so all four words describe it
+10035|doubt||Binomial heaps (and other heaps made of several trees) fit the description as well as Fibonacci heaps, so they should be accepted
+1837|doubt||Gasoline-range fuel is also made from algae (algal green crude refined to renewable gasoline), so no choice is clearly never made from it
+10276|q|["per mass of fuel","per unit of energy released"]|Per unit mass natural gas emits more CO2 (methane about 2.75 kg per kg) than typical coal (about 2.4 or less); it is lowest only per unit of energy.
+10419|q|["Deaths from car accidents did not decrease after the introduction of seat belts because they encouraged","Suppose deaths from car accidents did not decrease after the introduction of seat belts because they encouraged"]|It is false that seat belts did not reduce car accident deaths.
+10731|q|["since being placed on the endangered species list","since the early 1970s"]|The osprey was never on the federal endangered species list.
+16345|q|["depositional techniques","techniques"]|Lithography is a patterning technique, not a deposition technique.
+18586|doubt||Big O usually means the worst case, which for quicksort is O(n^2) (choice X); Y is only the average case.
+19557|doubt||MIDI is an interface standard rather than a board; "sound card" is the usual answer and should at least be accepted.
+19716|q|["most of its heat and electricity","most of its heat"]|Iceland gets about 70 percent of its electricity from hydropower; geothermal supplies only about 30 percent.
+19807|q|["the only data structure","the main data structure"]|LISP also has other data structures such as arrays and hash tables.
+19890|q|["1994 Draper Prize","1993 Draper Prize"]|John Backus received the 1993 Charles Stark Draper Prize for FORTRAN.
+20023|q|["The original IBM PC, with an 8088 microprocessor, had","Intel's 8088 microprocessor, used in the original IBM PC, had"]|The original IBM PC ran at 4.77 MHz; 8 MHz is the maximum of the 8088 chip (8088-2).
+20068|rm||Both X (information hiding) and Y (combining data and behavior) are standard definitions of encapsulation.
+20069|doubt||The key "all of the above" requires "NULL values are always valid datatypes" to be true, but NULL is not a datatype and columns may forbid it.
+20397|q|["source of radiation","radioactive isotope"]|Artificial sources of radiation such as X-ray tubes existed decades before 1934; the Joliot-Curies made the first artificial radioactive isotope.
+21822|doubt||A heap is not usually counted as a self-balancing tree; the standard answer would be 2 and 3, not all.
+21967|q|["asymmetric-key encryption algorithm","asymmetric-key cryptographic algorithm"]|Diffie-Hellman is a key exchange method, not an encryption algorithm.
+22026|q|["A","A*"]|Choice W should be the A* search algorithm; the asterisk is missing.
+22184|doubt||Total organic carbon (Y) is also not a standard coal rank parameter (ASTM uses fixed carbon, volatile matter and calorific value), so Y and Z may both qualify.
+23029|doubt||Most estimates of the deaths from the Plague of Justinian are far above 6 million (often 25 to 50 million).
+23293|rm||The premise is backwards: gun-type weapons are easier to build and are the main terrorism worry, and no choice (including the key, "lower threat from terrorists") correctly explains less concern.
+23305|doubt||All four choices can be read as difficulties of embedded agency; "inability to conceptualize their behavior as part of the environment" (the key) is one of the usual ones.
+23544|doubt||Lack of oversight (the key) is one of the most often raised concerns about gain-of-function research; agroterrorism would be the better "NOT".
+23749|q|["In this same paper","In a 2012 paper"]|"This same paper" refers to another question and has no referent here.
+24082|q|["penalty term to the squared magnitude","penalty term on the squared magnitude"]|The penalty is on the squared magnitude of the coefficients, not added to it.
+24117|q|["The first artificial neural networks used which function","Many early artificial neural networks used which function"]|The first artificial neurons (McCulloch-Pitts, perceptron) used a step threshold, not the logistic function.
+25165|q|["acrylic contractors","acrylic contactors"]|The parts are centrifugal contactors, not contractors.
+25764|q|["acrylic contractors","acrylic contactors"]|The parts are centrifugal contactors, not contractors.
+31119|doubt||A tokamak also confines plasma in a torus with twisted magnetic field lines, so tokamak should be accepted alongside stellarator.
+31281|q|["This device was also known as an “electron gun.”","This device contains an “electron gun.”"]|A cathode ray tube is not called an electron gun; the electron gun is one of its parts.
+31466|rm||The Princeton Plasma Physics Laboratory makes fusion in tokamaks and not with lasers, so no choice is right.
+33693|q|["70 years ago, a UW Madison alumnus invented","In 1947, a UW Madison alumnus co-invented"]|Bardeen co-invented the transistor with Brattain and Shockley, and "70 years ago" is out of date.
+38406|q|["in order to generate the same output hash with a different input","in order to compute a valid output hash for a longer input"]|A length extension attack does not produce the same hash; it computes the hash of an extended message.
+39182|doubt||Aristotle held that the Earth is eternal and at rest at the centre of the cosmos, so "2" can be argued against the key "None".
+39187|q|["All neural networks","Many neural networks"]|Not all neural networks are multilayer perceptrons.
+40369|doubt||Logistic regression handles multiple classes (multinomial), while K-means is not a classifier at all, so X is a better answer than the key Y.
+41985|rm||MPEX studies plasma-material interaction for fusion reactors, but all four choices are fission types and more than one is a proposed future concept.
+42305|doubt||Total organic carbon (Y) is also not a standard coal rank parameter (ASTM uses fixed carbon, volatile matter and calorific value), so Y and Z may both qualify.
+44299|q|["based on a heuristic function that estimates the cost to reach the goal","based on the cost so far plus a heuristic function that estimates the cost to reach the goal"]|Expanding by a heuristic estimate of cost to the goal alone is greedy best-first search, not A*; A* adds the cost so far
+45674|doubt||Key X (more efficient arithmetic on a binary computer) is not established, since balanced ternary must be emulated in bits; W (fewer digits than binary) is a true statement
+45855|q|["DNA and RNA work especially well as genetic material because each codon helps direct what occurs on the next codon.","DNA and RNA store genetic information as a chain of codons that is read one codon after another in one direction."]|A codon does not direct what happens at the next codon
+46456|doubt||A test tube is the usual vessel for heating a solution in a denaturation; a round-bottom flask is not clearly the only right choice
+46632|q|["often uses a mobile phase in the form of a gel","often uses a stationary phase in the form of a gel"]|In TLC the silica gel is the stationary phase; the mobile phase is a liquid solvent
+48989|q|["constantly-powered nonvolatile memory","nonvolatile memory"]|Nonvolatile flash memory does not need to be constantly powered
+48990|rm||RGB, SVGA, FTM (flat tension mask) and PDP (plasma display) are all types of monitor, so no choice is NOT one
+49039|q|["is a serial port on a PC","is an RS-232 serial port on a PC"]|USB (Universal Serial Bus) is also a serial port, so both W and Z are right
+49104|doubt||Setup settings are stored in battery-backed CMOS RAM (volatile memory) or flash NVRAM, so key ROM is probably wrong while X and Z both describe CMOS
+49116|q|["divisions of the subconscious mind","divisions of the mind"]|Id, ego and superego divide the whole psyche, not the subconscious
+49128|q|["is the home of the RHIC, which is world’s highest energy particle collider","was the home of the RHIC, a particle collider"]|The LHC has far higher energy, and RHIC ended operations in February 2026
+49570|q|["is the home of the RHIC, which is world’s highest energy particle collider","was the home of the RHIC, a particle collider"]|The LHC has far higher energy, and RHIC ended operations in February 2026
+49535|q|["is the most efficient","is the most efficient in the worst case"]|Quick sort and merge sort are both O(n log n) on average; only the worst case singles out merge sort
+49835|q|["does the commercial program Acrobat support","did early versions of the commercial program Acrobat support"]|Current Acrobat does not run on MS-DOS
+49875|q|["Mega Bytes","Mega Bits"]|Fast Ethernet is 100 megabits per second (12.5 megabytes per second)
+50046|doubt||The number of bits per pixel value is the bit depth; a bit plane is one layer of bits, not the number of bits
+51681|q|["in missiles, such as the Hypersonic Attack Cruise Missile,","in hypersonic vehicles, such as NASA’s X-43A,"]|The Hypersonic Attack Cruise Missile burns hydrocarbon fuel, not hydrogen; the X-43A burned hydrogen
+52209|q|["barium sulfate hydrate","barium chloride hydrate"]|Barium sulfate does not form a stable hydrate; barium chloride dihydrate does
+52250|a|8 (order of 10^8 bytes per second; 10^7 also reasonable)|Commercial fiber plans are about 300 Mbps to 1 Gbps, or about 4e7 to 1.25e8 bytes per second; 10^10 (or 10) is wrong
+55869|q|["The largest solar thermal power plant in the world is the Ivanpah Solar Electric Generation Station","When it opened in 2014, the largest solar thermal power plant in the world was the Ivanpah Solar Electric Generation Station"]|Morocco's Noor Ouarzazate and Dubai's solar park have larger solar thermal capacity, so Y is also false besides Z
+68592|q|["based on a heuristic function that estimates the cost to reach the goal","based on the cost so far plus a heuristic function that estimates the cost to reach the goal"]|Expanding by a heuristic estimate of cost to the goal alone is greedy best-first search, not A*; A* adds the cost so far
+68657|doubt||Statement III is shaky: Metropolis-Hastings samples a distribution (Langevin can supply its proposals, as in MALA) but does not simulate Langevin dynamics
+68778|q|["then quasi-polynomial time algorithms are NP-Intermediate under the exponential time hypothesis","then NP problems with quasi-polynomial but no polynomial time algorithms are NP-Intermediate under the exponential time hypothesis"]|Algorithms are not NP-intermediate, and problems in P also have quasi-polynomial algorithms, so statement 2 is false as written although the key counts it
+68779|rm||ElGamal and Cramer-Shoup are also built on finite-field arithmetic, so more than X is right
+69002|q|["a type of binary search tree","a type of search tree"]|Prefix trees (tries) are not binary search trees
+73779|q|["While the electricity grid rarely uses batteries, consumer products such as electric cars, computers, and phones all use","Consumer products such as electric cars, computers, and phones all use"]|Large battery installations are now widespread on the electricity grid
+73835|q|["Approximately two-thirds of the natural gas","Most of the natural gas"]|Fracked wells now supply well over two-thirds (about four-fifths) of US natural gas
+74675|q|["to a new ArrayList of twice the length","to a new, larger array"]|Java's ArrayList grows its backing array by about 1.5 times, not 2, and does not make a new ArrayList
+85028|a|1, 3, 2, 4|Cascade goes from hottest to coolest use: electricity, then agricultural dehydration (about 100 to 150 C), then residential heating, then greenhouse heating (lowest)
+86251|q|["After the first POST request","After the first GET request"]|Loading a web page sends a GET request, not a POST
+86336|doubt||Y is also arguably inaccurate or accurate depending on the reading of "differ only by a prefix"; Z is clearly the intended false statement
+86659|q|["using the images of vectors in a lower dimension than the overall feature space to calculate the dot product of two vectors","calculating the dot product of two vectors' images in a high-dimensional feature space while working only in the lower-dimensional input space,"]|The method does not compute with images in a lower dimension; the images are in the higher-dimensional feature space
+96443|a|1 and 3|With journaled metadata, metadata cannot be corrupted, so corrupt data with corrupt metadata (3) cannot occur either
+118050|q|["which are usually one syllable long","which are often only part of a word"]|Tokens are not syllables; many are whole words or arbitrary pieces of words
+118059|doubt||Binary code is not "written in" a data type; Boolean is only a loose match
+122325|q|["O(n^2.25)","O(n^2.37)"]|The best known matrix multiplication exponent is about 2.371
+122612|rm||Predicting travel times is also a standard time series problem, as are all the other choices, so no choice is clearly least applicable
+122909|doubt||Turing completeness does not require explicit memory access (lambda calculus and SKI combinators have none), so the right set may be empty
+126930|doubt||I know of no accepted proof of the Riemann Hypothesis, Claude-assisted or otherwise; unless one appeared very recently, the premise is false
+67|q|["In the photosphere near the poles","In the photosphere at mid-latitudes"]|At the start of a cycle sunspots appear at about 30 to 35 degrees latitude, never near the poles
+136|doubt||Gamma rays (Fermi) and harder X-rays (Chandra) also pass through a dark nebula, so 1, 2 and 3 can all study what lies behind it, not only 1
+157|a|1,3,4,2|The Encke gap lies inside the A ring (about 133,600 km; A ring begins at 122,200 km), so it cannot come before the A ring as in 1,3,2,4
+421|q|["through a core made of what element","through a layer made of what element"]|Jupiter's field is generated in the liquid metallic hydrogen layer around the core, not in the core
+1125|q|["the weathering process of sand grains","the transport process of sand grains"]|Saltation is a way of moving grains, not a weathering process
+1137|q|["carried to an alluvial fan that has dried up","carried into a basin lake that has dried up"]|Salt flats (playas) form on the floors of closed basins beyond alluvial fans, not on a dried-up fan
+1348|a|BLUE SUPERGIANTS|Hot and comparatively stable supergiants are blue supergiants; Wolf-Rayet stars are not a supergiant class and are very unstable, with violent mass loss
+1390|q|["What silver-gray transition metal is often used","What silver-gray transition metal's dioxide is often used"]|The diamond substitute is cubic zirconia (the oxide), not the metal
+1401|a|AMPHIBOLES|The class that includes tremolite and has double (ladder) chains is the amphiboles; asbestos is a fibrous habit that also covers chrysotile, a sheet silicate (asbestos could stay as also accepted)
+1563|q|["making the sun return to roughly the same size and temperature it is now","making the sun shrink and dim considerably"]|After the helium flash the Sun will be a red clump star about 10 times its present radius, some 40 times its luminosity and cooler than now
+1572|doubt||Slate (low-grade metamorphosed mudstone) is also common in accretionary wedges, so X can be argued as well as W
+1605|q|["formed by lava on the Moon’s surface immediately after an asteroid or comet impact","formed by lava filling a basin left by an asteroid or comet impact"]|Mare lavas erupted long after the impacts, often hundreds of millions of years later
+1617|q|["suddenly disappeared","began to disappear"]|The Western Interior Seaway withdrew gradually over millions of years, not suddenly
+1653|q|["Scientists from Fermi National Accelerator Laboratory","Scientists led by the University of Wisconsin–Madison"]|IceCube is run by a collaboration led by UW–Madison, not by Fermilab
+1769|q|["an event in which two stars hit each other","the outburst of light seen when two stars hit each other"]|As written both X (Stellar merger) and Z (Red nova) are right
+2615|q|["are more abundant in river water than in ocean water","make up a larger share of the dissolved solids in river water than in ocean water"]|In concentration ocean water has far more calcium and more bicarbonate than river water; all three hold only as proportions of dissolved solids
+2632|doubt||Keyed W, but being driven by pressure gradients is a real difference from wind-driven ocean currents, while Z (Coriolis acts on both) cannot explain a difference, so Z looks like the answer; the premise is also shaky since the atmosphere has an Ekman layer
+2633|q|["What atmospheric phenomenon","What wind-driven phenomenon"]|Langmuir circulation is a circulation in the water, not an atmospheric phenomenon
+2644|q|["the ocean depth found near the mixed layer below which","the ocean depth below which"]|The lysocline lies kilometers down, nowhere near the mixed layer
+2694|q|["denser perovskite phases of magnesiowustite and bridgmanite","denser phases magnesiowustite and bridgmanite"]|Magnesiowustite (ferropericlase) has a rock salt structure, not perovskite
+2813|q|["Brown dwarf less than 0.8 solar masses","Brown dwarf less than 0.08 solar masses"]|Brown dwarfs are below about 0.08 solar masses; 0.8 is a slip
+2814|q|["will only be seen in the southern hemisphere","lies farthest south in the sky"]|Crux can be seen from the northern hemisphere south of about 25 degrees north (Hawaii, south Florida)
+2899|doubt||The MJO is an eastward-moving pattern of alternating high and low pressure around the tropics, so whether the high is to the west or the east of the low depends on where one looks; W and X are both arguable
+2961|doubt||Keyed Distributary, which is a channel branching on a delta rather than a smaller landform that builds up into one; a mouth bar or sandbar is what grows into a delta
+2971|q|["The core solidified leading to the field disappearing","Convection in the core stopped, leading to the field disappearing"]|InSight showed that the core of Mars is still liquid
+2978|doubt||W (erosion protection structures that cut off the sand supply, such as groins and seawalls) is also a standard cause of beach starvation, besides the keyed X
+3046|q|["three minerals that are found in all perovskites","three elements that are found in the mineral perovskite"]|Calcium, barium and titanium are elements, and none is in every perovskite; the mineral perovskite is CaTiO3
+3104|doubt||A body of water formed by a rainfall episode in a desert can also be an ephemeral lake or playa lake, which should be accepted beside ephemeral stream
+3363|doubt||Nothing in the question determines the new surface area; the keyed 1,000,000 cannot be checked and depends on the particular well and fracture treatment
+3383|q|["Joy hated both of the aforementioned telescopes, so she decided to go buy a third. She wants","Joy bought a telescope. She wants"]|It refers to telescopes that are not mentioned anywhere in the question
+3410|q|["fuse deuterium and tritium","fuse deuterium"]|Brown dwarfs fuse deuterium (the heavier ones also lithium), not tritium
+3460|q|["a lunar synodic day","a lunar day as seen from Earth (the tidal day)"]|A lunar synodic day is the day on the Moon, about 29.5 Earth days; the key 24 h 50 min is the tidal lunar day
+3479|q|["is useful for large distances","is useful for the largest distances"]|Cepheid variables are also used for large distances, so Y would be right too
+5042|q|["by depth from highest to lowest","from shallowest to deepest"]|Highest to lowest depth reads as deepest first, the reverse of the key 2,1,3,4
+5142|a|PALEOGENE (TERTIARY)|Lignite is young coal, mostly of Cenozoic (Paleogene and Neogene) age, some Cretaceous; the Carboniferous coals are mainly bituminous and anthracite
+5168|doubt||How visible corona, rays and arcs are depends on the brightness of the display, not on the form, so there is no firm order for 1,3,2
+5291|rm||Each object emits over a wide range of photon energies; 3C 273 emits X-rays and gamma rays, so it cannot be lowest as keyed (2,3,4,1), and no order by energy per photon is well defined
+5299|doubt||La Brea is commonly classed as a concentration (Konzentrat) lagerstatte because of its mass of accumulated bones, so W can be argued against the keyed Z
+5371|q|["strong helium and nitrogen emission lines","strong helium and carbon emission lines"]|The Wolf-Rayet star in Gamma Velorum is carbon type (WC8), not nitrogen type
+5420|a|CONVERGENT BOUNDARY|The largest and most destructive earthquakes are at convergent (subduction and collision) boundaries, not transform ones
+5438|q|["more than doubles Jupiter’s magnetic field strength","greatly inflates Jupiter’s magnetosphere"]|Plasma from Io enlarges the magnetosphere; it does not double the strength of the magnetic field
+5438|q|["liquid metallic hydrogen core","liquid metallic hydrogen layer"]|The metallic hydrogen is a layer around the core, not the core
+5604|q|["What molecule in the atmosphere","What element in the atmosphere"]|The red and green auroral lines come from single oxygen atoms, not a molecule
+5645|q|["Which of the following is the most common form of stalactites?","Stalactites are a common form of which of the following?"]|Speleothems is the general class that stalactites belong to, not a form of stalactite
+5656|doubt||Salinity does not change one way with depth: it falls through the halocline at low latitudes but rises with depth at high latitudes
+5682|doubt||X also looks false (classical Cepheids do not have shorter periods than Type II Cepheids), besides the keyed Y
+5690|doubt||Quintessence is a changing dark energy that could let expansion go on accelerating, slow or reverse, so no single fate is implied; accelerating is what a cosmological constant already gives
+5786|q|["The optical depth decreases","The depth we can see into the Sun decreases"]|Toward the limb the line of sight is slanted, so it reaches optical depth 1 higher up; it is the depth seen into that falls, not the optical depth
+5797|q|["titanium oxide, or TiO2","titanium oxide, or TiO"]|The bands in M stars are from the TiO molecule, not TiO2
+5804|q|["two main sequence stars orbiting","two stars orbiting"]|In an Algol system the less massive, more evolved star is a subgiant or giant, not a main sequence star
+5896|q|["an oscillation of Atlantic sea-surface temperatures due to changes in strength of", "an oscillation of Atlantic atmospheric pressure due to changes in strength of"]|The NAO is a swing in sea-level pressure between the Icelandic Low and Azores High, not an oscillation of sea-surface temperature
+5952|q|["a type of neutron star formed", "a type of star formed"]|A Thorne-Zytkow object is a red giant or supergiant with a neutron star at its core, not a type of neutron star
+6011|q|["as a result of solar wind carrying water-rich dust particles from the near-earth asteroid Itokawa", "from water-rich dust particles, made by the solar wind, like those sampled from the near-earth asteroid Itokawa"]|The study found the solar wind makes water in dust grains (seen in Itokawa samples); the solar wind did not carry dust from Itokawa to Earth
+6021|q|["Knowing that there is no geothermal heating in the Pyramid Lake area, what", "What"]|Pyramid Lake does have geothermal hot springs (e.g. at the Needles), and some of its tufa formed at springs
+6033|q|["Younger Dryas 15,000 years ago", "Younger Dryas about 12,900 years ago"]|The Younger Dryas ran from about 12,900 to 11,700 years ago
+6044|q|["titanite mineral", "titanate mineral"]|Perovskite is a calcium titanate; titanite (sphene) is a different mineral
+6057|q|["Currently, the majority of lithium is mined from brines, but hard-rock mining is becoming increasingly popular", "For years much of the world's lithium was mined from brines, but hard-rock mining has become increasingly popular"]|Hard-rock (spodumene) mining, led by Australia, now supplies most of the world's lithium
+6057|doubt||Besides the keyed X, choice Y (many new brine sites in Nevada) is also not a real reason brine was favored: the recent Nevada finds are mainly clay deposits
+6195|a|MAIN SEQUENCE LIFETIME|The question asks for a property of the O5 stars; the turnoff point is a property of the cluster, while what is calculated for an O5 star to date the cluster is its main sequence lifetime
+7068|q|["between a star’s absolute magnitude and its luminosity", "between a star’s absolute magnitude and its spectral type"]|The H-R diagram plots luminosity or absolute magnitude against spectral type or temperature; magnitude against luminosity is not what it shows
+7088|q|["has Trojan asteroids orbiting around it", "has the most known Trojan asteroids sharing its orbit"]|Mars also has Trojans and all of them orbit the Sun, so X and W can be defended; Trojans do not orbit the planet
+7093|q|["Which of the following minerals is NOT", "Which of the following is NOT"]|Migmatite, gneiss, basalt and slate are rocks, not minerals
+7224|q|["a magnification 100 times that of the human eye", "a light-gathering power 100 times that of the human eye"]|Limiting magnitude depends on light-gathering power, not magnification
+7256|q|["is a candidate for the composition of dark matter", "is a leading candidate to make up most of dark matter"]|Neutrinos are also dark matter (hot dark matter), so Z is otherwise defensible; only WIMPs could make up most of it
+7274|q|["from the black hole’s tidal forces", "from the black hole’s gravity"]|Nothing escapes past the event horizon because of gravity, not tidal forces
+7321|doubt||Angular breccia forms near its source (talus, debris flows, alluvial fans), not in rivers, which round clasts into conglomerate; W is only the closest choice
+5918|doubt||Ranking conglomerate above breccia in depositional energy is not settled; breccia is often from very high-energy events (debris flows, rockfall) and many sources rank them the other way or equal
+7366|doubt||Africa (ice cap and tundra on Kilimanjaro, Rwenzori) and Australia (alpine tundra near Mt Kosciuszko) also have small areas of Koppen E, so arguably all four
+7937|doubt||Pure K-feldspar melts (incongruently) near 1150 C, above albite near 1118 C, giving 2,3,1; the key 3,2,1 follows Bowen's series order rather than melting points
+7938|q|["from low to high spin", "from high to low spin"]|Compression drives iron from the high-spin to the low-spin state
+7954|doubt||In geology the direction of dip is a horizontal azimuth perpendicular to strike, so choice Y says the same thing as the keyed Z
+8139|doubt||Cinder cones are mainly built by Strombolian (and Hawaiian fire-fountain) activity; Hawaiian as not common and Vulcanian as the only one (key II only) looks wrong
+8164|doubt||Warm core rings are usually said to hold Sargasso Sea water, but they are pinched off by the Gulf Stream and ringed by its water, so W is defensible beside the keyed X
+8219|rm||False premise: large asteroids do not spin fast enough for centrifugal force to exceed gravity (only small ones, under about 150 m, do), and such fast spin would rule out a loose pile made by merging smaller bodies
+8321|q|["Carbon monoxide absorption lines", "Carbon monoxide emission lines"]|Spiral arms are mapped with CO radio emission lines, not absorption lines
+8336|doubt||Native sulfur forms mostly from volcanic gases (deposition) or by reduction of sulfates, so 'primarily by precipitation from a solvent' is doubtful for it
+8337|doubt||The Late Heavy Bombardment did not erase the record: Acasta gneiss and Jack Hills zircons older than 3.8 billion years survive (and the bombardment itself is now disputed)
+8348|doubt||A 2 solar mass protostar is on the Hayashi track only briefly and approaches the main sequence along the Henyey track, which should be the main key
+8617|doubt||At solar maximum spots sit near 15 degrees, which is also low latitude, so W is defensible beside the keyed Y
+8727|doubt||Muscovite's layers are held by ionic bonds through K+; van der Waals forces are not significant in it (unlike talc), so 'ALL' is doubtful
+8802|q|["the relative vorticity and of an air parcel", "the relative vorticity and absolute vorticity of an air parcel"]|Words are missing after 'relative vorticity and'
+8880|q|["is variety of tachylite that lacks", "is basaltic glass that, unlike tachylite, lacks"]|Sideromelane is not a variety of tachylite; they are two different basaltic glasses
+8889|doubt||Choice Y (shocks from colliding gas streams compress clouds) is also a standard trigger of merger starbursts, at least as good as the keyed X for events within molecular clouds
+9164|q|["two continental plates colliding", "two tectonic plates colliding"]|The Juan de Fuca plate is oceanic, not continental
+9207|q|["emission lines of ionized hydrogen", "lines of ionized helium"]|Ionized hydrogen has no electron and so has no spectral lines; O stars are the class with the strongest ionized helium lines
+9240|rm||Two right choices: higher oxygen-18 in ocean sediments means more ice on land, so both Y (ice age) and X (lower sea level) follow
+9293|a|ALKALINE HYDROTHERMAL VENT|Vents away from ridges with high-pH fluids are alkaline vents such as Lost City; white smokers are acidic and not defined by being off the ridge
+9453|doubt||Escarpments are very often made by differential weathering and erosion (e.g. cuestas), so all four choices can be
+9458|q|["An increase in the magnitude", "A sudden increase in the magnitude"]|A glitch is a sudden jump in spin; a gradual increase is spin-up, so the question as written does not single out the key
+9465|doubt||Reddening by dust does not shift spectral lines, so it does not change a spectroscopic redshift; the real problem at large distances is that the expansion rate has changed over time, which no choice says
+9554|q|["Ganymede is the only moon known in our solar system that displays auroras.", "Ganymede is a moon in our solar system that displays auroras."]|Io, Europa and Callisto also have auroras
+9612|q|["the celestial body must orbit a star", "the celestial body must orbit the Sun"]|The IAU definition requires orbiting the Sun, so W as written is also not one of its requirements
+9699|q|["For every 2 revolutions that the plutinos make, Neptune makes 3 revolutions.", "For every 2 rotations that the plutinos make, Neptune makes 3 rotations."]|Choice Y says the same thing as the keyed X, so two choices are right; the change makes Y a wrong choice
+9724|a|2|The innermost stable orbit of a non-spinning black hole is at 3 Schwarzschild radii from the center, which is 2 from the event horizon; the disk does not start at the horizon
+9741|rm||Two right choices: Z is also true, since the Moon is receding from Earth and so from its Roche limit, besides the keyed W
+9826|doubt||Olivine also typically weathers to clay minerals (smectite, iddingsite), so 1, 2, 4 is at least as defensible as 1, 4
+9844|q|["younger stars than open stars", "younger stars than open clusters"]|'open stars' is a slip for open clusters
+9849|q|["If the dry adiabatic lapse rate is less than the atmospheric lapse rate, but the wet adiabatic lapse rate is greater than", "If the dry adiabatic lapse rate is greater than the atmospheric lapse rate, but the wet adiabatic lapse rate is less than"]|As written it is impossible (the wet rate is always below the dry rate); conditional instability is the reverse
+9850|q|["at the higher latitudes", "at higher altitudes"]|A surface low deepens with divergence aloft, not at higher latitudes
+9969|q|["Roche lobe", "Roche limit"]|Planetary rings are tied to the Roche limit; the Roche lobe is a binary-system region that also contains the gossamer rings
+10102|q|["Carlsbad Caverns National Park is a huge cave system that was formed by rainwater slowly dissolving limestone, and seeping through sinkholes and fractures to form underground river systems. All of this is characteristic of a certain kind of topography.", "Carlsbad Caverns National Park is a huge cave system dissolved out of limestone, mostly by sulfuric acid. Such caves, along with sinkholes and fractures, are characteristic of a certain kind of topography."]|Carlsbad was dissolved mainly by sulfuric acid from hydrogen sulfide rising from below, not by rainwater and underground rivers
+10121|q|["Eccentricity of Earth’s axis","Eccentricity of Earth’s orbit"]|Eccentricity belongs to the orbit, not the axis.
+10246|doubt||124/75 only follows if the special rate is r^3 per unit area and the normal one r^2 per unit area, but a normal telescope collecting in proportion to area has a uniform rate (that reading gives 62/15; totals r^3 against area give 7/(3 pi) or 7/3 when proportional to r^2).
+10269|a|W|A universe that reverses and recollapses needs a high matter density (above critical); low density expands forever.
+10390|q|["3) Iron oxide","3) Titanium oxide"]|An M1 supergiant such as Betelgeuse shows strong titanium oxide bands, not iron oxide ones.
+10605|a|1 and 2|An asymptotic giant branch star burns helium (triple-alpha) and hydrogen (CNO) in shells; the proton-proton chain gives no appreciable heat there.
+11290|doubt||The geotherm does not plateau at the Moho (it is still climbing steeply there); it flattens in the convecting mantle below the lithosphere (asthenosphere, but the transition zone and lower mantle are also near-adiabatic).
+11301|q|[", and as a result do not collide",""]|Members of an asteroid family can and do collide with one another and with other asteroids.
+11325|doubt||Statement 3 makes no sense as true (a volcanic gap is where there is no volcanism, so it is not associated with calc-alkaline magmas), and statement 1 is shaky because Basin and Range extension followed the flat-slab stage.
+11348|q|["with each other via gravity but poorly","with each other but poorly"]|The strong self-interaction of SIMPs is not gravitational.
+11388|q|["have been detecting fermionic dark matter","have been searching for fermionic dark matter"]|Dark matter particles have not been detected.
+11388|q|["and is a leading dark matter candidate","and was once a leading dark matter candidate"]|Microlensing surveys have ruled out MACHOs as the bulk of dark matter.
+11397|a|3 only|Epeirogeny (broad vertical warping) is what forms domes and basins in cratons, so statement 3 is true; 1 and 2 are swapped definitions.
+11458|doubt||Dust grains comparable to the wavelength scatter by Mie scattering (also a choice); Rayleigh would give a much steeper wavelength dependence than observed, though some introductory sources say Rayleigh.
+11505|q|["excited above n=2","excited above n=2 or ionized"]|In hot stars the Balmer lines are weak chiefly because hydrogen is ionized, so as written choice X is also untrue.
+11664|doubt||Spodosols form on sandy parent material, not lacustrine clays; clay soils under boreal forest are Alfisols (and the Agassiz basin also has Mollisols and Vertisols).
+11730|q|["During the interglacial period after the Pleistocene","At the end of the Pleistocene"]|The Younger Dryas is the last stadial of the Pleistocene, not after it.
+11802|doubt||High pressure aloft (subsidence) does suppress mesocyclones, so a key of 1 only looks wrong.
+12407|a|3 only|Rayleigh waves do have transverse (with longitudinal) particle motion that dies away with depth, so statement 3 is true; 1 and 2 are false (they are surface waves).
+12452|q|["immune to gravitational influence because of their 3:2 resonance with Neptune","kept from close encounters with Neptune by their 3:2 resonance with it"]|Plutinos are not immune to gravity; the resonance only keeps them from close approaches to Neptune.
+12482|a|Freezing rain (accept glaze)|Precipitation of supercooled drops that freeze on impact is freezing rain; glaze is the ice coating it leaves.
+12574|doubt||Statements 1 and 3 are false, but calling 2 false rests only on -15 not being a ceiling for fireballs, since superbolides are brighter.
+12803|q|["Which of the following elements occurs","Which of the following substances occurs"]|Methane and ammonia are compounds, not elements.
+12984|a|Y|Earth did have a primeval atmosphere, so W is a true statement; the untrue one is Y, since Earth radiates to space about as much energy as it absorbs.
+13058|q|["unique interstellar absorption spectrum","unique absorption spectrum"]|Interstellar absorption lines come from the gas between stars and do not give the star's composition.
+13265|a|Neutron star (accept magnetar)|Starquakes are crustal quakes of neutron stars in general; magnetars are only one kind.
+13284|doubt||Continental tropical air is usually much hotter than maritime tropical and so less dense, although at equal temperature the moister air is lighter.
+13343|doubt||Metaconglomerate is normally classed as non-foliated, which would make the key 3 only.
+13456|q|["the most common ore of what mineral","a variety of what mineral"]|Pitchblende is itself a form of uraninite; it is an ore of uranium, not of a mineral.
+13467|q|["earthquake magnitude scale","earthquake intensity scale"]|The 12-step Mercalli scale measures intensity, not magnitude.
+13492|doubt||Granite is intrusive rock, not a stratum, so superposition cannot show that the rock beneath it is older.
+13571|doubt||Very similar (not identical) wet and dry bulb readings mean the air is mostly saturated (Y), not completely saturated.
+13720|q|["where a shadow from the rings is cast upon the planet","where the rings block the light of a background star"]|Uranus's rings were found by a stellar occultation, not by a shadow on the planet.
+13754|q|[" than the rest of the Earth, going around once more than the Earth every 20-25 years"," than the rest of the Earth"]|No study supports one extra turn every 20-25 years; estimates of the super-rotation are centuries per extra turn at the fastest.
+13907|doubt||The classic mineral grown from clay-rich rock by contact metamorphism is andalusite; chlorite is a low-grade index mineral of regional metamorphism.
+14066|q|["Atacama Large Millimeter Observatory", "Atacama Large Millimeter Array"]|ALMA is the Atacama Large Millimeter/submillimeter Array
+14097|q|["What molecular element is", "What element is"]|the 21 cm line comes from atomic, not molecular, hydrogen
+14328|q|["Which of the following silicate minerals", "Which of the following minerals"]|fluorite, one of the choices, is a halide and not a silicate
+14609|q|["the first exoplanets were discovered", "the first exoplanets around Sun-like stars were discovered"]|the first confirmed exoplanets (1992) were found by pulsar timing, not spectral shifts
+14621|q|["porphyritic rocks", "porphyroblastic rocks"]|recrystallization in metamorphic rock makes porphyroblasts; porphyritic is an igneous texture
+14842|q|["at MIT the moment magnitude", "at MIT use the moment magnitude"]|verb missing
+14954|q|["Archean and Proterozoic Eras", "Archean and Proterozoic Eons"]|Archean and Proterozoic are eons
+15058|q|["crescent-shaped gauges", "crescent-shaped gouges"]|gouges, not gauges
+15178|q|["due to its flat mirror", "due to its overly flat mirror"]|Hubble's primary mirror was not flat; it was a concave mirror ground slightly too flat
+15255|q|["group of non-gravitationally bound halo stars", "group of non-gravitationally bound stars"]|OB associations are young disk stars; there are no 10 solar mass halo stars
+15497|q|["could be the progenitor of a short", "could be associated with a short"]|a kilonova follows the merger that makes a short GRB; it is not its progenitor
+15152|a|1,2,3|a lake that ice-stratifies in winter and turns over in spring must also mix in fall; only summer stratification is unlikely in 9 ft of water
+15210|rm||two right choices: the heliosphere is the standard example of an astrosphere (X), and the keyed Z about wind bubbles is also true
+14202|doubt||south polar layered deposits hold more ice (about 1.6 million cubic km) than the north polar ones (about 1.1 million)
+14393|doubt||Hubble law gives z = v/c = 0.49; the key 0.7 applies the special-relativistic Doppler formula to cosmological expansion
+15158|doubt||statement 1 has no referent for "It"; read as gegenschein (backscatter, small reflection angle) it is true, so "None" is doubtful
+15223|doubt||Ca II H and K lie at 393 and 397 nm, already visible (violet) at rest, so redshifted ultraviolet does not explain seeing them
+15461|doubt||capacity rises much faster than linearly with velocity (often quoted as v cubed), and competence is v squared in size or v to the sixth in weight, so "4 and 2" is shaky
+15814|q|["MIT will experience a total solar eclipse on April 8th of 2024.", "A total solar eclipse crossed North America on April 8th of 2024."]|Cambridge was outside the path of totality and saw only a partial eclipse; the date is also past
+15847|q|["formed from gravitationally bound superclusters", "formed from superclusters"]|galaxy filaments and great walls, and the superclusters in them, are not gravitationally bound together
+16692|q|["stages of high-mass stellar evolution", "stages of stellar evolution"]|high-mass stars do not pass through a horizontal branch or asymptotic giant branch; these are low- and intermediate-mass stages
+16967|a|3,2,1|peak magnification is set by the angular Einstein radius against the source size; it goes as sqrt((Ds-Dl)/(Ds Dl)), largest for the nearest lens (10 kpc), then 50, then 80
+16148|doubt||two defensible choices: besides W (drier), Y (less plant and soil acid in polar regions) is a standard reason karst is better developed in warm regions
+16504|doubt||"partial melting of the subsurface ocean" is incoherent, and Europa ice-shell tectonics is usually compared with plate tectonics (Z), not Venusian resurfacing
+16550|doubt||most stars are low-mass stars that grow slightly hotter, not cooler, on the main sequence, so statement 2 is false and the answer would be none
+16750|doubt||cold seeps run on chemosynthesis of methane and sulfide; X (methane clathrate) is at least as right as the keyed Y (petroleum)
+16863|doubt||Jeans instability is gravitational collapse and has nothing to do with quantized electron density oscillations (plasmons) in a plasma
+17279|doubt||river run-off freshens the surface and strengthens a halocline, so "all" looks wrong; upwelling (3) weakens it, and storms (2) depend on mixing against rain
+17671|doubt||Serpentinization needs liquid water and releases hydrogen gas; it is not evidence of water vapor in the atmosphere. Key WATER VAPOR looks wrong (H2, or CO2 in the Jagoutz Group's carbon-storage study).
+17722|q|["observes that 16 Cygni culminates","observes that a certain star culminates"]|16 Cygni's real right ascension is about 19h42m, not 21h, so the set-up is false for that star
+17722|q|["right ascension of 16 Cygni?","right ascension of that star?"]|same repair, second mention
+17741|doubt||An esker forms under the ice and is exposed only by retreat just as a kettle lake is, so 2 ONLY is inconsistent (2 and 3, or all three)
+17820|q|["and an objective lens diameter of 1 cm","and your eye’s pupil has a diameter of 1 cm"]|the telescope cannot be both 100 cm across and have a 1 cm objective; the 1 cm is the pupil, and the key 16 needs it
+17820|q|["has an absolute magnitude around 6","has an apparent magnitude around 6"]|naked-eye limit is an apparent magnitude
+18802|q|["second-youngest Galilean moon","Galilean moon with the second-youngest surface"]|the Galilean moons formed together; Europa is second only in surface age
+18868|doubt||Average P-wave speed of the whole mantle is about equal to or above the inner core's, while the upper mantle is below the outer core's top values, so the ordering depends on depth; many would answer 2,1,3
+19453|doubt||Gravity produces the pressure and also supplies heat, while radioactivity produces no pressure, so W is as defensible as or better than Y
+19567|a|W|The A horizon is richest in humus only; B and C horizons hold more mineral matter, so all of the above is false
+19595|rm||Two right choices: retrograde motion of an inferior planet is seen as it overtakes and passes Earth (W), as well as for a superior planet at opposition (X)
+19743|doubt||Which choice does not affect long-term warming is unclear: biomass combustion adds CO2 and aerosols, and volcanism or solar variability are as often said to have little long-term effect
+19752|rm||Two right choices: Iceland is on a hot spot (X) and on a divergent boundary (Y)
+19795|q|["meteors enter the Earth’s atmosphere","meteorites reach the Earth’s surface"]|millions of meteors enter the atmosphere every day; about 25,000 a year fits only meteorites reaching the surface
+19832|q|["What makes Sirius the brightest star in the night sky?","By which measure is Sirius the brightest star in the night sky?"]|apparent magnitude does not make Sirius bright; it is the measure of that brightness
+19833|q|["although it has greater","although it has a brighter"]|Rigel's apparent magnitude number (0.1) is greater than Sirius's (-1.5) and its absolute magnitude number is smaller, so greater makes W right
+19951|q|["Lo’ihi","Kamaʻehuakanaloa (formerly Lo’ihi)"]|the seamount was officially renamed in 2021
+20051|q|["has the advantage of being serviceable","had the advantage of being serviceable"]|the space shuttle was retired in 2011
+20090|q|["earth’s electrical fields","earth’s magnetic field"]|the solar wind meets Earth's magnetic field, not electrical fields
+20096|q|["rich in iron and magnetism","rich in iron and magnesium"]|basalt is rich in magnesium, not magnetism
+20121|q|["An 18.6 year cycle of eclipses.","An 18 year cycle of eclipses."]|the Saros is about 18 years 11 days; 18.6 years is the lunar nodal cycle
+20302|doubt||Spheroidal weathering is mainly chemical (water attacking joint blocks), so calling it formed predominantly by the mechanical process of exfoliation is a questionable premise
+20576|q|["northeast and southwest trade winds","northeast and southeast trade winds"]|the trade winds are the northeasterlies and southeasterlies
+20961|a|ARISTARCHUS|Aristarchus of Samos proposed a Sun-centered model about 1,800 years before Copernicus, and the question asks who proposed it first
+21134|doubt||Key 2 AND 3 rejects Uniform, but the CMB is usually described as nearly uniform with small anisotropies, so all three is widely taught
+21180|q|["The synodic month fails to take into account the orbit of the earth around the sun","The sidereal month fails to take into account the orbit of the earth around the sun"]|the synodic month does include Earth's orbital motion; it is the sidereal month that does not, so as written no choice is right
+21285|doubt||Obsidian is glass with essentially no plagioclase crystals, and whether basaltic scoria or dacite has more plagioclase varies, so 3,4,2,1 is not settled
+21292|q|["the only type of moraine that lies","the type of moraine that marks a glacier’s farthest advance and lies"]|recessional moraines also lie across the glacier's path, so terminal moraine is not the only one
+21369|doubt||Ice-dammed lakes form during advance but mostly burst while the dam is thinning or retreating, so statement 1 is probably also false (1 and 3)
+21428|doubt||Saturn's surface field (about 0.2 G) is weaker than Earth's (0.3 to 0.6 G), though its magnetic moment is far larger; by field strength the order would be 2,4,1,3
+21443|q|["distorts the orbit of planets","distorts the orbits of small bodies such as asteroids"]|the Yarkovsky effect acts measurably on small bodies only, not on planets
+21540|doubt||Equatorial surface water is freshened by heavy rain and grows saltier with depth down to the subsurface maximum, so 2 and 3 is arguably right rather than 2 ONLY
+21573|doubt||Quartz also weathers by dissolution, though very slowly (especially in the tropics), so all three can be argued
+21595|q|["from least to most evolved","from earliest to latest type"]|the tuning fork is not an evolutionary sequence and ellipticals are not the least evolved galaxies; the key follows Hubble's early to late naming
+21645|doubt||No clear meaning of radial force picks the magnetar: gravity is about the same for pulsars and magnetars, and magnetic force is not radial
+21840|a|X|Topaz forms from hot fluorine-rich fluids (pegmatites, greisens, veins, cavities in rhyolite, contact zones) at several hundred degrees; a geyser is a surface hot spring near 100 C that deposits silica sinter, not topaz. Aureole is the only fitting choice.
+21958|doubt||The premise is doubtful: warming from black carbon melts snow and ice, exposing darker surfaces and concentrating the soot, which is usually described as a positive albedo feedback.
+22100|doubt||The asteroid belt is normally described as one continuous belt with Kirkwood gaps in orbital period and most asteroids in its middle and outer parts, not as several distinct belts (key Z).
+22111|q|["no major gases absorb light in the range Earth primarily radiates","no major gases absorb much light in one range near the peak of Earth's radiation"]|CO2, water vapor and ozone all absorb strongly within the range Earth radiates; only the window is left open.
+22123|doubt||Type Ia spectra show neither hydrogen nor helium lines (lack of helium separates them from Ib), so X may be as right as W.
+22226|q|["a distance of 0.14 arcseconds","a parallax of 0.14 arcseconds"]|An arcsecond is an angle, not a distance.
+22357|q|["brittle-plastic deformation","brittle-plastic transition"]|The boundary depth is the brittle-plastic transition; a deformation is not a depth.
+22358|q|["and is the most visible constituent of, airglow","and is a visible constituent of, airglow"]|The brightest visible airglow is the green oxygen line at 557.7 nm, not the sodium layer.
+22776|q|["The drainage patterns in badlands topographies are characterized by","Some drainage patterns are characterized by"]|Badlands drainage is typically dense dendritic, not trellis; the description given is of trellis drainage in general.
+22786|q|["from stars of solar masses larger than","from stellar cores of solar masses larger than"]|The Chandrasekhar limit applies to the core; stars of a few solar masses, well above 1.4, leave white dwarfs.
+22814|q|["The compound ozone","The gas ozone"]|Ozone is an allotrope of oxygen, not a compound.
+22854|q|["Sandstone; quartzite","Quartzite; sandstone"]|Every other choice is metamorphic rock then protolith; as written X is also wrongly paired (sandstone is not metamorphic), giving two right answers beside the key Z.
+22919|doubt||Abundant sand with a steady one-way wind makes transverse dunes, which are not offered; longitudinal (key) dunes are usually tied to less sand or two wind directions, and barchans to scarce sand.
+23008|a|1, 2 AND 3|Mudskippers are modern gobies and are not classed as living fossils, so all three are not living fossils.
+23021|a|2 AND 3|Hailstones grow by accreting supercooled droplets that freeze on contact, which is riming, as for graupel; sleet is refrozen raindrops.
+23118|q|["Which of the following compounds","Which of the following species"]|Hydrogen, ionized helium and ionized iron are not compounds.
+23131|doubt||A thick ice sheet is not a source of strong positive gravity anomaly (loaded regions sit near balance or negative), while a mantle plume swell (X) gives a positive anomaly.
+23383|q|["surrounding a Kerr black hole","surrounding a slowly spinning Kerr black hole"]|For spin above about 0.6 the prograde innermost stable circular orbit lies inside the counterrotating photon sphere, so the order 2,3,1 holds only at lower spin.
+23436|doubt||Model studies of an AMOC shutdown also show cooling over eastern North America, especially the northeast, so X is a potential effect too.
+23490|doubt||The deepest Southern Ocean mixed layers lie near 45 to 55 S where Subantarctic Mode Water forms (closely linked to Antarctic Intermediate Water), not around 60 S.
+23837|q|["In 2013, a coronal mass ejection","In 2012, a coronal mass ejection"]|The temporary third Van Allen belt formed in September 2012 (announced in early 2013).
+23861|a|1 AND 2|H II regions and Stromgren spheres (the same kind of ionized region) are held in balance by recombination; neutral molecular dust is not sustained by recombination.
+24147|a|W|Gravitational lensing is generalized as refraction: gravity acts like an effective refractive index that bends light into images; it is not scattering.
+24208|q|["How does the presence of a ridge off the US east coast during the negative mode of the North Atlantic Oscillation affect regional weather?","How does the negative mode of the North Atlantic Oscillation typically affect weather on the US east coast?"]|The negative NAO brings Greenland blocking and a trough over the eastern US; a ridge off the coast goes with warm southerly flow and the positive mode, so the premise contradicts the key.
+24315|doubt||A non-spherical or non-uniform halo exerts torques on a disk and exchanges angular momentum with its bar, so 3 is probably true as well as 1.
+24328|a|X|Bomb testing nearly doubled atmospheric carbon-14 in the 1960s, far larger than the few percent dilution from fossil fuel burning.
+24387|q|["up to around 600 times a second","up to around 700 times a second"]|The fastest known pulsar, PSR J1748-2446ad, spins 716 times a second.
+24967|doubt||Tektites are confined to a few strewn fields, so they are not uniform throughout the oceans; the intended class is probably cosmogenous sediment such as micrometeorite spherules.
+25320|a|W|Coronal temperature peaks low in the corona, about 1.5 to 3 solar radii from the center, and falls steadily farther out, so the inner corona is hotter on average.
+25356|doubt||T Tauri stars have largely cleared their cocoons and are already on the Hayashi track, which contradicts both clues in the question.
+25380|q|["at which carbon dioxide, water, and bicarbonate are in chemical equilibrium","below which calcium carbonate dissolves faster than it is supplied"]|The carbonate compensation depth is set by the balance of CaCO3 supply and dissolution; CO2, water and bicarbonate equilibrate at every depth.
+25657|q|["which proposes the outward migration of Saturn and Jupiter from the inner disk of the early solar system","which proposes the migration of the giant planets in the early solar system"]|In the Nice model Jupiter moves slightly inward and Saturn, Uranus and Neptune outward, starting beyond the snow line, not from the inner disk.
+25816|doubt||Flows deform internally and are normally classed as incoherent mass movement, so an earthflow (3) is probably not coherent; only slump clearly is.
+25944|doubt||Internal waves are mostly generated and observed around the shelf break and continental slope, not particularly near river mouths.
+26069|q|["based on their metamorphic grades and river hydrodynamics","based on their source rocks and river hydrodynamics"]|Recent alluvial sediments are unconsolidated and have no metamorphic grade.
+26744|q|["magnitude of 9.6","magnitude of 9.5"]|The 1960 Valdivia earthquake is catalogued as magnitude 9.5.
+26778|q|["will have many times the lifespan","will have how many times the lifespan"]|Broken sentence: the word how is missing.
+27700|q|["lunar synodic day","lunar day"]|A synodic day of the Moon is about 29.5 Earth days; the 24 h 50 min interval is the (tidal) lunar day.
+27954|q|["discovered by the JWST","observed by the JWST"]|Earendel was discovered with Hubble (2022); JWST observed it afterwards.
+27027|q|["discover hot dark matter","discover dark matter"]|Hot dark matter is relativistic and would not be captured to heat planets; the exoplanet-heating proposal concerns ordinary (non-hot) dark matter.
+26706|a|2,3,1|By mass, the usual measure of seawater composition: Ca about 0.41 g/kg, Mg 1.29, sulfate 2.71. The key's order is the molar one, unlike question 27936 which uses mass.
+26790|a|1,2,3|The precessing pole passes through Draco itself (Thuban within 0.1 degree), comes within about 5 degrees of Vega in Lyra, and stays farther from Ursa Major.
+26999|a|2 AND 3|Ground telescopes work well in microwaves (the radio window reaches tens of GHz; ALMA, South Pole Telescope); only X-rays are blocked.
+27229|a|Y|Greenschist facies is regional metamorphism typical of collisional orogens; a stable craton is not the environment that produces it.
+26226|doubt||Key counts CO2; CO2 only gives the natural weak acidity of rain, and acid rain is conventionally attributed to SO2 and NOx (1 and 2).
+26653|doubt||The premise and keyed choice imply the Ca II lines are ultraviolet at rest; H and K are at 397 and 393 nm, already visible (violet).
+26687|doubt||Mediterranean Intermediate Water is ventilated much more recently than North Atlantic Deep Water, so it should have the higher 14C/12C ratio (X rather than Z).
+26895|doubt||What accretes is supercooled water (which freezes into rime); supercooled water should at least be accepted beside RIME.
+27434|doubt||Statement 3 is keyed true, but PAHs are expected to freeze readily onto interstellar ice grains; statement 2 (UV identification) is also shaky, as PAHs are identified mainly by infrared bands.
+27732|doubt||A first-quarter (waxing half) phase of Venus occurs at greatest western elongation; the eastern-elongation half phase is waning, though it looks like the first-quarter Moon in the evening sky.
+28033|doubt||A lower supernova rate goes with less star formation, so choice Z is a poor key; no choice is clearly right.
+28099|q|["maximum mass of an envelope an inert core can support","maximum mass of an inert core that can support the envelope"]|The Schonberg-Chandrasekhar limit is the largest inert core mass (as a fraction of the star) that can support the envelope above it, not a maximum envelope mass.
+29054|q|["underwater ocean","subsurface ocean"]|Titan's liquid ocean lies under its ice shell; an underwater ocean is a broken statement.
+29074|q|["S waves cannot pass through it","S waves can pass through it"]|The inner core is solid and transmits S waves, so this choice was false too, giving two false choices; the key (Y) then stands alone.
+29228|q|["where which of the following events occurred?","which was triggered by which of the following events?"]|Both volcanic eruption (Siberian Traps) and ocean anoxia occurred at the end-Permian extinction; asking for the trigger leaves only the key.
+28112|a|3 ONLY|Bok globules are dense concentrations of gas and dust, so statement 2 (low gas concentration) is false.
+28738|a|3 ONLY|Corundum is aluminum oxide but is not mined as an ore of aluminum; bauxite is the ore, and hematite is an iron ore.
+28147|doubt||Optical depth does not rank these atmospheres in any defined way (every photosphere is defined at optical depth about 2/3).
+28258|doubt||Saturn's surface field (about 0.2 gauss) is weaker than Earth's (0.3 to 0.6 gauss); the key 1,3,2 holds only for magnetic moment.
+28795|doubt||In a question about refracting telescopes, rays failing to meet at one focus is usually meant as chromatic aberration; spherical aberration and chromatic aberration both fit the wording.
+28948|doubt||Both an upper-level trough (X) and upper-level divergence (Z) are standard features associated with cyclones.
+29206|doubt||Diatoms and radiolarians also supply organic matter that yields carbon dioxide and fossil fuels, so keying foraminifera alone is questionable.
+29223|doubt||All Seyfert galaxies do show strong narrow emission lines (Type I also has broad ones), so choice Z is not really false.
+29524|doubt||Choice Z (stars formed at about the same time) is also the standard textbook statement about globular clusters, so two choices are right.
+29695|q|["provided the first evidence","provided the first convincing evidence"]|Zwicky's galaxy-cluster velocities (1933) came decades before spiral rotation curves
+29704|doubt||Key counts statement 3 as true, but by number the most common galaxies are dwarf ellipticals and irregulars, not spirals (textbooks that count only bright galaxies say spirals)
+29819|doubt||Ice temperature does not always rise uniformly with depth; in many accumulating ice sheets it first cools slightly and then warms (choice Z), and the profile is never strictly uniform
+29842|doubt||Key excludes infusion of volatiles, but adding water or CO2 changes crystal compositions (e.g. plagioclase) and is a recognised cause of zoning
+29906|rm||Two right choices: a visible giant with an unseen massive companion and no eclipses could be a spectroscopic or an astrometric binary, and nothing in the question picks one
+29984|doubt||The oldest-known (highest-redshift) galaxies are mostly irregular or compact; ellipticals are the ones with the oldest stars today
+30714|q|["Though most lithium production comes from brine, what other","Besides brine, what"]|Most mined lithium now comes from hard rock (spodumene), not brine
+30781|q|["liquid mantle","interior"]|Europa's mantle is solid rock; the ice sinks toward the warmer ice and ocean, not a liquid mantle
+30823|q|["found in Jupiter’s outer core","found in Jupiter’s interior"]|The liquid metallic hydrogen lies outside Jupiter's core, not in an outer core
+30997|doubt||Key is galena only, but hematite is also common in hydrothermal veins and replacement deposits
+31099|q|["providing the first evidence","providing strong evidence"]|Rubin's rotation curves were not the first evidence of dark matter; Zwicky (1933) came earlier
+31146|doubt||Key 320 million assumes mass goes as dispersion to the 5th power; the usual M-sigma exponent of about 4 gives 160 million, and published values run from about 4 to 5.6
+31524|q|["dissolves bauxite, the primary aluminum ore,","dissolves alumina, refined from the ore bauxite,"]|Hall-Héroult electrolyzes alumina dissolved in cryolite; bauxite is first refined by the Bayer process
+31588|doubt||Choice Z, forsterite, is the magnesium olivine that actually dominates ophiolite bases and the mantle, so Z can be defended as well as Y
+31675|a|Proxima Centauri|Proxima is 4.24 light years away, nearer than Alpha Centauri A and B (4.37); Alpha Centauri is a star system, not the closest star
+31684|doubt||Key leaves out submerged mining, but underwater (marine and dredge) mining is a recognised type, and some classifications list surface, underground and underwater
+31928|q|["Paleozoic period","Paleozoic era"]|The Paleozoic is an era, not a period
+32639|doubt||At 25 C with a 15 C dew point the relative humidity is 1.705/3.167 = 54%; the key 50% comes from the rough 5%-per-degree rule, so about 54% should be accepted
+32662|q|["percentage of hydrogen","percentage by mass of hydrogen"]|By number of atoms hydrogen is about 90% (choice Z); 70% is its share by mass
+32732|q|["distance of an earthquake from its epicenter","distance to an earthquake's epicenter"]|What is found is the distance from a station to the epicenter, not of the quake from its epicenter
+32819|q|["through an electric field","through a magnetic field"]|Synchrotron radiation comes from electrons spiralling in a magnetic field
+32826|doubt||The usual textbook figure for galaxies with active nuclei is about 10% (choice Y), not 1%; it depends on how weak a nucleus is counted
+32860|q|["traps the greatest amount of heat","traps the greatest amount of heat per molecule"]|In total carbon dioxide traps far more heat; sulfur hexafluoride leads only per molecule
+32861|q|["gap in the rock records","gap in the rock records between parallel sedimentary layers"]|Nonconformities and angular unconformities (W, X) are also gaps from nondeposition and erosion, so only this makes Z the single answer
+32985|rm||Key white dwarfs is wrong for the class as a whole (most are type DA with strong hydrogen absorption lines), and the question fits no single type cleanly
+33047|q|["Which of the following types of streams","What type of streams"]|No list of choices follows
+33640|q|["an igneous intrusion is in contact with","an eroded igneous intrusion is overlain by"]|An intrusion merely in contact with strata is an intrusive contact, not an unconformity; a nonconformity needs sediments laid on the eroded igneous rock
+33652|q|["orient nearly perpendicular to shore","travel nearly perpendicular to shore"]|Refraction turns wave crests nearly parallel to shore; only the direction of travel becomes nearly perpendicular
+36472|q|["radiative cooling of red dwarfs","radiative cooling of white dwarfs"]|A black dwarf is the cooled remnant of a white dwarf, not of a red dwarf.
+36632|q|["below the freezing point temperature","below the freezing level"]|Warm clouds are not below freezing temperature; they lie below the freezing level.
+36201|q|["Wintertime beaches have gentler slopes","Wintertime beaches have steeper slopes"]|Winter (storm) beaches really are gentler sloped than summer ones, so as written all four comparisons are true (and 35075 says a winter beach lacks a steep face); this wording makes the key Z right.
+36543|a|2 ONLY|Jupiter's field is generated in its liquid metallic hydrogen layer outside the core, not by a liquid core; only Earth's is (Venus has no global field).
+37841|rm||Any logarithmic axis, base 10 or base 32, gives a straight line, so X and Z are both right.
+37937|doubt||The key is right but the accepted answer "carbon detonation" is wrong: the question asks for a subsonic burning process and detonation is supersonic.
+36613|doubt||Infrared direct imaging cannot resolve hot Jupiters at all, so Y is at least as good an answer as the keyed Z (microlensing).
+36404|doubt||Day-side heating gives Yarkovsky/YORP effects (changes of orbit, spin rate and tilt), not axial precession; no choice clearly follows.
+35484|doubt||Silt needs a stronger wind to start moving than dry fine sand because it is cohesive, so swapping sand for silt (statement 2) probably does not move more sediment.
+35466|doubt||A tidally locked planet on a circular orbit has little tidal heating; lava worlds are molten from starlight, so statement 2 is probably not "likely true".
+36341|doubt||Water pressure above ice overburden drives hydrofracture into englacial routes, so statement 1 seems not to favor an incised stream over an englacial channel.
+== SECOND
+15093|drop|
+15105|q|["adds K-selectride","adds KHMDS"]
+15146|q|["can resolve in inverse seconds?","can resolve in seconds?"]
+15160|drop|
+15374|a|Z
+15407|q|["At atmospheric pressure, methane hydrates","At a pressure of 40 atmospheres, methane hydrates"]
+15407|q|["at STP as","at 40 atmospheres and 0 degrees celsius as"]
+15502|q|["predicted bond dissociation energy","predicted zero-point energy"]
+15527|drop|
+15531|q|["what is the specific heat capacity of the styrofoam cup","what is the heat capacity of the styrofoam cup"]
+15624|q|["for his AP Chemistry lab.","for his AP Chemistry lab and mixes them together."]
+15634|q|["displays pi conjugation","displays stabilizing pi conjugation"]
+15774|a|2 R
+15816|drop|
+15832|a|4/3
+15832|q|["is expanded to a final volume","is reversibly expanded to a final volume"]
+15839|both|2
+16048|q|["released by a photon undergoing a transition","released by an electron undergoing a transition"]
+16089|drop|
+16174|q|["at 25 degrees Celsius","at their normal boiling points"]
+16254|q|["to help convert lithium cations into neutral metallic lithium","to take up lithium cations"]
+16318|q|[", a ring-forming reaction usually performed at cold temperatures",", a ring-forming reaction"]
+16319|a|1, 2, and 3
+16479|both|2-nitrotoluene
+16506|q|["with a wavelength of at most 120 nanometers","with a wavelength of about 120 nanometers"]
+16568|drop|
+16792|drop|
+16865|a|Y
+16996|a|4/3
+17033|a|X
+17080|a|1
+17108|q|["two non-polar ideal gas molecules","two non-polar gas molecules"]
+17178|q|["qualitatively separate","quantitatively separate"]
+17607|drop|
+17694|drop|
+18647|drop|
+19501|q|["nitrous oxide","nitric oxide"]
+19868|q|["As you move down from left to right across a period","As you move from left to right across a period"]
+19997|drop|
+20196|q|["between voltaic cells","between half-cells"]
+20339|q|["compared to products, reactants are","compared to reactants, products are"]
+20567|q|["following four compounds","following four substances"]
+20601|q|["Contains an ionic carbon-magnesium bond","Contains a partially ionic carbon-magnesium bond"]
+20638|q|["reduces the mercury rearrangement","reduces the organomercury intermediate"]
+20648|q|["When a carbonyl group absorbs energy, it undergoes a π to π* transition","When a carbonyl group absorbs energy, it undergoes only a π to π* transition"]
+20692|q|["following macrocyclic compounds","following compounds"]
+20705|q|["mole fraction of each metal in an alloy","mole fraction of each phase in an alloy"]
+20854|drop|
+20919|q|["different enantiomers","different stereoisomers"]
+20944|rm|
+20989|q|["How many enantiomers does testosterone have?","How many stereoisomers does testosterone have?"]
+21011|q|["is considered a Lewis acid but NOT a Brønsted-Lowry acid","is the strongest Lewis acid that is NOT a Brønsted-Lowry acid"]
+21012|both|POWDER METALLURGY
+21484|drop|
+21487|both|–6
+21508|both|1, 2
+21686|drop|
+21707|q|["porous coordination polymers","porous crystalline polymers"]
+21767|q|["(big dick energy)","(bond dissociation energy)"]
+21821|q|["substituting hydrogen for deuterium","substituting deuterium for hydrogen"]
+21918|q|["suddenly starts to fume when he drips nitric acid onto it","suddenly starts to fume and gives a blue solution when he drips nitric acid onto it"]
+22096|both|3/2
+22153|q|["Co(H2O)6^(3-)","Co(H2O)6^(3+)"]
+22154|q|["you add sodium bicarbonate to your product, forming two layers","you add aqueous sodium bicarbonate to your product in diethyl ether, forming two layers"]
+22236|q|["standard reduction potential of an electrochemical cell","standard potential of an electrochemical cell"]
+22260|a|1, 2, 3
+22272|both|9/2 R
+22307|q|["800 J,","800 J/mol,"]
+22308|q|["there is no burn color","there is no violet burn color"]
+22879|q|["Antifreeze is a common additive in gasoline which","Antifreeze is a common additive which"]
+22954|drop|
+23058|q|["so the lower effective nuclear charge gives them a lower energy","so the higher effective nuclear charge gives them a lower energy"]
+23249|both|500 J
+23417|q|["network ionic solid","network solid"]
+23489|drop|
+23669|q|["concentrated sulfuric acid","dilute sulfuric acid"]
+23728|a|Z
+23953|q|["displays cylindrical symmetry","displays cylindrical symmetry and has no nodal plane between the nuclei"]
+24146|q|["A radiolabeled alcohol","An isotopically labeled alcohol"]
+24146|q|["original radiolabeled alcohol","original labeled alcohol"]
+24194|q|["Mossbauer spectroscopy reveals","chemical analysis reveals"]
+25051|q|["the heat capacity of the vapor is 2.5R","the heat capacity of the vapor is at least 2.5R"]
+25591|q|["have revealed that the contribution of hydrogen bonding to alpha helix stability has historically been vastly overstated. The study showed that the true greatest proportion of free energy relief is the interaction between strand-adjacent carbonyl groups.","have revealed that hydrogen bonding is not the only contribution to alpha helix stability. Another contribution is the interaction between adjacent carbonyl groups."]
+25636|q|["have revealed that the contribution of hydrogen bonding to alpha helix stability has historically been vastly overstated. The study showed that the true greatest proportion of free energy relief is the interaction between strand-adjacent carbonyl groups.","have revealed that hydrogen bonding is not the only contribution to alpha helix stability. Another contribution is the interaction between adjacent carbonyl groups."]
+25846|q|["Which of the following anisotropic phases, similar to isotropic liquids but having long-range positional order and lacking planar layering, do manganese bismuth alloys take?","Which of the following anisotropic phases is similar to an isotropic liquid but has long-range orientational order and lacks planar layering?"]
+26200|q|["which consist of early transition metals intercalated into layers of graphene","which are thin layers of early transition metal carbides and nitrides"]
+26459|q|["The substrates for these reactions are often larger than the zeolite pores, yet","The hydrogen atoms in these reactions often lack the energy to cross the barrier at the zeolite pores, yet"]
+26564|q|["during nucleophilic substitution","during nucleophilic addition"]
+26579|drop|
+26663|q|["will produce the same product","will produce the same achiral product"]
+26666|a|Z
+26677|both|1, 3
+26735|both|POINT DEFECT
+26759|q|["containing the cation?","containing the cation but not through a highly acidic one?"]
+26973|both|1, 3, 2
+52203|a|-4
+52283|a|1, 2, AND 3
+52441|drop|
+52512|drop|
+52470|q|["2,3-dimethylbutene", "2,3-dimethyl-1-butene"]
+52537|q|["Hydrogen gas is most commonly produced via what process", "Hydrogen gas can be produced via what process"]
+52670|q|["Mg2O3 (s) → Mg (s) + O2 (g)", "2MgO (s) → 2Mg (s) + O2 (g)"]
+52751|both|1, 2, 3, and 4
+52841|drop|
+52923|q|["Niels Bohr, orbitals", "Niels Bohr, electron orbits"]
+53194|q|["make the electron geometry trigonal pyramidal", "make the molecular geometry trigonal pyramidal"]
+53245|both|1, 3, and 4
+53285|q|["is an electron donating group is not an electrophilic", "is not an electron donating group in an electrophilic"]
+53322|q|["should Pan use", "should Lucas use"]
+53411|q|["scientists named a unit describing the number", "scientists is the namesake of the number"]
+53431|q|["known as the discoverer of radioactivity", "known for pioneering research on radioactivity"]
+53706|a|3 ONLY
+53738|drop|
+53739|drop|
+53908|q|["atmospheric pressure, identify all of the following three thermodynamic quantities that increase as a result of the formation of methane clathrates at STP", "high pressure, identify all of the following three thermodynamic quantities that increase as a result of the formation of methane clathrates under these conditions"]
+53939|drop|
+54037|q|["organic sulfide", "organic disulfide"]
+54037|a|2 ONLY
+54121|drop|
+54759|a|3, 2, 1
+54801|drop|
+54868|q|["what is the density of", "what is the density, in grams per cubic meter, of"]
+54889|q|["Otto Hahn and Lisa Meitner discovered", "Otto Hahn discovered"]
+54900|q|["translational kinetic energy K, what", "translational kinetic energy per unit volume K, what"]
+54966|a|2
+55012|rm|
+55024|drop|
+55053|q|["what is its K_b", "what is the K_b of its conjugate base"]
+55193|q|["absorption of a free electron into the atom", "ejection of a second electron from the atom"]
+55215|drop|
+55251|q|["group \u007c metal", "group 1 metal"]
+55251|q|["silica and other metals", "silica and other oxides"]
+55294|q|["SiO,,", "SiO2,"]
+55344|q|["because it disproportionates to", "because it decomposes to"]
+55388|drop|
+55397|q|["carbon molecules", "carbon atoms"]
+55476|drop|
+55486|both|0
+55496|a|W
+55591|q|["NaPO4", "Na3PO4"]
+55658|a|Z
+55754|q|["mole fraction of nitrogen in the air is 0.8899", "mole fraction of nitrogen in a gas mixture is 0.8899"]
+55754|q|["N2 in air when the atmospheric pressure is", "N2 in the mixture when the total pressure is"]
+55783|q|["that will increase in energy", "that will decrease in energy"]
+55826|drop|
+55828|q|["following 4 oxides", "following 4 compounds"]
+55849|drop|
+55861|drop|
+55867|q|["a pure enantiomeric solution of this compound is 10.9 degrees", "a solution of only the two enantiomers of this compound is -10.9 degrees"]
+55895|drop|
+55949|q|["A metal center of a coordination complex", "A metal center of a neutral coordination complex"]
+55954|drop|
+55978|a|e^4
+67938|q|["A barometer reads", "A pressure gauge reads"]
+67967|q|["absorptivity is proportional", "absorbance is proportional"]
+68176|q|["Which of the following wavelengths is closest", "Which of the following is closest"]
+68237|drop|
+68246|a|1, 2, 3
+68247|drop|
+68267|both|1, 2, 3
+68315|q|[", which proceeds by the following scheme,", ""]
+68422|q|["PF3Cl3", "PF3Cl3^(-)"]
+68491|q|["Sodium hydride approaches", "Sodium borohydride approaches"]
+68871|q|["the fraction of monomers that have reacted is proportional", "the number-average degree of polymerization is proportional"]
+68984|q|["an exothermic reaction", "an endothermic reaction"]
+69033|q|["produce an optically active diol", "produce a chiral diol"]
+69291|q|["is equal to the Boltzmann constant", "is equal to the Stefan-Boltzmann constant"]
+69434|q|["what is the resultant entropy", "what is the resultant change in entropy"]
+69460|rm|
+69512|q|["his initial concentration of calcium", "his equilibrium concentration of calcium"]
+69512|q|["what was the initial concentration of fluoride ions", "what was the equilibrium concentration of fluoride ions"]
+69521|drop|
+69629|drop|
+69750|drop|
+70090|both|dsp^2
+70410|drop|
+70416|q|["to occur spontaneously given", "to occur given"]
+70421|drop|
+70425|q|["attach to the central atom in how many distinct locations", "can attach to the central atom through either of how many different donor atoms"]
+70515|drop|
+70516|drop|
+70666|q|["A basic buffer is prepared", "A buffer is prepared"]
+70940|both|7/5
+70980|drop|
+71283|drop|
+71324|drop|
+71332|drop|
+71384|q|["in a bicyclic compound for it", "in a bicyclic compound with a bridgehead double bond for it"]
+71403|q|["intramolecular", "intermolecular"]
+72162|a|1, 2, and 3
+72294|q|["and the enthalpy of sublimation of magnesium.", "the enthalpy of sublimation of magnesium, and the enthalpy of formation of magnesium oxide."]
+72303|q|["A 128 g calcium oxalate monohydrate is gradually heated from room temperature to 1000 kelvin. During the heating, the mass and identity of the compound changes to 110 grams of compound A at 500 kelvin, 80 grams of compound B at 700 kelvin, and 36 grams", "A 146 g calcium oxalate monohydrate is gradually heated from room temperature to 1000 kelvin. During the heating, the mass and identity of the compound changes to 128 grams of compound A at 500 kelvin, 100 grams of compound B at 700 kelvin, and 56 grams"]
+72355|drop|
+72372|q|["which emits no neutrinos to form titanium-48", "which forms titanium-48"]
+73641|drop|
+73855|q|["crossing of electrons", "crossing of ions"]
+84693|q|["He has 46 grams of nitrite", "He has 92 grams of nitrite"]
+84774|q|["A 3.0 g sample", "A 2.7 g sample"]
+84875|drop|
+84932|q|["the slope of the slope of", "the slope of"]
+84949|drop|
+85009|drop|
+85119|rm|
+85135|drop|
+72345|q|["the orbital orbitals", "the orbitals"]
+85890|both|1) ACID; 2) TETRAHEDRAL INTERMEDIATE
+85896|drop|
+85912|a|1 AND 2
+86132|q|["the differences in masses of one element", "the masses of one element"]
+86536|both|3
+86667|q|["ratio of ionic radii", "ratio of atomic radii"]
+86671|q|["the maximum wavelength of radiation emitted by", "the peak wavelength of radiation emitted by"]
+86978|q|["The critical temperature for an ideal gas can be expressed using the van der Waals a and b parameters, along with the ideal gas constant. If the van der Waals a and b parameters for a certain ideal gas", "The critical temperature for a van der Waals gas can be expressed using the van der Waals a and b parameters, along with the ideal gas constant. If the van der Waals a and b parameters for a certain gas"]
+87016|q|["3 nuclei by increasing atomic radius", "3 ions by increasing ionic radius"]
+87117|q|["the overlap of two p orbitals, which has a characteristic dumbbell shape?", "the side-by-side overlap of two p orbitals?"]
+87166|a|1, 2, 3
+87177|drop|
+87187|q|["does 1,3-butadiene polymerize", "does 1,3-butadiene, unlike ethylene, polymerize"]
+87207|q|["Compounds like glucose contain", "Compounds like alpha-glucose contain"]
+87287|q|["the propane ring forming reaction, which uses a carbenoid radical", "the cyclopropane ring forming reaction, which uses a carbenoid"]
+87297|drop|
+87307|a|3, 2, 1
+87326|q|["Al2Cl6", "Al2(CH3)6"]
+87376|q|["is compressed and loses heat", "is compressed, rises in temperature and loses heat"]
+87377|a|k_B ln(11/5)
+87406|drop|
+87691|q|["What order of carbocation has", "What order of alkyl group has"]
+96063|drop|
+96065|drop|
+96484|q|["identical carbon-carbon bond lengths", "identical carbon-oxygen bond lengths"]
+96495|a|Y
+96526|drop|
+96558|drop|
+96600|drop|
+96601|q|["to fully evaporate 10 grams of water at 90 °C", "to heat 10 grams of water from 90 °C to 100 °C and then fully evaporate it"]
+96683|q|["B–H–B hydrogen bonds", "B–H–B bonds"]
+97093|a|1, 3
+97292|q|["not significantly affected by temperature","not significantly affected by ordinary temperature changes"]
+96953|drop|
+122890|q|["Chiral amines, however, cannot be isolated","Amines that are chiral only at nitrogen, however, usually cannot be isolated"]
+1749|a|Y
+1749|q|["X) Solar","X) Solar thermal"]
+9866|q|["your testing loss is much lower than your training loss","your training loss is much lower than your testing loss"]
+1260|q|["capture its carbon emissions","capture its sulfur emissions"]
+127049|q|["of the ground state hydrogen atom","of the hydrogen atom"]
+123096|q|["on the alpha carbon","on the beta carbon"]
+1217|q|["Solar Power plants are","Solar thermal power plants are"]
+1413|q|["100% on renewable energy sources","on 100% renewable electricity"]
+9190|q|["E10 reduces the emissions of fuel","E10 reduces the carbon monoxide emissions of fuel"]
+126919|q|["increasing vapor pressure at room temperature","increasing volatility"]
+123068|drop|
+123103|drop|
+126911|q|["two binary acids A and B,","two binary acids A and B of elements in the same group,"]
+127222|drop|
+10126|both|1, 2, 3, 4
+10035|both|BINOMIAL HEAP
+1837|drop|
+10276|q|["per mass of fuel", "per unit of energy released"]
+10419|q|["Deaths from car accidents did not decrease after the introduction of seat belts because they encouraged", "Suppose deaths from car accidents did not decrease after the introduction of seat belts because they encouraged"]
+10731|drop|
+16345|q|["depositional techniques", "techniques"]
+18586|q|["Quicksort has a big O", "Quicksort has an average-case big O"]
+19557|both|Sound card
+19716|q|["most of its heat and electricity", "most of its heat"]
+19807|q|["the only data structure", "the main data structure"]
+19890|q|["1994 Draper Prize", "1993 Draper Prize"]
+20023|q|["The original IBM PC, with an 8088 microprocessor, had", "Intel's 8088 microprocessor, used in the original IBM PC, had"]
+20068|rm|
+20069|drop|
+20397|q|["source of radiation", "radioactive isotope"]
+21822|drop|
+21967|drop|
+22026|q|["A", "A*"]
+22184|drop|
+23029|q|["approximately 6 million people", "many millions of people"]
+23293|drop|
+23305|drop|
+23544|drop|
+23749|q|["In this same paper, Bostrom", "In a 2012 paper, Nick Bostrom"]
+24082|drop|
+24117|q|["The first artificial neural networks used which function", "Many early artificial neural networks used which function"]
+25165|q|["acrylic contractors", "acrylic contactors"]
+25764|q|["acrylic contractors", "acrylic contactors"]
+31119|both|Tokamak
+31281|q|["This device was also known as an “electron gun.”", "This device contains an “electron gun.”"]
+31466|rm|
+33693|q|["70 years ago, a UW Madison alumnus invented", "In 1947, a UW Madison alumnus co-invented"]
+38406|q|["in order to generate the same output hash with a different input", "in order to compute a valid output hash for a longer input"]
+39182|drop|
+39187|q|["All neural networks", "Many neural networks"]
+40369|drop|
+41985|rm|
+42305|drop|
+44299|q|["based on a heuristic function that estimates the cost to reach the goal", "based on the cost so far plus a heuristic function that estimates the cost to reach the goal"]
+45674|drop|
+45855|q|["each codon helps direct what occurs on the next codon", "their codons are read one after another in a single direction"]
+46456|drop|
+46632|q|["mobile phase", "stationary phase"]
+48989|q|["constantly-powered nonvolatile", "nonvolatile"]
+48990|drop|
+49039|drop|
+49104|drop|
+49116|q|["divisions of the subconscious mind", "divisions of the personality"]
+49128|q|["is the home of the RHIC, which is world’s highest energy particle collider", "was the home of the RHIC, a particle collider"]
+49570|q|["is the home of the RHIC, which is world’s highest energy particle collider", "was the home of the RHIC, a particle collider"]
+49535|q|["is the most efficient", "is the most efficient in the worst case"]
+49835|q|["does the commercial program Acrobat support", "did early versions of the commercial program Acrobat support"]
+49875|q|["Mega Bytes", "Mega Bits"]
+50046|q|["The number of bits required to represent the pixel values", "The set of bits at one given position in all the pixel values"]
+51681|q|["in missiles, such as the Hypersonic Attack Cruise Missile,", "in hypersonic vehicles, such as NASA’s X-43A,"]
+52209|q|["barium sulfate hydrate", "barium chloride hydrate"]
+52250|a|10^8
+55869|q|["The largest solar thermal power plant in the world is the Ivanpah Solar Electric Generation Station", "When it opened in 2014, the largest solar thermal power plant in the world was the Ivanpah Solar Electric Generation Station"]
+68592|q|["based on a heuristic function that estimates the cost to reach the goal", "based on the cost so far plus a heuristic function that estimates the cost to reach the goal"]
+68657|drop|
+68778|q|["then quasi-polynomial time algorithms are NP-Intermediate under the exponential time hypothesis", "then NP problems with quasi-polynomial but no polynomial time algorithms are NP-Intermediate under the exponential time hypothesis"]
+68779|drop|
+69002|q|["a type of binary search tree", "a type of search tree"]
+73779|q|["While the electricity grid rarely uses batteries, consumer products such as electric cars, computers, and phones all use", "Consumer products such as electric cars, computers, and phones all use"]
+73835|drop|
+74675|q|["a new ArrayList of twice the length", "a new, longer array"]
+85028|a|1, 3, 2, 4
+86251|q|["After the first POST request", "After the first GET request"]
+86336|drop|
+86659|drop|
+96443|a|1 and 3
+118050|q|["which are usually one syllable long", "which are often only part of a word"]
+118059|drop|
+122325|q|["O(n^2.25)", "O(n^2.37)"]
+122612|drop|
+122909|drop|
+126930|drop|
+67|q|["In the photosphere near the poles", "In the photosphere at mid-latitudes"]
+136|drop|
+157|a|1,3,4,2
+421|q|["through a core made of what element", "through a layer made of what element"]
+1125|q|["the weathering process of sand grains", "the transport process of sand grains"]
+1137|q|["carried to an alluvial fan that has dried up", "carried into a desert lake that has dried up"]
+1348|a|BLUE SUPERGIANTS
+1390|q|["What silver-gray transition metal is often used", "What silver-gray transition metal has an oxide that is often used"]
+1401|both|AMPHIBOLES
+1563|q|["making the sun return to roughly the same size and temperature it is now", "making the sun shrink and dim considerably"]
+1572|drop|
+1605|q|["formed by lava on the Moon’s surface immediately after an asteroid or comet impact", "formed by lava filling a basin left by an asteroid or comet impact"]
+1617|drop|
+1653|drop|
+1769|q|["an event in which two stars hit each other", "the outburst of light seen when two stars hit each other"]
+2615|q|["are more abundant in river water than in ocean water", "make up a larger share of the dissolved solids in river water than in ocean water"]
+2632|a|Z
+2633|q|["What atmospheric phenomenon", "What wind-driven phenomenon"]
+2644|q|["the ocean depth found near the mixed layer below which", "the ocean depth below which"]
+2694|q|["denser perovskite phases of magnesiowustite and bridgmanite", "denser phases magnesiowustite and bridgmanite"]
+2813|q|["Brown dwarf less than 0.8 solar masses","Brown dwarf less than 0.08 solar masses"]
+2814|drop|
+2899|drop|
+2961|both|MOUTH BAR
+2971|q|["The core solidified leading","Convection in the core stopped, leading"]
+2978|drop|
+3046|q|["three minerals that are found in all perovskites","three elements that are found in the mineral perovskite"]
+3104|both|PLAYA LAKE
+3363|drop|
+3383|q|["Joy hated both of the aforementioned telescopes, so she decided to go buy a third. She wants","Joy bought a telescope. She wants"]
+3410|q|["fuse deuterium and tritium","fuse deuterium"]
+3460|q|["a lunar synodic day","a lunar day as used for the tides"]
+3479|q|["is useful for large distances","is useful for the largest distances"]
+5042|q|["by depth from highest to lowest","from shallowest to deepest"]
+5142|q|["lignite","bituminous coal"]
+5168|drop|
+5291|drop|
+5299|drop|
+5371|q|["strong helium and nitrogen emission lines","strong helium and carbon emission lines"]
+5420|a|CONVERGENT BOUNDARY
+5438|q|["more than doubles Jupiter’s magnetic field strength","more than doubles the size of Jupiter’s magnetosphere"]
+5438|q|["liquid metallic hydrogen core","liquid metallic hydrogen layer"]
+5604|q|["What molecule in the atmosphere","What element in the atmosphere"]
+5645|q|["Which of the following is the most common form of stalactites?","Stalactites are a common form of which of the following?"]
+5656|drop|
+5682|q|["higher metallicities and shorter pulsation periods than","higher metallicities than"]
+5690|drop|
+5786|q|["The optical depth decreases","The depth seen into the Sun decreases"]
+5797|q|["titanium oxide, or TiO2","titanium oxide, or TiO"]
+5804|q|["two main sequence stars orbiting","two stars orbiting"]
+5896|q|["Atlantic sea-surface temperatures", "Atlantic sea-level pressure"]
+5952|q|["a type of neutron star formed", "a type of star formed"]
+6011|q|["solar wind carrying water-rich dust particles from", "solar wind creating water in dust particles like those from"]
+6021|q|["Knowing that there is no geothermal heating in the Pyramid Lake area, what", "What"]
+6033|q|["Younger Dryas 15,000 years ago", "Younger Dryas about 12,900 years ago"]
+6044|q|["titanite mineral", "titanate mineral"]
+6057|q|["Currently, the majority of lithium is mined from brines, but hard-rock mining is becoming", "For years, the majority of lithium was mined from brines, but hard-rock mining has become"]
+6057|drop|
+6195|both|MAIN SEQUENCE LIFETIME
+7068|q|["between a star’s absolute magnitude and its luminosity", "between a star’s absolute magnitude and its spectral type"]
+7088|q|["has Trojan asteroids orbiting around it", "shares its orbit with the most known Trojan asteroids"]
+7093|q|["following minerals", "following rocks"]
+7224|q|["a magnification 100 times that of the human eye", "an aperture diameter 100 times that of the human eye"]
+7256|q|["is a candidate for the composition of dark matter", "is a leading candidate to make up most of dark matter"]
+7274|q|["from the black hole’s tidal forces", "from the black hole’s gravity"]
+7321|drop|
+5918|drop|
+7366|drop|
+7937|a|2,3,1
+7938|q|["from low to high spin", "from high to low spin"]
+7954|q|["parallel to the direction of dip", "parallel to the slope of the fault plane"]
+8139|drop|
+8164|drop|
+8219|q|["have very high rotation rates such that the inertial force is higher than their gravitational acceleration", "do not rotate fast enough for the inertial force to be higher than their gravitational acceleration"]
+8321|q|["Carbon monoxide absorption lines", "Carbon monoxide emission lines"]
+8336|drop|
+8337|drop|
+8348|drop|
+8617|drop|
+8727|drop|
+8802|q|["the relative vorticity and of an air parcel","the relative vorticity and absolute vorticity of an air parcel"]
+8880|q|["is variety of tachylite that lacks","is basaltic glass that, unlike tachylite, lacks"]
+8889|drop|
+9164|q|["two continental plates colliding","two tectonic plates colliding"]
+9207|q|["emission lines of ionized hydrogen","lines of ionized helium"]
+9240|q|["sea levels were lower than usual","sea levels were the same as usual"]
+9293|both|ALKALINE VENT
+9453|drop|
+9458|q|["An increase in the magnitude","A sudden increase in the magnitude"]
+9465|drop|
+9554|q|["is the only moon known in our solar system that displays auroras","is a moon in our solar system that displays auroras"]
+9612|q|["the celestial body must orbit a star","the celestial body must orbit the Sun"]
+9699|q|["For every 2 revolutions that the plutinos make, Neptune makes 3 revolutions.","For every 2 rotations that the plutinos make, Neptune makes 3 rotations."]
+9724|a|2
+9741|q|["the moon is getting farther and farther away from Earth’s Roche limit","the moon is getting closer and closer to Earth’s Roche limit"]
+9826|drop|
+9844|q|["younger stars than open stars","younger stars than open clusters"]
+9849|q|["If the dry adiabatic lapse rate is less than the atmospheric lapse rate, but the wet adiabatic lapse rate is greater than","If the dry adiabatic lapse rate is greater than the atmospheric lapse rate, but the wet adiabatic lapse rate is less than"]
+9850|q|["at the higher latitudes","at higher altitudes"]
+9969|q|["Roche lobe","Roche limit"]
+10102|q|["rainwater slowly dissolving limestone, and seeping through sinkholes and fractures to form underground river systems","acidic groundwater slowly dissolving limestone along fractures"]
+10121|q|["Eccentricity of Earth’s axis", "Eccentricity of Earth’s orbit"]
+10246|drop|
+10269|a|W
+10390|q|["3) Iron oxide", "3) Titanium oxide"]
+10605|a|1 and 2
+11290|rm|
+11301|q|[", and as a result do not collide", ""]
+11325|q|["Volcanic gaps", "Volcanic arcs"]
+11348|q|["with each other via gravity but poorly", "with each other but poorly"]
+11388|q|["have been detecting fermionic dark matter", "have been searching for fermionic dark matter"]
+11388|q|["and is a leading dark matter candidate", "and was once a leading dark matter candidate"]
+11397|a|3 only
+11458|drop|
+11505|q|["excited above n=2", "ionized or excited above n=2"]
+11664|drop|
+11730|q|["During the interglacial period after the Pleistocene", "At the end of the Pleistocene"]
+11802|drop|
+12407|q|["a distinct transverse wave motion","a purely transverse wave motion"]
+12452|q|["immune to gravitational influence because of their 3:2 resonance with Neptune","kept from close encounters with Neptune by their 3:2 resonance with it"]
+12482|both|FREEZING RAIN
+12574|drop|
+12803|q|["Which of the following elements occurs","Which of the following substances occurs"]
+12984|a|Y
+13058|q|["unique interstellar absorption spectrum","unique absorption spectrum"]
+13265|both|NEUTRON STAR
+13284|drop|
+13343|drop|
+13456|q|["the most common ore of what mineral","a variety of what mineral"]
+13467|q|["earthquake magnitude scale","earthquake intensity scale"]
+13492|drop|
+13571|q|["show very similar temperatures","show the same temperature"]
+13720|q|["where a shadow from the rings is cast upon the planet","where the rings block the light of a background star"]
+13754|q|["the rest of the Earth, going around once more than the Earth every 20-25 years","the rest of the Earth"]
+13907|both|ANDALUSITE
+14066|drop|
+14097|q|["What molecular element is","What element is"]
+14328|q|["Which of the following silicate minerals","Which of the following minerals"]
+14609|q|["the first exoplanets were discovered","the first exoplanets around Sun-like stars were discovered"]
+14621|q|["porphyritic rocks","porphyroblastic rocks"]
+14842|q|["at MIT the moment magnitude","at MIT use the moment magnitude"]
+14954|q|["Archean and Proterozoic Eras","Archean and Proterozoic Eons"]
+15058|q|["crescent-shaped gauges","crescent-shaped gouges"]
+15178|q|["due to its flat mirror","due to its overly flat mirror"]
+15255|q|["group of non-gravitationally bound halo stars","group of non-gravitationally bound stars"]
+15497|q|["could be the progenitor of a short","could be associated with a short"]
+15152|drop|
+15210|q|["The heliosphere is an example of an astrosphere","The heliosphere is not an example of an astrosphere"]
+14202|drop|
+14393|both|0.49
+15158|drop|
+15223|drop|
+15461|drop|
+15814|q|["MIT will experience a total solar eclipse on April 8th of 2024.","A total solar eclipse crossed North America on April 8th of 2024."]
+15847|drop|
+16692|q|["stages of high-mass stellar evolution","stages of stellar evolution"]
+16967|a|3,2,1
+16148|drop|
+16504|drop|
+16550|q|["most stars tend to cool","high-mass stars tend to cool"]
+16750|drop|
+16863|drop|
+17279|drop|
+17671|drop|
+17722|q|["observes that 16 Cygni culminates","observes that a certain star culminates"]
+17722|q|["right ascension of 16 Cygni?","right ascension of that star?"]
+17741|drop|
+17820|q|["and an objective lens diameter of 1 cm","and your eye’s pupil has a diameter of 1 cm"]
+17820|q|["has an absolute magnitude around 6","has an apparent magnitude around 6"]
+18802|q|["second-youngest Galilean moon","Galilean moon with the second-youngest surface"]
+18868|drop|
+19453|drop|
+19567|a|W
+19595|q|["when an inferior planet overtakes and passes the Earth","when an inferior planet is at superior conjunction"]
+19743|drop|
+19752|q|["Iceland is located at a","The type of plate boundary that runs through Iceland is a"]
+19795|q|["meteors enter the Earth’s atmosphere","meteorites reach the Earth’s surface"]
+19832|drop|
+19833|drop|
+19951|drop|
+20051|q|["has the advantage of being serviceable","had the advantage of being serviceable"]
+20090|q|["earth’s electrical fields","earth’s magnetic field"]
+20096|q|["rich in iron and magnetism","rich in iron and magnesium"]
+20121|q|["An 18.6 year cycle of eclipses.","An 18 year cycle of eclipses."]
+20302|drop|
+20576|q|["northeast and southwest trade winds","northeast and southeast trade winds"]
+20961|a|ARISTARCHUS
+21134|drop|
+21180|q|["The synodic month fails to take into account the orbit of the earth around the sun","The sidereal month fails to take into account the orbit of the earth around the sun"]
+21285|drop|
+21292|drop|
+21369|drop|
+21428|both|2,4,1,3
+21443|q|["distorts the orbit of planets","distorts the orbits of small bodies such as asteroids"]
+21540|drop|
+21573|drop|
+21595|q|["from least to most evolved","from earliest to latest type"]
+21645|drop|
+21840|a|X
+21958|drop|
+22100|drop|
+22111|drop|
+22123|drop|
+22226|q|["a distance of 0.14 arcseconds","a parallax of 0.14 arcseconds"]
+22357|q|["brittle-plastic deformation","brittle-plastic transition"]
+22358|q|["and is the most visible constituent of, airglow","and is a visible constituent of, airglow"]
+22776|q|["The drainage patterns in badlands topographies are characterized by","Some drainage patterns are characterized by"]
+22786|q|["from stars of solar masses larger than","from stellar cores of solar masses larger than"]
+22814|drop|
+22854|q|["Sandstone; quartzite","Quartzite; sandstone"]
+22919|drop|
+23008|drop|
+23021|a|2 AND 3
+23118|q|["Which of the following compounds","Which of the following species"]
+23131|drop|
+23383|q|["surrounding a Kerr black hole","surrounding a slowly spinning Kerr black hole"]
+23436|drop|
+23490|drop|
+23837|q|["In 2013, a coronal mass ejection","In 2012, a coronal mass ejection"]
+23861|a|1 AND 2
+24147|drop|
+24208|drop|
+24315|drop|
+24328|a|X
+24387|drop|
+24967|drop|
+25320|a|W
+25356|q|["has not yet reached the Hayashi track","has not yet reached the main sequence"]
+25380|q|["carbon dioxide, water, and bicarbonate are in chemical equilibrium","the supply of calcite equals its rate of dissolution"]
+25657|q|["the outward migration of Saturn and Jupiter from the inner disk of the early solar system","the migration of the giant planets in the early solar system"]
+25816|drop|
+25944|drop|
+26069|drop|
+26744|q|["magnitude of 9.6","magnitude of 9.5"]
+26778|q|["will have many times the lifespan","will have how many times the lifespan"]
+27700|q|["lunar synodic day","lunar day"]
+27954|q|["discovered by the JWST","observed by the JWST"]
+27027|q|["discover hot dark matter","discover dark matter"]
+26706|both|2,3,1
+26790|a|1,2,3
+26999|a|2 AND 3
+27229|a|Y
+26226|drop|
+26653|drop|
+26687|drop|
+26895|both|supercooled water
+27434|drop|
+27732|drop|
+28033|rm|
+28099|q|["maximum mass of an envelope an inert core can support","maximum mass of an inert core that can support the envelope"]
+29054|q|["underwater ocean","subsurface ocean"]
+29074|q|["S waves cannot pass through it","S waves can pass through it"]
+29228|q|["where which of the following events occurred?","which was triggered by which of the following events?"]
+28112|a|3 ONLY
+28738|drop|
+28147|drop|
+28258|both|1,2,3
+28795|both|chromatic aberration
+28948|drop|
+29206|drop|
+29223|drop|
+29524|q|["is true regarding globular clusters","is true of globular clusters but not of open clusters"]
+29695|drop|
+29704|drop|
+29819|drop|
+29842|drop|
+29906|q|["A binary star system consists","A very distant binary star system consists"]
+29984|drop|
+30714|q|["Though most lithium production","Though much lithium production"]
+30781|q|["liquid mantle","interior"]
+30823|drop|
+30997|drop|
+31099|q|["providing the first evidence","providing strong evidence"]
+31146|both|160 MILLION SOLAR MASSES
+31524|q|["dissolves bauxite, the primary aluminum ore,","dissolves alumina, refined from the ore bauxite,"]
+31588|drop|
+31675|a|Proxima Centauri
+31684|drop|
+31928|q|["Paleozoic period","Paleozoic era"]
+32639|both|54%
+32662|q|["percentage of hydrogen","percentage by mass of hydrogen"]
+32732|q|["distance of an earthquake from its epicenter","distance to an earthquake's epicenter"]
+32819|q|["through an electric field","through a magnetic field"]
+32826|drop|
+32860|q|["traps the greatest amount of heat","traps the greatest amount of heat per molecule"]
+32861|q|["gap in the rock records","gap in the rock records between parallel sedimentary layers"]
+32985|rm|
+33047|q|["Which of the following types of streams","What type of streams"]
+33640|q|["an igneous intrusion is in contact with","an eroded igneous intrusion is overlain by"]
+33652|q|["orient nearly perpendicular to shore","travel nearly perpendicular to shore"]
+36472|q|["radiative cooling of red dwarfs","radiative cooling of white dwarfs"]
+36632|q|["below the freezing point temperature","below the freezing level"]
+36201|q|["Wintertime beaches have gentler slopes","Wintertime beaches have steeper slopes"]
+36543|drop|
+37841|q|["an approximately straight line","an approximately straight line with a slope of 1"]
+37937|drop|
+36613|drop|
+36404|drop|
+35484|drop|
+35466|drop|
+36341|drop|
+== APPLIED
+15105|q|["adds K-selectride","adds KHMDS"]
+15146|q|["can resolve in inverse seconds?","can resolve in seconds?"]
+15407|q|["At atmospheric pressure, methane hydrates","At a pressure of 40 atmospheres, methane hydrates"]
+15407|q|["at STP as","at 40 atmospheres and 0 degrees celsius as"]
+15502|q|["predicted bond dissociation energy","predicted zero-point energy"]
+15531|q|["what is the specific heat capacity of the styrofoam cup","what is the heat capacity of the styrofoam cup"]
+15624|q|["for his AP Chemistry lab.","for his AP Chemistry lab and mixes them together."]
+15832|q|["is expanded to a final volume","is reversibly expanded to a final volume"]
+16048|q|["released by a photon undergoing a transition","released by an electron undergoing a transition"]
+16174|q|["at 25 degrees Celsius","at their normal boiling points"]
+16254|q|["to help convert lithium cations into neutral metallic lithium","to take up lithium cations"]
+16318|q|[", a ring-forming reaction usually performed at cold temperatures",", a ring-forming reaction"]
+16506|q|["with a wavelength of at most 120 nanometers","with a wavelength of about 120 nanometers"]
+17108|q|["two non-polar ideal gas molecules","two non-polar gas molecules"]
+19501|q|["nitrous oxide","nitric oxide"]
+19868|q|["As you move down from left to right across a period","As you move from left to right across a period"]
+20196|q|["between voltaic cells","between half-cells"]
+20339|q|["compared to products, reactants are","compared to reactants, products are"]
+20567|q|["following four compounds","following four substances"]
+20601|q|["Contains an ionic carbon-magnesium bond","Contains a partially ionic carbon-magnesium bond"]
+20638|q|["reduces the mercury rearrangement","reduces the organomercury intermediate"]
+20692|q|["following macrocyclic compounds","following compounds"]
+20705|q|["mole fraction of each metal in an alloy","mole fraction of each phase in an alloy"]
+20919|q|["different enantiomers","different stereoisomers"]
+20989|q|["How many enantiomers does testosterone have?","How many stereoisomers does testosterone have?"]
+21707|q|["porous coordination polymers","porous crystalline polymers"]
+21767|q|["(big dick energy)","(bond dissociation energy)"]
+21821|q|["substituting hydrogen for deuterium","substituting deuterium for hydrogen"]
+22153|q|["Co(H2O)6^(3-)","Co(H2O)6^(3+)"]
+22154|q|["you add sodium bicarbonate to your product, forming two layers","you add aqueous sodium bicarbonate to your product in diethyl ether, forming two layers"]
+22236|q|["standard reduction potential of an electrochemical cell","standard potential of an electrochemical cell"]
+22307|q|["800 J,","800 J/mol,"]
+22879|q|["Antifreeze is a common additive in gasoline which","Antifreeze is a common additive which"]
+23058|q|["so the lower effective nuclear charge gives them a lower energy","so the higher effective nuclear charge gives them a lower energy"]
+23417|q|["network ionic solid","network solid"]
+23669|q|["concentrated sulfuric acid","dilute sulfuric acid"]
+23953|q|["displays cylindrical symmetry","displays cylindrical symmetry and has no nodal plane between the nuclei"]
+24146|q|["A radiolabeled alcohol","An isotopically labeled alcohol"]
+24146|q|["original radiolabeled alcohol","original labeled alcohol"]
+24194|q|["Mossbauer spectroscopy reveals","chemical analysis reveals"]
+25051|q|["the heat capacity of the vapor is 2.5R","the heat capacity of the vapor is at least 2.5R"]
+25591|q|["have revealed that the contribution of hydrogen bonding to alpha helix stability has historically been vastly overstated. The study showed that the true greatest proportion of free energy relief is the interaction between strand-adjacent carbonyl groups.","have revealed that hydrogen bonding is not the only contribution to alpha helix stability. Another contribution is the interaction between adjacent carbonyl groups."]
+25636|q|["have revealed that the contribution of hydrogen bonding to alpha helix stability has historically been vastly overstated. The study showed that the true greatest proportion of free energy relief is the interaction between strand-adjacent carbonyl groups.","have revealed that hydrogen bonding is not the only contribution to alpha helix stability. Another contribution is the interaction between adjacent carbonyl groups."]
+25846|q|["Which of the following anisotropic phases, similar to isotropic liquids but having long-range positional order and lacking planar layering, do manganese bismuth alloys take?","Which of the following anisotropic phases is similar to an isotropic liquid but has long-range orientational order and lacks planar layering?"]
+26200|q|["which consist of early transition metals intercalated into layers of graphene","which are thin layers of early transition metal carbides and nitrides"]
+26564|q|["during nucleophilic substitution","during nucleophilic addition"]
+26759|q|["containing the cation?","containing the cation but not through a highly acidic one?"]
+52470|q|["2,3-dimethylbutene","2,3-dimethyl-1-butene"]
+52537|q|["Hydrogen gas is most commonly produced via what process","Hydrogen gas can be produced via what process"]
+52670|q|["Mg2O3 (s) → Mg (s) + O2 (g)","2MgO (s) → 2Mg (s) + O2 (g)"]
+53194|q|["make the electron geometry trigonal pyramidal","make the molecular geometry trigonal pyramidal"]
+53285|q|["is an electron donating group is not an electrophilic","is not an electron donating group in an electrophilic"]
+53322|q|["should Pan use","should Lucas use"]
+53411|q|["scientists named a unit describing the number","scientists is the namesake of the number"]
+53431|q|["known as the discoverer of radioactivity","known for pioneering research on radioactivity"]
+53908|q|["atmospheric pressure, identify all of the following three thermodynamic quantities that increase as a result of the formation of methane clathrates at STP","high pressure, identify all of the following three thermodynamic quantities that increase as a result of the formation of methane clathrates under these conditions"]
+54037|q|["organic sulfide","organic disulfide"]
+54868|q|["what is the density of","what is the density, in grams per cubic meter, of"]
+54889|q|["Otto Hahn and Lisa Meitner discovered","Otto Hahn discovered"]
+54900|q|["translational kinetic energy K, what","translational kinetic energy per unit volume K, what"]
+55053|q|["what is its K_b","what is the K_b of its conjugate base"]
+55193|q|["absorption of a free electron into the atom","ejection of a second electron from the atom"]
+55251|q|["group | metal","group 1 metal"]
+55251|q|["silica and other metals","silica and other oxides"]
+55294|q|["SiO,,","SiO2,"]
+55344|q|["because it disproportionates to","because it decomposes to"]
+55397|q|["carbon molecules","carbon atoms"]
+55591|q|["NaPO4","Na3PO4"]
+55754|q|["mole fraction of nitrogen in the air is 0.8899","mole fraction of nitrogen in a gas mixture is 0.8899"]
+55754|q|["N2 in air when the atmospheric pressure is","N2 in the mixture when the total pressure is"]
+55828|q|["following 4 oxides","following 4 compounds"]
+55867|q|["a pure enantiomeric solution of this compound is 10.9 degrees","a solution of only the two enantiomers of this compound is -10.9 degrees"]
+55949|q|["A metal center of a coordination complex","A metal center of a neutral coordination complex"]
+67938|q|["A barometer reads","A pressure gauge reads"]
+67967|q|["absorptivity is proportional","absorbance is proportional"]
+68176|q|["Which of the following wavelengths is closest","Which of the following is closest"]
+68315|q|[", which proceeds by the following scheme,",""]
+68422|q|["PF3Cl3","PF3Cl3^(-)"]
+68491|q|["Sodium hydride approaches","Sodium borohydride approaches"]
+68871|q|["the fraction of monomers that have reacted is proportional","the number-average degree of polymerization is proportional"]
+68984|q|["an exothermic reaction","an endothermic reaction"]
+69033|q|["produce an optically active diol","produce a chiral diol"]
+69291|q|["is equal to the Boltzmann constant","is equal to the Stefan-Boltzmann constant"]
+69434|q|["what is the resultant entropy","what is the resultant change in entropy"]
+69512|q|["his initial concentration of calcium","his equilibrium concentration of calcium"]
+69512|q|["what was the initial concentration of fluoride ions","what was the equilibrium concentration of fluoride ions"]
+70416|q|["to occur spontaneously given","to occur given"]
+70425|q|["attach to the central atom in how many distinct locations","can attach to the central atom through either of how many different donor atoms"]
+70666|q|["A basic buffer is prepared","A buffer is prepared"]
+71384|q|["in a bicyclic compound for it","in a bicyclic compound with a bridgehead double bond for it"]
+71403|q|["intramolecular","intermolecular"]
+72294|q|["and the enthalpy of sublimation of magnesium.","the enthalpy of sublimation of magnesium, and the enthalpy of formation of magnesium oxide."]
+72303|q|["A 128 g calcium oxalate monohydrate is gradually heated from room temperature to 1000 kelvin. During the heating, the mass and identity of the compound changes to 110 grams of compound A at 500 kelvin, 80 grams of compound B at 700 kelvin, and 36 grams","A 146 g calcium oxalate monohydrate is gradually heated from room temperature to 1000 kelvin. During the heating, the mass and identity of the compound changes to 128 grams of compound A at 500 kelvin, 100 grams of compound B at 700 kelvin, and 56 grams"]
+72372|q|["which emits no neutrinos to form titanium-48","which forms titanium-48"]
+73855|q|["crossing of electrons","crossing of ions"]
+84693|q|["He has 46 grams of nitrite","He has 92 grams of nitrite"]
+84774|q|["A 3.0 g sample","A 2.7 g sample"]
+84932|q|["the slope of the slope of","the slope of"]
+72345|q|["the orbital orbitals","the orbitals"]
+86132|q|["the differences in masses of one element","the masses of one element"]
+86667|q|["ratio of ionic radii","ratio of atomic radii"]
+86671|q|["the maximum wavelength of radiation emitted by","the peak wavelength of radiation emitted by"]
+86978|q|["The critical temperature for an ideal gas can be expressed using the van der Waals a and b parameters, along with the ideal gas constant. If the van der Waals a and b parameters for a certain ideal gas","The critical temperature for a van der Waals gas can be expressed using the van der Waals a and b parameters, along with the ideal gas constant. If the van der Waals a and b parameters for a certain gas"]
+87016|q|["3 nuclei by increasing atomic radius","3 ions by increasing ionic radius"]
+87207|q|["Compounds like glucose contain","Compounds like alpha-glucose contain"]
+87287|q|["the propane ring forming reaction, which uses a carbenoid radical","the cyclopropane ring forming reaction, which uses a carbenoid"]
+87376|q|["is compressed and loses heat","is compressed, rises in temperature and loses heat"]
+87691|q|["What order of carbocation has","What order of alkyl group has"]
+96484|q|["identical carbon-carbon bond lengths","identical carbon-oxygen bond lengths"]
+96601|q|["to fully evaporate 10 grams of water at 90 °C","to heat 10 grams of water from 90 °C to 100 °C and then fully evaporate it"]
+96683|q|["B–H–B hydrogen bonds","B–H–B bonds"]
+122890|q|["Chiral amines, however, cannot be isolated","Amines that are chiral only at nitrogen, however, usually cannot be isolated"]
+1749|q|["X) Solar","X) Solar thermal"]
+1260|q|["capture its carbon emissions","capture its sulfur emissions"]
+127049|q|["of the ground state hydrogen atom","of the hydrogen atom"]
+123096|q|["on the alpha carbon","on the beta carbon"]
+1217|q|["Solar Power plants are","Solar thermal power plants are"]
+1413|q|["100% on renewable energy sources","on 100% renewable electricity"]
+9190|q|["E10 reduces the emissions of fuel","E10 reduces the carbon monoxide emissions of fuel"]
+126919|q|["increasing vapor pressure at room temperature","increasing volatility"]
+10276|q|["per mass of fuel","per unit of energy released"]
+10419|q|["Deaths from car accidents did not decrease after the introduction of seat belts because they encouraged","Suppose deaths from car accidents did not decrease after the introduction of seat belts because they encouraged"]
+16345|q|["depositional techniques","techniques"]
+19716|q|["most of its heat and electricity","most of its heat"]
+19807|q|["the only data structure","the main data structure"]
+19890|q|["1994 Draper Prize","1993 Draper Prize"]
+20023|q|["The original IBM PC, with an 8088 microprocessor, had","Intel's 8088 microprocessor, used in the original IBM PC, had"]
+20397|q|["source of radiation","radioactive isotope"]
+22026|q|["A","A*"]
+23749|q|["In this same paper, Bostrom","In a 2012 paper, Nick Bostrom"]
+24117|q|["The first artificial neural networks used which function","Many early artificial neural networks used which function"]
+25165|q|["acrylic contractors","acrylic contactors"]
+25764|q|["acrylic contractors","acrylic contactors"]
+31281|q|["This device was also known as an “electron gun.”","This device contains an “electron gun.”"]
+33693|q|["70 years ago, a UW Madison alumnus invented","In 1947, a UW Madison alumnus co-invented"]
+38406|q|["in order to generate the same output hash with a different input","in order to compute a valid output hash for a longer input"]
+39187|q|["All neural networks","Many neural networks"]
+44299|q|["based on a heuristic function that estimates the cost to reach the goal","based on the cost so far plus a heuristic function that estimates the cost to reach the goal"]
+45855|q|["each codon helps direct what occurs on the next codon","their codons are read one after another in a single direction"]
+46632|q|["mobile phase","stationary phase"]
+48989|q|["constantly-powered nonvolatile","nonvolatile"]
+49116|q|["divisions of the subconscious mind","divisions of the personality"]
+49128|q|["is the home of the RHIC, which is world’s highest energy particle collider","was the home of the RHIC, a particle collider"]
+49570|q|["is the home of the RHIC, which is world’s highest energy particle collider","was the home of the RHIC, a particle collider"]
+49535|q|["is the most efficient","is the most efficient in the worst case"]
+49835|q|["does the commercial program Acrobat support","did early versions of the commercial program Acrobat support"]
+49875|q|["Mega Bytes","Mega Bits"]
+51681|q|["in missiles, such as the Hypersonic Attack Cruise Missile,","in hypersonic vehicles, such as NASA’s X-43A,"]
+52209|q|["barium sulfate hydrate","barium chloride hydrate"]
+55869|q|["The largest solar thermal power plant in the world is the Ivanpah Solar Electric Generation Station","When it opened in 2014, the largest solar thermal power plant in the world was the Ivanpah Solar Electric Generation Station"]
+68592|q|["based on a heuristic function that estimates the cost to reach the goal","based on the cost so far plus a heuristic function that estimates the cost to reach the goal"]
+68778|q|["then quasi-polynomial time algorithms are NP-Intermediate under the exponential time hypothesis","then NP problems with quasi-polynomial but no polynomial time algorithms are NP-Intermediate under the exponential time hypothesis"]
+69002|q|["a type of binary search tree","a type of search tree"]
+73779|q|["While the electricity grid rarely uses batteries, consumer products such as electric cars, computers, and phones all use","Consumer products such as electric cars, computers, and phones all use"]
+74675|q|["a new ArrayList of twice the length","a new, longer array"]
+86251|q|["After the first POST request","After the first GET request"]
+118050|q|["which are usually one syllable long","which are often only part of a word"]
+122325|q|["O(n^2.25)","O(n^2.37)"]
+67|q|["In the photosphere near the poles","In the photosphere at mid-latitudes"]
+421|q|["through a core made of what element","through a layer made of what element"]
+1125|q|["the weathering process of sand grains","the transport process of sand grains"]
+1137|q|["carried to an alluvial fan that has dried up","carried into a desert lake that has dried up"]
+1390|q|["What silver-gray transition metal is often used","What silver-gray transition metal has an oxide that is often used"]
+1563|q|["making the sun return to roughly the same size and temperature it is now","making the sun shrink and dim considerably"]
+1605|q|["formed by lava on the Moon’s surface immediately after an asteroid or comet impact","formed by lava filling a basin left by an asteroid or comet impact"]
+1769|q|["an event in which two stars hit each other","the outburst of light seen when two stars hit each other"]
+2615|q|["are more abundant in river water than in ocean water","make up a larger share of the dissolved solids in river water than in ocean water"]
+2633|q|["What atmospheric phenomenon","What wind-driven phenomenon"]
+2644|q|["the ocean depth found near the mixed layer below which","the ocean depth below which"]
+2694|q|["denser perovskite phases of magnesiowustite and bridgmanite","denser phases magnesiowustite and bridgmanite"]
+2813|q|["Brown dwarf less than 0.8 solar masses","Brown dwarf less than 0.08 solar masses"]
+2971|q|["The core solidified leading","Convection in the core stopped, leading"]
+3046|q|["three minerals that are found in all perovskites","three elements that are found in the mineral perovskite"]
+3383|q|["Joy hated both of the aforementioned telescopes, so she decided to go buy a third. She wants","Joy bought a telescope. She wants"]
+3410|q|["fuse deuterium and tritium","fuse deuterium"]
+3460|q|["a lunar synodic day","a lunar day as used for the tides"]
+3479|q|["is useful for large distances","is useful for the largest distances"]
+5042|q|["by depth from highest to lowest","from shallowest to deepest"]
+5371|q|["strong helium and nitrogen emission lines","strong helium and carbon emission lines"]
+5438|q|["more than doubles Jupiter’s magnetic field strength","more than doubles the size of Jupiter’s magnetosphere"]
+5438|q|["liquid metallic hydrogen core","liquid metallic hydrogen layer"]
+5604|q|["What molecule in the atmosphere","What element in the atmosphere"]
+5645|q|["Which of the following is the most common form of stalactites?","Stalactites are a common form of which of the following?"]
+5786|q|["The optical depth decreases","The depth seen into the Sun decreases"]
+5797|q|["titanium oxide, or TiO2","titanium oxide, or TiO"]
+5804|q|["two main sequence stars orbiting","two stars orbiting"]
+5896|q|["Atlantic sea-surface temperatures","Atlantic sea-level pressure"]
+5952|q|["a type of neutron star formed","a type of star formed"]
+6011|q|["solar wind carrying water-rich dust particles from","solar wind creating water in dust particles like those from"]
+6021|q|["Knowing that there is no geothermal heating in the Pyramid Lake area, what","What"]
+6033|q|["Younger Dryas 15,000 years ago","Younger Dryas about 12,900 years ago"]
+6044|q|["titanite mineral","titanate mineral"]
+6057|q|["Currently, the majority of lithium is mined from brines, but hard-rock mining is becoming","For years, the majority of lithium was mined from brines, but hard-rock mining has become"]
+7068|q|["between a star’s absolute magnitude and its luminosity","between a star’s absolute magnitude and its spectral type"]
+7088|q|["has Trojan asteroids orbiting around it","shares its orbit with the most known Trojan asteroids"]
+7093|q|["following minerals","following rocks"]
+7224|q|["a magnification 100 times that of the human eye","an aperture diameter 100 times that of the human eye"]
+7256|q|["is a candidate for the composition of dark matter","is a leading candidate to make up most of dark matter"]
+7274|q|["from the black hole’s tidal forces","from the black hole’s gravity"]
+7938|q|["from low to high spin","from high to low spin"]
+8321|q|["Carbon monoxide absorption lines","Carbon monoxide emission lines"]
+8802|q|["the relative vorticity and of an air parcel","the relative vorticity and absolute vorticity of an air parcel"]
+8880|q|["is variety of tachylite that lacks","is basaltic glass that, unlike tachylite, lacks"]
+9164|q|["two continental plates colliding","two tectonic plates colliding"]
+9207|q|["emission lines of ionized hydrogen","lines of ionized helium"]
+9458|q|["An increase in the magnitude","A sudden increase in the magnitude"]
+9554|q|["is the only moon known in our solar system that displays auroras","is a moon in our solar system that displays auroras"]
+9612|q|["the celestial body must orbit a star","the celestial body must orbit the Sun"]
+9699|q|["For every 2 revolutions that the plutinos make, Neptune makes 3 revolutions.","For every 2 rotations that the plutinos make, Neptune makes 3 rotations."]
+9844|q|["younger stars than open stars","younger stars than open clusters"]
+9849|q|["If the dry adiabatic lapse rate is less than the atmospheric lapse rate, but the wet adiabatic lapse rate is greater than","If the dry adiabatic lapse rate is greater than the atmospheric lapse rate, but the wet adiabatic lapse rate is less than"]
+9850|q|["at the higher latitudes","at higher altitudes"]
+9969|q|["Roche lobe","Roche limit"]
+10102|q|["rainwater slowly dissolving limestone, and seeping through sinkholes and fractures to form underground river systems","acidic groundwater slowly dissolving limestone along fractures"]
+10121|q|["Eccentricity of Earth’s axis","Eccentricity of Earth’s orbit"]
+10390|q|["3) Iron oxide","3) Titanium oxide"]
+11301|q|[", and as a result do not collide",""]
+11348|q|["with each other via gravity but poorly","with each other but poorly"]
+11388|q|["have been detecting fermionic dark matter","have been searching for fermionic dark matter"]
+11388|q|["and is a leading dark matter candidate","and was once a leading dark matter candidate"]
+11505|q|["excited above n=2","ionized or excited above n=2"]
+11730|q|["During the interglacial period after the Pleistocene","At the end of the Pleistocene"]
+12452|q|["immune to gravitational influence because of their 3:2 resonance with Neptune","kept from close encounters with Neptune by their 3:2 resonance with it"]
+12803|q|["Which of the following elements occurs","Which of the following substances occurs"]
+13058|q|["unique interstellar absorption spectrum","unique absorption spectrum"]
+13456|q|["the most common ore of what mineral","a variety of what mineral"]
+13467|q|["earthquake magnitude scale","earthquake intensity scale"]
+13720|q|["where a shadow from the rings is cast upon the planet","where the rings block the light of a background star"]
+13754|q|["the rest of the Earth, going around once more than the Earth every 20-25 years","the rest of the Earth"]
+14097|q|["What molecular element is","What element is"]
+14328|q|["Which of the following silicate minerals","Which of the following minerals"]
+14609|q|["the first exoplanets were discovered","the first exoplanets around Sun-like stars were discovered"]
+14621|q|["porphyritic rocks","porphyroblastic rocks"]
+14842|q|["at MIT the moment magnitude","at MIT use the moment magnitude"]
+14954|q|["Archean and Proterozoic Eras","Archean and Proterozoic Eons"]
+15058|q|["crescent-shaped gauges","crescent-shaped gouges"]
+15178|q|["due to its flat mirror","due to its overly flat mirror"]
+15255|q|["group of non-gravitationally bound halo stars","group of non-gravitationally bound stars"]
+15497|q|["could be the progenitor of a short","could be associated with a short"]
+15814|q|["MIT will experience a total solar eclipse on April 8th of 2024.","A total solar eclipse crossed North America on April 8th of 2024."]
+16692|q|["stages of high-mass stellar evolution","stages of stellar evolution"]
+17722|q|["observes that 16 Cygni culminates","observes that a certain star culminates"]
+17722|q|["right ascension of 16 Cygni?","right ascension of that star?"]
+17820|q|["and an objective lens diameter of 1 cm","and your eye’s pupil has a diameter of 1 cm"]
+17820|q|["has an absolute magnitude around 6","has an apparent magnitude around 6"]
+18802|q|["second-youngest Galilean moon","Galilean moon with the second-youngest surface"]
+19795|q|["meteors enter the Earth’s atmosphere","meteorites reach the Earth’s surface"]
+20051|q|["has the advantage of being serviceable","had the advantage of being serviceable"]
+20090|q|["earth’s electrical fields","earth’s magnetic field"]
+20096|q|["rich in iron and magnetism","rich in iron and magnesium"]
+20121|q|["An 18.6 year cycle of eclipses.","An 18 year cycle of eclipses."]
+20576|q|["northeast and southwest trade winds","northeast and southeast trade winds"]
+21180|q|["The synodic month fails to take into account the orbit of the earth around the sun","The sidereal month fails to take into account the orbit of the earth around the sun"]
+21443|q|["distorts the orbit of planets","distorts the orbits of small bodies such as asteroids"]
+21595|q|["from least to most evolved","from earliest to latest type"]
+22226|q|["a distance of 0.14 arcseconds","a parallax of 0.14 arcseconds"]
+22357|q|["brittle-plastic deformation","brittle-plastic transition"]
+22358|q|["and is the most visible constituent of, airglow","and is a visible constituent of, airglow"]
+22776|q|["The drainage patterns in badlands topographies are characterized by","Some drainage patterns are characterized by"]
+22786|q|["from stars of solar masses larger than","from stellar cores of solar masses larger than"]
+22854|q|["Sandstone; quartzite","Quartzite; sandstone"]
+23118|q|["Which of the following compounds","Which of the following species"]
+23383|q|["surrounding a Kerr black hole","surrounding a slowly spinning Kerr black hole"]
+23837|q|["In 2013, a coronal mass ejection","In 2012, a coronal mass ejection"]
+25380|q|["carbon dioxide, water, and bicarbonate are in chemical equilibrium","the supply of calcite equals its rate of dissolution"]
+25657|q|["the outward migration of Saturn and Jupiter from the inner disk of the early solar system","the migration of the giant planets in the early solar system"]
+26744|q|["magnitude of 9.6","magnitude of 9.5"]
+26778|q|["will have many times the lifespan","will have how many times the lifespan"]
+27700|q|["lunar synodic day","lunar day"]
+27954|q|["discovered by the JWST","observed by the JWST"]
+27027|q|["discover hot dark matter","discover dark matter"]
+28099|q|["maximum mass of an envelope an inert core can support","maximum mass of an inert core that can support the envelope"]
+29054|q|["underwater ocean","subsurface ocean"]
+29074|q|["S waves cannot pass through it","S waves can pass through it"]
+29228|q|["where which of the following events occurred?","which was triggered by which of the following events?"]
+30714|q|["Though most lithium production","Though much lithium production"]
+30781|q|["liquid mantle","interior"]
+31099|q|["providing the first evidence","providing strong evidence"]
+31524|q|["dissolves bauxite, the primary aluminum ore,","dissolves alumina, refined from the ore bauxite,"]
+31928|q|["Paleozoic period","Paleozoic era"]
+32662|q|["percentage of hydrogen","percentage by mass of hydrogen"]
+32732|q|["distance of an earthquake from its epicenter","distance to an earthquake's epicenter"]
+32819|q|["through an electric field","through a magnetic field"]
+32860|q|["traps the greatest amount of heat","traps the greatest amount of heat per molecule"]
+32861|q|["gap in the rock records","gap in the rock records between parallel sedimentary layers"]
+33047|q|["Which of the following types of streams","What type of streams"]
+33640|q|["an igneous intrusion is in contact with","an eroded igneous intrusion is overlain by"]
+33652|q|["orient nearly perpendicular to shore","travel nearly perpendicular to shore"]
+36472|q|["radiative cooling of red dwarfs","radiative cooling of white dwarfs"]
+36632|q|["below the freezing point temperature","below the freezing level"]
+36201|q|["Wintertime beaches have gentler slopes","Wintertime beaches have steeper slopes"]
+15634|q|["displays pi conjugation","displays stabilizing pi conjugation"]
+17178|q|["qualitatively separate","quantitatively separate"]
+20648|q|["When a carbonyl group absorbs energy, it undergoes a π to π* transition","When a carbonyl group absorbs energy, it undergoes only a π to π* transition"]
+21011|q|["is considered a Lewis acid but NOT a Brønsted-Lowry acid","is the strongest Lewis acid that is NOT a Brønsted-Lowry acid"]
+21918|q|["suddenly starts to fume when he drips nitric acid onto it","suddenly starts to fume and gives a blue solution when he drips nitric acid onto it"]
+22308|q|["there is no burn color","there is no violet burn color"]
+26459|q|["The substrates for these reactions are often larger than the zeolite pores, yet","The hydrogen atoms in these reactions often lack the energy to cross the barrier at the zeolite pores, yet"]
+26663|q|["will produce the same product","will produce the same achiral product"]
+52923|q|["Niels Bohr, orbitals", "Niels Bohr, electron orbits"]
+55783|q|["that will increase in energy", "that will decrease in energy"]
+87117|q|["the overlap of two p orbitals, which has a characteristic dumbbell shape?", "the side-by-side overlap of two p orbitals?"]
+87187|q|["does 1,3-butadiene polymerize", "does 1,3-butadiene, unlike ethylene, polymerize"]
+87326|q|["Al2Cl6", "Al2(CH3)6"]
+97292|q|["not significantly affected by temperature","not significantly affected by ordinary temperature changes"]
+9866|q|["your testing loss is much lower than your training loss","your training loss is much lower than your testing loss"]
+126911|q|["two binary acids A and B,","two binary acids A and B of elements in the same group,"]
+18586|q|["Quicksort has a big O", "Quicksort has an average-case big O"]
+23029|q|["approximately 6 million people", "many millions of people"]
+50046|q|["The number of bits required to represent the pixel values", "The set of bits at one given position in all the pixel values"]
+5142|q|["lignite","bituminous coal"]
+5682|q|["higher metallicities and shorter pulsation periods than","higher metallicities than"]
+7954|q|["parallel to the direction of dip", "parallel to the slope of the fault plane"]
+8219|q|["have very high rotation rates such that the inertial force is higher than their gravitational acceleration", "do not rotate fast enough for the inertial force to be higher than their gravitational acceleration"]
+9240|q|["sea levels were lower than usual","sea levels were the same as usual"]
+9741|q|["the moon is getting farther and farther away from Earth’s Roche limit","the moon is getting closer and closer to Earth’s Roche limit"]
+11325|q|["Volcanic gaps", "Volcanic arcs"]
+12407|q|["a distinct transverse wave motion","a purely transverse wave motion"]
+13571|q|["show very similar temperatures","show the same temperature"]
+15210|q|["The heliosphere is an example of an astrosphere","The heliosphere is not an example of an astrosphere"]
+16550|q|["most stars tend to cool","high-mass stars tend to cool"]
+19595|q|["when an inferior planet overtakes and passes the Earth","when an inferior planet is at superior conjunction"]
+19752|q|["Iceland is located at a","The type of plate boundary that runs through Iceland is a"]
+25356|q|["has not yet reached the Hayashi track","has not yet reached the main sequence"]
+29524|q|["is true regarding globular clusters","is true of globular clusters but not of open clusters"]
+29906|q|["A binary star system consists","A very distant binary star system consists"]
+37841|q|["an approximately straight line","an approximately straight line with a slope of 1"]
+20944|q|["O^(2-)","F^-"]
+55012|q|["A conductivity meter detects 0.02 siemens over 10 cm. If the solution contains only table salt,","A conductivity meter reads 2 millisiemens per centimeter in a solution that contains only table salt. If each millisiemens per centimeter stands for 640 milligrams of salt per kilogram,"]
+55978|q|["is ln k, determine k","is k, determine k"]
+69460|q|["Danishefsky’s diene and vinyl alcohol","Danishefsky’s diene and acrolein"]
+85119|q|["3) Infinite Virial Power Series","3) Van Der Waals Equation with the value of b doubled"]
+20068|q|["combining data and behavior","deriving one class from another"]
+31466|q|["has recently used what type of device to create a fusion reaction mimicking the Big Bang and producing","has used what type of device to create a fusion reaction like those in the Sun, producing"]
+31466|q|["Energetic Laser","Tokamak"]
+41985|q|["Breeder reactor","Boiling water reactor"]
+41985|q|["Molten-salt reactor","Pressurized water reactor"]
+41985|q|["Fast neutron reactor","Pressurized heavy water reactor"]
+52250|q|["the commercial average fiber optic data download speed","a commercial fiber optic download at 1 gigabit per second"]
+7937|q|["by increasing melting point","by increasing crystallization temperature in Bowen's reaction series"]
+11290|q|["Where along the Earth’s interior does the geotherm plateau?","Going down from the surface, where in the Earth’s interior does the geotherm first flatten out?"]
+28033|q|["A galaxy with a lower supernova rate","A galaxy with a large supply of cold molecular gas"]
+32985|q|["What type of stars have no hydrogen absorption lines?","What type of stars show helium but no hydrogen absorption lines when they are classed as type DB?"]
+15374|a|Z
+15774|a|2R
+15832|a|4/3
+15839|ac|2
+16319|a|1, 2, and 3
+16479|ac|2-nitrotoluene
+16865|a|Y
+16996|a|4/3
+17033|a|X
+17080|a|1
+21012|ac|POWDER METALLURGY
+21487|ac|–6
+22260|a|1,2,3
+22272|ac|9/2 R
+23249|ac|500 J
+23728|a|Z
+26666|a|Z
+26677|ac|1, 3
+26735|ac|POINT DEFECT
+52203|a|-4
+52283|a|1, 2, AND 3
+52751|ac|1, 2, 3, and 4
+53706|a|3 ONLY
+54037|a|2 ONLY
+54759|a|3, 2, 1
+54966|a|2
+55486|ac|0
+55496|a|W
+55658|a|Z
+68246|a|1, 2, 3
+70090|ac|dsp^2
+70940|ac|7/5
+85890|ac|1) ACID; 2) TETRAHEDRAL INTERMEDIATE
+85912|a|1 AND 2
+87307|a|3, 2, 1
+87377|a|k_B ln(11/5)
+96495|a|Y
+97093|a|1, 3
+1749|a|Y
+10035|ac|BINOMIAL HEAP
+19557|ac|Sound card
+31119|ac|Tokamak
+85028|a|1, 3, 2, 4
+96443|a|1 and 3
+157|a|1,3,4,2
+1348|a|BLUE SUPERGIANTS
+1401|ac|AMPHIBOLES
+2961|ac|MOUTH BAR
+3104|ac|PLAYA LAKE
+5420|a|CONVERGENT BOUNDARY
+6195|ac|MAIN SEQUENCE LIFETIME
+9293|ac|ALKALINE VENT
+9724|a|2
+10269|a|W
+10605|a|1 and 2
+11397|a|3 only
+12482|ac|FREEZING RAIN
+12984|a|Y
+13265|ac|NEUTRON STAR
+13907|ac|ANDALUSITE
+14393|ac|0.49
+16967|a|3,2,1
+19567|a|W
+20961|a|ARISTARCHUS
+21428|ac|2,4,1,3
+21840|a|X
+23021|a|2 AND 3
+23861|a|1 AND 2
+24328|a|X
+25320|a|W
+26706|ac|2,3,1
+26790|a|1,2,3
+26999|a|2 AND 3
+27229|a|Y
+26895|ac|supercooled water
+28112|a|3 ONLY
+28258|ac|1,2,3
+28795|ac|chromatic aberration
+31146|ac|160 MILLION SOLAR MASSES
+31675|a|Proxima Centauri
+32639|ac|54%
+72162|a|1, 2, and 3
+87166|a|1, 2, 3
+2632|a|Z
+55012|a|1300
+31466|a|W
+52250|a|10^8
+52250|ac|8
+11290|a|W
+21508|a|1, 2
+22096|a|3/2
+26973|a|1, 3, 2
+53245|a|1, 3, and 4
+86536|a|3 ONLY
+10126|a|ALL
+1749|q|["Solar","Solar thermal"]
+13754|q|["the rest of the Earth, going around once more than the Earth every 20 - 25 years","the rest of the Earth"]
+21011|q|["is considered a Lewis acid but NOT a Brønsted - Lowry acid","is the strongest Lewis acid that is NOT a Brønsted - Lowry acid"]

@@ -1,0 +1,137 @@
+# Fact check: read once, second opinion still to come; NOTHING here is applied to the bank. Each chunk: READER lines id|finding|value|why.
+== chunk 001
+143|q|["A higher ratio of Pfr to Pr would stimulate plant vertical growth","A higher ratio of Pr to Pfr would stimulate plant vertical growth"]|As written statement 2 is false (high Pfr:Pr inhibits stem elongation; shade, with more Pr, promotes it), so no statement is true; the swap makes the key "2 only" right
+223|q|["found in all gnathostomes","found in aquatic gnathostomes"]|Amniotes such as mammals have no lateral line, so it is not found in all gnathostomes
+498|doubt||Key is palisade mesophyll, but C4 leaves with Kranz anatomy generally have no palisade/spongy layers; Y) Bundle sheath cells is probably intended
+1130|q|["This abnormal division occurs during Anaphase 1 of Meiosis","This abnormal division most often occurs during Anaphase 1 of Meiosis"]|Nondisjunction causing trisomy 21 can also happen in meiosis II or in mitosis
+1197|q|["released into the sarcolemma and binds to receptors","released into the synaptic cleft and binds to receptors"]|Acetylcholine is released into the synaptic cleft, not into the sarcolemma
+1352|q|["which contains motor neurons that are responsible","which contains neurons that are responsible"]|Wernicke's area is a sensory association area; comprehension is not done by motor neurons
+1504|q|["catalyzes the synthesis of tRNA molecules through amino acid polymerization","catalyzes the attachment of amino acids to tRNA molecules"]|Aminoacyl-tRNA synthetase does not synthesize tRNA or polymerize amino acids; it charges tRNA with an amino acid
+1513|q|["Less than .5 Micrometers","Less than 5 Micrometers"]|The standard airborne (droplet nuclei) cutoff is under 5 micrometers, not 0.5
+1526|rm||Penicillin G and hydromorphone are both given IV and by other routes; the key "1 and 2" leaves out penicillin G, and by the question's "must be given into a vein" hydromorphone would not count either
+1633|q|["a fifth taste was discovered","a fifth taste was widely accepted"]|Umami was discovered in 1908 (Ikeda), not in the late 20th century
+1793|doubt||Two choices can be right: actin (G-actin) is a globular protein as well as insulin
+2555|q|["Increasing the fluidity of the cell membrane","Increasing the fluidity of a cell membrane at low temperature"]|At body temperature adding cholesterol lowers fluidity, so Y) would also be an exception; at low temperature only X) is
+2692|doubt||Myelin is white because of its high lipid content as a whole; phospholipids and cholesterol are more abundant in it than glycolipids (key Z)
+2765|q|["and is sometimes referred to as Bull’s neck","and can cause a swelling referred to as Bull’s neck"]|Bull neck is the neck swelling seen in diphtheria, not a name for the infection
+2819|q|["with four chromosomes","with four pairs of chromosomes"]|Drosophila melanogaster has four pairs (8) of chromosomes, not four
+== chunk 002
+2966|q|["while preserving its spread","while preventing its spread"]|Broken statement: the research aims to stop the spread, not preserve it
+3009|q|["Which follicular organ","Which organ"]|The organ of Corti is not a follicle or follicular organ
+3055|q|["In invertebrates, what neurotransmitter is present","In insects, what excitatory neurotransmitter is present"]|Many invertebrates (nematodes, molluscs, annelids) use acetylcholine at the neuromuscular junction, so X would also be right; glutamate (key) is the insect excitatory transmitter
+3056|doubt||The TATA box is not part of the mRNA, and it sits about 25 bp upstream of the start while the 5' UTR includes the 5' end itself, so strictly the order is 1,3,2 (key 1,2,3)
+3085|q|["occurs in what cell organelle","occurs in what part of the cell"]|The cytoplasm (key) is not an organelle
+3099|a|X|Mertensian mimicry is a deadly species resembling a milder one (coral snakes); a rattlesnake and a Russell's viper are both dangerous venomous snakes warning alike, which is Mullerian
+3123|a|I, II, III|III is also true: myoglobin is found in the blood (low levels normally, high after muscle injury)
+3351|q|["encoded by mitochondrial DNA","partly encoded by mitochondrial DNA"]|mtDNA encodes only two ATP synthase subunits (ATP6 and ATP8); the rest are nuclear
+3377|doubt||Increased resistance to bacterial infections (X) is not an expected property of non-canonical amino acid cells either; only virus resistance and protein diversity are standard
+3396|q|["in the third position of their anticodon","in the wobble position of their anticodon"]|Wobble inosine is at the first (5') position of the anticodon, pairing with the codon's third base
+3434|rm||Many protein families play a role in cancer when mutated or overexpressed (Ras above all, the focus of Frederick National Lab); nothing in the question picks out catenin
+3444|doubt||Hypoxia is itself the condition, and nothing makes stroke (key) the single thing it causes
+3528|q|["A three-dimensional work formed","A three-dimensional network formed"]|Broken word
+3538|a|Telophase|Cytokinesis (key) is not a phase of mitosis; the cleavage furrow appears in late anaphase to telophase
+5023|doubt||A zinc finger is usually classed as a motif (supersecondary structure) or small domain, not plain secondary structure
+5043|q|["stores fats in tissues","breaks down stored fats in tissues"]|Glyoxysomes do not store fat (oil bodies do); they convert it to sugar through the glyoxylate cycle
+5045|q|["What enzyme do most pesticides target","What enzyme do many insecticides target"]|Most pesticides (herbicides, fungicides and so on) do not act on acetylcholinesterase
+5056|doubt||Plankton (Z) is no more a usual pioneer species than protists (W), so two choices can be argued
+5088|doubt||Storing bilirubin is not a known function of plastids, so the key may only be 1
+5152|q|["best describes coke adding cultured","best describes adding cultured"]|Stray word breaks the question
+5172|q|["the only known human disease to be caused by a viroid","a human disease caused by an agent with a viroid-like RNA genome"]|Hepatitis D virus is a satellite virus with its own protein coat, not a viroid
+5285|q|["Which of the following neurotransmitters mimics","Which of the following mimics"]|TRPV1 and P2X are receptors and NMDA is a receptor agonist, not neurotransmitters
+5303|doubt||Wrists also differ by sex (size and breadth), while all the choices show some dimorphism; key Z is weak
+5375|rm||Lamina propria, muscularis and perineurium all do not come from endoderm, so three choices are right
+5424|rm||Hamilton's rule needs the cost to Akul, which is never given (only the chance of saving Bob)
+5555|doubt||Cytokinins do promote fruit cell division and growth, and ABA's role in leaf senescence (Y) is the weaker pairing in some texts
+5562|q|["In a population of 1440 animals,","In a population of 1440 animals in Hardy-Weinberg equilibrium,"]|The number of heterozygotes cannot be found without Hardy-Weinberg equilibrium
+5624|rm||Cyclic electron flow uses ferredoxin, plastoquinone, the cytochrome complex and plastocyanin, so no choice is an exception
+5674|q|["neuronal cells responsible for immunity","nervous system cells responsible for immunity"]|Microglia are glial cells, not neuronal cells
+5695|q|["cAMP binds to DNA and downregulates transcription of glucose","cAMP binds to DNA and downregulates transcription of the lac genes"]|Glucose is not transcribed; the operon's genes are
+5695|q|["cAMP binds to CAP and downregulates transcription of glucose","cAMP binds to CAP and downregulates transcription of the lac genes"]|Glucose is not transcribed
+5695|q|["cAMP binds to DNA and upregulates transcription of glucose","cAMP binds to DNA and upregulates transcription of the lac genes"]|Glucose is not transcribed
+5695|q|["cAMP binds to CAP and upregulates transcription of glucose","cAMP binds to CAP and upregulates transcription of the lac genes"]|Glucose is not transcribed
+5770|doubt||Luminal A tumours are treated mainly with endocrine therapy (tamoxifen); Taxol is not commonly used for this subtype
+5830|a|1 only|Catalyst concentration changes the rate, not the activation energy, so 3 is false
+== chunk 003
+6029|q|["contains oxidizing agents that reduce oxygen","contains reducing agents that reduce oxygen"]|thioglycollate is a reducing agent; an oxidizing agent cannot reduce oxygen
+6052|q|["which are then grown in a dish","whose eggs are then collected and fertilized in a dish"]|follicles are not grown in a dish; the eggs are retrieved from them and fertilized
+7049|q|["regulating movement in the nucleus","organizing the microtubules of the spindle"]|as worded, kinetochores and microtubules also regulate movement; only this makes centrosomes the one answer
+7131|q|["During what phase of mitosis","During what phase of cell division"]|cytokinesis (the key) is not a phase of mitosis
+7132|q|["would not be possible in a cell","would be most disrupted in an animal cell"]|cells without centrioles (e.g. plant cells) still divide their nuclei, so no listed function is impossible
+7141|a|5 JOULES|caterpillar eats 500 J and keeps about 10% (50 J); about 10% of that (5 J) passes to the animal that eats it
+7210|doubt||cyanide is often taught as a noncompetitive (or irreversible) inhibitor of cytochrome c oxidase; it binds the heme iron and is not a true substrate mimic, so COMPETITIVE is disputed
+7266|q|["are cleaved before DNA translation","are cleaved from the RNA before translation"]|DNA is not translated; introns are spliced out of pre-mRNA
+7303|doubt||a very shallow lake with rooted plants throughout is usually said to lack a limnetic zone as well as an aphotic zone (2 and 3, not 3 only)
+7932|doubt||Plasmodium has no alternation of multicellular haploid and diploid generations (only the zygote is diploid), so probably I only; some textbooks do call its life cycle alternation of generations
+8100|q|["3 phyla of fungi","3 groups of fungi"]|Mucoromycetes and Zoopagomycetes are not names of phyla (the phyla are Mucoromycota and Zoopagomycota)
+8121|q|["male worker ants","male ants"]|worker ants are female; males are drones
+8121|doubt||"a rare insect species called chimera ants" is fiction (from the manga Hunter x Hunter) presented as real research; could read "a species of ant"
+8122|q|["Chimera ants employ a process called phagogenesis, where they incorporate genes from the organisms they consume into their offspring’s genomes. The mechanism by which this occurs is analogous to the process in CRISPR where viral genetic material is added to the host genome. In CRISPR systems,","In CRISPR systems,"]|phagogenesis in chimera ants is fiction stated as fact; the question stands without it
+8188|rm||every choice is a real transfection method (chemofection included; "Sonopronation" is a misspelled sonoporation), so the key X is false and nothing else is clearly right
+8226|q|["Molting of older leaves","Mottling of older leaves"]|potassium deficiency causes mottling; molting means shedding
+8250|q|["found in the eukaryotic histone","found in the eukaryotic histone octamer"]|H1B is itself a histone (an H1 variant); it is only absent from the core octamer
+8272|q|["Identify all of the following 4","Identify all of the following 3"]|only three items are listed
+8459|a|III ONLY|an open reading frame runs from the start codon through to the stop codon; promoter and 5' UTR are outside it
+8470|doubt||a life cycle has no fixed first step; 3,4,2,1 (starting at spore germination) is as valid as 4,2,1,3 unless the question says to start at plasmogamy
+8495|doubt||Mycobacterium tuberculosis is acid-fast and usually not described as gram-positive in class (though classed with gram-positives phylogenetically); ALL is disputable
+8519|rm||lambda also has endonuclease activity (terminase cuts cos sites) and exonuclease; neither phage has reverse transcriptase; only lambda has integrase, so no choice is right
+8536|q|["in-jectisome apparatus","export apparatus"]|the injectisome is the type III secretion needle itself; flagella are built by their own export apparatus, which is its homolog
+8583|q|["in the urethra","in the part of the urethra nearest the bladder"]|the male urethra also has stratified and pseudostratified columnar epithelium, so X and Z are right too as worded
+8612|q|["studying nucleic acid stricture","studying protein structure"]|the question is about protein alpha helices, not nucleic acid
+== chunk 004
+8730|q|["pyruvate is symported from bundle sheath cells alongside","pyruvate from bundle sheath cells is symported into mesophyll chloroplasts alongside"]|pyruvate leaves bundle sheath cells by diffusion through plasmodesmata; the sodium symport is at the mesophyll chloroplast
+8739|q|["is a paralog of hCG","is the closest paralog of hCG"]|FSH is also a paralog of hCG (both glycoprotein hormone families), so X and Y are both right as worded
+8740|q|["1) Nicking by DNA glycosylase 2) Base removal by AP endonuclease","1) Nicking by AP endonuclease 2) Base removal by DNA glycosylase"]|the enzymes are swapped: glycosylase removes the base and AP endonuclease nicks the backbone; with this the key 2,1,3 is right
+8795|doubt||100% assumes every offspring can show the maternal effect; with two sons and two daughters a homozygous recessive female fits too (sons do not express it in their offspring)
+8854|q|["plot of pulse pressure vs. cardiac output","plot of pulse pressure vs. cardiac output at constant diastolic pressure"]|the slope is three times TPR only if diastolic pressure is held fixed
+8864|q|["how many bands will be observed in the radiograph","how many different bands can be observed in the radiograph after several rounds of replication"]|the number depends on the generation (one band after one round); 4 holds for later rounds
+8873|doubt||5' RACE is used to find unknown 5' ends of transcripts, not to quantify mRNAs, and the adapter is there to give a known priming site; choice Y is a weak reason
+8901|q|["class switching in plasma cells","class switching in B cells"]|class switching happens in activated B cells, not in plasma cells
+8914|a|1,3,2,4|food enters the mouth, salivary amylase starts digestion, peristalsis moves the bolus, then gastrin is released; the key puts gastrin before food enters the mouth
+8923|doubt||papain (a cysteine protease like the lysosomal cathepsins) is also very stable at lysosomal pH, arguably more so than pepsin
+8944|q|["If a flower has a critical night length","If a short-day plant has a critical night length"]|a long-day plant with this critical night length would flower under W, X and Y instead
+9189|q|["from hydrophobic monomers that can be found within the cell wall. Which of the following is this monomer","from the monomers of a hydrophobic polymer found within the cell wall. Which of the following is this polymer"]|lignin is a polymer, not a monomer
+9237|q|["contains only one species. What bizarre property does this species have that makes it unique","contains very few species. What bizarre property do these species have that makes them unique"]|Cycliophora has at least two described species (Symbion pandora and S. americanus)
+9237|doubt||the females, dwarf males and larvae of Symbion also lack a mouth when born, so W (born without a mouth) is arguably right too
+9242|q|["different types of biofuel into ethanol","different types of biomass into ethanol"]|the bacterium turns biomass into ethanol; ethanol is itself the biofuel
+9242|q|["convert biofuel to ethanol","convert biomass to ethanol"]|same slip in the second sentence
+9244|q|["bacterial cell membrane","bacterial cell wall"]|the crystal violet and iodine complex is held in the cell wall, not bonded to the membrane
+9287|q|["repeated division of cells without cytokinesis","repeated division of nuclei without cytokinesis"]|cells cannot divide without cytokinesis; it is the nuclei that divide
+9364|doubt||a hydrogen bond from residue i to i+4 needs at least 5 residues; 4 is the common quiz answer for one turn of 3.6 residues
+9369|q|["Trichloroethane","Trichloroethene"]|the ANAS Dehalococcoides cultures degrade trichloroethene (TCE), not trichloroethane
+9370|q|["break down the trichloroethane","break down the trichloroethene"]|Dehalococcoides dechlorinates trichloroethene, not trichloroethane
+9382|q|["forms differentiated filaments. What is the specific name for these differentiated filaments, which allow some cells to perform photosynthesis while others can specialize in nitrogen fixation","forms differentiated filaments, in which some cells perform photosynthesis while others specialize in nitrogen fixation. What is the specific name for these nitrogen-fixing cells"]|heterocysts are cells within the filament, not filaments
+9423|doubt||many algae have isomorphic alternation of generations; Ulva, the usual textbook example, is at least as right as Cladophora and should be accepted
+9425|rm||no choice is right: the alga does not stay warm (unsaturated fats keep its membranes fluid), and Y (producing fats keeps them warm) is false
+9467|a|ALL|double helix, stem loops, bulges and pseudoknots are all elements of nucleic acid secondary structure
+9484|doubt||troponin is a regulatory protein on muscle thin filaments and is not usually listed as a cytoskeletal protein, so 2 and 4 may be the answer
+9726|q|["double ring nitrogen base with an amine group","double ring nitrogen base with an amine group but no carbonyl group"]|guanosine (Z) is also a purine with an amine group on ribose, so two choices are right
+9759|q|["Dicots","Eudicots"]|the question asks for clades and dicots are not a clade
+9791|doubt||statement 1 is false (photosynthesis also needs water, CO2 and minerals, not only sunlight), yet ALL counts it
+9841|q|["elongated directly green cells under the waxy cuticle","elongated green cells under the upper epidermis"]|palisade cells lie under the epidermis, not directly under the cuticle
+9953|q|["phosphoester hydrolysis","phosphate hydrolysis"]|ATP to ADP and pyrophosphate hydrolysis break phosphoanhydride bonds, not phosphoesters
+9965|q|["undergo only the oxidative phase of the pentose phosphate pathway, followed by gluconeogenesis","run the oxidative and then the non-oxidative phase of the pentose phosphate pathway, followed by gluconeogenesis"]|recycling to gluconeogenesis needs the non-oxidative phase; only the oxidative phase is run when both NADPH and ribose 5-phosphate are needed
+10010|doubt||GPI-anchored proteins are usually classed as integral or lipid-anchored, not peripheral, so statement 1 is disputed (answer may be 3 only)
+10055|doubt||plants also have NADH-dependent glutamate synthase, so NADH should be accepted besides ferredoxin
+10056|q|["die in birth","be non-viable"]|the lethal monosomies and trisomy 14 are lost as embryos or fetuses, not at birth
+== chunk 018
+35242|doubt||a stalled Na/K pump depolarizes the cell, which some call an increase in membrane potential (W, key) and others a decrease in its magnitude (X)
+35335|q|["Two intermediate bands","One intermediate band"]|dispersive replication gives a single band after every round, never two
+35365|a|Z|r = 0.125; Michael plans no children so his fitness cost C is 0, while Ryan's 3 planned children give B > 0, so rB > C and Michael should try
+35396|a|6|the trp mRNA encodes the leader peptide (trpL, ends in UGA) as well as TrpE, D, C, B and A, each with its own stop codon
+35493|q|["amplifying sound to the eardrum","amplifying sound from the eardrum"]|the malleus and incus carry sound from the eardrum toward the inner ear
+35532|doubt||oomycete zoospores are also typically biflagellate, so Z is as good as X (Euglena)
+36126|q|["greatest underestimate","greatest overestimate"]|marked newborns that die lower the number of recaptured marks, which inflates the estimate N = MC/R; high juvenile mortality (oysters) gives an overestimate
+36146|doubt||soil cation exchange capacity is higher at high pH; only the release of bound cations by H+ favors the key's low pH
+36264|doubt||internodal pathways conduct faster (about 1 m/s) than atrial or ventricular muscle; the key 2,1,3 holds only if AV nodal delay is counted in pathway 2, and atrial and ventricular speeds are about equal
+36361|doubt||the positive-inside rule puts arginine on the cytosolic face, which is also the outer leaflet of the ER membrane, so Z is as good as W
+36362|doubt||urine output does not normally fall first as blood glucose rises; it stays about the same until the renal threshold and then rises
+36391|doubt||3 (Dicer inhibition relieves miRNA repression of translation, raising protein with normal mRNA) could also be argued, against the key 1 only
+37677|doubt||stomatal closure involves loss of chloride as well as potassium, so X is also true
+37728|doubt||bobcat is an obligate carnivore and so more exposed to biomagnification than the omnivorous coyote (key)
+37788|doubt||nuclear receptors (Y) also dimerize, not only receptor tyrosine kinases
+37907|q|["Peptic ulcers are a bacterial infection of the stomach caused by what species","Peptic ulcers are most often caused by a stomach infection with what species"]|a peptic ulcer is a sore, not itself an infection, and not all are bacterial
+37919|doubt||glutamate released in the dark is inhibitory on ON bipolar cells but excitatory on OFF bipolar cells, so W can also be argued
+37956|rm||several choices are monophyletic (Cyanobacteria, Chlamydiae, Nomurabacteria all are), so W is not the only one
+38062|q|["National Institute of Health in D.C.","National Institutes of Health in Maryland"]|the National Institutes of Health is in Bethesda, Maryland, not in D.C.
+38133|q|["These particles are primarily composed of what class","These particles carry what class"]|virus particles are mostly protein by mass, not nucleic acid
+38267|q|["moths with peppered colors began to survive more than pure white moths. Over time, peppered moths became more prevalent than pure white moths","dark-colored moths began to survive more than light-colored moths. Over time, dark moths became more prevalent than light moths"]|in the industrial melanism of Biston betularia the dark form increased; the peppered form is the light one that declined

@@ -1,0 +1,1600 @@
+# Fact check of the whole bank (docs/audit/HANDOFF.md, "The fact check"). Part 6: chunks 158 159 160 162 164 166 169 171 172 173 174 175 177 178 179 180 181 182 183 184 185 186 187 188 190 192 194 196 198. Same form as part 1.
+== READER
+49159|q|["What two Nobel laureates","What two scientists"]|Albert Ghiorso never won a Nobel Prize; only Seaborg of the keyed pair did.
+49315|a|F-STOP|The common other name for the f-number is the f-stop (or focal ratio); "diameter" is not the f-number.
+49389|a|Z|Red has the smallest refractive index in glass, so it is bent least and has the largest angle of refraction measured from the normal.
+49516|doubt||Rest (invariant) mass is also the same for all observers, so mass should count with charge under the usual modern meaning.
+49843|q|["movements of molecules","movements of small suspended particles"]|Brownian motion is the jerky movement of small suspended particles struck by molecules, not of the molecules' own thermal motion.
+50239|doubt||For an ideal gas at constant volume the heat gained is also proportional to the change in pressure, so Y is right as well as Z.
+50399|q|["movements of molecules","movements of small suspended particles"]|Brownian motion is the jerky movement of small suspended particles struck by molecules, not of the molecules' own thermal motion.
+50672|q|[", which are coherent due to their high-energy and fast pulses",", which are coherent"]|Laser light is coherent because of stimulated emission in a cavity, not because of high energy or short pulses.
+50803|q|["quantities that be zero","quantities that must be zero"]|A word is missing, leaving the question broken.
+50917|q|["hollow conducting spherical shell of radius a","hollow conducting spherical shell of much larger radius a"]|The potential difference goes as 1/R − 1/a, which is proportional to 1/R only when a is much larger than R.
+51088|rm||A refrigerator's "thermodynamic efficiency" of 88% does not fix its COP (no temperatures; read as a reversed engine efficiency it gives (1-0.88)/0.88, about 0). Key 8 is 1/(1-0.88), which is not a refrigerator COP
+51094|doubt||Choice Z is also not true (a moving charge does not follow curved field lines), so there may be two false choices. Possible repair of Z: "They show the direction of the force on a positively charged particle in the field"
+51148|q|["two resistors, A and B.","two resistors, A and B, in series."]|Without the arrangement there is no answer: in parallel, a smaller B gets more power
+51159|q|[", which do not undergo oscillation",""]|Sterile neutrinos do take part in oscillations (they mix with the active flavors)
+51173|doubt||Key Z rests on the naive Bohr-model argument (n=1 electrons faster than light above Z=137), which relativistic quantum mechanics does not support. Y (nucleus cannot hold together) is the sounder choice
+51211|q|["what is the minimum sum of charges on the two particles?","what is the minimum magnitude of the sum of the charges on the two particles?"]|With opposite charges the signed sum has no minimum; the key 0 is the least magnitude of the sum
+51462|doubt||Key 7 assumes drag proportional to cross-sectional area; in a thick (viscous) fluid Stokes drag goes as the radius, giving 14 m/s^2
+51529|q|["deionized water","a different liquid"]|Water's dielectric constant is about 80, not 30
+51576|rm||Output torque of a lever system depends on where the fulcrums and contact points are, which is not given. Efficiency applies to work, not torque
+51602|q|["highly cohesive radiation","highly monochromatic radiation"]|"Cohesive" is wrong; the limit on short pulses is against a narrow frequency spread
+51727|q|["increasing exponentially, instead of linearly, with depth","increasing faster than linearly with depth"]|Pressure in a compressible ocean does not grow exponentially with depth
+51748|doubt||By Ampere's law, equal and opposite symmetric currents give no outside field however the current is spread radially (skin effect), so choice Z does not really explain it
+51774|doubt||Key NONE, but a 500 K blackbody does emit some (extremely few) visible photons, so statement 3 could describe one
+51787|a|2|Level is about 80 dB - 20 log10(4e16 m) = about -250 dB; absolute value about 250, order of magnitude 2
+51880|doubt||The lag depends on the neutrino's energy and mass, which are not given; reasonable values span many orders of magnitude (key -2)
+51934|q|["in seconds, what is the angular frequency","in radians per second, what is the angular frequency"]|Angular frequency is not measured in seconds
+51977|rm||Two right choices: a dynamically unstable orbit is also Lyapunov unstable (Y and Z). It would work if choice Z read Lyapunov stable
+52073|q|["total internal refraction","total internal reflection"]|The phenomenon is total internal reflection
+52145|q|["a second identical battery and a resistor of resistance R is added to the circuit","a second identical battery, in series so as to aid the first, and a resistor of resistance R are added to the circuit"]|Series or parallel is not given, so as written Z (can't be determined) is right and not the key 2CV
+52223|q|["the Sun's solar wind","the Sun's light"]|Solar sails use sunlight (photons), not the solar wind, which is charged particles
+52226|doubt||The "mass limit at which a nuclear reaction can grow exponentially" is the critical mass; key has only supercritical mass, so critical mass should at least be accepted
+52228|q|["Air resistance is maximized when","Air resistance at a given speed is maximized when"]|At terminal velocity drag equals the weight whatever the area, so choice Y was false as written
+52331|doubt||At DUNE's 1300 km and 2.5 GeV peak the muon-neutrino survival is near its minimum (near 0, beam average roughly 1/4 to 1/3); N/3 is the long-distance flavor average, not this experiment
+52374|q|["lightbulb B increases in brightness while lightbulb C’s brightness remains constant. When lightbulb B is disconnected from the circuit, A’s brightness increases while C’s brightness remains constant.","lightbulb B increases in brightness while lightbulb C’s brightness decreases. When lightbulb B is disconnected from the circuit, A’s brightness increases while C’s brightness decreases."]|No circuit does what is described; in the keyed circuit (A parallel B, in series with C) C dims when A or B is removed
+52386|q|["A train begins at rest","A plane begins at rest"]|The question goes on to speak of the plane
+52481|doubt||There is no single "most common" piezoelectric crystal structure; the most used materials (PZT, barium titanate) are perovskites, while key TRIGONAL is quartz's system
+52491|q|["what would the ratio between the elapsed time of the ship from your reference frame be compared to your own time?","what would the ratio of your elapsed time to the elapsed time on the ship's clock be?"]|As worded the ratio is 0.66 (moving clock runs slow), which is not a choice
+52619|q|["highest nuclear binding energy","highest nuclear binding energy per nucleon"]|Uranium-238 has the larger total binding energy
+52637|q|["SI-derived base unit","SI-derived unit"]|A unit cannot be both base and derived
+52834|doubt||Aluminum is paramagnetic, so an aluminum rod does raise the field, though only by about 0.002%; key leaves out 1
+52864|q|["The coefficient of static friction between the tires and the road is 0.4 ",""]|With 0.4 the most friction available is about 4700 N, less than the 15000 N needed, so the car would slide
+52871|q|["A hollow pipe that is closed at both ends has a fundamental frequency of 200 hertz.","A hollow pipe that is closed at both ends has a fundamental frequency of 200 hertz when the speed of sound is 340 meters per second."]|The speed of sound is needed and not given
+52918|q|["four atoms that are known","four elements in bulk that are known"]|As single atoms copper is paramagnetic and calcium is not; the key holds for the bulk elements
+52992|q|["the magnetic flux through any circular loop of plasma remains constant as the radius increases","the line integral of the toroidal magnetic field around any circle about the center axis remains constant as the radius increases"]|Constant flux through a loop would give B as 1/r^2 (8 T). The toroidal field goes as 1/r
+53106|q|["relative velocity to the speaker","relative velocity to the observer"]|The speaker is the source. The motion that matters is relative to the observer
+53226|q|["infinite energy photons at low wavelengths","infinite energy at short wavelengths"]|Classical physics had no photons; it predicted infinite radiated energy
+53342|q|["from rest to 10 meters per second squared","from rest at 10 meters per second squared"]|Meters per second squared is an acceleration, not a speed to reach
+53483|q|["to be the smallest","to be the most negative"]|A = B makes the ratio zero, which is also the "smallest" by size; key Z holds only for the signed value
+53701|q|["quasiparticles, neutrinos","electrons, neutrinos"]|Not all quasiparticles have half-integer spin (phonons are bosons)
+53736|doubt||In slow (Stokes) flow a uniform cube also has isotropic drag, so 1 and 2 could both be right
+53763|q|["discovered a new type of particle in the nucleus called a hyperon, which is","study a type of particle called a hyperon, one of which is"]|Hyperons were first found in cosmic rays, not at Fermilab, and are not parts of ordinary nuclei
+53813|doubt||The Holometer looked for quantum fluctuations (twists) of space-time itself; it was not built to detect gravitons
+53818|rm||A ball thrown along the rotation axis has no Coriolis deflection, and left or right depends on an unstated viewpoint
+53915|a|1, 2, and 3|Up and anti-up can annihilate into photons (two photons, or a virtual photon), as well as muon pairs and neutrino pairs
+53934|q|["below their lambda point","below their critical temperature"]|The lambda point belongs to helium-4's transition; helium-3 has no lambda point
+53993|q|["As quantum numbers approach infinity","In the limit of weak fields and low speeds"]|The Newtonian limit of the Einstein equations has nothing to do with large quantum numbers
+54025|q|["from the Earth’s surface","from the Earth’s center"]|Tidal force depends on the distance from the center; doubling the height above the surface gives no fixed factor
+54065|rm||The index of refraction is only said to vary; the fastest path depends on how, so no curve follows (key cosh needs n proportional to height)
+54100|rm||Two right choices: by Ehrenfest's theorem a linear potential (W) follows the classical motion just as a quadratic one (X) does
+68180|q|["W) 1 micrometer","W) 1 microradian"]|The choices are lengths but the question asks for an angle in radians
+68180|q|["X) 5 micrometers","X) 5 microradians"]|The choices are lengths but the question asks for an angle in radians
+68180|q|["Y) 1 millimeter","Y) 1 milliradian"]|The choices are lengths but the question asks for an angle in radians
+68180|q|["Z) 5 millimeters","Z) 5 milliradians"]|The choices are lengths but the question asks for an angle in radians
+68210|doubt||Exergy is (H - H0) - T0(S - S0), so doubling H and S does not in general double it; the key 2 ignores the reference state
+68522|q|["on a test charge located at","on a test charge moving with the same velocity, located at"]|The magnetic force depends on the test charge's velocity, which is not given (at rest it is zero); the key v^2/c^2 needs this
+68687|a|Z|Water fired near 0 and near 90 degrees lands at the center and the farthest water piles up at the maximum range, so the area density falls and then rises
+68701|q|["in parallel to the circuits","in parallel to the resistor of each circuit"]|Whether each circuit is low-pass or high-pass depends on where the output is taken; the key needs it across the resistor
+68705|q|["the distribution of conduction electrons in a metal","the distribution of conduction electrons over energy states in a metal"]|Spatially the electrons are uniform, so choice W is also right unless the distribution over energy is meant
+68706|a|1/7 second|Force = (5 per m)(v)(5 kg)(7 m/s) = 175 v, so tau = 25/175 = 1/7 s
+68708|q|["top left corner at (2, 1)","top right corner at (2, 1)"]|A rectangle cannot have these two left corners; (2, 1) is the top right
+68708|a|4|Air 1 + glass 1 x 2 + air 1 = 4
+68720|a|300 newtons|Pressure 4.5 Pa times the total lateral area 2 x π(2)(√29) = 67.7 m^2 is 305 N (the net vector force is zero; 110 matches neither)
+68732|doubt||Light from a moving isotropic source is beamed forward but still goes in all directions; it does not form a cone with a vertex
+68748|q|["absolute difference in energy","absolute difference in effective free energy"]|Each particle has the same mean energy at any radius; kT ln 4 is an entropic (free energy) difference
+68754|q|["pointing perpendicular to the line connecting the charges","pointing parallel to the line connecting the charges"]|A dipole perpendicular to the field is not in equilibrium and cannot make small oscillations there
+68754|a|6 × 10^4 hertz|pE = 1 J, I = 2 m (d/2)^2 = 8e-12 kg m^2, f = sqrt(pE/I)/2π = 5.6e4 Hz
+68760|doubt||The frame and set-up are unclear and it is not evident that two radii are equilibrium regions
+68767|q|["in terms of R, what is the equivalent resistance","in ohms, what is the equivalent resistance"]|The resistors are given as 1 ohm and no R is defined
+68774|rm||Impossible kinematics: the outgoing particle's momentum (5 cos 30 = 4.33 mc) would exceed its total energy (3.5 mc^2)
+68784|q|["Three springs connected in series","Three identical springs connected in series"]|The parallel value is fixed only if the springs are identical
+68806|q|["a latus rectum distance of 30,000 km","a latus rectum distance of 600 km"]|A parabola's latus rectum is 4 times its focal length
+69152|doubt||The usual main limitation of FRET is its short range (under about 10 nm), which is choice W apart from the word force; the key Z says low signal-to-noise
+69344|a|Z|A ball rolls without slipping at all these angles (needs only mu >= (2/7) tan θ), so no energy is lost in any of them
+69428|doubt||A bounded region with conserved energy need not give finite phase volume (attracting singular potentials), so choice Y is not strictly true
+69797|q|["at the Pierre Auger Observatory at the University of Chicago","at the University of Chicago working with the Pierre Auger Observatory"]|The Pierre Auger Observatory is in Argentina, not at the University of Chicago
+69954|q|["Y) hc, -W/(hc)","Y) hc, -W"]|KE = hc/λ - W, so the y-intercept is -W; no choice as written is right
+73976|q|["3) W-Boson","3) W⁻ Boson"]|Beta plus decay is mediated by the W plus boson, so a plain W boson is involved; the key (1 only) holds only if item 3 is the W minus
+73991|doubt||Whether frequency changes with radius depends on what is held fixed (at fixed angular speed it does not)
+73994|q|["such as the one at SLAC","such as the one at CERN"]|SLAC colliders used electrons and positrons, not protons, and did not rely on superconducting magnets
+74036|q|["is directly proportional to what?","is directly proportional to the square root of what?"]|Torricelli speed is sqrt(2gh), not proportional to the height
+74070|q|["What boson with a measured rest mass","What gauge boson with a measured rest mass"]|The Higgs boson also has a measured mass and is its own antiparticle
+74071|q|["In meters per second squared, the position","The position"]|A position is not measured in meters per second squared
+84620|q|["no vibrational nodes","no vibrational modes"]|Vibrational modes are meant; nodes are something else
+84663|q|["The electric potential of two","The electric potential energy of two"]|6V is the ratio of potential energies of the whole system, not of a potential
+84663|q|["what is the electrical potential of four","what is the electrical potential energy of four"]|Same slip in the question part
+84709|q|["on a uniformly charged spherical shell","inside a uniformly charged spherical shell"]|Outside the shell the potential changes with distance; it stays the same only inside
+84720|doubt||A 1 m string hanging under its own weight has a wave speed of about 3.1 m/s at the top, not 67 m/s
+84777|a|1, 2, 3|An attractive central force proportional to r^n has stable circular orbits for every n above -3, so 2, 0 and -2 all qualify
+84857|q|["quantities which may be zero","quantities which must be zero"]|Both curls can be zero too, so all three may be zero; only the divergence of B must be
+85003|q|["away from each other. If one uses","away from each other with a point charge between them. If one uses"]|With no charge between the plates there is nothing to image
+85096|q|["an ideal, incompressible fluid","an incompressible fluid"]|An ideal fluid has no viscosity and so dissipates no kinetic energy
+85936|q|["all collisions are inelastic","all collisions are perfectly inelastic"]|Merely inelastic collisions do not fix the final kinetic energy; the ratio 10 needs the balls to stick
+86028|q|["starting at 30 N and lowering it","starting at 30 N and linearly lowering it"]|Without saying how the force falls, the distance cannot be found
+86035|q|["is brought to a height of 12 km","is brought, at a constant temperature of 0 °C, to a height of 12 km"]|No temperature is given; 112 L assumes 273 K, while real air at 12 km (about 217 K) would fill about 89 L
+86102|doubt||High-strength steel wire (1.5 to 3 GPa) is usually stronger than spider silk (about 1 to 1.5 GPa), which would give 2, 1, 3
+86278|q|["absorbs a photon","encounters a photon"]|In stimulated emission the incoming photon is not absorbed
+97266|q|["without diffracting within the glass","without refracting out of the glass"]|Total internal reflection stops light from refracting out of the fiber; it has nothing to do with preventing diffraction inside the glass.
+97507|q|["two spherical bubbles","two equal spherical bubbles"]|The energy 2^(1/3) E holds only if the two bubbles are the same size.
+122520|doubt||Earnshaw's theorem forbids any stable electrostatic equilibrium; a lone charge with no forces is in neutral, not stable, equilibrium, so the answer could be 0 rather than 1.
+122999|q|["the depletion region experiences","the channel experiences"]|In a saturated MOSFET it is the inversion channel that pinches off, not the depletion region.
+123042|q|["an unknown substance within which","an unknown non-magnetic substance within which"]|Only the index 2 is fixed by the speed; the order 3,1,2 needs the relative permeability to be about 1.
+98284|q|["On which carbon of the sugar", "In DNA, on which carbon of the sugar"]|the sugar is never named; the key 3 holds only for the sugar in DNA
+98365|q|["in both plant and animal cells", "in animal cells"]|plant cells have no centrosomes; their spindles start from other organizing centers
+98443|q|["What are these hair cells, which have", "What are the hair-like projections of these hair cells, which have"]|the key Stereocilia names the projections, not the hair cells
+98443|q|["a mechanically gated TRPA1 channel", "mechanically gated channels"]|TRPA1 was shown not to be the transduction channel of hair cells
+98479|q|["in German means", "in German originally referred to the study of"]|Statistik in German means statistics; government holds only for the original sense of the word
+98523|q|["to move cells between membranes", "to bring cells across the membrane"]|phagocytosis takes particles or cells into the cell; it does not move them between membranes
+98527|q|["into nitrates", "into ammonia"]|decomposers turn organic nitrogen into ammonia; making nitrate is done by nitrifying bacteria, which work on ammonia and nitrite
+98586|q|["structures oxygen to", "structures use oxygen to"]|a word is missing
+98370|a|Plasma membrane|density-dependent inhibition is sensed by cell-surface proteins binding their counterparts on neighboring cells; the extracellular matrix is not a cell part that detects density (it matters for anchorage dependence)
+98469|a|mRNA, tRNA, and rRNA|rRNA, the core of the ribosome, is used in translation as much as mRNA and tRNA
+98413|rm||beta-defensins (the key) are a textbook part of innate defense of the gut, as are alpha-defensins, cryptidins and commensal bacteria, so none is clearly not involved
+98299|doubt||many cell types carry abundant surface glycoproteins (red cells, lymphocytes, goblet and ciliated cells); lymphocyte is not clearly the one
+98326|doubt||proofreading alone gives about 1 error in 10^7; 10^9 to 10^10 is the figure after mismatch repair as well
+98332|doubt||increased salivation (Z) is also not a textbook action of epinephrine or norepinephrine, so there may be two right choices
+98384|doubt||sustained wrist hyperextension raises carpal tunnel pressure and is commonly listed as a risk factor
+98397|doubt||peptide bond formation is not powered by GTP; its energy comes from the aminoacyl-tRNA bond made with ATP (GTP serves tRNA delivery and translocation)
+98544|doubt||lepidosaurs also cannot make urine more concentrated than their blood, so X is as defensible as Z (bony fish)
+98590|doubt||dehydrogenases and oxidoreductases in general remove electrons; oxidase alone is too narrow a key
+101183|a|X|phytosterols have proven (FDA health claim) cholesterol-lowering, heart-protective effect; lycopene's benefit is not established
+101829|rm||false premise: skin colour in Asians is not caused by carotene (or any special yellow pigment); differences come from melanin
+100904|q|["What are the epithelial cells of the skin","What are the cells of the skin"]|melanocytes are not epithelial cells; they come from the neural crest
+101097|q|["surface of this membrane","surface of the plasma membrane"]|"this membrane" refers to nothing
+101129|q|["or the entire plant.","or the entire plant. What is this process called?"]|no question is asked
+101162|q|["of what other disaccharide?","of what disaccharide?"]|xylitol is a sugar alcohol, not a disaccharide
+101273|q|["Name the other three criteria for the Hardy-Weinberg theory.","Besides random mating and a large population size, name the other three criteria for the Hardy-Weinberg theory."]|"the other three" points to a previous question and cannot be answered alone
+101614|q|["located on chromosome 7","encoded on chromosome 7"]|the gene is on chromosome 7, not the hormone
+101641|q|["between the inner ear and the atmosphere","between the middle ear and the atmosphere"]|the Eustachian tube equalizes the middle ear's pressure
+101719|q|["located directly above the sternum bone","located at the top of the sternum bone"]|the manubrium is the top part of the sternum, not a bone above it
+101833|q|["also the longest word in the English language","whose full chemical name is often called the longest word in the English language"]|the word titin is not the longest word; its chemical name is
+101844|q|["what are the final nerves","what are the final fibers"]|Purkinje fibers are specialized muscle cells, not nerves
+101850|q|["which develop and the endometrium","which develop the endometrium"]|broken phrase
+101970|q|["credited in inventing the theory of biogenesis and abiogenesis","credited with coining the terms biogenesis and abiogenesis"]|Huxley coined the terms; he did not invent the theories
+102042|q|["in Down's syndrome, the fertilized cell has","in some cases of Down's syndrome, the fertilized cell has"]|as written Z is also incorrect (most Down's is trisomy, not translocation), giving two right choices
+100741|doubt||no standard list of four main types of anemia; textbooks group them differently
+100743|doubt||ABO and Rh are the main systems; there is no agreed third (MN is one of many)
+100758|doubt||adult stem cells that give several but not all types are called multipotent today; pluripotent is an older textbook usage and multipotent is not a choice
+101238|doubt||putrescine fits the description as well as cadaverine, and both come from decarboxylation of amino acids rather than protein hydrolysis alone
+101283|doubt||keyed none, but the two original strands persist and all strands match the parent in sequence; only no double-stranded daughter molecule is fully parental
+101304|doubt||coconut shell is not a food and there is no sound basis for plum skin over apple skin as highest in insoluble fiber
+101669|doubt||nasal, ethmoid and sphenoid bones also adjoin both the frontal bone and maxilla, so zygomatic is not the only fit
+102016|doubt||current mammal taxonomy places cetaceans within the order Artiodactyla; Cetacea as an order is the older classification
+102050|doubt||helper T cells secrete interferon-gamma, so interferons are associated with them too; no choice is clearly unrelated
+102076|doubt||nucleic acid probes can be DNA or RNA, so item 2 has no single answer
+102096|a|ACETOACETYL-ACP|Malonyl CoA is not a beta-ketothioester (it has a free carboxyl group, not a ketone, at the beta carbon). The beta-ketothioester of fatty acid synthesis is acetoacetyl-ACP, the four-carbon condensation product.
+102131|rm||Many diseases are X-linked recessive (hemophilia, Duchenne muscular dystrophy, red-green color blindness and more), so no single answer
+102236|q|["is located near the center, and is primarily","is primarily"]|Broca's area is on the surface of the left frontal lobe, not near the center of the brain
+102305|doubt||Most men with Down syndrome are infertile but not all, and a fertile one would have about a 50% chance of passing on the extra chromosome, so 0 is not right
+102364|q|[", but help them clean their teeth at the same time",""]|Remoras do not clean their hosts' teeth (they take scraps and skin parasites), and it contradicts the commensal relationship
+102399|q|["by anemia and tissue hypoxia","by tissue hypoxia"]|Hereditary methemoglobinemia does not cause anemia
+102481|q|[", and can be used for propulsion",""]|Contractile vacuoles are not used for propulsion; paramecia swim with cilia
+102500|q|["E. Coli bacteria were only supplied with Uracil bases","E. Coli extracts were only supplied with RNA made of Uracil bases"]|Nirenberg added poly-U RNA to a cell-free E. coli extract; bacteria were not fed uracil
+102542|q|["published shortly after Sanger's","published the same year as Sanger's"]|Maxam-Gilbert (February 1977) appeared before Sanger's dideoxy method (December 1977)
+102543|rm||Auxin also stimulates secondary growth (it induces cell division in the vascular cambium), so none of the choices is something it does not stimulate
+102617|a|W|A carboxyl group is a single carbon and cannot be released as the two-carbon acetyl CoA (replacing it with an amine releases CO2), so W is the least likely statement
+102655|rm||The three catalytic sites are open, loose (binds ADP and Pi together) and tight (ATP); there are no separate ADP-binding and phosphate-binding subunits, so X and Y are equally not among them
+102678|doubt||DNA polymerase I also has 5' to 3' exonuclease activity (4), while polymerase III does not; the question does not say which polymerase
+102823|q|["proteases and nucleases","proteases"]|Caspases are proteases only, not nucleases
+102868|doubt||The key leaves out protein, but textbooks list bicarbonate, phosphate and protein as the buffer systems and proteins buffer inside tubule cells too
+102869|q|["there are too few glucose receptors","there are too few glucose transporters"]|Glucose is reabsorbed by transporters, not receptors
+102936|q|["into siRNA for use","into siRNA and miRNA for use"]|Dicer cuts pre-miRNA into miRNA, not siRNA
+102977|doubt||Z (two adjoining Okazaki fragments) is as right as Y, since ligase joins adjacent Okazaki fragments after the primer is replaced
+103014|q|["must first be dehydrated into","must first be converted into"]|Pyruvate to acetyl CoA is an oxidative decarboxylation, not a dehydration
+103087|q|["which detaches the repressor of a target gene","which stimulates transcription of a target gene"]|CAP does not detach the repressor (the inducer allolactose does that); CAP is an activator that helps RNA polymerase bind
+103212|q|["enzymes like HAT or HDAC","enzymes like HAT"]|HDAC removes acetyl groups, restoring the lysine charge, which does the opposite
+103277|q|["what networks of ciliated tubules called \"flame bulbs\"?","what networks of tubules with ciliated \"flame bulbs\"?"]|Flame bulbs are the ciliated cells capping the tubules, not the tubules themselves
+103368|q|["due to the detection of class I MHC molecules","due to the absence of class I MHC molecules"]|Natural killer cells attack cells that have lost class I MHC; cells recognized by detecting class I MHC are the targets of cytotoxic T cells
+103399|doubt||A strawberry is both an aggregate fruit (X) and an accessory fruit (Z), so two choices are right
+103404|q|["separate carpal","separate carpel"]|A carpal is a wrist bone; the flower part is a carpel
+103469|q|["\"glycol-\"","\"glyco-\""]|The prefix for carbohydrates is glyco-; glycol is an alcohol
+103516|q|["replaced his colleague Rosalind Franklin","a colleague of Rosalind Franklin"]|Wilkins did not replace Franklin; she had died in 1958 and the prize is not given posthumously
+103530|q|["not apply to?","not apply to in males?"]|Females can be homozygous or heterozygous for sex-linked genes; the terms fail only for males, who are hemizygous
+103614|doubt||Many sources give prophase as the longest phase of mitosis, while some textbooks say metaphase
+103623|q|["for the remainder of mitosis","for the remainder of the cell cycle"]|G1 is part of interphase and its checkpoint governs the rest of the cell cycle, not a remainder of mitosis
+103643|doubt||In ordinary ultracentrifugation sedimentation depends on mass (Y) as well as density (W)
+103653|q|["type of carrier protein","type of transport protein"]|aquaporins are channel proteins, not carrier proteins
+103680|rm||the endodermis is the innermost layer of the cortex, so neither W (endodermis) nor Y (cortex) is found in the vascular cylinder
+103698|q|["that are not population density-independent","that are population density-independent"]|the double negative makes both sets of traits density-dependent
+103699|q|["grow logarithmically","grow logistically"]|logarithmic (exponential) growth has no limit; the curve described is logistic
+103720|q|["Strands of DNA wrapped around globules of protein are known as","The globules of protein that strands of DNA wrap around are known as"]|the wrapped DNA with its protein is a nucleosome; histones are the proteins only
+103732|doubt||Monera was a kingdom in the five-kingdom system and Bacteria is a kingdom in the six-kingdom system (and also a domain), so W or Z can be argued
+103756|q|["lipopolysaccharide compartments","lipopolysaccharide components"]|endotoxin is a lipopolysaccharide component of the membrane, not a compartment
+103804|q|["is in what class of viruses","is caused by what class of viruses"]|SARS is a disease, not a virus
+103805|doubt||statement I is usually given as true (gastrin stimulates chief cells to secrete pepsinogen, though weakly), so the key II, III would be I, II, III
+103843|q|["bovine spongiform encephalitis","bovine spongiform encephalopathy"]|BSE is an encephalopathy, not an encephalitis
+103847|rm||the gray crescent does not divide the zygote into animal and vegetal poles (those exist beforehand; the crescent marks the future dorsal side)
+103855|q|["Which of the following terms refers to","What term refers to"]|it is a short-answer question with no terms listed
+103857|q|["includes plankton and krill","includes many planktonic species"]|krill are euphausiids, not copepods, and none of the four groups includes them
+103910|q|["chemoautotroph photosynthesis","chemoautotrophy"]|chemoautotrophs do not photosynthesize
+103936|q|["lacking in all antibodies","lacking in all ABO antibodies"]|type AB people still make antibodies; they lack only anti-A and anti-B
+103943|q|["through anaerobic glycolysis","through gluconeogenesis"]|lactate is turned back into glucose by gluconeogenesis, not by anaerobic glycolysis
+103944|doubt||levator scapulae mainly raises the scapula; trapezius moves the head and neck at least as much (and the chief neck mover, sternocleidomastoid, is not offered)
+103946|q|["spinal cord","spinal column"]|vertebrae belong to the spinal column, not the spinal cord
+103947|q|["foot exits","food exits"]|typo: foot for food
+103948|doubt||macrophages (also white blood cells) recognize pathogens without antigen processing too, so W is not the only right choice
+103976|doubt||statement 3 is false as worded (the 4 ATP of glycolysis are made by substrate-level phosphorylation, not from NADH), though the writer may mean the ATP the 2 NADH yield later
+103982|a|Z|Y is true (GPCRs trigger many pathways); the false statement is Z, since about a third of marketed drugs target GPCRs, not half
+103991|q|["in bee and ant stings","in ant stings"]|formic acid is an ant venom; bee venom is mainly peptides and enzymes such as melittin
+104002|q|["subtypes of venation","subtypes of pinnate venation"]|craspedodromous and camptodromous are kinds of pinnate venation; the main types of venation are otherwise parallel and reticulate
+104029|q|["release of this enzyme","release of this hormone"]|CCK is a hormone, not an enzyme
+104031|q|["except for birds","except for birds and crocodilians"]|crocodilians have a completely divided ventricle
+104049|doubt||vent bacteria use various final acceptors (sulfide oxidizers use O2, others nitrate, sulfur or sulfate), so sulfate is not the one answer
+104056|q|["are cohesins cleaved","are the cohesins at the centromeres cleaved"]|cohesins along the chromosome arms are already cleaved in anaphase I
+104125|doubt||the E. coli chromosome is itself a circular DNA molecule, so plasmid is not the only (or the natural) name for it
+104154|q|["from what order","from what superorder"]|Xenarthra is a superorder today; sloths and anteaters are order Pilosa and armadillos order Cingulata
+104171|q|["what does the hormone leptin do","what does the resulting change in the hormone leptin do to appetite"]|leptin suppresses appetite; when fat decreases its level falls, and leptin itself does not increase appetite
+104204|q|["product of the third intermediate of the TCP cycle","third intermediate of the TCA cycle"]|there is no TCP cycle and an intermediate has no single product (the third step also releases CO2, which is choice Z)
+104209|q|["The stock of","The stalk of"]|the word meant is stalk
+104232|q|["step segments","stem segments"]|typo: step for stem
+104399|q|["Thymine Pyrophosphate","Thiamine Pyrophosphate"]|the cofactor is thiamine pyrophosphate; as written W is also not a cofactor
+104476|q|["considered a, as","considered a ______, as"]|the blank the question asks about is missing
+104479|doubt||flagella (and pseudopodia) are also locomotor extensions of eukaryotic cells, so cilia is not the only answer
+107223|doubt||In humans the colon is the main site of fermentation; the cecum answer holds mainly for herbivores, and the question names no animal.
+107284|q|["that is a G protein","that encodes a G protein"]|A gene is not a protein; the ras gene codes for the G protein.
+107358|a|W|Acetylcholine is the transmitter of every sympathetic preganglionic neuron (and of sweat gland fibers), so it is very much part of the sympathetic system; of the choices dopamine is the one not normally associated with it.
+107481|doubt||Campbell says the pharyngeal arches bordering the clefts, not slits, develop into parts of the ear and head in tetrapods; "pharyngeal arches" is not in the key.
+107558|q|["the female possesses the heterozygous gamete","the female is the heterogametic sex"]|Gametes are haploid and cannot be heterozygous.
+107570|rm||"They are tetramers" is also untrue (plant photosystem II is a dimer and photosystem I a monomer), so both W and Z are right.
+107576|q|["in order of their proximity to angiosperms","from the most distantly to the most closely related to angiosperms"]|The key runs from farthest to closest, while "order of proximity" reads as closest first.
+107578|doubt||The attractants secreted by synergids are LURE peptides; GABA is an amino acid gradient made by other ovule tissue, not by the synergids.
+107606|q|["Descent from reptiles","Descent from amniotes"]|Mammals descend from synapsids, not from reptiles, so as written X is also not shared.
+107736|q|["What is also known as equational division?","What part of meiosis is also known as equational division?"]|Mitosis is also called equational division.
+107737|q|["protects cohesions","protects cohesins"]|The protein protected is cohesin.
+107745|q|["During what phase are cohesins cleaved?","During what phase of meiosis are the cohesins at the centromeres cleaved?"]|Cohesins are also cleaved in mitotic anaphase and, along the arms, in anaphase I.
+107862|doubt||The starting material regenerated by the Calvin cycle is RuBP (Campbell's wording), though carbon dioxide is what enters the cycle.
+107887|q|["induces electrons to reenter","induces protons to reenter"]|It is protons, not electrons, that are drawn back into the matrix; without this statement 1 is false and the key is wrong.
+107898|doubt||The substance that mainly builds up to toxic levels in PKU is phenylalanine (along with phenylpyruvate), and the key does not take it.
+107899|q|[" (example: albinism and color deposition in mice)",""]|Pigment deposition and coat color in mice is the textbook example of epistasis, not pleiotropy.
+107904|doubt||A 6-hour S phase is also entirely possible in a 24-hour cycle (textbook figures run from about 6 to 12 hours).
+107909|q|["Which is embedded in the archegonia of bryophyte sporophytes and","Which part of a bryophyte sporophyte is embedded in the archegonium and"]|Archegonia belong to the gametophyte, not the sporophyte.
+108078|q|["recognized and spliced","recognized and cut"]|Restriction enzymes cut DNA; splicing phage DNA into the chromosome is done by integrase.
+108098|q|["Repetitive DNA is found in...","Repetitive DNA is most concentrated in..."]|Repetitive DNA also occurs in introns and euchromatin.
+108104|doubt||Textbooks (Campbell) pair Hutton with gradualism and Lyell with uniformitarianism, and the key does not take gradualism.
+108106|q|["published his hypothesis before him","wrote it up before Darwin published"]|Wallace did not publish natural selection ahead of Darwin; the two were presented together in 1858.
+108109|q|["as mutations that occur","as changes that occur"]|Darwin's idea said nothing about mutations, which were unknown to him.
+108117|q|["Over the course of several generations,","Over the course of several generations in Hardy-Weinberg equilibrium,"]|Without that condition a recessive allele can rise, fall or disappear.
+108118|q|["60% of rabbits carry the dominant allele for fur color and 40% of rabbits carry the recessive allele for fur color","the dominant allele for fur color has a frequency of 60% in rabbits and the recessive allele 40%"]|The figures are allele frequencies; if they were shares of rabbits carrying each allele there would be no heterozygotes.
+108128|doubt||Polyploid cells in the roots of a plant are endopolyploidy, a different thing from the auto/allo types of polyploid organisms.
+108132|q|["chiefly phospholipids like","chiefly phospholipids and sterols like"]|Cholesterol is not a phospholipid.
+108136|doubt||The part of a transmembrane protein outside the bilayer is usually described as hydrophilic; a portion of a protein is not "a glycoprotein".
+108140|doubt||Cholesterol is also the textbook lipid that preserves membrane fluidity, as the fluidity buffer.
+108149|rm||Radiation (UV and ionizing) does denature enzymes, so no listed condition fails to.
+108163|q|["Acetyl CoA catalyzes the conversion of oxaloacetate to what?","Acetyl CoA combines with oxaloacetate to form what?"]|Acetyl CoA is a substrate, not a catalyst.
+108167|q|["Which two proteins","Which two electron carriers"]|Ubiquinone is not a protein.
+108199|doubt||Cyclic electron flow does use plastoquinone (the cytochrome complex only takes electrons from plastoquinol), so all four choices are used; the key follows simplified diagrams that draw Fd straight to the cytochrome complex
+108363|doubt||Pralidoxime (2-PAM), the standard oxime antidote for nerve gas, fits the question as well as obidoxime and should also be accepted
+108402|doubt||Amyloplasts is the usual name for the specialized starch-filled plastids that detect gravity and should be accepted with statoliths
+108568|doubt||Current estimates are about 30 to 37 trillion cells; 100 trillion is an old textbook figure and 10 trillion is also widely quoted
+108584|rm||Nematodes are micro- or meiofauna, earthworms are macrofauna and arthropods span several size classes, so no one choice (including the keyed mesofauna) covers all three
+108585|q|["produced through division of","produced through differentiation of"]|Monocytes turn into macrophages by differentiating, not by dividing
+108649|doubt||Kelp (brown algae), the largest and most complex marine algae, should be accepted with seaweed
+108930|doubt||Photosynthesis is as good an answer as cellular respiration to where chemical energy results from, so the question does not single one out
+109042|doubt||The cotton plant's botanical name is the genus Gossypium; Gossypium hirsutum is only one of several cultivated species, so Gossypium alone should be accepted
+109132|doubt||Indole-3-butyric acid (IBA), sold as a synthetic auxin, is the most common commercial rooting product and should be accepted with NAA
+109135|a|2 and 4|Reptiles originated in the Carboniferous, before the Permian; vascular plants are older still. Only Pangaea and the end extinction are true
+109136|doubt||Alpha-lactalbumin is generally held to have arisen from lysozyme by gene duplication, not by being carried as a transposable element
+109145|q|["which work only in anaerobic respiration","which lack electron transport chains"]|Mitosomes do not carry out anaerobic respiration; they make no ATP
+109147|q|["both African trypanosomiasis and sleeping sickness","African trypanosomiasis, or sleeping sickness"]|The two names are one disease
+109155|q|["Nucleosomes are octamers of histones wound around DNA.","Nucleosomes are octamers of histones with DNA wound around them."]|DNA winds around the histones, not the histones around DNA, and the key counts this statement true
+109161|doubt||Connexins are the membrane proteins themselves (six form a connexon) and should be accepted
+109627|a|1, 2 and 4|The beta-chemokines (RANTES, MIP-1 alpha and beta) block the CCR5 co-receptor and have been shown to inhibit HIV infection, as protease inhibitors and AZT do
+109686|doubt||Snakes are traditionally given as ZW/ZZ, which would make Anaconda right as well as Sparrow (later work found XY systems in some boas and pythons)
+109687|q|["only 4 weeks into her pregnancy","as early as possible in her pregnancy"]|Chorionic villus sampling cannot be done at 4 weeks; it is done from about 10 weeks
+109772|q|["G3P2. 2-Phosphoglycerate","G3P 2. 2-Phosphoglycerate"]|The second item number is run into G3P and reads as a compound G3P2
+109937|q|["makes the loudest sound heard on Earth, at 188 decibels","makes very loud calls, reaching 188 decibels"]|The sperm whale (also a choice) is louder, with clicks of about 230 decibels
+109950|q|["this cell organelle","this plant cell organelle"]|Lysosomes also keep an acidic interior, so the question fits them at least as well as the keyed vacuole
+109957|q|["a type of cholesterol","a carrier of cholesterol"]|HDL is a lipoprotein, not a type of cholesterol
+109958|q|["This earliest of hominids","This early hominid"]|Homo habilis is far from the earliest hominid
+109977|doubt||Achondroplasia is only the most common cause of dwarfism, not the technical term for it
+110024|doubt||Hydrolysis is the process that breaks a polysaccharide into monosaccharides and should be accepted; catabolism alone is the broader word
+110031|q|["first come in contact","are most closely attached"]|Sister chromatids do not first meet at the centromere; they are joined from replication on
+110354|q|["The glucose that we can digest is known as amylose, or starch.","The glucose polymer that we can digest is known as amylose, a form of starch."]|Glucose itself is not amylose or starch; they are polymers of it
+110354|q|["cellulose, another form of glucose","cellulose, another polymer of glucose"]|Cellulose is a polymer of glucose, not a form of it
+110378|doubt||Cellular respiration takes place in the cytosol, matrix and inner membrane, so the cristae alone is not where it occurs
+110386|a|PHOTOSYNTHESIS|Photosynthesis is what converts carbon dioxide and water into organic compounds; the Calvin cycle does not take in water
+110397|q|["The purpose of the phospholipid bilayer is","One purpose of the cell membrane is"]|Keeping sodium out and potassium in is done by pumps and channels, and is not the purpose of the bilayer itself
+110441|q|["similar to starch","similar to cellulose"]|Chitin has beta linkages like cellulose, not starch
+110461|doubt||Cilia are also locomotion organelles found on some animal cells and should be accepted
+110475|doubt||Current textbooks give about 30 to 32 ATP per glucose; 38 is the older figure, so both should be accepted
+110501|doubt||Fluorescence; enhances contrast (Z) is also defensible: fluorescent labelling raises contrast; confocal; focusing of light is vague
+110503|doubt||Key SEM for beating cilia is wrong: SEM needs fixed, dead specimens, so beating needs light microscopy (the integrin item is debatable, likely fluorescence microscopy)
+110513|doubt||Two choices are incorrect: X) nuclear pores are not sites of protein secretion (they pass molecules in and out of the nucleus), besides Y
+110528|a|1, 2, 3, and 4|Microfilaments drive cell motility (pseudopodia, muscle cells) as well as shape change, streaming and contraction; only nuclear anchorage is intermediate filaments
+110542|a|1, 3, 4, 2|Bilayer 1925, sandwich model 1935, freeze-fracture developed in the 1950s, fluid mosaic model 1972
+110567|q|["Defects in this gene","Defects in this process"]|Angelman and Prader-Willi syndromes come from imprinting on chromosome 15, not from a defect in IGF-2 or H19
+110792|q|["which has the largest known leaves","which has some of the largest known leaves"]|Welwitschia does not have the largest leaves (Raphia palms do)
+110797|doubt||W is also false: average human heterozygosity is not 16% (textbook figures are 14% or lower), while Y is the arguable one
+110829|q|["designed to be sterilized","designed to sterilize"]|The autoclave does the sterilizing, it is not what is sterilized
+110863|rm||All four organs have endocrine cells; the kidneys secrete erythropoietin and renin, so no choice lacks significant endocrine cells
+111018|rm||Prokaryotes have several features no eukaryote has (nucleoid, peptidoglycan wall, bacterial flagellum), so there is no only one
+111026|a|CELLULAR RESPIRATION AND FERMENTATION|Metabolism is not a second process beside respiration (respiration is part of it); the two ways of releasing usable energy are respiration and fermentation
+111028|q|["Which of the 5 systems","Which of the systems"]|The human body is not divided into 5 systems (the usual count is 11)
+111036|doubt||Measured raptor acuity is about 2 to 3 times human; popular sources say 4 to 8, so 8 is at the top of the loose range
+111076|q|["resistant to compression and twisting","resistant to compression"]|Hydroxyapatite resists compression but is brittle and breaks under twisting
+111087|rm||Two right choices: a sliding (gliding, plane) joint is a synovial joint as well as a condylar joint
+111100|q|["flow of solvent in facilitated diffusion","flow of solute in facilitated diffusion"]|Facilitated diffusion moves solute, not solvent
+111116|q|["passage of the neuron to the receptor","passage of the signal from the neuron to the receptor"]|A neuron does not pass to the receptor; the signal does
+111139|doubt||Skeletal (chain) isomers are a real kind of isomer, a subtype of structural isomers, so no choice is strictly not a kind
+111170|q|["two pyrimidine bases","two pyrimidine bases found in DNA"]|There are three pyrimidines (cytosine, thymine, uracil); two only in DNA
+111213|doubt||Chloroplasts (W) absorb light energy as parts of the leaf just as well as chlorophyll (Z), which is a pigment
+111235|q|["what was the color he found to be recessive","what was the flower color he found to be recessive"]|Several colors were recessive (white flowers, green seeds, yellow pods)
+111241|q|["name of the diagram that is designed","name of the cross that is designed"]|A testcross is a cross, not a diagram
+111266|q|["found in deoxyribose, but not in ribose","found in DNA, but not in RNA"]|Deoxyribose and ribose are sugars and contain no nitrogenous base
+111671|q|["his current Elaine","his current wife Elaine"]|A word is missing
+112000|doubt||Secretin also is released by the small intestine and inhibits stomach acid secretion and motility, besides the keyed cholecystokinin
+112086|q|["project into the cupula, a gelatinous material","project into a gelatinous material"]|The cupula is in the semicircular canals; the utricle and saccule have an otolithic membrane
+112186|q|["the last freshwater dolphin, last spotted","the freshwater dolphin, last spotted"]|The baiji is not the last freshwater dolphin (Amazon and Ganges river dolphins still live)
+112193|doubt||The brain receives about 15 percent of cardiac output; the 20 percent figure is its share of oxygen use, though popular sources say 20 percent of blood
+112206|q|["Acadia nuts","Acacia nuts"]|The tannin source is acacia; Acadia is a place
+112221|q|["resembles this creature, known","is a creature known"]|No creature is given, so this creature refers to nothing
+112234|q|["who sort of helped discover","who are credited with discovering"]|Watson and Crick did not sort of help; the wording points to Franklin and Wilkins instead
+112240|doubt||Lamprey chromosome numbers differ by species (sea lamprey has 2n of about 168), so there is no single count of 174
+112242|q|["to not separate","to separate"]|The double negative says the opposite of what is meant
+112244|q|["view dense chromosomes","view the most condensed chromosomes"]|Condensed chromosomes are visible in prophase, metaphase and anaphase alike
+112247|doubt||Current estimates are about 30 to 37 trillion human cells; 10 trillion is an old figure and the newer one should be accepted
+112254|q|["NADH+ + H+","NADH + H+"]|The reduced carrier is NADH, not NADH+
+112263|doubt||The large vessel carrying blood from the heart to the body's tissues is the aorta, which the key (artery) does not list
+112275|a|PLASMODIUM|Several Plasmodium species cause human malaria (vivax, ovale, malariae, knowlesi), not only falciparum
+112420|q|["is facilitated by the enzyme maltase","is broken down by the enzyme maltase"]|Maltase hydrolyzes maltose; it does not carry out its synthesis
+112655|q|["casual relationship","causal relationship"]|Koch's postulates establish a causal relationship, not a casual one
+112740|q|["binding to a different active site than the substrate","binding to a different site than the substrate"]|A noncompetitive inhibitor binds a site other than the active site
+112746|q|["after which many cells stop the cell cycle","at which many cells stop the cell cycle"]|Cells that pass the restriction point go on with the cycle; those that stop at it enter G0
+112876|doubt||Ammonification (organic N to ammonium) leaves nitrogen at oxidation state -3, so it is neither reducing nor oxidizing
+112912|a|topoisomerase, DNA helicase, DNA primase, DNA ligase (2, 3, 1, 4)|In the listed order primase=1, topoisomerase=2, helicase=3, ligase=4, so the numbers are 2, 3, 1, 4 and not 2, 3, 4, 1
+113138|rm||Two right choices: willow seeds (tufted with cottony hairs) are wind-dispersed, as are maple samaras
+113150|q|["secretion of plasma cells by B cells","production of plasma cells by B cells"]|B cells differentiate into plasma cells; they do not secrete cells
+113200|rm||Two right choices: true jellyfish are Scyphozoa, so the box jellyfish (Cubozoa) is not one either
+113257|doubt||The liver stores carbohydrate as glycogen, but it also stores energy (choice W) and some fat, so more than one choice can be defended
+113293|q|["where males survive long enough to fertilize eggs","and in some species males survive only long enough to fertilize eggs"]|Parthenogenesis is reproduction without fertilization, so choice Y as worded is also false
+113317|q|["produces alpha and beta cells","contains alpha and beta cells"]|Islets are made of alpha and beta cells; they do not produce them
+113320|q|["Before which phase of meiosis","During which phase of meiosis"]|Crossing over happens during prophase I, not before it
+113343|q|["Acetylation aids translation.","Acetylation aids transcription."]|Histone acetylation promotes transcription, not translation, so as worded no choice is true
+113360|q|["Angiotensin","Angiotensinogen"]|Renin cleaves the plasma protein angiotensinogen
+113542|q|["hydrocarbons","carbohydrates"]|Living things do not mostly feed on hydrocarbons
+113612|doubt||A nuclear pore complex is built of hundreds of protein copies (about 30 kinds); eight is its symmetry, not the number of proteins
+113631|q|["an inflammation of the thyroid gland","an enlargement of the thyroid gland"]|A goiter is an enlargement of the thyroid, not an inflammation
+113644|a|II and III|Embryonic stem cell cloning uses stem cells by definition, as does therapeutic cloning; only reproductive cloning does not
+113662|q|["on the legs of geckos","on the feet of geckos"]|Gecko setae are on the toe pads of the feet
+113737|rm||Two right choices: copying errors arise in DNA replication ahead of both mitosis and meiosis
+113764|rm||Perennial means living more than two years; it sets no lifespan, and the keyed 2 years is biennial
+113766|doubt||The lymphatic system is part of the immune system, not another name for it
+113776|a|1, 2 AND 4|Parabasalids have hydrogenosomes, not mitosomes, so statement 1 is also untrue
+113779|doubt||Abdominal swelling, milk production and labor pains are symptoms of pseudocyesis, and it has been reported in men, so statement 3 is arguably paired correctly
+113790|q|["yet received no credit","yet received far less credit"]|Wallace was credited: his paper was presented jointly with Darwin's work in 1858
+113805|a|1 AND 3|Statement 4 is true: most nephrons are cortical nephrons, which lie mainly in the cortex with short loops into the medulla
+114082|q|["releases what hormone","releases what neurotransmitter"]|Acetylcholine from nerve endings is a neurotransmitter, not a hormone
+114090|a|White fat|Bears hibernate on stores of white adipose tissue; they do not rely on brown fat
+114268|q|["how many people contain at least one copy","what percentage of people contain at least one copy"]|100 alleles are only 50 people; the keyed 64 is a percentage
+114277|rm||Two right choices: Y is also true, since immobile iron stays in older leaves and the younger ones yellow first
+114294|doubt||C3 and CAM plants also carry out cyclic electron flow; C4 bundle-sheath cells only rely on it more
+114296|doubt||Achondroplasia is dominant but not lethal in heterozygotes (only homozygotes die), unlike the usual lethal dominant example, Huntington's
+114497|q|["last stage of mitosis","last stage of cell division"]|Cytokinesis is not a stage of mitosis; telophase is the last one
+114800|q|["that encovers seeds","that cover parts of the embryo in seeds"]|The coleoptile and coleorhiza sheathe the embryonic shoot and root, not the seed
+114810|rm||No right choice: most arthropods are insects and crustaceans, which do not come from the chelicerate lineage
+114822|rm||Two right choices: iodine deficiency causes cognitive impairment (W) as well as goiter (X)
+114889|a|Amphibians and reptiles|Herpetology covers both amphibians and reptiles
+114977|doubt||FISH is also done on RNA (RNA FISH), so it is not performed only on DNA
+115079|doubt||Signals through a neuron also pass along the dendrites and soma, not only the axon
+115118|doubt||The pharynx secretes digestive enzymes before food reaches the gizzard, so statement 2 is probably false, though mechanical grinding starts in the gizzard
+115130|doubt||Statement 4 is generally true (most synapses in the brain are excitatory), but the key leaves it out
+115159|rm||Bacteria and archaea are in the same typical size range, so X and Y cannot be told apart
+115161|a|Z|Two organisms in different kingdoms or phyla are also in different families, so different families is always the most likely; both non-extremophiles are probably bacteria
+115168|doubt||Zinc deficiency has serious effects, so it is hard to say it would matter least
+115169|q|["leads to browning","leads to yellowing"]|Magnesium deficiency causes chlorosis, which is yellowing
+115178|doubt||Water's rise in xylem is chiefly explained by cohesion-tension, which the key does not accept
+115182|doubt||Euglena grows over a pH range as wide as or wider than E. coli, and the question's highest pH range is unclear
+115184|a|5.6|Acid rain is usually defined as rain with a pH below 5.6, the pH of clean rain
+115186|q|["Which isomer is prevalent","Which isomer of amino acids is prevalent"]|The body uses L amino acids but D sugars, so the question must say of what
+115188|rm||Methyl and hydroxyl do bond (methanol), so the keyed pair is wrong, while carboxyl and hydroxide do not form a bond
+115191|q|["DNA nucleosides","DNA nucleotides"]|Nucleosides have no phosphate, which made choice X a second incorrect pairing
+115195|doubt||Each ester linkage already contains a carbonyl, so a count of 6 is also defensible
+115200|doubt||Being used to produce fat (Z) is not a real difference between glycogen and starch either
+115202|q|["to a triglyceride","to glycerol in a triglyceride"]|The ester bond joins a fatty acid to glycerol
+115216|rm||Two right choices: epidermal cells contain keratins and are epithelial cells
+115220|q|["basal cilium","basal body"]|There is no basal cilium; the 9+0 arrangement is that of the basal body
+115260|q|["the first to disprove the theory of spontaneous regeneration","the one to finally disprove the theory of spontaneous generation"]|The theory is spontaneous generation, and Redi disproved it before Pasteur
+115289|q|["How many chromosomes are in","How many pairs of chromosomes are in"]|A fruit fly has 8 chromosomes, in 4 pairs
+115290|q|["led him to discover what type of chromosomes?","showed that the gene for white eyes lies on what type of chromosome?"]|Sex chromosomes were found before Morgan; his flies showed sex linkage
+115308|doubt||Parasites are just as commonly divided into ectoparasites and endoparasites
+115359|doubt||Plasma cells (W) also do not come directly from red marrow (they form from B cells in lymphoid tissue), while T cell precursors do come from it; W fits at least as well as the keyed Y
+115366|doubt||Number of body cavities depends on the convention: 2 main cavities (dorsal, ventral) or 5 and more subdivisions; the question does not say which
+115381|doubt||Influenza A also appears every winter (usually more than B), so keying only Influenza B is at least doubtful
+115544|rm||Two right choices: coenocytic (X) and nonseptate (Z) fungi both lack septa
+115608|q|["Researchers studying autism believe that a potentially harmful ingredient in childhood vaccines could impart child brain function and contribute to autism.", "Some people have claimed that a potentially harmful ingredient in childhood vaccines could impair child brain function and contribute to autism, though research has found no such link."]|Research does not support a vaccine-autism link; thimerosal does not cause autism
+115673|q|["name of the enzyme that then transfers", "name of the protein that then transfers"]|Ferredoxin is an iron-sulfur electron carrier, not an enzyme
+115678|q|["Currently, golden-colored rice, a genetically modified type, is being implemented around the world in", "Golden-colored rice, a genetically modified type, was developed for"]|Golden rice has not been rolled out around the world
+115706|q|["echinoderms, and most chordates", "echinoderms, and mammals"]|Most chordate species (fish, reptiles, birds) have meroblastic cleavage
+115757|q|["Thermophilic archaea", "a thermophilic bacterium"]|Taq polymerase comes from Thermus aquaticus, a bacterium
+115759|q|["only 110 species", "only about 200 species"]|About 200 velvet worm species are now described
+115883|doubt||Testosterone is not the only answer: estradiol and progesterone also inhibit GnRH release
+115940|q|["to both cytotoxic T cells and helper T cells", "to helper T cells"]|Class II MHC presents to CD4 helper T cells, not to cytotoxic T cells
+115967|q|["hypothetical signaling molecule for flowering which is still unidentified after 70 years", "signaling molecule for flowering which was hypothetical and unidentified for about 70 years"]|Florigen was identified as the FT protein in 2007
+116008|q|["five carbon atoms", "four carbon atoms and one oxygen atom"]|A furanose ring has four carbons and one oxygen
+116040|rm||Two right choices: lytic phage (X) is a standard synonym for virulent phage (Z)
+116046|q|["bone respiration", "bone resorption"]|Calcitonin inhibits bone resorption
+116058|q|["is made from cellulose with", "is like cellulose with"]|Chitin is not made from cellulose; it is a polymer of N-acetylglucosamine
+116068|q|["In each centriole, two of which make up a centrosome, each outer doublet", "In each eukaryotic cilium or flagellum, each outer doublet"]|Centrioles have microtubule triplets and no dynein arms; the doublets with dyneins are in cilia and flagella
+116083|q|["What two organelles", "What two structures"]|The cell wall is not an organelle
+116328|rm||Two false choices: X (reactions with ATP do not proceed spontaneously) is as incorrect as Z
+116413|q|["infectious diseases", "diseases"]|Melanoma is not an infectious disease
+116417|doubt||Choice X is arguably true: the ribosome holds three codons at its A, P and E sites
+116627|a|W|The nuclear envelope breaks down and the spindle forms in prophase I; by metaphase I the pairs are already lined up on the spindle
+116908|doubt||Gibberellins (2) are also made in shoot and root tips (apical regions), so leaving them out of the key is at least doubtful
+116919|q|["and is only present in humans as IFN-α, IFN-β, and IFN-ω", "and includes IFN-α, IFN-β, and IFN-ω in humans"]|Humans also have other type I interferons (IFN-ε and IFN-κ)
+116931|a|X|ADH acts directly on the collecting ducts to reabsorb water; the smaller urine volume is a result of that
+117027|q|["leads to death in the early teens", "leads to an early death"]|People with Duchenne muscular dystrophy usually live into their twenties or longer
+117113|q|["The two types of cells that make up the retina", "The two types of photoreceptor cells in the retina"]|The retina also has bipolar, ganglion, horizontal and amacrine cells
+117137|doubt||Inversions (Y) as well as translocations (Z) keep the genes balanced, move them to new surroundings and can upset gamete formation
+117181|q|["This photograph of Robert Wadlow of Alton, Illinois, taken on his 21^(st) birthday, shows him at home with some other friends and family. He stands at 8 ft. 11 in. tall.", "Robert Wadlow of Alton, Illinois, reached a height of 8 ft. 11 in."]|No photograph is attached, and he was not yet 8 ft 11 in at his 21st birthday (he reached it at 22, shortly before his death)
+117347|a|W|The name for the formula H2O is water; choice Z only repeats the formula and names nothing
+117422|doubt||Liquid water below freezing also evaporates (and ice sublimes), so excluding statement 3 is doubtful
+117429|doubt||Cotton (W) is not a colloid either, so two choices fit
+125174|doubt||Capillary action (Z) lifts water less than a meter in xylem, less than root pressure can, so the keyed root pressure is doubtful
+125320|doubt||Many vitamins are found in green and yellow vegetables, liver and fruits (folate as well as vitamin A), so the clues do not single one out
+125384|q|["In the citric acid cycle, pyruvate is converted into what compound?", "Before entering the citric acid cycle, pyruvate is converted into what compound?"]|Pyruvate is turned into acetyl CoA before the cycle, not in it
+125428|q|["composed of only two fatty acids", "lipids with only two fatty acids"]|A phospholipid is not made of fatty acids only; it also has glycerol and a phosphate group
+125549|q|["gastric problems, nervous disorders, and significant liver damage", "gastric problems and nervous disorders"]|Niacin deficiency does not cause significant liver damage; a large excess does
+97608|q|["O2(g) 2 NO2(g)", "O2(g) → 2 NO2(g)"]|The reaction arrow is missing
+97623|q|["They rearrange in the Wolff reaction", "They rearrange in the Curtius reaction"]|The Wolff rearrangement is of diazoketones; azides (acyl azides) undergo the Curtius rearrangement
+97644|q|["3) ΔG is positive; 4) ΔG is negative", "3) ΔG° is positive; 4) ΔG° is negative"]|At equilibrium ΔG is zero; only the standard ΔG° is positive
+97730|q|["alpha-hydroxy ketones","beta-hydroxy ketones"]|The aldol reaction gives beta-hydroxy carbonyl compounds; alpha-hydroxy ketones (and their dehydration) are wrong.
+97805|q|["-1000 kJ and the change in internal energy is -1020 kJ","-1020 kJ and the change in internal energy is -1000 kJ"]|delta H - delta U = delta n RT. As written it is +20 kJ, so gas is produced and the key Y is false; the two values are swapped.
+97907|q|["Cyclopropylidium cation","Cyclopropenyl cation"]|Cyclopropylidium is not the name of the aromatic cation meant (the key accepts cyclopropenyl cation).
+97907|doubt||Phenyl-1,3-dication removes two sigma hydrides and keeps 6 pi electrons, so it can also be called aromatic; key counts only statement 2.
+97949|q|["water-gas shift reaction","water-gas reaction"]|The water-gas shift makes CO2 and H2; Fischer-Tropsch uses the CO and H2 from the water-gas reaction (syngas).
+98826|q|["in the same orbitals","in orbitals of the same energy"]|Two electrons in one orbital must have opposite spins; Hund's rule is about degenerate orbitals.
+98827|rm||By radius, anions such as S^2- (16 protons, 16 neutrons) are far larger than Ca^2+, and "largest" has no other clear meaning here.
+98831|doubt||Groups 11 and 13 to 18 also have filled d subshells, not only group 12.
+98857|doubt||Q alone cannot show equilibrium; it must be compared with K, so W (Ka and Q) has as good a claim as the keyed Y.
+98874|q|["reasonable and safe substitute","reasonable substitute"]|Cadmium is toxic and carcinogenic, so calling it a safe substitute is false.
+98902|rm||Cis and trans dichloroethene differ in enthalpy, entropy and boiling point, so X, Y and Z are all right.
+98928|q|["XeF3","XeO3"]|XeF3 is not trigonal pyramidal either, giving two right choices; XeO3 is the trigonal pyramidal molecule.
+98943|doubt||Mg2C3 (a magnesium carbide) hydrolyses to propyne and MgC2 to ethyne, so the keyed "insufficient information" is doubtful against X.
+98964|q|["Fatty acids have three carbon chains","Triglycerides have three fatty acid chains"]|Fatty acids do not have three chains attached to glycerol; triglycerides have three fatty acid chains.
+98968|doubt||By measured non-ideality (van der Waals constants, virial coefficient, boiling point) SF6 deviates more than HCl, which would give 1, 2, 3, 4.
+98998|q|["S orbital overlap has what shape?","What shape is an s orbital?"]|The overlap of two s orbitals is a sigma bond and is not spherical.
+99003|q|["a cyclic molecule with 6 carbons","the saturated cyclic hydrocarbon with 6 carbons"]|Benzene, cyclohexene and others are also cyclic 6-carbon molecules.
+99021|q|["vapor pressure","vapor pressure lowering"]|Vapor pressure itself is not a colligative property (its lowering is), so W was also right.
+99033|doubt||White gold is made with various metals (nickel, palladium, silver, zinc), so no single pair is determined.
+99097|doubt||Acetone's longest-wavelength n to pi* absorption peaks near 270-280 nm, not 335 nm (the key 3.7 eV follows the stated figure).
+99111|doubt||The given data are wrong: standard enthalpies of formation are -92.3 (HCl) and -314.4 (NH4Cl) kJ/mol, giving -176 kJ, not the -286 that follows from the stated values.
+99167|q|["A lead chromate solution is typically what color?","Solid lead chromate is typically what color?"]|Lead chromate is essentially insoluble in water; the yellow is the solid.
+99194|q|["a NH3 ion","an NH3 molecule"]|NH3 is a neutral molecule, not an ion.
+99258|doubt||Xenon in a discharge tube glows blue or lavender; white light is what high-pressure arc and flash lamps give.
+100557|q|["amount on one material in a certain of another material","amount of one material in a certain amount of another material"]|The sentence is garbled and missing a word.
+100790|q|["Two molecules of sodium would form","Many sodium atoms together would form"]|Sodium has no molecules that bond metallically; two sodium atoms alone (Na2) are held by a covalent bond.
+100792|q|["sum of the pressures of all of the other gases","sum of the partial pressures of all of the gases"]|Total pressure is the sum of the partial pressures of all the gases, not of the "other" gases.
+100794|rm||"Two types of artificial radiation" has no defined answer, and the keyed positron emission and electron capture also occur naturally.
+100811|doubt||Systematic inorganic nomenclature was first devised by Guyton de Morveau, Lavoisier and colleagues (1787), before IUPAC existed.
+100974|q|["discovered oxygen and","named oxygen and discovered"]|Priestley and Scheele discovered oxygen; Lavoisier named and explained it
+101048|doubt||the first hydrogen bomb (Ivy Mike, 1952) burned liquid deuterium with no lithium; lithium deuteride came in later devices
+101051|doubt||"main ingredient" element of mustard gas is ambiguous: chlorine leads by mass but the agent is named sulfur mustard and sulfur is a natural answer
+101055|q|["such as Neptunium","such as Americium"]|Neptunium was found by McMillan and Abelson; Ghiorso co-discovered americium with Seaborg
+101073|q|["Sacrulose","Sucralose"]|the compound's name is sucralose
+101153|q|["NaCl molecule","NaCl crystal"]|sodium chloride is an ionic lattice, not a molecule
+101510|doubt||choice Z (BHT) is an antioxidant solid and not a solvent, so it also would not be used to promote SN2
+101513|q|["are equations of state","are state functions"]|enthalpy, G, U and A are state functions, not equations of state
+101542|doubt||tabulated entropies make Al(s) to Al3+(aq) negative (Al3+(aq) is about -320 J/(mol K)); key II only rests on the naive solid-to-ions rule
+101629|q|["Ni(N0_2)2","Ni(NO_2)2"]|zero typed for the letter O in the formula
+101639|a|Albert Ghiorso|Ghiorso co-discovered 12 elements (95 to 106), more than Seaborg's 10
+101742|a|X|plutonium is made mainly in thermal reactors (graphite or heavy water moderated), not fast reactors
+101921|rm||noble gases are nonmetals found in no organic compounds, while selenium occurs in selenocysteine
+101946|doubt||the chloralkali process equally fits the question (Castner-Kellner is only its mercury-cell form) and is not accepted
+101959|doubt||household vinegar has pH about 2.4, which rounds to 2; sources quote 2 to 3
+102204|q|["all 2 of the following","all of the following"]|only set III is possible, not two
+102254|doubt||histidine (choice Y) has an aromatic imidazole ring, so it is also an aromatic amino acid
+102383|q|["total kinetic energy","average kinetic energy"]|total kinetic energy also depends on the amount of gas; only the average depends on temperature alone
+104793|q|["three choices is not true","three choices are not true"]|two choices (2 and 3) are false, as the key says; the singular asks for only one
+104794|doubt||London dispersion forces act between all particles, including the acetate ions in the lattice, so the key 1, 2 probably should include 3
+104796|q|["manganese and zinc","magnesium and zinc"]|manganese does not have a hexagonal close-packed structure (alpha manganese is a complex cubic lattice)
+104807|doubt||statement 3 is also false as written (a volatile solute such as ethanol lowers water's boiling point), so the key "2 only" holds only if a nonvolatile solute is assumed
+104810|q|["logical choice for a buffer","logical choice for an indicator"]|phenolphthalein is an indicator, not a buffer
+104832|q|["what type of constant is useful to note","what quantity is useful to note"]|the reaction quotient is not a constant
+104853|a|55.5 molal|1000 g / 18.015 g/mol = 55.51 mol per kg of water; 55.6 comes from rounding the molar mass to 18.0
+104866|q|["acetone and water","acetone and chloroform"]|acetone and water actually deviate positively from Raoult's law; acetone and chloroform is the pair that deviates negatively
+104892|doubt||the base that accepts a proton is OH-, whose conjugate acid is water; Li+ is called the conjugate acid only in a loose classroom usage
+104941|a|CHILE SALTPETER|saltpeter alone means potassium nitrate; sodium nitrate is Chile saltpeter (soda niter), and the accepts KNO3 and potassium nitrate are a different compound
+104942|a|WATER|sodium tetraborate is loosely bonded to ten water molecules; "decahydrate" names the hydrate, not what it is bonded to
+104957|doubt||the usual etymology is from the German word Wismut (Wismuth); "weisse Masse" is only a proposed origin of that word, so Wismut should at least be accepted
+104963|q|["diethyl ether?","diethyl ether, in millipascal seconds, at 20 degrees Celsius?"]|no unit or temperature is given; the key is the value in mPa s at 20 C
+104964|q|["benzene?","benzene, in millipascal seconds, at 20 degrees Celsius?"]|no unit or temperature is given; the key is the value in mPa s at 20 C
+104979|q|["342 g/mol^-1","342 g/mol"]|wrong unit: g/mol^-1 means grams times moles
+104980|q|["Water Sodium Hydroxide","Water → Sodium Hydroxide"]|the reaction arrow is missing
+104980|a|2Na + 2H2O → 2NaOH + H2|the reaction arrow is missing from the key
+104981|doubt||P = dhg gives the pressure of a fluid column; the pressure of a gas is usually found by P = nRT/V (or F/A), which the key rejects
+104986|doubt||2, 8, 8, 18, 18, 32, 32 are the lengths of the periods, not what the shells hold (shell 3 holds 18; the capacities are 2n^2)
+104715|q|["that solubility varies","that the solubility of a gas varies"]|Henry's law is about gases; solubility in general does not vary in proportion to pressure
+104995|q|["AG","Ag"]|the symbol for silver is Ag
+104998|q|["Convert kilograms to grams","Convert 1 kilogram to grams"]|the amount to convert is missing
+104999|q|["Convert miles to Kilometers","Convert 1 mile to Kilometers"]|the amount to convert is missing
+106776|q|["replaced with an amide group","replaced with an amino group"]|replacing -OH by -NH2 (an amino group) gives the amide; an amide group in its place would not give benzamide
+106879|q|["is proportional to the square roots","is inversely proportional to the square roots"]|Graham's law: effusion rate is inversely proportional to the square root of molar mass
+106914|doubt||a compound with two hydroxyl groups is also called a dialcohol (diol), so W is arguably right as well as Z glycol
+106927|doubt||water is normally ranked the most polar of these (solvent polarity, dielectric constant); acetone is highest only by dipole moment (2.9 D against 1.85 D)
+106982|doubt||the question asks the work done by the expanding gas, which is +60.6 J; the key's -60.6 J is the work done on the gas (w = -P dV)
+106990|q|["when k, the rate constant is plotted","when ln k, where k is the rate constant, is plotted"]|Arrhenius behavior gives a straight line for ln k against 1/T, not for k
+106998|a|X|NH3 is also a Bronsted base (it accepts protons); of the choices only CO is a base in the Lewis sense alone (BF3 is a Lewis acid, H2O is also a Bronsted base and acid)
+107179|q|["gaseous acetylene, C2H2?","gaseous acetylene, C2H2, treated as a linear ideal gas with no vibration?"]|the measured Cp of acetylene is about 44 J/(mol K); the key (7/2)R holds only if vibration is ignored
+107238|rm||with dH = -514 kJ for the reaction as written, X (more CO2) and Y (smaller K) are both right; with the true positive dH, W and Z would both be right
+107241|q|["A + B C is rate","A + B → C is rate"]|the reaction arrow is missing
+107264|q|["outside surface of their aircraft","outside surface of their spacecraft"]|the orange glow was seen on the Space Shuttle in orbit, not on an aircraft
+107390|q|["which is the first element to experience significant sigma-pi mixing in its diatomic form making it paramagnetic with a bond order of two,","which in its diatomic form is paramagnetic with a bond order of two,"]|sigma-pi (s-p) mixing is significant in B2, C2 and N2, not O2, and is not why O2 is paramagnetic
+107403|q|["at a pressure of one bar is compressed to","is compressed at a constant pressure of one bar to"]|the work depends on the path; 300 J needs a constant pressure of one bar (a reversible isothermal compression would take about 458 J)
+107607|q|["Also known as 2,4-dichlorophenoxacetic acid","Containing 2,4-dichlorophenoxyacetic acid"]|Agent Orange is not 2,4-D; it is a mixture of 2,4-D and 2,4,5-T
+107613|q|["sequenced hemoglobin","studied sickle-cell hemoglobin"]|Pauling did not sequence hemoglobin
+107760|q|["is inversely proportional to which of the following?","is inversely proportional to the square root of which of the following?"]|rms speed goes as 1 over the square root of molar mass
+107843|q|["chloride dehydrate","chloride dihydrate"]|dehydrate means to remove water; the compound is the dihydrate
+110424|a|STEREOISOMERS|Same formula and same connectivity but different spatial arrangement is the definition of stereoisomers; geometric isomers are only one kind (enantiomers also fit).
+110681|doubt||Statement 3 seems false: the lanthanide contraction explains why 4d and 5d radii are alike, not why d-block radii decrease across a series; statement 2 is also debatable.
+110716|doubt||Besides Y, W (ferrofluids must contain Fe3O4) and X (particles form inverted micelles around the detergent) also look false.
+110741|a|1, 2, and 3|Second step is 2NO + O2 → 2NO2, nitrogen goes from +2 to +4, so statement 3 is true too.
+110762|q|["the partial pressure of the pure component times the fugacity coefficient","the partial pressure of the component times the fugacity coefficient"]|Extended Raoult's law is y φ P = x γ Psat; the left side is the component's partial pressure in the mixture, not that of the pure component.
+110801|q|["molecular mass of oxygen is 16 amu","atomic mass of oxygen is 16 amu"]|The molecular mass of O2 is 32; 16 is the atomic mass.
+110801|q|["SO2^+ O2","SO2 + O2"]|Garbled equation: the plus sign became a charge on SO2.
+111344|q|["What is the common name for","Which of the following contains"]|Agent Orange is not the common name of 2,4-D; it is a mixture containing 2,4-D and 2,4,5-T.
+111372|doubt||The usual US activity series puts lithium at the top as most easily oxidized; others put potassium, or cesium, so the key and its accepts may need lithium.
+111538|q|["oxidation reactions?","oxidation-reduction reactions?"]|Broken question: the key, redox reactions, needs oxidation-reduction.
+111570|a|IT HAS LESS THAN 0.5% SULFUR (LOW SULFUR)|Sweet crude is defined as under about 0.5% sulfur, not 1% or less.
+111619|q|["Unfolded Protein Folded Protein","Unfolded Protein → Folded Protein"]|The reaction arrow is missing.
+111619|doubt||Statement II is not strictly required: a negative ΔG under cellular concentrations does not fix the equilibrium ratio, which depends on ΔG°.
+111644|q|["2KClO3(s) 2KCl(s)","2KClO3(s) → 2KCl(s)"]|The reaction arrow is missing.
+111656|q|["CO_((g)) H_(2(g))","CO_((g)) → H_(2(g))"]|Choice W lacks its reaction arrow.
+111656|q|["CaCO_(3(s)) CaO_((s))","CaCO_(3(s)) → CaO_((s))"]|Choice X lacks its reaction arrow.
+111656|q|["NH_((g)) NH_(3(aq))","NH_(3(g)) → NH_(3(aq))"]|Choice Y lacks the subscript 3 and the reaction arrow.
+111656|q|["C8H_(18(l)) C8H_(18(s))","C8H_(18(l)) → C8H_(18(s))"]|Choice Z lacks its reaction arrow.
+111675|q|["K_(sp) of the Ag^(+)ions","K_(sp) of AgCl"]|A solubility product belongs to the salt, not to the silver ion.
+111709|doubt||The given ΔH is wrong for the equation: 2H2 + 2Cl2 → 4HCl has ΔH about -369 kJ (-92.3 kJ is per mole of HCl), so choice Z's 23.1 kJ is also off.
+111894|a|4|N2 has four valence antibonding orbitals (sigma*2s, two pi*2p, sigma*2p), five counting sigma*1s; 1 is only the number of occupied valence antibonding orbitals.
+114347|q|["in the universe that cannot exist in solid form","that cannot be frozen solid at normal pressure"]|Helium does solidify under about 25 atm, so it can exist as a solid.
+114505|rm||W (homogeneous mixture) and Z (homogeneous solution) mean the same thing, so both are right.
+114506|rm||Y and Z are both true: nonmetals bond with polyatomic ions and with other nonmetals.
+114693|q|["the number of moles supplied","the number of moles of electrons supplied"]|Product is proportional to the moles of electrons; "moles supplied" leaves out of what.
+114700|doubt||Key X stops at sulfur dioxide; W (forms sulfur trioxide, which gives the sulfuric acid of acid rain) is the better explanation.
+114759|doubt||III (copper chloride emits green) is usually taken as true (green or blue-green), but the key leaves it out.
+114770|doubt||Ethanol's enthalpy of vaporization is about 38.6 kJ/mol, not the 80 kJ/mol stated (the key 227.4 follows the stated figure).
+114796|doubt||III (gas dominates the majority of the phase diagram) depends on the range plotted and is not a real property; IV ignores the supercritical region.
+114829|a|10^(-2/5)|3.4 = 3.8 + log(base/acid), so the ratio is 10^-0.4. The key's main text 1/(10^2/5) reads as 1/20.
+114929|doubt||One mole of an ideal gas at 760 mm Hg and 273 K fills 22.4 L, not 11.2 L, so the "ideal gas constant" 0.041 is half the real one (and no units are asked for: 31 in mm Hg).
+114934|doubt||Per mole ethyl chloride (24.7 kJ/mol) is lower than ethyl ether (26.5 kJ/mol); ether is lowest only per gram.
+115120|a|1, 2, and 3|Statement 4 is false: aluminum is more polarizable than germanium (about 8 against 6 cubic angstroms).
+115336|doubt||The count of naturally occurring elements is given variously as 90, 92 or 94.
+115404|q|["occupy?","occupy at STP?"]|The molar volume is 22.4 L only at standard temperature and pressure.
+115435|q|["one releases an alcohol","one releases a hydroxyl group"]|What is lost is OH, not an alcohol.
+115436|rm||All four react with hydrochloric acid: sodium acetate gives acetic acid and NaCl.
+115751|q|["in excess of 900 degrees C","in excess of 400 degrees C"]|The Haber process runs at about 400 to 500 degrees C.
+115794|q|["developed the first process for the manufacturing","improved the process for the manufacturing"]|Gay-Lussac did not develop the first sulfuric acid process; he improved the lead chamber process with his tower.
+115795|q|["created in the 1800s","created in the 1900s"]|The plum-pudding model dates from 1904.
+115803|q|[", and is stated in grams",""]|An average atomic mass is in atomic mass units, not grams.
+115822|q|["in 1641","in 1643"]|Torricelli made the barometer in 1643.
+115826|doubt||The ideal gas law is at least as right as Boyle's law and should be accepted.
+117322|doubt||The question asks what types of groups the elements after oganesson would fall in within period 8 (superactinides / g-block); "Islands of Stability" are not groups of the periodic table.
+117327|q|["Position production","Positron production"]|The choice misspells positron as "position", which is a different word.
+117331|doubt||Alpha decay and spontaneous fission both change A and Z, and the wording "a two nuclide" points to fission (Z) rather than the keyed alpha decay (W).
+100670|q|["turn of the 19^(th) century","turn of the 20^(th) century"]|The War of the Currents was in the late 1880s and 1890s; the turn of the 19th century is around 1800.
+100713|q|["turn of the 19th century","turn of the 20th century"]|The War of the Currents was in the late 1880s and 1890s; the turn of the 19th century is around 1800.
+99591|rm||"Outputs the most energy" gives no measure (per unit mass, or total for which use or country); coal is not the answer for total consumption or per kilogram, and "Surface Oil" overlaps Petroleum.
+101137|doubt||Both tokamaks and stellarators confine plasma with a helical magnetic field, so stellarator should also be right.
+101147|q|["The growth rate is extremely short","The growth cycle is extremely short"]|A growth rate cannot be short; the meaning is that algae have a very short growth cycle.
+101149|q|["added what other part","improved what part"]|Edison's bulb already had a filament; Latimer patented a better way of making carbon filaments and did not add one.
+101465|doubt||7% is the US share of 2009 coal production, but no country is named; worldwide lignite was about 12 to 13% (choice X).
+102575|doubt||A derrick is the open tower over the well, not a building; the small building on the rig floor that holds tools is the doghouse.
+102588|q|["produces the most lignite, produces the most natural gas","produces the most natural gas"]|Out of date: North Dakota now mines more lignite than Texas.
+102643|q|["earthquake damage","earthquake and tsunami damage"]|The Fukushima accident was caused mainly by the tsunami flooding the backup power, not by earthquake damage to the reactors.
+102845|doubt||Butyl esters of fatty acids are also biodiesel (mono-alkyl esters), so leaving butyl out of the key is questionable.
+102956|q|["Of the 38 missions","Of the first 38 missions"]|Out of date: there have now been more than 38 missions to Mars.
+== SECOND
+49159|q|["What two Nobel laureates", "What two scientists"]
+49315|a|F-STOP
+49389|a|Z
+49516|drop|
+49843|drop|
+50239|q|["is proportional to a change in", "is equal to the change in"]
+50399|drop|
+50672|q|[", which are coherent due to their high-energy and fast pulses", ", which are coherent"]
+50803|q|["quantities that be zero", "quantities that must be zero"]
+50917|q|["hollow conducting spherical shell of radius a", "hollow conducting spherical shell of much larger radius a"]
+51088|rm|
+51094|q|["They show the path a positively charged particle would follow through the field", "They show the direction of the force on a positively charged particle in the field"]
+51148|q|["two resistors, A and B.", "two resistors, A and B, in series."]
+51159|q|[", which do not undergo oscillation", ""]
+51173|drop|
+51211|q|["what is the minimum sum of charges on the two particles?", "what is the minimum magnitude of the sum of the charges on the two particles?"]
+51462|drop|
+51529|q|["deionized water", "a different liquid"]
+51576|rm|
+51602|q|["highly cohesive radiation", "highly coherent radiation"]
+51727|drop|
+51748|drop|
+51774|drop|
+51787|a|2
+51880|rm|
+51934|q|["in seconds, what is the angular frequency", "in radians per second, what is the angular frequency"]
+51977|q|["Lyapunov unstable", "Lyapunov stable"]
+52073|q|["total internal refraction", "total internal reflection"]
+52145|q|["is added to the circuit", "are added in series to the circuit"]
+52223|q|["the Sun's solar wind", "the Sun's light"]
+52226|both|CRITICAL MASS
+52228|q|["Air resistance is maximized when", "Air resistance at a given speed is maximized when"]
+52331|drop|
+52374|q|["lightbulb B increases in brightness while lightbulb C’s brightness remains constant. When lightbulb B is disconnected from the circuit, A’s brightness increases while C’s brightness remains constant.", "lightbulb B increases in brightness while lightbulb C’s brightness decreases. When lightbulb B is disconnected from the circuit, A’s brightness increases while C’s brightness decreases."]
+52386|q|["A train begins at rest", "A plane begins at rest"]
+52481|both|PEROVSKITE
+52491|drop|
+52619|q|["highest nuclear binding energy", "highest nuclear binding energy per nucleon"]
+52637|q|["SI-derived base unit", "SI-derived unit"]
+52834|drop|
+52864|drop|
+52871|drop|
+52918|q|["four atoms that are known to be paramagnetic", "four elements that are known to be paramagnetic in bulk"]
+52992|q|["the magnetic flux through any circular loop of plasma remains constant", "the circulation of the toroidal magnetic field around any circle about the center axis remains constant"]
+53106|q|["relative velocity to the speaker", "relative velocity to the observer"]
+53226|q|["infinite energy photons at low wavelengths", "infinite energy at short wavelengths"]
+53342|drop|
+53483|drop|
+53701|drop|
+53736|drop|
+53763|q|["discovered a new type of particle in the nucleus called a hyperon, which is", "study a type of particle called a hyperon, one of which is"]
+53813|drop|
+53818|rm|
+53915|a|1, 2, AND 3
+53934|q|["below their lambda point", "below their critical temperature"]
+53993|q|["As quantum numbers approach infinity", "in the limit of weak fields and low speeds"]
+54025|q|["from the Earth’s surface", "from the Earth’s center"]
+54065|rm|
+54100|q|["solutions with trajectories", "solutions with periodic trajectories"]
+68180|q|["W) 1 micrometer", "W) 1 microradian"]
+68180|q|["X) 5 micrometers", "X) 5 microradians"]
+68180|q|["Y) 1 millimeter", "Y) 1 milliradian"]
+68180|q|["Z) 5 millimeters", "Z) 5 milliradians"]
+68210|drop|
+68522|q|["on a test charge located at", "on a test charge moving with the same velocity, located at"]
+68687|drop|
+68701|q|["in parallel to the circuits", "in parallel to the resistor of each circuit"]
+68705|q|["the distribution of conduction electrons", "the distribution of conduction electrons over energy states"]
+68706|a|1/7 SECOND
+68708|q|["top left corner at (2, 1)", "top right corner at (2, 1)"]
+68708|q|["the optical path length traveled by a light ray going from point A", "the least optical path length of any path going from point A"]
+68720|a|300 NEWTONS
+68732|drop|
+68748|q|["absolute difference in energy", "absolute difference in free energy"]
+68754|q|["pointing perpendicular to the line connecting the charges", "pointing parallel to the line connecting the charges"]
+68754|a|6 × 10^4 HERTZ
+68760|drop|
+68767|q|["in terms of R, what is the equivalent resistance", "in ohms, what is the equivalent resistance"]
+68774|q|["with energy 5 times the rest energy of the particle", "with energy equal to the rest energy of the particle"]
+68784|q|["Three springs connected in series", "Three identical springs connected in series"]
+68806|drop|
+69152|drop|
+69344|a|Z
+69428|drop|
+69797|drop|
+69954|q|["Y) hc, -W/(hc)", "Y) hc, -W"]
+73976|q|["3) W-Boson", "3) W⁻ Boson"]
+73991|drop|
+73994|q|["such as the one at SLAC", "such as the one at CERN"]
+74036|q|["is directly proportional to what?", "is directly proportional to the square root of what?"]
+74070|q|["What boson with a measured rest mass", "What gauge boson with a measured rest mass"]
+74071|drop|
+84620|q|["no vibrational nodes", "no vibrational modes"]
+84663|q|["The electric potential of two", "The electric potential energy of two"]
+84663|q|["what is the electrical potential of four", "what is the electrical potential energy of four"]
+84709|q|["on a uniformly charged spherical shell", "inside a uniformly charged spherical shell"]
+84720|drop|
+84777|a|1, 2, AND 3
+84857|q|["quantities which may be zero", "quantities which must be zero"]
+85003|q|["away from each other. If one uses", "away from each other with a point charge between them. If one uses"]
+85096|q|["an ideal, incompressible fluid", "an incompressible fluid"]
+85936|q|["all collisions are inelastic", "all collisions are perfectly inelastic"]
+86028|q|["starting at 30 N and lowering it", "starting at 30 N and linearly lowering it"]
+86035|q|["is brought to a height of 12 km", "is brought, at a constant temperature of 0 °C, to a height of 12 km"]
+86102|drop|
+86278|q|["absorbs a photon", "encounters a photon"]
+97266|q|["without diffracting within the glass", "without refracting out of the glass"]
+97507|q|["two spherical bubbles", "two equal spherical bubbles"]
+122520|drop|
+122999|drop|
+123042|drop|
+98284|q|["On which carbon of the sugar", "In DNA, on which carbon of the sugar"]
+98365|q|["in both plant and animal cells", "in animal cells"]
+98443|q|["What are these hair cells, which have", "What are the hair-like projections of these hair cells, which have"]
+98443|q|["a mechanically gated TRPA1 channel", "a mechanically gated channel"]
+98479|q|["in German means", "in German originally referred to the study of"]
+98523|q|["to move cells between membranes", "to bring whole cells into the cell"]
+98527|q|["into nitrates", "into ammonia"]
+98586|q|["structures oxygen to", "structures use oxygen to"]
+98370|a|PLASMA MEMBRANE
+98469|a|mRNA, tRNA, AND rRNA
+98413|drop|
+98299|drop|
+98326|both|ONE ERROR IN EVERY 10^7 BASES
+98332|drop|
+98384|drop|
+98397|drop|
+98544|drop|
+98590|both|DEHYDROGENASE
+101183|a|X
+101829|rm|
+100904|q|["What are the epithelial cells of the skin", "What are the cells of the skin"]
+101097|q|["surface of this membrane", "surface of the plasma membrane"]
+101129|q|["or the entire plant.", "or the entire plant. What is this process called?"]
+101162|q|["of what other disaccharide?", "of what disaccharide?"]
+101273|q|["Name the other three criteria", "Besides random mating and a large population, name the other three criteria"]
+101614|drop|
+101641|q|["between the inner ear and the atmosphere", "between the middle ear and the atmosphere"]
+101719|q|["directly above the sternum bone", "directly above the body of the sternum bone"]
+101833|q|["also the longest word in the English language", "whose full chemical name is often called the longest word in the English language"]
+101844|q|["the final nerves", "the final structures"]
+101850|q|["which develop and the endometrium", "which develop the endometrium"]
+101970|q|["inventing the theory of", "coining the terms"]
+102042|q|["a translocation of chromosome 21", "an extra copy of chromosome 21"]
+100741|drop|
+100743|drop|
+100758|q|["Pluripotent", "Multipotent"]
+101238|both|PUTRESCINE
+101283|q|["how many strands of daughter DNA will be identical to the parent", "how many daughter DNA molecules will be made up only of parent strands"]
+101304|drop|
+101669|q|["between the maxilla and frontal bones", "between the maxilla and temporal bones"]
+102016|both|ARTIODACTYLA
+102050|rm|
+102076|drop|
+102096|q|["but is a β-ketothioester", "but has an added carboxyl group"]
+102131|q|["Which disease is", "Which blood clotting disorder is"]
+102236|q|["is located near the center, and is primarily", "is primarily"]
+102305|drop|
+102364|q|[", but help them clean their teeth at the same time", ""]
+102399|drop|
+102481|q|[", and can be used for propulsion", ""]
+102500|q|["E. Coli bacteria were only supplied with Uracil bases", "E. Coli extracts were only supplied with RNA made of Uracil bases"]
+102542|drop|
+102543|rm|
+102617|a|W
+102655|drop|
+102678|both|2, 3, AND 4
+102823|q|["proteases and nucleases", "proteases"]
+102868|drop|
+102869|q|["there are too few glucose receptors", "there are too few glucose transporters"]
+102936|q|["into siRNA for use", "into siRNA and miRNA for use"]
+102977|rm|
+103014|q|["must first be dehydrated into", "must first be converted into"]
+103087|q|["which detaches the repressor of a target gene", "which stimulates transcription of a target gene"]
+103212|q|["enzymes like HAT or HDAC", "enzymes like HAT"]
+103277|q|["networks of ciliated tubules called \"flame bulbs\"", "networks of tubules capped by ciliated \"flame bulbs\""]
+103368|q|["due to the detection of class I MHC molecules", "due to the absence of class I MHC molecules"]
+103399|q|["An entire strawberry is", "By the number of flowers and carpels that form it, an entire strawberry is"]
+103404|q|["separate carpal", "separate carpel"]
+103469|q|["\"glycol-\"", "\"glyco-\""]
+103516|q|["replaced his colleague Rosalind Franklin", "a colleague of Rosalind Franklin"]
+103530|q|["not apply to?", "not apply to in males?"]
+103614|both|PROPHASE
+103623|q|["for the remainder of mitosis", "for the remainder of the cell cycle"]
+103643|drop|
+103653|q|["type of carrier protein","type of transport protein"]
+103680|drop|
+103698|q|["that are not population density-independent","that are population density-independent"]
+103699|q|["grow logarithmically","grow logistically"]
+103720|q|["Strands of DNA wrapped around globules of protein are known as","Strands of DNA are wrapped around globules of protein known as"]
+103732|drop|
+103756|q|["lipopolysaccharide compartments","lipopolysaccharide components"]
+103804|q|["is in what class of viruses","is caused by what class of viruses"]
+103805|drop|
+103843|q|["bovine spongiform encephalitis","bovine spongiform encephalopathy"]
+103847|q|["The gray crescent divides the zygote into which two poles?","The gray crescent of a frog zygote lies between which two poles?"]
+103855|q|["Which of the following terms refers to","What term refers to"]
+103857|q|["includes plankton and krill","makes up much of the ocean's zooplankton"]
+103910|q|["chemoautotroph photosynthesis","photosynthesis"]
+103936|q|["lacking in all antibodies","lacking in all ABO antibodies"]
+103943|q|["lactate to glucose through anaerobic glycolysis","lactate from anaerobic glycolysis to glucose"]
+103944|drop|
+103946|q|["spinal cord","spinal column"]
+103947|q|["foot exits","food exits"]
+103948|drop|
+103976|drop|
+103982|a|Z
+103991|drop|
+104002|q|["subtypes of venation","subtypes of pinnate venation"]
+104029|q|["release of this enzyme","release of this hormone"]
+104031|q|["except for birds","except for birds and crocodilians"]
+104049|drop|
+104056|q|["are cohesins cleaved","are the cohesins at the centromeres cleaved"]
+104125|q|["the circular DNA molecule","the small extrachromosomal circular DNA molecules"]
+104154|q|["from what order","from what superorder"]
+104171|q|["what does the hormone leptin do","what effect does the resulting drop in the hormone leptin have"]
+104204|q|["product of the third intermediate of the TCP cycle","third intermediate of the TCA cycle"]
+104209|q|["The stock of","The stalk of"]
+104232|q|["step segments","stem segments"]
+104399|q|["Thymine Pyrophosphate","Thiamine Pyrophosphate"]
+104476|q|["considered a, as","considered a ______, as"]
+104479|both|FLAGELLA
+107223|drop|
+107284|q|["that is a G protein","that encodes a G protein"]
+107358|a|W
+107481|both|PHARYNGEAL ARCHES
+107558|q|["the female possesses the heterozygous gamete","the female is the heterogametic sex"]
+107570|drop|
+107576|q|["in order of their proximity to angiosperms","in order of their proximity to angiosperms, from farthest to closest"]
+107578|drop|
+107606|drop|
+107736|both|MITOSIS
+107737|q|["protects cohesions","protects cohesins"]
+107745|q|["During what phase are cohesins cleaved?","During what phase of meiosis are the cohesins at the centromeres cleaved?"]
+107862|both|RIBULOSE BISPHOSPHATE (RuBP)
+107887|q|["induces electrons to reenter","induces protons to reenter"]
+107898|both|PHENYLALANINE
+107899|q|["phenotypic characters (example: albinism and color deposition in mice).","phenotypic characters."]
+107904|drop|
+107909|q|["the archegonia of bryophyte sporophytes","the archegonia of bryophyte gametophytes"]
+108078|q|["recognized and spliced","recognized and cut"]
+108098|q|["Repetitive DNA is found in","Repetitive DNA is mostly found in"]
+108104|both|GRADUALISM
+108106|q|["published his hypothesis before him","published his hypothesis at the same time as him"]
+108109|q|["as mutations that occur","as changes that occur"]
+108117|q|["Over the course of several generations,","Over the course of several generations in Hardy-Weinberg equilibrium,"]
+108118|q|["60% of rabbits carry the dominant allele for fur color and 40% of rabbits carry the recessive allele for fur color","60% of the alleles for fur color in a rabbit population are dominant and 40% are recessive"]
+108128|both|ENDOPOLYPLOIDY
+108132|q|["are chiefly phospholipids like","include"]
+108136|drop|
+108140|both|CHOLESTEROL
+108149|q|["does not denature enzymes","is least likely to denature enzymes"]
+108163|q|["catalyzes the conversion of oxaloacetate to what","reacts with oxaloacetate to form what"]
+108167|q|["Which two proteins","Which two components of the electron transport chain"]
+108199|drop|
+108363|both|PRALIDOXIME
+108402|both|AMYLOPLASTS
+108568|drop|
+108584|rm|
+108585|q|["produced through division of","produced through differentiation of"]
+108649|both|KELP
+108930|both|PHOTOSYNTHESIS
+109042|both|GOSSYPIUM
+109132|both|INDOLE-3-BUTYRIC ACID (IBA)
+109135|a|2 and 4
+109136|drop|
+109145|q|["which work only in anaerobic respiration","which lack electron transport chains"]
+109147|q|["both African trypanosomiasis and sleeping sickness","African trypanosomiasis, or sleeping sickness"]
+109155|q|["octamers of histones wound around DNA","octamers of histones with DNA wound around them"]
+109161|both|CONNEXINS
+109627|drop|
+109686|drop|
+109687|q|["only 4 weeks into her pregnancy","in the first trimester of her pregnancy"]
+109772|q|["G3P2. 2-Phosphoglycerate","G3P 2. 2-Phosphoglycerate"]
+109937|q|["makes the loudest sound heard on Earth, at 188 decibels","makes some of the loudest calls on Earth, at 188 decibels"]
+109950|q|["this cell organelle","this plant cell organelle"]
+109957|drop|
+109958|q|["This earliest of hominids","This early hominid"]
+109977|q|["technical term for dwarfism","technical term for the most common form of dwarfism"]
+110024|both|HYDROLYSIS
+110031|q|["first come in contact","are most closely attached"]
+110354|q|["The glucose that we can digest","The glucose polymer that we can digest"]
+110354|q|["cellulose, another form of glucose","cellulose, another polymer of glucose"]
+110378|drop|
+110386|both|PHOTOSYNTHESIS
+110397|q|["The purpose of the phospholipid bilayer is","One purpose of the cell membrane is"]
+110441|q|["similar to starch","similar to cellulose"]
+110461|both|CILIA
+110475|both|32
+110501|drop|
+110503|q|["beating of cilia on a cell","cilia on the surface of a cell"]
+110513|q|["site of protein secretion","site of protein transport"]
+110528|a|1, 2, 3, and 4
+110542|a|1, 3, 4, 2
+110567|q|["Defects in this gene","Defects in this process"]
+110792|q|["which has the largest known leaves","which has some of the largest known leaves"]
+110797|drop|
+110829|q|["designed to be sterilized","designed to sterilize"]
+110863|drop|
+111018|rm|
+111026|rm|
+111028|q|["Which of the 5 systems","Which of the systems"]
+111036|drop|
+111076|drop|
+111087|rm|
+111100|q|["flow of solvent","flow of solute"]
+111116|q|["passage of the neuron to the receptor","passage of the signal from the neuron to the receptor"]
+111139|q|["a kind of isomer","one of the three main kinds of isomers"]
+111170|q|["two pyrimidine bases", "two pyrimidine bases found in DNA"]
+111213|drop|
+111235|q|["what was the color he", "what was the flower color he"]
+111241|q|["name of the diagram that", "name of the cross that"]
+111266|q|["found in deoxyribose, but not in ribose", "found in DNA, but not in RNA"]
+111671|q|["his current Elaine died", "his current wife, Elaine, died"]
+112000|both|SECRETIN
+112086|q|["the cupula, a gelatinous material", "a gelatinous material"]
+112186|q|["the last freshwater dolphin, last spotted", "the freshwater dolphin last spotted"]
+112193|drop|
+112206|q|["Acadia nuts", "Acacia nuts"]
+112221|q|["resembles this creature, known", "is a creature known"]
+112234|drop|
+112240|drop|
+112242|q|["to not separate", "to separate"]
+112244|q|["view dense chromosomes", "view the densest chromosomes"]
+112247|both|30-37 TRILLION
+112254|q|["NADH+ + H+", "NADH + H+"]
+112263|both|AORTA
+112275|both|PLASMODIUM
+112420|q|["is facilitated by the enzyme maltase","is broken down by the enzyme maltase"]
+112655|q|["casual relationship","causal relationship"]
+112740|q|["a different active site than the substrate","a different site than the substrate"]
+112746|q|["after which many cells stop","at which many cells stop"]
+112876|drop|
+112912|a|topoisomerase, DNA helicase, DNA primase, DNA ligase (2, 3, 1, 4)
+113138|q|["disperse its seeds","disperse its winged seeds"]
+113150|q|["secretion of plasma cells by B cells","formation of plasma cells from B cells"]
+113200|q|["a true jellyfish","a jellyfish"]
+113257|drop|
+113293|q|["where males survive long enough to fertilize eggs","and in some species males survive only long enough to fertilize eggs"]
+113317|q|["produces alpha and beta cells","contains alpha and beta cells"]
+113320|q|["Before which phase","During which phase"]
+113343|q|["Acetylation aids translation.","Acetylation aids transcription."]
+113360|q|["Angiotensin","Angiotensinogen"]
+113542|q|["hydrocarbons","carbohydrates"]
+113612|drop|
+113631|q|["an inflammation of the thyroid gland","an enlargement of the thyroid gland"]
+113644|drop|
+113662|q|["on the legs of geckos","on the feet of geckos"]
+113737|q|["eukaryotic cells","eukaryotic gametes"]
+113764|q|["it can live for how many years","it lives for more than how many years"]
+113766|drop|
+113776|a|1, 2 AND 4
+113779|drop|
+113790|q|["yet received no credit","yet received far less credit"]
+113805|drop|
+114082|q|["releases what hormone","releases what neurotransmitter"]
+114090|q|["Bears are able","Ground squirrels are able"]
+114268|q|["how many people contain","what percentage of people contain"]
+114277|q|["Which of the following is correct?","Which of the following is correct for the mobile element?"]
+114294|drop|
+114296|drop|
+114497|q|["last stage of mitosis","last stage of cell division"]
+114800|q|["that encovers seeds","that cover parts of the embryo in seeds"]
+114810|q|["a lineage from which most arthropods follow","one of the major lineages of arthropods"]
+114822|q|["is characteristic of iodine deficiency","is the most visible sign of iodine deficiency"]
+114889|a|AMPHIBIANS AND REPTILES
+114977|drop|
+115079|drop|
+115118|drop|
+115130|drop|
+115159|rm|
+115161|a|Z
+115168|drop|
+115169|q|["leads to browning","leads to yellowing"]
+115178|both|COHESION
+115182|drop|
+115184|a|5.6
+115186|q|["Which isomer is prevalent","Which isomer of amino acids is prevalent"]
+115188|drop|
+115191|q|["DNA nucleosides","DNA nucleotides"]
+115195|drop|
+115200|drop|
+115202|q|["to a triglyceride","to glycerol in a triglyceride"]
+115216|q|["In which types of cells are keratins found in?","What is the most general type of cells that keratins are found in?"]
+115220|q|["basal cilium","basal body"]
+115260|q|["was the first to disprove the theory of spontaneous regeneration","is credited with finally disproving the theory of spontaneous generation"]
+115289|q|["How many chromosomes are in","How many pairs of chromosomes are in"]
+115290|q|["led him to discover what type of chromosomes","led him to discover genes carried on what type of chromosomes"]
+115308|both|ECTOPARASITES AND ENDOPARASITES
+115359|rm|
+115366|both|2
+115381|both|INFLUENZA A
+115544|rm|
+115608|q|["Researchers studying autism believe that a potentially harmful ingredient in childhood vaccines could impart","A disproven claim holds that an ingredient in childhood vaccines could impair"]
+115673|q|["In the Calvin-Benson cycle, electrons from P700 are transferred to the Primary Acceptor in Photosystem I. What is the name of the enzyme that","In the light reactions, electrons from P700 are transferred to the Primary Acceptor in Photosystem I. What is the name of the protein that"]
+115678|q|["Currently, golden-colored rice, a genetically modified type, is being implemented around the world in","Golden-colored rice, a genetically modified type, was developed for"]
+115706|q|["echinoderms, and most chordates","echinoderms, and mammals"]
+115757|q|["Thermophilic archaea","a thermophilic bacterium"]
+115759|drop|
+115883|both|ESTROGEN
+115940|q|["to both cytotoxic T cells and helper T cells","to helper T cells"]
+115967|q|["hypothetical signaling molecule for flowering which is still unidentified after 70 years","signaling molecule for flowering which stayed hypothetical and unidentified for about 70 years"]
+116008|q|["five carbon atoms","five atoms"]
+116040|rm|
+116046|q|["bone respiration","bone resorption"]
+116058|q|["is made from cellulose with","is like cellulose with"]
+116068|q|["In each centriole, two of which make up a centrosome, each outer doublet","In each eukaryotic cilium or flagellum, each outer doublet"]
+116083|q|["What two organelles","What two structures"]
+116328|q|["reactions with ATP do not proceed spontaneously","reactions with ATP do not proceed quickly without enzymes"]
+116413|q|["infectious diseases","diseases"]
+116417|drop|
+116627|drop|
+116908|drop|
+116919|q|["is only present in humans as", "is present in humans as"]
+116931|a|X
+117027|drop|
+117113|q|["types of cells that make up the retina", "types of photoreceptor cells in the retina"]
+117137|drop|
+117181|q|["This photograph of Robert Wadlow of Alton, Illinois, taken on his 21^(st) birthday, shows him at home with some other friends and family. He stands at 8 ft. 11 in. tall.", "Robert Wadlow of Alton, Illinois, reached a height of 8 ft. 11 in."]
+117347|a|W
+117422|drop|
+117429|drop|
+125174|drop|
+125320|drop|
+125384|q|["In the citric acid cycle, pyruvate", "Before the citric acid cycle, pyruvate"]
+125428|q|["composed of only two fatty acids", "lipids with only two fatty acids"]
+125549|q|["gastric problems, nervous disorders, and significant liver damage", "gastric problems and nervous disorders"]
+97608|q|["O2(g) 2 NO2(g)", "O2(g) → 2 NO2(g)"]
+97623|q|["in the Wolff reaction", "in the Curtius reaction"]
+97644|q|["3) ΔG is positive; 4) ΔG is negative", "3) ΔG° is positive; 4) ΔG° is negative"]
+97730|q|["alpha-hydroxy ketones","beta-hydroxy ketones"]
+97805|a|X
+97907|q|["Cyclopropylidium cation","Cyclopropenyl cation"]
+97907|drop|
+97949|q|["water-gas shift reaction","water-gas reaction"]
+98826|q|["in the same orbitals","in orbitals of the same energy"]
+98827|q|["the largest ion with an equal","the heaviest ion with a stable nucleus and an equal"]
+98831|drop|
+98857|drop|
+98874|q|["reasonable and safe substitute","reasonable substitute"]
+98902|q|["differ in which of the following","differ most noticeably in which of the following"]
+98928|q|["XeF3","XeO3"]
+98943|drop|
+98964|q|["Fatty acids have three carbon chains","Fats have three fatty acid chains"]
+98968|drop|
+98998|q|["S orbital overlap has what shape","An s orbital has what shape"]
+99003|q|["a cyclic molecule with 6 carbons","a cyclic alkane with 6 carbons"]
+99021|q|["vapor pressure","vapor pressure lowering"]
+99033|drop|
+99097|drop|
+99111|drop|
+99167|q|["A lead chromate solution", "A lead chromate precipitate"]
+99194|q|["a NH3 ion", "a NH3 molecule"]
+99258|both|BLUE
+100557|q|["amount on one material in a certain of another material", "amount of one material in a certain amount of another material"]
+100790|q|["Two molecules of sodium", "Many atoms of sodium"]
+100792|q|["sum of the pressures of all of the other gases", "sum of the partial pressures of all of the gases"]
+100794|rm|
+100811|drop|
+100974|q|["discovered oxygen and","named oxygen and discovered"]
+101048|q|["constructed the first hydrogen bomb using","helped develop the solid-fuel hydrogen bomb, which uses"]
+101051|both|SULFUR
+101055|q|["such as Neptunium","such as Americium"]
+101073|q|["Sacrulose","Sucralose"]
+101153|q|["NaCl molecule","NaCl crystal"]
+101510|drop|
+101513|q|["are equations of state","are state functions"]
+101542|drop|
+101629|q|["Ni(N0_2)2","Ni(NO_2)2"]
+101639|a|ALBERT GHIORSO
+101742|q|["reactor most commonly used to produce plutonium","reactor that can produce more plutonium than it uses"]
+101921|q|["Of the nonmetals,","Of the nonmetals other than the noble gases,"]
+101946|both|CHLORALKALI PROCESS
+101959|both|2
+102204|q|["all 2 of the following","all of the following"]
+102254|drop|
+102383|q|["total kinetic energy","average kinetic energy"]
+104793|q|["three choices is not true","three choices are not true"]
+104794|drop|
+104796|q|["manganese and zinc","magnesium and zinc"]
+104807|q|["All solutions will boil","All solutions of a nonvolatile solute will boil"]
+104810|q|["logical choice for a buffer","logical choice for an indicator"]
+104832|q|["what type of constant is useful to note","what quantity is useful to note"]
+104853|both|55.5 molal
+104866|q|["acetone and water","acetone and chloroform"]
+104892|drop|
+104941|a|CHILE SALTPETER
+104942|a|WATER
+104957|both|WISMUT
+104963|q|["diethyl ether?","diethyl ether, in millipascal seconds, at 20 degrees Celsius?"]
+104964|q|["benzene?","benzene, in millipascal seconds, at 20 degrees Celsius?"]
+104979|q|["342 g/mol^-1","342 g/mol"]
+104980|q|["Water Sodium Hydroxide","Water → Sodium Hydroxide"]
+104980|a|2Na + 2H2O → 2NaOH + H2
+104981|both|P = nRT/V
+104986|drop|
+104715|q|["that solubility varies","that the solubility of a gas varies"]
+104995|q|["AG","Ag"]
+104998|q|["Convert kilograms to grams","Convert 1 kilogram to grams"]
+104999|q|["Convert miles to Kilometers","Convert 1 mile to Kilometers"]
+106776|q|["replaced with an amide group", "replaced with an amino group"]
+106879|q|["is proportional to the square roots", "is inversely proportional to the square roots"]
+106914|drop|
+106927|q|["is the MOST polar", "has the LARGEST dipole moment"]
+106982|both|60.6 J
+106990|q|["when k, the rate constant is plotted", "when the natural log of k, the rate constant, is plotted"]
+106998|drop|
+107179|q|["acetylene, C2H2?", "acetylene, C2H2, ignoring molecular vibrations?"]
+107238|rm|
+107241|q|["A + B C is rate", "A + B → C is rate"]
+107264|q|["their aircraft", "their spacecraft"]
+107390|q|["which is the first element to experience significant sigma-pi mixing in its diatomic form making it paramagnetic with a bond order of two", "which in its diatomic form is paramagnetic with a bond order of two"]
+107403|q|["is compressed to", "is compressed at constant pressure to"]
+107607|q|["Also known as 2,4-dichlorophenoxacetic acid", "Containing 2,4-dichlorophenoxyacetic acid"]
+107613|q|["sequenced hemoglobin", "studied hemoglobin"]
+107760|q|["inversely proportional to which", "inversely proportional to the square root of which"]
+107843|q|["chloride dehydrate", "chloride dihydrate"]
+110424|both|STEREOISOMERS
+110681|q|["d-block atomic radii decrease across series", "the second and third d-block series have similar atomic radii"]
+110716|drop|
+110741|a|1, 2, AND 3
+110762|q|["the partial pressure of the pure component times the fugacity coefficient", "the partial pressure of the component times the fugacity coefficient"]
+110801|q|["molecular mass of oxygen", "atomic mass of oxygen"]
+110801|q|["SO2that are required to react completely with 1 mole of O2 in the unbalanced equation SO2^+ O2→ SO3", "SO2 that are required to react completely with 1 mole of O2 in the unbalanced equation SO2 + O2 → SO3"]
+111344|q|["What is the common name for", "Which of the following contains"]
+111372|both|LITHIUM
+111538|q|["oxidation reactions?", "oxidation-reduction reactions?"]
+111570|both|LESS THAN 0.5% SULFUR
+111619|q|["Unfolded Protein Folded Protein", "Unfolded Protein → Folded Protein"]
+111619|drop|
+111644|q|["2KClO3(s) 2KCl(s)", "2KClO3(s) → 2KCl(s)"]
+111656|q|["CO_((g)) H_(2(g))", "CO_((g)) → H_(2(g))"]
+111656|q|["CaCO_(3(s)) CaO_((s))", "CaCO_(3(s)) → CaO_((s))"]
+111656|q|["NH_((g)) NH_(3(aq))", "NH_(3(g)) → NH_(3(aq))"]
+111656|q|["C8H_(18(l)) C8H_(18(s))", "C8H_(18(l)) → C8H_(18(s))"]
+111675|q|["K_(sp) of the Ag^(+)ions", "K_(sp) of AgCl"]
+111709|drop|
+111894|q|["How many antibonding", "How many filled valence antibonding"]
+114347|q|["exist in solid form", "exist in solid form at normal pressure"]
+114505|drop|
+114506|rm|
+114693|q|["the number of moles supplied", "the number of moles of electrons supplied"]
+114700|a|W
+114759|drop|
+114770|drop|
+114796|drop|
+114829|a|1/10^(2/5)
+114929|drop|
+114934|q|["lowest heat of vaporization", "lowest heat of vaporization per gram"]
+115120|a|1, 2, AND 3
+115336|both|92 OR 94
+115404|q|["occupy?", "occupy at STP?"]
+115435|q|["releases an alcohol", "releases a hydroxyl group"]
+115436|q|["does not react with hydrochloric acid", "does not give off a gas when mixed with hydrochloric acid"]
+115751|q|["900 degrees C", "400 degrees C"]
+115794|q|["physicist and chemistry that was a codiscoverer of Boron, and developed the first process for", "physicist and chemist that was a codiscoverer of Boron, and improved the process for"]
+115795|q|["in the 1800s", "in the early 1900s"]
+115803|q|[", and is stated in grams", ""]
+115822|q|["in 1641", "in 1643"]
+115826|both|IDEAL GAS LAW
+117322|q|["After Organesson, further artificially synthesized elements are hypothesized to exist within these types groups in the next period of the periodic table?", "After Oganesson, further artificially synthesized elements are hypothesized to exist within what regions of longer-lived nuclei?"]
+117327|q|["Position production", "Positron production"]
+117331|q|["a two nuclide", "a single new nuclide"]
+100670|q|["turn of the 19^(th) century", "turn of the 20^(th) century"]
+100713|q|["turn of the 19th century", "turn of the 20th century"]
+99591|rm|
+101137|both|STELLARATOR
+101147|drop|
+101149|q|["added what other part", "improved what part"]
+101465|q|["coal mined in 2009", "coal mined in the United States in 2009"]
+102575|q|["building that houses", "structure that holds"]
+102588|q|["produces the most lignite, produces the most natural gas", "produces the most natural gas"]
+102643|drop|
+102845|drop|
+102956|q|["Of the 38 missions to Mars sent from Earth, about what percent of were", "Of the first 38 missions to Mars sent from Earth, about what percent were"]
+== APPLIED
+49159|q|["What two Nobel laureates","What two scientists"]
+50672|q|[", which are coherent due to their high-energy and fast pulses",", which are coherent"]
+50803|q|["quantities that be zero","quantities that must be zero"]
+50917|q|["hollow conducting spherical shell of radius a","hollow conducting spherical shell of much larger radius a"]
+51094|q|["They show the path a positively charged particle would follow through the field","They show the direction of the force on a positively charged particle in the field"]
+51148|q|["two resistors, A and B.","two resistors, A and B, in series."]
+51159|q|[", which do not undergo oscillation",""]
+51211|q|["what is the minimum sum of charges on the two particles?","what is the minimum magnitude of the sum of the charges on the two particles?"]
+51529|q|["deionized water","a different liquid"]
+51602|q|["highly cohesive radiation","highly coherent radiation"]
+51934|q|["in seconds, what is the angular frequency","in radians per second, what is the angular frequency"]
+51977|q|["Lyapunov unstable","Lyapunov stable"]
+52073|q|["total internal refraction","total internal reflection"]
+52145|q|["is added to the circuit","are added in series to the circuit"]
+52223|q|["the Sun's solar wind","the Sun's light"]
+52228|q|["Air resistance is maximized when","Air resistance at a given speed is maximized when"]
+52374|q|["lightbulb B increases in brightness while lightbulb C’s brightness remains constant. When lightbulb B is disconnected from the circuit, A’s brightness increases while C’s brightness remains constant.","lightbulb B increases in brightness while lightbulb C’s brightness decreases. When lightbulb B is disconnected from the circuit, A’s brightness increases while C’s brightness decreases."]
+52386|q|["A train begins at rest","A plane begins at rest"]
+52619|q|["highest nuclear binding energy","highest nuclear binding energy per nucleon"]
+52637|q|["SI-derived base unit","SI-derived unit"]
+52918|q|["four atoms that are known to be paramagnetic","four elements that are known to be paramagnetic in bulk"]
+52992|q|["the magnetic flux through any circular loop of plasma remains constant","the circulation of the toroidal magnetic field around any circle about the center axis remains constant"]
+53106|q|["relative velocity to the speaker","relative velocity to the observer"]
+53226|q|["infinite energy photons at low wavelengths","infinite energy at short wavelengths"]
+53763|q|["discovered a new type of particle in the nucleus called a hyperon, which is","study a type of particle called a hyperon, one of which is"]
+53934|q|["below their lambda point","below their critical temperature"]
+53993|q|["As quantum numbers approach infinity","in the limit of weak fields and low speeds"]
+54025|q|["from the Earth’s surface","from the Earth’s center"]
+68180|q|["1 micrometer","1 microradian"]
+68180|q|["5 micrometers","5 microradians"]
+68180|q|["1 millimeter","1 milliradian"]
+68180|q|["5 millimeters","5 milliradians"]
+68522|q|["on a test charge located at","on a test charge moving with the same velocity, located at"]
+68701|q|["in parallel to the circuits","in parallel to the resistor of each circuit"]
+68705|q|["the distribution of conduction electrons","the distribution of conduction electrons over energy states"]
+68708|q|["top left corner at (2, 1)","top right corner at (2, 1)"]
+68748|q|["absolute difference in energy","absolute difference in free energy"]
+68754|q|["pointing perpendicular to the line connecting the charges","pointing parallel to the line connecting the charges"]
+68767|q|["in terms of R, what is the equivalent resistance","in ohms, what is the equivalent resistance"]
+68784|q|["Three springs connected in series","Three identical springs connected in series"]
+73976|q|["3) W-Boson","3) W⁻ Boson"]
+73994|q|["such as the one at SLAC","such as the one at CERN"]
+74036|q|["is directly proportional to what?","is directly proportional to the square root of what?"]
+74070|q|["What boson with a measured rest mass","What gauge boson with a measured rest mass"]
+84620|q|["no vibrational nodes","no vibrational modes"]
+84663|q|["The electric potential of two","The electric potential energy of two"]
+84663|q|["what is the electrical potential of four","what is the electrical potential energy of four"]
+84709|q|["on a uniformly charged spherical shell","inside a uniformly charged spherical shell"]
+84857|q|["quantities which may be zero","quantities which must be zero"]
+85003|q|["away from each other. If one uses","away from each other with a point charge between them. If one uses"]
+85096|q|["an ideal, incompressible fluid","an incompressible fluid"]
+85936|q|["all collisions are inelastic","all collisions are perfectly inelastic"]
+86028|q|["starting at 30 N and lowering it","starting at 30 N and linearly lowering it"]
+86035|q|["is brought to a height of 12 km","is brought, at a constant temperature of 0 °C, to a height of 12 km"]
+86278|q|["absorbs a photon","encounters a photon"]
+97266|q|["without diffracting within the glass","without refracting out of the glass"]
+97507|q|["two spherical bubbles","two equal spherical bubbles"]
+98284|q|["On which carbon of the sugar","In DNA, on which carbon of the sugar"]
+98365|q|["in both plant and animal cells","in animal cells"]
+98443|q|["What are these hair cells, which have","What are the hair-like projections of these hair cells, which have"]
+98443|q|["a mechanically gated TRPA1 channel","a mechanically gated channel"]
+98479|q|["in German means","in German originally referred to the study of"]
+98523|q|["to move cells between membranes","to bring whole cells into the cell"]
+98527|q|["into nitrates","into ammonia"]
+98586|q|["structures oxygen to","structures use oxygen to"]
+100904|q|["What are the epithelial cells of the skin","What are the cells of the skin"]
+101097|q|["surface of this membrane","surface of the plasma membrane"]
+101129|q|["or the entire plant.","or the entire plant. What is this process called?"]
+101162|q|["of what other disaccharide?","of what disaccharide?"]
+101273|q|["Name the other three criteria","Besides random mating and a large population, name the other three criteria"]
+101641|q|["between the inner ear and the atmosphere","between the middle ear and the atmosphere"]
+101719|q|["directly above the sternum bone","directly above the body of the sternum bone"]
+101833|q|["also the longest word in the English language","whose full chemical name is often called the longest word in the English language"]
+101844|q|["the final nerves","the final structures"]
+101850|q|["which develop and the endometrium","which develop the endometrium"]
+101970|q|["inventing the theory of","coining the terms"]
+102042|q|["a translocation of chromosome 21","an extra copy of chromosome 21"]
+102236|q|["is located near the center, and is primarily","is primarily"]
+102364|q|[", but help them clean their teeth at the same time",""]
+102481|q|[", and can be used for propulsion",""]
+102500|q|["E. Coli bacteria were only supplied with Uracil bases","E. Coli extracts were only supplied with RNA made of Uracil bases"]
+102823|q|["proteases and nucleases","proteases"]
+102869|q|["there are too few glucose receptors","there are too few glucose transporters"]
+102936|q|["into siRNA for use","into siRNA and miRNA for use"]
+103014|q|["must first be dehydrated into","must first be converted into"]
+103087|q|["which detaches the repressor of a target gene","which stimulates transcription of a target gene"]
+103212|q|["enzymes like HAT or HDAC","enzymes like HAT"]
+103277|q|["networks of ciliated tubules called \"flame bulbs\"","networks of tubules capped by ciliated \"flame bulbs\""]
+103368|q|["due to the detection of class I MHC molecules","due to the absence of class I MHC molecules"]
+103404|q|["separate carpal","separate carpel"]
+103469|q|["\"glycol-\"","\"glyco-\""]
+103516|q|["replaced his colleague Rosalind Franklin","a colleague of Rosalind Franklin"]
+103530|q|["not apply to?","not apply to in males?"]
+103623|q|["for the remainder of mitosis","for the remainder of the cell cycle"]
+103653|q|["type of carrier protein","type of transport protein"]
+103698|q|["that are not population density-independent","that are population density-independent"]
+103699|q|["grow logarithmically","grow logistically"]
+103720|q|["Strands of DNA wrapped around globules of protein are known as","Strands of DNA are wrapped around globules of protein known as"]
+103756|q|["lipopolysaccharide compartments","lipopolysaccharide components"]
+103804|q|["is in what class of viruses","is caused by what class of viruses"]
+103843|q|["bovine spongiform encephalitis","bovine spongiform encephalopathy"]
+103855|q|["Which of the following terms refers to","What term refers to"]
+103857|q|["includes plankton and krill","makes up much of the ocean's zooplankton"]
+103910|q|["chemoautotroph photosynthesis","photosynthesis"]
+103936|q|["lacking in all antibodies","lacking in all ABO antibodies"]
+103943|q|["lactate to glucose through anaerobic glycolysis","lactate from anaerobic glycolysis to glucose"]
+103946|q|["spinal cord","spinal column"]
+103947|q|["foot exits","food exits"]
+104002|q|["subtypes of venation","subtypes of pinnate venation"]
+104029|q|["release of this enzyme","release of this hormone"]
+104031|q|["except for birds","except for birds and crocodilians"]
+104056|q|["are cohesins cleaved","are the cohesins at the centromeres cleaved"]
+104154|q|["from what order","from what superorder"]
+104171|q|["what does the hormone leptin do","what effect does the resulting drop in the hormone leptin have"]
+104204|q|["product of the third intermediate of the TCP cycle","third intermediate of the TCA cycle"]
+104209|q|["The stock of","The stalk of"]
+104232|q|["step segments","stem segments"]
+104399|q|["Thymine Pyrophosphate","Thiamine Pyrophosphate"]
+104476|q|["considered a, as","considered a ______, as"]
+107284|q|["that is a G protein","that encodes a G protein"]
+107558|q|["the female possesses the heterozygous gamete","the female is the heterogametic sex"]
+107576|q|["in order of their proximity to angiosperms","in order of their proximity to angiosperms, from farthest to closest"]
+107737|q|["protects cohesions","protects cohesins"]
+107745|q|["During what phase are cohesins cleaved?","During what phase of meiosis are the cohesins at the centromeres cleaved?"]
+107887|q|["induces electrons to reenter","induces protons to reenter"]
+107899|q|["phenotypic characters (example: albinism and color deposition in mice).","phenotypic characters."]
+107909|q|["the archegonia of bryophyte sporophytes","the archegonia of bryophyte gametophytes"]
+108078|q|["recognized and spliced","recognized and cut"]
+108098|q|["Repetitive DNA is found in","Repetitive DNA is mostly found in"]
+108106|q|["published his hypothesis before him","published his hypothesis at the same time as him"]
+108109|q|["as mutations that occur","as changes that occur"]
+108117|q|["Over the course of several generations,","Over the course of several generations in Hardy-Weinberg equilibrium,"]
+108118|q|["60% of rabbits carry the dominant allele for fur color and 40% of rabbits carry the recessive allele for fur color","60% of the alleles for fur color in a rabbit population are dominant and 40% are recessive"]
+108132|q|["are chiefly phospholipids like","include"]
+108163|q|["catalyzes the conversion of oxaloacetate to what","reacts with oxaloacetate to form what"]
+108167|q|["Which two proteins","Which two components of the electron transport chain"]
+108585|q|["produced through division of","produced through differentiation of"]
+109145|q|["which work only in anaerobic respiration","which lack electron transport chains"]
+109147|q|["both African trypanosomiasis and sleeping sickness","African trypanosomiasis, or sleeping sickness"]
+109155|q|["octamers of histones wound around DNA","octamers of histones with DNA wound around them"]
+109687|q|["only 4 weeks into her pregnancy","in the first trimester of her pregnancy"]
+109772|q|["G3P2. 2-Phosphoglycerate","G3P 2. 2-Phosphoglycerate"]
+109937|q|["makes the loudest sound heard on Earth, at 188 decibels","makes some of the loudest calls on Earth, at 188 decibels"]
+109950|q|["this cell organelle","this plant cell organelle"]
+109958|q|["This earliest of hominids","This early hominid"]
+110031|q|["first come in contact","are most closely attached"]
+110354|q|["The glucose that we can digest","The glucose polymer that we can digest"]
+110354|q|["cellulose, another form of glucose","cellulose, another polymer of glucose"]
+110397|q|["The purpose of the phospholipid bilayer is","One purpose of the cell membrane is"]
+110441|q|["similar to starch","similar to cellulose"]
+110567|q|["Defects in this gene","Defects in this process"]
+110792|q|["which has the largest known leaves","which has some of the largest known leaves"]
+110829|q|["designed to be sterilized","designed to sterilize"]
+111028|q|["Which of the 5 systems","Which of the systems"]
+111100|q|["flow of solvent","flow of solute"]
+111116|q|["passage of the neuron to the receptor","passage of the signal from the neuron to the receptor"]
+111170|q|["two pyrimidine bases","two pyrimidine bases found in DNA"]
+111235|q|["what was the color he","what was the flower color he"]
+111241|q|["name of the diagram that","name of the cross that"]
+111266|q|["found in deoxyribose, but not in ribose","found in DNA, but not in RNA"]
+111671|q|["his current Elaine died","his current wife, Elaine, died"]
+112086|q|["the cupula, a gelatinous material","a gelatinous material"]
+112186|q|["the last freshwater dolphin, last spotted","the freshwater dolphin last spotted"]
+112206|q|["Acadia nuts","Acacia nuts"]
+112221|q|["resembles this creature, known","is a creature known"]
+112242|q|["to not separate","to separate"]
+112244|q|["view dense chromosomes","view the densest chromosomes"]
+112254|q|["NADH+ + H+","NADH + H+"]
+112420|q|["is facilitated by the enzyme maltase","is broken down by the enzyme maltase"]
+112655|q|["casual relationship","causal relationship"]
+112740|q|["a different active site than the substrate","a different site than the substrate"]
+112746|q|["after which many cells stop","at which many cells stop"]
+113150|q|["secretion of plasma cells by B cells","formation of plasma cells from B cells"]
+113293|q|["where males survive long enough to fertilize eggs","and in some species males survive only long enough to fertilize eggs"]
+113317|q|["produces alpha and beta cells","contains alpha and beta cells"]
+113320|q|["Before which phase","During which phase"]
+113343|q|["Acetylation aids translation.","Acetylation aids transcription."]
+113360|q|["Angiotensin","Angiotensinogen"]
+113542|q|["hydrocarbons","carbohydrates"]
+113631|q|["an inflammation of the thyroid gland","an enlargement of the thyroid gland"]
+113662|q|["on the legs of geckos","on the feet of geckos"]
+113790|q|["yet received no credit","yet received far less credit"]
+114082|q|["releases what hormone","releases what neurotransmitter"]
+114268|q|["how many people contain","what percentage of people contain"]
+114497|q|["last stage of mitosis","last stage of cell division"]
+114800|q|["that encovers seeds","that cover parts of the embryo in seeds"]
+115169|q|["leads to browning","leads to yellowing"]
+115186|q|["Which isomer is prevalent","Which isomer of amino acids is prevalent"]
+115191|q|["DNA nucleosides","DNA nucleotides"]
+115202|q|["to a triglyceride","to glycerol in a triglyceride"]
+115220|q|["basal cilium","basal body"]
+115260|q|["was the first to disprove the theory of spontaneous regeneration","is credited with finally disproving the theory of spontaneous generation"]
+115289|q|["How many chromosomes are in","How many pairs of chromosomes are in"]
+115290|q|["led him to discover what type of chromosomes","led him to discover genes carried on what type of chromosomes"]
+115608|q|["Researchers studying autism believe that a potentially harmful ingredient in childhood vaccines could impart","A disproven claim holds that an ingredient in childhood vaccines could impair"]
+115673|q|["In the Calvin-Benson cycle, electrons from P700 are transferred to the Primary Acceptor in Photosystem I. What is the name of the enzyme that","In the light reactions, electrons from P700 are transferred to the Primary Acceptor in Photosystem I. What is the name of the protein that"]
+115678|q|["Currently, golden-colored rice, a genetically modified type, is being implemented around the world in","Golden-colored rice, a genetically modified type, was developed for"]
+115706|q|["echinoderms, and most chordates","echinoderms, and mammals"]
+115757|q|["Thermophilic archaea","a thermophilic bacterium"]
+115940|q|["to both cytotoxic T cells and helper T cells","to helper T cells"]
+115967|q|["hypothetical signaling molecule for flowering which is still unidentified after 70 years","signaling molecule for flowering which stayed hypothetical and unidentified for about 70 years"]
+116008|q|["five carbon atoms","five atoms"]
+116046|q|["bone respiration","bone resorption"]
+116058|q|["is made from cellulose with","is like cellulose with"]
+116068|q|["In each centriole, two of which make up a centrosome, each outer doublet","In each eukaryotic cilium or flagellum, each outer doublet"]
+116083|q|["What two organelles","What two structures"]
+116413|q|["infectious diseases","diseases"]
+116919|q|["is only present in humans as","is present in humans as"]
+117113|q|["types of cells that make up the retina","types of photoreceptor cells in the retina"]
+117181|q|["This photograph of Robert Wadlow of Alton, Illinois, taken on his 21^(st) birthday, shows him at home with some other friends and family. He stands at 8 ft. 11 in. tall.","Robert Wadlow of Alton, Illinois, reached a height of 8 ft. 11 in."]
+125384|q|["In the citric acid cycle, pyruvate","Before the citric acid cycle, pyruvate"]
+125428|q|["composed of only two fatty acids","lipids with only two fatty acids"]
+125549|q|["gastric problems, nervous disorders, and significant liver damage","gastric problems and nervous disorders"]
+97608|q|["O2(g) 2 NO2(g)","O2(g) → 2 NO2(g)"]
+97623|q|["in the Wolff reaction","in the Curtius reaction"]
+97644|q|["3) ΔG is positive; 4) ΔG is negative","3) ΔG° is positive; 4) ΔG° is negative"]
+97730|q|["alpha-hydroxy ketones","beta-hydroxy ketones"]
+97907|q|["Cyclopropylidium cation","Cyclopropenyl cation"]
+97949|q|["water-gas shift reaction","water-gas reaction"]
+98826|q|["in the same orbitals","in orbitals of the same energy"]
+98874|q|["reasonable and safe substitute","reasonable substitute"]
+98928|q|["XeF3","XeO3"]
+98964|q|["Fatty acids have three carbon chains","Fats have three fatty acid chains"]
+98998|q|["S orbital overlap has what shape","An s orbital has what shape"]
+99003|q|["a cyclic molecule with 6 carbons","a cyclic alkane with 6 carbons"]
+99021|q|["vapor pressure","vapor pressure lowering"]
+99167|q|["A lead chromate solution","A lead chromate precipitate"]
+99194|q|["a NH3 ion","a NH3 molecule"]
+100557|q|["amount on one material in a certain of another material","amount of one material in a certain amount of another material"]
+100790|q|["Two molecules of sodium","Many atoms of sodium"]
+100792|q|["sum of the pressures of all of the other gases","sum of the partial pressures of all of the gases"]
+100974|q|["discovered oxygen and","named oxygen and discovered"]
+101055|q|["such as Neptunium","such as Americium"]
+101073|q|["Sacrulose","Sucralose"]
+101153|q|["NaCl molecule","NaCl crystal"]
+101513|q|["are equations of state","are state functions"]
+101629|q|["Ni(N0_2)2","Ni(NO_2)2"]
+102204|q|["all 2 of the following","all of the following"]
+102383|q|["total kinetic energy","average kinetic energy"]
+104793|q|["three choices is not true","three choices are not true"]
+104796|q|["manganese and zinc","magnesium and zinc"]
+104810|q|["logical choice for a buffer","logical choice for an indicator"]
+104832|q|["what type of constant is useful to note","what quantity is useful to note"]
+104866|q|["acetone and water","acetone and chloroform"]
+104963|q|["diethyl ether?","diethyl ether, in millipascal seconds, at 20 degrees Celsius?"]
+104964|q|["benzene?","benzene, in millipascal seconds, at 20 degrees Celsius?"]
+104979|q|["342 g/mol^-1","342 g/mol"]
+104980|q|["Water Sodium Hydroxide","Water → Sodium Hydroxide"]
+104715|q|["that solubility varies","that the solubility of a gas varies"]
+104995|q|["AG","Ag"]
+104998|q|["Convert kilograms to grams","Convert 1 kilogram to grams"]
+104999|q|["Convert miles to Kilometers","Convert 1 mile to Kilometers"]
+106776|q|["replaced with an amide group","replaced with an amino group"]
+106879|q|["is proportional to the square roots","is inversely proportional to the square roots"]
+106990|q|["when k, the rate constant is plotted","when the natural log of k, the rate constant, is plotted"]
+107179|q|["acetylene, C2H2?","acetylene, C2H2, ignoring molecular vibrations?"]
+107241|q|["A + B C is rate","A + B → C is rate"]
+107264|q|["their aircraft","their spacecraft"]
+107390|q|["which is the first element to experience significant sigma-pi mixing in its diatomic form making it paramagnetic with a bond order of two","which in its diatomic form is paramagnetic with a bond order of two"]
+107403|q|["is compressed to","is compressed at constant pressure to"]
+107607|q|["Also known as 2,4-dichlorophenoxacetic acid","Containing 2,4-dichlorophenoxyacetic acid"]
+107613|q|["sequenced hemoglobin","studied hemoglobin"]
+107760|q|["inversely proportional to which","inversely proportional to the square root of which"]
+107843|q|["chloride dehydrate","chloride dihydrate"]
+110762|q|["the partial pressure of the pure component times the fugacity coefficient","the partial pressure of the component times the fugacity coefficient"]
+110801|q|["molecular mass of oxygen","atomic mass of oxygen"]
+110801|q|["SO2that are required to react completely with 1 mole of O2 in the unbalanced equation SO2^+ O2→ SO3","SO2 that are required to react completely with 1 mole of O2 in the unbalanced equation SO2 + O2 → SO3"]
+111344|q|["What is the common name for","Which of the following contains"]
+111538|q|["oxidation reactions?","oxidation-reduction reactions?"]
+111619|q|["Unfolded Protein Folded Protein","Unfolded Protein → Folded Protein"]
+111644|q|["2KClO3(s) 2KCl(s)","2KClO3(s) → 2KCl(s)"]
+111656|q|["CO_((g)) H_(2(g))","CO_((g)) → H_(2(g))"]
+111656|q|["CaCO_(3(s)) CaO_((s))","CaCO_(3(s)) → CaO_((s))"]
+111656|q|["NH_((g)) NH_(3(aq))","NH_(3(g)) → NH_(3(aq))"]
+111656|q|["C8H_(18(l)) C8H_(18(s))","C8H_(18(l)) → C8H_(18(s))"]
+111675|q|["K_(sp) of the Ag^(+)ions","K_(sp) of AgCl"]
+114347|q|["exist in solid form","exist in solid form at normal pressure"]
+114693|q|["the number of moles supplied","the number of moles of electrons supplied"]
+115404|q|["occupy?","occupy at STP?"]
+115435|q|["releases an alcohol","releases a hydroxyl group"]
+115751|q|["900 degrees C","400 degrees C"]
+115794|q|["physicist and chemistry that was a codiscoverer of Boron, and developed the first process for","physicist and chemist that was a codiscoverer of Boron, and improved the process for"]
+115795|q|["in the 1800s","in the early 1900s"]
+115803|q|[", and is stated in grams",""]
+115822|q|["in 1641","in 1643"]
+117327|q|["Position production","Positron production"]
+100670|q|["turn of the 19^(th) century","turn of the 20^(th) century"]
+100713|q|["turn of the 19th century","turn of the 20th century"]
+101149|q|["added what other part","improved what part"]
+102588|q|["produces the most lignite, produces the most natural gas","produces the most natural gas"]
+102956|q|["Of the 38 missions to Mars sent from Earth, about what percent of were","Of the first 38 missions to Mars sent from Earth, about what percent were"]
+50239|q|["is proportional to a change in", "is equal to the change in"]
+54100|q|["solutions with trajectories", "solutions with periodic trajectories"]
+68708|q|["the optical path length traveled by a light ray going from point A", "the least optical path length of any path going from point A"]
+68774|q|["with energy 5 times the rest energy of the particle", "with energy equal to the rest energy of the particle"]
+100758|q|["Pluripotent", "Multipotent"]
+101283|q|["how many strands of daughter DNA will be identical to the parent", "how many daughter DNA molecules will be made up only of parent strands"]
+101669|q|["between the maxilla and frontal bones", "between the maxilla and temporal bones"]
+102096|q|["but is a β-ketothioester", "but has an added carboxyl group"]
+102131|q|["Which disease is", "Which blood clotting disorder is"]
+103399|q|["An entire strawberry is", "By the number of flowers and carpels that form it, an entire strawberry is"]
+103847|q|["The gray crescent divides the zygote into which two poles?","The gray crescent of a frog zygote lies between which two poles?"]
+104125|q|["the circular DNA molecule","the small extrachromosomal circular DNA molecules"]
+108149|q|["does not denature enzymes","is least likely to denature enzymes"]
+109977|q|["technical term for dwarfism","technical term for the most common form of dwarfism"]
+110503|q|["beating of cilia on a cell","cilia on the surface of a cell"]
+110513|q|["site of protein secretion","site of protein transport"]
+111139|q|["a kind of isomer","one of the three main kinds of isomers"]
+113138|q|["disperse its seeds","disperse its winged seeds"]
+113200|q|["a true jellyfish","a jellyfish"]
+113737|q|["eukaryotic cells","eukaryotic gametes"]
+113764|q|["it can live for how many years","it lives for more than how many years"]
+114090|q|["Bears are able","Ground squirrels are able"]
+114277|q|["Which of the following is correct?","Which of the following is correct for the mobile element?"]
+114810|q|["a lineage from which most arthropods follow","one of the major lineages of arthropods"]
+114822|q|["is characteristic of iodine deficiency","is the most visible sign of iodine deficiency"]
+115216|q|["In which types of cells are keratins found in?","What is the most general type of cells that keratins are found in?"]
+116328|q|["reactions with ATP do not proceed spontaneously","reactions with ATP do not proceed quickly without enzymes"]
+98827|q|["the largest ion with an equal","the heaviest ion with a stable nucleus and an equal"]
+98902|q|["differ in which of the following","differ most noticeably in which of the following"]
+101048|q|["constructed the first hydrogen bomb using","helped develop the solid-fuel hydrogen bomb, which uses"]
+101742|q|["reactor most commonly used to produce plutonium","reactor that can produce more plutonium than it uses"]
+101921|q|["Of the nonmetals,","Of the nonmetals other than the noble gases,"]
+104807|q|["All solutions will boil","All solutions of a nonvolatile solute will boil"]
+106927|q|["is the MOST polar", "has the LARGEST dipole moment"]
+110681|q|["d-block atomic radii decrease across series", "the second and third d-block series have similar atomic radii"]
+111894|q|["How many antibonding", "How many filled valence antibonding"]
+114934|q|["lowest heat of vaporization", "lowest heat of vaporization per gram"]
+115436|q|["does not react with hydrochloric acid", "does not give off a gas when mixed with hydrochloric acid"]
+117322|q|["After Organesson, further artificially synthesized elements are hypothesized to exist within these types groups in the next period of the periodic table?", "After Oganesson, further artificially synthesized elements are hypothesized to exist within what regions of longer-lived nuclei?"]
+117331|q|["a two nuclide", "a single new nuclide"]
+101465|q|["coal mined in 2009", "coal mined in the United States in 2009"]
+102575|q|["building that houses", "structure that holds"]
+12439|q|["f(x) = (1 - cos x)/(3x)?","f(x) = (1 - cos x)/(3x) as x approaches 0?"]
+9610|q|["Push the box on a horizontal slope with a force at an angle above the horizontal.","Push the box on a horizontal slope with a force at an angle below the horizontal."]
+51088|q|["a refrigerator has a thermodynamic efficiency of 88%, then what","a reversible heat engine with an efficiency of 11% is run backward as a refrigerator, then what"]
+51576|q|["Consider a system of levers where a lever of length 4 meters is connected to the left side of a lever of length 7 meters. If the system","Two gears of equal size turn each other. If the system"]
+51576|q|["measured at the far right side if","if"]
+51880|q|["If such a neutrino raced","If a neutrino with a rest energy of 0.1 electronvolts and a total energy of 70 million electronvolts raced"]
+53818|q|["Anka is located at one end within a cylinder that is rotating counterclockwise around its long axis, at the other end is a spherical hole. She throws a ball straight at the hoop but it misses. In an inertial reference frame the ball","Anka stands at the center of a disk that is rotating counterclockwise as seen from above, facing a hole at its rim that turns with it. She throws a ball straight at the hole but it misses. If the disk were not rotating, the ball"]
+54065|q|["with varying index of refraction at any point, to read","with an index of refraction proportional to y + 1, to reach"]
+101829|q|["What pigment in skin causes the characteristic yellow color in Asians?","What orange pigment from food collects in the outer skin and can give it a yellow tint?"]
+102050|q|["Interferons","CD8"]
+102543|q|["Secondary growth","Leaf abscission"]
+102977|q|["Two adjoining Okazaki fragments","Two RNA primers"]
+108584|q|["Nematodes, earthworms, and arthropods are all","Mites, springtails and other soil animals between 0.1 and 2 millimeters long are all"]
+111018|q|["What is the ONLY exclusive part of the cell that prokaryotic creatures possess, while none of the eukaryotic creatures do","What rotating structure for movement, driven by a flow of ions, do many prokaryotic creatures possess, while none of the eukaryotic creatures do"]
+111026|q|["in converting trapped energy into usable energy","by which cells turn the energy trapped in glucose into ATP"]
+111087|q|["Sliding joint","Gomphosis"]
+115159|q|["Bacteria","Animals"]
+115359|q|["Plasma cells","Eosinophils"]
+115359|q|["originates directly from red bone marrow","finishes its development in the red bone marrow"]
+115544|q|["Nonseptate","Dikaryotic"]
+116040|q|["lytic phage","helper phage"]
+100794|q|["two types of artificial radiation?","two types of radioactive decay that turn a proton into a neutron?"]
+107238|q|["2 CO2(g) 2 CO (g) + O2(g), where ΔH = -514 kJ","2 CO(g) + O2(g) → 2 CO2(g), where ΔH = -566 kJ"]
+107238|q|["increase the partial pressure of O2(g)","decrease the partial pressure of O2(g)"]
+114506|q|["bond with other nonmetals","conduct heat well"]
+99591|q|["outputs the most energy?","fuels generates the most of the world's electricity?"]
+49315|a|F-STOP
+49389|a|Z
+51787|a|2
+52481|ac|PEROVSKITE
+53915|a|1, 2, and 3
+68706|a|1/7 second
+68720|a|300 newtons
+68754|a|6 × 10^4 hertz
+69344|a|Z
+98370|a|Plasma membrane
+98469|a|mRNA, tRNA, and rRNA
+98326|ac|ONE ERROR IN EVERY 10^7 BASES
+98590|ac|DEHYDROGENASE
+101183|a|X
+101238|ac|PUTRESCINE
+102016|ac|ARTIODACTYLA
+102617|a|W
+102678|ac|2, 3, AND 4
+103614|ac|PROPHASE
+103982|a|Z
+104479|ac|FLAGELLA
+107358|a|W
+107481|ac|PHARYNGEAL ARCHES
+107736|ac|MITOSIS
+107862|ac|RIBULOSE BISPHOSPHATE (RuBP)
+107898|ac|PHENYLALANINE
+108104|ac|GRADUALISM
+108128|ac|ENDOPOLYPLOIDY
+108140|ac|CHOLESTEROL
+108363|ac|PRALIDOXIME
+108402|ac|AMYLOPLASTS
+108649|ac|KELP
+108930|ac|PHOTOSYNTHESIS
+109042|ac|GOSSYPIUM
+109132|ac|INDOLE-3-BUTYRIC ACID (IBA)
+109135|a|2 and 4
+109161|ac|CONNEXINS
+110024|ac|HYDROLYSIS
+110386|ac|PHOTOSYNTHESIS
+110461|ac|CILIA
+110475|ac|32
+110528|a|1, 2, 3, and 4
+110542|a|1, 3, 4, 2
+112000|ac|SECRETIN
+112247|ac|30-37 TRILLION
+112263|ac|AORTA
+112275|ac|PLASMODIUM
+112912|a|topoisomerase, DNA helicase, DNA primase, DNA ligase (2, 3, 1, 4)
+113776|a|1, 2 AND 4
+114889|a|Amphibians and reptiles
+115161|a|Z
+115178|ac|COHESION
+115184|a|5.6
+115308|ac|ECTOPARASITES AND ENDOPARASITES
+115366|ac|2
+115381|ac|INFLUENZA A
+115883|ac|ESTROGEN
+116931|a|X
+117347|a|W
+99258|ac|BLUE
+101051|ac|SULFUR
+101639|a|Albert Ghiorso
+101946|ac|CHLORALKALI PROCESS
+101959|ac|2
+104853|ac|55.5 molal
+104941|a|CHILE SALTPETER
+104942|a|WATER
+104957|ac|WISMUT
+104980|a|2Na + 2H2O → 2NaOH + H2
+104981|ac|P = nRT/V
+106982|ac|60.6 J
+110424|ac|STEREOISOMERS
+110741|a|1, 2, and 3
+111372|ac|LITHIUM
+111570|ac|LESS THAN 0.5% SULFUR
+115120|a|1, 2, and 3
+115336|ac|92 OR 94
+115826|ac|IDEAL GAS LAW
+101137|ac|STELLARATOR
+84777|a|1, 2, AND 3
+97805|a|X
+114700|a|W
+114829|a|1/10^(2/5)
+104942|ac|Decahydrate
+111018|ac|flagellum
+111026|a|CELLULAR RESPIRATION AND FERMENTATION
+69954|q|["hc, -W/(hc)","hc, -W"]

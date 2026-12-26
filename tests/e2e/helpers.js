@@ -5,7 +5,9 @@
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
-const { chromium } = require('playwright');
+// (Chromium unless SB_E2E_BROWSER says webkit or firefox: the phone workflow
+// runs these same tests in WebKit, Safari's engine, on a Mac.)
+const chromium = require('playwright')[process.env.SB_E2E_BROWSER || 'chromium'];
 
 const ROOT = path.join(__dirname, '..', '..');
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon', '.webmanifest': 'application/manifest+json', '.xml': 'application/xml', '.webp': 'image/webp' };
