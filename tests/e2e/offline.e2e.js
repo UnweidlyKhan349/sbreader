@@ -10,7 +10,10 @@ const assert = require('node:assert');
 const { chromium, startServer, routeCdn } = require('./helpers');
 
 let server; let browser; let base;
-test.before(async () => {
+test.before(async () => { browser = await chromium.launch(); });
+test.after(async () => { await browser.close(); });
+// (A server for each test, as each one's network is cut for good.)
+test.beforeEach(async () => {
   server = await startServer();
   // WebKit doesn't say how fast the connection is, and a busy Mac's first
   // figures can come in slowly enough to put the rest off for another day
@@ -18,16 +21,16 @@ test.before(async () => {
   if (process.env.SB_E2E_BROWSER === 'webkit') server.swStart = "Object.defineProperty(self.navigator, 'connection', { value: { effectiveType: '4g', downlink: 10, saveData: false } });\n";
   // Service workers need a secure context; js/site.js registers on localhost.
   base = server.url.replace('127.0.0.1', 'localhost');
-  browser = await chromium.launch();
 });
-test.after(async () => { await browser.close(); await server.close(); });
+test.afterEach(async () => { if (server) await server.close(); });
 
-// Cuts the network: the server answers nothing, and the browser says it's
+// Cuts the network: the server is gone, and the browser says it's
 // offline. WebKit can't be put offline once a service worker runs (every page
 // ends in "WebKit encountered an internal error"), so there the pages are
 // only told so.
 async function cutNetwork(ctx) {
-  server.down = /./;
+  await server.close();
+  server = null;
   if (process.env.SB_E2E_BROWSER === 'webkit') await ctx.addInitScript(() => Object.defineProperty(Navigator.prototype, 'onLine', { get: () => false }));
   else await ctx.setOffline(true);
 }
@@ -67,8 +70,16 @@ async function visitAndSave(ctx, bankShare) {
   return page;
 }
 
+// Play has counted every question it could load; if not, says what it waits for.
+async function allCounted(page) {
+  await page.waitForFunction(() => /match your settings(?! so far)/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 })
+    .catch(async (err) => {
+      const state = await page.evaluate(() => ({ says: document.getElementById('matchCount').textContent, loaded: SBData.parts.size, of: SBData.meta && SBData.meta.tournaments.length, online: navigator.onLine }));
+      throw new Error(`${err.message} ${JSON.stringify(state)}`);
+    });
+}
+
 test('after one visit, the whole site works offline', async () => {
-  server.down = null;
   const ctx = await workerContext();
   const page = await visitAndSave(ctx, 1);
   // On a fast connection the figures follow: every one a question uses.
@@ -95,7 +106,7 @@ test('after one visit, the whole site works offline', async () => {
 
   // Play: the whole bank, a question read, buzzed and graded.
   await page.goto(base + 'solo', { waitUntil: 'load' });
-  await page.waitForFunction(() => /match your settings(?! so far)/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
+  await allCounted(page);
   assert.doesNotMatch(await page.locator('#matchCount').innerText(), /saved/);
   await page.locator('#nextBtn').click();
   await page.waitForTimeout(600);
@@ -136,7 +147,7 @@ test('offline with part of the bank saved, Play plays what is saved and says wha
   const page = await visitAndSave(ctx, 1 / 3);
   await cutNetwork(ctx);
   await page.goto(base + 'solo', { waitUntil: 'load' });
-  await page.waitForFunction(() => /match your settings(?! so far)/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
+  await allCounted(page);
   assert.match(await page.locator('#matchCount').innerText(), /\d+ tournaments aren't saved on this device/);
   await page.locator('#nextBtn').click();
   await page.waitForTimeout(600);
