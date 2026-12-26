@@ -614,11 +614,25 @@ test('opening a dialog doesn\'t move the Buzz button', async () => {
   const shown = await chromium.launch({ ignoreDefaultArgs: ['--hide-scrollbars'] });
   try {
     const ctx = await newContext(shown);
-    // (On a Mac the workflow asks for scrollbars that take room: phones.yml.)
     const page = await openPage(ctx, server.url + 'solo');
     await page.evaluate(() => { const d = document.createElement('div'); d.style.height = '3000px'; document.body.appendChild(d); });
     const x = () => page.evaluate(() => document.getElementById('buzzBtn').getBoundingClientRect().x);
-    assert.ok(await page.evaluate(() => window.innerWidth > document.documentElement.clientWidth), 'the page has a scrollbar');
+    const bar = () => page.evaluate(() => window.innerWidth - document.documentElement.clientWidth);
+    // WebKit without a screen lays its scrollbar over the page, whatever the
+    // Mac's setting. There the room one takes is made by hand: 15 pixels off
+    // the page's width, given back while the page can't scroll.
+    if (!await bar()) {
+      await page.evaluate(() => {
+        const root = document.documentElement;
+        const room = () => (getComputedStyle(document.body).overflowY === 'hidden' ? 0 : 15);
+        Object.defineProperty(root, 'clientWidth', { get: () => window.innerWidth - room() });
+        const fit = () => { root.style.width = (window.innerWidth - room()) + 'px'; };
+        new MutationObserver(fit).observe(document.body, { attributes: true });
+        fit();
+        root.style.transform = 'translateX(0)'; // the button bar, fixed to the screen's edges, keeps to it too
+      });
+    }
+    assert.ok(await bar() > 0, 'the page has a scrollbar');
     const before = await x();
     await page.evaluate(() => SBSite.alert('test'));
     await page.waitForSelector('.modal.show');

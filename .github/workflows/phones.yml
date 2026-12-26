@@ -146,8 +146,4 @@ jobs:
         with:
           node-version: 22
       - run: npm install --no-save playwright@1.63.0 peer@1.0.2 && npx playwright install chromium webkit
-      # Scrollbars that take room, as with a mouse: a Mac's lie over the page
-      # otherwise, and one test is about the room they take.
-      - run: |
-          defaults write -g AppleShowScrollBars -string Always
-          SB_E2E_BROWSER=webkit node --test --test-concurrency=2 --test-shard=${{ matrix.part }}/3 tests/e2e/*.e2e.js
+      - run: SB_E2E_BROWSER=webkit node --test --test-concurrency=2 --test-shard=${{ matrix.part }}/3 tests/e2e/*.e2e.js
