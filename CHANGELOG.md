@@ -590,4 +590,22 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Set List: the sets are in the page as it arrives, so they show at once and search engines can follow their links; before, a script added them.
 - The old set?set=… and packet?set=… addresses go on to the page's own address before anything else loads. It's quicker, and Google Analytics counts the visit once instead of twice.
 - Multiplayer: another player's ▾ arrow shows its rounded outline when you point at it too, not only while it's pressed or its menu is open.
+- Play and Multiplayer: Clear stats is faded and off while there's nothing to clear.
+- The tournaments' dropdown (Play, Multiplayer, Database): its label and its arrow are both outlined while it's pressed or open. The list no longer changes width or jumps sideways as you search it, stays inside the screen on small phones, and stops above the Next and Buzz buttons instead of going under them.
+- Database: the tournaments' dropdown is narrower, and the Years and Rounds sliders are longer. The filters no longer pop in and push the results down while the page loads, and they work before the questions have all arrived.
+- Play: with no starred questions, or settings that match nothing, Next is off. Pressing n still says why ("No starred questions.", "No questions found").
+- Database: the Exact words switch is now called **Search for exact phrase**, as on QB Reader. It works the same, and old links with it still open.
+- Links to isobowl.com open the packet itself (a set's link, the tournament's list of packets). isobowl.com had changed its addresses, and the old ones showed only the tournament's results.
+- On a phone, a long answer uses the whole width, with Stats and Report under it, and a set's table has short headings (TUs, Bonuses).
+- Dialogs open and close at once, as on QB Reader; the fade and slide are gone.
+- Sliders: with both handles on one round the label says "Rounds 1-1" (Years too), and on Database the track no longer moves or changes length as the numbers do.
+- Database: question type, format, difficulty and visual are now four menus, as on QB Reader ("All questions", "Toss-ups", "Bonuses"), instead of eight buttons.
+- Play, Multiplayer and Database: the "Include questions with no round number" switch is gone. Those questions are included with every round, and left out when you pick only some rounds.
+- "Level" (high school or middle school) is now called "Difficulty" on the Database, the Set List and Stats, as on QB Reader.
+- A very long word no longer makes a page scroll sideways on a phone. In Multiplayer, one typed as an answer or in the chat used to push everyone's Buzz button off the screen; long chemical names in some questions ran off the edge too.
+- Phones: the Set List, the Stats tables and the pages of sets with long packet names fit the screen without scrolling sideways.
+- Multiplayer: on a phone held sideways, tapping a player opens their stats on the screen instead of off its left edge. On a phone the question's source is on the left, as in Play.
+- Play: turning a tablet upright during a game closes the settings instead of opening them above the question.
+- Phones and tablets: tapping a question's figure opens it about twice as large, and you drag it to see the rest. Until now the "enlarged" figure was slightly smaller than the one in the question.
+- Set List and set pages: the headings say just "Packets", "Toss-ups" and "Bonuses" ("# of Toss-ups" before, "TUs" on a phone).
 - Database: Back goes to the search before even if you paused while typing the new one. The pause wrote over the search before, and Back could leave the page.

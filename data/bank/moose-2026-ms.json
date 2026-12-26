@@ -1,5 +1,5 @@
 [
-{"rl":"Round Robin 1","r":1,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=1","q":[
+{"rl":"Round Robin 1","r":1,"u":"https://isobowl.com/premier/tournaments/moose-ms/packets/1/print","q":[
 {"i":126678,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"What is the powerhouse of the cell?","a":{"t":"The Mitochondrion","l":"X"},"c":{"W":"One molecule of ATP","X":"The Mitochondrion","Y":"Glycogen","Z":"The disease entitled Diabetes"}},
 {"i":126679,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"By what process does a eukaryotic mother cell divide into two genetically identical daughter cells?","a":{"t":"Mitosis","l":"W"},"c":{"W":"Mitosis","X":"Meiosis","Y":"Conjugation","Z":"Budding"}},
 {"i":126680,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"On his avocado farm, Liam has been working very hard and now has roughly 6.022 × 10^23 avocados. In chemistry, what unit is used to represent 6.022 × 10^23 of something?","a":{"t":"Mole","ax":["mol"]}},
@@ -46,7 +46,7 @@
 {"i":126721,"s":"ess","f":"SA","qt":"bonus","n":22,"q":"What is the name for the area of a glacier where the net snow gain is positive?","a":{"t":"Zone of Accumulation","ax":["zone of net accumulation"]}},
 {"i":126722,"s":"math","f":"SA","qt":"tossup","n":23,"q":"What is the degree measure of an angle that is complementary to a 72-degree angle?","a":{"t":"18"}},
 {"i":126723,"s":"math","f":"SA","qt":"bonus","n":23,"q":"If a cow and a half produce 15 gallons of milk in a day and a half, how much milk would 6 cows produce in a week?","a":{"t":"280"}}]},
-{"rl":"Round Robin 2","r":2,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=2","q":[
+{"rl":"Round Robin 2","r":2,"u":"https://isobowl.com/premier/tournaments/moose-ms/packets/2/print","q":[
 {"i":126724,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"You are playing in a tournament called MOOSE. What trophic level would a moose be in?","a":{"t":"Primary consumer","l":"X"},"c":{"W":"Producer","X":"Primary consumer","Y":"Secondary consumer","Z":"Decomposer"}},
 {"i":126725,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Suppose that intense pollution caused a local moth population to change. Specifically, the vast majority of moths became either completely white or completely black, with very few intermediate colors remaining. What type of selection has occurred?","a":{"t":"Disruptive","l":"X"},"c":{"W":"Directional","X":"Disruptive","Y":"Purifying","Z":"Stabilizing"}},
 {"i":126726,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"By name or number, order the following atoms or ions in terms of increasing radius: 1) F^-; 2) Ne; 3) Na^+","a":{"t":"3, 2, 1"}},
@@ -93,7 +93,7 @@
 {"i":126767,"s":"ess","f":"SA","qt":"bonus","n":22,"q":"Rank the following three reservoirs of water from smallest to largest volume: 1) Lakes and streams; 2) Atmosphere; 3) Groundwater","a":{"t":"2, 1, 3"}},
 {"i":126768,"s":"math","f":"SA","qt":"tossup","n":23,"q":"When Jim was 10, his sister was half his age. If Jim is 30 now, how old is his sister?","a":{"t":"25"}},
 {"i":126769,"s":"math","f":"SA","qt":"bonus","n":23,"q":"What is the area of the circle centered at (0, 3) that passes through the point (4, -5)?","a":{"t":"80π"}}]},
-{"rl":"Round Robin 3","r":3,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=3","q":[
+{"rl":"Round Robin 3","r":3,"u":"https://isobowl.com/premier/tournaments/moose-ms/packets/3/print","q":[
 {"i":126770,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Which of the following processes is NOT an example of asexual reproduction?","a":{"t":"Meiosis","l":"Y"},"c":{"W":"Mitosis","X":"Budding","Y":"Meiosis","Z":"Fission"}},
 {"i":126771,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Which of the following organisms demonstrates radial symmetry?","a":{"t":"Jellyfish","l":"Y"},"c":{"W":"Flatworm","X":"Spider","Y":"Jellyfish","Z":"Bird"}},
 {"i":126772,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"How many moles of oxygen gas are required to form one mole of ozone?","a":{"t":"1.5","ac":["3/2"]}},
@@ -140,7 +140,7 @@
 {"i":126813,"s":"ess","f":"MC","qt":"bonus","n":22,"q":"On the Hertzsprung-Russell diagram, where can most main sequence stars be found?","a":{"t":"Top left to bottom right","l":"X"},"c":{"W":"Top left to bottom left","X":"Top left to bottom right","Y":"Top right to bottom left","Z":"Top right to bottom right"}},
 {"i":126814,"s":"math","f":"SA","qt":"tossup","n":23,"q":"What is the sum of the x and y coordinates of the vertex of the parabola given by the equation f(x) = -2(x-5)^2+3?","a":{"t":"8"}},
 {"i":126815,"s":"math","f":"MC","qt":"bonus","n":23,"q":"Which of the following is closest to the sum of the first 1000 positive integers?","a":{"t":"500,000","l":"Y"},"c":{"W":"5,000","X":"50,000","Y":"500,000","Z":"5,000,000"}}]},
-{"rl":"Round Robin 4","r":4,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=4","q":[
+{"rl":"Round Robin 4","r":4,"u":"https://isobowl.com/premier/tournaments/moose-ms/packets/4/print","q":[
 {"i":126816,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What polysaccharide is found in both the cell walls of fungi and the exoskeletons of crustaceans?","a":{"t":"Chitin"}},
 {"i":126817,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Which of the following best demonstrates an example of allopatric speciation?","a":{"t":"A population speciates after being split into two by a new stream","l":"X"},"c":{"W":"A population develops two incompatible types of mating rituals","X":"A population speciates after being split into two by a new stream","Y":"Some members of the population occupy a different niche within the ecosystem","Z":"Some members of the population duplicate the total number of their chromosomes"}},
 {"i":126818,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"Which of the following compounds can be considered organic?","a":{"t":"Methanol","l":"Z"},"c":{"W":"Carbon Dioxide","X":"Sodium Bicarbonate","Y":"Buckminsterfullerene","Z":"Methanol"}},
@@ -187,7 +187,7 @@
 {"i":126859,"s":"ess","f":"MC","qt":"bonus","n":22,"q":"At a coast in Yash's backyard, high tide is 4.6 meters above the reference level and low tide is 0.8 meters below the reference level. In meters, what is the tidal range?","a":{"t":"5.4","l":"Y"},"c":{"W":"3.8","X":"4.6","Y":"5.4","Z":"6.4"}},
 {"i":126860,"s":"math","f":"SA","qt":"tossup","n":23,"q":"Sets A and B contain four elements each, and their intersection contains two elements. If the universe is composed of eight distinct elements, how many are not contained in either A or B?","a":{"t":"2"}},
 {"i":126861,"s":"math","f":"SA","qt":"bonus","n":23,"q":"What is the area of a right triangle in which one leg has length 24 and the hypotenuse has length 25?","a":{"t":"84"}}]},
-{"rl":"Round Robin 5","r":5,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=5","q":[
+{"rl":"Round Robin 5","r":5,"u":"https://isobowl.com/premier/tournaments/moose-ms/packets/5/print","q":[
 {"i":126862,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"Liam is lactose intolerant and takes lactaid to help him digest lactose. When broken down, what two monomers make up lactose?","a":{"t":"Glucose and galactose"}},
 {"i":126863,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"If an animal has a body that can only be divided by one line of symmetry, it can be described as having what type of symmetry?","a":{"t":"Bilateral"}},
 {"i":126864,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"What is the term for the minimum energy required in order to start a chemical reaction?","a":{"t":"Activation energy","ax":["Ea","activation energy barrier","activation energy (Ea)"]}},
@@ -234,7 +234,7 @@
 {"i":126905,"s":"ess","f":"SA","qt":"bonus","n":22,"q":"In general, stars are assumed to be in what equilibrium state, where the force of its own gravity is balanced out by the pressure from nuclear fusion?","a":{"t":"Hydrostatic equilibrium","ax":["GRAVITATIONAL EQUILIBRIUM","hydrostatic balance"]}},
 {"i":126906,"s":"math","f":"SA","qt":"tossup","n":23,"q":"A right triangle has legs of length 10 cm and 5 cm. In square millimeters, what is the area of this triangle?","a":{"t":"2500","rj":["25","25 cm^2"]}},
 {"i":126907,"s":"math","f":"MC","qt":"bonus","n":23,"q":"Which of the following integers is not divisible by 7?","a":{"t":"3532","l":"X"},"c":{"W":"2121","X":"3532","Y":"6881","Z":"8407"}}]},
-{"rl":"Double Elimination 1","r":6,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=6","q":[
+{"rl":"Double Elimination 1","r":6,"u":"https://isobowl.com/premier/tournaments/moose-ms/packets/6/print","q":[
 {"i":126908,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Mistletoe is an example of what type of organism?","a":{"t":"Parasitic plant","l":"Y"},"c":{"W":"Mutualistic plant","X":"Mutualistic fungus","Y":"Parasitic plant","Z":"Parasitic fungus"}},
 {"i":126909,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"Rhizobium are soil bacteria that are primarily useful to plants for their ability to convert what atmospheric gas into organic compounds?","a":{"t":"Nitrogen","ac":["Dinitrogen","N2"]}},
 {"i":126910,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"Order the following three elements by increasing second ionization energy: 1) Magnesium; 2) Sodium; 3) Chlorine","a":{"t":"1, 3, 2"}},
@@ -281,7 +281,7 @@
 {"i":126951,"s":"ess","f":"SA","qt":"bonus","n":22,"q":"What is the term for a system in which two stars orbit one another?","a":{"t":"Binary","ax":["binary star","binary system"]}},
 {"i":126952,"s":"math","f":"SA","qt":"tossup","n":23,"q":"In the binomial expansion of (3x+2)^3, what is the coefficient of the x^2 term?","a":{"t":"54"}},
 {"i":126953,"s":"math","f":"SA","qt":"bonus","n":23,"q":"At MIT Science Bowl, there was a 32 team double elimination bracket. Given that there were 2 finals rounds, how many total DE games were played?","a":{"t":"63"}}]},
-{"rl":"Double Elimination 2","r":7,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=7","q":[
+{"rl":"Double Elimination 2","r":7,"u":"https://isobowl.com/premier/tournaments/moose-ms/packets/7/print","q":[
 {"i":126954,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"Gymnosperm trees contain two types of cones, one that produces ovules, and the other that produces what substance?","a":{"t":"Pollen"}},
 {"i":126955,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"What group of proteins is integral for DNA packaging and is involved with gene regulation via acetylation and methylation?","a":{"t":"Histones","l":"Y"},"c":{"W":"Gyrases","X":"Acetylases","Y":"Histones","Z":"Helicases"}},
 {"i":126956,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"By name or number, select all of the following three pairs of substances that form interstitial alloys: 1) Carbon and Iron; 2) Tin and Lead; 3) Copper and Zinc","a":{"t":"1"}},
@@ -328,7 +328,7 @@
 {"i":126997,"s":"ess","f":"MC","qt":"bonus","n":22,"q":"Which of the following minerals does not have two planes of cleavage?","a":{"t":"Muscovite","l":"X"},"c":{"W":"Augite","X":"Muscovite","Y":"Plagioclase","Z":"Hornblende"}},
 {"i":126998,"s":"math","f":"SA","qt":"tossup","n":23,"q":"What is the remainder when 100! is divided by 101?","a":{"t":"100"}},
 {"i":126999,"s":"math","f":"SA","qt":"bonus","n":23,"q":"How many two-digit prime numbers have one as their units digit?","a":{"t":"5"}}]},
-{"rl":"Double Elimination 3","r":8,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=8","q":[
+{"rl":"Double Elimination 3","r":8,"u":"https://isobowl.com/premier/tournaments/moose-ms/packets/8/print","q":[
 {"i":127000,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What type of relationship between two organisms is characterized by a prolonged association that both organisms benefit from?","a":{"t":"Mutualism","ac":["Coevolution"],"ax":["mutualistic","mutualistic symbiosis"]}},
 {"i":127001,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Heartburn is a condition commonly treated with medicines such as calcium carbonate or aluminum hydroxide. Which of the following describes how these medicines work?","a":{"t":"They neutralize stomach acids","l":"Z"},"c":{"W":"They block pain signals from returning from the esophagus","X":"They increase viscosity of stomach mucus","Y":"They inhibit parietal cells","Z":"They neutralize stomach acids"}},
 {"i":127002,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"In the fission of Uranium-236 into Barium-141 and Krypton-92, how many neutrons are produced?","a":{"t":"3"}},
@@ -375,7 +375,7 @@
 {"i":127043,"s":"ess","f":"MC","qt":"bonus","n":22,"q":"Naman has a white dwarf of mass 1.3 solar masses. If Naman slowly adds mass to the white dwarf, which of the following best describes what will happen to it?","a":{"t":"It will shrink, and then violently explode into a Type Ia supernova","l":"Y"},"c":{"W":"It will expand, and then violently explode into a Type Ia supernova","X":"It will expand, and then violently explode into a Type Ib supernova","Y":"It will shrink, and then violently explode into a Type Ia supernova","Z":"It will shrink, and then violently explode into a Type Ib supernova"}},
 {"i":127044,"s":"math","f":"SA","qt":"tossup","n":23,"q":"According to the Division Algorithm, what is the remainder when 111 is divided by 12?","a":{"t":"3"}},
 {"i":127045,"s":"math","f":"SA","qt":"bonus","n":23,"q":"What is the coefficient of the x^3 term in the product of the following two quadratic polynomials: x^2 + 4x - 8 and 3x^2 - 5x - 1?","a":{"t":"7"}}]},
-{"rl":"Double Elimination 4","r":9,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=9","q":[
+{"rl":"Double Elimination 4","r":9,"u":"https://isobowl.com/premier/tournaments/moose-ms/packets/9/print","q":[
 {"i":127046,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"Where in the cell does glycolysis, the first stage of aerobic respiration, occur?","a":{"t":"Cytoplasm","ac":["Cytosol"]}},
 {"i":127047,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"The process of crossing over is most likely to occur in which of the following types of cells?","a":{"t":"Oocyte","l":"W"},"c":{"W":"Oocyte","X":"Hepatocyte","Y":"Skin cell","Z":"Muscle cell"}},
 {"i":127048,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"What is the azimuthal, or angular momentum, quantum number of the outermost electron of the sodium ion?","a":{"t":"1"}},
@@ -422,7 +422,7 @@
 {"i":127089,"s":"ess","f":"SA","qt":"bonus","n":22,"q":"What term describes an igneous texture in which large crystals are embedded in a much finer-grained groundmass?","a":{"t":"Porphyritic"}},
 {"i":127090,"s":"math","f":"SA","qt":"tossup","n":23,"q":"A circular target is made of five regions bounded by equally-spaced concentric circles. What percent of the total area of the target is in its second largest ring?","a":{"t":"28"}},
 {"i":127091,"s":"math","f":"SA","qt":"bonus","n":23,"q":"A square is inscribed in a triangle with side lengths 3, 4, and 5, with one corner at the right angle and the other corner on the triangle's hypotenuse. What is the area of this square?","a":{"t":"144/49"}}]},
-{"rl":"Double Elimination 5","r":10,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=10","q":[
+{"rl":"Double Elimination 5","r":10,"u":"https://isobowl.com/premier/tournaments/moose-ms/packets/10/print","q":[
 {"i":127092,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Saplings tend to be equally spaced apart because their roots prevent other seeds from taking root nearby. This results in what type of dispersion pattern?","a":{"t":"Uniform","l":"W"},"c":{"W":"Uniform","X":"Clumped","Y":"Random","Z":"Gamma"}},
 {"i":127093,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Tubers are modified forms of which of the following plant structures?","a":{"t":"Stem","l":"Z"},"c":{"W":"Bark","X":"Leaf","Y":"Seed","Z":"Stem"}},
 {"i":127094,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"What is the term for a substance that is added to a reaction to slow it down?","a":{"t":"Inhibitor"}},
@@ -469,7 +469,7 @@
 {"i":127135,"s":"ess","f":"SA","qt":"bonus","n":22,"q":"Rank the following three components of seawater in order of increasing residence time: 1) Iron; 2) Chloride; 3) Water","a":{"t":"1, 3, 2"}},
 {"i":127136,"s":"math","f":"SA","qt":"tossup","n":23,"q":"Identify all of the following three statements that are true of the Euler Totient Function: 1) The value of the function is always less than the input value; 2) The function determines how many prime factors a number has; 3) The function can never equal 0","a":{"t":"3"}},
 {"i":127137,"s":"math","f":"SA","qt":"bonus","n":23,"q":"By name or number, order the following numbers by increasing value: 1) Graham's number; 2) TREE(3); 3) Googolplex","a":{"t":"3, 1, 2"}}]},
-{"rl":"Double Elimination 6","r":11,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=11","q":[
+{"rl":"Double Elimination 6","r":11,"u":"https://isobowl.com/premier/tournaments/moose-ms/packets/11/print","q":[
 {"i":127138,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Which of the following types of lipids is considered to be beneficial for cardiovascular health when it is present in the blood in higher quantities?","a":{"t":"High-density lipoprotein","l":"Y"},"c":{"W":"Trans fatty acids","X":"Triglycerides","Y":"High-density lipoprotein","Z":"Low-density lipoprotein"}},
 {"i":127139,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"P680 and P700 are the primary two reaction centers involved in photosynthesis, named after the wavelengths in nanometers that activate these centers. What color do these wavelengths correspond to?","a":{"t":"Red","l":"X"},"c":{"W":"Yellow","X":"Red","Y":"Blue","Z":"Green"}},
 {"i":127140,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"A reaction A + B -> C has an experimentally-determined rate law Rate = k[A]^1.2[B]^0.5. To one significant figure, what is the order of this reaction?","a":{"t":"2"}},
@@ -516,7 +516,7 @@
 {"i":127181,"s":"ess","f":"SA","qt":"bonus","n":22,"q":"By name or number, identify all of the following four minerals that are sulfates: 1) Barite; 2) Halite; 3) Gypsum; 4) Fluorite","a":{"t":"1, 3"}},
 {"i":127182,"s":"math","f":"MC","qt":"tossup","n":23,"q":"Which of the following regular polygons CANNOT, by itself, tile a plane with no gaps or overlaps?","a":{"t":"Regular pentagon","l":"X"},"c":{"W":"Equilateral triangle","X":"Regular pentagon","Y":"Square","Z":"Regular hexagon"}},
 {"i":127183,"s":"math","f":"SA","qt":"bonus","n":23,"q":"A coin of radius 1 rolls without slipping around the outside of a fixed coin of radius 3 until it returns to its starting position. How many complete rotations does the rolling coin make about its own center?","a":{"t":"4"}}]},
-{"rl":"Double Elimination 7","r":12,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=12","q":[
+{"rl":"Double Elimination 7","r":12,"u":"https://isobowl.com/premier/tournaments/moose-ms/packets/12/print","q":[
 {"i":127184,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"The alveoli of the lungs are kept from collapsing by what substance, which is made of phospholipids and proteins, that decreases alveolar surface tension?","a":{"t":"Pulmonary surfactant","ac":["Surfactant"],"ax":["lung surfactant"]}},
 {"i":127185,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"What is the term for the process by which some angiosperms lose their leaves in the autumn?","a":{"t":"Abscission","l":"W"},"c":{"W":"Abscission","X":"Senescence","Y":"Transpiration","Z":"Guttation"}},
 {"i":127186,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"By name or number, identify all of the following three that are colligative properties: 1) Surface tension; 2) Osmotic pressure; 3) Boiling point elevation","a":{"t":"2, 3"}},
@@ -563,7 +563,7 @@
 {"i":127227,"s":"ess","f":"SA","qt":"bonus","n":22,"q":"During the triple-alpha process, two helium nuclei fuse to form what short-lived intermediate nucleus?","a":{"t":"Beryllium-8","ac":["Be-8"],"rj":["Beryllium","Be"]}},
 {"i":127228,"s":"math","f":"MC","qt":"tossup","n":23,"q":"The continuum hypothesis states that there is no set whose cardinality is strictly between the cardinalities of which two sets?","a":{"t":"The rational numbers and the real numbers","l":"Y"},"c":{"W":"The integers and the rational numbers","X":"The rational numbers and the algebraic numbers","Y":"The rational numbers and the real numbers","Z":"The real numbers and the complex numbers"}},
 {"i":127229,"s":"math","f":"SA","qt":"bonus","n":23,"q":"In the ring of integers modulo 14, what is the sum of the integers from 1 to 12 inclusive?","a":{"t":"8"}}]},
-{"rl":"Double Elimination 8","r":13,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=13","q":[
+{"rl":"Double Elimination 8","r":13,"u":"https://isobowl.com/premier/tournaments/moose-ms/packets/13/print","q":[
 {"i":127230,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Which of the following best describes the differentiating characteristic of gnathostomes amongst fish?","a":{"t":"Having jaws","l":"X"},"c":{"W":"Having fins","X":"Having jaws","Y":"Having brains","Z":"Having lungs"}},
 {"i":127231,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"Sickle cell disease is inherited in an autosomal recessive pattern. If one homozygous wildtype parent and one carrier of the disease have a child, what is the likelihood that their child has the disease?","a":{"t":"0"}},
 {"i":127232,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"The compound C3H4 is what kind of hydrocarbon?","a":{"t":"Alkyne","l":"Y"},"c":{"W":"Alkane","X":"Alkene","Y":"Alkyne","Z":"Arene"}},
@@ -610,7 +610,7 @@
 {"i":127273,"s":"ess","f":"MC","qt":"bonus","n":22,"q":"What is the name for the maximum mass a cold non-rotating neutron star can have before it collapses under its own gravity?","a":{"t":"TOV limit","l":"Y"},"c":{"W":"Eddington limit","X":"Chandrasekhar limit","Y":"TOV limit","Z":"Roche limit"}},
 {"i":127274,"s":"math","f":"SA","qt":"tossup","n":23,"q":"Express the sum of the repeating decimals 0.272727... and 0.363636... as a common fraction in lowest terms.","a":{"t":"7/11"}},
 {"i":127275,"s":"math","f":"SA","qt":"bonus","n":23,"q":"Two points are chosen independently and uniformly at random on the circumference of a circle. What is the probability that the chord connecting them is longer than the side of an equilateral triangle inscribed in the circle?","a":{"t":"1/3"}}]},
-{"rl":"Double Elimination 9","r":14,"u":"https://isobowl.com/premier/tournaments/moose-ms?round=14","q":[
+{"rl":"Double Elimination 9","r":14,"u":"https://isobowl.com/premier/tournaments/moose-ms/packets/14/print","q":[
 {"i":127276,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Which aquatic environment would typically have the least amount of dissolved oxygen, and would be where you would be most likely to find air-breathing fish?","a":{"t":"A slow-moving tropical river","l":"W"},"c":{"W":"A slow-moving tropical river","X":"A fast-moving mountain stream","Y":"A polar sea","Z":"A lake in the boreal forest"}},
 {"i":127277,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"Timothy the bee is flying in a courtyard when he catches the scent of a female bee. Upon closer inspection, and several failed attempts to mate, however, he notices that the female bee is actually an orchid that looks and smells like a female bee. Which of the following types of mimicry could the orchid be exhibiting?","a":{"t":"Pouyannian","l":"X"},"c":{"W":"Gilbertian","X":"Pouyannian","Y":"Batesian","Z":"Wasmannian"}},
 {"i":127278,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"Kiran is studying a trigonal bipyramidal compound, and is attempting to measure the angles between various bonds. By name or number, rank the following three pairs of neighboring atoms by increasing bond angle: 1) Axial, axial; 2) Axial, equatorial; 3) Equatorial, equatorial","a":{"t":"2, 3, 1"}},

@@ -21,7 +21,6 @@
     mode: 'random',
     tournaments: [],
     roundRange: null,
-    includeUnlabeled: true,
     rebuzz: false,
     timer: true,
   };
@@ -39,7 +38,6 @@
       subjects,
       tournaments: settings.tournaments.length ? new Set(settings.tournaments) : null,
       roundRange: settings.roundRange,
-      includeUnlabeled: settings.includeUnlabeled !== false,
     });
   }
   // The questions to read, in order: the starred questions or the questions
@@ -71,26 +69,34 @@
     return SBData.parts.size >= Math.min(SBData.FIRST_FILES, SBData.meta.tournaments.length);
   }
   // Before the first question: Start (Next) works once enough has arrived.
+  // With no question to play (no stars in Starred mode, or settings nothing
+  // matches) Next is off, before the first question and after any other, and
+  // the n key says why in an alert (nextKey). (Since December 24, 2026; Next
+  // stayed on and gave the alert itself.)
+  let nothingMatches = false;
   function refreshStart() {
+    if (runtime.phase === 'reveal') { if (!waitingForMore) setNextButtonMode(nothingMatches ? 'disabled' : 'next'); return; }
     if (session.index >= 0 || runtime.phase !== 'idle') return;
-    setNextButtonMode(enoughLoaded() && !bankFailed ? 'start' : 'disabled');
+    setNextButtonMode(enoughLoaded() && !bankFailed && !nothingMatches ? 'start' : 'disabled');
   }
 
   // Starring or unstarring a question changes the starred count.
-  SBData.bookmarks.onChange(() => { if (settings.mode === 'starred') updateMatchCount(); });
+  SBData.bookmarks.onChange(() => { if (settings.mode === 'starred') { updateMatchCount(); refreshStart(); } });
 
   function updateMatchCount(matches) {
     const el = document.getElementById('matchCount');
     // The sidebar shows before the question bank has arrived.
     if (!someLoaded()) { el.textContent = 'Loading questions…'; return; }
     const n = (matches || matchingQuestions()).length;
+    nothingMatches = !n;
     if (settings.mode === 'starred') {
       // How many starred questions there are (December 13, 2026). Until the
       // whole bank is in, the count of stars stands in for the questions
       // found so far.
       const total = bankComplete() ? n : Math.max(n, SBData.bookmarks.getAll().size);
       el.textContent = total ? `${total.toLocaleString()} starred question${total === 1 ? '' : 's'}` : '';
-      document.getElementById('starredInfo').textContent = n || !bankComplete() ? '' : 'No starred questions.';
+      // (With no stars at all there's no need to wait for the bank.)
+      document.getElementById('starredInfo').classList.toggle('d-none', !!n || !(bankComplete() || !SBData.bookmarks.getAll().size));
     } else {
       const sofar = bankComplete() ? '' : ' so far (the rest are still loading)';
       el.textContent = `${n.toLocaleString()} question${n === 1 ? '' : 's'} match your settings${sofar}${SBData.missingText()}`;
@@ -162,9 +168,6 @@
       maxRound,
       onChange: (lo, hi) => { settings.roundRange = [lo, hi]; onSettingsChange(); },
     });
-    const unlabeled = document.getElementById('toggleUnlabeled');
-    unlabeled.checked = settings.includeUnlabeled !== false;
-    unlabeled.addEventListener('change', () => { settings.includeUnlabeled = unlabeled.checked; unlabeled.blur(); onSettingsChange(); });
     scopeRounds();
 
     // Switches.
@@ -212,8 +215,6 @@
     scopeRounds();
     subjects.clear();
     categories.sync();
-    settings.includeUnlabeled = true;
-    document.getElementById('toggleUnlabeled').checked = true;
     roundSliderApi.reset(); // reports the full range, which saves and recounts
     settings.roundRange = null;
     onSettingsChange();
@@ -258,6 +259,10 @@
     if (!WIDE.matches) document.getElementById('settings').classList.remove('show');
   }
 
+  // A window made narrow mid-game (a tablet turned upright) closes them too,
+  // or they'd open above the question and push it off the screen.
+  WIDE.addEventListener('change', () => { if (session.index >= 0) hideSettingsOnPhone(); });
+
   /* ================= GAME STATE ================= */
   const session = {
     queue: [], index: -1,
@@ -286,11 +291,14 @@
   };
   function sessionActive() { return runtime.phase !== 'idle' && runtime.phase !== 'done'; }
 
+  // As on QB Reader.
+  function nothingToPlayAlert() {
+    window.alert(settings.mode === 'starred' ? 'No starred questions.' : 'No questions found');
+  }
   function startSession() {
     const pool = buildPool();
     if (!pool.length) {
-      // As on QB Reader, an alert, and nothing starts.
-      window.alert(settings.mode === 'starred' ? 'No starred questions.' : 'No questions found');
+      nothingToPlayAlert(); // and nothing starts
       return;
     }
     session.queue = pool;
@@ -306,11 +314,13 @@
     const seen = session.correct + session.incorrect + session.skipped;
     document.getElementById('statline').textContent =
       `${session.correct}/${session.incorrect} with ${seen} question${seen === 1 ? '' : 's'} seen (${session.points} pts, celerity: ${celerityText(session.celeritySum, session.celerityCount)})`;
+    SBPlay.setClearStats(document.getElementById('clearStats'), seen > 0);
   }
 
   // Clear stats, as on QB Reader: the session's counts, points and celerity
   // start again from zero; the questions and the history stay.
   function clearStats() {
+    if (document.getElementById('clearStats').classList.contains('disabled')) return;
     Object.assign(session, { correct: 0, incorrect: 0, skipped: 0, points: 0, celeritySum: 0, celerityCount: 0 });
     // The answer on screen was counted before the clear: overriding it now
     // changes its grade, not the fresh counts.
@@ -571,7 +581,7 @@
     document.getElementById('pauseBtn').disabled = true;
     document.getElementById('answerRow').classList.add('d-none');
     resetTimer();
-    setNextButtonMode('next');
+    refreshStart(); // Next, unless nothing is left to play
     showReveal();
   }
 
@@ -703,6 +713,9 @@
     const mode = document.getElementById('nextBtn').dataset.mode;
     if (mode === 'next') nextQuestion();
     else if (mode === 'start') startSession();
+    // Off because there's nothing to play, not because questions are still
+    // loading or one is being answered.
+    else if (nothingMatches && (runtime.phase === 'reveal' ? !waitingForMore : runtime.phase === 'idle' && enoughLoaded() && !bankFailed)) nothingToPlayAlert();
   }
   function setBuzzEnabled(on) { document.getElementById('buzzBtn').disabled = !on; }
 
@@ -806,7 +819,7 @@
   function maybeAutoStart() {
     if (!autoStart || bankFailed || session.index >= 0 || !enoughLoaded()) return;
     autoStart = false;
-    startSession();
+    if (!nothingMatches) startSession();
   }
 
   // The questions still to come have run out, but more files are on the

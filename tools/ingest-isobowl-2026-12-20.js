@@ -125,7 +125,7 @@ function add(dir) {
       }
       const key = round.roundNumber;
       const target = x.flag ? removed : packets;
-      if (!target.has(key)) target.set(key, { rl: roundLabel(round.name, key), r: key, u: `https://isobowl.com/premier/tournaments/${t.iso}?round=${key}`, q: [] });
+      if (!target.has(key)) target.set(key, { rl: roundLabel(round.name, key), r: key, u: `https://isobowl.com/premier/tournaments/${t.iso}/packets/${key}/print`, q: [] });
       if (x.flag) q.x = x.flag;
       target.get(key).q.push(q);
     }

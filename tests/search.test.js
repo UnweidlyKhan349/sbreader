@@ -88,7 +88,7 @@ test('the year range keeps only the tournaments of those years', () => {
 
 test('a set page links its whole tournament where the packets point to one place', () => {
   const src = (slug) => SBData.tournamentSourceUrl(SBData.meta.tournaments.find((t) => t.slug === slug), SBPlay.packetsOf(slug));
-  assert.strictEqual(src('ncb-fall-2026'), 'https://isobowl.com/premier/tournaments/national-chemistry-bowl');
+  assert.strictEqual(src('ncb-fall-2026'), 'https://isobowl.com/premier/tournaments/national-chemistry-bowl/packets');
   assert.strictEqual(src('nsb-regs'), 'https://science.osti.gov/wdts/nsb/Regional-Competitions/Resources/HS-Sample-Questions');
   assert.match(src('clash-2026-hs'), /^https:\/\/drive\.google\.com\/drive\/folders\//);
   // A set mostly on LeBot links its scibowl.live page, whose list opens each

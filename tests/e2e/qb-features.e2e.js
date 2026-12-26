@@ -85,6 +85,23 @@ test('Database: a year slider, before the rounds, narrows the results', async ()
   const [rounds, years] = [await box('#roundSlider'), await box('#yearSlider')];
   assert.ok(rounds.x > years.x + years.width - 1 && Math.abs(years.y - rounds.y) < 5, 'beside the round slider, on its left');
   assert.match(await page.locator('#yearRangeLabel').innerText(), /^Years \d{4}-\d{4}$/);
+  // The numbers changing doesn't move or resize a track, down to both handles
+  // on one value ("Rounds 1-1").
+  const tracks = await page.evaluate(() => ['round', 'year'].map((k) => {
+    const [mn, mx] = document.querySelectorAll(`#${k}Slider input`);
+    const [lo, hi] = [+mn.min, +mn.max];
+    const label = document.getElementById(k + 'RangeLabel');
+    const seen = [[lo, lo], [lo, lo + 1], [lo + 9, lo + 10], [hi, hi], [lo, hi]].map(([a, z]) => {
+      mn.value = lo; mx.value = z; mx.dispatchEvent(new Event('input'));
+      mn.value = a; mn.dispatchEvent(new Event('input'));
+      const r = document.getElementById(k + 'Slider').getBoundingClientRect();
+      return [label.textContent, r.left + ' ' + r.width];
+    });
+    return { first: seen[0][0], sizes: new Set(seen.map((x) => x[1])).size };
+  }));
+  assert.match(tracks[0].first, /^Rounds 1-1$/);
+  assert.match(tracks[1].first, /^Years (\d{4})-\1$/);
+  assert.deepStrictEqual(tracks.map((t) => t.sizes), [1, 1]);
   await page.evaluate(() => { const el = document.getElementById('yearMin'); el.value = 2025; el.dispatchEvent(new Event('input', { bubbles: true })); });
   await page.waitForTimeout(300);
   const some = await results(page);
@@ -233,7 +250,6 @@ test('a second alert or question opened over one answers the first, and waits fo
     const firstAnswer = await first;
     document.getElementById('confirm-modal-ok').click();
     const secondAnswer = await second;
-    await new Promise((res) => setTimeout(res, 500)); // (the fade out)
     return { whileOpen, after: log, firstAnswer, secondAnswer, backdrops: document.querySelectorAll('.modal-backdrop').length, open: SBSite.modalOpen() };
   });
   assert.deepStrictEqual(r, { whileOpen: ['one'], after: ['one', 'two'], firstAnswer: false, secondAnswer: true, backdrops: 0, open: false });
@@ -314,7 +330,7 @@ test('Set and packet pages link their sources; packet questions have no tag line
   const ctx = await newContext(browser);
   const set = await openPage(ctx, server.url + 'sets/ncb-fall-2026/');
   await set.waitForSelector('.set-source', { timeout: 30000 });
-  assert.strictEqual(await set.locator('.set-source a').getAttribute('href'), 'https://isobowl.com/premier/tournaments/national-chemistry-bowl');
+  assert.strictEqual(await set.locator('.set-source a').getAttribute('href'), 'https://isobowl.com/premier/tournaments/national-chemistry-bowl/packets');
   const packet = await openPage(ctx, server.url + 'sets/lost-3-hs/1');
   await packet.waitForSelector('.packet-question', { timeout: 30000 });
   assert.strictEqual(await packet.locator('.set-source a').innerText(), 'Source packet');
@@ -348,7 +364,7 @@ test('Set and packet pages link their sources; packet questions have no tag line
   await ctx.close();
 });
 
-test('Database: Exact words finds whole words only, marks only them, and a wrong choice or an accepted answer is searched', async () => {
+test('Database: Search for exact phrase finds whole words only, marks only them, and a wrong choice or an accepted answer is searched', async () => {
   const ctx = await newContext(browser);
   const page = await openPage(ctx, server.url + 'database');
   await page.waitForFunction(() => /Showing/.test(document.getElementById('resultCount').textContent), null, { timeout: 60000 });
@@ -380,6 +396,134 @@ test('Database: Exact words finds whole words only, marks only them, and a wrong
   await ctx.close();
 });
 
+// UI audit of December 24, 2026: the filters and the first result were drawn
+// in place of a much shorter page once the bank had arrived.
+for (const [width, height] of [[320, 568], [768, 700], [1300, 800]]) {
+  test(`Database at ${width} px: nothing moves as the filters and the bank arrive, and a filter picked early counts`, async () => {
+    const ctx = await newContext(browser, { viewport: { width, height } });
+    const page = await ctx.newPage();
+    const gate = () => { let open; const wait = new Promise((r) => { open = r; }); return { open, wait }; };
+    const meta = gate(); const bank = gate();
+    await page.route(/data\/meta\.json/, async (r) => { await meta.wait; await r.continue(); });
+    await page.route(/data\/bank\//, async (r) => { await bank.wait; await r.continue(); });
+    await page.goto(server.url + 'database', { waitUntil: 'commit' });
+    await page.waitForSelector('.dropdown-checklist');
+    const layout = () => page.evaluate(() => ['results', 'yearSlider', 'roundSlider', 'subjectChips', 'qtypeSelect', 'visualSelect'].map((id) => {
+      const r = document.getElementById(id).getBoundingClientRect();
+      return [id, r.left, r.top + window.scrollY, r.width].join(' ');
+    }));
+    const chips = () => page.locator('.filter-groups .chip').allInnerTexts();
+    const before = await layout();
+    const names = await chips();
+    assert.doesNotMatch(await page.locator('#roundRangeLabel').innerText(), /\d/, 'no made-up range');
+    meta.open();
+    await page.waitForFunction(() => /\d/.test(document.getElementById('yearRangeLabel').textContent));
+    assert.deepStrictEqual(await layout(), before);
+    assert.deepStrictEqual(await chips(), names, 'database.html lists the boxes js/database.js makes');
+    assert.deepStrictEqual(await page.evaluate(() => ['qtype', 'format', 'level'].map((k) => [...document.getElementById(k + 'Select').options].map((o) => o.value).filter(Boolean).sort().join())),
+      await page.evaluate(() => ['qtypes', 'formats', 'levels'].map((k) => [...SBData.meta[k]].sort().join())), 'and every type, format and level');
+    await page.locator('#subjectChips .chip[data-subject="phys"]').click();
+    assert.strictEqual(await page.locator('#subjectChips .chip.active').innerText(), 'Physics');
+    bank.open();
+    await page.waitForFunction(() => /seconds/.test(document.getElementById('resultCount').textContent), null, { timeout: 60000 });
+    assert.deepStrictEqual(await layout(), before);
+    assert.match(await page.locator('.q-card-title-text').first().innerText(), /Physics/);
+    assert.match(page.url(), /\?subject=phys$/);
+    await ctx.close();
+  });
+}
+
+test('Database: one menu each for type, format, difficulty and visual, in the address and cleared with the rest', async () => {
+  const ctx = await newContext(browser);
+  const page = await openPage(ctx, server.url + 'database');
+  const loaded = (p) => p.waitForFunction(() => /seconds\)/.test(document.getElementById('resultCount').textContent), null, { timeout: 60000 });
+  await loaded(page);
+  const all = await results(page);
+  const IDS = ['qtypeSelect', 'formatSelect', 'levelSelect', 'visualSelect'];
+  const picked = (p) => p.evaluate((ids) => ids.map((id) => document.getElementById(id).selectedOptions[0].textContent), IDS);
+  assert.deepStrictEqual(await picked(page), ['All questions', 'All formats', 'All difficulties', 'Visual and text']);
+  for (const [id, value] of [['qtypeSelect', 'tossup'], ['formatSelect', 'MC'], ['levelSelect', 'ms']]) {
+    const before = await results(page);
+    await page.locator('#' + id).selectOption(value);
+    assert.ok(await results(page) < before, id);
+  }
+  await page.locator('#visualSelect').selectOption('text');
+  assert.strictEqual(new URL(page.url()).search, '?qtype=tossup&format=MC&level=ms&visual=text');
+  const again = await openPage(ctx, page.url());
+  await loaded(again);
+  assert.deepStrictEqual(await picked(again), ['Toss-ups', 'Multiple Choice', 'Middle School', 'Text only']);
+  assert.strictEqual(await results(again), await results(page));
+  // A link from when both of a pair could be on, and the round switch off.
+  const old = await openPage(ctx, server.url + 'database?qtype=tossup,bonus&level=hs&includeUnlabeled=false');
+  await loaded(old);
+  assert.deepStrictEqual(await picked(old), ['All questions', 'All formats', 'High School', 'Visual and text']);
+  assert.strictEqual(new URL(old.url()).search, '?level=hs');
+  // Part of the rounds leaves out questions with no round number.
+  await page.locator('#clearFilters').click();
+  assert.deepStrictEqual(await picked(page), ['All questions', 'All formats', 'All difficulties', 'Visual and text']);
+  assert.strictEqual(await results(page), all);
+  await page.evaluate(() => { const el = document.getElementById('roundMax'); el.value = 2; el.dispatchEvent(new Event('input')); });
+  assert.strictEqual(await results(page), await page.evaluate(() => SBData.questions.filter((q) => q.round === 1 || q.round === 2).length));
+  assert.deepStrictEqual([...page.errors, ...again.errors, ...old.errors], []);
+  await ctx.close();
+});
+
+test('Database: the filters fit at every screen size, with no menu cut off', async () => {
+  const ctx = await newContext(browser);
+  const page = await openPage(ctx, server.url + 'database');
+  await page.waitForFunction(() => /seconds\)/.test(document.getElementById('resultCount').textContent), null, { timeout: 60000 });
+  for (const width of [320, 349, 350, 360, 390, 399, 400, 430, 575, 576, 767, 768, 820, 991, 992, 1024, 1199, 1200, 1440, 1920]) {
+    await page.setViewportSize({ width, height: 800 });
+    const r = await page.evaluate(() => {
+      const box = (el) => el.getBoundingClientRect();
+      const menus = [...document.querySelectorAll('.filter-selects select')];
+      const probe = document.createElement('span');
+      probe.style.cssText = 'position:absolute;visibility:hidden;white-space:nowrap';
+      document.body.appendChild(probe);
+      const cut = menus.filter((m) => {
+        const c = getComputedStyle(m);
+        probe.style.font = c.font;
+        const widest = Math.max(...[...m.options].map((o) => { probe.textContent = o.textContent; return box(probe).width; }));
+        return widest > m.clientWidth - parseFloat(c.paddingLeft) - parseFloat(c.paddingRight) + 0.5;
+      }).map((m) => m.id);
+      probe.remove();
+      const [s, f] = [box(document.getElementById('subjectChips')), box(document.querySelector('.filter-selects'))];
+      return {
+        cut, sideways: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+        rows: new Set(menus.map((m) => Math.round(box(m).top))).size,
+        beside: f.left > s.right - 1, level: Math.abs(f.top - s.top) < 1 && Math.abs(f.bottom - s.bottom) < 1, right: Math.abs(f.right - box(document.getElementById('randomBtn')).right) < 1,
+      };
+    });
+    const at = `at ${width} px: ${JSON.stringify(r)}`;
+    assert.deepStrictEqual(r.cut, [], at);
+    assert.strictEqual(r.sideways, 0, at);
+    assert.strictEqual(r.rows, width < 360 ? 4 : width >= 768 && width < 992 ? 1 : 2, at);
+    assert.ok(r.right, at);
+    assert.strictEqual(r.beside, width >= 992, at);
+    if (width >= 992) assert.ok(r.level, at);
+  }
+  await ctx.close();
+});
+
+test('on a phone a long answer takes the card\'s width with its links under it, and a set\'s table has short headings', async () => {
+  const ctx = await newContext(browser, { viewport: { width: 320, height: 568 } });
+  const page = await openPage(ctx, server.url + 'database');
+  await page.waitForFunction(() => /seconds/.test(document.getElementById('resultCount').textContent), null, { timeout: 60000 });
+  const lines = await page.evaluate(() => [...document.querySelectorAll('.q-card .q-card-answer-row')].map((l) => {
+    const [text, links, line] = [l.querySelector('.flex-grow-1'), l.querySelector('.q-card-links'), l].map((x) => x.getBoundingClientRect());
+    return { under: links.top >= text.bottom - 4, full: text.width > line.width - 2, tall: text.height > 30, right: Math.abs(links.right - line.right) < 2 };
+  }));
+  assert.ok(lines.some((l) => l.under) && lines.some((l) => !l.under), 'both kinds are on the page');
+  for (const l of lines) assert.ok(l.right && (l.tall ? l.under && l.full : true), JSON.stringify(l));
+  assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth));
+  const set = await openPage(ctx, server.url + 'sets/mit-2026/');
+  await set.waitForSelector('#setPage table', { timeout: 30000 });
+  assert.deepStrictEqual((await set.locator('#setPage thead th').allInnerTexts()).slice(2), ['Toss-ups', 'Bonuses']);
+  assert.ok(await set.locator('#setPage thead tr').evaluate((r) => r.offsetHeight) < 75, 'two lines at most');
+  await set.setViewportSize({ width: 800, height: 700 });
+  assert.deepStrictEqual((await set.locator('#setPage thead th').allInnerTexts()).slice(2), ['Toss-ups', 'Bonuses']);
+  await ctx.close();
+});
 
 test('Database: a search made while the page is still loading is done once the bank is in', async () => {
   const ctx = await newContext(browser);

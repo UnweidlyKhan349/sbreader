@@ -39,7 +39,7 @@ async function pool(items, limit, fn) {
 function sourceKind(url) {
   const u = String(url || '');
   if (/^https:\/\/scibowldb\.com\/(tossup|bonus)\/\d+$/.test(u)) return 'scibowldb';
-  if (/^https:\/\/isobowl\.com\/premier\/tournaments\/[^/?#]+\?round=\d+/.test(u)) return 'isobowl';
+  if (/^https:\/\/isobowl\.com\/premier\/tournaments\/[^/?#]+\/packets\/\d+\/print$/.test(u)) return 'isobowl';
   if (/^https:\/\/speriphery\.com\/query$/.test(u)) return 'speriphery';
   if (/^https:\/\/drive\.google\.com\/drive\/folders\//.test(u)) return 'drive-folder';
   if (/^https:\/\/drive\.google\.com\/file\/d\//.test(u)) return 'drive-file';
