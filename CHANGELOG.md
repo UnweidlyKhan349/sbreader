@@ -584,7 +584,7 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - On an iPhone, tapping the Database's page number or the search in the tournament list no longer zooms the page in.
 - Database: a search made, or still being typed, while the page says "Loading…" is done once the questions are in. On a slow phone it was forgotten, or lost its last letters, and every question was listed instead.
 - On an iPhone, two quick taps on a button (Next, Next) no longer zoom the page in (pinching still does), and holding one down no longer selects the text around it.
-- Every question was read again for facts, answered before its key was seen. About 3,960 were corrected: a wrong key, a false word in the question, or a second right answer that was refused. 1,200 biology questions still wait for a second opinion. The set and packet pages keep the packets' words.
+- Every question was read again for facts, answered before its key was seen. About 3,960 were corrected: a wrong key, a false word in the question, or a second right answer that was refused. The set and packet pages keep the packets' words.
 - Visits from a bot that says it comes from aocr.org are no longer counted in Google Analytics. It was about 30% of the users counted in the four weeks to December 22, 2026.
 - Search: the sitemap gives each set and packet page the day its words last changed, instead of the day of the last deploy for all of them.
 - Set List: the sets are in the page as it arrives, so they show at once and search engines can follow their links; before, a script added them.
@@ -610,3 +610,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Set List and set pages: the headings say just "Packets", "Toss-ups" and "Bonuses" ("# of Toss-ups" before, "TUs" on a phone).
 - Database: Back goes to the search before even if you paused while typing the new one. The pause wrote over the search before, and Back could leave the page.
 - Safari on a Mac: Tab in a dialog goes to its next button. Safari skips buttons, so Tab left the dialog.
+- The last 1,200 biology questions of that reading were graded by another reviewer, and 308 were changed: 27 answer keys, 293 wordings (a false word, a missing condition, a choice that was also right) and one question left out. The set and packet pages keep the packets' words.

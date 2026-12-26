@@ -37,7 +37,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Earth and Space Scrimmage 2024 | 250 |  | hs |
 | Earth and Space Scrimmage 2025 | 340 |  | hs |
 | ESBOT 1 | 564 |  | hs |
-| ESBOT 2 | 597 | 30 | hs |
+| ESBOT 2 | 596 | 30 | hs |
 | Evan Zhong Study Sets | 166 |  | hs |
 | Fall 2023 | 642 | 22 | hs |
 | FE!M 2025 | 602 | 5 | hs |
@@ -121,4 +121,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 368 | 5 | hs |
 | WSBT | 459 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (117)** | **109,609** | **611** | |
+| **Total (117)** | **109,608** | **611** | |

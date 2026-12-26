@@ -1,0 +1,806 @@
+# Fact check of the whole bank (docs/audit/HANDOFF.md, "The fact check"). Part 12: chunks 1 2 3 18, the 1,200 biology questions the safety filter stopped. Read once by a first reader; graded by another reviewer on the owner's sheet (Good, Fix wording, Use the fix, Wrong answer, Remove); then applied by hand, smallest repair first (December 26, 2026).
+== READER
+== chunk 001
+143|q|["A higher ratio of Pfr to Pr would stimulate plant vertical growth","A higher ratio of Pr to Pfr would stimulate plant vertical growth"]|As written statement 2 is false (high Pfr:Pr inhibits stem elongation; shade, with more Pr, promotes it), so no statement is true; the swap makes the key "2 only" right
+223|q|["found in all gnathostomes","found in aquatic gnathostomes"]|Amniotes such as mammals have no lateral line, so it is not found in all gnathostomes
+498|doubt||Key is palisade mesophyll, but C4 leaves with Kranz anatomy generally have no palisade/spongy layers; Y) Bundle sheath cells is probably intended
+1130|q|["This abnormal division occurs during Anaphase 1 of Meiosis","This abnormal division most often occurs during Anaphase 1 of Meiosis"]|Nondisjunction causing trisomy 21 can also happen in meiosis II or in mitosis
+1197|q|["released into the sarcolemma and binds to receptors","released into the synaptic cleft and binds to receptors"]|Acetylcholine is released into the synaptic cleft, not into the sarcolemma
+1352|q|["which contains motor neurons that are responsible","which contains neurons that are responsible"]|Wernicke's area is a sensory association area; comprehension is not done by motor neurons
+1504|q|["catalyzes the synthesis of tRNA molecules through amino acid polymerization","catalyzes the attachment of amino acids to tRNA molecules"]|Aminoacyl-tRNA synthetase does not synthesize tRNA or polymerize amino acids; it charges tRNA with an amino acid
+1513|q|["Less than .5 Micrometers","Less than 5 Micrometers"]|The standard airborne (droplet nuclei) cutoff is under 5 micrometers, not 0.5
+1526|rm||Penicillin G and hydromorphone are both given IV and by other routes; the key "1 and 2" leaves out penicillin G, and by the question's "must be given into a vein" hydromorphone would not count either
+1633|q|["a fifth taste was discovered","a fifth taste was widely accepted"]|Umami was discovered in 1908 (Ikeda), not in the late 20th century
+1793|doubt||Two choices can be right: actin (G-actin) is a globular protein as well as insulin
+2555|q|["Increasing the fluidity of the cell membrane","Increasing the fluidity of a cell membrane at low temperature"]|At body temperature adding cholesterol lowers fluidity, so Y) would also be an exception; at low temperature only X) is
+2692|doubt||Myelin is white because of its high lipid content as a whole; phospholipids and cholesterol are more abundant in it than glycolipids (key Z)
+2765|q|["and is sometimes referred to as Bull’s neck","and can cause a swelling referred to as Bull’s neck"]|Bull neck is the neck swelling seen in diphtheria, not a name for the infection
+2819|q|["with four chromosomes","with four pairs of chromosomes"]|Drosophila melanogaster has four pairs (8) of chromosomes, not four
+143|doubt||Statement 2 (higher Pfr:Pr ratio stimulates vertical growth) is backwards: high Pfr inhibits stem elongation (de-etiolation), while low Pfr/Pr under shade promotes elongation; if 2 is false then no statement is true, but the key says "2 only"
+1352|q|["motor neurons","neurons"]|Brodmann area 22 is Wernicke's area, a receptive/association cortex for speech comprehension; it does not contain motor neurons (motor speech control is Broca's area, 44/45)
+1504|q|["catalyzes the synthesis of tRNA molecules through amino acid polymerization","catalyzes the attachment of an amino acid to a tRNA molecule"]|Aminoacyl-tRNA synthetase charges a tRNA with a single amino acid; it neither synthesizes tRNA (RNA polymerase III does) nor polymerizes amino acids (the ribosome does)
+== chunk 002
+2966|q|["while preserving its spread","while preventing its spread"]|Broken statement: the research aims to stop the spread, not preserve it
+3009|q|["Which follicular organ","Which organ"]|The organ of Corti is not a follicle or follicular organ
+3055|q|["In invertebrates, what neurotransmitter is present","In insects, what excitatory neurotransmitter is present"]|Many invertebrates (nematodes, molluscs, annelids) use acetylcholine at the neuromuscular junction, so X would also be right; glutamate (key) is the insect excitatory transmitter
+3056|doubt||The TATA box is not part of the mRNA, and it sits about 25 bp upstream of the start while the 5' UTR includes the 5' end itself, so strictly the order is 1,3,2 (key 1,2,3)
+3085|q|["occurs in what cell organelle","occurs in what part of the cell"]|The cytoplasm (key) is not an organelle
+3099|a|X|Mertensian mimicry is a deadly species resembling a milder one (coral snakes); a rattlesnake and a Russell's viper are both dangerous venomous snakes warning alike, which is Mullerian
+3123|a|I, II, III|III is also true: myoglobin is found in the blood (low levels normally, high after muscle injury)
+3351|q|["encoded by mitochondrial DNA","partly encoded by mitochondrial DNA"]|mtDNA encodes only two ATP synthase subunits (ATP6 and ATP8); the rest are nuclear
+3377|doubt||Increased resistance to bacterial infections (X) is not an expected property of non-canonical amino acid cells either; only virus resistance and protein diversity are standard
+3396|q|["in the third position of their anticodon","in the wobble position of their anticodon"]|Wobble inosine is at the first (5') position of the anticodon, pairing with the codon's third base
+3434|rm||Many protein families play a role in cancer when mutated or overexpressed (Ras above all, the focus of Frederick National Lab); nothing in the question picks out catenin
+3444|doubt||Hypoxia is itself the condition, and nothing makes stroke (key) the single thing it causes
+3528|q|["A three-dimensional work formed","A three-dimensional network formed"]|Broken word
+3538|a|Telophase|Cytokinesis (key) is not a phase of mitosis; the cleavage furrow appears in late anaphase to telophase
+5023|doubt||A zinc finger is usually classed as a motif (supersecondary structure) or small domain, not plain secondary structure
+5043|q|["stores fats in tissues","breaks down stored fats in tissues"]|Glyoxysomes do not store fat (oil bodies do); they convert it to sugar through the glyoxylate cycle
+5045|q|["What enzyme do most pesticides target","What enzyme do many insecticides target"]|Most pesticides (herbicides, fungicides and so on) do not act on acetylcholinesterase
+5056|doubt||Plankton (Z) is no more a usual pioneer species than protists (W), so two choices can be argued
+5088|doubt||Storing bilirubin is not a known function of plastids, so the key may only be 1
+5152|q|["best describes coke adding cultured","best describes adding cultured"]|Stray word breaks the question
+5172|q|["the only known human disease to be caused by a viroid","a human disease caused by an agent with a viroid-like RNA genome"]|Hepatitis D virus is a satellite virus with its own protein coat, not a viroid
+5285|q|["Which of the following neurotransmitters mimics","Which of the following mimics"]|TRPV1 and P2X are receptors and NMDA is a receptor agonist, not neurotransmitters
+5303|doubt||Wrists also differ by sex (size and breadth), while all the choices show some dimorphism; key Z is weak
+5375|rm||Lamina propria, muscularis and perineurium all do not come from endoderm, so three choices are right
+5424|rm||Hamilton's rule needs the cost to Akul, which is never given (only the chance of saving Bob)
+5555|doubt||Cytokinins do promote fruit cell division and growth, and ABA's role in leaf senescence (Y) is the weaker pairing in some texts
+5562|q|["In a population of 1440 animals,","In a population of 1440 animals in Hardy-Weinberg equilibrium,"]|The number of heterozygotes cannot be found without Hardy-Weinberg equilibrium
+5624|rm||Cyclic electron flow uses ferredoxin, plastoquinone, the cytochrome complex and plastocyanin, so no choice is an exception
+5674|q|["neuronal cells responsible for immunity","nervous system cells responsible for immunity"]|Microglia are glial cells, not neuronal cells
+5695|q|["cAMP binds to DNA and downregulates transcription of glucose","cAMP binds to DNA and downregulates transcription of the lac genes"]|Glucose is not transcribed; the operon's genes are
+5695|q|["cAMP binds to CAP and downregulates transcription of glucose","cAMP binds to CAP and downregulates transcription of the lac genes"]|Glucose is not transcribed
+5695|q|["cAMP binds to DNA and upregulates transcription of glucose","cAMP binds to DNA and upregulates transcription of the lac genes"]|Glucose is not transcribed
+5695|q|["cAMP binds to CAP and upregulates transcription of glucose","cAMP binds to CAP and upregulates transcription of the lac genes"]|Glucose is not transcribed
+5770|doubt||Luminal A tumours are treated mainly with endocrine therapy (tamoxifen); Taxol is not commonly used for this subtype
+5830|a|1 only|Catalyst concentration changes the rate, not the activation energy, so 3 is false
+== chunk 003
+6029|q|["contains oxidizing agents that reduce oxygen","contains reducing agents that reduce oxygen"]|thioglycollate is a reducing agent; an oxidizing agent cannot reduce oxygen
+6052|q|["which are then grown in a dish","whose eggs are then collected and fertilized in a dish"]|follicles are not grown in a dish; the eggs are retrieved from them and fertilized
+7049|q|["regulating movement in the nucleus","organizing the microtubules of the spindle"]|as worded, kinetochores and microtubules also regulate movement; only this makes centrosomes the one answer
+7131|q|["During what phase of mitosis","During what phase of cell division"]|cytokinesis (the key) is not a phase of mitosis
+7132|q|["would not be possible in a cell","would be most disrupted in an animal cell"]|cells without centrioles (e.g. plant cells) still divide their nuclei, so no listed function is impossible
+7141|a|5 JOULES|caterpillar eats 500 J and keeps about 10% (50 J); about 10% of that (5 J) passes to the animal that eats it
+7210|doubt||cyanide is often taught as a noncompetitive (or irreversible) inhibitor of cytochrome c oxidase; it binds the heme iron and is not a true substrate mimic, so COMPETITIVE is disputed
+7266|q|["are cleaved before DNA translation","are cleaved from the RNA before translation"]|DNA is not translated; introns are spliced out of pre-mRNA
+7303|doubt||a very shallow lake with rooted plants throughout is usually said to lack a limnetic zone as well as an aphotic zone (2 and 3, not 3 only)
+7932|doubt||Plasmodium has no alternation of multicellular haploid and diploid generations (only the zygote is diploid), so probably I only; some textbooks do call its life cycle alternation of generations
+8100|q|["3 phyla of fungi","3 groups of fungi"]|Mucoromycetes and Zoopagomycetes are not names of phyla (the phyla are Mucoromycota and Zoopagomycota)
+8121|q|["male worker ants","male ants"]|worker ants are female; males are drones
+8121|doubt||"a rare insect species called chimera ants" is fiction (from the manga Hunter x Hunter) presented as real research; could read "a species of ant"
+8122|q|["Chimera ants employ a process called phagogenesis, where they incorporate genes from the organisms they consume into their offspring’s genomes. The mechanism by which this occurs is analogous to the process in CRISPR where viral genetic material is added to the host genome. In CRISPR systems,","In CRISPR systems,"]|phagogenesis in chimera ants is fiction stated as fact; the question stands without it
+8188|rm||every choice is a real transfection method (chemofection included; "Sonopronation" is a misspelled sonoporation), so the key X is false and nothing else is clearly right
+8226|q|["Molting of older leaves","Mottling of older leaves"]|potassium deficiency causes mottling; molting means shedding
+8250|q|["found in the eukaryotic histone","found in the eukaryotic histone octamer"]|H1B is itself a histone (an H1 variant); it is only absent from the core octamer
+8272|q|["Identify all of the following 4","Identify all of the following 3"]|only three items are listed
+8459|a|III ONLY|an open reading frame runs from the start codon through to the stop codon; promoter and 5' UTR are outside it
+8470|doubt||a life cycle has no fixed first step; 3,4,2,1 (starting at spore germination) is as valid as 4,2,1,3 unless the question says to start at plasmogamy
+8495|doubt||Mycobacterium tuberculosis is acid-fast and usually not described as gram-positive in class (though classed with gram-positives phylogenetically); ALL is disputable
+8519|rm||lambda also has endonuclease activity (terminase cuts cos sites) and exonuclease; neither phage has reverse transcriptase; only lambda has integrase, so no choice is right
+8536|q|["in-jectisome apparatus","export apparatus"]|the injectisome is the type III secretion needle itself; flagella are built by their own export apparatus, which is its homolog
+8583|q|["in the urethra","in the part of the urethra nearest the bladder"]|the male urethra also has stratified and pseudostratified columnar epithelium, so X and Z are right too as worded
+8612|q|["studying nucleic acid stricture","studying protein structure"]|the question is about protein alpha helices, not nucleic acid
+== chunk 018
+35242|doubt||a stalled Na/K pump depolarizes the cell, which some call an increase in membrane potential (W, key) and others a decrease in its magnitude (X)
+35335|q|["Two intermediate bands","One intermediate band"]|dispersive replication gives a single band after every round, never two
+35365|a|Z|r = 0.125; Michael plans no children so his fitness cost C is 0, while Ryan's 3 planned children give B > 0, so rB > C and Michael should try
+35396|a|6|the trp mRNA encodes the leader peptide (trpL, ends in UGA) as well as TrpE, D, C, B and A, each with its own stop codon
+35493|q|["amplifying sound to the eardrum","amplifying sound from the eardrum"]|the malleus and incus carry sound from the eardrum toward the inner ear
+35532|doubt||oomycete zoospores are also typically biflagellate, so Z is as good as X (Euglena)
+36126|q|["greatest underestimate","greatest overestimate"]|marked newborns that die lower the number of recaptured marks, which inflates the estimate N = MC/R; high juvenile mortality (oysters) gives an overestimate
+36146|doubt||soil cation exchange capacity is higher at high pH; only the release of bound cations by H+ favors the key's low pH
+36264|doubt||internodal pathways conduct faster (about 1 m/s) than atrial or ventricular muscle; the key 2,1,3 holds only if AV nodal delay is counted in pathway 2, and atrial and ventricular speeds are about equal
+36361|doubt||the positive-inside rule puts arginine on the cytosolic face, which is also the outer leaflet of the ER membrane, so Z is as good as W
+36362|doubt||urine output does not normally fall first as blood glucose rises; it stays about the same until the renal threshold and then rises
+36391|doubt||3 (Dicer inhibition relieves miRNA repression of translation, raising protein with normal mRNA) could also be argued, against the key 1 only
+37677|doubt||stomatal closure involves loss of chloride as well as potassium, so X is also true
+37728|doubt||bobcat is an obligate carnivore and so more exposed to biomagnification than the omnivorous coyote (key)
+37788|doubt||nuclear receptors (Y) also dimerize, not only receptor tyrosine kinases
+37907|q|["Peptic ulcers are a bacterial infection of the stomach caused by what species","Peptic ulcers are most often caused by a stomach infection with what species"]|a peptic ulcer is a sore, not itself an infection, and not all are bacterial
+37919|doubt||glutamate released in the dark is inhibitory on ON bipolar cells but excitatory on OFF bipolar cells, so W can also be argued
+37956|rm||several choices are monophyletic (Cyanobacteria, Chlamydiae, Nomurabacteria all are), so W is not the only one
+38062|q|["National Institute of Health in D.C.","National Institutes of Health in Maryland"]|the National Institutes of Health is in Bethesda, Maryland, not in D.C.
+38133|q|["These particles are primarily composed of what class","These particles carry what class"]|virus particles are mostly protein by mass, not nucleic acid
+38267|q|["moths with peppered colors began to survive more than pure white moths. Over time, peppered moths became more prevalent than pure white moths","dark-colored moths began to survive more than light-colored moths. Over time, dark moths became more prevalent than light moths"]|in the industrial melanism of Biston betularia the dark form increased; the peppered form is the light one that declined
+35335|rm||Dispersive replication yields a single band (uniform ~25%-heavy density) after 2 rounds, not two bands; no option describes a single band, so there is no correct choice (key X "two intermediate bands" matches no model).
+35365|doubt||If Michael plans no offspring, his reproductive cost of dying is 0, so rB>C=0 favors saving (should try); key's "should not" treats cost as the 0.5 death probability vs rB=0.125x3=0.375 — answer flips on interpretation.
+== GRADES (id | grade | the reviewer's note; Good grades are left out, 893 of them)
+143 | Use the fix | In statement 2, use “A higher Pr/Pfr ratio would stimulate stem elongation.” A low proportion of Pfr promotes elongation in shade-avoiding plants. Only 2 is true after the change.
+223 | Fix wording | Ask “Which sensory system detects water movements in many jawed fishes?” Keep X. A lateral line also occurs in jawless fishes and is absent in terrestrial gnathostomes and some aquatic ones. Correct “Gnathosomes” to “Gnathostomes.”
+498 | Fix wording | Ask “In a C₄ leaf with Kranz anatomy, which chloroplast-containing cells surround the vascular bundles and carry out the Calvin cycle?” Key Y. Chlorosis alone does not identify which cells lose the most color, and many C₄ leaves lack distinct palisade and spongy layers.
+1130 | Use the fix | Use “most often occurs during anaphase I of meiosis.” Nondisjunction can also occur at other stages.
+1197 | Use the fix | In event 2, release acetylcholine into the synaptic cleft. It binds to receptors on the muscle membrane. Keep 2, 5, 3, 1, 4.
+1352 | Fix wording | Ask “Which language area, classically associated with speech comprehension, includes the posterior part of Brodmann area 22 in the dominant hemisphere?” Keep Wernicke’s area. The entire area 22 is not equivalent to it.
+1504 | Use the fix | Ask which enzyme attaches an amino acid to its corresponding tRNA. Both suggestions describe the same charging reaction.
+1513 | Fix wording | Ask “What upper size limit did the traditional droplet-nucleus convention use?” Give W) 30 µm, X) 30 nm, Y) 0.5 µm, Z) 5 µm. Key Z. Airborne particles have no single physical size cutoff, and the original ranges overlap.
+1526 | Fix wording | Ask “Which of these drugs have formulations that can be given intravenously?” Use amphotericin B for 2 and aqueous crystalline penicillin G for 3. Answer 1, 2 and 3. Other routes are possible for some formulations.
+1633 | Use the fix | Use “was widely accepted” in place of “was discovered.” Ikeda identified umami in 1908.
+1793 | Fix wording | Replace Z with “Keratin” to keep W as the only answer. Both insulin and monomeric G-actin are globular.
+2555 | Use the fix | Specify low temperature as proposed. Cholesterol can prevent tight packing in the cold, whereas longer tails reduce fluidity. Keep X.
+2692 | Fix wording | Change Z to “High total lipid content” and Y to “Nucleic acids.” Myelin’s white appearance reflects its lipid-rich layers as a whole. Neither lipid subclass uniquely explains the color.
+2765 | Use the fix | Describe bull neck as a swelling that diphtheria can cause. Keep Y.
+2819 | Use the fix | Use “four pairs of chromosomes.” A diploid Drosophila melanogaster cell has eight chromosomes.
+2966 | Fix wording | Ask “Which subunit of the SARS-CoV-2 spike protein mediates fusion of the viral envelope with a host cell membrane?” Keep S2. Omit the garbled introduction about preserving spread.
+3009 | Fix wording | Ask “Which sensory organ on the basilar membrane contains the hair cells that transduce sound?” Keep organ of Corti. It sits on the membrane and is not follicular.
+3055 | Use the fix | Specify the excitatory transmitter at a typical insect neuromuscular junction. Keep Z. Other invertebrates can use different transmitters.
+3056 | Fix wording | Replace item 3 with “5′ cap” and specify a mature, capped, polyadenylated eukaryotic mRNA. Keep 1, 2, 3 from farthest to nearest. A TATA box is promoter DNA, absent from that mRNA.
+3085 | Use the fix | Ask which part of the cell contains the pathway. Accept cytosol or cytoplasm. The cytosol is not an organelle.
+3099 | Fix wording | Use a hypothetical example in which two harmful species living together share a warning pattern that predators learn to avoid. Key X, Müllerian mimicry. Resemblance between the named snakes alone establishes no mimicry.
+3123 | Use the fix | Accept I, II and III. Blood can contain small amounts of myoglobin, with levels rising after muscle injury.
+3351 | Use the fix | Say “partly encoded by mitochondrial DNA.” Nuclear genes encode most mitochondrial ATP synthase subunits. Keep proton.
+3377 | Fix wording | Ask “Which outcome follows directly from expanding the set of amino acids that can be incorporated into proteins?” Key Z, increased potential protein diversity. Resistance to infections and faster translation do not follow automatically.
+3396 | Use the fix | Use “wobble position of their anticodon.” Inosine at the 5′ end of the anticodon can pair with U, C or A. Keep Y, G.
+3434 | Fix wording | Ask “Which family of adhesion proteins includes a β member that binds cadherins and acts in canonical Wnt signaling?” Keep catenins. Many other protein families fit the cancer clue alone.
+3444 | Fix wording | Ask “What acute neurological event occurs when a clot interrupts blood flow to part of the brain and causes brain tissue to die?” Accept ischemic stroke or stroke. Cerebral hypoxia alone has many causes and consequences.
+3528 | Fix wording | Use “A network of actin microfilaments beneath the plasma membrane contributes to cell motility. Which two proteins slide past one another during muscle contraction?” Myosin forms thick filaments, distinct from the actin microfilaments.
+3538 | Fix wording | Ask “During what process of animal cell division does a cleavage furrow separate the daughter cells?” Keep cytokinesis. Furrowing can begin in late anaphase and continue through telophase.
+5023 | Fix wording | Ask “A classical C₂H₂ zinc finger folds around a zinc ion, bringing distant residues of one polypeptide together. Which level describes this three-dimensional fold?” Key tertiary structure, including for the alternate answer. The finger is a motif containing several secondary structures.
+5043 | Use the fix | Use “breaks down stored fats in tissues.” Glyoxysomes help mobilize seed reserves held in oil bodies.
+5045 | Fix wording | Ask “Which enzyme that normally hydrolyzes acetylcholine is inhibited by many insecticides?” Keep acetylcholinesterase. Many insecticides have other targets as well.
+5056 | Fix wording | Ask “Which term describes a common pioneer on bare rock formed by a fungus and a photosynthetic partner?” Key Y, lichen. Plankton and protists overlap, and pioneer status depends on habitat.
+5152 | Use the fix | Delete “coke” before “adding.” Keep X.
+5172 | Fix wording | Ask “What historical name was given to the agent now known as hepatitis D virus?” Keep delta agent and drop “hepatitis B agent” from Accepted. HDV depends on HBV but is a distinct virus.
+5285 | Use the fix | Ask “Which of the following mimics the effects of glutamate…?” NMDA is a glutamate receptor agonist. Keep X.
+5303 | Fix wording | Ask “Which region is generally most reliable for estimating sex from an adult human skeleton?” Key X, pelvis. All four regions can show sex differences, including wrist breadth.
+5375 | Fix wording | Ask “Which listed tissue includes epithelium derived from the endoderm of the first pharyngeal pouch?” Key Y, tympanic cavity epithelium. W, X and Z are all defensible answers to the original negative question.
+5424 | Fix wording | Add “The expected cost to Akul is 39/256 of the fitness benefit Bob would receive if saved. What value of r makes rescue break even?” Keep 3/16, since (39/256) ÷ (13/16) = 3/16. Selection favors rescue above that threshold. Success probability alone gives no cost.
+5555 | Fix wording | Change Z to “Cytokinins — promotion of leaf senescence.” Cytokinins generally delay leaf senescence and can promote fruit growth. All original pairings are defensible.
+5562 | Use the fix | Specify Hardy–Weinberg equilibrium. Then p = 5/12, q = 7/12 and 2pq × 1,440 = 700.
+5624 | Fix wording | Replace Y with “Photosystem II.” The four original carriers all participate in standard cyclic electron flow around photosystem I. The revised exception is Y.
+5674 | Use the fix | Use “nervous system cells” instead of “neuronal cells.” Microglia are resident immune cells of the CNS.
+5695 | Use the fix | Replace “transcription of glucose” with “transcription of the lac genes” in all four options. Keep Z.
+5770 | Wrong answer | 3 only, tamoxifen. Endocrine therapy is typical for luminal A disease. Paclitaxel may be used for selected higher-risk cases, and the two HER2-directed drugs are not routine for this subtype.
+5830 | Use the fix | Key 1 only. Preferential substrate stabilization raises the barrier relative to the enzyme–substrate complex. Catalyst concentration affects rate, not activation energy.
+6029 | Use the fix | Replace “oxidizing agents” with “reducing agents.” Keep the keyed order.
+6052 | Fix wording | Ask “After ovarian stimulation, eggs are collected and fertilized in vitro. At which developmental stage can a human embryo begin implantation?” Keep blastocyst. Some embryos are transferred earlier and develop further before implanting.
+7049 | Use the fix | Ask which structures organize spindle microtubules during typical animal cell mitosis. Keep W.
+7131 | Use the fix | Ask “During what phase of cell division does the cell create a cleavage furrow?” Keep cytokinesis. Also delete the stray “and” before “sees.”
+7132 | Use the fix | Use “would be most disrupted in an animal cell.” Keep Y. Acentriolar spindles can still support nuclear division.
+7141 | Fix wording | Ask “If caterpillars produce 500 J of new biomass, how much new secondary-consumer biomass energy results at 10% trophic transfer efficiency?” Keep 50 J. Energy ingested is different from production, so neither 5 J nor 50 J follows from intake alone.
+7210 | Fix wording | Replace the cyanide example with “A reversible inhibitor competes with the substrate for the same binding site. Increasing substrate concentration restores the original maximum rate. What type of inhibitor is it?” Keep competitive inhibitor. The original description does not establish those kinetics.
+7266 | Use the fix | Use “are cleaved from the RNA before translation.” Introns are spliced out of pre-mRNA.
+7303 | Fix wording | Specify “a clear lake with a central area of open water beyond the rooted plants and enough light for photosynthesis at the bottom throughout.” Then only 3 is absent. Depth alone does not establish light penetration or plant distribution.
+7932 | Wrong answer | I only under the standard definition of heteromorphic alternation of generations. Use “include species with distinct multicellular haploid and diploid generations.” Plasmodium lacks a multicellular diploid generation.
+8100 | Use the fix | Call them “groups of fungi.” Keep I and II.
+8121 | Fix wording | Replace the laboratory and fictional species premise with “In an ant species, unfertilized eggs develop into haploid males and fertilized eggs into diploid females. What is this sex-determination system?” Keep haplodiploidy. Workers are typically female.
+8122 | Use the fix | Delete the fictional ant story as suggested. Keep just the question about the naturally occurring CRISPR system.
+8188 | Remove | The question frames a laboratory technique as a step in making a biological weapon. Withdraw the item.
+8226 | Use the fix | Change “Molting” to “Mottling” in Y. Keep W.
+8250 | Use the fix | Specify the core histone octamer. H1 variants are linker histones. Keep W.
+8272 | Use the fix | Change the count from four to three. Keep I and III.
+8459 | Fix wording | Ask “Which of these elements encodes one or more amino acids of the main polypeptide?” Keep “None.” Definitions vary on whether the terminal stop belongs to the ORF. NHGRI’s glossary excludes it. Also spell item I “Promoter.”
+8470 | Fix wording | Add “Begin with plasmogamy and follow the sexual cycle through germination of the resulting spores.” Keep 4, 2, 1, 3. Without a starting point, rotations of the sequence also work.
+8495 | Fix wording | Ask “Which are caused by bacteria classically identified as Gram-positive rods on a routine Gram stain?” Key I and II. The tuberculosis bacillus is acid-fast despite its phylogenetic placement among Gram-positive lineages.
+8519 | Fix wording | Change X to “Endonuclease V, a pyrimidine-dimer repair enzyme.” Keep X. A generic endonuclease is not unique to T4 because lambda terminase cleaves DNA too.
+8536 | Fix wording | Ask “The bacterial flagellar export apparatus and injectisomes share homologous components. What term describes the evolutionary co-option of an existing structure for a new function?” Keep exaptation. Homology alone does not establish which system came first.
+8583 | Use the fix | Specify the urethra immediately adjacent to the bladder. Keep Y. More distal regions can have other epithelia.
+8612 | Use the fix | Change “nucleic acid stricture” to “protein structure.” Keep 2 only.
+35242 | Fix wording | Specify the immediate effect on voltage measured inside relative to outside. Write W as “becomes less negative (depolarizes)” and X as “becomes more negative (hyperpolarizes).” Keep W.
+35335 | Use the fix | Change X to “One intermediate band.” Its density would be closer to light DNA than after round one. This change provides a correct option and resolves the removal concern.
+35365 | Use the fix | Change the key to Z, 0.125 and try to save Ryan. This assumes their stated plans equal expected future offspring, so Michael’s direct reproductive cost is zero and the expected benefit to Ryan is positive.
+35396 | Use the fix | Use 6 for a full-length transcript, counting the stop codon of the trpL leader peptide (UniProt P0AD92) as well as one for each of the five structural genes. Specify that the count is of in-frame stops ending translated regions.
+35493 | Use the fix | Change “to the eardrum” to “from the eardrum.” The ossicles transmit vibrations toward the inner ear.
+35532 | Fix wording | Ask “Which group typically has two flagella emerging from a reservoir, with only one extending well outside the cell?” Keep X. Oomycete zoospores can also have two flagella.
+36126 | Fix wording | Ask “Assuming a closed birth cohort and equal sampling, in which species would the largest fraction of marked newborns die before adulthood?” Keep W, oysters. Mortality among marked animals alone does not establish the direction of bias in the original estimate.
+36146 | Fix wording | Ask “With clay mineral type and organic matter held constant, which soil generally has the highest cation-exchange capacity?” Key W. High clay content and high pH favor capacity. Acidification can instead promote release of bound cations.
+36264 | Fix wording | Use 1) atrial myocardium, 2) AV node, 3) Purkinje fibers. Keep 2, 1, 3. Rapid internodal conduction differs from AV nodal delay, and atrial and ventricular myocardial speeds overlap.
+36361 | Fix wording | Ask “A peripheral protein associates with the plasma membrane via an arginine-rich patch attracted to negatively charged phosphatidylserine. Which leaflet does it preferentially bind?” Keep W. Basic residues alone cannot identify the membrane.
+36362 | Fix wording | Change Z to “Stays approximately constant, then increases.” Specify constant hydration and renal function as glucose crosses the renal threshold. Glucosuria causes osmotic diuresis without a necessary initial fall.
+36391 | Fix wording | Ask “Which change would directly impair vesicle fusion in the secretory pathway and thereby retain the cytokine inside the cell?” Keep 1 only. Normal mRNA levels alone do not rule out increased translation from changes in RNA regulation.
+37677 | Fix wording | Specify “Loss of which cation is a major driver of guard-cell turgor loss during drought?” Keep Z. Chloride is also released, but it is an anion.
+37728 | Fix wording | Add a specified food chain, for example “plants → insects → lizards → roadrunners → coyotes,” and ask which listed member should have the highest PCB concentration from that chain. Keep Z. Species names alone do not establish exposure or extinction risk.
+37788 | Fix wording | Ask which receptors characteristically undergo ligand-induced pairing followed by trans-autophosphorylation of tyrosines in their own cytoplasmic domains. Keep Z. Nuclear receptors can dimerize too.
+37907 | Use the fix | Use “Peptic ulcers are often caused by a stomach infection with what species of Gram-negative bacteria?” Keep Helicobacter pylori. Ulcers are sores and can also have noninfectious causes.
+37919 | Fix wording | Specify “What effect does glutamate released in darkness have on ON bipolar cells?” Keep Z. OFF bipolar cells instead have an excitatory response.
+37956 | Fix wording | Ask “Which group is generally recognized as a single clade?” Keep W, Cyanobacteria. Use X) traditional protists, Y) prokaryotes, Z) all organisms traditionally called algae. The original choices include other clades such as Chlamydiae.
+38062 | Fix wording | Ask “Which molecules form ester bonds with glycerol to make triglycerides?” Keep X. Triglycerides are not polymers of repeating monomers. Omit the location or use “National Institutes of Health in Bethesda, Maryland.”
+38133 | Use the fix | Ask what class of macromolecules the particles carry that encodes genetic information. Keep nucleic acids. A virion’s mass need not be mostly nucleic acid.
+38267 | Use the fix | Compare the dark and light forms of the peppered moth in industrial areas. The dark form increased in frequency, an example of directional selection.
+83 | Fix wording | Ask which losses of gene function would produce carpels in additional floral whorls under the ABC model. Keep 1 and 2. Extra carpels can fuse into a single ovary, so the model cannot predict extra lemons.
+133 | Wrong answer | Accept 1, 2 and 3. A father with no family history can carry an autosomal recessive allele. A carrier father and an affected mother have a 50% chance of an affected child of either sex.
+203 | Fix wording | Ask which hormones can promote hypocotyl elongation in dark-grown seedlings. Keep all three. Reduced signaling in light need not mean lower hormone levels. Brassinosteroid levels can even rise in pea seedlings (PMID 12060251).
+280 | Fix wording | Replace 3, methionine, with leucine to keep 1, 2 and 4. Methionine can also accept weak hydrogen bonds through sulfur (PMID 33203097), so “could” allows all four as written.
+289 | Fix wording | Ask “Which regulated form of cell death can result when caspase-8 is inhibited and the RIPK3–MLKL pathway is activated?” Keep X. Persistent cell death alone does not distinguish necroptosis from other causes of necrosis.
+319 | Fix wording | Replace “the two dominant alleles” with “the two alleles give red and blue flowers in their respective homozygotes, and the heterozygote is purple.” Neither allele is fully dominant. Keep W.
+339 | Fix wording | Replace “a poison dart frog” with “a western lowland gorilla.” Wild chimpanzees live in Africa, while poison dart frogs are native to the Americas. Keep 2 and 3.
+397 | Wrong answer | Keep “cell plate” and “cell division plate.” Remove “phragmoplast” from Accepted. The phragmoplast guides assembly of the plate.
+437 | Fix wording | Ask “What enzyme synthesizes DNA using RNA as a template?” Reverse transcription is compatible with the central dogma, which rules out transfer of sequence information from protein back to nucleic acid.
+438 | Fix wording | Ask “Which type of selection favors both extremes of a trait over intermediate values?” Keep X. Disruptive and balancing selection can both maintain variation, and the size of the change depends on conditions.
+477 | Fix wording | Change the first sentence to “A plant cell is turgid, with its contents exerting pressure against the cell wall.” The wall exerts an opposing pressure. Keep X.
+1117 | Fix wording | Replace “and thus requires antibiotics to be treated” with “in which case antibiotics are used.” Antibiotics treat bacterial pneumonia and do not treat viral pneumonia itself.
+1118 | Fix wording | Use “Many bony fishes regulate buoyancy using what gas-filled organ evolutionarily related to lungs?” Keep swim bladder. Some bony fishes lack it.
+1140 | Fix wording | Ask “Which value is closest to the typical resting membrane potential of a mammalian neuron?” Keep X. The resting potential varies among cell types.
+1160 | Fix wording | Replace “needs surgical removal” with “may require surgery if it interferes with daily activities.” Early cataracts often need no surgery.
+1184 | Fix wording | Replace “most superior” with “most superficial.” Superior means toward the head. The stratum corneum is the outermost layer.
+1230 | Fix wording | Use “First identified in Wuhan in 2019, this disease became a pandemic and spreads mainly through inhalation of infectious respiratory particles, including aerosols. Name the virus responsible.” Keep SARS-CoV-2.
+1263 | Fix wording | Ask “Which ion channels allow passive ion flow at rest without requiring a change in voltage or binding of a ligand?” Remove the claim that all other channels are closed. Keep leak channels.
+1275 | Fix wording | Ask “Which sense reaches its primary sensory cortex without an obligatory first relay in the thalamus?” Olfactory signals also reach the thalamus later. Memory and emotion involve connections to limbic structures.
+1320 | Fix wording | Ask “Besides basophils, eosinophils and neutrophils, which major circulating leukocytes arise from the myeloid lineage?” Keep monocytes. Their immediate blast precursors are monoblasts.
+1331 | Fix wording | Change “HIV is a sexually-transmitted disease” to “HIV is a virus that can be transmitted sexually” and ask which T-cell subset it primarily infects. Require CD4-positive helper T cells for that wording.
+1360 | Fix wording | Ask “From which embryonic germ layer do these two layers develop?” Mature serous membranes consist of mesothelium and connective tissue, both derived from mesoderm. Keep W.
+1404 | Fix wording | Specify the ability to form “all embryonic and extraembryonic cell types, including the fetal contribution to the placenta.” This distinguishes totipotent from pluripotent cells.
+1405 | Fix wording | Ask “What is the single totipotent cell formed at fertilization?” Keep zygote or fertilized egg. The original claim excludes early cleavage-stage blastomeres.
+1415 | Fix wording | Replace “in the human body” with “in human blood serum” to make IgG unambiguous. IgA predominates in many secretions.
+1461 | Fix wording | Ask “Which three bones fuse on each side to form a hip bone?” Keep ilium, ischium and pubis. The pelvis also includes the sacrum and coccyx. Correct “ILLIUM” to “ILIUM” in Also taken.
+1483 | Fix wording | Ask “How does blood in the lumen of a normal large vessel typically appear on grayscale ultrasound?” Keep Y. Vessel walls themselves produce echoes.
+1493 | Wrong answer | Use “diabetic ketoacidosis” or “ketoacidosis” as the answer. Acidosis alone also describes many conditions unrelated to excess ketones.
+1505 | Fix wording | Replace “a fatal disease” with “a potentially life-threatening inherited blood disorder” and specify the β-globin chain. Keep glutamate to valine. Many patients live well into adulthood.
+1538 | Fix wording | Replace the dominance and expression claims with “K enables pigment production, but one copy of D prevents pigment accumulation regardless of the genotype at K.” A masked phenotype does not establish that transcription stops.
+1566 | Fix wording | Replace “primarily acts as a synergist to the biceps brachii muscle” with “is a prime mover of elbow flexion in all forearm positions.” The brachialis lies deep to the biceps.
+1576 | Fix wording | Replace “forces the basal nuclei into the indirect pathway and prevents the direct pathway from being activated” with “increases indirect pathway activity and reduces direct pathway activity.”
+1620 | Fix wording | Specify “external flagella” in the comparison. A spirochete’s axial filaments are periplasmic flagella. Keep W.
+1642 | Fix wording | For Y to be the only false statement, change X to “The clavicle is frequently fractured” and Z to “The masseter elevates the mandible.” Fracture rankings vary by population and muscle strength depends on the measure.
+1643 | Fix wording | Specify “Plane joint between the articular facets of adjacent vertebrae” for X. Adjacent vertebral bodies form a symphysis. Keep Z as the incorrect match.
+1699 | Fix wording | Replace “Sodium molecules” and “potassium molecules” with “sodium ions” and “potassium ions.” The pump moves three Na⁺ out and two K⁺ in. Keep W.
+1719 | Fix wording | Replace “intermembrane proteins to help maintain osmotic balance” with “transmembrane channel proteins that selectively allow rapid water movement.” Many other transporters also regulate osmotic balance.
+1729 | Fix wording | Ask “Which neurotransmitter is released by motor neurons at human skeletal neuromuscular junctions?” Keep W. “Most prevalent” has no defined measure or anatomical compartment.
+1762 | Fix wording | Ask “Which transparent structure changes shape during accommodation to focus light on the retina?” Keep lens. The cornea also focuses light and provides most of the eye’s refractive power.
+1815 | Fix wording | Change “competes with an enzyme” to “competes with the substrate for the enzyme’s active site.” Keep competitive inhibitor.
+1828 | Fix wording | Ask for the sign of “the change in Gibbs free energy (ΔG) of the reaction.” An exergonic reaction has negative ΔG.
+2544 | Fix wording | Change X to “Exchange between descending and ascending vessels of the vasa recta.” The loop of Henle is a countercurrent multiplier. Keep Z as the exception.
+2554 | Fix wording | Replace X with “Impaired apoptosis, which can increase cancer risk.” Loss of caspases alone does not establish that the cell becomes cancerous.
+2575 | Fix wording | Use “In a hypothetical insect, recessive mutations for vestigial wings and sepia eyes are linked on one autosome.” In D. melanogaster, vg is on 2R and se is on 3L (FlyBase). The counts give 122 recombinants out of 1,000, or 12.2 cM in the simple mapping model.
+2591 | Fix wording | Replace Y with “PAM-interacting domain directly cleaves both DNA strands.” PAM recognition can initiate the events leading to cleavage, so the original Y is defensible. The revised Y is clearly incorrect.
+2662 | Fix wording | Ask “What is the final electron acceptor in linear photosynthetic electron flow from water through photosystems II and I?” Keep NADP⁺. Photosystem I itself passes electrons to ferredoxin.
+2749 | Fix wording | Replace “helps bones absorb Phosphorus and Calcium” with “promotes intestinal absorption of calcium and phosphate, supporting bone mineralization.” Keep vitamin D.
+2762 | Fix wording | Ask “Which animal typically has the highest concentration of naturally occurring polonium-210 per gram of edible tissue?” Keep X. Total intake depends on the amount eaten.
+2766 | Fix wording | Ask “Which drug class improves neuromuscular transmission in myasthenia gravis by slowing acetylcholine breakdown?” Keep W. Both W and Y are used to treat the disease.
+2777 | Wrong answer | Keep cis and trans faces. Delete “CIS AND TRANS ISOMERS” from Also taken. Ask for the receiving and shipping faces of a Golgi stack. Isomerism describes molecules.
+2863 | Fix wording | Replace “subdivision of arthropoda” with “subphylum of Arthropoda.” Keep Chelicerata. Both groups also belong to the class Arachnida.
+2886 | Fix wording | Change “Middle Eastern Respiratory Syndrome” to “Middle East respiratory syndrome.” Keep coronaviruses.
+2887 | Fix wording | Use “Researchers at Brookhaven showed that sterols help organize oil droplets in developing seeds.” The study described a new role for several known sterols (PMID 34552075). Keep ergosterol.
+2889 | Fix wording | Change “molecules” to “lipoprotein particles” and rank them by typical diameter. Each consists of multiple lipids and proteins. Keep 3, 1, 4, 2.
+2958 | Fix wording | Give a local observation for each choice. For example, removing W, X or Y causes a large ecological change relative to its abundance, while removing Z has little effect. Ask which species lacks evidence of a keystone role. Habitat names alone do not establish Z.
+2975 | Fix wording | Ask “Which enzyme hydrolyzes the RNA strand in an RNA–DNA hybrid during primer processing?” Require RNase H (ribonuclease H). Generic RNase is too broad, and the enzymes that remove primers vary across organisms.
+2976 | Fix wording | Ask “Which two surface coreceptors define a double-positive thymocyte?” Keep Z. The original question does not specify what is being identified.
+2993 | Fix wording | Ask “Which organelle contains most of the iron in a typical green leaf cell?” Keep chloroplast. The proportion varies, and many plant cells lack chloroplasts.
+3032 | Wrong answer | Require angiotensin II (Ang II), the peptide that stimulates aldosterone secretion. “Angiotensin” alone does not distinguish it from its precursor, angiotensin I.
+3087 | Fix wording | Ask “Which compound serves as the carbon source and electron acceptor in hydrogenotrophic methanogenesis?” Keep W. Other methanogens can use different substrates.
+3111 | Fix wording | In I, say “Flowering in day-neutral plants requires a particular photoperiod.” In III, specify a critical night length of six hours and a 24-hour cycle with five minutes of darkness and 23 hours 55 minutes of light. Keep III only. The original leaves the duration of darkness unspecified.
+3133 | Fix wording | Ask “At a focal adhesion, which cytoskeletal protein is linked to the intracellular tails of integrins through adaptor proteins?” Keep X. Actin is on the cytoplasmic side of the linkage to the extracellular matrix.
+3157 | Fix wording | In I use “PEP carboxylase.” In II replace “lose water and energy” with “lose fixed carbon and expend energy.” In III say “Both take up atmospheric CO₂.” C4 plants convert it to bicarbonate before initial fixation. Keep all three.
+3169 | Wrong answer | Key “plasma cells” and accept “antibody-secreting effector B cells” or “plasmablasts.” Remove unqualified “effector cells.” Many effector cells do not secrete antibodies.
+3223 | Fix wording | Replace Y with “DNA replication control.” A microRNA can act on mRNA before translation, so the current wording overlaps with X, the standard classification.
+3248 | Fix wording | Ask “Which compound does nitrate reductase reduce in the first step of complete denitrification?” Keep Z. Nitrite is also a substrate for denitrification.
+3262 | Fix wording | Replace “the famous mathematicians” with “a mathematician and a physician, respectively.” Wilhelm Weinberg was a physician. Keep Y.
+3281 | Fix wording | Ask “What inheritance pattern do the A and B alleles show in a person with type AB blood?” Keep W. Each allele also shows dominance over O, making X defensible for the system as a whole.
+3344 | Fix wording | Ask “How many groups are in a design with one experimental group and both positive and negative controls?” Keep 3. The number of replicate samples needed for reliable results cannot be inferred from the original question.
+3350 | Fix wording | Specify “human mitochondrial DNA and the male-specific region of the Y chromosome” and ask which process they ordinarily lack between parental copies. Keep Z. The pseudoautosomal regions of X and Y do recombine.
+3359 | Wrong answer | Use I only (ATP) and remove “ATP, GTP.” ATP hydrolysis powers spliceosome remodeling. Snu114 binds GTP, but that binding does not establish GTP hydrolysis as an energy source for splicing (PMID 32196113).
+3367 | Fix wording | Replace the second sentence with “Tumor suppressors normally restrain uncontrolled cell growth.” Specify an activating RAS mutation and a loss-of-function p53 mutation for all choices. Keep Z.
+3378 | Fix wording | Ask “Which molecule would be supplied with a noncanonical amino acid attached to it for delivery to the ribosome?” Keep Z. Engineered mRNAs and ribosomes can also facilitate incorporation.
+3395 | Fix wording | Replace “there exist only 50 different types of tRNA molecules” with “many organisms use fewer distinct tRNA anticodons than the 61 sense codons.” The precise number varies. Keep wobble pairing.
+3405 | Fix wording | Ask “Which plasmid is transferred in the classic F⁺ × F⁻ E. coli cross?” Keep X. Other conjugative elements can mediate bacterial conjugation.
+3485 | Fix wording | Add “Each female mates with several males, and each male mates with just one female in a breeding season.” Ask for the most specific mating system. Keep Y. Appearance alone does not establish the mating system, and polygamy includes polyandry.
+3562 | Fix wording | Change “pollinate new, untouched lands” to “colonize newly exposed ground.” Plants pollinate flowers. Keep primary succession.
+5007 | Wrong answer | Accept steric hindrance, steric clashes or short-range van der Waals repulsion. Remove “London dispersion forces” and “dispersion forces.” Close-contact repulsion excludes backbone angles, whereas dispersion is attractive.
+5014 | Fix wording | Ask “Approximately what percentage of the human genome consists of recognizable transposable elements and their remnants?” Keep Y, 44%. This is a fraction of genomic DNA, not a percentage of cells.
+5025 | Fix wording | Ask for the molecular formula obtained when 13 fructose molecules form one acyclic chain by dehydration. Keep C₇₈H₁₃₂O₆₆. Twelve water molecules are lost. The linkage pattern and exact compound are unspecified.
+5026 | Wrong answer | Keep ubiquinone and coenzyme Q. Correct “ubidcarenone” to “ubidecarenone” and remove “ubiquinol,” the reduced product formed after electron acceptance.
+5057 | Fix wording | Ask “In the classical succession model, what is the stable, self-replacing oak forest at the end of succession called?” Keep Z. Abundant oaks alone do not establish a climax community, and postfire recovery is also secondary succession.
+5079 | Fix wording | Change “Callos al disconnection syndrome” to “Callosal disconnection syndrome.” Keep corpus callosum.
+5087 | Fix wording | Ask “Which cycle recycles methylthioadenosine to regenerate methionine during ethylene biosynthesis in plants?” Keep Yang cycle. The recycling cycle supports ethylene synthesis, and ACC oxidase produces ethylene directly.
+5098 | Fix wording | Ask “Deficiencies of which of these vitamins are commonly linked to anemia?” Label 1 “vitamin B6 (including pyridoxamine).” Keep 1 and 2. The problem is deficiency of the vitamins.
+5099 | Fix wording | Ask “Which form of vitamin E predominates in the U.S. diet, although alpha-tocopherol predominates in the body?” Keep gamma-tocopherol. It has biological activity (PMID 12401897).
+5111 | Fix wording | Give measured Rf values for a particular TLC run, for example 0.70 for phenylalanine, 0.30 for alanine and 0.45 for tyrosine. Ask for increasing distance traveled. This gives 2, 3, 1. The order depends on the stationary and mobile phases.
+5130 | Fix wording | Ask “Which disorder is autosomal recessive and therefore impossible if the mother has two dominant alleles at the relevant locus?” Use neurofibromatosis type 1 for W and Huntington disease for Y. Kearns–Sayre syndrome involves mitochondrial DNA. Keep Z.
+5139 | Fix wording | Change 4 to “PEP carboxylase as the initial enzyme of photosynthetic carbon fixation.” Keep all four. Asparagus is a C3 plant, but C3 plants also use PEP carboxylase for other reactions.
+5220 | Fix wording | Replace “in prokaryotes” with “in E. coli.” Keep Y. Some archaea also have small RNAs identified as snoRNAs (PMID 12560482), making Z defensible as written.
+5221 | Fix wording | Ask “What is the 5′ to 3′ consensus sequence on the nontemplate strand of the bacterial σ⁷⁰ −10 promoter element, the Pribnow box?” Keep TATAAT. The original does not specify the strand or which group of prokaryotes.
+5222 | Fix wording | Ask “Which phylum includes most mushroom-forming ectomycorrhizal fungi, such as Amanita?” Keep Basidiomycota and correct “Basidiomycytes” to “basidiomycetes.” Some ectomycorrhizal fungi belong to Ascomycota.
+5223 | Fix wording | Change Z to “All of them reproduce exclusively by budding.” Some historically classified imperfect yeasts do bud, while many imperfect fungi produce conidia. Keep Z as false.
+5271 | Fix wording | Replace the ranking with “Match these features to the numbered steles in order. A solid vascular core, separate bundles arranged in a ring, and a vascular cylinder surrounding a pith.” Keep 1, 2, 3. These types have no fixed ranking by leaf-gap count.
+5346 | Fix wording | Replace “while another undergoes mitosis” with “while another divides to produce two stem cells.” Both divisions involve mitosis. Keep stochastic differentiation and accept population asymmetry.
+5365 | Fix wording | Change Z to “They tolerate bile salts in selective culture media.” Resistance to bile salts does not imply a preference for them. Keep Y as the single false choice.
+5440 | Fix wording | Add “of the same species” after “a poisonous female” in Y. Browerian mimicry is intraspecific. Keep Y.
+5533 | Fix wording | Ask “Starting with one double-stranded DNA molecule, how many double-stranded molecules are present after seven cycles with perfect doubling?” Keep 128. This specifies the starting number and includes the original template.
+5561 | Fix wording | Replace “axon potentials” with “action potentials in a typical axon.” Keep Na⁺ and K⁺.
+5579 | Fix wording | Ask “What type of asexual reproduction involves an embryo developing from an unfertilized egg?” Keep parthenogenesis. Other forms of asexual reproduction also lack fertilization.
+5637 | Fix wording | Ask “Which of the following vitamins are water-soluble?” Keep 1 and 4. Whether an overdose is lethal depends on dose and circumstances. Water solubility does not guarantee safety.
+5638 | Wrong answer | Keep 33 and change “33 cm” to “33 cM” in Also taken. The genetic map unit is the centimorgan.
+5696 | Fix wording | Change Z to “In a typical moss, the seta supports and elevates the spore capsule.” Some bryophytes lack a seta, and a seta need not share the structure of a vascular plant stem. Keep X as false.
+5712 | Fix wording | Ask “Which enzyme should she inhibit to reduce estrogen production in postmenopausal patients with hormone receptor-positive breast cancer?” Keep Y. The original allows other anticancer strategies, including inhibition of DNA synthesis.
+5756 | Fix wording | In Y use “Euchromatin is generally more accessible for transcription than heterochromatin.” Replace Z with “The effects of neighboring histone marks can depend on their combination and positions.” The original Z is not a general rule. Keep W as false.
+5771 | Wrong answer | Key 1 and 3. Glucose 6-phosphate is oxidized while NADP⁺ is reduced. Reversing nonoxidative sugar rearrangements resembles part of the Calvin cycle’s regeneration phase and omits carbon fixation and reduction.
+5795 | Fix wording | Ask “Which 36-amino-acid satiety hormone in the neuropeptide Y family is secreted by L cells in the ileum and colon?” Keep peptide YY. GLP-1 also fits the original clues.
+5809 | Fix wording | Replace “An F₂ offspring contains two peas in a pod” with “A self-pollinated F₁ plant produces a pod containing two F₂ seeds. Assume independent assortment.” Keep 9/128. Seeds produced by an F₂ plant would be F₃.
+5813 | Fix wording | Replace “inhibit the synthesis of LDL cholesterol” with “reduce cholesterol synthesis in the liver and lower circulating LDL cholesterol.” Keep HMG-CoA.
+5913 | Fix wording | Replace “the number of offspring being equal” with “assuming equal offspring per female, survival and generation time.” Ask how many times as many offspring equal-sized populations produce in one generation. Keep 2.
+5937 | Fix wording | Change “ww phenotype” to “ww genotype” and describe the initial substance as a “colorless pigment precursor.” Keep 12 white to 3 red to 1 blue.
+5995 | Fix wording | Replace the claim of codominance with “Heterozygotes are purple.” The combined color alone does not establish codominance. Ask for the fraction of blue offspring after selection followed by random mating. Selection changes the allele frequencies. The new blue allele frequency is 4/13, so keep 16/169.
+6006 | Fix wording | Replace “carry the gene EPAS1” with “carry a high-altitude-adapted variant of EPAS1,” and refer to “this variant” throughout. Humans already had the gene. Keep W, Denisovans.
+6017 | Fix wording | Specify a site where disturbance is initially high, then declines while resources are abundant, followed by severe resource limitation. Keep 3, 1, 2. Secondary succession alone does not ensure those conditions occur in order.
+6040 | Wrong answer | Key 2 only. H4 is a core histone, and some bacteria, including Bdellovibrio bacteriovorus, have genuine histones (PMID 37814071).
+6098 | Fix wording | In W and Y replace “half the DNA will be lighter” with “half the double-stranded DNA molecules will contain only nitrogen-14.” All molecules are hybrid after one cycle. Half are fully light after two. Keep Y.
+6166 | Fix wording | Ask “Which residue is polar and uncharged, so it fits neither the basic N-terminal residues nor the hydrophobic core described here?” Keep Z. Serine can occur near the cleavage site, and the clues do not establish its overall frequency.
+6191 | Fix wording | Use the family names Flaviviridae, Coronaviridae, Adenoviridae and Filoviridae in W through Z, or ask “Which of these viruses has a double-stranded DNA genome that obeys Chargaff’s rules?” Keep Y.
+7009 | Fix wording | Change Y to “inner epidermis of a white onion bulb.” Green onion leaves can also contain chloroplasts.
+7029 | Fix wording | Replace “increase the rate at which electrical impulses occur” with “increase the speed at which impulses travel along the axon.” Myelin speeds conduction.
+7040 | Fix wording | Ask “Which formed element of blood forms a plug at the site of a vessel injury?” Plasma also contributes to clotting through clotting factors.
+7075 | Fix wording | Ask “What structure surrounding the cytoplasm is described by the fluid mosaic model?” The model also applies to membranes of many organelles.
+7076 | Fix wording | Change “the cell” to “a typical animal cell.” In many bacteria the Krebs cycle also takes place in the cytosol.
+7085 | Fix wording | Ask “What theory explains how populations change over generations, in part through natural selection acting on inherited variation?” Individuals develop and populations evolve.
+7111 | Fix wording | Change Z from “Heartwood” to “Cork cambium.” Heartwood is older secondary xylem and contains growth rings too.
+7121 | Fix wording | Ask “Which two proteins in the thin and thick filaments of muscle cells interact to produce contraction?” Myosin forms thick filaments and acts on actin microfilaments.
+7142 | Fix wording | Replace Y with “An increase in a persistent chemical’s concentration at successive trophic levels of a food chain.” Uptake by one organism alone does not establish biomagnification.
+7155 | Fix wording | Change “adaptations that plants have made to be able to pollinate new, untouched lands” to “how pioneer organisms colonize newly exposed rock.”
+7186 | Fix wording | Ask “What are malignant tumors arising from epithelial tissue, such as the tissue lining organs, called?”
+7202 | Fix wording | Ask “Which specific form of reproductive isolation is illustrated by sterility in a male liger?” Change W to “Prezygotic isolation.” The original W includes X, and some female ligers are fertile.
+7232 | Fix wording | Ask “What type of learning occurs when a predator associates a warning pattern with an unpleasant taste and then avoids a harmless Batesian mimic?” Mimicry itself is an evolved trait.
+7247 | Fix wording | Replace “no longer seems to have a purpose” with “has lost much or all of its ancestral function.” The appendix still has immune functions.
+7293 | Fix wording | Ask “In which kingdom do many species produce haploid spores by meiosis during sexual reproduction and by mitosis during asexual reproduction?”
+7310 | Fix wording | Ask “What form of cell death typically involves cell swelling and membrane rupture after severe injury?” External signals can also trigger apoptosis.
+7313 | Fix wording | Replace “What type of internal fertilization” with “What mode of reproduction.” Oviparity describes laying eggs, independently of where fertilization occurs.
+7328 | Fix wording | Ask “Which process falls outside the plant immune responses regulated by salicylic acid or jasmonic acid?” Jasmonates can influence tendril coiling, so W cannot be excluded as written (PMID 15012267).
+7348 | Fix wording | Ask “Which family of innate immune pattern-recognition receptors includes receptors for flagellin and double-stranded RNA on the cell surface or in endosomes?” Several families fit the original clue.
+7966 | Fix wording | In I say “Repeated AMPA receptor activation can depolarize a neuron enough to relieve the NMDA receptor’s Mg²⁺ block.” For III use “NMDA receptors participate in LTP, and excessive activation can cause excitotoxicity.” Keep all three.
+7967 | Fix wording | Ask for the “most specific” arrangement. Decussate leaves also form opposite pairs, so X is broadly true.
+7992 | Fix wording | Ask “Which of these is NOT a typical direct effect of excess cortisol, aldosterone or adrenal androgens?” Weight loss can occur in a patient with cancer for other reasons.
+8008 | Fix wording | Ask “Which valves do not lie between the left atrium and left ventricle?” Impaired flow there cannot rule out additional valve disease.
+8029 | Fix wording | Ask “Which compound is NOT one of the three ketone bodies produced during ketogenesis?” Correct Y to “β-hydroxybutyrate.” It lacks a ketone group but is a ketone body. Keep Z.
+8036 | Fix wording | Specify a hypothetical cross with three independently assorting genes, equal additive effects and parents homozygous for opposite alleles at all three loci. That makes the probability of three pigment alleles 20/64 = 5/16.
+8042 | Fix wording | Ask for the “break-even probability, assuming equal reproductive value.” At 74/81 the expected benefit to relatives exactly offsets the cost. Rescue is favored only when x > 74/81.
+8110 | Fix wording | Replace II with “Cyclic AMP is the only second messenger used in human cells.” This is unambiguously false. “Most common” has no defined measure.
+8137 | Fix wording | Ask “Which hypothesis proposes that self-replicating RNA served as both genetic material and catalyst before DNA and protein-based enzymes evolved?” Translation need not have existed at the outset.
+8208 | Fix wording | Use I “Always of endogenous origin,” II “Single-stranded immediately after Dicer processing” and III “One strand serves as a guide in RISC.” Both endogenous and exogenous siRNAs exist. Keep III only.
+8282 | Fix wording | Ask “What three-letter abbreviation denotes the common symbiosis signaling pathway shared by arbuscular mycorrhiza and root nodule symbiosis?” Keep SYM. Multiple genes contribute to this pathway.
+8331 | Fix wording | Replace “not have nuclei or any functioning organelles” with “lack nuclei and ribosomes at maturity.” Sieve tube elements retain functioning mitochondria, plastids and endoplasmic reticulum.
+8355 | Fix wording | Ask “Which location illustrates a distal enhancer at least 1 kilobase from the gene?” Distance alone does not establish which site is most likely. W is the only qualifying site.
+8371 | Fix wording | Ask “What is the primary function of chloroplast-rich palisade parenchyma in a leaf?” Turgid parenchyma can also provide mechanical support, making W defensible as written.
+8382 | Fix wording | Ask which cells “are professional antigen-presenting cells specialized for priming naïve CD4⁺ T cells.” Some activated mast cells can also present antigen to helper T cells (PMID 28624612).
+8395 | Fix wording | Replace Y with “Countershading.” Sematic coloration is a broader category of signaling that includes aposematic warning coloration.
+8443 | Fix wording | Ask “A retracted 2006 Alzheimer’s study focused on an oligomer of which peptide?” Key “amyloid-beta (Aβ).” Remove generic “amyloid” and “amyloid plaques.” Aβ*56 names the specific oligomer.
+8537 | Fix wording | Ask for the receptors “on the postganglionic neuron at a parasympathetic ganglion and on the target organ, respectively.” The nicotinic receptor receives the preganglionic signal and the muscarinic receptor receives the postganglionic signal.
+8556 | Fix wording | Replace “an anaerobic environment for nodule bacterioids” with “a low free-oxygen concentration around nodule bacteroids.” Leghemoglobin also supports oxygen delivery for respiration.
+8557 | Fix wording | Change X to “Filtered and actively secreted, with nearly complete extraction at low plasma concentrations.” Part of the excreted PAH enters the tubule by filtration.
+8573 | Fix wording | Use “A maize seed carries an alpha-amylase promoter–GFP reporter in both the embryo and endosperm.” The aleurone is part of the separately fertilized endosperm and would not inherit a zygote-only change.
+8591 | Fix wording | Ask “In a simplified sliding-filament model, loss of which proteins would directly impair relaxation after stimulation, assuming other muscle structures remain intact?” A knockout need not cause continuous contraction.
+8601 | Fix wording | Ask “Which operon in E. coli uses attenuation controlled by ribosome stalling on a leader peptide during amino acid shortage?” This distinguishes trp from riboswitch-based attenuation.
+8642 | Fix wording | Replace “in between the promeristem and rootcap” with “within the root apical meristem, just behind the root cap” and “this unlabeled region” with “this faintly labeled region.”
+8651 | Fix wording | Ask “Which manipulation could alter the orientation of the future anterior–posterior axis of an early chick blastoderm through gravity?” Change W to “Reverse the tilt of the blastoderm before axis specification.”
+8662 | Fix wording | Replace the first sentence with “Consider a person with 46,XY complete gonadal dysgenesis (Swyer syndrome) caused by loss of SRY function.” Other genes can also cause this syndrome.
+8690 | Fix wording | Ask “Just as nucleariids are close relatives of fungi, which living protist group is the sister group of animals?” Modern sister groups share ancestors.
+8701 | Fix wording | Specify three independently assorting recessive loss-of-function alleles. Ask for “exactly one missing ABC function, giving two distinct floral organ identities in the simplified model.” The probability is 3 × ¼ × (¾)² = 27/64. Whorls can repeat an identity.
+35204 | Fix wording | Replace “secrete milk” with “eject milk” and “greater milk secretion” with “more milk ejection in response to suckling.” Oxytocin causes milk let-down. Prolactin promotes milk synthesis.
+35223 | Fix wording | Ask “Which of these proteins at the cell–matrix interface span the plasma membrane?” Specify “soluble fibronectin” and “type I collagen.” Integrin is a membrane receptor, and some collagen types span membranes.
+35241 | Fix wording | Replace Y with “All individuals acquire useful traits during their lifetimes.” Replace Z with “Heritable traits that improve reproductive success become more common in a population over generations.” Selection can act over short or long intervals.
+35305 | Wrong answer | Wall pressure. The wall pushes inward on the cell contents. Turgor pressure acts outward on the wall. To keep “turgor,” ask what pressure the cell contents exert on the wall.
+35374 | Fix wording | Ask “Which waxy aliphatic polyester forms lamellae in root endodermal cells?” Keep suberin. The Casparian strip itself can be made of lignin without suberin (PMID 22665765).
+35397 | Fix wording | Ask which hormones “normally produce a sustained rise in plasma osmolarity after water balance is restored.” Keep none. Before water follows, aldosterone-driven sodium retention can raise osmolarity (OpenStax Anatomy and Physiology 2e, §26.3).
+35427 | Wrong answer | Keep “isotonic.” Remove “isosmotic” from Also taken. That term refers to osmolarity and does not describe a muscle contraction.
+35452 | Fix wording | Rank the examples by the extent of haploid development. Specify yeast growing as a haploid colony, a sexually reproducing dandelion and the kangaroo rat. Yeast can also grow indefinitely as diploid cells, so elapsed time alone has no fixed order.
+35463 | Fix wording | Change X to “Rhinovirus infection” and Z to “HIV infection.” Several viruses, including DNA adenoviruses, can cause the common cold. HIV itself is a virus.
+35522 | Fix wording | Replace “an anaerobic environment” with “a low free-oxygen concentration.” Leghemoglobin protects nitrogenase while still supplying oxygen for respiration.
+35533 | Fix wording | Replace the last sentence before the question with “The remaining 250 Calories go into new biomass.” Assimilated energy includes the 400 Calories used in metabolism, so efficiency is 250/650 = 5/13.
+36137 | Fix wording | Ask “Which of these groups includes animal viruses that complete their entire replication cycle in the cytoplasm?” Some nonretroviral RNA viruses, such as influenza viruses, require nuclear functions.
+36166 | Fix wording | Ask “Which pair is a classic concentration-dependent effect of auxin on shoot growth?” W also works as written. A brassinosteroid can promote both stomatal opening and closure in tomato (PMID 24428600).
+36186 | Fix wording | Specify a freshwater fish producing dilute urine, a marine animal producing urine isotonic to seawater, and a dehydrated kangaroo rat. Terrestrial animals vary widely in urine concentration.
+36195 | Fix wording | Replace “Carbonic anhydrase” with “Human salivary amylase” and specify human digestive enzymes. Carbonic anhydrase activity depends on the isozyme and reaction direction. The replacement gives a clear acidic, near-neutral, then alkaline order.
+36275 | Fix wording | Replace “beginning to undergo autophagy” with “fully enclosed in a sealed double-membrane autophagosome before lysosomal fusion.” The plasma membrane, two autophagosomal membranes and two mitochondrial membranes give 5. An open isolation membrane can be bypassed.
+36285 | Fix wording | Specify a standard three-celled pollen grain, a Polygonum-type embryo sac and a suspensor requiring more than three successive mitoses. Count mitotic rounds. Then 1, 2, 3 holds. Suspensor development varies among species.
+36304 | Fix wording | For a simple chronological order, replace 3 with “animal–vegetal polarity of the egg” and ask about the onset of axis specification. Keep 3, 1, 2. Egg polarity predates fertilization and differs from the later head-to-tail body axis.
+36325 | Fix wording | A likelihood ranking at conception needs a specified model. Ask “Assuming an XX mother and XY father, which of these karyotypes would require a sperm carrying three Y chromosomes if all errors occurred before fertilization?” Key 3 only, XYYY.
+36334 | Fix wording | Ask “Which second messenger enters hippocampal neurons through NMDA receptors and helps trigger long-term potentiation?” Keep X. The broad phrase “most prominent” gives no basis for comparing distinct signaling pathways.
+36335 | Fix wording | Specify an alignment and comparison metric. For example, “In a hypothetical comparison, proteins 1, 2 and 3 show 52%, 85% and 68% amino acid identity. Rank them by increasing sequence identity.” Keep 1, 3, 2. There is no species-independent ranking across isoforms.
+36345 | Fix wording | Ask “Which listed cells aromatize androgens to produce the ovarian estradiol that mediates both negative and positive feedback on gonadotropin secretion?” Keep 2 only. The original wording also allows cells indirectly participating in those loops.
+36355 | Fix wording | Give a sequence context and free energies. For example, “In three hypothetical RNA duplexes, ΔG values for 1, 2 and 3 are −4, −5 and −6 kcal/mol, respectively. Rank duplex formation from least to most favorable.” Keep 1, 2, 3. Neighboring bases affect stability.
+36379 | Fix wording | Ask “Which behaviors could directly reduce neighbors’ success as density rises, counteracting a positive effect of density on individual fitness?” Keep 2 and 3. A weak Allee effect by itself does not exclude altruism.
+36385 | Fix wording | Define reliance and give data. For example, “In a tracer study, the nonoxidative pathway supplies 70%, 20% and 40% of measured pentose flux in 1, 2 and 3. Rank the fractions from low to high.” Keep 2, 3, 1. Cell identity alone does not set pathway flux.
+36390 | Fix wording | Specify equal-length chromosomes before fusion and retention of the two long arms only. Keep 3, 2, 1. Centromere position alone does not establish absolute arm length.
+36398 | Wrong answer | Accept 1, 2 and 3 if the groups are being asked about broadly. Early-diverging angiosperms include vessel-bearing species such as Austrobaileya scandens (PMID 31906395). Use “include species with vessel elements” to avoid implying universality.
+36416 | Fix wording | Replace both uses of DNA “concentration” with “content per cell.” Picograms measure mass. The prophase II cell is haploid with duplicated chromosomes, so X stands.
+36437 | Fix wording | In cross 2 specify “unaffected, noncarrier female.” Otherwise she could be a carrier like the female in cross 3. Among sons the risks are then 0%, 50% and 100% in order 2, 3, 1.
+36566 | Fix wording | Begin “In many sponge species, each individual can produce both sperm and eggs.” Some sponge species have separate sexes. Keep hermaphroditism or hermaphrodite.
+36587 | Fix wording | Ask for the order of increasing energy available at successive trophic levels in the chain kelp → sea urchins → sea otters → killer whales. Keep 4, 2, 3, 1. Population counts need not form the same pyramid, particularly for large producers.
+36617 | Fix wording | Ask “Which muscle is activated at its neuromuscular junctions by somatic motor neurons?” Keep X. Replace “Enteric muscle” with “Iris dilator muscle” to avoid a nonstandard muscle category.
+36647 | Fix wording | Specify representative opening widths, for instance 50 nm for a plasmodesma, 40 µm for an ovular micropyle and 5 µm for a stomatal pore. Keep 1, 3, 2. Micropyle and stomatal sizes vary with species and opening state.
+36666 | Fix wording | Ask for the predicted order “assuming membrane unsaturation reflects only adaptation to temperature, with the oak growing in a temperate climate.” Keep 3, 1, 2. Actual lipid composition varies among tissues and seasons.
+37725 | Fix wording | Specify “two species occupying the same niche and depending on the same limiting resource under constant conditions.” Sharing a resource alone does not preclude coexistence. Keep competitive exclusion.
+37727 | Fix wording | Ask “What enzyme synthesizes DNA from the RNA genome of a retrovirus such as HIV?” Keep reverse transcriptase. Integration is a separate step catalyzed by integrase.
+37764 | Fix wording | Ask “Which covalent bonds link antibody light chains to heavy chains?” Keep Y. Noncovalent interactions also help hold the chains together.
+37775 | Fix wording | Specify “increasing typical cell wall thickness.” Keep 2, 1, 3. Cell diameter and wall thickness are different measurements.
+37786 | Fix wording | Replace “identify regions of DNA that are actively transcribed” with “identify regions of accessible chromatin.” Accessibility does not by itself demonstrate transcription. Keep euchromatin.
+37836 | Fix wording | Replace “two heterogeneous mice” with “two mice heterozygous at both loci (AaBb × AaBb).” The chance of aa is 1/4.
+37860 | Fix wording | Ask for “tubular fluid osmolarity at the end of each listed segment in a long-looped nephron.” Keep 2, 1, 3. Osmolarity varies along both limbs, which meet at the same concentration.
+37920 | Fix wording | Change Y to “No, because the relatedness-weighted benefit is less than the cost.” The unweighted sum is 0.20, equal to the cost. Weighting gives 2 × 0.5 × 0.08 + 0.25 × 0.04 = 0.09.
+37968 | Fix wording | Replace X with “These peptide-specific T cells recognize the viral peptide in the context of a particular self MHC class I molecule.” Recognition depends on both peptide and MHC, so delete “regardless of peptide identity.”
+38015 | Fix wording | Ask “If net primary production is 16,000 J and each trophic transfer is 10% efficient, how much energy becomes secondary-consumer production?” Keep Y, 160 J. Ingested energy and new biomass are different quantities.
+38037 | Fix wording | Replace “from low concentration to high concentration” with “against their electrochemical gradient.” A voltage difference can drive passive movement up an ion’s concentration gradient. Keep X.
+38076 | Fix wording | Specify “an unaffected father” and “an equal probability of a son or daughter.” A male with an X-linked recessive condition can be affected without being called a carrier. Keep Z.
+38099 | Fix wording | Replace “monomers” with “types of biomolecules.” Nucleic acids are polymers. Keep 3 and 4.
+38124 | Fix wording | Ask “Which of these are transmembrane receptors that connect cells to the extracellular matrix?” Keep 2 only. Integrins are membrane proteins, and peripheral proteins are not a specific matrix constituent.
+38135 | Fix wording | Specify a strictly maternally inherited mitochondrial DNA variant absent from Gwen, with no new mutations. Being asymptomatic alone does not rule out heteroplasmy. Keep W, 0%.
+38256 | Fix wording | Use “Which type of signaling requires direct contact between a membrane-bound ligand on one cell and a receptor on its neighbor?” Keep W. Conjugation transfers genetic material and is not an exchange of signaling molecules.
+38279 | Fix wording | Use “inositol 1,4,5-trisphosphate” for IP₃ and make “second messengers” the preferred answer. The three phosphates are attached at separate positions.
+== APPLIED
+143|q|["A higher ratio of Pfr to Pr","A higher ratio of Pr to Pfr"]
+223|q|["Gnathosomes are named for their development of jaws, but they also share other derived characteristics. Which of the following is a derived characteristic found in all gnathostomes?","Which of the following sensory systems detects water movements in many jawed fishes?"]
+498|q|["Suzuko is looking at cells in the leaves of C4 plants through a light microscope. He is comparing the cells from a normal plant to one suffering from chlorosis. Which of the following cells would he notice the greatest difference in color?","In a C4 leaf with Kranz anatomy, which chloroplast-containing cells surround the vascular bundles and carry out the Calvin cycle?"]
+498|a|Y
+1130|q|["This abnormal division occurs during","This abnormal division most often occurs during"]
+1197|q|["released into the sarcolemma","released into the synaptic cleft"]
+1352|q|["Provide the name for Brodmann area 22, which contains motor neurons that are responsible for the comprehension of speech.","Provide the name for the language area, including the posterior part of Brodmann area 22, that is responsible for the comprehension of speech."]
+1504|q|["catalyzes the synthesis of tRNA molecules through amino acid polymerization?","catalyzes the attachment of an amino acid to its corresponding tRNA molecule?"]
+1513|q|["Which of the following is the correct size range for which particles including viruses are said to be airborne?","Which of the following is the traditional upper size limit for droplet nuclei, the particles that are said to be airborne?"]
+1513|q|["20 - 30 micrometers","30 micrometers"]
+1513|q|["20 - 30 nanometers","30 nanometers"]
+1513|q|[".5 micrometers - 20 nanometers","0.5 micrometers"]
+1513|q|["Less than .5 Micrometers","5 micrometers"]
+1526|q|["An Intravenous medication is a type of medicine that must be administered directly into a vein and the bloodstream in order to take effect. One common method of administering an intravenous medication is through an IV drip. Which of the following, if any, is an Intravenous medication? 1) Hydromorphone 2) Amphotericin 3) Penicillin G","An intravenous medication is a type of medicine that is administered directly into a vein and the bloodstream. One common method of administering an intravenous medication is through an IV drip. Which of the following, if any, can be given as an intravenous medication? 1) Hydromorphone 2) Amphotericin B 3) Penicillin G"]
+1526|a|1, 2, AND 3
+1633|q|["a fifth taste was discovered","a fifth taste was widely accepted"]
+1793|q|["Actin","Keratin"]
+2555|q|["fluidity of the cell membrane can","fluidity of the cell membrane at low temperatures can"]
+2692|q|["Phospholipids","Nucleic acids"]
+2692|q|["Glycolipids","Lipids"]
+2765|q|["and is sometimes referred to as Bull’s neck?","and can cause a swelling of the neck known as bull neck?"]
+2819|q|["with four chromosomes","with four pairs of chromosomes"]
+2966|q|["Researchers at Argonne National Laboratory are studying ways to track and treat Coronavirus while preserving its spread. Which subunit of the spike protein that gives Coronavirus mediates fusion between the viral and host membrane cells?","Researchers at Argonne National Laboratory are studying ways to track and treat the coronavirus and prevent its spread. Which subunit of the spike protein of SARS-CoV-2 mediates fusion between the viral and host cell membranes?"]
+3009|q|["Which follicular organ located in the basilar membrane","Which sensory organ located on the basilar membrane"]
+3055|q|["In invertebrates, what neurotransmitter is present at the neuromuscular junction?","In insects, what excitatory neurotransmitter is typically present at the neuromuscular junction?"]
+3056|q|["the 5’ end of mRNA.","the 5’ end of a mature eukaryotic mRNA."]
+3056|q|["3) TATA box.","3) 5’ cap."]
+3085|q|["in what cell organelle?","in what part of the cell?"]
+3099|q|["John has come in contact with a rare type of snake. This snake looks like a rattlesnake, but after further observation, he realizes that it’s actually a Russell’s viper. Which of the following types of mimicry does this represent:","John has come in contact with a rare type of snake. This snake is deadly, but its pattern mimics that of a less venomous snake in the same area, which predators survive and learn to avoid. Which of the following types of mimicry does this represent:"]
+3123|a|I, II, and III
+3351|q|["An important protein complex encoded by","An important protein complex partly encoded by"]
+3377|q|["A recent field of research in molecular biology has involved studying the use of constructing proteins with non-canonical amino acids. Which of the following is NOT an expected property of a cell with non-canonical amino acids?","A recent field of research in molecular biology has involved studying the use of constructing proteins with non-canonical amino acids. Which of the following follows most directly from expanding the set of amino acids that a cell can build into its proteins?"]
+3377|a|Z
+3396|q|["in the third position of their anticodon","in the wobble position of their anticodon"]
+3434|q|["Scientists at Frederick National Lab are developing ways to slow cancer progression. These techniques often involve targeting of what protein family, known for playing a role in cancer types when mutated or overexpressed?","Scientists at Frederick National Lab are developing ways to slow cancer progression. One target is what family of proteins, whose beta member binds cadherins at cell junctions and acts in the Wnt signaling pathway?"]
+3444|q|["It may also be able to detect hypoxia in the brain, which causes what physiological condition?","It may also be able to detect what condition, in which a blocked or burst blood vessel cuts off the oxygen supply to part of the brain?"]
+3528|q|["A three-dimensional work formed by microfilaments within the plasma membrane are responsible for cell motility. Within microfilaments, what two proteins interact to cause contractions in muscle cells?","A three-dimensional network of microfilaments beneath the plasma membrane is responsible for cell motility. In muscle cells, what two proteins slide past each other to cause contractions?"]
+3538|q|["During what phase of mitosis does","During what process of cell division does"]
+5023|q|["On what level of protein folding are zinc fingers found in?","A zinc finger folds around a zinc ion that holds distant parts of one polypeptide together. What level of protein structure describes this overall fold?"]
+5023|a|TERTIARY STRUCTURE
+5023|ac|tertiary protein structure
+5043|q|["stores fats in tissues","breaks down stored fats in tissues"]
+5045|q|["What enzyme do most pesticides target?","What enzyme do organophosphate and carbamate pesticides target?"]
+5056|q|["Which of the following is not a common pioneer species?","Which of the following is the classic pioneer species on bare rock?"]
+5056|a|Y
+5152|q|["best describes coke adding","best describes adding"]
+5172|q|["What was thought to be the original causing agent of hepatitis D, the only known human disease to be caused by a viroid?","What name was first given to the agent that causes hepatitis D, a human disease whose cause resembles a viroid?"]
+5172|rmac|HEPATITIS B AGENT
+5285|q|["Which of the following neurotransmitters mimics","Which of the following mimics"]
+5303|q|["which of the following features of the human skeleton do NOT highlight sexual dimorphism?","which of the following parts of the human skeleton shows the clearest sexual dimorphism?"]
+5303|a|X
+5375|q|["can the endoderm NOT give rise to?","can the endoderm give rise to?"]
+5375|a|Y
+5424|q|["If Akul has a 13/16 chance of saving Bob, what","If Akul is certain to save Bob but has only a 13/16 chance of surviving the attempt, and both would otherwise have the same number of offspring, what"]
+5555|q|["Cytokinins; fruit growth","Cytokinins; promote leaf senescence"]
+5562|q|["In a population of 1440 animals,","In a population of 1440 animals in Hardy-Weinberg equilibrium,"]
+5624|q|["Plastoquinone","Photosystem II"]
+5674|q|["how neuronal cells responsible","how nervous system cells responsible"]
+5695|q|["cAMP binds to DNA and downregulates transcription of glucose","cAMP binds to DNA and downregulates transcription of the lac genes"]
+5695|q|["cAMP binds to CAP and downregulates transcription of glucose","cAMP binds to CAP and downregulates transcription of the lac genes"]
+5695|q|["cAMP binds to DNA and upregulates transcription of glucose","cAMP binds to DNA and upregulates transcription of the lac genes"]
+5695|q|["cAMP binds to CAP and upregulates transcription of glucose","cAMP binds to CAP and upregulates transcription of the lac genes"]
+5770|q|["commonly used","routinely used"]
+5770|a|3 ONLY
+5830|a|1 ONLY
+6029|q|["oxidizing agents","reducing agents"]
+6052|q|["In in vitro fertilization, FSH is used to stimulate excess follicle production, which are then grown in a dish. When fertilized eggs are reintroduced into the uterus, they are immediately able to implant into the endometrium, indicating the embryo is in what stage of development?","In in vitro fertilization, FSH is used to stimulate excess follicle production, and the eggs collected are fertilized and grown in a dish. At what stage of development is the embryo first able to implant into the endometrium?"]
+7049|q|["During mitosis, which of the following structures is responsible for regulating movement in the nucleus?","During mitosis in a typical animal cell, which of the following structures is responsible for organizing the spindle microtubules?"]
+7131|q|["under a microscope and sees","under a microscope sees"]
+7131|q|["During what phase of mitosis does","During what phase of cell division does"]
+7132|q|["would not be possible in a cell if it lacked centrioles?","would be most disrupted in an animal cell if it lacked centrioles?"]
+7141|q|["if a caterpillar eats up to 500 joules of energy from plant material","if a caterpillar stores 500 joules of energy in its body"]
+7210|q|["Scientists at the Joint Genome Institute are collaborating with Argonne National Lab scientists to research how cyanide affects the binding of substrates to the enzyme, cytochrome c oxidase. Cyanide acts as a mimic that reduces the productivity of the enzyme by preventing the electron transport chain from occurring. In this scenario, what type of enzyme inhibitor would best describe cyanide?","Some enzyme inhibitors act as mimics of the substrate and reduce the productivity of the enzyme by occupying its active site, an effect that adding more substrate can overcome. What type of enzyme inhibitor are they?"]
+7266|q|["What non-coding segments of DNA that lie between coding regions are cleaved before DNA translation?","What non-coding segments that lie between coding regions are cleaved out of RNA before translation?"]
+7303|q|["in a very shallow lake:","in a shallow, clear lake that has open water at its center and light reaching the whole bottom:"]
+7932|q|["heteromorphic generations","heteromorphic multicellular generations"]
+7932|a|I only
+8100|q|["3 phyla of fungi that employ zygosporangium","3 groups of fungi that employ zygosporangia"]
+8121|q|["Researchers at Oak Ridge National Lab are studying a rare insect species called chimera ants. In this species, male worker ants inherit all their genes from their mother, making them haploid. What is this form of sex determination pattern called?","In ants, males develop from unfertilized eggs and inherit all their genes from their mother, making them haploid, while females are diploid. What is this form of sex determination pattern called?"]
+8122|q|["Chimera ants employ a process called phagogenesis, where they incorporate genes from the organisms they consume into their offspring’s genomes. The mechanism by which this occurs is analogous to the process in CRISPR where viral genetic material is added to the host genome. In CRISPR systems, what two enzymes add viral spacers to the bacterial genome?","In CRISPR systems, what two enzymes add viral spacers to the bacterial genome?"]
+8188|rm|Its question is about making a bioweapon, and all four choices are names used for real methods
+8226|q|["Molting of older leaves","Mottling of older leaves"]
+8250|q|["in the eukaryotic histone?","in the eukaryotic histone octamer?"]
+8272|q|["following 4 immunoglobulins","following 3 immunoglobulins"]
+8459|q|["that are part of the open reading frame:","that code for amino acids in the protein:"]
+8459|q|["Promotor","Promoter"]
+8470|q|["in chronological order of a fungus life cycle:","in chronological order of a fungus life cycle, starting with plasmogamy:"]
+8495|q|["caused by a gram-positive bacteria:","caused by bacteria that stain gram-positive in a routine Gram stain:"]
+8495|a|I and II
+8519|q|["Endonuclease","Endonuclease V"]
+8536|q|["Surrounded by unrelated ion transporters and structural proteins, the in-jectisome apparatus responsible for extending bacterial flagella shares significant homology with proteins used for Type III secretion systems. This can be attributed to the bacterial flagellum forming through what general process in which biological structures are evolutionarily repurposed?","The injectisome of type III secretion systems shares significant homology with the apparatus that exports the parts of bacterial flagella. This can be attributed to what general process, in which existing biological structures are evolutionarily repurposed?"]
+8583|q|["to find in the urethra?","to find in the part of the urethra nearest the bladder?"]
+8612|q|["nucleic acid stricture","protein structure"]
+35242|q|["The membrane potential will increase","The membrane potential will become less negative"]
+35242|q|["The membrane potential will decrease","The membrane potential will become more negative"]
+35335|q|["Two intermediate bands","One intermediate band"]
+35365|a|Z
+35396|q|["How many stop codons are present in the mRNA","How many stop codons end structural genes in the mRNA"]
+35493|q|["amplifying sound to the eardrum","amplifying sound from the eardrum"]
+35532|q|["most commonly possesses two flagella?","typically possesses two flagella, only one of which extends out of the cell?"]
+36126|q|["Rohan is using mark-recapture to estimate population size, but is somewhat negligent. He marks many newborns, but then forgets to do the recapture part until the organisms are all grown-up. For which of the following organisms would this modified mark-recapture method give the greatest underestimate of the original population size?","Rohan marks many newborn animals of a species, then counts how many of the marked ones are still alive as adults. For which of the following organisms would he find the smallest fraction of the marked newborns?"]
+36146|q|["would be most favorable for cation exchange?","would give the highest cation exchange capacity?"]
+36146|a|W
+36264|q|["Order the following three electrical conduction pathways in the heart by increasing average conduction velocity: 1) Atrial myocardium conduction 2) Internodal pathway to the bundle of His 3) Ventricular myocardium conduction","Order the following three parts of the heart by increasing average conduction velocity: 1) Atrial myocardium; 2) AV node; 3) Purkinje fibers."]
+36361|q|["A membrane protein is enriched in arginine residues. Which of the following would most likely be its location within the cell?","A peripheral protein is held to the cell's membranes by a patch rich in arginine, which is attracted to phosphatidylserine. Which of the following would most likely be its location within the cell?"]
+36362|q|["Decreases then increases","Stays the same then increases"]
+36391|q|["levels of CCL2 mRNA are normal,","levels of CCL2 mRNA and the rate of its translation are normal,"]
+37677|q|["Loss of which of the following ions from guard cells causes stomatal closure?","Loss of which of the following positive ions from guard cells is the main cause of stomatal closure?"]
+37677|q|["Chloride","Magnesium"]
+37728|q|["An evil company dumped multiple pollutants into a chaparral environment. Which of the following species would most likely be at risk of extinction due to biomagnification of PCBs?","An evil company dumped PCBs into a chaparral environment in which lizards are eaten by gopher snakes, gopher snakes by roadrunners, and roadrunners by coyotes. Which of the following species would most likely have the highest concentration of PCBs due to biomagnification?"]
+37728|q|["Bobcat","Lizard"]
+37788|q|["undergoes a dimerization process?","undergoes dimerization and then phosphorylates its own cytoplasmic domains?"]
+37907|q|["Peptic ulcers are a bacterial infection of the stomach caused by what","Peptic ulcers are often caused by an infection of the stomach with what"]
+37919|q|["the role of glutamate in the retina during","the role of glutamate on ON bipolar cells in the retina during"]
+37956|q|["groups are monophyletic?","groups is monophyletic?"]
+37956|q|["Nomurabacteria","Protists"]
+37956|q|["Archaea","Prokaryotes"]
+37956|q|["Chlamydias","Algae"]
+38062|q|["Researchers at the National Institute of Health in D.C.","Researchers at the National Institutes of Health"]
+38062|q|["Which of the following are monomers of triglycerides?","Which of the following are joined to glycerol to make triglycerides?"]
+38133|q|["These particles are primarily composed of what class","These particles carry what class"]
+38267|q|["During the industrial revolution, moths with peppered colors began to survive more than pure white moths. Over time, peppered moths became more prevalent than pure white moths. Which of the following types of selection does this display?","During the industrial revolution, dark-colored peppered moths in polluted areas began to survive more than light-colored ones. Over time, dark moths became more prevalent than light moths. Which of the following types of selection does this display?"]
+83|q|["that he could knockout individually to produce more lemons per flower:","that he could knock out individually to make carpels, the parts that become fruit, form in an additional whorl of the flower:"]
+133|a|1, 2, and 3
+203|q|["Identify all of the following three hormones whose concentration would decrease in a plant undergoing de-etiolation: 1) Auxins; 2) Gibberellins; 3) Brassinosteroids.","Identify all of the following three hormones that promote the elongation of the stem of a seedling grown in the dark: 1) Auxins; 2) Gibberellins; 3) Brassinosteroids."]
+280|q|["3) Methionine","3) Leucine"]
+289|q|["but his symptoms persist as cells continue to die via what method?","but his cells continue to die by a programmed pathway that depends on RIPK3 and MLKL. What is this method of cell death?"]
+319|q|["the two dominant alleles","the two alleles"]
+339|q|["a poison dart frog live","a gorilla live"]
+397|rmac|phragmoplast
+437|q|["contradicts the central dogma of molecular biology by synthesizing double stranded DNA from a RNA","reverses the usual flow of genetic information by synthesizing double stranded DNA from an RNA"]
+438|q|["Which of the following types of selection would lead to the greatest increase in genetic variation?","Which of the following types of selection favors both extremes of a trait over the middle, and so can increase genetic variation?"]
+477|q|["The cell wall of a plant cell is exerting high turgor pressure.","The contents of a plant cell are exerting high turgor pressure on its cell wall."]
+1117|q|["Streptococcus pneumoniae and thus requires antibiotics to be treated.","Streptococcus pneumoniae, in which case it is treated with antibiotics."]
+1118|q|["Bony fish do not rely","most bony fish do not rely"]
+1118|q|["na me","name"]
+1140|q|["resting potential of a cell?","resting potential of a typical mammalian neuron?"]
+1160|q|["needs surgical removal","may need surgical removal"]
+1184|q|["most superior?","most superficial?"]
+1230|q|["it has quickly reached","it quickly reached"]
+1263|q|["all ion channels are closed except for one specific type, which opens and closes at random intervals.","most gated ion channels are closed, but ions still pass through one specific type of channel, which opens and closes at random intervals."]
+1275|q|["All sensory information, except for one sense, passes through the thalamus. Which sense does not pass through the thalamus and directly travels to the cerebral cortex, which explains why it can be a potent trigger of memories and emotion.","All sensory information, except for one sense, passes through the thalamus on its way to its primary area of the cerebral cortex. Which sense reaches the cortex without first passing through the thalamus?"]
+1320|q|["myeloblasts act as precursors for four major groups of blood cells","myeloid stem cells act as precursors for four major groups of white blood cells"]
+1320|q|["that myeloblasts give rise to?","that they give rise to?"]
+1331|q|["HIV is a sexually-transmitted disease that attacks","HIV is a sexually transmitted virus that attacks"]
+1360|q|["What are these layers made up of?","Which of the following do these layers develop from?"]
+1404|q|["growth and development of an organism?","growth and development of an organism, including those of the placenta?"]
+1405|q|["What are the only totipotent cells in the human body?","What is the single totipotent cell formed at fertilization in humans?"]
+1415|q|["in the human body?","in human blood serum?"]
+1461|q|["What 3 paired bones fuse during adolescence to form the pelvis?","What 3 bones fuse during adolescence to form each hip bone of the pelvis?"]
+1461|rmac|ILLIUM, ISCHIUM, AND PUBIS
+1483|q|["the appearance of blood and blood vessels under an ultrasound?","the appearance of the blood inside a large vessel under an ultrasound?"]
+1493|a|Ketoacidosis
+1493|ac|Diabetic ketoacidosis
+1493|ac|DKA
+1505|q|["is a fatal disease","is a life-threatening disease"]
+1538|q|["there will be no ge ne expression regardless","no malvidin will be produced regardless"]
+1566|q|["It primarily acts as a synergist to the biceps brachii muscle and is located deep to the biceps brachii.","It works together with the biceps brachii muscle and is located deep to it."]
+1576|q|["this forces the basal nuclei into the indirect pathway a nd prevents the direct pathway from being activated.","the indirect pathway of the basal nuclei becomes more active and the direct pathway less active."]
+1620|q|["rather than flagella?","rather than external flagella?"]
+1642|q|["The clavicle is the most frequently fractured bone in the body.","The clavicle is frequently fractured."]
+1642|q|["The masseter is the most powerful muscle in the body by weight.","The masseter elevates the mandible."]
+1643|q|["Plane joint – Between adjacent vertebrae","Plane joint – Between the articular facets of adjacent vertebrae"]
+1699|q|["three Sodium molecules","three sodium ions"]
+1699|q|["two potassium molecules","two potassium ions"]
+1719|q|["intermembrane proteins to help maintain osmotic balance","transmembrane channel proteins that selectively allow rapid water movement"]
+1729|q|["Which of the following neurotransmitters is most prevalent in the human body?","Which of the following neurotransmitters is released by motor neurons at the human skeletal neuromuscular junction?"]
+1762|q|["What structure in the eye is responsible for focusing light that enters the eye on the retina?","Which transparent structure of the eye changes shape during accommodation to focus light that enters the eye on the retina?"]
+1815|q|["directly competes with an enzyme by binding to the active site?","directly competes with the substrate by binding to the enzyme's active site?"]
+1828|q|["what is the sign of its Gibbs free energy?","what is the sign of its change in Gibbs free energy?"]
+2544|q|["Movement of the filtrate through the Loop of Henle","Exchange between descending and ascending vessels of the vasa recta"]
+2554|q|["Creation of a cancerous cell","Impaired apoptosis, which can increase cancer risk"]
+2575|q|["In Drosophila, vestigial wings and sepia eyes are both autosomal recessive traits.","In a hypothetical insect, vestigial wings and sepia eyes are both autosomal recessive traits on one chromosome."]
+2591|q|["PAM interacting domain: Initiation of cleavage activity","PAM interacting domain: Directly cleaves both DNA strands"]
+2662|q|["In noncyclic electron flow, what is the final electron acceptor of Photosystem 1?","In noncyclic electron flow from water through both photosystems, what is the final electron acceptor?"]
+2749|q|["helps bones absorb Phosphorus and Calcium?","promotes intestinal absorption of calcium and phosphate?"]
+2762|q|["Ingesting which animal would provide the largest amount of Polonium-210:","Which animal typically has the highest concentration of polonium-210 per gram of edible tissue:"]
+2766|q|["Which of the following would most likely be used to treat a patient with myasthenia gravis?","Which drug class improves neuromuscular transmission in myasthenia gravis by slowing the breakdown of acetylcholine?"]
+2777|q|["2 distinct sides of the Cisternae, in terms of thickness, in the Golgi Apparatus?","2 distinct faces of a Golgi stack, the receiving and shipping sides?"]
+2777|rmac|CIS AND TRANS ISOMERS
+2863|q|["subdivision of arthropoda","subphylum of Arthropoda"]
+2886|q|["Middle Eastern Respiratory Syndrome","Middle East respiratory syndrome"]
+2887|q|["have discovered a new sterol that is involved in the formation of oil droplets in plants.","have shown that sterols help organize oil droplets in developing seeds."]
+2889|q|["Rank the following 4 molecules","Rank the following 4 lipoprotein particles"]
+2975|q|["What is the name of the enzyme that removes RNA primers during DNA replication?","Which enzyme hydrolyzes the RNA strand of an RNA-DNA hybrid when RNA primers are removed during DNA replication?"]
+2975|a|RNase H
+2975|ac|Ribonuclease H
+2976|q|["Double positive T cells that have two glycoproteins also known as what?","Which two surface glycoproteins are present on double positive T cells?"]
+2993|q|["In what organelle of plant cells is 90% of iron stored?","In what organelle of a typical green leaf cell is most of the iron stored?"]
+3032|a|ANGIOTENSIN II
+3032|ac|Ang II
+3032|ac|angiotensin 2
+3087|q|["What is the final electron acceptor in methanogenic archaea?","What is the final electron acceptor in a typical hydrogenotrophic methanogen?"]
+3111|q|["I. Day neutral plants also display photoperiodism","I. Flowering in day neutral plants requires a particular photoperiod"]
+3111|q|["critical period of 6 HOURS will flower if subjected to 24 hours of light interrupted by darkness every 5 minutes","critical night length of 6 HOURS will flower if subjected to 24 hours of light interrupted by 5 minutes of darkness"]
+3133|q|["Which of the following proteins would integrins most likely attach to?","At a focal adhesion, which cytoskeletal protein is linked to the intracellular tails of integrins through adaptor proteins?"]
+3157|q|["PEPase","PEP carboxylase"]
+3157|q|["lose water and energy through photorespiration","lose fixed carbon and expend energy through photorespiration"]
+3157|q|["Both plants initially accept carbon dioxide","Both take up atmospheric carbon dioxide"]
+3169|a|PLASMA CELLS
+3169|ac|plasmablasts
+3169|ac|antibody-secreting effector B cells
+3223|q|["Pre-Translational","DNA replication control"]
+3248|q|["Which nitrogen-containing compound do microbes need for denitrification?","Which compound does nitrate reductase reduce in the first step of denitrification?"]
+3262|q|["the famous mathematicians developed","a mathematician and a physician, respectively, developed"]
+3281|q|["What kind of inheritance is exhibited by ABO blood type determination?","What inheritance pattern do the A and B alleles show in a person with type AB blood?"]
+3344|q|["how many different E.coli aliquots should he grow to have an accurate representation of the results?","how many groups should he grow, given one experimental group with both a positive and a negative control?"]
+3350|q|["Mitochondrial and Y-Chromosomal DNA are important for understanding population genetics, as they do NOT undergo","Human mitochondrial DNA and the male-specific region of the Y chromosome are important for understanding population genetics, as they do NOT ordinarily undergo"]
+3359|a|I ONLY
+3367|q|["Tumor suppressors are proteins that function to rid cells of cancers.","Tumor suppressors normally restrain uncontrolled cell growth."]
+3378|q|["The cellular use of non-canonical amino acids is facilitated by the modification of which of the following?","Which molecule would be supplied with a non-canonical amino acid attached to it for delivery to the ribosome?"]
+3395|q|["there exist only 50 different types of tRNA molecules","many organisms use fewer distinct tRNA anticodons than the 61 sense codons"]
+3405|q|["Bacterial conjugation is a type of genetic recombination between two bacterial cells. Which of the following elements is needed for bacterial conjugation to occur?","Which plasmid is transferred in the classic F+ by F- conjugation of E. coli?"]
+3485|q|["Which of the following adjectives best describes this type of species?","Each female mates with several males, and each male mates with just one female in a breeding season. Which of the following is the most specific term for this mating system?"]
+3562|q|["pollinate new, untouched lands","colonize newly exposed ground"]
+5007|q|["deal mostly with what kind of chemical interaction?","are determined mostly by what repulsive interaction between nonbonded atoms?"]
+5007|a|STERIC HINDRANCE
+5007|ac|steric clash
+5007|ac|steric clashes
+5007|ac|steric repulsion
+5007|ac|van der Waals repulsion
+5014|q|["closest to the percentage of transposons in the human body in accordance with all cells?","closest to the percentage of the human genome made up of transposable elements and their remnants?"]
+5025|q|["joined together through dehydration reactions, what would be the resulting compound?","joined into one chain through dehydration reactions, what would be the molecular formula of the resulting compound?"]
+5026|rmac|UBIDCARENONE
+5026|ac|ubidecarenone
+5026|rmac|UBIQUINOL
+5057|q|["What stage of succession is the area at if there is an abundance of oak trees?","In the classical succession model, what is the stable, self-replacing oak forest at the end of succession called?"]
+5079|q|["Callos al","Callosal"]
+5087|q|["What is the name of the process that creates ethylene?","What cycle recycles methylthioadenosine to regenerate methionine during ethylene biosynthesis in plants?"]
+5098|q|["commonly associated with causing anemia","whose deficiency is commonly associated with causing anemia"]
+5099|q|["the non-active form of Vitamin E","the form of vitamin E"]
+5099|q|["While the active form is more abundant","While alpha-tocopherol is more abundant"]
+5111|q|["on a standard thin-layer chromatography paper:","on a thin-layer chromatography plate, given measured Rf values of 0.70 for phenylalanine, 0.30 for alanine and 0.45 for tyrosine:"]
+5130|q|["Anurag, the father, is heterozygous for a certain trait that Brandon, the mother, is homozygous dominant for. If they have a child, which of the following disorders would be impossible for the baby to get?","Anurag, the father, is heterozygous for a certain trait that Brandon, the mother, is homozygous dominant for. If they have a child, which of the following disorders would be impossible for the baby to get?"]
+5130|q|["Neurofibromatosis","Neurofibromatosis type 1"]
+5130|q|["Kearns-Sayre Syndrome","Huntington disease"]
+5139|q|["4) PEP carboxylase as a means of carbon fixation","4) PEP carboxylase as the initial enzyme of photosynthetic carbon fixation"]
+5220|q|["found in prokaryotes?","found in E. coli?"]
+5221|q|["what is the DNA sequence of that equivalent?","what is the 5' to 3' nontemplate-strand DNA sequence of the bacterial sigma-70 -10 element?"]
+5222|q|["What phylum of fungi do ectomycorrhizal fungi belong to?","Which phylum includes most mushroom-forming ectomycorrhizal fungi, such as Amanita?"]
+5222|rmac|Basidiomycytes
+5223|q|["They utilize budding processes to reproduce","They all reproduce exclusively by budding"]
+5271|q|["By name or number, order the following 3 stele types found in vascular plants based on increasing leaf gap abundance: 1) Protostele; 2) Eustele; 3) Siphonostele.","By name or number, match these features, in order, to the numbered steles: a solid vascular core, separate bundles arranged in a ring, and a vascular cylinder surrounding a pith. 1) Protostele; 2) Eustele; 3) Siphonostele."]
+5346|q|["while another undergoes mitosis","while another divides to produce two stem cells"]
+5365|q|["They love to grow in the presence of bile salts","They tolerate bile salts in selective culture media"]
+5440|q|["A harmless male butterfly mimics a poisonous female","A harmless male butterfly mimics a poisonous female of the same species"]
+5533|q|["How many copies of the DNA template strand would be produced after seven cycles of PCR?","Starting with one double-stranded DNA molecule, how many double-stranded DNA molecules are present after seven cycles of PCR with perfect doubling?"]
+5561|q|["axon potentials","action potentials in a typical axon"]
+5579|q|["What is the term for asexual reproduction that occurs without fertilization by sperm?","What type of asexual reproduction involves an embryo developing from an unfertilized egg?"]
+5637|q|["Identify all of the following four vitamins on which Sahil could have overdosed without it being lethal:","Identify all of the following four vitamins that are water-soluble:"]
+5638|rmac|33 cm
+5638|ac|33 cM
+5696|q|["In sporophytes, the seta is analogous in structure and in function to the stems of vascular plants","In a typical moss, the seta supports and elevates the spore capsule"]
+5712|q|["Ms. Allen is attempting to design an enzyme inhibitor that will help treat breast cancer. Which enzyme should she target?","Which enzyme should she inhibit to reduce estrogen production in postmenopausal patients with hormone receptor-positive breast cancer?"]
+5756|q|["Euchromatin can be easily used to transcribe genes, while heterochromatin cannot","Euchromatin is generally more accessible for transcription than heterochromatin"]
+5756|q|["According to the histone code hypothesis, methylation and phosphorylation of neighboring residues on a histone tail should cause loosening of chromatin","The effects of neighboring histone marks can depend on their combination and positions"]
+5771|a|1 AND 3
+5771|rmac|statement 1
+5795|q|["What protein produced in the ileum plays a pivotal role in appetite suppression?","Which 36-amino-acid satiety hormone in the neuropeptide Y family is secreted by L cells in the ileum and colon?"]
+5809|q|["An F2 offspring contains two peas in a pod.","A self-pollinated F1 plant produces a pod containing two F2 seeds. Assume independent assortment."]
+5813|q|["to inhibit the synthesis of LDL cholesterol","to reduce cholesterol synthesis in the liver and lower circulating LDL cholesterol"]
+5913|q|["the number of offspring being equal","assuming equal offspring per female, survival and generation time"]
+5937|q|["ww phenotype","ww genotype"]
+5995|q|["The two alleles are codominant, and phoenixes with one of each allele are purple.","Phoenixes with one of each allele are purple."]
+6006|q|["carry the gene EPAS1","carry a high-altitude-adapted variant of the gene EPAS1"]
+6006|q|["that EPAS1 came","that this variant came"]
+6006|q|["donated the EPAS1 gene","donated this EPAS1 variant"]
+6017|q|["after a secondary succession event:","after a disturbance, at a site where disturbance is initially high and then declines while resources are abundant, followed by severe resource limitation:"]
+6040|a|2 ONLY
+6098|q|["After the first DNA replicative cycle, half the DNA will be lighter","After the first DNA replicative cycle, half the double-stranded DNA molecules will contain only nitrogen-14"]
+6098|q|["After the second DNA replicative cycle, half the DNA will be lighter","After the second DNA replicative cycle, half the double-stranded DNA molecules will contain only nitrogen-14"]
+6166|q|["Signal peptides are short sequences of amino acids that are found in proteins destined to be secreted. Amino acids in signal peptides tend to be hydrophobic, and the first few amino acids are often positively charged. Which of the following amino acids would you least expect to be found in a signal peptide?","Signal peptides are short sequences of amino acids that are found in proteins destined to be secreted. Amino acids in signal peptides tend to be hydrophobic, and the first few amino acids are often positively charged. Which of the following residues is polar and uncharged, so that it fits neither the basic N-terminal residues nor the hydrophobic core described here?"]
+6191|q|["Which of the following families of viruses would have a genome that obeys Chargaff’s rules?","Which of the following viruses has a double-stranded DNA genome that obeys Chargaff's rules?"]
+7009|q|["Onion","Inner epidermis of a white onion bulb"]
+7029|q|["increase the rate at which electrical impulses occur","increase the speed at which impulses travel along the axon"]
+7040|q|["Which of the following components of blood is responsible for clotting?","Which formed element of blood forms a plug at the site of a vessel injury?"]
+7075|q|["in what cell organelle?","in what structure surrounding the cytoplasm?"]
+7076|q|["in the cytosol of the cell:","in the cytosol of a typical animal cell:"]
+7085|q|["What is the name of the theory stating that all organisms develop through the natural selection of inherited variations that increase their fitness in a community?","What theory explains how populations change over generations, in part through natural selection acting on inherited variation?"]
+7111|q|["Heartwood","Cork cambium"]
+7121|q|["A three-dimensional network formed by microfilaments within the plasma membrane is responsible for cell motility. Within microfilaments, what two proteins interact to cause contractions in muscle cells?","Which two proteins in the thin and thick filaments of muscle cells interact to produce contraction?"]
+7142|q|["Chemical concentration in an organism due to the ingestion of other plants and animals","An increase in a persistent chemical's concentration at successive trophic levels of a food chain"]
+7155|q|["adaptations that plants have made to be able to pollinate new, untouched lands","how pioneer organisms colonize newly exposed ground"]
+7186|q|["What is the name for malignant tumors that generally develop on the surface of tissue-lining organs?","What are malignant tumors arising from epithelial tissue, such as the tissue lining organs, called?"]
+7202|q|["Reproductive isolation","Prezygotic isolation"]
+7232|q|["Which of the following types of learning would involve batesian mimicry?","What type of learning occurs when a predator associates a warning pattern with an unpleasant taste and then avoids a harmless Batesian mimic?"]
+7247|q|["no longer seems to have a purpose in the current form of an organism","has lost much or all of its ancestral function in the current form of an organism"]
+7293|q|["What taxonomic kingdom’s sexual life cycle involves producing haploid spores both sexually and asexually?","In which kingdom do many species produce haploid spores by meiosis in sexual reproduction and by mitosis in asexual reproduction?"]
+7310|q|["Scientists at the Joint Genome Institute are collaborating with Lawrence Berkeley National Lab scientists to study the process of apoptosis in cancer cells. Contrary to apoptosis, which is programmed cell death, what other form of cell death is caused by factors external to the cell?","What form of cell death typically involves cell swelling and membrane rupture after severe injury?"]
+7313|q|["What type of internal fertilization","What mode of reproduction"]
+7328|q|["Which of the following actions would salicylic acid and jasmonic acid NOT be involved in?","Which process falls outside the plant immune responses regulated by salicylic acid or jasmonic acid?"]
+7348|q|["what recognition protein that produces signals to initiate defense responses?","what family of pattern-recognition receptors, including receptors for flagellin and double-stranded RNA, produces signals to initiate defense responses?"]
+7966|q|["I) Activation of NMDA receptors requires depolarization of neurons by multiple activations of AMPA receptors","I) Repeated AMPA receptor activation can depolarize a neuron enough to relieve the NMDA receptor's Mg^(2+) block"]
+7966|q|["III) NMDA receptors and long term potentiation are linked with the mediation of excitotoxicity","III) NMDA receptors participate in long term potentiation, and excessive activation can cause excitotoxicity"]
+7967|q|["Which of the following types of phyllotaxis describes","Which of the following is the most specific type of phyllotaxis that describes"]
+7992|q|["that would not occur if this cancer started secreting large amounts of adrenal cortex hormones","that would not be a typical direct effect of this cancer secreting large amounts of adrenal cortex hormones"]
+8008|q|["that are definitely not affected:","that do not lie between the left atrium and left ventricle:"]
+8029|q|["hydrxybutyrate","hydroxybutyrate"]
+8036|q|["In Eagles, eye color is controlled by 3 genes and follows polygenic inheritance.","In a hypothetical eagle species, eye color is controlled by 3 independently assorting genes with equal additive effects."]
+8042|q|["What is the minimum value of x","Assuming equal reproductive value, what is the minimum value of x"]
+8110|q|["II) Cyclic AMP is the most common second messenger in humans","II) Cyclic AMP is the only second messenger used in human cells"]
+8137|q|["What hypothesis states that the earliest form of genetic elements were self-replicating RNA that got translated into proteins?","Which hypothesis proposes that self-replicating RNA served as both genetic material and catalyst before DNA and protein-based enzymes evolved?"]
+8208|q|["I) Endogenous II) Single stranded III) Forms the RISC complex","I) Always of endogenous origin II) Single-stranded immediately after Dicer processing III) One strand serves as a guide in RISC"]
+8282|q|["What gene in plants confers the ability to form mycorrhizal associations?","What three-letter abbreviation denotes the common symbiosis signaling pathway shared by arbuscular mycorrhiza and root nodule symbiosis?"]
+8331|q|["not have nuclei or any functioning organelles as","lack nuclei and ribosomes at maturity, as"]
+8355|q|["Which of the following locations relative to a gene would be the most likely location of an enhancer?","Which location illustrates a distal enhancer at least 1 kilobase from the gene?"]
+8371|q|["Parenchyma tissue provides which of the following functions in a plant?","What is the primary function of chloroplast-rich palisade parenchyma in a leaf?"]
+8382|q|["which can function as antigen-presenting cells to activate Helper T cells:","which are professional antigen-presenting cells specialized for priming naive helper T cells:"]
+8395|q|["Sematic Coloration","Countershading"]
+8443|q|["caused by accumulation of what protein?","caused by accumulation of what peptide?"]
+8443|a|amyloid beta
+8443|ac|amyloid-beta
+8443|ac|beta amyloid
+8443|ac|Abeta
+8537|q|["in the preganglionic and postganglionic neurons, respectively, in the parasympathetic nervous system?","on the postganglionic neuron and on the target organ, respectively, in the parasympathetic nervous system?"]
+8556|q|["an anaerobic environment for nodule bacterioids?","a low free-oxygen concentration around nodule bacteroids?"]
+8557|q|["Fully secreted","Filtered and actively secreted, with nearly complete extraction at low plasma concentrations"]
+8573|q|["A maize zygote is genetically modified such that the alpha-amylase promoter is coupled to an enhanced GFP coding sequence.","A maize seed carries an alpha-amylase promoter coupled to an enhanced GFP coding sequence in both the embryo and endosperm."]
+8591|q|["whose knockout would result in constitutive skeletal muscle contraction:","whose knockout would directly impair muscle relaxation after stimulation:"]
+8601|q|["Which of the following bacterial operons contains an attenuator sequence?","Which of the following E. coli operons uses attenuation controlled by ribosome stalling on a leader peptide?"]
+8642|q|["in between the promeristem and rootcap displays faint radiolabeling. This unlabeled region","within the root apical meristem, just behind the root cap, displays faint radiolabeling. This faintly labeled region"]
+8651|q|["reverse the anterior-posterior axis of his chick zygote","reverse the anterior-posterior axis of an early chick blastoderm"]
+8651|q|["Inverting the cell","Reversing the tilt of the blastoderm before axis specification"]
+8662|q|["Individuals with Swyer syndrome have a complete knockout in the SRY gene.","Consider a person with 46,XY complete gonadal dysgenesis (Swyer syndrome) caused by loss of SRY function."]
+8690|q|["While the fungal lineage is derived from the amoeboid nucleariids, animals are derived from what other group of colonial eukaryotes?","Just as nucleariids are close relatives of fungi, which living protist group is the sister group of animals?"]
+8701|q|["Two plants heterozygous for each of the ABC floral homeotic genes are mated. What is the probability that a selected offspring has exactly two distinct whorls?","Two plants heterozygous for each of three independently assorting recessive loss-of-function ABC floral homeotic genes are mated. What is the probability that a selected offspring is missing exactly one ABC function, giving two distinct floral organ identities in the simplified model?"]
+35204|q|["The mammary glands secrete milk in a positive feedback loop in which more stimuli leads to greater milk secretion.","The mammary glands eject milk in a positive feedback loop in which suckling leads to more milk ejection."]
+35223|q|["2) Fibronectin 3) Collagen","2) Soluble fibronectin 3) Type I collagen"]
+35241|q|["Populations evolve to better adapt to the environment over a short period of time","All individuals acquire useful traits during their lifetimes"]
+35241|q|["Populations evolve to better adapt to the environment over a long period of time","Heritable traits that improve reproductive success become more common in a population over generations"]
+35305|q|["their cell walls exert what kind of force that pushes back on the cell to oppose further water intake?","their contents press outward on the cell wall with what kind of pressure, which builds until the wall opposes further water intake?"]
+35374|q|["What waxy aliphatic polyester forming the casparian strip prevents apoplastic entry into the vascular cylinder?","Which waxy aliphatic polyester forms lamellae in root endodermal cells?"]
+35397|q|["would act to directly increase the osmolarity of blood.","would normally produce a sustained rise in plasma osmolarity after water balance is restored."]
+35427|rmac|isosmotic
+35452|q|["increasing time spent in the haploid phase of its sexual life cycle:","increasing extent of haploid development, with yeast growing as a haploid colony:"]
+35463|q|["Common Cold","Rhinovirus infection"]
+35463|q|["HIV","HIV infection"]
+35522|q|["an anaerobic environment for nitrogen fixation?","a low free-oxygen concentration for nitrogen fixation?"]
+35533|q|["The rest of his dinner is assimilated into his body.","The rest of his dinner is assimilated into his body, and the 400 Calories burned are part of that energy. The remaining 250 Calories go into new biomass."]
+36137|q|["To stop viral replication, Gaurav is designing a drug that prevents all foreign nucleic acid transport into the nucleus. Identify all of the following three virus types that would be able to replicate under the presence of this drug: 1) ssDNA virus 2) ssRNA nonretrovirus 3) ssRNA retrovirus","Gaurav is designing a drug that prevents all foreign nucleic acid transport into the nucleus. Identify all of the following three virus types that include animal viruses that could still complete replication under this drug: 1) ssDNA virus 2) ssRNA nonretrovirus 3) ssRNA retrovirus"]
+36166|q|["Which of the following pairs of competing effects can both be promoted by just a single plant hormone?","Which of the following pairs of competing effects is a classic concentration-dependent effect of auxin on shoot growth?"]
+36186|q|["1) Marine osmoconformer 2) Freshwater osmoregulator 3) Terrestrial osmoregulator","1) Marine invertebrate osmoconformer 2) Freshwater fish 3) Dehydrated kangaroo rat"]
+36195|q|["1) Carbonic anhydrase","1) Human salivary amylase"]
+36275|q|["beginning to undergo autophagy","fully enclosed in a sealed double-membrane autophagosome before lysosomal fusion"]
+36285|q|["In angiosperms, order the following three processes by increasing number of mitotic divisions required for completion:","In a typical angiosperm with a three-celled pollen grain and a Polygonum-type embryo sac, where the suspensor takes more than three mitotic divisions, order the following three processes by increasing number of mitotic divisions required for completion:"]
+36304|q|["3) Anterior-posterior","3) Animal-vegetal polarity of the egg"]
+36325|q|["Order the following three aneuploidies by increasing likelihood of occurrence in a zygote after fertilization: 1) XXXXXY 2) XXYY 3) XYYY","Assuming an XX mother and an XY father, identify all of the following three karyotypes that would require a sperm carrying three Y chromosomes if all errors occurred before fertilization: 1) XXXXXY 2) XXYY 3) XYYY"]
+36325|a|3 ONLY
+36334|q|["In the neurons of the hippocampus, which of the following second messengers plays the most prominent role in signal transduction?","Which second messenger enters hippocampal neurons through NMDA receptors and helps trigger long-term potentiation?"]
+36335|q|["by increasing amino acid sequence conservation across different species:","by increasing amino acid sequence identity, given that in a hypothetical comparison 1) shows 52%, 2) shows 85% and 3) shows 68% identity:"]
+36345|q|["participate in both negative and positive feedback loops in hormonal regulation:","aromatize androgens to produce the ovarian estradiol that mediates both negative and positive feedback on gonadotropin secretion:"]
+36355|q|["by increasing thermodynamic favorability:","by increasing favorability, given duplex free energies of -4, -5 and -6 kcal/mol for pairings 1, 2 and 3 respectively:"]
+36379|q|["that this species could possibly exhibit:","that could directly reduce neighbors' success as density rises:"]
+36385|q|["by increasing reliance on the nonoxidative phase of the pentose phosphate pathway:","by increasing fraction of pentose flux from the nonoxidative phase, which a tracer study measured as 70% in 1, 20% in 2 and 40% in 3:"]
+36390|q|["by increasing size of the resulting chromosome:","by increasing size of the resulting chromosome, assuming equal-length chromosomes before fusion and that only the two long arms are retained:"]
+36398|q|["groups under Anthophyta that would have vessel elements","groups under Anthophyta that include species with vessel elements"]
+36398|a|1, 2, and 3
+36416|q|["total DNA concentration 2s","total DNA content 2s"]
+36416|q|["total concentration of DNA of the cell","total DNA content of the cell"]
+36437|q|["2) Affected male crossed with unaffected female","2) Affected male crossed with unaffected, noncarrier female"]
+36566|q|["Each individual sponge functions","In many sponge species, each individual functions"]
+36587|q|["by increasing population size:","by increasing energy available at their trophic level in the chain kelp, sea urchins, sea otters, killer whales:"]
+36617|q|["Which of the following muscle types is not directly innervated by the sympathetic nervous system?","Which of the following muscles is activated at its neuromuscular junctions by somatic motor neurons?"]
+36617|q|["Enteric muscle","Iris dilator muscle"]
+36647|q|["by increasing size:","by increasing size, using typical widths of 50 nm for a plasmodesma, 40 micrometers for an ovular micropyle and 5 micrometers for a stomatal pore:"]
+36666|q|["by increasing number of double bonds found in their membrane phospholipids on average:","by predicted increasing number of double bonds in their membrane phospholipids, assuming unsaturation reflects only adaptation to temperature and the oak grows in a temperate climate:"]
+37725|q|["When two species compete for the same resource,","When two species occupy the same niche and depend on the same limiting resource under constant conditions,"]
+37727|q|["what enzyme that synthesizes DNA from an RNA template?","what enzyme that synthesizes DNA from the RNA genome?"]
+37764|q|["The light and heavy chains of antibodies are held together by which of the following?","Which covalent bonds link antibody light chains to heavy chains?"]
+37775|q|["in increasing thickness:","in increasing typical cell wall thickness:"]
+37786|q|["to identify regions of DNA that are actively transcribed.","to identify regions of accessible chromatin."]
+37836|q|["two heterogeneous mice","two mice heterozygous at both loci (AaBb x AaBb)"]
+37860|q|["in terms of increasing osmolarity compared to blood plasma:","in terms of increasing osmolarity of the tubular fluid at the end of each segment in a long-looped nephron, compared to blood plasma:"]
+37920|q|["No, because the total benefit is less than the cost","No, because the relatedness-weighted benefit is less than the cost"]
+37968|q|["CD8+ T cells recognize an antigen only when it is presented on self MHC class I molecules, regardless of peptide identity","These peptide-specific T cells recognize the viral peptide in the context of a particular self MHC class I molecule"]
+38015|q|["primary producers contain 16,000 joules of energy. Approximately how much energy, in joules, is consumed by a secondary consumer?","net primary production is 16,000 joules. If each trophic transfer is 10% efficient, how much energy, in joules, becomes secondary-consumer production?"]
+38037|q|["from low concentration to high concentration","against their electrochemical gradient"]
+38076|q|["the chance that the child","the chance that a child, equally likely to be a son or daughter,"]
+38076|q|["father that is not a carrier","father that is unaffected"]
+38099|q|["four monomers","four types of biomolecules"]
+38124|q|["proteins that make up the extracellular matrix which have transmembrane regions","proteins that are transmembrane receptors connecting cells to the extracellular matrix"]
+38135|q|["a certain mitochondrially linked condition","a certain condition caused by a strictly maternally inherited mitochondrial DNA variant that is absent from Gwen, with no new mutations"]
+38256|q|["Which of the following types of signaling are exemplified by bacterial conjugation, where 2 bacterial cells exchange mating factors through contact with each other?","Which type of signaling requires direct contact between a membrane-bound ligand on one cell and a receptor on its neighbor?"]
+38279|q|["Inositol triphosphate","Inositol 1,4,5-trisphosphate"]
+38279|a|Second messengers
+38279|ac|second messenger
+38279|ac|secondary messengers
+9425|q|["stays warm in the polar temperatures?","keeps its membranes working in the polar temperatures?"]
+9425|q|["The alga are able to produce fats, keeping them warm.","The alga produce more unsaturated fatty acids, keeping their membranes fluid in the cold."]
+8795|q|["only two of which have offspring with the trait","only two of which, as females, have offspring with the trait"]
