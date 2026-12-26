@@ -123,11 +123,31 @@ jobs:
       - name: WebKit with an iPhone's screen
         if: always()
         run: node tests/phones/run.js webkit --shots shots
-      - name: The browser tests in WebKit
-        if: always()
-        run: SB_E2E_BROWSER=webkit npm run test:e2e
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: safari
           path: shots
+
+  # On three Macs, two files at a time: four at once on one overloaded it, and
+  # tests failed for being slow.
+  webkit:
+    if: ${{ !contains(github.event.head_commit.message, '[android]') && !contains(github.event.head_commit.message, '[iphone]') }}
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3]
+    name: Browser tests in WebKit on a Mac, part ${{ matrix.part }} of 3
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save playwright@1.63.0 peer@1.0.2 && npx playwright install chromium webkit
+      # Scrollbars that take room, as with a mouse: a Mac's lie over the page
+      # otherwise, and one test is about the room they take.
+      - run: |
+          defaults write -g AppleShowScrollBars -string Always
+          SB_E2E_BROWSER=webkit node --test --test-concurrency=2 --test-shard=${{ matrix.part }}/3 tests/e2e/*.e2e.js

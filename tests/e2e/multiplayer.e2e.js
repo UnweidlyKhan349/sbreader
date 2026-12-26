@@ -504,7 +504,6 @@ test('a wrong answer in the last second of the buzz window leaves the others at 
   const r = room();
   const a = await joinRoom(ctx, server.url, r);
   const g = await joinRoom(ctx, server.url, r);
-  const seconds = (p) => p.evaluate(() => parseFloat(document.getElementById('mpTimerFace').textContent + document.getElementById('mpTimerFraction').textContent));
   await a.locator('#mpSettingsRateSlider').evaluate((el) => { el.value = el.max; el.dispatchEvent(new Event('input')); el.dispatchEvent(new Event('change')); });
   await a.locator('#mpNextBtn').click();
   // Read through: the buzz window is counting down.
@@ -512,9 +511,30 @@ test('a wrong answer in the last second of the buzz window leaves the others at 
   await unfocus(g);
   await g.keyboard.press(' ');
   await g.waitForSelector('#mpAnswerInput:visible');
-  await g.keyboard.type('zzzz'); await g.keyboard.press('Enter');
-  await a.waitForTimeout(400);
-  for (const p of [a, g]) { const t = await seconds(p); assert.ok(t > 4 && t <= 5, `${t} seconds left`); }
+  await g.keyboard.type('zzzz');
+  // What each screen's timer says once the answer clock has gone, noted by
+  // the page itself: a slow machine asks a second or two late.
+  for (const p of [a, g]) {
+    await p.evaluate(() => {
+      const read = () => parseFloat(document.getElementById('mpTimerFace').textContent + document.getElementById('mpTimerFraction').textContent);
+      window.__after = null;
+      let before = read();
+      const look = () => {
+        const t = read();
+        // The answer clock (8 seconds) gives way to the buzz window.
+        if (window.__after === null && !document.querySelector('#mpAnswerInput')?.offsetParent && Math.abs(t - before) > 0.5) window.__after = t;
+        before = t;
+        requestAnimationFrame(look);
+      };
+      look();
+    });
+  }
+  await g.keyboard.press('Enter');
+  for (const p of [a, g]) {
+    await p.waitForFunction(() => window.__after !== null, null, { timeout: 10000 });
+    const t = await p.evaluate(() => window.__after);
+    assert.ok(t > 4 && t <= 5, `${t} seconds left`);
+  }
   assert.deepStrictEqual([...a.errors, ...g.errors], []);
   await ctx.close();
 });

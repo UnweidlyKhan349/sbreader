@@ -255,7 +255,7 @@ test('a room opened on a slow connection is handed to a better-connected player,
   const r = room();
   const role = (p) => p.evaluate(() => document.documentElement.dataset.mpRole);
   // a opens the room (so it runs the game) on a slow connection.
-  const a = await slowPlayer(ctx, server.url, r, 150);
+  const a = await slowPlayer(ctx, server.url, r, 400);
   assert.strictEqual(await role(a), 'host');
   const g = await joinRoom(ctx, server.url, r);
   const b = await joinRoom(ctx, server.url, r);
@@ -282,11 +282,11 @@ test('a room opened on a slow connection is handed to a better-connected player,
 // by `before` (run in the fast players' pages before that).
 async function roomAboutToHandOff(ctx, before) {
   const r = room();
-  const a = await slowPlayer(ctx, server.url, r, 150);
+  const a = await slowPlayer(ctx, server.url, r, 400);
   const g = await joinRoom(ctx, server.url, r);
   const b = await joinRoom(ctx, server.url, r);
   for (const p of [g, b]) await p.evaluate(before);
-  await a.waitForFunction(() => document.documentElement.dataset.mpRole === 'client', null, { timeout: 60000 });
+  await a.waitForFunction(() => document.documentElement.dataset.mpRole === 'client', null, { timeout: 120000 });
   return { a, g, b };
 }
 const roles = (ps) => Promise.all(ps.map((p) => p.evaluate(() => document.documentElement.dataset.mpRole)));

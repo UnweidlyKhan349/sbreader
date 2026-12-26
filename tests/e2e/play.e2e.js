@@ -614,9 +614,8 @@ test('opening a dialog doesn\'t move the Buzz button', async () => {
   const shown = await chromium.launch({ ignoreDefaultArgs: ['--hide-scrollbars'] });
   try {
     const ctx = await newContext(shown);
+    // (On a Mac the workflow asks for scrollbars that take room: phones.yml.)
     const page = await openPage(ctx, server.url + 'solo');
-    // (A Mac's scrollbars lie over the page and take no room unless styled.)
-    await page.addStyleTag({ content: 'html::-webkit-scrollbar { width: 15px; }' });
     await page.evaluate(() => { const d = document.createElement('div'); d.style.height = '3000px'; document.body.appendChild(d); });
     const x = () => page.evaluate(() => document.getElementById('buzzBtn').getBoundingClientRect().x);
     assert.ok(await page.evaluate(() => window.innerWidth > document.documentElement.clientWidth), 'the page has a scrollbar');

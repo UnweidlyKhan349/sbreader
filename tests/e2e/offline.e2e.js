@@ -12,6 +12,10 @@ const { chromium, startServer, routeCdn } = require('./helpers');
 let server; let browser; let base;
 test.before(async () => {
   server = await startServer();
+  // WebKit doesn't say how fast the connection is, and a busy Mac's first
+  // figures can come in slowly enough to put the rest off for another day
+  // (sw.js, saveFigures): said here, as Chromium says it.
+  if (process.env.SB_E2E_BROWSER === 'webkit') server.swStart = "Object.defineProperty(self.navigator, 'connection', { value: { effectiveType: '4g', downlink: 10, saveData: false } });\n";
   // Service workers need a secure context; js/site.js registers on localhost.
   base = server.url.replace('127.0.0.1', 'localhost');
   browser = await chromium.launch();
@@ -41,7 +45,9 @@ async function workerContext() {
 async function visitAndSave(ctx, bankShare) {
   const page = await ctx.newPage();
   page.errors = [];
-  page.on('pageerror', (e) => page.errors.push(e.message));
+  // (WebKit reports a request that failed as an error of the page's, though
+  // the page dealt with it: those are the network being cut.)
+  page.on('pageerror', (e) => { if (!/^(Fetch API cannot load|FetchEvent\.respondWith received an error)/.test(e.name)) page.errors.push(`${e.name}: ${e.message}`); });
   await page.goto(base, { waitUntil: 'load' });
   // (The home page loads no question data of its own, so the bank's
   // addresses are worked out from meta.json here, as SBData.bankUrls does.)
