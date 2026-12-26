@@ -278,7 +278,7 @@
 {"i":5653,"m":2},
 {"i":5654,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5655,"m":4},
-{"i":5656,"m":5,"set":{"a.ax":["increases, decreases, decreases","increase, decrease, decrease"]}},
+{"i":5656,"m":5,"set":{"q":"Choosing from increases, decreases, or no change, identify how each of the following factors changes as depth increases in the upper 1000 meters of a subtropical ocean: 1) density of water; 2) temperature; 3) salinity.","a.ax":["increases, decreases, decreases","increase, decrease, decrease"]}},
 {"i":5657,"m":6,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5658,"m":7,"set":{"s":"chem"}},
 {"i":5659,"m":8,"set":{"q":"The complex number z = 2e^(iπ/4). If z = a + bi, what is the value of (a + b)^2?"}},

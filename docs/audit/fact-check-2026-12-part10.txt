@@ -161,3 +161,6 @@
 87669|ac|I) CARBONIZATION; II) 3, 2, 1; III) A = 2, B = 3, C = 1
 54145|ac|1) A IS STELLAR PLATE, B IS CAPPED COLUMN, C IS NEEDLE; 2) C, B, A
 28627|q|["The probability of quantum tunneling is proportional to e to what power of barrier thickness?","If κ is the decay constant inside the barrier, the amplitude of the wavefunction falls off as e to what multiple of κ times the barrier thickness?"]
+5656|q|["as depth increases in an ocean:","as depth increases in the upper 1000 meters of a subtropical ocean:"]
+72622|rmac|SYNAPSIS
+9801|a|1, 2, 3

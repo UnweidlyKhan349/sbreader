@@ -139,6 +139,7 @@
 "5650":{"q":"What ion is secretin [secrete-IN] responsible for stimulating the release of from the pancreas?","al":"BICARBONATE (ACCEPT: HCO3^- – )"},
 "5652":{"q":"A charge of –2 microcoulombs is fixed in place at the origin of an infinite number line. Another charge of 1 microcoulomb is fixed in place at x equals 2. To the nearest tenth, find the sum of the x - values where a third charge could be placed so that it does not move."},
 "5654":{"c":{"W":"sub-paramagnetic","X":"antiferromagnetic [anti-fair-OH-magnetic]","Y":"ferrimagnetic [fair-IH-magnetic]","Z":"metamagnetic"},"al":"Y) FERRIMAGNETIC"},
+"5656":{"q":"Choosing from increases, decreases, or no change, identify how each of the following factors changes as depth increases in an ocean: 1) density of water; 2) temperature; 3) salinity."},
 "5657":{"al":"X) ASYMPTOTIC FREEDOM"},
 "5659":{"q":"The complex number z equals 2 times e raised to the i pi over 4 power. If z equals a + bi, what is the value of open parenthesis a plus b close parenthesis squared?"},
 "5660":{"q":"Alice crosses out an integer from the nth row of Pascal's triangle. Bob also crosses out an integer in the same row that has not yet been crossed out. If the probability that these two integers have the same value is 1 over 2021, what is the sum of the possible values of n?"},

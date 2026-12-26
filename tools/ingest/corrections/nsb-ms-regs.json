@@ -54,7 +54,7 @@
 {"i":72619,"m":4,"set":{"s":"chem","q":"Ames Lab researchers are determining the physical properties of AuNPs. What metallic element are these nanoparticles made of?"}},
 {"i":72620,"m":5,"order":["s","f","qt","n","q","a","c"]},
 {"i":72621,"m":6,"set":{"a.ax":["MOULTING","molt"]}},
-{"i":72622,"m":7,"set":{"a.ax":["crossover","CROSSOVER EVENTS","genetic recombination","CHROMOSOMAL CROSSOVER","recombination"]},"del":["a.rj"]},
+{"i":72622,"m":7,"set":{"a.ax":["crossover","CROSSOVER EVENTS","genetic recombination","CHROMOSOMAL CROSSOVER","recombination"]},"del":["a.ac","a.rj"]},
 {"i":72623,"m":8},
 {"i":85510,"m":9},
 {"i":72624,"m":10,"set":{"s":"chem","a.ax":["neutralization reaction","acid-base neutralization","neutralisation"]}},
