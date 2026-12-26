@@ -497,7 +497,7 @@ test('Database: the filters fit at every screen size, with no menu cut off', asy
     const at = `at ${width} px: ${JSON.stringify(r)}`;
     assert.deepStrictEqual(r.cut, [], at);
     assert.strictEqual(r.sideways, 0, at);
-    assert.strictEqual(r.rows, width < 350 ? 4 : width >= 768 && width < 992 ? 1 : 2, at);
+    assert.strictEqual(r.rows, width < 360 ? 4 : width >= 768 && width < 992 ? 1 : 2, at);
     assert.ok(r.right, at);
     assert.strictEqual(r.beside, width >= 992, at);
     if (width >= 992) assert.ok(r.level, at);

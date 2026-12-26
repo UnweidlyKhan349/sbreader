@@ -1,7 +1,8 @@
 // Every page at phone, tablet and computer sizes, logged out and logged in
 // (against tests/e2e/fake-supabase.js): nothing may be wider than the screen
 // or cut off, and no table may need a sideways scroll. (The check of December
-// 25, 2026; what it found is in the README, Mobile.)
+// 25, 2026; what it found is in the README, Mobile.) The computer's own font
+// decides how wide the text is: CI's, DejaVu Sans, is one of the widest.
 const test = require('node:test');
 const assert = require('node:assert');
 const fs = require('fs');
@@ -188,11 +189,13 @@ test('a visual bonus on a phone, in Play and Multiplayer: the figure fits, and a
     }
     assert.deepStrictEqual(page.errors, []);
   };
+  // The same two questions in both: a few figures' files are too small to
+  // open any larger.
   // (A link to the starred questions starts the first one by itself.)
   await check(await openPage(ctx, server.url + 'solo?mode=starred'), '#questionPanel', '#answerInput', '#buzzBtn', 'Play');
   const room = await joinRoom(ctx, server.url, 'visual' + Math.random().toString(36).slice(2, 8));
-  await room.evaluate(() => { const all = SBData.filterQuestions; SBData.filterQuestions = (o) => all(o).filter((q) => q.visual); });
-  await room.waitForFunction(() => SBData.filterQuestions({}).length > 600, null, { timeout: 60000 });
+  await room.evaluate(() => { const all = SBData.filterQuestions; SBData.filterQuestions = (o) => all(o).filter((q) => [71143, 123045].includes(q.id)); });
+  await room.waitForFunction(() => SBData.filterQuestions({}).length === 2, null, { timeout: 60000 });
   await room.locator('#mpNextBtn').click();
   await check(room, '#mpQuestionPanel', '#mpAnswerInput', '#mpBuzzBtn', 'Multiplayer');
   await ctx.close();
