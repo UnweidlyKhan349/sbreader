@@ -90,9 +90,11 @@ async function bridged(kind, version, hands) {
       give();
     });
   }).listen(BRIDGE_PORT, '127.0.0.1');
+  // (three minutes: on GitHub's slower Macs a simulator busy with a page's
+  // first visit has needed more than one)
   const evaluate = (fn, ...args) => new Promise((resolve, reject) => {
     const id = ++n;
-    const late = setTimeout(() => { pending.delete(id); orders = orders.filter((o) => o.id !== id); reject(new Error('the page did not answer in 60 s')); }, 60000);
+    const late = setTimeout(() => { pending.delete(id); orders = orders.filter((o) => o.id !== id); reject(new Error('the page did not answer in 3 minutes')); }, 180000);
     const end = (f) => (v) => { clearTimeout(late); f(v); };
     pending.set(id, { resolve: end(resolve), reject: end(reject) });
     orders.push({ id, fn: String(fn), args });

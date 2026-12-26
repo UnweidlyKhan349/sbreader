@@ -31,10 +31,12 @@ const sim = (...a) => execFileSync('xcrun', ['simctl', ...a], { timeout: 180000,
   if (process.env.SB_LOOK_WITH) page = await (await require('playwright')[process.env.SB_LOOK_WITH].launch()).newPage();
   let bad = 0;
   for (const p of ['about', 'solo', 'database', 'multiplayer', 'set-list', 'sets/sbst/1']) {
-    // (the first page waits for the phone's first Safari; a lost one is asked for again)
-    for (let i = 0; i < 3 && !got.has('/' + p); i++) {
+    // (the first page waits for the phone's first Safari; a lost one is asked
+    // for again, but not too soon: that drops the page still loading, and a
+    // page's report can itself take 40 seconds after it has loaded)
+    for (let i = 0; i < 5 && !got.has('/' + p); i++) {
       if (page) await page.goto(site.url + p); else try { sim('openurl', 'booted', site.url + p); } catch (e) { console.log(`note ${p}: ${String(e.message).split('\n')[0]}`); }
-      for (const end = Date.now() + 60000; Date.now() < end && !got.has('/' + p);) await new Promise((r) => setTimeout(r, 500));
+      for (const end = Date.now() + 120000; Date.now() < end && !got.has('/' + p);) await new Promise((r) => setTimeout(r, 500));
     }
     const r = got.get('/' + p);
     if (r && p === 'about') console.log('#', r.agent);

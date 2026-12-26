@@ -41,8 +41,8 @@ const BRIDGE = () => (process.env.SB_BRIDGE ? `
   if (window.__noBridge) return; // (the second player's page)
   var me = Math.random().toString(36).slice(2) + Date.now();
   function ask(done) {
-    // (this machine answers within 15 seconds: one that takes 30 is lost)
-    var gone = new AbortController(), late = setTimeout(function () { gone.abort(); }, 30000);
+    // (this machine answers within 15 seconds: one that takes 45 is lost)
+    var gone = new AbortController(), late = setTimeout(function () { gone.abort(); }, 45000);
     fetch('http://127.0.0.1:${BRIDGE_PORT}/?me=' + me + '&url=' + encodeURIComponent(location.href), { method: 'POST', body: done || '', signal: gone.signal }).then(function (r) { return r.json(); }).then(function (m) {
       clearTimeout(late);
       if (!m.id) { ask(); return; }
