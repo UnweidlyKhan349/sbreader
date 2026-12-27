@@ -357,7 +357,7 @@
 {"i":6163,"m":9,"set":{"a.t":"2.4 × 10^-7"}},
 {"i":6164,"m":10,"set":{"s":"bio","a.ax":["ependymocytes"]}},
 {"i":6165,"m":11,"set":{"s":"chem","a.ax":["mofs","mof"]}},
-{"i":6166,"m":12,"set":{"q":"Signal peptides are short sequences of amino acids that are found in proteins destined to be secreted. Amino acids in signal peptides tend to be hydrophobic, and the first few amino acids are often positively charged. Which of the following residues is polar and uncharged, so that it fits neither the basic N-terminal residues nor the hydrophobic core described here?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":6166,"m":12,"set":{"q":"Signal peptides are short sequences of amino acids that are found in proteins destined to be secreted. Amino acids in signal peptides tend to be hydrophobic, and the first few amino acids are often positively charged. Based on this description, which of the following amino acids would you least expect to be found in a signal peptide?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69472,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6168,"m":14,"set":{"q":"Tertiary aliphatic carbocations are more stable than primary aliphatic carbocations. What phenomenon explains why this is so?","a.ax":["sigma-pi conjugation"]}},
 {"i":6169,"m":15,"set":{"a.t":"0, L/3, 2L/3, AND L","a.ax":["x = 0, l/3, 2l/3, l","L/3 AND 2L/3"]}},

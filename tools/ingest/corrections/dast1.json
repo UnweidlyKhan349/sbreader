@@ -415,7 +415,7 @@
 {"i":5792,"m":4},
 {"i":5793,"m":5,"set":{"a.t":"It requires the sign of the entropy of an object with a temperature greater than absolute zero to be non-negative"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5794,"m":6,"set":{"a.ax":["l-tryptophan"]}},
-{"i":5795,"m":7,"set":{"q":"Which 36-amino-acid satiety hormone in the neuropeptide Y family is secreted by L cells in the ileum and colon?","a.ax":["pyy"]}},
+{"i":5795,"m":7,"set":{"q":"Which 36-amino-acid satiety hormone is secreted by L cells in the ileum and colon?","a.ax":["pyy"]}},
 {"i":5796,"m":8,"set":{"q":"The Roche lobe is the region of a star in a binary system where material inside the star is bound to it by gravity. If material from one star in a binary system passes the Roche lobe of another star, it will flow to that star. Which phenomenon is NOT likely to result from this type of interaction?","c.Y":"Soft x - ray transients"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5797,"m":9,"set":{"f":"MC","q":"Rishab points his telescope toward an interesting star he noticed in the night sky. Equipped with a spectrometer, he analyzes the spectrum produced by the star and notices strong lines corresponding to the compound titanium oxide, or TiO. Which of the following spectral classes can the star likely be classified as?","c":true,"c.W":"O","c.X":"A","c.Y":"G","c.Z":"M","a.t":"M","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":5798,"m":10,"set":{"s":"chem","a.ax":["BASIC HYDROLYSIS","base hydrolysis"]}},

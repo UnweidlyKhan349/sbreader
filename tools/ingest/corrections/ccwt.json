@@ -227,7 +227,7 @@
 {"i":2763,"m":22},
 {"i":2764,"m":23,"set":{"a.t":"5(x+1) + 6(y-1) - 7(z-2) = 0 or 5x + 6y - 7z = -13","a.ac":["5x+6y-7z=-13","5(x+1)+6(y-1)-7(z-2)=0"],"a.ax":["5x + 6y - 7z + 13 = 0"]}},
 {"i":2765,"m":24,"set":{"q":"What is the name of the bacterial infection that causes a grey or white patch to develop in the throat, and can cause a swelling of the neck known as bull neck?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":2766,"m":25,"set":{"q":"Which drug class improves neuromuscular transmission in myasthenia gravis by slowing the breakdown of acetylcholine?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":2766,"m":25,"set":{"q":"Which of the following drug classes directly improves neuromuscular transmission in a patient with myasthenia gravis?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":2767,"m":26,"set":{"a.ax":["anti-electron","antielectron","e+"]}},
 {"i":2768,"m":27,"set":{"c.W":"10^-5","c.X":"3 × 10^-5","c.Y":"10^-6","c.Z":"7 × 10^-7","a.t":"3 × 10^-5"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":2769,"m":28,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

@@ -669,5 +669,5 @@
 {"i":35530,"m":46,"set":{"q":"Which of the following best describes the relationship between cis-2-butene and trans-2-butene?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35531,"m":47,"set":{"c.Y":"Nickel (II) sulfide","c.Z":"Nickel (II) chloride"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35532,"m":48,"set":{"q":"Which of the following groups of protists typically possesses two flagella, only one of which extends out of the cell?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":35533,"m":49,"set":{"q":"Aprameya eats 1000 Calories of Thankgiving dinner. The next day, Aprameya loses 350 Calories of his dinner as waste, and burns 400 Calories via metabolism. The rest of his dinner is assimilated into his body, and the 400 Calories burned are part of that energy. The remaining 250 Calories go into new biomass. What is Aprameya’s production efficiency of his Thankgiving dinner?","a.t":"5/13"}}]
+{"i":35533,"m":49,"set":{"q":"Aprameya eats 1000 Calories of Thankgiving dinner. The next day, Aprameya loses 350 Calories of his dinner as waste, and burns 400 Calories via metabolism. The rest of his dinner goes into new biomass. What is Aprameya’s production efficiency of his Thankgiving dinner?","a.t":"5/13"}}]
 ]

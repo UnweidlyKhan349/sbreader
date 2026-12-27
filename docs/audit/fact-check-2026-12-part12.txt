@@ -804,3 +804,26 @@
 9425|q|["stays warm in the polar temperatures?","keeps its membranes working in the polar temperatures?"]
 9425|q|["The alga are able to produce fats, keeping them warm.","The alga produce more unsaturated fatty acids, keeping their membranes fluid in the cold."]
 8795|q|["only two of which have offspring with the trait","only two of which, as females, have offspring with the trait"]
+
+# Applied on December 27, 2026: invented numbers and needless clues taken out (docs/data-history.md, Part 12)
+36335|q|["Order the following three enzymes in glycolysis by increasing amino acid sequence identity, given that in a hypothetical comparison 1) shows 52%, 2) shows 85% and 3) shows 68% identity:","Which of the following three enzymes in glycolysis has the amino acid sequence most conserved across different species:"]
+36335|a|2
+36335|ac|ENOLASE
+36355|q|["Order the following three nucleoside base pairings containing inosine by increasing favorability, given duplex free energies of -4, -5 and -6 kcal/mol for pairings 1, 2 and 3 respectively:","Which of the following three nucleoside base pairings containing inosine is, on average, the least thermodynamically favorable in a duplex:"]
+36355|a|1
+36355|ac|INOSINE TO INOSINE
+5111|q|["on a thin-layer chromatography plate, given measured Rf values of 0.70 for phenylalanine, 0.30 for alanine and 0.45 for tyrosine:","on a standard silica thin-layer chromatography plate developed with n-butanol, acetic acid and water:"]
+35533|q|["The rest of his dinner is assimilated into his body, and the 400 Calories burned are part of that energy. The remaining 250 Calories go into new biomass.","The rest of his dinner goes into new biomass."]
+37728|q|["a chaparral environment in which lizards are eaten by gopher snakes, gopher snakes by roadrunners, and roadrunners by coyotes.","a chaparral environment."]
+6166|q|["Which of the following residues is polar and uncharged, so that it fits neither the basic N-terminal residues nor the hydrophobic core described here?","Based on this description, which of the following amino acids would you least expect to be found in a signal peptide?"]
+3344|q|["how many groups should he grow, given one experimental group with both a positive and a negative control?","how many groups should he grow, counting the experimental group and each kind of control?"]
+38015|q|["If each trophic transfer is 10% efficient, how much energy, in joules,","Approximately how much energy, in joules,"]
+3485|q|["Each female mates with several males, and each male mates with just one female in a breeding season. Which of the following is the most specific term for this mating system?","Which of the following is the most specific term for the mating system this species most likely has?"]
+8371|q|["chloroplast-rich palisade parenchyma","palisade parenchyma"]
+7303|q|["a shallow, clear lake that has open water at its center and light reaching the whole bottom:","a very shallow, clear lake that has open water at its center:"]
+2766|q|["Which drug class improves neuromuscular transmission in myasthenia gravis by slowing the breakdown of acetylcholine?","Which of the following drug classes directly improves neuromuscular transmission in a patient with myasthenia gravis?"]
+5795|q|["satiety hormone in the neuropeptide Y family is","satiety hormone is"]
+8121|q|["making them haploid, while females are diploid.","making them haploid."]
+289|q|["by a programmed pathway that depends on RIPK3 and MLKL. What is this method of cell death?","by a programmed pathway. What is this method of cell death?"]
+36355|ac|INOSINE AND INOSINE
+36355|ac|INOSINE-INOSINE
