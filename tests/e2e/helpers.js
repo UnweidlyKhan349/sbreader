@@ -141,6 +141,16 @@ async function untilReading(...pages) {
   }
 }
 
+// After a buzz: waits until the answer box has actually opened and taken the
+// keys, so what the test types next lands in it. (A fixed wait sometimes
+// typed before the box was there on a loaded CI machine: the characters went
+// nowhere, Enter did nothing, and the player scored 0 for a right answer.
+// December 27, 2026.)
+async function untilBuzzed(p) {
+  await p.waitForFunction(() => !document.getElementById('mpAnswerRow').classList.contains('d-none')
+    && document.activeElement === document.getElementById('mpAnswerInput'), null, { timeout: 20000 });
+}
+
 // Takes focus out of whatever has it (the answer or chat box), so the next
 // key is a game shortcut. (Until December 16, 2026 the tests clicked the
 // page at (400, 300) for this, which now and then landed on a Report or
@@ -149,4 +159,4 @@ async function unfocus(p) {
   await p.evaluate(() => { const a = document.activeElement; if (a && a !== document.body && a.blur) a.blur(); });
 }
 
-module.exports = { chromium, startServer, newContext, openPage, joinRoom, untilReading, routeCdn, unfocus, ROOT };
+module.exports = { chromium, startServer, newContext, openPage, joinRoom, untilReading, untilBuzzed, routeCdn, unfocus, ROOT };

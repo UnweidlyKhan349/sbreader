@@ -226,7 +226,7 @@
 {"i":7229,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":7230,"m":43,"set":{"a.ax":["basal slip"]}},
 {"i":7231,"m":44,"set":{"a.ax":["type 1","type I"]}},
-{"i":7232,"m":45,"set":{"q":"What type of learning occurs when a predator associates a warning pattern with an unpleasant taste and then avoids a harmless Batesian mimic?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":7232,"m":45,"set":{"q":"What type of learning occurs when a predator that has tasted a distasteful model later avoids a harmless Batesian mimic?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":7233,"m":0,"set":{"s":"chem"}},
 {"i":7234,"m":1,"set":{"s":"chem"}},
