@@ -394,7 +394,7 @@
 {"i":8349,"m":12,"set":{"a.t":"2,3,1"}},
 {"i":8352,"m":15,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8354,"m":18,"set":{"a.t":"I, II","a.ax":["1,2","i and ii","hcp and fcc"]}},
-{"i":8355,"m":19,"set":{"q":"Which location illustrates a distal enhancer at least 1 kilobase from the gene?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":8355,"m":19,"set":{"q":"Which of the following is the most likely location of a distal enhancer?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8356,"m":20},
 {"i":8357,"m":21,"set":{"q":"Which of the following is not a possible value for the remainder when n^2 is divided by 6 for an integer n?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":8358,"m":22,"set":{"q":"The acceleration of a particle traveling along the x-axis is modeled by the equation a(t) = 6t + 4. If the initial velocity of the particle is 3 and the initial position is 4, which equation could model the position x(t) of the particle?","c.W":"2t^3 + 4t^2 + 3t + 4","c.X":"2t^3 + 4t^2 + 4t + 3","c.Y":"t^3 + 2t^2 + 3t + 4","c.Z":"t^3 + 2t^2 + 4t + 3","a.t":"t^3 + 2t^2 + 3t + 4"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
