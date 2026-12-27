@@ -70,18 +70,16 @@
   }
   // Before the first question: Start (Next) works once enough has arrived.
   // With no question to play (no stars in Starred mode, or settings nothing
-  // matches) Next is off, before the first question and after any other, and
-  // the n key says why in an alert (nextKey). (Since December 24, 2026; Next
-  // stayed on and gave the alert itself.)
+  // matches) it stays on and says so in an alert, as on QB Reader (it was off
+  // from December 24 to 27, 2026).
   let nothingMatches = false;
   function refreshStart() {
-    if (runtime.phase === 'reveal') { if (!waitingForMore) setNextButtonMode(nothingMatches ? 'disabled' : 'next'); return; }
     if (session.index >= 0 || runtime.phase !== 'idle') return;
-    setNextButtonMode(enoughLoaded() && !bankFailed && !nothingMatches ? 'start' : 'disabled');
+    setNextButtonMode(enoughLoaded() && !bankFailed ? 'start' : 'disabled');
   }
 
   // Starring or unstarring a question changes the starred count.
-  SBData.bookmarks.onChange(() => { if (settings.mode === 'starred') { updateMatchCount(); refreshStart(); } });
+  SBData.bookmarks.onChange(() => { if (settings.mode === 'starred') updateMatchCount(); });
 
   function updateMatchCount(matches) {
     const el = document.getElementById('matchCount');
@@ -291,14 +289,11 @@
   };
   function sessionActive() { return runtime.phase !== 'idle' && runtime.phase !== 'done'; }
 
-  // As on QB Reader.
-  function nothingToPlayAlert() {
-    window.alert(settings.mode === 'starred' ? 'No starred questions.' : 'No questions found');
-  }
   function startSession() {
     const pool = buildPool();
     if (!pool.length) {
-      nothingToPlayAlert(); // and nothing starts
+      // As on QB Reader, an alert, and nothing starts.
+      window.alert(settings.mode === 'starred' ? 'No starred questions.' : 'No questions found');
       return;
     }
     session.queue = pool;
@@ -579,7 +574,7 @@
     document.getElementById('pauseBtn').disabled = true;
     document.getElementById('answerRow').classList.add('d-none');
     resetTimer();
-    refreshStart(); // Next, unless nothing is left to play
+    setNextButtonMode('next');
     showReveal();
   }
 
@@ -711,9 +706,6 @@
     const mode = document.getElementById('nextBtn').dataset.mode;
     if (mode === 'next') nextQuestion();
     else if (mode === 'start') startSession();
-    // Off because there's nothing to play, not because questions are still
-    // loading or one is being answered.
-    else if (nothingMatches && (runtime.phase === 'reveal' ? !waitingForMore : runtime.phase === 'idle' && enoughLoaded() && !bankFailed)) nothingToPlayAlert();
   }
   function setBuzzEnabled(on) { document.getElementById('buzzBtn').disabled = !on; }
 
@@ -817,7 +809,7 @@
   function maybeAutoStart() {
     if (!autoStart || bankFailed || session.index >= 0 || !enoughLoaded()) return;
     autoStart = false;
-    if (!nothingMatches) startSession();
+    if (!nothingMatches) startSession(); // (no alert just for opening the page)
   }
 
   // The questions still to come have run out, but more files are on the
@@ -833,6 +825,7 @@
       waitingForMore = false;
       window.removeEventListener('sb-bank-part', go);
       session.queueStale = true;
+      setNextButtonMode('next'); // stays on if it turns out nothing more came
       nextQuestion();
     };
     window.addEventListener('sb-bank-part', go);

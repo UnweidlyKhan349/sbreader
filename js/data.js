@@ -2232,8 +2232,10 @@
     // Where the open list goes. It keeps one width while it's searched (it
     // was as wide as the rows on show, so typing moved its left edge and the
     // search box with it), stays inside the page at every window size, and
-    // ends above Play's and Multiplayer's button bar, or above the button
-    // when there's more room there. (All since December 24, 2026.)
+    // opens upward when there's too little room below. (All since December
+    // 24, 2026.) It runs down to the bottom of the window, over Play's and
+    // Multiplayer's button bar (the owner's request, December 27, 2026;
+    // from December 24 it stopped above the bar).
     const EDGE = 8; // kept clear of the window's edges, in pixels
     const LEAST = 160; // the search box and about four rows
     let naturalWidth = 0;
@@ -2252,13 +2254,9 @@
       menu.style.width = `${width}px`;
       menu.style.left = `${left - at.left}px`;
       menu.style.right = 'auto';
-      let floor = window.innerHeight;
-      const bar = document.querySelector('.play-buttons #buttons');
-      const barAt = bar && bar.getBoundingClientRect();
-      if (barAt && barAt.height && barAt.left < left + width && barAt.right > left) floor = Math.min(floor, barAt.top);
       const nav = document.getElementById('navbar');
       const ceiling = Math.max(0, nav ? nav.getBoundingClientRect().bottom : 0);
-      const roomBelow = floor - at.bottom - EDGE;
+      const roomBelow = window.innerHeight - at.bottom - EDGE;
       const roomAbove = at.top - ceiling - EDGE;
       if (reflow) above = roomBelow < Math.min(LEAST, naturalHeight) && roomAbove > roomBelow;
       menu.style.top = above ? 'auto' : '100%';

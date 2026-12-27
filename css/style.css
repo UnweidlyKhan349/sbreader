@@ -228,7 +228,9 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
   background-color: #fff !important; color-scheme: light; max-height: min(60vh, 26rem); overflow-y: auto;
   max-width: min(28rem, calc(100vw - 16px));
 }
-/* (Its width, place and height once open: placeMenu in js/data.js.) */
+/* (Its width, place and height once open: placeMenu in js/data.js.) Over
+   Play's and Multiplayer's button bar (1020), under the navbar (1030). */
+.dropdown-checklist .checkbox-menu { z-index: 1025; }
 .checkbox-menu li label {
   display: block; padding: 3px 10px; clear: both; font-weight: normal; line-height: 1.42857143; color: #333;
   white-space: normal; margin: 0; transition: background-color .4s ease; cursor: pointer;
@@ -253,9 +255,6 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 [data-bs-theme=dark] .checkbox-menu-tools .form-control { background: #222; color: #e0e0e0; border-color: #555; }
 [data-bs-theme=dark] .checkbox-menu-tools .btn-link { color: var(--bs-link-color); }
 [data-bs-theme=dark] .checkbox-menu-empty { color: #adb5bd; }
-
-/* "Clear stats" with nothing to clear: faded, as QB Reader's button. */
-#clearStats.disabled, #mpClearStats.disabled { color: var(--bs-secondary-color); opacity: .65; pointer-events: none; }
 
 /* ---------------- Filter toggles ---------------- */
 /* A .chip is a small outline button that fills in when it's on. Built by
