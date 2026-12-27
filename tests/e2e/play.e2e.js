@@ -149,8 +149,9 @@ test('Space buzzes without toggling a card that was clicked earlier', async () =
 test('Clear stats starts the counts again; overriding the answer already shown leaves them at zero', async () => {
   const { ctx, page } = await freshPlay();
   const stats = () => page.locator('#statline').innerText();
-  const clearIsOff = () => page.locator('#clearStats').evaluate((a) => a.classList.contains('disabled') && a.getAttribute('aria-disabled') === 'true');
-  assert.strictEqual(await clearIsOff(), true, 'nothing to clear yet');
+  // Clear stats is never faded or off, even with nothing to clear (the owner, December 27, 2026).
+  const clearIsOff = () => page.locator('#clearStats').evaluate((a) => a.classList.contains('disabled') || a.getAttribute('aria-disabled') === 'true');
+  assert.strictEqual(await clearIsOff(), false, 'live with nothing to clear');
   await page.locator('#nextBtn').click();
   await page.waitForTimeout(600);
   await page.keyboard.press(' ');
@@ -161,7 +162,7 @@ test('Clear stats starts the counts again; overriding the answer already shown l
   assert.strictEqual(await clearIsOff(), false);
   await page.locator('#clearStats').click();
   assert.strictEqual(await stats(), '0/0 with 0 questions seen (0 pts, celerity: 0.000)');
-  assert.strictEqual(await clearIsOff(), true, 'faded again once there is nothing to clear');
+  assert.strictEqual(await clearIsOff(), false, 'still live once there is nothing to clear');
   await page.locator('#overrideBtn').click();
   assert.match(await page.locator('#questionLog > li.answer-line').first().innerText(), /^Correct/);
   assert.strictEqual(await stats(), '0/0 with 0 questions seen (0 pts, celerity: 0.000)');
