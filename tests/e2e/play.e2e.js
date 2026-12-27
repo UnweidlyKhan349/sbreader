@@ -320,7 +320,7 @@ test('Starred Questions: a near miss just says Close; with every star gone, n al
   await page.evaluate((id) => SBData.bookmarks.remove(id), q.id);
   const shown = await page.locator('#qDisplay').innerText();
   await page.locator('body').click({ position: { x: 5, y: 300 } });
-  assert.ok(await page.locator('#nextBtn').isDisabled(), 'Next is off with no starred question left');
+  assert.ok(await page.locator('#nextBtn').isEnabled(), 'Next stays on with no starred question left');
   assert.match(await page.locator('#starredInfo').innerText(), /^No starred questions\.$/);
   await page.keyboard.press('n');
   await page.waitForTimeout(500);
@@ -337,7 +337,7 @@ test('Starred Questions: a near miss just says Close; with every star gone, n al
   await ctx.close();
 });
 
-test('with nothing to play Next is off, and n says why in an alert', async () => {
+test('with nothing to play Next stays on, and it and n say why in an alert', async () => {
   const ctx = await newContext(browser);
   const page = await openPage(ctx, server.url + 'solo?mode=starred');
   const alerts = [];
@@ -346,11 +346,12 @@ test('with nothing to play Next is off, and n says why in an alert', async () =>
   await page.waitForFunction(() => window.SBData && SBData.questions, null, { timeout: 60000 });
   await page.waitForSelector('#starredInfo:visible');
   await page.waitForTimeout(500);
-  assert.ok(await next.isDisabled());
+  assert.ok(await next.isEnabled());
   assert.deepStrictEqual(alerts, [], 'none by itself');
+  await next.click();
   await page.keyboard.press('n');
   await page.waitForTimeout(200);
-  assert.deepStrictEqual(alerts, ['No starred questions.']);
+  assert.deepStrictEqual(alerts.splice(0), ['No starred questions.', 'No starred questions.']);
   assert.strictEqual(await page.locator('#qDisplay').innerText(), '');
   await page.locator('#setMode').selectOption('random');
   assert.ok(await next.isEnabled());
@@ -365,31 +366,36 @@ test('with nothing to play Next is off, and n says why in an alert', async () =>
   assert.doesNotMatch(await page.locator('#matchCount').innerText(), /^0 /, 'every round: its questions are in');
   await page.evaluate(() => { const el = document.getElementById('roundMax'); el.value = 2; el.dispatchEvent(new Event('input')); });
   assert.match(await page.locator('#matchCount').innerText(), /^0 questions match/);
-  assert.ok(await next.isDisabled());
+  assert.ok(await next.isEnabled());
+  await next.click();
   await page.keyboard.press('n');
   await page.waitForTimeout(200);
-  assert.deepStrictEqual(alerts, ['No starred questions.', 'No questions found']);
+  assert.deepStrictEqual(alerts.splice(0), ['No questions found', 'No questions found']);
   await page.locator('#setMode').selectOption('starred');
-  assert.ok(await next.isDisabled());
+  assert.ok(await next.isEnabled());
   await page.evaluate(() => SBData.bookmarks.add(SBData.questions[0].id));
-  assert.ok(await next.isEnabled(), 'a new star turns it on');
+  await next.click();
+  await page.waitForFunction(() => document.getElementById('nextBtn').dataset.mode === 'skip');
+  assert.deepStrictEqual(alerts, [], 'a new star is read');
   assert.deepStrictEqual(page.errors, []);
   await ctx.close();
 });
 
 // The tournaments' list (UI audit of December 24, 2026): it keeps its width
-// and place while it's searched, stays inside the window, and ends above the
-// button bar; its label and caret are both outlined while it's open.
+// and place while it's searched, and stays inside the window, in front of the
+// button bar (it stopped above the bar until December 27, 2026); its label and caret are both outlined while it's open.
 for (const [name, width, height] of [['solo', 320, 568], ['solo', 992, 700], ['solo', 1300, 520], ['database', 320, 568], ['database', 390, 844], ['database', 1300, 800]]) {
-  test(`the tournaments' list on ${name} at ${width} x ${height} stays in the window, above the buttons, and doesn't move while it's searched`, async () => {
+  test(`the tournaments' list on ${name} at ${width} x ${height} stays in the window, in front of the buttons, and doesn't move while it's searched`, async () => {
     const ctx = await newContext(browser, { viewport: { width, height } });
     const page = await openPage(ctx, server.url + name);
     await page.waitForFunction(() => /\(\d+\)/.test(document.querySelector('.dropdown-checklist-label').textContent), null, { timeout: 60000 });
     const at = () => page.evaluate(() => {
       const box = (el) => { const r = el.getBoundingClientRect(); return { left: r.left, right: r.right, top: r.top, bottom: r.bottom }; };
-      const bar = document.querySelector('.play-buttons #buttons');
       return {
-        menu: box(document.querySelector('.checkbox-menu')), search: box(document.querySelector('.checkbox-menu-tools input')), bar: bar && box(bar),
+        menu: box(document.querySelector('.checkbox-menu')), search: box(document.querySelector('.checkbox-menu-tools input')),
+        height: window.innerHeight,
+        // Whatever is drawn at the list's bottom edge has to be the list.
+        inFront: (() => { const el = document.querySelector('.checkbox-menu'); const r = el.getBoundingClientRect(); return [r.left + 20, r.right - 20].every((x) => el.contains(document.elementFromPoint(x, r.bottom - 4))); })(),
         page: document.documentElement.clientWidth, scroll: document.documentElement.scrollWidth,
         borders: [...document.querySelectorAll('.dropdown-checklist > button')].map((b) => [getComputedStyle(b).borderColor, getComputedStyle(b).color]),
       };
@@ -397,7 +403,8 @@ for (const [name, width, height] of [['solo', 320, 568], ['solo', 992, 700], ['s
     const inside = (m) => {
       assert.ok(m.menu.left >= 0 && m.menu.right <= m.page, JSON.stringify(m));
       assert.ok(m.scroll <= m.page, 'no sideways scrolling');
-      if (m.bar && m.bar.left < m.menu.right && m.bar.right > m.menu.left) assert.ok(m.menu.bottom <= m.bar.top, 'above the button bar');
+      assert.ok(m.menu.bottom <= m.height, 'inside the window');
+      assert.ok(m.inFront, 'in front of the button bar');
     };
     for (const part of ['.dropdown-checklist-label', '.dropdown-checklist > .dropdown-toggle']) {
       await page.locator(part).click();

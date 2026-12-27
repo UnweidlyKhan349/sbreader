@@ -31,6 +31,12 @@ async function checkSizes(page, name) {
   for (const [width, height] of SIZES) {
     await page.setViewportSize({ width, height });
     await page.waitForTimeout(40);
+    // The Graphs page's charts are redrawn a moment after the window changes
+    // size. On a loaded machine that took longer than the wait above, and the
+    // charts were measured at an earlier window's width (December 27, 2026).
+    // One that never fits its box is still a fault.
+    await page.waitForFunction(() => [...document.querySelectorAll('.chart-box > canvas')].every((c) => Math.abs(c.offsetWidth - c.parentElement.clientWidth) <= 1), null, { timeout: 5000, polling: 50 })
+      .catch(() => found.push(`${name} at ${width} x ${height}: a chart doesn't fit its box`));
     (await problems(page)).forEach((x) => found.push(`${name} at ${width} x ${height}: ${x}`));
   }
   return found;

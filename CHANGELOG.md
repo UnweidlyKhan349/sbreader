@@ -617,3 +617,6 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - A biology question asked to rank three cells by their reliance on the pentose phosphate pathway's nonoxidative phase, but its answer was the order for the oxidative phase, which is the one a red blood cell depends on. It asks about the oxidative phase now.
 - Play and Multiplayer: Clear stats is never faded or switched off, even with nothing to clear.
 - Database: a wider tournaments' dropdown, so a set's name fits in it.
+- Play and Multiplayer: the tournaments' list runs down over the Next and Buzz buttons to the bottom of the window, instead of stopping above them.
+- Play: Next is no longer switched off when there's nothing to play. It says why when you press it ("No starred questions.", "No questions found").
+- Layout browser tests: they wait for the Graphs page's charts to be redrawn after the window changes size, so a loaded machine can't measure them at the size before.
