@@ -107,7 +107,7 @@
 {"i":5095,"m":17},
 {"i":5096,"m":18,"set":{"s":"chem","q":"Researchers at Lawrence Livermore National Lab are studying the absorption and degradation of chemical warfare agents. What class of porous, aluminum-containing compounds are used for absorbing these agents?","a.ax":["zeolite minerals"]}},
 {"i":5097,"m":19,"set":{"s":"chem","a.ax":["Al3+"]}},
-{"i":5098,"m":20,"set":{"q":"By name or number, identify all of the following 3 vitamins that are whose deficiency is commonly associated with causing anemia: 1) Pyridoxamine; 2) Riboflavin; 3) Thiamine."}},
+{"i":5098,"m":20,"set":{"q":"By name or number, identify all of the following 3 vitamins whose deficiency is commonly associated with causing anemia: 1) Pyridoxamine; 2) Riboflavin; 3) Thiamine."}},
 {"i":5099,"m":21,"set":{"q":"While alpha-tocopherol is more abundant in the human body, what is the full name of the form of vitamin E, which is more commonly found in US diets?"}},
 {"i":5101,"m":23,"set":{"a.ax":["chlorine monoxide radical"]}},
 {"i":5102,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

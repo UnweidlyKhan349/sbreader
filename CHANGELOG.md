@@ -611,3 +611,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Database: Back goes to the search before even if you paused while typing the new one. The pause wrote over the search before, and Back could leave the page.
 - Safari on a Mac: Tab in a dialog goes to its next button. Safari skips buttons, so Tab left the dialog.
 - The last 1,200 biology questions of that reading were graded by another reviewer, and 308 were changed: 27 answer keys, 293 wordings (a false word, a missing condition, a choice that was also right) and one question left out. The set and packet pages keep the packets' words.
+- Three of those biology questions had a broken sentence left by the edit above (a doubled "that are whose", a stray "the", a verb with no subject). They read properly now.
