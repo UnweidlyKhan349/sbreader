@@ -225,7 +225,7 @@
 {"i":36332,"m":18,"set":{"q":"A particle of charge 3 × 10^-9 C and mass 6 × 10^-12 kilograms is being studied in a mass spectrometer. It first travels straight rightward with velocity 2 × 10^6 meters per second in a region with a magnetic field of strength 4 teslas directed out of the page and an electric field. It then exits the electric field and travels a semicircle of radius R. In meters, what is R, and in what direction must the electric field be directed, respectively?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":36333,"m":19},
 {"i":36334,"m":20,"set":{"q":"Which second messenger enters hippocampal neurons through NMDA receptors and helps trigger long-term potentiation?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":36335,"m":21,"set":{"q":"Order the following three enzymes in glycolysis by increasing amino acid sequence identity, given that in a hypothetical comparison 1) shows 52%, 2) shows 85% and 3) shows 68% identity: 1) Phosphofructokinase 2) Enolase 3) Hexokinase"}},
+{"i":36335,"m":21,"set":{"q":"Which of the following three enzymes in glycolysis has the amino acid sequence most conserved across different species: 1) Phosphofructokinase 2) Enolase 3) Hexokinase","a.t":"2","a.ax":["ENOLASE"]}},
 {"i":36336,"m":22},
 {"i":36337,"m":23,"set":{"q":"A particle is bounded by the vector-valued function p(t) = ti - 2/3 t^(3)j + t^2 k. What is the distance traveled by the particle between t = 0 and t = 1?","a.ax":["1 2/3"]}},
 {"i":36338,"m":24,"set":{"q":"An electrochemical cell contains 50 mL of 0.1 M iron (III) nitrate around an iron anode in one half-cell and 50 mL of 0.1 M silver nitrate around a silver cathode in the other half-cell. Identify all of the following three additions to the iron-containing half-cell that would increase the cell's overall voltage potential: 1) 50 mL 0.1 M sodium sulfide 2) 50 mL of distilled water 3) 1 gram of solid iron (III) nitrate"}},
@@ -246,7 +246,7 @@
 {"i":36353,"m":39,"set":{"q":"Ethan is building a thin biconvex lens out of a sheet of glass, with refractive index 1.5. He decides to build the lens with one side holding a 40-centimeter radius of curvature and the other holding a 50-centimeter radius of curvature. To the nearest integer and in centimeters, what is the focal length of this lens?","a.t":"44"}}],
 [
 {"i":36354,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":36355,"m":1,"set":{"q":"Order the following three nucleoside base pairings containing inosine by increasing favorability, given duplex free energies of -4, -5 and -6 kcal/mol for pairings 1, 2 and 3 respectively: 1) Inosine to inosine 2) Inosine to adenosine 3) Inosine to uridine"}},
+{"i":36355,"m":1,"set":{"q":"Which of the following three nucleoside base pairings containing inosine is, on average, the least thermodynamically favorable in a duplex: 1) Inosine to inosine 2) Inosine to adenosine 3) Inosine to uridine","a.t":"1","a.ax":["INOSINE TO INOSINE","INOSINE AND INOSINE","INOSINE-INOSINE"]}},
 {"i":36356,"m":2},
 {"i":36357,"m":3,"set":{"q":"Which of the following is closest to the number of digits in 270!?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":36358,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

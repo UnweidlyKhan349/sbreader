@@ -278,7 +278,7 @@
 {"i":286,"m":8},
 {"i":287,"m":9},
 {"i":288,"m":10,"set":{"q":"The solutions to x^2024 = 2 are plotted on the complex plane. What is the area of the circle that goes through all these solutions, to the nearest hundredth?"}},
-{"i":289,"m":12,"set":{"q":"Andrey is trying to treat his rheumatoid arthritis, which is associated with excessive cell death. He attempts to prevent this cell death by injecting himself with caspase inhibitors, but his cells continue to die by a programmed pathway that depends on RIPK3 and MLKL. What is this method of cell death?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":289,"m":12,"set":{"q":"Andrey is trying to treat his rheumatoid arthritis, which is associated with excessive cell death. He attempts to prevent this cell death by injecting himself with caspase inhibitors, but his cells continue to die by a programmed pathway. What is this method of cell death?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70752,"m":11,"set":{"q":"An isosceles trapezoid has bases of length 4 and 8. If a circle can be inscribed inside it, what is the radius of the circle?","c":true,"c.W":"2√2","c.X":"3","c.Y":"2√3","c.Z":"4","a.t":"2√2","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":290,"m":13},
 {"i":291,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

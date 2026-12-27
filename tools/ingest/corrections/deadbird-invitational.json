@@ -298,7 +298,7 @@
 {"i":7300,"m":22,"set":{"s":"phys","a.ax":["W-"]}},
 {"i":7301,"m":23,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":7302,"m":24},
-{"i":7303,"m":25,"set":{"q":"Identify all of the following 3 lake zones that would NOT be observed in a shallow, clear lake that has open water at its center and light reaching the whole bottom: 1) Littoral zone; 2) Limnetic zone; 3) Aphotic zone."}},
+{"i":7303,"m":25,"set":{"q":"Identify all of the following 3 lake zones that would NOT be observed in a very shallow, clear lake that has open water at its center: 1) Littoral zone; 2) Limnetic zone; 3) Aphotic zone."}},
 {"i":7304,"m":26},
 {"i":7305,"m":27},
 {"i":7306,"m":28,"set":{"q":"Which of the following is true of ∑_(n=1)^∞ 1/n?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

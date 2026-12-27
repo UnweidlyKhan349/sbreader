@@ -117,7 +117,7 @@
 {"i":5107,"m":29,"set":{"a.t":"1,3,4,2"}},
 {"i":5108,"m":30,"set":{"s":"phys"}},
 {"i":5109,"m":31,"set":{"s":"phys"}},
-{"i":5111,"m":33,"set":{"q":"By name or number, order the following three amino acids in order of least to furthest traveled on a thin-layer chromatography plate, given measured Rf values of 0.70 for phenylalanine, 0.30 for alanine and 0.45 for tyrosine: 1) Phenylalanine; 2) Alanine; 3) Tyrosine.","a.t":"2,3,1"}},
+{"i":5111,"m":33,"set":{"q":"By name or number, order the following three amino acids in order of least to furthest traveled on a standard silica thin-layer chromatography plate developed with n-butanol, acetic acid and water: 1) Phenylalanine; 2) Alanine; 3) Tyrosine.","a.t":"2,3,1"}},
 {"i":5112,"m":34},
 {"i":5113,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5115,"m":37,"set":{"q":"A car of mass 100 kg is travelling at 35 m/s. If it hits a rock of mass 500 kg and stops in 0.5 seconds, what is the impulse delivered to the car, in Newton-seconds?","a.ax":["3500 Ns","3500 newton-seconds"]}},
