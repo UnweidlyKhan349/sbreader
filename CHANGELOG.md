@@ -613,3 +613,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - The last 1,200 biology questions of that reading were graded by another reviewer, and 308 were changed: 27 answer keys, 293 wordings (a false word, a missing condition, a choice that was also right) and one question left out. The set and packet pages keep the packets' words.
 - Three of those biology questions had a broken sentence left by the edit above (a doubled "that are whose", a stray "the", a verb with no subject). They read properly now.
 - Four of those biology questions gave their own answer away after the edit (a word that named the key, a size that only one choice could match, numbers and a food chain written into the question). They ask what they asked before again.
+- Multiplayer browser tests: after a buzz they now wait for the answer box to open instead of a fixed fifth of a second, so a loaded machine can't lose what they type and fail a right answer.

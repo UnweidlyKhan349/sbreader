@@ -6,7 +6,7 @@
 // and the room's flow are in multiplayer-rooms.e2e.js (run alongside).
 const test = require('node:test');
 const assert = require('node:assert');
-const { chromium, startServer, newContext, openPage, joinRoom, untilReading, unfocus } = require('./helpers');
+const { chromium, startServer, newContext, openPage, joinRoom, untilReading, untilBuzzed, unfocus } = require('./helpers');
 
 let server; let browser;
 test.before(async () => { server = await startServer(); browser = await chromium.launch(); });
@@ -79,7 +79,7 @@ test('a wrong answer can be overridden, and taken back, on the buzz line', async
   const g = await joinRoom(ctx, server.url, r);
   await a.locator('#mpNextBtn').click(); await untilReading(a, g); await a.waitForTimeout(800);
   await unfocus(g);
-  await g.keyboard.press(' '); await g.waitForTimeout(400);
+  await g.keyboard.press(' '); await untilBuzzed(g);
   await g.keyboard.type('zzzz'); await g.keyboard.press('Enter'); await g.waitForTimeout(600);
   await a.keyboard.press('s'); await a.waitForTimeout(1200);
   const badges = (p) => p.$$eval('#mpHistory li[data-buzz-player] .badge', (bs) => bs.map((x) => (x.classList.contains('bg-success') ? 'green' : 'red')).join(' '));
@@ -110,7 +110,7 @@ test('"I was right" after someone else was marked correct takes the question fro
   await a.locator('#mpNextBtn').click(); await untilReading(a, g); await a.waitForTimeout(800);
   // The guest interrupts and is wrong; the question reads on.
   await unfocus(g);
-  await g.keyboard.press(' '); await g.waitForTimeout(400);
+  await g.keyboard.press(' '); await untilBuzzed(g);
   await g.keyboard.type('zzzz'); await g.keyboard.press('Enter'); await g.waitForTimeout(600);
   // The other player buzzes and gives the key.
   // (Once enough of it has been read to tell its key: every question it
@@ -126,7 +126,7 @@ test('"I was right" after someone else was marked correct takes the question fro
   };
   await a.waitForFunction(reading, null, { timeout: 20000, polling: 250 });
   await unfocus(a);
-  await a.keyboard.press(' '); await a.waitForTimeout(400);
+  await a.keyboard.press(' '); await untilBuzzed(a);
   const answer = await a.evaluate(reading);
   assert.ok(answer, 'the question being read was found');
   await a.keyboard.type(answer); await a.keyboard.press('Enter'); await a.waitForTimeout(1000);
@@ -680,7 +680,7 @@ test('a vote kick without enough votes runs out, the room hears so, and a new on
   // g needs a correct answer to vote kick: a wrong one, overridden.
   await a.locator('#mpNextBtn').click(); await untilReading(a, g); await a.waitForTimeout(800);
   await unfocus(g);
-  await g.keyboard.press(' '); await g.waitForTimeout(400);
+  await g.keyboard.press(' '); await untilBuzzed(g);
   await g.keyboard.type('zzzz'); await g.keyboard.press('Enter'); await g.waitForTimeout(600);
   await a.keyboard.press('s'); await a.waitForTimeout(1200);
   await g.locator('#mpHistory .mp-inline-override').click(); await g.waitForTimeout(1000);

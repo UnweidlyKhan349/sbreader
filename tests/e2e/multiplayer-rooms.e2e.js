@@ -3,7 +3,7 @@
 // and joining from the lobby, join messages, and the end of a set.
 const test = require('node:test');
 const assert = require('node:assert');
-const { chromium, startServer, newContext, joinRoom, openPage, untilReading, unfocus } = require('./helpers');
+const { chromium, startServer, newContext, joinRoom, openPage, untilReading, untilBuzzed, unfocus } = require('./helpers');
 
 let server; let browser;
 test.before(async () => { server = await startServer(); browser = await chromium.launch(); });
@@ -367,7 +367,7 @@ test('an answer on an earlier question can be claimed later: I was right on its 
   const gName = await g.evaluate(() => document.getElementById('mpUsername').value);
   await a.locator('#mpNextBtn').click(); await untilReading(a, g); await a.waitForTimeout(800);
   await unfocus(g);
-  await g.keyboard.press(' '); await g.waitForTimeout(400);
+  await g.keyboard.press(' '); await untilBuzzed(g);
   await g.keyboard.type('zzzz'); await g.keyboard.press('Enter'); await g.waitForTimeout(600);
   await a.keyboard.press('s'); await a.waitForTimeout(1200);
   // On to the next question: the first is past.
@@ -409,7 +409,7 @@ test('only your latest answer keeps Toggle Correct, as on QB Reader; the room re
   const answerWrong = async () => {
     await untilReading(a, g); await a.waitForTimeout(800);
     await unfocus(g);
-    await g.keyboard.press(' '); await g.waitForTimeout(400);
+    await g.keyboard.press(' '); await untilBuzzed(g);
     await g.keyboard.type('zzzz'); await g.keyboard.press('Enter'); await g.waitForTimeout(600);
     await a.keyboard.press('s'); await a.waitForTimeout(1200);
   };
@@ -445,7 +445,7 @@ test('"I was right" on an earlier question someone else got takes it from them (
   const [aName, gName] = [await myName(a), await myName(g)];
   await a.locator('#mpNextBtn').click(); await untilReading(a, g); await a.waitForTimeout(800);
   await unfocus(g);
-  await g.keyboard.press(' '); await g.waitForTimeout(400);
+  await g.keyboard.press(' '); await untilBuzzed(g);
   await g.keyboard.type('zzzz'); await g.keyboard.press('Enter'); await g.waitForTimeout(600);
   const reading = () => {
     const plain = (html) => { const d = document.createElement('div'); d.innerHTML = html; return d.textContent.replace(/\s+/g, ' ').trim(); };
@@ -456,9 +456,10 @@ test('"I was right" on an earlier question someone else got takes it from them (
   };
   await a.waitForFunction(reading, null, { timeout: 20000, polling: 250 });
   await unfocus(a);
-  await a.keyboard.press(' '); await a.waitForTimeout(400);
+  await a.keyboard.press(' '); await untilBuzzed(a);
   const answer = await a.evaluate(reading);
-  await a.keyboard.type(answer); await a.keyboard.press('Enter'); await a.waitForTimeout(1000);
+  await a.keyboard.type(answer); await a.keyboard.press('Enter');
+  await waitScore(a, aName, 4);   // the score lands before it is read, however loaded the machine
   // (by the exact name: the second player is often "Name 2")
   const score = (p, name) => p.$$eval('.mp-player-row', (rows, n) => {
     const row = rows.find((x) => x.querySelector('span') && x.querySelector('span').textContent.trim() === n);
