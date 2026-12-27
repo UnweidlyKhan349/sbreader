@@ -272,11 +272,13 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 }
 .chip:hover { border-color: var(--chip-color); color: var(--chip-color); }
 .chip:focus-visible { outline: 0; box-shadow: 0 0 0 .25rem rgba(var(--bs-primary-rgb), .25); }
-/* Database: the tournaments take only the width their label needs, so the
-   Years and Rounds sliders beside them get the rest (December 24, 2026; it
-   was a third of the row). */
+/* Database: the tournaments are wide enough to read a set's name in, and the
+   Years and Rounds sliders beside them take the rest (December 24, 2026; it
+   was a third of the row. Widened from 16rem on December 27, 2026, with a
+   step at 1200px so the sliders beside it keep a draggable track). */
 #tournamentFilterCell { min-height: 2.375rem; }
-@media (min-width: 992px) { #tournamentFilterCell { width: 16rem; } }
+@media (min-width: 992px) { #tournamentFilterCell { width: 19rem; } }
+@media (min-width: 1200px) { #tournamentFilterCell { width: 23rem; } }
 /* On a phone, where the sliders sit one above the other, both labels are as
    wide as the longer one, so the tracks line up. */
 @media (max-width: 575.98px) { #tournamentFilterCell ~ * #roundRangeLabel { min-width: 8.77rem; } }

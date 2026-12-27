@@ -314,13 +314,11 @@
     const seen = session.correct + session.incorrect + session.skipped;
     document.getElementById('statline').textContent =
       `${session.correct}/${session.incorrect} with ${seen} question${seen === 1 ? '' : 's'} seen (${session.points} pts, celerity: ${celerityText(session.celeritySum, session.celerityCount)})`;
-    SBPlay.setClearStats(document.getElementById('clearStats'), seen > 0);
   }
 
   // Clear stats, as on QB Reader: the session's counts, points and celerity
   // start again from zero; the questions and the history stay.
   function clearStats() {
-    if (document.getElementById('clearStats').classList.contains('disabled')) return;
     Object.assign(session, { correct: 0, incorrect: 0, skipped: 0, points: 0, celeritySum: 0, celerityCount: 0 });
     // The answer on screen was counted before the clear: overriding it now
     // changes its grade, not the fresh counts.

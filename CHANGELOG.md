@@ -615,3 +615,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Four of those biology questions gave their own answer away after the edit (a word that named the key, a size that only one choice could match, numbers and a food chain written into the question). They ask what they asked before again.
 - Multiplayer browser tests: after a buzz they now wait for the answer box to open instead of a fixed fifth of a second, so a loaded machine can't lose what they type and fail a right answer.
 - A biology question asked to rank three cells by their reliance on the pentose phosphate pathway's nonoxidative phase, but its answer was the order for the oxidative phase, which is the one a red blood cell depends on. It asks about the oxidative phase now.
+- Play and Multiplayer: Clear stats is never faded or switched off, even with nothing to clear.
+- Database: a wider tournaments' dropdown, so a set's name fits in it.
