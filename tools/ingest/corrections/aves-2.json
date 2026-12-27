@@ -277,7 +277,7 @@
 {"i":36383,"m":38},
 {"i":36384,"m":39,"set":{"q":"In Doppler laser cooling, what is the primary method in which atoms are decelerated?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
-{"i":36385,"m":0,"set":{"q":"Order the following three cells by increasing fraction of pentose flux from the nonoxidative phase, which a tracer study measured as 70% in 1, 20% in 2 and 40% in 3: 1) Erythrocytes 2) Intestinal epithelial cells 3) Fibroblasts"}},
+{"i":36385,"m":0,"set":{"q":"Order the following three cells by increasing reliance on the oxidative phase of the pentose phosphate pathway: 1) Erythrocytes 2) Intestinal epithelial cells 3) Fibroblasts"}},
 {"i":36386,"m":2},
 {"i":36387,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":36388,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
