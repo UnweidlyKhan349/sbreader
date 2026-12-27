@@ -619,3 +619,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Database: a wider tournaments' dropdown, so a set's name fits in it.
 - Play and Multiplayer: the tournaments' list runs down over the Next and Buzz buttons to the bottom of the window, instead of stopping above them.
 - Play: Next is no longer switched off when there's nothing to play. It says why when you press it ("No starred questions.", "No questions found").
+- Layout browser tests: they wait for the Graphs page's charts to be redrawn after the window changes size, so a loaded machine can't measure them at the size before.
