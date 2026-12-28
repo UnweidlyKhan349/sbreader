@@ -9,7 +9,7 @@
 {"i":9837,"m":6,"set":{"c.Z":"It allows for O(1) queries after an O(n^2) preprocessing step"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9839,"m":8,"set":{"a.t":"2,4,3,1"}},
 {"i":9840,"m":9,"set":{"a.t":"3"}},
-{"i":9841,"m":10,"set":{"q":"Ryan is looking at a leaf cross-section under the microscope. He sees some elongated green cells under the upper epidermis. What is the name for these cells?","a.ax":["palisade","palisade parenchyma","palisade layer"]}},
+{"i":9841,"m":10,"set":{"q":"Ryan is looking at a leaf cross-section under the microscope. He sees some elongated green cells under the waxy cuticle. What is the name for these cells?","a.ax":["palisade","palisade parenchyma","palisade layer"]}},
 {"i":9842,"m":11,"set":{"a.ax":["casparian band"]}},
 {"i":9843,"m":12},
 {"i":9844,"m":13,"set":{"q":"Identify all of the following 3 statements that are true regarding star clusters: 1) Globular clusters generally contain younger stars than open clusters 2) Stars in an open cluster are strongly gravitationally bound 3) Open clusters are typically found in the disk of a galaxy."}},
@@ -470,7 +470,7 @@
 {"i":68804,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":20,"q":"The area swept out by an orbit in a fixed time t is proportional to what power of the angular momentum?","a":true,"a.t":"1","pg":11},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":68805,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":8,"q":"What is the general term for an object with emissivity less than 1 but non-zero?","a":true,"a.t":"Graybody","a.ac":["grey body"],"pg":4},"order":["s","f","qt","n","q","a","pg"]},
-{"i":68806,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":8,"q":"To the nearest integer, find the total energy in joules for a parabolic orbit with a focal length of 150 km and a latus rectum distance of 600 km.","a":true,"a.t":"0","pg":4},"order":["s","f","qt","n","q","a","pg"]}],
+{"i":68806,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":8,"q":"To the nearest integer, find the total energy in joules for a parabolic orbit with a focal length of 150 km and a latus rectum distance of 30,000 km.","a":true,"a.t":"0","pg":4},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":68808,"m":19,"set":{"q":"What is the largest prime factor of 2^12 − 1?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [

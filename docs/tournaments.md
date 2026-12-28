@@ -42,7 +42,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Fall 2023 | 642 | 22 | hs |
 | FE!M 2025 | 602 | 5 | hs |
 | GWHS Rounds | 778 |  | hs |
-| HSBT 2026 | 642 | 27 | hs |
+| HSBT 2026 | 648 | 27 | hs |
 | ICSBT 2 | 547 | 5 | hs |
 | ICSBT 2025 | 458 |  | hs |
 | ICSBT 3 | 519 | 9 | hs |
@@ -121,4 +121,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 368 | 5 | hs |
 | WSBT | 459 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (117)** | **109,607** | **611** | |
+| **Total (117)** | **109,613** | **611** | |

@@ -1078,6 +1078,25 @@ test('more units written out: decibels, webers, lux, grays, becquerels, sieverts
   assert.ok(!isCorrect('3 Gy', '3 sieverts'));
 });
 
+test('a labelled part that lists items needs all of them', () => {
+  const question = 'Answer these: 1) What is the point group? 2) Identify all of the following that are true: 1) One; 2) Two; 3) Three.';
+  const key = '1) D6h; 2) 1 AND 2';
+  for (const typed of ['1) D6h; 2) 1', '1) D6h, 2) 1', '1) D6h; 2) 2 only', 'D6h; 1', '1) D6h; 2) 1 and', '1) D6h; 2) 1 and 3']) {
+    assert.ok(!isCorrect(key, typed, { question }), `${typed} for ${key}`);
+  }
+  for (const typed of ['1) D6h; 2) 1 and 2', '1) D6h, 2) 1, 2', 'D6h; 1, 2', 'D6h; 2 and 1']) assert.ok(isCorrect(key, typed, { question }), `${typed} for ${key}`);
+  // a part whose key is one item is not touched, nor an accept with one
+  const two = 'Answer these: 1) Identify all of the following that are true: 1) One; 2) Two; 3) Three. 2) Identify all of the following that are false: 1) Four; 2) Five; 3) Six.';
+  assert.ok(isCorrect('1) 1 AND 2; 2) 2 ONLY', '1) 1 and 2; 2) 2', { question: two }));
+  assert.ok(!isCorrect('1) 1 AND 2; 2) 2 ONLY', '1) 1; 2) 2', { question: two }));
+  // a bare number under its own label
+  assert.ok(isCorrect('1) ASTIGMATISM; 2) 3 ONLY', '1) astigmatism; 2) 3', { question }));
+  assert.ok(isCorrect('9; 5', '1) 9; 2) 5'));
+  for (const typed of ['1) astigmatism; 2) 2', '2) astigmatism; 1) 3', '1) myopia; 2) 3']) assert.ok(!isCorrect('1) ASTIGMATISM; 2) 3 ONLY', typed, { question }), typed);
+  assert.ok(!isCorrect('9; 5', '1) 5; 2) 9', { question: 'What are the mean and the range, respectively?' }));
+  assert.ok(isCorrect(key, 'D6h; 3', { question, accept: ['D6h; 3'] }));
+});
+
 test('across the corpus, another question\'s answer passes only where it is the same answer (snapshot)', () => {
   const { crossAccepts } = require('../tools/grader-cross-check.js');
   const expected = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, 'grader-cross-accepts.json'), 'utf8'));

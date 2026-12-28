@@ -410,7 +410,7 @@
 {"i":72352,"m":12,"order":["s","f","qt","n","q","a","c"]},
 {"i":72353,"m":13,"order":["s","f","qt","n","q","a","c"]},
 {"i":72354,"m":14,"set":{"a.ax":["18-crown-6 ether"]}},
-{"i":72355,"m":15,"set":{"q":"Under photochemical conditions, the electrocyclic ring-opening of 3-methylcyclobutene produces what major product?"}},
+{"i":72355,"m":15},
 {"i":72356,"m":16,"set":{"a.t":"1 and 3"}},
 {"i":72357,"m":17,"set":{"q":"A classical thermodynamical system described by the canonical ensemble has discrete non-degenerate energy levels given by nE0, where n can be any nonnegative integer. If the system is allowed to come to thermal equilibrium at temperature E0/2k, where k is Boltzmann's constant, then what is the probability of finding the system in its lowest-energy state?"}},
 {"i":72358,"m":18,"set":{"a.ax":["magmatic stoping"]}},

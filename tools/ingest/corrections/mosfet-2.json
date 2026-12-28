@@ -20,7 +20,7 @@
 {"i":18479,"m":19},
 {"i":18480,"m":20,"set":{"a.ax":["e-"]}},
 {"i":18481,"m":21,"set":{"a.ax":["photoemission"]}},
-{"i":18482,"m":22,"set":{"s":"phys","q":"Researchers at UW-Madison are improving the efficiency of reactions through reducing their overpotentials, the extra potential difference, beyond the theoretical minimum, required to drive a reaction. Which of the following is the SI unit for electric potential?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":18482,"m":22,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18483,"m":23,"set":{"s":"bio","a.t":"1,3,2"}},
 {"i":18484,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18485,"m":25},

@@ -7,7 +7,9 @@
      node tools/isobowl-compare.js              every tournament: rounds served, sealed or missing, and how many
                                                 of its questions the bank has (and in which set)
      node tools/isobowl-compare.js <name>       one tournament (its isobowl address name), question by question:
-                                                not in the bank, reworded, or keyed differently
+                                                not in the bank, reworded, or keyed differently, and (since later that
+                                                day) every small difference: a word, a choice, an accept or a "do not
+                                                accept" the bank lacks. A misspelling or a wrong term hides in those.
 
    Unplayed questions (data/removed/) count as the bank's. A reworded question
    is shown with the bank's text and, where it differs, the packet's
@@ -38,6 +40,18 @@ async function get(url) {
 const plain = (s) => String(s || '').replace(/\[read[^\]]*\]/gi, ' ').replace(/[\^_\\{}]/g, '').toLowerCase();
 const words = (s) => new Set(plain(s).match(/[a-z0-9.√π]+/g) || []);
 const answer = (a) => plain(a.l || a.t).replace(/\b(and|only)\b|[^a-z0-9.√π+\-/]/g, '');
+// The wording letter for letter, less what is only a way of writing it.
+const letters = (s) => plain(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9α-ωπ√]+/g, '');
+function smallDifferences(x, q) {
+  const out = [];
+  if (letters(x.q) !== letters(q.q)) out.push('wording');
+  if (x.c && q.c && ['W', 'X', 'Y', 'Z'].some((k) => letters(x.c[k]) !== letters(q.c[k]))) out.push('choices');
+  const has = (list) => new Set(list.map(letters));
+  const takes = has([q.a.t, ...(q.a.ac || []), ...(q.a.ax || [])]), refuses = has(q.a.rj || []);
+  const more = [...(x.a.ac || []).filter((k) => !takes.has(letters(k))), ...(x.a.rj || []).filter((k) => !refuses.has(letters(k))).map((k) => `not ${k}`)];
+  if (more.length) out.push(`answers (${more.join('; ')})`);
+  return out;
+}
 function likeness(a, b) {
   let both = 0;
   for (const w of a) if (b.has(w)) both++;
@@ -110,8 +124,9 @@ async function main() {
       count[kind]++;
       if (!name) continue;
       const keyed = q && score >= 0.5 && answer(x.a) !== answer(q.a);
-      if (kind === 'same' && !keyed) continue;
-      lines.push(`\n${round} ${x.qt} ${x.n}: ${kind}${keyed ? ', keyed differently' : ''}\n  isobowl: ${x.q}${x.c ? ` ${JSON.stringify(x.c)}` : ''} => ${JSON.stringify(x.a)}`);
+      const small = q && score >= 0.5 ? smallDifferences(x, q) : [];
+      if (kind === 'same' && !keyed && !small.length) continue;
+      lines.push(`\n${round} ${x.qt} ${x.n}: ${kind}${keyed ? ', keyed differently' : ''}${small.length ? `, other ${small.join(', ')}` : ''}\n  isobowl: ${x.q}${x.c ? ` ${JSON.stringify(x.c)}` : ''} => ${JSON.stringify(x.a)}`);
       if (q) lines.push(`  bank ${q.i} (${q.slug}, ${q.rl}${q.played ? '' : ', not played'}): ${q.q}${q.c ? ` ${JSON.stringify(q.c)}` : ''} => ${JSON.stringify(q.a)}`);
       if (q && wording[q.i]) lines.push(`  packet: ${wording[q.i].q || '(same question)'} => ${wording[q.i].al || ''}`);
     }

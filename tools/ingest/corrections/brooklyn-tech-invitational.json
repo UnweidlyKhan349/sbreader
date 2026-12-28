@@ -222,7 +222,7 @@
 {"i":52861,"m":212,"set":{"q":"Identify all of the 4 following substances that have different molecular and empirical formulas. 1. Water 2. Ammonia 3. Benzene 4. Carbon Dioxide"}},
 {"i":52862,"m":213},
 {"i":52863,"m":214,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":52864,"m":215,"set":{"q":"A car of mass 1200kg moves at 25 meters per second on a flat road and enters a circular curve of radius 50 meters. What is the minimum frictional force required to prevent the car from sliding?"}},
+{"i":52864,"m":215},
 {"i":52865,"m":216,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":52866,"m":217,"set":{"a.t":"3√2"}},
 {"i":52867,"m":218,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

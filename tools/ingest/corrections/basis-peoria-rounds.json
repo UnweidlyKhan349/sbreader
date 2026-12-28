@@ -39,7 +39,7 @@
 {"i":1151,"m":36,"set":{"a.ax":["fovea centralis"]}},
 {"i":1152,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1153,"m":38,"set":{"q":"Which of the following is not considered a “magic number” for the number of protons or neutrons in a nucleus?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":1154,"m":39,"set":{"c.Z":"Inductor"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":1154,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1155,"m":40},
 {"i":1156,"m":41,"set":{"q":"Convert the following polar equation to rectangular coordinates: r = sin(θ)","a.t":"x^2 + y^2 = y","a.ax":["x^2 + y^2 - y = 0","x^2 + (y-1/2)^2 = 1/4"]}},
 {"i":1157,"m":42,"set":{"q":"Convert the parametric equation below to polar coordinates. x=t^2 and y=t.","a.t":"r sin^2(θ) = cos(θ)"}},

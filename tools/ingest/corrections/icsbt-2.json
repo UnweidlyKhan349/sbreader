@@ -540,7 +540,7 @@
 {"i":40818,"m":38},
 {"i":40819,"m":39},
 {"i":40820,"m":40},
-{"i":40821,"m":41,"set":{"q":"In a thermodynamic cycle, a gas undergoes among other steps an isothermal expansion and an adiabatic compression. The total internal energy change over the full cycle is equal to what?","a.ax":["0 J"]}},
+{"i":40821,"m":41,"set":{"a.ax":["0 J"]}},
 {"i":40822,"m":42}],
 [
 {"i":45079,"m":1,"set":{"q":"Identify all of the following classes that are a part of the phylum Porifera: 1) Hexactinellida, 2) Calcarea, 3) Cubozoa."}}],

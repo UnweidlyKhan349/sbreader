@@ -146,7 +146,7 @@
 {"i":42302,"m":30,"set":{"q":"Which of the following types of unit cells has the most atoms per unit cell?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42303,"m":31,"set":{"q":"Determine the geometry of the coordination complex around the Cobalt atom in [Co(H2O)6]^(2+).","a.ax":["octahedron"]}},
 {"i":42304,"m":32,"set":{"a.ax":["pumped hydro","PSH"]}},
-{"i":42305,"m":33,"set":{"c.Y":"Fixed carbon content"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":42305,"m":33,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42306,"m":34,"set":{"q":"What is the most abundant protein on earth?","a.ax":["ribulose-1,5-bisphosphate carboxylase/oxygenase","RuBP carboxylase oxygenase"]}},
 {"i":42307,"m":35,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42308,"m":36,"set":{"q":"What is the term for the closest distance from the center of a planet that a satellite can approach without being pulled apart by the planet’s gravitational field?","a.ax":["Roche radius"]}},

@@ -406,7 +406,7 @@
 {"i":29319,"m":31},
 {"i":29320,"m":32,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29322,"m":34},
-{"i":29323,"m":35,"set":{"q":"In sickle cell anemia patients, what amino acid is incorrectly produced as a result of a point mutation in a glutamic acid codon?"}},
+{"i":29323,"m":35},
 {"i":29324,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29325,"m":37,"set":{"a.t":"2,3,1"}},
 {"i":29326,"m":38,"set":{"a.t":"3,1,2","a.ac":["RADIO, ULTRAVIOLET, X-RAY"]}},

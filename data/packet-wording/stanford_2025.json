@@ -108,7 +108,7 @@
 "29687":{"q":"Scientists in the Jacobs-Wagner Group at Stanford are studying the activity of cyclin-dependent [SY-klin] kinase [KY-nase] in cancer cells. Identify all of the following three statements that are true of cyclin-dependent kinases in the cell: 1) Maturation-promoting factor activity is inversely related with cyclin concentration; 2) Cyclin-dependent kinases directly regulate the transcription of cyclin genes; 3) Cyclin-dependent kinases are degraded following mitosis."},
 "29690":{"al":"21"},
 "29692":{"l":"Z","t":"Reducing its temperature to below 0° Celsius"},
-"29695":{"q":"Which of the following observations provided the first evidence for the existence of dark matter?","c":{"W":"Gravitational lensing of distant galaxies","X":"Rotation curves of spiral galaxies","Y":"Cosmic microwave background fluctuations","Z":"Type Ia [one-A] supernovae redshifts"}},
+"29695":{"c":{"W":"Gravitational lensing of distant galaxies","X":"Rotation curves of spiral galaxies","Y":"Cosmic microwave background fluctuations","Z":"Type Ia [one-A] supernovae redshifts"}},
 "29696":{"q":"By name or number, order the following three galactic distance-determination techniques from lowest to highest maximum distance: 1) Tully-Fisher relation; 2) RR Lyrae variables 3) Type 1a [one-A] supernovae."},
 "29702":{"al":"(RT)^2 [the quantity RT squared]"},
 "29704":{"q":"Identify all of the following three statements that are true regarding spiral galaxies: 1) Flocculent [FLAH-kyoo-luhnt] galaxies often contain self-sustaining star formation zones; 2) Orbital velocity decreases farther from the center of a spiral galaxy; 3) Spiral galaxies are the most common type of galaxy in the universe."},

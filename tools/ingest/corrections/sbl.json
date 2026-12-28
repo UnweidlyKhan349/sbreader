@@ -1195,7 +1195,7 @@
 [
 {"i":70200,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":85896,"m":9,"set":{"q":"Answer the following 2 questions about free radicals: 1) What radical based oxidant is selective for primary over secondary alcohols and is 2,2,6,6 tetramethyl on a piperidine ring? 2) What type of spectroscopy would you expect to use to detect a radical species?","a.ax":["1) TEMPO; 2) ESR","1) tempo; 2) electron paramagnetic resonance"]},"del":["a.ac"]}],
+{"i":85896,"m":9,"set":{"a.ax":["1) TEMPO; 2) ESR","1) tempo; 2) electron paramagnetic resonance"]},"del":["a.ac"]}],
 [
 {"i":85897,"m":16,"set":{"f":"SA"}}],
 [

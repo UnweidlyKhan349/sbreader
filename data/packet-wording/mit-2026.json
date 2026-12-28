@@ -369,7 +369,6 @@
 "123037":{"al":"1) B = FLUORESCENCE, C = PHOSPHORESCENCE; 2) SPIN"},
 "123038":{"al":"Y) THE POPULATION IS NEVER ABLE TO BE INVADED BY ANOTHER POPULATION WITH A DIFFERENT STRATEGY"},
 "123041":{"q":"Your next bonus is visual. Consider a feldspar that has the temperature and composition indicated by point A. Feldspar A is lowered in temperature until it hits the miscibility [mis-uh-BIL-ih-tee] gap, at which point it reforms into two distinct feldspars, each of which can be represented by its own dot. Which of the following describes the motions of the two dots as temperature decreases?","al":"W) ONE TRACES THE SOLVUS LEFT AND ONE TRACES THE SOLVUS RIGHT"},
-"123042":{"q":"Anurag discovers an unknown substance within which the speed of light is half of the speed of light in a vacuum. Rank the following three material properties of this substance in increasing order: 1) Index of refraction 2) Relative permittivity 3) Relative permeability"},
 "123044":{"q":"Let f(x) (read: f of x) be defined as the 7th degree monic polynomial with integer roots from 1 to 7. What is the value of f′(7) (read: f prime of 7)?"},
 "123045":{"al":"2√3 − 3"},
 "123047":{"q":"Researchers in MIT’s sequencing core are analyzing the accuracy of new methods of DNA sequencing. Which of the following metrics of sequencing cannot be modeled by a Poisson [pwah-SOHN] process?","al":"Z) NUMBER OF ACCURATE READS WHEN SEQUENCING AT 1X DEPTH"},

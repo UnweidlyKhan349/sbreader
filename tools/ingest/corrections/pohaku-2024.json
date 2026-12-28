@@ -265,7 +265,7 @@
 {"i":47019,"m":24},
 {"i":47020,"m":25},
 {"i":47021,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":47022,"m":27,"set":{"q":"The stability of life on Earth is in part due to the presence of liquid, solid, and gaseous water on its surface. What is the name for the temperature and pressure conditions at which all three of these phases of a given molecule are present?"}},
+{"i":47022,"m":27},
 {"i":47023,"m":28},
 {"i":47024,"m":29,"set":{"a.t":"1 AND 2"}},
 {"i":47025,"m":30,"set":{"a.t":"1"}},

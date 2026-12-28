@@ -470,7 +470,7 @@
 {"i":38123,"m":24,"set":{"a.ax":["ribulose bisphosphate carboxylase","RuBP carboxylase oxygenase","rubp carboxylase"]}},
 {"i":38124,"m":25,"set":{"q":"Identify all of the following three proteins that are transmembrane receptors connecting cells to the extracellular matrix: 1) fibronectin 2) integrin 3) peripheral proteins"}},
 {"i":38125,"m":26,"set":{"a.ax":["pauli principle","exclusion principle"]}},
-{"i":38126,"m":27,"set":{"c.Z":"filtration"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":38126,"m":27,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":38127,"m":28},
 {"i":38128,"m":29,"set":{"q":"According to Newton’s second law, force is the time derivative of which of the following quantities?","c":true,"c.W":"momentum","c.X":"kinetic energy","c.Y":"velocity","c.Z":"acceleration","a.t":"momentum","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":38129,"m":30,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

@@ -4846,20 +4846,34 @@
   // One part of a several-part answer that is a list of item numbers: "3, 1,
   // 2" for "II) 3, 2, 1" and "1, 2" for "II) 1, 3".
   function numberPartsConflict(question, typed) {
-    const parts = (t) => String(t).split(';').map((p) => p.replace(/^\s*(?:\d|[IVX]+|[A-F])\s*[).:]\s*/, '').trim());
+    const off = (p) => p.replace(/^\s*(?:\d|[IVX]+|[A-F])\s*[).:]\s*/, '').trim();
+    const parts = (t) => String(t).split(';').map(off);
     const nums = (p) => {
       if (/^(?:I{1,3}|IV|V)(?:\s*(?:,|and)\s*(?:I{1,3}|IV|V))+$/i.test(p)) return p.toUpperCase().match(/IV|V|I{1,3}/g).map((x) => String(['I', 'II', 'III', 'IV', 'V'].indexOf(x) + 1));
       return /^\d(?:\s*(?:,|and|\s)\s*\d)+$/i.test(p) ? p.match(/\d/g) : null;
     };
+    // ("1" where the part is 1 AND 2: an item is missing. It passed until
+    // December 28, 2026.)
+    const lone = (p) => {
+      const m = p.match(/^(\d|I{1,3}|IV|V)(?:\s*(?:,|and|only))*$/i);
+      return m ? [/\d/.test(m[1]) ? m[1] : String(['I', 'II', 'III', 'IV', 'V'].indexOf(m[1].toUpperCase()) + 1)] : null;
+    };
     const mine = parts(typed);
+    // (the parts typed with commas between their labels, "1) X, 2) 1")
+    const byLabel = String(typed).split(/[,;]\s*(?=\(?(?:\d|I{1,3}|IV|V)\s*[).:]\s*\S)/).map(off);
     let bad = null;
     for (const k of [question.answer.text, ...(question.answer.accept || [])]) {
       const key = parts(k);
-      if (key.length < 2 || key.length !== mine.length) continue;
+      const said = key.length === mine.length ? mine : byLabel;
+      if (key.length < 2 || key.length !== said.length) continue;
+      if (!key.some(nums)) {
+        if (key.every((p, i) => normalize(p) === normalize(said[i]))) return null;
+        continue;
+      }
       let verdict = null;
       key.forEach((p, i) => {
         const a = nums(p);
-        let b = nums(mine[i]);
+        let b = nums(said[i]) || (a && lone(said[i]));
         // (a label typed without its bracket, "2 1 and 3")
         if (a && b && b.length === a.length + 1 && b[0] === String(i + 1)) b = b.slice(1);
         if (!a || !b || a.join() === b.join()) return;
@@ -4943,6 +4957,22 @@
       const L = is(t) || (m && is(m[2]) === m[1].toUpperCase() ? m[1].toUpperCase() : null) || is(String(typed).trim().replace(/(\S)[\s.?]+$/, '$1'));
       if (L) add(L);
       return out;
+    }
+    // "1) astigmatism; 2) 3" for "1) ASTIGMATISM; 2) 3 ONLY": the parts under
+    // their own labels, in step with the key's, read without them (a part that
+    // was a bare number was refused until December 28, 2026)
+    // Each part has to be right in its own place: the labels say the order.
+    const PART_RE = /^\(?(\d|I{1,3}|IV|V)\s*[).:]\s*(?=\S)(.*)$/i;
+    const labelled = t.split(/\s*;\s*/).map((p) => p.match(PART_RE));
+    const inStep = (m, i) => m && (/\d/.test(m[1]) ? +m[1] : ROMAN[m[1].toUpperCase()]) === i + 1 && !/^\d+\s*:\s*\d/.test(m[0]);
+    if (labelled.length > 1 && labelled.every(inStep)) {
+      const bare = (p) => plainTyping(p.replace(/\s+only$/i, '').replace(/,?\s+and\s+(?=\d)/gi, ',').replace(/,\s+/g, ','));
+      const fits = (k) => {
+        const parts = k.split(/\s*;\s*/).map((p) => (p.match(PART_RE) || [0, 0, p])[2]);
+        return parts.length === labelled.length && parts.every((p, i) => bare(p) === bare(labelled[i][2])
+          || (/[a-z]{3}/i.test(p.replace(/\bonly\b/i, '')) && checkAnswerOnce({ question: '', format: 'SA', answer: { text: p, accept: [], reject: [] } }, labelled[i][2]).correct));
+      };
+      if (keys.some(fits)) add(labelled.map((m) => m[2]).join('; '));
     }
     // "i, ii, and iii"
     if (/^(?:i{1,3}|iv|vi{0,3})(?:(?:\s*[,;&]\s*|\s+)(?:and\s+)?(?:i{1,3}|iv|vi{0,3}))+$/i.test(t) && detectItemCount(q)) add(t.toUpperCase().match(/VI{0,3}|IV|I{1,3}/g).map((x) => ROMAN[x]).join(', '));
