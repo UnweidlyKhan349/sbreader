@@ -9119,7 +9119,7 @@
 {"i":109501,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":24,"q":"About how many times farther from the sun is Jupiter than the earth?","a":true,"a.t":"5"},"order":["s","f","qt","n","q","a"]},
 {"i":109502,"m":3,"set":{"q":"Find the remainder when 2^100 is divided by 7"}}],
 [
-{"i":109503,"m":0,"set":{"a.ax":["ethene","C2H4"]}},
+{"i":109503,"m":0,"set":{"a.ax":["ethene","C2H4"],"a.rj":["gas"]}},
 {"i":109504,"m":2,"sub":{"a":["t","l"]}},
 {"i":109505,"m":4,"set":{"q":"An automobile with a mass of 3000 kg is traveling down a straight flat road at a constant speed of 20 m/s. The coefficient of friction between the tires and the road is 0.5. The net force acting on the automobile is","c.W":"0 N","c.X":"30,000 N","a.t":"0 N"},"sub":{"a":["t","l"]}},
 {"i":125347,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":1,"q":"What is the specialized single cotyledon of a grass seed, such as wheat, called?","a":true,"a.t":"SCUTELLUM"},"order":["qt","n","s","f","q","a"]},

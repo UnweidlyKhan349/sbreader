@@ -241,3 +241,19 @@ test('reading an answer again in plainer writing lets nothing wrong in', () => {
   wrong(sa('ΔG = ΔH-TΔS'), 'ΔG = ΔHTΔS');
   right(sa('ΔG = ΔH-TΔS'), 'delta G = delta H - T delta S');
 });
+
+// December 28, 2026: the abbreviation a key gives in brackets stands for the
+// whole key only when the key is one thing and the bracket is its abbreviation.
+test('a bracket at the end of a key is not the whole answer when it is about one part', () => {
+  wrong(sa('I) NOCTILUCENT; II) 2 (50–70°); III) Y (RADIO)', 'I) What is this cloud? II) At which latitudes is it visible? III) Which wavelength does it reflect most?'), 'radio');
+  wrong(sa('GRAVITY; ELECTROMAGNETISM; STRONG (FORCE); WEAK (FORCE)', 'What are the four basic interactions of the universe?'), 'force');
+  wrong(sa('DEOXYRIBONUCLEIC ACID (DNA) AND RIBONUCLEIC ACID (RNA)', 'What are the two types of nucleic acids?'), 'RNA');
+  wrong(sa('NITROGEN (N2), OXYGEN (O2), AND ARGON (AR)', 'Name the top three gases in the atmosphere.'), 'Ar');
+  wrong(sa('LAURASIA, GONDWANA(LAND)', 'What two supercontinents split from Pangaea?'), 'land');
+  wrong(sa('Tetraamminecopper(II)', 'Name this complex ion.'), 'II');
+  wrong(sa('Potassium hexacyanoferrate (III)', 'What is the systematic name for K3Fe(CN)6?'), 'III');
+  right(sa('P(III)', 'What is the most likely oxidation state of phosphorus?'), 'III');
+  right(sa('Radio Frequency Identification Device (RFID)'), 'RFID');
+  right(sa('INDOLE-3-BUTYRIC ACID (IBA)', 'What auxin is sold as a rooting product?'), 'IBA');
+  right(sa('TETRAMETHYLSILANE (TMS)', 'What is the reference compound in proton NMR?'), 'tms');
+});

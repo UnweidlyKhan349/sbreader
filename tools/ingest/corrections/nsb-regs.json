@@ -7800,7 +7800,7 @@
 {"i":63538,"m":18},
 {"i":63539,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":63542,"m":22},
-{"i":63543,"m":23,"set":{"q":"What are the radius and the coordinates of the center, respectively, of the circle with equation x^2 + 8x + y^2 - 6y = 0?"}},
+{"i":63543,"m":23,"set":{"q":"What are the radius and the coordinates of the center, respectively, of the circle with equation x^2 + 8x + y^2 - 6y = 0?","a.ax":["5 and (-4, 3)"]}},
 {"i":63544,"m":24},
 {"i":63545,"m":25,"set":{"a.t":"6.0 × 10^7","a.ax":["6 × 10^7"]}},
 {"i":63546,"m":26,"set":{"a.ax":["electric generator"],"a.rj":["TURBINE or TURBINE-GENERATOR"]},"sub":{"a":["t","ax","rj"]}},

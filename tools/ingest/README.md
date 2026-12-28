@@ -35,6 +35,10 @@ As of November 25, 2026 (106,366 questions, every source fetched): **45.0%** com
 | `build.js` | Step 3: matching, corrections, rebuilding, the report. |
 | `lib/` | Shared paths, a small zip reader for Office files, and a reader for old binary Word files (`doc.js`). |
 
+## New packets on isobowl.com
+
+`node tools/isobowl-compare.js` lists every tournament there with the rounds it serves and how many of its questions the bank has, and in which set. Run it before ingesting: a new name can be a set the bank already has (the Hawaii Science Bowl Tournament, released there on December 28, 2026, is HSBT 2026). With a tournament's address name it shows each question worded or keyed differently, which is how an event's own later corrections are found.
+
 ## New questions need a full audit
 
 Questions added to the bank (a new tournament or more packets) are read twice, by a reviewer and a verifier, before the ingestion counts as finished, visual questions with their pictures. Each new set is also scanned for wrong answers graded right and right answers refused (`node tools/answer-scan.js <slug>`, then `read <slug>`; `npm test` checks). See [docs/audit/HANDOFF.md](../../docs/audit/HANDOFF.md#new-ingestions).

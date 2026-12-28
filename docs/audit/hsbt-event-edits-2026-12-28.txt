@@ -1,0 +1,58 @@
+# HSBT 2026: repairs taken from the event's later edition on isobowl.com (December 28, 2026)
+# id|action|value, as tools/keycheck.js apply reads them. See docs/data-history.md.
+84554|q|["the accretionary wedge of a subduction zone?","the cores of orogenic mountain belts at convergent plate boundaries?"]
+84777|q|["For central force fields, which of the following three proportionalities with distance is considered stable?","For central force fields, which of the following three force-law exponents will produce closed orbits?"]
+84777|a|3
+84777|ac|-2
+84777|ac|inverse square
+84792|q|["Travis loves to go surfing and wants to figure out when a swell will turn into a ridable, breaking wave as it approaches the shore. This transition occurs at what ratio of wave height to wavelength when ocean waves begin to break and form whitecaps?","Travis loves to surf, and while paddling far offshore in deep water on a windy day, he notices some waves toppling over into whitecaps long before they get anywhere near the beach. In deep water, waves begin to break when the ratio of wave height to wavelength exceeds approximately what value?"]
+84875|q|["3) NCl3","3) H2O"]
+84899|q|["following four C-H bonds","following three C-H bonds"]
+84899|q|["2) C-H bond in benzene; 3) C-H bond in hydrogen cyanide; 4) C-H bond in cyclopropane","2) C-H bond in hydrogen cyanide; 3) C-H bond in cyclopropane"]
+84899|a|1, 3, 2
+84949|q|["in their standard states:","in their standard states per gram:"]
+84949|q|["3) Syngas;","3) Hydrogen-rich syngas;"]
+84688|q|["an inductor of inductance 1.5 henries.","an inductor of inductance 1.5 henries in series."]
+84936|q|["1/4th of the original.","1/4th of the original while not changing the length."]
+84811|q|["Alpha decay","Muon decay"]
+84758|q|["most porous and permeable aquifer","most permeable aquifer"]
+84817|q|["They often are often a tri-peptide","They often are a tri-peptide"]
+84817|q|["What goes in the slot of Y?","What most often goes in the slot of Y?"]
+84814|rmac|Hoar frost
+84577|q|["to protect a total blackout","to prevent a total blackout"]
+84715|q|["During the parasympathetic nervous system,","During parasympathetic stimulation,"]
+84805|q|["in the F1 species of a cross species hybrid","in the F1 offspring of a cross between two species"]
+84871|q|["three statements are true about","three statements that are true about"]
+84879|q|["high or low?; 2) Is the anode on the P or N junction?.","high or low? 2) Is the anode on the P side or N side?"]
+84937|q|["refers to this process, the natural","refers to this property, the natural"]
+84580|q|["proper microtubules assembly","proper microtubule assembly"]
+84703|q|["which pushes up","which push up"]
+84851|q|["at the 9 hours mark","at the 9 hour mark"]
+84884|q|["Mobile genetics elements that carry DNA, cannot","Mobile genetic elements that carry DNA, cannot"]
+84884|q|["RPlasmid","R Plasmid"]
+84704|q|["Zygomycytes","Zygomycetes"]
+84704|q|["Ascomycytes","Ascomycetes"]
+84697|q|["Phosphorous","Phosphorus"]
+84646|q|["Rank-L Cells","RANKL Cells"]
+84646|q|["Capethesin-K Cells","Cathepsin K Cells"]
+85127|q|["2) (2E,4Z)-hexa-2,4,diene; 3) (2Z,4Z)-hexa-2,4,diene.","2) (2E,4Z)-hexa-2,4-diene; 3) (2Z,4Z)-hexa-2,4-diene."]
+85127|a|2) (2E,4Z)-hexa-2,4-diene
+85127|ac|2
+85127|ac|(2E,4Z)-hexa-2,4-diene
+84601|ac|glycogen granules
+84675|ac|oscillation
+85137|ac|realism
+87664|ac|throttling
+87666|ac|nitro
+87666|ac|NO2
+87664|ac|zeotropic
+109503|rj|gas
+50017|rj|Oregon
+84667|ac|volcanic mudflow
+85013|ac|residual magnetization
+85013|ac|residual magnetism
+85013|ac|remnant magnetism
+87644|ac|I) noctilucent; II) 2; III) radio
+87644|ac|I) noctilucent; II) 50–70°; III) radio
+84667|rj|volcanic
+63543|ac|5 and (-4, 3)

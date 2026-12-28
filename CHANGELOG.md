@@ -620,3 +620,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Play and Multiplayer: the tournaments' list runs down over the Next and Buzz buttons to the bottom of the window, instead of stopping above them.
 - Play: Next is no longer switched off when there's nothing to play. It says why when you press it ("No starred questions.", "No questions found").
 - Layout browser tests: they wait for the Graphs page's charts to be redrawn after the window changes size, so a loaded machine can't measure them at the size before.
+- HSBT 2026: 25 questions corrected or tidied, most of them from the event's own later edition on isobowl.com (closed orbits, bond angles, breaking waves and others), a few more answers taken, and its date is now September 20, 2026.
+- Grading: the last few letters in brackets of an answer no longer count as all of it ("radio" for a three-part answer ending in "(RADIO)", "RNA" for DNA and RNA, "II" for tetraamminecopper(II)): 27 questions. An abbreviation of the whole answer, such as "IBA", is still right. A few right answers that were refused are taken ("volcanic mudflow" for lahar).

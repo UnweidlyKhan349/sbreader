@@ -4392,6 +4392,14 @@
     for (const k of keys) {
       const m = String(k).match(/^(.+?)\s*\(([A-Za-z]{2,7})\)\s*$/);
       if (!m || normalize(typed) !== m[2].toUpperCase()) continue;
+      // (the bracket after the last of several things is about that one alone:
+      // "radio" isn't "NOCTILUCENT; 50-70°; Y (RADIO)", nor "RNA" the key "DNA
+      // AND RNA". One joined to its word is a piece of it, and a Roman numeral
+      // is a charge, "II" isn't "TETRAAMMINECOPPER(II)", unless the question
+      // asks for the oxidation state)
+      const charge = /^[IVX]+$/i.test(m[2]);
+      if (/[;,]|\sAND\s/i.test(m[1])) continue;
+      if (charge ? !/[a-z] oxidation (?:state|number)/i.test(q) : !/\s\([^(]*$/.test(k)) continue;
       const initials = m[1].split(/[\s-]+/).filter(Boolean).map((w) => w[0].toUpperCase()).join('');
       if (initials.startsWith(m[2].toUpperCase()) || m[2] === m[2].toUpperCase()) return RIGHT;
     }

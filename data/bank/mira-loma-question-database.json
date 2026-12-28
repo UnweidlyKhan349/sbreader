@@ -9119,7 +9119,7 @@
 {"i":109501,"s":"ess","f":"SA","qt":"tossup","n":24,"q":"About how many times farther from the sun is Jupiter than the earth?","a":{"t":"5"}},
 {"i":109502,"s":"math","f":"SA","qt":"tossup","n":25,"q":"Find the remainder when 2^100 is divided by 7","a":{"t":"2"}}]},
 {"rl":"sci bowl round for april 4th","r":null,"u":"https://github.com/trehansiddharth/mlsciencebowl/blob/master/hs/parsed/sciXbowlXroundXforXaprilX4th.docx","q":[
-{"i":109503,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What plant hormone is responsible for the triple response, which consists of a shortening of the stem, a thickening of the stem, and bent growth of the stem?","a":{"t":"ETHYLENE (GAS)","ax":["ethene","C2H4"]}},
+{"i":109503,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What plant hormone is responsible for the triple response, which consists of a shortening of the stem, a thickening of the stem, and bent growth of the stem?","a":{"t":"ETHYLENE (GAS)","ax":["ethene","C2H4"],"rj":["gas"]}},
 {"i":109504,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"An acid chloride plus an alcohol will yield which of the following in addition to HCl?","c":{"W":"A carboxylic acid","X":"an ester","Y":"an amide","Z":"an anhydride"},"a":{"t":"an ester","l":"X"}},
 {"i":109505,"s":"phys","f":"MC","qt":"tossup","n":3,"q":"An automobile with a mass of 3000 kg is traveling down a straight flat road at a constant speed of 20 m/s. The coefficient of friction between the tires and the road is 0.5. The net force acting on the automobile is","c":{"W":"0 N","X":"30,000 N","Y":"60,000 N","Z":"90,000 N"},"a":{"t":"0 N","l":"W"}},
 {"i":125347,"qt":"bonus","n":1,"s":"bio","f":"SA","q":"What is the specialized single cotyledon of a grass seed, such as wheat, called?","a":{"t":"SCUTELLUM"}},

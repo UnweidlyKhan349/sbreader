@@ -1237,7 +1237,7 @@
 {"i":49868,"m":298},
 {"i":49918,"m":348},
 {"i":49967,"m":397},
-{"i":50017,"m":447,"set":{"q":"What is now located at the site of the ancient volcano Mt. Mazama?"}},
+{"i":50017,"m":447,"set":{"q":"What is now located at the site of the ancient volcano Mt. Mazama?","a.rj":["Oregon"]}},
 {"i":49619,"m":49,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49669,"m":99,"set":{"s":"ess"}},
 {"i":49719,"m":149,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
