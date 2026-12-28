@@ -1353,6 +1353,39 @@
     const x = tokenize(a), y = tokenize(b);
     return x.length === y.length && x.every((w, i) => sameWord(w, y[i]) || (typoTolerance(Math.max(w.length, y[i].length)) && levenshtein(w, y[i]) <= typoTolerance(Math.max(w.length, y[i].length))));
   }
+  // The same words shared out among the parts another way: "two downs and one
+  // up" for TWO UPS AND ONE DOWN, "strains are ligaments, sprains are muscles"
+  // for STRAINS: MUSCLES; SPRAINS: LIGAMENTS. True when the key has two parts
+  // or more of two words or more, and what was typed can't be cut into those
+  // same parts, in whatever order (each part's own words may be in any order).
+  // On a "respectively" question the parts must be in the key's order too,
+  // unless each says which it is. (All of these were right until December 28,
+  // 2026.)
+  const PART_BREAK_RE = /[,;|]|\s-\s|\b(?:and|but|while|whereas|then|vs\.?|versus)\b/i;
+  function partsMixedUp(typed, key, questionText) {
+    // ("max at -1, min at 1": a minus belongs to its number)
+    const words = (x) => tokenize(String(x).replace(/(^|[\s(,=])[-−–](?=\d)/g, '$1neg'));
+    // ("2) GALACTOSE AND GLUCOSE": the part's number is no word of it)
+    const plain = (x) => String(x).replace(/(^|[\s;,])(?:\d|[IVX]+|[A-F])\)\s*/g, '$1');
+    const tt = words(plain(typed));
+    const parts = plain(key).split(PART_BREAK_RE).map(words).filter((p) => p.length);
+    if (parts.length < 2 || parts.length > 6 || parts.reduce((n, p) => n + p.length, 0) !== tt.length) return false;
+    const flat = parts.flat();
+    // ("8:1" isn't 1:8)
+    if (tt.every((w, i) => sameWord(w, flat[i]))) return false;
+    // (other words altogether aren't a mix-up: "S-35 and P-32" for "protein =
+    // S-35; DNA = P-32" is judged on its own)
+    const spare = flat.slice();
+    if (!tt.every((w) => { const i = spare.findIndex((x) => sameWord(x, w)); if (i < 0) return false; spare.splice(i, 1); return true; })) return false;
+    const respective = /\brespectively\b/i.test(questionText || '') && !selfLabelled(questionText, String(key).split(PART_BREAK_RE).filter((p) => tokenize(p).length));
+    if (!respective && parts.filter((p) => p.length >= 2).length < 2) return false;
+    const isPart = (from, part) => {
+      const left = tt.slice(from, from + part.length);
+      return left.length === part.length && part.every((w) => { const i = left.findIndex((x) => sameWord(x, w)); if (i < 0) return false; left.splice(i, 1); return true; });
+    };
+    const cut = (from, rest) => !rest.length || rest.some((p, i) => (!respective || !i) && isPart(from, p) && cut(from + p.length, rest.filter((_, j) => j !== i)));
+    return !cut(0, parts);
+  }
   // Pairs up each word in `a` with a not-yet-used word in `b`, in any order.
   // Returns 'exact' when every word matches exactly (only the order, stop
   // words, singular/plural or the spelling variants of sameWord differ),
@@ -2620,6 +2653,7 @@
       }
     }
 
+    const mixed = keys.some((key) => partsMixedUp(raw, key, question.question));
     // A near miss the player is asked to confirm (see `close` below) rather
     // than one that's scored as correct.
     let close = false;
@@ -2628,6 +2662,8 @@
     if (multi) {
       let m = checkMultiPart(raw, multi);
       if (m !== 'exact') m = betterMatch(m, checkWithOtherOne(raw, multi, question));
+      // "(3, -4) and 3" for "CENTER: (-3, 4); RADIUS: 3"
+      if (m && (mixed || [ans.text, ...accepts.filter((x) => answerParts(x))].every((k) => termSignConflict(raw, answerParts(k).map((p) => p.replace(PART_NUMBER_RE, '')).join('; '))))) m = null;
       if (m === 'exact' || m === 'fuzzy') return { correct: true, matched: m === 'exact' ? 'main' : 'fuzzy', rejected: false };
       if (m === 'typo') close = true;
     }
@@ -2655,6 +2691,11 @@
       if (m === 'exact') return { correct: true, matched: 'lenient', rejected: false };
       if (m) close = true;
     }
+    // (an accept without its commas, "genus ursus species americanus", would
+    // take the parts mixed up that the key itself refuses)
+    const inOrder = (key) => { const x = tokenize(raw), y = tokenize(key); return x.length === y.length && x.every((w, i) => sameWord(w, y[i])); };
+    const ordered = isRankingQuestion(question.question) || !!(list && list.ordered) || !!(multi && multi.ordered);
+    const RATIO_RE = /^\s*[\d.]+\s*(?::|\/|to)\s*[\d.]+\s*$/i;
     for (const key of keys) {
       if (multi && answerParts(key)) continue;
       // (an accept written with ";" is the same list, held to the same order)
@@ -2666,7 +2707,7 @@
         // (on a ranking, a key written without commas, "trade winds
         // westerlies polar winds", is still an order: only its own words in
         // their own order match it)
-        : (isRankingQuestion(question.question) && tokenize(key).length > 2 && !sameWordOrder(raw, key) ? null : lenientWordMatch(raw, key));
+        : (ordered && tokenize(key).length > 2 && !sameWordOrder(raw, key)) || ((mixed || (RATIO_RE.test(raw) && RATIO_RE.test(key))) && !inOrder(key)) ? null : lenientWordMatch(raw, key);
       // items that each carry their own word from the question ("ICELANDIC
       // LOW, AZORES HIGH" for "what low and high pressure systems,
       // respectively") say which is which, so typed whole they can come in
@@ -2699,7 +2740,7 @@
     // ("alpha particle" for ALPHA on "What type of nuclear particle …",
     // "phosphate" for PHOSPHATE GROUP on "What functional group …")
     // (not on an ordered list, where the word match would take any order)
-    if (!multi && !(list && list.ordered)) {
+    if (!multi && !mixed && !(list && list.ordered)) {
       const kinds = askedKindWords(question.question);
       const refused = (ans.reject || []).some((rej) => sameWithoutKind(raw, rej, kinds));
       if (!refused && keys.some((key) => sameWithoutKind(raw, key, kinds))) return { correct: true, matched: 'lenient', rejected: false };
@@ -3489,6 +3530,26 @@
   function unsimplifiedForm(t, k) {
     return (rootInDenominator(t) && !rootInDenominator(k)) || (unsimplifiedRoot(t) && !unsimplifiedRoot(k));
   }
+  // "(-3, 4)" -> ["-3", "4"], "x = 3 or -4" -> ["x = 3", "-4"]; null for one
+  // value. A comma before three digits ("2,500") is part of its number, and
+  // one inside a function's brackets ("f(x, y)") part of the function.
+  function separateValues(text) {
+    let s = String(text).trim();
+    const whole = s.match(/^[([<⟨]([^()[\]]*(?:\([^()]*\)[^()[\]]*)*)[)\]>⟩]$/);
+    if (whole) s = whole[1];
+    const out = [];
+    let depth = 0, cur = '';
+    for (let i = 0; i < s.length; i++) {
+      if ('([{'.includes(s[i])) depth++;
+      else if (')]}'.includes(s[i])) depth--;
+      const sep = depth === 0 && s.slice(i).match(/^(?:\s*[,;](?:\s*(?:and|or)\b)?|\s+(?:and|or)\b)\s*/i);
+      if (sep && !(sep[0] === ',' && /\d/.test(s[i - 1] || '') && /^\d{3}(?!\d)/.test(s.slice(i + 1)))) { out.push(cur); cur = ''; i += sep[0].length - 1; continue; }
+      cur += s[i];
+    }
+    out.push(cur);
+    const vals = out.map((x) => x.trim()).filter(Boolean);
+    return vals.length >= 2 ? vals : null;
+  }
   function mathEquivalent(typed, key, questionText) {
     // the same expression in other notation ("sqrt(42)/3" for "√42/3"),
     // which is fine even when a form is asked for
@@ -3500,6 +3561,14 @@
     const ct = parseExpression(mathText(typed)), ck = parseExpression(mathText(key));
     if (ct && ck && (ct.length > 1 || ct[0].t !== 'leaf') && ct.length === ck.length && canonExpression(ct) === canonExpression(ck)) return true;
     if (FORM_ASKED_RE.test(questionText || '')) return false;
+    // Several values ("(-3, 4)", "3 or -4") are compared one by one, never as
+    // one expression: read as a product, (3, -4) was (-3, 4) and "-3 or 4" was
+    // "3 or -4" (December 28, 2026).
+    const vt0 = separateValues(typed), vk0 = separateValues(key);
+    if (vt0 || vk0) {
+      if (!vt0 || !vk0 || vt0.length !== vk0.length) return false;
+      return vt0.every((v, i) => /[<>]/.test(v) !== /[<>]/.test(vk0[i]) ? false : normEqual(v, vk0[i]) ? !signConflict(v, vk0[i]) : mathEquivalent(v, vk0[i], questionText));
+    }
     // a long decimal is an approximation ("e^7*1.7724538509" for "e^7 √π")
     if ((String(typed).match(/\d*\.\d+/g) || []).some((d) => d.replace(/^0*\.?0*/, '').replace('.', '').length > 6)) return false;
     // "4" for "y = 4", "x = -2"
@@ -4122,6 +4191,8 @@
       if (!key || isNote(key) || isMathAnswer(key) || /[,;=+!]|\b(?:and|or)\b/i.test(key)) continue;
       // ("work" is only half a word of the WORK-ENERGY THEOREM)
       if (/^[-–]/.test(String(key).trim().slice(String(typed).trim().length)) && String(key).trim().toLowerCase().startsWith(String(typed).trim().toLowerCase())) continue;
+      // ("5" isn't part of "-5 magnitude")
+      if (signConflict(typed, key)) continue;
       const kt = wordsOf(key);
       if (kt.length <= tt.length || kt.length > 6) continue;
       const n = tt.length;
@@ -4975,9 +5046,9 @@
     const marks = marksConflict(question, userInput) || echoOfQuestion(question, userInput) || extraAnswer(question, String(userInput)) || numberPartsConflict(question, userInput)
       || (signOfNumber(question, userInput) || halfOfRatio(question, userInput) || namesUnkeyedChoice(question, userInput) || onlyPartNumbers(question, String(userInput)) || ratioTurned(question, userInput) || otherThingsSymbol(question, userInput) || strayDecimal(question, userInput) || metersForMolar(question, String(userInput)) ? 'wrong' : null);
     if (marks) return { correct: false, matched: null, rejected: false, ...(marks === 'close' ? { close: true } : {}) };
-    if (tellingWordLeftOff(question, userInput) || namedAfterOnly(question, userInput)) return { correct: false, matched: null, rejected: false, close: true };
+    if (tellingWordLeftOff(question, userInput) || namedAfterOnly(question, userInput) || partRankingMoved(question, userInput)) return { correct: false, matched: null, rejected: false, close: true };
     return placesConflict(question, userInput) || loneItemNumber(question, userInput) || signOfAmountConflict(question, userInput)
-      || namesWrongItem(question, userInput) || wrongWordOrder(question, userInput) || partListSwapped(question, userInput) || numberWordsMissing(question, userInput) ? { correct: false, matched: null, rejected: false } : result;
+      || namesWrongItem(question, userInput) || wrongWordOrder(question, userInput) || partListSwapped(question, userInput) || halfOfPlusMinus(question, userInput) || labelsSwapped(question, userInput) || numberWordsMissing(question, userInput) ? { correct: false, matched: null, rejected: false } : result;
   }
   // A percent or a sum of money is not the bare number: "28 percent" or
   // "$28" for 28, unless the key or the question speaks of one. ("%" and "$"
@@ -5078,6 +5149,64 @@
       const at = items.map((x) => line.indexOf(` ${x} `));
       return at.every((x) => x >= 0) && at.some((x, i) => i && x < at[i - 1]);
     });
+  }
+  // "2" or "-2" alone where both are the answer (2 AND -2, with "±2" or "+-2"
+  // among the accepts, which reads as "2" or "-2" once its symbols are gone).
+  const PLUS_MINUS_KEY_RE = /^\s*(?:[a-z]\s*=\s*)?(?:±|\+\s*\/?\s*[-−–]|plus or minus\b)\s*[\d./]+[^a-z]*$/i;
+  const ONE_NUMBER_RE = /^\s*(?:[a-z]\s*=\s*)?(?:(?:negative|minus|positive|plus)\s+|[-−–+]\s*)?[\d./]+\s*$/i;
+  function halfOfPlusMinus(question, typed) {
+    if (!ONE_NUMBER_RE.test(String(typed))) return false;
+    const keys = [question.answer.text, ...(question.answer.accept || [])];
+    return keys.some((k) => PLUS_MINUS_KEY_RE.test(k)) && !keys.some((k) => ONE_NUMBER_RE.test(k));
+  }
+  // "b = 2 and a = 72" for "a = 2 AND b = 72", "2) ground; 1) endodermis":
+  // the right values under each other's labels. (An answer without labels is
+  // judged by its order, as before.) December 28, 2026.
+  function labelledValues(text) {
+    const out = new Map();
+    for (const piece of String(text).split(/\s*;\s*|,\s+(?:and\s+)?|\s+and\s+/i)) {
+      const m = piece.match(/^\s*\(?([A-Za-z][A-Za-z_ ]{0,24}?|\d{1,2})(?:\)\s*|\s*[=:]\s*|\s+[–-]\s+|\s+is\s+|\s*\.\s+)(\S.*)$/i);
+      if (!m) return null;
+      const label = normalize(m[1]);
+      if (!label || out.has(label)) return null;
+      out.set(label, (/^[-−–]\s*\d/.test(m[2]) ? '-' : '') + normalize(m[2]));
+    }
+    return out.size >= 2 ? out : null;
+  }
+  function labelsSwapped(question, typed) {
+    const t = labelledValues(typed);
+    if (!t) return false;
+    let swapped = false;
+    for (const key of [question.answer.text, ...(question.answer.accept || [])]) {
+      const k = labelledValues(key);
+      if (!k || k.size !== t.size || ![...t.keys()].every((l) => k.has(l))) continue;
+      if ([...t].every(([l, v]) => k.get(l) === v)) return false;
+      if ([...t.values()].sort().join('|') === [...k.values()].sort().join('|') && termsBySign(typed) === termsBySign(key)) swapped = true;
+    }
+    return swapped;
+  }
+  const termsBySign = (x) => signedTerms(x).map((y) => y.sign + y.mag).sort().join(' ');
+  // "1, 3, 2, 4; phosphors" for "A) 3, 1, 2, 4; B) PHOSPHORS": a part that
+  // is a ranking, in another order. Which part the question wants in order
+  // isn't always clear, so it is Close (December 28, 2026).
+  function partRankingMoved(question, typed) {
+    const q = question.question || '';
+    if (!/\b(?:order|rank|arrange|sort)\b/i.test(q)) return false;
+    const keys = [question.answer.text, ...(question.answer.accept || [])].filter((k) => answerParts(k));
+    const tp = answerParts(typed);
+    if (!keys.length || !tp || !answerParts(question.answer.text)) return false;
+    const items = (part) => normalize(part.replace(PART_NUMBER_RE, '').replace(/^\s*[A-Fa-f]\s*[).:]\s*/, '').replace(/\b(?:and|then)\b|[,<>)(]/gi, ' ')).split(' ').filter(Boolean);
+    const moved = (key) => {
+      const kp = answerParts(key);
+      if (kp.length !== tp.length) return null;
+      const same = kp.map((part, n) => {
+        const k = items(part), t = items(tp[n]);
+        return k.length >= 3 && k.every((x) => x.length === 1) && new Set(k).size === k.length && k.slice().sort().join() === t.slice().sort().join() ? k.join() === t.join() : null;
+      }).filter((x) => x !== null);
+      return same.length ? same.includes(false) : null;
+    };
+    const verdicts = keys.map(moved).filter((v) => v !== null);
+    return verdicts.length > 0 && verdicts.every(Boolean);
   }
   // "one half" for ONE AND ONE-HALF: a number in words keeps all its words.
   const NUMBER_WORD_RE = /^(?:ZERO|ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT|NINE|TEN|ELEVEN|TWELVE|[A-Z]+TEEN|[A-Z]+TY|HUNDRED|THOUSAND|MILLION|BILLION|TRILLION|HALF|HALVES|THIRDS?|FOURTHS?|QUARTERS?|FIFTHS?|TENTHS?)$/;

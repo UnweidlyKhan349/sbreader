@@ -1602,7 +1602,7 @@
 [
 {"i":95734,"m":0,"set":{"n":128},"sub":{"a":["t","l"]}}],
 [
-{"i":96219,"m":0,"set":{"n":129,"a.t":"BUCKMINSTERFULLERENE","a.ac":["BUCKYBALLS"],"a.ax":["BUCKYBALL","FULLERENE"]}}],
+{"i":96219,"m":0,"set":{"n":129,"q":"Name the molecule that has a formula of C60.","a.t":"BUCKMINSTERFULLERENE","a.ac":["BUCKYBALLS"],"a.ax":["BUCKYBALL","FULLERENE"]}}],
 [
 {"i":95735,"m":0,"set":{"n":130},"sub":{"a":["t","l"]}}],
 [

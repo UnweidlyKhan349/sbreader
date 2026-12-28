@@ -568,7 +568,7 @@
 "86647":{"al":"X) 1728 [AL]"},
 "86648":{"al":"ziegler-natta [NO]"},
 "86649":{"al":"transcurrent fault [KO]"},
-"86650":{"c":{"W":"The current is primarily driven by eastward currents in the Pacific at lower latitudes that create a pressure gradient directing a water current northward","X":"The flow of the Davidson current is driven by eddy-current interactions with the southward California Current","Y":"Increased freshwater runoff combined with a shift of the dominant winds to be southwesterly causes the current to peak in strength during winter.","Z":"The current is primarily driven by a temperature gradient between Southern and Northern parts of the Pacific that causes density differentials driving northward water block"},"al":"Y [KO]"},
+"86650":{"q":"The Davidson current is an ocean current running northward along the mid-latitude west coast of the United States year round. Which of the following is accurate regarding the Davidson Current?","c":{"W":"The current is primarily driven by eastward currents in the Pacific at lower latitudes that create a pressure gradient directing a water current northward","X":"The flow of the Davidson current is driven by eddy-current interactions with the southward California Current","Y":"Increased freshwater runoff combined with a shift of the dominant winds to be southwesterly causes the current to peak in strength during winter.","Z":"The current is primarily driven by a temperature gradient between Southern and Northern parts of the Pacific that causes density differentials driving northward water block"},"al":"Y [KO]"},
 "86651":{"al":"W) Decarboxylation [JR]"},
 "86652":{"al":"X) Contract, Relax [JR]"},
 "86653":{"al":"Fresnel number [CH]"},

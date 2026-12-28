@@ -135,7 +135,7 @@
 "10720":{"al":"Asteroid impact (ACCEPT: Meteorite impact, DO NOT ACCEPT: Meteor impact)"},
 "10723":{"al":"1 / 2 (ACCEPT: 1:2, 1 to 2)"},
 "10730":{"q":"A light ray traveling from air to water is positioned at the critical angle. At this angle, instead of partially reflecting and refracting, what phenomenon occurs when the light ray hits the air-water boundary?","al":"Total internal reflection (DO NOT ACCEPT: Reflection)"},
-"10731":{"al":"DDT"},
+"10731":{"q":"The bald eagle, peregrine falcon, and osprey’s population recovery since being placed on the endangered species list can be attributed to the 1972 ban of what chemical compound by the EPA?","al":"DDT"},
 "10737":{"c":{"W":"Terrigenous sediments","X":"Abyssal clay","Y":"Calcareous [kal-KAIR-ee-us] ooze","Z":"Siliceous [suh-LISH-is] ooze"}},
 "10743":{"al":"2 only"},
 "10744":{"al":"Habitable zone (ACCEPT: Goldilocks zone, Circumstellar habitable zone)"},
@@ -147,6 +147,7 @@
 "10768":{"al":"Y) An AI will not be able to achieve its programmed goals if it is turned off"},
 "10771":{"c":{"W":"Sodium nitrate","X":"Sodium chloride","Y":"Lead (II) [two] nitrate","Z":"Lead (II) chloride"}},
 "10779":{"al":"Suprachiasmatic [soup-ruh-ky-as-MAT-ic] nucleus (ACCEPT: SCN)"},
+"10796":{"q":"Order the following three intermolecular interactions by increasing strength: 1) Dipole-dipole forces; 2) Hydrogen bonding; 3) Van der Waals forces"},
 "10806":{"q":"Find all real solutions to the equation: 2√x + 3∜x − 2 = 0 [2 square root of x plus 3 fourth root of x minus 2 equals 0]"},
 "10812":{"q":"What sex determination system is utilized by individuals of hymenoptera [HY-min-OP-tur-uh] and other social insects?","al":"Haplodiploid system (ACCPET: Haplodiploidy)"},
 "10823":{"q":"The enzyme nitrogenase [ny-TRAW-juh-nase] is most directly involved in which of the following processes?"},
@@ -178,6 +179,7 @@
 "70650":{"q":"Calcium carbide is an ionic salt with the formula CaC2. When added to distilled water, it undergoes a hydrolysis [hy-DROL-uh-sis] reaction. Identify all of the following three qualitative changes you would expect to observe during the hydrolysis of calcium carbide: 1) Gas evolution; 2) Solution color change; 3) Precipitation."},
 "70658":{"q":"The rate of the reaction A + B − − → C [A plus B yields C] is independent of the concentrations of the reactants. Which of the following describes the graph produced when the concentration of A is plotted against time?"},
 "70659":{"c":{"W":"pi/3","X":"2π/3","Y":"pi","Z":"2π"},"al":"Z) 2pi"},
+"70662":{"q":"The graph of the function y = 2x^2 + y^2 + 4x − 5y − 5 is an example of what conic section?"},
 "70664":{"q":"The standard reduction potential of Fe^(3+) [iron three plus] to iron metal is -0.04, while the standard reduction potential of Ni^(2+) [nickel two plus] to nickel metal is -0.23. For a standard galvanic cell with solutions of Fe^(3+) and Ni^(2+) in different compartments, what is the cell potential?"},
 "70666":{"q":"A basic buffer is prepared using 10^(−3) moles of an acid with a pKa of 3 and 10^(−3) moles of the acid’s conjugate acid. What is the pH of the buffer?"}
 }

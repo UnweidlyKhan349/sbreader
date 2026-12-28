@@ -540,7 +540,7 @@
 {"i":40818,"s":"chem","f":"SA","qt":"bonus","n":20,"q":"Identify all of the following 3 compounds that would be considered aromatic: 1) Benzene; 2) Toluene; 3) Naphthalene","a":{"t":"All"}},
 {"i":40819,"s":"math","f":"SA","qt":"tossup","n":21,"q":"How many ways are there to tile a 1 x 4 rectangle with only 1x2 and 1x1 tiles? Assume rotations of a tiling are considered distinct.","a":{"t":"5"}},
 {"i":40820,"s":"math","f":"SA","qt":"bonus","n":21,"q":"What is the limit as x approaches 0 of tan of x to the power of tan of x?","a":{"t":"1"}},
-{"i":40821,"s":"phys","f":"SA","qt":"tossup","n":22,"q":"In a thermodynamic cycle, a gas undergoes an isothermal expansion followed by an adiabatic compression. The total internal energy change over the full cycle is equal to what?","a":{"t":"0","ax":["0 J"]}},
+{"i":40821,"s":"phys","f":"SA","qt":"tossup","n":22,"q":"In a thermodynamic cycle, a gas undergoes among other steps an isothermal expansion and an adiabatic compression. The total internal energy change over the full cycle is equal to what?","a":{"t":"0","ax":["0 J"]}},
 {"i":40822,"s":"phys","f":"SA","qt":"bonus","n":22,"q":"The weak equivalence principle proposes that gravity can be mimicked on small scales, but not large ones, due to what type of force?","a":{"t":"Tidal"}}]},
 {"rl":"ICSBT DE 2","r":7,"u":"https://docs.google.com/document/d/1kiD_V0GVFRfqXAhGmGXvpJGoL_tkDY8X9vH9AgNIHaw/edit","q":[
 {"i":45079,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"Identify all of the following classes that are a part of the phylum Porifera: 1) Hexactinellida, 2) Calcarea, 3) Cubozoa.","a":{"t":"1 and 2"}}]},

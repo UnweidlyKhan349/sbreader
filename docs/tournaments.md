@@ -109,7 +109,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | SSBT 2023 | 553 | 10 | hs |
 | Stanford 2025 | 644 |  | hs |
 | Stanford 2026 | 644 |  | hs |
-| Stuyvesant Question Bank | 2,202 |  | hs |
+| Stuyvesant Question Bank | 2,201 |  | hs |
 | Summer 2019 | 120 |  | hs |
 | Texas Sci Bowl 2025 | 649 |  | hs |
 | THUMB 2025 | 206 |  | hs |
@@ -121,4 +121,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 368 | 5 | hs |
 | WSBT | 459 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (117)** | **109,608** | **611** | |
+| **Total (117)** | **109,607** | **611** | |

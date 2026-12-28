@@ -457,7 +457,7 @@
 "38123":{"al":"Rubisco [RK]"},
 "38124":{"q":"Identify all of the following three proteins that make up the extracellular matrix which have transmembrane regions: 1) fibronectin 2) integrin 3) peripheral proteins","al":"2 only [RK]"},
 "38125":{"al":"Pauli exclusion principle [SY]"},
-"38126":{"al":"Y) distillation [SY]"},
+"38126":{"c":{"W":"chromatography","X":"centrifugation","Y":"distillation","Z":"evaporation"},"al":"Y) distillation [SY]"},
 "38127":{"al":"diffraction [SA]"},
 "38128":{"al":"W) momentum [SA]"},
 "38129":{"al":"X) glaciers and snow [SY]"},

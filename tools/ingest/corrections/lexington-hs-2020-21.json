@@ -358,7 +358,7 @@
 {"i":55735,"m":49,"set":{"f":"SA","a.ax":["nissl substance","nissl granules","chromatophilic substance"]}}],
 [
 {"i":55736,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55737,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":55737,"m":1,"set":{"q":"Baranyai’s Theorem deals with the complete hypergraph whose edges are all the r-vertex subsets of k vertices, in which each vertex lies on (k-1) choose (r-1) edges. In such a hypergraph with 13 vertices and edges of 5 vertices, how many edges contain a given vertex?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55738,"m":2,"set":{"a.t":"1s^2 2s^2 2p^6 3s^2 3p^6 4s^1 3d^10"}},
 {"i":55739,"m":3,"set":{"a.t":"1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 3d^10 4p^6 5s^2 4d^10 5p^6 6s^2 4f^14 5d^10 6p^6 7s^2"}},
 {"i":55740,"m":4},
@@ -369,7 +369,7 @@
 {"i":55743,"m":9},
 {"i":55744,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55745,"m":11,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55746,"m":12},
+{"i":55746,"m":12,"set":{"q":"What element in the group 1A on the periodic table has the highest ionization energy?"}},
 {"i":55747,"m":13,"set":{"c.W":"Fe^(2+)","c.X":"Fe^(3+)","c.Y":"Pb^(3+)","c.Z":"Zn^(2+)","a.t":"Zn^(2+)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55748,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55749,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -440,7 +440,7 @@
 {"i":71508,"m":38},
 {"i":55784,"m":39},
 {"i":71509,"m":40,"set":{"a.ax":["no change","stays the same","unchanged"]}},
-{"i":55785,"m":41,"set":{"a.ax":["moment of force","moment"]}},
+{"i":55785,"m":41,"set":{"q":"What quantity is defined as the cross product of the position vector and the force applied?","a.ax":["moment of force","moment"]}},
 {"i":71510,"m":42},
 {"i":55786,"m":43,"set":{"a.ax":["ischaemia"]}}],
 [
@@ -541,8 +541,8 @@
 {"i":55824,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":16,"q":"Name all of the following pairs of parent material transportation methods and names which are correct. 1) Gravity – Colluvial 2) Through Lakes – Lacustrine 3) By ice – glacial 4) Through Oceans – Alluvial","a":true,"a.t":"1, 2, 3","pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":71331,"m":29,"set":{"a.ax":["albinism"]}},
 {"i":55825,"m":30,"set":{"a.ax":["serum albumin","human serum albumin"]}},
-{"i":71332,"m":31,"set":{"q":"A battery is created from the 2 half cells Fe^(3+)/Fe^(2+) and Ag/Ag^(+), with a standard cell potential of 1.57 V. When the hydrogen ion concentration is increased 10 fold, what is the new cell potential of the battery, assuming all other conditions remain constant?"}},
-{"i":55826,"m":32,"set":{"a.ax":["delta orbital"]}}],
+{"i":71332,"m":31,"set":{"q":"A battery is created from the 2 half cells Fe^(3+)/Fe^(2+) and Ag/Ag^(+), with a standard cell potential of 0.03 V. When the hydrogen ion concentration is increased 10 fold, what is the new cell potential of the battery, assuming all other conditions remain constant?","a.t":"0.03 V"}},
+{"i":55826,"m":32,"set":{"q":"What type of MO orbital can form between two d orbitals but not between two p orbitals?","a.ax":["delta orbital"]}}],
 [
 {"i":71333,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":19,"q":"What is sin^2(15)+cos^2(15)?","a":true,"a.t":"1"},"order":["s","f","qt","n","q","a"]}],
 [
@@ -551,7 +551,7 @@
 {"i":55828,"m":35,"set":{"q":"List the following 4 compounds as acidic, basic, or amphoteric: 1. Sodium Ethoxide 2. Carbon Dioxide 3. Aluminum Oxide 4. Magnesium Oxide"}},
 {"i":118103,"m":36,"set":{"q":"Evaluate (2 + 3i)/(3 + 2i).","a.t":"12/13 + (5/13)i","a.ax":["(12 + 5i)/13"],"pg":2}},
 {"i":71335,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":22,"q":"What is the velocity of the center of mass after a 50 kg object initially at rest explodes into 4 equal sized pieces each of which have no angular momentum around the axis?","a":true,"a.t":"0","a.ac":["0 m/s"],"pg":9},"order":["s","f","qt","n","q","a","pg"]},
-{"i":55829,"m":38,"set":{"a.t":"ANGULAR MOMENTUM","a.ax":["ROTATIONAL MOMENTUM","MOMENT OF MOMENTUM"]}},
+{"i":55829,"m":38,"set":{"q":"What is the cross product of the position vector and the linear momentum?","a.t":"ANGULAR MOMENTUM","a.ax":["ROTATIONAL MOMENTUM","MOMENT OF MOMENTUM"]}},
 {"i":125064,"m":39,"order":["qt","n","s","f","q","c","a","pg"],"sub":{"a":["t","l"]}},
 {"i":55830,"m":40},
 {"i":125065,"m":41,"set":{"a.t":"5/2 R","a.ax":["2.5R","2.5 R"]},"order":["qt","n","s","f","q","a","pg"]},

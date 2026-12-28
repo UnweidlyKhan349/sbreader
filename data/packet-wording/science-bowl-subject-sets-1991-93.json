@@ -2470,7 +2470,7 @@
 "93054":{"q":"Which of the following waves is not a transverse wave? a wave traveling on a string an electromagnetic wave or a sound wave","al":"Y -- A SOUND WAVE"},
 "93055":{"al":"AWAY FROM"},
 "93057":{"q":"A real image can be formed by which of the following single mirrors? a plane mirror a concave spherical mirror or a convex spherical mirror","al":"X -- A CONCAVE SPHERICAL MIRROR"},
-"93058":{"cl":"wxyz","al":"Y -- TOTAL MOLECULAR KINETIC ENERGY"},
+"93058":{"c":{"W":"average molecular velocity","X":"total mass","Y":"total molecular kinetic energy","Z":"average momentum per molecule"},"cl":"wxyz","al":"Y -- TOTAL MOLECULAR KINETIC ENERGY"},
 "93060":{"q":"As a source of sound approaches a stationary listener, the apparent wavelength: w) increases x) decreases y) stays the same.","al":"X -- DECREASES"},
 "93061":{"cl":"wxyz","c":{"W":"the photoelectric effect","X":"the various colors of light","Y":"the speed of light","Z":"diffraction."},"al":"W -- THE PHOTOELECTRIC EFFECT"},
 "93062":{"cl":"wxyz","al":"X -- ANGSTROMS"},

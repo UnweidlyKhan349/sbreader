@@ -68,7 +68,7 @@
 {"i":3150,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3151,"m":18,"set":{"q":"What is the name for patterns found in the cross section of iron meteorites when they are opened up?"}},
 {"i":3152,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3153,"m":20},
+{"i":3153,"m":20,"set":{"q":"A train carries a certain number of passengers. At its first stop, 15% of passengers leave the train. At the second stop, 42 passengers get off the train. At the third and final stop, all remaining passengers get off the train. The number of passengers who left at the first stop happened to be the same number of passengers who left at the third stop. How many passengers were originally on the train?","a.t":"60"}},
 {"i":3154,"m":21,"set":{"s":"ess"}},
 {"i":3155,"m":22,"set":{"s":"ess","q":"Researchers at Lawrence Berkeley National Laboratory are studying the hydrological cycle and its energy applications. A point of study is the difference between types of aquifers. What type of aquifer has impermeable layers both above and below it?"}},
 {"i":3157,"m":24,"set":{"q":"Identify ALL of the following statements that are true about C3 and C4 plants: I. Rubisco performs initial carbon fixation in C3, but PEP carboxylase performs initial carbon fixation in C4 II. C3 plants lose fixed carbon and expend energy through photorespiration, whereas C4 plants have a low photorespiration rate III. Both take up atmospheric carbon dioxide"}},

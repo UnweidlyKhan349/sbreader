@@ -920,7 +920,7 @@
 [
 {"i":89487,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
-{"i":89488,"m":0,"set":{"n":11,"a.ax":["white phosphorus","yellow phosphorus"]}}],
+{"i":89488,"m":0,"set":{"n":11,"q":"What is the allotropic form of phosphorus that is a white waxy solid that reacts violently with air?","a.t":"WHITE PHOSPHORUS","a.ax":["white phosphorus","yellow phosphorus"]}}],
 [
 {"i":89489,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [

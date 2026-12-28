@@ -193,7 +193,7 @@
 {"i":17074,"m":48,"set":{"c.W":"1 / 2","c.X":"√2 / 2","c.Y":"√2","a.t":"√2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":17075,"m":49,"set":{"a.t":"3,2,1"}}],
 [
-{"i":17076,"m":0,"set":{"a.ax":["aspartic acid"]}},
+{"i":17076,"m":0,"set":{"q":"In order to translocate electrons from cytosolic NADH made during glycolysis to the electron transport chain, the import of malate into the mitochondrial matrix is followed by the export of what intermediate formed from the transamination of oxaloacetate?","a.ax":["aspartic acid"]}},
 {"i":17078,"m":2},
 {"i":17079,"m":3},
 {"i":17080,"m":4,"set":{"s":"chem","a.t":"1"}},

@@ -248,7 +248,7 @@
 {"i":52488,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52489,"m":1},
 {"i":52490,"m":2},
-{"i":52491,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":52491,"m":3,"set":{"q":"From your frame of reference, a ship is traveling at 3/4 c. To the nearest tenth, what would the ratio of your elapsed time to the elapsed time on the ship's clock be?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52492,"m":4},
 {"i":52493,"m":5,"set":{"c.W":"8π√11","c.X":"(25/3)π√11","c.Y":"(28/3)π√11","c.Z":"7π√11","a.t":"(25/3)π√11"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52494,"m":6},

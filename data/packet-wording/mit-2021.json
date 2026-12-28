@@ -84,6 +84,7 @@
 "14756":{"q":"The Dinca group at MIT is working on the synthesis of metal organic frameworks for small molecule activation. One example of a molecule they are trying to activate is nitric oxide. What is the N–O (read: N O) bond order in nitric oxide?"},
 "14762":{"al":"1,2,3,4 (accept: all)"},
 "14769":{"c":{"W":"Cynodonts (SIGH-no-donts)","X":"Monotremes","Y":"Marsupials","Z":"Eutherians"},"al":"W) Cynodonts"},
+"14773":{"q":"Given that the pKa of HCN is 11, then to one significant figure, what is the pH of a solution formed when 0.1 moles of HCN is dissolved in 1 liter of water?"},
 "14779":{"al":"Quark-gluon plasma (do not accept: plasma)"},
 "14780":{"al":"Calving (Accept: Ice Calving, Glacial Calving)"},
 "14784":{"q":"An observer is listening to a sound coming from a car at a fixed frequency. By name or number, rank the following three scenarios in order of smallest to largest frequency heard by the observer: 1) Stationary observer with a car moving away from observer at velocity v. 2) Stationary car with an observer moving towards car at velocity v. 3) Observer moving away from car at velocity v with a car moving away from observer at velocity v ′ (read: v prime)."},

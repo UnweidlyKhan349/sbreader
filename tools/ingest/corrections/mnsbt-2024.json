@@ -544,7 +544,7 @@
 {"i":48417,"m":28,"set":{"a.ax":["(e-1)/e","1 - e^-1"]}},
 {"i":48418,"m":29,"set":{"q":"How many integers n between 1 and 100 inclusive have the property that n!/n^2 is an integer?"}},
 {"i":48419,"m":30},
-{"i":48420,"m":31,"set":{"a.ax":["langmuir cells","langmuir cell"]}},
+{"i":48420,"m":31,"set":{"q":"Ktang is flying a paper airplane over the Sargasso Sea and observes parallel bands of seaweed alternating with bands of open water. The seaweed was deposited by pairs of counter-rotating vortices converging at the surface. What are these vortices collectively called?","a.ax":["langmuir cells","langmuir cell"]}},
 {"i":48421,"m":32},
 {"i":48422,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":19,"q":"Identify all of the following 3 types of blood vessels in which extravasation, or diapedesis, can occur: 1) Arterioles 2) Capillaries 3) Venules","a":true,"a.t":"3 ONLY","pg":10},"order":["s","f","qt","n","q","a","pg"]},
 {"i":48423,"m":33,"set":{"a.t":"A lesion in the right optic tract would result in loss of the right visual field from the left eye"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

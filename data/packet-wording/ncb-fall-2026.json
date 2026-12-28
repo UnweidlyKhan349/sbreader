@@ -44,7 +44,7 @@
 "87855":{"al":"COBALT (II)"},
 "87861":{"al":"LEWIS ACID"},
 "87864":{"al":"SODIUM"},
-"87868":{"al":"PYROPHOSPHORIC ACID"},
+"87868":{"c":{"W":"Pyrophosphoric Acid","X":"Citric Acid","Y":"Phosphoric Acid","Z":"Boric Acid"},"al":"PYROPHOSPHORIC ACID"},
 "87870":{"al":"Retention Factor (DO NOT ACCEPT: Retention Time)"},
 "87872":{"al":"50"},
 "87873":{"al":"Li^(3+) ion"},

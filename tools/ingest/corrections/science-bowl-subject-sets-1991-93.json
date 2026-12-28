@@ -3286,7 +3286,7 @@
 {"i":93055,"m":644,"set":{"n":32,"a.ac":["AWAY FROM THE NORMAL"],"a.ax":["AWAY"]}},
 {"i":93056,"m":645,"set":{"n":33,"a.ax":["virtual image"]}},
 {"i":93057,"m":646,"set":{"f":"SA","n":34,"q":"A real image can be formed by which of the following single mirrors: a plane mirror, a concave spherical mirror, or a convex spherical mirror?","a.t":"A CONCAVE SPHERICAL MIRROR","a.ax":["CONCAVE","CONCAVE MIRROR"]}},
-{"i":93058,"m":647,"set":{"n":35},"sub":{"a":["t","l"]}},
+{"i":93058,"m":647,"set":{"n":35,"c.Z":"average magnitude of momentum per molecule"},"sub":{"a":["t","l"]}},
 {"i":93059,"m":648,"set":{"n":36,"a.ax":["5"]}},
 {"i":93060,"m":649,"set":{"f":"SA","n":37,"q":"As a source of sound approaches a stationary listener, does the apparent wavelength increase, decrease, or stay the same?","a.t":"DECREASES","a.ax":["DECREASE","IT DECREASES"]}},
 {"i":93061,"m":650,"set":{"n":38,"c.Z":"diffraction"},"sub":{"a":["t","l"]}},

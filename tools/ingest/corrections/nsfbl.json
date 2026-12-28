@@ -397,7 +397,7 @@
 {"i":42004,"m":12,"set":{"a.t":"NONE","a.ax":["no statements"]}},
 {"i":42005,"m":13,"set":{"c.X":"Phenolphthalein"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42006,"m":14},
-{"i":42007,"m":15,"set":{"a.t":"2"}},
+{"i":42007,"m":15,"set":{"q":"Dan’s baby brother is playing with toy trains. He launches one train at a speed of 10 meters per second at another train traveling at 3 meters per second toward the first train. If the first train recoils at a speed of 5 meters per second in the opposite direction, then in meters per second, what is the magnitude of the second’s train speed following the collision, given that it is elastic?","a.t":"8"}},
 {"i":42008,"m":16,"set":{"a.t":"80 METERS"}},
 {"i":42009,"m":17,"set":{"q":"At which of the following tectonic plate boundaries would you expect to find the largest accretionary wedges?","c.X":"Ocean-continent convergent","a.t":"Ocean-continent convergent"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42010,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

@@ -170,7 +170,7 @@
 {"i":40947,"m":17}],
 [
 {"i":40948,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":40950,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":40950,"m":2,"set":{"q":"Which of the following periods contained living non-avian dinosaurs?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":40952,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":40959,"m":10,"set":{"q":"Which of the following regions near the US experiences diurnal tides?","c":true,"c.W":"East Coast","c.X":"West coast","c.Y":"Gulf of Mexico","c.Z":"no part of the US","a.t":"Gulf of Mexico","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
@@ -189,7 +189,7 @@
 {"i":40988,"m":3},
 {"i":40989,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":22,"q":"If Jasper’s football weighs 2 kg, how much force must he exert to accelerate the ball 5 m/s^2?","a":true,"a.t":"10 N","pg":1},"order":["s","f","qt","n","q","a","pg"]},
 {"i":40990,"m":6,"set":{"q":"Which of the following laws describes the bending of waves as it passes from one medium to another with a different index of refraction?","c.W":"Snell’s Law","c.X":"Lenz’s Law","c.Y":"Faraday’s Law","c.Z":"Law of reflection","a.t":"Snell’s Law","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":40993,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":22,"q":"Two masses of 2 kg and 4 kg are connected by a string on a vertical pulley. Assuming the pulley is frictionless and the string is massless, what is the magnitude of the acceleration of the system to two significant digits,, using g=10 m/s^2?","a":true,"a.t":"3.3","pg":2},"order":["s","f","qt","n","q","a","pg"]},
+{"i":40993,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":22,"q":"Two masses of 2 kg and 4 kg are connected by a string on a vertical pulley. Assuming the pulley is frictionless and the string is massless, what is the magnitude of the acceleration of the system to two significant digits, using g=10 m/s^2?","a":true,"a.t":"3.3","pg":2},"order":["s","f","qt","n","q","a","pg"]},
 {"i":40994,"m":-1,"set":{"s":"phys","f":"MC","qt":"tossup","n":22,"q":"Which of the following describes the ability of waves to bend when passing through a barrier?","c":true,"c.W":"refraction","c.X":"reflection","c.Y":"diffraction","c.Z":"interference","a":true,"a.t":"diffraction","a.l":"Y","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":40998,"m":10},
 {"i":41000,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":22,"q":"A 5 N force is applied to one end of a meter stick in the upward direction, while a 3 N force is applied to the other end in the downward direction. Assuming 0.5 meters is the center of mass of the meter stick, what is the magnitude of the net torque on the meter stick?","a":true,"a.t":"4","pg":3},"order":["s","f","qt","n","q","a","pg"]},

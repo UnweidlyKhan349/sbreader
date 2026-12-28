@@ -22,6 +22,7 @@
 "39879":{"q":"Scientists in the Cohen research team of UC Berkeley employ a technique called thermal dissociation-laser induced fluorescence to detect the presence of reactive nitrogen oxides in the atmosphere. Which of the following is a product of the thermal decomposition of HNO_3?","c":{"W":"NO_3^(-)","X":"NO_2","Y":"HNO","Z":"NO"}},
 "39883":{"q":"Identify all of the following three events that would produce a type I [read as: type one] supernova: 1) Two white dwarfs in a binary system merge into a single star exceeding the Chandrasekhar [CHAN-drah-SEK-er] limit; 2) A star loses its hydrogen-rich atmosphere before collapsing; 3) A red giant collapses into a neutron star.","al":"1 AND 2"},
 "39887":{"q":"Professor Richard Bamler at UC Berkeley studies a partial differential equation called the Ricci [REE-chee] Flow and has discovered a 4-D Ricci soliton that exhibits torus symmetry. A similar differential equation is the heat equation, which has well-behaved sine and cosine solutions. Which mathematical technique can be used to decompose functions into those solutions?"},
+"39889":{"q":"Cancer cells are genetically unstable because mutation rates increase at an exponential rate. Identify all of the following three cell mechanisms that can contribute to genetic instability: 1) DNA repair; 2) Oncogene Acetylation; 3) DNA replication"},
 "39890":{"al":"1 AND 2"},
 "39891":{"al":"0.5 (ALSO ACCEPT: 1/2)"},
 "39892":{"q":"What is the area bounded by a circle with radius 1 and its inscribed angle of 30 degrees?","al":"π/6 + 1/2 (ALSO ACCEPT: (PI + 3)/6)"},

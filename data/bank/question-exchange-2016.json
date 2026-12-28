@@ -1602,7 +1602,7 @@
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5032","q":[
 {"i":95734,"s":"chem","f":"MC","qt":"tossup","n":128,"q":"Which element has 10 stable isotopes, the highest of any element?","c":{"W":"Lead","X":"Xenon","Y":"Tin","Z":"Copper"},"a":{"t":"Tin","l":"Y"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5032","q":[
-{"i":96219,"s":"chem","f":"SA","qt":"bonus","n":129,"q":"Name the compound that has a formula of C60.","a":{"t":"BUCKMINSTERFULLERENE","ac":["BUCKYBALLS"],"ax":["BUCKYBALL","FULLERENE"]}}]},
+{"i":96219,"s":"chem","f":"SA","qt":"bonus","n":129,"q":"Name the molecule that has a formula of C60.","a":{"t":"BUCKMINSTERFULLERENE","ac":["BUCKYBALLS"],"ax":["BUCKYBALL","FULLERENE"]}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5033","q":[
 {"i":95735,"s":"chem","f":"MC","qt":"tossup","n":130,"q":"Which of the following, when added to hydrofluoric acid, would decrease its acidity?","c":{"W":"sodium fluoride","X":"ammonium nitrate","Y":"acetic acid","Z":"sodium nitrate"},"a":{"t":"sodium fluoride","l":"W"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5033","q":[

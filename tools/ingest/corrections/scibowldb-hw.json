@@ -578,7 +578,7 @@
 [
 {"i":93335,"m":0,"set":{"n":53,"q":"BCS theory, which explains superconductivity in type-I superconductors, is named after the three physicists who developed it. Who are they?","a.ax":["BARDEEN, COOPER, SCHRIEFFER"]}}],
 [
-{"i":93336,"m":0,"set":{"n":54},"sub":{"a":["t","l"]}}],
+{"i":93336,"m":0,"set":{"n":54,"c.X":"phosphorus"},"sub":{"a":["t","l"]}}],
 [
 {"i":93337,"m":0,"set":{"n":55}}],
 [
@@ -3846,7 +3846,7 @@
 [
 {"i":94897,"m":0,"set":{"n":1703},"sub":{"a":["t","l"]}}],
 [
-{"i":94898,"m":0,"set":{"n":1704,"a.t":"GRAVITATIONAL WAVES","a.ax":["gravitational radiation"]}}],
+{"i":94898,"m":0,"set":{"n":1704,"q":"The LIGO uses large interferometers in an attempt to detect what astronomic phenomena?","a.t":"GRAVITATIONAL WAVES","a.ax":["gravitational radiation"]}}],
 [
 {"i":94899,"m":0,"set":{"n":1705}}],
 [

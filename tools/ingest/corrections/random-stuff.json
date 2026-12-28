@@ -198,7 +198,7 @@
 {"i":24683,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24684,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"For the Platonic solid that has the same number of vertices and faces, what is the sum of its edges, vertices, and faces?","a":true,"a.t":"14","pg":5},"order":["s","f","qt","n","q","a","pg"]},
 {"i":24685,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":24686,"m":-1,"set":{"s":"phys","f":"MC","qt":"tossup","n":11,"q":"A sled has a mass of 5 kg. Someone pulls the sled at a constant 20 m/s for 5 seconds. How much work has the person done on the sled over these 5 seconds?","c":true,"c.W":"500","c.X":"100","c.Y":"25","c.Z":"0","a":true,"a.t":"0","a.l":"Z","pg":6},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":24686,"m":-1,"set":{"s":"phys","f":"MC","qt":"tossup","n":11,"q":"A sled on frictionless level ground has a mass of 5 kg. Someone pulls the sled at a constant 20 m/s for 5 seconds. How much work has the person done on the sled over these 5 seconds?","c":true,"c.W":"500","c.X":"100","c.Y":"25","c.Z":"0","a":true,"a.t":"0","a.l":"Z","pg":6},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":24687,"m":18},
 {"i":24688,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24689,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

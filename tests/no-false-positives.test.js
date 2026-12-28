@@ -182,7 +182,8 @@ const short = questions.filter((q) => q.format !== 'MC' && !q.choices);
 // or not, by whether the net reaction is written before they annihilate; in
 // 23758 the inertial frame does, by whether it is taken for granted.
 // 102678: only some DNA polymerases have the 5' to 3' exonuclease.
-const TWO_ORDERS = new Set(['127329', '23758', '38507', '21428', '26706', '28258', '24468', '12677', '45017', '45623', '51846', '52004', '102678', '87894', '88152', '88191']);
+// 70840: the sacrum and the lumbar spine both have five vertebrae.
+const TWO_ORDERS = new Set(['127329', '23758', '38507', '21428', '26706', '28258', '24468', '12677', '45017', '45623', '51846', '52004', '102678', '87894', '88152', '88191', '70840']);
 
 test('no accept of a numbered question names other items than its key', () => {
   const bad = [];
@@ -256,4 +257,50 @@ test('a bracket at the end of a key is not the whole answer when it is about one
   right(sa('Radio Frequency Identification Device (RFID)'), 'RFID');
   right(sa('INDOLE-3-BUTYRIC ACID (IBA)', 'What auxin is sold as a rooting product?'), 'IBA');
   right(sa('TETRAMETHYLSILANE (TMS)', 'What is the reference compound in proton NMR?'), 'tms');
+});
+
+// December 28, 2026: an answer in parts is right only with each part in its
+// place. The same words shared out another way used to pass.
+test('the parts of an answer typed under each other are not right', () => {
+  const circle = sa('CENTER: (-3, 4); RADIUS: 3', 'What are the center and radius, respectively, of a circle with the formula (x + 3)^2 + (y – 4)^2 = 9?');
+  wrong(circle, '(3,-4) and 3');
+  right(circle, '(-3, 4) and 3');
+  const ursus = sa('GENUS- URSUS, SPECIES- AMERICANUS', 'For the organism Ursus Americanus, which word is the genus and which is the species?', ['ursus, americanus', 'genus ursus species americanus']);
+  wrong(ursus, 'genus americanus species ursus');
+  right(ursus, 'genus ursus species americanus');
+  const skin = sa('polar ionic head, nonpolar tail', 'Describe the polar qualities of a cell membrane phospholipid.', ['hydrophilic head, hydrophobic tail', 'polar head and nonpolar tail']);
+  wrong(skin, 'nonpolar head, polar tail');
+  right(skin, 'polar head, nonpolar tail');
+  const strain = sa('Strains are stretching/tearing of muscles; sprains are stretching/tearing of ligaments', 'What is the difference between strains and sprains?', ['STRAINS: MUSCLES; SPRAINS: LIGAMENTS']);
+  wrong(strain, 'strains: ligaments; sprains: muscles');
+  right(strain, 'strains: muscles; sprains: ligaments');
+  const balls = sa('5 to the right, 8 to the left', 'How many will be going in each direction?', ['5 right and 8 left']);
+  wrong(balls, '8 right and 5 left');
+  right(balls, '5 right and 8 left');
+  right(balls, '8 left and 5 right');
+  const trend = sa('Increases left to right and decreases from the top to the bottom', 'What are the periodic table trends for ionization energy?', ['INCREASES LEFT TO RIGHT; DECREASES TOP TO BOTTOM']);
+  wrong(trend, 'decreases left to right; increases top to bottom');
+  right(trend, 'increases left to right; decreases top to bottom');
+  const gametes = sa('MALE = SPERM; FEMALE = EGG', 'Name the male and female gametes.');
+  wrong(gametes, 'male = egg; female = sperm');
+  right(gametes, 'sperm and egg');
+  const quarks = sa('TWO UPS AND ONE DOWN', 'What are the quark constituents of protons?', ['uud', '2 up and 1 down', 'two up quarks and one down quark']);
+  wrong(quarks, 'two downs and one up');
+  right(quarks, 'two up quarks and one down quark');
+});
+
+test('half of a plus-or-minus answer, a sign changed or a ratio turned over is not right', () => {
+  const roots = sa('2 AND -2', 'What are the real roots of the function f(x) = x^4 - 16?', ['±2']);
+  wrong(roots, '2');
+  wrong(roots, '-2');
+  right(roots, '±2');
+  right(roots, '-2 and 2');
+  wrong(sa('{3, -3}', 'What is the solution set of 6 + |x| = 9?', ['+-3']), '-3');
+  const zeros = sa('x=3 or -4', 'Find the zeros of: 3x^2+3x-36=0', ['3, -4', '-4 and 3']);
+  wrong(zeros, '-3 or 4');
+  right(zeros, '-4 or 3');
+  wrong(sa('−5', 'What is the absolute magnitude of star X?', ['-5 magnitude']), '5');
+  const ratio = sa('1 TO 8', 'What is the ratio of the orbital periods of particle A to particle B?', ['1:8', '1/8']);
+  wrong(ratio, '8:1');
+  right(ratio, '1:8');
 });

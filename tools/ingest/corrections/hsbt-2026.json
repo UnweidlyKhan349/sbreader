@@ -595,7 +595,7 @@
 {"i":85135,"m":13,"set":{"q":"In inorganic chemistry, what name is given to the 3 parameters, A, B, and C, which quantify electrostatic repulsions within multi-body systems, and are found in the axes of a Tanabe-Sugano diagram?"}},
 {"i":85136,"m":14,"set":{"a.ax":["Catalan sequence"]}},
 {"i":85137,"m":15,"set":{"a.ax":["realism"]}},
-{"i":85138,"m":16,"set":{"n":11,"q":"Chris is shooting a reenactment of Arman biking off a bridge, performing a water bucket clutch after falling. Assuming g = 10 m/s^2, if he was biking at 20 m/s and the drop was 125 meters in real life, and he wants the scene to last 1 second while appearing realistic, answer the following two questions. 1) What should the height of the bridge be?; 2) How fast should Arman be biking on the set?."}},
+{"i":85138,"m":16,"set":{"n":11}},
 {"i":85139,"m":17,"set":{"s":"phys","q":"Identify all of the following three statements that are true about solar cells in the diffusion-limited regime: 1) The temperature coefficient correlates inversely with cell voltage; 2) Collection probability degrades exponentially with cell thickness; 3) Bifacial gain scales directly with ground coverage ratio."}},
 {"i":85140,"m":18,"set":{"s":"phys","n":12},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":85141,"m":19,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

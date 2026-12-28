@@ -380,7 +380,7 @@
 {"i":14770,"m":0,"set":{"a.ax":["cherenkov effect","cerenkov radiation","cherenkov","Cherenkov light","Vavilov-Cherenkov radiation","VALIVOV-CHERENKOV RADIATION"]}},
 {"i":14771,"m":1,"set":{"q":"What particle is the carrier particle for the electromagnetic force?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14772,"m":2,"set":{"a.ax":["0"]}},
-{"i":14773,"m":3},
+{"i":14773,"m":3,"set":{"q":"Given that the pKa of a weak acid HA is 11, then to one significant figure, what is the pH of a solution formed when 0.1 moles of HA is dissolved in 1 liter of water?"}},
 {"i":14774,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14775,"m":5},
 {"i":14776,"m":6},

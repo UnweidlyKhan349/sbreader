@@ -166,7 +166,7 @@
 "72348":{"al":"-2.5"},
 "72352":{"al":"Decreases, decreases"},
 "72353":{"al":"Alkylation of nitrogenous bases in DNA"},
-"72355":{"al":"TRANS-1,3-PENTADIENE (ACCEPT: E-1,3-PENTADIENE) (DO NOT ACCEPT: 1,3-PENTADIENE)"},
+"72355":{"q":"Under photochemical conditions, the electrocyclic ring-opening of 3-methylcyclobutene stereospecifically produces what product?","al":"TRANS-1,3-PENTADIENE (ACCEPT: E-1,3-PENTADIENE) (DO NOT ACCEPT: 1,3-PENTADIENE)"},
 "72356":{"al":"1, 3"},
 "72357":{"q":"A classical thermodynamical system described by the canonical ensemble has discrete non-degenerate energy levels given by nE_0, where n can be any nonnegative integer. If the system is allowed to come to thermal equilibrium at temperature E_0/2k, where k is Boltzmann's constant, then what is the probability of finding the system in its lowest-energy state?"},
 "72360":{"al":"1/12"},

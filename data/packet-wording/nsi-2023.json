@@ -95,7 +95,7 @@
 "42298":{"q":"Chalk is which of the following types of sedimentary rock? (AI)","al":"Y) BIOCHEMICAL"},
 "42300":{"q":"Given that one of the solutions to a quadratic equation is 3i+4, what is the quadratic in standard form? (AR)"},
 "42302":{"q":"Which of the following types of unit cells has the most atoms per unit cell? (AR)","al":"Z) HEXAGONAL CLOSEST PACKED"},
-"42305":{"al":"Z) DENSITY"},
+"42305":{"c":{"W":"Calorific content","X":"Vitrinite reflectance","Y":"Total organic carbon","Z":"Density"},"al":"Z) DENSITY"},
 "42306":{"q":"What is the most abundant protein on earth? (MK)"},
 "42307":{"c":{"W":"Crassulacean acid (READ AS: cra-sue-lay-shun acid)","X":"Phosphoenolpyruvate carboxylase (READ AS: fos-foe-ee-nole-pie-roo-vay-t car-box-ill-ace)","Y":"Inositol trisphosphate","Z":"Diacylglycerol (READ AS: die-ass-ill-gli-sir-all)"},"al":"X) PHOSPHOENOLPYRUVATE CARBOXYLASE"},
 "42308":{"q":"What is the term for the closest distance from the center of a planet that a satellite can approach without being pulled apart by the planet’s gravitational field? (TJ)"},

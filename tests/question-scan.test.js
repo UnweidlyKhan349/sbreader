@@ -19,6 +19,11 @@ test('the scan sees each kind of slip', () => {
   assert.strictEqual(n({ question: 'Multiple Choice Which?' }), 1);
   assert.strictEqual(n({ choices: { W: 'a', X: 'b', Y: 'a', Z: 'c' } }), 1);
   assert.strictEqual(n({ answer: { text: 'a', accept: [], reject: ['or b'] } }), 1);
+  // (since December 28, 2026)
+  assert.strictEqual(n({ question: 'Which contains phosphorous?' }), 1);
+  assert.strictEqual(n({ answer: { text: 'PHOSPHOROUS', accept: [], reject: [] } }), 1);
+  for (const s of ['What color is the sky?.', '1) What is shown?; 2) Why?', 'It is composite.; 2) It is even.', 'brightness,, using', 'which of the following:?', 'the ganglion cells..']) assert.strictEqual(n({ question: s }), 1, s);
+  for (const s of ['What is phosphorous acid?', 'What is 20!?', 'At 3 p.m.; at noon', 'In the U.S.?', 'The next is...?', '1, 2, 3, ... n']) assert.strictEqual(n({ question: s }), 0, s);
 });
 
 const byId = new Map(loadCorpus().questions.map((q) => [q.id, q]));

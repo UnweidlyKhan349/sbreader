@@ -580,7 +580,7 @@
 "85135":{"al":"Racah Parameters [SE] ORGO"},
 "85136":{"al":"Catalan numbers [RE]"},
 "85137":{"al":"Counterfactual definiteness [DY] MODRN"},
-"85138":{"q":"Chris is shooting a reenactment of Arman biking off a bridge, performing a water bucket clutch after falling. Assuming g = 10 m/s^2, if he was biking at 20 m/s and the drop was 125 meters in real life, and he wants the scene to last 1 second while appearing realistic, answer the following two questions. 1) What should the height of the bridge be? 2) How fast should Arman be biking on the set?","al":"5 meters, 4 m/s [CW] MECH"},
+"85138":{"al":"5 meters, 4 m/s [CW] MECH"},
 "85139":{"q":"Identify all of the following three statements that are true about solar cells in the diffusion-limited regime: 1) The temperature coefficient correlates inversely with cell voltage 2) Collection probability degrades exponentially with cell thickness 3) Bifacial gain scales directly with ground coverage ratio","al":"1 and 2 [TD]"},
 "85140":{"al":"X) Quadratically [TD]"},
 "85141":{"al":"Y) -2/3 [TD] GALA"},

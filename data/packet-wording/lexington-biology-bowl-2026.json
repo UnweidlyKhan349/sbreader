@@ -1,5 +1,6 @@
 {
 "74122":{"q":"Rank the following three viral genome types by likelihood of rapid evolution via mutation: 1) ssRNA 2) dsDNA 3) ssDNA"},
+"74130":{"q":"Which of the following amino acids contains an R group with two hydrogen bond donors?"},
 "74157":{"q":"Pufferfishes and blue-ringed octopuses are highly venomous due to their symbiotic associations with bacteria that produce what sodium channel-inhibiting neurotoxin?"},
 "74159":{"q":"Which of the following correctly pairs a cis-acting element with the trans-acting factor that binds to it?","l":"X","t":"Operator and Repressor protein"},
 "74170":{"c":{"W":"Nomarski","X":"Bright field","Y":"Dark field","Z":"Phase contrast"},"t":"Nomarski"},
