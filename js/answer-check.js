@@ -5073,8 +5073,10 @@
     // the items by name run together, "glycolysis pyruvate oxidation krebs
     // cycle", "population 1 population 2" (every name long enough to be told
     // apart, or the numbers wouldn't be the question's)
-    const told = [...q.matchAll(/(?:^|[\s,;:?(])[1-9][).:]\s*([^;,?]+?)(?=\s*(?:[;,.?]|\band\b|\s[1-9][).:]|$))/g)].map((m) => normalize(m[1]));
-    if (told.length > 2 && told.every((x) => x.length > 3) && new Set(told).size === told.length && !/[,;/<>]|\band\b/i.test(t)) {
+    const labels = [...q.matchAll(/(?:^|[\s,;:?(])([1-9])[).:]\s*([^;,?]+?)(?=\s*(?:[;,.?]|\band\b|\s[1-9][).:]|$))/g)].map((m) => ({ no: +m[1], x: normalize(m[2]) }));
+    // (from the last "1)" on, in step: the "4)" of "(0,4)" is no item)
+    const from = labels.map((m) => m.no).lastIndexOf(1), told = labels.slice(Math.max(from, 0)).map((m) => m.x);
+    if (told.length > 2 && labels.slice(from).every((m, i) => m.no === i + 1) && told.every((x) => x.length > 3) && new Set(told).size === told.length && !/[,;/<>]|\band\b/i.test(t)) {
       const find = told.map((x, i) => [x, i]).sort((a, b) => b[0].length - a[0].length), got = [];
       let left = normalize(t);
       while (left) {
@@ -5142,6 +5144,14 @@
     if (digits && /\bfraction\b/i.test(question.question || '') && !/%|\bpercent/i.test(`${question.question} ${question.answer.text}`) && (question.answer.accept || []).some((k) => /\d\s*%/.test(String(k)))) question = { ...question, answer: { ...question.answer, accept: question.answer.accept.filter((k) => !new RegExp(`(?:^|[^\\d.])${digits[1]}\\s*%`).test(String(k))) } };
     // (an article is no answer: "a" for TYPE IA)
     if (question && question.answer && /^\s*(?:an?|the|of|and|or)\s*$/i.test(String(userInput)) && question.format !== 'MC' && !/[1-9IVX][).:]\s*A\b/.test(question.question || '') && ![question.answer.text, ...(question.answer.accept || [])].some((k) => String(k).trim().toLowerCase() === String(userInput).trim().toLowerCase())) return { correct: false, matched: null, rejected: false };
+    // (one part of a key in labelled parts is half an answer: "2, 1, 3" for
+    // "1) Equilibrium line; 2) 2, 1, 3")
+    if (question && question.answer && question.format !== 'MC' && /^\s*\(?(?:1|I|A)\s*[).:]\s*\S.*;\s*\(?(?:2|II|B)\s*[).:]\s*\S/.test(String(question.answer.text))) {
+      const flat = (x) => String(x).toLowerCase().replace(/[−–]/g, '-').replace(/\band\b|[\s,.()^_{}]/g, '');
+      const own = String(question.answer.text).split(/;\s*(?=\(?(?:\d|I{1,3}|IV|V|[A-E])\s*[).:]\s*\S)/).map((x) => x.replace(/^\s*\(?(?:\d|I{1,3}|IV|V|[A-E])\s*[).:]\s*/, ''));
+      const typed = flat(userInput);
+      if (typed && own.length > 1 && own.some((x) => flat(x) === typed) && !(question.answer.accept || []).some((k) => flat(k) === typed)) return { correct: false, matched: null, rejected: false };
+    }
     const first = checkAnswerOnce(question, userInput);
     // ("-sqrt(7)" for −√7, where √7 is refused: the key as a keyboard types it)
     if (first.rejected && question.format !== 'MC' && [question.answer.text, ...(question.answer.accept || [])].some((k) => plainTyping(k) === plainTyping(userInput))) return { correct: true, matched: 'lenient', rejected: false };

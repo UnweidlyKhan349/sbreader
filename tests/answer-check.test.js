@@ -1503,6 +1503,8 @@ test('answers the players clicked "I was right" on, that two readers were sure o
   right('2, 1, 3', 'glycolysis pyruvate oxidation krebs cycle', order); wrong('2, 1, 3', 'pyruvate oxidation glycolysis krebs cycle', order); wrong('2, 1, 3', 'glycolysis pyruvate oxidation', order);
   const carbenes = { question: 'Identify all of the following four carbenes that have unpaired electrons: 1) CCl2 2) CH2 3) C(CH3)2 4) C(OH)2.' };
   wrong('2 AND 3', 'C(CH3)2 C(OH)2', carbenes);
+  const triangle = { question: 'A triangle with the three vertices, (4,0) (0,0) and (0,4) is which of the following? 1) Scalene; 2) Isosceles; 3) Right; 4) Equilateral' };
+  wrong('2 and 3', 'Scalene Isosceles', triangle); right('2 and 3', 'Isosceles Right', triangle);
   right('X-RAYS; BETA RAYS; ALPHA RAYS', 'xrays, beta rays, alpha rays');
   const life = { question: 'Put these in order for a star like the Sun: white dwarf; red giant; main sequence star?' };
   right('MAIN SEQUENCE; RED GIANT; WHITE DWARF', 'main sequence star, red giant, white dwarf', life); wrong('MAIN SEQUENCE; RED GIANT; WHITE DWARF', 'red giant, main sequence star, white dwarf', life);
@@ -1522,4 +1524,10 @@ test('multiple choice takes the letter or the whole text of the choice', () => {
   for (const [right, typed] of [['30 percent', '30%'], ['30%', '30'], ['[Ar] 4s^1 3d^10', '[ar]4s1 3d10'], ['[Ar] 4s^1 3d^10', 'Ar 4s1 3d10'], ['10 Ω', '10 ohms'], ['90°', '90 degrees'], ['stress/strain', 'stress over strain'], ['2^(2x) [2 to the 2x]', '2^(2x)'], ['Schrödinger', 'schrodinger'], ['Two', '2']]) {
     assert.ok(grade(right, typed), `${typed} for ${right}`);
   }
+});
+
+test('one part of an answer in labelled parts is not the answer', () => {
+  const question = '1) What is the name of the line with label A? 2) Order the following 3 types of glacial ice by increasing air content: 1) Neve 2) Firn 3) Snow';
+  for (const typed of ['2, 1, 3', '2 1 3', 'equilibrium line']) assert.ok(!isCorrect('1) Equilibrium line; 2) 2, 1, 3', typed, { question }), typed);
+  for (const typed of ['equilibrium line; 2, 1, 3', '1) equilibrium line 2) 2, 1, 3', 'equilibrium line, 2 1 3']) assert.ok(isCorrect('1) Equilibrium line; 2) 2, 1, 3', typed, { question }), typed);
 });
