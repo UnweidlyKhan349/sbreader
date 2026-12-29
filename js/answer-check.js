@@ -2137,7 +2137,9 @@
   function choiceWithoutGuide(text) {
     if (!text) return null;
     const out = String(text)
-      .replace(/\s*\[[^\]]*\]/g, '')
+      // (a guide has words in it: "[NICE]", "[2 to the 2x]"; "[Ar]", "[HA]" and
+      // "[cos(A)]" are part of the choice, and were left out until December 28, 2026)
+      .replace(/\s*\[([^[\]]*)\]/g, (m, x) => (/^[^()^_]*$/.test(x) && (/(?:^|[\s"“'-])[a-z]{4,}(?=$|[\s"”',.-])/i.test(x) || /[a-z]{2,}\s+(?:\S+\s+)*[a-z]{2,}/i.test(x)) ? '' : m))
       .replace(/\s*\((?:[“"][^)]*|read[^)]*|pron[^)]*)\)/gi, '')
       .replace(/\s+/g, ' ').trim();
     return out || null;
@@ -2420,6 +2422,7 @@
           const hits = pool.filter(([, t]) => same(typed, t) || same(typed, choiceWithoutGuide(t) || t));
           if (hits.length <= 1 || new Set(hits.map(([, t]) => mcSymbols(t, true))).size === 1) {
             if (!hits.some(([, t]) => sameMarks(typed, t) || sameMarks(typed, choiceWithoutGuide(t) || t))) return null;
+            if (!hits.some(([, t]) => wholeChoice(typed, t) || wholeChoice(typed, choiceWithoutGuide(t) || t))) return null;
             return hits.some(([L]) => L === correctLetter) ? correctLetter : hits[0][0];
           }
           pool = hits;
@@ -4953,7 +4956,7 @@
       const spelled = (x) => plainTyping(String(x).trim().replace(/[.]$/, ''));
       const letters = Object.keys(question.choices || {});
       const m = t.match(/^\(?([WXYZ])\)?[.:]?\s+(\S.*)$/i);
-      const is = (x) => { const l = letters.filter((k) => spelled(question.choices[k]) === spelled(x)); return l.length === 1 ? l[0] : null; };
+      const is = (x) => { const l = letters.filter((k) => spelled(question.choices[k]) === spelled(x) && wholeChoice(x, question.choices[k])); return l.length === 1 ? l[0] : null; };
       const L = is(t) || (m && is(m[2]) === m[1].toUpperCase() ? m[1].toUpperCase() : null) || is(String(typed).trim().replace(/(\S)[\s.?]+$/, '$1'));
       if (L) add(L);
       return out;
@@ -5096,6 +5099,30 @@
       add(us, { ...question, question: american(q), answer: { ...a, text: american(a.text), accept: (a.accept || []).map((k) => american(k)), reject: (a.reject || []).map((k) => american(k)) } });
     }
     return out;
+  }
+  // Multiple choice takes the choice's text whole (the owner, December 28,
+  // 2026): "30" isn't "30 percent", "4s^1 3d^10" isn't "[Ar] 4s^1 3d^10" and
+  // "85 ohm" isn't "85 ohms". False when what was typed is the choice with
+  // words left out, or a word in the other number. A sign may stand for its
+  // word ("30%").
+  const SIGN_FOR_WORD = [[/^percent$/, /%/], [/^(?:over|per|divided|by)$/, /\//], [/^(?:to|the|power|raised|squared|cubed)$/, /\^/], [/^(?:times|multiplied|by)$/, /[*×·]|\sx\s/i],
+    [/^(?:negative|minus)$/, /[-−–]/], [/^plus$/, /\+/], [/^(?:equals?|is|to)$/, /=/], [/^degrees?$/, /[°º]/], [/^(?:square|cube|root|of|the)$/, /√|∛/], [/^(?:is|less|greater|than|or|equal|to)$/, /[<>≤≥]/], [/^dollars?$/, /\$/]];
+  function wholeChoice(typed, choice) {
+    const words = (x) => String(x).normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g, '').match(/[\p{L}\p{N}]+/gu) || [];
+    const have = words(typed), want = words(choice), text = have.join('');
+    if (text === want.join('')) return true;
+    if (have.length === want.length && have.every((w, i) => w === want[i] || w === `${want[i]}s` || want[i] === `${w}s`)) return false;
+    // the places in the typed text each word can end at, with and without a
+    // word really left out
+    let kept = new Set([0]), cut = new Set();
+    for (const w of want) {
+      const free = SIGN_FOR_WORD.some(([word, sign]) => word.test(w) && sign.test(typed));
+      const next = (from) => [...from].filter((at) => text.startsWith(w, at)).map((at) => at + w.length);
+      const nowKept = new Set([...next(kept), ...(free ? kept : [])]);
+      cut = new Set([...next(cut), ...cut, ...(free ? [] : kept)]);
+      kept = nowKept;
+    }
+    return kept.has(text.length) || !cut.has(text.length);
   }
   function checkAnswer(question, userInput) {
     // (a question mark, as if asking the moderator)

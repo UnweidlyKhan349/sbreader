@@ -629,3 +629,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Grading: a part of an answer that lists items needs all of them ("1) D6h; 2) 1" for "1) D6h; 2) 1 AND 2" used to pass), and a number typed under its own label is taken ("1) astigmatism; 2) 3").
 - Every question edited on December 28 was judged by two separate graders. 67 more have the packet's words again, two are repaired after all, and a dozen slips they noticed are fixed.
 - Grading, from the players' "I was right" clicks and reports: more ways of saying a right answer are taken ("11 to 9" for 11/9, "17/25" for 0.68 m, "newtons 3rd law", "doesn't change" for REMAINS THE SAME), and 33 questions take another answer. "+-sqrt7" for −√7 and "100" for a fraction of 1 no longer pass.
+- Multiple choice takes the letter or the whole text of the choice, with nothing left out: "30" for "30 percent", "4s^1 3d^10" for "[Ar] 4s^1 3d^10" and "85 ohm" for "85 ohms" no longer pass.

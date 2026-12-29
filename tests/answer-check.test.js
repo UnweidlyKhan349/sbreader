@@ -1510,3 +1510,16 @@ test('answers the players clicked "I was right" on, that two readers were sure o
   wrong('-√7', 'x=+-sqrt7'); wrong('-√7', '±√7'); right('±√7', '+-sqrt7');
   wrong('1', '100', { question: 'What fraction of it is left?', accept: ['100%', 'all of it'] }); right('1', '100%', { question: 'What fraction of it is left?', accept: ['100%'] });
 });
+
+test('multiple choice takes the letter or the whole text of the choice', () => {
+  const mc = (right, others = ['Alpha', 'Beta', 'Gamma']) => ({ question: 'Which is it?', format: 'MC', choices: { W: right, X: others[0], Y: others[1], Z: others[2] }, answer: { text: right, letter: 'W', accept: [], reject: [] } });
+  const grade = (right, typed, others) => checkAnswer(mc(right, others), typed).correct;
+  for (const [right, typed] of [['30 percent', '30'], ['[Ar] 4s^1 3d^10', '4s^1 3d^10'], ['85 ohms', '85 ohm'], ['2x2 times 3x2', '2x2 3x2'], ['Ampere', 'amperes'], ['ln[A] vs time', 'ln vs time'], ['natural log of 2', 'natural log 2'],
+    ['Second to the second power', 'Second to the second'], ['Zeroth Law of Thermodynamics', 'zeroth law'], ['Does not exist', 'DNE'], ['elastic', 'elastic collision'], ['Third', '3'], ['Boson', 'bosons']]) {
+    assert.ok(!grade(right, typed), `${typed} for ${right}`);
+    for (const t of ['W', 'w)', right, right.toLowerCase(), `W) ${right}`]) assert.ok(grade(right, t), `${t} for ${right}`);
+  }
+  for (const [right, typed] of [['30 percent', '30%'], ['30%', '30'], ['[Ar] 4s^1 3d^10', '[ar]4s1 3d10'], ['[Ar] 4s^1 3d^10', 'Ar 4s1 3d10'], ['10 Ω', '10 ohms'], ['90°', '90 degrees'], ['stress/strain', 'stress over strain'], ['2^(2x) [2 to the 2x]', '2^(2x)'], ['Schrödinger', 'schrodinger'], ['Two', '2']]) {
+    assert.ok(grade(right, typed), `${typed} for ${right}`);
+  }
+});
