@@ -2,8 +2,8 @@
 
 The owner asked why questions still had faults after two readers. The second reader (the verifier) judges only what the first one raised, and nothing it drops is ever looked at again. So everything the fact check (December 24 to 26, 2026) had raised and dropped was read once more, by Claude alone: about 1,250 findings and doubts.
 
-- **Repaired (130 questions)**: the question said something false, had two right choices, or couldn't be answered as written, and a few words mend it; or its accept or reject list was wrong. The packet pages keep the packet's words.
-- **Put back (99 questions)**: at first 229 were repaired. The same day the owner asked for every edit to be read again, and only the ones certain and needed to stay. These 99 weren't, and have the packet's words and key again. Where the packet's own version is still doubtful, its entry says so.
+- **Repaired (65 questions)**: the question said something false, had two right choices, or couldn't be answered as written, and a few words mend it; or its accept or reject list was wrong. The packet pages keep the packet's words.
+- **Put back (164 questions)**: at first 229 were repaired. 97 went back the same day, when Claude read every edit again at the owner's request, and 67 more when two separate graders did. (Of the 99 put back the first time, the graders were certain of two, which are repaired after all.) Only what is certain and needed stays. Where the packet's own version is still doubtful, its entry says so.
 - **Left for the owner (189)**: the doubt looks sound or at least fair, but there is no single obvious fix, or sources differ.
 - **Left alone (the rest)**: quibbles, simplifications every textbook makes, and doubts that were themselves wrong.
 - **Accepts the packets print that a reader called wrong (22)**: kept, because a moderator with the packet in hand would take them.
@@ -562,10 +562,6 @@ Each question with its answer and set, then the doubt as the reader wrote it. No
   - the question: Why do quartz crystals in granite tend to exhibit a subhedral structure? {W) Quartz is naturally subhedral; X) Quartz is an amorphous solid; Y) Quartz reacts with feldspar and fails to form; Z) Quartz is among the final minerals to crystalize out of solution} ANSWER: Z) Quartz is among the final minerals to crystalize out of solution
   - I had changed it to: Why do quartz crystals in granite tend to exhibit an anhedral structure? {W) Quartz is naturally subhedral; X) Quartz is an amorphous solid; Y) Quartz reacts with feldspar and fails to form; Z) Quartz is among the final minerals to crystalize out of solution} ANSWER: Z) Quartz is among the final minerals to crystalize out of solution
   - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
-- 45631, TJSBT 2025
-  - the question: Students at Thomas Jefferson’s Chemistry and Nanotechnology lab are studying lithium-ion batteries. Which of the following acts as a cathode for lithium-ion batteries? {W) Graphite; X) Lithium cobalt oxide; Y) Lithium aluminum hydride; Z) Lithium manganese silicate} ANSWER: X) Lithium cobalt oxide
-  - I had changed it to: Students at Thomas Jefferson’s Chemistry and Nanotechnology lab are studying lithium-ion batteries. Which of the following is commonly used as the cathode in commercial lithium-ion batteries? {W) Graphite; X) Lithium cobalt oxide; Y) Lithium aluminum hydride; Z) Lithium manganese silicate} ANSWER: X) Lithium cobalt oxide
-  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
 - 47022, Pohaku 2024
   - the question: The stability of life on Earth is in part due to the presence of liquid, solid, and gaseous water at standard conditions. What is the name for the temperature and pressure conditions at which all three of these phases of a given molecule are present? ANSWER: TRIPLE POINT
   - I had changed it to: The stability of life on Earth is in part due to the presence of liquid, solid, and gaseous water on its surface. What is the name for the temperature and pressure conditions at which all three of these phases of a given molecule are present? ANSWER: TRIPLE POINT
@@ -617,10 +613,6 @@ Each question with its answer and set, then the doubt as the reader wrote it. No
 - 53701, LOST 2
   - the question: The energy states of quasiparticles, neutrinos, and all other particles with half-integer spins follow what type of distribution? ANSWER: FERMI-DIRAC (ACCEPT: Fermi-Dirac statistics)
   - I had changed it to: The energy states of electrons, neutrinos, and all other particles with half-integer spins follow what type of distribution? ANSWER: FERMI-DIRAC (ACCEPT: Fermi-Dirac statistics)
-  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
-- 55388, ISBL 2024
-  - the question: At 1 atmosphere, what must the temperature be for the enthalpy of formation of molecular oxygen (O2) to be zero Joules? {W) 37 °C; X) 25 °C; Y) 0 °C; Z) 0 K} ANSWER: X) 25 °C
-  - I had changed it to: Standard enthalpies of formation, such as the zero value for molecular oxygen (O2), are usually tabulated at 1 atmosphere and what temperature? {W) 37 °C; X) 25 °C; Y) 0 °C; Z) 0 K} ANSWER: X) 25 °C
   - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
 - 55737, Lexington HS 2020-21
   - the question: Baranyai’s Theorem states that the k vertices of the hypergraph may be partitioned into subsets of r vertices in (k-1) choose (r-1) ways. Thus, 13 vertices of a hypergraph can be partitioned into how many subsets of 5 vertices? {W) 460; X) 495; Y) 515; Z) 535} ANSWER: X) 495
@@ -815,281 +807,365 @@ Each question with its answer and set, then the doubt as the reader wrote it. No
   - I had changed it to: Anurag discovers an unknown non-magnetic substance within which the speed of light is half of the speed of light in a vacuum. Rank the following three material properties of this substance in increasing order: 1) Index of refraction 2) Relative permittivity 3) Relative permeability ANSWER: 3, 1, 2
   - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
 
+## Put back after two graders each
+
+The same day the owner asked for two separate graders on every edit, each sure of it (docs/data-history.md, "Two graders on every edit"). These 67 of the 130 repairs didn't pass, and have the packet's words, choices and key again. The reason is a grader's own.
+
+- 68224, 2026 Texas Science Bowl Invitational
+  - the question: Which of the following plant hormones is NOT correctly matched to its function? {W) Strigolactones – attraction of mycorrhizal fungi to the roots; X) Brassinosteroids – promote leaf abscission; Y) Ethylene – induces the triple response; Z) Methylsalicylic acid – induces immune response in the un-infected parts of the plant} ANSWER: X) Brassinosteroids – promote leaf abscission
+  - I had changed it to: Which of the following plant hormones is NOT correctly matched to its function? {W) Strigolactones – attraction of mycorrhizal fungi to the roots; X) Brassinosteroids – promote leaf abscission; Y) Ethylene – induces the triple response; Z) Methyl salicylate – induces immune response in the un-infected parts of the plant} ANSWER: X) Brassinosteroids – promote leaf abscission
+  - put back because: "Methylsalicylic acid" is the name Campbell Biology uses for the mobile signal of systemic acquired resistance (from memory; my searches showed only "methyl salicylate" in papers). It is a textbook name, and X is plainly the only mismatch.
+- 51727, BASED 2025
+  - the question: Turns out, the Mariana Trench is so deep that the effect of water being compressible has a measurable effect on the pressure at the bottom, increasing exponentially, instead of linearly, with depth. Which of the following percentages is closest to the percent difference between the pressure calculated at the bottom when water is assumed to be incompressible versus compressible? {W) 3%; X) 30%; Y) 300%; Z) 3000%} ANSWER: W) 3%
+  - I had changed it to: Turns out, the Mariana Trench is so deep that the effect of water being compressible has a measurable effect on the pressure at the bottom, increasing faster than linearly with depth. Which of the following percentages is closest to the percent difference between the pressure calculated at the bottom when water is assumed to be incompressible versus compressible? {W) 3%; X) 30%; Y) 300%; Z) 3000%} ANSWER: W) 3%
+  - put back because: With density rising linearly with pressure, dP/dz = rho0 g (1 + P/K) gives P = K(exp(rho0 g z/K) - 1), which is exponential, so the wording is sound. The difference is about 2.5 percent.
+- 47256, Bash 2025
+  - the question: Rohan launches a ball at a 30-degree angle to the horizontal across flat ground. Edwin launches another ball at the same velocity but at a different angle such that it travels the same horizontal distance as Rohan’s ball. In degrees, at what angle to the horizontal was Edwin’s ball launched? {W) 15; X) 45; Y) 60; Z) 75} ANSWER: Y) 60
+  - I had changed it to: Rohan launches a ball at a 30-degree angle to the horizontal across flat ground. Edwin launches another ball at the same speed but at a different angle such that it travels the same horizontal distance as Rohan’s ball. In degrees, at what angle to the horizontal was Edwin’s ball launched? {W) 15; X) 45; Y) 60; Z) 75} ANSWER: Y) 60
+  - put back because: sin(2 theta) is the same for complementary angles, so 60. "Same velocity but at a different angle" plainly means same speed; "speed" is the stricter word but nothing goes wrong without it.
+- 47354, Bash 2025
+  - the question: Rohan is baking yellowcake for Ritwik's birthday, not realizing that yellowcake is a byproduct of uranium processing. Given this, which of the following ores does his yellowcake recipe most likely call for? {W) Wolframite; X) Cassiterite; Y) Pitchblende; Z) Sphalerite} ANSWER: Y) Pitchblende
+  - I had changed it to: Rohan is baking yellowcake for Ritwik's birthday, not realizing that yellowcake is a product of uranium processing. Given this, which of the following ores does his yellowcake recipe most likely call for? {W) Wolframite; X) Cassiterite; Y) Pitchblende; Z) Sphalerite} ANSWER: Y) Pitchblende
+  - put back because: "Byproduct" is loose for yellowcake, but it is a joke lead-in and has no effect on the answer.
+- 50702, Berkeley 2023
+  - the question: Scientists in the Keasling Lab at UC Berkeley are trying to find nontraditional host cells to use for creating polymers. One key technique used is gel electrophoresis. If a DNA sample is loaded with a chemical that can possibly make cuts at any of three different spots, what number of bands would be observed? ANSWER: TEN
+  - I had changed it to: Scientists in the Keasling Lab at UC Berkeley are trying to find nontraditional host cells to use for creating polymers. One key technique used is gel electrophoresis. If a linear DNA sample is loaded with a chemical that can possibly make cuts at any of three different spots, what number of bands would be observed? ANSWER: TEN
+  - put back because: Contiguous pieces of 4 segments: 4+3+2+1 = 10. A circular molecule with three sites gives 7 cut products plus uncut forms, and the host-cell setting suggests plasmids, so linear is a condition the key needs; many would assume it.
+- 46319, CLASH 2026 HS
+  - the question: Stars are round because radiation pressure balances gravity, allowing them to maintain shape, achieving what astrophysical state? ANSWER: Hydrostatic equilibrium (also taken: hydrostatic balance ~ GRAVITATIONAL EQUILIBRIUM)
+  - I had changed it to: Stars are round because outward pressure balances gravity, allowing them to maintain shape, achieving what astrophysical state? ANSWER: Hydrostatic equilibrium (also taken: hydrostatic balance ~ GRAVITATIONAL EQUILIBRIUM)
+  - put back because: Gas pressure dominates in most stars, but radiation pressure balancing gravity is a common simplification and is real in massive stars. The answer is unaffected.
+- 46598, CLASH 2026 MS
+  - the question: Order the following 3 fusion shells of the interior of a fully evolved star by increasing depth: 1) Iron 2) Hydrogen 3) Helium ANSWER: 2, 3, 1
+  - I had changed it to: Order the following 3 layers of the interior of a fully evolved star by increasing depth: 1) Iron 2) Hydrogen 3) Helium ANSWER: 2, 3, 1
+  - put back because: "Fusion shells" is loose for the inert iron core, but hydrogen, helium, iron going inward is the only order and nobody is misled.
+- 49378, CSUB
+  - the question: Which of the following do many astronomers consider as the best candidates for dark matter: {W) intergalactic quasars; X) dwarf stars and baryons; Y) undetected galaxies; Z) cosmic background radiation} ANSWER: X) dwarf stars and baryons
+  - I had changed it to: Which of the following do many astronomers consider as the best candidates for baryonic dark matter: {W) intergalactic quasars; X) dwarf stars and baryons; Y) undetected galaxies; Z) cosmic background radiation} ANSWER: X) dwarf stars and baryons
+  - put back because: Dwarf stars are the MACHO candidates and X is the best of the four choices, though the claim is outdated because most dark matter is taken to be nonbaryonic. The edit makes the statement true but gives the answer away (baryonic, baryons).
+- 49652, CSUB
+  - the question: All of the planets rotate in the same direction as they orbit except {W) Mercury; X) Venus; Y) Earth; Z) Mars} ANSWER: X) Venus
+  - I had changed it to: All of these planets rotate in the same direction as they orbit except {W) Mercury; X) Venus; Y) Earth; Z) Mars} ANSWER: X) Venus
+  - put back because: Uranus is retrograde too, but it is not among the choices, so Venus is the only possible answer.
+- 49823, CSUB
+  - the question: In the US, an intense tropical depression is called a hurricane. What is the name for strong tropical depression in the Indian Oceans? ANSWER: CYCLONES (also taken: tropical cyclone)
+  - I had changed it to: In the US, an intense tropical low-pressure system is called a hurricane. What is the name for such a strong tropical system in the Indian Ocean? ANSWER: CYCLONES (also taken: tropical cyclone)
+  - put back because: "Intense tropical depression" is loose, since a depression is technically the weakest stage, and the grammar is clumsy, but the question is answerable and the key right. The edit rewrites more than is needed; dropping the s of "Oceans" would be enough.
+- 49843, CSUB
+  - the question: Named after a 19th century British scientist, what are the jerky movements of molecules resulting from random thermal motion? ANSWER: BROWNIAN MOTION (also taken: brownian movement)
+  - I had changed it to: Named after a 19th century British scientist, what are the jerky movements of small suspended particles resulting from random thermal motion? ANSWER: BROWNIAN MOTION (also taken: brownian movement)
+  - put back because: Strictly the motion is of suspended particles, but "movements of molecules" is a common simplification and the answer is unique.
+- 50224, CSUB
+  - the question: Which moon is closer in size to its planet than any other moon in the Solar System? {W) Miranda; X) Charon; Y) Triton; Z) Nereid} ANSWER: X) Charon
+  - I had changed it to: Which moon is closer in size to the body it orbits than any other moon in the Solar System? {W) Miranda; X) Charon; Y) Triton; Z) Nereid} ANSWER: X) Charon
+  - put back because: Charon is about half of Pluto's diameter and is the only possible choice; calling Pluto a planet is dated but misleads no one. The edit's "the body it orbits" lets in asteroid binaries such as Antiope and Patroclus-Menoetius, nearly equal in size, which makes its claim false.
+- 50399, CSUB
+  - the question: Named after a 19th century British scientist, what are the jerky movements of molecules resulting from random thermal motion? ANSWER: BROWNIAN MOTION (also taken: brownian movement)
+  - I had changed it to: Named after a 19th century British scientist, what are the jerky movements of small suspended particles resulting from random thermal motion? ANSWER: BROWNIAN MOTION (also taken: brownian movement)
+  - put back because: The name and the clues allow only one answer. "Molecules" for the moving particles is a common loose usage that would not trip a player, though "suspended particles" is more exact.
+- 4993, Cast 2021
+  - the question: A car drives north at 6 m/s, and a truck drives west at 8 m/s. After how many seconds will they be 50 meters apart? ANSWER: 5
+  - I had changed it to: Starting from the same point at the same time, a car drives north at 6 m/s, and a truck drives west at 8 m/s. After how many seconds will they be 50 meters apart? ANSWER: 5
+  - put back because: sqrt(36+64) = 10 m/s, 50/10 = 5 s. A common start is unstated but is the only reading that allows an answer, and every player takes it; loose rather than wrong.
+- 5184, Cast 2021
+  - the question: On Mars, a ball is thrown downward with a velocity of 5 m/s from a 45 meter tall building. If another ball is thrown upward from the ground with a velocity of 10 m/s, and the acceleration due to gravity on Mars is 3.7 m/s^2, after how much time will the balls collide, in seconds? ANSWER: 3
+  - I had changed it to: On Mars, a ball is thrown downward with a velocity of 5 m/s from a 45 meter tall building. If at the same time another ball is thrown upward from the ground with a velocity of 10 m/s, and the acceleration due to gravity on Mars is 3.7 m/s^2, after how much time will the balls collide, in seconds? ANSWER: 3
+  - put back because: Relative speed 15 m/s over 45 m gives 3 s (both are still 13.35 m up). Asking when the two balls collide with no delay given can only mean they are thrown together, so nothing needed is missing.
+- 6051, Dasoni Comp1
+  - the question: Davidson MS B team members are studying the conduction of heat. Which of the following is not true of Fourier’s law of heat conduction? {W) The temperature gradient points opposite to the direction of heat flow; X) A cube made out of an anisotropic material can have different heat flows even when the gradient is held constant; Y) The heat kernel is a solution to Fourier’s law; Z) Resistance adds in reciprocal} ANSWER: Z) Resistance adds in reciprocal
+  - I had changed it to: Davidson MS B team members are studying the conduction of heat. Which of the following is not true of Fourier’s law of heat conduction? {W) The temperature gradient points opposite to the direction of heat flow; X) A cube made out of an anisotropic material can have different heat flows even when the gradient is held constant; Y) The heat kernel is a solution to the heat equation; Z) Resistance adds in reciprocal} ANSWER: Z) Resistance adds in reciprocal
+  - put back because: The heat kernel solves the heat equation (Fourier's law plus energy conservation), not the constitutive law q = -k grad T, so Y is also untrue in the original, while Z is even true for parallel paths. The edit makes Y true and leaves Z as the best answer.
+- 8854, FE!M 2025
+  - the question: Roshan is taking Advaith’s blood pressure and creates a plot of pulse pressure vs. cardiac output. Which of the following is the value of the slope of this graph? {W) Three times systolic blood pressure; X) Three times total peripheral resistance; Y) One third times systolic blood pressure; Z) One third times total peripheral resistance} ANSWER: X) Three times total peripheral resistance
+  - I had changed it to: Roshan is taking Advaith’s blood pressure and creates a plot of pulse pressure vs. cardiac output at constant diastolic pressure. Which of the following is the value of the slope of this graph? {W) Three times systolic blood pressure; X) Three times total peripheral resistance; Y) One third times systolic blood pressure; Z) One third times total peripheral resistance} ANSWER: X) Three times total peripheral resistance
+  - put back because: MAP = CO x TPR = DP + PP/3 gives PP = 3 TPR CO - 3 DP, slope 3 TPR, with DP as the intercept as in the standard derivation. No other choice can be right, so the added condition is not needed.
+- 9244, GWHS Rounds
+  - the question: What is the name of the solution that is typically added after the addition of the crystal violet dye in order to strengthen the bonds between the dye and the bacterial cell membrane? ANSWER: LUGOL’S IODINE (ACCEPT: AQUEOUS IODINE ~ STRONG IODINE) (also taken: gram's iodine ~ lugol's solution)
+  - I had changed it to: What is the name of the solution that is typically added after the addition of the crystal violet dye in order to strengthen the bonds between the dye and the bacterial cell wall? ANSWER: LUGOL’S IODINE (ACCEPT: AQUEOUS IODINE ~ STRONG IODINE) (also taken: gram's iodine ~ lugol's solution)
+  - put back because: the graders disagreed whether "cell membrane" was wrong enough to change.
+- 9370, GWHS Rounds
+  - the question: Which of the following is the name of the genus of the microorganism that was used in this research to break down the trichloroethane? {W) Bordetella; X) Dehalococcoides; Y) Staphylococcus; Z) Agrobacterium} ANSWER: X) Dehalococcoides
+  - I had changed it to: Which of the following is the name of the genus of the microorganism that was used in this research to break down the trichloroethene? {W) Bordetella; X) Dehalococcoides; Y) Staphylococcus; Z) Agrobacterium} ANSWER: X) Dehalococcoides
+  - put back because: neither grader was certain: the research the question refers to is not named, so the writers' word can't be checked.
+- 87177, ICSBT 3
+  - the question: The Equipartition Theorem states that every energetical mode contributes what factor of the Ideal Gas Constant R to Total Internal Energy? ANSWER: 1/2 (also taken: 1/2 R)
+  - I had changed it to: The Equipartition Theorem states that every quadratic degree of freedom contributes what factor of the Ideal Gas Constant R to Total Internal Energy? ANSWER: 1/2 (also taken: 1/2 R)
+  - put back because: Equipartition gives R/2 per mole for each quadratic term. "Energetical mode" is a loose name for that, and 1/2 is the only answer a player would give; the edit is more exact but not needed.
+- 10455, IGNIS 2022
+  - the question: Scientists recently discovered Thlaspi caerulescens, a plant capable of hyperaccumulating cadmium that can be used to extract cadmium from the soil. This is an example of what general process in which organisms are used to remove pollutants from an environment? ANSWER: Bioremediation (ACCEPT: Phytoremediation)
+  - I had changed it to: Scientists have studied Thlaspi caerulescens, a plant capable of hyperaccumulating cadmium that can be used to extract cadmium from the soil. This is an example of what general process in which organisms are used to remove pollutants from an environment? ANSWER: Bioremediation (ACCEPT: Phytoremediation)
+  - put back because: "Recently discovered" is historically loose for a long-known plant, but it has no bearing on the answer and cannot trip a player. The key and accept are right.
+- 96916, LOST 3 HS
+  - the question: Unlike classical Boltzmann entropy, quantum Von Neumann entropy uses the density matrix to describe the statistical state of the quantized system. The Von Neumann entropy is defined as the negative trace of the density matrix times the natural log of the density matrix. This implies that the Von Neumann entropy is only dependent on what quantities, represented in the elements of the main diagonal of the density matrix, and equal to one when summed together? ANSWER: PROBABILITIES (ACCEPT: POPULATIONS) (also taken: state probabilities)
+  - I had changed it to: Unlike classical Boltzmann entropy, quantum Von Neumann entropy uses the density matrix to describe the statistical state of the quantized system. The Von Neumann entropy is defined as the negative trace of the density matrix times the natural log of the density matrix. This implies that the Von Neumann entropy is only dependent on what quantities, represented in the elements of the main diagonal of the diagonalized density matrix, and equal to one when summed together? ANSWER: PROBABILITIES (ACCEPT: POPULATIONS) (also taken: state probabilities)
+  - put back because: The entropy depends only on the eigenvalues, so strictly the diagonal must be in the eigenbasis, but the original leads only to probabilities/populations. Adding "diagonalized" makes "eigenvalues" a literally right answer that neither version accepts, so the edit brings in a new problem.
+- 55785, Lexington HS 2020-21
+  - the question: What quantity is defined as the cross product of the force applied and the position vector? ANSWER: Torque (also taken: moment of force ~ moment)
+  - I had changed it to: What quantity is defined as the cross product of the position vector and the force applied? ANSWER: Torque (also taken: moment of force ~ moment)
+  - put back because: "the cross product of force and position" need not state the order, and everyone answers torque; decided together with question 55829, which is the same case.
+- 55829, Lexington HS 2020-21
+  - the question: What is the cross product of the linear momentum and the position vector? ANSWER: ANGULAR MOMENTUM (also taken: ROTATIONAL MOMENTUM ~ MOMENT OF MOMENTUM)
+  - I had changed it to: What is the cross product of the position vector and the linear momentum? ANSWER: ANGULAR MOMENTUM (also taken: ROTATIONAL MOMENTUM ~ MOMENT OF MOMENTUM)
+  - put back because: one grader was not certain: "the cross product of A and B" need not state the order, and everyone answers angular momentum; decided together with question 55785, the same case.
+- 13050, MHS Rounds
+  - the question: Which of the following statements about water is NOT correct? {W) The products of the water gas shift reaction include carbon dioxide and hydrogen gas.; X) Bond angles are around 109.5 degrees.; Y) Water is only a hydrogen bond acceptor.; Z) The triple point of water is used to determine the Kelvin scale.} ANSWER: Y) Water is only a hydrogen bond acceptor.
+  - I had changed it to: Which of the following statements about water is NOT correct? {W) The products of the water gas shift reaction include carbon dioxide and hydrogen gas.; X) Bond angles are around 109.5 degrees.; Y) Water is only a hydrogen bond acceptor.; Z) The triple point of water was used until 2019 to define the Kelvin scale.} ANSWER: Y) Water is only a hydrogen bond acceptor.
+  - put back because: The triple point of water is still a defining fixed point of the ITS-90 scale, so "is used to determine the Kelvin scale" is acceptable, and Y is plainly the false statement. The edit is true but unneeded.
+- 15314, MIT 2022
+  - the question: Paracoumaryl alcohol is the monomer of what compound in the secondary cell wall of plants that provides compressive strength and stiffness? ANSWER: Lignin
+  - I had changed it to: Paracoumaryl alcohol is a monomer of what compound in the secondary cell wall of plants that provides compressive strength and stiffness? ANSWER: Lignin
+  - put back because: Lignin has three main monolignols, so "a monomer" is a little more exact, but the original has one answer and nobody would trip on "the".
+- 16102, MIT 2023
+  - the question: Scientists at the Chen Lab at MIT are studying African Swine Fever Virus genome in hopes of developing an mRNA vaccine for the disease. Because the genome is so short, they can do restriction fragment length polymorphism analysis of different strains of the virus. To visualize the DNA in this process, which of the following compounds are they likely using? {W) Coomassie Blue; X) Sodium Dodecyl Sulfate; Y) Ethidium Bromide; Z) Eosin} ANSWER: Y) Ethidium Bromide
+  - I had changed it to: Scientists at the Chen Lab at MIT are studying African Swine Fever Virus genome in hopes of developing an mRNA vaccine for the disease. They can do restriction fragment length polymorphism analysis of different strains of the virus. To visualize the DNA in this process, which of the following compounds are they likely using? {W) Coomassie Blue; X) Sodium Dodecyl Sulfate; Y) Ethidium Bromide; Z) Eosin} ANSWER: Y) Ethidium Bromide
+  - put back because: ASFV's genome (about 170-190 kb) is large for a virus but short beside cellular genomes, which is what matters for reading RFLP bands. The clause isn't plainly wrong and doesn't bear on the answer.
+- 74071, MOOSE 2021
+  - the question: In meters per second squared, the position as a function of time of a block undergoing simple harmonic motion is represented by the function x(t) = A cos(ωt), where A is the maximum displacement of the block from the equilibrium point. The block was initially displaced 6 meters ahead of its equilibrium point and it returned to this position after three seconds. What is the acceleration of the block at t = 9? ANSWER: -8π^2/3
+  - I had changed it to: The position as a function of time of a block undergoing simple harmonic motion is represented by the function x(t) = A cos(ωt), where A is the maximum displacement of the block from the equilibrium point. The block was initially displaced 6 meters ahead of its equilibrium point and it returned to this position after three seconds. In meters per second squared, what is the acceleration of the block at t = 9? ANSWER: -8π^2/3
+  - put back because: omega = 2 pi/3 and t = 9 is three full periods, so a = -(4 pi^2/9)*6. The opening unit phrase is only misplaced; the sole quantity asked for is an acceleration, so the unit's purpose is obvious and no answer changes.
+- 18508, MOSFET 2
+  - the question: Yunyi is buying pizza to share with his friends. To cut the pizza, he draws diameters of the circle, dividing the pizza into congruent slices. If each slice has a perimeter of 12 + pi inches, how many slices did Yunyi cut the pizza into? ANSWER: 12
+  - I had changed it to: Yunyi is buying pizza to share with his friends. To cut the pizza, he draws diameters of the circle, whose radius is a whole number of inches, dividing the pizza into congruent slices. If each slice has a perimeter of 12 + pi inches, how many slices did Yunyi cut the pizza into? ANSWER: 12
+  - put back because: 2r + 2 pi r/n = 12 + pi; matching the rational part and the pi part gives r = 6, n = 12. Other even n need odd irrational radii (n = 4 gives r = 4.24); no player or moderator would give anything but 12, and the edit's inserted clause is clumsy.
+- 101147, Mira Loma Question Database
+  - the question: Which of the following 4 is or are not major advantages of algae based fuels over fossil fuels? 1) It is relatively harmless to the environment if spilled 2) It is a relatively cost efficient fuel source 3) The growth rate is extremely short 4) It can produce much more fuel per area of crop than other competing crops ANSWER: 2) It is a relatively cost efficient fuel source (also taken: 2) (refused: 3)
+  - I had changed it to: Which of the following 4 is or are not major advantages of algae based fuels over fossil fuels? 1) It is relatively harmless to the environment if spilled 2) It is a relatively cost efficient fuel source 3) The growth cycle is extremely short 4) It can produce much more fuel per area of crop than other competing crops ANSWER: 2) It is a relatively cost efficient fuel source (also taken: 2) (refused: 3)
+  - put back because: High cost is the known drawback. "Growth rate is extremely short" is only a loose way to say fast growing; algae's fast growth is well known, so nobody would take item 3 as a non-advantage and the key stands.
+- 101845, Mira Loma Question Database
+  - the question: Give the three layers of a blood vessel wall, from inside to outside. ANSWER: tunica intima, tunica media, and tunica adventitia (ACCEPT: intima, media, adventitia ~ tunica interna, tunica media, tunica externa ~ intima media adventitia) (refused: tunica adventitia, tunica media, tunica intima)
+  - I had changed it to: Give, in order from inside to outside, the three layers of a blood vessel wall. ANSWER: tunica intima, tunica media, and tunica adventitia (ACCEPT: intima, media, adventitia ~ tunica interna, tunica media, tunica externa ~ intima media adventitia) (refused: tunica adventitia, tunica media, tunica intima ~ adventitia, media, intima)
+  - put back because: The original is clear, correct and already states the order wanted. The edit only reshuffles the sentence and adds a redundant refusal.
+- 102643, Mira Loma Question Database
+  - the question: Which nuclear disaster is the second-largest in history and was initially caused by earthquake damage to boiling water reactors? ANSWER: FUKUSHIMA-DAIICHI DISASTER (also taken: Fukushima ~ Fukushima nuclear disaster)
+  - I had changed it to: Which nuclear disaster is the second-largest in history and was initially caused by earthquake and tsunami damage to boiling water reactors? ANSWER: FUKUSHIMA-DAIICHI DISASTER (also taken: Fukushima ~ Fukushima nuclear disaster)
+  - put back because: The earthquake did start the accident (it cut off-site power and raised the tsunami), and the question has only one answer. The wording is loose about what damaged the reactors, but no player would trip on it and adding the tsunami is optional.
+- 102853, Mira Loma Question Database
+  - the question: The statement that the shortest distance between two points is a straight line is a... {W) Axiom; X) Postulate; Y) Property; Z) Theorem} ANSWER: X) Postulate
+  - I had changed it to: The statement that the shortest distance between two points is a straight line is a... {W) Corollary; X) Postulate; Y) Property; Z) Theorem} ANSWER: X) Postulate
+  - put back because: Axiom and postulate are synonyms, so W must go. But "Corollary" is not safely wrong: the statement is usually derived from the triangle inequality (Euclid I.20), so it can be called a corollary. Use W) Conjecture instead. Z) Theorem remains arguable for the same reason, with or without the edit.
+- 103884, Mira Loma Question Database
+  - the question: Sigma bonds do not differ from pi bonds in that sigma bonds... {W) Have the maximum electron density along the line-of-centers; X) Are cylindrically symmetrical about the line-of-centers; Y) Are only found when two hybrid orbitals overlap; Z) Can be found between any two bonded atoms} ANSWER: Y) Are only found when two hybrid orbitals overlap
+  - I had changed it to: Which of the following is NOT true of sigma bonds? Sigma bonds... {W) Have the maximum electron density along the line-of-centers; X) Are cylindrically symmetrical about the line-of-centers; Y) Are only found when two hybrid orbitals overlap; Z) Can be found between any two bonded atoms} ANSWER: Y) Are only found when two hybrid orbitals overlap
+  - put back because: W, X and Z are true features that set sigma bonds apart; Y is false of sigma bonds (H2 uses s orbitals), so it is the only thing that is not a difference. The stem is awkward but logical and the key unique; the edit is a rewrite that isn't needed.
+- 103991, Mira Loma Question Database
+  - the question: What is the name of the acid that is found in bee and ant stings? ANSWER: Formic acid (ACCEPT: methanoic acid) (also taken: HCO2H ~ hcooh)
+  - I had changed it to: What is the name of the acid that is found in ant stings? ANSWER: Formic acid (ACCEPT: methanoic acid) (also taken: HCO2H ~ hcooh)
+  - put back because: Modern lists of bee venom components (melittin, phospholipase A2, apamin) leave formic acid out, but Bristol's Molecule of the Month and many textbooks say it is found in bee and ant stings. A common simplification with only one possible answer.
+- 105204, Mira Loma Question Database
+  - the question: His name is now the SI derived unit for radioactivity, after he won the 1903 Nobel Prize in Physics for his discovery of radiation. ANSWER: Henri Becquerel (ACCEPT: Becquerel ~ Antoine Henri Becquerel)
+  - I had changed it to: His name is now the SI derived unit for radioactivity, after he won the 1903 Nobel Prize in Physics for his discovery of radioactivity. ANSWER: Henri Becquerel (ACCEPT: Becquerel ~ Antoine Henri Becquerel)
+  - put back because: "Discovery of radiation" is loose for the Nobel citation's spontaneous radioactivity, but the SI unit and 1903 prize fix Becquerel alone. No player is misled.
+- 105888, Mira Loma Question Database
+  - the question: How many calories per gram do alcohols contain? ANSWER: 7
+  - I had changed it to: How many kilocalories per gram do alcohols contain? ANSWER: 7
+  - put back because: Dietary "calories" per gram is universal nutrition usage (alcohol, 7 calories per gram), so the original is sound as written.
+- 106025, Mira Loma Question Database
+  - the question: What is the name of the phenomenon where carbon dioxide combines with other compounds, creating a "shield" that lets the Sun's light enter Earth's atmosphere, but does not let the heat energy produced escape? ANSWER: The Greenhouse Effect
+  - I had changed it to: What is the name of the phenomenon where carbon dioxide acts along with other gases, creating a "shield" that lets the Sun's light enter Earth's atmosphere, but does not let the heat energy produced escape? ANSWER: The Greenhouse Effect
+  - put back because: "Combines with other compounds" reads naturally as acting together with them and does not mislead anyone. The answer is unique as written.
+- 106752, Mira Loma Question Database
+  - the question: When atoms are cooled to ultracold temperatures, they begin to behave as bosons, all inhabiting the same quantum state. In this state of matter, all the clustered atoms have the same velocity, blurred only by the Heisenberg uncertainty principle, and the atoms behave as superfluids. What is the name of this state of matter? ANSWER: BOSE-EINSTEIN CONDENSATE (also taken: bose-einstein condensation)
+  - I had changed it to: When atoms that are bosons are cooled to ultracold temperatures, they begin to inhabit the same quantum state. In this state of matter, all the clustered atoms have the same velocity, blurred only by the Heisenberg uncertainty principle, and the atoms behave as superfluids. What is the name of this state of matter? ANSWER: BOSE-EINSTEIN CONDENSATE (also taken: bose-einstein condensation)
+  - put back because: "Begin to behave as bosons" is loose wording, but the answer is unmistakable and nobody trips on it.
+- 106914, Mira Loma Question Database
+  - the question: What is the term for an organic compound that has two hydroxyl groups? {W) dialcohol; X) ester; Y) phenol; Z) glycol} ANSWER: Z) glycol
+  - I had changed it to: What is the term for an organic compound that has two hydroxyl groups? {W) aldehyde; X) ester; Y) phenol; Z) glycol} ANSWER: Z) glycol
+  - put back because: IUPAC, ChEBI and dictionaries give diol, glycol and dihydric alcohol as the terms; two searches found no source using "dialcohol" as the name. It is a made-up descriptive distractor, the question asks for "the term", and every textbook gives glycol. The edit is harmless and right, but the second answer isn't established.
+- 107606, Mira Loma Question Database
+  - the question: Which of the following is not a characteristic shared by both mammals and extant birds? {W) Endothermy; X) Descent from reptiles; Y) A dorsal, hollow nerve cord; Z) Teeth specialized for diverse diets} ANSWER: Z) Teeth specialized for diverse diets
+  - I had changed it to: Which of the following is not a characteristic shared by both mammals and extant birds? {W) Endothermy; X) Descent from amniotes; Y) A dorsal, hollow nerve cord; Z) Teeth specialized for diverse diets} ANSWER: Z) Teeth specialized for diverse diets
+  - put back because: Modern textbooks derive mammals from synapsid amniotes, not reptiles, so descent from reptiles is also not shared and X is a second right answer. Both do descend from amniotes; one word changed. Older texts say mammal-like reptiles, hence not certain.
+- 111296, Mira Loma Question Database
+  - the question: An element discovered in 1982 has been named meitnerium to honor Lise Meitner (1878-1968), the Austrian-Swedish physicist and mathematician. What is her most notable contribution to science. ANSWER: Nuclear fission (ACCEPT: Discovered protactinium ~ discovered nuclear fission ~ co-discovered nuclear fission) (also taken: fission)
+  - I had changed it to: An element discovered in 1982 has been named meitnerium to honor Lise Meitner (1878-1968), the Austrian-Swedish physicist. What is her most notable contribution to science. ANSWER: Nuclear fission (ACCEPT: Discovered protactinium ~ discovered nuclear fission ~ co-discovered nuclear fission) (also taken: fission)
+  - put back because: Meitner was a physicist, so "and mathematician" is a loose extra, but it does not affect the answer or mislead a player. The key and accepts are right.
+- 113396, Mira Loma Question Database
+  - the question: What does the law of conservation state? {W) Energy must be conserved.; X) Energy can be destroyed.; Y) Energy cannot be destroyed or created, only transferred.; Z) Energy can be created out of nothing.} ANSWER: Y) Energy cannot be destroyed or created, only transferred.
+  - I had changed it to: What does the law of conservation of energy state? {W) Energy must be conserved.; X) Energy can be destroyed.; Y) Energy cannot be destroyed or created, only transferred.; Z) Energy can be created out of nothing.} ANSWER: Y) Energy cannot be destroyed or created, only transferred.
+  - put back because: All four choices are about energy, so the law meant is unmistakable; the missing words are loose, not false, and no answer changes. W is as defensible in both versions.
+- 114328, Mira Loma Question Database
+  - the question: What is the gravitational force acting on a 5 kg object with a tangential velocity of 4 m/s at a radius of 3 m from another object, in 2 significant digits and Newtons? ANSWER: 27 N
+  - I had changed it to: What is the gravitational force acting on a 5 kg object in a circular orbit with a tangential velocity of 4 m/s at a radius of 3 m from another object, in 2 significant digits and Newtons? ANSWER: 27 N
+  - put back because: m v^2/r = 5 x 16/3 = 26.7, or 27 N. "Tangential velocity ... at a radius of 3 m from another object" is already the vocabulary of circular motion, no masses are given, and no other reading or answer is open. The addition only states what is implied.
+- 116642, Mira Loma Question Database
+  - the question: What geologic formation, located along the border of Nevada and California, was originally set to be a nuclear fuel repository by the DOE but was later withdrawn due to safety concerns of Nevada residents? ANSWER: YUCCA MOUNTAIN (also taken: Yucca ~ Yucca Mtn)
+  - I had changed it to: What geologic formation, located in Nevada near its border with California, was originally set to be a nuclear fuel repository by the DOE but was later withdrawn due to safety concerns of Nevada residents? ANSWER: YUCCA MOUNTAIN (also taken: Yucca ~ Yucca Mtn)
+  - put back because: It lies in Nye County, Nevada, near the California line; "along the border" is loose but misleads nobody.
+- 33363, Mosfet1
+  - the question: If a photon has a high enough energy, it may spontaneously convert to an electron and a positron. What is the name of this process? ANSWER: PAIR PRODUCTION (also taken: pair creation ~ electron-positron pair production)
+  - I had changed it to: If a photon has a high enough energy, it may convert near a nucleus into an electron and a positron. What is the name of this process? ANSWER: PAIR PRODUCTION (also taken: pair creation ~ electron-positron pair production)
+  - put back because: "Spontaneously" ignores the nucleus needed for momentum conservation, but this is a simplification that points to no other answer. The key is unique in both versions.
+- 69797, Mosfet1
+  - the question: Researchers at the Pierre Auger Observatory at the University of Chicago are studying high energy particles that shower down on Earth. What is the name of these high energy particles that travel near the speed of light and are often composed of protons and atomic nuclei? ANSWER: COSMIC RAYS (also taken: cosmic radiation)
+  - I had changed it to: Researchers at the University of Chicago working with the Pierre Auger Observatory are studying high energy particles that shower down on Earth. What is the name of these high energy particles that travel near the speed of light and are often composed of protons and atomic nuclei? ANSWER: COSMIC RAYS (also taken: cosmic radiation)
+  - put back because: The observatory is in Argentina, with Chicago a collaborator, but this is only a lead-in and doesn't affect the answer.
+- 44013, NCB 2026
+  - the question: Which of the following types of radiation has the greatest penetrating power? {W) Alpha; X) Beta; Y) Gamma; Z) Neutron} ANSWER: Y) Gamma
+  - I had changed it to: Which of the following types of radiation has the greatest penetrating power? {W) Alpha; X) Beta; Y) Gamma; Z) Positron} ANSWER: Y) Gamma
+  - put back because: one grader thought the packet wording fair.
+- 19537, NESB
+  - the question: The term “essential amino acids” refers to the {W) 20 amino acids the body needs; X) 12 amino acids the body manufactures; Y) 8 amino acids obtained only from the diet; Z) amino acids used to synthesize protein} ANSWER: Y) 8 amino acids obtained only from the diet
+  - I had changed it to: The term “essential amino acids” refers to the {W) 20 amino acids the body needs; X) 12 amino acids the body manufactures; Y) 9 amino acids obtained only from the diet; Z) amino acids used to synthesize protein} ANSWER: Y) 9 amino acids obtained only from the diet
+  - put back because: Y is the only definition offered in either version, and 8 (with 12 made by the body) is the older textbook count for adults, consistent with choice X. Nine, with histidine, is the modern count, but no player is misled about which choice to pick.
+- 19620, NESB
+  - the question: What is the theoretical limit of the efficiency of a single-crystal single-junction cell in a photovoltaic system? {W) 9 percent; X) 29 percent; Y) 79 percent; Z) 99 percent} ANSWER: X) 29 percent
+  - I had changed it to: What is the theoretical limit of the efficiency of a single-crystal silicon single-junction cell in a photovoltaic system? {W) 9 percent; X) 29 percent; Y) 79 percent; Z) 99 percent} ANSWER: X) 29 percent
+  - put back because: The limit is about 29 percent for silicon and about 33 percent for the best band gap, and 29 is the only choice anywhere near either. The edit is accurate but not needed.
+- 20457, NNHS Rounds 2020-21
+  - the question: In a grassland ecosystem, primary producers absorb a total of 10,000 kilojoules of light energy and use 4,000 kilojoules of energy on cellular respiration. What is the net primary production of this ecosystem? ANSWER: 6000 KILOJOULES
+  - I had changed it to: In a grassland ecosystem, primary producers fix a total of 10,000 kilojoules of light energy and use 4,000 kilojoules of energy on cellular respiration. What is the net primary production of this ecosystem? ANSWER: 6000 KILOJOULES
+  - put back because: NPP = GPP - R = 10,000 - 4,000; "absorb" for gross production is a common simplification and no other answer can be got.
+- 56273, NSB Regs
+  - the question: If the intensity of a sound is 10,000 times as loud as another sound, by how many decibels do the two sounds differ? ANSWER: 40
+  - I had changed it to: If the intensity of a sound is 10,000 times that of another sound, by how many decibels do the two sounds differ? ANSWER: 40
+  - put back because: The original names the intensity as 10,000 times greater, so 10 log(10^4) = 40 dB is the only reading. "As loud as" is loose, but the word intensity settles it.
+- 60075, NSB Regs
+  - the question: In which of the following ways would oxygen’s electrons fill the 2p subshells? {W) 1 pair, 2 unpaired; X) 1 pair, 1 unpaired; Y) 2 pairs; Z) 3 pairs} ANSWER: W) 1 pair, 2 unpaired
+  - I had changed it to: In which of the following ways would oxygen’s electrons fill the 2p orbitals? {W) 1 pair, 2 unpaired; X) 1 pair, 1 unpaired; Y) 2 pairs; Z) 3 pairs} ANSWER: W) 1 pair, 2 unpaired
+  - put back because: O is 2p4: one pair and two unpaired. "Subshells" for "orbitals" is a small slip in terms that changes neither the meaning nor the answer.
+- 67088, NSB Regs
+  - the question: Astronaut A is in a circular orbit with an altitude of one Earth radius above the surface of Earth, while Astronaut B is in orbit with an altitude of two Earth radii above the surface of Earth. What is the ratio of the gravitational force from Earth on Astronaut A to that on Astronaut B? ANSWER: 9/4 (ACCEPT: 9 TO 4 ~ 2.25 ~ 2 1/4)
+  - I had changed it to: Astronaut A, who has the same mass as Astronaut B, is in a circular orbit with an altitude of one Earth radius above the surface of Earth, while Astronaut B is in orbit with an altitude of two Earth radii above the surface of Earth. What is the ratio of the gravitational force from Earth on Astronaut A to that on Astronaut B? ANSWER: 9/4 (ACCEPT: 9 TO 4 ~ 2.25 ~ 2 1/4)
+  - put back because: (3R/2R)^2 = 9/4. Equal masses are the ordinary understanding when two unnamed astronauts are compared with no mass given; no player or moderator would give anything else.
+- 21292, NSBA1
+  - the question: What is the only type of moraine that lies perpendicular to the path of the glacier? ANSWER: TERMINAL MORAINE (ACCEPT: END)
+  - I had changed it to: What is the type of moraine that marks a glacier’s farthest advance and lies perpendicular to the path of the glacier? ANSWER: TERMINAL MORAINE (ACCEPT: END)
+  - put back because: The original accepts END, and end moraine is the class that takes in both terminal and recessional moraines (NPS), so the statement stands on the usual lateral, medial, ground and end scheme. A player would say terminal or end and be right. The edit adds a new giveaway clue (farthest advance), more than is needed.
+- 21967, NSBA2
+  - the question: Which of the following algorithms is an example of an asymmetric-key encryption algorithm? {W) SHA256; X) Diffie-Hellman; Y) MD5; Z) AES} ANSWER: X) Diffie-Hellman
+  - I had changed it to: Which of the following algorithms is an example of an asymmetric-key cryptographic algorithm? {W) SHA256; X) Diffie-Hellman; Y) MD5; Z) AES} ANSWER: X) Diffie-Hellman
+  - put back because: Diffie-Hellman is strictly a key exchange, not an encryption algorithm, but it is the only asymmetric choice (SHA256 and MD5 are hashes, AES is symmetric), so the key is unique and no player would trip. The edited word is correct but not needed.
+- 22814, NWI 2024
+  - the question: The compound ozone is most potent in absorbing radiation from which of the following portions of the electromagnetic spectrum? {W) UV-B; X) UV-A; Y) Gamma; Z) Infrared} ANSWER: W) UV-B
+  - I had changed it to: The gas ozone is most potent in absorbing radiation from which of the following portions of the electromagnetic spectrum? {W) UV-B; X) UV-A; Y) Gamma; Z) Infrared} ANSWER: W) UV-B
+  - put back because: Ozone is an allotrope, not strictly a compound, but the word doesn't affect the answer and trips no one. Ozone absorbs UV-B far more strongly than UV-A or infrared, so the key is the best of the choices.
+- 34354, Random
+  - the question: Which of the following when added to water will create a solution with the lowest freezing point? {W) Ag2SO4, molar mass of 312 grams per mole; X) Glucose, molar mass of 180 grams per mole; Y) KI, molar mass of 166 grams per mole; Z) Sucrose, molar mass of 342 grams per mole} ANSWER: Y) KI, molar mass of 166 grams per mole
+  - I had changed it to: Which of the following when an equal mass of each is added to water will create a solution with the lowest freezing point? {W) Ag2SO4, molar mass of 312 grams per mole; X) Glucose, molar mass of 180 grams per mole; Y) KI, molar mass of 166 grams per mole; Z) Sucrose, molar mass of 342 grams per mole} ANSWER: Y) KI, molar mass of 166 grams per mole
+  - put back because: Equal masses: particles per gram KI 2/166 = 0.0120, Ag2SO4 3/312 = 0.0096, glucose 0.0056, sucrose 0.0029. With equal moles, ideal i = 3 favours Ag2SO4, a different answer. The molar masses hint at equal mass, hence not certain.
+- 94898, ScibowlDB HW
+  - the question: The LIGO uses many interferometers in an attempt to detect what astronomic phenomena? ANSWER: GRAVITATIONAL WAVES (also taken: gravitational radiation)
+  - I had changed it to: The LIGO uses large interferometers in an attempt to detect what astronomic phenomena? ANSWER: GRAVITATIONAL WAVES (also taken: gravitational radiation)
+  - put back because: LIGO has only two or three interferometers, so "many" is loose, but it has no effect on the answer.
+- 93058, Science Bowl Subject Sets 1991–93
+  - the question: If two different gases have the same volume, temperature, and pressure and behave like ideal gases, they will also be identical in which one of the following ways? {W) average molecular velocity; X) total mass; Y) total molecular kinetic energy; Z) average momentum per molecule} ANSWER: Y) total molecular kinetic energy
+  - I had changed it to: If two different gases have the same volume, temperature, and pressure and behave like ideal gases, they will also be identical in which one of the following ways? {W) average molecular velocity; X) total mass; Y) total molecular kinetic energy; Z) average magnitude of momentum per molecule} ANSWER: Y) total molecular kinetic energy
+  - put back because: KE = 3/2 PV is the same for both. "Average velocity" and "average momentum" are the usual loose words for magnitudes, and the edit is inconsistent because it changes Z but leaves the same looseness in W.
+- 119000, scibowl.com Submissions
+  - the question: What is the heaviest element made in a fusion reaction {W) hydrogen; X) Iron; Y) nitrogen; Z) steel} ANSWER: X) Iron
+  - I had changed it to: What is the heaviest element made by fusion in the core of a star {W) hydrogen; X) Iron; Y) nitrogen; Z) steel} ANSWER: X) Iron
+  - put back because: Of the choices, iron is the heaviest element that fusion makes (steel is an alloy, not an element), so the key is right and unique. Laboratory fusion makes heavier elements, but none is a choice.
+- 119225, scibowl.com Submissions
+  - the question: The 1921 Nobel Prize in physics was awarded to Einstein for his discovery of: {W) General relativity; X) Quantum mechanics; Y) The uncertainty principle; Z) The photoelectric effect} ANSWER: Z) The photoelectric effect
+  - I had changed it to: The 1921 Nobel Prize in physics was awarded to Einstein for his explanation of: {W) General relativity; X) Quantum mechanics; Y) The uncertainty principle; Z) The photoelectric effect} ANSWER: Z) The photoelectric effect
+  - put back because: The Nobel citation itself says "for his discovery of the law of the photoelectric effect", so the original's wording echoes it, and only Z fits. The edit is a little more exact but no player would be misled.
+- 119238, scibowl.com Submissions
+  - the question: What is the force that holds ions of a molecule together in an ionic bond? {W) Electroionic attraction; X) Electronegative attraction; Y) Electrostatic attraction; Z) Electromagnetic attraction} ANSWER: Y) Electrostatic attraction
+  - I had changed it to: What is the force that holds ions together in an ionic bond? {W) Electroionic attraction; X) Electronegative attraction; Y) Electrostatic attraction; Z) Electromagnetic attraction} ANSWER: Y) Electrostatic attraction
+  - put back because: Ionic solids aren't molecules, but the loose word doesn't affect the answer: electrostatic attraction is the standard term in both versions. The edit isn't needed.
+- 120185, scibowl.com Submissions
+  - the question: One root of the quadratic x^2 + bx + c is 1+i. Find the ordered pair (b, c). ANSWER: (-2, 2) (also taken: b=-2, c=2)
+  - I had changed it to: One root of the quadratic x^2 + bx + c, where b and c are real, is 1+i. Find the ordered pair (b, c). ANSWER: (-2, 2) (also taken: b=-2, c=2)
+  - put back because: Conjugate root 1-i gives sum 2 and product 2. Strictly, complex b and c are not excluded, but real coefficients are the standing convention for such a question, and asking for the ordered pair implies it; no player would answer anything else.
+- 121036, scibowl.com Submissions
+  - the question: Which of the following constellations is visible during the summer in the Northern hemisphere? {W) Libra; X) Aquarius; Y) Orion; Z) Triangulum} ANSWER: W) Libra
+  - I had changed it to: Which of the following constellations is visible during the summer in the Northern hemisphere? {W) Libra; X) Taurus; Y) Orion; Z) Triangulum} ANSWER: W) Libra
+  - put back because: By the usual seasonal lists Libra is best seen about June, while Aquarius and Triangulum are autumn constellations (EarthSky, Space.com: Aquarius best in October) and Orion is winter. If "visible" were read loosely enough to admit Aquarius, Triangulum would also qualify, and the edit leaves it in.
+- 121519, scibowl.com Submissions
+  - the question: To two significant figures, the Precambrian period comprises of what percent of the geologic time scale? ANSWER: 88% (ACCEPT: 87%)
+  - I had changed it to: To two significant figures, the Precambrian comprises of what percent of the geologic time scale? ANSWER: 88% (ACCEPT: 87%)
+  - put back because: (4567-539)/4567 = 88.2%. "Period" can be read as an ordinary stretch of time, it misleads nobody, and the edit even leaves "comprises of", so it is not needed.
+- 122116, scibowl.com Submissions
+  - the question: The "bends" is short for what disease? ANSWER: Decompression sickness (ACCEPT: diver's disease) (also taken: caisson disease ~ DCS)
+  - I had changed it to: The "bends" is a nickname for what disease? ANSWER: Decompression sickness (ACCEPT: diver's disease) (also taken: caisson disease ~ DCS)
+  - put back because: "Short for" is loose since it is a nickname, but the question is plain and has one answer, so the edit is unneeded.
+
 ## Repaired
 
+- 96219, 2016 Question Exchange
+  - was: Name the compound that has a formula of C60. ANSWER: BUCKMINSTERFULLERENE (ACCEPT: BUCKYBALLS) (also taken: BUCKYBALL ~ FULLERENE)
+  - now: Name the molecule that has a formula of C60. ANSWER: BUCKMINSTERFULLERENE (ACCEPT: BUCKYBALLS) (also taken: BUCKYBALL ~ FULLERENE)
 - 1177, BASIS Peoria Rounds
   - was: What is the term for the incident angle at which no light is reflected? ANSWER: BREWSTER’S ANGLE (ACCEPT: polarizing angle)
   - now: What is the term for the incident angle at which no light of a particular polarization is reflected? ANSWER: BREWSTER’S ANGLE (ACCEPT: polarizing angle)
 - 1252, BASIS Peoria Rounds
   - was: Which of the following conditions will cause gases to deviate from ideal behavior? {W) High temperature; X) Low volume; Y) High pressure; Z) High molar mass} ANSWER: Y) High pressure
   - now: Which of the following conditions will cause gases to deviate from ideal behavior? {W) High temperature; X) High volume; Y) High pressure; Z) High molar mass} ANSWER: Y) High pressure
-- 4993, Cast 2021
-  - was: A car drives north at 6 m/s, and a truck drives west at 8 m/s. After how many seconds will they be 50 meters apart? ANSWER: 5
-  - now: Starting from the same point at the same time, a car drives north at 6 m/s, and a truck drives west at 8 m/s. After how many seconds will they be 50 meters apart? ANSWER: 5
-- 5184, Cast 2021
-  - was: On Mars, a ball is thrown downward with a velocity of 5 m/s from a 45 meter tall building. If another ball is thrown upward from the ground with a velocity of 10 m/s, and the acceleration due to gravity on Mars is 3.7 m/s^2, after how much time will the balls collide, in seconds? ANSWER: 3
-  - now: On Mars, a ball is thrown downward with a velocity of 5 m/s from a 45 meter tall building. If at the same time another ball is thrown upward from the ground with a velocity of 10 m/s, and the acceleration due to gravity on Mars is 3.7 m/s^2, after how much time will the balls collide, in seconds? ANSWER: 3
-- 6051, Dasoni Comp1
-  - was: Davidson MS B team members are studying the conduction of heat. Which of the following is not true of Fourier’s law of heat conduction? {W) The temperature gradient points opposite to the direction of heat flow; X) A cube made out of an anisotropic material can have different heat flows even when the gradient is held constant; Y) The heat kernel is a solution to Fourier’s law; Z) Resistance adds in reciprocal} ANSWER: Z) Resistance adds in reciprocal
-  - now: Davidson MS B team members are studying the conduction of heat. Which of the following is not true of Fourier’s law of heat conduction? {W) The temperature gradient points opposite to the direction of heat flow; X) A cube made out of an anisotropic material can have different heat flows even when the gradient is held constant; Y) The heat kernel is a solution to the heat equation; Z) Resistance adds in reciprocal} ANSWER: Z) Resistance adds in reciprocal
-- 8854, FE!M 2025
-  - was: Roshan is taking Advaith’s blood pressure and creates a plot of pulse pressure vs. cardiac output. Which of the following is the value of the slope of this graph? {W) Three times systolic blood pressure; X) Three times total peripheral resistance; Y) One third times systolic blood pressure; Z) One third times total peripheral resistance} ANSWER: X) Three times total peripheral resistance
-  - now: Roshan is taking Advaith’s blood pressure and creates a plot of pulse pressure vs. cardiac output at constant diastolic pressure. Which of the following is the value of the slope of this graph? {W) Three times systolic blood pressure; X) Three times total peripheral resistance; Y) One third times systolic blood pressure; Z) One third times total peripheral resistance} ANSWER: X) Three times total peripheral resistance
-- 9237, GWHS Rounds
-  - was: The phylum cycliophora contains only one species. What bizarre property does this species have that makes it unique? {W) It is born without a mouth; X) Females are born pregnant; Y) They have a lophosphere; Z) It will break its own bones to intimidate enemies} ANSWER: X) Females are born pregnant
-  - now: The phylum cycliophora contains very few species. What bizarre property do these species have that makes them unique? {W) It is born without a mouth; X) Females are born pregnant; Y) They have a lophosphere; Z) It will break its own bones to intimidate enemies} ANSWER: X) Females are born pregnant
-- 9244, GWHS Rounds
-  - was: What is the name of the solution that is typically added after the addition of the crystal violet dye in order to strengthen the bonds between the dye and the bacterial cell membrane? ANSWER: LUGOL’S IODINE (ACCEPT: AQUEOUS IODINE ~ STRONG IODINE) (also taken: gram's iodine ~ lugol's solution)
-  - now: What is the name of the solution that is typically added after the addition of the crystal violet dye in order to strengthen the bonds between the dye and the bacterial cell wall? ANSWER: LUGOL’S IODINE (ACCEPT: AQUEOUS IODINE ~ STRONG IODINE) (also taken: gram's iodine ~ lugol's solution)
-- 9369, GWHS Rounds
-  - was: Researchers in California are understanding how a community of microorganisms derived from sediment from ANAS are cleaning up groundwater contaminations. Which of the following chemicals are these microorganisms breaking down, which is a pervasive groundwater pollutant often used by industries as cleansers? {W) Potassium Chloride; X) Trichloroethane; Y) Dichloromethane; Z) Bromochloromethane} ANSWER: X) Trichloroethane
-  - now: Researchers in California are understanding how a community of microorganisms derived from sediment from ANAS are cleaning up groundwater contaminations. Which of the following chemicals are these microorganisms breaking down, which is a pervasive groundwater pollutant often used by industries as cleansers? {W) Potassium Chloride; X) Trichloroethene; Y) Dichloromethane; Z) Bromochloromethane} ANSWER: X) Trichloroethene
-- 9370, GWHS Rounds
-  - was: Which of the following is the name of the genus of the microorganism that was used in this research to break down the trichloroethane? {W) Bordetella; X) Dehalococcoides; Y) Staphylococcus; Z) Agrobacterium} ANSWER: X) Dehalococcoides
-  - now: Which of the following is the name of the genus of the microorganism that was used in this research to break down the trichloroethene? {W) Bordetella; X) Dehalococcoides; Y) Staphylococcus; Z) Agrobacterium} ANSWER: X) Dehalococcoides
-- 9841, ICSBT 2025
-  - was: Ryan is looking at a leaf cross-section under the microscope. He sees some elongated directly green cells under the waxy cuticle. What is the name for these cells? ANSWER: Palisade Mesophyll (also taken: palisade ~ palisade parenchyma ~ palisade layer)
-  - now: Ryan is looking at a leaf cross-section under the microscope. He sees some elongated green cells under the waxy cuticle. What is the name for these cells? ANSWER: Palisade Mesophyll (also taken: palisade ~ palisade parenchyma ~ palisade layer)
-- 10455, IGNIS 2022
-  - was: Scientists recently discovered Thlaspi caerulescens, a plant capable of hyperaccumulating cadmium that can be used to extract cadmium from the soil. This is an example of what general process in which organisms are used to remove pollutants from an environment? ANSWER: Bioremediation (ACCEPT: Phytoremediation)
-  - now: Scientists have studied Thlaspi caerulescens, a plant capable of hyperaccumulating cadmium that can be used to extract cadmium from the soil. This is an example of what general process in which organisms are used to remove pollutants from an environment? ANSWER: Bioremediation (ACCEPT: Phytoremediation)
-- 13050, MHS Rounds
-  - was: Which of the following statements about water is NOT correct? {W) The products of the water gas shift reaction include carbon dioxide and hydrogen gas.; X) Bond angles are around 109.5 degrees.; Y) Water is only a hydrogen bond acceptor.; Z) The triple point of water is used to determine the Kelvin scale.} ANSWER: Y) Water is only a hydrogen bond acceptor.
-  - now: Which of the following statements about water is NOT correct? {W) The products of the water gas shift reaction include carbon dioxide and hydrogen gas.; X) Bond angles are around 109.5 degrees.; Y) Water is only a hydrogen bond acceptor.; Z) The triple point of water was used until 2019 to define the Kelvin scale.} ANSWER: Y) Water is only a hydrogen bond acceptor.
-- 15314, MIT 2022
-  - was: Paracoumaryl alcohol is the monomer of what compound in the secondary cell wall of plants that provides compressive strength and stiffness? ANSWER: Lignin
-  - now: Paracoumaryl alcohol is a monomer of what compound in the secondary cell wall of plants that provides compressive strength and stiffness? ANSWER: Lignin
-- 16102, MIT 2023
-  - was: Scientists at the Chen Lab at MIT are studying African Swine Fever Virus genome in hopes of developing an mRNA vaccine for the disease. Because the genome is so short, they can do restriction fragment length polymorphism analysis of different strains of the virus. To visualize the DNA in this process, which of the following compounds are they likely using? {W) Coomassie Blue; X) Sodium Dodecyl Sulfate; Y) Ethidium Bromide; Z) Eosin} ANSWER: Y) Ethidium Bromide
-  - now: Scientists at the Chen Lab at MIT are studying African Swine Fever Virus genome in hopes of developing an mRNA vaccine for the disease. They can do restriction fragment length polymorphism analysis of different strains of the virus. To visualize the DNA in this process, which of the following compounds are they likely using? {W) Coomassie Blue; X) Sodium Dodecyl Sulfate; Y) Ethidium Bromide; Z) Eosin} ANSWER: Y) Ethidium Bromide
-- 18508, MOSFET 2
-  - was: Yunyi is buying pizza to share with his friends. To cut the pizza, he draws diameters of the circle, dividing the pizza into congruent slices. If each slice has a perimeter of 12 + pi inches, how many slices did Yunyi cut the pizza into? ANSWER: 12
-  - now: Yunyi is buying pizza to share with his friends. To cut the pizza, he draws diameters of the circle, whose radius is a whole number of inches, dividing the pizza into congruent slices. If each slice has a perimeter of 12 + pi inches, how many slices did Yunyi cut the pizza into? ANSWER: 12
-- 18647, MOSFET 2
-  - was: Owen is burning a gas sample containing hydrogen and oxygen gas. If the reaction goes to completion and the sample initially contained 6 grams of hydrogen, then to the nearest gram, what was the initial mass of the oxygen gas in the container? ANSWER: 48
-  - now: Owen is burning a gas sample containing hydrogen and oxygen gas. If the reaction goes to completion with neither gas left over and the sample initially contained 6 grams of hydrogen, then to the nearest gram, what was the initial mass of the oxygen gas in the container? ANSWER: 48
-- 19537, NESB
-  - was: The term “essential amino acids” refers to the {W) 20 amino acids the body needs; X) 12 amino acids the body manufactures; Y) 8 amino acids obtained only from the diet; Z) amino acids used to synthesize protein} ANSWER: Y) 8 amino acids obtained only from the diet
-  - now: The term “essential amino acids” refers to the {W) 20 amino acids the body needs; X) 12 amino acids the body manufactures; Y) 9 amino acids obtained only from the diet; Z) amino acids used to synthesize protein} ANSWER: Y) 9 amino acids obtained only from the diet
-- 19620, NESB
-  - was: What is the theoretical limit of the efficiency of a single-crystal single-junction cell in a photovoltaic system? {W) 9 percent; X) 29 percent; Y) 79 percent; Z) 99 percent} ANSWER: X) 29 percent
-  - now: What is the theoretical limit of the efficiency of a single-crystal silicon single-junction cell in a photovoltaic system? {W) 9 percent; X) 29 percent; Y) 79 percent; Z) 99 percent} ANSWER: X) 29 percent
-- 19833, NESB
-  - was: Rigel does not look as bright in the night sky as Sirius although it has greater {W) apparent magnitude.; X) parallax.; Y) absolute magnitude.; Z) black hole.} ANSWER: Y) absolute magnitude.
-  - now: Rigel does not look as bright in the night sky as Sirius although it has a brighter {W) apparent magnitude.; X) parallax.; Y) absolute magnitude.; Z) black hole.} ANSWER: Y) absolute magnitude.
-- 20457, NNHS Rounds 2020-21
-  - was: In a grassland ecosystem, primary producers absorb a total of 10,000 kilojoules of light energy and use 4,000 kilojoules of energy on cellular respiration. What is the net primary production of this ecosystem? ANSWER: 6000 KILOJOULES
-  - now: In a grassland ecosystem, primary producers fix a total of 10,000 kilojoules of light energy and use 4,000 kilojoules of energy on cellular respiration. What is the net primary production of this ecosystem? ANSWER: 6000 KILOJOULES
-- 21292, NSBA1
-  - was: What is the only type of moraine that lies perpendicular to the path of the glacier? ANSWER: TERMINAL MORAINE (ACCEPT: END)
-  - now: What is the type of moraine that marks a glacier’s farthest advance and lies perpendicular to the path of the glacier? ANSWER: TERMINAL MORAINE (ACCEPT: END)
-- 21967, NSBA2
-  - was: Which of the following algorithms is an example of an asymmetric-key encryption algorithm? {W) SHA256; X) Diffie-Hellman; Y) MD5; Z) AES} ANSWER: X) Diffie-Hellman
-  - now: Which of the following algorithms is an example of an asymmetric-key cryptographic algorithm? {W) SHA256; X) Diffie-Hellman; Y) MD5; Z) AES} ANSWER: X) Diffie-Hellman
-- 22123, NSBA2
-  - was: Which of the following elements would never be present in the spectrum of a type 1a supernova? {W) Hydrogen; X) Helium; Y) Oxygen; Z) Silicon} ANSWER: W) Hydrogen
-  - now: Which of the following elements would never be present in the spectrum of a type 1a supernova? {W) Hydrogen; X) Iron; Y) Oxygen; Z) Silicon} ANSWER: W) Hydrogen
-- 22814, NWI 2024
-  - was: The compound ozone is most potent in absorbing radiation from which of the following portions of the electromagnetic spectrum? {W) UV-B; X) UV-A; Y) Gamma; Z) Infrared} ANSWER: W) UV-B
-  - now: The gas ozone is most potent in absorbing radiation from which of the following portions of the electromagnetic spectrum? {W) UV-B; X) UV-A; Y) Gamma; Z) Infrared} ANSWER: W) UV-B
-- 24686, Random Stuff
-  - was: A sled has a mass of 5 kg. Someone pulls the sled at a constant 20 m/s for 5 seconds. How much work has the person done on the sled over these 5 seconds? {W) 500; X) 100; Y) 25; Z) 0} ANSWER: Z) 0
-  - now: A sled on frictionless level ground has a mass of 5 kg. Someone pulls the sled at a constant 20 m/s for 5 seconds. How much work has the person done on the sled over these 5 seconds? {W) 500; X) 100; Y) 25; Z) 0} ANSWER: Z) 0
-- 33363, Mosfet1
-  - was: If a photon has a high enough energy, it may spontaneously convert to an electron and a positron. What is the name of this process? ANSWER: PAIR PRODUCTION (also taken: pair creation ~ electron-positron pair production)
-  - now: If a photon has a high enough energy, it may convert near a nucleus into an electron and a positron. What is the name of this process? ANSWER: PAIR PRODUCTION (also taken: pair creation ~ electron-positron pair production)
-- 34354, Random
-  - was: Which of the following when added to water will create a solution with the lowest freezing point? {W) Ag2SO4, molar mass of 312 grams per mole; X) Glucose, molar mass of 180 grams per mole; Y) KI, molar mass of 166 grams per mole; Z) Sucrose, molar mass of 342 grams per mole} ANSWER: Y) KI, molar mass of 166 grams per mole
-  - now: Which of the following when an equal mass of each is added to water will create a solution with the lowest freezing point? {W) Ag2SO4, molar mass of 312 grams per mole; X) Glucose, molar mass of 180 grams per mole; Y) KI, molar mass of 166 grams per mole; Z) Sucrose, molar mass of 342 grams per mole} ANSWER: Y) KI, molar mass of 166 grams per mole
-- 40950, Dvhs 2025
-  - was: Which of the following periods contained living dinosaurs? {W) Pennsylvanian; X) Mississippian; Y) Triassic; Z) Paleogene} ANSWER: Y) Triassic
-  - now: Which of the following periods contained living non-avian dinosaurs? {W) Pennsylvanian; X) Mississippian; Y) Triassic; Z) Paleogene} ANSWER: Y) Triassic
-- 44013, NCB 2026
-  - was: Which of the following types of radiation has the greatest penetrating power? {W) Alpha; X) Beta; Y) Gamma; Z) Neutron} ANSWER: Y) Gamma
-  - now: Which of the following types of radiation has the greatest penetrating power? {W) Alpha; X) Beta; Y) Gamma; Z) Positron} ANSWER: Y) Gamma
-- 45406, TJSBT 2025
-  - was: Which of the following is true regarding the differences between sleet and freezing rain? {W) Sleet tends to crystallize into a spherical shape, while freezing rain remains an amorphous liquid during precipitation; X) Sleet tends to fall at an occluded front, while freezing rain tends to fall at the head of a cold front; Y) Sleet is partially melted snow that refreezes before reaching the ground, while freezing rain is partially melted snow that refreezes upon touching the ground; Z) Sleet is partially melted hail, while freezing rain is partially frozen rain} ANSWER: Y) Sleet is partially melted snow that refreezes before reaching the ground, while freezing rain is partially melted snow that refreezes upon touching the ground
-  - now: Which of the following is true regarding the differences between sleet and freezing rain? {W) Sleet tends to crystallize into a spherical shape, while freezing rain remains an amorphous liquid during precipitation; X) Sleet tends to fall at an occluded front, while freezing rain tends to fall at the head of a cold front; Y) Sleet is partially melted snow that refreezes before reaching the ground, while freezing rain is completely melted snow that freezes upon touching the ground; Z) Sleet is partially melted hail, while freezing rain is partially frozen rain} ANSWER: Y) Sleet is partially melted snow that refreezes before reaching the ground, while freezing rain is completely melted snow that freezes upon touching the ground
-- 45806, CLASH 2026 HS
-  - was: In Akshayland, there are 4 alleles for a certain trait. Allele A has frequency 0.1, Allele B has frequency 0.2, and Allele C has frequency 0.3. What percentage of Akshaylanders are heterozygous for this trait? ANSWER: 70
-  - now: In Akshayland, there are 4 alleles for a certain trait. Allele A has frequency 0.1, Allele B has frequency 0.2, and Allele C has frequency 0.3. Assuming Hardy-Weinberg equilibrium, what percentage of Akshaylanders are heterozygous for this trait? ANSWER: 70
-- 46319, CLASH 2026 HS
-  - was: Stars are round because radiation pressure balances gravity, allowing them to maintain shape, achieving what astrophysical state? ANSWER: Hydrostatic equilibrium (also taken: hydrostatic balance ~ GRAVITATIONAL EQUILIBRIUM)
-  - now: Stars are round because outward pressure balances gravity, allowing them to maintain shape, achieving what astrophysical state? ANSWER: Hydrostatic equilibrium (also taken: hydrostatic balance ~ GRAVITATIONAL EQUILIBRIUM)
-- 46598, CLASH 2026 MS
-  - was: Order the following 3 fusion shells of the interior of a fully evolved star by increasing depth: 1) Iron 2) Hydrogen 3) Helium ANSWER: 2, 3, 1
-  - now: Order the following 3 layers of the interior of a fully evolved star by increasing depth: 1) Iron 2) Hydrogen 3) Helium ANSWER: 2, 3, 1
-- 47256, Bash 2025
-  - was: Rohan launches a ball at a 30-degree angle to the horizontal across flat ground. Edwin launches another ball at the same velocity but at a different angle such that it travels the same horizontal distance as Rohan’s ball. In degrees, at what angle to the horizontal was Edwin’s ball launched? {W) 15; X) 45; Y) 60; Z) 75} ANSWER: Y) 60
-  - now: Rohan launches a ball at a 30-degree angle to the horizontal across flat ground. Edwin launches another ball at the same speed but at a different angle such that it travels the same horizontal distance as Rohan’s ball. In degrees, at what angle to the horizontal was Edwin’s ball launched? {W) 15; X) 45; Y) 60; Z) 75} ANSWER: Y) 60
-- 47354, Bash 2025
-  - was: Rohan is baking yellowcake for Ritwik's birthday, not realizing that yellowcake is a byproduct of uranium processing. Given this, which of the following ores does his yellowcake recipe most likely call for? {W) Wolframite; X) Cassiterite; Y) Pitchblende; Z) Sphalerite} ANSWER: Y) Pitchblende
-  - now: Rohan is baking yellowcake for Ritwik's birthday, not realizing that yellowcake is a product of uranium processing. Given this, which of the following ores does his yellowcake recipe most likely call for? {W) Wolframite; X) Cassiterite; Y) Pitchblende; Z) Sphalerite} ANSWER: Y) Pitchblende
-- 48800, CSUB
-  - was: The Andromeda Galaxy is which of the following types of galaxies: {W) elliptical; X) irregular; Y) spiral; Z) barred spiral} ANSWER: Y) spiral
-  - now: The Andromeda Galaxy is which of the following types of galaxies: {W) elliptical; X) irregular; Y) spiral; Z) lenticular} ANSWER: Y) spiral
-- 49378, CSUB
-  - was: Which of the following do many astronomers consider as the best candidates for dark matter: {W) intergalactic quasars; X) dwarf stars and baryons; Y) undetected galaxies; Z) cosmic background radiation} ANSWER: X) dwarf stars and baryons
-  - now: Which of the following do many astronomers consider as the best candidates for baryonic dark matter: {W) intergalactic quasars; X) dwarf stars and baryons; Y) undetected galaxies; Z) cosmic background radiation} ANSWER: X) dwarf stars and baryons
-- 49652, CSUB
-  - was: All of the planets rotate in the same direction as they orbit except {W) Mercury; X) Venus; Y) Earth; Z) Mars} ANSWER: X) Venus
-  - now: All of these planets rotate in the same direction as they orbit except {W) Mercury; X) Venus; Y) Earth; Z) Mars} ANSWER: X) Venus
-- 49823, CSUB
-  - was: In the US, an intense tropical depression is called a hurricane. What is the name for strong tropical depression in the Indian Oceans? ANSWER: CYCLONES (also taken: tropical cyclone)
-  - now: In the US, an intense tropical low-pressure system is called a hurricane. What is the name for such a strong tropical system in the Indian Ocean? ANSWER: CYCLONES (also taken: tropical cyclone)
-- 49843, CSUB
-  - was: Named after a 19th century British scientist, what are the jerky movements of molecules resulting from random thermal motion? ANSWER: BROWNIAN MOTION (also taken: brownian movement)
-  - now: Named after a 19th century British scientist, what are the jerky movements of small suspended particles resulting from random thermal motion? ANSWER: BROWNIAN MOTION (also taken: brownian movement)
-- 50224, CSUB
-  - was: Which moon is closer in size to its planet than any other moon in the Solar System? {W) Miranda; X) Charon; Y) Triton; Z) Nereid} ANSWER: X) Charon
-  - now: Which moon is closer in size to the body it orbits than any other moon in the Solar System? {W) Miranda; X) Charon; Y) Triton; Z) Nereid} ANSWER: X) Charon
-- 50399, CSUB
-  - was: Named after a 19th century British scientist, what are the jerky movements of molecules resulting from random thermal motion? ANSWER: BROWNIAN MOTION (also taken: brownian movement)
-  - now: Named after a 19th century British scientist, what are the jerky movements of small suspended particles resulting from random thermal motion? ANSWER: BROWNIAN MOTION (also taken: brownian movement)
+- 53342, Bay Ultimate MS Scibowl
+  - was: In Newtons, how much force is required to accelerate a 5 kilogram block from rest to 10 meters per second squared? ANSWER: 50
+  - now: In Newtons, how much force is required to accelerate a 5 kilogram block from rest at 10 meters per second squared? ANSWER: 50
 - 50621, Berkeley 2023
   - was: In a plant population, orange flowers are dominant to white flowers. In a population of 100 flowers, 25% show the recessive phenotype. How many flowers are homozygous dominant? ANSWER: 25
   - now: In a plant population, orange flowers are dominant to white flowers. In a population of 100 flowers in Hardy-Weinberg equilibrium, 25% show the recessive phenotype. How many flowers are homozygous dominant? ANSWER: 25
-- 50702, Berkeley 2023
-  - was: Scientists in the Keasling Lab at UC Berkeley are trying to find nontraditional host cells to use for creating polymers. One key technique used is gel electrophoresis. If a DNA sample is loaded with a chemical that can possibly make cuts at any of three different spots, what number of bands would be observed? ANSWER: TEN
-  - now: Scientists in the Keasling Lab at UC Berkeley are trying to find nontraditional host cells to use for creating polymers. One key technique used is gel electrophoresis. If a linear DNA sample is loaded with a chemical that can possibly make cuts at any of three different spots, what number of bands would be observed? ANSWER: TEN
-- 51390, ESBOT 1
-  - was: Equal volumes of the following chemicals are mixed. Which of the following mixtures is most likely to separate into layers? {W) Methanol and ethanol; X) Benzene and toluene; Y) Hexane and pentane; Z) Carbon Tetrachloride and methanol} ANSWER: Z) Carbon Tetrachloride and methanol
-  - now: Equal volumes of the following chemicals are mixed. Which of the following mixtures is most likely to separate into layers? {W) Methanol and ethanol; X) Benzene and toluene; Y) Hexane and pentane; Z) Carbon Tetrachloride and water} ANSWER: Z) Carbon Tetrachloride and water
-- 51727, BASED 2025
-  - was: Turns out, the Mariana Trench is so deep that the effect of water being compressible has a measurable effect on the pressure at the bottom, increasing exponentially, instead of linearly, with depth. Which of the following percentages is closest to the percent difference between the pressure calculated at the bottom when water is assumed to be incompressible versus compressible? {W) 3%; X) 30%; Y) 300%; Z) 3000%} ANSWER: W) 3%
-  - now: Turns out, the Mariana Trench is so deep that the effect of water being compressible has a measurable effect on the pressure at the bottom, increasing faster than linearly with depth. Which of the following percentages is closest to the percent difference between the pressure calculated at the bottom when water is assumed to be incompressible versus compressible? {W) 3%; X) 30%; Y) 300%; Z) 3000%} ANSWER: W) 3%
 - 52841, Brooklyn Tech Invitational
   - was: Which of the following statements is NOT true? {W) Any foreign substance added to water will cause a freezing point drop; X) Methane has a higher boiling point than ethane; Y) Freezing point depression is a colligative property; Z) A nonvolatile solute raises the boiling point of a solvent} ANSWER: X) Methane has a higher boiling point than ethane
   - now: Which of the following statements is NOT true? {W) Any solute dissolved in water will cause a freezing point drop; X) Methane has a higher boiling point than ethane; Y) Freezing point depression is a colligative property; Z) A nonvolatile solute raises the boiling point of a solvent} ANSWER: X) Methane has a higher boiling point than ethane
 - 52871, Brooklyn Tech Invitational
   - was: A hollow pipe that is closed at both ends has a fundamental frequency of 200 hertz. In meters, what is the length of the pipe? ANSWER: 0.85 meters
   - now: A hollow pipe that is closed at both ends has a fundamental frequency of 200 hertz when the speed of sound is 340 meters per second. In meters, what is the length of the pipe? ANSWER: 0.85 meters
-- 53342, Bay Ultimate MS Scibowl
-  - was: In Newtons, how much force is required to accelerate a 5 kilogram block from rest to 10 meters per second squared? ANSWER: 50
-  - now: In Newtons, how much force is required to accelerate a 5 kilogram block from rest at 10 meters per second squared? ANSWER: 50
+- 45806, CLASH 2026 HS
+  - was: In Akshayland, there are 4 alleles for a certain trait. Allele A has frequency 0.1, Allele B has frequency 0.2, and Allele C has frequency 0.3. What percentage of Akshaylanders are heterozygous for this trait? ANSWER: 70
+  - now: In Akshayland, there are 4 alleles for a certain trait. Allele A has frequency 0.1, Allele B has frequency 0.2, and Allele C has frequency 0.3. Assuming Hardy-Weinberg equilibrium, what percentage of Akshaylanders are heterozygous for this trait? ANSWER: 70
+- 48800, CSUB
+  - was: The Andromeda Galaxy is which of the following types of galaxies: {W) elliptical; X) irregular; Y) spiral; Z) barred spiral} ANSWER: Y) spiral
+  - now: The Andromeda Galaxy is which of the following types of galaxies: {W) elliptical; X) irregular; Y) spiral; Z) lenticular} ANSWER: Y) spiral
 - 55087, Dasoni Standard1
   - was: Davidson HS A Team members are studying languages that don’t have a base 10 number system. In ancient Mesoamerica, the Mayans used a base 20 system with a combination of three kinds of symbols to represent each digit. A dot meant one, a line meant five, and a shell served as zero. How many shells, dots, and lines, respectively, are contained in the Mayan representation of the base ten number 378? ANSWER: ZERO, SIX, SIX (also taken: 0 shells, 6 dots, 6 lines)
   - now: Davidson HS A Team members are studying languages that don’t have a base 10 number system. In ancient Mesoamerica, the Mayans used a base 20 system with a combination of three kinds of symbols to represent each digit. A dot meant one, a line meant five, and a shell served as zero. How many shells, dots, and lines, respectively, are contained in the Mayan representation of the base ten number 378? ANSWER: ZERO, SIX, SIX (also taken: 0 shells, 6 dots, 6 lines) (DO NOT ACCEPT: 6, 6, 0 ~ six, six, zero ~ 6, 0, 6 ~ six, zero, six)
-- 55785, Lexington HS 2020-21
-  - was: What quantity is defined as the cross product of the force applied and the position vector? ANSWER: Torque (also taken: moment of force ~ moment)
-  - now: What quantity is defined as the cross product of the position vector and the force applied? ANSWER: Torque (also taken: moment of force ~ moment)
-- 55826, Lexington HS 2020-21
-  - was: What type of MO orbital is formed between two d orbitals? ANSWER: Delta (also taken: delta orbital)
-  - now: What type of MO orbital can form between two d orbitals but not between two p orbitals? ANSWER: Delta (also taken: delta orbital)
-- 55829, Lexington HS 2020-21
-  - was: What is the cross product of the linear momentum and the position vector? ANSWER: ANGULAR MOMENTUM (also taken: ROTATIONAL MOMENTUM ~ MOMENT OF MOMENTUM)
-  - now: What is the cross product of the position vector and the linear momentum? ANSWER: ANGULAR MOMENTUM (also taken: ROTATIONAL MOMENTUM ~ MOMENT OF MOMENTUM)
-- 56273, NSB Regs
-  - was: If the intensity of a sound is 10,000 times as loud as another sound, by how many decibels do the two sounds differ? ANSWER: 40
-  - now: If the intensity of a sound is 10,000 times that of another sound, by how many decibels do the two sounds differ? ANSWER: 40
-- 57351, NSB Regs
-  - was: Which of the following elements is a main component of fuels because its oxidation releases a large amount of thermal energy? {W) Sulfur; X) Nitrogen; Y) Carbon; Z) Hydrogen} ANSWER: Y) Carbon
-  - now: Which of the following elements is a main component of fuels because its oxidation releases a large amount of thermal energy? {W) Sulfur; X) Nitrogen; Y) Carbon; Z) Helium} ANSWER: Y) Carbon
-- 60075, NSB Regs
-  - was: In which of the following ways would oxygen’s electrons fill the 2p subshells? {W) 1 pair, 2 unpaired; X) 1 pair, 1 unpaired; Y) 2 pairs; Z) 3 pairs} ANSWER: W) 1 pair, 2 unpaired
-  - now: In which of the following ways would oxygen’s electrons fill the 2p orbitals? {W) 1 pair, 2 unpaired; X) 1 pair, 1 unpaired; Y) 2 pairs; Z) 3 pairs} ANSWER: W) 1 pair, 2 unpaired
-- 63650, NSB Regs
-  - was: p53 is a protein associated with which of the following processes? {W) Cell cycle; X) Transcription; Y) Electron transport chain; Z) Heme synthesis} ANSWER: W) Cell cycle
-  - now: p53 is a protein associated with which of the following processes? {W) Cell cycle; X) Photosynthesis; Y) Electron transport chain; Z) Heme synthesis} ANSWER: W) Cell cycle
-- 65727, NSB Regs
-  - was: How many different human aminoacyl-tRNA synthetases are there to charge the 45 different tRNA molecules? ANSWER: TWENTY (also taken: 20 db ~ 20 decibels)
-  - now: How many different human aminoacyl-tRNA synthetases are there to charge the 45 different tRNA molecules? ANSWER: TWENTY (also taken: 20)
-- 65941, NSB Regs
-  - was: To the nearest gram per mole, what is the molar mass of bauxite? ANSWER: 138
-  - now: To the nearest gram per mole, what is the molar mass of bauxite, taking its formula as Al2O3*2H2O? ANSWER: 138
-- 67088, NSB Regs
-  - was: Astronaut A is in a circular orbit with an altitude of one Earth radius above the surface of Earth, while Astronaut B is in orbit with an altitude of two Earth radii above the surface of Earth. What is the ratio of the gravitational force from Earth on Astronaut A to that on Astronaut B? ANSWER: 9/4 (ACCEPT: 9 TO 4 ~ 2.25 ~ 2 1/4)
-  - now: Astronaut A, who has the same mass as Astronaut B, is in a circular orbit with an altitude of one Earth radius above the surface of Earth, while Astronaut B is in orbit with an altitude of two Earth radii above the surface of Earth. What is the ratio of the gravitational force from Earth on Astronaut A to that on Astronaut B? ANSWER: 9/4 (ACCEPT: 9 TO 4 ~ 2.25 ~ 2 1/4)
-- 68224, 2026 Texas Science Bowl Invitational
-  - was: Which of the following plant hormones is NOT correctly matched to its function? {W) Strigolactones – attraction of mycorrhizal fungi to the roots; X) Brassinosteroids – promote leaf abscission; Y) Ethylene – induces the triple response; Z) Methylsalicylic acid – induces immune response in the un-infected parts of the plant} ANSWER: X) Brassinosteroids – promote leaf abscission
-  - now: Which of the following plant hormones is NOT correctly matched to its function? {W) Strigolactones – attraction of mycorrhizal fungi to the roots; X) Brassinosteroids – promote leaf abscission; Y) Ethylene – induces the triple response; Z) Methyl salicylate – induces immune response in the un-infected parts of the plant} ANSWER: X) Brassinosteroids – promote leaf abscission
-- 69797, Mosfet1
-  - was: Researchers at the Pierre Auger Observatory at the University of Chicago are studying high energy particles that shower down on Earth. What is the name of these high energy particles that travel near the speed of light and are often composed of protons and atomic nuclei? ANSWER: COSMIC RAYS (also taken: cosmic radiation)
-  - now: Researchers at the University of Chicago working with the Pierre Auger Observatory are studying high energy particles that shower down on Earth. What is the name of these high energy particles that travel near the speed of light and are often composed of protons and atomic nuclei? ANSWER: COSMIC RAYS (also taken: cosmic radiation)
+- 40950, Dvhs 2025
+  - was: Which of the following periods contained living dinosaurs? {W) Pennsylvanian; X) Mississippian; Y) Triassic; Z) Paleogene} ANSWER: Y) Triassic
+  - now: Which of the following periods contained living non-avian dinosaurs? {W) Pennsylvanian; X) Mississippian; Y) Triassic; Z) Paleogene} ANSWER: Y) Triassic
+- 51390, ESBOT 1
+  - was: Equal volumes of the following chemicals are mixed. Which of the following mixtures is most likely to separate into layers? {W) Methanol and ethanol; X) Benzene and toluene; Y) Hexane and pentane; Z) Carbon Tetrachloride and methanol} ANSWER: Z) Carbon Tetrachloride and methanol
+  - now: Equal volumes of the following chemicals are mixed. Which of the following mixtures is most likely to separate into layers? {W) Methanol and ethanol; X) Benzene and toluene; Y) Hexane and pentane; Z) Carbon Tetrachloride and water} ANSWER: Z) Carbon Tetrachloride and water
+- 9237, GWHS Rounds
+  - was: The phylum cycliophora contains only one species. What bizarre property does this species have that makes it unique? {W) It is born without a mouth; X) Females are born pregnant; Y) They have a lophosphere; Z) It will break its own bones to intimidate enemies} ANSWER: X) Females are born pregnant
+  - now: The phylum cycliophora contains very few species. What bizarre property do these species have that makes them unique? {W) It is born without a mouth; X) Females are born pregnant; Y) They have a lophosphere; Z) It will break its own bones to intimidate enemies} ANSWER: X) Females are born pregnant
+- 9369, GWHS Rounds
+  - was: Researchers in California are understanding how a community of microorganisms derived from sediment from ANAS are cleaning up groundwater contaminations. Which of the following chemicals are these microorganisms breaking down, which is a pervasive groundwater pollutant often used by industries as cleansers? {W) Potassium Chloride; X) Trichloroethane; Y) Dichloromethane; Z) Bromochloromethane} ANSWER: X) Trichloroethane
+  - now: Researchers in California are understanding how a community of microorganisms derived from sediment from ANAS are cleaning up groundwater contaminations. Which of the following chemicals are these microorganisms breaking down, which is a pervasive groundwater pollutant often used by industries as cleansers? {W) Potassium Chloride; X) Trichloroethene; Y) Dichloromethane; Z) Bromochloromethane} ANSWER: X) Trichloroethene
+- 9841, ICSBT 2025
+  - was: Ryan is looking at a leaf cross-section under the microscope. He sees some elongated directly green cells under the waxy cuticle. What is the name for these cells? ANSWER: Palisade Mesophyll (also taken: palisade ~ palisade parenchyma ~ palisade layer)
+  - now: Ryan is looking at a leaf cross-section under the microscope. He sees some elongated green cells under the waxy cuticle. What is the name for these cells? ANSWER: Palisade Mesophyll (also taken: palisade ~ palisade parenchyma ~ palisade layer)
 - 70662, IGNIS 2022
   - was: The graph of the function y = 2x^2 + y^2 + 4x − 5y − 5 is an example of what conic section? {W) Circle; X) Ellipse; Y) Parabola; Z) Hyperbola} ANSWER: X) Ellipse
   - now: The graph of the equation y = 2x^2 + y^2 + 4x − 5y − 5 is an example of what conic section? {W) Circle; X) Ellipse; Y) Parabola; Z) Hyperbola} ANSWER: X) Ellipse
-- 74071, MOOSE 2021
-  - was: In meters per second squared, the position as a function of time of a block undergoing simple harmonic motion is represented by the function x(t) = A cos(ωt), where A is the maximum displacement of the block from the equilibrium point. The block was initially displaced 6 meters ahead of its equilibrium point and it returned to this position after three seconds. What is the acceleration of the block at t = 9? ANSWER: -8π^2/3
-  - now: The position as a function of time of a block undergoing simple harmonic motion is represented by the function x(t) = A cos(ωt), where A is the maximum displacement of the block from the equilibrium point. The block was initially displaced 6 meters ahead of its equilibrium point and it returned to this position after three seconds. In meters per second squared, what is the acceleration of the block at t = 9? ANSWER: -8π^2/3
-- 76401, NSB MS Regs
-  - was: What is the mass, in grams, of a bag of beans that weighs 90 newtons if the force of gravity is assumed to be 10 meters per second squared? ANSWER: 9,000
-  - now: What is the mass, in grams, of a bag of beans that weighs 90 newtons if the acceleration due to gravity is assumed to be 10 meters per second squared? ANSWER: 9,000
-- 78090, NSB MS Regs
-  - was: Which of the following countries is most likely to experience droughts during an El Niño event? {W) Peru; X) India; Y) Kenya; Z) South Africa} ANSWER: Z) South Africa
-  - now: Which of the following countries is most likely to experience droughts during an El Niño event? {W) Peru; X) Ecuador; Y) Kenya; Z) South Africa} ANSWER: Z) South Africa
-- 83006, NSB MS Regs
-  - was: A geneticist has stained the chromosomes of a normal adult human cell to create a karyotype. How many autosomal chromosomes does she see? ANSWER: 44 (also taken: 22 pairs)
-  - now: A geneticist has stained the chromosomes of a normal adult human cell to create a karyotype. How many autosomal chromosomes does she see? ANSWER: 44 (also taken: 22 pairs) (DO NOT ACCEPT: 22)
-- 87177, ICSBT 3
-  - was: The Equipartition Theorem states that every energetical mode contributes what factor of the Ideal Gas Constant R to Total Internal Energy? ANSWER: 1/2 (also taken: 1/2 R)
-  - now: The Equipartition Theorem states that every quadratic degree of freedom contributes what factor of the Ideal Gas Constant R to Total Internal Energy? ANSWER: 1/2 (also taken: 1/2 R)
-- 87868, National Chemistry Bowl Fall 2026
-  - was: Which of the following acids has a different proticity than the rest? {W) Pyrophosphoric Acid; X) Citric Acid; Y) Phosphoric Acid; Z) Boric Acid} ANSWER: W) Pyrophosphoric Acid
-  - now: Which of the following acids has a different proticity than the rest? {W) Pyrophosphoric Acid; X) Citric Acid; Y) Phosphoric Acid; Z) Arsenic Acid} ANSWER: W) Pyrophosphoric Acid
-- 93058, Science Bowl Subject Sets 1991–93
-  - was: If two different gases have the same volume, temperature, and pressure and behave like ideal gases, they will also be identical in which one of the following ways? {W) average molecular velocity; X) total mass; Y) total molecular kinetic energy; Z) average momentum per molecule} ANSWER: Y) total molecular kinetic energy
-  - now: If two different gases have the same volume, temperature, and pressure and behave like ideal gases, they will also be identical in which one of the following ways? {W) average molecular velocity; X) total mass; Y) total molecular kinetic energy; Z) average magnitude of momentum per molecule} ANSWER: Y) total molecular kinetic energy
-- 94898, ScibowlDB HW
-  - was: The LIGO uses many interferometers in an attempt to detect what astronomic phenomena? ANSWER: GRAVITATIONAL WAVES (also taken: gravitational radiation)
-  - now: The LIGO uses large interferometers in an attempt to detect what astronomic phenomena? ANSWER: GRAVITATIONAL WAVES (also taken: gravitational radiation)
-- 96219, 2016 Question Exchange
-  - was: Name the compound that has a formula of C60. ANSWER: BUCKMINSTERFULLERENE (ACCEPT: BUCKYBALLS) (also taken: BUCKYBALL ~ FULLERENE)
-  - now: Name the molecule that has a formula of C60. ANSWER: BUCKMINSTERFULLERENE (ACCEPT: BUCKYBALLS) (also taken: BUCKYBALL ~ FULLERENE)
-- 96916, LOST 3 HS
-  - was: Unlike classical Boltzmann entropy, quantum Von Neumann entropy uses the density matrix to describe the statistical state of the quantized system. The Von Neumann entropy is defined as the negative trace of the density matrix times the natural log of the density matrix. This implies that the Von Neumann entropy is only dependent on what quantities, represented in the elements of the main diagonal of the density matrix, and equal to one when summed together? ANSWER: PROBABILITIES (ACCEPT: POPULATIONS) (also taken: state probabilities)
-  - now: Unlike classical Boltzmann entropy, quantum Von Neumann entropy uses the density matrix to describe the statistical state of the quantized system. The Von Neumann entropy is defined as the negative trace of the density matrix times the natural log of the density matrix. This implies that the Von Neumann entropy is only dependent on what quantities, represented in the elements of the main diagonal of the diagonalized density matrix, and equal to one when summed together? ANSWER: PROBABILITIES (ACCEPT: POPULATIONS) (also taken: state probabilities)
+- 55388, ISBL 2024
+  - was: At 1 atmosphere, what must the temperature be for the enthalpy of formation of molecular oxygen (O2) to be zero Joules? {W) 37 °C; X) 25 °C; Y) 0 °C; Z) 0 K} ANSWER: X) 25 °C
+  - now: Standard enthalpies of formation, such as the zero value for molecular oxygen (O2), are usually tabulated at 1 atmosphere and what temperature? {W) 37 °C; X) 25 °C; Y) 0 °C; Z) 0 K} ANSWER: X) 25 °C
+- 55826, Lexington HS 2020-21
+  - was: What type of MO orbital is formed between two d orbitals? ANSWER: Delta (also taken: delta orbital)
+  - now: What type of MO orbital can form between two d orbitals but not between two p orbitals? ANSWER: Delta (also taken: delta orbital)
+- 122999, MIT 2026
+  - was: Researchers in MIT’s Xtreme Transistor Group are investigating new fabrication methods to improve the energy efficiency of transistors, such as MOSFETs. Which of the following statements is true regarding MOSFETs? {W) In saturation mode, the depletion region experiences the pinch-off effect; X) MOSFETs are not commonly used in digital integrated circuits; Y) The current at the gate is often greater in magnitude than the current from source to drain; Z) Electrons always flow from source to drain} ANSWER: W) In saturation mode, the depletion region experiences the pinch-off effect
+  - now: Researchers in MIT’s Xtreme Transistor Group are investigating new fabrication methods to improve the energy efficiency of transistors, such as MOSFETs. Which of the following statements is true regarding MOSFETs? {W) In saturation mode, the channel experiences the pinch-off effect; X) MOSFETs are not commonly used in digital integrated circuits; Y) The current at the gate is often greater in magnitude than the current from source to drain; Z) Electrons always flow from source to drain} ANSWER: W) In saturation mode, the channel experiences the pinch-off effect
+- 18647, MOSFET 2
+  - was: Owen is burning a gas sample containing hydrogen and oxygen gas. If the reaction goes to completion and the sample initially contained 6 grams of hydrogen, then to the nearest gram, what was the initial mass of the oxygen gas in the container? ANSWER: 48
+  - now: Owen is burning a gas sample containing hydrogen and oxygen gas. If the reaction goes to completion with neither gas left over and the sample initially contained 6 grams of hydrogen, then to the nearest gram, what was the initial mass of the oxygen gas in the container? ANSWER: 48
 - 100727, Mira Loma Question Database
   - was: How many chromosomes do human somatic cells have? ANSWER: 46 (also taken: forty-six ~ 23 pairs)
   - now: How many chromosomes do human somatic cells have? ANSWER: 46 (also taken: forty-six ~ 23 pairs) (DO NOT ACCEPT: 23)
 - 101141, Mira Loma Question Database
   - was: Identify the class of colloid that the following three examples belong to. Muddy Water Styrofoam Mayonnaise ANSWER: 1- Sol 2- foam 3- emulsion (ACCEPT: sol, foam, emulsion ~ sol foam emulsion)
   - now: Identify the class of colloid that the following three examples belong to. Muddy Water Styrofoam Mayonnaise ANSWER: 1- Sol 2- foam 3- emulsion (ACCEPT: sol, foam, emulsion ~ sol foam emulsion) (DO NOT ACCEPT: sol, emulsion, foam ~ foam, sol, emulsion ~ foam, emulsion, sol ~ emulsion, sol, foam ~ emulsion, foam, sol)
-- 101147, Mira Loma Question Database
-  - was: Which of the following 4 is or are not major advantages of algae based fuels over fossil fuels? 1) It is relatively harmless to the environment if spilled 2) It is a relatively cost efficient fuel source 3) The growth rate is extremely short 4) It can produce much more fuel per area of crop than other competing crops ANSWER: 2) It is a relatively cost efficient fuel source (also taken: 2) (DO NOT ACCEPT: 3)
-  - now: Which of the following 4 is or are not major advantages of algae based fuels over fossil fuels? 1) It is relatively harmless to the environment if spilled 2) It is a relatively cost efficient fuel source 3) The growth cycle is extremely short 4) It can produce much more fuel per area of crop than other competing crops ANSWER: 2) It is a relatively cost efficient fuel source (also taken: 2) (DO NOT ACCEPT: 3)
 - 101614, Mira Loma Question Database
   - was: What hormone, located on chromosome 7 in humans, is a 16 kDa protein hormone that plays a key role in regulating energy intake and energy expenditure? ANSWER: LEPTIN
   - now: What hormone, encoded on chromosome 7 in humans, is a 16 kDa protein hormone that plays a key role in regulating energy intake and energy expenditure? ANSWER: LEPTIN
-- 101845, Mira Loma Question Database
-  - was: Give the three layers of a blood vessel wall, from inside to outside. ANSWER: tunica intima, tunica media, and tunica adventitia (ACCEPT: intima, media, adventitia ~ tunica interna, tunica media, tunica externa ~ intima media adventitia) (DO NOT ACCEPT: tunica adventitia, tunica media, tunica intima)
-  - now: Give, in order from inside to outside, the three layers of a blood vessel wall. ANSWER: tunica intima, tunica media, and tunica adventitia (ACCEPT: intima, media, adventitia ~ tunica interna, tunica media, tunica externa ~ intima media adventitia) (DO NOT ACCEPT: tunica adventitia, tunica media, tunica intima ~ adventitia, media, intima)
 - 102254, Mira Loma Question Database
   - was: Which of the following amino acids are aromatic? {W) Proline; X) Tyrosine; Y) Histidine; Z) Asparagine} ANSWER: X) Tyrosine
   - now: Which of the following amino acids are aromatic? {W) Proline; X) Tyrosine; Y) Lysine; Z) Asparagine} ANSWER: X) Tyrosine
-- 102643, Mira Loma Question Database
-  - was: Which nuclear disaster is the second-largest in history and was initially caused by earthquake damage to boiling water reactors? ANSWER: FUKUSHIMA-DAIICHI DISASTER (also taken: Fukushima ~ Fukushima nuclear disaster)
-  - now: Which nuclear disaster is the second-largest in history and was initially caused by earthquake and tsunami damage to boiling water reactors? ANSWER: FUKUSHIMA-DAIICHI DISASTER (also taken: Fukushima ~ Fukushima nuclear disaster)
 - 102756, Mira Loma Question Database
   - was: Given two hypothetical nonmetals X and Y, answer the following two questions about the hypothetical polyatomic ion SX2Y^-2, where sulfur is the central atom and is single-bonded to one atom of X and one atom of Y, and double bonded to the other atom of X. I. What is the hybridization of sulfur?II. How many lone electron pairs do each atom of X and Y have? ANSWER: I: SP^3; II: SINGLE-BONDED X HAS 3, DOUBLE-BONDED X HAS 2, AND Y HAS 3
   - now: Given two hypothetical group 16 nonmetals X and Y, answer the following two questions about the hypothetical polyatomic ion SX2Y^-2, where sulfur is the central atom and is single-bonded to one atom of X and one atom of Y, and double bonded to the other atom of X. I. What is the hybridization of sulfur?II. How many lone electron pairs do each atom of X and Y have? ANSWER: I: SP^3; II: SINGLE-BONDED X HAS 3, DOUBLE-BONDED X HAS 2, AND Y HAS 3
-- 102853, Mira Loma Question Database
-  - was: The statement that the shortest distance between two points is a straight line is a... {W) Axiom; X) Postulate; Y) Property; Z) Theorem} ANSWER: X) Postulate
-  - now: The statement that the shortest distance between two points is a straight line is a... {W) Corollary; X) Postulate; Y) Property; Z) Theorem} ANSWER: X) Postulate
 - 103680, Mira Loma Question Database
   - was: Which of the following would not be found in the vascular cylinder of a young root? {W) Endodermis; X) Pericycle; Y) Cortex; Z) Xylem} ANSWER: Y) Cortex
   - now: Which of the following would not be found in the vascular cylinder of a young root? {W) Phloem; X) Pericycle; Y) Cortex; Z) Xylem} ANSWER: Y) Cortex
-- 103884, Mira Loma Question Database
-  - was: Sigma bonds do not differ from pi bonds in that sigma bonds... {W) Have the maximum electron density along the line-of-centers; X) Are cylindrically symmetrical about the line-of-centers; Y) Are only found when two hybrid orbitals overlap; Z) Can be found between any two bonded atoms} ANSWER: Y) Are only found when two hybrid orbitals overlap
-  - now: Which of the following is NOT true of sigma bonds? Sigma bonds... {W) Have the maximum electron density along the line-of-centers; X) Are cylindrically symmetrical about the line-of-centers; Y) Are only found when two hybrid orbitals overlap; Z) Can be found between any two bonded atoms} ANSWER: Y) Are only found when two hybrid orbitals overlap
-- 103991, Mira Loma Question Database
-  - was: What is the name of the acid that is found in bee and ant stings? ANSWER: Formic acid (ACCEPT: methanoic acid) (also taken: HCO2H ~ hcooh)
-  - now: What is the name of the acid that is found in ant stings? ANSWER: Formic acid (ACCEPT: methanoic acid) (also taken: HCO2H ~ hcooh)
 - 104194, Mira Loma Question Database
   - was: How many chromosomes does a normal human have? ANSWER: 46 (ACCEPT: 23 pairs)
   - now: How many chromosomes does a normal human have? ANSWER: 46 (ACCEPT: 23 pairs) (DO NOT ACCEPT: 23)
 - 104257, Mira Loma Question Database
   - was: How many chromosomes are found in human somatic cells? ANSWER: 46 (also taken: 23 pairs)
   - now: How many chromosomes are found in human somatic cells? ANSWER: 46 (also taken: 23 pairs) (DO NOT ACCEPT: 23)
-- 105204, Mira Loma Question Database
-  - was: His name is now the SI derived unit for radioactivity, after he won the 1903 Nobel Prize in Physics for his discovery of radiation. ANSWER: Henri Becquerel (ACCEPT: Becquerel ~ Antoine Henri Becquerel)
-  - now: His name is now the SI derived unit for radioactivity, after he won the 1903 Nobel Prize in Physics for his discovery of radioactivity. ANSWER: Henri Becquerel (ACCEPT: Becquerel ~ Antoine Henri Becquerel)
-- 105888, Mira Loma Question Database
-  - was: How many calories per gram do alcohols contain? ANSWER: 7
-  - now: How many kilocalories per gram do alcohols contain? ANSWER: 7
-- 106025, Mira Loma Question Database
-  - was: What is the name of the phenomenon where carbon dioxide combines with other compounds, creating a "shield" that lets the Sun's light enter Earth's atmosphere, but does not let the heat energy produced escape? ANSWER: The Greenhouse Effect
-  - now: What is the name of the phenomenon where carbon dioxide acts along with other gases, creating a "shield" that lets the Sun's light enter Earth's atmosphere, but does not let the heat energy produced escape? ANSWER: The Greenhouse Effect
 - 106370, Mira Loma Question Database
   - was: Which of the following scientists proposed that electrons orbit the nucleus in much the same way as the planets orbit the Sun? {W) Niels Bohr; X) Tycho Brahe; Y) Ernest Rutherford; Z) Robert Millikan} ANSWER: W) Niels Bohr
   - now: Which of the following scientists proposed that electrons orbit the nucleus in much the same way as the planets orbit the Sun? {W) Niels Bohr; X) Tycho Brahe; Y) J. J. Thomson; Z) Robert Millikan} ANSWER: W) Niels Bohr
@@ -1099,36 +1175,18 @@ Each question with its answer and set, then the doubt as the reader wrote it. No
 - 106636, Mira Loma Question Database
   - was: What type of electric motor works without the need for a commutator, by rotating along a fixed axis parallel to the external magnetic field produced by a permanent magnet? {W) brushless DC; X) reluctance; Y) unipolar; Z) homopolar} ANSWER: Z) homopolar
   - now: What type of electric motor works without the need for a commutator, by rotating along a fixed axis parallel to the external magnetic field produced by a permanent magnet? {W) brushless DC; X) reluctance; Y) stepper; Z) homopolar} ANSWER: Z) homopolar
-- 106752, Mira Loma Question Database
-  - was: When atoms are cooled to ultracold temperatures, they begin to behave as bosons, all inhabiting the same quantum state. In this state of matter, all the clustered atoms have the same velocity, blurred only by the Heisenberg uncertainty principle, and the atoms behave as superfluids. What is the name of this state of matter? ANSWER: BOSE-EINSTEIN CONDENSATE (also taken: bose-einstein condensation)
-  - now: When atoms that are bosons are cooled to ultracold temperatures, they begin to inhabit the same quantum state. In this state of matter, all the clustered atoms have the same velocity, blurred only by the Heisenberg uncertainty principle, and the atoms behave as superfluids. What is the name of this state of matter? ANSWER: BOSE-EINSTEIN CONDENSATE (also taken: bose-einstein condensation)
-- 106914, Mira Loma Question Database
-  - was: What is the term for an organic compound that has two hydroxyl groups? {W) dialcohol; X) ester; Y) phenol; Z) glycol} ANSWER: Z) glycol
-  - now: What is the term for an organic compound that has two hydroxyl groups? {W) aldehyde; X) ester; Y) phenol; Z) glycol} ANSWER: Z) glycol
-- 107606, Mira Loma Question Database
-  - was: Which of the following is not a characteristic shared by both mammals and extant birds? {W) Endothermy; X) Descent from reptiles; Y) A dorsal, hollow nerve cord; Z) Teeth specialized for diverse diets} ANSWER: Z) Teeth specialized for diverse diets
-  - now: Which of the following is not a characteristic shared by both mammals and extant birds? {W) Endothermy; X) Descent from amniotes; Y) A dorsal, hollow nerve cord; Z) Teeth specialized for diverse diets} ANSWER: Z) Teeth specialized for diverse diets
 - 107608, Mira Loma Question Database
   - was: A class of data in a histogram ranges from 0 to 10. In this case, the number 5 is known as the {W) class width; X) class mark; Y) class center; Z) class divider} ANSWER: X) class mark
   - now: A class of data in a histogram ranges from 0 to 10. In this case, the number 5 is known as the {W) class width; X) class mark; Y) class limit; Z) class divider} ANSWER: X) class mark
-- 111296, Mira Loma Question Database
-  - was: An element discovered in 1982 has been named meitnerium to honor Lise Meitner (1878-1968), the Austrian-Swedish physicist and mathematician. What is her most notable contribution to science. ANSWER: Nuclear fission (ACCEPT: Discovered protactinium ~ discovered nuclear fission ~ co-discovered nuclear fission) (also taken: fission)
-  - now: An element discovered in 1982 has been named meitnerium to honor Lise Meitner (1878-1968), the Austrian-Swedish physicist. What is her most notable contribution to science. ANSWER: Nuclear fission (ACCEPT: Discovered protactinium ~ discovered nuclear fission ~ co-discovered nuclear fission) (also taken: fission)
 - 112729, Mira Loma Question Database
   - was: 1 mL of concentrated HCl is added to I L of solution containing 1kg of dissolved sodium bicarbonate. Which of the following statements is TRUE regarding the solution? {W) the pH of the solution will decrease by a appreciable amount; X) the equilibrium for the bicarbonate ion will shift towards the products; Y) the amount of carbonate in the solution will increase; Z) the equilibrium constant for the bicarbonate ion will not change} ANSWER: Z) the equilibrium constant for the bicarbonate ion will not change
-  - now: 1 mL of concentrated HCl is added to 1 L of solution containing a large amount of dissolved sodium bicarbonate. Which of the following statements is TRUE regarding the solution? {W) the pH of the solution will decrease by a appreciable amount; X) the equilibrium for the bicarbonate ion will shift towards the products; Y) the amount of carbonate in the solution will increase; Z) the equilibrium constant for the bicarbonate ion will not change} ANSWER: Z) the equilibrium constant for the bicarbonate ion will not change
-- 113396, Mira Loma Question Database
-  - was: What does the law of conservation state? {W) Energy must be conserved.; X) Energy can be destroyed.; Y) Energy cannot be destroyed or created, only transferred.; Z) Energy can be created out of nothing.} ANSWER: Y) Energy cannot be destroyed or created, only transferred.
-  - now: What does the law of conservation of energy state? {W) Energy must be conserved.; X) Energy can be destroyed.; Y) Energy cannot be destroyed or created, only transferred.; Z) Energy can be created out of nothing.} ANSWER: Y) Energy cannot be destroyed or created, only transferred.
+  - now: 1 mL of concentrated HCl is added to 1 L of solution containing 1kg of dissolved sodium bicarbonate. Which of the following statements is TRUE regarding the solution? {W) the pH of the solution will decrease by a appreciable amount; X) the equilibrium for the bicarbonate ion will shift towards the products; Y) the amount of carbonate in the solution will increase; Z) the equilibrium constant for the bicarbonate ion will not change} ANSWER: Z) the equilibrium constant for the bicarbonate ion will not change
 - 113488, Mira Loma Question Database
   - was: About how long is the San Andreas Fault System? {W) 1,200 km; X) 1,300 km; Y) 800 km; Z) 10 km} ANSWER: X) 1,300 km
   - now: About how long is the San Andreas Fault System? {W) 2,600 km; X) 1,300 km; Y) 800 km; Z) 10 km} ANSWER: X) 1,300 km
 - 114209, Mira Loma Question Database
   - was: Approximately, how many stars are in the milky way? {W) 2 million stars; X) 100 billion stars; Y) 150 million stars; Z) 200 billion stars} ANSWER: Z) 200 billion stars
   - now: Approximately, how many stars are in the milky way? {W) 2 million stars; X) 10 billion stars; Y) 150 million stars; Z) 200 billion stars} ANSWER: Z) 200 billion stars
-- 114328, Mira Loma Question Database
-  - was: What is the gravitational force acting on a 5 kg object with a tangential velocity of 4 m/s at a radius of 3 m from another object, in 2 significant digits and Newtons? ANSWER: 27 N
-  - now: What is the gravitational force acting on a 5 kg object in a circular orbit with a tangential velocity of 4 m/s at a radius of 3 m from another object, in 2 significant digits and Newtons? ANSWER: 27 N
 - 114446, Mira Loma Question Database
   - was: A ball with diameter of 1 meter is traveling 0.8c. A stationary observer looks at the ball. What is the diameter of the ball that he sees? ANSWER: 0.6 meters
   - now: A ball with diameter of 1 meter is traveling 0.8c. A stationary observer looks at the ball. What is the diameter of the ball along its direction of motion that he measures? ANSWER: 0.6 meters
@@ -1140,16 +1198,55 @@ Each question with its answer and set, then the doubt as the reader wrote it. No
   - now: A 25 kg object at free fall falls 125 m. Given that the acceleration due to gravity is -10 m/s^2, calculate the time the object has taken. ANSWER: 5 seconds
 - 114949, Mira Loma Question Database
   - was: An object rolls off a 5-m tall table at 10 m/s. If the force of gravity is 10 m/s^2, at what distance from the base of the table does the object hit the ground? {W) 10; X) 22,4; Y) 39; Z) 41.2} ANSWER: W) 10
-  - now: An object rolls off a 5-m tall table at 10 m/s. If the acceleration due to gravity is 10 m/s^2, at what distance from the base of the table does the object hit the ground? {W) 10; X) 22,4; Y) 39; Z) 41.2} ANSWER: W) 10
+  - now: An object rolls off a 5-m tall table at 10 m/s. If the acceleration due to gravity is 10 m/s^2, at what distance from the base of the table does the object hit the ground? {W) 10; X) 22.4; Y) 39; Z) 41.2} ANSWER: W) 10
 - 116627, Mira Loma Question Database
   - was: In which of the following stages of meiosis does the nuclear envelope disperse and the microtubules form a spindle? {W) prophase I; X) prophase II; Y) metaphase I; Z) metaphase II} ANSWER: Y) metaphase I
   - now: In which of the following stages of meiosis does the nuclear envelope first disperse and the microtubules form a spindle? {W) prophase I; X) prophase II; Y) metaphase I; Z) metaphase II} ANSWER: W) prophase I
-- 116642, Mira Loma Question Database
-  - was: What geologic formation, located along the border of Nevada and California, was originally set to be a nuclear fuel repository by the DOE but was later withdrawn due to safety concerns of Nevada residents? ANSWER: YUCCA MOUNTAIN (also taken: Yucca ~ Yucca Mtn)
-  - now: What geologic formation, located in Nevada near its border with California, was originally set to be a nuclear fuel repository by the DOE but was later withdrawn due to safety concerns of Nevada residents? ANSWER: YUCCA MOUNTAIN (also taken: Yucca ~ Yucca Mtn)
+- 125253, Mira Loma Question Database
+  - was: The number of nucleons in a specific isotope is called: ANSWER: Mass number (also taken: nucleon number ~ atomic mass number)
+  - now: The number of nucleons in a specific isotope is called: ANSWER: Mass number (also taken: nucleon number ~ atomic mass number) (DO NOT ACCEPT: atomic mass)
+- 19833, NESB
+  - was: Rigel does not look as bright in the night sky as Sirius although it has greater {W) apparent magnitude.; X) parallax.; Y) absolute magnitude.; Z) black hole.} ANSWER: Y) absolute magnitude.
+  - now: Rigel does not look as bright in the night sky as Sirius although it has a brighter {W) apparent magnitude.; X) parallax.; Y) absolute magnitude.; Z) black hole.} ANSWER: Y) absolute magnitude.
+- 76401, NSB MS Regs
+  - was: What is the mass, in grams, of a bag of beans that weighs 90 newtons if the force of gravity is assumed to be 10 meters per second squared? ANSWER: 9,000
+  - now: What is the mass, in grams, of a bag of beans that weighs 90 newtons if the acceleration due to gravity is assumed to be 10 meters per second squared? ANSWER: 9,000
+- 78090, NSB MS Regs
+  - was: Which of the following countries is most likely to experience droughts during an El Niño event? {W) Peru; X) India; Y) Kenya; Z) South Africa} ANSWER: Z) South Africa
+  - now: Which of the following countries is most likely to experience droughts during an El Niño event? {W) Peru; X) Ecuador; Y) Kenya; Z) South Africa} ANSWER: Z) South Africa
+- 83006, NSB MS Regs
+  - was: A geneticist has stained the chromosomes of a normal adult human cell to create a karyotype. How many autosomal chromosomes does she see? ANSWER: 44 (also taken: 22 pairs)
+  - now: A geneticist has stained the chromosomes of a normal adult human cell to create a karyotype. How many autosomal chromosomes does she see? ANSWER: 44 (also taken: 22 pairs) (DO NOT ACCEPT: 22)
+- 57351, NSB Regs
+  - was: Which of the following elements is a main component of fuels because its oxidation releases a large amount of thermal energy? {W) Sulfur; X) Nitrogen; Y) Carbon; Z) Hydrogen} ANSWER: Y) Carbon
+  - now: Which of the following elements is a main component of fuels because its oxidation releases a large amount of thermal energy? {W) Sulfur; X) Nitrogen; Y) Carbon; Z) Helium} ANSWER: Y) Carbon
+- 63650, NSB Regs
+  - was: p53 is a protein associated with which of the following processes? {W) Cell cycle; X) Transcription; Y) Electron transport chain; Z) Heme synthesis} ANSWER: W) Cell cycle
+  - now: p53 is a protein associated with which of the following processes? {W) Cell cycle; X) Photosynthesis; Y) Electron transport chain; Z) Heme synthesis} ANSWER: W) Cell cycle
+- 65727, NSB Regs
+  - was: How many different human aminoacyl-tRNA synthetases are there to charge the 45 different tRNA molecules? ANSWER: TWENTY (also taken: 20 db ~ 20 decibels)
+  - now: How many different human aminoacyl-tRNA synthetases are there to charge the 45 different tRNA molecules? ANSWER: TWENTY (also taken: 20)
+- 65941, NSB Regs
+  - was: To the nearest gram per mole, what is the molar mass of bauxite? ANSWER: 138
+  - now: To the nearest gram per mole, what is the molar mass of bauxite, taking its formula as Al2O3*2H2O? ANSWER: 138
+- 22123, NSBA2
+  - was: Which of the following elements would never be present in the spectrum of a type 1a supernova? {W) Hydrogen; X) Helium; Y) Oxygen; Z) Silicon} ANSWER: W) Hydrogen
+  - now: Which of the following elements would never be present in the spectrum of a type 1a supernova? {W) Hydrogen; X) Iron; Y) Oxygen; Z) Silicon} ANSWER: W) Hydrogen
+- 87868, National Chemistry Bowl Fall 2026
+  - was: Which of the following acids has a different proticity than the rest? {W) Pyrophosphoric Acid; X) Citric Acid; Y) Phosphoric Acid; Z) Boric Acid} ANSWER: W) Pyrophosphoric Acid
+  - now: Which of the following acids has a different proticity than the rest? {W) Pyrophosphoric Acid; X) Citric Acid; Y) Phosphoric Acid; Z) Arsenic Acid} ANSWER: W) Pyrophosphoric Acid
 - 117760, National Ocean Sciences Bowl
   - was: In the Arctic, what are two seasonal physical processes that alter the salinity of seawater without significantly affecting ion ratios? ANSWER: Freezing and thawing (ACCEPT: water mass advection and turbulent mixing between water masses of different salinities) (also taken: FROST WEDGING ~ ICE WEDGING ~ freeze-thaw ~ freeze thaw)
   - now: In the Arctic, what are two seasonal physical processes that alter the salinity of seawater without significantly affecting ion ratios? ANSWER: Freezing and thawing (ACCEPT: water mass advection and turbulent mixing between water masses of different salinities) (also taken: freeze-thaw ~ freeze thaw)
+- 24686, Random Stuff
+  - was: A sled has a mass of 5 kg. Someone pulls the sled at a constant 20 m/s for 5 seconds. How much work has the person done on the sled over these 5 seconds? {W) 500; X) 100; Y) 25; Z) 0} ANSWER: Z) 0
+  - now: A sled on frictionless level ground has a mass of 5 kg. Someone pulls the sled at a constant 20 m/s for 5 seconds. How much work has the person done on the sled over these 5 seconds? {W) 500; X) 100; Y) 25; Z) 0} ANSWER: Z) 0
+- 45406, TJSBT 2025
+  - was: Which of the following is true regarding the differences between sleet and freezing rain? {W) Sleet tends to crystallize into a spherical shape, while freezing rain remains an amorphous liquid during precipitation; X) Sleet tends to fall at an occluded front, while freezing rain tends to fall at the head of a cold front; Y) Sleet is partially melted snow that refreezes before reaching the ground, while freezing rain is partially melted snow that refreezes upon touching the ground; Z) Sleet is partially melted hail, while freezing rain is partially frozen rain} ANSWER: Y) Sleet is partially melted snow that refreezes before reaching the ground, while freezing rain is partially melted snow that refreezes upon touching the ground
+  - now: Which of the following is true regarding the differences between sleet and freezing rain? {W) Sleet tends to crystallize into a spherical shape, while freezing rain remains an amorphous liquid during precipitation; X) Sleet tends to fall at an occluded front, while freezing rain tends to fall at the head of a cold front; Y) Sleet is partially melted snow that refreezes before reaching the ground, while freezing rain is completely melted snow that freezes upon touching the ground; Z) Sleet is partially melted hail, while freezing rain is partially frozen rain} ANSWER: Y) Sleet is partially melted snow that refreezes before reaching the ground, while freezing rain is completely melted snow that freezes upon touching the ground
+- 45631, TJSBT 2025
+  - was: Students at Thomas Jefferson’s Chemistry and Nanotechnology lab are studying lithium-ion batteries. Which of the following acts as a cathode for lithium-ion batteries? {W) Graphite; X) Lithium cobalt oxide; Y) Lithium aluminum hydride; Z) Lithium manganese silicate} ANSWER: X) Lithium cobalt oxide
+  - now: Students at Thomas Jefferson’s Chemistry and Nanotechnology lab are studying lithium-ion batteries. Which of the following is commonly used as the cathode in commercial lithium-ion batteries? {W) Graphite; X) Lithium cobalt oxide; Y) Lithium aluminum hydride; Z) Lithium manganese silicate} ANSWER: X) Lithium cobalt oxide
 - 118608, scibowl.com Submissions
   - was: A given DNA strand, read from 5’ end to 3’ end, is AGTCGGTCA. What does the mRNA strand read, from 5’ to 3’? ANSWER: UGACCGACU
   - now: A given template DNA strand, read from 5’ end to 3’ end, is AGTCGGTCA. What does the mRNA strand read, from 5’ to 3’? ANSWER: UGACCGACU
@@ -1159,21 +1256,12 @@ Each question with its answer and set, then the doubt as the reader wrote it. No
 - 118976, scibowl.com Submissions
   - was: What type of plankton are Oithona? {W) Small Crustaceans; X) Euphausiids; Y) Foraminifera; Z) Copepods} ANSWER: Z) Copepods
   - now: What type of plankton are Oithona? {W) Dinoflagellates; X) Euphausiids; Y) Foraminifera; Z) Copepods} ANSWER: Z) Copepods
-- 119000, scibowl.com Submissions
-  - was: What is the heaviest element made in a fusion reaction {W) hydrogen; X) Iron; Y) nitrogen; Z) steel} ANSWER: X) Iron
-  - now: What is the heaviest element made by fusion in the core of a star {W) hydrogen; X) Iron; Y) nitrogen; Z) steel} ANSWER: X) Iron
 - 119170, scibowl.com Submissions
   - was: The amount of energy in joules needed to change the state of a substance between liquid and solid is called the {W) heat of fusion; X) heat of vaporization; Y) heat of solidification; Z) heat of melting} ANSWER: W) heat of fusion
   - now: The amount of energy in joules needed to change the state of a substance between liquid and solid is called the {W) heat of fusion; X) heat of vaporization; Y) heat of sublimation; Z) heat of combustion} ANSWER: W) heat of fusion
 - 119205, scibowl.com Submissions
   - was: Which of the following is not soluble in water? {W) SrCl2; X) Ag2SO4; Y) BaI2; Z) CaF2} ANSWER: Z) CaF2
   - now: Which of the following is not soluble in water? {W) SrCl2; X) AgNO3; Y) BaI2; Z) CaF2} ANSWER: Z) CaF2
-- 119225, scibowl.com Submissions
-  - was: The 1921 Nobel Prize in physics was awarded to Einstein for his discovery of: {W) General relativity; X) Quantum mechanics; Y) The uncertainty principle; Z) The photoelectric effect} ANSWER: Z) The photoelectric effect
-  - now: The 1921 Nobel Prize in physics was awarded to Einstein for his explanation of: {W) General relativity; X) Quantum mechanics; Y) The uncertainty principle; Z) The photoelectric effect} ANSWER: Z) The photoelectric effect
-- 119238, scibowl.com Submissions
-  - was: What is the force that holds ions of a molecule together in an ionic bond? {W) Electroionic attraction; X) Electronegative attraction; Y) Electrostatic attraction; Z) Electromagnetic attraction} ANSWER: Y) Electrostatic attraction
-  - now: What is the force that holds ions together in an ionic bond? {W) Electroionic attraction; X) Electronegative attraction; Y) Electrostatic attraction; Z) Electromagnetic attraction} ANSWER: Y) Electrostatic attraction
 - 119383, scibowl.com Submissions
   - was: Water has a very high heat capacity. Give the approximate heat capacities for ice and liquid water to the nearest joule per gram? ANSWER: 2, 4 (also taken: in that order ~ 2 J/g K, 4 J/g K)
   - now: Water has a very high heat capacity. Give the approximate heat capacities for ice and liquid water to the nearest joule per gram per degree Celsius? ANSWER: 2, 4 (also taken: in that order ~ 2 J/g K, 4 J/g K)
@@ -1183,27 +1271,9 @@ Each question with its answer and set, then the doubt as the reader wrote it. No
 - 120141, scibowl.com Submissions
   - was: The roots of a quadratic has one root 2008 + 2i. Find the other root. ANSWER: 2008 – 2i
   - now: The roots of a quadratic with real coefficients has one root 2008 + 2i. Find the other root. ANSWER: 2008 – 2i
-- 120185, scibowl.com Submissions
-  - was: One root of the quadratic x^2 + bx + c is 1+i. Find the ordered pair (b, c). ANSWER: (-2, 2) (also taken: b=-2, c=2)
-  - now: One root of the quadratic x^2 + bx + c, where b and c are real, is 1+i. Find the ordered pair (b, c). ANSWER: (-2, 2) (also taken: b=-2, c=2)
-- 121036, scibowl.com Submissions
-  - was: Which of the following constellations is visible during the summer in the Northern hemisphere? {W) Libra; X) Aquarius; Y) Orion; Z) Triangulum} ANSWER: W) Libra
-  - now: Which of the following constellations is visible during the summer in the Northern hemisphere? {W) Libra; X) Taurus; Y) Orion; Z) Triangulum} ANSWER: W) Libra
-- 121519, scibowl.com Submissions
-  - was: To two significant figures, the Precambrian period comprises of what percent of the geologic time scale? ANSWER: 88% (ACCEPT: 87%)
-  - now: To two significant figures, the Precambrian comprises of what percent of the geologic time scale? ANSWER: 88% (ACCEPT: 87%)
 - 121707, scibowl.com Submissions
   - was: The coldest and densest masses of water originate: {W) at the bottom of the arctic ocean; X) at the north pole; Y) at the south pole; Z) at the bottom of the southern Atlantic ocean} ANSWER: Y) at the south pole
   - now: The coldest and densest masses of water originate: {W) at the bottom of the arctic ocean; X) at the north pole; Y) near Antarctica; Z) at the bottom of the southern Atlantic ocean} ANSWER: Y) near Antarctica
-- 122116, scibowl.com Submissions
-  - was: The "bends" is short for what disease? ANSWER: Decompression sickness (ACCEPT: diver's disease) (also taken: caisson disease ~ DCS)
-  - now: The "bends" is a nickname for what disease? ANSWER: Decompression sickness (ACCEPT: diver's disease) (also taken: caisson disease ~ DCS)
 - 122141, scibowl.com Submissions
   - was: Photosynthetic organisms can also be called {W) a cyanotroph; X) a cyanoautotroph; Y) a phototroph; Z) a photoautotroph} ANSWER: Z) a photoautotroph
   - now: Photosynthetic organisms can also be called {W) a cyanotroph; X) a cyanoautotroph; Y) a chemotroph; Z) a photoautotroph} ANSWER: Z) a photoautotroph
-- 122999, MIT 2026
-  - was: Researchers in MIT’s Xtreme Transistor Group are investigating new fabrication methods to improve the energy efficiency of transistors, such as MOSFETs. Which of the following statements is true regarding MOSFETs? {W) In saturation mode, the depletion region experiences the pinch-off effect; X) MOSFETs are not commonly used in digital integrated circuits; Y) The current at the gate is often greater in magnitude than the current from source to drain; Z) Electrons always flow from source to drain} ANSWER: W) In saturation mode, the depletion region experiences the pinch-off effect
-  - now: Researchers in MIT’s Xtreme Transistor Group are investigating new fabrication methods to improve the energy efficiency of transistors, such as MOSFETs. Which of the following statements is true regarding MOSFETs? {W) In saturation mode, the channel experiences the pinch-off effect; X) MOSFETs are not commonly used in digital integrated circuits; Y) The current at the gate is often greater in magnitude than the current from source to drain; Z) Electrons always flow from source to drain} ANSWER: W) In saturation mode, the channel experiences the pinch-off effect
-- 125253, Mira Loma Question Database
-  - was: The number of nucleons in a specific isotope is called: ANSWER: Mass number (also taken: nucleon number ~ atomic mass number)
-  - now: The number of nucleons in a specific isotope is called: ANSWER: Mass number (also taken: nucleon number ~ atomic mass number) (DO NOT ACCEPT: atomic mass)

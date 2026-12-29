@@ -228,7 +228,7 @@
 {"i":46595,"m":5,"set":{"q":"Statins, or HMG-CoA reductase inhibitors, are used to treat high levels of what substance in the blood, which is carried by both LDL and HDL?"}},
 {"i":46596,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46597,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46598,"m":8,"set":{"q":"Order the following 3 layers of the interior of a fully evolved star by increasing depth: 1) Iron 2) Hydrogen 3) Helium"}},
+{"i":46598,"m":8},
 {"i":46599,"m":9,"set":{"f":"MC","q":"In which of the following quadrants of the Hertzsprung-Russell diagram can luminous blue variables be found?","c":true,"c.W":"Top right","c.X":"Top left","c.Y":"Bottom right","c.Z":"Bottom left","a.t":"Top left","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":46600,"m":10},
 {"i":46601,"m":11},

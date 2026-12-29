@@ -230,7 +230,7 @@
 {"i":44010,"m":14,"set":{"a.t":"3"}},
 {"i":44011,"m":16,"set":{"a.t":"the pH will be greater than 7"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":44012,"m":17,"set":{"a.t":"Sodium Carbonate and Hydrochloric acid"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":44013,"m":18,"set":{"c.Z":"Positron","a.t":"Gamma"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":44013,"m":18,"set":{"a.t":"Gamma"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":44014,"m":19,"set":{"a.t":"ortho-para directors, ring deactivators"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":44015,"m":0,"set":{"a.t":"2, 3"}},

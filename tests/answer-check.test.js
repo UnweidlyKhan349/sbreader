@@ -1473,3 +1473,38 @@ test('one extreme to the other is an order, whatever the verb', () => {
     assert.ok(!isCorrect(key, wrong, { question }), `${wrong} for ${key}`);
   }
 });
+
+test('answers the players clicked "I was right" on, that two readers were sure of', () => {
+  const right = (key, typed, opts = {}) => assert.ok(isCorrect(key, typed, { question: '', ...opts }), `${typed} for ${key}`);
+  const wrong = (key, typed, opts = {}) => assert.ok(!isCorrect(key, typed, { question: '', ...opts }), `${typed} for ${key}`);
+  // a ratio said with "to", the right way round
+  const ratio = { question: 'What is the ratio of the volumes?' };
+  right('1/4', '1 to 4', ratio); right('9/11', '11 to 9', { ...ratio, accept: ['11/9'] });
+  wrong('1/4', '4 to 1', ratio); wrong('9/11', '11 to 9', ratio); wrong('1/4', '1 to 4', { question: 'What is the probability?' });
+  // a fraction for a decimal or a mixed number, in lowest terms
+  right('0.68 m', '17/25'); right('½ joule', '1/2'); right('3 1/3 HOURS', '10/3', { accept: ['10/3 HOURS', '3 1/3'] });
+  wrong('0.68 m', '34/50'); wrong('0.68 m', '16/25'); wrong('3 1/3 HOURS', '11/3', { accept: ['3 1/3'] });
+  wrong('0.68 m', '17/25', { question: 'To the nearest hundredth of a meter, how far is it?' });
+  // spacing in a product, roots and i sin x
+  right('-8ab^2 c√(5c)', '-8 a b^2 c sqrt(5c)'); wrong('-8ab^2 c√(5c)', '8 a b^2 c sqrt(5c)'); wrong('-8ab^2 c√(5c)', '-8 a b c sqrt(5c)');
+  right('∛7', 'cube root 7'); wrong('∛7', 'square root 7'); wrong('∛7', 'cube root 5');
+  right('cos x + i sin x', 'cos(x) + isin(x)'); wrong('cos x + i sin x', 'cos(x) - isin(x)');
+  // laws by number
+  const law = { question: 'Which law of thermodynamics says that energy is conserved?' };
+  right('FIRST LAW OF THERMODYNAMICS', '1', law); wrong('FIRST LAW OF THERMODYNAMICS', '2', law);
+  right('Newton’s third law of motion', 'newtons 3rd law', { accept: ['Newton’s third law'] }); wrong('Newton’s third law of motion', 'newtons 2nd law', { accept: ['third law'] });
+  right('Faraday’s law of induction', 'faraday’s law of electromagnetic induction', { accept: ['Faraday’s law'] });
+  // no change
+  right('REMAINS THE SAME', "doesn't change", { accept: ['NO CHANGE'] }); wrong('DECREASES', "doesn't change");
+  right('1) SAME; 2) DECREASE; 3) SAME', '1) remain the same 2) decrease 3) remain the same'); wrong('1) SAME; 2) DECREASE; 3) SAME', '1) remain the same 2) remain the same 3) decrease');
+  right('63', '2n=63', { question: 'If 2n = 7 x 9, find 2n.' }); wrong('63', '2n=62', { question: 'If 2n = 7 x 9, find 2n.' }); wrong('12', 'x = 12', { question: 'What is the second derivative of 6x^2 - 15 at x = 7?' });
+  // the items by name, run together
+  const order = { question: 'Order the following stages of cellular respiration: 1) Pyruvate oxidation; 2) Glycolysis; 3) Krebs cycle.' };
+  right('2, 1, 3', 'glycolysis pyruvate oxidation krebs cycle', order); wrong('2, 1, 3', 'pyruvate oxidation glycolysis krebs cycle', order); wrong('2, 1, 3', 'glycolysis pyruvate oxidation', order);
+  right('X-RAYS; BETA RAYS; ALPHA RAYS', 'xrays, beta rays, alpha rays');
+  const life = { question: 'Put these in order for a star like the Sun: white dwarf; red giant; main sequence star?' };
+  right('MAIN SEQUENCE; RED GIANT; WHITE DWARF', 'main sequence star, red giant, white dwarf', life); wrong('MAIN SEQUENCE; RED GIANT; WHITE DWARF', 'red giant, main sequence star, white dwarf', life);
+  // both signs are not the one, and 100 is not the fraction 1
+  wrong('-√7', 'x=+-sqrt7'); wrong('-√7', '±√7'); right('±√7', '+-sqrt7');
+  wrong('1', '100', { question: 'What fraction of it is left?', accept: ['100%', 'all of it'] }); right('1', '100%', { question: 'What fraction of it is left?', accept: ['100%'] });
+});

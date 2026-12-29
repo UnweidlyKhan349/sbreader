@@ -317,7 +317,7 @@
 {"i":68221,"m":7},
 {"i":68222,"m":8,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68223,"m":9},
-{"i":68224,"m":10,"set":{"c.W":"Strigolactones – attraction of mycorrhizal fungi to the roots","c.X":"Brassinosteroids – promote leaf abscission","c.Y":"Ethylene – induces the triple response","c.Z":"Methyl salicylate – induces immune response in the un-infected parts of the plant","a.t":"Brassinosteroids – promote leaf abscission"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":68224,"m":10,"set":{"c.W":"Strigolactones – attraction of mycorrhizal fungi to the roots","c.X":"Brassinosteroids – promote leaf abscission","c.Y":"Ethylene – induces the triple response","c.Z":"Methylsalicylic acid – induces immune response in the un-infected parts of the plant","a.t":"Brassinosteroids – promote leaf abscission"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68225,"m":11},
 {"i":68226,"m":12,"set":{"a.ax":["carbon monoxide gas"]}},
 {"i":68227,"m":13,"set":{"a.t":"2"}},

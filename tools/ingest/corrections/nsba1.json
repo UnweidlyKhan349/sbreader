@@ -91,7 +91,7 @@
 {"i":21288,"m":0,"set":{"a.t":"In a Bose-Einstein condensate, a small fraction of bosons occupy the lowest quantum state"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":21289,"m":2,"set":{"a.t":"2"}},
 {"i":21291,"m":5,"set":{"a.t":"5/16"}},
-{"i":21292,"m":6,"set":{"q":"What is the type of moraine that marks a glacier’s farthest advance and lies perpendicular to the path of the glacier?","a.t":"TERMINAL MORAINE"}},
+{"i":21292,"m":6,"set":{"a.t":"TERMINAL MORAINE"}},
 {"i":21296,"m":10,"set":{"s":"bio","q":"The production of the sugars for nucleotides from ribose - 5-phosphate are created by what pathway that starts with Glucose - 6-Phosphate?","a.t":"PP PATHWAY","a.ax":["ppp","hexose monophosphate shunt"]}},
 {"i":21298,"m":12,"set":{"a.t":"ALL"}},
 {"i":21299,"m":13,"set":{"a.t":"3 ONLY"}},

@@ -6,7 +6,7 @@
 {"i":97538,"m":4},
 {"i":97539,"m":5,"sub":{"a":["t","l"]}},
 {"i":97540,"m":6,"sub":{"a":["t","l"]}},
-{"i":97541,"m":7,"set":{"q":"By number, identify all of the following four couplets, vitamins and their respective deficiency conditions, that are correctly matched: 1. ascorbic acid and scurvy; 2. tocopherol and peripheral neuropathy; 3. thiamine and beriberi; 4. niacin and Ricketts."}},
+{"i":97541,"m":7,"set":{"q":"By number, identify all of the following four couplets, vitamins and their respective deficiency conditions, that are correctly matched: 1. ascorbic acid and scurvy; 2. tocopherol and peripheral neuropathy; 3. thiamine and beriberi; 4. niacin and rickets."}},
 {"i":97542,"m":8,"set":{"c.W":"The coupling constant of the weak force is one hundred thousand times smaller than the fine-structure constant","c.X":"The bosons of the weak interaction are of spin 2, whereas the photon has spin 1","c.Z":"The gauge bosons of the weak force have nonzero rest masses","a.t":"The gauge bosons of the weak force have nonzero rest masses"},"sub":{"a":["t","l"]}},
 {"i":97543,"m":9},
 {"i":97544,"m":10,"set":{"s":"chem","a.ax":["glycerin","glycerine","1,2,3-propanetriol","propane-1,2,3-triol"]}},

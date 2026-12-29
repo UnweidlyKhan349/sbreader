@@ -344,7 +344,7 @@
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6501","q":[
 {"i":93227,"s":"math","f":"SA","qt":"bonus","n":20,"q":"Find the area of a triangle in which two of the sides have lengths 4 and 6 and the angle between them is 30 degrees.","a":{"t":"6"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6502","q":[
-{"i":93228,"s":"math","f":"SA","qt":"tossup","n":21,"q":"The analytic continuation of the factorial function to the complex numbers is known as what?","a":{"t":"Gamma function"}}]},
+{"i":93228,"s":"math","f":"SA","qt":"tossup","n":21,"q":"The analytic continuation of the factorial function to the complex numbers is known as what?","a":{"t":"Gamma function","ax":["gamma"]}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6502","q":[
 {"i":93229,"s":"math","f":"SA","qt":"bonus","n":22,"q":"Evaluate 100!/98!.","a":{"t":"9900"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6503","q":[
@@ -3846,7 +3846,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7629","q":[
 {"i":94897,"s":"phys","f":"MC","qt":"tossup","n":1703,"q":"The Michelson-Morley experiment disproved the existence of:","c":{"W":"corpuscles","X":"caloric","Y":"phlogiston","Z":"luminiferous aether"},"a":{"t":"luminiferous aether","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7629","q":[
-{"i":94898,"s":"phys","f":"SA","qt":"bonus","n":1704,"q":"The LIGO uses large interferometers in an attempt to detect what astronomic phenomena?","a":{"t":"GRAVITATIONAL WAVES","ax":["gravitational radiation"]}}]},
+{"i":94898,"s":"phys","f":"SA","qt":"bonus","n":1704,"q":"The LIGO uses many interferometers in an attempt to detect what astronomic phenomena?","a":{"t":"GRAVITATIONAL WAVES","ax":["gravitational radiation"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7630","q":[
 {"i":94899,"s":"phys","f":"SA","qt":"tossup","n":1705,"q":"What device detects charged particles by tracking them in a superheated liquid, giving Donald Glaser the Nobel Prize in Physics in 1960?","a":{"t":"BUBBLE CHAMBER"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7630","q":[

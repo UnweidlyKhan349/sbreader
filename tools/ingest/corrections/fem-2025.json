@@ -255,7 +255,7 @@
 {"i":8756,"m":34,"set":{"q":"Select ALL of the following quantities that would decrease under application of an uncompetitive inhibitor to an enzyme: 1) V_max 2) K_m 3) x-intercept of Lineweaver-Burk plot"}},
 {"i":8757,"m":35}],
 [
-{"i":8758,"m":0,"set":{"q":"[18]-annulene is a very weird compound when viewed under a ^(1)H NMR spectrum. The inside hydrogens have a chemical shift of -2.9 ppm, while those on the outside have a shift of 9.28 ppm. This is due to what effect?","a.ax":["aromatic ring current"]}},
+{"i":8758,"m":0,"set":{"q":"[18]-annulene is a very weird compound when viewed under a ^(1)H NMR spectrum. The inside hydrogens have a chemical shift of -2.9 ppm, while those on the outside have a shift of 9.28 ppm. This is due to what effect?","a.ax":["aromatic ring current","diamagnetic anisotropy"]}},
 {"i":8759,"m":1,"set":{"q":"Advaith reacts acetaldehyde with a methyl vinyl ketone in the presence of the non-nucleophilic base DABCO. Identify all of the following functional groups present in the resulting compound. 1) Alcohol 2) Ether 3) Olefin","a.t":"1, 3"}},
 {"i":8760,"m":2,"set":{"a.t":"ALL"}},
 {"i":8761,"m":3,"set":{"q":"A Wheatstone bridge is composed of two resistors on each side of an ammeter. The two resistors on one side have resistances of 4 ohms and 6 ohms. One resistor on the other side has a resistance of 24 ohms. What is the positive difference between the possible values of the resistance of the last resistor such that no current flows through the ammeter?","a.t":"20"}},
@@ -357,7 +357,7 @@
 {"i":8851,"m":33,"set":{"a.t":"Law of excluded middle","a.ax":["principle of excluded middle"]}},
 {"i":8852,"m":34,"set":{"q":"Rutvik flips 6 coins. Two of these come up heads with probability 1/3, another two come up heads with probability 1/4, and the last two come up heads with probability 1/5. What is the probability that an even number of coins come up heads?","a.t":"101/200"}},
 {"i":8853,"m":35,"set":{"a.ax":["bisulphite"]}},
-{"i":8854,"m":36,"set":{"q":"Roshan is taking Advaith’s blood pressure and creates a plot of pulse pressure vs. cardiac output at constant diastolic pressure. Which of the following is the value of the slope of this graph?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":8854,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":8855,"m":0,"set":{"q":"Which stereochemical model is used to predict the diastereoselectivity of nucleophilic addition to an α -chiral carbonyl compound, based on the transition state that places the nucleophile’s approach opposite the largest substituent on the α -carbon?","a.t":"Felkin-Anh Model","a.ax":["Felkin-Anh","Felkin Anh"]}},
 {"i":86909,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":1,"q":"Shown in the image is an intermediate step in the production of basketene, a polycyclic system that can be used as a molecular cage. Answer the following three questions about this reaction: 1) When 1 mole of compound 5 is burned, to two significant figures and at STP, how many liters of water vapor are produced? 2) Under what conditions does the reaction shown take place? 3) How many carbon-13 NMR peaks would compound 4 display?","a":true,"a.t":"1) 110; 2) Photochemically; 3) 6","a.rj":["90, photochemically, 6"],"pg":2,"im":[{"f":"fem-2025/86909.webp","w":1136,"h":442}]},"order":["s","f","qt","n","q","a","im","pg"]},

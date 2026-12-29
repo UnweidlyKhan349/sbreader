@@ -47,7 +47,7 @@
 [
 {"i":18506,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18507,"m":1,"set":{"a.ax":["haemocyanin"]}},
-{"i":18508,"m":2,"set":{"q":"Yunyi is buying pizza to share with his friends. To cut the pizza, he draws diameters of the circle, whose radius is a whole number of inches, dividing the pizza into congruent slices. If each slice has a perimeter of 12 + pi inches, how many slices did Yunyi cut the pizza into?"}},
+{"i":18508,"m":2},
 {"i":18509,"m":3},
 {"i":18510,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18511,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

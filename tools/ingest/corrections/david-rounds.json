@@ -257,7 +257,7 @@
 {"i":6948,"m":27,"set":{"q":"What is the remainder when 19^10 is divided by 11?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6949,"m":28},
 {"i":6950,"m":29},
-{"i":6952,"m":31,"set":{"q":"What process is defined as the transformation of a substance that turns into a glass."}},
+{"i":6952,"m":31,"set":{"q":"What process is defined as the transformation of a substance that turns into a glass?"}},
 {"i":6951,"m":30,"set":{"q":"How much torque is experienced by an electric dipole with a positive charge and negative charge of magnitude 1 coulomb each, separated by 1 meter, given that the uniform electric field of 10 newtons per coulomb is pointing 30 degrees counterclockwise from the dipole?","c.W":"−5√3","c.Z":"5√3"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6953,"m":32,"set":{"c.Z":"It has an osmonium ion intermediate","a.t":"It has an osmonium ion intermediate"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6954,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

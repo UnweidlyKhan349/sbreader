@@ -120,7 +120,7 @@
 {"i":21964,"m":22,"set":{"c.W":"According to Michaelis-Menten kinetics, novobiocin does not change the V max of DNA gyrase.","a.t":"Mutations in nuclear importins can confer resistance to novobiocin."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":21965,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":14,"q":"The pKa values for phosphoric acid are 2.1, 7.2, and 12.4. At what pH value is the relative concentration of HPO4^(2-) maximized?","a":true,"a.t":"9.8","pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":21966,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":21967,"m":24,"set":{"q":"Which of the following algorithms is an example of an asymmetric-key cryptographic algorithm?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":21967,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":21968,"m":25,"set":{"f":"MC","q":"Which of the following options correctly describes a difference between stochastic gradient descent and gradient descent?","c":true,"c.W":"SGD is more suitable for small datasets while GD performs well on extremely large datasets","c.X":"SGD calculates gradients with batches of data while GD calculates gradients with the entire dataset","c.Y":"SGD converges to nonglobal minima more often than GD","c.Z":"SGD converges to a minimum much slower than GD","a.t":"SGD calculates gradients with batches of data while GD calculates gradients with the entire dataset","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":21969,"m":26,"set":{"a.ax":["birefringent"]}},
 {"i":21970,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

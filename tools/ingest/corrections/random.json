@@ -214,7 +214,7 @@
 {"i":34351,"m":18,"set":{"q":"A ball is dropped from a very tall cliff. If it falls a distance of d meters in the first 5 seconds, what is the total distance in terms of d that it falls 15 seconds after it is first dropped?","a.t":"9 d","a.ax":["9 times d"]}},
 {"i":34352,"m":19,"set":{"q":"Which of the following quasiparticles is associated with the vibrations of atoms in a crystal lattice?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":34353,"m":20,"set":{"q":"Identify all of the following three graphs that will yield a straight line with a positive slope: 1. ln(A) versus time for a first order reaction 2. 1/A versus time for a second order reaction 3. 1/A^2 versus time for a third order reaction"}},
-{"i":34354,"m":21,"set":{"q":"Which of the following when an equal mass of each is added to water will create a solution with the lowest freezing point?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":34354,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":34355,"m":22,"set":{"q":"Give the name of the mineral for all of the following 4 chemical formulas: 1. KCl 2. Fe2O3 3. FeS2 4. BaSO4","a.t":"1. Sylvite, 2. Hematite, 3. Pyrite, 4. Barite"}},
 {"i":34356,"m":23},
 {"i":34357,"m":24,"set":{"q":"Which of the following situations would result in decreased production of tryptophan and increased breakdown of lactose?","c.Z":"Tryptophan low lactose high"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

@@ -177,7 +177,7 @@
 {"i":87174,"m":10},
 {"i":87175,"m":11,"set":{"q":"Rank the following 4 enzymes used in glycolysis in chronological order. 1) Enolase; 2) Phosphoglycerate kinase; 3) Hexokinase; 4) Phosphofructokinase"}},
 {"i":87176,"m":12,"set":{"a.ax":["N_A"]}},
-{"i":87177,"m":13,"set":{"q":"The Equipartition Theorem states that every quadratic degree of freedom contributes what factor of the Ideal Gas Constant R to Total Internal Energy?","a.ax":["1/2 R"]}},
+{"i":87177,"m":13,"set":{"a.ax":["1/2 R"]}},
 {"i":87178,"m":14,"order":["s","f","qt","n","q","a","c"]},
 {"i":87179,"m":15},
 {"i":87180,"m":16},

@@ -5028,6 +5028,67 @@
     const turned = keys.map((k) => k.match(/^([1-9](?:\s*,\s*[1-9])+)\s*\([^()]*\)$/)).find(Boolean);
     if (turned) add(t, { ...question, answer: { ...question.answer, text: turned[1] } });
     if (both) add(t, { ...question, answer: { ...question.answer, text: both[1] } });
+    // From the players' "I was right" clicks, where two readers working apart
+    // were both certain a moderator would take the answer (December 28, 2026):
+    // "11 to 9" for the ratio 11/9
+    const ratio = /\bratio\b|\bodds\b/i.test(q) && t.match(/^(\d+(?:\.\d+)?)\s+to\s+(\d+(?:\.\d+)?)$/i);
+    if (ratio && keys.some((k) => k.replace(/\s/g, '') === `${ratio[1]}/${ratio[2]}`)) add(`${ratio[1]}/${ratio[2]}`);
+    // "17/25" for 0.68 m and "10/3" for 3 1/3 hours, not where the question
+    // asks for a decimal or a rounded number, or gives the fraction itself
+    // (3/6 for 1/2 stays Close, as an unreduced fraction does everywhere)
+    const over = t.replace(VULGAR_RE, (m, digit, f) => (digit ? m : VULGAR[f])).match(/^(-?)(\d{1,4})\s*\/\s*(\d{1,4})$/);
+    const common = (m, n) => (n ? common(n, m % n) : m);
+    if (over && +over[3] > 1 && common(+over[2], +over[3]) === 1 && !/\b(?:decimal|nearest|percent|round(?:ed)?|significant|sig\.? figs?|scientific notation)\b/i.test(q) && !q.replace(/\s/g, '').includes(`${over[2]}/${over[3]}`)) {
+      const value = +over[2] / +over[3], whole = Math.floor(value), rest = +over[2] % +over[3];
+      if (Number.isInteger(+(value * 10000).toFixed(6))) add(`${over[1]}${value}`);
+      if (whole && rest && keys.some((k) => /\d\s+\d+\/\d/.test(k)) && !/\bmixed\b/i.test(q)) add(`${over[1]}${whole} ${rest}/${over[3]}`);
+    }
+    // "-8 a b^2 c sqrt(5c)" for -8ab^2 c√(5c): a product spaced out
+    if (/^-?\d*(?:\.\d+)?\s*(?:[a-z](?:\^\(?-?\w+\)?)?\s+)+(?:[a-z](?:\^\(?-?\w+\)?)?|(?:sqrt|√)\s*\(?\w+\)?)$/i.test(t) && /[a-z]\s/i.test(t)
+      && keys.some((k) => /^[-−–]?\d*[a-z](?:\^\(?-?\w+\)?)?[a-z√ ]/i.test(k) && !/[a-z]{4}/i.test(k.replace(/sqrt/gi, '')))) add(t.replace(/\s+/g, ''));
+    // "cube root 7" for the cube root of 7
+    if (/\broot\s+(?!of\b)[\d(a-z]/i.test(t) && keys.some((k) => /[√∛]|\b(?:sqrt|cbrt|root)\b/i.test(k))) add(t.replace(/\b((?:square|cube)\s+root)\s+(?!of\b)(?=[\d(a-z])/gi, '$1 of '));
+    // "cos(x) + isin(x)"
+    if (/\bi(?=(?:sin|cos)\b)/.test(t)) add(t.replace(/\bi(?=(?:sin|cos)\b)/g, 'i '));
+    // "xrays", and an ordinal in figures inside a name ("newtons 3rd law")
+    if (/\bxrays?\b/i.test(t)) add(t.replace(/\bx(?=rays?\b)/gi, 'x-'));
+    const nth = t.replace(/\b([1-9])(?:st|nd|rd|th)\b/gi, (m, d) => ['first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth'][d - 1]);
+    if (nth !== t && /[a-z]{4}/i.test(t)) add(nth);
+    // "Faraday's law of electromagnetic induction" for his law of induction
+    if (/\blaw\s+of\s+electromagnetic\s+induction\b/i.test(t) && keys.some((k) => /faraday/i.test(k))) add(t.replace(/electromagnetic\s+/i, ''));
+    // "1" for the first law, where the question asks which law
+    if (/^[0-3]$/.test(t) && /\b(?:which|what)\s+(?:of\s+\S+\s+)?(?:\w+\s+)?laws?\b/i.test(q) && !detectItemCount(q)) {
+      const word = ['zeroth', 'first', 'second', 'third'][+t];
+      if (keys.some((k) => new RegExp(`^(?:the\\s+)?${word}\\b`, 'i').test(k))) add(word);
+    }
+    // "doesn't change" for REMAINS THE SAME, and "remains the same" in a part keyed SAME
+    if (/^(?:it\s+)?(?:does\s*n['’]?t|does\s+not|do\s*n['’]?t|do\s+not)\s+change$/i.test(t)) { add('no change'); add('remains the same'); }
+    if (/[;,]|\d\)/.test(t) && keys.some((k) => /(?:^|[;,)]\s*)same(?=\s*(?:;|,|$))/i.test(k))) add(t.replace(/\b(?:remains?|stays?|is|be)\s+the\s+same\b/gi, 'same'));
+    // "2n = 63", where the question says what 2n is
+    const equal = t.match(/^(\d[a-z])\s*=\s*(-?[\d.,/]+)$/i);
+    if (equal && new RegExp(`(?:^|[^\\w])${equal[1]}\\s*=`, 'i').test(q)) add(equal[2]);
+    // the items by name run together, "glycolysis pyruvate oxidation krebs
+    // cycle", "population 1 population 2"
+    const told = [...q.matchAll(/(?:^|[\s,;:?(])[1-9][).:]\s*([^;,?]+?)(?=\s*(?:[;,.?]|\band\b|\s[1-9][).:]|$))/g)].map((m) => normalize(m[1])).filter((x) => x.length > 3);
+    if (told.length > 2 && new Set(told).size === told.length && !/[,;/<>]|\band\b/i.test(t)) {
+      const find = told.map((x, i) => [x, i]).sort((a, b) => b[0].length - a[0].length), got = [];
+      let left = normalize(t);
+      while (left) {
+        const hit = find.find(([x]) => left === x || left.startsWith(`${x} `));
+        if (!hit || got.includes(hit[1] + 1)) { got.length = 0; break; }
+        got.push(hit[1] + 1); left = left.slice(hit[0].length).trim();
+      }
+      if (got.length > 1) add(got.join(', '));
+    }
+    // "main sequence star, red giant, white dwarf" where the key has MAIN
+    // SEQUENCE and the question's list "main sequence star"
+    const parts = question.answer.text.split(/\s*;\s*/).map((k) => normalize(k));
+    const listed = (q.match(/:\s*([^:]*;[^:]*)$/) || [0, ''])[1].split(/\s*;\s*|\?\s*/).map((x) => normalize(x.replace(/^(?:and|or)\s+/i, ''))).filter(Boolean);
+    if (parts.length > 1 && listed.length >= parts.length && !/\d/.test(question.answer.text)) {
+      const typedParts = t.split(/\s*[;,]\s*/).map((x) => normalize(x));
+      const full = parts.map((k) => { const hit = listed.filter((x) => x === k || x.startsWith(`${k} `)); return hit.length === 1 ? hit[0] : null; });
+      if (typedParts.length === parts.length && full.every(Boolean) && full.some((x, i) => x !== parts[i]) && typedParts.every((x) => full.includes(x) || parts.includes(x))) add(typedParts.map((x) => (full.includes(x) ? parts[full.indexOf(x)] : x)).join('; '));
+    }
     const us = american(t), keysUs = keys.map(american);
     if (us !== t.toLowerCase() || keysUs.some((k, i) => k !== keys[i].toLowerCase())) {
       const a = question.answer;
@@ -5047,6 +5108,10 @@
       const keys = [question.answer.text, ...(question.answer.accept || [])].map(String);
       if (keys.some((k) => new RegExp(`(?:√|sqrt)\\s*\\(?\\s*${under[1]}(?!\\d)`, 'i').test(k)) && !keys.some((k) => /(?:√|sqrt)\s*\(?\s*[-−–]/i.test(k))) return { correct: false, matched: null, rejected: false };
     }
+    // ("x = +-sqrt7" for −√7: both signs are not the one)
+    if (question && question.answer && question.format !== 'MC' && /^(?:[a-z]\s*=\s*)?\+\s*\/?\s*[-−–]\s*(?:\d|√|sqrt|\()/i.test(String(userInput).trim()) && ![question.answer.text, ...(question.answer.accept || [])].some((k) => /±|\+\s*\/?\s*[-−–]|plus\s+or\s+minus|\band\b|[,;]/i.test(String(k)))) return { correct: false, matched: null, rejected: false };
+    // ("100" for "what fraction" keyed 1, which is also taken as 100%)
+    if (digits && /\bfraction\b/i.test(question.question || '') && !/%|\bpercent/i.test(`${question.question} ${question.answer.text}`) && (question.answer.accept || []).some((k) => /\d\s*%/.test(String(k)))) question = { ...question, answer: { ...question.answer, accept: question.answer.accept.filter((k) => !new RegExp(`(?:^|[^\\d.])${digits[1]}\\s*%`).test(String(k))) } };
     // (an article is no answer: "a" for TYPE IA)
     if (question && question.answer && /^\s*(?:an?|the|of|and|or)\s*$/i.test(String(userInput)) && question.format !== 'MC' && !/[1-9IVX][).:]\s*A\b/.test(question.question || '') && ![question.answer.text, ...(question.answer.accept || [])].some((k) => String(k).trim().toLowerCase() === String(userInput).trim().toLowerCase())) return { correct: false, matched: null, rejected: false };
     const first = checkAnswerOnce(question, userInput);

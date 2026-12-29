@@ -287,7 +287,7 @@
 {"i":15310,"s":"math","f":"SA","qt":"tossup","n":21,"q":"If it takes 10 builders 10 days to build 10 boats, how long does it take 5 builders to build 20 boats?","a":{"t":"40"},"pg":15},
 {"i":15311,"s":"math","f":"SA","qt":"bonus","n":21,"q":"An arithmetic sequence has first term 1, and the sum of its first 100 terms is 2000. What is the value of the common difference between adjacent terms?","a":{"t":"38/99"},"pg":15},
 {"i":15312,"s":"chem","f":"MC","qt":"tossup","n":22,"q":"Which of the following pairs of compounds could be used to set up an effective buffer?","a":{"t":"HF and NaF","l":"W"},"c":{"W":"HF and NaF","X":"HCl and NaCl","Y":"HBr and NaBr","Z":"HI and NaI"},"pg":15},
-{"i":15314,"s":"bio","f":"SA","qt":"tossup","n":23,"q":"Paracoumaryl alcohol is a monomer of what compound in the secondary cell wall of plants that provides compressive strength and stiffness?","a":{"t":"Lignin"},"pg":16},
+{"i":15314,"s":"bio","f":"SA","qt":"tossup","n":23,"q":"Paracoumaryl alcohol is the monomer of what compound in the secondary cell wall of plants that provides compressive strength and stiffness?","a":{"t":"Lignin"},"pg":16},
 {"i":15315,"s":"bio","f":"SA","qt":"bonus","n":23,"q":"During late telophase in plant cell mitosis, the microtubules of the daughter cells form what structure that guides Golgi vesicles that eventually form the cell plate?","a":{"t":"Phragmoplast"},"pg":16}]},
 {"rl":"Round_4","r":4,"u":"https://lebot.djiang.xyz/packets/MIT-2022/Round_4.pdf","q":[
 {"i":15316,"s":"math","f":"SA","qt":"tossup","n":1,"q":"Emily has a bag of marbles, with 4 each of 3 different colors. She draws two marbles randomly out of the bag without replacement. What is the probability that they are different colors?","a":{"t":"8/11"},"pg":1},

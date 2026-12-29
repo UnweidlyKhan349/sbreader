@@ -127,7 +127,7 @@
 {"i":33361,"m":44,"set":{"q":"Which of the following is NOT a product of beta minus decay?","a.t":"Photon"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":33362,"m":45,"set":{"q":"Which of the following describes the spontaneity of the dissolution of ammonium nitrate?","a.t":"Spontaneous only at high temperatures"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":33363,"m":0,"set":{"q":"If a photon has a high enough energy, it may convert near a nucleus into an electron and a positron. What is the name of this process?","a.t":"PAIR PRODUCTION","a.ax":["pair creation","electron-positron pair production"]}},
+{"i":33363,"m":0,"set":{"q":"If a photon has a high enough energy, it may spontaneously convert to an electron and a positron. What is the name of this process?","a.t":"PAIR PRODUCTION","a.ax":["pair creation","electron-positron pair production"]}},
 {"i":33364,"m":1,"set":{"q":"Let c be the speed of light. Particle A, which is traveling at a speed of 0.5c in the +x direction, is moving toward particle B, which is traveling at a speed of 0.5c in the – x direction. In A's reference frame, what is the speed of particle B?","a.t":"0.8c"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":33365,"m":2,"set":{"q":"What phenomenon occurs when excess root pressure causes droplets of xylem sap to accumulate on the edges of plant leaves?","a.t":"GUTTATION"}},
 {"i":33366,"m":3,"set":{"q":"Identify all of the following three eukaryotic cellular structures which have a “9 + 2” arrangement of microtubules: 1) Flagella; 2) Centrioles; 3) Basal body.","a.t":"1 ONLY"}},
@@ -549,7 +549,7 @@
 {"i":69794,"m":5,"set":{"q":"Which of the following best describes Cordilleran -type mountain building?","a.t":"Volcanic island arcs and other pieces of crust accrete onto a continent"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69795,"m":13,"set":{"q":"A circuit at steady-state contains a 6-volt battery, a 2-ohm resistor, and a 4-henry inductor in series. In joules, how much energy is stored in the inductor?"}},
 {"i":69796,"m":19,"set":{"q":"What is the largest integer value of n such that 3^n divides 100 factorial?","a.t":"48"}},
-{"i":69797,"m":22,"set":{"s":"phys","q":"Researchers at the University of Chicago working with the Pierre Auger Observatory are studying high energy particles that shower down on Earth. What is the name of these high energy particles that travel near the speed of light and are often composed of protons and atomic nuclei?","a.ax":["cosmic radiation"]}}],
+{"i":69797,"m":22,"set":{"s":"phys","q":"Researchers at the Pierre Auger Observatory at the University of Chicago are studying high energy particles that shower down on Earth. What is the name of these high energy particles that travel near the speed of light and are often composed of protons and atomic nuclei?","a.ax":["cosmic radiation"]}}],
 [
 {"i":69798,"m":0,"set":{"q":"In general relativity, what four-dimensional manifold is used to explain relativistic effects and is warped by very massive objects?","a.t":"SPACETIME"}},
 {"i":69799,"m":7,"set":{"q":"Find the x-coordinate of the point of inflection of the graph y = x^3 – 5x^2 + 6x + 2.","a.t":"5/3"}},

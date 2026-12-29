@@ -48,7 +48,7 @@
 {"i":20454,"s":"chem","f":"SA","qt":"bonus","n":23,"q":"To the nearest degree, what is the bond angle in sulfur trioxide?","a":{"t":"120"},"pg":12}]},
 {"rl":"NNHS 2020-21 Round 2 (done)","r":2,"u":"https://lebot.djiang.xyz/packets/NNHS%20Rounds/NNHS%20Rounds%201-4%20%28Regionals%20RR%29/NNHS%202020-21%20Round%202%20%28done%29.pdf","q":[
 {"i":20455,"s":"phys","f":"SA","qt":"tossup","n":1,"q":"What is the speed of a 5-kilogram particle with a kinetic energy of 10 joules?","a":{"t":"2 METERS PER SECOND","ac":["2"],"ax":["2 m/s"]},"pg":1},
-{"i":20457,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"In a grassland ecosystem, primary producers fix a total of 10,000 kilojoules of light energy and use 4,000 kilojoules of energy on cellular respiration. What is the net primary production of this ecosystem?","a":{"t":"6000 KILOJOULES"},"pg":1},
+{"i":20457,"s":"bio","f":"SA","qt":"tossup","n":2,"q":"In a grassland ecosystem, primary producers absorb a total of 10,000 kilojoules of light energy and use 4,000 kilojoules of energy on cellular respiration. What is the net primary production of this ecosystem?","a":{"t":"6000 KILOJOULES"},"pg":1},
 {"i":20456,"s":"phys","f":"MC","qt":"bonus","n":1,"q":"Which of the following quantities has the same units as energy?","a":{"t":"Torque","l":"W"},"c":{"W":"Torque","X":"Angular momentum","Y":"Acceleration","Z":"Mass"}},
 {"i":20458,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"Known as the ‘pacemaker’ of the heart, what node in the heart initiates atrial contraction?","a":{"t":"SINOATRIAL NODE","ac":["SA NODE"],"ax":["sinus node"]},"pg":1},
 {"i":20459,"s":"ess","f":"SA","qt":"tossup","n":3,"q":"The Earth’s inner core is primarily composed of iron and what other element?","a":{"t":"NICKEL"},"pg":2},

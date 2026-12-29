@@ -402,7 +402,7 @@
 {"i":84946,"m":32,"set":{"q":"Order the following three objects by increasing time taken to travel down a ramp: 1) Uniform solid cylinder of length 3 m; 2) Uniform sphere of radius 4 m; 3) Uniform shell of radius 2 m."}},
 {"i":84947,"m":33},
 {"i":84948,"m":34,"set":{"f":"MC","q":"Yaw error is the angle difference between the direction a wind turbine's rotor faces and the actual direction of the wind. In wind energy generation, the loss due to yaw error is generally expressed as a power law directly proportional to which of the following trigonometric functions of the error?","c":true,"c.W":"Sine","c.X":"Cosine","c.Y":"Tangent","c.Z":"Cotangent","a.t":"Cosine","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
-{"i":84949,"m":35,"set":{"s":"chem","f":"SA","q":"Order the following four biomass fuels by increasing entropy in their standard states per gram: 1) Methanol; 2) Biomethane; 3) Hydrogen-rich syngas; 4) Torrefied pellets."}},
+{"i":84949,"m":35,"set":{"s":"chem","f":"SA","q":"Order the following four biomass fuels by increasing entropy in their standard states per gram: 1) Methanol; 2) Biomethane; 3) Syngas; 4) Torrefied pellets."}},
 {"i":84950,"m":36,"set":{"q":"Identify all of the following three factors that favor plastic deformation over brittle deformation in crustal rocks: 1) Higher temperature; 2) Higher strain rate; 3) Higher fluid content."}},
 {"i":84951,"m":37,"set":{"q":"Sophia is gazing out at the cosmos and notices that the universe is expanding. Bored, she decides to decrease the critical density of the universe. Identify all of the following changes that would help her achieve this goal: 1) Increasing the gravitational constant; 2) Decreasing hubble’s constant; 3) Increasing the speed of light."}},
 {"i":84952,"m":38},

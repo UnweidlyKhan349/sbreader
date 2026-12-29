@@ -458,7 +458,7 @@
 {"i":45628,"m":32,"set":{"a.ax":["Magnus force"]}},
 {"i":45629,"m":33,"set":{"q":"Eshaan is designing a rollercoaster that consists of a circular loop-de-loop. If the loop-de-loop has a radius of 20 m, then to the nearest meter, what is the minimum height the rollercoaster must start at to make it through the loop-de-loop?"}},
 {"i":45630,"m":34,"set":{"s":"phys"}},
-{"i":45631,"m":35,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":45631,"m":35,"set":{"s":"chem","q":"Students at Thomas Jefferson’s Chemistry and Nanotechnology lab are studying lithium-ion batteries. Which of the following is commonly used as the cathode in commercial lithium-ion batteries?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":45632,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":45633,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":45634,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

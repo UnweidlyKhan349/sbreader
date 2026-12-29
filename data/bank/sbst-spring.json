@@ -1,6 +1,6 @@
 [
 {"rl":"Spring Tournament Round 1","r":1,"u":"https://lebot.djiang.xyz/packets/SBST%20%28Spring%29/Spring%20Tournament%20Round%201.pdf","q":[
-{"i":27246,"s":"ess","f":"SA","qt":"tossup","n":1,"q":"What type of supernova occurs when there is runaway fusion in a secondary white dwarf after enough mass transfer from a giant star?","a":{"t":"TYPE IA SUPERNOVA","ax":["sn ia"]},"pg":1},
+{"i":27246,"s":"ess","f":"SA","qt":"tossup","n":1,"q":"What type of supernova occurs when there is runaway fusion in a secondary white dwarf after enough mass transfer from a giant star?","a":{"t":"TYPE IA SUPERNOVA","ax":["sn ia","type 1a"]},"pg":1},
 {"i":27247,"s":"ess","f":"MC","qt":"bonus","n":1,"q":"Which of the following air masses is most likely to be present above western Washington in February?","a":{"t":"Maritime polar","l":"X"},"c":{"W":"Maritime tropical","X":"Maritime polar","Y":"Continental tropical","Z":"Continental polar"},"pg":1},
 {"i":27248,"s":"math","f":"SA","qt":"tossup","n":2,"q":"How many games need to be played in a single-elimination tournament to declare a winner from 16 teams?","a":{"t":"15"},"pg":1},
 {"i":27249,"s":"math","f":"SA","qt":"bonus","n":2,"q":"Two concentric circles have radii of 5 and 12. What is the area of the region in between the circles?","a":{"t":"119π"},"pg":1},

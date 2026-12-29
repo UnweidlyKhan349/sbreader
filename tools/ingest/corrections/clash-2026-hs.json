@@ -591,7 +591,7 @@
 {"i":46316,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46317,"m":17},
 {"i":46318,"m":18},
-{"i":46319,"m":19,"set":{"q":"Stars are round because outward pressure balances gravity, allowing them to maintain shape, achieving what astrophysical state?","a.ax":["hydrostatic balance","GRAVITATIONAL EQUILIBRIUM"]}},
+{"i":46319,"m":19,"set":{"a.ax":["hydrostatic balance","GRAVITATIONAL EQUILIBRIUM"]}},
 {"i":46320,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46321,"m":21},
 {"i":46322,"m":22,"set":{"q":"Which of the following properly describes the number 3 - √2?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

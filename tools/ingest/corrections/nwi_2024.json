@@ -58,7 +58,7 @@
 {"i":22811,"m":14},
 {"i":22813,"m":16,"set":{"a.ax":["montreal protocol on substances that deplete the ozone layer","Montreal treaty"]}},
 {"i":22812,"m":15,"set":{"q":"Which of the following values is closest to the pH of a 1 molar solution of acetic acid, given that the pKa of acetic acid is 4.8?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":22814,"m":17,"set":{"s":"ess","q":"The gas ozone is most potent in absorbing radiation from which of the following portions of the electromagnetic spectrum?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":22814,"m":17,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22815,"m":18},
 {"i":22816,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22817,"m":20},

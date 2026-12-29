@@ -344,7 +344,7 @@
 [
 {"i":93227,"m":0,"set":{"n":20}}],
 [
-{"i":93228,"m":0,"set":{"n":21}}],
+{"i":93228,"m":0,"set":{"n":21,"a.ax":["gamma"]}}],
 [
 {"i":93229,"m":0,"set":{"n":22,"q":"Evaluate 100!/98!."}}],
 [
@@ -3846,7 +3846,7 @@
 [
 {"i":94897,"m":0,"set":{"n":1703},"sub":{"a":["t","l"]}}],
 [
-{"i":94898,"m":0,"set":{"n":1704,"q":"The LIGO uses large interferometers in an attempt to detect what astronomic phenomena?","a.t":"GRAVITATIONAL WAVES","a.ax":["gravitational radiation"]}}],
+{"i":94898,"m":0,"set":{"n":1704,"a.t":"GRAVITATIONAL WAVES","a.ax":["gravitational radiation"]}}],
 [
 {"i":94899,"m":0,"set":{"n":1705}}],
 [
