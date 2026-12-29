@@ -9,7 +9,7 @@
 "48794":{"c":{"W":"Kupffer cell","X":"mast cell","Y":"eosinophile (pronounced: E-O-sin-o-fill)","Z":"fibroblast"},"al":"Z) FIBROBLAST"},
 "48795":{"al":"PROTONS (ACCEPT: ELECTRONS OR PROTONS) (DO NOT ACCEPT: PROTONS PLUS ELECTRONS)"},
 "48798":{"al":"10 (Solution: current = watts/volts; 1200/120 = 10 ampere)"},
-"48800":{"al":"Y) SPIRAL"},
+"48800":{"c":{"W":"elliptical","X":"irregular","Y":"spiral","Z":"barred spiral"},"al":"Y) SPIRAL"},
 "48801":{"al":"24 (Solution: A = 1/2 bh; 1/2 (6)(8); = 24)"},
 "48802":{"al":"Y) 43,173 (Solution: sum of the numbers divisible by 3)"},
 "48807":{"al":"W) BIT"},

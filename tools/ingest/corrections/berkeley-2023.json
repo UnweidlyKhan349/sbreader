@@ -206,7 +206,7 @@
 {"i":50618,"m":15,"set":{"q":"Identify all of the following three functions that are odd about the origin: 1) e^(x^2); 2) sin(x^3); 3) cos x.","a.ax":["function 2","sin(x^3)"]}},
 {"i":50619,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50620,"m":17},
-{"i":50621,"m":18},
+{"i":50621,"m":18,"set":{"q":"In a plant population, orange flowers are dominant to white flowers. In a population of 100 flowers in Hardy-Weinberg equilibrium, 25% show the recessive phenotype. How many flowers are homozygous dominant?"}},
 {"i":50622,"m":19,"set":{"c.W":"Coomassie blue"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50623,"m":20},
 {"i":50624,"m":21},

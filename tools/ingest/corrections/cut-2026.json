@@ -161,7 +161,7 @@
 {"i":37820,"m":9},
 {"i":37821,"m":10,"set":{"a.t":"2, 3, 1"}},
 {"i":37822,"m":11,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":37823,"m":12,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":37823,"m":12,"set":{"q":"Sickle cell anemia is caused by the substitution of glutamic acid with which of the following?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":37824,"m":13},
 {"i":37825,"m":14,"set":{"c.W":"sp^3d and seesaw","c.X":"sp^3d and t-shaped","c.Y":"sp^3d^2 and seesaw","c.Z":"sp^3d^2 and t-shaped","a.t":"sp^3d and t-shaped"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":37826,"m":15},

@@ -594,7 +594,7 @@
 {"i":31780,"m":27,"set":{"s":"chem","a.t":"2,3,4","a.ax":["COMBUSTION OF METHANE, RUSTING OF IRON, REDOX REACTION WITH ZINC AT ANODE AND COPPER AT CATHODE"]}},
 {"i":31781,"m":28,"set":{"q":"What is the derivative of (2x - 3)^4?","a.t":"8(2x - 3)^3"}},
 {"i":126635,"m":29,"order":["qt","n","s","f","q","a","pg"]},
-{"i":31782,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":31782,"m":30,"set":{"c.Z":"Phosphorus"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31783,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31784,"m":32,"set":{"q":"All of the following characteristics are typical of r - selected species except"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":85918,"m":33},

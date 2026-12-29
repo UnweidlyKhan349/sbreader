@@ -58,7 +58,7 @@
 {"i":43843,"m":21,"set":{"c.Z":"The electronegativity of chlorine","a.t":"The electronegativity of chlorine","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":43845,"m":23,"set":{"a.t":"Clathrates","a.ax":["clathrate compounds"]}},
 {"i":43846,"m":24,"set":{"a.t":"Bromine"}},
-{"i":43847,"m":25,"set":{"a.t":"9:6:1","a.ax":["9 to 6 to 1"]}},
+{"i":43847,"m":25,"set":{"q":"A molecule has 2 chlorine atoms. What is the ratio of the intensities of the three peaks at M, M+2, and M+4 in the molecular ion region?","a.t":"9:6:1","a.ax":["9 to 6 to 1"]}},
 {"i":43848,"m":26,"set":{"c.W":"The bond has one bonding MO, one antibonding MO, and one nonbonding MO","c.X":"The bond has two bonding MO’s and two antibonding MO’s","c.Y":"The bond has one bonding MO and one antibonding MO","a.t":"The bond has one bonding MO, one antibonding MO, and one nonbonding MO","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":43849,"m":27,"set":{"a.t":"3"}},
 {"i":43850,"m":28,"set":{"f":"SA","a.t":"2nd Law of Thermodynamics","a.ax":["second law","2nd law"]}},

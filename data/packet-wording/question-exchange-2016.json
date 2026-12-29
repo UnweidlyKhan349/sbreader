@@ -494,7 +494,7 @@
 "96213":{"c":{"W":"compressed natural gas","X":"reformulated gasoline","Y":"hydrogen","Z":"Methanol"}},
 "96215":{"c":{"W":"Zn","X":"Cl^-","Y":"Br2","Z":"A mixture of PbSO4 and H2O"},"al":"W"},
 "96216":{"q":"The wavelength of yellow light is 600 nanometers. What is the wavelength in centimeters: (use scientific notation"},
-"96219":{"al":"buckminsterfullerene (or buckyballs)"},
+"96219":{"q":"Name the compound that has a formula of C60.","al":"buckminsterfullerene (or buckyballs)"},
 "96222":{"al":"Diamagnetic"},
 "96223":{"al":"GULF OF MEXICO, ATLANTIC OCEAN (ACCEPT: GULF OF ST. LAWRENCE), PACIFIC OCEAN (ACCEPT: SEA OF CORTEZ, GULF OF CALIFORNIA)"},
 "96227":{"q":"What is the 29½ days it takes the Moon to complete an orbit around the Earth called?"},

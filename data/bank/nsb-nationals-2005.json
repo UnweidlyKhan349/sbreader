@@ -22,7 +22,7 @@
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3556","q":[
 {"i":89035,"s":"ess","f":"MC","qt":"tossup","n":6,"q":"Which of the following would give the best indication of how a rock was formed:","c":{"W":"structure and color","X":"mineralogy and texture","Y":"structure and weight","Z":"shape and size"},"a":{"t":"mineralogy and texture","l":"X"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3556","q":[
-{"i":89036,"s":"ess","f":"SA","qt":"bonus","n":6,"q":"During which equinoxes are day and night of equal length around the world:","a":{"t":"AUTUMNAL AND VERNAL EQUINOXES","ax":["VERNAL AND AUTUMNAL EQUINOXES","spring and fall equinoxes","March and September equinoxes"]}}]},
+{"i":89036,"s":"ess","f":"SA","qt":"bonus","n":6,"q":"During which equinoxes are day and night of equal length around the world:","a":{"t":"AUTUMNAL AND VERNAL EQUINOXES","ax":["VERNAL AND AUTUMNAL EQUINOXES","spring and fall equinoxes","March and September equinoxes","vernal and fall equinoxes","spring and autumnal equinoxes"]}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/tossup/3557","q":[
 {"i":89037,"s":"ess","f":"MC","qt":"tossup","n":7,"q":"Water covers what percent of the earth's surface?","c":{"W":"25%","X":"55%","Y":"40%","Z":"70%"},"a":{"t":"70%","l":"Z"}}]},
 {"rl":"Round 2","r":2,"u":"https://scibowldb.com/bonus/3557","q":[
@@ -920,7 +920,7 @@
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3386","q":[
 {"i":89487,"s":"chem","f":"MC","qt":"tossup","n":11,"q":"Which of the following hydrocarbons is an example of an alkyne:","c":{"W":"ethane","X":"ethylene","Y":"acetylene","Z":"benzene"},"a":{"t":"acetylene","l":"Y"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3386","q":[
-{"i":89488,"s":"chem","f":"SA","qt":"bonus","n":11,"q":"What is the allotropic form of phosphorous that is a white waxy solid that reacts violently with air?","a":{"t":"WHITE PHOSPHOROUS","ax":["white phosphorus","yellow phosphorus"]}}]},
+{"i":89488,"s":"chem","f":"SA","qt":"bonus","n":11,"q":"What is the allotropic form of phosphorus that is a white waxy solid that reacts violently with air?","a":{"t":"WHITE PHOSPHORUS","ax":["white phosphorus","yellow phosphorus"]}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3387","q":[
 {"i":89489,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"At the North and South poles, which of the following correctly describes apparent motion of the stars:","c":{"W":"they move in circles parallel with the horizon","X":"they rise and set vertically","Y":"they remain stationary","Z":"they rise and set at an angle to the horizon"},"a":{"t":"they move in circles parallel with the horizon","l":"W"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3387","q":[

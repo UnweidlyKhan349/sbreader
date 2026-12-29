@@ -187,7 +187,7 @@
 {"i":18644,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18645,"m":2},
 {"i":18646,"m":4},
-{"i":18647,"m":5},
+{"i":18647,"m":5,"set":{"q":"Owen is burning a gas sample containing hydrogen and oxygen gas. If the reaction goes to completion with neither gas left over and the sample initially contained 6 grams of hydrogen, then to the nearest gram, what was the initial mass of the oxygen gas in the container?"}},
 {"i":18648,"m":6,"set":{"a.t":"Stratovolcano"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18649,"m":7,"set":{"a.t":"Playa"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18650,"m":8,"set":{"a.ax":["INTERFERENCE"]}},

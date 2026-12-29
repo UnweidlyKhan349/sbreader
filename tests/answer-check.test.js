@@ -1078,6 +1078,25 @@ test('more units written out: decibels, webers, lux, grays, becquerels, sieverts
   assert.ok(!isCorrect('3 Gy', '3 sieverts'));
 });
 
+test('a labelled part that lists items needs all of them', () => {
+  const question = 'Answer these: 1) What is the point group? 2) Identify all of the following that are true: 1) One; 2) Two; 3) Three.';
+  const key = '1) D6h; 2) 1 AND 2';
+  for (const typed of ['1) D6h; 2) 1', '1) D6h, 2) 1', '1) D6h; 2) 2 only', 'D6h; 1', '1) D6h; 2) 1 and', '1) D6h; 2) 1 and 3']) {
+    assert.ok(!isCorrect(key, typed, { question }), `${typed} for ${key}`);
+  }
+  for (const typed of ['1) D6h; 2) 1 and 2', '1) D6h, 2) 1, 2', 'D6h; 1, 2', 'D6h; 2 and 1']) assert.ok(isCorrect(key, typed, { question }), `${typed} for ${key}`);
+  // a part whose key is one item is not touched, nor an accept with one
+  const two = 'Answer these: 1) Identify all of the following that are true: 1) One; 2) Two; 3) Three. 2) Identify all of the following that are false: 1) Four; 2) Five; 3) Six.';
+  assert.ok(isCorrect('1) 1 AND 2; 2) 2 ONLY', '1) 1 and 2; 2) 2', { question: two }));
+  assert.ok(!isCorrect('1) 1 AND 2; 2) 2 ONLY', '1) 1; 2) 2', { question: two }));
+  // a bare number under its own label
+  assert.ok(isCorrect('1) ASTIGMATISM; 2) 3 ONLY', '1) astigmatism; 2) 3', { question }));
+  assert.ok(isCorrect('9; 5', '1) 9; 2) 5'));
+  for (const typed of ['1) astigmatism; 2) 2', '2) astigmatism; 1) 3', '1) myopia; 2) 3']) assert.ok(!isCorrect('1) ASTIGMATISM; 2) 3 ONLY', typed, { question }), typed);
+  assert.ok(!isCorrect('9; 5', '1) 5; 2) 9', { question: 'What are the mean and the range, respectively?' }));
+  assert.ok(isCorrect(key, 'D6h; 3', { question, accept: ['D6h; 3'] }));
+});
+
 test('across the corpus, another question\'s answer passes only where it is the same answer (snapshot)', () => {
   const { crossAccepts } = require('../tools/grader-cross-check.js');
   const expected = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, 'grader-cross-accepts.json'), 'utf8'));
@@ -1453,4 +1472,62 @@ test('one extreme to the other is an order, whatever the verb', () => {
     assert.ok(isCorrect(key, key.toLowerCase(), { question }), question);
     assert.ok(!isCorrect(key, wrong, { question }), `${wrong} for ${key}`);
   }
+});
+
+test('answers the players clicked "I was right" on, that two readers were sure of', () => {
+  const right = (key, typed, opts = {}) => assert.ok(isCorrect(key, typed, { question: '', ...opts }), `${typed} for ${key}`);
+  const wrong = (key, typed, opts = {}) => assert.ok(!isCorrect(key, typed, { question: '', ...opts }), `${typed} for ${key}`);
+  // a ratio said with "to", the right way round
+  const ratio = { question: 'What is the ratio of the volumes?' };
+  right('1/4', '1 to 4', ratio); right('9/11', '11 to 9', { ...ratio, accept: ['11/9'] });
+  wrong('1/4', '4 to 1', ratio); wrong('9/11', '11 to 9', ratio); wrong('1/4', '1 to 4', { question: 'What is the probability?' });
+  // a fraction for a decimal or a mixed number, in lowest terms
+  right('0.68 m', '17/25'); right('½ joule', '1/2'); right('3 1/3 HOURS', '10/3', { accept: ['10/3 HOURS', '3 1/3'] });
+  wrong('0.68 m', '34/50'); wrong('0.68 m', '16/25'); wrong('3 1/3 HOURS', '11/3', { accept: ['3 1/3'] });
+  wrong('0.68 m', '17/25', { question: 'To the nearest hundredth of a meter, how far is it?' });
+  // spacing in a product, roots and i sin x
+  right('-8ab^2 c√(5c)', '-8 a b^2 c sqrt(5c)'); wrong('-8ab^2 c√(5c)', '8 a b^2 c sqrt(5c)'); wrong('-8ab^2 c√(5c)', '-8 a b c sqrt(5c)');
+  right('∛7', 'cube root 7'); wrong('∛7', 'square root 7'); wrong('∛7', 'cube root 5');
+  right('cos x + i sin x', 'cos(x) + isin(x)'); wrong('cos x + i sin x', 'cos(x) - isin(x)');
+  // laws by number
+  const law = { question: 'Which law of thermodynamics says that energy is conserved?' };
+  right('FIRST LAW OF THERMODYNAMICS', '1', law); wrong('FIRST LAW OF THERMODYNAMICS', '2', law);
+  right('Newton’s third law of motion', 'newtons 3rd law', { accept: ['Newton’s third law'] }); wrong('Newton’s third law of motion', 'newtons 2nd law', { accept: ['third law'] });
+  right('Faraday’s law of induction', 'faraday’s law of electromagnetic induction', { accept: ['Faraday’s law'] });
+  // no change
+  right('REMAINS THE SAME', "doesn't change", { accept: ['NO CHANGE'] }); wrong('DECREASES', "doesn't change");
+  right('1) SAME; 2) DECREASE; 3) SAME', '1) remain the same 2) decrease 3) remain the same'); wrong('1) SAME; 2) DECREASE; 3) SAME', '1) remain the same 2) remain the same 3) decrease');
+  right('63', '2n=63', { question: 'If 2n = 7 x 9, find 2n.' }); wrong('63', '2n=62', { question: 'If 2n = 7 x 9, find 2n.' }); wrong('12', 'x = 12', { question: 'What is the second derivative of 6x^2 - 15 at x = 7?' });
+  // the items by name, run together
+  const order = { question: 'Order the following stages of cellular respiration: 1) Pyruvate oxidation; 2) Glycolysis; 3) Krebs cycle.' };
+  right('2, 1, 3', 'glycolysis pyruvate oxidation krebs cycle', order); wrong('2, 1, 3', 'pyruvate oxidation glycolysis krebs cycle', order); wrong('2, 1, 3', 'glycolysis pyruvate oxidation', order);
+  const carbenes = { question: 'Identify all of the following four carbenes that have unpaired electrons: 1) CCl2 2) CH2 3) C(CH3)2 4) C(OH)2.' };
+  wrong('2 AND 3', 'C(CH3)2 C(OH)2', carbenes);
+  const triangle = { question: 'A triangle with the three vertices, (4,0) (0,0) and (0,4) is which of the following? 1) Scalene; 2) Isosceles; 3) Right; 4) Equilateral' };
+  wrong('2 and 3', 'Scalene Isosceles', triangle); right('2 and 3', 'Isosceles Right', triangle);
+  right('X-RAYS; BETA RAYS; ALPHA RAYS', 'xrays, beta rays, alpha rays');
+  const life = { question: 'Put these in order for a star like the Sun: white dwarf; red giant; main sequence star?' };
+  right('MAIN SEQUENCE; RED GIANT; WHITE DWARF', 'main sequence star, red giant, white dwarf', life); wrong('MAIN SEQUENCE; RED GIANT; WHITE DWARF', 'red giant, main sequence star, white dwarf', life);
+  // both signs are not the one, and 100 is not the fraction 1
+  wrong('-√7', 'x=+-sqrt7'); wrong('-√7', '±√7'); right('±√7', '+-sqrt7');
+  wrong('1', '100', { question: 'What fraction of it is left?', accept: ['100%', 'all of it'] }); right('1', '100%', { question: 'What fraction of it is left?', accept: ['100%'] });
+});
+
+test('multiple choice takes the letter or the whole text of the choice', () => {
+  const mc = (right, others = ['Alpha', 'Beta', 'Gamma']) => ({ question: 'Which is it?', format: 'MC', choices: { W: right, X: others[0], Y: others[1], Z: others[2] }, answer: { text: right, letter: 'W', accept: [], reject: [] } });
+  const grade = (right, typed, others) => checkAnswer(mc(right, others), typed).correct;
+  for (const [right, typed] of [['30 percent', '30'], ['[Ar] 4s^1 3d^10', '4s^1 3d^10'], ['85 ohms', '85 ohm'], ['2x2 times 3x2', '2x2 3x2'], ['Ampere', 'amperes'], ['ln[A] vs time', 'ln vs time'], ['natural log of 2', 'natural log 2'],
+    ['Second to the second power', 'Second to the second'], ['Zeroth Law of Thermodynamics', 'zeroth law'], ['Does not exist', 'DNE'], ['elastic', 'elastic collision'], ['Third', '3'], ['Boson', 'bosons']]) {
+    assert.ok(!grade(right, typed), `${typed} for ${right}`);
+    for (const t of ['W', 'w)', right, right.toLowerCase(), `W) ${right}`]) assert.ok(grade(right, t), `${t} for ${right}`);
+  }
+  for (const [right, typed] of [['30 percent', '30%'], ['30%', '30'], ['[Ar] 4s^1 3d^10', '[ar]4s1 3d10'], ['[Ar] 4s^1 3d^10', 'Ar 4s1 3d10'], ['10 Ω', '10 ohms'], ['90°', '90 degrees'], ['stress/strain', 'stress over strain'], ['2^(2x) [2 to the 2x]', '2^(2x)'], ['Schrödinger', 'schrodinger'], ['Two', '2']]) {
+    assert.ok(grade(right, typed), `${typed} for ${right}`);
+  }
+});
+
+test('one part of an answer in labelled parts is not the answer', () => {
+  const question = '1) What is the name of the line with label A? 2) Order the following 3 types of glacial ice by increasing air content: 1) Neve 2) Firn 3) Snow';
+  for (const typed of ['2, 1, 3', '2 1 3', 'equilibrium line']) assert.ok(!isCorrect('1) Equilibrium line; 2) 2, 1, 3', typed, { question }), typed);
+  for (const typed of ['equilibrium line; 2, 1, 3', '1) equilibrium line 2) 2, 1, 3', 'equilibrium line, 2 1 3']) assert.ok(isCorrect('1) Equilibrium line; 2) 2, 1, 3', typed, { question }), typed);
 });

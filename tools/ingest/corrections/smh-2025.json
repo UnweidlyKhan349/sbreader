@@ -377,7 +377,7 @@
 {"i":28738,"m":15},
 {"i":28739,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":9,"q":"What name is given to asteroids that collect near the stable Lagrange points ahead and behind a planet along its orbit?","a":true,"a.t":"Trojans","a.ac":["trojan asteroids"],"a.ax":["jupiter trojans"],"pg":6},"order":["s","f","qt","n","q","a","pg"]},
 {"i":28740,"m":16},
-{"i":28741,"m":17,"set":{"q":"If sin θ = 1/3, then compute cos^4 θ.."}},
+{"i":28741,"m":17,"set":{"q":"If sin θ = 1/3, then compute cos^4 θ."}},
 {"i":28742,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":28743,"m":19,"set":{"a.t":"1, 3","a.ax":["base and sugar"]}},
 {"i":28744,"m":20},

@@ -69,7 +69,7 @@
 {"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/pre-parsing/Questions.csv?plain=1","q":[
 {"i":98756,"s":"energy","f":"SA","qt":"tossup","n":263,"q":"What U.S. state was the first to use DNA to capture a serial rapist/murderer?","a":{"t":"Virginia"},"x":"Energy trivia left out on December 13, 2026 (owner rule): random DNA forensics first trivia"}
 ]},
-{"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
+{"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl", "q":[
 {"i":98757,"s":"energy","f":"SA","qt":"bonus","n":263,"q":"Who was the first person in the United States to be executed for a murder conviction based on DNA evidence?","a":{"t":"Timothy Wilson Spencer","ac":["Spencer","Timothy Spencer","Southside Strangler\""]},"x":"Energy trivia left out on December 13, 2026 (owner rule): random DNA forensics first trivia"}
 ]},
 {"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
@@ -85,7 +85,8 @@
 ]},
 {"rl": "Chemistry", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":98829,"s":"chem","f":"SA","qt":"tossup","n":12,"q":"What element has the largest atomic radius?","a":{"t":"francium"},"x":"Also asked in DASONI 2, where it is played (question 39229)","pg":293},
-{"i":98919,"s":"chem","f":"SA","qt":"bonus","n":77,"q":"What is the EMPIRICAL formula for glucose?","a":{"t":"CH2O"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 90635)","pg":358}
+{"i":98919,"s":"chem","f":"SA","qt":"bonus","n":77,"q":"What is the EMPIRICAL formula for glucose?","a":{"t":"CH2O"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 90635)","pg":358},
+{"i":99012,"s":"chem","f":"MC","qt":"bonus","n":141,"q":"Which of the following elements has the valence electron configuration of 3s^2 3p^3?","c":{"W":"Phosphorus","X":"Oxygen","Y":"Bromine","Z":"Nitrogen"},"a":{"t":"Phosphorus","l":"W"},"x":"Also asked in NSB Regs, where it is played (question 59420)","pg":455}
 ]},
 {"rl": "Chemistry", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
 {"i":99168,"s":"chem","f":"MC","qt":"bonus","n":83,"q":"Which of the following molecules exhibits a dipole moment:","c":{"W":"CH4","X":"H2S","Y":"CO2","Z":"SO3"},"a":{"t":"H2S","l":"X"},"x":"Also asked in NSB Regs, where it is played (question 56547)","pg":149}
@@ -287,7 +288,7 @@
 {"i":100350,"s":"phys","f":"SA","qt":"tossup","n":214,"q":"A charged particle is moving in a UNIFORM magnetic field. If the direction of motion of the charged particle is parallel to the magnetic field, describe the shape of the charged particle’s path.","a":{"t":"STRAIGHT LINE"},"x":"Also asked in NESB, where it is played (question 20206)","pg":967},
 {"i":100394,"s":"phys","f":"SA","qt":"bonus","n":219,"q":"In planetary motion the line from the star to the planet sweeps out equal areas in equal times. This is a direct consequence of which law?","a":{"t":"law of conservation of angular momentum","rj":["Kepler's Second Law"]},"x":"Also asked in this set, where it is played (question 100370)","pg":1106}
 ]},
-{"rl":"Chemistry","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
+{"rl": "Chemistry", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":98870,"s":"chem","f":"MC","qt":"bonus","n":51,"q":"Which of the following pairs of constants are not mathematically related to each other?","c":{"W":"Equilibrium constant and Gibbs Free Energy","X":"Rate Constant and Activation Energy","Y":"Standard Cell Voltage and Equilibrium Constant","Z":"Standard Cell Voltage and Rate Constant"},"a":{"t":"Standard Cell Voltage and Rate Constant","l":"Z"},"pg":503,"x":"Also asked in 2016 Question Exchange, where it is played (question 95676)"}
 ]}
 ]

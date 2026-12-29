@@ -421,7 +421,7 @@
 {"i":19830,"m":14,"set":{"c.Z":"distribution among orbitals","a.t":"distribution among orbitals"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19831,"m":15,"set":{"a.t":"if they have opposite spins"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19832,"m":16,"set":{"a.t":"apparent magnitude"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":19833,"m":17,"set":{"a.t":"absolute magnitude."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":19833,"m":17,"set":{"q":"Rigel does not look as bright in the night sky as Sirius although it has a brighter","a.t":"absolute magnitude."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19834,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19835,"m":19,"set":{"a.t":"blue light is focused more strongly than red light."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19836,"m":20,"set":{"a.t":"light of only certain wavelengths."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

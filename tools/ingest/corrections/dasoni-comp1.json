@@ -413,7 +413,7 @@
 {"i":69421,"m":13,"set":{"q":"Derek is studying hemoglobin and myoglobin and places a small sample of each protein into two tubes, but he forgets to label the tubes. Identify all of the following three observations that would lead him to conclude that the contents of one of the tubes is myoglobin and not hemoglobin: 1) A Hill plot constructed with the contents of the tube has a slope of 1 2) The contents of the tube have a lower Kd than the contents of the other tube 3) An oxygen dissociation curve constructed with the contents of the tube has a hyperbolic shape"}},
 {"i":69422,"m":14,"set":{"a.ax":["Fe(Cp)2","bis(cyclopentadienyl)iron"]}},
 {"i":69423,"m":15,"set":{"a.ax":["Marcus theory of electron transfer"]}},
-{"i":69424,"m":16},
+{"i":69424,"m":16,"set":{"q":"What type of zoning is characterized by fluctuating anorthite concentrations in a sample of plagioclase, leading to concentric bands of varying properties?"}},
 {"i":69425,"m":17,"set":{"q":"By name or number, order the following three families of asteroids in order of decreasing perihelion distance: 1) Aten 2) Centaur 3) Vulcanoid","a.ac":["CENTAUR, ATEN, VULCANOID"]}},
 {"i":69426,"m":18,"set":{"a.t":"96"}},
 {"i":69427,"m":19,"set":{"a.t":"8"}},

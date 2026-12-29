@@ -64,7 +64,7 @@
 {"i":55510,"m":10},
 {"i":55511,"m":11},
 {"i":55512,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55513,"m":13,"set":{"a.ax":["WGS"]}},
+{"i":55513,"m":13,"set":{"a.ax":["WGS","shotgun"]}},
 {"i":55514,"m":14},
 {"i":55515,"m":15},
 {"i":55516,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -369,7 +369,7 @@
 {"i":55743,"m":9},
 {"i":55744,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55745,"m":11,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55746,"m":12},
+{"i":55746,"m":12,"set":{"q":"What element in the group 1A on the periodic table has the highest ionization energy?"}},
 {"i":55747,"m":13,"set":{"c.W":"Fe^(2+)","c.X":"Fe^(3+)","c.Y":"Pb^(3+)","c.Z":"Zn^(2+)","a.t":"Zn^(2+)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55748,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55749,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -542,7 +542,7 @@
 {"i":71331,"m":29,"set":{"a.ax":["albinism"]}},
 {"i":55825,"m":30,"set":{"a.ax":["serum albumin","human serum albumin"]}},
 {"i":71332,"m":31,"set":{"q":"A battery is created from the 2 half cells Fe^(3+)/Fe^(2+) and Ag/Ag^(+), with a standard cell potential of 1.57 V. When the hydrogen ion concentration is increased 10 fold, what is the new cell potential of the battery, assuming all other conditions remain constant?"}},
-{"i":55826,"m":32,"set":{"a.ax":["delta orbital"]}}],
+{"i":55826,"m":32,"set":{"q":"What type of MO orbital can form between two d orbitals but not between two p orbitals?","a.ax":["delta orbital"]}}],
 [
 {"i":71333,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":19,"q":"What is sin^2(15)+cos^2(15)?","a":true,"a.t":"1"},"order":["s","f","qt","n","q","a"]}],
 [

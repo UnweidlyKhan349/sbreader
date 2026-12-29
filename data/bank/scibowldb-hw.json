@@ -344,7 +344,7 @@
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6501","q":[
 {"i":93227,"s":"math","f":"SA","qt":"bonus","n":20,"q":"Find the area of a triangle in which two of the sides have lengths 4 and 6 and the angle between them is 30 degrees.","a":{"t":"6"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6502","q":[
-{"i":93228,"s":"math","f":"SA","qt":"tossup","n":21,"q":"The analytic continuation of the factorial function to the complex numbers is known as what?","a":{"t":"Gamma function"}}]},
+{"i":93228,"s":"math","f":"SA","qt":"tossup","n":21,"q":"The analytic continuation of the factorial function to the complex numbers is known as what?","a":{"t":"Gamma function","ax":["gamma"]}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6502","q":[
 {"i":93229,"s":"math","f":"SA","qt":"bonus","n":22,"q":"Evaluate 100!/98!.","a":{"t":"9900"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6503","q":[
@@ -578,7 +578,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6757","q":[
 {"i":93335,"s":"phys","f":"SA","qt":"bonus","n":53,"q":"BCS theory, which explains superconductivity in type-I superconductors, is named after the three physicists who developed it. Who are they?","a":{"t":"BARDEEN, COOPER, AND SCHRIEFFER","ax":["BARDEEN, COOPER, SCHRIEFFER"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6758","q":[
-{"i":93336,"s":"phys","f":"MC","qt":"bonus","n":54,"q":"The most desirable material used to p-dope silicon for integrated circuits is","c":{"W":"arsenic","X":"phosphorous","Y":"boron","Z":"gallium"},"a":{"t":"boron","l":"Y"}}]},
+{"i":93336,"s":"phys","f":"MC","qt":"bonus","n":54,"q":"The most desirable material used to p-dope silicon for integrated circuits is","c":{"W":"arsenic","X":"phosphorus","Y":"boron","Z":"gallium"},"a":{"t":"boron","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6759","q":[
 {"i":93337,"s":"phys","f":"SA","qt":"tossup","n":55,"q":"What are the two types of elementary fermions?","a":{"t":"QUARKS AND LEPTONS"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6759","q":[
@@ -2106,7 +2106,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7155","q":[
 {"i":94070,"s":"phys","f":"MC","qt":"tossup","n":822,"q":"The force responsible for keeping the nucleus stable is:","c":{"W":"gravitational","X":"electromagnetic","Y":"strong","Z":"weak"},"a":{"t":"strong","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7155","q":[
-{"i":94071,"s":"phys","f":"SA","qt":"bonus","n":823,"q":"Of the four fundamental forces, which two are known to be two different aspects of the same force, and what is this force called?","a":{"t":"ELECTROMAGNETIC AND WEAK; ELECTROWEAK","ax":["ELECTROMAGNETISM AND THE WEAK FORCE; THE ELECTROWEAK FORCE","electromagnetism and weak, electroweak","electroweak force"]}}]},
+{"i":94071,"s":"phys","f":"SA","qt":"bonus","n":823,"q":"Of the four fundamental forces, which two are known to be two different aspects of the same force, and what is this force called?","a":{"t":"ELECTROMAGNETIC AND WEAK; ELECTROWEAK","ax":["ELECTROMAGNETISM AND THE WEAK FORCE; THE ELECTROWEAK FORCE","electromagnetism and weak, electroweak"],"rj":["electroweak","electroweak force"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7156","q":[
 {"i":94072,"s":"phys","f":"MC","qt":"tossup","n":824,"q":"The resistive force on an oscillating object is small compared to the restoring force, so that the oscillatory character of the motion is preserved but the amplitude of vibration decreases with time. This system is said to be:","c":{"W":"overdamped","X":"hyperdamped","Y":"underdamped","Z":"hypodamped"},"a":{"t":"underdamped","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7156","q":[

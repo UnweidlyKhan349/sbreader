@@ -2,7 +2,7 @@
 [
 {"i":68817,"m":0,"set":{"q":"Materials that exhibit different physical properties on different crystal planes are described as having what property?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42421,"m":1,"set":{"a.t":"Rotation of the carbon-carbon pi bond creates a significant energy barrier"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42422,"m":2,"set":{"a.ac":["Faraday"],"a.rj":["Faraday effect","Lenz’s law"]}},
+{"i":42422,"m":2,"set":{"a.ac":["Faraday"],"a.rj":["Faraday effect","Lenz’s law"],"a.ax":["Faraday’s law of electromagnetic induction"]}},
 {"i":42423,"m":3,"set":{"a.t":"(3/2)MR^2","a.ax":["3/2 M R^2"]}},
 {"i":42424,"m":4,"set":{"a.ax":["retinaldehyde"]},"sub":{"a":["t","ax","rj"]}},
 {"i":45152,"m":5,"set":{"q":"Gene A and Gene B have a recombination frequency of 50%. Which of the following must be true?","c.Z":"A dihybrid testcross yields roughly equal frequencies of parental and recombinant genotypes","a.t":"A dihybrid testcross yields roughly equal frequencies of parental and recombinant genotypes"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

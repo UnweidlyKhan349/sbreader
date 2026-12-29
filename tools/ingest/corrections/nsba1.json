@@ -6,7 +6,7 @@
 {"i":21187,"m":1,"set":{"q":"A system consists of 2 distinguishable particles, each taking one of 4 equally likely states. In terms of Boltzmann’s constant k, how much is the entropy of the system increased by if 7 more particles are added?","a.t":"7k ln(4)","a.ax":["14k ln(2)","k ln(16384)"]},"del":["a.ac"]},
 {"i":21194,"m":9,"set":{"a.t":"4"}},
 {"i":21195,"m":10,"set":{"a.t":"PREVIOUS * CURRENT","a.ax":["CURRENT * PREVIOUS"]},"del":["a.ac"]},
-{"i":21196,"m":11,"set":{"s":"bio","a.t":"1) MICHAELIS MENTEN AND LINEWEAVER BURK; 2) 0.2","im":[{"f":"nsba1/21196.webp","w":1008,"h":495}]},"order":["s","f","qt","n","q","a","im","pg"]},
+{"i":21196,"m":11,"set":{"s":"bio","q":"Researchers do love researching ya? Especially enzymes. Answer the following 2 questions regarding the image below: 1) What is the name of these two graphs? 2) Given that Km is 250 and Vmax is 5. What is the y-intercept of graph B to 1 significant figure?","a.t":"1) MICHAELIS MENTEN AND LINEWEAVER BURK; 2) 0.2","im":[{"f":"nsba1/21196.webp","w":1008,"h":495}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":21197,"m":12,"set":{"a.t":"NONE"}},
 {"i":21198,"m":13,"set":{"a.t":"√(21/20)"}},
 {"i":21199,"m":14,"set":{"q":"Identify all of the following three ions whose concentration in guard cells increases during stomatal opening: 1) H^(+); 2) K^(+); 3) Cl^(-)","a.t":"2 AND 3","a.ax":["potassium and chloride"]}},
@@ -745,7 +745,7 @@
 {"i":85989,"m":13}],
 [
 {"i":86745,"m":7,"set":{"a.t":"1) PROPER TIME; 2) KERR-NEWMAN","im":[{"f":"nsba1/86745.webp","w":1160,"h":134}]},"order":["s","f","qt","n","q","a","im","pg"]},
-{"i":86746,"m":15,"set":{"a.t":"1) Greek key; 2) 4, 0","a.ax":["greek key; 4 beta strands, 0 alpha helices"],"a.rj":["Greek key; 0, 4"],"im":[{"f":"nsba1/86746.webp","w":648,"h":620}]},"order":["s","f","qt","n","q","a","im","pg"]},
+{"i":86746,"m":15,"set":{"q":"Answer the following 2 questions regarding the image shown below: 1) What is the motif shown below? 2) How many beta sheets and alpha helices are in this motif?","a.t":"1) Greek key; 2) 4, 0","a.ax":["greek key; 4 beta strands, 0 alpha helices"],"a.rj":["Greek key; 0, 4"],"im":[{"f":"nsba1/86746.webp","w":648,"h":620}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":86747,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":10,"q":"Shown in the image are 3 vertical wind profiles A, B, and C plotted on the same hodograph. Use them to answer the following 2 questions: 1) Which profile of A, B, or C is the most likely to generate a supercell thunderstorm? 2) Identify the type of thermal advection, if present, for each wind profile","a":true,"a.t":"1) A; 2) WARM ADVECTION, NO ADVECTION, COLD ADVECTION FOR A, B, C","a.ac":["a, warm advection, no advection, cold advection"],"pg":6,"im":[{"f":"nsba1/86747.webp","w":1328,"h":1122}]},"order":["s","f","qt","n","q","a","im","pg"]}],
 [
 {"i":86748,"m":8,"set":{"q":"Shown in the image is the use of a special reagent, N,O-dimethyl hydroxylamine to control selectivity. Answer the following three questions regarding the image: 1) What is the name of the functional group formed after the first step? 2) The lack of over-addition to the carbonyl compound occurs as a result of a stable cyclic intermediate with how many atoms in the ring? 3) What functional group would have been formed if either of the two addition reactions were performed without the first step?","a.t":"1) WEINREB-AMIDE; 2) 5; 3) ALCOHOL","im":[{"f":"nsba1/86748.webp","w":1116,"h":403}]},"order":["s","f","qt","n","q","a","im","pg"]},

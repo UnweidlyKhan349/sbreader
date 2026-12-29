@@ -59,6 +59,7 @@
 "arrary": "array",
 "arrete": "arête",
 "arthropada": "arthropoda",
+"ascomycytes": "ascomycetes",
 "aspargine": "asparagine",
 "asprin": "aspirin",
 "athenosphere": "asthenosphere",
@@ -109,6 +110,7 @@
 "caled": "called",
 "calfornia": "california",
 "canizzarro": "cannizzaro",
+"capethesin": "cathepsin",
 "cappilaries": "capillaries",
 "caprolites": "coprolites",
 "carbond": "carbon",
@@ -123,6 +125,7 @@
 "catistrophism": "catastrophism",
 "cellmediated": "cell-mediated",
 "centriod": "centroid",
+"centripital": "centripetal",
 "centuri": "Centauri",
 "cephalapoda": "cephalopoda",
 "cephid": "cepheid",
@@ -380,6 +383,7 @@
 "hydrogenbonding": "hydrogen-bonding",
 "hydrogeneous": "hydrogenous",
 "hydroxites": "hydroxides",
+"hypocalemia": "hypocalcemia",
 "hypothalmus": "hypothalamus",
 "hypothamalus": "hypothalamus",
 "ibuprophen": "ibuprofen",
@@ -782,6 +786,7 @@
 "trichromes": "trichomes",
 "trnasport": "transport",
 "tropomysin": "tropomyosin",
+"trosseau": "trousseau",
 "truebreeding": "true-breeding",
 "tryglyceride": "triglyceride",
 "trypanoma": "trypanosoma",
@@ -810,5 +815,6 @@
 "wiliam": "william",
 "wrapes": "wraps",
 "zeroorder": "zero-order",
-"znajeck": "znajek"
+"znajeck": "znajek",
+"zygomycytes": "zygomycetes"
 }

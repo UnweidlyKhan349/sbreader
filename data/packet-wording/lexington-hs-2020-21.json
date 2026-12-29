@@ -122,6 +122,7 @@
 "55818":{"c":{"W":"CeF","X":"CeCl","Y":"CeBr","Z":"CeI"}},
 "55822":{"q":"A gas phase carbon atom with atomic mass 12 amu at its average speed at a temperature T elastically collides rightwards with a gas phase oxygen atom of mass 16 amu moving towards it, also at its average speed. In terms of the gas constant R and the temperature T, what is the speed of the center of mass of the system after the collision?","al":"(3sqrt(RT/12)+4sqrt(RT/16))/7"},
 "55824":{"q":"Name all of the following pairs of parent material transportation methods and names which are correct. 1) Gravity - Colluvial 2) Through Lakes - Lacustrine 3) By ice - glacial 4) Through Oceans - Alluvial"},
+"55826":{"q":"What type of MO orbital is formed between two d orbitals?"},
 "55827":{"q":"What is the name of the theorem that states that every number can be expressed as a sum of 2 fibonacci numbers?"},
 "55828":{"q":"List the following 4 oxides as acidic, basic, or amphoteric: 1. Sodium Ethoxide 2. Carbon Dioxide 3. Aluminum Oxide 4. Magnesium Oxide"},
 "55829":{"al":"Torque"},

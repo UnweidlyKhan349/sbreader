@@ -9,7 +9,10 @@
       had wrong; add the ones a reader finds) in the question, choices or key;
    2. two choices that read the same;
    3. a question that ends "??", or starts with "Multiple Choice";
-   4. an accept or reject entry that starts with "or".
+   4. an accept or reject entry that starts with "or";
+   5. "phosphorous" for the element phosphorus (phosphorous acid is right),
+      and punctuation doubled or left behind: "the sky?.", "is reached.; 2)",
+      "brightness,, using" (both since December 28, 2026).
 
    npm test runs it on the whole bank. A distractor misspelled on purpose
    (its right spelling is another choice) goes in ON_PURPOSE. */
@@ -19,6 +22,10 @@ const WORDS = require('./misspellings.json');
 
 // Misspelled on purpose, or a word that only looks misspelled there.
 const ON_PURPOSE = new Set([121165, 97155, 95652, 119740]);   // 119740: Michael Studinger, a person
+
+// Punctuation no sentence has: "?." "?;" "?," ".;" ",," ",." ",?" ":?" "..".
+// Not "...", "U.S.?", "20!?", "p.m.;" or a comma list's "5,.3".
+const STRAY = /\?[.;,](?!\.)|(?<=[a-z]{4})\.[?;,]|,\.(?![.\d])|,,|[,:]\?|(?<=\p{L})\.\.(?=\s|$)/u;
 
 function scan(questions) {
   const found = [];
@@ -32,6 +39,11 @@ function scan(questions) {
           if (Object.hasOwn(WORDS, k)) say(`"${w}" → ${WORDS[k]}`);
         }
       }
+    }
+    for (const text of [q.question, q.answer.text, ...choices]) {
+      if (/\bphosphorous\b(?!\s+acid)/i.test(String(text || ''))) say('"phosphorous" → phosphorus');
+      const m = String(text || '').match(STRAY);
+      if (m) say(`stray punctuation: "${String(text).slice(Math.max(0, m.index - 20), m.index + 12)}"`);
     }
     if (new Set(choices.map((c) => String(c).trim())).size < choices.length) say('two choices are the same: ' + choices.join(' / '));
     if (/\?\?\s*$/.test(q.question)) say('ends "??"');

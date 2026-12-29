@@ -13,7 +13,7 @@ Only what both readers agree on is applied:
 
 - a finding both make the same way is applied;
 - when both say a question is wrong but disagree on the fix, the question is removed;
-- a finding the verifier drops is not applied;
+- a finding the verifier drops is not applied, but it is read once more (since December 28, 2026; New ingestions, step 9);
 - an `alt` the verifier confirms becomes an accepted alternate (`ac`); a `not` it confirms goes on the reject list (`rj`); a wrong accept entry is removed (`rmac`).
 
 The `alt` answers are also how grader gaps are found: a kind of answer refused again and again is fixed in `js/answer-check.js` (see "A second look" in the README's grading section), not accept by accept.
@@ -99,6 +99,10 @@ Since December 8, 2026, every ingestion gets this full audit before it is finish
 6. **Scan the answers both ways** (the owner's rule, December 23, 2026): after `node tools/meta-counts.js`, run `node tools/answer-scan.js <slug>` on every set that gained questions. It types right answers and lists the ones refused, and wrong answers and lists the ones taken. Read every line. A mistake is fixed in the grader (when other questions could have it) or in the question's accepts; the rest is the same answer in other words, or Close or wrong on purpose (README, Answer grading). Then `node tools/answer-scan.js read <slug>`; `npm test` fails until the set is noted.
 7. **Scan the text** (December 23, 2026): `node tools/question-scan.js <slug>` lists known misspellings, two choices that read the same and leftover labels. Add any other misspelling a reader finds to `tools/misspellings.json`, so the whole bank is checked for it. Read each "do not accept" too: one that is itself the right answer (2i – 2 for –2 + 2i) is an accept, unless the question asks for one form.
 8. Add the wave to the trail files and a sentence to the ingestion's entry in `docs/data-history.md` (questions read, removed, keys fixed, accepts added, subjects moved), and tell the owner every judgment call: each subject move, each key changed on a reader's reasoning, each question left as it was although a reader doubted it.
+9. **Read what was dropped** (since December 28, 2026): the verifier sees only what the reviewer raised, and a finding it dropped used to be gone for good. Read every dropped finding and doubt again beside its question. If the question states something false, has two right choices or can't be answered as written, and a few words mend it for certain, mend it (since the same day, the owner's rule: work it out, read the original packet and check the deciding fact in a source first, above all for an invitational tournament; a doubt is often wrong itself, as several of the first 229 repairs were). What is fair but has no single fix, or isn't certain, goes to the owner, with the question written out. The first such reading covered the whole fact check: `docs/audit/third-look-2026-12-28.md`.
+10. **Two graders on every edit** (the owner, December 28, 2026): once questions' words, choices or keys have been changed, give every change to two separate graders who don't see each other's notes (`docs/audit/EDIT-REVIEW-INSTRUCTIONS.md`), then every change either of them wasn't certain of to two fresh ones told to defend the packet (`docs/audit/EDIT-CHALLENGE-INSTRUCTIONS.md`). Tell them when the wording is the event's own later edition. An edit both aren't sure of goes back to the packet's words. Players' "I was right" clicks and reports are judged the same way (`docs/audit/CLICK-REVIEW-INSTRUCTIONS.md`).
+
+What this doesn't catch is a fault the first reader never noticed. Only a second reader who answers every question without seeing the first one's notes would, at about twice the reading; the owner hasn't been asked for that yet as of December 28, 2026.
 
 ## Repo rules
 

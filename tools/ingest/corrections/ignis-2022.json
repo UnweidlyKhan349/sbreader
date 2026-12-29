@@ -622,7 +622,7 @@
 {"i":10780,"m":-1,"set":{"s":"energy","f":"MC","qt":"bonus","n":13,"q":"In machine learning, what is an adversarial example?","c":true,"c.W":"An input that falls into an edge case between categories","c.X":"An input chosen in training to train an ML system against common errors","c.Y":"An input chosen by an attacker to cause the model to make a mistake","c.Z":"An input used to predict the behavior of an adversarial network","a":true,"a.t":"An input chosen by an attacker to cause the model to make a mistake","a.l":"Y","pg":14},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":10781,"m":20},
 {"i":10782,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":10783,"m":22,"set":{"q":"When a sample of Plutonium-242 undergoes alpha decay, it forms what isotope of uranium?"}},
+{"i":10783,"m":22,"set":{"q":"When a sample of Plutonium-242 undergoes alpha decay, it forms what isotope of uranium?","a.ax":["238"]}},
 {"i":10784,"m":23,"set":{"q":"Equilibrium occurs when which of the following conditions is satisfied?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10785,"m":24,"set":{"q":"What is the most abundant chemical sedimentary rock?"}},
 {"i":10786,"m":25,"set":{"q":"Order the following three rocks by increasing metamorphic grade: 1) Gneiss; 2) Schist; 3) Phyllite.","a.t":"3,2,1"}},
@@ -645,7 +645,7 @@
 [
 {"i":10803,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":1,"q":"A nuclear winter could be caused by the ejection of light-absorbing particles into what layer of the atmosphere, where they would have a longer lifetime than those near the surface?","a":true,"a.t":"Stratosphere","pg":2},"order":["s","f","qt","n","q","a","pg"]},
 {"i":10804,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":1,"q":"What term describes the hypothetical point at which technological growth becomes uncontrollable and irreversibly alters human civilization?","a":true,"a.t":"Technological singularity","a.ac":["Singularity"],"pg":2},"order":["s","f","qt","n","q","a","pg"]},
-{"i":70662,"m":0,"set":{"q":"The graph of the function y = 2x^2 + y^2 + 4x − 5y − 5 is an example of what conic section?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70662,"m":0,"set":{"q":"The graph of the equation y = 2x^2 + y^2 + 4x − 5y − 5 is an example of what conic section?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10806,"m":1,"set":{"q":"Find all real solutions to the equation: 2√x + 3∜x − 2 = 0"}},
 {"i":70664,"m":2,"set":{"q":"The standard reduction potential of Fe^(3+) to iron metal is -0.04, while the standard reduction potential of Ni^(2+) to nickel metal is -0.23. For a standard galvanic cell with solutions of Fe^(3+) and Ni^(2+) in different compartments, what is the cell potential?"}},
 {"i":10808,"m":3,"set":{"a.t":"1,2,3"}},

@@ -260,7 +260,7 @@
 "22120":{"al":"2,3,1 [CH]"},
 "22121":{"al":"MEMOIZATION [JH]"},
 "22122":{"al":"W) EMBEDDINGS [JH]"},
-"22123":{"al":"W) Hydrogen [PB]"},
+"22123":{"c":{"W":"Hydrogen","X":"Helium","Y":"Oxygen","Z":"Silicon"},"al":"W) Hydrogen [PB]"},
 "22124":{"al":"Z) Tundra [PB]"},
 "22125":{"q":"If x + 1/x equals 10, what is x^2 + 1/x^2?","al":"98 [CT]"},
 "22126":{"al":"3 ROOT 3 OVER 8 [CT]"},

@@ -477,7 +477,7 @@
 {"i":35346,"m":10,"set":{"a.t":"2,3,1"}},
 {"i":35347,"m":11},
 {"i":35348,"m":12,"set":{"a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":35349,"m":13,"set":{"a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":35349,"m":13,"set":{"c.Z":"Phosphorus-31","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":35350,"m":14,"set":{"a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":69906,"m":15,"set":{"q":"Suppose p, q, and r are the roots to the cubic polynomial x^3 + 5x^2 − x + 7. What is p^2 + q^2 + r^2?"}},
 {"i":35352,"m":16,"set":{"a.t":"√3"}},

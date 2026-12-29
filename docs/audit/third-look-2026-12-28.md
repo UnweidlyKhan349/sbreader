@@ -1,0 +1,1279 @@
+# A third look at the doubts the second reader dropped (December 28, 2026)
+
+The owner asked why questions still had faults after two readers. The second reader (the verifier) judges only what the first one raised, and nothing it drops is ever looked at again. So everything the fact check (December 24 to 26, 2026) had raised and dropped was read once more, by Claude alone: about 1,250 findings and doubts.
+
+- **Repaired (65 questions)**: the question said something false, had two right choices, or couldn't be answered as written, and a few words mend it; or its accept or reject list was wrong. The packet pages keep the packet's words.
+- **Put back (164 questions)**: at first 229 were repaired. 97 went back the same day, when Claude read every edit again at the owner's request, and 67 more when two separate graders did. (Of the 99 put back the first time, the graders were certain of two, which are repaired after all.) Only what is certain and needed stays. Where the packet's own version is still doubtful, its entry says so.
+- **Left for the owner (189)**: the doubt looks sound or at least fair, but there is no single obvious fix, or sources differ.
+- **Left alone (the rest)**: quibbles, simplifications every textbook makes, and doubts that were themselves wrong.
+- **Accepts the packets print that a reader called wrong (22)**: kept, because a moderator with the packet in hand would take them.
+
+## Left for the owner
+
+Each question with its answer and set, then the doubt as the reader wrote it. None of these was changed.
+
+- Which of the following is FALSE about the ionosphere? W) The ionosphere contains currents coupled with the Earth’s magnetosphere; X) Ionospheric convection produces localized magnetic dynamos; Y) Transitions between layers occur primarily due to atmospheric composition; Z) Transient layers appear both during the day and night **ANSWER: Z) Transient layers appear both during the day and night** (MNSBT 2024)
+  - sporadic E, a transient layer, does appear both by day and by night, so choice Z is true rather than false (question 48342)
+- Which of the following objects has the least luminosity? W) Sun; X) hot O-type star; Y) white dwarf; Z) diffuse cloud **ANSWER: Z) diffuse cloud** (CSUB)
+  - a diffuse interstellar cloud can give off far more total energy than a white dwarf, so Y is probably the better answer (question 49885)
+- Which of the following objects has the least luminosity? W) Sun; X) hot O-type star; Y) white dwarf; Z) diffuse cloud **ANSWER: Z) diffuse cloud** (CSUB)
+  - a diffuse interstellar cloud can give off far more total energy than a white dwarf, so Y is probably the better answer (question 50339)
+- Identify all of the following four objects that possess a solar wind-induced ion tail? 1) Mercury 2) Venus 3) The Moon 4) Comet Bernadelli-Bernstein **ANSWER: ALL** (MNSBT 2024)
+  - the Moon has a neutral sodium tail rather than a solar wind ion tail, and comet Bernardinelli-Bernstein stays beyond 10 AU where no ion tail forms, so ALL is very doubtful (question 48440)
+- Which of the following best explains why the interference pattern predicted in Young’s double slit experiment differed slightly from the actual empirical observation? W) The particle like nature of light interfering; X) The superposition of photons on the interference pattern; Y) Rays were theoretically treated as parallel; Z) Diffraction around slit openings **ANSWER: Y) Rays were theoretically treated as parallel** (CCWT)
+  - The ideal two-slit prediction differs from observation mainly because of diffraction at each slit (Z), which gives the intensity envelope; the parallel-ray approximation is negligible (question 2622)
+- The interference pattern predicted in Young’s double slit experiment and actual empirical observation differ slightly due to which of the following discrepancies not accounted for theoretically? W) The particle like nature of light interfering; X) The superposition of photons on the interference pattern; Y) Rays are treated as parallel theoretically; Z) Diffraction around slit openings **ANSWER: Y) Rays are treated as parallel theoretically** (Random Stuff)
+  - diffraction at the slits (Z), which modulates the intensity of the fringes, is the standard difference between Young's simple prediction and what is seen; the key's parallel-ray approximation (Y) is negligible for a distant screen (question 24464)
+- How many unique normal modes of oscillation exist for a system of two blocks connected by a spring traveling in the x-direction with some velocity v? W) 1; X) 2; Y) 3; Z) 4 **ANSWER: X) 2** (Olympus 2022)
+  - Two masses on a line have one oscillating mode plus a zero-frequency translation, so the number of normal modes of oscillation is arguably 1 (choice W), not 2. (question 23923)
+- Identify all of the following three compounds that exhibit a decrease in bond angle upon single ionization: 1) PF3; 2) XeF2; 3) XeF4. **ANSWER: 2 AND 3** (LOST 2)
+  - XeF2+ stays linear, so ionization cannot shrink its angle; PF3+ angles widen; the key "2 AND 3" is probably wrong (question 53939)
+- Identify all of the following 3 addition reactions of alkenes that result in a racemic mixture: 1) Hydroboration oxidation; 2) Bromination; 3) Acid-Catalyzed Addition. **ANSWER: 3 ONLY** (MHS Rounds)
+  - key 3 only, but hydroboration-oxidation and bromination also give racemic mixtures (1-methylcyclohexene, cyclohexene); the outcome depends on the alkene, which is not given (question 13631)
+- Identify all of the following three titrations which would NOT require the use of an indicator to determine the endpoint: 1) Oxalic acid with potassium permanganate 2) Iron (ii) chloride with ceric (iv) sulfate 3) Hydrochloric acid with ammonia **ANSWER: 1 AND 2** (SCB 2025)
+  - Titrating iron(II) with ceric sulfate is normally done with a ferroin indicator, so the key 1 AND 2 is probably wrong and only the permanganate titration (1) needs no indicator (question 28082)
+- Which of the following composes most of the insoluble residues of limestones? W) Calcite matrix; X) Crystalline quartz; Y) Chert nodules; Z) Clay minerals **ANSWER: Y) Chert nodules** (NSB Regs)
+  - The insoluble residue of limestone is usually mostly clay minerals (Z), not chert nodules (question 62116)
+- What is the process through which biomass is converted into biofuels under high temperature and pressure without the presence of oxygen? **ANSWER: PYROLYSIS** (NWI 2024)
+  - the key says pyrolysis, but conversion of biomass to fuel at high temperature AND high pressure without oxygen is usually hydrothermal liquefaction; pyrolysis is normally run near atmospheric pressure (question 22954)
+- When doing a hardware setup procedure on a computer, the operator is effectively writing to: W) ROM; X) RAM; Y) C-drive; Z) volatile memory **ANSWER: W) ROM** (CSUB)
+  - Setup settings are stored in battery-backed CMOS RAM (volatile memory) or flash NVRAM, so key ROM is probably wrong while X and Z both describe CMOS (question 49104)
+- High grade coal is mainly which of the following? W) methane; X) propane; Y) a mixture of hydrocarbons; Z) anthracene **ANSWER: Y) a mixture of hydrocarbons** (Science Bowl Subject Sets 1991–93)
+  - high grade coal is mainly carbon, not a mixture of hydrocarbons; choice Z anthracene may be a slip for anthracite, which would then be the answer (question 126574)
+- Both ocean sunfish and pufferfish contain which powerful neurotoxin which acts as a sodium channel blocker? **ANSWER: TETRODOTOXIN** (Tycho Practice Rounds)
+  - tests on ocean sunfish have generally not found tetrodotoxin; the claim that they contain it seems to rest on their kinship with pufferfish (question 97982)
+- Which of the following best characterizes every transcendental number? W) Irrational; X) A linear combination of e or pi in which the coefficients are non-zero; Y) A real number that is not a root of any non-zero polynomial with rational coefficients; Z) e or pi **ANSWER: W) Irrational** (Stuyvesant Question Bank)
+  - Y is the definition of a transcendental number apart from its word real, while the key W relies on complex transcendentals being called irrational, which conventions treat differently. (question 99836)
+- By name or number, give all of the following that are true about stereochemistry. 1. The cis and trans isomers of coordination compounds generally have similar colors, melting points, and dipole moments. 2. Isomers that are not superimposable with their mirror images are called chiral. 3. The optical isomers of a compound have identical physical and chemical properties. **ANSWER: 2 AND 3** (Mira Loma Question Database)
+  - Statement 3 is not strictly true: optical isomers differ in rotating polarized light and in reacting with other chiral substances. (question 117262)
+- Identify all of the following five options that match each element/compound with the color it emits during a flame test correctly. I) Lithium emits red II) Sodium emits yellow III) Copper chloride emits green IV) Boron emits a bright green V) Strontium emits a strong blue **ANSWER: I, II, IV** (Mira Loma Question Database)
+  - III (copper chloride emits green) is usually taken as true (green or blue-green), but the key leaves it out. (question 114759)
+- As the battery capacity decreases how does the rate of discharge change? W) Increases; X) Decreases; Y) Stays the same; Z) Depends on brand **ANSWER: W) Increases** (NSB Regs)
+  - A battery's discharge rate does not rise as its remaining capacity falls; into a fixed load the current falls, so the key W is probably wrong and the question is unclear (question 61762)
+- Davidson HS A team members are studying weird hydrocarbons, one of which is cubane. As its name suggests, cubane is a molecule in which each vertex of a cube is represented by a CH group. If one hydrogen in cubane is replaced with a methyl group, how many stereocenters are added to the molecule? **ANSWER: 6** (Dasoni Comp1)
+  - methylcubane is achiral (C3v, every ring carbon lies on a mirror plane), so calling 6 carbons new stereocenters is very doubtful (question 6027)
+- In the practice of hydraulic fracking, shale deposits are shattered, opening cracks so fluids can flow into wells and then be brought to the Earth’s surface. Given that the original surface area is 1000 square feet, after fracking, which of the following is the new estimated surface area created? W) 10,000; X) 300,000; Y) 1,000,000; Z) 30,000,000 **ANSWER: Y) 1,000,000** (CSBL)
+  - Nothing in the question determines the new surface area; the keyed 1,000,000 cannot be checked and depends on the particular well and fracture treatment (question 3363)
+- By name or number, order the following three forms of aurora from most to least visible in the night sky from the ground: 1) Corona; 2) Arc; 3) Ray. **ANSWER: 1,3,2** (Cast 2021)
+  - How visible corona, rays and arcs are depends on the brightness of the display, not on the form, so there is no firm order for 1,3,2 (question 5168)
+- Identify all of the following three features of a geologic section that could be used to determine the relative age of a series of rocks: 1) Strike and dip; 2) Intrusion of dikes; 3) Cross-cutting relationships. **ANSWER: 1 and 2 and 3** (NSB MS Regs)
+  - key 1, 2, 3 counts strike and dip, but the orientation of a bed alone does not give relative age; intrusions and cross-cutting relationships do, so the answer is probably 2 and 3 (question 73267)
+- Which of the following is NOT a potential concern raised by gain-of-function research? W) Agroterrorism; X) Increased transmissibility; Y) Increased virulence; Z) Lack of oversight **ANSWER: Z) Lack of oversight** (Prometheus 2021)
+  - Lack of oversight (the key) is one of the most often raised concerns about gain-of-function research; agroterrorism would be the better "NOT". (question 23544)
+- Order the following three Lewis Acids by increasing acidity: 1) Gallium Trichloride; 2) Boron Trichloride; 3) Aluminum Trichloride. **ANSWER: 1,3,2** (WSBT)
+  - key 1,3,2 (GaCl3 < AlCl3 < BCl3); many sources and fluoride-ion affinities put AlCl3 above BCl3, so the order depends on the reference base (question 30867)
+- To 5 significant figures, what is the molar volume of oxygen at 0 degrees Celsius and 1 atm? **ANSWER: 22.397** (BTHS 2025)
+  - the ideal value is 22.414 L; real O2 is usually listed as about 22.392 L, and 22.397 depends on the density table used (question 43582)
+- The San Andreas Fault and collision of India with Asia occurred in what geologic period? W) Cambrian; X) Permian; Y) Cretaceous; Z) Oligocene **ANSWER: Z) Oligocene** (NSB Regs)
+  - Oligocene is an epoch, not a period, and India's collision with Asia is usually dated to the Eocene, about 50 million years ago (question 61177)
+- If a utility uses a true real time pricing rate structure, a residential customer could reduce consumption during the times of peak demand by upgrading all but which of the following? W) Lighting; X) Heating; Y) Air conditioning; Z) Water heating **ANSWER: W) Lighting** (NSB Regs)
+  - peak prices usually come on hot summer afternoons, when a heating upgrade saves nothing but lighting upgrades do, so X (heating) looks right rather than the key W (question 57388)
+- Identify all of the following three statements that are true regarding groundwater: 1) Groundwater represents less than 1% of the hydrosphere; 2) Groundwater represents around 40% of all freshwater; 3) Groundwater represents around 96% percent of all liquid fresh water. **ANSWER: 1 AND 3** (Berkeley 2023)
+  - by the usual USGS figures groundwater is about 1.7 percent of all water, so statement 1 (less than 1 percent) is probably false (question 50514)
+- Which of the following ocean water masses would have the highest carbon-14 to carbon-12 ratio? W) Antarctic Bottom Water; X) Mediterranean Intermediate Water; Y) North Pacific Deep Water; Z) North Atlantic Deep Water **ANSWER: Z) North Atlantic Deep Water** (SBST)
+  - Mediterranean Intermediate Water is ventilated much more recently than North Atlantic Deep Water, so it should have the higher 14C/12C ratio (X rather than Z). (question 26687)
+- The formation of columnar jointed basalt results from contraction during cooling. What physical property of basalt controls the spacing and size of these fractures? **ANSWER: Thermal conductivity** (Earth and Space Scrimmage 2025)
+  - column spacing is usually said to be set by the cooling rate; thermal conductivity is not the usual answer (question 44820)
+- Identify all of the following 3 compounds that when reacted with Triphenylphosphine can be used to produce a Z isomer in a Wittig reaction: 1) 1-bromo-methanol, 2) dibromomethane, 3) 1-bromopropa-2-one **ANSWER: 1** (NWI 2025)
+  - 1-bromomethanol is unstable and gives no useful Wittig ylide, while dibromomethane gives Ph3P=CHBr, a standard route to Z vinyl bromides, so the key "1" is probably wrong (question 52441)
+- What are the thermodynamically and kinetically most stable allotropes of phosphorus, respectively? **ANSWER: BLACK PHOSPHORUS AND RED PHOSPHORUS** (Bash 2025)
+  - black phosphorus is the least reactive allotrope as well as the thermodynamically stable one, so red as the kinetically most stable is doubtful (question 47562)
+- Long bristles are found around the bills of insectivorous birds. How might these bristles help birds when they catch prey? W) Bristles help birds snap up insects by improving the bird’s aerial balance; X) Bristles protect the bird’s nares from an insect’s legs; Y) Bristles function only for attracting a mate, not for catching prey; Z) Bristles act as nets, catching insects that the bird misses with its bill **ANSWER: Z) Bristles act as nets, catching insects that the bird misses with its bill** (NSB Regs)
+  - the idea that rictal bristles act as insect nets has been largely rejected by experiments; they are thought to protect the eyes and face or to sense touch (X may be better) (question 57034)
+- Nereid, one of Neptune’s largest moons, has an apparent magnitude that fluctuates by nearly 1. Aside from its irregular shape, what property of Nereid, also observed in Pluto’s moons and Hyperion, is the primary cause of this fluctuation? **ANSWER: CHAOTIC ROTATION** (accept: chaotic tumbling) (Fall 2023)
+  - Kepler K2 data show Nereid rotating regularly (about 11.6 hours) with a very small light variation, so the chaotic rotation premise is outdated. (question 39950)
+- Which of the following elementary steps in the catalytic cycle of a typical cross-coupling reaction is the rate-determining step? W) Oxidative addition; X) Transmetalation; Y) Reductive elimination; Z) Beta-hydride elimination **ANSWER: X) Transmetalation** (Texas Sci Bowl 2025)
+  - key Transmetalation; oxidative addition is often the textbook rate-determining step of a typical cross-coupling, and which step limits depends on the reaction (question 35090)
+- John Gurdon studied totipotency by implanting a nucleus from a fully-differentiated frog cell into enucleated egg cells. Which of the following best describes what he observed about the egg? W) It continued to divide, but stopped development prior to forming a tadpole; X) It continued to divide and developed into a tadpole as normal; Y) It did not begin to divide after nucleation; Z) It continued to divide, but skipped the tadpole stage and formed a frog **ANSWER: W) It continued to divide, but stopped development prior to forming a tadpole** (NSB Regs)
+  - Gurdon's known result is that some eggs given a differentiated nucleus developed into normal tadpoles (most stopped earlier), so X is arguably right rather than W (question 66041)
+- Researchers at Sandia National Laboratory studied various promising methods of hydrogen storage, including nickel metal hydrides. What is the average bond order of each nickel hydrogen bond in the tetrahedral complex NiH4^(4-)? **ANSWER: 1/4** (LOST 1)
+  - proposed answer: 1. NiH4 4- is an 18-electron tetrahedral Ni(0) complex with four two-electron Ni-H bonds (question 11401)
+- Which of the following is the highest occupied molecular orbital in NO2? W) Sigma bonding; X) Sigma antibonding; Y) Pi bonding; Z) Pi antibonding **ANSWER: Z) Pi antibonding** (Stanford 2025)
+  - proposed answer: X. The unpaired highest electron of NO2 is in the in-plane 6a1 orbital, which is sigma type, so it cannot be a pi antibonding orbital (question 29522)
+- Identify all of the following three choices that are TRUE regarding interactions between strictly alcohols and a hydrogen halide. 1) A primary alcohol and a hydrogen halide undergo SN1 2) A secondary alcohol and a hydrogen halide undergo SN2 3) A tertiary alcohol and a hydrogen halide undergo E1 **ANSWER: 2 only** (WSBT)
+  - proposed answer: NONE. secondary alcohols react with HX mainly by SN1, not SN2; primary go SN2 and tertiary SN1, so none of the three statements is true (question 31139)
+- The prochiral ketone (S)-3-methoxy-2-pentanone is reduced with sodium borohydride. Which of the following best describes the stereochemistry of the major product? W) 2R, 3R; X) 2R, 3S; Y) 2S, 3R; Z) 2S, 3S **ANSWER: Z) 2S, 3S** (Texas Sci Bowl 2025)
+  - proposed answer: X. polar Felkin-Anh attack without chelation gives the anti alcohol; C3 stays S and anti-3-methoxy-2-pentanol with 3S is (2R,3S); (2S,3S) is syn (question 35079)
+- By name or number identify all of the following four structures that are characteristic of secondary nucleic acid structure in DNA: 1) double helix, 2) stem loop, 3) pseudoknot, 4) bulges. **ANSWER: 1 ONLY** (GWHS Rounds)
+  - proposed answer: ALL. double helix, stem loops, bulges and pseudoknots are all elements of nucleic acid secondary structure (question 9467)
+- Identify all of the following three statements that are true regarding the Walsh diagram for H2O as the angle between the two O-H bonds increases: 1) The average energy of the lone pairs increases; 2) The energy of the LUMO increases; 3) The HOMO-LUMO gap increases. **ANSWER: All** (Prometheus 2021)
+  - proposed answer: 1 only. in the Walsh diagram of AH2 the LUMO (4a1) falls as the angle opens while the HOMO (1b1) stays flat, so the LUMO energy and the gap both decrease; only the lone-pair average rises (question 23489)
+- Chemists at Pacific Northwest National Lab designed a battery with an aqueous electrolyte as well as zinc and graphite electrodes that has an operating potential between 2.3 and 2.5 volts. Which of the following explains why the aqueous electrolyte has an extremely high concentration of salt ions? W) To prevent the aqueous electrolyte from being oxidized; X) To prevent the aqueous electrolyte from being reduced; Y) To prevent the intercalation of the graphite electrode; Z) To prevent the corrosion of the zinc electrode **ANSWER: W) To prevent the aqueous electrolyte from being oxidized** (LOST 2)
+  - rm: A highly concentrated (water-in-salt) electrolyte prevents both oxidation of water at the graphite and reduction of water at the zinc, so W and X are both right (question 53739)
+- Scientists at LANL are also studying how radioisotopes can be used to combat drug-resistant microorganisms. They are testing this by using siderophores, which are also known as iron carriers, to convey a treatment particle to a pathogen. What radioisotope often replaces iron in the siderophore? W) Uranium-238; X) Technetium-99; Y) Plutonium-240; Z) Thorium-232 **ANSWER: Z) Thorium-232** (CSBL)
+  - rm: no choice is a radioisotope that often replaces iron in siderophores (that is usually gallium-68 or -67); Th-232 is not a treatment isotope (question 69521)
+- You discover a square planar complex ML4, where M is a transition metal and L is a ligand. You find that the degeneracy of the d orbitals in increasing energy in the complex is 2, 1, 1, 1. Identify all of the following 3 classifications the ligand L can fall under: 1) sigma donor 2) pi donor 3) pi acceptor **ANSWER: 2 only** (MIT 2020)
+  - proposed answer: 1 and 2. a pi donor ligand is also a sigma donor, so L falls under both classes (question 70516)
+- Identify all of the following four types of stereochemical assignment that could correctly designate the absolute conformation of an atropisomer: 1) R_a and S_a; 2) E_a and Z_a; 3) P and M; 4) Δ and Λ **ANSWER: 1, 3, 4** (ICSBT 3)
+  - proposed answer: 1 AND 3. delta and lambda describe the helicity of metal complexes, not atropisomers, which take Ra/Sa or P/M (question 87406)
+- For a given chemical compound, identify all of the following 3 statements that, if true, would indicate that the compound is hydrophobic: 1) The compound has a highly electronegative element, such as nitrogen, oxygen, or fluorine; 2) The compound's electron pair geometry is the same as its molecular geometry; 3) The compound possesses one or more lone pairs **ANSWER: 2** (LOST 3 HS)
+  - proposed answer: 0. having no lone pairs on the central atom (statement 2) does not make a compound hydrophobic (formaldehyde dissolves in water), so none of the three indicates it (question 96558)
+- Why are gun-type weapons of less concern to nuclear non-proliferation experts than implosion-type weapons? W) Lower threat from terrorists than international war; X) Improved detection ability; Y) Lack of uranium refinement capability; Z) Difficulty to construct **ANSWER: W) Lower threat from terrorists than international war** (Prometheus 2021)
+  - rm: The premise is backwards: gun-type weapons are easier to build and are the main terrorism worry, and no choice (including the key, "lower threat from terrorists") correctly explains less concern. (question 23293)
+- Which of the following is NOT a type of monitor: W) PDP; X) RGB; Y) SVGA; Z) FTM **ANSWER: X) RGB** (CSUB)
+  - rm: RGB, SVGA, FTM (flat tension mask) and PDP (plasma display) are all types of monitor, so no choice is NOT one (question 48990)
+- Which of the following types of cryptography is based on operations in a finite field? W) RSA; X) Elliptic-Curve; Y) ElGamal; Z) Cramer-Shoup **ANSWER: X) Elliptic-Curve** (ICSBT 2025)
+  - rm: ElGamal and Cramer-Shoup are also built on finite-field arithmetic, so more than X is right (question 68779)
+- Researchers in MIT CSAIL are studying the optimization of time series models. Time series models would be least applicable to which of the following problems? W) Predicting travel times; X) Forecasting weather; Y) Predicting stock prices; Z) Forecasting energy consumption **ANSWER: W) Predicting travel times** (MIT 2026)
+  - rm: Predicting travel times is also a standard time series problem, as are all the other choices, so no choice is clearly least applicable (question 122612)
+- By name or number, order the following four astronomical bodies in increasing order of energy per photon emitted: 1) crab pulsar, 2) quasar 3C 273, 3) Betelgeuse, 4) Rigel. **ANSWER: 2,3,4,1** (Cast 2021)
+  - rm: Each object emits over a wide range of photon energies; 3C 273 emits X-rays and gamma rays, so it cannot be lowest as keyed (2,3,4,1), and no order by energy per photon is well defined (question 5291)
+- A lake in Illinois is approximately 9 feet deep. By name or number, identify all of the following four processes that it is likely to undergo: 1) Fall turnover 2) Winter stratification 3) Spring turnover 4) Summer stratification **ANSWER: 2 and 3** (MIT 2022)
+  - proposed answer: 1,2,3. a lake that ice-stratifies in winter and turns over in spring must also mix in fall; only summer stratification is unlikely in 9 ft of water (question 15152)
+- By name or number, identify all of the following three species that are not classified as a living fossil: 1) Lepidodendron, 2) Ammonite, 3) Mudskipper **ANSWER: 1 AND 2** (NWI 2024)
+  - proposed answer: 1, 2 AND 3. Mudskippers are modern gobies and are not classed as living fossils, so all three are not living fossils. (question 23008)
+- Gravitational lensing can be generalized as which of the following processes? W) Refraction; X) Scattering; Y) Diffraction; Z) Reflection **ANSWER: X) Scattering** (Olympus 2022)
+  - proposed answer: W. Gravitational lensing is generalized as refraction: gravity acts like an effective refractive index that bends light into images; it is not scattering. (question 24147)
+- How does the presence of a ridge off the US east coast during the negative mode of the North Atlantic Oscillation affect regional weather? W) Colder and more precipitation; X) Warmer and more precipitation; Y) Colder and less precipitation; Z) Warmer and less precipitation **ANSWER: W) Colder and more precipitation** (Olympus 2022)
+  - q: ["How does the presence of a ridge off the US east coast during the negative mode of the North Atlantic Oscillation affect regional weather?","How does the negative mode of the North Atlantic Oscillation typically affect weather on the US east coast?"]. The negative NAO brings Greenland blocking and a trough over the eastern US; a ridge off the coast goes with warm southerly flow and the positive mode, so the premise contradicts the key. (question 24208)
+- Identify all of the following three ores that are ores of aluminum: 1) hematite, 2) corundum, 3) bauxite. **ANSWER: 2 and 3** (SMH 2025)
+  - proposed answer: 3 ONLY. Corundum is aluminum oxide but is not mined as an ore of aluminum; bauxite is the ore, and hematite is an iron ore. (question 28738)
+- The upper and lower limits respectively, for the density of normal matter are set using which two isotopes? W) Deuterium and Helium-4; X) Deuterium and Lithium-7; Y) Helium-4 and Deuterium; Z) Lithium-7 and Deuterium **ANSWER: Z) Lithium-7 and Deuterium** (DASONI 2)
+  - proposed answer: X. Deuterium is only destroyed after the Big Bang, so its observed abundance sets the upper limit on baryon density, not the lower one; the keyed Z has deuterium as the lower limit, while X has upper deuterium and lower lithium-7. (question 39020)
+- Tidal heating causes Io, a moon of Jupiter, to exhibit strong volcanism. Which of the following describes the zone of charged particles in Jupiter’s magnetosphere that these volcanoes emit material into? W) Magnetodisk; X) Van Allen belt; Y) Bow shock; Z) Magnetosheath **ANSWER: X) Van Allen belt** (MOSFET 2024)
+  - proposed answer: W. Io's material feeds the plasma torus and Jupiter's magnetodisk; the Van Allen belts are Earth's radiation belts (question 41203)
+- Identify all of the following three futures of the universe that are likely to occur given a universe with an average density less than the critical density: 1) Big Crunch 2) Big Freeze 3) Big Rip **ANSWER: 2 and 3** (Earth and Space Scrimmage 2025)
+  - proposed answer: 2 only. density below critical gives an open universe ending in a Big Freeze; a Big Rip depends on phantom dark energy, not on low density (question 44664)
+- Identify all of the following that are indications of young tropical soil: 1) Low cation exchange capacity 2) Well defined horizons 3) Presence of E horizon **ANSWER: 1 only** (Earth and Space Scrimmage 2025)
+  - proposed answer: None. young soils are little weathered, with higher cation exchange capacity, poorly developed horizons and no E horizon; low CEC marks old weathered tropical soil (question 44709)
+- Identify all of the following statements that are true regarding beaches: 1) They tend to have more gradual slopes in summer 2) Sand bars are more likely to form in cold seasons 3) Beaches with fine sand tend to be more erosion-resistant than those with coarse sand **ANSWER: 1 and 2** (Earth and Space Scrimmage 2025)
+  - proposed answer: 2 only. summer (swell) beaches have steeper faces and built-up berms; winter storms flatten the profile and build bars (question 44768)
+- In a certain lunar node cycle for a planet like Earth, its Moon's orbital plane changes in declination from 30 degrees to 20 degrees. At a latitude of 30 degrees north, which of the following would most likely be the type of tide at the maximum and minimum declination of the Moon, respectively? W) Diurnal, diurnal; X) Diurnal, semidiurnal; Y) Semidiurnal, diurnal; Z) Semidiurnal, semidiurnal **ANSWER: X) Diurnal, semidiurnal** (CLASH 2026 HS)
+  - proposed answer: Z. at 30 N with lunar declination 30 degrees there are still two high tides a day (purely diurnal needs latitude above 90 minus declination), so both are semidiurnal (question 46025)
+- Which of the following qualities cannot be used to differentiate between Type I and Type II Seyfert galaxies? W) Emission lines; X) Jet velocity; Y) Total luminosity; Z) Mass **ANSWER: Z) Mass** (MNSBT 2024)
+  - rm: Seyfert types I and II are told apart by their emission lines; jet velocity and total luminosity are no better than mass at it, so several choices are right (question 48301)
+- The Moon’s orbit, when drawn in the Sun’s reference frame, possesses which of the following four qualities? W) Smooth; X) Concave; Y) Self-intersecting; Z) Regular **ANSWER: W) Smooth** (MNSBT 2024)
+  - rm: the Moon's path around the Sun is both smooth and everywhere concave toward the Sun, so W and X are both right (question 48361)
+- Ganymede, Jupiter's biggest moon, has a very thin and modest atmosphere compared to Titan, Saturn's biggest moon, despite Ganymede being bigger and therefore having a larger gravitational field at its surface. By name or number, indicate which of the following four reasons are true regarding why Titan can retain an atmosphere while Ganymede cannot: 1. The gases that make up Titan are heavier in mass, requiring more energy to escape 2. Colder temperatures at Titan's surface prevent molecules from escaping as easily 3. Saturn's lower mass doesn't allow gas to be gravitationally siphoned from its moons' atmospheres like Jupiter can 4. Titan has mechanisms to replenish its atmosphere, while Ganymede does not **ANSWER: 1, 2, AND 4** (BASED 2025)
+  - proposed answer: 2 and 4. statement 1 is false: Titan's nitrogen (28 g/mol) is lighter than the oxygen (32 g/mol) of Ganymede's thin atmosphere (question 51678)
+- Which of the following describes a geostrophic wind? W) Longitudinal Wave; X) Transverse wave; Y) Inertial wave; Z) Internal Wave **ANSWER: Y) Inertial wave** (Lexington HS 2020-21)
+  - rm: geostrophic wind is a steady balance of pressure gradient and Coriolis forces, not a wave of any of the four kinds (question 55938)
+- Which of the following statements most accurately describes the oceanic circulation surrounding Antarctica? W) The Antarctic Circumpolar Current brings warmer subtropical water toward Antarctica; X) Cold, nutrient-rich water can be found between the West Wind Drift and the East Wind Drift; Y) The Antarctic Intermediate Water forms in the sub-Antarctic zone, while the Antarctic Bottom Water forms in the Antarctic zone; Z) The Southern Ocean overturning circulation recently reversed its flow direction **ANSWER: X) Cold, nutrient-rich water can be found between the West Wind Drift and the East Wind Drift** (HSBT 2026)
+  - rm: two right choices: X (cold nutrient-rich upwelling between the West and East Wind Drifts) and Y (Antarctic Intermediate Water forms in the sub-Antarctic zone, Bottom Water in the Antarctic zone) are both true (question 84996)
+- Akshay is studying GRB 5128 and wants to know what caused it! Identify all of the following three phenomena which can typically lead to the formation of a gamma ray burst: 1) Hypernovae; 2) Magnetar starquakes; 3) Pulsar spin-down **ANSWER: 1, 2, 3** (LOST 3 MS)
+  - proposed answer: 1, 2. hypernovae and magnetar flares can produce gamma ray bursts; ordinary pulsar spin-down does not (question 97425)
+- Kyle is trying to please all of his relatives this holiday season. When he tried to give his chocolates to 5 people, he had 3 left over. Furthermore, when he tried to distribute them to 9 people, he had 6 left over. To ensure that each and every person gets an equal number of chocolates, Arin gave him 2 more. If Kyle had tried to give his entire supply of chocolates to 10 people, how many would he have left over? W) 2; X) 4; Y) 6; Z) 8 **ANSWER: Z) 8** (CSBL)
+  - rm: adding 2 chocolates does not give an equal share among the 5 or 9 people, and the leftover among 10 is not determined (the count is 33 mod 45, so 3 or 8 before the gift and 5 or 0 after) (question 3471)
+- Wrinkle ridges are sinuous ridges found in the lunar maria with analogous formation to lobate scarps of Mercury. Which of the following best explains the formation of wrinkle ridges? W) The moon contracted when cooling, forming these ridges; X) The basalt contracted when cooling, forming these ridges; Y) Tidal forces from the Earth caused stress, forming these ridges; Z) Tidal forces from the Sun caused stress, forming these ridges **ANSWER: X) The basalt contracted when cooling, forming these ridges** (LOST 2)
+  - proposed answer: W. wrinkle ridges are compressional, like Mercury's lobate scarps from global contraction; cooling of the basalt itself pulls it apart into cracks, not ridges (question 53811)
+- Identify all of the following materials that display the triboelectric effect: 1) Wool sweater; 2) Copper penny; 3) Teflon tape; 4) Steel spoon **ANSWER: 1 and 3** (FE!M 2025)
+  - proposed answer: 1, 2, 3, AND 4. Copper and steel also gain or lose charge by contact and friction and have places in the triboelectric series; all four materials show the effect (question 8956)
+- A conducting spherical shell of radius 1 meter is placed at the origin, and a point charge of 2 nanocoulombs is placed at x=2. An electric field is applied such that it is always perpendicular to the line connecting the charge and the center of the shell. Which of the following best describes the motion of the charge? W) Circular about the center of the shell; X) Circular about a point outside the shell; Y) Spiraling outward; Z) Spiraling inward **ANSWER: Y) Spiraling outward** (ICSBT 2025)
+  - rm: The motion depends on the unstated field strength: the neutral conducting shell attracts the charge inward while the applied field only pushes it sideways (question 10000)
+- Researchers at MIT’s Center for High Energy Physics have recently been involved in the construction of KATRIN, a next-generation experiment geared at directly measuring the neutrino mass down to fractions of an electron volt by measuring the beta decay of tritium. By name or number, identify all of the following three statements that are true of KATRIN: 1) The KATRIN experiment is directly measuring the mass of the electron antineutrino 2) In most beta decay events, the electron and neutrino carry away roughly equal amounts of energy 3) The researchers have produced an upper bound of 1.1 kiloelectronvolts for the mass of the neutrino **ANSWER: 1 and 2** (MIT 2020)
+  - proposed answer: 1 only. Statement 2 is false: in tritium beta decay (18.6 keV) the electron averages about 5.7 keV and the neutrino about 13 keV, not roughly equal shares. (question 14252)
+- Avni sets up a single-slit diffraction experiment using a coherent light source, a slit with an appropriate width, and a photosensitive screen. She records the location of each diffraction peak as well as its brightness. Excluding the central peak, which of the following best describes the spacing of the peaks and their relative intensities? W) Both the spacing and the intensity of the peaks are constant; X) The spacing of the peaks is constant, and the intensity decreases as they go further out; Y) The spacing of the peaks increases as they go further out, and the intensity is constant; Z) The spacing of the peaks increases and the intensity decreases as they go further out **ANSWER: Z) The spacing of the peaks increases and the intensity decreases as they go further out** (MIT 2024)
+  - proposed answer: X. Single-slit side maxima sit at nearly equal steps of sin(theta) (about 1.43, 2.46, 3.47 wavelength/a), so in the usual small-angle case the spacing is constant while intensity falls; increasing spacing would need large angles on a flat screen, which is not stated. (question 16344)
+- Which of the following devices contains a step-down transformer? W) Radio; X) Television set; Y) X-ray machine; Z) Calculator **ANSWER: W) Radio** (NESB)
+  - rm: More than one right choice: a TV set (and a mains calculator supply) contains a step-down transformer as well as a radio. (question 20003)
+- Permanent magnets do not contain W) aluminum.; X) copper.; Y) nickel.; Z) cobalt. **ANSWER: X) copper.** (NESB)
+  - rm: Alnico permanent magnets contain both copper and aluminum, so no choice is right. (question 20009)
+- A magnet pushed through a square coil and induces an emf E. If the magnet is pushed through a square coil with double the dimensions at a 60 degree angle, what is the induced emf? **ANSWER: 2E** (SSBT 2023)
+  - rm: a pushed magnet's flux does not grow with the coil's area, and speed and geometry of the two cases are not given, so 2E cannot be derived (question 28924)
+- Which of the following particles CANNOT be produced when Magnesium-23 undergoes beta-plus decay? W) Electron Neutrino; X) Positron; Y) Sodium-23; Z) Photon **ANSWER: Z) Photon** (WSBT)
+  - rm: Mg-23 beta-plus decay gives a positron, an electron neutrino, Na-23 and photons (440 keV gamma from the excited state, plus annihilation), so every choice can be produced (question 30865)
+- Scientists at Los Alamos National Lab are using the Energetic Electrostatic Analyzer (EESA) to take measurements of the charged particle populations that exist in the terrestrial ionosphere and magnetosphere. What equation is used to interpret the readings from an electrostatic analyzer? W) Poisson’s equation; X) Gauss’s law; Y) Lorentz force law; Z) Divergence Theorem **ANSWER: W) Poisson’s equation** (NSFBL)
+  - proposed answer: Y. An electrostatic analyzer sorts charged particles by their curved paths in an electric field, which is read with the Lorentz force law, not Poisson's equation. (question 42046)
+- One end of a Hookean spring is attached to a mass of m, and the other is fixed to an inclined plane with some coefficient of friction of mu. Let the inclined plane make an angle of theta to the horizontal. Which of the following describes the time it takes for the mass to come to rest from an arbitrary displacement as a function of theta between 0 and 90 degrees? W) Increases without bound; X) Decreases without bound; Y) Increases, then decreases; Z) Decreases, then increases **ANSWER: Z) Decreases, then increases** (MNSBT 2024)
+  - proposed answer: W. About the equilibrium point the amplitude falls by 2μg cosθ/ω^2 each half swing, so the time to stop grows as 1/cosθ and increases without bound towards 90 degrees. (question 48365)
+- Akshansh hangs on to a merry-go-round using a friction force proportional to the centrifugal force. Initially he is at rest in the frame of the merry-go-round, but when given a nudge by Alexander, he slides outward radially. Which of the following best explains what happens to Akshansh? W) He remains on the merry-go-round; X) He continues to slide outward at a constant acceleration; Y) He continues to slide outward at an increasing acceleration; Z) He returns to his original position **ANSWER: W) He remains on the merry-go-round** (Dasoni Standard1)
+  - rm: Staying at rest then being nudged, with friction proportional to the centrifugal force, gives no basis for "he remains on the merry-go-round": the question itself says he slides outward, and the constant of proportionality decides what follows (question 54906)
+- Jim and Tim work at the LHC and stumble upon a decay channel where two muons and two antimuons were produced. Which of the following particles could Jim and Tim have found the decay channel for? W) Higgs boson; X) W plus boson; Y) W minus boson; Z) Z boson **ANSWER: W) Higgs boson** (Lexington HS 2020-21)
+  - rm: Both the Higgs boson and the Z boson have observed decays to two muons and two antimuons (question 55894)
+- A sprinkler is designed such that it shoots a uniform amount of water at equal velocity from all angles. Given that there is linear air drag with coefficient b=0.5, after a long time, which of the following describes the change in the area density of the water on the ground as you move radially outward from the center to the edge of the water spot formed? W) Increases; X) Decreases; Y) Increases then decreases; Z) Decreases then increases **ANSWER: W) Increases** (ICSBT 2025)
+  - proposed answer: Z. Water fired near 0 and near 90 degrees lands at the center and the farthest water piles up at the maximum range, so the area density falls and then rises (question 68687)
+- Which of the following is not involved in the innate immune defense of the intestinal tract? W) beta-defensins; X) alpha-defensins; Y) commensal bacteria; Z) cryptidins **ANSWER: W) beta-defensins** (Stuyvesant Question Bank)
+  - rm: beta-defensins (the key) are a textbook part of innate defense of the gut, as are alpha-defensins, cryptidins and commensal bacteria, so none is clearly not involved (question 98413)
+- The catalytic rotor of ATP synthase is important because it ensures that synthesis of ATP is strongly favored over hydrolysis. It consists of three subunits, each of which has a high affinity for a particular molecule. As these subunits rotate, the affinity of ATP synthase switches to the next molecule. Which of the following is not one of those subunits? W) ATP-binding subunit; X) ADP-binding subunit; Y) Inorganic phosphate-binding subunit; Z) Empty subunit **ANSWER: Y) Inorganic phosphate-binding subunit** (Mira Loma Question Database)
+  - rm: The three catalytic sites are open, loose (binds ADP and Pi together) and tight (ATP); there are no separate ADP-binding and phosphate-binding subunits, so X and Y are equally not among them (question 102655)
+- Which of the following is not true of photosystems in land plant chloroplasts? W) They are tetramers; X) They consist predominantly of chlorophyll a molecules; Y) They have a high concentration of magnesium and calcium; Z) Photosystem II is used in cyclic electron flow **ANSWER: Z) Photosystem II is used in cyclic electron flow** (Mira Loma Question Database)
+  - rm: "They are tetramers" is also untrue (plant photosystem II is a dimer and photosystem I a monomer), so both W and Z are right. (question 107570)
+- Denote by name or number all of the following 4 possible treatments which have been shown to successfully inhibit HIV infection. 1. Protease Inhibitors 2. AZT 3. Nucleases 4. Chemokines **ANSWER: 1 and 2** (Mira Loma Question Database)
+  - proposed answer: 1, 2 and 4. The beta-chemokines (RANTES, MIP-1 alpha and beta) block the CCR5 co-receptor and have been shown to inhibit HIV infection, as protease inhibitors and AZT do (question 109627)
+- Which of the following hormone-secreting organs do NOT have significant endocrine cells? W) Pancreas; X) Kidneys; Y) Thymus; Z) Gonads **ANSWER: X) Kidneys** (Mira Loma Question Database)
+  - rm: All four organs have endocrine cells; the kidneys secrete erythropoietin and renin, so no choice lacks significant endocrine cells (question 110863)
+- Identify all of the following types of cloning that occur through the use of stem cells? I) reproductive cloning II) embryonic stem cloning III) therapeutic cloning **ANSWER: III only** (Mira Loma Question Database)
+  - proposed answer: II and III. Embryonic stem cell cloning uses stem cells by definition, as does therapeutic cloning; only reproductive cloning does not (question 113644)
+- Denote all of the following four statements that are NOT true about regulation 1: Annelida contain protonephridia, which are excretory organs that open internally into the coelom 2: Malpighian tubules are different from other excretory systems because there is no filtration step 3: The human kidney receives about 50% of the blood exiting the heart 4: Most of the nephrons in the human kidney are cortical nephrons, which are mainly confined to the renal cortex and medulla **ANSWER: 1, 3, AND 4** (Mira Loma Question Database)
+  - proposed answer: 1 AND 3. Statement 4 is true: most nephrons are cortical nephrons, which lie mainly in the cortex with short loops into the medulla (question 113805)
+- Which of the following pairs of compounds and functional groups will not form a bond? W) Hydrogen and hydroxide; X) Sulfhydryl and sulfhydryl; Y) Carboxyl and hydroxide; Z) Methyl and hydroxyl **ANSWER: Z) Methyl and hydroxyl** (Mira Loma Question Database)
+  - rm: Methyl and hydroxyl do bond (methanol), so the keyed pair is wrong, while carboxyl and hydroxide do not form a bond (question 115188)
+- Which of the following can ONLY be considered as a Lewis base per the definition? W) H2O; X) CO; Y) NH3; Z) BF3 **ANSWER: Y) NH3** (Mira Loma Question Database)
+  - proposed answer: X. NH3 is also a Bronsted base (it accepts protons); of the choices only CO is a base in the Lewis sense alone (BF3 is a Lewis acid, H2O is also a Bronsted base and acid) (question 106998)
+- Indicate all of the following 3 statements that is/are TRUE about propane and its usage for energy: 1: it is a very clean burning fossil fuel 2: it is supplied to local propane dealers at distribution terminals 3: it is used to heat asphalt for highway construction and repairs **ANSWER: 1 AND 3** (Mira Loma Question Database)
+  - proposed answer: 1, 2, AND 3. Propane is supplied to local dealers from distribution terminals, so statement 2 is true as well. (question 116321)
+- Identify all of the following 4 options that are zones in the ocean that allows photosynthesis anywhere within its region. I) Pelagic zone; II) Benthic zone; III) Neritic zone; IV) Dysphotic zone **ANSWER: I and III** (accept: pelagic and neritic) (Mira Loma Question Database)
+  - proposed answer: III only (neritic zone). The pelagic zone includes the dark deep ocean just as the benthic includes the dark sea floor, so counting I but not II is wrong. (question 114791)
+- Which of the following types of circuits would be analogous to a chemical equilibrium of the form A ⇌ B where the equilibrium constant and both rate constants are finite and non-zero? W) Two capacitors in series with a resistor; X) Two capacitors in parallel, with a resistor in series with both; Y) Two inductors in series with a resistor; Z) Two inductors in parallel, with a resistor in series with both **ANSWER: X) Two capacitors in parallel, with a resistor in series with both** (Mira Loma Question Database)
+  - proposed answer: W. In a loop of C1, R and C2 charge obeys dQ1/dt = -Q1/(RC1) + Q2/(RC2), exactly A ⇌ B; parallel capacitors joined to a resistor equalize with no resistance and do not form this equilibrium (question 102631)
+- In which type of fiber optic is it harder to start a ray of light down the tube? W) thin; X) thick; Y) multi-mode; Z) single-mode **ANSWER: Z) single-mode** (ScibowlDB HW)
+  - rm: two right choices: a single-mode fibre is the thin one, so both W (thin) and Z (single-mode) are harder to launch light into (question 94187)
+- Which of the following animals uses a vomeronasal organ? W) Crocodile; X) Garter snake; Y) Toad; Z) House fly **ANSWER: X) Garter snake** (NSB Regs)
+  - rm: two right choices: toads (anurans) have a vomeronasal organ as well as garter snakes (question 57262)
+- Which of the following is NOT properly matched with its function or operation: W) conjugation and transfer of genetic material between bacteria; X) F plasmids and reversible incorporation into bacterial genome; Y) transposons and plasmids interchanging genes; Z) R plasmids and antibiotic resistance **ANSWER: Y) transposons and plasmids interchanging genes** (NSB Regs)
+  - rm: all four pairings are true, including Y (transposons do move genes between plasmids), so no choice is improperly matched (question 57857)
+- Insect symbionts are represented in all EXCEPT which of the following three groups: 1) bacteria, 2) fungi, or 3) animals? **ANSWER: ANIMALS** (accept: 3) (NSB Regs)
+  - rm: insect symbionts include bacteria, fungi and animals (such as nematodes and mites), so none of the three is an exception (question 59405)
+- By name or number, identify all of the following five elements which destroy ozone: 1) hydrogen, 2) nitrogen, 3) chlorine, 4) bromine, 5) argon. **ANSWER: CHLORINE AND BROMINE** (accept: 3 AND 4) (NSB Regs)
+  - proposed answer: 1, 2, 3, 4. hydrogen (HOx) and nitrogen (NOx) radicals destroy ozone catalytically as chlorine and bromine do; only argon does not (question 59470)
+- What halogen has the greatest effect on a given molecule’s lipophilicity? **ANSWER: FLUORINE** (NSB Regs)
+  - proposed answer: IODINE. A substituent raises lipophilicity most for iodine (Hansch pi: I 1.12, Br 0.86, Cl 0.71, F 0.14) (question 61752)
+- A student performs combustion analysis on a compound composed of carbon, hydrogen, oxygen, and possibly nitrogen-with molecular mass 56 grams per mole. One mole of the compound reacts with 3 moles of oxygen gas to generate 2 moles of carbon dioxide, 1 mole of water, and an unknown product. How many nitrogen atoms are in the chemical formula? W) Zero; X) One; Y) Two; Z) Three **ANSWER: X) One** (NSB Regs)
+  - rm: A C/H/O/N compound with one nitrogen cannot have a molar mass of 56 (nitrogen rule), so the keyed One matches no molecule; C2H4N2 would give 2 moles of water, not 1 (question 63203)
+- Which of the following organelles is found in motile cells of higher order animals, but NOT in flowering plant cells? W) Cytoplasm; X) Cell wall; Y) Centrioles; Z) Centrosome **ANSWER: Y) Centrioles** (NSB MS Regs)
+  - rm: two right choices: flowering plant cells lack centrosomes (Z) as well as centrioles (Y) (question 80469)
+- Which of the following is a Bronsted base, but not an Arrhenius base? W) Sodium carbonate; X) Triethylamine; Y) Lithium hydroxide; Z) Potassium oxide **ANSWER: X) Triethylamine** (NSB MS Regs)
+  - rm: Sodium carbonate, triethylamine and potassium oxide are all Bronsted bases with no hydroxide in their formula, and all (triethylamine too) give OH- in water, so no single choice is right (question 82652)
+- A glacier that has neither advanced nor retreated for many years deposits which of the following: W) terminal moraine; X) end moraine; Y) ground moraine; Z) medial moraine **ANSWER: X) end moraine** (NSB Nationals 2005)
+  - rm: terminal moraine and end moraine are two names for the ridge built at a stationary glacier front, so W and X are both right (question 89197)
+- Researchers at Osaka Metropolitan University are currently studying efficient means of producing biodegradable plastics using the monomer, fumarate. A current method of producing this biodegradable plastic relies upon combining carbon dioxide and pyruvate via what enzyme, known to directly catalyze the regeneration of oxaloacetate in the Citric Acid Cycle? W) Malate Dehydrogenase; X) Pyruvate Dehydrogenase; Y) Isocitrate Dehydrogenase; Z) NADH Dehydrogenase **ANSWER: W) Malate Dehydrogenase** (SSBT 2023)
+  - The enzyme that joins CO2 to pyruvate here is malic enzyme (decarboxylating malate dehydrogenase), not the citric acid cycle malate dehydrogenase the question describes (question 28931)
+- A group on the integers mod 11 is abelian. Identify all of the following 3 binary operations that could be part of the group: 1) Addition; 2) Subtraction; 3) Multiplication. **ANSWER: 1 AND 3** (SBL)
+  - proposed answer: 1 ONLY. the integers mod 11 under multiplication are not a group because 0 has no inverse, and subtraction is not associative, so only addition works (question 25714)
+- The image below shows an analemma, the superimposed position of the Sun at a set location and time on different days of the year. Answer the following two questions about analemmas: 1. What orbital property of the Earth is chiefly responsible for the north-south, or vertical, size of the analemma? 2. What orbital property of the Earth is chiefly responsible for the east-west, or horizontal, size of the analemma? **ANSWER: 1) Obliquity; 2) Eccentricity** (accept: Axial tilt) (BASED 2025)
+  - part 2, key Eccentricity: in the equation of time the obliquity term is the bigger one (amplitude about 9.9 minutes against about 7.6 minutes for eccentricity), so obliquity is chiefly responsible for the east-west width too; eccentricity makes the two lobes unequal. Many popular sources say eccentricity (question 86697)
+- Which of the following machine learning algorithms would be the least successful at classifying data into multiple categories? W) Support vector machine; X) K-means; Y) Logistic Regression; Z) Naive Bayes **ANSWER: Y) Logistic Regression** (ICSBT 2)
+  - Logistic regression handles multiple classes (multinomial), while K-means is not a classifier at all, so X is a better answer than the key Y. (question 40369)
+- Which of the following air mass types is likely to bring the least amount of precipitation? W) mP; X) mT; Y) cP; Z) cT **ANSWER: Y) cP** (Earth and Space Scrimmage 2025)
+  - hot, very dry continental tropical air (Z) is the usual textbook answer for the least precipitation; continental polar gives lake-effect and light snow (question 44827)
+- A small dwarf galaxy approaches an elliptical galaxy and is promptly destroyed by gravitational effects. Identify all of the following four objects that this interaction could form: 1) Globular cluster 2) Tidal tail 3) Stellar stream 4) Bar **ANSWER: 1, 3, AND 4** (MNSBT 2024)
+  - a bar does not form in an elliptical from swallowing a dwarf, while a tidal tail can form; 1, 2 AND 3 looks right (question 48421)
+- Identify all of the following three rotating phenomena that necessarily rotate counterclockwise with increasing height in the Northern Hemisphere: 1) Tornado 2) Hurricane eye wall 3) Ekman spiral **ANSWER: 2 AND 3** (Bash 2025)
+  - key 2 and 3: an atmospheric Ekman spiral in the Northern Hemisphere turns clockwise with height; only the ocean spiral turns counterclockwise going up (question 47529)
+- Immanuel Kant’s original nebular hypothesis for the formation of the solar system was unable to explain which of the following? W) Why particles stuck together; X) The formation of planets; Y) The shape of the sun’s disk; Z) None of the above **ANSWER: X) The formation of planets** (BTHS 2025)
+  - Kant's nebular hypothesis was put forward precisely to explain how the planets formed, so X looks wrong (question 43700)
+- Identify all of the following 3 regions where greenschist facies could likely be formed: 1) Accretionary wedge; 2) Stable craton; 3) Collisional mountain belt **ANSWER: 2 and 3** (ICSBT 2)
+  - a stable craton is not a place where greenschist forms; collisional belts (3) certainly, and accretionary wedges can (1), so 2 and 3 looks wrong (question 40698)
+- Identify all of the following three metamorphic rocks that are foliated: 1) Metaconglomerate; 2) Hornfels; 3) Gneiss **ANSWER: 1 AND 3** (MHS Rounds)
+  - Metaconglomerate is normally classed as non-foliated, which would make the key 3 only. (question 13343)
+- Identify all of the following three processes that would decrease the strength of a tropical halocline: 1) River run-off; 2) Converging storms; 3) Coastal upwelling. **ANSWER: ALL** (MIT 2025)
+  - river run-off freshens the surface and strengthens a halocline, so "all" looks wrong; upwelling (3) weakens it, and storms (2) depend on mixing against rain (question 17279)
+- Researchers at the Jagoutz Group studied the serpentenization of olivine in Mars’s crust. Serpentenization is evidence for the ancient presence of what gas in Mars’s atmosphere? **ANSWER: WATER VAPOR** (accept: WATER; H2O) (MIT 2025)
+  - Serpentinization needs liquid water and releases hydrogen gas; it is not evidence of water vapor in the atmosphere. Key WATER VAPOR looks wrong (H2, or CO2 in the Jagoutz Group's carbon-storage study). (question 17671)
+- Astronomers from MIT’s Kavli Institute are studying the instability caused by quantized oscillations of electron density in plasmas to better understand stellar conditions. What instability in stars are the scientists seeking to replicate? **ANSWER: Jeans instability** (MIT 2024)
+  - Jeans instability is gravitational collapse and has nothing to do with quantized electron density oscillations (plasmons) in a plasma (question 16863)
+- Which of the following best describes the distribution of asteroids in the asteroid belt? W) Continuous with a peak close to the Sun; X) Continuous with a peak further from the Sun; Y) Separated into two distinct belts; Z) Separated into several distinct belts **ANSWER: Z) Separated into several distinct belts** (NSBA2)
+  - The asteroid belt is normally described as one continuous belt with Kirkwood gaps in orbital period and most asteroids in its middle and outer parts, not as several distinct belts (key Z). (question 22100)
+- Which carbocation is most stable? W) CH3^+; X) (CH3)3C^+; Y) CH2CHCH2^+; Z) C6H5CH2^+ **ANSWER: Z) C6H5CH2^+** (2026 Texas Science Bowl Invitational)
+  - tert-butyl cation is more stable than benzyl by gas-phase hydride affinity and many textbook orders (key says benzyl) (question 68237)
+- Bill Zhao makes a solution of n-propyl acetate in THF and adds in what he thought was two equivalents of a Grignard reagent. He later realizes that he only added 0.8 equivalents of the Grignard reagent. Identify all of the following three functional groups he expects to see after acid workup: 1) Alcohol; 2) Ketone; 3) Ester **ANSWER: ALL** (NSBA2)
+  - with 0.8 equivalents the ketone reacts faster than the ester, so only alcohol and leftover ester are expected (question 70980)
+- A sample of propane is burned inside a sealed elastic box with an oxygenated atmosphere. Which of the following 3 changes will cause the production of more reactants? 1. Doubling the volume 2. Increasing the temperature 3. Adding more propane **ANSWER: None** (Lexington HS 2020-21)
+  - by Le Chatelier heating an exothermic combustion favors reactants (key says none, presumably treating it as irreversible) (question 71324)
+- Researchers in MIT’s Bourouiba Group are using absorbance spectroscopy to study the evolution of levitated aerosol droplets. If an aerosol droplet containing methyl red has a pH of approximately 9, then in nanometers, which of the following wavelengths of light would be most suitable for absorbance spectroscopy to calculate the pH precisely? W) 440; X) 510; Y) 580; Z) 650 **ANSWER: W) 440** (MIT 2026)
+  - Methyl red changes color only between about pH 4.4 and 6.2, so at pH 9 no wavelength of it can give the pH precisely (question 123068)
+- Sukrith is recording the Enloe football team’s pass completion rate. He records the pass completion rate by taking samples of 10 consecutive passes and writing down the completion rate of that sample. After he has recorded a large number of samples, which of the following best describes the shape of the distribution of his data? W) Binomial; X) Geometric; Y) Hyperbinomial; Z) Normal **ANSWER: Z) Normal** (ESBOT 2)
+  - samples of exactly 10 passes give a (scaled) binomial distribution however many samples are recorded; it does not become normal, so W Binomial fits better than the key Z (question 8214)
+- Identify all of the following 3 polygons that can tessellate a plane: 1) Square 2) Pentagon 3) Hexagon **ANSWER: ALL** (MNSBT 2024)
+  - A regular pentagon cannot tessellate the plane (only some irregular pentagons can), so the key ALL holds only if the shapes are not regular; the usual textbook answer is 1 and 3. (question 48080)
+- Identify all of the following three planets that have a magnetic field stronger than that of Earth’s: 1) Jupiter; 2) Uranus; 3) Saturn. **ANSWER: 1 AND 3** (LOST 2)
+  - by surface field only Jupiter beats Earth (Saturn's is weaker), by magnetic moment all three do; "1 and 3" fits neither (question 53859)
+- Identify all of the following three statements about solitons that are true: 1) They are localized to a specific region; 2) Combining two solitons results in a bion; 3) They are unaffected in collisions with other solitons. **ANSWER: 1 AND 2** (DAST1)
+  - Solitons emerge from collisions unchanged apart from a phase shift (statement 3), while two solitons need not form a bion (statement 2); 1 and 3 looks better (question 5769)
+- Order the following 3 fundamental constants at STP from least to greatest: 1) Fine Structure constant 2) Weak Coupling constant 3) Strong Coupling constant **ANSWER: 2,1,3** (ESBOT 2)
+  - Key (weak below fine structure) uses the old relative-strength value of about 1e-6 for the weak force; the weak coupling constant itself (about 1/30) is larger than the fine structure constant 1/137, giving 1,2,3 (question 8514)
+- Which of the following factors does NOT directly affect the mean free path of a gas? W) The density of molecules inside the gas; X) The average distance between each molecule in the gas; Y) The average number of collisions per second in the gas; Z) The pressure of the gas on its container **ANSWER: Z) The pressure of the gas on its container** (MEHS Rounds)
+  - Mean free path is kT / (sqrt2 pi d^2 p), so pressure does directly set it; collision frequency (Y) is the better choice for what does not. (question 12531)
+- Give the number of valence electrons which fit in Shells 1, 2, 3, 4, 5, 6, and 7 in the order of the shells. **ANSWER: 2, 8, 8, 18, 18, 32, 32** (Mira Loma Question Database)
+  - 2, 8, 8, 18, 18, 32, 32 are the lengths of the periods, not what the shells hold (shell 3 holds 18; the capacities are 2n^2) (question 104986)
+- If a cell takes 24 hours to go through the cell cycle, what could be the possible time it takes to complete the S phase? W) less than 1 hour; X) 6 hours; Y) 12 hours; Z) 18 hours **ANSWER: Y) 12 hours** (Mira Loma Question Database)
+  - A 6-hour S phase is also entirely possible in a 24-hour cycle (textbook figures run from about 6 to 12 hours). (question 107904)
+- The lymphatic system, a conduit system of vertebrates in the human body is also known as what general term? **ANSWER: THE IMMUNE SYSTEM** (Mira Loma Question Database)
+  - The lymphatic system is part of the immune system, not another name for it (question 113766)
+- Which high energy molecule is responsible for forming the peptide bonds during translation elongation? **ANSWER: GTP** (accept: guanosine triphosphate) (Stuyvesant Question Bank)
+  - peptide bond formation is not powered by GTP; its energy comes from the aminoacyl-tRNA bond made with ATP (GTP serves tRNA delivery and translocation) (question 98397)
+- What is the probability that a male afflicted with Down Syndrome fathers a child with it? **ANSWER: 0** (Mira Loma Question Database)
+  - Most men with Down syndrome are infertile but not all, and a fertile one would have about a 50% chance of passing on the extra chromosome, so 0 is not right (question 102305)
+- Our sun is found in which region of the H-R diagram? W) Top right; X) Top left; Y) Lower right; Z) Lower left **ANSWER: Y) Lower right** (Mira Loma Question Database)
+  - The Sun sits near the middle of the main sequence; "lower right" is where red dwarfs are, so none of the four corners describes it well. (question 101328)
+- Which of the following electron carriers does NOT take part in cyclic electron flow in photosynthesis? W) Plastoquinone; X) Plastocyanin; Y) Ferredoxin; Z) Cytochrome b6f **ANSWER: W) Plastoquinone** (MIT 2020)
+  - rm: Plastoquinone, plastocyanin, ferredoxin and cytochrome b6f all take part in cyclic electron flow (PSI to ferredoxin to plastoquinone to b6f to plastocyanin to PSI), so no choice is right (question 13971)
+- By name or number, rank the following four mammals by increasing heart rate: 1) Human 2) Elephant 3) Mouse 4) Bat **ANSWER: 2,1,3,4** (MIT 2022)
+  - At rest a mouse heart (about 500 to 700 per minute) beats faster than a typical bat's, which would give 2,1,4,3; bats only exceed mice in flight (question 15523)
+- Order the following three immune cells by increasing side scatter when conducting flow cytometry: 1) T cell; 2) Monocyte; 3) Basophil **ANSWER: 1,2,3** (MIT 2025)
+  - in flow cytometry basophils have low side scatter, below monocytes (1,3,2); key 1,2,3 (question 17061)
+- The first Homo sapiens appeared about W) 30,000 years ago.; X) 500,000 years ago.; Y) 1,900 million years ago.; Z) 4 million years ago. **ANSWER: X) 500,000 years ago.** (NESB)
+  - the oldest Homo sapiens fossils are now dated to about 300,000 years ago, not 500,000 (question 19728)
+- Which of the following is nearest to the pH of human skin? W) 4; X) 6; Y) 8; Z) 10 **ANSWER: W) 4** (SMH 2025)
+  - Skin surface pH is usually quoted as about 5.5 (measured averages 4.7 to 5.5), which is nearer 6 than 4; the key says W) 4 (question 28450)
+- Dr. Euler is currently studying the effects of increasing the concentration of colony-stimulating factors, known as CSFs, a group of compounds known to stimulate progenitor cells. Identify all of the following 3 groups of cells which would be primarily affected by increased levels of CSFs. 1) Granulocytes; 2) Monocytes; 3) Leukocytes. **ANSWER: 1 AND 2** (SSBT 2023)
+  - Granulocytes and monocytes are leukocytes, so statement 3 is also affected; key 1 AND 2 treats leukocytes as not primarily affected (question 28883)
+- Identify all of the following 3 groups of cells which would be primarily affected by increased levels of CSFs. 1) Granulocytes; 2) Monocytes; 3) Leukocytes. **ANSWER: 1 AND 2** (WSBT)
+  - Granulocytes and monocytes are leukocytes, so statement 3 is also affected; key 1 AND 2 treats leukocytes as not primarily affected (question 31190)
+- Which of the following cardiovascular morphology changes do not occur at birth? 1) Closing of ductus arteriosus 2) Closing of placental circulation 3) Blood forced into pulmonary circuit 4) Closing of the foramen secundum **ANSWER: NONE** (Dast 2025)
+  - key NONE treats closing of the foramen secundum as happening at birth; what closes at birth is the foramen ovale (septum primum pressed on septum secundum), so 4 may be intended (question 32718)
+- Lucas is playing Stardew Valley, and on day 22, his farm is affected by heavy rains! Identify all of the following ions that would be leached from the soil by the rain: 1) Nitrate 2) Magnesium ion 3) Carbonate **ANSWER: 1 and 3** (DASONI 2)
+  - magnesium ion is commonly leached from soil by heavy rain along with nitrate (and carbonate as bicarbonate), so the answer is likely all three, not 1 and 3 (question 39381)
+- Order the following three methods of NADH entry into the mitochondria by increasing efficiency: 1) Glycerol-phosphate shuttle; 2) Diffusion across mitochondrial membranes; 3) Malate-oxaloacetate shuttle. **ANSWER: 2, 1, 3** (Fall 2023)
+  - NADH does not diffuse across the inner mitochondrial membrane, so it is not a method of NADH entry as item 2 implies (question 44959)
+- Sophia is observing the concentration of leukocyte precursors in the human body by conducting a peripheral blood smear. By name or number, identify all of the following cells that Sophia would NOT be observing: 1. Progranulocyte 2. Reticulocyte 3. Megakaryocyte **ANSWER: 2, 3** (TJSBT 2025)
+  - proposed answer: 1, 3. progranulocytes and megakaryocytes are normally absent from peripheral blood, while reticulocytes are normally present (about 1% of red cells) (question 45675)
+- Under which of the following conditions would reinforcement be favored between two closely related species living in the same habitat? W) High character displacement, high hybrid fitness; X) High character displacement, low hybrid fitness; Y) Low character displacement, high hybrid fitness; Z) Low character displacement, low hybrid fitness **ANSWER: X) High character displacement, low hybrid fitness** (Bash 2025)
+  - reinforcement is favored when hybrids are unfit and the species still interbreed, that is while character displacement is still low (Z); key X says high displacement, which is the result of reinforcement (question 47361)
+- Identify all of the following 3 statements that correctly describe what occurs when Parathyroid Hormone concentration is increased: 1) Stimulation of osteoclasts 2) Stimulation of osteoblasts 3) Reabsorption of phosphate in the kidney **ANSWER: 1 ONLY** (MNSBT 2024)
+  - PTH receptors are on osteoblasts and PTH does stimulate them (they then signal osteoclasts), so statement 2 is arguably true as well as 1 (question 48165)
+- Which of the following is not a function commonly performed by a non-coding RNA? W) Silencing transposons; X) Inactivating X chromosomes; Y) Guiding proteins to the Endoplasmic Reticulum; Z) Controlling progression through the cell cycle **ANSWER: Z) Controlling progression through the cell cycle** (MNSBT 2024)
+  - rm: all four are functions of non-coding RNA: the SRP's 7SL RNA guides proteins to the ER (Y), and microRNAs and long non-coding RNAs control the cell cycle (Z, the key) (question 48265)
+- ABC transporters are ATP dependant pumps that export compounds from the cell against their concentration gradients. Identify all of the following three ions in a human cell that ABC transporters would possibly export: 1) Na^+; 2) K^+; 3) Cl^-. **ANSWER: 1 AND 3** (MIT 2025)
+  - proposed answer: 3 only. no human ABC transporter exports Na+ or K+ (those use P-type pumps and channels); CFTR, an ABC transporter, passes Cl- (question 17680)
+- Selena discovers a rare Arabidopsis ein/ctr double mutant. The phenotype of this mutant would be most similar to which of the following Arabidopsis strains? W) Wild-Type; X) Ein; Y) Ctr; Z) Eto **ANSWER: Y) Ctr** (Texas Sci Bowl 2025)
+  - depends on which ein gene: ctr with ein2 or ein3 (downstream of CTR1) looks like Ein, ctr with a receptor mutation such as ein1 looks like Ctr (question 35108)
+- At the rate of 5.6 cm/year, how many years do scientists predict it will take before San Francisco and Los Angeles will be adjacent to each other? **ANSWER: 15 million (years)** (Mira Loma Question Database)
+  - Key 15 million years, but about 600 km at 5.6 cm per year is only about 11 million years (question 113448)
+- Undulators are used in light sources to cause emissions of photons from electron bunches. If the spacing between electromagnets is 5 centimeters, and the electron beam has velocity of 3 × 10^7 meters per second, what frequency, to the nearest 100 MHz, of light is emitted? **ANSWER: 300** (NSB Regs)
+  - magnet spacing 5 cm at 3 x 10^7 m/s gives 600 MHz (about 700 with the forward Doppler shift); the keyed 300 holds only if the undulator period is twice the spacing, which the question does not say (question 63489)
+- In 2009, demand for small wind systems for residential and small business use grew 15%, adding 20 megawatts of wind-generating capacity. What was the approximate capacity of small wind systems in 2008 in megawatts? W) 17; X) 35; Y) 115; Z) 133 **ANSWER: Z) 133** (NSB Regs)
+  - the source figures are yearly installations (20 MW in 2009, 15% more than about 17 MW in 2008); the key 133 = 20/0.15 treats the 20 MW as the 15% increase (question 59019)
+- The oldest ocean crust known to remain today is approximately how many million years old? W) 340; X) 210; Y) 170; Z) 130 **ANSWER: W) 340** (National Ocean Sciences Bowl)
+  - key 340 rests on the 2016 Herodotus Basin claim; the usual figure is about 180 million years (170 is offered, and question 117993 keys 180) (question 117777)
+- Sean informs you that he's studying a protein involved in the cleavage furrow. Which of the following pieces of information would not provide enough context to identify the protein he is studying? W) The protein composes the thick filament; X) The protein composes the thin filament; Y) The protein primarily resists tension; Z) The protein primarily resists compression **ANSWER: Z) The protein primarily resists compression** (Lexington Biology Bowl 2026)
+  - key Z (resists compression) points clearly to tubulin, while Y (resists tension) fits both actin and intermediate filaments, so Y looks like the less identifying clue (question 74226)
+- In a nuclear reaction, one starts with twenty kilograms of pure hydrogen and ends up with fifteen kilograms of helium. How much energy was produced? **ANSWER: 4.5 × 10^17 JOULES** (Mira Loma Question Database)
+  - A nuclear reaction cannot turn 20 kg of pure hydrogen into only 15 kg of helium; hydrogen fusion loses under 1 percent of the mass (question 105226)
+- A 5 kilogram block is placed at the top of a frictionless 30° ramp. Suppose gravity exerts a downward force of 10 newtons on the block. Assuming the ramp is sufficiently long, how many meters does the block travel in the first 2 seconds? **ANSWER: 2** (NSB MS Regs)
+  - a 5 kg block weighs about 49 N, not 10 N; with the true weight it travels about 9.8 m, while the key 2 m rests on the stated 10 N (question 79377)
+- A metal alloy beam 10-meters long expands in length at 0.25% per kelvin at temperatures about room temperature. If the beam is heated from 0°C to 30°C, how many centimeters will it increase in length? **ANSWER: 75** (NSB Regs)
+  - a metal alloy cannot expand 0.25 percent per kelvin (real metals are about 0.001 to 0.003 percent), though the arithmetic gives the keyed 75 cm (question 58269)
+- Every ocean wave is generated by an energy source. What is the most likely cause of waves that reach over 100 feet in amplitude? **ANSWER: EARTHQUAKES** (NSB MS Regs)
+  - waves over 100 feet high are not mainly from earthquakes: tsunamis are small in the open sea, the giant ones come from landslides, and open-ocean waves near 100 feet come from storm winds (rogue waves) (question 80041)
+- Which of the following BEST describes how Pasteur attenuated the rabies virus to create an effective vaccine: W) by heat-treating the purified virus; X) by treating the live virus with a weak solution of formaldehyde; Y) by passing the rabies infection through a successive series of rabbits; Z) by purifying the protein from the viral capsids **ANSWER: Y) by passing the rabies infection through a successive series of rabbits** (NSB Regs)
+  - Pasteur attenuated the rabies virus by drying the spinal cords of infected rabbits; serial passage through rabbits made it more virulent (fixed), though Y is the closest choice (question 56185)
+- Put the following parts of an ecosystem in order from smallest to largest: biome, community, population, ecosystem, organism, species. **ANSWER: ORGANISM, SPECIES, POPULATION, COMMUNITY, ECOSYSTEM, BIOME** (NSB Regs)
+  - a species is made up of its populations, so population should come before species; the key has species before population (question 58868)
+- Brine shrimp are able to survive in wide ranges of salinity. Which of the following phrases is NOT true regarding their osmoregulation when placed in a tank of saline? W) Osmoconformation, body fluid osmolarity is equivalent to osmolarity of saline in which they are swimming; X) Osmoregulation, body fluid osmolarity is kept at an osmolarity different from the osmolarity of saline in which they are swimming; Y) Hyper-osmoregulation, body fluid osmolarity is kept higher than osmolarity of saline in which they are swimming; Z) Hypo-osmoregulation, body fluid osmolarity is kept lower than osmolarity of saline in which they are swimming **ANSWER: Y) Hyper-osmoregulation, body fluid osmolarity is kept higher than osmolarity of saline in which they are swimming** (NSB Regs)
+  - Brine shrimp do hyper-regulate in dilute saline (below about seawater strength) and hypo-regulate in strong brine; no salinity is given, and W (osmoconformation) is the choice that is never true of them. (question 60836)
+- Which of the following is NOT true about geothermal gradients? W) The gradient beneath continent crust is less steep than under oceanic crust; X) They vary with tectonic environments; Y) They are largely determined by the way that pressure and temperature vary in the Earth; Z) The “normal” geothermal gradient in the upper part of Earth is 25°C/km **ANSWER: W) The gradient beneath continent crust is less steep than under oceanic crust** (NSB Regs)
+  - The continental geothermal gradient is normally said to be lower (less steep) than the oceanic one, which makes W true; choice Y is the odd statement (question 61949)
+- Name all of the following five products that have been made with green algae: 1) biodiesel, 2) methane, 3) ethanol, 4) gasoline, 5) biogasoline. **ANSWER: 1, 2, 3, 5** (accept: BIODIESEL, METHANE, ETHANOL, BIOGASOLINE) (NSB Regs)
+  - Gasoline has been refined from green-algae crude (e.g. Sapphire Energy) and biogasoline is gasoline, so leaving out 4 while keeping 5 looks wrong; all five. (question 60342)
+- About what percent of all glaciers in the world are retreating today: W) 25%; X) 50%; Y) 75%; Z) 100% **ANSWER: Z) 100%** (NSB Regs)
+  - key says 100 percent, but not every glacier is retreating (some Karakoram and other glaciers are stable or advancing); the usual figure is about 90 percent or more, between choices Y and Z (question 57643)
+- A system whose entropy is constant but is not in a state of equilibrium must be undergoing what type of process? **ANSWER: REVERSIBLE** (Random Stuff)
+  - a reversible process passes only through equilibrium states, so 'reversible' does not fit a system that is not in equilibrium (question 24714)
+- A spherical region of space with radius 3 meters has a constant charge density of 10 Coulombs per meter cubed. If this charge configuration’s potential is 10 Volts, what is its energy? Give your answer to the tens place. **ANSWER: 5650 JOULES** (ScibowlDB HW)
+  - a uniform sphere of 360π C cannot have a potential of 10 V (it varies and is vastly larger); the key only follows from taking U = QV/2 (question 94909)
+- In the digestive system, fat digestion starts in the W) mouth; X) esophagus; Y) stomach; Z) small intestine **ANSWER: Z) small intestine** (scibowl.com Submissions)
+  - fat digestion begins in the mouth (lingual lipase) and stomach (gastric lipase); only the main digestion is in the small intestine (question 118656)
+- A mutant chicken expressing too much Sonic Hedgehog on their limbs will seem to have which of the following changes? W) Longer toes; X) Shorter toes; Y) Super speed; Z) Blue-tinted skin **ANSWER: W) Longer toes** (Random)
+  - Extra Sonic hedgehog in a chick limb causes extra, duplicated digits (polydactyly), not longer toes; none of the choices says that (question 34600)
+- Identify all of the following three statements that is or are true when the ratio of inertial to viscous forces is less than one: I. Fluid flow is laminar and the velocity at the boundary layer is zero II. Volumetric flow rate differs along the pipe III. This situation may occur when fluid is moving at high velocities **ANSWER: 1 ONLY** (Mira Loma Question Database)
+  - Statement III can be true: a Reynolds number below one is possible at high speed if the fluid is very viscous or the channel very small (question 102725)
+- Name all of the following that is or are true of thermal expansion: 1) Anisotropic materials have different linear expansion coefficients in different directions; 2) In isotropic materials, the volumetric expansion coefficient is almost exactly three times the linear expansion coefficient; 3) Negative thermal expansion of materials such as cubic zirconium tungstate can be described by the thermal expansion equations; 4) In isobaric conditions, the ideal gas law is a special case of the volumetric gas expansion equation. **ANSWER: 1, 2, AND 4** (Mira Loma Question Database)
+  - Statement 3 looks true: negative thermal expansion is described by the same equations with a negative coefficient (question 102850)
+- A genie grants you three wishes, and your first wish is that the ideal gas law was P V = 2nRT instead of P V = nRT . Using words or numbers, identify all of the following four changes that would occur once the genie grants this wish: (1) Heating or cooling would occur more rapidly in adiabatic processes (2) Isothermal processes would undergo more rapid changes in pressure (3) Otto cycles would be more efficient (4) Constant value heat capacity would increase **ANSWER: 1, 3** (Mira Loma Question Database)
+  - With P V = 2nRT, isothermal pressure does change twice as fast at the same n, T and V (choice 2); choices 1 and 3 need Cv held fixed while Cp - Cv doubles, which the question does not say (question 102078)
+- What kind of friction will act on a rolling, round object at an instant if the surface is horizontal and rough and no other force acts in the horizontal direction? W) Static Friction; X) Kinetic Friction; Y) Rolling Friction; Z) No Friction **ANSWER: Y) Rolling Friction** (Stuyvesant Question Bank)
+  - key says rolling friction; the usual textbook answer for ideal pure rolling on a level surface with no other horizontal force is no friction (static friction is zero) (question 100166)
+- All of the following occur in a phototropic response EXCEPT: W) Shoots bend toward light; X) Auxin is produced at the shoot tip and diffuses down the stem; Y) Auxin accumulates on the shady side of the shoot; Z) Auxin transport is unidirectional **ANSWER: X) Auxin is produced at the shoot tip and diffuses down the stem** (2016 Question Exchange)
+  - Auxin is made at the shoot tip and moves down the stem in a phototropic response (textbooks even say it diffuses down), while its transport is not only one-way because it also moves sideways to the shaded side; Z looks like the better exception than the key's X (question 95611)
+- At what depth is the oxygen minimum? W) 400m; X) 600m; Y) 800m; Z) 1000m **ANSWER: Y) 800m** (scibowl.com Submissions)
+  - The depth of the oxygen minimum varies by ocean and place (roughly 200 to 1500 m), so no single choice is the depth (question 118618)
+- Which of the following indicators would be most useful for a strong base-strong acid titration? W) Phenol red; X) Methyl red; Y) Methyl orange; Z) Phenolphthalein **ANSWER: W) Phenol red** (NSB Regs)
+  - Phenolphthalein (Z) is the usual textbook indicator for strong acid-strong base titrations and is as defensible as the key's phenol red (W) (question 67672)
+- In which of the following solvents would hydrochloric acid be most acidic? W) tetrahydrofuran; X) Water; Y) Hexane; Z) Glacial Acetic Acid **ANSWER: Z) Glacial Acetic Acid** (National Chemistry Bowl Fall 2026)
+  - HCl ionizes far more in water than in glacial acetic acid; the key Z holds only if the acidity of the solution (proton activity) is meant (question 88081)
+- Ejecting electrons from the ground state of a metal atom typically requires light from which of the following regions of the electromagnetic spectrum? W) Radio; X) X-ray; Y) Infrared; Z) Visible **ANSWER: X) X-ray** (NSB MS Regs)
+  - Ejecting a valence electron from a metal atom takes ultraviolet light (about 4 to 10 eV), which is not a choice; X-rays are not what is typically required (question 73334)
+- Which of the following is NOT a role that large-scale batteries could play in a power generation portfolio based on renewable energy sources? W) Frequency modulation; X) Peak shaving; Y) Load leveling; Z) Voltage modulation **ANSWER: W) Frequency modulation** (NSB Regs)
+  - Frequency regulation is one of the main jobs of grid batteries, so W is not clearly a role they cannot play; none of the four is clearly right. (question 62264)
+- Thomas Edison improved upon a 50-year-old idea of electric light, inventing an electric lighting system that contained all the elements necessary to make incandescent light practical, safe, and economical. Which of the following was NOT included in his inventions? W) Parallel circuit; X) Safety fuse; Y) Light socket with on and off switches; Z) Electric generator **ANSWER: Z) Electric generator** (NSB MS Regs)
+  - Edison's system did include an improved generator (his dynamo), while the parallel circuit was not his invention, so the key Z is very questionable. (question 76842)
+- Which of the following areas of the United States has the most potential for geothermal energy? W) Northeast; X) Southeast; Y) Northwest; Z) Southwest **ANSWER: Y) Northwest** (NSB MS Regs)
+  - key Northwest; US geothermal resource maps put the most potential in Nevada and California and the West generally, so Southwest is at least as good (question 82341)
+- Rank the following four locations in terms of evaporative cooling effectiveness, from worst to best: 1) Portland, Oregon; 2) New York City, New York; 3) Tucson, Arizona; 4) Boise, Idaho. **ANSWER: 1, 2, 4, 3** (accept: PORTLAND, NEW YORK CITY, BOISE, TUCSON) (NSB Regs)
+  - key puts Portland below New York City, but in summer (when evaporative cooling is used) Portland's air is much drier than New York's, giving 2, 1, 4, 3; the key holds only by annual relative humidity (question 57422)
+- Which of the following measures of natural disasters reflects only properties associated with the natural phenomenon and not damage to the human built environment? W) Moment Magnitude Scale; X) Fujita Scale; Y) Modified Mercalli Scale; Z) Saffir-Simpson Scale **ANSWER: W) Moment Magnitude Scale** (NSB Regs)
+  - The Saffir-Simpson scale is also set by wind speed alone, so Z reflects only the natural phenomenon as much as W does (question 61830)
+- The greatest annual variation in the intensity of solar radiation on Earth throughout the year is in which of the following locations: W) tropics; X) north of the Arctic Circle; Y) south of the Antarctic Circle; Z) temperate, middle latitude zone **ANSWER: Z) temperate, middle latitude zone** (NSB MS Regs)
+  - Key Z (temperate zone). The annual swing of daily sunlight received is greatest at the poles (zero in winter, over 500 W/m2 at the summer solstice), slightly more in the Antarctic (Y) than the Arctic (X); only a noon-sun-angle reading brings in the higher middle latitudes. (question 75020)
+- What is the integral of the function h(x) = the natural log of 2x minus 1 from x = 0 to x = 3? **ANSWER: UNDEFINED** (accept: INFINITY) (MEHS Rounds)
+  - Read as ln(2x-1) the integral is undefined over the reals, but the words also read as ln(2x) - 1 (value 3 ln 6 - 6); the accepted answer INFINITY is wrong under either reading since the integral does not diverge to infinity (question 12383)
+- Of the 75 cars in a lot, two-fifths are Chevy’s. If four-ninths of the cars that are not Chevy’s are Fords, how many of cars on the lot are neither Chevy’s nor Fords? **ANSWER: 25** (accept: 1/3) (CSUB)
+  - The question asks how many cars, so the also-accepted 1/3 (a fraction of the lot, not a count) should not be taken. (question 49148)
+
+## Accepts a packet prints that look wrong
+
+- Researchers in MIT’s Quanta Research Group are studying quantum computation using qubits. In quantum information science, qubits can be represented by points on what geometric representation that encodes the relative magnitude and phase for the state space of a two-level system? **ANSWER: BLOCH SPHERE**, and the packet also takes **SPHERE** (MIT 2026, question 122838)
+- Researchers at United Airlines are studying how generators convert mechanical energy to electrical energy. Generators run off of what law, which says that a changing magnetic flux will induce a voltage? **ANSWER: Faraday's Law**, and the packet also takes **Lenz's Law** (MOOSE 2026 MS, question 127172)
+- The maximum kinetic energy of a photoelectrically expelled electron is equivalent to the energy of the absorbed photon minus what quantity? **ANSWER: Work Function**, and the packet also takes **Ionization Energy** (NSI 2024, question 22170)
+- As global warming occurs, permafrost melts, causing soil to be saturated with liquid water and flow down a slope in what type of mass wasting? **ANSWER: Solifluction**, and the packet also takes **Creep** (Prometheus 2021, question 23586)
+- Researchers at Fermilab are investigating the induced wave broadening by the generalized uncertainty principle. They are using what type of mathematical series in order to approximate and model these waves by combining sine waves of varying amplitudes and frequencies? **ANSWER: FOURIER SERIES**, and the packet also takes **FOURIER TRANSFORM** (SBL, question 25341)
+- What is the term for the property where different angles of polarized light cause a mineral to appear different colors? **ANSWER: PLEOCHROISM**, and the packet also takes **ANISOTROPISM** (CCWTWO, question 2933)
+- In thermodynamics, what law improves upon the ideal gas law by using the parameters a and b to take into account intermolecular forces and the particle size of the gas molecules themselves? **ANSWER: VAN DER WAALS EQUATION**, and the packet also takes **DIETERICI EQUATION** (Mosfet1, question 33466)
+- Plerions like the Crab Nebula remain luminous long after their supernova explosion due to energy injected by what rotating compact remnant? **ANSWER: Pulsar**, and the packet also takes **Magnetar** (Earth and Space Scrimmage 2025, question 44602)
+- The Aldabra rail, which was extinct until a similar species evolved to possess adaptations found in the bird, is an example of what evolutionary phenomenon? **ANSWER: ITERATIVE EVOLUTION**, and the packet also takes **DE-EXTINCTION** (Fall 2023, question 44976)
+- Of the 75 cars in a lot, two-fifths are Chevy’s. If four-ninths of the cars that are not Chevy’s are Fords, how many of cars on the lot are neither Chevy’s nor Fords? **ANSWER: 25**, and the packet also takes **1/3** (CSUB, question 49148)
+- What chemical associated with volcanic eruptions can get into the stratosphere and cause a dampening of the Sun’s rays? **ANSWER: SULFURIC ACID**, and the packet also takes **HYDROGEN SULFIDE** (NSB Regs, question 57018)
+- Name the growth response to generalized mechanical disturbances in plants. **ANSWER: THIGMOMORPHOGENESIS**, and the packet also takes **THIGMOTROPISM** (NSB Regs, question 62252)
+- Researchers at Idaho National Lab are developing practical methods to reduce the cost of biofuel production from biomass. What class of biofuel is made from vegetable oil or animal fat and consists of long-chain alkyl esters? **ANSWER: BIODIESEL**, and the packet also takes **DIESEL** (NSB Regs, question 65733)
+- The Orion Nebula is an example of what type of nebula? **ANSWER: EMISSION**, and the packet also takes **REFLECTION** (NSB Regs, question 65970)
+- Due to ocean acidification, calcium carbonate dissolves more readily in deep water. The upward shift of what oceanic boundary reflects the shallower limit of carbonate sediment accumulation? **ANSWER: Carbonate compensation depth**, and the packet also takes **lysocline** (Stanford 2026, question 68917)
+- For all standard polyhedra, the sum of the vertices and the faces minus the edges is equal to 2. However, for a torus, the sum of the vertices and the faces minus the edges is equal to 0. These numbers 2 and 0 represent what topologically invariant quantity, which describes a topological space's shape or structure regardless of how it is bent? **ANSWER: EULER CHARACTERISTIC**, and the packet also takes **GENUS** (Trio Online Math Bowl 2026, question 71942)
+- What molecule is the solute in vinegar? **ANSWER: ACETIC ACID**, and the packet also takes **ACETATE** (NSB MS Regs, question 73035)
+- What is the term for a chemical reaction that absorbs heat as the reaction proceeds? **ANSWER: ENDOTHERMIC**, and the packet also takes **ENDERGONIC** (NSB MS Regs, question 79940)
+- Bronze is an alloy of what two metals? **ANSWER: COPPER AND TIN**, and the packet also takes **COPPER AND ZINC** (NSB MS Regs, question 80602)
+- What gas law states that the volume of a gas is directly proportional to its temperature in kelvins if the pressure and number of particles of gas are constant? **ANSWER: CHARLES'S LAW**, and the packet also takes **IDEAL GAS LAW** (NSB MS Regs, question 81681)
+- What plant hormone activates plant defenses against insect herbivores and microbial pathogens? **ANSWER: Jasmonic Acid**, and the packet also takes **salicylic acid** (ESBOT 2, question 8484)
+- Okazaki fragments are joined by what specific enzyme? **ANSWER: DNA LIGASE**, and the packet also takes **DNA POLYMERASE I** (NSB Regionals 2002 Set B, question 88851)
+
+## Put back
+
+- 1154, BASIS Peoria Rounds
+  - the question: Which of the following electrical components converts alternating to direct current? {W) Transformer; X) Rectifier; Y) Capacitor; Z) Diode} ANSWER: X) Rectifier
+  - I had changed it to: Which of the following electrical components converts alternating to direct current? {W) Transformer; X) Rectifier; Y) Capacitor; Z) Inductor} ANSWER: X) Rectifier
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 3153, CSBL
+  - the question: A train carries a certain number of passengers. At its first stop, 15% of passengers leave the train. At the second stop, 49 passengers get off the train. At the third and final stop, all remaining passengers get off the train. The number of passengers who left at the first stop happened to be the same number of passengers who left at the third stop. How many passengers were originally on the train? ANSWER: 70
+  - I had changed it to: A train carries a certain number of passengers. At its first stop, 15% of passengers leave the train. At the second stop, 42 passengers get off the train. At the third and final stop, all remaining passengers get off the train. The number of passengers who left at the first stop happened to be the same number of passengers who left at the third stop. How many passengers were originally on the train? ANSWER: 60
+  - put back because the packet's numbers don't need changing: its key, 70, follows from them.
+- 6855, David Rounds 2019
+  - the question: Which of the following molecules would be expected to have a proton NMR peak furthest downfield? {W) CH3F; X) CH3Br; Y) CHF3; Z) CHBr3} ANSWER: Y) CHF3
+  - I had changed it to: Which of the following molecules would be expected to have a proton NMR peak furthest downfield? {W) CH3F; X) CH3Br; Y) CHF3; Z) CHBr3} ANSWER: Z) CHBr3
+  - put back because the packet's key follows from electronegativity, which is what the question tests. Published tables put bromoform's proton near fluoroform's, but no source confirms fluoroform's shift, so the key isn't mine to change. Left for the owner.
+- 8730, FE!M 2025
+  - the question: Researchers at Ames National Labs are investigating nutrition specific to C4 and CAM plants. In PEP regeneration within these plants, pyruvate is symported from bundle sheath cells alongside what distinctive micronutrient? ANSWER: Sodium (also taken: Na+ ~ sodium ion)
+  - I had changed it to: Researchers at Ames National Labs are investigating nutrition specific to C4 and CAM plants. In PEP regeneration within these plants, pyruvate from bundle sheath cells is symported into mesophyll chloroplasts alongside what distinctive micronutrient? ANSWER: Sodium (also taken: Na+ ~ sodium ion)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 10731, IGNIS 2022
+  - the question: The bald eagle, peregrine falcon, and osprey’s population recovery since being placed on the endangered species list can be attributed to the 1972 ban of what chemical compound by the EPA? ANSWER: DDT (ACCEPT: dichlorodiphenyltrichloroethane)
+  - I had changed it to: The bald eagle, peregrine falcon, and osprey’s population recovery since the early 1970s can be attributed to the 1972 ban of what chemical compound by the EPA? ANSWER: DDT (ACCEPT: dichlorodiphenyltrichloroethane)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 10796, IGNIS 2022
+  - the question: Order the following three intermolecular interactions by increasing strength: 1) Dipole-dipole forces; 2) Hydrogen bonding; 3) Van der Waals forces ANSWER: 3,1,2
+  - I had changed it to: Order the following three intermolecular interactions by increasing strength: 1) Dipole-dipole forces; 2) Hydrogen bonding; 3) London dispersion forces ANSWER: 3,1,2
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 11358, LOST 1
+  - the question: Scientists from Argonne National Laboratory discovered that superfluids can merge via a corkscrew-like mechanism. Examples of superfluids include helium-3 and helium-4, which form superfluids below their lambda points. Which of the following explains the relationship between the lambda point of helium three and the lambda point of helium four? {W) Helium three has a higher lambda point because it is fermionic; X) Helium three has a higher lambda point because it is bosonic; Y) Helium three has a lower lambda point because it is fermionic; Z) Helium three has a lower lambda point because it is bosonic} ANSWER: Y) Helium three has a lower lambda point because it is fermionic
+  - I had changed it to: Scientists from Argonne National Laboratory discovered that superfluids can merge via a corkscrew-like mechanism. Examples of superfluids include helium-3 and helium-4, which form superfluids below their transition temperatures. Which of the following explains the relationship between the transition temperature of helium three and that of helium four? {W) Helium three has a higher lambda point because it is fermionic; X) Helium three has a higher lambda point because it is bosonic; Y) Helium three has a lower lambda point because it is fermionic; Z) Helium three has a lower lambda point because it is bosonic} ANSWER: Y) Helium three has a lower lambda point because it is fermionic
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 13018, MHS Rounds
+  - the question: What factor in bacterial conjugation comes in both + and - variants, and forms 2 + factors afterward? ANSWER: FERTILITY (ACCEPT: F ~ F factor ~ F plasmid)
+  - I had changed it to: What factor in bacterial conjugation makes cells either + or -, and leaves both cells + afterward? ANSWER: FERTILITY (ACCEPT: F ~ F factor ~ F plasmid)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 13250, MHS Rounds
+  - the question: Which of the following antibodies is a membrane-bound antibody? {W) iga; X) igd; Y) ige; Z) igg} ANSWER: X) igd
+  - I had changed it to: Which of the following antibodies is found mainly as a membrane-bound antibody? {W) iga; X) igd; Y) ige; Z) igg} ANSWER: X) igd
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 14066, MIT 2020
+  - the question: Researchers led by MIT’s Haystack Observatory recently developed software to combine radio signals from the 40 telescopes in the Atacama Large Millimeter Observatory coherently, transforming the telescope array into the equivalent of a single large telescope. What is the term for this technique? ANSWER: Interferometry
+  - I had changed it to: Researchers led by MIT’s Haystack Observatory recently developed software to combine radio signals from the 40 telescopes in the Atacama Large Millimeter Array coherently, transforming the telescope array into the equivalent of a single large telescope. What is the term for this technique? ANSWER: Interferometry
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 14773, MIT 2021
+  - the question: Given that the pKa of HCN is 11, then to one significant figure, what is the pH of a solution formed when 0.1 moles of HCN is dissolved in 1 liter of water? ANSWER: 6
+  - I had changed it to: Given that the pKa of a weak acid HA is 11, then to one significant figure, what is the pH of a solution formed when 0.1 moles of HA is dissolved in 1 liter of water? ANSWER: 6
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 16668, MIT 2024
+  - the question: Newton’s law of gravitation tells us that gravity weakens with the square of distance, which implies that the gravity experienced by the side of Earth near the sun is greater than that experienced by the side away from the sun. What is the term for this difference in force, which causes phenomena like spaghettification in neutron stars? ANSWER: Tidal force
+  - I had changed it to: Newton’s law of gravitation tells us that gravity weakens with the square of distance, which implies that the gravity experienced by the side of Earth near the sun is greater than that experienced by the side away from the sun. What is the term for this difference in force, which causes phenomena like spaghettification near neutron stars? ANSWER: Tidal force
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 16792, MIT 2024
+  - the question: In the titration of a weak acid with sodium hydroxide, two equivalence points are observed at 6 milliliters and 18 milliliters of titrant added, respectively. Which of the following could be the weak acid? {W) Acetic acid; X) Oxalic acid; Y) Carbonic acid; Z) Phosphoric acid} ANSWER: Z) Phosphoric acid
+  - I had changed it to: In the titration of a weak acid with sodium hydroxide, three equivalence points are observed at 6 milliliters, 12 milliliters and 18 milliliters of titrant added, respectively. Which of the following could be the weak acid? {W) Acetic acid; X) Oxalic acid; Y) Carbonic acid; Z) Phosphoric acid} ANSWER: Z) Phosphoric acid
+  - put back because the packet's puzzle is sound: 6 and 18 milliliters are phosphoric acid's first and third equivalence points, and none of the other acids has a third. My doubt was wrong.
+- 17076, MIT 2025
+  - the question: In order to translocate electrons from cytosolic NADH made during glycolysis to the electron transport chain, the import of malate into the mitochondrial matrix is coupled with the export of what intermediate formed from the transamination of oxaloacetate? ANSWER: ASPARTATE (also taken: aspartic acid)
+  - I had changed it to: In order to translocate electrons from cytosolic NADH made during glycolysis to the electron transport chain, the import of malate into the mitochondrial matrix is followed by the export of what intermediate formed from the transamination of oxaloacetate? ANSWER: ASPARTATE (also taken: aspartic acid)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 18482, MOSFET 2
+  - the question: Researchers at UW-Madison are improving the efficiency of reactions through reducing their overpotentials, the potential difference required to start a reaction. Which of the following is the SI unit for electric potential? {W) Coulomb; X) Ampere; Y) Volt; Z) Ohm} ANSWER: Y) Volt
+  - I had changed it to: Researchers at UW-Madison are improving the efficiency of reactions through reducing their overpotentials, the extra potential difference, beyond the theoretical minimum, required to drive a reaction. Which of the following is the SI unit for electric potential? {W) Coulomb; X) Ampere; Y) Volt; Z) Ohm} ANSWER: Y) Volt
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 22184, NSI 2024
+  - the question: Which of the following parameters is not commonly used to rank coal by grade? {W) Calorific content; X) Vitrinite reflectance; Y) Total organic carbon; Z) Density} ANSWER: Z) Density
+  - I had changed it to: Which of the following parameters is not commonly used to rank coal by grade? {W) Calorific content; X) Vitrinite reflectance; Y) Fixed carbon content; Z) Density} ANSWER: Z) Density
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 26711, SBST
+  - the question: Given that sin 19° = 1/3, what is sin 57°? ANSWER: 23/27
+  - I had changed it to: Taking sin 19° to be 1/3, what is sin 57°? ANSWER: 23/27
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 27574, SBST (Spring)
+  - the question: Scientists at Argonne National Lab are analyzing SARS-CoV-2 using the Advanced Photon Source. Photons in what region of the electromagnetic spectrum were fired at a crystallized form of SARS-CoV-2 in order to determine its structure? {W) Microwave; X) Ultraviolet; Y) X-ray; Z) Gamma} ANSWER: Y) X-ray
+  - I had changed it to: Scientists at Argonne National Lab are analyzing SARS-CoV-2 using the Advanced Photon Source. Photons in what region of the electromagnetic spectrum were fired at a crystallized protein of SARS-CoV-2 in order to determine its structure? {W) Microwave; X) Ultraviolet; Y) X-ray; Z) Gamma} ANSWER: Y) X-ray
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 27832, SBST (Spring)
+  - the question: In modern PCR, Pfu DNA polymerase is typically used instead of Taq polymerase because Taq polymerase has a high error rate. This is because Taq polymerase is missing which of the following functionalities? {W) 3’ - 5’ exonuclease activity; X) 5’ - 3’ exonuclease activity; Y) 3’ - 5’ polymerase activity; Z) 5’ - 3’ polymerase activity} ANSWER: W) 3’ - 5’ exonuclease activity
+  - I had changed it to: In modern PCR, Pfu DNA polymerase is often used instead of Taq polymerase because Taq polymerase has a high error rate. This is because Taq polymerase is missing which of the following functionalities? {W) 3’ - 5’ exonuclease activity; X) 5’ - 3’ exonuclease activity; Y) 3’ - 5’ polymerase activity; Z) 5’ - 3’ polymerase activity} ANSWER: W) 3’ - 5’ exonuclease activity
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 29323, SSBT 2023
+  - the question: In sickle cell anemia patients, what amino acid is incorrectly produced as a result of a point mutation on glutamic acid? ANSWER: VALINE
+  - I had changed it to: In sickle cell anemia patients, what amino acid is incorrectly produced as a result of a point mutation in a glutamic acid codon? ANSWER: VALINE
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 29684, Stanford 2025
+  - the question: The ribose of a nucleotide connects to the RNA backbone. Which of the following are the atoms directly bonded to the 5’ and 3’ carbons of ribose sugars, respectively? {W) Carbon and carbon; X) Carbon and oxygen; Y) Oxygen and oxygen; Z) Oxygen and carbon} ANSWER: Y) Oxygen and oxygen
+  - I had changed it to: The ribose of a nucleotide connects to the RNA backbone. Which of the following are the non-carbon, non-hydrogen atoms directly bonded to the 5’ and 3’ carbons of ribose sugars, respectively? {W) Carbon and carbon; X) Carbon and oxygen; Y) Oxygen and oxygen; Z) Oxygen and carbon} ANSWER: Y) Oxygen and oxygen
+  - put back because my wording left only one possible answer.
+- 29695, Stanford 2025
+  - the question: Which of the following observations provided the first evidence for the existence of dark matter? {W) Gravitational lensing of distant galaxies; X) Rotation curves of spiral galaxies; Y) Cosmic microwave background fluctuations; Z) Type Ia supernovae redshifts} ANSWER: X) Rotation curves of spiral galaxies
+  - I had changed it to: Which of the following observations provided the first convincing evidence for the existence of dark matter? {W) Gravitational lensing of distant galaxies; X) Rotation curves of spiral galaxies; Y) Cosmic microwave background fluctuations; Z) Type Ia supernovae redshifts} ANSWER: X) Rotation curves of spiral galaxies
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 30823, WSBT
+  - the question: For many decades, NASA has observed Jupiter’s magnetosphere to be by far the strongest among the Solar System planets. The circulation of what liquid element, found in Jupiter’s outer core, causes the planet’s magnetic field? ANSWER: Hydrogen (also taken: metallic hydrogen ~ liquid metallic hydrogen)
+  - I had changed it to: For many decades, NASA has observed Jupiter’s magnetosphere to be by far the strongest among the Solar System planets. The circulation of what liquid element, found in Jupiter’s interior, causes the planet’s magnetic field? ANSWER: Hydrogen (also taken: metallic hydrogen ~ liquid metallic hydrogen)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 30922, WSBT
+  - the question: The weak nuclear force is around how many times stronger than the strong nuclear force? {W) 10^-1; X) 10^-2; Y) 10^-3; Z) 10^-6} ANSWER: Z) 10^-6
+  - I had changed it to: The weak nuclear force is around how many times as strong as the strong nuclear force? {W) 10^-1; X) 10^-2; Y) 10^-3; Z) 10^-6} ANSWER: Z) 10^-6
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 31384, Walton Rounds
+  - the question: These fibers that make up the cytoskeleton of a cell are fine, thread-like, 3 - 6 nm in diameter. Name this fiber which is predominantly composed of actin, which is the most abundant cellular protein. ANSWER: MICROFILAMENTS (also taken: actin filaments ~ THIN FILAMENTS ~ f-actin)
+  - I had changed it to: These fibers that make up the cytoskeleton of a cell are fine, thread-like, about 7 nm in diameter. Name this fiber which is predominantly composed of actin, which is the most abundant cellular protein. ANSWER: MICROFILAMENTS (also taken: actin filaments ~ THIN FILAMENTS ~ f-actin)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 31588, Walton Rounds
+  - the question: What mineral is abundant in the lower portion of many ophiolites, in addition to crucially comprising a major portion of the mantle? {W) Orthoclase; X) Calcite; Y) Olivine; Z) Forsterite} ANSWER: Y) Olivine
+  - I had changed it to: What mineral is abundant in the lower portion of many ophiolites, in addition to crucially comprising a major portion of the mantle? {W) Orthoclase; X) Calcite; Y) Olivine; Z) Quartz} ANSWER: Y) Olivine
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 31918, Walton Rounds
+  - the question: The bottlenose dolphin, has superficial arteries that are surrounded by veins. What primary advantage does this arrangement provide to the dolphin? {W) It helps reduce the concentration of carbon dioxide in the dolphin's cells.; X) It allows dolphins to release excess heat to their surroundings.; Y) It contributes to the efficiency of the dolphin's excretory system.; Z) It helps reduce heat loss to the surrounding water.} ANSWER: Z) It helps reduce heat loss to the surrounding water.
+  - I had changed it to: The bottlenose dolphin, has arteries that are surrounded by veins. What primary advantage does this arrangement provide to the dolphin? {W) It helps reduce the concentration of carbon dioxide in the dolphin's cells.; X) It allows dolphins to release excess heat to their surroundings.; Y) It contributes to the efficiency of the dolphin's excretory system.; Z) It helps reduce heat loss to the surrounding water.} ANSWER: Z) It helps reduce heat loss to the surrounding water.
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 38126, CUT 2026
+  - the question: Which of the following separation techniques depends on differences in the volatility of the components? {W) chromatography; X) centrifugation; Y) distillation; Z) evaporation} ANSWER: Y) distillation
+  - I had changed it to: Which of the following separation techniques depends on differences in the volatility of the components? {W) chromatography; X) centrifugation; Y) distillation; Z) filtration} ANSWER: Y) distillation
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 39889, Fall 2023
+  - the question: Cancer cells are genetically unstable because mutation rates increase at an exponential rate. Identify all of the following three cell mechanisms that can contribute to genetic instability: 1) DNA repair; 2) Oncogene Acetylation; 3) DNA replication ANSWER: ALL
+  - I had changed it to: Cancer cells are genetically unstable because their mutation rates are increased. Identify all of the following three cell mechanisms that can contribute to genetic instability: 1) DNA repair; 2) Oncogene Acetylation; 3) DNA replication ANSWER: ALL
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 40821, ICSBT 2
+  - the question: In a thermodynamic cycle, a gas undergoes an isothermal expansion followed by an adiabatic compression. The total internal energy change over the full cycle is equal to what? ANSWER: 0 (also taken: 0 J)
+  - I had changed it to: In a thermodynamic cycle, a gas undergoes among other steps an isothermal expansion and an adiabatic compression. The total internal energy change over the full cycle is equal to what? ANSWER: 0 (also taken: 0 J)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 42007, NSFBL
+  - the question: Dan’s baby brother is playing with toy trains. He launches one train at a speed of 10 meters per second at another train traveling at 3 meters per second in the same direction as the first train. If the first train recoils at a speed of 5 meters per second in the opposite direction, then in meters per second, what is the magnitude of the second’s train speed following the collision, given that it is elastic? ANSWER: 2
+  - I had changed it to: Dan’s baby brother is playing with toy trains. He launches one train at a speed of 10 meters per second at another train traveling at 3 meters per second toward the first train. If the first train recoils at a speed of 5 meters per second in the opposite direction, then in meters per second, what is the magnitude of the second’s train speed following the collision, given that it is elastic? ANSWER: 8
+  - put back because the packet's key follows from what it says; the collision it describes can't happen as told. Left for the owner.
+- 42305, NSI 2023
+  - the question: Which of the following parameters is not commonly used to rank coal by grade? {W) Calorific content; X) Vitrinite reflectance; Y) Total organic carbon; Z) Density} ANSWER: Z) Density
+  - I had changed it to: Which of the following parameters is not commonly used to rank coal by grade? {W) Calorific content; X) Vitrinite reflectance; Y) Fixed carbon content; Z) Density} ANSWER: Z) Density
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 42449, Stanford 2026
+  - the question: Which of the following best explains why orthoclase feldspar is rarely found in sandstone? {W) Its grains are typically clay-sized; X) It weathers faster than other sediments; Y) It is only formed as a product of weathering; Z) It is uncommon in igneous rocks} ANSWER: X) It weathers faster than other sediments
+  - I had changed it to: Which of the following best explains why orthoclase feldspar is much less common than quartz in sandstone? {W) Its grains are typically clay-sized; X) It weathers faster than other sediments; Y) It is only formed as a product of weathering; Z) It is uncommon in igneous rocks} ANSWER: X) It weathers faster than other sediments
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 42612, Stanford 2026
+  - the question: Which of the following is true regarding an air parcel with a temperature of 18°C at an altitude of 10 kilometers, given that the surface temperature is 26° C and the moist adiabatic lapse rate is 5° C per kilometer? {W) It is absolutely stable; X) It is conditionally stable; Y) It is absolutely unstable; Z) There is no way to determine stability without the dry adiabatic lapse rate} ANSWER: W) It is absolutely stable
+  - I had changed it to: Which of the following is true regarding an atmosphere with a temperature of 18°C at an altitude of 10 kilometers, given that the surface temperature is 26° C and the moist adiabatic lapse rate is 5° C per kilometer? {W) It is absolutely stable; X) It is conditionally stable; Y) It is absolutely unstable; Z) There is no way to determine stability without the dry adiabatic lapse rate} ANSWER: W) It is absolutely stable
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 42735, Stanford 2026
+  - the question: Scientists at Johns Hopkins University’s Barrick Lab are studying the thermodynamics of transmembrane protein folding. When a transmembrane protein folds into an organized structure with its hydrophobic residues buried in the interior, how do the entropies of the protein and the surrounding water molecules change, respectively? {W) Increases, increases; X) Increases, decreases; Y) Decreases, increases; Z) Decreases, decreases} ANSWER: Y) Decreases, increases
+  - I had changed it to: Scientists at Johns Hopkins University’s Barrick Lab are studying the thermodynamics of transmembrane protein folding. When a water-soluble protein folds into an organized structure with its hydrophobic residues buried in the interior, how do the entropies of the protein and the surrounding water molecules change, respectively? {W) Increases, increases; X) Increases, decreases; Y) Decreases, increases; Z) Decreases, decreases} ANSWER: Y) Decreases, increases
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 44165, ISBI 2025
+  - the question: Why do quartz crystals in granite tend to exhibit a subhedral structure? {W) Quartz is naturally subhedral; X) Quartz is an amorphous solid; Y) Quartz reacts with feldspar and fails to form; Z) Quartz is among the final minerals to crystalize out of solution} ANSWER: Z) Quartz is among the final minerals to crystalize out of solution
+  - I had changed it to: Why do quartz crystals in granite tend to exhibit an anhedral structure? {W) Quartz is naturally subhedral; X) Quartz is an amorphous solid; Y) Quartz reacts with feldspar and fails to form; Z) Quartz is among the final minerals to crystalize out of solution} ANSWER: Z) Quartz is among the final minerals to crystalize out of solution
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 47022, Pohaku 2024
+  - the question: The stability of life on Earth is in part due to the presence of liquid, solid, and gaseous water at standard conditions. What is the name for the temperature and pressure conditions at which all three of these phases of a given molecule are present? ANSWER: TRIPLE POINT
+  - I had changed it to: The stability of life on Earth is in part due to the presence of liquid, solid, and gaseous water on its surface. What is the name for the temperature and pressure conditions at which all three of these phases of a given molecule are present? ANSWER: TRIPLE POINT
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 47217, Bash 2025
+  - the question: Students at Amador Valley notice many parallels between Ritwik and Lebron James. Parallelism can also be found in leaf venation. If a flower has parallel leaf venation, which of the following characteristics would it also possess? {W) Floral organs in multiples of four; X) Pollen grain with one opening; Y) Taproot system; Z) No pith in the roots} ANSWER: X) Pollen grain with one opening
+  - I had changed it to: Students at Amador Valley notice many parallels between Ritwik and Lebron James. Parallelism can also be found in leaf venation. If a flowering plant has parallel leaf venation, which of the following characteristics would it also possess? {W) Floral organs in multiples of four; X) Pollen grain with one opening; Y) Taproot system; Z) No pith in the roots} ANSWER: X) Pollen grain with one opening
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 47643, Bash 2025
+  - the question: Students at Montgomery Blair are studying red tides to better understand lacustrine biomes. Which of the following does NOT contribute to red tide formation? {W) Nonpoint source runoff from surrounding land; X) Heavy precipitation caused by nor'easters; Y) Intensified Langmuir circulation; Z) Anoxic conditions within the epilimnion during summertime} ANSWER: Z) Anoxic conditions within the epilimnion during summertime
+  - I had changed it to: Students at Montgomery Blair are studying red tides to better understand aquatic biomes. Which of the following does NOT contribute to red tide formation? {W) Nonpoint source runoff from surrounding land; X) Heavy precipitation caused by nor'easters; Y) Intensified Langmuir circulation; Z) Anoxic conditions within the epilimnion during summertime} ANSWER: Z) Anoxic conditions within the epilimnion during summertime
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 47851, THUMB 2025
+  - the question: 2,3-dibromobutane is an organic molecule with two stereocenters AND an internal plane of symmetry. Knowing this, how many stereoisomers does 2,3-dibromobutane have? ANSWER: 3
+  - I had changed it to: 2,3-dibromobutane is an organic molecule with two stereocenters AND a stereoisomer with an internal plane of symmetry. Knowing this, how many stereoisomers does 2,3-dibromobutane have? ANSWER: 3
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 48420, MNSBT 2024
+  - the question: Ktang is flying a paper airplane over the Sargasso Sea and observes parallel bands of seaweed alternating with bands of open water. The seaweed was deposited by pairs of counter-rotating vortices converging beneath the surface. What are these vortices collectively called? ANSWER: LANGMUIR CIRCULATION (also taken: langmuir cells ~ langmuir cell)
+  - I had changed it to: Ktang is flying a paper airplane over the Sargasso Sea and observes parallel bands of seaweed alternating with bands of open water. The seaweed was deposited by pairs of counter-rotating vortices converging at the surface. What are these vortices collectively called? ANSWER: LANGMUIR CIRCULATION (also taken: langmuir cells ~ langmuir cell)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 49039, CSUB
+  - the question: Which of the following is a serial port on a PC: {W) COM 2; X) LPT 1; Y) CON; Z) USB} ANSWER: W) COM 2
+  - I had changed it to: Which of the following is an RS-232 serial port on a PC: {W) COM 2; X) LPT 1; Y) CON; Z) USB} ANSWER: W) COM 2
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 49257, CSUB
+  - the question: In the Central Dogma established by Watson and Crick, the ideas of replication transcription and translation did not consider the creation of DNA from RNA since what enzyme was not yet discovered: ANSWER: REVERSE TRANSCRIPTASE (also taken: rt ~ RNA dependent DNA polymerase ~ RNA-dependent DNA polymerase)
+  - I had changed it to: In the Central Dogma established by Crick, the ideas of replication transcription and translation did not consider the creation of DNA from RNA since what enzyme was not yet discovered: ANSWER: REVERSE TRANSCRIPTASE (also taken: rt ~ RNA dependent DNA polymerase ~ RNA-dependent DNA polymerase)
+  - put back because it was Watson's version of the central dogma, not Crick's, that left out RNA to DNA. My doubt was wrong.
+- 52491, NWI 2025
+  - the question: From your frame of reference, a ship is traveling at 3/4 c. To the nearest tenth, what would the ratio between the elapsed time of the ship from your reference frame be compared to your own time? {W) 1.3; X) 1.4; Y) 1.5; Z) 1.6} ANSWER: Y) 1.5
+  - I had changed it to: From your frame of reference, a ship is traveling at 3/4 c. To the nearest tenth, what would the ratio of your elapsed time to the elapsed time on the ship's clock be? {W) 1.3; X) 1.4; Y) 1.5; Z) 1.6} ANSWER: Y) 1.5
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 52864, Brooklyn Tech Invitational
+  - the question: A car of mass 1200kg moves at 25 meters per second on a flat road and enters a circular curve of radius 50 meters. The coefficient of static friction between the tires and the road is 0.4 What is the minimum frictional force required to prevent the car from sliding? ANSWER: 15,000 Newtons
+  - I had changed it to: A car of mass 1200kg moves at 25 meters per second on a flat road and enters a circular curve of radius 50 meters. What is the minimum frictional force required to prevent the car from sliding? ANSWER: 15,000 Newtons
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 53110, Bay Ultimate MS Scibowl
+  - the question: In a group of 10 people, 8 play Clash Royale and 6 play Brawl Stars. Given that these two are independent, if a random person chosen plays Clash Royale, what is the probability that they don't play Brawl Stars? ANSWER: 0.4 (ACCEPT: ⅖, 4/10) (also taken: 2/5 ~ 4/10)
+  - I had changed it to: In a certain town, 80% of people play Clash Royale and 60% play Brawl Stars. Given that these two are independent, if a random person chosen plays Clash Royale, what is the probability that they don't play Brawl Stars? ANSWER: 0.4 (ACCEPT: ⅖, 4/10) (also taken: 2/5 ~ 4/10)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 53250, Bay Ultimate MS Scibowl
+  - the question: In which of the following methods of proof does one prove that a statement P(n) is true for all natural numbers n, as well as a base case? {W) Induction; X) Deduction; Y) Reduction; Z) Contradiction} ANSWER: W) Induction
+  - I had changed it to: In which of the following methods of proof does one prove that a statement P(n) is true for all natural numbers n by proving a base case and that P(k) implies P(k+1)? {W) Induction; X) Deduction; Y) Reduction; Z) Contradiction} ANSWER: W) Induction
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 53483, Bay Ultimate MS Scibowl
+  - the question: Two objects of mass A and mass B collide completely elastically. Assume mass A is moving towards mass B, which is stationary. Which of the following choices will cause the ratio of the final velocity of mass A to the initial velocity of mass A to be the smallest? {W) A = B; X) A = 4B; Y) A >> B; Z) A << B} ANSWER: Z) A << B
+  - I had changed it to: Two objects of mass A and mass B collide completely elastically. Assume mass A is moving towards mass B, which is stationary. Which of the following choices will cause the ratio of the final velocity of mass A to the initial velocity of mass A to be the most negative? {W) A = B; X) A = 4B; Y) A >> B; Z) A << B} ANSWER: Z) A << B
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 53701, LOST 2
+  - the question: The energy states of quasiparticles, neutrinos, and all other particles with half-integer spins follow what type of distribution? ANSWER: FERMI-DIRAC (ACCEPT: Fermi-Dirac statistics)
+  - I had changed it to: The energy states of electrons, neutrinos, and all other particles with half-integer spins follow what type of distribution? ANSWER: FERMI-DIRAC (ACCEPT: Fermi-Dirac statistics)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 55737, Lexington HS 2020-21
+  - the question: Baranyai’s Theorem states that the k vertices of the hypergraph may be partitioned into subsets of r vertices in (k-1) choose (r-1) ways. Thus, 13 vertices of a hypergraph can be partitioned into how many subsets of 5 vertices? {W) 460; X) 495; Y) 515; Z) 535} ANSWER: X) 495
+  - I had changed it to: Baranyai’s Theorem deals with the complete hypergraph whose edges are all the r-vertex subsets of k vertices, in which each vertex lies on (k-1) choose (r-1) edges. In such a hypergraph with 13 vertices and edges of 5 vertices, how many edges contain a given vertex? {W) 460; X) 495; Y) 515; Z) 535} ANSWER: X) 495
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 56336, NSB Regs
+  - the question: Which of the following is NOT true: {W) all central angles in a regular polygon are equal; X) irregular polygons are not considered to have centers and have no central angles; Y) the circumcircle of a regular polygon is the circle that passes through at least one vertex; Z) all regular polygons are convex} ANSWER: Y) the circumcircle of a regular polygon is the circle that passes through at least one vertex
+  - I had changed it to: Which of the following is NOT true: {W) all central angles in a regular polygon are equal; X) irregular polygons are not considered to have centers and have no central angles; Y) the circumcircle of a regular polygon is the circle that passes through only one vertex; Z) all regular polygons are convex} ANSWER: Y) the circumcircle of a regular polygon is the circle that passes through only one vertex
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 57051, NSB Regs
+  - the question: Which of the following statements about groundwater is NOT true? {W) Precipitation becomes groundwater after falling to the ground and seeping into aquifers; X) Groundwater occurs almost everywhere beneath the land surface; Y) Groundwater flows mainly in underground rivers; Z) Groundwater is naturally pure and usually remains undisturbed for years before it is used} ANSWER: Y) Groundwater flows mainly in underground rivers
+  - I had changed it to: Which of the following statements about groundwater is NOT true? {W) Precipitation becomes groundwater after falling to the ground and seeping into aquifers; X) Groundwater occurs almost everywhere beneath the land surface; Y) Groundwater flows mainly in underground rivers; Z) Groundwater is often naturally clean and usually remains undisturbed for years before it is used} ANSWER: Y) Groundwater flows mainly in underground rivers
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 58309, NSB Regs
+  - the question: Which of the following recently gave what many think as irrefutable evidence for the existence of dark matter: {W) the discovery of gravitational waves at the LIGO facility at Pacific Northwest National Lab; X) Chandra X-ray images of hot gases during a violent merger of the “bullet cluster” of galaxies; Y) creation of quark-gluon plasma at the Relativistic Heavy Ion Collider; Z) the finding that neutrinos account for more mass of the universe than all the stars in the universe} ANSWER: X) Chandra X-ray images of hot gases during a violent merger of the “bullet cluster” of galaxies
+  - I had changed it to: Which of the following recently gave what many think as irrefutable evidence for the existence of dark matter: {W) the discovery of gravitational waves at the LIGO facility in Hanford, Washington; X) Chandra X-ray images of hot gases during a violent merger of the “bullet cluster” of galaxies; Y) creation of quark-gluon plasma at the Relativistic Heavy Ion Collider; Z) the finding that neutrinos account for more mass of the universe than all the stars in the universe} ANSWER: X) Chandra X-ray images of hot gases during a violent merger of the “bullet cluster” of galaxies
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 59135, NSB Regs
+  - the question: An apple flower is hermaphroditic, it has both a pistil and a stamen, which means it is a type of: {W) Monoecious plant; X) Dioecious plant; Y) Diatomaceous plant; Z) Monostomate plant} ANSWER: W) Monoecious plant
+  - I had changed it to: An apple flower is hermaphroditic, it has both a pistil and a stamen, which means it is a type of: {W) Monoclinous plant; X) Dioecious plant; Y) Diatomaceous plant; Z) Monostomate plant} ANSWER: W) Monoclinous plant
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 60745, NSB Regs
+  - the question: The breakdown electric field of air is approximately 3 million volts per meter. Assuming that lightning moves uniformly through a cylinder of air with a cross-sectional area of 1 square meter and providing your answer in scientific notation with one significant digit, if a typical storm cloud is at an altitude of 2,000 meters and the resistivity of air is about 10 ohm-meters at breakdown, what is the current in amperes of a cloud-to-cloud lightning strike? ANSWER: 3 × 10^5 amperes (also taken: 3 × 10^5)
+  - I had changed it to: The breakdown electric field of air is approximately 3 million volts per meter. Assuming that lightning moves uniformly through a cylinder of air with a cross-sectional area of 1 square meter and providing your answer in scientific notation with one significant digit, if a typical storm cloud is at an altitude of 2,000 meters and the resistivity of air is about 10 ohm-meters at breakdown, what is the current in amperes of a cloud-to-ground lightning strike? ANSWER: 3 × 10^5 amperes (also taken: 3 × 10^5)
+  - put back because the packet's version can be answered as written.
+- 61888, NSB Regs
+  - the question: If your parietal cells were to stop functioning, which of the following would you need to stop consuming? {W) Soda pop; X) Steak; Y) Bread; Z) Salad greens} ANSWER: X) Steak
+  - I had changed it to: If your parietal cells were to stop functioning, which of the following would you have the most trouble digesting? {W) Soda pop; X) Steak; Y) Bread; Z) Salad greens} ANSWER: X) Steak
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 63622, NSB Regs
+  - the question: What class of molecules is characterized by the functional group containing atoms C-O-O-H? ANSWER: CARBOXYLIC ACID (DO NOT ACCEPT: ORGANIC ACID)
+  - I had changed it to: What class of molecules is characterized by the functional group containing atoms COOH? ANSWER: CARBOXYLIC ACID (DO NOT ACCEPT: ORGANIC ACID)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 64171, NSB Regs
+  - the question: Which of the following compounds has the highest polarity? {W) Carbon tetrachloride; X) Dimethyl ether; Y) Boron trifluoride; Z) Trinitrotoluene} ANSWER: X) Dimethyl ether
+  - I had changed it to: Which of the following compounds has the highest polarity? {W) Carbon tetrachloride; X) Dimethyl ether; Y) Boron trifluoride; Z) Methane} ANSWER: X) Dimethyl ether
+  - put back because TNT's dipole moment (about 1.0 D) is smaller than dimethyl ether's (1.3 D), so the packet's key is right. My doubt was wrong.
+- 66015, NSB Regs
+  - the question: Which of the following statements is NOT true about Lagrange points associated with two large bodies in orbit? {W) Lagrange points are solutions to the general three-body problem; X) There can be as many as 6 Lagrange points to describe a system; Y) Unstable Lagrange points lie on a straight line; Z) There are fewer stable Lagrange points than unstable points} ANSWER: X) There can be as many as 6 Lagrange points to describe a system
+  - I had changed it to: Which of the following statements is NOT true about Lagrange points associated with two large bodies in orbit? {W) Lagrange points are particular solutions to the three-body problem; X) There can be as many as 6 Lagrange points to describe a system; Y) Unstable Lagrange points lie on a straight line; Z) There are fewer stable Lagrange points than unstable points} ANSWER: X) There can be as many as 6 Lagrange points to describe a system
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 66544, NSB Regs
+  - the question: Which of the following compounds contains bonds with the most ionic character? {W) Magnesium oxide; X) Lithium chloride; Y) Ferrous chloride; Z) Aluminum bromide} ANSWER: X) Lithium chloride
+  - I had changed it to: Which of the following compounds contains bonds with the most ionic character? {W) Magnesium sulfide; X) Lithium chloride; Y) Ferrous chloride; Z) Aluminum bromide} ANSWER: X) Lithium chloride
+  - put back because on the standard Pauling values LiCl (2.18) has a slightly larger difference than MgO (2.13), so the packet's key is right. My doubt was wrong.
+- 67322, NSB Regs
+  - the question: What is the IUPAC name of the major organic product formed when benzene is reacted with a concentrated mixture of nitric and sulfuric acid at high temperature? ANSWER: NITRO-BENZENE
+  - I had changed it to: What is the IUPAC name of the major organic product formed when benzene is reacted with a concentrated mixture of nitric and sulfuric acid at 50 degrees Celsius? ANSWER: NITRO-BENZENE
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 67836, NSB Regs
+  - the question: What photosensitive receptor protein family is thought to be conserved across all animal species? ANSWER: RHODOPSIN (ACCEPT: OPSIN)
+  - I had changed it to: What photosensitive receptor protein family is thought to be conserved across most animal species? ANSWER: RHODOPSIN (ACCEPT: OPSIN)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 68806, ICSBT 2025
+  - the question: To the nearest integer, find the total energy in joules for a parabolic orbit with a focal length of 150 km and a latus rectum distance of 30,000 km. ANSWER: 0
+  - I had changed it to: To the nearest integer, find the total energy in joules for a parabolic orbit with a focal length of 150 km and a latus rectum distance of 600 km. ANSWER: 0
+  - put back because the packet's key follows from the length it gives.
+- 69431, Dasoni Comp1
+  - the question: Davidson HS A Team members are studying the Messinian Salinity Crisis, a period of time in the late Miocene where the Mediterranean Sea dried up due to closing of the strait of Gibraltar. By name or number, order the following three minerals from the last to the first to precipitate from evaporating seawater: 1) Calcite 2) Halite 3) Sylvite ANSWER: 3, 2, 1 (ACCEPT: SYLVITE, HALITE, CALCITE)
+  - I had changed it to: Davidson HS A Team members are studying the Messinian Salinity Crisis, a period of time in the late Miocene where the Mediterranean Sea dried up due to closing of its connections to the Atlantic. By name or number, order the following three minerals from the last to the first to precipitate from evaporating seawater: 1) Calcite 2) Halite 3) Sylvite ANSWER: 3, 2, 1 (ACCEPT: SYLVITE, HALITE, CALCITE)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 69443, Dasoni Comp1
+  - the question: Davidson HS A Team members are studying the SNARE complex. When syntaxin, VAMP, and SNAP-25 associate after calcium binds to synaptotagmin, they form what rope-like structural motif that functions like a pulley to pull the vesicle towards the plasma membrane? ANSWER: COILED-COIL
+  - I had changed it to: Davidson HS A Team members are studying the SNARE complex. When syntaxin, VAMP, and SNAP-25 associate, they form what rope-like structural motif that functions like a pulley to pull the vesicle towards the plasma membrane? ANSWER: COILED-COIL
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 69750, Olympus 2022
+  - the question: When alpha pyrone, the lactone of cyclopentadienone, is treated with ultraviolet radiation, which of the following reactions occurs to convert the diene into a fused bicyclic system containing two four-membered rings? {W) Conrotatory electrocyclization; X) Disrotatory electrocyclization; Y) 2+2 cycloaddition; Z) 2,2 sigmatropic rearrangement} ANSWER: X) Disrotatory electrocyclization
+  - I had changed it to: When alpha pyrone is treated with ultraviolet radiation, which of the following reactions occurs to convert the diene into a fused bicyclic system containing two four-membered rings? {W) Conrotatory electrocyclization; X) Disrotatory electrocyclization; Y) 2+2 cycloaddition; Z) 2,2 sigmatropic rearrangement} ANSWER: X) Disrotatory electrocyclization
+  - put back because alpha-pyrone is formally the lactone the question describes. My doubt was wrong.
+- 70398, Dast 2025
+  - the question: Ravi stared at the solar eclipse, burning the rods and cones in his eyes. What leading cause of preventable blindness is characterized by damage to the retina and can be caused by prolonged exposure to bright lights, such as a total solar eclipse not at totality? ANSWER: RETINOPATHY (ACCEPT: SOLAR RETINOPATHY)
+  - I had changed it to: Ravi stared at the solar eclipse, burning the rods and cones in his eyes. What cause of preventable vision loss is characterized by damage to the retina and can be caused by prolonged exposure to bright lights, such as a total solar eclipse not at totality? ANSWER: RETINOPATHY (ACCEPT: SOLAR RETINOPATHY)
+  - put back because retinopathy is a leading cause of preventable blindness, as the packet says.
+- 70410, Dast 2025
+  - the question: Under what conditions is Ortho hydrogen more stable than Para hydrogen? {W) Higher temperature atmosphere; X) Lower temperature atmosphere; Y) More humid atmosphere; Z) Less humid atmosphere} ANSWER: W) Higher temperature atmosphere
+  - I had changed it to: Under what conditions is Ortho hydrogen more abundant than Para hydrogen? {W) Higher temperature atmosphere; X) Lower temperature atmosphere; Y) More humid atmosphere; Z) Less humid atmosphere} ANSWER: W) Higher temperature atmosphere
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 70840, ESBOT 1
+  - the question: Rank all of the following 4 sections of the adult spine in increasing order of how many vertebrae they contain? 1) Sacrum 2) Cervical Spine 3) Thoracic Spine 4) Lumbar Spine ANSWER: 1,4,2,3
+  - I had changed it to: Rank all of the following 4 sections of the adult spine in increasing order of how many vertebrae they contain? 1) Sacrum 2) Cervical Spine 3) Thoracic Spine 4) Lumbar Spine ANSWER: 1,4,2,3 (also taken: 4,1,2,3)
+  - put back because the packet's order stands; the sacrum and the lumbar spine do both have five vertebrae, so the other order is a fair protest. Left for the owner.
+- 71332, Lexington HS 2020-21
+  - the question: A battery is created from the 2 half cells Fe^(3+)/Fe^(2+) and Ag/Ag^(+), with a standard cell potential of 1.57 V. When the hydrogen ion concentration is increased 10 fold, what is the new cell potential of the battery, assuming all other conditions remain constant? ANSWER: 1.57 V
+  - I had changed it to: A battery is created from the 2 half cells Fe^(3+)/Fe^(2+) and Ag/Ag^(+), with a standard cell potential of 0.03 V. When the hydrogen ion concentration is increased 10 fold, what is the new cell potential of the battery, assuming all other conditions remain constant? ANSWER: 0.03 V
+  - put back because the packet gives 1.57 V and its key follows from it, though a real iron and silver cell gives another value. Left for the owner.
+- 72355, NSBA4
+  - the question: Under photochemical conditions, the electrocyclic ring-opening of 3-methylcyclobutene stereospecifically produces what product? ANSWER: TRANS-1,3-PENTADIENE (ACCEPT: E-1,3-PENTADIENE) (DO NOT ACCEPT: 1,3-PENTADIENE)
+  - I had changed it to: Under photochemical conditions, the electrocyclic ring-opening of 3-methylcyclobutene produces what major product? ANSWER: TRANS-1,3-PENTADIENE (ACCEPT: E-1,3-PENTADIENE) (DO NOT ACCEPT: 1,3-PENTADIENE)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 72698, NSB MS Regs
+  - the question: Argonne National Lab researchers are studying how to biosynthesize gold nanoparticles within hypoxic tissues. The main organ they are studying accounts for 25% of the body’s oxygen demand but only 2% of the body’s mass. What organ is this? ANSWER: BRAIN
+  - I had changed it to: Argonne National Lab researchers are studying how to biosynthesize gold nanoparticles within hypoxic tissues. The main organ they are studying accounts for 20% of the body’s oxygen demand but only 2% of the body’s mass. What organ is this? ANSWER: BRAIN
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 74130, Lexington Biology Bowl 2026
+  - the question: Which of the following amino acids contains an R group with two hydrogen bond donors? {W) Serine; X) Glutamate; Y) Arginine; Z) Cysteine} ANSWER: Y) Arginine
+  - I had changed it to: Which of the following amino acids contains an R group with at least two hydrogen bond donors? {W) Serine; X) Glutamate; Y) Arginine; Z) Cysteine} ANSWER: Y) Arginine
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 77435, NSB MS Regs
+  - the question: Which of the following is NOT a transition metal? {W) Aluminum; X) Zinc; Y) Copper; Z) Manganese} ANSWER: W) Aluminum
+  - I had changed it to: Which of the following is NOT a transition metal? {W) Aluminum; X) Nickel; Y) Copper; Z) Manganese} ANSWER: W) Aluminum
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 78691, NSB MS Regs
+  - the question: Which of the following statements is NOT true about electric eels? {W) They are not eels, but fish; X) They use electrical fields to navigate and explore their surroundings; Y) They are endangered; Z) They can produce up to 600 volts of electricity} ANSWER: Y) They are endangered
+  - I had changed it to: Which of the following statements is NOT true about electric eels? {W) They are not eels, but fish; X) They use electrical fields to navigate and explore their surroundings; Y) They are endangered; Z) They can produce at least 600 volts of electricity} ANSWER: Y) They are endangered
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 79292, NSB MS Regs
+  - the question: Which of the following animals possesses a lateral line? {W) Fish; X) Salamander; Y) Snake; Z) Turtle} ANSWER: W) Fish
+  - I had changed it to: Which of the following animals possesses a lateral line? {W) Fish; X) Lizard; Y) Snake; Z) Turtle} ANSWER: W) Fish
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 80159, NSB MS Regs
+  - the question: A sea dragon mimics what to stay camouflaged? {W) Rock; X) Coral; Y) Seaweed; Z) Kelp} ANSWER: Y) Seaweed
+  - I had changed it to: A sea dragon mimics what to stay camouflaged? {W) Rock; X) Coral; Y) Seaweed; Z) Jellyfish} ANSWER: Y) Seaweed
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 80163, NSB MS Regs
+  - the question: Air drag opposes any motion of an object through air and is proportional to the velocity of the object. In free fall, what is the common name for the speed at which the drag force equates the gravitational force acting on a given object? ANSWER: TERMINAL VELOCITY (also taken: terminal speed)
+  - I had changed it to: Air drag opposes any motion of an object through air and increases with the velocity of the object. In free fall, what is the common name for the speed at which the drag force equates the gravitational force acting on a given object? ANSWER: TERMINAL VELOCITY (also taken: terminal speed)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 81248, NSB MS Regs
+  - the question: What mechanism controls the passage of substances from the blood to the cerebrospinal fluid and is a structure composed of astrocytes? ANSWER: BLOOD-BRAIN BARRIER
+  - I had changed it to: What mechanism controls the passage of substances from the blood to the brain and is a structure supported by astrocytes? ANSWER: BLOOD-BRAIN BARRIER
+  - put back because my wording gave the answer away.
+- 83383, NSB MS Regs
+  - the question: Rice paddies are flooded fields. Due to microscopic organisms in this swampy environment, rice paddies contribute nearly 20% of all global emissions of what greenhouse gas? ANSWER: METHANE (ACCEPT: CH4)
+  - I had changed it to: Rice paddies are flooded fields. Due to microscopic organisms in this swampy environment, rice paddies contribute roughly 10% of all human-caused emissions of what greenhouse gas? ANSWER: METHANE (ACCEPT: CH4)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 83491, NSB MS Regs
+  - the question: When measuring liquid in a buret, your eyes should be at the same height as the top of the liquid for accurate measurement. This is a best practice to correct for what? {W) Concave meniscus; X) Convex meniscus; Y) Parallax; Z) Preventing the formation of bubbles} ANSWER: Y) Parallax
+  - I had changed it to: When measuring liquid in a buret, your eyes should be at the same height as the surface of the liquid for accurate measurement. This is a best practice to correct for what? {W) Concave meniscus; X) Convex meniscus; Y) Parallax; Z) Preventing the formation of bubbles} ANSWER: Y) Parallax
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 85896, SBL
+  - the question: Answer the following 2 questions about free radicals: 1) What radical based oxidant is inert towards secondary alcohols and is 2,2,6,6 tetramethyl on a piperidine ring? 2) What type of spectroscopy would you expect to use to detect a radical species? ANSWER: 1) TEMPO; 2) EPR (also taken: 1) TEMPO; 2) ESR ~ 1) tempo; 2) electron paramagnetic resonance)
+  - I had changed it to: Answer the following 2 questions about free radicals: 1) What radical based oxidant is selective for primary over secondary alcohols and is 2,2,6,6 tetramethyl on a piperidine ring? 2) What type of spectroscopy would you expect to use to detect a radical species? ANSWER: 1) TEMPO; 2) EPR (also taken: 1) TEMPO; 2) ESR ~ 1) tempo; 2) electron paramagnetic resonance)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 86650, SMH 2026
+  - the question: The Davidson current is an ocean current running northward along the mid-latitude west coast of the United States year round. Which of the following is accurate regarding the Davidson Current? {W) The current is primarily driven by eastward currents in the Pacific at lower latitudes that create a pressure gradient directing a water current northward; X) The flow of the Davidson current is driven by eddy-current interactions with the southward California Current; Y) Increased freshwater runoff combined with a shift of the dominant winds to be southwesterly causes the current to peak in strength during winter; Z) The current is primarily driven by a temperature gradient between Southern and Northern parts of the Pacific that causes density differentials driving northward water block} ANSWER: Y) Increased freshwater runoff combined with a shift of the dominant winds to be southwesterly causes the current to peak in strength during winter
+  - I had changed it to: The Davidson current is an ocean current running northward along the mid-latitude west coast of the United States seasonally. Which of the following is accurate regarding the Davidson Current? {W) The current is primarily driven by eastward currents in the Pacific at lower latitudes that create a pressure gradient directing a water current northward; X) The flow of the Davidson current is driven by eddy-current interactions with the southward California Current; Y) Increased freshwater runoff combined with a shift of the dominant winds to be southwesterly causes the current to peak in strength during winter; Z) The current is primarily driven by a temperature gradient between Southern and Northern parts of the Pacific that causes density differentials driving northward water block} ANSWER: Y) Increased freshwater runoff combined with a shift of the dominant winds to be southwesterly causes the current to peak in strength during winter
+  - put back because the Davidson Current runs all year at depth and reaches the surface in winter, so the packet's wording holds.
+- 87153, ICSBT 3
+  - the question: Alex and Advik are racing spaceships. Advik's spaceship speeds past Alex's at a speed of 0.6c from Alex's perspective. If Advik's rocket is 125 meters tall when at rest relative to Alex, what is its length now to the nearest meter? ANSWER: 100 m
+  - I had changed it to: Alex and Advik are racing spaceships. Advik's spaceship speeds past Alex's at a speed of 0.6c from Alex's perspective. If Advik's rocket is 125 meters long when at rest relative to Alex, what is its length now to the nearest meter? ANSWER: 100 m
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 87297, ICSBT 3
+  - the question: What is the term for a ligand that donates to the central coordinating atom through two different atoms? ANSWER: Chelating (ACCEPT: Bidentate)
+  - I had changed it to: What is the term for a ligand that donates to the central coordinating atom through two atoms at the same time? ANSWER: Chelating (ACCEPT: Bidentate)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 96526, LOST 3 HS
+  - the question: Chinicius is learning about acids. He adds a few drops of hydrochloric acid to an aqueous solution of sodium chloride, causing solid sodium chloride to precipitate out of the solution. What specific effect best accounts for this observation? ANSWER: COMMON-ION EFFECT
+  - I had changed it to: Chinicius is learning about acids. He adds a few drops of hydrochloric acid to a saturated aqueous solution of sodium chloride, causing solid sodium chloride to precipitate out of the solution. What specific effect best accounts for this observation? ANSWER: COMMON-ION EFFECT
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 96686, LOST 3 HS
+  - the question: Which of the following is true about the motion of a projectile launched in the upward direction when air friction is NOT negligible? {W) The projectile has the highest speed at the instant it is launched; X) The projectile's acceleration is independent of its velocity; Y) The projectile has the same average speed going up and coming down; Z) The projectile does not undergo ideal freefall at any point throughout its motion under these conditions} ANSWER: W) The projectile has the highest speed at the instant it is launched
+  - I had changed it to: Which of the following is true about the motion of a projectile launched straight upward from the ground when air friction is NOT negligible? {W) The projectile has the highest speed at the instant it is launched; X) The projectile's acceleration is independent of its velocity; Y) The projectile has the same average speed going up and coming down; Z) The projectile does not undergo ideal freefall at any point throughout its motion under these conditions} ANSWER: W) The projectile has the highest speed at the instant it is launched
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 96877, LOST 3 HS
+  - the question: Identify all of the following four properties that MUST increase when the skin depth is decreased and current is held constant: 1) Heat dissipated; 2) Average current density; 3) Voltage drop; 4) Resistance ANSWER: 1, 3, 4
+  - I had changed it to: Identify all of the following four properties that MUST increase when the skin depth is decreased by raising the frequency and current is held constant: 1) Heat dissipated; 2) Average current density; 3) Voltage drop; 4) Resistance ANSWER: 1, 3, 4
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 99111, Stuyvesant Question Bank
+  - the question: Use the values for standard enthalpy of formation to calculate the standard enthalpy change for the reaction NH3(g) + HCl(g) -> NH4Cl(s). ΔHf(NH3(g)) = -46.1 kJ mol^-1 ΔHf(HCl(g)) = -82.3 kJ mol^-1 ΔHf(NH4Cl(s)) = -414.4 kJ mol^-1 ANSWER: -286
+  - I had changed it to: Use the values for standard enthalpy of formation to calculate the standard enthalpy change for the reaction NH3(g) + HCl(g) -> NH4Cl(s). ΔHf(NH3(g)) = -46.1 kJ mol^-1 ΔHf(HCl(g)) = -92.3 kJ mol^-1 ΔHf(NH4Cl(s)) = -314.4 kJ mol^-1 ANSWER: -176
+  - put back because the key follows from the numbers given. Left for the owner.
+- 102399, Mira Loma Question Database
+  - the question: What genetic disorder is characterized by anemia and tissue hypoxia, and causes blue skin in its affected subjects? It is autosomal recessive, and is also known as "Blue People". ANSWER: Methemoglobinemia (ACCEPT: Met-H)
+  - I had changed it to: What genetic disorder is characterized by tissue hypoxia, and causes blue skin in its affected subjects? It is autosomal recessive, and is also known as "Blue People". ANSWER: Methemoglobinemia (ACCEPT: Met-H)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 108644, Mira Loma Question Database
+  - the question: In which of the following countries is the longest fjord located? {W) Antarctica; X) Chile; Y) Norway; Z) Finland} ANSWER: Y) Norway
+  - I had changed it to: In which of the following countries is the longest fjord outside Greenland located? {W) Antarctica; X) Chile; Y) Norway; Z) Finland} ANSWER: Y) Norway
+  - put back because Greely Fiord in Canada is longer than Sognefjord, so the "outside Greenland" I had added was itself false.
+- 114929, Mira Loma Question Database
+  - the question: In one mole of gas where the pressure is 760 mm Hg and the volume 11.2 liters, what would the ideal gas constant be, where the temperature is also is 273 K? Give 2 sig figs. ANSWER: 0.041
+  - I had changed it to: In one mole of gas where the pressure is 760 mm Hg and the volume 22.4 liters, what would the ideal gas constant be, where the temperature is also is 273 K? Give 2 sig figs. ANSWER: 0.082
+  - put back because the packet's key follows from the volume it gives. Left for the owner.
+- 115224, Mira Loma Question Database
+  - the question: A scientist cuts a 1 meter long copper wire and calculates its cross-sectional surface area to be 1 × 10^-3 m^2. He knows the electrical resistivity of copper is 2 × 10^-9 Ωm. What is the resistance of the wire? ANSWER: 2 × 10^-6 OHMS (also taken: 0.000002 ohms)
+  - I had changed it to: A scientist cuts a 1 meter long copper wire and calculates its cross-sectional surface area to be 1 × 10^-3 m^2. He knows the electrical resistivity of copper is 2 × 10^-8 Ωm. What is the resistance of the wire? ANSWER: 2 × 10^-5 OHMS (also taken: 0.00002 ohms)
+  - put back because the packet's key follows from the resistivity it gives, which isn't copper's. Left for the owner.
+- 117505, National Ocean Sciences Bowl
+  - the question: What fluid did the ancient Romans use to give their concrete strength? ANSWER: Salt water (ACCEPT: seawater ~ sea water)
+  - I had changed it to: What fluid did the ancient Romans use to give their marine concrete strength? ANSWER: Salt water (ACCEPT: seawater ~ sea water)
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+- 120324, scibowl.com Submissions
+  - the question: What day of the week is May 23, 2048, if December 25, 2048 is a Monday? ANSWER: Tuesday
+  - I had changed it to: What day of the week is May 23, 2048, if December 25, 2048 is a Friday? ANSWER: Saturday
+  - put back because the packet's key follows from the days it gives.
+- 121663, scibowl.com Submissions
+  - the question: What is the depth of a shallow focus earthquake? {W) less than 20 kilometers deep; X) less than 40 kilometers deep; Y) less than 60 kilometers deep; Z) less than 80 kilometers deep} ANSWER: Y) less than 60 kilometers deep
+  - I had changed it to: What is the depth of a shallow focus earthquake? {W) less than 20 kilometers deep; X) less than 40 kilometers deep; Y) less than 70 kilometers deep; Z) less than 80 kilometers deep} ANSWER: Y) less than 70 kilometers deep
+  - put back because agencies differ (Japan's uses 60 km, the US Geological Survey 70 km).
+- 123042, MIT 2026
+  - the question: Anurag discovers an unknown substance within which the speed of light is half of the speed of light in a vacuum. Rank the following three material properties of this substance in increasing order: 1) Index of refraction 2) Relative permittivity 3) Relative permeability ANSWER: 3, 1, 2
+  - I had changed it to: Anurag discovers an unknown non-magnetic substance within which the speed of light is half of the speed of light in a vacuum. Rank the following three material properties of this substance in increasing order: 1) Index of refraction 2) Relative permittivity 3) Relative permeability ANSWER: 3, 1, 2
+  - put back because the packet's version can be answered as written. What I had changed was a quibble, or I am not certain enough of it.
+
+## Put back after two graders each
+
+The same day the owner asked for two separate graders on every edit, each sure of it (docs/data-history.md, "Two graders on every edit"). These 67 of the 130 repairs didn't pass, and have the packet's words, choices and key again. The reason is a grader's own.
+
+- 68224, 2026 Texas Science Bowl Invitational
+  - the question: Which of the following plant hormones is NOT correctly matched to its function? {W) Strigolactones – attraction of mycorrhizal fungi to the roots; X) Brassinosteroids – promote leaf abscission; Y) Ethylene – induces the triple response; Z) Methylsalicylic acid – induces immune response in the un-infected parts of the plant} ANSWER: X) Brassinosteroids – promote leaf abscission
+  - I had changed it to: Which of the following plant hormones is NOT correctly matched to its function? {W) Strigolactones – attraction of mycorrhizal fungi to the roots; X) Brassinosteroids – promote leaf abscission; Y) Ethylene – induces the triple response; Z) Methyl salicylate – induces immune response in the un-infected parts of the plant} ANSWER: X) Brassinosteroids – promote leaf abscission
+  - put back because: "Methylsalicylic acid" is the name Campbell Biology uses for the mobile signal of systemic acquired resistance (from memory; my searches showed only "methyl salicylate" in papers). It is a textbook name, and X is plainly the only mismatch.
+- 51727, BASED 2025
+  - the question: Turns out, the Mariana Trench is so deep that the effect of water being compressible has a measurable effect on the pressure at the bottom, increasing exponentially, instead of linearly, with depth. Which of the following percentages is closest to the percent difference between the pressure calculated at the bottom when water is assumed to be incompressible versus compressible? {W) 3%; X) 30%; Y) 300%; Z) 3000%} ANSWER: W) 3%
+  - I had changed it to: Turns out, the Mariana Trench is so deep that the effect of water being compressible has a measurable effect on the pressure at the bottom, increasing faster than linearly with depth. Which of the following percentages is closest to the percent difference between the pressure calculated at the bottom when water is assumed to be incompressible versus compressible? {W) 3%; X) 30%; Y) 300%; Z) 3000%} ANSWER: W) 3%
+  - put back because: With density rising linearly with pressure, dP/dz = rho0 g (1 + P/K) gives P = K(exp(rho0 g z/K) - 1), which is exponential, so the wording is sound. The difference is about 2.5 percent.
+- 47256, Bash 2025
+  - the question: Rohan launches a ball at a 30-degree angle to the horizontal across flat ground. Edwin launches another ball at the same velocity but at a different angle such that it travels the same horizontal distance as Rohan’s ball. In degrees, at what angle to the horizontal was Edwin’s ball launched? {W) 15; X) 45; Y) 60; Z) 75} ANSWER: Y) 60
+  - I had changed it to: Rohan launches a ball at a 30-degree angle to the horizontal across flat ground. Edwin launches another ball at the same speed but at a different angle such that it travels the same horizontal distance as Rohan’s ball. In degrees, at what angle to the horizontal was Edwin’s ball launched? {W) 15; X) 45; Y) 60; Z) 75} ANSWER: Y) 60
+  - put back because: sin(2 theta) is the same for complementary angles, so 60. "Same velocity but at a different angle" plainly means same speed; "speed" is the stricter word but nothing goes wrong without it.
+- 47354, Bash 2025
+  - the question: Rohan is baking yellowcake for Ritwik's birthday, not realizing that yellowcake is a byproduct of uranium processing. Given this, which of the following ores does his yellowcake recipe most likely call for? {W) Wolframite; X) Cassiterite; Y) Pitchblende; Z) Sphalerite} ANSWER: Y) Pitchblende
+  - I had changed it to: Rohan is baking yellowcake for Ritwik's birthday, not realizing that yellowcake is a product of uranium processing. Given this, which of the following ores does his yellowcake recipe most likely call for? {W) Wolframite; X) Cassiterite; Y) Pitchblende; Z) Sphalerite} ANSWER: Y) Pitchblende
+  - put back because: "Byproduct" is loose for yellowcake, but it is a joke lead-in and has no effect on the answer.
+- 50702, Berkeley 2023
+  - the question: Scientists in the Keasling Lab at UC Berkeley are trying to find nontraditional host cells to use for creating polymers. One key technique used is gel electrophoresis. If a DNA sample is loaded with a chemical that can possibly make cuts at any of three different spots, what number of bands would be observed? ANSWER: TEN
+  - I had changed it to: Scientists in the Keasling Lab at UC Berkeley are trying to find nontraditional host cells to use for creating polymers. One key technique used is gel electrophoresis. If a linear DNA sample is loaded with a chemical that can possibly make cuts at any of three different spots, what number of bands would be observed? ANSWER: TEN
+  - put back because: Contiguous pieces of 4 segments: 4+3+2+1 = 10. A circular molecule with three sites gives 7 cut products plus uncut forms, and the host-cell setting suggests plasmids, so linear is a condition the key needs; many would assume it.
+- 46319, CLASH 2026 HS
+  - the question: Stars are round because radiation pressure balances gravity, allowing them to maintain shape, achieving what astrophysical state? ANSWER: Hydrostatic equilibrium (also taken: hydrostatic balance ~ GRAVITATIONAL EQUILIBRIUM)
+  - I had changed it to: Stars are round because outward pressure balances gravity, allowing them to maintain shape, achieving what astrophysical state? ANSWER: Hydrostatic equilibrium (also taken: hydrostatic balance ~ GRAVITATIONAL EQUILIBRIUM)
+  - put back because: Gas pressure dominates in most stars, but radiation pressure balancing gravity is a common simplification and is real in massive stars. The answer is unaffected.
+- 46598, CLASH 2026 MS
+  - the question: Order the following 3 fusion shells of the interior of a fully evolved star by increasing depth: 1) Iron 2) Hydrogen 3) Helium ANSWER: 2, 3, 1
+  - I had changed it to: Order the following 3 layers of the interior of a fully evolved star by increasing depth: 1) Iron 2) Hydrogen 3) Helium ANSWER: 2, 3, 1
+  - put back because: "Fusion shells" is loose for the inert iron core, but hydrogen, helium, iron going inward is the only order and nobody is misled.
+- 49378, CSUB
+  - the question: Which of the following do many astronomers consider as the best candidates for dark matter: {W) intergalactic quasars; X) dwarf stars and baryons; Y) undetected galaxies; Z) cosmic background radiation} ANSWER: X) dwarf stars and baryons
+  - I had changed it to: Which of the following do many astronomers consider as the best candidates for baryonic dark matter: {W) intergalactic quasars; X) dwarf stars and baryons; Y) undetected galaxies; Z) cosmic background radiation} ANSWER: X) dwarf stars and baryons
+  - put back because: Dwarf stars are the MACHO candidates and X is the best of the four choices, though the claim is outdated because most dark matter is taken to be nonbaryonic. The edit makes the statement true but gives the answer away (baryonic, baryons).
+- 49652, CSUB
+  - the question: All of the planets rotate in the same direction as they orbit except {W) Mercury; X) Venus; Y) Earth; Z) Mars} ANSWER: X) Venus
+  - I had changed it to: All of these planets rotate in the same direction as they orbit except {W) Mercury; X) Venus; Y) Earth; Z) Mars} ANSWER: X) Venus
+  - put back because: Uranus is retrograde too, but it is not among the choices, so Venus is the only possible answer.
+- 49823, CSUB
+  - the question: In the US, an intense tropical depression is called a hurricane. What is the name for strong tropical depression in the Indian Oceans? ANSWER: CYCLONES (also taken: tropical cyclone)
+  - I had changed it to: In the US, an intense tropical low-pressure system is called a hurricane. What is the name for such a strong tropical system in the Indian Ocean? ANSWER: CYCLONES (also taken: tropical cyclone)
+  - put back because: "Intense tropical depression" is loose, since a depression is technically the weakest stage, and the grammar is clumsy, but the question is answerable and the key right. The edit rewrites more than is needed; dropping the s of "Oceans" would be enough.
+- 49843, CSUB
+  - the question: Named after a 19th century British scientist, what are the jerky movements of molecules resulting from random thermal motion? ANSWER: BROWNIAN MOTION (also taken: brownian movement)
+  - I had changed it to: Named after a 19th century British scientist, what are the jerky movements of small suspended particles resulting from random thermal motion? ANSWER: BROWNIAN MOTION (also taken: brownian movement)
+  - put back because: Strictly the motion is of suspended particles, but "movements of molecules" is a common simplification and the answer is unique.
+- 50224, CSUB
+  - the question: Which moon is closer in size to its planet than any other moon in the Solar System? {W) Miranda; X) Charon; Y) Triton; Z) Nereid} ANSWER: X) Charon
+  - I had changed it to: Which moon is closer in size to the body it orbits than any other moon in the Solar System? {W) Miranda; X) Charon; Y) Triton; Z) Nereid} ANSWER: X) Charon
+  - put back because: Charon is about half of Pluto's diameter and is the only possible choice; calling Pluto a planet is dated but misleads no one. The edit's "the body it orbits" lets in asteroid binaries such as Antiope and Patroclus-Menoetius, nearly equal in size, which makes its claim false.
+- 50399, CSUB
+  - the question: Named after a 19th century British scientist, what are the jerky movements of molecules resulting from random thermal motion? ANSWER: BROWNIAN MOTION (also taken: brownian movement)
+  - I had changed it to: Named after a 19th century British scientist, what are the jerky movements of small suspended particles resulting from random thermal motion? ANSWER: BROWNIAN MOTION (also taken: brownian movement)
+  - put back because: The name and the clues allow only one answer. "Molecules" for the moving particles is a common loose usage that would not trip a player, though "suspended particles" is more exact.
+- 4993, Cast 2021
+  - the question: A car drives north at 6 m/s, and a truck drives west at 8 m/s. After how many seconds will they be 50 meters apart? ANSWER: 5
+  - I had changed it to: Starting from the same point at the same time, a car drives north at 6 m/s, and a truck drives west at 8 m/s. After how many seconds will they be 50 meters apart? ANSWER: 5
+  - put back because: sqrt(36+64) = 10 m/s, 50/10 = 5 s. A common start is unstated but is the only reading that allows an answer, and every player takes it; loose rather than wrong.
+- 5184, Cast 2021
+  - the question: On Mars, a ball is thrown downward with a velocity of 5 m/s from a 45 meter tall building. If another ball is thrown upward from the ground with a velocity of 10 m/s, and the acceleration due to gravity on Mars is 3.7 m/s^2, after how much time will the balls collide, in seconds? ANSWER: 3
+  - I had changed it to: On Mars, a ball is thrown downward with a velocity of 5 m/s from a 45 meter tall building. If at the same time another ball is thrown upward from the ground with a velocity of 10 m/s, and the acceleration due to gravity on Mars is 3.7 m/s^2, after how much time will the balls collide, in seconds? ANSWER: 3
+  - put back because: Relative speed 15 m/s over 45 m gives 3 s (both are still 13.35 m up). Asking when the two balls collide with no delay given can only mean they are thrown together, so nothing needed is missing.
+- 6051, Dasoni Comp1
+  - the question: Davidson MS B team members are studying the conduction of heat. Which of the following is not true of Fourier’s law of heat conduction? {W) The temperature gradient points opposite to the direction of heat flow; X) A cube made out of an anisotropic material can have different heat flows even when the gradient is held constant; Y) The heat kernel is a solution to Fourier’s law; Z) Resistance adds in reciprocal} ANSWER: Z) Resistance adds in reciprocal
+  - I had changed it to: Davidson MS B team members are studying the conduction of heat. Which of the following is not true of Fourier’s law of heat conduction? {W) The temperature gradient points opposite to the direction of heat flow; X) A cube made out of an anisotropic material can have different heat flows even when the gradient is held constant; Y) The heat kernel is a solution to the heat equation; Z) Resistance adds in reciprocal} ANSWER: Z) Resistance adds in reciprocal
+  - put back because: The heat kernel solves the heat equation (Fourier's law plus energy conservation), not the constitutive law q = -k grad T, so Y is also untrue in the original, while Z is even true for parallel paths. The edit makes Y true and leaves Z as the best answer.
+- 8854, FE!M 2025
+  - the question: Roshan is taking Advaith’s blood pressure and creates a plot of pulse pressure vs. cardiac output. Which of the following is the value of the slope of this graph? {W) Three times systolic blood pressure; X) Three times total peripheral resistance; Y) One third times systolic blood pressure; Z) One third times total peripheral resistance} ANSWER: X) Three times total peripheral resistance
+  - I had changed it to: Roshan is taking Advaith’s blood pressure and creates a plot of pulse pressure vs. cardiac output at constant diastolic pressure. Which of the following is the value of the slope of this graph? {W) Three times systolic blood pressure; X) Three times total peripheral resistance; Y) One third times systolic blood pressure; Z) One third times total peripheral resistance} ANSWER: X) Three times total peripheral resistance
+  - put back because: MAP = CO x TPR = DP + PP/3 gives PP = 3 TPR CO - 3 DP, slope 3 TPR, with DP as the intercept as in the standard derivation. No other choice can be right, so the added condition is not needed.
+- 9244, GWHS Rounds
+  - the question: What is the name of the solution that is typically added after the addition of the crystal violet dye in order to strengthen the bonds between the dye and the bacterial cell membrane? ANSWER: LUGOL’S IODINE (ACCEPT: AQUEOUS IODINE ~ STRONG IODINE) (also taken: gram's iodine ~ lugol's solution)
+  - I had changed it to: What is the name of the solution that is typically added after the addition of the crystal violet dye in order to strengthen the bonds between the dye and the bacterial cell wall? ANSWER: LUGOL’S IODINE (ACCEPT: AQUEOUS IODINE ~ STRONG IODINE) (also taken: gram's iodine ~ lugol's solution)
+  - put back because: the graders disagreed whether "cell membrane" was wrong enough to change.
+- 9370, GWHS Rounds
+  - the question: Which of the following is the name of the genus of the microorganism that was used in this research to break down the trichloroethane? {W) Bordetella; X) Dehalococcoides; Y) Staphylococcus; Z) Agrobacterium} ANSWER: X) Dehalococcoides
+  - I had changed it to: Which of the following is the name of the genus of the microorganism that was used in this research to break down the trichloroethene? {W) Bordetella; X) Dehalococcoides; Y) Staphylococcus; Z) Agrobacterium} ANSWER: X) Dehalococcoides
+  - put back because: neither grader was certain: the research the question refers to is not named, so the writers' word can't be checked.
+- 87177, ICSBT 3
+  - the question: The Equipartition Theorem states that every energetical mode contributes what factor of the Ideal Gas Constant R to Total Internal Energy? ANSWER: 1/2 (also taken: 1/2 R)
+  - I had changed it to: The Equipartition Theorem states that every quadratic degree of freedom contributes what factor of the Ideal Gas Constant R to Total Internal Energy? ANSWER: 1/2 (also taken: 1/2 R)
+  - put back because: Equipartition gives R/2 per mole for each quadratic term. "Energetical mode" is a loose name for that, and 1/2 is the only answer a player would give; the edit is more exact but not needed.
+- 10455, IGNIS 2022
+  - the question: Scientists recently discovered Thlaspi caerulescens, a plant capable of hyperaccumulating cadmium that can be used to extract cadmium from the soil. This is an example of what general process in which organisms are used to remove pollutants from an environment? ANSWER: Bioremediation (ACCEPT: Phytoremediation)
+  - I had changed it to: Scientists have studied Thlaspi caerulescens, a plant capable of hyperaccumulating cadmium that can be used to extract cadmium from the soil. This is an example of what general process in which organisms are used to remove pollutants from an environment? ANSWER: Bioremediation (ACCEPT: Phytoremediation)
+  - put back because: "Recently discovered" is historically loose for a long-known plant, but it has no bearing on the answer and cannot trip a player. The key and accept are right.
+- 96916, LOST 3 HS
+  - the question: Unlike classical Boltzmann entropy, quantum Von Neumann entropy uses the density matrix to describe the statistical state of the quantized system. The Von Neumann entropy is defined as the negative trace of the density matrix times the natural log of the density matrix. This implies that the Von Neumann entropy is only dependent on what quantities, represented in the elements of the main diagonal of the density matrix, and equal to one when summed together? ANSWER: PROBABILITIES (ACCEPT: POPULATIONS) (also taken: state probabilities)
+  - I had changed it to: Unlike classical Boltzmann entropy, quantum Von Neumann entropy uses the density matrix to describe the statistical state of the quantized system. The Von Neumann entropy is defined as the negative trace of the density matrix times the natural log of the density matrix. This implies that the Von Neumann entropy is only dependent on what quantities, represented in the elements of the main diagonal of the diagonalized density matrix, and equal to one when summed together? ANSWER: PROBABILITIES (ACCEPT: POPULATIONS) (also taken: state probabilities)
+  - put back because: The entropy depends only on the eigenvalues, so strictly the diagonal must be in the eigenbasis, but the original leads only to probabilities/populations. Adding "diagonalized" makes "eigenvalues" a literally right answer that neither version accepts, so the edit brings in a new problem.
+- 55785, Lexington HS 2020-21
+  - the question: What quantity is defined as the cross product of the force applied and the position vector? ANSWER: Torque (also taken: moment of force ~ moment)
+  - I had changed it to: What quantity is defined as the cross product of the position vector and the force applied? ANSWER: Torque (also taken: moment of force ~ moment)
+  - put back because: "the cross product of force and position" need not state the order, and everyone answers torque; decided together with question 55829, which is the same case.
+- 55829, Lexington HS 2020-21
+  - the question: What is the cross product of the linear momentum and the position vector? ANSWER: ANGULAR MOMENTUM (also taken: ROTATIONAL MOMENTUM ~ MOMENT OF MOMENTUM)
+  - I had changed it to: What is the cross product of the position vector and the linear momentum? ANSWER: ANGULAR MOMENTUM (also taken: ROTATIONAL MOMENTUM ~ MOMENT OF MOMENTUM)
+  - put back because: one grader was not certain: "the cross product of A and B" need not state the order, and everyone answers angular momentum; decided together with question 55785, the same case.
+- 13050, MHS Rounds
+  - the question: Which of the following statements about water is NOT correct? {W) The products of the water gas shift reaction include carbon dioxide and hydrogen gas.; X) Bond angles are around 109.5 degrees.; Y) Water is only a hydrogen bond acceptor.; Z) The triple point of water is used to determine the Kelvin scale.} ANSWER: Y) Water is only a hydrogen bond acceptor.
+  - I had changed it to: Which of the following statements about water is NOT correct? {W) The products of the water gas shift reaction include carbon dioxide and hydrogen gas.; X) Bond angles are around 109.5 degrees.; Y) Water is only a hydrogen bond acceptor.; Z) The triple point of water was used until 2019 to define the Kelvin scale.} ANSWER: Y) Water is only a hydrogen bond acceptor.
+  - put back because: The triple point of water is still a defining fixed point of the ITS-90 scale, so "is used to determine the Kelvin scale" is acceptable, and Y is plainly the false statement. The edit is true but unneeded.
+- 15314, MIT 2022
+  - the question: Paracoumaryl alcohol is the monomer of what compound in the secondary cell wall of plants that provides compressive strength and stiffness? ANSWER: Lignin
+  - I had changed it to: Paracoumaryl alcohol is a monomer of what compound in the secondary cell wall of plants that provides compressive strength and stiffness? ANSWER: Lignin
+  - put back because: Lignin has three main monolignols, so "a monomer" is a little more exact, but the original has one answer and nobody would trip on "the".
+- 16102, MIT 2023
+  - the question: Scientists at the Chen Lab at MIT are studying African Swine Fever Virus genome in hopes of developing an mRNA vaccine for the disease. Because the genome is so short, they can do restriction fragment length polymorphism analysis of different strains of the virus. To visualize the DNA in this process, which of the following compounds are they likely using? {W) Coomassie Blue; X) Sodium Dodecyl Sulfate; Y) Ethidium Bromide; Z) Eosin} ANSWER: Y) Ethidium Bromide
+  - I had changed it to: Scientists at the Chen Lab at MIT are studying African Swine Fever Virus genome in hopes of developing an mRNA vaccine for the disease. They can do restriction fragment length polymorphism analysis of different strains of the virus. To visualize the DNA in this process, which of the following compounds are they likely using? {W) Coomassie Blue; X) Sodium Dodecyl Sulfate; Y) Ethidium Bromide; Z) Eosin} ANSWER: Y) Ethidium Bromide
+  - put back because: ASFV's genome (about 170-190 kb) is large for a virus but short beside cellular genomes, which is what matters for reading RFLP bands. The clause isn't plainly wrong and doesn't bear on the answer.
+- 74071, MOOSE 2021
+  - the question: In meters per second squared, the position as a function of time of a block undergoing simple harmonic motion is represented by the function x(t) = A cos(ωt), where A is the maximum displacement of the block from the equilibrium point. The block was initially displaced 6 meters ahead of its equilibrium point and it returned to this position after three seconds. What is the acceleration of the block at t = 9? ANSWER: -8π^2/3
+  - I had changed it to: The position as a function of time of a block undergoing simple harmonic motion is represented by the function x(t) = A cos(ωt), where A is the maximum displacement of the block from the equilibrium point. The block was initially displaced 6 meters ahead of its equilibrium point and it returned to this position after three seconds. In meters per second squared, what is the acceleration of the block at t = 9? ANSWER: -8π^2/3
+  - put back because: omega = 2 pi/3 and t = 9 is three full periods, so a = -(4 pi^2/9)*6. The opening unit phrase is only misplaced; the sole quantity asked for is an acceleration, so the unit's purpose is obvious and no answer changes.
+- 18508, MOSFET 2
+  - the question: Yunyi is buying pizza to share with his friends. To cut the pizza, he draws diameters of the circle, dividing the pizza into congruent slices. If each slice has a perimeter of 12 + pi inches, how many slices did Yunyi cut the pizza into? ANSWER: 12
+  - I had changed it to: Yunyi is buying pizza to share with his friends. To cut the pizza, he draws diameters of the circle, whose radius is a whole number of inches, dividing the pizza into congruent slices. If each slice has a perimeter of 12 + pi inches, how many slices did Yunyi cut the pizza into? ANSWER: 12
+  - put back because: 2r + 2 pi r/n = 12 + pi; matching the rational part and the pi part gives r = 6, n = 12. Other even n need odd irrational radii (n = 4 gives r = 4.24); no player or moderator would give anything but 12, and the edit's inserted clause is clumsy.
+- 101147, Mira Loma Question Database
+  - the question: Which of the following 4 is or are not major advantages of algae based fuels over fossil fuels? 1) It is relatively harmless to the environment if spilled 2) It is a relatively cost efficient fuel source 3) The growth rate is extremely short 4) It can produce much more fuel per area of crop than other competing crops ANSWER: 2) It is a relatively cost efficient fuel source (also taken: 2) (refused: 3)
+  - I had changed it to: Which of the following 4 is or are not major advantages of algae based fuels over fossil fuels? 1) It is relatively harmless to the environment if spilled 2) It is a relatively cost efficient fuel source 3) The growth cycle is extremely short 4) It can produce much more fuel per area of crop than other competing crops ANSWER: 2) It is a relatively cost efficient fuel source (also taken: 2) (refused: 3)
+  - put back because: High cost is the known drawback. "Growth rate is extremely short" is only a loose way to say fast growing; algae's fast growth is well known, so nobody would take item 3 as a non-advantage and the key stands.
+- 101845, Mira Loma Question Database
+  - the question: Give the three layers of a blood vessel wall, from inside to outside. ANSWER: tunica intima, tunica media, and tunica adventitia (ACCEPT: intima, media, adventitia ~ tunica interna, tunica media, tunica externa ~ intima media adventitia) (refused: tunica adventitia, tunica media, tunica intima)
+  - I had changed it to: Give, in order from inside to outside, the three layers of a blood vessel wall. ANSWER: tunica intima, tunica media, and tunica adventitia (ACCEPT: intima, media, adventitia ~ tunica interna, tunica media, tunica externa ~ intima media adventitia) (refused: tunica adventitia, tunica media, tunica intima ~ adventitia, media, intima)
+  - put back because: The original is clear, correct and already states the order wanted. The edit only reshuffles the sentence and adds a redundant refusal.
+- 102643, Mira Loma Question Database
+  - the question: Which nuclear disaster is the second-largest in history and was initially caused by earthquake damage to boiling water reactors? ANSWER: FUKUSHIMA-DAIICHI DISASTER (also taken: Fukushima ~ Fukushima nuclear disaster)
+  - I had changed it to: Which nuclear disaster is the second-largest in history and was initially caused by earthquake and tsunami damage to boiling water reactors? ANSWER: FUKUSHIMA-DAIICHI DISASTER (also taken: Fukushima ~ Fukushima nuclear disaster)
+  - put back because: The earthquake did start the accident (it cut off-site power and raised the tsunami), and the question has only one answer. The wording is loose about what damaged the reactors, but no player would trip on it and adding the tsunami is optional.
+- 102853, Mira Loma Question Database
+  - the question: The statement that the shortest distance between two points is a straight line is a... {W) Axiom; X) Postulate; Y) Property; Z) Theorem} ANSWER: X) Postulate
+  - I had changed it to: The statement that the shortest distance between two points is a straight line is a... {W) Corollary; X) Postulate; Y) Property; Z) Theorem} ANSWER: X) Postulate
+  - put back because: Axiom and postulate are synonyms, so W must go. But "Corollary" is not safely wrong: the statement is usually derived from the triangle inequality (Euclid I.20), so it can be called a corollary. Use W) Conjecture instead. Z) Theorem remains arguable for the same reason, with or without the edit.
+- 103884, Mira Loma Question Database
+  - the question: Sigma bonds do not differ from pi bonds in that sigma bonds... {W) Have the maximum electron density along the line-of-centers; X) Are cylindrically symmetrical about the line-of-centers; Y) Are only found when two hybrid orbitals overlap; Z) Can be found between any two bonded atoms} ANSWER: Y) Are only found when two hybrid orbitals overlap
+  - I had changed it to: Which of the following is NOT true of sigma bonds? Sigma bonds... {W) Have the maximum electron density along the line-of-centers; X) Are cylindrically symmetrical about the line-of-centers; Y) Are only found when two hybrid orbitals overlap; Z) Can be found between any two bonded atoms} ANSWER: Y) Are only found when two hybrid orbitals overlap
+  - put back because: W, X and Z are true features that set sigma bonds apart; Y is false of sigma bonds (H2 uses s orbitals), so it is the only thing that is not a difference. The stem is awkward but logical and the key unique; the edit is a rewrite that isn't needed.
+- 103991, Mira Loma Question Database
+  - the question: What is the name of the acid that is found in bee and ant stings? ANSWER: Formic acid (ACCEPT: methanoic acid) (also taken: HCO2H ~ hcooh)
+  - I had changed it to: What is the name of the acid that is found in ant stings? ANSWER: Formic acid (ACCEPT: methanoic acid) (also taken: HCO2H ~ hcooh)
+  - put back because: Modern lists of bee venom components (melittin, phospholipase A2, apamin) leave formic acid out, but Bristol's Molecule of the Month and many textbooks say it is found in bee and ant stings. A common simplification with only one possible answer.
+- 105204, Mira Loma Question Database
+  - the question: His name is now the SI derived unit for radioactivity, after he won the 1903 Nobel Prize in Physics for his discovery of radiation. ANSWER: Henri Becquerel (ACCEPT: Becquerel ~ Antoine Henri Becquerel)
+  - I had changed it to: His name is now the SI derived unit for radioactivity, after he won the 1903 Nobel Prize in Physics for his discovery of radioactivity. ANSWER: Henri Becquerel (ACCEPT: Becquerel ~ Antoine Henri Becquerel)
+  - put back because: "Discovery of radiation" is loose for the Nobel citation's spontaneous radioactivity, but the SI unit and 1903 prize fix Becquerel alone. No player is misled.
+- 105888, Mira Loma Question Database
+  - the question: How many calories per gram do alcohols contain? ANSWER: 7
+  - I had changed it to: How many kilocalories per gram do alcohols contain? ANSWER: 7
+  - put back because: Dietary "calories" per gram is universal nutrition usage (alcohol, 7 calories per gram), so the original is sound as written.
+- 106025, Mira Loma Question Database
+  - the question: What is the name of the phenomenon where carbon dioxide combines with other compounds, creating a "shield" that lets the Sun's light enter Earth's atmosphere, but does not let the heat energy produced escape? ANSWER: The Greenhouse Effect
+  - I had changed it to: What is the name of the phenomenon where carbon dioxide acts along with other gases, creating a "shield" that lets the Sun's light enter Earth's atmosphere, but does not let the heat energy produced escape? ANSWER: The Greenhouse Effect
+  - put back because: "Combines with other compounds" reads naturally as acting together with them and does not mislead anyone. The answer is unique as written.
+- 106752, Mira Loma Question Database
+  - the question: When atoms are cooled to ultracold temperatures, they begin to behave as bosons, all inhabiting the same quantum state. In this state of matter, all the clustered atoms have the same velocity, blurred only by the Heisenberg uncertainty principle, and the atoms behave as superfluids. What is the name of this state of matter? ANSWER: BOSE-EINSTEIN CONDENSATE (also taken: bose-einstein condensation)
+  - I had changed it to: When atoms that are bosons are cooled to ultracold temperatures, they begin to inhabit the same quantum state. In this state of matter, all the clustered atoms have the same velocity, blurred only by the Heisenberg uncertainty principle, and the atoms behave as superfluids. What is the name of this state of matter? ANSWER: BOSE-EINSTEIN CONDENSATE (also taken: bose-einstein condensation)
+  - put back because: "Begin to behave as bosons" is loose wording, but the answer is unmistakable and nobody trips on it.
+- 106914, Mira Loma Question Database
+  - the question: What is the term for an organic compound that has two hydroxyl groups? {W) dialcohol; X) ester; Y) phenol; Z) glycol} ANSWER: Z) glycol
+  - I had changed it to: What is the term for an organic compound that has two hydroxyl groups? {W) aldehyde; X) ester; Y) phenol; Z) glycol} ANSWER: Z) glycol
+  - put back because: IUPAC, ChEBI and dictionaries give diol, glycol and dihydric alcohol as the terms; two searches found no source using "dialcohol" as the name. It is a made-up descriptive distractor, the question asks for "the term", and every textbook gives glycol. The edit is harmless and right, but the second answer isn't established.
+- 107606, Mira Loma Question Database
+  - the question: Which of the following is not a characteristic shared by both mammals and extant birds? {W) Endothermy; X) Descent from reptiles; Y) A dorsal, hollow nerve cord; Z) Teeth specialized for diverse diets} ANSWER: Z) Teeth specialized for diverse diets
+  - I had changed it to: Which of the following is not a characteristic shared by both mammals and extant birds? {W) Endothermy; X) Descent from amniotes; Y) A dorsal, hollow nerve cord; Z) Teeth specialized for diverse diets} ANSWER: Z) Teeth specialized for diverse diets
+  - put back because: Modern textbooks derive mammals from synapsid amniotes, not reptiles, so descent from reptiles is also not shared and X is a second right answer. Both do descend from amniotes; one word changed. Older texts say mammal-like reptiles, hence not certain.
+- 111296, Mira Loma Question Database
+  - the question: An element discovered in 1982 has been named meitnerium to honor Lise Meitner (1878-1968), the Austrian-Swedish physicist and mathematician. What is her most notable contribution to science. ANSWER: Nuclear fission (ACCEPT: Discovered protactinium ~ discovered nuclear fission ~ co-discovered nuclear fission) (also taken: fission)
+  - I had changed it to: An element discovered in 1982 has been named meitnerium to honor Lise Meitner (1878-1968), the Austrian-Swedish physicist. What is her most notable contribution to science. ANSWER: Nuclear fission (ACCEPT: Discovered protactinium ~ discovered nuclear fission ~ co-discovered nuclear fission) (also taken: fission)
+  - put back because: Meitner was a physicist, so "and mathematician" is a loose extra, but it does not affect the answer or mislead a player. The key and accepts are right.
+- 113396, Mira Loma Question Database
+  - the question: What does the law of conservation state? {W) Energy must be conserved.; X) Energy can be destroyed.; Y) Energy cannot be destroyed or created, only transferred.; Z) Energy can be created out of nothing.} ANSWER: Y) Energy cannot be destroyed or created, only transferred.
+  - I had changed it to: What does the law of conservation of energy state? {W) Energy must be conserved.; X) Energy can be destroyed.; Y) Energy cannot be destroyed or created, only transferred.; Z) Energy can be created out of nothing.} ANSWER: Y) Energy cannot be destroyed or created, only transferred.
+  - put back because: All four choices are about energy, so the law meant is unmistakable; the missing words are loose, not false, and no answer changes. W is as defensible in both versions.
+- 114328, Mira Loma Question Database
+  - the question: What is the gravitational force acting on a 5 kg object with a tangential velocity of 4 m/s at a radius of 3 m from another object, in 2 significant digits and Newtons? ANSWER: 27 N
+  - I had changed it to: What is the gravitational force acting on a 5 kg object in a circular orbit with a tangential velocity of 4 m/s at a radius of 3 m from another object, in 2 significant digits and Newtons? ANSWER: 27 N
+  - put back because: m v^2/r = 5 x 16/3 = 26.7, or 27 N. "Tangential velocity ... at a radius of 3 m from another object" is already the vocabulary of circular motion, no masses are given, and no other reading or answer is open. The addition only states what is implied.
+- 116642, Mira Loma Question Database
+  - the question: What geologic formation, located along the border of Nevada and California, was originally set to be a nuclear fuel repository by the DOE but was later withdrawn due to safety concerns of Nevada residents? ANSWER: YUCCA MOUNTAIN (also taken: Yucca ~ Yucca Mtn)
+  - I had changed it to: What geologic formation, located in Nevada near its border with California, was originally set to be a nuclear fuel repository by the DOE but was later withdrawn due to safety concerns of Nevada residents? ANSWER: YUCCA MOUNTAIN (also taken: Yucca ~ Yucca Mtn)
+  - put back because: It lies in Nye County, Nevada, near the California line; "along the border" is loose but misleads nobody.
+- 33363, Mosfet1
+  - the question: If a photon has a high enough energy, it may spontaneously convert to an electron and a positron. What is the name of this process? ANSWER: PAIR PRODUCTION (also taken: pair creation ~ electron-positron pair production)
+  - I had changed it to: If a photon has a high enough energy, it may convert near a nucleus into an electron and a positron. What is the name of this process? ANSWER: PAIR PRODUCTION (also taken: pair creation ~ electron-positron pair production)
+  - put back because: "Spontaneously" ignores the nucleus needed for momentum conservation, but this is a simplification that points to no other answer. The key is unique in both versions.
+- 69797, Mosfet1
+  - the question: Researchers at the Pierre Auger Observatory at the University of Chicago are studying high energy particles that shower down on Earth. What is the name of these high energy particles that travel near the speed of light and are often composed of protons and atomic nuclei? ANSWER: COSMIC RAYS (also taken: cosmic radiation)
+  - I had changed it to: Researchers at the University of Chicago working with the Pierre Auger Observatory are studying high energy particles that shower down on Earth. What is the name of these high energy particles that travel near the speed of light and are often composed of protons and atomic nuclei? ANSWER: COSMIC RAYS (also taken: cosmic radiation)
+  - put back because: The observatory is in Argentina, with Chicago a collaborator, but this is only a lead-in and doesn't affect the answer.
+- 44013, NCB 2026
+  - the question: Which of the following types of radiation has the greatest penetrating power? {W) Alpha; X) Beta; Y) Gamma; Z) Neutron} ANSWER: Y) Gamma
+  - I had changed it to: Which of the following types of radiation has the greatest penetrating power? {W) Alpha; X) Beta; Y) Gamma; Z) Positron} ANSWER: Y) Gamma
+  - put back because: one grader thought the packet wording fair.
+- 19537, NESB
+  - the question: The term “essential amino acids” refers to the {W) 20 amino acids the body needs; X) 12 amino acids the body manufactures; Y) 8 amino acids obtained only from the diet; Z) amino acids used to synthesize protein} ANSWER: Y) 8 amino acids obtained only from the diet
+  - I had changed it to: The term “essential amino acids” refers to the {W) 20 amino acids the body needs; X) 12 amino acids the body manufactures; Y) 9 amino acids obtained only from the diet; Z) amino acids used to synthesize protein} ANSWER: Y) 9 amino acids obtained only from the diet
+  - put back because: Y is the only definition offered in either version, and 8 (with 12 made by the body) is the older textbook count for adults, consistent with choice X. Nine, with histidine, is the modern count, but no player is misled about which choice to pick.
+- 19620, NESB
+  - the question: What is the theoretical limit of the efficiency of a single-crystal single-junction cell in a photovoltaic system? {W) 9 percent; X) 29 percent; Y) 79 percent; Z) 99 percent} ANSWER: X) 29 percent
+  - I had changed it to: What is the theoretical limit of the efficiency of a single-crystal silicon single-junction cell in a photovoltaic system? {W) 9 percent; X) 29 percent; Y) 79 percent; Z) 99 percent} ANSWER: X) 29 percent
+  - put back because: The limit is about 29 percent for silicon and about 33 percent for the best band gap, and 29 is the only choice anywhere near either. The edit is accurate but not needed.
+- 20457, NNHS Rounds 2020-21
+  - the question: In a grassland ecosystem, primary producers absorb a total of 10,000 kilojoules of light energy and use 4,000 kilojoules of energy on cellular respiration. What is the net primary production of this ecosystem? ANSWER: 6000 KILOJOULES
+  - I had changed it to: In a grassland ecosystem, primary producers fix a total of 10,000 kilojoules of light energy and use 4,000 kilojoules of energy on cellular respiration. What is the net primary production of this ecosystem? ANSWER: 6000 KILOJOULES
+  - put back because: NPP = GPP - R = 10,000 - 4,000; "absorb" for gross production is a common simplification and no other answer can be got.
+- 56273, NSB Regs
+  - the question: If the intensity of a sound is 10,000 times as loud as another sound, by how many decibels do the two sounds differ? ANSWER: 40
+  - I had changed it to: If the intensity of a sound is 10,000 times that of another sound, by how many decibels do the two sounds differ? ANSWER: 40
+  - put back because: The original names the intensity as 10,000 times greater, so 10 log(10^4) = 40 dB is the only reading. "As loud as" is loose, but the word intensity settles it.
+- 60075, NSB Regs
+  - the question: In which of the following ways would oxygen’s electrons fill the 2p subshells? {W) 1 pair, 2 unpaired; X) 1 pair, 1 unpaired; Y) 2 pairs; Z) 3 pairs} ANSWER: W) 1 pair, 2 unpaired
+  - I had changed it to: In which of the following ways would oxygen’s electrons fill the 2p orbitals? {W) 1 pair, 2 unpaired; X) 1 pair, 1 unpaired; Y) 2 pairs; Z) 3 pairs} ANSWER: W) 1 pair, 2 unpaired
+  - put back because: O is 2p4: one pair and two unpaired. "Subshells" for "orbitals" is a small slip in terms that changes neither the meaning nor the answer.
+- 67088, NSB Regs
+  - the question: Astronaut A is in a circular orbit with an altitude of one Earth radius above the surface of Earth, while Astronaut B is in orbit with an altitude of two Earth radii above the surface of Earth. What is the ratio of the gravitational force from Earth on Astronaut A to that on Astronaut B? ANSWER: 9/4 (ACCEPT: 9 TO 4 ~ 2.25 ~ 2 1/4)
+  - I had changed it to: Astronaut A, who has the same mass as Astronaut B, is in a circular orbit with an altitude of one Earth radius above the surface of Earth, while Astronaut B is in orbit with an altitude of two Earth radii above the surface of Earth. What is the ratio of the gravitational force from Earth on Astronaut A to that on Astronaut B? ANSWER: 9/4 (ACCEPT: 9 TO 4 ~ 2.25 ~ 2 1/4)
+  - put back because: (3R/2R)^2 = 9/4. Equal masses are the ordinary understanding when two unnamed astronauts are compared with no mass given; no player or moderator would give anything else.
+- 21292, NSBA1
+  - the question: What is the only type of moraine that lies perpendicular to the path of the glacier? ANSWER: TERMINAL MORAINE (ACCEPT: END)
+  - I had changed it to: What is the type of moraine that marks a glacier’s farthest advance and lies perpendicular to the path of the glacier? ANSWER: TERMINAL MORAINE (ACCEPT: END)
+  - put back because: The original accepts END, and end moraine is the class that takes in both terminal and recessional moraines (NPS), so the statement stands on the usual lateral, medial, ground and end scheme. A player would say terminal or end and be right. The edit adds a new giveaway clue (farthest advance), more than is needed.
+- 21967, NSBA2
+  - the question: Which of the following algorithms is an example of an asymmetric-key encryption algorithm? {W) SHA256; X) Diffie-Hellman; Y) MD5; Z) AES} ANSWER: X) Diffie-Hellman
+  - I had changed it to: Which of the following algorithms is an example of an asymmetric-key cryptographic algorithm? {W) SHA256; X) Diffie-Hellman; Y) MD5; Z) AES} ANSWER: X) Diffie-Hellman
+  - put back because: Diffie-Hellman is strictly a key exchange, not an encryption algorithm, but it is the only asymmetric choice (SHA256 and MD5 are hashes, AES is symmetric), so the key is unique and no player would trip. The edited word is correct but not needed.
+- 22814, NWI 2024
+  - the question: The compound ozone is most potent in absorbing radiation from which of the following portions of the electromagnetic spectrum? {W) UV-B; X) UV-A; Y) Gamma; Z) Infrared} ANSWER: W) UV-B
+  - I had changed it to: The gas ozone is most potent in absorbing radiation from which of the following portions of the electromagnetic spectrum? {W) UV-B; X) UV-A; Y) Gamma; Z) Infrared} ANSWER: W) UV-B
+  - put back because: Ozone is an allotrope, not strictly a compound, but the word doesn't affect the answer and trips no one. Ozone absorbs UV-B far more strongly than UV-A or infrared, so the key is the best of the choices.
+- 34354, Random
+  - the question: Which of the following when added to water will create a solution with the lowest freezing point? {W) Ag2SO4, molar mass of 312 grams per mole; X) Glucose, molar mass of 180 grams per mole; Y) KI, molar mass of 166 grams per mole; Z) Sucrose, molar mass of 342 grams per mole} ANSWER: Y) KI, molar mass of 166 grams per mole
+  - I had changed it to: Which of the following when an equal mass of each is added to water will create a solution with the lowest freezing point? {W) Ag2SO4, molar mass of 312 grams per mole; X) Glucose, molar mass of 180 grams per mole; Y) KI, molar mass of 166 grams per mole; Z) Sucrose, molar mass of 342 grams per mole} ANSWER: Y) KI, molar mass of 166 grams per mole
+  - put back because: Equal masses: particles per gram KI 2/166 = 0.0120, Ag2SO4 3/312 = 0.0096, glucose 0.0056, sucrose 0.0029. With equal moles, ideal i = 3 favours Ag2SO4, a different answer. The molar masses hint at equal mass, hence not certain.
+- 94898, ScibowlDB HW
+  - the question: The LIGO uses many interferometers in an attempt to detect what astronomic phenomena? ANSWER: GRAVITATIONAL WAVES (also taken: gravitational radiation)
+  - I had changed it to: The LIGO uses large interferometers in an attempt to detect what astronomic phenomena? ANSWER: GRAVITATIONAL WAVES (also taken: gravitational radiation)
+  - put back because: LIGO has only two or three interferometers, so "many" is loose, but it has no effect on the answer.
+- 93058, Science Bowl Subject Sets 1991–93
+  - the question: If two different gases have the same volume, temperature, and pressure and behave like ideal gases, they will also be identical in which one of the following ways? {W) average molecular velocity; X) total mass; Y) total molecular kinetic energy; Z) average momentum per molecule} ANSWER: Y) total molecular kinetic energy
+  - I had changed it to: If two different gases have the same volume, temperature, and pressure and behave like ideal gases, they will also be identical in which one of the following ways? {W) average molecular velocity; X) total mass; Y) total molecular kinetic energy; Z) average magnitude of momentum per molecule} ANSWER: Y) total molecular kinetic energy
+  - put back because: KE = 3/2 PV is the same for both. "Average velocity" and "average momentum" are the usual loose words for magnitudes, and the edit is inconsistent because it changes Z but leaves the same looseness in W.
+- 119000, scibowl.com Submissions
+  - the question: What is the heaviest element made in a fusion reaction {W) hydrogen; X) Iron; Y) nitrogen; Z) steel} ANSWER: X) Iron
+  - I had changed it to: What is the heaviest element made by fusion in the core of a star {W) hydrogen; X) Iron; Y) nitrogen; Z) steel} ANSWER: X) Iron
+  - put back because: Of the choices, iron is the heaviest element that fusion makes (steel is an alloy, not an element), so the key is right and unique. Laboratory fusion makes heavier elements, but none is a choice.
+- 119225, scibowl.com Submissions
+  - the question: The 1921 Nobel Prize in physics was awarded to Einstein for his discovery of: {W) General relativity; X) Quantum mechanics; Y) The uncertainty principle; Z) The photoelectric effect} ANSWER: Z) The photoelectric effect
+  - I had changed it to: The 1921 Nobel Prize in physics was awarded to Einstein for his explanation of: {W) General relativity; X) Quantum mechanics; Y) The uncertainty principle; Z) The photoelectric effect} ANSWER: Z) The photoelectric effect
+  - put back because: The Nobel citation itself says "for his discovery of the law of the photoelectric effect", so the original's wording echoes it, and only Z fits. The edit is a little more exact but no player would be misled.
+- 119238, scibowl.com Submissions
+  - the question: What is the force that holds ions of a molecule together in an ionic bond? {W) Electroionic attraction; X) Electronegative attraction; Y) Electrostatic attraction; Z) Electromagnetic attraction} ANSWER: Y) Electrostatic attraction
+  - I had changed it to: What is the force that holds ions together in an ionic bond? {W) Electroionic attraction; X) Electronegative attraction; Y) Electrostatic attraction; Z) Electromagnetic attraction} ANSWER: Y) Electrostatic attraction
+  - put back because: Ionic solids aren't molecules, but the loose word doesn't affect the answer: electrostatic attraction is the standard term in both versions. The edit isn't needed.
+- 120185, scibowl.com Submissions
+  - the question: One root of the quadratic x^2 + bx + c is 1+i. Find the ordered pair (b, c). ANSWER: (-2, 2) (also taken: b=-2, c=2)
+  - I had changed it to: One root of the quadratic x^2 + bx + c, where b and c are real, is 1+i. Find the ordered pair (b, c). ANSWER: (-2, 2) (also taken: b=-2, c=2)
+  - put back because: Conjugate root 1-i gives sum 2 and product 2. Strictly, complex b and c are not excluded, but real coefficients are the standing convention for such a question, and asking for the ordered pair implies it; no player would answer anything else.
+- 121036, scibowl.com Submissions
+  - the question: Which of the following constellations is visible during the summer in the Northern hemisphere? {W) Libra; X) Aquarius; Y) Orion; Z) Triangulum} ANSWER: W) Libra
+  - I had changed it to: Which of the following constellations is visible during the summer in the Northern hemisphere? {W) Libra; X) Taurus; Y) Orion; Z) Triangulum} ANSWER: W) Libra
+  - put back because: By the usual seasonal lists Libra is best seen about June, while Aquarius and Triangulum are autumn constellations (EarthSky, Space.com: Aquarius best in October) and Orion is winter. If "visible" were read loosely enough to admit Aquarius, Triangulum would also qualify, and the edit leaves it in.
+- 121519, scibowl.com Submissions
+  - the question: To two significant figures, the Precambrian period comprises of what percent of the geologic time scale? ANSWER: 88% (ACCEPT: 87%)
+  - I had changed it to: To two significant figures, the Precambrian comprises of what percent of the geologic time scale? ANSWER: 88% (ACCEPT: 87%)
+  - put back because: (4567-539)/4567 = 88.2%. "Period" can be read as an ordinary stretch of time, it misleads nobody, and the edit even leaves "comprises of", so it is not needed.
+- 122116, scibowl.com Submissions
+  - the question: The "bends" is short for what disease? ANSWER: Decompression sickness (ACCEPT: diver's disease) (also taken: caisson disease ~ DCS)
+  - I had changed it to: The "bends" is a nickname for what disease? ANSWER: Decompression sickness (ACCEPT: diver's disease) (also taken: caisson disease ~ DCS)
+  - put back because: "Short for" is loose since it is a nickname, but the question is plain and has one answer, so the edit is unneeded.
+
+## Repaired
+
+- 96219, 2016 Question Exchange
+  - was: Name the compound that has a formula of C60. ANSWER: BUCKMINSTERFULLERENE (ACCEPT: BUCKYBALLS) (also taken: BUCKYBALL ~ FULLERENE)
+  - now: Name the molecule that has a formula of C60. ANSWER: BUCKMINSTERFULLERENE (ACCEPT: BUCKYBALLS) (also taken: BUCKYBALL ~ FULLERENE)
+- 1177, BASIS Peoria Rounds
+  - was: What is the term for the incident angle at which no light is reflected? ANSWER: BREWSTER’S ANGLE (ACCEPT: polarizing angle)
+  - now: What is the term for the incident angle at which no light of a particular polarization is reflected? ANSWER: BREWSTER’S ANGLE (ACCEPT: polarizing angle)
+- 1252, BASIS Peoria Rounds
+  - was: Which of the following conditions will cause gases to deviate from ideal behavior? {W) High temperature; X) Low volume; Y) High pressure; Z) High molar mass} ANSWER: Y) High pressure
+  - now: Which of the following conditions will cause gases to deviate from ideal behavior? {W) High temperature; X) High volume; Y) High pressure; Z) High molar mass} ANSWER: Y) High pressure
+- 53342, Bay Ultimate MS Scibowl
+  - was: In Newtons, how much force is required to accelerate a 5 kilogram block from rest to 10 meters per second squared? ANSWER: 50
+  - now: In Newtons, how much force is required to accelerate a 5 kilogram block from rest at 10 meters per second squared? ANSWER: 50
+- 50621, Berkeley 2023
+  - was: In a plant population, orange flowers are dominant to white flowers. In a population of 100 flowers, 25% show the recessive phenotype. How many flowers are homozygous dominant? ANSWER: 25
+  - now: In a plant population, orange flowers are dominant to white flowers. In a population of 100 flowers in Hardy-Weinberg equilibrium, 25% show the recessive phenotype. How many flowers are homozygous dominant? ANSWER: 25
+- 52841, Brooklyn Tech Invitational
+  - was: Which of the following statements is NOT true? {W) Any foreign substance added to water will cause a freezing point drop; X) Methane has a higher boiling point than ethane; Y) Freezing point depression is a colligative property; Z) A nonvolatile solute raises the boiling point of a solvent} ANSWER: X) Methane has a higher boiling point than ethane
+  - now: Which of the following statements is NOT true? {W) Any solute dissolved in water will cause a freezing point drop; X) Methane has a higher boiling point than ethane; Y) Freezing point depression is a colligative property; Z) A nonvolatile solute raises the boiling point of a solvent} ANSWER: X) Methane has a higher boiling point than ethane
+- 52871, Brooklyn Tech Invitational
+  - was: A hollow pipe that is closed at both ends has a fundamental frequency of 200 hertz. In meters, what is the length of the pipe? ANSWER: 0.85 meters
+  - now: A hollow pipe that is closed at both ends has a fundamental frequency of 200 hertz when the speed of sound is 340 meters per second. In meters, what is the length of the pipe? ANSWER: 0.85 meters
+- 45806, CLASH 2026 HS
+  - was: In Akshayland, there are 4 alleles for a certain trait. Allele A has frequency 0.1, Allele B has frequency 0.2, and Allele C has frequency 0.3. What percentage of Akshaylanders are heterozygous for this trait? ANSWER: 70
+  - now: In Akshayland, there are 4 alleles for a certain trait. Allele A has frequency 0.1, Allele B has frequency 0.2, and Allele C has frequency 0.3. Assuming Hardy-Weinberg equilibrium, what percentage of Akshaylanders are heterozygous for this trait? ANSWER: 70
+- 48800, CSUB
+  - was: The Andromeda Galaxy is which of the following types of galaxies: {W) elliptical; X) irregular; Y) spiral; Z) barred spiral} ANSWER: Y) spiral
+  - now: The Andromeda Galaxy is which of the following types of galaxies: {W) elliptical; X) irregular; Y) spiral; Z) lenticular} ANSWER: Y) spiral
+- 55087, Dasoni Standard1
+  - was: Davidson HS A Team members are studying languages that don’t have a base 10 number system. In ancient Mesoamerica, the Mayans used a base 20 system with a combination of three kinds of symbols to represent each digit. A dot meant one, a line meant five, and a shell served as zero. How many shells, dots, and lines, respectively, are contained in the Mayan representation of the base ten number 378? ANSWER: ZERO, SIX, SIX (also taken: 0 shells, 6 dots, 6 lines)
+  - now: Davidson HS A Team members are studying languages that don’t have a base 10 number system. In ancient Mesoamerica, the Mayans used a base 20 system with a combination of three kinds of symbols to represent each digit. A dot meant one, a line meant five, and a shell served as zero. How many shells, dots, and lines, respectively, are contained in the Mayan representation of the base ten number 378? ANSWER: ZERO, SIX, SIX (also taken: 0 shells, 6 dots, 6 lines) (DO NOT ACCEPT: 6, 6, 0 ~ six, six, zero ~ 6, 0, 6 ~ six, zero, six)
+- 40950, Dvhs 2025
+  - was: Which of the following periods contained living dinosaurs? {W) Pennsylvanian; X) Mississippian; Y) Triassic; Z) Paleogene} ANSWER: Y) Triassic
+  - now: Which of the following periods contained living non-avian dinosaurs? {W) Pennsylvanian; X) Mississippian; Y) Triassic; Z) Paleogene} ANSWER: Y) Triassic
+- 51390, ESBOT 1
+  - was: Equal volumes of the following chemicals are mixed. Which of the following mixtures is most likely to separate into layers? {W) Methanol and ethanol; X) Benzene and toluene; Y) Hexane and pentane; Z) Carbon Tetrachloride and methanol} ANSWER: Z) Carbon Tetrachloride and methanol
+  - now: Equal volumes of the following chemicals are mixed. Which of the following mixtures is most likely to separate into layers? {W) Methanol and ethanol; X) Benzene and toluene; Y) Hexane and pentane; Z) Carbon Tetrachloride and water} ANSWER: Z) Carbon Tetrachloride and water
+- 9237, GWHS Rounds
+  - was: The phylum cycliophora contains only one species. What bizarre property does this species have that makes it unique? {W) It is born without a mouth; X) Females are born pregnant; Y) They have a lophosphere; Z) It will break its own bones to intimidate enemies} ANSWER: X) Females are born pregnant
+  - now: The phylum cycliophora contains very few species. What bizarre property do these species have that makes them unique? {W) It is born without a mouth; X) Females are born pregnant; Y) They have a lophosphere; Z) It will break its own bones to intimidate enemies} ANSWER: X) Females are born pregnant
+- 9369, GWHS Rounds
+  - was: Researchers in California are understanding how a community of microorganisms derived from sediment from ANAS are cleaning up groundwater contaminations. Which of the following chemicals are these microorganisms breaking down, which is a pervasive groundwater pollutant often used by industries as cleansers? {W) Potassium Chloride; X) Trichloroethane; Y) Dichloromethane; Z) Bromochloromethane} ANSWER: X) Trichloroethane
+  - now: Researchers in California are understanding how a community of microorganisms derived from sediment from ANAS are cleaning up groundwater contaminations. Which of the following chemicals are these microorganisms breaking down, which is a pervasive groundwater pollutant often used by industries as cleansers? {W) Potassium Chloride; X) Trichloroethene; Y) Dichloromethane; Z) Bromochloromethane} ANSWER: X) Trichloroethene
+- 9841, ICSBT 2025
+  - was: Ryan is looking at a leaf cross-section under the microscope. He sees some elongated directly green cells under the waxy cuticle. What is the name for these cells? ANSWER: Palisade Mesophyll (also taken: palisade ~ palisade parenchyma ~ palisade layer)
+  - now: Ryan is looking at a leaf cross-section under the microscope. He sees some elongated green cells under the waxy cuticle. What is the name for these cells? ANSWER: Palisade Mesophyll (also taken: palisade ~ palisade parenchyma ~ palisade layer)
+- 70662, IGNIS 2022
+  - was: The graph of the function y = 2x^2 + y^2 + 4x − 5y − 5 is an example of what conic section? {W) Circle; X) Ellipse; Y) Parabola; Z) Hyperbola} ANSWER: X) Ellipse
+  - now: The graph of the equation y = 2x^2 + y^2 + 4x − 5y − 5 is an example of what conic section? {W) Circle; X) Ellipse; Y) Parabola; Z) Hyperbola} ANSWER: X) Ellipse
+- 55388, ISBL 2024
+  - was: At 1 atmosphere, what must the temperature be for the enthalpy of formation of molecular oxygen (O2) to be zero Joules? {W) 37 °C; X) 25 °C; Y) 0 °C; Z) 0 K} ANSWER: X) 25 °C
+  - now: Standard enthalpies of formation, such as the zero value for molecular oxygen (O2), are usually tabulated at 1 atmosphere and what temperature? {W) 37 °C; X) 25 °C; Y) 0 °C; Z) 0 K} ANSWER: X) 25 °C
+- 55826, Lexington HS 2020-21
+  - was: What type of MO orbital is formed between two d orbitals? ANSWER: Delta (also taken: delta orbital)
+  - now: What type of MO orbital can form between two d orbitals but not between two p orbitals? ANSWER: Delta (also taken: delta orbital)
+- 122999, MIT 2026
+  - was: Researchers in MIT’s Xtreme Transistor Group are investigating new fabrication methods to improve the energy efficiency of transistors, such as MOSFETs. Which of the following statements is true regarding MOSFETs? {W) In saturation mode, the depletion region experiences the pinch-off effect; X) MOSFETs are not commonly used in digital integrated circuits; Y) The current at the gate is often greater in magnitude than the current from source to drain; Z) Electrons always flow from source to drain} ANSWER: W) In saturation mode, the depletion region experiences the pinch-off effect
+  - now: Researchers in MIT’s Xtreme Transistor Group are investigating new fabrication methods to improve the energy efficiency of transistors, such as MOSFETs. Which of the following statements is true regarding MOSFETs? {W) In saturation mode, the channel experiences the pinch-off effect; X) MOSFETs are not commonly used in digital integrated circuits; Y) The current at the gate is often greater in magnitude than the current from source to drain; Z) Electrons always flow from source to drain} ANSWER: W) In saturation mode, the channel experiences the pinch-off effect
+- 18647, MOSFET 2
+  - was: Owen is burning a gas sample containing hydrogen and oxygen gas. If the reaction goes to completion and the sample initially contained 6 grams of hydrogen, then to the nearest gram, what was the initial mass of the oxygen gas in the container? ANSWER: 48
+  - now: Owen is burning a gas sample containing hydrogen and oxygen gas. If the reaction goes to completion with neither gas left over and the sample initially contained 6 grams of hydrogen, then to the nearest gram, what was the initial mass of the oxygen gas in the container? ANSWER: 48
+- 100727, Mira Loma Question Database
+  - was: How many chromosomes do human somatic cells have? ANSWER: 46 (also taken: forty-six ~ 23 pairs)
+  - now: How many chromosomes do human somatic cells have? ANSWER: 46 (also taken: forty-six ~ 23 pairs) (DO NOT ACCEPT: 23)
+- 101141, Mira Loma Question Database
+  - was: Identify the class of colloid that the following three examples belong to. Muddy Water Styrofoam Mayonnaise ANSWER: 1- Sol 2- foam 3- emulsion (ACCEPT: sol, foam, emulsion ~ sol foam emulsion)
+  - now: Identify the class of colloid that the following three examples belong to. Muddy Water Styrofoam Mayonnaise ANSWER: 1- Sol 2- foam 3- emulsion (ACCEPT: sol, foam, emulsion ~ sol foam emulsion) (DO NOT ACCEPT: sol, emulsion, foam ~ foam, sol, emulsion ~ foam, emulsion, sol ~ emulsion, sol, foam ~ emulsion, foam, sol)
+- 101614, Mira Loma Question Database
+  - was: What hormone, located on chromosome 7 in humans, is a 16 kDa protein hormone that plays a key role in regulating energy intake and energy expenditure? ANSWER: LEPTIN
+  - now: What hormone, encoded on chromosome 7 in humans, is a 16 kDa protein hormone that plays a key role in regulating energy intake and energy expenditure? ANSWER: LEPTIN
+- 102254, Mira Loma Question Database
+  - was: Which of the following amino acids are aromatic? {W) Proline; X) Tyrosine; Y) Histidine; Z) Asparagine} ANSWER: X) Tyrosine
+  - now: Which of the following amino acids are aromatic? {W) Proline; X) Tyrosine; Y) Lysine; Z) Asparagine} ANSWER: X) Tyrosine
+- 102756, Mira Loma Question Database
+  - was: Given two hypothetical nonmetals X and Y, answer the following two questions about the hypothetical polyatomic ion SX2Y^-2, where sulfur is the central atom and is single-bonded to one atom of X and one atom of Y, and double bonded to the other atom of X. I. What is the hybridization of sulfur?II. How many lone electron pairs do each atom of X and Y have? ANSWER: I: SP^3; II: SINGLE-BONDED X HAS 3, DOUBLE-BONDED X HAS 2, AND Y HAS 3
+  - now: Given two hypothetical group 16 nonmetals X and Y, answer the following two questions about the hypothetical polyatomic ion SX2Y^-2, where sulfur is the central atom and is single-bonded to one atom of X and one atom of Y, and double bonded to the other atom of X. I. What is the hybridization of sulfur?II. How many lone electron pairs do each atom of X and Y have? ANSWER: I: SP^3; II: SINGLE-BONDED X HAS 3, DOUBLE-BONDED X HAS 2, AND Y HAS 3
+- 103680, Mira Loma Question Database
+  - was: Which of the following would not be found in the vascular cylinder of a young root? {W) Endodermis; X) Pericycle; Y) Cortex; Z) Xylem} ANSWER: Y) Cortex
+  - now: Which of the following would not be found in the vascular cylinder of a young root? {W) Phloem; X) Pericycle; Y) Cortex; Z) Xylem} ANSWER: Y) Cortex
+- 104194, Mira Loma Question Database
+  - was: How many chromosomes does a normal human have? ANSWER: 46 (ACCEPT: 23 pairs)
+  - now: How many chromosomes does a normal human have? ANSWER: 46 (ACCEPT: 23 pairs) (DO NOT ACCEPT: 23)
+- 104257, Mira Loma Question Database
+  - was: How many chromosomes are found in human somatic cells? ANSWER: 46 (also taken: 23 pairs)
+  - now: How many chromosomes are found in human somatic cells? ANSWER: 46 (also taken: 23 pairs) (DO NOT ACCEPT: 23)
+- 106370, Mira Loma Question Database
+  - was: Which of the following scientists proposed that electrons orbit the nucleus in much the same way as the planets orbit the Sun? {W) Niels Bohr; X) Tycho Brahe; Y) Ernest Rutherford; Z) Robert Millikan} ANSWER: W) Niels Bohr
+  - now: Which of the following scientists proposed that electrons orbit the nucleus in much the same way as the planets orbit the Sun? {W) Niels Bohr; X) Tycho Brahe; Y) J. J. Thomson; Z) Robert Millikan} ANSWER: W) Niels Bohr
+- 106463, Mira Loma Question Database
+  - was: Arrange the following steps in order: RNA splicing, addition of 5' and 3' caps, transcription, translation. ANSWER: TRANSCRIPTION, ADDITION OF 5' AND 3' CAPS, RNA SPLICING, TRANSLATION
+  - now: Arrange the following steps in order: RNA splicing, addition of 5' cap and 3' tail, transcription, translation. ANSWER: TRANSCRIPTION, ADDITION OF 5' CAP AND 3' TAIL, RNA SPLICING, TRANSLATION (also taken: TRANSCRIPTION, ADDITION OF 5' AND 3' CAPS, RNA SPLICING, TRANSLATION)
+- 106636, Mira Loma Question Database
+  - was: What type of electric motor works without the need for a commutator, by rotating along a fixed axis parallel to the external magnetic field produced by a permanent magnet? {W) brushless DC; X) reluctance; Y) unipolar; Z) homopolar} ANSWER: Z) homopolar
+  - now: What type of electric motor works without the need for a commutator, by rotating along a fixed axis parallel to the external magnetic field produced by a permanent magnet? {W) brushless DC; X) reluctance; Y) stepper; Z) homopolar} ANSWER: Z) homopolar
+- 107608, Mira Loma Question Database
+  - was: A class of data in a histogram ranges from 0 to 10. In this case, the number 5 is known as the {W) class width; X) class mark; Y) class center; Z) class divider} ANSWER: X) class mark
+  - now: A class of data in a histogram ranges from 0 to 10. In this case, the number 5 is known as the {W) class width; X) class mark; Y) class limit; Z) class divider} ANSWER: X) class mark
+- 112729, Mira Loma Question Database
+  - was: 1 mL of concentrated HCl is added to I L of solution containing 1kg of dissolved sodium bicarbonate. Which of the following statements is TRUE regarding the solution? {W) the pH of the solution will decrease by a appreciable amount; X) the equilibrium for the bicarbonate ion will shift towards the products; Y) the amount of carbonate in the solution will increase; Z) the equilibrium constant for the bicarbonate ion will not change} ANSWER: Z) the equilibrium constant for the bicarbonate ion will not change
+  - now: 1 mL of concentrated HCl is added to 1 L of solution containing 1kg of dissolved sodium bicarbonate. Which of the following statements is TRUE regarding the solution? {W) the pH of the solution will decrease by a appreciable amount; X) the equilibrium for the bicarbonate ion will shift towards the products; Y) the amount of carbonate in the solution will increase; Z) the equilibrium constant for the bicarbonate ion will not change} ANSWER: Z) the equilibrium constant for the bicarbonate ion will not change
+- 113488, Mira Loma Question Database
+  - was: About how long is the San Andreas Fault System? {W) 1,200 km; X) 1,300 km; Y) 800 km; Z) 10 km} ANSWER: X) 1,300 km
+  - now: About how long is the San Andreas Fault System? {W) 2,600 km; X) 1,300 km; Y) 800 km; Z) 10 km} ANSWER: X) 1,300 km
+- 114209, Mira Loma Question Database
+  - was: Approximately, how many stars are in the milky way? {W) 2 million stars; X) 100 billion stars; Y) 150 million stars; Z) 200 billion stars} ANSWER: Z) 200 billion stars
+  - now: Approximately, how many stars are in the milky way? {W) 2 million stars; X) 10 billion stars; Y) 150 million stars; Z) 200 billion stars} ANSWER: Z) 200 billion stars
+- 114446, Mira Loma Question Database
+  - was: A ball with diameter of 1 meter is traveling 0.8c. A stationary observer looks at the ball. What is the diameter of the ball that he sees? ANSWER: 0.6 meters
+  - now: A ball with diameter of 1 meter is traveling 0.8c. A stationary observer looks at the ball. What is the diameter of the ball along its direction of motion that he measures? ANSWER: 0.6 meters
+- 114505, Mira Loma Question Database
+  - was: Which of the following terms best describes coffee? {W) homogeneous mixture; X) heterogeneous mixture; Y) compound; Z) homogeneous solution} ANSWER: W) homogeneous mixture
+  - now: Which of the following terms best describes coffee? {W) homogeneous mixture; X) heterogeneous mixture; Y) compound; Z) element} ANSWER: W) homogeneous mixture
+- 114906, Mira Loma Question Database
+  - was: A 25 kg object at free fall falls 125 m. Given that the force of gravity is -10 m/s^2, calculate the time the object has taken. ANSWER: 5 seconds
+  - now: A 25 kg object at free fall falls 125 m. Given that the acceleration due to gravity is -10 m/s^2, calculate the time the object has taken. ANSWER: 5 seconds
+- 114949, Mira Loma Question Database
+  - was: An object rolls off a 5-m tall table at 10 m/s. If the force of gravity is 10 m/s^2, at what distance from the base of the table does the object hit the ground? {W) 10; X) 22,4; Y) 39; Z) 41.2} ANSWER: W) 10
+  - now: An object rolls off a 5-m tall table at 10 m/s. If the acceleration due to gravity is 10 m/s^2, at what distance from the base of the table does the object hit the ground? {W) 10; X) 22.4; Y) 39; Z) 41.2} ANSWER: W) 10
+- 116627, Mira Loma Question Database
+  - was: In which of the following stages of meiosis does the nuclear envelope disperse and the microtubules form a spindle? {W) prophase I; X) prophase II; Y) metaphase I; Z) metaphase II} ANSWER: Y) metaphase I
+  - now: In which of the following stages of meiosis does the nuclear envelope first disperse and the microtubules form a spindle? {W) prophase I; X) prophase II; Y) metaphase I; Z) metaphase II} ANSWER: W) prophase I
+- 125253, Mira Loma Question Database
+  - was: The number of nucleons in a specific isotope is called: ANSWER: Mass number (also taken: nucleon number ~ atomic mass number)
+  - now: The number of nucleons in a specific isotope is called: ANSWER: Mass number (also taken: nucleon number ~ atomic mass number) (DO NOT ACCEPT: atomic mass)
+- 19833, NESB
+  - was: Rigel does not look as bright in the night sky as Sirius although it has greater {W) apparent magnitude.; X) parallax.; Y) absolute magnitude.; Z) black hole.} ANSWER: Y) absolute magnitude.
+  - now: Rigel does not look as bright in the night sky as Sirius although it has a brighter {W) apparent magnitude.; X) parallax.; Y) absolute magnitude.; Z) black hole.} ANSWER: Y) absolute magnitude.
+- 76401, NSB MS Regs
+  - was: What is the mass, in grams, of a bag of beans that weighs 90 newtons if the force of gravity is assumed to be 10 meters per second squared? ANSWER: 9,000
+  - now: What is the mass, in grams, of a bag of beans that weighs 90 newtons if the acceleration due to gravity is assumed to be 10 meters per second squared? ANSWER: 9,000
+- 78090, NSB MS Regs
+  - was: Which of the following countries is most likely to experience droughts during an El Niño event? {W) Peru; X) India; Y) Kenya; Z) South Africa} ANSWER: Z) South Africa
+  - now: Which of the following countries is most likely to experience droughts during an El Niño event? {W) Peru; X) Ecuador; Y) Kenya; Z) South Africa} ANSWER: Z) South Africa
+- 83006, NSB MS Regs
+  - was: A geneticist has stained the chromosomes of a normal adult human cell to create a karyotype. How many autosomal chromosomes does she see? ANSWER: 44 (also taken: 22 pairs)
+  - now: A geneticist has stained the chromosomes of a normal adult human cell to create a karyotype. How many autosomal chromosomes does she see? ANSWER: 44 (also taken: 22 pairs) (DO NOT ACCEPT: 22)
+- 57351, NSB Regs
+  - was: Which of the following elements is a main component of fuels because its oxidation releases a large amount of thermal energy? {W) Sulfur; X) Nitrogen; Y) Carbon; Z) Hydrogen} ANSWER: Y) Carbon
+  - now: Which of the following elements is a main component of fuels because its oxidation releases a large amount of thermal energy? {W) Sulfur; X) Nitrogen; Y) Carbon; Z) Helium} ANSWER: Y) Carbon
+- 63650, NSB Regs
+  - was: p53 is a protein associated with which of the following processes? {W) Cell cycle; X) Transcription; Y) Electron transport chain; Z) Heme synthesis} ANSWER: W) Cell cycle
+  - now: p53 is a protein associated with which of the following processes? {W) Cell cycle; X) Photosynthesis; Y) Electron transport chain; Z) Heme synthesis} ANSWER: W) Cell cycle
+- 65727, NSB Regs
+  - was: How many different human aminoacyl-tRNA synthetases are there to charge the 45 different tRNA molecules? ANSWER: TWENTY (also taken: 20 db ~ 20 decibels)
+  - now: How many different human aminoacyl-tRNA synthetases are there to charge the 45 different tRNA molecules? ANSWER: TWENTY (also taken: 20)
+- 65941, NSB Regs
+  - was: To the nearest gram per mole, what is the molar mass of bauxite? ANSWER: 138
+  - now: To the nearest gram per mole, what is the molar mass of bauxite, taking its formula as Al2O3*2H2O? ANSWER: 138
+- 22123, NSBA2
+  - was: Which of the following elements would never be present in the spectrum of a type 1a supernova? {W) Hydrogen; X) Helium; Y) Oxygen; Z) Silicon} ANSWER: W) Hydrogen
+  - now: Which of the following elements would never be present in the spectrum of a type 1a supernova? {W) Hydrogen; X) Iron; Y) Oxygen; Z) Silicon} ANSWER: W) Hydrogen
+- 87868, National Chemistry Bowl Fall 2026
+  - was: Which of the following acids has a different proticity than the rest? {W) Pyrophosphoric Acid; X) Citric Acid; Y) Phosphoric Acid; Z) Boric Acid} ANSWER: W) Pyrophosphoric Acid
+  - now: Which of the following acids has a different proticity than the rest? {W) Pyrophosphoric Acid; X) Citric Acid; Y) Phosphoric Acid; Z) Arsenic Acid} ANSWER: W) Pyrophosphoric Acid
+- 117760, National Ocean Sciences Bowl
+  - was: In the Arctic, what are two seasonal physical processes that alter the salinity of seawater without significantly affecting ion ratios? ANSWER: Freezing and thawing (ACCEPT: water mass advection and turbulent mixing between water masses of different salinities) (also taken: FROST WEDGING ~ ICE WEDGING ~ freeze-thaw ~ freeze thaw)
+  - now: In the Arctic, what are two seasonal physical processes that alter the salinity of seawater without significantly affecting ion ratios? ANSWER: Freezing and thawing (ACCEPT: water mass advection and turbulent mixing between water masses of different salinities) (also taken: freeze-thaw ~ freeze thaw)
+- 24686, Random Stuff
+  - was: A sled has a mass of 5 kg. Someone pulls the sled at a constant 20 m/s for 5 seconds. How much work has the person done on the sled over these 5 seconds? {W) 500; X) 100; Y) 25; Z) 0} ANSWER: Z) 0
+  - now: A sled on frictionless level ground has a mass of 5 kg. Someone pulls the sled at a constant 20 m/s for 5 seconds. How much work has the person done on the sled over these 5 seconds? {W) 500; X) 100; Y) 25; Z) 0} ANSWER: Z) 0
+- 45406, TJSBT 2025
+  - was: Which of the following is true regarding the differences between sleet and freezing rain? {W) Sleet tends to crystallize into a spherical shape, while freezing rain remains an amorphous liquid during precipitation; X) Sleet tends to fall at an occluded front, while freezing rain tends to fall at the head of a cold front; Y) Sleet is partially melted snow that refreezes before reaching the ground, while freezing rain is partially melted snow that refreezes upon touching the ground; Z) Sleet is partially melted hail, while freezing rain is partially frozen rain} ANSWER: Y) Sleet is partially melted snow that refreezes before reaching the ground, while freezing rain is partially melted snow that refreezes upon touching the ground
+  - now: Which of the following is true regarding the differences between sleet and freezing rain? {W) Sleet tends to crystallize into a spherical shape, while freezing rain remains an amorphous liquid during precipitation; X) Sleet tends to fall at an occluded front, while freezing rain tends to fall at the head of a cold front; Y) Sleet is partially melted snow that refreezes before reaching the ground, while freezing rain is completely melted snow that freezes upon touching the ground; Z) Sleet is partially melted hail, while freezing rain is partially frozen rain} ANSWER: Y) Sleet is partially melted snow that refreezes before reaching the ground, while freezing rain is completely melted snow that freezes upon touching the ground
+- 45631, TJSBT 2025
+  - was: Students at Thomas Jefferson’s Chemistry and Nanotechnology lab are studying lithium-ion batteries. Which of the following acts as a cathode for lithium-ion batteries? {W) Graphite; X) Lithium cobalt oxide; Y) Lithium aluminum hydride; Z) Lithium manganese silicate} ANSWER: X) Lithium cobalt oxide
+  - now: Students at Thomas Jefferson’s Chemistry and Nanotechnology lab are studying lithium-ion batteries. Which of the following is commonly used as the cathode in commercial lithium-ion batteries? {W) Graphite; X) Lithium cobalt oxide; Y) Lithium aluminum hydride; Z) Lithium manganese silicate} ANSWER: X) Lithium cobalt oxide
+- 118608, scibowl.com Submissions
+  - was: A given DNA strand, read from 5’ end to 3’ end, is AGTCGGTCA. What does the mRNA strand read, from 5’ to 3’? ANSWER: UGACCGACU
+  - now: A given template DNA strand, read from 5’ end to 3’ end, is AGTCGGTCA. What does the mRNA strand read, from 5’ to 3’? ANSWER: UGACCGACU
+- 118793, scibowl.com Submissions
+  - was: Algal blooms of dinoflagellates are often called red tides because of which of the following types of pigments? {W) chlorophylls; X) xanthophylls; Y) carotenoids; Z) rhodophylls} ANSWER: X) xanthophylls
+  - now: Algal blooms of dinoflagellates are often called red tides because of which of the following types of pigments? {W) chlorophylls; X) xanthophylls; Y) anthocyanins; Z) rhodophylls} ANSWER: X) xanthophylls
+- 118976, scibowl.com Submissions
+  - was: What type of plankton are Oithona? {W) Small Crustaceans; X) Euphausiids; Y) Foraminifera; Z) Copepods} ANSWER: Z) Copepods
+  - now: What type of plankton are Oithona? {W) Dinoflagellates; X) Euphausiids; Y) Foraminifera; Z) Copepods} ANSWER: Z) Copepods
+- 119170, scibowl.com Submissions
+  - was: The amount of energy in joules needed to change the state of a substance between liquid and solid is called the {W) heat of fusion; X) heat of vaporization; Y) heat of solidification; Z) heat of melting} ANSWER: W) heat of fusion
+  - now: The amount of energy in joules needed to change the state of a substance between liquid and solid is called the {W) heat of fusion; X) heat of vaporization; Y) heat of sublimation; Z) heat of combustion} ANSWER: W) heat of fusion
+- 119205, scibowl.com Submissions
+  - was: Which of the following is not soluble in water? {W) SrCl2; X) Ag2SO4; Y) BaI2; Z) CaF2} ANSWER: Z) CaF2
+  - now: Which of the following is not soluble in water? {W) SrCl2; X) AgNO3; Y) BaI2; Z) CaF2} ANSWER: Z) CaF2
+- 119383, scibowl.com Submissions
+  - was: Water has a very high heat capacity. Give the approximate heat capacities for ice and liquid water to the nearest joule per gram? ANSWER: 2, 4 (also taken: in that order ~ 2 J/g K, 4 J/g K)
+  - now: Water has a very high heat capacity. Give the approximate heat capacities for ice and liquid water to the nearest joule per gram per degree Celsius? ANSWER: 2, 4 (also taken: in that order ~ 2 J/g K, 4 J/g K)
+- 119486, scibowl.com Submissions
+  - was: Which of these ions is always soluble in water? {W) hypochlorite; X) chlorate; Y) nitrate; Z) carbonate} ANSWER: Y) nitrate
+  - now: Which of these ions is always soluble in water? {W) hypochlorite; X) phosphate; Y) nitrate; Z) carbonate} ANSWER: Y) nitrate
+- 120141, scibowl.com Submissions
+  - was: The roots of a quadratic has one root 2008 + 2i. Find the other root. ANSWER: 2008 – 2i
+  - now: The roots of a quadratic with real coefficients has one root 2008 + 2i. Find the other root. ANSWER: 2008 – 2i
+- 121707, scibowl.com Submissions
+  - was: The coldest and densest masses of water originate: {W) at the bottom of the arctic ocean; X) at the north pole; Y) at the south pole; Z) at the bottom of the southern Atlantic ocean} ANSWER: Y) at the south pole
+  - now: The coldest and densest masses of water originate: {W) at the bottom of the arctic ocean; X) at the north pole; Y) near Antarctica; Z) at the bottom of the southern Atlantic ocean} ANSWER: Y) near Antarctica
+- 122141, scibowl.com Submissions
+  - was: Photosynthetic organisms can also be called {W) a cyanotroph; X) a cyanoautotroph; Y) a phototroph; Z) a photoautotroph} ANSWER: Z) a photoautotroph
+  - now: Photosynthetic organisms can also be called {W) a cyanotroph; X) a cyanoautotroph; Y) a chemotroph; Z) a photoautotroph} ANSWER: Z) a photoautotroph
