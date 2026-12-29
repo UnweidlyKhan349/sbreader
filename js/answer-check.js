@@ -5068,9 +5068,10 @@
     const equal = t.match(/^(\d[a-z])\s*=\s*(-?[\d.,/]+)$/i);
     if (equal && new RegExp(`(?:^|[^\\w])${equal[1]}\\s*=`, 'i').test(q)) add(equal[2]);
     // the items by name run together, "glycolysis pyruvate oxidation krebs
-    // cycle", "population 1 population 2"
-    const told = [...q.matchAll(/(?:^|[\s,;:?(])[1-9][).:]\s*([^;,?]+?)(?=\s*(?:[;,.?]|\band\b|\s[1-9][).:]|$))/g)].map((m) => normalize(m[1])).filter((x) => x.length > 3);
-    if (told.length > 2 && new Set(told).size === told.length && !/[,;/<>]|\band\b/i.test(t)) {
+    // cycle", "population 1 population 2" (every name long enough to be told
+    // apart, or the numbers wouldn't be the question's)
+    const told = [...q.matchAll(/(?:^|[\s,;:?(])[1-9][).:]\s*([^;,?]+?)(?=\s*(?:[;,.?]|\band\b|\s[1-9][).:]|$))/g)].map((m) => normalize(m[1]));
+    if (told.length > 2 && told.every((x) => x.length > 3) && new Set(told).size === told.length && !/[,;/<>]|\band\b/i.test(t)) {
       const find = told.map((x, i) => [x, i]).sort((a, b) => b[0].length - a[0].length), got = [];
       let left = normalize(t);
       while (left) {

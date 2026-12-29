@@ -1501,6 +1501,8 @@ test('answers the players clicked "I was right" on, that two readers were sure o
   // the items by name, run together
   const order = { question: 'Order the following stages of cellular respiration: 1) Pyruvate oxidation; 2) Glycolysis; 3) Krebs cycle.' };
   right('2, 1, 3', 'glycolysis pyruvate oxidation krebs cycle', order); wrong('2, 1, 3', 'pyruvate oxidation glycolysis krebs cycle', order); wrong('2, 1, 3', 'glycolysis pyruvate oxidation', order);
+  const carbenes = { question: 'Identify all of the following four carbenes that have unpaired electrons: 1) CCl2 2) CH2 3) C(CH3)2 4) C(OH)2.' };
+  wrong('2 AND 3', 'C(CH3)2 C(OH)2', carbenes);
   right('X-RAYS; BETA RAYS; ALPHA RAYS', 'xrays, beta rays, alpha rays');
   const life = { question: 'Put these in order for a star like the Sun: white dwarf; red giant; main sequence star?' };
   right('MAIN SEQUENCE; RED GIANT; WHITE DWARF', 'main sequence star, red giant, white dwarf', life); wrong('MAIN SEQUENCE; RED GIANT; WHITE DWARF', 'red giant, main sequence star, white dwarf', life);
