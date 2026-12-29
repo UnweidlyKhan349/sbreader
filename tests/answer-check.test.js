@@ -1531,3 +1531,12 @@ test('one part of an answer in labelled parts is not the answer', () => {
   for (const typed of ['2, 1, 3', '2 1 3', 'equilibrium line']) assert.ok(!isCorrect('1) Equilibrium line; 2) 2, 1, 3', typed, { question }), typed);
   for (const typed of ['equilibrium line; 2, 1, 3', '1) equilibrium line 2) 2, 1, 3', 'equilibrium line, 2 1 3']) assert.ok(isCorrect('1) Equilibrium line; 2) 2, 1, 3', typed, { question }), typed);
 });
+
+test('a typo with a space, a possessive or more words is Close, and another term is not', () => {
+  const grade = (key, typed) => { const r = checkAnswer(sa(key), typed); return r.correct ? 'right' : r.close ? 'close' : 'wrong'; };
+  for (const [key, typed] of [['ACTIVATION ENERGY', 'activationnergy'], ['GALLBLADDER', 'gall bladdrr'], ["Olber's paradox", 'Owlbers paradox'], ['GAUSS’S LAW', 'guass law'],
+    ['GAUSS’S LAW', 'guasss law for electricity'], ['MAGNESIUM', 'magneisum metal'], ['TETRAMETHYLSILANE', 'tetrammethylsilane'], ['INCREASE', 'increse']]) assert.equal(grade(key, typed), 'close', `${typed} for ${key}`);
+  for (const [key, typed] of [['NONCOMPETITIVE INHIBITION', 'uncompetitive inhibition'], ['INCREASE', 'decrease'], ['IT WILL INCREASE', 'it will decrease'], ['NORTHEAST', 'southeast'], ['PHOTON', 'phonon'],
+    ['MOLALITY', 'molarity'], ['LACTASE', 'lactose'], ['VITAMIN KA', 'vitamin'], ['REFRACTION', 'reflection of light'], ['CARBON', 'Rachel Carson'], ['II, III, IV', 'I, II, III, and IV']]) assert.equal(grade(key, typed), 'wrong', `${typed} for ${key}`);
+  for (const [key, typed] of [['GAUSS’S LAW', 'gauss law'], ['NONCOMPETITIVE INHIBITION', 'non-competitive inhibition']]) assert.equal(grade(key, typed), 'right', `${typed} for ${key}`);
+});
