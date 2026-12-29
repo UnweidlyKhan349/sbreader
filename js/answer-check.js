@@ -1248,6 +1248,26 @@
     return normalize(s).split(' ').filter((w, i, all) => w && (!STOPWORDS.has(w)
       || (w === 'A' && (/\d$/.test(all[i - 1] || '') || (i > 0 && i === all.length - 1)))));
   }
+  // The whole key with one slip in a word of it, and more said around it:
+  // "guasss law for electricity" for GAUSS'S LAW (since December 29, 2026; a
+  // key spelled right with more around it was Close already).
+  function typedContainsMisspeltKey(typed, key) {
+    if (signConflict(typed, key) || isMathAnswer(typed) || isMathAnswer(key)) return false;
+    const t = tokenize(typed), k = tokenize(key);
+    // (nor with a number or a list of numerals, and a short word alone is too
+    // easily another: "Rachel Carson" for CARBON)
+    if (!k.length || t.length <= k.length || k.join('').length < 7 || !k.some((w) => w.length >= 5) || k.some((w) => /[^A-Z'-]/.test(w)) || t.some((w) => /\d/.test(w))) return false;
+    for (let i = 0; i + k.length <= t.length; i++) {
+      let slips = 0;
+      if (k.every((w, j) => {
+        if (sameWord(t[i + j], w)) return true;
+        const d = w.length >= 5 ? slipsBetween(t[i + j], w) : Infinity;
+        slips += d;
+        return d === 1;
+      }) && slips <= 1) return true;
+    }
+    return false;
+  }
   // Small words are left alone (a 1-2 letter difference between short words
   // can flip to a totally different, wrong word - e.g. "RNA" vs "DNA" - so
   // no tolerance there); tolerance grows slowly with word length. A
@@ -1290,6 +1310,20 @@
     ['PRO', 'EU'], ['AFF', 'EFF'], ['MONO', 'DI'], ['DI', 'TRI'], ['MONO', 'TRI'],
     ['TRI', 'TETRA'], ['ANE', 'ENE'], ['ANE', 'YNE'], ['ENE', 'YNE'],
     ['ATE', 'ITE'], ['IDE', 'ATE'], ['IDE', 'ITE'], ['OUS', 'IC'],
+    // (since December 29, 2026: "decrease" for INCREASE and "uncompetitive"
+    // for NONCOMPETITIVE were Close)
+    ['INCREAS', 'DECREAS'], ['NONCOMPET', 'UNCOMPET'], ['NORTH', 'SOUTH'], ['EAST', 'WEST'], ['ONSHORE', 'OFFSHORE'],
+    ['INFLATION', 'DEFLATION'], ['HEIGHT', 'WEIGHT'], ['ENCRYPT', 'DECRYPT'], ['ASSOCIAT', 'DISSOCIAT'], ['ACTIVE', 'REACTIVE'],
+    ['ABSOR', 'ADSOR'], ['REFLECT', 'REFRACT'], ['MOLAL', 'MOLAR'], ['ANABOL', 'CATABOL'], ['ANABATIC', 'KATABATIC'], ['BLAST', 'CLAST'],
+    ['GENOTYP', 'PHENOTYP'], ['CHEMO', 'PHOTO'], ['EFFUSION', 'DIFFUSION'], ['INCLINATION', 'DECLINATION'], ['ELASTIC', 'PLASTIC'],
+    ['INDUCT', 'CONDUCT'], ['DIAMAGNET', 'PARAMAGNET'], ['FERRO', 'FERRI'], ['SECANT', 'COSECANT'], ['TANGENT', 'COTANGENT'], ['INJECTIVE', 'BIJECTIVE'],
+    ['PHOTON', 'PHONON'], ['NEUTRON', 'NEURON'], ['NEUTRON', 'NEUTRINO'], ['BAROMETER', 'MANOMETER'],
+    ['LACTOSE', 'GALACTOSE'], ['ASE', 'OSE'], ['METHAN', 'ETHAN'], ['METHYL', 'ETHYL'], ['ANAL', 'ANOL'], ['ANAL', 'ANONE'], ['ANOL', 'ANONE'],
+    ['ANE', 'ANOL'], ['ANE', 'ANAL'], ['ANE', 'ANONE'], ['CHLORIDE', 'CHLORINE'], ['FLUORIDE', 'FLUORINE'], ['BROMIDE', 'BROMINE'], ['IODIDE', 'IODINE'],
+    ['PHENOL', 'PHENYL'], ['AMMONIA', 'AMMONIUM'], ['CARBONATE', 'BICARBONATE'], ['CYSTINE', 'CYSTEINE'], ['THYMINE', 'THIAMINE'], ['ADENINE', 'ADENOSINE'], ['GUANINE', 'GUANOSINE'],
+    ['PYRIDINE', 'PYRIMIDINE'], ['TYROSINE', 'THYROXINE'], ['EPINEPHRINE', 'NOREPINEPHRINE'], ['RIBOSOM', 'RIBOZYM'], ['LYSOSOM', 'LYSOZYM'], ['NUCLEUS', 'NUCLEOLUS'],
+    ['DIENCEPHAL', 'TELENCEPHAL'], ['DIENCEPHAL', 'MESENCEPHAL'], ['TELENCEPHAL', 'MESENCEPHAL'], ['OMASUM', 'ABOMASUM'], ['CHLOROPLAST', 'CHROMOPLAST'],
+    ['MIOCENE', 'PLIOCENE'], ['PALEOCENE', 'PALEOGENE'], ['CENOZOIC', 'MESOZOIC'], ['GRANITE', 'GRAPHITE'], ['GRAPHENE', 'GRAPHITE'], ['YTTRIUM', 'YTTERBIUM'],
   ];
   // Prefixes that negate the word they're on: AEROBIC/ANAEROBIC, BIOTIC/ABIOTIC.
   const NEGATING_PREFIXES = ['A', 'AN', 'UN', 'NON', 'IN', 'IM', 'IR', 'IL', 'DIS', 'DE', 'ANTI'];
@@ -1300,6 +1334,8 @@
     return false;
   }
   function contrastingWords(a, b) {
+    // (a doubled M is a slip: "tetrammethyl" isn't tetraethyl)
+    if (/MM(?:ETHYL|ETHAN)/.test(a) || /MM(?:ETHYL|ETHAN)/.test(b)) return false;
     for (const [x, y] of CONTRAST_SWAPS) {
       if (swapsTo(a, b, x, y) || swapsTo(a, b, y, x)) return true;
     }
@@ -1386,6 +1422,33 @@
     const cut = (from, rest) => !rest.length || rest.some((p, i) => (!respective || !i) && isPart(from, p) && cut(from + p.length, rest.filter((_, j) => j !== i)));
     return !cut(0, parts);
   }
+  // The slips between a typed word and a key's, or Infinity when there are more
+  // than its length allows, a digit is in it or it is another term. A
+  // possessive is measured without its ending too ("guass" for GAUSS'S, which
+  // was three slips until December 29, 2026).
+  function slipsBetween(w, k) {
+    if (/\d/.test(w + k) || contrastingWords(w, k)) return Infinity;
+    const forms = (x) => (x.includes("'") ? [x, x.replace(/'/g, ''), spellingKey(x)] : [x]);
+    let best = Infinity;
+    for (const x of forms(w)) {
+      for (const y of forms(k)) {
+        const tol = typoTolerance(Math.max(x.length, y.length));
+        if (!tol || contrastingWords(x, y)) continue;
+        const d = levenshtein(x, y);
+        if (d <= tol && d < best) best = d;
+      }
+    }
+    return best;
+  }
+  // One slip and a space too many or too few: "activationnergy" for ACTIVATION
+  // ENERGY, "gall bladdrr" for GALLBLADDER (since December 29, 2026). Never
+  // with a one-letter word, which would be the slip ("vitamin" for VITAMIN A).
+  function slipAcrossSpace(wa, wb) {
+    if (Math.abs(wa.length - wb.length) !== 1) return false;
+    const x = wa.join('').replace(/'/g, ''), y = wb.join('').replace(/'/g, '');
+    return Math.min(x.length, y.length) >= 8 && ![...wa, ...wb].some((w) => w.length < 2 || /[^A-Z'-]/.test(w))
+      && !contrastingWords(x, y) && levenshtein(x, y) === 1;
+  }
   // Pairs up each word in `a` with a not-yet-used word in `b`, in any order.
   // Returns 'exact' when every word matches exactly (only the order, stop
   // words, singular/plural or the spelling variants of sameWord differ),
@@ -1396,7 +1459,8 @@
     if (signConflict(a, b)) return null;
     const wa = tokenize(a);
     const wb = tokenize(b);
-    if (!wa.length || wa.length !== wb.length) return null;
+    if (!wa.length || !wb.length) return null;
+    if (wa.length !== wb.length) return !isMathAnswer(a) && !isMathAnswer(b) && slipAcrossSpace(wa, wb) ? 'typo' : null;
     // In math, order is meaning ("x^-2 √y" isn't "y^-2 √x"), and the
     // symbols are gone from these words, so a math answer is only matched
     // in another order when the expressions or inequalities are shown to be
@@ -1414,11 +1478,9 @@
         // Beside other words, a lone I or V is a numeral too ("PROPHASE I"
         // reads "PROPHASE 1" once the name is known, which "prohase I" isn't)
         if (wa.length > 1 && ((ROMAN_VALUE[w] && String(ROMAN_VALUE[w]) === wb[j]) || (ROMAN_VALUE[wb[j]] && String(ROMAN_VALUE[wb[j]]) === w))) { bestIdx = j; bestDist = 0; break; }
-        const tol = typoTolerance(Math.max(w.length, wb[j].length));
         // (a digit changed is a different number, never a typo: "24501" for 24500)
-        if (!tol || contrastingWords(w, wb[j]) || /\d/.test(w + wb[j])) continue;
-        const d = levenshtein(w, wb[j]);
-        if (d <= tol && d < bestDist) { bestDist = d; bestIdx = j; }
+        const d = slipsBetween(w, wb[j]);
+        if (d < bestDist) { bestDist = d; bestIdx = j; }
       }
       if (bestIdx === -1) return null;
       if (bestDist > 0) typo = true;
@@ -2750,7 +2812,7 @@
     }
 
     // ---- Typed answer contains the whole key plus more: close ----
-    if (!close && keys.some((key) => typedContainsKey(raw, key))) close = true;
+    if (!close && keys.some((key) => typedContainsKey(raw, key) || typedContainsMisspeltKey(raw, key))) close = true;
 
     if (close) return { correct: false, matched: null, rejected: false, close: true };
     return { correct: false, matched: null, rejected: false };
