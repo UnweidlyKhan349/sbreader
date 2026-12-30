@@ -60,7 +60,7 @@
 {"i":96215,"s":"chem","f":"MC","qt":"tossup","n":109,"q":"Which one of the following has the greatest tendency to lose an electron?","c":{"W":"Zn","X":"Cl^-","Y":"Br2","Z":"a mixture of PbSO4 and H2O"},"a":{"t":"Zn","l":"W"},"x":"Also asked in NSB Nationals 2005, where it is played (question 89317)"}
 ]},
 {"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/tossup/5041","q":[
-{"i":96221,"s":"chem","f":"MC","qt":"tossup","n":145,"q":"Polystyrene is produced by which of the following reactions:","c":{"W":"free radical vinyl polymerization from the monomer styrene","X":"metalocene catalysis polymerization","Y":"graft copolymerization","Z":"butadiene polymerization"},"a":{"t":"free radical vinyl polymerization from the monomer styrene","l":"W"},"x":"Also asked in NSB Regionals 2002 Set B, where it is played (question 88702)"}
+{"i":96221,"s":"chem","f":"MC","qt":"tossup","n":145,"q":"Polystyrene is produced by which of the following reactions:","c":{"W":"free radical vinyl polymerization from the monomer styrene","X":"metallocene catalysis polymerization","Y":"graft copolymerization","Z":"butadiene polymerization"},"a":{"t":"free radical vinyl polymerization from the monomer styrene","l":"W"},"x":"Also asked in NSB Regionals 2002 Set B, where it is played (question 88702)"}
 ]},
 {"rl": "Stuy Chemistry", "r": null, "u": "https://scibowldb.com/bonus/5041","q":[
 {"i":96222,"s":"chem","f":"SA","qt":"bonus","n":146,"q":"What general term describes a substance whose electrons are all spin-paired and that are weakly repelled by magnetic fields?","a":{"t":"DIAMAGNETIC"},"x":"Also asked in NSB Regionals 2002 Set B, where it is played (question 88571)"}

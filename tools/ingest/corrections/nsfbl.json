@@ -216,7 +216,7 @@
 {"i":41841,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41842,"m":21,"set":{"a.t":"46"}},
 {"i":41843,"m":22,"set":{"s":"bio","a.ax":["disulfide linkage"]}},
-{"i":41844,"m":23,"set":{"s":"bio"}},
+{"i":41844,"m":23,"set":{"s":"bio","q":"Scientists at Pacific Northwest National Lab are using Transmission Electron Microscopy, or TEM, to gain a greater understanding of cellular machinery. Identify all of the following statements that are true regarding TEM: I. TEM Samples must be cut into a very thin slice II. TEM Resolution is comparable to that of the best optical telescope III. TEM operates on the principle of quantum tunneling"}},
 {"i":41845,"m":24,"set":{"a.ax":["pi stacking","pi-pi interaction"]}},
 {"i":41846,"m":25},
 {"i":41847,"m":26,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

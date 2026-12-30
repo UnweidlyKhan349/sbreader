@@ -106,7 +106,7 @@
 "97706":{"q":"On a frictionless 2D surface, a block of mass M moving at speed v collides elastically with another block of the same mass M that is initially at rest. After the collision, the first block moves at an angle θ to its initial direction and has a speed v/2. The second block’s speed after the collision is which of the following?","c":{"W":"SQRT(3) v/4","X":"v/4","Y":"SQRT(3) v/2","Z":"v/2"},"al":"Y"},
 "97710":{"q":"Let A be a normal distributed random variable with mean 1 and variance 4, and B be normally distributed random variable with mean 2 and variance 9. Which of the following statements is FALSE concerning A + B?","al":"Y"},
 "97711":{"c":{"W":"y’’ + 2y = sin(x)","X":"y’’ + 2y’ + 2y = 0","Y":"y’’ + 2y’ + 2y = sin(x)","Z":"y’’ + 2y’ + 2y = step function of x"},"al":"W"},
-"97714":{"c":{"W":"Pyridoxal 5’-phosphate","X":"S-adenosylmethionine","Y":"Tetrahydrofolate","Z":"Cyanocobalmin"},"al":"W"},
+"97714":{"c":{"W":"Pyridoxal 5’-phosphate","X":"S-adenosylmethionine","Y":"Tetrahydrofolate","Z":"Cyanocobalamin"},"al":"W"},
 "97716":{"al":"Frasch Process"},
 "97718":{"al":"X"},
 "97720":{"al":"Y"},

@@ -455,7 +455,7 @@
 {"i":14273,"m":6,"set":{"a.ac":["P680+"],"a.ax":["P680 chlorophyll"]}},
 {"i":14274,"m":7},
 {"i":14275,"m":8,"set":{"s":"bio","q":"Researchers in the Littleton group at MIT are studying the synapses between neurons of Drosophila flies. Which of the following best describes how a chemical synapse operates?","c.X":"Calcium ions are released from the presynaptic dendrite and bind to the postsynaptic axon","c.Y":"Neurotransmitter is released from the presynaptic axon and binds to the postsynaptic dendrite","c.Z":"Calcium ions are released from the presynaptic axon and bind to the postsynaptic dendrite","a.t":"Neurotransmitter is released from the presynaptic axon and binds to the postsynaptic dendrite"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":14276,"m":9,"set":{"s":"bio","q":"Researchers in the Littleton group at MIT specifically study the effects of mutations on neurons in Drosophila. By name or number, identify all of the following three mutations that would cause a gluatamatergic neuron to lose the ability to engage in long-term potentiation, but not excitatory transmission. 1) Loss-of-function mutation in AMPA receptor 2) Constitutive binding of Mg^(2+) to NMDA receptor 3) Loss of function mutation in the glutamate release pathway"}},
+{"i":14276,"m":9,"set":{"s":"bio","q":"Researchers in the Littleton group at MIT specifically study the effects of mutations on neurons in Drosophila. By name or number, identify all of the following three mutations that would cause a glutamatergic neuron to lose the ability to engage in long-term potentiation, but not excitatory transmission. 1) Loss-of-function mutation in AMPA receptor 2) Constitutive binding of Mg^(2+) to NMDA receptor 3) Loss of function mutation in the glutamate release pathway"}},
 {"i":14277,"m":10},
 {"i":14278,"m":12,"set":{"c.X":"Polygynous","c.Y":"Polyandrous"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14279,"m":13,"set":{"a.ax":["JGA","juxtaglomerular complex"]}},
@@ -611,7 +611,7 @@
 {"i":70541,"m":39}],
 [
 {"i":70542,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":70543,"m":26,"set":{"s":"ess","q":"Researchers at MIT are involved in the Mars Oxygen In- Situ Resource Utilization Experiment, or MOXIE, aboard the Perseverance Rover, which explores the feasbility of generating oxygen from the Martian atmosphere. What gas is the most common component of Mars’s atmosphere?","a.ax":["atmospheric carbon dioxide"]}}],
+{"i":70543,"m":26,"set":{"s":"ess","q":"Researchers at MIT are involved in the Mars Oxygen In- Situ Resource Utilization Experiment, or MOXIE, aboard the Perseverance Rover, which explores the feasibility of generating oxygen from the Martian atmosphere. What gas is the most common component of Mars’s atmosphere?","a.ax":["atmospheric carbon dioxide"]}}],
 [
 {"i":70548,"m":3,"set":{"q":"Given that ammonia has a Kb of 2 × 10^-5, when equal volumes of an 0.4 molar ammonia solution and 0.4 molar HCl solution are reacted, to one significant figure, what is the pH of the resulting solution?","a.ax":["5.0"]}},
 {"i":70549,"m":26},

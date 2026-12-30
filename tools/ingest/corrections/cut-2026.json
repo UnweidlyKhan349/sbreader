@@ -478,7 +478,7 @@
 {"i":38131,"m":32,"set":{"a.ax":["120 degrees"]}},
 {"i":38132,"m":33},
 {"i":38133,"m":34,"set":{"s":"bio","q":"Scientists at the National Institute of Allergy and Infectious Diseases are examining how respiratory viruses spread by measuring the stability of viral particles in aerosols. These particles carry what class of macromolecules that encodes genetic information?"}},
-{"i":38134,"m":35,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":38134,"m":35,"set":{"s":"phys","q":"Scientists at Oak Ridge National Lab are attempting to use stellarators to confine plasma for nuclear fusion. Stellarators confine plasma in which of the following shapes?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":38135,"m":36,"set":{"q":"Peter and Gwen want to know whether their child will have a certain condition caused by a strictly maternally inherited mitochondrial DNA variant that is absent from Gwen, with no new mutations. If Peter’s mother and grandmother have the condition and Gwen does not have the condition, which of the following is the percent probability that Peter and Gwen’s child will have the condition?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":38136,"m":37},
 {"i":38137,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

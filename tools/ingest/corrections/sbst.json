@@ -181,7 +181,7 @@
 {"i":26812,"m":44,"set":{"q":"Parathyroid hormone increases the production of activated vitamin D through the activation of which enzyme in the kidney?","a.ax":["1-alpha-hydroxylase","1 alpha hydroxylase","25-hydroxyvitamin D 1-alpha-hydroxylase"]}}],
 [
 {"i":26814,"m":0},
-{"i":26815,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":26815,"m":1,"set":{"c.Z":"Amontons’ principle"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26816,"m":2,"set":{"a.ax":["haploid gametophyte"]}},
 {"i":26817,"m":3},
 {"i":26818,"m":4,"set":{"a.t":"3,1,2"}},

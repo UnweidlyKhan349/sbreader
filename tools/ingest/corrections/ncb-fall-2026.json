@@ -61,7 +61,7 @@
 {"i":87824,"m":6},
 {"i":87825,"m":7},
 {"i":87826,"m":8,"set":{"q":"What name is given the amount of energy necessary to remove an electron from a gas phase atom?","a.ax":["ionization potential","first ionization energy","IE"]}},
-{"i":87827,"m":9},
+{"i":87827,"m":9,"set":{"q":"Aspirin, also known as 2-(acetyloxy)benzoic acid, is treated with sodium bicarbonate. Which of the following may be the reason why?"}},
 {"i":87828,"m":10,"set":{"a.ax":["nodal points"]}},
 {"i":87829,"m":11},
 {"i":87830,"m":12,"set":{"a.ax":["A factor","frequency factor","pre-exponential","Arrhenius pre-exponential factor"]}},

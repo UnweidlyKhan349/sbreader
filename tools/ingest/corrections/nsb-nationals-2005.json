@@ -824,7 +824,7 @@
 [
 {"i":89437,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
-{"i":89438,"m":0,"set":{"n":11}}],
+{"i":89438,"m":0,"set":{"n":11,"q":"What is the name of a Graafian follicle after it releases an egg, turns into a yellow body, and begins to secrete progesterone?"}}],
 [
 {"i":89439,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
@@ -1018,7 +1018,7 @@
 [
 {"i":89537,"m":0,"set":{"n":11,"q":"Which of the following does NOT occur in mitotic cell division:","c.Y":"sister chromatids separate as the centromere divides","c.Z":"synapsis","a.t":"synapsis"},"sub":{"a":["t","l"]}}],
 [
-{"i":89538,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
+{"i":89538,"m":0,"set":{"n":11,"c.Z":"a type of plant found in the Kamchatka peninsula which use hydrogen sulfide as its proton donor"},"sub":{"a":["t","l"]}}],
 [
 {"i":89539,"m":0,"set":{"n":12,"c.W":"only during totality can you safely view a solar eclipse with the naked eye","a.t":"only during totality can you safely view a solar eclipse with the naked eye"},"sub":{"a":["t","l"]}}],
 [
@@ -1498,7 +1498,7 @@
 [
 {"i":89780,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
-{"i":89781,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
+{"i":89781,"m":0,"set":{"n":9,"c.Z":"post prandial distension","a.t":"post prandial distension"},"sub":{"a":["t","l"]}}],
 [
 {"i":89782,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [

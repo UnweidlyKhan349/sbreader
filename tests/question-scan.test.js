@@ -27,6 +27,9 @@ test('the scan sees each kind of slip', () => {
   // (a third pass the same day)
   for (const s of ["a hardness of 5 on Moh's scale", "the Reynold's number", "Stoke's theorem", "Boyles law", "Who's experiment showed this?", 'A 800 watt motor', 'a 11 newton force', 'an 9 volt battery']) assert.strictEqual(n({ question: s }), 1, s);
   for (const s of ['a hardness of 5 on the Mohs scale', "Stokes' theorem", "Boyle's law", 'Whose experiment showed this?', 'An 800 watt motor', 'a 100 newton force', 'an 11 newton force']) assert.strictEqual(n({ question: s }), 0, s);
+  // (a fourth pass, the same day)
+  for (const s of ['Plot it on a HR diagram', 'a SN2 reaction', 'a RC circuit', 'a SU(3) symmetry', '4.5 millions years', 'What the sac that hair grows from called?', 'What is volume of a sphere?', "Amonton's law", 'Langerhan cells', "Langerhan's cells", 'a Camplyobacter infection']) assert.strictEqual(n({ question: s }), 1, s);
+  for (const s of ['Plot it on an HR diagram', 'a SQUID', 'a LAN', 'hepatitis A RNA', 'Langerhans cells', "Amontons' law", 'What is the volume of a sphere?', 'phosphorous acid']) assert.strictEqual(n({ question: s }), 0, s);
   // (since December 28, 2026)
   assert.strictEqual(n({ question: 'Which contains phosphorous?' }), 1);
   assert.strictEqual(n({ answer: { text: 'PHOSPHOROUS', accept: [], reject: [] } }), 1);

@@ -824,7 +824,7 @@
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3361","q":[
 {"i":89437,"s":"bio","f":"MC","qt":"tossup","n":11,"q":"The tectorial membrane is found in which of the following anatomical structures of a human:","c":{"W":"inner ear","X":"eye","Y":"testes","Z":"ovaries"},"a":{"t":"inner ear","l":"W"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3361","q":[
-{"i":89438,"s":"bio","f":"SA","qt":"bonus","n":11,"q":"What is the name of a graffian follicle after it releases an egg, turns into a yellow body, and begins to secrete progesterone?","a":{"t":"CORPUS LUTEUM"}}]},
+{"i":89438,"s":"bio","f":"SA","qt":"bonus","n":11,"q":"What is the name of a Graafian follicle after it releases an egg, turns into a yellow body, and begins to secrete progesterone?","a":{"t":"CORPUS LUTEUM"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3362","q":[
 {"i":89439,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"Which of the following is a pulsating variable star whose brightness varies in a very regular time period of about 1-50 days:","c":{"W":"Lyrae star","X":"Cepheid","Y":"Mira star","Z":"Cannon Star"},"a":{"t":"Cepheid","l":"X"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3362","q":[
@@ -1018,7 +1018,7 @@
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3411","q":[
 {"i":89537,"s":"bio","f":"MC","qt":"tossup","n":11,"q":"Which of the following does NOT occur in mitotic cell division:","c":{"W":"cytokinesis","X":"sets of sister chromatids line up singly","Y":"sister chromatids separate as the centromere divides","Z":"synapsis"},"a":{"t":"synapsis","l":"Z"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3411","q":[
-{"i":89538,"s":"bio","f":"MC","qt":"bonus","n":11,"q":"CAM plants are:","c":{"W":"a variation of C4 plants which allows them to fix carbon only at night","X":"a variation of C3 plants allowing for more efficient use of water","Y":"a type of C3 plant adapted to the tropical rain forest","Z":"a type of plant found in the Kamchaka peninsula which use hydrogen sulfide as its proton donor"},"a":{"t":"a variation of C4 plants which allows them to fix carbon only at night","l":"W"}}]},
+{"i":89538,"s":"bio","f":"MC","qt":"bonus","n":11,"q":"CAM plants are:","c":{"W":"a variation of C4 plants which allows them to fix carbon only at night","X":"a variation of C3 plants allowing for more efficient use of water","Y":"a type of C3 plant adapted to the tropical rain forest","Z":"a type of plant found in the Kamchatka peninsula which use hydrogen sulfide as its proton donor"},"a":{"t":"a variation of C4 plants which allows them to fix carbon only at night","l":"W"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3412","q":[
 {"i":89539,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"Which of the following is correct advice to give a person viewing a solar eclipse from Earth:","c":{"W":"only during totality can you safely view a solar eclipse with the naked eye","X":"you can safely view a solar eclipse with common mirrored sunglasses","Y":"there is no safe way to view any part of a solar eclipse","Z":"looking at an eclipse in any phase through a single lens reflex camera is safe"},"a":{"t":"only during totality can you safely view a solar eclipse with the naked eye","l":"W"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3412","q":[
@@ -1498,7 +1498,7 @@
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3533","q":[
 {"i":89780,"s":"energy","f":"MC","qt":"bonus","n":8,"q":"Which of the following programming languages would be the LEAST efficient, in terms of the time required to write the program, for writing a large accounting program:","c":{"W":"C++","X":"dBASE","Y":"File Maker","Z":"Visual Basic"},"a":{"t":"C++","l":"W"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3534","q":[
-{"i":89781,"s":"bio","f":"MC","qt":"tossup","n":9,"q":"Which of the following is NOT an autoimmune disease:","c":{"W":"lupus","X":"rheumatoid arthritis","Y":"most cases of Addison’s disease","Z":"post prandrial distension"},"a":{"t":"post prandrial distension","l":"Z"}}]},
+{"i":89781,"s":"bio","f":"MC","qt":"tossup","n":9,"q":"Which of the following is NOT an autoimmune disease:","c":{"W":"lupus","X":"rheumatoid arthritis","Y":"most cases of Addison’s disease","Z":"post prandial distension"},"a":{"t":"post prandial distension","l":"Z"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3534","q":[
 {"i":89782,"s":"bio","f":"MC","qt":"bonus","n":9,"q":"A protein’s tertiary structure is most strongly influenced by:","c":{"W":"ATP synthetase","X":"imbedding in the plasma membrane","Y":"ionic and hydrogen bonds between R groups","Z":"the quaternary structure"},"a":{"t":"ionic and hydrogen bonds between R groups","l":"Y"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3535","q":[

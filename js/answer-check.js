@@ -843,6 +843,12 @@
     const signed = (t) => t.map((x) => x.sign + x.mag).sort().join(' ');
     return mags(ta) === mags(tb) && signed(ta) !== signed(tb);
   }
+  // "-√5" against "√5 T": the first starts with a minus and the other has none
+  // (December 30, 2026)
+  const ROOT_SIGN_RE = /√|\bsqrt|\broot\b/i;
+  function rootSignConflict(a, b) {
+    return /^\s*(?:[-−–‐]|negative\b|minus\b)\s*[\d.]*\s*(?:√|sqrt|(?:the\s+)?(?:square\s+)?root\b)/i.test(a) && ROOT_SIGN_RE.test(b) && !/[-−–‐±]|negative|minus/i.test(b);
+  }
   function signConflict(a, b) {
     const parts = partSignConflict(a, b);
     if (parts !== null) return parts;
@@ -854,6 +860,7 @@
     });
     const la = spelled(a).match(LEADING_NUMBER_RE), lb = spelled(b).match(LEADING_NUMBER_RE);
     if (la && lb && signOf(la) !== signOf(lb)) return true;
+    if (rootSignConflict(a, b) || rootSignConflict(b, a)) return true;
     return termSignConflict(a, b) || operatorConflict(a, b);
   }
 
@@ -1137,7 +1144,15 @@
       return species.map((x) => compact(x)).filter(Boolean).sort();
     });
   }
+  // "7 mm" is seven millimeters, not 7·m·m: it isn't 7 m^2, nor "5 ss" 5 s^2
+  // (December 30, 2026).
+  const squaredUnit = (t) => (String(t).trim().match(/[\d)]\s*(?:([ms])\s*(?:\^\s*\(?2\)?|²|2|[*·]\s*\1))$/i) || [])[1];
+  const doubledUnit = (t) => (String(t).trim().match(/[\d)]\s*([ms])\1$/i) || [])[1];
+  function unitMixUp(a, b) {
+    return (!!squaredUnit(a) && !!doubledUnit(b)) || (!!doubledUnit(a) && !!squaredUnit(b));
+  }
   function sameMath(a, b) {
+    if (unitMixUp(a, b)) return false;
     const ra = reactionSides(a), rb = reactionSides(b);
     if (ra || rb) return !!ra && !!rb && ra.every((side, i) => side.join(' + ') === rb[i].join(' + '));
     const ea = parseExpression(a), eb = parseExpression(b);
@@ -1499,68 +1514,68 @@ OMNIPOTENT ONCOGENE ONCOLOGY ONION ONSHORE ONTOGENY OOCYTE OOGENESIS OORT OPACIT
 ORBITALS ORBITS ORDER ORGANIC ORIGINAL ORION ORIONIDS ORIONIS OROGENESIS OROGENY OROGRAPHIC OSMOLARITY OSTEOBLASTS OSTEOCLASTS OSTEOCYTES OTHER OTTER
 OTTO OUTER OUTWARD OVAL OVARIES OVER OVIPARITY OVIPAROUS OVOVIVIPARITY OVOVIVIPAROUS OVULATION OXIDE OXIME OZONE OZONOSPHERE PACIFIC PAGE PAIN PAIR
 PAIRING PAIRS PALEOCENE PALEOGENE PALEOMAGNETISM PALLASITES PANCREAS PANGENESIS PARABOLIC PARABOLOID PARALLAX PARALLEL PARALOGOUS PARAMAGNETISM
-PARAMETRIC PARAPATRIC PARASITE PARASITES PARENCHYMA PARENT PARENTAL PARHELION PARIETAL PARITY PARTIAL PARTICLE PASS PASSIVE PATH PATHOLOGY PATHWAYS
-PAUL PAULI PAULING PAVEMENT PEAK PEAR PEARL PEARLY PEAS PEAT PECTIN PEDIMENT PEGMATITE PELLICLE PENETRATION PENTAGON PENTANE PENTANOL PENTOXIDE
-PEPTIDES PERFECT PERIHELION PERIODIC PERIPATRIC PERMINERALIZATION PEROXIDASE PEROXIDE PEROXIDES PERSEIDS PERSEUS PETA PETAL PETROLOGY PFUND PHAGE PHASE
-PHENOL PHENOLPHTHALEIN PHENOTYPE PHENYL PHONON PHONONS PHOSPHATASE PHOSPHATASES PHOSPHATE PHOSPHATES PHOSPHINE PHOSPHODIESTER PHOSPHODIESTERASE
-PHOSPHOLIPASE PHOSPHOLIPID PHOSPHOLIPIDS PHOSPHORIC PHOSPHORS PHOSPHORUS PHOTIC PHOTOAUTOTROPH PHOTOAUTOTROPHIC PHOTOAUTOTROPHS PHOTOELECTRIC
-PHOTOHETEROTROPH PHOTOHETEROTROPHIC PHOTOLYSIS PHOTON PHOTONS PHOTOPSIN PHOTOSYNTHESIS PHYLLITE PHYLLOSILICATE PHYLLOSILICATES PICO PICOMETERS
-PICORNAVIRIDAE PICT PIEZOELECTRIC PIGMENT PIGMENTS PILLOW PILOT PILUS PINCH PINE PINK PINNA PINOCYTOSIS PION PIONS PIPE PIRNA PITCH PITH PIVOT PLAGUE
-PLAIN PLANE PLANET PLANETS PLANT PLANTS PLAQUE PLASMAS PLASMID PLASMIDS PLASMIN PLASMON PLASMONS PLASTIC PLASTICITY PLASTICS PLASTID PLASTIDS PLATE
-PLATO PLATY PLIOCENE PLOT PLUCKING PLUNGING PLUS PLUTINOS PLUTO PLUTON PLUTONIC PLUTONIUM PLUTONS PLUVIAL POINT POINTS POISON POISSON POLAR POLARIS
-POLARITY POLARIZATION POLARIZED POLE POLES POLJE POLLUTION POLYESTER POLYETHER POLYKETIDES POLYMERASE POLYMERIZATION POLYMERS POLYMORPHIC POLYPEPTIDES
-POLYSACCHARIDE POLYSACCHARIDES PONS POOL POOR POPULATION PORIFERA PORPHYRIA PORPHYRIN PORPHYRY PORT POSITION POSITIVE POSITRON POSITRONS POSSIBLE POST
-POTOCYTOSIS POUND POWDER POWER PRECESSION PRECISION PREDATION PRIMASE PRIMASES PRIMATES PRIME PRIMER PRIMERS PRIMES PRINCIPAL PRINCIPLE PRION PRIONS
-PROCESSES PRODUCE PRODUCER PRODUCERS PRODUCES PRODUCT PRODUCTION PRODUCTS PROGRADE PROGRAM PROJECTION PROMETHEUS PROMETHIUM PROPANAL PROPANE PROPANOL
-PROPANONE PROPENE PROPHAGE PROPHAGES PROPHASE PROPULSION PROPYLENE PROPYNE PROTEASE PROTEASES PROTEASOME PROTEASOMES PROTECTION PROTEINS PROTEROZOIC
-PROTEUS PROTISTA PROTISTANS PROTOCOL PROTON PROTONS PROTOSTAR PROTOSTARS PROTOZOA PROVIRUS PTEROPODS PULL PUMPING PURINE PURKINJE PYRAMIDAL PYRIDINE
-PYRIDOXINE PYRIMIDINE PYROGENS PYROLYSIS PYROPHOSPHATE PYROXENE PYROXENES QUADRUPLE QUADRUPLED QUADRUPLES QUADRUPOLE RACE RACEMATE RACKET RADIAL RADIAN
-RADIANS RADIANT RADIATION RADIATIVE RADICAL RADICALS RADICLE RADII RADIO RADIOACTIVE RADIUM RADIUS RADON RAIN RAMP RANGE RAPIDITY RARE RATE RATFISH
-RATIO RATIONAL RAYON RAYS RBCL RBCS REABSORPTION REACTANCE REACTANT REACTANTS REACTION REACTIONS REACTIVE REACTIVITY REACTOR REACTORS REAL RECEPTION
-RECEPTOR RECESSIVE RECOMBINATION RECUMBENT RECURRENT RECURSIVE REDUCES REDUCTASE REDUCTION REDUCTIVE REFLECTING REFLECTION REFLEX REFLUX REFRACTING
-REFRACTION REFRACTIVE REGELATION REGENERATION REGIONAL REGISTER REGOLITH REGRESSION REGULAR REGULARIZATION REGULATION REGULATOR REIONIZATION REJECTION
-RELATION RELATIVE RELATIVITY RELAXATION REMNANT REMOVING RENAL RENE RENORMALIZATION REOVIRUS REPAIRING REPLICATION REPOLARIZATION REPOSE REPRESSOR
-REPRODUCTION REPTILES REPULSION RERADIATION RESET RESISTANCE RESISTOR RESOLUTION RESONANT RESOURCE RESPIRATION RESPONSE REST RETICULAR RETINAL RETINOL
-RETROVIRUS REVERSIBLE RHEA RHENIUM RHEOLOGY RHIZOIDS RHIZOMES RHODOPSIN RHOMBUS RHYOLITE RIBOSE RIBOSOME RIBOSOMES RIBOZYME RIBOZYMES RIBULOSE RICE
-RICH RIDGE RIDGES RIFT RIFTING RIGHT RIME RISE RISES RIVER RIVERS RNAI RNAP ROCKET ROCKING RODS ROENTGEN RONTGEN ROOT ROSE ROSES ROSS ROTATION
-ROTATIONAL ROTIFERA ROTOR ROUGH ROUND RRNA RUBBER RUBP RUBY RUMEN RUST RUTHENIUM RUTHERFORD RUTHERFORDIUM SAGE SALK SALP SALT SALTATION SALTPETER SALTS
-SALTWATER SAME SAMPLE SAMPLING SAND SANDS SANIDINE SANIDINITE SAPONIFICATION SAPROBES SAPROPHYTE SARS SATURATED SATURATION SCALE SCALENE SCALING
-SCANNING SCID SCINTILLATION SCORIA SCORPION SCORPIUS SCOTIA SCREE SCREENING SCREW SCRUBBER SEAL SEALS SEAMOUNT SEARCH SECANT SECRETIN SECRETION SECTION
-SECTOR SEDIMENT SEDIMENTATION SEDIMENTS SEED SEEING SEGMENT SEIF SELECTINS SELECTION SELECTIVE SELF SEMICONDUCTOR SENSING SENSITIZATION SEPAL SEPALS
-SEPTA SERIAL SERPENS SERPENTINE SERPENTINITE SETA SETTLING SEVEN SEXUAL SGRNA SHALE SHAPE SHARK SHARP SHEEP SHEET SHEETING SHELF SHELL SHELLS SHIFT
-SHINGLES SHOALING SHOCK SHOOT SHORT SIDE SIDES SIGMA SILICA SILICATE SILICATES SILK SILKY SILL SILLS SILT SILTS SIMPLE SIMPLEX SINE SINGLE SINGLET
-SINGULAR SINK SIRNA SITE SITES SIZE SKATE SKIN SLAB SLACK SLAG SLATE SLEEP SLEEPING SLEET SLIDING SLIME SLITS SLOW SLOWER SLUG SMALL SMELL SMELTING
-SNAKE SNAP SNARE SNORNA SNOW SNRNA SOAP SODA SODALITE SOFAR SOFT SOHO SOIL SOILS SOLAR SOLENOID SOLEUS SOLIDS SOLIDUS SOLIFLUCTION SOLITON SOLUTE
-SOLUTION SOLVUS SOMA SOMATIC SONAR SONOLUMINESCENCE SOOT SORI SOROSILICATE SOROSILICATES SORT SORTED SORUS SOUND SOUR SOURCE SOUTH SOUTHEAST SOUTHERN
-SOUTHWARD SOUTHWEST SPACE SPACELIKE SPACER SPACETIME SPAIN SPALLATION SPARK SPECIAL SPECIFIC SPECTRA SPECTRAL SPECTRIN SPECTROMETER SPECTROSCOPE
-SPECTRUM SPEED SPHENE SPHENOID SPHENOIDAL SPHERE SPHEROIDAL SPIKE SPIN SPINAL SPINE SPINEL SPINES SPIRAL SPIT SPLICING SPLIT SPLITTING SPONTANEOUS
-SPOROPHYTE SPORULATION SPOT SPREADING SPRING SQRT SQUALENE SSDNA SSRNA STABILITY STABLE STACK STACKING STAGE STAIN STALACTITE STALACTITES STALAGMITE
-STALAGMITES STALL STANDING STAPES STAR STARCH STARK STARS STATE STATES STATICS STATINS STATIONARY STAY STAYS STEAM STEEL STELE STEM STEP STERLING
-STEROID STEROIDS STIGMA STIRLING STOCK STOMA STOP STRAIGHT STRAIN STRAIT STRANGE STRATUM STRATUS STREAK STREAM STREAMER STREAMING STREAMLINE STREAMS
-STREP STRIATION STRIATIONS STRIKE STRING STRIP STROKE STROMA STRONG STRONGER STRS STYLE SUBBITUMINOUS SUBDUCTION SUBMETACENTRIC SUBSONIC SUBSTITUTIONAL
-SUCRASE SUCROSE SUCTION SULFATE SULFATES SULFIDE SULFIDES SULFITE SULFOXIDE SULFUR SULFURIC SUPERGIANTS SUPERNOVA SUPEROXIDE SUPERVISED SUPPLEMENTARY
-SURD SURF SWASH SWEET SWELL SWELLING SWELLS SWIFT SYMMETRIC SYMPATRIC SYNAPSE SYNAPSIS SYNAPTIC SYNCHRONOUS SYNODIC SYNOPTIC SYNTHASE SYNTHETASE
-SYSTEMATIC SYSTEMIC TABLE TACTICITY TAIL TALUS TANGENT TANGENTS TARN TASTE TATA TAXIS TEARS TECHNOLOGY TECTOSILICATE TECTOSILICATES TELENCEPHALON
-TELLURIDE TELLURIUM TELOMERASE TELOMERE TELOMERES TEMPERATE TEMPERATURE TENACITY TENSION TENSIONAL TERBIUM TERMINATION TERNARY TERPENES TERTIARY TEST
-TETRACHLORIDE TETRACHLOROETHYLENE TETRAFLUORIDE TETRAFLUOROETHYLENE TETRAIODOTHYRONINE TETROXIDE TEVATRON THALAMUS THALLIUM THALLUS THAN THEBE THEIA
-THEIR THEM THEN THERE THERM THERMOCLINE THERMOCYCLER THERMOELECTRIC THERMOHALINE THERMONUCLEAR THERMORECEPTORS THERMOTROPISM THEROPODS THESE THETA THEY
-THIAMINE THICK THIGMOTROPISM THIN THREE THROMBIN THROMBUS THROUGH THULIUM THURSDAY THYMINE THYMOLPHTHALEIN THYROID THYROXIN THYROXINE TICK TIDE TIDES
-TIGHT TILL TILLITE TIME TIMES TITAN TITANIA TITANITE TITANIUM TITIN TITRATION TOMOGRAPHY TONALITE TONICITY TONS TOPOGRAPHIC TOPOGRAPHY TOPOLOGY
-TORPIDITY TORSIONAL TORUS TOWARDS TOWER TRACE TRACHEA TRACHEID TRACK TRACT TRADE TRAIT TRANSCRIPTASE TRANSCRIPTION TRANSDUCIN TRANSDUCTION TRANSFECTION
-TRANSFER TRANSFERASE TRANSFORM TRANSFORMATION TRANSFORMER TRANSGRESSION TRANSITION TRANSITIONAL TRANSLATION TRANSLATIONAL TRANSLOCATION TRANSMISSION
-TRANSMUTATION TRANSPIRATION TRANSPORT TRANSPORTATION TRANSPORTER TRANSPOSASE TRANSPOSE TRANSPOSITION TRANSPOSON TRANSVERSE TRANSVERSION TRAP TRAVEL
-TRAWLING TREE TREMATODA TRIACYLGLYCEROL TRIACYLGLYCEROLS TRIANGULATION TRIBOLUMINESCENCE TRIBUTARIES TRICHLORIDE TRICHLOROMETHANE TRIETHYLAMINE
-TRIFLUORIDE TRIGONAL TRIIODIDE TRIIODOTHYRONINE TRILLION TRIMOLECULAR TRIODE TRIOXIDE TRIPHOSPHATE TRIPLE TRIPLES TRIPLET TRIPLETS TRIPLOID TRIPOD
-TRIPROTIC TRNA TROPHIC TROPIC TROPICS TROPISMS TROUGH TRUE TUBE TUBER TUBERS TUBES TUESDAY TUFA TUFF TUMOR TUNA TURBIDITE TURBIDITY TURING TWIN
-TWINNING TWISTING TYROSINASE TYROSINE ULNA ULTISOLS UNCOMPETITIVE UNCONFORMITY UNDAMPED UNDULATOR UNIMOLECULAR UNIPOTENT UNIT UNIVERSE UNIX UNPOLARIZED
-UNSATURATED UNSORTED UNSTABLE UNSUPERVISED UPWELLING URANIUM URCA UREA URINE URSA VALLES VALLEY VALUE VALVE VALVES VARIABLE VARIANCE VARIATION
-VARIATIONS VARIES VARVE VARVES VARYING VASCULAR VATERITE VAULTS VECTOR VECTORS VEGA VEGETATION VELOCITY VENA VENATION VENT VENTRAL VENTRICLE VENTRICLES
-VENTRICULAR VENTS VENUS VERNALIZATION VERTEBRATE VERTEBRATES VERTICAL VERTISOL VERY VESICULAR VESTIBULAR VIBRATION VIBRATIONAL VICTOR VIRAL VIRGA VIRGO
-VIRIAL VISION VITREOUS VIVIPARITY VIVIPAROUS VOLATILE VOLCANIC VOLT VOLTAGE VOLTAIC VOLTAIRE VOLTMETER VORTEX VULCANIZATION WAALS WALL WALLS WANDERING
-WANING WARM WARMING WARNING WASH WASHING WASTE WASTING WATER WAVE WAVES WAXES WAXING WAYS WEAK WEATHER WEDGE WEEK WEIGHT WELL WEST WESTERLIES WESTWARD
-WETTABILITY WETTING WHALE WHEAT WHOLE WILD WILL WILLOW WIND WINDWARD WINE WIRE WITH WOBBLE WOOD WORK WORLD WORM WORMS WOULD XANTHINE XENOLITH XIST
-XYLOSE XYLULOSE YANK YEAR YEARS YEAST YIELD YOLK YORK YOUR YTTERBIUM YTTRIUM ZAMS ZENO ZERO ZETA ZETTA ZIPPER ZONA ZONAL ZONE ZONES ZOOLOGY ZYGOTE
-ZYGOTENE
+PARAMETRIC PARAPATRIC PARASITE PARASITES PARENCHYMA PARENT PARENTAL PARHELION PARIETAL PARITY PARTIAL PARTICLE PARVOVIRUS PASS PASSIVE PATH PATHOLOGY
+PATHWAYS PAUL PAULI PAULING PAVEMENT PEAK PEAR PEARL PEARLY PEAS PEAT PECTIN PEDIMENT PEGMATITE PELLICLE PENETRATION PENTAGON PENTANE PENTANOL
+PENTOXIDE PEPTIDES PERFECT PERIHELION PERIODIC PERIPATRIC PERMINERALIZATION PEROXIDASE PEROXIDE PEROXIDES PERSEIDS PERSEUS PETA PETAL PETROLOGY PFUND
+PHAGE PHASE PHENOL PHENOLPHTHALEIN PHENOTYPE PHENYL PHONON PHONONS PHOSPHATASE PHOSPHATASES PHOSPHATE PHOSPHATES PHOSPHINE PHOSPHODIESTER
+PHOSPHODIESTERASE PHOSPHOLIPASE PHOSPHOLIPID PHOSPHOLIPIDS PHOSPHORIC PHOSPHORS PHOSPHORUS PHOTIC PHOTOAUTOTROPH PHOTOAUTOTROPHIC PHOTOAUTOTROPHS
+PHOTOELECTRIC PHOTOHETEROTROPH PHOTOHETEROTROPHIC PHOTOLYSIS PHOTON PHOTONS PHOTOPSIN PHOTOSYNTHESIS PHYLLITE PHYLLOSILICATE PHYLLOSILICATES PICO
+PICOMETERS PICORNAVIRIDAE PICT PIEZOELECTRIC PIGMENT PIGMENTS PILLOW PILOT PILUS PINCH PINE PINK PINNA PINOCYTOSIS PION PIONS PIPE PIRNA PITCH PITH
+PIVOT PLAGUE PLAIN PLANE PLANET PLANETS PLANT PLANTS PLAQUE PLASMAS PLASMID PLASMIDS PLASMIN PLASMON PLASMONS PLASTIC PLASTICITY PLASTICS PLASTID
+PLASTIDS PLATE PLATO PLATY PLESIOMORPHY PLIOCENE PLOT PLUCKING PLUNGING PLUS PLUTINOS PLUTO PLUTON PLUTONIC PLUTONIUM PLUTONS PLUVIAL POINT POINTS
+POISON POISSON POLAR POLARIS POLARITY POLARIZATION POLARIZED POLE POLES POLJE POLLUTION POLYESTER POLYETHER POLYKETIDES POLYMERASE POLYMERIZATION
+POLYMERS POLYMORPHIC POLYPEPTIDES POLYSACCHARIDE POLYSACCHARIDES PONS POOL POOR POPULATION PORIFERA PORPHYRIA PORPHYRIN PORPHYRY PORT POSITION POSITIVE
+POSITRON POSITRONS POSSIBLE POST POTOCYTOSIS POUND POWDER POWER PRECESSION PRECISION PREDATION PRIMASE PRIMASES PRIMATES PRIME PRIMER PRIMERS PRIMES
+PRINCIPAL PRINCIPLE PRION PRIONS PROCESSES PRODUCE PRODUCER PRODUCERS PRODUCES PRODUCT PRODUCTION PRODUCTS PROGRADE PROGRAM PROJECTION PROMETHEUS
+PROMETHIUM PROPANAL PROPANE PROPANOL PROPANONE PROPENE PROPHAGE PROPHAGES PROPHASE PROPULSION PROPYLENE PROPYNE PROTEASE PROTEASES PROTEASOME
+PROTEASOMES PROTECTION PROTEINS PROTEROZOIC PROTEUS PROTISTA PROTISTANS PROTOCOL PROTON PROTONS PROTOSTAR PROTOSTARS PROTOZOA PROVIRUS PTEROPODS PULL
+PUMPING PURINE PURKINJE PYRAMIDAL PYRIDINE PYRIDOXINE PYRIMIDINE PYROGENS PYROLYSIS PYROPHOSPHATE PYROXENE PYROXENES QUADRUPLE QUADRUPLED QUADRUPLES
+QUADRUPOLE RACE RACEMATE RACKET RADIAL RADIAN RADIANS RADIANT RADIATION RADIATIVE RADICAL RADICALS RADICLE RADII RADIO RADIOACTIVE RADIUM RADIUS RADON
+RAIN RAMP RANGE RAPIDITY RARE RATE RATFISH RATIO RATIONAL RAYON RAYS RBCL RBCS REABSORPTION REACTANCE REACTANT REACTANTS REACTION REACTIONS REACTIVE
+REACTIVITY REACTOR REACTORS REAL RECEPTION RECEPTOR RECESSIVE RECOMBINATION RECUMBENT RECURRENT RECURSIVE REDUCES REDUCTASE REDUCTION REDUCTIVE
+REFLECTING REFLECTION REFLEX REFLUX REFRACTING REFRACTION REFRACTIVE REGELATION REGENERATION REGIONAL REGISTER REGOLITH REGRESSION REGULAR
+REGULARIZATION REGULATION REGULATOR REIONIZATION REJECTION RELATION RELATIVE RELATIVITY RELAXATION REMNANT REMOVING RENAL RENE RENORMALIZATION REOVIRUS
+REPAIRING REPLICATION REPOLARIZATION REPOSE REPRESSOR REPRODUCTION REPTILES REPULSION RERADIATION RESET RESISTANCE RESISTOR RESOLUTION RESONANT
+RESOURCE RESPIRATION RESPONSE REST RETICULAR RETINAL RETINOL RETROVIRUS REVERSIBLE RHEA RHENIUM RHEOLOGY RHIZOIDS RHIZOMES RHODOPSIN RHOMBUS RHYOLITE
+RIBOSE RIBOSOME RIBOSOMES RIBOZYME RIBOZYMES RIBULOSE RICE RICH RIDGE RIDGES RIFT RIFTING RIGHT RIME RISE RISES RIVER RIVERS RNAI RNAP ROCKET ROCKING
+RODS ROENTGEN RONTGEN ROOT ROSE ROSES ROSS ROTATION ROTATIONAL ROTIFERA ROTOR ROUGH ROUND RRNA RUBBER RUBP RUBY RUMEN RUST RUTHENIUM RUTHERFORD
+RUTHERFORDIUM SAGE SALK SALP SALT SALTATION SALTPETER SALTS SALTWATER SAME SAMPLE SAMPLING SAND SANDS SANIDINE SANIDINITE SAPONIFICATION SAPROBES
+SAPROPHYTE SARS SATURATED SATURATION SCALE SCALENE SCALING SCANNING SCID SCINTILLATION SCORIA SCORPION SCORPIUS SCOTIA SCREE SCREENING SCREW SCRUBBER
+SEAL SEALS SEAMOUNT SEARCH SECANT SECRETIN SECRETION SECTION SECTOR SEDIMENT SEDIMENTATION SEDIMENTS SEED SEEING SEGMENT SEIF SELECTINS SELECTION
+SELECTIVE SELF SEMICONDUCTOR SENSING SENSITIZATION SEPAL SEPALS SEPTA SERIAL SERPENS SERPENTINE SERPENTINITE SETA SETTLING SEVEN SEXUAL SGRNA SHALE
+SHAPE SHARK SHARP SHEEP SHEET SHEETING SHELF SHELL SHELLS SHIFT SHINGLES SHOALING SHOCK SHOOT SHORT SIDE SIDES SIGMA SILICA SILICATE SILICATES SILK
+SILKY SILL SILLS SILT SILTS SIMPLE SIMPLEX SINE SINGLE SINGLET SINGULAR SINK SIRNA SITE SITES SIZE SKATE SKIN SLAB SLACK SLAG SLATE SLEEP SLEEPING
+SLEET SLIDING SLIME SLITS SLOW SLOWER SLUG SMALL SMELL SMELTING SNAKE SNAP SNARE SNORNA SNOW SNRNA SOAP SODA SODALITE SOFAR SOFT SOHO SOIL SOILS SOLAR
+SOLENOID SOLEUS SOLIDS SOLIDUS SOLIFLUCTION SOLITON SOLUTE SOLUTION SOLVUS SOMA SOMATIC SONAR SONOLUMINESCENCE SOOT SORI SOROSILICATE SOROSILICATES
+SORT SORTED SORUS SOUND SOUR SOURCE SOUTH SOUTHEAST SOUTHERN SOUTHWARD SOUTHWEST SPACE SPACELIKE SPACER SPACETIME SPAIN SPALLATION SPARK SPECIAL
+SPECIFIC SPECTRA SPECTRAL SPECTRIN SPECTROMETER SPECTROSCOPE SPECTRUM SPEED SPHENE SPHENOID SPHENOIDAL SPHERE SPHEROIDAL SPIKE SPIN SPINAL SPINE SPINEL
+SPINES SPIRAL SPIRILLUM SPIRILLUS SPIT SPLICING SPLIT SPLITTING SPONTANEOUS SPOROPHYTE SPORULATION SPOT SPREADING SPRING SQRT SQUALENE SSDNA SSRNA
+STABILITY STABLE STACK STACKING STAGE STAIN STALACTITE STALACTITES STALAGMITE STALAGMITES STALL STANDING STAPES STAR STARCH STARK STARS STATE STATES
+STATICS STATINS STATIONARY STAY STAYS STEAM STEEL STELE STEM STEP STERLING STEROID STEROIDS STIGMA STIRLING STOCK STOMA STOP STRAIGHT STRAIN STRAIT
+STRANGE STRATUM STRATUS STREAK STREAM STREAMER STREAMING STREAMLINE STREAMS STREP STRIATION STRIATIONS STRIKE STRING STRIP STROKE STROMA STRONG
+STRONGER STRS STYLE SUBBITUMINOUS SUBDUCTION SUBMETACENTRIC SUBSONIC SUBSTITUTIONAL SUCRASE SUCROSE SUCTION SULFATE SULFATES SULFIDE SULFIDES SULFITE
+SULFOXIDE SULFUR SULFURIC SUPERGIANTS SUPERNOVA SUPEROXIDE SUPERVISED SUPPLEMENTARY SURD SURF SWASH SWEET SWELL SWELLING SWELLS SWIFT SYMMETRIC
+SYMPATRIC SYMPLESIOMORPHY SYNAPSE SYNAPSIS SYNAPTIC SYNCHRONOUS SYNODIC SYNOPTIC SYNTHASE SYNTHETASE SYSTEMATIC SYSTEMIC TABLE TACTICITY TAIL TALUS
+TANGENT TANGENTS TARN TASTE TATA TAXIS TEARS TECHNOLOGY TECTOSILICATE TECTOSILICATES TELENCEPHALON TELLURIDE TELLURIUM TELOMERASE TELOMERE TELOMERES
+TEMPERATE TEMPERATURE TENACITY TENSION TENSIONAL TERBIUM TERMINATION TERNARY TERPENES TERTIARY TEST TETRACHLORIDE TETRACHLOROETHYLENE TETRAFLUORIDE
+TETRAFLUOROETHYLENE TETRAIODOTHYRONINE TETROXIDE TEVATRON THALAMUS THALLIUM THALLUS THAN THEBE THEIA THEIR THEM THEN THERE THERM THERMOCLINE
+THERMOCYCLER THERMOELECTRIC THERMOHALINE THERMONUCLEAR THERMORECEPTORS THERMOTROPISM THEROPODS THESE THETA THEY THIAMINE THICK THIGMOTROPISM THIN THREE
+THROMBIN THROMBUS THROUGH THULIUM THURSDAY THYMINE THYMOLPHTHALEIN THYROID THYROXIN THYROXINE TICK TIDE TIDES TIGHT TILL TILLITE TIME TIMES TITAN
+TITANIA TITANITE TITANIUM TITIN TITRATION TOMOGRAPHY TONALITE TONICITY TONS TOPOGRAPHIC TOPOGRAPHY TOPOLOGY TORPIDITY TORSIONAL TORUS TOWARDS TOWER
+TRACE TRACHEA TRACHEID TRACK TRACT TRADE TRAIT TRANSCRIPTASE TRANSCRIPTION TRANSDUCIN TRANSDUCTION TRANSFECTION TRANSFER TRANSFERASE TRANSFORM
+TRANSFORMATION TRANSFORMER TRANSGRESSION TRANSITION TRANSITIONAL TRANSLATION TRANSLATIONAL TRANSLOCATION TRANSMISSION TRANSMUTATION TRANSPIRATION
+TRANSPORT TRANSPORTATION TRANSPORTER TRANSPOSASE TRANSPOSE TRANSPOSITION TRANSPOSON TRANSVERSE TRANSVERSION TRAP TRAVEL TRAWLING TREE TREMATODA
+TRIACYLGLYCEROL TRIACYLGLYCEROLS TRIANGULATION TRIBOLUMINESCENCE TRIBUTARIES TRICHLORIDE TRICHLOROMETHANE TRIETHYLAMINE TRIFLUORIDE TRIGONAL TRIIODIDE
+TRIIODOTHYRONINE TRILLION TRIMOLECULAR TRIODE TRIOXIDE TRIPHOSPHATE TRIPLE TRIPLES TRIPLET TRIPLETS TRIPLOID TRIPOD TRIPROTIC TRNA TROPHIC TROPIC
+TROPICS TROPISMS TROUGH TRUE TUBE TUBER TUBERS TUBES TUESDAY TUFA TUFF TUMOR TUNA TURBIDITE TURBIDITY TURING TWIN TWINNING TWISTING TYROSINASE TYROSINE
+ULNA ULTISOLS UNCOMPETITIVE UNCONFORMITY UNDAMPED UNDULATOR UNIMOLECULAR UNIPOTENT UNIT UNIVERSE UNIX UNPOLARIZED UNSATURATED UNSORTED UNSTABLE
+UNSUPERVISED UPWELLING URANIUM URCA UREA URINE URSA VALLES VALLEY VALUE VALVE VALVES VARIABLE VARIANCE VARIATION VARIATIONS VARIES VARVE VARVES VARYING
+VASCULAR VATERITE VAULTS VECTOR VECTORS VEGA VEGETATION VELOCITY VENA VENATION VENT VENTRAL VENTRICLE VENTRICLES VENTRICULAR VENTS VENUS VERNALIZATION
+VERTEBRATE VERTEBRATES VERTICAL VERTISOL VERY VESICULAR VESTIBULAR VIBRATION VIBRATIONAL VICTOR VIRAL VIRGA VIRGO VIRIAL VISION VITREOUS VIVIPARITY
+VIVIPAROUS VOLATILE VOLCANIC VOLT VOLTAGE VOLTAIC VOLTAIRE VOLTMETER VORTEX VULCANIZATION WAALS WALL WALLS WANDERING WANING WARM WARMING WARNING WASH
+WASHING WASTE WASTING WATER WAVE WAVES WAXES WAXING WAYS WEAK WEATHER WEDGE WEEK WEIGHT WELL WEST WESTERLIES WESTWARD WETTABILITY WETTING WHALE WHEAT
+WHOLE WILD WILL WILLOW WIND WINDWARD WINE WIRE WITH WOBBLE WOOD WORK WORLD WORM WORMS WOULD XANTHINE XENOLITH XIST XYLOSE XYLULOSE YANK YEAR YEARS
+YEAST YIELD YOLK YORK YOUR YTTERBIUM YTTRIUM ZAMS ZENO ZERO ZETA ZETTA ZIPPER ZONA ZONAL ZONE ZONES ZOOLOGY ZYGOTE ZYGOTENE
 `.trim().split(/\s+/));
   function anotherTerm(typed, key) {
     // ("mRNA" for RNA is a kind of it)
@@ -3082,6 +3097,7 @@ ZYGOTENE
     ['MILLIAMPERES?|MILLIAMPS?', 'MA'], ['AMPERES?|AMPS?', 'A'],
     ['KILOHMS?|KILOOHMS?|KILO-OHMS?|KOHMS?|KΩ', 'KOHM'], ['MEGOHMS?|MEGAOHMS?|MEGA-OHMS?|MOHMS?|MΩ', 'MEGOHM'],
     ['ANGSTROMS?|ÅNGSTRÖMS?|Å', 'ANGSTROM'],
+    ['DECIMETERS?|DECIMETRES?', 'DM'],
     ['MICROMETERS?|MICROMETRES?|MICRONS?|[ΜU]M', 'UM'], ['MICROSECONDS?|[ΜU]S', 'US'], ['MICROGRAMS?|MCG|[ΜU]G', 'UG'],
     ['MICROFARADS?|[ΜU]F', 'UF'], ['MICROAMPERES?|MICROAMPS?|[ΜU]A', 'UA'], ['MICROLITERS?|MICROLITRES?|[ΜU]L', 'UL'],
     ['MICROVOLTS?|[ΜU]V', 'UV'], ['MICROCOULOMBS?|[ΜU]C', 'UC'], ['MICROMOLES?|[ΜU]MOL', 'UMOL'], ['MICROTESLAS?|[ΜU]T', 'UT'],
@@ -3872,6 +3888,7 @@ ZYGOTENE
       return !!(named && pureNumber(named[1]) && pureNumber(typed) && normEqual(typed, named[1]));
     }
     const ct = parseExpression(mathText(typed)), ck = parseExpression(mathText(key));
+    if (unitMixUp(typed, key)) return false;
     if (ct && ck && (ct.length > 1 || ct[0].t !== 'leaf') && ct.length === ck.length && canonExpression(ct) === canonExpression(ck)) return true;
     if (FORM_ASKED_RE.test(questionText || '')) return false;
     // Several values ("(-3, 4)", "3 or -4") are compared one by one, never as
@@ -5833,6 +5850,110 @@ ZYGOTENE
     }
     const tally = t.match(/^(\d[\d,]*)\s+([a-z]{3,}s)$/i);
     if (tally && !/ss$/i.test(tally[2]) && new RegExp(`\\bwhat is the (?:(?:minimum|maximum|total|least|greatest|smallest|largest|fewest)\\s+)+${tally[2]}\\b`, 'i').test(q)) out.push([tally[1]]);
+    // The rest is from a fourth sample of 300 (also December 30, 2026).
+    // "statements 1 and 3", "statement II", "number 2" for the items a question
+    // numbers (or for its roman numerals)
+    const itemsSaid = t.match(/^((?:only|just)\s+)?(statements?|numbers?|items?|options?|choices?|#|[a-z]{4,}s?)\s*(?=[\dIV#])(.+)$/i);
+    const itemNoun = itemsSaid && (/^(?:statement|number|item|option|choice|#)/i.test(itemsSaid[2]) || (!/^(?:about|only|just|exactly|type|class|phase|stage|period|group|roughly|around|approximately)s?$/i.test(itemsSaid[2]) && new RegExp(`\\bfollowing\\s+(?:[a-z\\d-]+\\s+){0,3}${itemsSaid[2].replace(/s$/i, '')}s\\b|\\b(?:which|what)\\s+${itemsSaid[2].replace(/s$/i, '')}s\\b`, 'i').test(q)));
+    if (itemNoun && /^(?:\d|I{1,3}|IV|V)(?:(?:\s*[,;&]\s*|\s+)(?:and\s+)?#?(?:\d|I{1,3}|IV|V))*(?:\s+only)?$/i.test(itemsSaid[3]) && (/(?:^|[\s(,;:])1\s*[).:]/.test(q) || /(?:^|[\s(,;:])1\s+[-–—]\s/.test(q) || /(?:^|[\s(,;:])I\b[^]*\bII\b/.test(q) || /\bby number\b|\bor number\b|\bidentify all\b|\bquadrants\b/i.test(q))) out.push([itemsSaid[3].replace(/#/g, '')]);
+    // "class > order > family" where the order asked for goes down
+    if (/^[^<>=]+(?:>[^<>=]+)+$/.test(t) && !/\d\s*[a-z]/i.test(t) && /\bfrom\s+(?:the\s+)?(?:most|highest|largest|greatest|strongest|biggest|longest|fastest|heaviest)\b|\bdecreasing\b|\bdescending\b/i.test(q) && !/\bincreasing\b|\bascending\b/i.test(q) && !/\b(?:identify|indicate|name|list|select|choose|find) all\b|\brespectively\b|\bwhich of the following\b/i.test(q)) out.push([t.replace(/\s*>\s*/g, ', ')]);
+    // "4(sin x)^3" and "4sin(x)^3" for 4sin^3(x)
+    if (keys.some((k) => /(?:sin|cos|tan|sec|csc|cot)\s*\^/i.test(k))) {
+      const raised = t.replace(/\(\s*(sin|cos|tan|sec|csc|cot)\s*\(?\s*([a-z\d]+)\s*\)?\s*\)\s*\^\s*(\d)/gi, '$1^$3($2)').replace(/\b(\d*)(sin|cos|tan|sec|csc|cot)\s*\(\s*([^()]+?)\s*\)\s*\^\s*(\d)/gi, '$1$2^$4($3)');
+      if (raised !== t) out.push([raised]);
+    }
+    // "increases; stays the same" for INCREASE; REMAINS THE SAME, part by part
+    const pieces = (x) => x.split(/\s*(?:;|,|\band\b)\s*(?:and\s+)?/i).map((y) => y.trim());
+    const saidParts = pieces(t);
+    if (saidParts.length > 1 && saidParts.length < 7 && saidParts.some((x) => SAME.test(x))) {
+      const like = keys.find((k) => pieces(k).length === saidParts.length && pieces(k).every((x, i) => SAME.test(x) === SAME.test(saidParts[i])));
+      if (like) out.push([saidParts.map((x, i) => (SAME.test(x) ? pieces(like)[i] : x)).join(/;/.test(like) ? '; ' : /,/.test(like) ? ', ' : ' and ')]);
+    }
+    // "none" for 0 on "how much work" and "how many"
+    if (/^none$/i.test(t) && /\bhow (?:many|much)\b/i.test(q) && keys.some((k) => /^0(?:\s+(?:J|JOULES?))?$/i.test(k.trim()))) out.push(['0']);
+    // "1x10^-4 km" on "convert 100 millimeters into kilometers"
+    const withUnit = t.match(/^([-−–]?[\d.,]*\d(?:\s*\/\s*\d+)?(?:\s*[x×*·]\s*10\s*\^?\s*\(?[-−–]?\d+\)?)?)\s*([a-zμΩ°][^,;]*)$/i);
+    const target = /\bconvert\b/i.test(q) && (q.match(/\bconvert\b[^?]*\b(?:into|to)\s+(?:units of\s+)?([a-z]+(?:\s+per\s+[a-z]+)?(?:\s+(?:squared|cubed))?)\s*[.:?]?\s*$/i) || [])[1];
+    if (withUnit && target && unitCanon(target) && unitCanon(target) === unitCanon(withUnit[2])) out.push([withUnit[1]]);
+    // "negative root 5" for −√5, "root 41 over 5" for (√41)/5
+    if (/\broot\s+(?:of\s+)?(?:[2-9]|\d\d)/i.test(t) && !/\b(?:cube|third|fourth|fifth|\dth)\b/i.test(t) && keys.some((k) => /√/.test(k))) {
+      out.push([t.replace(/^(?:negative|minus|[-−–])\s*(?:the\s+)?(?=(?:square\s+)?root)/i, '-').replace(/\b(?:the\s+)?(?:square\s+)?root\s+(?:of\s+)?(\d+)/gi, '√$1').replace(/^(?:negative|minus|[-−–])\s*(?=[√\d])/i, '-').replace(/(\d)\s+over\s+(?=\d+$)/i, '$1/').replace(/(\d)\s+√/g, '$1√')]);
+    }
+    // "52 cm2", "52 square cm", "52 sq. cm" and "52 centimeters squared" are one
+    // area, and so for a volume; judged against the key's own number
+    const SIZE = { cm: 'cm', centimeter: 'cm', centimeters: 'cm', m: 'm', meter: 'm', meters: 'm', mm: 'mm', millimeter: 'mm', millimeters: 'mm', km: 'km', kilometer: 'km', kilometers: 'km', in: 'in', inch: 'in', inches: 'in', ft: 'ft', foot: 'ft', feet: 'ft', yd: 'yd', yard: 'yd', yards: 'yd', mi: 'mi', mile: 'mi', miles: 'mi', unit: 'unit', units: 'unit' };
+    const sized = (x) => {
+      const m = x.trim().match(/^(.*[\dπi)])\s*(?:(square|sq\.?|cubic|cu\.?)\s*([a-z]+)|([a-z]+)\s*(?:\^?\s*\(?([23])\)?|([²³])|(squared|cubed)))\.?$/i);
+      const unit = m && SIZE[(m[3] || m[4]).toLowerCase()];
+      return unit ? [m[1].trim(), unit, /^s/i.test(m[2] || m[7] || '') || m[5] === '2' || m[6] === '²' ? 2 : 3] : null;
+    };
+    const area = sized(t);
+    if (area) {
+      const same = keys.map(sized).filter((k) => k && k[1] === area[1] && k[2] === area[2]);
+      if (same.some((k) => alone(k[0], area[0]))) out.push([question.answer.text]);
+      else if (area[1] !== 'unit') out.push([`${area[0]} ${area[1]}^${area[2]}`]);
+    }
+    // "40000 N/m^2" for 40000 Pa, "5 J/s" for 5 W, "5 N m" for 5 J
+    const derived = t.match(/^([-−–]?\.?\d[\d.,]*(?:\s*(?:[x×*·]\s*10\s*\^\s*\(?[-−–]?\d+\)?|e[-−–]?\d+))?)\s*(\S.*)$/i);
+    if (derived) {
+      const u = derived[2].replace(/\bnewtons?\b/gi, 'N').replace(/\bjoules?\b/gi, 'J').replace(/\bcoulombs?\b/gi, 'C').replace(/\bvolts?\b/gi, 'V').replace(/\bamp(?:ere)?s?\b/gi, 'A').replace(/\bmet(?:er|re)s?\b/gi, 'm').replace(/\bseconds?\b/gi, 's').replace(/\bkilograms?\b/gi, 'kg').replace(/\s*\bper\b\s*/gi, '/').replace(/\s*squared\b/gi, '^2').replace(/\bsquare\s+m\b/gi, 'm^2').replace(/([ms])([2²])/g, '$1^2').replace(/[\s*·⋅.()-]+/g, '');
+      const named = { 'N/m^2': 'Pa', 'J/s': 'W', Nm: 'J', 'kgm/s^2': 'N', 'J/C': 'V', 'V/A': 'ohms', 'C/s': 'A', As: 'C', 'kgm^2/s^2': 'J' }[u];
+      // (the question has to be about that quantity: 24 C may be Celsius, 0.8c light speeds)
+      const about = { Pa: /pascal|\bk?Pa\b|pressure|stress|modulus/i, W: /watt|\bpower\b|\brate\b/i, J: /joule|\bwork\b|energy|\bheat|calorie/i, N: /newton|\bforce|tension|weigh/i, V: /volt|potential|\bemf\b|electromotive/i, ohms: /\bohm|Ω|resist|impedance|reactance/i, A: /\bamp|\bcurrent/i, C: /coulomb|\bcharges?\b/i }[named];
+      if (named && (about.test(q) || keys.some((k) => /[a-z]{4,}\s*$/i.test(k) && about.test(k))) && keys.some((k) => new RegExp(`\\d\\s*(?:${{ Pa: 'Pa|pascals?', W: 'W|watts?', J: 'J|joules?', N: 'N|newtons?', V: 'V|volts?', ohms: 'Ω|ohms?', A: 'A|amp(?:ere)?s?', C: 'C|coulombs?' }[named]})\\s*$`, 'i').test(k.trim()))) out.push([`${derived[1]} ${named}`]);
+    }
+    // "143 m" for a bare 143 where the question gives its own lengths in meters
+    if (withUnit && /^[-−–]?[\d.,]+$/.test(question.answer.text.trim()) && !unitsAskedIn(q).length) {
+      const LONG = /^(?:(?:centi|kilo|milli|nano|micro)?meter|foot|inch|mile|yard|lightyear|astronomicalunit|parsec)$/;
+      const u = unitCanon(withUnit[2]), given = [...q.matchAll(/\d\s*-?\s*([a-zμΩ]+(?:\s+per\s+[a-z]+(?:\s+squared)?|\/[a-z]+(?:\^\d)?)?)/gi)].map((m) => unitCanon(m[1])).filter(Boolean);
+      if (u && given.includes(u) && LONG.test(u) && !given.some((g) => g !== u && LONG.test(g)) && /\b(?:what|find|determine|calculate|give)\b(?:\s+(?:is|was|are|will|must|should|be|the|a|an|its|his|her|their|total|maximum|minimum|new|net|shortest|longest|rest|proper|approximate|final|smallest|largest|greatest|overall|average|mean|focal|side|slant|limit|of|magnitude)){0,8}\s+(?:distance|length|height|width|depth|radius|diameter|perimeter|circumference|displacement|hypotenuse|altitude)\b[^?.]*[?.]?\s*$/i.test(q) && !/\b(?:ratio|factor|fraction|percent\w*|area|volume|how many|sum|product)\b/i.test((q.match(/[^?.]*[?.]?\s*$/) || [''])[0])) out.push([withUnit[1]]);
+    }
+    // "5 molecules of G3P" and "5 G3P" on "how many molecules of the G3P"
+    const kind = t.match(/^(\d+|[a-z]+)\s+(?:([a-z]+)\s+of\s+(?:the\s+)?)?([a-z\d^()+-]+)(?:\s+(molecules|atoms|ions))?$/i);
+    if (kind) {
+      const noun = kind[2] || kind[4] || '(?:molecules|atoms|ions)', esc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      if (new RegExp(`\\bhow many ${noun} of (?:the )?${esc(kind[3])}(?![a-z\\d])`, 'i').test(q) && (kind[2] || !/^(?:molecules|atoms|ions|of)$/i.test(kind[3]))) out.push([kind[1]]);
+    }
+    // "carboxyl group and hydroxyl group" on "what 2 functional groups"
+    const sorts = [...((q.match(/\b(?:what|which|name|list|give)\s+(?:are\s+)?(?:the\s+)?(?:two|three|four|2|3|4)\s+((?:[a-z-]+\s+){0,4}[a-z]+s)\b/i) || [])[1] || '').matchAll(/([a-z]{4,}?)s\b/gi)].map((m) => m[1]);
+    for (const n of sorts) {
+      if (!/[,;]|\band\b/i.test(t) || !new RegExp(`\\s${n}s?(?=\\s*(?:[,;]|\\band\\b|$))`, 'i').test(t) || keys.some((k) => new RegExp(`\\b${n}s?\\b`, 'i').test(k))) continue;
+      out.push([t.replace(new RegExp(`\\s+${n}s?(?=\\s*(?:[,;]|\\band\\b|$))`, 'gi'), '')]);
+    }
+    // "ben franklin" for Benjamin Franklin, "b franklin" by the initial
+    const asksPerson = /\b(?:who|whom|whose|scientists?|chemists?|physicists?|biologists?|mathematicians?|astronomers?|geologists?|persons?|people|man|men|woman|women|inventors?|engineers?|naturalists?|philosophers?|doctors?|physicians?|founders?|discoverers?|astronauts?|named after)\b/i.test(q) && !/\bfull name\b|\bfirst (?:and last )?name\b/i.test(q);
+    if (asksPerson && !/\b(?:instability|junction|effect|law|laws|principle|theorem|rule|equation|constant|cycle|process|reaction|number|telescope|disease|syndrome|test|method|model|theory|experiment|limit|scale|series|line|lines|point|space|function|crater|comet|belt|cloud|gap|addition|condensation|rearrangement|synthesis|acid|base|cell|body|apparatus)$/i.test(t) && /^[a-z][a-z.'’ -]*(?:(?:,|\band\b)[a-z.'’ -]+)*$/i.test(t)) {
+      const SHORT = { ben: 'benjamin', tom: 'thomas', bob: 'robert', rob: 'robert', bill: 'william', will: 'william', jim: 'james', ed: 'edward|edwin|edmund', mike: 'michael', dick: 'richard', rich: 'richard', charlie: 'charles', chuck: 'charles', joe: 'joseph', alex: 'alexander|alexandre', al: 'albert|alfred', bert: 'albert', fred: 'frederick|friedrich', sam: 'samuel', dan: 'daniel', nick: 'nicholas|nicolaus|nicolas', chris: 'christopher|christiaan|christian', matt: 'matthew|matthias', ted: 'theodore|edward', tim: 'timothy', steve: 'stephen|steven', greg: 'gregor|gregory', tony: 'antony|anthony|antonie|anton', andy: 'andrew|andreas', larry: 'lawrence|laurence', hank: 'henry|henri', harry: 'henry|harold', jack: 'john', johnny: 'john', rosie: 'rosalind', barb: 'barbara', liz: 'elizabeth', kate: 'katherine|catherine', ron: 'ronald', don: 'donald', ken: 'kenneth', art: 'arthur', max: 'maximilian', leo: 'leonardo|leonhard|leopold', ernie: 'ernest', gene: 'eugene', pete: 'peter', phil: 'philip|philipp', ray: 'raymond', walt: 'walter|walther' };
+      const people = keys.flatMap((k) => k.split(/\s*(?:,|;|\band\b)\s*/i)).map((k) => k.trim().replace(/^(?:sir|dr\.?|lord)\s+/i, '')).filter((k) => /^[A-Z][A-Za-zé]+\s+(?:\S+\s+)?\S+$/.test(k)).map((k) => k.split(/\s+/));
+      const named = t.replace(/\b(?!and\b)([a-z]+)\b\.?\s+(?!and\b)([a-z][a-z'’-]{2,})/gi, (all, a, b) => {
+        const first = a.toLowerCase(), formal = new RegExp(`^(?:${SHORT[first] || (first.length === 1 ? `${first}[a-zé]+` : '(?!)')})$`, 'i');
+        const him = people.find((w) => formal.test(w[0]) && normalize(w[w.length - 1]) === normalize(b));
+        return him ? him.join(' ') : all;
+      });
+      if (named !== t) out.push([named]);
+    }
+    // "10 microns" for 10^-5 METERS
+    if (/\d\s*microns?$/i.test(t) && keys.some((k) => /\d\s*(?:(?:milli|micro|nano|centi)?met(?:er|re)s?|[mμµunc]?m)\s*$/i.test(k.trim()))) out.push([t.replace(/microns?$/i, 'micrometers')]);
+    // "not defined" for UNDEFINED, "does not exist" for a limit or an integral
+    // that is; "doesn't exist" for DOES NOT EXIST
+    if (/^(?:(?:it|it's|it is)\s+)?(?:is\s+)?not\s+defined$/i.test(t) && keys.some((k) => /^undefined$/i.test(k.trim()))) out.push(['undefined']);
+    if (/^(?:(?:it\s+)?does\s?n['’]?t exist|(?:it\s+)?does not exist|dne)$/i.test(t)) {
+      if (keys.some((k) => /^does not exist$/i.test(k.trim()))) out.push(['does not exist']);
+      else if (/\b(?:limit|integral|derivative|slope)\b/i.test(q) && keys.some((k) => /^undefined$/i.test(k.trim()))) out.push(['undefined']);
+    }
+    // "(-oo, 4]" for (−∞, 4]
+    if (/(?:^|[^a-z])(?:oo|\\?infty)(?![a-z])/i.test(t) && keys.some((k) => /∞/.test(k))) out.push([t.replace(/(^|[^a-z])(?:oo|\\?infty)(?![a-z])/gi, '$1infinity').replace(/\s*\bu\b\s*/gi, ' U ')]);
+    // "van der Waals", "vdW forces" where a key has the forces and the question
+    // asks for a force, an attraction, an interaction or a bond
+    const weak = /^(?:the\s+)?(?:van\s+der\s+waals|vdws?|london(?:\s+dispersion)?|dispersion)(?:\s+(?:forces?|interactions?|attractions?))?$/i.test(t) && /\b(?:force|attraction|interaction|bond)/i.test(q);
+    if (weak) {
+      const vdw = /vdw|van/i.test(t), force = keys.find((k) => (vdw ? /^van der waals (?:forces?|interactions?|attractions?)$/i : /^(?:london )?dispersion(?: forces?)?$|^london(?: dispersion)? forces?$/i).test(k.trim()));
+      if (force) out.push([force]);
+    }
+    // "by 9" on "by what factor"
+    const byN = /\bby (?:what|which) factor\b/i.test(q) && t.match(/^by\s+(\S+)$/i);
+    if (byN) out.push([byN[1]]);
     return out;
   }
 
@@ -6227,7 +6348,7 @@ ZYGOTENE
       if (question.format !== 'MC' && (halfOfAPair(q, t) || numberOfAnotherForm(q, t))) continue;
       const again = checkAnswerOnce(q, t);
       if (again.correct) return again;
-      if (again.rejected) return again;
+      if (again.rejected && !signed) return again;
       if (again.close && !best.close && !signed) best = again;
     }
     // ("iron" for Fe^(2+): the right element, its charge left out)
@@ -6713,9 +6834,9 @@ ZYGOTENE
     [/^frequency\b/, /^[KMG]?HZ$/], [/^pressure\b/, /^K?PA$|^ATM$|^TORR$|^MMHG$|^BAR$/],
     [/^(?:mass)\b/, /^[KM]?G$|^LB$/], [/^(?:molarity|concentration)\b/, /^M?M$|^MOL\/L$/],
     [/^(?:acceleration)\b/, /^[CK]?M\/S\^2$|^FT\/S\^2$/], [/^(?:speed|velocity)\b/, /^[CK]?M\/(?:S|H|HR|MIN)$|^(?:FT|MI)\/(?:S|H|HR)$|^MPH$/],
-    [/^(?:distance|length|height|width|depth|radius|diameter|perimeter|circumference|displacement|wavelength|altitude|focal length|thickness)\b/, /^(?:[CKMN]?M|FT|IN|MI|YD|LY|AU|PC)$/],
+    [/^(?:distance|length|height|width|depth|radius|diameter|perimeter|circumference|displacement|wavelength|altitude|focal length|thickness)\b/, /^(?:[CDKMN]?M|FT|IN|MI|YD|LY|AU|PC)$/],
     [/^(?:period|half-life|duration|time)\b/, /^(?:M?S|MIN|H|HR|DAYS?|D|YRS?|Y)$/],
-    [/^(?:surface )?area\b/, /^(?:[CKM]?M|FT|IN|MI|YD)\^2$/], [/^volume\b/, /^(?:[CKM]?M|FT|IN|YD)\^3$|^M?L$/],
+    [/^(?:surface )?area\b/, /^(?:[CDKM]?M|FT|IN|MI|YD)\^2$/], [/^volume\b/, /^(?:[CDKM]?M|FT|IN|YD)\^3$|^M?L$/],
     [/^(?:temperature)\b/, /^DEG[CF]?$|^K$/], [/^(?:angle)\b/, /^DEG$|^RAD$/], [/^charge\b/, /^M?C$/],
   ];
   function quantityTakes(questionText, unit) {
@@ -6751,7 +6872,11 @@ ZYGOTENE
     const wanted = askedUnits(question.question);
     const tailAs = tailUnits(tail);
     if (wanted.has(tailAs) || (tailAs === 'DEG' && [...wanted].some((u) => /^DEG/.test(u)))) return { number: m[1], sure: true };
-    return wanted.size ? null : { number: m[1], sure: quantityTakes(question.question, tailAs) };
+    // (nor surely right in one that isn't the key's own: "1600 m^2" for 1600
+    // square decimeters, "200 atm" for 200 torr; December 30, 2026)
+    const own = canonicalUnits(question.answer.text).trim().match(/^[-−–]?[\d.,]+\s*([A-Z][A-Z0-9^/ ]*)$/), ownAs = own && tailUnits(own[1]);
+    const otherUnit = ownAs && ownAs.replace(/\/MOL$/, '') !== tailAs.replace(/\/MOL$/, '') && QUANTITY_UNITS.some(([, re]) => re.test(ownAs) && re.test(tailAs));
+    return wanted.size ? null : { number: m[1], sure: !otherUnit && quantityTakes(question.question, tailAs) };
   }
   function checkWithAskedUnits(question, userInput, graded) {
     if (graded.correct || graded.rejected || question.format === 'MC' || !question.answer || !/\d/.test(question.answer.text)) return graded;

@@ -84,7 +84,7 @@
 {"i":25048,"m":5,"set":{"a.ax":["irrotational flow"]}},
 {"i":25049,"m":6,"set":{"q":"What nitrogenous base is formed from the deamination of 5-methylcytosine?","a.ax":["T"]}},
 {"i":25051,"m":8,"set":{"c.W":"At the start of the experiment, the heat capacity of the vapor is at least 2.5R"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":25053,"m":11,"set":{"s":"bio"}},
+{"i":25053,"m":11,"set":{"s":"bio","q":"Researchers at Brookhaven national lab have been conducting experiments on the relation of diabetes mellitus to dementia related illnesses. Type 3 diabetes mellitus is a theorized connection with what other disease?"}},
 {"i":118130,"m":10,"set":{"s":"phys","q":"Scientists at Los Alamos National Lab have been studying the frequency of vibrations of individual atoms in a crystal in order to better improve monitor refresh rates. By assuming that every atom in a crystal vibrates at the same frequency, the heat capacity of the crystal can be approximated by what model, named after a physicist?","a.t":"EINSTEIN MODEL","a.ax":["EINSTEIN SOLID"]}},
 {"i":25054,"m":12},
 {"i":25055,"m":13,"set":{"q":"The addition of sumo as a covalent modification is observed in which of the following functions?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

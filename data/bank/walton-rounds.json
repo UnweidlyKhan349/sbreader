@@ -564,7 +564,7 @@
 {"i":31751,"s":"ess","f":"SA","qt":"tossup","n":23,"q":"What is the result of upwelling, the replacement of outgoing surface water with colder underlying water, in terms of change in primary productivity?","a":{"t":"INCREASED PRIMARY PRODUCTIVITY","ax":["increase","increased productivity"]},"pg":12},
 {"i":31752,"s":"ess","f":"MC","qt":"bonus","n":23,"q":"In which zone of the ocean is the amount of light insufficient for organisms to perform photosynthesis?","a":{"t":"Aphotic zone","l":"Z"},"c":{"W":"Photic zone","X":"Intertidal zone","Y":"Profundal zone","Z":"Aphotic zone"},"pg":12}]},
 {"rl":"Copy of ROUND 5","r":5,"u":"https://lebot.djiang.xyz/packets/Walton%20Rounds/Copy%20of%20ROUND%205.pdf","q":[
-{"i":31753,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"Which quantum number determines the orientation of the electrons?","a":{"t":"MAGNETIC QUANTUM NUMBER","ax":["m sub l"]},"pg":2},
+{"i":31753,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"Which quantum number determines the orientation of the electrons?","a":{"t":"MAGNETIC QUANTUM NUMBER","ax":["m sub l","m_l","ml"]},"pg":2},
 {"i":31754,"s":"chem","f":"SA","qt":"bonus","n":1,"q":"If 44 grams of C3H8 are combusted in excess oxygen, what mass, in grams, of carbon dioxide is produced?","a":{"t":"132"},"pg":2},
 {"i":31755,"s":"ess","f":"MC","qt":"tossup","n":2,"q":"What is the name of the great circle that represents the sun's apparent path through the sky?","a":{"t":"Ecliptic","l":"W"},"c":{"W":"Ecliptic","X":"Solar Circle","Y":"Eclipse Path","Z":"Circumstellar"},"pg":2},
 {"i":31756,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"Which of Jupiter's moons is the smoothest celestial body in the Solar System, and its smoothness is evidence that it may harbor life?","a":{"t":"EUROPA"},"pg":2},

@@ -70,7 +70,7 @@
 "84622":{"al":"3, 2, 1 [TD]"},
 "84623":{"q":"Rank the following three hydrologic reservoirs in increasing share of the Earth's total freshwater budget: 1) Atmosphere 2) Glaciers and ice sheets 3) Groundwater","al":"1, 3, 2 [DY, TD] HYDRO"},
 "84624":{"q":"Order the following three silicate minerals by increasing resistance to weathering: 1) Olivine 2) Amphibole 3) Orthoclase","al":"1, 2, 3 [DY] GEO"},
-"84625":{"q":"Select all of the following blood types that are possible between a AB+ father and a B- mother: 1) A- 2) AB+ 3) O+ 4) B-","al":"1, 2, 4 [HG] GENE"},
+"84625":{"q":"Select all of the following blood types that are possible between an AB+ father and a B- mother: 1) A- 2) AB+ 3) O+ 4) B-","al":"1, 2, 4 [HG] GENE"},
 "84626":{"q":"Identify all of the following 3 barriers that are considered to be prezygotic. 1) Gametic isolation 2) Temporal isolation 3) Hybrid breakdown","al":"1, 2 [HG] GENE"},
 "84627":{"al":"Z) 3 [TD] LAB"},
 "84628":{"al":"0.2 M [TD] STOISOL"},

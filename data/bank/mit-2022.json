@@ -622,7 +622,7 @@
 {"i":51633,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"By name or number, identify all of the following three homonuclear diatomic species that have a higher ionization energy than their neutral parent atom: 1) He2 2) N2 3) F2","a":{"t":"2 only"},"pg":1}]},
 {"rl":"Round_1","r":1,"u":"https://lebot.djiang.xyz/packets/MIT-2022/Round_1.pdf","q":[
 {"i":69127,"s":"math","f":"SA","qt":"bonus","n":2,"q":"If log_2 log_3 log_4 x = 0, then what is the value of x?","a":{"t":"64"},"pg":2},
-{"i":69128,"s":"bio","f":"MC","qt":"tossup","n":3,"q":"The Gehring Lab at MIT is studying gene imprinting in the endosperm, a plant structure that typically has which of the following polyploidys?","a":{"t":"3n","l":"Y"},"c":{"W":"n","X":"2n","Y":"3n","Z":"4n"},"pg":2},
+{"i":69128,"s":"bio","f":"MC","qt":"tossup","n":3,"q":"The Gehring Lab at MIT is studying gene imprinting in the endosperm, a plant structure that typically has which of the following ploidies?","a":{"t":"3n","l":"Y"},"c":{"W":"n","X":"2n","Y":"3n","Z":"4n"},"pg":2},
 {"i":69129,"s":"bio","f":"MC","qt":"tossup","n":4,"q":"Which of the following interactions found in the tertiary structure of proteins is the strongest?","a":{"t":"Disulfide bridges","l":"Y"},"c":{"W":"Van der Waals interactions","X":"Hydrogen bonding","Y":"Disulfide bridges","Z":"Ionic interactions"},"pg":3},
 {"i":69130,"s":"phys","f":"SA","qt":"bonus","n":6,"q":"Two cylinders are similar with a 1 to 2 ratio; the dimensions of one cylinder are exactly twice the dimensions of the other. Anka pours the same amount of water into each cylinder, and neither overflows. What is the ratio of the water pressure at the bottom of the larger cylinder to the water pressure at the bottom of the smaller cylinder?","a":{"t":"1/4","ac":["0.25"]},"pg":5},
 {"i":69133,"s":"phys","f":"SA","qt":"bonus","n":11,"q":"Suppose the xy-plane has a uniform, nonzero charge density. What is the ratio of the magnitude of the electric field at z = 3 meters to that at z = 1 meter?","a":{"t":"1"},"pg":8},
@@ -689,7 +689,7 @@
 {"rl":"Tiebreak_2","r":2,"u":"https://lebot.djiang.xyz/packets/MIT-2022/Tiebreak_2.pdf","q":[
 {"i":69210,"s":"math","f":"MC","qt":"tossup","n":5,"q":"At which of the following x-values is the curvature of the parabola y = x^2 − 2x + 3 the greatest?","a":{"t":"2","l":"Y"},"c":{"W":"−4","X":"−2","Y":"2","Z":"4"},"pg":2}]},
 {"rl":"Tiebreak_4","r":4,"u":"https://lebot.djiang.xyz/packets/MIT-2022/Tiebreak_4.pdf","q":[
-{"i":69212,"s":"bio","f":"MC","qt":"tossup","n":4,"q":"Evidence that charophyte algaes are the closest living relatives of land plants comes from the fact that both share rosetteshaped structures of certain enzymes. These enzymes synthesize what compound?","a":{"t":"Cellulose","l":"W"},"c":{"W":"Cellulose","X":"Chlorophyll a","Y":"Lignin","Z":"Tubulin"},"pg":2}]},
+{"i":69212,"s":"bio","f":"MC","qt":"tossup","n":4,"q":"Evidence that charophyte algae are the closest living relatives of land plants comes from the fact that both share rosetteshaped structures of certain enzymes. These enzymes synthesize what compound?","a":{"t":"Cellulose","l":"W"},"c":{"W":"Cellulose","X":"Chlorophyll a","Y":"Lignin","Z":"Tubulin"},"pg":2}]},
 {"rl":"Tiebreak_6","r":6,"u":"https://lebot.djiang.xyz/packets/MIT-2022/Tiebreak_6.pdf","q":[
 {"i":69215,"s":"math","f":"SA","qt":"tossup","n":5,"q":"What is the eccentricity of the conic with equation y = x^2 − 25?","a":{"t":"1"},"pg":2}]},
 {"rl":"Tiebreak_8","r":8,"u":"https://lebot.djiang.xyz/packets/MIT-2022/Tiebreak_8.pdf","q":[

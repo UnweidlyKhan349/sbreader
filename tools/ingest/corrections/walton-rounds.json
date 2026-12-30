@@ -564,7 +564,7 @@
 {"i":31751,"m":39,"set":{"a.ax":["increase","increased productivity"]}},
 {"i":31752,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":31753,"m":0,"set":{"a.t":"MAGNETIC QUANTUM NUMBER","a.ax":["m sub l"]},"del":["a.ac"]},
+{"i":31753,"m":0,"set":{"a.t":"MAGNETIC QUANTUM NUMBER","a.ax":["m sub l","m_l","ml"]},"del":["a.ac"]},
 {"i":31754,"m":1},
 {"i":31755,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31756,"m":3},

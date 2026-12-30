@@ -249,7 +249,7 @@
 {"i":15885,"m":16,"set":{"q":"Rank the following three elements in terms of increasing first ionization energy: 1) Carbon 2) Nitrogen 3) Oxygen","a.t":"1,3,2"}},
 {"i":15886,"m":17},
 {"i":15887,"m":18},
-{"i":15888,"m":19,"set":{"c.W":"Anastamosing river"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":15888,"m":19,"set":{"c.W":"Anastomosing river"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15889,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15890,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15891,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

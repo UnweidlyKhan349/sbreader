@@ -214,7 +214,7 @@
 {"rl":"Biology","r":null,"u":"https://scibowldb.com/tossup/5955","q":[
 {"i":93172,"s":"bio","f":"MC","qt":"tossup","n":46,"q":"Photosynthesis is the result of which two of these processes?","c":{"W":"Dark Reactions and the Calvin Cycle","X":"Light Independent reactions and the Calvin Cycle","Y":"Chemiosmosis and Respiration","Z":"Light Reactions and the Calvin Cycle"},"a":{"t":"Light Reactions and the Calvin Cycle","l":"Z"}}]},
 {"rl":"Biology","r":null,"u":"https://scibowldb.com/tossup/5957","q":[
-{"i":93173,"s":"bio","f":"MC","qt":"tossup","n":47,"q":"What job do kinases carry out?","c":{"W":"dephosphorylation","X":"ubiquination","Y":"phosphorylation","Z":"oxidation/reduction"},"a":{"t":"phosphorylation","l":"Y"}}]},
+{"i":93173,"s":"bio","f":"MC","qt":"tossup","n":47,"q":"What job do kinases carry out?","c":{"W":"dephosphorylation","X":"ubiquitination","Y":"phosphorylation","Z":"oxidation/reduction"},"a":{"t":"phosphorylation","l":"Y"}}]},
 {"rl":"Biology","r":null,"u":"https://scibowldb.com/bonus/5963","q":[
 {"i":96282,"s":"bio","f":"MC","qt":"bonus","n":48,"q":"Hormones which function in sending chemical signal between two or more individuals are known as:","c":{"W":"leucomones","X":"pheromones","Y":"comones","Z":"no choice"},"a":{"t":"pheromones","l":"X"}}]},
 {"rl":"Chemistry","r":null,"u":"https://scibowldb.com/bonus/6024","q":[
@@ -858,7 +858,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6832","q":[
 {"i":93476,"s":"phys","f":"MC","qt":"bonus","n":198,"q":"Which of the following give the first and second derivatives of potential energy of a system in unstable equilibrium?","c":{"W":"0, 0","X":"0, positive","Y":"0, negative","Z":"positive, 0"},"a":{"t":"0, negative","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6833","q":[
-{"i":96325,"s":"phys","f":"MC","qt":"tossup","n":199,"q":"Temperature is proportional to?","c":{"W":"the inverse of the average speed of particles","X":"the average speed of particles","Y":"the squareroot of the average speed of particles","Z":"the square of the average speed of particles"},"a":{"t":"the square of the average speed of particles","l":"Z"}}]},
+{"i":96325,"s":"phys","f":"MC","qt":"tossup","n":199,"q":"Temperature is proportional to?","c":{"W":"the inverse of the average speed of particles","X":"the average speed of particles","Y":"the square root of the average speed of particles","Z":"the square of the average speed of particles"},"a":{"t":"the square of the average speed of particles","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6833","q":[
 {"i":93477,"s":"phys","f":"SA","qt":"bonus","n":200,"q":"What is the name for the transition from solid phase directly to gas?","a":{"t":"SUBLIMATION"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6834","q":[

@@ -214,7 +214,7 @@
 [
 {"i":93172,"m":0,"set":{"n":46},"sub":{"a":["t","l"]}}],
 [
-{"i":93173,"m":0,"set":{"n":47},"sub":{"a":["t","l"]}}],
+{"i":93173,"m":0,"set":{"n":47,"c.X":"ubiquitination"},"sub":{"a":["t","l"]}}],
 [
 {"i":96282,"m":0,"set":{"n":48,"c.X":"pheromones","a.t":"pheromones"},"sub":{"a":["t","l"]}}],
 [
@@ -858,7 +858,7 @@
 [
 {"i":93476,"m":0,"set":{"n":198,"a.t":"0, negative","a.l":"Y"},"sub":{"a":["t","l"]}}],
 [
-{"i":96325,"m":0,"set":{"n":199},"sub":{"a":["t","l"]}}],
+{"i":96325,"m":0,"set":{"n":199,"c.Y":"the square root of the average speed of particles"},"sub":{"a":["t","l"]}}],
 [
 {"i":93477,"m":0,"set":{"n":200}}],
 [

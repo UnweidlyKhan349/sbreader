@@ -3,7 +3,7 @@
 {"i":48537,"m":0,"set":{"n":null}},
 {"i":48538,"m":1,"set":{"n":null}},
 {"i":48539,"m":2,"set":{"n":null},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":48540,"m":3,"set":{"n":null,"a.ax":["amphipathic","amphiphilic","amphipathic molecule"]}},
+{"i":48540,"m":3,"set":{"n":null,"a.t":"AMPHIPATHIC","a.ax":["amphipathic","amphiphilic","amphipathic molecule"]}},
 {"i":48541,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":null,"q":"What is the name of the compound with chemical formula H_2O_2?","a":true,"a.t":"HYDROGEN PEROXIDE","pg":2},"order":["s","f","qt","n","q","a","pg"]},
 {"i":48542,"m":4,"set":{"n":null}},
 {"i":48543,"m":5,"set":{"n":null}},
@@ -205,7 +205,7 @@
 {"i":48735,"m":38,"set":{"n":null,"a.t":"They are not connected to a surface of lower voltage so there is no voltage difference driving current through their bodies"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48736,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":null,"q":"A large number of physics equations take the form of ½ ax^2 where a and x are relevant quantities. This is mathematically due to the integration of which of the following functions of x?","c":true,"c.W":"a/x","c.X":"ax","c.Y":"ax^2","c.Z":"ax^3","a":true,"a.t":"ax","a.l":"X","pg":9},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
-{"i":48737,"m":0,"set":{"n":null},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":48737,"m":0,"set":{"n":null,"c.Y":"Millennia long orbital eccentricity cycle"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48738,"m":1,"set":{"n":null}},
 {"i":48739,"m":2,"set":{"n":null},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48740,"m":3,"set":{"n":null},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

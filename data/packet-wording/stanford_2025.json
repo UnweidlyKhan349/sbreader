@@ -8,7 +8,7 @@
 "29442":{"al":"Enteric [en-TAIR-ik] nervous system"},
 "29446":{"q":"A Carnot [car-NOH] engine with hot reservoir at 200 kelvins and cold reservoir at 50 kelvins takes in 50 joules of heat from the hot reservoir. How much heat is transferred to the cold reservoir, in joules?","al":"25/2 (ACCEPT: 12.5)"},
 "29454":{"c":{"W":"Hydroxyl [hy-DROX-ul]","X":"Sulfhydryl [sulf-HY-drul]","Y":"Carboxyl [car-BOX-ul]","Z":"Carbonyl [CAR-buh-neel]"},"al":"W) Hydroxyl"},
-"29457":{"c":{"W":"Braided","X":"Straight","Y":"Meandering","Z":"Anastamosing [uh-NAS-tuh-moh-sing]"}},
+"29457":{"c":{"W":"Braided","X":"Straight","Y":"Meandering","Z":"Anastomosing [uh-NAS-tuh-moh-sing]"}},
 "29458":{"c":{"W":"Bajada [buh-HAW-duh]","X":"Cuesta [KWES-tuh]","Y":"Scarp","Z":"Talus [TAL-is]"}},
 "29462":{"q":"According to VSEPR [VES-per] theory, what is the molecular geometry around the central carbon in formaldehyde, a compound with chemical formula CH2O?"},
 "29464":{"al":"40 (ACCEPT: -40)"},

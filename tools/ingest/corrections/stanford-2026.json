@@ -96,7 +96,7 @@
 [
 {"i":42508,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42509,"m":1,"set":{"q":"Identify all of the following three objects that are indicators of star formation: 1) Bok globules; 2) OB associations; 3) T Tauri associations."}},
-{"i":68831,"m":2,"set":{"q":"Protein phosphatases dephorsphorylate kinases to return them to their inactive state. Similarly for cyclic AMP, what enzyme degrades the secondary messenger to turn off a cell signaling pathway?","a.ax":["PDE"]}},
+{"i":68831,"m":2,"set":{"q":"Protein phosphatases dephosphorylate kinases to return them to their inactive state. Similarly for cyclic AMP, what enzyme degrades the secondary messenger to turn off a cell signaling pathway?","a.ax":["PDE"]}},
 {"i":42511,"m":3,"set":{"q":"Identify all of the following three processes that would involve the active transport of ions: 1) Movement of H^(+) from a parietal cell into the stomach lumen; 2) Movement of Ca^(2+) from the cytosol into the sarcoplasmic reticulum; 3) Movement of Na^(+) from saliva into taste receptor cells."}},
 {"i":42512,"m":4,"set":{"c.W":"150MG cos(5°)","c.X":"300MG cos(5°)","c.Y":"150MG sin(5°)","c.Z":"300MG sin(5°)","a.t":"150MG sin(5°)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42513,"m":5,"set":{"c.X":"Proportional to v at low velocity and v^2 at high velocity","c.Y":"Proportional to v^2 at low velocity and v at high velocity","c.Z":"Generally proportional to v^2","a.t":"Proportional to v at low velocity and v^2 at high velocity"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

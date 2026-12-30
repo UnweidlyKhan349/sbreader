@@ -267,7 +267,7 @@
 {"i":87262,"m":18,"order":["s","f","qt","n","q","a","c"]},
 {"i":87263,"m":19,"set":{"a.t":"10 m/s"}},
 {"i":87264,"m":20},
-{"i":87265,"m":21,"order":["s","f","qt","n","q","a","c"]},
+{"i":87265,"m":21,"set":{"c.X":"Parvovirus"},"order":["s","f","qt","n","q","a","c"]},
 {"i":87266,"m":22,"set":{"q":"Which of the following 3 reactions have an equilibrium constant K greater than 1 at STP? 1) 2NH_3(g) ⇌ N_2(g)+3H_2(g); 2) Cl(g) + e^(-) → Cl^(-); 3) Na^(+)(aq) + Cl^(-)(aq) ⇌ NaCl(s)"}},
 {"i":87267,"m":23,"set":{"a.ax":["change in number of moles of gas","delta n","delta n gas"]},"del":["a.ac"]},
 {"i":87268,"m":24,"order":["s","f","qt","n","q","a","c"]},

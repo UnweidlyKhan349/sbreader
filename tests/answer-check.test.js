@@ -1857,3 +1857,58 @@ test('the key said another way: no change, doubles, numbered parts, plurals in a
   right('21', '21 folds', paper);
   for (const t of ['22 folds', '21 sheets']) wrong('21', t, paper);
 });
+
+// A fourth sample of 300 (December 30, 2026).
+test('the key said another way: numbered statements, squared units, derived units, roots, nicknames, orders with >', () => {
+  const grade = (key, typed, question = 'What is it?', accept = [], reject = []) => checkAnswer({ format: 'SA', question, answer: { text: key, accept, reject } }, typed);
+  const right = (...a) => assert.equal(grade(...a).correct, true, a.join(' | ')), wrong = (...a) => assert.equal(grade(...a).correct, false, a.join(' | '));
+  const all = 'Identify all of the following three statements that are true: 1) A; 2) B; 3) C';
+  for (const t of ['statements 1 and 3', 'numbers 1 and 3']) right('1 AND 3', t, all);
+  for (const t of ['statements 1 and 2', 'statement 1', 'statements 1, 2 and 3']) wrong('1 AND 3', t, all);
+  right('II ONLY', 'statement II', all);
+  wrong('II ONLY', 'statement III', all);
+  right('1 AND 3', 'molecules 1 and 3', 'Identify all of the following three molecules that are polar: 1) A; 2) B; 3) C');
+  wrong('III ONLY', 'aureus III', 'Identify all of the following three bacteria that stain pink: I. M. leprae II. B. aureus III. E. coli');
+  const taxa = 'Rank the following three taxa from most to least inclusive: order, class, family';
+  right('CLASS, ORDER, FAMILY', 'class > order > family', taxa);
+  wrong('CLASS, ORDER, FAMILY', 'class > family > order', taxa);
+  wrong('2, 1, 3', '2 > 1 > 3', 'Order the following three by increasing mass: 1) A; 2) B; 3) C');
+  const trig = 'Expand sin(3x).';
+  for (const t of ['3sin(x)-4sin(x)^3', '3sinx-4(sinx)^3']) right('3sin(x)-4sin^3(x)', t, trig);
+  wrong('sin^2(x)', 'sinx^2', trig);
+  const trend = 'What happens to the density with depth at 1) low latitudes; 2) high latitudes?';
+  right('INCREASE; REMAINS THE SAME', 'increases; stays the same', trend);
+  wrong('INCREASE; REMAINS THE SAME', 'stays the same; increases', trend);
+  right('0', 'none', 'How many real roots does the equation have?');
+  wrong('0', 'none', 'What is the slope of the line?');
+  for (const t of ['negative root 5', '-root 5', 'minus root 5']) right('–√5', t, 'Find the smaller root.');
+  for (const t of ['root 5', 'negative root 3']) wrong('–√5', t, 'Find the smaller root.');
+  right('(√41)/5', 'root 41 over 5', 'What is the eccentricity of the ellipse?');
+  wrong('1/(2√b)', 'square root of 1/(2√b)', 'What is the limit of (√x-√b)/(x-b) as x approaches b?');
+  const area = 'What is the area of the square, in square centimeters?';
+  for (const t of ['52 cm2', '52 square cm', '52 sq cm', '52 cm^2']) right('52 SQUARE CENTIMETERS', t, area);
+  for (const t of ['52 cm', '52 cm3', '52 square m']) wrong('52 SQUARE CENTIMETERS', t, area);
+  const units = [['pressure', '40000 Pa', '40000 N/m^2', '40000 N/m'], ['power', '5 W', '5 J/s', '5 J s'], ['work', '5 J', '5 N m', '5 N/m'], ['force', '5 N', '5 kg m/s^2', '5 kg m/s'], ['voltage', '5 V', '5 J/C', '5 C/J'], ['charge', '5 C', '5 A s', '5 A/s']];
+  for (const [what, k, t, no] of units) { right(k, t, `What is the ${what}?`); wrong(k, no, `What is the ${what}?`); }
+  wrong('24 degrees Celsius', '24 A s', 'What is the final temperature, in degrees Celsius?', ['24 C']);
+  wrong('1600 square decimeters', '1600 m^2', 'A cube has a volume of 64 cubic meters. In decimeters, what is the surface area of one of its faces?');
+  wrong('9.6 METERS', '9.6 kilometers', 'What is the diameter of the beam 8 kilometers away?', ['9.6']);
+  const who = 'Who flew a kite in a thunderstorm?';
+  for (const t of ['ben franklin', 'b franklin', 'franklin']) right('Benjamin Franklin', t, who);
+  wrong('Benjamin Franklin', 'bob franklin', who);
+  wrong('Benjamin', 'ben', 'What was the first name of the scientist Franklin?');
+  const limit = 'What is the limit of 1/x as x approaches 0?';
+  for (const t of ['not defined', 'dne', 'does not exist']) right('UNDEFINED', t, limit);
+  wrong('UNDEFINED', 'does not exist', 'What is f(3)?');
+  for (const t of ['(-oo, 4]', '(-infty,4]']) right('(-∞, 4]', t, 'What is the domain?');
+  wrong('(-∞, 4]', '(-oo, 4)', 'What is the domain?');
+  // what these must not let in
+  wrong('10', '10 m', 'What is the moment of inertia of a cylinder with a mass of 5 kilograms and a radius of 2 meters?');
+  right('143', '143 m', 'A train is 132 meters long. What must the rest length of the tunnel be?');
+  for (const t of ['-√5', 'negative root 5']) wrong('√5 T', t);
+  for (const t of ['√5', 'root 5']) right('√5 T', t);
+  for (const t of ['790 m^2', '790 square m']) wrong('790 mm', t, 'What is the pressure, in mm of mercury?');
+  wrong('7 m^2', '7 mm', 'What is the area?');
+  wrong('Josephson junction', 'j junction', 'Which junction, named after a scientist, joins two superconductors?');
+  wrong('1, 3', '1 > 3', 'Identify all of the following three changes that raise the pressure: 1) Decreasing volume; 2) Cooling; 3) Adding gas');
+});

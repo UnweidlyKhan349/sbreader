@@ -43,7 +43,7 @@
 {"i":40330,"m":40,"set":{"q":"Find the product of the solutions to the equation |x^2 + 7x + 9| = |2x + 3|."}},
 {"i":40331,"m":41,"set":{"a.ax":["infrasonic","infrasonic sound","infrasonic waves"]}},
 {"i":40332,"m":42,"set":{"q":"When filled with water, which container would have the greatest pressure difference between the bottom and the top?","c":true,"c.W":"A cylinder with radius R and height H","c.X":"A cylinder with radius R/2 and height 2H","c.Y":"A cone with radius 2R and height H","c.Z":"An inverted cone with radius R and height H","a.t":"A cylinder with radius R/2 and height 2H","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
-{"i":40333,"m":43,"set":{"q":"Which of the following is the name of the seismic discontinuity that separates the upper and lower mantle?","c":true,"c.W":"Conrad","c.X":"Repitti","c.Y":"Gutenberg","c.Z":"Lehmann","a.t":"Repitti","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
+{"i":40333,"m":43,"set":{"q":"Which of the following is the name of the seismic discontinuity that separates the upper and lower mantle?","c":true,"c.W":"Conrad","c.X":"Repetti","c.Y":"Gutenberg","c.Z":"Lehmann","a.t":"Repetti","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":40334,"m":44,"set":{"c.W":"It acts perpendicular to the direction of motion and the rotation axis","c.Y":"It acts toward low pressure at the equator","c.Z":"It is zero at the poles","a.t":"It acts perpendicular to the direction of motion and the rotation axis"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":40335,"m":0,"set":{"a.ax":["shh"]}},

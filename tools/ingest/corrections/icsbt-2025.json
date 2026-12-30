@@ -121,7 +121,7 @@
 {"i":9951,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9952,"m":17,"set":{"q":"What is the summation of the series from n = 1 to infinity of (2n)/3^n?"}},
 {"i":9953,"m":18,"set":{"q":"Which of the following phosphate hydrolysis reactions release the most energy?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":9954,"m":19},
+{"i":9954,"m":19,"set":{"q":"Edwin is studying the infection mechanism of HIV. Identify all of the following three cells in which Edwin would not find an HIV provirus in its genome: 1) Cytotoxic T cell; 2) Helper T cell; 3) B cell."}},
 {"i":9956,"m":21},
 {"i":9955,"m":20,"set":{"a.t":"3 ONLY"}},
 {"i":9957,"m":22,"set":{"a.t":"2,3,1"}},

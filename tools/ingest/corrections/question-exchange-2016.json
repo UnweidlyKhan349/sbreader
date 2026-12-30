@@ -1090,7 +1090,7 @@
 [
 {"i":95520,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
-{"i":96165,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
+{"i":96165,"m":0,"set":{"n":3,"c.Z":"Komatiite"},"sub":{"a":["t","l"]}}],
 [
 {"i":95522,"m":0,"set":{"n":4,"a.t":"PYROXENE","a.ax":["OLIVINE"]}}],
 [
@@ -1186,7 +1186,7 @@
 [
 {"i":95563,"m":0,"set":{"n":7,"a.ax":["snRNP"]}}],
 [
-{"i":95564,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
+{"i":95564,"m":0,"set":{"n":8,"c.Y":"Accommodation"},"sub":{"a":["t","l"]}}],
 [
 {"i":95565,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
@@ -1310,7 +1310,7 @@
 [
 {"i":95619,"m":0,"set":{"n":70}}],
 [
-{"i":96178,"m":0,"set":{"n":71,"c.Z":"Auguste Comte"},"sub":{"a":["t","l"]}}],
+{"i":96178,"m":0,"set":{"n":71,"c.X":"Georges Cuvier","c.Z":"Auguste Comte","a.t":"Georges Cuvier"},"sub":{"a":["t","l"]}}],
 [
 {"i":95620,"m":0,"set":{"n":72,"a.ax":["DOMAIN, KINGDOM, PHYLUM, CLASS, ORDER, FAMILY, GENUS, SPECIES"]}}],
 [
@@ -2256,7 +2256,7 @@
 [
 {"i":96034,"m":0,"set":{"n":83,"q":"A Carnot refrigerator runs between a cold reservoir at temperature T_C and a hot reservoir at temperature T_H. You want to increase its coefficient of performance. Of the following, which change results in the greatest increase in the coefficient? The value of ΔT is the same for all changes.","c.W":"Raise the temperature of the hot reservoir by ΔT","c.X":"Raise the temperature of the cold reservoir by ΔT","c.Y":"Lower the temperature of the hot reservoir by ½ΔT and raise the temperature of the cold reservoir by ½ΔT","c.Z":"Lower the temperature of the cold reservoir by ΔT","a.t":"Raise the temperature of the cold reservoir by ΔT"},"sub":{"a":["t","l"]}}],
 [
-{"i":96035,"m":0,"set":{"n":84,"a.t":"1/4","a.l":"W"}}],
+{"i":96035,"m":0,"set":{"n":84,"q":"Find the angular frequency of oscillations in an LC circuit if the total inductance is 2 henry and the total capacitance is 8 farad.","a.t":"1/4","a.l":"W"}}],
 [
 {"i":96036,"m":0,"set":{"n":85,"a.t":"4.9 × 10^-7","a.ax":["4.9 × 10^-7 J"]},"del":["a.ac"]}],
 [

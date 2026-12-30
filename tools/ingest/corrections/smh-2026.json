@@ -113,7 +113,7 @@
 {"i":86186,"m":20,"set":{"s":"phys","a.rj":["1, 2, 3","2, 3, 1"]}},
 {"i":86187,"m":21,"set":{"s":"ess"}},
 {"i":86188,"m":22,"set":{"a.t":"Ca^(2+)","a.ac":["CALCIUM"],"a.ax":["Ca++"]}},
-{"i":86189,"m":23,"set":{"q":"Plants in which of the following Gymnosperm phyla would be most suited to desert conditions?","c":true,"c.W":"Gnetophyta","c.X":"Ginkophyta","c.Y":"Cycadophyta","c.Z":"Coniferophyta","a.t":"Gnetophyta","a.l":"W"}},
+{"i":86189,"m":23,"set":{"q":"Plants in which of the following Gymnosperm phyla would be most suited to desert conditions?","c":true,"c.W":"Gnetophyta","c.X":"Ginkgophyta","c.Y":"Cycadophyta","c.Z":"Coniferophyta","a.t":"Gnetophyta","a.l":"W"}},
 {"i":86190,"m":24,"set":{"a.ax":["thermal radiation","electromagnetic radiation"]}},
 {"i":86191,"m":25,"set":{"a.t":"5√3/4"}},
 {"i":86192,"m":26},
@@ -202,7 +202,7 @@
 {"i":86272,"m":19,"set":{"a.ax":["no events"]}},
 {"i":86273,"m":20,"set":{"s":"phys","a.ax":["1 up and 2 down","1 up, 2 down"]}},
 {"i":86274,"m":21,"set":{"s":"phys","q":"Scientists at SMH are attempting to synthesize quark-gluon plasma, which occurs when quarks and gluons deconfine from protons and neutrons at high temperatures. Which of the following is closest to the minimum temperature required to synthesize quark-gluon plasma?","c":true,"c.W":"3 × 10^6 K","c.X":"3 × 10^8 K","c.Y":"3 × 10^10 K","c.Z":"3 × 10^12 K","a.t":"3 × 10^12 K","a.l":"Z"}},
-{"i":86275,"m":22},
+{"i":86275,"m":22,"set":{"q":"The Gymnosperm phyla Ginkgophyta and Cycadophyta are unique in that their sperm have retained which organelle, which allows their motility within moist environments?"}},
 {"i":86276,"m":23,"set":{"q":"In which of the following disorders would monoamine oxidase inhibitors be an effective treatment?","c":true,"c.W":"Parkinson’s","c.X":"Schizophrenia","c.Y":"Hypertension","c.Z":"Huntington’s","a.t":"Parkinson’s","a.l":"W"}},
 {"i":86277,"m":24},
 {"i":86278,"m":25,"set":{"q":"Hriday Meka notices that if an excited electron encounters a photon, it will drop to a lower energy state and release a second, identical photon. What name is given to this process, which is used as the mechanism behind laser technology?","a.ax":["induced emission"]}},
@@ -278,7 +278,7 @@
 {"i":86343,"m":5,"set":{"q":"Pythagoras is walking in a straight line from the bottom left corner to the top right corner of a 104 x 180 grid. How many squares does Pythagoras pass through?"}},
 {"i":86344,"m":6,"set":{"f":"SA","a.t":"2, 1, 3"}},
 {"i":86345,"m":7},
-{"i":86346,"m":8,"set":{"a.ax":["free-floating planet"]}},
+{"i":86346,"m":8,"set":{"a.ax":["free-floating planet","rogue exoplanet","rogue"]}},
 {"i":86347,"m":9,"set":{"a.t":"1, 2, 3"}},
 {"i":86348,"m":10,"set":{"f":"SA"}},
 {"i":86349,"m":11,"set":{"q":"By name or number, identify all of the following 3 organs which are derived from ectoderm: 1. Thymus 2. Heart 3. Thyroid","a.ax":["0"]}},
@@ -393,7 +393,7 @@
 {"i":86452,"m":29,"set":{"a.ax":["maillard browning"]}},
 {"i":86453,"m":30,"set":{"a.t":"1, 2"}},
 {"i":86454,"m":31,"set":{"q":"Which of the following best explains why main sequence stars greater than 1.5 solar masses have convective cores?","c":true,"c.W":"The triple-alpha process produces opaque isotope intermediates that prevent radiative transport","c.X":"Main sequence stars above the Schonberg-Chandrasekhar limit are forced to transport heat convectively","c.Y":"Fusion via the proton-proton creates eddy currents that drive convective circulation","c.Z":"The CNO cycle creates a large vertical temperature gradient that is highly unstable","a.t":"The CNO cycle creates a large vertical temperature gradient that is highly unstable","a.l":"Z"}},
-{"i":86455,"m":32,"set":{"q":"After his first month at MIT, Suzuko has decided to take a step outside. But unaccustomed to the striking UV rays, thymine dimers in his skin cells begin accumulating. Which of the following DNA repair pathways is typically responsible for managing these mutations?","c":true,"c.W":"Base excision repair","c.X":"Nucleotide excision repair","c.Y":"Homologous recombination","c.Z":"Nonhomologous endjoining","a.t":"Nucleotide excision repair","a.l":"X"}},
+{"i":86455,"m":32,"set":{"q":"After his first month at MIT, Suzuko has decided to take a step outside. But unaccustomed to the striking UV rays, thymine dimers in his skin cells begin accumulating. Which of the following DNA repair pathways is typically responsible for managing these mutations?","c":true,"c.W":"Base excision repair","c.X":"Nucleotide excision repair","c.Y":"Homologous recombination","c.Z":"Nonhomologous end joining","a.t":"Nucleotide excision repair","a.l":"X"}},
 {"i":86456,"m":33,"set":{"a.t":"30%","a.ac":["0.3"]}},
 {"i":86457,"m":34,"set":{"q":"An infinitely long, thin, straight wire carries current 1A. In Teslas, which of the following is closest to the magnetic field at a distance 2 meters away from the center of the wire?","c":true,"c.W":"1 × 10^-6","c.X":"π × 10^-6","c.Y":"1 × 10^-7","c.Z":"π × 10^-7","a.t":"1 × 10^-7","a.l":"Y"}},
 {"i":86458,"m":35,"set":{"f":"SA","q":"A particle with mass 2 × 10^-3 kg and charge +2C travels at 6 × 10^6 meters per second perpendicular to a uniform 3 tesla magnetic field. To two significant figures, and in meters per second squared, what is the magnitude of its acceleration?","a.t":"1.8 × 10^10"}},
@@ -511,7 +511,7 @@
 {"i":86564,"m":13,"set":{"a.ac":["Gluonium","Gluon-ball"]}},
 {"i":86565,"m":14},
 {"i":86566,"m":15,"set":{"a.t":"3, 2, 1"}},
-{"i":86567,"m":16,"set":{"f":"MC","q":"Which of the following shapes of unit cells is not observable in common crystal structures?","c":true,"c.W":"Cube","c.X":"Pentagonal Prism","c.Y":"Parallelpiped","c.Z":"square prism","a.t":"Pentagonal Prism","a.l":"X"}},
+{"i":86567,"m":16,"set":{"f":"MC","q":"Which of the following shapes of unit cells is not observable in common crystal structures?","c":true,"c.W":"Cube","c.X":"Pentagonal Prism","c.Y":"Parallelepiped","c.Z":"square prism","a.t":"Pentagonal Prism","a.l":"X"}},
 {"i":86568,"m":17,"set":{"q":"As the rotation of a neutron star slows down, the oblateness of the neutron star also decreases. This can lead to what event, caused by the restructuring of the neutron star's rigid crust?","a.ax":["crustquake"]}},
 {"i":86674,"m":18,"set":{"q":"Nathaniel likes water, and decides to store his water in the ground near a fault, which can decrease friction along the fault and lead to an earthquake. What term describes the process in which earthquakes occur as a result of human actions?","a.ax":["induced earthquakes"]}},
 {"i":86569,"m":19,"set":{"s":"chem"}},
@@ -636,5 +636,5 @@
 {"i":87513,"m":6,"set":{"c.W":"[Ar] 4s^1 3d^7","c.X":"[Ar] 4s^2 3d^6","c.Y":"[Ar] 3d^6","c.Z":"[Ar] 3d^5","a.t":"[Ar] 3d^5"}},
 {"i":87514,"m":7,"set":{"q":"Which of the following reasons best explains why chromium's ground state electron configuration is [Ar] 4s^1 3d^5 compared to [Ar] 4s^2 3d^4 predicted by the aufbau principle?"},"del":["a.rj"]}],
 [
-{"i":97533,"m":21,"set":{"q":"Plants in which of the following Gymnosperm phyla would be most suited to desert conditions?","c":true,"c.W":"Gnetophyta","c.X":"Ginkophyta","c.Y":"Cycadophyta","c.Z":"Coniferophyta","a.t":"Gnetophyta","a.l":"W"},"order":["n","qt","q","c","a","s","f"]}]
+{"i":97533,"m":21,"set":{"q":"Plants in which of the following Gymnosperm phyla would be most suited to desert conditions?","c":true,"c.W":"Gnetophyta","c.X":"Ginkgophyta","c.Y":"Cycadophyta","c.Z":"Coniferophyta","a.t":"Gnetophyta","a.l":"W"},"order":["n","qt","q","c","a","s","f"]}]
 ]

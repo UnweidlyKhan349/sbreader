@@ -5,7 +5,7 @@
      node tools/question-scan.js [slug …]   list what it finds (every set
                                             when none is named); exit 1 if any
 
-   1. a known misspelling (tools/misspellings.json, about 800 words that packets
+   1. a known misspelling (tools/misspellings.json, about 1,100 words that packets
       had wrong; add the ones a reader finds) in the question, choices or key;
    2. two choices that read the same;
    3. a question that ends "??", or starts with "Multiple Choice";
@@ -46,7 +46,8 @@ const NAMES = [[/\bbernard['’]s star/i, "Barnard's star"], [/michaelis[- –]m
   [/\bhoffman(?:['’]s)? (?:product|rearrangement|elimination|degradation|rule)/i, 'Hofmann'], [/\btyco brahe/i, 'Tycho Brahe'], [/\bnils bohr/i, 'Niels Bohr'],
   [/\bpascals triangle/i, "Pascal's triangle"], [/\bvalance (?:electron|shell|bond|band)/i, 'valence'], [/\byolk sack\b/i, 'yolk sac'],
   [/\bmoh['’]s\b/i, 'Mohs'], [/\breynold['’]s\b/i, 'Reynolds'], [/\bstoke['’]s\b/i, "Stokes'"], [/\bhuygen['’]s\b/i, "Huygens'"], [/\barchimede['’]s\b/i, "Archimedes'"],
-  [/\bdescarte['’]s\b/i, "Descartes'"], [/\bwein['’]s (?:law|displacement|constant)/i, "Wien's"], [/\bgrave['’]s disease/i, "Graves' disease"], [/\bboyles law/i, "Boyle's law"], [/\bhesse['’]s law/i, "Hess's law"]];
+  [/\bdescarte['’]s\b/i, "Descartes'"], [/\bwein['’]s (?:law|displacement|constant)/i, "Wien's"], [/\bgrave['’]s disease/i, "Graves' disease"], [/\bboyles law/i, "Boyle's law"], [/\bhesse['’]s law/i, "Hess's law"],
+  [/\bamonton['’]s\b/i, "Amontons'"], [/\bgeorge cuvier/i, 'Georges Cuvier'], [/\bphosphorus acid\b/i, 'phosphorous acid']];
 
 // Wrong or missing little words, each a word of its own (December 30, 2026).
 const SLIPS = [[/\b(?:which|all) of following\b/i, 'of the following'], [/(?<!\b(?:to|for|in|at|on|under|along|during|of|by) )\bwhich the following\b/i, 'which of the following'],
@@ -55,7 +56,11 @@ const SLIPS = [[/\b(?:which|all) of following\b/i, 'of the following'], [/(?<!\b
   [/\b(?:of|to|in|by|for|from|with) it['’]s\b/i, 'its'], [/\b(?:a|[a-z]+ing) lense\b/i, 'lens'], [/\bwho['’]s (?:law|name|work|experiment|research|book|equations?|theory|primary|discovery)\b/i, 'whose'],
   [/\ban (?:decrease|new|regular|positive|red|reducing|particle|photon|nucleus|dipole|variable)\b/i, '"an" before a consonant'],
   [/\ba (?:electron|electric|enzyme|element|equilateral|organic|aqueous|ionic|ideal|object|earthquake|axis|animal|acid|atom|ion)\b/, '"a" before a vowel'],
-  [/(?<!\b(?:vitamin|type|hepatitis) )\ba (?:8\d*|11|18)(?:\.\d+)?(?: ?%|[ -]?[a-z]+)/i, '"an" before 8, 11, 18 (a "8 volt battery")'], [/\ban (?:[1-79]|1[02-79]|[2-79]\d)(?![\d,.])[ -]/, '"a" before the number']];
+  [/(?<!\b(?:vitamin|type|hepatitis) )\ba (?:8\d*|11|18)(?:\.\d+)?(?: ?%|[ -]?[a-z]+)/i, '"an" before 8, 11, 18 (a "8 volt battery")'], [/\ban (?:[1-79]|1[02-79]|[2-79]\d)(?![\d,.])[ -]/, '"a" before the number'],
+  // letters said one by one, the first with a vowel sound: "an HR diagram", "an SN2 reaction" (not "a LAN", "a SQUID": said as words)
+  [/(?:^|[\s("])a (?:(?:LC|RC|RLC|LRC|HR|S[Nn][12₁₂]|AC|MHC|NPN|IR|HIV|SO2|SO₂|F2|F₂|RNA|H ?II|HTML|NH3|NH₃|HDTV|MRI|NMR|LED|SDS)\b|SU\()/, '"an" before the letters'],
+  [/\bmillions years\b/i, 'million years'], [/\bwhat the [a-z ]+ called\?/i, 'what is the … called?'],
+  [/\bwhat (?:is|was) (?:magnitude|length|area|volume|velocity|probability|charge|chemical formula) of\b/i, 'what is the …']];
 
 function scan(questions) {
   const found = [];

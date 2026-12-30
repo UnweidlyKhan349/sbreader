@@ -1090,7 +1090,7 @@
 {"rl":"Sep 8 · Palo Alto","r":null,"u":"https://scibowldb.com/tossup/4886","q":[
 {"i":95520,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"The musculoskeletal injury known as Game Keeper’s Thumb or Skier’s Thumb mainly involves a tear to which structure?","c":{"W":"Abductor pollicis muscle","X":"Proximal phalanx","Y":"Metacarpophalangeal joint","Z":"Ulnar collateral ligament"},"a":{"t":"Ulnar collateral ligament","l":"Z"}}]},
 {"rl":"Sep 8 · Palo Alto","r":null,"u":"https://scibowldb.com/tossup/4887","q":[
-{"i":96165,"s":"ess","f":"MC","qt":"tossup","n":3,"q":"Which of the following igneous rocks is felsic?","c":{"W":"Rhyolite","X":"Diorite","Y":"Gabbro","Z":"Komatite"},"a":{"t":"Rhyolite","l":"W"}}]},
+{"i":96165,"s":"ess","f":"MC","qt":"tossup","n":3,"q":"Which of the following igneous rocks is felsic?","c":{"W":"Rhyolite","X":"Diorite","Y":"Gabbro","Z":"Komatiite"},"a":{"t":"Rhyolite","l":"W"}}]},
 {"rl":"Sep 8 · Palo Alto","r":null,"u":"https://scibowldb.com/bonus/4887","q":[
 {"i":95522,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"Besides calcium-rich plagioclase feldspar, what is a dominant mineral that helps compose mafic igneous rocks?","a":{"t":"PYROXENE","ax":["OLIVINE"]}}]},
 {"rl":"Sep 8 · Palo Alto","r":null,"u":"https://scibowldb.com/tossup/4888","q":[
@@ -1186,7 +1186,7 @@
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4913","q":[
 {"i":95563,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"What is the name of the cellular machinery that removes introns?","a":{"t":"Spliceosome","ax":["snRNP"]}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4914","q":[
-{"i":95564,"s":"bio","f":"MC","qt":"tossup","n":8,"q":"Which process is in play when we respond less strongly to repeated stimuli over time?","c":{"W":"Sensory Adaptation","X":"Habituation","Y":"Accomodation","Z":"Maturation"},"a":{"t":"Habituation","l":"X"}}]},
+{"i":95564,"s":"bio","f":"MC","qt":"tossup","n":8,"q":"Which process is in play when we respond less strongly to repeated stimuli over time?","c":{"W":"Sensory Adaptation","X":"Habituation","Y":"Accommodation","Z":"Maturation"},"a":{"t":"Habituation","l":"X"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4914","q":[
 {"i":95565,"s":"bio","f":"MC","qt":"bonus","n":9,"q":"The learning phase during which a conditioned response is established is called:","c":{"W":"Learning","X":"Possession","Y":"Acquisition","Z":"Incubation"},"a":{"t":"Acquisition","l":"Y"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4915","q":[
@@ -1310,7 +1310,7 @@
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4946","q":[
 {"i":95619,"s":"bio","f":"SA","qt":"bonus","n":70,"q":"How many ATP molecules are used in the Calvin cycle to make one glucose molecule?","a":{"t":"18"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4947","q":[
-{"i":96178,"s":"bio","f":"MC","qt":"tossup","n":71,"q":"Who is considered the father of paleontology?","c":{"W":"Marquis de Condorcet","X":"George Cuvier","Y":"Marie Antoinette","Z":"Auguste Comte"},"a":{"t":"George Cuvier","l":"X"}}]},
+{"i":96178,"s":"bio","f":"MC","qt":"tossup","n":71,"q":"Who is considered the father of paleontology?","c":{"W":"Marquis de Condorcet","X":"Georges Cuvier","Y":"Marie Antoinette","Z":"Auguste Comte"},"a":{"t":"Georges Cuvier","l":"X"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4947","q":[
 {"i":95620,"s":"bio","f":"SA","qt":"bonus","n":72,"q":"List the taxonomic groups from least to most specific","a":{"t":"KINGDOM, PHYLUM, CLASS, ORDER, FAMILY, GENUS, SPECIES","ax":["DOMAIN, KINGDOM, PHYLUM, CLASS, ORDER, FAMILY, GENUS, SPECIES"]}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4948","q":[
@@ -2256,7 +2256,7 @@
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5225","q":[
 {"i":96034,"s":"phys","f":"MC","qt":"bonus","n":83,"q":"A Carnot refrigerator runs between a cold reservoir at temperature T_C and a hot reservoir at temperature T_H. You want to increase its coefficient of performance. Of the following, which change results in the greatest increase in the coefficient? The value of ΔT is the same for all changes.","c":{"W":"Raise the temperature of the hot reservoir by ΔT","X":"Raise the temperature of the cold reservoir by ΔT","Y":"Lower the temperature of the hot reservoir by ½ΔT and raise the temperature of the cold reservoir by ½ΔT","Z":"Lower the temperature of the cold reservoir by ΔT"},"a":{"t":"Raise the temperature of the cold reservoir by ΔT","l":"X"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5226","q":[
-{"i":96035,"s":"phys","f":"MC","qt":"tossup","n":84,"q":"Find the angular frequency of oscillations in a LC circuit if the total inductance is 2 henry and the total capacitance is 8 farad.","c":{"W":"1/4","X":"1/2","Y":"1/3","Z":"1/5"},"a":{"t":"1/4","l":"W"}}]},
+{"i":96035,"s":"phys","f":"MC","qt":"tossup","n":84,"q":"Find the angular frequency of oscillations in an LC circuit if the total inductance is 2 henry and the total capacitance is 8 farad.","c":{"W":"1/4","X":"1/2","Y":"1/3","Z":"1/5"},"a":{"t":"1/4","l":"W"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5226","q":[
 {"i":96036,"s":"phys","f":"SA","qt":"bonus","n":85,"q":"An LC circuit has an inductance of 20mH and a capacitance of 5.0 pF. At time t = 0 the charge on the capacitor is 3.0 pC and the current is 7.0mA. The total energy in joules is:","a":{"t":"4.9 × 10^-7","ax":["4.9 × 10^-7 J"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5227","q":[

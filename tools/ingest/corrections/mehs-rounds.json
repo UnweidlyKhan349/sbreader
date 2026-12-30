@@ -342,7 +342,7 @@
 {"i":12548,"m":11,"set":{"q":"What is the relationship between (E) - 2-butene and (Z) - 2-butene?","a.ax":["diastereoisomers"]}},
 {"i":12549,"m":12,"set":{"q":"A current of 33 megaamperes is sent through a straight wire 3 meters under a laptop. Assuming that vacuum permeability is 4π × 10^-7, and giving your answer in teslas rounded to the nearest tenth, what is the magnitude of the magnetic field that the laptop is exposed to from the wire?"}},
 {"i":12550,"m":13,"set":{"a.t":"The spacecraft will re-enter an elliptical orbit around Earth"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":12551,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":12551,"m":14,"set":{"c.X":"Holoparasitism"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12552,"m":15},
 {"i":12553,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12554,"m":17},

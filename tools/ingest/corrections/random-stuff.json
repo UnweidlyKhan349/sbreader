@@ -328,7 +328,7 @@
 {"i":24929,"m":15,"set":{"a.ax":["post-glacial rebound","postglacial rebound","glacial isostatic adjustment"]}},
 {"i":24930,"m":16,"set":{"a.t":"A long loop of Henle, which allows more water to be removed from the filtrate"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24931,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":24932,"m":18,"set":{"a.ax":["dideoxynucleoside triphosphates","dideoxynucleotide triphosphates","dideoxynucleoside triphosphate"]}},
+{"i":24932,"m":18,"set":{"a.t":"DIDEOXYNUCLEOTIDE TRIPHOSPHATES","a.ax":["dideoxynucleoside triphosphates","dideoxynucleotide triphosphates","dideoxynucleoside triphosphate"]}},
 {"i":24933,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":11,"q":"At the end of Sanger sequencing, the sequence that is displayed on the gel electrophoresis results is AATCGATT. What is the DNA sequence of the original strand? Include 3’ and 5’ ends.","a":true,"a.t":"5' AATCGATT 3'","pg":6},"order":["s","f","qt","n","q","a","pg"]},
 {"i":24934,"m":19,"set":{"q":"In a recursive sequence where a(n) = a(n - 1) + a(n - 2), what is a(4) if a(1) equals 1 and a(2) equals 4?"}},
 {"i":24935,"m":20,"set":{"a.ax":["360 minutes"]}},

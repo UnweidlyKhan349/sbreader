@@ -32,7 +32,7 @@
 {"i":29454,"m":29,"set":{"q":"The smooth endoplasmic reticulum detoxifies drugs and other harmful compounds primarily through the addition of what functional group?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29455,"m":30},
 {"i":29456,"m":31,"set":{"q":"Order the following three types of radiation by increasing penetrative power: 1) Alpha; 2) Beta; 3) Gamma.","a.t":"1,2,3"}},
-{"i":29457,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":29457,"m":32,"set":{"c.Z":"Anastomosing"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29458,"m":33,"set":{"q":"Which of the following features is typically found directly above a slump?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29459,"m":34},
 {"i":29460,"m":35},
