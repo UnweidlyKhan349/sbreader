@@ -138,7 +138,7 @@
 {"i":127702,"m":37,"set":{"q":"What process occurs when rubisco binds to O2 instead of CO2?"},"order":["s","f","qt","n","q","a","c"]},
 {"i":127703,"m":38},
 {"i":127704,"m":39},
-{"i":127705,"m":40},
+{"i":127705,"m":40,"set":{"a.ac":["photoelectric work function"]}},
 {"i":127706,"m":41},
 {"i":127707,"m":42},
 {"i":127708,"m":43},

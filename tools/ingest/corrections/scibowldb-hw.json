@@ -1118,7 +1118,7 @@
 [
 {"i":93597,"m":0,"set":{"n":324,"a.ax":["CROWN AND FLINT"],"a.rj":["flint and crown"]}}],
 [
-{"i":93598,"m":0,"set":{"n":325,"a.t":"ERNEST RUTHERFORD","a.ax":["RUTHERFORD","E. Rutherford"]}}],
+{"i":93598,"m":0,"set":{"n":325,"a.t":"ERNEST RUTHERFORD","a.ax":["RUTHERFORD","E. Rutherford"],"a.ac":["Lord Rutherford","Sir Ernest Rutherford"]}}],
 [
 {"i":93599,"m":0,"set":{"n":326,"c.Z":"Leó Szilárd","a.t":"Leó Szilárd"},"sub":{"a":["t","l"]}}],
 [
@@ -1924,7 +1924,7 @@
 [
 {"i":93982,"m":0,"set":{"n":730},"sub":{"a":["t","l"]}}],
 [
-{"i":93983,"m":0,"set":{"n":731,"q":"Bremsstrahlung is common in this phase of matter, due to the presence of free electrons that constantly collide with ions. What phase is it?"}}],
+{"i":93983,"m":0,"set":{"n":731,"q":"Bremsstrahlung is common in this phase of matter, due to the presence of free electrons that constantly collide with ions. What phase is it?","a.ac":["plasma state"]}}],
 [
 {"i":93984,"m":0,"set":{"n":732,"q":"Although plasmas were named by Irving Langmuir, they were first identified in 1879 by this scientist, in an eponymous cathode ray tube. Who was he?","a.ac":["WILLIAM CROOKES"],"a.ax":["CROOKES"]}}],
 [
@@ -2012,7 +2012,7 @@
 [
 {"i":94025,"m":0,"set":{"n":775},"sub":{"a":["t","l"]}}],
 [
-{"i":94026,"m":0,"set":{"n":776,"q":"This British physicist demonstrated the equivalence between heat and other forms of energy with an experiment involving a thermal insulator in which water was spun by a paddle connected to weights on a pulley system. Who was he?","a.ac":["JAMES PRESCOTT JOULE"]}}],
+{"i":94026,"m":0,"set":{"n":776,"q":"This British physicist demonstrated the equivalence between heat and other forms of energy with an experiment involving a thermal insulator in which water was spun by a paddle connected to weights on a pulley system. Who was he?","a.ac":["JAMES PRESCOTT JOULE","James Joule"]}}],
 [
 {"i":94027,"m":0,"set":{"n":777},"sub":{"a":["t","l"]}}],
 [
@@ -2238,7 +2238,7 @@
 [
 {"i":94135,"m":0,"set":{"n":889},"sub":{"a":["t","l"]}}],
 [
-{"i":94136,"m":0,"set":{"n":890,"q":"According to this theory, the laws of physics have the same form in all inertial reference frames and light propagates through empty space with a definite speed independent of the speed of the source or observer. What is the theory?","a.ac":["SPECIAL RELATIVITY"],"a.ax":["SPECIAL THEORY OF RELATIVITY"]}}],
+{"i":94136,"m":0,"set":{"n":890,"q":"According to this theory, the laws of physics have the same form in all inertial reference frames and light propagates through empty space with a definite speed independent of the speed of the source or observer. What is the theory?","a.ac":["SPECIAL RELATIVITY","Einstein's special relativity"],"a.ax":["SPECIAL THEORY OF RELATIVITY"]}}],
 [
 {"i":94137,"m":0,"set":{"n":891},"sub":{"a":["t","l"]}}],
 [
@@ -3136,7 +3136,7 @@
 [
 {"i":96376,"m":0,"set":{"n":1342,"a.ax":["electron, muon, tau","electron, muon and tau neutrinos"]}}],
 [
-{"i":94569,"m":0,"set":{"n":1343,"a.t":"ARCHIMEDES"}}],
+{"i":94569,"m":0,"set":{"n":1343,"a.t":"ARCHIMEDES","a.ac":["Archimedes of Syracuse"]}}],
 [
 {"i":94570,"m":0,"set":{"n":1344,"a.ac":["GRAVITY, ELECTROMAGNETISM, STRONG FORCE, AND WEAK FORCE"],"a.ax":["gravitational, electromagnetic, strong nuclear, weak nuclear","strong, weak, electromagnetic, gravity","strong, weak, electromagnetic, gravitational"]}}],
 [

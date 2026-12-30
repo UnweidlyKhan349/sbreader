@@ -92,7 +92,7 @@
 {"i":69661,"m":44,"set":{"q":"What type of reagent, containing both copper and lithium, couples with alkyl halides to form new carbon-carbon bonds?","a.ax":["GILMAN REAGENT","LITHIUM DIALKYLCUPRATE","ORGANOCUPRATE"]}}],
 [
 {"i":30859,"m":0},
-{"i":30861,"m":2,"set":{"a.ax":["ocean gyre"]}},
+{"i":30861,"m":2,"set":{"a.ac":["NORTH PACIFIC GYRE","oceanic gyre"],"a.ax":["ocean gyre"]}},
 {"i":30863,"m":4,"set":{"q":"Let the integer S be equal to the product of all even integers from 2 to 10, inclusive. If S = x! · 2^y for positive integers x and y, find x + y."}},
 {"i":30864,"m":5,"set":{"q":"What is the remainder when 2^(100^100) is divided by 1000?"}},
 {"i":30865,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -383,7 +383,7 @@
 {"i":31163,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31165,"m":34,"set":{"s":"ess"}},
 {"i":31166,"m":35,"set":{"s":"ess","a.ax":["telluric currents","earth currents"]}},
-{"i":31167,"m":36,"set":{"a.ax":["goitre"]}},
+{"i":31167,"m":36,"set":{"a.ax":["goitre"],"a.ac":["thyroid goiter"]}},
 {"i":31168,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31169,"m":38,"set":{"a.t":"TERRANE","a.ax":["accreted terrane"]}},
 {"i":31170,"m":39,"set":{"f":"MC","q":"Which of the following minerals is least likely to be found in placer deposits?","c":true,"c.W":"Gypsum","c.X":"Gold","c.Y":"Platinum","c.Z":"Wolframite","a.t":"Gypsum","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"]},

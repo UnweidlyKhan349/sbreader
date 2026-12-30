@@ -88,7 +88,7 @@
 {"i":47971,"m":3},
 {"i":47972,"m":4,"set":{"a.ax":["shepherding moon","shepherd satellite"]}},
 {"i":47973,"m":5},
-{"i":47974,"m":6,"set":{"a.ax":["pulmonary surfactant"]}},
+{"i":47974,"m":6,"set":{"a.ax":["pulmonary surfactant"],"a.ac":["lung surfactant"]}},
 {"i":47975,"m":7},
 {"i":47976,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":47977,"m":9},

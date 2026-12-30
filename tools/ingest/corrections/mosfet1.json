@@ -275,7 +275,7 @@
 {"i":33523,"m":23,"set":{"s":"bio","q":"Researchers at the University of Chicago have developed \"flashlights\" to look inside organelles and study how they work. Identify all of the following three organelles that are theorized to have developed from endosymbiosis: 1) Golgi apparatus; 2) Mitochondria; 3) Chloroplast.","a.t":"2 AND 3"}},
 {"i":33524,"m":24,"set":{"q":"Which of the following is NOT necessarily a part of an RLC circuit?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":33525,"m":25,"set":{"q":"Identify all of the following three quantities that can NOT be negative: 1) Acceleration; 2) Speed; 3) Distance.","a.t":"2 AND 3"}},
-{"i":33526,"m":26,"set":{"q":"What enzyme, found in the mesophyll cells of C3 plants, catalyses the carboxylation of RuBP in the Calvin Cycle?","a.t":"RUBISCO","a.ax":["ribulose bisphosphate carboxylase","rubp carboxylase","ribulose-1,5-bisphosphate carboxylase/oxygenase","RuBP carboxylase oxygenase"]}},
+{"i":33526,"m":26,"set":{"q":"What enzyme, found in the mesophyll cells of C3 plants, catalyses the carboxylation of RuBP in the Calvin Cycle?","a.t":"RUBISCO","a.ax":["ribulose bisphosphate carboxylase","rubp carboxylase","ribulose-1,5-bisphosphate carboxylase/oxygenase","RuBP carboxylase oxygenase"],"a.ac":["ribulose bisphosphate carboxylase oxygenase"]}},
 {"i":33527,"m":27,"set":{"q":"Identify all of the following three vitamins that are fat soluble: 1) Vitamin A; 2) Vitamin C; 3) Vitamin D.","a.t":"1 AND 3","a.ax":["a and d"]}},
 {"i":33528,"m":28,"set":{"q":"What meteorological phenomenon is caused by differential heating of land and ocean and leads to seasonal wind shifts that lead to a wet season with frequent precipitation?","a.t":"MONSOON","a.ax":["monsoon winds"]}},
 {"i":33529,"m":29,"set":{"q":"Identify all of the following three minerals that have exactly one plane of cleavage: 1) Biotite; 2) Muscovite; 3) Orthoclase.","a.t":"1 AND 2"}},
@@ -580,7 +580,7 @@
 {"i":69829,"m":22,"set":{"s":"chem","q":"Researchers at UIUC are using acetone to simulate the water-repellant effects of cicada wings. What property describes substances that repel water?","a.t":"HYDROPHOBIC"}}],
 [
 {"i":69830,"m":7,"set":{"q":"A sequence is defined by a_1 = 1, a_2 = 3, and for n greater than 0, a_(n+2) = 3a_(n+1) – 2a_n. What is the value of a_5?","a.t":"31"}},
-{"i":69831,"m":12,"set":{"q":"What quantity equals the area under a curve on a P-V diagram?","a.t":"WORK","a.ax":["work done","work done by the gas"]}},
+{"i":69831,"m":12,"set":{"q":"What quantity equals the area under a curve on a P-V diagram?","a.t":"WORK","a.ax":["work done","work done by the gas"],"a.ac":["net work","net work done"]}},
 {"i":69832,"m":42,"set":{"q":"A point has the coordinates (5, 3). It is reflected across the y-axis and translated 2 units up. What are the coordinates of the new point?","a.t":"(–5, 5)"}}],
 [
 {"i":69834,"m":13,"set":{"q":"The thermal resistance, or R-value, of an insulating material is a measure of how good of an insulator it is. It is defined as the thickness of a material divided by its thermal conductivity. Based on R-value, which of the following combinations would make for the best insulator?","a.t":"Very thick rubber"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

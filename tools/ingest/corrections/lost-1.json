@@ -396,7 +396,7 @@
 {"i":11574,"m":31},
 {"i":11575,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69962,"m":33,"set":{"q":"Which lobe of the brain is responsible for somatosensory processing?"}},
-{"i":11576,"m":34,"set":{"a.ax":["p-wave shadow"]}},
+{"i":11576,"m":34,"set":{"a.ac":["SHADOW ZONE","seismic shadow zone"],"a.ax":["p-wave shadow"]}},
 {"i":11577,"m":35},
 {"i":11578,"m":36},
 {"i":11579,"m":37},

@@ -271,7 +271,7 @@
 {"i":68855,"m":31,"set":{"q":"Identify all of the following three functions that are convex: 1) f(x) = 2x^2 + 3x − 1; 2) f(x) = − log(x); 3) f(x) = √(4x + 5)."}},
 {"i":42675,"m":32},
 {"i":42676,"m":33,"set":{"c.X":"1/E","c.Y":"1/E^2","c.Z":"exp(−E)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42677,"m":34,"set":{"q":"Sudden downdrafts occur when a local stream of air cools rapidly as a result of evaporative cooling during what precipitation event, which is characterized by streaks of rain or snow that evaporate before hitting the ground?"}},
+{"i":42677,"m":34,"set":{"q":"Sudden downdrafts occur when a local stream of air cools rapidly as a result of evaporative cooling during what precipitation event, which is characterized by streaks of rain or snow that evaporate before hitting the ground?","a.ac":["virga rain"]}},
 {"i":42678,"m":35,"set":{"a.ax":["braided river","braided channels"]}},
 {"i":42679,"m":36,"set":{"q":"Order the following three carbonyl reducing agents by increasing reactivity: 1) Sodium cyanoborohydride; 2) Sodium borohydride; 3) Lithium aluminum hydride.","a.ax":["nabh3cn, nabh4, lialh4"],"a.rj":["3, 2, 1"]}},
 {"i":42680,"m":37,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

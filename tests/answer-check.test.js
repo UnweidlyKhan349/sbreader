@@ -1575,3 +1575,42 @@ test('a plus sign can be a word but not left out, and one value is not a ranking
   const rank = 'Order the following three latitudes by increasing sea-level pressure: 1) 30 degrees; 2) 60 degrees; 3) 90 degrees';
   for (const [typed, want] of [['2, 3, 1', 'right'], ['60, 90, 30', 'right'], ['three', 'wrong'], ['3,', 'wrong']]) assert.equal(grade('2, 3, 1', typed, rank, ['60, 90, 30']), want, typed);
 });
+
+test('words around the whole key: right when they add nothing, wrong when they name something else, otherwise Close', () => {
+  const grade = (key, typed, question) => {
+    const r = checkAnswer({ ...sa(key), question }, typed);
+    return r.correct ? 'right' : r.close ? 'close' : 'wrong';
+  };
+  const right = [
+    ['NITROGEN', 'nitrogen gas', 'What is the most abundant gas in the atmosphere?'],
+    ['OXYGEN', 'molecular oxygen', 'In cellular respiration, what is the final electron acceptor?'],
+    ['PYRUVATE', 'pyruvate ion', 'What is the end product of glycolysis?'],
+    ['VESUVIUS', 'Mount Vesuvius', 'What volcano erupted in 79 AD?'],
+    ['KARMAN LINE', 'von Karman line', 'What is the boundary between the atmosphere and outer space?'],
+    ['ANGULAR MOMENTUM', 'conservation of angular momentum', "Kepler's second law is a consequence of the conservation of what quantity?"],
+    ['PROTONS', 'the number of protons', 'The atomic number represents the number of what in an atom?'],
+    ['INCREASES', 'it increases', 'What happens to the speed of sound as the temperature increases?'],
+    ['NONE', 'there are none', 'How many real roots does x^4 + 1 have?'],
+    ['LIVER', 'in the liver', 'Where is bile made?'],
+  ];
+  const wrong = [
+    ['SODIUM', 'sodium chloride', 'What element has the symbol Na?'],
+    ['NITROGEN', 'nitrogen dioxide', 'What element makes up most of the atmosphere?'],
+    ['HYDROGEN', 'hydrogen bond', 'What element is the lightest?'],
+    ['INSULIN', 'insulin receptor', 'What hormone lowers blood sugar?'],
+    ['HEART', 'heart attack', 'What organ pumps blood?'],
+    ['NEUTRON', 'neutron star', 'What particle has no charge?'],
+  ];
+  const close = [
+    ['ZINC', 'copper and zinc', 'What metal is the anode?'],
+    ['SUPERNOVA', 'type II supernova', 'What event made the Crab Nebula?'],
+    ['HYDROGEN', 'hydrogen gas', 'What metallic element makes up the inside of Jupiter?'],
+    ['OXYGEN', 'diatomic oxygen', "What is the most common element in the Earth's crust?"],
+    ['IRON', 'iron oxide', 'What gives Mars its red color?'],
+    ['HYDROGEN CYANIDE', 'hydrogen cyanide ion', 'What poison smells of almonds?'],
+    ['POSITRON', 'positron emission', 'What is given off in beta plus decay?'],
+  ];
+  for (const [list, want] of [[right, 'right'], [wrong, 'wrong'], [close, 'close']]) {
+    for (const [key, typed, asked] of list) assert.equal(grade(key, typed, asked), want, `${typed} for ${key}`);
+  }
+});

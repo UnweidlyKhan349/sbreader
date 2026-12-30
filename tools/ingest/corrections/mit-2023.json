@@ -347,7 +347,7 @@
 {"i":15986,"m":25,"set":{"q":"Oscillating or nodding motion can be observed along the axis of rotation of the Earth. What term describes this type of motion that is driven by tidal forces which leads to variations in the speed of precession of the equinoxes over time?"}},
 {"i":15987,"m":26,"set":{"a.ax":["one eighth"]}},
 {"i":15988,"m":27},
-{"i":15989,"m":28,"set":{"s":"phys","q":"Scientists at MIT’s Plasma Science and Fusion Lab are studying the various challenges associated with achieving nuclear fusion. One popular approach for nuclear fusion is magnetic confinement, in which the fuel is heated to hundreds of millions of degrees. What state of matter is this fuel in?"}},
+{"i":15989,"m":28,"set":{"s":"phys","q":"Scientists at MIT’s Plasma Science and Fusion Lab are studying the various challenges associated with achieving nuclear fusion. One popular approach for nuclear fusion is magnetic confinement, in which the fuel is heated to hundreds of millions of degrees. What state of matter is this fuel in?","a.ac":["plasma phase"]}},
 {"i":15990,"m":29,"set":{"s":"phys","q":"Physicists in MIT’s Jarillo-Herrero laboratory are studying twist angles in 2-D layered materials that introduce emergent properties. What type of pattern are the scientists studying in these materials?","a.t":"Moiré patterns"}},
 {"i":15991,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15992,"m":31,"set":{"q":"Identify all of the following three reactions whose chemical driving force is enthalpy under standard conditions: 1) Cl2 + H2 → 2 HCl 2) N2 + 3 H2 → 2 NH3 3) O2 → 2 O"}},

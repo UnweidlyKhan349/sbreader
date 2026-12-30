@@ -407,7 +407,7 @@
 {"i":3436,"m":11},
 {"i":3437,"m":12,"set":{"a.ax":["coordinate bond","dative covalent bond"]}},
 {"i":69532,"m":13,"set":{"q":"On a cubic unit cell, there are atoms on ALL of the corners, 4 of the faces, and in the center. How many atoms are contained within this unit cell?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3438,"m":14,"set":{"a.ax":["net work","work done","work done by the engine"]}},
+{"i":3438,"m":14,"set":{"a.ax":["net work","work done","work done by the engine"],"a.ac":["net work done"]}},
 {"i":3439,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3440,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":10,"q":"Rank the following 3 components of the Sun’s atmosphere in terms of INCREASING temperature: I. Chromosphere II. Corona III. Photosphere","a":true,"a.t":"III, I, II","pg":5},"order":["s","f","qt","n","q","a","pg"]},
 {"i":3441,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":10,"q":"Joy has just discovered 2 new planets: Thanksgivin and Christma. She observes that the period of Thanksgivin is X years and it’s semimajor axis is Y AU. She’s also determined that the period of Christma is 8X years, but she’s having trouble locating Christma. Based on this data, in terms of Y, what is the semimajor axis of Christma?","a":true,"a.t":"4Y","pg":6},"order":["s","f","qt","n","q","a","pg"]},

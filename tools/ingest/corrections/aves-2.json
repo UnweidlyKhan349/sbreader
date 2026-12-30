@@ -45,7 +45,7 @@
 {"i":36156,"m":1,"set":{"q":"Identify all of the following three ions that may experience increased membrane permeability in the postsynaptic neuron after the binding of GABA: 1) Na^(+) 2) K^(+) 3) Cl^(–)"}},
 {"i":36157,"m":2,"set":{"q":"What is the sum from n = 0 to n = 11 of e^(i * π * n / 6)?"}},
 {"i":36158,"m":3,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":36159,"m":4,"set":{"a.t":"Coordinate bond","a.ax":["coordinate covalent bond"]}},
+{"i":36159,"m":4,"set":{"a.t":"Coordinate bond","a.ac":["Dative","dative covalent bond"],"a.ax":["coordinate covalent bond"]}},
 {"i":36160,"m":5},
 {"i":36161,"m":6},
 {"i":36162,"m":7},

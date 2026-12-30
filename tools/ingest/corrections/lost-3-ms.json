@@ -34,11 +34,11 @@
 {"i":97067,"m":31,"set":{"a.ax":["third law","law of action and reaction","third law of motion"]},"order":["s","qt","n","f","q","a"]},
 {"i":97068,"m":32,"set":{"q":"Solve the following equation for x: (x-3)/(x+5)=2","a.t":"-13"},"order":["s","qt","n","f","q","a"]},
 {"i":97069,"m":33,"set":{"q":"Brandon buys three Boba Teas, worth 5.50, 4.00, and 2.50. If he received 3.00 change, how much did Brandon pay?","a.t":"$15","a.ax":["15 dollars"]},"order":["s","qt","n","f","q","a"]},
-{"i":97070,"m":34,"order":["s","qt","n","f","q","a"]},
+{"i":97070,"m":34,"set":{"a.ac":["carrying capacity K"]},"order":["s","qt","n","f","q","a"]},
 {"i":97071,"m":35,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":97072,"m":36,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":97073,"m":37,"set":{"a.ax":["reduction reaction"]},"order":["s","qt","n","f","q","a"]},
-{"i":97074,"m":38,"set":{"q":"Though they can fuse deuterium, what failed, substellar objects lack the ability to fuse hydrogen in their cores?"},"order":["s","qt","n","f","q","a"]},
+{"i":97074,"m":38,"set":{"q":"Though they can fuse deuterium, what failed, substellar objects lack the ability to fuse hydrogen in their cores?","a.ac":["BROWN DWARF","brown dwarf star"]},"order":["s","qt","n","f","q","a"]},
 {"i":97075,"m":39,"order":["s","qt","n","f","q","a"]},
 {"i":118049,"m":40,"order":["s","qt","n","f","q","a"]},
 {"i":118050,"m":41,"set":{"q":"Classic large language models like Gemini and ChatGPT break down text into small fragments, each representing a vector embedding. What is the name for these fragments, which are often only part of a word?"},"order":["s","qt","n","f","q","a"]}],
@@ -72,7 +72,7 @@
 {"i":97102,"m":26,"set":{"q":"Which of the following bases will fully deprotonate a diprotic acid in equal concentrations with the diprotic acid?"},"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":97103,"m":27,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":97104,"m":28,"set":{"q":"According to the nebular theory, order the following 3 stages during the formation of the solar system in chronological order: 1) Protoplanetary disk; 2) Protoplanet formation; 3) Formation of the Sun"},"order":["s","qt","n","f","q","a"]},
-{"i":97105,"m":29,"set":{"a.ax":["ocean gyres"]},"order":["s","qt","n","f","q","a"]},
+{"i":97105,"m":29,"set":{"a.ax":["ocean gyres"],"a.ac":["oceanic gyres"]},"order":["s","qt","n","f","q","a"]},
 {"i":97106,"m":30,"set":{"a.t":"Triple Point","a.ax":["triple point of water"]},"order":["s","qt","n","f","q","a"]},
 {"i":97107,"m":31,"set":{"q":"What type of matter is exhibited after a material is heated past its critical point?","a.t":"Supercritical fluid","a.ax":["supercritical"]},"order":["s","qt","n","f","q","a"]},
 {"i":97108,"m":32,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
@@ -244,7 +244,7 @@
 {"i":97262,"m":26,"set":{"c.X":"Fluorine has an electronegativity too high"},"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":118024,"m":27,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}}],
 [
-{"i":97263,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":14,"q":"State all of the following 3 descriptions of a step in a multi-step reaction that would describe a step that would affect the rate constant if the steady state approximation were implemented: 1) Slow; 2) Fast unfavorable; 3) Fast","a":true,"a.t":"1, 2"},"order":["s","qt","n","f","q","a"]}],
+{"i":97263,"m":27,"order":["s","qt","n","f","q","a"]}],
 [
 {"i":97264,"m":28,"order":["s","qt","n","f","q","a"]},
 {"i":97265,"m":29,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
@@ -504,7 +504,7 @@
 {"i":97514,"m":32,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":97515,"m":33,"set":{"q":"Dr. Campbell Biology is looking to investigate subduction zone features. He starts on the coast, and then ventures out into the ocean by passing through a subduction zone. Order the following four features by first to last in the order that Dr. Campbell Biology would see them: 1) Deep Trench; 2) Backarc Basin; 3) Forearc Basin; 4) Volcanic Front"},"order":["s","qt","n","f","q","a"]}],
 [
-{"i":97462,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":14,"q":"State all of the following 3 statements which are true about phosphorous acid or H3PO3: 1) It is triprotic; 2) It is a weak acid; 3) It is a stronger acid than phosphoric acid","a":true,"a.t":"2, 3"},"order":["s","qt","n","f","q","a"]},
-{"i":97471,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":18,"q":"A wild type fruit fly homozygous for both gray body and normal wings mates with a mutant homozygous recessive for black body and vestigial wings. The resulting offspring all have gray body and normal wings. When the F1 generation is crossed with another homozygous recessive fruit fly, it results in 698 fruit flies with gray bodies and normal wings, 322 with gray bodies and vestigial wings, 278 with black bodies and normal wings, and 702 with black bodies and vestigial wings. In map units, how far apart are the genes for body color and wing type on the chromosome?","a":true,"a.t":"30"},"order":["s","qt","n","f","q","a"]},
-{"i":97472,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":19,"q":"Graphite is an allotrope of carbon containing graphene sheets on top of each other. How many different bond lengths does graphite have between covalently bonded carbon atoms?","c":true,"c.W":"1","c.X":"2","c.Y":"3","c.Z":"4","a":true,"a.t":"1","a.l":"W"},"order":["s","qt","n","f","q","c","a"]}]
+{"i":97462,"m":26,"set":{"q":"State all of the following 3 statements which are true about phosphorous acid or H3PO3: 1) It is triprotic; 2) It is a weak acid; 3) It is a stronger acid than phosphoric acid"},"order":["s","qt","n","f","q","a"]},
+{"i":97471,"m":35,"order":["s","qt","n","f","q","a"]},
+{"i":97472,"m":36,"set":{"q":"Graphite is an allotrope of carbon containing graphene sheets on top of each other. How many different bond lengths does graphite have between covalently bonded carbon atoms?"},"order":["s","qt","n","f","q","c","a"]}]
 ]

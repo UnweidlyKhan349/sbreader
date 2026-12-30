@@ -356,7 +356,7 @@
 {"i":55031,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Which type of ground tissue has a primary cell wall that is unevenly thickened and provides flexible mechanical support?","a":{"t":"Collenchyma","l":"X"},"c":{"W":"Parenchyma","X":"Collenchyma","Y":"Sclerenchyma","Z":"Procambium"},"pg":1},
 {"i":55032,"s":"bio","f":"MC","qt":"bonus","n":1,"q":"What type of cell junction functions as a rivet, linking epithelial cells into sheets?","a":{"t":"Desmosome","l":"Y"},"c":{"W":"Gap junction","X":"Tight junction","Y":"Desmosome","Z":"Adherens junction"},"pg":1},
 {"i":55033,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"How many sigma bonds are contained in the nitrate ion?","a":{"t":"3"},"pg":2},
-{"i":55034,"s":"ess","f":"SA","qt":"tossup","n":3,"q":"What is the name of the large depression formed by a volcano’s magma chamber collapsing post-eruption?","a":{"t":"CALDERA"},"pg":2},
+{"i":55034,"s":"ess","f":"SA","qt":"tossup","n":3,"q":"What is the name of the large depression formed by a volcano’s magma chamber collapsing post-eruption?","a":{"t":"CALDERA","ac":["volcanic caldera"]},"pg":2},
 {"i":55035,"s":"ess","f":"SA","qt":"bonus","n":3,"q":"How many atmospheric cells are located in each hemisphere?","a":{"t":"3"},"pg":2},
 {"i":55036,"s":"math","f":"SA","qt":"tossup","n":4,"q":"What is the area of the region bounded by the lines y = 0, x = 0, x = 4, and y = x + 2?","a":{"t":"16"},"pg":3},
 {"i":55037,"s":"math","f":"MC","qt":"bonus","n":4,"q":"What is the sum of the distinct prime factors of 2022?","a":{"t":"342","l":"Z"},"c":{"W":"1013","X":"4056","Y":"3036","Z":"342"},"pg":3},

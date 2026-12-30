@@ -42,7 +42,7 @@
 {"i":18501,"m":41,"set":{"a.ax":["1.2^2"]}},
 {"i":18502,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18503,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":18504,"m":44,"set":{"a.ax":["work done"]}},
+{"i":18504,"m":44,"set":{"a.ax":["work done"],"a.ac":["net work","net work done","work done by the gas"]}},
 {"i":18505,"m":45}],
 [
 {"i":18506,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

@@ -67,7 +67,7 @@
 {"i":27949,"m":29},
 {"i":27950,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":27951,"m":31,"set":{"a.t":"3,4"}},
-{"i":27952,"m":32,"set":{"a.ax":["frequency factor"]}},
+{"i":27952,"m":32,"set":{"a.ax":["frequency factor"],"a.ac":["Arrhenius pre-exponential factor"]}},
 {"i":27953,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":27954,"m":34,"set":{"q":"Earendal is a star observed by the JWST and holds the record for the farthest star ever observed. Despite the fact that it is over 26 billion light years away, JWST could make it out due to the large galaxy cluster in front of it. What phenomenon predicted by general relativity explains how Earendal can be seen?","a.ax":["gravitational lens","lensing","gravity lensing"]}},
 {"i":27955,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

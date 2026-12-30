@@ -1118,7 +1118,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6896","q":[
 {"i":93597,"s":"phys","f":"SA","qt":"bonus","n":324,"q":"Name, in order, the two kinds of glass commonly used to produce an achromatic doublet by combining a biconvex lens of the first with a biconcave lens of the second.","a":{"t":"CROWN GLASS AND FLINT GLASS","ax":["CROWN AND FLINT"],"rj":["flint and crown"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6897","q":[
-{"i":93598,"s":"phys","f":"SA","qt":"tossup","n":325,"q":"Who began using the terms \"alpha\", \"beta\", and \"gamma\" when referring to radiation?","a":{"t":"ERNEST RUTHERFORD","ax":["RUTHERFORD","E. Rutherford"]}}]},
+{"i":93598,"s":"phys","f":"SA","qt":"tossup","n":325,"q":"Who began using the terms \"alpha\", \"beta\", and \"gamma\" when referring to radiation?","a":{"t":"ERNEST RUTHERFORD","ax":["RUTHERFORD","E. Rutherford"],"ac":["Lord Rutherford","Sir Ernest Rutherford"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6897","q":[
 {"i":93599,"s":"phys","f":"MC","qt":"bonus","n":326,"q":"This man was first to conceive the idea of a nuclear chain reaction, and worked with Enrico Fermi to produce the first one in 1942.","c":{"W":"Hans Bethe","X":"George Gamow","Y":"Otto Robert Frisch","Z":"Leó Szilárd"},"a":{"t":"Leó Szilárd","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6898","q":[
@@ -1924,7 +1924,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7107","q":[
 {"i":93982,"s":"phys","f":"MC","qt":"bonus","n":730,"q":"To create a n-type semiconductor, another substance will be added to the original semimetal in a process called doping. In a n-type semiconductor, what is the relationship between an atom of the semimetal and an atom of the dopant?","c":{"W":"the dopant atoms are more numerous than the semiconductor atoms","X":"the dopant is isoelectronic with the semimetal","Y":"the dopant has more valence electrons than the semimetal","Z":"the dopant has fewer valence electrons than the semimetal"},"a":{"t":"the dopant has more valence electrons than the semimetal","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7108","q":[
-{"i":93983,"s":"phys","f":"SA","qt":"tossup","n":731,"q":"Bremsstrahlung is common in this phase of matter, due to the presence of free electrons that constantly collide with ions. What phase is it?","a":{"t":"PLASMA"}}]},
+{"i":93983,"s":"phys","f":"SA","qt":"tossup","n":731,"q":"Bremsstrahlung is common in this phase of matter, due to the presence of free electrons that constantly collide with ions. What phase is it?","a":{"t":"PLASMA","ac":["plasma state"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7108","q":[
 {"i":93984,"s":"phys","f":"SA","qt":"bonus","n":732,"q":"Although plasmas were named by Irving Langmuir, they were first identified in 1879 by this scientist, in an eponymous cathode ray tube. Who was he?","a":{"t":"SIR WILLIAM CROOKES","ac":["WILLIAM CROOKES"],"ax":["CROOKES"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7109","q":[
@@ -2012,7 +2012,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7131","q":[
 {"i":94025,"s":"phys","f":"MC","qt":"tossup","n":775,"q":"Approximately how many Joules and calories are in a BTU?","c":{"W":"1055 Joules, 252.0 calories","X":"4.186 Joules, 25.2 calories","Y":"94.78 Joules, 39.68 calories","Z":"1055 Joules, 3.968 calories"},"a":{"t":"1055 Joules, 252.0 calories","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7131","q":[
-{"i":94026,"s":"phys","f":"SA","qt":"bonus","n":776,"q":"This British physicist demonstrated the equivalence between heat and other forms of energy with an experiment involving a thermal insulator in which water was spun by a paddle connected to weights on a pulley system. Who was he?","a":{"t":"JOULE","ac":["JAMES PRESCOTT JOULE"]}}]},
+{"i":94026,"s":"phys","f":"SA","qt":"bonus","n":776,"q":"This British physicist demonstrated the equivalence between heat and other forms of energy with an experiment involving a thermal insulator in which water was spun by a paddle connected to weights on a pulley system. Who was he?","a":{"t":"JOULE","ac":["JAMES PRESCOTT JOULE","James Joule"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7132","q":[
 {"i":94027,"s":"phys","f":"MC","qt":"tossup","n":777,"q":"Two 5-Ohm resistors are connected in series to a 12 volt battery. What is the total power dissipated in the circuit?","c":{"W":"14.4 Watts","X":"28.8 Watts","Y":"33.6 Watts","Z":"56 Watts"},"a":{"t":"14.4 Watts","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7132","q":[
@@ -2238,7 +2238,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7191","q":[
 {"i":94135,"s":"phys","f":"MC","qt":"tossup","n":889,"q":"What term is most often used to describe the bending of light around a corner or the spreading out of light as it passes through narrow slits?","c":{"W":"refraction","X":"reflection","Y":"diffraction","Z":"polarization"},"a":{"t":"diffraction","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7191","q":[
-{"i":94136,"s":"phys","f":"SA","qt":"bonus","n":890,"q":"According to this theory, the laws of physics have the same form in all inertial reference frames and light propagates through empty space with a definite speed independent of the speed of the source or observer. What is the theory?","a":{"t":"EINSTEIN'S SPECIAL THEORY OF RELATIVITY","ac":["SPECIAL RELATIVITY"],"ax":["SPECIAL THEORY OF RELATIVITY"]}}]},
+{"i":94136,"s":"phys","f":"SA","qt":"bonus","n":890,"q":"According to this theory, the laws of physics have the same form in all inertial reference frames and light propagates through empty space with a definite speed independent of the speed of the source or observer. What is the theory?","a":{"t":"EINSTEIN'S SPECIAL THEORY OF RELATIVITY","ac":["SPECIAL RELATIVITY","Einstein's special relativity"],"ax":["SPECIAL THEORY OF RELATIVITY"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7192","q":[
 {"i":94137,"s":"phys","f":"MC","qt":"tossup","n":891,"q":"A spring hangs from a ceiling, initially at equilibrium. When a mass of 1.5 kg is attached to it, the spring stretches an additional 4.0 meters. What is the spring constant?","c":{"W":"3.0 N/m","X":"3.8 N/m","Y":"4.5 N/m","Z":"5.3 N/m"},"a":{"t":"3.8 N/m","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7192","q":[
@@ -3136,7 +3136,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7429","q":[
 {"i":96376,"s":"phys","f":"SA","qt":"bonus","n":1342,"q":"Name the three types of neutrinos.","a":{"t":"ELECTRON NEUTRINO, TAU NEUTRINO, MUON NEUTRINO","ax":["electron, muon, tau","electron, muon and tau neutrinos"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7430","q":[
-{"i":94569,"s":"phys","f":"SA","qt":"bonus","n":1343,"q":"Which scientist originated the idea of a simple machine and discovered the principle of mechanical advantage?","a":{"t":"ARCHIMEDES"}}]},
+{"i":94569,"s":"phys","f":"SA","qt":"bonus","n":1343,"q":"Which scientist originated the idea of a simple machine and discovered the principle of mechanical advantage?","a":{"t":"ARCHIMEDES","ac":["Archimedes of Syracuse"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7431","q":[
 {"i":94570,"s":"phys","f":"SA","qt":"tossup","n":1344,"q":"What are the four fundamental forces in nature?","a":{"t":"GRAVITY, ELECTROMAGNETISM, STRONG, WEAK","ac":["GRAVITY, ELECTROMAGNETISM, STRONG FORCE, AND WEAK FORCE"],"ax":["gravitational, electromagnetic, strong nuclear, weak nuclear","strong, weak, electromagnetic, gravity","strong, weak, electromagnetic, gravitational"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7431","q":[

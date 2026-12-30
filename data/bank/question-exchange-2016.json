@@ -1026,7 +1026,7 @@
 {"rl":"Sep 22 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4868","q":[
 {"i":96159,"s":"ess","f":"MC","qt":"tossup","n":1,"q":"The Coriolis Effect deflects winds in the Northern Hemisphere:","c":{"W":"To the west","X":"To the east","Y":"To the left","Z":"To the right"},"a":{"t":"To the right","l":"Z"}}]},
 {"rl":"Sep 22 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4868","q":[
-{"i":95494,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"Sometimes a shaft of precipitation falling from a cloud may evaporate before reaching the ground. What is this known as?","a":{"t":"Virga"}}]},
+{"i":95494,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"Sometimes a shaft of precipitation falling from a cloud may evaporate before reaching the ground. What is this known as?","a":{"t":"Virga","ac":["virga rain"]}}]},
 {"rl":"Sep 22 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4869","q":[
 {"i":96160,"s":"chem","f":"SA","qt":"bonus","n":3,"q":"Using arene substitution patterns, what is another name for 1,4-Dimethylbenzene?","a":{"t":"Para-xylene","ax":["p-xylene"]}}]},
 {"rl":"Sep 22 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4870","q":[
@@ -1576,7 +1576,7 @@
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5024","q":[
 {"i":95723,"s":"chem","f":"MC","qt":"tossup","n":115,"q":"The number of degrees of freedom of a triatomic molecule is:","c":{"W":"1","X":"3","Y":"6","Z":"9"},"a":{"t":"9","l":"Z"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5024","q":[
-{"i":95724,"s":"chem","f":"SA","qt":"bonus","n":116,"q":"The internal energy of an ideal gas depends on which of the following: temperature, pressure, volume.","a":{"t":"Temperature","ax":["temp","absolute temperature"]}}]},
+{"i":95724,"s":"chem","f":"SA","qt":"bonus","n":116,"q":"The internal energy of an ideal gas depends on which of the following: temperature, pressure, volume.","a":{"t":"Temperature","ax":["temp","absolute temperature"],"ac":["Kelvin temperature"]}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5025","q":[
 {"i":95725,"s":"chem","f":"MC","qt":"bonus","n":117,"q":"An ideal monatomic gas has a molar specific heat Cv at constant volume of:","c":{"W":"R","X":"3R/2","Y":"5R/2","Z":"7R/2"},"a":{"t":"3R/2","l":"X"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5026","q":[

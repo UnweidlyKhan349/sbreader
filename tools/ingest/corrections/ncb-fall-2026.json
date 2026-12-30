@@ -85,7 +85,7 @@
 {"i":87847,"m":4,"set":{"a.t":"1, 3, 2"}},
 {"i":87848,"m":5,"set":{"a.ax":["HH equation"]}},
 {"i":87849,"m":6},
-{"i":87850,"m":7,"set":{"q":"What is the name of the amount of energy required to eject an electron from a metal?"}},
+{"i":87850,"m":7,"set":{"q":"What is the name of the amount of energy required to eject an electron from a metal?","a.ac":["photoelectric work function"]}},
 {"i":87851,"m":8,"set":{"q":"1 mol of a standard carbohydrate of formula (CH2O)_n is combusted with excess oxygen producing 88 g of carbon dioxide. How many total atoms are present in the carbohydrate?"}},
 {"i":87852,"m":9,"set":{"a.ax":["termination step"]}},
 {"i":87853,"m":10},

@@ -245,7 +245,7 @@
 {"i":43778,"m":28,"set":{"c.Z":"UBE4B"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43779,"m":29,"set":{"a.ax":["F-box family","F-box"]}},
 {"i":45183,"m":30,"set":{"c.W":"molar heats of vaporization of components are nearly equal","c.X":"linear crystal growth rate depends on the degree of supersaturation","c.Y":"linear crystal growth rate does not depend on the crystal size","a.t":"linear crystal growth rate does not depend on the crystal size"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":43780,"m":31},
+{"i":43780,"m":31,"set":{"a.ac":["CONSTANT PRESSURE","isobaric process"]}},
 {"i":43781,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":17,"q":"Which of the following conditions is NOT caused by infection by a prion?","c":true,"c.W":"Creutzfeldt-Jakob Disease","c.X":"Mad Cow Disease","c.Y":"Charcot -Marie-Tooth Disease","c.Z":"Fatal Familial Insomnia","a":true,"a.t":"Charcot -Marie-Tooth Disease","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":43782,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":17,"q":"Fatal familial insomnia is a rare neurodegenerative disease. A patient exhibiting symptoms of fatal familial insomnia, or any other heritable neurodegenerative prion disease, is likely to have a mutation in what gene?","a":true,"a.t":"PRNP","a.ac":["PRION PROTEIN","CD230","CLUSTER OF DIFFERENTIATION 230"]},"order":["s","f","qt","n","q","a"]},
 {"i":43783,"m":32,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
