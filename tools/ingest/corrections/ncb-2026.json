@@ -226,7 +226,7 @@
 {"i":44006,"m":10,"set":{"a.t":"0"}},
 {"i":44007,"m":11,"set":{"q":"Rank the following 3 compounds by increasing bond length: 1) O2^+ 2) O2^- 3) O2","a.t":"1, 3, 2","a.ax":["o2+, o2, o2-"]}},
 {"i":44008,"m":12,"set":{"a.t":"Sodium Chloride"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":44009,"m":13,"set":{"q":"Acetone reacts with Iodine in acid catalyzed conditions to replace the alpha proton of Acetone with iodine. This reaction has rate law: k[Acetone][H^+] . If the concentration of Acetone is halved, and the pH decreases by 1, by what factor does the rate of the reaction increase?","a.t":"5","a.ax":["5x"]}},
+{"i":44009,"m":13,"set":{"q":"Acetone reacts with Iodine in acid catalyzed conditions to replace the alpha proton of Acetone with iodine. This reaction has rate law: k[Acetone][H^+]. If the concentration of Acetone is halved, and the pH decreases by 1, by what factor does the rate of the reaction increase?","a.t":"5","a.ax":["5x"]}},
 {"i":44010,"m":14,"set":{"a.t":"3"}},
 {"i":44011,"m":16,"set":{"a.t":"the pH will be greater than 7"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":44012,"m":17,"set":{"a.t":"Sodium Carbonate and Hydrochloric acid"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

@@ -652,3 +652,8 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Another 355 questions have a misspelled or missing word put right ("Camplyobacter", "Swartzchild", "Murchinson meteorite", "a HR diagram"), found by holding every rare word in the bank against a dictionary.
 - More ways to type a right answer count: "statements 1 and 3" for 1 AND 3, "52 square cm" and "52 cm2" for an area, "40000 N/m^2" for pascals, "negative root 5" for −√5, "class > order > family", "ben franklin" for BENJAMIN FRANKLIN and "not defined" for UNDEFINED.
 - Three kinds of wrong answer no longer pass: a minus typed before a root ("-√5" for √5 T), "7 mm" for 7 m², and the right number in another unit of the same kind ("200 atm" for 200 torr), which is Close.
+- A number typed with the wrong unit no longer passes because the question mentions that unit somewhere: "28 seconds" for 28 on "how many meters per second", "50 A" on "how many grams". About 150 questions took one.
+- The unit asked for counts however its symbols are written: "40 kg*m/s", "2.5 g/mL" for grams per cubic centimeter, "50 J/K", "7 m/s2".
+- More ways to type a right answer count: "10rt3" for 10√3, "between 0 and 14" for 0 TO 14, "a neutron turns into a proton", "none" for 0 ONLY, and the items of a ranking without the word they share ("sulfuric, hydrochloric, acetic").
+- "I only" no longer passes for II ONLY or IV ONLY on a few questions that name scientists.
+- About 170 questions read better: missing apostrophes ("Archimedes principle"), a comma where a sentence ended, a space before a full stop, and a minus sign shown as a hyphen ("the line-x + y-1 = 0").

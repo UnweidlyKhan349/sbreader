@@ -130,7 +130,7 @@
 [
 {"i":95081,"m":0,"set":{"n":2,"a.ax":["IFN"]}}],
 [
-{"i":95082,"m":0,"set":{"n":3,"a.t":"CHARLES'S LAW","a.ac":["CHARLES' LAW","CHARLES LAW"]}}],
+{"i":95082,"m":0,"set":{"n":3,"a.t":"CHARLES'S LAW","a.ac":["CHARLES' LAW","CHARLES’S LAW"]}}],
 [
 {"i":95083,"m":0,"set":{"n":4,"a.ac":["BOILS"],"a.ax":["IT BOILS","BOILING"]}}],
 [
@@ -1808,7 +1808,7 @@
 [
 {"i":95824,"m":0,"set":{"n":84},"sub":{"a":["t","l"]}}],
 [
-{"i":95825,"m":0,"set":{"n":85}}],
+{"i":95825,"m":0,"set":{"n":85,"q":"What is the time from when a star crosses an observer’s meridian until the same star next crosses the observer's meridian called?"}}],
 [
 {"i":95826,"m":0,"set":{"n":86,"c.Z":"Different star constellations are seen from Earth at different times of the year","a.t":"Different star constellations are seen from Earth at different times of the year"},"sub":{"a":["t","l"]}}],
 [
@@ -2176,7 +2176,7 @@
 [
 {"i":95997,"m":0,"set":{"n":42,"a.t":"ULTRAVIOLET CATASTROPHE","a.ax":["rayleigh-jeans catastrophe"]}}],
 [
-{"i":95998,"m":0,"set":{"n":43,"c.Y":"Planck's Law"},"sub":{"a":["t","l"]}}],
+{"i":95998,"m":0,"set":{"n":43,"c.Y":"Planck's Law","c.Z":"Kirchhoff’s Law"},"sub":{"a":["t","l"]}}],
 [
 {"i":96261,"m":0,"set":{"n":44,"a.ax":["gauss's law of electricity","Gauss's law for electricity","Gauss's law for electric fields"]}}],
 [

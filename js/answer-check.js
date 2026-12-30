@@ -5775,7 +5775,7 @@ YEAST YIELD YOLK YORK YOUR YTTERBIUM YTTRIUM ZAMS ZENO ZERO ZETA ZETTA ZIPPER ZO
     const aged = t.match(/^(\d+(?:\.\d+)?)\s+years?(?:[\s-]+(?:old|of age))?$/i);
     if (aged && /\b(?:what age|how old)\b/i.test(q) && !/\bin (?:months|days|weeks|hours|minutes|seconds)\b/i.test(q)) out.push([aged[1]]);
     const count = t.match(/^(\d[\d,./]*)\s+([a-z]{3,}s|people|children)$/i);
-    if (count && new RegExp(`\\bnumber of (?:[a-z]+ )?${count[2]}\\b`, 'i').test(q) && /\b(?:what is|find|calculate|determine|give) the (?:\w+ )*?(?:of|in) the number of\b|\bwhat is the (?:\w+ )?number of\b/i.test(q) && !/\b(?:variance|percent\w*|ratio|factor|fraction|probability)\b/i.test(q)) out.push([count[1]]);
+    if (count && new RegExp(`\\bnumber of (?:(?:the|its|his|her|their|all) )?(?:[a-z]+ )?${count[2]}\\b`, 'i').test(q) && /\b(?:what is|find|calculate|determine|give) the (?:\w+ )*?(?:of|in) the number of\b|\bwhat is the (?:\w+ ){0,2}number of\b/i.test(q) && !/\b(?:variance|percent\w*|ratio|factor|fraction|probability)\b/i.test(q)) out.push([count[1]]);
     // "GFAO" for G, F, A, O
     const letters = /^[A-Z]{3,8}$/i.test(t) && new Set(t.toUpperCase()).size === t.length && keys.find((k) => /^[A-Z](?:\s*,\s*(?:and\s+)?[A-Z])+$/.test(k.trim()) && k.replace(/and|[^A-Z]/g, '').length === t.length);
     if (letters) out.push([[...t.toUpperCase()].join(', ')]);
@@ -5925,7 +5925,7 @@ YEAST YIELD YOLK YORK YOUR YTTERBIUM YTTRIUM ZAMS ZENO ZERO ZETA ZETTA ZIPPER ZO
     const asksPerson = /\b(?:who|whom|whose|scientists?|chemists?|physicists?|biologists?|mathematicians?|astronomers?|geologists?|persons?|people|man|men|woman|women|inventors?|engineers?|naturalists?|philosophers?|doctors?|physicians?|founders?|discoverers?|astronauts?|named after)\b/i.test(q) && !/\bfull name\b|\bfirst (?:and last )?name\b/i.test(q);
     if (asksPerson && !/\b(?:instability|junction|effect|law|laws|principle|theorem|rule|equation|constant|cycle|process|reaction|number|telescope|disease|syndrome|test|method|model|theory|experiment|limit|scale|series|line|lines|point|space|function|crater|comet|belt|cloud|gap|addition|condensation|rearrangement|synthesis|acid|base|cell|body|apparatus)$/i.test(t) && /^[a-z][a-z.'’ -]*(?:(?:,|\band\b)[a-z.'’ -]+)*$/i.test(t)) {
       const SHORT = { ben: 'benjamin', tom: 'thomas', bob: 'robert', rob: 'robert', bill: 'william', will: 'william', jim: 'james', ed: 'edward|edwin|edmund', mike: 'michael', dick: 'richard', rich: 'richard', charlie: 'charles', chuck: 'charles', joe: 'joseph', alex: 'alexander|alexandre', al: 'albert|alfred', bert: 'albert', fred: 'frederick|friedrich', sam: 'samuel', dan: 'daniel', nick: 'nicholas|nicolaus|nicolas', chris: 'christopher|christiaan|christian', matt: 'matthew|matthias', ted: 'theodore|edward', tim: 'timothy', steve: 'stephen|steven', greg: 'gregor|gregory', tony: 'antony|anthony|antonie|anton', andy: 'andrew|andreas', larry: 'lawrence|laurence', hank: 'henry|henri', harry: 'henry|harold', jack: 'john', johnny: 'john', rosie: 'rosalind', barb: 'barbara', liz: 'elizabeth', kate: 'katherine|catherine', ron: 'ronald', don: 'donald', ken: 'kenneth', art: 'arthur', max: 'maximilian', leo: 'leonardo|leonhard|leopold', ernie: 'ernest', gene: 'eugene', pete: 'peter', phil: 'philip|philipp', ray: 'raymond', walt: 'walter|walther' };
-      const people = keys.flatMap((k) => k.split(/\s*(?:,|;|\band\b)\s*/i)).map((k) => k.trim().replace(/^(?:sir|dr\.?|lord)\s+/i, '')).filter((k) => /^[A-Z][A-Za-zé]+\s+(?:\S+\s+)?\S+$/.test(k)).map((k) => k.split(/\s+/));
+      const people = keys.flatMap((k) => k.split(/\s*(?:,|;|\band\b)\s*/i)).map((k) => k.trim().replace(/^(?:sir|dr\.?|lord)\s+/i, '')).filter((k) => /^[A-Z][A-Za-zé]+\s+(?:\S+\s+)?\S+$/.test(k) && !/\bonly$/i.test(k)).map((k) => k.split(/\s+/));
       const named = t.replace(/\b(?!and\b)([a-z]+)\b\.?\s+(?!and\b)([a-z][a-z'’-]{2,})/gi, (all, a, b) => {
         const first = a.toLowerCase(), formal = new RegExp(`^(?:${SHORT[first] || (first.length === 1 ? `${first}[a-zé]+` : '(?!)')})$`, 'i');
         const him = people.find((w) => formal.test(w[0]) && normalize(w[w.length - 1]) === normalize(b));
@@ -5954,6 +5954,86 @@ YEAST YIELD YOLK YORK YOUR YTTERBIUM YTTRIUM ZAMS ZENO ZERO ZETA ZETTA ZIPPER ZO
     // "by 9" on "by what factor"
     const byN = /\bby (?:what|which) factor\b/i.test(q) && t.match(/^by\s+(\S+)$/i);
     if (byN) out.push([byN[1]]);
+    // The rest is from a fifth sample of 300 (also December 30, 2026).
+    // "85 F" on "in degrees Fahrenheit", "20 C" on "in degrees Celsius"
+    const warm = t.match(/^([-−–]?[\d.,]*\d)\s*([CF])$/i);
+    if (warm && new RegExp(`\\bdegrees?\\s+${/f/i.test(warm[2]) ? 'fahrenheit' : 'celsius'}\\b`, 'i').test(q)) out.push([`${warm[1]} °${warm[2].toUpperCase()}`]);
+    // "10√3 m/s" on "in meters per second", "10rt3"
+    const rootUnit = t.match(/^(.*(?:√\s*\(?\d+\)?|√\s*[a-z]|π|\bpi|sqrt\s*\(?\d+\)?|\d\))(?:\s*\/\s*\d+)?)\s*([a-zμΩ][^\d]*\^?[23]?)$/i);
+    if (rootUnit && unitCanon(rootUnit[2]) && unitsAskedIn(q).includes(unitCanon(rootUnit[2]))) out.push([rootUnit[1]]);
+    if (/(^|[\d\s(*/+-])rt\s*(?=[\d(])/i.test(t) && keys.some((k) => /√/.test(k))) out.push([t.replace(/(^|[\d\s(*/+-])rt\s*(?=[\d(])/gi, '$1√')]);
+    // "pfk1" for PFK-1, "3c2e bond" for 3c-2e bond
+    const noHyphen = (x) => x.toLowerCase().replace(/(\w)-(?=\w)/g, '$1');
+    if (/^[a-z]{2,}\d{1,3}$/i.test(t)) for (const k of keys) if (/^[A-Za-z]{2,}-\d{1,3}$/.test(k.trim()) && noHyphen(k.trim()) === t.toLowerCase()) out.push([k]);
+    const shortKind = t.match(/^(\d?[a-z\d-]*\d[a-z\d-]*)\s+(bonds?|receptors?|cells?|waves?|proteins?)$/i);
+    if (shortKind && new RegExp(`\\b(?:what|which)\\b[^,.?]{0,40}\\b${shortKind[2].replace(/s$/i, '')}s?\\b`, 'i').test(q)) for (const k of keys) if (/\d/.test(k) && /^[\w-]{2,8}$/.test(k.trim()) && noHyphen(k.trim()) === noHyphen(shortKind[1])) out.push([k]);
+    // "10^3 Hz" for 1000 HZ
+    const powerUnit = t.match(/^10\s*\^\s*\(?\s*(\d{1,2})\s*\)?\s*([a-zμΩ°].*)$/i);
+    if (powerUnit && +powerUnit[1] < 16) out.push([`1${'0'.repeat(+powerUnit[1])} ${powerUnit[2]}`]);
+    // "square" and "the cube" on "raised to what power"
+    const exponent = t.match(/^(?:the\s+)?(square|cube)$/i);
+    if (exponent && /\b(?:what|which)\s+(?:power|exponent)\b/i.test(q) && !/\broot\b/i.test(q)) out.push([/s/i.test(exponent[1]) ? '2' : '3']);
+    // "none" for 0 ONLY on an "identify all"
+    if (/^(?:none|0|zero|none\s+of\s+(?:them|these|the\s+above|the\s+three)|no\s*ne)$/i.test(t) && /^0 only$/i.test(question.answer.text.trim())) out.push([question.answer.text]);
+    // "from 0 to 14", "between 0 and 14" for the range 0 TO 14
+    const span = t.match(/^(?:from\s+([\d.,]+)\s*([a-z%°][a-z%° ]*?)?\s+to\s+|between\s+([\d.,]+)\s*([a-z%°][a-z%° ]*?)?\s+and\s+)([\d.,]+)\s*([a-z%°][a-z%° ]*)?$/i);
+    if (span && !/\bratio\b/i.test(q)) {
+      const lo = span[1] || span[3], hi = span[5], unit = span[6] || span[2] || span[4];
+      const range = (k) => { const m = k.trim().match(/^([\d.,]+)\s*(?:[a-z%°][a-z%° ]*?)?\s*(?:to|-|–)\s*([\d.,]+)\s*(?:[a-z%°][a-z%° ]*)?$/i); return m && +m[1].replace(/,/g, '') < +m[2].replace(/,/g, '') && m[1] === lo && m[2] === hi; };
+      if (keys.some(range)) out.push([`${lo} to ${hi}${unit ? ` ${unit}` : ''}`], [`${lo}-${hi}${unit ? ` ${unit}` : ''}`]);
+    }
+    // "ʻaʻā" for aa
+    if (/[ʻʼʽ]/.test(t)) out.push([t.replace(/[ʻʼʽ]/g, "'")]);
+    // "a neutron turns into a proton", "neutron -> proton" for THE CHANGE OF A
+    // NEUTRON TO A PROTON
+    const change = (x) => {
+      const y = x.trim().replace(/^(?:the|it)\s+/i, '').replace(/\s+/g, ' ');
+      const VERB = '(?:(?:is|are|gets?|being)\\s+)?(?:turn(?:s|ed|ing)?|chang(?:es?|ed|ing)|convert(?:s|ed|ing)?|transform(?:s|ed|ing)?|decay(?:s|ed|ing)?)';
+      const m = y.match(/^(?:change|changing|changes|conversion|converting|converts|transformation|transforming|transforms|turning|turns|decay|decaying)\s+(?:of\s+|from\s+)?(?:an?\s+|the\s+)?(.+?)\s+(?:in)?to\s+(?:an?\s+|the\s+)?(.+)$/i)
+        || y.match(new RegExp(`^(?:an?\\s+)?(.+?)\\s+(?:${VERB}\\s+(?:in)?to|becom(?:es?|ing)|(?:in)?to)\\s+(?:an?\\s+|the\\s+)?(.+)$`, 'i')) || y.match(/^(?:an?\s+)?(.+?)\s*(?:-+>|→)\s*(?:an?\s+)?(.+)$/i);
+      return m && [m[1], m[2]].every((w) => w.split(' ').length < 5) ? [m[1], m[2]].map((w) => normalize(w)) : null;
+    };
+    const turned = change(t);
+    const anyWay = /\b(?:chang|conver|transform|turn|becom|decay|transition|production)/i.test(q);
+    if (turned && (anyWay || !/-+>|→|\b(?:turn|chang|conver|transform|decay|becom)/i.test(t)) && turned.every((w) => /[A-Z]{3}/.test(w) && !/\d/.test(w))) {
+      for (const k of keys) { const own2 = change(k); if (own2 && own2[0] === turned[0] && own2[1] === turned[1]) { out.push([k]); break; } }
+    }
+    // the four forces by any of their names: "gravity, electromagnetism,
+    // strong nuclear, weak nuclear"
+    const FORCE = [[/^(?:gravity|gravitation|gravitational)$/i, 0], [/^(?:electromagneti(?:c|sm)|em)$/i, 1], [/^strong(?: nuclear)?$/i, 2], [/^weak(?: nuclear)?$/i, 3]];
+    const force = (x) => { const w = x.replace(/^the\s+/i, '').replace(/[\s(]+(?:force|interaction)s?\)?$/i, '').trim(); const m = FORCE.find(([re]) => re.test(w)); return m ? m[1] : -1; };
+    const forces = pieces(t).map(force);
+    if (forces.length > 2 && forces.every((x) => x >= 0) && new Set(forces).size === forces.length) {
+      for (const k of keys) {
+        const mine = pieces(k), kinds = mine.map(force);
+        if (kinds.length !== forces.length || kinds.some((x) => x < 0) || !kinds.every((x) => forces.includes(x))) continue;
+        out.push([forces.map((x) => mine[kinds.indexOf(x)]).join(/;/.test(k) ? '; ' : ', ')]);
+        break;
+      }
+    }
+    // the items of a ranking or an "identify all", each without the words they
+    // share: "sulfuric, hydrochloric, acetic", "hcl"-style names stay as typed
+    const parts = t.split(/\s*(?:[,;<>]|\bthen\b|\band\b)\s*(?:and\s+|then\s+)?/i).filter(Boolean);
+    if (parts.length > 1 && parts.length < 9 && !parts.some((x) => /^\d*$/.test(x)) && !/[\^*]|[-−–+]\)?\s*(?:[,;]|$)/.test(t)) {
+      const count2 = detectItemCount(q);
+      const listed = count2 ? extractItemTexts(q, count2) || [] : question.answer.text.split(/\s*[,;]\s*(?:and\s+)?/i);
+      const said2 = (x) => normalize(x).split(' ').filter((w) => w && !/^(?:THE|AN?|OF|AND|OR|IN)$/.test(w));
+      const items = listed.map(said2);
+      const held = normalize(q);
+      if (items.length > 1 && items.every((x) => x.length) && (count2 || question.answer.text.split(/[,;]/).every((x) => held.includes(normalize(x.replace(/^\s*and\s+/i, '')))))) {
+        // ("carbon" isn't carbon dioxide, though two of the items are dioxides)
+        const lead = normalize(count2 ? q.slice(0, (itemMarkers(q)[0] || {}).index || 0) : '');
+        const shared = (w) => /^\d/.test(w) || (items.filter((x) => x.includes(w)).length > 1 && (!/(?:IDE|ATE|ITE)$/.test(w) || lead.includes(w)));
+        const which = parts.map((p) => {
+          const w = said2(p);
+          const fit = items.map((x, i) => i).filter((i) => w.length && w.every((y) => items[i].includes(y)) && items[i].every((y) => w.includes(y) || shared(y)) && w.some((y) => !shared(y)));
+          return fit.length === 1 ? fit[0] : -1;
+        });
+        if (which.every((i) => i >= 0) && new Set(which).size === which.length) out.push([which.map((i) => (count2 ? i + 1 : listed[i].replace(/[.?\s]+$/, ''))).join(', ')]);
+      }
+    }
+    // "al, na, p" for the symbols Al, Na, P of a key that lists elements
+    if (/^[a-z]{1,2}(?:\s*(?:,|\band\b|<)\s*(?:and\s+)?[a-z]{1,2})+$/.test(t)) out.push([t.replace(/\b(?!and\b)[a-z]/g, (c) => c.toUpperCase())]);
     return out;
   }
 
@@ -6292,10 +6372,10 @@ YEAST YIELD YOLK YORK YOUR YTTERBIUM YTTRIUM ZAMS ZENO ZERO ZETA ZETTA ZIPPER ZO
   function checkAnswer(question, userInput) {
     // (a question mark, as if asking the moderator)
     if (typeof userInput === 'string') userInput = userInput.replace(/(\S)\s*\?+\s*$/, '$1').replace(/^\s*\$\s*([-−–])\s*(?=[\d.])/, '$1$');
-    if (question && question.answer && question.format !== 'MC' && isWholeAccept(question, userInput)) return { correct: true, matched: 'lenient', rejected: false };
+    if (question && question.answer && question.format !== 'MC' && (isWholeAccept(question, userInput) || askedUnitInSymbols(question, userInput))) return { correct: true, matched: 'lenient', rejected: false };
     if (question && question.answer && question.format !== 'MC' && /^\s*\(?1\s*[).]\s/.test(String(question.answer.text)) && partsSwapped(question, String(userInput))) return { correct: false, matched: null, rejected: false };
     if (question && question.answer && question.format !== 'MC' && (wrongIonCharge(question, userInput) || letterOfASeries(question, userInput))) return { correct: false, matched: null, rejected: false };
-    if (question && question.answer && question.format !== 'MC' && (halfOfAPair(question, userInput) || numberOfAnotherForm(question, userInput))) {
+    if (question && question.answer && question.format !== 'MC' && (halfOfAPair(question, userInput) || anotherUnitTyped(question, userInput) || numberOfAnotherForm(question, userInput))) {
       // ("4" for 0.04, also taken as 4%, may well mean 4 percent: Close)
       const percent = !/%|\bpercent/i.test(question.question || '') && (question.answer.accept || []).some((k) => new RegExp(`^${String(userInput).trim().replace(/[^\d]/g, '\\$&')}\\s*(?:%|percent$)`, 'i').test(String(k).trim()));
       return percent ? { correct: false, matched: null, rejected: false, close: true } : { correct: false, matched: null, rejected: false };
@@ -6345,7 +6425,7 @@ YEAST YIELD YOLK YORK YOUR YTTERBIUM YTTRIUM ZAMS ZENO ZERO ZETA ZETTA ZIPPER ZO
     if (question.format !== 'MC' && insideTolerance(question, String(userInput))) return { correct: true, matched: 'lenient', rejected: false };
     let best = first;
     for (const [q, t] of otherReadings(question, userInput)) {
-      if (question.format !== 'MC' && (halfOfAPair(q, t) || numberOfAnotherForm(q, t))) continue;
+      if (question.format !== 'MC' && (halfOfAPair(q, t) || anotherUnitTyped(q, t) || numberOfAnotherForm(q, t))) continue;
       const again = checkAnswerOnce(q, t);
       if (again.correct) return again;
       if (again.rejected && !signed) return again;
@@ -6839,19 +6919,120 @@ YEAST YIELD YOLK YORK YOUR YTTERBIUM YTTRIUM ZAMS ZENO ZERO ZETA ZETTA ZIPPER ZO
     [/^(?:surface )?area\b/, /^(?:[CDKM]?M|FT|IN|MI|YD)\^2$/], [/^volume\b/, /^(?:[CDKM]?M|FT|IN|YD)\^3$|^M?L$/],
     [/^(?:temperature)\b/, /^DEG[CF]?$|^K$/], [/^(?:angle)\b/, /^DEG$|^RAD$/], [/^charge\b/, /^M?C$/],
   ];
-  function quantityTakes(questionText, unit) {
+  const quantityTakes = (questionText, unit) => { const re = quantityUnits(questionText); return !!re && re.test(unit); };
+  // the units that measure the quantity a question names, or null
+  function quantityUnits(questionText) {
     const q = String(questionText || '');
     const how = q.match(/\bhow (far|tall|high|wide|deep|fast|hot|cold)\b[^?]*\?/i);
-    if (how) return (/fast/i.test(how[1]) ? QUANTITY_UNITS[11] : /hot|cold/i.test(how[1]) ? QUANTITY_UNITS[16] : QUANTITY_UNITS[12])[1].test(unit);
+    if (how) return (/fast/i.test(how[1]) ? QUANTITY_UNITS[11] : /hot|cold/i.test(how[1]) ? QUANTITY_UNITS[16] : QUANTITY_UNITS[12])[1];
     const m = [...q.matchAll(/\b(?:what\s+(?:is|was|are|will\s+be|would\s+be|must\s+be)|find|calculate|determine|compute)\s+(?:the|its|their|his|her)\s+((?:[a-z-]+\s+){0,2}?)([a-z-]+(?:\s+[a-z]+)?)/gi)].pop();
-    if (!m) return false;
+    if (!m) return null;
     const words = (m[1] + q.slice(m.index + m[0].length - m[2].length)).toLowerCase().split(/\s+/).slice(0, 4);
     for (let i = 0; i < words.length; i++) {
-      if (/^(?:of|in|at|on|for|to|that|from|per|by|with|when|if|and|or|ratio|number|rate|fraction|percent(?:age)?|change|sum)[,?]?$/.test(words[i])) return false;
+      if (/^(?:of|in|at|on|for|to|that|from|per|by|with|when|if|and|or|ratio|number|rate|fraction|percent(?:age)?|change|sum)[,?]?$/.test(words[i])) return null;
       const hit = QUANTITY_UNITS.find(([re]) => re.test(words.slice(i).join(' ')));
-      if (hit) return hit[1].test(unit);
+      if (hit) return hit[1];
     }
-    return false;
+    return null;
+  }
+  // the sentence that asks, for the unit it wants, not "x in meters and t in seconds"
+  function askingPart(q) {
+    const sentences = q.match(/[^.?!]+(?:\.\d[^.?!]*)*[.?!]*/g) || [q];
+    const asks = sentences.filter((x) => /\?/.test(x) || /^\s*(?:in|find|calculate|determine|give|giving|compute|express|providing|provide|presenting|to\s+the\s+nearest)\b/i.test(x));
+    return (asks.length ? asks : sentences.slice(-1)).join(' ')
+      .replace(/\b(?:is|are|was|were|where|with|given|expressed|measured|reported|recorded|[a-z])\s+in\s+/g, ' ; ')
+      .replace(/\b(nearest)\s+(?:ten|hundred|thousand|whole)\s+/gi, '$1 ').replace(/\b(how\s+many)\s+more\s+/gi, '$1 ').replace(/\b(newton|kilogram|watt)-(?=(?:seconds?|meters?|hours?)\b)/gi, '$1 ').replace(/\b(meters?|seconds?)-(squared|cubed)\b/gi, '$1 $2')
+      .replace(/\bin\s+an?\s+(?=[\d.])/gi, ' ; ').replace(/\b(\w+)\s+an?\s+/g, (x, w) => (/^(?:of|in|nearest)$/i.test(w) ? x : `${w} ; `));
+  }
+  // The unit asked for, typed in symbols another way: "40 kg*m/s" for 40 on
+  // "in kilogram meters per second", "2.5 g/mL" on "in grams per cubic
+  // centimeter", "50 J/K", "7 m/s2" (since December 30, 2026).
+  const UNIT_POWERS = (() => {
+    const t = {};
+    const add = (map, words) => words.split(' ').forEach((w) => { t[w] = map; });
+    [['m', 'm meter meters'], ['s', 's sec secs second seconds'], ['kg', 'kg kilogram kilograms'], ['g', 'g gram grams'], ['Pa', 'pa pascal pascals'], ['kPa', 'kpa kilopascal kilopascals'],
+      ['atm', 'atm atmosphere atmospheres'], ['K', 'k kelvin kelvins'], ['C', 'c coulomb coulombs'], ['V', 'v volt volts'], ['A', 'amp amps ampere amperes'], ['W', 'w watt watts'], ['T', 't tesla teslas'], ['mol', 'mol mols mole moles'],
+      ['cm', 'cm centimeter centimeters'], ['mm', 'mm millimeter millimeters'], ['km', 'km kilometer kilometers'], ['ft', 'ft foot feet'], ['in', 'in inch inches'], ['mi', 'mi mile miles'], ['h', 'h hr hrs hour hours'], ['min', 'min mins minute minutes'],
+      ['rad', 'rad radian radians'], ['kJ', 'kj kilojoule kilojoules'], ['F', 'farad farads'], ['H', 'henry henries'], ['ohm', 'ohm ohms Ω'], ['L', 'l liter liters'], ['Hz', 'hz hertz']].forEach(([u, w]) => add({ [u]: 1 }, w));
+    add({ kg: 1, m: 1, s: -2 }, 'n newton newtons');
+    add({ kg: 1, m: 2, s: -2 }, 'j joule joules nm');
+    add({ kg: 1, m: 1, s: -1 }, 'ns');
+    add({ cm: 3 }, 'ml milliliter milliliters cc');
+    add({ mi: 1, h: -1 }, 'mph');
+    return t;
+  })();
+  // "kg*m/s" as {kg: 1, m: 1, s: -1}, or null; with `prefix`, as far as the words are units
+  function unitPowers(text, prefix) {
+    const t = String(text).replace(/²/g, '^2').replace(/³/g, '^3').replace(/μ|µ/g, 'u').toLowerCase().replace(/[()]/g, ' ').replace(/molk\b/g, 'mol k').replace(/\bper\b/g, ' / ')
+      .replace(/\bsquare\s+([a-z]+)/g, '$1^2').replace(/\bcubic\s+([a-z]+)/g, '$1^3').replace(/[\s-]+squared\b/g, '^2').replace(/[\s-]+cubed\b/g, '^3').replace(/([a-zω])([234])\b/g, '$1^$2').replace(/[*·]|-(?=[a-z])/g, ' ').replace(/\//g, ' / ').trim();
+    const out = {};
+    let sign = 1, n = 0, cut = false;
+    for (const w of t.split(/\s+/)) {
+      if (w === '/') { sign = -1; cut = true; continue; }
+      const m = w.match(/^([a-zω]+)(?:\^(-?\d))?([.,;:?]*)$/);
+      const map = m && UNIT_POWERS[m[1] === 'ω' ? 'Ω' : m[1]];
+      if (!map || !Object.prototype.hasOwnProperty.call(UNIT_POWERS, m[1] === 'ω' ? 'Ω' : m[1])) { if (prefix && !cut) break; return null; }
+      Object.entries(map).forEach(([u, k]) => { out[u] = (out[u] || 0) + sign * k * (m[2] ? +m[2] : 1); });
+      n++; cut = false;
+      if (prefix && m[3]) break;
+    }
+    return n ? Object.keys(out).filter((u) => out[u]).sort().map((u) => u + out[u]).join(' ') : null;
+  }
+  function askedUnitInSymbols(question, userInput) {
+    const m = String(userInput == null ? '' : userInput).trim().match(/^([+\-−–]?\s*[\d.,]*\d)\s*([A-Za-zΩ][A-Za-z0-9Ω/^*·²³() -]*)$/);
+    const key = String(question.answer.text).trim();
+    const plain = (x) => x.replace(/[\s,]/g, '').replace(/[−–]/g, '-');
+    if (!m || !/^[+\-−–]?[\d.,]*\d$/.test(key) || plain(m[1]) !== plain(key)) return false;
+    const typed = unitPowers(m[2]);
+    if (!typed || /\b(?:how\s+many\s+times|by\s+(?:what|which)\s+factor)\b/i.test(question.question || '')) return false;
+    const asked = [];
+    const cue = /\b(?:in|how\s+many|nearest|units?\s+of)\s*,?\s+((?:[A-Za-zΩ][A-Za-z0-9Ω/^*·²³()-]*[,.;?]?\s*){1,8})/gi;
+    const text = askingPart(String(question.question || ''));
+    let c;
+    while ((c = cue.exec(text))) { const u = unitPowers(c[1], true); if (u) asked.push(u); cue.lastIndex = c.index + 2; }
+    // (a torque isn't in joules)
+    return asked.length === 1 && asked[0] === typed && (!/\bj(?:oules?)?\b/i.test(m[2]) || /joule|\bJ\b/.test(text.toLowerCase().includes('joule') ? 'joule' : text));
+  }
+  // A number typed with a unit that isn't the one asked for: "28 seconds" for
+  // 28 on "is how many meters per second", "50 A" on "how many grams" (the A
+  // was read as an article), "81 K" on "how many times". Each passed before
+  // December 30, 2026, since the question mentions that unit somewhere.
+  function anotherUnitTyped(question, userInput) {
+    const m = String(userInput == null ? '' : userInput).trim().match(/^([+\-−–]?\s*(?:\d[\d,]*(?:\.\d+)?|\.\d+))\s*([A-Za-zΩμµ°][A-Za-z0-9Ωμµ°/^· ]*)$/);
+    if (!m) return false;
+    const number = (x) => parseFloat(String(x).replace(/[, ]/g, '').replace(/[−–]/g, '-'));
+    const keys = [question.answer.text, ...(question.answer.accept || [])].map((k) => String(k).trim());
+    if (!/^[+\-−–]?[\d.,]+$/.test(keys[0]) || number(keys[0]) !== number(m[1])) return false;
+    const unitOf = (x) => tailUnits(canonicalUnits('1 ' + x).replace(/^1\s*/, ''));
+    const typed = unitOf(m[2]);
+    const parts = (u) => u.split(/[/ ]+/).map((w) => w.replace(/\^-?\d+$/, '')).filter(Boolean);
+    if (!typed || !parts(typed).every((w) => UNIT_SYMBOLS.has(w))) return false;
+    if (keys.some((k) => { const n = k.match(/^[+\-−–]?[\d.,]+\s*([A-Za-zΩμµ°%].*)$/); return n && unitOf(n[1]) === typed; })) return false;
+    const q = String(question.question || '');
+    const asking = askingPart(q);
+    if (/\b(?:how\s+many\s+times|by\s+(?:what|which)\s+factor|what\s+(?:is\s+the\s+)?(?:ratio|factor))\b/i.test(asking)) return true;
+    // (the k of "a wave number of k" and the article of "in a field")
+    const real = (list) => list.filter((u) => (u !== 'K' || /\bkelvins?\b|\bK\b/i.test(asking.replace(/\bk\b/g, ''))) && (u !== 'A' || /\bamp(?:ere)?s?\b/i.test(asking)));
+    let wanted = real([...askedUnits(asking)]);
+    if (wanted.length > 1) {
+      // ("at the point (6, -5) in meters, what is the work in joules?")
+      const tail = asking.slice(Math.max(0, asking.search(/\b(?:what|how|find|calculate|determine)\b(?![^]*\b(?:what|how|find|calculate|determine)\b)/i)));
+      const own = real([...askedUnits(tail)]);
+      if (own.length) wanted = own;
+    }
+    const zero = number(m[1]) === 0;
+    const same = (u) => u === typed || (/^(?:M|MOL\/L|MOL\/LITER)$/.test(u) && /^(?:M|MOLAR|MOL\/L)$/.test(typed)) || (/^DEG/.test(u) && /^(?:DEG.*|C|F)$/.test(typed)) || (/^H(?:R|OURS?)?$/.test(u) && /^H(?:R|OURS?)?$/.test(typed)) || u.replace(/\W/g, '') === typed.replace(/\W/g, '')
+      // (nothing is nothing in any unit of the kind: "0 kJ" on "in joules")
+      || (zero && QUANTITY_UNITS.some(([, re]) => re.test(u) && re.test(typed)));
+    // (feet and inches aren't in the table askedUnits reads)
+    const imperial = !wanted.length && asking.match(/\b(?:in|how\s+many)\s+(?:cubic\s+|square\s+)?(inch(?:es)?|feet|yards|miles|pounds|ounces|gallons)\b(?!\s+per\b)/i);
+    if (imperial) wanted = [unitOf(imperial[1])];
+    // (a newton meter is a joule)
+    if (/^N[\s·]?m$/.test(m[2].trim()) && (wanted.includes('J') || !wanted.length)) return false;
+    if (wanted.length) return ![...wanted, ...wanted.map((u) => u.replace(/\/MOL$/, ''))].some(same);
+    const takes = /\bhow\s+much\s+(?:[a-z]+\s+)?(?:work|energy|heat)\b/i.test(asking) ? QUANTITY_UNITS[0][1] : quantityUnits(asking.replace(/\b(the)\s+(?:magnitude|value|size)\s+of\s+the\s+/gi, '$1 '));
+    if (!takes || takes.test(typed) || (/^[CF]$/.test(typed) && takes.test('DEGC'))) return false;
+    return QUANTITY_UNITS.some(([, re]) => re.test(typed));
   }
   function withoutAskedUnits(question, userInput) {
     const typed = canonicalUnits(String(userInput || '')).trim();
@@ -6862,7 +7043,13 @@ YEAST YIELD YOLK YORK YOUR YTTERBIUM YTTRIUM ZAMS ZENO ZERO ZETA ZETTA ZIPPER ZO
     qText.split(/[^A-ZΩ°]+/).forEach((w) => { const sym = w.length >= 2 ? unitSymbol(w) : null; if (sym) asked.add(sym); });
     const molar = /\bMOLAR(?:ITY)?\b|\bMOL(?:E|ES)? PER LIT|\bMOL\/L\b/.test(qText);
     const tail = m[2].trim();
-    if (molar && /^(?:M|MOLAR)$/.test(tail)) return { number: m[1], sure: true };
+    // ("100 m" isn't 100 seconds, grams or milliliters because the question
+    // speaks of a molar solution; before December 30, 2026 it was)
+    const own = canonicalUnits(question.answer.text).trim().match(/^[-−–]?[\d.,]+\s*([A-Z][A-Z0-9^/ ]*)$/), ownAs = own && tailUnits(own[1]);
+    if (molar && /^(?:M|MOLAR)$/.test(tail)) {
+      const inUnits = askedUnits(question.question);
+      return (ownAs && !/^(?:M|MOLAR|MOL\/L)$/.test(ownAs)) || (inUnits.size && !['M', 'MOL/L', 'MOL/LITER'].some((u) => inUnits.has(u))) ? null : { number: m[1], sure: true };
+    }
     const units = tail.split(/[/ ]+/).map((u) => u.replace(/\^\d+$/, '')).filter(Boolean);
     if (!units.length || !units.every((u) => asked.has(u))) return null;
     // Right in the unit the question asks for; in one it only mentions the
@@ -6871,10 +7058,11 @@ YEAST YIELD YOLK YORK YOUR YTTERBIUM YTTRIUM ZAMS ZENO ZERO ZETA ZETTA ZIPPER ZO
     // asked for is wrong.
     const wanted = askedUnits(question.question);
     const tailAs = tailUnits(tail);
+    // (a lone letter the question uses for something else, "in seconds": 50 N isn't "50 s")
+    if (ownAs && /^[A-Z]$/.test(tailAs) && tailAs !== ownAs && ownAs.split(/[/ ]+/).every((u) => UNIT_SYMBOLS.has(u.replace(/\^-?\d+$/, '')))) return null;
     if (wanted.has(tailAs) || (tailAs === 'DEG' && [...wanted].some((u) => /^DEG/.test(u)))) return { number: m[1], sure: true };
     // (nor surely right in one that isn't the key's own: "1600 m^2" for 1600
     // square decimeters, "200 atm" for 200 torr; December 30, 2026)
-    const own = canonicalUnits(question.answer.text).trim().match(/^[-−–]?[\d.,]+\s*([A-Z][A-Z0-9^/ ]*)$/), ownAs = own && tailUnits(own[1]);
     const otherUnit = ownAs && ownAs.replace(/\/MOL$/, '') !== tailAs.replace(/\/MOL$/, '') && QUANTITY_UNITS.some(([, re]) => re.test(ownAs) && re.test(tailAs));
     return wanted.size ? null : { number: m[1], sure: !otherUnit && quantityTakes(question.question, tailAs) };
   }

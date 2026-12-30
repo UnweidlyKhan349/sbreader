@@ -25,7 +25,7 @@
 {"i":30791,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30792,"m":25},
 {"i":30794,"m":27},
-{"i":30795,"m":28,"set":{"q":"A particle’s position with respect to time in seconds is modeled by the equation - t^4 + 5t^3/3 + 10t^2 - 25t + 10 on the closed interval from 0 to 10. Which of the following is the 2nd time at which the particle comes to a stop?","c.W":"t = - √5","a.t":"t = √5"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":30795,"m":28,"set":{"q":"A particle’s position with respect to time in seconds is modeled by the equation -t^4 + 5t^3/3 + 10t^2 - 25t + 10 on the closed interval from 0 to 10. Which of the following is the 2nd time at which the particle comes to a stop?","a.t":"t = √5"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30796,"m":29,"set":{"q":"A, b, and c are positive real numbers satisfying a · b · c = 36. What is the smallest possible value of a + 2b + 3c?","a.t":"18"}},
 {"i":30797,"m":30},
 {"i":30798,"m":31},

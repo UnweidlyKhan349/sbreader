@@ -92,7 +92,7 @@
 {"i":45155,"m":42,"set":{"c.Z":"Gas chromatography has a relatively low resolution compared to liquid chromatography","a.t":"The high temperatures used for gas chromatography degrades compounds"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42505,"m":43},
 {"i":42506,"m":44,"set":{"a.ax":["4 times"]}},
-{"i":42507,"m":45,"set":{"q":"An ideal gas does work as it expands isothermally from an initial volume V . In terms of V, what must its final volume be for its total work to be equal to nRT?","a.ac":["e*V"],"a.ax":["V*e"]}}],
+{"i":42507,"m":45,"set":{"a.ac":["e*V"],"a.ax":["V*e"]}}],
 [
 {"i":42508,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42509,"m":1,"set":{"q":"Identify all of the following three objects that are indicators of star formation: 1) Bok globules; 2) OB associations; 3) T Tauri associations."}},

@@ -1174,7 +1174,7 @@
 [
 {"i":96330,"m":0,"set":{"n":357,"a.t":"PROTON + DEUTERON → HELIUM-3 + GAMMA RAY","a.ax":["p + d → he-3 + gamma","deuteron + proton -> helium-3 + gamma","p + 2h -> 3he + gamma","proton + deuterium -> helium-3 + gamma ray","deuterium + proton -> helium-3 + gamma ray","proton + deuterium -> helium-3 + gamma","deuterium + proton -> helium-3 + gamma"]}}],
 [
-{"i":93630,"m":0,"set":{"n":358,"a.t":"HUYGENS' PRINCIPLE","a.ac":["HUYGENS PRINCIPLE","HUYGEN'S PRINCIPLE"],"a.ax":["Huygens' wave principle","Huygens-Fresnel principle","HUYGENS-FRESNEL","Huygens Fresnel"]}}],
+{"i":93630,"m":0,"set":{"n":358,"a.t":"HUYGENS' PRINCIPLE","a.ac":["HUYGENS’ PRINCIPLE","HUYGEN'S PRINCIPLE"],"a.ax":["Huygens' wave principle","Huygens-Fresnel principle","HUYGENS-FRESNEL","Huygens Fresnel"]}}],
 [
 {"i":93631,"m":0,"set":{"n":359},"sub":{"a":["t","l"]}}],
 [
@@ -3490,7 +3490,7 @@
 [
 {"i":94737,"m":0,"set":{"n":1526,"q":"White light enters a prism and is split up into the various colors of the rainbow. Which of the following colors would be deflected most from the original beam?"},"sub":{"a":["t","l"]}}],
 [
-{"i":94738,"m":0,"set":{"n":1527,"q":"Which principle states that all points on a wave front are taken as point sources for the production of spherical secondary waves?","a.t":"HUYGENS' PRINCIPLE","a.ac":["HUYGEN'S PRINCIPLE","HUYGENS PRINCIPLE"],"a.ax":["Huygens' wave principle","Huygens-Fresnel principle","HUYGENS-FRESNEL","Huygens Fresnel"]}}],
+{"i":94738,"m":0,"set":{"n":1527,"q":"Which principle states that all points on a wave front are taken as point sources for the production of spherical secondary waves?","a.t":"HUYGENS' PRINCIPLE","a.ac":["HUYGEN'S PRINCIPLE","HUYGENS’ PRINCIPLE"],"a.ax":["Huygens' wave principle","Huygens-Fresnel principle","HUYGENS-FRESNEL","Huygens Fresnel"]}}],
 [
 {"i":94739,"m":0,"set":{"n":1528}}],
 [
@@ -3752,7 +3752,7 @@
 [
 {"i":96405,"m":0,"set":{"n":1663,"q":"Which of the following is not a consequence of general relativity?","c.Y":"Rays of light always move in a straight line regardless of a gravitational field.","a.t":"Rays of light always move in a straight line regardless of a gravitational field."},"sub":{"a":["t","l"]}}],
 [
-{"i":94861,"m":0,"set":{"n":1664,"q":"An object has a density of 0.50Kg/m^3 and a mass of 10.0Kg . Assuming g=10.0m/s^2 What is the buoyant force in newtons when it is placed in water?","c.Y":"0.5","a.t":"100"},"sub":{"a":["t","l"]}}],
+{"i":94861,"m":0,"set":{"n":1664,"q":"An object has a density of 0.50Kg/m^3 and a mass of 10.0Kg. Assuming g=10.0m/s^2, what is the buoyant force in newtons when it is placed in water?","c.Y":"0.5","a.t":"100"},"sub":{"a":["t","l"]}}],
 [
 {"i":94862,"m":0,"set":{"n":1665,"q":"If a balloon is inflated to the size of two cubic meters on the surface of a lake, what volume will the balloon be at a depth of 99 feet of water?","a.t":"0.5 CUBIC METERS","a.ax":["0.5 M^3","0.5","half a cubic meter","0.5 cubic metres"]}}],
 [

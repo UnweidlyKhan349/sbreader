@@ -25,7 +25,7 @@
 "42498":{"c":{"W":"The muon experiences a longer time to reach the surface","X":"The distance from the muon to the Earth is contracted","Y":"The muon’s lifetime times the speed of light is longer than the atmosphere’s height in Earth’s frame","Z":"The muon’s wavefunction extends further than the atmosphere’s height"}},
 "42502":{"c":{"W":"Blueschist","X":"Eclogite [EK-luh-jite]","Y":"Granulite","Z":"Greenschist"}},
 "42506":{"q":"Evan and Shelly both hold cylindrical metal bars that are 1 meter in length. Evan begins spinning his bar about its center, while Shelly starts spinning her bar about its end. Assuming both rods are now spinning at the same angular velocity ω [omega], by what factor is the angular momentum of Shelly’s bar greater than that of Evan’s bar?"},
-"42507":{"q":"An ideal gas does work as it expands isothermally from an initial volume V. In terms of V, what must its final volume be for its total work to be equal to nRT?","al":"eV"},
+"42507":{"al":"eV"},
 "42508":{"c":{"W":"Botryoidal [boh-tree-OY-dul]","X":"Drusy [DROO-zee]","Y":"Massive","Z":"Tabular"}},
 "42512":{"c":{"W":"150MG cos(5°) [150 M g cosine 5 degrees]","X":"300MG cos(5°) [300 M g cosine 5 degrees]","Y":"150MG sin(5°) [150 M g sine 5 degrees]","Z":"300MG sin(5°) [300 M g sine 5 degrees]"},"al":"Y) 150MG sin(5°)"},
 "42515":{"q":"Which of the following one-to-one mixtures of liquids would be expected to show the greatest deviation from Raoult’s [rah-OOLZ] law?"},

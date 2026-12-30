@@ -110,7 +110,7 @@
 {"i":122417,"m":5,"set":{"s":"chem"}},
 {"i":122418,"m":6},
 {"i":122419,"m":7},
-{"i":122420,"m":8},
+{"i":122420,"m":8,"set":{"q":"Jordan has a string of length 18π units and uses the entire string to form a simple closed curve. What is the maximum possible area that he can enclose?"}},
 {"i":122421,"m":9},
 {"i":122422,"m":10,"sub":{"a":["t","l"]}},
 {"i":122423,"m":11,"sub":{"a":["t","l"]}},

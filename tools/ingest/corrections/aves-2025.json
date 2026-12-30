@@ -106,7 +106,7 @@
 {"i":111,"m":31,"set":{"q":"Two real numbers a and b satisfy the equations a + 1/b = 5 and b + 1/a = 7. What is the sum of the possible values of the product of ab?"}},
 {"i":112,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":113,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":114,"m":34,"set":{"q":"Rohan is finding the number of unstable and stable equilibrium configurations. He has 3 point charges of 1 coulomb, 2 coulombs, and -3 coulombs. He places the 1 coulomb charge at x = 0 and the - 3 coulomb charge at x = 3. How many ways can Rohan place the 2 coulomb charge on the x - axis such that the 2 coulomb charge, free to move in any direction, is in unstable and stable equilibrium respectively?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":114,"m":34,"set":{"q":"Rohan is finding the number of unstable and stable equilibrium configurations. He has 3 point charges of 1 coulomb, 2 coulombs, and -3 coulombs. He places the 1 coulomb charge at x = 0 and the -3 coulomb charge at x = 3. How many ways can Rohan place the 2 coulomb charge on the x - axis such that the 2 coulomb charge, free to move in any direction, is in unstable and stable equilibrium respectively?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":115,"m":35},
 {"i":116,"m":36},
 {"i":117,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -304,7 +304,7 @@
 {"i":313,"m":36,"set":{"a.ax":["perthite"]}},
 {"i":314,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":315,"m":38},
-{"i":316,"m":39}],
+{"i":316,"m":39,"set":{"q":"Identify all of the following three substances that, when present, result in an anti-Markovnikov addition, when an alkene is hydrohalogenated with HBr: 1) Hydrogen peroxide; 2) Tetrahydrofuran; 3) Sodium amide."}}],
 [
 {"i":317,"m":0},
 {"i":318,"m":1},

@@ -423,7 +423,7 @@
 {"i":20817,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":20818,"m":45,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":20819,"m":0,"set":{"a.ac":["HUYGENS-FRESNEL PRINCIPLE"],"a.ax":["Huygens' wave principle"]}},
+{"i":20819,"m":0,"set":{"a.t":"HUYGENS’ PRINCIPLE","a.ac":["HUYGENS-FRESNEL PRINCIPLE"],"a.ax":["Huygens' wave principle"]}},
 {"i":20820,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":20821,"m":2,"set":{"a.ax":["magnesium ion"]}},
 {"i":20822,"m":3,"set":{"a.ax":["pepc"]}},

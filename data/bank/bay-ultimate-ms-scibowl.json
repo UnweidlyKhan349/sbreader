@@ -214,7 +214,7 @@
 {"i":53218,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"The Nancy Grace Roman Space telescope, scheduled to launch in 2026 or 7, is the Hubble Space Telescope's successor. Which of the following electromagnetic regions will this telescope primarily observe?","a":{"t":"Near-Infrared","l":"Z"},"c":{"W":"Visible","X":"Gamma","Y":"X-ray","Z":"Near-Infrared"}},
 {"i":53219,"s":"ess","f":"MC","qt":"bonus","n":4,"q":"Which of the following is NOT a variety of microcrystalline quartz?","a":{"t":"Amethyst","l":"Z"},"c":{"W":"Jasper","X":"Chert","Y":"Agate","Z":"Amethyst"}},
 {"i":53220,"s":"energy","f":"SA","qt":"tossup","n":5,"q":"Which algorithm converts signals from time domains into frequency bins?","a":{"t":"Fast Fourier Transform","ac":["FFT","fast fourier transformation"],"rj":["Fourier Transform"]}},
-{"i":53221,"s":"math","f":"SA","qt":"bonus","n":5,"q":"What is the greatest y-value for the function: y= - x^2 - 8x - 12?","a":{"t":"y = 4"}},
+{"i":53221,"s":"math","f":"SA","qt":"bonus","n":5,"q":"What is the greatest y-value for the function: y = -x^2 - 8x - 12?","a":{"t":"y = 4"}},
 {"i":53222,"s":"bio","f":"SA","qt":"tossup","n":6,"q":"After deoxygenated blood is reoxygenated by the lungs and leaves, which chamber of the heart is it pumped into next?","a":{"t":"Left atrium","ac":["LA"]}},
 {"i":53223,"s":"bio","f":"MC","qt":"bonus","n":6,"q":"Which of the following is most responsible for allergic reactions?","a":{"t":"IgE","l":"X"},"c":{"W":"IgA","X":"IgE","Y":"IgG","Z":"IgM"}},
 {"i":53224,"s":"chem","f":"SA","qt":"tossup","n":7,"q":"A reaction 2 HI -> H2 + I2 has a rate constant with units of liters per mole-second. What is the order of this reaction with respect to HI?","a":{"t":"2"}},

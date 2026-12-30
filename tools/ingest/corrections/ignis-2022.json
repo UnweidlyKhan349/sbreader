@@ -225,7 +225,7 @@
 {"i":10395,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":13,"q":"Tuberculosis and leprosy are both caused by what genus of bacteria?","a":true,"a.t":"Mycobacterium","pg":14},"order":["s","f","qt","n","q","a","pg"]},
 {"i":10396,"m":-1,"set":{"s":"phys","f":"MC","qt":"bonus","n":13,"q":"In many nuclear reactions, Xenon-135 builds up, and it has a high neutron absorption cross-section. What is the likely function of Xenon-135?","c":true,"c.W":"Neutron howitzer","c.X":"Neutron moderator","c.Y":"Neutron source","c.Z":"Neutron poison","a":true,"a.t":"Neutron poison","a.l":"Z","pg":14},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":10397,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":70631,"m":21,"set":{"q":"Let a function f(n) be defined as the remainder when n is divided by the ceiling of n/2 . What is the sum of f(n) for all integers n between 1 and 30 inclusive?"}},
+{"i":70631,"m":21,"set":{"q":"Let a function f(n) be defined as the remainder when n is divided by the ceiling of n/2. What is the sum of f(n) for all integers n between 1 and 30 inclusive?"}},
 {"i":10399,"m":22,"set":{"q":"A 0.1 molar solution containing which of the following ions should be used to selectively precipitate silver from a mixture of Ag^(+), Cu^(2+), Ba^(2+), and Li^(+) ions?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10400,"m":23,"set":{"q":"Given that the molar mass of calcium is 40 grams per mole and that of bromine is 80 grams per mole, how many grams of bromine are produced from the electrolysis of molten calcium bromide by a 9.6-ampere current for 1000 seconds?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":10401,"m":24,"set":{"a.ax":["zinc blende","zns"]}},

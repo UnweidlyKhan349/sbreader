@@ -92,7 +92,7 @@
 {"i":19507,"m":40,"set":{"a.t":"THE TONGUE"}},
 {"i":19508,"m":41,"set":{"a.t":"mantle cavities."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19509,"m":42,"set":{"a.t":"THE COSMOS","a.ax":["OUTER SPACE","COSMIC RADIATION","cosmic rays"]},"del":["a.ac"]},
-{"i":19510,"m":43,"set":{"a.t":"the Meissner effect."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":19510,"m":43,"set":{"c.Y":"the Landau Effect.","a.t":"the Meissner effect."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19511,"m":44,"set":{"a.t":"ONE BILLION","a.ax":["10 TO THE 9TH POWER","1000000000","1 billion"]}},
 {"i":19512,"m":45,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19513,"m":46,"set":{"a.t":"NIACIN","a.ax":["NIACINAMIDE","NICOTINIC ACID","vitamin b3"]}},

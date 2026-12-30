@@ -112,7 +112,7 @@
 {"i":5928,"m":4,"set":{"a.ac":["TYPE 1B, TYPE 1C"],"a.ax":["1b and 1c"]}},
 {"i":5929,"m":5},
 {"i":5930,"m":6},
-{"i":69400,"m":7},
+{"i":69400,"m":7,"set":{"q":"Ethan has seen Eratosthenes’ sieve, but misunderstands the point. He writes out every number from 1 to 50, and, starting from 2, crosses off every multiple of that number other than itself, and then goes on to the next number – 3, 4, 5, 6, and so on up to 50. He calls every number that has been crossed out exactly 6 times hextuple composite, because he is super sure they’re composite. How many hextuple composite numbers are there?"}},
 {"i":5932,"m":8,"set":{"c.W":"Synchrotron radiation","c.Y":"Bremsstrahlung"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5933,"m":9},
 {"i":5934,"m":10,"set":{"s":"phys","a.ax":["charge screening"]}},

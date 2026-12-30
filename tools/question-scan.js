@@ -34,7 +34,8 @@ const ON_PURPOSE = new Set([121165, 97155, 95652, 119740]);   // 119740: Michael
 const STRAY = /\?[.;,](?!\.)|(?<=[a-z]{4})\.[?;,]|,\.(?![.\d])|,,|[,:]\?|(?<=\p{L})\.\.(?=\s|$)/u;
 
 // Names whose misspelling is a word of its own, so only the company tells.
-const NAMES = [[/\bbernard['’]s star/i, "Barnard's star"], [/michaelis[- –]menton\b/i, 'Michaelis-Menten'], [/\bgraham[- –]schmidt/i, 'Gram-Schmidt'],
+const NAMES = [[/\blandow\b/i, 'Landau'], [/\blandau[- –]young\b/i, 'Landau-Yang'], [/\bstokes law\b/i, "Stokes' law"], [/\bcharles law\b/i, "Charles's law"], [/(?<!\bthe )\b(?:archimedes|huygens) principle\b/i, "Archimedes' or Huygens' principle"],
+  [/\bbernard['’]s star/i, "Barnard's star"], [/michaelis[- –]menton\b/i, 'Michaelis-Menten'], [/\bgraham[- –]schmidt/i, 'Gram-Schmidt'],
   [/\bjean['’]s (?:mass|criterion|length|instability)/i, 'Jeans'], [/rayleigh[- –]jean['’]s/i, 'Rayleigh-Jeans'], [/\bvan der walls\b/i, 'van der Waals'],
   [/\bvan de gr(?:aaf|aff) /i, 'Van de Graaff'], [/\bjames clark maxwell/i, 'James Clerk Maxwell'], [/\b(?:earnest|ernst) rutherford/i, 'Ernest Rutherford'],
   [/\bthompson scattering/i, 'Thomson scattering'], [/creutzfeldt[- –]jacob\b/i, 'Creutzfeldt-Jakob'], [/\bsterling (?:cycle|engine)/i, 'Stirling'],
@@ -60,7 +61,10 @@ const SLIPS = [[/\b(?:which|all) of following\b/i, 'of the following'], [/(?<!\b
   // letters said one by one, the first with a vowel sound: "an HR diagram", "an SN2 reaction" (not "a LAN", "a SQUID": said as words)
   [/(?:^|[\s("])a (?:(?:LC|RC|RLC|LRC|HR|S[Nn][12₁₂]|AC|MHC|NPN|IR|HIV|SO2|SO₂|F2|F₂|RNA|H ?II|HTML|NH3|NH₃|HDTV|MRI|NMR|LED|SDS)\b|SU\()/, '"an" before the letters'],
   [/\bmillions years\b/i, 'million years'], [/\bwhat the [a-z ]+ called\?/i, 'what is the … called?'],
-  [/\bwhat (?:is|was) (?:magnitude|length|area|volume|velocity|probability|charge|chemical formula) of\b/i, 'what is the …']];
+  [/\bwhat (?:is|was) (?:magnitude|length|area|volume|velocity|probability|charge|chemical formula) of\b/i, 'what is the …'],
+  [/[^\s=?] \.(?=\s+[A-Z][a-z]|$)/, 'a space before the full stop'], [/\ban (?:electrons|asteroids|enzymes|organisms|observers|animals|atoms) (?!are\b|were\b|have\b)[a-z]/i, 'an apostrophe or "an … s"'],
+  // (the site closes up "a - b", so "the line - x" was shown as "the line-x")
+  [/\b(?:the line|equation|to|is|does|terms|the) - (?=[\da-z√])/i, 'a minus sign apart from its number']];
 
 function scan(questions) {
   const found = [];

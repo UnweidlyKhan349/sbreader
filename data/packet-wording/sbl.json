@@ -266,7 +266,7 @@
 "25298":{"q":"[3] Given that T and R stand for temperature and radius respectively, order the following three stars in terms of increasing luminosity: 1) A star with temperature T and radius R; 2) A star with temperature 2T and radius R/2; 3) A star with temperature T/4 and radius 4R.","al":"3,1,2 [SF]"},
 "25299":{"q":"[7] Identify all of the following three statements regarding the Friedmann equations that are true: 1) A density parameter omega greater than one means the universe will expand forever; 2) The critical density of the universe is expressed in terms of the Hubble parameter; 3) The majority of the mass of the universe is baryonic matter.","al":"2 ONLY [SF]"},
 "25300":{"c":{"W":"Both vertical and horizontal tension are constant","X":"Vertical tension is constant, horizontal tension is highest at the center","Y":"Vertical tension is highest at the center, horizontal tension is constant","Z":"Both vertical and horizontal tension are highest at the center"},"q":"[5] Which of the following pairs of statements are true of the tension in a hanging chain?","al":"Y) Vertical tension is highest at the center, horizontal tension is constant [Mech, DK]"},
-"25301":{"al":"HUYGENS PRINCIPLE (ACCEPT: HUYGENS-FRESNEL PRINCIPLE) [TZ]"},
+"25301":{"al":"HUYGENS’ PRINCIPLE (ACCEPT: HUYGENS-FRESNEL PRINCIPLE) [TZ]"},
 "25302":{"c":{"W":"Moho Discontinuity","X":"Gutenberg Discontinuity","Y":"Lehmann Discontinuity","Z":"D’’ (D-double-prime) layer"},"al":"X) Gutenberg Discontinuity [TZ]"},
 "25303":{"al":"RAYLEIGH SCATTERING (ACCEPT: ELASTIC SCATTERING) [TZ]"},
 "25304":{"al":"W) PHENYLLITHIUM [CK]"},

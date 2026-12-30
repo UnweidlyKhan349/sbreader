@@ -130,7 +130,7 @@
 {"rl":"Aug 11 · Oxford","r":null,"u":"https://scibowldb.com/bonus/4612","q":[
 {"i":95081,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"These are proteins that provide an innate defense against viral infections. Virus-infected body cells secrete these proteins. What are they?","a":{"t":"Interferons","ax":["IFN"]}}]},
 {"rl":"Aug 11 · Oxford","r":null,"u":"https://scibowldb.com/tossup/4613","q":[
-{"i":95082,"s":"chem","f":"SA","qt":"tossup","n":3,"q":"The volume of a fixed amount of gas at constant pressure is directly proportional to the Kelvin temperature. What is this law also known as?","a":{"t":"CHARLES'S LAW","ac":["CHARLES' LAW","CHARLES LAW"]}}]},
+{"i":95082,"s":"chem","f":"SA","qt":"tossup","n":3,"q":"The volume of a fixed amount of gas at constant pressure is directly proportional to the Kelvin temperature. What is this law also known as?","a":{"t":"CHARLES'S LAW","ac":["CHARLES' LAW","CHARLES’S LAW"]}}]},
 {"rl":"Aug 11 · Oxford","r":null,"u":"https://scibowldb.com/bonus/4613","q":[
 {"i":95083,"s":"chem","f":"SA","qt":"bonus","n":4,"q":"When the pressure exerted by escaping molecules equals that exerted by molecules of the atmosphere, what happens in a liquid?","a":{"t":"IT BEGINS TO BOIL","ac":["BOILS"],"ax":["IT BOILS","BOILING"]}}]},
 {"rl":"Aug 11 · Oxford","r":null,"u":"https://scibowldb.com/tossup/4614","q":[
@@ -1808,7 +1808,7 @@
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5093","q":[
 {"i":95824,"s":"ess","f":"MC","qt":"tossup","n":84,"q":"The time between two successive passages of the Sun across a given meridian is called a","c":{"W":"civil day","X":"conventional day","Y":"mean solar day","Z":"solar day"},"a":{"t":"solar day","l":"Z"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5093","q":[
-{"i":95825,"s":"ess","f":"SA","qt":"bonus","n":85,"q":"What is the time from when a star crosses an observers meridian until the same star next crosses the observer's meridian called?","a":{"t":"sidereal day"}}]},
+{"i":95825,"s":"ess","f":"SA","qt":"bonus","n":85,"q":"What is the time from when a star crosses an observer’s meridian until the same star next crosses the observer's meridian called?","a":{"t":"sidereal day"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5094","q":[
 {"i":95826,"s":"ess","f":"MC","qt":"tossup","n":86,"q":"Which observation provides the best evidence that Earth revolves around the Sun?","c":{"W":"Stars seen from Earth appear to circle Polaris","X":"Earth's planetary winds are deflected by the Coriolis effect","Y":"The change from high ocean tide to low ocean tide is a repeating pattern","Z":"Different star constellations are seen from Earth at different times of the year"},"a":{"t":"Different star constellations are seen from Earth at different times of the year","l":"Z"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5094","q":[
@@ -2176,7 +2176,7 @@
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5202","q":[
 {"i":95997,"s":"phys","f":"SA","qt":"tossup","n":42,"q":"What is a famous impossible result of the classical modeling of blackbody intensity as a function of frequency?","a":{"t":"ULTRAVIOLET CATASTROPHE","ax":["rayleigh-jeans catastrophe"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5202","q":[
-{"i":95998,"s":"phys","f":"MC","qt":"bonus","n":43,"q":"What is the classical law that attempts to map blackbody intensity as a function of frequency and leads to \"ultraviolet catastrophe\"?","c":{"W":"Henderson-Hasselbalch's Law","X":"Rayleigh-Jeans Law","Y":"Planck's Law","Z":"Kirchhoff Law"},"a":{"t":"Rayleigh-Jeans Law","l":"X"}}]},
+{"i":95998,"s":"phys","f":"MC","qt":"bonus","n":43,"q":"What is the classical law that attempts to map blackbody intensity as a function of frequency and leads to \"ultraviolet catastrophe\"?","c":{"W":"Henderson-Hasselbalch's Law","X":"Rayleigh-Jeans Law","Y":"Planck's Law","Z":"Kirchhoff’s Law"},"a":{"t":"Rayleigh-Jeans Law","l":"X"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5203","q":[
 {"i":96261,"s":"phys","f":"SA","qt":"tossup","n":44,"q":"Which law says that the total electric flux of a closed surface is equal to the charge enclosed divided by the permittivity?","a":{"t":"Gauss's Law","ax":["gauss's law of electricity","Gauss's law for electricity","Gauss's law for electric fields"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5203","q":[

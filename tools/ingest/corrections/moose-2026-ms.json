@@ -258,7 +258,7 @@
 {"i":126928,"m":20},
 {"i":126929,"m":21,"set":{"q":"Which of the following best describes the function \"sin x\"?"},"order":["s","f","qt","n","q","a","c"]},
 {"i":126930,"m":22,"order":["s","f","qt","n","q","a","c"]},
-{"i":126931,"m":23},
+{"i":126931,"m":23,"set":{"q":"Lucas is sending a CubeSat into space. However, he realizes that its memory is corrupted – a single bit changed in value due to the sun's radiation. What term best describes this phenomenon?"}},
 {"i":126932,"m":24},
 {"i":126933,"m":25,"set":{"a.ax":["carbon dioxide gas","atmospheric carbon dioxide"]}},
 {"i":126934,"m":26,"order":["s","f","qt","n","q","a","c"]},

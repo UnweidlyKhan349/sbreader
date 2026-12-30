@@ -1912,3 +1912,61 @@ test('the key said another way: numbered statements, squared units, derived unit
   wrong('Josephson junction', 'j junction', 'Which junction, named after a scientist, joins two superconductors?');
   wrong('1, 3', '1 > 3', 'Identify all of the following three changes that raise the pressure: 1) Decreasing volume; 2) Cooling; 3) Adding gas');
 });
+
+// December 30, 2026: a fifth sample of 300 questions, and wrong units typed
+// after every bare-number key.
+test('a number with another unit than the one asked for is wrong; the unit asked for is right in symbols', () => {
+  const grade = (text, typed, question, accept = []) => checkAnswer({ id: 1, format: 'SA', question, answer: { text, accept, reject: [] } }, typed).correct;
+  const right = (k, t, q, a) => assert.ok(grade(k, t, q, a), `${k} | ${t} | ${q}`);
+  const wrong = (k, t, q, a) => assert.ok(!grade(k, t, q, a), `${k} | ${t} | ${q}`);
+  const speed = 'To the nearest whole number, 100 kilometers per hour is how many meters per second?';
+  right('28', '28 m/s', speed); right('28', '28 meters per second', speed);
+  wrong('28', '28 seconds', speed); wrong('28', '28 meters', speed);
+  const mass = 'Ibuprofen has a molar mass of 206 grams per mole. How many grams is a 0.2-mole sample of ibuprofen?';
+  right('41.2', '41.2 g', mass); right('41.2', '41.2 grams', mass);
+  wrong('41.2', '41.2 A', mass); wrong('41.2', '41.2 M', mass);
+  const work = 'A block is moved to the coordinates (6, -5) in meters. What is the total amount of work done on the block in joules?';
+  for (const t of ['48 J', '48 joules', '48 N m', '48']) right('48', t, work);
+  for (const t of ['48 N', '48 m', '48 s']) wrong('48', t, work);
+  const times = 'A star with a temperature in kelvins twice that of the Sun emits how many times as much energy as the Sun?';
+  right('16', '16 times', times); right('16', '16x', times); wrong('16', '16 K', times);
+  const rate = 'The position is x(t), where x is in meters and t is in seconds. In meters per second squared, what is the acceleration at t = 5?';
+  right('38', '38 m/s^2', rate); right('38', '38 m/s2', rate); wrong('38', '38 m', rate); wrong('38', '38 s', rate);
+  right('0', '0 kJ', 'In joules, how much work is done on the block by gravity?'); wrong('0', '0 N', 'In joules, how much work is done on the block by gravity?');
+  const heat = 'What is the final temperature of the water, in degrees Celsius?';
+  right('20', '20 C', heat); right('20', '20 °C', heat); wrong('20', '20 J', heat);
+  const p = 'What is the momentum, in kilogram meters per second, of an 8 kilogram ball traveling at 5 meters per second?';
+  for (const t of ['40 kg*m/s', '40 kg m/s', '40 kg·m/s']) right('40', t, p);
+  for (const t of ['40 kg', '40 kg/m/s', '40 m/s', '41 kg*m/s']) wrong('40', t, p);
+  const d = 'What is the density of the ball in grams per cubic centimeter?';
+  right('2.5', '2.5 g/mL', d); right('2.5', '2.5 g/cm^3', d); wrong('2.5', '2.5 kg/mL', d);
+  right('5', '5 Nm', 'In newton-meters, what is the magnitude of the torque produced by the force?');
+  right('50', '50 J/K', 'Calculate, to one significant figure, the entropy change for this process in J/K.');
+});
+
+test('a fifth sample: units after a root, "between … and …", items without their shared word, a change said as a verb', () => {
+  const grade = (text, typed, question = '', accept = []) => checkAnswer({ id: 1, format: 'SA', question, answer: { text, accept, reject: [] } }, typed).correct;
+  const right = (k, t, q, a) => assert.ok(grade(k, t, q, a), `${k} | ${t} | ${q}`);
+  const wrong = (k, t, q, a) => assert.ok(!grade(k, t, q, a), `${k} | ${t} | ${q}`);
+  right('10√3', '10√3 m/s', 'In meters per second, how fast is it moving?');
+  right('10√3', '10rt3', 'In meters per second, how fast is it moving?');
+  wrong('10√3', '10√3 m', 'In meters per second, how fast is it moving?');
+  right('PFK-1', 'pfk1', 'What enzyme is the main point of control of glycolysis?');
+  right('1000 HZ', '10^3 Hz', 'What is the frequency?');
+  right('2', 'square', 'The energy is proportional to the amplitude raised to what power?');
+  wrong('2', 'cube', 'The energy is proportional to the amplitude raised to what power?');
+  right('0 TO 14', 'between 0 and 14', 'What is the range of the pH scale?');
+  wrong('0 TO 14', 'between 1 and 14', 'What is the range of the pH scale?');
+  const beta = 'What change takes place in the nucleus in beta minus decay?';
+  right('THE CHANGE OF A NEUTRON TO A PROTON', 'a neutron turns into a proton', beta);
+  right('THE CHANGE OF A NEUTRON TO A PROTON', 'neutron -> proton', beta);
+  wrong('THE CHANGE OF A NEUTRON TO A PROTON', 'a proton turns into a neutron', beta);
+  const acids = 'Order the following three acids from strongest to weakest: 1) Acetic acid; 2) Sulfuric acid; 3) Hydrochloric acid.';
+  right('3, 2, 1', 'hydrochloric, sulfuric, acetic', acids);
+  wrong('3, 2, 1', 'sulfuric, hydrochloric, acetic', acids);
+  // "I only" was read as a person's initial where the question names scientists
+  const found = 'Two scientists found which of the following: I. Helium; II. Neon; IV. Argon?';
+  wrong('IV ONLY', 'I only', found); wrong('II only', 'I only', found);
+  // a unit of concentration on a question about time
+  wrong('100 seconds', '100 M', 'The solution is 2 molar. How long will the reaction take?');
+});

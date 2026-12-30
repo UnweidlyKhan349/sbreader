@@ -2,7 +2,7 @@
 [
 {"i":24953,"m":0,"set":{"q":"Which of the following numbers has a multiplicative inverse modulo 1001?","a.t":"12"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24955,"m":2,"set":{"q":"What mechanism, characterized by the anomalous relation between temperature and opacity in some stars, drives brightness variation in pulsating variables?","a.t":"KAPPA MECHANISM","a.ax":["kappa opacity mechanism"]}},
-{"i":24957,"m":4,"set":{"q":"In a quasistatic process, 480 joules of heat are exhausted, and friction does - 120 joules of work. If the process takes place at 300 kelvin, what is the change in entropy of the universe, in joules per kelvin?","a.t":"0.4"}},
+{"i":24957,"m":4,"set":{"q":"In a quasistatic process, 480 joules of heat are exhausted, and friction does -120 joules of work. If the process takes place at 300 kelvin, what is the change in entropy of the universe, in joules per kelvin?","a.t":"0.4"}},
 {"i":24958,"m":5,"set":{"q":"A particle travels between two points in spacetime following a null world line, with an invariant interval of 0. Which of the following could be its identity?","c.Y":"W+ boson","a.t":"Gluon"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24959,"m":6,"set":{"q":"From what layer of the vascular cylinder do lateral roots emerge?","a.t":"PERICYCLE"}},
 {"i":24961,"m":8,"set":{"a.ax":["thixotropic"]}},
@@ -268,7 +268,7 @@
 {"i":25296,"m":26,"set":{"q":"A basis for R^3 consists of 3 vectors. Which of the following statements must be true about these vectors?","a.t":"They are pairwise independent"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":25298,"m":28,"set":{"q":"Given that T and R stand for temperature and radius respectively, order the following three stars in terms of increasing luminosity: 1) A star with temperature T and radius R; 2) A star with temperature 2T and radius R/2; 3) A star with temperature T/4 and radius 4R.","a.t":"3,1,2"}},
 {"i":25299,"m":29,"set":{"q":"Identify all of the following three statements regarding the Friedmann equations that are true: 1) A density parameter omega greater than one means the universe will expand forever; 2) The critical density of the universe is expressed in terms of the Hubble parameter; 3) The majority of the mass of the universe is baryonic matter."}},
-{"i":25301,"m":31,"set":{"a.ax":["Huygens' wave principle"]}},
+{"i":25301,"m":31,"set":{"a.t":"HUYGENS’ PRINCIPLE","a.ax":["Huygens' wave principle"]}},
 {"i":25300,"m":30,"set":{"q":"Which of the following pairs of statements are true of the tension in a hanging chain?","c.Y":"Vertical tension is highest at the ends, horizontal tension is constant","a.t":"Vertical tension is highest at the ends, horizontal tension is constant"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":25302,"m":32,"set":{"s":"ess","c.Z":"D’’ layer"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":25303,"m":33,"set":{"s":"phys"}},

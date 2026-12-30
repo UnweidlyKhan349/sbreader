@@ -615,7 +615,7 @@
 {"i":47662,"m":20},
 {"i":47663,"m":22,"set":{"s":"ess","f":"MC","q":"Students at Montgomery Blair are investigating the role of organic macromolecules in prebiotic chemistry on Charon. In particular, they are looking into what compounds responsible for the reddish coloration seen at Charon’s north pole?","c":true,"c.W":"Tholins","c.X":"Polycyclic aromatic hydrocarbons","c.Y":"Cyanopolymers","c.Z":"Iron oxide","a.t":"Tholins","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":47664,"m":23},
-{"i":47665,"m":24,"set":{"a.t":"1) LIBRATION, 2) X) The Moon’s synchronous rotation combined with its elliptical orbit creates geometric variations in visibility"}},
+{"i":47665,"m":24,"set":{"q":"Yunyi is looking at the moon for extended periods of time and realizes that he can see over half its surface. Answer the following two questions regarding this phenomenon 1) What is the name of the process described? 2) Which of the following is the leading cause of this process? W) The Moon’s elliptical orbit and axial tilt causes seasonal exposure changes X) The Moon’s synchronous rotation combined with its elliptical orbit creates geometric variations in visibility Y) The Moon’s rotation rate slightly exceeds its orbital period, periodically revealing additional parts of the surface Z) The Moon’s axial precession interacts with Earth's orbital motion to periodically change the viewing angle","a.t":"1) LIBRATION, 2) X) The Moon’s synchronous rotation combined with its elliptical orbit creates geometric variations in visibility"}},
 {"i":47666,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":47667,"m":26},
 {"i":47668,"m":27},

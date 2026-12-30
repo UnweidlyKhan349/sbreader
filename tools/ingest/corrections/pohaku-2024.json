@@ -210,7 +210,7 @@
 {"i":46965,"m":19},
 {"i":46966,"m":20},
 {"i":46967,"m":21,"set":{"a.t":"10√2","a.ax":["10sqrt2","10 sqrt(2)"]}},
-{"i":46968,"m":22,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":46968,"m":22,"set":{"s":"bio","q":"Researchers at Pacific Northwest National Lab are monitoring animal-borne diseases and how to mitigate their threat to global health. Which of the following diseases is NOT transmitted by mosquitoes?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":46969,"m":23,"set":{"s":"phys","a.t":"0.001"}},
 {"i":46970,"m":24,"set":{"a.t":"CELLULOSE"}},
 {"i":46971,"m":25},

@@ -135,7 +135,7 @@
 {"i":15772,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15773,"m":42,"set":{"a.ax":["arsenic trihydride"]}},
 {"i":15774,"m":43,"set":{"q":"What is the change in constant volume heat capacity, in terms of the ideal gas constant, R, for a diatomic molecule that is heated from 2 kelvin to 2000 kelvin?","a.t":"2R"},"del":["a.ac"]},
-{"i":15775,"m":44,"set":{"a.ax":["laplace operator","del squared","nabla squared"]}},
+{"i":15775,"m":44,"set":{"a.ax":["laplace operator","del squared","nabla squared","∇^2","del^2"]}},
 {"i":15776,"m":45,"set":{"a.t":"5 × 10^4"}}],
 [
 {"i":15777,"m":0},
@@ -616,7 +616,7 @@
 {"i":70486,"m":18,"set":{"q":"For what value of a are the vectors aî + 2ĵ − 9k̂ and 3î − 4k̂ orthogonal?"}}],
 [
 {"i":70489,"m":12,"set":{"s":"phys","q":"Researchers in the Willard group are working on finetuning the properties of organic electronic devices, where these properties are often highly-dependent on what quasiparticle, which is the bound state of an electron and electron hole?"}},
-{"i":70495,"m":44,"set":{"q":"Euler’s totient function counts the number of positive integers up to a given integer N that are relatively prime to N . Which of the following is the largest value that the Euler’s totient function attains over the first one hundred positive integers?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":70495,"m":44,"set":{"q":"Euler’s totient function counts the number of positive integers up to a given integer N that are relatively prime to N. Which of the following is the largest value that the Euler’s totient function attains over the first one hundred positive integers?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":70496,"m":0,"set":{"q":"What is the coefficient of x^2 y^2 in the expansion of (x + 3y)^4?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70499,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

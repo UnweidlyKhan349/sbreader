@@ -15,7 +15,7 @@
 {"i":55462,"m":12},
 {"i":55463,"m":13,"set":{"q":"What is the units digit of 1^2020 + 2^2020 + 3^2020 + … + 9^2020?"}},
 {"i":55464,"m":14,"set":{"a.ax":["chromosome 21"]}},
-{"i":55465,"m":15,"set":{"q":"Identify all of the following proteins that correspond correctly to the disorder caused when they are misfolded: 1) α-synuclein - Alzheimer’s; 2) β amyloid – Parkinson’s; 3) Huntingtin – Huntington’s."}},
+{"i":55465,"m":15,"set":{"q":"Identify all of the following proteins that correspond correctly to the disorder caused when they are misfolded: 1) α-synuclein – Alzheimer’s; 2) β amyloid – Parkinson’s; 3) Huntingtin – Huntington’s."}},
 {"i":55466,"m":16,"set":{"a.t":"LINEAR; dsp^3","a.ax":["linear, sp3d"]}},
 {"i":55467,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55468,"m":18,"set":{"q":"Which of the following objects is not found in an instability strip?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

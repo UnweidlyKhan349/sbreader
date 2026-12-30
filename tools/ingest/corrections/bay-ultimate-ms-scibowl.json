@@ -214,7 +214,7 @@
 {"i":53218,"m":6,"set":{"q":"The Nancy Grace Roman Space telescope, scheduled to launch in 2026 or 7, is the Hubble Space Telescope's successor. Which of the following electromagnetic regions will this telescope primarily observe?","c":true,"c.W":"Visible","c.X":"Gamma","c.Y":"X-ray","c.Z":"Near-Infrared","a.t":"Near-Infrared","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53219,"m":7,"set":{"q":"Which of the following is NOT a variety of microcrystalline quartz?","c":true,"c.W":"Jasper","c.X":"Chert","c.Y":"Agate","c.Z":"Amethyst","a.t":"Amethyst","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53220,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":5,"q":"Which algorithm converts signals from time domains into frequency bins?","a":true,"a.t":"Fast Fourier Transform","a.ac":["FFT","fast fourier transformation"],"a.rj":["Fourier Transform"]},"order":["s","f","qt","n","q","a"]},
-{"i":53221,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"What is the greatest y-value for the function: y= - x^2 - 8x - 12?","a":true,"a.t":"y = 4"},"order":["s","f","qt","n","q","a"]},
+{"i":53221,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":5,"q":"What is the greatest y-value for the function: y = -x^2 - 8x - 12?","a":true,"a.t":"y = 4"},"order":["s","f","qt","n","q","a"]},
 {"i":53222,"m":8,"set":{"a.ac":["LA"]}},
 {"i":53223,"m":9,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53224,"m":10},

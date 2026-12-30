@@ -438,7 +438,7 @@
 {"i":36541,"m":25},
 {"i":36542,"m":26},
 {"i":36543,"m":27},
-{"i":36544,"m":28,"set":{"a.ax":["Archimedes law","PRINCIPLE OF BUOYANCY"]}},
+{"i":36544,"m":28,"set":{"a.t":"Archimedes’ Principle","a.ax":["Archimedes law","PRINCIPLE OF BUOYANCY"]}},
 {"i":36545,"m":29,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":36546,"m":30,"set":{"a.ax":["diversifying selection"]}},
 {"i":36547,"m":31,"set":{"q":"If one parent has the genotype AaBbCC and the other parent is homozygous recessive for all these genes, how many unique genotypes can occur among their offspring for these three traits?"}},

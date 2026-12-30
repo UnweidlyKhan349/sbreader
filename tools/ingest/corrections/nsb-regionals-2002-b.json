@@ -181,7 +181,7 @@
 {"i":88368,"m":28,"set":{"a.ac":["SKINNER","bf skinner"],"a.ax":["burrhus frederic skinner"]}},
 {"i":88369,"m":29,"set":{"s":"ess"},"sub":{"a":["t","l"]}},
 {"i":88370,"m":30},
-{"i":88371,"m":32,"sub":{"a":["t","l"]}},
+{"i":88371,"m":32,"set":{"c.X":"Archimedes’ principle","a.t":"Archimedes’ principle"},"sub":{"a":["t","l"]}},
 {"i":125631,"m":31,"set":{"s":"phys","c.Y":"100","a.t":"100"},"order":["qt","n","s","f","q","c","a","pg"],"sub":{"a":["t","l"]}},
 {"i":88372,"m":33,"set":{"q":"A runner, with her feet braced against her starting blocks, accelerates with a horizontal magnitude of 5 meters per second squared. How much horizontal force, in Newtons, must she exert on the blocks to produce this acceleration if she has a mass of 70 kilograms?"}},
 {"i":88373,"m":34},
@@ -603,7 +603,7 @@
 {"i":88778,"m":46,"sub":{"a":["t","l"]}},
 {"i":88779,"m":47,"set":{"a.ax":["base hydrolysis","BASIC HYDROLYSIS"]}},
 {"i":88780,"m":48},
-{"i":88781,"m":49}],
+{"i":88781,"m":49,"set":{"q":"Which 2 of the following 4 amino acids contain nonpolar R groups? serine; glutamine; leucine; phenylalanine"}}],
 [
 {"i":88782,"m":0,"set":{"a.ax":["serum albumin"]}},
 {"i":88783,"m":1,"set":{"q":"Which 2 of the following 5 genera of organisms are not Monerans? Leishmania, Rickettsia, Neisseria, Echinococcus, Klebsiella"}},

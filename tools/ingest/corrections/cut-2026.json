@@ -7,7 +7,7 @@
 {"i":37671,"m":4,"set":{"a.t":"2, 3, 1"}},
 {"i":37672,"m":5,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":37673,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":37674,"m":7,"set":{"q":"The number of medial moraines in a glacier system can be calculated using the expression n − 1 . For this expression to correctly describe ALL glacier systems, what must n represent?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":37674,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":37675,"m":8,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":37676,"m":9},
 {"i":37677,"m":10,"set":{"s":"bio","q":"Researchers at Oak Ridge National Lab are studying how stomata respond to drought by measuring ion flux in guard cells. Loss of which of the following positive ions from guard cells is the main cause of stomatal closure?","c.X":"Magnesium"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

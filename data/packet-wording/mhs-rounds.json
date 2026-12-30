@@ -46,7 +46,6 @@
 "13094":{"q":"Rank the following three minerals in order of increasing oxygen content: 1) Olivine; 2) Quartz; 3) Muscovite.","t":"2,3,1"},
 "13095":{"q":"Researchers at Lawrence Livermore national lab are working on technologies to minimize the waste heat from various energy sources. Identify all of the following three statements that are true of heat: 1) It is a path function; 2) Under constant temperature, the change in heat is equivalent to temperature multiplied by the change in entropy; 3) For an isothermal process, the heat added to the system is equivalent to the work performed by the system."},
 "13097":{"c":{"W":"Stimulates cellular contractions by opening voltage-gated ion channels.","X":"Stimulates postsynaptic ACH receptors to release intracellular calcium","Y":"Binds to the sarcoplasmic reticulum, causing calcium release","Z":"Binds to the T-tubules, causing calcium release."},"al":"W) STIMULATES CELLULAR CONTRACTIONS BY OPENING VOLTAGE-GATED ION CHANNELS."},
-"13102":{"q":"Given that the drag force at low velocities is equivalent to -bv, where b is a constant and v is velocity. What are the units of constant b?"},
 "13105":{"al":"Y) NICKEL"},
 "13108":{"q":"How many ways are there to 5 people around a table with six chairs, given that arrangements with rotational symmetry are considered identical?"},
 "13109":{"al":"−2/3"},

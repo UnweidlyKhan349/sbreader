@@ -19,7 +19,7 @@
 {"i":54697,"m":16,"set":{"q":"Ahana draws an HR diagram but accidentally flips the temperature axis. However, she plots the approximate locations of the various types of stars correctly, relative to the new axes. Where on this HR diagram would Ahana place a white dwarf?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":54698,"m":17,"set":{"a.ac":["END OF THE DEVONIAN, BREAKUP OF PANGEA, THE KT EXTINCTION, THE YOUNGER DRYAS"]}},
 {"i":54700,"m":19,"set":{"a.t":"240"}},
-{"i":54701,"m":22,"set":{"s":"phys","a.ax":["CAPILLARY MOTION","capillarity"]}},
+{"i":54701,"m":22,"set":{"s":"phys","a.ax":["CAPILLARY MOTION","capillarity","capillary effect"]}},
 {"i":54702,"m":23,"set":{"s":"phys","a.t":"3"}},
 {"i":54703,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":54704,"m":25},

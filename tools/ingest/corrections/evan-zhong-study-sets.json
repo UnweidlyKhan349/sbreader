@@ -52,7 +52,7 @@
 {"i":117329,"m":17,"sub":{"a":["t","l"]}},
 {"i":117330,"m":18,"set":{"q":"Spontaneous fission results in"},"sub":{"a":["t","l"]}},
 {"i":117331,"m":19,"set":{"q":"What type of radioactive decay results in a single new nuclide with changes to both the A and Z numbers?"},"sub":{"a":["t","l"]}},
-{"i":117332,"m":20},
+{"i":117332,"m":20,"set":{"a.ax":["a neutron is converted into a proton and an electron"]}},
 {"i":117333,"m":21,"sub":{"a":["t","l"]}},
 {"i":125040,"m":22,"order":["qt","n","s","f","q","c","a","pg"],"sub":{"a":["t","l"]}},
 {"i":117334,"m":23,"set":{"q":"An electron and a positron collision is known an annihilation. What, and in what quantity, are produced as a result of annihilation.","a.t":"2 gamma rays"}},

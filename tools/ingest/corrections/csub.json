@@ -471,7 +471,7 @@
 {"i":49241,"m":18,"set":{"c.X":"carotid artery"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49242,"m":19,"set":{"a.ax":["thrombocytes"]}},
 {"i":49243,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":49244,"m":21,"set":{"a.ax":["capillarity"]}},
+{"i":49244,"m":21,"set":{"a.ax":["capillarity","capillary effect"]}},
 {"i":49245,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49246,"m":23,"set":{"q":"What is the common astronomical name for the spot in space about 1.5 million kilometers from the Earth in a straight line away from the sun where the NASA map satellite performed its observations?","a.ax":["l2","sun-earth l2"]}},
 {"i":49247,"m":24},
@@ -756,7 +756,7 @@
 [
 {"i":49521,"m":0},
 {"i":49522,"m":1,"set":{"a.t":"A METHIONINE MOLECULE, THE DIAMETER OF A DNA MOLECULE, A RIBOSOME, A RICKETTSIA"}},
-{"i":49523,"m":2},
+{"i":49523,"m":2,"set":{"a.t":"CHARLES’S LAW"}},
 {"i":49524,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49525,"m":4,"set":{"a.ac":["le chatelier principle"]}},
 {"i":49526,"m":5},

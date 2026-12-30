@@ -594,7 +594,7 @@
 [
 {"i":70517,"m":3,"set":{"s":"bio","q":"Researchers in the Reddien group at MIT deployed single-cell RNA sequencing while investigating planarian regeneration. By name or number, identify all of the following four choices that explain why single-cell RNA sequencing in bacteria is more difficult than in mammals: 1) High coverage in RNA contigs 2) Lack of polyadenylated mRNA 3) Scarcity of total RNA 4) Low sensitivity with rRNA"}},
 {"i":70518,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":70520,"m":25,"set":{"q":"For four vectors u1, u2, v1, and v2 in the first quadrant of the plane, even if u1 has a smaller slope than v1 and u2 has a smaller slope than v2, it is possible for the vector u1 + u2 to have a larger slope than the vector v1 + v2 . This innocent fact about vectors manifests in what real-world phenomenon?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":70520,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70521,"m":42,"set":{"a.ax":["0x4C9"]}}],
 [
 {"i":70522,"m":26},

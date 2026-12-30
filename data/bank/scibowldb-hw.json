@@ -1174,7 +1174,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6913","q":[
 {"i":96330,"s":"phys","f":"SA","qt":"bonus","n":357,"q":"Give the second step of the proton proton chain.","a":{"t":"PROTON + DEUTERON → HELIUM-3 + GAMMA RAY","ax":["p + d → he-3 + gamma","deuteron + proton -> helium-3 + gamma","p + 2h -> 3he + gamma","proton + deuterium -> helium-3 + gamma ray","deuterium + proton -> helium-3 + gamma ray","proton + deuterium -> helium-3 + gamma","deuterium + proton -> helium-3 + gamma"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6914","q":[
-{"i":93630,"s":"phys","f":"SA","qt":"tossup","n":358,"q":"Name the concept that assumes that each point on a wave front of an electromagnetic wave can be considered to be the center of a secondary wave front.","a":{"t":"HUYGENS' PRINCIPLE","ac":["HUYGENS PRINCIPLE","HUYGEN'S PRINCIPLE"],"ax":["Huygens' wave principle","Huygens-Fresnel principle","HUYGENS-FRESNEL","Huygens Fresnel"]}}]},
+{"i":93630,"s":"phys","f":"SA","qt":"tossup","n":358,"q":"Name the concept that assumes that each point on a wave front of an electromagnetic wave can be considered to be the center of a secondary wave front.","a":{"t":"HUYGENS' PRINCIPLE","ac":["HUYGENS’ PRINCIPLE","HUYGEN'S PRINCIPLE"],"ax":["Huygens' wave principle","Huygens-Fresnel principle","HUYGENS-FRESNEL","Huygens Fresnel"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6915","q":[
 {"i":93631,"s":"phys","f":"MC","qt":"tossup","n":359,"q":"What physicist won the Nobel prize in 1904 for his discovery of the element argon?","c":{"W":"Hendrik Lorentz","X":"John Strutt","Y":"Gabriel Lippmann","Z":"Max von Laue"},"a":{"t":"John Strutt","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6916","q":[
@@ -3490,7 +3490,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7531","q":[
 {"i":94737,"s":"phys","f":"MC","qt":"bonus","n":1526,"q":"White light enters a prism and is split up into the various colors of the rainbow. Which of the following colors would be deflected most from the original beam?","c":{"W":"Red","X":"Yellow","Y":"Green","Z":"Violet"},"a":{"t":"Violet","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7532","q":[
-{"i":94738,"s":"phys","f":"SA","qt":"tossup","n":1527,"q":"Which principle states that all points on a wave front are taken as point sources for the production of spherical secondary waves?","a":{"t":"HUYGENS' PRINCIPLE","ac":["HUYGEN'S PRINCIPLE","HUYGENS PRINCIPLE"],"ax":["Huygens' wave principle","Huygens-Fresnel principle","HUYGENS-FRESNEL","Huygens Fresnel"]}}]},
+{"i":94738,"s":"phys","f":"SA","qt":"tossup","n":1527,"q":"Which principle states that all points on a wave front are taken as point sources for the production of spherical secondary waves?","a":{"t":"HUYGENS' PRINCIPLE","ac":["HUYGEN'S PRINCIPLE","HUYGENS’ PRINCIPLE"],"ax":["Huygens' wave principle","Huygens-Fresnel principle","HUYGENS-FRESNEL","Huygens Fresnel"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7532","q":[
 {"i":94739,"s":"phys","f":"SA","qt":"bonus","n":1528,"q":"At some particular angle of incidence, the refracted light ray moves parallel to the boundary. For angles greater than this, light is entirely reflected at the boundary. What is this angle called?","a":{"t":"CRITICAL ANGLE"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7533","q":[
@@ -3752,7 +3752,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7605","q":[
 {"i":96405,"s":"phys","f":"MC","qt":"bonus","n":1663,"q":"Which of the following is not a consequence of general relativity?","c":{"W":"Time goes more slowly in higher gravitational fields.","X":"Orbits precess in a way unexpected in Newton's theory of gravity.","Y":"Rays of light always move in a straight line regardless of a gravitational field.","Z":"Frame-dragging, in which a rotating mass \"drags along\" the space time around it."},"a":{"t":"Rays of light always move in a straight line regardless of a gravitational field.","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7607","q":[
-{"i":94861,"s":"phys","f":"MC","qt":"tossup","n":1664,"q":"An object has a density of 0.50Kg/m^3 and a mass of 10.0Kg . Assuming g=10.0m/s^2 What is the buoyant force in newtons when it is placed in water?","c":{"W":"100","X":"200","Y":"0.5","Z":"500"},"a":{"t":"100","l":"W"}}]},
+{"i":94861,"s":"phys","f":"MC","qt":"tossup","n":1664,"q":"An object has a density of 0.50Kg/m^3 and a mass of 10.0Kg. Assuming g=10.0m/s^2, what is the buoyant force in newtons when it is placed in water?","c":{"W":"100","X":"200","Y":"0.5","Z":"500"},"a":{"t":"100","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7607","q":[
 {"i":94862,"s":"phys","f":"SA","qt":"bonus","n":1665,"q":"If a balloon is inflated to the size of two cubic meters on the surface of a lake, what volume will the balloon be at a depth of 99 feet of water?","a":{"t":"0.5 CUBIC METERS","ax":["0.5 M^3","0.5","half a cubic meter","0.5 cubic metres"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7609","q":[

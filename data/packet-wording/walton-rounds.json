@@ -95,7 +95,7 @@
 "31389":{"q":"A beaker contains a saturated solution of copper(I) chloride, a slightly soluble salt with a solubility product of 1.2 × 10^–6. The addition of which of the salts listed below to the solution would cause the precipitation of copper(I) chloride?","al":"W) SODIUM CHLORIDE"},
 "31390":{"al":"RECTIFIER (DO NOT ACCEPT: INVERTER)"},
 "31391":{"al":"-square root(3)/2 (ACCEPT: -3/(2*sqrt(3)) or equivalent forms)"},
-"31392":{"q":"What is the minimum distance between the line -x + y - 1 = 0 and the point (3, 7)?","c":{"W":"3/√2 [READ: 3 OVER THE SQUARE ROOT OF 2]","X":"4/√2 [READ: 4 OVER THE SQUARE ROOT OF 2]","Y":"5/√2 [READ: 5 OVER THE SQUARE ROOT OF 2]","Z":"2√10 [READ: 2 TIMES THE SQUARE ROOT OF 10]"},"al":"W) 3/sqrt(2)"},
+"31392":{"c":{"W":"3/√2 [READ: 3 OVER THE SQUARE ROOT OF 2]","X":"4/√2 [READ: 4 OVER THE SQUARE ROOT OF 2]","Y":"5/√2 [READ: 5 OVER THE SQUARE ROOT OF 2]","Z":"2√10 [READ: 2 TIMES THE SQUARE ROOT OF 10]"},"al":"W) 3/sqrt(2)"},
 "31395":{"al":"CO2 OR CARBON DIOXIDE"},
 "31396":{"al":"Y) OXALOACETATE"},
 "31399":{"al":"X) PULSAR"},

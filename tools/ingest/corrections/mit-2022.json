@@ -107,7 +107,7 @@
 {"i":15115,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15117,"m":29},
 {"i":15118,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":15119,"m":31,"set":{"a.t":"F-type channels, Na^(+)","a.ax":["HCN channels, sodium","HCN, Na+","funny channels, sodium"]}},
+{"i":15119,"m":31,"set":{"a.t":"F-type channels, Na^(+)","a.ax":["HCN channels, sodium","HCN, Na+","funny channels, sodium","funny channels and Na+","HCN and sodium","funny, sodium","If channels and sodium"]}},
 {"i":15120,"m":32,"set":{"s":"chem","q":"Researchers in the Suess group at MIT are studying the properties of iron sulfur clusters in biology. In biology, 4 iron, 4 sulfur clusters are divided into two groups: ferredoxin-like clusters have an iron(II)/iron(I) redox couple, and HiPIP clusters have an iron(III)/iron(II) redox couple. Which of the following statements is true?","a.t":"Ferredoxin-like clusters are redox active at low potentials, but HiPIP clusters are redox active at high potentials"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15121,"m":33,"set":{"s":"chem"}},
 {"i":15122,"m":34,"set":{"a.ax":["kb"]}},
