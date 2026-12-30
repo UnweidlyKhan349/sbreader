@@ -209,7 +209,7 @@
 {"i":47282,"m":20,"set":{"a.ax":["cambrian radiation"]}},
 {"i":47283,"m":21,"set":{"a.t":"Mediator proteins can bend the DNA strand to increase the proximity of activators bound to enhancers"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":47284,"m":22},
-{"i":47285,"m":23,"set":{"s":"ess"}},
+{"i":47285,"m":23,"set":{"s":"ess","q":"Students at Amador Valley are attempting to create a star for a group project. Identify all of the following three conditions they would want to minimize: 1) External magnetic field 2) Temperature of gases 3) Turbulence"}},
 {"i":47286,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":47287,"m":25},
 {"i":47288,"m":26},
@@ -417,7 +417,7 @@
 {"i":47480,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":47481,"m":43,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":73638,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":1,"q":"Evan likes to take planar organic molecules and redraw them as simple regular polygons. Identify all of the following three organic molecules that, after Evan’s redrawing, would be able to tessellate the plane: 1) Naphthalene 2) Pyrrole 3) Pyridine","a":true,"a.t":"1 and 3","pg":13},"order":["s","f","qt","n","q","a","pg"]},
-{"i":73639,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":2,"q":"Rohan does not understand what a Ramachandran plot is and thinks its an HR diagram due its four separated quadrants. When looking at a certain quadrant, he notices that there are no stars, but instead beta-pleated sheets. If this was a HR diagram, which of the following types of stars would he find in that region?","c":true,"c.W":"Wolf-Rayet","c.X":"Carbon star","c.Y":"Silicon star","c.Z":"White dwarf","a":true,"a.t":"Wolf-Rayet","a.l":"W","pg":24},"order":["s","f","qt","n","q","a","c","pg"]}],
+{"i":73639,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":2,"q":"Rohan does not understand what a Ramachandran plot is and thinks it's an HR diagram due to its four separated quadrants. When looking at a certain quadrant, he notices that there are no stars, but instead beta-pleated sheets. If this was a HR diagram, which of the following types of stars would he find in that region?","c":true,"c.W":"Wolf-Rayet","c.X":"Carbon star","c.Y":"Silicon star","c.Z":"White dwarf","a":true,"a.t":"Wolf-Rayet","a.l":"W","pg":24},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
 {"i":47482,"m":0,"set":{"q":"Students at Amador Valley are emulating Dora the Explorer. Which of the following exploration strategies selects actions proportionally to a softmax of estimated Q-values?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":47483,"m":1,"set":{"s":"math"}},

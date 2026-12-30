@@ -56,6 +56,9 @@
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/6791","q":[
 {"i":93397,"s":"energy","f":"MC","qt":"bonus","n":119,"q":"Johannes Stark won a nobel prize for his discovery in which year?","c":{"W":"1914","X":"1919","Y":"1929","Z":"1942"},"a":{"t":"1919","l":"X"},"x":"Energy trivia left out on December 13, 2026 (owner rule): what year Nobel prize"}
 ]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/6849","q":[
+{"i":96329,"s":"phys","f":"MC","qt":"tossup","n":229,"q":"The reduced Planck’s constant can also be referred to as the","c":{"W":"Fermi constant","X":"Faraday constant","Y":"Zeeman constant","Z":"Dirac constant"},"a":{"t":"Dirac constant","l":"Z"},"x":"Also asked in WSBT, where it is played"}
+]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/6967","q":[
 {"i":93724,"s":"phys","f":"SA","qt":"bonus","n":459,"q":"Why does the Sun appear red as it grows closer to the horizon?","a":{"t":"ITS LIGHT CROSSES MORE AIR, SO MORE OF THE SHORTER WAVELENGTHS ARE SCATTERED AWAY","ac":["RAYLEIGH SCATTERING THROUGH MORE AIR","RAYLEIGH SCATTERING","MORE RAYLEIGH SCATTERING","MORE ATMOSPHERE SCATTERS THE SHORTER WAVELENGTHS"],"ax":["MORE ATMOSPHERE SCATTERS AWAY BLUE LIGHT","LIGHT PASSES THROUGH MORE ATMOSPHERE","MORE SCATTERING OF SHORT WAVELENGTHS","SCATTERING","more scattering of blue light"]},"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): why: mechanism"}
 ]},

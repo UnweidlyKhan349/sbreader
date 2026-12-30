@@ -651,7 +651,7 @@
 {"i":122948,"m":36},
 {"i":122949,"m":37,"sub":{"a":["t","l"]}},
 {"i":122950,"m":38,"sub":{"a":["t","l"]}},
-{"i":122951,"m":39},
+{"i":122951,"m":39,"set":{"q":"Sophia titrates 100 milliliters of an aqueous solution of a weak monoprotic acid at unknown concentration with 1 molar sodium hydroxide. Identify all of the following three statements that must be true about this titration: 1) The pH at the half-equivalence point is less than 7 2) The pH at the equivalence point is greater than 7 3) After the equivalence point, the pH approaches 13"}},
 {"i":122952,"m":40,"set":{"s":"phys","a.ax":["quark asymptotic freedom"]}},
 {"i":122953,"m":41,"set":{"q":"Researchers in MIT’s Van Voorhis Group are modeling Hamiltonians in simulations of molecular dynamics using kernel ridge regression, which is a modified version of standard ridge regression with a kernel function to avoid computing mappings in high dimensions. Which of the following statements about standard ridge regression is NOT true?","a.t":"Weights in ridge regression cannot be approximated by gradient descent"},"sub":{"a":["t","l"]}},
 {"i":122954,"m":42,"set":{"a.ax":["brine exclusion"]}},

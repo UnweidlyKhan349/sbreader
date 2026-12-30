@@ -925,8 +925,6 @@
 {"i":93501,"s":"phys","f":"MC","qt":"tossup","n":227,"q":"The current through the primary winding of a transformer with 100 turns is 2 Amps. The secondary winding has 400 turns, and the transformer is perfectly efficient. What current flows through the secondary winding?","c":{"W":"0.5 Amps","X":"1 Amp","Y":"4 Amps","Z":"8 Amps"},"a":{"t":"0.5 Amps","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6848","q":[
 {"i":93502,"s":"phys","f":"SA","qt":"bonus","n":228,"q":"The current through the primary winding of a transformer with 100 turns is 4 Amps. The secondary winding has 200 turns, and the current through the secondary winding is found to be 0.3 Amps. What is the efficiency of this transformer?","a":{"t":"15%"}}]},
-{"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6849","q":[
-{"i":96329,"s":"phys","f":"MC","qt":"tossup","n":229,"q":"The reduced Planck’s constant can also be referred to as the","c":{"W":"Fermi constant","X":"Faraday constant","Y":"Zeeman constant","Z":"Dirac constant"},"a":{"t":"Dirac constant","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6849","q":[
 {"i":93503,"s":"phys","f":"SA","qt":"bonus","n":230,"q":"Give Planck’s constant in Joule seconds to two significant figures.","a":{"t":"6.6 × 10^-34 J·s","ax":["6.6 × 10^-34"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6850","q":[
@@ -1010,7 +1008,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6869","q":[
 {"i":93543,"s":"phys","f":"SA","qt":"bonus","n":270,"q":"Most objects that are visible to us reflect visible light. This non-uniform and scattered reflection is called what?","a":{"t":"DIFFUSE REFLECTION","ax":["diffuse","irregular reflection"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6870","q":[
-{"i":93544,"s":"phys","f":"MC","qt":"tossup","n":271,"q":"A laser emits light at a power of 105 mW. If shined at a perfectly absorbing body with a heat capacity of 1.05 J/K, how long does it take for the blackbody to raise in temperature by 2 degrees Celsius?","c":{"W":"1 second","X":"10 seconds","Y":"20 seconds","Z":"200 seconds"},"a":{"t":"20 seconds","l":"Y"}}]},
+{"i":93544,"s":"phys","f":"MC","qt":"tossup","n":271,"q":"A laser emits light at a power of 105 mW. If shined at a perfectly absorbing body with a heat capacity of 1.05 J/K, how long does it take for the blackbody to rise in temperature by 2 degrees Celsius?","c":{"W":"1 second","X":"10 seconds","Y":"20 seconds","Z":"200 seconds"},"a":{"t":"20 seconds","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6870","q":[
 {"i":93545,"s":"phys","f":"SA","qt":"bonus","n":272,"q":"What is the name for the circular appearance of celestial bodies when they are behind a large mass but their light uniformly curves around it?","a":{"t":"EINSTEIN RING","ax":["CHWOLSON RING","EINSTEIN-CHWOLSON RING"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6871","q":[
@@ -1212,7 +1210,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6922","q":[
 {"i":93642,"s":"phys","f":"MC","qt":"tossup","n":371,"q":"The thermal conductivity of a superfluid is","c":{"W":"zero","X":"dependent upon the composition of the superfluid","Y":"negative","Z":"infinite"},"a":{"t":"infinite","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6922","q":[
-{"i":93643,"s":"phys","f":"MC","qt":"bonus","n":372,"q":"When a superfluid is in a rotating container, the fluid's rotation is","c":{"W":"always zero","X":"always equal to the container’s rotation","Y":"proportional the container’s rotation","Z":"quantized"},"a":{"t":"quantized","l":"Z"}}]},
+{"i":93643,"s":"phys","f":"MC","qt":"bonus","n":372,"q":"When a superfluid is in a rotating container, the fluid's rotation is","c":{"W":"always zero","X":"always equal to the container’s rotation","Y":"proportional to the container’s rotation","Z":"quantized"},"a":{"t":"quantized","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6923","q":[
 {"i":93644,"s":"phys","f":"MC","qt":"tossup","n":373,"q":"In a neutral hydrogen atom, the maximum energy is contained if the electron’s spin is","c":{"W":"parallel to the proton’s spin","X":"antiparallel to the proton’s spin","Y":"perpendicular to the proton’s spin","Z":"zero"},"a":{"t":"parallel to the proton’s spin","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6923","q":[
@@ -1320,7 +1318,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6950","q":[
 {"i":93691,"s":"phys","f":"MC","qt":"tossup","n":425,"q":"For which of the fundamental forces has a force carrier boson not been found?","c":{"W":"gravitational force","X":"electromagnetic force","Y":"strong nuclear force","Z":"weak nuclear force"},"a":{"t":"gravitational force","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6950","q":[
-{"i":93692,"s":"phys","f":"SA","qt":"bonus","n":426,"q":"Which of following gauge bosons are electrically neutral: photon, gluon, z boson, w-boson, w+ boson.","a":{"t":"PHOTON, GLUON, AND Z BOSON","ac":["PHOTON, GLUON, Z BOSON","FIRST, SECOND, THIRD"]}}]},
+{"i":93692,"s":"phys","f":"SA","qt":"bonus","n":426,"q":"Which of the following gauge bosons are electrically neutral: photon, gluon, z boson, w-boson, w+ boson.","a":{"t":"PHOTON, GLUON, AND Z BOSON","ac":["PHOTON, GLUON, Z BOSON","FIRST, SECOND, THIRD"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6951","q":[
 {"i":93693,"s":"phys","f":"SA","qt":"tossup","n":427,"q":"List the following series for Hydrogen energy levels in order of decreasing final energy levels: Brackett, Paschen, Pfund, Lyman, Balmer.","a":{"t":"PFUND, BRACKETT, PASCHEN, BALMER, LYMAN"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6951","q":[
@@ -3460,7 +3458,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7520","q":[
 {"i":94718,"s":"phys","f":"MC","qt":"tossup","n":1505,"q":"The maximum height of a projectile with an initial speed of 20.0m/s and a launch angle of 30.0 degrees is how many meters, in terms of g?","c":{"W":"5/g","X":"100/g","Y":"50/g","Z":"5"},"a":{"t":"50/g","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7521","q":[
-{"i":94720,"s":"phys","f":"MC","qt":"tossup","n":1507,"q":"A metal ball on an insulated stand is touched by a positively charged glass rod. Which of the following is correct?","c":{"W":"the ball loses electrons and the rod gains electron","X":"the ball gains electrons and the rod loses electrons","Y":"both the rod and the ball lose electrons","Z":"both the rod and the ball gain protons"},"a":{"t":"the ball loses electrons and the rod gains electron","l":"W"}}]},
+{"i":94720,"s":"phys","f":"MC","qt":"tossup","n":1507,"q":"A metal ball on an insulated stand is touched by a positively charged glass rod. Which of the following is correct?","c":{"W":"the ball loses electrons and the rod gains electrons","X":"the ball gains electrons and the rod loses electrons","Y":"both the rod and the ball lose electrons","Z":"both the rod and the ball gain protons"},"a":{"t":"the ball loses electrons and the rod gains electrons","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7521","q":[
 {"i":94721,"s":"phys","f":"SA","qt":"bonus","n":1508,"q":"If a 0.44m long guitar string is tuned to an A note at 440Hz above middle C, what is the wavelength in cm of the fundamental, to 2 significant figures?","a":{"t":"88 CENTIMETERS","ax":["88"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7522","q":[
@@ -3590,7 +3588,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7557","q":[
 {"i":94775,"s":"phys","f":"MC","qt":"bonus","n":1572,"q":"What is the rotational kinetic energy of a 5KG solid cylinder with a radius of 2 meters rotating at 2 radians/sec?","c":{"W":"10 Joules","X":"20 Joules","Y":"30 Joules","Z":"40 Joules"},"a":{"t":"20 Joules","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7558","q":[
-{"i":94776,"s":"phys","f":"MC","qt":"tossup","n":1573,"q":"An object’s angular momentum can be described as function of time as follows: L(t) = 100 + 4t^2. What is the external torque on the object at t = 3?","c":{"W":"36 Newton meters","X":"24 Newton meters","Y":"12 Newton meters","Z":"8 Newton meters"},"a":{"t":"24 Newton meters","l":"X"}}]},
+{"i":94776,"s":"phys","f":"MC","qt":"tossup","n":1573,"q":"An object’s angular momentum can be described as a function of time as follows: L(t) = 100 + 4t^2. What is the external torque on the object at t = 3?","c":{"W":"36 Newton meters","X":"24 Newton meters","Y":"12 Newton meters","Z":"8 Newton meters"},"a":{"t":"24 Newton meters","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7558","q":[
 {"i":94777,"s":"phys","f":"SA","qt":"bonus","n":1574,"q":"A torque varying with time is applied to an initially stationary solid disk with a radius of 2 meters and a mass of 5 kilograms. If the torque is described by the function S(t) = 10t, what is the angular speed of the disk after five seconds?","a":{"t":"12.5 RADIANS PER SECOND","ax":["12.5","12.5 s^-1"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7559","q":[
@@ -4102,7 +4100,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7112","q":[
 {"i":93990,"s":"phys","f":"MC","qt":"bonus","n":739,"q":"Bob is tumbling at 4 m/s when he starts down a frictionless ramp with a height of 2.4 meters. Using g = 10 m/s^2, what is his final speed at the bottom of the ramp?","c":{"W":"4 M/S","X":"6 M/S","Y":"8 M/S","Z":"10 M/S"},"a":{"t":"8 M/S","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7376","q":[
-{"i":94473,"s":"phys","f":"MC","qt":"bonus","n":1240,"q":"A 10 m plank is moving lengthwise at 0.8 times the speed of light past a stationary observer. What is the plank’s length according to the observer?","c":{"W":"3 m","X":"6 m","Y":"9 m","Z":"10 m"},"a":{"t":"6 m","l":"X"}}]},
+{"i":94473,"s":"phys","f":"MC","qt":"bonus","n":1240,"q":"A 10 m plank is moving lengthwise at 0.8 times the speed of light past a stationary observer. What is the Planck length according to the observer?","c":{"W":"3 m","X":"6 m","Y":"9 m","Z":"10 m"},"a":{"t":"6 m","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7520","q":[
 {"i":94719,"s":"phys","f":"SA","qt":"bonus","n":1506,"q":"A projectile is launched from level ground at 20 meters per second, at an angle of 30 degrees above the horizontal. In seconds and to 1 decimal place, how long is it in the air (taking g = 10 m/s^2)?","a":{"t":"2.0","ax":["2"]}}]}
 ]

@@ -114,7 +114,7 @@
 {"i":51172,"m":19},
 {"i":51173,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51175,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":51176,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":51176,"m":23,"set":{"c.W":"Its valence and conduction bands are very close in energy, but not overlapping"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51177,"m":24,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51178,"m":25,"set":{"s":"ess","q":"Scientists at ASAN have discovered a new star named Eonlios in a far, far away galaxy. Using fancy equipment in their lab, they have determined the wavelength of an H-alpha photon as it reaches the lab from the star to be 2600 nm. If the initial wavelength of the H-alpha photon from the star is 650 nm, calculate the redshift of light between the star and the lab."}},
 {"i":51180,"m":27,"set":{"a.ax":["forbes bands"]}},
@@ -185,7 +185,7 @@
 {"i":51251,"m":13,"set":{"s":"bio"}},
 {"i":51252,"m":14,"set":{"c.W":"Km reduced, Vmax increased","c.X":"Km increased, Vmax reduced","c.Y":"Km unaffected, Vmax increased","c.Z":"Km reduced, Vmax reduced","a.t":"Km reduced, Vmax reduced"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51253,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":51254,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":51254,"m":16,"set":{"c.X":"All of its 12 degenerate protons create a sharp, tall peak","c.Y":"Its proton resonance chemical shift is lower than most compounds"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51255,"m":17,"set":{"q":"According to Bent’s rule, orbitals associated with the oxygen-hydrogen bond in water molecules have a hybridization of sp^x. What is x to the nearest integer?"}},
 {"i":51256,"m":18,"set":{"q":"What is the volume of a tetrahedron with side lengths 2, 3, 4, 5, √13, and √20."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51259,"m":21,"set":{"a.ax":["TLS","translesion DNA synthesis"]}},
@@ -537,7 +537,7 @@
 {"i":70833,"m":7}],
 [
 {"i":70835,"m":20,"set":{"q":"Identify all of the following three rock types that are commonly used to make paleoclimate observations: I) Petrified Wood II) Ice III) Travertine"}},
-{"i":70836,"m":21,"set":{"q":"Identify all that are true of the east pacific rise. I) It rifts faster on it’s eastern side II) It rifts faster than subduction occurs at the boundaries of the ring of fire, expanding the pacific ocean basin III) Rifting of the pacific plate can entirely account for the positions of the hawaii-emperor seamount chain"}}],
+{"i":70836,"m":21,"set":{"q":"Identify all that are true of the east pacific rise. I) It rifts faster on its eastern side II) It rifts faster than subduction occurs at the boundaries of the ring of fire, expanding the pacific ocean basin III) Rifting of the pacific plate can entirely account for the positions of the hawaii-emperor seamount chain"}}],
 [
 {"i":70837,"m":28}],
 [

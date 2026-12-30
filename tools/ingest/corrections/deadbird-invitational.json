@@ -136,7 +136,7 @@
 {"i":7139,"m":42,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":7140,"m":43,"set":{"a.t":"Neritic","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":7141,"m":44,"set":{"q":"According to trophic efficiency, if a caterpillar stores 500 joules of energy in its body, on average, approximately how many joules of energy will be transferred to the secondary consumer that eats the caterpillar?"}},
-{"i":7142,"m":45,"set":{"c.Y":"An increase in a persistent chemical's concentration at successive trophic levels of a food chain","a.t":"An increase in a persistent chemical's concentration at successive trophic levels of a food chain"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":7142,"m":45,"set":{"c.X":"Condition where a disease spreads faster in a community due to a factor such as temperature","c.Y":"An increase in a persistent chemical's concentration at successive trophic levels of a food chain","a.t":"An increase in a persistent chemical's concentration at successive trophic levels of a food chain"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":7143,"m":0,"set":{"s":"chem","a.ax":["gibbs energy","delta g"]}},
 {"i":7144,"m":1,"set":{"s":"chem"}},

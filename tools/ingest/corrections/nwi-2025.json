@@ -19,7 +19,7 @@
 {"i":52266,"m":15,"set":{"s":"chem","a.ac":["UO2","urania"],"a.ax":["URANIUM(IV) OXIDE"]}},
 {"i":52267,"m":16,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52268,"m":17,"set":{"a.ax":["SD sequence","shine dalgarno","shine-dalgarno"]}},
-{"i":52269,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":52269,"m":18,"set":{"q":"Which of the following gases does the enzyme PEP Carboxylase have the highest affinity for?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52270,"m":19},
 {"i":52271,"m":20,"set":{"a.ax":["chemical adsorption"]}},
 {"i":52272,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

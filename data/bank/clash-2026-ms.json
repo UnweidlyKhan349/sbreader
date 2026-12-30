@@ -477,7 +477,7 @@
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1GTYMQiz4NEZUfC5IERLAQWhNQZsxAFq-s60xf3-TxSQ/edit","q":[
 {"i":71171,"s":"bio","f":"SA","qt":"bonus","n":9,"q":"What is the term for the small, repeating sequences of DNA throughout the human genome that serves as the gold standard for DNA fingerprinting in forensics?","a":{"t":"Short Tandem Repeats","ac":["STRs"],"ax":["microsatellites"]}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/14aNXpO2cRT0P5j7Cz6b7PKvN0IfmSosYWliVtbDl8dU/edit","q":[
-{"i":71221,"s":"ess","f":"MC","qt":"bonus","n":9,"q":"The Mohs scale is not linear! Approximately how many time harder is diamond than corundum?","a":{"t":"4","l":"X"},"c":{"W":"1","X":"4","Y":"10","Z":"25"}}]},
+{"i":71221,"s":"ess","f":"MC","qt":"bonus","n":9,"q":"The Mohs scale is not linear! Approximately how many times harder is diamond than corundum?","a":{"t":"4","l":"X"},"c":{"W":"1","X":"4","Y":"10","Z":"25"}}]},
 {"rl":"CLASH Replacement Questions","r":null,"u":"https://docs.google.com/document/d/1lEiBfELljXoouHaeK7kItIxUOjeDCwUha7tWODYrP5k/edit","q":[
 {"i":96435,"s":"chem","f":"SA","qt":"tossup","n":25,"q":"What highly porous, crystalline nanomaterials can be used to extensively improve carbon capture and water harvesting?","a":{"t":"Metal-organic frameworks","ac":["MOFS","METAL ORGANIC FRAMEWORKS"]}}]}
 ]

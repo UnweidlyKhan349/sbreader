@@ -518,7 +518,7 @@
 {"i":14340,"m":28,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14341,"m":29,"set":{"q":"Initially unpolarized light passes through three Polaroid filters in the sequence A, B, C. Filter B’s polarization axis makes an angle of 60 degrees with respect to filter A, while filter C’s polarization axis makes an angle of 90 degrees with respect to filter A. Expressed as a fraction of the initial intensity I_0, find the intensity of the light after passing through filter C.","a.t":"3 / 32","a.ax":["3 I_0/32"]}},
 {"i":14342,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":14343,"m":31},
+{"i":14343,"m":31,"set":{"q":"By name or number, identify all of the following three statements that are true of a weak acid titrated by strong base. 1) The equivalence point has a pH greater than 7 2) The pH at the half-equivalence point is equal to the pKa 3) The slope of the titration curve is smallest at the start of the titration"}},
 {"i":14344,"m":32,"set":{"a.ax":["ABA","ABSCISIN II","abscisic"]}},
 {"i":14345,"m":33,"set":{"q":"Aspirin and Ibuprofen both help to relieve pain by inhibiting cyclooxygenases. Cyclooxygenases are responsible for producing what class of molecules?","c.X":"Leukotrienes","c.Y":"Catecholamines"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14346,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

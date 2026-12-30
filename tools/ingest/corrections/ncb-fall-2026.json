@@ -29,7 +29,7 @@
 {"i":87793,"m":0},
 {"i":87794,"m":1},
 {"i":87795,"m":2,"set":{"q":"By name or number, identify all of the following 3 nuclei that are NMR-active: 1) Oxygen-18; 2) Fluorine-19; 3) Phosphorus-31","a.ax":["f-19 and p-31"]}},
-{"i":87796,"m":3,"set":{"q":"Though sulfur typically exists as a Cyclo-octasulfur, it also exists as Cyclo-hexasulfur with formula S6. In this allotrope, the molecule exhibits what shape, which is also the most stable conformation of cyclohexane?","a.ax":["chair form"]}},
+{"i":87796,"m":3,"set":{"q":"Though sulfur typically exists as a Cyclo-octasulfur, it also exists as Cyclo-hexasulfur with formula S6. In this allotrope, the molecule exhibits what shape, which is also the most stable conformation of cyclohexane?","a.ax":["chair form","chair conformer"]}},
 {"i":87797,"m":4},
 {"i":87798,"m":5,"set":{"a.ax":["radical and redox"]}},
 {"i":87799,"m":6,"set":{"a.ax":["pseudo-steady-state approximation","quasi-steady-state approximation","quasi-steady state approximation"]}},

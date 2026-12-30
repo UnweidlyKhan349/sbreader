@@ -601,7 +601,7 @@
 {"i":38251,"m":8},
 {"i":38252,"m":9},
 {"i":38253,"m":10,"set":{"s":"phys"}},
-{"i":38254,"m":11,"set":{"s":"bio"}},
+{"i":38254,"m":11,"set":{"s":"bio","a.ax":["acceptor site"]}},
 {"i":38255,"m":12},
 {"i":38256,"m":13,"set":{"q":"Which type of signaling requires direct contact between a membrane-bound ligand on one cell and a receptor on its neighbor?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":38257,"m":14},

@@ -409,7 +409,7 @@
 {"i":53408,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53409,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53410,"m":2,"set":{"a.ax":["hydrogen bonding"]}},
-{"i":53411,"m":3,"set":{"q":"Which of the following scientists is the namesake of the number of atoms present in 12 grams of carbon-12?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":53411,"m":3,"set":{"q":"Which of the following scientists is the namesake of the number of atoms present in 12 grams of carbon-12?","c.X":"J. J. Thomson"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53412,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53413,"m":5,"set":{"f":"MC","q":"Newton's 3rd Law says that forces always come in pairs. Which of the following best describes the reactionary force to the Earth's gravity pulling on Naman?","c":true,"c.W":"The Earth exerting a normal force on Naman","c.X":"Naman exerting a normal force on the Earth","c.Y":"Naman's gravity pulling on the Earth","c.Z":"None of the above","a.t":"Naman's gravity pulling on the Earth","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53414,"m":6,"set":{"q":"Which scientist first proposed the theory of continental drift?"}},

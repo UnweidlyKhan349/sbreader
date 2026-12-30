@@ -219,7 +219,7 @@
 {"i":5595,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5596,"m":37},
 {"i":5597,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":5598,"m":39,"set":{"q":"Identify all of the following three statements that are true regarding the Joule-Thompson effect: 1) A real gas will have a higher temperature once given the opportunity to expand into a greater volume; 2) A refrigerator that applies this effect operates via an isenthalpic process; 3) At room temperature, helium does not exhibit the Joule-Thomson effect.","a.t":"2 ONLY"}},
+{"i":5598,"m":39,"set":{"q":"Identify all of the following three statements that are true regarding the Joule-Thomson effect: 1) A real gas will have a higher temperature once given the opportunity to expand into a greater volume; 2) A refrigerator that applies this effect operates via an isenthalpic process; 3) At room temperature, helium does not exhibit the Joule-Thomson effect.","a.t":"2 ONLY"}},
 {"i":5599,"m":40,"set":{"c.Y":"Aposematic coloration is exploited in Batesian mimicry but not in M üllerian mimicry","a.t":"Aposematic coloration is exploited in Batesian mimicry but not in M üllerian mimicry"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5600,"m":41,"set":{"a.t":"The cow regurgitates food from the reticulum and then chews and swallows the cud."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5601,"m":42,"set":{"s":"ess","a.ax":["tidal lock","tidally locked","synchronous rotation"]}},

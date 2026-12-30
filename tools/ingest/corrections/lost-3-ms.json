@@ -351,7 +351,7 @@
 {"i":97363,"m":7,"set":{"c.W":"-2","c.X":"-1","c.Z":"+2","a.t":"+2"},"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":97364,"m":8,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":97365,"m":9,"set":{"c.W":"Carbon Nitrogen Oxygen Cycle","c.X":"Slow Neutron Capture","c.Y":"Big Bang Nucleosynthesis","c.Z":"Rapid Neutron Capture","a.t":"Big Bang Nucleosynthesis"},"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
-{"i":97366,"m":10,"set":{"q":"Azim is spinning a ball on a string horizontally with tangential velocity V and radius R. If Azim spins a another ball on another string with the velocity 6V and radius 2R, by what factor is the centripetal acceleration of the second ball greater than the first?","a.ax":["18 times","18x"]},"order":["s","qt","n","f","q","a"]},
+{"i":97366,"m":10,"set":{"q":"Azim is spinning a ball on a string horizontally with tangential velocity V and radius R. If Azim spins another ball on another string with the velocity 6V and radius 2R, by what factor is the centripetal acceleration of the second ball greater than the first?","a.ax":["18 times","18x"]},"order":["s","qt","n","f","q","a"]},
 {"i":97367,"m":11,"set":{"c.W":"-2","c.X":"-1"},"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":97368,"m":12,"set":{"a.t":"14+3π"},"order":["s","qt","n","f","q","a"]},
 {"i":97409,"m":13,"set":{"q":"If a connected planar graph on a torus has 10 vertices, 12 edges and 2 faces, what is the Euler characteristic of a torus?"},"order":["s","qt","n","f","q","a"]},

@@ -1765,3 +1765,49 @@ test('the key\'s own number or list, typed the ways a fresh sample missed', () =
   right('FOG, STRATO-CUMULUS, CIRRUS', 'fog, stratocumulus, cirrus', clouds);
   wrong('FOG, STRATO-CUMULUS, CIRRUS', 'stratocumulus, fog, cirrus', clouds);
 });
+
+// A second sample of 300 (December 30, 2026).
+test('the key said another way: run-together products, intercepts, units on a list, ages and counts', () => {
+  const grade = (key, typed, question = 'What is it?', accept = []) => checkAnswer({ format: 'SA', question, answer: { text: key, accept, reject: [] } }, typed);
+  const right = (...a) => assert.equal(grade(...a).correct, true, a.join(' | ')), wrong = (...a) => assert.equal(grade(...a).correct, false, a.join(' | '));
+  const slope = 'Give the derivative of sin(x)/x.', quotient = '(x cos(x) − sin(x))/x^2';
+  for (const t of ['(xcosx-sinx)/x^2', '(xcos(x)-sin(x))/x^2']) right(quotient, t, slope);
+  for (const t of ['(cosx-xsinx)/x^2', 'xcosx-sinx/x^2', '(xsinx-cosx)/x^2']) wrong(quotient, t, slope);
+  const turns = 'A point rotates at 40° per second. Convert this to revolutions per minute.';
+  right('20/3', '20/3 rpm', turns);
+  wrong('20/3', '20/3 rpm', 'What is the speed in meters per second?');
+  const cut = 'What is the x-intercept of the line?';
+  for (const t of ['x=19/11', '(19/11, 0)']) right('19/11', t, cut);
+  for (const t of ['y=19/11', '(0, 19/11)', 'x=11/19']) wrong('19/11', t, cut);
+  for (const t of ['y = 7', '(0,7)']) right('7', t, 'What is the y-intercept of the graph?');
+  for (const t of ['x=7', '(7,0)']) wrong('7', t, 'What is the y-intercept of the graph?');
+  const photons = 'What are the energies of the photons in mega-electron volts?';
+  for (const t of ['0.25 MeV and 1 MeV', '0.25 MeV, 1 MeV']) right('0.25 AND 1', t, photons);
+  for (const t of ['0.25 keV and 1 keV', '0.25 meV and 1 meV', '0.25 MeV and 2 MeV']) wrong('0.25 AND 1', t, photons);
+  wrong('1 AND 3', '1 kg and 3 kg', 'Identify all of the following three that are true, in kilograms: 1) A; 2) B; 3) C.');
+  right('+8/3', '+2 2/3');
+  for (const t of ['-2 2/3', '+2 1/3']) wrong('+8/3', t);
+  for (const t of ['17 years', '17 years old']) right('17', t, 'At what age will he know them all?');
+  for (const t of ['18 years old', '17 days']) wrong('17', t, 'At what age will he know them all?');
+  const quiz = 'What is the standard deviation of the number of questions he answers correctly?';
+  right('2.5', '2.5 questions', quiz);
+  for (const t of ['2.5 answers', '3 questions']) wrong('2.5', t, quiz);
+  const stars = 'By name or number, arrange these spectral classes by temperature: I. O II. G III. A IV. F';
+  right('2,4,3,1', 'GFAO', stars, ['G, F, A, O']);
+  wrong('2,4,3,1', 'OAFG', stars, ['G, F, A, O']);
+  for (const t of ['9.9e-5', '9.9 x 10^-5']) right('99/1000000', t, 'What is the probability?');
+  for (const t of ['9.9e-6', '1e-4']) wrong('99/1000000', t, 'What is the probability?');
+  const area = 'What is the area in square inches inside the circle but outside the square?';
+  right('32π – 64', '32π - 64 square inches', area);
+  for (const t of ['32π - 64 square feet', '32π + 64 square inches']) wrong('32π – 64', t, area);
+  const one = 'Name one of the two discoverers of the cosmic microwave background.';
+  right('Robert Wilson', 'penzias and wilson', one, ['penzias', 'wilson']);
+  wrong('Robert Wilson', 'penzias and bohr', one, ['penzias', 'wilson']);
+  const pair = 'Which 2 of these hormones regulate sperm production: luteinizing hormone; estradiol; follicle stimulating hormone';
+  right('LUTEINIZING HORMONE; FOLLICLE STIMULATING HORMONE', 'luteinizing and follicle stimulating', pair);
+  wrong('LUTEINIZING HORMONE; FOLLICLE STIMULATING HORMONE', 'luteinizing', pair);
+  // the packet's own range, in another size of its unit
+  const mark = 'About how high will the mark be?';
+  for (const t of ['0.95 m', '1.05 meters', '95 cm']) right('100 CENTIMETERS', t, mark, ['BETWEEN 90-110 CENTIMETERS']);
+  for (const t of ['2 m', '0.95 cm', '0.95 kg']) wrong('100 CENTIMETERS', t, mark, ['BETWEEN 90-110 CENTIMETERS']);
+});

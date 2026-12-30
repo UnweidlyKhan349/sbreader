@@ -22,6 +22,8 @@ test('the scan sees each kind of slip', () => {
   // (since December 30, 2026)
   for (const s of ["How far is Bernard's star?", 'a Michaelis-Menton plot', 'the Jean\'s mass of a cloud', 'Issac Newton', 'a Van de Graaf generator']) assert.strictEqual(n({ question: s }), 1, s);
   for (const s of ['the Jeans mass', 'a Van de Graaff generator', "Barnard's star"]) assert.strictEqual(n({ question: s }), 0, s);
+  for (const s of ['Which of following is right?', 'Which the following is right?', 'By name of number, list them', 'What is know as a mole?', 'According the theory', 'a charge of it\'s own', 'What is an decrease?', 'the mass of a electron', 'What is the the mass?', 'its valance electrons', 'J.J. Thompson', 'the Woodward-Hoffman rules', 'What is Gibb\'s free energy?']) assert.ok(n({ question: s }), s);
+  for (const s of ['Find x for which the following vectors are parallel', 'when it\'s dead', 'an RNA primer', 'the mass of an electron', 'the Woodward-Hoffmann rules', 'Find a if a = 3b', 'What does DNA bind to to start?']) assert.strictEqual(n({ question: s }), 0, s);
   // (since December 28, 2026)
   assert.strictEqual(n({ question: 'Which contains phosphorous?' }), 1);
   assert.strictEqual(n({ answer: { text: 'PHOSPHOROUS', accept: [], reject: [] } }), 1);

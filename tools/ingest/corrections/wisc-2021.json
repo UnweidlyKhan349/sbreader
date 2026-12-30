@@ -102,7 +102,7 @@
 [
 {"i":30497,"m":0,"set":{"a.ax":["Bernoulli's equation","Bernoulli's law","Bernoulli's theorem","bernoulli effect"]}},
 {"i":30498,"m":1,"set":{"a.t":"ALL"}},
-{"i":30499,"m":2},
+{"i":30499,"m":2,"set":{"a.ax":["acceptor site"]}},
 {"i":30500,"m":3,"set":{"a.t":"2,3,1,4","a.ac":["VASCULAR TISSUE, BUNDLE SHEATH, MESOPHYLL, STOMATA"]}},
 {"i":30501,"m":4},
 {"i":30502,"m":5,"set":{"a.ax":["gravity lensing","gravitational lens"]}},

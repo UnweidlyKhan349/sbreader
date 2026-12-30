@@ -474,7 +474,7 @@
 "85028":{"q":"A geothermal well produces a single fluid stream at 180°C. A local municipality wants to implement a cascade system to utilize this resource for multiple community needs before reinjecting the water back into the ground. Order the following four processes from first to last usage to optimize the thermal efficiency of this stream: 1) Electricity generation 2) Residential heating 3) Agricultural dehydration 4) Greenhouse heating","al":"1, 2, 4, 3 [TD]"},
 "85029":{"al":"X) Increase in surface nitrogen to carbon ratio [EZ, TD] STEL"},
 "85030":{"q":"Travis is frolicking in some streamwater when some waves come to knock him over. Rank the following bedforms by increasing Froude number of the stream flows they are typically found in: 1) Dunes 2) Ripples 3) Antidunes 4) Plane bed","al":"2, 1, 4, 3 [EZ] HYDRO"},
-"85031":{"q":"As can be seen from the formula for Gibb’s free energy, the thermodynamic stability of molecules is highly dependent on the temperature of its surroundings. For this reason, not only do proteins unfold at high temperatures, but also at low temperatures, and this process was given a specific name. What is it called?","al":"Prialov denaturation [HG] BIOCHEM"},
+"85031":{"al":"Prialov denaturation [HG] BIOCHEM"},
 "85032":{"al":"Anfinsen’s dogma [HG] BIOCHEM"},
 "85033":{"al":"X) (E)-4-Octene [MS] ORGO"},
 "85034":{"q":"Henry loves rocks, especially when they show up in Chemistry. Rank the following 3 crystal structures in order of increasing number of oxygen atoms per one formula unit: 1) Perovskite 2) Spinel 3) Rutile","al":"3, 1, 2 [SE] BMOL"},

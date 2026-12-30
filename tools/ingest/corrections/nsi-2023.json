@@ -1,6 +1,6 @@
 [
 [
-{"i":42162,"m":0,"set":{"q":"Which of the following is not necessarily true of the particles of ideal gasses?","c.W":"They behave like hard, spherical objects in a state of constant, random motion"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":42162,"m":0,"set":{"q":"Which of the following is not necessarily true of the particles of ideal gases?","c.W":"They behave like hard, spherical objects in a state of constant, random motion"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42163,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42164,"m":2,"set":{"q":"What element has the highest first ionization energy?"}},
 {"i":42165,"m":3,"set":{"a.ax":["helium nucleus","he-4"]}},

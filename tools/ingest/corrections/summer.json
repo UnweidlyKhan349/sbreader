@@ -68,7 +68,7 @@
 {"i":30137,"m":19,"set":{"a.t":"sin(sin(x)) + C","a.ax":["sin(sin(x))"]}},
 {"i":30139,"m":21,"set":{"a.ax":["0 flux"]}},
 {"i":30140,"m":22,"set":{"a.ax":["photoperiodic response","PHOTOPERIODICITY"]}},
-{"i":30141,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":30141,"m":23,"set":{"c.Z":"The change in the hemoglobin is dependent on which subunit the oxygen molecule bonded with"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30142,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30143,"m":25,"set":{"c.Y":"Zeolites are used to remove nitrogen in compressed air to supply oxygen in flights","a.t":"Zeolites are used in conjunction with beta blockers to reduce blood pressure"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30146,"m":28},

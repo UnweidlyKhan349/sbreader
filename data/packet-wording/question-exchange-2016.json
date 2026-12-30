@@ -162,7 +162,7 @@
 "95383":{"q":"Name the four ferromagnetic elements in increasing order of Curie Temperatures","al":"Ga, Ni, Fe, Co"},
 "95385":{"al":"IgG"},
 "95387":{"q":"What is the most common glass of which beakers are made out of?","al":"Borosilicate Glass"},
-"95388":{"q":"More highly reactive than others of it’s kind, what is a cyclic ether with a three atom ring called in organic chemistry?","al":"EPOXIDE"},
+"95388":{"al":"EPOXIDE"},
 "95390":{"al":"Slate, Phyllite, Gneiss, Migmatite (accept 4, 3, 1, 2)"},
 "95393":{"q":"What are the solutions to 2x^3-5x^2+x+2? = 0?"},
 "95398":{"q":"A mass of 1.0kg is suspended by a thin, light rod, 1.0m in length, over a 3.0kg mass. A small push topples the system. How far does the 3.0kg mass move, to the nearest hundredth of a meter?","al":"0.25 M (Solution: Fnet in the horizontal direction is zero, so the center of mass does not move.)"},

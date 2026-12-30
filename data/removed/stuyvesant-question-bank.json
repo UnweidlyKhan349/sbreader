@@ -69,7 +69,7 @@
 {"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/pre-parsing/Questions.csv?plain=1","q":[
 {"i":98756,"s":"energy","f":"SA","qt":"tossup","n":263,"q":"What U.S. state was the first to use DNA to capture a serial rapist/murderer?","a":{"t":"Virginia"},"x":"Energy trivia left out on December 13, 2026 (owner rule): random DNA forensics first trivia"}
 ]},
-{"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl", "q":[
+{"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl","q":[
 {"i":98757,"s":"energy","f":"SA","qt":"bonus","n":263,"q":"Who was the first person in the United States to be executed for a murder conviction based on DNA evidence?","a":{"t":"Timothy Wilson Spencer","ac":["Spencer","Timothy Spencer","Southside Strangler\""]},"x":"Energy trivia left out on December 13, 2026 (owner rule): random DNA forensics first trivia"}
 ]},
 {"rl": "Biology", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
@@ -85,8 +85,8 @@
 ]},
 {"rl": "Chemistry", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":98829,"s":"chem","f":"SA","qt":"tossup","n":12,"q":"What element has the largest atomic radius?","a":{"t":"francium"},"x":"Also asked in DASONI 2, where it is played (question 39229)","pg":293},
-{"i":98919,"s":"chem","f":"SA","qt":"bonus","n":77,"q":"What is the EMPIRICAL formula for glucose?","a":{"t":"CH2O"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 90635)","pg":358},
-{"i":99012,"s":"chem","f":"MC","qt":"bonus","n":141,"q":"Which of the following elements has the valence electron configuration of 3s^2 3p^3?","c":{"W":"Phosphorus","X":"Oxygen","Y":"Bromine","Z":"Nitrogen"},"a":{"t":"Phosphorus","l":"W"},"x":"Also asked in NSB Regs, where it is played (question 59420)","pg":455}
+{"i":98870,"s":"chem","f":"MC","qt":"bonus","n":51,"q":"Which of the following pairs of constants are not mathematically related to each other?","c":{"W":"Equilibrium constant and Gibbs Free Energy","X":"Rate Constant and Activation Energy","Y":"Standard Cell Voltage and Equilibrium Constant","Z":"Standard Cell Voltage and Rate Constant"},"a":{"t":"Standard Cell Voltage and Rate Constant","l":"Z"},"pg":503,"x":"Also asked in 2016 Question Exchange, where it is played (question 95676)"},
+{"i":98919,"s":"chem","f":"SA","qt":"bonus","n":77,"q":"What is the EMPIRICAL formula for glucose?","a":{"t":"CH2O"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 90635)","pg":358}
 ]},
 {"rl": "Chemistry", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
 {"i":99168,"s":"chem","f":"MC","qt":"bonus","n":83,"q":"Which of the following molecules exhibits a dipole moment:","c":{"W":"CH4","X":"H2S","Y":"CO2","Z":"SO3"},"a":{"t":"H2S","l":"X"},"x":"Also asked in NSB Regs, where it is played (question 56547)","pg":149}
@@ -99,6 +99,7 @@
 {"i":99009,"s":"chem","f":"MC","qt":"tossup","n":140,"q":"What is the mass of an electron relative to a proton?","c":{"W":"9.1 × 10^-31","X":"8.2 × 10^-14","Y":"1/1836","Z":"0.51"},"a":{"t":"1/1836","l":"Y"},"x":"Also asked in NSB Regs, where it is played (question 58726)","pg":482},
 {"i":99010,"s":"chem","f":"MC","qt":"bonus","n":140,"q":"Which of the following is NOT a component of a phospholipid?","c":{"W":"Water","X":"Glycerol","Y":"Fatty acid","Z":"Phosphate group"},"a":{"t":"Water","l":"W"},"x":"Also asked in NSB Regs, where it is played (question 59994)","pg":8},
 {"i":99011,"s":"chem","f":"SA","qt":"tossup","n":141,"q":"What is the IUPAC name for SnCl2 · 6H2O?","a":{"t":"TIN (II) CHLORIDE HEXAHYDRATE"},"x":"Also asked in NSB Regs, where it is played (question 59427)","pg":455},
+{"i":99012,"s":"chem","f":"MC","qt":"bonus","n":141,"q":"Which of the following elements has the valence electron configuration of 3s^2 3p^3?","c":{"W":"Phosphorus","X":"Oxygen","Y":"Bromine","Z":"Nitrogen"},"a":{"t":"Phosphorus","l":"W"},"x":"Also asked in NSB Regs, where it is played (question 59420)","pg":455},
 {"i":99022,"s":"chem","f":"MC","qt":"bonus","n":146,"q":"Which of the following is a type of colloid that is classified as a sol at room temperature:","c":{"W":"gelatin","X":"milk","Y":"whipped cream","Z":"marshmallow"},"a":{"t":"gelatin","l":"W"},"x":"Also asked in NSB Regs, where it is played (question 57809)","pg":377}
 ]},
 {"rl": "Chemistry", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
@@ -201,6 +202,7 @@
 {"i":99695,"s":"math","f":"SA","qt":"tossup","n":49,"q":"You are trying to give 5 apples to 3 friends. You can give any number of apples to each friend, including 0. How many ways are there to share the apples?","a":{"t":"21"},"x":"Also asked in 2016 Question Exchange, where it is played (question 95937)","pg":756},
 {"i":99696,"s":"math","f":"MC","qt":"bonus","n":49,"q":"If a cubic function equals 0 at exactly two points, which of the following must be true?","c":{"W":"the function passes through the origin","X":"there is a double root","Y":"the function is even","Z":"one of the roots is imaginary"},"a":{"t":"there is a double root","l":"X"},"x":"Also asked in 2016 Question Exchange, where it is played (question 95938)","pg":756},
 {"i":99697,"s":"math","f":"SA","qt":"tossup","n":50,"q":"What is the length of the longest diagonal of a unit cube?","a":{"t":"√3"},"x":"Also asked in 2016 Question Exchange, where it is played (question 96254)","pg":757},
+{"i":99698,"s":"math","f":"SA","qt":"bonus","n":50,"q":"What is the largest integer that can't be written as the sum of 3's and 4's?","a":{"t":"5"},"pg":757,"x":"Also asked in 2016 Question Exchange, where it is played"},
 {"i":99699,"s":"math","f":"SA","qt":"bonus","n":51,"q":"What is the derivative of arcsec x?","a":{"t":"1/(|x|√(x^2 − 1))","ac":["1/(x√(x^2 − 1))"]},"x":"Also asked in 2016 Question Exchange, where it is played (question 95940)","pg":784},
 {"i":99700,"s":"math","f":"MC","qt":"tossup","n":52,"q":"Which of these numbers are transcendental?","c":{"W":"i","X":"√2","Y":"e^(πi)","Z":"π"},"a":{"t":"π","l":"Z"},"x":"Also asked in 2016 Question Exchange, where it is played (question 95941)","pg":785},
 {"i":99703,"s":"math","f":"SA","qt":"bonus","n":53,"q":"In a circle O, diameter AB is drawn. Chord CD intersects AB at P. If CP =3, DP =6, AP =x, and BP =x+4, compute the radius of the circle.","a":{"t":"√22"},"x":"Also asked in 2016 Question Exchange, where it is played (question 95956)","pg":839},
@@ -287,8 +289,5 @@
 {"i":100346,"s":"phys","f":"SA","qt":"tossup","n":212,"q":"A 10 farad capacitor is used in a circuit. The voltage difference between the plates of the capacitor is 20 volts. What is the magnitude of the charge on each of the capacitor's plates?","a":{"t":"200 COULOMBS"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 92459)","pg":1076},
 {"i":100350,"s":"phys","f":"SA","qt":"tossup","n":214,"q":"A charged particle is moving in a UNIFORM magnetic field. If the direction of motion of the charged particle is parallel to the magnetic field, describe the shape of the charged particle’s path.","a":{"t":"STRAIGHT LINE"},"x":"Also asked in NESB, where it is played (question 20206)","pg":967},
 {"i":100394,"s":"phys","f":"SA","qt":"bonus","n":219,"q":"In planetary motion the line from the star to the planet sweeps out equal areas in equal times. This is a direct consequence of which law?","a":{"t":"law of conservation of angular momentum","rj":["Kepler's Second Law"]},"x":"Also asked in this set, where it is played (question 100370)","pg":1106}
-]},
-{"rl": "Chemistry", "r": null, "u": "https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
-{"i":98870,"s":"chem","f":"MC","qt":"bonus","n":51,"q":"Which of the following pairs of constants are not mathematically related to each other?","c":{"W":"Equilibrium constant and Gibbs Free Energy","X":"Rate Constant and Activation Energy","Y":"Standard Cell Voltage and Equilibrium Constant","Z":"Standard Cell Voltage and Rate Constant"},"a":{"t":"Standard Cell Voltage and Rate Constant","l":"Z"},"pg":503,"x":"Also asked in 2016 Question Exchange, where it is played (question 95676)"}
 ]}
 ]

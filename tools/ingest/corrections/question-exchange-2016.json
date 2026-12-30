@@ -626,7 +626,7 @@
 [
 {"i":95311,"m":0,"set":{"n":3}}],
 [
-{"i":95312,"m":0,"set":{"n":4}}],
+{"i":95312,"m":0,"set":{"n":4,"a.ax":["microtubule organizing center","MTOC"]}}],
 [
 {"i":95313,"m":0,"set":{"n":5,"a.ax":["van der waals equation","johannes van der waals","dispersion forces","LONDON DISPERSION FORCES"]}}],
 [
@@ -780,7 +780,7 @@
 [
 {"i":96142,"m":0,"set":{"n":8}}],
 [
-{"i":95384,"m":0,"set":{"n":9,"q":"This is a process by which Nickel can be extracted from its tetracarbonylnickel form. First a nickel oxide is reacted with a syngas to form an impure nickel sample. This is then reacted in excess with carbon monoxide to form tetracarbonylnickel, which can then be broken down into its pure form."},"sub":{"a":["t","l"]}}],
+{"i":95384,"m":0,"set":{"n":9,"q":"This is a process by which Nickel can be extracted from its tetracarbonylnickel form. First a nickel oxide is reacted with a syngas to form an impure nickel sample. This is then reacted in excess with carbon monoxide to form tetracarbonylnickel, which can then be broken down into its pure form.","c.Z":"Haber-Bosch Process"},"sub":{"a":["t","l"]}}],
 [
 {"i":95385,"m":0,"set":{"n":10,"a.t":"THYROID-STIMULATING IMMUNOGLOBULIN","a.ac":["IGG"],"a.ax":["TSI","TSH RECEPTOR ANTIBODY"]}}],
 [
@@ -1910,7 +1910,7 @@
 [
 {"i":95870,"m":0,"set":{"n":15},"sub":{"a":["t","l"]}}],
 [
-{"i":95871,"m":0,"set":{"s":"ess","n":16},"sub":{"a":["t","l"]}}],
+{"i":95871,"m":0,"set":{"s":"ess","n":16,"q":"A permeable rock that contains hydrocarbon fluids and gases is called:"},"sub":{"a":["t","l"]}}],
 [
 {"i":95872,"m":0,"set":{"n":17,"a.t":"THE MIDDLE EAST","a.ac":["MIDDLE EAST"],"a.ax":["PERSIAN GULF"]}}],
 [
@@ -2118,7 +2118,7 @@
 [
 {"i":95969,"m":0,"set":{"n":10,"q":"When charging or discharging a capacitor, what is the quantity RC known as?","a.ax":["tau","rc time constant"]}}],
 [
-{"i":95970,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
+{"i":95970,"m":0,"set":{"n":11,"q":"At point 'A' on a circuit the wire is grounded. At point 'B' on the same circuit there is an emf of 30 volts. If there are two identical resistors with resistance of 10 ohms in parallel, between point 'A' and point 'B', what is the current in ampere flowing through either resistor?"},"sub":{"a":["t","l"]}}],
 [
 {"i":95971,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [

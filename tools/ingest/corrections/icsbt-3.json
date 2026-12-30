@@ -207,7 +207,7 @@
 [
 {"i":87204,"m":0,"order":["s","f","qt","n","q","a","c"]},
 {"i":87205,"m":1,"set":{"a.ax":["leghaemoglobin"]}},
-{"i":87206,"m":2},
+{"i":87206,"m":2,"set":{"a.ax":["half chair conformer","half chair conformation","half chair form"]}},
 {"i":87207,"m":3,"set":{"q":"Compounds like alpha-glucose contain a hydroxyl group in the axial position instead of the equatorial position. This is due to what stereoelectronic effect which maximizes p orbital overlap?"}},
 {"i":87208,"m":4,"order":["s","f","qt","n","q","a","c"]},
 {"i":87209,"m":5},

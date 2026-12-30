@@ -172,5 +172,5 @@
 {"i":117444,"m":11,"sub":{"a":["t","l"]}},
 {"i":117445,"m":12},
 {"i":117446,"m":13,"set":{"s":"chem","c.W":"1 × 10^-14","c.Y":"1 × 10^-7","a.t":"1 × 10^-7"},"sub":{"a":["t","l"]}},
-{"i":117447,"m":14,"set":{"s":"chem","c.X":"The product of the concentration of OH-and H^+ is always equal to 1 × 10^-14"},"sub":{"a":["t","l"]}}]
+{"i":117447,"m":14,"set":{"s":"chem","c.X":"The product of the concentration of OH-and H^+ is always equal to 1 × 10^-14","c.Z":"Adding an acid to a solution will increase its pH","a.t":"Adding an acid to a solution will increase its pH"},"sub":{"a":["t","l"]}}]
 ]

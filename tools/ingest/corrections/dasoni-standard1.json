@@ -100,7 +100,7 @@
 {"i":54778,"m":14},
 {"i":54779,"m":15,"set":{"q":"Ignoring the autoionization of water and assuming the concentration of acid does not change significantly after dissociation, calculate the pH of a 0.05 molar solution of ethanoic acid. The K_a of ethanoic acid is 2 × 10^-5."}},
 {"i":54780,"m":16,"set":{"a.ax":["tharsis","tharsis plateau","tharsis rise"]}},
-{"i":54781,"m":17},
+{"i":54781,"m":17,"set":{"q":"Identify the mineral that best matches the following description: dense, silver cubes with a metallic luster and a grey streak that can be scratched by the mineral fluorite"}},
 {"i":54782,"m":18},
 {"i":54783,"m":19},
 {"i":54784,"m":21},

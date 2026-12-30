@@ -375,7 +375,7 @@
 {"i":96830,"m":34,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":96831,"m":35,"order":["s","qt","n","f","q","a"]},
 {"i":96832,"m":36,"set":{"a.t":"The leaving group and the beta-hydrogen must be in an anti-periplanar conformation"},"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
-{"i":96833,"m":37,"set":{"c.X":"The less substituted alkene by Hoffman's rule","a.t":"The less substituted alkene by Hoffman's rule"},"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
+{"i":96833,"m":37,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":96834,"m":38,"order":["s","qt","n","f","q","a"]},
 {"i":96835,"m":39,"set":{"q":"Planet Azim is orbiting Star Akshay. Identify all of the following three quantities, which, if increased, would increase the length of Planet Azim's Hill radius: 1) Planet Azim's semi-major axis; 2) Planet Azim's mass; 3) Star Akshay's mass","a.t":"1, 2"},"order":["s","qt","n","f","q","a"]}],
 [
@@ -440,7 +440,7 @@
 {"i":96893,"m":17,"set":{"q":"What reagent causes hydrobromination of an alkene to proceed with anti-Markovnikov regioselectivity?"},"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":96894,"m":18,"set":{"a.ax":["cloud lifetime effect"]},"order":["s","qt","n","f","q","a"]},
 {"i":96895,"m":19,"set":{"q":"According to the Tully-Fisher relation, identify all of the following three quantities which positively correlate with the luminosity of a spiral galaxy: 1) Rotational velocity; 2) Central surface brightness; 3) Dark matter halo mass","a.t":"1, 3"},"order":["s","qt","n","f","q","a"]},
-{"i":96896,"m":20,"set":{"q":"Two simple harmonic oscillatory systems both have the same angular frequency. One is made out of a spring and mass, while the other is made out of an LC circuit. If the inductance of the circuit is equal to the spring constant of the spring, than what is the capacitance of the circuit in terms of the mass m and spring constant k of the spring system?","a.t":"m/(k^2)","a.ax":["mk^-2"]},"order":["s","qt","n","f","q","a"]},
+{"i":96896,"m":20,"set":{"a.t":"m/(k^2)","a.ax":["mk^-2"]},"order":["s","qt","n","f","q","a"]},
 {"i":118009,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":11,"q":"Shown in the image on the screen is a uniform disk of radius R_1 and mass M. A massless rod is attached to the center of the wheel and has a length of R_2, where R_2 > R_1. Assuming a no-slip condition between the wheel and the ground, answer the following two questions about what happens when a force F is applied at the end of the rod: I) What direction will the wheel begin to rotate? II) What will the original angular acceleration of the wheel be about its center of mass?","a":true,"a.t":"I) COUNTERCLOCKWISE; II) 2F(R_2 − R_1)/(3MR_1^2)","a.ac":["LEFTWARDS","counterclockwise; (2F/(3M R1^2))(R2-R1)"],"im":[{"f":"lost-3-hs/118009.webp","w":1400,"h":601}]},"order":["s","qt","n","f","q","a","im"]},
 {"i":96898,"m":21,"set":{"q":"What theorem states that, for functions that are either nonnegative or absolutely integrable, the order of integration can be switched?"},"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":96899,"m":22,"order":["s","qt","n","f","q","a"]},

@@ -926,8 +926,6 @@
 [
 {"i":93502,"m":0,"set":{"n":228}}],
 [
-{"i":96329,"m":0,"set":{"n":229,"q":"The reduced Planck’s constant can also be referred to as the"},"sub":{"a":["t","l"]}}],
-[
 {"i":93503,"m":0,"set":{"n":230,"q":"Give Planck’s constant in Joule seconds to two significant figures.","a.t":"6.6 × 10^-34 J·s","a.ax":["6.6 × 10^-34"]}}],
 [
 {"i":93504,"m":0,"set":{"n":231},"sub":{"a":["t","l"]}}],
@@ -1010,7 +1008,7 @@
 [
 {"i":93543,"m":0,"set":{"n":270,"a.ax":["diffuse","irregular reflection"]}}],
 [
-{"i":93544,"m":0,"set":{"n":271,"q":"A laser emits light at a power of 105 mW. If shined at a perfectly absorbing body with a heat capacity of 1.05 J/K, how long does it take for the blackbody to raise in temperature by 2 degrees Celsius?","c.W":"1 second"},"sub":{"a":["t","l"]}}],
+{"i":93544,"m":0,"set":{"n":271,"q":"A laser emits light at a power of 105 mW. If shined at a perfectly absorbing body with a heat capacity of 1.05 J/K, how long does it take for the blackbody to rise in temperature by 2 degrees Celsius?","c.W":"1 second"},"sub":{"a":["t","l"]}}],
 [
 {"i":93545,"m":0,"set":{"n":272,"a.ax":["CHWOLSON RING","EINSTEIN-CHWOLSON RING"]}}],
 [
@@ -1212,7 +1210,7 @@
 [
 {"i":93642,"m":0,"set":{"n":371},"sub":{"a":["t","l"]}}],
 [
-{"i":93643,"m":0,"set":{"n":372},"sub":{"a":["t","l"]}}],
+{"i":93643,"m":0,"set":{"n":372,"c.Y":"proportional to the container’s rotation"},"sub":{"a":["t","l"]}}],
 [
 {"i":93644,"m":0,"set":{"n":373},"sub":{"a":["t","l"]}}],
 [
@@ -1320,7 +1318,7 @@
 [
 {"i":93691,"m":0,"set":{"n":425},"sub":{"a":["t","l"]}}],
 [
-{"i":93692,"m":0,"set":{"n":426,"q":"Which of following gauge bosons are electrically neutral: photon, gluon, z boson, w-boson, w+ boson.","a.t":"PHOTON, GLUON, AND Z BOSON","a.ac":["PHOTON, GLUON, Z BOSON","FIRST, SECOND, THIRD"]}}],
+{"i":93692,"m":0,"set":{"n":426,"q":"Which of the following gauge bosons are electrically neutral: photon, gluon, z boson, w-boson, w+ boson.","a.t":"PHOTON, GLUON, AND Z BOSON","a.ac":["PHOTON, GLUON, Z BOSON","FIRST, SECOND, THIRD"]}}],
 [
 {"i":93693,"m":0,"set":{"n":427}}],
 [
@@ -3460,7 +3458,7 @@
 [
 {"i":94718,"m":0,"set":{"n":1505,"q":"The maximum height of a projectile with an initial speed of 20.0m/s and a launch angle of 30.0 degrees is how many meters, in terms of g?"},"sub":{"a":["t","l"]}}],
 [
-{"i":94720,"m":0,"set":{"n":1507,"q":"A metal ball on an insulated stand is touched by a positively charged glass rod. Which of the following is correct?","a.t":"the ball loses electrons and the rod gains electron"},"sub":{"a":["t","l"]}}],
+{"i":94720,"m":0,"set":{"n":1507,"q":"A metal ball on an insulated stand is touched by a positively charged glass rod. Which of the following is correct?","c.W":"the ball loses electrons and the rod gains electrons","a.t":"the ball loses electrons and the rod gains electrons"},"sub":{"a":["t","l"]}}],
 [
 {"i":94721,"m":0,"set":{"n":1508,"q":"If a 0.44m long guitar string is tuned to an A note at 440Hz above middle C, what is the wavelength in cm of the fundamental, to 2 significant figures?","a.t":"88 CENTIMETERS","a.ax":["88"]}}],
 [
@@ -3590,7 +3588,7 @@
 [
 {"i":94775,"m":0,"set":{"n":1572,"a.t":"20 Joules"},"sub":{"a":["t","l"]}}],
 [
-{"i":94776,"m":0,"set":{"n":1573},"sub":{"a":["t","l"]}}],
+{"i":94776,"m":0,"set":{"n":1573,"q":"An object’s angular momentum can be described as a function of time as follows: L(t) = 100 + 4t^2. What is the external torque on the object at t = 3?"},"sub":{"a":["t","l"]}}],
 [
 {"i":94777,"m":0,"set":{"n":1574,"a.ax":["12.5","12.5 s^-1"]}}],
 [
@@ -4102,7 +4100,7 @@
 [
 {"i":93990,"m":0,"set":{"n":739,"q":"Bob is tumbling at 4 m/s when he starts down a frictionless ramp with a height of 2.4 meters. Using g = 10 m/s^2, what is his final speed at the bottom of the ramp?"},"sub":{"a":["t","l"]}}],
 [
-{"i":94473,"m":0,"set":{"n":1240,"q":"A 10 m plank is moving lengthwise at 0.8 times the speed of light past a stationary observer. What is the plank’s length according to the observer?"},"sub":{"a":["t","l"]}}],
+{"i":94473,"m":0,"set":{"n":1240,"q":"A 10 m plank is moving lengthwise at 0.8 times the speed of light past a stationary observer. What is the Planck length according to the observer?"},"sub":{"a":["t","l"]}}],
 [
 {"i":94719,"m":0,"set":{"n":1506,"q":"A projectile is launched from level ground at 20 meters per second, at an angle of 30 degrees above the horizontal. In seconds and to 1 decimal place, how long is it in the air (taking g = 10 m/s^2)?","a.t":"2.0","a.ax":["2"]}}]
 ]

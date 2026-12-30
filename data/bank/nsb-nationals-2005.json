@@ -106,7 +106,7 @@
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3577","q":[
 {"i":89077,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"What does the first word designate in the binomial nomenclature system?","a":{"t":"GENUS","ax":["GENERA"]}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3578","q":[
-{"i":89078,"s":"chem","f":"MC","qt":"tossup","n":3,"q":"Which of the following is NOT true of helium?","c":{"W":"deep sea divers breath a mixture of helium and oxygen","X":"breathing helium causes a temporary change in the pitch and quality of one’s voice","Y":"helium gas is commonly used by dentists as a mild anesthetic","Z":"a mixture of helium and neon gas produced the first gas laser"},"a":{"t":"helium gas is commonly used by dentists as a mild anesthetic","l":"Y"}}]},
+{"i":89078,"s":"chem","f":"MC","qt":"tossup","n":3,"q":"Which of the following is NOT true of helium?","c":{"W":"deep sea divers breathe a mixture of helium and oxygen","X":"breathing helium causes a temporary change in the pitch and quality of one’s voice","Y":"helium gas is commonly used by dentists as a mild anesthetic","Z":"a mixture of helium and neon gas produced the first gas laser"},"a":{"t":"helium gas is commonly used by dentists as a mild anesthetic","l":"Y"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3578","q":[
 {"i":89079,"s":"chem","f":"SA","qt":"bonus","n":3,"q":"It is estimated that each person in the United States consumes an average of 100 pounds of sucrose each year. Which two simple sugars are linked to make a sucrose molecule?","a":{"t":"GLUCOSE AND FRUCTOSE","ac":["D-GLUCOSE AND D-FRUCTOSE","ALDOHEXOSE AND KETOHEXOSE"]}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3579","q":[
@@ -168,7 +168,7 @@
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3593","q":[
 {"i":89108,"s":"bio","f":"SA","qt":"bonus","n":18,"q":"What kind of microscopy does the following describe: Samples are treated with an electron-dense material and then cut into thin layers. While inside the microscope’s column, electrons that are passed through the sample and differentially scattered to show a silhouetted image on a phosphorescent screen:","a":{"t":"TRANSMISSION ELECTRON MICROSCOPY","ac":["TEM"],"rj":["SCANNING ELECTRON MICROSCOPY","SEM"]}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3594","q":[
-{"i":89109,"s":"chem","f":"MC","qt":"tossup","n":19,"q":"Which of the following is true of bases:","c":{"W":"they give rise to hydrogen ions when dissolved in water","X":"they are substances that accept or react with hydrogen ions","Y":"they always contain the hydroxide ion in it’s structure","Z":"they have a pH below 7"},"a":{"t":"they are substances that accept or react with hydrogen ions","l":"X"}}]},
+{"i":89109,"s":"chem","f":"MC","qt":"tossup","n":19,"q":"Which of the following is true of bases:","c":{"W":"they give rise to hydrogen ions when dissolved in water","X":"they are substances that accept or react with hydrogen ions","Y":"they always contain the hydroxide ion in its structure","Z":"they have a pH below 7"},"a":{"t":"they are substances that accept or react with hydrogen ions","l":"X"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3594","q":[
 {"i":89110,"s":"chem","f":"SA","qt":"bonus","n":19,"q":"Myoglobin binds oxygen in what tissue in the human body?","a":{"t":"MUSCLE"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3595","q":[
@@ -230,7 +230,7 @@
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3610","q":[
 {"i":89139,"s":"chem","f":"SA","qt":"tossup","n":10,"q":"How many significant figures are there in the number 0.0036:","a":{"t":"2"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3610","q":[
-{"i":89140,"s":"chem","f":"MC","qt":"bonus","n":10,"q":"The Tyndall Effect can be demonstrated when light is passed through which of the following:","c":{"W":"a colloidal suspension","X":"supercritical water","Y":"aqueous solutions","Z":"mixtures of gasses"},"a":{"t":"a colloidal suspension","l":"W"}}]},
+{"i":89140,"s":"chem","f":"MC","qt":"bonus","n":10,"q":"The Tyndall Effect can be demonstrated when light is passed through which of the following:","c":{"W":"a colloidal suspension","X":"supercritical water","Y":"aqueous solutions","Z":"mixtures of gases"},"a":{"t":"a colloidal suspension","l":"W"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3611","q":[
 {"i":89141,"s":"bio","f":"MC","qt":"tossup","n":11,"q":"Which of the following is most accurate about the pasteurization of milk:","c":{"W":"it makes milk taste better","X":"it kills all bacteria","Y":"it lowers the milk’s pH","Z":"it reduces the population of bacteria"},"a":{"t":"it reduces the population of bacteria","l":"Z"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3611","q":[
@@ -530,7 +530,7 @@
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3685","q":[
 {"i":89290,"s":"bio","f":"SA","qt":"bonus","n":10,"q":"In plants, this naturally occurring auxin has the abbreviation IAA:","a":{"t":"INDOLE ACETIC ACID","ax":["indole-3-acetic acid"]}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3686","q":[
-{"i":89291,"s":"chem","f":"MC","qt":"tossup","n":11,"q":"Which of the following dominates the gasses in the Earth’s atmosphere, making up some 78% of the air by volume:","c":{"W":"nitrogen","X":"oxygen","Y":"helium","Z":"hydrogen"},"a":{"t":"nitrogen","l":"W"}}]},
+{"i":89291,"s":"chem","f":"MC","qt":"tossup","n":11,"q":"Which of the following dominates the gases in the Earth’s atmosphere, making up some 78% of the air by volume:","c":{"W":"nitrogen","X":"oxygen","Y":"helium","Z":"hydrogen"},"a":{"t":"nitrogen","l":"W"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3686","q":[
 {"i":89292,"s":"chem","f":"SA","qt":"bonus","n":11,"q":"Never found uncombined on Earth, what element occurs abundantly in limestone, gypsum and fluorite:","a":{"t":"CALCIUM","ac":["Ca"]}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3687","q":[
@@ -816,7 +816,7 @@
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3358","q":[
 {"i":89433,"s":"energy","f":"SA","qt":"bonus","n":8,"q":"The most common connection point on the motherboard whereby new peripheral devices, such as printers, drives and monitors, can be connected through their respective interface cards is called:","a":{"t":"THE EXPANSION BUS","ac":["I/O","INPUT/OUTPUT BUS"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3359","q":[
-{"i":89434,"s":"chem","f":"SA","qt":"tossup","n":9,"q":"Long chains of amino acids are linked together through what type ofbond?","a":{"t":"PEPTIDE BONDS","ac":["AMIDE BOND"],"ax":["peptide linkages","peptide"],"rj":["POLYPEPTIDE"]}}]},
+{"i":89434,"s":"chem","f":"SA","qt":"tossup","n":9,"q":"Long chains of amino acids are linked together through what type of bond?","a":{"t":"PEPTIDE BONDS","ac":["AMIDE BOND"],"ax":["peptide linkages","peptide"],"rj":["POLYPEPTIDE"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3359","q":[
 {"i":89435,"s":"chem","f":"SA","qt":"bonus","n":9,"q":"A patient in the Emergency Room required 20 grams of a clot-busting drug based on his body weight of 150 pounds. The weight per volume (w/v) of the drug solution is 10%. How many milliliters of the drug solution should be administered?","a":{"t":"200 MILLILITERS","ac":["200mL"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3360","q":[
@@ -1260,7 +1260,7 @@
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3472","q":[
 {"i":89659,"s":"energy","f":"SA","qt":"tossup","n":22,"q":"This nurse/statistician was one of the first people in the English speaking world to apply statistics to the study of public health and popularized the polar area diagram, or \"coxcomb\":","a":{"t":"FLORENCE NIGHTINGALE","ax":["nightingale"]}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3472","q":[
-{"i":89660,"s":"ess","f":"MC","qt":"bonus","n":22,"q":"Over a time period of thousands of years, which of the following is true for the Carbon Cycle:","c":{"W":"the oceans determine atmospheric CO2 concentration","X":"the atmosphere determines the oceanic CO2 concentration","Y":"the oceans have only a minor affect on atmospheric CO2 concentration","Z":"the terrestrial CO2 reservoir directly determines the oceanic CO2 concentration"},"a":{"t":"the oceans determine atmospheric CO2 concentration","l":"W"}}]},
+{"i":89660,"s":"ess","f":"MC","qt":"bonus","n":22,"q":"Over a time period of thousands of years, which of the following is true for the Carbon Cycle:","c":{"W":"the oceans determine atmospheric CO2 concentration","X":"the atmosphere determines the oceanic CO2 concentration","Y":"the oceans have only a minor effect on atmospheric CO2 concentration","Z":"the terrestrial CO2 reservoir directly determines the oceanic CO2 concentration"},"a":{"t":"the oceans determine atmospheric CO2 concentration","l":"W"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3473","q":[
 {"i":89661,"s":"chem","f":"MC","qt":"tossup","n":23,"q":"Which of the following is NOT an example of a chelating agent:","c":{"W":"EDTA","X":"hemoglobin","Y":"chlorophyll","Z":"lead"},"a":{"t":"lead","l":"Z"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3473","q":[

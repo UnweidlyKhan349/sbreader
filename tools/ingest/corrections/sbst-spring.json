@@ -395,7 +395,7 @@
 {"i":27630,"m":23,"set":{"s":"ess","a.ax":["darcy's equation"]}},
 {"i":27631,"m":24,"set":{"q":"What technique was originally used in DNA fingerprinting to detect polymorphisms?"}},
 {"i":27632,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":27633,"m":26},
+{"i":27633,"m":26,"set":{"q":"When carbon dioxide is added to lime water, a cloudy precipitate is formed. What is the identity of this precipitate?"}},
 {"i":27634,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":27635,"m":28},
 {"i":27636,"m":29},

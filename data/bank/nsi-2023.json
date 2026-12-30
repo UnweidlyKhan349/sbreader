@@ -1,6 +1,6 @@
 [
 {"rl":"NSI RR 1","r":1,"u":"https://drive.google.com/file/d/1y61vBPtTQOK8nHv-cukDqmzZNgM2pwqN/view","q":[
-{"i":42162,"s":"phys","f":"MC","qt":"tossup","n":1,"q":"Which of the following is not necessarily true of the particles of ideal gasses?","a":{"t":"They do not exert pressure","l":"Y"},"c":{"W":"They behave like hard, spherical objects in a state of constant, random motion","X":"They have no volume or intermolecular forces","Y":"They do not exert pressure","Z":"They collide perfectly elastically"}},
+{"i":42162,"s":"phys","f":"MC","qt":"tossup","n":1,"q":"Which of the following is not necessarily true of the particles of ideal gases?","a":{"t":"They do not exert pressure","l":"Y"},"c":{"W":"They behave like hard, spherical objects in a state of constant, random motion","X":"They have no volume or intermolecular forces","Y":"They do not exert pressure","Z":"They collide perfectly elastically"}},
 {"i":42163,"s":"phys","f":"MC","qt":"bonus","n":1,"q":"A capacitor has an electric charge of 80 coulombs and a capacitance of 20 Farads. What is the applied voltage?","a":{"t":"4 volts","l":"W"},"c":{"W":"4 volts","X":"10 volts","Y":"16 volts","Z":"1600 volts"}},
 {"i":42164,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"What element has the highest first ionization energy?","a":{"t":"HELIUM"}},
 {"i":42165,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"What type of nuclear particle is emanated from the first radioactive decay step of uranium-238?","a":{"t":"ALPHA","ac":["HELIUM-4"],"ax":["helium nucleus","he-4"]}},

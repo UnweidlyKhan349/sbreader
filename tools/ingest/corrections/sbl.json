@@ -281,7 +281,7 @@
 {"i":25315,"m":45,"set":{"q":"Identify all of the following three statements that are true of the weak interaction: 1) It acts only on charged particles, 2) It conserves lepton number, 3) It mediates the decay of the top quark","a.t":"2 AND 3"}}],
 [
 {"i":25318,"m":0,"set":{"q":"When performing hydroboration oxidation on a terminal alkyne, a vinyl alcohol is formed, which forms what other functional group after isomerization?","a.ac":["CARBONYL"],"a.ax":["aldehyde group"],"a.rj":["KETONE"]}},
-{"i":25319,"m":1,"set":{"q":"Arrange the following three mechanistic steps of the Hoffman degradation from earliest to latest: 1) Isocyanate formation; 2) Amide bromination; 3) Decarboxylation.","a.t":"2,1,3"}},
+{"i":25319,"m":1,"set":{"q":"Arrange the following three mechanistic steps of the Hofmann degradation from earliest to latest: 1) Isocyanate formation; 2) Amide bromination; 3) Decarboxylation.","a.t":"2,1,3"}},
 {"i":25320,"m":2,"set":{"q":"Which of the following regions of the Sun’s atmosphere has the highest average temperature?","a.t":"Inner corona","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":25321,"m":3,"set":{"q":"Identify all of the following three statements regarding the El Niño Southern Oscillation that are true: 1) In an El Niño year, there is a positive SST anomaly in the eastern Pacific; 2) In an El Niño year, there is suppressed upwelling in the eastern Pacific; 3) In a La Niña year, the thermocline in the eastern Pacific is anomalously deep."}},
 {"i":25322,"m":4,"set":{"q":"7 identical seats are evenly spaced around a circular table. If rotations are indistinct, how many ways are there to arrange 7 people in these seats?"}},
@@ -906,7 +906,7 @@
 {"i":26224,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26225,"m":38},
 {"i":26226,"m":39},
-{"i":26227,"m":40,"set":{"q":"Following overactivation of adenylyl cyclase, c yc lic AMP may be broken down into AMP by what enzyme?","a.ax":["PDE"]}},
+{"i":26227,"m":40,"set":{"a.ax":["PDE"]}},
 {"i":26228,"m":41},
 {"i":26229,"m":42,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26230,"m":43,"set":{"s":"ess","a.ax":["white dwarf star","DEGENERATE DWARF"]}},
@@ -1093,7 +1093,7 @@
 {"i":26533,"m":37,"set":{"q":"Identify all of the following changes that would lead to a broadening of a sodium spectral line from a stellar atmosphere: 1) Increasing the concentration of sodium; 2) Increasing the temperature of the atmosphere; 3) Decreasing the degree of atmospheric circulation.","a.t":"1 AND 2"}},
 {"i":26535,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26536,"m":41,"set":{"q":"What is the analogous set of genes in plants to the HOX genes in animals that are responsible for flower development?","a.t":"MADS-BOX","a.ax":["MADS"]}},
-{"i":26537,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":22,"q":"Identify all of the following three statements that are true of an ELISA: 1) Unlike an western blot, it may not be used to detect native proteins; 2) Horseradish peroxidase is commonly used to detect antibody binding; 3) It may be used to detect the presence or absence of specific proteins.","a":true,"a.t":"2 AND 3","pg":17},"order":["s","f","qt","n","q","a","pg"]},
+{"i":26537,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":22,"q":"Identify all of the following three statements that are true of an ELISA: 1) Unlike a western blot, it may not be used to detect native proteins; 2) Horseradish peroxidase is commonly used to detect antibody binding; 3) It may be used to detect the presence or absence of specific proteins.","a":true,"a.t":"2 AND 3","pg":17},"order":["s","f","qt","n","q","a","pg"]},
 {"i":26538,"m":42,"set":{"q":"In celestial mechanics, the effective potential is used to convert a two-body problem to a one-body one. It is defined as the sum of the potential energy and what other quantity?","a.t":"Angular kinetic energy"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26539,"m":43}],
 [
@@ -1121,7 +1121,7 @@
 {"i":26579,"m":39,"set":{"a.t":"Gibbs free energy of activation"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26580,"m":40,"set":{"q":"In the conformational analysis of n - butane, it is observed that the majority of the molecules exist in a state where the methyl groups are further apart. What type of strain causes these methyl groups to be further apart?"}},
 {"i":26581,"m":41,"set":{"q":"According to the ABC hypothesis, which floral whorl is produced when both A and B genes are inactivated?","a.t":"CARPELS"}},
-{"i":26582,"m":42,"set":{"q":"Identify all of the following three statements that are true of an Western blot: 1) It is mainly used to identify post translational modifications; 2) It mainly detects proteins rather than nucleic acids; 3) An SDS-page must be run before the blot is performed.","a.t":"2 AND 3"}}],
+{"i":26582,"m":42,"set":{"q":"Identify all of the following three statements that are true of a Western blot: 1) It is mainly used to identify post translational modifications; 2) It mainly detects proteins rather than nucleic acids; 3) An SDS-page must be run before the blot is performed.","a.t":"2 AND 3"}}],
 [
 {"i":70144,"m":26,"set":{"q":"Simplify the expression i^123.","a.rj":["i"]}}],
 [
