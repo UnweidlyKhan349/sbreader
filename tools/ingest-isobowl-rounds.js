@@ -14,7 +14,8 @@
      node tools/ingest-isobowl-rounds.js add <dir>
          puts the readers' <dir>/ready_out_NN.json in data/bank/ and
          data/meta.json; a record they flagged goes to data/removed/ with the
-         flag as its reason. Then: tools/ingest/sources.js, build.js
+         flag as its reason, and a picture ("im": [{"f": file in <dir>, "w",
+         "h"}]) is copied to data/img/<slug>/. Then: tools/ingest/sources.js, build.js
          --write-corrections --only <slugs>, meta-counts.js, packet-wording.js
          merge, packet-subjects.js and the full audit (docs/audit/HANDOFF.md,
          New ingestions).
@@ -150,6 +151,16 @@ function add(dir) {
         if (x.a.ax && x.a.ax.length) a.ax = x.a.ax;
         if (x.a.rj && x.a.rj.length) a.rj = x.a.rj;
         q.a = a;
+      }
+      // Its picture: { f: file in <dir>, w, h }, prepared by hand from the
+      // organisers' slides (isobowl.com serves no pictures).
+      if (x.im) {
+        fs.mkdirSync(path.join(ROOT, 'data', 'img', t.slug), { recursive: true });
+        q.im = x.im.map((p, n) => {
+          const f = `${t.slug}/${q.i}${n ? '-' + (n + 1) : ''}${path.extname(p.f)}`;
+          fs.copyFileSync(path.join(dir, p.f), path.join(ROOT, 'data', 'img', f));
+          return { f, w: p.w, h: p.h };
+        });
       }
       const key = round.roundNumber;
       const target = x.flag ? removed : packets;

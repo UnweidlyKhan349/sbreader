@@ -1098,6 +1098,27 @@ They were found by grading every accept against its own question. "Lithium hydro
 - **Words (109 played questions, and the same slips on the packet pages and in the unplayed questions; `tools/typos-2026-12-30f.js`)**: the whole bank was searched for the same kinds: a little word said twice ("by what factor is the fringe spacing multiplied by?", "From what is the bromine extracted from?"), "3-times", "near it south pole", formulas with a zero for the O or a wrong capital ("H20", "HCL", "NACl"), and a few single ones ("the prefix that multiples a unit", "How much does work is done"). `tools/question-scan.js` looks for the kinds that can come back.
 - **Accepts**: autophagocytosis for AUTOPHAGY, polarization angle for BREWSTER'S ANGLE, roche for ROCHE LIMIT and agrobacterium tumefaciens where the genus is asked for, on every question with that key; and a few on single questions (`δ to δ*` for Delta to delta star, `crab pulsar`, `lunar terminator`, `x < -4` for the interval (-∞, -4)). Left alone: "methylbenzene" on the question that says "methyl benzene" itself and asks for its IUPAC name, "150 kPa" where pascals are asked for, and an inequality where interval notation is asked for.
 
+### ISOBowl Invitational, the double eliminations (December 30, 2026)
+<a id="isobowl-invitational-de-december-30-2026"></a>The owner sent the event's visual-bonus slides, and isobowl.com had opened HS Double Eliminations 1 to 8, MS Double Eliminations 1 to 7 and MS Round Robin 2: 768 new questions (384 in each division, 128 in each subject; ids 127761 to 128528), 15 of them with a picture. HS Double Elimination 9 isn't out.
+
+- **Copies**: one is word for word like another set's, "What is the term for compounds that can act as both an acid and base?" (Amphoteric; MS Round Robin 2, also CUT 2026). A lone copy stays, by the duplicate policy. The divisions share none.
+- **Pictures**: the slides are named by subject and number, not by round, so each was matched to its question by what it shows, and the reviewer and the verifier read the question with it. The slides are rendered and trimmed. The olivine phase diagram (HS DE8, bonus 4; Forsterite; Solidus) isn't in them; the question is played without it, in its packet's words, as SBST's are. Eleven slides belong to no released question.
+- **Audit**: I worked out every key, then a reviewer and a verifier read all 768. One key was wrong (below).
+- **Changed, with two graders working apart certain of each**:
+  - "If you close a hollow sphere of radius 1 meter at atmospheric pressure, … what is closest to the force needed to keep the spheres together if we took the sphere to a vacuum?" (HS DE8 toss-up 15): 600,000 is now 400,000. The force is the pressure times the circle where the halves meet, 101,325 × π = 318,000 N; 600,000 comes from half the sphere's surface.
+  - "… present in the Compton wavelength equation: … 3) weight of the particle" (HS DE2 bonus 3; 1, 2, 3): "mass". It is h/(mc).
+  - "Travis has 6 boxes and 5 shoes. Because he has more shoes than boxes …" (MS DE2 toss-up 5; Pigeonhole Principle): 5 boxes and 6 shoes.
+  - "What two values are plotted on an H-R Diagram?" (MS DE2 toss-up 4; Temperature and Luminosity): the accepts paired two names for one axis ("Luminosity and Absolute Magnitude"); they now take one from each.
+  - "the following four Java access modifiers" lists three (HS DE6 toss-up 12); "all of the following values of x" lists none (HS DE1 toss-up 5); "g = 10 meters per second" has its "squared" (MS DE3 bonus 9), as isobowl's print page does.
+  - Slips: "thatare", "Neutron always exist", "In which of the following oceanic basins is the youngest", "efficiently use parallel hardware efficiently", "1) … 2) … 4)", a stray "(+1)" and a stray quotation mark. Pronunciations and "IIT VBs Slide 4." are left out of the bank. The packet pages keep the packet's words.
+- **Left as they are**, with a doubt:
+  - "Arrange the following three reservoirs in the water cycle by increasing residence time: 1) Atmosphere; 2) Deep groundwater; 3) Glaciers" (MS DE5 toss-up 22; 1, 2, 3). The usual table gives glaciers 20 to 100 years and deep groundwater 10,000, which makes it 1, 3, 2; counting the ice sheets as glaciers makes the packet right. The graders weren't certain.
+  - The Dansgaard-Oeschger bonus (HS DE8 bonus 10): "Weaker AMOC, lower sea surface salinity" is right for the Nordic Seas, while the picture shows saltier water farther south.
+  - "Arman has bet $5 on a Science Bowl game …" (MS DE6 toss-up 5; 4) never says what he wins; the key takes an even bet.
+- **Accepts**: about 180 added, such as wolfram, Einstein-Podolsky-Rosen paradox, Pascal's law, Zn2+, limiting reagent and mass spec. Not added: "wave function" for the electron's probability density function (the packet takes Psi^2), and "65/71" without its c.
+- **Scans**: both answer scans and the text scan were read. "Water" passed for AQUAPORINS through an accept added that day, "water channels", which was taken out again.
+- The trail is `docs/audit/isobowl-invitational-de-2026-12-30.txt`.
+
 ## Project conventions and hard-won lessons
 
 - **Never trust file or folder names.** The FE!M 2025 Drive file "DE1.pdf" was internally "Round 6". The Moose folder held DAST files (its copies were later merged away in the duplicate audit). Lexington's "Round 8.pdf" carried a leftover "[ROUND 3]" header. Always confirm by content.
