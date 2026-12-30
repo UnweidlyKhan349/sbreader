@@ -278,6 +278,11 @@
       || /\b(?:from|by)\s+(?:the\s+)?(?:[a-z]+est|[a-z]*most|most|least)\b[^.?!]{0,40}\bto\s+(?:the\s+)?(?:[a-z]+est|[a-z]*most|most|least)\b/i.test(s)
       || /\borgani[sz]e\b[^.?!]{0,100}\b(?:from|by|according to)\s+(?:lowest|highest|increasing|decreasing)\b/i.test(s)
       || /\border\b[^.?!]{0,100}\bsequentially\b/i.test(s)
+      // "Order the vials from the color with the lowest band gap to the highest",
+      // "from the top of a lake to the bottom", "from inside to outside"
+      // (since December 30, 2026)
+      || /(?:^|[.?!:,]\s*)(?:order|rank|arrange|sort)\s+(?:the|these|this|those)\b[^.?!]{0,100}\bfrom\s[^.?!]{0,80}\bto\b/i.test(s)
+      || (/\bfrom\s+(?:the\s+)?(?:top|bottom|inside|outside)\b[^.?!]{0,30}\bto\s+(?:the\s+)?(?:top|bottom|inside|outside)\b/i.test(s) && /(?:^|[.?!:,]\s*)(?:give|name|list)\b|\bwhat\s+are\s+the\s+(?:\w+\s+)?(?:two|three|four|five|2|3|4|5)\b/i.test(s))
       // "rank how fast ...", "rank the fundamental forces ..." (never the
       // noun: "taxonomic rank", "the rank of A")
       || /\brank\s+(?:how|the|these|them|which|each|in|by|from|according)\b/i.test(s);

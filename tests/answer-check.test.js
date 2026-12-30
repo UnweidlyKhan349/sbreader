@@ -1677,3 +1677,16 @@ test('half of an answer, or a number out of another form of it, does not pass', 
   for (const [key, typed, asked, accept] of wrong) assert.equal(passes(key, typed, asked, accept), false, `${typed} for ${key}`);
   for (const [key, typed, asked, accept] of right) assert.equal(passes(key, typed, asked, accept), true, `${typed} for ${key}`);
 });
+
+test('"order the ... from the lowest to the highest" and "from the top to the bottom" ask for an order', () => {
+  const passes = (key, typed, question) => checkAnswer({ ...sa(key), question }, typed).correct;
+  const gap = 'Three vials hold quantum dots, with colors blue, red, and green. Order the vials from the color with the lowest band gap to the highest band gap.';
+  const germ = 'From the OUTSIDE to the INSIDE, name the 3 embryonic germ layers in mammals:';
+  const lake = 'Give the names of these 3 layers from the top of a lake to the bottom:';
+  assert.equal(passes('RED, GREEN, BLUE', 'red, green, blue', gap), true);
+  assert.equal(passes('RED, GREEN, BLUE', 'blue, green, red', gap), false);
+  assert.equal(passes('ECTODERM; MESODERM; ENDODERM', 'ectoderm mesoderm endoderm', germ), true);
+  assert.equal(passes('ECTODERM; MESODERM; ENDODERM', 'mesoderm, ectoderm, endoderm', germ), false);
+  assert.equal(passes('EPILIMNION; THERMOCLINE; HYPOLIMNION', 'hypolimnion, thermocline, epilimnion', lake), false);
+  assert.equal(passes('EPILIMNION; THERMOCLINE; HYPOLIMNION', 'hypolimnion, thermocline, epilimnion', 'What are the 3 layers of a lake?'), true);
+});
